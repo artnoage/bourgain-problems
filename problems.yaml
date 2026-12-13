@@ -3352,8 +3352,7 @@ problems:
   paper: Bourgain, J. Anal. Math. 124 (2014)
   status: OPEN
   status_label: OPEN (literature); the sharp lower bound is already in the journal version (2014)
-  our_progress: 'verified (passed hostile audit and blind reconstruction): unconditional, with the optimal
-    exponent 1/2 (Bourgain''s Proposition 2 is proved as well)'
+  our_progress: 'verified (passed hostile audit and blind reconstruction): error O(n^(-1/2) (log n)^3), with the optimal exponent 1/2 (Bourgain''s Proposition 2 is proved as well); new draft bound, not yet checked by the hostile audit or the blind reconstruction: error O(n^(-1/2)), and the discrepancy over monotone sets is at least (sqrt(2/pi) - o(1))/sqrt(n)'
   slug: monotone-pnt
   pdf: problems/p299-monotone-pnt/problem.pdf
   solution: ''

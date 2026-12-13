@@ -31,7 +31,7 @@ OUR = {
     "P294": "verified (passed hostile audit and blind reconstruction): the suggested check at q = 384 carried out (constant 72), and the optimal constant is 4 (computer-assisted)",
     "P296": "verified (passed hostile audit and blind reconstruction): for every quadratic sigma and nu = 3 the exponent of h lies between 1 and 5/3 (so 2 is never sharp); exact exponent open",
     "P297": "verified (passed hostile audit and blind reconstruction): partial results for shifted cubics",
-    "P299": "verified (passed hostile audit and blind reconstruction): unconditional, with the optimal exponent 1/2 (Bourgain's Proposition 2 is proved as well)",
+    "P299": "verified (passed hostile audit and blind reconstruction): error O(n^(-1/2) (log n)^3), with the optimal exponent 1/2 (Bourgain's Proposition 2 is proved as well); new draft bound, not yet checked by the hostile audit or the blind reconstruction: error O(n^(-1/2)), and the discrepancy over monotone sets is at least (sqrt(2/pi) - o(1))/sqrt(n)",
     "P302": "verified (passed hostile audit and blind reconstruction): sharp constant and surfaces of revolution (the sphere case is Kerdelhue 2013); tori T^d, d >= 3, open",
     "P328": "verified (passed hostile audit and blind reconstruction): the full conjecture E(S_N) << N^{4+eps}",
     "P369": "verified (passed hostile audit and blind reconstruction): negative answer to Problem 10.3 as stated; the intended weaker forms are open",
@@ -290,6 +290,21 @@ Bourgain's Proposition~2 is proved in full, in the larger range \(1\le m\le c_0n
 with an effective \(c_0>0\) and without Siegel's theorem. This completes an estimate whose proof Bourgain only sketched.
 
 The proofs are written up in the papers ``An asymptotic prime number theorem for monotone Boolean functions'' (14 pages, 2026) and ``Walsh--Fourier coefficients of the von Mangoldt function at low levels'' (25 pages, 2026).
+
+\paragraph{A sharper bound (new draft, 13 December 2026).}
+\textbf{Label: new draft bound, recorded here; not yet checked by the hostile audit or the blind reconstruction.}
+
+A new draft removes the logarithmic factors and identifies the constant in the lower bound. In the notation above it asserts that, for all large \(n\) and every monotone \(f:\{0,1\}^n\to[0,1]\) vanishing at the even integers,
+\[
+\Big|\sum_{0<x<2^n}\Lambda(x)f(x)-2^{n+1}\mu(f)\Big|\le C\,2^n\,n^{-1/2}
+\]
+with an absolute constant \(C\). Let \(X\) be a uniform odd integer and \(P\) a uniform odd prime below \(2^n\), and let \(D_n\) be the largest value of \(\lvert\Pr(P\in A)-\Pr(X\in A)\rvert\) over monotone sets \(A\) of odd integers. Then the draft gives
+\[
+\frac{\sqrt{2/\pi}-o(1)}{\sqrt n}\le D_n\le\frac{C}{\sqrt n}.
+\]
+The lower bound uses two monotone sets built from adjacent middle layers that contain exactly the same primes. For the upper bound, \(\Lambda-2\cdot\mathbf 1_{\mathrm{odd}}\) is split into two parts. The first collects the additive frequencies near rationals with odd denominators whose binary expansions are regular; it is bounded and nearly orthogonal to monotone functions. The second has exponentially small Walsh mass below a fixed proportion of the levels. Two more ingredients finish the proof: a sieve bound for the prime weight moved by one binary digit, weighted by squares of low-degree Walsh polynomials, and a comparison of one-sided smoothings at consecutive dyadic scales. The draft also shows that a Walsh gap alone gives only \((\log n)/\sqrt n\) for densities of size \(O(n)\). The analytic inputs, a log-free zero-density estimate and Iwaniec's zero-free region for moduli that are powers of \(2\), are cited and have not been rechecked.
+
+The write-up is the note ``The sharp error term in the prime number theorem for monotone Boolean functions'' (12 pages, 2026), \url{https://github.com/paatai/bourgain-problems/blob/main/papers/p299-sharp-error-monotone-pnt.pdf}. Until the new bound passes the audit, the verified result above remains the recorded result for this problem.
 
 
 """,

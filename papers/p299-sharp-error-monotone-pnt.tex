@@ -1,0 +1,511 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Tu}{\mathcal{T}_{\uparrow}}
+\newcommand{\Td}{\mathcal{T}_{\downarrow}}
+\newcommand{\Pu}{P^{\uparrow}}
+\newcommand{\Pd}{P^{\downarrow}}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\nT}[1]{\|#1\|_{\T}}
+\DeclareMathOperator{\Cov}{Cov}
+
+\hypersetup{pdftitle={The sharp error term in the prime number theorem for monotone Boolean functions},pdfauthor={Curated by Paata Ivanisvili}}
+\begin{document}
+
+\title[Sharp error for primes and monotone functions]{The sharp error term in the prime number theorem for monotone Boolean functions}
+\author{Curated by Paata Ivanisvili}
+\date{13 December 2026}
+\subjclass[2020]{Primary 11N05; Secondary 11L20, 06E30, 42C10}
+\keywords{Primes, binary digits, monotone Boolean functions, Fourier--Walsh analysis, sieve, explicit formula}
+
+\begin{abstract}
+Let $N=2^n$, let $X$ be a uniform odd integer in $[0,N)$ and $P$ a uniform odd prime below $N$, both viewed through their binary digits. We show that the largest discrepancy $D_n=\max_A|\Pr(P\in A)-\Pr(X\in A)|$ over monotone sets $A$ satisfies $(\sqrt{2/\pi}-o(1))\,n^{-1/2}\le D_n\le C\,n^{-1/2}$. Equivalently, $\sum_{0<x<2^n}\Lambda(x)f(x)=2\sum_{x\text{ odd}}f(x)+O(2^nn^{-1/2})$ for every monotone $f\colon\{0,1\}^n\to[0,1]$, with no density assumption; this removes the factor $(\log n)^3$ from the error recorded in the P299 sheet and identifies the constant in the lower bound. The proof splits the centered prime weight into finitely many major-arc pieces, which are bounded and almost orthogonal to monotone functions, and a remainder whose Walsh spectrum is exponentially small below a fixed proportion of the levels. A Walsh gap alone does not give the sharp rate, and we show this by an example; the extra input is a sieve bound for the prime weight pushed one digit up or down, weighted by the square of a low-degree Walsh polynomial. On the cube, the main step compares one-sided smoothings at two consecutive dyadic scales.
+\end{abstract}
+
+\maketitle
+
+\noindent\textbf{Status.} This is a new draft, recorded in the Bourgain problem collection on 13 December 2026. It has not yet been checked by the collection's hostile audit or blind reconstruction.
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The statement}
+As in the P299 sheet, an integer $0\le x<N=2^n$ is identified with its digit vector $(x_0,\dots,x_{n-1})\in\{0,1\}^n$, $x=\sum_jx_j2^j$, with leading zeros. A function on $\{0,1\}^n$ is \emph{monotone} if it does not decrease when a digit $0$ is changed to $1$; a set is monotone if its indicator is. Write $\Omega_n=\{1,3,\dots,N-1\}$, let $X$ be uniform on $\Omega_n$, let $P$ be uniform on the primes in $\Omega_n$, and put
+\[
+D_n=\max\big\{|\Pr(P\in A)-\Pr(X\in A)|:\ A\subseteq\Omega_n\ \text{monotone}\big\}.
+\]
+$\Lambda$ is the von Mangoldt function with $\Lambda(0)=0$, and $\E$ denotes the uniform average over $0\le x<N$.
+
+\begin{theorem}\label{thm:main}
+There is an absolute constant $C$ such that for all sufficiently large $n$
+\[
+\frac{\sqrt{2/\pi}-o(1)}{\sqrt n}\le D_n\le\frac{C}{\sqrt n}.
+\]
+The upper bound comes from the following estimate: for every monotone $f\colon\{0,1\}^n\to[0,1]$,
+\begin{equation}\label{eq:main}
+\Big|\E\big[(\Lambda(x)-2\cdot\one_{x\ \mathrm{odd}})f(x)\big]\Big|\le\frac{C}{\sqrt n}.
+\end{equation}
+\end{theorem}
+
+For $f$ vanishing on the even integers, \eqref{eq:main} reads $|\sum_{0<x<2^n}\Lambda(x)f(x)-2^{n+1}\mu(f)|\le C2^nn^{-1/2}$ with $\mu(f)=2^{-n}\sum_xf(x)$, the normalization of the P299 sheet. No lower bound on $\mu(f)$ is required.
+
+\subsection{Background}
+Bourgain \cite{B14} proved the lower half of the asymptotic formula for monotone $f$ of positive density and left the two-sided formula open. The P299 sheet \cite{P299} records a two-sided error $O(n^{-1/2}(\log n)^3)$, together with an elementary example with error larger than $2^n/(10\sqrt n)$ in the normalization above; that result passed the collection's audit. Theorem~\ref{thm:main} removes the logarithmic factors and identifies the constant in the lower bound. The proof below does not use the earlier two-sided estimate or the low-degree Walsh bound recorded there. The one-sided random restrictions of the earlier manuscript \cite{AM} motivated Proposition~\ref{prop:twoscale}.
+
+\subsection{Plan of the proof}
+Put $R=2\cdot\one_{\mathrm{odd}}$. The centered weight $\Lambda-R$ is replaced, at negligible cost, by a function $G$ supported on $[H,N)$ with $R+G\ge0$. We split $G=L+U$ (Section~\ref{sec:frequencies}), where $L$ collects the additive Fourier coefficients of $G$ near rationals $a/q$ with odd $q$ whose binary expansions are not too irregular. Three facts are then proved.
+\begin{itemize}
+\item $L$ is bounded and $|\E LF|\ll n^{-1/2}$ for monotone $F$ (Lemma~\ref{lem:L}).
+\item $U$ has exponentially small Walsh mass in the levels $|S|\le\eta n$ (Lemma~\ref{lem:Uwalsh}).
+\item After pushing the prime weight $g=R+G$ one digit up or down, its products with low-degree Walsh polynomials obey an $L^2$ bound (Lemma~\ref{lem:sieve}).
+\end{itemize}
+Proposition~\ref{prop:twoscale} turns the last two facts into $|\E(\mathcal{T}U)f|\ll n^{-1/2}$ for the pushed remainder, and positivity undoes the push (Section~\ref{sec:proof}). The middle fact alone is not enough: Section~\ref{sec:gap} gives densities of size $O(n)$ with an exact Walsh gap and discrepancy of order $(\log n)/\sqrt n$.
+
+\subsection{Conventions}
+Norms on the cube are taken with respect to the uniform probability, and $\langle u,v\rangle=\E uv$. For $S\subseteq\{0,\dots,n-1\}$, $w_S(x)=\prod_{j\in S}(1-2x_j)$ and $\hat u(S)=\E[uw_S]$; $\Pi_d$ is the orthogonal projection onto $\mathrm{span}\{w_S:|S|\le d\}$, and the degree of $u$ is the largest $|S|$ with $\hat u(S)\ne0$. We write $e(t)=e^{2\pi it}$ and $\nT t$ for the distance from $t$ to $\Z$; on $\Z/N\Z$ we use $\tilde u(\alpha)=\E_xu(x)e(-\alpha x)$ for $\alpha\in N^{-1}\Z/\Z$, so that $\E u\bar v=\sum_\alpha\tilde u(\alpha)\overline{\tilde v(\alpha)}$. $h_2(v)=-v\log_2v-(1-v)\log_2(1-v)$ is the binary entropy, and $|x|$ is the number of digits $1$ of $x$. Implicit constants are absolute once the fixed parameters $\kappa,\eta,\kappa_1$ below have been chosen.
+
+\section{Monotone smoothing at two dyadic scales}\label{sec:twoscale}
+
+For $0\le\tau\le1/2$ and a function $f$ on the cube let $\Pu_\tau f(x)$ be the expected value of $f$ after each digit of $x$ has independently been set to $1$ with probability $\tau$ (and left alone otherwise), and define $\Pd_\tau f$ in the same way with digits set to $0$. For $1/4\le u\le3/4$, $\E_u$ denotes expectation under the product measure in which each digit equals $1$ with probability $u$.
+
+\begin{lemma}\label{lem:smooth}
+Let $f\colon\{0,1\}^n\to\{0,1\}$ be monotone, $d\ge1$ and $0\le\tau\le1/2$. Then
+\begin{enumerate}
+\item[(a)] $\sum_i\E_u\big[f|_{x_i=1}-f|_{x_i=0}\big]\ll\sqrt n$ uniformly for $u\in[1/4,3/4]$;
+\item[(b)] $0\le\Delta_\tau:=\Pu_\tau f-\Pd_\tau f\le1$, $\ f=\Pd_\tau f+\Delta_\tau f$, and $\|\Delta_\tau\|_2^2\le\E\Delta_\tau\ll\tau\sqrt n$;
+\item[(c)] $\|(I-\Pi_d)\Pu_\tau f\|_2+\|(I-\Pi_d)\Pd_\tau f\|_2\ll(n^{1/2}/(d+1))^{1/2}e^{-\tau d}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Since $f|_{x_i=1}-f|_{x_i=0}\in\{0,1\}$ and $\E_u[f\cdot(x_i-u)]=u(1-u)\E_u[f|_{x_i=1}-f|_{x_i=0}]$, the sum equals $\Cov_u(f,|x|)/(u(1-u))\le\frac12\sqrt{nu(1-u)}/(u(1-u))\ll\sqrt n$.
+
+(b) Monotonicity gives $\Pd_\tau f\le f\le\Pu_\tau f$. If $f(x)=1$, moving digits up keeps the value $1$, so $\Pu_\tau f(x)=1$ and $\Pd_\tau f+\Delta_\tau f=\Pu_\tau f=1$; if $f(x)=0$ then $\Pd_\tau f(x)=0$ and both sides vanish. For uniform $x$ the output of $\Pu_\tau$ is distributed according to $\E_{(1+\tau)/2}$ and that of $\Pd_\tau$ according to $\E_{(1-\tau)/2}$, so by (a)
+\[
+\E\Delta_\tau=\E_{(1+\tau)/2}f-\E_{(1-\tau)/2}f=\int_{(1-\tau)/2}^{(1+\tau)/2}\frac{d}{du}\E_uf\,du\ll\tau\sqrt n,
+\]
+because $\frac{d}{du}\E_uf=\sum_i\E_u[f|_{x_i=1}-f|_{x_i=0}]$. As $0\le\Delta_\tau\le1$, $\|\Delta_\tau\|_2^2\le\E\Delta_\tau$.
+
+(c) Consider $\Pu_\tau$ and put $u=(1+\tau)/2$. Expand $f=\sum_S\hat f_u(S)\phi_S$ in the orthonormal basis $\phi_S(y)=\prod_{i\in S}(y_i-u)/\sqrt{u(1-u)}$ of $L^2(\E_u)$. The standard identity $\sum_S|S|\hat f_u(S)^2=u(1-u)\sum_i\E_u[(f|_{x_i=1}-f|_{x_i=0})^2]$, together with (a) and the fact that the increments are $0$ or $1$, gives $\sum_S|S|\hat f_u(S)^2\ll\sqrt n$. Given the input $x$, the output digits are independent and the conditional mean of $(y_i-u)/\sqrt{u(1-u)}$ is $-r\,(1-2x_i)$ with $r=\sqrt{(1-\tau)/(1+\tau)}$. Hence $\Pu_\tau f=\sum_S(-r)^{|S|}\hat f_u(S)w_S$ is the uniform Walsh expansion of $\Pu_\tau f$, and $r\le e^{-\tau}$ because $\tfrac12\log\frac{1+\tau}{1-\tau}\ge\tau$. Therefore
+\[
+\|(I-\Pi_d)\Pu_\tau f\|_2^2=\sum_{|S|>d}r^{2|S|}\hat f_u(S)^2\le\frac{e^{-2\tau d}}{d+1}\sum_S|S|\hat f_u(S)^2\ll\frac{\sqrt n}{d+1}e^{-2\tau d}.
+\]
+The operator $\Pd_\tau$ is treated in the same way with $u=(1-\tau)/2$.
+\end{proof}
+
+\begin{proposition}\label{prop:twoscale}
+Fix $0<\kappa<1/2$, $C_0\ge1$ and $c_0>0$, and let $d=\lfloor\kappa n\rfloor$. Let $h$ be a real function on $\{0,1\}^n$ such that for every real $p$ of degree at most $d$
+\begin{equation}\label{eq:hyp}
+\|hp\|_2\le C_0\|p\|_2\qquad\text{and}\qquad\|\Pi_d(hp)\|_2\le C_0e^{-c_0n}\|p\|_2.
+\end{equation}
+Then $|\E hf|\ll_{\kappa,C_0,c_0}n^{-1/2}$ for every monotone $f\colon\{0,1\}^n\to\{0,1\}$.
+\end{proposition}
+
+\begin{proof}
+For integers $0\le t\le n/2$ write $\Delta_t,\Pu_t,\Pd_t$ for the objects of Lemma~\ref{lem:smooth} with $\tau=t/n$, and set $\pi_t=\Pi_d\Delta_t$. Since $\tau d\ge\kappa t-1/2$, Lemma~\ref{lem:smooth} gives
+\begin{equation}\label{eq:pit}
+\|\pi_t\|_2\le\|\Delta_t\|_2\ll\sqrt t\,n^{-1/4},\qquad\|\pi_t\|_2\le1,\qquad\|\Delta_t-\pi_t\|_2+\|(I-\Pi_d)\Pd_tf\|_2\ll n^{-1/4}e^{-\kappa t}.
+\end{equation}
+
+\emph{Step 1: one comparison.} Let $p$ be real of degree at most $d$. By Lemma~\ref{lem:smooth}(b),
+\[
+\E hpf-\E hp\pi_tf=\E hp\,\Pd_tf+\E hp(\Delta_t-\pi_t)f.
+\]
+In the first term split $\Pd_tf=\Pi_d\Pd_tf+(I-\Pi_d)\Pd_tf$; the low part pairs with $\Pi_d(hp)$, and the high part and the second term are handled by Cauchy--Schwarz, $|f|\le1$, \eqref{eq:hyp} and \eqref{eq:pit}. Hence
+\begin{equation}\label{eq:onecomp}
+|\E hpf-\E hp\pi_tf|\ll\|p\|_2\big(n^{-1/4}e^{-\kappa t}+e^{-c_0n}\big).
+\end{equation}
+
+\emph{Step 2: two consecutive scales.} Put $a(t)=\E h\pi_tf$ and let $1\le t\le n/4$. Apply \eqref{eq:onecomp} at scale $t$ with $p=\pi_{2t}$ and at scale $2t$ with $p=\pi_t$. The first gives $a(2t)$ up to the error, minus $\E h\pi_{2t}\pi_tf$; the second gives $a(t)$ minus the same mixed term $\E h\pi_t\pi_{2t}f$. Subtracting, the mixed terms cancel, and by \eqref{eq:pit}
+\begin{equation}\label{eq:increment}
+|a(2t)-a(t)|\ll\sqrt t\,n^{-1/4}\cdot n^{-1/4}e^{-\kappa t}+e^{-c_0n}=n^{-1/2}\sqrt t\,e^{-\kappa t}+e^{-c_0n}.
+\end{equation}
+
+\emph{Step 3: the two ends.} At $t=1$, $f=\Pd_0f$ and the argument of Step~1 with $\Delta$ replaced by $0$ gives $|a(1)|=|\E h\pi_1f|\le\|\Pi_d(h\pi_1)\|_2+\|h\pi_1\|_2\|(I-\Pi_d)f\|_2\ll\|\pi_1\|_2(e^{-c_0n}+n^{-1/4})\ll n^{-1/2}$, using Lemma~\ref{lem:smooth}(c) with $\tau=0$. Let $T$ be the largest power of $2$ with $T\le n/2$, so $T>n/4$; \eqref{eq:onecomp} with $p=1$ and $t=T$ gives $|\E hf-a(T)|\ll n^{-1/4}e^{-\kappa n/4}+e^{-c_0n}$. Summing \eqref{eq:increment} over $t=1,2,4,\dots,T/2$ and using $\sum_{k\ge0}2^{k/2}e^{-\kappa2^k}<\infty$ gives $|\E hf|\ll n^{-1/2}$.
+\end{proof}
+
+\begin{remark}
+A single smoothing at scale $t\asymp\log n$ would cost $\|\Delta_t\|_2\asymp(\log n)^{1/2}n^{-1/4}$, which is where logarithmic losses enter. Comparing consecutive scales replaces this by the summable increments \eqref{eq:increment}.
+\end{remark}
+
+\section{Prime sums with the outer digits fixed}\label{sec:atoms}
+
+Let $\vartheta(x)=\log x$ if $x$ is an odd prime and $\vartheta(x)=0$ otherwise. Fix
+\[
+b=\lfloor n/1000\rfloor,\qquad B=2^b,\qquad H=N/B^4,\qquad G=\one_{[H,N)}\,(\vartheta-R),\qquad g=R+G\ge0.
+\]
+Replacing $\Lambda-R$ by $G$ changes $\E[(\cdot)f]$ by at most $\E|\Lambda-R-G|\ll nB^{-4}+n^2N^{-1/2}$ for $|f|\le1$: the difference is supported on $[0,H)$, the prime $2$ and the prime powers $p^k$ with $k\ge2$.
+
+Let $\cE$ be the $\sigma$-algebra generated by the lowest $b$ digits and the highest $4b$ digits. Its atoms are the sets $\{x\in[jH,(j+1)H):x\equiv u\bmod B\}$, each with $H/B$ points; the remaining $n-5b$ \emph{middle} digits are uniform and independent given $\cE$.
+
+\begin{lemma}\label{lem:atoms}
+Let $q\le B$ be odd and $a$ coprime to $q$ (with $a=0$ when $q=1$). Then
+\[
+\big\|\E[G(x)e(-ax/q)\mid\cE]\big\|_\infty\ll\begin{cases}\exp(-cn^{1/5}),&q=1,\\ q^{-1/3},&q>1.\end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+On $[0,H)$ we have $G=0$, and $G$ vanishes at even integers, so consider an atom with odd $u$ in a block $(y-H,y]$, $y=(j+1)H$, $j\ge1$ (the endpoints are even, so half-open conventions do not matter); then $H\le y-H<y\le N$. Put $M=Bq$ and $Y=B^{12}$, so $MY\le B^{14}$.
+
+We use two classical inputs for Dirichlet $L$-functions modulo $M$, in the forms recorded by Thorner and Zaman \cite[Theorem~2.1 and \S3--4]{TZ}. First, a log-free zero-density estimate: for $0\le\sigma\le1$ the number of nontrivial zeros $\rho=\beta+i\gamma$, over all characters modulo $M$ and counted with multiplicity, with $\beta\ge\sigma$ and $|\gamma|\le Y$, is $\ll(MY)^{3(1-\sigma)}$. Second, the truncated explicit formula: subtracting it at $y$ and $y-H$ (the same truncation height $Y$ at both points, so the contributions of the low-lying zeros and the constant terms cancel), for every unit $v$ modulo $M$,
+\begin{equation}\label{eq:explicit}
+\sum_{\substack{y-H<p\le y\\ p\equiv v\ (M)}}\log p=\frac{H}{\varphi(M)}-\frac1{\varphi(M)}\sum_{\chi\bmod M}\bar\chi(v)\sum_{\substack{\rho:\,L(\rho,\chi)=0\\|\gamma|\le Y}}\int_{y-H}^{y}t^{\rho-1}\,dt+O\Big(\frac{Nn^2}{Y}+\sqrt N\,n^2\Big),
+\end{equation}
+where a possible exceptional zero is included in the sum and the error term is stated in a deliberately weak form. Each integral has modulus at most $H\cdot(y-H)^{\beta-1}\le H\cdot H^{\beta-1}$.
+
+\emph{The zero sum.} Group the zeros according to $k\le(1-\beta)\log H<k+1$. The zero-density estimate with $\sigma=\max(0,1-(k+1)/\log H)$ bounds the number in group $k$ by $(MY)^{3(k+1)/\log H}\le e^{(k+1)/4}$, because $3\log(MY)\le42\,b\log2\le\frac14\log H$ (recall $\log_2H=n-4b\ge996b$). Hence, for every $k_0\ge0$,
+\begin{equation}\label{eq:zerosum}
+\sum_{\substack{\rho\\ (1-\beta)\log H\ge k_0}}H^{\beta-1}\ll\sum_{k\ge k_0}e^{-k+(k+1)/4}\ll e^{-3k_0/4},
+\end{equation}
+where the sum runs over the zeros of all characters modulo $M$ with $|\gamma|\le Y$.
+
+\emph{The case $q=1$.} Here $M=B$ is a power of $2$. Iwaniec's zero-free region for moduli with bounded radical \cite[(3.1)]{TZ} gives $1-\beta\gg(n\log n)^{-3/4}$ for all these zeros, and there is no exceptional zero for large $B$, since every real character modulo a power of $2$ has conductor at most $8$. Thus \eqref{eq:zerosum} applies with $k_0\gg n^{1/4}(\log n)^{-3/4}$ and the zero sum is $O(e^{-cn^{1/5}})$. The main term of \eqref{eq:explicit}, multiplied by $B/H$ (the reciprocal of the size of the atom), equals $B/\varphi(B)=2$, which is the value of $R$ on the atom. The error term contributes $\frac BH(\frac{Nn^2}{Y}+\sqrt Nn^2)\ll n^2(B^{-7}+B^5N^{-1/2})$.
+
+\emph{The case $q>1$.} All primes in the block exceed $H>q$, so they are units modulo $M$. The units $v$ modulo $M$ with $v\equiv u\bmod B$ correspond, by the Chinese remainder theorem, to the units $w$ modulo $q$, with $e(-av/q)=e(-aw/q)$. Multiply \eqref{eq:explicit} by $e(-av/q)$ and sum over these $v$. Writing $\chi=\chi_B\chi_q$, each character contributes the factor $\bar\chi_B(u)\sum_{w}\bar\chi_q(w)e(-aw/q)$, the sum over units $w$ modulo $q$, and this has modulus at most $\sqrt q$. Indeed, as a function of the unit $a$ its modulus does not depend on $a$, and by Parseval the squares of its moduli over all $a\bmod q$ add up to $q\varphi(q)$; this covers the principal character too. By \eqref{eq:zerosum} with $k_0=0$, after multiplication by $B/H$ the main term and the zero terms together are
+\[
+\ll\frac BH\cdot\frac{\sqrt q}{\varphi(M)}\Big(H+\sum_\rho H\cdot H^{\beta-1}\Big)\ll\frac{\sqrt q}{\varphi(q)}\ll q^{-1/3},
+\]
+using $\varphi(B)=B/2$ and the elementary bound $\varphi(q)\gg q^{5/6}$ (since $1-1/p\ge p^{-1/6}$ for all but finitely many primes $p$). The error terms of the at most $q$ summands contribute $\frac{Bq}{H}(\frac{Nn^2}{Y}+\sqrt Nn^2)\ll n^2(B^{-6}+B^6N^{-1/2})$. Finally, the average of $R(x)e(-ax/q)=2e(-ax/q)$ over the atom is $O(qB/H)$: on the atom $x=u+Bk$, and the sum over $k$ runs through complete periods of length $q$ (since $\gcd(aB,q)=1$) except for at most $q$ terms.
+\end{proof}
+
+\section{Retained rational frequencies}\label{sec:frequencies}
+
+Put $\delta=10^{-4}$. For $\alpha\in\T$ let $t(\alpha)=\#\{0\le j<n:\ \nT{2^j\alpha}\ge1/8\}$. A reduced fraction $a/q\in[0,1)$ with odd $q\le B$ is \emph{retained} if
+\begin{equation}\label{eq:retain}
+\#\{b\le j<n-2b:\ \nT{2^ja/q}\ge1/4\}\le\delta n.
+\end{equation}
+Let $\cR$ be the set of retained fractions; $0/1\in\cR$, and $\cR$ is symmetric under $a/q\mapsto(q-a)/q$.
+
+\begin{lemma}\label{lem:count}
+For $1\le s\le b$ the number of $a/q\in\cR$ with $2^{s-1}<q\le2^s$ is $O(2^{s/8})$. Consequently $\sum_{a/q\in\cR}q^{-\gamma}<\infty$ uniformly in $n$ for each $\gamma>1/8$, and $|\cR|\ll B^{1/8}$.
+\end{lemma}
+
+\begin{proof}
+Let $0.d_1d_2d_3\ldots$ be the binary expansion of $a/q$ (it does not terminate when $q>1$). Since $2^ja/q\equiv0.d_{j+1}d_{j+2}\ldots$, a change $d_{j+1}\ne d_{j+2}$ forces $\nT{2^ja/q}\ge1/4$. Split the digits $d_{b+1},\dots,d_{n-2b}$ into consecutive blocks of length $l=2s+2$, discarding an incomplete last block; there are $K$ full blocks with $Kl>n/2$. For a retained fraction, \eqref{eq:retain} bounds the number of changes inside full blocks by $\delta n<2\delta Kl$, so at least $K/2$ of the blocks contain at most $4\delta l$ changes; call them \emph{good}.
+
+Fix a block, beginning with the digit $d_{j+1}$. For two distinct fractions $a/q,a'/q'$ with denominators in $(2^{s-1},2^s]$, the points $2^ja/q$ and $2^ja'/q'$ are distinct modulo $1$ (both denominators are odd) and hence at distance at least $1/(qq')\ge2^{-2s}>2^{-l}$. So the word $d_{j+1}\cdots d_{j+l}$ determines the fraction. The number of binary words of length $l$ with at most $4\delta l$ changes is
+\[
+2\sum_{i\le4\delta l}\binom{l-1}{i}\le2^{1+lh_2(4\delta)}\ll2^{s/8},
+\]
+since $h_2(4\delta)<1/16$. Counting pairs (fraction, good block) in two ways gives at most $4\cdot2^{lh_2(4\delta)}$ fractions. The remaining assertions follow by summing over $s$.
+\end{proof}
+
+\subsection*{The cutoff}
+For $a/q\in\cR$ let $\theta_{a/q}$ be the point of $N^{-1}\Z/\Z$ nearest to $a/q$; it is unique, because $Na/q$ is never a half-integer, and $\theta_{(q-a)/q}=-\theta_{a/q}$. Let
+\[
+\fm(k)=2\Big(1-\frac{|k|}{4B}\Big)_+-\Big(1-\frac{|k|}{2B}\Big)_+,
+\]
+so $0\le\fm\le1$, $\fm(k)=1$ for $|k|\le2B$ and $\fm(k)=0$ for $|k|\ge4B$. Define $L_{a/q}$ by
+\[
+\tilde L_{a/q}(\alpha)=\fm(k)\tilde G(\alpha)\ \ \text{if }\alpha=\theta_{a/q}+\tfrac jB+\tfrac kN\text{ with }0\le j<B,\ |k|<4B,\qquad\tilde L_{a/q}(\alpha)=0\ \text{otherwise}.
+\]
+The centres $a/q+j/B$ are distinct modulo $1$ (decompose a rational with denominator $qB$ into its odd and dyadic parts) and pairwise at least $B^{-3}$ apart, which is much more than $8B/N$; so the supports are disjoint. Put
+\[
+L=\sum_{a/q\in\cR}L_{a/q},\qquad U=G-L.
+\]
+Both are real by the symmetry of $\cR$ and of $\theta$. Since $\tilde U=(1-\sum\fm)\tilde G$ pointwise with a factor in $[0,1]$, we have $\|U\|_2\le\|G\|_2\ll n$ and $|\tilde U|\le|\tilde G|$. Moreover $\tilde U$ vanishes on
+\begin{equation}\label{eq:arcs}
+\mathfrak M=\big\{\alpha:\ \nT{\alpha-a/q-j/B}\le B/N\ \text{for some }a/q\in\cR,\ 0\le j<B\big\},
+\end{equation}
+because there $|k|\le B+1\le2B$.
+
+\begin{lemma}\label{lem:minor}
+If $\alpha\notin\mathfrak M$ and $t(\alpha)\le\delta n$, then $|\tilde G(\alpha)|\ll n^4B^{-1/2}$.
+\end{lemma}
+
+\begin{proof}
+By Dirichlet's theorem there is a reduced $v/r$ with $1\le r\le N/B$ and $\nT{\alpha-v/r}\le B/(rN)$. Suppose $r<B$. Write $r=2^eq$ with $q$ odd; then $2^e<B$ and $v/r\equiv a/q+i/B\pmod1$ for some reduced $a/q$ with $q\le B$ and an integer $i$. For $b\le j<n-2b$ the term $2^ji/B$ is an integer and $\nT{2^j(\alpha-a/q-i/B)}\le2^{n-2b}B/N=B^{-1}$, so $\nT{2^ja/q}\ge1/4$ implies $\nT{2^j\alpha}\ge1/8$. Thus \eqref{eq:retain} follows from $t(\alpha)\le\delta n$, $a/q\in\cR$, and $\alpha\in\mathfrak M$, a contradiction.
+
+Hence $B\le r\le N/B$ and $\nT{\alpha-v/r}\le r^{-2}$. Vinogradov's estimate in Vaughan's form \cite[Theorem~3.1]{V} gives
+\[
+\frac1N\Big|\sum_{n'\le N}\Lambda(n')e(-\alpha n')\Big|\ll n^4\big(r^{-1/2}+N^{-1/5}+(r/N)^{1/2}\big)\ll n^4B^{-1/2}.
+\]
+Passing from $\Lambda$ to $\vartheta$ (removing $2$ and the prime powers) costs $O(nN^{-1/2})$, removing $[0,H)$ costs $O(nB^{-4})$, and $\tilde R$ is supported on $\{0,1/2\}\subseteq\mathfrak M$.
+\end{proof}
+
+\section{The low-level Walsh spectrum of the remainder}\label{sec:walsh}
+
+\begin{lemma}\label{lem:Uwalsh}
+There are absolute constants $\eta,c>0$ such that $\sum_{|S|\le\eta n}\hat U(S)^2\ll e^{-cn}$.
+\end{lemma}
+
+\begin{proof}
+Since the digits of a uniform $x\in[0,N)$ are independent,
+\begin{equation}\label{eq:product}
+|\tilde w_S(\alpha)|=\prod_{j\in S}|\sin(\pi2^j\alpha)|\prod_{j\notin S}|\cos(\pi2^j\alpha)|\qquad(\alpha\in\T).
+\end{equation}
+\emph{An $\ell^1$ bound.} We claim that for $|S|=k$
+\begin{equation}\label{eq:l1}
+\sum_{\alpha\in N^{-1}\Z/\Z}|\tilde w_S(\alpha)|\le M_k:=2^k\Big(\frac{C(n+1)}{k+1}\Big)^{k+1}.
+\end{equation}
+The points $\alpha$ are the $n$-fold preimages of $0$ under $y\mapsto2y$ on $\T$, and the product \eqref{eq:product} can be summed one run of digits at a time with transfer operators. For a run of $l$ consecutive cosine factors, $\prod_{j<l}\cos(\pi2^jz)=\sin(\pi2^lz)/(2^l\sin\pi z)$, so for $y\in[0,1)$
+\[
+\sum_{2^lz\equiv y}\ \prod_{j<l}|\cos(\pi2^jz)|=\sum_{r=0}^{2^l-1}\frac{|\sin\pi y|}{2^l|\sin(\pi(y+r)/2^l)|}\le C(l+1),
+\]
+using $|\sin\pi v|\ge2\nT v$ (the two terms nearest to the singularity are at most $1$, the others form a harmonic sum). A sine factor contributes at most $2$, since it has two preimages and the factor is at most $1$. The $k$ sine factors split the remaining $n-k$ digits into $k+1$ runs of lengths $l_0,\dots,l_k$, and $\prod(C(l_i+1))\le(C(n+1)/(k+1))^{k+1}$ by the arithmetic--geometric mean inequality.
+
+\emph{Splitting the frequencies.} Let $k\le\eta n$ with $\eta<\delta/2$. If $t(\alpha)>\delta n$, at least $\delta n-k\ge\delta n/2$ of the factors in \eqref{eq:product} are cosines of points at distance $\ge1/8$ from $\Z$, so $|\tilde w_S(\alpha)|\le\cos(\pi/8)^{\delta n/2}=e^{-c_1n}$ with $c_1=-\frac\delta2\log\cos(\pi/8)$. If $t(\alpha)\le\delta n$, then either $\alpha\in\mathfrak M$ and $\tilde U(\alpha)=0$, or $|\tilde U(\alpha)|\le|\tilde G(\alpha)|\ll n^4B^{-1/2}$ by Lemma~\ref{lem:minor}. By Parseval and Cauchy--Schwarz,
+\[
+|\hat U(S)|\le\sum_\alpha|\tilde U(\alpha)||\tilde w_S(\alpha)|\ll n^4B^{-1/2}M_k+\|U\|_2\big(e^{-c_1n}M_k\big)^{1/2}.
+\]
+For $k\le\eta n$ both $M_k$ and the number of sets $S$ with $|S|\le\eta n$ are at most $\exp(C'\eta\log(e/\eta)\,n)$ for large $n$. Since $B^{-1/2}=2^{-b/2}$ and $\|U\|_2\ll n$, choosing $\eta$ small in terms of $c_1$ and $\log2/2000$ proves the lemma.
+\end{proof}
+
+\section{Retained frequencies against monotone functions}\label{sec:major}
+
+\begin{lemma}\label{lem:phase}
+Let $Y_1,\dots,Y_r$ be independent uniform bits, $F$ a monotone function of $Y$ with values in $[0,1]$, and $\theta_1,\dots,\theta_r$ real. If $\nT{\theta_i}\ge1/4$ for all $i$ in a set $J$ with $|J|=m\ge1$, then
+\[
+\Big|\E\Big[F(Y)\,e\Big(\sum_i\theta_iY_i\Big)\Big]\Big|\ll m^{-1/2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Conditioning on $(Y_i)_{i\notin J}$ turns $e(\sum_{i\notin J}\theta_iY_i)$ into a unimodular constant and leaves $F$ monotone in $(Y_i)_{i\in J}$; so we may assume $J=\{1,\dots,r\}$, $r=m$. Let $I_i=\E[F|_{Y_i=1}-F|_{Y_i=0}]\ge0$. Then $\sum_iI_i=2\E[(F-\E F)\sum_i(2Y_i-1)]\le2\|F-\E F\|_2\sqrt m\le\sqrt m$.
+
+Integrating out one bit $Y_i$ with its phase gives
+\[
+\tfrac12\big(F|_{Y_i=0}+e(\theta_i)F|_{Y_i=1}\big)=\tfrac{1+e(\theta_i)}{2}\cdot\tfrac{F|_{Y_i=0}+F|_{Y_i=1}}{2}+\tfrac{e(\theta_i)-1}{4}\big(F|_{Y_i=1}-F|_{Y_i=0}\big).
+\]
+Here $|1+e(\theta_i)|/2=|\cos\pi\theta_i|\le2^{-1/2}$. The second term is nonnegative up to the constant factor of modulus at most $1/2$, so after averaging over the other bits, with their phases, it contributes at most $I_i/2$. The function $\frac12(F|_{Y_i=0}+F|_{Y_i=1})$ is again monotone with values in $[0,1]$ and has the same averaged increments $I_{i'}$ in the remaining coordinates. Integrating out the bits in the order $i_1,\dots,i_m$ therefore gives the bound $2^{-m/2}+\frac12\sum_{l=1}^m2^{-(l-1)/2}I_{i_l}$. Averaging this over a uniformly random order, every coordinate occupies each position with probability $1/m$, so the bound becomes $2^{-m/2}+\frac1{2m}\sum_iI_i\sum_{l\ge0}2^{-l/2}\ll m^{-1/2}$.
+\end{proof}
+
+\begin{lemma}\label{lem:L}
+$\|L\|_\infty\ll1$, and $|\E LF|\ll n^{-1/2}$ for every monotone $F\colon\{0,1\}^n\to[0,1]$.
+\end{lemma}
+
+\begin{proof}
+Fix $a/q\in\cR$, write $V=L_{a/q}$ and let $\mathcal M_{a/q}$ be the Fourier multiplier with $V=\mathcal M_{a/q}G$. It is convolution (with respect to the uniform probability on $\Z/N\Z$) with the kernel
+\[
+K(x)=e(\theta_{a/q}x)\,B\,\one_{B\mid x}\,\big(2K_{4B}(x/N)-K_{2B}(x/N)\big),\qquad K_D(t)=\frac1D\Big|\sum_{j=0}^{D-1}e(jt)\Big|^2,
+\]
+as one checks by summing the geometric series in $j$ and recognizing the Fej\'er kernels in $k$. Since $4B<N/B$, the average of $BK_D(x/N)\one_{B\mid x}$ over $x$ equals $1$ for $D\in\{2B,4B\}$, so $\|\mathcal M_{a/q}\|_{\infty\to\infty}\le\E|K|\le3$.
+
+Put $W=\E[G(x)e(-ax/q)\mid\cE]$. We claim
+\begin{equation}\label{eq:VW}
+\big\|V-\mathcal M_{a/q}\big(e(a\cdot/q)W\big)\big\|_\infty\ll n/B.
+\end{equation}
+Every frequency in the support of the multiplier has the form $\alpha=a/q+j/B+\beta$ with $\beta=\theta_{a/q}-a/q+k/N$, $|\beta|\le5B/N$. In the Fourier coefficients of $G$ and of $e(a\cdot/q)W$ at $\alpha$, replace $e(-\beta x)$ by $e(-\beta H\lfloor x/H\rfloor)$; this costs $O(|\beta|H\,\|G\|_\infty)=O(nB^{-3})$ for each coefficient. After the replacement the two coefficients coincide, because $e(-jx/B)$ and $e(-\beta H\lfloor x/H\rfloor)$ are $\cE$-measurable and we may condition on $\cE$. There are $O(B^2)$ coefficients, which gives \eqref{eq:VW}.
+
+Thus $\|V\|_\infty\le3\|W\|_\infty+O(n/B)$. For $q=1$ this is $O(e^{-cn^{1/5}})$ by Lemma~\ref{lem:atoms}, and for $q>1$ it is $O(q^{-1/3})$; by Lemma~\ref{lem:count} these bounds are summable over $\cR$, and $|\cR|\,n/B\ll nB^{-7/8}$. This proves $\|L\|_\infty\ll1$, and the term $q=1$ also satisfies $|\E VF|\le\|V\|_\infty\ll n^{-1/2}$.
+
+Let $q>1$. Making the same replacement of $e(\beta x)$ by $e(\beta H\lfloor x/H\rfloor)$ in the Fourier inversion formula for $V$ gives
+\[
+V(x)=e(ax/q)Z(x)+O(n/B),\qquad Z\ \ \cE\text{-measurable},\qquad\|Z\|_\infty\le\|V\|_\infty+O(n/B)\ll q^{-1/3}.
+\]
+Condition on $\cE$. Then $Z$ is constant, $F$ is a monotone function of the middle digits $x_i$, $b\le i<n-4b$, and $e(ax/q)$ equals a unimodular constant times $e(\sum_i(2^ia/q)x_i)$. For every $i$, $\nT{2^ia/q}\ge1/q$ (as $q>1$ is odd and $\gcd(a,q)=1$), and the distance doubles at each step while it is below $1/4$; hence every run of $\lceil\log_2q\rceil+1$ consecutive middle positions contains an $i$ with $\nT{2^ia/q}\ge1/4$. Lemma~\ref{lem:phase} applies with $m\gg n/\log(2q)$, and
+\[
+|\E VF|\ll q^{-1/3}\sqrt{\log(2q)/n}+n/B.
+\]
+By Lemma~\ref{lem:count}, $\sum_{a/q\in\cR}q^{-1/3}\sqrt{\log(2q)}\ll\sum_{s\ge1}2^{s/8-(s-1)/3}\sqrt{s+1}<\infty$, and $|\cR|\,n/B$ is negligible. Summing over $\cR$ gives $|\E LF|\ll n^{-1/2}$.
+\end{proof}
+
+\section{A sieve weighted by the square of a Walsh polynomial}\label{sec:sieve}
+
+Let $x^{(i)}$ be $x$ with the digit $x_i$ changed. Define
+\[
+\Tu v(x)=\frac2n\sum_{i:\,x_i=1}v(x^{(i)}),\qquad\Td v(x)=\frac2n\sum_{i:\,x_i=0}v(x^{(i)}).
+\]
+$\Tu$ moves the mass at each point to its upper neighbours and $\Td$ to its lower neighbours, each with weight $2/n$; the total mass is not exactly preserved. We have $\|\Tu v\|_\infty,\|\Td v\|_\infty\le2\|v\|_\infty$, $\|\Tu\|_{2\to2},\|\Td\|_{2\to2}\le2$, $\Tu^*=\Td$, and $\Tu,\Td$ raise the degree by at most one (changing a digit multiplies $w_S$ by $\pm1$, and $\one_{x_i=1}=\frac12(1-w_{\{i\}})$).
+
+\begin{lemma}\label{lem:sieve}
+There is an absolute $\kappa_1>0$ such that $\|(\Tu g)p\|_2+\|(\Td g)p\|_2\ll\|p\|_2$ for every real $p$ of degree at most $\kappa_1n$, where $g=R+G$.
+\end{lemma}
+
+\begin{proof}
+On $[0,H)$ we have $g=R\le2$, and on $[H,N)$, $g=\vartheta\le(\log N)\one_{\text{prime}\ge H}$. Dropping the conditions on $x_i$, it suffices to show
+\begin{equation}\label{eq:pairs}
+\E\Big[p(x)^2\Big(\sum_{i=0}^{n-1}\one\{x+a_i\text{ is a prime}\ge H\}\Big)^2\Big]\ll\|p\|_2^2,
+\end{equation}
+where either $a_i=-2^i$ for all $i$ (for $\Tu$) or $a_i=2^i$ for all $i$ (for $\Td$), because $(2\log N)/n=2\log2$. Expanding the square, \eqref{eq:pairs} follows from
+\begin{gather}
+\E\big[p^2\one\{x+a_i,\ x+a_j\text{ primes}\ge H\}\big]\ll\frac{\mathfrak S(|i-j|)}{n^2}\|p\|_2^2\quad(i\ne j),\label{eq:pairbound}\\
+\E\big[p^2\one\{x+a_i\text{ prime}\ge H\}\big]\ll\frac{\|p\|_2^2}{n},\notag
+\end{gather}
+where $\mathfrak S(k)=\prod_{\ell\mid2^k-1}(1+\frac1{\ell-2})$, together with $\sum_{k=1}^n\mathfrak S(k)\ll n$, proved at the end.
+
+\emph{A Selberg-type majorant.} Fix $i,j$ (possibly equal), let $Q(x)=(x+a_i)(x+a_j)$ and $z=2^{\lfloor b/10^4\rfloor}$, so $z^2\le B$ and $\log z\asymp n$. For odd primes $\ell\le z$ let $\varrho_\ell\in\{1,2\}$ be the number of roots of $Q$ modulo $\ell$, and put
+\[
+\lambda_\ell=\frac{\varrho_\ell}\ell,\qquad r_\ell=\frac{\lambda_\ell}{1-\lambda_\ell},\qquad u_\ell(x)=\frac{\lambda_\ell-\one_{\ell\mid Q(x)}}{1-\lambda_\ell}.
+\]
+Over a complete residue system modulo $\ell$, $u_\ell$ has mean $0$, second moment $r_\ell$ and first absolute moment $2\lambda_\ell$. Extend $r_d=\prod_{\ell\mid d}r_\ell$ and $u_d=\prod_{\ell\mid d}u_\ell$ to odd squarefree $d$ with prime factors at most $z$ ($r_1=u_1=1$), and let
+\[
+J=\sideset{}{^*}\sum_{d\le z}r_d,\qquad\nu(x)=J^{-2}\Big(\sideset{}{^*}\sum_{d\le z}u_d(x)\Big)^2\ge0,
+\]
+the stars restricting to odd squarefree $d$. If both $x+a_i$ and $x+a_j$ are primes $\ge H>z$, then no $\ell\le z$ divides $Q(x)$, so $u_d=r_d$ for all $d$ and $\nu(x)=1$. Hence the left sides of \eqref{eq:pairbound} are at most $\E p^2\nu$.
+
+\emph{Fourier coefficients of $\nu$.} $\nu$ is periodic modulo the product of the odd primes up to $z$, and $\nu(x)=\sum c(a/q)e(ax/q)$, the sum over reduced fractions with odd squarefree $q\le z^2$ (each product $u_du_{d'}$ has period dividing $\mathrm{lcm}(d,d')$). We claim
+\begin{equation}\label{eq:nucoef}
+c(0)=J^{-1},\qquad|c(a/q)|\le J^{-1}\prod_{\ell\mid q}(5r_\ell)\ll J^{-1}q^{-1/2}\quad(q>1).
+\end{equation}
+By the Chinese remainder theorem, the coefficient of $e(ax/q)$ in $u_du_{d'}$ factors over primes into local complete averages. For a prime $\ell\nmid q$ the local factor is $1$, $0$ or $r_\ell$ according as $\ell$ divides neither, exactly one, or both of $d,d'$; for $\ell\mid q$ it vanishes unless $\ell$ divides $d$ or $d'$. So only pairs $d=ed_1$, $d'=ed_2$ contribute, with $e$ coprime to $q$ and $d_1,d_2\mid q$, every prime of $q$ dividing $d_1d_2$. For $q=1$ this gives $\sum^*_{e\le z}r_e=J$. For $q>1$ bound each local factor at $\ell\mid q$ in absolute value by $2\lambda_\ell$, $2\lambda_\ell$ or $r_\ell$ for the three possible occurrences; summing over the occurrences gives at most $4\lambda_\ell+r_\ell\le5r_\ell$, and the sum over the common part $e$ is at most $\sum^*_{e\le z}r_e=J$, as $e\le z$ in every contributing pair. (The size restrictions $ed_1,ed_2\le z$ are dropped only for $d_1,d_2$.) Finally $5r_\ell\le10/(\ell-2)\le\ell^{-1/2}$ for all large $\ell$, which gives \eqref{eq:nucoef}.
+
+\emph{The weighted average.} We show
+\begin{equation}\label{eq:weighted}
+\E\,p^2\nu\ll J^{-1}\|p\|_2^2\qquad(\deg p\le\kappa_1n).
+\end{equation}
+The expansion of $\nu$ holds at every integer, so $\E p^2\nu=\sum c(a/q)\E[p^2e(ax/q)]$. For $a/q\in\cR$ use $|\E p^2e(ax/q)|\le\|p\|_2^2$; by \eqref{eq:nucoef} and Lemma~\ref{lem:count} these terms contribute $\ll J^{-1}\|p\|_2^2$. For $a/q\notin\cR$ we have $q\le z^2\le B$, so \eqref{eq:retain} fails, and \eqref{eq:product} (which holds for every real frequency) gives $|\E w_Se(ax/q)|\le2^{-(\delta n-|S|)/2}$. As $p^2$ has degree at most $2\kappa_1n$, at most $2^{nh_2(2\kappa_1)}$ Walsh coefficients, and each coefficient is at most $\|p\|_2^2$ in modulus,
+\[
+|\E p^2e(ax/q)|\le\|p\|_2^2\,2^{nh_2(2\kappa_1)-(\delta-2\kappa_1)n/2}\le2^{-\delta n/4}\|p\|_2^2
+\]
+for $\kappa_1$ small. There are at most $z^4\le2^{\delta n/8}$ such fractions and $|c(a/q)|\ll J^{-1}$, so these terms are negligible.
+
+\emph{Size of $J$.} Let $y=z^{\eps}$ with a small fixed $\eps>0$. Expand $\prod_{3\le\ell\le y}(1+r_\ell)=\sum_{d}r_d$ and normalize it into a probability distribution on $d$, under which $\ell$ divides $d$ independently with probability $\lambda_\ell$. Then $\E\log d=\sum_{\ell\le y}\lambda_\ell\log\ell\le2\sum_{\ell\le y}\frac{\log\ell}{\ell}\ll\log y\le\frac12\log z$ for $\eps$ small, by Chebyshev's estimate; by Markov's inequality at least half the mass lies on $d\le z$, so
+\[
+J\ge\frac12\prod_{3\le\ell\le y}\Big(1-\frac{\varrho_\ell}{\ell}\Big)^{-1}.
+\]
+If $i=j$, $\varrho_\ell=1$, and $\prod_{3\le\ell\le y}(1-1/\ell)^{-1}\gg\log y\gg n$, so $J^{-1}\ll1/n$. If $i\ne j$, then $\varrho_\ell=2$ unless $\ell\mid a_i-a_j=\pm2^{\min(i,j)}(2^{|i-j|}-1)$, i.e.\ unless $\ell\mid2^{|i-j|}-1$, in which case $\varrho_\ell=1$. Using $(1-2/\ell)^{-1}\ge(1-1/\ell)^{-2}$ and $(1-1/\ell)^{-1}=(1-1/\ell)^{-2}(1-1/\ell)$,
+\[
+J^{-1}\le2\prod_{\ell\le y}\Big(1-\frac1\ell\Big)^2\prod_{\ell\mid2^{|i-j|}-1}\Big(1+\frac1{\ell-1}\Big)\ll n^{-2}\mathfrak S(|i-j|).
+\]
+With \eqref{eq:weighted} this proves \eqref{eq:pairbound}.
+
+\emph{Average of $\mathfrak S$.} For odd squarefree $d$ let $o(d)$ be the multiplicative order of $2$ modulo $d$ ($o(1)=1$) and $a(d)=\prod_{\ell\mid d}(\ell-2)^{-1}$. Since $d\mid2^k-1$ if and only if $o(d)\mid k$,
+\[
+\sum_{k=1}^n\mathfrak S(k)=\sideset{}{^*}\sum_{d}a(d)\Big\lfloor\frac n{o(d)}\Big\rfloor\le n\,\sideset{}{^*}\sum_d\frac{a(d)}{o(d)}.
+\]
+Every $d$ with $o(d)\le t$ divides $D_t=\prod_{k\le t}(2^k-1)$, and $\log D_t\ll t^2$. The primes $\ell\mid D_t$ with $\ell>t^2$ number $O(t^2/\log t)$ and contribute a bounded factor to $\prod_{\ell\mid D_t}(1+\frac1{\ell-2})$, and the primes $\ell\le t^2$ contribute $O(\log t)$. Hence $\sum^*_{o(d)\le t}a(d)\ll\log(2t)$, and summing over dyadic ranges of $o(d)$ shows that $\sum^*_da(d)/o(d)$ converges. So $\sum_{k\le n}\mathfrak S(k)\ll n$, and \eqref{eq:pairs} follows: the diagonal contributes $n\cdot O(\|p\|_2^2/n)$ and the off-diagonal terms $n^{-2}\sum_{i\ne j}\mathfrak S(|i-j|)\|p\|_2^2\le2n^{-1}\sum_{k\le n}\mathfrak S(k)\|p\|_2^2\ll\|p\|_2^2$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+\subsection{The pushed remainder}
+Let $f$ be monotone and Boolean, and let $\mathcal T$ be $\Tu$ or $\Td$. We apply Proposition~\ref{prop:twoscale} to $h=\mathcal TU$, with $0<\kappa\le\kappa_1$ fixed below and $d=\lfloor\kappa n\rfloor$.
+
+\emph{First condition in \eqref{eq:hyp}.} Since $U=g-R-L$, Lemma~\ref{lem:sieve}, $\|\mathcal T(R+L)\|_\infty\le2\|R+L\|_\infty\ll1$ (Lemma~\ref{lem:L}) give $\|hp\|_2\ll\|p\|_2$.
+
+\emph{Second condition.} Let $\mathcal T'$ be the adjoint ($\Td$ if $\mathcal T=\Tu$ and conversely). For real $p,r$ of degree at most $d$, $pr$ has degree at most $2d$ and $\mathcal T'(pr)$ has degree at most $2d+1$, so
+\[
+|\langle hp,r\rangle|=|\langle U,\mathcal T'(pr)\rangle|\le\|\Pi_{2d+1}U\|_2\,\|\mathcal T'(pr)\|_2\le2\|\Pi_{2d+1}U\|_2\,\|p\|_\infty\|r\|_2.
+\]
+By Cauchy--Schwarz on the Walsh coefficients, $\|p\|_\infty\le2^{nh_2(\kappa)/2}\|p\|_2$. Choose $\kappa$ so small that $2d+1\le\eta n$ and $h_2(\kappa)\log2<c$, with $\eta,c$ from Lemma~\ref{lem:Uwalsh}; taking the supremum over $r$ gives $\|\Pi_d(hp)\|_2\ll e^{-c'n}\|p\|_2$. Proposition~\ref{prop:twoscale} now yields
+\begin{equation}\label{eq:TU}
+|\E(\mathcal TU)f|\ll n^{-1/2}.
+\end{equation}
+
+\subsection{Moving the push to $f$}
+For bounded $v$, $\E(\mathcal Tv)f=\E v\,\mathcal T'f$, and
+\[
+|\E(\mathcal Tv)f-\E vf|\le\|v\|_\infty\|\mathcal T'f-f\|_1\ll\|v\|_\infty n^{-1/2}.
+\]
+Indeed, $\Td f(x)-f(x)=\frac2n\sum_{i:x_i=0}(f(x^{(i)})-f(x))+(\frac{2(n-|x|)}{n}-1)f(x)$, similarly for $\Tu$. The first part has $L^1$ norm at most $\frac2n\sum_i\Pr(f(x^{(i)})\ne f(x))\ll n^{-1/2}$ by Lemma~\ref{lem:smooth}(a) at $u=1/2$, and the multiplicity factor satisfies $\E|2|x|/n-1|\le n^{-1/2}$. Applying this to $v=R+L$, and using Lemma~\ref{lem:L} and \eqref{eq:TU},
+\begin{equation}\label{eq:pushed}
+\E(\mathcal Tg)f=\E(\mathcal TR)f+\E(\mathcal TL)f+\E(\mathcal TU)f=\E Rf+O(n^{-1/2}).
+\end{equation}
+
+\subsection{Undoing the push by positivity}
+Let $\Theta(x)=2|x|/n-1$. We have $\E g=O(1)$ and $\E g\Theta^2\ll1/n$: the bounded part $R+L$ contributes $O(\E\Theta^2)=O(1/n)$, and $|\E U\Theta^2|\le\|\Pi_2U\|_2\|\Theta^2\|_2$ is exponentially small by Lemma~\ref{lem:Uwalsh}, since $\Theta^2$ has degree at most $2$. As $g\ge0$, Cauchy--Schwarz gives $\E g|\Theta|\ll n^{-1/2}$.
+
+Under $\Tu$ the mass $g(y)$ is sent with weight $2/n$ to each of the $n-|y|$ upper neighbours of $y$, where $f\ge f(y)$; under $\Td$ it is sent to the $|y|$ lower neighbours, where $f\le f(y)$. Since $g\ge0$,
+\[
+\E(\Td g)f\le\E g(1+\Theta)f,\qquad\E(\Tu g)f\ge\E g(1-\Theta)f.
+\]
+Together with \eqref{eq:pushed} and $\E g|\Theta|\ll n^{-1/2}$ this gives $\E Rf-O(n^{-1/2})\le\E gf\le\E Rf+O(n^{-1/2})$, that is, $|\E Gf|\ll n^{-1/2}$. Restoring $[0,H)$, the prime $2$ and the prime powers (Section~\ref{sec:atoms}) proves \eqref{eq:main} for monotone Boolean $f$, and the layer-cake formula $f=\int_0^1\one_{\{f\ge s\}}\,ds$ extends it to monotone $f$ with values in $[0,1]$.
+
+\subsection{Uniform primes}
+Let $A\subseteq\Omega_n$ be monotone and extend $\one_A$ by zero at the even integers; the extension is monotone on $\{0,1\}^n$. By \eqref{eq:main}, $N^{-1}\sum_{p\in A}\log p=\Pr(X\in A)+O(n^{-1/2})$, the sum over odd primes. Replacing $\log p$ by $\log N$ costs at most $N^{-1}\sum_{p<N}\log(N/p)=N^{-1}\int_2^N\pi(t)\,t^{-1}dt\ll1/\log N$ by Chebyshev's bound. Thus $\frac{\log N}{N}|A\cap\cP|=\Pr(X\in A)+O(n^{-1/2})$, where $\cP$ is the set of odd primes below $N$; the case $A=\Omega_n$ gives $\frac{\log N}{N}|\cP|=1+O(n^{-1/2})$, and dividing gives $|\Pr(P\in A)-\Pr(X\in A)|\ll n^{-1/2}$. This is the upper bound for $D_n$.
+
+\subsection{The lower bound from two adjacent layers}
+Let $m=n-1$. For $0\le l\le m$ let $S_l$ be the set of odd $x<N$ with exactly $l$ digits $1$ among $x_1,\dots,x_{n-1}$, and $T_l=\bigcup_{i\ge l}S_i$. Let $k=\lceil m/2\rceil$ and
+\[
+A_1=T_{k+1}\cup(S_k\cap\cP),\qquad A_2=T_k\cup(S_{k-1}\setminus\cP).
+\]
+Both are monotone, since every point strictly above a point of $S_l$ lies in $T_{l+1}$. They contain the same primes, namely the primes in $T_k$, so $\Pr(P\in A_1)=\Pr(P\in A_2)$. On the other hand
+\[
+\begin{aligned}
+\Pr(X\in A_2)-\Pr(X\in A_1)&=2^{-m}\big|(S_{k-1}\cup S_k)\setminus\cP\big|\\
+&=2^{-m}\Big(\binom mk+\binom m{k-1}\Big)-O\Big(\frac1n\Big)=\frac{2\sqrt{2/\pi}+o(1)}{\sqrt n},
+\end{aligned}
+\]
+by Stirling's formula, since $\binom mk+\binom m{k-1}=\binom n k$ and $|\cP|\ll2^m/n$. One of $A_1,A_2$ therefore has discrepancy at least half of this, which proves $D_n\ge(\sqrt{2/\pi}-o(1))/\sqrt n$. \qed
+
+\section{A Walsh gap alone allows a logarithmic loss}\label{sec:gap}
+
+The proof used, besides the low-level Walsh gap of $U$, the sieve bound of Lemma~\ref{lem:sieve}. The following example shows that a Walsh gap, even an exact one, together with a bound on the size of the density, does not give the rate $n^{-1/2}$.
+
+\begin{proposition}\label{prop:gap}
+For infinitely many $m$ there are a function $g\colon\{0,1\}^m\to[0,\infty)$ and a monotone set $A\subseteq\{0,1\}^m$ with
+\[
+\E g=1,\qquad\|g\|_\infty\le m,\qquad\hat g(S)=0\ \ (0<|S|<m/4),\qquad\E[(g-1)\one_A]\gg\frac{\log m}{\sqrt m}.
+\]
+\end{proposition}
+
+\begin{proof}
+Let $r$ be large, $s=16r$, and let $m$ be the least multiple of $2s$ with $m\ge2^r$. Choose $v_1,\dots,v_s\in\F_2^r$ such that every nonzero linear functional $\xi$ satisfies $\xi(v_j)=1$ for at least $s/4$ indices $j$. Such vectors exist: for independent uniform $v_j$ and fixed $\xi\ne0$, Hoeffding's inequality bounds the failure probability by $e^{-s/8}=e^{-2r}$, and $2^re^{-2r}<1$. In particular the $v_j$ span $\F_2^r$.
+
+Partition the coordinates into $s$ blocks $B_1,\dots,B_s$ of equal even size $m/s$ and set
+\[
+\sigma(x)=\sum_{j=1}^s\Big(\sum_{i\in B_j}x_i\Big)v_j\in\F_2^r,\qquad g(x)=2^r\one\{\sigma(x)=0\}.
+\]
+The block parities are independent uniform bits and the $v_j$ span, so $\sigma(x)$ is uniform; hence $\E g=1$, and $\|g\|_\infty=2^r\le m$. Moreover $g=\sum_{\xi}(-1)^{\xi(\sigma(x))}$, the sum over all functionals $\xi$, and for $\xi\ne0$ the term $(-1)^{\xi(\sigma(x))}$ is $w_S$ for $S$ the union of the blocks $B_j$ with $\xi(v_j)=1$, so $|S|\ge(s/4)(m/s)=m/4$. This gives the Walsh gap.
+
+Let $\partial(y)$ be the least number of vectors $v_j$ with sum $y$. Changing one digit of $x$ in $B_j$ changes $\sigma(x)$ by $v_j$, hence changes $\partial(\sigma(x))$ by at most $1$; therefore
+\[
+A=\{x:\ |x|\ge m/2+\partial(\sigma(x))\}
+\]
+is monotone. On $\{\sigma=0\}$ it is $\{|x|\ge m/2\}$, and the complement map $x\mapsto\bar x$ preserves $\{\sigma=0\}$ (the blocks have even size) and sends $|x|$ to $m-|x|$; so $\E g\one_A=\Pr(A\mid\sigma=0)\ge1/2$.
+
+Fix $\alpha\in(0,1/2)$ with $16h_2(\alpha)<1/4$. As $\sigma(x)$ is uniform,
+\[
+\Pr\{\partial(\sigma(x))\le\alpha s\}\le2^{-r}\sum_{j\le\alpha s}\binom sj\le2^{-r+sh_2(\alpha)}\le2^{-3r/4}.
+\]
+If $\partial(\sigma(x))>\alpha s$ and $x\in A$, then $|x|>m/2+\alpha s$. Each of the $\lfloor\alpha s\rfloor$ layers just above $m/2$ has probability $\asymp m^{-1/2}$ by Stirling's formula, because $s=O(\log m)$; so
+\[
+\Pr(A)\le\Pr\{|x|>m/2+\alpha s\}+2^{-3r/4}\le\frac12-c\frac r{\sqrt m}+2^{-3r/4}\le\frac12-\frac c2\frac r{\sqrt m}
+\]
+for large $r$, since $\sqrt m\asymp2^{r/2}$. Hence $\E[(g-1)\one_A]\ge\frac c2r/\sqrt m\gg(\log m)/\sqrt m$.
+\end{proof}
+
+\begin{remark}
+The prime weight has size $\asymp n$ on its support, like $g$ above. In Theorem~\ref{thm:main} the extra information is that $\Tu g$ and $\Td g$ are $L^2$-bounded after multiplication by any normalized low-degree Walsh polynomial (Lemma~\ref{lem:sieve}). In Proposition~\ref{prop:gap} this fails: $\Td g$ concentrates on the points at distance one from the kernel of $\sigma$.
+\end{remark}
+
+\section{Remarks on the argument}\label{sec:remarks}
+\begin{enumerate}
+\item The analytic inputs in Lemma~\ref{lem:atoms} are a log-free zero-density estimate with exponent $3(1-\sigma)$, Iwaniec's zero-free region for moduli that are powers of $2$, and a truncated explicit formula, all used in the forms recorded in \cite{TZ}; they were not rechecked here. The argument tolerates any absolute exponent $A(1-\sigma)$ in the zero-density estimate after replacing $b=\lfloor n/1000\rfloor$ by $\lfloor n/(60A)\rfloor$ when $60A>1000$; the other choices ($z=2^{\lfloor b/10^4\rfloor}$, $\delta$, $\eta$, $\kappa_1$) adapt. Some zero-free region stronger than the classical $1-\beta\gg1/\log(MY)$ is genuinely needed for the frequency $0/1$.
+\item In Lemma~\ref{lem:phase} the coordinates outside $J$ carry phases too; they are removed by conditioning. In \eqref{eq:nucoef} the truncation $d,d'\le z$ is kept for the common part $e$ and dropped only for the parts dividing $q$.
+\end{enumerate}
+
+\medskip
+\noindent The proof was generated using Grok Bot using Grok Build.
+
+\begin{thebibliography}{TZ24}
+
+\bibitem[B14]{B14}
+J.~Bourgain, \emph{Monotone Boolean functions capture their primes}, J. Anal. Math. \textbf{124} (2014), 297--307; arXiv:1211.6760.
+
+\bibitem[AM]{AM}
+\emph{An asymptotic prime number theorem for monotone Boolean functions, conditional on a Walsh estimate of Bourgain}, manuscript in this collection (2026), \S3 and the lower-bound argument of \S6.
+
+\bibitem[P299]{P299}
+P299, \emph{PNT for monotone Boolean functions}, problem sheet in the Bourgain problem collection, curated by P.~Ivanisvili, December 2026.
+
+\bibitem[TZ24]{TZ}
+J.~Thorner and A.~Zaman, \emph{Refinements to the prime number theorem for arithmetic progressions}, Math. Z. \textbf{306} (2024), article 54; numbering as in arXiv:2108.10878v2.
+
+\bibitem[V97]{V}
+R.~C. Vaughan, \emph{The Hardy--Littlewood Method}, 2nd ed., Cambridge University Press, 1997.
+
+\end{thebibliography}
+
+\end{document}
