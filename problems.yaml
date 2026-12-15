@@ -209,10 +209,15 @@ problems:
   paper: Bourgain, Pac. J. Math. 101 (1982)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: no; for every 1 < p < 2 there are n-dimensional spaces E_n with type p constant at most C_p and d(E_n, l^2_n) >= c_p sqrt(n/log(2n)), so no bound K n^(1/2-eps) holds (p = 6/5 already suffices)'
   slug: type-p-distance-hilbert-space
   pdf: problems/p017-type-p-distance-hilbert-space/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-3YW39GTB319EF8TW/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P017
 - id: P018
   title: finite-dim P_λ spaces uniformly close to ℓ∞^d?
   area: Banach spaces and functional analysis
@@ -298,10 +303,15 @@ problems:
   paper: Bourgain, Acta Math. 152 (1984)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; for an explicit set Lambda of positive integers (the sums L_(2j-1) + sum_(r<=j) +-L_(2r-2), with L_0 = 1 and L_(k+1) = 2^(k+4) L_k), C_Lambda(T) contains a complemented copy of l^2 (embedding of norm at most 1, left inverse of norm at most 2), so it fails the Dunford-Pettis property'
   slug: c-failing-dunford-pettis-property
   pdf: problems/p025-c-failing-dunford-pettis-property/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-55MVTF4Q74996RS2/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P025
 - id: P026
   title: does min-norm lifting from L¹/H¹₀ preserve Rademacher means?
   area: Complex analysis
@@ -3437,10 +3447,15 @@ problems:
   paper: Bourgain et al., arXiv:1302.7286 (2013)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found; partial progress: the doubling is not universal; on the square lattice and on the oriented triangular lattice (the hexagonal walk of the table) explicit real orthogonal coins give a site return operator R whose eigenvalue gaps all exceed 3/100, and so does every coin in an open neighbourhood (computer-assisted, with exact rational certificates checked in Lean); the four tabulated doublings are explained, and the last row has spectrum 2/pi, 2/pi, 8/pi - 2; simplicity of R for generic coins remains open'
   slug: eigenvalue-doubling-2d-quantum-walks
   pdf: problems/p303-eigenvalue-doubling-2d-quantum-walks/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-1SP3Q8Q68P8RQBSG/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P303
 - id: P304
   title: Angular equidistribution vs nodal count on T^2
   area: Partial differential equations and mathematical physics
@@ -4154,10 +4169,15 @@ problems:
   paper: Bourgain–Lewko, Ann. Inst. Fourier 67 (2017)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; every orthonormal system of n functions bounded by M with the psi_2(C) condition, complex coefficients included, has a subset of size at least (1-eps)n that is Sidon with constant 1/(4r), where r = ((1 + 2 ceil(2M)) ceil(16384 C^2))^ceil(2/eps); the key step is a dimension-free lower bound for the volume of the convex hull of a bounded isotropic subgaussian random vector'
   slug: bourgain-lewko-proportional-sidon-subsystem
   pdf: problems/p367-bourgain-lewko-proportional-sidon-subsystem/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-4X97MPCS9P9XCVZQ/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P367
 - id: P368
   title: Tensor powers of ψ₂ / Rademacher–Sidon systems
   area: Harmonic analysis

@@ -69,7 +69,20 @@ verdict copied from our status notes. Literature status: STILL OPEN; no paper ex
 our status check found no paper explaining or refuting the observation (no quote available).
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found; partial progress.}
+
+The doubling is not universal. Put \(b=1/\sqrt2\). On the oriented triangular lattice, with steps \(-e_1-e_2,e_1,e_2\) (the three-direction walk called hexagonal in the table above), and on the square lattice, with steps \(-e_2,e_1,e_2,-e_1\), the coins
+\[
+C_\triangle=\begin{pmatrix}0&b&b\\ b&\tfrac12&-\tfrac12\\ b&-\tfrac12&\tfrac12\end{pmatrix},\qquad
+C_\square=\begin{pmatrix}0&0&0&1\\ b&\tfrac12&-\tfrac12&0\\ b&-\tfrac12&\tfrac12&0\\ 0&b&b&0\end{pmatrix}
+\]
+give site return operators \(R\) whose consecutive eigenvalue gaps all exceed \(3/100\), and the same holds for every coin in an open neighbourhood of \(C_\triangle\) in \(U(3)\) and of \(C_\square\) in \(U(4)\). So on each lattice \(R\) has simple spectrum for an open set of coins. The paper also shows that in each of the four tabulated walks \(R\) acts as a scalar on a two-dimensional subspace: by symmetry for the two Grover rows, by a magnetic rotation for the Fourier row, and for the last row by a conserved charge that reduces the walk to a one-dimensional one. These explanations follow our status notes, which the paper credits. For the last row it proves that the spectrum is \(2/\pi,2/\pi,8/\pi-2\), which our notes had only conjectured numerically.
+
+A renewal identity and a contraction lemma show that \(R\) exceeds the sum over its first few return blocks by a positive operator of norm at most \(625/8192\). Both walks share one Green function with binomial coefficients, which gives closed formulas for all free return amplitudes, and polynomial positivity certificates control every later block. Exact determinant sign changes place the eigenvalues of the truncated operator in intervals that stay more than \(3/100\) apart after the tail is added, and continuity of \(R\) in the coin gives the open neighbourhoods. Our check of every step found only presentational issues: the determinant \(\Delta\) displayed in Section~3 of the paper lacks the factor \(t\) in front of \(\tfrac12(u+u^{-1}+v+v^{-1})\), and the formulas derived from it use the correct \(\Delta\).
+
+This is partial progress: it settles negatively the universal reading of the observation, that every coin gives a repeated eigenvalue, and it explains the four tabulated doublings. Whether \(R\) has simple spectrum for generic coins (for example Haar-almost-every coin), which our status notes name as the remaining item, and which coins produce a repeated eigenvalue remain open; the paper makes no assertion of almost sure simplicity.
+
+The proof is Lluis Eriksson's, in the paper ``Open sets of coins with simple site-return spectra on the square and oriented triangular lattices'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-1SP3Q8Q68P8RQBSG/} (listed there as ``Resolution of the universal-doubling reading of Bourgain P303 on square and oriented triangular lattices''), with Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P303} (commit de16b7d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py}, which also checks the closed-form amplitudes against literal propagation of both walks, passes. They formalize the arithmetic core (the moment tables, Gram matrices, determinant sign changes, positivity certificates and the tail bound); the operator identities, the passage to infinite time, the spectral argument, continuity and the four examples are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
