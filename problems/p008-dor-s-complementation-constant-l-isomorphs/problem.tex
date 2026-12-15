@@ -83,7 +83,13 @@ L. Dor, "On projections in L1", Ann. of Math. 102 (1975) 463-474: an into-isomor
 Godefroy-Kalton-Li (2000), Introduction: "if the limiting constant of 2$^{1/2}$ obtained by L. Dor is not increased, our approach provides a quantitative improvement of Alspach's theorem" (the constant is treated as the current limit). No later statement found; openness is inferred from absence of any improvement.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+The supremum asked for is \(2\) for real scalars and \(\pi/2\) for complex scalars, and it is not attained. Put \(c=1/2\) in the real case and \(c=2/\pi\) in the complex case. If \(T:L^1(\mu)\to L^1(\nu)\) is an isomorphism onto its range \(R\) with \(\|T\|\|T^{-1}\|\le1/a\) and \(a>c\), then \(R\) is complemented by a projection of norm at most \((1-c)/(a-c)\), and this bound is sharp. At distortion exactly \(1/c\) there is an isomorphic embedding of \(\ell^1\) into \(\ell^1\) whose range is not complemented. This improves Dor's \(\sqrt2\) and \(1.6\). The paper also notes that the journal's ``\(>\)'' (marked [sic] above), read literally, has no finite threshold.
+
+The upper bound comes from a two-variable random-phase estimate, a trace inequality and Hahn--Banach on \(\ell^1_n\), followed by a weak-star limit and the contractive projection from \(L^{1**}\) onto \(L^1\). The sharpness comes from random Cayley-type graphs on \((\Z/q)^n\times\Z/q\), a spectral-gap bound for cut distances and a trace obstruction for every projection, summed in \(\ell^1\). Our check of every step found only presentational issues.
+
+The proof is Lluis Eriksson's, in the paper ``Sharp complementation thresholds in \(L^1\)'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-2WP6517F7R8RGTMW/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P008} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize the finite \(\ell^1_n\) projection bound and the lemmas of the sharpness obstruction; the passage to general \(L^1(\mu)\), the existence of the graphs and the final \(\ell^1\)-sum are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

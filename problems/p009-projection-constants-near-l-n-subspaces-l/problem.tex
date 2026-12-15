@@ -77,7 +77,15 @@ Only the Kadec-Snobar bound gamma(n,lambda) <= sqrt n and Bourgain's own Proposi
 none found (no paper restates the problem); openness inferred from absence.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+The answer is yes, with a power saving. For \(d\ge1\) and \(\lambda\ge1\),
+\[
+p(\lambda,d)\le 32\lambda^2 d^{\theta(\lambda)},\qquad \theta(\lambda)=\log_4\Big(2-\frac1{9\lambda^2}\Big)<\frac12 ,
+\]
+so \(p(\lambda,d)/\sqrt d\to0\) for every \(\lambda<\infty\), over real or complex scalars and for every measure space. The proof is a Hahn--Banach duality (a trace inequality gives a projection), a random-sign fourth-moment estimate, and an iteration over blocks that gains a fixed factor at each step. Our check of every inequality, including the base case and the induction, found only presentational issues. The optimal growth order of \(p(\lambda,d)\) remains open.
+
+The proof is Lluis Eriksson's, in the paper ``A power saving for projection constants of copies of \(\ell_1^n\) in \(L^1\)'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-51FNBF0S5H9Y491S/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P009} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. Here the Lean files state and prove the theorem itself: \texttt{bourgain\_limit} says \(p(\lambda,d)/\sqrt d\to0\), with \(p\) the supremum of relative projection constants over all measure spaces and subspaces at Banach--Mazur distance at most \(\lambda\) from \(\ell^1_d\).
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

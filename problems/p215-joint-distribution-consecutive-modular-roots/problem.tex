@@ -69,7 +69,13 @@ Single-root bound t$^{1-delta}$ for t >= p$^{e}$ps: Bourgain-Shparlinski, Acta A
 Mefenza-Vergnaud, WAIFI 2016, Conclusion: "As future works, it would be interesting to study the distribution of k-tuples (V$_{x}$(m), ..., V$_{x}$(m+k))$_{m}$".
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found; partial progress.}
+
+For \(\vartheta\) of order \(t\mid p-1\) and \(s\ge2\), consider \(S_\vartheta(a,I)=\sum_{n}e_p\big(\sum_{j=1}^s a_j\vartheta^{(n+j)^{-1}\bmod t}\big)\) over \(n\in I\) with \(\gcd(n+j,t)=1\). If \(t\) has a divisor \(d^2\) with \(d\ge p^\eta\), or \(t\) is a product of \(2s-1\) factors each at least \(p^\eta\), then \(S\ll tp^{-\delta}\) uniformly in \(\vartheta\), \(a\ne0\) and \(I\). For every \(t\ge p^\varepsilon\), including prime \(t\), the mean star discrepancy over the generators of the subgroup of order \(t\) is of order \(L^{-1/2}\) in short windows, with moment asymptotics and a Gaussian limit for short sums. Our check found no gap in these arguments.
+
+This is partial progress: the uniform bound for an arbitrary \(\vartheta\) of large prime order, which is the extension of Bourgain--Shparlinski's Theorem~4 asked for, remains open, as the paper states.
+
+The proof is Lluis Eriksson's, in the paper ``Power savings for consecutive modular roots of factored order and sharp mean discrepancy over generators'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-42MTAW5X0B9DN8PY/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P215} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize finite algebraic and combinatorial cores (with the sparse bound as a hypothesis); the main theorems are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

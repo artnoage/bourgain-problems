@@ -74,7 +74,13 @@ d $\ge{}$ 3 variables. These are a natural test case for P076.
 arXiv:2208.06467 (2022). It records only the one-variable result.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+For every \(d\ge2\) there is \(M_d<\infty\) such that, for every degree \(n\), the space of homogeneous polynomials of degree \(n\) on \(\C^d\), with the supremum norm on the unit sphere, is \(M_d\)-isomorphic to \(\ell_\infty^{D_n}\), \(D_n=\binom{n+d-1}{d-1}\). This is the several-variable extension of Bourgain's theorem (the case \(d=2\)) asked for in this sheet.
+
+The proof views the polynomials as sections on projective space and cuts repeatedly by hypersurfaces of a fixed degree \(m\). An induction lemma with a fixed isomorphism bound handles the resulting direct sums. Quantitative transversality, by localized random sections and the Lov\'asz local lemma, keeps the cut varieties uniformly nondegenerate, and adjunction with a localized \(L^2\) estimate gives uniform extension bounds. Our check found the transversality and metric-comparison steps tersely written, but found no gap.
+
+The proof is Lluis Eriksson's, in the paper ``Uniform distance to the complex cube for homogeneous holomorphic polynomials in a fixed number of variables'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-7CWDMCEGER8SSBME/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P077} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize the combinatorial induction (the direct-sum bookkeeping and the path counts), taking the analytic inputs as hypotheses; the geometric and analytic steps are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

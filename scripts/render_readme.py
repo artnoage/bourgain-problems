@@ -210,8 +210,8 @@ def main() -> None:
     lines.append("")
     lines.append(
         "Status disks at the end of each problem line: "
-        f"{disk_img('solved')} solved by this project (passed hostile audit and blind reconstruction) · "
-        f"{disk_img('partial')} partial progress by this project · "
+        f"{disk_img('solved')} solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · "
+        f"{disk_img('partial')} partial progress by this project or by a credited author · "
         f"{disk_img('open')} still open · "
         f"{disk_img('known')} solved before, in the literature."
     )
@@ -246,8 +246,9 @@ def main() -> None:
     lines.append("")
     lines.append(
         "Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or "
-        "disproof that passed a hostile audit and a blind reconstruction) and PARTIALLY SOLVED IN THIS REPO the half "
-        "disks (audited partial progress). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE "
+        "disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked "
+        "against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half "
+        "disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE "
         "LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). "
         "SOLVED IN THE LITERATURE counts the yellow disks."
     )
@@ -347,7 +348,7 @@ def main() -> None:
     lines.append("## How to contribute")
     lines.append("")
     lines.append(
-        "Solved one of these problems, or know that it is already solved in the literature? You are welcome to fork this repository and open a pull request (or an issue) with a complete proof or a precise citation. A problem's disk turns green only after a hostile audit and an independent blind reconstruction; a solution found in the literature gets a yellow disk. Pull requests are reviewed before merging."
+        "Solved one of these problems, or know that it is already solved in the literature? You are welcome to fork this repository and open a pull request (or an issue) with a complete proof or a precise citation. A problem's disk turns green only after a hostile audit and an independent blind reconstruction, or, for a credited author's proof, after a check against the sheet finds no fatal gap; a solution found in the literature gets a yellow disk. Pull requests are reviewed before merging."
     )
     lines.append("")
     lines.append("## Adding a problem")
@@ -356,7 +357,7 @@ def main() -> None:
         "Copy `problems/template.tex` to `problems/<id>-<slug>/problem.tex`. "
         "Keep the author line exactly as it is in `problems/template.tex`, with no affiliation, address or email. Fill in the verbatim statement with its citation, a restatement that includes the definitions, the previous results with citations and exponents, and a progress section. "
         "If nothing has been proved, the progress section is the sentence “No progress yet.” "
-        "Do not describe an argument as proved unless an audit record says so. The words to use for new work are: “verified (passed hostile audit and blind reconstruction)”, “claimed, audit pending”, “conditional on X”, or “gap found”."
+        "Do not describe an argument as proved unless an audit record says so. The words to use for new work are: “verified (passed hostile audit and blind reconstruction)”, “claimed, audit pending”, “conditional on X”, or “gap found”; for a credited author's proof checked against the sheet, “claimed by <author>, checked against this sheet, no fatal gap found”."
     )
     lines.append("")
     lines.append(

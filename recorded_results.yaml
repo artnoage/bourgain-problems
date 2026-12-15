@@ -215,3 +215,35 @@ P334:
   date: '2026-12-09 16:41'
   title: Uniform positivity of the Lyapunov exponent for the cosine potential over the doubling map for every abs(lambda) >= 0.1125 (the finite-scale scheme of Bourgain and Bourgain-Chang carried out rigorously)
   keywords: [Schrodinger cocycles, Lyapunov exponent, doubling map, uniform positivity, finite-scale criterion, Herman subharmonicity, interval arithmetic, computer-assisted proof]
+P008:
+  date: '2026-12-14 20:30'
+  title: Dor's complementation constant for L^1-isomorphs (Bourgain's Problem 3)
+  keywords: [Banach spaces, L^1 spaces, complemented subspaces, projection constants, Banach-Mazur distance, random graphs, Lean formalization]
+P009:
+  date: '2026-12-14 20:30'
+  title: Projection constants of subspaces of L^1 close to l^1_n (Bourgain's Problem 4)
+  keywords: [Banach spaces, L^1 spaces, projection constants, Banach-Mazur distance, random signs, Hahn-Banach duality, Lean formalization]
+P077:
+  date: '2026-12-14 20:30'
+  title: Homogeneous polynomials on the sphere of C^d versus l_inf, uniformly in the degree
+  keywords: [homogeneous polynomials, Banach-Mazur distance, complex cube, projective space, quantitative transversality, L^2 estimates, Lean formalization]
+P088:
+  date: '2026-12-14 20:30'
+  title: Cesaro means of Riemann sums for L^2 functions (Marcinkiewicz-Salem conjecture)
+  keywords: [Riemann sums, almost everywhere convergence, maximal inequalities, Dirichlet series, Euler products, divisibility chains, Lean formalization]
+P159:
+  date: '2026-12-14 20:30'
+  title: sqrt(q) growth of the reverse smooth Littlewood-Paley square-function constant
+  keywords: [Littlewood-Paley theory, square functions, best constants, martingale inequalities, lacunary polynomials, Hahn-Banach duality, Lean formalization]
+P162:
+  date: '2026-12-14 20:30'
+  title: Sobolev growth for linear Schrodinger equations with smooth potentials random in time
+  keywords: [linear Schrodinger equation, growth of Sobolev norms, random potentials, stationary processes, resonances, Denjoy-Carleman classes, Lean formalization]
+P206:
+  date: '2026-12-14 20:30'
+  title: Pauli partners with hat f = +- hat g and different winding numbers (Bourgain-Kozma)
+  keywords: [winding number, Fourier coefficients, phase retrieval, Pauli problem, circle maps, Rudin-Shapiro polynomials, Lean formalization]
+P215:
+  date: '2026-12-14 20:30'
+  title: Joint distribution of consecutive modular roots (Bourgain-Shparlinski)
+  keywords: [exponential sums, modular roots, finite fields, multiplicative order, discrepancy, fourth moments, Lean formalization]
