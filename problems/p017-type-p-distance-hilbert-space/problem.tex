@@ -75,7 +75,13 @@ J. Bourgain, "A Hausdorff-Young inequality for B-convex Banach spaces", Pacific 
 no explicit recent statement was found. The status rests on the absence of any polynomial bound beyond Milman--Wolfson-type o($\sqrt{}$n) results. Treat as "open, unverified by an explicit recent quote".
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+The answer is no. For every \(1<p<2\) there are constants \(C_p<\infty\) and \(c_p>0\) such that for each \(n\ge2\) some norm on \(\R^n\) (or \(\C^n\)) gives a space \(E_n\) of type \(p\) with type constant at most \(C_p\) and \(d(E_n,\ell^2_n)\ge c_p\sqrt{n/\log(2n)}\). Since \(n^{\varepsilon}/\sqrt{\log(2n)}\) is unbounded for every \(\varepsilon>0\), no bound \(K(\dim E)^{1/2-\varepsilon}\) holds, and a single exponent such as \(p=6/5\) already settles the question. The \(\ell^2\)-sum of the \(E_n\) is one space of type \(p\) that contains every \(E_n\) isometrically. The lower bound is consistent with the Milman--Wolfson result recorded above.
+
+The unit ball of \(E_n\) is the closed convex hull of a set defined by coordinate truncations before and after an \(n\times n\) sign matrix whose restrictions to small sets of rows and columns have small norm. The type estimate compares truncations at three scales on a fixed block of Rademacher sums, and a trace argument gives the lower bound for the distance. Sections~2--4 of the paper give a self-contained disproof for \(1<p<4/3\), and Section~5 covers every \(1<p<2\). Our check of every step found no gap.
+
+The proof is Lluis Eriksson's, in the paper ``Uniform Rademacher type without a power saving in distance to Hilbert space'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-3YW39GTB319EF8TW/}, with Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P017} (commit de16b7d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize a finite, squared form of the truncation estimates (over the rationals, with counting measure), the summation over scales and the trace lower bound for sign matrices; the random sign matrix, the type estimate for \(E_n\) and the distance bound are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

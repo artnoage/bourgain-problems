@@ -77,7 +77,13 @@ Bourgain (Acta paper, as ZA-022 (b)), end of paper: "Finally, let us notice that
 Castillo--Gonz{\'{a}}lez 1994 (Question 3). No later example was found.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+Yes. Put \(L_0=1\) and \(L_{k+1}=2^{k+4}L_k\), and let \(\Lambda\subset\N\) consist of the integers \(m(j,\varepsilon)=L_{2j-1}+\sum_{r=1}^{j}\varepsilon_rL_{2r-2}\) with \(j\ge1\) and \(\varepsilon\in\{-1,1\}^j\); they are positive and distinct. Then \(C_\Lambda(\T)\) contains a complemented copy of complex \(\ell^2\): there are operators \(J:\ell^2\to C_\Lambda(\T)\) and \(A:C_\Lambda(\T)\to\ell^2\) with \(AJ=I\), \(\|J\|\le1\) and \(\|A\|\le2\), where \((Je_j)(e^{it})=e^{iL_{2j-1}t}\sin(L_{2j-2}t)\prod_{r<j}\cos(L_{2r-2}t)\). The Dunford--Pettis property passes to complemented subspaces and fails for \(\ell^2\), so \(C_\Lambda(\T)\) fails it.
+
+The sine and cosine factors are spherical coordinates. On a product of independent circles the corresponding polynomials span an isometric copy of \(\ell^2\), and averaging over reflections of the circle variables gives a contractive projection onto it. The rapid growth of the \(L_k\) lets every point of the product be approximated by a point of the circle \(t\mapsto(e^{iL_kt})_k\), at the cost of a factor at most \(2\) in the uniform norm. Our check of every step found no gap.
+
+The proof is Lluis Eriksson's, in the paper ``A set \(\Lambda\subset\N\) for which \(C_\Lambda(\T)\) fails the Dunford--Pettis property'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-55MVTF4Q74996RS2/}, with Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P025} (commit de16b7d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize the positivity and distinctness of the frequencies and algebraic versions of the projection and restriction estimates; the passage to \(C_\Lambda(\T)\) and the Dunford--Pettis conclusion are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
