@@ -78,7 +78,17 @@ Bourgain (Israel J. Math. 71 (1990), Thm 1.10) proves logarithmic density for ev
 J.-J. Ruch, M. Weber, "On Riemann sums", Note Mat. 26 (2006) 1-50, Sec. 3: "the authors conjecture that the expressions A$_{n}$(f) converge a.e. for every f in L$^{2}$(T). This is a famous open conjecture." Nothing after 2015 claims a resolution.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found.}
+
+The answer is yes: for every \(f\in L^2(\T)\),
+\[
+\Big\|\sup_{N\ge1}\Big|\frac1N\sum_{n=1}^N R_nf\Big|\Big\|_2\le C\|f\|_2 ,
+\]
+so the Ces\`aro means of the Riemann sums converge to \(\int f\) almost everywhere (the Marcinkiewicz--Salem conjecture for \(L^2\)). The endpoint \(L^1\) is not addressed.
+
+The proof compares the ordinary cutoffs, block by block in \(\log N\), with the operators \(P_T=\zeta(\sigma_T)^{-1}\sum_n n^{-\sigma_T}R_n\), \(\sigma_T=1+1/T\), whose maximal function is controlled by Doob's inequality along random divisibility chains, as in Bourgain's proof of Theorem~1.10. The error is written through the differentiated divisor Dirichlet series. A majorant of the positive part of the cosine, a telescoping inequality for fourth roots of Euler products and a band-limited Schur estimate give a saving \(W^{-35/32}\) on frequency bands of width \(W\), which pays for the factor \(W\) from the supremum. Our line-by-line check of these estimates found no gap.
+
+The proof is Lluis Eriksson's, in the paper ``An L2 maximal inequality and almost everywhere convergence for Cesaro means of Riemann sums on the circle'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-7PV1NQ6QYD82493E/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P088} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize the finite inequalities (the budget and telescoping bounds, the band sum, the finite Doob inequality); the analytic estimates and limits are proved in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

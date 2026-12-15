@@ -78,7 +78,17 @@ Pointer in the status table: Hannani-Sohinger-Staffilani arXiv:2611.40025 (2026)
 
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found; partial progress.}
+
+For each \(\sigma>1\) there is a real potential \(V(x,t)\) on \(\T\times\R\), jointly stationary, with finite range of dependence in time, two spatial Fourier modes and deterministic uniform bounds on every mixed derivative, such that almost surely, for every \(s>0\) and every \(0\ne f\in H^s\),
+\[
+\lim_{k\to\infty}\frac{\log_2\|S(2^k)f\|_{H^s}}{(k/2)^{1/\sigma}}=s ,
+\]
+while \(\|S(t)\|_{H^s\to H^s}\ll_{s,\varepsilon}(1+t)^\varepsilon\) holds as in Bourgain's bound. A second construction beats any prescribed subpower envelope. So no polylogarithmic growth bound holds for all smooth potentials random in time. Our check of the escape lemma, the off-diagonal bound and the stopping-time upper bound found no gap.
+
+This is partial progress on the sheet's question. The time derivatives satisfy only \(\sup|\partial_t^qV|\le C\exp(Cq^p)\), \(p=\sigma/(\sigma-1)>1\), outside every Gevrey class, the regularity range where the bound \(\exp(C(\log t)^{1/\sigma})\) of Wu and Xue (arXiv:2611.22340) allows such growth, and the law is built for each \(\sigma\). Logarithmic growth for analytic or Gevrey potentials random in time, as in Bourgain's quasi-periodic results, or for a natural random law, remains open; the paper itself does not claim it.
+
+The proof is Lluis Eriksson's, in the paper ``Sharp subpower Sobolev growth for smooth stationary random Schrodinger potentials on the circle'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-6MZSAQCGGX813TVM/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P162} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize the finite matrix escape estimate, the pulse margins, the phase identity and the stopping inequalities; the probability and the analysis are in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

@@ -100,10 +100,15 @@ problems:
   paper: Bourgain, Compos. Math. 43 (1981)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: the supremum is 2 for real scalars and pi/2 for complex scalars, and it is not attained; an isomorphism T with norm(T) norm(T^-1) <= 1/a < 1/c (c = 1/2 real, c = 2/pi complex) has complemented range with a projection of norm at most (1-c)/(a-c), which is sharp, and at distortion 1/c there is an uncomplemented copy of l^1 in l^1'
   slug: dor-s-complementation-constant-l-isomorphs
   pdf: problems/p008-dor-s-complementation-constant-l-isomorphs/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-2WP6517F7R8RGTMW/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P008
 - id: P009
   title: Projection constants of near-l^1_n subspaces of L^1
   area: Banach spaces and functional analysis
@@ -111,10 +116,15 @@ problems:
   paper: Bourgain, Compos. Math. 43 (1981)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; p(lambda, d) <= 32 lambda^2 d^theta with theta = log_4(2 - 1/(9 lambda^2)) < 1/2, so p(lambda, d)/sqrt d -> 0 for every lambda, over real or complex scalars and every measure space (the limit statement is formalized in Lean); the optimal growth order remains open'
   slug: projection-constants-near-l-n-subspaces-l
   pdf: problems/p009-projection-constants-near-l-n-subspaces-l/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-51FNBF0S5H9Y491S/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P009
 - id: P010
   title: 'Translation-invariant L¹-isomorphs: complemented?'
   area: Harmonic analysis
@@ -871,10 +881,15 @@ problems:
   paper: Bourgain, Israel J. Math. 68 (1989)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: for every d >= 2 the degree-n homogeneous polynomials on the unit sphere of C^d, with the sup norm, are isomorphic to l_inf^dim with a constant depending only on d, uniformly in n (cuts by hypersurfaces, an induction with a fixed isomorphism bound, quantitative transversality and L^2 estimates on the cut varieties)'
   slug: homogeneous-polynomial-spaces-s-c-d-d-l
   pdf: problems/p077-homogeneous-polynomial-spaces-s-c-d-d-l/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-7CWDMCEGER8SSBME/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P077
 - id: P078
   title: Kolmogorov's rearrangement problem and Garsia's conjecture
   area: Harmonic analysis
@@ -996,10 +1011,15 @@ problems:
   paper: Bourgain, Israel J. Math. 71 (1990)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; the strong L^2 maximal inequality holds for the Cesaro means A_N f = (1/N) sum_(n<=N) R_n f, so A_N f -> int f almost everywhere for every f in L^2(T) (the Marcinkiewicz-Salem conjecture); L^1 is not addressed'
   slug: marcinkiewicz-salem-cesaro-means-riemann-sums-e
   pdf: problems/p088-marcinkiewicz-salem-cesaro-means-riemann-sums-e/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-7PV1NQ6QYD82493E/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P088
 - id: P089
   title: Riesz-Raikov a.e. theorem for non-algebraic theta
   area: Ergodic theory
@@ -1793,10 +1813,15 @@ problems:
   paper: Bourgain–Brezis–Mironescu, J. Anal. Math. 87 (2002)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: no; on the circle, for every smooth Littlewood-Paley cutoff equal to 1 on [0,13/8] and 0 on [7/4, infinity), for every cutoff whose transition has an analytic germ (as in the usual exp(-1/t) construction) and for a residual set of cutoffs, the reverse constant is at least c sqrt(q log log q), so the expected O(sqrt q) bound fails; the true order and cutoffs outside these classes remain open'
   slug: q-growth-smooth-littlewood-paley-square-function
   pdf: problems/p159-q-growth-smooth-littlewood-paley-square-function/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-4W4F0TCQR69W0TVH/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P159
 - id: P160
   title: removing eps in Bourgain's Fourier-tail theorem
   area: Harmonic analysis
@@ -1826,10 +1851,15 @@ problems:
   paper: Bourgain, PNAS 99 (2002)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found; partial progress: a stationary random potential with finite range of dependence, two spatial modes and uniform bounds on every derivative (time derivatives of order q up to exp(C q^p), outside every Gevrey class) has, almost surely, log_2 of the H^s norm at time 2^k equal to (s+o(1))(k/2)^(1/sigma), for any chosen sigma > 1, so no polylogarithmic bound holds for the whole C^infinity random class, while the t^eps bound is kept; log growth for analytic or Gevrey potentials random in time, or for a natural random law, remains open'
   slug: log-growth-smooth-potentials-random-time
   pdf: problems/p162-log-growth-smooth-potentials-random-time/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-6MZSAQCGGX813TVM/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P162
 - id: P163
   title: '"Nonlinear analogues?"'
   area: Partial differential equations and mathematical physics
@@ -2315,10 +2345,15 @@ problems:
   paper: Bourgain–Kozma, JEMS 9 (2007)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found; partial progress: circle maps with different winding numbers and f^(n) = +-g^(n) for all n outside an arbitrarily sparse set of frequencies, on which fixed non-real phases are used; the winding numbers must agree when the signs are periodic outside a finite set; the question with signs at every frequency remains open'
   slug: pauli-partners-hat-f-hat-g-different-winding-num
   pdf: problems/p206-pauli-partners-hat-f-hat-g-different-winding-num/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-661T1SYYZ48Q8VYP/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P206
 - id: P207
   title: Tail decay of the limiting Frobenius distribution
   area: Number theory
@@ -2416,10 +2451,15 @@ problems:
   paper: Bourgain–Shparlinski, Acta Arith. 134 (2008)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found; partial progress: a power saving for the sums over s consecutive modular roots, uniform in theta, when the order t has a square divisor d^2 with d >= p^eta or 2s-1 factors each at least p^eta; for every t >= p^eps, bounds on average over the generators (short windows) and the sharp mean discrepancy; the uniform case, for example prime order t, remains open'
   slug: joint-distribution-consecutive-modular-roots
   pdf: problems/p215-joint-distribution-consecutive-modular-roots/problem.pdf
   solution: ''
+  links:
+  - - Eriksson's paper (AIRR)
+    - https://airr.science/papers/ARR-2026-42MTAW5X0B9DN8PY/
+  - - Lean files and proof (GitHub)
+    - https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P215
 - id: P216
   title: Spectral gap / non-commutative Diophantine property in SU(2) for generic or non-algebraic generators
   area: Partial differential equations and mathematical physics

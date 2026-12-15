@@ -69,7 +69,13 @@ no follow-up found. The 13 citing papers of the Bourgain-Kozma paper (JEMS 9 (20
 Bourgain-Kozma, JEMS 9 (2007): "Another interesting question which we cannot address at this is time is whether one can strengthen |hat f(n)| = |hat g(n)| to hat f(n) = +- hat g(n)." No later statement found.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Lluis Eriksson, checked against this sheet, no fatal gap found; partial progress.}
+
+Write \(\widehat g(n)=\lambda_n\widehat f(n)\) with \(|\lambda_n|=1\). If \(\lambda\) agrees with a periodic sequence outside a finite set, every such pair \(f,g\in C(\T,\mathbb{U})\) has equal winding numbers. Conversely, for every unbounded nondecreasing budget \(B\) there are a set \(E\subset\Z\setminus\{0\}\) with \(\#(E\cap[-N,N])\le B(N)\) and fixed non-real phases \(\rho_n\) on \(E\) such that, for every choice of signs \(\lambda_n=\pm1\) off \(E\) and every pair of integers \(p,q\), some pair with all Fourier coefficients nonzero realizes \(\lambda\) with winding numbers \(p\) and \(q\). Our check found no gap in these arguments.
+
+This is partial progress: the question asks for \(\widehat f(n)=\pm\widehat g(n)\) at every frequency, and the construction needs non-real phases on an infinite (though arbitrarily sparse) set. The question with signs at every frequency remains open, as the paper states.
+
+The proof is Lluis Eriksson's, in the paper ``Sparse phase exceptions and the winding number'' (2026), AIRR record \url{https://airr.science/papers/ARR-2026-661T1SYYZ48Q8VYP/}, with LaTeX source, Lean~4 files and exact rational checks in \url{https://github.com/lluiseriksson/bourgain-problems-lean/tree/main/P206} (commit a9f156d, MIT licence). The Lean~4.36.0 files build without errors, with no \texttt{sorry} and no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and the exact-arithmetic script \texttt{exact.py} passes. They formalize algebraic and combinatorial pieces only; the circle maps, winding numbers and Fourier analysis are in the paper.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

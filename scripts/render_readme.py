@@ -123,6 +123,15 @@ def paper_link(rec: dict) -> str:
     return f"[paper (PDF)]({link_url(rel)})" if rel else ""
 
 
+def external_links(rec: dict) -> str:
+    return " ".join(f"[{esc(text)}]({link_url(url)})" for text, url in (rec.get("links") or []))
+
+
+def progress_extras(rec: dict) -> str:
+    extras = " ".join(x for x in (paper_link(rec), external_links(rec)) if x)
+    return f" {extras}" if extras else ""
+
+
 def disk_kind(rec: dict, project: dict[str, str]) -> str:
     if rec["id"] in project:
         return project[rec["id"]]
@@ -201,8 +210,8 @@ def main() -> None:
     lines.append("")
     lines.append(
         "Status disks at the end of each problem line: "
-        f"{disk_img('solved')} solved by this project (passed hostile audit and blind reconstruction) · "
-        f"{disk_img('partial')} partial progress by this project · "
+        f"{disk_img('solved')} solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · "
+        f"{disk_img('partial')} partial progress by this project or by a credited author · "
         f"{disk_img('open')} still open · "
         f"{disk_img('known')} solved before, in the literature."
     )
@@ -237,8 +246,9 @@ def main() -> None:
     lines.append("")
     lines.append(
         "Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or "
-        "disproof that passed a hostile audit and a blind reconstruction) and PARTIALLY SOLVED IN THIS REPO the half "
-        "disks (audited partial progress). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE "
+        "disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked "
+        "against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half "
+        "disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE "
         "LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). "
         "SOLVED IN THE LITERATURE counts the yellow disks."
     )
@@ -266,9 +276,7 @@ def main() -> None:
     entries.sort(key=lambda e: e[0]["id"])
     entries.sort(key=lambda e: e[1]["date"], reverse=True)
     for p, r in entries:
-        progress = esc(p.get("our_progress") or "")
-        if paper_path(p):
-            progress += f" {paper_link(p)}"
+        progress = esc(p.get("our_progress") or "") + progress_extras(p)
         lines.append(
             f"| {esc(r['date'])} | [{p['id']}]({p['pdf']}) | {esc(r['title'])}<br>*{esc(', '.join(r['keywords']))}* | "
             f"{progress} | {disk(p, project)} |"
@@ -299,9 +307,7 @@ def main() -> None:
         for p in sorted(by_area[area], key=sort_key):
             url = p["pdf"]
             year = str(p["year"]) if p.get("year") else ""
-            progress = link(p.get("our_progress") or "No progress yet.", url)
-            if paper_path(p):
-                progress += f" {paper_link(p)}"
+            progress = link(p.get("our_progress") or "No progress yet.", url) + progress_extras(p)
             lines.append(
                 f"| {link(p['id'], url)} | {link(p['title'], url)}<br>*{link(p['paper'], url)}* | {link(year, url)} | "
                 f"{link(p['status_label'], url)} | {progress} | {disk(p, project)} |"
@@ -342,7 +348,7 @@ def main() -> None:
     lines.append("## How to contribute")
     lines.append("")
     lines.append(
-        "Solved one of these problems, or know that it is already solved in the literature? You are welcome to fork this repository and open a pull request (or an issue) with a complete proof or a precise citation. A problem's disk turns green only after a hostile audit and an independent blind reconstruction; a solution found in the literature gets a yellow disk. Pull requests are reviewed before merging."
+        "Solved one of these problems, or know that it is already solved in the literature? You are welcome to fork this repository and open a pull request (or an issue) with a complete proof or a precise citation. A problem's disk turns green only after a hostile audit and an independent blind reconstruction, or, for a credited author's proof, after a check against the sheet finds no fatal gap; a solution found in the literature gets a yellow disk. Pull requests are reviewed before merging."
     )
     lines.append("")
     lines.append("## Adding a problem")
@@ -351,7 +357,7 @@ def main() -> None:
         "Copy `problems/template.tex` to `problems/<id>-<slug>/problem.tex`. "
         "Keep the author line exactly as it is in `problems/template.tex`, with no affiliation, address or email. Fill in the verbatim statement with its citation, a restatement that includes the definitions, the previous results with citations and exponents, and a progress section. "
         "If nothing has been proved, the progress section is the sentence “No progress yet.” "
-        "Do not describe an argument as proved unless an audit record says so. The words to use for new work are: “verified (passed hostile audit and blind reconstruction)”, “claimed, audit pending”, “conditional on X”, or “gap found”."
+        "Do not describe an argument as proved unless an audit record says so. The words to use for new work are: “verified (passed hostile audit and blind reconstruction)”, “claimed, audit pending”, “conditional on X”, or “gap found”; for a credited author's proof checked against the sheet, “claimed by <author>, checked against this sheet, no fatal gap found”."
     )
     lines.append("")
     lines.append(
