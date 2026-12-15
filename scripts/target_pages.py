@@ -63,6 +63,9 @@ OUR = {
     "P359": "verified (passed hostile audit and blind reconstruction): Hamming balls are far from extremal; products of minority blocks and of random-lines blocks give omega(log n) <= log(1/t*) <= O(n (log log n)^2/(log n)^2) for the threshold t* of the question (the upper bound side from BKK Theorem 1.3); for fixed density below 1/2 the one-sided exponential form fails at exactly n/2; bounds for the first sub-question; exact values for n <= 8; the order of log(1/t*) remains open",
 }
 
+# external papers and code for a recorded result, shown after the progress line in the README as (text, url) links.
+LINKS: dict[str, list[tuple[str, str]]] = {}
+
 SLUGS = {
     "P092": "besicovitch-52",
     "P127": "abghv-interp",

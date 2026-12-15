@@ -123,6 +123,15 @@ def paper_link(rec: dict) -> str:
     return f"[paper (PDF)]({link_url(rel)})" if rel else ""
 
 
+def external_links(rec: dict) -> str:
+    return " ".join(f"[{esc(text)}]({link_url(url)})" for text, url in (rec.get("links") or []))
+
+
+def progress_extras(rec: dict) -> str:
+    extras = " ".join(x for x in (paper_link(rec), external_links(rec)) if x)
+    return f" {extras}" if extras else ""
+
+
 def disk_kind(rec: dict, project: dict[str, str]) -> str:
     if rec["id"] in project:
         return project[rec["id"]]
@@ -266,9 +275,7 @@ def main() -> None:
     entries.sort(key=lambda e: e[0]["id"])
     entries.sort(key=lambda e: e[1]["date"], reverse=True)
     for p, r in entries:
-        progress = esc(p.get("our_progress") or "")
-        if paper_path(p):
-            progress += f" {paper_link(p)}"
+        progress = esc(p.get("our_progress") or "") + progress_extras(p)
         lines.append(
             f"| {esc(r['date'])} | [{p['id']}]({p['pdf']}) | {esc(r['title'])}<br>*{esc(', '.join(r['keywords']))}* | "
             f"{progress} | {disk(p, project)} |"
@@ -299,9 +306,7 @@ def main() -> None:
         for p in sorted(by_area[area], key=sort_key):
             url = p["pdf"]
             year = str(p["year"]) if p.get("year") else ""
-            progress = link(p.get("our_progress") or "No progress yet.", url)
-            if paper_path(p):
-                progress += f" {paper_link(p)}"
+            progress = link(p.get("our_progress") or "No progress yet.", url) + progress_extras(p)
             lines.append(
                 f"| {link(p['id'], url)} | {link(p['title'], url)}<br>*{link(p['paper'], url)}* | {link(year, url)} | "
                 f"{link(p['status_label'], url)} | {progress} | {disk(p, project)} |"

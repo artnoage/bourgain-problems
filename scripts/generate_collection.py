@@ -16,7 +16,7 @@ import yaml
 
 from target_pages import AREAS as TARGET_AREAS
 from target_pages import OUR as TARGET_OUR
-from target_pages import PAGES, SLUGS
+from target_pages import LINKS, PAGES, SLUGS
 from texutil import document, prose_to_latex
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -786,21 +786,22 @@ def main() -> None:
                         (dest / "problem.tex").write_text(neutral_roles(tex), encoding="utf-8")
         elif bucket == "SOLVED":
             solution = meta_row["key_citation"]
-        records.append(
-            {
-                "id": pid,
-                "title": meta_row["title"],
-                "area": area,
-                "year": year,
-                "paper": meta_row["paper_short"],
-                "status": bucket,
-                "status_label": label,
-                "our_progress": our,
-                "slug": slug,
-                "pdf": pdf,
-                "solution": solution,
-            }
-        )
+        record = {
+            "id": pid,
+            "title": meta_row["title"],
+            "area": area,
+            "year": year,
+            "paper": meta_row["paper_short"],
+            "status": bucket,
+            "status_label": label,
+            "our_progress": our,
+            "slug": slug,
+            "pdf": pdf,
+            "solution": solution,
+        }
+        if pid in LINKS:
+            record["links"] = [list(pair) for pair in LINKS[pid]]
+        records.append(record)
 
     payload = {
         "description": (
