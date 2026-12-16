@@ -11,7 +11,19 @@ Submitted by [@artnoage](https://github.com/artnoage) on 16 December 2026. A mai
 | [P232](problems/p232-cilleruelo-granville-lattice-points-short-arcs/problem.pdf) | Uniform bounds for lattice points on arcs of length $R^\delta$ for every $0<\delta<1$ | Sent, receipt unavailable |
 | [P300](problems/p300-points-thin-strips-n-points-unit-square-o-every/problem.pdf) | Can $n$ points in the unit square meet every strip of half-width $1/n$ in at most a constant number of points? | P-0083, awaiting review |
 | [P335](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | Prime-field upper bound only. Must every multiplicative subgroup of size at least $p^{2/3+\varepsilon}$ contain an additive triple for sufficiently large primes $p$? | P-0085, awaiting review |
+| [P339](problems/p339-uniform-expansion-sl-p-cayley-graphs/problem.pdf) | Uniform expansion of Cayley graphs of $\mathrm{SL}_2(\mathbb F_p)$ for all primes and all generating sets of each fixed size | P-0086, awaiting review |
 | [P376](problems/p376-markoff-mod-p-graphs-expanders/problem.pdf) | Uniform vertex expansion for the Markoff graphs modulo primes under the three Vieta involutions | P-0084, awaiting review |
+
+## Lean drafts
+
+The [eight Lean drafts](https://github.com/artnoage/open-math-agents/tree/f1d935cb34c32495c65c3f496a4cf6c2ae333283/drafts/bourgain) cover P300, P335, P339 and P376 above, plus the four questions below. They compile with Lean 4.33.1 and the Mathlib version used by Left to Solve. Each file leaves one theorem open for a proof.
+
+| Sheet | Scope of draft |
+| --- | --- |
+| [P175](problems/p175-erdos-szemeredi-z-k-fold-version/problem.pdf) | The integer sum–product conjecture for every fixed $k\ge 2$ |
+| [P269](problems/p269-mcmullen-s-trace-question-cf-semigroups/problem.pdf) | The determinant-one version for some digit alphabet $\{1,\ldots,H\}$. See also [Question 8.1](papers/p327-local-global-conjecture-traces.pdf). |
+| [P288](problems/p288-minimal-spacing-lattice-points-s/problem.pdf) | Minimum chord distance on the unit sphere for $n\not\equiv 0,4,7\pmod 8$ |
+| [P394](problems/p394-gaps-between-sums-two-squares-n-eps/problem.pdf) | Gaps between consecutive sums of two squares for every exponent $\varepsilon>0$ |
 
 ## Existing statements
 
