@@ -4,15 +4,26 @@
 
 ## Proposals
 
-Submitted by [@artnoage](https://github.com/artnoage) on 16 December 2026. A maintainer reviews each [proposal](https://lefttosolve.com/submit) before it appears on the [public list](https://lefttosolve.com/proposed).
+Submitted by [@artnoage](https://github.com/artnoage) from 16 December 2026. A maintainer reviews each [proposal](https://lefttosolve.com/submit) before it appears on the [public list](https://lefttosolve.com/proposed). No proposal had been decided by 18 December.
 
-| Sheet | Question sent for review | Status on 16 December 2026 |
+| Sheet | Question sent for review | Status on 18 December 2026 |
 | --- | --- | --- |
+| [P109](problems/p109-periodic-airy-kdv-strichartz-estimate-l/problem.pdf) | Periodic Airy estimate in $L^8$ with loss $N^\varepsilon$ | P-0097, sent 18 December, awaiting review |
+| [P158](problems/p158-squares-lambda-p-p-rudin/problem.pdf) | Squares are a $\Lambda(p)$ set for every $2<p<4$ | P-0098, sent 18 December, awaiting review |
+| [P175](problems/p175-erdos-szemeredi-z-k-fold-version/problem.pdf) | The integer sum–product conjecture for every fixed $k\ge 2$ | P-0090, sent 17 December, awaiting review |
 | [P232](problems/p232-cilleruelo-granville-lattice-points-short-arcs/problem.pdf) | Uniform bounds for lattice points on arcs of length $R^\delta$ for every $0<\delta<1$ | Sent, receipt unavailable |
-| [P300](problems/p300-points-thin-strips-n-points-unit-square-o-every/problem.pdf) | Can $n$ points in the unit square meet every strip of half-width $1/n$ in at most a constant number of points? | P-0083, awaiting review |
-| [P335](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | Prime-field upper bound only. Must every multiplicative subgroup of size at least $p^{2/3+\varepsilon}$ contain an additive triple for sufficiently large primes $p$? | P-0085, awaiting review |
-| [P339](problems/p339-uniform-expansion-sl-p-cayley-graphs/problem.pdf) | Uniform expansion of Cayley graphs of $\mathrm{SL}_2(\mathbb F_p)$ for all primes and all generating sets of each fixed size | P-0086, awaiting review |
-| [P376](problems/p376-markoff-mod-p-graphs-expanders/problem.pdf) | Uniform vertex expansion for the Markoff graphs modulo primes under the three Vieta involutions | P-0084, awaiting review |
+| [P269](problems/p269-mcmullen-s-trace-question-cf-semigroups/problem.pdf) | Traces with digits in a bounded alphabet, determinant-one version | P-0091, sent 17 December, awaiting review |
+| [P286](problems/p286-ripley-statistic-lattice-points-sphere/problem.pdf) | Pairs of close lattice points on the sphere (Ripley statistic) | P-0094, sent 18 December, awaiting review |
+| [P287](problems/p287-nearest-neighbour-spacing-sphere-exponential/problem.pdf) | Nearest-neighbour spacings on the sphere tend to the exponential law | P-0095, sent 18 December, awaiting review |
+| [P288](problems/p288-minimal-spacing-lattice-points-s/problem.pdf) | Minimum chord distance on the sphere for $n\not\equiv 0,4,7\pmod 8$ | P-0092, sent 17 December, awaiting review |
+| [P289](problems/p289-covering-radius-n-o-s/problem.pdf) | Covering radius $N^{-1/2\pm\varepsilon}$ of lattice points on the sphere | P-0096, sent 18 December, awaiting review |
+| [P300](problems/p300-points-thin-strips-n-points-unit-square-o-every/problem.pdf) | Can $n$ points in the unit square meet every strip of half-width $1/n$ in at most a constant number of points? | P-0083, sent 16 December, awaiting review |
+| [P335](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | Prime-field upper bound only. Must every multiplicative subgroup of size at least $p^{2/3+\varepsilon}$ contain an additive triple for sufficiently large primes $p$? | P-0085, sent 16 December, awaiting review |
+| [P339](problems/p339-uniform-expansion-sl-p-cayley-graphs/problem.pdf) | Uniform expansion of Cayley graphs of $\mathrm{SL}_2(\mathbb F_p)$ for all primes and all generating sets of each fixed size | P-0086, sent 16 December, awaiting review |
+| [P376](problems/p376-markoff-mod-p-graphs-expanders/problem.pdf) | Uniform vertex expansion for the Markoff graphs modulo primes under the three Vieta involutions | P-0084, sent 16 December, awaiting review |
+| [P394](problems/p394-gaps-between-sums-two-squares-n-eps/problem.pdf) | Gaps between consecutive sums of two squares for every $\varepsilon>0$ | P-0093, sent 17 December, awaiting review |
+
+Scheduled for 19 December: P010, both questions of P046 and both questions of P358, as resolved in [#4](https://github.com/paatai/bourgain-problems/pull/4). Lean drafts for these and for P075, P321, P371, P393 and P414 are in the [drafts index](https://github.com/artnoage/open-math-agents/tree/e7e68ec1977b5d70f97b0d7096c543da2ff6f3fe/drafts/bourgain).
 
 ## Lean drafts
 
