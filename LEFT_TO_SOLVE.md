@@ -4,10 +4,13 @@
 
 ## Proposals
 
-Submitted by [@artnoage](https://github.com/artnoage) from 16 December 2026. A maintainer reviews each [proposal](https://lefttosolve.com/submit) before it appears on the [public list](https://lefttosolve.com/proposed). No proposal had been decided by 18 December.
+Submitted by [@artnoage](https://github.com/artnoage) from 16 December 2026. A maintainer reviews each [proposal](https://lefttosolve.com/submit) before it appears on the [public list](https://lefttosolve.com/proposed). No proposal had been decided by 19 December.
 
-| Sheet | Question sent for review | Status on 18 December 2026 |
+| Sheet | Question sent for review | Status on 19 December 2026 |
 | --- | --- | --- |
+| [P010](problems/p010-translation-invariant-l1-isomorphs-complemented/problem.pdf) | Complemented translation-invariant isomorphs of $L^1(G)$, complex scalars | P-0100, sent 19 December, awaiting review |
+| [P046](problems/p046-l1-multipliers-d3-fold-riesz-projection/problem.pdf) | $\ell^1$-multipliers of the tridisc algebra are exactly the $\ell^2$ systems | P-0101, sent 19 December, awaiting review |
+| [P046](problems/p046-l1-multipliers-d3-fold-riesz-projection/problem.pdf) | Proposition 3 for the threefold Riesz projection on $\mathbb T^3$ | P-0102, sent 19 December, awaiting review |
 | [P109](problems/p109-periodic-airy-kdv-strichartz-estimate-l/problem.pdf) | Periodic Airy estimate in $L^8$ with loss $N^\varepsilon$ | P-0097, sent 18 December, awaiting review |
 | [P158](problems/p158-squares-lambda-p-p-rudin/problem.pdf) | Squares are a $\Lambda(p)$ set for every $2<p<4$ | P-0098, sent 18 December, awaiting review |
 | [P175](problems/p175-erdos-szemeredi-z-k-fold-version/problem.pdf) | The integer sum–product conjecture for every fixed $k\ge 2$ | P-0090, sent 17 December, awaiting review |
@@ -20,10 +23,13 @@ Submitted by [@artnoage](https://github.com/artnoage) from 16 December 2026. A m
 | [P300](problems/p300-points-thin-strips-n-points-unit-square-o-every/problem.pdf) | Can $n$ points in the unit square meet every strip of half-width $1/n$ in at most a constant number of points? | P-0083, sent 16 December, awaiting review |
 | [P335](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | Prime-field upper bound only. Must every multiplicative subgroup of size at least $p^{2/3+\varepsilon}$ contain an additive triple for sufficiently large primes $p$? | P-0085, sent 16 December, awaiting review |
 | [P339](problems/p339-uniform-expansion-sl-p-cayley-graphs/problem.pdf) | Uniform expansion of Cayley graphs of $\mathrm{SL}_2(\mathbb F_p)$ for all primes and all generating sets of each fixed size | P-0086, sent 16 December, awaiting review |
+| [P358](problems/p358-influential-coalitions-largest-density-t-influen/problem.pdf) | No influential coalition of size $n/10$ at density above $n^{-\beta}$ | P-0103, sent 19 December, awaiting review |
+| [P358](problems/p358-influential-coalitions-largest-density-t-influen/problem.pdf) | Polynomial density with no influential coalition of size $(1/2-\delta)n$ | P-0104, sent 19 December, awaiting review |
 | [P376](problems/p376-markoff-mod-p-graphs-expanders/problem.pdf) | Uniform vertex expansion for the Markoff graphs modulo primes under the three Vieta involutions | P-0084, sent 16 December, awaiting review |
 | [P394](problems/p394-gaps-between-sums-two-squares-n-eps/problem.pdf) | Gaps between consecutive sums of two squares for every $\varepsilon>0$ | P-0093, sent 17 December, awaiting review |
 
-Scheduled for 19 December: P010, both questions of P046 and both questions of P358, as resolved in [#4](https://github.com/paatai/bourgain-problems/pull/4). Lean drafts for these and for P075, P321, P371, P393 and P414 are in the [drafts index](https://github.com/artnoage/open-math-agents/tree/e7e68ec1977b5d70f97b0d7096c543da2ff6f3fe/drafts/bourgain).
+P010, P046 and P358 follow the scope notes in [#4](https://github.com/paatai/bourgain-problems/pull/4). Scheduled for 20 December: P075, P321, P371, P393 and P414. Lean drafts for all of these are in the [drafts index](https://github.com/artnoage/open-math-agents/tree/e7e68ec1977b5d70f97b0d7096c543da2ff6f3fe/drafts/bourgain).
+
 
 ## Lean drafts
 
