@@ -2918,7 +2918,7 @@ problems:
   paper: Bourgain–Rudnick, Ann. Henri Poincare 12 (2011)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Vaios Laschos (2026), checked against this sheet, no fatal gap found: every regular nodal arc of a nonzero real eigenfunction of frequency lambda on the flat torus has width less than c_eps lambda^{-1+eps} for each eps > 0 (Bourgain-Rudnick Conjecture 1); manuscript and Lean 4 files in problems/p256-width-regular-nodal-arcs-t/proof/'
   slug: width-regular-nodal-arcs-t
   pdf: problems/p256-width-regular-nodal-arcs-t/problem.pdf
   solution: ''
@@ -4688,7 +4688,7 @@ problems:
   paper: Bourgain–Demeter, arXiv:1811.11919 (2018)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'claimed by Vaios Laschos (2026), checked against this sheet, no fatal gap found: for each k >= 2, Q_k(N) <= C_k N^{1/k}, with no logarithmic loss, including Rudin''s conjecture for squares; manuscript and Lean 4 files in problems/p416-lower-exponent-d-q-bourgain-demeter/proof/'
   slug: rudin-s-conjecture-k-th-power-analogue
   pdf: problems/p414-rudin-s-conjecture-k-th-power-analogue/problem.pdf
   solution: ''
@@ -4710,8 +4710,7 @@ problems:
   paper: Bourgain–Demeter, arXiv:1811.11919 (2018)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED
-  our_progress: 'verified (passed hostile audit and blind reconstruction): count <= C_k(N^{1/k} + omega(q));
-    the conjecture Q_k(N) <~ N^{1/k} is open'
+  our_progress: 'claimed by Vaios Laschos (2026), checked against this sheet, no fatal gap found: for each k >= 2, the number of integers t with P(t) in an N-term arithmetic progression is at most C_k N^{1/k}, for every integer polynomial P of degree k and every nonzero step; manuscript and Lean 4 files in problems/p416-lower-exponent-d-q-bourgain-demeter/proof/'
   slug: lower-exponent-d-q-bourgain-demeter
   pdf: problems/p416-lower-exponent-d-q-bourgain-demeter/problem.pdf
   solution: ''

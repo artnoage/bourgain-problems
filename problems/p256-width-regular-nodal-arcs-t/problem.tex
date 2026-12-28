@@ -75,7 +75,12 @@ Pointer in the status table: Bourgain-Rudnick, Ann. Henri Poincare 12 (2011), ar
 
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Vaios Laschos, checked against this sheet, no fatal gap found.}
+
+Vaios Laschos contributed the manuscript ``Bourgain--Rudnick Conjecture 1 on the width of nodal arcs on the torus'' and a Lean~4 development, in \path{problems/p256-width-regular-nodal-arcs-t/proof/} (pull request \#10). For every \(\varepsilon>0\) there is \(c_\varepsilon>0\) such that every regular arc \(C\) contained in the zero set of a nonzero real eigenfunction of the flat torus \(\mathbb T^2\) of frequency \(\lambda\) satisfies \(w(C)<c_\varepsilon\lambda^{-1+\varepsilon}\). The estimate applies to each regular arc, including one through a crossing. This is Conjecture 1 of Bourgain and Rudnick.
+
+The manuscript was checked line by line against this sheet, including the continuation through crossings and the lower bound, and the Lean development was rebuilt; the kernel replay passed and the audited statements use only the standard axioms.
+
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
