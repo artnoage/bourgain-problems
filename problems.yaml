@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P301, P403 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P301, P403, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -4910,12 +4910,12 @@ problems:
   area: Harmonic analysis
   year: 2018
   paper: Bourgain et al., Amer. J. Math. 141 (2019)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED (part claimed)
-  our_progress: No progress yet.
-  slug: dimension-free-discrete-maximal-bounds-b-q
-  pdf: problems/p408-dimension-free-discrete-maximal-bounds-b-q/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): for every real q in [1, ∞) and every p > 1, the maximal function over all radii of the balls of ℓ^q is bounded on ℓ^p(Z^d) with a constant that does not depend on d. Z. Wang, hexagon:2612.09420v1, 27 December 2026, Theorem 1.1 (unrefereed, AI-assisted; proof checked by this project, our check). For the Euclidean balls (q = 2) the bound was claimed before by S.-C. Mao, arXiv:2609.10083v2, by K. Jin and Q. Su, arXiv:2609.08433v3, and by Hormozi, Niksiński and Wróbel, arXiv:2609.10763v1 (preprints, not checked here)'
 - id: P409
   title: 'Discrete cubes: extend the dimension-free maximal bound to p ∈ (1, 3/2]'
   area: Harmonic analysis

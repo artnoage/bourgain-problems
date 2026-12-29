@@ -1,0 +1,5 @@
+# P408: dimension-free discrete maximal bounds for the ℓ^q balls
+
+This problem is now recorded as solved in the literature (claimed). The solution, its author and its status are in the table of solved problems in the [main README](../../README.md), and our check of the proof is [here](../../source/hunt-2026-12-29/lit-checks/P408.md).
+
+The former sheet has the earlier literature and a remark of this project (22 December 2026): for permutation-invariant symmetric convex bodies the dimension-free bounds can fail, which answers Question 1.9 of J. Niksiński, arXiv:2608.17302v1; its proof is in [source/hunt-2026-12-20/targets/scout-dynamics/p408-dimension-free-discrete-maximal-bq](../../source/hunt-2026-12-20/targets/scout-dynamics/p408-dimension-free-discrete-maximal-bq). The sheet as it was before the solution: [PDF](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p408-dimension-free-discrete-maximal-bounds-b-q/problem.pdf), [TeX](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p408-dimension-free-discrete-maximal-bounds-b-q/problem.tex).
