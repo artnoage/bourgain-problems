@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P151, P152, P223, P262, P301, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P151, P152, P223, P262, P301, P317, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -3852,12 +3852,12 @@ problems:
   area: Partial differential equations and mathematical physics
   year: 2013
   paper: Bourgain, arXiv:1308.4422 (2013)
-  status: OPEN
-  status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): limsup N(phi_n)/n <= (2/j)^2 - eps_1 with eps_1 > 5.332e-5 for Dirichlet eigenfunctions of every bounded open planar set whose complement has finitely many components, about 17000 times the explicit improvement 3.1e-9 of Bourgain, by a sharpened inradius Faber-Krahn stability lemma (reduced exactly to a one-dimensional weighted eigenvalue problem, 485 exact rational certificates) and a linear-program bookkeeping; the method cannot exceed 3.29e-3 with area and inradius alone (claimed, not independently reconstructed); the conjectured sharp constant 2/pi remains open'
-  slug: optimal-pleijel-constant-pi-polterovich
-  pdf: problems/p317-optimal-pleijel-constant-pi-polterovich/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-generated; proof checked by this project)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes for Dirichlet eigenfunctions (claimed): on every bounded connected plane domain with piecewise smooth Lipschitz boundary, and for every real orthonormal basis of Dirichlet eigenfunctions, the upper limit of the number of nodal domains of the k-th eigenfunction divided by k is at most 2/π, and rectangles show that this constant is optimal. Kaiwen Jin, The sharp planar Pleijel constant for Dirichlet eigenfunctions (GitHub archive MColbrook/AIM, 20 December 2026), Theorem 1.1. The paper is unrefereed and AI-generated; this project checked the whole proof, with its own programs for the identity and the sign condition behind the key lemma, and found no gap (our check). Not covered by that theorem: the Neumann half of Polterovich''s question, and domains with a rough boundary, for which this project''s earlier bound (2/j)² − 5.3·10⁻⁵ stands (former sheet)'
 - id: P318
   title: Faber-Krahn-type improvements for nodal counts of random models
   area: Partial differential equations and mathematical physics
