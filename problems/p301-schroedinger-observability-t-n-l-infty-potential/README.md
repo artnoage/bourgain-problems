@@ -1,0 +1,5 @@
+# P301: observability for the Schrödinger equation on tori with bounded potentials
+
+This problem is now recorded as solved in the literature (claimed). The solution, its author and its status are in the table of solved problems in the [main README](../../README.md), and our check of the proof is [here](../../source/hunt-2026-12-29/lit-checks/P301.md).
+
+The former sheet has this project's partial result (22 December 2026): observability in every dimension for real bounded potentials with some positive fractional smoothness, from the note [papers/p301-schroedinger-observability-rough-potentials.pdf](../../papers/p301-schroedinger-observability-rough-potentials.pdf). The sheet as it was before the solution: [PDF](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p301-schroedinger-observability-t-n-l-infty-potential/problem.pdf), [TeX](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p301-schroedinger-observability-t-n-l-infty-potential/problem.tex).

@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P403 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P301, P403 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -3673,16 +3673,12 @@ problems:
   area: Partial differential equations and mathematical physics
   year: 2013
   paper: Bourgain–Burq–Zworski, JEMS 15 (2013)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED
-  our_progress: 'verified (passed hostile audit and blind reconstruction), partial: on the standard
-    torus of every dimension d the observability inequality from every non-empty open set and in every
-    time T > 0 holds for real bounded time-independent potentials in W^{s,1}(T^d) with some s > 0 (for
-    example bounded functions of bounded variation); as far as we know new for d >= 4. General V in
-    L^infty(T^n), n >= 4, stays open'
-  slug: schroedinger-observability-t-n-l-infty-potential
-  pdf: problems/p301-schroedinger-observability-t-n-l-infty-potential/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): for every n, every non-empty open set, every T > 0 and every real time-independent V in L^∞, also on irrational flat tori. Z. Wang, hexagon:2612.09439v2, 27 December 2026, Theorem 1.2 (unrefereed, AI-assisted; proof checked by this project, our check). On the standard torus it also follows from K. Yang, arXiv:2612.31158v1, Theorem 1.7 (unrefereed, AI-assisted), together with N. Burq and H. Zhu, arXiv:2509.23965v2, Theorems 1.8 and 1.11 (unrefereed). The case n = 3 is due to Bourgain (LNM 2116, 2014). An earlier partial result of this project, for bounded potentials with some fractional smoothness in every dimension, is in our note'
 - id: P302
   title: Lipschitz dependence of the propagator on rough potentials, other manifolds
   area: Partial differential equations and mathematical physics
