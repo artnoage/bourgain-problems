@@ -2,7 +2,7 @@
 
 A public collection of open problems found in Jean Bourgain's papers, assembled by Grok Bot.
 
-The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P068, P223, P301, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
+The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P223, P301, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
 
 Status disks at the end of each problem line: <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> partial progress by this project or by a credited author · <img src="assets/status/open.svg" width="20" height="20" alt="open"> still open · <img src="assets/status/known.svg" width="20" height="20" alt="known"> solved before, in the literature.
 
@@ -12,20 +12,20 @@ How to read the green and half disks: unless another author is named, the proofs
 
 | Status | Problems | Sheet |
 | --- | ---: | --- |
-| OPEN | 82 | PDF |
+| OPEN | 81 | PDF |
 | PARTIALLY SOLVED IN THE LITERATURE | 57 | PDF |
 | UNCLEAR | 15 | PDF |
 | PARTIALLY SOLVED IN THIS REPO | 41 | PDF |
 | SOLVED IN THIS REPO | 48 | PDF |
-| SOLVED IN THE LITERATURE | 184 | citation only |
+| SOLVED IN THE LITERATURE | 185 | citation only |
 | EXCLUDED | 2 | not worked |
 | Total | 429 | |
 
 Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). SOLVED IN THE LITERATURE counts the yellow disks.
 
-Problem PDFs in this commit: **243**.
+Problem PDFs in this commit: **242**.
 
-Sheets with no work in this collection: **147** (our progress: No progress yet.).
+Sheets with no work in this collection: **146** (our progress: No progress yet.).
 
 Sheets where this collection has a recorded argument, newest first (date: when the result shown was recorded in the project's audit records, Pacific time):
 
@@ -137,7 +137,7 @@ Sheets where this collection has a recorded argument, newest first (date: when t
 - [Ergodic theory](#ergodic-theory) (11)
 - [Additive combinatorics](#additive-combinatorics) (16)
 - [Banach spaces and functional analysis](#banach-spaces-and-functional-analysis) (8)
-- [Convex and metric geometry](#convex-and-metric-geometry) (4)
+- [Convex and metric geometry](#convex-and-metric-geometry) (3)
 - [Complex analysis](#complex-analysis) (8)
 - [Operator theory](#operator-theory) (1)
 - [Probability](#probability) (1)
@@ -398,7 +398,6 @@ Status in the tables is the literature verdict. Our progress is work recorded in
 
 | ID | Title and source | Year | Status | Our progress | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | --- | --- | ---: | --- | --- | :---: |
-| [P041](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf) | [is K(E) needed in log N ≥ βK^{-q}n?](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf)<br>*[Bourgain–Milman, C. R. Acad. Sci. Paris 300 (1985)](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf)* | [1985](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf) | [OPEN](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf) | [No progress yet.](problems/p041-k-e-needed-log-n-k-q-n/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P049](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf) | [Improving the n log n covering estimate (weak (1,1) for convex bodies)](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf)<br>*[Bourgain, preprint IHES/M/86/17 (1986)](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf)* | [1986](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf) | [OPEN](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf) | [partial progress, verified (passed hostile audit and blind reconstruction): the covering estimate holds with the weak type (1,1) constant of the body in place of n log n, hence with n for Euclidean balls; for general convex bodies an improvement is equivalent to an improvement of that constant and stays open](problems/p049-improving-n-log-n-covering-estimate-weak-convex/problem.pdf) | <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> |
 | [P069](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf) | [isometric fixed points of the projection-body map](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf)<br>*[Bourgain–Lindenstrauss, LNM 1317 (1988)](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf)* | [1988](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf) | [OPEN](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf) | [verified (passed hostile audit and blind reconstruction), partial: (1) the two questions have different answers: for every n >= 3 there is a space X whose ball is a k-fold projection body for every k although no iterate Z^i(B_X) is a linear image of B_X, so Weil's equivalence for polytopes fails for general convex bodies; (2) for unit balls that are linear images of bodies of revolution, n >= 3: X is isometric to the space with ball Z(B_X) if and only if X = l_2^n or X = l_2^(n-1) + R (l_infinity-sum), the iterates of the projection body operator converge to the ball except for cylinders, and the second class is described through the iteration. The general classification stays open](problems/p069-isometric-fixed-points-projection-body-map/problem.pdf) [paper (PDF)](papers/p069-iterated-projection-bodies.pdf) | <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> |
 | [P070](problems/p070-max-banach-mazur-distance-cube/problem.pdf) | [max Banach–Mazur distance to the cube](problems/p070-max-banach-mazur-distance-cube/problem.pdf)<br>*[Bourgain–Szarek, Israel J. Math. 62 (1988)](problems/p070-max-banach-mazur-distance-cube/problem.pdf)* | [1988](problems/p070-max-banach-mazur-distance-cube/problem.pdf) | [PARTIALLY SOLVED (claimed)](problems/p070-max-banach-mazur-distance-cube/problem.pdf) | [No progress yet.](problems/p070-max-banach-mazur-distance-cube/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
@@ -640,6 +639,7 @@ These are the problems whose literature verdict is SOLVED. The last column cites
 
 | ID | Title and source | Year | Solution | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | --- | --- | ---: | --- | :---: |
+| P041 | is K(E) needed in log N ≥ βK^{-q}n?<br>*Bourgain–Milman, C. R. Acad. Sci. Paris 300 (1985)* | 1985 | No, K(E) is not needed (claimed): if E is C-isomorphic to a subspace of ℓ_∞^N, N ≥ 2, and has cotype q < ∞, then log N ≥ β_1 n with β_1 > 0 depending only on C, q and C_q(E), for real and complex scalars; this is also Pisier's Conjecture 5 of 1981. It follows from D. J. Altschuler and K. Tikhomirov, [arXiv:2612.36542v1](https://arxiv.org/abs/2612.36542v1), 21 December 2026, Theorem 1.3 and the bound after the proof of Theorem 1.1 (unrefereed; the proof was generated by AI, the authors wrote the exposition), and it is Theorem 1.1 of L. Eriksson, AIRR [ARR-2026-10CR47APH18AMR93](https://airr.science/papers/ARR-2026-10CR47APH18AMR93/) v2, 27 December 2026 (working paper, AI-assisted). Both proofs were checked by this project ([our check](source/hunt-2026-12-29/lit-checks/P041.md)) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P043 | embeddings into low-dimensional normed spaces<br>*Bourgain, Israel J. Math. 52 (1985)* | 1985 | [Matoušek, Israel J. Math. 93 (1996)](https://doi.org/10.1007/bf02761110); [Naor](https://doi.org/10.2140/gt.2021.25.1631), [arXiv:1905.01280](https://arxiv.org/abs/1905.01280) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P044 | Euclidean distortion: log n vs log n/log log n<br>*Bourgain, Israel J. Math. 52 (1985)* | 1985 | [Linial–London–Rabinovich, Combinatorica 15 (1995)](https://doi.org/10.1007/BF01200757) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P050 | Large dilates of triangles / simplices in positive-density sets<br>*Bourgain, Israel J. Math. 54 (1986)* | 1986 | Solved (claimed) for Bourgain's planar question: 'Triangles in sets of positive upper density in the plane', [hexagon:2611.00302](https://hexagonmath.org/abs/2611.00302) v1 (contributed by P. Durcik, 11 November 2026), Theorem 1.1, proves that every measurable E in R^2 of positive upper Banach density (implied by positive upper density) contains a translate of a rotation of lambda*Delta for every set Delta of three noncollinear points and every lambda >= lambda0. The formal proof is [Palomar PALOMAR-2026-11-10-000004](https://data.palomar-registry.org/entries/PALOMAR-2026-11-10-000004-v1.json), theorem Auto.triangles_in_the_plane, kernel-checked on 9 November 2026 with Lean's kernel, nanoda and con-ron. The note is primarily AI-generated and the Lean proof was generated by Claude Opus 5.5; unrefereed, with no independent human review of the proof or of the formal statement on record. The analogue for n-simplices in R^n, n >= 3, which Bourgain did not ask, remains open. The second reader confirmed the match. | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
