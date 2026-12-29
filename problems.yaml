@@ -4602,7 +4602,7 @@ problems:
   paper: Bourgain–Kontorovich–Magee, arXiv:1507.07993 (2015)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'verified (passed hostile audit and blind reconstruction): yes, as the literature predicted. For a convex cocompact non-elementary Gamma < SL_2(Z) with -e and no other torsion, the asymptotic formula of Oh and Winter for Haar matrix coefficients, with a rate independent of q and an error polynomial in q, holds for every q >= 1 coprime to a fixed q_0, square-free or not, for all compactly supported C^1 functions on the cover, those odd under -e included; so do their Theorem 1.5 (Bowen-Margulis-Sullivan measure) and Theorem 2.15 (congruence transfer operators). The statement was announced by Oh and Winter and by Sarkar, and for delta > 1/2 it can be put together from known theorems; new is a complete written proof for delta <= 1/2, for the Haar form and for odd functions, with the expansion theorem of Bourgain and Varju. AI-generated proof, not refereed, not checked by a human. Not covered: moduli not coprime to q_0, explicit rates, groups with parabolic elements'
   slug: uniform-exponential-mixing-oh-winter-arbitrary-m
   pdf: problems/p382-uniform-exponential-mixing-oh-winter-arbitrary-m/problem.pdf
   solution: ''

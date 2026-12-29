@@ -1,0 +1,1231 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Uniform exponential mixing for convex cocompact congruence subgroups of SL(2,Z), for all moduli},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem*{thmC}{Theorem C}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter
+\@secpenalty=0
+\newcommand{\keepwithlist}{\@beginparpenalty=10000 }
+\makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\HH}{\mathbb{H}^2}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\ga}{\gamma}
+\newcommand{\de}{\delta}
+\newcommand{\De}{\Delta}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\vth}{\vartheta}
+\newcommand{\La}{\Lambda}
+\newcommand{\Om}{\Omega}
+\newcommand{\om}{\omega}
+\newcommand{\si}{\sigma}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\hM}{\widehat{\mathcal{M}}}
+\newcommand{\hU}{\widehat{U}}
+\newcommand{\hR}{\widehat{R}}
+\newcommand{\hSi}{\widehat{\Sigma}^+}
+\newcommand{\hsi}{\widehat{\sigma}}
+\newcommand{\wt}{\widetilde}
+\newcommand{\wh}{\widehat}
+\newcommand{\bs}{\backslash}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\pt}[1]{\mathbf{1}_{#1}}
+\newcommand{\BMS}{\mathrm{BMS}}
+\newcommand{\BR}{\mathrm{BR}}
+\newcommand{\BRs}{\mathrm{BR}_*}
+\newcommand{\Haar}{\mathrm{Haar}}
+\newcommand{\lm}[2]{\mathsf{m}^{#1}_{#2}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\SO}{SO}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\Lip}{Lip}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\supp}{supp}
+
+\begin{document}
+
+\title[Uniform exponential mixing for all moduli]{Uniform exponential mixing for convex cocompact\\ congruence subgroups of $\mathrm{SL}_2(\mathbb Z)$, for all moduli}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{29 December 2026}
+
+\subjclass[2020]{Primary 37A25, 37D40; Secondary 11F06, 22E40, 37D35}
+
+\keywords{Exponential mixing, geodesic flow, congruence subgroup, thin group, expander, transfer operator}
+
+\begin{abstract}
+Let $\Ga$ be a non-elementary convex cocompact subgroup of $\SL_2(\Z)$ that contains $-e$ and no other torsion element, and let $\Ga(q)$ be its congruence subgroup of level $q$. Oh and Winter (2016) proved that the flow $\Ga(q)g\mapsto\Ga(q)ga_t$ on $\Ga(q)\bs\SL_2(\R)$ is exponentially mixing, with a rate that does not depend on $q$ and an error that is polynomial in $q$, for all square-free $q$ that are coprime to a fixed integer $q_0$. It was expected, and it has been announced several times, that the restriction to square-free $q$ can be removed. We write out a proof for all $q$ coprime to $q_0$, for Haar measure and for the Bowen--Margulis--Sullivan measure. The functions are arbitrary $C^1$ functions with compact support; those that are odd under $-e$ are included. If the critical exponent $\de$ of $\Ga$ is larger than $\frac12$, then the result can be deduced from known theorems. The new case is $\de\le\frac12$. We follow the method of Oh and Winter. For bounded frequencies we use the strategy of Bourgain, Kontorovich and Magee, of Magee, Oh and Winter, of Magee, and of Sarkar. The $\ell^2$-flattening lemma is replaced by the expansion theorem of Bourgain and Varj\'u for arbitrary moduli, a decoupling argument, and a lower bound for the dimension of new representations of $\SL_2(\Z/q\Z)$. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $G=\SL_2(\R)$ and $a_t=\diag(e^{t/2},e^{-t/2})$. Let $\Ga<\SL_2(\Z)$ be non-elementary and convex cocompact; so $\Ga$ is finitely generated and has no parabolic elements. We assume that $\Ga$ contains the negative identity $-e$ and no other torsion element. Let $\de$ be the critical exponent of $\Ga$. It is equal to the Hausdorff dimension of the limit set of $\Ga$, and $0<\de<1$. For an integer $q\ge1$ let
+\[
+\Ga(q)=\{\ga\in\Ga:\ga\equiv e\bmod q\},\qquad G_q=\SL_2(\Z/q\Z).
+\]
+Right translation by $a_t$ on $\Ga(q)\bs G$ is the geodesic flow of the hyperbolic surface $\Ga(q)\bs\HH$ if $-e\in\Ga(q)$. If $-e\notin\Ga(q)$, then it is the lift of the geodesic flow to a double cover of the unit tangent bundle. Fix a Haar measure $dg$ on $G$, and denote the induced measure on $\Ga(q)\bs G$ also by $dg$.
+
+Oh and Winter \cite[Theorem~1.1]{OW16} proved that there are $\eta>0$, $C$ and $q_0$ such that for all \emph{square-free} $q$ coprime to $q_0$ and all $\psi_1,\psi_2\in C_c^1(\Ga(q)\bs G)$,
+\begin{equation}\label{eq:OW}
+e^{(1-\de)t}\int_{\Ga(q)\bs G}\psi_1(ga_t)\psi_2(g)\,dg=\frac{m_q^{\BR}(\psi_1)\,m_q^{\BRs}(\psi_2)}{m_q^{\BMS}(\Ga(q)\bs G)}+O\bigl(\norm{\psi_1}_{C^1}\norm{\psi_2}_{C^1}\,q^Ce^{-\eta t}\bigr)
+\end{equation}
+as $t\to+\infty$, where the implied constant is uniform for all functions whose supports project into a fixed compact subset of $\Ga\bs G$. Here $m_q^{\BMS}$, $m_q^{\BR}$ and $m_q^{\BRs}$ are the Bowen--Margulis--Sullivan measure and the unstable and the stable Burger--Roblin measure on $\Ga(q)\bs G$. They are normalised compatibly with $dg$; see Section~\ref{subsec:measures}. This is an analogue of Selberg's $\frac3{16}$ theorem for thin groups. For $\de>\frac12$ and square-free $q$ a uniform spectral gap was proved earlier by Bourgain, Gamburd and Sarnak \cite[Theorem~1.1]{BGS11}.
+
+The restriction to square-free $q$ comes from the $\ell^2$-flattening lemma of Bourgain, Gamburd and Sarnak, which is used in \cite[Lemma~4.7]{OW16}. Oh and Winter write \cite[Remark~1.2(3)]{OW16}: ``One would expect the results described in this paper to hold without the assumption that $q$ is square free; the missing piece is the $\ell^2$ flattening lemma''. In a remark at the end of their introduction, added after submission, they say that new arguments, based on the expansion theorem of Bourgain and Varj\'u \cite{BV12}, allow one to remove the assumption. They add that these arguments ``are described in a recent preprint'', namely \cite{BKM15} (final version: \cite[Appendix~A]{MOW19}), for the setting of their joint work with Magee, now \cite{MOW19}, ``and should require only minor modification to apply in our setting''. In that preprint Bourgain, Kontorovich and Magee write at the end of the introduction: ``We expect analogous arguments will also prove the uniform exponential mixing result in [\dots, Theorem~1.1] for arbitrary moduli'', where the reference is to \cite{OW16}. As far as we know, no such proof has been written out for convex cocompact $\Ga$. We do this here.
+
+\subsection{Results}\label{subsec:results}
+The norm $\norm{\psi}_{C^1}$ is the supremum of $|\psi|$ plus the supremum of the derivatives of $\psi$ along left-invariant unit vector fields; see Section~\ref{subsec:groups}. Functions may be complex-valued.
+
+\begin{theorem}[Haar measure]\label{thm:haar}
+There are $\eta>0$, $C>0$ and an integer $q_0>1$, which depend only on $\Ga$, with the following property. Let $\cQ\subset\Ga\bs G$ be compact. There is a constant $C_{\cQ}$, which depends only on $\Ga$ and $\cQ$, such that for every integer $q\ge1$ coprime to $q_0$, all $\psi_1,\psi_2\in C_c^1(\Ga(q)\bs G)$ whose supports project into $\cQ$, and all $t\ge0$,
+\[
+\Bigl|e^{(1-\de)t}\int_{\Ga(q)\bs G}\psi_1(ga_t)\psi_2(g)\,dg-\frac{m_q^{\BR}(\psi_1)\,m_q^{\BRs}(\psi_2)}{m_q^{\BMS}(\Ga(q)\bs G)}\Bigr|\le C_{\cQ}\,\norm{\psi_1}_{C^1}\norm{\psi_2}_{C^1}\,q^{C}e^{-\eta t}.
+\]
+\end{theorem}
+
+\begin{theorem}[Bowen--Margulis--Sullivan measure]\label{thm:bms}
+Let $q_0$ be as in Theorem~\ref{thm:haar}. There are $\eta,C>0$, which depend only on $\Ga$, such that for every $q\ge1$ coprime to $q_0$, all $\psi_1,\psi_2\in C_c^1(\Ga(q)\bs G)$ and all $t\ge0$,
+\[
+\Bigl|\int\psi_1(ga_t)\psi_2(g)\,dm_q^{\BMS}(g)-\frac{m_q^{\BMS}(\psi_1)\,m_q^{\BMS}(\psi_2)}{m_q^{\BMS}(\Ga(q)\bs G)}\Bigr|\le C\,\norm{\psi_1}_{C^1}\norm{\psi_2}_{C^1}\,q^{C}e^{-\eta t}.
+\]
+\end{theorem}
+
+The third theorem is about transfer operators. The geodesic flow on the support of $m_1^{\BMS}$ is coded by a Markov section. This gives a probability space $(\hU,\nu)$ and, for real $a$ close to $0$ and $b\in\R$, the congruence transfer operators $\hM_{ab,q}$ of \cite{OW16}, which act on functions $H$ on $\hU$ with values in $L^2(G_q)$. The definitions, also of the norm $\norm{H}_{D,b}$, are recalled in Sections~\ref{subsec:coding} and~\ref{subsec:transfer}. Let $L^2_0(G_q)$ be the space of functions on $G_q$ with sum $0$.
+
+\begin{theorem}[congruence transfer operators]\label{thm:op}
+Let $q_0$ be as in Theorem~\ref{thm:haar}. There are $a_0,\eps,C>0$, which depend only on $\Ga$, such that for every $q\ge1$ coprime to $q_0$, all $|a|\le a_0$, $b\in\R$ and $m\ge0$, and every $H:\hU\to L^2_0(G_q)$ with $\norm{H}_{D,b}<\infty$,
+\[
+\bnorm{\hM^m_{ab,q}H}_{L^2(\nu;L^2(G_q))}\le C\,q^{C}e^{-\eps m}\norm{H}_{D,b}.
+\]
+\end{theorem}
+
+Theorems~\ref{thm:haar}, \ref{thm:bms} and~\ref{thm:op} are Theorems~1.1, 1.5 and~2.15 of \cite{OW16} without the words ``square free''. In \cite{OW16} the functions $\psi_1,\psi_2$ are real. This makes no difference, because the formulas are bilinear. The norm in Theorem~\ref{thm:op} is not larger than the norm in \cite[Theorem~2.15]{OW16}.
+
+\medskip
+\emph{Functions that are odd under $-e$.} If $q>1$ is coprime to $q_0$, then $-e\notin\Ga(q)$, and so there are functions on $\Ga(q)\bs G$ with $\psi(-g)=-\psi(g)$. They are included in Theorems~\ref{thm:haar} and~\ref{thm:bms}. Our proof does not distinguish between even and odd functions, and it never passes to $\PSL_2(\R)$ or to a quotient of $G_q$ by its centre. A proof on $\PSL_2(\R)$ would lose the odd functions at three places. The cocycle in the coding has to take values in $\SL_2(\Z)$, signs included (Section~\ref{subsec:coding}). The spectral gap has to hold on all of $L_0^2(G_q)$ (Corollary~\ref{cor:gap}). And the lower bound for dimensions has to cover representations in which $-1$ acts non-trivially (Lemma~\ref{lem:dim}).
+
+\subsection{What was known}\label{subsec:known}
+\emph{The case $\de>\frac12$.} Oh and Winter note after their Theorem~1.1 that for $\de>\frac12$ a version of it was known before, and that the main contribution of their theorem lies in the groups with $\de\le\frac12$. The same is true for our theorems. The theorem of Bourgain and Varj\'u \cite[Theorem~1]{BV12} gives expansion for all $q$. If $\de>\frac12$, then by \cite[Theorem~1.2]{BGS11} expansion for a family of normal subgroups of finite index is equivalent to a uniform spectral gap for the Laplace operator. By Edwards and Oh \cite[Theorem~1.1]{EO21} a spectral gap implies the asymptotic formula for functions on the unit tangent bundle, with uniform constants and Sobolev norms, and a smoothing argument leads to $C^1$ functions. For functions that are odd under $-e$ only tempered representations occur, and their matrix coefficients decay fast enough if $\de>\frac12$. We have not seen this deduction written out. Edwards and Oh state the uniform version for square-free $q$ \cite[Corollary~1.3]{EO21} and remark in a footnote that the square-free condition may be removed. Calder\'on and Magee \cite[Theorem~2]{CM25} give an explicit spectral gap for Schottky groups with $\de>\frac45$ and all moduli without small prime factors.
+
+\emph{Transfer operators and counting.} Magee, Oh and Winter \cite[Theorem~4]{MOW19}, in a paper with an appendix by Bourgain, Kontorovich and Magee, prove bounds of the same type as Theorem~\ref{thm:op} for Schottky semigroups in $\SL_2(\Z)$ and for all moduli that are coprime to a fixed integer. This is the closest refereed predecessor of Theorem~\ref{thm:op}. The setting of \cite{MOW19} includes Schottky groups. By a theorem of Button, as quoted in \cite[Section~2.2]{CM25}, every convex cocompact hyperbolic surface of infinite area is the quotient of $\HH$ by a Fuchsian Schottky group. So, up to the factor $\pm e$, the groups $\Ga$ considered here are Schottky groups. The coding in \cite{MOW19} comes from the action on the boundary and not from a Markov section of the flow, and the application is a uniform counting theorem \cite[Theorem~1]{MOW19}, not mixing. It seems likely that Theorem~\ref{thm:bms} can also be deduced from \cite[Theorem~4]{MOW19}. We have not seen this written out. For semigroups in $\SO(n,1)$ see Sarkar \cite{Sar25}.
+
+\emph{The Teichm\"uller flow.} Magee \cite[Theorems~1.4(C) and~3.5]{Mag19} proves uniform exponential mixing of the Teichm\"uller flow on congruence covers of moduli spaces of abelian differentials, for all moduli that are coprime to a fixed integer. This is a different flow, but the chain of arguments is the same as here.
+
+\emph{Other groups.} Sarkar \cite[Theorems~1.3 and~1.4]{Sar22} proves uniform exponential mixing of the frame flow for convex cocompact thin subgroups of $\SO(n,1)$, for the Bowen--Margulis--Sullivan measure and for Haar measure, and for square-free ideals. In the remark after \cite[Theorem~1.3]{Sar22} he says that for $n\ne3$ the square-free hypothesis in that theorem can be removed with the help of a theorem of He and de Saxc\'e. His thesis \cite[Theorem~3.2.1 and Remark~3.2.2]{Sar22t} contains the same theorem and the same remark. The introduction of the earlier preprint \cite{Sar19} on the geodesic flow speaks of all congruence covers for ideals that avoid finitely many prime ideals, but the results \cite[Theorem~1.1 and Corollary~1.1.1]{Sar19} are stated for square-free ideals. The preprint \cite[Theorem~1.1]{Sar26} states the result for the Bowen--Margulis--Sullivan measure, for geometrically finite groups and all $q$ coprime to $q_0$ if $n\ne3$. It is proved there for groups with parabolic elements, and for the other groups the preprint refers to \cite{Sar22} and \cite{Sar22t}. These papers work on $\SO(n,1)^\circ$, where functions that are odd under $-e$ do not occur. Oh's recent survey \cite[Theorem~7.7]{Oh26} states uniform mixing for square-free $q$.
+
+\emph{Resonances.} For all moduli coprime to a fixed integer, uniform resonance-free strips for $\Ga(q)\bs\HH$ are stated in the preprints \cite[Theorem~1.1]{BKM15} and \cite[Theorem~1.10]{Soa24}. They contain no theorem on mixing. (The preprint \cite{BKM15} was superseded by the appendix of \cite{MOW19}, which contains neither the theorem on resonances nor the sentence quoted in Section~\ref{subsec:question}.)
+
+\subsection{What is new}\label{subsec:new}
+The positive answer was expected. The strategy for bounded frequencies is not ours. It is due to Bourgain, Kontorovich and Magee \cite[Appendix~A]{MOW19}, to Magee, Oh and Winter \cite{MOW19}, to Magee \cite{Mag19} and to Sarkar \cite{Sar22}, and the general frame is that of Oh and Winter \cite{OW16}. As far as we know, the following is new.
+\begin{enumerate}
+\item[(i)] A complete written proof of Theorems~\ref{thm:haar} and~\ref{thm:bms} for all $q$ coprime to $q_0$. The part that does not follow from known theorems is the case $\de\le\frac12$.
+\item[(ii)] The explicit treatment of functions that are odd under $-e$.
+\item[(iii)] A passage from the Bowen--Margulis--Sullivan measure to Haar measure in which all constants are uniform under translation by $\Ga$, and therefore in $q$ (Section~\ref{sec:haar}).
+\item[(iv)] A short counting argument for the fact that return sets generate Zariski dense groups (Lemma~\ref{lem:return}).
+\end{enumerate}
+
+\subsection{What stays open}\label{subsec:open}
+We do not treat moduli that have a common factor with $q_0$. The integer $q_0$ is divisible by all primes below a constant that depends on $\Ga$, and we do not compute it. The expansion theorem of \cite{BV12} holds for all $q$. But if $q$ is not coprime to $q_0$, then $\Ga(q)\bs\Ga$ is in general a proper subgroup of $G_q$, and Sections~\ref{sec:return} and~\ref{sec:new} would have to be changed. We give no values for $\eta$ and $C$; according to \cite[Remark~1.2(2)]{OW16} the optimal power would be $q^3$. We avoid the $\ell^2$-flattening lemma for general measures on $G_q$, and we do not prove it. A flattening theorem for arbitrary $q$, under a condition of non-concentration, is stated in the preprint \cite[Theorem~2.4]{Zha26}; we do not use it. We do not treat groups with parabolic elements, other groups $\SO(n,1)$ or the frame flow, and we derive no consequences for resonances and zeta functions.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+(1)~As in \cite{OW16}, a Laplace transform reduces Theorem~\ref{thm:bms} to Theorem~\ref{thm:op}. For $|b|>1$ the bound in Theorem~\ref{thm:op} holds for every normal subgroup of finite index. This is the method of Dolgopyat, and it is carried out in \cite[Section~3]{OW16}. The square-free condition is needed there only for $|b|\le1$.
+
+(2)~Let $|b|\le1$. The space $L^2_0(G_q)$ splits into spaces of new functions, one for each divisor $d\ne1$ of $q$, and it suffices to consider the functions that are new at level $q$. An iterate of $\hM_{ab,q}$ of length comparable to $\log q$ is a sum of convolutions on $G_q$. The measures in these convolutions come from products of cocycle values along words of length comparable to $\log q$. The main step is the bound
+\begin{equation}\label{eq:flatintro}
+\norm{\nu_0}_2\le C\,q^{1/10}|G_q|^{-1/2}
+\end{equation}
+for such a measure $\nu_0$. Except for the factor $q^{1/10}$ this is the norm of the uniform measure of the same mass. To prove \eqref{eq:flatintro} we divide the words into long blocks. In each block a window of fixed length is free, and the rest is frozen. After a small change of the weights the windows are independent, and the convolution operator becomes a sum of products of operators, one for each window. Each of them contracts $L^2_0(G_q)$ by a factor $\rho_0<1$ that does not depend on $q$ or on the length of the blocks. This follows from the theorem of Bourgain and Varj\'u, because only finitely many sets of generators occur.
+
+(3)~If all prime factors of $q$ are at least $11$, then every non-zero space of new functions that is invariant under left translations has dimension at least $q^{2/3}$. A trace argument turns this into a gain of $q^{-1/3}$ for convolutions of new functions with $\nu_0$, which is more than the loss of $q^{1/10}$ in \eqref{eq:flatintro}.
+
+(4)~For the passage to Haar measure we replace $\psi_1$ and $\psi_2$, along the unstable and the stable leaves, by functions that have the same integrals with respect to the leaf measures of the Bowen--Margulis--Sullivan measure as the original functions have with respect to Lebesgue measure. This is the argument of \cite[Section~5.2]{OW16}. The functions live on up to $|G_q|$ translates of a fixed compact set, and we check that no constant depends on the translate.
+
+\medskip
+\emph{A second proof.} A second proof of Theorem~\ref{thm:haar}, by a different route, was found independently by another AI agent from the statement alone; it is kept with the project files, is not used here, and has not been checked by a human either.
+
+\medskip
+\emph{What we quote.} We use the following results without proof: the theorem of Bourgain and Varj\'u \cite[Theorem~1]{BV12}; for one fixed Markov section, the facts from \cite[Section~2]{OW16} that are recalled in Section~\ref{sec:setting}, the inequalities \cite[(3.2) and~(3.5)]{OW16}, \cite[Lemmas~3.5 and~4.13]{OW16} and \cite[Theorem~3.3]{OW16}, which contain no condition on $q$; and exponential mixing on the single space $\Ga\bs G$. All other steps are proved here, except for standard facts such as the Kurosh subgroup theorem and Fourier inversion.
+
+\medskip
+\emph{Constants.} We denote by $C$ constants $\ge1$ that depend only on $\Ga$ and on the coding, which is fixed once and for all in Section~\ref{subsec:coding}; in Section~\ref{sec:haar} they may also depend on $\cQ$. Their values may change from line to line. Constants with an index, such as $C_1$, keep their value. No constant depends on $q$, $a$, $b$, $m$, $t$ or on the functions, unless we say so.
+
+
+\section{Setting}\label{sec:setting}
+
+Most of this section recalls definitions and facts from \cite[Section~2]{OW16}. We indicate the few points where we add something.
+
+\subsection{Groups and norms}\label{subsec:groups}
+For $s,t\in\R$ let
+\[
+n^+_s=\begin{pmatrix}1&0\\ s&1\end{pmatrix},\qquad n^-_s=\begin{pmatrix}1&s\\0&1\end{pmatrix},\qquad a_t=\begin{pmatrix}e^{t/2}&0\\0&e^{-t/2}\end{pmatrix},
+\]
+and let $N^\pm=\{n^\pm_s:s\in\R\}$, $A=\{a_t:t\in\R\}$ and $P=N^-A=AN^-$. Then
+\begin{equation}\label{eq:comm}
+n^+_sa_t=a_tn^+_{e^ts},\qquad n^-_sa_t=a_tn^-_{e^{-t}s}.
+\end{equation}
+So $N^+$ is expanded and $N^-$ is contracted by $g\mapsto ga_t$, $t>0$. As in \cite{OW16}, let $d$ be a left $G$-invariant and right $\SO_2(\R)$-invariant Riemannian metric on $G$ with $d(e,a_t)=|t|$. We use the same letter for the induced metrics on quotients $\Ga'\bs G$ by subgroups $\Ga'<\Ga$. For $\psi\in C^1(\Ga'\bs G)$ let
+\[
+\norm{\psi}_{C^1}=\sup|\psi|+\sup_X\sup|X\psi|,
+\]
+where $X$ runs through the unit vectors of the Lie algebra of $G$, which act as left-invariant vector fields. We integrate the derivative of $\psi$ along $x\,c(\cdot)$, where $c$ is a curve from $e$ to $g$ whose length is close to $d(e,g)$, and get
+\begin{equation}\label{eq:lipC1}
+|\psi(xg)-\psi(x)|\le\norm{\psi}_{C^1}\,d(e,g)\quad(x\in\Ga'\bs G,\ g\in G),\qquad d(e,n^\pm_s)\le C|s|.
+\end{equation}
+
+The space $L^2(G_q)$ is taken with respect to counting measure, and $L^2_0(G_q)$ is the subspace of functions with sum $0$. We have $|G_q|=q^3\prod_{p\mid q}(1-p^{-2})\le q^3$; here and below $p$ denotes primes. The formula $R(g)\vphi(h)=\vphi(hg)$ defines a unitary representation of $G_q$ on $L^2(G_q)$. For a complex measure $\mu$ on $G_q$ we put $\norm{\mu}_1=\sum_h|\mu(h)|$, $\norm{\mu}_2=(\sum_h|\mu(h)|^2)^{1/2}$ and
+\begin{equation}\label{eq:conv}
+T_\mu=\sum_{h\in G_q}\mu(h)R(h^{-1}),\qquad\text{that is,}\qquad T_\mu\vphi(g)=\sum_{h\in G_q}\mu(h)\vphi(gh^{-1}).
+\end{equation}
+In \cite[Section~4]{OW16} this function is denoted by $\mu*\vphi$. We have $\norm{T_\mu\vphi}_2\le\norm{\mu}_1\norm{\vphi}_2$. We write $\pt{g}$ for the point mass at $g$; then $T_{\pt{gh}}=R((gh)^{-1})=R(h^{-1})R(g^{-1})$. Let $\pi_q:\SL_2(\Z)\to G_q$ be the reduction modulo $q$. Elements of $\Ga$ act on $L^2(G_q)$ through $\pi_q$, and we often omit $\pi_q$ in the notation.
+
+\subsection{Measures}\label{subsec:measures}
+The group $G$ acts on the upper half plane $\HH$ and on its boundary $\partial\HH=\R\cup\{\infty\}$ by M\"obius transformations. Fix a base point $o\in\HH$ in the convex hull of the limit set of $\Ga$. For $g\in G$ let $g^\pm=\lim_{t\to\pm\infty}ga_t\cdot i\in\partial\HH$; so $g^+=g\cdot\infty$ and $g^-=g\cdot0$. For $\xi\in\partial\HH$ and $x,y\in\HH$ let
+\[
+\beta_\xi(x,y)=\lim_{s\to\infty}\bigl(d(\xi_s,x)-d(\xi_s,y)\bigr)
+\]
+be the Busemann function, where $\xi_s$ is a geodesic ray to $\xi$. We write $\beta_\xi(x,g)$ for $\beta_\xi(x,g\cdot i)$. Let $\{\mu^\de_x\}_{x\in\HH}$ be the Patterson--Sullivan density of $\Ga$, and let $\{\mu^1_x\}_{x\in\HH}$ be a constant multiple of the family of visual probability measures. For $\vth\in\{1,\de\}$ we have
+\begin{equation}\label{eq:density}
+\ga_*\mu^\vth_x=\mu^\vth_{\ga x}\quad(\ga\in\Ga),\qquad \frac{d\mu^\vth_x}{d\mu^\vth_y}(\xi)=e^{\vth\beta_\xi(y,x)},
+\end{equation}
+and for $\vth=1$ the first relation holds for all $\ga\in G$. For $\vth_+,\vth_-\in\{1,\de\}$ we define a measure on $G$ by
+\begin{equation}\label{eq:mtilde}
+d\wt m^{\vth_+,\vth_-}(g)=e^{\vth_+\beta_{g^+}(o,g)+\vth_-\beta_{g^-}(o,g)}\,d\mu^{\vth_+}_o(g^+)\,d\mu^{\vth_-}_o(g^-)\,ds,\qquad s=\beta_{g^-}(o,g).
+\end{equation}
+Here $g\mapsto(g^+,g^-,s)$ is a two-to-one covering of $\{(\xi,\xi')\in(\partial\HH)^2:\xi\ne\xi'\}\times\R$ by $G$, and \eqref{eq:mtilde} is the pull-back of the measure on this space. By \cite[Sections~2 and~5.2]{OW16},
+\begin{equation}\label{eq:names}
+\wt m^{\BMS}=\wt m^{\de,\de},\qquad \wt m^{\BR}=\wt m^{1,\de},\qquad \wt m^{\BRs}=\wt m^{\de,1},\qquad \wt m^{\Haar}=\wt m^{1,1}.
+\end{equation}
+By \eqref{eq:density} all four measures are left $\Ga$-invariant, and $\wt m^{1,1}$ is left $G$-invariant. So $\wt m^{1,1}$ is a Haar measure. For each of the four measures and each subgroup $\Ga'<\Ga$ of finite index, the induced measure $m$ on $\Ga'\bs G$ is defined by
+\begin{equation}\label{eq:induced}
+\int_{\Ga'\bs G}\sum_{\ga\in\Ga'}F(\ga g)\,dm(g)=\int_GF\,d\wt m\qquad(F\in C_c(G)).
+\end{equation}
+For $\Ga'=\Ga(q)$ we write $m_q^{\BMS}$, $m_q^{\BR}$, $m_q^{\BRs}$ and $dg$, and for $\Ga'=\Ga$ we omit the index.
+
+\emph{Normalisation.} We multiply $\{\mu_x^1\}$ by a constant such that $\wt m^{1,1}$ is equal to the given Haar measure $dg$. This is what the words ``normalised compatibly with $dg$'' in Section~\ref{subsec:question} mean. If the Patterson--Sullivan density is multiplied by a constant $\kappa>0$, then $m^{\BR}_q$ and $m_q^{\BRs}$ are multiplied by $\kappa$ and $m_q^{\BMS}$ by $\kappa^2$. So Theorem~\ref{thm:haar} does not depend on this constant, and in Theorem~\ref{thm:bms} only the constant $C$ changes. We choose it such that $m^{\BMS}(\Ga\bs G)=1$. Then
+\begin{equation}\label{eq:mass}
+m_q^{\BMS}(\Ga(q)\bs G)=[\Ga:\Ga(q)]\le|G_q|\le q^3 .
+\end{equation}
+
+\subsection{The coding}\label{subsec:coding}
+Here we follow \cite[Sections~2.1, 2.2 and~2.5]{OW16}. The number $q$ does not occur. Let $\Om$ be the support of $m^{\BMS}$ in $\Ga\bs G$. It is compact. Let $\cR=\bigsqcup_{i\in\cA}R_i$, $\cA=\{1,\dots,k\}$, $k\ge2$, be a Markov section for the flow $a_t$ on $\Om$ in the sense of \cite[Definition~2.1]{OW16}. So
+\[
+R_i=[U_i,S_i]=\{[u,y]:u\in U_i,\ y\in S_i\},
+\]
+where $U_i$ and $S_i$ are small compact neighbourhoods of a point $z_i$ in $z_iN^+\cap\Om$ and in $z_iN^-\cap\Om$, and $[u,y]$ is the local intersection of $uN^-$ and $yN^+A$. Let $U=\bigsqcup_iU_i$. Let $\tau:\cR\to(0,\infty)$ be the first return time and $\cP(x)=xa_{\tau(x)}$ the first return map. Let $\pi_S:\cR\to U$, $\pi_S([u,y])=u$, and
+\[
+\hsi=\pi_S\circ\cP:U\to U .
+\]
+We have $\inf\tau>0$ and $\tau\le\alpha$, where $\alpha$ is the size of the section; indeed $\Om=\bigcup_iR_ia_{[0,\alpha]}$. As in \cite{OW16}, $\alpha$ is less than $\frac1{1000}$ of the injectivity radius of $\Ga$, that is, of the infimum of $d(g,\ga g)$ over all $g\in G$ with $\Ga g\in\Om$ and all $\ga\in\Ga\setminus\{e\}$. We include $\ga=-e$ here. This is no problem, because $d(g,-g)=d(e,-e)>0$ for all $g$.
+
+Let $\Tr$ be the transition matrix: $\Tr_{ij}=1$ if $\operatorname{int}(R_i)\cap\cP^{-1}(\operatorname{int}(R_j))\ne\emptyset$, and $\Tr_{ij}=0$ otherwise. By \cite[Section~2.1]{OW16}, where results of Ratner, Bowen and Bowen--Ruelle are quoted, the Markov section can be chosen such that $\Tr$ is topologically mixing. So there is $m_0\ge1$ such that all entries of $\Tr^m$ are positive for all $m\ge m_0$. (If $\Tr^{m_0}$ is positive, then no row of $\Tr$ vanishes, and so $\Tr^{m_0+1}=\Tr\cdot\Tr^{m_0}$ is positive.) The Markov section and $m_0$ are fixed from now on.
+
+\medskip
+\emph{Cores and sequences.} The cores of $\cR$ and $U$ are
+\[
+\hR=\{x\in\cR:\cP^mx\in\operatorname{int}(\cR)\text{ for all }m\in\Z\},\qquad \hU=\{u\in U:\hsi^mu\in\operatorname{int}(U)\text{ for all }m\ge0\};
+\]
+see \cite[Definition~2.2]{OW16}. Here the interior of $U_i$ is taken in $z_iN^+\cap\Om$. The set $\hR$ is $\cP$-invariant, and $\hU$ is $\hsi$-invariant. Let $\hU_i=\hU\cap U_i$. Let $\Sigma^+$ be the space of admissible sequences $x=(x_0,x_1,\dots)$ in $\cA$, that is, $\Tr_{x_jx_{j+1}}=1$ for all $j$. Let $\si$ be the shift, and for $\theta\in(0,1)$ let $d_\theta(x,x')=\theta^{\min\{j:x_j\ne x'_j\}}$ for $x\ne x'$. In \cite[Definition~2.5]{OW16} a subset $\hSi\subset\Sigma^+$ and a bijection $\zeta^+:\hSi\to\hU$ are defined. It intertwines $\si$ and $\hsi$, and $\zeta^+(x)$ lies in $U_{x_0}$. We identify $\hSi$ with $\hU$ by $\zeta^+$. If $x\in\hSi$ and $\Tr_{jx_0}=1$, then $jx=(j,x_0,x_1,\dots)$ lies in $\hSi$ by the Markov property, and these points $jx$ are the preimages of $x$ under $\hsi$.
+
+\medskip
+\emph{Stable leaves.} We will need the following in Section~\ref{sec:bms}. Let $u\in\hU_i$ and $y\in S_i$ be such that $x=[u,y]$ lies in $\hR$. Then there are $j\in\cA$ and $y_1\in S_j$ such that
+\begin{equation}\label{eq:stable}
+u,x\in R_i\cap\cP^{-1}R_j,\qquad \tau(x)=\tau(u),\qquad \cP(x)=[\hsi u,y_1]\in\hR .
+\end{equation}
+To see this, let $j$ be such that $x\in\operatorname{int}(R_i)\cap\cP^{-1}(\operatorname{int}(R_j))$. The point $z_i$ is an interior point of $S_i$, and $u=[x,z_i]$. By the Markov property $\cP(u)$ lies in $[\cP(x),S_j]$. So $u=xn^-_s$ and $\cP(u)=\cP(x)n^-_{s'}$ with small $s,s'$. Hence $xa_{\tau(u)}n^-_{e^{-\tau(u)}s}=ua_{\tau(u)}=xa_{\tau(x)}n^-_{s'}$. All displacements here are small compared with the injectivity radius of $\Ga$, so $a_{\tau(u)-\tau(x)}\in N^-$, and $\tau(u)=\tau(x)$. The points $\cP(u)$ and $\cP(x)$ have the same image under $\pi_S$, which is $\hsi u$. So $\cP(x)=[\hsi u,y_1]$ with some $y_1\in S_j$, and $\cP(x)\in\hR$ because $\hR$ is $\cP$-invariant.
+
+\medskip
+\emph{Cylinders.} A cylinder of length $m$ is a non-empty set of the form $\{x\in\hSi:x_0=i_0,\dots,x_m=i_m\}$. It is regarded as a subset of $\hU$. It is open in $\hU$, and the cylinders of length $0$ are the sets $\hU_i$. For $u,u'$ in the same $\hU_i$ let
+\[
+D(u,u')=\inf\{\diam(\mathsf C):\mathsf C\text{ a cylinder that contains $u$ and $u'$}\},
+\]
+where the diameter is taken with respect to $d$; see \cite[(3.1)]{OW16}. Clearly $d(u,u')\le D(u,u')$. By \cite[(3.2) and Lemma~3.5]{OW16} there is $\rho_1\in(0,1)$ such that every cylinder of length $m$ has diameter at most $C\rho_1^m$. The number $\theta<1$ has to be close enough to $1$ for the results of \cite{OW16}, and we also take $\theta\ge\rho_1$. If $x_0=x'_0$, and if $x$ and $x'$ first differ at the place $n\ge1$, then they lie in a common cylinder of length $n-1$. Hence
+\begin{equation}\label{eq:Dtheta}
+D(\zeta^+x,\zeta^+x')\le C\,d_\theta(x,x')\qquad(x,x'\in\hSi,\ x_0=x_0').
+\end{equation}
+
+\medskip
+\emph{Lifts and cocycle.} We choose lifts $\wt R_i=[\wt U_i,\wt S_i]\subset G$ of the sets $R_i$ and put $\wt\cR=\bigsqcup_i\wt R_i$. For $x\in\cR$ let $\wt x$ be the lift of $x$ in $\wt\cR$. The cocycle $c:\cR\to\Ga$ is defined by
+\begin{equation}\label{eq:cocycle}
+\wt xa_{\tau(x)}\in c(x)\wt\cR .
+\end{equation}
+By \cite[Lemma~2.14]{OW16} it is constant on $R_i\cap\cP^{-1}R_j$ for all $i,j$ with $\Tr_{ij}=1$, and we write $c(i,j)$ for this constant. Thus, for $x\in\hSi$ and $n\ge1$,
+\begin{equation}\label{eq:cn}
+c(x)=c(x_0,x_1),\qquad c_n(x):=c(x)c(\si x)\cdots c(\si^{n-1}x)=c(x_0,x_1)c(x_1,x_2)\cdots c(x_{n-1},x_n).
+\end{equation}
+
+We never pass to $\PSL_2(\R)$. In \cite{OW16} the group $\Ga$ is sometimes regarded as a torsion-free subgroup of $\PSL_2(\R)$. Since $-e\in\Ga$, the space $\Ga\bs\SL_2(\R)$ is the same as the quotient of $\PSL_2(\R)$ by the image of $\Ga$. So the flow and the Markov section are the same. A difference arises only in the choice of the lifts. Here the lifts are taken in $\SL_2(\R)$, and the cocycle $c$ has values in $\Ga\subset\SL_2(\Z)$, signs included. The proof of \cite[Lemma~2.14]{OW16} uses only that the lifts are small compared with the injectivity radius of $\Ga$, and we have included $-e$ in the definition of this radius.
+
+Let $\Ga'$ be a normal subgroup of $\Ga$ of finite index. Then the sets $\Ga'\ga\wt R_i$, $\ga\in\Ga'\bs\Ga$, form a Markov section for the flow on $\Ga'\bs G$. Its return time is the lift of $\tau$, and on $\hU\times(\Ga'\bs\Ga)$ the map that corresponds to $\hsi$ is $(u,\ga)\mapsto(\hsi u,\ga c(u))$; see \cite[Section~2.5]{OW16}.
+
+\medskip
+\emph{Words.} A word $\alpha$ of length $|\alpha|=n$ is written as $\alpha=(\alpha_n,\dots,\alpha_1)$, and $\alpha x$ is the sequence $(\alpha_n,\dots,\alpha_1,x_0,x_1,\dots)$. In every sum over words only those words are allowed for which the concatenations that occur are admissible. For a function $f$ on $\hSi$ let $f_n=\sum_{j=0}^{n-1}f\circ\si^j$ be the Birkhoff sums. Then
+\begin{equation}\label{eq:birk}
+f_n(\alpha x)=\sum_{i=1}^nf(\alpha_i\alpha_{i-1}\cdots\alpha_1x)\qquad(|\alpha|=n).
+\end{equation}
+
+\subsection{Transfer operators}\label{subsec:transfer}
+We follow \cite[Sections~2.3--2.5]{OW16}. For real $a$ with small $|a|$ let $\lambda_a>0$ be the largest eigenvalue of the transfer operator with potential $-(\de+a)\tau$, and let $h_a>0$ be the corresponding eigenfunction. So
+\[
+\sum_je^{-(\de+a)\tau(jx)}h_a(jx)=\lambda_ah_a(x),\qquad\lambda_0=1.
+\]
+Here and below $j$ runs through the letters with $\Tr_{jx_0}=1$. The numbers $\lambda_a$ and the functions $h_a$ depend continuously on $a$. As in \cite[(2.5)]{OW16} let
+\begin{equation}\label{eq:fa}
+f^{(a)}=-(\de+a)\tau+\log h_0-\log h_0\circ\si-\log\lambda_a .
+\end{equation}
+There are $a_0\in(0,1)$ and constants $M,L$ such that for $|a|\le a_0$
+\begin{equation}\label{eq:ML}
+|f^{(a)}|+\tau\le M,\qquad \Lip_{d_\theta}(f^{(a)})+\Lip_{d_\theta}(\tau)\le L .
+\end{equation}
+We will decrease $a_0$ a finite number of times; it depends only on $\Ga$ and the coding. Put $L'=L\theta/(1-\theta)$. Let $x,x'\in\hSi$, and let $\alpha$ be a word of length $n$ for which $\alpha x$ and $\alpha x'$ are admissible. Then $d_\theta(\alpha_i\cdots\alpha_1x,\alpha_i\cdots\alpha_1x')\le\theta^id_\theta(x,x')$, and by \eqref{eq:birk}
+\begin{equation}\label{eq:distortion}
+|f^{(a)}_n(\alpha x)-f^{(a)}_n(\alpha x')|\le L'd_\theta(x,x'),\qquad|\tau_n(\alpha x)-\tau_n(\alpha x')|\le L'd_\theta(x,x').
+\end{equation}
+
+We will use three facts. In them $x\in\hSi$, $n\ge1$ and $|a|\le a_0$ are arbitrary.
+\begin{align}
+&\sum_{|\alpha|=n}e^{f^{(a)}_n(\alpha x)}\le C_1,\tag{F1}\label{F1}\\
+&\sum_{|\alpha|=n}e^{f^{(0)}_n(\alpha x)}=1,\tag{F2}\label{F2}\\
+&\sum_{|\alpha|=n,\ c_{n+1}(y\alpha x)=v}e^{f^{(0)}_n(\alpha x)}\le C_2e^{-\de n\inf\tau}\qquad(y\in\cA,\ v\in\Ga).\tag{F3}\label{F3}
+\end{align}
+The first is \cite[Lemma~4.11]{OW16}. To prove it, let $w=h_a/h_0$. By \eqref{eq:fa} we have $\sum_je^{f^{(a)}(jx)}w(jx)=w(x)$, and by iteration $\sum_{|\alpha|=n}e^{f_n^{(a)}(\alpha x)}w(\alpha x)=w(x)$. So the sum in \eqref{F1} is at most $\sup w/\inf w$, and this is bounded for $|a|\le a_0$. For $a=0$ we have $w=1$, and this gives \eqref{F2}. The third fact is \cite[Lemma~4.13]{OW16}. It is deduced there from Sullivan's shadow lemma for the points $vo$, $v\in\Ga$. Our cocycle has values in $\SL_2(\Z)$. The words with $c_{n+1}(y\alpha x)=v$ are among the words for which the two sides agree in $\PSL_2(\Z)$, and so the lemma applies to our cocycle.
+
+Let $\nu$ be the equilibrium state of $-\de\tau$, regarded as a probability measure on $\hU\cong\hSi$. By \cite[Theorem~2.11]{OW16} and \eqref{eq:fa},
+\begin{equation}\label{eq:nuinv}
+\int\sum_je^{f^{(0)}(jx)}g(jx)\,d\nu(x)=\int g\,d\nu\qquad\text{for bounded measurable }g .
+\end{equation}
+
+\medskip
+\emph{Congruence transfer operators.} Let $\Ga'$ be a normal subgroup of $\Ga$ of finite index and $F=\Ga'\bs\Ga$. The group $F$ acts on $\C^F=L^2(F)$ by $R(g)\vphi(h)=\vphi(hg)$. For $|a|\le a_0$, $b\in\R$, $n\ge0$ and bounded $H:\hSi\to\C^F$ let
+\begin{equation}\label{eq:Mab}
+(\hM_{ab}^nH)(x)=\sum_{|\alpha|=n}e^{(f^{(a)}_n+ib\tau_n)(\alpha x)}R\bigl(c_n(\alpha x)^{-1}\bigr)H(\alpha x).
+\end{equation}
+This is the $n$-th power of the operator with $n=1$, because $c_{n+1}(j\alpha x)=c(j\alpha x)c_n(\alpha x)$. Written on $\hU\times F$ it is
+\[
+(\hM_{ab}^nH)(u,\ga)=\sum_{\hsi^nu'=u}e^{(f_n^{(a)}+ib\tau_n)(u')}H\bigl(u',\ga c_n(u')^{-1}\bigr),
+\]
+and this is the operator of \cite[Section~2.5]{OW16}. If $\pi_q(\Ga)=G_q$, then we take $\Ga'=\Ga(q)$, identify $F$ with $G_q$ and write $\hM_{ab,q}$. We denote the norm of $L^2(F)$ by $|\cdot|$. Since $R(\cdot)$ is unitary, \eqref{F1} gives
+\begin{equation}\label{eq:supbound}
+\sup|\hM^n_{ab}H|\le C_1\sup|H|\qquad(n\ge0,\ |a|\le a_0,\ b\in\R).
+\end{equation}
+
+\medskip
+\emph{Norms.} For $H:\hU\to\C^F$ let
+\begin{gather}
+\Lip_D(H)=\sup\Bigl\{\frac{|H(u)-H(u')|}{D(u,u')}:u\ne u'\in\hU_i,\ i\in\cA\Bigr\},\qquad\norm{H}_{D,b}=\sup|H|+\frac{\Lip_D(H)}{1+|b|},\notag\\
+\norm{H}_\theta=\sup|H|+\Lip_{d_\theta}(H).\notag
+\end{gather}
+Since $d\le D$, the norm $\norm{H}_{D,b}$ is at most the norm $\norm{H}_{1,b}$ of \cite[(2.7)]{OW16}. By \eqref{eq:Dtheta},
+\begin{equation}\label{eq:thetaD}
+\norm{H}_\theta\le C\bigl(\sup|H|+\Lip_D(H)\bigr);
+\end{equation}
+if $x_0\ne x_0'$, then $d_\theta(x,x')=1$, and the difference of the values is at most $2\sup|H|$. A function $H$ with $\Lip_D(H)<\infty$ is continuous on $\hU$. Indeed, let $u\in\hU$. For every $m$ the cylinder of length $m$ that contains $u$ is an open neighbourhood of $u$ in $\hU$. So $D(u,u')\to0$ as $u'\to u$ in $\hU$.
+
+\subsection{Two theorems that we quote}\label{subsec:quoted}
+The first theorem is the only place where the arithmetic of $\Ga$ enters, except for elementary facts about $\SL_2(\Z)$ and $\SL_2(\Z/q\Z)$.
+
+\begin{thmA}[Bourgain and Varj\'u {\cite[Theorem~1]{BV12}}]
+Let $S\subset\SL_d(\Z)$ be finite and symmetric. Assume that $S$ generates a subgroup $G<\SL_d(\Z)$ which is Zariski dense in $\SL_d$. Then $\cG(\pi_q(G),\pi_q(S))$ form a family of expanders, when $S$ is fixed and $q$ runs through the integers. Moreover, there is an integer $q_0$ such that $\pi_q(G)=\SL_d(\Z/q\Z)$ if $q$ is prime to $q_0$.
+\end{thmA}
+
+In \cite[Section~1]{BV12} the vertices of the Cayley graph $\cG(G,S)$ are the elements of $G$, and two vertices $x,y$ are connected exactly if $y\in Sx$. The graphs form a family of expanders if
+\[
+c(\cG)=\min_{|X|\le|V|/2}\frac{|\partial X|}{|X|}
+\]
+is bounded away from zero. Here $X$ runs through the non-empty sets of vertices with at most half of all vertices, and $\partial X$ is the set of edges that connect $X$ to its complement.
+
+The second theorem is about the single space $\Ga\bs G$. Recall that $m^{\BMS}(\Ga\bs G)=1$.
+
+\begin{thmC}[exponential mixing on $\Ga\bs G$]
+There are $\eta_1,C>0$ such that for all $\vphi,\psi\in C_c^1(\Ga\bs G)$ and $t\ge0$
+\[
+\Bigl|\int\vphi(ga_t)\psi(g)\,dm^{\BMS}(g)-m^{\BMS}(\vphi)\,m^{\BMS}(\psi)\Bigr|\le Ce^{-\eta_1t}\norm{\vphi}_{C^1}\norm{\psi}_{C^1}.
+\]
+\end{thmC}
+
+This is \cite[Theorem~1.5]{OW16} for $q=1$. For a fixed quotient Oh and Winter attribute it to Stoyanov.
+
+
+\section{Frequencies \texorpdfstring{$|b|>1$}{|b|>1}}\label{sec:high}
+
+This part is due to Oh and Winter. It needs no condition on the modulus. For $E>0$ let $\cK_E$ be the set of all positive functions $h\in C(\hU)$ such that
+\[
+|h(u)-h(u')|\le E\,h(u')\,D(u,u')\qquad(u,u'\in\hU_i,\ i\in\cA).
+\]
+
+\begin{thmB}[Oh and Winter {\cite[Theorem~3.3]{OW16}}]
+There are $N\in\N$, $E>1$, $\eps'\in(0,1)$ and $a_0\in(0,1)$ such that for all $|a|<a_0$ and $|b|>1$ there is a finite family of operators $\cN_{J,a}:C(\hU)\to C(\hU)$, $J\in\cJ(b)$, which does not depend on $\Ga'$, with the following properties.
+\begin{enumerate}
+\item[(1)] $\cN_{J,a}$ maps $\cK_{E|b|}$ into itself.
+\item[(2)] $\int|\cN_{J,a}h|^2\,d\nu\le(1-\eps')\int|h|^2\,d\nu$ for all $h\in\cK_{E|b|}$.
+\item[(3)] Let $\Ga'$ be a normal subgroup of $\Ga$ of finite index, $F=\Ga'\bs\Ga$, $h\in\cK_{E|b|}$ and $H\in C(\hU,\C^F)$, such that
+\begin{equation}\label{eq:cone}
+|H|\le h\quad\text{and}\quad|H(u)-H(u')|\le E|b|\,h(u)\,D(u,u')\qquad(u,u'\in\hU_i,\ i\in\cA).
+\end{equation}
+Then there is $J\in\cJ(b)$ such that \eqref{eq:cone} also holds for the pair $(\cN_{J,a}h,\hM_{ab}^NH)$ in place of $(h,H)$.
+\end{enumerate}
+\end{thmB}
+
+In \cite{OW16} the range of $b$ is $|b|>b_0$, and $b_0=1$ is chosen after \cite[(3.13)]{OW16}. Any other fixed $b_0\ge1$ would do as well. Then the constants in Section~\ref{sec:low} would depend on $b_0$, because there $|b|\le1$ is only used to bound $|b|$ by a constant. The group $\Ga'$ is an arbitrary normal subgroup of finite index in \cite[Section~3]{OW16}. It enters the proof only through two facts: the cocycle $c$ is locally constant, and $R(\cdot)$ is unitary. The operators are $\cN_{J,a}h=\hM_{a0}^N(\beta_Jh)$, where $\hM_{a0}$ is taken for $\Ga'=\Ga$ and $\beta_J$ is a function on $\hU$ that does not depend on $\Ga'$.
+
+\begin{lemma}\label{lem:high}
+There are $a_0,\eps_1,C>0$, which depend only on $\Ga$, such that for every normal subgroup $\Ga'<\Ga$ of finite index, with $F=\Ga'\bs\Ga$, all $|a|\le a_0$, $|b|>1$ and $m\ge0$, and all $H:\hU\to\C^F$ with $\norm{H}_{D,b}<\infty$,
+\[
+\norm{\hM^m_{ab}H}_{L^2(\nu;\C^F)}\le Ce^{-\eps_1m}\norm{H}_{D,b}.
+\]
+\end{lemma}
+
+\begin{proof}
+We decrease $a_0$ such that Theorem~B holds for $|a|\le a_0$. The function $H$ is continuous; see the end of Section~\ref{subsec:transfer}. Let $H\ne0$, and let $h_0$ be the constant function $2\norm{H}_{D,b}$. Then $h_0\in\cK_{E|b|}$ and $|H|\le h_0$. Since $|b|>1$,
+\[
+\Lip_D(H)\le(1+|b|)\norm{H}_{D,b}\le2|b|\,\norm{H}_{D,b}=|b|h_0\le E|b|h_0 .
+\]
+So \eqref{eq:cone} holds for $(h_0,H)$. By (1) and (3) we find inductively $J_j\in\cJ(b)$ and $h_{j+1}=\cN_{J_j,a}h_j\in\cK_{E|b|}$ such that \eqref{eq:cone} holds for the pairs $(h_j,\hM^{jN}_{ab}H)$. The functions $\hM^{jN}_{ab}H$ are continuous by the second inequality in \eqref{eq:cone}. By (2), and because $\nu$ is a probability measure,
+\[
+\norm{\hM^{jN}_{ab}H}_{L^2(\nu)}\le\norm{h_j}_{L^2(\nu)}\le(1-\eps')^{j/2}\,2\norm{H}_{D,b}\qquad(j\ge0).
+\]
+
+It remains to treat the exponents that are not multiples of $N$. Let $G:\hU\to\C^F$ be bounded and measurable. By the Cauchy--Schwarz inequality, \eqref{F1} and \eqref{eq:ML},
+\[
+|\hM_{ab}G(x)|^2\le C_1\sum_je^{f^{(a)}(jx)}|G(jx)|^2\le C_1e^{2M}\sum_je^{f^{(0)}(jx)}|G(jx)|^2 .
+\]
+By \eqref{eq:nuinv} the integral of the last sum with respect to $\nu$ is $\int|G|^2\,d\nu$. So $\norm{\hM_{ab}G}_{L^2(\nu)}\le C\norm{G}_{L^2(\nu)}$ with a constant that does not depend on $a$, $b$ and $\Ga'$. For $m=jN+r$ with $0\le r<N$ we apply this $r$ times to $G=\hM_{ab}^{jN}H,\hM_{ab}^{jN+1}H,\dots$ and get the assertion with $\eps_1=|\log(1-\eps')|/(2N)$.
+\end{proof}
+
+\begin{remark}[on the proof of Theorem~B]
+For the reader who wants to check the proof in \cite{OW16} we add a detail to the proof of \cite[Lemma~3.19]{OW16}. In this remark we use the notation of \cite[Section~3]{OW16}. The lemma says that for every cylinder $\mathsf C_m$ there are $i\in\{1,2\}$ and $j$ with $\mathsf D_j\subset\mathsf C_m$ such that $|\chi^{(i)}[H,h](u)|\le1$ for all $u\in\wh{Z}_j$. For $u\in\wh Z_j$ let $v(u)$ and $w(u)$ be the two summands in the numerator of $\chi^{(i)}[H,h](u)$. In the main case one has $|H(v_i(u))|\ge\frac14h(v_i(u))$, and the proof gives an index $j$ such that the angle $\wt\theta$ between $v(u)$ and $w(u)$ is at least $\frac14c_2\eps_1$ for all $u\in\wh Z_j$, where $c_2=\de_0\rho/16$. Then it is assumed without loss of generality that $|v|\le|w|$, and $i=1$ is taken. But $i$ has to be the same for all $u\in\wh Z_j$, while the inequality between $|v(u)|$ and $|w(u)|$ may depend on $u$. It suffices to take the constant $\mu$ a little smaller. By \cite[Lemma~3.17(1) and~(3.8)]{OW16} the numbers $h(v_i(u))$ and $\exp(f_N^{(a)}(v_i(u)))$ vary on $\wh Z_j$ at most by the factors $2$ and $c_0A_0$, and $\frac14h(v_i(u))\le|H(v_i(u))|\le h(v_i(u))$. So $|v(u)|$ and $|w(u)|$ vary on $\wh Z_j$ at most by the factor $8c_0A_0$. Let $K=(8c_0A_0)^2$. If $|v(u)|\le|w(u)|$ for one $u\in\wh Z_j$, then $|v(u)|\le K|w(u)|$ for all $u\in\wh Z_j$. The inequality $|v+w|\le(1-\mu)|v|+|w|$, from which $|\chi^{(1)}[H,h]|\le1$ follows, is for $v\ne0$ equivalent to
+\[
+\bigl(1-(1-\mu)^2\bigr)|v|\le2\bigl(1-\mu-\cos\wt\theta\bigr)|w| .
+\]
+It holds if $|v|\le K|w|$ and $\mu(K+1)\le1-\cos\wt\theta$. Since $\wt\theta\ge\frac14c_2\eps_1$, we have $1-\cos\wt\theta\ge\frac1{64}c_2^2\eps_1^2$, and so $\mu\le c_2^2\eps_1^2/(64(K+1))$ suffices for $i=1$. If there is no such $u$, then $|w|<|v|$ on all of $\wh Z_j$, and $i=2$ works in the same way. The number $K$ depends only on the constants $c_0$ and $A_0$. The constant $\mu$ is chosen in \cite[(3.13)]{OW16} after all other constants, and only upper bounds are required for it. So the additional condition does no harm.
+\end{remark}
+
+
+\section{Return sets have a uniform spectral gap}\label{sec:return}
+
+For $n\ge1$ and $y,z\in\cA$ let $\cW_n(y,z)$ be the set of all words $W=(w_n,\dots,w_1)$ for which $(y,w_n,\dots,w_1,z)$ is admissible. For $W\in\cW_n(y,z)$ let
+\[
+g_W=g_W^{y,z}=c(y,w_n)\,c(w_n,w_{n-1})\cdots c(w_2,w_1)\,c(w_1,z)\in\Ga,
+\]
+and let
+\[
+S_n(y,z)=\{g_Wg_{W'}^{-1}:W,W'\in\cW_n(y,z)\}.
+\]
+If $\cW_n(y,z)\ne\emptyset$, then $S_n(y,z)$ is a finite symmetric set that contains $e$. The group $\ang{S_n(y,z)}$ is called a return trajectory subgroup in \cite[Definition~8.1]{Sar22}. Sarkar proves that these groups have finite index in $\Ga$ for all large $n$ \cite[Corollary~8.4]{Sar22}. We only need that they are Zariski dense, and we prove this by counting.
+
+\begin{lemma}\label{lem:return}
+There is $n_0\ge m_0$, which depends only on $\Ga$ and the coding, such that for all $y,z\in\cA$ the set $\cW_{n_0}(y,z)$ is not empty and the group $\ang{S_{n_0}(y,z)}$ is Zariski dense in $\SL_2$.
+\end{lemma}
+
+\begin{proof}
+For $n\ge m_0$ all entries of $\Tr^{n+1}$ are positive, so $\cW_n(y,z)\ne\emptyset$ for all $y,z$. Fix $n\ge m_0$ and $y,z\in\cA$, and suppose that $\De=\ang{S_n(y,z)}\subset\Ga$ is not Zariski dense. We give an upper and a lower bound for the number of different values of $g_W$, $W\in\cW_n(y,z)$.
+
+\emph{Few values.} A proper algebraic subgroup of $\SL_2$ has dimension at most $2$, and so its identity component is solvable. Hence $\De$ is virtually solvable. The image of $\Ga$ in $\PSL_2(\Z)\cong\Z/2*\Z/3$ is torsion-free, because $\pm e$ are the only torsion elements of $\Ga$. By the Kurosh subgroup theorem this image is a free group. A virtually solvable subgroup of a free group is cyclic. The group $\Ga$ has no parabolic elements. So there is $\ga_0\in\Ga$, which is hyperbolic or equal to $e$, such that
+\[
+\De\subset\{\pm\ga_0^j:j\in\Z\}.
+\]
+Fix $W_0\in\cW_n(y,z)$. For every $W\in\cW_n(y,z)$ we have $g_Wg_{W_0}^{-1}=\pm\ga_0^j$ with some $j=j(W)\in\Z$. Let $B_0\ge1$ be an upper bound for the operator norms of all matrices $c(i,j)^{\pm1}$. Since $g_W$ and $g_{W_0}$ are products of $n+1$ of the matrices $c(i,j)$, we get $\norm{\ga_0^j}\le B_0^{2n+2}$. If $\ga_0\ne e$, then $|\tr\ga_0|\ge3$. So one of the eigenvalues of $\ga_0$ has absolute value at least $\frac{3+\sqrt5}2>2$, and $\norm{\ga_0^j}\ge2^{|j|}$. Hence $|j|\le(2n+2)\log_2B_0$. This shows that $g_W$ takes at most $C'n$ different values, with a constant $C'$ that does not depend on $n$, $y$ and $z$.
+
+\emph{Many values.} Let $x\in\hSi$ with $x_0=z$. Let $W'$ be a word of length $n-m_0+1$ such that $W'x$ is admissible. Since all entries of $\Tr^{m_0}$ are positive, there is a word $W''$ of length $m_0-1$ such that $(y,W'',W')$ is admissible. Then $W''W'\in\cW_n(y,z)$, and different words $W'$ give different words $W''W'$. By \eqref{eq:ML} and \eqref{F2},
+\[
+\sum_{W\in\cW_n(y,z)}e^{f_n^{(0)}(Wx)}\ge e^{-(m_0-1)M}\sum_{|W'|=n-m_0+1}e^{f^{(0)}_{n-m_0+1}(W'x)}=e^{-(m_0-1)M}.
+\]
+We have $g_W=c_{n+1}(yWx)$. By \eqref{F3} the words $W$ with a given value of $g_W$ contribute at most $C_2e^{-\de n\inf\tau}$ to the sum on the left. So $g_W$ takes at least $C_2^{-1}e^{-(m_0-1)M}e^{\de n\inf\tau}$ different values.
+
+Since $\de\inf\tau>0$, there is $n_1$, which depends only on $\Ga$ and the coding, such that the two bounds contradict each other for all $n\ge n_1$. So the lemma holds with $n_0=\max(n_1,m_0)$.
+\end{proof}
+
+We fix this number $n_0$ and write $\cW(y,z)=\cW_{n_0}(y,z)$ and $S(y,z)=S_{n_0}(y,z)$.
+
+\begin{lemma}[edge expansion and displacement]\label{lem:edge}
+Let $\mathsf G$ be a finite group, $S\subset\mathsf G$ a symmetric subset and $c_*>0$. Suppose that every $X\subset\mathsf G$ with $|X|\le|\mathsf G|/2$ is joined to its complement by at least $c_*|X|$ edges of the graph with vertex set $\mathsf G$ in which two elements $g\ne g'$ are joined if and only if $g'\in Sg$. Then for every $\vphi:\mathsf G\to\C$ with $\sum_g\vphi(g)=0$
+\[
+\max_{s\in S}\norm{R(s)\vphi-\vphi}_2\ge\frac{c_*}{\sqrt2\,|S|}\,\norm{\vphi}_2,\qquad R(s)\vphi(g)=\vphi(gs).
+\]
+\end{lemma}
+
+\begin{proof}
+The map $g\mapsto g^{-1}$ is an isomorphism of the given graph onto the graph in which $g\ne g'$ are joined if and only if $g'\in gS$. So the second graph has the same property, and we work with it. Let first $\vphi$ be real and $\vphi\ne0$. Let $m$ be a median of $\vphi$, $\psi=\vphi-m$ and $\psi_\pm=\max(\pm\psi,0)$. Since $\vphi$ is orthogonal to the constants, $\norm{\psi}_2\ge\norm{\vphi}_2$. For $t\ge0$ the sets $\{\psi_\pm^2>t\}$ have at most $|\mathsf G|/2$ elements. We sum over all (unordered) edges $\{g,g'\}$ and get
+\[
+\sum_{\{g,g'\}}|\psi_\pm(g)^2-\psi_\pm(g')^2|=\int_0^\infty|\partial\{\psi^2_\pm>t\}|\,dt\ge c_*\int_0^\infty|\{\psi_\pm^2>t\}|\,dt=c_*\norm{\psi_\pm}_2^2 .
+\]
+Moreover, for all $g,g'$,
+\[
+|\psi_+(g)^2-\psi_+(g')^2|+|\psi_-(g)^2-\psi_-(g')^2|\le|\psi(g)-\psi(g')|\,\bigl(|\psi(g)|+|\psi(g')|\bigr).
+\]
+If $\psi(g)$ and $\psi(g')$ have the same sign, then this is an equality. If they have opposite signs, then the left side is $\psi(g)^2+\psi(g')^2$ and the right side is $(|\psi(g)|+|\psi(g')|)^2$. Every edge has the form $\{g,gs\}$ for at least two pairs $(g,s)$ with $g\in\mathsf G$ and $s\in S$, because $S$ is symmetric. So the last two displays and the Cauchy--Schwarz inequality give
+\[
+c_*\norm{\psi}_2^2\le\frac12\sum_{s\in S}\sum_{g\in\mathsf G}|\psi(gs)-\psi(g)|\bigl(|\psi(g)|+|\psi(gs)|\bigr)\le\sum_{s\in S}\norm{R(s)\psi-\psi}_2\norm{\psi}_2 .
+\]
+Since $R(s)\psi-\psi=R(s)\vphi-\vphi$, we get $\max_s\norm{R(s)\vphi-\vphi}_2\ge\frac{c_*}{|S|}\norm{\psi}_2\ge\frac{c_*}{|S|}\norm{\vphi}_2$. For complex $\vphi$ we apply this to the real part or to the imaginary part of $\vphi$, whichever has norm at least $\norm{\vphi}_2/\sqrt2$.
+\end{proof}
+
+\begin{corollary}\label{cor:gap}
+There are $\eps_0\in(0,1]$ and $q_2\in\N$, which depend only on $\Ga$ and the coding, such that for every $q$ coprime to $q_2$ we have $\pi_q(\Ga)=G_q$, and for all $y,z\in\cA$ and $\vphi\in L_0^2(G_q)$
+\begin{equation}\label{eq:gap}
+\max_{g\in S(y,z)}\norm{R(g)\vphi-\vphi}_2\ge\eps_0\norm{\vphi}_2 .
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+The group $\Ga$ is finitely generated, and it is Zariski dense in $\SL_2$ because it is non-elementary. We apply Theorem~A to a finite symmetric set of generators of $\Ga$ and to each of the finitely many sets $S(y,z)\setminus\{e\}$, $y,z\in\cA$. The latter sets are symmetric, and by Lemma~\ref{lem:return} they generate Zariski dense groups. Let $q_2$ be the product of the integers $q_0$ that we obtain from Theorem~A. If $q$ is coprime to $q_2$, then $\pi_q(\Ga)=G_q$ and $\pi_q(\ang{S(y,z)})=G_q$ for all $y,z$. Whether $\pi_q(e)$ belongs to the generating set does not matter for the number of edges between a set and its complement. So Lemma~\ref{lem:edge} applies with $\mathsf G=G_q$ and $S=\pi_q(S(y,z))$, where $c_*$ is the smallest of the expansion constants. The number of elements of $S(y,z)$ is at most $k^{2n_0}$. This gives \eqref{eq:gap} with $\eps_0=\min\bigl(1,c_*/(\sqrt2\,k^{2n_0})\bigr)$.
+\end{proof}
+
+We do not pass to a quotient by the centre here. The inequality \eqref{eq:gap} holds on all of $L_0^2(G_q)$, also for functions that are odd under $-e$.
+
+
+\section{Decoupling}\label{sec:decoupling}
+
+The measures in this section are those that appear when $\hM^r_{ab,q}$ is written as a sum of convolutions. The idea to free short windows inside long blocks is due to Bourgain, Kontorovich and Magee \cite[Appendix~A]{MOW19}; see also \cite[Section~9]{Sar22}. Steps~1 to~3 of the proof below correspond to \cite[Proposition~39]{MOW19}, Step~4 to \cite[Lemma~40, Proposition~42 and Theorem~41]{MOW19}, and Step~5 to \cite[Corollary~43 and Proposition~45]{MOW19}. The only information on $G_q$ that we use is the inequality \eqref{eq:gap} for the finitely many sets $S(y,z)$.
+
+\begin{proposition}\label{prop:decoupling}
+There are $\ell\in\N$, $\rho_0\in(0,1)$ and $C_3$, which depend only on $\Ga$ and the coding, with the following property. Let $q\ge2$ be coprime to $q_2$, and let
+\begin{equation}\label{eq:rq}
+r=r(q)=\ell r',\qquad r'=\Bigl\lceil\frac{3\log q}{2|\log\rho_0|}\Bigr\rceil .
+\end{equation}
+Then for all $|a|\le a_0$, $y\in\cA$ and $x\in\hSi$ the positive measure on $G_q$
+\begin{equation}\label{eq:nu0}
+\nu_0=\nu_0^{y,x}=\sum_{|\alpha|=r,\ y\alpha x\text{ admissible}}e^{f_r^{(a)}(\alpha x)}\,\pt{c_{r+1}(y\alpha x)}
+\end{equation}
+satisfies
+\[
+\norm{\nu_0}_2\le C_3\,q^{1/10}|G_q|^{-1/2}.
+\]
+\end{proposition}
+
+\begin{proof}
+Fix $a$, $y$ and $x$. We write $f=f^{(a)}$, $\alpha=(\alpha_r,\dots,\alpha_1)$ and $\alpha_{r+1}=y$. Let $\ell>n_0$ be an integer, which will be chosen at the end of the proof.
+
+\emph{Step 1: blocks and windows.} For $1\le j\le r'$ we divide the $j$-th block $(\alpha_{j\ell},\dots,\alpha_{(j-1)\ell+1})$ into the window
+\[
+W_j=(\alpha_{j\ell},\dots,\alpha_{j\ell-n_0+1})
+\]
+of length $n_0$ and the frozen part $F_j=(\alpha_{j\ell-n_0},\dots,\alpha_{(j-1)\ell+1})$ of length $\ell-n_0\ge1$. If $F=(F_1,\dots,F_{r'})$ is given, then the windows can be chosen independently of each other: $W_j$ runs through $\cW(y_j,z_j)$, where $y_j=\alpha_{j\ell+1}$ is the last letter of $F_{j+1}$ (and $y_{r'}=y$), and $z_j=\alpha_{j\ell-n_0}$ is the first letter of $F_j$. These sets are not empty. By \eqref{eq:cn},
+\begin{equation}\label{eq:cfactor}
+c_{r+1}(y\alpha x)=g_{W_{r'}}b_{r'}\,g_{W_{r'-1}}b_{r'-1}\cdots g_{W_1}b_1\,c(\alpha_1,x_0),
+\end{equation}
+where $g_{W_j}=g_{W_j}^{y_j,z_j}$ is as in Section~\ref{sec:return}, and
+\[
+b_j=c(\alpha_{j\ell-n_0},\alpha_{j\ell-n_0-1})\cdots c(\alpha_{(j-1)\ell+2},\alpha_{(j-1)\ell+1})
+\]
+depends only on $F_j$ (and $b_j=e$ if $\ell-n_0=1$).
+
+\emph{Step 2: a small change of the weights.} By \eqref{eq:birk}, $f_r(\alpha x)=\sum_{i=1}^rf(\alpha_i\cdots\alpha_1x)$. The intervals
+\[
+I_0=[1,\ell-n_0],\qquad I_j=[j\ell-n_0+1,(j+1)\ell-n_0]\ (1\le j<r'),\qquad I_{r'}=[r'\ell-n_0+1,r'\ell]
+\]
+form a partition of $\{1,\dots,r\}$. For every letter $i\in\cA$ we fix a point $x^{(i)}\in\hSi$ such that $ix^{(i)}$ is admissible. For $i\in I_j$ with $j\ge1$ we replace the summand $f(\alpha_i\cdots\alpha_1x)$ by
+\[
+f\bigl(\alpha_i\cdots\alpha_{(j-1)\ell+1}\,x^{(\alpha_{(j-1)\ell+1})}\bigr).
+\]
+The two arguments have the first $i-(j-1)\ell\ge\ell-n_0+1$ letters in common. So by \eqref{eq:ML} the sum of these changes for a given $j$ is at most
+\begin{equation}\label{eq:kappal}
+\kappa_\ell:=\sum_{n\ge\ell-n_0+1}L\theta^n=\frac{L\theta^{\ell-n_0+1}}{1-\theta}.
+\end{equation}
+Let
+\begin{gather*}
+\om_0(F_1)=\exp\Bigl(\sum_{i\in I_0}f(\alpha_i\cdots\alpha_1x)\Bigr),\\
+\om_j(W_j;F_j,F_{j+1})=\exp\Bigl(\sum_{i\in I_j}f\bigl(\alpha_i\cdots\alpha_{(j-1)\ell+1}\,x^{(\alpha_{(j-1)\ell+1})}\bigr)\Bigr)\qquad(1\le j\le r'),
+\end{gather*}
+where $F_{j+1}$ is omitted for $j=r'$. The weight $\om_j$ depends on the window $W_j$, but not on the other windows. Let
+\[
+\nu_1=\sum_\alpha\om_0(F_1)\prod_{j=1}^{r'}\om_j(W_j;F_j,F_{j+1})\;\pt{c_{r+1}(y\alpha x)} .
+\]
+Then
+\begin{equation}\label{eq:compare}
+e^{-r'\kappa_\ell}\nu_1\le\nu_0\le e^{r'\kappa_\ell}\nu_1\qquad\text{pointwise on }G_q .
+\end{equation}
+
+\emph{Step 3: factorisation.} By \eqref{eq:conv} and \eqref{eq:cfactor},
+\begin{equation}\label{eq:factor}
+\begin{gathered}
+T_{\nu_1}=\sum_F\om_0(F_1)\,R\bigl(c(\alpha_1,x_0)^{-1}\bigr)\prod_{j=1}^{r'}\bigl(R(b_j^{-1})A_j\bigr),\\
+A_j=\sum_{W\in\cW(y_j,z_j)}\om_j(W;F_j,F_{j+1})\,R(g_W^{-1}),
+\end{gathered}
+\end{equation}
+where the factors of the product are ordered such that $j$ increases from left to right. Here $F$ runs through all possible values of $(F_1,\dots,F_{r'})$, and $A_j$ depends on $F_j$ and $F_{j+1}$.
+
+\emph{Step 4: every $A_j$ contracts $L_0^2(G_q)$.} Fix $F$ and $j$, and write $\om(W)$ for $\om_j(W;F_j,F_{j+1})$. Let $W,W'\in\cW(y_j,z_j)$. We compare the exponents of $\om(W)$ and $\om(W')$. The indices $i\in[j\ell-n_0+1,j\ell]$ contribute at most $2n_0M$ to the difference. For the other indices, $i\in[j\ell+1,(j+1)\ell-n_0]$, the arguments have the first $i-j\ell$ letters in common, and so these indices contribute at most $\sum_{n\ge1}L\theta^n=L'$. Hence
+\begin{equation}\label{eq:K0}
+\om(W)\le K_0\,\om(W'),\qquad K_0=e^{2n_0M+L'} .
+\end{equation}
+Let $\vphi\in L_0^2(G_q)$. For a unitary operator $V$ we have $\re\ang{V\vphi,\vphi}=\norm{\vphi}^2-\frac12\norm{V\vphi-\vphi}^2$. So
+\begin{align*}
+\norm{A_j\vphi}_2^2&=\sum_{W,W'}\om(W)\,\om(W')\,\re\ang{R(g_{W'}g_W^{-1})\vphi,\vphi}\\
+&=\Bigl(\sum_W\om(W)\Bigr)^2\norm{\vphi}_2^2-\frac12\sum_{W,W'}\om(W)\,\om(W')\,\norm{R(g_{W'}g_W^{-1})\vphi-\vphi}_2^2 .
+\end{align*}
+By \eqref{eq:gap} there is a pair $(W,W')$ with $\norm{R(g_{W'}g_W^{-1})\vphi-\vphi}_2\ge\eps_0\norm{\vphi}_2$. The set $\cW(y_j,z_j)$ has at most $k^{n_0}$ elements, so by \eqref{eq:K0} both $\om(W)$ and $\om(W')$ are at least $K_0^{-1}k^{-n_0}\sum_{W''}\om(W'')$. Hence
+\begin{equation}\label{eq:rho0}
+\norm{A_j\vphi}_2\le\rho_0\Bigl(\sum_W\om(W)\Bigr)\norm{\vphi}_2,\qquad\rho_0:=\Bigl(1-\frac{\eps_0^2}{2K_0^2k^{2n_0}}\Bigr)^{1/2}\in(0,1).
+\end{equation}
+Moreover $A_j\vphi\in L_0^2(G_q)$. The number $\rho_0$ does not depend on $\ell$, $r'$, $q$, $a$, $x$ and $y$.
+
+\emph{Step 5: conclusion.} For fixed $F$ the sum over $\alpha$ is a product of sums over $W_1,\dots,W_{r'}$. So \eqref{eq:factor} and \eqref{eq:rho0} give, for $\vphi\in L_0^2(G_q)$,
+\[
+\norm{T_{\nu_1}\vphi}_2\le\rho_0^{r'}\sum_F\om_0(F_1)\prod_{j=1}^{r'}\Bigl(\sum_{W_j}\om_j(W_j;F_j,F_{j+1})\Bigr)\norm{\vphi}_2=\rho_0^{r'}\norm{\nu_1}_1\norm{\vphi}_2 .
+\]
+We write $\pt{e}=|G_q|^{-1}1+\vphi_0$ with $\vphi_0\in L_0^2(G_q)$ and $\norm{\vphi_0}_2\le1$. We have $T_{\nu_1}\pt{e}=\nu_1$ and $T_{\nu_1}1=\norm{\nu_1}_1\,1$, and by \eqref{eq:rq} $\rho_0^{r'}\le q^{-3/2}\le|G_q|^{-1/2}$. So
+\[
+\norm{\nu_1}_2\le\norm{\nu_1}_1|G_q|^{-1/2}+\rho_0^{r'}\norm{\nu_1}_1\le2\norm{\nu_1}_1|G_q|^{-1/2}.
+\]
+By \eqref{eq:compare} and \eqref{F1}, $\norm{\nu_1}_1\le e^{r'\kappa_\ell}\norm{\nu_0}_1\le C_1e^{r'\kappa_\ell}$ and $\norm{\nu_0}_2\le e^{r'\kappa_\ell}\norm{\nu_1}_2$. Together,
+\[
+\norm{\nu_0}_2\le2C_1e^{2r'\kappa_\ell}|G_q|^{-1/2}.
+\]
+Now we choose $\ell>n_0$ such that $\kappa_\ell\le\frac1{30}|\log\rho_0|$. This is possible because $\rho_0$ does not depend on $\ell$. Then
+\[
+2r'\kappa_\ell\le\frac{|\log\rho_0|}{15}\Bigl(\frac{3\log q}{2|\log\rho_0|}+1\Bigr)=\frac1{10}\log q+\frac1{15}|\log\rho_0| ,
+\]
+and the assertion holds with $C_3=2C_1\rho_0^{-1/15}$.
+\end{proof}
+
+\begin{remark}
+We need no statement about convolution powers or about flattening of general measures, because $T_{\nu_1}$ is by construction a sum of products of the contracting operators $A_j$. The comparison \eqref{eq:compare} is used only for the $\ell^1$ and the $\ell^2$ norm of positive measures. It cannot be used for $T_{\nu_0}\vphi$ if $\vphi$ has sum $0$; see Section~\ref{subsec:published}. The price is the factor $q^{1/10}$. It does no harm, because we gain $q^{-1/3}$ in the next section.
+\end{remark}
+
+
+\section{New functions for arbitrary \texorpdfstring{$q$}{q}}\label{sec:new}
+
+For $d\mid q$ let $G_q(d)$ be the kernel of the reduction $G_q\to G_d$, and for $\vphi\in L^2(G_q)$ let
+\[
+\Pi_d\vphi(g)=\frac1{|G_q(d)|}\sum_{n\in G_q(d)}\vphi(ng).
+\]
+Since $G_q(d)$ is a normal subgroup, we also have $\Pi_d\vphi(g)=|G_q(d)|^{-1}\sum_{n\in G_q(d)}\vphi(gn)$. So $\Pi_d$ is the orthogonal projection of $L^2(G_q)$ onto the space of functions that factor through $G_d$, and it commutes with all left translations and all right translations. We put
+\begin{equation}\label{eq:ed}
+\mathsf e_d=\Pi_d\prod_{p\mid d}(1-\Pi_{d/p}),\qquad E^q_d=\mathsf e_dL^2(G_q).
+\end{equation}
+For $d\ne1$ the space $E_d^q$ is the space of new functions at level $d$ in \cite[Section~4.1]{OW16}.
+
+\begin{lemma}\label{lem:newdec}
+Let $q\ge1$ be an integer, square-free or not.\keepwithlist
+\begin{enumerate}
+\item[(a)] $\Pi_d\Pi_{d'}=\Pi_{\gcd(d,d')}$ for $d,d'\mid q$.
+\item[(b)] The operators $\mathsf e_d$, $d\mid q$, are mutually orthogonal projections that commute with left and right translations. We have $\sum_{d\mid q}\mathsf e_d=1$, and $\mathsf e_1$ is the projection onto the constants. Hence $L_0^2(G_q)=\bigoplus_{1\ne d\mid q}E^q_d$.
+\item[(c)] $E_q^q=\{\vphi\in L^2(G_q):\Pi_{q/p}\vphi=0\text{ for all primes }p\mid q\}$. The space $E^q_d$ consists of the functions $\vphi\circ\pi$ with $\vphi\in E_d^d$, where $\pi:G_q\to G_d$ is the reduction.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For a prime $p\mid q$ let $v=v_p(q)$ be the exponent of $p$ in $q$, and for $0\le i\le v$ let $K_i^{(p)}$ be the kernel of $G_{p^v}\to G_{p^i}$. These groups decrease with $i$. By the Chinese remainder theorem $G_q=\prod_{p\mid q}G_{p^{v_p(q)}}$ and $G_q(d)=\prod_{p\mid q}K^{(p)}_{v_p(d)}$. Hence $G_q(d)G_q(d')=G_q(\gcd(d,d'))$. The product of the averages over two normal subgroups is the average over the product of these subgroups. This proves (a). In particular, all $\Pi_d$ commute, and so $\mathsf e_d$ is an orthogonal projection.
+
+Let $Q_i^{(p)}$ be the average over $K_i^{(p)}$ for $0\le i\le v_p(q)$, and let $Q_{-1}^{(p)}=0$. Then $\Pi_d=\prod_{p\mid q}Q^{(p)}_{v_p(d)}$. For $p\mid d$ the operator $\Pi_d(1-\Pi_{d/p})=\Pi_d-\Pi_{d/p}$ arises from this product if the factor $Q^{(p)}_{v_p(d)}$ is replaced by $Q^{(p)}_{v_p(d)}-Q^{(p)}_{v_p(d)-1}$. So
+\[
+\mathsf e_d=\prod_{p\mid q}\bigl(Q^{(p)}_{v_p(d)}-Q^{(p)}_{v_p(d)-1}\bigr).
+\]
+For fixed $p$ the operators $Q_i^{(p)}-Q_{i-1}^{(p)}$, $0\le i\le v_p(q)$, are mutually orthogonal projections, and their sum is $Q^{(p)}_{v_p(q)}=1$. We multiply over all $p\mid q$ and obtain that the $\mathsf e_d$ are mutually orthogonal and that their sum is $1$. Moreover $\mathsf e_1=\Pi_1$ is the projection onto the constants. This proves (b).
+
+Since $\Pi_q=1$, we have $\mathsf e_q=\prod_{p\mid q}(1-\Pi_{q/p})$, a product of commuting projections. So $\mathsf e_q\vphi=\vphi$ if and only if $\Pi_{q/p}\vphi=0$ for all $p\mid q$. Now let $d\mid q$. The space $E^q_d$ is contained in the image of $\Pi_d$, that is, in the space of functions $\vphi\circ\pi$ with $\vphi\in L^2(G_d)$. For $d'\mid d$ the reduction $\pi$ maps $G_q(d')$ onto $G_d(d')$, and so $\Pi_{d'}(\vphi\circ\pi)=(\Pi_{d'}\vphi)\circ\pi$, where $\Pi_{d'}$ on the right side is the operator on $L^2(G_d)$. This proves (c).
+\end{proof}
+
+The next lemma gives a lower bound for the dimension of new representations. Such bounds are well known. For example, \cite[Proposition~4.2]{KS13}, in the case of $\mathrm{SU}(1,1)\cong\SL_2(\R)$, contains a lower bound of the order $p^{2r/3}$ for new representations of $\SL_2(\Z/p^r\Z)$ and all but finitely many primes $p$. We give a short proof with explicit constants. This is convenient for moduli with many prime factors.
+
+\begin{lemma}\label{lem:dim}
+Let all prime factors of $q>1$ be at least $11$. Then every non-zero subspace $V\subset E^q_q$ that is invariant under left translations satisfies
+\[
+\dim V\ge\prod_{p^r\|q}\frac{p^{r-1}(p-1)}2\ge q^{2/3}.
+\]
+\end{lemma}
+
+\begin{proof}
+The group $G_q$ acts on $V$ by left translations. We may assume that $V$ is irreducible. Since $G_q=\prod_{p^r\|q}G_{p^r}$, we have $V\cong\bigotimes_pV_p$ with irreducible representations $V_p$ of $G_{p^r}$. Fix $p$ with $p^r\|q$. The subgroup $G_q(q/p)$ lies in the factor $G_{p^r}$. It is equal to $K=\ker(G_{p^r}\to G_{p^{r-1}})$, where $K=G_p$ if $r=1$. A vector $\vphi\in V$ that is fixed by $G_q(q/p)$ satisfies $\vphi=\Pi_{q/p}\vphi=0$ by Lemma~\ref{lem:newdec}(c). So $V_p$ contains no non-zero vector that is fixed by $K$.
+
+For $s\in\Z/p^r\Z$ let $u(s)=\left(\begin{smallmatrix}1&s\\0&1\end{smallmatrix}\right)$. We decompose $V_p=\bigoplus_{m\in\Z/p^r\Z}V_{p,m}$, where $u(s)$ acts on $V_{p,m}$ as multiplication by $e^{2\pi ims/p^r}$. We claim that $V_{p,m}\ne0$ for some $m$ that is not divisible by $p$. Suppose that this is not so. Then $u(p^{r-1})$ acts trivially on $V_p$, and so does the normal subgroup of $G_{p^r}$ that is generated by $u(p^{r-1})$. We show that this normal subgroup is $K$. Then $K$ acts trivially on $V_p\ne0$, a contradiction.
+
+Let $w=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$. If $r=1$, then $K=\SL_2(\F_p)$ is generated by the elements $u(s)=u(1)^s$ and $wu(s)w^{-1}=\left(\begin{smallmatrix}1&0\\-s&1\end{smallmatrix}\right)$. Let $r\ge2$. The map $X\mapsto1+p^{r-1}X$ is an isomorphism of the additive group $\mathfrak{sl}_2(\F_p)$ onto $K$, because $2(r-1)\ge r$, and it carries the adjoint action to conjugation. Let
+\[
+X_+=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad X_-=\begin{pmatrix}0&0\\1&0\end{pmatrix},\qquad X_0=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad v=\begin{pmatrix}1&0\\1&1\end{pmatrix}.
+\]
+Then $u(p^{r-1})=1+p^{r-1}X_+$, and
+\[
+wX_+w^{-1}=-X_-,\qquad vX_+v^{-1}=X_+-X_--X_0 .
+\]
+So the conjugates of $X_+$ generate the additive group $\mathfrak{sl}_2(\F_p)$. This proves the claim.
+
+For a unit $a$ of $\Z/p^r\Z$ let $t(a)=\diag(a,a^{-1})$. Since $t(a)u(s)t(a)^{-1}=u(a^2s)$, the operator of $t(a)$ maps $V_{p,m}$ onto $V_{p,a^{-2}m}$. Let $m$ be as in the claim. The group of units of $\Z/p^r\Z$ is cyclic of the even order $p^{r-1}(p-1)$, so the numbers $a^{-2}m$ take $\frac12p^{r-1}(p-1)$ different values. Hence $\dim V_p\ge\frac12p^{r-1}(p-1)$, and the first inequality follows.
+
+For $p\ge11$ we have $\frac12(p-1)\ge p^{2/3}$, that is, $(p-1)^3\ge8p^2$. For $p=11$ this says $1000\ge968$, and $(p-1)^3-8p^2$ increases for $p\ge11$. So $\frac12p^{r-1}(p-1)\ge p^{r-1+2/3}\ge p^{2r/3}$, and the second inequality follows.
+\end{proof}
+
+The representation $V$ may be one in which $-1$ acts as $-1$, and the lemma covers this case.
+
+The next lemma combines the dimension bound with the well-known argument that uses multiplicities of eigenvalues; compare \cite[Lemma~44]{MOW19} and \cite[Lemma~9.8]{Sar22}.
+
+\begin{lemma}\label{lem:gain}
+Let all prime factors of $q>1$ be at least $11$. Let $\mu$ be a complex measure on $G_q$ and $\vphi\in E_q^q$. Then
+\[
+\norm{T_\mu\vphi}_2\le|G_q|^{1/2}q^{-1/3}\norm{\mu}_2\norm{\vphi}_2 .
+\]
+In particular, if $q$ is also coprime to $q_2$, and if $|\mu|\le B\nu_0$ with a number $B\ge0$ and a measure $\nu_0$ as in Proposition~\ref{prop:decoupling}, then
+\[
+\norm{T_\mu\vphi}_2\le C_3B\,q^{-7/30}\norm{\vphi}_2 .
+\]
+\end{lemma}
+
+\begin{proof}
+The operators $T_\mu$ and $T_\mu^*$ are linear combinations of right translations. So they commute with left translations and with $\mathsf e_q$, and they preserve $E_q^q$. We may assume that $E_q^q\ne0$. Let $\varsigma=\norm{T_\mu|_{E_q^q}}^2$ be the largest eigenvalue of $T_\mu^*T_\mu|_{E_q^q}$. Its eigenspace is invariant under left translations, and by Lemma~\ref{lem:dim} its dimension is at least $q^{2/3}$. Therefore
+\[
+q^{2/3}\varsigma\le\tr\bigl(T_\mu^*T_\mu|_{E_q^q}\bigr)\le\tr(T_\mu^*T_\mu)=\sum_{g\in G_q}\norm{T_\mu\pt{g}}_2^2=|G_q|\,\norm{\mu}_2^2,
+\]
+because $T_\mu\pt{g}(h)=\mu(g^{-1}h)$. This is the first assertion. If $|\mu|\le B\nu_0$, then $\norm{\mu}_2\le B\norm{\nu_0}_2\le BC_3q^{1/10}|G_q|^{-1/2}$, and $\frac1{10}-\frac13=-\frac7{30}$.
+\end{proof}
+
+
+\section{Frequencies \texorpdfstring{$|b|\le1$}{|b| at most 1}}\label{sec:low}
+
+We combine the last two sections. In this section functions on $\hU$ are regarded as functions on $\hSi$, and we use the norm $\norm{H}_\theta=\sup|H|+\Lip_{d_\theta}(H)$.
+
+\begin{proposition}\label{prop:low}
+There are $q_1$ and $C_4$, which depend only on $\Ga$ and the coding, such that for every $q\ge q_1$ that is coprime to $q_2$ and has no prime factor less than $11$ there is an integer $m_q$ with $1\le m_q\le C_4\log q$ and
+\[
+\norm{\hM_{ab,q}^{m_q}H}_\theta\le q^{-1/5}\norm{H}_\theta
+\]
+for all $|a|\le a_0$, all $|b|\le1$ and all $H:\hSi\to E^q_q$ with $\norm{H}_\theta<\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $r=r(q)$ be as in Proposition~\ref{prop:decoupling}, let $r''=\lceil\log q/|\log\theta|\rceil$, so that $\theta^{r''}\le q^{-1}$, and let $m_q=r+r''$. We write $f=f^{(a)}$ and $\hM=\hM_{ab,q}$.
+
+\emph{Splitting of the words.} We write words of length $m_q$ as $\beta\alpha$ with $\beta=(\beta_{r''},\dots,\beta_1)$ and $\alpha=(\alpha_r,\dots,\alpha_1)$. By \eqref{eq:cn},
+\[
+c_{m_q}(\beta\alpha x)=C_\beta\,c_{r+1}(\beta_1\alpha x),\qquad C_\beta=c(\beta_{r''},\beta_{r''-1})\cdots c(\beta_2,\beta_1).
+\]
+So by \eqref{eq:Mab}, and because $R(c^{-1})=T_{\pt{c}}$,
+\begin{equation}\label{eq:split}
+\hM^{m_q}H(x)=\sum_\beta\sum_\alpha e^{(f_{m_q}+ib\tau_{m_q})(\beta\alpha x)}\,T_{\pt{c_{r+1}(\beta_1\alpha x)}}\,R(C_\beta^{-1})H(\beta\alpha x).
+\end{equation}
+Let $x^{(i)}$, $i\in\cA$, be the points that were fixed in the proof of Proposition~\ref{prop:decoupling}; so $ix^{(i)}$ is admissible. Let
+\[
+\vphi_\beta=R(C_\beta^{-1})H\bigl(\beta x^{(\beta_1)}\bigr).
+\]
+By Lemma~\ref{lem:newdec}(b), $\vphi_\beta\in E_q^q$. Clearly $\norm{\vphi_\beta}_2\le\sup|H|$. The sequences $\beta\alpha x$ and $\beta x^{(\beta_1)}$ have the first $r''$ letters in common, so
+\begin{equation}\label{eq:replace}
+\bigl|H(\beta\alpha x)-H(\beta x^{(\beta_1)})\bigr|\le\theta^{r''}\Lip_{d_\theta}(H)\le q^{-1}\norm{H}_\theta .
+\end{equation}
+By \eqref{eq:distortion},
+\[
+f_{m_q}(\beta\alpha x)=f_{r''}(\beta\alpha x)+f_r(\alpha x)\le f_{r''}\bigl(\beta x^{(\beta_1)}\bigr)+L'+f_r(\alpha x).
+\]
+Let $B_\beta=e^{L'}\exp f_{r''}(\beta x^{(\beta_1)})$. We apply \eqref{F1} at the $k$ points $x^{(1)},\dots,x^{(k)}$ and get
+\begin{equation}\label{eq:Bbeta}
+\sum_\beta B_\beta\le e^{L'}kC_1 .
+\end{equation}
+
+\emph{The supremum.} Fix $x$, and let
+\[
+\mu_\beta=\sum_\alpha e^{(f_{m_q}+ib\tau_{m_q})(\beta\alpha x)}\,\pt{c_{r+1}(\beta_1\alpha x)} .
+\]
+Then $|\mu_\beta|\le B_\beta\,\nu_0^{\beta_1,x}$ with the measure \eqref{eq:nu0}. By \eqref{eq:split}, \eqref{eq:replace}, \eqref{F1}, Lemma~\ref{lem:gain} and \eqref{eq:Bbeta},
+\begin{equation}\label{eq:supnorm}
+|\hM^{m_q}H(x)|\le\sum_\beta\norm{T_{\mu_\beta}\vphi_\beta}_2+C_1q^{-1}\norm{H}_\theta\le Cq^{-7/30}\norm{H}_\theta .
+\end{equation}
+
+\emph{The Lipschitz constant.} Let $x\ne x'$ and $\De=d_\theta(x,x')$. If $x_0\ne x_0'$, then $\De=1$ and
+\[
+|\hM^{m_q}H(x)-\hM^{m_q}H(x')|\le2\sup|\hM^{m_q}H|,
+\]
+which is bounded by \eqref{eq:supnorm}. Now let $x_0=x_0'$. Then the same words are admissible for $x$ and for $x'$, and $c_{m_q}(\beta\alpha x)=c_{m_q}(\beta\alpha x')$. We write $c_{\beta\alpha}$ for this element and $\varpi(\cdot)=(f_{m_q}+ib\tau_{m_q})(\beta\alpha\,\cdot)$. Then
+\begin{align*}
+\hM^{m_q}H(x)-\hM^{m_q}H(x')={}&\sum_{\beta,\alpha}e^{\varpi(x)}R(c_{\beta\alpha}^{-1})\bigl(H(\beta\alpha x)-H(\beta\alpha x')\bigr)\\
+&+\sum_{\beta,\alpha}\bigl(e^{\varpi(x)}-e^{\varpi(x')}\bigr)R(c_{\beta\alpha}^{-1})H(\beta\alpha x').
+\end{align*}
+The norm of the first sum is at most $C_1\theta^{m_q}\De\,\Lip_{d_\theta}(H)\le C_1q^{-1}\De\norm{H}_\theta$. For the second sum we note that $|\varpi(x)-\varpi(x')|\le(1+|b|)L'\De\le2L'\De$ by \eqref{eq:distortion} and $|b|\le1$. Therefore
+\begin{equation}\label{eq:expdiff}
+\bigl|e^{\varpi(x)}-e^{\varpi(x')}\bigr|\le2L'e^{L'}\De\,e^{f_{m_q}(\beta\alpha x)} .
+\end{equation}
+In the second sum we replace $H(\beta\alpha x')$ by $H(\beta x^{(\beta_1)})$. By \eqref{eq:replace}, \eqref{eq:expdiff} and \eqref{F1} the error is at most $Cq^{-1}\De\norm{H}_\theta$. What remains is $\sum_\beta T_{\mu'_\beta}\vphi_\beta$ with
+\[
+\mu'_\beta=\sum_\alpha\bigl(e^{\varpi(x)}-e^{\varpi(x')}\bigr)\pt{c_{r+1}(\beta_1\alpha x)},
+\]
+and $|\mu'_\beta|\le C\De B_\beta\,\nu_0^{\beta_1,x}$ by \eqref{eq:expdiff}. By Lemma~\ref{lem:gain} and \eqref{eq:Bbeta} its norm is at most $Cq^{-7/30}\De\sup|H|$.
+
+Altogether there is a constant $C_5$ such that $\norm{\hM^{m_q}H}_\theta\le C_5q^{-7/30}\norm{H}_\theta$. This is at most $q^{-1/5}\norm{H}_\theta$ if $q\ge q_1:=C_5^{30}$. Finally, $m_q=r+r''\le C_4\log q$ for $q\ge2$.
+\end{proof}
+
+We may and do assume that $q_1\ge2$.
+
+\begin{corollary}\label{cor:low}
+Let $q$, $a$, $b$ and $H$ be as in Proposition~\ref{prop:low}. Then for all $m\ge0$
+\[
+\sup|\hM^m_{ab,q}H|\le C_1q^{1/5}e^{-\eps_2m}\norm{H}_\theta,\qquad\eps_2=\frac1{5C_4}.
+\]
+\end{corollary}
+
+\begin{proof}
+The operator $\hM_{ab,q}$ maps functions with values in $E_q^q$ to functions with values in $E_q^q$. Let $m=nm_q+m'$ with $0\le m'<m_q$. By \eqref{eq:supbound} and Proposition~\ref{prop:low}
+\[
+\sup|\hM^m_{ab,q}H|\le C_1\sup|\hM^{nm_q}_{ab,q}H|\le C_1q^{-n/5}\norm{H}_\theta .
+\]
+Since $n\ge m/m_q-1$ and $(\log q)/m_q\ge1/C_4$, we have $q^{-n/5}\le q^{1/5}\exp\bigl(-\frac{m\log q}{5m_q}\bigr)\le q^{1/5}e^{-\eps_2m}$.
+\end{proof}
+
+\section{Proof of Theorem \texorpdfstring{\ref{thm:op}}{3}}\label{sec:proofop}
+
+Let
+\begin{equation}\label{eq:q0}
+q_0=q_2\prod_{p\le\max(q_1,11)}p .
+\end{equation}
+This is the integer $q_0$ of Theorems~\ref{thm:haar}, \ref{thm:bms} and~\ref{thm:op}. Let $q$ be coprime to $q_0$, $|a|\le a_0$ and $H:\hU\to L_0^2(G_q)$ with $\norm{H}_{D,b}<\infty$. By Corollary~\ref{cor:gap} we have $\pi_q(\Ga)=G_q$.
+
+If $|b|>1$, then Lemma~\ref{lem:high} with $\Ga'=\Ga(q)$ gives the assertion, even without the factor $q^C$.
+
+Let $|b|\le1$. If $q=1$, then $L_0^2(G_q)=0$ and there is nothing to prove. Let $q>1$. By Lemma~\ref{lem:newdec}(b), $H=\sum_{1\ne d\mid q}\mathsf e_dH$. Every divisor $d\ne1$ of $q$ is coprime to $q_2$, and all its prime factors are larger than $\max(q_1,11)$. In particular $d>q_1$. By Lemma~\ref{lem:newdec}(c) we have $(\mathsf e_dH)(x)=H_d(x)\circ\pi$ with a function $H_d:\hSi\to E_d^d$, where $\pi:G_q\to G_d$ is the reduction. Since $R(g)(\vphi\circ\pi)=(R(\pi(g))\vphi)\circ\pi$, \eqref{eq:Mab} gives
+\[
+\hM_{ab,q}^m(\mathsf e_dH)=\bigl(\hM^m_{ab,d}H_d\bigr)\circ\pi .
+\]
+Moreover $\norm{\vphi\circ\pi}_{L^2(G_q)}=|G_q(d)|^{1/2}\norm{\vphi}_{L^2(G_d)}$. We apply Corollary~\ref{cor:low} with $d$ in place of $q$, multiply by $|G_q(d)|^{1/2}$ and get
+\[
+\sup|\hM^m_{ab,q}(\mathsf e_dH)|\le C_1d^{1/5}e^{-\eps_2m}\norm{\mathsf e_dH}_\theta\le C_1q^{1/5}e^{-\eps_2m}\norm{H}_\theta .
+\]
+The number of divisors of $q$ is at most $q$. By \eqref{eq:thetaD} and $|b|\le1$ we have $\norm{H}_\theta\le C(\sup|H|+\Lip_D(H))\le2C\norm{H}_{D,b}$. Hence
+\[
+\sup|\hM^m_{ab,q}H|\le C_1q^{6/5}e^{-\eps_2m}\norm{H}_\theta\le Cq^{6/5}e^{-\eps_2m}\norm{H}_{D,b}.
+\]
+Since $\nu$ is a probability measure, the same bound holds for the norm in $L^2(\nu;L^2(G_q))$. So Theorem~\ref{thm:op} holds with $\eps=\min(\eps_1,\eps_2)$.\qed
+
+
+\section{Proof of Theorem \texorpdfstring{\ref{thm:bms}}{2}}\label{sec:bms}
+
+We follow \cite[Section~5.1]{OW16}. The argument does not use that $q$ is square-free. We give all details, because we need the dependence on $q$, and because we estimate the transforms with respect to the metric $D$ and not with respect to $d$. Fix $q$ coprime to $q_0$, with $q_0$ as in \eqref{eq:q0}. Then $\Ga(q)\bs\Ga=G_q$ and $m_q^{\BMS}(\Ga(q)\bs G)=|G_q|$ by \eqref{eq:mass}.
+
+\subsection{Coordinates}\label{subsec:coord}
+For $u\in\hU_i$, $\ga\in G_q$, $y\in S_i$ and $s\ge0$ let
+\[
+g(u,\ga,y,s)=\Ga(q)\,\hat\ga\,[\wt u,\wt y]\,a_s\in\Ga(q)\bs G,
+\]
+where $\hat\ga\in\Ga$ is a representative of $\ga\in\Ga(q)\bs\Ga$, and $[\wt u,\wt y]\in\wt R_i$ is the lift of $[u,y]$. Suppose that $[u,y]\in\hR$. By \eqref{eq:stable} and \eqref{eq:cocycle} there is $y_1$ such that
+\[
+[\wt u,\wt y]\,a_{\tau(u)}=c(u)\,[\wt{\hsi u},\wt y_1]\qquad\text{and}\qquad[\hsi u,y_1]\in\hR .
+\]
+By induction, for $n\ge0$ and $s\ge\tau_n(u)=\sum_{0\le l<n}\tau(\hsi^lu)$,
+\begin{equation}\label{eq:flowcoord}
+g(u,\ga,y,s)=g\bigl(\hsi^nu,\ga c_n(u),y_n,s-\tau_n(u)\bigr)\quad\text{for some $y_n$ with }[\hsi^nu,y_n]\in\hR .
+\end{equation}
+
+We write $\nu$ also for the equilibrium state of $-\de\tau$ on the space of two-sided sequences, regarded as a probability measure on $\cR$ with $\nu(\hR)=1$. Its image under $\pi_S$ is the measure $\nu$ on $\hU$. By \cite[Theorem~2.8]{OW16} the measure $m^{\BMS}$ is, up to a constant factor, the image of $d\nu\,ds$ under $(x,s)\mapsto xa_s$, $x\in\cR$, $0\le s<\tau(x)$. Let $\nu_u$, $u\in\hU_i$, be the conditional measures of $\nu$ on $S_i$, that is, $\int_{\cR}F\,d\nu=\int_{\hU}\int_{S_i}F([u,y])\,d\nu_u(y)\,d\nu(u)$. For $\nu$-almost all $u$ we have $[u,y]\in\hR$ for $\nu_u$-almost all $y$, and then $\tau([u,y])=\tau(u)$ by \eqref{eq:stable}. Since $m^{\BMS}(\Ga\bs G)=1$ and $\Ga(q)\bs G\to\Ga\bs G$ is a covering whose fibres are the orbits of $G_q=\Ga(q)\bs\Ga$, we get for bounded Borel functions $F$ on $\Ga(q)\bs G$
+\begin{equation}\label{eq:bmscoord}
+\int F\,dm_q^{\BMS}=\frac1{\nu(\tau)}\sum_{\ga\in G_q}\int_{\hU}\int_0^{\tau(u)}\int_{S_i}F\bigl(g(u,\ga,y,s)\bigr)\,d\nu_u(y)\,ds\,d\nu(u),\qquad\nu(\tau)=\int\tau\,d\nu .
+\end{equation}
+
+\emph{The conditional measures depend on $u$ in a Lipschitz way.} The point $g=[\wt u,\wt y]a_s$ has $g^+=\wt u^+$ and $g^-=\wt y^-$, because $[\wt u,\wt y]\in\wt uN^-\cap\wt yN^+A$. Along the orbit $ga_t$ the function $\beta_{g^+}(o,\cdot)$ increases with speed $1$ and $\beta_{g^-}(o,\cdot)$ decreases with speed $1$. So their sum depends only on $(g^+,g^-)$, and by \eqref{eq:mtilde} with $\vth_+=\vth_-=\de$ we have in the flow box of $\wt R_i$
+\[
+d\wt m^{\BMS}=\mathfrak d(\wt u^+,\wt y^-)\,d\mu_o^\de(\wt u^+)\,d\mu^\de_o(\wt y^-)\,ds,
+\]
+where $\mathfrak d(\xi,\xi')$ is smooth and positive for $\xi\ne\xi'$ and $s$ is the time along the flow. We compare this with \eqref{eq:bmscoord} for $q=1$ and see that for $\nu$-almost all $u\in\hU_i$
+\begin{equation}\label{eq:nuu}
+d\nu_u(y)=\frac{\mathfrak d(\wt u^+,\wt y^-)\,d\mu^\de_o(\wt y^-)}{\int_{S_i}\mathfrak d(\wt u^+,\wt y'^-)\,d\mu^\de_o(\wt y'^-)} .
+\end{equation}
+From now on we define $\nu_u$ by this formula for all $u\in U_i$. The set $\Om$ consists of the points $\Ga g$ for which $g^+$ and $g^-$ lie in the limit set $\La_\Ga$, and $S_i$ is a neighbourhood of $z_i$ in $z_iN^-\cap\Om$. So $\{\wt y^-:y\in S_i\}$ is a neighbourhood of $\wt z_i^-$ in $\La_\Ga$, which is the support of $\mu_o^\de$. Hence the denominators in \eqref{eq:nuu} are bounded from below by a positive constant. It follows that
+\begin{equation}\label{eq:nulip}
+\Bigl|\int F\,d\nu_u-\int F\,d\nu_{u'}\Bigr|\le C\sup|F|\;d(u,u')\qquad(u,u'\in U_i)
+\end{equation}
+for bounded Borel functions $F$ on $S_i$.
+
+\subsection{Correlations of functions on the suspension}\label{subsec:suspension}
+Let $\hU^q=\{(u,\ga,s):u\in\hU,\ \ga\in G_q,\ 0\le s<\tau(u)\}$. We extend a function $\vphi$ on $\hU^q$ to all $s\ge0$ by
+\begin{equation}\label{eq:extend}
+\vphi(u,\ga,s)=\vphi\bigl(\hsi^nu,\ga c_n(u),s-\tau_n(u)\bigr)\qquad\text{for }\tau_n(u)\le s<\tau_{n+1}(u).
+\end{equation}
+For functions on $\hU^q$ let
+\[
+V(\vphi)=\sup|\vphi|+\sup_{u,\ga}\Var_{[0,\tau(u))}\vphi(u,\ga,\cdot),\qquad W(\psi)=V(\psi)+\sup\frac{|\psi(u,\ga,s)-\psi(u',\ga,s)|}{d(u,u')},
+\]
+where the last supremum is over all $u\ne u'$ in the same $\hU_i$, $\ga\in G_q$ and $0\le s<\min(\tau(u),\tau(u'))$.
+
+\begin{proposition}\label{prop:susp}
+There are $\eta_2,C>0$, which depend only on $\Ga$, with the following property. Let $q$ be coprime to $q_0$, and let $\vphi,\psi$ be measurable functions on $\hU^q$ with $V(\vphi)<\infty$, $W(\psi)<\infty$ and $\sum_{\ga\in G_q}\psi(u,\ga,s)=0$ for all $u$ and $s$. Then for all $t\ge0$
+\[
+|\wt\rho(t)|\le Cq^Ce^{-\eta_2t}\,V(\vphi)\,W(\psi),\qquad\wt\rho(t)=\sum_{\ga\in G_q}\int_{\hU}\int_0^{\tau(u)}\vphi(u,\ga,s+t)\,\psi(u,\ga,s)\,ds\,d\nu(u).
+\]
+\end{proposition}
+
+\begin{proof}
+Let $\rho(t)$ be the same expression with the integral over $s$ restricted to $\max(0,\tau(u)-t)\le s<\tau(u)$. Then $\rho(t)=\wt\rho(t)$ for $t\ge\sup\tau$, and both $|\rho|$ and $|\wt\rho|$ are bounded by $C|G_q|\sup|\vphi|\sup|\psi|$. The function $\rho$ is continuous on $(0,\infty)$. Indeed, for fixed $u$ and $\ga$ the inner integral is continuous in $t$, because translations are continuous in $L^1$ on bounded intervals, and we can apply dominated convergence.
+
+\emph{Laplace transform.} For $\xi=a-ib$ let
+\[
+\hat\vphi_\xi(u,\ga)=\int_0^{\tau(u)}\vphi(u,\ga,s)e^{-\xi s}\,ds,\qquad\hat\psi_{-\xi}(u,\ga)=\int_0^{\tau(u)}\psi(u,\ga,s)e^{\xi s}\,ds .
+\]
+Let $0<a<a_0$. With $t'=s+t$ we get
+\begin{align*}
+\hat\rho(\xi):=\int_0^\infty e^{-\xi t}\rho(t)\,dt&=\sum_\ga\int_{\hU}\int_0^{\tau(u)}\int_{\tau(u)}^\infty e^{-\xi(t'-s)}\vphi(u,\ga,t')\,\psi(u,\ga,s)\,dt'\,ds\,d\nu(u)\\
+&=\sum_{n\ge1}\Theta_n(\xi),
+\end{align*}
+where we have divided the integral over $t'$ at the points $\tau_n(u)$, $n\ge1$, and by \eqref{eq:extend}
+\begin{equation}\label{eq:theta1}
+\Theta_n(\xi)=\sum_\ga\int_{\hU}e^{-\xi\tau_n(u)}\,\hat\vphi_\xi\bigl(\hsi^nu,\ga c_n(u)\bigr)\,\hat\psi_{-\xi}(u,\ga)\,d\nu(u).
+\end{equation}
+By iteration of \eqref{eq:nuinv}, $\int F\,d\nu=\int\sum_{\hsi^nu'=u}e^{f_n^{(0)}(u')}F(u')\,d\nu(u)$. By \eqref{eq:fa} we have $f^{(0)}-\xi\tau=f^{(a)}+\log\lambda_a+ib\tau$. We use this and replace $\ga$ by $\ga c_n(u')^{-1}$. With \eqref{eq:Mab} we get
+\begin{equation}\label{eq:theta2}
+\Theta_n(\xi)=\lambda_a^n\int_{\hU}\sum_{\ga\in G_q}\hat\vphi_\xi(u,\ga)\,\bigl(\hM^n_{ab,q}\hat\psi_{-\xi}\bigr)(u,\ga)\,d\nu(u).
+\end{equation}
+
+\emph{Bounds for $|a|\le a_0$.} We integrate by parts in $s$ if $|b|\ge1$ and use the trivial bound if $|b|\le1$. This gives for every $u$
+\begin{equation}\label{eq:hatbounds}
+|\hat\vphi_\xi(u,\cdot)|\le\frac{C|G_q|^{1/2}}{1+|b|}V(\vphi),\qquad|\hat\psi_{-\xi}(u,\cdot)|\le\frac{C|G_q|^{1/2}}{1+|b|}V(\psi),
+\end{equation}
+where $|\cdot|$ is the norm of $L^2(G_q)$. Next we show that
+\[
+\Lip_D(\hat\psi_{-\xi})\le C|G_q|^{1/2}\,W(\psi).
+\]
+Let $u\ne u'\in\hU_i$. Suppose first that $u,u'$ lie in a common cylinder of length $1$. Then $|\tau(u)-\tau(u')|\le Cd(u,u')$ by \cite[(3.5)]{OW16}. So $|\hat\psi_{-\xi}(u,\ga)-\hat\psi_{-\xi}(u',\ga)|\le CW(\psi)\,d(u,u')$ for all $\ga$, and $d\le D$. If $u,u'$ do not lie in a common cylinder of length $1$, then $\hU_i$ is the only cylinder that contains both points. So $D(u,u')=\diam(\hU_i)\ge C^{-1}$, and the difference of the values is at most $2\sup|\hat\psi_{-\xi}|\le C|G_q|^{1/2}V(\psi)$. This proves the claim. Together with \eqref{eq:hatbounds},
+\begin{equation}\label{eq:psiDb}
+\norm{\hat\psi_{-\xi}}_{D,b}\le\frac{C|G_q|^{1/2}}{1+|b|}\,W(\psi).
+\end{equation}
+By hypothesis $\hat\psi_{-\xi}$ takes values in $L_0^2(G_q)$. Let $\eps$ be as in Theorem~\ref{thm:op}, and choose $a_1\in(0,a_0]$ such that $\lambda_a\le e^{\eps/2}$ for $|a|\le a_1$. We apply the Cauchy--Schwarz inequality to \eqref{eq:theta2}. Theorem~\ref{thm:op}, \eqref{eq:hatbounds}, \eqref{eq:psiDb} and $|G_q|\le q^3$ give
+\begin{equation}\label{eq:thetabound}
+|\Theta_n(\xi)|\le Cq^Ce^{-\eps n/2}\,\frac{V(\vphi)\,W(\psi)}{(1+|b|)^2}\qquad(|a|\le a_1,\ b\in\R).
+\end{equation}
+
+\emph{Inversion.} Each $\Theta_n$ is an entire function of $\xi$, because in \eqref{eq:theta1} all integrals are over bounded intervals and all functions are bounded. By \eqref{eq:thetabound} the series $\sum_n\Theta_n$ is holomorphic in $|\re\xi|<a_1$, and it is bounded there by $Cq^C(1+|b|)^{-2}V(\vphi)W(\psi)$. For $0<\re\xi<a_1$ it is equal to $\hat\rho$. Let $0<a<a_1$. The function $e^{-at}\rho(t)$, extended by $0$ to $t\le0$, is integrable, and its Fourier transform $b\mapsto\hat\rho(a-ib)$ is integrable. Since $\rho$ is continuous on $(0,\infty)$, Fourier inversion gives
+\[
+\rho(t)=\frac1{2\pi}\int_{\R}\hat\rho(a-ib)\,e^{(a-ib)t}\,db\qquad(t>0).
+\]
+By Cauchy's theorem and the decay in $b$ we can replace the line $\re\xi=a$ by the line $\re\xi=-a_1/2$. So $|\rho(t)|\le Cq^Ce^{-a_1t/2}V(\vphi)W(\psi)$ for $t>0$. This proves the proposition with $\eta_2=a_1/2$ for $t\ge\sup\tau$. For $t<\sup\tau$ we use the trivial bound for $\wt\rho$.
+\end{proof}
+
+\subsection{End of the proof of Theorem \texorpdfstring{\ref{thm:bms}}{2}}\label{subsec:endbms}
+Let $\vphi=\psi_1$ and $\psi=\psi_2$ be functions in $C_c^1(\Ga(q)\bs G)$. The group $G_q=\Ga(q)\bs\Ga$ acts on $\Ga(q)\bs G$ from the left. We write
+\[
+\psi=\psi'+\psi'',\qquad\psi'(x)=\frac1{|G_q|}\sum_{\ga\in G_q}\psi(\ga x),\qquad\text{so that}\quad\sum_{\ga\in G_q}\psi''(\ga x)=0 .
+\]
+
+\emph{The invariant part.} The function $\psi'$ is the lift of a function $\bar\psi\in C_c^1(\Ga\bs G)$ with $\norm{\bar\psi}_{C^1}\le\norm{\psi}_{C^1}$. Let $\bar\vphi(\Ga g)=\sum_{\ga\in G_q}\vphi(\ga\Ga(q)g)$; then $\norm{\bar\vphi}_{C^1}\le|G_q|\norm{\vphi}_{C^1}$. By Theorem~C
+\begin{align*}
+\int\vphi(ga_t)\psi'(g)\,dm_q^{\BMS}(g)&=\int_{\Ga\bs G}\bar\vphi(ga_t)\,\bar\psi(g)\,dm^{\BMS}(g)\\
+&=m^{\BMS}(\bar\vphi)\,m^{\BMS}(\bar\psi)+O\bigl(e^{-\eta_1t}|G_q|\norm{\vphi}_{C^1}\norm{\psi}_{C^1}\bigr).
+\end{align*}
+Here $m^{\BMS}(\bar\vphi)=m_q^{\BMS}(\vphi)$ and $m^{\BMS}(\bar\psi)=|G_q|^{-1}m_q^{\BMS}(\psi)$. Since $m_q^{\BMS}(\Ga(q)\bs G)=|G_q|$, this is the main term in Theorem~\ref{thm:bms}.
+
+\emph{The part $\psi''$.} We have $\norm{\psi''}_{C^1}\le2\norm{\psi}_{C^1}$ and $m_q^{\BMS}(\psi'')=0$. So we have to show that the correlation of $\vphi$ and $\psi''$ is small. We write $\psi$ for $\psi''$. For $t\ge0$ and $(u,\ga,s)\in\hU^q$ with $u\in\hU_i$ let
+\[
+\vphi_t(u,\ga,s)=\int_{S_i}\vphi\bigl(g(u,\ga,y,t+s)\bigr)\,d\nu_u(y),\qquad\psi_0(u,\ga,s)=\int_{S_i}\psi\bigl(g(u,\ga,y,s)\bigr)\,d\nu_u(y),
+\]
+and extend these functions to all $s\ge0$ by \eqref{eq:extend}. We claim that for $u\in\hU_i$, $\ga\in G_q$, $0\le s<\tau(u)$, $t\ge0$ and all $y\in S_i$ with $[u,y]\in\hR$
+\begin{equation}\label{eq:contract}
+\bigl|\vphi\bigl(g(u,\ga,y,2t+s)\bigr)-\vphi_t(u,\ga,s+t)\bigr|\le Ce^{-t}\norm{\vphi}_{C^1}.
+\end{equation}
+Let $n$ be such that $\tau_n(u)\le t+s<\tau_{n+1}(u)$, and let $u'=\hsi^nu\in U_j$, $\ga'=\ga c_n(u)$ and $s'=t+s-\tau_n(u)\ge0$. By \eqref{eq:flowcoord} the first term is $\vphi(g(u',\ga',y_n,t+s'))$. By \eqref{eq:extend} the second term is the average of $\vphi(g(u',\ga',y',t+s'))$ over $y'\in S_j$ with respect to $\nu_{u'}$. The points $[\wt u',\wt y_n]$ and $[\wt u',\wt y']$ lie on $\wt u'N^-$, so the second is obtained from the first by right multiplication with some $n^-_w$, $|w|\le C$. By \eqref{eq:comm} the corresponding element after time $t+s'$ is $n^-_{e^{-(t+s')}w}$. So \eqref{eq:lipC1} gives \eqref{eq:contract}.
+
+We have $g(u,\ga,y,s)a_{2t}=g(u,\ga,y,2t+s)$. So \eqref{eq:bmscoord} and \eqref{eq:contract} give
+\begin{align*}
+\int\vphi(ga_{2t})\psi(g)\,dm_q^{\BMS}(g)={}&\frac1{\nu(\tau)}\sum_{\ga\in G_q}\int_{\hU}\int_0^{\tau(u)}\vphi_t(u,\ga,s+t)\,\psi_0(u,\ga,s)\,ds\,d\nu(u)\\
+&+O\bigl(e^{-t}|G_q|\norm{\vphi}_{C^1}\norm{\psi}_{C^1}\bigr).
+\end{align*}
+We apply Proposition~\ref{prop:susp} to $\vphi_t$ and $\psi_0$. On $[0,\tau(u))$ the function $\vphi_t(u,\ga,\cdot)$ is differentiable, and its derivative is bounded by $\norm{\vphi}_{C^1}$. So $V(\vphi_t)\le C\norm{\vphi}_{C^1}$, and in the same way $V(\psi_0)\le C\norm{\psi}_{C^1}$. For $u,u'\in\hU_i$, $y\in S_i$ and $0\le s\le\sup\tau$ the distance of the points $[\wt u,\wt y]a_s$ and $[\wt u',\wt y]a_s$ is at most $Cd(u,u')$. Together with \eqref{eq:nulip} this gives $W(\psi_0)\le C\norm{\psi}_{C^1}$. Finally, $g(u,\ga,y,s)=\ga\cdot g(u,e,y,s)$, and so $\sum_\ga\psi_0(u,\ga,s)=0$. Hence the main term in the last display is at most $Cq^Ce^{-\eta_2t}\norm{\vphi}_{C^1}\norm{\psi}_{C^1}$. This proves Theorem~\ref{thm:bms} with $\eta=\min(\eta_1,\frac12\eta_2,\frac12)$.\qed
+
+
+\section{Proof of Theorem \texorpdfstring{\ref{thm:haar}}{1}: from the Bowen--Margulis--Sullivan measure to Haar measure}\label{sec:haar}
+
+Theorem~5.8 of \cite{OW16} deduces the statement for Haar measure from the statement for the Bowen--Margulis--Sullivan measure, for functions that are supported in the image of a fixed compact subset of $G$. The proof there is an effective version of an argument of Roblin; see the text after \cite[Theorem~5.8]{OW16}. In $\Ga(q)\bs G$ the functions of Theorem~\ref{thm:haar} live on up to $|G_q|$ translates of such a set. So we have to control the constants under translation by $\Ga$. We give a complete proof in which this is visible. It uses nothing about $q$ except Theorem~\ref{thm:bms}.
+
+We fix the compact set $\cQ\subset\Ga\bs G$ and a compact set $Q\subset G$ with $\cQ\subset\Ga\bs\Ga Q$. In this section constants may also depend on $\cQ$ and $Q$. We fix $q$ coprime to $q_0$ and put $\Ga'=\Ga(q)$.
+
+\subsection{Leaf measures}\label{subsec:leaf}
+For $\vth\in\{1,\de\}$ and $g\in G$ we define measures on the leaves $gN^+$ and $gN^-$ by
+\begin{equation}\label{eq:leaf}
+\begin{aligned}
+d\lm{\vth}{gN^+}(x)&=e^{\vth\beta_{x^+}(o,x)}\,d\mu_o^\vth(x^+)\qquad(x\in gN^+),\\
+d\lm{\vth}{gN^-}(x)&=e^{\vth\beta_{x^-}(o,x)}\,d\mu_o^\vth(x^-)\qquad(x\in gN^-).
+\end{aligned}
+\end{equation}
+Since $(gn^+_s)^+=g\cdot\frac1s$ and $(gn^-_s)^-=g\cdot s$, the map $x\mapsto x^+$ is a diffeomorphism of $gN^+$ onto $\partial\HH\setminus\{g^-\}$, and $x\mapsto x^-$ is a diffeomorphism of $gN^-$ onto $\partial\HH\setminus\{g^+\}$. By \eqref{eq:density} and $\beta_\xi(o,x)=\beta_\xi(o,o')+\beta_\xi(o',x)$ the measures \eqref{eq:leaf} do not depend on the base point $o$. Hence for $\ga\in\Ga$ the map $x\mapsto\ga x$ carries $\lm{\vth}{gN^\pm}$ to $\lm{\vth}{\ga gN^\pm}$, and for $\vth=1$ this holds for all $\ga\in G$. In particular, $\lm1{gN^+}$ and $\lm1{gN^-}$ are constant multiples of $ds$ in the coordinates $gn^+_s$ and $gn^-_s$, with constants that do not depend on $g$.
+
+\emph{Scaling.} For $x\in G$ we have $\beta_{x^+}(x,xa_t)=t$ and $\beta_{x^-}(x,xa_t)=-t$. So for measurable $f\ge0$
+\begin{equation}\label{eq:scaling}
+\int f(xa_t)\,d\lm{\vth}{gN^+}(x)=e^{-\vth t}\int f\,d\lm{\vth}{ga_tN^+},\qquad\int f(xa_t)\,d\lm{\vth}{gN^-}(x)=e^{\vth t}\int f\,d\lm{\vth}{ga_tN^-}.
+\end{equation}
+
+\emph{Product formulas.} The map $(p,n)\mapsto pn$ is a diffeomorphism of $P\times N^+$ onto an open subset of $G$, and $(n,v,n')\mapsto na_vn'$ is a diffeomorphism of $N^+\times\R\times N^-$ onto an open subset of $G$. For $z\in G$ let $\varrho^\vth_z$ be the measure on $P$ given by
+\[
+d\varrho^\vth_z(p)=e^{\vth\beta_{(zp)^-}(o,zp)}\,d\mu^\vth_o((zp)^-)\,ds,\qquad s=\beta_{(zp)^-}(o,zp).
+\]
+Let $z,x\in G$ and $\vth_+,\vth_-\in\{1,\de\}$. For bounded Borel functions $F$ with bounded support in $zPN^+$ we have
+\begin{equation}\label{eq:prod1}
+\int F\,d\wt m^{\vth_+,\vth_-}=\int_P\int_{N^+}F(zpn)\,d\lm{\vth_+}{zpN^+}(zpn)\,d\varrho_z^{\vth_-}(p),
+\end{equation}
+and for bounded Borel functions $F$ with bounded support in $xN^+AN^-$ we have
+\begin{equation}\label{eq:prod2}
+\int F\,d\wt m^{\vth_+,\vth_-}=\int_{N^+}\int_{\R}\int_{N^-}F(xna_vn')\,d\lm{\vth_-}{xna_vN^-}(xna_vn')\,e^{\vth_+v}\,dv\,d\lm{\vth_+}{xN^+}(xn).
+\end{equation}
+To prove \eqref{eq:prod1}, let $g=zpn$. Then $g^-=(zp)^-$. By \eqref{eq:comm} the distance of $zpna_{-t}$ and $zpa_{-t}$ tends to $0$ as $t\to\infty$, so $\beta_{g^-}(o,g)=\beta_{g^-}(o,zp)$. Hence the factors of \eqref{eq:mtilde} that belong to $g^-$ and to $ds$ give $\varrho_z^{\vth_-}$. For fixed $p$ the factor that belongs to $g^+$ is $\lm{\vth_+}{zpN^+}$. To prove \eqref{eq:prod2}, let $g=xna_vn'$. Then $g^+=(xn)^+$ and, as before, $\beta_{g^+}(o,g)=\beta_{g^+}(o,xna_v)=\beta_{g^+}(o,xn)+v$. So the factor that belongs to $g^+$ is $e^{\vth_+v}\,d\lm{\vth_+}{xN^+}(xn)$. Now fix $n$ and $g^-$. By \eqref{eq:comm}, $xna_vn^-_{e^{-v}w}=xnn^-_wa_v$. So, as $v$ varies, $g$ moves with unit speed along the geodesic from $g^-$ to $g^+$, and $|ds|=dv$. For fixed $n$ and $v$ the factor that belongs to $g^-$ is $\lm{\vth_-}{xna_vN^-}$.
+
+For $\ga\in\Ga$ we have
+\begin{equation}\label{eq:rhoinv}
+\varrho^\vth_{\ga z}=\varrho_z^\vth .
+\end{equation}
+The first two factors are invariant because the measures \eqref{eq:leaf} do not depend on $o$, and $s$ changes only by a function of $(zp)^-$.
+
+\subsection{Normalising functions}\label{subsec:norm}
+For $\iota>0$ let $P_\iota=\{n^-_sa_v:|s|<\iota,\ |v|<\iota\}$. Let
+\[
+K_1=\{n^-_sa_vn^+_{s'}:|s|,|v|,|s'|\le1\}\cup\{n^+_sa_vn^-_{s'}:|s|,|v|,|s'|\le1\},\qquad Q_1=QK_1 .
+\]
+These sets are compact. We claim that there is $s_0\ge1$ such that for every $g\in Q_1$ there are $s,s'$ with $|s|,|s'|<s_0$, $(gn^+_s)^+\in\La_\Ga$ and $(gn^-_{s'})^-\in\La_\Ga$. For $g_0\in Q_1$ choose $\xi\in\La_\Ga\setminus\{g_0^-\}$. For $g$ near $g_0$ there is a unique $s(g)$ with $(gn^+_{s(g)})^+=\xi$, and $s(g)$ is continuous. So the claim for $N^+$ follows by compactness. The proof for $N^-$ is the same.
+
+We fix a smooth function $\chi:\R\to[0,1]$ with $\chi=1$ on $[-s_0,s_0]$ and with support in $[-2s_0,2s_0]$, and put
+\[
+Z^+(g)=\int\chi(s)\,d\lm{\de}{gN^+}(gn_s^+),\qquad Z^-(g)=\int\chi(s)\,d\lm{\de}{gN^-}(gn_s^-)\qquad(g\in G).
+\]
+
+\begin{lemma}\label{lem:Z}
+The functions $Z^\pm$ are of class $C^1$, and $Z^\pm(\ga g)=Z^\pm(g)$ for $\ga\in\Ga$. On $\Ga Q_1$ we have $Z^\pm\ge C^{-1}$, and the functions $Z^\pm$ and their derivatives along left-invariant unit vector fields are bounded by $C$.
+\end{lemma}
+
+\begin{proof}
+The invariance follows from the equivariance of the measures $\lm\de{gN^\pm}$. Since $(gn^+_s)^+=g\cdot\frac1s$, the parameter $s=s(g,\xi)$ of the point $x\in gN^+$ with $x^+=\xi$ is a smooth function on $\{(g,\xi):\xi\ne g^-\}$. We have
+\[
+Z^+(g)=\int\chi\bigl(s(g,\xi)\bigr)\,e^{\de\beta_\xi(o,gn^+_{s(g,\xi)})}\,d\mu_o^\de(\xi),
+\]
+and the integrand vanishes for $\xi$ near $g^-$. So $Z^+$ is of class $C^1$, and $Z^+$ and its derivatives are bounded on the compact set $Q_1$. The derivatives of $Z^+$ along left-invariant vector fields are also $\Ga$-invariant, so the bounds hold on $\Ga Q_1$. For $g\in Q_1$ the set $\{(gn^+_s)^+:|s|<s_0\}$ is an open arc that meets $\La_\Ga=\supp\mu_o^\de$. So $Z^+>0$ on $Q_1$, and $Z^+$ is bounded from below on $Q_1$ and on $\Ga Q_1$. The proof for $Z^-$ is the same.
+\end{proof}
+
+\subsection{Reduction to small boxes}\label{subsec:boxes}
+We fix $\iota\in(0,1)$ so small that
+\begin{equation}\label{eq:B}
+B:=\{n^-_sa_vn^+_{s'}:|s|,|v|,|s'|<\iota\}\subset\{n^+_sa_vn^-_{s'}:|s|,|v|,|s'|<1\}.
+\end{equation}
+This is possible, because both sets are neighbourhoods of $e$. We choose $x_1,\dots,x_J\in Q$ and smooth functions $\chi_i\ge0$ on $G$ with compact support in $x_iB$ such that $\sum_i\chi_i>0$ on $Q$. The function
+\[
+\Xi(g)=\sum_{i=1}^J\sum_{\ga\in\Ga}\chi_i(\ga g)
+\]
+is smooth and $\Ga$-invariant, and it is positive on the closed set $\Ga Q$. By compactness of $Q$ and by invariance, $\Xi$ is bounded from below on $\Ga Q$ by a positive constant, and its derivatives along left-invariant unit vector fields are bounded there.
+
+Let $\Psi\in C_c^1(\Ga'\bs G)$ be a function whose support projects into $\cQ$, and let $\Psi^\sim(g)=\Psi(\Ga'g)$. The support of $\Psi^\sim$ is contained in $\Ga Q$. For $\ga_1\in\Ga$ and $1\le i\le J$ let
+\[
+\Psi^\sim_{i,\ga_1}(g)=\Psi^\sim(g)\,\frac{\chi_i(\ga_1^{-1}g)}{\Xi(g)},
+\]
+and $\Psi^\sim_{i,\ga_1}(g)=0$ if $\Psi^\sim(g)=0$. This is a $C^1$ function with compact support in $\ga_1x_iB$. The norm of $\chi_i(\ga_1^{-1}\,\cdot\,)$ does not depend on $\ga_1$, and so $\norm{\Psi^\sim_{i,\ga_1}}_{C^1}\le C\norm{\Psi}_{C^1}$. Moreover
+\[
+\Psi^\sim=\sum_{i=1}^J\sum_{\ga_1\in\Ga}\Psi^\sim_{i,\ga_1},\qquad\Psi^\sim_{i,\ga\ga_1}(g)=\Psi^\sim_{i,\ga_1}(\ga^{-1}g)\quad(\ga\in\Ga').
+\]
+So, if $\mathcal T$ is a set of representatives of $\Ga'\bs\Ga$, then
+\[
+\Psi(\Ga'g)=\sum_{i=1}^J\sum_{\ga_1\in\mathcal T}\ \sum_{\ga\in\Ga'}\Psi^\sim_{i,\ga_1}(\ga g),
+\]
+and the number of pairs $(i,\ga_1)$ is $J|G_q|\le Jq^3$. We decompose both functions $\psi_1$ and $\psi_2$ in Theorem~\ref{thm:haar} in this way. All terms in Theorem~\ref{thm:haar} are bilinear in $(\psi_1,\psi_2)$, and there are at most $J^2q^6$ pairs of summands. So Theorem~\ref{thm:haar} follows from the next proposition. The exponent of $q$ increases by $6$.
+
+\begin{proposition}\label{prop:boxes}
+Let $\eta_*$ and $C_*$ be the constants $\eta$ and $C$ of Theorem~\ref{thm:bms}. Let $z=\ga_1x_i$ and $x=\ga_2x_j$ with $\ga_1,\ga_2\in\Ga$ and $1\le i,j\le J$. Let $\wt\Psi\in C_c^1(zB)$, $\wt\Phi\in C_c^1(xB)$, and
+\[
+\Psi(\Ga'g)=\sum_{\ga\in\Ga'}\wt\Psi(\ga g),\qquad\Phi(\Ga'g)=\sum_{\ga\in\Ga'}\wt\Phi(\ga g).
+\]
+Then for all $t\ge0$
+\[
+\Bigl|e^{(1-\de)t}\int_{\Ga'\bs G}\Psi(ga_t)\Phi(g)\,dg-\frac{m_q^{\BR}(\Psi)\,m_q^{\BRs}(\Phi)}{m_q^{\BMS}(\Ga'\bs G)}\Bigr|\le C\,q^{C_*}e^{-\min(\eta_*,1)t}\,\norm{\wt\Psi}_{C^1}\norm{\wt\Phi}_{C^1}.
+\]
+The constant $C$ depends only on $\Ga$, $\cQ$ and the choices made in this section. In particular, it does not depend on $q$, $\ga_1$ and $\ga_2$.
+\end{proposition}
+
+\subsection{Proof of Proposition \texorpdfstring{\ref{prop:boxes}}{16}}\label{subsec:proofboxes}
+Let
+\[
+K_2=\{n^-_sa_vn^+_{s'}:|s|,|v|\le\iota,\ |s'|\le2s_0\},\qquad K_3=\{n^+_sa_vn^-_{s'}:|s|,|v|\le1,\ |s'|\le2s_0\}.
+\]
+There is a constant $C_K$ such that $\Ga\cap x_iK_lK_l^{-1}x_i^{-1}$ has at most $C_K$ elements for all $i$ and $l=2,3$. For $z=\ga_1x_i$ we have $\Ga\cap zK_lK_l^{-1}z^{-1}=\ga_1\bigl(\Ga\cap x_iK_lK_l^{-1}x_i^{-1}\bigr)\ga_1^{-1}$. So
+\begin{equation}\label{eq:mult}
+\#\bigl(\Ga\cap zK_lK_l^{-1}z^{-1}\bigr)\le C_K\quad\text{for }z\in\Ga x_i,\ 1\le i\le J,\ l=2,3 .
+\end{equation}
+
+We replace $\wt\Psi$ by a function that has on each leaf $zpN^+$ the same integral with respect to $\lm\de{zpN^+}$ as $\wt\Psi$ has with respect to $\lm1{zpN^+}$. Let $\wt\Psi'=0$ outside $zPN^+$ and
+\begin{equation}\label{eq:Psiprime}
+\wt\Psi'(zpn^+_s)=\frac{\bar\psi(p)\,\chi(s)}{Z^+(zp)},\qquad\bar\psi(p)=\int_{N^+}\wt\Psi(zpn)\,d\lm1{zpN^+}(zpn),\qquad\Psi'(\Ga'g)=\sum_{\ga\in\Ga'}\wt\Psi'(\ga g).
+\end{equation}
+The function $\bar\psi$ has compact support in $P_{\iota}$. So $\wt\Psi'$ has compact support in $zP_{\iota}\{n^+_s:|s|\le2s_0\}\subset zK_2$. We have
+\[
+\norm{\wt\Psi'}_{C^1}\le C\norm{\wt\Psi}_{C^1} .
+\]
+Indeed, left-invariant vector fields and the coordinates $(p,n)\mapsto zpn$ are both equivariant under left translations. So the change of coordinates costs a constant that does not depend on $z$. The measures $\lm1{gN^+}$ are a fixed multiple of $ds$. Finally, $Z^+$ is controlled by Lemma~\ref{lem:Z}, because $zP_{\iota}\subset\Ga Q_1$. For given $g$ at most $C_K$ terms of the sum that defines $\Psi'$ are not zero: if $\ga g,\ga'g\in zK_2$, then $\ga'\ga^{-1}\in\Ga\cap zK_2K_2^{-1}z^{-1}$. Therefore
+\begin{equation}\label{eq:Psiprimenorm}
+\norm{\Psi'}_{C^1}\le C\norm{\wt\Psi}_{C^1}.
+\end{equation}
+By \eqref{eq:induced}, by \eqref{eq:prod1}, which we use twice, and by the definition of $Z^+$,
+\begin{equation}\label{eq:massPsi}
+m_q^{\BMS}(\Psi')=\int\wt\Psi'\,d\wt m^{\de,\de}=\int_P\bar\psi(p)\,d\varrho_z^\de(p)=\int\wt\Psi\,d\wt m^{1,\de}=m_q^{\BR}(\Psi).
+\end{equation}
+
+\medskip
+\emph{Step 1. We have}
+\begin{equation}\label{eq:step1}
+e^{(1-\de)t}\int_{\Ga'\bs G}\Psi(ga_t)\Phi(g)\,dg=\int_{\Ga'\bs G}\Psi'(ga_t)\Phi(g)\,dm_q^{\BRs}(g)+O\bigl(e^{-t}\norm{\wt\Psi}_{C^1}\norm{\wt\Phi}_{C^1}\bigr).
+\end{equation}
+
+By \eqref{eq:induced} both integrals can be written as integrals over $G$, with $\wt\Phi$ in place of $\Phi$. We apply \eqref{eq:prod1} with centre $x$. The measures $\wt m^{\Haar}=\wt m^{1,1}$ and $\wt m^{\BRs}=\wt m^{\de,1}$ have the same transversal measure $\varrho_x^1$. By \eqref{eq:rhoinv}, $\varrho_x^1(P_{\iota})=\varrho_{x_j}^1(P_{\iota})\le C$. So it suffices to show for every $y=xp_1$ with $p_1\in P_{\iota}$ that
+\begin{equation}\label{eq:I1I2}
+|e^{(1-\de)t}I_1-I_2|\le Ce^{-t}\norm{\wt\Psi}_{C^1}\norm{\wt\Phi}_{C^1},
+\end{equation}
+where
+\[
+I_1=\sum_{\ga\in\Ga'}\int_{yN^+}\wt\Psi(\ga wa_t)\,\wt\Phi(w)\,d\lm1{yN^+}(w),\qquad I_2=\sum_{\ga\in\Ga'}\int_{yN^+}\wt\Psi'(\ga wa_t)\,\wt\Phi(w)\,d\lm\de{yN^+}(w).
+\]
+Let $\ga\in\Ga'$. If the leaf $\ga ya_tN^+$ does not meet $zP_{\iota}N^+$, then both integrals vanish. Otherwise there is a unique $p_\ga\in P_{\iota}$ such that $\ga ya_tN^+=zp_\ga N^+$. Let $y_\ga=\ga^{-1}zp_\ga a_{-t}\in yN^+$. By \eqref{eq:comm}, $\ga^{-1}zp_\ga n^+_sa_{-t}=y_\ga n^+_{e^{-t}s}$. By \eqref{eq:scaling} and the equivariance of the leaf measures, for $\vth\in\{1,\de\}$ and $f\in\{\wt\Psi,\wt\Psi'\}$,
+\begin{equation}\label{eq:leafint}
+\int_{yN^+}f(\ga wa_t)\,\wt\Phi(w)\,d\lm\vth{yN^+}(w)=e^{-\vth t}\int f(zp_\ga n^+_s)\,\wt\Phi\bigl(y_\ga n^+_{e^{-t}s}\bigr)\,d\lm\vth{zp_\ga N^+}(zp_\ga n_s^+),
+\end{equation}
+and only $|s|\le2s_0$ matters. Let $\cG$ be the set of all $\ga\in\Ga'$ for which $p_\ga$ exists and $\wt\Phi(y_\ga n^+_{e^{-t}s})\ne0$ for some $s$ with $|s|\le2s_0$. If $\ga\notin\cG$, then both integrals vanish. For $\ga\in\cG$ and $|s|\le2s_0$, \eqref{eq:lipC1} gives
+\[
+\bigl|\wt\Phi(y_\ga n^+_{e^{-t}s})-\wt\Phi(y_\ga)\bigr|\le Ce^{-t}\norm{\wt\Phi}_{C^1}.
+\]
+By the definitions of $\bar\psi$, $\wt\Psi'$ and $Z^+$,
+\[
+\int\wt\Psi(zp_\ga n)\,d\lm1{zp_\ga N^+}(zp_\ga n)=\bar\psi(p_\ga)=\int\wt\Psi'(zp_\ga n)\,d\lm\de{zp_\ga N^+}(zp_\ga n),
+\]
+and the integrals of $|\wt\Psi|$ and $|\wt\Psi'|$ with respect to these measures are at most $C\norm{\wt\Psi}_{C^1}$. So by \eqref{eq:leafint} each of the two expressions
+\[
+e^{(1-\de)t}\int_{yN^+}\wt\Psi(\ga wa_t)\,\wt\Phi(w)\,d\lm1{yN^+}(w),\qquad\int_{yN^+}\wt\Psi'(\ga wa_t)\,\wt\Phi(w)\,d\lm\de{yN^+}(w)
+\]
+is equal to $e^{-\de t}\bigl(\wt\Phi(y_\ga)\bar\psi(p_\ga)+O(e^{-t}\norm{\wt\Phi}_{C^1}\norm{\wt\Psi}_{C^1})\bigr)$. Therefore
+\[
+|e^{(1-\de)t}I_1-I_2|\le C\,\#\cG\;e^{-\de t}e^{-t}\norm{\wt\Phi}_{C^1}\norm{\wt\Psi}_{C^1},
+\]
+and \eqref{eq:I1I2} follows if we show that
+\begin{equation}\label{eq:count}
+\#\cG\le Ce^{\de t}.
+\end{equation}
+
+\emph{Counting.} For $\ga\in\cG$ let $\cI_\ga=\{y_\ga n^+_{e^{-t}s}:|s|\le2s_0\}\subset yN^+$. The support of $\wt\Phi$ is contained in $xP_{\iota}\{n^+_s:|s|<\iota\}$, and $y=xp_1$. So $\cI_\ga$ meets the set $\{yn^+_s:|s|<\iota\}$, and since $\iota<1\le s_0$, we have $\cI_\ga\subset\{yn^+_s:|s|\le5s_0\}$. By \eqref{eq:scaling} and Lemma~\ref{lem:Z},
+\[
+\lm\de{yN^+}(\cI_\ga)=e^{-\de t}\,\lm\de{zp_\ga N^+}\bigl(\{zp_\ga n^+_s:|s|\le2s_0\}\bigr)\ge e^{-\de t}Z^+(zp_\ga)\ge C^{-1}e^{-\de t}.
+\]
+A point $w\in yN^+$ lies in at most $C_K$ of the sets $\cI_\ga$. For if $w\in\cI_\ga\cap\cI_{\ga'}$, then $\ga wa_t$ and $\ga'wa_t$ lie in $zK_2$, and so $\ga'\ga^{-1}\in\Ga\cap zK_2K_2^{-1}z^{-1}$. Hence
+\[
+\#\cG\cdot C^{-1}e^{-\de t}\le\sum_{\ga\in\cG}\lm\de{yN^+}(\cI_\ga)\le C_K\,\lm\de{yN^+}\bigl(\{yn_s^+:|s|\le5s_0\}\bigr)\le C .
+\]
+The last bound holds by compactness if $y\in x_jP_{\iota}$, and by equivariance if $y\in\ga_2x_jP_{\iota}$. This proves \eqref{eq:count}, and Step~1 is complete.
+
+\medskip
+\emph{Step 2.} Now we replace $\wt\Phi$ in the same way along the leaves of $N^-$. Let $\wt\Phi'=0$ outside $xN^+AN^-$, and for $n\in N^+$ and $v,s\in\R$ let
+\[
+\wt\Phi'(xna_vn^-_s)=\frac{\bar\vphi(xna_v)\,\chi(s)}{Z^-(xna_v)},\qquad\bar\vphi(g)=\int_{N^-}\wt\Phi(gn')\,d\lm1{gN^-}(gn'),\qquad\Phi'(\Ga'g)=\sum_{\ga\in\Ga'}\wt\Phi'(\ga g).
+\]
+\emph{Then}
+\begin{gather}
+\int_{\Ga'\bs G}\Psi'(ga_t)\Phi(g)\,dm_q^{\BRs}(g)=\int_{\Ga'\bs G}\Psi'(ga_t)\Phi'(g)\,dm_q^{\BMS}(g)+O\bigl(e^{-t}\norm{\Psi'}_{C^1}\norm{\wt\Phi}_{C^1}\bigr),\label{eq:step2}\\
+m_q^{\BMS}(\Phi')=m_q^{\BRs}(\Phi),\qquad\norm{\Phi'}_{C^1}\le C\norm{\wt\Phi}_{C^1}.\label{eq:massPhi}
+\end{gather}
+
+By \eqref{eq:B} the support of $\wt\Phi$ is a compact subset of $\{xn^+_sa_vn^-_{s'}:|s|,|v|,|s'|<1\}$. So $\bar\vphi(xn^+_sa_v)=0$ unless $|s|,|v|<1$. For these $s$ and $v$ we have $xn_s^+a_v\in\Ga Q_1$, and Lemma~\ref{lem:Z} applies. As above we see that $\wt\Phi'\in C_c^1(G)$ has support in $xK_3$, that $\norm{\wt\Phi'}_{C^1}\le C\norm{\wt\Phi}_{C^1}$, and with \eqref{eq:mult} that $\norm{\Phi'}_{C^1}\le C\norm{\wt\Phi}_{C^1}$.
+
+We write both integrals in \eqref{eq:step2} as integrals over $G$, with $\wt\Phi$ and $\wt\Phi'$ in place of $\Phi$ and $\Phi'$, and apply \eqref{eq:prod2} with centre $x$ and $(\vth_+,\vth_-)=(\de,1)$, respectively $(\de,\de)$. They are the integrals with respect to $e^{\de v}\,dv\,d\lm\de{xN^+}(xn)$ of
+\begin{gather*}
+\int_{N^-}\Psi'(xna_vn'a_t)\,\wt\Phi(xna_vn')\,d\lm1{xna_vN^-}(xna_vn'),\\
+\int_{N^-}\Psi'(xna_vn'a_t)\,\wt\Phi'(xna_vn')\,d\lm\de{xna_vN^-}(xna_vn').
+\end{gather*}
+Here and below we write $\Psi'(g)$ for $\Psi'(\Ga'g)$. By \eqref{eq:comm}, $xna_vn^-_sa_t=xna_{v+t}n^-_{e^{-t}s}$, and $|s|\le2s_0$ on the supports. So $\Psi'(xna_vn_s^-a_t)=\Psi'(xna_{v+t})+O(e^{-t}\norm{\Psi'}_{C^1})$ by \eqref{eq:lipC1}. By the definitions of $\bar\vphi$ and $Z^-$ both inner integrals are equal to
+\[
+\Psi'(xna_{v+t})\,\bar\vphi(xna_v)+O\bigl(e^{-t}\norm{\Psi'}_{C^1}\norm{\wt\Phi}_{C^1}\bigr).
+\]
+The outer integration is over $n=n^+_s$ with $|s|<1$ and over $|v|<1$. The measure of this set is at most $C$, by equivariance and compactness. This proves \eqref{eq:step2}. The same computation without the factor $\Psi'$ gives $\int\wt\Phi'\,d\wt m^{\de,\de}=\int\wt\Phi\,d\wt m^{\de,1}$, that is, $m_q^{\BMS}(\Phi')=m_q^{\BRs}(\Phi)$.
+
+\medskip
+\emph{Step 3.} We apply Theorem~\ref{thm:bms} to the functions $\Psi',\Phi'\in C_c^1(\Ga'\bs G)$:
+\[
+\int_{\Ga'\bs G}\Psi'(ga_t)\Phi'(g)\,dm_q^{\BMS}(g)=\frac{m_q^{\BMS}(\Psi')\,m_q^{\BMS}(\Phi')}{m_q^{\BMS}(\Ga'\bs G)}+O\bigl(q^{C_*}e^{-\eta_*t}\norm{\Psi'}_{C^1}\norm{\Phi'}_{C^1}\bigr).
+\]
+Together with \eqref{eq:step1}, \eqref{eq:step2}, \eqref{eq:massPsi}, \eqref{eq:massPhi} and \eqref{eq:Psiprimenorm} this proves Proposition~\ref{prop:boxes}. So Theorem~\ref{thm:haar} holds with $\eta=\min(\eta_*,1)$ and with $C_*+6$ in place of $C$.\qed
+
+
+\section{Remarks}\label{sec:remarks}
+
+\subsection{How the modulus enters the constants}\label{subsec:constants}
+\begin{enumerate}
+\item[(1)] The numbers $\eps_0$ and $q_2$ in Corollary~\ref{cor:gap} do not depend on $q$, because the expansion constants in Theorem~A do not depend on $q$ and only finitely many sets of generators occur: one for each pair $(y,z)\in\cA^2$ and one for $\Ga$.
+\item[(2)] The numbers $n_0,\ell,K_0,\rho_0,C_1,\dots,C_5,q_1$ do not depend on $q$, $a$, $b$, $x$ and $y$. The lengths $r(q)$ and $m_q$ lie between constant multiples of $\log q$.
+\item[(3)] In Theorem~\ref{thm:op} there is a factor $q^{1/5}$ from the last incomplete block of length less than $m_q$ (Corollary~\ref{cor:low}), and a factor of at most $q$ from the number of divisors (Section~\ref{sec:proofop}). For $|b|>1$ there is no loss.
+\item[(4)] In Theorem~\ref{thm:bms} there are additional factors $|G_q|\le q^3$. They come from the norm of $L^2(G_q)$ in \eqref{eq:hatbounds} and \eqref{eq:psiDb}, from the total mass $|G_q|$ of $m_q^{\BMS}$, and from the reduction to $\Ga\bs G$ in Section~\ref{subsec:endbms}.
+\item[(5)] In Theorem~\ref{thm:haar} there is an additional factor $q^6$ from the number of pairs of boxes. All constants in Section~\ref{subsec:proofboxes} are the same for all boxes $\ga_1x_iB$, $\ga_1\in\Ga$.
+\end{enumerate}
+
+\subsection{Where the condition that \texorpdfstring{$q$}{q} is square-free is used in \texorpdfstring{\cite{OW16}}{the paper of Oh and Winter}}\label{subsec:squarefree}
+Apart from the statements of the theorems, the condition occurs only in \cite[Section~4]{OW16}, for bounded $b$. From \cite[Section~4.2]{OW16} on it is a standing assumption. It is needed for the $\ell^2$-flattening lemma \cite[Lemma~4.7]{OW16}, and through this lemma for \cite[Propositions~4.18 and~4.20]{OW16}, where one has to control the subgroups of $\SL_2(\Z/q'\Z)$, $q'\mid q$, that have proper projection in each divisor of $q'$. In our proof these results are replaced by Proposition~\ref{prop:decoupling}, Lemma~\ref{lem:gain} and Proposition~\ref{prop:low}. The other steps need no condition of this kind: the equality $\pi_q(\Ga)=G_q$, the coding, the case $|b|>1$, the splitting into new functions (for which Lemma~\ref{lem:newdec} gives a proof for all $q$), the reduction to functions that are new at level $q$, the Laplace transform and the passage to Haar measure.
+
+\subsection{On some steps in the literature}\label{subsec:published}
+Our proof quotes results only from \cite{BV12} and \cite{OW16}. The strategy for $|b|\le1$ can be found in several other texts. For readers who want to compare the proofs or to transfer them to another setting we add some comments on details. They concern written arguments and not the truth of theorems: we do not claim that any published theorem is wrong. We have checked the changes that we describe only in the situation of this paper.
+\begin{enumerate}
+\item[(a)] \emph{Comparison of measures.} Let $0\le\nu_0\le K\nu_1$ be measures on $G_q$. Then $\norm{\nu_0}_2\le K\norm{\nu_1}_2$. But for $\vphi\in L^2_0(G_q)$ the norm $\norm{T_{\nu_0}\vphi}_2$ is in general not bounded by $K\norm{T_{\nu_1}\vphi}_2$. For example, if $\nu_1$ is the uniform measure, then $T_{\nu_1}\vphi=0$. So we use the comparison \eqref{eq:compare}, which corresponds to \cite[(A.20)]{MOW19}, only for norms of measures, and we combine it with the lower bound for dimensions. We follow Magee here, who discusses this point after \cite[Proposition~5.8]{Mag19}; see \cite[Lemmas~5.9 and~5.10]{Mag19}.
+\item[(b)] \emph{Weights in a window.} This point concerns only the preprint \cite{BKM15} of 2015. In \cite[Lemma~2.21]{BKM15} the weights of two choices of a window are compared with a factor close to $1$. The authors have corrected this in the final version, arXiv:1601.03705v3. There the factor is a constant \cite[Lemma~40]{MOW19}, and the contraction is deduced from this weaker information \cite[Proposition~42 and Theorem~41]{MOW19}. The estimates \eqref{eq:K0} and \eqref{eq:rho0} correspond to the final version.
+\item[(c)] \emph{The Lipschitz constant.} In the proof of \cite[Lemma~10.3]{Sar22} the estimate for new functions is applied to the function $|H|$, which in general does not take values in the space of new functions (term $K_3$). One can keep the differences of the complex weights in the measure instead, as for $\mu_\beta'$ in Section~\ref{sec:low} and in \cite[Proposition~4.20]{OW16}.
+\item[(d)] \emph{Moduli with many prime factors.} The lower bound for the dimension of a new representation of $G_{p^r}$ is a constant times a power of $p^r$. For general $q$ these constants multiply. So the dimension, and with it the multiplicity of an eigenvalue in \cite[Lemma~44]{MOW19} and \cite[Lemma~9.8]{Sar22}, is bounded from below by a power of $q$ up to a factor $c^{\om(q)}$, where $c\in(0,1)$ is a constant and $\om(q)$ is the number of prime factors of $q$. This factor is harmless, since $c^{\om(q)}\ge C_\epsilon^{-1}q^{-\epsilon}$ for every $\epsilon>0$; see the end of the proof of \cite[Proposition~6.1]{Mag19}. In Lemma~\ref{lem:dim} it is absorbed by the condition that all prime factors of $q$ are at least $11$.
+\item[(e)] \emph{Sums of weights.} In the proof of \cite[Lemma~7.1]{Sar22} the exponent of the constant should contain the length $k$ of the words. The lemma itself follows from the argument with the eigenfunction that we recalled after \eqref{F3}; it is the argument of \cite[Lemma~4.11]{OW16}.
+\item[(f)] \emph{Lipschitz functions on $\hU$.} The proof of \cite[Lemma~5.4]{OW16} uses that $\tau$ is Lipschitz with respect to $d$. By \cite[(3.5)]{OW16} this holds on cylinders of length $1$. With the metric $D$, for which Theorem~B is formulated, the argument works on all of $\hU$; see the proof of \eqref{eq:psiDb}.
+\item[(g)] \emph{Pairs of boxes.} At the end of \cite[Section~5.2]{OW16} a partition of unity is used to reduce the assertion to two functions that are supported in the same small box. Since the assertion is bilinear, one gets pairs of boxes with different centres, and in $\Ga(q)\bs G$ also different translates by elements of $\Ga$. Proposition~\ref{prop:boxes} covers all these pairs.
+\item[(h)] \emph{An exponent.} In the proof that \cite[Theorem~3.3]{OW16} implies \cite[Theorem~3.1]{OW16} the exponent $l$ of $1-\eps$ has to be replaced by $l/2$, because \cite[Theorem~3.3(2)]{OW16} bounds the square of the norm. Only the value of $\eps$ changes; see the proof of Lemma~\ref{lem:high}.
+\end{enumerate}
+The remark at the end of Section~\ref{sec:high} concerns a detail in the proof of \cite[Lemma~3.19]{OW16}.
+
+
+\begin{thebibliography}{MOW19}
+
+\bibitem[BGS11]{BGS11} J.~Bourgain, A.~Gamburd and P.~Sarnak, \emph{Generalization of Selberg's $\frac3{16}$ theorem and affine sieve}, Acta Math. \textbf{207} (2011), no.~2, 255--290; arXiv:0912.5021v1. We use the numbering of the arXiv version.
+
+\bibitem[BKM15]{BKM15} J.~Bourgain, A.~Kontorovich and M.~Magee, \emph{Thermodynamic expansion to arbitrary moduli}, arXiv:1507.07993v1, 29 July 2015. Preprint; superseded by the appendix of \cite{MOW19}.
+
+\bibitem[BV12]{BV12} J.~Bourgain and P.~P.~Varj\'u, \emph{Expansion in $SL_d(\mathbf Z/q\mathbf Z)$, $q$ arbitrary}, Invent. Math. \textbf{188} (2012), no.~1, 151--173; arXiv:1006.3365v1. We use the numbering of the arXiv version.
+
+\bibitem[CM25]{CM25} I.~Calder\'on and M.~Magee, \emph{Explicit spectral gap for Schottky subgroups of $\mathrm{SL}(2,\mathbb Z)$}, J. Eur. Math. Soc. (JEMS), published online 13 March 2025, DOI 10.4171/JEMS/1610; arXiv:2303.17950v2. We use the numbering of the arXiv version.
+
+\bibitem[EO21]{EO21} S.~C.~Edwards and H.~Oh, \emph{Spectral gap and exponential mixing on geometrically finite hyperbolic manifolds}, Duke Math. J. \textbf{170} (2021), no.~15, 3417--3458; arXiv:2001.03377v2. We use the numbering of the arXiv version.
+
+\bibitem[KS13]{KS13} D.~Kelmer and L.~Silberman, \emph{A uniform spectral gap for congruence covers of a hyperbolic manifold}, Amer. J. Math. \textbf{135} (2013), no.~4, 1067--1085; arXiv:1010.1010v2. We use the numbering of the arXiv version.
+
+\bibitem[Mag19]{Mag19} M.~Magee, \emph{On Selberg's eigenvalue conjecture for moduli spaces of abelian differentials}, Compos. Math. \textbf{155} (2019), no.~12, 2354--2398; arXiv:1609.05500v4. We use the numbering of the arXiv version.
+
+\bibitem[MOW19]{MOW19} M.~Magee, H.~Oh and D.~Winter, \emph{Uniform congruence counting for Schottky semigroups in $\mathrm{SL}_2(\mathbf Z)$}, with an appendix by J.~Bourgain, A.~Kontorovich and M.~Magee, J. reine angew. Math. \textbf{753} (2019), 89--135; arXiv:1601.03705v3, 7 September 2017 (final version according to the arXiv record). We use the numbering of the arXiv version.
+
+\bibitem[Oh26]{Oh26} H.~Oh, \emph{Dynamics and rigidity through the lens of circles}, to appear in the Proceedings of the International Congress of Mathematicians 2026; arXiv:2510.10771v2.
+
+\bibitem[OW16]{OW16} H.~Oh and D.~Winter, \emph{Uniform exponential mixing and resonance free regions for convex cocompact congruence subgroups of $\mathrm{SL}_2(\mathbb Z)$}, J. Amer. Math. Soc. \textbf{29} (2016), no.~4, 1069--1115; arXiv:1410.4401v3. We use the numbering of the arXiv version.
+
+\bibitem[Sar19]{Sar19} P.~Sarkar, \emph{Uniform exponential mixing for congruence covers of convex cocompact hyperbolic manifolds}, arXiv:1903.00825v2, 27 June 2024 (first version March 2019). Preprint, according to the arXiv record not intended for publication.
+
+\bibitem[Sar22]{Sar22} P.~Sarkar, \emph{Generalization of Selberg's $\frac3{16}$ theorem for convex cocompact thin subgroups of $\mathrm{SO}(n,1)$}, Adv. Math. \textbf{409} (2022), Paper No.~108610; arXiv:2006.07787v2. We use the numbering of the arXiv version.
+
+\bibitem[Sar22t]{Sar22t} P.~Sarkar, \emph{Uniform exponential mixing of frame flows for congruence covers of convex cocompact hyperbolic manifolds}, Ph.D. thesis, Yale University, 2022; \url{https://elischolar.library.yale.edu/gsas_dissertations/656/}.
+
+\bibitem[Sar25]{Sar25} P.~Sarkar, \emph{Congruence counting in Schottky and continued fractions semigroups of $\mathrm{SO}(n,1)$}, J. Anal. Math. \textbf{157} (2025), no.~2, 617--672; arXiv:2108.00545v3.
+
+\bibitem[Sar26]{Sar26} P.~Sarkar, \emph{Generalization of Selberg's $\frac3{16}$ theorem for geometrically finite thin subgroups of $\mathrm{SO}(n,1)$}, arXiv:2606.18674v1, 17 June 2026. Preprint, not refereed.
+
+\bibitem[Soa24]{Soa24} L.~Soares, \emph{Uniform resonance free regions for convex cocompact hyperbolic surfaces and expanders}, arXiv:2101.05757v6, 31 March 2024. Preprint, not refereed.
+
+\bibitem[Zha26]{Zha26} X.~Zhang, \emph{Expansion in $\mathrm{SL}_2(\mathbb Z/q\mathbb Z)$ and Zaremba's conjecture}, arXiv:2605.02518v2, 8 May 2026. Preprint, not refereed.
+
+\end{thebibliography}
+
+\end{document}
