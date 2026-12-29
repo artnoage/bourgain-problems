@@ -1,11 +1,14 @@
 # STATE (resume file; keep current)
 
-Last updated: 2026-12-22 18:31 PT. All attacks, audits and reconstructions of the hunt and of its extension
+Last updated: 2026-12-28 PT. All attacks, audits and reconstructions of the hunt and of its extension
 are finished. No worker is running.
 
 - Final record: `ATTEMPTS.md`, part "Extension". Log: `LOG.md`.
 - The extension is on the branch `cursor/bourgain-hunt-dec21-6e80`, in pull request #9, which is not merged. Its base is the
   branch of pull request #8. The open points for Paata Ivanisvili are listed there.
+- 28 December (PT): `main` was merged into the branches of #8 and #9, which had conflicts with it since 22 December, 19:59 PT.
+  With the results of Vaios Laschos (P416, P414, P256 green; P358 half) the disks on the branch of #9 are 48 green, 45 half and
+  175 yellow. The counts in `ATTEMPTS.md` and `LOG.md` are those of the end of the extension.
 - Do not take up again: the stopped scopes (listed in `ATTEMPTS.md`), the disk of P231, and pull requests #3, #4, #6, #7.
 
 Everything below is the resume file of the two windows as it was written at the time. Many entries are superseded: for

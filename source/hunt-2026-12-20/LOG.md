@@ -1345,3 +1345,9 @@
   not a Grothendieck space". That is a different property (weak* null sequences), for which the answer is trivial. The
   theorem is that some bounded operator from U* to l^2 is not absolutely summing. The sheet, the paper and the README
   had it right. The other lines of the tables were compared with `project_status.yaml`; they agree.
+- 2026-12-28 20:24 PT: Pull requests #8 and #9: conflicts with main resolved. main had shown the 13 literature
+  resolutions as yellow since 22 December, 19:59 PT, and had received P358 (half), P416, P414 and P256 (green) and a
+  Lean proof for P232, all by Vaios Laschos. main was merged into the branch of #8 and this branch into the one of #9.
+  Kept from main: everything on these five problems. Kept from the branch: everything else; the sheets of the problems
+  that the literature solves stay removed. In the sheets of P256, P358 and P416 one sentence each on the earlier state
+  was adapted. README rendered again: 48 green, 45 half, 175 yellow.
