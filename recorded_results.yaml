@@ -163,10 +163,6 @@ P252:
   date: '2026-12-10 18:57'
   title: Best exponent c_0 in Bourgain's Theorem C (energy of A and its dilates)
   keywords: [additive energy, sum-product, finite fields, dilates, incidence geometry, Szemeredi-Trotter, Lean formalization]
-P369:
-  date: '2026-12-05 14:50'
-  title: Reverse Rademacher domination for orthonormal systems (Bourgain-Lewko Problem 10.3)
-  keywords: [Rademacher averages, orthonormal systems, Sidon sets, psi_2 systems, random signs, Banach spaces]
 P127:
   date: '2026-12-05 14:25'
   title: Interpolation constant of porous sets (Aleksandrov-Bourgain-Giesecke-Havin-Vymenets conjecture)
@@ -391,3 +387,7 @@ P256:
   date: '2026-12-28 08:09'
   title: Width of regular nodal arcs on T^2
   keywords: [nodal arcs, nodal width, flat torus, Laplace eigenfunctions, Bourgain-Rudnick conjecture, Lean formalization]
+P369:
+  date: '2026-12-29 09:40'
+  title: 'Rademacher averages cannot be uniformly dominated by bounded subgaussian orthonormal averages: a complete negative answer to Problem 10.3 of Bourgain and Lewko'
+  keywords: [Rademacher averages, orthonormal systems, Sidon sets, psi_2 systems, random signs, Banach spaces, stopped random walks]

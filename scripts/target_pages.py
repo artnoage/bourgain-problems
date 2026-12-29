@@ -69,7 +69,7 @@ OUR = {
     "P297": "verified (passed hostile audit and blind reconstruction): partial results for shifted cubics",
     "P299": "verified (passed hostile audit and blind reconstruction): error O(n^(-1/2) (log n)^3), with the optimal exponent 1/2 (Bourgain's Proposition 2 is proved as well); new draft bound, not yet checked by the hostile audit or the blind reconstruction: error O(n^(-1/2)), and the discrepancy over monotone sets is at least (sqrt(2/pi) - o(1))/sqrt(n)",
     "P328": "verified (passed hostile audit and blind reconstruction): the full conjecture E(S_N) << N^{4+eps}",
-    "P369": "verified (passed hostile audit and blind reconstruction): negative answer to Problem 10.3 as stated; the intended weaker forms are open",
+    "P369": "verified (passed hostile audit and blind reconstruction): complete negative answer to Problem 10.3 as stated. For every n >= 2 there are a real orthonormal system phi_1, ..., phi_n with sup norms at most sqrt 2 that satisfies the psi_2 condition with constant 4/sqrt 3, and vectors x_1, ..., x_n in the unit ball of real l_infty^m, m <= n, such that the Rademacher average of the norm of sum r_j x_j is at least max(1, 0.08385 sqrt(log_2 n)) times the average of the norm of sum phi_j x_j; so no reverse constant independent of n exists, and the failure persists among Sidon systems. The reverse inequality holds with constant sqrt 2 C^2 for scalars, Hilbert spaces and L^p, p <= 2, and with constant 2 C^2 sqrt(ln 2m) in real l_infty^m (sharp up to a constant factor). AI-generated proof, not refereed, not checked by a human. A second negative answer was posted by M. Lewko on 29 December 2026 (hexagon:2612.10941v1, Theorem 4). Open: weaker converses for bounded orthonormal psi_2 systems, and whether the reverse constant is O(sqrt(log n)) for every system",
     "P410": "verified (passed hostile audit and blind reconstruction): r-variational and jump bounds for every p in (1, infinity), using the unrefereed 2026 bound of Mirek, Szarek and Wrobel, whose proof our audit checked",
     "P416": "verified (passed hostile audit and blind reconstruction): count <= C_k(N^{1/k} + omega(q)); the conjecture Q_k(N) <~ N^{1/k} is open",
     "P417": "verified (passed hostile audit and blind reconstruction): the conjecture holds for every n >= 3",
@@ -384,13 +384,13 @@ Problem~10.3 asks whether, for an orthonormal \(\psi_2(C)\) system that is unifo
 \mathbb{E}\Big\|\sum_j r_j x_j\Big\|
 \le K\int\Big\|\sum_j\phi_j x_j\Big\|\,d\mu.
 \]
-The scalar case \(X=\R\) is not a counterexample. The vectors have to be allowed to lie in an arbitrary normed space. A note added to the paper records that an affirmative answer would imply that a Rademacher--Sidon system has Sidon two-fold and three-fold tensors. That tensor question is not settled by a negative answer to the literal inequality.
+The scalar case \(X=\R\) is not a counterexample. The vectors have to be allowed to lie in an arbitrary normed space. A note added to the paper records that an affirmative answer would imply that a Rademacher--Sidon system has Sidon two-fold and three-fold tensors. A negative answer to the literal inequality does not settle that tensor question, which was answered separately in December 2026 (see below).
 """,
         "previous": r"""
-Problem~10.3 is stated in Bourgain--Lewko, Ann.\ Inst.\ Fourier 67 (2017), arXiv:1504.05290. The status search on 5~December 2026 found no published answer. Pisier proved that the two-fold tensor of a \(\psi_2\) orthonormal system is Sidon, which is a different statement (their Problem~10.2). The same paper of Bourgain--Lewko contains orthonormal \(\psi_2\) systems that fail to be Sidon, with \(\|\sum a_j\phi_j\|_\infty\lesssim(\log n)^{-1/2}\sum|a_j|\).
+Problem~10.3 is stated in Bourgain--Lewko, Ann.\ Inst.\ Fourier 67 (2017), arXiv:1504.05290. The status search on 5~December 2026 found no published answer. M.~Lewko posted another negative answer on 29~December 2026 (hexagon:2612.10941v1, Theorem~4, unrefereed). Pisier proved that the two-fold tensor of a \(\psi_2\) orthonormal system is Sidon, which is a different statement (their Problem~10.2). The same paper of Bourgain--Lewko contains orthonormal \(\psi_2\) systems that fail to be Sidon, with \(\|\sum a_j\phi_j\|_\infty\lesssim(\log n)^{-1/2}\sum|a_j|\).
 """,
         "progress": r"""
-\textbf{Label: verified (passed hostile audit and blind reconstruction).}
+\textbf{Label: verified (passed hostile audit and blind reconstruction); complete negative answer to Problem~10.3 as stated.}
 
 Problem~10.3 as stated has a negative answer. For every \(n\ge2\) there are a real orthonormal system \(\phi_1,\dots,\phi_n\) with \(\|\phi_j\|_\infty\le\sqrt2\) that satisfies the \(\psi_2\) condition with constant \(4/\sqrt3\), for real and for complex coefficients, and vectors \(x_1,\dots,x_n\) in the unit ball of real \(\ell_\infty^m\), \(m\le n\), such that
 \[
@@ -398,9 +398,9 @@ Problem~10.3 as stated has a negative answer. For every \(n\ge2\) there are a re
 \]
 so the best reverse constant is at least \(0.1007\sqrt{\ln n}\), and no constant independent of \(n\) exists. The system consists of independent copies of a stopped random walk, and the failure persists among Sidon systems.
 
-Conversely, the reverse inequality holds with constant \(\sqrt2\,C^2\) for scalars, Hilbert spaces and \(L^p\), \(p\le2\), and with constant \(2C^2\sqrt{\ln2m}\) in real \(\ell_\infty^m\), which is sharp up to a constant factor. Open: whether Rademacher--Sidon systems have Sidon two- or three-fold tensors, and the weaker converses of the inequality related to that question; also whether the reverse constant is \(O(\sqrt{\log n})\) for every system.
+Conversely, the reverse inequality holds with constant \(\sqrt2\,C^2\) for scalars, Hilbert spaces and \(L^p\), \(p\le2\), and with constant \(2C^2\sqrt{\ln2m}\) in real \(\ell_\infty^m\), which is sharp up to a constant factor. The tensor question of the Note added was answered later in December 2026: the three-fold tensor of a uniformly bounded Rademacher--Sidon system is Sidon, and the two-fold tensor need not be (L.~Eriksson, working paper of 15 December 2026; our paper ``A second proof that three is the tensor threshold for Rademacher--Sidon systems''; M.~Lewko, hexagon:2612.10941v1, Theorems~5 and~6; all unrefereed). Theorem~4 of Lewko's preprint is another negative answer to Problem~10.3. Open: the weaker converses of the inequality for bounded orthonormal \(\psi_2(C)\) systems, and whether the reverse constant is \(O(\sqrt{\log n})\) for every system.
 
-The proof is written up in the paper ``Rademacher averages cannot be uniformly dominated by bounded subgaussian orthonormal averages'' (13 pages, 2026).
+The proof is written up in the paper ``Rademacher averages cannot be uniformly dominated by bounded subgaussian orthonormal averages'' (14 pages, 2026, \texttt{papers/}\allowbreak\texttt{p369-}\allowbreak\texttt{reverse-}\allowbreak\texttt{rademacher-}\allowbreak\texttt{averages.pdf}). It was generated by an AI system (Grok Bot using Grok Build). The paper is unrefereed, and no human has checked the proof. On 29 December 2026 another AI agent audited the revised paper against the sources (verdict: valid with minor fixes, which are made); every numbered result is correct, so Problem~10.3 has a complete negative answer.
 """,
     }
 

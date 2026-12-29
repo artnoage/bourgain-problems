@@ -4475,8 +4475,7 @@ problems:
   paper: Bourgain–Lewko, Ann. Inst. Fourier 67 (2017)
   status: OPEN
   status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): negative answer to Problem
-    10.3 as stated; the intended weaker forms are open'
+  our_progress: 'verified (passed hostile audit and blind reconstruction): complete negative answer to Problem 10.3 as stated. For every n >= 2 there are a real orthonormal system phi_1, ..., phi_n with sup norms at most sqrt 2 that satisfies the psi_2 condition with constant 4/sqrt 3, and vectors x_1, ..., x_n in the unit ball of real l_infty^m, m <= n, such that the Rademacher average of the norm of sum r_j x_j is at least max(1, 0.08385 sqrt(log_2 n)) times the average of the norm of sum phi_j x_j; so no reverse constant independent of n exists, and the failure persists among Sidon systems. The reverse inequality holds with constant sqrt 2 C^2 for scalars, Hilbert spaces and L^p, p <= 2, and with constant 2 C^2 sqrt(ln 2m) in real l_infty^m (sharp up to a constant factor). AI-generated proof, not refereed, not checked by a human. A second negative answer was posted by M. Lewko on 29 December 2026 (hexagon:2612.10941v1, Theorem 4). Open: weaker converses for bounded orthonormal psi_2 systems, and whether the reverse constant is O(sqrt(log n)) for every system'
   slug: sidon-ave
   pdf: problems/p369-sidon-ave/problem.pdf
   solution: ''
