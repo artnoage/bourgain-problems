@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P301, P403, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P301, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -4888,12 +4888,12 @@ problems:
   area: Harmonic analysis
   year: 2017
   paper: Bourgain–Watt, arXiv:1709.04340 (2017)
-  status: OPEN
-  status_label: OPEN
-  our_progress: No progress yet.
-  slug: bw-ii-proposition-perturbed-phase
-  pdf: problems/p406-bw-ii-proposition-perturbed-phase/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted; assembled from two sources)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): the bound (3.25) of Proposition 3 holds with the perturbed phase ω(k,ℓ) for every ν ≥ 3 in the whole range 1/η ≳ K ≥ L². For ηK² ≳ L² it follows from X. Cen, X. Gao, C. Zhang and J. Zhang, arXiv:2610.21730v1, Theorem 6.1 (unrefereed, AI-assisted, the authors take responsibility), by expanding the extra phase. For ηK² < L² it follows from estimate (3) of Theorem 1 in rStation paper 172 v1 (17 November 2026, AI-generated, reviewed there only by an AI system). Neither source states the result. The deduction and both proofs were checked by this project (our check); both rest on the amplitude-dependent wave envelope estimate of L. Guth and D. Maldague, arXiv:2206.01093v2 (preprint)'
 - id: P407
   title: 'BW II: regime eta < 1/K'
   area: Harmonic analysis
