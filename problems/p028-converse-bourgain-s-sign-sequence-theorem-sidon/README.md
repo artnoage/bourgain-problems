@@ -1,0 +1,5 @@
+# P028: converse of Bourgain's sign-sequence theorem for Sidon sets
+
+This problem is now recorded as solved in the literature (claimed). The solution, its author and its status are in the table of solved problems in the [main README](../../README.md), and our check of the proof is [here](../../source/hunt-2026-12-29/lit-checks/P028.md).
+
+The former sheet of 6 December 2026 has this project's own partial results: the reduction of the converse to a finite statement about sign-shattered sets, the converse up to a factor log|A|, and the converse for sets of bounded height and for sets with no relation whose nonzero coefficients are odd and even in number. The sheet as it was before the solution: [PDF](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p028-converse-bourgain-s-sign-sequence-theorem-sidon/problem.pdf), [TeX](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p028-converse-bourgain-s-sign-sequence-theorem-sidon/problem.tex).

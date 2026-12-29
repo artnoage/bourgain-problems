@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P068 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -373,12 +373,12 @@ problems:
   area: Harmonic analysis
   year: 1984
   paper: Bourgain, J. Lond. Math. Soc., II. Ser. 29 (1984)
-  status: OPEN
-  status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): the converse is equivalent to a finite statement about sign-shattered sets and holds up to a factor log abs(A); it holds for sets of bounded height and for sets with no all-odd relation of even length; the converse itself remains open'
-  slug: converse-bourgain-s-sign-sequence-theorem-sidon
-  pdf: problems/p028-converse-bourgain-s-sign-sequence-theorem-sidon/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): if the functions sign(Im γ), γ in Λ, satisfy the ℓ¹ lower bound with constant K (for real coefficients, the sum of their absolute values is at most K times the supremum of the combination), then Λ is a Sidon set with constant at most CK² log(2K), for every compact abelian group. Z. Wang, hexagon:2612.08521v1, 26 December 2026, Theorem 1.1 (unrefereed, AI-assisted; proof checked by this project, our check)'
 - id: P029
   title: H∞ → (H∞)* operators factor through Hilbert space
   area: Complex analysis
