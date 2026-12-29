@@ -69,7 +69,7 @@ The catalog's one-line summary of the same question is: Polynomial-in-W lower bo
 \section{Previous results}
 Literature verdict recorded on 5~December 2026: \textbf{OPEN}; evidence updated on 22~December 2026.
 
-Pointer in the status table: Shmalo-Sodin, Zenodo 25156700 (announcement, Gaussian case, no public proof); Binder-Goldstein-Voda arXiv:1408.0538.
+{\sloppy Pointer in the status table: Shmalo-Sodin, Zenodo 25156700 (announcement, Gaussian case, no public proof; record removed by its owner on 24~December 2026); Binder-Goldstein-Voda arXiv:1408.0538.\par}
 
 \paragraph{Evidence}
 \begin{itemize}
@@ -77,7 +77,8 @@ Pointer in the status table: Shmalo-Sodin, Zenodo 25156700 (announcement, Gaussi
 \item Binder-Goldstein-Voda arXiv:1408.0538 bound the sum of the non-negative exponents, not the smallest one.
 \item Localization-length results for random band matrices (P309) do not cover the strip Anderson model at fixed disorder.
 \item The Bernoulli case has no explicit bound.
-\item\sloppy Added on 22~December 2026, announcement for Gaussian potentials: Y.~Shmalo, S.~Sodin, "An inverse-width lower bound for the least Lyapunov exponent of the Gaussian Anderson strip", Zenodo, doi:10.5281/zenodo.25156700 (13~December 2026). The file has restricted access, and we found no arXiv version, so only the abstract can be read (checked on 22~December 2026): "For the Anderson model on a strip of width W with independent Gaussian site potentials, we give a lower bound c/W for the smallest nonnegative Lyapunov exponent. The constant is uniform in the energy and depends only on the variance and the fixed nonzero transverse hopping." The proof cannot be checked, so the status is unchanged. If it is correct, it settles the Gaussian case.
+\item\sloppy Added on 22~December 2026, announcement for Gaussian potentials: Y.~Shmalo, S.~Sodin, "An inverse-width lower bound for the least Lyapunov exponent of the Gaussian Anderson strip", Zenodo, doi:10.5281/zenodo.25156700 (13~December 2026). The file has restricted access, and we found no arXiv version, so only the abstract can be read (checked on 22~December 2026): "For the Anderson model on a strip of width W with independent Gaussian site potentials, we give a lower bound c/W for the smallest nonnegative Lyapunov exponent. The constant is uniform in the energy and depends only on the variance and the fixed nonzero transverse hopping." The proof cannot be checked, so the status is unchanged. Added on 29~December 2026: the record was removed by its owner on 24~December 2026; the public page gives the reason ``Retraction/Withdrawal of a record''.
+\item\sloppy Added on 29~December 2026, densities with considerable tails: I.~Binder, M.~Goldstein, M.~Voda, "On fluctuations and localization length for the Anderson model on a strip", J. Spectr. Theory 5 (2015), 193--225, arXiv:1310.0514, bound the localization length on the strip by \(\exp(CW^2)\). They write that lower bounds for fluctuations could in principle give polynomial bounds.
 \item\sloppy Added on 22~December 2026, small coupling: H.~Schulz-Baldes, "Perturbation theory for Lyapunov exponents of an Anderson model on a strip", Geom. Funct. Anal. 14 (2004), 1089--1117, arXiv:math-ph/0405018 (refereed), Theorem 1(i): for a strip of width \(L\), coupling \(\lambda\) and all energies in the free spectrum that are not exceptional, \(\gamma_L\ge\lambda^2/(8L)+O(\lambda^3)\). The error is not uniform in \(L\), so this gives no bound at fixed coupling.
 \item\sloppy Added on 22~December 2026, a neighbouring model: R.~Drogin, "Quantitative Furstenberg theory for large random matrices", arXiv:2608.22543 (August 2026, unrefereed), Theorem 1.2: for the block Anderson model, whose potential blocks are full GOE matrices, all gaps between consecutive exponents are at least \(c(E)/W\). So the smallest non-negative exponent is at least \(c(E)/(2W)\) there. The strip model of the question has diagonal blocks.
 \end{itemize}
@@ -85,7 +86,18 @@ Pointer in the status table: Shmalo-Sodin, Zenodo 25156700 (announcement, Gaussi
 none states it explicitly for general densities. I.~Binder, M.~Goldstein, M.~Voda, arXiv:1408.0538 (2014), Introduction: "The best known lower bound for \(\gamma_W^E\), due to Bourgain [...] is \(\exp(-CW(\log W)^4)\); however, it is expected that it should be of the order of \(W^{-1}\)."
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress (29~December 2026; passed two independent hostile audits).}
+
+Let \(H=A+V\) on the strip \(\Z\times(\Z/W\Z)\), \(W\ge3\), where \(A\) is the adjacency matrix and the potentials \(V_x\) are independent with a common bounded density \(\rho\) that has a finite absolute moment of some positive order; a coupling constant is contained in \(\rho\). Let \(\gamma_W(E)\ge0\) be the smallest non-negative Lyapunov exponent.
+\begin{enumerate}
+\item \emph{A polynomial bound for a class that contains the Gaussian laws.} There is an absolute constant \(d_1\) with the following property. If \(\rho\) is bounded below by a positive constant on \([E_1-d_1,E_1+d_1]\), then \(\gamma_W(E)\ge c\,W^{-C}\) for all \(W\ge3\) and \(|E-E_1|\le1\), where \(c,C>0\) do not depend on \(W\). This covers the Gaussian law of every variance, that is, every disorder strength, at every real energy, locally uniformly in \(E\).
+\item \emph{A criterion in one planar box.} If the Anderson model on \(\Z^2\) with the same density satisfies the finite-volume fractional moment criterion at the energy \(E\) in a single box, then \(\inf_{W\ge3}\gamma_W(E)>0\). Without further input this applies at large disorder, at large \(|E|\), and at the outer edges of the spectrum; these are classical localization regimes.
+\end{enumerate}
+In the proof of the first statement a small part of the disorder is used as a set of absorbing ports with a truncated Cauchy law. The Dirichlet energy of a cut-off function, measured with the unitary scattering matrix of the open system, is of order \(W/N\) on a cylinder of length \(2N\), and it grows only by a controlled factor when the ports are closed in a random order. The ports, the scattering matrix and the closing step for one Cauchy variable are taken from the manuscript of OpenAI on the planar Anderson model (openai/math, family 261, 23~September 2026); see also S.~Hokanson's paper on additive Cauchy noise (GitHub shok-ing/maths-2026, 22~December 2026).
+
+\paragraph{What remains open} The question is asked for every bounded density. Densities that vanish or are not bounded below near the energy, for example the uniform law on a short interval, are not covered at weak or moderate disorder inside the spectrum. The power of \(W\) is far from the expected order \(W^{-1}\). If recent planar localization theorems (F.~Yang and J.~Yin, hexagon:2612.01988v3, for weak Gaussian disorder; S.~Barez, hexagon:2612.00422v1, for laws with a Gaussian component; the OpenAI manuscript, for uniform laws) are correct, the second statement gives a bound that does not depend on \(W\) for these laws; they are not refereed, and we have not checked their proofs.
+
+The proofs and the two audit reports are in the folder \texttt{source/hunt-2026-12-29/targets/p308} of this collection.
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
