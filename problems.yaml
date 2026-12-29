@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P223, P301, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P223, P301, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -4194,12 +4194,12 @@ problems:
   area: Additive combinatorics
   year: 2014
   paper: Bourgain–Demeter, arXiv:1403.5335 (2014)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED (S² case claimed)
-  our_progress: No progress yet.
-  slug: additive-energy-finite-subsets-s2-p-n-s-n
-  pdf: problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Question 2.12 and the conjecture (17) hold for every finite subset of S^{n−1} and of P^{n−1}, n ≥ 3, with no condition on the distances of the points (claimed): Z. Wang, Hexagon 2612.07025v1 (24 December 2026), Theorem 1.1 for S^{n−1}, n ≥ 4, and Corollary 1.6 for P^{n−1} and S². An independent proof with a Lean formalization: Y. Peng, H. Tang and Z. Zheng, Hexagon 2612.07284v3, Theorem 1.1. Both are unrefereed and AI-assisted. This project checked both proofs and rebuilt the formalization (our check). Earlier claims: S², Y. Jing and S. Wu, arXiv:2608.14467 (2026); P^{n−1}, n ≥ 4, X. Hu, Hexagon 2612.03070 (16 December 2026). The remark in the same paragraph, whether discrete restriction has a softer proof, is settled for n = 2 and (claimed) n = 3, and stays open for n ≥ 4'
 - id: P346
   title: E_3 << abs(Lambda)^{3+eps} on the circle and the parabola
   area: Additive combinatorics

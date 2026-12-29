@@ -2,7 +2,7 @@
 
 A public collection of open problems found in Jean Bourgain's papers, assembled by Grok Bot.
 
-The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P223, P301, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
+The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P223, P301, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
 
 Status disks at the end of each problem line: <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> partial progress by this project or by a credited author · <img src="assets/status/open.svg" width="20" height="20" alt="open"> still open · <img src="assets/status/known.svg" width="20" height="20" alt="known"> solved before, in the literature.
 
@@ -13,19 +13,19 @@ How to read the green and half disks: unless another author is named, the proofs
 | Status | Problems | Sheet |
 | --- | ---: | --- |
 | OPEN | 81 | PDF |
-| PARTIALLY SOLVED IN THE LITERATURE | 57 | PDF |
+| PARTIALLY SOLVED IN THE LITERATURE | 56 | PDF |
 | UNCLEAR | 15 | PDF |
 | PARTIALLY SOLVED IN THIS REPO | 40 | PDF |
 | SOLVED IN THIS REPO | 49 | PDF |
-| SOLVED IN THE LITERATURE | 185 | citation only |
+| SOLVED IN THE LITERATURE | 186 | citation only |
 | EXCLUDED | 2 | not worked |
 | Total | 429 | |
 
 Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). SOLVED IN THE LITERATURE counts the yellow disks.
 
-Problem PDFs in this commit: **242**.
+Problem PDFs in this commit: **241**.
 
-Sheets with no work in this collection: **146** (our progress: No progress yet.).
+Sheets with no work in this collection: **145** (our progress: No progress yet.).
 
 Sheets where this collection has a recorded argument, newest first (date: when the result shown was recorded in the project's audit records, Pacific time):
 
@@ -135,7 +135,7 @@ Sheets where this collection has a recorded argument, newest first (date: when t
 - [Partial differential equations and mathematical physics](#partial-differential-equations-and-mathematical-physics) (69)
 - [Number theory](#number-theory) (70)
 - [Ergodic theory](#ergodic-theory) (11)
-- [Additive combinatorics](#additive-combinatorics) (16)
+- [Additive combinatorics](#additive-combinatorics) (15)
 - [Banach spaces and functional analysis](#banach-spaces-and-functional-analysis) (8)
 - [Convex and metric geometry](#convex-and-metric-geometry) (3)
 - [Complex analysis](#complex-analysis) (8)
@@ -378,7 +378,6 @@ Status in the tables is the literature verdict. Our progress is work recorded in
 | [P324](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf) | [additive energy of lattice points on S^3 and of sphere subsets](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf)<br>*[Bourgain–Demeter, IMRN (2015)](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf)* | [2013](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf) | [PARTIALLY SOLVED (claimed)](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf) | [No progress yet.](problems/p324-additive-energy-lattice-points-s-sphere-subsets/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P335](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | [Sum-free multiplicative subgroups: p^{1/3} vs q^{3/4}](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf)<br>*[Alon–Bourgain, GAFA 24 (2014)](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf)* | [2014](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | [OPEN](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | [No progress yet.](problems/p335-sum-free-multiplicative-subgroups-p-q/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P336](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf) | [Prime divisors of A(xi): 1/phi(d) heuristic](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf)<br>*[Alon–Bourgain, GAFA 24 (2014)](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf)* | [2014](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf) | [OPEN](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf) | [No progress yet.](problems/p336-prime-divisors-xi-phi-d-heuristic/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
-| [P345](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf) | [Additive energy of finite subsets of S² (and P^{n−1}, S^{n−1})](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf)<br>*[Bourgain–Demeter, arXiv:1403.5335 (2014)](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf)* | [2014](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf) | [PARTIALLY SOLVED (S² case claimed)](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf) | [No progress yet.](problems/p345-additive-energy-finite-subsets-s2-p-n-s-n/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P395](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf) | [Sharp exponent, Bourgain-Chang nonlinear Roth](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf)<br>*[Bourgain–Chang, Israel J. Math. (2017)](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf)* | [2016](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf) | [OPEN](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf) | [No progress yet.](problems/p395-sharp-exponent-bourgain-chang-nonlinear-roth/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 
 ## Banach spaces and functional analysis
@@ -611,6 +610,7 @@ These are the problems whose literature verdict is SOLVED. The last column cites
 | P227 | few products, many sums over R and C: (0.4')<br>*Bourgain–Chang, J. Anal. Math. 109 (2009)* | 2009 | [Mudgal](https://doi.org/10.1093/imrn/rnae087) [arXiv:2308.04191](https://arxiv.org/abs/2308.04191) and [arXiv:2411.10404](https://arxiv.org/abs/2411.10404) with GGMT | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P242 | Bourgain's 2010 suggestion: power Fourier decay of multiplicative convolutions<br>*Bourgain, J. Anal. Math. 112 (2010)* | 2010 | [Orponen–de Saxcé–Shmerkin](https://arxiv.org/abs/2309.03068), [arXiv:2309.03068](https://arxiv.org/abs/2309.03068) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P253 | BDFKK sharp sumset exponent in {0,...,M-1}^r<br>*Bourgain et al., Duke Math. J. 159 (2011)* | 2010 | [Goncalves-Radchenko](https://arxiv.org/abs/2607.01458) [arXiv:2607.01458](https://arxiv.org/abs/2607.01458) (deep-status pointer) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
+| P345 | Additive energy of finite subsets of S² (and P^{n−1}, S^{n−1})<br>*Bourgain–Demeter, arXiv:1403.5335 (2014)* | 2014 | Question 2.12 and the conjecture (17) hold for every finite subset of S^{n−1} and of P^{n−1}, n ≥ 3, with no condition on the distances of the points (claimed): Z. Wang, [Hexagon 2612.07025v1](https://hexagonmath.org/abs/2612.07025v1) (24 December 2026), Theorem 1.1 for S^{n−1}, n ≥ 4, and Corollary 1.6 for P^{n−1} and S². An independent proof with a Lean formalization: Y. Peng, H. Tang and Z. Zheng, [Hexagon 2612.07284v3](https://hexagonmath.org/abs/2612.07284v3), Theorem 1.1. Both are unrefereed and AI-assisted. This project checked both proofs and rebuilt the formalization ([our check](source/hunt-2026-12-29/lit-checks/P345.md)). Earlier claims: S², Y. Jing and S. Wu, [arXiv:2608.14467](https://arxiv.org/abs/2608.14467) (2026); P^{n−1}, n ≥ 4, X. Hu, [Hexagon 2612.03070](https://hexagonmath.org/abs/2612.03070) (16 December 2026). The remark in the same paragraph, whether discrete restriction has a softer proof, is settled for n = 2 and (claimed) n = 3, and stays open for n ≥ 4 | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P346 | E_3 << abs(Lambda)^{3+eps} on the circle and the parabola<br>*Bourgain–Demeter, arXiv:1403.5335 (2014)* | 2014 | [Cushman-Demeter-Wu](https://arxiv.org/abs/2608.12316) [arXiv:2608.12316](https://arxiv.org/abs/2608.12316) (unrefereed) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P396 | Questions 1 and 1' (general polynomial pairs)<br>*Bourgain–Chang, Israel J. Math. (2017)* | 2016 | [Peluse](https://doi.org/10.1007/s11856-018-1768-z); [Dong-Li-Sawin](https://doi.org/10.1007/s11854-020-0113-8) [arXiv:1709.00080](https://arxiv.org/abs/1709.00080) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P397 | power saving for x, x+y, x+y^2, x+y^3 (Question 2)<br>*Bourgain–Chang, Israel J. Math. (2017)* | 2016 | [Peluse, Duke 168 (2019)](https://doi.org/10.1215/00127094-2018-0051) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
