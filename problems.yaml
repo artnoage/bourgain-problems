@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column) and P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P068 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -850,14 +850,12 @@ problems:
   area: Convex and metric geometry
   year: 1988
   paper: Bourgain–Lindenstrauss, LNM 1317 (1988)
-  status: OPEN
-  status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): the exponent can never exceed
-    1/(n-1), so 2/3 is impossible for n = 3 (a corollary of a 2026 example of Boroczky, Machado and Ramos);
-    1/(n-1) is attained for nested bodies; the right exponent remains open'
-  slug: stability-exponent-projection-bodies-zonoids
-  pdf: problems/p068-stability-exponent-projection-bodies-zonoids/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Solved (claimed): the right exponent has order 1/n, as Bourgain and Lindenstrauss expected, and for n = 3 it is not 2/3. For both distances of their Theorem 4 the best exponent lies between 2(n−2)/((n−1)(3n−5)) and 1/(n−1), that is, between 1/4 and 1/2 for n = 3. Lower bound: Z. Wang, hexagon:2612.10841v1, 29 December 2026, Theorem 1.1 (unrefereed, AI-assisted; proof checked by this project, our check). Upper bound: found by this project (6 December 2026) from the truncated cube of K. Böröczky, J. M. Machado and J. P. G. Ramos, arXiv:2603.17726v3, Example 3.4. The exact exponent is not known for any n ≥ 3'
 - id: P069
   title: isometric fixed points of the projection-body map
   area: Convex and metric geometry
