@@ -314,11 +314,7 @@ problems:
   paper: Bourgain, Ark. Mat. 21 (1983)
   status: OPEN
   status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): d^{1/3}/10 <= S(d) <= pi
-    sqrt(d) + 5 for S(d), the largest value of delta log N_delta(X) over the d-dimensional real normed
-    spaces X, and an equivalent form with the approximate rank of triangular matrices; the lower bound
-    c d^{1/3} for the Hilbert transform constant itself is Bourgain''s (1983), and his construction
-    also gives the exponent 1/3 for S(d); the exact exponent, between 1/3 and 1/2, stays open'
+  our_progress: 'verified (passed hostile audit and blind reconstruction): d^{1/3}/10 <= S(d) <= pi sqrt(d) + 5 for S(d), the largest value of delta log N_delta(X) over the d-dimensional real normed spaces X, and an equivalent form with the approximate rank of triangular matrices; the lower bound c d^{1/3} for the Hilbert transform constant itself is Bourgain''s (1983), and his construction also gives the exponent 1/3 for S(d); the exact exponent, between 1/3 and 1/2, stays open; approximations of the triangular matrix by sine sums with nonnegative coefficients, bounded by 1 on the whole line, cannot give more than the exponent 1/3 + o(1) (audited, not independently reconstructed)'
   slug: worst-hilbert-transform-bound-dimension-d
   pdf: problems/p024-worst-hilbert-transform-bound-dimension-d/problem.pdf
   solution: ''
