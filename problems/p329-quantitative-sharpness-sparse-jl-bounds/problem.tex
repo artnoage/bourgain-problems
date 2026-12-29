@@ -59,16 +59,18 @@ Quantitative sharpness of sparse Johnson-Lindenstrauss bounds (linear 1/eps spar
 The catalog's one-line summary of the same question is: Quantitative sharpness of sparse Johnson-Lindenstrauss bounds (linear 1/eps sparsity, removing log losses).
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (part claimed)}.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (part claimed)}; evidence updated on 29~December 2026.
 
 Pointer in the status table: Chenakkod-Derezinski-Dong arXiv:2411.08773, arXiv:2508.14234.
 
 \paragraph{Evidence}
 subspace embeddings are essentially settled: S. Chenakkod, M. Derezinski, X. Dong, arXiv:2411.08773 (ICALP 2025): optimal m = Theta(d/eps$^{2}$) with O$\sim$(1/eps) non-zeros per column, "the first result to nearly match the conjecture of Nelson and Nguyen"; the same authors, arXiv:2508.14234 (v2 Nov 2025), "a proof of the conjecture of Nelson and Nguyen ... up to sub-polylogarithmic factors" (O$\sim$(d/eps$^{2}$) rows, O$\sim$(log(d)/eps) non-zeros per column). Finite point sets: Hogsgaard-Kamma-Larsen-Nelson-Schwiegelshohn, arXiv:2302.06165 (2023), sparser embeddings when d = o(n) and a matching lower bound. Earlier: Chenakkod-Derezinski-Dong-Rudelson, arXiv:2311.10680 (STOC 2024).
+
+{\sloppy Added on 29~December 2026, claimed: for subspaces there are no logarithmic losses. The conjecture of Nelson and Nguyen, \(m=O((d+\log(1/\delta))/\varepsilon^2)\) rows and \(O(\log(d/\delta)/\varepsilon)\) non-zeros per column for a fixed \(d\)-dimensional subspace, distortion \(\varepsilon\) and failure probability \(\delta\), is Theorem~1.1 of D.~Heidary, "SparseStack is an optimal oblivious subspace embedding", arXiv:2609.02978v2 (9~September 2026, unrefereed, proof derived by AI systems; Lean formalization PALOMAR-2026-08-23-000004, not checked by us), and Theorem~1.1 of T.~Mai, A.~Rao, "The Nelson--Nguyen conjecture via mean-to-moments concentration", arXiv:2609.22548v1 (18~September 2026, unrefereed, AI-assisted, no formal proof).\par}
 \paragraph{What remains}
 BDN's general program, i.e. sparsity linear in 1/eps and no logarithmic losses for an arbitrary set T (via the gamma$_{2}$ functional instead of dual Sudakov).
 \paragraph{Most recent source confirming openness}
-arXiv:2508.14234 (2025) still has sub-polylogarithmic losses and treats only subspaces.
+none explicit for general sets T: arXiv:2508.14234 (2025) and the two papers of September 2026 treat only subspaces.
 
 \section{Our progress}
 No progress yet.

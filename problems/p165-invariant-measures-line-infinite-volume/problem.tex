@@ -63,7 +63,7 @@ Invariant measures on the line (infinite volume limit)
 The catalog's one-line summary of the same question is: Invariant measures on the line (infinite volume limit).
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (claimed)}; evidence corrected on 22~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (claimed)}; evidence corrected on 22~December 2026 and updated on 29~December 2026.
 
 Pointer in the status table: Bourgain CMP 210 (2000); Tolomeo-Weber arXiv:2306.07697 (focusing); Bringmann-Staffilani arXiv:2505.22478; Forlano-Killip-Visan arXiv:2401.04292.
 
@@ -73,6 +73,8 @@ Pointer in the status table: Bourgain CMP 210 (2000); Tolomeo-Weber arXiv:2306.0
 \item\sloppy Focusing equation (added on 22~December 2026): L.~Tolomeo, H.~Weber, "Phase transition for invariant measures of the focusing Schr\"odinger equation", Comm. Math. Phys. 407 (2026), article 82, \url{https://doi.org/10.1007/s00220-026-05586-5}, arXiv:2306.07697, Theorem 1.1. Let \(2<p<6\). Consider on the circle of length \(L\) the focusing Gibbs measure with coupling \(\beta L^{-\gamma}\) and mass at most \(NL\). For \(\gamma<\frac p2-1\) it converges to the point mass at \(u=0\) as \(L\to\infty\). For the NLS itself \(\gamma=0\), so the limit is trivial. (For \(p=4\), \(\gamma=0\) this is due to B.~Rider, Comm. Pure Appl. Math. 55 (2002), as reported there.) If \(\gamma>\frac p2-1\) and \(N\) is large, the limit is the Ornstein-Uhlenbeck measure.
 \item Bringmann-Staffilani arXiv:2505.22478 (2025): "We prove the invariance of the Gibbs measure for the defocusing quintic nonlinear Schr{\"{o}}dinger equation on the real line ... The key new ingredient is a growth estimate for the infinite-volume $\Phi{}^{p+1}_1$-measures".
 \item Forlano-Killip-Visan arXiv:2401.04292: mKdV and KdV in infinite volume. Cacciafesta-de Suzzoni arXiv:1405.5107: a related construction.
+\item\sloppy Added on 29~December 2026: version~2 of the paper of Bringmann and Staffilani (22~December 2026, unrefereed), Theorem 1.1, treats the defocusing nonlinearities \(|u|^{p-1}u\) for all \(3\le p\le5\): the periodic solutions converge almost surely, and the limit leaves the Gibbs measure invariant. The theorem has a formal proof in Lean by B.~Bringmann (GitHub, bbringmann/NLSInfiniteVolume, commit b7735c1697, 22~December 2026; the public checks succeeded, we did not rebuild it). For \(p>5\) the authors know "neither a proof nor an obstruction".
+\item\sloppy Added on 29~December 2026, claimed, for another equation: L.~Zhang, B.~Liu, "Mixing of the white noise KdV flow on the line", arXiv:2612.17147v1 (10~December 2026, unrefereed, AI-assisted), Theorem 1.1: the KdV flow on the line is mixing with respect to white noise. For NLS we found no result of this kind.
 \end{itemize}
 \paragraph{What remains}
 uniqueness of the limit dynamics for defocusing powers above quintic on R (weak limit dynamics are in Bourgain's paper); ergodic properties of the limit dynamics. In the focusing case the period-to-infinity limit is trivial for \(2<p<6\).

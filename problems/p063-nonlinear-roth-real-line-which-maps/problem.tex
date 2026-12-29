@@ -62,7 +62,7 @@ For which maps $\alpha{}$ does the nonlinear Roth bilinear form have the compact
 The catalog's one-line summary of the same question is: For which maps $\alpha{}$ does the nonlinear Roth bilinear form have the compactness property?.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED}; evidence updated on 22~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED}; evidence updated on 22 and 29~December 2026.
 
 Pointer in the status table: Joly--M{\'{e}}tivier--Rauch, Ann. of Math. 142 (1995); Durcik--Guo--Roos, TAMS 371 (2019); Gaitan--Lie (2020).
 
@@ -76,11 +76,12 @@ J. Bourgain, "A nonlinear version of Roth's theorem for sets of positive density
 \item Non-flat smooth curves: A. Gaitan, V. Lie, "The boundedness of the (sub)bilinear maximal function along 'non-flat' smooth curves", arXiv:1903.11002 (J. Fourier Anal. Appl. 2020).
 \item Related smoothing inequalities: M. Christ, P. Durcik, J. Roos, Adv. Math. 390 (2021), arXiv:2008.10140; P. Durcik, J. Roos, "A new proof of an inequality of Bourgain", Math. Res. Lett. 31 (2024), arXiv:2210.01326.
 \item Linear $\alpha{}$ fails (Bourgain's 3-AP counterexample).
+\item\sloppy Added on 29~December 2026, claimed: Z.~Wang, "Compactness of bilinear averages along smooth curves", hexagon:2612.09441v1 (27~December 2026, unrefereed, AI-assisted, no formal proof). Let \(U=\{\tau\ne0\}\). Theorem~1.1: if \(\alpha\) is \(C^1\) and \(\alpha'\) is constant on no subset of \(U\) of positive measure, then the compactness property holds if and only if there are no real \(c,A,B\) with \(cAB\ne0\) such that \(e^{c\alpha(y)}=Ae^{cy}+B\) on a subset of \(U\) of positive measure. Theorem~1.2: for every smooth \(\alpha\) the property holds if and only if the same condition holds and, for each set \(\{y\in U:\alpha'(y)=a\}\) of positive measure, a certain limit over frequencies is zero; these limits are not explicit. An AI agent of this project read the proof line by line and found no gap.
 \end{itemize}
 \paragraph{What remains}
-a characterization of the admissible smooth $\alpha{}$, and sharp quantitative forms. By the remark above, isolated flat points do no harm to the compactness; the open case is that \(\kappa'\) vanishes on a set of positive measure (see Section 3).
+an explicit criterion for smooth \(\alpha\) whose derivative is constant on a set of positive measure, and sharp quantitative forms. For all other smooth \(\alpha\) the characterization is claimed (last item).
 \paragraph{Most recent source confirming openness}
-no source states a full characterization for smooth $\alpha{}$. The results above cover polynomials, "non-flat" curves, and smooth maps whose web curvature vanishes only on a null set.
+Wang (cited above), after Theorem~1.2, on the sets where \(\alpha'\) is constant: "A qualitative limit remains even for one slope. We do not obtain a finite stopping rule." 
 
 \section{Our progress}
 
@@ -92,7 +93,7 @@ There is a \(C^\infty\) map \(\alpha\) with \(\alpha'\ge2\), affine outside \([0
 
 A sufficient condition: if \(\alpha\in C^2\), \(\alpha'\notin\{0,1\}\) almost everywhere on \(\{\tau\ne0\}\), and \(\kappa=\alpha''/(\alpha'(\alpha'-1))\) has no level set of positive measure there, then (D) holds in Bourgain's \(L^2\) form, and so does (K). The proof bounds \(T_\alpha\) by a four-fold integral after two applications of the Cauchy--Schwarz inequality, integrates by parts where the Jacobian \(J\) of the associated change of variables is not small, and uses the hypothesis on \(\kappa\) to show that \(J\) vanishes only on a null set. The curvature may vanish on a set of positive measure: there is a \(C^\infty\) map with \(0<\alpha'<1\) whose web curvature vanishes to infinite order on a set of measure \(1/2\), for which (D) and (K) hold although no power gain does.
 
-For real-analytic \(\alpha\) the answer is essentially in the literature, though not stated there as an answer to this question: by the theorem of Joly, M\'etivier and Rauch quoted above, and later by the work of Christ and Zhou (J. Funct. Anal. 287 (2024)) and of Hsu and Lin, (D) holds exactly when \(\alpha\) is not exceptional. The characterization for smooth \(\alpha\) remains open.
+For real-analytic \(\alpha\) the answer is essentially in the literature, though not stated there as an answer to this question: by the theorem of Joly, M\'etivier and Rauch quoted above, and later by the work of Christ and Zhou (J. Funct. Anal. 287 (2024)) and of Hsu and Lin, (D) holds exactly when \(\alpha\) is not exceptional. For smooth \(\alpha\) a characterization was claimed by Z.~Wang on 27~December 2026 (hexagon:2612.09441v1, see the last item of the evidence in Section~2). It is not explicit if \(\alpha'\) is constant on a set of positive measure.
 
 The proofs are written up in the paper ``On a question of Bourgain about compactness for nonlinear Roth configurations in the real line'' (22 pages, 2026).
 

@@ -59,7 +59,7 @@ Discrete multiplier estimates (eq:49) for q-balls, and the difference estimate f
 The catalog's one-line summary of the same question is: Discrete multiplier estimates (eq:49) for q-balls, and the difference estimate for B$^{2}$.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (claimed)}.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (claimed)}; evidence updated on 29~December 2026.
 
 Pointer in the status table: Mao arXiv:2609.10083; Jin-Su arXiv:2609.08433.
 
@@ -68,18 +68,19 @@ the goal behind the B$^{2}$ difference estimate has been reached by other means.
 \begin{itemize}
 \item These papers use asymptotic expansions of the multiplier for t $\lesssim{}$ d and finite differences. Grepping their TeX sources found no proof of the third inequality of (eq:49), |m$_{N+1}$ - m$_{N}$| $\lesssim{}$ 1/N-type, as stated by BMSW.
 \item Mirek-Szarek-Wrobel, arXiv:2609.24030, prove dimension-free bounds for differences of cube averages (q = infinity).
+\item\sloppy Added on 29~December 2026, claimed: the range of \(N\) in which (eq:49) holds. Z. Wang, "Sharp multiplier bounds for discrete Euclidean balls", Hexagon preprint 2612.09434v1 (27~December 2026), Theorem 1.1, and "Fourier multiplier bounds and radius thresholds for discrete \(\ell^q\) balls", Zenodo, doi:10.5281/zenodo.25693347 (28~December 2026), Theorems 1.1--1.3 (both unrefereed, AI-assisted, no formal proof). For every real \(q>1\) and \(a>0\) the three inequalities hold uniformly in \(d\) and \(N\ge ad\); for \(q=2\) this range is sharp up to the constant \(a\). For \(q=1\) the last two inequalities fail also for arbitrarily large \(N\). The second paper gives the order of the best constants for all \(N\) if \(q\) is an integer.
 \end{itemize}
 \paragraph{What remains}
-(eq:49) for B$^{q}$, q in [1, infinity), including the B$^{2}$ difference inequality as stated.
+As stated, for all N, (eq:49) fails for every q (``Our progress''); for N $\ge{}$ ad see the last item above (claimed). Open is the exact range of N for some non-integer q, where a logarithmic factor is left.
 \paragraph{Most recent source confirming openness}
-no source states (eq:49) for B$^{q}$. The 2026 papers bypass it.
+none; the papers of September 2026 bypass (eq:49), and the last item above claims an answer for all q.
 
 \section{Our progress}
 \textbf{Label: verified (passed hostile audit and blind reconstruction).}
 
 The inequalities (eq:49) fail for every \(q\in[1,\infty)\). At the parity frequency \(\xi^*=(\frac12,\dots,\frac12)\) the character is \((-1)^{x_1+\dots+x_d}\), and for integer \(q\) this is \((-1)^{|x|_q^q}\), so \(m_N(\xi^*)\) is governed by the parity of the outermost lattice layer of the ball. For \(q=2\): if \(3N^2<2d+2\), then \((-1)^Nm_N(\xi^*)\ge(1-\rho_N)/(1+\rho_N)\) with \(\rho_N=N^2/(2(d-N^2+1))\). Since \(\kappa_2(d,N)|\xi^*|=N/2\), taking \(N\asymp\sqrt d\) shows that the second and the third inequalities fail, with explicit constants: \(N|m_{N+1}(\xi^*)-m_N(\xi^*)|\) grows like \(\sqrt d\). For integer \(q\ge3\) the same argument works with \(N^q\) in place of \(N^2\). For \(q=1\) an exact formula through Delannoy numbers shows that the third inequality also fails for every \(N\ge d\). For non-integer \(q\) the parity of \(\lfloor N^q\rfloor\) changes infinitely often, and the third inequality fails again.
 
-For \(q=2\) the failure is implicit in a remark of Hormozi, Niksi\'nski and Wr\'obel (arXiv:2609.10763, 2026) that \(m_n(\xi^*)\) is close to \((-1)^n\) for fixed \(n\) and large \(d\), stated there without proof and without this conclusion. The explicit refutation, the constants and the cases \(q\ne2\) are new here. Whether (eq:49) holds for \(q=2\) in the range \(N\ge Cd\) is open; the dimension-free maximal bounds for \(B^2\) proved in 2026 are not affected.
+For \(q=2\) the failure is implicit in a remark of Hormozi, Niksi\'nski and Wr\'obel (arXiv:2609.10763, 2026) that \(m_n(\xi^*)\) is close to \((-1)^n\) for fixed \(n\) and large \(d\), stated there without proof and without this conclusion. The explicit refutation, the constants and the cases \(q\ne2\) are new here. That (eq:49) holds for \(q=2\), and for every \(q>1\), in the range \(N\ge ad\) was claimed by Z.~Wang on 27 and 28~December 2026 (see Section~2); the dimension-free maximal bounds for \(B^2\) proved in 2026 are not affected.
 
 The proofs are written up in the note ``Parity obstructions to dimension-free difference estimates for discrete ball averages'' (13 pages, 2026).
 
