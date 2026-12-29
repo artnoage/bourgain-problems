@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P223, P301, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P223, P301, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -4254,12 +4254,12 @@ problems:
   area: Partial differential equations and mathematical physics
   year: 2014
   paper: Bourgain–Kontorovich, arXiv:1406.1366 (2014)
-  status: OPEN
-  status_label: OPEN
-  our_progress: No progress yet.
-  slug: thin-continued-fraction-semigroups-spectral-gap
-  pdf: problems/p350-thin-continued-fraction-semigroups-spectral-gap/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes, the gap does not deteriorate (claimed): for the alphabets {1, …, A}, every A ≥ 2, every modulus q ≥ 1 and every residue class, the congruence count of Γ_A in the Frobenius ball of radius N has error O(N^{2δ_A − Θ}) with Θ > 0 and the implied constant independent of A, of q and of the class, and the congruence transfer operators have a common resonance-free strip. Z. Wang, hexagon:2612.09459v1, 27 December 2026, Theorem 1.1 and Corollary 1.2 (unrefereed, AI-assisted). Earlier, by another method and for all A ≥ A_0: L. Eriksson, AIRR ARR-2026-2X9FDJJXK58CZR7D v1, 15 December 2026, Theorem 1 (working paper, AI-assisted). Both proofs were checked by this project (our check). Neither paper gives an explicit value of the gap'
 - id: P351
   title: Average class number of real quadratic fields
   area: Number theory
