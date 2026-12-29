@@ -60,7 +60,6 @@ OUR = {
     "P212": "verified (passed hostile audit and blind reconstruction): r(n) = max(n#n, n+1), reducing the problem to the classical invariant n#n",
     "P213": "verified (passed hostile audit and blind reconstruction), partial answers only",
     "P252": "verified (passed hostile audit and blind reconstruction): c_0 = 1/2 is the best exponent and it is attained; c_0 <= 1/2 by a lattice example in F_p, and c_0 = 1/2 holds by Lewko's sharp prime-field Szemeredi--Trotter theorem (arXiv:2609.27023v3; unrefereed; its proof checked by our audit, its Lean formalization rebuilt)",
-    "P262": "verified (passed hostile audit and blind reconstruction), via Kittle's criterion: absolutely continuous for coupling 1/m at every rational energy, m large; general small coupling open",
     "P275": "verified (passed hostile audit and blind reconstruction): O(log^2 p) queries suffice (the p^{o(1)} form); the O(log p) form is open",
     "P285": "verified (passed hostile audit and blind reconstruction): the authors' expected improvement carried out (nu^2-2nu-2-2/(nu-3)) and exceeded (nu^2-2nu-2-3/(nu-4))",
     "P294": "verified (passed hostile audit and blind reconstruction): the suggested check at q = 384 carried out (constant 72), and the optimal constant is 4 (computer-assisted)",

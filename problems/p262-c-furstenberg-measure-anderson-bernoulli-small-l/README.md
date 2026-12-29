@@ -1,0 +1,5 @@
+# P262: absolute continuity of the Furstenberg measure for Anderson-Bernoulli cocycles at small coupling
+
+This problem is now recorded as solved in the literature (claimed). The solution, its author and its status are in the table of solved problems in the [main README](../../README.md), and our check of the proof is [here](../../source/hunt-2026-12-29/lit-checks/P262.md).
+
+The former sheet has this project's partial result of 6 December 2026: absolute continuity for couplings 1/m, m large, at every rational energy in (-2, 2), and for further rational and algebraic couplings, by S. Kittle's criterion. It passed a hostile audit and a blind reconstruction. It is contained in the new result, which has no arithmetic condition. The sheet as it was before the solution: [PDF](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p262-c-furstenberg-measure-anderson-bernoulli-small-l/problem.pdf), [TeX](https://github.com/paatai/bourgain-problems/blob/8ee104bbf913b77266d89983c9b677650a10156f/problems/p262-c-furstenberg-measure-anderson-bernoulli-small-l/problem.tex).

@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P151, P152, P223, P301, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P151, P152, P223, P262, P301, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -3199,13 +3199,12 @@ problems:
   area: Partial differential equations and mathematical physics
   year: 2011
   paper: Bourgain, J. Anal. Math. 117 (2012)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED
-  our_progress: 'verified (passed hostile audit and blind reconstruction), via Kittle''s criterion: absolutely
-    continuous for coupling 1/m at every rational energy, m large; general small coupling open'
-  slug: c-furstenberg-measure-anderson-bernoulli-small-l
-  pdf: problems/p262-c-furstenberg-measure-anderson-bernoulli-small-l/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-generated; Lean proof checked)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): there is λ₀ > 0 such that for every real coupling λ ≠ 0 of absolute value below λ₀ and every energy in the spectrum the Furstenberg measure of the Anderson–Bernoulli cocycle is absolutely continuous, with a density in L^{1+τ} for some τ > 0. S. Hokanson, An entropy criterion for absolute continuity on the real projective line (GitHub archive shok-ing/maths-2026, 23 December 2026), Theorem 1.1: such a density exists whenever the entropy h of the random walk exceeds twice the Lyapunov exponent χ. The paper is unrefereed and AI-generated; its complete Lean proof was built from the sources by this project and checked with a second kernel. The inequality h > 2χ at small coupling follows from M. Hochman and B. Solomyak, Invent. Math. 210 (2017), Corollary 6.9; this project also proved it directly and checked the full statement in Lean (our check, Lean file). Open: a bounded or smooth density at small coupling without arithmetic conditions on λ. This project''s earlier partial result, λ = 1/m at rational energies (former sheet), is contained in this one'
 - id: P263
   title: Uniform high-frequency contraction for the A-B cocycle measure
   area: Partial differential equations and mathematical physics
