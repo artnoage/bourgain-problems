@@ -1,0 +1,1290 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Lossless l2 decoupling for the paraboloid in a part of the subcritical range},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{plain}
+\newtheorem{thmA}{Theorem}
+\renewcommand{\thethmA}{\Alph{thmA}}
+\newtheorem{corA}[thmA]{Corollary}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=2em
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\nst}[1]{\lVert#1\rVert_{*}}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\dd}{\,d}
+\newcommand{\iu}{\mathrm{i}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\fe}{\mathfrak{e}}
+\newcommand{\sh}{\sharp}
+\newcommand{\hk}{\mathbf{k}}
+\newcommand{\bn}{\mathbf{n}}
+\newcommand{\bfm}{\mathbf{m}}
+\newcommand{\bj}{\mathbf{j}}
+\newcommand{\by}{\mathbf{y}}
+\newcommand{\bz}{\mathbf{z}}
+\newcommand{\bd}{\mathbf{d}}
+\newcommand{\sN}{\mathsf{N}}
+\newcommand{\sU}{\mathsf{U}}
+\newcommand{\sM}{\mathsf{M}}
+\newcommand{\sE}{\mathsf{E}}
+\newcommand{\sJ}{\mathsf{J}}
+\newcommand{\sA}{\mathsf{A}}
+\newcommand{\sW}{\mathsf{W}}
+\newcommand{\sa}{\mathsf{a}}
+\newcommand{\sd}{\mathsf{d}}
+\newcommand{\spp}{\mathsf{p}}
+\newcommand{\su}{\mathsf{u}}
+\newcommand{\rr}{\mathsf{r}}
+\newcommand{\sq}{\mathsf{q}}
+\newcommand{\sbb}{\mathsf{b}}
+\newcommand{\sff}{\mathsf{f}}
+\newcommand{\sFF}{\mathsf{F}}
+\newcommand{\shh}{\mathsf{h}}
+\newcommand{\sDD}{\mathsf{D}}
+\newcommand{\nn}{\mathsf{n}}
+\newcommand{\gc}{\breve g}
+\newcommand{\sw}{\mathsf{w}}
+\newcommand{\zb}{\bar z}
+\newcommand{\gb}{\bar g}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\new}{\mathrm{new}}
+\newcommand{\refe}{\mathrm{ref}}
+\DeclareMathOperator{\capp}{cap}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\avg}{avg}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\re}{Re}
+
+\begin{document}
+
+\title[Lossless decoupling in part of the subcritical range]{Lossless $\ell^2$ decoupling for the paraboloid\\ in a part of the subcritical range}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{29 December 2026}
+
+\subjclass[2020]{Primary 42B15; Secondary 42B10, 35K05}
+
+\keywords{Decoupling, paraboloid, subcritical exponents, heat flow, multilinear estimates}
+
+\begin{abstract}
+Bourgain and Demeter asked whether the factor $\delta^{-\eps}$ in their $\ell^2$ decoupling inequality for the paraboloid in $\R^n$ can be replaced by a constant in the subcritical range $2\le p<\frac{2(n+1)}{n-1}$. We prove that this is possible for $2\le p<\frac{2n}{n-1}$ in every dimension $n\ge2$, and for $2\le p<\frac{2n}{n-1}+\eps_n$ with some $\eps_n>0$ in every dimension $n\ge3$. For $n=2$ the statement is not new: a recent preprint of Du covers all $p<6$. For $n\ge3$ we know of no earlier exponent $p>2$ without a loss. The remaining range $\frac{2n}{n-1}+\eps_n\le p<\frac{2(n+1)}{n-1}$, $n\ge3$, is left open. The method is the heat flow and the induction on the rank that Kailong Yang introduced for periodic Strichartz estimates, in the version with a quadratic error due to Ziming Wang. Both of these preprints treat exponential sums. We pass to arbitrary functions with Fourier support in caps. For this the sum of the squared coefficients is replaced by two quantities, a mass of sup-norm type and an $L^2$ energy, and both are controlled through the whole induction. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $n\ge2$ and $0<\delta\le1$. Bourgain and Demeter \cite[Section~1]{BD15} consider the truncated paraboloid $\{(\xi,|\xi|^2):\xi\in[-\frac12,\frac12]^{n-1}\}$ in $\R^n$ and cover its $\delta$-neighbourhood by the regions
+\begin{equation}\label{eq:regions}
+R_\theta=\{(\xi,|\xi|^2+\eta):\ \xi\in C_\theta,\ |\eta|\le2\delta\},\qquad C_\theta=\theta+[-\tfrac12\delta^{1/2},\tfrac12\delta^{1/2}]^{n-1},
+\end{equation}
+where $\theta$ runs through $\frac12\delta^{1/2}\Z^{n-1}\cap[-\frac12,\frac12]^{n-1}$. Let $f_\theta$ be the Fourier restriction of $f$ to $R_\theta$. Their $\ell^2$ decoupling theorem \cite[Theorem~1.1 and inequality~(3)]{BD15} contains the subcritical estimate
+\begin{equation}\label{eq:BD3}
+\norm f_{L^p(\R^n)}\le C_\eps\,\delta^{-\eps}\Bigl(\sum_\theta\norm{f_\theta}_{L^p(\R^n)}^2\Bigr)^{1/2},\qquad2\le p<\frac{2(n+1)}{n-1},
+\end{equation}
+for all $\eps>0$ and all $f$ with Fourier support in the neighbourhood. (Taken literally, the regions \eqref{eq:regions} do not cover the whole neighbourhood: near points of the paraboloid with $|\xi|^2\ge\frac34$, which exist for $n\ge4$, it contains points with $|\eta|>2\delta$, and for some $\delta$ a thin layer at the sides of the cube is missing. Therefore we consider in Corollary~\ref{cor:C} functions whose Fourier transform vanishes outside the union of the regions.) For $p=\frac{2n}{n-1}$ it was proved before by Bourgain, as they say there. After Theorem~1.1 they write: ``It is reasonable to hope that in the subcritical regime (3) one may be able to replace $\delta^{-\epsilon}$ by a constant $C_{p,n}$ independent of $\delta$. This is indeed known when $n=2$ and $p\le4$, but seems to be in general an extremely difficult question. To the authors' knowledge, no other examples of $2<p<\frac{2(n+1)}{n-1}$ are known for when this holds.''
+
+We answer this question positively for a part of the range, in all dimensions.
+
+\subsection{Results}\label{subsec:results}
+We write $p_*=\frac{2n}{n-1}$ and $p_c=\frac{2(n+1)}{n-1}$. For $L\ge1$, $A_0>0$, $0<\rho\le1$ and $\theta\in[0,1]^{n-1}$ let
+\begin{equation}\label{eq:cap}
+\capp(\theta)=\capp_{L,A_0}(\theta;\rho)=\{(\xi,\eta)\in\R^{n-1}\times\R:\ |\xi-\theta|\le L\rho,\ \bigl|\eta-|\xi|^2\bigr|\le A_0\rho^2\}.
+\end{equation}
+
+A set is called \emph{$\rho$-separated} if $|\theta-\theta'|\ge\rho$ for any two different points $\theta,\theta'$ of it.
+
+\begin{thmA}\label{thm:A}
+Let $n\ge2$, $2\le p<\frac{2n}{n-1}$, $L\ge1$ and $A_0>0$. There is a constant $C=C(n,p,L,A_0)$ such that for all $0<\rho\le1$, all finite $\rho$-separated sets $\Theta\subset[0,1]^{n-1}$ and all Schwartz functions $f_\theta$, $\theta\in\Theta$, with $\supp\widehat{f_\theta}\subset\capp(\theta)$,
+\begin{equation}\label{eq:main}
+\Bigl\|\sum_{\theta\in\Theta}f_\theta\Bigr\|_{L^p(\R^n)}\le C\Bigl(\sum_{\theta\in\Theta}\norm{f_\theta}_{L^p(\R^n)}^2\Bigr)^{1/2}.
+\end{equation}
+\end{thmA}
+
+\begin{thmA}\label{thm:B}
+For every $n\ge3$ there is a number $\eps_n>0$, depending only on $n$, such that the statement of Theorem~\ref{thm:A} holds for $2\le p<\frac{2n}{n-1}+\eps_n$.
+\end{thmA}
+
+\begin{corA}\label{cor:C}
+Let $n\ge2$ and $2\le p<\frac{2n}{n-1}$, or $n\ge3$ and $2\le p<\frac{2n}{n-1}+\eps_n$. There is a constant $C=C(n,p)$ such that for all $0<\delta\le1$ and all $f\in L^2(\R^n)$ whose Fourier transform vanishes outside the union of the regions \eqref{eq:regions},
+\[
+\norm f_{L^p(\R^n)}\le C\Bigl(\sum_\theta\norm{f_\theta}_{L^p(\R^n)}^2\Bigr)^{1/2}.
+\]
+\end{corA}
+
+So for these exponents, and for $f$ as in Corollary~\ref{cor:C}, the factor $\delta^{-\eps}$ in \eqref{eq:BD3} can be replaced by a constant. For $n\ge3$ Theorem~\ref{thm:B} contains Theorem~\ref{thm:A}. We state both, because the proof of Theorem~\ref{thm:A} is shorter: it does not need Section~\ref{sec:beyond}. Theorem~\ref{thm:B} includes the exponent $p_*$ itself. For $n=3$, for instance, it gives $2\le p<3+\eps_3$, while $p_c=4$. The number $\eps_n$ is not explicit, because the proof contains a compactness argument (Lemma~\ref{lem:detect}).
+
+\subsection{What was known}\label{subsec:known}
+\emph{Dimension two.} For $n=2$ and $p\le4$ a constant was known before, see the quotation above. Du \cite[Theorem~1.1]{Du26a} proved \eqref{eq:main}, with the same caps, for $n=2$ and all $2\le p<6=p_c$. This contains the case $n=2$ of Theorem~\ref{thm:A}. At the critical exponent $p=6$ Guth, Maldague and Wang \cite{GMW24} replaced the factor $\delta^{-\eps}$ by a power of $\log(1/\delta)$, and Du \cite[Theorem~1.1]{Du26b} obtained the sharp power $(\log(1/\delta))^{1/6}$.
+
+\emph{Dimension three.} Lai and Xu \cite[Theorem~1.1]{LX26} found the order $(1+\log(1/\delta))^{1/4}$ of the best constant at the critical exponent $p=4$, for caps that are centred at the points of a grid; the upper bound holds for all separated centres \cite[Theorem~1.2]{LX26}. The upper bound was also proved by Oliveira and Ramos \cite[Corollary~1.4]{OR26}. Interpolation with $p=2$ leaves a factor $(\log(1/\delta))^{(p-2)/(2p)}$ for $2<p<4$.
+
+\emph{All dimensions.} That \eqref{eq:BD3} holds with a constant for all $p<p_c$ is stated as a conjecture in \cite[Introduction]{GMW24} and in \cite[Conjecture~1.1]{OR26}. For all $n$ and $2\le p\le\frac{2n}{n-1}$ the estimate \eqref{eq:BD3} with a power of $\log(2/\delta)$ in place of $\delta^{-\eps}$ follows by Minkowski's inequality from a reverse square function estimate of Temur \cite[Theorem~2]{Tem26}, whose proof relies on a manuscript of OpenAI of 25 October 2026. For $n\ge3$ we know of no earlier result with a constant for any $p>2$.
+
+\emph{Exponential sums.} For the discrete analogue, moments of the exponential sums $\sum_{k\in\Z^d}a_k\,e(k\cdot x+tQ(k))$ with a positive definite quadratic form $Q$, more is known. Deng, Fan, Guo, Guo and Luo \cite[Corollary~1.2]{DFGGL26} proved the estimate without loss on the one-dimensional torus for $2<p<6$. Kailong Yang proved it on the square torus of dimension two for $2\le p<4$ \cite[Theorem~1.5]{Yan26}, and on tori of dimension $d\ge2$ for rational quadratic forms and $2\le p\le2+\frac2d+\eps_d$ \cite[Theorem~1.7]{Yan26}. Wang \cite[Theorem~1.1]{Wan26} proved it for all flat tori of dimension $d\ge2$ and $2<p<2+\frac2d$. With $n=d+1$ we have $2+\frac2d=\frac{2n}{n-1}$, so the last two results have the exponents of Theorems~\ref{thm:B} and~\ref{thm:A}. A decoupling inequality without loss implies such estimates for exponential sums. In the other direction, an estimate for exponential sums concerns functions $f_\theta$ with one frequency each, and it does not directly give a decoupling inequality.
+
+The preprints of 2026 quoted here are not refereed, and each of them states that AI tools were used.
+
+\subsection{Sources of the method, and what is new}\label{subsec:credit}
+The proof adapts a method for exponential sums. We say precisely what is taken from whom.
+
+From \emph{Yang} \cite[Sections~6 and~7]{Yan26} we take the plan of the proof and its main steps: the systems of $r$ functions with $r$ approximate normals, the constants $M_r$, and the inequality $M_r\le C_\tau+\tau K+C_\tau M_{r+1}$; the heat flow for the product of the squared moduli, with a correction built from words in the labels; the detection of a new frequency by a compactness argument \cite[Proposition~6.11]{Yan26}; the layers of mass on a tree of cubes with five shifted grids \cite[Lemma~6.15]{Yan26}; the weighted square estimate \cite[Lemma~5.2]{Yan26}; the averages along a line, the slots and the change of variables that turn a pair of windows into a new normal \cite[Section~6.7]{Yan26}; the two truncations of the remaining pairs \cite[Sections~6.6 and~6.8]{Yan26}; and the argument for the full rank slightly beyond the exponent $2+\frac2d$ \cite[Lemma~7.1]{Yan26}.
+
+From \emph{Wang} \cite[Sections~2 to~6]{Wan26}, who carries Yang's argument over to frequencies that satisfy the quadratic relation only up to an error, we take the error term $w$ in \eqref{eq:defect} and the parameter $s$ for the separation; the continuous modulation variable that controls the error, also under long translations; the stopping time $t_*=\vartheta s^{-2}$; the form of the proof of the detection lemma \cite[Lemma~3.1]{Wan26}; and the treatment of the separation and of the error when the rank is raised \cite[Section~5]{Wan26}. (Both authors refer to Bennett, Carbery and Tao \cite{BCT06} for the use of heat flow for transverse products.)
+
+The restricted inequality \eqref{eq:K}, with a sum of squared sup norms and a sum of squared $L^2$ norms on the right, is the form in which the case $n=2$, $p=6$ is treated by Guth, Maldague and Wang \cite{GMW24} and, as a weak type inequality, by Du \cite[Theorem~1.2]{Du26a}. The passage from it to \eqref{eq:main} by interpolation with weights, our Proposition~\ref{prop:red}, follows Du \cite[Section~5]{Du26a}.
+
+New, as far as we know, is that this method is carried over from exponential sums to arbitrary functions with Fourier support in caps. (For $n=2$ such functions are treated by other methods in \cite{GMW24} and \cite{Du26a}.) In \cite{Yan26} and \cite{Wan26} the size of a wave is measured by one number, the sum of the squared coefficients. For functions $F=\sum f_\theta$ this number has to be replaced by two, which can be very different: a \emph{mass} $\sum_\theta\nst{f_\theta}^2$ with a norm of sup type that also controls modulations, and an \emph{energy} $\sum_\theta\norm{f_\theta}_2^2$. The new points in the proof are the following.
+\begin{itemize}
+\item All operations of the proof are done so that both the mass and the energy stay additive. Waves with values in a Hilbert space, and slots that are additional components of one wave, are already used in \cite[Definition~6.1 and Section~6.7]{Yan26} and \cite[Sections~2.1 and~5.2]{Wan26}. Here the windows refer to the labels only, and the localisation in frequency, too, is an extra coordinate of the Hilbert space (Section~\ref{sec:windows}).
+\item There are two measures on one tree. The layers are formed with the mass, the sums over all scales are taken with the energy (Lemma~\ref{lem:tree}), and the pairs for which the two are out of balance are discarded (Section~\ref{subsec:negl}).
+\item At the top rank the averages are chosen so that they increase sup norms at most by a factor close to one, and single components are replaced by cubes in the space of labels (Section~\ref{sec:beyond}).
+\end{itemize}
+All proofs are written out in full on $\R^n$, so that the paper does not rely on the preprints \cite{Yan26} and \cite{Wan26}.
+
+\subsection{What stays open}\label{subsec:open}
+For $n\ge3$ we leave the question of Bourgain and Demeter open in the range $p_*+\eps_n\le p<p_c$. We do not treat other hypersurfaces; the proof uses the exact quadratic identity \eqref{eq:defect}. We have no lower bound for $\eps_n$. See also Section~\ref{sec:remarks}.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+By interpolation it is enough to prove the restricted inequality
+\[
+\int\Bigl|\sum_\theta f_\theta\Bigr|^p\le K\,m^{p/2-1}E,\qquad m=\sum_\theta\norm{f_\theta}_\infty^2,\quad E=\sum_\theta\norm{f_\theta}_2^2,
+\]
+with a constant $K$ that does not depend on $\rho$. The best constant $K=K(\rho)$ is finite for every $\rho$.
+
+If $z,z'$ are two frequencies of $\sum f_\theta$, then $z-z'$ is almost orthogonal to the normal of the paraboloid at $z$, with an error that is quadratic in $z-z'$. We consider products of $r$ functions $F_1,\dots,F_r$, where the frequency differences of $F_i$ are almost orthogonal to $e_i$, and the best constant $M_r$ in $\int\prod|F_i|^{p/r}\le M_r\sum_iE(F_i)$ for functions of mass at most one. For $r=1$ this is our problem, $K\le C_0M_1$. Let $u_i(t,\cdot)$ be the heat evolution of $|F_i|^2$. The integral of $\Phi=\prod u_i^{p/(2r)}$ at time $0$ is the quantity to be estimated. At time $s^{-2}$, where $s$ is the separation of the caps, it is at most $CE$ by orthogonality. If $(r-1)p<2r$, then the directions $e_1,\dots,e_r$ contribute to $\frac{d}{dt}\int\Phi$ a positive amount, up to small errors. Another direction can give a negative amount only where all $u_i$ oscillate to a comparable extent in this direction. There a compactness argument finds a pair of frequencies of some $F_i$ whose difference is transversal to $e_1,\dots,e_r$ in a quantitative way. Such a pair gives a new normal, and a linear change of variables leads to a product of $r+1$ functions. In this way we get
+\[
+M_r\le C_\tau+\tau K+C_\tau M_{r+1}\quad(r<n),\qquad M_n\le C_\tau+\tau K,
+\]
+for every $\tau>0$, and together $K\le C+\frac12K$. At the last rank the condition $(r-1)p<2r$ is $p<\frac{2n}{n-1}$. To go slightly beyond this exponent we first make the diameters of the components small and then use the heat flow with a very small error (Section~\ref{sec:beyond}).
+
+\subsection{Conventions}\label{subsec:conv}
+We put $d=n-1$, $q=\frac p2$, $q'=\frac q{q-1}$, $e(s)=e^{2\pi\iu s}$, $\widehat f(z)=\int f(x)e(-x\cdot z)\dd x$, and $\check A(y)=\int A(z)e(y\cdot z)\dd z$. The multiplier $a(D)$ has the symbol $a(z)$, and the \emph{spectrum} of a function is the support of its Fourier transform. All Hilbert spaces have the form $H=L^2(\Omega)$ with a $\sigma$-finite measure space $\Omega$ and are separable; $|\cdot|$ is the norm of $H$, and inner products are linear in the first entry. For $f:\R^n\to L^2(\Omega)$ the functions $f^\omega=f(\cdot)(\omega)$, $\omega\in\Omega$, are the \emph{components} of $f$. Statements about components are meant for almost every $\omega$. We write $\avg_Qf$ for the mean value of $f$ over $Q$. By $C,c>0$ we denote constants that may change from line to line; what they depend on is said in each section. Indices, as in $C_\vartheta$, show a further dependence.
+
+\section{Reductions}\label{sec:red}
+
+\subsection{From caps to the regions of Bourgain and Demeter}
+\begin{proof}[Proof of Corollary~\ref{cor:C} from Theorems~\ref{thm:A} and~\ref{thm:B}]
+Put $\rho=\delta^{1/2}$ and let $f$ be as in Corollary~\ref{cor:C}. As $\widehat f\,\one_{R_\theta}\in L^1\cap L^2$, we have $f_\theta\in L^2\cap L^\infty$, and so the right side is finite.
+
+\emph{A smooth partition.} Let $\chi_0\in C_c^\infty(\R)$ be supported in $[-\frac12,\frac12]$ with $\sum_{j\in\Z}\chi_0(x-\frac j2)=1$. In one variable the centres in \eqref{eq:regions} are $\frac12j\rho$ with $|j|\le j_*$, where $j_*\ge1$ is the integer part of $1/\rho$. Put $\psi_j(x)=\chi_0(\frac x\rho-\frac j2)$ for $|j|<j_*$, and add the function $\chi_0(\frac x\rho\mp\frac{j_*+1}2)$ to $\chi_0(\frac x\rho\mp\frac{j_*}2)$ to get $\psi_{\pm j_*}$. Then $\sum_{|j|\le j_*}\psi_j=1$ on the union of the intervals $\frac12j\rho+[-\frac12\rho,\frac12\rho]$, $|j|\le j_*$, and within this union $\psi_j$ vanishes outside the interval with the centre $\frac12j\rho$. For $\theta=\frac12\rho(j_1,\dots,j_d)$ let $\psi_\theta(\xi)=\prod_l\psi_{j_l}(\xi_l)$, and let $g_\theta=\psi_\theta(D)f_\theta$, where $D$ acts in the first $d$ variables. Since $\widehat f$ vanishes outside the union of the regions, $\psi_\theta\widehat f=\psi_\theta\one_{R_\theta}\widehat f$. Hence $\sum_\theta g_\theta=f$. As $\psi_\theta(D)$ is a convolution in the first $d$ variables with a kernel that is bounded in $L^1(\R^d)$, we have $\norm{g_\theta}_p\le C\norm{f_\theta}_p$.
+
+\emph{Schwartz functions.} The functions $g_\theta$ are bounded with all their derivatives. Let $\varphi$ be a Schwartz function with $\varphi(0)=1$ and with $\widehat\varphi$ supported in the unit ball. For small $\epsilon>0$ the functions $g_\theta^\epsilon(x)=\varphi(\epsilon x)g_\theta(x)$ are Schwartz functions, and their spectrum is contained in $\{|\xi-\theta|\le\sqrt n\,\rho,\ |\eta-|\xi|^2|\le3\rho^2\}$.
+
+\emph{Conclusion.} The map $(\xi,\eta)\mapsto(\xi+\frac b2,\eta+b\cdot\xi+\frac14|b|^2)$ with $b=(1,\dots,1)$ preserves $\eta-|\xi|^2$ and moves $[-\frac12,\frac12]^d$ to $[0,1]^d$. It is affine with determinant one, so on the side of the functions it does not change any $L^p$ norm. The centres $\theta$ split into $2^d$ families that are $\rho$-separated. We apply Theorem~\ref{thm:A} or~\ref{thm:B} with $L=\sqrt n$, $A_0=3$ to each family, use the triangle inequality, and get $\norm{\sum_\theta g_\theta^\epsilon}_p\le C(\sum_\theta\norm{g_\theta^\epsilon}_p^2)^{1/2}\le C(\sum_\theta\norm{f_\theta}_p^2)^{1/2}$. For $\epsilon\to0$ the sum on the left tends to $f$ pointwise, and Fatou's lemma gives the claim.
+\end{proof}
+
+\subsection{The mass--energy inequality}
+Let $L\ge1$, $A_0>0$, $\Lambda\ge1$, $2<p<\infty$ and $0<\rho\le1$. Let
+\[
+K(\rho)=K(\rho;n,p,L,A_0,\Lambda)
+\]
+be the smallest number such that
+\begin{equation}\label{eq:K}
+\int_{\R^n}\Bigl|\sum_{\theta\in\Theta}f_\theta\Bigr|^p\dd x\le K\,m^{q-1}E,\qquad m=\sum_{\theta\in\Theta}\norm{f_\theta}_{L^\infty(\R^n;H)}^2,\quad E=\sum_{\theta\in\Theta}\norm{f_\theta}_{L^2(\R^n;H)}^2,
+\end{equation}
+for all Hilbert spaces $H$, all finite $\Lambda\rho$-separated sets $\Theta\subset[0,1]^d$ and all $f_\theta\in L^2\cap L^\infty(\R^n;H)$ with spectrum in $\capp(\theta)$. By the Cauchy--Schwarz inequality $|\sum f_\theta|^2\le\#\Theta\sum|f_\theta|^2$, hence
+\begin{equation}\label{eq:Kfinite}
+K(\rho)\le\max_\Theta(\#\Theta)^q<\infty .
+\end{equation}
+If $\Lambda\rho>1$, then $\#\Theta\le C_n$ and $K(\rho)\le C_n^q$.
+
+\begin{proposition}\label{prop:red}
+Let $2<p<p_0<\infty$, $L\ge1$, $A_0>0$, $\Lambda\ge1$. If
+\[
+K_0:=\sup_{0<\rho\le1}K(\rho;n,p_0,2L,2A_0,\Lambda)<\infty ,
+\]
+then \eqref{eq:main} holds for all $\rho,\Theta,f_\theta$ as in Theorem~\ref{thm:A}, with a constant that depends only on $n,p,p_0,L,A_0,\Lambda,K_0$.
+\end{proposition}
+
+\begin{proof}
+A $\rho$-separated set is a union of at most $C_n\Lambda^d$ sets that are $\Lambda\rho$-separated. By the triangle inequality we may assume that $\Theta$ is $\Lambda\rho$-separated. We may also drop all $\theta$ with $f_\theta=0$.
+
+\emph{Projections.} In the coordinates $\xi'=(\xi-\theta)/\rho$, $\eta'=(\eta-|\theta|^2-2\theta\cdot(\xi-\theta))/\rho^2$ we have $\eta-|\xi|^2=\rho^2(\eta'-|\xi'|^2)$. So in these coordinates the set $\capp_{L,A_0}(\theta;\rho)$ is one fixed compact set, which is contained in the interior of the set that belongs to $(2L,2A_0)$. Let $P_\theta$ be the multiplier whose symbol is a fixed smooth function of $(\xi',\eta')$, equal to $1$ on the smaller set and supported in the larger one. The kernels of $P_\theta$ are bounded in $L^1$ by a constant $C=C(n,L,A_0)$, and $P_\theta f_\theta=f_\theta$. Every point of $\R^n$ lies in at most $C(n,L)$ of the larger caps.
+
+\emph{The operator.} Let $a_\theta>0$ with $\sum_\theta a_\theta^2=1$, let $\nu$ be the measure $a_\theta^2\dd x$ on $\Theta\times\R^n$, and let $Tu=\sum_\theta a_\theta P_\theta u_\theta$ for functions $u=(u_\theta)$ on $\Theta\times\R^n$. By Plancherel's theorem and the bounded overlap,
+\begin{equation}\label{eq:interp2}
+\norm{Tu}_2^2\le C\sum_\theta a_\theta^2\norm{u_\theta}_2^2=C\norm u_{L^2(\nu)}^2 .
+\end{equation}
+If $|u|\le\one_A$ and $\nu(A)<\infty$, then \eqref{eq:K} at the exponent $p_0$ for the functions $a_\theta P_\theta u_\theta$, with $m\le C\sum a_\theta^2=C$ and $E\le C\nu(A)$, gives
+\begin{equation}\label{eq:interp0}
+\norm{Tu}_{p_0}\le C\,\nu(A)^{1/p_0} .
+\end{equation}
+
+\emph{Interpolation.} Let $u\in L^2(\nu)\cap L^p(\nu)$ and $N_k=\nu\{2^k<|u|\le2^{k+1}\}$, $k\in\Z$. For $\varsigma>0$ write $u=u_\varsigma+u^\varsigma$ with $u_\varsigma=u\one_{\{|u|\le\varsigma\}}$. By \eqref{eq:interp0} and the triangle inequality $\norm{Tu_\varsigma}_{p_0}\le C\sum_{2^k\le\varsigma}2^kN_k^{1/p_0}$. (The partial sums converge in $L^2$, so that Fatou's lemma applies.) Choose $\alpha\in(0,1)$ with $(1-\alpha)p_0>p$. By H\"older's inequality for the sum,
+\[
+\norm{Tu_\varsigma}_{p_0}^{p_0}\le C\varsigma^{\alpha p_0}\sum_{2^k\le\varsigma}2^{k(1-\alpha)p_0}N_k .
+\]
+Since $|\{|Tu|>2\varsigma\}|\le\varsigma^{-2}\norm{Tu^\varsigma}_2^2+\varsigma^{-p_0}\norm{Tu_\varsigma}_{p_0}^{p_0}$, we obtain
+\begin{align*}
+\norm{Tu}_p^p&\le C\int_0^\infty\varsigma^{p-3}\int_{\{|u|>\varsigma\}}|u|^2\dd\nu\dd\varsigma+C\sum_k2^{k(1-\alpha)p_0}N_k\int_{2^k}^\infty\varsigma^{p-1-(1-\alpha)p_0}\dd\varsigma\\
+&\le C\int|u|^p\dd\nu+C\sum_k2^{kp}N_k\le C\norm u_{L^p(\nu)}^p,
+\end{align*}
+where $C$ does not depend on the weights $a_\theta$.
+
+\emph{Choice of the weights.} Let $a_\theta=\norm{f_\theta}_p/A$, $A^2=\sum_\theta\norm{f_\theta}_p^2$, and $u_\theta=f_\theta/a_\theta$. Then $Tu=\sum f_\theta$ and
+\[
+\Bigl\|\sum_\theta f_\theta\Bigr\|_p^p\le C\sum_\theta a_\theta^{2-p}\norm{f_\theta}_p^p=CA^{p-2}\sum_\theta\norm{f_\theta}_p^2=CA^p .\qedhere
+\]
+\end{proof}
+
+For $p=2$ the inequality \eqref{eq:main} follows from Plancherel's theorem, because every point lies in at most $C(n,L)$ of the caps.
+
+\section{Waves and the rank recursion}\label{sec:waves}
+
+From now on $L\ge1$, $A_0>0$, $\Lambda\ge1$, $0<\rho\le1$ and $2<p<4$ are fixed, and $K=K(\rho;n,p,L,A_0,\Lambda)$. For different points $\theta,\theta'$ of a $\Lambda\rho$-separated set let
+\[
+\dist(\theta,\theta')=\frac{|\theta-\theta'|}{\Lambda\rho}\ge1 .
+\]
+Such a set satisfies
+\begin{equation}\label{eq:packing}
+\#\{\theta':\dist(\theta,\theta')\le x\}\le C_nx^d\qquad(x\ge1).
+\end{equation}
+
+\subsection{Waves}
+Let $1\le r\le n$, $W=\spn(e_1,\dots,e_r)$ and $V=W^\perp$. Let $B=B_W\oplus B_V$ be a symmetric matrix. Let $0<s\le\kappa\le1$ and $0<\eps,\lambda\le1$; the numbers $\kappa,\eps,\lambda$ are called \emph{tolerances}. Let $1\le i\le r$ and $0<\beta_i\le1$.
+
+\begin{definition}\label{def:wave}
+A \emph{wave of index $i$} is a finite sum $F=\sum_{\theta\in\Theta_F}f_\theta$ with a $\Lambda\rho$-separated set $\Theta_F\subset[0,1]^d$ and $f_\theta\in L^2\cap L^\infty(\R^n;L^2(\Omega))$, together with measurable functions $\omega\mapsto g_0^\omega\in\R^n$ and $\omega\mapsto w_0^\omega\in\R$. We put
+\begin{equation}\label{eq:gw}
+g^\omega(z)=Bz+g_0^\omega,\qquad w^\omega(z)=\frac{z_i}{\beta_i}+2g_0^\omega\cdot z+z^TBz+w_0^\omega ,
+\end{equation}
+and denote by $Z_\theta^\omega$ the spectrum of the component $f_\theta^\omega$, and $Z^\omega=\bigcup_\theta Z_\theta^\omega$. We require for almost every $\omega$:
+\begin{itemize}
+\item[(W1)] $|g^\omega(z)|\le\kappa$, $|w^\omega(z)|\le\eps s^2$ and $|z-z'|\le\kappa$ for all $z,z'\in Z^\omega$;
+\item[(W2)] for each $\theta$ there is a vector $g_\theta\in\R^n$, independent of $\omega$, with $|g^\omega(z)-g_\theta|\le\lambda s$ for all $z\in Z_\theta^\omega$;
+\item[(W3)] $|z-z'|\ge s\,\dist(\theta,\theta')$ for $\theta\ne\theta'$, $z\in Z_\theta^\omega$, $z'\in Z_{\theta'}^\omega$;
+\item[(W4)] $TZ_\theta^\omega+\zeta_0^\omega\subset\capp(\theta)$ for all $\theta$, with an invertible linear map $T$ that depends neither on $\omega$ nor on $\theta$, and with vectors $\zeta_0^\omega$ that depend measurably on $\omega$.
+\end{itemize}
+\end{definition}
+
+The vector $g^\omega(z)$ is called the \emph{label} of the frequency $z$. For $z,z'$ in one component write $\Delta z=z'-z$, $\Delta g=g^\omega(z')-g^\omega(z)$, $\Delta w=w^\omega(z')-w^\omega(z)$ and $g=g^\omega(z)$. Expanding the squares in \eqref{eq:gw} we get
+\begin{equation}\label{eq:defect}
+\Delta g=B\Delta z,\qquad(e_i+2\beta_ig)\cdot\Delta z+\beta_i\Delta z^TB\Delta z=\beta_i\Delta w .
+\end{equation}
+With $g'=g^\omega(z')$ the second identity can be written as
+\begin{equation}\label{eq:defectsym}
+\Delta z_i=-\beta_i(g+g')\cdot\Delta z+\beta_i\Delta w .
+\end{equation}
+
+\emph{Measurability.} For open $O\subset\R^n$ the set $\{\omega:Z^\omega\cap O\ne\emptyset\}=\{\omega:\int_O|\widehat F^\omega|^2>0\}$ is measurable. Hence the lexicographically smallest point of the compact set $Z^\omega$ is a measurable function of $\omega$ on the set where $F^\omega\ne0$. In this way we choose measurable \emph{reference frequencies} whenever they are needed below.
+
+By (W4) a component of $f_\theta$ is, up to a factor $e(\zeta\cdot x)$ with $\zeta$ depending on $\omega$, a function with spectrum in a fixed bounded set. So $f_\theta$ is a continuous function with values in $L^2(\Omega)$, and the squared norms $|f_\theta|^2$ are smooth.
+
+\subsection{Mass and energy}
+Let $N=n+1$. For a function $f$ with components $f^\omega$ whose spectrum lies in $Z^\omega$ let $\tilde f(x,v)$, $v\in\R$, have the components
+\[
+\tilde f^\omega(x,v)=\int\widehat{f^\omega}(z)\,e\Bigl(z\cdot x+v\,\frac{w^\omega(z)}{\eps s^2}\Bigr)\dd z .
+\]
+We define
+\begin{equation}\label{eq:mass}
+\nst f=\sup_{x,v}(1+|v|)^{-N}|\tilde f(x,v)|,\qquad m(F)=\sum_\theta\nst{f_\theta}^2,\qquad E(F)=\sum_\theta\norm{f_\theta}_2^2=\int|F|^2 .
+\end{equation}
+The last equality holds since the sets $Z_\theta^\omega$, $\theta\in\Theta_F$, are disjoint by (W3). We call $m(F)$ the \emph{mass} and $E(F)$ the \emph{energy} of the wave. Clearly $\norm f_\infty\le\nst f$. For each wave $\nst{f_\theta}$ is finite: by (W1) the set $Z_\theta^\omega$ lies in a ball of radius $1$. So $|\tilde f_\theta^\omega(x,v)|\le\int|\widehat{f_\theta^\omega}(z)|\dd z\le C_n\norm{f_\theta^\omega}_2$, and therefore $|\tilde f_\theta(x,v)|\le C_n\norm{f_\theta}_2$ for all $x,v$.
+
+\begin{lemma}\label{lem:mult}
+\textup{(a)} Let $k\in L^1(\R^n)$, and let $a^\omega$ be symbols, measurable in $\omega$, with $|(a^\omega)^\vee|\le k$ for all $\omega$. Then $\nst{a(D)f}\le\norm k_1\nst f$ and $\norm{a(D)f}_2\le\norm k_1\norm f_2$.
+
+\textup{(b)} The same holds for $a^\omega(z)=A(g^\omega(z))$, $A\in C_c^\infty(\R^n)$, with the constant $\norm{\check A}_1$, and for $a^\omega(z)=A(w^\omega(z)/(\eps s^2))$, $A\in C_c^\infty(\R)$, with the constant $\int|\check A(v)|(1+|v|)^N\dd v$.
+
+\textup{(c)} Let $\nn\ge1$ and $b>0$. For $\sa\in\Z^\nn$ and $\omega\in\Omega$ let $\varphi^{\omega,\sa}$ be functions in a bounded subset of $C_c^\infty$ of a fixed ball of $\R^\nn$, measurable in $\omega$, and $\varphi_\sa^\omega(z)=\varphi^{\omega,\sa}(\frac zb-\sa)$. Then for every bounded $f:\R^\nn\to L^2(\Omega)$ and every $N_0>0$
+\[
+\sum_{\sa\in\Z^\nn}|\varphi_\sa(D)f(x)|^2\le C\int_{\R^\nn}b^\nn(1+b|y|)^{-N_0}|f(x-y)|^2\dd y ,
+\]
+where $C$ depends on $\nn$, $N_0$ and the bounded set only.
+\end{lemma}
+
+\begin{proof}
+(a) is Minkowski's inequality in $L^2(\Omega)$.
+
+(b) We have $A(Bz+g_0^\omega)=\int\check A(y)e(-g_0^\omega\cdot y)e(-By\cdot z)\dd y$. So $A(g(D))$ is an average of translations $x\mapsto x-By$, combined with factors of modulus one. In the same way $A(w/(\eps s^2))$ acts on $\tilde f$ as a convolution in the variable $v$ with $\check A$, and $1+|v-v'|\le(1+|v|)(1+|v'|)$. For the $L^2$ norm use $\sup|A|\le\norm{\check A}_1$.
+
+(c) Suppose first that $\varphi^{\omega,\sa}=\varphi$ does not depend on $\omega$ and $\sa$. Then $\varphi_\sa(D)f(x)=\int\check\varphi(y)e(\sa\cdot y)f(x-\frac yb)\dd y$ is a Fourier coefficient of the periodic function $\Pi(y)=\sum_{k\in\Z^\nn}\check\varphi(y+k)f(x-\frac{y+k}b)$. By Parseval's identity and the Cauchy--Schwarz inequality
+\[
+\sum_\sa|\varphi_\sa(D)f(x)|^2=\int_{[0,1]^\nn}|\Pi|^2\le C\int_{\R^\nn}(1+|y|)^{-N_0}\bigl|f\bigl(x-\tfrac yb\bigr)\bigr|^2\dd y .
+\]
+In general write $\varphi^{\omega,\sa}(\zeta)=\varphi(\zeta)\sum_{k\in\Z^\nn}\mathsf{c}_k^{\omega,\sa}e(k\cdot\zeta/b_0)$ with a fixed cutoff $\varphi$, a fixed $b_0\ge1$ and $|\mathsf{c}_k^{\omega,\sa}|\le C(1+|k|)^{-N_0-\nn-1}$. The term with index $k$ is, up to $\mathsf{c}_k^{\omega,\sa}$ and factors of modulus one, the first case with $x$ replaced by $x+\frac k{b_0b}$. This costs a factor $C(1+|k|)^{N_0}$ in the estimate for the square sum. Now use the triangle inequality in the sum over $k$.
+\end{proof}
+
+\begin{lemma}\label{lem:scalar}
+For every wave $F$
+\begin{equation}\label{eq:scalar}
+\int|F|^p\le K\,m(F)^{q-1}E(F).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put $\mathring f_\theta^\omega(y)=e(\zeta_0^\omega\cdot y)f_\theta^\omega(T^Ty)$ with $T,\zeta_0^\omega$ from (W4). The spectrum of $\mathring f_\theta$ is contained in $\capp(\theta)$, and $\norm{\mathring f_\theta}_\infty=\norm{f_\theta}_\infty\le\nst{f_\theta}$. The integrals of $|\sum f_\theta|^p$ and of $|f_\theta|^2$ are multiplied by the same factor $|\det T|^{-1}$. So \eqref{eq:K} for the functions $\mathring f_\theta$ is \eqref{eq:scalar}.
+\end{proof}
+
+\subsection{Systems and the recursion}
+\begin{definition}\label{def:system}
+A \emph{system of rank $r$ with tolerances $(\kappa,\eps,\lambda)$} consists of waves $F_1,\dots,F_r$, where $F_i$ has the index $i$, with a common number $s\le\kappa$ and a common matrix $B$ such that $\norm{B_W}\le\kappa$ and $\frac12I\le B_V\le2I$. The numbers $\beta_i$, the spaces $\Omega_i$, the sets $\Theta_{F_i}$ and the maps $T_i$ may be different. Let $M_r(\kappa,\eps,\lambda)$ be the supremum of
+\[
+\int_{\R^n}\prod_{i=1}^r|F_i|^{p/r}\dd x\Big/\sum_{i=1}^rE(F_i)
+\]
+over all such systems with $m(F_i)\le1$ for all $i$ and with $\sum E(F_i)>0$.
+\end{definition}
+
+By H\"older's inequality and \eqref{eq:scalar}, $M_r(\kappa,\eps,\lambda)\le K$ for all tolerances.
+
+\begin{proposition}\label{prop:rec}
+Let $I\subset(2,4)$ be a compact interval; it may consist of one point.
+
+\textup{(a)} Let $1\le r<n$ and $(r-1)p<2r$ for all $p\in I$. For all tolerances $(\kappa_{r+1},\eps_{r+1},\lambda_{r+1})$ there are tolerances $(\kappa_r,\eps_r,\lambda_r)$, and for every $\tau\in(0,1]$ a constant $C_\tau$, such that for all $p\in I$
+\begin{equation}\label{eq:rec}
+M_r(\kappa_r,\eps_r,\lambda_r)\le C_\tau+\tau K+C_\tau M_{r+1}(\kappa_{r+1},\eps_{r+1},\lambda_{r+1}) .
+\end{equation}
+
+\textup{(b)} Let $p<\frac{2n}{n-1}$ for all $p\in I$. There is $\kappa_n>0$, and for every $\tau\in(0,1]$ a constant $C_\tau$, such that $M_n(\kappa_n,1,1)\le C_\tau+\tau K$ for all $p\in I$.
+
+\textup{(c)} Let $n\ge3$. There is $\kappa_*=\kappa_*(n)>0$, and for every $\tau\in(0,1]$ there are $\epsilon(n,\tau)>0$ and $C(n,\tau)$, such that $M_n(\kappa_*,1,1)\le C(n,\tau)+\tau K$ for $p_*\le p\le p_*+\epsilon(n,\tau)$.
+
+The tolerances and the constants $C_\tau$ in \textup{(a)} and \textup{(b)} depend only on $n$, $I$, in \textup{(a)} also on $(\kappa_{r+1},\eps_{r+1},\lambda_{r+1})$, and $C_\tau$ depends also on $\tau$. They do not depend on $p\in I$, $\rho$, $\Lambda$, $L$, $A_0$ and $K$. (The constants $K$ and $M_r$ are those for the exponent $p$.)
+\end{proposition}
+
+Parts (a) and (b) are proved in Sections~\ref{sec:heat} to~\ref{sec:raise}, part (c) in Section~\ref{sec:beyond}. The start of the recursion is the following lemma.
+
+\begin{lemma}\label{lem:start}
+There is a constant $C_0=C_0(n)\ge1$ with the following property. Let $(\kappa_1,\eps_1,\lambda_1)$ be tolerances. If $\Lambda\rho\le1$ and
+\begin{equation}\label{eq:Lambda}
+\Lambda\ge4L,\qquad\Lambda\ge\frac{2L}{\lambda_1},\qquad\Lambda^2\ge\frac{4(L^2+A_0)}{\eps_1},
+\end{equation}
+then $K(\rho;n,p,L,A_0,\Lambda)\le C_0M_1(\kappa_1,\eps_1,\lambda_1)$ for $2<p<4$.
+\end{lemma}
+
+\begin{proof}
+Let $F=\sum f_\theta$, $m$ and $E$ be as in \eqref{eq:K}; we may assume $E>0$. Let $A_1\ge1$ be a constant, to be chosen depending on $n$ and $\kappa_1$. We use the frequencies $z=(-\eta/A_1^2,\,\xi/A_1)$, that is, a linear change of variables in $x$, and put $B=\diag(0,I_d)$, $\beta_1=1$, $g_0=0$, $w_0=0$ and $s=\Lambda\rho/(2A_1)$. Then
+\[
+g(z)=(0,\xi/A_1),\qquad w(z)=\frac{|\xi|^2-\eta}{A_1^2} .
+\]
+Here $W=\R e_1$, $B_W=0$ and $B_V=I$. By \eqref{eq:Lambda} and $\Lambda\rho\le1$ we have $L\rho\le\frac14$ and $A_0\rho^2\le\frac14\eps_1\Lambda^2\rho^2\le\frac14$, so $|\xi|+|\eta|\le C_n$ on all caps. Hence $|g|$, $|z-z'|$ and $s$ are at most $\kappa_1$ if $A_1=A_1(n,\kappa_1)$ is large. We check the other conditions.
+\begin{itemize}
+\item (W1): $|w|\le A_0\rho^2/A_1^2\le\eps_1s^2$, since $\Lambda^2\ge4A_0/\eps_1$.
+\item (W2): with $g_\theta=(0,\theta/A_1)$ we have $|g-g_\theta|\le L\rho/A_1\le\lambda_1s$, since $\Lambda\ge2L/\lambda_1$.
+\item (W3): $|z-z'|\ge(|\theta-\theta'|-2L\rho)/A_1\ge|\theta-\theta'|/(2A_1)=s\,\dist(\theta,\theta')$, since $|\theta-\theta'|\ge\Lambda\rho\ge4L\rho$.
+\item (W4) holds with the inverse of our linear map and $\zeta_0=0$.
+\end{itemize}
+So $F$, as a function of the new variable, is a wave of index $1$, and it is a system of rank one with the given tolerances.
+
+To estimate its mass we use on $\capp(\theta)$ the coordinates $\xi'=(\xi-\theta)/(L\rho)$ and $\eta'=(\eta-|\theta|^2-2\theta\cdot(\xi-\theta))/((L^2+A_0)\rho^2)$, for which $|\xi'|\le1$ and $|\eta'|\le1$. Since $\eta-|\xi|^2=\rho^2((L^2+A_0)\eta'-L^2|\xi'|^2)$,
+\[
+\frac w{\eps_1s^2}=\frac{4L^2}{\eps_1\Lambda^2}|\xi'|^2-\frac{4(L^2+A_0)}{\eps_1\Lambda^2}\eta' ,
+\]
+and by \eqref{eq:Lambda} both coefficients have modulus at most $1$. So the symbol $e(vw/(\eps_1s^2))$ times a cutoff to $\{|\xi'|\le2,|\eta'|\le2\}$ has $n+1$ derivatives in $(\xi',\eta')$ of size at most $C_n(1+|v|)^{n+1}$, and the $L^1$ norm of its kernel is at most $C_n(1+|v|)^N$. This gives $\nst{f_\theta}\le C_n'\norm{f_\theta}_\infty$ with a constant $C_n'\ge1$ that depends on $n$ only.
+
+Now $(C_n'm^{1/2})^{-1}F$ is a system of rank one with mass at most $1$, and the linear change of variables multiplies $\int|F|^p$ and $E$ by the same factor. So the definition of $M_1$ gives $\int|F|^p\le(C_n'm^{1/2})^{p-2}M_1E=C_n'^{\,p-2}M_1m^{q-1}E$, and we can take $C_0=C_n'^{\,2}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{thm:A} and~\ref{thm:B} from Proposition~\ref{prop:rec}]
+For $p=2$ see the end of Section~\ref{sec:red}.
+
+\emph{Theorem~\ref{thm:A}.} Let $2<p<p_*$. Choose $p_0\in(p,p_*)$ and let $I=\{p_0\}$. Note that $p_0<4$, and that $(r-1)p_0<2r$ for $r\le n$, since $\frac{2r}{r-1}$ decreases in $r$. For the rank $n$ we take the tolerances $(\kappa_n,1,1)$ from Proposition~\ref{prop:rec}(b), and then, for $r=n-1,\dots,1$, the tolerances from (a). Let $M_r$ be the constant for the tolerances of rank $r$; here and in $K$ below the exponent is $p_0$, and $2L,2A_0$ take the place of $L,A_0$. Let $\Lambda$ be a number that satisfies \eqref{eq:Lambda} with $2L,2A_0$ in place of $L,A_0$, and let $K=K(\rho;n,p_0,2L,2A_0,\Lambda)$. If $\Lambda\rho>1$, then $K\le C_n$. Let $\Lambda\rho\le1$. By Lemma~\ref{lem:start} and \eqref{eq:rec}, for all $\tau_1,\dots,\tau_n\in(0,1]$,
+\begin{equation}\label{eq:chain}
+K\le C_0M_1\le C_0\bigl(C_{\tau_1}+\tau_1K+C_{\tau_1}(C_{\tau_2}+\tau_2K+C_{\tau_2}(\dots(C_{\tau_n}+\tau_nK)\dots))\bigr).
+\end{equation}
+We choose $\tau_1,\dots,\tau_n$ one after the other such that $\tau_r$ times the product of all constants in front of it is at most $\frac1{2n}$. Then $K\le C+\frac12K$ with $C$ independent of $\rho$. Since $K<\infty$ by \eqref{eq:Kfinite}, $K\le2C$. Now Proposition~\ref{prop:red} gives \eqref{eq:main}.
+
+\emph{Theorem~\ref{thm:B}.} Let $n\ge3$ and $I=[p_*,p_*+\frac1{4n^2}]$. Then $I\subset(2,4)$. For $2\le r\le n-1$ we have $\frac{2r}{r-1}\ge2+\frac2{n-2}>2+\frac2{n-1}+\frac1{4n^2}$, so $(r-1)p<2r$ for $p\in I$ and $r\le n-1$. The tolerances of rank $n$ are now $(\kappa_*,1,1)$ from Proposition~\ref{prop:rec}(c), and those of the ranks $r=n-1,\dots,1$ come from (a), for all $p\in I$ at once. All these tolerances and the constant $C_0$ depend on $n$ only, and the constants $C_\tau$ of the ranks $r<n$ depend on $n$ and $\tau$ only. So we can choose $\tau_1,\dots,\tau_n$ as above depending on $n$ only. Let
+\[
+\eps_n=\min\bigl(\tfrac1{4n^2},\,\epsilon(n,\tau_n)\bigr).
+\]
+If $2<p<p_*+\eps_n$, choose $p_0$ with $\max(p,p_*)<p_0<p_*+\eps_n$ and $\Lambda$ as above. Then \eqref{eq:chain} holds for the exponent $p_0$ with $C_{\tau_n}=C(n,\tau_n)$, and we conclude as before.
+\end{proof}
+
+\section{The heat flow}\label{sec:heat}
+
+In Sections~\ref{sec:heat} to~\ref{sec:raise} we prove Proposition~\ref{prop:rec}(a),(b). We fix the interval $I$, a rank $r$ and, if $r<n$, the tolerances of rank $r+1$. We write $(\kappa,\eps,\lambda)=(\kappa_r,\eps_r,\lambda_r)$ for the tolerances that we have to find. Let $p\in I$, and let $F_1,\dots,F_r$ be a system of rank $r$ with these tolerances and with $m(F_i)\le1$. Put
+\[
+E=\sum_iE(F_i),\qquad a=\frac qr=\frac p{2r} .
+\]
+We may assume that no $F_i$ vanishes. The constants $C,c$ in these sections depend only on $n$, $I$, the tolerances of rank $r+1$, and on parameters that are fixed in the course of the proof. The order in which the parameters are chosen is listed in Section~\ref{subsec:order}. The constants do not depend on $p\in I$, $\rho,\Lambda,L,A_0,K$ and on the system.
+
+\subsection{Augmented waves}
+Let $\mu\in(0,1)$, and let $\kappa/\mu$ be small. Let $\varrho(v)=c_\varrho(1+v^2)^{-N-1}$ be a probability density on $\R$. Let $U_i$ be the wave of index $i$ with the components
+\[
+\Bigl(\prod_{\ell\in\bj}\frac{g_\ell(D)}\mu\Bigr)e\Bigl(\frac{v\,w(D)}{\eps s^2}\Bigr)F_i,\qquad\bj\ \text{a finite word in the letters }1,\dots,n,\quad v\in\R,
+\]
+where $g(D),w(D)$ have the symbols $g^\omega,w^\omega$, the empty word is included, and the squared norm is summed over $\bj$ and integrated against $\varrho(v)\dd v$. By Lemma~\ref{lem:mult}(b) and (W1) each operator $g_\ell(D)/\mu$ is bounded in both norms by $C\kappa/\mu$. There are $n^k$ words of length $k$, and $\int\varrho(v)(1+|v|)^{2N}\dd v<\infty$. So for small $\kappa/\mu$
+\begin{equation}\label{eq:mU}
+m(U_i)\le C,\qquad E(U_i)\le2E(F_i).
+\end{equation}
+Let $u_i=|U_i|^2$. If $P$ is a bounded function on $\R$ with values in a Hilbert space and with spectrum in $[-1,1]$, then
+\begin{equation}\label{eq:mod}
+\begin{gathered}
+|P(0)|^2+\int|P'|^2\varrho\dd v\le C\int|P|^2\varrho\dd v,\\
+\int|P(v+v')|^2\varrho(v)\dd v\le C(1+|v'|)^{2N+2}\int|P|^2\varrho\dd v .
+\end{gathered}
+\end{equation}
+The second estimate follows from $\varrho(v-v')\le C(1+|v'|)^{2N+2}\varrho(v)$. For the first write $P=P*\varphi$ with a Schwartz function $\varphi$, $\widehat\varphi=1$ on $[-1,1]$, and use the Cauchy--Schwarz inequality and the second estimate. We apply \eqref{eq:mod} for fixed $x$ to the components of $U_i$ as functions of $v$. They have their spectrum in $[-1,1]$, since $|w|\le\eps s^2$, and they are bounded by the argument after \eqref{eq:mass}. The empty word gives $|F_i|^2\le Cu_i$.
+
+By \eqref{eq:defectsym} the function $u_i$ is almost constant in the direction $e_i$, in the following sense:
+\begin{equation}\label{eq:div}
+\partial_iu_i=\mu\sum_{\ell=1}^n\partial_\ell H_{i\ell}+\beta_i\eps s^2J_i,\qquad|H_{i\ell}|\le2u_i,\quad|J_i|\le Cu_i,
+\end{equation}
+where, with $U_i^{\bj,v}$ for the components of $U_i$ with the word $\bj$ and the parameter $v$, and $\ell\bj$ for the word $\bj$ with the letter $\ell$ put in front,
+\[
+H_{i\ell}=-2\beta_i\re\sum_\bj\int\ang{U_i^{\ell\bj,v},U_i^{\bj,v}}\varrho(v)\dd v,\qquad J_i=\int\varrho(v)\,\partial_v\sum_\bj|U_i^{\bj,v}|^2\dd v .
+\]
+Indeed, for a pair of frequencies $z',z$ the derivative $\partial_i$ gives the factor $2\pi\iu\Delta z_i$. By \eqref{eq:defectsym} it is the sum of $-2\pi\iu\beta_i\sum_\ell(g_\ell+g_\ell')\Delta z_\ell$, which comes from $\mu\sum_\ell\partial_\ell H_{i\ell}$, and of $2\pi\iu\beta_i\Delta w$, which comes from $\beta_i\eps s^2J_i$. The bounds follow from the Cauchy--Schwarz inequality and \eqref{eq:mod}. The functions $u_i$, $H_{i\ell}$ and $J_i$ are integrable, and their spectrum lies in the unit ball. So they are smooth, and all their derivatives are bounded and integrable.
+
+\subsection{Evolution}
+Let $P_t=e^{t\Delta}$ be the heat semigroup with the kernel $\hk_t(x)=(4\pi t)^{-n/2}e^{-|x|^2/(4t)}$. We write
+\[
+u_i(t,\cdot)=P_tu_i,\qquad H_{i\ell}(t,\cdot)=P_tH_{i\ell}.
+\]
+In $|F_i|^2\le Cu_i$ and in convolutions such as $\Psi_t*u_i$ and $W_R*u_i$ the letter $u_i$ without the argument $t$ is the function $|U_i|^2=u_i(0,\cdot)$; in formulas at a point $(t,x)$, such as \eqref{eq:Phi}, it stands for $u_i(t,x)$. For $t>0$ we have $u_i(t,x)>0$, and \eqref{eq:div} holds for the evolutions. Let
+\begin{equation}\label{eq:Phi}
+\begin{gathered}
+\Phi=\prod_{i=1}^ru_i^a,\qquad S=\sum_{i=1}^ru_i,\qquad G^2=t\sum_{i=1}^r|\nabla\log u_i|^2,\\
+\cD=\int_0^\infty\!\!\int_{\R^n}\Phi\,G^2\dd x\,\frac{\dd t}t .
+\end{gathered}
+\end{equation}
+By \eqref{eq:scalar}, \eqref{eq:mU} and the contraction property of $P_t$ on $L^q$,
+\begin{equation}\label{eq:Sq}
+\int S(t,x)^q\dd x\le CKE\qquad(t\ge0),
+\end{equation}
+and the left side does not increase in $t$.
+
+\begin{lemma}\label{lem:var}
+Let $0<\gamma<1$. For $t_0\ge0$
+\begin{equation}\label{eq:var}
+\int_{t_0}^\infty\!\!\int S^q\Bigl(\frac{u_i}S\Bigr)^\gamma|\nabla\log u_i|^2\dd x\dd t\le C_\gamma\int S(t_0,x)^q\dd x .
+\end{equation}
+More generally, this holds with $X$ and $Y$ in place of $u_i$ and $S$ if $0<X\le Y$ are solutions of the heat equation on $(0,\infty)\times\R^n$ with bounded and integrable initial values.
+\end{lemma}
+\begin{proof}
+Let $\sFF(X,Y)=C_\gamma Y^q-X^\gamma Y^{q-\gamma}$ on $0<X\le Y$. Then
+\begin{gather*}
+\sFF_{XX}=\gamma(1-\gamma)X^{\gamma-2}Y^{q-\gamma},\qquad\sFF_{YY}\ge(q(q-1)C_\gamma-C)Y^{q-2},\\
+\sFF_{XY}^2/\sFF_{XX}\le CX^\gamma Y^{q-\gamma-2}\le CY^{q-2} .
+\end{gather*}
+So for large $C_\gamma$ the function $\sFF$ is convex, its Hessian is at least $\frac12\sFF_{XX}\dd X^2$, and $0\le\sFF\le C_\gamma Y^q$. Along the solutions
+\[
+(\partial_t-\Delta)\sFF(X,Y)\le-cX^{\gamma-2}Y^{q-\gamma}|\nabla X|^2=-cY^q\Bigl(\frac XY\Bigr)^\gamma|\nabla\log X|^2 .
+\]
+Let $\chi\in C_c^\infty(\R^n)$, $0\le\chi\le1$, $\chi=1$ near $0$, and $\chi_\rr(x)=\chi(x/\rr)$ for $\rr\ge1$. Multiply by $\chi_\rr$ and integrate over $(t_0,t_1)\times\R^n$ with $0<t_0<t_1$. Then $c\int_{t_0}^{t_1}\!\int\chi_\rr Y^q(X/Y)^\gamma|\nabla\log X|^2$ is at most
+\[
+\int\chi_\rr\,\sFF|_{t=t_0}\dd x+\int_{t_0}^{t_1}\!\!\int\sFF\,|\Delta\chi_\rr|\dd x\dd t\le C_\gamma\Bigl(1+C\,\frac{t_1-t_0}{\rr^2}\Bigr)\int Y(t_0,x)^q\dd x .
+\]
+Let $\rr\to\infty$ and then $t_1\to\infty$. For $t_0=0$ let $t_0$ tend to $0$, and use that $\int Y(t_0)^q\le\int Y(0)^q$.
+\end{proof}
+
+Let $a_-=\min_Ia>0$ and $\gamma=\frac12\min(a_-,1)$. Since $u_i\le S$, we have $\Phi\le S^q(u_i/S)^a\le S^q(u_i/S)^\gamma$ for each $i$. So \eqref{eq:var} and \eqref{eq:Sq} give
+\begin{equation}\label{eq:Dfinite}
+\cD\le CKE<\infty .
+\end{equation}
+
+\subsection{The stopping time}
+Let $0<\vartheta\le1$ and $t_*=\vartheta s^{-2}$. If a bounded function $f$ has its spectrum in $\{|\zeta|\ge x\}$, then $\norm{P_tf}_\infty\le Ce^{-ctx^2}\norm f_\infty$. For $tx^2\le1$ this is trivial. For $tx^2>1$ we can insert into the symbol $e^{-4\pi^2t|\zeta|^2}$ a smooth cutoff that vanishes for $|\zeta|\le x/2$, and after rescaling the kernel has $L^1$ norm $O(e^{-ctx^2})$. We apply this to $\ang{U_{i,\theta},U_{i,\theta'}}$, where $U_i=\sum_\theta U_{i,\theta}$ are the pieces of $U_i$. The spectrum of this function lies in $\{|\zeta|\ge s\,\dist(\theta,\theta')\}$ by (W3), with $\dist(\theta,\theta)=0$. By \eqref{eq:packing}, Schur's test and \eqref{eq:mU},
+\[
+\norm{S(t_*,\cdot)}_\infty\le C\sum_i\sum_{\theta,\theta'}e^{-c\vartheta\dist(\theta,\theta')^2}\norm{U_{i,\theta}}_\infty\norm{U_{i,\theta'}}_\infty\le C_\vartheta\sum_im(U_i)\le C_\vartheta .
+\]
+Since $\int S(t_*,x)\dd x\le2E$, it follows with \eqref{eq:var} that
+\begin{equation}\label{eq:stop}
+\int S(t_*,x)^q\dd x+\int_{t_*}^\infty\!\!\int\Phi\,G^2\dd x\,\frac{\dd t}t\le C_\vartheta E .
+\end{equation}
+
+\subsection{The energy inequality}
+\begin{lemma}\label{lem:energy}
+Suppose that $(r-1)p<2r$ for all $p\in I$. If $\mu$ and $\kappa/\mu$ are small, there are $c_1,c_2>0$ and $C$, depending only on $n$ and $I$, such that for $0<\vartheta\le1$
+\begin{equation}\label{eq:energy}
+\int\Phi(0,x)\dd x+c_2\cD\le C_\vartheta E+C\vartheta KE+C\sum_{j=r+1}^n\iint_{\cB_j\cap\{t\le t_*\}}\Phi\,G^2\dd x\,\frac{\dd t}t ,
+\end{equation}
+where $\cB_j=\{(t,x):\ \sqrt t\,|\partial_j\log u_i(t,x)|\ge c_1G(t,x)\ \text{for all }i=1,\dots,r\}$.
+\end{lemma}
+\begin{proof}
+Let $0<\eta\le\frac1{8rn}$ and $\widetilde\Phi=\Phi\bigl(1-\eta\sum_{i,\ell}(H_{i\ell}/u_i)^2\bigr)$. By \eqref{eq:div}, $\frac12\Phi\le\widetilde\Phi\le\Phi$.
+
+\emph{The Hessian.} Consider $\widetilde\Phi$ as a function of the variables $(u_i,H_{i\ell})$. For a direction $e_j$ of $\R^n$ let $X_i=\partial_j\log u_i$ and $Y_{i\ell}=\partial_jH_{i\ell}/u_i$, and let $\Xi_j$ be the value of the Hessian of $\widetilde\Phi$ on the vector $(\partial_ju_i,\partial_jH_{i\ell})$. Then
+\begin{equation}\label{eq:hess}
+\frac{\Xi_j}\Phi\le a^2\Bigl(\sum_iX_i\Bigr)^2-a\sum_iX_i^2-\eta\sum_{i,\ell}Y_{i\ell}^2+C\eta\sum_iX_i^2 .
+\end{equation}
+The first two terms come from $\Phi$. In the correction the second derivative of $(H_{i\ell}/u_i)^2$ is $2Y_{i\ell}^2$ plus terms that are bounded by $C|X_i|(|X_i|+|Y_{i\ell}|)$, as $|H_{i\ell}/u_i|\le2$, and the terms with derivatives of $\Phi$ are of the same kind.
+
+There is $c_0>0$ with $(r-1)a\le1-c_0$ for $p\in I$. Fix an index $i_0$. Then $(\sum_{i\ne i_0}X_i)^2\le(r-1)\sum_{i\ne i_0}X_i^2$ gives
+\begin{equation}\label{eq:omit}
+a^2\Bigl(\sum_iX_i\Bigr)^2-a\sum_iX_i^2\le-c\sum_iX_i^2+CX_{i_0}^2 .
+\end{equation}
+
+\emph{Directions $j\le r$.} Take $i_0=j$. By \eqref{eq:div}, $X_j^2\le C\mu^2\sum_\ell|\nabla H_{j\ell}|^2/u_j^2+C\eps^2s^4$.
+
+\emph{Directions $j>r$.} If $\sqrt t\,|X_{i_0}|<c_1G$ for some $i_0$, then the last term of \eqref{eq:omit} is at most $Cc_1^2G^2/t$. Otherwise $(t,x)\in\cB_j$, and we use that $\sum_iX_i^2\le G^2/t$.
+
+Now add over $j=1,\dots,n$, and note that $\sum_j\sum_iX_i^2=G^2/t$. We choose first $\eta$ small, so that the last term in \eqref{eq:hess} is absorbed; then $\mu$ with $C\mu^2\le\frac\eta2$, so that the terms $C\mu^2|\nabla H_{j\ell}|^2/u_j^2$ are absorbed by $-\eta\sum Y_{i\ell}^2$; and then $c_1$ small. We obtain
+\[
+\sum_{j=1}^n\Xi_j\le\Phi\Bigl(-c\,\frac{G^2}t+C\eps^2s^4+C\,\frac{G^2}t\sum_{j=r+1}^n\one_{\cB_j}\Bigr).
+\]
+
+\emph{Integration.} We have $(\partial_t-\Delta)\widetilde\Phi=-\sum_j\Xi_j$. Multiply by the cutoff $\chi_\rr$ from the proof of Lemma~\ref{lem:var} and integrate over $t_0<t<t_*$, where $t_0>0$. The term with $\Delta\chi_\rr$ is at most $C\rr^{-2}t_*\int S(0)^q$ and tends to $0$ for $\rr\to\infty$. The other terms converge by \eqref{eq:Dfinite} and, for the term with $\eps^2s^4$, by \eqref{eq:Sq}. With $\frac12\Phi\le\widetilde\Phi\le\Phi$ and $\Phi\le S^q$ we get
+\begin{multline*}
+\tfrac12\int\Phi(t_0)\dd x+c\int_{t_0}^{t_*}\!\!\int\Phi\,G^2\dd x\,\frac{\dd t}t\\
+\le\int S(t_*)^q\dd x+C\eps^2s^4\int_0^{t_*}\!\!\int\Phi\dd x\dd t+C\sum_{j=r+1}^n\iint_{\cB_j\cap\{t\le t_*\}}\Phi\,G^2\dd x\,\frac{\dd t}t .
+\end{multline*}
+The second term on the right is at most $Cs^4t_*KE\le C\vartheta KE$ by \eqref{eq:Sq}. Let $t_0\to0$ and use Fatou's lemma for the first integral on the left. The first term on the right and the part $t\ge t_*$ of $\cD$ are estimated by \eqref{eq:stop}.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:rec}(b)]
+For $r=n$ the condition $(r-1)p<2r$ is $p<\frac{2n}{n-1}$, and the sum over $j$ in \eqref{eq:energy} is empty. Since $|F_i|^2\le Cu_i$, we get $\int\prod_i|F_i|^{p/n}\le C\int\Phi(0)\le C_\vartheta E+C\vartheta KE$. This was proved for a small $\kappa$ that depends on $n$ and $I$ only, and for $\eps=\lambda=1$. Choose $\vartheta$ with $C\vartheta\le\tau$.
+\end{proof}
+
+From here to the end of Section~\ref{sec:raise} let $r<n$ and $(r-1)p<2r$ for $p\in I$.
+
+\section{Detection of a new frequency}\label{sec:detect}
+
+For a function $\Psi$ on $\R^n$ let $\Psi_t(y)=t^{-n/2}\Psi(y/\sqrt t)$.
+
+\begin{lemma}\label{lem:detect}
+Let $r+1\le j\le n$, $c_1>0$ and $\eps_0>0$. There are a finite set $\cM$ of Schwartz functions $\Psi$ with $\supp\widehat\Psi\subset\{|\xi|\le C,\ |\xi_j|\ge c\}$ and constants $C,c,N_1>0$, which depend only on $n,I,c_1,\eps_0$, with the following property for every $p\in I$. Let $u_1,\dots,u_r\ge0$ be bounded and integrable functions on $\R^n$, none of them zero almost everywhere. Let $u_i(t,\cdot)=P_tu_i$, define $\Phi,G,\cD$ by \eqref{eq:Phi} and $\cB_j$ as in Lemma~\ref{lem:energy}, and suppose that $\cD<\infty$. Then there is a set $\cE\subset\cB_j$ with $\iint_\cE\Phi\,G^2\dd x\frac{\dd t}t\le\eps_0\cD$ such that at every point $(t,x)\in\cB_j\setminus\cE$ with $G(t,x)>0$
+\begin{align}
+&u_i(2^kt,x)\le C2^{N_1k}u_i(t,x)\quad\text{for all }k\ge1,\ 1\le i\le r,\label{eq:growth}\\
+&|\Psi_t*u_i(x)|\ge c\,u_i(t,x)\,G(t,x)\quad\text{for some }i\text{ and some }\Psi\in\cM.\label{eq:det}
+\end{align}
+\end{lemma}
+
+The proof follows Wang \cite[Lemma~3.1]{Wan26}, who refers to Yang \cite[Proposition~6.11]{Yan26}. In this proof all constants depend only on $n,I,c_1,\eps_0$. The number $a=\frac p{2r}$ varies in a compact interval $[a_-,a_+]\subset(0,\infty)$. Let
+\[
+\sd=\Phi\sum_i|\nabla\log u_i|^2=\frac{\Phi\,G^2}t,\qquad\cD=\int_0^\infty\!\!\int\sd\dd x\dd t ,
+\]
+and let $\cV=\sqrt\Phi\,\bigl(1,(u_i^{\iu\varsigma})_{1\le i\le r,\,0\le\varsigma\le1}\bigr)$, a function with values in $\CC\oplus L^2([0,1];\CC^r)$. Then
+\begin{equation}\label{eq:Vgrad}
+|\nabla\cV|^2\le C\sd,\qquad|(\partial_t-\Delta)\Phi|\le C\sd,\qquad|\cV|^2=(r+1)\Phi .
+\end{equation}
+Since $\hk_{2^kt}\ge2^{-nk/2}\hk_t$, we have
+\begin{equation}\label{eq:lower}
+u_i(2^kt,x)\ge2^{-nk/2}u_i(t,x)\qquad(k\ge0).
+\end{equation}
+
+\subsection{Increments in time}\label{subsec:step1}
+We show that for $t>0$
+\begin{equation}\label{eq:timeinc}
+\norm{\cV(2t)-\cV(t)}_2^2\le C\,\Upsilon(t),\qquad\Upsilon(t)=t\int\sd(t,x)\dd x+\int_{t/2}^{4t}\!\int\sd\dd x\dd t' .
+\end{equation}
+
+\emph{The function $\sqrt\Phi$.} In this subsection $\tau$ and $\tau'$ denote times. Let $0<\tau\le3t$ and $f=\sqrt{\Phi(t,\cdot)}$. By the triangle inequality in $L^2(\hk_\tau(y)\dd y)$ we have $|\sqrt{P_\tau(f^2)}-f|^2(x)\le\int\hk_\tau(y)|f(x-y)-f(x)|^2\dd y$, and so
+\[
+\norm{\sqrt{P_\tau(f^2)}-f}_2^2\le\int\hk_\tau(y)|y|^2\dd y\,\norm{\nabla f}_2^2\le C\tau\norm{\nabla f}_2^2\le C\,\Upsilon(t).
+\]
+The function $\psi(\tau)=\Phi(t+\tau)-P_\tau\Phi(t)$ solves $(\partial_\tau-\Delta)\psi=\psi_1$ with $|\psi_1(\tau)|\le C\sd(t+\tau)$ and $\psi(0)=0$. We claim that
+\begin{equation}\label{eq:duhamel}
+\norm{\Phi(t+\tau)-P_\tau\Phi(t)}_1\le C\int_t^{4t}\!\int\sd\dd x\dd t'\le C\,\Upsilon(t).
+\end{equation}
+For $\epsilon>0$ the function $\phi(\varsigma)=(\varsigma^2+\epsilon^2)^{1/2}-\epsilon$ on $\R$ is convex, $|\phi'|\le1$ and $0\le\phi(\varsigma)\le|\varsigma|$. So $(\partial_\tau-\Delta)\phi(\psi)\le|\psi_1|$. Integrate this against the cutoff $\chi_\rr$ of Lemma~\ref{lem:var} over $(0,\tau)\times\R^n$. The error is at most $C\rr^{-2}\int_0^\tau\!\int|\psi|$, and $\int|\psi(\tau')|\dd x\le\int\Phi(t+\tau')\dd x+\int\Phi(t)\dd x$ is bounded because $\Phi\le S^q$. Let $\rr\to\infty$ and then $\epsilon\to0$.
+
+Since $(\sqrt x-\sqrt y)^2\le|x-y|$ for $x,y\ge0$, we conclude that
+\begin{equation}\label{eq:sqrtPhi}
+\norm{\sqrt{\Phi(t+\tau)}-\sqrt{\Phi(t)}}_2^2\le C\,\Upsilon(t)\qquad(0<\tau\le3t).
+\end{equation}
+
+\emph{Points with $\Phi(4t,x)>4\Phi(t,x)$.} At these points $\Phi(t)\le|\sqrt{\Phi(4t)}-\sqrt{\Phi(t)}|^2$, and
+\[
+|\cV(2t)-\cV(t)|^2\le C(\Phi(2t)+\Phi(t))\le C|\sqrt{\Phi(2t)}-\sqrt{\Phi(t)}|^2+C|\sqrt{\Phi(4t)}-\sqrt{\Phi(t)}|^2 .
+\]
+The integral over these $x$ is at most $C\,\Upsilon(t)$ by \eqref{eq:sqrtPhi}.
+
+\emph{Points with $\Phi(4t,x)\le4\Phi(t,x)$.} By \eqref{eq:lower} we get $u_i(4t,x)\le4^{1/a}2^{n(r-1)}u_i(t,x)\le Cu_i(t,x)$ for all $i$. We show that $u_i(t',y)$ is comparable to $u_i(t,x)$ for
+\[
+(t',y)\in\cQ=\{\tfrac34t\le t'\le2t,\ |x-y|\le\sqrt t\}.
+\]
+The upper bound follows from $\hk_{t'}(y-z)\le C\hk_{4t}(x-z)$. For the lower bound, the part of the integral $u_i(t,x)=\int\hk_t(x-z)u_i(z)\dd z$ over $|z-x|>C'\sqrt t$ is at most $Ce^{-cC'^2}u_i(4t,x)\le\frac12u_i(t,x)$ for a large constant $C'$, and on the rest $\hk_{t'}(y-z)\ge c\,\hk_t(x-z)$. The interior estimate for the solution $\nabla u_i$ of the heat equation gives $|\Delta u_i(t',x)|^2\le Ct^{-1}\avg_\cQ|\nabla u_i|^2$ for $t\le t'\le2t$. Hence
+\[
+|\log u_i(2t,x)-\log u_i(t,x)|^2\le\Bigl(\int_t^{2t}\frac{|\Delta u_i(t',x)|}{u_i(t',x)}\dd t'\Bigr)^2\le Ct\,\avg_\cQ|\nabla\log u_i|^2 ,
+\]
+and, as $\Phi$ is comparable to $\Phi(t,x)$ on $\cQ$,
+\[
+|\cV(2t,x)-\cV(t,x)|^2\le C\Phi(t,x)\sum_i|\log u_i(2t,x)-\log u_i(t,x)|^2\le Ct\,\avg_\cQ\sd .
+\]
+The integral of the right side over $x$ is at most $C\int_{3t/4}^{2t}\int\sd\dd x\dd t'$. This proves \eqref{eq:timeinc}.
+
+\subsection{Increments in space}\label{subsec:step2}
+Let $R_1\ge1$ be dyadic, $|y|\le R_1$ and $t'\in\{t,\frac t2\}$. Then
+\begin{equation}\label{eq:spaceinc}
+\int_0^\infty\!\!\int|\cV(t',x+\sqrt t\,y)-\cV(t,x)|^2\dd x\,\frac{\dd t}t\le C\log^2(2R_1)\,\cD .
+\end{equation}
+To see this, go from the time $t'$ up to $R_1^2t$ by $O(\log2R_1)$ doublings. At the time $R_1^2t$ translate, where
+\[
+\norm{\cV(R_1^2t,\cdot+\sqrt t\,y)-\cV(R_1^2t,\cdot)}_2^2\le R_1^2t\,\norm{\nabla\cV(R_1^2t)}_2^2\le C\,R_1^2t\int\sd(R_1^2t,x)\dd x .
+\]
+Then go down to the time $t$. The norm of $L^2(\dd x\frac{\dd t}t)$ is invariant under dilations of $t$, and $\int_0^\infty\Upsilon(t)\frac{\dd t}t\le C\cD$. So each step costs at most $C\cD^{1/2}$ in this norm, and the triangle inequality gives \eqref{eq:spaceinc}. In the same way
+\begin{equation}\label{eq:timek}
+\int_0^\infty\!\!\int|\cV(2^kt,x)-\cV(t,x)|^2\dd x\,\frac{\dd t}t\le Ck^2\cD\qquad(k\ge1).
+\end{equation}
+
+Average \eqref{eq:spaceinc} over $|y|\le R_1$ and over the segment $y=\varsigma e_j$, $|\varsigma|\le R_1$, and use Chebyshev's inequality with respect to the measure $\Phi\,G^2\dd x\frac{\dd t}t$. Since $\sum_{k\ge0}(k+1)^{-2}<\infty$, there is a constant $C$, which we fix, such that outside a set of measure at most $\frac12\eps_0\cD$ we have for all dyadic $R_1\ge1$
+\begin{multline}\label{eq:incr}
+\avg_{|y|\le R_1}|\cV(\tfrac t2,x+\sqrt t\,y)-\cV(t,x)|^2+\avg_{|\varsigma|\le R_1}|\cV(t,x+\sqrt t\,\varsigma e_j)-\cV(t,x)|^2\\
+\le C\,\Phi(t,x)\,G(t,x)^2\log^4(2R_1).
+\end{multline}
+
+\subsection{The growth bound}\label{subsec:step3}
+Fix $(t,x)$, and let $\mathbf E$ be the expectation for the probability measure proportional to $\hk_t(x-z)u_i(z)\dd z$. Then
+\[
+|\nabla\log u_i(t,x)|^2\le\mathbf E\,\frac{|x-z|^2}{4t^2},\qquad\frac{u_i(2t,x)}{u_i(t,x)}=2^{-n/2}\,\mathbf E\,e^{|x-z|^2/(8t)} ,
+\]
+and Jensen's inequality gives
+\begin{equation}\label{eq:jensen}
+t|\nabla\log u_i(t,x)|^2\le2\log\Bigl(2^{n/2}\,\frac{u_i(2t,x)}{u_i(t,x)}\Bigr).
+\end{equation}
+Let $N_1=\frac1{a_-}+\frac{n(r-1)}2$ and let $C_1\ge1$ be large. Suppose that $u_i(2^kt,x)>C_12^{N_1k}u_i(t,x)$ for some $i$ and some $k\ge1$. By \eqref{eq:lower} for the other factors,
+\[
+\sq_k:=\frac{\Phi(2^kt,x)}{\Phi(t,x)}\ge\bigl(C_12^{N_1k}\bigr)^a2^{-nk(r-1)a/2}\ge C_1^{a_-}2^k .
+\]
+For every $l$ we have $u_l(2t)\le2^{n(k-1)/2}u_l(2^kt)$ and $u_l(2^kt)/u_l(t)\le\sq_k^{1/a}2^{nk(r-1)/2}$ by \eqref{eq:lower}. So \eqref{eq:jensen} gives $G^2\le C(k+\log\sq_k)\le C\sq_k^{1/2}$. As $\sq_k\ge2$, it follows that
+\[
+\Phi\,G^2\le C\sq_k^{-1/2}\,\Phi(2^kt,x)\le C(C_1^{a_-}2^k)^{-1/2}\bigl|\sqrt{\Phi(2^kt,x)}-\sqrt{\Phi(t,x)}\bigr|^2 .
+\]
+By \eqref{eq:timek} the measure of the set of these points is at most $CC_1^{-a_-/2}\sum_k2^{-k/2}k^2\cD\le\frac12\eps_0\cD$ if $C_1$ is large. We fix this $C_1$. At all other points \eqref{eq:growth} holds with $C=C_1$, and then $G\le C$ by \eqref{eq:jensen}.
+
+\subsection{Compactness}\label{subsec:step4}
+Let $\cE$ be the set of the points of $\cB_j$ at which \eqref{eq:incr} fails for some $R_1$ or \eqref{eq:growth} fails for $C=C_1$. Its measure is at most $\eps_0\cD$. Let $\Psi_1,\Psi_2,\dots$ be Schwartz functions with $\widehat{\Psi_l}\in C_c^\infty(\{\xi_j\ne0\})$, such that the functions $\widehat{\Psi_l}$ are dense in $C_c^\infty(\{\xi_j\ne0\})$, in the sense that every element of this space is the limit in $C^\infty$ of a sequence of functions $\widehat{\Psi_l}$ with supports in one compact subset of $\{\xi_j\ne0\}$. We claim that for some $k$ the statement \eqref{eq:det} holds with $\cM=\{\Psi_1,\dots,\Psi_k\}$ and $c=\frac1k$ for all $p\in I$ and all functions $u_1,\dots,u_r$. This proves the lemma.
+
+Suppose that the claim is false. Then for every $k$ there are $p_k\in I$, functions $u_1,\dots,u_r$ and a point $(t,x)\in\cB_j\setminus\cE$ with $G(t,x)>0$, all depending on $k$, such that
+\begin{equation}\label{eq:contra}
+|(\Psi_l)_t*u_i(x)|<\tfrac1k\,u_i(t,x)\,G(t,x)\qquad\text{for all }i\text{ and all }l\le k .
+\end{equation}
+By a translation, a parabolic scaling and multiplication of the functions $u_i$ by constants we can achieve $(t,x)=(1,0)$ and $u_i(1,0)=1$ for all $i$. All the properties used here are invariant. (If the $u_i$ are multiplied by constants, then $\Phi$ and all $|\cV(t,x)-\cV(t',x')|^2$ are multiplied by the same constant.) Let $a=\frac{p_k}{2r}$, $G=G(1,0)\in(0,C]$ and
+\[
+X_i(y)=\log u_i(\tfrac12,y),\qquad f_i(y)=\frac{e^{X_i(y)}-1}G .
+\]
+
+\emph{Bounds for $f_i$.} Put $\sbb=\frac a2\sum_lX_l$. At the point $(1,0)$ we have $\Phi=1$, and
+\begin{equation}\label{eq:below}
+|\cV(\tfrac12,y)-\cV(1,0)|^2=|e^\sbb-1|^2+\sum_i\int_0^1|e^{\sbb+\iu\varsigma X_i}-1|^2\dd\varsigma\ge c\min\Bigl(1,\sum_iX_i(y)^2\Bigr)
+\end{equation}
+with a constant $c$ that depends only on $r$. Indeed $|e^{\sbb+\iu x}-1|^2=(e^\sbb-1)^2+4e^\sbb\sin^2\frac x2$ for real $x$. If $e^\sbb<\frac12$, the first term is at least $\frac14$. If $e^\sbb\ge\frac12$, use the second term. Moreover, let $\bar k\ge1$ be the smallest integer with $2^{\bar k}\ge1+|y|^2$. Then $\hk_{1/2}(y-z)\le C2^{n\bar k/2}\hk_{2^{\bar k}}(z)$ for all $z$. So \eqref{eq:growth} gives $e^{X_i(y)}=u_i(\frac12,y)\le C(1+|y|)^C$. Since $|e^X-1|\le C(1+e^X)\min(1,|X|)$, we get from \eqref{eq:below} and \eqref{eq:incr}
+\[
+\int_{|y|\le R_1}|f_i(y)|^2\dd y\le CR_1^{\,C}\qquad\text{for all dyadic }R_1\ge1,
+\]
+with constants that do not depend on the index $k$ of the sequence.
+
+\emph{Limits.} Pass to a subsequence such that $p_k$ converges, and with it $a\to a_\infty\ge a_-$, such that $G\to G_0\in[0,C]$, and such that $f_i\to f_i^\infty$ weakly in $L^2$ on every ball. Let $\widehat\Psi\in C_c^\infty(\{\xi_j\ne0\})$, and let $\widetilde\Psi$ be the function with the Fourier transform $\widehat\Psi(\xi)e^{2\pi^2|\xi|^2}$, so that $\Psi=\widetilde\Psi*\hk_{1/2}$. As $\int\widetilde\Psi=\widehat\Psi(0)=0$,
+\[
+\Psi*u_i(0)=\int\widetilde\Psi(-y)\,u_i(\tfrac12,y)\dd y=G\int\widetilde\Psi(-y)\,f_i(y)\dd y .
+\]
+We use this for $\Psi=\Psi_l$. By \eqref{eq:contra}, the rapid decay of $\widetilde\Psi_l$ and the polynomial bounds, $\int\widetilde\Psi_l(-y)f_i^\infty(y)\dd y=0$ for every $l$. By density $\int\widetilde\Psi(-y)f_i^\infty(y)\dd y=0$ for all $\Psi$ as above. So the spectrum of the tempered distribution $f_i^\infty$ is contained in the hyperplane $\{\xi_j=0\}$.
+
+Let $\bar f_i=\hk_{1/2}*f_i^\infty$. It is the limit, locally uniformly with all derivatives, of $\hk_{1/2}*f_i=(u_i(1,\cdot)-1)/G$. Therefore $\bar f_i(0)=0$, and by the definition of $\cB_j$
+\[
+|\partial_j\bar f_i(0)|\ge c_1\qquad\text{for \emph{every} }i .
+\]
+Moreover $\bar f_i$ has polynomial growth, and its Fourier transform is a distribution of finite order that is supported in $\{\xi_j=0\}$. So it is annihilated by $\xi_j^{k'}$ for some $k'$, that is $\partial_j^{k'}\bar f_i=0$, and $\varsigma\mapsto\bar f_i(\varsigma e_j)$ is a polynomial. It is not constant.
+
+\emph{Contradiction.} We have $u_i(1,\varsigma e_j)=1+G\,(\bar f_i(\varsigma e_j)+o(1))$, locally uniformly in $\varsigma$. Consider the second average in \eqref{eq:incr} at the point $(1,0)$ for a fixed $R_1$.
+
+If $G_0=0$, divide \eqref{eq:incr} by $G^2$ and pass to the limit. By the lower bound in \eqref{eq:below}, now for the points $(1,\varsigma e_j)$, we get $\avg_{|\varsigma|\le R_1}\sum_i\bar f_i(\varsigma e_j)^2\le C\log^4(2R_1)$ with $C$ independent of $R_1$. This is false for large $R_1$, since the functions $\bar f_i(\varsigma e_j)$ are nonconstant polynomials in $\varsigma$.
+
+If $G_0>0$, then $\sff_i(\varsigma)=1+G_0\bar f_i(\varsigma e_j)$ is the limit of $u_i(1,\varsigma e_j)$. So $\sff_i$ is a nonnegative and nonconstant polynomial for \emph{every} $i$. The first component $\sqrt\Phi$ of $\cV$ converges on the line to $\prod_i\sff_i^{a_\infty/2}$, locally uniformly, because $(x,a)\mapsto x^{a/2}$ is continuous on $[0,\infty)\times[a_-,a_+]$. So \eqref{eq:incr} gives in the limit
+\[
+\avg_{|\varsigma|\le R_1}\Bigl(\prod_i\sff_i(\varsigma)^{a_\infty/2}-1\Bigr)^2\le C\log^4(2R_1)\qquad\text{for all }R_1 .
+\]
+This is false, because the product grows like a positive power of $|\varsigma|$. This contradiction proves Lemma~\ref{lem:detect}.\qed
+
+\subsection{Reduction to a sum over scales}\label{subsec:target}
+We return to our system of rank $r$. Let $C$, $c_1$ and $c_2$ be the constants of Lemma~\ref{lem:energy}. By \eqref{eq:Dfinite} we can apply Lemma~\ref{lem:detect} for $j=r+1,\dots,n$ with this $c_1$ and with $\eps_0=c_2/(2nC)$; in \eqref{eq:growth} we take the largest of the constants for these $j$. The exceptional sets $\cE$ are then absorbed by $c_2\cD$ in \eqref{eq:energy}. Let $0<\nu_0<\frac1r$. On the set where $u_l<\nu_0S$ for some $l$ we have
+\[
+\Phi\le\nu_0^{a-\gamma}S^q\Bigl(\frac{u_i}S\Bigr)^\gamma\qquad\text{for every }i,\qquad\gamma=\tfrac12\min(a_-,1).
+\]
+For $i\ne l$ this follows from $\Phi\le S^q(u_l/S)^a(u_i/S)^a$, for $i=l$ from $\Phi\le S^q(u_l/S)^a$. So by \eqref{eq:var} and \eqref{eq:Sq} this set contributes at most $C\nu_0^\gamma KE$ to the right side of \eqref{eq:energy}. Let
+\begin{equation}\label{eq:good}
+\cX_t=\{x:\ u_i(t,x)\ge\nu_0S(t,x)\text{ and \eqref{eq:growth} holds at }(t,x)\text{ for all }i\} .
+\end{equation}
+On the remaining part of $\cB_j$, where we may assume $G>0$, we have $x\in\cX_t$, and \eqref{eq:det} gives $\Phi\,G^2\le C_{\nu_0}S^{q-2}\sum_{i,\Psi}|\Psi_t*u_i|^2$. Write $t=R^{-2}$, $R=\varkappa2^{-k}$ with $k\in\Z$ and $\varkappa\in[1,2)$. Then $\frac{\dd t}t$ becomes $\frac{2\dd\varkappa}\varkappa$ together with the sum over $k$, and $t\le t_*$ implies $R\ge s$. So
+\begin{multline}\label{eq:afterdet}
+\int\Phi(0,x)\dd x\le C_\vartheta E+C(\vartheta+\nu_0^\gamma)KE\\
++C_{\nu_0}\sup_{1\le\varkappa<2}\ \sum_{i,\Psi}\ \sum_{k:\,R_k\ge s}\int_{\cX_{t_k}}S^{q-2}|\Psi_{t_k}*u_i|^2\dd x,\qquad R_k=\varkappa2^{-k},\ t_k=R_k^{-2} .
+\end{multline}
+Here $S=S(t_k,x)$. In Sections~\ref{sec:windows} to~\ref{sec:raise} we prove the following: for each $i$, each $\Psi$ in the finite sets $\cM$ for $j=r+1,\dots,n$, and each $\tau'\in(0,1]$, uniformly in $\varkappa\in[1,2)$,
+\begin{equation}\label{eq:target}
+\sum_{k:\,R_k\ge s}\int_{\cX_{t_k}}S^{q-2}|\Psi_{t_k}*u_i|^2\dd x\le\bigl(\tau'K+C_{\nu_0,\tau'}M_{r+1}\bigr)E,\qquad M_{r+1}=M_{r+1}(\kappa_{r+1},\eps_{r+1},\lambda_{r+1}).
+\end{equation}
+Since $\int\prod_i|F_i|^{p/r}\le C\int\Phi(0)$, this implies \eqref{eq:rec}: choose first $\vartheta$, then $\nu_0$, then $\tau'$ small.
+
+\section{Windows and layers of mass}\label{sec:windows}
+
+We fix $i$, $\Psi$ and $\varkappa$. We write $R$ and $t=R^{-2}$ for $R_k$ and $t_k$ if the scale is fixed; $k$ is called the \emph{depth}. We decompose $\widehat\Psi$ by a smooth partition of unity into boundedly many pieces and treat them separately. So we may assume that $\widehat\Psi$ is supported in a small ball $\cU$ with
+\begin{equation}\label{eq:cone}
+|\zeta|\le C,\qquad|\zeta_V|\ge c_3,\qquad\zeta\cdot B\zeta'\ge c_3\qquad(\zeta,\zeta'\in\cU)
+\end{equation}
+for a constant $c_3>0$. This is possible because $|\zeta_j|\ge c$ on $\supp\widehat\Psi$, $B_V\ge\frac12I$, $\norm{B_V}\le2$ and $\norm{B_W}\le\kappa_r$ is small. The spectrum of $\Psi_t$ lies in $R\,\cU$. If $\Psi_t*u_i\ne0$, then there are frequencies $z,z'$ in one component of $U_i$ with $|z-z'|\ge cR$. So we may assume that
+\begin{equation}\label{eq:scales}
+s\le R\le C\kappa_r\le1,
+\end{equation}
+and only finitely many depths occur.
+
+\subsection{Windows}
+Let $\delta>0$ be a small constant; it is chosen in Section~\ref{sec:raise}. (From here on $\delta$ always has this meaning. The parameter $\delta$ of the introduction is $\rho^2$; it does not occur any more, and no constant depends on it.) We assume $\lambda_r\le\delta$. The constants in this section and in Sections~\ref{sec:weighted} and~\ref{sec:retained} may depend on $\delta$; where a constant must not depend on $\delta$ we say so. Let $\chi\in C_c^\infty((-1,1)^n)$ be nonnegative with $\sum_{k\in\Z^n}\chi(y-k)=1$. For $h,\sa\in\delta R\Z^n$ put
+\[
+U_h=\chi\Bigl(\frac{g(D)-h}{\delta R}\Bigr)U_i,\qquad U_{h,\sa}=\chi\Bigl(\frac{D-\sa}{\delta R}\Bigr)U_h,\qquad U_h^\sh=(U_{h,\sa})_{\sa\in\delta R\Z^n},
+\]
+and for $\iota\in\delta R\Z^n$ let $(U_h^\sh)^\iota=(U_{h,\sa-\iota})_\sa$ be the shifted sequence. So the \emph{windows} $h$ refer to the labels $g$ only. The localisation in $z$ is an additional coordinate of the Hilbert space.
+
+Let $U_{i,\theta}$ be the pieces of $U_i$ and $g_\theta$ the vectors in (W2) for the wave $U_i$. Put $\Theta_h=\{\theta:|g_\theta-h|_\infty\le2\delta R\}$ and
+\[
+m_h=\sum_{\theta\in\Theta_h}\nst{U_{i,\theta}}^2,\qquad E_h=\sum_{\theta\in\Theta_h}\norm{U_{i,\theta}}_2^2 .
+\]
+By (W2) and $\lambda_rs\le\delta R$ only the pieces with $\theta\in\Theta_h$ contribute to $U_h$. Each $\theta$ lies in at most $5^n$ of the sets $\Theta_h$, so
+\begin{equation}\label{eq:summh}
+\sum_hm_h\le C,\qquad\sum_hE_h\le CE .
+\end{equation}
+By Lemma~\ref{lem:mult}(b) for the function $\chi((g-h)/(\delta R))$ and Lemma~\ref{lem:mult}(c) with $\nn=n$, $b=\delta R$, applied for every fixed $v$, the function $U_h^\sh$ is a wave of index $i$ with mass at most $Cm_h$ and energy at most $CE_h$. So \eqref{eq:scalar} gives
+\begin{equation}\label{eq:hp}
+\int|U_h^\sh|^p\dd x\le CKm_h^{q-1}E_h .
+\end{equation}
+
+Let $W_R(y)=R^n(1+R|y|)^{-N_2}$ with $N_2>n+2N_1$. Then
+\begin{equation}\label{eq:local}
+\sum_h|U_h^\sh|^2\le CW_R*u_i\ \text{ on }\R^n,\qquad W_R*u_i\le Cu_i(t,\cdot)\ \text{ on }\cX_t .
+\end{equation}
+For the first inequality note that $g^\omega(z)=Bz+g_0^\omega$ in one component. So for given $\omega$ and $\sa$ only boundedly many $h$ give $U_{h,\sa}^\omega\ne0$, and the symbols of $U_{h,\sa}$ are smooth bumps at scale $\delta R$ around $\sa$. Now use Lemma~\ref{lem:mult}(c). For the second inequality we use $W_R\le C\sum_{k'\ge0}2^{-k'(N_2-n)/2}\hk_{2^{k'}t}$ and the growth bound \eqref{eq:growth} on $\cX_t$.
+
+We expand $|U_i|^2$ in the functions $U_{h,\sa}$. A product $\ang{U_{h,\sa},U_{l,\sa'}}$ is annihilated by the convolution with $\Psi_t$ unless $\sa-\sa'$ has distance at most $C\delta R$ from $R\,\cU$. Hence
+\begin{equation}\label{eq:pairs}
+\Psi_t*u_i=\sum_{(h,l)}\sum_\iota\Psi_t*\ang{U_h^\sh,(U_l^\sh)^\iota},
+\end{equation}
+where $\iota$ runs through boundedly many points of $\delta R\Z^n$, and $(h,l)$ through the pairs of windows for which there are $\omega$ and frequencies $z$ of $U_h^\omega$ and $z'$ of $U_l^\omega$ with $z-z'\in R\,\cU$. We omit pairs with $m_h=0$ or $m_l=0$. For the pairs in \eqref{eq:pairs} we have $g^\omega(z)-g^\omega(z')=B(z-z')\in R\,B\,\cU$. So each window belongs to boundedly many pairs of its depth, and by \eqref{eq:cone}
+\begin{equation}\label{eq:sep}
+|h-l|\le C_4R,\qquad\zeta\cdot(h-l)\ge\tfrac34c_3R\quad\text{for all }\zeta\in\cU,
+\end{equation}
+if $\delta$ is small. Here $C_4$ does not depend on $\delta$.
+
+\subsection{Two measures on one tree}
+On the space $\R^n$ of labels consider the two measures
+\[
+\fm=\sum_\theta\nst{U_{i,\theta}}^2\,\delta_{g_\theta},\qquad\fe=\sum_\theta\norm{U_{i,\theta}}_2^2\,\delta_{g_\theta} ,
+\]
+where $\delta_{g_\theta}$ is the unit mass at $g_\theta$. Then $\fm(\R^n)\le C$ and $\fe(\R^n)\le2E$.
+
+\emph{Grids.} Let $L_0$ be a large and $L_1$ a small power of $2$, and let $\delta$ be small compared with $L_1$. In each coordinate we use five nested grids of half-open intervals, with the end points
+\[
+\rr_0(2^{-k'}\Z+\tfrac j5),\qquad k'\ge0,\quad 0\le j\le4,
+\]
+where $\rr_0\in\varkappa2^\Z$ is larger than all side lengths that we need. Since $2^{k'}$ is invertible modulo $5$, at each scale $\rr_02^{-k'}$ the end points of the five grids lie at $0,\frac15,\dots,\frac45$ modulo $1$, in units of this scale. So an interval that is shorter than $\frac15$ of a cell contains end points of at most one of the five grids. Consider a pair $(h,l)$ of depth $k$ and one coordinate. There are three conditions: the labels $g_\theta$, $\theta\in\Theta_h$, lie in one cell of length $L_1R$ of the grid; those with $\theta\in\Theta_l$ lie in one cell of length $L_1R$ of the grid; and all of them lie in one cell of length $L_0R$ of the grid. If $L_0$ is large and $\delta/L_1$ is small, then by \eqref{eq:sep} each condition excludes at most one of the five grids. So for each pair and each coordinate we can choose one of the five grids for which all three conditions hold. The product of the $n$ chosen grids is a grid of cubes, which we call the grid of the pair.
+
+\emph{Colours.} We split the pairs of all depths into at most $5^n(L_0/L_1)^{2n}\log_2(L_0/L_1)$ classes, called \emph{colours}, such that in one colour the grid is the same, all depths lie in one residue class modulo $\log_2(L_0/L_1)$, and the positions explained next are the same. The cubes of side $L_0R_k$ of the grid are the \emph{parents} of depth $k$. Their subcubes of side $L_1R_k$ are their \emph{children}. The children are the parents of the next depth in the residue class. Each pair $(h,l)$ of depth $k$ has a parent $A$ and two children of $A$ that contain the labels of $\Theta_h$ and of $\Theta_l$. By \eqref{eq:sep} the two children are different if $L_1$ is small. Their positions in $A$ are determined by the colour. We say that a parent \emph{carries a group} if there is a pair of this colour with this parent. A parent has boundedly many pairs.
+
+If $A$ carries a group, let $A_+$ and $A_-$ be the two children given by the colour, named so that $\fm(A_+)\ge\fm(A_-)$, and
+\[
+x_A=\frac{\fm(A_-)}{\fm(A_+)+\fm(A_-)}\in(0,\tfrac12].
+\]
+By \eqref{eq:sep}, if $L_1$ and $\delta$ are small,
+\begin{equation}\label{eq:sepA}
+|\zeta\cdot(g-g')|\ge\tfrac12c_3R\qquad\text{for }g\in A_+,\ g'\in A_-,\ \zeta\in\cU .
+\end{equation}
+
+\emph{Layers.} For a parent $A$ let $Q_A$ be the product, over all its strict ancestors $A'$ in the tree of its colour that carry a group and satisfy $A\subset A'_+\cup A'_-$, of the factors $1-x_{A'}$ if $A\subset A'_+$ and $x_{A'}$ if $A\subset A'_-$. The \emph{layer} of $A$ is the number $\sigma\in\{1,\frac12,\frac14,\dots\}$ with $\frac\sigma2<Q_A\le\sigma$.
+
+\begin{lemma}\label{lem:tree}
+Fix a colour and a layer $\sigma$. All sums are over parents $A$ of this colour and this layer that carry a group.
+
+\textup{(a)} Let $C_*\ge1$. For each depth $k$, each $\zeta\in\cU$ and each $y\in\R$ we have $\sum\fm(A)\le C\sigma$, where the sum is over the $A$ of depth $k$ that contain a point $g$ with $|\zeta\cdot g-y|\le C_*R_k$. Here $C$ depends also on $C_*$.
+
+\textup{(b)} For the sums over all depths
+\[
+\sum_A\fm(A_-)\le C,\qquad\sum_A\fe(A_-)\le CE,\qquad\sum_Ax_A\,\fe(A_+)\le CE .
+\]
+\end{lemma}
+
+\begin{proof}
+(a) We leave out all cubes with $\fm(A)=0$. We write $\fm(A)=Q_A\,\widetilde\fm(A)$. Here $\widetilde\fm(A)=\fm(A)$ for the parents of the coarsest depth, and for a child $A''$ of a parent $A'$
+\[
+\widetilde\fm(A'')=\widetilde\fm(A')\,\frac{\fm(A'_+)+\fm(A'_-)}{\fm(A')}\quad\text{or}\quad\widetilde\fm(A'')=\widetilde\fm(A')\,\frac{\fm(A'')}{\fm(A')} ,
+\]
+where the first formula is for the case that $A'$ carries a group and $A''\in\{A'_+,A'_-\}$, and the second for all other cases. So the sum of $\widetilde\fm$ over all children of $A'$ is at most $2\widetilde\fm(A')$, and the sum over all children except one of $A'_+,A'_-$ is at most $\widetilde\fm(A')$. Let $A'$ carry a group and have the side length $L_0R'$. By \eqref{eq:sepA} at the scale $R'$, the strip $\{g:|\zeta\cdot g-y|\le C_*R_k\}$ cannot meet both $A'_+$ and $A'_-$ if $c_3R'>4C_*R_k$. So at all depths except the last $O(1)$ ones the sum of $\widetilde\fm$ over the children of $A'$ that meet the strip is at most $\widetilde\fm(A')$, and at the last $O(1)$ depths it is at most $2\widetilde\fm(A')$. Hence $\sum\widetilde\fm(A)\le C\fm(\R^n)\le C$, and $Q_A\le\sigma$.
+
+(b) Follow the decreasing sequence of cubes that contain a given label $g$. The numbers $Q$ do not increase along it. If $g\in A_-$ and $A$ is in the layer $\sigma$, then the next cube has $Q\le x_AQ_A\le\frac\sigma2$, and the sequence has left the layer for ever. So this happens at most once, that is $\sum_A\one_{A_-}(g)\le1$. Integration against $\fm$ and $\fe$ gives the first two sums. As long as the sequence stays in the layer, the product of the factors $1-x_A$ over the visited cubes $A$ with $g\in A_+$, without the last one, is at least $\frac12$. Therefore $\sum_Ax_A\one_{A_+}(g)\le\log2+\frac12$. Integrate this against $\fe$.
+\end{proof}
+
+\section{Weighted estimates and negligible pairs}\label{sec:weighted}
+
+\subsection{Projections to slabs}
+For a parent $A$ that carries a group fix $g_A\in A$ and put $\bn_A=e_i+2\beta_ig_A$. Let $\xi=z-z'\in R\,\cU$, where, in one component, $z$ is a frequency of one window of a pair of $A$ and $z'$ a frequency of the other window. Then $|\xi|\le CR$ and $|g^\omega(z)-g_A|\le CR$, and by \eqref{eq:defect} and $\eps s^2\le R^2$
+\begin{equation}\label{eq:slab}
+|\bn_A\cdot\xi|\le C\beta_iR^2 .
+\end{equation}
+Let $\psi\in C_c^\infty(\R)$ be equal to $1$ on a sufficiently large interval, and let
+\[
+\widehat{K_A}(\xi)=\widehat\Psi\Bigl(\frac\xi R\Bigr)\,\psi\Bigl(\frac{\bn_A\cdot\xi}{\beta_iR^2}\Bigr),\qquad K_A(x)=\int\check\psi(\alpha)\,\Psi_t\Bigl(x-\frac{\alpha\,\bn_A}{\beta_iR^2}\Bigr)\dd\alpha .
+\]
+Then $\norm{K_A}_1\le C$, and on the products of the windows of the pairs of $A$ we can replace the convolution with $\Psi_t$ by the convolution with $K_A$.
+
+\begin{lemma}\label{lem:long}
+$|K_A|*|U_h^\sh|^2\le CW_R*|U_h^\sh|^2$ for every window $h$ that occurs in a pair of $A$. The constant does not depend on $\beta_i$.
+\end{lemma}
+\begin{proof}
+For $f\ge0$ and every $N_0$ we have
+\[
+|K_A|*f(x)\le C\iint(1+|\alpha|)^{-N_0}(1+|y|)^{-N_0}f\Bigl(x-\frac yR-\frac{\alpha\,\bn_A}{\beta_iR^2}\Bigr)\dd y\dd\alpha .
+\]
+For given $\omega$, $\sa$ and $h$ let $z_0$ be a reference frequency of $U_{h,\sa}^\omega$, with the label $g_0$ and with $w_0=w^\omega(z_0)$. It does not depend on the word and on $v$. For a frequency $z=z_0+R\zeta$ of this component \eqref{eq:defect} gives
+\begin{equation}\label{eq:phase}
+\frac{\bn_A\cdot(z-z_0)}{\beta_iR^2}=-2\,\frac{g_0-g_A}R\cdot\zeta-\zeta^TB\zeta+\frac{w-w_0}{R^2} .
+\end{equation}
+The translation by $-\alpha\bn_A/(\beta_iR^2)$ multiplies the Fourier transform by $e(-\alpha\,\bn_A\cdot z/(\beta_iR^2))$. By \eqref{eq:phase} this factor is the product of three factors. The first is a constant of modulus one. The second is $e(\alpha(2\frac{g_0-g_A}R\cdot\zeta+\zeta^TB\zeta))$. As $|\zeta|\le C\delta$ and $|g_0-g_A|\le CR$, this function, multiplied by a cutoff in $\zeta$, is smooth, and its derivatives are bounded by powers of $1+|\alpha|$. So its kernel is at most $C(1+|\alpha|)^CR^n(1+R|y|)^{-N_2-n-1}$, uniformly in the component. The third factor is $e(-\alpha(w-w_0)/R^2)$. Up to a constant of modulus one it is the translation $v\mapsto v-\alpha\eps s^2/R^2$ in the modulation variable, and $\eps s^2/R^2\le1$. By \eqref{eq:mod} it costs at most a factor $C(1+|\alpha|)^{2N+2}$ in the squared norm. We use the Cauchy--Schwarz inequality for the kernel of the second factor, sum over the components, and get
+\[
+\Bigl|U_h^\sh\Bigl(x-\frac yR-\frac{\alpha\,\bn_A}{\beta_iR^2}\Bigr)\Bigr|^2\le C(1+|\alpha|)^C(1+|y|)^{N_2}\,W_R*|U_h^\sh|^2(x).
+\]
+Integration in $y$ and $\alpha$ gives the claim if $N_0$ is large.
+\end{proof}
+
+\subsection{The weighted estimate}
+Fix a colour, a depth and a layer $\sigma$, and a set of pairs with these data. For a parent $A$ let $d_A$ be the sum of the products $\ang{U_h^\sh,(U_l^\sh)^\iota}$ over the pairs of the set that belong to $A$ and over $\iota$. Let $\su_A$ be the sum of $|U_h^\sh|^2$ over the windows that occur in these pairs. Then $|d_A|\le C\su_A$. A window occurs in one parent only. By Lemma~\ref{lem:long}, \eqref{eq:local} and $W_R*W_R\le CW_R$,
+\begin{equation}\label{eq:sumKA}
+\sum_A|K_A|*\su_A\le CW_R*u_i\le CS(t,\cdot)\qquad\text{on }\cX_t .
+\end{equation}
+This holds also for the pairs of all layers together.
+If $\xi=R\zeta\in\supp\widehat{K_A}$, then $\zeta\in\cU$ and $|\zeta\cdot g_A+\zeta_i/(2\beta_i)|\le CR$. So Lemma~\ref{lem:tree}(a) bounds the sum of $\fm(A)$ over the parents with $\xi\in\supp\widehat{K_A}$ by $C\sigma$. By the Cauchy--Schwarz inequality for each $\xi$ and Plancherel's theorem,
+\begin{equation}\label{eq:orth}
+\int_{\R^n}\Bigl|\sum_AK_A*f_A\Bigr|^2\dd x\le C\sum_A\frac\sigma{\fm(A)}\int|f_A|^2\dd x\qquad(f_A\in L^2).
+\end{equation}
+
+\begin{lemma}\label{lem:weight}
+$\displaystyle\int_{\cX_t}S^{q-2}\Bigl|\sum_AK_A*d_A\Bigr|^2\dd x\le C\sigma^{q-1}\sum_A\fm(A)^{1-q}\int\su_A^{q-2}|d_A|^2\dd x .$
+\end{lemma}
+\begin{proof}
+The integrand on the right is $0$ where $\su_A=0$. Let $\sw_A=\fm(A)/\sigma$. For $\varsigma>0$ write $d_A=d_A'+d_A''$ with
+\[
+d_A'=\frac{\varsigma\sw_A}{\varsigma\sw_A+\su_A}\,d_A,\qquad d_A''=\frac{\su_A}{\varsigma\sw_A+\su_A}\,d_A .
+\]
+Then
+\[
+\frac{|\sum_AK_A*d_A|^2}{\varsigma+S}\le\frac2\varsigma\Bigl|\sum_AK_A*d_A'\Bigr|^2+\frac2S\Bigl|\sum_AK_A*d_A''\Bigr|^2 .
+\]
+For the first term use \eqref{eq:orth}. For the second term use the Cauchy--Schwarz inequality and \eqref{eq:sumKA}: on $\cX_t$
+\[
+\Bigl|\sum_AK_A*d_A''\Bigr|^2\le\Bigl(\sum_A|K_A|*\su_A\Bigr)\Bigl(\sum_A|K_A|*\frac{|d_A''|^2}{\su_A}\Bigr)\le CS\sum_A|K_A|*\frac{|d_A''|^2}{\su_A} .
+\]
+Integration over $\cX_t$ gives
+\[
+\int_{\cX_t}\frac{|\sum_AK_A*d_A|^2}{\varsigma+S}\dd x\le C\sum_A\int\Bigl(\frac{|d_A'|^2}{\varsigma\sw_A}+\frac{|d_A''|^2}{\su_A}\Bigr)\dd x=C\sum_A\int\frac{|d_A|^2}{\varsigma\sw_A+\su_A}\dd x .
+\]
+Multiply by $\varsigma^{q-2}$ and integrate over $\varsigma\in(0,\infty)$. As $1<q<2$, $\int_0^\infty\frac{\varsigma^{q-2}}{\varsigma+S}\dd\varsigma=\frac\pi{\sin(\pi(q-1))}S^{q-2}$, and the right side becomes the same constant times $C\sum_A\sw_A^{1-q}\int\su_A^{q-2}|d_A|^2$.
+\end{proof}
+
+\subsection{The cost of a pair, and negligible pairs}\label{subsec:negl}
+In a pair of a parent $A$ one window has its labels in $A_+$ and the other one in $A_-$. From now on $h$ is the window that belongs to $A_+$ and $l$ the one that belongs to $A_-$; so the products in \eqref{eq:pairs} are $\ang{U_h^\sh,(U_l^\sh)^\iota}$ or $\ang{U_l^\sh,(U_h^\sh)^\iota}$. Then
+\begin{equation}\label{eq:pm}
+m_h\le\fm(A_+),\qquad m_l\le\fm(A_-),\qquad E_h\le\fe(A_+),\qquad E_l\le\fe(A_-).
+\end{equation}
+Since $q<2$ and $\su_A\ge|U_h^\sh|^2$, we have $\su_A^{q-2}|U_h^\sh|^2|U_l^\sh|^2\le|U_h^\sh|^{p-2}|U_l^\sh|^2$. By H\"older's inequality with the exponents $q'$ and $q$, and by \eqref{eq:hp},
+\begin{equation}\label{eq:cost}
+\fm(A)^{1-q}\int|U_h^\sh|^{p-2}|U_l^\sh|^2\dd x\le CK\Bigl(\frac{m_h}{\fm(A)}\Bigr)^{\frac{q-1}{q'}}\spp_{hl}^{1/q'}E_l^{1/q},\qquad\spp_{hl}:=\frac{m_l}{\fm(A)}E_h\le x_A\,\fe(A_+).
+\end{equation}
+Indeed the left side is at most $CK\fm(A)^{1-q}(m_h^{q-1}E_h)^{1/q'}(m_l^{q-1}E_l)^{1/q}$, and $\frac{q-1}q=\frac1{q'}$. For one colour and one layer, Lemma~\ref{lem:tree}(b) and H\"older's inequality give for the sum over all pairs of all depths
+\begin{equation}\label{eq:sumcost}
+\sum\spp_{hl}^{1/q'}E_l^{1/q}\le\Bigl(\sum\spp_{hl}\Bigr)^{1/q'}\Bigl(\sum E_l\Bigr)^{1/q}\le CE .
+\end{equation}
+By Lemma~\ref{lem:weight}, \eqref{eq:cost}, \eqref{eq:sumcost} and the triangle inequality over the colours and the layers (the series $\sum_\sigma\sigma^{(q-1)/2}$ converges), the following classes of pairs contribute to the left side of \eqref{eq:target} at most the indicated amounts. Here $\sigma_*,\alpha_0\in(0,1)$ and $Y_0>1$ are parameters.
+\begin{itemize}
+\item[(A)] Pairs in layers $\sigma<\sigma_*$: at most $CK\sigma_*^{q-1}E$.
+\item[(B)] Pairs with $m_h\le\alpha_0\fm(A)$: at most $CK\alpha_0^{(q-1)/q'}E$.
+\item[(C)] Pairs with $E_l\ge Y_0\,\spp_{hl}$ or $\spp_{hl}\ge Y_0E_l$: at most $CKY_0^{-\min(1/q,1/q')}E$, because then $\spp_{hl}^{1/q'}E_l^{1/q}$ is at most $Y_0^{-1/q'}E_l$ or $Y_0^{-1/q}\spp_{hl}$.
+\end{itemize}
+We choose $\sigma_*$ and $\alpha_0$ small and $Y_0$ large, depending on $\tau'$, so that these three classes together contribute at most $\frac14\tau'KE$.
+
+\section{The retained pairs}\label{sec:retained}
+
+Let $\cP_k$ be the set of all pairs of depth $k$, of all colours, that are in none of the classes (A), (B), (C). For them $\sigma\ge\sigma_*$, $m_h>\alpha_0\fm(A)$ and $Y_0^{-1}\spp_{hl}<E_l<Y_0\,\spp_{hl}$. This implies
+\begin{equation}\label{eq:bal}
+\frac{E_l}{m_l}\le Y_0\,\frac{E_h}{m_h},\qquad\frac{E_h}{m_h}\le\frac{Y_0}{\alpha_0}\,\frac{E_l}{m_l},\qquad\frac{m_l}{m_h}E_h\le\frac{Y_0}{\alpha_0}E_l,\qquad m_l\le\frac{m_h}{\alpha_0} .
+\end{equation}
+In this section $C_\flat$ denotes constants that may also depend on $\sigma_*,\alpha_0,Y_0,\nu_0$, and $C_\natural$ constants that may depend moreover on the thresholds $Z_0,Z_1\ge1$ introduced below. Put
+\[
+\bar m_k=\sum_{\cP_k}m_l,\qquad\bar E_k=\sum_{\cP_k}E_l,\qquad c_{hl}=\sqrt{m_hm_l},\qquad V_h=\frac{|U_h^\sh|}{\sqrt{m_h}},\qquad V_l=\frac{|U_l^\sh|}{\sqrt{m_l}} .
+\]
+Only the finitely many layers $\sigma\ge\sigma_*$ occur, so Lemma~\ref{lem:tree}(b), \eqref{eq:pm} and \eqref{eq:summh} give
+\begin{equation}\label{eq:mk}
+\sum_k\bar m_k\le C_\flat,\qquad\sum_k\bar E_k\le C_\flat E,\qquad\sum_{\cP_k}c_{hl}\le\Bigl(\sum_{\cP_k}m_h\Bigr)^{1/2}\Bigl(\sum_{\cP_k}m_l\Bigr)^{1/2}\le C\sqrt{\bar m_k} .
+\end{equation}
+
+Let $T_k$ be the sum of the functions $K_A*\ang{U_h^\sh,(U_l^\sh)^\iota}$ (or with $h$ and $l$ interchanged) over $\cP_k$ and $\iota$. For $x\in\cX_t$ let $T_k^0(x)$ be the same sum, but with the integration in $y$ in each convolution restricted to the set where
+\begin{equation}\label{eq:kept}
+V_h(x-y)\le Z_0\sqrt{S(t,x)}\quad\text{and}\quad V_l(x-y)\le Z_0\sqrt{S(t,x)} .
+\end{equation}
+We have to estimate $\sum_k\int_{\cX_t}S^{q-2}|T_k|^2$.
+
+\subsection{The discarded part}
+By the Cauchy--Schwarz inequality and \eqref{eq:sumKA}, on $\cX_t$
+\[
+|T_k-T_k^0|^2\le CS\sum_{\cP_k}\int|K_A(y)|\,|U_l^\sh(x-y)|^2\,\one_{\{\text{\eqref{eq:kept} fails}\}}\dd y .
+\]
+Where \eqref{eq:kept} fails, $S(t,x)^{q-1}\le Z_0^{2-p}(V_h^{p-2}+V_l^{p-2})(x-y)$. Since $\norm{K_A}_1\le C$, H\"older's inequality, \eqref{eq:hp} and \eqref{eq:bal} give
+\begin{align}
+\int_{\cX_t}S^{q-2}|T_k-T_k^0|^2\dd x&\le CZ_0^{2-p}\sum_{\cP_k}\int(V_h^{p-2}+V_l^{p-2})|U_l^\sh|^2\dd x\notag\\
+&\le CKZ_0^{2-p}\sum_{\cP_k}\Bigl[\Bigl(\frac{m_l}{m_h}E_h\Bigr)^{1/q'}E_l^{1/q}+E_l\Bigr]\le C_\flat KZ_0^{2-p}\bar E_k .\label{eq:disc}
+\end{align}
+Moreover, by \eqref{eq:kept} and \eqref{eq:mk},
+\begin{equation}\label{eq:Tk0}
+|T_k^0|\le CZ_0^2S\sum_{\cP_k}c_{hl}\le CZ_0^2S\sqrt{\bar m_k}\qquad\text{on }\cX_t .
+\end{equation}
+
+\subsection{The other families}
+For $j\ne i$ we use the same windows at depth $k$ for the wave $U_j$, and write $U_{j,h}^\sh$, $m_{j,h}$, $E_{j,h}$ for the corresponding objects. Let $\varphi\in C_c^\infty(\R^n)$ with $\int\varphi\ne0$, let $N_3>n$, and let $\cJ=C|\check\varphi|^2*(1+|\cdot|)^{-N_3}$. Then $\cJ$ is integrable, its Fourier transform has compact support, and $\cJ(y)\ge c(1+|y|)^{-N_3}$. With a suitable constant $\cJ\ge\hk_1$, and so $\hk_t\le\cJ_R$ with $\cJ_R(y)=R^n\cJ(Ry)$. We expand $|U_j|^2$ in the functions $U_{j,h,\sa}$. Since the spectrum of $\cJ_R$ lies in a ball of radius $CR$, the convolution with $\cJ_R$ couples each $(h,\sa)$ with boundedly many others. Hence
+\begin{equation}\label{eq:Wh}
+\begin{gathered}
+u_j(t,\cdot)\le\cJ_R*|U_j|^2\le C_5\sum_hm_{j,h}\sW_{j,h}^2,\\
+\sW_{j,h}^2:=\frac1{m_{j,h}}\,\cJ_R*|U_{j,h}^\sh|^2,\qquad\int\sW_{j,h}^p\dd x\le CK\frac{E_{j,h}}{m_{j,h}} ,
+\end{gathered}
+\end{equation}
+where the last estimate follows from \eqref{eq:hp}. The sums are over the windows with $m_{j,h}>0$.
+
+\emph{The exceptional set.} Let $\cX_t'\subset\cX_t$ be the set of the points $x\in\cX_t$ where
+\[
+\sum_hm_{j,h}\sW_{j,h}^2\one_{\{\sW_{j,h}>Z_1\sqrt S\}}>\frac{\nu_0}{2C_5}S\qquad\text{for some }j\ne i .
+\]
+On $\cX_t'$ we have $S^q\le C_\flat Z_1^{2-p}\sum_{j\ne i}\sum_hm_{j,h}\sW_{j,h}^p$. So $\int_{\cX_t'}S^q\le C_\flat Z_1^{2-p}KE$ by \eqref{eq:Wh} and \eqref{eq:summh}, and with \eqref{eq:Tk0} and \eqref{eq:mk}
+\begin{equation}\label{eq:exc}
+\sum_k\int_{\cX_t'}S^{q-2}|T_k^0|^2\dd x\le\sum_kCZ_0^4\,\bar m_k\int_{\cX_t'}S^q\dd x\le C_\flat Z_0^4Z_1^{2-p}KE .
+\end{equation}
+
+\emph{The main part.} Let $b=\frac p{r+1}$. Then $b\le2$. On $\cX_t\setminus\cX_t'$ and for $j\ne i$ we have $u_j\ge\nu_0S$ by \eqref{eq:good}. So by \eqref{eq:Wh} the sum of $m_{j,h}\sW_{j,h}^2$ over the windows with $\sW_{j,h}\le Z_1\sqrt S$ is at least $\frac{\nu_0}{2C_5}S$, and there $\sW_{j,h}^2\le(Z_1\sqrt S)^{2-b}\sW_{j,h}^b$. Hence
+\begin{equation}\label{eq:one}
+1\le C_\natural S^{-b/2}\sum_hm_{j,h}\sW_{j,h}^b\qquad\text{on }\cX_t\setminus\cX_t'\text{ for each }j\ne i .
+\end{equation}
+By the Cauchy--Schwarz inequality and \eqref{eq:mk}
+\[
+|T_k^0(x)|^2\le C\sqrt{\bar m_k}\sum_{\cP_k}c_{hl}\int|K_A(y)|\,V_h^2V_l^2(x-y)\,\one_{\{\text{\eqref{eq:kept} holds}\}}\dd y ,
+\]
+and $V_h^2V_l^2\le(Z_0^2S)^{2-b}V_h^bV_l^b$ where \eqref{eq:kept} holds. We multiply by $S^{q-2}$ and by the $r-1$ inequalities \eqref{eq:one}. The total power of $S$ is $q-2+2-b-(r-1)\frac b2=q-(r+1)\frac b2=0$. So $\int_{\cX_t\setminus\cX_t'}S^{q-2}|T_k^0|^2\dd x$ is at most
+\begin{equation}\label{eq:mainpart}
+C_\natural\sqrt{\bar m_k}\sum_{\cP_k}c_{hl}\sum_{(h_j)_{j\ne i}}\Bigl(\prod_{j\ne i}m_{j,h_j}\Bigr)\sup_{y\in\R^n}\int V_h^b(x-y)V_l^b(x-y)\prod_{j\ne i}\sW_{j,h_j}^b(x)\dd x .
+\end{equation}
+By Lemma~\ref{lem:raise} below, the last integral is at most
+\[
+CM_{r+1}\Bigl(\frac{E_h}{m_h}+\frac{E_l}{m_l}+\sum_{j\ne i}\frac{E_{j,h_j}}{m_{j,h_j}}\Bigr).
+\]
+By \eqref{eq:bal} we have $c_{hl}(\frac{E_h}{m_h}+\frac{E_l}{m_l})\le C_\flat\sqrt{E_hE_l}$, and $\sum_{\cP_k}\sqrt{E_hE_l}\le C(E\bar E_k)^{1/2}$. With \eqref{eq:summh} for all families and with \eqref{eq:mk}, the sum of \eqref{eq:mainpart} over $k$ is at most
+\begin{equation}\label{eq:mainsum}
+C_\natural M_{r+1}\sum_k\Bigl(\sqrt{\bar m_k\bar E_kE}+\bar m_kE\Bigr)\le C_\natural M_{r+1}E .
+\end{equation}
+
+\emph{Conclusion.} The estimates \eqref{eq:disc}, \eqref{eq:exc} and \eqref{eq:mainsum}, together with the bounds for the classes (A), (B), (C), give \eqref{eq:target} if we choose first $Z_0$ and then $Z_1$ large, depending on $\sigma_*,\alpha_0,Y_0,\nu_0,\tau'$. It remains to prove Lemma~\ref{lem:raise}.
+
+\section{Raising the rank}\label{sec:raise}
+
+\begin{lemma}\label{lem:raise}
+Let $r<n$, and let the tolerances $(\kappa_{r+1},\eps_{r+1},\lambda_{r+1})$ be given. If $\delta$ and then $\kappa_r,\eps_r,\lambda_r$ are small enough, then for every pair $(h,l)$ of the family $i$ at a depth $k$, for all windows $h_j$ of the families $j\ne i$ at the same depth, and for every $y\in\R^n$,
+\begin{equation}\label{eq:raise}
+\int V_h^b(x-y)V_l^b(x-y)\prod_{j\ne i}\sW_{j,h_j}^b(x)\dd x\le C_\delta M_{r+1}\Bigl(\frac{E_h}{m_h}+\frac{E_l}{m_l}+\sum_{j\ne i}\frac{E_{j,h_j}}{m_{j,h_j}}\Bigr),\qquad b=\frac p{r+1} .
+\end{equation}
+\end{lemma}
+
+The new system of rank $r+1$ will consist of averaged versions of the windows $h$ (with the index $i$), $l$ (with the index $r+1$) and $h_j$ (with the index $j$). In this section constants $C,c$ without index do not depend on $\delta$, and $C_\delta$ may depend on $\delta$.
+
+\subsection{Coordinates}\label{subsec:coord}
+By the choice of the pairs there are $\omega$ and frequencies $z$ of $U_h^\omega$, $z'$ of $U_l^\omega$ with $z'-z\in\pm R\,\cU$. We take the reference labels $g_i=g^\omega(z)$ for $h$ and $g_{r+1}=g^\omega(z')$ for $l$. So
+\begin{equation}\label{eq:d0}
+g_{r+1}-g_i=R\,Bd_0,\qquad d_0=\frac{z'-z}R,\qquad|d_0|\le C,\quad|(d_0)_V|\ge c_3 .
+\end{equation}
+For $j\ne i$ let $g_j$ be the label of some frequency in the window $h_j$; if there is none, the left side of \eqref{eq:raise} is $0$. All these labels have length at most $\kappa_r$. In a component of one of these windows, localised at $\sa$, we use the variables
+\[
+\zb=\frac{z-\sa}R,\qquad\gb=\frac{g-g_{\bullet}}R,
+\]
+where $g_\bullet$ is the reference label of the window. Then $|\zb|+|\gb|\le C\delta$ and $\Delta\gb=B\Delta\zb$.
+
+For $j\le r$ let $\bn_j=e_j+2\beta_jg_j$. Let $\sN$ be the matrix with the rows $\bn_1,\dots,\bn_r,e_{r+1},\dots,e_n$, and
+\[
+\sU=\sN^{-1}\diag(1,\dots,1,\beta_iR,1,\dots,1),\qquad\zb=\sU\by ,
+\]
+where the entry $\beta_iR$ is at the place $i$. As $\sN=I+O(\kappa_r)$ and $\beta_iR\le1$, we have $\norm\sU\le2$. The new coordinates are
+\[
+\by_i=\frac{\bn_i\cdot\zb}{\beta_iR},\qquad\by_j=\bn_j\cdot\zb\ \ (j\le r,\ j\ne i),\qquad\by_j=\zb_j\ \ (j>r).
+\]
+In the windows $h$ and $l$ the identity \eqref{eq:defect}, divided by $\beta_iR^2$, gives
+\begin{equation}\label{eq:width}
+\Delta\by_i=-2\gb\cdot\Delta\zb-\Delta\zb^TB\Delta\zb-2\,\one_{\{\text{window }l\}}Bd_0\cdot\Delta\zb+\frac{\Delta w}{R^2}=O(\delta+\eps_r),
+\end{equation}
+since the label is $g_i+R\gb$ in $h$ and $g_i+RBd_0+R\gb$ in $l$, and $|\Delta w|\le2\eps_rs^2\le2\eps_rR^2$.
+
+\subsection{The two principal windows}\label{subsec:principal}
+Let $\bd=\bn_i/(\beta_iR^2)$. The integral in \eqref{eq:raise} does not change if $x$ is replaced by $x+\nu\bd$, and we take the average over $\nu\in[0,1]$. On such a line a component of $U_h^\sh$ or $U_l^\sh$ has the frequencies $z\cdot\bd=\by_i+\text{const}$ in $\nu$, and by \eqref{eq:width} they lie in an interval of length $O(\delta+\eps_r)$. Let $z_\refe$ be a reference frequency of the component. For $U_{h,\sa}^\omega$ put $\dot U_{h,\sa}^\omega(x,\nu)=e(-\nu\bd\cdot z_\refe)U_{h,\sa}^\omega(x-y+\nu\bd)$. For functions on $[0,1]$ with values in a Hilbert space, $\sup|f|^2\le2\int_0^1(|f|^2+|f'|^2)$. Hence
+\[
+\sup_{0\le\nu\le1}|U_h^\sh(x-y+\nu\bd)|^2\le|\sA_h(x)|^2 ,
+\]
+where $\sA_h$ is the function with the components $\sqrt2\,\dot U_{h,\sa}^\omega(x,\nu)$ and $\sqrt2\,\partial_\nu\dot U_{h,\sa}^\omega(x,\nu)$, $\nu\in[0,1]$, with the measure $\dd\nu$. The symbol of $\partial_\nu$ is $2\pi\iu(\by_i-\by_{i,\refe})$. By \eqref{eq:width} it is the sum of a smooth function of $\zb$, which is bounded with all its derivatives on the ball $|\zb|\le C\delta$, and of $2\pi\iu(w-w_\refe)/R^2$, which is a constant plus $2\pi\iu\frac{\eps_rs^2}{R^2}\cdot\frac w{\eps_rs^2}$. By Lemma~\ref{lem:mult}(a),(b) the function $\sA_h$ has mass at most $C_\delta m_h$ and energy at most $C_\delta E_h$. We define $\sA_l$ in the same way.
+
+\subsection{The other windows}\label{subsec:slots}
+We take the two suprema out of the average over $\nu$. Since $(r-1)p<2r$, we have $(r-1)b\le2$, and H\"older's inequality gives
+\[
+\int_0^1\prod_{j\ne i}\sW_{j,h_j}^b(x+\nu\bd)\dd\nu\le\prod_{j\ne i}\Bigl(\int_0^1\sW_{j,h_j}^2(x+\nu\bd)\dd\nu\Bigr)^{b/2} .
+\]
+(For $r=1$ there are no other windows, and this step is empty.) Let $\Xi\ge\one_{[0,1]}$ be an integrable function on $\R$ with $\widehat\Xi$ supported in $(-\frac\delta2,\frac\delta2)$; for instance a multiple of $|\check\varphi_1(c\delta\,\cdot)|^2$ with a suitable $\varphi_1\in C_c^\infty(\R)$. Let $(\phi_\iota)_{\iota\in\Z}$ be a smooth partition of unity on $\R$ into bumps of width $\delta$, $\phi_\iota(y)=\phi(\frac y\delta-\iota)$, and use it in the variable $\by_i$. We call the pieces \emph{slots}. As functions of $\nu$ on the line $x+\nu\bd$, two pieces $\phi_\iota,\phi_{\iota'}$ of one component are orthogonal with respect to the measure $\Xi(\nu)\dd\nu$ if $|\iota-\iota'|\ge C$. Together with the definition of $\sW_{j,h_j}$ in \eqref{eq:Wh} this gives
+\[
+\int_0^1\sW_{j,h_j}^2(x+\nu\bd)\dd\nu\le\frac C{m_{j,h_j}}\,|\sA_{h_j}(x)|^2 ,
+\]
+where $\sA_{h_j}$ has the components
+\[
+\phi_\iota(\by_i(D))\,U_{j,h_j,\sa}(x+\nu\bd-y'),\qquad\iota\in\Z,\ \sa\in\delta R\Z^n,\ \nu\in\R,\ y'\in\R^n,
+\]
+with the measure $\Xi(\nu)\dd\nu\,\cJ_R(y')\dd y'$ in $(\nu,y')$ and the counting measure in $(\iota,\sa)$. We estimate the mass. Fix $\theta$, $x$, $y'$ and the modulation variable $v$. The frequencies in $\nu$ of a component are $\by_i$ plus a constant that depends on the component only. So by Lemma~\ref{lem:mult}(c) in the one variable $\nu$, that is with $\nn=1$ and with $\delta$ in place of $b$, and after a shift of the index $\iota$ in each component, the sum over the slots of the squared norms is at most an average over $\nu'$ of the squared norm of the piece with index $\theta$ at the points $x+(\nu-\nu')\bd-y'$. So the pieces of $\sA_{h_j}$ satisfy the same sup bound as those of $U_{j,h_j}^\sh$, up to a factor $C_\delta$. Therefore $\sA_{h_j}$ has mass at most $C_\delta m_{j,h_j}$ and energy at most $C_\delta E_{j,h_j}$. (If the slots were treated as separate waves, the masses would not be additive.)
+
+Altogether the left side of \eqref{eq:raise} is at most
+\begin{equation}\label{eq:afterav}
+C_\delta\Bigl(m_hm_l\prod_{j\ne i}m_{j,h_j}\Bigr)^{-b/2}\int|\sA_h|^b\,|\sA_l|^b\prod_{j\ne i}|\sA_{h_j}|^b\dd x ,
+\end{equation}
+and now $|\Delta\by|\le C(\delta+\eps_r)$ in every component of $\sA_h$, $\sA_l$ and $\sA_{h_j}$. We multiply each component by a character $e(-z_\refe\cdot x)$, so that the reference frequency of the component moves to $\by=0$. This does not change the norms. The labels $g$ and the numbers $w$ of the frequencies are kept.
+
+\subsection{The new system}\label{subsec:newsystem}
+Let
+\begin{gather*}
+B_0=\sU^TB\sU,\qquad\bfm_j=e_j\ (1\le j\le r),\qquad\bfm_{r+1}=e_i+2\,\sU^TBd_0,\\
+\beta_i'=\beta_{r+1}'=1,\qquad\beta_j'=\beta_jR\le1\quad(j\le r,\ j\ne i).
+\end{gather*}
+We divide \eqref{eq:defect} by $R$ for the windows $h_j$, $j\ne i$, and by $\beta_iR^2$ for $h$ and $l$, and use $\Delta z=R\,\sU\Delta\by$. The result is
+\begin{equation}\label{eq:trans}
+(\bfm_j+2\beta_j'\,\sU^T\gb)\cdot\Delta\by+\beta_j'\,\Delta\by^TB_0\Delta\by=\beta_j'\,\frac{\Delta w}{R^2},\qquad\Delta(\sU^T\gb)=B_0\Delta\by ,
+\end{equation}
+where $j=i$ stands for $\sA_h$, $j=r+1$ for $\sA_l$, and the other $j\le r$ for $\sA_{h_j}$. For $j\ne i$, $j\le r$ note that $\bn_j\cdot\sU\Delta\by=\Delta\by_j$; for $j\in\{i,r+1\}$ see \eqref{eq:width}.
+
+\emph{Linear algebra.} For $x\in V$ we have $\sU x=\sN^{-1}x$, and therefore $(\sU x)_V=x$ and $|(\sU x)_W|\le C\kappa_r|x|$. So $x^TB_0x$ lies between $\frac14|x|^2$ and $3|x|^2$ for $x\in V$ if $\kappa_r$ is small, and for $x_0=(0,(d_0)_V)\in V$
+\[
+\bfm_{r+1}\cdot x_0=2Bd_0\cdot\sU x_0=2(d_0)_V^TB_V(d_0)_V+O(\kappa_r^2)\ge c .
+\]
+Let $\sM$ be the $(r+1)\times n$ matrix with the rows $\bfm_1,\dots,\bfm_{r+1}$. As $\bfm_j\cdot x_0=0$ for $j\le r$, the vectors $e_1,\dots,e_r,x_0$ show that $\sM$ has a right inverse $\sJ_0$ with $\norm{\sJ_0}\le C$. Moreover $\ker\sM\subset V$. Let $\sE$ be an $n\times(n-r-1)$ matrix whose columns span $\ker\sM$ and satisfy $\sE^TB_0\sE=I$, and let $\sJ=\sJ_0-\sE\sE^TB_0\sJ_0$. Then
+\[
+\sM\sJ=I,\qquad\sM\sE=0,\qquad\sE^TB_0\sJ=0,\qquad\norm\sE+\norm\sJ\le C .
+\]
+For $0<\alpha\le1$ let $\Gamma=[\alpha\sJ,\sE]$. Then $\sM\Gamma=[\alpha I,0]$, $\Gamma^{-1}x=(\alpha^{-1}\sM x,\,\sE^TB_0x)$, and so $\norm\Gamma\le C$ and $\norm{\Gamma^{-1}}\le C/\alpha$.
+
+\emph{The change of variables.} We put
+\begin{gather*}
+\by=\alpha\Gamma\bz,\qquad g_\new=\alpha^{-1}\Gamma^T\sU^T\gb,\qquad w_\new=\frac w{\alpha^2R^2},\\
+B_\new=\Gamma^TB_0\Gamma=\diag(\alpha^2\sJ^TB_0\sJ,\,I).
+\end{gather*}
+Since $\bfm_j\cdot\Delta\by=\alpha^2\Delta\bz_j$ for $j\le r+1$, dividing \eqref{eq:trans} by $\alpha^2$ gives
+\[
+(e_j+2\beta_j'g_\new)\cdot\Delta\bz+\beta_j'\,\Delta\bz^TB_\new\Delta\bz=\beta_j'\,\Delta w_\new,\qquad\Delta g_\new=B_\new\Delta\bz\qquad(1\le j\le r+1).
+\]
+These are identities between polynomials. Therefore $g_\new$ and $w_\new$ have the form \eqref{eq:gw} in the variable $\bz$ with $B_\new,\beta_j'$ and the index $j$. In the physical space we use the variable that is dual to $\bz$. The linear map is the same for all $r+1$ functions.
+
+\subsection{The conditions}\label{subsec:conditions}
+Let $s'=\alpha_1s/R$ with a small constant $\alpha_1>0$. We have $s\le R$, so $s'\le\alpha_1$. We verify the conditions of Definitions~\ref{def:wave} and~\ref{def:system} for the rank $r+1$, with $W'=\spn(e_1,\dots,e_{r+1})$ and $V'=W'^\perp$.
+\begin{itemize}
+\item The matrix $B_\new$ is block diagonal, $\norm{(B_\new)_{W'}}\le C\alpha^2$ and $(B_\new)_{V'}=I$.
+\item (W1): $|g_\new|\le C\delta/\alpha$, $|\Delta\bz|\le C(\delta+\eps_r)/\alpha^2$, and $|w_\new|\le\eps_rs^2/(\alpha R)^2=\eps_rs'^2/(\alpha\alpha_1)^2$.
+\item (W2): for a piece $\theta$ the labels differ from one fixed vector by at most $\lambda_rs$ before the change of variables, and so by at most $C\lambda_rs/(\alpha R)=C\lambda_rs'/(\alpha\alpha_1)$ after it, because the reference labels $g_\bullet$ depend on the window only.
+\item (W3): $\Delta z=\alpha R\,\sU\Gamma\Delta\bz$ gives $|\Delta\bz|\ge\frac{|\Delta z|}{C\alpha R}\ge\frac{s\,\dist(\theta,\theta')}{C\alpha R}\ge s'\dist(\theta,\theta')$ if $\alpha_1\le\frac1{C\alpha}$.
+\item (W4) holds with the linear map $\alpha R\,T\,\sU\Gamma$, where $T$ is the map for the original wave.
+\end{itemize}
+So all conditions hold with the tolerances $(\kappa_{r+1},\eps_{r+1},\lambda_{r+1})$, and $s'\le\kappa_{r+1}$, if we choose first $\alpha$ small, then $\delta$ and $\alpha_1\le\kappa_{r+1}$ small, and then $\kappa_r$, $\eps_r$ and $\lambda_r$ small. The norm $\nst\cdot$ does not increase: we have
+\[
+\frac{w_\new}{\eps_{r+1}s'^2}=\kappa'\,\frac w{\eps_rs^2},\qquad\kappa'=\frac{\eps_r}{\eps_{r+1}(\alpha\alpha_1)^2}\le1,
+\]
+so that the new function $\tilde f(\cdot,v)$ is the old one at $\kappa'v$, up to factors of modulus one.
+
+Hence the functions $\sA_h/\sqrt{C_\delta m_h}$, $\sA_l/\sqrt{C_\delta m_l}$ and $\sA_{h_j}/\sqrt{C_\delta m_{j,h_j}}$ form a system of rank $r+1$ with the tolerances $(\kappa_{r+1},\eps_{r+1},\lambda_{r+1})$ and with masses at most $1$. By the definition of $M_{r+1}$ the expression \eqref{eq:afterav} is at most the right side of \eqref{eq:raise}; the change of variables multiplies the integral and all energies by the same factor. This proves Lemma~\ref{lem:raise}.\qed
+
+\subsection{The order of the constants}\label{subsec:order}
+The interval $I$ and the tolerances of rank $r+1$ are given. For the rank $r$ we choose, in this order,
+\begin{itemize}
+\item $\eta$, $\mu$, $c_1$, $c_2$ in Lemma~\ref{lem:energy}; then $\eps_0$, and with it the finite sets $\cM$ and the constants of Lemma~\ref{lem:detect}; $N_2$; the balls $\cU$ and $c_3$; $L_0$ and $L_1$;
+\item $\alpha$; then $\delta$ and $\alpha_1$; and finally $\kappa_r$, $\eps_r$, $\lambda_r$.
+\end{itemize}
+None of these depends on $\tau$ or on $p\in I$. For given $\tau$ we choose, in this order, $\vartheta$, $\nu_0$, $\tau'$, then $\sigma_*$, $\alpha_0$, $Y_0$, then $Z_0$, and then $Z_1$. These enter only $C_\tau$. All constants depend on $p$ only through quantities that are bounded on $I$: a lower bound for $1-(r-1)a$, bounds for $a$, and the distance of $q$ from $1$ and $2$. This completes the proof of Proposition~\ref{prop:rec}(a), and with it the proof of Theorem~\ref{thm:A}.
+
+\section{The top rank at and slightly beyond \texorpdfstring{$p_*=2n/(n-1)$}{p*=2n/(n-1)}}\label{sec:beyond}
+
+In this section we prove Proposition~\ref{prop:rec}(c). The plan is that of Yang \cite[Lemma~7.1]{Yan26}. Let $n\ge3$ and $r=n$, so that $V=\{0\}$ and $\norm B\le\kappa_*$. Let
+\[
+p_*\le p\le p_*+\frac1{4n^2},\qquad\varpi=p-p_*,\qquad a=\frac p{2n},\qquad a_*=\frac{p_*}{2n}=\frac1{n-1} ,
+\]
+and let $F_1,\dots,F_n$ be a system of rank $n$ with the tolerances $(\kappa_*,1,1)$, with $m(F_i)\le1$ and $E=\sum_iE(F_i)$. Put
+\[
+\cI(F)=\int_{\R^n}\prod_{i=1}^n|F_i|^{p/n}\dd x .
+\]
+In this section $C_n$ denotes constants that depend on $n$ only. The condition $(r-1)p<2r$ is not satisfied here. In Section~\ref{sec:heat} it was used only from Lemma~\ref{lem:energy} on. We use the results before that lemma, for the interval $I=[p_*,p_*+\frac1{4n^2}]$, so their constants depend on $n$ only, too. Let $R_0=2^{-k_0}$ be a small number that will be chosen depending on $n$ and $\tau$.
+
+If $s>R_0$, then by (W1), (W3) and \eqref{eq:packing} each component $F_i^\omega$ contains at most $C_{R_0}$ nonzero pieces $f_\theta^\omega$. So $|F_i|^2\le C_{R_0}\sum_\theta|f_\theta|^2\le C_{R_0}$ and $\cI(F)\le\sum_i\int|F_i|^p\le C_{R_0}E$. From now on let $s\le R_0$.
+
+\subsection{Halving the diameters}\label{subsec:halving}
+Let $\alpha_*=\frac1{30n(n-1)^2}$, and let $\eta\in(0,1)$ be so small that $(1+3\eta)^{2n}\le2^{\alpha_*}$. We fix a number $\shh=\shh(n)\ge1$ and a function $\varphi\in C_c^\infty(\R)$, supported in an interval of length $\shh$, such that
+\begin{equation}\label{eq:phi}
+\frac1\shh|\widehat\varphi(\nu)|^2\ge\one_{[0,1]}(\nu),\qquad\frac1\shh\int_\R|\widehat\varphi(\nu)|^2\dd\nu\le1+\eta .
+\end{equation}
+To find it, take $\widehat\varphi=\sqrt\shh\,(1+\eta')\,\one_{[-\eta',1+\eta']}*\psi_\shh$, where $\psi_\shh(\nu)=\shh\psi(\shh\nu)$ and $\psi$ is a Schwartz function with $\int\psi=1$ and with spectrum in $(-\frac12,\frac12)$. For small $\eta'$ and then large $\shh$ this function satisfies \eqref{eq:phi}. Let $\shh_*=2\sqrt n\,\shh$.
+
+Suppose that all components of $F_1,\dots,F_n$ have spectra of diameter at most $R$, where $R_0\le R\le1$. Fix $i$ and let $T=\shh_*/R$. (This number is not related to the linear map $T$ in (W4).)
+
+\emph{The waves $F_j$, $j\ne i$.} Let $F_j^+$ have the components $\varphi(TD_i-\varsigma)F_j$, $\varsigma\in\R$, with the measure $\dd\varsigma/\shh$. Since $\varphi(TD_i-\varsigma)F_j(x)=\int\widehat\varphi(\nu)e(-\nu\varsigma)F_j(x+\nu Te_i)\dd\nu$, Plancherel's theorem in $\varsigma$ gives
+\begin{equation}\label{eq:planch}
+|F_j^+(x)|^2=\int|F_j(x+\nu Te_i)|^2\,\frac{|\widehat\varphi(\nu)|^2}\shh\dd\nu\ge\int_0^1|F_j(x+\nu Te_i)|^2\dd\nu .
+\end{equation}
+The same identity holds for the pieces of $F_j$ and for the functions $\tilde f_\theta(\cdot,v)$. So by \eqref{eq:phi} $m(F_j^+)\le(1+\eta)m(F_j)$ and $E(F_j^+)\le(1+\eta)E(F_j)$. In each component of $F_j^+$ the $i$-th coordinates of the frequencies lie in an interval of length $\shh/T=\frac R{2\sqrt n}$.
+
+\emph{The wave $F_i$.} Let $z^\omega$ be a reference frequency of the component $F_i^\omega$, and let $\dot F_i^\omega(x,\nu)=e(-\nu Tz_i^\omega)F_i^\omega(x+\nu Te_i)$. Then
+\begin{equation}\label{eq:Fiplus}
+\sup_{0\le\nu\le1}|F_i(x+\nu Te_i)|^2\le(1+\eta)|F_i(x)|^2+(1+\eta^{-1})\int_0^1|\partial_\nu\dot F_i(x,\nu)|^2\dd\nu=:|F_i^+(x)|^2 .
+\end{equation}
+Here $F_i^+$ is the wave of index $i$ with the components $(1+\eta)^{1/2}F_i^\omega(x)$ and $(1+\eta^{-1})^{1/2}\partial_\nu\dot F_i^\omega(x,\nu)$, $0\le\nu\le1$, with the measure $\dd\nu$ in $\nu$; its pieces are formed in the same way from the pieces of $F_i$. The symbol of $\partial_\nu$ is $2\pi\iu T(z-z^\omega)_i$, and by \eqref{eq:defectsym}
+\[
+T(z-z^\omega)_i=-T\beta_i\bigl(g^\omega(z)+g^\omega(z^\omega)\bigr)\cdot(z-z^\omega)+T\beta_i\bigl(w^\omega(z)-w^\omega(z^\omega)\bigr).
+\]
+The first term is a smooth function of $(z-z^\omega)/R$ of size $O(\shh_*\kappa_*)$, with all its derivatives. The second term is $T\beta_is^2$ times $(w^\omega(z)-w^\omega(z^\omega))/s^2$, and $Ts^2\le\shh_*s^2/R_0\le\shh_*s\le\shh_*\kappa_*$. So by Lemma~\ref{lem:mult} we have $m(F_i^+)\le(1+3\eta)m(F_i)$ and $E(F_i^+)\le(1+3\eta)E(F_i)$ if $\kappa_*$ is small. By \eqref{eq:defectsym} the $i$-th coordinates of the frequencies in one component differ by at most $2\kappa_*R+2s^2\le4\kappa_*R\le\frac R{2\sqrt n}$.
+
+\emph{H\"older's inequality.} Since $\frac{p_*}n=\frac2{n-1}$, \eqref{eq:Fiplus}, H\"older's inequality for the $n-1$ other factors and \eqref{eq:planch} give
+\[
+\int_0^1\prod_j|F_j(x+\nu Te_i)|^{p_*/n}\dd\nu\le\prod_j|F_j^+(x)|^{p_*/n} .
+\]
+To pass from $p_*$ to $p$ let $Y(x)$ be the maximum of the numbers $|F_j^+(x)|$ and $\sup_{0\le\nu\le1}|F_j(x+\nu Te_i)|$, $1\le j\le n$. We divide all functions by $Y(x)$ and use $\varsigma^p\le\varsigma^{p_*}\le\varsigma^p+C\varpi$ for $\varsigma\in[0,1]$. Then
+\[
+\int_0^1\prod_j|F_j(x+\nu Te_i)|^{p/n}\dd\nu\le\prod_j|F_j^+(x)|^{p/n}+C\varpi\,Y(x)^p .
+\]
+We have $\int Y^p\le C_nKE$ by \eqref{eq:scalar}. To see this for the suprema, argue as in \eqref{eq:Fiplus}; for $j\ne i$ let $z^\omega$ be a reference frequency of $F_j^\omega$; the symbol $T(z-z^\omega)_i$ is a smooth function of $(z-z^\omega)/R$ of size $O(\shh_*)$, and $\shh_*$ depends on $n$ only. We integrate in $x$ and obtain $\cI(F)\le\cI(F^+)+C_n\varpi KE$.
+
+\emph{Iteration.} We do this for $i=1,\dots,n$, one after the other and with the same $R$. The labels, $s$, $B$, $\beta_i$ and the conditions (W1) to (W4) are not changed, and the spectra of the components only become smaller. At the end all coordinates of the frequencies in one component vary by at most $\frac R{2\sqrt n}$, so the diameters are at most $\frac R2$. The masses are at most $(1+3\eta)^n$, and the energies have increased at most by this factor. We divide the new waves by $(1+3\eta)^{n/2}$. This gives a system $F'$ with masses at most $1$, with energies not larger than before, with diameters at most $\frac R2$, and, as $p\le4$, with
+\[
+\cI(F)\le2^{\alpha_*}\cI(F')+C_n\varpi KE .
+\]
+We start with $R=1$ and do this $k_0$ times. Let $F^{(0)}$ be the last system. Its components have diameters at most $R_0$. The error of the $k$-th step is multiplied by $2^{\alpha_*(k-1)}$, and $\sum_{k=1}^{k_0}2^{\alpha_*(k-1)}\le(2^{\alpha_*}-1)^{-1}R_0^{-\alpha_*}$, where $\alpha_*$ depends on $n$ only. So
+\begin{equation}\label{eq:halve}
+\cI(F)\le R_0^{-\alpha_*}\bigl(\cI(F^{(0)})+C_n\varpi KE\bigr).
+\end{equation}
+
+\subsection{One cube of labels for each wave}\label{subsec:cubes}
+We write $F_i$ for the waves of the system $F^{(0)}$. Divide the space of labels into half-open cubes $Q$ of side $R_0$. Let $F_{i,Q}$ consist of the components $F_i^\omega$ for which the label $g^\omega(z^\omega)$ of the reference frequency lies in $Q$. Then $|F_i|^2=\sum_Q|F_{i,Q}|^2$. In one component the labels vary by at most $\kappa_*R_0$, and $|g^\omega(z)-g_\theta|\le s\le R_0$ by (W2). So each $\theta$ contributes to at most $C_n$ of the $F_{i,Q}$. Let $m_{iQ}$ be the sum of $\nst{f_\theta}^2$ over the $\theta$ that contribute to $F_{i,Q}$, and $E_{iQ}=E(F_{i,Q})$. Then
+\begin{equation}\label{eq:mQ}
+m(F_{i,Q})\le m_{iQ},\qquad\sum_Qm_{iQ}\le C_n,\qquad\sum_QE_{iQ}=E(F_i).
+\end{equation}
+Put $\sW_{iQ}=|F_{i,Q}|/\sqrt{m_{iQ}}$ if $m_{iQ}>0$.
+
+\begin{lemma}\label{lem:single}
+For all cubes $Q_1,\dots,Q_n$ with $m_{iQ_i}>0$
+\begin{equation}\label{eq:single}
+\int\prod_{i=1}^n\sW_{iQ_i}^{p/n}\dd x\le C_n\bigl(1+(R_0+\varpi)K\bigr)\sum_{i=1}^n\frac{E_{iQ_i}}{m_{iQ_i}} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We may assume that no $F_{i,Q_i}$ vanishes.
+
+\emph{Coordinates.} For each $i$ choose a label $g_i^0\in Q_i$ that occurs as $g^\omega(z^\omega)$ in $F_{i,Q_i}$. Then $|g_i^0|\le\kappa_*$. Let $\sN$ be the matrix with the rows $\bn_i=e_i+2\beta_ig_i^0$. If $\kappa_*$ is small, then $\norm{\sN-I}\le\frac12$ and $\norm{\sN^{-1}}\le2$. We introduce the variable $y$ by $x=\sN^Ty$. Since $z\cdot x=(\sN z)\cdot y$, the functions $F_{i,Q_i}(\sN^Ty)$ have the frequencies $\zeta=\sN z$. Both sides of \eqref{eq:single} are multiplied by the same factor if we pass to the variable $y$. \emph{In the rest of this proof all derivatives, the heat semigroup and all integrals refer to $y$.} We use the labels
+\[
+\gc=\sN^{-T}(g-g_i^0),\qquad|\gc|\le C_nR_0 .
+\]
+For two frequencies $\zeta=\sN z$, $\zeta'=\sN z'$ of one component of $F_{i,Q_i}$, with the labels $\gc,\gc'$, we have $(\zeta-\zeta')_i=\bn_i\cdot(z-z')$ and $\gc\cdot(\zeta-\zeta')=(g-g_i^0)\cdot(z-z')$. So \eqref{eq:defectsym} becomes
+\begin{equation}\label{eq:defectb}
+(\zeta-\zeta')_i=-\beta_i(\gc+\gc')\cdot(\zeta-\zeta')+\beta_i(w-w').
+\end{equation}
+Moreover $|\zeta-\zeta'|\ge\frac12|z-z'|$.
+
+\emph{The flow.} Let $E'=\sum_iE_{iQ_i}/m_{iQ_i}$, computed in the variable $y$. We repeat the construction of Section~\ref{sec:heat} for the $n$ waves $m_{iQ_i}^{-1/2}F_{i,Q_i}$, which have masses at most $1$ and energies with the sum $E'$. In the words we use the factors $\gc_\ell(D)/(C_nR_0)$ in place of $g_\ell(D)/\mu$. Since $\gc$ is an affine function of $g$, Lemma~\ref{lem:mult}(b) applies. If the constant $C_n$ is large, the augmented waves $U_i$ have masses at most $C_n$, and the sum of their energies is at most $2E'$. With \eqref{eq:defectb} in place of \eqref{eq:defectsym} we get, with $\partial_\ell=\partial/\partial y_\ell$ and with the constant $C_n$ of the words in the first term,
+\begin{equation}\label{eq:divtop}
+\partial_iu_i=C_nR_0\sum_\ell\partial_\ell H_{i\ell}+\beta_is^2J_i,\qquad|H_{i\ell}|\le2u_i,\quad|J_i|\le C_nu_i .
+\end{equation}
+Let $\Phi=\prod u_i^a$ and $S=\sum u_i$ as before, and
+\[
+\cD_*=\int_0^\infty\!\!\int\Phi\,\sDD^2\dd y\dd t,\qquad\sDD^2=\sum_i|\nabla\log u_i|^2+\sum_{i,\ell}\frac{|\nabla H_{i\ell}|^2}{u_i^2} .
+\]
+Then $\cD_*\le C_nKE'$. For this we use Lemma~\ref{lem:var} with $Y=5S$ and with $X=u_i$ or $X=3u_i+H_{i\ell}$. In the second case $u_i\le X\le5u_i\le Y$, and $|\nabla H_{i\ell}|/u_i\le5|\nabla\log X|+3|\nabla\log u_i|$. With $\gamma=\frac{a_*}2$ we have $\Phi\le S^q(u_i/S)^\gamma\le Y^q(5X/Y)^\gamma$. The right side of \eqref{eq:var} is at most $C_nKE'$ by \eqref{eq:scalar}.
+
+\emph{Almost monotonicity.} For a direction $j$ let $X_i=\partial_j\log u_i$. We separate the index $j$ in $(\sum X_i)^2$ and use the Cauchy--Schwarz inequality for the other $n-1$ indices. As $(n-1)a_*=1$ and $a-a_*=\frac\varpi{2n}$,
+\[
+a^2\Bigl(\sum_iX_i\Bigr)^2-a\sum_iX_i^2\le C_n\varpi\sum_iX_i^2+C_n|X_j|\Bigl(\sum_iX_i^2\Bigr)^{1/2},\qquad|X_j|\le C_nR_0\sDD+C_ns^2 ,
+\]
+where the second estimate is \eqref{eq:divtop} for $i=j$, divided by $u_j$. So
+\[
+-(\partial_t-\Delta)\Phi\le C_n(R_0+\varpi)\Phi\,\sDD^2+C_ns^2\Phi\,\sDD .
+\]
+Let $t_*=s^{-2}$. We integrate over $0<t<t_*$, with the cutoff $\chi_\rr$ as in the proof of Lemma~\ref{lem:energy}, and obtain
+\[
+\int\Phi(0)\dd y\le\int\Phi(t_*)\dd y+C_n(R_0+\varpi)KE'+C_ns^2\int_0^{t_*}\!\!\int\Phi\,\sDD\dd y\dd t .
+\]
+By the Cauchy--Schwarz inequality the last term is at most $C_ns^2\,\cD_*^{1/2}\,(t_*KE')^{1/2}\le C_nsKE'\le C_nR_0KE'$. By the argument for \eqref{eq:stop} with $\vartheta=1$, where now the frequencies of different pieces have distance at least $\frac s2\dist(\theta,\theta')$, we have $\int\Phi(t_*)\le\int S(t_*)^q\le C_nE'$. Finally $\prod_i\sW_{iQ_i}^{p/n}\le C_n\Phi(0)$. This proves \eqref{eq:single}.
+\end{proof}
+
+\subsection{Reassembly}\label{subsec:reassembly}
+Let $S_0=\sum_{i=1}^n|F_i|^2$. By \eqref{eq:scalar}, $\int S_0^q\le C_nKE$. Put
+\[
+Z=R_0^{-1/(10n)},\qquad\mu_0=Z^{-1/(n-1)} .
+\]
+We split $\R^n$ into three parts.
+
+\emph{Part 1: $|F_i|^2<\mu_0S_0$ for some $i$.} Here $\prod_j|F_j|^{p/n}\le\mu_0^aS_0^q\le\mu_0^{a_*}S_0^q$. So this part contributes at most $C_n\mu_0^{a_*}KE$ to $\cI(F^{(0)})$.
+
+\emph{Part 2: $\sum_Qm_{iQ}\sW_{iQ}^2\one_{\{\sW_{iQ}>Z\sqrt{S_0}\}}>\frac12\mu_0S_0$ for some $i$.} Here $S_0^q\le2\mu_0^{-1}Z^{2-p}\sum_Qm_{iQ}\sW_{iQ}^p$, and $\int\sW_{iQ}^p\le KE_{iQ}/m_{iQ}$ by \eqref{eq:scalar}. So this part contributes at most $C_n\mu_0^{-1}Z^{2-p}KE$.
+
+\emph{Part 3: the rest.} Here, for every $i$,
+\[
+\tfrac12\mu_0S_0\le\sum_Qm_{iQ}\sW_{iQ}^2\one_{\{\sW_{iQ}\le Z\sqrt{S_0}\}}\le(Z\sqrt{S_0})^{2-2a}\sum_Qm_{iQ}\sW_{iQ}^{2a} ,
+\]
+and therefore
+\[
+\prod_{i=1}^n|F_i|^{p/n}\le S_0^{na}\le\Bigl(\frac2{\mu_0}\Bigr)^nZ^{2n(1-a)}\sum_{(Q_1,\dots,Q_n)}\prod_{i=1}^nm_{iQ_i}\sW_{iQ_i}^{p/n} .
+\]
+By Lemma~\ref{lem:single} and \eqref{eq:mQ} this part contributes at most $C_n\mu_0^{-n}Z^{2n(1-a)}(1+(R_0+\varpi)K)E$.
+
+\emph{The exponents.} We have $\mu_0^{a_*}=R_0^{1/(10n(n-1)^2)}=R_0^{3\alpha_*}$. As $p-2\ge\frac2{n-1}$, we have $\mu_0^{-1}Z^{2-p}\le Z^{-1/(n-1)}\le R_0^{3\alpha_*}$. As $a\ge\frac1{n-1}$,
+\[
+\mu_0^{-n}Z^{2n(1-a)}\le Z^{\frac n{n-1}+\frac{2n(n-2)}{n-1}}=R_0^{-\frac{2n-3}{10(n-1)}}\le R_0^{-1/5} .
+\]
+Together with \eqref{eq:halve} we obtain
+\[
+\cI(F)\le C_n\Bigl[R_0^{-\frac15-\alpha_*}+\bigl(R_0^{2\alpha_*}+R_0^{\frac45-\alpha_*}+\varpi\,R_0^{-\frac15-\alpha_*}\bigr)K\Bigr]E .
+\]
+We choose $R_0$ small, depending on $n$ and $\tau$, and then $\varpi\le\epsilon(n,\tau)$ small, so that the factor of $KE$ is at most $\tau$. With the case $s>R_0$ this proves Proposition~\ref{prop:rec}(c), and with it Theorem~\ref{thm:B}.\qed
+
+\section{Remarks}\label{sec:remarks}
+
+\emph{Where the exponent enters.} In the proof of Theorem~\ref{thm:A} the condition $p<\frac{2n}{n-1}$ is used only in the condition $(r-1)p<2r$ for the last rank $r=n$, and, for $n=2$, in $q<2$. For $n\ge3$ the ranks $r\le n-1$ allow all $p<\min(4,\frac{2(n-1)}{n-2})$. For $n=3$ these are all $p<4=p_c$. So in dimension three only the inequality $M_3\le C_\tau+\tau K$ for the top rank is missing in the range $3+\eps_3\le p<4$.
+
+\emph{Other hypersurfaces.} The proof uses that the paraboloid is the graph of a quadratic polynomial, through the exact identity \eqref{eq:defect} and its behaviour under linear maps, and that the quadratic form is positive definite, in \eqref{eq:cone} and in Section~\ref{sec:raise}. Except for the affine images of the paraboloid no other hypersurface is covered.
+
+\emph{Constants.} All steps except Lemma~\ref{lem:detect} give explicit constants. Because of that lemma we have no explicit value of $C$ or of $\eps_n$.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent wrote a first version of the proofs of Theorems~\ref{thm:A} and~\ref{thm:B}, by adapting the preprints \cite{Yan26} and \cite{Wan26}. A second AI agent audited that version, line by line and with computer checks of the algebraic identities. It found no false step, asked for several repairs and supplied the arguments for them. Further AI agents, who did not know its findings, derived the proofs again and found no false step either. All these auditors run on the same kind of model, so this is not a fully independent check. The most important repair concerns Theorem~\ref{thm:B}: the constants in Lemma~\ref{lem:detect} have to be uniform in $p$, and this had been used without a proof. The other repairs are the cutoffs in the integrations over $\R^n$, the passage to the regions of Bourgain and Demeter, the choice of the coordinates in the proof of Lemma~\ref{lem:single}, the measurable choice of reference frequencies, and some short arguments. The first agent then wrote the present paper. It contains all these repairs, more details and a new notation. The audit concerned the first version. The same auditing agent, with further AI agents as helpers, then read the present text line by line and repeated the computer checks in its notation. It found no false step and asked for a number of small corrections, which have been made. The proofs are unrefereed and have not been checked by a human.
+
+\begin{thebibliography}{99}
+
+\bibitem[BCT06]{BCT06} J.~Bennett, A.~Carbery and T.~Tao, \emph{On the multilinear restriction and Kakeya conjectures}, Acta Math. \textbf{196} (2006), no.~2, 261--302; arXiv:math/0509262v1.
+
+\bibitem[BD15]{BD15} J.~Bourgain and C.~Demeter, \emph{The proof of the $l^2$ decoupling conjecture}, Ann. of Math. (2) \textbf{182} (2015), no.~1, 351--389; arXiv:1403.5335v3. We use the numbering of the arXiv version.
+
+\bibitem[DFGGL26]{DFGGL26} Y.~Deng, C.~Fan, S.~Guo, Z.~Guo and Y.~Luo, \emph{Sharp Strichartz estimates on the one-dimensional torus}, arXiv:2609.18670v2, 28 October 2026. Preprint, not refereed.
+
+\bibitem[Du26a]{Du26a} J.~Du, \emph{Parabola decoupling inequalities with constant loss}, arXiv:2612.14426v1, 9 December 2026. Preprint, not refereed.
+
+\bibitem[Du26b]{Du26b} J.~Du, \emph{The sharp logarithmic loss in parabola decoupling}, arXiv:2612.33886v1, 21 December 2026. Preprint, not refereed.
+
+\bibitem[GMW24]{GMW24} L.~Guth, D.~Maldague and H.~Wang, \emph{Improved decoupling for the parabola}, J. Eur. Math. Soc. (JEMS) \textbf{26} (2024), no.~3, 875--917; arXiv:2009.07953v1. We used the arXiv version.
+
+\bibitem[LX26]{LX26} X.~Lai and S.~Xu, \emph{Sharp endpoint decoupling for the paraboloid in three dimensions}, arXiv:2612.26385v1, 16 December 2026. Preprint, not refereed.
+
+\bibitem[OR26]{OR26} I.~Oliveira and J.~Ramos, \emph{An elementary proof of sharp $\ell^2$ decoupling for the paraboloid in $\R^3$}, arXiv:2612.38022v1, 22 December 2026. Preprint, not refereed.
+
+\bibitem[Tem26]{Tem26} F.~Temur, \emph{The square function estimates for cones in arbitrary dimensions and elliptic quadrics}, arXiv:2611.07085v1, 4 November 2026. Preprint, not refereed.
+
+\bibitem[Wan26]{Wan26} Z.~Wang, \emph{Lossless Strichartz estimates and observability on arbitrary flat tori}, hexagon:2612.09439v2, 27 December 2026. Preprint, not refereed.
+
+\bibitem[Yan26]{Yan26} K.~Yang, \emph{Lossless global endpoint Strichartz estimates on waveguides via subcritical periodic Strichartz estimates}, arXiv:2612.31158v1, 18 December 2026. Preprint, not refereed.
+
+\end{thebibliography}
+
+\end{document}

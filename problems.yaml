@@ -4167,7 +4167,7 @@ problems:
   paper: Bourgain–Demeter, arXiv:1403.5335 (2014)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'partial (passed a hostile audit; the auditor also read the final paper): for the paraboloid in R^n the loss δ^{−ε} can be replaced by a constant C(n,p) for 2 ≤ p < 2n/(n−1) in every dimension n ≥ 2, and for 2 ≤ p < 2n/(n−1) + ε_n with some ε_n > 0 in every dimension n ≥ 3; for n = 2 this is contained in a theorem of J. Du (arXiv:2612.14426, p < 6); for n ≥ 3 we know of no earlier exponent p > 2 with a constant. Method: the heat flow of Kailong Yang and Ziming Wang for exponential sums, carried over to arbitrary functions with Fourier support in caps. Open: 2n/(n−1) + ε_n ≤ p < 2(n+1)/(n−1) for n ≥ 3. AI-generated proof, not refereed, not checked by a human'
   slug: removing-loss-subcritical-l2-decoupling
   pdf: problems/p344-removing-loss-subcritical-l2-decoupling/problem.pdf
   solution: ''
