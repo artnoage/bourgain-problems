@@ -69,7 +69,7 @@ Dichotomy conjecture for restriction algebras
 The catalog's one-line summary of the same question is: Dichotomy conjecture for restriction algebras.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{OPEN}; evidence updated on 22~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{OPEN}; revised on 29~December 2026: \textbf{PARTIALLY SOLVED} (the circle group, claimed; proof checked by this project).
 
 Pointer in the status table: Bourgain, LNM 1267 (1987) (groups of bounded order); Kahane--Katznelson, C. R. 345 (2007).
 
@@ -82,8 +82,10 @@ Bourgain, ICM 1986 pp. 875--876: "A still open problem in Harmonic Analysis is t
 \item A partial result for the original problem: J. Bourgain, "A density condition for analyticity of the restriction algebra", in: Geometrical Aspects of Functional Analysis (Israel Seminar 1985/86), Lecture Notes in Math. 1267, Springer 1987, 151--156. For \(\Lambda\subset\Gamma\) let \(\rho_\Lambda(k)\) be the largest number such that every \(E\subset\Lambda\) with \(k\) elements contains a dissociated set with \(\rho_\Lambda(k)\) elements. Then \(\Lambda\) is a Sidon set if and only if \(\inf_k\rho_\Lambda(k)/k>0\). Proposition 3 (p. 152): if the elements of G have bounded order (for example, G is the Cantor group), then either \(A(\Lambda)\) is analytic or there is \(\delta>0\) with \(\rho_\Lambda(k)\ge k^\delta\) for all \(k\). The same page says: "Conjecture (*) has not been settled for any infinite group \(G\)." (We read pp. 151--152 only, not the proof.)
 \item Bourgain proved the Banach-space (cotype) version (IHES/M/85/11, Theorem 2) and the tensor-algebra version (Trans. AMS 293 (1986)).
 \end{itemize}
+\paragraph{Added on 29~December 2026}
+{\sloppy The circle group is settled (claimed): A.~Uyar, "The Sidon--analyticity dichotomy on the integers", preprint, 28~December 2026, Zenodo, doi:10.5281/zenodo.25705883, Theorem~1. For every set \(\Lambda\) of integers, either \(\Lambda\) is a Sidon set, or every function \(F\colon(-\delta,\delta)\to\mathbf C\) with \(F\circ\varphi\in A(\Lambda)\) for all real \(\varphi\in A(\Lambda)\) with \(\|\varphi\|_\infty<\delta\) is real analytic near \(0\), and never both. This also answers Problem~1 of Kahane and Katznelson (2007) and the main question of Problem~96 of Green's list. The preprint is unrefereed and AI-assisted. This project rebuilt its Lean~4 proof and checked the statements and the written proof on 29~December 2026, without finding a gap; the report is in the folder \texttt{source/hunt-2026-12-29/lit-checks} of this collection.\par}
 \paragraph{What remains}
-for groups of bounded order, the sets \(\Lambda\) that are not Sidon sets and satisfy \(\rho_\Lambda(k)\ge k^\delta\) for some \(\delta>0\); for the circle group, the whole question.
+infinite compact abelian groups other than the circle; in particular, for groups of bounded order, the sets \(\Lambda\) that are not Sidon sets and satisfy \(\rho_\Lambda(k)\ge k^\delta\) for some \(\delta>0\).
 \paragraph{Most recent source confirming openness}
 B. Green, "100 open problems", Problem 96 (version of 30 January 2026): "Is every set \(\Lambda\subset\mathbb Z\) either a Sidon set, or a set of analyticity?" Also Kahane--Katznelson 2007 (quoted).
 

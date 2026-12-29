@@ -77,10 +77,12 @@ Pointer in the status table: Cushman-Demeter-Wu arXiv:2608.12316; Xie-Zhang arXi
 
 \paragraph{Evidence}
 J$_{3}$ is done. Cushman-Demeter-Wu, arXiv:2608.12316 (Aug 2026, unrefereed): J$_{3}$(P$_{n}$) << |P$_{n}$|$^{3+eps}$ ("we settle a conjecture from Krishnapur-Kurlberg-Wigman and Bombieri-Bourgain"). G. Xie, C. Zhang, arXiv:2610.37423 (v2 Nov 2026, unrefereed): J$_{3}$(P$_{n}$) <= C|P$_{n}$|$^{3}$ with an absolute constant, plus J$_{k}$(P$_{n}$) <= C|P$_{n}$|$^{2k-3-delta}$ for all k >= 4.
+\paragraph{Added on 29~December 2026}
+{\sloppy (1) All \(k\) (claimed): L.~Zhang, W.~Zhang, "Bourgain's conjecture for the two-torus via Vojta's height inequality", arXiv:2612.21341v1 (14~December 2026, unrefereed, developed with AI tools), Theorem~A, gives \(\|\sum_{x\in P_n}a_xe(x\cdot\theta)\|_{L^p(\mathbb T^2)}\le C_p\|a\|_2\) for every finite \(p\). With \(a_x=1\) and \(p=2k\) this is \(J_k(P_n)\le C_k|P_n|^k\) for every \(k\). The statement has a Lean proof, which this project rebuilt and kernel-checked (see problem P112). (2) Almost all solutions are trivial (claimed, not checked by us): M.~Gladden, "Gaussian limits for deterministic waves on every lattice circle", hexagon:2612.08185v2 (27~December 2026, primarily AI-generated), Proposition~2.4 and (2.4). With equal coefficients it would give \(J_3(P_n)=(15+o(1))|P_n|^3\) as \(|P_n|\to\infty\), where \(15|P_n|^3\) is the main term of the number of solutions that cancel in pairs (our reading; the paper does not mention the conjecture of Bombieri and Bourgain).\par}
 \paragraph{What remains}
-J$_{k}$(P$_{n}$) <= C$_{k}$ |P$_{n}$|$^{k}$ for k >= 4; the statement that almost all solutions of the six-term system are trivial, i.e. the asymptotic count, which these papers do not claim.
+an independent check of the asymptotic count, that is of the statement that almost all solutions of the six-term system are trivial.
 \paragraph{Most recent source confirming openness}
-Xie-Zhang (Nov 2026): "For k >= 4, the conjecture remains open. ... Proving (1.13) may require new ideas."
+Xie-Zhang (Nov 2026): "For k >= 4, the conjecture remains open. ... Proving (1.13) may require new ideas." (superseded for the bound by Zhang-Zhang, claimed)
 
 \section{Our progress}
 No progress yet.
