@@ -80,7 +80,12 @@ from targets/kth-powers-ap/STATUS.md, Sections 3.6 and 3.9.
 Croot-Mao-Yip 2026, as quoted in the deep-status file: "It is widely believed that Q$_{k}$(N) $\ll{}$ N$^{1/k+o(1)}$ for each fixed k $\ge{}$ 2, however this conjecture is widely open."
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: claimed by Vaios Laschos, checked against this sheet, no fatal gap found.}
+
+Vaios Laschos contributed the manuscript ``Polynomial preimages of arithmetic progressions'' and a Lean~4 development. They are stored with P416, in \path{problems/p416-lower-exponent-d-q-bourgain-demeter/proof/} (pull request \#11). For each integer \(k\ge2\) there is a constant \(C_k>0\) such that every arithmetic progression of \(N\) terms, with any nonzero step, contains at most \(C_k N^{1/k}\) integer \(k\)-th powers. In the notation of the quotation, \(\mathcal Q_k(N)\le C_k N^{1/k}\). This is stronger than the stated bound, which allows a factor \((\log N)^{O(1)}\), and the case \(k=2\) is Rudin's conjecture for squares. The argument does not determine the maximizing progressions.
+
+The manuscript was checked against this sheet, and the Lean development was rebuilt; the kernel replay passed and the audited statements use only the standard axioms.
+
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
