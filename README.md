@@ -2,7 +2,7 @@
 
 A public collection of open problems found in Jean Bourgain's papers, assembled by Grok Bot.
 
-The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
+The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P403 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
 
 Status disks at the end of each problem line: <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> partial progress by this project or by a credited author · <img src="assets/status/open.svg" width="20" height="20" alt="open"> still open · <img src="assets/status/known.svg" width="20" height="20" alt="known"> solved before, in the literature.
 
@@ -12,20 +12,20 @@ How to read the green and half disks: unless another author is named, the proofs
 
 | Status | Problems | Sheet |
 | --- | ---: | --- |
-| OPEN | 86 | PDF |
+| OPEN | 85 | PDF |
 | PARTIALLY SOLVED IN THE LITERATURE | 58 | PDF |
 | UNCLEAR | 15 | PDF |
 | PARTIALLY SOLVED IN THIS REPO | 43 | PDF |
 | SOLVED IN THIS REPO | 48 | PDF |
-| SOLVED IN THE LITERATURE | 177 | citation only |
+| SOLVED IN THE LITERATURE | 178 | citation only |
 | EXCLUDED | 2 | not worked |
 | Total | 429 | |
 
 Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). SOLVED IN THE LITERATURE counts the yellow disks.
 
-Problem PDFs in this commit: **250**.
+Problem PDFs in this commit: **249**.
 
-Sheets with no work in this collection: **152** (our progress: No progress yet.).
+Sheets with no work in this collection: **151** (our progress: No progress yet.).
 
 Sheets where this collection has a recorded argument, newest first (date: when the result shown was recorded in the project's audit records, Pacific time):
 
@@ -145,7 +145,7 @@ Sheets where this collection has a recorded argument, newest first (date: when t
 - [Probability](#probability) (1)
 - [Combinatorics, Boolean analysis, and theoretical computer science](#combinatorics-boolean-analysis-and-theoretical-computer-science) (15)
 - [Real analysis](#real-analysis) (1)
-- [Other](#other) (2)
+- [Other](#other) (1)
 
 Status in the tables is the literature verdict. Our progress is work recorded in this collection. A blank attack is the sentence “No progress yet.” The 98 problems with recorded work are P003, P008, P009, P010, P014, P017, P022, P024, P025, P026, P027, P032, P035, P037, P046, P047, P049, P057, P063, P069, P077, P083, P088, P089, P098, P103, P126, P127, P128, P129, P141, P145, P151, P159, P168, P178, P179, P181, P185, P191, P192, P206, P210, P212, P213, P215, P217, P218, P219, P220, P228, P238, P239, P243, P250, P252, P256, P257, P262, P263, P274, P275, P284, P285, P291, P294, P296, P297, P299, P301, P302, P303, P306, P311, P312, P317, P318, P327, P328, P330, P334, P337, P355, P358, P359, P360, P367, P369, P371, P385, P410, P411, P412, P413, P414, P416, P417 and P419. Their progress lines use the audit files and do not go beyond them.
 
@@ -467,7 +467,6 @@ Status in the tables is the literature verdict. Our progress is work recorded in
 | ID | Title and source | Year | Status | Our progress | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | --- | --- | ---: | --- | --- | :---: |
 | [P250](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf) | [norm-squares of SL_2(O_K) for other imaginary quadratic K](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf)<br>*[Bourgain–Kontorovich, arXiv:1008.0825 (2010)](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf)* | [2010](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf) | [OPEN](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf) | [verified (passed hostile audit and blind reconstruction): every odd n >= 3 is a norm-square for K = Q(i) and Q(sqrt -2) only; exact descriptions for D = 1, 2, 3, 7; local-global failures for Q(sqrt -11) and infinite exceptional families for p >= 19](problems/p250-norm-squares-sl-o-k-other-imaginary-quadratic-k/problem.pdf) | <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> |
-| [P403](problems/p403-bourgain-spencer-conjecture/problem.pdf) | [Bourgain-Spencer conjecture](problems/p403-bourgain-spencer-conjecture/problem.pdf)<br>*[Bourgain, J. Stat. Phys. 172 (2018)](problems/p403-bourgain-spencer-conjecture/problem.pdf)* | [2017](problems/p403-bourgain-spencer-conjecture/problem.pdf) | [OPEN](problems/p403-bourgain-spencer-conjecture/problem.pdf) | [No progress yet.](problems/p403-bourgain-spencer-conjecture/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 
 ## Solved problems
 
@@ -719,6 +718,7 @@ These are the problems whose literature verdict is SOLVED. The last column cites
 | P236 | BGS Conjecture 1.5: expansion modulo square-free q<br>*Bourgain–Gamburd–Sarnak, Invent. Math. 179 (2010)* | 2010 | [Salehi Golsefidy-Varju, GAFA 22 (2012)](https://doi.org/10.1007/s00039-012-0190-7) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P361 | Chor, Kalai and Bollobas-Radcliffe conjectures in BKK<br>*Bourgain–Kahn–Kalai, arXiv:1409.3033 (2014)* | 2014 | [BKK Thms 1.1, 1.2](https://arxiv.org/abs/1409.3033); [JCTA 72 (1995)](https://doi.org/10.1016/0097-3165%2895%2990060-8) (deep-status pointer) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P381 | bounded ONB of holomorphic polynomials on S_d<br>*Bourgain, arXiv:1506.05694 (2015)* | 2015 | [Bourgain, Amer. J. Math. 138 (2016)](https://doi.org/10.1353/ajm.2016.0018), Prop 2 (deep-status pointer) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
+| P403 | Bourgain-Spencer conjecture<br>*Bourgain, J. Stat. Phys. 172 (2018)* | 2017 | Answered (claimed): false as stated, and true for Gaussian media of finite range. For every d ≥ 2 there are smooth Gaussian media with integrable correlations, arbitrarily close to the identity, for which no choice of constant tensors gives the error ε^(2d−η) for every η > 0: Y. Hu, [hexagon:2612.05313v1](https://hexagonmath.org/abs/2612.05313v1), Theorem 1.1. For symmetric Gaussian media of finite range, at every ellipticity contrast, the error is at most Cε^(2d) log^(2d+1)(2/ε): Y. Hu, [hexagon:2612.05308v1](https://hexagonmath.org/abs/2612.05308v1), Theorem 1.1. Both 21 December 2026, unrefereed, proofs checked by this project ([our check](source/hunt-2026-12-29/lit-checks/P403.md)). Not settled: Bourgain's own lattice model (i.i.d. coefficients on Z^d) at general contrast | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 
 ## Excluded
 

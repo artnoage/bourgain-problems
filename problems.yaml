@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P068, P403 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -4859,12 +4859,12 @@ problems:
   area: Other
   year: 2017
   paper: Bourgain, J. Stat. Phys. 172 (2018)
-  status: OPEN
-  status_label: OPEN
-  our_progress: No progress yet.
-  slug: bourgain-spencer-conjecture
-  pdf: problems/p403-bourgain-spencer-conjecture/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed): negative as stated, positive for finite-range Gaussian media'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Answered (claimed): false as stated, and true for Gaussian media of finite range. For every d ≥ 2 there are smooth Gaussian media with integrable correlations, arbitrarily close to the identity, for which no choice of constant tensors gives the error ε^(2d−η) for every η > 0: Y. Hu, hexagon:2612.05313v1, Theorem 1.1. For symmetric Gaussian media of finite range, at every ellipticity contrast, the error is at most Cε^(2d) log^(2d+1)(2/ε): Y. Hu, hexagon:2612.05308v1, Theorem 1.1. Both 21 December 2026, unrefereed, proofs checked by this project (our check). Not settled: Bourgain''s own lattice model (i.i.d. coefficients on Z^d) at general contrast'
 - id: P404
   title: Dimension-free r-variational bounds for general convex bodies outside 3/2 < p < 4
   area: Convex and metric geometry
