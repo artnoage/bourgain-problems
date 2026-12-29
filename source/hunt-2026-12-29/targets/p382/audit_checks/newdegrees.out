@@ -1,0 +1,106 @@
+q=5^1 |G|=120 #irr=9 #new=8 new degrees [deg,mult]=
+[ [ 2, 2 ], [ 3, 2 ], [ 4, 2 ], [ 5, 1 ], [ 6, 1 ] ]
+    odd under -e: [ [ 2, 2 ], [ 4, 1 ], [ 6, 1 ] ]  even: 
+[ [ 3, 2 ], [ 4, 1 ], [ 5, 1 ] ]
+    min new degree=2  bound D_q=p^(r-1)(p-1)/2=
+2 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 1580
+q=7^1 |G|=336 #irr=11 #new=10 new degrees [deg,mult]=
+[ [ 3, 2 ], [ 4, 2 ], [ 6, 3 ], [ 7, 1 ], [ 8, 2 ] ]
+    odd under -e: [ [ 4, 2 ], [ 6, 2 ], [ 8, 1 ] ]  even: 
+[ [ 3, 2 ], [ 6, 1 ], [ 7, 1 ], [ 8, 1 ] ]
+    min new degree=3  bound D_q=p^(r-1)(p-1)/2=
+3 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 1631
+q=11^1 |G|=1320 #irr=15 #new=14 new degrees [deg,mult]=
+[ [ 5, 2 ], [ 6, 2 ], [ 10, 5 ], [ 11, 1 ], [ 12, 4 ] ]
+    odd under -e: [ [ 6, 2 ], [ 10, 3 ], [ 12, 2 ] ]  even: 
+[ [ 5, 2 ], [ 10, 2 ], [ 11, 1 ], [ 12, 2 ] ]
+    min new degree=5  bound D_q=p^(r-1)(p-1)/2=
+5 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 1846
+q=13^1 |G|=2184 #irr=17 #new=16 new degrees [deg,mult]=
+[ [ 6, 2 ], [ 7, 2 ], [ 12, 6 ], [ 13, 1 ], [ 14, 5 ] ]
+    odd under -e: [ [ 6, 2 ], [ 12, 3 ], [ 14, 3 ] ]  even: 
+[ [ 7, 2 ], [ 12, 3 ], [ 13, 1 ], [ 14, 2 ] ]
+    min new degree=6  bound D_q=p^(r-1)(p-1)/2=
+6 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 2282
+q=17^1 |G|=4896 #irr=21 #new=20 new degrees [deg,mult]=
+[ [ 8, 2 ], [ 9, 2 ], [ 16, 8 ], [ 17, 1 ], [ 18, 7 ] ]
+    odd under -e: [ [ 8, 2 ], [ 16, 4 ], [ 18, 4 ] ]  even: 
+[ [ 9, 2 ], [ 16, 4 ], [ 17, 1 ], [ 18, 3 ] ]
+    min new degree=8  bound D_q=p^(r-1)(p-1)/2=
+8 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 4953
+q=19^1 |G|=6840 #irr=23 #new=22 new degrees [deg,mult]=
+[ [ 9, 2 ], [ 10, 2 ], [ 18, 9 ], [ 19, 1 ], [ 20, 8 ] ]
+    odd under -e: [ [ 10, 2 ], [ 18, 5 ], [ 20, 4 ] ]  even: 
+[ [ 9, 2 ], [ 18, 4 ], [ 19, 1 ], [ 20, 4 ] ]
+    min new degree=9  bound D_q=p^(r-1)(p-1)/2=
+9 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 10365
+q=23^1 |G|=12144 #irr=27 #new=26 new degrees [deg,mult]=
+[ [ 11, 2 ], [ 12, 2 ], [ 22, 11 ], [ 23, 1 ], [ 24, 10 ] ]
+    odd under -e: [ [ 12, 2 ], [ 22, 6 ], [ 24, 5 ] ]  even: 
+[ [ 11, 2 ], [ 22, 5 ], [ 23, 1 ], [ 24, 5 ] ]
+    min new degree=11  bound D_q=p^(r-1)(p-1)/2=
+11 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    time 12504
+normal closure of u(p^(r-1)) = K: ok; q=3^2 |G|=648 #irr=25 #new=
+18 new degrees [deg,mult]=[ [ 4, 12 ], [ 6, 4 ], [ 12, 2 ] ]
+    odd under -e: [ [ 4, 6 ], [ 6, 2 ], [ 12, 1 ] ]  even: 
+[ [ 4, 6 ], [ 6, 2 ], [ 12, 1 ] ]
+    min new degree=4  bound D_q=p^(r-1)(p-1)/2=
+3 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 12623
+normal closure of u(p^(r-1)) = K: ok; q=5^2 |G|=15000 #irr=49 #new=
+40 new degrees [deg,mult]=[ [ 12, 20 ], [ 20, 12 ], [ 30, 8 ] ]
+    odd under -e: [ [ 12, 10 ], [ 20, 6 ], [ 30, 4 ] ]  even: 
+[ [ 12, 10 ], [ 20, 6 ], [ 30, 4 ] ]
+    min new degree=12  bound D_q=p^(r-1)(p-1)/2=
+10 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 15129
+normal closure of u(p^(r-1)) = K: ok; q=3^3 |G|=17496 #irr=79 #new=
+54 new degrees [deg,mult]=[ [ 12, 36 ], [ 18, 12 ], [ 36, 6 ] ]
+    odd under -e: [ [ 12, 18 ], [ 18, 6 ], [ 36, 3 ] ]  even: 
+[ [ 12, 18 ], [ 18, 6 ], [ 36, 3 ] ]
+    min new degree=12  bound D_q=p^(r-1)(p-1)/2=
+9 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 20930
+normal closure of u(p^(r-1)) = K: ok; q=7^2 |G|=115248 #irr=81 #new=
+70 new degrees [deg,mult]=[ [ 24, 28 ], [ 42, 24 ], [ 56, 18 ] ]
+    odd under -e: [ [ 24, 14 ], [ 42, 12 ], [ 56, 9 ] ]  even: 
+[ [ 24, 14 ], [ 42, 12 ], [ 56, 9 ] ]
+    min new degree=24  bound D_q=p^(r-1)(p-1)/2=
+21 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 34128
+normal closure of u(p^(r-1)) = K: ok; q=3^4 |G|=472392 #irr=241 #new=
+162 new degrees [deg,mult]=[ [ 36, 108 ], [ 54, 36 ], [ 108, 18 ] ]
+    odd under -e: [ [ 36, 54 ], [ 54, 18 ], [ 108, 9 ] ]  even: 
+[ [ 36, 54 ], [ 54, 18 ], [ 108, 9 ] ]
+    min new degree=36  bound D_q=p^(r-1)(p-1)/2=
+27 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 92687
+normal closure of u(p^(r-1)) = K: ok; q=5^3 |G|=1875000 #irr=249 #new=
+200 new degrees [deg,mult]=[ [ 60, 100 ], [ 100, 60 ], [ 150, 40 ] ]
+    odd under -e: [ [ 60, 50 ], [ 100, 30 ], [ 150, 20 ] ]  even: 
+[ [ 60, 50 ], [ 100, 30 ], [ 150, 20 ] ]
+    min new degree=60  bound D_q=p^(r-1)(p-1)/2=
+50 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 258572
+normal closure of u(p^(r-1)) = K: ok; q=11^2 |G|=1756920 #irr=169 #new=
+154 new degrees [deg,mult]=[ [ 60, 44 ], [ 110, 60 ], [ 132, 50 ] ]
+    odd under -e: [ [ 60, 22 ], [ 110, 30 ], [ 132, 25 ] ]  even: 
+[ [ 60, 22 ], [ 110, 30 ], [ 132, 25 ] ]
+    min new degree=60  bound D_q=p^(r-1)(p-1)/2=
+55 holds: true  sum deg^2 over new = |G_q|-|G_(q/p)| : true
+    agrees with the classical list p^(r-1)(p+-1), p^(r-2)(p^2-1)/2: true
+    time 411495
+done

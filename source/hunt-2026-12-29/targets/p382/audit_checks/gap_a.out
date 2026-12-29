@@ -1,0 +1,24 @@
+K = 6  delta = 0.362007839899
+K = 8  delta = 0.362008294805
+K = 10  delta = 0.362008202281
+K = 12  delta = 0.362008206131
+trivial representation, |eigenvalues| at s=delta: ['1.0000', '0.5283', '0.4869', '0.2271']
+q=   121 = 11^2           |G_q|=     1756920  b=0.0  spectral radius on new functions: even 0.7180  odd 0.6305   (24s)
+q=   121 = 11^2           |G_q|=     1756920  b=0.5  spectral radius on new functions: even 0.6849  odd 0.6642   (42s)
+q=   121 = 11^2           |G_q|=     1756920  b=1.0  spectral radius on new functions: even 0.6498  odd 0.6412   (60s)
+q=   169 = 13^2           |G_q|=     4798248  b=0.0  spectral radius on new functions: even 0.7359  odd 0.6975   (56s)
+q=   169 = 13^2           |G_q|=     4798248  b=0.5  spectral radius on new functions: even 0.6786  odd 0.6530   (105s)
+q=   169 = 13^2           |G_q|=     4798248  b=1.0  spectral radius on new functions: even 0.6692  odd 0.6284   (167s)
+q=   143 = 11*13          |G_q|=     2882880  b=0.0  spectral radius on new functions: even 0.7792  odd 0.6420   (51s)
+q=   143 = 11*13          |G_q|=     2882880  b=0.5  spectral radius on new functions: even 0.7029  odd 0.7213   (99s)
+q=   143 = 11*13          |G_q|=     2882880  b=1.0  spectral radius on new functions: even 0.6812  odd 0.6810   (155s)
+q=   187 = 11*17          |G_q|=     6462720  b=0.0  spectral radius on new functions: even 0.7416  odd 0.6875   (90s)
+q=   187 = 11*17          |G_q|=     6462720  b=0.5  spectral radius on new functions: even 0.6825  odd 0.6734   (181s)
+q=   187 = 11*17          |G_q|=     6462720  b=1.0  spectral radius on new functions: even 0.6632  odd 0.6502   (305s)
+q=   209 = 11*19          |G_q|=     9028800  b=0.0  spectral radius on new functions: even 0.7706  odd 0.7802   (166s)
+q=   209 = 11*19          |G_q|=     9028800  b=0.5  spectral radius on new functions: even 0.7194  odd 0.7256   (319s)
+q=   209 = 11*19          |G_q|=     9028800  b=1.0  spectral radius on new functions: even 0.6891  odd 0.6857   (478s)
+q=   221 = 13*17          |G_q|=    10692864  b=0.0  spectral radius on new functions: even 0.7997  odd 0.6262   (196s)
+q=   221 = 13*17          |G_q|=    10692864  b=0.5  spectral radius on new functions: even 0.7378  odd 0.6264   (374s)
+q=   221 = 13*17          |G_q|=    10692864  b=1.0  spectral radius on new functions: even 0.6856  odd 0.6187   (538s)
+done

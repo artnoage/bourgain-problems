@@ -1,0 +1,19 @@
+E1 ok: (3.3), (3.4) for 55 waves
+E2 ok: Lemma 7, conditions and coefficients, 3000 choices
+E3 ok: Corollary C, centres and partition for 4000 values of rho; affine map
+E4 ok: exponents in the proof of Proposition 1; (p-2)/(2p) in Section 1.3
+E5 ok: second derivative behind (4.10): -2 eta Y^2 plus terms C eta |X|(|X|+|Y|)
+E6 ok: Hessian in Lemma 8; the splitting d' + d'' in Lemma 13
+E7 ok: (7.2) and the strip condition before (7.4), 175 cases
+E8 ok: Section 9 for 420 waves (2<=n<=6, all r<n, all i, all families, both principal windows)
+E9 ok: exponents of (7.6), (8.4), 8.2, 9.3; (8.1) and the bound for c_hl(E_h/m_h+E_l/m_l)
+E10 ok: (10.7) and x = N^T y, 300 components
+E11 ok: exponents of Section 10, 3<=n<=400, both ends and the middle of the interval
+E12 ok: gap conditions in the proof of Theorem B, 3<=n<=3000
+E13 ok: five grids; Lemma 11 on 480 random trees, largest normalised sums in (b): [0.737, 1.0, 0.718]
+E14 ok: formula after (5.13); Gaussian factors in 5.3 and 5.4
+ALL EXACT TESTS PASSED
+
+real	1m50.849s
+user	0m38.329s
+sys	0m0.155s

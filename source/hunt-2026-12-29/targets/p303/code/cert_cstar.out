@@ -1,0 +1,9 @@
+exact R_60: odd return probability      >= 0.22708955738596645
+exact R_60: largest even eigenvalue     >= 0.4325479872248513
+log det M_e = m1 w + m2 w^2 + ..., m1, m2 = 4/9 8/81
+int pi log det rho_e >= [-0.538282487252 +/- 2.08e-13]  (tail [-0.00612629 +/- 2.27e-9] )
+int log rho_-         >= [-0.326412788231 +/- 1.74e-13]  (tail [-0.0116077 +/- 3.03e-8] )
+int pi log pi = [0.0579071848588 +/- 1.65e-14]
+S >= [0.671637792649 +/- 1.95e-13]  needed > [0.662260965448 +/- 1.12e-13]
+smallest even eigenvalue <= [0.2050476263 +/- 4.04e-12]  < odd eigenvalue in [ [0.2270895574 +/- 1.41e-11] , [0.2784927038 +/- 3.27e-11] ] < largest even eigenvalue >= [0.4325479872 +/- 2.49e-11]
+CERTIFIED

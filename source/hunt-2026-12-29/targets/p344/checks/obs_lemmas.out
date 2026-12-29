@@ -1,0 +1,24 @@
+G4  Lemma 3(c), n=1, N0=4, components: 6, periodic grid
+   b=  4 cells=  1  largest quotient 1.722
+   b=  4 cells=  4  largest quotient 1.747
+   b=  4 cells= 16  largest quotient 1.836
+   b=  4 cells= 40  largest quotient 1.826
+   b= 16 cells=  1  largest quotient 1.598
+   b= 16 cells=  4  largest quotient 1.741
+   b= 16 cells= 16  largest quotient 1.821
+   b= 16 cells= 40  largest quotient 1.829
+   b= 64 cells=  1  largest quotient 1.596
+   b= 64 cells=  4  largest quotient 1.763
+   b= 64 cells= 16  largest quotient 1.800
+   b= 64 cells= 40  largest quotient 1.839
+   largest quotient over all cases 1.839
+G5  Lemma 13, model on a circle: K_A = projection to a frequency block, d_A = f_A * conj(g_A)
+   p=2.2 parents=  4  largest quotient 0.3157
+   p=2.2 parents= 16  largest quotient 0.1116
+   p=2.2 parents= 64  largest quotient 0.0357
+   p=3.0 parents=  4  largest quotient 0.2816
+   p=3.0 parents= 16  largest quotient 0.1799
+   p=3.0 parents= 64  largest quotient 0.0602
+   p=3.8 parents=  4  largest quotient 0.4142
+   p=3.8 parents= 16  largest quotient 0.3165
+   p=3.8 parents= 64  largest quotient 0.2068

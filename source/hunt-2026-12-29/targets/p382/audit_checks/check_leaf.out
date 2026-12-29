@@ -1,0 +1,16 @@
+(1.1) n_s a_t = a_t n_{e^t s}                        max error 3.6e-15
+(1.1) h_s a_t = a_t h_{e^-t s}                       max error 1.8e-15
+(8.2) beta_{x+}(x,xa_t) = t                          max error 1.0e-13
+(8.2) beta_{x-}(x,xa_t) = -t                         max error 1.0e-13
+(8.3) (zpn)^- = (zp)^-  [angle]                      max error 0.0e+00
+(8.3) beta_{g-}(o,zpn) = beta_{g-}(o,zp)             max error 7.5e-13
+(8.4) (xna_vh)^+ = (xn)^+  [angle]                   max error 2.2e-16
+(8.4) beta_{g+}(o,xna_vh) = beta_{g+}(o,xn)+v        max error 9.1e-13
+(8.4) |ds| = dv along the geodesic                   max error 1.0e-12
+(8.1) lambda^1_{gN} = ds/pi                          max error 1.9e-07
+(8.1) lambda^1_{gH} = ds/pi                          max error 3.8e-08
+(8.7) y_gamma n_{e^-t s}                             max error 1.9e-15
+
+real	0m5.703s
+user	0m5.673s
+sys	0m0.028s

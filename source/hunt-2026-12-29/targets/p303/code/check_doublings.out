@@ -1,0 +1,6 @@
+Fourier square: [R_16,W0]=0: True  [R_16,I]=0: True  I W0 I=-i W0^-1: True
+  char. polynomial factors (degree,multiplicity): [(1, 2), (2, 1)]
+  eigenvalues of R_16: [0.28358120272494347, 0.3844256931915879, 0.3844256931915879, 0.550075773274531]
+Grover square: eigenvalues of R_16 with multiplicity: {0.6582892248407006: 1, 0.2869760626927018: 1, 0.40694784466177225: 2}
+Grover triangle: eigenvalues of R_18 with multiplicity: {0.8014758564295178: 1, 0.2394614636443847: 2}
+C_0^3: R_300 = [[0.636612, -0.0, 0.0], [-0.0, 0.636612, 0.0], [0.0, 0.0, 0.546448]]  2/pi = 0.63662  8/pi-2 = 0.546479

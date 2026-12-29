@@ -1,0 +1,10 @@
+T1 ok: 55 waves
+T2 ok: 100 caps
+T3 ok: 55 frequencies
+T4 ok: 420 waves (2<=n<=6, all r<n, all i, both principal windows)
+T5 ok: 360 components
+T6 ok: exponents and gap conditions, 2<=n<=60; min over r<n of n^2(1-(r-1)q/r) = 12689/13924
+T7 ok
+T8 ok: random trees, worst normalised sums per layer [0.7402597402597403, 1.0, 0.7244444444444444] (bounds 1, 1, 1.2)
+   slow decay x_A ~ 1/k, depth 14: third sum per layer {'1': 0.499, '1/2': 0.583, '1/4': 0.705, '1/8': 0.001, '1/16': 0.001} sum over all layers 1.791
+ALL EXACT CHECKS PASSED

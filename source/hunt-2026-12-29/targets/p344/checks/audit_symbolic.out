@@ -1,0 +1,7 @@
+S1 ok, r = 1
+S1 ok, r = 2
+S1 ok, r = 3
+S2 ok: Hessian = g(1-g) al^2 - 2g(q-g)(X/Z)^{g/2} al be + (C q(q-1) - ...) be^2, positive for C large, X <= Z
+S3 ok
+S4: A11 = -a*(N*a - 1)/(2*N) | A22 = -2*N*a**3/(N*a - 1) | det = 0  (>= 0 when N a < 1)
+ALL SYMBOLIC CHECKS PASSED

@@ -1,0 +1,10 @@
+(1) pairs tested: 320698  failures: 0
+(2) q = 4  N_d N_d' = N_gcd for all d,d': True
+(2) q = 6  N_d N_d' = N_gcd for all d,d': True
+(2) q = 8  N_d N_d' = N_gcd for all d,d': True
+(2) q = 9  N_d N_d' = N_gcd for all d,d': True
+(2) q = 10  N_d N_d' = N_gcd for all d,d': True
+(2) q = 12  N_d N_d' = N_gcd for all d,d': True
+(2) sum of traces of e_d equals |G_q| for all q<=3000: True
+(3) (p-1)^3 >= 8p^2 for all primes 11<=p<10^6: True ; fails for [2, 3, 5, 7]
+(3) bound prod p^(r-1)(p-1)/2 >= q^(2/3) for 45714 moduli q<=200000 with all prime factors >=11: True

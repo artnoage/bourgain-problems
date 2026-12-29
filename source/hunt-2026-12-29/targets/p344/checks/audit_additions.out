@@ -1,0 +1,10 @@
+D1 ok: gap conditions at both ends of [p_*, p_*+1/(4n^2)], 3<=n<200, all r<n (exact)
+D2 ok: 2^k j mod 5 is a permutation of 0..4, k<200 (exact)
+D3 ok: constants 4^{1/a} 2^{n(r-1)} and G=1/a+n(r-1)/2 of A1; 26358 and 10408 cases
+D4 ok: lower bound in A1, Step 4; smallest quotient seen 0.306
+D5 ok: kernel comparison with C = e 2^{n/2}, and the bound for Phi on {f_l < nu S} for every i
+D6 ok: identities of A4 on 200 random systems, all indices (exact)
+D7 ok: cutoff identity of A2 in dimension 1: 272.050 = 272.050
+D8 ok: partition of unity of A3 in one variable, outer cubes included, 104 values of delta
+D9 ok: flow identity (3.2) of the note on one component, relative error 2e-10, and |H| <= 2u
+ALL CHECKS OF THE ADDITIONS PASSED

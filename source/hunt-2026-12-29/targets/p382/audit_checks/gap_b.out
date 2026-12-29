@@ -1,0 +1,16 @@
+K = 6  delta = 0.362007839899
+K = 8  delta = 0.362008294805
+K = 10  delta = 0.362008202281
+K = 12  delta = 0.362008206131
+trivial representation, |eigenvalues| at s=delta: ['1.0000', '0.5283', '0.4869', '0.2271']
+q=   289 = 17^2           |G_q|=    24054048  b=0.0  spectral radius on new functions: even 0.7656  odd 0.6223   (166s)
+q=   289 = 17^2           |G_q|=    24054048  b=1.0  spectral radius on new functions: even 0.6527  odd 0.6338   (342s)
+q=   361 = 19^2           |G_q|=    46915560  b=0.0  spectral radius on new functions: even 0.6991  odd 0.6969   (265s)
+q=   361 = 19^2           |G_q|=    46915560  b=1.0  spectral radius on new functions: even 0.6507  odd 0.6493   (525s)
+q=   529 = 23^2           |G_q|=   147756048  b=0.0  spectral radius on new functions: even 0.7140  odd 0.6154   (732s)
+q=   529 = 23^2           |G_q|=   147756048  b=1.0  spectral radius on new functions: even 0.6253  odd 0.6169   (1444s)
+q=   841 = 29^2           |G_q|=   594116040  b=0.0  spectral radius on new functions: even 0.6411  odd 0.6199   (458s)
+q=   841 = 29^2           |G_q|=   594116040  b=1.0  spectral radius on new functions: even 0.6145  odd 0.6129   (995s)
+q=   961 = 31^2           |G_q|=   886580160  b=0.0  spectral radius on new functions: even 0.6641  odd 0.6290   (733s)
+q=   961 = 31^2           |G_q|=   886580160  b=1.0  spectral radius on new functions: even 0.6145  odd 0.6131   (1446s)
+done

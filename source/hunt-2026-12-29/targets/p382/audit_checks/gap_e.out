@@ -1,0 +1,11 @@
+K = 6  delta = 0.362007839899
+K = 8  delta = 0.362008294805
+K = 10  delta = 0.362008202281
+K = 12  delta = 0.362008206131
+trivial representation, |eigenvalues| at s=delta: ['1.0000', '0.5283', '0.4869', '0.2271']
+q=    49 = 7^2            |G_q|=      115248  b=0.0  spectral radius on new functions: even 0.9284  odd 0.7378   (5s)
+q=   343 = 7^3            |G_q|=    39530064  b=0.0  spectral radius on new functions: even 0.8850  odd 0.7357   (212s)
+q=    25 = 5^2            |G_q|=       15000  b=0.0  spectral radius on new functions: even 0.7213  odd 0.6621   (1s)
+q=   125 = 5^3            |G_q|=     1875000  b=0.0  spectral radius on new functions: even 0.7627  odd 0.6361   (19s)
+q=   625 = 5^4            |G_q|=   234375000  b=0.0  spectral radius on new functions: even 0.7250  odd 0.6942   (1082s)
+done

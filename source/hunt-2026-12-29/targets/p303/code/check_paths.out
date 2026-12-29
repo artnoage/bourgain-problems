@@ -1,0 +1,4 @@
+paths per case: {'B3': 40, 'II': 44, 'B4': 29, 'B1': 36, 'B2': 105, 'B5a': 42, 'B5b->B2': 4}  samples checked: 57354  (with 40 digits: 5194 )
+violations: 0
+smallest distance of critical levels on the paths: {'B3': 0.0052, 'II': 2.9e-10, 'B4': 0.0052, 'B1': 0.00062, 'B2': 8e-05, 'B5a': 5.1e-07, 'B5b->B2': 0.00015}
+largest |r-r_*|+J^2 at the end: 0.0131
