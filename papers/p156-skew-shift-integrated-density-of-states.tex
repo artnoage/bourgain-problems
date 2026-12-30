@@ -1,0 +1,1660 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The integrated density of states of the skew-shift Schroedinger operator at large coupling},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{mainprop}{Proposition}
+\renewcommand{\themainprop}{\Alph{mainprop}}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\vf}{\varphi}
+\newcommand{\vr}{\varrho}
+\newcommand{\vt}{\vartheta}
+\newcommand{\vs}{\varsigma}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\be}{\mathbf e}
+\newcommand{\bn}{\mathbf n}
+\newcommand{\bt}{\mathbf t}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\mat}[1]{\mathsf{#1}}
+\newcommand{\Cnt}{\mathsf{Cnt}}
+\newcommand{\LDT}{\mathsf{LDT}}
+\newcommand{\NA}{\mathsf{NA}}
+\newcommand{\sw}{\mathsf w}
+\newcommand{\dt}[1]{\|#1\|_{\T}}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\spec}{spec}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\adj}{adj}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\mes}{mes}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\lc}{lc}
+
+\begin{document}
+\title[The integrated density of states of the skew-shift]{The integrated density of states of the skew-shift Schr\"odinger operator at large coupling}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 47B36; Secondary 81Q10, 82B44, 11P21}
+\keywords{Skew-shift, Schr\"odinger operators, integrated density of states, large deviation estimates, determinant method, integer points near curves}
+
+\begin{abstract}
+Let $v$ be a real analytic function on the circle that is not constant, and let $T(x,y)=(x+y,y+\omega)$ be the skew-shift on the torus. We consider the operators $(H(z)\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda v(x_k)\psi(k)$ on $\ell^2(\mathbb Z)$, where $x_k$ is the first coordinate of $T^kz$. We show that there is a finite set $F_v$ with the following property. For every Diophantine $\omega\notin F_v$ and every $\varepsilon>0$ there is $\lambda_0(v,\omega,\varepsilon)$ such that for all $\lambda\ge\lambda_0$ the integrated density of states has the modulus of continuity $C\exp(-(\log\frac1h)^{1-\varepsilon})$. For the cosine $F_v=\{0\}$, so no Diophantine frequency is excluded. Before, this was known for almost every $\omega$ with $\frac14-\varepsilon$ (and, by a remark in the literature, $\frac13$) in place of $1-\varepsilon$, but with a threshold for $\lambda$ that depends on $v$ only. The proof also gives a large deviation estimate for Green's functions with the exponent $1-\varepsilon$, and the bound $N^\varepsilon$ for the number of bad blocks of polylogarithmic length on every orbit of length $N$. For the last bound the determinant method of Bombieri and Pila is combined with an induction over scales, which shows that the curve of bad points is not close to an algebraic curve of bounded degree. H\"older continuity is not proved. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+Schlag \cite{Sch01} studied the integrated density of states of Schr\"odinger operators on $\Z^2$ with a quasi-periodic potential and a large coupling constant. His paper continues the work of Bourgain, Goldstein and Schlag \cite{BGS02} on the localization for these operators. The review of \cite{Sch01} in zbMATH (Zbl 1031.82023) says about \cite{BGS02}:
+\begin{quote}
+It was expected there that the integrated density of states has better regularity properties than could be proved by the method used there.
+\end{quote}
+The review of \cite{BGS01} (Zbl 0994.82044) begins with the same paragraph. In \cite{BGS01} the same authors treat operators on $\Z$ whose potential is given by the skew-shift. The reviews do not name a modulus of continuity as the goal. In this paper we study the question for the skew-shift: how regular is the integrated density of states at large coupling?
+
+\subsection{Results}\label{ss:results}
+Let $\T=\R/\Z$, and let $\dt t$ be the distance of $t\in\R$ to $\Z$. For an irrational number $\omega$ let $T(x,y)=(x+y,y+\omega)$. Then
+\begin{equation}\label{Tk}
+T^k(x,y)=(x_k,y_k),\qquad x_k=x+ky+\frac{k(k-1)}2\,\omega,\qquad y_k=y+k\omega\qquad(k\in\Z).
+\end{equation}
+Let $v:\T\to\R$ be real analytic and not constant, and let $\lambda>0$. For $z=(x,y)\in\T^2$ we consider the operator
+\[
+(H(z)\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda v(x_k)\psi(k)\qquad\text{on }\ell^2(\Z).
+\]
+For an interval $\Lambda\subset\Z$ let $H_\Lambda(z)$ be the restriction of $H(z)$ to $\Lambda$ with Dirichlet conditions. The integrated density of states is
+\begin{equation}\label{defids}
+\cN(E)=\lim_{L\to\infty}\frac1L\,\#\big\{\text{eigenvalues of }H_{[0,L-1]}(z)\text{ in }(-\infty,E]\big\}\qquad(E\in\R).
+\end{equation}
+In the situation of our theorems this limit exists for all $z$ and $E$, and it does not depend on $z$; see Section~\ref{ss:ids}.
+
+The number $\omega$ is called \emph{Diophantine} if there are $c_\omega>0$ and $A\ge1$ with
+\begin{equation}\label{dio}
+\dt{n\omega}\ge c_\omega|n|^{-A}\qquad\text{for all }n\in\Z\setminus\{0\}.
+\end{equation}
+Every $A\ge1$ is allowed. Almost every $\omega$ is Diophantine.
+
+\emph{The exceptional set.} For $\zeta\in\T$ and $Y\in\R$ let
+\begin{equation}\label{fpm}
+f_+(\zeta,Y)=v(\zeta+Y)-v(\zeta),\quad f_-(\zeta,Y)=v(\zeta+\omega-Y)-v(\zeta),\quad R(\zeta,Y)=\frac1{f_+(\zeta,Y)}+\frac1{f_-(\zeta,Y)} .
+\end{equation}
+Here $R(\zeta,Y)$ is defined if $f_+(\zeta,Y)f_-(\zeta,Y)\ne0$. These functions come from perturbation theory. If $x_k=\zeta$, then $x_{k+1}=\zeta+y_k$ and $x_{k-1}=\zeta+\omega-y_k$. So $\lambda f_\pm(\zeta,y_k)$ are the differences between the potential at the sites $k\pm1$ and the potential at the site $k$, and $-\lambda^{-1}R(\zeta,y_k)$ is the second order correction to the eigenvalue near $\lambda v(\zeta)$.
+
+Let $F_v$ be the set of all $\omega\in\T$ for which there is a point $x_*\in\T$ such that $Y\mapsto R(x_*,Y)$ is constant on the set of all $Y\in\R$ with $f_+(x_*,Y)f_-(x_*,Y)\ne0$. Proposition~\ref{prop:G} in Section~\ref{sec:exc} says that $F_v$ is finite for every $v$, and that $F_v=\{0\}$ if $v(x)=\cos(2\pi x)$.
+
+\begin{theorem}\label{thm:ids}
+Let $v:\T\to\R$ be real analytic and not constant, and let $\omega\notin F_v$ be Diophantine. For every $\ve>0$ there is $\lambda_0=\lambda_0(v,\omega,\ve)$ such that for every $\lambda\ge\lambda_0$ there is $C=C(v,\omega,\ve,\lambda)$ with
+\[
+|\cN(E)-\cN(E')|\le C\exp\Big(-\Big(\log\frac1{|E-E'|}\Big)^{1-\ve}\Big)\qquad\text{for all }E,E'\in\R\text{ with }0<|E-E'|\le\tfrac12 .
+\]
+\end{theorem}
+
+Since $F_v$ is finite, the theorem applies to almost every $\omega$ for every $v$. The number $0$ is not Diophantine. So for the cosine the theorem holds for every Diophantine $\omega$.
+
+The threshold $\lambda_0$ depends on $\ve$. For fixed $v$ and $\omega$ the theorem can also be stated as follows: there are $\lambda_1$ and a function $\lambda\mapsto\ve(\lambda)$ with $\ve(\lambda)\to0$ for $\lambda\to\infty$ such that for every $\lambda\ge\lambda_1$ the integrated density of states has the modulus of continuity $C_\lambda\exp(-(\log\frac1h)^{1-\ve(\lambda)})$. The threshold can be chosen uniformly for all $\omega$ that satisfy \eqref{dio} with the same constants and stay in a compact set that does not meet $F_v$; see Remark~\ref{rem:uniform}.
+
+The proof gives two other results. For $0<\ve\le\frac12$ let
+\[
+\beta=1-4\min\big(\tfrac\ve{10},\tfrac1{40}\big)\in(1-\ve,1).
+\]
+For $N\in\N$, $s>0$ and an energy $E$ we define in Section~\ref{ss:good} when a point $z\in\T^2$ is \emph{$(N,s)$-good}. The definition contains the following bounds for the Green's function $G_{[0,N-1]}(z)=(H_{[0,N-1]}(z)-E)^{-1}$ of the block $[0,N-1]$:
+\[
+\|G_{[0,N-1]}(z)\|<s\lambda^{N^\beta},\qquad|G_{[0,N-1]}(z)(m,n)|<s\lambda^{-|m-n|/4}\quad\text{for }|m-n|\ge\tfrac N{10} .
+\]
+A point $T^jz$ is $(N,s)$-good if and only if the block $[j,j+N-1]$ of the operator $H(z)$ has the corresponding properties.
+
+\begin{theorem}\label{thm:ldt}
+Let $v:\T\to\R$ be real analytic and not constant, let $\omega\notin F_v$ satisfy \eqref{dio}, and let $0<\ve\le\frac12$. The constants $c_\omega$ and $A$ of \eqref{dio} are regarded as fixed together with $\omega$. There are $\lambda_0$ and $N_0$, which depend on $v,\omega,\ve$ only, such that the following holds for all $\lambda\ge\lambda_0$, all integers $N\ge N_0$ and all $E\in\R$ with $|E|\le\lambda(\|v\|_\infty+1)$.
+\begin{itemize}
+\item[(i)] \textup{(large deviations)} For every $y\in\T$
+\[
+\mes\{x\in\T:(x,y)\text{ is not }(N,\tfrac14)\text{-good}\}\le\lambda^{-N^{1-\ve}} .
+\]
+\item[(ii)] \textup{(counting)} Let $D(N)=\lceil((4A+8)\log N)^6\rceil$. For every $z\in\T^2$ at most $N^\ve$ of the points $T^jz$, $0\le j\le N$, are not $(D(N),1)$-good.
+\end{itemize}
+\end{theorem}
+
+\subsection{Remarks on the exceptional set}
+For trigonometric polynomials the set $F_v$ is determined in Proposition~\ref{prop:trig}: it is not empty if and only if $v-\int_\T v$ is odd about some point of $\T$. The set $F_v$ can contain Diophantine numbers. If $\omega\in(0,\frac12)$ is Diophantine and
+\[
+v(x)=\sin(2\pi x)+\frac{\sin(4\pi x)}{2\cos(\pi\omega)} ,
+\]
+then $\omega\in F_v$; see \eqref{example}. For $\omega\in F_v$ our theorems say nothing. We do not know if they are true in this case; see Remark~\ref{rem:higher}.
+
+\subsection{What was known}\label{ss:known}
+\emph{The model of this paper.} For the skew-shift with a potential on $\T$, explicit exponents were obtained by K.~Tao and by W.~Liu. Write $h=|E-E'|$. K.~Tao \cite[Theorem~1.1]{Tao19b} proved the modulus of continuity $C\exp(-c(\log\frac1h)^{1/30})$ for the Lyapunov exponent. His earlier result \cite[Theorem~2]{Tao19a} is of the same form with an exponent that is not specified. Liu \cite[Theorem~3.25]{Liu22} proved
+\[
+|\cN(E)-\cN(E')|\le\exp\Big(-\Big(\log\frac1h\Big)^{\frac14-\ve}\Big)
+\]
+for every $\ve>0$ and all sufficiently small $h$, if $\omega$ satisfies a strong Diophantine condition, which almost every $\omega$ satisfies. By \cite[Remark~3.26]{Liu22} one can improve $\frac14$ to $\frac13$ with arguments from \cite{BGS01}. We do not know of a larger exponent in the literature.
+
+In these results the threshold for $\lambda$ depends on $v$ only. In Liu's theorem it is a number $\lambda_0(v)$ that depends neither on $\omega$ nor on $\ve$. In Theorem~\ref{thm:ids} it depends on $v$, $\omega$ and $\ve$. So Theorem~\ref{thm:ids} does not contain Liu's theorem. For $\lambda$ between $\lambda_0(v)$ and $\lambda_0(v,\omega,\ve)$ Theorem~\ref{thm:ids} says nothing, and there the results of \cite{Liu22} are the best that we know. This remark also applies to a fixed value of $\ve$: with $\ve=\frac12$ we get the exponent $\frac12$ in place of $\frac14-\ve$ or $\frac13$, but the threshold $\lambda_0(v,\omega,\frac12)$ still depends on $\omega$.
+
+\emph{Potentials on $\T^2$.} If the potential $v(x,y)$ depends on both variables, then the known exponents are smaller. According to \cite[p.~2076]{Liu22} the exponent in \cite{BGS01} is $\frac1{24}$. Liu \cite[Corollary~3.23]{Liu22} proved the exponent $\frac1{18}-\ve$ for almost every $\omega$. Wang, Peng and Piao \cite{WPP26} consider potentials on $\T^{2\mathfrak d}$ and the skew-shift with a frequency vector in $\T^{\mathfrak d}$. For the Lyapunov exponent, version~1 of their preprint has exponents in $(0,\frac1{24\mathfrak d})$ for frequencies in a set of positive measure, and version~2 has an exponent in $(0,1)$, which is not specified in the theorem, for all frequencies in a vector Diophantine class.
+
+\emph{The model on $\Z^2$.} For the operators of \cite{BGS02} and \cite{Sch01} on $\Z^2$ Liu \cite[Corollary~3.29]{Liu22} proved the exponent $\frac1{16}-\ve$ for almost every frequency vector, if $v$ is analytic and not constant on any line segment. The present paper contains nothing on this model.
+
+\emph{H\"older continuity for other operators.} For quasi-periodic operators on $\Z^{\mathfrak d}$ with an analytic potential on $\T$, a Diophantine frequency vector and large coupling, Cao, Shi and Zhang \cite[Theorem~1.7]{CSZ26} proved that the integrated density of states is H\"older continuous. For $\mathfrak d=1$ this was known before, by work of Goldstein and Schlag and of others; see \cite[Section~1.2.2]{CSZ26}. For a skew-shift with a potential $f(\{x\})$, where $f$ is nondecreasing and Lipschitz continuous on $[0,1]$ with a positive lower slope on some interval, Jian, Shi and Yan \cite[Lemma~2.3 and Proposition~2.4]{JSY26} proved that the density of states measure has a bounded density. Such a potential has a jump on $\T$, so analytic potentials are not covered.
+
+\emph{Methods.} The following parts of our proof have predecessors in the literature.
+\begin{itemize}
+\item The scheme that turns a sublinear bound for the number of bad blocks into a large deviation estimate is due to Bourgain, Goldstein and Schlag \cite[Lemma~4.4]{BGS02}. One removes the bad blocks, passes to a small matrix by a Schur complement, and estimates the set where the determinant of this matrix is small. Liu made the scheme quantitative. For the last step he uses a matrix-valued form of Cartan's estimate, which he traces back to \cite{BGS02}. By \cite[Theorem~2.7]{Liu22} a bound $N^{1-\delta_0}$ for the number of bad blocks gives large deviation estimates with every exponent less than $\delta_0^2$ divided by the dimension of the phase variable in which Cartan's estimate is used. In Liu's proof for the model of this paper \cite[Theorem~3.24]{Liu22} this dimension is $1$ and $\delta_0=\frac12$, and this gives the exponent $\frac14$. We use the scheme in the range where the number of bad blocks is at most $N^{\ve'}$ with a small $\ve'$. In this range the scheme was used before for shifts with a one-dimensional phase. For operators on $\Z^{\mathfrak d}$ with a quasi-periodic analytic potential on $\T$ and a Diophantine frequency vector the set of bad phases consists of few very short intervals. So every orbit is in this set for at most $N^\ve$ of the $n\in\Z^{\mathfrak d}$ with $|n|\le N$, and Liu \cite[Theorems~3.15 and~3.16, and~(145)]{Liu22} obtains a large deviation estimate and the modulus of continuity $\exp(-(\log\frac1h)^{1-\ve})$ with a threshold for $\lambda$ that depends on $\ve$. For the skew-shift the bad points lie near a curve in $\T^2$, and this way of counting is not available.
+\item The step from a large deviation estimate to the integrated density of states is standard. Liu \cite[Theorem~2.10]{Liu22} attributes it to Bourgain \cite{Bou00} and Schlag \cite{Sch01}.
+\item Sublinear bounds for the number of bad blocks were proved before with other methods. In \cite[Lemma~3.3]{BGS02} the number of the points $(n_1\omega_1,n_2\omega_2)$, $|n_i|<N$, near an algebraic curve is bounded by $N^{1-\delta_0}$ for all frequency vectors outside a set of small measure; the proof considers small triangles near the curve. For the skew-shift on $\T^2$ and potentials that may depend on both variables, Bourgain, Goldstein and Schlag have the bound $N^{\frac23+\ve}$ for almost every $\omega$ (formula~(3.53) of \cite{BGS01}, quoted in \cite[p.~2100, (147)]{Liu22}). For semialgebraic sets of small measure and general orbits that are given by polynomials of different degrees with Diophantine leading coefficients, the best earlier bounds that we know are those of Liu, Powell and Wang \cite[Theorems~3.1 and~4.1]{LPW24}. For the skew-shift on $\T^2$ and $\omega$ as in \eqref{dio} they give the bound $N^{1-\frac1{4A}+\ve}$, that is, at best $N^{\frac34+\ve}$.
+\item The determinant method was introduced by Bombieri and Pila \cite{BP89} for integer points on curves; see \cite{BL25} for an exposition. Versions with more parameters are used by Pila \cite{Pil04,Pil05}, Pila and Wilkie \cite{PW06} and Marmon \cite{Mar10}.
+\end{itemize}
+As far as we know, the bound $N^\ve$ for the number of bad blocks on every orbit of the skew-shift is new, and so are the two steps in which we show that the curve of bad points is not close to an algebraic curve of bounded degree (Propositions~\ref{prop:C} and~\ref{prop:D}).
+
+\subsection{What stays open}\label{ss:open}
+The following questions are not answered in this paper.
+\begin{itemize}
+\item H\"older continuity of $\cN$ for the skew-shift with an analytic potential. Our proof does not give it: it bounds the number of bad blocks only by $N^\ve$, and the length of these blocks is polylogarithmic in $N$. If $\ve\to0$, then the degree $d$ of the algebraic curves in the proof tends to infinity, and with it our threshold $\lambda_0$. K.~Tao writes about the H\"older continuity of the Lyapunov exponent for operators with the skew-shift \cite[p.~2]{Tao19b}: ``we do not think it is still true''.
+\item A threshold for $\lambda$ that does not depend on $\ve$, or that depends on $v$ only.
+\item The frequencies $\omega\in F_v$.
+\item Potentials that depend on both variables of $\T^2$, quasi-periodic operators on $\Z$ with two frequencies, and skew-shifts on tori of higher dimension. A second text of the collection \url{https://github.com/paatai/bourgain-problems}, to which this paper belongs, treats the first two cases under the hypothesis that no piece of a real or complex level curve of $v$ is a piece of an algebraic curve. It is in the folder \nolinkurl{source/hunt-2026-12-29/targets/p156}, and it is not refereed either.
+\item The model on $\Z^2$ from which the question comes.
+\item Explicit constants. Our proof gives no explicit value of $\lambda_0$, because it uses compactness arguments, for example in Lemma~\ref{lem:nondeg}.
+\end{itemize}
+
+\subsection{Idea of the proof}\label{ss:idea}
+\emph{Few bad blocks are enough.} Suppose that on every orbit of length $N$ there are at most $N^{\delta_0}$ bad blocks of a length $D$ that is polylogarithmic in $N$, where $\delta_0$ is small. We remove the bad blocks from $[0,N-1]$. On the rest the Green's function is under control. By the Schur complement it remains to invert a matrix whose size is not much larger than $N^{\delta_0}$. The determinant of this matrix is a holomorphic function of the first coordinate $x$, and Cartan's estimate bounds the set where it is small. This gives a large deviation estimate for blocks of length $N$ with an exponent $1-O(\delta_0)$ (in this paper $\delta_0=\ve'$ and the exponent is $1-7\ve'$), and then the modulus of continuity $\exp(-(\log\frac1h)^{1-O(\delta_0)})$. So we need the bound $N^{\ve'}$ for the number of bad blocks on every orbit.
+
+\emph{Integer points.} By the large deviation estimate for the length $D$, which is known by induction, the set of bad points is extremely thin. Up to a small error it is contained in an algebraic curve whose degree is polylogarithmic in $N$. The visits of an orbit to this set correspond to integer points $(j,l,m)$, because
+\[
+T^jz=\Big(x+jy+\frac{j(j-1)}2\omega-m,\ y+j\omega-l\Big)\quad\text{modulo }\Z^2 .
+\]
+By the determinant method at least the proportion $N^{-\ve'/2}$ of these integer points lies on one algebraic surface whose degree is bounded in terms of $\ve$. A second application of the method and an elimination give the following. If there were more than $N^{\ve'}$ visits, then a piece of the curve of bad points of length at least $N^{-C}$ would be extremely close to an algebraic curve of degree at most $d=d(\ve)$. We have to exclude this.
+
+\emph{Extension lemma} (Proposition~\ref{prop:C}). Suppose that a normalized polynomial $Q$ of degree at most $d$ is extremely small on a very short piece of the curve of bad points for blocks of length $b$. Then a normalized polynomial of degree at most $d$ is very small on a much longer piece of the curve of bad points for much shorter blocks. The reason is the following. By the Schur complement a part of the given piece, which is not much shorter, is close to the zeros $\xi_1(y),\dots,\xi_\nu(y)$ of one determinant $\vf(\cdot,y)$. The size of the matrix is small, therefore $\nu$ is small, and $\vf$ is holomorphic in a set that is much larger than the given piece. So $\prod_iQ(y,\xi_i(y))$ is a holomorphic function of $y$ in a disc that is much larger than the given piece. It is extremely small on this part of the piece, and by Cartan's estimate it is still very small on a much longer interval. At the points $(\xi_i(y),y)$ the energy $E$ is an eigenvalue of the long block or of a long part of it, and therefore at least one of the much shorter blocks inside it is bad there. This step can be repeated until the length of the blocks is bounded.
+
+\emph{Base lemma} (Proposition~\ref{prop:D}). Here the length of the blocks is bounded and $\lambda$ is large. Let $E=\lambda\mu$ and $v(\zeta)=\mu$, $v'(\zeta)\ne0$. If exactly one site $k$ of the block is resonant, $x_k\approx\zeta$, then the curve of bad points is given by
+\[
+x_k=\zeta+\lambda^{-2}\,\frac{R(\zeta,y_k)}{v'(\zeta)}+\dots
+\]
+As a function of $Y$, $R(\zeta,Y)$ is periodic, and it is not constant, because $\omega\notin F_v$. So it is not an algebraic function. This excludes that the curve is almost algebraic. The complete argument has to cover also critical energies, where $v'(\zeta)=0$, resonant sites at the ends of the block, where $R$ is replaced by $1/f_+$ or $1/f_-$, and several resonant sites.
+
+\subsection{Plan of the paper}
+Sections~\ref{sec:linear} and~\ref{sec:onevar} contain conventions, facts from linear algebra, and two lemmas on functions of one variable. In Section~\ref{sec:param} we fix the parameters and formulate five propositions, A to~E. They are proved in Sections~\ref{sec:singular} (large coupling, Proposition~\ref{prop:A}), \ref{sec:centre} (large deviation estimate, Proposition~\ref{prop:B}), \ref{sec:ext} (extension lemma, Proposition~\ref{prop:C}), \ref{sec:base} (base lemma, Proposition~\ref{prop:D}) and~\ref{sec:count} (counting, Proposition~\ref{prop:E}). Section~\ref{sec:induction} contains the induction and the proofs of the theorems, and Section~\ref{sec:exc} deals with the exceptional set. A paragraph on the provenance of the paper precedes the references. The proof does not quote results from the literature on Schr\"odinger operators or on the determinant method. It uses textbook facts only, such as Jensen's formula, Harnack's inequality, Hurwitz's theorem, Gauss's lemma and resultants.
+
+\section{Conventions and linear algebra on intervals}\label{sec:linear}
+
+\subsection{Conventions}\label{ss:conv}
+$\log$ is the natural logarithm and $\lambda\ge e$, where $e$ is Euler's number. All exponentials are written in base~$\lambda$. The energies are written as
+\[
+E=\lambda\mu,\qquad \mu\in\R,\quad |\mu|\le\mu_0:=\|v\|_\infty+1 ,
+\]
+and all statements are uniform in such~$\mu$. The function $v$ is extended to a holomorphic function on a neighbourhood of $\{|\im x|\le\rho_v\}/\Z$ with some $\rho_v>0$, and
+\[
+C_v:=\max\Big(1,\sup_{|\im x|\le\rho_v}(|v(x)|+|v'(x)|)\Big).
+\]
+For $z=(x,y)\in\C^2$ let $|z|=|x|+|y|$. The formulas \eqref{Tk} for $x_k,y_k$ and $T^kz$ are used for all $z\in\C^2$. The matrix $H_\Lambda(z)$ is defined by the same formula as for real $z$, as long as $|\im x_k|\le\rho_v$ for all $k\in\Lambda$. (Every complex point that is used below is so close to a real point that this holds: the distance is at most $\lambda^{-c}$ in Lemma~\ref{lem:res} and in Section~\ref{sec:base}, where the blocks are short, and at most $\lambda^{-5D}$ for blocks in $[0,N-1]$ with $N\le\lambda^D$ in Sections~\ref{sec:centre} and~\ref{sec:ext}.)
+
+For every finite set $\Lambda\subset\Z$, not only for intervals, $H_\Lambda(z)$ is the matrix $(H(z)(m,n))_{m,n\in\Lambda}$. ``Interval'' in $\Z$ means a set of consecutive integers. The \emph{components} of $\Lambda$ are the maximal intervals contained in $\Lambda$. Sites in different components are not adjacent, so $H_\Lambda(z)$ is the direct sum of the matrices $H_U(z)$ of the components $U$ of $\Lambda$. Let
+\[
+G_\Lambda(z)=(H_\Lambda(z)-E)^{-1}.
+\]
+If $E\in\spec H_\Lambda(z)$, then we write $\|G_\Lambda(z)\|=\|G_\Lambda(z)\|_2=\infty$. Here $\|\cdot\|$ is the operator norm and $\|\cdot\|_2$ is the Hilbert--Schmidt norm of a matrix; for matrices of size $k$ we have $\|\cdot\|\le\|\cdot\|_2\le\sqrt k\,\|\cdot\|$. The arguments $z$ and $E$ are often omitted. The vectors of the standard basis of $\ell^2(\Lambda)$ are $\be_n$, and $\Delta$ is the hopping term, $(\Delta\psi)(k)=\psi(k+1)+\psi(k-1)$, so that $\|\Delta\|\le2$. The number of elements of a finite set $\Lambda$ is $|\Lambda|$, and $|\cE|$ is also the Lebesgue measure of a set $\cE\subset\R$. The distance on $\C/\Z$ is $|x-x'|=\min_{n\in\Z}|x-x'-n|$ for $x,x'\in\C/\Z$.
+
+$C$ and $c$ denote positive constants that depend only on $v,\omega,\ve$ and on the integers $d_1,d,\dots$ below, which are functions of $v,\omega,\ve$. They may change from line to line. ``$N$ large'', ``$q$ large'', ``$\lambda$ large'' mean: larger than a constant of this kind. These constants never depend on $\mu$, on $z$, or on the scale under consideration, except in Section~\ref{sec:base}, where this is said.
+
+\subsection{The resolvent identity}\label{ss:resolvent}
+Let $\Lambda\subset\Z$ be a finite interval and $\Gamma\subset\Lambda$ an interval. A \emph{boundary pair} of $\Gamma$ in $\Lambda$ is a pair $(l,l')$ with $l\in\Gamma$, $l'\in\Lambda\setminus\Gamma$, $|l-l'|=1$. There are at most two of them. Let $\psi$ be a function on $\Lambda$. On $\Gamma$ we have
+\[
+(H_\Gamma-E)(\psi|_\Gamma)=\big((H_\Lambda-E)\psi\big)\big|_\Gamma-\sum_{(l,l')}\psi(l')\,\be_l .
+\]
+Hence, if $E\notin\spec H_\Gamma$, then
+\begin{equation}\label{resid}
+\psi(m)=\sum_{n\in\Gamma}G_\Gamma(m,n)\,\big((H_\Lambda-E)\psi\big)(n)-\sum_{(l,l')}G_\Gamma(m,l)\,\psi(l')\qquad(m\in\Gamma),
+\end{equation}
+where the last sum extends over the boundary pairs of $\Gamma$ in $\Lambda$.
+
+\begin{lemma}\label{lem:cover}
+Let $\beta\in(0,1)$, let $D\ge4$ be an integer, $\gamma\ge\frac14$, $\lambda^{D/16}\ge8$, and let $\Lambda$ be a finite interval with $|\Lambda|\ge D$. Suppose that every interval $\Gamma\subset\Lambda$ with $|\Gamma|=D$ satisfies $\|G_\Gamma\|\le2\lambda^{D^\beta}$ and $|G_\Gamma(m,n)|\le2\lambda^{-\gamma|m-n|}$ for $|m-n|\ge D/10$. Then $E\notin\spec H_\Lambda$ and $\|G_\Lambda\|\le4|\Lambda|\lambda^{D^\beta}$.
+\end{lemma}
+
+\begin{proof}
+Every $m\in\Lambda$ lies in an interval $\Gamma\subset\Lambda$ with $|\Gamma|=D$ such that $|m-l|\ge D/4$ for all boundary pairs $(l,l')$ of $\Gamma$ in $\Lambda$. To see this, start with $\Gamma=[m-\lfloor\frac D2\rfloor,m+\lceil\frac D2\rceil-1]$. The distances of $m$ to the two ends of this interval are $\lfloor\frac D2\rfloor$ and $\lceil\frac D2\rceil-1$, and both are at least $\frac D4$ because $D\ge4$. If this interval is not contained in $\Lambda$, then, as $|\Lambda|\ge D$, it leaves $\Lambda$ on one side only, and we shift it until it touches the end of $\Lambda$ on this side. There is no boundary pair at this end, the distance of $m$ to the other end has become larger, and $m$ still belongs to the interval.
+
+Let $\psi$ be a function on $\Lambda$ with $(H_\Lambda-E)\psi=f$, where $f=0$ or $f=\be_n$ for some $n\in\Lambda$. Let $m\in\Lambda$ and let $\Gamma$ be the interval just described. The first sum in \eqref{resid} has at most one nonzero term, and $|G_\Gamma(m,n)|\le\|G_\Gamma\|$. In the second sum $|G_\Gamma(m,l)|\le2\lambda^{-\gamma|m-l|}\le2\lambda^{-D/16}$. Therefore
+\[
+|\psi(m)|\le2\lambda^{D^\beta}\|f\|_\infty+2\cdot2\lambda^{-D/16}\|\psi\|_\infty\le2\lambda^{D^\beta}\|f\|_\infty+\tfrac12\|\psi\|_\infty .
+\]
+Taking the maximum over $m$ we get $\|\psi\|_\infty\le4\lambda^{D^\beta}\|f\|_\infty$. For $f=0$ this shows that $H_\Lambda-E$ is injective, so $E\notin\spec H_\Lambda$. For $f=\be_n$ we have $\psi=G_\Lambda(\cdot,n)$, so $|G_\Lambda(m,n)|\le4\lambda^{D^\beta}$ for all $m,n\in\Lambda$. The claim follows from $\|G_\Lambda\|\le|\Lambda|\max_{m,n}|G_\Lambda(m,n)|$.
+\end{proof}
+
+\begin{lemma}[decay]\label{lem:decay}
+Let $\Lambda$ be a finite interval, let $V\subset\Lambda$ be a union of at most $n_V$ intervals, let $1\le D<\ell$ be integers, $\gamma'\in(0,1]$, $\eta\ge1$, $\lambda\ge2$, and
+\[
+\gamma'':=\gamma'-\frac{\eta+1}{\ell-D}>0,\qquad V^+:=\{m\in\Lambda:\dist(m,V)\le\ell\}.
+\]
+($V=\emptyset$ is allowed; then $\dist(m,V)=\infty$ and $V^+=\emptyset$.) Assume:
+\begin{itemize}
+\item[(i)] For every $m\in\Lambda$ with $\dist(m,V)\ge D$ there is an interval $\Gamma\subset\Lambda$ with $m\in\Gamma$, $|\Gamma|\le D$, $E\notin\spec H_\Gamma$ and $2|G_\Gamma(m,l)|\le\lambda^{-\gamma'|m-l'|}$ for each boundary pair $(l,l')$ of $\Gamma$ in $\Lambda$.
+\item[(ii)] $\|G_U\|\le\lambda^\eta$ for $U=\Lambda$ and for every component $U$ of $V^+$.
+\end{itemize}
+Then
+\[
+|G_\Lambda(m,n)|\le\lambda^{-\gamma''|m-n|+2|V^+|+D+n_V+2\eta+1}\qquad\text{for all }m,n\in\Lambda .
+\]
+\end{lemma}
+
+\begin{proof}
+Fix $n$ and let $\psi=G_\Lambda(\cdot,n)$. Then $(H_\Lambda-E)\psi=\be_n$, and $|\psi|\le\|G_\Lambda\|\le\lambda^\eta$ on $\Lambda$. We estimate $|\psi(m)|$ by following a walk that starts at $m$. There are two kinds of steps.
+
+\emph{Free steps.} Suppose that the walk is at a point $m'$ with $\dist(m',V)\ge D$. Let $\Gamma=\Gamma(m')$ be the interval in (i). If $n\notin\Gamma$, then \eqref{resid} gives
+\[
+|\psi(m')|\le\max_{(l,l')}\lambda^{-\gamma'|m'-l'|}|\psi(l')| ,
+\]
+where the maximum is taken over the boundary pairs of $\Gamma$ in $\Lambda$, and $\psi(m')=0$ if there are none. The walk goes from $m'$ to a point $l'$ for which the maximum is attained.
+
+\emph{Crossings.} Suppose that the walk is at a point $m'$ with $\dist(m',V)<D$. As $D<\ell$, $m'$ belongs to a component $U$ of $V^+$. If $n\notin U$, then \eqref{resid} with $\Gamma=U$ gives
+\[
+|\psi(m')|\le2\lambda^\eta\max_{(l,l')}|\psi(l')|\le\lambda^{\eta+1}\max_{(l,l')}|\psi(l')| ,
+\]
+where the maximum is taken over the boundary pairs of $U$ in $\Lambda$, and $\psi(m')=0$ if there are none. The walk goes from $m'$ to a point $l'$ for which the maximum is attained. Here $l'\in\Lambda\setminus V^+$, that is $\dist(l',V)>\ell$, because $l'$ is adjacent to the component $U$ and does not belong to it.
+
+The walk stops at the first point $m_*$ for which $n\in\Gamma(m_*)$ or $n\in U$, respectively. At a given time of the walk let $L_f$ be the sum of the lengths $|m'-l'|$ of the free steps made so far, and let $n_c$ be the number of crossings made so far. After a crossing the distance to $V$ is larger than $\ell$, and before a crossing it is smaller than $D$. So the free steps between two consecutive crossings have a total length of at least $\ell-D$. Hence $(n_c-1)(\ell-D)\le L_f$, that is,
+\[
+n_c(\eta+1)\le\eta+1+\frac{\eta+1}{\ell-D}\,L_f ,
+\]
+and if $m'$ is the current point, then
+\begin{equation}\label{walk}
+|\psi(m)|\le\lambda^{-\gamma'L_f+n_c(\eta+1)}|\psi(m')|\le\lambda^{-\gamma''L_f+\eta+1}\,\lambda^\eta .
+\end{equation}
+
+If the walk meets a point where the maximum is taken over the empty set, then $\psi(m)=0$. If the walk does not stop, then $L_f\to\infty$, because there are no two crossings without a free step between them and every free step has a length of at least~$1$; so $\psi(m)=0$ by \eqref{walk}. In both cases the claim is trivial.
+
+Suppose that the walk stops at $m_*$. The segments between consecutive points of the walk, together with the segment from $m_*$ to $n$, cover the segment from $m$ to $n$. A crossing from $m'\in U$ to $l'$ runs in the convex hull of $U\cup\{l'\}$. For a given component $U$ all these segments lie in an interval of length $|U|+1$, and $V^+$ has at most $n_V$ components, because each of them contains one of the intervals whose union is $V$. So the segments of all crossings together cover a set of length at most $|V^+|+n_V$. Moreover $|m_*-n|\le\max(D,|V^+|)\le D+|V^+|$. Therefore $|m-n|\le L_f+2|V^+|+n_V+D$, and \eqref{walk} gives
+\[
+|\psi(m)|\le\lambda^{-\gamma''(|m-n|-2|V^+|-n_V-D)+2\eta+1} .
+\]
+As $\gamma''\le1$, this proves the claim.
+\end{proof}
+
+\subsection{The Schur complement}\label{ss:schur}
+For $V\subset\Lambda$ let $\one_V$ be the coordinate projection onto $\ell^2(V)$. Operators on $\ell^2(\Lambda\setminus V)$ are extended by $0$ to $\ell^2(\Lambda)$. If $V=\Lambda$, then $G_{\Lambda\setminus V}:=0$ and $\det(H_{\Lambda\setminus V}-E):=1$.
+
+\begin{lemma}\label{lem:schur}
+Let $\Lambda$ be a finite interval, $\emptyset\ne V\subset\Lambda$ and $E\notin\spec H_{\Lambda\setminus V}$. Let $G'=G_{\Lambda\setminus V}$, $g=\max(1,\|G'\|)$ and
+\begin{equation}\label{defS}
+S=\one_V(H_\Lambda-E)\one_V-\one_V\Delta G'\Delta\one_V\quad\text{on }\ell^2(V),\qquad \vf=\det S .
+\end{equation}
+\begin{itemize}
+\item[(a)] $\det(H_\Lambda-E)=\det(H_{\Lambda\setminus V}-E)\,\vf$. So $\vf=0$ if and only if $E\in\spec H_\Lambda$.
+\item[(b)] $\|S\|\le\Theta:=\lambda(C_v+\mu_0)+2+4g$ and $|\vf|\le\Theta^{|V|}$.
+\item[(c)] If $E\notin\spec H_\Lambda$, then $|\vf|\ge\|G_\Lambda\|^{-|V|}$.
+\item[(d)] If $\|G_\Lambda\|\ge18g^2$, where $\|G_\Lambda\|=\infty$ is allowed, then $|\vf|\le18g^2\,|V|\,\Theta^{|V|-1}\,\|G_\Lambda\|^{-1}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+Let $\Delta_V=\one_V\Delta\one_{\Lambda\setminus V}$, so $\|\Delta_V\|\le2$, and let $\Delta_V^{\mathsf T}$ be its transpose. With respect to the decomposition $\ell^2(\Lambda)=\ell^2(V)\oplus\ell^2(\Lambda\setminus V)$ block elimination gives
+\[
+H_\Lambda-E=\begin{pmatrix}1&\Delta_VG'\\0&1\end{pmatrix}\begin{pmatrix}S&0\\0&H_{\Lambda\setminus V}-E\end{pmatrix}\begin{pmatrix}1&0\\G'\Delta_V^{\mathsf T}&1\end{pmatrix}.
+\]
+This is (a). If $\vf\ne0$, then inverting the three factors we get
+\begin{equation}\label{blockinv}
+G_\Lambda=\begin{pmatrix}0&0\\0&G'\end{pmatrix}+\begin{pmatrix}1\\-G'\Delta_V^{\mathsf T}\end{pmatrix}S^{-1}\begin{pmatrix}1&-\Delta_VG'\end{pmatrix}.
+\end{equation}
+
+(b) The diagonal entries of $H_\Lambda-E$ are $\lambda(v(x_k)-\mu)$, and $\|\Delta\|\le2$. So $\|S\|\le\lambda(C_v+\mu_0)+2+4g$. The determinant of a matrix of size $|V|$ is at most the power $|V|$ of its norm.
+
+(c) By \eqref{blockinv}, $\one_VG_\Lambda\one_V=S^{-1}$. Hence $|\vf|^{-1}=|\det S^{-1}|\le\|S^{-1}\|^{|V|}\le\|G_\Lambda\|^{|V|}$.
+
+(d) For $\vf=0$ there is nothing to prove. Let $\vf\ne0$. By \eqref{blockinv} and as $g\ge1$,
+\[
+\|G_\Lambda\|\le g+(1+2g)^2\|S^{-1}\|\le9g^2(1+\|S^{-1}\|).
+\]
+If $\|G_\Lambda\|\ge18g^2$, then $\|S^{-1}\|\ge1$, so $\|G_\Lambda\|\le18g^2\|S^{-1}\|$. The entries of the adjugate matrix of $S$ are, up to the sign, determinants of submatrices of $S$ of size $|V|-1$. The norm of a submatrix is at most $\|S\|\le\Theta$, so these determinants are at most $\Theta^{|V|-1}$ (they are equal to $1$ if $|V|=1$). Hence $\|S^{-1}\|=|\vf|^{-1}\|\adj S\|\le|\vf|^{-1}|V|\Theta^{|V|-1}$, and (d) follows.
+\end{proof}
+
+If $\Lambda$, $V$ and $E$ are fixed and $z$ varies in an open set where $E\notin\spec H_{\Lambda\setminus V}(z)$, then $G'$, $S$ and $\vf$ are holomorphic functions of $z$.
+
+\begin{lemma}[perturbation]\label{lem:pert}
+{\rm(a)} Let $\Gamma\subset[0,k_0]$ and let $z=(x,y)$, $z'=(x',y')\in\C^2$ be points for which $H_\Gamma(z)$ and $H_\Gamma(z')$ are defined. Then $\|H_\Gamma(z)-H_\Gamma(z')\|\le\lambda C_v(k_0+1)|z-z'|$.
+
+{\rm(b)} Let $\mat M,\mat M'$ be square matrices of the same size, $\mat M$ invertible and $\|\mat M^{-1}\|\,\|\mat M'-\mat M\|\le\frac12$. Then $\mat M'$ is invertible, $\|\mat M'^{-1}\|\le2\|\mat M^{-1}\|$ and $\|\mat M'^{-1}-\mat M^{-1}\|_2\le2\|\mat M^{-1}\|\,\|\mat M^{-1}\|_2\,\|\mat M'-\mat M\|$.
+\end{lemma}
+
+\begin{proof}
+(a) $H_\Gamma(z)-H_\Gamma(z')$ is the diagonal matrix with the entries $\lambda(v(x_k)-v(x'_k))$, $k\in\Gamma$. The strip $\{|\im x|\le\rho_v\}$ is convex, so $|v(x_k)-v(x'_k)|\le C_v|x_k-x'_k|$, and $x_k-x'_k=(x-x')+k(y-y')$.
+
+(b) The first two claims follow from the Neumann series for $\mat M'=\mat M(1+\mat M^{-1}(\mat M'-\mat M))$. The third one follows from $\mat M'^{-1}-\mat M^{-1}=-\mat M'^{-1}(\mat M'-\mat M)\mat M^{-1}$.
+\end{proof}
+
+\section{Two lemmas on functions of one variable}\label{sec:onevar}
+
+The first lemma is a form of Cartan's estimate. It will be applied to the determinants $\vf$ of the preceding section. All bounds are written as powers of $\lambda$.
+
+\begin{lemma}\label{lem:cartan}
+Let $\eta>0$, $\rho>0$, $w_1\in\C$, and let $\theta>0$ be such that $\lambda^\theta\ge100$. Let $f$ be holomorphic in $\{|w-w_1|<\rho\}$ with $|f|\le\lambda^\eta$ and $|f(w_1)|\ge\lambda^{-\eta}$. Then for every $\eta'>2\eta$ the set
+\[
+\{w\in\C:|w-w_1|\le\rho\lambda^{-\theta},\ |f(w)|\le\lambda^{-\eta'}\}
+\]
+is contained in a union of at most $\frac{4\eta}\theta$ discs of radius $\rho\,\lambda^{-(\eta'-2\eta)\theta/(4\eta)}$.
+\end{lemma}
+
+\begin{proof}
+Let $\rho'=\rho\lambda^{-\theta/2}$, and let $\zeta_1,\dots,\zeta_\nu$ be the zeros of $f$ in $\{|w-w_1|<\rho'\}$, with multiplicity. For $\rho'<\rho''<\rho$ Jensen's formula on the circle $|w-w_1|=\rho''$ gives
+\[
+\nu\log\frac{\rho''}{\rho'}\le\frac1{2\pi}\int_0^{2\pi}\log|f(w_1+\rho''e^{\ii t})|\,dt-\log|f(w_1)|\le2\eta\log\lambda .
+\]
+We let $\rho''\to\rho$ and get $\nu\cdot\frac\theta2\log\lambda\le2\eta\log\lambda$, that is, $\nu\le4\eta/\theta$. Let
+\[
+\cB(w)=\prod_{i=1}^\nu\frac{\rho'(w-\zeta_i)}{\rho'^2-(w-w_1)\overline{(\zeta_i-w_1)}} .
+\]
+This is the Blaschke product of the disc $\{|w-w_1|<\rho'\}$ with the zeros $\zeta_i$: we have $|\cB|\le1$ in the disc, and $|\cB|\to1$ at its boundary. So $f_1=f/\cB$ is holomorphic and has no zeros in this disc. By the maximum principle $|f_1|\le\lambda^\eta$, and $|f_1(w_1)|\ge|f(w_1)|\ge\lambda^{-\eta}$. The function $\eta\log\lambda-\log|f_1|\ge0$ is harmonic in the disc, and its value at $w_1$ is at most $2\eta\log\lambda$. By Harnack's inequality it is at most
+\[
+\frac{1+1/10}{1-1/10}\,2\eta\log\lambda\le3\eta\log\lambda\qquad\text{for }|w-w_1|\le\rho'/10 .
+\]
+This applies to all $w$ with $|w-w_1|\le\rho\lambda^{-\theta}$, because $\rho\lambda^{-\theta}=\rho'\lambda^{-\theta/2}\le\rho'/10$. For these $w$ we therefore have $|f_1(w)|\ge\lambda^{-2\eta}$. Moreover the denominators in $\cB$ are at most $2\rho'^2$, so
+\[
+|\cB(w)|\ge\prod_{i=1}^\nu\frac{|w-\zeta_i|}{2\rho'}\ge\prod_{i=1}^\nu\frac{|w-\zeta_i|}\rho ,
+\]
+because $2\rho'=2\rho\lambda^{-\theta/2}\le\rho$. If in addition $|f(w)|\le\lambda^{-\eta'}$, then
+\[
+\prod_{i=1}^\nu\frac{|w-\zeta_i|}\rho\le|\cB(w)|=\frac{|f(w)|}{|f_1(w)|}\le\lambda^{-(\eta'-2\eta)}<1 .
+\]
+So $\nu\ge1$, and $|w-\zeta_i|\le\rho\lambda^{-(\eta'-2\eta)/\nu}$ for some $i$. As $\nu\le4\eta/\theta$, the discs of radius $\rho\lambda^{-(\eta'-2\eta)\theta/(4\eta)}$ about $\zeta_1,\dots,\zeta_\nu$ have the required property.
+\end{proof}
+
+Since $\theta$, $\eta$ and $\eta'$ are exponents in base $\lambda$, the bounds for the number of the discs and for their radius contain no factor $\log\lambda$. This is the reason for the use of a power $\lambda^\theta$ of $\lambda$ as the ratio of the two radii.
+
+The second lemma concerns functions that vanish at most to a fixed finite order.
+
+\begin{lemma}\label{lem:finiteorder}
+Let $r_0\ge1$ be an integer, $c'>0$ and $C'\ge1$. There are $\vr_0\in(0,\frac12]$ and $C''>0$, which depend on $r_0,c',C'$ only, such that the following holds. Let $0<\vr\le\vr_0$ and $f\in C^{r_0+1}([-\vr,\vr],\C)$ with $|f^{(r)}|\le C'$ for $0\le r\le r_0+1$ and $\max_{0\le r\le r_0}|f^{(r)}(0)|\ge c'$. Then
+\[
+\big|\{t\in[-\vr,\vr]:|f(t)|\le\delta\}\big|\le C''\delta^{1/r_0}\qquad\text{for all }\delta>0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\vr_0=\min(\frac12,\frac{c'}{4C'})$. Let $\cZ=\{t\in[-\vr,\vr]:|f(t)|\le\delta\}$. This set is compact, and we may assume that $|\cZ|>0$. There are points $t_0<t_1<\dots<t_{r_0}$ in $\cZ$ with $t_{i+1}-t_i\ge|\cZ|/(r_0+1)$. Indeed, let $t_0=\min\cZ$, and if $t_0,\dots,t_i$ are chosen with $i<r_0$, let $t_{i+1}$ be the smallest element of $\cZ$ with $t_{i+1}\ge t_i+|\cZ|/(r_0+1)$. It exists, because the part of $\cZ$ to the left of $t_i+|\cZ|/(r_0+1)$ is contained in the union of the intervals $[t_j,t_j+|\cZ|/(r_0+1))$, $0\le j\le i$, and has a measure of at most $(i+1)|\cZ|/(r_0+1)<|\cZ|$.
+
+Let $0\le r\le r_0$. By the mean value theorem for divided differences, applied to the real and to the imaginary part of $f$, there are $t',t''\in[-\vr,\vr]$ with
+\[
+\sum_{i=0}^r\frac{f(t_i)}{\prod_{0\le j\le r,\,j\ne i}(t_i-t_j)}=\frac1{r!}\big(\re f^{(r)}(t')+\ii\im f^{(r)}(t'')\big).
+\]
+The modulus of the left side is at most $(r_0+1)\,\delta\,\big((r_0+1)/|\cZ|\big)^r$. On the right side we replace $t'$ and $t''$ by $0$. The bound for $f^{(r+1)}$ shows that this changes $\re f^{(r)}$ and $\im f^{(r)}$ by at most $C'\vr$ each. Hence
+\[
+|f^{(r)}(0)|\le r!\,(r_0+1)^{r+1}\,\delta\,|\cZ|^{-r}+2C'\vr\le r_0!\,(r_0+1)^{r_0+1}\,\delta\,|\cZ|^{-r_0}+2C'\vr ,
+\]
+where we used $|\cZ|\le2\vr\le1$. We take $r$ with $|f^{(r)}(0)|\ge c'$. As $2C'\vr\le c'/2$, we get $c'/2\le r_0!\,(r_0+1)^{r_0+1}\,\delta\,|\cZ|^{-r_0}$, that is, $|\cZ|\le C''\delta^{1/r_0}$ with $C''=\big(2r_0!\,(r_0+1)^{r_0+1}/c'\big)^{1/r_0}$.
+\end{proof}
+
+\section{Parameters, good blocks, and the statements to be proved}\label{sec:param}
+
+\subsection{Parameters}\label{ss:param}
+Fix $v$, a Diophantine $\omega\notin F_v$ with the constants $c_\omega>0$ and $A\ge1$ of \eqref{dio}, and $\ve\in(0,\frac12]$. Put
+\[
+\ve'=\min\big(\tfrac\ve{10},\tfrac1{40}\big),\qquad\beta=1-4\ve'\ \big(\ge\tfrac9{10}\big),\qquad\sigma=1-7\ve'\ \big(\ge\tfrac{33}{40}\big),\qquad A_1=2A+4,
+\]
+\[
+\kappa=\frac{\ve'}8,\qquad d_1=\Big\lceil\frac{36}{\kappa^2}\Big\rceil,\qquad d=4d_1^2 .
+\]
+For real $q\ge1$ and for integers $N\ge2$ put
+\[
+b(q)=\lceil q^6\rceil,\qquad q(N)=2A_1\log N,\qquad D(N)=b(q(N)),\qquad D_1(N)=\big\lceil(10D(N))^{1/\sigma}\big\rceil,
+\]
+\[
+\gamma_N=\tfrac14(1+N^{-1/2})\in\big(\tfrac14,\tfrac12\big),\qquad\rho_N=\lambda^{-5D(N)-2},
+\]
+and for real $q>1$ put $\Phi(q)=6D_1(b(q))$. All these functions are nondecreasing in $N$ or $q$, except for $\gamma_N$ and $\rho_N$, which are nonincreasing. The numbers $D(N)$ and $D_1(N)$ are bounded by a power of $\log N$ for $N\ge2$, and $\Phi(q)$ is bounded by a power of $\log q$ for $q\ge2$. So for $N$ large (recall that $\lambda\ge e$)
+\begin{equation}\label{polylog}
+D(N)\ge10^4,\qquad D_1(N)\le N^{\ve'/8},\qquad N\le\lambda^{D(N)/20}.
+\end{equation}
+
+The number $\ve'$ controls the number of bad blocks, $\beta$ is the exponent in the bound for the resolvents of good blocks, $\sigma$ is the exponent in the large deviation estimate, and $d$ is the degree of the algebraic curves with which the curve of bad points will be compared.
+
+\subsection{Good blocks}\label{ss:good}
+
+\begin{definition}\label{def:good}
+Let $N\ge2$ be an integer and $s>0$. A point $z\in\C^2$ is called \emph{$(N,s)$-good} (at the energy $E=\lambda\mu$) if $H_{[0,N-1]}(z)$ is defined and
+\begin{itemize}
+\item[(G1)] $\|G_{\Lambda'}(z)\|_2<s\lambda^{N^\beta}$ for every interval $\Lambda'\subset[0,N-1]$ with $|\Lambda'|\ge\sqrt N$;
+\item[(G2)] $|G_{[0,N-1]}(z)(m,n)|<s\lambda^{-\gamma_N|m-n|}$ for all $m,n\in[0,N-1]$ with $|m-n|\ge N/10$.
+\end{itemize}
+Otherwise $z$ is called \emph{$(N,s)$-bad}. A block $[j,j+N-1]$ is called $(N,s)$-good or $(N,s)$-bad at $z$ if $T^jz$ is $(N,s)$-good or $(N,s)$-bad, respectively.
+\end{definition}
+
+Since $T^{j+k}=T^kT^j$, the matrix $H_{[j,j+N-1]}(z)$ is a translate of $H_{[0,N-1]}(T^jz)$. This justifies the last definition. (Compare the definition of good Green's functions in \cite[p.~43]{BGS02}.) The property of being good is $1$-periodic in $\re x$ and in $\re y$, because replacing $y$ by $y+1$ changes $x_k$ by $k$. An $(N,s)$-good point is $(N,s')$-good for all $s'\ge s$. At a good point $E\notin\spec H_{\Lambda'}$ for the finitely many intervals $\Lambda'$ in (G1), so the matrices $G_{\Lambda'}$ are continuous near this point. As all inequalities are strict, the set of good points is open, and the set of bad points is closed (in the set where $H_{[0,N-1]}$ is defined). In the same way the sets $\{\|G_{\Lambda'}(z)\|_2\ge t\}$ are closed.
+
+In (G1) short intervals $\Lambda'$ are deliberately not included. For a single site the set of bad points would be close to a curve $x=\mathrm{const}$, and this is an algebraic curve.
+
+\begin{lemma}[stability]\label{lem:stab}
+Let $N$ and $\lambda$ be large, $s\in[\frac14,1]$ and $0\le j\le\lambda^{N/10}$. Let $z\in\C^2$ be a point with $|\im x_{j+k}|\le\rho_v/2$ for $0\le k<N$.
+
+{\rm(a)} If $T^jz$ is $(N,s)$-good and $z'\in\C^2$, $|z'-z|\le\lambda^{-5N}$, then $T^jz'$ is $(N,2s)$-good.
+
+{\rm(b)} Let $\tilde v$ be a function with $|\tilde v-v|\le\lambda^{-10N}$ at the points $x_{j+k}(z)$, $0\le k<N$. If $T^jz$ is $(N,s)$-good, then it satisfies {\rm(G1)} and {\rm(G2)} with $2s$ instead of $s$ for the matrices with the potential $\lambda\tilde v$ instead of $\lambda v$. The same holds if the roles of $v$ and $\tilde v$ are interchanged.
+\end{lemma}
+
+\begin{proof}
+In (a) we have $|x_{j+k}(z')-x_{j+k}(z)|\le(1+j+k)\lambda^{-5N}\le\rho_v/2$ for $0\le k<N$, so $H_{[0,N-1]}(T^jz')$ is defined. By Lemma~\ref{lem:pert}(a) and its proof the matrices $H_{\Lambda'}(T^jz)$, $\Lambda'\subset[0,N-1]$, change by at most
+\[
+\lambda C_v(1+\lambda^{N/10}+N)\lambda^{-5N}\le\lambda^{-4N}
+\]
+in the operator norm. In (b) they change by at most $\lambda^{1-10N}\le\lambda^{-4N}$. For the intervals $\Lambda'$ in (G1) we have $\|G_{\Lambda'}\|\le\|G_{\Lambda'}\|_2\le\lambda^{N^\beta}\le\lambda^N$ before the change. By Lemma~\ref{lem:pert}(b) the change of $G_{\Lambda'}$ is at most
+\[
+2\lambda^{2N}\lambda^{-4N}<\tfrac14\lambda^{-N}\le s\lambda^{-\gamma_N|m-n|}\qquad(m,n\in[0,N-1])
+\]
+in the Hilbert--Schmidt norm, and this is also smaller than $s\lambda^{N^\beta}$. So (G1) and (G2) hold with $2s$ after the change.
+\end{proof}
+
+\subsection{The statements}\label{ss:statements}
+Fix $\lambda$. For integers $N\ge2$ and real $q>1$ we consider three statements. The first one is a bound for the number of bad blocks on an orbit, the second one is a large deviation estimate.
+
+\smallskip\noindent
+$\Cnt(N)$: \emph{for all $z\in\R^2$ and $|\mu|\le\mu_0$ we have $\#\{0\le j\le N:T^jz\text{ is }(D(N),1)\text{-bad}\}\le N^{\ve'}$.}
+
+\smallskip\noindent
+$\LDT(N)$: \emph{for all $(x_0,y)\in\R^2$ and $|\mu|\le\mu_0$ the set $\{x\in\C:|x-x_0|\le\rho_N,\ (x,y)\text{ is }(N,\frac14)\text{-bad}\}$ is contained in a union of finitely many discs with sum of radii at most $\lambda^{-N^\sigma}$.}
+
+\smallskip
+The third statement says that no piece of the set of bad points is close to an algebraic curve of degree at most~$d$. For a polynomial $Q\in\C[y,x]$ and $z_0=(x_0,y_0)\in\C^2$ let $\|Q\|_{z_0}$ be the maximal modulus of the coefficients of $Q(y_0+\dot y,x_0+\dot x)$ as a polynomial in $(\dot y,\dot x)$.
+
+\begin{definition}\label{def:datum}
+Let $q>1$. A \emph{$q$-datum} at the energy $\lambda\mu$ is a triple $(z_0,\cE,Q)$ with $z_0=(x_0,y_0)\in\R^2$, a compact set $\cE\subset\R$ and $Q\in\C[y,x]$ such that
+\begin{itemize}
+\item[(D1)] $\deg Q\le d$ and $\|Q\|_{z_0}=1$;
+\item[(D2)] $|y-y_0|\le\lambda^{-q^{1/3}}$ for all $y\in\cE$, and $|\cE|\ge\lambda^{-q}$;
+\item[(D3)] for every $y\in\cE$ there is $x\in\C$ with $|x-x_0|\le\lambda^{-q^{1/3}}$ such that $(x,y)$ is $(b(q),\frac14)$-bad and $|Q(y,x)|\le\lambda^{-q^3}$.
+\end{itemize}
+\end{definition}
+
+\noindent
+$\NA(q)$: \emph{there is no $q$-datum at any energy $\lambda\mu$ with $|\mu|\le\mu_0$.}
+
+\begin{remark}\label{rem:smallq}
+The statement $\NA(q)$ is meant for large $q$ only. If $q^{8/3}\le d$, then the polynomial $Q=(y-y_0)^d$ satisfies $|Q(y,x)|\le\lambda^{-dq^{1/3}}\le\lambda^{-q^3}$ for all points with $|y-y_0|\le\lambda^{-q^{1/3}}$, so in this case the last condition in (D3) contains no information. More generally, let $x=\xi(y)$ be an analytic curve through $z_0$ whose Taylor coefficients at $y_0$ are bounded independently of $\lambda$. The polynomials of degree at most $d$ form a space of dimension $\frac{(d+1)(d+2)}2$, so there is one with $\|Q\|_{z_0}=1$ for which $Q(y,\xi(y))$ vanishes at $y_0$ to the order $\frac{(d+1)(d+2)}2-1=\frac{d^2+3d}2$. Hence $|Q(y,\xi(y))|\le\lambda^{-q^3}$ for $|y-y_0|\le\lambda^{-q^{1/3}}$ if $q^{8/3}<\frac{d^2+3d}2$ and $\lambda$ is large enough. So $\NA(q)$ can only be expected if $q$ is larger than a constant that grows with~$d$.
+\end{remark}
+
+The proof of the theorems consists of the following five propositions. ``Large'' is explained in Section~\ref{ss:conv}.
+
+\begin{mainprop}\label{prop:A}
+There is $c_3=c_3(v,\omega)>0$ such that for $\lambda$ large $\Cnt(N)$ and $\LDT(N)$ hold for all large $N\le\lambda^{c_3}$.
+\end{mainprop}
+
+\begin{mainprop}\label{prop:B}
+For $N$ and $\lambda$ large, $\Cnt(N)$ and $\LDT(D_1(N))$ imply $\LDT(N)$.
+\end{mainprop}
+
+\begin{mainprop}[extension lemma]\label{prop:C}
+For $q$ and $\lambda$ large, $\Phi(q)<q$, and $\Cnt(b(q))$, $\LDT(D_1(b(q)))$ and $\NA(\Phi(q))$ imply $\NA(q)$.
+\end{mainprop}
+
+\begin{mainprop}[base lemma]\label{prop:D}
+There is $q_D=q_D(v,\omega,\ve)$ such that for every $q_{\max}\ge q_D$ there is $\lambda_D(q_{\max})$, which depends also on $v,\omega,\ve$, such that $\NA(q)$ holds for all $q\in[q_D,q_{\max}]$ and all $\lambda\ge\lambda_D(q_{\max})$.
+\end{mainprop}
+
+\begin{mainprop}[counting]\label{prop:E}
+For $N$ and $\lambda$ large with $N\ge\lambda^{c_3}$, $\LDT(D(N))$ and $\NA(q(N))$ imply $\Cnt(N)$.
+\end{mainprop}
+
+Section~\ref{sec:induction} combines them. In Proposition~\ref{prop:E}, $c_3$ is the constant of Proposition~\ref{prop:A}. Only Proposition~\ref{prop:D} uses the assumption $\omega\notin F_v$. The Diophantine condition is used in Propositions~\ref{prop:A} and~\ref{prop:D}, where at most two resonant sites can belong to one root of $v-\mu$ (Lemma~\ref{lem:three}), and in Proposition~\ref{prop:E}, where the numbers $y+j\omega$ have to be separated modulo~$1$.
+
+\section{Singular sites, and the proof of Proposition~\ref*{prop:A}}\label{sec:singular}
+
+\begin{lemma}[roots]\label{lem:roots}
+There are $\rho_1\in(0,\rho_v)$, $M\in\N$ and $C_R\ge1$, depending on $v$ only, such that for every $\mu\in[-\mu_0,\mu_0]$ the function $v-\mu$ has at most $M$ zeros $\zeta_1(\mu),\zeta_2(\mu),\dots$ (with multiplicity) in $\{|\im x|\le\rho_1\}/\Z$, and
+\begin{equation}\label{lowerv}
+|v(x)-\mu|\ge C_R^{-1}\min\big(1,\min_i|x-\zeta_i(\mu)|^M\big)\qquad\text{for }|\im x|\le\rho_1/2 .
+\end{equation}
+Here $|\cdot|$ on the right side is the distance in $\C/\Z$, and the inner minimum is $1$ if there are no zeros.
+\end{lemma}
+
+\begin{proof}
+Fix any $\rho_1\in(0,\rho_v)$. If the number of zeros were unbounded, then there would be $\mu_n\to\mu_*$ such that $v-\mu_n$ has more than $n$ zeros in the compact set $\{|\im x|\le\rho_1\}/\Z$. As $v$ is not constant, the zeros of $v-\mu_*$ are isolated, and we can choose $\rho_1'\in(\rho_1,\rho_v)$ such that $v-\mu_*\ne0$ for $|\im x|=\rho_1'$. By Hurwitz's theorem the number of zeros of $v-\mu_n$ in $\{|\im x|\le\rho_1'\}/\Z$ is constant for large $n$. This is a contradiction. So there is a bound $M\ge1$.
+
+If \eqref{lowerv} were false for every $C_R$, then there would be $\mu_n\to\mu_*$ and $x_n\to x_*$, $|\im x_n|\le\rho_1/2$, with
+\[
+|v(x_n)-\mu_n|<\tfrac1n\min(1,t_n^M),\qquad t_n:=\min_i|x_n-\zeta_i(\mu_n)| .
+\]
+Then $v(x_*)=\mu_*$. Let $m$ be the multiplicity of this zero of $v-\mu_*$; so $1\le m\le M$. By Hurwitz's theorem there is a small disc around $x_*$, contained in $\{|\im x|<\rho_1\}$, such that for large $n$ we have there, with a suitable numbering of the zeros, $v-\mu_n=g_n\prod_{i\le m}(x-\zeta_i(\mu_n))$, where $g_n$ is holomorphic and $|g_n|\ge c>0$ with $c$ independent of $n$. So $|v(x_n)-\mu_n|\ge c\,t_n^m\ge c\min(1,t_n^M)$ for large $n$, a contradiction.
+\end{proof}
+
+\begin{lemma}[three resonances]\label{lem:three}
+Let $0<c_0\le1$ and $c_1=\frac{c_0}{8MA}$. If $\lambda\ge\lambda(v,\omega,c_0)$ and $k_0$ is an integer with $1\le k_0\le\lambda^{c_1}$, then
+\[
+\#\{0\le k\le k_0:|v(x_k)-\mu|\le\lambda^{-c_0}\}\le2M\qquad\text{for all }z\in\R^2,\ |\mu|\le\mu_0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\vr=(C_R\lambda^{-c_0})^{1/M}$; for large $\lambda$ this is less than $1$. By \eqref{lowerv} every $k$ in the set satisfies $|x_k-\zeta_i(\mu)|\le\vr$ in $\C/\Z$ for some $i$. If the set has more than $2M$ elements, then three of them, $k_1<k_2<k_3$, belong to the same $i$. So $x_{k_j}=\zeta_i(\mu)+n_j+\vr_j$ with $n_j\in\Z$ and $|\vr_j|\le\vr$, $j=1,2,3$. Let
+\[
+p_1=k_2-k_3,\qquad p_2=k_3-k_1,\qquad p_3=k_1-k_2,\qquad p_0=\tfrac12(k_2-k_1)(k_3-k_2)(k_3-k_1).
+\]
+Then $\sum_jp_j=0$, $\sum_jp_jk_j=0$ and $\sum_jp_jk_j^2=-2p_0$. Here $p_0$ is an integer, because two of the numbers $k_j$ have the same parity, and $1\le p_0\le k_0^3$. By the formula for $x_k$ we have $\sum_jp_jx_{k_j}=-p_0\omega$. On the other hand, $\sum_jp_jx_{k_j}=\sum_jp_jn_j+\sum_jp_j\vr_j$. Hence
+\[
+c_\omega k_0^{-3A}\le c_\omega p_0^{-A}\le\dt{p_0\omega}\le\sum_j|p_j|\,\vr=2(k_3-k_1)\vr\le2k_0\vr ,
+\]
+that is, $k_0^{3A+1}\ge\frac{c_\omega}2C_R^{-1/M}\lambda^{c_0/M}$. But $k_0^{3A+1}\le k_0^{4A}\le\lambda^{4Ac_1}=\lambda^{c_0/(2M)}$. This is a contradiction if $\lambda$ is large.
+\end{proof}
+
+\begin{lemma}\label{lem:res}
+Let $0<c_0\le\frac1{16M}$ and $c_1=\frac{c_0}{8MA}$. Let $b\in\N$ be larger than a constant that depends on $v$ and $\ve$ only, let $b\le\lambda^{c_1}$ and $\lambda\ge\lambda(v,\omega,\ve,c_0)$. Let $z_0=(x_0,y_0)\in\R^2$, $|\mu|\le\mu_0$, and let $V_0$ be the set of all $k\in[0,b-1]$ with $|v(x_k(z_0))-\mu|\le\lambda^{-c_0}$; so $|V_0|\le2M$. Let $z=(x,y)\in\C^2$ be a point with $|x-x_0|+b|y-y_0|\le\lambda^{-2c_0}$. For intervals $\Lambda'\subset[0,b-1]$ let $V=V_0\cap\Lambda'$.
+\begin{itemize}
+\item[(a)] $|v(x_k(z))-\mu|\ge\frac12\lambda^{-c_0}$ for $k\in[0,b-1]\setminus V_0$, and $\|G_{\Lambda'\setminus V}(z)\|\le4\lambda^{-1+c_0}\le1$.
+\item[(b)] If $V\ne\emptyset$, then the matrix $S$ of Lemma~\ref{lem:schur} is $S=\diag\big(\lambda(v(x_k)-\mu)\big)_{k\in V}+S_1$ with $\|S_1\|\le3$. The function $\vf_{\Lambda'}=\det S$ is holomorphic in $\{|x-x_0|+b|y-y_0|<\lambda^{-2c_0}\}$, and $|\vf_{\Lambda'}|\le\lambda^{3M}$ there.
+\item[(c)] If $z$ is $(b,\frac14)$-bad, then $\|G_{\Lambda'}(z)\|_2\ge\frac18\lambda^{b^\beta}$ for some interval $\Lambda'\subset[0,b-1]$ with $|\Lambda'|\ge\sqrt b$. For every such $\Lambda'$, whether $z$ is bad or not, we have $V\ne\emptyset$ and $|\vf_{\Lambda'}(z)|\le\lambda^{-b^\beta/2}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+$|V_0|\le2M$ is Lemma~\ref{lem:three}.
+
+(a) We have $|x_k(z)-x_k(z_0)|\le|x-x_0|+b|y-y_0|\le\lambda^{-2c_0}$ for $0\le k<b$. So $|v(x_k(z))-\mu|\ge\lambda^{-c_0}-C_v\lambda^{-2c_0}\ge\frac12\lambda^{-c_0}$ for $k\notin V_0$. The matrix $H_{\Lambda'\setminus V}(z)-E$ is the sum of a diagonal matrix with entries of modulus at least $\frac12\lambda^{1-c_0}$ and of a matrix of norm at most~$2$. The bound for the inverse follows from Lemma~\ref{lem:pert}(b).
+
+(b) By (a) $G_{\Lambda'\setminus V}$ is holomorphic, and so is $S$. We have $S_1=\one_V\Delta\one_V-\one_V\Delta G_{\Lambda'\setminus V}\Delta\one_V$, so $\|S_1\|\le2+4\cdot4\lambda^{-1+c_0}\le3$. As $|V|\le2M$, it follows that $|\vf_{\Lambda'}|\le(\lambda(C_v+\mu_0)+3)^{2M}\le\lambda^{3M}$.
+
+(c) Suppose first that $\|G_{\Lambda'}(z)\|_2<\frac18\lambda^{b^\beta}$ for all intervals $\Lambda'\subset[0,b-1]$ with $|\Lambda'|\ge\sqrt b$. Then (G1) holds with $s=\frac14$. We apply Lemma~\ref{lem:decay} with
+\[
+\Lambda=[0,b-1],\quad V=V_0,\quad n_V=2M,\quad D=1,\quad\ell=\lceil b^{\beta+\ve'}\rceil,\quad\eta=b^\beta,\quad\gamma'=1-2c_0 .
+\]
+Condition (i) holds with $\Gamma=\{m\}$, because by (a) $2|G_{\{m\}}(m,m)|=2\lambda^{-1}|v(x_m)-\mu|^{-1}\le4\lambda^{-1+c_0}\le\lambda^{-(1-2c_0)}$ for $m\notin V_0$. Condition (ii) holds, because every component of $V_0^+$ has at least $\min(b,\ell+1)\ge\sqrt b$ elements, and so $\|G_U\|\le\|G_U\|_2<\frac18\lambda^{b^\beta}$ for the sets $U$ in (ii). For large $b$
+\[
+\frac{\eta+1}{\ell-D}\le4b^{-\ve'},\qquad2|V_0^+|+D+n_V+2\eta+1\le Cb^{\beta+\ve'}=Cb^{1-3\ve'} ,
+\]
+where $C$ depends on $M$ only. So for $|m-n|\ge b/10$
+\[
+|G_{[0,b-1]}(z)(m,n)|\le\lambda^{-(1-2c_0-4b^{-\ve'})|m-n|+Cb^{1-3\ve'}}\le\lambda^{-(1-2c_0-C'b^{-\ve'})|m-n|}<\tfrac14\lambda^{-\gamma_b|m-n|}
+\]
+with $C'=4+10C$, because $1-2c_0\ge\frac78$, $\gamma_b\le\frac12$ and $b$ is large. This is (G2) with $s=\frac14$, so $z$ is $(b,\frac14)$-good. This proves the first claim.
+
+Now let $\Lambda'\subset[0,b-1]$ be an interval with $\|G_{\Lambda'}(z)\|_2\ge\frac18\lambda^{b^\beta}$. Then $\|G_{\Lambda'}(z)\|\ge\lambda^{b^\beta}/(8\sqrt b)\ge18$, so $V\ne\emptyset$ by (a). In Lemma~\ref{lem:schur} we have $g=1$ by (a), and part (d) of this lemma gives
+\[
+|\vf_{\Lambda'}(z)|\le18\cdot2M\,\big(\lambda(C_v+\mu_0)+6\big)^{2M}\,8\sqrt b\;\lambda^{-b^\beta}\le\lambda^{-b^\beta/2} ,
+\]
+because $\lambda(C_v+\mu_0)+6\le\lambda^2$, $36M\le\lambda$, $8\sqrt b\le\lambda^{b^\beta/8}$ and $4M+1\le\frac38b^\beta$ for large $\lambda$ and~$b$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:A}]
+Let $c_0=\frac1{16M}$, $c_1=\frac{c_0}{8MA}$ and $c_3=\frac{c_1}2$. These numbers depend on $v$ and $\omega$ only. Let $N\le\lambda^{c_3}$, and let $N$ and $\lambda$ be large. Then $2N\le\lambda^{c_1}$.
+
+\emph{Proof of $\Cnt(N)$.} Let $D=D(N)$; we have $D\le N$. Let $z\in\R^2$ and suppose that $|v(x_k)-\mu|>\lambda^{-c_0}$ for all $k$ in a block $[j,j+D-1]$. We claim that this block is $(D,1)$-good. Let $\Lambda'$ be an interval contained in the block and write $H_{\Lambda'}(z)-E=\mat M+\Delta$ with a diagonal matrix $\mat M$; its entries have a modulus of at least $\lambda^{1-c_0}$. In the Neumann series
+\[
+G_{\Lambda'}=\sum_{i=0}^\infty(-\mat M^{-1}\Delta)^i\mat M^{-1}
+\]
+the terms with $i<|m-n|$ do not contribute to $G_{\Lambda'}(m,n)$, because $\Delta$ moves a site by $1$ only. So for large $\lambda$
+\[
+|G_{\Lambda'}(m,n)|\le\sum_{i\ge|m-n|}(2\lambda^{-1+c_0})^i\lambda^{-1+c_0}\le(4\lambda^{-1+c_0})^{|m-n|+1}\le\lambda^{-\frac34(|m-n|+1)} .
+\]
+This implies (G2) for the block with $s=1$, since $\gamma_D<\frac12$, and also $\|G_{\Lambda'}\|_2\le D\lambda^{-3/4}<\lambda^{D^\beta}$, which is (G1). This proves the claim.
+
+So every bad block $[j,j+D-1]$ with $0\le j\le N$ contains a site $k\in[0,2N]$ with $|v(x_k)-\mu|\le\lambda^{-c_0}$. By Lemma~\ref{lem:three} with $k_0=2N$ there are at most $2M$ such sites, and each of them lies in at most $D$ of the blocks. So there are at most $2MD(N)\le N^{\ve'}$ bad blocks.
+
+\emph{Proof of $\LDT(N)$.} Fix $(x_0,y)\in\R^2$ and $|\mu|\le\mu_0$. We apply Lemma~\ref{lem:res} with $b=N$ and $z_0=(x_0,y)$ to points $(x,y)$ with the same second coordinate. Let
+\[
+\vr=(C_R\lambda^{-4Mc_0})^{1/M}=C_R^{1/M}\lambda^{-4c_0} .
+\]
+For $k\in V_0$ and a zero $\zeta_i(\mu)$ the points $x$ with $|x-x_0|\le\frac14$ and $|x_k(x,y)-\zeta_i(\mu)|\le\vr$ in $\C/\Z$ lie in one disc of radius $\vr$, because $x_k(x,y)-x$ is real and does not depend on $x$. These at most $2M^2$ discs do not cover the disc $\{|x-x_0|\le\lambda^{-3c_0}\}$, because $\vr$ is much smaller than $\lambda^{-3c_0}$ for large $\lambda$. So there is $x_1\in\C$ with $|x_1-x_0|\le\lambda^{-3c_0}$ such that, by \eqref{lowerv},
+\[
+|v(x_k(x_1,y))-\mu|\ge C_R^{-1}\vr^M=\lambda^{-4Mc_0}=\lambda^{-1/4}\qquad(k\in V_0).
+\]
+Let $\Lambda'\subset[0,N-1]$ be an interval with $V=V_0\cap\Lambda'\ne\emptyset$. By Lemma~\ref{lem:res}(b) the smallest singular value of $S$ at the point $(x_1,y)$ is at least $\lambda^{3/4}-3\ge1$, so $|\vf_{\Lambda'}(x_1,y)|\ge1$. We apply Lemma~\ref{lem:cartan} to $f=\vf_{\Lambda'}(\cdot,y)$ with
+\[
+w_1=x_1,\qquad\rho=\tfrac12\lambda^{-2c_0},\qquad\theta=\tfrac{c_0}2,\qquad\eta=3M,\qquad\eta'=\tfrac12N^\beta>2\eta .
+\]
+The disc $\{|x-x_1|<\rho\}$ is contained in $\{|x-x_0|<\lambda^{-2c_0}\}$, where $|\vf_{\Lambda'}(\cdot,y)|\le\lambda^{3M}$. We conclude that the set of all $x$ with $|x-x_1|\le\frac12\lambda^{-2.5c_0}$ and $|\vf_{\Lambda'}(x,y)|\le\lambda^{-N^\beta/2}$ is covered by at most $24M/c_0$ discs of radius at most $\lambda^{-c_0(N^\beta-12M)/(48M)}$. The disc $\{|x-x_1|\le\frac12\lambda^{-2.5c_0}\}$ contains $\{|x-x_0|\le\rho_N\}$, because $\lambda^{-3c_0}+\rho_N\le\frac12\lambda^{-2.5c_0}$. By Lemma~\ref{lem:res}(c) every $x$ with $|x-x_0|\le\rho_N$ for which $(x,y)$ is $(N,\frac14)$-bad belongs to one of these sets for one of the at most $N^2$ intervals $\Lambda'$. The sum of the radii of all discs is at most
+\[
+N^2\,\frac{24M}{c_0}\,\lambda^{-c_0(N^\beta-12M)/(48M)}\le\lambda^{-N^\sigma} ,
+\]
+because $\sigma<\beta$ and $N$ is large.
+\end{proof}
+
+\section{The structure near a real centre, and the proof of Proposition~\ref*{prop:B}}\label{sec:centre}
+
+\begin{lemma}\label{lem:centre}
+Let $N$ and $\lambda$ be large and suppose that $\Cnt(N)$ holds. Let $z_0\in\R^2$, $|\mu|\le\mu_0$ and $D=D(N)$. For every interval $\Lambda'\subset[0,N-1]$ with $|\Lambda'|\ge\sqrt N$ there is a set $V=V(\Lambda')\subset\Lambda'$, which depends on $z_0$ and $\mu$ and is a union of at most $3N^{\ve'}$ intervals with $|V|\le3N^{\ve'}D$, such that the following holds for all $z\in\C^2$ with $|z-z_0|\le\lambda^{-5D}$.
+\begin{itemize}
+\item[(a)] Every block of length $D$ contained in $\Lambda'\setminus V$ is $(D,2)$-good at $z$, and $\|G_{\Lambda'\setminus V}(z)\|\le\lambda^D$. If $V\ne\emptyset$, then the function $\vf_{\Lambda'}=\det S$ of Lemma~\ref{lem:schur} is holomorphic in $\{|z-z_0|<\lambda^{-5D}\}$, and $|\vf_{\Lambda'}|\le\lambda^{2D|V|}$ there.
+\item[(b)] If $z$ is $(N,\frac14)$-bad, then there is an interval $\Lambda'\subset[0,N-1]$ with $|\Lambda'|\ge\sqrt N$ and $\|G_{\Lambda'}(z)\|_2\ge\frac18\lambda^{N^\beta}$. For every such $\Lambda'$, whether $z$ is bad or not, we have $V(\Lambda')\ne\emptyset$ and $|\vf_{\Lambda'}(z)|\le\lambda^{-N^\beta/2}$.
+\item[(c)] Let $D\le D_2\le\sqrt N$. If every block of length $D_2$ contained in $\Lambda'$ is $(D_2,2)$-good at $z$, then $\|G_{\Lambda'}(z)\|\le\lambda^{D_2}$ and, if $V\ne\emptyset$, $|\vf_{\Lambda'}(z)|\ge\lambda^{-D_2|V|}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+Let $\cJ$ be the set of all $j$ with $[j,j+D-1]\subset\Lambda'$ for which $T^jz_0$ is $(D,1)$-bad. By $\Cnt(N)$ we have $|\cJ|\le N^{\ve'}$. Let $V$ be the union of the blocks $[j,j+D-1]$, $j\in\cJ$, and of those components of the rest of $\Lambda'$ that have fewer than $D$ elements. The rest of $\Lambda'$ has at most $|\cJ|+1$ components. So $V$ is a union of at most $2|\cJ|+1\le3N^{\ve'}$ intervals of length at most $D$. By construction every component of $\Lambda'\setminus V$ has at least $D$ elements. (If $\cJ=\emptyset$, then $V=\emptyset$, because $|\Lambda'|\ge\sqrt N\ge D$.)
+
+(a) The blocks of length $D$ in $\Lambda'\setminus V$ are $(D,1)$-good at $z_0$. By \eqref{polylog} their first site $j$ satisfies $j\le N\le\lambda^{D/20}$, so they are $(D,2)$-good at $z$ by Lemma~\ref{lem:stab}(a). We apply Lemma~\ref{lem:cover} with $\gamma=\gamma_D$ to every component of $\Lambda'\setminus V$ and get
+\[
+\|G_{\Lambda'\setminus V}(z)\|\le4N\lambda^{D^\beta}\le\lambda^D .
+\]
+Hence $S$ is holomorphic in $z$, and $\|S\|\le\lambda(C_v+\mu_0)+2+4\lambda^D\le\lambda^{2D}$ by Lemma~\ref{lem:schur}(b). This gives the bound for $\vf_{\Lambda'}$.
+
+(b) Suppose first that $\|G_{\Lambda'}(z)\|_2<\frac18\lambda^{N^\beta}$ for all intervals $\Lambda'\subset[0,N-1]$ with $|\Lambda'|\ge\sqrt N$. Then (G1) holds with $s=\frac14$. To get (G2) we apply Lemma~\ref{lem:decay} with $D=D(N)$ and
+\[
+\Lambda=[0,N-1],\quad V=V(\Lambda),\quad n_V=\lfloor3N^{\ve'}\rfloor,\quad\ell=\lceil N^{\beta+\ve'}\rceil,\quad\eta=N^\beta,\quad\gamma'=\gamma_D-\frac8D .
+\]
+
+Condition (i): Let $\dist(m,V)\ge D$. We take the block $\Gamma\subset\Lambda$ of length $D$ that contains $m$ as centrally as possible, as in the proof of Lemma~\ref{lem:cover}. It does not meet $V$, so it is $(D,2)$-good at $z$ by (a). For its boundary pairs $(l,l')$ we have $|m-l|\ge\frac D4$, so by (G2)
+\[
+2|G_\Gamma(m,l)|\le4\lambda^{-\gamma_D|m-l|}=4\lambda^{-\gamma_D(|m-l'|-1)}\le\lambda^{-\gamma'|m-l'|} .
+\]
+The last step holds because $\frac8D|m-l'|\ge2\ge\gamma_D+\log_\lambda4$.
+
+Condition (ii): Every component of $V^+$ has at least $\min(N,\ell+1)\ge\sqrt N$ elements, so $\|G_U(z)\|\le\|G_U(z)\|_2<\lambda^\eta$ for all sets $U$ in (ii).
+
+For large $N$ we have $\frac{\eta+1}{\ell-D}\le4N^{-\ve'}$ and $|V^+|\le|V|+2\ell n_V\le20N^{\beta+2\ve'}=20N^{1-2\ve'}$, so $2|V^+|+D+n_V+2\eta+1\le50N^{1-2\ve'}$. For $|m-n|\ge N/10$ Lemma~\ref{lem:decay} gives
+\[
+|G_\Lambda(z)(m,n)|\le\lambda^{-(\gamma_D-8/D-4N^{-\ve'}-500N^{-2\ve'})|m-n|} .
+\]
+As $D=D(N)$ is large, and bounded by a power of $\log N$, we have
+\[
+\gamma_D-\gamma_N-\frac8D-504N^{-\ve'}=\frac14D^{-1/2}-\frac14N^{-1/2}-\frac8D-504N^{-\ve'}\ge\frac14D^{-1/2}-\frac{10}D\ge\frac18D^{-1/2} ,
+\]
+and $\frac18D^{-1/2}\cdot\frac N{10}>\log_\lambda4$. So $|G_\Lambda(z)(m,n)|<\frac14\lambda^{-\gamma_N|m-n|}$, which is (G2) with $s=\frac14$. Hence $z$ is $(N,\frac14)$-good. This proves the first claim.
+
+Now let $\Lambda'\subset[0,N-1]$ be an interval with $|\Lambda'|\ge\sqrt N$ and $\|G_{\Lambda'}(z)\|_2\ge\frac18\lambda^{N^\beta}$. Then $\|G_{\Lambda'}(z)\|\ge\lambda^{N^\beta}/(8\sqrt N)>18\lambda^{2D}$. By (a) this is impossible for $V=\emptyset$, so $V\ne\emptyset$. In Lemma~\ref{lem:schur} we have $g\le\lambda^D$ and $\Theta\le\lambda^{2D}$, and part (d) of this lemma gives
+\[
+|\vf_{\Lambda'}(z)|\le18\lambda^{2D}\,|V|\,\lambda^{2D|V|}\,8\sqrt N\,\lambda^{-N^\beta}\le\lambda^{-N^\beta/2} ,
+\]
+because $D|V|\le3N^{\ve'}D^2$ and $N$ is large.
+
+(c) By Lemma~\ref{lem:cover} for the blocks of length $D_2$ we have $\|G_{\Lambda'}(z)\|\le4N\lambda^{D_2^\beta}\le\lambda^{D_2}$. The second claim follows from Lemma~\ref{lem:schur}(c).
+\end{proof}
+
+\begin{lemma}\label{lem:short}
+Let $N$ and $\lambda$ be large, $D=D(N)$, $D_1=D_1(N)$, and suppose that $\LDT(D_1)$ holds. Let $z_0=(x_0,y_0)\in\R^2$ and $|\mu|\le\mu_0$. The set of all $x\in\C$ with $|x-x_0|\le\lambda^{-5D-1}$ for which at least one block $[j,j+D_1-1]\subset[0,N-1]$ is $(D_1,\frac14)$-bad at $(x,y_0)$ is contained in a union of finitely many discs with sum of radii at most $\lambda^{-9D}$.
+\end{lemma}
+
+\begin{proof}
+The point $T^j(x,y_0)$ has the first coordinate $x+jy_0+\frac{j(j-1)}2\omega$ and the second coordinate $y_0+j\omega$. The difference between the first coordinate and $x$ is real and does not depend on $x$. So for every $j$ the set of all $x$ with $|x-x_0|\le\rho_{D_1}$ for which $T^j(x,y_0)$ is $(D_1,\frac14)$-bad is a translate of a set as in $\LDT(D_1)$. For large $N$ we have $D(D_1(N))\le D(N)-1$ and therefore $\rho_{D_1}=\lambda^{-5D(D_1)-2}\ge\lambda^{-5D-1}$. As $D_1^\sigma\ge10D$, the sum of all radii is at most $N\lambda^{-D_1^\sigma}\le N\lambda^{-10D}\le\lambda^{-9D}$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:B}]
+Let $(x_0,y)\in\R^2$, $z_0=(x_0,y)$, $|\mu|\le\mu_0$, $D=D(N)$ and $D_1=D_1(N)$. As $\lambda^{-9D}<\lambda^{-5D-3}$, Lemma~\ref{lem:short} shows that there is $x_1\in\C$ with $|x_1-x_0|\le\lambda^{-5D-3}$ such that all blocks of length $D_1$ in $[0,N-1]$ are $(D_1,\frac14)$-good at $(x_1,y)$. Let $\Lambda'\subset[0,N-1]$ be an interval with $|\Lambda'|\ge\sqrt N$ and $V=V(\Lambda')\ne\emptyset$ in Lemma~\ref{lem:centre}. By Lemma~\ref{lem:centre}(c) with $D_2=D_1\le\sqrt N$ we have $|\vf_{\Lambda'}(x_1,y)|\ge\lambda^{-D_1|V|}$. Put
+\[
+\eta=6N^{\ve'}DD_1 .
+\]
+As $|V|\le3N^{\ve'}D$ and $D\le D_1$, we have $|\vf_{\Lambda'}(x_1,y)|\ge\lambda^{-\eta}$, and by Lemma~\ref{lem:centre}(a) $|\vf_{\Lambda'}(x,y)|\le\lambda^\eta$ for $|x-x_0|<\lambda^{-5D}$. We apply Lemma~\ref{lem:cartan} to $f=\vf_{\Lambda'}(\cdot,y)$ with
+\[
+w_1=x_1,\qquad\rho=\tfrac12\lambda^{-5D},\qquad\theta=1,\qquad\eta'=\tfrac12N^\beta .
+\]
+By \eqref{polylog} we have $\eta\le\frac1{40}N^{2\ve'}$ for large $N$. So $\eta'>2\eta$, and as $\beta-2\ve'=\sigma+\ve'$,
+\[
+\frac{\eta'-2\eta}{4\eta}=\frac{N^\beta}{8\eta}-\frac12\ge5N^{\beta-2\ve'}-\frac12\ge2N^\sigma .
+\]
+Hence the set of all $x$ with $|x-x_1|\le\frac12\lambda^{-5D-1}$ and $|\vf_{\Lambda'}(x,y)|\le\lambda^{-N^\beta/2}$ is covered by at most $4\eta$ discs of radius at most $\lambda^{-2N^\sigma}$. The points $x$ with $|x-x_0|\le\rho_N=\lambda^{-5D-2}$ satisfy $|x-x_1|\le\frac12\lambda^{-5D-1}$. By Lemma~\ref{lem:centre}(b) those of them for which $(x,y)$ is $(N,\frac14)$-bad belong to one of these sets for one of the at most $N^2$ intervals $\Lambda'$. The sum of the radii of all discs is at most $N^2\cdot4\eta\,\lambda^{-2N^\sigma}\le\lambda^{-N^\sigma}$.
+\end{proof}
+
+\section{The extension lemma: proof of Proposition~\ref*{prop:C}}\label{sec:ext}
+
+Let $q$ be large and put
+\[
+b=b(q),\qquad D=D(b),\qquad D_1=D_1(b),\qquad q'=\Phi(q)=6D_1,\qquad b'=b(q').
+\]
+The numbers $D,D_1,q',b'$ are bounded by powers of $\log q$. So for large $q$ we have $q'<q$, $b'\le\sqrt b$ and
+\begin{equation}\label{extpar}
+5D+3\le5D_1+2\le q^{1/3},\qquad(6D_1)^{1/3}\le5D .
+\end{equation}
+For the last inequality note that $D_1\le(10D)^{40/33}+1$. Suppose that $\Cnt(b)$ and $\LDT(D_1)$ hold and that there is a $q$-datum $(z_0,\cE,Q)$, $z_0=(x_0,y_0)$, at an energy $\lambda\mu$ with $|\mu|\le\mu_0$. We construct a $q'$-datum at the same energy. This contradicts $\NA(q')$ and proves the proposition.
+
+\emph{Step 1. A piece of the bad set that belongs to one interval.} We use Lemma~\ref{lem:centre} with $N=b$ and with the centre $z_0$. All points $(x,y)$ in (D3) satisfy $|x-x_0|+|y-y_0|\le2\lambda^{-q^{1/3}}\le\lambda^{-5D}$. So by Lemma~\ref{lem:centre}(b) every $y\in\cE$ belongs to one of the sets
+\[
+\cE_{\Lambda'}=\Big\{y\in\cE:\ \exists x\in\C,\ |x-x_0|\le\lambda^{-q^{1/3}},\ \|G_{\Lambda'}(x,y)\|_2\ge\tfrac18\lambda^{b^\beta},\ |Q(y,x)|\le\lambda^{-q^3}\Big\},
+\]
+where $\Lambda'\subset[0,b-1]$ is an interval with $|\Lambda'|\ge\sqrt b$. These sets are compact, because they are projections of compact sets, see Section~\ref{ss:good}. There are at most $b^2$ of them. So we can fix $\Lambda'$ with $|\cE_{\Lambda'}|\ge b^{-2}\lambda^{-q}$. Put $\cE_1=\cE_{\Lambda'}$, $V=V(\Lambda')$ and $\vf=\vf_{\Lambda'}$. By Lemma~\ref{lem:centre}(b) $V\ne\emptyset$.
+
+\emph{Step 2. The zeros of $\vf$.} Let $\rho'=\frac12\lambda^{-5D}$. By Lemma~\ref{lem:centre}(a) $\vf$ is holomorphic and $|\vf|\le\lambda^{2D|V|}$ in $\{|x-x_0|<\rho',|y-y_0|<\rho'\}$. The set of all $r>0$ for which the circle $|x-x_0|=r$ meets a given disc of radius $r_1$ has a measure of at most $2r_1$. We use Lemma~\ref{lem:short} with $N=b$. As $\frac{\rho'}{4\lambda}=\frac18\lambda^{-5D-1}$ and $2\lambda^{-9D}<\frac{\rho'}{8\lambda}$, there is
+\[
+r_x\in\Big[\frac{\rho'}{8\lambda},\frac{\rho'}{4\lambda}\Big]
+\]
+such that all blocks of length $D_1$ in $[0,b-1]$ are $(D_1,\frac14)$-good at $(x,y_0)$ whenever $|x-x_0|=r_x$. Put $r_y=\lambda^{-5D_1}$. By \eqref{polylog} the first sites $j$ of these blocks satisfy $j\le b\le\lambda^{D/20}\le\lambda^{D_1/10}$. So by Lemma~\ref{lem:stab}(a), applied to blocks of length $D_1$, they are $(D_1,\frac12)$-good at $(x,y)$ for all $x,y\in\C$ with $|x-x_0|=r_x$ and $|y-y_0|\le r_y$. We have $r_x+r_y\le\lambda^{-5D}$ and $D\le D_1\le\sqrt b$. Hence Lemma~\ref{lem:centre}(c) gives
+\begin{equation}\label{lowerphi}
+|\vf(x,y)|\ge\lambda^{-D_1|V|}\qquad(|x-x_0|=r_x,\ |y-y_0|\le r_y).
+\end{equation}
+Therefore the number $\nu$ of zeros of $\vf(\cdot,y)$ in $\{|x-x_0|<r_x\}$, counted with multiplicity, does not depend on $y$ for $|y-y_0|\le r_y$. Let $\xi_1(y),\dots,\xi_\nu(y)$ be these zeros. The power sums
+\[
+\sum_{i=1}^\nu(\xi_i(y)-x_0)^k=\frac1{2\pi\ii}\oint_{|x-x_0|=r_x}(x-x_0)^k\,\frac{\partial_x\vf(x,y)}{\vf(x,y)}\,dx\qquad(k\ge1)
+\]
+are holomorphic in $y$, and so are all symmetric polynomials of $\xi_1(y),\dots,\xi_\nu(y)$. To estimate $\nu$ we use Jensen's formula for $\vf(\cdot,y)$ in the disc of radius $\rho'/2$ around a point $x_1$ with $|x_1-x_0|=r_x$. The zeros $\xi_i(y)$ have a distance of at most $2r_x$ from $x_1$. So
+\[
+\nu\log\frac{\rho'/2}{2r_x}\le(2D|V|+D_1|V|)\log\lambda .
+\]
+As $\frac{\rho'}{4r_x}\ge\lambda$ and $2D\le D_1$,
+\begin{equation}\label{numzeros}
+\nu\le2D_1|V|\le6b^{\ve'}DD_1\le q^{1/4}
+\end{equation}
+for large $q$, because $b^{\ve'}\le(2q^6)^{1/40}$. The product
+\[
+\cQ(y):=\prod_{i=1}^\nu Q(y,\xi_i(y))
+\]
+is a symmetric polynomial in the $\xi_i(y)$ with coefficients that are polynomials in $y$. So $\cQ$ is holomorphic in $|y-y_0|<r_y$, and $|\cQ(y)|\le(d+1)^{2\nu}$ there, since $\|Q\|_{z_0}=1$ and $Q$ has at most $(d+1)^2$ coefficients.
+
+\emph{Step 3. $\cQ$ is small on $\cE_1$.} Let $y\in\cE_1$ and let $x$ be a point as in the definition of $\cE_{\Lambda'}$. By \eqref{extpar} both $|x-x_0|$ and $|y-y_0|$ are at most $\lambda^{-5D_1-2}$. So $|y-y_0|<r_y$, and $|x-x_0|<r_x$ because $D_1\ge10D$. By Lemma~\ref{lem:centre}(b) $|\vf(x,y)|\le\lambda^{-b^\beta/2}$. Let $\cB$ be the Blaschke product of the disc $\{|x'-x_0|<r_x\}$ with the zeros $\xi_i(y)$. The function $\vf(\cdot,y)/\cB$ has no zeros in this disc, and by \eqref{lowerphi} its modulus is at least $\lambda^{-D_1|V|}$ on the boundary circle, hence also in the disc. As in the proof of Lemma~\ref{lem:cartan}, $|\cB(x)|\ge\prod_i\frac{|x-\xi_i(y)|}{2r_x}$. So
+\[
+\lambda^{-b^\beta/2}\ge|\vf(x,y)|\ge\lambda^{-D_1|V|}\prod_{i=1}^\nu\frac{|x-\xi_i(y)|}{2r_x} .
+\]
+By \eqref{numzeros} $D_1|V|\le q^{1/4}$, and $b^\beta\ge q^{5.4}$. Consequently $\nu\ge1$, and there is $i$ with
+\[
+|x-\xi_i(y)|\le2r_x\lambda^{-(b^\beta/2-D_1|V|)/\nu}\le\lambda^{-b^\beta/(4\nu)}\le\lambda^{-q^4} .
+\]
+Then $|Q(y,\xi_i(y))|\le|Q(y,x)|+C|x-\xi_i(y)|\le\lambda^{-q^3}+C\lambda^{-q^4}$. The other factors of $\cQ(y)$ are at most $(d+1)^2$. By \eqref{numzeros} we get
+\begin{equation}\label{smallR}
+|\cQ(y)|\le(d+1)^{2\nu}(1+C)\lambda^{-q^3}\le\lambda^{-q^3/2}\qquad(y\in\cE_1)
+\end{equation}
+for large $q$.
+
+\emph{Step 4. Extension.} We claim that
+\begin{equation}\label{extension}
+|\cQ(y)|\le\lambda^{-q^2/20}\qquad\text{for all }y\in\C\text{ with }|y-y_0|\le\frac{r_y}{4\lambda} .
+\end{equation}
+Suppose that $|\cQ(y_1)|>\lambda^{-q^2/20}$ for such a point $y_1$. We apply Lemma~\ref{lem:cartan} to $f=\cQ$ with
+\[
+w_1=y_1,\qquad\rho=\frac{r_y}2,\qquad\theta=1,\qquad\eta=\frac{q^2}{20},\qquad\eta'=\frac{q^3}2 .
+\]
+This is possible, because $(d+1)^{2\nu}\le\lambda^{q^2/20}$ and $\eta'>2\eta$ for large $q$. By \eqref{extpar} $|y-y_0|\le\lambda^{-5D_1-2}\le\frac{r_y}{4\lambda}$ for $y\in\cE_1$, so $\cE_1$ is contained in $\{|y-y_1|\le\frac{r_y}{2\lambda}\}$. By \eqref{smallR} and Lemma~\ref{lem:cartan} the set $\cE_1$ is covered by at most $\frac{q^2}5$ discs of radius at most
+\[
+\lambda^{-(\frac{q^3}2-\frac{q^2}{10})/\frac{q^2}5}=\lambda^{-\frac52q+\frac12} .
+\]
+Hence $|\cE_1|\le\frac{2q^2}5\lambda^{-\frac52q+\frac12}<b^{-2}\lambda^{-q}$ for large $q$. This is a contradiction, and \eqref{extension} is proved.
+
+\emph{Step 5. Descent to a smaller block.} Let $I=\{y\in\R:|y-y_0|\le\frac{r_y}{4\lambda}\}$. By \eqref{extension} and \eqref{numzeros} for every $y\in I$ there is $i$ with
+\[
+|Q(y,\xi_i(y))|\le\lambda^{-q^2/(20\nu)}\le\lambda^{-q^{3/2}} .
+\]
+(In particular $\nu\ge1$, as we know from Step~3.) Since $\vf(\xi_i(y),y)=0$, we have $E\in\spec H_{\Lambda'}(\xi_i(y),y)$ by Lemma~\ref{lem:schur}(a). By Lemma~\ref{lem:cover} not all blocks of length $b'$ in $\Lambda'$ can be $(b',2)$-good at $(\xi_i(y),y)$; recall that $|\Lambda'|\ge\sqrt b\ge b'$. So $I$ is the union of the at most $b$ compact sets
+\[
+I^{(k)}=\Big\{y\in I:\ \exists x\in\C,\ |x-x_0|\le r_x,\ |Q(y,x)|\le\lambda^{-q^{3/2}},\ T^k(x,y)\text{ is }(b',\tfrac14)\text{-bad}\Big\},\qquad0\le k<b,
+\]
+and there is $k$ with $|I^{(k)}|\ge|I|/b$. We fix this $k$.
+
+\emph{Step 6. The new datum.} Let
+\[
+z_0'=(x_0',y_0')=T^kz_0\in\R^2,\qquad\cE'=I^{(k)}+k\omega,\qquad Q'=\frac{Q\circ T^{-k}}{\|Q\circ T^{-k}\|_{z_0'}} ,
+\]
+where $(Q\circ T^{-k})(y',x')=Q(y,x)$ if $(x',y')=T^k(x,y)$. In the coordinates $(\dot y,\dot x)=(y-y_0,x-x_0)$ and $(\dot y',\dot x')=(y'-y_0',x'-x_0')$ the map $T^k$ is given by $\dot y'=\dot y$, $\dot x'=\dot x+k\dot y$. So $Q\circ T^{-k}$ is a polynomial of degree at most $d$, and
+\[
+1=\|Q\|_{z_0}\le C(1+k)^d\,\|Q\circ T^{-k}\|_{z_0'} .
+\]
+We verify that $(z_0',\cE',Q')$ is a $q'$-datum. (D1) is clear. By \eqref{polylog} $b\le\lambda^{D/20}$, so
+\[
+|\cE'|\ge\frac{|I|}b=\frac{r_y}{2\lambda b}\ge\lambda^{-6D_1}=\lambda^{-q'} ,
+\]
+and for $y'\in\cE'$ we have $|y'-y_0'|\le r_y=\lambda^{-5D_1}\le\lambda^{-q'^{1/3}}$ by \eqref{extpar}. This is (D2). Let $y'=y+k\omega\in\cE'$, take $x$ from the definition of $I^{(k)}$ and let $(x',y')=T^k(x,y)$. This point is $(b(q'),\frac14)$-bad. By \eqref{extpar}
+\[
+|x'-x_0'|\le r_x+b\,r_y\le\lambda^{-5D}\le\lambda^{-q'^{1/3}} ,
+\]
+and $|Q'(y',x')|\le C(1+b)^d\lambda^{-q^{3/2}}\le\lambda^{-q'^3}$ for large $q$, because $q'$ is bounded by a power of $\log q$. This is (D3). The proof of Proposition~\ref{prop:C} is complete.\qed
+
+\section{The base lemma: proof of Proposition~\ref*{prop:D}}\label{sec:base}
+
+In this section $q$ stays in a bounded interval $[q_D,q_{\max}]$, so $b=b(q)$ is bounded, and $\lambda$ is large. ``$\lambda$ large'' means here: larger than a constant that depends on $v,\omega,\ve$ \emph{and on} $q_{\max}$. The constants $C,c$ do not depend on $q_{\max}$. In particular $b^{100d}\le\lambda^{c_0}$ for the constant $c_0>0$ that is fixed in Section~\ref{ss:baseconst}. We continue to use $\rho_1$, $M$, $C_R$ and the zeros $\zeta_i(\mu)$ of $v-\mu$ from Lemma~\ref{lem:roots}.
+
+\subsection{Non-degeneracy}\label{ss:nondeg}
+Put
+\[
+d_3=d(3M+1),\qquad d_4=d_3(3M+1).
+\]
+For $|\im\zeta|\le\rho_v$ and $Y\in\R$ let, as in \eqref{fpm},
+\[
+f_+(\zeta,Y)=v(\zeta+Y)-v(\zeta),\qquad f_-(\zeta,Y)=v(\zeta+\omega-Y)-v(\zeta),\qquad W=f_+f_- .
+\]
+For $\chi=(\chi_+,\chi_-)\in\{(1,0),(0,1),(1,1)\}$ let
+\[
+W_\chi=\chi_+f_-+\chi_-f_+,\qquad R_\chi=\frac{\chi_+}{f_+}+\frac{\chi_-}{f_-} ,
+\]
+where a term with $\chi_\pm=0$ is absent. So $W_\chi=R_\chi W$ wherever $f_\pm\ne0$ for the signs with $\chi_\pm=1$. For $\mathbf a=(a_{ij})_{0\le i,j\le d_3}$ with $a_{ij}\in\C$, for $\zeta$ as above and $Y_0\in\R$ let
+\[
+\Xi_{\chi,\mathbf a,\zeta,Y_0}(\dot Y)=\sum_{i,j=0}^{d_3}a_{ij}\,\dot Y^{i}\,W_\chi(\zeta,Y_0+\dot Y)^{j}\,W(\zeta,Y_0+\dot Y)^{d_3-j}\qquad(\dot Y\in\R).
+\]
+
+\begin{lemma}\label{lem:nondeg}
+Let $\omega\notin F_v$. There are $\rho_2\in(0,\rho_v]$, $r_0\ge1$ and $c'>0$, which depend on $v,\omega,d$ only, such that
+\[
+\max_{0\le r\le r_0}\big|\Xi^{(r)}_{\chi,\mathbf a,\zeta,Y_0}(0)\big|\ge c'
+\]
+for all $\chi$, all $Y_0\in\R$, all $\zeta$ with $|\im\zeta|\le\rho_2$ and all $\mathbf a$ with $\max_{i,j}|a_{ij}|=1$.
+\end{lemma}
+
+\begin{proof}
+For every $\zeta$ the function $W(\zeta,\cdot)$ does not vanish identically. Otherwise $f_+(\zeta,\cdot)$ or $f_-(\zeta,\cdot)$ would vanish identically, and $v$ would be constant on a horizontal line, hence constant. So the zeros of the real analytic function $W(\zeta,\cdot)$ on $\R$ form a discrete set.
+
+(1) \emph{For $\zeta\in\R$ the function $R_\chi(\zeta,\cdot)$ is not constant on $\{Y:W(\zeta,Y)\ne0\}$.} For $\chi=(1,1)$ this holds because $\omega\notin F_v$. If $\chi=(1,0)$ and $1/f_+(\zeta,\cdot)$ were constant on this set, then $f_+(\zeta,\cdot)$ would be a constant by continuity, and this constant is $f_+(\zeta,0)=0$, a contradiction. For $\chi=(0,1)$ the argument is the same, with $f_-(\zeta,\omega)=0$.
+
+(2) \emph{There is $\rho_2\in(0,\rho_v]$ such that $R_\chi(\zeta,\cdot)$ is not constant on $\{Y:W(\zeta,Y)\ne0\}$ for all $\chi$ and all $\zeta$ with $|\im\zeta|\le\rho_2$.} The function $R_\chi(\zeta,\cdot)$ is constant on this set if and only if
+\[
+W_\chi(\zeta,Y)\,W(\zeta,Y')=W_\chi(\zeta,Y')\,W(\zeta,Y)\qquad\text{for all }Y,Y'\in\R .
+\]
+If it is constant, then this equation holds for all $Y,Y'$ in a dense set, hence for all $Y,Y'$. For the converse we fix $Y'$ with $W(\zeta,Y')\ne0$ and divide. So the set of all $\zeta$ for which $R_\chi(\zeta,\cdot)$ is constant is a closed subset of the compact set $\{|\im\zeta|\le\rho_v\}/\Z$. By (1) it does not meet $\R/\Z$, and so it has a positive distance from $\R/\Z$.
+
+(3) \emph{If $|\im\zeta|\le\rho_2$ and $\mathbf a\ne0$, then $\Xi_{\chi,\mathbf a,\zeta,Y_0}\not\equiv0$.} Suppose that this function vanishes identically. We divide by $W^{d_3}$ and get
+\[
+\sum_{i,j}a_{ij}(Y-Y_0)^i\,R_\chi(\zeta,Y)^j=0\qquad\text{for all real }Y\text{ with }W(\zeta,Y)\ne0 .
+\]
+The functions $f_\pm(\zeta,\cdot)$ are $1$-periodic, so we may replace $Y$ by $Y+m$ with $m\in\Z$ and get
+\[
+\sum_i\Big(\sum_ja_{ij}w^j\Big)(Y+m-Y_0)^i=0\qquad\text{for all }m\in\Z,\qquad w:=R_\chi(\zeta,Y).
+\]
+A polynomial with infinitely many zeros vanishes, so $\sum_ja_{ij}w^j=0$ for all $i$. As $\mathbf a\ne0$, it follows that $w$ belongs to a finite set which does not depend on $Y$. So $R_\chi(\zeta,\cdot)$ takes only finitely many values on $\{W(\zeta,\cdot)\ne0\}$. By continuity it is equal to a constant $w_0$ on some interval. Then $W_\chi(\zeta,\cdot)-w_0W(\zeta,\cdot)$ vanishes on this interval, hence on $\R$, and $R_\chi(\zeta,\cdot)=w_0$ on $\{W(\zeta,\cdot)\ne0\}$, in contradiction to~(2).
+
+(4) $\Xi_{\chi,\mathbf a,\zeta,Y_0}$ and all its derivatives depend continuously on $(\mathbf a,\zeta,Y_0)$, and they are $1$-periodic in $\zeta$ and in $Y_0$. By (3) and since $\Xi$ is real analytic in $\dot Y$, for all $\chi$ and all $(\mathbf a,\zeta,Y_0)$ in the compact set
+\[
+\{\max|a_{ij}|=1\}\times\{|\im\zeta|\le\rho_2\}/\Z\times\R/\Z
+\]
+at least one derivative of some order is not zero at $\dot Y=0$. It is not zero in a neighbourhood of $(\mathbf a,\zeta,Y_0)$, and the claim follows by compactness.
+\end{proof}
+
+This lemma is the only place where the assumption $\omega\notin F_v$ is used. Step (3) is the exact form of the statement that a periodic function which is not constant is not algebraic.
+
+\subsection{Choice of constants}\label{ss:baseconst}
+Let $c_0>0$ be so small that
+\begin{equation}\label{baseconst}
+5Mc_0\le\tfrac14,\qquad c_2:=20M^2c_0\le\min\Big(\tfrac12,\tfrac1{8M},\tfrac1{4Md_3}\Big),\qquad8Mc_0<\tfrac1{8Mr_0} .
+\end{equation}
+This number depends on $v,\omega,\ve$ only. (It is another value of the parameter of Lemma~\ref{lem:res} than in the proof of Proposition~\ref{prop:A}. The condition $c_0\le\frac1{16M}$ of this lemma follows from the first inequality.) Put
+\[
+\eta_1=2d_3+3,\qquad\eta_2=2M^2\eta_1 .
+\]
+Let $q\in[q_D,q_{\max}]$, $b=b(q)$, and suppose that $(z_0,\cE,Q)$, $z_0=(x_0,y_0)$, is a $q$-datum at an energy $\lambda\mu$ with $|\mu|\le\mu_0$. We derive a contradiction if $q_D$ is larger than a constant that depends on $v,\omega,\ve$ only, and if $\lambda$ is large. This proves Proposition~\ref{prop:D}.
+
+\subsection{Step 1: an algebraic relation on an interval of length \texorpdfstring{$\lambda^{-7Mc_0}$}{lambda to the power -7Mc0}}\label{ss:base1}
+We apply Lemma~\ref{lem:res} with $z_0$, $b$ and $c_0$. The points $(x,y)$ in (D3) satisfy $|x-x_0|+b|y-y_0|\le(1+b)\lambda^{-q^{1/3}}\le\lambda^{-2c_0}$. So by Lemma~\ref{lem:res}(c) every $y\in\cE$ belongs to one of the at most $b^2$ sets
+\[
+\cE_{\Lambda'}=\Big\{y\in\cE:\ \exists x\in\C,\ |x-x_0|\le\lambda^{-q^{1/3}},\ \|G_{\Lambda'}(x,y)\|_2\ge\tfrac18\lambda^{b^\beta},\ |Q(y,x)|\le\lambda^{-q^3}\Big\},
+\]
+where $\Lambda'\subset[0,b-1]$ is an interval with $|\Lambda'|\ge\sqrt b$. These sets are compact, as in Step~1 of Section~\ref{sec:ext}. We fix $\Lambda'$ with $|\cE_{\Lambda'}|\ge b^{-2}\lambda^{-q}$ and put $\cE_1=\cE_{\Lambda'}$ and $V=V_0\cap\Lambda'$. By Lemma~\ref{lem:res}(c) $V\ne\emptyset$, and for every $y\in\cE_1$ there is $x\in\C$ with
+\begin{equation}\label{base-point}
+|x-x_0|\le\lambda^{-q^{1/3}},\qquad|\vf(x,y)|\le\lambda^{-b^\beta/2},\qquad|Q(y,x)|\le\lambda^{-q^3} .
+\end{equation}
+Here $\vf=\vf_{\Lambda'}$ is the function of Lemma~\ref{lem:res}(b), and $|V|\le2M$.
+
+\emph{A circle without zeros.} For $k\in V$ and a zero $\zeta_i(\mu)$ the points $x$ near $x_0$ with $|x_k(x,y_0)-\zeta_i(\mu)|<\lambda^{-4c_0}$ in $\C/\Z$ lie in one disc of radius $\lambda^{-4c_0}$. There are at most $2M^2$ such discs. The radii $r$ for which the circle $|x-x_0|=r$ meets one of them form a set of measure at most $4M^2\lambda^{-4c_0}<\frac12\lambda^{-3c_0}$. So there is
+\[
+r_x\in\big[\tfrac12\lambda^{-3c_0},\lambda^{-3c_0}\big]
+\]
+such that the circle $|x-x_0|=r_x$ meets none of these discs. Put $r_y=b^{-1}\lambda^{-5Mc_0}$. All $(x,y)\in\C^2$ with $|x-x_0|\le r_x$ and $|y-y_0|\le r_y$ satisfy $|x-x_0|+b|y-y_0|<\lambda^{-2c_0}$, so Lemma~\ref{lem:res} applies to them, and $|x_k(x,y)-x_k(x,y_0)|\le br_y$ for $0\le k<b$. For $|x-x_0|=r_x$, $|y-y_0|\le r_y$ and $k\in V$ we apply \eqref{lowerv} at the point $x_k(x,y_0)$ and get
+\[
+|v(x_k(x,y))-\mu|\ge C_R^{-1}\lambda^{-4Mc_0}-C_v\lambda^{-5Mc_0}\ge\lambda^{-5Mc_0}\ge\lambda^{-1/4} .
+\]
+By Lemma~\ref{lem:res}(b) the smallest singular value of the matrix $\diag(\lambda(v(x_k)-\mu))_{k\in V}+tS_1$ is therefore at least $\lambda^{3/4}-3\ge1$ for all $t\in[0,1]$. Hence
+\[
+|\vf(x,y)|\ge1\qquad(|x-x_0|=r_x,\ |y-y_0|\le r_y) .
+\]
+Moreover the number $\nu$ of zeros of $\vf(\cdot,y)$ in $\{|x-x_0|<r_x\}$ (with multiplicity) does not depend on $y$ for $|y-y_0|\le r_y$, and it is the same as the number of zeros of the determinant of $\diag(\lambda(v(x_k)-\mu))_{k\in V}$ (the case $t=0$). As $x\mapsto x_k(x,y)$ is a translation,
+\[
+\nu=\sum_{k\in V}\#\{x:|x-x_0|<r_x,\ v(x_k(x,y))=\mu\}\le2M\cdot M=2M^2 .
+\]
+Let $\xi_1(y),\dots,\xi_\nu(y)$ be the zeros of $\vf(\cdot,y)$ in $\{|x-x_0|<r_x\}$. (They should not be confused with the zeros $\zeta_i(\mu)$ of $v-\mu$.) As in Step~2 of Section~\ref{sec:ext} the function
+\[
+\cQ(y)=\prod_{i=1}^\nu Q(y,\xi_i(y))
+\]
+is holomorphic in $|y-y_0|<r_y$, and $|\cQ|\le(d+1)^{2\nu}\le(d+1)^{4M^2}\le\lambda$ there.
+
+\emph{$\cQ$ is small on $\cE_1$.} Let $y\in\cE_1$ and let $x$ be as in \eqref{base-point}. By \eqref{baseconst} $|x-x_0|<r_x$ and $|y-y_0|<r_y$. Let $\cB$ be the Blaschke product of the disc $\{|x'-x_0|<r_x\}$ with the zeros $\xi_i(y)$. The function $\vf(\cdot,y)/\cB$ has no zeros in this disc, and its modulus is at least $1$ on the boundary circle, hence also in the disc. As in the proof of Lemma~\ref{lem:cartan} $|\cB(x)|\ge\prod_i\frac{|x-\xi_i(y)|}{2r_x}$. So
+\[
+\lambda^{-b^\beta/2}\ge|\vf(x,y)|\ge\prod_{i=1}^\nu\frac{|x-\xi_i(y)|}{2r_x} .
+\]
+So $\nu\ge1$, and there is $i$ with $|x-\xi_i(y)|\le\lambda^{-b^\beta/(2\nu)}\le\lambda^{-b^\beta/(4M^2)}\le\lambda^{-q^4}$, because $b^\beta\ge q^{5.4}$ and $q_D$ is large. Hence $|Q(y,\xi_i(y))|\le\lambda^{-q^3}+C\lambda^{-q^4}$, and
+\begin{equation}\label{base-small}
+|\cQ(y)|\le\lambda^{-q^3/2}\qquad(y\in\cE_1).
+\end{equation}
+
+\emph{Claim: $|\cQ(y)|\le\lambda^{-\eta_2}$ for all $y\in\C$ with $|y-y_0|\le\frac14r_y\lambda^{-c_0}$.} Suppose that $|\cQ(y_1)|>\lambda^{-\eta_2}$ for such a point $y_1$. We apply Lemma~\ref{lem:cartan} to $f=\cQ$ with
+\[
+w_1=y_1,\qquad\rho=\frac{r_y}2,\qquad\theta=c_0,\qquad\eta=\eta_2,\qquad\eta'=\frac{q^3}2>2\eta_2 .
+\]
+By \eqref{baseconst} $\lambda^{-q^{1/3}}\le\frac14r_y\lambda^{-c_0}$, so $\cE_1\subset\{|y-y_1|\le\frac12r_y\lambda^{-c_0}\}$. By \eqref{base-small} and Lemma~\ref{lem:cartan} $\cE_1$ is covered by at most $4\eta_2/c_0$ discs, and
+\[
+b^{-2}\lambda^{-q}\le|\cE_1|\le\frac{8\eta_2}{c_0}\,\lambda^{-(\frac12q^3-2\eta_2)\frac{c_0}{4\eta_2}} .
+\]
+If $q_D^2\ge100\,\eta_2/c_0$, then $(\frac12q^3-2\eta_2)\frac{c_0}{4\eta_2}=\frac{c_0q^3}{8\eta_2}-\frac{c_0}2\ge12q-1\ge3q$, a contradiction for large $\lambda$.
+
+\emph{Conclusion of Step 1.} Let $I_0=\{y\in\R:|y-y_0|\le\frac14r_y\lambda^{-c_0}\}$. Its length is $\frac1{2b}\lambda^{-(5M+1)c_0}\ge\lambda^{-7Mc_0}$. By the claim, and since $1\le\nu\le2M^2$, for every $y\in I_0$ there is $x$ (one of the $\xi_i(y)$) with
+\begin{equation}\label{base-relation}
+|x-x_0|\le r_x,\qquad\vf(x,y)=0,\qquad|Q(y,x)|\le\lambda^{-\eta_2/\nu}\le\lambda^{-\eta_1} .
+\end{equation}
+
+\subsection{Step 2: exactly one resonant site}\label{ss:base2}
+Let $y\in I_0$ and let $x$ be as in \eqref{base-relation}. Since $\vf(x,y)=0$, the matrix $S$ is singular, and Lemma~\ref{lem:res}(b) shows that $\lambda|v(x_k)-\mu|\le\|S_1\|\le3$ for some $k\in V$. By \eqref{lowerv} $|x_k-\zeta_j(\mu)|\le(3C_R/\lambda)^{1/M}$ in $\C/\Z$ for some $j$.
+
+We choose representatives in $\C$ of the zeros $\zeta_j(\mu)$. Let $\cX$ be the set of all $y\in I_0$ for which there are $k\ne l$ in $[0,b-1]$, zeros $\zeta_j(\mu),\zeta_{j'}(\mu)$ and $m\in\Z$ with
+\[
+\Big|(l-k)y+\frac{l(l-1)-k(k-1)}2\,\omega-\re\big(\zeta_{j'}(\mu)-\zeta_j(\mu)\big)-m\Big|<3C_R^{1/M}\lambda^{-c_2/M} .
+\]
+For given $k,l,j,j'$ at most two values of $m$ occur, because $(l-k)y$ stays in an interval of length at most $b|I_0|\le\frac12$. Each of them gives an interval of length at most $6C_R^{1/M}\lambda^{-c_2/M}$. As $c_2/M=20Mc_0$,
+\[
+|\cX|\le Cb^2\lambda^{-20Mc_0}\le\tfrac12\lambda^{-7Mc_0}\le\tfrac12|I_0| .
+\]
+The set $\cX$ is relatively open in $I_0$.
+
+Now let $y\in I_0\setminus\cX$, let $x$ be as in \eqref{base-relation}, and let $k\in V$ be a site with $|v(x_k)-\mu|\le3/\lambda$. Then
+\begin{equation}\label{base-one}
+|v(x_l)-\mu|\ge\lambda^{-c_2}\qquad\text{for all }l\in[0,b-1],\ l\ne k .
+\end{equation}
+Otherwise $|x_l-\zeta_{j'}(\mu)|\le(C_R\lambda^{-c_2})^{1/M}$ in $\C/\Z$ for some $j'$. The number $x_l-x_k=(l-k)y+\frac{l(l-1)-k(k-1)}2\omega$ is real. Taking real parts we see that for some $m\in\Z$ the left side of the inequality in the definition of $\cX$ is at most $(C_R\lambda^{-c_2})^{1/M}+(3C_R\lambda^{-1})^{1/M}$. This is less than $3C_R^{1/M}\lambda^{-c_2/M}$, because $c_2\le\frac12$ and $\lambda$ is large. So $y\in\cX$, a contradiction.
+
+\subsection{Step 3: second order perturbation theory}\label{ss:base3}
+Let $y,x,k$ be as in \eqref{base-one}, and let
+\[
+X=x_k(x,y)\in\C,\qquad Y=y_k(x,y)=y+k\omega\in\R .
+\]
+Then $x_{k+1}=X+Y$ and $x_{k-1}=X-y_{k-1}=X+\omega-Y$. Let $\chi_\pm=1$ if $k\pm1\in\Lambda'$, and $\chi_\pm=0$ otherwise. Then $\chi\ne(0,0)$, because $|\Lambda'|\ge\sqrt b\ge2$. By \eqref{base-one} $H_{\Lambda'\setminus\{k\}}-E$ is the sum of a diagonal matrix with entries of modulus at least $\lambda^{1-c_2}$ and of a matrix of norm at most~$2$. So $E\notin\spec H_{\Lambda'\setminus\{k\}}(x,y)$. On the other hand $E\in\spec H_{\Lambda'}(x,y)$ by \eqref{base-relation} and Lemma~\ref{lem:schur}(a). We apply Lemma~\ref{lem:schur}(a) once more, now with the set $\{k\}$ in place of $V$. The $1\times1$ matrix $S$ vanishes, that is,
+\[
+\lambda(v(X)-\mu)=\sum_\pm\chi_\pm\,G_{\Lambda'\setminus\{k\}}(k\pm1,k\pm1) .
+\]
+Here we used that $G_{\Lambda'\setminus\{k\}}(k-1,k+1)=0$, since the two sites are in different components of $\Lambda'\setminus\{k\}$. In the Neumann series of $G_{\Lambda'\setminus\{k\}}$ the term of first order in $\Delta$ has no diagonal entries, so
+\[
+G_{\Lambda'\setminus\{k\}}(l,l)=\frac1{\lambda(v(x_l)-\mu)}+O(\lambda^{-3+3c_2})\qquad(l=k\pm1\in\Lambda').
+\]
+Thus
+\begin{equation}\label{base-second}
+\lambda^2(v(X)-\mu)=\frac{\chi_+}{v(X+Y)-\mu}+\frac{\chi_-}{v(X+\omega-Y)-\mu}+O(\lambda^{-2+3c_2}) .
+\end{equation}
+By \eqref{base-one} the right side is at most $3\lambda^{c_2}$, so $|v(X)-\mu|\le3\lambda^{-2+c_2}$. By \eqref{lowerv} there is a zero $\zeta$ of $v-\mu$, a suitable representative in $\C$ of one of the $\zeta_j(\mu)$, with
+\begin{equation}\label{base-near}
+|X-\zeta|\le(3C_R\lambda^{-2+c_2})^{1/M}\le\lambda^{-1/M} .
+\end{equation}
+
+The following holds for every zero $\zeta$ of $v-\mu$ with $|X-\zeta|\le\lambda^{-1/M}$. We have $v(\zeta)=\mu$. In \eqref{base-second} we replace $X$ by $\zeta$ on the right side. The arguments $X+Y$ and $X+\omega-Y$ change by at most $\lambda^{-1/M}$, so the values of $v$ change by at most $C_v\lambda^{-1/M}\le\frac12\lambda^{-c_2}$, because $c_2\le\frac1{8M}$. By \eqref{base-one} we get $|f_\pm(\zeta,Y)|\ge\frac12\lambda^{-c_2}$ for the signs with $\chi_\pm=1$, and the replacement changes the right side of \eqref{base-second} by $O(\lambda^{2c_2-1/M})$. This and the error in \eqref{base-second} are $O(\lambda^{-1/(2M)})$. So
+\begin{equation}\label{base-R}
+\lambda^2\big(v(X)-v(\zeta)\big)=R_\chi(\zeta,Y)+O(\lambda^{-\frac1{2M}}),\qquad|R_\chi(\zeta,Y)|\le4\lambda^{c_2} .
+\end{equation}
+
+\emph{A fixed site and a fixed zero.} By \eqref{base-relation}, Step~2 and \eqref{base-near}, for each $y\in I_0\setminus\cX$ there are $k\in V$, a zero $\zeta_j(\mu)$ and $x\in\C$ with
+\[
+|x-x_0|\le r_x,\quad\vf(x,y)=0,\quad|Q(y,x)|\le\lambda^{-\eta_1},\quad|v(x_k)-\mu|\le\tfrac3\lambda,\quad|x_k-\zeta_j(\mu)|\le\lambda^{-1/M}\ \text{in }\C/\Z .
+\]
+For fixed $(k,j)$ the set of these $y$ is compact. There are at most $2M\cdot M$ pairs $(k,j)$. So we can \emph{fix} $k\in V$ and $j$ such that the corresponding set $\cE_2\subset I_0\setminus\cX$ satisfies
+\begin{equation}\label{base-E2}
+|\cE_2|\ge\frac{|I_0|}{4M^2}\ge\lambda^{-8Mc_0} .
+\end{equation}
+Then $\chi$ is fixed too. For all $y\in\cE_2$ and the corresponding $x$ the point $X=x_k(x,y)$ stays in the disc of radius $r_x+br_y\le2\lambda^{-3c_0}$ around the real point $x_k(z_0)$. So one representative $\zeta\in\C$ of $\zeta_j(\mu)$ satisfies $|X-\zeta|\le\lambda^{-1/M}$ for all of them, and
+\[
+|\im\zeta|\le2\lambda^{-3c_0}+\lambda^{-1/M}\le\rho_2 .
+\]
+From now on $\zeta$ is this number. So \eqref{base-R} holds for all $y\in\cE_2$ and the corresponding $x$.
+
+\subsection{Step 4: elimination}\label{ss:base4}
+For $y\in\cE_2$ and the corresponding $x$ we write
+\[
+X=\zeta+\dot X,\qquad Y=Y_0+\dot Y,\qquad Y_0:=y_0+k\omega .
+\]
+So $|\dot X|\le\lambda^{-1/M}$, $\dot Y=y-y_0$ and $|\dot Y|\le r_y$. Let $\cT(\dot X)$ be the Taylor polynomial of degree $3M$ at $\dot X=0$ of the function $\lambda^2(v(\zeta+\dot X)-v(\zeta))$. Its coefficients are at most $C\lambda^2$, and the remainder is at most $C\lambda^2|\dot X|^{3M+1}\le C\lambda^{-1}$. By \eqref{base-R}
+\begin{equation}\label{base-T}
+|\cT(\dot X)-R_\chi(\zeta,Y)|\le C\lambda^{-\frac1{2M}}\qquad(y\in\cE_2).
+\end{equation}
+
+Let $\hat Q(\dot Y,\dot X)$ be the polynomial $Q(y,x)$ in the variables $(\dot Y,\dot X)$, that is, with $(x,y)=T^{-k}(\zeta+\dot X,Y_0+\dot Y)$, divided by the maximal modulus of its coefficients. We have $\dot Y=y-y_0$ and
+\[
+\dot X=(x-x_0)+k(y-y_0)-s_0,\qquad s_0:=\zeta-x_k(z_0),\qquad|s_0|\le1 .
+\]
+So $1=\|Q\|_{z_0}\le C(2+b)^d$ times this maximal modulus, which is therefore at least $\lambda^{-1}$. Hence $|\hat Q(\dot Y,\dot X)|\le\lambda^{1-\eta_1}$ at the points $(\dot Y,\dot X)$ that belong to $y\in\cE_2$. Let $\hat d=\deg\hat Q\le d$. If $\hat d=0$, then $|\hat Q|=1$, a contradiction. So $\hat d\ge1$.
+
+\emph{Linear algebra.} The $(d_3+1)^2$ polynomials $\dot Y^i\cT(\dot X)^j$, $0\le i,j\le d_3$, have a degree of at most $d_3+3Md_3=d_4$. The space of polynomials of degree at most $d_4$ in two variables, modulo the multiples $\hat Q\hat Q_1$ of $\hat Q$ with $\deg\hat Q_1\le d_4-\hat d$, has the dimension
+\[
+\binom{d_4+2}2-\binom{d_4-\hat d+2}2=\frac{\hat d(2d_4+3-\hat d)}2\le d(d_4+1)=d\,d_3(3M+1)+d=d_3^2+d<(d_3+1)^2 .
+\]
+So there are $a_{ij}\in\C$ with $\max|a_{ij}|=1$ and a polynomial $\hat Q_1$ of degree at most $d_4$ such that
+\begin{equation}\label{base-rel}
+\sum_{i,j=0}^{d_3}a_{ij}\,\dot Y^i\,\cT(\dot X)^j=\hat Q(\dot Y,\dot X)\,\hat Q_1(\dot Y,\dot X)
+\end{equation}
+identically in $(\dot Y,\dot X)$. The coefficients of the left side are at most $C\lambda^{2d_3}$. For two polynomials of degree at most $d_4$ in two variables, the maximal modulus of the coefficients of the product is at least $c$ times the product of the maximal moduli of the coefficients of the factors, with $c>0$ depending only on $d_4$. This follows by compactness, because a product of two nonzero polynomials is not zero. So the coefficients of $\hat Q_1$ are at most $C\lambda^{2d_3}$. Hence at the points that belong to $y\in\cE_2$ the left side of \eqref{base-rel} is at most $C\lambda^{2d_3}\lambda^{1-\eta_1}=C\lambda^{-2}\le\lambda^{-1}$.
+
+By \eqref{base-R} and \eqref{base-T} $|\cT(\dot X)|$ and $|R_\chi(\zeta,Y)|$ are at most $5\lambda^{c_2}$ at these points. Hence
+\[
+|\cT(\dot X)^j-R_\chi(\zeta,Y)^j|\le j(5\lambda^{c_2})^{j-1}|\cT(\dot X)-R_\chi(\zeta,Y)|\le C\lambda^{c_2d_3-\frac1{2M}}\le C\lambda^{-\frac1{4M}}\qquad(0\le j\le d_3),
+\]
+because $c_2\le\frac1{4Md_3}$. So we can replace $\cT(\dot X)$ by $R_\chi(\zeta,Y)$ in \eqref{base-rel} and get
+\[
+\Big|\sum_{i,j=0}^{d_3}a_{ij}\,\dot Y^i\,R_\chi(\zeta,Y_0+\dot Y)^j\Big|\le\lambda^{-1}+C\lambda^{-\frac1{4M}}\le C\lambda^{-\frac1{4M}}\qquad(y_0+\dot Y\in\cE_2).
+\]
+We multiply this by $W(\zeta,Y_0+\dot Y)^{d_3}$, which is bounded. At the points in question $f_\pm\ne0$ for the signs with $\chi_\pm=1$, so $R_\chi W=W_\chi$, and we get
+\begin{equation}\label{base-Xi}
+|\Xi_{\chi,\mathbf a,\zeta,Y_0}(\dot Y)|\le C\lambda^{-\frac1{4M}}\qquad\text{for all }\dot Y\in\cE_2-y_0\subset[-r_y,r_y] .
+\end{equation}
+
+\emph{Contradiction.} The derivatives of $\Xi_{\chi,\mathbf a,\zeta,Y_0}$ up to the order $r_0+1$ are bounded on $[-r_y,r_y]$ by a constant $C'$, and $r_y\le\vr_0$ for large $\lambda$, where $\vr_0$ is the number of Lemma~\ref{lem:finiteorder} for the constants $r_0$, $c'$ of Lemma~\ref{lem:nondeg} and for $C'$. So \eqref{base-Xi}, Lemma~\ref{lem:nondeg} and Lemma~\ref{lem:finiteorder} give $|\cE_2|\le C\lambda^{-\frac1{4Mr_0}}$. But by \eqref{base-E2} and \eqref{baseconst} $|\cE_2|\ge\lambda^{-8Mc_0}\ge\lambda^{-\frac1{8Mr_0}}$. This is a contradiction for large $\lambda$. So there is no $q$-datum, and Proposition~\ref{prop:D} is proved.\qed
+
+\section{Counting: proof of Proposition~\ref*{prop:E}}\label{sec:count}
+
+\subsection{Two lemmas}\label{ss:twolemmas}
+The first lemma describes the zero set of a polynomial $P(t,w)$ by functions $w=\xi(t)$ with good bounds for the derivatives. The number of these functions is bounded by a power of the degree times a logarithm.
+
+\begin{lemma}[branches]\label{lem:branches}
+Let $r_1\in\N$. Let $P\in\R[t,w]$, $P\not\equiv0$, $\deg P\le\cD$ with $\cD\ge2$, let $I\subset\R$ be a bounded interval, $w_0\ge1$ and $0<\ell_0\le|I|$. There are
+\begin{itemize}
+\item at most $C(r_1)\,\cD^5\big(1+\log\frac{|I|}{\ell_0}\big)$ pairs $(I',\xi)$, where $I'\subset I$ is an interval with $|I'|\ge\ell_0/4$ and $\xi:I'\to[-w_0,w_0]$ is a real analytic function with
+\begin{equation}\label{branch}
+|\xi^{(r)}|\le C(r_1)\,w_0\,|I'|^{-r}\ \text{ on }I'\quad(0\le r\le r_1),\qquad P_0(t,\xi(t))=0\ \text{ on }I'
+\end{equation}
+for an irreducible factor $P_0\in\R[t,w]$ of $P$ with $\deg_wP_0\ge1$;
+\item a set $I_{\mathrm{exc}}\subset I$, which is a union of at most $C(r_1)\cD^5$ intervals of length at most $\ell_0$ (single points are allowed),
+\end{itemize}
+such that for every $(t,w)$ with $t\in I\setminus I_{\mathrm{exc}}$, $|w|\le w_0$ and $P(t,w)=0$ there is one of the pairs with $t\in I'$ and $w=\xi(t)$.
+
+Moreover, let $\xi$ and $P_0$ be as in \eqref{branch}, and let $Q_1\in\R[t,w]$ have a degree of at most $\cD'$, $\cD'\ge1$. Then either $Q_1(t,\xi(t))=0$ for all $t\in I'$, or $Q_1(t,\xi(t))$ has at most $(\cD+\cD')^2$ zeros in $I'$.
+\end{lemma}
+
+\begin{proof}
+We begin with the last statement. We prove it for a real analytic function $\xi$ on an arbitrary interval on which $P_0(t,\xi(t))=0$, where $P_0$ is irreducible, $\deg_wP_0\ge1$ and $\deg P_0\le\cD$. If $P_0$ divides $Q_1$, then the first alternative holds. If not, then $P_0$ and $Q_1$ have no common factor in $\R[t,w]$, and by Gauss's lemma no common factor of positive degree in $\R(t)[w]$. So
+\[
+\Upsilon(t):=\Res_w(P_0,Q_1),\qquad\text{or }\Upsilon:=Q_1\text{ if }\deg_wQ_1=0,
+\]
+is a nonzero polynomial. Its degree is at most $(\cD+\cD')^2$, because the Sylvester matrix has a size of at most $\cD+\cD'$, and its entries have a degree of at most $\max(\cD,\cD')$. The resultant is a combination of $P_0$ and $Q_1$ with coefficients in $\R[t,w]$. Therefore $\Upsilon(t)=0$ for every $t$ with $Q_1(t,\xi(t))=0$, and the second alternative holds.
+
+If no irreducible factor of $P$ has a positive degree in $w$, then there are no pairs, and $I_{\mathrm{exc}}$ is the set of the zeros of $P$ in $I$, which has at most $\cD$ elements. Otherwise let $P_1$ be the product of the pairwise non-associated irreducible factors of $P$ with positive degree in $w$. By Gauss's lemma $P_1$ is square-free in $\R(t)[w]$. So
+\[
+\Upsilon_1(t)=\lc_w(P_1)\,\Res_w(P_1,\partial_wP_1)\not\equiv0 ,
+\]
+where $\lc_w$ is the leading coefficient with respect to $w$, and $\deg \Upsilon_1\le5\cD^2$. We remove from $I$ its end points, the zeros of $\Upsilon_1$, and the zeros of the factors of $P$ that depend on $t$ only. Let $J$ be one of the at most $C\cD^2$ open intervals that remain.
+
+For $t\in J$ the polynomial $P_1(t,\cdot)$ has a constant degree and only simple complex zeros. They are locally analytic functions of $t$. A real zero stays real, because otherwise its complex conjugate would be a second zero near it, and in the same way a zero that is not real cannot become real. So the number of real zeros is constant on $J$, and the $k$-th real zero is a real analytic function of $t\in J$. Let $\xi$ be one of these at most $\cD$ functions. As $P_1(t,\xi(t))=0$ is a product of finitely many analytic functions, one irreducible factor $P_0$ satisfies $P_0(t,\xi(t))=0$ on $J$. Moreover $\partial_wP_0(t,\xi(t))\ne0$, because the zero of $P_1(t,\cdot)$ is simple. We write $P_t=\partial_tP_0$ and $P_w=\partial_wP_0$. From $\xi'=-P_t/P_w$ we get by induction
+\[
+\xi^{(r)}(t)=\cU_r(t,\xi(t))\,P_w(t,\xi(t))^{-(2r-1)}\qquad(r\ge1)
+\]
+with polynomials $\cU_r\in\R[t,w]$ of degree at most $(2r-1)\cD$. They are given by $\cU_1=-P_t$ and
+\[
+\cU_{r+1}=P_w\big(P_w\,\partial_t\cU_r-P_t\,\partial_w\cU_r\big)-(2r-1)\,\cU_r\big(P_w\,\partial_tP_w-P_t\,\partial_wP_w\big).
+\]
+We apply the statement already proved to $\cU_r$, $1\le r\le r_1+1$, and to $w-w_0$ and $w+w_0$ in place of $Q_1$. It follows that at most $C(r_1)\cD^2$ points divide $J$ into open intervals $J'$ such that on each $J'$ either $|\xi|\le w_0$ or $|\xi|\ge w_0$, and such that on each $J'$ every derivative $\xi^{(r)}$, $1\le r\le r_1+1$, is everywhere positive, everywhere negative, or identically zero. We keep the intervals $J'$ with $|\xi|\le w_0$. On such an interval
+\begin{equation}\label{branchdist}
+|\xi^{(r)}(t)|\le C_r\,w_0\,\dist(t,\partial J')^{-r}\qquad(0\le r\le r_1).
+\end{equation}
+This is clear for $r=0$. Suppose that it holds for $r-1$, and let $\vr=\dist(t,\partial J')$. The function $\xi^{(r)}$ is monotone and does not change its sign on $J'$. So $|\xi^{(r)}|\ge|\xi^{(r)}(t)|$ on $[t,t+\frac\vr2]$ or on $[t-\frac\vr2,t]$. We integrate $\xi^{(r)}$ over this interval and get $\frac\vr2|\xi^{(r)}(t)|\le2C_{r-1}w_0(\frac\vr2)^{-(r-1)}$. This is \eqref{branchdist} for $r$.
+
+Let $J'=(t_-,t_+)$ be one of the intervals that we keep. For $i=1,2,\dots$, as long as $2^{-i}|J'|>\ell_0/2$, we take the two intervals
+\[
+I'=\big[t_-+2^{-i-1}|J'|,\,t_-+2^{-i}|J'|\big]\qquad\text{and}\qquad I'=\big[t_+-2^{-i}|J'|,\,t_+-2^{-i-1}|J'|\big]
+\]
+and the restriction of $\xi$ to them. On these intervals $\dist(\cdot,\partial J')\ge|I'|=2^{-i-1}|J'|\ge\ell_0/4$, so \eqref{branchdist} gives \eqref{branch}. The rest of $J'$ consists of two intervals of length at most $\ell_0/2$, or $J'$ itself has a length of at most $\ell_0$. These intervals are put into $I_{\mathrm{exc}}$, together with the points that were removed from $I$ and with all dividing points.
+
+The numbers of the pairs and of the intervals in $I_{\mathrm{exc}}$ are bounded as claimed, because there are at most $C\cD^2$ intervals $J$, at most $\cD$ functions $\xi$ on each of them, and at most $C(r_1)\cD^2$ intervals $J'$ for each function. Finally let $t\in I\setminus I_{\mathrm{exc}}$, $|w|\le w_0$ and $P(t,w)=0$. Then $P_1(t,w)=0$, so $w=\xi(t)$ for one of the functions $\xi$ on the interval $J$ that contains $t$. Let $J'$ be the interval that contains $t$. As $t$ is not one of the dividing points, $|\xi|\le w_0$ on $J'$, and $t$ belongs to one of the intervals $I'$.
+\end{proof}
+
+The second lemma is the basic estimate of the determinant method. It goes back to Bombieri and Pila \cite{BP89} for functions of one variable and to Pila \cite{Pil04} for functions of several variables; see \cite[Lemma~2.1]{Mar10} and \cite[Section~6]{PW06}. We give the short proof.
+
+\begin{lemma}[determinants]\label{lem:det}
+Let $\iota\in\{1,2\}$ and $n_0\in\N$, let $\cC\subset\R^\iota$ be a convex set with diameter at most $\vr\le1$, and let $f_1,\dots,f_{n_0}\in C^{n_0}(\cC)$ with $|\partial^\alpha f_i|\le B_i$ for $|\alpha|\le n_0$. Then
+\[
+\big|\det(f_i(\bt_j))_{i,j\le n_0}\big|\le C(n_0)\,\Big(\prod_iB_i\Big)\,\vr^{\sw_\iota(n_0)}\qquad\text{for all }\bt_1,\dots,\bt_{n_0}\in\cC ,
+\]
+where $\sw_\iota(n_0)$ is the sum of the degrees of the first $n_0$ monomials in $\iota$ variables, ordered by their degree. In particular $\sw_1(n_0)=\frac{n_0(n_0-1)}2$.
+\end{lemma}
+
+\begin{proof}
+By Taylor's formula at $\bt_1$ we have $f_i(\bt)=\sum_{|\alpha|<n_0}c_{i\alpha}(\bt-\bt_1)^\alpha+f_i^\sharp(\bt)$ with $|c_{i\alpha}|\le B_i$ and $|f_i^\sharp|\le CB_i\vr^{n_0}$ on $\cC$. We expand the determinant, whose rows are $(f_i(\bt_j))_{j\le n_0}$, multilinearly in the rows. A term in which two rows contain the same monomial vanishes. In every other term the rows without a remainder contain different monomials, and a row with the monomial of index $\alpha$ is bounded by $B_i\vr^{|\alpha|}$. Each row with a remainder is bounded by $CB_i\vr^{n_0}$, and $n_0$ is larger than the degrees of the first $n_0$ monomials, because there are monomials of each degree. So the sum of the exponents of $\vr$ is at least $\sw_\iota(n_0)$ in every term that does not vanish.
+\end{proof}
+
+\subsection{The set of bad points}\label{ss:badset}
+Let $N$ and $\lambda$ be large, $N\ge\lambda^{c_3}$, $q=q(N)=2A_1\log N$, $D=D(N)=b(q)$, and assume $\LDT(D)$ and $\NA(q)$. Then
+\begin{equation}\label{cntpar}
+\log\lambda\le\frac1{c_3}\log N,\qquad N\le\lambda^q,\qquad D^\sigma\ge q^{6\sigma}\ge q^{4.9} .
+\end{equation}
+Let $z=(x,y)\in\R^2$, $|\mu|\le\mu_0$ and
+\[
+\cJ=\{0\le j\le N:T^jz\text{ is }(D,1)\text{-bad}\} .
+\]
+We have to show that $|\cJ|\le N^{\ve'}$. By periodicity we may assume that $x,y\in[0,1)$ and $\omega\in(0,1)$. We also assume that $\cJ\ne\emptyset$. Put
+\[
+\delta=\lambda^{-\frac12D^\sigma},\qquad\cD=\lceil(\log N)^{40}\rceil .
+\]
+
+\emph{Polynomial approximation.} The Fourier coefficients of $v$ satisfy $|\hat v(n)|\le Ce^{-c|n|}$. We truncate the Fourier series of $v$ at $|n|\le C_2D\log\lambda$ and replace the exponentials $e^{2\pi\ii nx'}$, as functions of $x'$, by their Taylor polynomials at $0$ of degree $\lceil C_3D^3\log\lambda\rceil$. For suitable constants $C_2,C_3$ this gives, after taking the real part, a real polynomial $\tilde v$ of degree at most $CD^3\log\lambda$ with
+\[
+|\tilde v(x')-v(x')|\le\lambda^{-10D}\qquad\text{for real }|x'|\le D^2 .
+\]
+Indeed, the omitted terms of the series add up to at most $C\lambda^{-cC_2D}$. The arguments $\vt=2\pi nx'$ of the exponentials satisfy $|\vt|\le\vt_0:=2\pi C_2D^3\log\lambda$, and for $n'\ge e^2\vt_0$ the Taylor polynomial of $e^{\ii\vt}$ of degree $n'$ has an error of at most $\frac{\vt_0^{n'+1}}{(n'+1)!}\le\big(\frac{e\vt_0}{n'+1}\big)^{n'+1}\le e^{-n'}$.
+
+In this section $t$ and $w$ are real variables for the second and for the first coordinate of a point $(w,t)\in\R^2$. For $|t|\le1$, $|w|\le2$ and $0\le k<D$ we have $|x_k(w,t)|=|w+kt+\frac{k(k-1)}2\omega|\le D^2$. The conditions that $(w,t)$ is $(D,\frac12)$-good, with $\tilde v$ in place of $v$, are finitely many inequalities $P_i(t,w)>0$ with real polynomials $P_i$. With
+\[
+\mat M_{\Lambda'}=\lambda\diag\big(\tilde v(w+kt+\tfrac{k(k-1)}2\omega)\big)_{k\in\Lambda'}+\Delta-E
+\]
+they are
+\begin{align*}
+\tfrac14\lambda^{2D^\beta}(\det\mat M_{\Lambda'})^2-\|\adj\mat M_{\Lambda'}\|_2^2&>0&&(\Lambda'\subset[0,D-1],\ |\Lambda'|\ge\sqrt D),\\
+\tfrac14\lambda^{-2\gamma_D|m-n|}(\det\mat M_{[0,D-1]})^2-\big((\adj\mat M_{[0,D-1]})(m,n)\big)^2&>0&&(|m-n|\ge D/10).
+\end{align*}
+(If $\det\mat M_{\Lambda'}=0$, then the inequality in the first line fails.) There are at most $2D^2$ of them, and the degrees of the $P_i$ are at most $CD^4\log\lambda$. Let $P=\prod_iP_i$. By \eqref{cntpar} $\deg P\le CD^6\log\lambda\le\cD$ for large $N$, because $D\le C(\log N)^6$. By Lemma~\ref{lem:stab}(b) we have for $|t|\le1$ and $|w|\le2$
+\begin{equation}\label{semialg}
+\begin{aligned}
+(w,t)\text{ is }(D,1)\text{-bad}\ &\Rightarrow\ P_i(t,w)\le0\text{ for some }i ,\\
+P_i(t,w)\le0\text{ for some }i\ &\Rightarrow\ (w,t)\text{ is }(D,\tfrac14)\text{-bad} .
+\end{aligned}
+\end{equation}
+We cover $[-2,2]$ by at most $4\rho_D^{-1}$ discs of radius $\rho_D$ with real centres and use $\LDT(D)$. As a disc of radius $r$ meets $\R$ in a set of length at most $2r$, we get for every real $t$
+\begin{equation}\label{thin}
+\big|\{w\in[-2,2]:(w,t)\text{ is }(D,\tfrac14)\text{-bad}\}\big|\le4\lambda^{5D(D)+2}\cdot2\lambda^{-D^\sigma}<\delta .
+\end{equation}
+Here $D(D)$ is the value of the function $D(\cdot)$ of Section~\ref{ss:param} at the integer $D$. It is bounded by a power of $\log D$, so $5D(D)+2+\log_\lambda8<\frac12D^\sigma$ for large $N$.
+
+\emph{Integer points.} For $0\le j\le N$ we write
+\begin{equation}\label{intpoints}
+\begin{gathered}
+t_j=y+j\omega-l_j\in[0,1),\qquad w_j=x+jy+\tfrac{j(j-1)}2\omega-m_j\in[0,1),\qquad l_j,m_j\in\Z,\\
+\bn_j=(j,l_j,m_j)\in\Z^3 .
+\end{gathered}
+\end{equation}
+So $(w_j,t_j)$ is the point $T^jz$ modulo $\Z^2$. We have $|l_j|\le N+1$ and $|m_j|\le N^2+N+1$, and for $i\ne j$ in $[0,N]$
+\begin{equation}\label{separation}
+|t_i-t_j|\ge\dt{(i-j)\omega}\ge c_\omega N^{-A}=:2\ell_0 .
+\end{equation}
+
+\emph{A curve that contains many bad points.} Let $j\in\cJ$. By periodicity $(w_j,t_j)$ is $(D,1)$-bad, so by \eqref{semialg} $P_i(t_j,w_j)\le0$ for some $i$. By \eqref{thin} and \eqref{semialg} there is $w'\in[w_j,w_j+\delta]$ with $P_{i'}(t_j,w')>0$ for all $i'$. So $P\not\equiv0$, and $P_i(t_j,\cdot)$ has a zero $w_j'\in[w_j,w_j+\delta]$. Thus
+\[
+P(t_j,w_j')=0,\qquad|w_j'-w_j|\le\delta\qquad(j\in\cJ).
+\]
+Put $n_1=\binom{d_1+3}3$. We apply Lemma~\ref{lem:branches} to $P$ with $I=[0,1]$, $w_0=2$, with $\ell_0$ from \eqref{separation} and with $r_1=n_1$. By \eqref{separation} an interval of length at most $\ell_0$ contains at most one of the points $t_j$. So $I_{\mathrm{exc}}$ contains at most $C\cD^5$ of them. The number of pairs is at most $C\cD^5\log N$. If there are no pairs, then $|\cJ|\le C\cD^5\le N^{\ve'}$ and we are done. Otherwise there is a pair $(I_1,\xi_1)$ such that the set
+\begin{equation}\label{defJ1}
+\cJ_1=\{j\in\cJ:t_j\in I_1,\ |w_j-\xi_1(t_j)|\le\delta\}
+\end{equation}
+satisfies
+\begin{equation}\label{J-J1}
+|\cJ|\le C\cD^5+C\cD^5\log N\,|\cJ_1|\le\cD^7|\cJ_1|+\cD^7 .
+\end{equation}
+We fix this pair and the irreducible factor $P_0$ of $P$ that belongs to it in \eqref{branch}. We may assume that $\cJ_1\ne\emptyset$. Since $P_0$ divides one of the polynomials $P_i$, \eqref{semialg} shows that
+\begin{equation}\label{curvebad}
+(\xi_1(t),t)\text{ is }(D,\tfrac14)\text{-bad for every }t\in I_1 .
+\end{equation}
+
+The next lemma is the only place where $\NA(q)$ is used. It says that an algebraic curve of degree at most $d$ comes very close to at most $\cD^3$ of the points $(w_j,t_j)$, $j\in\cJ_1$.
+
+\begin{lemma}\label{lem:algcurve}
+Let $Q_1\in\R[t,w]$ have a degree of at most $d$, and let the maximal modulus of its coefficients be equal to $1$. Then $\#\{j\in\cJ_1:|Q_1(t_j,w_j)|\le\lambda^{-2q^3}\}\le\cD^3$.
+\end{lemma}
+
+\begin{proof}
+Let $\delta_1=2\lambda^{-2q^3}$. For the times $j$ in question we have $|Q_1(t_j,\xi_1(t_j))|\le\lambda^{-2q^3}+C\delta\le\delta_1$ by \eqref{cntpar}. By the last statement of Lemma~\ref{lem:branches}, applied to $Q_1-\delta_1$ and $Q_1+\delta_1$, each of these two polynomials has at most $(\cD+d)^2$ zeros on the curve $w=\xi_1(t)$, $t\in I_1$, or vanishes on the whole curve. So the set $\{t\in I_1:|Q_1(t,\xi_1(t))|\le\delta_1\}$ is a union of at most $2(\cD+d)^2+1\le\cD^3$ intervals, where single points are allowed.
+
+Suppose that there are more than $\cD^3$ such times $j$. Then one of these intervals, $I_*$, contains two different points $t_i,t_j$, and $|I_*|\ge2\ell_0$ by \eqref{separation}. Let
+\[
+\ell_1=N^{-2A-2}\lambda^{-q^{1/3}} .
+\]
+For large $N$ we have $\ell_1\le\ell_0$. Choose $t_*$ with $\cE:=[t_*,t_*+\ell_1]\subset I_*$, and let $z_0=(\xi_1(t_*),t_*)$ and $Q=Q_1/\|Q_1\|_{z_0}$, where the variables $(t,w)$ of $Q_1$ play the roles of $(y,x)$ in Definition~\ref{def:datum}. We claim that $(z_0,\cE,Q)$ is a $q$-datum.
+
+(D1) is clear. Moreover $\|Q_1\|_{z_0}\ge c$, because $|z_0|\le3$ and the maximal coefficient of $Q_1$ is~$1$.
+
+(D2) We have $\ell_1\le\lambda^{-q^{1/3}}$, and, as $\lambda\ge e$, $\ell_1\ge\lambda^{-(2A+2)\log N-q^{1/3}}\ge\lambda^{-q}$, because $(2A+2)\log N\le A_1\log N=\frac q2$ and $q^{1/3}\le\frac q2$.
+
+(D3) Let $t\in\cE$. By \eqref{curvebad} the point $(\xi_1(t),t)$ is $(b(q),\frac14)$-bad. By \eqref{branch} and since $|I_1|\ge\ell_0/4$ we have $|\xi_1(t)-\xi_1(t_*)|\le C\ell_1|I_1|^{-1}\le C\ell_1\ell_0^{-1}\le\lambda^{-q^{1/3}}$. Finally $|Q(t,\xi_1(t))|\le C\delta_1\le\lambda^{-q^3}$.
+
+So $(z_0,\cE,Q)$ is a $q$-datum. This contradicts $\NA(q)$.
+\end{proof}
+
+\subsection{A surface}\label{ss:surface}
+We divide $[0,N]$ into at most $2N^\kappa$ intervals of length at most $N^{1-\kappa}$, and $I_1$ into at most $2N^\kappa$ intervals of length at most $|I_1|N^{-\kappa}$. There is a cell, that is, a product of two of these intervals, that contains at least $\frac14N^{-2\kappa}|\cJ_1|$ of the points $(j,t_j)$, $j\in\cJ_1$. Let $\cJ_2$ be the set of these~$j$.
+
+For multi-indices $\alpha\in\N_0^3$ and $\bn=(j,l,m)$ let $\bn^\alpha=j^{\alpha_1}l^{\alpha_2}m^{\alpha_3}$ and $|\alpha|_*=\alpha_1+\alpha_2+2\alpha_3$. There are $n_1=\binom{d_1+3}3$ multi-indices with $|\alpha|\le d_1$, and
+\[
+\sum_{|\alpha|\le d_1}|\alpha|_*=4\binom{d_1+3}4 ,
+\]
+because the sum of $\alpha_i$ over these $\alpha$ is $\binom{d_1+3}4$ for each $i$.
+
+\emph{Claim 1: $\det(\bn_{j_i}^\alpha)_{|\alpha|\le d_1,\,i\le n_1}=0$ for all $j_1,\dots,j_{n_1}\in\cJ_2$.} By \eqref{intpoints} and \eqref{defJ1} we have for $j\in\cJ_1$
+\begin{equation}\label{Psi}
+\bn_j=\Psi(j,t_j)+(0,0,\xi_1(t_j)-w_j),\qquad\Psi(u,t):=\Big(u,\ y+u\omega-t,\ x+uy+\frac{u(u-1)}2\omega-\xi_1(t)\Big) ,
+\end{equation}
+and $|\xi_1(t_j)-w_j|\le\delta$. We introduce the variables $(\hat u,\hat t)$ by $u=N\hat u$ and $t=\hat t_0+|I_1|\hat t$, where $\hat t_0$ is the left end point of $I_1$. By \eqref{branch} with $w_0=2$ all derivatives with respect to $(\hat u,\hat t)$ of order at most $n_1$ of the three components of $\Psi$ are bounded by $CN$, $CN$, $CN^2$ for $(u,t)\in[0,N]\times I_1$. So the derivatives of $\Psi^\alpha$ are bounded by $CN^{|\alpha|_*}$. In the variables $(\hat u,\hat t)$ the cell has a diameter of at most $2N^{-\kappa}$. We apply Lemma~\ref{lem:det} with $\iota=2$ and $n_0=n_1$ and get
+\[
+\big|\det(\bn_{j_i}^\alpha)\big|\le CN^{\sum|\alpha|_*-\kappa\sw_2(n_1)}+CN^C\delta ,
+\]
+where the last term comes from the replacement of $\bn_j$ by $\Psi(j,t_j)$. Let $\bar d$ be the integer with $\frac{\bar d(\bar d+1)}2\le n_1<\frac{(\bar d+1)(\bar d+2)}2$. As $n_1\ge d_1^3/6$, we have $\bar d\ge\sqrt{2n_1}-2\ge\frac{d_1^{3/2}}{\sqrt3}-2$. There are $i+1$ monomials of degree $i$ in two variables, so
+\[
+\sw_2(n_1)\ge\sum_{i=0}^{\bar d-1}i(i+1)=\frac{(\bar d-1)\bar d(\bar d+1)}3\ge\frac{(\bar d-1)^3}3\ge0.06\,d_1^{9/2} ,
+\]
+because $d_1\ge100$, while
+\[
+\sum_{|\alpha|\le d_1}|\alpha|_*=\frac{(d_1+3)(d_1+2)(d_1+1)d_1}6\le0.19\,d_1^4 .
+\]
+By the choice of $d_1$ we have $d_1^{1/2}\ge6/\kappa$. So $\kappa\,\sw_2(n_1)\ge0.36\,d_1^4\ge\sum|\alpha|_*+1$. By \eqref{cntpar} $N^C\delta\le\lambda^{Cq-\frac12q^{4.9}}$. Hence the determinant is an integer of modulus at most $CN^{-1}+C\lambda^{Cq-\frac12q^{4.9}}<1$ for large $N$. This proves Claim~1.
+
+Therefore the vectors $(\bn_j^\alpha)_{|\alpha|\le d_1}$, $j\in\cJ_2$, span a proper subspace of $\Q^{n_1}$. So there is a polynomial $0\ne\Pi_0\in\Q[j,l,m]$ of degree at most $d_1$ with $\Pi_0(\bn_j)=0$ for all $j\in\cJ_2$. (Here $j,l,m$ also denote variables.) It has at most $d_1$ irreducible factors over $\Q$. One of them, which we call $\Pi$, vanishes at $\bn_j$ for all $j$ in a set $\cJ_3\subset\cJ_2$ with
+\begin{equation}\label{J1-J3}
+|\cJ_3|\ge\frac{|\cJ_2|}{d_1}\ge\frac{|\cJ_1|}{4d_1N^{2\kappa}} .
+\end{equation}
+
+For $\Pi_1\in\R[j,l,m]$ put
+\[
+\Pi_1^*(u,t,w)=\Pi_1\Big(u,\ y+u\omega-t,\ x+uy+\frac{u(u-1)}2\omega-w\Big)\in\R[u,t,w] .
+\]
+The map $\Pi_1\mapsto\Pi_1^*$ is an isomorphism of the rings $\R[j,l,m]$ and $\R[u,t,w]$, and by \eqref{intpoints}
+\begin{equation}\label{star}
+\Pi_1^*(j,t_j,w_j)=\Pi_1(\bn_j)\qquad(0\le j\le N).
+\end{equation}
+We write
+\[
+\Pi^*(u,t,w)=\sum_{i=0}^{2d_1}a_i(t,w)\,u^i,\qquad\deg a_i\le d_1 .
+\]
+Here we multiply $\Pi^*$ (but not $\Pi$, which stays in $\Q[j,l,m]$) by a real constant such that the largest modulus of all coefficients of $a_0,\dots,a_{2d_1}$ is~$1$. Let it be attained in $a_{i_0}$. This multiplication changes neither zeros nor divisibility. By Lemma~\ref{lem:algcurve} with $Q_1=a_{i_0}$ the set
+\[
+\cJ_4:=\{j\in\cJ_3:|a_{i_0}(t_j,w_j)|>\lambda^{-2q^3}\}
+\]
+satisfies
+\begin{equation}\label{J3-J4}
+|\cJ_3|\le|\cJ_4|+\cD^3 .
+\end{equation}
+
+\subsection{A curve}\label{ss:curve}
+Suppose that $\cJ_4\ne\emptyset$. For $j\in\cJ_4$ let
+\[
+\varpi_j(u)=\Pi^*(u,t_j,\xi_1(t_j)) .
+\]
+By \eqref{star} $\Pi^*(j,t_j,w_j)=0$, and $|\partial_w\Pi^*|\le CN^{2d_1}$ at the points in question. So
+\[
+|\varpi_j(j)|\le\delta_3:=N^C\delta
+\]
+with a constant $C$ that depends on $d_1$. The coefficient of $u^{i_0}$ in $\varpi_j$ is $a_{i_0}(t_j,\xi_1(t_j))$, and its modulus is at least $\lambda^{-2q^3}-C\delta\ge\frac12\lambda^{-2q^3}$. Put $\delta_2=\lambda^{-q^3}$.
+
+\emph{There is $u_j\in[j,j+\delta_2]$ with $|\varpi_j(u_j)|=2\delta_3$.} Otherwise $|\varpi_j|<2\delta_3$ on $[j,j+\delta_2]$. Then the coefficients of the polynomial $\hat u\mapsto \varpi_j(j+\delta_2\hat u)$ of degree at most $2d_1$ are bounded by $C\delta_3$, because all norms on a space of finite dimension are equivalent. So the coefficients of $\varpi_j$ are at most
+\[
+C\delta_3\,\delta_2^{-2d_1}(1+N)^{2d_1}\le N^C\lambda^{2d_1q^3-\frac12D^\sigma} .
+\]
+By \eqref{cntpar} this is less than $\frac12\lambda^{-2q^3}$, a contradiction. In the same way we see that $2\delta_3<\frac12\lambda^{-2q^3}$.
+
+We eliminate $w$. Let
+\[
+P^{(2)}(t,u)=P_+(t,u)\,P_-(t,u),\qquad P_\pm(t,u)=\Res_w\big(P_0(t,w),\ \Pi^*(u,t,w)\mp2\delta_3\big)\in\R[t,u] .
+\]
+If $\deg_w\Pi^*=0$, then this resultant is the power of $\Pi^*\mp2\delta_3$ with the exponent $\deg_wP_0$. We have $P^{(2)}(t_j,u_j)=0$ for $j\in\cJ_4$, because $w=\xi_1(t_j)$ is a common zero of $P_0(t_j,\cdot)$ and of $\Pi^*(u_j,t_j,\cdot)\mp2\delta_3$ for one of the signs.
+
+\emph{$P_\pm\not\equiv0$.} The polynomial $P_0$ is irreducible in $\R[u,t,w]$ and has a positive degree in $w$. If $P_+\equiv0$ or $P_-\equiv0$, then $P_0$ divides $\Pi^*-2\delta_3$ or $\Pi^*+2\delta_3$, respectively; this includes the case that the latter polynomial vanishes identically. So $\Pi^*(u,t,\xi_1(t))=\pm2\delta_3$ for all $u\in\R$ and $t\in I_1$, and hence $|a_i(t,\xi_1(t))|\le2\delta_3$ for all $i$ and all $t\in I_1$. This contradicts $|a_{i_0}(t_j,\xi_1(t_j))|\ge\frac12\lambda^{-2q^3}>2\delta_3$ for $j\in\cJ_4$.
+
+The total degree of $\Pi^*$ is at most $2d_1$ and $\deg_w\Pi^*\le d_1$. So the degree of $P^{(2)}$ is at most $2(\cD+3d_1)^2\le\cD^3$. We apply Lemma~\ref{lem:branches} to $P^{(2)}$, with $u$ in the role of $w$, with $\cD^3$ in place of $\cD$, and with
+\[
+I=I_1,\qquad w_0=2N,\qquad r_1=n_1 ,
+\]
+and the same $\ell_0$ as before. Here we may assume that $\ell_0\le|I_1|$, because otherwise $|\cJ_1|\le1$ by \eqref{separation}. The number of the pairs is at most $C\cD^{15}\log N$, and $I_{\mathrm{exc}}$ contains at most $C\cD^{15}$ of the points $t_j$. If there are no pairs, then $|\cJ_4|\le C\cD^{15}$, and we put $\cJ_5=\emptyset$. Otherwise there is a pair $(I_2,\xi_2)$ with $I_2\subset I_1$, $\xi_2:I_2\to[-2N,2N]$ and
+\begin{equation}\label{branch2}
+|\xi_2^{(r)}|\le CN|I_2|^{-r}\quad\text{on }I_2\qquad(0\le r\le n_1),
+\end{equation}
+such that \eqref{J4-J5} holds for the set
+\[
+\cJ_5=\{j\in\cJ_4:t_j\in I_2,\ |j-\xi_2(t_j)|\le\delta_2\} .
+\]
+In both cases
+\begin{equation}\label{J4-J5}
+|\cJ_4|\le\cD^{17}|\cJ_5|+\cD^{17} .
+\end{equation}
+
+\subsection{A second surface and the end of the proof}\label{ss:surface2}
+We claim that
+\begin{equation}\label{J5}
+|\cJ_5|\le2N^\kappa\cD^3 .
+\end{equation}
+Suppose that $\cJ_5\ne\emptyset$. We divide $I_2$ into at most $2N^\kappa$ intervals of length at most $|I_2|N^{-\kappa}$. One of them contains $t_j$ for all $j$ in a set $\cJ_6\subset\cJ_5$ with $|\cJ_6|\ge\frac12N^{-\kappa}|\cJ_5|$. So it is enough to show that $|\cJ_6|\le\cD^3$.
+
+Let $d_\Pi=\deg\Pi\in[1,d_1]$. The multiples of $\Pi$ in the space of polynomials in $\Q[j,l,m]$ of degree at most $d_1$ form a subspace of dimension $\binom{d_1-d_\Pi+3}3$. Let $\cA$ be a set of multi-indices $\alpha$ with $|\alpha|\le d_1$ such that the classes of the monomials $\bn^\alpha$, $\alpha\in\cA$, form a basis of the quotient space. Then
+\[
+n_2:=|\cA|\ge\binom{d_1+3}3-\binom{d_1+2}3=\binom{d_1+2}2,\qquad n_2\le n_1 .
+\]
+
+\emph{Claim 2: $\det(\bn_{j_i}^\alpha)_{\alpha\in\cA,\,i\le n_2}=0$ for all $j_1,\dots,j_{n_2}\in\cJ_6$.} For $j\in\cJ_6$ we have by \eqref{Psi} and the definition of $\cJ_5$
+\[
+\bn_j=\Psi(\xi_2(t_j),t_j)+O(N\delta_2+\delta) .
+\]
+We introduce the variable $\hat t$ by $t=\hat t_1+|I_2|\hat t$, where $\hat t_1$ is the left end point of $I_2$. By \eqref{branch} we also have $|\xi_1^{(r)}|\le C|I_1|^{-r}\le C|I_2|^{-r}$ on $I_2$ for $0\le r\le n_1$. From this and \eqref{branch2} we see that the derivatives with respect to $\hat t$ of order at most $n_2$ of $\Psi(\xi_2(t),t)^\alpha$ are bounded by $CN^{|\alpha|_*}$. The points $t_j$, $j\in\cJ_6$, lie in an interval of length at most $N^{-\kappa}$ in the variable $\hat t$. Lemma~\ref{lem:det} with $\iota=1$ and $n_0=n_2$ gives
+\[
+\big|\det(\bn_{j_i}^\alpha)\big|\le CN^{\sum_{\alpha\in\cA}|\alpha|_*-\frac\kappa2n_2(n_2-1)}+N^C\lambda^{-q^3} .
+\]
+Here $\sum_{\alpha\in\cA}|\alpha|_*\le2d_1n_2$, and, as $n_2-1\ge\frac{d_1^2+3d_1}2$ and $\kappa d_1\ge36$,
+\[
+\frac\kappa2(n_2-1)\ge\frac{\kappa d_1}4\,d_1\ge9d_1 .
+\]
+By \eqref{cntpar} $N^C\le\lambda^{Cq}$. So the determinant is an integer of modulus less than $1$ for large $N$. This proves Claim~2.
+
+Hence there is a linear combination $0\ne\Pi_2\in\Q[j,l,m]$ of the monomials $\bn^\alpha$, $\alpha\in\cA$, with $\Pi_2(\bn_j)=0$ for all $j\in\cJ_6$. By the choice of $\cA$, $\Pi$ does not divide $\Pi_2$. As $\Pi$ is irreducible over $\Q$, the polynomials $\Pi$ and $\Pi_2$ are coprime in $\Q[j,l,m]$. They are also coprime in $\R[j,l,m]$. Indeed, they have a common factor of positive degree if and only if the equation
+\[
+\Pi\,U_1=\Pi_2\,U_2,\qquad U_2\ne0,\ \deg U_2<\deg\Pi ,
+\]
+has a solution in polynomials $U_1,U_2$. This is a homogeneous linear system with rational coefficients, and its solvability does not depend on the field. So $\Pi^*$ and $\Pi_2^*$ are coprime in $\R[u,t,w]$.
+
+The polynomial $\Pi^*$ has a positive degree in $u$. Otherwise $\Pi^*=a_0$ and $i_0=0$, so $a_{i_0}(t_j,w_j)=\Pi^*(j,t_j,w_j)=0$ for $j\in\cJ_4$, in contradiction to the definition of $\cJ_4$. We eliminate $u$. Let
+\[
+Q_2(t,w)=\Res_u(\Pi^*,\Pi_2^*)\ \text{ if }\deg_u\Pi_2^*\ge1,\qquad Q_2=\Pi_2^*\ \text{ if }\deg_u\Pi_2^*=0 .
+\]
+Then $0\ne Q_2\in\R[t,w]$. The Sylvester matrix has a size of at most $4d_1$, and its entries have a degree of at most $d_1$. So
+\[
+\deg Q_2\le4d_1^2=d .
+\]
+Moreover $Q_2(t_j,w_j)=0$ for all $j\in\cJ_6$, because by \eqref{star} $u=j$ is a common zero of $\Pi^*(\cdot,t_j,w_j)$ and $\Pi_2^*(\cdot,t_j,w_j)$. This is an exact equation, not an approximate one. We apply Lemma~\ref{lem:algcurve} to $Q_2$, divided by its largest coefficient, and get $|\cJ_6|\le\cD^3$. This proves \eqref{J5}.
+
+We collect \eqref{J5}, \eqref{J4-J5}, \eqref{J3-J4}, \eqref{J1-J3} and \eqref{J-J1}. For large $N$
+\[
+|\cJ_4|\le N^\kappa\cD^{21},\qquad|\cJ_3|\le N^\kappa\cD^{22},\qquad|\cJ_1|\le N^{3\kappa}\cD^{23},\qquad|\cJ|\le N^{3\kappa}\cD^{31}\le N^{4\kappa}\le N^{\ve'} ,
+\]
+because $\cD$ is bounded by a power of $\log N$ and $\kappa=\ve'/8$. (If $\cJ_4=\emptyset$, this is also true.) This is $\Cnt(N)$, and Proposition~\ref{prop:E} is proved.\qed
+
+\section{The induction, and the proofs of Theorems~\ref*{thm:ids} and~\ref*{thm:ldt}}\label{sec:induction}
+
+\subsection{The induction}\label{ss:induction}
+Propositions~\ref{prop:A} to~\ref{prop:E} together give the following result.
+
+\begin{mainprop}\label{prop:F}
+There are $N_0$ and $\lambda_0$, which depend on $v,\omega,\ve$ only, such that $\Cnt(N)$ and $\LDT(N)$ hold for all $N\ge N_0$ and all $\lambda\ge\lambda_0$.
+\end{mainprop}
+
+\begin{proof}
+Let $N_0$ be larger than the lower bounds for $N$ in Propositions~\ref{prop:A}, \ref{prop:B} and~\ref{prop:E}. Choose $q_*\ge q_D$ so large that Proposition~\ref{prop:C} holds for all $q\ge q_*$ and that
+\[
+D_1(b(q_*))\ge N_0,\qquad\Phi(q_*)\ge q_D .
+\]
+Take $\lambda_0\ge\lambda_D(q_*)$ so large that Propositions~\ref{prop:A}, \ref{prop:B}, \ref{prop:C} and~\ref{prop:E} apply for $\lambda\ge\lambda_0$, and that $q(N)\ge q_*$, $D(N)<N$ and $D_1(N)<N$ for all integers $N>\lambda_0^{c_3}$. For $q\ge q_*$ we have
+\begin{equation}\label{chainorder}
+D_1(b(q))\le\Phi(q)<q\le b(q) .
+\end{equation}
+So for every integer $N>\lambda_0^{c_3}$ we have $N>D(N)=b(q(N))\ge b(q_*)\ge D_1(b(q_*))\ge N_0$. In particular $\lambda_0^{c_3}\ge N_0$.
+
+Let $\lambda\ge\lambda_0$. We prove $\Cnt(N)$ and $\LDT(N)$ by induction on $N\ge N_0$. For $N_0\le N\le\lambda^{c_3}$ this is Proposition~\ref{prop:A}. Let $N>\lambda^{c_3}$ and suppose that $\Cnt(N')$ and $\LDT(N')$ hold for all $N_0\le N'<N$.
+
+\emph{$\NA(q(N))$ holds.} Put $q_0=q(N)\ge q_*$ and $q_{i+1}=\Phi(q_i)$ as long as $q_i\ge q_*$. As $\Phi(q)<q$ for $q\ge q_*$ and $\Phi$ has integer values, there is a first index $i_*\ge1$ with $q_{i_*}<q_*$. As $\Phi$ is nondecreasing, $q_{i_*}=\Phi(q_{i_*-1})\ge\Phi(q_*)\ge q_D$. So $\NA(q_{i_*})$ holds by Proposition~\ref{prop:D} with $q_{\max}=q_*$. For $0\le i<i_*$ we have by \eqref{chainorder}
+\[
+N_0\le D_1(b(q_*))\le D_1(b(q_i))\le b(q_i)\le b(q_0)=D(N)<N .
+\]
+So $\Cnt(b(q_i))$ and $\LDT(D_1(b(q_i)))$ hold by the induction hypothesis, and Proposition~\ref{prop:C} gives successively $\NA(q_{i_*-1}),\dots,\NA(q_1),\NA(q_0)$.
+
+Since $N_0\le D(N)<N$, $\LDT(D(N))$ holds by the induction hypothesis, and Proposition~\ref{prop:E} gives $\Cnt(N)$. Since $N_0\le D(N)\le D_1(N)<N$, $\LDT(D_1(N))$ holds too, and Proposition~\ref{prop:B} gives $\LDT(N)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ldt}]
+The second statement is $\Cnt(N)$, because $\ve'\le\ve$, and $D(N)=\lceil(2A_1\log N)^6\rceil$. For the first statement let $y\in\R$. We cover $[0,1]$ by at most $\rho_N^{-1}$ intervals of length $2\rho_N$ and use $\LDT(N)$. As a disc of radius $r$ meets $\R$ in a set of length at most $2r$, we get
+\begin{equation}\label{measure}
+\mes\{x\in\T:(x,y)\text{ is }(N,\tfrac14)\text{-bad}\}\le2\rho_N^{-1}\lambda^{-N^\sigma}=2\lambda^{5D(N)+2-N^\sigma}\le\lambda^{-N^\sigma/2}\le\lambda^{-N^{1-\ve}}
+\end{equation}
+for $N\ge N_0$, if $N_0$ is increased when necessary. Here we used that $\sigma=1-7\ve'>1-\ve$.
+\end{proof}
+
+\begin{remark}\label{rem:uniform}
+The threshold $\lambda_0$ and the constant $N_0$ can be chosen uniformly in $\omega$ in the following sense. Let $\mathcal K\subset\T$ be a compact set with $\mathcal K\cap F_v=\emptyset$, and let $c_\omega$ and $A$ be fixed. Then $\lambda_0$ and $N_0$ can be chosen to be the same for all $\omega\in\mathcal K$ that satisfy \eqref{dio} with these constants. Indeed, $\omega$ enters all constants in Sections~\ref{sec:param} to~\ref{sec:count} only through $c_\omega$, $A$ and the constants $\rho_2,r_0,c'$ of Lemma~\ref{lem:nondeg}. In the proof of this lemma $\omega\in\mathcal K$ can be added to the parameters: in step (2) the set of all $(\zeta,\omega)$ with $\omega\in\mathcal K$ for which $R_\chi(\zeta,\cdot)$ is constant is compact and does not meet $\R/\Z\times\mathcal K$, and in step (4) the parameter set is multiplied by $\mathcal K$.
+\end{remark}
+
+\subsection{The integrated density of states}\label{ss:ids}
+\emph{Equidistribution.} For irrational $\omega$, every $z\in\T^2$ and all $f\in C(\T^2)$
+\begin{equation}\label{equi}
+\frac1L\sum_{j=0}^{L-1}f(T^jz)\longrightarrow\int_{\T^2}f\qquad(L\to\infty).
+\end{equation}
+It is enough to prove this for the characters $f(x,y)=e^{2\pi\ii(ax+by)}$ with $(a,b)\in\Z^2\setminus\{0\}$. If $a=0$, then the sum is a geometric sum, and it is bounded. Let $a\ne0$. In the double sum for the square of the modulus we collect the pairs of indices with the difference $k$. As $x_{j+k}-x_j=ky+jk\omega+\frac{k(k-1)}2\omega$ and $y_{j+k}-y_j=k\omega$,
+\[
+\Big|\sum_{j=0}^{L-1}f(T^jz)\Big|^2\le\sum_{|k|<L}\Big|\sum_je^{2\pi\ii akj\omega}\Big|\le\sum_{|k|<L}\min\Big(L,\frac1{2\dt{ak\omega}}\Big) ,
+\]
+where $j$ runs through an interval of at most $L$ integers. For every $\delta>0$ at most $(4\delta+o(1))L$ of the integers $k$ with $|k|<L$ satisfy $\dt{ak\omega}<\delta$, because $a\omega$ is irrational. So the right side is at most $(4\delta+o(1))L^2+L/\delta$ for every $\delta>0$, that is, $o(L^2)$. This proves \eqref{equi}. Approximating the indicator function of a closed set from above by continuous functions we get
+\begin{equation}\label{closedset}
+\limsup_{L\to\infty}\frac1L\#\{0\le j<L:T^jz\in\mathcal F\}\le\mes\mathcal F\qquad\text{for every closed set }\mathcal F\subset\T^2 .
+\end{equation}
+
+\emph{The density of states measure.} Let $\mathfrak n_{L,z}$ be the normalized counting measure of the eigenvalues of $H_{[0,L-1]}(z)$, that is, $L\,\mathfrak n_{L,z}(\cE)$ is the number of the eigenvalues in $\cE$. For a polynomial $f$ of one variable the numbers $\langle\be_j,f(H_{[0,L-1]}(z))\be_j\rangle$ and $\langle\be_j,f(H(z))\be_j\rangle=\langle\be_0,f(H(T^jz))\be_0\rangle$ are equal if the distance of $j$ to the ends of $[0,L-1]$ is at least $\deg f$. So
+\[
+\int f\,d\mathfrak n_{L,z}=\frac1L\tr f(H_{[0,L-1]}(z))=\frac1L\sum_{j=0}^{L-1}\langle\be_0,f(H(T^jz))\be_0\rangle+O\Big(\frac1L\Big) .
+\]
+The function $z\mapsto\langle\be_0,f(H(z))\be_0\rangle$ is continuous on $\T^2$, because it is a polynomial in finitely many of the numbers $v(x_k)$. By \eqref{equi} $\int f\,d\mathfrak n_{L,z}$ converges to a limit that does not depend on $z$. All these measures are carried by the interval $[-\lambda\|v\|_\infty-2,\lambda\|v\|_\infty+2]$. So $\mathfrak n_{L,z}$ converges weakly to a probability measure $\mathfrak n$, which does not depend on $z$. For $\lambda\ge\lambda_0$ the next lemma shows that $\mathfrak n$ has no atoms. Therefore the limit \eqref{defids} exists for every $E\in\R$ and every $z\in\T^2$, and
+\[
+\cN(E)=\mathfrak n((-\infty,E]) .
+\]
+
+\begin{lemma}\label{lem:dos}
+Let $\lambda\ge\lambda_0$, $N\ge N_0$ and $E_1<E_2\le E_1+\lambda^{-4N}$. Then
+\begin{equation}\label{dosbound}
+\mathfrak n((E_1,E_2))\le2\lambda^{-N^\sigma/2} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+All spectra lie in $[-\lambda\|v\|_\infty-2,\lambda\|v\|_\infty+2]$. We may assume that $(E_1,E_2)$ meets this interval. Then there is $E\in[E_1,E_2]$ with $|E|\le\lambda\mu_0$, and we use good blocks at this energy $E$. Fix $z\in\R^2$ and $L>N$, and let $\psi$ run through an orthonormal basis of eigenvectors of $H_{[0,L-1]}(z)$. Let $E_\psi$ be the eigenvalue of $\psi$. For $m\in[0,L-1]$ let
+\[
+\Gamma_m=\big[m-\lfloor\tfrac N2\rfloor,\ m-\lfloor\tfrac N2\rfloor+N-1\big] ,
+\]
+and let $\cJ$ be the set of all $m\in[0,L-1]$ for which $\Gamma_m$ is not contained in $[0,L-1]$ or is $(N,\frac14)$-bad at $z$.
+
+Let $E_\psi\in(E_1,E_2)$ and $m\in[0,L-1]\setminus\cJ$. We have $|E_\psi-E|\le\lambda^{-4N}$, and $\|(H_{\Gamma_m}(z)-E)^{-1}\|_2\le\lambda^{N^\beta}$ by (G1). So by Lemma~\ref{lem:pert}(b) $E_\psi$ is not an eigenvalue of $H_{\Gamma_m}(z)$, and
+\[
+\big\|(H_{\Gamma_m}(z)-E_\psi)^{-1}-(H_{\Gamma_m}(z)-E)^{-1}\big\|\le2\lambda^{2N^\beta-4N}\le\lambda^{-N} .
+\]
+For the boundary pairs $(l,l')$ of $\Gamma_m$ in $[0,L-1]$ we have $|m-l|\ge\frac N2-1\ge\frac N4$. By (G2)
+\[
+\big|(H_{\Gamma_m}(z)-E_\psi)^{-1}(m,l)\big|\le\lambda^{-N/16}+\lambda^{-N}\le2\lambda^{-N/16} .
+\]
+We use \eqref{resid} with $E_\psi$ in place of $E$ and $\Gamma=\Gamma_m$, where the first sum vanishes, and get $|\psi(m)|^2\le8\lambda^{-N/8}\sum_{(l,l')}|\psi(l')|^2$. A given site is $l'$ for at most two sites $m$. So
+\[
+\sum_{m\notin\cJ}|\psi(m)|^2\le16\lambda^{-N/8}\le\tfrac12,\qquad\text{that is,}\qquad\sum_{m\in\cJ}|\psi(m)|^2\ge\tfrac12 .
+\]
+We sum this over all $\psi$ with $E_\psi\in(E_1,E_2)$ and use that $\sum_\psi|\psi(m)|^2=1$ for each $m$. This gives
+\[
+\tfrac12\,\#\{\psi:E_\psi\in(E_1,E_2)\}\le|\cJ|\le2N+\#\{0\le j<L:T^jz\text{ is }(N,\tfrac14)\text{-bad}\} .
+\]
+We divide by $L$ and let $L\to\infty$. The set of bad points in $\T^2$ is closed by Section~\ref{ss:good}, and by \eqref{measure} and Fubini's theorem its measure is at most $\lambda^{-N^\sigma/2}$. By weak convergence and \eqref{closedset}
+\[
+\mathfrak n((E_1,E_2))\le\liminf_{L\to\infty}\mathfrak n_{L,z}((E_1,E_2))\le2\lambda^{-N^\sigma/2} .\qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ids}]
+For $\ve>\frac12$ the statement follows from the case $\ve=\frac12$. Let $\ve\le\frac12$ and let $\lambda_0,N_0$ be as in Proposition~\ref{prop:F} and \eqref{measure}. Let $E<E'$ and $h=E'-E\le\frac12$. Suppose first that $2h\le\lambda^{-4N_0}$, and let $N\ge N_0$ be maximal with $2h\le\lambda^{-4N}$. Then $N+1>\frac{\log(1/(2h))}{4\log\lambda}$, and as $N\ge\frac{N+1}2$ and $h\le\frac14$, we get $N\ge\frac{\log(1/(2h))}{8\log\lambda}\ge\frac{\log(1/h)}{16\log\lambda}$. We apply Lemma~\ref{lem:dos} to an open interval of length $2h$ that contains $(E,E']$. With $c_\lambda=\frac12(16\log\lambda)^{-\sigma}\log\lambda>0$ this gives
+\[
+0\le\cN(E')-\cN(E)\le2\lambda^{-N^\sigma/2}\le2\exp\Big(-c_\lambda\Big(\log\frac1h\Big)^\sigma\Big)\le C\exp\Big(-\Big(\log\frac1h\Big)^{1-\ve}\Big)
+\]
+with $C=C(v,\omega,\ve,\lambda)$, because $\sigma>1-\ve$. If $2h>\lambda^{-4N_0}$, then the inequality holds with a suitable $C$, because $\cN(E')-\cN(E)\le1$ and $h$ stays in a compact subinterval of $(0,1)$.
+\end{proof}
+
+\section{The exceptional set}\label{sec:exc}
+
+\begin{mainprop}\label{prop:G}
+Let $v:\T\to\R$ be real analytic and not constant. Then $F_v$ is finite. If $v(x)=\cos(2\pi x)$, then $F_v=\{0\}$.
+\end{mainprop}
+
+\begin{proof}
+Let $\omega\in F_v$. So there are $x_*\in\T$ and a constant $c_*\in\R$ such that $\frac1{f_+(x_*,Y)}+\frac1{f_-(x_*,Y)}=c_*$ for all $Y\in\R$ with $f_+(x_*,Y)f_-(x_*,Y)\ne0$. Hence
+\begin{equation}\label{fpfm}
+f_-(x_*,Y)\,\big(c_*f_+(x_*,Y)-1\big)=f_+(x_*,Y) ,
+\end{equation}
+first outside a discrete set, and then for all $Y\in\R$ by continuity. The function $c_*f_+(x_*,\cdot)-1$ has no zero, because at a zero we would have $f_+(x_*,Y)=0$ by \eqref{fpfm}, and then $c_*f_+(x_*,Y)-1=-1$. So $f_-=f_+/(c_*f_+-1)$. Put
+\[
+\vs=2x_*+\omega,\qquad\cM(w)=v(x_*)+\frac{w-v(x_*)}{c_*(w-v(x_*))-1} .
+\]
+$\cM$ is a M\"obius transformation. We write $x=x_*+Y$ and get
+\begin{equation}\label{reflection}
+v(\vs-x)=\cM(v(x))\qquad(x\in\T).
+\end{equation}
+We have $\cM(v(x_*))=v(x_*)$ and $\cM'(v(x_*))=-1$. In particular $\cM$ is not the identity, so it has at most two fixed points on the Riemann sphere.
+
+Let $\cS_v$ be the set of all $\vs\in\T$ for which there is a M\"obius transformation $\cM\ne\mathrm{id}$ with \eqref{reflection}. For given $\vs$ it is unique, because $v$ takes infinitely many values. We call it $\cM_\vs$. If $\vs$ is given, then $v(x_*)$ is one of the at most two fixed points of $\cM_\vs$. The level sets of $v$ are finite. So there are only finitely many possibilities for $x_*$, and hence for $\omega=\vs-2x_*$. Therefore it is enough to show that $\cS_v$ is finite.
+
+Suppose that $\cS_v$ is infinite. Let $\cG$ be the set of all $\tau\in\T$ for which there is a M\"obius transformation $\cL_\tau$ with $v(x+\tau)=\cL_\tau(v(x))$ for all $x\in\T$. This is a subgroup of $\T$. For $\vs,\vs'\in\cS_v$ we have
+\[
+v(x+\vs-\vs')=v(\vs-(\vs'-x))=\cM_\vs(v(\vs'-x))=\cM_\vs(\cM_{\vs'}(v(x))) ,
+\]
+so $\vs-\vs'\in\cG$, and $\cG$ is infinite.
+
+\emph{$\cG$ is closed.} Let $\tau_n\in\cG$ and $\tau_n\to\tau$. As the level sets of $v$ are finite, we can choose $x_1,x_2,x_3\in\T$ such that the values $v(x_1),v(x_2),v(x_3)$ are distinct and the values $v(x_1+\tau),v(x_2+\tau),v(x_3+\tau)$ are distinct. The transformation $\cL_{\tau_n}$ maps $v(x_i)$ to $v(x_i+\tau_n)$, and $v(x_i+\tau_n)\to v(x_i+\tau)$. So $\cL_{\tau_n}$ converges, uniformly on the Riemann sphere, to the M\"obius transformation $\cL$ with $\cL(v(x_i))=v(x_i+\tau)$, $i=1,2,3$. It follows that $v(x+\tau)=\cL(v(x))$ for all $x$, that is, $\tau\in\cG$.
+
+An infinite closed subgroup of $\T$ is equal to $\T$, so $\cG=\T$. Fix $x_1,x_2,x_3$ such that the values $v(x_i)$ are distinct. For $\tau$ near $0$ the transformation $\cL_\tau$ is determined by $\cL_\tau(v(x_i))=v(x_i+\tau)$, $i=1,2,3$. We claim that its coefficients can be chosen as real analytic functions of $\tau$ near $0$ such that they give the identity matrix for $\tau=0$. The matrix
+\[
+\mat M(w_1,w_2,w_3)=\begin{pmatrix}w_2-w_3&-w_1(w_2-w_3)\\w_2-w_1&-w_3(w_2-w_1)\end{pmatrix}
+\]
+belongs to the M\"obius transformation that maps $w_1,w_2,w_3$ to $0,1,\infty$. So the transformation that maps $w_i$ to $w_i'$, $i=1,2,3$, has the matrix $\adj\mat M(w_1',w_2',w_3')\,\mat M(w_1,w_2,w_3)$. The entries of this matrix are polynomials in the $w_i$ and $w_i'$, and for $w_i'=w_i$ it is a nonzero multiple of the identity matrix. We take $w_i=v(x_i)$ and $w_i'=v(x_i+\tau)$ and divide the matrix by its first entry. This proves the claim. Hence
+\[
+\dot\cL(w):=\frac{d}{d\tau}\Big|_{\tau=0}\cL_\tau(w)
+\]
+is a polynomial in $w$ of degree at most $2$, and from $v(x+\tau)=\cL_\tau(v(x))$ we get the differential equation
+\[
+v'(x)=\dot\cL(v(x))\qquad(x\in\T).
+\]
+The function $v$ has a critical point $x_0$, so $\dot\cL(v(x_0))=0$. By the uniqueness of the solution of this equation $v$ is equal to the constant $v(x_0)$. This is a contradiction, and $F_v$ is finite.
+
+\emph{The cosine.} Let $v(x)=\cos(2\pi x)$ and $\vs\in\cS_v$. As $v$ is even, $v(\vs+x)=\cM_\vs(v(-x))=\cM_\vs(v(x))=v(\vs-x)$ for all $x$. So $\sin(2\pi\vs)\sin(2\pi x)=0$ for all $x$, and $\vs\in\{0,\frac12\}$. For $\vs=0$ \eqref{reflection} gives $\cM_\vs=\mathrm{id}$, which is excluded. For $\vs=\frac12$ we have $\cM_\vs(w)=-w$, and the fixed points are $0$ and $\infty$. So if $\omega\in F_v$, then $\cos(2\pi x_*)=0$, $x_*=\pm\frac14$ and $\omega=\frac12-2x_*=0$ in $\T$. Conversely, for $\omega=0$ and $x_*=\frac14$ we have $f_+(x_*,Y)=-\sin(2\pi Y)$ and $f_-(x_*,Y)=\sin(2\pi Y)$, so $R(x_*,Y)=0$ wherever it is defined, and $0\in F_v$.
+\end{proof}
+
+For trigonometric polynomials the set $F_v$ can be described completely.
+
+\begin{proposition}\label{prop:trig}
+Let $v$ be a real trigonometric polynomial that is not constant, and let $\bar v=\int_\T v$. Then $F_v\ne\emptyset$ if and only if $v-\bar v$ is odd about some point $\bar x\in\T$, that is, $v(\bar x+x)+v(\bar x-x)=2\bar v$ for all $x\in\T$. In this case
+\begin{equation}\label{trigF}
+F_v=\{2\bar x-2x_*:\ v-\bar v\text{ is odd about }\bar x,\ v(x_*)=\bar v\} .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Let $\omega\in F_v$, and let $x_*$ and $c_*$ be as in the proof of Proposition~\ref{prop:G}. A real trigonometric polynomial that is not constant is a Laurent polynomial in $e^{2\pi\ii x}$ that contains a positive and a negative power. So it takes every complex value on $\C/\Z$. The equation \eqref{fpfm} holds for all complex $Y$ by analyticity. If $c_*\ne0$, then there is $Y\in\C$ with $f_+(x_*,Y)=1/c_*$, and \eqref{fpfm} gives $f_+(x_*,Y)=0$, a contradiction. So $c_*=0$ and $f_-=-f_+$. With $\vs=2x_*+\omega$ this means that
+\[
+v(\vs-x)+v(x)=2v(x_*)\qquad(x\in\T).
+\]
+We integrate over $\T$ and get $v(x_*)=\bar v$. Let $\bar x\in\T$ be a point with $2\bar x=\vs$. We replace $x$ by $\bar x+x$ and see that $v-\bar v$ is odd about~$\bar x$. Moreover $\omega=\vs-2x_*=2\bar x-2x_*$.
+
+Conversely, let $v-\bar v$ be odd about $\bar x$, let $v(x_*)=\bar v$ and $\omega=2\bar x-2x_*$. Such points $x_*$ exist, for example $x_*=\bar x$. Then $f_-(x_*,Y)=v(2\bar x-(x_*+Y))-\bar v=-(v(x_*+Y)-\bar v)=-f_+(x_*,Y)$. So $R(x_*,\cdot)$ is $0$ wherever it is defined, and $\omega\in F_v$.
+\end{proof}
+
+The second part of this proof does not use that $v$ is a trigonometric polynomial. So the right side of \eqref{trigF} is contained in $F_v$ for every real analytic $v$ that is not constant. The rest of Proposition~\ref{prop:trig} does not extend to all these functions. Let $v(x)=\frac{2\sin(2\pi x)}{2+\sin(2\pi x)}$ and $\omega=0$. Then
+\[
+R(0,Y)=\frac{2+\sin(2\pi Y)}{2\sin(2\pi Y)}-\frac{2-\sin(2\pi Y)}{2\sin(2\pi Y)}=1
+\]
+wherever $\sin(2\pi Y)\ne0$, so $0\in F_v$. But $v-\int_\T v$ is not odd about any point. Otherwise $\int_\T v$ would be equal to $\frac12(\max v+\min v)=-\frac23$, while $\int_\T v=2-\frac4{\sqrt3}$.
+
+\emph{An example.} The set $F_v$ can contain Diophantine numbers. Let $\omega\in(0,\frac12)$ be given and let
+\begin{equation}\label{example}
+v(x)=\sin(2\pi x)+\frac{\sin(4\pi x)}{2\cos(\pi\omega)} .
+\end{equation}
+This function is odd, and for $x_*=\frac{1-\omega}2$ we have $v(x_*)=\sin(\pi\omega)-\frac{\sin(2\pi\omega)}{2\cos(\pi\omega)}=0$. By Proposition~\ref{prop:trig} with $\bar x=0$ and $\bar v=0$ the number $-2x_*=\omega-1$, that is, $\omega$ itself as an element of $\T$, belongs to $F_v$. We may take any Diophantine number in $(0,\frac12)$ for $\omega$.
+
+\begin{remark}\label{rem:higher}
+Let $\omega\in F_v$, with $x_*$ as in the definition. If $\mu=v(x_*)$, and if the resonant site $k$ of Section~\ref{ss:base2} lies in the interior of $\Lambda'$ and belongs to the zero $\zeta=x_*$ of $v-\mu$, then the second order term $R_\chi(\zeta,\cdot)$ in \eqref{base-R} is constant, and the argument of Section~\ref{sec:base} gives no contradiction. One could try to use terms of higher order in $\lambda^{-1}$. This is not done here, and nothing is claimed for $\omega\in F_v$.
+\end{remark}
+
+\section*{Provenance}
+This paper was generated by an AI agent with Grok Bot using Grok Build. It is the elaboration of a shorter note with the complete proof, which was written by another AI agent. Two further AI agents audited complementary parts of that note: one of them checked the material of Sections~\ref{sec:intro} to~\ref{sec:ext}, the other one checked the material of Sections~\ref{sec:base} to~\ref{sec:exc} and the comparison with the literature. Neither of them found a mathematical error in its part, and together the two parts cover the whole proof. Their remarks on the text, on the credit and on the comparison with earlier results have been carried out here. Proposition~\ref{prop:trig}, with a short proof, and Remark~\ref{rem:uniform} for the cosine were proposed in one of the audits. The first example after Proposition~\ref{prop:trig} belongs to a family of functions that is mentioned there. When the paper was finished, one more AI agent audited it line by line, including the statements and the steps that are not in the note. It found no error in the mathematics. Its remarks on the credit and a few smaller ones have been taken into account. After this audit no proof was changed, except that a superfluous condition in~\eqref{baseconst} was deleted. No human has checked the proofs, and the paper is not refereed.
+
+\begin{thebibliography}{LPW24}
+
+\bibitem[BL25]{BL25}
+T.~F. Bloom and J.~D. Lichtman,
+\emph{The Bombieri--Pila determinant method},
+Essential Number Theory \textbf{4} (2025), no.~2, 327--348;
+\href{https://arxiv.org/abs/2312.12890}{arXiv:2312.12890v3} (27 July 2025).
+
+\bibitem[BP89]{BP89}
+E.~Bombieri and J.~Pila,
+\emph{The number of integral points on arcs and ovals},
+Duke Math. J. \textbf{59} (1989), no.~2, 337--357.
+(Cited through \cite{BL25} and \cite{Mar10}.)
+
+\bibitem[Bou00]{Bou00}
+J.~Bourgain,
+\emph{H\"older regularity of integrated density of states for the almost Mathieu operator in a perturbative regime},
+Lett. Math. Phys. \textbf{51} (2000), no.~2, 83--118.
+(Cited through \cite{Liu22}.)
+
+\bibitem[BGS01]{BGS01}
+J.~Bourgain, M.~Goldstein and W.~Schlag,
+\emph{Anderson localization for Schr\"odinger operators on $\mathbb Z$ with potentials given by the skew-shift},
+Comm. Math. Phys. \textbf{220} (2001), no.~3, 583--621,
+\href{https://doi.org/10.1007/PL00005570}{doi:10.1007/PL00005570}.
+(Cited through \cite{Liu22} and the review Zbl~0994.82044.)
+
+\bibitem[BGS02]{BGS02}
+J.~Bourgain, M.~Goldstein and W.~Schlag,
+\emph{Anderson localization for Schr\"odinger operators on $\mathbb Z^2$ with quasi-periodic potential},
+Acta Math. \textbf{188} (2002), no.~1, 41--86,
+\href{https://doi.org/10.1007/BF02392795}{doi:10.1007/BF02392795}.
+
+\bibitem[CSZ26]{CSZ26}
+H.~Cao, Y.~Shi and Z.~Zhang,
+\emph{Anderson localization and H\"older continuity of the integrated density of states for analytic quasiperiodic Schr\"odinger operators},
+\href{https://arxiv.org/abs/2603.07180}{arXiv:2603.07180v2} (13 April 2026).
+
+\bibitem[JSY26]{JSY26}
+W.~Jian, Y.~Shi and D.~Yan,
+\emph{All coupling localization for quadratic skew-shift Schr\"odinger operators},
+\href{https://arxiv.org/abs/2612.36474}{arXiv:2612.36474v1} (22 December 2026).
+
+\bibitem[Liu22]{Liu22}
+W.~Liu,
+\emph{Quantitative inductive estimates for Green's functions of non-self-adjoint matrices},
+Anal. PDE \textbf{15} (2022), no.~8, 2061--2108,
+\href{https://doi.org/10.2140/apde.2022.15.2061}{doi:10.2140/apde.2022.15.2061};
+\href{https://arxiv.org/abs/2007.00578}{arXiv:2007.00578v1} (1 July 2020).
+We use the numbers of the published paper. Theorems 2.7, 2.10, 3.15, 3.16, 3.24 and~3.25, Remark~3.26, Corollaries 3.23 and~3.29 and the formulas (145) and~(147) there are Theorems 2.3, 2.5, 3.11, 3.12, 3.18 and~3.19, Remark~7, Corollaries 3.17 and~3.22 and the formulas (143) and~(145) in the arXiv version.
+
+\bibitem[LPW24]{LPW24}
+W.~Liu, M.~Powell and X.~Wang,
+\emph{Quantum dynamical bounds for long-range operators with skew-shift potentials},
+J. Funct. Anal. \textbf{290} (2026), no.~9, 111378,
+\href{https://doi.org/10.1016/j.jfa.2026.111378}{doi:10.1016/j.jfa.2026.111378};
+\href{https://arxiv.org/abs/2411.00176}{arXiv:2411.00176v1} (31 October 2024).
+We use the numbers of the arXiv version.
+
+\bibitem[Mar10]{Mar10}
+O.~Marmon,
+\emph{A generalization of the Bombieri--Pila determinant method},
+J. Math. Sci. \textbf{171} (2010), no.~6, 736--744;
+\href{https://arxiv.org/abs/0905.4443}{arXiv:0905.4443v2} (22 December 2010).
+We use the numbers of the arXiv version.
+
+\bibitem[Pil04]{Pil04}
+J.~Pila,
+\emph{Integer points on the dilation of a subanalytic surface},
+Q. J. Math. \textbf{55} (2004), no.~2, 207--223.
+(Cited through \cite{Pil05}, \cite{PW06} and \cite{Mar10}.)
+
+\bibitem[Pil05]{Pil05}
+J.~Pila,
+\emph{Rational points on a subanalytic surface},
+Ann. Inst. Fourier (Grenoble) \textbf{55} (2005), no.~5, 1501--1516.
+
+\bibitem[PW06]{PW06}
+J.~Pila and A.~J. Wilkie,
+\emph{The rational points of a definable set},
+Duke Math. J. \textbf{133} (2006), no.~3, 591--616.
+(Read in the version MIMS EPrint 2007.198.)
+
+\bibitem[Sch01]{Sch01}
+W.~Schlag,
+\emph{On the integrated density of states for Schr\"odinger operators on $\mathbb Z^2$ with quasi periodic potential},
+Comm. Math. Phys. \textbf{223} (2001), no.~1, 47--65,
+\href{https://doi.org/10.1007/PL00005584}{doi:10.1007/PL00005584}.
+(Cited through \cite{Liu22} and the review Zbl~1031.82023.)
+
+\bibitem[Tao19a]{Tao19a}
+K.~Tao,
+\emph{Non-perturbative positive Lyapunov exponent of Schr\"odinger equations and its applications to skew-shift mapping},
+J. Differential Equations \textbf{266} (2019), no.~6, 3559--3579;
+read as \href{https://arxiv.org/abs/1712.07900}{arXiv:1712.07900v2} (1 May 2018), whose numbers we use.
+
+\bibitem[Tao19b]{Tao19b}
+K.~Tao,
+\emph{Non-perturbative weak H\"older continuity of Lyapunov exponent of discrete analytic Jacobi operators with skew-shift mapping},
+Electron. J. Differential Equations \textbf{2019} (2019), no.~81, 1--17.
+
+\bibitem[WPP26]{WPP26}
+C.~Wang, Y.~Peng and D.~Piao,
+\emph{Positivity and continuity of Lyapunov exponents for multi-frequency skew-shift Schr\"odinger operators},
+\href{https://arxiv.org/abs/2606.23316}{arXiv:2606.23316}, version~1 (22 June 2026) and version~2 (4 October 2026).
+
+\end{thebibliography}
+
+\end{document}

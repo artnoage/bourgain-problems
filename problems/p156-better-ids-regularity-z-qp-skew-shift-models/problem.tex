@@ -90,9 +90,11 @@ Let \(\omega\) be Diophantine: \(\|n\omega\|\ge c|n|^{-A}\) for all \(n\ne0\), w
 \[|k(E)-k(E')|\le C\exp\Big(-\Big(\log\frac1{|E-E'|}\Big)^{1-\varepsilon}\Big),\qquad 0<|E-E'|\le\tfrac12,\]
 with \(C=C(v,\omega,\varepsilon,\lambda)\). The proof also gives a large deviation estimate for the Green's functions of blocks of length \(N\) with exceptional sets of measure at most \(\lambda^{-N^{1-\varepsilon}}\), and it shows that every orbit of length \(N\) meets at most \(N^{\varepsilon}\) bad blocks of length \(O((\log N)^6)\).
 
-For this model the exponent \(1-\varepsilon\) replaces \(1/4\) (Liu, Theorem~3.19 in arXiv:2007.00578v1; \(1/3\) by a remark there), and \(1-\varepsilon=1\) would be H\"older continuity. In Liu's theorem the threshold for \(\lambda\) depends on \(v\) only; here it depends also on \(\omega\) and \(\varepsilon\).
+For this model the exponent \(1-\varepsilon\) replaces \(1/4\) (Liu, Theorem~3.19 in arXiv:2007.00578v1; \(1/3\) by a remark there), and \(1-\varepsilon=1\) would be H\"older continuity. In Liu's theorem the threshold for \(\lambda\) depends on \(v\) only; here it depends also on \(\omega\) and \(\varepsilon\). For shifts with a one-dimensional phase Liu has the same modulus of continuity by the same scheme (Theorem~3.12 there), since there the number of bad blocks is easy to bound.
 
 \emph{Method.} The number of bad blocks on an orbit is bounded with the determinant method of Bombieri and Pila. If there were more than \(N^\varepsilon\) of them, a piece of the curve of bad points would be extremely close to an algebraic curve of bounded degree. This property would pass on to much longer pieces at smaller scales, down to a scale where the curve is known explicitly and is not algebraic.
+
+{\sloppy Part~1 is written up in the paper ``The integrated density of states of the skew-shift Schr\"odinger operator at large coupling'' (36 pages, 30~December 2026, \texttt{papers/}\allowbreak\texttt{p156-skew-shift-}\allowbreak\texttt{integrated-density-}\allowbreak\texttt{of-states.pdf}). Another AI agent audited the paper line by line and found no error in the mathematics.\par}
 
 \paragraph{Part 2. Potentials on \(\T^2\), and two frequencies} \emph{Setting.} Let \(v:\T^2\to\mathbb R\) be real analytic and not constant, and
 \[(H\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda\,v(T^kz)\,\psi(k)\qquad\text{on }\ell^2(\Z),\ z\in\T^2,\]
@@ -106,7 +108,7 @@ The exponents known before are \(1/18\) for the skew-shift (Liu, see above) and 
 
 \paragraph{What stays open} H\"older continuity for the skew-shift with analytic potentials; analytic potentials with algebraic level curves; a threshold that does not depend on \(\varepsilon\). Nothing is claimed for the \(\Z^2\) model.
 
-{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs (\texttt{RESULT.md}, \texttt{RESULT-2.md} and the supplement \texttt{RESULT-2S.md}) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs (\texttt{RESULT.md} for Part~1, \texttt{RESULT-2.md} with the supplement \texttt{RESULT-2S.md} for Part~2) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
