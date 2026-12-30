@@ -1,0 +1,8 @@
+- p=5 q2=20 r2/q2=30 L=3000 cells=100 N=18.0: tail >= 0.595 [comb: 0.370->0.594, character: 0.242->0.242, random: 0.008->0.595]  gamma(2/q2) >= 0.1882 (comb 2), proof's sets >= 0.2632  gamma/tail^2=0.74 [0s]
++ p=5 q2=21 r2/q2=30 L=3150 cells=105 N=18.9: tail >= 0.571 [comb: 0.085->0.571, character: 0.242->0.242, random: 0.008->0.571]  gamma(2/q2) >= 0.0667 (comb 0.5), proof's sets >= 0.2954  gamma/tail^2=0.91 [0s]
+- p=11 q2=44 r2/q2=44 L=21296 cells=484 N=39.6: tail >= 0.631 [comb: 0.412->0.619, character: 0.172->0.172, random: 0.003->0.631]  gamma(2/q2) >= 0.0917 (comb 2), proof's sets >= 0.1417  gamma/tail^2=0.36 [4s]
++ p=11 q2=45 r2/q2=44 L=21780 cells=495 N=40.5: tail >= 0.407 [comb: 0.038->0.363, character: 0.172->0.172, random: 0.004->0.407]  gamma(2/q2) >= 0.0282 (comb 0.5), proof's sets >= 0.0914  gamma/tail^2=0.55 [6s]
+- p=17 q2=68 r2/q2=68 L=78608 cells=1156 N=61.2: tail >= 0.604 [comb: 0.413->0.604, character: 0.139->0.139, random: 0.002->0.588]  gamma(2/q2) >= 0.1475 (comb 2), proof's sets >= 0.1907  gamma/tail^2=0.52 [52s]
++ p=17 q2=69 r2/q2=68 L=79764 cells=1173 N=62.1: tail >= 0.339 [comb: 0.029->0.306, character: 0.139->0.139, random: 0.002->0.339]  gamma(2/q2) >= 0.0129 (comb 0.5), proof's sets >= 0.0801  gamma/tail^2=0.70 [55s]
+- p=23 q2=69 r2/q2=92 L=146004 cells=1587 N=62.1: tail >= 0.657 [comb: 0.425->0.657, character: 0.120->0.120, random: 0.001->0.656]  gamma(2/q2) >= 0.0988 (comb 2), proof's sets >= 0.1061  gamma/tail^2=0.25 [124s]
++ p=23 q2=70 r2/q2=92 L=148120 cells=1610 N=63.0: tail >= 0.270 [comb: 0.019->0.262, character: 0.120->0.120, random: 0.001->0.270]  gamma(2/q2) >= 0.0135 (comb 0.5), proof's sets >= 0.0654  gamma/tail^2=0.90 [110s]

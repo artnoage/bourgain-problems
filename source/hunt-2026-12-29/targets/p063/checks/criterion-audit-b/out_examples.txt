@@ -1,0 +1,18 @@
+Example 2:
+  k=  20: max |m - main term| = 0.01410  (k*max = 0.28)
+  k=  80: max |m - main term| = 0.00359  (k*max = 0.29)
+  k= 320: max |m - main term| = 0.00135  (k*max = 0.43)
+  z in [0,1/2], |kaz|_T<=1/8: min of m(z,0)-m(z,s_k) = 0.13998750416527825 >= 1/10: True (54 points)
+Example 3 (sizes):
+  q=6 K=10 r=421: |S|/(3/2K)=1.0000  |Z|/(z0/16K)=0.9976  |Z|/|S|=0.01386  z0/25=0.01333  z0/24=0.01389
+  q=6 K=10 r=3607: |S|/(3/2K)=1.0000  |Z|/(z0/16K)=1.0058  |Z|/|S|=0.01397  z0/25=0.01333  z0/24=0.01389
+  q=12 K=25 r=12011: |S|/(3/2K)=1.0000  |Z|/(z0/16K)=1.0009  |Z|/|S|=0.01390  z0/25=0.01333  z0/24=0.01389
+Slope 1, one set versus two sets:
+  eta=1e-2: | |S|-|S1| | = 1.23e-01,  m_S differs from the two-set value at 3 of 40 (z,s)
+  eta=1e-4: | |S|-|S1| | = 1.60e-03,  m_S differs from the two-set value at 0 of 40 (z,s)
+  eta=1e-6: | |S|-|S1| | = 1.60e-05,  m_S differs from the two-set value at 0 of 40 (z,s)
+  eta=1e-8: | |S|-|S1| | = 1.60e-07,  m_S differs from the two-set value at 0 of 40 (z,s)
+
+real	0m3.322s
+user	0m3.313s
+sys	0m0.008s

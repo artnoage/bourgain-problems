@@ -1,0 +1,5 @@
+overlap formula exact on Z/n: True
+beta=0          max |<T(f_j,g_i),H>|/bound1 = 0.002;  identity (R): rel. error 3.2e-16;  lhs/bound of (R) = 0.178
+beta random     max |<T(f_j,g_i),H>|/bound1 = 0.006;  identity (R): rel. error 6.2e-16;  lhs/bound of (R) = 0.270
+squares mod 5   max |<T(f_j,g_i),H>|/bound1 = 0.004;  identity (R): rel. error 3.7e-16;  lhs/bound of (R) = 0.130
+slope 2         max |<T(f_j,g_i),H>|/bound1 = 0.006;  identity (R): rel. error 3.8e-16;  lhs/bound of (R) = 0.226

@@ -80,7 +80,7 @@
 
 \author{Curated by Paata Ivanisvili}
 
-\date{30 December 2026}
+\date{30 December 2026; note in Section~\ref{subsec:open} added on 30 December 2026}
 
 \subjclass[2020]{Primary 42B20; Secondary 42A38, 47B07}
 
@@ -284,6 +284,12 @@ Version~1 of \cite{Wan26} was known when the proofs of the present paper were fo
 (1) \emph{Compactness on $E_s$.} Find a condition on $\alpha$ that is necessary and sufficient for \pK{} of $\tau1_{E_s}$ and that is simpler than this property itself. The condition \Sta{E_s} is necessary but not sufficient. The inequality \eqref{eq:F} is necessary; we do not know whether it is sufficient. Section~\ref{subsec:obstacle} explains where our method stops.
 
 (2) \emph{Rates.} All our results on sets of constant slope are qualitative. We do not know how the decay in \pD1 depends on the decay in \stst a.
+
+\emph{Note added on 30~December 2026.} After this paper was written, an AI agent found a criterion for \pK{} at the slope $1$. Let $\vphi_1(y)=\alpha(y)-y$, and let $E\subset E_1$ be a measurable set with $|E|>0$. For $z,s\in\R$ and a finite union $S$ of bounded intervals let
+\[
+m_S(z,s)=\bigl|\{y\in E:\ y-z+s\in E,\ \vphi_1(y)+z\in S,\ \vphi_1(y-z+s)\in S\}\bigr| .
+\]
+The weight $\tau1_E$ has \pK{} if and only if for every $c>0$ there is $\delta>0$ such that $|\{z\in\R:|m_S(z,s)-m_S(z,0)|>c\}|\le c|S|$ for all these $S$ and all $|s|\le\delta$. With $E=E_s$ and Theorem~\ref{thm:compact} this gives a necessary and sufficient condition for \pK{} for every smooth $\alpha$. At the slope $1$ it is a uniform statement about all sets $S$, and we know no procedure that decides it for a given $\alpha$. The proof is in the file \texttt{NOTE-SLOPE-1-CRITERION.md} of the folder that is named in the section on the provenance. Two AI agents audited it. Another AI agent, which was given only the statement, found a second proof (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF-}\allowbreak\texttt{SLOPE-}\allowbreak\texttt{1-}\allowbreak\texttt{CRITERION.md}), which was audited as well. These texts are unrefereed, too. The rest of the paper is not changed.
 
 \subsection{Main ideas}\label{subsec:ideas}
 \emph{Slopes $a\ne0,1$.} Let $\vphi_a(y)=\alpha(y)-ay$. All derivatives of $\vphi_a$ of order at least $1$ vanish at the density points of $E_a$. So if $\lambda$ changes by at most $R$, then $e(\lambda\vphi_a)$ changes by a factor that is almost constant on the part of $E_a$ in each interval of length $R^{-\eps}$. We consider $f$ and $g$ with frequencies in intervals $I$ and $J$ of length $R$, and we pass to subintervals of length at most $R^{1/2}$. In one step either the norm of the trilinear form on such functions decreases at most by the factor $1-R^{-c}$, or a certain normalised norm increases by a fixed factor. The second alternative can occur only a bounded number of times, and the product of the factors $1-R^{-c}$ over all steps is bounded from below. At the end the intervals have bounded length, and there \stst a shows that the form is small if the frequencies of $f$ are high. To carry out one step we distinguish two cases. If no interval of length $R^\eps$ carries a fixed part of the norm of $f$, then the form is small. This follows from an inverse theorem for bounded functions, whose proof uses \stst a, and from a limit over all scales $R^\eps$, $\eps\to0$. Otherwise we compare the form with a discrete sum $\sum_{p,q}f(p)g(q)h(-p-q)\rho(ap+q)$ of nonnegative terms, in which $\rho$ comes from the weight. An elementary inequality says that near-extremisers of such sums are concentrated at one pair $(p,q)$. This pair gives the subintervals.
@@ -2214,7 +2220,7 @@ The method of Section~\ref{sec:A} does not give Theorem~\ref{thm:C}. Proposition
 (2) \emph{The bound $|\vphi(y)-\vphi(y')|\le C_2|y-y'|^2$.} Theorem~\ref{thm:Cset} is false if the hypothesis (C2) is omitted. Let $\vphi(y)=\log(e^y+1)$ on an interval $E$. Then $\vphi''>0$, and van der Corput's lemma gives $|\int_Ee(\lambda\vphi(y)+\mu y)\,dy|\le C|\lambda|^{-1/2}$ for all $\mu$. So (C1) and (C3) hold. But the conclusion of Theorem~\ref{thm:Cset} fails by Lemma~\ref{lem:NR}, because it would imply \pD1. Here the functional equation \eqref{eq:planrel} has the solution $\bp(u)=te^u$, $\bq(z)=-te^z$, $\br(x)=-te^x$, in which $\bp$ is not constant on any set of positive measure. In Section~\ref{subsec:Cfunctional} it is (C2) that excludes such solutions.
 
 \subsection{\texorpdfstring{Compactness on $E_s$: where the method stops}{Compactness on Es: where the method stops}}\label{subsec:obstacle}
-Let $|E_s|>0$. We do not know a necessary and sufficient condition for \pK{} of the weight $\tau1_{E_s}$ that is simpler than this property itself or than the test of Wang. He states his test \cite[Theorem~1.2]{Wan26} for the weight $\tau1_{E_1}$. The proof in \cite[Section~4]{Wan26} uses about the weight only that it is bounded, has compact support and vanishes outside $E_1$. So it also applies to $\tau1_{E_s}$, if the integrals over $E_1$ are replaced by integrals over $E_s$.
+Let $|E_s|>0$. We do not know a necessary and sufficient condition for \pK{} of the weight $\tau1_{E_s}$ that is simpler than this property itself or than the test of Wang. (For a criterion that was found after this paper was written see the note in Section~\ref{subsec:open}.) He states his test \cite[Theorem~1.2]{Wan26} for the weight $\tau1_{E_1}$. The proof in \cite[Section~4]{Wan26} uses about the weight only that it is bounded, has compact support and vanishes outside $E_1$. So it also applies to $\tau1_{E_s}$, if the integrals over $E_1$ are replaced by integrals over $E_s$.
 
 The method of Section~\ref{sec:C} stops at the following point. By the change of variables of Section~\ref{subsec:Dreflect} the form for the weight $\tau1_{E_s}$ becomes
 \[

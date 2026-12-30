@@ -152,7 +152,7 @@ After this result, given (W1)-(W3), the qualitative question for smooth $\alpha$
 
 - **Slope 0.** $(*)_0\Leftrightarrow(**)_0$ is necessary for (K), (D$_1$), (D$_2$), which are equivalent for $\tau1_{E_0}$. Whether it is sufficient is open. The two obstacles named in the file are the real ones: $F$ and $H$ may concentrate together, and near-extremisers of the discrete inequality can have many atoms.
 - **Slope 1, decay.** $(**)_1$ is necessary. Its sufficiency is equivalent to the slope 0 question by reflection.
-- **Slope 1, compactness.** $(*)_1$ is necessary and, by Theorem B, not sufficient. No explicit condition is known or proposed. In the reflected slope 0 form, (K) is decay for high frequency of the second input, and any correct condition must exclude combs.
+- **Slope 1, compactness.** $(*)_1$ is necessary and, by Theorem B, not sufficient. No explicit condition is known or proposed. *(Added on 30 December 2026: a necessary and sufficient condition is in `NOTE-SLOPE-1-CRITERION.md`, Theorem A.)* In the reflected slope 0 form, (K) is decay for high frequency of the second input, and any correct condition must exclude combs.
 - Rates of decay are not addressed for any slope.
 
 Sentences of the introduction that say more than is proved: only "Theorems A and B are proved here from scratch", because of the word (K) in Theorem A (F1). The answer "yes if $\mathcal A\cap\{0,1\}=\emptyset$, no in general" is correct. Its "yes" part depends on the unrefereed preprint, its "no" part does not. In Section 5 see F4 and F6.

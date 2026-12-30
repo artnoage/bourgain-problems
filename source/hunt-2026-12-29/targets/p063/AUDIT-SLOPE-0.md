@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The findings F1 to F7 are carried out in `NOTE-SLOPE-0.md`. sha256 of the original report: b4045c6b12c235e827a714770a43590a2eb7575227079718840f96e0e499e36e; only names of files are changed here.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The findings F1 to F7 are carried out in `NOTE-SLOPE-0.md`. sha256 of the original report: b4045c6b12c235e827a714770a43590a2eb7575227079718840f96e0e499e36e; only names of files are changed here, and one dated remark is added in Section 7.*
 
 # Referee report on "P063, slope 0: on the set where α' = 0 the condition (∗)₀ is sufficient"
 
@@ -238,7 +238,7 @@ By Cauchy–Schwarz this is at most $2M|E|\bigl(\iint_{E\times E}\|A(\cdot,\varp
 
 After this result (with v1, Wang's preprint and the change of variables in (h)) the following is open for Bourgain's question.
 
-* **(K) for slope 1.** If $(**)_1$ fails, no explicit criterion for (K) of $\tau1_{E_1}$ is known. $(*)_1$ is necessary but not sufficient, and $(**)_1$ is sufficient but not necessary.
+* **(K) for slope 1.** If $(**)_1$ fails, no explicit criterion for (K) of $\tau1_{E_1}$ is known. *(Added on 30 December 2026: a criterion is in `NOTE-SLOPE-1-CRITERION.md`, Theorem A.)* $(*)_1$ is necessary but not sufficient, and $(**)_1$ is sufficient but not necessary.
 * **Rates.** The proof gives none, and T4 shows that none holds in general.
 * **Less smooth maps.** (E2) needs $\alpha\in C^2$ (or $C^{1,1}$). Wang's tests also cover $C^1$ maps; an explicit condition for slope 0 is open there.
 * **Dependence on sources.** The answer for all smooth maps rests on v1, Theorem A and on Wang's unrefereed preprint.

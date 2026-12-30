@@ -1,0 +1,8 @@
+alpha_+
+  l=1 p_l=17: q_(l+1) beta_l = v_l/p_l mod 1 (exact); kappa_(l+1)(1)=0.117647, 4/p_l=0.235294, bits(q_(l+1))=20; ok=True
+  l=2 p_l=257: q_(l+1) beta_l = v_l/p_l mod 1 (exact); kappa_(l+1)(1)=0.007782, 4/p_l=0.015564, bits(q_(l+1))=81; ok=True
+  l=3 p_l=4099: q_(l+1) beta_l = v_l/p_l mod 1 (exact); kappa_(l+1)(1)=0.000488, 4/p_l=0.000976, bits(q_(l+1))=317; ok=True
+alpha_-
+  l=1 p_l=17: q_(l+1) beta_l = 0 mod 1 (exact); kappa_(l+1)(1)=1.000000, 4/p_l=0.235294, bits(q_(l+1))=17; ok=True
+  l=2 p_l=257: q_(l+1) beta_l = 0 mod 1 (exact); kappa_(l+1)(1)=1.000000, 4/p_l=0.015564, bits(q_(l+1))=70; ok=True
+  l=3 p_l=4099: q_(l+1) beta_l = 0 mod 1 (exact); kappa_(l+1)(1)=1.000000, 4/p_l=0.000976, bits(q_(l+1))=277; ok=True
