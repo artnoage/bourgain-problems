@@ -1,0 +1,13 @@
+step 0 m_n 12 postponed [(0, -1, 1), (0, 1, -1)] log2|R_n| -60.5146 log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -107.015
+step 1 m_n 15 postponed [(0, -1, 1), (0, 1, -1)] log2|R_n| -107.015 log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -106.421
+step 2 m_n 19 postponed [(0, -2, 2), (0, -1, 1), (0, 1, -1), (0, 2, -2)] log2|R_n| -106.421 log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -81.4211
+step 3 m_n 24 postponed [] log2|R_n| -81.4211 log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -160.744
+step 4 m_n 30 postponed [] log2|R_n| -160.744 log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -400.0
+step 5 m_n 38 postponed [] log2|R_n| -inf log2|H o phi-(N+Z+X+Q+E)| -500.0 log2|R_{n+1}| -400.0
+max |A|,|B| (log2): ['-61.5', '-60.42', '-60.42', '-61.5', '-60.42', '-60.42']  2^{-2 m0} would be -24
+invariance residual on the torus (log2): -238.138  (size of R_0:  -60.0 )
+ exactness, cycle 1 : log2 max coefficient with l_j=0: -262.091  max coefficient overall: -61.5
+ exactness, cycle 2 : log2 max coefficient with l_j=0: -287.044  max coefficient overall: -70.4198
+ exactness, cycle 3 : log2 max coefficient with l_j=0: -287.466  max coefficient overall: -80.4198
+omega-omega0 (log2): ['-60.515', '-61.322', '-60.152']  bound log2(3*2^{-5m0})= -58.415
+done

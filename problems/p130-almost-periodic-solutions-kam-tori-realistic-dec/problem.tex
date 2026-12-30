@@ -69,7 +69,7 @@ Almost-periodic solutions / KAM tori for Hamiltonian PDE under realistic (polyno
 The catalog's one-line summary of the same question is: Almost-periodic solutions / KAM tori for Hamiltonian PDE under realistic (polynomial) decay of the amplitudes.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (part claimed)}; evidence corrected and updated on 29~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED (part claimed)}; evidence corrected and updated on 29 and 30~December 2026.
 
 Pointer in the status table: Biasco-Massetti-Procesi arXiv:2106.00499; Biasco-Corsi-Gentile-Procesi arXiv:2412.02648; Tong-Li arXiv:2610.22072.
 
@@ -84,14 +84,17 @@ Pointer in the status table: Biasco-Massetti-Procesi arXiv:2106.00499; Biasco-Co
 \item\sloppy Negative direction: Tong-Li arXiv:2610.22072 (2026) construct multipliers for which full-dimensional tori with polynomially decaying actions do not persist near I$_{j}$ = A$\langle{}$j$\rangle{}${}$^{-M}$.
 \item\sloppy Added on 29~December 2026, claimed: polynomial decay for almost every multiplier. Z.~Tong, Y.~Li, "What is the fate of full-dimensional tori with polynomial decay in nonlinear Schr\"odinger equations?", arXiv:2610.22072v4 (20~December 2026, unrefereed, AI-assisted, no formal proof), Theorem 1.2: for every \(M>4\) and almost every multiplier \(v\) in a product of intervals, \(iu_t-u_{xx}+T_vu+\mu|u|^4u=0\) on the circle has, for all small \(\mu A^2>0\), a full-dimensional invariant torus with \(|q_j|^2=A\langle j\rangle^{-M}(1+o(1))\) uniformly in \(j\) as \(\mu\to0^+\). Another AI agent of this project read the proof line by line and found no gap.
 \item\sloppy Added on 30~December 2026, lattice systems with actions that decay like a power: Z.~Tong, Y.~Li, arXiv:2508.13501, for coupling constants that depend on the site; L.~Corsi, G.~Gentile, M.~Procesi, arXiv:2404.09025, and R.~Bottini, L.~Corsi, arXiv:2612.20670, for rotators whose coupling decays faster than every power of the site. The systems (3.24) of 2004, with one coupling constant for all sites, are not covered by these results.
+\item\sloppy Added on 30~December 2026, related: Y.~Wu, arXiv:2512.16283, for \(f(x)|u|^4u\) with \(f\) of Gevrey class and a Fourier multiplier: full-dimensional tori with actions of size \(e^{-2(\log|n|)^\sigma}\), \(\sigma>2\). Y.~Dong, W.~Jian, X.~Yuan, arXiv:2609.22808 (cubic NLS) and arXiv:2611.26634 (wave equation), for a white noise potential on an interval with Dirichlet conditions: tori of finite dimension for almost every realisation (abstracts read).
 \end{itemize}
 \paragraph{What remains}
-full-dimensional tori with polynomially decaying actions for equations with a potential V(x), as in the quotations of 1996 and 1998, and for the lattice systems of 2004. For the quintic NLS with almost every random multiplier they are claimed (last item, M > 4); the item before shows that "almost every" cannot be replaced by "every Diophantine".
+in the literature: full-dimensional tori with polynomially decaying actions for equations with a potential V(x), as in the quotations of 1996 and 1998, and for the lattice systems of 2004. For the quintic NLS with almost every random multiplier they are claimed by Tong and Li (\(M>4\)); their result in the negative direction shows that "almost every" cannot be replaced by "every Diophantine".
 
 \section{Our progress}
-\textbf{Label: partial progress, 29~December 2026. Theorem 1 for \(r=1\) is verified (passed hostile audit and blind reconstruction); the rest passed a hostile audit. The proof was divided between two auditors.}
+\textbf{Label: partial progress, 29 and 30~December 2026. Theorem 1 for \(r=1\) is verified (passed hostile audit and blind reconstruction); the rest passed hostile audits. Each of the two proofs was divided between two auditors.}
 
-The question of 2004 has a positive answer for the lattice systems for which it was asked: finite range, no linear coupling between the sites, random frequencies. Equations with a potential, as in the quotations of 1996 and 1998, are not treated.
+The question of 2004 has a positive answer for the lattice systems for which it was asked: finite range, no linear coupling between the sites, random frequencies (Part~1). The question of 1998, on the nonlinear Schr\"odinger equation with a potential \(V(x)\), has a first positive answer for small random potentials of finite smoothness (Part~2). The wave equation of 1996 is not treated.
+
+\paragraph{Part 1. Lattice systems}
 
 \emph{Setting.} Let \((v_j)_{j\in\Z^d}\) be independent and uniformly distributed on \([0,1]\), let \(2r\in\N\), and let \(P=\sum_xP_x\), where \(P_x\) is a real polynomial of bounded degree in \(z_j,\bar z_j\), \(|j-x|\le R\), with coefficients at most \(1\) and without terms of degree less than \(2r+2\) (\(r=1\) for quartic couplings). Consider
 \[i\dot z_j=v_jz_j+\varepsilon\,\partial P/\partial\bar z_j,\qquad j\in\Z^d;\qquad w_j=\max(1,|j|).\]
@@ -104,11 +107,23 @@ So every \(M>1\) is allowed for quartic couplings on \(\Z\). For a fixed system 
 
 \emph{Method.} A KAM iteration in \(\ell^{1/10}\)-quasi-norms of the coefficients. Terms with too small divisors are postponed, and their total size is controlled by a conditional expectation, so that the convergence needs no union bound over infinitely many resonances. The ideas to postpone such terms and to estimate the probability of a small divisor conditionally on dyadic boxes are due to Tong and Li (arXiv:2610.22072).
 
-\emph{A second proof} (30~December 2026). An AI agent that was given only the statement of Theorem~1 for \(r=1\) found a different proof. The final frequencies are the parameters, and the iteration is organised by trees whose coefficients do not depend on the frequencies. The main step shows that with probability close to one the product of all small divisors along a tree costs only a small power of \(w_x/\varepsilon\) per node, for all trees at once. The coordinating AI agent read it line by line and found no gap.
+\emph{A second proof} of Theorem~1 (30~December 2026). An AI agent that was given only the statement of Theorem~1 for \(r=1\) found a different proof. The final frequencies are the parameters, and the iteration is organised by trees whose coefficients do not depend on the frequencies. The main step shows that with probability close to one the product of all small divisors along a tree costs only a small power of \(w_x/\varepsilon\) per node, for all trees at once. The coordinating AI agent read it line by line and found no gap.
 
-\paragraph{What stays open} Nonlinear Schr\"odinger equations with a potential \(V(x)\); lattice systems with linear hopping (\(\varepsilon\ne0\) in (3.24) of the survey of 2004); the law of the \(V_j\) is assumed to be uniform or to have a density bounded from above and below.
+\paragraph{Part 2. The Schr\"odinger equation with a random potential} \emph{Setting.} Let \(V_1\in L^\infty(0,\pi)\) be real, \(K>1\), \(c_0>0\), \(\kappa_i\ge c_0i^{-K}\), and let \(v_1,v_2,\dots\) be independent, \(v_i\) uniformly distributed on \([-\kappa_i,\kappa_i]\). Let \(V(x)=V_1(x)-2\sum_iv_i\cos2ix\) with \(\|V_1\|_\infty+2\sum_i\kappa_i\le\frac1{30}\), and let \(\lambda_j\), \(\psi_j\) be the Dirichlet eigenvalues and normalised eigenfunctions of \(-\partial_x^2+V\) on \((0,\pi)\). Consider
+\[iu_t=-u_{xx}+V(x)u+\mu\,g'(|u|^2)u,\qquad u(t,0)=u(t,\pi)=0,\]
+with a real polynomial \(g(s)=\sum_{p\ge2}g_ps^p\), \(|g_p|\le1\); for \(g=\frac12s^2\) this is the cubic equation.
 
-{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof, the list of corrections, the reports of the two auditors and the second proof (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF.md}) are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of this collection.\par}
+\emph{Theorem 3.} Let \(M\ge100(K+5)\). For every sequence with \(\frac12j^{-M}\le I_j\le j^{-M}\) and every small \(\mu\) there is, with probability at least \(1-C|\mu|^{1/100}\), an invariant torus of full dimension. It consists of almost periodic solutions with values in \(H^2\), the flow on it is linear, and the frequencies \(\omega_j=\lambda_j+O(\mu)\) are rationally independent. Its \(j\)-th action integral is exactly \(I_j\), and the coefficient of \(\psi_j\) in \(u\) at the frequency \(\omega_j\) has the modulus \(I_j^{1/2}(1+O(|\mu|^{2/5}))\), uniformly in \(j\).
+
+For almost every potential of this kind the equation with \(\mu=1\) has such tori, with actions of the order \(Aj^{-M}\), in every neighbourhood of zero.
+
+\emph{In which sense the amplitudes decay.} In the paper of 1996 the amplitude \(a_j\) is the coefficient of the \(j\)-th eigenfunction at the \(j\)-th basic frequency, and Theorem~3 is a statement on this number. The full coefficient \(\langle\psi_j,u(t)\rangle\) also contains a forced response to the low modes. For it we prove only the bound \(Cj^{-7/2}\), and for a typical \(V\) of finite smoothness it is much larger than \(j^{-M/2}\).
+
+\emph{Method.} Without conservation of momentum the coupling of three low modes to a high mode \(n\) decays only like a fixed power of \(n\), but its divisor is of the order \(n^2\). Such terms are removed for all potentials by a normal form, in infinitely many steps over increasing shells of modes. After that a variant of the iteration of Part~1 applies, and what was gained in the normal form pays for the weak dependence of the high frequencies on the parameters.
+
+\paragraph{What stays open} For the Schr\"odinger equation: potentials which are smooth or not small (the proof needs \(\kappa_i\ge c_0i^{-K}\)), periodic boundary conditions, and exponents \(M\) below \(100(K+5)\). The wave equation with a potential (1996). Lattice systems with linear hopping (\(\varepsilon\ne0\) in (3.24) of the survey of 2004); the law of the \(V_j\) is assumed to be uniform or to have a density bounded from above and below.
+
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs, the reports of the auditors and the second proof of Theorem~1 (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF.md}) are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
