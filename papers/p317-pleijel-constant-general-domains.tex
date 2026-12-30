@@ -1,0 +1,1520 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage{needspace}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The constant 2/pi in Pleijel's nodal domain theorem on general plane domains},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[1]
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+\emergencystretch=1.5em
+
+\DeclareMathOperator{\dive}{div}
+\DeclareMathOperator{\cof}{cof}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\inte}{int}
+\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\D}{\mathsf D}
+\newcommand{\Db}{\overline{\mathsf D}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Dd}{\mathbb D}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\n}{\mathbf n}
+\newcommand{\eps}{\varepsilon}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\st}{:}
+\newcommand{\jz}{j_{0,1}}
+
+\title[The constant $2/\pi$ in Pleijel's theorem]{The constant $2/\pi$ in Pleijel's nodal domain theorem\\ on general plane domains}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 35P05; Secondary 35J05, 35B05, 35P20}
+\keywords{Laplace eigenfunctions, nodal domains, Pleijel's theorem, Neumann boundary conditions}
+
+\begin{document}
+
+\begin{abstract}
+Let $\Omega$ be a bounded open set in the plane, let $u_1,u_2,\dots$ be an orthonormal basis of real Dirichlet eigenfunctions, numbered by non-decreasing eigenvalues, and let $\nu(u_k)$ be the number of nodal domains of $u_k$. We prove that $\limsup_k\nu(u_k)/k\le2/\pi$. Nothing is assumed about the boundary. We prove the same bound for Neumann eigenfunctions if $\Omega$ satisfies an interior cone condition, for instance if $\Omega$ is a bounded Lipschitz domain. For squares there is equality. For regular domains this bound was suggested by Polterovich in 2009.
+
+The heart of the matter is due to Kaiwen Jin. A manuscript of 20 December 2026, which is AI-generated and unrefereed, contains a vector field with a pointwise inequality from which the constant $2/\pi$ comes (Lemma~2.1 and formula (2.9) there), and it proves the Dirichlet case for bounded connected domains with piecewise smooth Lipschitz boundary. We do not rely on this manuscript: an appendix gives a complete proof of the inequality, following Jin, in which eight algebraic identities and the positivity of eleven explicit functions on $[0,1]$ are verified by programs in exact arithmetic. New in this paper is the treatment of the boundary. We write the flux of $\nabla\log(u^2+2|\nabla u|^2)$ through a closed curve as a count of critical points on the curve, and we bound this count by topology and by areas.
+
+The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Results}\label{ss:results}
+Let $\Omega\subset\R^2$ be a non-empty bounded open set with area $|\Omega|$. For a continuous function $f\not\equiv0$ on $\Omega$ let $\nu(f)$ be the number of connected components of $\{x\in\Omega\st f(x)\ne0\}$. These components are the \emph{nodal domains} of $f$.
+
+A real \emph{Dirichlet eigenfunction} of $\Omega$ with eigenvalue $\lambda$ is a real function $f\in H^1_0(\Omega)$, $f\not\equiv0$, with $\int_\Omega\nabla f\cdot\nabla\varphi=\lambda\int_\Omega f\varphi$ for all $\varphi\in H^1_0(\Omega)$. The embedding $H^1_0(\Omega)\to L^2(\Omega)$ is compact by Rellich's theorem, for every bounded open set. So the spectrum of the Dirichlet Laplacian is discrete, and $L^2(\Omega)$ has orthonormal bases of real Dirichlet eigenfunctions. Eigenfunctions are real analytic in $\Omega$, and $\nu(f)$ is finite (Lemma~\ref{lem:nodalD}).
+
+\begin{theorem}\label{thm:D}
+Let $\Omega\subset\R^2$ be a non-empty bounded open set. Then
+\begin{equation}\label{eq:mainD}
+ \limsup_{\lambda\to\infty}\ \sup_f\ \frac{\nu(f)}\lambda\le\frac{|\Omega|}{2\pi^2},
+\end{equation}
+where $\lambda$ runs through the Dirichlet eigenvalues of $\Omega$, and $f$ through all real Dirichlet eigenfunctions with eigenvalue $\lambda$. Consequently
+\[
+ \limsup_{k\to\infty}\frac{\nu(u_k)}k\le\frac2\pi
+\]
+for every orthonormal basis $(u_k)_{k\ge1}$ of $L^2(\Omega)$ that consists of real Dirichlet eigenfunctions and is numbered such that the eigenvalues satisfy $\lambda_1\le\lambda_2\le\dots$.
+\end{theorem}
+
+The set $\Omega$ need not be connected, and its boundary may be arbitrary. Eigenvalues are counted with multiplicity. The basis inside each eigenspace, and the numbering inside it, may be chosen arbitrarily.
+
+A real \emph{Neumann eigenfunction} of $\Omega$ with eigenvalue $\lambda$ is a real function $f\in H^1(\Omega)$, $f\not\equiv0$, with $\int_\Omega\nabla f\cdot\nabla\varphi=\lambda\int_\Omega f\varphi$ for all $\varphi\in H^1(\Omega)$. Without a condition on $\Omega$ the spectrum need not be discrete. We assume an \emph{interior cone condition}: there are $\beta_0\in(0,\frac\pi2)$ and $\rho_0>0$ such that for every $x\in\Omega$ there is a unit vector $e(x)$ with
+\begin{equation}\label{eq:cone}
+ \{x+s\omega\st0<s<\rho_0,\ |\omega|=1,\ \angle(\omega,e(x))<\beta_0\}\subset\Omega .
+\end{equation}
+Then the embedding $H^1(\Omega)\to L^2(\Omega)$ is compact (Lemma~\ref{lem:cone}). So the Neumann spectrum is discrete, and $L^2(\Omega)$ has orthonormal bases of real Neumann eigenfunctions, with eigenvalues $0=\lambda_1\le\lambda_2\le\dots$.
+
+\begin{theorem}\label{thm:N}
+Let $\Omega\subset\R^2$ be a non-empty bounded open set that satisfies the interior cone condition \eqref{eq:cone}. Then \eqref{eq:mainD} holds for the Neumann eigenvalues of $\Omega$ and all real Neumann eigenfunctions $f$, and
+\[
+ \limsup_{k\to\infty}\frac{\nu(u_k)}k\le\frac2\pi
+\]
+for every orthonormal basis $(u_k)_{k\ge1}$ of $L^2(\Omega)$ that consists of real Neumann eigenfunctions and is numbered such that the eigenvalues satisfy $\lambda_1\le\lambda_2\le\dots$.
+\end{theorem}
+
+Bounded Lipschitz domains satisfy \eqref{eq:cone}. The condition also allows slits and rather irregular sets. For example, let $\Omega$ be an open square minus a compact subset $K$ of a line, for instance a Cantor set. The line cuts the square into at most two convex pieces, and in a bounded convex open set the points of the closure have cones as in \eqref{eq:cone} with common $\beta_0$, $\rho_0$. So $\Omega$ satisfies \eqref{eq:cone}. Domains with outward cusps are excluded.
+
+The constant is sharp in both theorems. For $\Omega=(0,\pi)^2$ and for every basis as above the limsup is equal to $\frac2\pi$ (Proposition~\ref{prop:sharp}). For other domains it can be smaller: for a disc it is $0.4613\dots$ \cite[Theorem~1.3 (Dirichlet), Remark~2.2 (Neumann)]{Bob}.
+
+\subsection{Background}\label{ss:background}
+By Courant's theorem $\nu(u_k)\le k$ if $\Omega$ is connected. Pleijel \cite{Pl} proved in 1956 for the Dirichlet problem that $\limsup_k\nu(u_k)/k\le4/\jz^2=0.691\dots$, where $\jz$ is the first positive zero of the Bessel function $J_0$. The proof uses the Faber--Krahn inequality for each nodal domain and Weyl's law. Peetre \cite[Sections~2 and 3]{Pee} obtained this bound for domains in two-dimensional Riemannian manifolds under a condition on the curvature. For arbitrary open sets of finite measure in $\R^m$ see van den Berg and Gittins \cite[p.~736]{BG}, and for bounded open sets in a much more general setting De Ponti, Farinelli and Violo \cite[Theorem~1.1]{DFV}.
+
+For the Neumann problem Pleijel obtained the same bound on the square \cite[Section~1.1]{Le}, and he wrote that ``it seems highly probable that the result \dots\ is also true for free membranes'' \cite[Introduction]{Pol}. Polterovich \cite[Theorem~1.2]{Pol} proved this for domains with piecewise real analytic boundary. L\'ena \cite[Theorem~1.4]{Le} proved it for bounded domains with $C^{1,1}$ boundary in all dimensions, De Ponti, Farinelli and Violo \cite[Corollary~1.3]{DFV} for uniform domains, and Beck, Canzani and Marzuola \cite[Theorem~1.1]{BCM} for certain plane domains that consist of pieces joined by thin necks.
+
+The constant $4/\jz^2$ is not optimal, because a plane domain cannot be divided into discs of equal size. Bourgain \cite{Bou} and Steinerberger \cite{St} made this quantitative and obtained a slightly smaller constant for the Dirichlet problem; the gain in \cite[(8)]{Bou} is about $3\cdot10^{-9}$. Bourgain also remarks, without giving details, that together with the approach of \cite{Pol} his techniques give a similar improvement for the Neumann problem on domains with piecewise analytic boundary \cite[Section~1]{Bou}. For Riemannian manifolds see Donnelly \cite{Do}. Hassannezhad and Sher \cite[Theorem~1.1]{HS} and Gittins, Hassannezhad, L\'ena and Sher \cite[Theorem~3.3]{GHLS} proved such improvements for Robin conditions, which include the Neumann condition, on bounded domains with $C^{1,1}$ boundary and on bounded Lipschitz domains.
+
+Polterovich \cite[Remark~2.5]{Pol} suggested that $\limsup_k\nu(u_k)/k\le\frac2\pi=0.636\dots$ ``for any regular bounded planar domain with either Dirichlet or Neumann boundary conditions''. (In the Neumann case an internal cone condition is assumed in \cite{Pol} too.) This is quoted as a conjecture in \cite[Section~1]{Bou}, \cite[Conjecture~3.10]{HH}, \cite[Remark~2.23]{BNH} and \cite[Introduction]{HS}. For the Dirichlet problem it was known on rectangles with sides $a,b$ if $a^2/b^2$ is irrational \cite[Proposition~5.1]{HH}, \cite[Proposition~2.21]{BNH}, \cite[Proposition~1.2]{Bob}, and on the square for those eigenfunctions $f$ that have no common zero of $f$ and $\nabla f$ in the interior \cite[Theorem~1.1]{Ju}.
+
+On 20 December 2026 a manuscript of Kaiwen Jin \cite{Jin} appeared, with a proof for the Dirichlet problem on bounded connected domains with piecewise smooth Lipschitz boundary \cite[Theorem~1.1]{Jin}. According to its own disclosure, an AI system developed the proof and wrote the text, and the proof awaits independent mathematical review. The present paper is based on Jin's local inequality. It extends the theorem to all bounded open sets, and to the Neumann problem under the condition \eqref{eq:cone}.
+
+\subsection{Jin's inequality and the idea of the proof}\label{ss:idea}
+Let $f$ be an eigenfunction with eigenvalue $\mu^2$ and $u(X)=f(X/\mu)$. Then $-\Delta u=u$ on $G=\mu\Omega$. Where $u\ne0$ put $p=\nabla\log|u|$ and $H=\nabla^2\log|u|$. Suppose that $|u|$ vanishes on the whole boundary of a nodal domain $E$. For every $\xi\in\R^2$ the function $|u|e^{-\xi\cdot X}$ has a maximum in $E$, and at this point $p=\xi$ and $H\le0$. So for every measurable function $\Psi\ge0$ on $\R^2$ the area formula gives
+\begin{equation}\label{eq:intro-area}
+ \int_E\Psi(p)\,(\det H)\,\ind_{\{H\le0\}}\,dX\ge\int_{\R^2}\Psi(\xi)\,d\xi .
+\end{equation}
+We take this count of nodal domains from \cite[(2.2)]{Jin}. Jin found a radial function $\Psi>0$ with integral $2\pi^2$ and a vector field $V$, given by explicit formulas in $u$ and its derivatives up to order three, such that
+\begin{equation}\label{eq:intro-jin}
+ \Psi(p)\,(\det H)\,\ind_{\{H\le0\}}\le1+\dive V
+\end{equation}
+where $(u,\nabla u)\ne(0,0)$ (the left side is read as $0$ where $u=0$), and such that the singularities of $V$ at the common zeros of $u$ and $\nabla u$ have the favourable sign. This is the heart of the matter, and it is due to Jin \cite[Lemma~2.1 and (2.9)]{Jin}. We state it as Proposition~\ref{prop:jin} and prove it in Appendix~\ref{app:jin}, following Jin. If \eqref{eq:intro-area} and \eqref{eq:intro-jin} could be used on all of $G$ without boundary terms, we would get $2\pi^2\nu(f)\le|G|=\mu^2|\Omega|$, and this is the bound in \eqref{eq:mainD}. For $u=\cos X_1+\cos X_2$ there is equality in both.
+
+What remains is a boundary term. Let $\chi$ be a cut-off function in $\Omega$ and $\chi_\mu(X)=\chi(X/\mu)$. If \eqref{eq:intro-jin} is multiplied by $\chi_\mu$ and integrated, the term $-\int\nabla\chi_\mu\cdot V$ appears, and it has to be small compared with $\mu^2$. Jin shows that it is $O(\mu)$, with the help of a quantitative unique continuation estimate for Lipschitz domains: on a fixed disc in $\Omega$ the maximum of $|f|$ is at least $e^{-C\mu}\|f\|$. For arbitrary bounded open sets we do not know such an estimate. We use instead that only an upper bound for this term is needed, and that it may be as large as a fixed multiple of the area of the region where $\chi_\mu\ne1$.
+
+\emph{Step 1} (Sections~\ref{sec:local} and \ref{sec:assembly}). The field $V$ is $\frac{4-\pi}4\nabla\log Z$ up to a smaller error, where $Z=W+|\D^2u|^2$, $W=u^2+2|\nabla u|^2$ and $\D=\partial_1-i\partial_2$. After two reductions the main boundary term is $\frac{4-\pi}4\int w\,\Delta\chi_\mu$ with $w=\log W$. The function $W$ and the inequality $\Delta\log W\ge-1$, with point masses at the common zeros of $u$ and $\nabla u$, were used by Dong \cite[Theorem~3.3]{Dong} to count these zeros; see \cite[Theorem~5.24]{Ze} and \cite[Section~3.6]{LM}.
+
+\emph{Step 2} (Section~\ref{sec:flux}). Let $D_s$, $0<s<1$, be the images of concentric discs under a conformal map onto a large simply connected part of $\mu\Omega$ (for connected $\Omega$). We show that the flux $\cF(s)$ of $\nabla w$ through $\partial D_s$ is, up to $O(\mu)$, the integral of $g_0(\xi)(S(\xi)-1)$ over $\xi\in\R^2$, where $g_0$ is a fixed integrable weight and
+\[
+ S(\xi)=\tfrac12\#\{\text{zeros of $u$ on $\partial D_s$}\}-\#\{\text{maxima}\}+\#\{\text{minima}\} .
+\]
+Here we count the local extrema of $|u|e^{-\xi\cdot X}$ on $\partial D_s$ at which the outer normal derivative is negative. A topological argument in the exterior of $D_s$ bounds $S(\xi)$ by the number of nodal domains outside $D_s$, plus the number of certain maxima outside $D_s$, plus $O(\mu(1+|\xi|)^{1/2})$.
+
+\emph{Step 3} (Sections~\ref{sec:dirichlet} and \ref{sec:neumann}). It follows that $\cF(s)\le C_0|\mu\Omega\setminus D_s|+O(\mu)$ with a constant $C_0$ that does not depend on $s$. So, up to $O(\mu)$, the boundary term is at most a constant times the area of the part of $\mu\Omega$ that is cut off, and this area can be made smaller than any given multiple of $\mu^2$. In the Dirichlet case the maxima are treated by approximating the nodal domains from inside. In the Neumann case nodal domains, and components of superlevel sets, may reach the boundary without having a maximum inside. The cone condition is used to count them. There \eqref{eq:intro-area} is also weaker: it holds with $2\pi^2-\eps$ in place of $2\pi^2$ for all but $O_\eps(\mu)$ nodal domains.
+
+The reductions in Step~1 need a weak bound for the growth of $W$, see \eqref{eq:H3}. For the Neumann problem it follows from the cone condition and a chain of discs. For the Dirichlet problem we show that very fast growth in a small disc would produce more disjoint sets of area at least $c\mu^{-2}$ than $\Omega$ has room for; they are components of the set $\{f\ne0\}$ cut along a short segment (Lemma~\ref{lem:growthD}). That growth is related to the number of sign changes is well known; see \cite[(1.7)]{NPS} for harmonic functions.
+
+Our first proof of the flux inequality was restricted to Dirichlet eigenfunctions on domains whose complement has finitely many components. It used the total curvature of the boundaries of nodal domains and an inequality of Euler type for nodal sets, close to \cite[Proposition~2.8]{HMN}. The argument given here does not need the restriction, and the first proof is not reproduced.
+
+\subsection{What stays open}\label{ss:open}
+We leave open the Neumann problem on domains without a cone condition. This concerns outward cusps, and it also concerns the uniform domains of \cite{DFV}. The interior of the Koch snowflake is a uniform domain (see the text after \cite[Corollary~1.3]{DFV}), but it does not satisfy \eqref{eq:cone}. Indeed, by Lemma~\ref{lem:cone}~(i) the cone condition implies that the points of $\Omega$ with distance less than $\delta$ from the boundary form a set of area $O(\delta)$. In the $(n+1)$-st step of the construction of the snowflake $3\cdot4^n$ triangles of side $3^{-n-1}$ are added, and all their points have distance at most $3^{-n-1}$ from the boundary of the snowflake. So for $\delta=3^{-n}$ the area is at least $c\,(4/9)^n$, which is not $O(3^{-n})$. (Conversely, a square with a slit satisfies \eqref{eq:cone} and is not a uniform domain.)
+
+We do not treat Robin or mixed conditions, surfaces, or higher dimensions. We have no rate of convergence in \eqref{eq:mainD}, and we do not study the exact value of the limsup for a given domain; for some special domains see \cite{Bob}.
+
+\subsection{Conventions}\label{ss:conv}
+A domain is a non-empty connected open set. $B(x,r)$ is the open disc with centre $x$ and radius $r$. We write $|\cdot|$ for the area of a set, for the length of a curve and for the Euclidean norm. $\ind_A$ is the indicator function of $A$, and $a^+=\max(a,0)$. The letters $c,C$ denote positive constants that may change from line to line. It is said in each section on what they may depend. Unless the contrary is said, they do not depend on the eigenfunction or on $\mu$.
+
+Besides the results that are quoted by name we use the following standard facts without a reference: Rellich's theorem, weak compactness and weak lower semicontinuity in $H^1$, the spectral theorem for compact operators and the min-max principle; truncation and density in $H^1$; interior estimates and real analyticity for $-\Delta u=\theta u$ with a constant $\theta\ge0$; the strong maximum principle for superharmonic functions, and the maximum principle for $\Delta+2\xi\cdot\nabla$; mean value inequalities, logarithmic potentials, and the fact that non-negative distributions are measures; the divergence theorem, the area formula, Sard's theorem, the convergence theorems of integration theory, and the inequalities of Jensen and Young; the area of a tube about a curve, and the number of lattice points in a disc or an ellipse with an error of the order of the perimeter; the Riemann mapping theorem; the Jordan curve theorem, the fact that the normal of a smooth Jordan curve turns by $2\pi$, the fact that two disjoint paths in a closed disc cannot join interlaced pairs of boundary points, and the facts that the interior of a connected surface with boundary is connected and that a path connected subset of the plane is arcwise connected; the positivity and the simplicity of the first Dirichlet eigenvalue of a connected open set; the bound $I_0(z)\ge c\,e^z(1+z)^{-1/2}$, $z\ge0$, for the modified Bessel function $I_0$.
+
+\section{Local identities}\label{sec:local}
+
+\subsection{Notation}\label{ss:notation}
+In this section $G\subset\R^2$ is open and $u$ is a real solution of
+\begin{equation}\label{eq:helm}
+ -\Delta u=u\qquad\text{in }G
+\end{equation}
+that does not vanish identically on any component of $G$. Points of $G$ are denoted by $X$. Solutions of \eqref{eq:helm} are real analytic. We put
+\[
+ \D=\partial_1-i\partial_2,\qquad \Db=\partial_1+i\partial_2
+\]
+and identify a vector $(v_1,v_2)$ with the complex number $v_1-iv_2$. Then $\D g=\nabla g$ for real functions $g$. Let
+\[
+ P=\D u,\qquad Q=\D^2u,\qquad W=u^2+2|P|^2=u^2+2|\nabla u|^2,\qquad Z=W+|Q|^2 .
+\]
+On the open set $\{W>0\}$ let
+\begin{equation}\label{eq:xty}
+ x=\frac u{\sqrt W}\in[-1,1],\qquad t=x^2,\qquad y=\frac{|Q|^2}W ,\qquad\text{so}\quad \frac{|P|^2}W=\frac{1-t}2,\quad \frac ZW=1+y .
+\end{equation}
+(In this section and in Appendix~\ref{app:jin} the letter $x$ has this meaning, as in \cite{Jin}. In all other sections $x$ is a point.) On $\{u\ne0\}$ let
+\[
+ p=\nabla\log|u|=\frac Pu,\qquad H=\nabla^2\log|u|,\qquad\text{so}\quad t=\frac1{1+2|p|^2},\quad \tr H=-1-|p|^2 .
+\]
+The zeros of $W$ are the zeros of $u$ of order $n\ge2$. We call them \emph{singular zeros}. If $X_0$ is a zero of order $n\ge1$, then the first non-vanishing Taylor polynomial of $u$ at $X_0$ is harmonic, so
+\begin{equation}\label{eq:taylor}
+ u=\Re(C_0\zeta^n)+O(|\zeta|^{n+1}),\qquad C_0\ne0,\qquad \zeta=(X-X_0)_1+i(X-X_0)_2,
+\end{equation}
+and this expansion may be differentiated. Hence the singular zeros are isolated. The vector field that corresponds to the complex number $1/\zeta$ is $(X-X_0)/|X-X_0|^2$.
+
+\subsection{The vector field}\label{ss:field}
+Besides the count \eqref{eq:intro-area}, the following proposition contains everything that we take from \cite{Jin}. Its proof is in Appendix~\ref{app:jin}.
+
+\begin{proposition}\label{prop:jin}
+There are a smooth function $j\colon[0,1]\to(0,\infty)$ with $\int_0^1j(t)\,dt=\pi$ and an absolute constant $C$ such that the following holds for all $G$ and $u$ as above. Put
+\[
+ \Psi(\xi)=4\tau^2j(\tau),\qquad\tau=\frac1{1+2|\xi|^2}\qquad(\xi\in\R^2).
+\]
+There is a smooth vector field $V$ on $\{W>0\}$ with these properties.
+\begin{enumerate}
+\item[(i)] $1+\dive V\ge0$ on $\{W>0\}$, and $1+\dive V\ge\Psi(p)\det H$ on $\{u\ne0\}$.
+\item[(ii)] If $X_0$ is a singular zero of order $n$, then $V=\dfrac{(4-\pi)(n-2)}2\cdot\dfrac{X-X_0}{|X-X_0|^2}+O(1)$ near $X_0$.
+\item[(iii)] $\Big|V-\dfrac{4-\pi}4\,\nabla\log Z\Big|\le C\Big(1+\dfrac{|\nabla\log Z|}{1+y}\Big)$ on $\{W>0\}$.
+\end{enumerate}
+\end{proposition}
+
+In \cite{Jin} the field is a sum $V=J+K$. The field $J$ and its differential inequality are \cite[Lemma~2.1]{Jin}, and $K$, with $\dive K=\Psi(p)\det H$, is \cite[(2.9)]{Jin}.
+
+With the substitution $\tau=(1+2s)^{-1}$, $s=|\xi|^2$, one gets
+\begin{equation}\label{eq:mass}
+ \int_{\R^2}\Psi(\xi)\,d\xi=\pi\int_0^\infty\frac{4j\big((1+2s)^{-1}\big)}{(1+2s)^2}\,ds=2\pi\int_0^1j(\tau)\,d\tau=2\pi^2 .
+\end{equation}
+The number $2\pi^2$ is the area of a nodal domain of $\cos X_1+\cos X_2$. We define on $G$ the function
+\begin{equation}\label{eq:Theta}
+ \Theta=\Psi(p)\,(\det H)\,\ind_{\{H\le0\}}\ \text{ on }\{u\ne0\},\qquad\Theta=0\ \text{ on }\{u=0\},
+\end{equation}
+where $H\le0$ means that $H$ is negative semidefinite. If $H\le0$, then $0\le\det H\le\frac14(\tr H)^2=\frac14(1+|p|^2)^2$, and $t(1+|p|^2)=\frac{1+t}2$. So, with (i),
+\begin{equation}\label{eq:F1}
+ 0\le\Theta\le1+\dive V\quad\text{on }\{W>0\},\qquad 0\le\Theta\le C_1:=\max_{0\le t\le1}\frac{(1+t)^2j(t)}4 .
+\end{equation}
+
+\begin{lemma}\label{lem:F1}
+Let $0\le\chi\in C_c^\infty(G)$. Then $\displaystyle\int_G\chi\,\Theta\,dX\le\int_G\chi\,dX-\int_G\nabla\chi\cdot V\,dX$.
+\end{lemma}
+
+\begin{proof}
+By (ii) the field $V$ is locally integrable. Let $X_1,\dots,X_N$ be the singular zeros in $\supp\chi$, let $\eps>0$ be small and $G_\eps=G\setminus\bigcup_i\overline{B(X_i,\eps)}$. The divergence theorem gives
+\[
+ \int_{G_\eps}\chi\,\dive V=-\int_{G_\eps}\nabla\chi\cdot V-\sum_i\int_{\partial B(X_i,\eps)}\chi\,V\cdot\frac{X-X_i}{\eps}\,ds .
+\]
+By (ii) the integrals over the circles tend to $\pi(4-\pi)(n_i-2)\chi(X_i)\ge0$, where $n_i\ge2$ is the order of $X_i$. By \eqref{eq:F1} and monotone convergence $\int\chi\Theta\le\lim_{\eps\to0}\int_{G_\eps}\chi(1+\dive V)\le\int\chi-\int\nabla\chi\cdot V$.
+\end{proof}
+
+\subsection{The functions \texorpdfstring{$\log W$ and $\log Z$}{log W and log Z}}\label{ss:logs}
+Put
+\begin{equation}\label{eq:wl}
+ w=\log W,\qquad \ell=\log(1+y)=\log Z-w\ge0 .
+\end{equation}
+For a singular zero $X_0$ let $n(X_0)\ge2$ be its order, and let $\delta_{X_0}$ be the unit mass at $X_0$. The sums below run over all singular zeros of $u$ in $G$.
+
+\begin{lemma}\label{lem:w}
+The function $w$ belongs to $W^{1,1}_{\mathrm{loc}}(G)$. On $\{W>0\}$
+\begin{equation}\label{eq:gradw}
+ |\nabla w|^2=2y(1-t),\qquad 2y=2ty+|\nabla w|^2 ,
+\end{equation}
+and in the sense of distributions on $G$
+\begin{equation}\label{eq:lapw}
+ \Delta w=2ty-(1-t)+4\pi\sum\big(n(X_0)-1\big)\delta_{X_0}\ \ge\ -1 .
+\end{equation}
+So $\Delta w+1$ is a non-negative Radon measure on $G$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:helm}, $\Db P=-u$, $\Db Q=-P$ and $\D\overline P=-u$. So
+\[
+ \nabla W=\D W=2uP+2Q\overline P-2uP=2Q\overline P,\qquad \Delta W=\Db\D W=2|Q|^2-2|P|^2 .
+\]
+On $\{W>0\}$ this gives $|\nabla w|^2=4|Q|^2|P|^2/W^2=2y(1-t)$ and
+\[
+ \Delta w=\frac{\Delta W}W-|\nabla w|^2=2y-(1-t)-2y(1-t)=2ty-(1-t)\ge-1 .
+\]
+At a singular zero of order $n$ we get from \eqref{eq:taylor} that $W=2n^2|C_0|^2|\zeta|^{2n-2}(1+O(|\zeta|))$ and $Q\overline P=2n^2(n-1)|C_0|^2\zeta^{n-2}\overline\zeta^{\,n-1}+O(|\zeta|^{2n-2})$, so
+\begin{equation}\label{eq:wsing}
+ \nabla w=\frac{2Q\overline P}W=\frac{2(n-1)}\zeta+O(1),\qquad y=O(|\zeta|^{-2}),\qquad t=O(|\zeta|^2).
+\end{equation}
+Hence $w-2(n-1)\log|\zeta|$ has a bounded gradient near $X_0$. It extends to a Lipschitz function, and its distributional Laplacian is the bounded function $2ty-(1-t)$ and has no singular part at $X_0$. Since $\Delta\log|\zeta|=2\pi\delta_{X_0}$, this proves \eqref{eq:lapw} and $w\in W^{1,1}_{\mathrm{loc}}(G)$.
+\end{proof}
+
+By \eqref{eq:gradw}, $1+y=1+ty+\frac12|\nabla w|^2\le(1+2ty)(1+|\nabla w|)^2$, so
+\begin{equation}\label{eq:ell}
+ 0\le\ell\le\log(1+2ty)+2\log(1+|\nabla w|) .
+\end{equation}
+
+\begin{lemma}\label{lem:Z}
+The function $\log Z$ belongs to $W^{1,1}_{\mathrm{loc}}(G)$, the set $\{Q=0\}$ is a null set, $|\nabla\log Z|^2/y$ is locally bounded on $G$ (almost everywhere), and in the sense of distributions on $G$
+\begin{equation}\label{eq:lapZ}
+ \Delta\log Z\ \ge\ \frac{|\nabla\log Z|^2}{2y}-1 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $R=\D^3u$ and $L=\nabla Z=\D Z$. As before $\D\overline Q=-\overline P$ and $\Db R=-Q$, so
+\[
+ L=2Q\overline P+R\overline Q-Q\overline P=R\overline Q+Q\overline P,\qquad \Delta Z=\Db L=|R|^2-|P|^2 .
+\]
+If $Q$ vanished on an open set, then $P=-\Db Q$ and $u=-\Db P$ would vanish there. This is impossible, and since $Q$ is real analytic, $\{Q=0\}$ is a null set. On $\{W>0,\ Q\ne0\}$ put $\Lambda=L/Z=\nabla\log Z$. From $R=(L-Q\overline P)/\overline Q$ we get $|R|^2-|P|^2=\big(|L|^2-2\Re(\overline LQ\overline P)\big)/|Q|^2$ and therefore, with $Z-|Q|^2=W$,
+\[
+ \Delta\log Z=\frac{\Delta Z}Z-|\Lambda|^2=\frac{|\Lambda|^2}y-\frac{2\Re(\overline\Lambda Q\overline P)}{yW}\ \ge\ \frac{|\Lambda|^2}{2y}-\frac{2|Q|^2|P|^2}{yW^2}=\frac{|\Lambda|^2}{2y}-(1-t).
+\]
+Here we used $2ab\le\frac{a^2}2+2b^2$. So $\Delta\log Z\ge\frac{|\Lambda|^2}{2y}-1$ almost everywhere on $\{W>0\}$, where $\log Z$ is smooth. Moreover
+\[
+ \frac{|\Lambda|^2}y=\frac{|R\overline Q+Q\overline P|^2\,W}{Z^2|Q|^2}\le\frac{(|R|+|P|)^2W}{Z^2} ,
+\]
+which is locally bounded on $\{W>0\}$. Let now $X_0$ be a singular zero of order $n$. If $n=2$, then $Q(X_0)\ne0$, so $Z$ is smooth and positive near $X_0$, and $|\Lambda|^2/y$ is bounded there. If $n\ge3$, then \eqref{eq:taylor} gives $Q=2n(n-1)C_0\zeta^{n-2}+O(|\zeta|^{n-1})$, $R=4n(n-1)(n-2)C_0\zeta^{n-3}+O(|\zeta|^{n-2})$ and hence
+\[
+ \Lambda=\frac{2(n-2)}\zeta+O(1),\qquad y=\frac{2(n-1)^2}{|\zeta|^2}\,(1+O(|\zeta|)) .
+\]
+So $|\Lambda|^2/y$ is bounded near $X_0$. By the formula for $\Delta\log Z$, and since $|Q\overline P|/W\le\sqrt y$, the pointwise values of $\Delta\log Z$ are bounded near $X_0$ too, and $\log Z-2(n-2)\log|\zeta|$ has a bounded gradient near $X_0$. As in the proof of Lemma~\ref{lem:w}, the distribution $\Delta\log Z$ is the sum of its pointwise values and of the point masses $4\pi(n-2)\ge0$ at the singular zeros of order $n\ge3$. This proves \eqref{eq:lapZ}.
+\end{proof}
+
+\section{From cut-off functions to the area bound}\label{sec:assembly}
+
+Let $\Omega_1\subset\R^2$ be a bounded domain (open and connected), $\mu\ge1$ and let $u$ be a real solution of $-\Delta u=u$ in $\mu\Omega_1$, $u\not\equiv0$. For a function $\chi$ on $\Omega_1$ we write $\chi_\mu(X)=\chi(X/\mu)$. We use $w$, $\ell$, $\Theta$, $C_1$ from Section~\ref{sec:local}. The following proposition is used for Dirichlet and for Neumann eigenfunctions.
+
+\begin{proposition}\label{prop:assembly}
+Let $\chi,\widetilde\chi\in C_c^\infty(\Omega_1)$ have values in $[0,1]$, and let $\widetilde\chi=1$ on $\supp\chi$. Let $C_0,C_*\ge0$ be constants with
+\begin{align}
+ \int_{\mu\Omega_1}w\,\Delta\chi_\mu\,dX&\le C_0\int_{\mu\Omega_1}(1-\chi_\mu)\,dX+C_*\mu,\label{eq:H1}\\
+ \int_{\mu\Omega_1}w\,\Delta\widetilde\chi_\mu\,dX&\le C_*\mu^2,\label{eq:H2}\\
+ \int_{\supp\widetilde\chi}\ell(\mu x)\,dx&\le C_*\mu .\label{eq:H3}
+\end{align}
+Then
+\begin{equation}\label{eq:assembly}
+ \int_{\mu\Omega_1}\Theta\,dX\le\mu^2|\Omega_1|+\Big(C_1+\frac{4-\pi}4C_0\Big)\mu^2\,\big|\Omega_1\setminus\{\chi=1\}\big|+C\mu ,
+\end{equation}
+where $C$ depends only on $C_*$, $\chi$, $\widetilde\chi$ and $|\Omega_1|$.
+\end{proposition}
+
+\begin{proof}
+Put $\sigma_0=\frac{4-\pi}4$ and $\Lambda=\nabla\log Z$. The letter $C$ denotes constants of the allowed form. By Proposition~\ref{prop:jin}~(iii) and $1+y\ge\sqrt y$ we have $V=\sigma_0\Lambda+\cE$ with $|\cE|\le C(1+|\Lambda|/\sqrt y)$ almost everywhere. By \eqref{eq:F1} and Lemma~\ref{lem:F1},
+\[
+ \int_{\mu\Omega_1}\Theta\le C_1\int(1-\chi_\mu)+\int\chi_\mu\Theta\le C_1\int(1-\chi_\mu)+\int\chi_\mu-\sigma_0\int\nabla\chi_\mu\cdot\nabla\log Z+\int|\nabla\chi_\mu||\cE| .
+\]
+Since $\log Z=w+\ell\in W^{1,1}_{\mathrm{loc}}$ and $|\Delta\chi_\mu|\le C\mu^{-2}$, \eqref{eq:H1} and \eqref{eq:H3} give
+\begin{align*}
+ -\int\nabla\chi_\mu\cdot\nabla\log Z&=\int w\,\Delta\chi_\mu+\int\ell\,\Delta\chi_\mu\\
+ &\le C_0\int(1-\chi_\mu)+C_*\mu+C\int_{\supp\chi}\ell(\mu x)\,dx\le C_0\int(1-\chi_\mu)+C\mu .
+\end{align*}
+In the same way, by Lemma~\ref{lem:Z}, \eqref{eq:H2} and \eqref{eq:H3},
+\[
+ \frac12\int\widetilde\chi_\mu\frac{|\Lambda|^2}y\le\int\widetilde\chi_\mu+\int\log Z\,\Delta\widetilde\chi_\mu\le\mu^2|\Omega_1|+\int w\,\Delta\widetilde\chi_\mu+\int\ell\,\Delta\widetilde\chi_\mu\le C\mu^2 .
+\]
+Since $|\nabla\chi_\mu|\le C\mu^{-1}\ind_{\supp\chi_\mu}$ and $\widetilde\chi=1$ on $\supp\chi$, the Cauchy--Schwarz inequality gives
+\[
+ \int|\nabla\chi_\mu||\cE|\le\frac C\mu\Big(\mu^2|\Omega_1|+\big(\mu^2|\Omega_1|\big)^{1/2}\Big(\int\widetilde\chi_\mu\frac{|\Lambda|^2}y\Big)^{1/2}\Big)\le C\mu .
+\]
+Together these estimates give \eqref{eq:assembly}, because $\int\chi_\mu\le\mu^2|\Omega_1|$ and $\int(1-\chi_\mu)\le\mu^2|\Omega_1\setminus\{\chi=1\}|$.
+\end{proof}
+
+The main work is the proof of \eqref{eq:H1} with a constant $C_0$ that does not depend on $\chi$. The next section treats the part of it that is common to both boundary conditions.
+
+\section{The flux of \texorpdfstring{$\nabla\log W$}{grad log W} as a count}\label{sec:flux}
+
+\subsection{Discs}\label{ss:discs}
+Let $\Omega_1$ be a bounded domain, $\Omega_0\subset\Omega_1$ a non-empty simply connected domain, and $\Phi$ a conformal map of the unit disc $\Dd\subset\C$ onto $\Omega_0$. For $\mu\ge1$ put $G=\mu\Omega_1$, and for $0<s<1$
+\[
+ D_s=\mu\,\Phi(\{|\zeta|\le s\}),\qquad U_s=G\setminus D_s .
+\]
+The boundary of $D_s$ is an analytic Jordan curve. Let $\n$ be the outer unit normal of $D_s$, $\mathbf t$ the unit tangent vector that is obtained from $\n$ by a rotation through $+\frac\pi2$, and $\sigma$ the arclength in the direction of $\mathbf t$.
+
+Let $u\not\equiv0$ be a real solution of $-\Delta u=u$ in $G$ and $w=\log W$. By Lemma~\ref{lem:w} the distribution $\Delta w$ is a signed measure with finite mass on compact sets. Put
+\begin{equation}\label{eq:F}
+ \cF(s)=(\Delta w)(D_s),
+\end{equation}
+point masses included. Since $\Delta w\ge-1$, the function $\cF(s)+|D_s|$ is non-decreasing.
+
+\begin{lemma}\label{lem:Omega0}
+For every $\eps>0$ there is a simply connected domain $\Omega_0\subset\Omega_1$ with $|\Omega_1\setminus\Omega_0|\le\eps$.
+\end{lemma}
+
+\begin{proof}
+Let $K\subset\Omega_1$ be compact and connected with $|\Omega_1\setminus K|\le\eps$, and let $0<3h<\dist(K,\partial\Omega_1)$. Consider the closed squares of the grid $h\Z^2$. The squares that meet $K$ form a finite family in which any two members are joined by a chain of members with common points, because $K$ is connected. Add to the family the eight neighbours of each of these squares. All squares of the new family lie in $\Omega_1$. Any two of them are joined by a chain in which consecutive squares have a common side, because two squares with a common corner are joined in this way inside the $3\times3$ block of one of them. So the graph whose vertices are the squares of the new family and whose edges are the common sides is connected. Choose a spanning tree. Let $\Omega_0$ be the union of the open squares and of the open sides that belong to the tree. It is open and connected, it is simply connected by induction on the number of squares, and $K\setminus\Omega_0$ is a null set.
+\end{proof}
+
+\begin{lemma}\label{lem:reduction}
+Let $0<s_1<s_2<1$ and suppose that $\cF(s)\le C_0|U_s|+C_*\mu$ for almost every $s\in[s_1,s_2]$. Let $\eta\in C^\infty([0,1])$ be non-increasing with $\eta=1$ on $[0,s_1]$ and $\eta=0$ on a neighbourhood of $[s_2,1]$. Put $\chi=\eta(|\Phi^{-1}|)$ on $\Omega_0$, $\chi=0$ on $\Omega_1\setminus\Omega_0$, and $\chi_\mu(X)=\chi(X/\mu)$. Then $\chi\in C_c^\infty(\Omega_1)$ and
+\[
+ \int_Gw\,\Delta\chi_\mu\,dX\le C_0\int_G(1-\chi_\mu)\,dX+C_*\mu .
+\]
+\end{lemma}
+
+\begin{proof}
+We have $\chi_\mu=\int_0^1(-\eta'(s))\ind_{D_s}\,ds$ and $\int_0^1(-\eta')\,ds=1$. By Fubini's theorem
+\[
+ \int_Gw\,\Delta\chi_\mu=\int\chi_\mu\,d(\Delta w)=\int_0^1(-\eta'(s))\,\cF(s)\,ds\le C_0\int_0^1(-\eta'(s))\,|U_s|\,ds+C_*\mu ,
+\]
+and $\int_0^1(-\eta'(s))|U_s|\,ds=\int_G\int_0^1(-\eta'(s))\ind_{U_s}(X)\,ds\,dX=\int_G(1-\chi_\mu)$.
+\end{proof}
+
+In the rest of this section $0<s_1<s_2<1$ are fixed, and $s\in[s_1,s_2]$. The letter $C$ denotes constants that depend only on $\Omega_1$, $\Phi$, $s_1$, $s_2$, and never on $u$, $\mu$, $s$ or $\xi$. There is $\mu_1=\mu_1(\Omega_1,\Phi,s_2)\ge1$ such that for $\mu\ge\mu_1$ the set $\{X\st\dist(X,D_s)\le8\}$ is a compact subset of $G$. We assume $\mu\ge\mu_1$. The curves $\partial D_s$ have length at most $C\mu$, so
+\begin{equation}\label{eq:tube}
+ |\partial D_s|\le C\mu,\qquad \big|\{X\st0<\dist(X,D_s)<6\}\big|\le C\mu .
+\end{equation}
+The singular zeros of $u$ form a countable set. By Sard's theorem, applied to $|\Phi^{-1}(X/\mu)|$ on the smooth part of $\{u=0\}$, almost every $s$ has the following property:
+\begin{equation}\label{eq:generic-s}
+ \text{$\partial D_s$ contains no singular zero of $u$, and $\partial_\sigma u\ne0$ at every zero of $u$ on $\partial D_s$.}
+\end{equation}
+We fix such an $s$ and write $D=D_s$, $U=U_s$. Then $u$ has a finite number $b$ of zeros on $\partial D$. At each of them $u|_{\partial D}$ changes its sign, so $b$ is even.
+
+\subsection{The flux}\label{ss:flux}
+For $\xi\in\R^2$ put
+\[
+ v=|u|\,e^{-\xi\cdot X}\ \text{ on }G,\qquad\text{so}\quad\nabla\log v=p-\xi,\quad\nabla^2\log v=H\quad\text{on }\{u\ne0\}.
+\]
+We call $\xi$ \emph{generic} if the following three conditions hold.
+\begin{enumerate}
+\item[(G1)] $p\ne\xi$ on $\partial D\setminus\{u=0\}$.
+\item[(G2)] All critical points of the restriction of $v$ to $\partial D\setminus\{u=0\}$ are non-degenerate.
+\item[(G3)] $v$ takes different values at different critical points of this restriction.
+\end{enumerate}
+
+\begin{lemma}\label{lem:generic}
+Almost every $\xi\in\R^2$ is generic.
+\end{lemma}
+
+\begin{proof}
+(G1): the image of the smooth curve $\partial D\setminus\{u=0\}$ under $p$ is a null set. (G2): Let $\varkappa$ be the curvature of $\partial D$, so $\partial_\sigma\mathbf t=-\varkappa\n$ and $\partial_\sigma\n=\varkappa\mathbf t$. A point $X\in\partial D$, $u(X)\ne0$, is critical for $v|_{\partial D}$ if and only if $(p-\xi)\cdot\mathbf t=0$, that is, $\xi=\mathcal G(X,\beta):=(p\cdot\mathbf t)\mathbf t+\beta\n$ with $\beta=\xi\cdot\n$. The Jacobian of the map $\mathcal G$ from $(\partial D\setminus\{u=0\})\times\R$ to $\R^2$ is, up to the sign, $\partial_\sigma(p\cdot\mathbf t)+\beta\varkappa$. This is also the value of $\partial_\sigma^2\log v=\partial_\sigma\big((p-\xi)\cdot\mathbf t\big)$ at the critical point. By Sard's theorem almost every $\xi$ is a regular value of $\mathcal G$. (G3): Since $\partial_\sigma u\ne0$ at the zeros of $u$ on $\partial D$, $|\partial_\sigma\log v|\to\infty$ there, locally uniformly in $\xi$. So the set of all $\xi_0$ with (G2) is open, for such a $\xi_0$ there are finitely many critical points, and for $\xi$ near $\xi_0$ they are smooth functions $X_1(\xi),\dots,X_N(\xi)$ of $\xi$. The gradient of $\log v(X_i(\xi))=\log|u(X_i(\xi))|-\xi\cdot X_i(\xi)$ with respect to $\xi$ is $-X_i(\xi)$. So for $i\ne j$ the values at $X_i(\xi)$ and $X_j(\xi)$ are different for almost every $\xi$ near $\xi_0$. Countably many of these neighbourhoods cover the set of all $\xi_0$ with (G2).
+\end{proof}
+
+For generic $\xi$ the critical points of $v$ on $\partial D\setminus\{u=0\}$ are finite in number, and $\partial_\n v\ne0$ at them by (G1). Let
+\begin{equation}\label{eq:S}
+\begin{split}
+ M(\xi),m(\xi)&=\text{the numbers of local maxima and local minima of $v|_{\partial D\setminus\{u=0\}}$ with }\partial_\n v<0,\\
+ S(\xi)&=\frac b2-\big(M(\xi)-m(\xi)\big).
+\end{split}
+\end{equation}
+
+\begin{lemma}\label{lem:flux}
+Let $g_0(\xi)=8(1+2|\xi|^2)^{-2}$, so $\int_{\R^2}g_0=4\pi$. Then $g_0S$ is integrable and
+\[
+ \cF(s)\le\int_{\R^2}g_0(\xi)\,\big(S(\xi)-1\big)\,d\xi+|\partial D| .
+\]
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:generic-s} and Lemma~\ref{lem:w} the divergence theorem gives $\cF(s)=\int_{\partial D}\n\cdot\nabla w\,d\sigma$. On $\{u\ne0\}$ we have $w=2\log|u|+\log(1+2|p|^2)$ and $\nabla|p|^2=2Hp$. Moreover $Hp=(\tr H)p-(\cof H)p=-(1+|p|^2)p-(\cof H)p$. Therefore
+\[
+ \nabla w=2p+\frac{4Hp}{1+2|p|^2}=-\frac{4(\cof H)p}{1+2|p|^2}-\frac{2p}{1+2|p|^2},\qquad\Big|\frac{2p}{1+2|p|^2}\Big|\le1 .
+\]
+For vectors $a,a'\in\R^2$ let $a\times a'=a_1a_2'-a_2a_1'$. Let $\mathsf R$ be the rotation through $+\frac\pi2$. Since $\cof H=\mathsf RH\mathsf R^{T}$ and $\mathbf t=\mathsf R\n$, we get $\n\cdot(\cof H)p=(H\mathbf t)\cdot\mathsf Rp=p\times\partial_\sigma p$. The function $g_0$ is radial. Hence, for $a\in\R^2$,
+\[
+ \int_{\R^2}g_0(\xi)\,\frac{a-\xi}{|a-\xi|^2}\,d\xi=\frac a{|a|^2}\int_{|\xi|<|a|}g_0(\xi)\,d\xi=\frac{8\pi a}{1+2|a|^2} .
+\]
+With $a=p$ this gives, on $\partial D\setminus\{u=0\}$,
+\begin{equation}\label{eq:arg}
+ \n\cdot\frac{4(\cof H)p}{1+2|p|^2}=\frac1{2\pi}\int_{\R^2}g_0(\xi)\,\frac{(p-\xi)\times\partial_\sigma p}{|p-\xi|^2}\,d\xi=\frac1{2\pi}\int_{\R^2}g_0(\xi)\,\partial_\sigma\arg(p-\xi)\,d\xi .
+\end{equation}
+
+\emph{Fubini's theorem.} We show that $\int_{\R^2}g_0(\xi)\frac{|(p-\xi)\times\partial_\sigma p|}{|p-\xi|^2}d\xi$ is bounded on $\partial D\setminus\{u=0\}$. Away from the zeros of $u$ this is clear, because $p$, $\partial_\sigma p$ and $\int g_0(\xi)|p-\xi|^{-1}d\xi$ are bounded there. Near a zero of $u$ on $\partial D$ we have $c|u|^{-1}\le|p|\le C'|u|^{-1}$, $|\partial_\sigma p|\le C'|p|^2$ and $|p\times\partial_\sigma p|=u^{-2}|\nabla u\times\partial_\sigma\nabla u|\le C'|p|^2$ (the constants $c,C'$ depend on $u$ here). If $|\xi-p|\ge\frac12|p|$, then the integrand is at most $C'g_0(\xi)(1+|\xi|)|p|^2|p-\xi|^{-2}\le4C'g_0(\xi)(1+|\xi|)$, which is integrable. If $|\xi-p|<\frac12|p|$, then $g_0(\xi)\le C'|p|^{-4}$, and the integral of $C'|p|^{-4}|p|^2|p-\xi|^{-1}$ over this disc is $O(|p|^{-1})$.
+
+So we may integrate \eqref{eq:arg} over $\partial D$ and exchange the integrals. With
+\[
+ \mathfrak w(\xi)=\frac1{2\pi}\int_{\partial D\setminus\{u=0\}}\partial_\sigma\arg(p-\xi)\,d\sigma
+\]
+we obtain that $g_0\mathfrak w$ is integrable and $\cF(s)\le-\int g_0\,\mathfrak w\,d\xi+|\partial D|$. It remains to prove that $\mathfrak w=1-S$ for generic $\xi$.
+
+Let $\psi$ be the angle from $\n$ to $p-\xi=\nabla\log v$, so
+\[
+ \partial_\n\log v=|p-\xi|\cos\psi,\qquad\partial_\sigma\log v=|p-\xi|\sin\psi .
+\]
+The normal $\n$ turns by $2\pi$ along $\partial D$. So $2\pi\mathfrak w(\xi)=2\pi+\sum_l\Delta_l\psi$, where $\Delta_l\psi$ is the variation of $\psi$ along the $l$-th arc of $\partial D\setminus\{u=0\}$. If $\psi$ passes through a value in $\pi+2\pi\Z$ at a point $X$, then $X$ is a critical point of $v|_{\partial D}$ with $\partial_\n v<0$. If $\psi$ increases there, then $\partial_\sigma\log v$ changes from positive to negative values, and $X$ is a local maximum. If $\psi$ decreases, $X$ is a local minimum. Conversely, by (G2) $\psi$ crosses the value $\pi$ (modulo $2\pi$) at every critical point of $v|_{\partial D}$ with $\partial_\n v<0$.
+
+Let $b=0$. Then $\psi$ is continuous on the closed curve $\partial D$ modulo $2\pi$, and its total variation is $2\pi$ times the number of upward crossings of $\pi+2\pi\Z$ minus the number of downward crossings. So $\mathfrak w=1+M-m=1-S$.
+
+Let $b\ge2$, and let $z_1,\dots,z_b$ be the zeros of $u$ on $\partial D$ in cyclic order. When $X\in\partial D$ tends to $z_l$ from one side, the direction of $p-\xi$ tends to one of the two directions $\pm\nabla u(z_l)$, because $|p|\to\infty$, and from the other side it tends to the opposite direction. On the arc from $z_l$ to $z_{l+1}$ the function $\log v$ tends to $-\infty$ at both ends. So $\sin\psi>0$ at the beginning and $\sin\psi<0$ at the end, also in the limit, by \eqref{eq:generic-s}. Let $\psi_l\in(0,\pi)$ be the limit of $\psi$ (modulo $2\pi$) at the beginning of the arc that starts at $z_l$. The limit at the end of the arc from $z_l$ to $z_{l+1}$ is then $\psi_{l+1}-\pi\in(-\pi,0)$ modulo $2\pi$, that is, $\Delta_l\psi=\psi_{l+1}-\pi-\psi_l+2\pi j_l$ with $j_l\in\Z$. The integer $j_l$ is the number of upward crossings of $\pi+2\pi\Z$ minus the number of downward crossings on this arc. We add over the $b$ arcs. The angles $\psi_l$ cancel, and
+\[
+ 2\pi\mathfrak w=2\pi-\pi b+2\pi(M-m)=2\pi(1-S).\qedhere
+\]
+\end{proof}
+
+\subsection{A topological lemma}\label{ss:top}
+To bound $S$ from above we need some topology. The next lemma is stated for a function $v$ on open sets $O_1,\dots,O_K$, because for Dirichlet eigenfunctions we shall apply it to approximations of $|u|e^{-\xi\cdot X}$ on approximating domains. Let $D$ be as before, let $b\ge0$ be an even integer, let $O_1,\dots,O_K\subset\R^2$ be pairwise disjoint connected open sets, $O=\bigcup_kO_k$, let $v\colon O\to(0,\infty)$ be a smooth function and $c_*>0$. We assume:
+
+\begin{enumerate}
+\item[(T1)] If $b\ge2$, then $\{X\in\partial D\cap O\st v(X)\ge c_*\}$ is the union of $b$ disjoint closed arcs $I_1,\dots,I_b$ of positive length, and two arcs that are neighbours in the cyclic order of $\partial D$ lie in different sets $O_k$. If $b=0$, then $K=1$, $\partial D\subset O_1$ and $v\ge c_*$ on $\partial D$; in this case put $I_1=\partial D$. Every $O_k$ contains at least one of the arcs $I_l$.
+\item[(T2)] $v|_{\partial D}$ has only finitely many critical points in the arcs $I_l$. They are non-degenerate, $\partial_\n v\ne0$ at these points, the values of $v$ at them are pairwise different and larger than $c_*$.
+\end{enumerate}
+
+If $b\ge2$, then $v=c_*$ at the end points of the arcs and $v>c_*$ at their interior points, because an interior point with $v=c_*$ would be a critical point. Let $M$ and $m$ be the numbers of local maxima and local minima of $v|_{\partial D}$ in the arcs with $\partial_\n v<0$. We call these $m$ minima the \emph{counted minima}.
+
+\smallskip
+\emph{Pieces.} The components of the sets $O_k\setminus\inte D$ are called \emph{pieces}. The set $O_k\setminus\inte D$ is a surface with boundary $O_k\cap\partial D$. So the pieces are path connected, and they are relatively open and closed in $O_k\setminus\inte D$. Every piece meets $\partial D$: otherwise it would be open and closed in the connected set $O_k$, which meets $\partial D$. A piece that contains one of the arcs $I_l$ is called a \emph{main piece}.
+
+\smallskip
+\emph{Closing points.} Let $a\in\partial D$ be a counted minimum, $c=v(a)>c_*$, and let $\mathcal P$ be the piece that contains $a$. It is a main piece. Near $a$ use the coordinates $(\sigma,h)$, where $\sigma$ is the arclength on $\partial D$ from $a$ and $h$ is the coordinate in the direction $\n$, so $h\ge0$ outside $D$. Since $\partial_hv<0$, $\partial_\sigma v=0$ and $\partial_\sigma^2v>0$ at $a$, there are a neighbourhood $N_a$ of $a$ of the form $\{|\sigma|<\sigma_0,|h|<h_0\}$ and a smooth function $h_a$ with $h_a(\sigma)=\kappa_a\sigma^2+O(|\sigma|^3)$, $\kappa_a>0$, $0<h_a(\sigma)<h_0$ for $\sigma\ne0$, such that $N_a\setminus\inte D\subset\mathcal P$ and
+\begin{equation}\label{eq:parabola}
+\begin{split}
+ \{X\in N_a\setminus\inte D\st v(X)>c\}&=\{0\le h<h_a(\sigma)\},\\
+ \{X\in N_a\setminus\inte D\st v(X)=c\}&=\{h=h_a(\sigma)\} .
+\end{split}
+\end{equation}
+The first set has two components, one with $\sigma<0$ and one with $\sigma>0$. Let $L(a)$ and $R(a)$ be the components of $\{X\in\mathcal P\st v(X)>c\}$ that contain them. We call $a$ a \emph{closing point} if $L(a)=R(a)$. For a closing point $a$ let
+\begin{equation}\label{eq:KB}
+ \cK(a)=\text{the closure of }D\cup\{X\in\mathcal P\st v(X)\ge v(a)\}\text{ in }\R^2 ,
+\end{equation}
+and let $\cB(a)$ be the component of $\R^2\setminus\cK(a)$ that contains the points $a+h\n(a)$ for all small $h>0$. This makes sense, because by \eqref{eq:parabola} the connected open set $\{X\in N_a\st h>h_a(\sigma)\}$ does not meet $D\cup\{X\in\mathcal P\st v(X)\ge v(a)\}$.
+
+\smallskip
+\emph{Leaves.} Let $\mathcal P$ be a main piece, and consider the family of all sets $L(a)$ and $R(a)$, where $a$ runs through the counted minima in $\mathcal P$ that are not closing points. Any two members of the family are nested or disjoint, because they are components of superlevel sets of the same function $v|_{\mathcal P}$. The minimal members of the family are called the \emph{leaves} of $\mathcal P$. If the family is empty, $\mathcal P$ itself is the only leaf of $\mathcal P$. The \emph{level} of a leaf $A$ is $c_A=v(a)$ if $A=L(a)$ or $A=R(a)$, and $c_A=0$ if $A=\mathcal P$. In the first case $c_A=\inf_Av$, so $c_A$ depends only on $A$. In all cases $A$ is a component of $\{X\in\mathcal P\st v(X)>c_A\}$, $A$ meets $\partial D$, and different leaves are disjoint.
+
+\begin{lemma}\label{lem:top}
+Let $\mathrm{cl}$ be the number of closing points, and let $\lambda$ be the number of leaves $A$ (of all main pieces) for which $\sup_Av$ is not attained at a point of $A\cap\partial D$. Then
+\begin{equation}\label{eq:top}
+ \frac b2-(M-m)\le-1+\mathrm{cl}+\lambda .
+\end{equation}
+Moreover, if $a\in\mathcal P$ is a closing point, then $\overline{\cB(a)}\cap D=\{a\}$, and $\cB(a)$ meets no piece other than $\mathcal P$. For different closing points $a,a'$ the sets $\cB(a)$, $\cB(a')$ are disjoint.
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: there are at least $\frac b2+1$ main pieces.} This is clear for $b=0$. Let $b\ge2$. Call two arcs equivalent if they lie in the same piece. Neighbours are not equivalent, because they lie in different sets $O_k$. The partition of the cyclically ordered set $\{I_1,\dots,I_b\}$ into classes is non-crossing: $(\R^2\cup\{\infty\})\setminus\inte D$ is homeomorphic to a closed disc, pieces are path connected and different pieces are disjoint, and two disjoint paths in a closed disc cannot join interlaced pairs of boundary points.
+
+We claim that a non-crossing partition of $b\ge2$ cyclically ordered points, in which neighbours are never equivalent, has at least $\frac b2+1$ classes. For $b=2,3$ all points are pairwise inequivalent and the claim holds. Let $b\ge4$, and use induction. If all classes are singletons, there are $b\ge\frac b2+1$ of them. Otherwise choose two equivalent points such that the number of points strictly between them, on one of the two sides, is as small as possible. This number is at least one. A point strictly between them is not equivalent to a point outside, because the partition is non-crossing, and not equivalent to any other point in between or to the two points themselves, by minimality. So there is a class that consists of a single point $i$. Remove $i$. If the two neighbours of $i$ are not equivalent, the remaining $b-1$ points satisfy the hypotheses, and there are at least $\frac{b-1}2+1+1$ classes. If the two neighbours $i-1$ and $i+1$ are equivalent, remove $i+1$ too. The remaining $b-2$ points satisfy the hypotheses, because $i+2$ is not equivalent to $i+1$ and hence not to $i-1$. Exactly one class has disappeared, so there are at least $\frac{b-2}2+1+1=\frac b2+1$ classes.
+
+\emph{Step 2: leaves.} Let $\mathcal P$ be a main piece with $\Lambda$ leaves. We claim that it contains at most $\Lambda-1$ counted minima that are not closing points. For every such minimum $a$ we have $L(a)\cap R(a)=\emptyset$. Choose a leaf contained in $L(a)$ and a leaf contained in $R(a)$, and join them by an edge $e_a$. This defines a graph whose vertices are the leaves of $\mathcal P$. Suppose it contains a cycle (possibly a double edge). Let $e_a$ be the edge of the cycle with the smallest value $v(a)$. For every other edge $e_{a'}$ of the cycle the set $L(a')\cup\{a'\}\cup R(a')$ is connected, contains the two leaves that $e_{a'}$ joins, and lies in $\{X\in\mathcal P\st v(X)\ge v(a')\}\subset\{X\in\mathcal P\st v(X)>v(a)\}$. So the two leaves joined by $e_a$ lie in the same component of the last set, that is, $L(a)=R(a)$. This is a contradiction. So the graph has no cycles, and it has at most $\Lambda-1$ edges.
+
+If $\sup_Av$ is attained at a point $X$ of $A\cap\partial D$ for a leaf $A$ of $\mathcal P$, then $X$ is one of the $M$ counted maxima. To see this, note first that $v(X)>c_*$: either $c_A>c_*$, or $A=\mathcal P$ contains an arc $I_l$. So $X$ is an interior point of an arc $I_{l'}$ (or $b=0$). Since $A$ is relatively open in $\mathcal P$, $X$ is a local maximum of $v|_{\partial D}$, and $\partial_\n v(X)\le0$. By (T2) $\partial_\n v(X)<0$. Leaves are disjoint. So $\mathcal P$ contains at least $\Lambda-\lambda_{\mathcal P}$ counted maxima, where $\lambda_{\mathcal P}$ is the number of leaves of $\mathcal P$ for which the supremum is not attained on $\partial D$. With the number $\mathrm{cl}_{\mathcal P}$ of closing points in $\mathcal P$, the numbers $M_{\mathcal P}$, $m_{\mathcal P}$ of counted maxima and minima in $\mathcal P$ satisfy
+\[
+ m_{\mathcal P}-M_{\mathcal P}\le(\Lambda-1+\mathrm{cl}_{\mathcal P})-(\Lambda-\lambda_{\mathcal P})=-1+\mathrm{cl}_{\mathcal P}+\lambda_{\mathcal P} .
+\]
+All counted extrema lie in main pieces. We add over the main pieces and use Step~1. This gives \eqref{eq:top}.
+
+\emph{Step 3: a Jordan curve through a closing point.} Let $a\in\mathcal P$ be a closing point, $c=v(a)$ and $A_0=L(a)=R(a)$. We construct a Jordan curve $\Gamma\subset A_0\cup\{a\}$ with $\Gamma\cap D=\{a\}$ that coincides near $a$ with the curve $\{h=\frac12h_a(\sigma)\}$. The set $A_0$ is a connected surface with boundary $A_0\cap\partial D$. So $A_0\setminus\partial D$ is connected, and it is open in $\R^2$. Let $\sigma_1\in(0,\sigma_0)$. Join the points with $\sigma=\sigma_1$ and $\sigma=-\sigma_1$ of the curve $\{h=\frac12h_a(\sigma)\}$ by a path in $A_0\setminus\partial D$. This path has a positive distance from $a$. So it does not meet the part $\Gamma_1=\{h=\frac12h_a(\sigma),|\sigma|\le\sigma_2\}$ of the curve for some small $\sigma_2\in(0,\sigma_1)$. The union of the path and of the two arcs $\{h=\frac12h_a(\sigma),\sigma_2\le|\sigma|\le\sigma_1\}$ is path connected. So it contains a simple arc that joins the two end points of $\Gamma_1$, and this arc meets $\Gamma_1$ only at its end points. The union of this arc and $\Gamma_1$ is the Jordan curve $\Gamma$.
+
+Near $a$ the curve $\Gamma$ is smooth and separates $N_a$ locally into two sides. The set $\inte D$ is connected and does not meet $\Gamma$, and near $a$ it is below $\Gamma$. The points $a+h\n(a)$ with small $h>0$ are above $\Gamma$. By the Jordan curve theorem $\inte D$ and these points lie in different components of $\R^2\setminus\Gamma$.
+
+\emph{Step 4: $\overline{\cB(a)}\cap D=\{a\}$.} Clearly $a\in\overline{\cB(a)}$. Since $\Gamma\subset\cK(a)$, the connected set $\cB(a)$ lies in the component of $\R^2\setminus\Gamma$ that contains $a+h\n(a)$ for small $h>0$, and $\inte D$ lies in the other one. So $\overline{\cB(a)}\cap D\subset\Gamma\cap D=\{a\}$.
+
+\emph{Step 5: $\cB(a)$ meets no piece $\mathcal P'\ne\mathcal P$.} The pieces are relatively open and closed in $O\setminus\inte D$. So $\mathcal P'$ does not meet the closure of $\mathcal P$, and $\mathcal P'\cap\cK(a)=\mathcal P'\cap D$. Hence $\mathcal P'\cap\partial\cB(a)\subset D\cap\overline{\cB(a)}=\{a\}$, and since $a\notin\mathcal P'$ this intersection is empty. The set $\mathcal P'$ is connected and contains a point of $\partial D$, which is not in $\cB(a)$. So $\mathcal P'\cap\cB(a)=\emptyset$.
+
+\emph{Step 6: disjointness.} Let $a\in\mathcal P$ and $a'\in\mathcal P'$ be different closing points and suppose that $\cB(a)\cap\cB(a')\ne\emptyset$. If $\mathcal P=\mathcal P'$, we may assume $v(a)>v(a')$ by (T2). Then $\cK(a)\subset\cK(a')$, so $\cB(a')$ does not meet $\cK(a)$. If $\mathcal P\ne\mathcal P'$, then $\cB(a')$ does not meet $\mathcal P$ by Step~5, and it does not meet $D$. Since it is open, it does not meet $\cK(a)$. In both cases the connected set $\cB(a')$ meets $\cB(a)$ and lies in $\R^2\setminus\cK(a)$. So $\cB(a')\subset\cB(a)$ and $a'\in\overline{\cB(a')}\cap D\subset\overline{\cB(a)}\cap D=\{a\}$, a contradiction.
+\end{proof}
+
+\subsection{The number of closing points}\label{ss:closing}
+We return to the solution $u$ in $G=\mu\Omega_1$, $\mu\ge\mu_1$, and to $D=D_s$, $U=U_s$ with \eqref{eq:generic-s}. A \emph{nodal domain} of $u$ is a component of $\{X\in G\st u(X)\ne0\}$.
+
+\begin{lemma}\label{lem:closing}
+Let $\xi\in\R^2$, and let {\rm(T1)} and {\rm(T2)} hold for $O_1,\dots,O_K$, $v$, $c_*$. Suppose that there are different nodal domains $E_1,\dots,E_K$ of $u$ with $O_k\subset E_k$, numbers $\theta_1,\dots,\theta_K\ge1$ and a smooth function $\widetilde u\colon O\to(0,\infty)$ with $v=\widetilde u\,e^{-\xi\cdot X}$ and $-\Delta\widetilde u=\theta_k\widetilde u$ in $O_k$, $1\le k\le K$, such that the following holds.
+\begin{enumerate}
+\item[(T3)] For every $k$ and every $c\ge c_*$ the set $\{X\in O_k\st v(X)\ge c\}$ is relatively closed in $G$.
+\item[(T4)] If $X\in E_k\setminus O_k$ and $\dist(X,D)<7$, then there is a point $X'\in G\setminus E_k$ such that the segment $[X,X']$ lies in $G$ and $v<c_*$ on $[X,X']\cap O$.
+\end{enumerate}
+Let $c_0>0$ be such that every nodal domain of $u$ that is contained in $U$ has area at least $c_0$. Then the number of closing points is at most $|U|/c_0+C\mu\,(1+|\xi|)^{1/2}$.
+\end{lemma}
+
+\begin{proof}
+Let $a$ be a closing point, $a\in\mathcal P\subset O_k\subset E_k$, $c=v(a)>c_*$ and $\cB=\cB(a)$. By (T3), and since $\mathcal P$ is relatively closed in $O_k\setminus\inte D$, the set $\{X\in\mathcal P\st v(X)\ge c\}$ is relatively closed in $G$. So $\cK(a)\cap G=D\cup\{X\in\mathcal P\st v(X)\ge c\}$, and by Lemma~\ref{lem:top}
+\begin{equation}\label{eq:bdryB}
+ \cB\cap D=\emptyset,\qquad\partial\cB\cap G\subset\{X\in\mathcal P\st v(X)\ge c\}\subset E_k .
+\end{equation}
+
+\emph{First case: $\cB\cap G\not\subset E_k$.} Every zero of $u$ is a limit of points where $u>0$ and of points where $u<0$, by the strong maximum principle. So the open set $\cB\cap G$ contains a point of a nodal domain $E'\ne E_k$. By \eqref{eq:bdryB} $E'$ does not meet $\partial\cB$. So $E'\subset\cB\cap G\subset U$, and $|E'|\ge c_0$. The sets $\cB(a)$ are pairwise disjoint. So there are at most $|U|/c_0$ closing points of this kind.
+
+\emph{Second case: $\cB\cap G\subset E_k$.} Let $N_7=\{X\st\dist(X,D)<7\}\subset G$. We claim that
+\begin{equation}\label{eq:claimB}
+ \cB\cap N_7\subset\{X\in\mathcal P\st v(X)<c\} .
+\end{equation}
+Let $X\in\cB\cap N_7$, so $X\in E_k\setminus D$. If $X\notin O_k$, take $X'$ from (T4). By \eqref{eq:bdryB} the segment $[X,X']$ does not meet $\partial\cB$. So $X'\in\cB\cap G\subset E_k$, a contradiction. Hence $X\in O_k\setminus D$, and $X$ belongs to a piece. By Lemma~\ref{lem:top} this piece is $\mathcal P$, and $v(X)<c$ because $X\notin\cK(a)$. This proves \eqref{eq:claimB}. Now define on $N_7$
+\[
+ \phi=1-\frac vc\ \text{ in }\cB\cap N_7,\qquad\phi=0\ \text{ in }N_7\setminus\cB .
+\]
+Then $0<\phi<1$ in $\cB\cap N_7$, and $\phi$ is continuous, because $v=c$ on $\partial\cB\cap N_7$ by \eqref{eq:bdryB} and \eqref{eq:claimB}. From $-\Delta\widetilde u=\theta_k\widetilde u$ we get $\Delta v+2\xi\cdot\nabla v=-(\theta_k+|\xi|^2)v$ in $O_k$. So with $\mathcal L=\Delta+2\xi\cdot\nabla$
+\begin{equation}\label{eq:Lphi}
+ \mathcal L\phi=(\theta_k+|\xi|^2)(1-\phi)\ge(1+|\xi|^2)(1-\phi)>0\qquad\text{in }\cB\cap N_7 .
+\end{equation}
+
+\emph{There is $X_0\in\cB$ with $\dist(X_0,D)<5$ and $\phi(X_0)\ge\frac12$.} Suppose not. Let $Y_0=a+h\n(a)\in\cB$ with $0<h<1$. Then $B(Y_0,4)\subset\{\dist(\cdot,D)<5\}$. Let
+\[
+ \varpi(X)=\varpi_0|X-Y_0|^2,\qquad\varpi_0=\frac{1+|\xi|^2}{8(1+4|\xi|)} .
+\]
+In $\cB\cap B(Y_0,4)$ we have $\mathcal L\varpi\le4\varpi_0(1+4|\xi|)=\frac12(1+|\xi|^2)<\mathcal L\phi$. So the maximum of $\phi-\varpi$ over the closure of $\cB\cap B(Y_0,4)$ is attained on the boundary of this set. On $\partial\cB$ we have $\phi=0\le\varpi$. On $\partial B(Y_0,4)$ we have $\phi\le\frac12$ and
+\[
+ \varpi=16\varpi_0=\frac{2(1+|\xi|^2)}{1+4|\xi|}\ge\frac{\sqrt{17}-1}4>\frac12 .
+\]
+Hence $\phi(Y_0)=\phi(Y_0)-\varpi(Y_0)\le0$. This contradicts $\phi>0$ in $\cB$.
+
+\emph{We have $|\cB\cap B(X_0,1)|\ge c_1(1+|\xi|)^{-1/2}$ with an absolute constant $c_1>0$.} Let $0<\varrho\le1$ and let $g$ be the solution of $\mathcal Lg=0$ in $B(X_0,\varrho)$ with $g=\phi$ on $\partial B(X_0,\varrho)$. Then $g\ge0$, and $\phi\le g$ in $\cB\cap B(X_0,\varrho)$ by \eqref{eq:Lphi} and the maximum principle. The function $e^{\xi\cdot X}g$ satisfies $\Delta(e^{\xi\cdot X}g)=|\xi|^2e^{\xi\cdot X}g$. The mean value formula for this equation gives
+\[
+ \frac12\le\phi(X_0)\le g(X_0)=\int_{\partial B(X_0,\varrho)}\frac{e^{\xi\cdot(X-X_0)}}{2\pi\varrho\,I_0(|\xi|\varrho)}\,\phi\,d\mathcal H^1\le\frac{C(1+|\xi|)^{1/2}}\varrho\,\mathcal H^1\big(\cB\cap\partial B(X_0,\varrho)\big) ,
+\]
+where $I_0$ is the modified Bessel function, and where we used $I_0(z)\ge c\,e^z(1+z)^{-1/2}$ for $z\ge0$ and $\phi\le\ind_{\cB}$. We multiply by $\varrho$ and integrate over $\varrho\in(0,1)$.
+
+The sets $\cB(a)\cap B(X_0(a),1)$ are pairwise disjoint and lie in $\{0<\dist(\cdot,D)<6\}$. By \eqref{eq:tube} there are at most $C\mu(1+|\xi|)^{1/2}$ closing points of the second kind.
+\end{proof}
+
+\section{Dirichlet eigenfunctions}\label{sec:dirichlet}
+
+In this section $\Omega_1$ is a bounded domain and $f\in H^1_0(\Omega_1)$ is a real function, $f\not\equiv0$, with $-\Delta f=\mu^2f$, $\mu>0$. Then $f$ is real analytic in $\Omega_1$. We put $G=\mu\Omega_1$ and $u(X)=f(X/\mu)$, so $-\Delta u=u$ in $G$. For a non-empty bounded open set $O\subset\R^2$ let $\lambda_1(O)$ be the first eigenvalue of the Dirichlet Laplacian, and let $\jz$ be the first positive zero of the Bessel function $J_0$. The Faber--Krahn inequality says that $\lambda_1(O)\ge\pi\jz^2/|O|$.
+
+\needspace{5\baselineskip}
+\subsection{Nodal domains}\label{ss:nodalD}
+We first restrict $f$ to a nodal domain, or to a part of it that is cut off by a closed set.
+
+\begin{lemma}\label{lem:restrict}
+Let $\Sigma\subset\Omega_1$ be relatively closed, let $\beta\colon\R^2\to[0,1]$ be a Lipschitz function with $\beta=0$ on $\Sigma$, and let $O$ be a component of $\{x\in\Omega_1\setminus\Sigma\st f(x)\ne0\}$. Then $\beta f\ind_O$ and $\beta^2f\ind_O$ belong to $H^1_0(O)$, with gradients $\ind_O\nabla(\beta f)$ and $\ind_O\nabla(\beta^2f)$. In particular $f\ind_E\in H^1_0(E)$ for every nodal domain $E$ of $f$.
+\end{lemma}
+
+\begin{proof}
+We may assume that $f>0$ on $O$. Let $\varphi_i\in C_c^\infty(\Omega_1)$, $\varphi_i\to f$ in $H^1$, and $g_i=\min(\varphi_i^+,f^+)$. The lattice operations are continuous in $H^1$, so $g_i\to f^+$ in $H^1(\Omega_1)$. Let $\eps\in(0,1)$. The function $v=(\beta-\eps)^+(g_i-\eps)^+\ind_O$ vanishes outside the set $\supp\varphi_i\cap\{f\ge\eps\}\cap\{\beta\ge\eps\}\cap\overline O$. This is a compact subset of $\Omega_1$. It does not meet $\partial O$, because $\partial O\cap\Omega_1\subset\{f=0\}\cup\Sigma$. So it is a compact subset of $O$. The function $\ind_O$ is locally constant on the open set $\{f>\frac\eps2,\ \beta>\frac\eps2\}\subset\Omega_1\setminus\Sigma$. Hence $v\in H^1_0(O)$ and $\nabla v=\ind_O\nabla\big((\beta-\eps)^+(g_i-\eps)^+\big)$. Let first $i\to\infty$ and then $\eps\to0$. This gives the claim for $\beta f\ind_O$. Multiplication by $\beta$ gives the other one. For the last statement take $\Sigma=\emptyset$ and $\beta=1$.
+\end{proof}
+
+\begin{lemma}\label{lem:nodalD}
+Let $E$ be a nodal domain of $f$.
+\begin{enumerate}
+\item[(i)] We have $\mu^2=\lambda_1(E)$ and $|E|\ge\pi\jz^2/\mu^2$. So $f$ has at most $|\Omega_1|\mu^2/(\pi\jz^2)$ nodal domains.
+\item[(ii)] There are connected open sets $E^{(1)}\subset E^{(2)}\subset\dots$ with smooth boundaries, $\overline{E^{(i)}}\subset E^{(i+1)}$ and $\bigcup_iE^{(i)}=E$. Let $f^{(i)}>0$ be the first Dirichlet eigenfunction of $E^{(i)}$ with $\|f^{(i)}\|_{L^2(E^{(i)})}=\|f\|_{L^2(E)}$, extended by $0$. Then $\lambda_1(E^{(i)})$ decreases to $\mu^2$, and $f^{(i)}\to|f|\ind_E$ in $L^2(\R^2)$ and in $C^\infty$ on compact subsets of $E$.
+\item[(iii)] $\displaystyle\int_{\mu E}\Theta\,dX\ge2\pi^2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) By Lemma~\ref{lem:restrict}, $|f|\ind_E$ is a positive function in $H^1_0(E)$, and $-\Delta|f|=\mu^2|f|$ in $E$. So it is not orthogonal in $L^2(E)$ to the positive first eigenfunction of the connected set $E$. Hence $\mu^2=\lambda_1(E)$. The rest follows from the Faber--Krahn inequality.
+
+(ii) Let $\psi\colon E\to[0,\infty)$ be a smooth proper function, $x_0\in E$, and let $t_1<t_2<\dots$ be regular values of $\psi$ with $\psi(x_0)<t_1$ and $t_i\to\infty$. Let $E^{(i)}$ be the component of $\{\psi<t_i\}$ that contains $x_0$. It is a connected open set with smooth boundary. Its closure is compact, connected and contained in $\{\psi<t_{i+1}\}$, so it lies in $E^{(i+1)}$. Every point of $E$ is joined to $x_0$ by a path in $E$, so $\bigcup_iE^{(i)}=E$. Every function in $C_c^\infty(E)$ belongs to $C_c^\infty(E^{(i)})$ for large $i$. So $\lambda_1(E^{(i)})$ decreases to $\lambda_1(E)=\mu^2$, and $(f^{(i)})$ is a minimizing sequence for the Rayleigh quotient of $E$. It is bounded in $H^1_0(E)$. By Rellich's theorem every weak limit is a non-negative minimizer with the norm $\|f\|_{L^2(E)}$. Since $\lambda_1(E)$ is simple, it is equal to $|f|\ind_E$. So $f^{(i)}\to|f|\ind_E$ in $L^2$. By interior regularity the convergence is in $C^\infty$ on compact subsets of $E$.
+
+(iii) Let $\mu_i=\lambda_1(E^{(i)})^{1/2}$ and $u_i(X)=f^{(i)}(X/\mu_i)$ on $\mu_iE^{(i)}$. Then $-\Delta u_i=u_i$. Let $p_i$, $H_i$, $\Theta_i$ be the functions $p$, $H$, $\Theta$ for $u_i$. For every $\xi\in\R^2$ the function $u_ie^{-\xi\cdot X}$ is positive in $\mu_iE^{(i)}$ and vanishes on the boundary. So it has a maximum in $\mu_iE^{(i)}$. At this point $p_i=\xi$ and $H_i\le0$. So $p_i$ maps the set $\{H_i\le0\}$ onto $\R^2$. On this set $\det H_i\ge0$. By the area formula and \eqref{eq:mass}
+\[
+ \int_{\mu_iE^{(i)}}\Theta_i\,dX=\int_{\R^2}\Psi(\xi)\,\#\{X\in\mu_iE^{(i)}\st p_i(X)=\xi,\ H_i(X)\le0\}\,d\xi\ge2\pi^2 .
+\]
+In the variable $x=X/\mu_i$ this means that
+\[
+ 2\pi^2\le\int_E\Theta^{(i)}(x)\,dx,\qquad\Theta^{(i)}(x)=\mu_i^2\,\ind_{E^{(i)}}(x)\,\Theta_i(\mu_ix)\le\mu_1^2C_1 ,
+\]
+where we used \eqref{eq:F1} for $u_i$. Since $|E|<\infty$, the reverse Fatou lemma gives
+\[
+ 2\pi^2\le\int_E\limsup_{i\to\infty}\Theta^{(i)}(x)\,dx .
+\]
+For $x\in E$ we have $p_i(\mu_ix)\to p(\mu x)$ and $H_i(\mu_ix)\to H(\mu x)$ by (ii). For vectors $p\in\R^2$ and symmetric $2\times2$ matrices $H$ the function $(p,H)\mapsto\Psi(p)(\det H)\ind_{\{H\le0\}}$ is upper semicontinuous, because $\{H\le0\}$ is closed and $\Psi(p)\det H\ge0$ on it. So $\limsup_i\Theta^{(i)}(x)\le\mu^2\Theta(\mu x)$ for $x\in E$. This proves (iii).
+\end{proof}
+
+The function $u$ is itself a Dirichlet eigenfunction of $G$ with eigenvalue $1$. So Lemma~\ref{lem:nodalD} applies to $u$ with $\mu=1$. In particular every nodal domain of $u$ has area at least $\pi\jz^2$.
+
+\subsection{The flux inequality}\label{ss:fluxD}
+Let $\Omega_0$, $\Phi$, $D_s$, $U_s$ and $\cF(s)$ be as in Section~\ref{ss:discs}.
+
+\begin{lemma}\label{lem:fluxD}
+Let $0<s_1<s_2<1$. There are constants $C$ and $\mu_1$ that depend only on $\Omega_1$, $\Phi$, $s_1$, $s_2$, such that for $\mu\ge\mu_1$, for all $f$ as above and for almost every $s\in[s_1,s_2]$
+\[
+ \cF(s)\le\Big(2+\frac4{\jz^2}\Big)|U_s|+C\mu .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\mu_1$ be the constant from Section~\ref{ss:discs}, let $s$ satisfy \eqref{eq:generic-s}, $D=D_s$, $U=U_s$, and let $b$ be the number of zeros of $u$ on $\partial D$. Let $E_1,\dots,E_K$ be the nodal domains of $u$ that meet $\partial D$. Every component of $\partial D\setminus\{u=0\}$ lies in one of them, so $K$ is finite. Neighbouring components lie in different sets $E_k$, because $u$ has different signs on them.
+
+\emph{Approximation.} Let $E_k^{(i)}$ be the domains and $u_k^{(i)}$ the functions that Lemma~\ref{lem:nodalD}~(ii) gives for the nodal domain $E_k$ of $u$, and let $\theta_k^{(i)}=\lambda_1(E_k^{(i)})\ge1$. Let $N_8=\{X\st\dist(X,D)\le8\}$, a compact subset of $G$. We claim that
+\begin{equation}\label{eq:unif}
+ u_k^{(i)}\to|u|\ind_{E_k}\quad\text{uniformly on }N_8\quad(i\to\infty).
+\end{equation}
+The function $u_k^{(i)}$, extended by $0$, satisfies $-\Delta u_k^{(i)}\le\theta_k^{(i)}u_k^{(i)}$ in $\R^2$ in the sense of distributions. So $u_k^{(i)}(X)\cosh\big((\theta_k^{(i)})^{1/2}T\big)$ is subharmonic in $\R^3\ni(X,T)$. The mean value inequality in a ball of radius $r\le1$ and the Cauchy--Schwarz inequality give, for all $i$ with $\theta_k^{(i)}\le2$,
+\[
+ u_k^{(i)}(X_0)\le\frac Cr\,\|u_k^{(i)}\|_{L^2(B(X_0,r))}\qquad(X_0\in\R^2).
+\]
+Let $\eta>0$. The function $|u|\ind_{E_k}$ is continuous on $G$ and vanishes on $G\setminus E_k$. So there is $r\in(0,1)$ such that $B(X_0,r)\subset G$ and $|u|\ind_{E_k}\le\eta$ on $B(X_0,r)$ for all $X_0\in N_8$ with $\dist(X_0,G\setminus E_k)\le r$. For these $X_0$ we get $u_k^{(i)}(X_0)\le\frac Cr\big\|u_k^{(i)}-|u|\ind_{E_k}\big\|_{L^2}+C\eta$, and the first term tends to $0$. The remaining points of $N_8$ lie in a compact subset of $E_k$, where the convergence is uniform. Since $\eta$ is arbitrary, \eqref{eq:unif} follows.
+
+\emph{The hypotheses of Section~\ref{ss:top}.} Let $\xi$ be generic, $v=|u|e^{-\xi\cdot X}\ind_{E_1\cup\dots\cup E_K}$, and
+\[
+ O^{(i)}=\bigcup_{k=1}^KE_k^{(i)},\qquad v_i=u_k^{(i)}e^{-\xi\cdot X}\ \text{ on }E_k^{(i)},\qquad v_i=0\ \text{ outside }O^{(i)} .
+\]
+At the end points of the components of $\partial D\setminus\{u=0\}$ the function $v$ tends to $0$ and $|\partial_\sigma\log v|$ tends to $\infty$. So there is $c_*=c_*(\xi)>0$ with the following properties. All critical points of $v|_{\partial D\setminus\{u=0\}}$ have values larger than $2c_*$. If $b\ge2$, then on each component of $\partial D\setminus\{u=0\}$ the set $\{0<v\le2c_*\}$ consists of two half-open arcs on which $\partial_\sigma v\ne0$. If $b=0$, then $v>2c_*$ on $\partial D$.
+
+We show that $O_k=E_k^{(i)}$, $v_i$ and $c_*$ satisfy (T1)--(T4) if $i\ge i_1(\xi)$. By \eqref{eq:unif} we have $|v_i-v|<\frac{c_*}2$ on $N_8$ for large $i$, so
+\begin{equation}\label{eq:corein}
+ \{X\in\partial D\st v_i(X)\ge c_*\}\subset\{X\in\partial D\st v(X)\ge\tfrac{c_*}2\} .
+\end{equation}
+The set on the right is compact and contained in $E_1\cup\dots\cup E_K$. So $v_i\to v$ in $C^2$ on a neighbourhood of it. On its subset $\{\frac{c_*}2\le v\le2c_*\}$ the derivative $\partial_\sigma v$ is bounded away from $0$, so $\partial_\sigma v_i$ has the same sign as $\partial_\sigma v$ there for large $i$. It follows that the set on the left of \eqref{eq:corein} consists of exactly one closed arc of positive length in each component of $\partial D\setminus\{u=0\}$ if $b\ge2$, and is equal to $\partial D$ if $b=0$. Every $E_k$ contains at least one of these components, and neighbouring components lie in different sets $E_k$. This gives (T1). On the set $\{X\in\partial D\st v(X)\ge2c_*\}$ the function $v|_{\partial D}$ has finitely many critical points. They are non-degenerate, $\partial_\n v\ne0$ at them, and their values are different and larger than $2c_*$. By the $C^2$ convergence $v_i|_{\partial D}$ has, for large $i$, exactly one critical point near each of them and no other critical points in the arcs, of the same type, with the same sign of the normal derivative, and with different values larger than $c_*$. This gives (T2). Moreover the numbers $M$, $m$ for $v_i$ are the numbers $M(\xi)$, $m(\xi)$ of \eqref{eq:S}. Since $v_i$ is continuous and vanishes outside $O^{(i)}$, the sets $\{X\in E_k^{(i)}\st v_i(X)\ge c\}$, $c>0$, are compact. This gives (T3).
+
+(T4): Let $L$ be the maximum of $|\nabla u|$ on $N_8$, and let $\delta\in(0,1)$ be so small that $L\delta\,e^{-\xi\cdot X}<\frac{c_*}2$ for $X\in N_8$. The points $X\in E_k$ with $\dist(X,D)\le7$ and $\dist(X,G\setminus E_k)\ge\delta$ form a compact subset of $E_k$, which is contained in $E_k^{(i)}$ for large $i$. So let $X\in E_k\setminus E_k^{(i)}$, $\dist(X,D)<7$. Then there is a point of $G\setminus E_k$ with distance less than $\delta$ from $X$. The segment from $X$ to this point lies in $N_8$. Let $X'$ be the first point on it that is not in $E_k$. Then $u(X')=0$. So $|u|\le L\delta$ and $v<\frac{c_*}2$ on $[X,X']$, and therefore $v_i<c_*$ on $[X,X']$. This proves (T4).
+
+\emph{Leaves.} Let $A$ be a leaf of a main piece $\mathcal P\subset E_k^{(i)}$ for $v_i$, with level $c_A$. For $c'\in(c_A,\sup_Av_i)$ the set $\{X\in A\st v_i(X)\ge c'\}$ is compact, because $\{X\in\mathcal P\st v_i(X)\ge c'\}$ is compact and $A$ is relatively closed in $\{X\in\mathcal P\st v_i(X)>c_A\}$. So $\sup_Av_i$ is attained at a point $X\in A$. If this does not happen on $\partial D$, then $X$ is an interior local maximum of $v_i$. So $p_i(X)=\xi$ and $H_i(X)\le0$, where now $p_i=\nabla\log u_k^{(i)}$ and $H_i=\nabla^2\log u_k^{(i)}$ on $E_k^{(i)}$. Different leaves are disjoint. So the number $\lambda$ in Lemma~\ref{lem:top} is at most
+\[
+ N_i(\xi)=\#\{X\in O^{(i)}\setminus D\st p_i(X)=\xi,\ H_i(X)\le0\} .
+\]
+
+\emph{Conclusion.} By Lemma~\ref{lem:top} and Lemma~\ref{lem:closing} with $c_0=\pi\jz^2$ we have
+\[
+ S(\xi)-1\le\frac{|U|}{\pi\jz^2}+C\mu(1+|\xi|)^{1/2}+N_i(\xi)\qquad(i\ge i_1(\xi))
+\]
+for every generic $\xi$. So this holds with $\liminf_iN_i(\xi)$ instead of $N_i(\xi)$. On $E_k^{(i)}$ we have $\tr H_i=-\theta_k^{(i)}-|p_i|^2$. So, where $H_i\le0$,
+\[
+ g_0(p_i)\det H_i\le\frac{8}{(1+2|p_i|^2)^2}\cdot\frac{(\theta_k^{(i)}+|p_i|^2)^2}4\le2\,(\theta_k^{(i)})^2 .
+\]
+By Fatou's lemma and the area formula
+\[
+ \int_{\R^2}g_0\,\liminf_iN_i\,d\xi\le\liminf_i\sum_{k=1}^K\int_{E_k^{(i)}\setminus D}g_0(p_i)\,(\det H_i)\,\ind_{\{H_i\le0\}}\,dX\le2|U| .
+\]
+We insert this in Lemma~\ref{lem:flux} and use $\int g_0=4\pi$, $\int g_0(\xi)(1+|\xi|)^{1/2}d\xi<\infty$ and $|\partial D|\le C\mu$. This gives $\cF(s)\le\frac{4\pi|U|}{\pi\jz^2}+2|U|+C\mu$.
+\end{proof}
+
+\needspace{5\baselineskip}
+\subsection{A bound for the growth}\label{ss:growthD}
+The next lemma will give the hypothesis \eqref{eq:H3} of Proposition~\ref{prop:assembly}.
+
+\begin{lemma}\label{lem:growthD}
+Let $K'\subset U'\subset\Omega_1$, where $K'$ is compact, $U'$ is open and $\overline{U'}$ is a compact subset of $\Omega_1$, and let $A_0\ge1$. There are constants $C$ and $\mu_0$ that depend only on $|\Omega_1|$, $K'$, $U'$ and $A_0$ such that the following holds. If $f$ is as above, $\mu\ge\mu_0$ and $|\Delta w|(\mu U')\le A_0\mu^2$, then
+\[
+ \int_{K'}\ell(\mu x)\,dx\le C\mu .
+\]
+\end{lemma}
+
+\begin{proof}
+In this proof $W$ and $w$ are regarded as functions of $x\in\Omega_1$:
+\[
+ W=f^2+2\mu^{-2}|\nabla f|^2,\qquad w=\log W ,
+\]
+and $\nabla$, $\D$, $\Delta$ act in the variable $x$. By \eqref{eq:lapw}, $\Delta w\ge-\mu^2$. The total mass of a Laplacian does not change under dilations of the plane. So the signed measure $\mathfrak m=\Delta w|_{U'}$ satisfies $|\mathfrak m|(U')\le A_0\mu^2$. We write $\log^ka=(\log a)^k$.
+
+\emph{Step 0: reduction.} On $U'$ let $w=q+g$, where $q(x)=\frac1{2\pi}\int\log|x-x'|\,d\mathfrak m(x')$ and $g$ is harmonic. The gradient in \eqref{eq:ell} is $\mu^{-1}\nabla w$ in the present notation. So
+\[
+ \ell\le\log(1+2ty)+2\log(1+|\nabla q|)+2\log(1+|\nabla g|) .
+\]
+By \eqref{eq:lapw}, $2ty\le\mu^{-2}\Delta w+1$ almost everywhere, where only the absolutely continuous part of $\Delta w$ is meant, and the singular part is non-negative. Hence $\int_{K'}\log(1+2ty)\le\int_{K'}2ty\le A_0+|K'|$. Since $\int_{K'}|x-x'|^{-1}dx\le2(\pi|K'|)^{1/2}$ for all $x'$, we have $\int_{K'}|\nabla q|\le CA_0\mu^2$, and Jensen's inequality gives $\int_{K'}\log(1+|\nabla q|)\le C(1+\log\mu)$. So it is enough to show that there is $\mu_0$ with
+\begin{equation}\label{eq:gradg}
+ \max_{K'}|\nabla g|\le e^\mu\qquad\text{for }\mu\ge\mu_0 .
+\end{equation}
+
+Suppose that \eqref{eq:gradg} is false for some $f$ and $\mu\ge\mu_0$. We shall derive a contradiction if $\mu_0$ is large. Let $d_0=\dist(K',\R^2\setminus U')$. In the rest of the proof $c>0$ and $C$ depend only on $A_0$, and \emph{large} means larger than a number that depends only on $A_0$, and on $R$ and $\eps$ where they occur.
+
+\emph{Step 1: a point where $\nabla g$ does not grow fast.} For $0\le s<d_0$ let $a(s)=\max\{|\nabla g(x)|\st\dist(x,K')\le s\}$. So $a(0)>e^\mu$. Let $s_0=0$ and $s_{i+1}=s_i+\log^{-2}a(s_i)$, and stop at the first $i$ with $a(s_{i+1})\le e\,a(s_i)$. Until then $\log a(s_i)\ge\mu+i$. So all $s_i$ that occur are at most $\sum_{l\ge0}(\mu+l)^{-2}\le2/\mu\le d_0/4$, if $\mu_0\ge\max(1,8/d_0)$. Since $a(d_0/4)<\infty$, the process stops. So there are $s\le d_0/4$ and a point $x_0$ such that with
+\[
+ a:=a(s)=|\nabla g(x_0)|,\qquad\delta:=\log^{-2}a
+\]
+we have $B(x_0,\delta)\subset U'$ and $|\nabla g|\le ea$ on $B(x_0,\delta)$. Moreover $a>e^\mu$, so $\mu\le\log a$, and $a$ is large if $\mu_0$ is large. Since $\nabla g$ is harmonic, $|\nabla^2g|\le C_ha/\delta$ on $B(x_0,\delta/2)$ with an absolute constant $C_h$.
+
+\emph{Step 2: near a suitable point $w$ is almost affine.} Let $\varrho=a^{-1}\log^3a$ and $c_2=\min(\frac14,\frac1{20C_h})$. By Fubini's theorem the mean value of $|\mathfrak m|(B(x,a^{-1/2}))$ over $x\in B(x_0,c_2\delta)$ is at most $\frac{\pi a^{-1}|\mathfrak m|(U')}{\pi c_2^2\delta^2}\le Ca^{-1}\log^6a$. So there is $x_1\in B(x_0,c_2\delta)$ with
+\[
+ |\mathfrak m|\big(B(x_1,a^{-1/2})\big)\le Ca^{-1}\log^6a .
+\]
+Let $q=q'+q''$, where $q'$ is the potential of the restriction of $\mathfrak m$ to $B(x_1,a^{-1/2})$. On $B(x_1,\frac12a^{-1/2})$ we have $|\nabla q''|\le Ca^{1/2}\log^2a$ and $|\nabla^2q''|\le Ca\log^2a$. Let $\mathcal A$ be the first order Taylor polynomial of $g+q''$ at $x_1$, and $a_1=|\nabla\mathcal A|$. For large $a$ the following holds.
+\begin{itemize}
+\item $B(x_1,8\varrho)\subset B(x_0,\frac\delta2)\cap B(x_1,\frac12a^{-1/2})$, and $|a_1-a|\le\frac a{20}+Ca^{1/2}\log^2a$. So $0.9\,a\le a_1\le1.1\,a$.
+\item On $B(x_1,8\varrho)$ we have $|g+q''-\mathcal A|\le C\varrho^2a\log^2a=Ca^{-1}\log^8a$.
+\item Let $R\ge1$ and $B(z,R/a_1)\subset B(x_1,8\varrho)$. The mean value of $|q'|$ over $B(z,R/a_1)$ is at most $\frac1{2\pi}|\mathfrak m|(B(x_1,a^{-1/2}))\big(\log\frac{a_1}R+\frac12\big)\le Ca^{-1}\log^7a$. Here we used that the mean value of $\log\frac1{|x-x'|}$ over a disc of radius $r$ is largest if $x'$ is the centre, and then it is $\log\frac1r+\frac12$.
+\end{itemize}
+So, for fixed $R$, the mean value of $|w-\mathcal A|$ over $B(z,R/a_1)$ tends to $0$ as $a\to\infty$, uniformly for $z\in B(x_1,3\varrho)$. We rotate the coordinates such that $\nabla\mathcal A=a_1e_2$, where $e_1,e_2$ is the standard basis. From now on $\D=\partial_1-i\partial_2$ refers to the rotated coordinates.
+
+\emph{Step 3: blow-up.} \emph{Claim.} Let $R\ge1$, $\eps\in(0,\frac13)$, and let $a$ be large. Then for all $z\in B(x_1,3\varrho)$
+\[
+ \Big|\frac{W(z)}{e^{\mathcal A(z)}}-1\Big|\le\eps,\qquad\Big|\frac{2|\D f(z)|^2}{\mu^2W(z)}-1\Big|\le\eps,\qquad\big\|\psi_z-e^{-i\zeta/2}\big\|_{C^1(\{|\zeta|\le R\})}\le\eps ,
+\]
+where $\psi_z(\zeta)=\D f(z+\zeta/a_1)/\D f(z)$, $\zeta=\zeta_1+i\zeta_2$.
+
+Suppose that this is false. Then there are $R$, $\eps$ and a sequence of data (domains, eigenfunctions, points) with the same $A_0$ and with $a\to\infty$, for which one of the three inequalities fails at a point $z$. Put $\widetilde f(\zeta)=e^{-\mathcal A(z)/2}f(z+\zeta/a_1)$ and
+\[
+ \widetilde W(\zeta)=e^{-\mathcal A(z)}W(z+\zeta/a_1)=\widetilde f^{\,2}+2(a_1/\mu)^2|\nabla\widetilde f|^2 .
+\]
+These functions are defined for $|\zeta|\le5a_1\varrho$, and $a_1\varrho\to\infty$.
+\begin{itemize}
+\item By Step~2, $\log\widetilde W\to\zeta_2$ in $L^1_{\mathrm{loc}}(\R^2)$. Also $\Delta\log\widetilde W\ge-(\mu/a_1)^2\to0$, because $\mu\le\log a$. So the sub-mean value inequality for $\log\widetilde W+\frac14(\mu/a_1)^2|\zeta|^2$ shows that $\log\widetilde W$ is locally bounded from above, uniformly along the sequence.
+\item Hence $\widetilde f$ and $F:=\sqrt2(a_1/\mu)(\widetilde f-\widetilde f(0))$ are bounded in $C^1$ on compact sets. We have $-\Delta\widetilde f=(\mu/a_1)^2\widetilde f$ and $-\Delta F=\sqrt2(\mu/a_1)\widetilde f$. By elliptic regularity a subsequence satisfies $F\to F_\infty$ in $C^2_{\mathrm{loc}}(\R^2)$ with a harmonic function $F_\infty$, and $\widetilde f\to c_\infty$ locally uniformly with a constant $c_\infty$, because $\nabla\widetilde f=O(\mu/a_1)$.
+\item So $\widetilde W=\widetilde f^{\,2}+|\nabla F|^2\to c_\infty^2+|\nabla F_\infty|^2$ locally uniformly, and therefore $c_\infty^2+|\nabla F_\infty|^2=e^{\zeta_2}$ on $\R^2$. We let $\zeta_2\to-\infty$ and get $c_\infty=0$.
+\item The function $\D F_\infty$ is entire, and $|\D F_\infty\,e^{i\zeta/2}|=e^{\zeta_2/2}e^{-\zeta_2/2}=1$. So $\D F_\infty=\gamma e^{-i\zeta/2}$ with a constant $\gamma$, $|\gamma|=1$.
+\end{itemize}
+Hence $\widetilde W(0)\to1$, $2|\D f(z)|^2/(\mu^2W(z))=|\nabla F(0)|^2/\widetilde W(0)\to1$ and $\psi_z=\D F/\D F(0)\to e^{-i\zeta/2}$ in $C^1_{\mathrm{loc}}$. This contradicts the choice of the sequence.
+
+\emph{Step 4: a formula for $f$.} From now on $o(1)$ means a quantity that tends to $0$ as $a\to\infty$, uniformly in $z$, at a rate that depends only on $A_0$. By Step~3, $\D f\ne0$ on $B(x_1,3\varrho)$. Let $\vartheta$ be a continuous branch of $\arg(i\D f)$ on this disc. We claim that on $B(x_1,2\varrho)$
+\begin{equation}\label{eq:fcos}
+ f=\frac2{a_1}|\D f|\,\big(\cos\vartheta+o(1)\big),\qquad\partial_1\vartheta=-\frac{a_1}2(1+o(1)),\qquad\partial_2\vartheta=o(a_1) .
+\end{equation}
+Let $z\in B(x_1,2\varrho)$ and $h=3a_1^{-1}\log a_1$, so $h\le\varrho$ for large $a$. Since $\partial_2f=-\Im\D f$,
+\[
+ f(z)=f(z-he_2)-\int_0^h\Im\D f(z-se_2)\,ds .
+\]
+\begin{itemize}
+\item By Step~3, $|f(z-he_2)|\le W(z-he_2)^{1/2}\le2e^{\mathcal A(z)/2}a_1^{-3/2}\le Ca_1^{-1/2}\,|\D f(z)|/a_1$, because $|\D f(z)|\ge c\mu e^{\mathcal A(z)/2}$ and $\mu\ge1$.
+\item For $R/a_1\le s\le h$ Step~3 gives $|\D f(z-se_2)|\le2|\D f(z)|e^{-a_1s/2}$. This part of the integral is at most $4a_1^{-1}e^{-R/2}|\D f(z)|$.
+\item For $0\le s\le R/a_1$ the point $z-se_2$ corresponds to $\zeta=-ia_1s$, and $e^{-i\zeta/2}=e^{-a_1s/2}$. This part of the integral is $\frac2{a_1}(1-e^{-R/2})\Im\D f(z)+O(\eps R|\D f(z)|/a_1)$.
+\end{itemize}
+We choose $R$ large, then $\eps$ small, then $a$ large. This gives $f(z)=\frac2{a_1}\big(-\Im\D f(z)+o(1)|\D f(z)|\big)$, and $-\Im\D f=\Re(i\D f)=|\D f|\cos\vartheta$. For small $\zeta$ we have $\vartheta(z+\zeta/a_1)-\vartheta(z)=\arg\psi_z(\zeta)$, and the gradient of $\arg e^{-i\zeta/2}=-\zeta_1/2$ is $(-\frac12,0)$. So the last estimate of Step~3 gives the derivatives of $\vartheta$.
+
+\emph{Step 5: many curves with alternating signs.} Let $(\tau_1,\tau_2)$ be the coordinates with origin $x_1$. For large $a$ we have on $B(x_1,2\varrho)$, which contains the square $\{|\tau_1|,|\tau_2|\le\varrho\}$,
+\[
+ -0.51\,a_1\le\partial_1\vartheta\le-0.49\,a_1,\qquad|\partial_2\vartheta|\le0.01\,a_1,\qquad\Big|\frac{a_1f}{2|\D f|}-\cos\vartheta\Big|\le0.1 .
+\]
+Let $\Sigma=[-\frac\varrho2,\frac\varrho2]\times\{0\}$. Along $\Sigma$ the function $\vartheta$ decreases by at least $0.49\,a_1\varrho$. So there are points $s_1<\dots<s_n$ on $\Sigma$ at which $\vartheta$ takes $n$ consecutive values in $\pi\Z$, where $n\ge a_1\varrho/7$ for large $a$. The level curve of $\vartheta$ through $s_i$ is a graph $\tau_1=\gamma_i(\tau_2)$ with $|\gamma_i'|\le\frac{0.01}{0.49}<0.03$. It is defined for $0\le\tau_2\le\varrho$, and $|\gamma_i|<\varrho$. The curves
+\[
+ \Gamma_i=\{(\gamma_i(\tau),\tau)\st0<\tau\le\varrho\},\qquad1\le i\le n,
+\]
+are pairwise disjoint. On $\Gamma_i$ the function $f$ has the sign of $\cos\vartheta=\pm1$, and the signs on $\Gamma_i$ and $\Gamma_{i+1}$ are different. So every $\Gamma_i$ lies in one component of the open set $\{x\in\Omega_1\setminus\Sigma\st f(x)\ne0\}$, and $\Gamma_i$, $\Gamma_{i+1}$ lie in different components.
+
+\emph{Step 6: these components do not cross.} Let $O\ne O'$ be components of $\{f\ne0\}\setminus\Sigma$ and $i<j<k<l$. We claim that it is impossible that $\Gamma_i\cup\Gamma_k\subset O$ and $\Gamma_j\cup\Gamma_l\subset O'$. Suppose that this happens. Join a point of $\Gamma_i$ and a point of $\Gamma_k$ by a simple polygonal arc $\mathcal Q\subset O$. It has a positive distance from $\Sigma$. Follow $\Gamma_i$ from $s_i$ to its first point $b_i$ on $\mathcal Q$, then $\mathcal Q$ from $b_i$ to $b_k$, and then $\Gamma_k$ from $b_k$ to $s_k$, where $b_k$ is the first point of $\Gamma_k$ on $\mathcal Q$, counted from $s_k$. This is a simple arc from $s_i$ to $s_k$ that lies in $O$ except for its end points. Together with the segment $[s_i,s_k]$ it is a Jordan curve $\mathcal J\subset O\cup\Sigma$. Near $s_j$ the curve $\mathcal J$ is a horizontal segment. So the points just above $s_j$ and just below $s_j$ lie on different sides of $\mathcal J$. For small $\epsilon>0$ consider the path from $s_j-\epsilon e_2$ horizontally to $s_l-\epsilon e_2$ and then vertically to $s_l+\epsilon e_2$. It does not meet $[s_i,s_k]$, and it does not meet $\mathcal Q$, which has a positive distance from $\Sigma$. It does not meet $\Gamma_i\cup\Gamma_k$ either, because these curves lie in $\{\tau_2>0\}$ and their closures do not contain $s_l$. So $s_l+\epsilon e_2$ and $s_j-\epsilon e_2$ lie on the same side of $\mathcal J$, and $s_j+\epsilon e_2$ lies on the other side. Hence $\Gamma_j$ and $\Gamma_l$, which start at $s_j$ and $s_l$ in the upward direction, contain points on different sides of $\mathcal J$. But both lie in the connected set $O'$, and $O'\cap\mathcal J=\emptyset$. This is a contradiction.
+
+It follows that \emph{at least $\frac{n+1}2$ components of $\{f\ne0\}\setminus\Sigma$ contain a curve $\Gamma_i$}. Indeed, we call $i,j\in\{1,\dots,n\}$ equivalent if $\Gamma_i$ and $\Gamma_j$ lie in the same component. Then $i$ and $i+1$ are never equivalent, and the partition into classes is non-crossing. We show by induction on $n$ that such a partition has at least $\frac{n+1}2$ classes. If all classes are singletons (in particular if $n=1$), this is clear. Otherwise choose equivalent $i<j$ with $j-i$ minimal. Then $j-i\ge2$, and $\{i+1\}$ is a class, because $j-i$ is minimal and the partition is non-crossing. Remove $i+1$, and remove also $i+2$ if it is equivalent to $i$. The remaining $n'\ge n-2$ numbers satisfy the hypotheses, and exactly one class has disappeared. So there are at least $1+\frac{n'+1}2\ge\frac{n+1}2$ classes.
+
+\emph{Step 7: each of these components is large.} Let $O\supset\Gamma_i$ be such a component, $\beta=\min(1,a_1\dist(\cdot,\Sigma))$ and $\varphi=\beta f\ind_O$. By Lemma~\ref{lem:restrict}, $\varphi\in H^1_0(O)$ and $\beta^2f\ind_O$ is a test function for $-\Delta f=\mu^2f$. Since $\nabla f\cdot\nabla(\beta^2f)=|\nabla(\beta f)|^2-f^2|\nabla\beta|^2$, we get
+\[
+ \int|\nabla\varphi|^2=\mu^2\int\varphi^2+\int_Of^2|\nabla\beta|^2 .
+\]
+We have $|\nabla\beta|\le a_1$, and $\nabla\beta=0$ where $\dist(\cdot,\Sigma)>1/a_1$. The rest has area at most $3\varrho/a_1$, and there $f^2\le W\le2e^{\mathcal A}\le2e\cdot e^{\mathcal A(x_1)}$. So the last integral is at most $Ca_1\varrho\,e^{\mathcal A(x_1)}$. On the other hand let $z_i=(\gamma_i(\varrho),\varrho)$ and $B=B(z_i,\frac1{4a_1})\subset B(x_1,2\varrho)$. On $B$ the function $\vartheta$ differs from its value at $z_i$ by at most $0.14$. So $|\cos\vartheta|\ge0.99$ and $|f|\ge0.89\cdot\frac2{a_1}|\D f|>0$ on $B$. Hence $B\subset O$. Moreover $\beta=1$ on $B$, and there $|\D f|^2\ge c\mu^2e^{\mathcal A}$ and $\mathcal A\ge\mathcal A(x_1)+a_1\varrho-\frac14$. So $\int\varphi^2\ge c\mu^2a_1^{-4}e^{\mathcal A(x_1)+a_1\varrho}$. Therefore
+\[
+ \lambda_1(O)\le\frac{\int|\nabla\varphi|^2}{\int\varphi^2}\le\mu^2+C\mu^{-2}a_1^5\,\varrho\,e^{-a_1\varrho}\le2\mu^2
+\]
+for large $a$, because $a_1\varrho\ge0.9\log^3a$. The Faber--Krahn inequality gives $|O|\ge\pi\jz^2/(2\mu^2)$.
+
+\emph{Step 8: the contradiction.} The components of $\{f\ne0\}\setminus\Sigma$ are disjoint subsets of $\Omega_1$. By Steps~6 and 7, $\frac n2\cdot\frac{\pi\jz^2}{2\mu^2}\le|\Omega_1|$. Since $\mu\le\log a$,
+\[
+ 0.9\log^3a\le a_1\varrho\le7n\le C|\Omega_1|\,\mu^2\le C|\Omega_1|\log^2a .
+\]
+So $\mu\le\log a\le C|\Omega_1|$. This is false if $\mu_0$ is large, depending on $|\Omega_1|$, $d_0$ and $A_0$. So \eqref{eq:gradg} holds.
+\end{proof}
+
+\needspace{5\baselineskip}
+\subsection{Proof of the first statement of Theorem~\ref{thm:D}}\label{ss:proofD}
+We begin with connected sets.
+
+\begin{proposition}\label{prop:oneD}
+Let $\Omega_1$ be a bounded domain and $\eps>0$. There are constants $C$ and $\mu_0$ such that every real Dirichlet eigenfunction $f\not\equiv0$ of $\Omega_1$ with an eigenvalue $\mu^2\ge\mu_0^2$ has at most $\big(\frac{|\Omega_1|}{2\pi^2}+\eps\big)\mu^2+C\mu$ nodal domains.
+\end{proposition}
+
+\begin{proof}
+Let $\eps_1>0$. By Lemma~\ref{lem:Omega0} there is a simply connected domain $\Omega_0\subset\Omega_1$ with $|\Omega_1\setminus\Omega_0|\le\eps_1$. Let $\Phi$ be a conformal map of $\Dd$ onto $\Omega_0$, and choose $0<s_1<s_2<s_3<s_4<s_5<1$ with $|\Omega_0\setminus\Phi(\{|\zeta|\le s_1\})|\le\eps_1$. Let $\chi$ be the function of Lemma~\ref{lem:reduction} for $s_1$, $s_2$, and let $\widetilde\chi$ be the function for $s_2$, $s_3$. Then $\widetilde\chi=1$ on $\supp\chi$, and $|\Omega_1\setminus\{\chi=1\}|\le2\eps_1$. The constants $C$ and $\mu_0$ below do not depend on $f$. Let $\mu\ge\mu_0$ and $C_0=2+4\jz^{-2}$. We check the hypotheses of Proposition~\ref{prop:assembly}.
+
+By Lemma~\ref{lem:fluxD}, applied to $[s_1,s_5]$, and Lemma~\ref{lem:reduction},
+\[
+ \int w\,\Delta\chi_\mu\le C_0\int(1-\chi_\mu)+C\mu,\qquad\int w\,\Delta\widetilde\chi_\mu\le C_0\mu^2|\Omega_1|+C\mu\le C\mu^2 .
+\]
+These are \eqref{eq:H1} and \eqref{eq:H2}. By \eqref{eq:lapw}, $|\Delta w|\le\Delta w+2\,dX$. So for almost every $s\in[s_4,s_5]$ Lemma~\ref{lem:fluxD} gives $|\Delta w|(D_{s_4})\le\cF(s)+2|D_s|\le C\mu^2$. We apply Lemma~\ref{lem:growthD} with $K'=\supp\widetilde\chi$ and $U'=\Phi(\{|\zeta|<s_4\})$, and we obtain \eqref{eq:H3}. So Proposition~\ref{prop:assembly} and Lemma~\ref{lem:nodalD}~(iii) show that the number $\nu(f)$ of nodal domains satisfies
+\[
+ 2\pi^2\nu(f)\le\int_{\mu\Omega_1}\Theta\,dX\le\mu^2|\Omega_1|+2\Big(C_1+\frac{4-\pi}4C_0\Big)\eps_1\mu^2+C\mu .
+\]
+The number $C_1$ is absolute, and $\eps_1$ was arbitrary.
+\end{proof}
+
+\begin{proof}[Proof of the first statement of Theorem~\ref{thm:D}]
+Let $\Omega$ be a non-empty bounded open set and $0<\eps<|\Omega|$. There are finitely many components $\Omega_1,\dots,\Omega_M$ of $\Omega$ with total area at least $|\Omega|-\eps$. Let $f\in H^1_0(\Omega)$, $f\not\equiv0$, be a real eigenfunction with eigenvalue $\lambda=\mu^2$. The restriction of $f$ to a component of $\Omega$ is $0$ or a Dirichlet eigenfunction of this component with the same eigenvalue. By Proposition~\ref{prop:oneD} the components $\Omega_1,\dots,\Omega_M$ contain at most
+\[
+ \sum_{m=1}^M\Big(\Big(\frac{|\Omega_m|}{2\pi^2}+\frac\eps M\Big)\lambda+C\sqrt\lambda\Big)\le\Big(\frac{|\Omega|}{2\pi^2}+\eps\Big)\lambda+C\sqrt\lambda
+\]
+nodal domains of $f$, if $\lambda$ is large. By Lemma~\ref{lem:nodalD}~(i) every nodal domain has area at least $\pi\jz^2/\lambda$. So the other components contain at most $\eps\lambda/(\pi\jz^2)$ nodal domains. The constants do not depend on $f$. We divide by $\lambda$ and let first $\lambda\to\infty$ and then $\eps\to0$.
+\end{proof}
+
+\section{Neumann eigenfunctions}\label{sec:neumann}
+
+\subsection{Consequences of the cone condition}\label{ss:cone}
+Let $\beta_0\in(0,\frac\pi2)$ and $\rho_0\in(0,1]$. For $X\in\R^2$ and a unit vector $e$ let
+\[
+ \mathcal C(X,e)=\{X+s\omega\st0<s<\rho_0,\ |\omega|=1,\ \angle(\omega,e)<\beta_0\} .
+\]
+This is an open circular sector of area $\beta_0\rho_0^2$ with vertex $X$. We say that an open set $G'\subset\R^2$ satisfies the \emph{cone condition with $\beta_0,\rho_0$} if for every $X\in G'$ there is a unit vector $e(X)$ with $\mathcal C(X,e(X))\subset G'$. This is the interior cone condition \eqref{eq:cone} of Theorem~\ref{thm:N}; there is no loss in assuming $\rho_0\le1$. Three simple remarks:
+\begin{itemize}
+\item If $G'$ satisfies the cone condition with $\beta_0,\rho_0$, then every dilated set $\tau G'$, $\tau\ge1$, satisfies it with the same $\beta_0,\rho_0$.
+\item Every component of $G'$ satisfies it too, because $\{X\}\cup\mathcal C(X,e(X))$ is connected.
+\item A bounded open set that satisfies it has only finitely many components, because every component has area at least $\beta_0\rho_0^2$.
+\end{itemize}
+
+In this section $\Omega_1$ is a bounded domain that satisfies the cone condition with $\beta_0,\rho_0$, and $f\in H^1(\Omega_1)$ is a real function, $f\not\equiv0$, with
+\begin{equation}\label{eq:weakN}
+ \int_{\Omega_1}\nabla f\cdot\nabla\varphi\,dx=\mu^2\int_{\Omega_1}f\varphi\,dx\qquad\text{for all }\varphi\in H^1(\Omega_1),
+\end{equation}
+where $\mu\ge2$. Then $-\Delta f=\mu^2f$ in $\Omega_1$, and $f$ is real analytic in $\Omega_1$. We put $G=\mu\Omega_1$ and $u(X)=f(X/\mu)$. So $-\Delta u=u$ in $G$, and
+\begin{equation}\label{eq:weakG}
+ \int_G\nabla u\cdot\nabla\varphi\,dX=\int_Gu\varphi\,dX\qquad\text{for all }\varphi\in H^1(G).
+\end{equation}
+The letter $C$ denotes constants that may depend on $\Omega_1$, $\beta_0$, $\rho_0$, on the map $\Phi$ and on radii, but not on $f$ or $\mu$. Nodal domains of $u$ are components of $\{X\in G\st u(X)\ne0\}$.
+
+\begin{lemma}\label{lem:cone}
+\begin{enumerate}
+\item[(i)] $|\{x\in\Omega_1\st\dist(x,\partial\Omega_1)<\delta\}|\le C\delta$ for all $\delta>0$. So $|\{X\in G\st\dist(X,\partial G)<\delta\}|\le C\mu\delta$.
+\item[(ii)] Let $G'$ be a bounded open set that satisfies the cone condition with $\beta_0,\rho_0$. Then $\|\varphi\|_{L^4(G')}\le C_S\|\varphi\|_{H^1(G')}$ for all $\varphi\in H^1(G')$, where $C_S$ depends only on $\beta_0$, $\rho_0$.
+\item[(iii)] For $G'$ as in {\rm(ii)} the embedding $H^1(G')\to L^2(G')$ is compact.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Choose unit vectors $e_1,\dots,e_N$ such that every unit vector has an angle less than $\frac{\beta_0}2$ with one of them. Let $S_k=\{s\omega\st0<s<\rho_0,\angle(\omega,e_k)<\frac{\beta_0}2\}$ and $\Omega^{(k)}=\{x\in\Omega_1\st x+S_k\subset\Omega_1\}$. Then $\Omega_1=\bigcup_k\Omega^{(k)}$. The sets $\Omega^{(k)}$ are Borel sets, because for compact $S\subset S_k$ the set $\{x\in\Omega_1\st x+S\subset\Omega_1\}$ is open, and $S_k$ is a countable union of increasing compact sets. For $x\in\Omega^{(k)}$ and $0<\tau\le\frac{\rho_0}2$ the disc about $x+\tau e_k$ with radius $\tau\sin\frac{\beta_0}2$ lies in $x+S_k$, so
+\[
+ \dist(x+\tau e_k,\partial\Omega_1)\ge\tau\sin\tfrac{\beta_0}2 .
+\]
+Let $T=\{x\in\Omega^{(k)}\st\dist(x,\partial\Omega_1)<\delta\}$. If $x$ and $x+\tau e_k$ belong to $T$ and $0<\tau\le\frac{\rho_0}2$, then $\tau<\delta/\sin\frac{\beta_0}2$. So every segment of length $\frac{\rho_0}2$ parallel to $e_k$ meets $T$ in a set of length at most $\delta/\sin\frac{\beta_0}2$, and every line parallel to $e_k$ meets $T$ in a set of length at most $\big(\frac{2\diam\Omega_1}{\rho_0}+1\big)\delta/\sin\frac{\beta_0}2$. We integrate over the lines and sum over $k$. The second statement follows by scaling.
+
+(ii) By density we may assume that $\varphi\in C^\infty(G')\cap H^1(G')$. For $X\in G'$ and $X+s\omega\in\mathcal C(X,e(X))$ we have $|\varphi(X)|\le|\varphi(X+s\omega)|+\int_0^{\rho_0}|\nabla\varphi(X+\tau\omega)|\,d\tau$. We integrate this over the sector with respect to $s\,ds\,d\omega$ and get
+\[
+ |\varphi(X)|\le\frac1{\beta_0\rho_0^2}\int_{G'\cap B(X,\rho_0)}|\varphi|\,dY+\frac1{2\beta_0}\int_{G'\cap B(X,\rho_0)}\frac{|\nabla\varphi(Y)|}{|X-Y|}\,dY .
+\]
+The functions $\ind_{B(0,\rho_0)}$ and $|\cdot|^{-1}\ind_{B(0,\rho_0)}$ belong to $L^{4/3}(\R^2)$. So Young's inequality with $1+\frac14=\frac12+\frac34$ gives the claim.
+
+(iii) Let $(\varphi_i)$ be bounded in $H^1(G')$. By Rellich's theorem a subsequence converges in $L^2(K)$ for every compact $K\subset G'$. By (ii), $\|\varphi_i\|^2_{L^2(G'\setminus K)}\le|G'\setminus K|^{1/2}\|\varphi_i\|^2_{L^4(G')}\le C|G'\setminus K|^{1/2}$ with $C$ independent of $i$ and $K$. So the subsequence converges in $L^2(G')$.
+\end{proof}
+
+\begin{lemma}\label{lem:localmax}
+Let $G'$ be a bounded open set that satisfies the cone condition with $\beta_0,\rho_0$.
+\begin{enumerate}
+\item[(i)] Let $X_0\in\R^2$, $0<r\le1$, $0\le v\in H^1(G'\cap B(X_0,r))$, and suppose that $\int\nabla v\cdot\nabla\varphi\le r^{-2}\int v\varphi$ for all $0\le\varphi\in H^1(G')$ that vanish outside a disc $B(X_0,r')$ with $r'<r$. Then
+\[
+ \sup_{G'\cap B(X_0,r/2)}v\le\frac{C_M}r\,\|v\|_{L^2(G'\cap B(X_0,r))},
+\]
+where $C_M$ depends only on $\beta_0$, $\rho_0$. (The supremum is the essential supremum if $v$ is not continuous.)
+\item[(ii)] Let $v=|u|\ind_E$ for a nodal domain $E$ of $u$, or $v=|u|$. Then $v\in H^1(G)$ and $\int_G\nabla v\cdot\nabla\varphi\le\int_Gv\varphi$ for all $0\le\varphi\in H^1(G)$. In particular $\sup_G|u|\le C_M\|u\|_{L^2(G)}$.
+\item[(iii)] Every nodal domain $E$ of $u$ has area $|E|\ge c_0:=1/(4C_S^4)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) By a translation and a dilation we may assume that $X_0=0$ and $r=1$. (The dilated set satisfies the cone condition with $\beta_0$, $\rho_0$, because $r\le1$.) Let $\eta\in C_c^\infty(B(0,1);[0,1])$, $k\ge1$, $v_N=\min(v,N)$ and $\varphi=\eta^2v\,v_N^{2k-2}$. This is an admissible test function, and we get
+\[
+ \int\eta^2v_N^{2k-2}\Big(\frac12|\nabla v|^2+(2k-2)|\nabla v_N|^2\Big)\le\int\big(\eta^2+2|\nabla\eta|^2\big)\,v^2v_N^{2k-2} .
+\]
+So the function $g=\eta v\,v_N^{k-1}$ satisfies $\|g\|_{H^1}^2\le16k\int(\eta^2+|\nabla\eta|^2)v^2v_N^{2k-2}$. We apply Lemma~\ref{lem:cone}~(ii) to $g$ and let $N\to\infty$:
+\[
+ \|v\|^{2k}_{L^{4k}(\{\eta=1\})}\le16\,C_S^2\,k\,(1+\sup|\nabla\eta|^2)\,\|v\|^{2k}_{L^{2k}(\{\eta>0\})} .
+\]
+We use this for $k=2^i$, $i=0,1,2,\dots$, with $\eta\in C_c^\infty\big(B(0,\frac12+2^{-i-1});[0,1]\big)$, $\eta=1$ on $B(0,\frac12+2^{-i-2})$ and $|\nabla\eta|\le C2^i$. The product of the constants converges, and (i) follows.
+
+(ii) The function $v$ is continuous in $G$ and locally Lipschitz, because $u=0$ on $\partial E\cap G$. Moreover $|\nabla v|\le|\nabla u|$ almost everywhere. So $v\in H^1(G)$. Let first $\varphi\ge0$ be bounded and let $\delta>0$. We insert the test function $\varphi\min(v/\delta,1)\sgn u$ in \eqref{eq:weakG} and get
+\[
+ \int\min(v/\delta,1)\,\nabla v\cdot\nabla\varphi+\frac1\delta\int_{\{0<v<\delta\}}\varphi|\nabla v|^2=\int\min(v/\delta,1)\,v\varphi .
+\]
+We drop the second integral and let $\delta\to0$. If $\varphi$ is unbounded, use $\min(\varphi,m)\to\varphi$ in $H^1(G)$, $m\to\infty$. The last statement follows from (i) with $r=1$.
+
+(iii) Let $v=|u|\ind_E$ and take $\varphi=v$ in (ii). Then $\|v\|_{H^1}^2\le2\|v\|_{L^2}^2$, and
+\[
+ \|v\|_{L^2}^2\le|E|^{1/2}\|v\|_{L^4}^2\le2C_S^2|E|^{1/2}\|v\|_{L^2}^2.\qedhere
+\]
+\end{proof}
+
+\subsection{The integral of \texorpdfstring{$\Theta$}{Theta} over a nodal domain}\label{ss:countN}
+For $\Xi\ge1$ let $\eps(\Xi)=\int_{\{|\xi|>\Xi\}}\Psi(\xi)\,d\xi$. By \eqref{eq:mass} and since $\Psi>0$ we have $\eps(\Xi)<2\pi^2$, and $\eps(\Xi)\to0$ as $\Xi\to\infty$.
+
+\begin{lemma}\label{lem:countN}
+For every $\Xi\ge1$ there is a constant $C_\Xi$, which does not depend on $f$ and $\mu$, such that all nodal domains $E$ of $u$ with at most $C_\Xi\mu$ exceptions satisfy $\int_E\Theta\,dX\ge2\pi^2-\eps(\Xi)$.
+\end{lemma}
+
+\begin{proof}
+Suppose first that for every $|\xi|\le\Xi$ the supremum of $|u|e^{-\xi\cdot X}$ over $E$ is attained in $E$. At such a point $p=\xi$ and $H\le0$. So the area formula for $p$ gives
+\[
+ \int_E\Theta\,dX=\int_{\R^2}\Psi(\xi)\,\#\{X\in E\st p(X)=\xi,\ H(X)\le0\}\,d\xi\ge\int_{\{|\xi|\le\Xi\}}\Psi(\xi)\,d\xi=2\pi^2-\eps(\Xi) .
+\]
+Suppose now that for some $|\xi|\le\Xi$ the supremum, $M_E$ say, is not attained in $E$. It is finite by Lemma~\ref{lem:localmax}~(ii). Let $X_i\in E$ be points with $|u(X_i)|e^{-\xi\cdot X_i}\to M_E$ and $X_i\to X_*\in\overline E$. If $X_*\in G$, then $|u(X_*)|e^{-\xi\cdot X_*}=M_E>0$, so $X_*\in E$ and the supremum is attained. Hence $X_*\in\partial G$. Choose $i$ with $\dist(X_i,\partial G)<1$ and $|u(X_i)|\ge\frac12M_Ee^{\xi\cdot X_i}$. The function $v=|u|\ind_E$ satisfies $v\le M_Ee^{\Xi}e^{\xi\cdot X_i}$ on $G\cap B(X_i,1)$. By Lemma~\ref{lem:localmax}
+\[
+ \tfrac12M_Ee^{\xi\cdot X_i}\le v(X_i)\le C_M\,M_Ee^\Xi e^{\xi\cdot X_i}\,|E\cap B(X_i,1)|^{1/2} .
+\]
+So $|E\cap B(X_i,1)|\ge(2C_Me^\Xi)^{-2}$. These sets are disjoint for different $E$, and they lie in $\{X\in G\st\dist(X,\partial G)<2\}$. By Lemma~\ref{lem:cone}~(i) this set has area at most $C\mu$.
+\end{proof}
+
+\needspace{5\baselineskip}
+\subsection{A bound for the growth}\label{ss:growthN}
+The next lemma is used twice, in the proof of Lemma~\ref{lem:fluxN} and for the hypothesis \eqref{eq:H3}.
+
+\begin{lemma}\label{lem:growthN}
+Let $K'\subset\Omega_1$ be compact. There are constants $C$, $k_0$, $\mu_0$ that do not depend on $f$ such that for $\mu\ge\mu_0$
+\[
+ |\Delta w|(\mu K')\le C\mu^{k_0},\qquad\int_{K'}\ell(\mu x)\,dx\le C\log\mu .
+\]
+\end{lemma}
+
+\begin{proof}
+Both quantities do not change if $f$ is multiplied by a constant. So we may assume that $\|f\|_{L^2(\Omega_1)}=1$. As in the proof of Lemma~\ref{lem:growthD} we regard $W=f^2+2\mu^{-2}|\nabla f|^2$ and $w=\log W$ as functions of $x\in\Omega_1$. Then $\Delta w\ge-\mu^2$. Let $d(x)=\dist(x,\partial\Omega_1)$.
+
+\emph{(a) A good starting point.} By Lemma~\ref{lem:cone} and since $\|f\|^2_{H^1}=1+\mu^2$,
+\[
+ \int_{\{d<\delta\}}f^2\le|\{d<\delta\}|^{1/2}\|f\|_{L^4}^2\le(C\delta)^{1/2}C_S^2(1+\mu^2)\le\frac12\qquad\text{for }\delta=c_2\mu^{-4},
+\]
+if $c_2>0$ is small. So there is a point $x_1$ with $d_1:=d(x_1)\ge c_2\mu^{-4}$ and $f(x_1)^2\ge\frac1{2|\Omega_1|}$. Hence $w(x_1)\ge-C$.
+
+\emph{(b) An upper bound.} Let $c_3=\frac13\sin\beta_0$, $c_4=\frac12c_2c_3$ and $\Omega^*=\{x\in\Omega_1\st d(x)\ge c_4\mu^{-4}\}$. By Lemma~\ref{lem:localmax}~(ii) $\sup|f|\le C_M\mu$, and interior estimates give $|\nabla f|\le C(d^{-1}+\mu)\sup|f|$. So there is a constant $C$ with $w\le S_0:=C\log\mu$ on $\Omega^*$. Let $h=S_0-w$, with the value $+\infty$ at the singular zeros. Then $h\ge0$ on $\Omega^*$, $\Delta h\le\mu^2$ and $h(x_1)\le C\log\mu$.
+
+\emph{(c) One step.} If $B(y,4s)\subset\Omega^*$, then
+\begin{equation}\label{eq:harnack}
+ \frac1{|B(y,2s)|}\int_{B(y,2s)}h\,dx\le\frac94\Big(\inf_{B(y,s)}h+4\mu^2s^2\Big) .
+\end{equation}
+Indeed, the function $h_1=h+\frac14\mu^2(16s^2-|x-y|^2)$ is non-negative and superharmonic in $B(y,4s)$. For $x\in B(y,s)$ we have $B(y,2s)\subset B(x,3s)\subset B(y,4s)$. So $h_1(x)$ is at least the mean value of $h_1$ over $B(x,3s)$, and this is at least $\frac49$ of the mean value of $h_1$ over $B(y,2s)$.
+
+\emph{(d) From the boundary to the interior.} Suppose that $d_1<\frac{\rho_0}4$. Let $y(\tau)=x_1+\tau e(x_1)$ for $0\le\tau\le\frac{\rho_0}2$. By the cone condition
+\[
+ d(y(\tau))\ge\max(\tau\sin\beta_0,\,d_1-\tau)\ge c_3(\tau+d_1) .
+\]
+Let $s(\tau)=\frac18c_3(\tau+d_1)$. Then $d\ge\frac12c_3(\tau+d_1)\ge c_4\mu^{-4}$ on $B(y(\tau),4s(\tau))$, so this disc lies in $\Omega^*$. Let $\tau_0=0$, $\tau_{k+1}=\tau_k+\frac12s(\tau_k)$, $y_k=y(\tau_k)$, $s_k=s(\tau_k)$ and $i_k=\inf_{B(y_k,s_k)}h$, as long as $\tau_k\le\frac{\rho_0}2$. Since $B(y_k,\frac12s_k)\subset B(y_{k+1},s_{k+1})$, \eqref{eq:harnack} gives
+\[
+ i_{k+1}\le\frac1{|B(y_k,\frac12s_k)|}\int_{B(y_k,\frac12s_k)}h\le16\cdot\frac94\,(i_k+4\mu^2s_k^2)\le36\,i_k+144\,\mu^2 .
+\]
+The number $\tau_k+d_1$ grows in each step by the factor $1+\frac{c_3}{16}$, and it is at least $c_2\mu^{-4}$ for $k=0$. So there is a first $k_1\le C\log\mu$ with $\tau_{k_1}\ge\frac{\rho_0}4$, and $\tau_{k_1}\le\frac{\rho_0}2$. Since $i_0\le h(x_1)\le C\log\mu$, we get $i_{k_1}\le36^{k_1}(C\log\mu+144\mu^2)\le\mu^C$. The point $y_{k_1}$ lies in the compact set $K_1=\{x\in\Omega_1\st d(x)\ge\frac{\rho_0}4\sin\beta_0\}$, and $s_{k_1}\ge\frac{c_3\rho_0}{32}$.
+
+\emph{(e) In the interior.} Let $K''\subset\Omega_1$ be compact and connected with $K'\cup K_1\subset K''$. Let $s_*>0$ be a number with $s_*\le\frac{c_3\rho_0}{32}$ and $8s_*<\dist(K'',\partial\Omega_1)$, and cover $K''$ by finitely many discs $B(z_i,s_*)$ with $z_i\in K''$. For $\mu\ge\mu_0$ we have $B(z_i,4s_*)\subset\Omega^*$. So \eqref{eq:harnack} may be used for $y=z_i$, $s=s_*$. We claim that
+\begin{equation}\label{eq:infh}
+ \inf_{B(z_i,s_*)}h\le C\mu^{k_0}\qquad\text{for all }i,
+\end{equation}
+with some $k_0\ge2$. If $d_1\ge\frac{\rho_0}4$, then $x_1\in K_1$, and for a disc $B(z_i,s_*)$ that contains $x_1$ the infimum is at most $h(x_1)\le C\log\mu$. If $d_1<\frac{\rho_0}4$, let $B(z_i,s_*)$ be a disc that contains $y_{k_1}$. It is contained in $B(y_{k_1},2s_{k_1})$. By \eqref{eq:harnack} the mean value of $h$ over $B(y_{k_1},2s_{k_1})$ is at most $\frac94(i_{k_1}+4\mu^2)$. So the infimum over $B(z_i,s_*)$ is at most $\mu^C$. Now let $B(z_i,s_*)$ and $B(z_j,s_*)$ be two discs of the cover with a common point. Let $q$ be the point of the segment $[z_j,z_i]$ with $|q-z_j|=\min(\frac{s_*}2,|z_i-z_j|)$. Then $B(q,\frac{s_*}2)\subset B(z_j,s_*)\cap B(z_i,2s_*)$, and \eqref{eq:harnack} gives
+\[
+ \inf_{B(z_j,s_*)}h\le\frac1{|B(q,\frac{s_*}2)|}\int_{B(q,\frac{s_*}2)}h\le36\Big(\inf_{B(z_i,s_*)}h+4\mu^2s_*^2\Big) .
+\]
+Since $K''$ is connected, any two discs of the cover are joined by a chain of discs of the cover in which neighbours have a common point. This proves \eqref{eq:infh}.
+
+By \eqref{eq:infh} and \eqref{eq:harnack}, $\int_{B(z_i,2s_*)}h\le C\mu^{k_0}$ for all $i$, so $\int_{K_2}|w|\le C\mu^{k_0}$ with $K_2=\{x\st\dist(x,K'')\le\frac{s_*}2\}$. Let $\zeta\in C_c^\infty(\inte K_2;[0,1])$ be equal to $1$ on an open neighbourhood $U'$ of $K'$. Then
+\[
+ (\Delta w+\mu^2)(U')\le\int\zeta\,d(\Delta w+\mu^2)=\int w\,\Delta\zeta+\mu^2\int\zeta\le C\mu^{k_0} .
+\]
+So $|\Delta w|(U')\le C\mu^{k_0}$. By scaling this is the first claim. On $U'$ write $w=q+g$, where $q$ is the logarithmic potential of $\Delta w|_{U'}$ and $g$ is harmonic. Then $\int_{U'}|q|+\int_{U'}|\nabla q|\le C\mu^{k_0}$, hence $\int_{U'}|g|\le C\mu^{k_0}$ and $|\nabla g|\le C\mu^{k_0}$ on $K'$. So $\int_{K'}|\nabla w|\le C\mu^{k_0}$.
+
+\emph{(f) The bound for $\ell$.} By \eqref{eq:ell}, $\ell\le\log(1+2ty)+2\log(1+|\nabla w|)$, since $\mu\ge1$. By \eqref{eq:lapw}, $\int_{K'}2ty\le|K'|+\mu^{-2}|\Delta w|(K')\le C\mu^{k_0}$. Jensen's inequality for the logarithm gives $\int_{K'}\ell(\mu x)\,dx\le C\log\mu$.
+\end{proof}
+
+\subsection{The flux inequality}\label{ss:fluxN}
+Let $\Omega_0$, $\Phi$, $D_s$, $U_s$ and $\cF(s)$ be as in Section~\ref{ss:discs}, and let $c_0$ be the constant from Lemma~\ref{lem:localmax}~(iii).
+
+\begin{lemma}\label{lem:fluxN}
+Let $0<s_1<s_2<1$. There are constants $C$ and $\mu_0$ that do not depend on $f$ and $s$ such that for $\mu\ge\mu_0$ and for almost every $s\in[s_1,s_2]$
+\[
+ \cF(s)\le\Big(2+\frac{4\pi}{c_0}\Big)|U_s|+C\mu .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $s_4\in(s_2,1)$ be fixed. We use Section~\ref{sec:flux} with $s_4$ instead of $s_2$. Let $\mu$ be so large that $\{X\st\dist(X,D_{s_4})\le8\}$ is a compact subset of $G$, and let $s\in[s_1,s_4)$ satisfy \eqref{eq:generic-s}. Put $D=D_s$, $U=U_s$. Let $\xi$ be generic, $v=|u|e^{-\xi\cdot X}$, and let $E_1,\dots,E_K$ be the nodal domains of $u$ that meet $\partial D$.
+
+\emph{Step 1: the hypotheses of Section~\ref{sec:flux}.} We take $O_k=E_k$. As in the proof of Lemma~\ref{lem:fluxD} there is $c_*>0$ that is smaller than the values of $v$ at all critical points of $v|_{\partial D\setminus\{u=0\}}$ and has the following property. If $b\ge2$, then on each component of $\partial D\setminus\{u=0\}$ the set $\{v\le c_*\}$ consists of two half-open arcs on which $\partial_\sigma v\ne0$. If $b=0$, then $v>c_*$ on $\partial D$. So (T1) and (T2) hold, and $M$, $m$ are the numbers $M(\xi)$, $m(\xi)$ of \eqref{eq:S}. In Lemma~\ref{lem:closing} we take $\widetilde u=|u|$ and $\theta_k=1$. Since $u=0$ on $\partial E_k\cap G$, (T3) holds. The condition (T4) is empty. So by Lemma~\ref{lem:top}, Lemma~\ref{lem:closing} and Lemma~\ref{lem:localmax}~(iii)
+\begin{equation}\label{eq:SN}
+ S(\xi)-1\le\frac{|U|}{c_0}+C\mu(1+|\xi|)^{1/2}+\lambda ,
+\end{equation}
+where $\lambda$ is the number of leaves $A$ for which $M_A:=\sup_Av$ is not attained on $A\cap\partial D$.
+
+\emph{Step 2: the boundary of a leaf.} Let $A$ be a leaf of the main piece $\mathcal P\subset E_k$, with level $c_A$. We claim that $A$ is relatively open in $G\setminus\inte D$ and that $v=c_A$ on the relative boundary of $A$ in $G\setminus\inte D$. The first statement is clear, because $E_k$ is open in $G$, and $\mathcal P$ and $A$ are components of relatively open sets. Let $X\in(G\setminus\inte D)\cap\overline A$, $X\notin A$. Then $v(X)\ge c_A$. If $u(X)=0$, then $v(X)=0$ and hence $c_A=0$. If $u(X)\ne0$, then $X\in E_k$, and $X\in\mathcal P$, because $\mathcal P$ is relatively closed in $E_k\setminus\inte D$. Since $A$ is relatively closed in $\{Y\in\mathcal P\st v(Y)>c_A\}$, we get $v(X)=c_A$.
+
+By Lemma~\ref{lem:localmax}~(ii) the number $M_A$ is finite. Suppose that $M_A$ is not attained in $A$. If $X_i\in A$, $v(X_i)\to M_A$ and $X_i\to X_*$, then $X_*\in\partial G$. Otherwise $v(X_*)=M_A>c_A$, and $X_*\in A$ by the claim.
+
+We divide the $\lambda$ leaves in question into three groups. The first group consists of the leaves $A$ for which $A\setminus\partial D$ contains a point with $p=\xi$ and $H\le0$. Leaves are disjoint. So this group has at most $N(\xi)$ members, where
+\[
+ N(\xi)=\#\{X\in U\st p(X)=\xi,\ H(X)\le0\} .
+\]
+Let $A$ be one of the other leaves. If $M_A$ were attained at a point of $A\setminus\partial D$, this point would be an interior local maximum of $v$, with $p=\xi$ and $H\le0$. So $M_A$ is not attained in $A$. We call $A$ \emph{fat} if $M_A\ge2c_A$, and \emph{thin} if $c_A<M_A<2c_A$. Let $N_{\mathrm{fat}}(\xi)$ and $N_{\mathrm{thin}}(\xi)$ be the numbers of fat and of thin leaves.
+
+\emph{Step 3: $N_{\mathrm{fat}}(\xi)\le C\mu(1+|\xi|)$.} Let $r=\eta_0/(1+|\xi|)$, where $\eta_0\in(0,1]$ is a small number that depends only on $\beta_0$, $\rho_0$. Let $A$ be a fat leaf. By Step~2 there is a point $X_A\in A$ with $\dist(X_A,\partial G)<r$ and $v(X_A)\ge\frac9{10}M_A$. The disc $B=B(X_A,r)$ does not meet $D$. Put
+\[
+ T=M_Ae^{\xi\cdot X_A},\qquad k=c_Ae^{\xi\cdot X_A}\le\tfrac12T .
+\]
+On $B$ we have $e^{-\eta_0}\le e^{\xi\cdot(X-X_A)}\le e^{\eta_0}$. So $|u|\le e^{\eta_0}T$ on $A\cap B$, and by Step~2 $|u|\le e^{\eta_0}k$ on $\partial A\cap G\cap B$. Hence the function $g=(|u|-e^{\eta_0}k)^+\ind_A$ is locally Lipschitz in $G\cap B$, and $|\nabla g|\le|\nabla u|$ almost everywhere. We claim that
+\[
+ \int\nabla g\cdot\nabla\varphi\le e^{\eta_0}T\int\varphi
+\]
+for all $0\le\varphi\in H^1(G)$ that vanish outside a disc $B(X_A,r')$, $r'<r$. For bounded $\varphi$ insert $\varphi\min(g/\delta,1)\sgn u$ in \eqref{eq:weakG}, drop the non-negative term with $\delta^{-1}|\nabla g|^2$ and let $\delta\to0$. For general $\varphi$ use $\min(\varphi,m)$. So the function $g+r^2e^{\eta_0}T$ satisfies the hypotheses of Lemma~\ref{lem:localmax}~(i) with $X_0=X_A$, and we get
+\[
+ g(X_A)\le\frac{C_M}r\,\big\|g+r^2e^{\eta_0}T\big\|_{L^2(G\cap B)}\le C_Me^{\eta_0}T\Big(\frac{|A\cap B|^{1/2}}r+\sqrt\pi\,\eta_0^2\Big) .
+\]
+On the other hand $g(X_A)\ge\frac9{10}T-\frac12e^{\eta_0}T\ge\frac14T$, if $\eta_0$ is small. So, if $\eta_0$ is small, $|A\cap B(X_A,r)|\ge c\,r^2$ with $c>0$ depending only on $\beta_0$, $\rho_0$. These sets are disjoint for different leaves, and they lie in $\{X\in G\st\dist(X,\partial G)<2r\}$. By Lemma~\ref{lem:cone}~(i) this set has area at most $C\mu r$. So $N_{\mathrm{fat}}(\xi)\le C\mu/r$.
+
+\emph{Step 4: thin leaves.} Let $s<s_3\le s_4$. We show that there is a constant $C_5$ such that
+\begin{equation}\label{eq:thin}
+ \int^{\!*}g_0N_{\mathrm{thin}}\,d\xi\le\frac C{(s_3-s)^2}\Big(1+\frac{\cF(s_3)^+}{\mu^2}\Big)\qquad\text{if }\mu(s_3-s)\ge C_5 ,
+\end{equation}
+where $\int^*$ is the upper integral. Let $A$ be a thin leaf. Then $c_A>0$. The connected set $A$ contains points of $\partial D_s$ and points arbitrarily close to $\partial G$. So it meets $\partial D_r$ for all $r\in[s,s_3]$. On the compact set $R=D_{s_3}\setminus\inte D_s$ let $\widetilde v=\log v$ on $A\cap R$ and $\widetilde v=\log c_A$ on $R\setminus A$. By Step~2 this is a continuous function. It is Lipschitz, because $\log v$ has a bounded gradient near the compact set $\overline A\cap R\subset E_k$. So
+\[
+ m_A(r)=\max_{\partial D_r}\widetilde v,\qquad s\le r\le s_3,
+\]
+is a Lipschitz function. The maximum is attained at points of $A$, and $\log c_A<m_A(r)<\log(2c_A)$. The function $m_A$ has no local maximum in the open interval $(s,s_3)$, not even a weak one. Indeed, if $r_0$ were one and $X\in A\cap\partial D_{r_0}$ a point with $\log v(X)=m_A(r_0)$, then $X$ would be a local maximum of $v$, so $p(X)=\xi$ and $H(X)\le0$, and $A$ would belong to the first group. Hence $m_A$ is monotone, or it is first decreasing and then increasing. So
+\[
+ \int_s^{s_3}|m_A'(r)|\,dr\le2\log2 .
+\]
+Let $r\in(s,s_3)$ be a point where $m_A$ is differentiable, and let $X_r=\mu\Phi(re^{i\vartheta})\in A\cap\partial D_r$ be a point with $\log v(X_r)=m_A(r)$. The derivative of $\log v$ at $X_r$ in the direction tangential to $\partial D_r$ vanishes. The function $r'\mapsto\log v(\mu\Phi(r'e^{i\vartheta}))$ is at most $m_A(r')$ near $r'=r$, with equality at $r'=r$. So its derivative at $r$ is $m_A'(r)$. Since $\Phi$ is conformal, this means that
+\[
+ p(X_r)-\xi=a\,\n_r(X_r),\qquad a=\frac{m_A'(r)}{\mu|\Phi'(re^{i\vartheta})|} ,
+\]
+where $\n_r$ is the outer unit normal of $D_r$. By Chebyshev's inequality $|m_A'(r)|\le\frac{4\log2}{s_3-s}$ for all $r\in(s,s_3)$ outside a set of measure at most $\frac{s_3-s}2$. For these $r$ we have $|a|\le a_0:=\frac{C}{\mu(s_3-s)}$, and $a_0\le1$ if $\mu(s_3-s)\ge C_5$. For given $r$, different leaves give different points $X_r$. Let $q_r(\xi)$ be the number of pairs $(X,a)$ with $X\in\partial D_r\setminus\{u=0\}$, $|a|\le a_0$ and $p(X)-a\,\n_r(X)=\xi$. Then
+\begin{equation}\label{eq:thincount}
+ \frac{s_3-s}2\,N_{\mathrm{thin}}(\xi)\le\int_s^{s_3}q_r(\xi)\,dr .
+\end{equation}
+The function $(r,\xi)\mapsto q_r(\xi)$ is measurable, by the area formula for the map $(r,\vartheta,a)\mapsto\big(r,\,p(X)-a\,\n_r(X)\big)$, $X=\mu\Phi(re^{i\vartheta})$.
+Let $\mathbf t_r$, $\varkappa_r$ be the unit tangent and the curvature of $\partial D_r$, so $|\varkappa_r|\le C/\mu$. The map $(\sigma,a)\mapsto p-a\,\n_r$ on $(\partial D_r\setminus\{u=0\})\times[-a_0,a_0]$ has the Jacobian $|\mathbf t_r\cdot H\mathbf t_r-a\varkappa_r|$. For $|a|\le1$ we have $1+2|p|^2\le5(1+2|p-a\n_r|^2)$, so $g_0(p-a\n_r)\le25\,g_0(p)$. The eigenvalues of $\nabla^2u$ are $\frac12(-u\pm|Q|)$, so $|H|\le1+|p|^2+|Q|/|u|$. Since $g_0(p)=8t^2$, $t|p|^2\le\frac12$ and $t^2|Q|/|u|=t^{3/2}y^{1/2}$, where $t=u^2/W$, we get $g_0(p)|H|\le C(1+ty)$. So by the area formula
+\[
+ \int_{\R^2}g_0\,q_r\,d\xi\le Ca_0\int_{\partial D_r}(1+ty)\,d\sigma .
+\]
+We integrate over $r$. Since $dX=\mu|\Phi'|\,dr\,d\sigma$ and $|\Phi'|\ge c>0$ on $\{|\zeta|\le s_4\}$, \eqref{eq:thincount} gives
+\[
+ \int^{\!*}g_0N_{\mathrm{thin}}\,d\xi\le\frac2{s_3-s}\cdot Ca_0\cdot\frac C\mu\int_{D_{s_3}}(1+ty)\,dX .
+\]
+By \eqref{eq:lapw}, $\int_{D_{s_3}}2ty\le\cF(s_3)+|D_{s_3}|$. This proves \eqref{eq:thin}.
+
+\emph{Step 5: conclusion.} By Step~2, $\lambda\le N(\xi)+N_{\mathrm{fat}}(\xi)+N_{\mathrm{thin}}(\xi)$. The area formula and $t(1+|p|^2)=\frac{1+t}2$ give
+\[
+ \int g_0N\,d\xi=\int_Ug_0(p)(\det H)\ind_{\{H\le0\}}\,dX\le\int_U8t^2\,\frac{(1+|p|^2)^2}4\,dX=\int_U\frac{(1+t)^2}2\,dX\le2|U| .
+\]
+Since $\int g_0(\xi)(1+|\xi|)\,d\xi<\infty$ and $\int g_0=4\pi$, we obtain from Lemma~\ref{lem:flux}, \eqref{eq:SN}, Step~3 and \eqref{eq:thin} that
+\begin{equation}\label{eq:boot}
+ \cF(s)\le\Big(2+\frac{4\pi}{c_0}\Big)|U_s|+C\mu+\frac C{(s_3-s)^2}\Big(1+\frac{\cF(s_3)^+}{\mu^2}\Big)
+\end{equation}
+for almost every $s\in[s_1,s_4)$ and every $s_3\in(s,s_4]$ with $\mu(s_3-s)\ge C_5$.
+
+By Lemma~\ref{lem:growthN} with $K'=\Phi(\{|\zeta|\le s_4\})$ we have $\cF(s_4)\le C\mu^{k_0}$. Let $J$ be an integer with $k_0-2J\le2$, and let $s_4=r_0>r_1>\dots>r_J>s_2$ be fixed numbers. We show by induction that $\cF(r_i)\le C\mu^{\max(2,k_0-2i)}$ for $\mu\ge\mu_0$. Suppose that this holds for some $i<J$. By \eqref{eq:boot} with $s_3=r_i$ we get for almost every $s\in(r_{i+1},\frac12(r_i+r_{i+1}))$
+\[
+ \cF(s)\le C\mu^2+C\big(1+\mu^{-2}\cF(r_i)^+\big)\le C\mu^{\max(2,k_0-2i-2)} .
+\]
+The function $\cF(s)+|D_s|$ is non-decreasing, so $\cF(r_{i+1})\le\cF(s)+|D_s|\le C\mu^{\max(2,k_0-2i-2)}$. Therefore $\cF(r_J)\le C\mu^2$. Now \eqref{eq:boot} with $s_3=r_J$ and $s\in[s_1,s_2]$ is the claim, because $r_J-s_2$ is a positive constant.
+\end{proof}
+
+\needspace{5\baselineskip}
+\subsection{Proof of the first statement of Theorem~\ref{thm:N}}\label{ss:proofN}
+Again we begin with connected sets.
+
+\begin{proposition}\label{prop:oneN}
+Let $\Omega_1$ be a bounded domain that satisfies the cone condition, and let $\eps>0$. There are constants $C$ and $\mu_0$ such that every real Neumann eigenfunction $f\not\equiv0$ of $\Omega_1$ with an eigenvalue $\mu^2\ge\mu_0^2$ has at most $\big(\frac{|\Omega_1|}{2\pi^2}+\eps\big)\mu^2+C\mu$ nodal domains.
+\end{proposition}
+
+\begin{proof}
+Let $\eps_1>0$ and $\Xi\ge1$. We choose $\Omega_0$, $\Phi$, $s_1<s_2<s_3$, $\chi$ and $\widetilde\chi$ as in the proof of Proposition~\ref{prop:oneD}. So $\widetilde\chi=1$ on $\supp\chi$ and $|\Omega_1\setminus\{\chi=1\}|\le2\eps_1$. Let $C_0=2+4\pi/c_0$. Lemma~\ref{lem:fluxN}, applied to $[s_1,s_3]$, and Lemma~\ref{lem:reduction} give
+\[
+ \int w\,\Delta\chi_\mu\le C_0\int(1-\chi_\mu)+C\mu,\qquad\int w\,\Delta\widetilde\chi_\mu\le C\mu^2\qquad(\mu\ge\mu_0).
+\]
+Lemma~\ref{lem:growthN} with $K'=\supp\widetilde\chi$ gives \eqref{eq:H3}. So Proposition~\ref{prop:assembly} and Lemma~\ref{lem:countN} show that the number $\nu(f)$ of nodal domains satisfies
+\[
+ \big(2\pi^2-\eps(\Xi)\big)\big(\nu(f)-C_\Xi\mu\big)\le\int_{\mu\Omega_1}\Theta\,dX\le\mu^2|\Omega_1|+2\Big(C_1+\frac{4-\pi}4C_0\Big)\eps_1\mu^2+C\mu .
+\]
+The numbers $C_1$, $C_0$ do not depend on $\eps_1$ and $\Xi$. We choose first $\Xi$ large and then $\eps_1$ small.
+\end{proof}
+
+\begin{proof}[Proof of the first statement of Theorem~\ref{thm:N}]
+Let $\Omega$ satisfy the hypotheses of the theorem. It has finitely many components $\Omega_1,\dots,\Omega_M$, and each of them satisfies the cone condition with the same constants. Let $f\in H^1(\Omega)$, $f\not\equiv0$, be a real Neumann eigenfunction with eigenvalue $\lambda=\mu^2>0$. Functions in $H^1(\Omega_m)$, extended by $0$, belong to $H^1(\Omega)$. So the restriction of $f$ to $\Omega_m$ is $0$ or a Neumann eigenfunction of $\Omega_m$ with eigenvalue $\lambda$. We apply Proposition~\ref{prop:oneN} with $\eps/M$ to each $\Omega_m$ and add. For large $\lambda$ this gives $\nu(f)\le\big(\frac{|\Omega|}{2\pi^2}+\eps\big)\lambda+C\sqrt\lambda$ with constants that do not depend on $f$. Divide by $\lambda$, let $\lambda\to\infty$ and then $\eps\to0$.
+\end{proof}
+
+\section{Orthonormal bases, and sharpness}\label{sec:count}
+
+\subsection{From eigenvalues to indices}\label{ss:index}
+Let $\Omega$ be a non-empty bounded open set, and let $N_{\mathrm D}(\lambda)$ be the number of Dirichlet eigenvalues of $\Omega$ that are smaller than $\lambda$, counted with multiplicity. If $\Omega$ satisfies the cone condition, let $N_{\mathrm N}(\lambda)$ be the same number for the Neumann Laplacian. We need only a lower bound, which is the easy half of Weyl's law.
+
+\begin{lemma}\label{lem:weyl}
+Let $0<\eps<|\Omega|$. There is a constant $C$ with $N_{\mathrm D}(\lambda)\ge\frac{|\Omega|-\eps}{4\pi}\lambda-C\sqrt\lambda$ for all $\lambda>0$. If $\Omega$ satisfies the cone condition, then $N_{\mathrm N}(\lambda)\ge N_{\mathrm D}(\lambda)$.
+\end{lemma}
+
+\begin{proof}
+By the min-max principle $N_{\mathrm D}(\lambda)$ and $N_{\mathrm N}(\lambda)$ are the largest dimensions of subspaces $L$ of $H^1_0(\Omega)$ and of $H^1(\Omega)$, respectively, with $\int|\nabla\varphi|^2<\lambda\int\varphi^2$ for all $0\ne\varphi\in L$. This gives the last statement. Let $Q_1,\dots,Q_n\subset\Omega$ be disjoint open squares with total area at least $|\Omega|-\eps$. Since the direct sum of the spaces $H^1_0(Q_i)$ is contained in $H^1_0(\Omega)$, $N_{\mathrm D}(\lambda)$ is at least the sum of the corresponding numbers for the squares $Q_i$. The Dirichlet eigenvalues of a square of side $a$ are the numbers $\pi^2(m^2+n^2)/a^2$, $m,n\ge1$. The number of pairs $m,n\ge1$ with $m^2+n^2<R^2$ is at least the area of $\{x_1,x_2\ge1,\ x_1^2+x_2^2<R^2\}$, which is at least $\frac\pi4R^2-2R$. With $R=a\sqrt\lambda/\pi$ this is $\frac{a^2\lambda}{4\pi}-\frac{2a\sqrt\lambda}\pi$.
+\end{proof}
+
+\begin{proof}[Proof of the second statements of Theorems~\ref{thm:D} and~\ref{thm:N}]
+Let $(u_k)$ be an orthonormal basis of $L^2(\Omega)$ that consists of real eigenfunctions, numbered such that the eigenvalues satisfy $\lambda_1\le\lambda_2\le\dots$. The eigenvalues smaller than $\lambda_k$ have indices smaller than $k$. So $k\ge1+N(\lambda_k)$ with $N=N_{\mathrm D}$ or $N=N_{\mathrm N}$, and by Lemma~\ref{lem:weyl} $k\ge\frac{|\Omega|-\eps}{4\pi}\lambda_k-C\sqrt{\lambda_k}$. Since $\lambda_k\to\infty$, the first statement of the theorem gives
+\[
+ \limsup_{k\to\infty}\frac{\nu(u_k)}k\le\frac{4\pi}{|\Omega|-\eps}\,\limsup_{k\to\infty}\frac{\nu(u_k)}{\lambda_k}\le\frac{4\pi}{|\Omega|-\eps}\cdot\frac{|\Omega|}{2\pi^2} .
+\]
+We let $\eps\to0$.
+\end{proof}
+
+The first statements of the theorems hold for all functions in the eigenspaces. So the choice of the basis in the eigenspaces, and the numbering inside them, play no role.
+
+\needspace{5\baselineskip}
+\subsection{Sharpness}\label{ss:sharp}
+The constant $\frac2\pi$ is attained on squares and on rectangles.
+
+\begin{proposition}\label{prop:sharp}
+{\rm(i)} Let $\Omega=(0,\pi)^2$. For every orthonormal basis $(u_k)$ of $L^2(\Omega)$ that consists of real Dirichlet eigenfunctions, and also for every such basis of real Neumann eigenfunctions, numbered as above, $\limsup_k\nu(u_k)/k=\frac2\pi$. In both cases there is equality in the first statement of the theorem.
+
+{\rm(ii)} Let $\Omega=(0,a)\times(0,b)$. For the basis of the functions $c_{mn}\sin\frac{m\pi x_1}a\sin\frac{n\pi x_2}b$, $m,n\ge1$ (Dirichlet), and for the basis of the functions $c_{mn}\cos\frac{m\pi x_1}a\cos\frac{n\pi x_2}b$, $m,n\ge0$ (Neumann), $\limsup_k\nu(u_k)/k=\frac2\pi$.
+\end{proposition}
+
+\begin{proof}
+(i) Let $q$ be a prime with $q\equiv3\pmod4$. If $2q^2=m^2+n^2$ with integers $m,n\ge0$, then $q$ divides $m$ and $n$, because $-1$ is not a square modulo $q$. So $m=n=q$. The Dirichlet eigenvalues of $\Omega$ are the numbers $m^2+n^2$ with $m,n\ge1$, and the Neumann eigenvalues are the numbers $m^2+n^2$ with $m,n\ge0$. So $2q^2$ is a simple eigenvalue in both cases. The eigenfunction is a multiple of $\sin qx_1\sin qx_2$, with $q^2$ nodal domains, or of $\cos qx_1\cos qx_2$, with $(q+1)^2$ nodal domains. Its index $k$ is the number of eigenvalues that are at most $2q^2$. This is the number of lattice points in a quarter of a disc of radius $\sqrt2\,q$, so $k=\frac\pi2q^2+O(q)$. There are infinitely many such primes. So $\limsup_k\nu(u_k)/k\ge\frac2\pi$ and $\limsup_\lambda\sup_f\nu(f)/\lambda\ge\frac12=|\Omega|/(2\pi^2)$. The theorems give the opposite inequalities.
+
+(ii) The function with the indices $m,n$ has $mn$ nodal domains in the first case and $(m+1)(n+1)$ in the second. Its index is at most the number of eigenvalues that are at most $\lambda=\pi^2(\frac{m^2}{a^2}+\frac{n^2}{b^2})$. This is a number of lattice points in a quarter of an ellipse, and it is $\frac{ab}{4\pi}\lambda+O(\sqrt\lambda)$. Let $m,n\to\infty$ with $\frac mn\to\frac ab$. Then $\frac{ab}{4\pi}\lambda=\frac\pi4\big(\frac{bm}{an}+\frac{an}{bm}\big)mn=\frac\pi2mn(1+o(1))$. So the limsup is at least $\frac2\pi$. The theorems give the opposite inequality.
+\end{proof}
+
+That the constant $\frac2\pi$ is attained for rectangles is well known; see \cite[Remark~2.5]{Pol} and, for rectangles with irrational $a^2/b^2$, \cite[Proposition~5.1]{HH}, \cite[Proposition~2.21]{BNH} and \cite[Proposition~1.2]{Bob}. The functions $f=\cos mx_1\cos mx_2$ on $(0,\pi)^2$, with $\lambda=2m^2$, also show that in the Neumann case an error term of the order $\sqrt\lambda$ is needed in a bound of $\nu(f)$ by $\frac{|\Omega|}{2\pi^2}\lambda$: here $\nu(f)-\frac{|\Omega|}{2\pi^2}\lambda=(m+1)^2-m^2=2m+1$.
+
+\appendix
+\section{Proof of Proposition~\ref{prop:jin}, following Jin}\label{app:jin}
+
+This appendix proves Proposition~\ref{prop:jin}. The scalar functions, the fields, the divergence formula, the cancellations and the sign certificate are those of \cite[Lemma~2.1, (2.8), (2.9), Section~3 and Appendix~A]{Jin}. We derived every step again. Small deviations from \cite{Jin} are the proof of the differential equation \eqref{A:ode} (with an explicit primitive, in place of a closed formula for $m$ that comes from partial fractions), the explicit integral formulas for $\alpha$ and $\eta$, and the bound \eqref{A:F2}, which is not stated in \cite{Jin}. Two steps are done by a computer in exact arithmetic: the eight identities \eqref{A:cancel}, \eqref{A:res} between rational functions, and the finite certificate in the proof of Lemma~\ref{lem:sign}. Section~\ref{A:comp} says exactly what the programs do.
+
+As in Section~\ref{sec:local}, $x$ denotes the function $u/\sqrt W$ and not a point. We use the notation of that section: $\D=\partial_1-i\partial_2$, a vector $(v_1,v_2)$ is identified with $v_1-iv_2$, and
+\[
+ P=\D u,\quad Q=\D^2u,\quad W=u^2+2|P|^2,\quad Z=W+|Q|^2,\quad t=x^2=\frac{u^2}W,\quad y=\frac{|Q|^2}W .
+\]
+We also put $R=\D^3u$, $L=\D Z$ and, on $\{W>0\}$,
+\[
+ \omega=\frac{\Re(Q\overline P^2)-u|Q|^2}{W^{3/2}},\qquad d=\frac{1-t}2=\frac{|P|^2}W,\qquad q=1+t,\qquad r=1+y=\frac ZW,\qquad \sigma=4-\pi .
+\]
+From $|P|^2/W=d$ and $|Q|^2/W=y$ we get $|\omega|\le d\sqrt y+|x|y$. Since $d\le\frac12$ and $2\sqrt y\le r$,
+\begin{equation}\label{A:om}
+ |\omega|\le d\sqrt y+|x|y\le 2r .
+\end{equation}
+In this notation $\Re(\overline{V_1}V_2)$ is the scalar product of two vectors, $\dive V=\Re(\Db V)$, $\Delta=\Db\D$ and $\dive(gV)=g\dive V+\Re(\overline{\D g}\,V)$ for real functions $g$. From $-\Delta u=u$ we get
+\begin{equation}\label{A:db}
+ \Db P=-u,\qquad \Db Q=-P,\qquad \Db R=-Q,\qquad \D\overline P=-u,\qquad \D\overline Q=-\overline P,\qquad \Db\,\overline P=\overline Q .
+\end{equation}
+
+\subsection{The scalar functions}\label{A:scalar}
+Let $\kappa=\frac2{25}$. For $0\le t\le1$ put, with $l=s^2$ and $\rho(l)=\dfrac{l(1-l)}{(1+l)^2}\ge0$,
+\begin{align}
+ z(t)&=\int_0^1\frac{4\rho(l)(1+t)}{1+lt}\,ds,\qquad
+ \alpha(t)=\int_0^1\frac{8\rho(l)\,\big(3+t-l(1-t)\big)}{(1+l)(1+lt)}\,ds, \label{A:zal}\\
+ \eta(t)&=\int_0^1\frac{4\rho(l)(5+l)(1-l)}{(1+l)(1+lt)}\,ds,\qquad m=qz,\qquad \beta=2-z . \notag
+\end{align}
+These functions are smooth on $[0,1]$. The two identities
+\begin{align*}
+ 4(1+lt)-(1+t)^2(1+l)&=(1-t)\big(3+t-l(1-t)\big),\\
+ 2\big(3+t-l(1-t)\big)+3(1+t)(1+l)-(9+l)(1+lt)&=t(5+l)(1-l)
+\end{align*}
+and the values \eqref{A:values} below show that
+\begin{equation}\label{A:rel}
+ \sigma=m+\frac{1-t}2\,\alpha=qz+d\alpha ,\qquad t\,\eta=\alpha+3z-2 .
+\end{equation}
+Indeed, by the first identity $m(1)-m(t)=\int_0^14\rho\big(\frac4{1+l}-\frac{(1+t)^2}{1+lt}\big)ds=\frac{1-t}2\alpha(t)$, and $m(1)=\sigma$. By the second one $\alpha(t)+3z(t)-\alpha(0)-3z(0)=t\,\eta(t)$, since the integrand of $\alpha(0)+3z(0)$ is $4\rho\,\frac{2(3-l)+3(1+l)}{1+l}=4\rho\,\frac{9+l}{1+l}$, and $\alpha(0)+3z(0)=2$.
+
+\begin{lemma}\label{lem:ode}
+On $[0,1]$,
+\begin{equation}\label{A:ode}
+ 2t\,z'=2-\alpha-\frac{(3-t)z}q ,\qquad d\,\alpha'=\frac\alpha2-z-q\,z' .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The second formula is the derivative of $\sigma=qz+d\alpha$. For the first one put
+\[
+ \Pi(s)=\frac{4s^3\big(3+t-(1-t)s^2\big)}{(1+s^2)^2(1+ts^2)},\qquad \Pi(0)=0,\quad \Pi(1)=2 .
+\]
+We show that
+\begin{equation}\label{A:Pi}
+ \Pi'(s)=4\rho(l)\Big\{\frac{2t(1-l)}{(1+lt)^2}+\frac{2\big(3+t-l(1-t)\big)}{(1+l)(1+lt)}+\frac{3-t}{1+lt}\Big\},\qquad l=s^2 .
+\end{equation}
+Since $z'=\int_0^1\frac{4\rho(l)(1-l)}{(1+lt)^2}ds$, integration of \eqref{A:Pi} over $[0,1]$ gives $2=2tz'+\alpha+\frac{(3-t)z}q$, which is the first formula. To prove \eqref{A:Pi}, write $e=1-t$ and $S=3+t-le$. Logarithmic differentiation gives
+\[
+ \Pi'(s)=\frac{4l}{(1+l)^3(1+lt)^2}\,\Big(S\,\big(3-l+lt-3l^2t\big)-2le(1+l)(1+lt)\Big),
+\]
+because $3(1+l)(1+lt)-4l(1+lt)-2lt(1+l)=3-l+lt-3l^2t$. The large bracket is
+\[
+ 9+3t-l(1-t)(8+t)-l^2(1+11t)+l^3t(1-t).
+\]
+The right side of \eqref{A:Pi} is $\frac{4l}{(1+l)^3(1+lt)^2}$ times
+\begin{align*}
+ (1-l)&\big\{2t(1-l^2)+2S(1+lt)+(3-t)(1+l)(1+lt)\big\}\\
+ &=(1-l)\big\{9+3t+l(1+10t+t^2)-l^2t(1-t)\big\} ,
+\end{align*}
+and this is the same polynomial.
+\end{proof}
+
+\textit{Values.} From $\rho=-1+\frac3{1+l}-\frac2{(1+l)^2}$ and
+\[
+ \int_0^1\frac{ds}{1+s^2}=\frac\pi4,\quad \int_0^1\frac{ds}{(1+s^2)^2}=\frac\pi8+\frac14,\quad \int_0^1\frac{ds}{(1+s^2)^3}=\frac{3\pi}{32}+\frac14,\quad \int_0^1\frac{ds}{(1+s^2)^4}=\frac{5\pi}{64}+\frac{11}{48}
+\]
+one gets
+\begin{equation}\label{A:values}
+\begin{array}{c|ccc}
+ f&f(0)&f(1)&f'(0)\\ \hline
+ z&2\pi-6&\sigma/2&6\pi-\frac{56}3\\[2pt]
+ \alpha&20-6\pi&\frac43&\frac{208}3-22\pi\\[2pt]
+ \eta&\frac{40}3-4\pi&\frac{16}3-\frac{3\pi}2&\frac{376}5-24\pi
+\end{array}
+\end{equation}
+In particular $m(1)=2z(1)=\sigma$, $\alpha(0)+3z(0)=2$ and $-1<\eta'(0)<0$.
+
+\textit{Monotonicity and convexity.} Differentiation under the integral gives
+\[
+ z'=\int_0^1\frac{4\rho(1-l)}{(1+lt)^2}ds,\qquad \alpha'=\int_0^1\frac{8\rho(1-l)^2}{(1+l)(1+lt)^2}ds,\qquad \eta'=-\int_0^1\frac{4\rho\, l(5+l)(1-l)}{(1+l)(1+lt)^2}ds .
+\]
+So $z,\alpha$ are increasing and concave, and $\eta$ is decreasing and convex. Hence, for $0\le t\le1$,
+\begin{align}
+ f(0)+t\big(f(1)-f(0)\big)&\le f(t)\le\min\big(f(1),f(0)+tf'(0)\big)\qquad(f=z,\alpha),\label{A:encl}\\
+ \max\big(\eta(1),\eta(0)-t\big)&\le\eta(t)\le\eta(0). \notag
+\end{align}
+
+\textit{The functions $j$ and $k$.} Put $v=6t^2-2t-1$ and
+\begin{equation}\label{A:j}
+ j=j_0+\kappa v,\qquad j_0=2+\alpha+\frac{(1-3t)z}q ,\qquad k(t)=\frac1{1-t}\int_t^1j .
+\end{equation}
+By the first formula of \eqref{A:ode}, $j_0=4-2(tz)'$. Since $\int_t^1v=t(1-t)(1+2t)$ and $2z(1)=\sigma=qz+d\alpha$,
+\begin{equation}\label{A:k}
+ \int_0^1j=4-2z(1)=\pi,\qquad k(t)=4-\frac{\sigma-2tz}{1-t}+\kappa(2t^2+t)=4-\frac\alpha2-z+\kappa(2t^2+t).
+\end{equation}
+So $k$ is smooth on $[0,1]$, and $k(0)=\pi$. The inequality $j>0$ is part of Lemma~\ref{lem:sign}.
+
+\subsection{The two fields}\label{A:fields}
+Define the functions of $(x,y)\in[-1,1]\times[0,\infty)$, with $t=x^2$,
+\begin{align}
+ a&=x\Big(1+\big(1-\tfrac\alpha2\big)\frac yr\Big)+\kappa\,\frac{xyq\big((4t+2)y+3t-3\big)}{4r^2},\label{A:a}\\
+ b&=3+\big(1-\tfrac\alpha2-z\big)\frac yr+\kappa\,\frac{y\big((8t^2+4t)y+11t^2+6t-1\big)}{4r^2},\label{A:b}\\
+ A&=-\frac{\alpha+\beta y}{r^2}-\kappa\,\frac{(2t^2-t-1)y^2-(t^2+9t+6)y+3-3t^2}{2r^3},\label{A:A}\\
+ B&=-\frac{x\eta}{r^2}+\kappa\,\frac{x\big((7t+1)y+15t+9\big)}{2r^3},\label{A:B}\\
+ h&=\sigma-\frac mr+\kappa\Big(\frac{q^3}{r^2}-\frac{q(q^2+12t)}{4r}\Big),\label{A:h}
+\end{align}
+and on $\{W>0\}$ the two vector fields
+\begin{align}
+ J&=(a+A\omega)\frac P{\sqrt W}+(b+B\omega)\frac{Q\overline P}W+h\,\frac L{4Z},\label{A:J}\\
+ K&=-k(t)\,\frac{uP+Q\overline P}W .\label{A:K}
+\end{align}
+They are smooth on $\{W>0\}$, because $r\ge1$ and $x$, $y$, $\omega$ are smooth there. We will show
+\begin{align}
+ 1+\dive J&\ge\frac{j(t)\,\omega^2}{1+y}\qquad\text{on }\{W>0\},\label{A:J1}\\
+ \dive K&=j(t)\big(t(1+y)+2x\omega\big)\qquad\text{on }\{W>0\},\label{A:J2}\\
+ 4t^2\det H&=t(1+y)+2x\omega\qquad\text{on }\{u\ne0\},\label{A:J3}
+\end{align}
+where $H=\nabla^2\log|u|$.
+
+\subsection{Proof of \texorpdfstring{\eqref{A:J2} and \eqref{A:J3}}{the formulas for K and H}}\label{A:K-field}
+Let $u\ne0$, $g=\log|u|$ and $p=\D g=P/u$. Then $\tr H=\Delta g=-1-|p|^2$ and $\D^2g=Q/u-p^2$. Since $\D^2g=g_{11}-g_{22}-2ig_{12}$, we have $|\D^2g|^2=(\tr H)^2-4\det H$. Now $|p|^2=\frac{1-t}{2t}$, $|Q/u|^2=y/t$ and
+\[
+ \Re\Big(\frac Qu\,\overline p^2\Big)=\frac{\Re(Q\overline P^2)}{u^3}=\frac{W^{3/2}\omega+u|Q|^2}{u^3}=\frac\omega{x^3}+\frac yt .
+\]
+Therefore
+\[
+ 4\det H=(1+|p|^2)^2-\frac yt+\frac{2\omega}{x^3}+\frac{2y}t-|p|^4=1+2|p|^2+\frac yt+\frac{2\omega}{x^3}=\frac{1+y}t+\frac{2\omega}{x^3},
+\]
+which is \eqref{A:J3}.
+
+Checking components one finds $2Hp=(\tr H)p+(\D^2g)\overline p$. So for $\cof H=(\tr H)I-H$
+\[
+ 2(\cof H)p=(\tr H)p-(\D^2g)\overline p=-p-\frac Qu\,\overline p=-\frac{uP+Q\overline P}{u^2},
+\]
+and hence $K=2t\,k(t)(\cof H)p$. Let $s=|p|^2$. Then $t=(1+2s)^{-1}$ and $1-t=2st$, so $2tk(t)=\varphi(s)$ with $s\varphi(s)=\int_{1/(1+2s)}^1j$ and $(s\varphi)'(s)=2t^2j(t)$. The rows of the cofactor matrix of a Hessian are divergence free, $H\cof H=(\det H)I$ and $\nabla|p|^2=2Hp$. So
+\[
+ \dive\big(\varphi(|p|^2)(\cof H)p\big)=\varphi\,\tr\big((\cof H)H\big)+2\varphi'\,(\cof H)Hp\cdot p=2\big(\varphi+s\varphi'\big)\det H=4t^2j(t)\det H .
+\]
+With \eqref{A:J3} this is \eqref{A:J2} on $\{u\ne0\}$. This set is dense and both sides of \eqref{A:J2} are continuous on $\{W>0\}$.
+
+\subsection{The divergence of \texorpdfstring{$J$}{J}}\label{A:divJ}
+We compute $\dive J$ at a point where $uPQ\ne0$. The field $J$ does not change when $u$ is multiplied by a positive constant. So we may assume $W=1$ at this point (but $W$ is not constant). There $x=u$, $|P|^2=d$, $|Q|^2=y$ and $Z=r$. Let
+\[
+ \varpi=\Re(Q\overline P^2)-u|Q|^2=W^{3/2}\omega,\qquad F=\frac{yh}r .
+\]
+Since $\frac h{4Z}=\frac F{4|Q|^2}$,
+\begin{equation}\label{A:five}
+ J=W^{-1/2}a\,P+W^{-1}b\,Q\overline P+W^{-2}A\,\varpi P+W^{-5/2}B\,\varpi\,Q\overline P+F\,\frac L{4|Q|^2} .
+\end{equation}
+By \eqref{A:db},
+\[
+ \D W=2Q\overline P,\qquad \D|Q|^2=R\overline Q-Q\overline P,\qquad L=\D Z=R\overline Q+Q\overline P,\qquad \Delta Z=\Db L=|R|^2-|P|^2 .
+\]
+Hence at our point $\D x=P-xQ\overline P$ and $\D y=L-2rQ\overline P$. For a function $f(x,y)$ and an integer $s$ this gives
+\begin{equation}\label{A:rule}
+ \D\big(W^{-s/2}f(x,y)\big)=f_xP+2f_{[s]}\,Q\overline P+f_yL,\qquad f_{[s]}=-\frac{sf+xf_x}2-rf_y .
+\end{equation}
+We need the scalar products
+\[
+ \Re(\overline PP)=d,\qquad \Re(\overline{Q\overline P}\,P)=\Re(Q\overline P^2)=\omega+xy,\qquad |Q\overline P|^2=yd
+\]
+and $\dive P=-x$, $\dive(Q\overline P)=|Q|^2-|P|^2=y-d$. Moreover $\D\varpi=R\big(\tfrac12\overline P^2-u\overline Q\big)-\tfrac12|P|^2P$ by \eqref{A:db}, and with $R=(L-Q\overline P)/\overline Q$ this becomes
+\begin{equation}\label{A:dw}
+ \D\varpi=L\Big(\frac{\overline P^2}{2\overline Q}-u\Big)-\varpi\,\frac{Q\overline P}{|Q|^2} .
+\end{equation}
+Since, at our point,
+\[
+ \Big(\frac{P^2}{2Q}-x\Big)P=\frac\omega yP-\frac d{2y}Q\overline P,\qquad \Big(\frac{P^2}{2Q}-x\Big)Q\overline P=\frac d2P-xQ\overline P ,
+\]
+we get
+\begin{align*}
+ \Re(\overline{\D\varpi}\,P)&=\frac\omega y\Re(\overline LP)-\frac d{2y}\Re(\overline LQ\overline P)-\frac{\omega(\omega+xy)}y,\\
+ \Re(\overline{\D\varpi}\,Q\overline P)&=\frac d2\Re(\overline LP)-x\Re(\overline LQ\overline P)-d\,\omega .
+\end{align*}
+Finally $\Re(\overline{\D|Q|^2}\,L)=|R\overline Q|^2-|Q\overline P|^2=|Q|^2\Delta Z$, so $\dive(L/|Q|^2)=0$. The five terms of \eqref{A:five} therefore have the divergences
+\begin{align*}
+ &-xa+d\,a_x+2(\omega+xy)a_{[1]}+a_y\Re(\overline LP),\\
+ &(y-d)b+(\omega+xy)b_x+2yd\,b_{[2]}+b_y\Re(\overline LQ\overline P),\\
+ &\omega\big(-xA+dA_x+2(\omega+xy)A_{[4]}+A_y\Re(\overline LP)\big)+A\,\Re(\overline{\D\varpi}\,P),\\
+ &\omega\big((y-d)B+(\omega+xy)B_x+2yd\,B_{[5]}+B_y\Re(\overline LQ\overline P)\big)+B\,\Re(\overline{\D\varpi}\,Q\overline P),\\
+ &\frac1{4y}\big(F_x\Re(\overline LP)+2F_{[0]}\Re(\overline LQ\overline P)+F_y|L|^2\big).
+\end{align*}
+The sum is
+\begin{equation}\label{A:div}
+\begin{split}
+ 1+\dive J={}&G_0+G_1\omega+G_2\omega^2+\frac{F_y}{4y}|L|^2\\
+ &+\frac1{4y}\Re\Big(\overline L\,\big((E_0+4\omega U)P+(E_1+4\omega T)Q\overline P\big)\Big)
+\end{split}
+\end{equation}
+with
+\begin{align}
+ G_0&=1-xa+d\,a_x+2xy\,a_{[1]}+(y-d)b+xy\,b_x+2yd\,b_{[2]},\notag\\
+ G_1&=2a_{[1]}+b_x-2xA+dA_x+2xyA_{[4]}+(y-2d)B+xyB_x+2ydB_{[5]},\notag\\
+ G_2&=2A_{[4]}+B_x-\frac Ay,\qquad U=A+yA_y,\qquad T=yB_y,\label{A:G}\\
+ E_0&=4y\,a_y+2ydB+F_x,\qquad E_1=4y\,b_y-2dA-4xyB+2F_{[0]} .\notag
+\end{align}
+
+\subsection{The cancellations}\label{A:cancellations}
+Put
+\[
+ g=2+\frac{3(1+5t)z}q+(2-4t)\eta,\qquad c=\alpha+\frac{3\kappa(1-t^2)}2
+\]
+and define the polynomials in $y$
+\begin{align*}
+ \cW&=c+\Big(\alpha+g-j_0+\kappa\big(\tfrac{-9t^2+18t-15}2-v\big)\Big)y+\Big(g-j_0+\kappa(3t^2-t-2-2v)\Big)y^2,\\
+ \cM&=dc+\big(2\sigma-2\kappa q^3\big)y+\Big(\sigma+m+\frac{\kappa q(t^2+14t+1)}4\Big)y^2,\\
+ \cV&=c+\Big(2\beta+\kappa(2t^2-9t-9)\Big)y+\Big(2\beta-\alpha+\frac{\kappa(7t^2+6t+3)}2\Big)y^2,\\
+ \cT&=xy\big(2\eta-\kappa(19t+13)\big)+xy^2\big(2\eta-\kappa(7t+1)\big).
+\end{align*}
+
+\begin{lemma}\label{lem:cancel}
+For $0<|x|<1$ and $y>0$,
+\begin{gather}
+ G_0=G_1=E_0=E_1=0,\qquad G_2=\frac jr+\frac\cW{yr^3},\label{A:cancel}\\
+ F_y=\frac\cM{r^4},\qquad U=-\frac\cV{r^4},\qquad T=\frac\cT{r^4}.\label{A:res}
+\end{gather}
+\end{lemma}
+
+\begin{proof}
+By \eqref{A:rel} the functions $m,\sigma,\beta,\eta$ are rational functions of $x,z,\alpha$, and by \eqref{A:ode} the same holds for the derivatives
+\[
+ xz_x=2tz'=2-\alpha-\frac{(3-t)z}q,\qquad x\alpha_x=2t\alpha'=\frac{2t}d\Big(\frac\alpha2-z-qz'\Big).
+\]
+So each of the eight formulas is an identity in the field $\mathbb Q(x,y,z,\alpha,\kappa)$, in which $x,y,z,\alpha,\kappa$ are independent variables and $\partial_x$ acts on $z,\alpha$ by these two rules. The program \texttt{check\_identity.py} verifies the eight identities in this field (Section~\ref{A:comp}).
+\end{proof}
+
+A check by hand is possible as follows. All formulas are linear in $(a,b,A,B,h)$ apart from the constant $1$ in $G_0$, so the parts without $\kappa$ and with $\kappa$ can be treated separately. In the variable $\varsigma=1/r\in(0,1)$ one has $y=(1-\varsigma)/\varsigma$, $r\partial_y=-\varsigma\partial_\varsigma$ and
+\begin{align*}
+ a&=x+x\big(1-\tfrac\alpha2\big)(1-\varsigma)+\tfrac{\kappa}4xq(1-\varsigma)\big(4t+2-(t+5)\varsigma\big),\\
+ b&=3+\big(1-\tfrac\alpha2-z\big)(1-\varsigma)+\tfrac\kappa4(1-\varsigma)\big(8t^2+4t+(3t^2+2t-1)\varsigma\big),\\
+ A&=-\alpha\varsigma^2-\beta\varsigma(1-\varsigma)-\tfrac\kappa2\varsigma\big((2t^2-t-1)(1-\varsigma)^2-(t^2+9t+6)\varsigma(1-\varsigma)+3(1-t^2)\varsigma^2\big),\\
+ B&=-x\eta\varsigma^2+\tfrac\kappa2x\varsigma^2\big(7t+1+8q\varsigma\big),\qquad h=\sigma-m\varsigma+\kappa\big(q^3\varsigma^2-\tfrac14q(q^2+12t)\varsigma\big).
+\end{align*}
+So after multiplication by $\varsigma$ or $1-\varsigma$ each identity is an identity between polynomials in $\varsigma$ of low degree, whose coefficients are compared with the help of \eqref{A:rel} and \eqref{A:ode}.
+
+By Lemma~\ref{lem:cancel} the formula \eqref{A:div} becomes, where $uPQ\ne0$ and $W=1$,
+\begin{equation}\label{A:quad}
+ 1+\dive J=\frac{j\omega^2}r+\frac{\cW\omega^2}{yr^3}+\frac{\cM|L|^2}{4yr^4}+\frac\omega{yr^4}\Re\Big(\overline L\big(-\cV P+\cT Q\overline P\big)\Big).
+\end{equation}
+
+\begin{lemma}\label{lem:sign}
+For $0\le t=x^2\le1$ and $y>0$: $j>0$, $\cM>0$, $\cV>0$, and
+\begin{equation}\label{A:sign}
+ r\,\cW\cM\ge d\,\big(\cV+\sqrt y\,|\cT|\big)^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $s=\sqrt y$, and let $\cV=V_0+V_1y+V_2y^2$, $\cT=T_1y+T_2y^2$, $\cM=dc+M_1y+M_2y^2$. Put
+\[
+ \mathcal R(s)=V_0+V_1s^2+|T_1|s^3+V_2s^4+|T_2|s^5,\qquad (1+s^2)\,\cW\cM-d\,\mathcal R(s)^2=\sum_{i=0}^{10}b_is^i .
+\]
+Then $\cV+\sqrt y|\cT|\le\mathcal R(s)$. The constant terms of $\cW$, $\cM$, $\mathcal R$ are $c$, $dc$, $c$. So $b_0=0$, and $b_1=0$ since no odd power below $s^3$ occurs. The odd coefficients $b_3,b_5,b_7,b_9$ come from $-d\mathcal R^2$ only. If $V_0,V_1,V_2\ge0$, they are $\le0$, and $2s^{2i+1}\le s^{2i}+s^{2i+2}$ gives, with $b_{11}=0$,
+\begin{equation}\label{A:C}
+ \sum_{i=0}^{10}b_is^i\ge\sum_{i=1}^5C_is^{2i},\qquad C_i=b_{2i}+\tfrac12b_{2i-1}+\tfrac12b_{2i+1} .
+\end{equation}
+So it is enough to show that $j,M_1,M_2,V_0,V_1,V_2$ and $C_1,\dots,C_5$ are positive for all $x\in[-1,1]$. Then $\cM\ge M_1y>0$, because $dc=dV_0\ge0$. All these quantities depend on $x$ through $|x|$ only. The program \texttt{check\_sign.py} proves the positivity by interval arithmetic with rational end points on the $32$ intervals $\frac n{32}\le|x|\le\frac{n+1}{32}$, with \eqref{A:values}, \eqref{A:encl} and $3.14159<\pi<3.14160$ as input. The lower bounds that it obtains are
+\[
+\begin{array}{cccccc}
+ j&M_1&M_2&V_0&V_1&V_2\\ \hline
+ 3.0007&0.4368&1.1615&1.2703&1.8425&2.2676
+\end{array}
+\qquad
+\begin{array}{ccccc}
+ C_1&C_2&C_3&C_4&C_5\\ \hline
+ 0.2763&0.4429&0.4653&0.2791&0.3471
+\end{array}
+\]
+(rounded down).
+\end{proof}
+
+\begin{proof}[Proof of \eqref{A:J1}]
+Let first $uPQ\ne0$ and $W=1$ at the point. By $|P|=\sqrt d$ and $|Q\overline P|=\sqrt{yd}$ the last term of \eqref{A:quad} is at least $-\frac{|\omega||L|}{yr^4}\sqrt d\,(\cV+\sqrt y|\cT|)$. Minimizing over $|L|$ we get
+\[
+ 1+\dive J\ge\frac{j\omega^2}r+\frac{\omega^2}{yr^4\cM}\Big(r\cW\cM-d\big(\cV+\sqrt y|\cT|\big)^2\Big)\ge\frac{j\omega^2}r .
+\]
+Both sides of \eqref{A:J1} are invariant under $u\mapsto\mathrm{const}\cdot u$ with a positive constant. So \eqref{A:J1} holds on $\{uPQ\ne0\}$. This set is dense in $\{W>0\}$: $u$, $P$ and $Q$ are real analytic, and $Q\equiv0$ on an open set gives $P=-\Db Q=0$ and then $u=-\Db P=0$ there. By continuity \eqref{A:J1} holds on $\{W>0\}$.
+\end{proof}
+
+\subsection{End of the proof of Proposition~\ref{prop:jin}}\label{A:end}
+Let $j$ be the function \eqref{A:j} and $V=J+K$.
+
+\emph{Part (i).} By \eqref{A:k}, $\int_0^1j=\pi$. By \eqref{A:J1}, \eqref{A:J2} and $t=x^2$,
+\[
+ 1+\dive V\ge\frac{j\omega^2}r+j\,(tr+2x\omega)=\frac jr\,(xr+\omega)^2\ge0\qquad\text{on }\{W>0\}.
+\]
+On $\{u\ne0\}$ we have $t=(1+2|p|^2)^{-1}$, so $\Psi(p)=4t^2j(t)$. By \eqref{A:J2} and \eqref{A:J3}, $\dive K=\Psi(p)\det H$, and $1+\dive J\ge0$ by \eqref{A:J1}. So $1+\dive V\ge\Psi(p)\det H$.
+
+\emph{Part (ii).} Let $X_0$ be a zero of $u$ of order $n\ge2$, let $\zeta=(X-X_0)_1+i(X-X_0)_2$ and $\varrho=|\zeta|$. The first non-vanishing Taylor polynomial of $u$ at $X_0$ is harmonic, so it is $\Re(C_0\zeta^n)$ with $C_0\ne0$. Since $\D\,\Re(C_0\zeta^n)=nC_0\zeta^{n-1}$ and $\D=2\partial_\zeta$,
+\begin{equation}\label{A:taylor}
+ u=O(\varrho^n),\qquad P=nC_0\zeta^{n-1}+O(\varrho^n),\qquad Q=2n(n-1)C_0\zeta^{n-2}+O(\varrho^{n-1}),
+\end{equation}
+and $R=4n(n-1)(n-2)C_0\zeta^{n-3}+O(\varrho^{n-2})$ if $n\ge3$, while $R=O(1)$ if $n=2$. Hence
+\begin{equation}\label{A:asy}
+\begin{split}
+ &W=2n^2|C_0|^2\varrho^{2n-2}(1+O(\varrho)),\qquad y=\frac{2(n-1)^2}{\varrho^2}(1+O(\varrho)),\qquad x=O(\varrho),\\
+ &\frac{Q\overline P}W=\frac{n-1}\zeta+O(1),\qquad \frac{uP}W=O(\varrho),\qquad \frac LZ=\frac{2n-4}\zeta+O(1).
+\end{split}
+\end{equation}
+For the last formula: if $n\ge3$, then $Z=4n^2(n-1)^2|C_0|^2\varrho^{2n-4}(1+O(\varrho))$ and $L=8n^2(n-1)^2(n-2)|C_0|^2\zeta^{n-3}\overline\zeta^{\,n-2}+O(\varrho^{2n-4})$. If $n=2$, then $Z$ is smooth and positive at $X_0$. By \eqref{A:om} we have $\omega=O(\varrho^{-1})$. The formulas \eqref{A:a}--\eqref{A:h} give $a=O(|x|)$, $A=O(1/r)$, $B=O(1/r^2)$, $h=\sigma+O(1/r)$, and
+\begin{equation}\label{A:bk}
+\begin{split}
+ b-k&=-\frac{1-\frac\alpha2-z}r+\frac\kappa4\cdot\frac{(11t^2+6t-1)y-(8t^2+4t)(1+2y)}{r^2}=O\Big(\frac1r\Big)
+\end{split}
+\end{equation}
+with absolute constants. So near $X_0$ we have $a+A\omega=O(\varrho)$, $b+B\omega=k(0)+O(\varrho^2)=\pi+O(\varrho^2)$ and $h=\sigma+O(\varrho^2)$. Together
+\begin{equation}\label{A:Jasym}
+ J=\Big(\pi(n-1)+\frac{\sigma(n-2)}2\Big)\frac1\zeta+O(1),\qquad K=-\frac{\pi(n-1)}\zeta+O(1),\qquad V=\frac{\sigma(n-2)}{2\,\zeta}+O(1).
+\end{equation}
+With the identification of $(v_1,v_2)$ with $v_1-iv_2$, the number $1/\zeta=\overline\zeta/\varrho^2$ is the vector $(X-X_0)/|X-X_0|^2$.
+
+\emph{Part (iii).} By \eqref{A:J} and \eqref{A:K},
+\[
+ V-\frac\sigma4\,\frac LZ=\big(a+A\omega-k(t)x\big)\frac P{\sqrt W}+\big(b-k(t)+B\omega\big)\frac{Q\overline P}W+\frac{h-\sigma}4\,\frac LZ .
+\]
+The first term is bounded, because $a$, $k$ are bounded and $|A\omega|\le C\frac1r\cdot2r$. In the second term $|b-k+B\omega|\le C/r$ by \eqref{A:bk} and \eqref{A:om}, and $|Q\overline P|/W=\sqrt{yd}\le r$. In the third one $|h-\sigma|\le C/r$. So
+\begin{equation}\label{A:F2}
+ \Big|V-\frac\sigma4\nabla\log Z\Big|\le C\Big(1+\frac{|\nabla\log Z|}{1+y}\Big)
+\end{equation}
+with an absolute constant $C$. This completes the proof of Proposition~\ref{prop:jin}. \qed
+
+\subsection{What the computer does}\label{A:comp}
+Two short programs accompany this paper. They were written for it and do not use the code of \cite{Jin}.
+
+\texttt{check\_identity.py} (Python with the package \texttt{sympy}). Part~1 builds the functions \eqref{A:a}--\eqref{A:h} and $F,G_0,G_1,G_2,E_0,E_1,U,T,\cW,\cM,\cV,\cT$ as elements of the field $\mathbb Q(x,y,z,\alpha,\kappa)$, with the derivation described in the proof of Lemma~\ref{lem:cancel}, and checks that the eight differences in \eqref{A:cancel} and \eqref{A:res} are the zero element. The arithmetic is exact. This is the only part that the proof uses. Part~2 is an independent test of the calculation in Section~\ref{A:divJ}. At $300$ random rational values of $(u,P,Q,R,\D^4u)$ with $W=1$, and random rational $z$, $\alpha$, it computes $\dive J$ and $\dive K$ directly from \eqref{A:J}, \eqref{A:K} and \eqref{A:db} by exact first order arithmetic, and compares with \eqref{A:quad} and \eqref{A:J2}. Part~3 is a control: when one coefficient of $A$ is changed, the identities fail.
+
+\texttt{check\_sign.py} (Python standard library). It carries out the calculation in the proof of Lemma~\ref{lem:sign}. All numbers are intervals with rational end points, represented exactly, so there is no rounding. The bounds for $\pi$ are proved by $\pi=16\arctan\frac15-4\arctan\frac1{239}$ and the partial sums of the alternating series. On each of the $32$ intervals the program encloses $z,\alpha,\eta$ by \eqref{A:encl}, then $j$ and the coefficients of $\cW,\cM,\cV,\cT$, then the $b_i$ (with the exact zeros $b_0=b_1=b_{11}=0$) and the $C_i$. The certificate itself is that of \cite[Appendix~A]{Jin}. The bounds differ from the numbers printed there by less than $3\cdot10^{-5}$, because we enclose $z'(0)$ as $6\pi-\frac{56}3$ and not as the difference $m'(0)-z(0)$; with the second form the program reproduces the printed numbers. As a control, the same calculation with $\kappa=0$ does not give positive $C_i$.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. The local inequality (Proposition~\ref{prop:jin}), the counting of nodal domains by tilted maxima, and the Dirichlet case for bounded connected domains with piecewise smooth Lipschitz boundary are due to Kaiwen Jin \cite{Jin}, whose manuscript was, according to its own disclosure, written by an AI system. An AI agent checked Jin's proof, found no gap in it, and found first forms of the extensions: the Dirichlet theorem for open sets whose complement has finitely many components and then for all bounded open sets, and the Neumann theorem for certain domains with piecewise $C^2$ boundary. A second AI agent audited the Dirichlet theorem in the case of finitely many components. It corrected one step and proved several steps that had only been asserted. A third AI agent audited the other two statements, completed their proofs, and found the Neumann theorem under the cone condition alone. A fourth AI agent, with two further agents that derived its two main sections again, refereed this Neumann part. It accepted the proof and asked for ten corrections, which are taken into account here.
+
+For this paper an AI agent wrote all proofs again, both boundary conditions in one frame, and changed them at several places. Among these are the common topological lemma (Lemma~\ref{lem:top}), the count of closing points (Lemma~\ref{lem:closing}), the approximation of nodal domains from inside (Lemma~\ref{lem:fluxD}) and the exponents in Lemma~\ref{lem:growthD}. Afterwards a further AI agent, which had taken no part in the writing, refereed the whole paper and repeated the computer steps with programs of its own. It found no gap; its corrections, which concern credits and the list of standard facts, are included here.
+
+We had no access to \cite{Do}, \cite{Dong} and \cite{Pl}. We quote \cite{Do} from \cite[Introduction]{HS} and \cite[Remark~2.17]{BNH}, \cite{Dong} from \cite{Ze} and \cite{LM}, and \cite{Pl} from \cite{Pol} and \cite{Le}. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[BCM]{BCM} T.~Beck, Y.~Canzani and J.~L.~Marzuola, \emph{Uniform upper bounds on Courant sharp Neumann eigenvalues of chain domains}, J. Geom. Anal. \textbf{34} (2024), no.~9, Paper No.~262; arXiv:2305.16452v1. We use the numbering of the arXiv version.
+
+\bibitem[BG]{BG} M.~van den Berg and K.~Gittins, \emph{On the number of Courant-sharp Dirichlet eigenvalues}, J. Spectr. Theory \textbf{6} (2016), no.~4, 735--745.
+
+\bibitem[BNH]{BNH} V.~Bonnaillie-No\"el and B.~Helffer, \emph{Nodal and spectral minimal partitions -- the state of the art in 2016}, in: Shape Optimization and Spectral Theory, De Gruyter Open, 2017, 353--397; arXiv:1506.07249v1. We use the numbering of the arXiv version.
+
+\bibitem[Bob]{Bob} V.~Bobkov, \emph{On exact Pleijel's constant for some domains}, Doc. Math. \textbf{23} (2018), 799--813; arXiv:1802.04357v1. We use the numbering of the arXiv version.
+
+\bibitem[Bou]{Bou} J.~Bourgain, \emph{On Pleijel's nodal domain theorem}, Int. Math. Res. Not. IMRN 2015, no.~6, 1601--1612; arXiv:1308.4422v1. We use the numbering of the arXiv version.
+
+\bibitem[DFV]{DFV} N.~De Ponti, S.~Farinelli and I.~Y.~Violo, \emph{Pleijel nodal domain theorem in non-smooth setting}, Trans. Amer. Math. Soc. Ser. B \textbf{11} (2024), 1138--1182; arXiv:2307.13983v2. We use the numbering of the arXiv version.
+
+\bibitem[Do]{Do} H.~Donnelly, \emph{Counting nodal domains in Riemannian manifolds}, Ann. Global Anal. Geom. \textbf{46} (2014), no.~1, 57--61.
+
+\bibitem[Dong]{Dong} R.-T.~Dong, \emph{Nodal sets of eigenfunctions on Riemann surfaces}, J. Differential Geom. \textbf{36} (1992), no.~2, 493--506.
+
+\bibitem[GHLS]{GHLS} K.~Gittins, A.~Hassannezhad, C.~L\'ena and D.~Sher, \emph{Nodal counts for the Robin problem on Lipschitz domains}, arXiv:2411.11427v2, 4 April 2025.
+
+\bibitem[HH]{HH} B.~Helffer and T.~Hoffmann-Ostenhof, \emph{A review on large $k$ minimal spectral $k$-partitions and Pleijel's theorem}, Contemp. Math. \textbf{640} (2015), 39--57; arXiv:1509.04501v1. We use the numbering of the arXiv version.
+
+\bibitem[HMN]{HMN} T.~Hoffmann-Ostenhof, P.~W.~Michor and N.~Nadirashvili, \emph{Bounds on the multiplicity of eigenvalues for fixed membranes}, Geom. Funct. Anal. \textbf{9} (1999), no.~6, 1169--1188; arXiv:math/9801090v3. We use the numbering of the arXiv version.
+
+\bibitem[HS]{HS} A.~Hassannezhad and D.~Sher, \emph{On Pleijel's nodal domain theorem for the Robin problem}, Bull. Lond. Math. Soc. \textbf{56} (2024), no.~4, 1449--1467; arXiv:2303.08094v1. We use the numbering of the arXiv version.
+
+\bibitem[Jin]{Jin} K.~Jin, \emph{The sharp planar Pleijel constant for Dirichlet eigenfunctions}, manuscript, 20 December 2026, 12~pages, in the GitHub archive \texttt{MColbrook/AIM}, folder \texttt{research/012-sharp-pleijel-constant}, pull request \#259, commit \texttt{3a0a78a}. AI-generated and unrefereed.
+
+\bibitem[Ju]{Ju} J.~Jung, \emph{Bounding the number of nodal domains of eigenfunctions without singular points on the square}, Israel J. Math. \textbf{238} (2020), no.~1, 1--11; arXiv:1712.09457v3. We use the numbering of the arXiv version.
+
+\bibitem[Le]{Le} C.~L\'ena, \emph{Pleijel's nodal domain theorem for Neumann and Robin eigenfunctions}, Ann. Inst. Fourier (Grenoble) \textbf{69} (2019), no.~1, 283--301; arXiv:1609.02331v2. We use the numbering of the arXiv version.
+
+\bibitem[LM]{LM} A.~Logunov and E.~Malinnikova, \emph{Review of Yau's conjecture on zero sets of Laplace eigenfunctions}, Current Developments in Mathematics \textbf{2018}, 179--212; arXiv:1908.01639v1. We use the numbering of the arXiv version.
+
+\bibitem[NPS]{NPS} F.~Nazarov, L.~Polterovich and M.~Sodin, \emph{Sign and area in nodal geometry of Laplace eigenfunctions}, Amer. J. Math. \textbf{127} (2005), no.~4, 879--910; arXiv:math/0402412v2. We use the numbering of the arXiv version.
+
+\bibitem[Pee]{Pee} J.~Peetre, \emph{A generalization of Courant's nodal domain theorem}, Math. Scand. \textbf{5} (1957), 15--20.
+
+\bibitem[Pl]{Pl} \AA.~Pleijel, \emph{Remarks on Courant's nodal line theorem}, Comm. Pure Appl. Math. \textbf{9} (1956), no.~3, 543--550.
+
+\bibitem[Pol]{Pol} I.~Polterovich, \emph{Pleijel's nodal domain theorem for free membranes}, Proc. Amer. Math. Soc. \textbf{137} (2009), no.~3, 1021--1024; arXiv:0805.1553v1. We use the numbering of the arXiv version.
+
+\bibitem[St]{St} S.~Steinerberger, \emph{A geometric uncertainty principle with an application to Pleijel's estimate}, Ann. Henri Poincar\'e \textbf{15} (2014), no.~12, 2299--2319; arXiv:1306.3103v4. We use the numbering of the arXiv version.
+
+\bibitem[Ze]{Ze} S.~Zelditch, \emph{Eigenfunctions of the Laplacian on a Riemannian manifold}, CBMS Regional Conference Series in Mathematics \textbf{125}, American Mathematical Society, 2017. We use the numbering of the author's version of 15 August 2017.
+
+\end{thebibliography}
+
+\end{document}
