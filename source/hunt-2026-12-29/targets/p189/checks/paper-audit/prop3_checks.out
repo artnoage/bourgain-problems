@@ -1,0 +1,9 @@
+(a) max error of (4.10),(4.11): 1.0658141036401503e-13  operator formulas: 1.2789769243681803e-13
+(b) max error first derivative: 1.284005278767708e-07  second derivative (difference quotient): 1.3851829083755263e-06
+(c) n=14: distinct indices=True |k|_1=6 f=-1.15e-41 max|A|=7.32e-41 min gap*n^2=25.324 sites with B_0!=0: 7/14, max|C0/(2B0)-v|=2.58e-40; f(s)/s^2 for s=1e-3,2e-3,4e-3: [np.float64(0.351), np.float64(0.351), np.float64(0.351)]
+(c) n=29: distinct indices=True |k|_1=6 f=-1.15e-41 max|A|=5.74e-41 min gap*n^2=27.542 sites with B_0!=0: 14/29, max|C0/(2B0)-v|=1.33e-39; f(s)/s^2 for s=1e-3,2e-3,4e-3: [np.float64(-4.308), np.float64(-4.308), np.float64(-4.307)]
+(c) n=44: distinct indices=True |k|_1=6 f=-2.3e-41 max|A|=1.26e-40 min gap*n^2=28.25 sites with B_0!=0: 21/44, max|C0/(2B0)-v|=1.14e-39; f(s)/s^2 for s=1e-3,2e-3,4e-3: [np.float64(-2.338), np.float64(-2.338), np.float64(-2.338)]
+(c) n=59: distinct indices=True |k|_1=6 f=-1.15e-41 max|A|=1.23e-40 min gap*n^2=28.597 sites with B_0!=0: 28/59, max|C0/(2B0)-v|=3.2e-39; f(s)/s^2 for s=1e-3,2e-3,4e-3: [np.float64(-1.417), np.float64(-1.417), np.float64(-1.417)]
+(d) violations: 0
+(e) max of (Lipschitz constant)/(m^2 w (2D)^(2w+m+5)): 7.220476481393657e-07
+(f) (4.10): 0  (4.11): 0

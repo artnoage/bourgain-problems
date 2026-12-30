@@ -1,0 +1,9 @@
+Jacobian |det J| phi(x)^2 = 1 and eigenvalue equation, worst error: 2.220446049250313e-15
+n=2 x=1 y=2: left 0.95758 +- 0.00008   right 0.95702 +- 0.00045   diff/sigma +1.22
+n=3 x=1 y=3: left 0.94761 +- 0.00009   right 0.94796 +- 0.00049   diff/sigma -0.71
+n=3 x=2 y=3: left 0.79405 +- 0.00010   right 0.79458 +- 0.00041   diff/sigma -1.26
+n=4 x=1 y=2: left 0.85067 +- 0.00007   right 0.85038 +- 0.00035   diff/sigma +0.81
+n=4 x=2 y=4: left 0.82818 +- 0.00011   right 0.82777 +- 0.00022   diff/sigma +1.65
+n=5 x=2 y=4: left 0.88101 +- 0.00016   right 0.88131 +- 0.00041   diff/sigma -0.67
+n=5 x=1 y=5: left 0.90317 +- 0.00011   right 0.90284 +- 0.00043   diff/sigma +0.75
+n=6 x=3 y=6: left 0.78115 +- 0.00010   right 0.78010 +- 0.00039   diff/sigma +2.62

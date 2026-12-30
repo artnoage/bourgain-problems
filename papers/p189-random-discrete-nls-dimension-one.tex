@@ -1,0 +1,908 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The random discrete nonlinear Schr\"odinger equation in dimension one: a lower bound for the maximum, and localization for long times at fixed hopping},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\renewcommand{\P}{\mathbb P}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\Gap}{\mathsf{Gap}}
+\newcommand{\Steep}{\mathsf{Steep}}
+\newcommand{\Flat}{\mathsf{Flat}}
+\newcommand{\Bad}{\mathsf{Bad}}
+\newcommand{\Loc}{\textup{(Loc)}}
+\newcommand{\NR}{\textup{(NR)}}
+\newcommand{\far}{\mathrm{far}}
+\newcommand{\bd}{\mathrm{bd}}
+\newcommand{\ivl}[2]{\{#1,\dots,#2\}}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\conv}{conv}
+
+\allowdisplaybreaks
+\raggedbottom
+\makeatletter
+\@secpenalty=0
+\makeatother
+
+\begin{document}
+
+\title[Random discrete NLS in dimension one]{The random discrete nonlinear Schr\"odinger equation in dimension one: a lower bound for the maximum, and localization for long times at fixed hopping}
+
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 37K60; Secondary 35Q55, 47B80, 82B44}
+\keywords{Discrete nonlinear Schr\"odinger equation, random potential, Anderson model, Anderson localization, small denominators, long-time stability}
+
+\begin{abstract}
+We consider the equation $i\partial_tu=\eps\Delta u+Vu+\lambda|u|^{2p}u$ on $\Z$ with a random potential: the values $V_x$ are independent with a common bounded density of compact support. The hopping $\eps\ne0$ is fixed and of any size. In 2004 Bourgain named ``non-linear localization'' and the ``diffusion rate'' for this equation as largely unresolved questions. We prove that for almost every $V$, for every $\lambda$ and for every non-zero solution in $\ell^2$, the maximum $\max_x|u(x,t)|^2$ is at least $\exp(-C(\log t)^{3/4})$ for all large $t$. So, if it decays at all, it decays more slowly than every power of $t$. The analogue for chains in which neighbours are coupled by a quartic term and not by linear hopping is due to De Roeck, Giacomin, Hannani and Huveneers, and we follow their plan. If $\lambda$ is small, then with high probability a wave packet stays, up to a small part of its mass, within the distance $C(\log\frac1{|\lambda|})^{5/3}$ of the place where it started, for times up to $\exp(c(\log\frac1{|\lambda|})^{4/3})$. These times are longer than every power of $1/|\lambda|$. We do not prove localization for all times, and we have no result on the second moment. The main tool is a lower bound, with high probability, for all integer combinations $\sum_ik_iE_i$ with $0<\sum_i|k_i|\le m$ of the eigenvalues of the Anderson model in a box. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The equation and two questions}\label{subsec:question}
+Let $p\ge1$ be an integer, let $\eps,\lambda\in\R$ with $\eps\ne0$, and consider
+\begin{equation}\label{eq:NLS}
+i\,\partial_tu=\eps\Delta u+Vu+\lambda|u|^{2p}u\quad\text{on }\Z,\qquad(\Delta u)(x)=u(x-1)+u(x+1).
+\end{equation}
+Here $V=(V_x)_{x\in\Z}$ is a random potential: the $V_x$ are independent random variables with one common density $\rho$. Throughout the paper
+\begin{equation}\label{eq:rho}
+0\le\rho\le\rho_0<\infty,\qquad\supp\rho\subset[-B,B],\qquad B\ge1.
+\end{equation}
+The number $\eps$ is called the hopping. (If $\Delta$ is defined with the additional term $-2u(x)$, then $V$ is shifted by a constant, and nothing essential changes below.) Almost surely $|V_x|\le B$ for all $x$. For such $V$ and for $u(0)\in\ell^2(\Z)$ there is a unique global solution $u\in C^1(\R;\ell^2(\Z))$, because $u\mapsto|u|^{2p}u$ is locally Lipschitz on $\ell^2(\Z)$ and $\nu:=\sum_x|u(x,t)|^2$ does not depend on $t$. Solutions are always understood in this sense. We call $\nu$ the \emph{mass} of $u$, and $\sum_{x\in I}|u(x,t)|^2$ the mass in the set $I$.
+
+For $\lambda=0$ this is the Anderson model, and in dimension one localization holds for every $\eps\ne0$. In his survey of 2004 J.~Bourgain considers \eqref{eq:NLS} in every dimension, as equation (3.15) and with the letter $\delta$ for our $\lambda$, and writes \cite[p.~242]{Bo04}:
+\begin{quote}
+If $\delta$ [$\neq$] $0$ in (3.15), then natural questions concern `non-linear localization', diffusion rate, and so on. These problems seem to be largely unresolved.
+\end{quote}
+In a survey of 2006 he asks, for dimension one and models that include \eqref{eq:NLS} with $p=1$ \cite[p.~184]{Bo06}: ``What can be said about diffusion in the nonlinear models? In particular, what about nonlinear dynamical localization?'' There the diffusion is $\bigl(\sum_xx^2|u(x,t)|^2\bigr)^{1/2}$.
+
+J.~Bourgain and W.-M.~Wang formulate one of these questions as follows \cite[(1.4)]{BW08}; we quote the arXiv version.
+\begin{quote}
+Given an initial condition $u(0)$ in $\ell^2(\Z^d)$, one of the central questions is whether $u(t)$ remains localized for all $t$, i.e., if $u(0)\in\ell^2(\Z^d)$, $\forall\kappa$, can one find $R$, such that
+\[\|u(t)\|_{\ell^2(\{\Z\backslash[-R,R]\}^d)}<\kappa,\quad\forall t\,?\]
+\end{quote}
+We do not answer these questions completely. In dimension one we exclude for almost every $V$ that the maximum of $|u|^2$ decays like a power of $t$, and for small $\lambda$ we prove localization for long finite times.
+
+\subsection{Results}\label{subsec:results}
+For a solution $u$ of \eqref{eq:NLS} let $M(t)=\max_{x\in\Z}|u(x,t)|^2$.
+
+\begin{theorem}\label{thm:max}
+Let $\eps\ne0$, and let $\rho$ satisfy \eqref{eq:rho}. There are an event $\Omega_0$ of probability one and, for every integer $p\ge1$, a constant $C=C(p,\eps,\rho)$ such that the following holds for all $V\in\Omega_0$, all integers $p\ge1$, all $\lambda\in\R$ and all $u(0)\in\ell^2(\Z)$, $u(0)\ne0$. There is $t^*\in[1,\infty)$ with
+\[M(t)\ \ge\ \exp\bigl(-C(\log t)^{3/4}\bigr)\qquad\text{for all }t\ge t^*.\]
+In particular, for every $\gamma>0$ we have $M(t)\ge t^{-\gamma}$ for all sufficiently large $t$.
+\end{theorem}
+
+So, if the maximum decays at all, it decays more slowly than every power of $t$. No smallness of $\eps$, $\lambda$ or $u(0)$ is assumed, and $u(0)$ need not have finite support. The event $\Omega_0$ depends only on $\eps$ and $\rho$, and the constant $C$ does not depend on $\lambda$ and $u(0)$. The time $t^*$ depends on $V$, $\lambda$, $p$ and $u(0)$. For fixed $\lambda$, $p$ and $u(0)$ it can be chosen as a random variable that has finite moments of all orders (Section~\ref{subsec:moments}).
+
+\begin{corollary}\label{cor:participation}
+In the situation of Theorem~\ref{thm:max} let $P(t)=\bigl(\sum_x|u(x,t)|^2\bigr)^2\big/\sum_x|u(x,t)|^4$ be the participation number. Then $P(t)\le\nu^2\exp\bigl(2C(\log t)^{3/4}\bigr)$ for all $t\ge t^*$.
+\end{corollary}
+
+The participation number of a packet that is spread evenly over $N$ sites is $N$. So for almost every $V$ a packet cannot be spread evenly over $t^\gamma$ sites at arbitrarily large times $t$, for any $\gamma>0$.
+
+\begin{theorem}\label{thm:long}
+Let $\eps\ne0$, let $p\ge1$ be an integer, and let $\rho$ satisfy \eqref{eq:rho}. There are $c>0$, $C<\infty$ and $s_0\in(0,1)$, depending only on $p$, $\eps$ and $\rho$, such that the following holds for all $X\ge0$, $\nu_0>0$ and $\lambda\in\R$ with $0<s:=|\lambda|^{1/p}\nu_0\le s_0$. With probability at least $1-\exp(-c(\log\frac1s)^{2/3})$ the potential has the following property: for every solution of \eqref{eq:NLS} with $\sum_x|u(x,0)|^2\le\nu_0$ and for all $|t|\le\exp\bigl(c(\log\frac1s)^{4/3}\bigr)$,
+\[\sum_{|x|>X+W}|u(x,t)|^2\ \le\ \sum_{|x|>X}|u(x,0)|^2+s^{\,p-1/2}\,\nu_0,\qquad W=C\bigl(\log\tfrac1s\bigr)^{5/3}.\]
+For given $\eps$, $p$ and $\rho$ this event depends only on $X$ and $s$; it depends neither on the solution nor on $\nu_0$ and $\lambda$ separately.
+\end{theorem}
+
+So for fixed hopping of any size and small $\lambda$ a packet stays with high probability, up to a small part of its mass, within the distance $W$ of the place where it started, for a time that is longer than every power of $1/|\lambda|$. For almost every $V$ this gives the following statement.
+
+\begin{corollary}\label{cor:as}
+Let $\eps$, $p$ and $\rho$ be as in Theorem~\ref{thm:long}. There are $c>0$ and $C<\infty$, depending only on $p$, $\eps$ and $\rho$, such that for almost every $V$ the following holds. For every $u(0)\in\ell^2(\Z)$ and every $\eta>0$ there are $X<\infty$ and $\lambda_0>0$ such that for all $\lambda$ with $0<|\lambda|\le\lambda_0$ the solution of \eqref{eq:NLS} satisfies
+\[\sum_{|x|>X+C(\log\frac1{|\lambda|})^{5/3}}|u(x,t)|^2\ \le\ \eta\qquad\text{for all }|t|\le\exp\bigl(c(\log\tfrac1{|\lambda|})^{4/3}\bigr).\]
+\end{corollary}
+
+The main tool is a lower bound for integer combinations of the eigenvalues of the linear operator in a box. It may be of independent interest. For $k\in\Z^n$ let $|k|_1=\sum_i|k_i|$.
+
+\begin{proposition}\label{prop:comb}
+Let $V_1,\dots,V_n$ be independent, each with a density bounded by $\rho_0$ and supported in $[-B,B]$, $B\ge1$. Let $E_1<\dots<E_n$ be the eigenvalues of $\Delta+V$ on $\ell^2(\ivl1n)$ with Dirichlet conditions. There is a constant $C_W=C_W(B,\rho_0)$ such that for all integers $m\ge2$ and $n\ge C_Wm^3$ and for all $\kappa\in(0,1)$ with $\log\frac1\kappa\ge C_W(m^3+m\log n)$
+\[\P\Bigl(\text{there is }k\in\Z^n\text{ with }0<|k|_1\le m\text{ and }\Bigl|\sum_ik_iE_i\Bigr|\le\kappa\Bigr)\ \le\ C_W\,n^2\,\kappa^{1/(16m)}.\]
+\end{proposition}
+
+The laws of the $V_x$ in Proposition~\ref{prop:comb} may be different. A stronger bound is contained in the companion paper \cite{EV26}, which was written eight days before this one and is, like this one, generated by AI and not refereed; see Sections~\ref{subsec:known} and~\ref{subsec:remcomb}. We prove Proposition~\ref{prop:comb} completely, and we do not use~\cite{EV26}.
+
+\subsection{What the theorems do not say}\label{subsec:notsay}
+(1) \emph{All times.} We do not prove localization for all times. The question of Bourgain and Wang stays open. Theorem~\ref{thm:long} is a finite-time version of what they ask, for small $\lambda$ and with a radius that grows like $(\log\frac1{|\lambda|})^{5/3}$.
+
+(2) \emph{The maximum.} We do not claim that $M(t)$ tends to $0$. Theorem~\ref{thm:max} is a statement about how fast the maximum can decay, if it decays. It does not say where the maximum is.
+
+(3) \emph{Large data.} For some data it was known, and it is elementary, that $M(t)$ stays away from $0$ for all times. Kopidakis, Komineas, Flach and Aubry \cite[p.~2]{KKFA08} observed this for the cubic equation. The energy $\langle u,(\eps\Delta+V)u\rangle+\frac\lambda{p+1}\sum_x|u(x)|^{2p+2}$ is conserved; let $h_0$ be its value divided by $\nu$. The first term divided by $\nu$ belongs to the convex hull $\conv\sigma(\eps\Delta+V)$ of the spectrum, and the sum is at most $M(t)^p\nu$. Hence for $\lambda\ne0$
+\[M(t)^p\ \ge\ \frac{p+1}{|\lambda|}\,\dist\bigl(h_0,\conv\sigma(\eps\Delta+V)\bigr)\qquad\text{for all }t.\]
+The right-hand side is positive, for example, if $u(0)$ is supported at one site and is large there. Theorem~\ref{thm:max} gives something new for the data for which this distance is $0$.
+
+(4) \emph{Second moment.} We have no result on $\sum_xx^2|u(x,t)|^2$. So the question about diffusion in the sense of \cite{Bo06} is not answered. In Theorem~\ref{thm:max} we also have no bound for the mass outside a ball. A small part of the mass could travel far.
+
+(5) \emph{Dimension and potential.} Only dimension one is treated; Section~\ref{sec:remarks} lists the places where this is used. The proof needs a bounded density with compact support. Laws with unbounded support (for example Gaussian ones), Bernoulli potentials and quasi-periodic potentials are not covered.
+
+(6) \emph{Constants.} We do not compute the constants. They depend on $\eps$, and we claim no uniformity for $\eps\to0$ or $\eps\to\infty$.
+
+\subsection{What was known}\label{subsec:known}
+We cite the arXiv versions, where they exist; the page numbers and the numbers of the theorems are those of the versions in the list of references.
+
+\emph{The maximum.} De Roeck, Giacomin, Hannani and Huveneers \cite{DGHH26} proved the analogue of Theorem~\ref{thm:max} for two chains without linear hopping: a Klein--Gordon chain, and the Schr\"odinger chain with the Hamiltonian $\sum_x\omega_x|\psi_x|^2+\frac g4\sum_x|\psi_x-\psi_{x+1}|^4$, in which neighbours are coupled by a quartic term. Their disorder has a smooth density on a compact interval, the initial datum has finite support, and $M(t)$ is the maximum of the local energy. They show that $M(t)\ge e^{-2(\log t)^{3/4}}$ for $t\ge t^*$, where $t^*$ has finite moments of all orders \cite[Theorem~1, Remark~2]{DGHH26}. (This chain is not \eqref{eq:NLS} with $\eps=0$. The latter is trivial, because there $|u(x,t)|$ does not depend on $t$.) They are ``confident that this approach extends to a broader class of disordered systems'' \cite[p.~3]{DGHH26}. How it should be extended to linear hopping is explained in the thesis of Giacomin \cite[Section~2.2.5]{Gia25}: the equation has to be written in the basis of the eigenfunctions of the Anderson model. The text continues: ``Finding probabilistic estimates on linear combinations of Anderson eigenvalues is therefore crucial to proving slow spreading in the DNLS, but such estimates appear to be quite involved'', and it mentions that work on them is in progress. So the plan of our proof of Theorem~\ref{thm:max} is theirs, and we get the same exponent $3/4$. New is that the proof is carried out for linear hopping of fixed size, with Proposition~\ref{prop:comb} as the estimate that was missing.
+
+According to \cite[p.~2]{DGHH26} ``numerical works consistently report that the wave packet spreads as a power law over time'' (one exception is named there; an early work of this kind is that of Pikovsky and Shepelyansky \cite{PS08}), and there is ``a clear tension'' with theoretical and mathematical results. For a Klein--Gordon chain in equilibrium De Roeck, Huveneers and Pro\'sniak compared numerics with a theorem, and they conclude that ``the state-of-the-art numerics may well be unable to capture the long-time behavior of such classical disordered systems'' \cite[abstract]{DHP24}. Basko's heuristic theory for \eqref{eq:NLS} with $p=1$, strong disorder and weak nonlinearity predicts that the size of a packet grows like $\exp((C\log t)^{1/3})$, as long as his macroscopic equations apply \cite[(3.8)]{Bas11}. Wang and Zhang conjectured that the displacement of the wavefront is of order $t^{0+}$, possibly logarithmic, as $t\to\infty$; we quote this from \cite[Conjecture~1.1]{CSZ21}. Corollary~\ref{cor:participation} shows that the participation number does not grow like a power of $t$ as $t\to\infty$. It says nothing about the times that simulations can reach, and nothing about the front and the second moment.
+
+\emph{The second moment.} Bourgain and Wang \cite{BW07} considered nonlinear terms whose coefficients decay in space. If the hopping $\eps$ is small depending on $\beta>0$ and $\gamma>0$, and if the coefficient at the site $x$ is at most $|\eps|\,|x|^{-\beta}$, then $\bigl(\sum_xx^2|u(x,t)|^2\bigr)^{1/2}<t^\gamma$ as $t\to\infty$. We quote this from \cite[Theorem~3.1]{Bo06}. For the constant coefficient in \eqref{eq:NLS} a comparable bound is an open problem \cite[p.~2]{MSWZ26}. A preprint of 2020 that announced such a bound (Cong and Shi, arXiv:2008.10171) was withdrawn by its authors on 6 March 2023.
+
+\emph{Long finite times.} The following table lists results on \eqref{eq:NLS} in dimension one for small $\lambda$; the first four papers treat the cubic equation. Here $\tau=|\eps|+|\lambda|$, the letters $c$ and $A$ stand for a constant and for an arbitrary number, and ``mass'' means that the mass outside a ball is controlled.
+\smallskip
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{llll}
+\hline
+ & hopping & times & what is controlled\\
+\hline
+\cite[Theorem~1.1]{WZ09} & small & $\tau^{-A}$ & mass\\
+\cite[Theorem~1.2]{CSZ21} & small & $\exp(c|\log\tau|^2/\log|\log\tau|)$ & mass\\
+\cite[Theorem~1.1]{MSWZ26}, preprint & small & $\exp(c|\log\tau|^2/\log|\log\tau|)$ & second moment\\
+\cite{FKS08}, see below & fixed & $\lambda^{-2}$ & exponential decay\\
+\cite[Theorem~7]{EV26}, unrefereed & fixed & $|\lambda|^{-A}$ & exponential decay\\
+Theorem~\ref{thm:long} & fixed & $\exp(c(\log\frac1{|\lambda|})^{4/3})$ & mass\\
+\hline
+\end{tabular}
+\end{center}
+\medskip\noindent
+If the hopping tends to $0$ together with $\lambda$, longer times than in Theorem~\ref{thm:long} are known; in higher dimension Cong, Shi and Wu \cite[Theorem~1.1]{CSW24} reach the times $\tau^{-A}$, for every $A$, if the datum is small in a weighted norm of sufficiently high order. Wang and Zhang explain why they need small hopping: with the basis of the eigenfunctions they ``would have needed precise information on how the eigenfunctions vary as the potential varies'' \cite[p.~2]{WZ09}. For fixed hopping the only unconditional result in a refereed paper that we know for \eqref{eq:NLS} is that of Fishman, Krivolapov and Soffer \cite{FKS08}, for times of the order $\lambda^{-2}$. We had no access to \cite{FKS08} and quote it from \cite[p.~3]{FKS09}, \cite[p.~3]{CSZ21} and \cite[Section~1.3]{MSWZ26}. The same authors study all orders in $\lambda$ in \cite{FKS09}. According to \cite[p.~3]{CSZ21} this gives times of the order $|\lambda|^{-A}$ for every $A$, but the work is ``only partly rigorous'' \cite[p.~4]{FKS09}, because the bounds for the small denominators are conjectures there. Mi, Sun, Wang and Zhao call the case of fixed hopping a ``more challenging problem'' and intend to study it in future work \cite[Section~1.3]{MSWZ26}. In the companion paper \cite[Theorem~7]{EV26} exponentially localized data are considered, for almost every $V$ and $|\lambda|\le\lambda_0$, where $\lambda_0$ depends on $V$, on the exponent $A$ and on the datum; the solution stays exponentially localized. Theorem~\ref{thm:long} reaches longer times, it holds for all data in $\ell^2$ and it has an explicit probability, but it controls only the mass outside a ball. For a Klein--Gordon chain with fixed linear hopping, in thermal equilibrium, De Roeck, Huveneers and Pro\'sniak \cite{DHP25} proved that localization persists for times longer than every power of the inverse of the anharmonicity.
+
+For some lattices of nonlinear oscillators with a random potential, localization for very long times was proved in 1988 by Benettin, Fr\"ohlich and Giorgilli \cite{BFG88}; we quote this from \cite[p.~2]{CSZ21}.
+
+There are special solutions that stay localized for all times. For chains with $\eps=0$ and a nonlinear coupling of short range Fr\"ohlich, Spencer and Wayne \cite{FSW86} constructed invariant tori of full dimension, on which the actions decay faster than exponentially in space; we quote this from \cite[(3.24)--(3.27)]{Bo04}. For \eqref{eq:NLS} there are, for example, the quasi-periodic solutions of \cite{BW08} (small $\eps$ and $\lambda$) and of Liu and Wang \cite[Theorem~1.1]{LW24} (dimension one, arbitrary disorder, small $\lambda$). For \eqref{eq:NLS} with $p=1$ Johansson, Kopidakis and Aubry give empirical arguments, but no proof, that square summable invariant tori of infinite dimension appear ``with a finite probability for a given initial condition with sufficiently small norm'' \cite[abstract]{JKA10}.
+
+\emph{Integer combinations of eigenvalues.} The question how often an integer combination of eigenvalues of the Anderson model is small was raised by Aizenman and Warzel \cite[p.~3]{AW09} and by Fishman, Krivolapov and Soffer \cite{FKS08a}, in both cases because of the nonlinear equation. Theorem~3.1 of \cite{AW09} treats eigenvalues whose eigenfunctions have sufficiently different profiles. Theorem~7 of the preprint \cite{FKS08a} states a bound for a fractional moment of $1/|\sum_kc_kE_{i_k}|$ outside a set of probability $\delta$, with a constant whose dependence on $\delta$ is not specified. In \cite{FKS09} the bound that is needed is a conjecture (Conjecture~3 and Corollary~4 there), and a rigorous proof is named as an open problem \cite[Section~8]{FKS09}; see also \cite[Sections~3.3 and~5.1(iv)]{FKS12}. For two eigenvalues near two fixed energies in dimension one Klopp \cite[Lemma~2.4 and its proof]{Kl11} shows that a small gradient of their difference forces many conditions on the potential, which has a small probability. This is the idea of Step~2 in Section~\ref{sec:comb} in the case of two eigenvalues. Liu and Wang \cite[Theorems~2.1 and~2.5]{LW24} use the Minami estimate and the variation of one site for combinations of finitely many eigenvalues with eigenfunctions far from each other, and up to two further ones. De Roeck, Huveneers and Pro\'sniak \cite[Theorem~5]{DHP25} treat integer combinations of the square roots of the eigenvalues, by a method which, as they remark on p.~4, would not have worked for the Schr\"odinger equation. Two results are of a different kind, and we have read only their abstracts: for every bounded potential in dimension one Rivkind, Krivolapov, Fishman and Soffer \cite{RKFS11} bound the distance of the eigenvalues on $N$ sites from below by $Ce^{-bN}$, and for a white noise potential on an interval Dong, Jian and Yuan \cite{DJY26} show that almost surely no non-trivial integer combination of eigenvalues vanishes. Further references are given in \cite[Section~1.7]{EV26}.
+
+The companion paper \cite{EV26} proves lower bounds for all linear combinations of eigenvalues, also in higher dimension and in infinite volume. In dimension one its Proposition~20 is stronger than our Proposition~\ref{prop:comb} (Section~\ref{subsec:remcomb}). So it is only the proof of Proposition~\ref{prop:comb} for which we claim something new, namely the recursion \eqref{eq:rec1}--\eqref{eq:rec2} with its stages, by which the potential at many sites is determined by its values at the sites before.
+
+\emph{The perturbative scheme.} The scheme in Section~\ref{sec:cut}, and the observation that by a symmetry the current contains no resonant terms, go back to Huveneers \cite[Section~4.1]{Huv13}. In the basis of the eigenmodes of a chain with fixed linear hopping (Klein--Gordon, small anharmonicity) the scheme was described heuristically in \cite[Section~5.1]{Huv13} and carried out in \cite[Sections~4.1--4.2]{DHP25}. The two cuts, and an order of the scheme that grows as the maximum decreases, are taken from \cite{DGHH26}. Centres of modes are used in \cite[Section~6.1]{DHP25} for estimating the expansion. New here is the definition \eqref{eq:Nb} of the mass to the right of a cut, in which the modes are counted by their centres.
+
+As far as we know, Theorems~\ref{thm:max} and~\ref{thm:long} are new. The search of the literature was closed on 30 December 2026.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+\emph{Two cuts.} Let $\mu$ be small. Suppose that $|u(y,t_1)|^2=\mu$ at some site $y$, that $|u|^2\le\mu$ near $y$ for $t_1\le t\le t_2$, and that $|u|^2<\mu^2$ at the time $t_2$. We choose two points $b_1<y<b_2$, the cuts, at a distance of at most $1/(40\mu)$ from $y$. At the time $t_1$ the mass between the cuts is at least $\mu$. At the time $t_2$ it is at most about $\mu^2/(20\mu)$. So at least the mass $\mu/3$ has crossed one of the cuts. We show that for well chosen cuts this takes a time that is longer than every power of $1/\mu$.
+
+\emph{The current.} Near a cut $b$ we use the eigenfunctions $\vphi_i$ of the linear operator in a box around $b$ whose length is a power of $\log\frac1\mu$. Let $E_i$ be the eigenvalues and $a_i$ the coefficients of $u$. We define the mass $N_b$ to the right of $b$ as the mass to the right of the box plus the sum of $|a_i|^2$ over the modes with centre to the right of $b$. The linear equation does not change $|a_i|^2$. So up to very small errors $\frac d{dt}N_b$ is a polynomial $J$ in the $a_i$ and $\bar a_i$ of degree $2p+2$, whose size is $\mu^{p+1}$ up to factors that are powers of $\log\frac1\mu$. This is not enough for long times. But the monomials in $J$ oscillate with the frequencies $f_k=\sum_ik_iE_i$. Therefore $J$ is the time derivative of a small quantity, plus a polynomial of higher degree that is smaller by a factor of about $\mu^p/\kappa$, if $|f_k|\ge\kappa$. After $K$ steps the gain is a power of $\mu$ with an exponent proportional to $K$. A monomial with $k=0$ could not be removed in this way. Such monomials do not occur, because the equation is invariant under time reversal.
+
+\emph{Small denominators.} In $K$ steps we meet vectors $k$ with $|k|_1\le m=2pK+2$. By Proposition~\ref{prop:comb} we may take $\kappa=\mu^{1/4}$, if $m^3$ is at most a small multiple of $\log\frac1\mu$. So $K$ is of the order $(\log\frac1\mu)^{1/3}$, and a mass of the order $\mu$ cannot cross the cut before the time $T=\frac18\mu^{-K/4}$, which is about $\exp(c(\log\frac1\mu)^{4/3})$. This is the origin of the exponents $4/3$ and $3/4$. A given point is a good cut with probability close to one, and for almost every $V$ there are good cuts near every site $y$ that matters.
+
+\emph{Proposition~\ref{prop:comb}.} The derivative of $f_k$ with respect to $V_x$ is $\sum_ik_i\vphi_i(x)^2$. If it is not small at some site $x$, then $f_k$ is rarely small. The difficulty is that it can be small at all sites; Section~\ref{subsec:remcomb} contains an example. In this case we compare its values at two neighbouring sites $x$ and $x+1$. By the eigenvalue equation the value at $x+1$ is a quadratic polynomial in $V_x$, whose coefficients depend only on the $E_i$ and on the values of the $\vphi_i$ at $x$ and $x-1$. So either $V_x$ is determined, up to a small error, by the potential at the sites before $x$ and by finitely many parameters, or the coefficient of $V_x$ is small. If the second case occurs at two neighbouring sites, then $\sum_ik_iE_i\vphi_i^2$ is small at the second one of them, too, and the argument can be repeated with this function. After fewer than $m$ stages this leads to a contradiction, because one of the $\vphi_i$ would be too small at two neighbouring sites that are close to its maximum. Hence there are many sites at which $V_x$ is determined by the past. The probability of this is so small that it compensates for the number of choices of the parameters.
+
+\subsection{What stays open}\label{subsec:open}
+The following questions are not answered here: localization for all times, that is, the question of Bourgain and Wang; whether $M(t)$ can tend to $0$; bounds for the second moment, and for fixed $\lambda$ bounds for the mass outside a ball as $t\to\infty$; higher dimension; other potentials, see (5) in Section~\ref{subsec:notsay}. We do not claim that the exponents $3/4$, $4/3$ and $5/3$ are optimal.
+
+\subsection{Plan and conventions}\label{subsec:plan}
+Section~\ref{sec:notation} contains the reductions and the definition of a good cut. Section~\ref{sec:cut} shows that almost no mass crosses a good cut (Lemma~\ref{lem:cut}). Proposition~\ref{prop:comb} is proved in Section~\ref{sec:comb}. In Section~\ref{sec:good} we choose the parameters and show that good cuts are frequent. The proofs of Theorem~\ref{thm:max} and Theorem~\ref{thm:long} with their corollaries are in Sections~\ref{sec:proof1} and~\ref{sec:proof2}. Section~\ref{sec:remarks} contains remarks on the role of the dimension and of the exponents.
+
+By $c>0$ and $C<\infty$ we denote constants that may change from line to line. We always say on what they depend. Constants with an index ($C_W$, $C_1$, $c_0$ and so on) are fixed. The logarithm is the natural one, and $\N=\{0,1,2,\dots\}$.
+
+\section{Reductions and notation}\label{sec:notation}
+
+\subsection{Hopping one}\label{subsec:hopping}
+If $\eps<0$, then $(-1)^xu(x,t)$ solves \eqref{eq:NLS} with $-\eps$ in place of $\eps$ and with the same $V$ and $\lambda$, and $|u|$ is not changed. So we may assume $\eps>0$. Then $\tilde u(x,t)=u(x,t/\eps)$ solves \eqref{eq:NLS} with $1$, $V/\eps$, $\lambda/\eps$ in place of $\eps$, $V$, $\lambda$. The density of $V_x/\eps$ is $\eps\rho(\eps\,\cdot)$. It satisfies \eqref{eq:rho} with $\eps\rho_0$ and $\max\{1,B/\eps\}$ in place of $\rho_0$ and $B$.
+
+Suppose that Theorem~\ref{thm:max} is known for hopping one. We apply it to $\tilde u$ and get an event for the potential $V/\eps$, that is, an event for $V$ that depends only on $\eps$ and $\rho$, and a constant $\tilde C(p,\eps,\rho)$. If $\tilde t^*$ is the time for $\tilde u$, then
+\[\max_x|u(x,t)|^2=\max_x|\tilde u(x,\eps t)|^2\ge\exp\bigl(-\tilde C(\log(\eps t))^{3/4}\bigr)\qquad\text{for }\eps t\ge\tilde t^*\ge1.\]
+For $t\ge\max\{1,\eps,\tilde t^*/\eps\}$ we have $0\le\log(\eps t)\le2\log t$. So Theorem~\ref{thm:max} holds for $u$ with $C=2\tilde C$. Theorem~\ref{thm:long} will be reduced to hopping one in Section~\ref{sec:proof2}.
+
+In Sections~\ref{sec:notation}--\ref{sec:proof1} we therefore consider
+\begin{equation}\label{eq:NLS1}
+i\,\partial_tu=Hu+\lambda|u|^{2p}u,\qquad H=\Delta+V,
+\end{equation}
+where the $V_x$ are independent with a common density $\rho$ that satisfies \eqref{eq:rho}.
+
+\subsection{Boxes, modes, and the mass to the right of a point}\label{subsec:modes}
+For $b\in\Z$ and integers $K,r\ge1$ put
+\begin{equation}\label{eq:box}
+R=(2K+2)r,\qquad\Lambda_b=\ivl{b-R}{b+R},\qquad n=2R+1,\qquad m=2pK+2.
+\end{equation}
+Let $H_b$ be the restriction of $H$ to $\ell^2(\Lambda_b)$, that is, the matrix that consists of the matrix elements of $H$ between points of $\Lambda_b$. It is a real symmetric tridiagonal matrix with entries $1$ next to the diagonal. By the eigenvalue equation an eigenvector is determined by its value at the first point of $\Lambda_b$. So the eigenvalues $E_1<\dots<E_n$ of $H_b$ are simple. Let $\vphi_1,\dots,\vphi_n$ be real orthonormal eigenvectors. They are determined up to a sign, and nothing below depends on the signs. The \emph{centre} $x_i$ of $\vphi_i$ is the smallest point of $\Lambda_b$ at which $|\vphi_i|$ is maximal. Since $\sum_{x\in\Lambda_b}\vphi_i(x)^2=1$,
+\begin{equation}\label{eq:centre}
+|\vphi_i(x_i)|\ge n^{-1/2}.
+\end{equation}
+For $u\in\ell^2(\Z)$ put
+\begin{gather}\label{eq:ai}
+a_i=\sum_{x\in\Lambda_b}\vphi_i(x)u(x),\qquad\text{so that}\quad u(x)=\sum_ia_i\vphi_i(x)\quad(x\in\Lambda_b),\\
+\label{eq:Nb}
+N_b(u)=\sum_{x>b+R}|u(x)|^2+\sum_{i:\,x_i>b}|a_i|^2.
+\end{gather}
+By Parseval's identity
+\begin{equation}\label{eq:parseval}
+\sum_i|a_i|^2=\sum_{x\in\Lambda_b}|u(x)|^2,\qquad\text{hence}\quad\sum_{x>b+R}|u(x)|^2\le N_b(u)\le\sum_{x\ge b-R}|u(x)|^2.
+\end{equation}
+We regard $N_b(u)$ as the mass of $u$ to the right of $b$. The numbers $a_i$, $x_i$ and $N_b(u)$ depend also on $R$ and $V$.
+
+\subsection{Good cuts}\label{subsec:goodcuts}
+Let $\theta,\kappa\in(0,1)$. The point $b$ is called a \emph{good cut} for the parameters $p,K,r,\theta,\kappa$ if
+\begin{itemize}
+\item[\Loc] $|\vphi_i(x)|\le\theta$ for all $i$ and all $x\in\Lambda_b$ with $|x-x_i|\ge r$, and
+\item[\NR] $\bigl|\sum_ik_iE_i\bigr|\ge\kappa$ for all $k\in\Z^n$ with $0<|k|_1\le m$.
+\end{itemize}
+The exponent $p$ enters through $m=2pK+2$. Whether $b$ is a good cut depends only on the numbers $V_x$, $x\in\Lambda_b$. So for points $b$ with disjoint boxes $\Lambda_b$ these events are independent. The parameters will be chosen in Section~\ref{sec:good} as functions of one small number $\mu$.
+
+\section{Almost no mass crosses a good cut}\label{sec:cut}
+
+\begin{lemma}\label{lem:cut}
+Let $b$ be a good cut for the parameters $p,K,r,\theta,\kappa$, and let $R$, $n$ be as in \eqref{eq:box}. Let $u$ solve \eqref{eq:NLS1}, and let $\nu=\sum_x|u(x,t)|^2$. Let $\mu>0$ and $t_1<t_2$ be such that $|u(x,t)|^2\le\mu$ for all $x\in\Lambda_b$ and $t\in[t_1,t_2]$. Assume that $n\mu\le1$ and
+\begin{equation}\label{eq:varpi}
+\varpi:=\frac{2(pK+1)\,|\lambda|\,n^{2p+1}\mu^p}{\kappa}\ \le\ \frac12.
+\end{equation}
+Then
+\begin{multline*}
+|N_b(u(t_2))-N_b(u(t_1))|\le4n^2\mu\varpi\\
++(t_2-t_1)\Bigl[2|\lambda|n^{p+3}\mu\varpi^K+16(p+1)^2(1+|\lambda|)(1+\nu)Kn^{p+3}\theta\Bigr].
+\end{multline*}
+\end{lemma}
+
+The first term on the right is small because $\mu$ is small, and it does not grow with time. In the bracket $\varpi^K$ is the gain of the $K$ steps of the scheme, and $\theta$ is the error made by neglecting the tails of the eigenfunctions.
+
+\subsection{Proof of Lemma~\ref{lem:cut}}\label{subsec:proofcut}
+We write $\Lambda=\Lambda_b$. Sums over $i$ without further specification run over $1\le i\le n$. The variable $t$ is often omitted.
+
+\subsubsection*{Step 1: equations of motion}
+For $x\in\Lambda$ we have $(Hu)(x)=(H_bu|_\Lambda)(x)+1_{x=b+R}\,u(b+R+1)+1_{x=b-R}\,u(b-R-1)$. We take the scalar product of \eqref{eq:NLS1} with $\vphi_i$ and get
+\begin{gather}\label{eq:motion}
+i\,a_i'=E_ia_i+\lambda G_i+e_i,\\
+\notag G_i=\sum_{x\in\Lambda}\vphi_i(x)|u(x)|^{2p}u(x),\qquad e_i=\vphi_i(b+R)\,u(b+R+1)+\vphi_i(b-R)\,u(b-R-1).
+\end{gather}
+On $\Lambda$ let
+\[u_>(x)=\sum_{i:\,x_i>b}a_i\vphi_i(x),\qquad u_\le(x)=\sum_{i:\,x_i\le b}a_i\vphi_i(x),\qquad\text{so that}\quad u=u_>+u_\le .\]
+From \eqref{eq:NLS1} we get $\frac d{dt}|u(x)|^2=2\im\bigl(\bar u(x)(u(x+1)+u(x-1))\bigr)$, because $V$ and $|u|^{2p}$ are real. In the sum over all $x>b+R$ the two terms that belong to a pair of neighbours $x,x+1>b+R$ cancel, since $\im(\bar u(x)u(x+1))+\im(\bar u(x+1)u(x))=0$. So
+\[\frac d{dt}\sum_{x>b+R}|u(x)|^2=2\im\bigl(\bar u(b+R+1)u(b+R)\bigr).\]
+From \eqref{eq:motion} we get $\frac d{dt}|a_i|^2=2\lambda\im(\bar a_iG_i)+2\im(\bar a_ie_i)$. We sum over all $i$ with $x_i>b$. Since $\sum_{x_i>b}\bar a_iG_i=\sum_{x\in\Lambda}|u|^{2p}\,\bar u_>u$ and since $\bar u_>u_>$ is real,
+\begin{equation}\label{eq:current}
+\frac d{dt}N_b(u)=J+\cE_0,\qquad J=2\lambda\sum_{x\in\Lambda}|u|^{2p}\im(\bar u_>u_\le)=-i\lambda\sum_{x\in\Lambda}|u|^{2p}\bigl(\bar u_>u_\le-u_>\bar u_\le\bigr).
+\end{equation}
+The remaining terms are
+\begin{multline*}
+\cE_0=2\im\bigl(\bar u(b+R+1)u(b+R)\bigr)+2\im\bigl(\bar u_>(b+R)u(b+R+1)\bigr)+2\im\bigl(\bar u_>(b-R)u(b-R-1)\bigr)\\
+=2\im\bigl(\bar u(b+R+1)\,u_\le(b+R)\bigr)+2\im\bigl(\bar u_>(b-R)\,u(b-R-1)\bigr),
+\end{multline*}
+because $\im(\bar u_>(b+R)u(b+R+1))=-\im(\bar u(b+R+1)u_>(b+R))$. If $x_i\le b$, then $|b+R-x_i|\ge R\ge r$, and if $x_i>b$, then $|b-R-x_i|>R\ge r$. So by \Loc{} only eigenfunctions of modulus at most $\theta$ occur in $u_\le(b+R)$ and in $u_>(b-R)$. Since $\sum_i|a_i|\le n^{1/2}(\sum_i|a_i|^2)^{1/2}\le n^{1/2}\nu^{1/2}$ and $|u(x)|\le\nu^{1/2}$,
+\begin{equation}\label{eq:E0}
+|\cE_0|\le4n^{1/2}\nu\theta .
+\end{equation}
+
+\subsubsection*{Step 2: polynomials}
+We use polynomials $F=\sum_{\alpha,\beta\in\N^n}F_{\alpha\beta}\,a^\alpha\bar a^\beta$ in $2n$ independent variables $a_i$, $\bar a_i$. Afterwards they are evaluated at the values $a_i(t)$ and at their complex conjugates. We say that $F$ has \emph{bidegree} $(q,q')$ if $|\alpha|_1=q$ and $|\beta|_1=q'$ for all its monomials. Put $\|F\|=\sum_{\alpha,\beta}|F_{\alpha\beta}|$. Then $\|FG\|\le\|F\|\,\|G\|$, and if $F$ has bidegree $(q,q')$, then $\sum_i\|\partial_{a_i}F\|\le q\|F\|$, $\sum_i\|\partial_{\bar a_i}F\|\le q'\|F\|$ and
+\begin{equation}\label{eq:eval}
+|F(a,\bar a)|\le\|F\|\,A^{q+q'}\quad\text{on }[t_1,t_2],\qquad A:=(n\mu)^{1/2}\le1,
+\end{equation}
+because $\sum_i|a_i|^2=\sum_{x\in\Lambda}|u(x)|^2\le n\mu$.
+
+The matrix $(\vphi_i(x))$ is orthogonal, so $\sum_i\vphi_i(x)^2=1$ for $x\in\Lambda$. Hence the linear forms $u(x)=\sum_i\vphi_i(x)a_i$, $u_>(x)$ and $u_\le(x)$ have norm at most $n^{1/2}$. We insert these sums for all factors in $G_i$ and in $J$ and expand the products. This gives $G_i$ and $J$ as sums of \emph{terms}; each term belongs to a point $x\in\Lambda$ and to a choice of $2p+1$ or $2p+2$ indices. For the sum of the absolute values of the coefficients of all terms we get
+\begin{equation}\label{eq:normGJ}
+\|G_i\|\le\sum_{x\in\Lambda}|\vphi_i(x)|\,(n^{1/2})^{2p+1}\le n^{p+1},\qquad\|J\|\le2|\lambda|\,n\,(n^{1/2})^{2p+2}=2|\lambda|n^{p+2},
+\end{equation}
+where $\sum_{x}|\vphi_i(x)|\le n^{1/2}$ was used. If a polynomial consists of some of the terms of $G_i$ or $J$ with unchanged coefficients, then its norm has the same bound.
+
+The \emph{swap} $F\mapsto F^*$ exchanges $a_i$ and $\bar a_i$ for all $i$, that is, $(F^*)_{\alpha\beta}=F_{\beta\alpha}$. The coefficients are not conjugated. The $\vphi_i$ are real. So $G_i$ has real coefficients, the complex conjugate of its value is the value of $\bar G_i:=G_i^*$, and by \eqref{eq:current}
+\begin{equation}\label{eq:odd}
+J^*=-J .
+\end{equation}
+For $k\in\Z^n$ let $f_k=\sum_ik_iE_i$. By \eqref{eq:motion} and its complex conjugate, along the solution
+\begin{equation}\label{eq:dF}
+\frac d{dt}F=-i\sum_{\alpha,\beta}f_{\alpha-\beta}F_{\alpha\beta}\,a^\alpha\bar a^\beta-i\sum_i\Bigl[\partial_{a_i}F\,(\lambda G_i+e_i)-\partial_{\bar a_i}F\,(\lambda\bar G_i+\bar e_i)\Bigr],
+\end{equation}
+since $\sum_iE_i(a_i\partial_{a_i}-\bar a_i\partial_{\bar a_i})a^\alpha\bar a^\beta=f_{\alpha-\beta}\,a^\alpha\bar a^\beta$.
+
+\subsubsection*{Step 3: near and far modes}
+For $1\le j\le K+1$ let
+\[I_j=\{i:|x_i-b|<2jr\}.\]
+Let $J_1$ be the sum of those terms of $J$ for which all $2p+2$ indices belong to $I_1$. For $1\le j\le K$ and $i\in I_j$ let $G_i^{(j)}$ be the sum of those terms of $G_i$ for which all $2p+1$ indices belong to $I_{j+1}$. We claim that
+\begin{equation}\label{eq:far}
+\|J-J_1\|\le4(p+1)|\lambda|\,n^{p+3}\theta,\qquad\|G_i-G_i^{(j)}\|\le(2p+2)\,n^{p+2}\theta\quad(i\in I_j).
+\end{equation}
+
+For the first bound consider a term of $J$ at the point $x$ that has an index $i'\notin I_1$. Suppose that all $2p+2$ eigenfunctions in this term have modulus larger than $\theta$ at $x$. By \Loc{} all their centres have distance less than $r$ from $x$. One of the centres is $>b$, because the term contains a factor from $u_>$ or $\bar u_>$. Another one is $\le b$, because the term contains a factor from $u_\le$ or $\bar u_\le$. So $|x-b|<r$ and $|x_{i'}-b|<2r$, a contradiction to $i'\notin I_1$. Hence in each such term one of the $2p+2$ eigenfunctions has modulus at most $\theta$ at $x$. There are $2p+2$ possibilities for its position. The sum over its index gives at most $n\theta$, and the sums over the other indices give at most $n^{1/2}$ each. So the sum of the absolute values of the coefficients of these terms is at most
+\[2|\lambda|\sum_{x\in\Lambda}(2p+2)\,n\theta\,(n^{1/2})^{2p+1}=4(p+1)|\lambda|\,n^{p+5/2}\theta\le4(p+1)|\lambda|\,n^{p+3}\theta .\]
+
+For the second bound let $i\in I_j$, and consider a term of $G_i$ at the point $x$ that has an index $i'$ with $|x_{i'}-b|\ge2(j+1)r$. Then $|x_i-x_{i'}|>2r$. So $x$ has distance at least $r$ from $x_i$ or from $x_{i'}$, and by \Loc{} one of the numbers $|\vphi_i(x)|$, $|\vphi_{i'}(x)|$ is at most $\theta$. In the second case there are $2p+1$ possibilities for the position of $i'$. So the sum of the absolute values of the coefficients of these terms is at most
+\[\sum_{x\in\Lambda}\Bigl[\theta\,(n^{1/2})^{2p+1}+|\vphi_i(x)|\,(2p+1)\,n\theta\,(n^{1/2})^{2p}\Bigr]\le(2p+2)\,n^{p+3/2}\theta\le(2p+2)\,n^{p+2}\theta .\]
+This proves \eqref{eq:far}.
+
+Finally let $i\in I_K$. Then $|b\pm R-x_i|>R-2Kr=2r$. So by \Loc
+\begin{equation}\label{eq:ei}
+|e_i|\le2\theta\nu^{1/2}\qquad(i\in I_K).
+\end{equation}
+
+\subsubsection*{Step 4: the scheme}
+Let $q_j=pj+1$. We define polynomials $J_j$ for $1\le j\le K+1$ and $U_j$ for $1\le j\le K$ with the following properties: $J_j$ and $U_j$ have bidegree $(q_j,q_j)$ and contain only variables $a_i,\bar a_i$ with $i\in I_j$, and
+\begin{equation}\label{eq:parity}
+J_j^*=-J_j,\qquad U_j^*=U_j .
+\end{equation}
+The polynomial $J_1$ was defined in Step 3. It has these properties: the swap exchanges the terms of $J$ in pairs, by \eqref{eq:odd} with the opposite sign, and it does not change the set of indices of a term. Given $J_j$ with $1\le j\le K$ put
+\begin{equation}\label{eq:scheme}
+\begin{gathered}
+(U_j)_{\alpha\beta}=-i\,\frac{(J_j)_{\alpha\beta}}{f_{\alpha-\beta}}\quad(\alpha\ne\beta),\qquad(U_j)_{\alpha\alpha}=0,\\
+J_{j+1}=-i\lambda\sum_{i\in I_j}\Bigl[\partial_{a_i}U_j\,G_i^{(j)}-\partial_{\bar a_i}U_j\,\overline{G_i^{(j)}}\Bigr].
+\end{gathered}
+\end{equation}
+Here $\overline{G_i^{(j)}}$ stands for the polynomial $(G_i^{(j)})^*$. For $\alpha\ne\beta$ we have $0<|\alpha-\beta|_1\le2q_j\le2pK+2=m$, so $|f_{\alpha-\beta}|\ge\kappa$ by \NR. For $\alpha=\beta$ we have $(J_j)_{\alpha\alpha}=0$, because $J_j^*=-J_j$. \emph{This is the only place where resonant monomials could occur, and there are none.} Since $f_{-k}=-f_k$, we get
+\[(U_j^*)_{\alpha\beta}=(U_j)_{\beta\alpha}=-i\,\frac{(J_j)_{\beta\alpha}}{f_{\beta-\alpha}}=-i\,\frac{-(J_j)_{\alpha\beta}}{-f_{\alpha-\beta}}=(U_j)_{\alpha\beta}.\]
+The swap exchanges $\partial_{a_i}U_j\,G_i^{(j)}$ and $\partial_{\bar a_i}U_j\,\overline{G_i^{(j)}}$, because $U_j^*=U_j$. So $J_{j+1}^*=-J_{j+1}$. The bidegree of $J_{j+1}$ is $(q_j+p,q_j+p)=(q_{j+1},q_{j+1})$, and $J_{j+1}$ contains only variables with index in $I_{j+1}$. By \eqref{eq:normGJ} and since $q_j\le pK+1$ for $j\le K$,
+\begin{equation}\label{eq:Gamma}
+\|U_j\|\le\frac{\|J_j\|}\kappa,\qquad\|J_{j+1}\|\le2q_j|\lambda|n^{p+1}\|U_j\|\le\Gamma\|J_j\|,\qquad\Gamma:=\frac{2(pK+1)|\lambda|n^{p+1}}\kappa .
+\end{equation}
+We apply \eqref{eq:dF} to $F=U_j$. By \eqref{eq:scheme} the first sum gives $(-i)(-i)J_j=-J_j$. The index $i$ in the second sum runs only through $I_j$. We write $G_i=G_i^{(j)}+(G_i-G_i^{(j)})$ and get
+\begin{equation}\label{eq:dU}
+\frac d{dt}U_j=-J_j+J_{j+1}+\cE_j^{\far}+\cE_j^{\bd}
+\end{equation}
+with
+\begin{align*}
+\cE_j^{\far}&=-i\lambda\sum_{i\in I_j}\Bigl[\partial_{a_i}U_j\,\bigl(G_i-G_i^{(j)}\bigr)-\partial_{\bar a_i}U_j\,\overline{\bigl(G_i-G_i^{(j)}\bigr)}\Bigr],\\
+\cE_j^{\bd}&=-i\sum_{i\in I_j}\Bigl[\partial_{a_i}U_j\,e_i-\partial_{\bar a_i}U_j\,\bar e_i\Bigr].
+\end{align*}
+We add \eqref{eq:current} and \eqref{eq:dU} for $j=1,\dots,K$. The $J_j$ cancel except for the first and the last one, and we obtain the exact identity
+\begin{equation}\label{eq:identity}
+\frac d{dt}\Bigl(N_b(u)+\sum_{j=1}^KU_j\Bigr)=J_{K+1}+(J-J_1)+\sum_{j=1}^K\bigl(\cE_j^{\far}+\cE_j^{\bd}\bigr)+\cE_0 .
+\end{equation}
+
+\subsubsection*{Step 5: bounds on $[t_1,t_2]$}
+By \eqref{eq:normGJ}, which holds also for $J_1$, and by \eqref{eq:Gamma} we have $\|J_j\|\le2|\lambda|n^{p+2}\Gamma^{j-1}$ and $\|U_j\|\le2|\lambda|n^{p+2}\kappa^{-1}\Gamma^{j-1}\le n\Gamma^j$. Note that $\Gamma A^{2p}=\varpi\le\frac12$. By \eqref{eq:eval},
+\begin{gather*}
+|U_j|\le n\Gamma^jA^{2q_j}=n\Gamma^jA^{2pj+2}=n\varpi^jA^2=n^2\mu\,\varpi^j,\qquad\sum_{j=1}^K|U_j|\le2n^2\mu\varpi,\\
+|J_{K+1}|\le2|\lambda|n^{p+2}\,\Gamma^KA^{2p(K+1)+2}\le2|\lambda|n^{p+2}\,\varpi^KA^2=2|\lambda|n^{p+3}\mu\,\varpi^K,
+\end{gather*}
+where $A\le1$ was used in the second line. By \eqref{eq:far} and $A\le1$ we have $|J-J_1|\le4(p+1)|\lambda|n^{p+3}\theta$. The derivatives of $U_j$ have total degree $2q_j-1$, and $\|U_j\|A^{2q_j-1}\le n\Gamma^jA^{2pj+1}\le n\varpi^j$. So by \eqref{eq:far} and \eqref{eq:ei}
+\[|\cE_j^{\far}|\le2q_j|\lambda|\,(2p+2)n^{p+2}\theta\cdot n\varpi^j,\qquad|\cE_j^{\bd}|\le2q_j\cdot2\theta\nu^{1/2}\cdot n\varpi^j .\]
+We use $q_j\le pK+1\le(p+1)K$, $\sum_{j\ge1}\varpi^j\le1$, $\nu^{1/2}\le1+\nu$ and \eqref{eq:E0}. This gives
+\begin{multline*}
+|J-J_1|+\sum_{j=1}^K\bigl(|\cE_j^{\far}|+|\cE_j^{\bd}|\bigr)+|\cE_0|\\
+\le\theta Kn^{p+3}\bigl[4(p+1)|\lambda|+4(p+1)^2|\lambda|+4(p+1)(1+\nu)+4\nu\bigr]\\
+\le16(p+1)^2(1+|\lambda|)(1+\nu)Kn^{p+3}\theta .
+\end{multline*}
+We integrate \eqref{eq:identity} over $[t_1,t_2]$. The values of $\sum_jU_j$ at $t_1$ and $t_2$ contribute at most $2\cdot2n^2\mu\varpi$. This proves Lemma~\ref{lem:cut}. \qed
+
+\subsection{Why there are no resonant terms}\label{subsec:reversal}
+The proof of \eqref{eq:parity} can be read as follows. For polynomials in $a_i,\bar a_i$ let
+\[\{F,G\}=-i\sum_i\bigl(\partial_{a_i}F\,\partial_{\bar a_i}G-\partial_{\bar a_i}F\,\partial_{a_i}G\bigr),\qquad H_0=\sum_iE_i|a_i|^2,\qquad P_0=\frac\lambda{p+1}\sum_{x\in\Lambda}|u(x)|^{2p+2}.\]
+Then $\partial_{\bar a_i}P_0=\lambda G_i$, and up to the boundary terms $e_i$ the equations \eqref{eq:motion} say that $\frac d{dt}F=\{F,H_0+P_0\}$. The swap corresponds to time reversal, because $\overline{u(x,-t)}$ solves \eqref{eq:NLS1} if $u$ does. It satisfies $\{F,G\}^*=-\{F^*,G^*\}$. Call $F$ even if $F^*=F$, and odd if $F^*=-F$. Then the bracket of two even polynomials is odd, and the bracket of an odd and an even one is even. The polynomials $H_0$, $P_0$ and $\sum_{x_i>b}|a_i|^2$ are even, and the last one commutes with $H_0$. So the current $J$ is odd. The only monomials that are not controlled by \NR{} are the monomials $a^\alpha\bar a^\alpha$. They are even, so they cannot occur in an odd polynomial. The solution $U$ of $\{U,H_0\}=-J$ is even, since both the coefficients of $J$ and the denominators $f_{\alpha-\beta}$ change sign under the swap, and the next current $\{U,P_0\}$ is odd again. Hence there is no obstruction at any order.
+
+Since $|\alpha|_1=|\beta|_1$ for all monomials that occur in the $J_j$, condition \NR{} is needed only for vectors $k$ with $\sum_ik_i=0$. For these vectors $f_k$ does not change if all $V_x$ are shifted by the same number. So such a shift cannot be used for showing that $f_k$ is rarely small.
+
+\section{Integer combinations of eigenvalues}\label{sec:comb}
+
+In this section we prove Proposition~\ref{prop:comb}. Let $V_1,\dots,V_n$ be as in the proposition and let $H=\Delta+V$ on $\ell^2(\ivl1n)$ with Dirichlet conditions. The normalized real eigenvectors are $\vphi_1,\dots,\vphi_n$, and we put $\vphi_i(0)=\vphi_i(n+1)=0$. The eigenvalue equation is
+\begin{equation}\label{eq:eig}
+\vphi_i(x+1)=(E_i-V_x)\vphi_i(x)-\vphi_i(x-1)\qquad(1\le x\le n).
+\end{equation}
+The eigenvalues are simple, as in Section~\ref{subsec:modes}. Let $D=2B+3$. Then $|E_i|\le\|H\|\le B+2\le D$. The letter $C$ denotes constants that depend only on $B$ and $\rho_0$. The constant $C_W$ is chosen at the end, large with respect to all of them.
+
+\subsection{Parameters and three events}\label{subsec:events}
+Let $m$, $n$, $\kappa$ be as in Proposition~\ref{prop:comb} and put
+\begin{equation}\label{eq:kappas}
+\kappa_1=\kappa^{1/4},\qquad\kappa_2=\kappa_1^{1/(4m)}=\kappa^{1/(16m)},\qquad h=16m^2,\qquad w=2mh=32m^3 .
+\end{equation}
+The hypotheses $n\ge C_Wm^3$ and $\log\frac1\kappa\ge C_W(m^3+m\log n)$ are used only through the following consequences, which hold if $C_W$ is large; $C_3$ is a constant that depends only on $B$ and $\rho_0$ and is defined in \eqref{eq:PFlat}.
+\begin{align}
+\label{eq:CW1}&n\ge64m^3+1,\qquad\log\tfrac1\kappa\ge32\,m\log n>4\log n,\\
+\label{eq:CW2}&\log\tfrac1\kappa>8\bigl[\log(2n)+(2m+64m^3)\log D\bigr],\qquad\log\tfrac1\kappa\ge8C_3m^3 .
+\end{align}
+
+For $k\in\Z^n$ let
+\[f_k=\sum_ik_iE_i,\qquad\cA^{(k)}(x)=\sum_ik_i\vphi_i(x)^2\quad(1\le x\le n).\]
+We shall see that $\cA^{(k)}(x)$ is the derivative of $f_k$ with respect to $V_x$. We define three events.
+\begin{itemize}
+\item[] $\Gap$: \ $|E_i-E_j|\ge\kappa_2$ for all $i\ne j$.
+\item[] $\Steep$: \ $\Gap$ holds, and there are $k\in\Z^n$ with $0<|k|_1\le m$ and $x\in\ivl1n$ with $|f_k|\le\kappa$ and $|\cA^{(k)}(x)|\ge\kappa_1$.
+\item[] $\Flat$: \ $\Gap$ holds, and there is $k\in\Z^n$ with $0<|k|_1\le m$ and $|\cA^{(k)}(x)|<\kappa_1$ for all $x\in\ivl1n$.
+\end{itemize}
+The event in Proposition~\ref{prop:comb} is contained in $\Gap^c\cup\Steep\cup\Flat$. We estimate the three probabilities.
+
+\subsection{Step 0: small gaps}\label{subsec:gaps}
+The estimate of Minami \cite{Min96} in the form of Combes, Germinet and Klein \cite[Corollary~2.4]{CGK09} says that for every bounded interval $I$
+\[\P(H\text{ has at least two eigenvalues in }I)\le\tfrac12(\rho_0|I|n)^2 .\]
+It is stated there for independent variables with bounded densities that may have different laws. If $\Gap$ fails, then two eigenvalues have a distance less than $\kappa_2$, and one of the intervals $[a\kappa_2,(a+2)\kappa_2]$, $a\in\Z$, contains both of them. At most $2D/\kappa_2+3$ of these intervals meet $[-D,D]$. Hence
+\begin{equation}\label{eq:PGap}
+\P(\Gap^c)\le\Bigl(\frac{2D}{\kappa_2}+3\Bigr)\,2\rho_0^2\kappa_2^2n^2\le Cn^2\kappa_2 .
+\end{equation}
+
+\subsection{Step 1: a large derivative}\label{subsec:steep}
+Fix $k$ with $0<|k|_1\le m$, a site $x$ and all $V_y$ with $y\ne x$, and let $v=V_x$ vary in $\R$. The eigenvalues are simple for every $v$, so they are real-analytic functions of $v$, and perturbation theory of the first and second order gives
+\begin{equation}\label{eq:pert}
+\partial_vE_i=\vphi_i(x)^2\in[0,1],\qquad\partial_v^2E_i=2\sum_{j\ne i}\frac{\vphi_i(x)^2\vphi_j(x)^2}{E_i-E_j},\qquad\partial_vf_k=\cA^{(k)}(x).
+\end{equation}
+Let $Z$ be the set of all $v\in[-B,B]$ for which $\Gap$ holds, $|f_k|\le\kappa$ and $|\cA^{(k)}(x)|\ge\kappa_1$. Let $v_0\in Z$ and $\zeta=\kappa_1\kappa_2/(8m)$. The difference of two eigenvalues has a derivative in $[-1,1]$. So for $|v-v_0|\le\zeta$ all gaps are at least $\kappa_2-\zeta\ge\kappa_2/2$. Since $\sum_j\vphi_j(x)^2=1$, for these $v$
+\[|\partial_v^2f_k|\le\sum_i|k_i|\cdot2\cdot\frac2{\kappa_2}\le\frac{4m}{\kappa_2},\qquad|\partial_vf_k|\ge\kappa_1-\zeta\,\frac{4m}{\kappa_2}=\frac{\kappa_1}2 ,\]
+and $\partial_vf_k$ has constant sign. So the set of all $v$ with $|v-v_0|\le\zeta$ and $|f_k|\le\kappa$ is contained in an interval of length $4\kappa/\kappa_1$. We divide $[-B,B]$ into at most $2B/\zeta+1$ intervals of length at most $\zeta$. If one of them contains a point $v_0\in Z$, then it is contained in $[v_0-\zeta,v_0+\zeta]$, and its intersection with $Z$ has measure at most $4\kappa/\kappa_1$. Hence
+\[|Z|\le\Bigl(\frac{2B}\zeta+1\Bigr)\frac{4\kappa}{\kappa_1}\le\frac{12B\kappa}{\zeta\kappa_1}=96Bm\,\kappa\,\kappa_1^{-2}\kappa_2^{-1}=96Bm\,\kappa^{\frac12-\frac1{16m}}\le96Bm\,\kappa^{1/4}.\]
+Given the $V_y$ with $y\ne x$, the conditional probability of $V_x\in Z$ is at most $\rho_0|Z|$. There are at most $(2n+1)^m$ vectors $k$ and $n$ sites $x$. We have $2n+1\le n^3$ and $m\le n$, so $m\,n\,(2n+1)^m\le n^{3m+2}\le n^{4m}\le\kappa^{-1/8}$ by \eqref{eq:CW1}. Hence
+\begin{equation}\label{eq:PSteep}
+\P(\Steep)\le C\,m\,n\,(2n+1)^m\,\kappa^{1/4}\le C\kappa^{1/8}.
+\end{equation}
+
+\subsection{Step 2: if the gradient is small, many values of the potential are determined by the past}\label{subsec:flat}
+Let $V\in\Flat$, let $k$ be as in the definition of this event, and let
+\[S=\{i:k_i\ne0\},\qquad d=|S|\le m .\]
+If $d=1$ and $S=\{i\}$, then $\vphi_i(x)^2\le|k_i|\vphi_i(x)^2<\kappa_1<1/n$ for all $x$ by \eqref{eq:CW1}. This is impossible, because $\sum_x\vphi_i(x)^2=1$. So $2\le d\le m$. Let $i_*=\min S$, and let $y_0$ be a site at which $|\vphi_{i_*}|$ is maximal. Then
+\begin{equation}\label{eq:y0}
+|\vphi_{i_*}(y_0)|\ge n^{-1/2}.
+\end{equation}
+We assume that $y_0\le(n+1)/2$. In the other case we apply the reflection $x\mapsto n+1-x$ to the potential and to the eigenvectors; the hypotheses of Proposition~\ref{prop:comb} are invariant under it. By \eqref{eq:CW1}, $y_0+w\le n$.
+
+\subsubsection*{Two recursions}
+For $1\le x\le n$ let $\vphi_i^\sharp(x)=E_i\vphi_i(x)-\vphi_i(x-1)$. This is the part of $\vphi_i(x+1)$ that does not contain $V_x$:
+\begin{equation}\label{eq:sharp}
+\vphi_i(x+1)=\vphi_i^\sharp(x)-V_x\vphi_i(x).
+\end{equation}
+For $j\ge0$ let
+\[\cA_j(x)=\sum_{i\in S}k_iE_i^j\,\vphi_i(x)^2,\qquad\cB_j(x)=\sum_{i\in S}k_iE_i^j\,\vphi_i(x)\vphi_i^\sharp(x),\qquad\cC_j(x)=\sum_{i\in S}k_iE_i^j\,\vphi_i^\sharp(x)^2 .\]
+So $\cA_0=\cA^{(k)}$. The numbers $\cA_j(x)$, $\cB_j(x)$, $\cC_j(x)$ depend on the eigenvectors only through their values at $x$ and $x-1$. For $1\le x<n$ and $j\ge0$
+\begin{align}
+\label{eq:rec1}\cA_j(x+1)&=\cC_j(x)-2V_x\,\cB_j(x)+V_x^2\,\cA_j(x),\\
+\label{eq:rec2}\cA_{j+1}(x+1)&=\cB_j(x+1)+\cB_j(x)-V_x\,\cA_j(x).
+\end{align}
+The identity \eqref{eq:rec1} is the square of \eqref{eq:sharp}, multiplied with $k_iE_i^j$ and summed over $i$. For \eqref{eq:rec2} we write one factor $\vphi_i(x+1)$ in $\cA_{j+1}(x+1)=\sum_ik_iE_i^j\,\vphi_i(x+1)\cdot E_i\vphi_i(x+1)$ as it is and use $E_i\vphi_i(x+1)=\vphi_i^\sharp(x+1)+\vphi_i(x)$. The first summand gives $\cB_j(x+1)$. The second one gives $\sum_ik_iE_i^j\vphi_i(x+1)\vphi_i(x)=\cB_j(x)-V_x\cA_j(x)$, again by \eqref{eq:sharp}.
+
+\subsubsection*{Determined sites}
+Let $\delta_0=\kappa_1$ and $\delta_{j+1}=(B+2)\kappa_2^{-1}\delta_j$. For $0\le j\le d-2$ we say that a site $x<n$ is \emph{determined at stage} $j$ if
+\begin{equation}\label{eq:determined}
+|\cA_j(x)|\le\delta_j,\qquad|\cA_j(x+1)|\le\delta_j,\qquad|\cB_j(x)|>\delta_j/\kappa_2 .
+\end{equation}
+In this case \eqref{eq:rec1} gives $|2V_x\cB_j(x)-\cC_j(x)|\le(1+B^2)\delta_j$, that is,
+\begin{equation}\label{eq:predict}
+\Bigl|V_x-\frac{\cC_j(x)}{2\cB_j(x)}\Bigr|\le\frac{(1+B^2)\,\delta_j}{2|\cB_j(x)|}\le\frac{1+B^2}2\,\kappa_2 .
+\end{equation}
+So $V_x$ is known up to an error of the order $\kappa_2$, if the $k_i$, the $E_i$ and the values of the $\vphi_i$ at $x$ and $x-1$ are known for $i\in S$.
+
+\begin{samepage}
+\medskip\noindent
+\textbf{Claim.} \emph{Each block $\ivl y{y+2d-1}\subset\ivl{y_0}{y_0+w-1}$ contains a site that is determined at some stage $j\le d-2$.}
+\medskip
+\end{samepage}
+
+Suppose that this is false for some block. We show by induction on $j$ that
+\begin{equation}\label{eq:induction}
+|\cA_j(x)|\le\delta_j\qquad\text{for }y+j\le x\le y+2d-1-j\qquad(0\le j\le d-1).
+\end{equation}
+For $j=0$ this holds, because $|\cA^{(k)}|<\kappa_1$ everywhere. Suppose that \eqref{eq:induction} holds for some $j\le d-2$. For $y+j\le x\le y+2d-2-j$ the first two conditions in \eqref{eq:determined} are satisfied. Since $x$ is not determined at stage $j$, we get $|\cB_j(x)|\le\delta_j/\kappa_2$. If $x$ and $x+1$ both belong to this range, then \eqref{eq:rec2} gives
+\[|\cA_{j+1}(x+1)|\le\frac{2\delta_j}{\kappa_2}+B\delta_j\le\frac{(B+2)\,\delta_j}{\kappa_2}=\delta_{j+1}.\]
+Here $x+1$ runs through $\ivl{y+j+1}{y+2d-2-j}$. This is \eqref{eq:induction} for $j+1$.
+
+For $j=d-1$ the range in \eqref{eq:induction} consists of the two sites $x_*:=y+d-1$ and $x_*+1$. They belong to all the ranges before, and the $\delta_j$ increase with $j$. So
+\begin{equation}\label{eq:twosites}
+|\cA_j(x)|\le\delta_{d-1}\qquad\text{for }x\in\{x_*,x_*+1\}\text{ and }0\le j\le d-1 .
+\end{equation}
+Consider the Lagrange polynomial
+\[\Pi(E)=\prod_{i\in S,\,i\ne i_*}\frac{E-E_i}{E_{i_*}-E_i}=\sum_{j=0}^{d-1}\pi_jE^j .\]
+Then $\sum_j\pi_j\cA_j(x)=\sum_{i\in S}k_i\Pi(E_i)\vphi_i(x)^2=k_{i_*}\vphi_{i_*}(x)^2$. Since $\Gap$ holds and $1+|E_i|\le B+3\le D$, we have $\sum_j|\pi_j|\le(D/\kappa_2)^{d-1}$. By \eqref{eq:twosites}, for $x\in\{x_*,x_*+1\}$,
+\begin{equation}\label{eq:small}
+\vphi_{i_*}(x)^2\le\Bigl(\frac D{\kappa_2}\Bigr)^{d-1}\delta_{d-1}=\Bigl(\frac D{\kappa_2}\Bigr)^{d-1}\Bigl(\frac{B+2}{\kappa_2}\Bigr)^{d-1}\kappa_1\le D^{2m}\kappa_2^{-2m}\kappa_1=D^{2m}\kappa_1^{1/2}.
+\end{equation}
+
+On the other hand, by \eqref{eq:eig} the vector $(\vphi_{i_*}(y_0+1),\vphi_{i_*}(y_0))$ is the image of $(\vphi_{i_*}(x_*+1),\vphi_{i_*}(x_*))$ under a product of $x_*-y_0\le w$ matrices
+\[\begin{pmatrix}E_{i_*}-V_x&-1\\1&0\end{pmatrix}^{-1}=\begin{pmatrix}0&1\\-1&E_{i_*}-V_x\end{pmatrix}.\]
+Their norm is at most $|E_{i_*}|+|V_x|+1\le D$. So by \eqref{eq:y0}
+\[\vphi_{i_*}(x_*+1)^2+\vphi_{i_*}(x_*)^2\ge D^{-2w}\,\vphi_{i_*}(y_0)^2\ge\frac1{n\,D^{2w}} .\]
+Together with \eqref{eq:small} we get $1\le2n\,D^{2m+2w}\,\kappa^{1/8}$. This contradicts \eqref{eq:CW2}, since $2w=64m^3$. The claim is proved.
+
+Since $\lfloor w/(2d)\rfloor\ge w/(2m)=h$, the set $\ivl{y_0}{y_0+w-1}$ contains $h$ disjoint blocks of length $2d$. So we have shown the following.
+
+\medskip\noindent
+\emph{If $V\in\Flat$, then, after a reflection if necessary, there are sites $z_1<\dots<z_h$ in $\ivl{y_0}{y_0+w-1}$ and stages $j_1,\dots,j_h\in\ivl0{d-2}$ such that $z_\sigma$ is determined at stage $j_\sigma$ for $1\le\sigma\le h$.}
+\medskip
+
+\subsection{Step 3: the probability of \texorpdfstring{$\Flat$}{Flat}}\label{subsec:Pflat}
+The eigenvalues $E_i$ and the values of $\vphi_i$ at one site depend on the whole potential. We replace them by finitely many deterministic values. Fix a site $y_0\ge1$ with $y_0+w\le n$, a number $d\in\ivl2m$ and a vector $\hat k\in(\Z\setminus\{0\})^d$ with $|\hat k|_1\le m$. For
+\[\vartheta=\bigl(\hat E_i,\hat\vphi_i(y_0-1),\hat\vphi_i(y_0)\bigr)_{1\le i\le d}\in[-D,D]^{3d}\]
+define $\hat\vphi_i(x)$ for $y_0<x\le y_0+w$ by the recursion
+\[\hat\vphi_i(x+1)=(\hat E_i-V_x)\hat\vphi_i(x)-\hat\vphi_i(x-1)\qquad(y_0\le x<y_0+w),\]
+and for $y_0\le x<y_0+w$ let $\hat\vphi_i^\sharp(x)=\hat E_i\hat\vphi_i(x)-\hat\vphi_i(x-1)$ and
+\[\cB_j^\vartheta(x)=\sum_{i=1}^d\hat k_i\hat E_i^j\,\hat\vphi_i(x)\hat\vphi_i^\sharp(x),\qquad\cC_j^\vartheta(x)=\sum_{i=1}^d\hat k_i\hat E_i^j\,\hat\vphi_i^\sharp(x)^2 .\]
+\emph{For given $\vartheta$ the numbers $\cB_j^\vartheta(x)$ and $\cC_j^\vartheta(x)$ are functions of $V_{y_0},\dots,V_{x-1}$ only.} If $\vartheta$ consists of the true values $(E_i,\vphi_i(y_0-1),\vphi_i(y_0))_{i\in S}$ and $\hat k=(k_i)_{i\in S}$, with the elements of $S$ in their natural order, then $\cB_j^\vartheta=\cB_j$ and $\cC_j^\vartheta=\cC_j$ on $\ivl{y_0}{y_0+w-1}$. The true values belong to $[-D,D]^{3d}$. They contain all the information on $S$ that is used.
+
+\subsubsection*{A net}
+The vector $(\hat\vphi_i(x+1),\hat\vphi_i(x))$ is the image of $(\hat\vphi_i(y_0),\hat\vphi_i(y_0-1))$ under a product of at most $w$ transfer matrices $\bigl(\begin{smallmatrix}\hat E_i-V_{x'}&-1\\1&0\end{smallmatrix}\bigr)$, whose norms are at most $D+B+1\le2D$. The derivative of this product with respect to $\hat E_i$ is a sum of at most $w$ such products in which one factor is replaced by $\bigl(\begin{smallmatrix}1&0\\0&0\end{smallmatrix}\bigr)$. Hence $\hat\vphi_i(x)$ and $\hat\vphi_i^\sharp(x)$ are at most $(2D)^{w+2}$ in modulus, and their Lipschitz constants with respect to $\vartheta$ are at most $3w(2D)^{w+2}$. Since $\sum_i|\hat k_i|\le m$, $|\hat E_i|\le D$ and $j\le m$, it follows that for $V\in[-B,B]^n$, $0\le j\le m$ and $y_0\le x<y_0+w$ the functions $\vartheta\mapsto\cB_j^\vartheta(x)$ and $\vartheta\mapsto\cC_j^\vartheta(x)$ are Lipschitz on $[-D,D]^{3d}$, for the maximum norm, with a constant that is at most
+\[C\,m^2\,w\,(2D)^{2w+m+5}\le C_2^{\,m+w},\qquad C_2=C_2(B).\]
+Let $\omega=\frac12C_2^{-(m+w)}\kappa_1$, and let $\Theta\subset[-D,D]^{3d}$ be a finite set with at most $(2D/\omega)^{3d}$ elements such that every point of $[-D,D]^{3d}$ has distance at most $\omega$ from $\Theta$.
+
+Let $V\in\Flat$ with $y_0\le(n+1)/2$, let $\vartheta$ be the true value, $\hat k=(k_i)_{i\in S}$, and let $\vartheta'\in\Theta$ with $|\vartheta-\vartheta'|_\infty\le\omega$. Let $z$ be a site that is determined at stage $j$. We write $\cB,\cC$ for $\cB_j(z),\cC_j(z)$ and $\cB',\cC'$ for $\cB_j^{\vartheta'}(z),\cC_j^{\vartheta'}(z)$. Then
+\[|\cB-\cB'|\le\frac{\kappa_1}2,\qquad|\cC-\cC'|\le\frac{\kappa_1}2,\qquad|\cB|>\frac{\delta_j}{\kappa_2}\ge\frac{\kappa_1}{\kappa_2},\qquad|\cB'|\ge\frac{\kappa_1}{2\kappa_2},\]
+and by \eqref{eq:predict} $|\cC/(2\cB)|\le B+\frac{1+B^2}2\le2B^2$. From
+\[\frac{\cC}{2\cB}-\frac{\cC'}{2\cB'}=\frac{\cC}{2\cB}\cdot\frac{\cB'-\cB}{\cB'}+\frac{\cC-\cC'}{2\cB'}\]
+we see that the modulus of the left-hand side is at most $2B^2\kappa_2+\frac12\kappa_2$. With \eqref{eq:predict} we get an error of at most $(\frac52B^2+1)\kappa_2\le4B^2\kappa_2$, that is,
+\begin{equation}\label{eq:predictnet}
+\cB_j^{\vartheta'}(z)\ne0,\qquad\Bigl|V_z-\frac{\cC_j^{\vartheta'}(z)}{2\cB_j^{\vartheta'}(z)}\Bigr|\le4B^2\kappa_2 .
+\end{equation}
+
+\subsubsection*{Successive conditioning}
+Fix $\vartheta'\in\Theta$, sites $z_1<\dots<z_h$ in $\ivl{y_0}{y_0+w-1}$ and stages $j_1,\dots,j_h$. Let $\mathsf F_\sigma$ be the event that \eqref{eq:predictnet} holds for $(z,j)=(z_\sigma,j_\sigma)$. It depends only on the $V_x$ with $x\le z_\sigma$. Given the $V_x$ with $x<z_\sigma$, the number $V_{z_\sigma}$ has to lie in a fixed interval of length $8B^2\kappa_2$. So the conditional probability of $\mathsf F_\sigma$ is at most $8B^2\rho_0\kappa_2$. The events $\mathsf F_1,\dots,\mathsf F_{\sigma-1}$ are determined by the $V_x$ with $x<z_\sigma$. We condition successively for $\sigma=h,h-1,\dots,1$ and get
+\begin{equation}\label{eq:condition}
+\P(\mathsf F_1\cap\dots\cap\mathsf F_h)\le(8B^2\rho_0\kappa_2)^h .
+\end{equation}
+
+\subsubsection*{Counting}
+There are at most $n$ sites $y_0$, two orientations, $m(2m+1)^m$ pairs $(d,\hat k)$, $(2D/\omega)^{3m}$ points of $\Theta$, $2^w$ sets $\{z_1,\dots,z_h\}$ and $m^h$ choices of the stages. We have $2D/\omega=4D\,C_2^{\,m+w}\kappa_1^{-1}$ and $\kappa_2^h=\kappa_1^{h/(4m)}=\kappa_1^{4m}$. Hence
+\begin{equation}\label{eq:PFlat}
+\begin{aligned}
+\P(\Flat)&\le2n\cdot m(2m+1)^m\,\bigl(4D\,C_2^{\,m+w}\kappa_1^{-1}\bigr)^{3m}\,2^w\,m^h\,(1+8B^2\rho_0)^h\,\kappa_1^{4m}\\
+&\le n\,e^{C_3m^4}\,\kappa_1^m\le n\,\kappa_1^{m/2}=n\,\kappa^{m/8} .
+\end{aligned}
+\end{equation}
+The exponent $4$ of $m$ comes from $C_2^{3m(m+w)}$ with $w=32m^3$. The last inequality is $C_3m^4\le\frac m8\log\frac1\kappa$, which is contained in \eqref{eq:CW2}.
+
+\subsubsection*{End of the proof of Proposition~\ref{prop:comb}}
+By \eqref{eq:PGap}, \eqref{eq:PSteep} and \eqref{eq:PFlat} the probability in the proposition is at most
+\[Cn^2\kappa^{1/(16m)}+C\kappa^{1/8}+n\kappa^{m/8}\le C_W\,n^2\,\kappa^{1/(16m)},\]
+if $C_W$ is also larger than the sum of the constants on the left. \qed
+
+\subsection{Remarks on Proposition~\ref{prop:comb}}\label{subsec:remcomb}
+(1) \emph{Sum zero.} Since $\sum_x\cA^{(k)}(x)=\sum_ik_i$ is an integer and $n\kappa_1<1$, only vectors $k$ with $\sum_ik_i=0$ occur in $\Flat$. These are the vectors that are needed in Section~\ref{sec:cut}.
+
+(2) \emph{Step 1 alone is not sufficient.} A small denominator can vanish to second order in $V$. Let $V$ be constant, $V_x=v$ for all $x$, and let $15$ divide $n+1$. Then $E=v+2\cos\frac{\pi i}{n+1}$ is an eigenvalue with the eigenvector $\bigl(\frac2{n+1}\bigr)^{1/2}\sin\frac{\pi ix}{n+1}$ for $1\le i\le n$; in this example we number the eigenvalues in this way. The indices $i$ and $i'=n+1-i$ belong to eigenvectors with the same squares. Let $a=\frac{n+1}5$, $b=\frac{2(n+1)}5$, $c=\frac{n+1}3$ and
+\[f=(E_a-E_{a'})-(E_b-E_{b'})-(E_c-E_{c'}) .\]
+This is a combination with $|k|_1=6$. Its gradient with respect to $V$ is zero, and
+\[f=4\Bigl(\cos\frac\pi5-\cos\frac{2\pi}5-\cos\frac\pi3\Bigr)=0 .\]
+The gaps between the eigenvalues are at least $n^{-2}$, and $\kappa_2\le n^{-2}$ by \eqref{eq:CW1}. So for $m\ge6$ this potential belongs to $\Flat$, if $|v|\le B$, and a second argument such as Step 2 is needed.
+
+(3) \emph{Operators.} The quantities in Step 2 can be written without eigenvectors. Let $P_i$ be the orthogonal projection onto the span of $\vphi_i$, let $\mathbf A=\sum_ik_iP_i$, and let $\langle\cdot,\cdot\rangle$ be the scalar product and $\mathbf 1_x$ the unit vector at the site $x$. Then
+\[\cA_j(x)=\langle\mathbf 1_x,H^j\mathbf A\mathbf 1_x\rangle,\qquad\cB_j(x)=\langle\mathbf 1_x,H^j\mathbf A\mathbf 1_{x+1}\rangle+V_x\cA_j(x).\]
+The operator $\mathbf A$ commutes with $H$. If the gradient of $f_k$ is small, then the diagonal of $\mathbf A$ is small. The recursion \eqref{eq:rec2} is the formula for the diagonal of $H\cdot H^j\mathbf A$. Step 2 says that then the diagonals of $H\mathbf A,H^2\mathbf A,\dots$ are small, too, unless the potential is determined by its past. But $\Pi(H)\mathbf A=k_{i_*}P_{i_*}$ is a multiple of a projection, and its diagonal cannot be small at two neighbouring sites that are close to the maximum of $\vphi_{i_*}$.
+
+(4) \emph{The choice of the parameters.} The net has about $e^{Cm^4}\kappa_1^{-3m}$ points, because $3d\le3m$ real numbers are needed with an accuracy of about $e^{-Cw}\kappa_1$. One determined site gains the factor $C\kappa_2=C\kappa_1^{1/(4m)}$. So one needs more than $12m^2$ determined sites, that is, a window whose length is of the order $m^3$. This is the reason for the condition $\log\frac1\kappa\ge C_Wm^3$, and hence for the choice $K\sim(\log\frac1\mu)^{1/3}$ below.
+
+(5) \emph{Comparison with the companion paper.} Proposition~20 of \cite{EV26} contains two small numbers $\nu$ and $u$. In dimension one take $\nu=\frac12$ and $u=\kappa^{2/17}$ there, and sum over the coefficient vectors. Then one gets for the probability in Proposition~\ref{prop:comb} the bound $\exp\bigl(C(m^2\log m+m\log n)\bigr)\,\kappa^{2/17}$ for $n\ge Cm^2$. If $C_W$ is large, this is smaller than the bound in Proposition~\ref{prop:comb} for all values of the parameters that are admitted there. The proof in \cite{EV26} also uses a net for the data of the eigenvectors and many independent chances to violate a relation, but instead of determined sites it uses an estimate for quadratic polynomials in two neighbouring values of the potential, and in the end it moves one value $V_y$ and counts how often a combination of eigenvalues can take a given value.
+
+\section{Good cuts are frequent}\label{sec:good}
+
+In this section and the next one we consider \eqref{eq:NLS1}, that is, hopping one.
+
+\subsection{Localization in finite volume}\label{subsec:KS}
+The following estimate for the linear operator holds in dimension one for all energies and for every density that satisfies \eqref{eq:rho}. This is the reason why the hopping can have any size.
+
+\begin{lemma}[Kunz and Souillard]\label{lem:KS}
+Let $\rho$ satisfy \eqref{eq:rho}. There are $C_1<\infty$ and $g>0$, depending only on $\rho$, such that for every finite interval $\Lambda\subset\Z$ and all $x,y\in\Lambda$
+\[\E\sum_i|\vphi_i(x)|\,|\vphi_i(y)|\le C_1e^{-g|x-y|},\]
+where $(\vphi_i)$ are the normalized eigenvectors of $H$ on $\ell^2(\Lambda)$.
+\end{lemma}
+
+\begin{proof}
+This is a result of Kunz and Souillard \cite{KS80}; we use the presentation of Damanik \cite[Section~4.1]{Dam11}. He treats the interval $\ivl{-L}L$ and the case that one of the two points is $0$. The same computation works for all $x$ and $y$, and we give it here. For $x=y$ the sum is $1$. The left-hand side is symmetric in $x$ and $y$, so let $x<y$. By translation we may assume that $\Lambda=\ivl1n$.
+
+\emph{Coordinates.} Let $(E,\vphi)$ be the $i$-th eigenpair of the potential $(V_1,\dots,V_n)$. Outside a null set $\vphi$ has no zeros: if $\vphi(z)=0$, then $E$ is an eigenvalue of $H$ on $\ivl1{z-1}$ and on $\ivl{z+1}n$, and these two operators are independent and have eigenvalues with continuous distributions. (If one of the two sets is empty, then $\vphi(z)=0$ is impossible.) We use the coordinates $E$ and
+\[\xi_z=\frac{\vphi(z+1)}{\vphi(z)}\quad(z<x),\qquad\xi_z=\frac{\vphi(z-1)}{\vphi(z)}\quad(z>x).\]
+Put $\xi_0^{-1}=\xi_{n+1}^{-1}=0$. The eigenvalue equation, divided by $\vphi(z)$, becomes
+\begin{equation}\label{eq:VofEx}
+\begin{gathered}
+V_z=E-\xi_z-\xi_{z-1}^{-1}\quad(z<x),\qquad V_x=E-\xi_{x-1}^{-1}-\xi_{x+1}^{-1},\\
+V_z=E-\xi_z-\xi_{z+1}^{-1}\quad(z>x).
+\end{gathered}
+\end{equation}
+So $(E,\xi)$ determines $V$ and, up to a factor, $\vphi$, hence also $i$. Conversely, for all $E\in\R$ and all $\xi_z\ne0$ the formulas \eqref{eq:VofEx} define a potential that has $E$ as an eigenvalue. So the images of the maps $V\mapsto(E,\xi)$ that belong to $i=1,\dots,n$ are disjoint, and together they fill the set of all $(E,\xi)$ with $\xi_z\ne0$ for all $z$.
+
+\emph{Jacobian.} Let $\cJ=\partial V/\partial(E,\xi)$, with rows $z=1,\dots,n$ and with the columns $E$ and $\xi_{z'}$, $z'\ne x$. By \eqref{eq:VofEx} the column $E$ has all entries $1$. For $z'<x$ the column $\xi_{z'}$ has the entries $-1$ in the row $z'$ and $\xi_{z'}^{-2}=\vphi(z')^2/\vphi(z'+1)^2$ in the row $z'+1$; for $z'>x$ it has $-1$ in the row $z'$ and $\xi_{z'}^{-2}=\vphi(z')^2/\vphi(z'-1)^2$ in the row $z'-1$. All other entries are $0$. Therefore
+\[\sum_z\vphi(z)^2\,\frac{\partial V_z}{\partial\xi_{z'}}=0\quad(z'\ne x),\qquad\sum_z\vphi(z)^2\,\frac{\partial V_z}{\partial E}=1 .\]
+So if we replace the row $x$ of $\cJ$ by the sum of all rows with the weights $\vphi(z)^2$, then the determinant is multiplied by $\vphi(x)^2$, and the new row has the entry $1$ in the column $E$ and $0$ elsewhere. If this row and the column $E$ are deleted, two diagonal blocks are left: a lower triangular one ($z<x$) and an upper triangular one ($z>x$), both with diagonal entries $-1$. Hence $|\det\cJ|=\vphi(x)^{-2}$.
+
+\emph{Integral formula.} Since $|\vphi(y)/\vphi(x)|=\prod_{z=x+1}^y|\xi_z|^{-1}$ and since the integrand vanishes unless all $|V_z|\le B$, which implies $|E|\le B+2$, we get
+\begin{multline}\label{eq:KSint}
+\E\sum_i|\vphi_i(x)\vphi_i(y)|=\sum_i\int\Bigl|\frac{\vphi_i(y)}{\vphi_i(x)}\Bigr|\,\vphi_i(x)^2\prod_z\rho(V_z)\,dV\\
+=\int_{|E|\le B+2}\int_{\R^{n-1}}\,\prod_{z=x+1}^y|\xi_z|^{-1}\prod_{z=1}^n\rho\bigl(V_z(E,\xi)\bigr)\,d\xi\,dE .
+\end{multline}
+For fixed $E$ let $\rho_E(\xi)=\rho(E-\xi)$ and
+\begin{gather*}
+\cT_0f(\xi)=\int\rho(E-\xi-\eta^{-1})f(\eta)\,d\eta,\qquad\cT_1f(\xi)=\int\rho(E-\xi-\eta^{-1})\,|\eta|^{-1}f(\eta)\,d\eta,\\
+\cU f(\xi)=|\xi|^{-1}f(\xi^{-1}).
+\end{gather*}
+We integrate first over $\xi_n,\xi_{n-1},\dots,\xi_{x+2}$. The factor for $z=n$ is $\rho_E(\xi_n)$. The $n-y$ integrations over $\xi_n,\dots,\xi_{y+1}$ have no weight and give $\cT_0^{\,n-y}\rho_E$ as a function of $\xi_y$. The $y-x-1$ integrations over $\xi_y,\dots,\xi_{x+2}$ have the weights $|\xi_z|^{-1}$ and give $\cT_1^{\,y-x-1}\cT_0^{\,n-y}\rho_E$ as a function of $\xi_{x+1}$. In the same way the integrations over $\xi_1,\dots,\xi_{x-1}$ turn the factors with $z\le x$ into $(\cT_0^{\,x-1}\rho_E)(\xi_{x+1}^{-1})$; for $x=1$ this is just the factor $\rho(V_1)=\rho(E-\xi_2^{-1})$. The remaining integral over $\xi_{x+1}$ has the weight $|\xi_{x+1}|^{-1}$. So the inner integral in \eqref{eq:KSint} is
+\begin{equation}\label{eq:inner}
+\bigl\langle\cT_1^{\,y-x-1}\cT_0^{\,n-y}\rho_E,\ \cU\,\cT_0^{\,x-1}\rho_E\bigr\rangle_{L^2(\R)} .
+\end{equation}
+
+\emph{Norms.} By \cite[Lemma~4.7]{Dam11} we have $\|\cT_0\|_{L^1\to L^1}\le1$, $\|\cT_0\|_{L^1\to L^2}\le\|\rho\|_\infty^{1/2}$, $\|\cT_1\|_{L^2\to L^2}\le1$ and $\|\cT_1^2\|_{L^2\to L^2}<1$. The last norm does not depend on $E$. This is also stated and proved there; the reason is as follows. Let $\cK f=\rho*f$, $\tilde\cK f=\tilde\rho*f$ with $\tilde\rho(\xi)=\rho(-\xi)$, $\cP f(\xi)=f(-\xi)$ and $\cS_Ef(\xi)=f(\xi-E)$. The substitution $\eta\mapsto\eta^{-1}$ gives $\cT_1=\cS_E\cP\cK\cU$. Moreover $\cP\cK=\tilde\cK\cP$, and $\tilde\cK$ commutes with $\cS_E$. So $\cT_1^2=\cS_E\cP\,(\cK\,\cU\tilde\cK)\,\cS_E\cP\,\cU$. Since $\cS_E$, $\cP$ and $\cU$ are unitary, $\|\cT_1^2\|=\|\cK\,\cU\tilde\cK\|$, which does not contain $E$. Let $g>0$ be defined by $e^{-2g}=\|\cT_1^2\|_{L^2\to L^2}$.
+
+Since $\|\rho_E\|_1=1$ and $\|\rho_E\|_2\le\|\rho\|_\infty^{1/2}$, the functions $\cT_0^{\,n-y}\rho_E$ and $\cT_0^{\,x-1}\rho_E$ have $L^2$ norm at most $\rho_0^{1/2}$. So \eqref{eq:inner} is at most $\rho_0\,e^{-2g\lfloor(y-x-1)/2\rfloor}\le\rho_0\,e^{2g}e^{-g(y-x)}$. We integrate over $|E|\le B+2$ and get the lemma with $C_1=\max\{1,2(B+2)\rho_0e^{2g}\}$.
+\end{proof}
+
+\subsection{Choice of the parameters}\label{subsec:parameters}
+Let $p\ge1$ be given. For $0<\mu<1$ put
+\begin{equation}\label{eq:parameters}
+\begin{gathered}
+K=\bigl\lfloor c_0(\log\tfrac1\mu)^{1/3}\bigr\rfloor,\qquad\kappa=\mu^{1/4},\qquad\theta=\mu^{K+2},\\
+r=\Bigl\lceil\frac2g\log\frac1\theta\Bigr\rceil,\qquad T=T(\mu)=\tfrac18\,\mu^{-K/4},
+\end{gathered}
+\end{equation}
+where $g$ is the constant of Lemma~\ref{lem:KS}, and let $R=(2K+2)r$, $n=2R+1$ and $m=2pK+2$ as in \eqref{eq:box}. The constant $c_0=c_0(p,\rho)\in(0,1]$ is chosen in the proof of Lemma~\ref{lem:frequent}. The phrase ``for small $\mu$'' means: for all $\mu\in(0,\bar\mu)$ with some $\bar\mu>0$ that depends only on $p$ and $\rho$, if nothing else is said. We consider only $\mu$ with $K\ge1$. We have $K\to\infty$ as $\mu\to0$. Since $n=2(2K+2)r+1$, $K\le(\log\frac1\mu)^{1/3}$ and $r\le\frac2g(K+2)\log\frac1\mu+1$, we get for small $\mu$
+\begin{equation}\label{eq:nbound}
+n\le C\bigl(\log\tfrac1\mu\bigr)^{5/3},\qquad C=C(p,\rho).
+\end{equation}
+The constants are chosen in the following order: first $g$ and $C_1$ (Lemma~\ref{lem:KS}) and $C_W$ (Proposition~\ref{prop:comb}), which depend only on $\rho$, then $c_0$, and then $\bar\mu$. The following table shows the sizes as $\mu\to0$.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lll}
+\hline
+quantity & meaning & size\\
+\hline
+$K$ & number of steps in Lemma~\ref{lem:cut} & $c_0(\log\frac1\mu)^{1/3}$\\
+$m=2pK+2$ & order in \NR & $2pc_0(\log\frac1\mu)^{1/3}$\\
+$\log\frac1\kappa$ & lower bound $\kappa$ for the denominators & $(1/4)\log\frac1\mu$\\
+$\log\frac1\theta=(K+2)\log\frac1\mu$ & tails of the eigenfunctions & $c_0(\log\frac1\mu)^{4/3}$\\
+$r$ & distance at which the tails begin & $(2c_0/g)(\log\frac1\mu)^{4/3}$\\
+$n=2R+1$ & length of the box & $(8c_0^2/g)(\log\frac1\mu)^{5/3}$\\
+$\log T$ & time & $(c_0/4)(\log\frac1\mu)^{4/3}$\\
+\hline
+\end{tabular}
+\end{center}
+\medskip
+
+\begin{lemma}\label{lem:frequent}
+For a suitable $c_0(p,\rho)\in(0,1]$ there is $c_1=c_1(p,\rho)>0$ such that for small $\mu$ and every $b\in\Z$
+\[\P(b\text{ is not a good cut for the parameters \eqref{eq:parameters}})\le\exp\bigl(-c_1(\log\tfrac1\mu)^{2/3}\bigr).\]
+\end{lemma}
+
+\begin{proof}
+\emph{Condition \Loc.} If \Loc{} fails, then there are $i$ and $x\in\Lambda_b$ with $|x-x_i|\ge r$ and $|\vphi_i(x)|>\theta$. By \eqref{eq:centre} $|\vphi_i(x)\vphi_i(x_i)|>\theta n^{-1/2}$. So there are $x,y\in\Lambda_b$ with $|x-y|\ge r$ and $\sum_i|\vphi_i(x)||\vphi_i(y)|>\theta n^{-1/2}$. For each of the at most $n^2$ pairs $(x,y)$ we use Lemma~\ref{lem:KS} and Chebyshev's inequality. By \eqref{eq:parameters} $e^{-gr}\le\theta^2$ and $\theta\le\mu^2$. So the probability that \Loc{} fails is at most
+\[n^2\cdot C_1e^{-gr}\,n^{1/2}\theta^{-1}\le C_1n^{5/2}\theta\le C_1n^{5/2}\mu^2\le\mu\]
+for small $\mu$.
+
+\emph{Condition \NR.} We apply Proposition~\ref{prop:comb} to $H_b$ and check its hypotheses. By \eqref{eq:parameters} $\log\frac1\mu\ge(K/c_0)^3\ge K^3$. So
+\[n\ge2R\ge4Kr\ge4K\cdot\frac2g(K+2)\log\frac1\mu\ge\frac8gK^2\log\frac1\mu\ge\frac8gK^5 .\]
+Since $K\ge1$, we have $m=2pK+2\le4pK$, and therefore $n\ge C_Wm^3$ for small $\mu$. Next, $m^3\le64p^3K^3\le64p^3c_0^3\log\frac1\mu$. We choose $c_0\in(0,1]$ such that
+\begin{equation}\label{eq:c0}
+64\,p^3c_0^3\,C_W\le\tfrac18 .
+\end{equation}
+By \eqref{eq:nbound} $m\log n$ is of smaller order than $\log\frac1\mu$. So $C_W(m^3+m\log n)\le\frac14\log\frac1\mu=\log\frac1\kappa$ for small $\mu$. Hence Proposition~\ref{prop:comb} can be applied, and the probability that \NR{} fails is at most
+\[C_Wn^2\kappa^{1/(16m)}=C_Wn^2\exp\Bigl(-\frac{\log(1/\mu)}{64m}\Bigr)\le C_Wn^2\exp\Bigl(-\frac{(\log\frac1\mu)^{2/3}}{256\,p\,c_0}\Bigr),\]
+because $m\le4pK\le4pc_0(\log\frac1\mu)^{1/3}$. By \eqref{eq:nbound} the factor $C_Wn^2$ and the bound $\mu$ for \Loc{} can be absorbed, for example with $c_1=1/(512\,p\,c_0)$.
+\end{proof}
+
+\begin{lemma}\label{lem:change}
+For every integer $p\ge1$ and all $\lambda_*,\nu_*\ge0$ there is $\mu_*>0$, depending only on $p$, $\rho$, $\lambda_*$ and $\nu_*$, such that the following holds for $0<\mu\le\mu_*$ with the parameters \eqref{eq:parameters}. Let $b$ be a good cut, let $u$ solve \eqref{eq:NLS1} with $|\lambda|\le\lambda_*$ and $\sum_x|u|^2\le\nu_*$, and let $|u(x,t)|^2\le\mu$ for all $x\in\Lambda_b$ and $t\in[t_1,t_2]$, where $0\le t_2-t_1\le T(\mu)$. Then
+\[|N_b(u(t_2))-N_b(u(t_1))|\le\tfrac12\,\mu^{p+1/2}\le\tfrac14\,\mu .\]
+\end{lemma}
+
+The bound $\frac14\mu$ is used for Theorem~\ref{thm:max}, the first bound for Theorem~\ref{thm:long}.
+
+\begin{proof}
+In this proof ``for small $\mu$'' means: for all $\mu\in(0,\mu_*]$ with some $\mu_*>0$ that may depend also on $\lambda_*$ and $\nu_*$. By \eqref{eq:parameters} and \eqref{eq:nbound} $K$ and $n$ are bounded by powers of $\log\frac1\mu$. So for small $\mu$ we have $n\mu\le1$ and
+\[\varpi=2(pK+1)|\lambda|\,n^{2p+1}\mu^{p-1/4}\le\mu^{p-3/8}\le\mu^{5/8}\le\tfrac12,\qquad4n^2\varpi\le\mu^{p-7/16}.\]
+Hence Lemma~\ref{lem:cut} can be applied. The three terms in its bound are at most
+\begin{gather*}
+4n^2\mu\varpi\le\mu\cdot\mu^{p-7/16},\\
+T\cdot2|\lambda|n^{p+3}\mu\varpi^K\le\tfrac18\mu^{-K/4}\cdot2|\lambda|n^{p+3}\mu\cdot\mu^{5K/8}\le\mu\cdot|\lambda|n^{p+3}\mu^{3K/8},\\
+T\cdot16(p+1)^2(1+|\lambda|)(1+\nu)Kn^{p+3}\mu^{K+2}\le\mu\cdot2(p+1)^2(1+|\lambda|)(1+\nu)Kn^{p+3}\mu^{3K/4}.
+\end{gather*}
+Here $\nu=\sum_x|u|^2\le\nu_*$. We have $\mu^{p-7/16}=\mu^{1/16}\mu^{p-1/2}$, and $K\to\infty$ as $\mu\to0$. So for small $\mu$ each of the three terms is at most $\frac16\,\mu\cdot\mu^{p-1/2}$. This is the first inequality of the lemma. The second one holds for $\mu\le\frac14$, because $\mu^{p-1/2}\le\mu^{1/2}\le\frac12$.
+\end{proof}
+
+\section{Proof of Theorem \ref{thm:max}}\label{sec:proof1}
+
+By Section~\ref{subsec:hopping} we may assume $\eps=1$.
+
+\subsection{The event \texorpdfstring{$\Omega_0$}{Omega0}}\label{subsec:omega}
+Fix $p\ge1$. For $j\in\N$ let $\mu_j=2^{-j}$, let $K_j,R_j,n_j,T_j$ be the numbers $K,R,n,T$ that belong to $\mu=\mu_j$ by \eqref{eq:parameters}, and let $Y_j=\lfloor1/(40\mu_j)\rfloor$. By a good cut for $\mu_j$ we mean a good cut for the parameters \eqref{eq:parameters} with $\mu=\mu_j$. We take $j_0=j_0(p,\rho)$ so large that for all $j\ge j_0$ the number $\mu_j$ is small in the sense of Section~\ref{subsec:parameters}, $K_j\ge1$, $T_j\ge1$ and $Y_j>R_j$, and that by Lemma~\ref{lem:frequent} each point is a good cut for $\mu_j$ with probability at least $\frac12$. Since $K_j$ does not decrease with $j$, the times $T_j=\frac18\,2^{jK_j/4}$ increase with $j$ for $j\ge j_0$.
+
+For $j\ge j_0$ let $\Bad_j$ be the event that for some $x\in\Z$ with $|x|\le T_j^4$ one of the two sets
+\[\ivl{x-Y_j}{x-R_j-1},\qquad\ivl{x+R_j+1}{x+Y_j}\]
+contains no good cut for $\mu_j$. Each of these sets has $Y_j-R_j$ points. So it contains at least $\lfloor(Y_j-R_j)/n_j\rfloor$ points with mutual distances at least $n_j$. The boxes $\Lambda_b$ of these points are disjoint, because they have $n_j$ points each. Hence the events that these points are good cuts are independent. For large $j$ we have $\lfloor(Y_j-R_j)/n_j\rfloor\ge2^j/(50n_j)$, and therefore
+\begin{equation}\label{eq:PBad}
+\P(\Bad_j)\le2\,(2T_j^4+1)\,2^{-2^j/(50n_j)}.
+\end{equation}
+By \eqref{eq:parameters} and \eqref{eq:nbound} $\log T_j\le Cj^{4/3}$ and $n_j\le Cj^{5/3}$ with $C=C(p,\rho)$. So $\sum_j\P(\Bad_j)<\infty$, and almost surely only finitely many of the events $\Bad_j$ occur. Let $\Omega_0$ be the event that $|V_x|\le B$ for all $x$ and that for every integer $p\ge1$ only finitely many of the events $\Bad_j$, $j\ge j_0(p,\rho)$, occur. Then $\P(\Omega_0)=1$, and $\Omega_0$ does not depend on $\lambda$ and $u(0)$.
+
+\subsection{The main step}\label{subsec:main}
+We show that for large $j$ the maximum is at least $\mu_j^2$ up to the time $T_j$, if $\Bad_j$ does not occur.
+
+\begin{lemma}\label{lem:main}
+Let $p\ge1$, $\lambda\in\R$ and $u(0)\in\ell^2(\Z)$, $u(0)\ne0$. There is $j_1\ge j_0(p,\rho)$, depending only on $p$, $\rho$, $\lambda$ and $u(0)$ and not on $V$, such that the following holds for all $j\ge j_1$. If $|V_x|\le B$ for all $x$ and if $\Bad_j$ does not occur, then
+\begin{equation}\label{eq:main}
+M(t)\ge\mu_j^2\qquad\text{for all }t\in[0,T_j].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In this proof ``for large $j$'' means: for all $j$ that are larger than a number which depends only on $p$, $\rho$, $\lambda$ and $u(0)$. Let $j\ge j_0$ be such that $\Bad_j$ does not occur, and write $\mu,K,R,n,T,Y$ for $\mu_j,\dots,Y_j$. Let $\nu=\sum_x|u(x,0)|^2$, and let $x_0$ be a site with $|u(x_0,0)|^2=M(0)$. For large $j$ we have $M(0)>\mu$.
+
+\emph{(a) A quiet shell.} Let $L=\lceil T^2\rceil$. The sets $\{x:2\sigma L\le|x|<(2\sigma+2)L\}$ with $1\le\sigma\le\lceil T\rceil$ are disjoint. So for one of these $\sigma$ the mass of $u(0)$ in this set is at most $\nu/T$. Fix this $\sigma$ and put $X=(2\sigma+1)L$. For large $j$ we have $|x_0|\le X\le T^4$. Let
+\[\chi(x)=\min\bigl\{1,\max\{0,\,2-2\,||x|-X|/L\}\bigr\}.\]
+Then $\chi=0$ outside the chosen set, $\chi(x)=1$ if $||x|-X|\le L/2$, and $|\chi(x+1)-\chi(x)|\le2/L$. Since $\frac d{dt}|u(x)|^2=2\im\bigl(\bar u(x)(u(x+1)+u(x-1))\bigr)$,
+\[\Bigl|\frac d{dt}\sum_x\chi(x)|u(x)|^2\Bigr|=2\,\Bigl|\sum_x\bigl(\chi(x)-\chi(x+1)\bigr)\im\bigl(\bar u(x)u(x+1)\bigr)\Bigr|\le\frac{4\nu}L .\]
+So for $0\le t\le T$ and $||x|-X|\le L/2$
+\begin{equation}\label{eq:quiet}
+|u(x,t)|^2\le\frac\nu T+\frac{4\nu T}L\le\frac{5\nu}T<\mu^2
+\end{equation}
+for large $j$, because $T=\frac18\mu^{-K/4}$ and $K\to\infty$ as $j\to\infty$.
+
+\emph{(b) Two times.} Let $M_X(t)=\max_{|x|\le X}|u(x,t)|^2$. This is a continuous function with $M_X(0)=M(0)>\mu$. Suppose that $M(t_2)<\mu^2$ for some $t_2\in[0,T]$. Then $M_X(t_2)<\mu^2<\mu$. Let $t_1$ be the last time in $[0,t_2]$ with $M_X(t_1)=\mu$. Then $M_X\le\mu$ on $[t_1,t_2]$. Let $y$ be a site with $|y|\le X$ and $|u(y,t_1)|^2=\mu$. By \eqref{eq:quiet} $|y|<X-L/2$.
+
+\emph{(c) Two cuts.} Since $|y|\le T^4$ and $\Bad_j$ does not occur, there are good cuts
+\[b_1\in\ivl{y-Y}{y-R-1},\qquad b_2\in\ivl{y+R+1}{y+Y}.\]
+For large $j$ we have $Y+R\le L/2$, because $L\ge T^2$ is larger than every power of $1/\mu$. So $\Lambda_{b_1}\cup\Lambda_{b_2}\subset\ivl{y-Y-R}{y+Y+R}\subset\ivl{-X}X$, and hence $|u(x,t)|^2\le\mu$ for $x\in\Lambda_{b_1}\cup\Lambda_{b_2}$ and $t\in[t_1,t_2]$. By Lemma~\ref{lem:change} with $\lambda_*=|\lambda|$ and $\nu_*=\nu$, for large $j$
+\begin{equation}\label{eq:twocuts}
+|N_{b_\iota}(u(t_2))-N_{b_\iota}(u(t_1))|\le\frac\mu4\qquad(\iota=1,2).
+\end{equation}
+Denote by $a_i^{(\iota)}$ and $x_i^{(\iota)}$ the coefficients and the centres for the box $\Lambda_{b_\iota}$. By \eqref{eq:Nb} and since $\sum_i|a_i^{(2)}|^2=\sum_{x\in\Lambda_{b_2}}|u(x)|^2$,
+\[Q(u):=N_{b_1}(u)-N_{b_2}(u)=\sum_{b_1+R<x<b_2-R}|u(x)|^2+\sum_{i:\,x_i^{(1)}>b_1}|a_i^{(1)}|^2+\sum_{i:\,x_i^{(2)}\le b_2}|a_i^{(2)}|^2 .\]
+All terms are non-negative, and $b_1+R<y<b_2-R$. So $Q(u(t_1))\ge|u(y,t_1)|^2=\mu$. At the time $t_2$ all $|u(x,t_2)|^2$ are smaller than $\mu^2$. By Parseval's identity for both boxes
+\[Q(u(t_2))\le\sum_{x=b_1-R}^{b_2+R}|u(x,t_2)|^2\le(2Y+2R+1)\,\mu^2\le\Bigl(\frac1{20\mu}+n\Bigr)\mu^2\le\frac\mu8\]
+for large $j$. So $Q(u(t_1))-Q(u(t_2))\ge\frac78\mu$. But by \eqref{eq:twocuts} the modulus of this difference is at most $\frac12\mu$. This is a contradiction. Hence $M(t)\ge\mu^2$ for all $t\in[0,T]$.
+\end{proof}
+
+\subsection{End of the proof}\label{subsec:end1}
+There are $c_2=c_2(p,\rho)>0$ and $j_2=j_2(p,\rho)\ge j_0$ such that for $j>j_2$
+\begin{equation}\label{eq:logT}
+\log T_{j-1}=\tfrac{\log2}4\,(j-1)\,K_{j-1}-\log8\ \ge\ c_2\,j^{4/3}.
+\end{equation}
+Let $V\in\Omega_0$, $p\ge1$, $\lambda\in\R$ and $u(0)\ne0$. Let $j_1$ be the number of Lemma~\ref{lem:main}; we may assume that $j_1\ge j_2$. Since $V\in\Omega_0$, the number
+\begin{equation}\label{eq:jstar}
+j^*=\max\bigl(\{j_1\}\cup\{j+1:\ j\ge j_1,\ \Bad_j\text{ occurs}\}\bigr)
+\end{equation}
+is finite, and \eqref{eq:main} holds for all $j\ge j^*$. Let $t>T_{j^*}$. Choose $j>j^*$ with $T_{j-1}<t\le T_j$. By \eqref{eq:logT} $j\le(c_2^{-1}\log t)^{3/4}$. So by \eqref{eq:main}
+\[M(t)\ge\mu_j^2=2^{-2j}\ge\exp\bigl(-2(\log2)\,c_2^{-3/4}(\log t)^{3/4}\bigr).\]
+This is Theorem~\ref{thm:max} with $C=2(\log2)c_2^{-3/4}$ and with any $t^*>T_{j^*}$, for example $t^*=2T_{j^*}$. For the last sentence of the theorem note that $C(\log t)^{3/4}\le\gamma\log t$ if $\log t\ge(C/\gamma)^4$. \qed
+
+\begin{proof}[Proof of Corollary~\ref{cor:participation}]
+We have $\sum_x|u(x,t)|^4\ge M(t)^2$, so $P(t)\le\nu^2/M(t)^2$.
+\end{proof}
+
+\subsection{Moments of the time \texorpdfstring{$t^*$}{t*}}\label{subsec:moments}
+Let $p$, $\lambda$ and $u(0)\ne0$ be fixed, that is, not random. Then $j_1$ is not random, and by \eqref{eq:jstar} $j^*$ and $t^*=2T_{j^*}$ are random variables. For $j\ge j_1$ we have $\{j^*>j\}\subset\bigcup_{i\ge j}\Bad_i$. By \eqref{eq:PBad} the numbers $\P(j^*>j)\le\sum_{i\ge j}\P(\Bad_i)$ are smaller than $\exp(-2^{j/2})$ for large $j$, while $T_{j+1}^q\le\exp(Cq(j+1)^{4/3})$ for $q>0$. Hence
+\[\E\,(t^*)^q\le2^qT_{j_1}^q+2^q\sum_{j\ge j_1}T_{j+1}^q\,\P(j^*>j)<\infty\qquad\text{for all }q>0 .\]
+For a hopping $\eps\ne1$ one can take $\max\{1,|\eps|,\tilde t^*/|\eps|\}$, where $\tilde t^*$ is the time for hopping one (Section~\ref{subsec:hopping}). So $t^*$ in Theorem~\ref{thm:max} can be chosen with finite moments of all orders, if $\lambda$, $p$ and $u(0)$ are fixed.
+
+\section{Proof of Theorem \ref{thm:long}}\label{sec:proof2}
+
+\subsection{Rescaling}\label{subsec:rescale}
+If $\eps<0$, we replace $u$ by $(-1)^xu$ as in Section~\ref{subsec:hopping}. So let $\eps>0$. Let $\lambda\ne0$, and let $u$ be a solution of \eqref{eq:NLS}. The function
+\begin{equation}\label{eq:rescale}
+\tilde u(x,t)=|\lambda|^{1/(2p)}\,u(x,t/\eps)
+\end{equation}
+solves \eqref{eq:NLS1} with the potential $V/\eps$ in place of $V$ and with the coefficient $\sgn(\lambda)/\eps$ in place of $\lambda$. \emph{This coefficient does not depend on the size of $\lambda$.} The density $\eps\rho(\eps\,\cdot)$ of $V_x/\eps$ satisfies \eqref{eq:rho} with $\eps\rho_0$ and $\max\{1,B/\eps\}$ in place of $\rho_0$ and $B$. In this section the parameters \eqref{eq:parameters} and the constants of Section~\ref{sec:good} are those for this density. So they depend only on $p$, $\eps$ and $\rho$.
+
+\subsection{Proof of Theorem~\ref{thm:long}}\label{subsec:proof2}
+Let $X$, $\nu_0$, $\lambda$ and $s=|\lambda|^{1/p}\nu_0\le s_0$ be as in the theorem, where $s_0<1$ will be small. If $\sum_x|u(x,0)|^2\le\nu_0$, then
+\[\sum_x|\tilde u(x,t)|^2=|\lambda|^{1/p}\sum_x|u(x,0)|^2\le s .\]
+So trivially $|\tilde u(x,t)|^2\le s$ for all $x$ and all $t$. We take the parameters \eqref{eq:parameters} with $\mu=s$ and put
+\[b_+=\lfloor X\rfloor+R+1 .\]
+
+Suppose that $b_+$ is a good cut for the potential $V/\eps$. By Lemma~\ref{lem:change} with $\lambda_*=1/\eps$ and $\nu_*=1$,
+\[|N_{b_+}(\tilde u(t))-N_{b_+}(\tilde u(0))|\le\tfrac12\,s^{p+1/2}\qquad(0\le t\le T(s)),\]
+if $s_0$ is small. We use \eqref{eq:parseval} at the times $t$ and $0$. Since $b_+-R=\lfloor X\rfloor+1$, this gives
+\begin{equation}\label{eq:right}
+\sum_{x>b_++R}|\tilde u(x,t)|^2\le\sum_{x>X}|\tilde u(x,0)|^2+\tfrac12\,s^{p+1/2}\qquad(0\le t\le T(s)).
+\end{equation}
+The function $\tilde u(-x,t)$ solves the same equation with the reflected potential $V_{-x}/\eps$. So if $b_+$ is a good cut also for the reflected potential, then the same estimate holds on the left:
+\begin{equation}\label{eq:left}
+\sum_{x<-(b_++R)}|\tilde u(x,t)|^2\le\sum_{x<-X}|\tilde u(x,0)|^2+\tfrac12\,s^{p+1/2}\qquad(0\le t\le T(s)).
+\end{equation}
+The reflected potential has the same law. By Lemma~\ref{lem:frequent} the point $b_+$ is a good cut for both potentials with probability at least
+\[1-2\exp\bigl(-c_1(\log\tfrac1s)^{2/3}\bigr)\ge1-\exp\bigl(-\tfrac{c_1}2(\log\tfrac1s)^{2/3}\bigr),\]
+if $s_0$ is small. This event depends only on $\lfloor X\rfloor$ and $s$, if $\eps$, $p$ and $\rho$ are given.
+
+We add \eqref{eq:right} and \eqref{eq:left} and divide by $|\lambda|^{1/p}$. Since $s^{p+1/2}|\lambda|^{-1/p}=s^{p-1/2}\nu_0$,
+\[\sum_{|x|>b_++R}|u(x,t/\eps)|^2\le\sum_{|x|>X}|u(x,0)|^2+s^{p-1/2}\nu_0\qquad(0\le t\le T(s)).\]
+Here $b_++R\le X+2R+1=X+n$, and by \eqref{eq:nbound} $n\le C(\log\frac1s)^{5/3}=W$. If $s_0$ is small, then $K\ge\frac{c_0}2(\log\frac1s)^{1/3}$, and hence
+\begin{equation}\label{eq:Tlower}
+\frac{T(s)}\eps=\frac1{8\eps}\,s^{-K/4}\ge\exp\bigl(\tfrac{c_0}8(\log\tfrac1s)^{4/3}-\log(8\eps)\bigr)\ge\exp\bigl(\tfrac{c_0}{16}(\log\tfrac1s)^{4/3}\bigr).
+\end{equation}
+This proves the theorem for $t\ge0$ with $c=\min\{c_1/2,\,c_0/16\}$. For negative times note that $\overline{u(x,-t)}$ solves \eqref{eq:NLS} with the same $V$ and with the initial value $\overline{u(x,0)}$. So the same event works. \qed
+
+\subsection{Proof of Corollary~\ref{cor:as}}\label{subsec:proofcor}
+We may assume $\eps>0$ and $\nu:=\sum_x|u(x,0)|^2>0$. For $\mu_j=2^{-j}$ let $R_j$, $n_j$ and $T(\mu_j)$ be the numbers from \eqref{eq:parameters}. For fixed $X\in\N$ the probability that $X+R_j+1$ is not a good cut for $\mu_j$, either for $V/\eps$ or for its reflection, is at most $2\exp(-c_1(j\log2)^{2/3})$ for large $j$ by Lemma~\ref{lem:frequent}. The sum of these numbers over $j$ is finite. So for almost every $V$ the following holds: for every $X\in\N$ there is $j_*(V,X)$ such that for all $j\ge j_*(V,X)$ the point $X+R_j+1$ is a good cut for $\mu_j$ for both potentials.
+
+Fix such a $V$. Let $u(0)$ and $\eta>0$ be given, and choose $X\in\N$ with $\sum_{|x|>X}|u(x,0)|^2\le\eta/2$. For small $|\lambda|>0$ let $s=|\lambda|^{1/p}\nu$ and choose $j$ with $\mu_{j+1}<s\le\mu_j$. Then $j\to\infty$ as $\lambda\to0$. The function \eqref{eq:rescale} satisfies $|\tilde u|^2\le\sum_x|\tilde u|^2=s\le\mu_j$. So for small $|\lambda|$ the proof of Theorem~\ref{thm:long} applies with $\mu=\mu_j$ instead of $\mu=s$. It gives for $|t|\le T(\mu_j)/\eps$
+\[\sum_{|x|>X+n_j}|u(x,t)|^2\le\sum_{|x|>X}|u(x,0)|^2+\mu_j^{p+1/2}|\lambda|^{-1/p}\le\frac\eta2+(2\nu)^{p+1/2}|\lambda|^{1-1/(2p)},\]
+where $\mu_j<2s$ was used. The last term tends to $0$ as $\lambda\to0$, so it is at most $\eta/2$ for small $|\lambda|$. Finally $\log\frac1s=\frac1p\log\frac1{|\lambda|}-\log\nu$ and $\log\frac1s-\log2<\log\frac1{\mu_j}\le\log\frac1s$. So for small $|\lambda|$
+\[\frac1{2p}\log\frac1{|\lambda|}\le\log\frac1{\mu_j}\le2\log\frac1{|\lambda|}.\]
+By \eqref{eq:nbound} and \eqref{eq:Tlower}, with $\mu_j$ in place of $s$, we get $n_j\le C(\log\frac1{|\lambda|})^{5/3}$ and $T(\mu_j)/\eps\ge\exp(c(\log\frac1{|\lambda|})^{4/3})$ with constants that depend only on $p$, $\eps$ and $\rho$. \qed
+
+\section{Remarks}\label{sec:remarks}
+
+(1) \emph{Dimension one.} It is used at the following places.
+\begin{itemize}
+\item A cut is one point. All terms that have to be removed belong to one box whose length is a power of $\log\frac1\mu$, and two cuts separate a site from the rest of $\Z$. The modes are divided by the order of their centres.
+\item The proof of Proposition~\ref{prop:comb} uses the three-term recursion \eqref{eq:eig}: in \eqref{eq:rec1} and \eqref{eq:rec2}, in the lower bound for an eigenvector near its maximum, in the fact that an eigenvector is determined by its values at two neighbouring sites, and in the conditioning from the left to the right. It also uses that the eigenvalues are simple for every $V$.
+\item Lemma~\ref{lem:KS} is a statement about dimension one. It holds for every bounded density with compact support and hence for every hopping.
+\end{itemize}
+
+(2) \emph{Polynomials.} The scheme of Section~\ref{sec:cut} works with polynomials in $a_i$ and $\bar a_i$. Therefore $p$ has to be an integer.
+
+(3) \emph{The coefficient $\lambda$.} The constant in Theorem~\ref{thm:max} does not depend on $\lambda$, because $\lambda$ influences only how small $\mu$ has to be in Lemma~\ref{lem:change}: the factor $\varpi$ that is gained in one step of the scheme contains $|\lambda|$, but $\varpi\le\mu^{p-3/8}$ as soon as $\mu$ is small depending on $\lambda$. The sign of $\lambda$ plays no role.
+
+(4) \emph{The exponents.} The exponents $4/3$ and $3/4$ come from the condition $\log\frac1\kappa\ge C_Wm^3$ in Proposition~\ref{prop:comb}. It allows $K\sim(\log\frac1\mu)^{1/3}$ steps, and then $\log T(\mu)\sim K\log\frac1\mu\sim(\log\frac1\mu)^{4/3}$ up to constant factors. With a weaker condition more steps would be possible. By Remark~(5) in Section~\ref{subsec:remcomb} the companion paper \cite{EV26} contains such a bound. We expect that it leads to better exponents, but we have not carried this out.
+
+(5) \emph{Why the maximum.} In the proof of Theorem~\ref{thm:max} the site $y$ and the cuts are chosen for the last time $t_1$ at which the maximum over $[-X,X]$ is equal to $\mu$. After this time, and as long as the maximum stays below $\mu$, we have $|u|^2\le\mu$ in both boxes, as Lemma~\ref{lem:change} requires. Before this time $|u|^2$ may be larger there, and we know nothing about the current. So the proof gives a bound for the maximum, but no information about the place of the mass. In Theorem~\ref{thm:long} the condition $|u|^2\le\mu$ holds everywhere and for all times because of the conservation of the mass, and there the cuts can be fixed in advance.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. One AI agent found the results and wrote a first version with complete proofs. Two other AI agents examined this version line by line, independently of each other, in hostile audits. They found all statements valid. They asked for corrections of the credits, of some definitions and of the wording, and all of this has been carried out. The second audit also contained second derivations of the two critical steps, on which Section~\ref{subsec:reversal} and Remark~(3) in Section~\ref{subsec:remcomb} are based. Then another AI agent wrote the present text, with one notation and with all steps in full, and checked every step again. It also tested some formulas in floating-point arithmetic: the identity \eqref{eq:identity} for $p=1$ and $K\le2$, the recursions \eqref{eq:rec1} and \eqref{eq:rec2}, and the integral formula \eqref{eq:KSint} for $n=3$. These tests are not a part of the proofs. A further AI agent, who had not taken part in the earlier work, then audited the present text line by line. It found all statements and proofs valid and asked for small additions in Section~\ref{subsec:known}, which have been made. Agents of this kind may share systematic errors, so the audits are not fully independent checks. We had no access to \cite{BFG88}, \cite{BW07}, \cite{FKS08} and \cite{FSW86}; we quote \cite{KS80} from \cite{Dam11} and \cite{Min96} from \cite{CGK09}. The first version, with a list of the corrections, is in the folder \nolinkurl{source/hunt-2026-12-29/targets/p189} of the collection \url{https://github.com/paatai/bourgain-problems}. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[AW09]{AW09} M.~Aizenman and S.~Warzel, \emph{On the joint distribution of energy levels of random Schr\"odinger operators}, J. Phys. A \textbf{42} (2009), no.~4, 045201; arXiv:0804.4231v2, 4 November 2008.
+
+\bibitem[Bas11]{Bas11} D.~M.~Basko, \emph{Weak chaos in the disordered nonlinear Schr\"odinger chain: destruction of Anderson localization by Arnold diffusion}, Ann. Physics \textbf{326} (2011), no.~7, 1577--1655; arXiv:1005.5033v3, 22 September 2011.
+
+\bibitem[BFG88]{BFG88} G.~Benettin, J.~Fr\"ohlich and A.~Giorgilli, \emph{A Nekhoroshev-type theorem for Hamiltonian systems with infinitely many degrees of freedom}, Comm. Math. Phys. \textbf{119} (1988), no.~1, 95--108.
+
+\bibitem[Bo04]{Bo04} J.~Bourgain, \emph{Recent progress on quasi-periodic lattice Schr\"odinger operators and Hamiltonian PDEs}, Russian Math. Surveys \textbf{59} (2004), no.~2, 231--246.
+
+\bibitem[Bo06]{Bo06} J.~Bourgain, \emph{Nonlinear Schr\"odinger equation with a random potential}, Illinois J. Math. \textbf{50} (2006), no.~1--4, 183--188.
+
+\bibitem[BW07]{BW07} J.~Bourgain and W.-M.~Wang, \emph{Diffusion bound for a nonlinear Schr\"odinger equation}, in: Mathematical Aspects of Nonlinear Dispersive Equations, Ann. of Math. Stud. \textbf{163}, Princeton Univ. Press, Princeton, NJ, 2007, 21--42.
+
+\bibitem[BW08]{BW08} J.~Bourgain and W.-M.~Wang, \emph{Quasi-periodic solutions of nonlinear random Schr\"odinger equations}, J. Eur. Math. Soc. (JEMS) \textbf{10} (2008), no.~1, 1--45; arXiv:0805.4632v1, 29 May 2008.
+
+\bibitem[CGK09]{CGK09} J.-M.~Combes, F.~Germinet and A.~Klein, \emph{Generalized eigenvalue-counting estimates for the Anderson model}, J. Stat. Phys. \textbf{135} (2009), no.~2, 201--216; arXiv:0804.3202v3, 19 March 2009.
+
+\bibitem[CSW24]{CSW24} H.~Cong, Y.~Shi and X.~Wu, \emph{Long-time Anderson localization for the nonlinear random Schr\"odinger equation on $\mathbb Z^d$}, J. Stat. Phys. \textbf{191} (2024), no.~9, 116, doi:10.1007/s10955-024-03333-5.
+
+\bibitem[CSZ21]{CSZ21} H.~Cong, Y.~Shi and Z.~Zhang, \emph{Long-time Anderson localization for the nonlinear Schr\"odinger equation revisited}, J. Stat. Phys. \textbf{182} (2021), no.~1, 10; arXiv:2006.04332v2, 19 November 2020.
+
+\bibitem[Dam11]{Dam11} D.~Damanik, \emph{A short course on one-dimensional random Schr\"odinger operators}, arXiv:1107.1094v1, 6 July 2011. Lecture notes.
+
+\bibitem[DGHH26]{DGHH26} W.~De Roeck, L.~Giacomin, A.~Hannani and F.~Huveneers, \emph{Sub-power law decay of the wave packet maximum in disordered anharmonic chains}, Nonlinearity \textbf{39} (2026), no.~4, 045002; arXiv:2502.02344v1, 4 February 2025.
+
+\bibitem[DHP24]{DHP24} W.~De Roeck, F.~Huveneers and O.~A.~Pro\'sniak, \emph{Slow dissipation and spreading in disordered classical systems: a direct comparison between numerics and mathematical bounds}, Phys. Rev. E \textbf{109} (2024), no.~4, 044207; arXiv:2308.10572v2, 2 January 2025.
+
+\bibitem[DHP25]{DHP25} W.~De Roeck, F.~Huveneers and O.~A.~Pro\'sniak, \emph{Long persistence of localization in a disordered anharmonic chain beyond the atomic limit}, Comm. Math. Phys. \textbf{406} (2025), no.~7, 155; arXiv:2308.11243v2, 2 January 2025.
+
+\bibitem[DJY26]{DJY26} Y.~Dong, W.~Jian and X.~Yuan, \emph{Almost-sure quenched KAM tori for cubic NLS with a spatial white-noise potential}, arXiv:2609.22808v1, 19 September 2026. Preprint, not refereed.
+
+\bibitem[EV26]{EV26} \emph{Non-resonance of the eigenvalues of the Anderson model, and long-time localization for the non-linear random Schr\"odinger equation at fixed hopping}, curated by P.~Ivanisvili, 22 December 2026. Companion paper, generated by AI, not refereed; file \nolinkurl{papers/p218-eigenvalues-anderson-model-nonresonance.pdf} in the repository \url{https://github.com/paatai/bourgain-problems}.
+
+\bibitem[FKS08]{FKS08} S.~Fishman, Y.~Krivolapov and A.~Soffer, \emph{On the problem of dynamical localization in the nonlinear Schr\"odinger equation with a random potential}, J. Stat. Phys. \textbf{131} (2008), no.~5, 843--865.
+
+\bibitem[FKS08a]{FKS08a} S.~Fishman, Y.~Krivolapov and A.~Soffer, \emph{On the distribution of linear combinations of eigenvalues of the Anderson model}, arXiv:0809.0121v1, 31 August 2008. Preprint, not refereed.
+
+\bibitem[FKS09]{FKS09} S.~Fishman, Y.~Krivolapov and A.~Soffer, \emph{Perturbation theory for the nonlinear Schr\"odinger equation with a random potential}, Nonlinearity \textbf{22} (2009), no.~12, 2861--2887; arXiv:0901.4951v2, 7 September 2009.
+
+\bibitem[FKS12]{FKS12} S.~Fishman, Y.~Krivolapov and A.~Soffer, \emph{The nonlinear Schr\"odinger equation with a random potential: results and puzzles}, Nonlinearity \textbf{25} (2012), no.~4, R53--R72; arXiv:1108.2956v1, 15 August 2011.
+
+\bibitem[FSW86]{FSW86} J.~Fr\"ohlich, T.~Spencer and C.~E.~Wayne, \emph{Localization in disordered, nonlinear dynamical systems}, J. Stat. Phys. \textbf{42} (1986), no.~3--4, 247--274.
+
+\bibitem[Gia25]{Gia25} L.~Giacomin, \emph{An approach to transport phenomena using the renormalization group}, thesis, Universit\'e Paris sciences et lettres, 2025; HAL tel-05546338v1, 10 March 2026.
+
+\bibitem[Huv13]{Huv13} F.~Huveneers, \emph{Drastic fall-off of the thermal conductivity for disordered lattices in the limit of weak anharmonic interactions}, Nonlinearity \textbf{26} (2013), no.~3, 837--854; arXiv:1203.3587v5, 16 April 2014.
+
+\bibitem[JKA10]{JKA10} M.~Johansson, G.~Kopidakis and S.~Aubry, \emph{KAM tori in 1D random discrete nonlinear Schr\"odinger model?}, EPL \textbf{91} (2010), no.~5, 50001; arXiv:1007.1912v1, 12 July 2010.
+
+\bibitem[KKFA08]{KKFA08} G.~Kopidakis, S.~Komineas, S.~Flach and S.~Aubry, \emph{Absence of wave packet diffusion in disordered nonlinear systems}, Phys. Rev. Lett. \textbf{100} (2008), no.~8, 084103; arXiv:0710.2621v1, 13 October 2007.
+
+\bibitem[Kl11]{Kl11} F.~Klopp, \emph{Decorrelation estimates for the eigenlevels of the discrete Anderson model in the localized regime}, Comm. Math. Phys. \textbf{303} (2011), no.~1, 233--260; arXiv:1004.1261v2, 5 September 2010.
+
+\bibitem[KS80]{KS80} H.~Kunz and B.~Souillard, \emph{Sur le spectre des op\'erateurs aux diff\'erences finies al\'eatoires}, Comm. Math. Phys. \textbf{78} (1980), no.~2, 201--246.
+
+\bibitem[LW24]{LW24} W.~Liu and W.-M.~Wang, \emph{Nonlinear Anderson localized states at arbitrary disorder}, Comm. Math. Phys. \textbf{405} (2024), no.~11, 272; arXiv:2201.00173v1, 1 January 2022.
+
+\bibitem[Min96]{Min96} N.~Minami, \emph{Local fluctuation of the spectrum of a multidimensional Anderson tight binding model}, Comm. Math. Phys. \textbf{177} (1996), no.~3, 709--725.
+
+\bibitem[MSWZ26]{MSWZ26} L.~Mi, Y.~Sun, P.~Wang and J.~Zhao, \emph{Super power-law long time dynamical localization for nonlinear disordered Schr\"odinger equation}, arXiv:2612.26818v1, 16 December 2026. Preprint, not refereed.
+
+\bibitem[PS08]{PS08} A.~S.~Pikovsky and D.~L.~Shepelyansky, \emph{Destruction of Anderson localization by a weak nonlinearity}, Phys. Rev. Lett. \textbf{100} (2008), 094101; arXiv:0708.3315v1, 24 August 2007.
+
+\bibitem[RKFS11]{RKFS11} A.~Rivkind, Y.~Krivolapov, S.~Fishman and A.~Soffer, \emph{Eigenvalue repulsion estimates and some applications for the one-dimensional Anderson model}, J. Phys. A \textbf{44} (2011), 305206; arXiv:1102.2109v1, 10 February 2011.
+
+\bibitem[WZ09]{WZ09} W.-M.~Wang and Z.~Zhang, \emph{Long time Anderson localization for the nonlinear random Schr\"odinger equation}, J. Stat. Phys. \textbf{134} (2009), no.~5--6, 953--968; arXiv:0805.3520v1, 22 May 2008.
+
+\end{thebibliography}
+
+\end{document}
