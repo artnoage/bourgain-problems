@@ -1,0 +1,27 @@
+q, number of groups n (n0=1), largest proportion of zeros found, random walk bound u_n(q-1), limit (q-1)/q
+2 1 1/2 =0.5000 bound 1/2 =0.5000 limit 0.5000 OK
+2 2 1/2 =0.5000 bound 1/2 =0.5000 limit 0.5000 OK
+2 3 3/8 =0.3750 bound 1/2 =0.5000 limit 0.5000 OK
+2 4 3/8 =0.3750 bound 1/2 =0.5000 limit 0.5000 OK
+2 6 5/16 =0.3125 bound 1/2 =0.5000 limit 0.5000 OK
+2 8 35/128 =0.2734 bound 1/2 =0.5000 limit 0.5000 OK
+3 2 3/4 =0.7500 bound 3/4 =0.7500 limit 0.6667 OK
+3 3 3/4 =0.7500 bound 3/4 =0.7500 limit 0.6667 OK
+3 4 5/8 =0.6250 bound 11/16 =0.6875 limit 0.6667 OK
+3 5 5/8 =0.6250 bound 11/16 =0.6875 limit 0.6667 OK
+3 6 35/64 =0.5469 bound 43/64 =0.6719 limit 0.6667 OK
+4 3 7/8 =0.8750 bound 7/8 =0.8750 limit 0.7500 OK
+4 4 7/8 =0.8750 bound 7/8 =0.8750 limit 0.7500 OK
+4 5 25/32 =0.7812 bound 13/16 =0.8125 limit 0.7500 OK
+with signs (not covered by the lemma, theta>0 there):
+ q=2, rows 1 and (-1)^k: 1/2 (limit 1/2)
+nearly equal rows: smallest quantile (proportion 1/(4q)) of |<b,v_S>| over many adversarial b
+q 2 eps 0.1 smallest quantile 0.24057535943242586  log(quantile)/log(eps) = 0.62
+q 2 eps 0.01 smallest quantile 0.021417561003931235  log(quantile)/log(eps) = 0.83
+q 2 eps 0.001 smallest quantile 0.0021234338857656853  log(quantile)/log(eps) = 0.89
+q 3 eps 0.1 smallest quantile 0.35505813082588905  log(quantile)/log(eps) = 0.45
+q 3 eps 0.01 smallest quantile 0.021687822744293275  log(quantile)/log(eps) = 0.83
+q 3 eps 0.001 smallest quantile 0.002137991451788123  log(quantile)/log(eps) = 0.89
+q 4 eps 0.1 smallest quantile 0.46335857806174796  log(quantile)/log(eps) = 0.33
+q 4 eps 0.01 smallest quantile 0.021536704324258693  log(quantile)/log(eps) = 0.83
+q 4 eps 0.001 smallest quantile 0.0021926630529366387  log(quantile)/log(eps) = 0.89

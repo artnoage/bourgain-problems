@@ -1,0 +1,15 @@
+Bernoulli(1/2) on {0,0.25}: q_0 ~ 0.9982 (N=20), 0.9982 (N=40), 0.9982 (N=80)
+Bernoulli(1/2) on {0,0.5}: q_0 ~ 0.9929 (N=20), 0.9929 (N=40), 0.9929 (N=80)
+Bernoulli(1/2) on {0,1}: q_0 ~ 0.9738 (N=20), 0.9742 (N=40), 0.9746 (N=80)
+Bernoulli(1/2) on {0,2}: q_0 ~ 0.9010 (N=20), 0.9053 (N=40), 0.9073 (N=80)
+Bernoulli(1/2) on {0,4}: q_0 ~ 0.7991 (N=20), 0.8176 (N=40), 0.8362 (N=80)
+P(V=1)=0.01: q_0 ~ 0.9991
+P(V=1)=0.1: q_0 ~ 0.9914
+heavy tail P(|V|=2^k)~2^-k, k<=7: q_0 ~ 0.6374
+   B=2^0: tau_B=0.4980, q_0(rho_B) ~ 0.9072, |difference| 0.2698 <= 4 tau_B = 1.9922: True
+   B=2^1: tau_B=0.2471, q_0(rho_B) ~ 0.8412, |difference| 0.2038 <= 4 tau_B = 0.9882: True
+   B=2^2: tau_B=0.1216, q_0(rho_B) ~ 0.7622, |difference| 0.1248 <= 4 tau_B = 0.4863: True
+   B=2^3: tau_B=0.0588, q_0(rho_B) ~ 0.7042, |difference| 0.0667 <= 4 tau_B = 0.2353: True
+   B=2^4: tau_B=0.0275, q_0(rho_B) ~ 0.6699, |difference| 0.0325 <= 4 tau_B = 0.1098: True
+   B=2^5: tau_B=0.0118, q_0(rho_B) ~ 0.6516, |difference| 0.0142 <= 4 tau_B = 0.0471: True
+   B=2^6: tau_B=0.0039, q_0(rho_B) ~ 0.6422, |difference| 0.0048 <= 4 tau_B = 0.0157: True

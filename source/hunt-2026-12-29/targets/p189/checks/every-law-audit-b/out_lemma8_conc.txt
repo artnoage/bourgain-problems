@@ -1,0 +1,20 @@
+letters (1, -1) q=1  (1) max proportion |X|<eps: eps=0.001:0.015 eps=1e-06:0.002 eps=1e-12:0.002
+letters (1, -1) q=2  (1) max proportion |X|<eps: eps=0.001:0.010 eps=1e-06:0.003 eps=1e-12:0.003  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.298 eps=0.001*unit:0.012 eps=1e-06*unit:0.002
+letters (1, -1) q=3  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.740 eps=1e-12:0.005  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.020 eps=0.001*unit:0.002 eps=1e-06*unit:0.002
+letters (1, -1) q=4  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.602 eps=1e-12:0.007  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.010 eps=0.001*unit:0.002 eps=1e-06*unit:0.002
+letters (0, 1) q=1  (1) max proportion |X|<eps: eps=0.001:0.997 eps=1e-06:0.655 eps=1e-12:0.002
+letters (0, 1) q=2  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.682 eps=1e-12:0.003  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.013 eps=0.001*unit:0.003 eps=1e-06*unit:0.002
+letters (0, 1) q=3  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.740 eps=1e-12:0.005  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.032 eps=0.001*unit:0.003 eps=1e-06*unit:0.002
+letters (0, 1) q=4  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.610 eps=1e-12:0.007  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.002 eps=0.001*unit:0.002 eps=1e-06*unit:0.002
+letters (0, 3) q=1  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:1.000 eps=1e-12:0.032
+letters (0, 3) q=2  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.732 eps=1e-12:0.027  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.238 eps=0.001*unit:0.028 eps=1e-06*unit:0.003
+letters (0, 3) q=3  (1) max proportion |X|<eps: eps=0.001:0.137 eps=1e-06:0.013 eps=1e-12:0.005  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.077 eps=0.001*unit:0.005 eps=1e-06*unit:0.002
+letters (0, 3) q=4  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.643 eps=1e-12:0.015  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.140 eps=0.001*unit:0.042 eps=1e-06*unit:0.005
+letters (2, -2) q=1  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.335 eps=1e-12:0.007
+letters (2, -2) q=2  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.410 eps=1e-12:0.005  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.335 eps=0.001*unit:0.058 eps=1e-06*unit:0.007
+letters (2, -2) q=3  (1) max proportion |X|<eps: eps=0.001:0.098 eps=1e-06:0.017 eps=1e-12:0.005  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.230 eps=0.001*unit:0.032 eps=1e-06*unit:0.003
+letters (2, -2) q=4  (1) max proportion |X|<eps: eps=0.001:1.000 eps=1e-06:0.558 eps=1e-12:0.008  (2) close energies, unit=delta^(q-1): eps=0.1*unit:0.157 eps=0.001*unit:0.028 eps=1e-06*unit:0.003
+
+real	0m44.825s
+user	0m45.568s
+sys	0m0.032s

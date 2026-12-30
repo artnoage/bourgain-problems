@@ -1,0 +1,60 @@
+(2, -2) {'n': 380, 'y0': 70, 'centres': [48, 70, 41], 'k': [-2, -1, 1], 'gamma': 8.812691985049526e-07}
+    j=1; (i) max|lam-E|=4.98e-25; (iv) ok=True; (v) ok=True; omega_j=1.69e-24; omega_{j+1}/omega_j=9.36e-16; Lemma5(b) err/bound=1.43e-17; Lemma5(c) ratio=6.21e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.74e-20; |X_j-F_inf|/omega_{j+1}=0.382; |X_j - F_inf| / omega_j=3.58e-16
+    j=2; (i) max|lam-E|=3.03e-40; (iv) ok=True; (v) ok=True; omega_j=1.58e-39; omega_{j+1}/omega_j=6.34e-34; Lemma5(b) err/bound=2.23e-20; Lemma5(c) ratio=3.16e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.12e-20; |X_j-F_inf|/omega_{j+1}=2.03; |X_j - F_inf| / omega_j=1.28e-33
+    j=3; (i) max|lam-E|=1.02e-72; (iv) ok=True; (v) ok=True; omega_j=1.0e-72; omega_{j+1}/omega_j=1.3e-15; Lemma5(b) err/bound=1.7e-16; Lemma5(c) ratio=4.16e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.58e-19; |X_j-F_inf|/omega_{j+1}=10.3; |X_j - F_inf| / omega_j=1.33e-14
+    j=4; (i) max|lam-E|=6.68e-87; (iv) ok=True; (v) ok=True; omega_j=1.3e-87
+(2, -2) {'n': 380, 'y0': 81, 'centres': [47, 81, 77], 'k': [2, 2, -1], 'gamma': 5.681616692676528e-07}
+    j=1; (i) max|lam-E|=3.66e-20; (iv) ok=True; (v) ok=True; omega_j=1.21e-19; omega_{j+1}/omega_j=2.91e-20; Lemma5(b) err/bound=2.48e-19; Lemma5(c) ratio=4.22e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=4.95e-20; |X_j-F_inf|/omega_{j+1}=45.3; |X_j - F_inf| / omega_j=1.32e-18
+    j=2; (i) max|lam-E|=9.54e-40; (iv) ok=True; (v) ok=True; omega_j=3.53e-39; omega_{j+1}/omega_j=1.01e-23; Lemma5(b) err/bound=2.53e-16; Lemma5(c) ratio=2.09e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=5.99e-22; |X_j-F_inf|/omega_{j+1}=3.05; |X_j - F_inf| / omega_j=3.08e-23
+    j=3; (i) max|lam-E|=1.09e-61; (iv) ok=True; (v) ok=True; omega_j=3.57e-62; omega_{j+1}/omega_j=1.89e-19; Lemma5(b) err/bound=2.18e-16; Lemma5(c) ratio=2.19e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.52e-19; |X_j-F_inf|/omega_{j+1}=1.04; |X_j - F_inf| / omega_j=1.97e-19
+    j=4; (i) max|lam-E|=7.03e-81; (iv) ok=True; (v) ok=True; omega_j=6.74e-81
+(2, -2) {'n': 380, 'y0': 83, 'centres': [66, 47, 83], 'k': [1, -2, 1], 'gamma': 7.296872084339157e-08}
+    j=1; (i) max|lam-E|=4.48e-22; (iv) ok=True; (v) ok=True; omega_j=1.02e-22; omega_{j+1}/omega_j=2.89e-11; Lemma5(b) err/bound=3.36e-20; Lemma5(c) ratio=2.96e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.86e-21; |X_j-F_inf|/omega_{j+1}=4.11; |X_j - F_inf| / omega_j=1.19e-10
+    j=2; (i) max|lam-E|=1.21e-32; (iv) ok=True; (v) ok=True; omega_j=2.94e-33; omega_{j+1}/omega_j=1.89e-15; Lemma5(b) err/bound=4.02e-21; Lemma5(c) ratio=2.83e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.0e-21; |X_j-F_inf|/omega_{j+1}=0.0062; |X_j - F_inf| / omega_j=1.17e-17
+    j=3; (i) max|lam-E|=3.46e-50; (iv) ok=True; (v) ok=True; omega_j=5.58e-48; omega_{j+1}/omega_j=2.9e-28; Lemma5(b) err/bound=5.28e-22; Lemma5(c) ratio=5.91e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=8.42e-26; |X_j-F_inf|/omega_{j+1}=0.242; |X_j - F_inf| / omega_j=7.01e-29
+    j=4; (i) max|lam-E|=3.91e-76; (iv) ok=True; (v) ok=True; omega_j=1.62e-75
+(0, 3) {'n': 380, 'y0': 77, 'centres': [77, 76, 64], 'k': [1, -1, 1], 'gamma': 3.3712135275587585e-06}
+    j=1; (i) max|lam-E|=9.11e-21; (iv) ok=True; (v) ok=True; omega_j=4.63e-20; omega_{j+1}/omega_j=5.49e-17; Lemma5(b) err/bound=6.98e-17; Lemma5(c) ratio=1.63e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.87e-18; |X_j-F_inf|/omega_{j+1}=0.272; |X_j - F_inf| / omega_j=1.49e-17
+    j=2; (i) max|lam-E|=6.94e-37; (iv) ok=True; (v) ok=True; omega_j=2.54e-36; omega_{j+1}/omega_j=3.07e-25; Lemma5(b) err/bound=2.16e-15; Lemma5(c) ratio=7.32e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.81e-18; |X_j-F_inf|/omega_{j+1}=1.04; |X_j - F_inf| / omega_j=3.2e-25
+    j=3; (i) max|lam-E|=8.29e-61; (iv) ok=True; (v) ok=True; omega_j=7.8e-61; omega_{j+1}/omega_j=2.08e-20; Lemma5(b) err/bound=9.4e-18; Lemma5(c) ratio=1.64e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.13e-18; |X_j-F_inf|/omega_{j+1}=0.267; |X_j - F_inf| / omega_j=5.55e-21
+    j=4; (i) max|lam-E|=4.34e-81; (iv) ok=True; (v) ok=True; omega_j=1.63e-80
+(0, 3) {'n': 380, 'y0': 84, 'centres': [84, 68, 81], 'k': [2, -1, 2], 'gamma': 4.580169338241902e-07}
+    j=1; (i) max|lam-E|=1.39e-16; (iv) ok=True; (v) ok=True; omega_j=7.52e-16; omega_{j+1}/omega_j=3.75e-19; Lemma5(b) err/bound=6.79e-21; Lemma5(c) ratio=1.44e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.1e-21; |X_j-F_inf|/omega_{j+1}=1.76e+3; |X_j - F_inf| / omega_j=6.6e-16
+    j=2; (i) max|lam-E|=1.97e-34; (iv) ok=True; (v) ok=True; omega_j=2.82e-34; omega_{j+1}/omega_j=5.2e-15; Lemma5(b) err/bound=1.16e-19; Lemma5(c) ratio=3.4e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=4.63e-20; |X_j-F_inf|/omega_{j+1}=1.87; |X_j - F_inf| / omega_j=9.75e-15
+    j=3; (i) max|lam-E|=1.37e-48; (iv) ok=True; (v) ok=True; omega_j=1.47e-48; omega_{j+1}/omega_j=8.34e-14; Lemma5(b) err/bound=2.82e-17; Lemma5(c) ratio=3.73e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.04e-20; |X_j-F_inf|/omega_{j+1}=1.86; |X_j - F_inf| / omega_j=1.55e-13
+    j=4; (i) max|lam-E|=1.14e-61; (iv) ok=True; (v) ok=True; omega_j=1.22e-61
+(0, 3) {'n': 380, 'y0': 82, 'centres': [35, 82, 45], 'k': [-1, 1, -2], 'gamma': 1.4148975100436445e-06}
+    j=1; (i) max|lam-E|=3.61e-27; (iv) ok=True; (v) ok=True; omega_j=1.15e-27; omega_{j+1}/omega_j=5.16e-23; Lemma5(b) err/bound=1.44e-17; Lemma5(c) ratio=6.59e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=7.19e-18; |X_j-F_inf|/omega_{j+1}=0.609; |X_j - F_inf| / omega_j=3.14e-23
+    j=2; (i) max|lam-E|=1.62e-50; (iv) ok=True; (v) ok=True; omega_j=5.95e-50; omega_{j+1}/omega_j=1.12e-7; Lemma5(b) err/bound=3.98e-18; Lemma5(c) ratio=1.12e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.95e-20; |X_j-F_inf|/omega_{j+1}=0.0887; |X_j - F_inf| / omega_j=9.94e-9
+    j=3; (i) max|lam-E|=2.96e-58; (iv) ok=True; (v) ok=True; omega_j=6.66e-57; omega_{j+1}/omega_j=7.51e-19; Lemma5(b) err/bound=8.8e-19; Lemma5(c) ratio=7.73e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.08e-20; |X_j-F_inf|/omega_{j+1}=6.4; |X_j - F_inf| / omega_j=4.81e-18
+    j=4; (i) max|lam-E|=1.6e-74; (iv) ok=True; (v) ok=True; omega_j=5.01e-75
+(1, -1) {'n': 460, 'y0': 101, 'centres': [76, 62, 101], 'k': [-2, 2, -1], 'gamma': 1.6147017023904198e-05}
+    j=1; (i) max|lam-E|=1.84e-15; (iv) ok=True; (v) ok=True; omega_j=2.65e-15; omega_{j+1}/omega_j=1.22e-12; Lemma5(b) err/bound=1.38e-15; Lemma5(c) ratio=6.59e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.68e-16; |X_j-F_inf|/omega_{j+1}=1.71; |X_j - F_inf| / omega_j=2.09e-12
+    j=2; (i) max|lam-E|=6.49e-27; (iv) ok=True; (v) ok=True; omega_j=3.24e-27; omega_{j+1}/omega_j=9.28e-10; Lemma5(b) err/bound=5.38e-14; Lemma5(c) ratio=1.24e-5; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.07e-14; |X_j-F_inf|/omega_{j+1}=1.7; |X_j - F_inf| / omega_j=1.58e-9
+    j=3; (i) max|lam-E|=2.55e-36; (iv) ok=True; (v) ok=True; omega_j=3.01e-36
+(1, -1) {'n': 460, 'y0': 69, 'centres': [69, 55, 62], 'k': [2, -2, 1], 'gamma': 1.7936444847155286e-05}
+    j=1; (i) max|lam-E|=1.85e-14; (iv) ok=True; (v) ok=True; omega_j=1.38e-14; omega_{j+1}/omega_j=6.44e-14; Lemma5(b) err/bound=1.17e-12; Lemma5(c) ratio=1.08e-5; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.3e-14; |X_j-F_inf|/omega_{j+1}=15.5; |X_j - F_inf| / omega_j=1.0e-12
+    j=2; (i) max|lam-E|=3.36e-27; (iv) ok=True; (v) ok=True; omega_j=8.92e-28; omega_{j+1}/omega_j=1.09e-12; Lemma5(b) err/bound=1.85e-13; Lemma5(c) ratio=7.07e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.71e-14; |X_j-F_inf|/omega_{j+1}=0.423; |X_j - F_inf| / omega_j=4.61e-13
+    j=3; (i) max|lam-E|=4.11e-40; (iv) ok=True; (v) ok=True; omega_j=9.7e-40
+(1, -1) {'n': 460, 'y0': 96, 'centres': [62, 96, 55], 'k': [1, -1, 1], 'gamma': 3.0936880812681977e-06}
+    j=1; (i) max|lam-E|=4.28e-17; (iv) ok=True; (v) ok=True; omega_j=4.35e-17; omega_{j+1}/omega_j=5.79e-13; Lemma5(b) err/bound=7.33e-16; Lemma5(c) ratio=1.46e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=4.0e-17; |X_j-F_inf|/omega_{j+1}=1.6; |X_j - F_inf| / omega_j=9.26e-13
+    j=2; (i) max|lam-E|=4.04e-29; (iv) ok=True; (v) ok=True; omega_j=2.52e-29; omega_{j+1}/omega_j=9.77e-10; Lemma5(b) err/bound=7.33e-17; Lemma5(c) ratio=2.38e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.3e-17; |X_j-F_inf|/omega_{j+1}=0.309; |X_j - F_inf| / omega_j=3.02e-10
+    j=3; (i) max|lam-E|=7.61e-39; (iv) ok=True; (v) ok=True; omega_j=2.46e-38
+(3, -3) {'n': 320, 'y0': 62, 'centres': [40, 62, 60], 'k': [2, 2, 2], 'gamma': 3.6690195619470956e-06}
+    j=1; (i) max|lam-E|=3.54e-35; (iv) ok=True; (v) ok=True; omega_j=2.48e-34; omega_{j+1}/omega_j=3.05e-28; Lemma5(b) err/bound=2.48e-19; Lemma5(c) ratio=1.3e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=6.77e-21; |X_j-F_inf|/omega_{j+1}=0.345; |X_j - F_inf| / omega_j=1.05e-28
+    j=2; (i) max|lam-E|=1.29e-62; (iv) ok=True; (v) ok=True; omega_j=7.56e-62; omega_{j+1}/omega_j=1.26e-11; Lemma5(b) err/bound=2.41e-19; Lemma5(c) ratio=1.28e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=8.04e-20; |X_j-F_inf|/omega_{j+1}=0.00174; |X_j - F_inf| / omega_j=2.19e-14
+    j=3; (i) max|lam-E|=8.26e-76; (iv) ok=True; (v) ok=True; omega_j=9.51e-73; omega_{j+1}/omega_j=2.75e-27; Lemma5(b) err/bound=9.62e-19; Lemma5(c) ratio=1.9e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.27e-21; |X_j-F_inf|/omega_{j+1}=0.423; |X_j - F_inf| / omega_j=1.16e-27
+    j=4; (i) max|lam-E|=5.53e-100; (iv) ok=True; (v) ok=True; omega_j=2.62e-99; omega_{j+1}/omega_j=4.11e-24; Lemma5(b) err/bound=1.31e-19; Lemma5(c) ratio=1.3e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.25e-20; |X_j-F_inf|/omega_{j+1}=11.6; |X_j - F_inf| / omega_j=4.78e-23
+    j=5; (i) max|lam-E|=6.26e-122; (iv) ok=True; (v) ok=True; omega_j=1.08e-122
+(3, -3) {'n': 320, 'y0': 60, 'centres': [56, 34, 60], 'k': [2, -2, 1], 'gamma': 2.7644264655179995e-09}
+    j=1; (i) max|lam-E|=4.79e-26; (iv) ok=True; (v) ok=True; omega_j=1.54e-26; omega_{j+1}/omega_j=7.26e-16; Lemma5(b) err/bound=2.89e-25; Lemma5(c) ratio=1.87e-9; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=5.77e-26; |X_j-F_inf|/omega_{j+1}=0.886; |X_j - F_inf| / omega_j=6.44e-16
+    j=2; (i) max|lam-E|=9.93e-42; (iv) ok=True; (v) ok=True; omega_j=1.12e-41; omega_{j+1}/omega_j=2.34e-9; Lemma5(b) err/bound=1.99e-20; Lemma5(c) ratio=1.45e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=1.05e-25; |X_j-F_inf|/omega_{j+1}=1.16; |X_j - F_inf| / omega_j=2.71e-9
+    j=3; (i) max|lam-E|=3.03e-50; (iv) ok=True; (v) ok=True; omega_j=2.62e-50; omega_{j+1}/omega_j=9.35e-29; Lemma5(b) err/bound=2.37e-24; Lemma5(c) ratio=1.14e-9; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=2.16e-27; |X_j-F_inf|/omega_{j+1}=0.765; |X_j - F_inf| / omega_j=7.15e-29
+    j=4; (i) max|lam-E|=1.87e-78; (iv) ok=True; (v) ok=True; omega_j=2.45e-78; omega_{j+1}/omega_j=2.27e-21; Lemma5(b) err/bound=2.53e-13; Lemma5(c) ratio=5.56e-6; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=8.24e-28; |X_j-F_inf|/omega_{j+1}=20.0; |X_j - F_inf| / omega_j=4.53e-20
+    j=5; (i) max|lam-E|=1.11e-97; (iv) ok=True; (v) ok=True; omega_j=5.56e-99
+(3, -3) {'n': 320, 'y0': 63, 'centres': [42, 37, 63], 'k': [1, 1, 2], 'gamma': 5.8194636665120925e-08}
+    j=1; (i) max|lam-E|=9.44e-21; (iv) ok=True; (v) ok=True; omega_j=1.86e-21; omega_{j+1}/omega_j=2.57e-24; Lemma5(b) err/bound=6.02e-21; Lemma5(c) ratio=1.64e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=3.01e-21; |X_j-F_inf|/omega_{j+1}=3.54e+5; |X_j - F_inf| / omega_j=9.11e-19
+    j=2; (i) max|lam-E|=1.26e-46; (iv) ok=True; (v) ok=True; omega_j=4.79e-45; omega_{j+1}/omega_j=2.28e-23; Lemma5(b) err/bound=1.9e-23; Lemma5(c) ratio=1.63e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=4.19e-25; |X_j-F_inf|/omega_{j+1}=0.0454; |X_j - F_inf| / omega_j=1.04e-24
+    j=3; (i) max|lam-E|=2.48e-69; (iv) ok=True; (v) ok=True; omega_j=1.09e-67; omega_{j+1}/omega_j=6.94e-32; Lemma5(b) err/bound=1.27e-22; Lemma5(c) ratio=2.43e-8; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=4.18e-25; |X_j-F_inf|/omega_{j+1}=0.813; |X_j - F_inf| / omega_j=5.64e-32
+    j=4; (i) max|lam-E|=3.09e-99; (iv) ok=True; (v) ok=True; omega_j=7.6e-99; omega_{j+1}/omega_j=5.38e-16; Lemma5(b) err/bound=1.61e-21; Lemma5(c) ratio=1.16e-7; |F_{j+1}-X_j| / (8m gam^-3 om_j^2)=6.15e-22; |X_j-F_inf|/omega_{j+1}=8.51; |X_j - F_inf| / omega_j=4.58e-15
+    j=5; (i) max|lam-E|=1.74e-113; (iv) ok=True; (v) ok=True; omega_j=4.09e-114

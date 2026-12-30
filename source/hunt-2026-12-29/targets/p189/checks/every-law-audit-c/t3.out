@@ -1,0 +1,18 @@
+(a) sample 0: V=[1.0, 1.0, -1.0, 1.0, -1.0, -1.0, -1.0], smallest denominator 0.0005793 (order 3), monomials [42, 756, 6972, 43890]
+   mu=0.001: sup_t|int j|/M=0.434;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00121, 5.11e-06, 6.49e-08, 2.92e-09;  mass error 2.3e-12
+   mu=0.01: sup_t|int j|/M=0.281;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00994, 0.00255, 0.00277, 0.0112;  mass error 2.4e-12
+   mu=0.03: sup_t|int j|/M=0.384;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.0448, 0.038, 0.0373, 0.061;  mass error 1.8e-12
+(a) sample 1: V=[1.0, 1.0, -1.0, 1.0, 1.0, -1.0, -1.0], smallest denominator 0.0002303 (order 3), monomials [42, 756, 6972, 43890]
+   mu=0.001: sup_t|int j|/M=0.386;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.000306, 5.74e-06, 1.75e-07, 5.15e-09;  mass error 3.5e-12
+   mu=0.01: sup_t|int j|/M=0.373;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00261, 0.000283, 3.57e-05, 8.9e-06;  mass error 1.8e-12
+   mu=0.03: sup_t|int j|/M=0.455;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00897, 0.00236, 0.00235, 0.00269;  mass error 1.4e-12
+(a) sample 2: V=[-1.0, 1.0, -1.0, -1.0, 1.0, 1.0, 1.0], smallest denominator 5.545e-06 (order 3), monomials [42, 756, 6972, 43890]
+   mu=0.001: sup_t|int j|/M=0.323;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00038, 1.3e-06, 4.89e-08, 2.81e-09;  mass error 2.8e-12
+   mu=0.01: sup_t|int j|/M=0.348;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.0016, 0.000196, 2.48e-05, 1.63e-05;  mass error 1.6e-12
+   mu=0.03: sup_t|int j|/M=0.467;  sup_t|int j+[U_0+..+U_K]|/M, K=0..3: 0.00648, 0.000915, 0.000381, 0.00057;  mass error 1.0e-12
+(b) K=1 r=1 n=13 vals=[-1.5, 1.5] theta=0.514 kappa=0.119 gamma0=0.219 mu=5.85e-06 (sup|u|^2 on the box 3.97e-06, allowed True) sup|int j|/m=0.292 sup|int j+[U]|/m=0.291 max quotient (6.7) integrated 9.63e-06, max|U|/(C_U m) 2.31e-05
+(b) K=1 r=1 n=13 vals=[-1.5, 1.5] theta=0.514 kappa=0.119 gamma0=0.219 mu=5.85e-07 (sup|u|^2 on the box 5.48e-07, allowed True) sup|int j|/m=0.292 sup|int j+[U]|/m=0.296 max quotient (6.7) integrated 1.04e-05, max|U|/(C_U m) 1.62e-05
+(b) K=1 r=1 n=13 vals=[0, 6] theta=0.515 kappa=0.0977 gamma0=0.0651 mu=4.82e-06 (sup|u|^2 on the box 3.18e-06, allowed True) sup|int j|/m=0.23 sup|int j+[U]|/m=0.231 max quotient (6.7) integrated 1.71e-06, max|U|/(C_U m) 1.02e-06
+(b) K=1 r=1 n=13 vals=[0, 6] theta=0.515 kappa=0.0977 gamma0=0.0651 mu=4.82e-07 (sup|u|^2 on the box 2.53e-07, allowed True) sup|int j|/m=0.286 sup|int j+[U]|/m=0.289 max quotient (6.7) integrated 2.25e-06, max|U|/(C_U m) 2.51e-06
+(b) K=1 r=2 n=25 vals=[0, 7, 19, 40, 77] theta=0.0475 kappa=0.00519 gamma0=0.000116 mu=3.84e-08 (sup|u|^2 on the box 1.63e-08, allowed True) sup|int j|/m=0.00574 sup|int j+[U]|/m=0.00243 max quotient (6.7) integrated 8.24e-11, max|U|/(C_U m) 3.43e-09
+(b) K=1 r=2 n=25 vals=[0, 7, 19, 40, 77] theta=0.0475 kappa=0.00519 gamma0=0.000116 mu=3.84e-09 (sup|u|^2 on the box 1.05e-09, allowed True) sup|int j|/m=0.00412 sup|int j+[U]|/m=0.00187 max quotient (6.7) integrated 7.28e-11, max|U|/(C_U m) 3.1e-09

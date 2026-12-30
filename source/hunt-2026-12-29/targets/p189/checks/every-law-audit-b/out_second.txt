@@ -1,0 +1,20 @@
+random cases 250 violations {'a': 0, 'b': 0, 'c': 0, 'd': 0, 'e': 0, 'e2': 0} largest |mean change|/(2 q n0 l) = 0.56643
+tree test: 60 cases, violations of P(v_n in Q) <= mean over leaves: 0
+   q=4 n=4  P(v_n in Q)=0.1875  mean over leaves=0.6250
+   q=3 n=6  P(v_n in Q)=0.0312  mean over leaves=0.5469
+   q=4 n=7  P(v_n in Q)=0.0469  mean over leaves=0.7422
+   q=3 n=5  P(v_n in Q)=0.0625  mean over leaves=0.5625
+   q=4 n=5  P(v_n in Q)=0.0938  mean over leaves=0.7188
+   q=3 n=6  P(v_n in Q)=0.0312  mean over leaves=0.5312
+   q=3 n=5  P(v_n in Q)=0.1250  mean over leaves=0.5000
+   q=4 n=8  P(v_n in Q)=0.0117  mean over leaves=0.7500
+   q=2 n=8  P(v_n in Q)=0.0039  mean over leaves=0.5000
+   q=2 n=4  P(v_n in Q)=0.1250  mean over leaves=0.5000
+   q=3 n=6  P(v_n in Q)=0.0312  mean over leaves=0.6250
+   q=4 n=6  P(v_n in Q)=0.0469  mean over leaves=0.7500
+   q=4 n=8  P(v_n in Q)=0.0117  mean over leaves=0.6875
+   q=2 n=7  P(v_n in Q)=0.0547  mean over leaves=0.5000
+
+real	0m24.864s
+user	0m24.832s
+sys	0m0.028s

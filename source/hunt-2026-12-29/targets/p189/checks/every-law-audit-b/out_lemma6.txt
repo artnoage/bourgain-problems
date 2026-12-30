@@ -1,0 +1,29 @@
+identities 1/3 -7/5 0 1 True
+identities 2/7 3/7 1 -1 True
+identities 0 1/100 1 -1 True
+span of products of degree <= 1 : dimension 7 of 81
+span of products of degree <= 2 : dimension 26 of 81
+span of products of degree <= 3 : dimension 56 of 81
+span of products of degree <= 4 : dimension 81 of 81
+letters (0.0, 1.0) h 4 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 0.0015576011602060663
+letters (0.0, 1.0) h 5 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 0.07297616283248351
+letters (0.0, 1.0) h 6 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 0.8878064065783783
+letters (0.0, 1.0) h 8 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 4.939496322733206
+letters (0.0, 1.0) h 10 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 24.831530500666418
+letters (1.0, -1.0) h 4 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 0.0004649265429373287
+letters (1.0, -1.0) h 5 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 1.5568860212714406
+letters (1.0, -1.0) h 6 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 3.4286662735046347
+letters (1.0, -1.0) h 8 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 562.2409317940713
+letters (1.0, -1.0) h 10 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 10001.643017386257
+letters (3.0, -3.0) h 4 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 0.7555877828926519
+letters (3.0, -3.0) h 5 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 87.44909131862057
+letters (3.0, -3.0) h 6 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 12875.577001905962
+letters (3.0, -3.0) h 8 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 72110112.09415334
+letters (3.0, -3.0) h 10 smallest singular value over 200 random (lam,lam',xi,xi'), |lam-lam'|>=1/2: 1000000000.0
+dependence on gamma = |lam-lam'| (xi=xi'), letters +-1, h=8
+gamma 0.1 worst singular value 43.23066524214102 
+gamma 0.01 worst singular value 0.4870727132584409 log10 ratio 1.95
+gamma 0.001 worst singular value 0.008212768934964918 log10 ratio 1.77
+gamma 0.0001 worst singular value 5.7803718480964585e-05 log10 ratio 2.15
+gamma 1e-05 worst singular value 6.584060055124261e-07 log10 ratio 1.94
+gamma 1e-06 worst singular value 3.342758302814569e-09 log10 ratio 2.29
