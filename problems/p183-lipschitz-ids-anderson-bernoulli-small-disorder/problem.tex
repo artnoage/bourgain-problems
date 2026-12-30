@@ -85,7 +85,7 @@ Lipschitz IDS for generic small $\lambda{}$. This needs non-arithmetic spectral 
 Remark (ours, 22~December 2026): For every small \(\lambda\) and energies away from the band edges the integrated density of states is within \(\exp(-\lambda^{-1/12})\) of a \(C^k\) function with norm at most \(\lambda^{-C}\), see the sheet P263, section ``Our progress'', Theorem~2; this says nothing about smaller scales, so it does not give the Lipschitz property. The proof is AI-generated, not refereed, and not checked by a human; another AI agent audited it.
 
 \section{Our progress}
-\textbf{Label: a complete solution is claimed (29~December 2026). It passed two hostile audits. The independent second proof that this collection asks for is still missing, so the problem counts as partially solved here.}
+\textbf{Label: verified (passed hostile audit and blind reconstruction).}
 
 The answer is yes. There is an absolute constant \(\lambda_0>0\) with the following property. Let \(0<|\lambda|\le\lambda_0\), without any arithmetic condition on \(\lambda\), and let the signs be independent and fair.
 \begin{enumerate}
@@ -94,11 +94,11 @@ The answer is yes. There is an absolute constant \(\lambda_0>0\) with the follow
 \item \(\mathcal N\in C^1(\R)\), with \(\mathcal N'(E)=0\) for \(|E|\ge2+|\lambda|\), and \(\mathcal N'(E)=\frac12\sum_{v=\pm1}\int_\R F_E(t)F_E(E-\lambda v-t)\,dt\) with \(F_E(t)=f_E(\arctan t)/(1+t^2)\) for \(|E|\le2+|\lambda|\).
 \end{enumerate}
 
-\emph{Method.} Induction on scales. A spectral gap in a window of frequencies (sheet P311, after Bourgain 2014) gives the first scales. The entropy argument of Paik and Shmalo, which was also used by Kittle and Kogler and by Hokanson, gives all smaller ones; here all bounds are powers of \(1/|\lambda|\) and uniform in \(E\). The size of \(\lambda_0\) is not computed; it is extremely small.
+\emph{Method.} Induction on scales. A spectral gap in a window of frequencies (sheet P311, after Bourgain 2014) gives the first scales. The entropy argument of Paik and Shmalo, which was also used by Kittle and Kogler and by Hokanson, gives all smaller ones; here all bounds are powers of \(1/|\lambda|\) and uniform in \(E\). The size of \(\lambda_0\) is not computed; it is extremely small. For every finite \(p\) the density \(f_E\) is in \(L^p\), if \(|\lambda|\) is small in terms of \(p\).
 
 \paragraph{What remains open} \(C^k\) bounds with \(k\to\infty\) as \(\lambda\to0\), which Bourgain also expected, and other site laws.
 
-{\sloppy The proof is written up in the paper ``The integrated density of states of the one-dimensional Anderson--Bernoulli model is Lipschitz at every small coupling'' (38 pages, 2026, \texttt{papers/}\allowbreak\texttt{p183-}\allowbreak\texttt{lipschitz-}\allowbreak\texttt{density-}\allowbreak\texttt{of-}\allowbreak\texttt{states-}\allowbreak\texttt{anderson-}\allowbreak\texttt{bernoulli.pdf}). It was generated using Grok Bot using Grok Build. Two AI agents audited one part of the proof each, and a third checked the assembled paper; they found no gap. The paper is not refereed, and no human has checked it. The two audited notes and the three reports are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p183} of this collection.\par}
+{\sloppy The proof is written up in the paper ``The integrated density of states of the one-dimensional Anderson--Bernoulli model is Lipschitz at every small coupling'' (38 pages, 2026, \texttt{papers/}\allowbreak\texttt{p183-}\allowbreak\texttt{lipschitz-}\allowbreak\texttt{density-}\allowbreak\texttt{of-}\allowbreak\texttt{states-}\allowbreak\texttt{anderson-}\allowbreak\texttt{bernoulli.pdf}). It was generated using Grok Bot using Grok Build. Two AI agents audited one part of the proof each, and a third checked the assembled paper; they found no gap. Another AI agent, who was given only the statement, found a second and shorter proof by a different route (\texttt{SECOND-PROOF.md}). The paper is not refereed, and no human has checked it. The two audited notes, the three reports and the second proof are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p183} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
