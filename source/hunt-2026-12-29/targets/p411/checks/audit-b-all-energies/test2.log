@@ -1,0 +1,19 @@
+== contact 0.02 | dim 529 far 8 r=dim F1 14 core flat 15 q=5.36e-11 g_min(far)=3.658 gap of A_c outside: 0.016
+   measured C13 (sup of |R| eta0/(q+|u|^2)) = 0.006
+   E=+1.0e-04 u_*=1.75e-03  min eig of sgn*M'(u)*u^2/|E| = 0.9299 (must be >= 0.5)  q/(eta0|E|)=5.4e-05
+   E=-1.0e-04 u_*=1.75e-03  min eig of sgn*M'(u)*u^2/|E| = 0.9299 (must be >= 0.5)  q/(eta0|E|)=5.4e-05
+   E=+1.0e-05 u_*=5.52e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9785 (must be >= 0.5)  q/(eta0|E|)=5.4e-04
+   E=-1.0e-05 u_*=5.52e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9785 (must be >= 0.5)  q/(eta0|E|)=5.4e-04
+   E=+1.0e-06 u_*=1.75e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9933 (must be >= 0.5)  q/(eta0|E|)=5.4e-03
+   E=-1.0e-06 u_*=1.75e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9933 (must be >= 0.5)  q/(eta0|E|)=5.4e-03
+14.175568580627441
+== exp alternating 0.05 | dim 576 far 8 r=dim F1 16 core flat 16 q=4.59e-10 g_min(far)=2.808 gap of A_c outside: 0.038
+   measured C13 (sup of |R| eta0/(q+|u|^2)) = 0.002
+   E=+1.0e-04 u_*=3.52e-03  min eig of sgn*M'(u)*u^2/|E| = 0.8638 (must be >= 0.5)  q/(eta0|E|)=4.6e-04
+   E=-1.0e-04 u_*=3.52e-03  min eig of sgn*M'(u)*u^2/|E| = 0.8638 (must be >= 0.5)  q/(eta0|E|)=4.6e-04
+   E=+1.0e-05 u_*=1.11e-03  min eig of sgn*M'(u)*u^2/|E| = 0.9571 (must be >= 0.5)  q/(eta0|E|)=4.6e-03
+   E=-1.0e-05 u_*=1.11e-03  min eig of sgn*M'(u)*u^2/|E| = 0.9571 (must be >= 0.5)  q/(eta0|E|)=4.6e-03
+   E=+1.0e-06 u_*=3.52e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9864 (must be >= 0.5)  q/(eta0|E|)=4.6e-02
+   E=-1.0e-06 u_*=3.52e-04  min eig of sgn*M'(u)*u^2/|E| = 0.9864 (must be >= 0.5)  q/(eta0|E|)=4.6e-02
+28.9426052570343
+exit 0

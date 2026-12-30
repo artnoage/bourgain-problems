@@ -1,0 +1,11 @@
+lam 3.0 phi 0.000 p 0 | dim 289 r 7 q 2.6e-06 E 1e-05 | zeros of g: 10 (winding 10), max|Im| 1.0e-33, u_*=2.4e-06 | zeros of f: 17 (winding 17), real in [-u_*,u_*]: 12 | defect in (5.1): 2 <= 2r=14
+lam 2.0 phi 0.000 p 0 | dim 289 r 9 q 5.7e-07 E 1e-05 | zeros of g: 8 (winding 8), max|Im| 0.0e+00, u_*=5.6e-06 | zeros of f: 17 (winding 17), real in [-u_*,u_*]: 12 | defect in (5.1): 1 <= 2r=18
+lam 3.0 phi 0.000 p 0 | dim 289 r 7 q 3.7e-08 E -1e-06 | zeros of g: 10 (winding 10), max|Im| 1.4e-30, u_*=2.4e-07 | zeros of f: 17 (winding 17), real in [-u_*,u_*]: 14 | defect in (5.1): 2 <= 2r=14
+lam 3.0 phi 0.000 p 0 | dim 289 r 7 q 3.4e-08 E 1e-06 | zeros of g: 10 (winding 10), max|Im| 5.3e-30, u_*=2.4e-07 | zeros of f: 17 (winding 17), real in [-u_*,u_*]: 13 | defect in (5.1): 2 <= 2r=14
+lam 3.0 phi 0.137 p 1 | dim 289 r 6 q 8.5e-07 E 1e-05 | zeros of g: 11 (winding 11), max|Im| 0.0e+00, u_*=2.5e-06 | zeros of f: 17 (winding 17), real in [-u_*,u_*]: 15 | defect in (5.1): 2 <= 2r=12
+lam 4.0 phi 0.200 p 0 | dim 361 r 5 q 2.1e-06 E 3e-06 | zeros of g: 14 (winding 14), max|Im| 0.0e+00, u_*=7.4e-07 | zeros of f: 19 (winding 19), real in [-u_*,u_*]: 15 | defect in (5.1): 2 <= 2r=10
+finished
+
+real	1m53.938s
+user	4m30.974s
+sys	0m1.477s

@@ -1,0 +1,42 @@
+== alternating exp .05, phi=.31, p=1, E=1e-04, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 144 far modes= 4 r= 8   log|F|: min  -69.12  10%  -44.88  median  -34.61  90%  -28.56  max  -27.43   min |eig S| over u: 9.6e-06
+  k=10 dim= 400 far modes=12 r= 8   log|F|: min  -69.12  10%  -44.88  median  -34.61  90%  -28.56  max  -27.43   min |eig S| over u: 2.0e-06
+  k=14 dim= 784 far modes=20 r= 8   log|F|: min  -69.12  10%  -44.88  median  -34.61  90%  -28.56  max  -27.43   min |eig S| over u: 2.0e-06
+  k=18 dim=1296 far modes=28 r= 8   log|F|: min  -69.12  10%  -44.88  median  -34.61  90%  -28.56  max  -27.43   min |eig S| over u: 2.0e-06
+== alternating exp .05, phi=.31, p=1, E=1e-07, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 144 far modes= 4 r= 8   log|F|: min  -83.14  10%  -44.90  median  -34.61  90%  -28.55  max  -27.43   min |eig S| over u: 1.4e-07
+  k=10 dim= 400 far modes=12 r= 8   log|F|: min  -83.14  10%  -44.90  median  -34.61  90%  -28.55  max  -27.43   min |eig S| over u: 1.4e-07
+  k=14 dim= 784 far modes=20 r= 8   log|F|: min  -83.14  10%  -44.90  median  -34.61  90%  -28.55  max  -27.43   min |eig S| over u: 1.4e-07
+  k=18 dim=1296 far modes=28 r= 8   log|F|: min  -83.14  10%  -44.90  median  -34.61  90%  -28.55  max  -27.43   min |eig S| over u: 1.4e-07
+== contact .002, phi=.47, p=0, E=1e-04, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 121 far modes= 2 r= 9   log|F|: min  -81.88  10%  -51.59  median  -40.39  90%  -33.65  max  -32.10   min |eig S| over u: 7.2e-07
+  k=10 dim= 361 far modes=10 r= 9   log|F|: min  -81.88  10%  -51.59  median  -40.39  90%  -33.65  max  -32.10   min |eig S| over u: 7.2e-07
+  k=14 dim= 729 far modes=18 r= 9   log|F|: min  -81.88  10%  -51.59  median  -40.39  90%  -33.65  max  -32.10   min |eig S| over u: 7.2e-07
+  k=18 dim=1296 far modes=27 r= 9   log|F|: min  -81.88  10%  -51.59  median  -40.39  90%  -33.65  max  -32.10   min |eig S| over u: 7.2e-07
+== contact .002, phi=.47, p=0, E=1e-07, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 121 far modes= 2 r= 9   log|F|: min -107.41  10%  -51.44  median  -40.42  90%  -33.68  max  -32.07   min |eig S| over u: 3.0e-07
+  k=10 dim= 361 far modes=10 r= 9   log|F|: min -107.41  10%  -51.44  median  -40.42  90%  -33.68  max  -32.07   min |eig S| over u: 3.0e-07
+  k=14 dim= 729 far modes=18 r= 9   log|F|: min -107.41  10%  -51.44  median  -40.42  90%  -33.68  max  -32.07   min |eig S| over u: 3.0e-07
+  k=18 dim=1296 far modes=27 r= 9   log|F|: min -107.41  10%  -51.44  median  -40.42  90%  -33.68  max  -32.07   min |eig S| over u: 3.0e-07
+== contact .02, phi=0, p=0, E=1e-04, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 169 far modes= 4 r= 8   log|F|: min  -76.00  10%  -46.15  median  -35.75  90%  -29.72  max  -28.60   min |eig S| over u: 7.5e-06
+  k=10 dim= 441 far modes=12 r= 8   log|F|: min  -76.00  10%  -46.15  median  -35.75  90%  -29.72  max  -28.60   min |eig S| over u: 7.5e-06
+  k=14 dim= 841 far modes=20 r= 8   log|F|: min  -76.00  10%  -46.15  median  -35.75  90%  -29.72  max  -28.60   min |eig S| over u: 7.5e-06
+  k=18 dim=1225 far modes=26 r= 8   log|F|: min  -76.00  10%  -46.15  median  -35.75  90%  -29.72  max  -28.60   min |eig S| over u: 7.5e-06
+== contact .02, phi=0, p=0, E=1e-07, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 169 far modes= 4 r= 8   log|F|: min -100.82  10%  -46.35  median  -35.76  90%  -29.69  max  -28.57   min |eig S| over u: 4.7e-07
+  k=10 dim= 441 far modes=12 r= 8   log|F|: min -100.82  10%  -46.35  median  -35.76  90%  -29.69  max  -28.57   min |eig S| over u: 4.7e-07
+  k=14 dim= 841 far modes=20 r= 8   log|F|: min -100.82  10%  -46.35  median  -35.76  90%  -29.69  max  -28.57   min |eig S| over u: 4.7e-07
+  k=18 dim=1225 far modes=26 r= 8   log|F|: min -100.82  10%  -46.35  median  -35.76  90%  -29.69  max  -28.57   min |eig S| over u: 4.7e-07
+== two diagonals .02, phi=0, p=0, E=1e-04, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 169 far modes= 4 r= 9   log|F|: min  -79.43  10%  -50.99  median  -39.45  90%  -32.68  max  -31.41   min |eig S| over u: 8.3e-06
+  k=10 dim= 441 far modes=12 r= 9   log|F|: min  -79.43  10%  -50.99  median  -39.45  90%  -32.68  max  -31.41   min |eig S| over u: 8.3e-06
+  k=14 dim= 841 far modes=20 r= 9   log|F|: min  -79.43  10%  -50.99  median  -39.45  90%  -32.68  max  -31.41   min |eig S| over u: 8.3e-06
+  k=18 dim=1225 far modes=26 r= 9   log|F|: min  -79.43  10%  -50.99  median  -39.45  90%  -32.68  max  -31.41   min |eig S| over u: 8.3e-06
+== two diagonals .02, phi=0, p=0, E=1e-07, u uniform in [-2e-3,2e-3]
+  k= 6 dim= 169 far modes= 4 r= 9   log|F|: min -100.23  10%  -51.27  median  -39.48  90%  -32.65  max  -31.38   min |eig S| over u: 5.3e-07
+  k=10 dim= 441 far modes=12 r= 9   log|F|: min -100.23  10%  -51.27  median  -39.48  90%  -32.65  max  -31.38   min |eig S| over u: 5.3e-07
+  k=14 dim= 841 far modes=20 r= 9   log|F|: min -100.23  10%  -51.27  median  -39.48  90%  -32.65  max  -31.38   min |eig S| over u: 5.3e-07
+  k=18 dim=1225 far modes=26 r= 9   log|F|: min -100.23  10%  -51.27  median  -39.48  90%  -32.65  max  -31.38   min |eig S| over u: 5.3e-07
+done, 74 s
+finished

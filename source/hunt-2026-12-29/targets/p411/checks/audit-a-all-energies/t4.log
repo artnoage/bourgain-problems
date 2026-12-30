@@ -1,0 +1,12 @@
+lam 1.2 symmetry defect of w: 8.9e-16
+   identity (2.5): max error 2.7e-15
+   min smallest singular value (E=0): 1.371e-03 at (np.float64(1.1000000000000005), 1.25, np.float64(-1.0))
+   min over 4000 random parameter sets of sup|Q|/max(|E|,|1+mu|,|1-beta|): 3.698e-02
+lam 2.0 symmetry defect of w: 9.2e-16
+   identity (2.5): max error 2.7e-15
+   min smallest singular value (E=0): 4.376e-04 at (np.float64(1.7999999999999998), 1.75, np.float64(-1.0))
+   min over 4000 random parameter sets of sup|Q|/max(|E|,|1+mu|,|1-beta|): 1.355e-02
+lam 5.0 symmetry defect of w: 8.9e-16
+   identity (2.5): max error 1.8e-15
+   min smallest singular value (E=0): 3.425e-04 at (np.float64(0.0), 1, np.float64(-1.0))
+   min over 4000 random parameter sets of sup|Q|/max(|E|,|1+mu|,|1-beta|): 8.529e-03

@@ -1,0 +1,4 @@
+defects n used: [np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(9)]
+200 random configurations: S in [0,n] always; identity (2) error <= 9.3e-14 ; range check S-min 0, max(S-n) 0
+Stein-Weiss for 50 random unions of intervals: max error 5.0e-15
+exit 0

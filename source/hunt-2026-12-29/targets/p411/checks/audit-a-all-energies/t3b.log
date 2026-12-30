@@ -1,0 +1,54 @@
+1_{-1,0,1} k 2 eps 0.3
+   T=   10.0 avg q=2 moment   15.5888   max|trace-e^{-iEt}| 7.4e-15
+   T=   20.0 avg q=2 moment   15.9242   max|trace-e^{-iEt}| 1.5e-14
+   T=   40.0 avg q=2 moment   18.1031   max|trace-e^{-iEt}| 2.9e-14
+   T=   80.0 avg q=2 moment   20.6107   max|trace-e^{-iEt}| 3.7e-14
+   T=  160.0 avg q=2 moment   24.1952   max|trace-e^{-iEt}| 1.0e-13
+   T=  320.0 avg q=2 moment   31.6344   max|trace-e^{-iEt}| 5.1e-13
+   T=  640.0 avg q=2 moment   49.1030   max|trace-e^{-iEt}| 1.0e-12
+   T= 1280.0 avg q=2 moment   88.9751   max|trace-e^{-iEt}| 2.7e-12
+1_{-1,0,1} k 2 eps 1.5
+   T=   10.0 avg q=2 moment   14.8338   max|trace-e^{-iEt}| 4.8e-15
+   T=   20.0 avg q=2 moment   16.7956   max|trace-e^{-iEt}| 1.1e-14
+   T=   40.0 avg q=2 moment   19.5550   max|trace-e^{-iEt}| 2.0e-14
+   T=   80.0 avg q=2 moment   24.7453   max|trace-e^{-iEt}| 9.3e-14
+   T=  160.0 avg q=2 moment   28.4788   max|trace-e^{-iEt}| 1.8e-13
+   T=  320.0 avg q=2 moment   34.9630   max|trace-e^{-iEt}| 3.1e-13
+   T=  640.0 avg q=2 moment   47.7145   max|trace-e^{-iEt}| 5.1e-13
+   T= 1280.0 avg q=2 moment   66.4657   max|trace-e^{-iEt}| 2.5e-12
+(-1)^d k 1 eps 0.3
+   T=   10.0 avg q=2 moment   11.9357   max|trace-e^{-iEt}| 7.0e-15
+   T=   20.0 avg q=2 moment   16.6402   max|trace-e^{-iEt}| 1.2e-14
+   T=   40.0 avg q=2 moment   18.7806   max|trace-e^{-iEt}| 1.3e-14
+   T=   80.0 avg q=2 moment   21.7527   max|trace-e^{-iEt}| 4.0e-14
+   T=  160.0 avg q=2 moment   27.2617   max|trace-e^{-iEt}| 1.3e-13
+   T=  320.0 avg q=2 moment   37.3539   max|trace-e^{-iEt}| 4.4e-13
+   T=  640.0 avg q=2 moment   52.2268   max|trace-e^{-iEt}| 1.1e-12
+   T= 1280.0 avg q=2 moment   80.1153   max|trace-e^{-iEt}| 3.2e-12
+(-1)^d k 1 eps 1.5
+   T=   10.0 avg q=2 moment   21.4135   max|trace-e^{-iEt}| 7.1e-15
+   T=   20.0 avg q=2 moment   30.3930   max|trace-e^{-iEt}| 1.2e-14
+   T=   40.0 avg q=2 moment   43.6463   max|trace-e^{-iEt}| 3.6e-14
+   T=   80.0 avg q=2 moment   71.6479   max|trace-e^{-iEt}| 1.3e-13
+   T=  160.0 avg q=2 moment  111.8567   max|trace-e^{-iEt}| 2.6e-13
+   T=  320.0 avg q=2 moment  167.0777   max|trace-e^{-iEt}| 2.9e-13
+   T=  640.0 avg q=2 moment  224.5324   max|trace-e^{-iEt}| 6.3e-13
+   T= 1280.0 avg q=2 moment  280.5511   max|trace-e^{-iEt}| 1.6e-12
+contact at 0, k=3 (theorem does not apply) k 3 eps 0.3
+   T=   10.0 avg q=2 moment   23.9780   max|trace-e^{-iEt}| 3.8e-15
+   T=   20.0 avg q=2 moment   23.5211   max|trace-e^{-iEt}| 7.9e-15
+   T=   40.0 avg q=2 moment   24.6881   max|trace-e^{-iEt}| 1.3e-14
+   T=   80.0 avg q=2 moment   25.1954   max|trace-e^{-iEt}| 2.6e-14
+   T=  160.0 avg q=2 moment   26.0258   max|trace-e^{-iEt}| 5.5e-14
+   T=  320.0 avg q=2 moment   26.7204   max|trace-e^{-iEt}| 1.1e-13
+   T=  640.0 avg q=2 moment   29.0934   max|trace-e^{-iEt}| 2.5e-13
+   T= 1280.0 avg q=2 moment   33.2166   max|trace-e^{-iEt}| 1.5e-12
+contact at 0, k=3 (theorem does not apply) k 3 eps 1.5
+   T=   10.0 avg q=2 moment   23.2557   max|trace-e^{-iEt}| 7.6e-15
+   T=   20.0 avg q=2 moment   26.1531   max|trace-e^{-iEt}| 2.3e-14
+   T=   40.0 avg q=2 moment   26.6341   max|trace-e^{-iEt}| 3.8e-14
+   T=   80.0 avg q=2 moment   27.2812   max|trace-e^{-iEt}| 7.0e-14
+   T=  160.0 avg q=2 moment   27.6067   max|trace-e^{-iEt}| 1.2e-13
+   T=  320.0 avg q=2 moment   29.2148   max|trace-e^{-iEt}| 1.2e-13
+   T=  640.0 avg q=2 moment   34.7530   max|trace-e^{-iEt}| 3.5e-13
+   T= 1280.0 avg q=2 moment   45.7119   max|trace-e^{-iEt}| 2.0e-12

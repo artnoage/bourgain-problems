@@ -1,0 +1,37 @@
+== contact 0.02, phi=0,p=0 dim 529 far 8 r 14 q=5.4e-11 gmin far 3.658 gap 0.016
+  E=+1e-05 us=3.1e-04 zeros of g: [-2.426e-06 -2.426e-06 -9.323e-07 -9.323e-07 -6.975e-07 -6.975e-07  2.733e-06  2.733e-06] 
+        E/g_a            : [-2.426e-06 -2.426e-06 -9.323e-07 -9.323e-07 -6.975e-07 -6.975e-07  2.733e-06  2.733e-06]
+        n_T-n_That min,max: 6 13 (must be in [0,14])  n_That jumps 8  variation of n_T 22
+        winding numbers on |u|=us: g 8.0  f 22.0  (number of real zeros of g found: 8)
+  E=-1e-05 us=3.1e-04 zeros of g: [-2.733e-06 -2.733e-06  6.975e-07  6.975e-07  9.323e-07  9.323e-07  2.426e-06  2.426e-06] 
+        E/g_a            : [-2.733e-06 -2.733e-06  6.975e-07  6.975e-07  9.323e-07  9.323e-07  2.426e-06  2.426e-06]
+        n_T-n_That min,max: 0 8 (must be in [0,14])  n_That jumps 8  variation of n_T 22
+        winding numbers on |u|=us: g 8.0  f 22.0  (number of real zeros of g found: 8)
+== exp alternating, phi=.31,p=1 dim 576 far 8 r 16 q=4.6e-10 gmin far 2.808 gap 0.038
+  E=+1e-05 us=3.1e-04 zeros of g: [-7.477e-07 -4.225e-07 -3.694e-07  4.421e-07  4.921e-07  5.652e-07  1.323e-06  3.562e-06] 
+        E/g_a            : [-7.477e-07 -4.225e-07 -3.694e-07  4.421e-07  4.921e-07  5.652e-07  1.323e-06  3.562e-06]
+        n_T-n_That min,max: 7 14 (must be in [0,16])  n_That jumps 8  variation of n_T 22
+        winding numbers on |u|=us: g 8.0  f 24.0  (number of real zeros of g found: 8)
+  E=-1e-05 us=3.1e-04 zeros of g: [-3.562e-06 -1.323e-06 -5.652e-07 -4.921e-07 -4.421e-07  3.694e-07  4.225e-07  7.477e-07] 
+        E/g_a            : [-3.562e-06 -1.323e-06 -5.652e-07 -4.921e-07 -4.421e-07  3.694e-07  4.225e-07  7.477e-07]
+        n_T-n_That min,max: 2 9 (must be in [0,16])  n_That jumps 8  variation of n_T 22
+        winding numbers on |u|=us: g 8.0  f 24.0  (number of real zeros of g found: 8)
+== two diagonals +-1, phi=0,p=0 (exact zero mode at s=0) dim 529 far 8 r 15 q=1.5e-10 gmin far 3.658 gap 0.066
+  E=+1e-05 us=3.1e-04 zeros of g: [-2.426e-06 -2.426e-06 -9.323e-07 -9.323e-07 -6.975e-07 -6.975e-07  2.733e-06  2.733e-06] 
+        E/g_a            : [-2.426e-06 -2.426e-06 -9.323e-07 -9.323e-07 -6.975e-07 -6.975e-07  2.733e-06  2.733e-06]
+        n_T-n_That min,max: 6 13 (must be in [0,15])  n_That jumps 8  variation of n_T 23
+        winding numbers on |u|=us: g 8.0  f 23.0  (number of real zeros of g found: 8)
+  E=-1e-05 us=3.1e-04 zeros of g: [-2.733e-06 -2.733e-06  6.975e-07  6.975e-07  9.323e-07  9.323e-07  2.426e-06  2.426e-06] 
+        E/g_a            : [-2.733e-06 -2.733e-06  6.975e-07  6.975e-07  9.323e-07  9.323e-07  2.426e-06  2.426e-06]
+        n_T-n_That min,max: 0 8 (must be in [0,15])  n_That jumps 8  variation of n_T 23
+        winding numbers on |u|=us: g 8.0  f 23.0  (number of real zeros of g found: 8)
+== phi near 1/2: phi=.47,p=0 dim 576 far 9 r 15 q=4.9e-10 gmin far 4.820 gap 0.045
+  E=+1e-05 us=3.1e-04 zeros of g: [-1.840e-06 -9.525e-07 -7.253e-07 -6.929e-07 -4.153e-07  4.869e-07  6.219e-07  1.100e-06  2.075e-06] 
+        E/g_a            : [-1.840e-06 -9.525e-07 -7.253e-07 -6.929e-07 -4.153e-07  4.869e-07  6.219e-07  1.100e-06  2.075e-06]
+        n_T-n_That min,max: 7 13 (must be in [0,15])  n_That jumps 9  variation of n_T 21
+        winding numbers on |u|=us: g 9.0  f 23.0  (number of real zeros of g found: 9)
+  E=-1e-05 us=3.1e-04 zeros of g: [-2.075e-06 -1.100e-06 -6.219e-07 -4.869e-07  4.153e-07  6.929e-07  7.253e-07  9.525e-07  1.840e-06] 
+        E/g_a            : [-2.075e-06 -1.100e-06 -6.219e-07 -4.869e-07  4.153e-07  6.929e-07  7.253e-07  9.525e-07  1.840e-06]
+        n_T-n_That min,max: 0 7 (must be in [0,15])  n_That jumps 9  variation of n_T 23
+        winding numbers on |u|=us: g 9.0  f 23.0  (number of real zeros of g found: 9)
+exit 0

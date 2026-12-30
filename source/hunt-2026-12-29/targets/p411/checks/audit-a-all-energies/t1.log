@@ -1,0 +1,19 @@
+lambda 1.3
+ samples 400  E(x+1/2)=-E(x) ok: 1.0
+ slope = symmetric difference quotient (1e-3 rel): 0.99
+  kappa in [0.0001,0.001): n=13  min|slope|=0.009559  min |slope|/kappa=37.4
+  kappa in [0.001,0.01): n=109  min|slope|=0.0612  min |slope|/kappa=37.36
+  kappa in [0.01,0.1): n=277  min|slope|=0.4347  min |slope|/kappa=33.53
+lambda 2.0
+ samples 400  E(x+1/2)=-E(x) ok: 1.0
+ slope = symmetric difference quotient (1e-3 rel): 0.9925
+  kappa in [0.0001,0.001): n=11  min|slope|=1.368  min |slope|/kappa=1397
+  kappa in [0.001,0.01): n=112  min|slope|=0.1648  min |slope|/kappa=71.22
+  kappa in [0.01,0.1): n=276  min|slope|=1.083  min |slope|/kappa=70.58
+lambda 4.0
+ samples 400  E(x+1/2)=-E(x) ok: 1.0
+ slope = symmetric difference quotient (1e-3 rel): 1.0
+  kappa in [0.0001,0.001): n=5  min|slope|=0.06441  min |slope|/kappa=154.2
+  kappa in [0.001,0.01): n=103  min|slope|=0.1817  min |slope|/kappa=154.2
+  kappa in [0.01,0.1): n=292  min|slope|=1.704  min |slope|/kappa=153
+finished
