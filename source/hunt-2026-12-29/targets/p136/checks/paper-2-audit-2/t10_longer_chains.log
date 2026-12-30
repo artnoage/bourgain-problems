@@ -1,0 +1,12 @@
+sqrt(mu)2^m=10.0 m=4 N=8 mu=0.39062 pts=7958 conv=True |g|=3.9e-12 max|y(xi_i)|=0.4148 z monotone True J38: 0.000 -> 0.114 (0s)
+sqrt(mu)2^m=10.0 m=5 N=16 mu=0.09766 pts=29846 conv=True |g|=4.3e-11 max|y(xi_i)|=0.4651 z monotone True J38: 0.000 -> 0.114 (1s)
+sqrt(mu)2^m=10.0 m=6 N=32 mu=0.02441 pts=115463 conv=True |g|=1.6e-11 max|y(xi_i)|=0.5099 z monotone True J38: 0.000 -> 0.114 (7s)
+sqrt(mu)2^m=10.0 m=7 N=64 mu=0.00610 pts=454078 conv=True |g|=5.8e-11 max|y(xi_i)|=0.5490 z monotone True J38: 0.000 -> 0.114 (39s)
+sqrt(mu)2^m=5.0 m=4 N=8 mu=0.09766 pts=7958 conv=True |g|=8.7e-13 max|y(xi_i)|=0.5945 z monotone True J38: 0.000 -> 0.114 (0s)
+sqrt(mu)2^m=5.0 m=5 N=16 mu=0.02441 pts=29846 conv=True |g|=9.5e-10 max|y(xi_i)|=0.6718 z monotone True J38: 0.000 -> 0.114 (1s)
+sqrt(mu)2^m=5.0 m=6 N=32 mu=0.00610 pts=115463 conv=True |g|=1.2e-10 max|y(xi_i)|=0.7447 z monotone True J38: 0.000 -> 0.114 (7s)
+sqrt(mu)2^m=5.0 m=7 N=64 mu=0.00153 pts=454078 conv=True |g|=5.7e-11 max|y(xi_i)|=0.8139 z monotone True J38: 0.000 -> 0.114 (50s)
+
+real	1m45.423s
+user	4m3.556s
+sys	0m45.775s

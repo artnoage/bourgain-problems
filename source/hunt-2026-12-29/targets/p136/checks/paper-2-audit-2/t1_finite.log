@@ -1,0 +1,25 @@
+Table 2 (nine sextics): ok
+(C1) ok; supports disjoint: True
+sextics up to sign: 38584
+K0 up to sign: 353
+rank mod 2147483629 : 69
+rank mod 2147483647 : 69
+rank mod 1000000007 : 69
+15 kernel functions orthogonal to K0, rank of the 15: 15
+(C2) rank of the nine functions: 9
+special vectors in +-K0 : []
+special vectors that are in +-(translate of K0 by +-44): []
+m= 1: (D1)-(D4),(5.4),(5.16) exact for all i=0..1 ok
+m= 2: (D1)-(D4),(5.4),(5.16) exact for all i=0..2 ok
+m= 3: (D1)-(D4),(5.4),(5.16) exact for all i=0..4 ok
+m= 4: (D1)-(D4),(5.4),(5.16) exact for all i=0..8 ok
+m= 5: (D1)-(D4),(5.4),(5.16) exact for all i=0..16 ok
+m= 6: (D1)-(D4),(5.4),(5.16) exact for all i=0..32 ok
+m= 7: (D1)-(D4),(5.4),(5.16) exact for all i=0..64 ok
+m= 8: (D1)-(D4),(5.4),(5.16) exact for all i=0..128 ok
+m= 9: (D1)-(D4),(5.4),(5.16) exact for all i=0..256 ok
+m=10: (D1)-(D4),(5.4),(5.16) exact for all i=0..512 ok
+
+real	0m2.699s
+user	0m2.679s
+sys	0m0.020s

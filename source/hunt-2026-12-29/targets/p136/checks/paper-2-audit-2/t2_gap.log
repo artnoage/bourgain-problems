@@ -1,0 +1,14 @@
+m= 1 modes=  86 harmonics=  359 null= 11 expected= 11 gap=8.7322e-03 gap*(m+1)^4=1.397e-01 largest=100.0 max harmonics per mode=69
+m= 2 modes= 128 harmonics=  649 null= 14 expected= 14 gap=8.4554e-03 gap*(m+1)^4=6.849e-01 largest=133.9 max harmonics per mode=104
+m= 4 modes= 212 harmonics= 1229 null= 20 expected= 20 gap=8.3476e-03 gap*(m+1)^4=5.217e+00 largest=145.9 max harmonics per mode=104
+m= 8 modes= 380 harmonics= 2389 null= 32 expected= 32 gap=6.4031e-03 gap*(m+1)^4=4.201e+01 largest=149.5 max harmonics per mode=104
+m=12 modes= 548 harmonics= 3549 null= 44 expected= 44 gap=1.4571e-03 gap*(m+1)^4=4.162e+01 largest=150.1 max harmonics per mode=104
+m=16 modes= 716 harmonics= 4709 null= 56 expected= 56 gap=4.9622e-04 gap*(m+1)^4=4.144e+01 largest=150.3 max harmonics per mode=104
+m=24 modes=1052 harmonics= 7029 null= 80 expected= 80 gap=1.0576e-04 gap*(m+1)^4=4.131e+01 largest=150.4 max harmonics per mode=104
+m=32 modes=1388 harmonics= 9349 null=104 expected=104 gap=3.4794e-05 gap*(m+1)^4=4.126e+01 largest=150.5 max harmonics per mode=104
+m=48 modes=2060 harmonics=13989 null=152 expected=152 gap=7.1517e-06 gap*(m+1)^4=4.123e+01 largest=150.5 max harmonics per mode=104
+m=64 modes=2732 harmonics=18629 null=200 expected=200 gap=2.3089e-06 gap*(m+1)^4=4.122e+01 largest=150.5 max harmonics per mode=104
+
+real	0m21.861s
+user	1m33.355s
+sys	0m0.173s

@@ -1,0 +1,15 @@
+m=4 mu=0.3000 sqrt(mu)*2^m=8.76 N=8 pts=7958 it=9 conv=True |g|=2.8e-11  max|y(xi_i)|=0.4439  z monotone True  E in [0.1245,0.1245]  |p-p_0|=0.001 |p-p_N|=0.001  J38: 0.000 -> 0.114  (0s)
+m=4 mu=0.1000 sqrt(mu)*2^m=5.06 N=8 pts=7958 it=11 conv=True |g|=8.7e-13  max|y(xi_i)|=0.5908  z monotone True  E in [0.1244,0.1244]  |p-p_0|=0.001 |p-p_N|=0.001  J38: 0.000 -> 0.114  (0s)
+m=4 mu=0.0300 sqrt(mu)*2^m=2.77 N=8 pts=7958 it=14 conv=True |g|=8.9e-13  max|y(xi_i)|=0.8218  z monotone True  E in [0.1241,0.1241]  |p-p_0|=0.002 |p-p_N|=0.002  J38: 0.000 -> 0.114  (0s)
+m=4 mu=0.0100 sqrt(mu)*2^m=1.60 N=8 pts=7958 it=18 conv=True |g|=8.5e-13  max|y(xi_i)|=1.1629  z monotone True  E in [0.1237,0.1237]  |p-p_0|=0.003 |p-p_N|=0.003  J38: 0.000 -> 0.114  (1s)
+m=4 mu=0.0030 sqrt(mu)*2^m=0.88 N=8 pts=7958 it=26 conv=True |g|=3.3e-10  max|y(xi_i)|=1.9196  z monotone True  E in [0.1230,0.1230]  |p-p_0|=0.006 |p-p_N|=0.011  J38: 0.001 -> 0.112  (1s)
+m=5 mu=0.3000 sqrt(mu)*2^m=17.53 N=16 pts=29846 it=10 conv=True |g|=2.4e-11  max|y(xi_i)|=0.3486  z monotone True  E in [0.1249,0.1249]  |p-p_0|=0.000 |p-p_N|=0.000  J38: 0.000 -> 0.114  (2s)
+m=5 mu=0.1000 sqrt(mu)*2^m=10.12 N=16 pts=29846 it=10 conv=True |g|=4.1e-11  max|y(xi_i)|=0.4622  z monotone True  E in [0.1248,0.1248]  |p-p_0|=0.000 |p-p_N|=0.000  J38: 0.000 -> 0.114  (2s)
+m=5 mu=0.0300 sqrt(mu)*2^m=5.54 N=16 pts=29846 it=12 conv=True |g|=5.1e-11  max|y(xi_i)|=0.6352  z monotone True  E in [0.1248,0.1248]  |p-p_0|=0.000 |p-p_N|=0.000  J38: 0.000 -> 0.114  (2s)
+m=5 mu=0.0100 sqrt(mu)*2^m=3.20 N=16 pts=29846 it=15 conv=True |g|=1.0e-10  max|y(xi_i)|=0.8677  z monotone True  E in [0.1247,0.1247]  |p-p_0|=0.001 |p-p_N|=0.001  J38: 0.000 -> 0.114  (3s)
+m=5 mu=0.0030 sqrt(mu)*2^m=1.75 N=16 pts=29846 it=21 conv=True |g|=2.1e-11  max|y(xi_i)|=1.3178  z monotone True  E in [0.1245,0.1245]  |p-p_0|=0.001 |p-p_N|=0.002  J38: 0.000 -> 0.114  (4s)
+m=5 mu=0.0010 sqrt(mu)*2^m=1.01 N=16 pts=29846 it=32 conv=True |g|=3.9e-12  max|y(xi_i)|=2.1853  z monotone True  E in [0.1243,0.1243]  |p-p_0|=0.003 |p-p_N|=0.007  J38: 0.000 -> 0.113  (5s)
+
+real	0m20.970s
+user	1m18.257s
+sys	0m0.589s

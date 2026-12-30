@@ -1,0 +1,25 @@
+m=4 i=3 slow levels [3, 4] fast [0, 1, 2] rho=0.11669199 |rho|v|-1/2|=2.56e-18 max|p_i-rho v|=1.05e-19
+   slow level 3: f=0.0 f/kappa_j=0.0  W_k(p_i)/mu_j = ['1.0', '1.0', '-0.5', '-0.5']
+   slow level 4: f=0.0625 f/kappa_j=0.5  W_k(p_i)/mu_j = ['1.0287594', '1.0', '-0.48519429', '-0.51437972']
+   Delta=5.36206e-25  per=1.60623e-26  tents(6.15)=5.20143e-25  tents by (6.17)=5.20035e-25 | Delta-per-tents=-1.75022e-45 vs |grad psi|^2=3.05313e-45; without corrector the error would be 4.09419e-25
+   Delta=3.15241e-26  per=3.10688e-26  tents(6.15)=4.55309e-28  tents by (6.17)=4.36173e-28 | Delta-per-tents=-2.78458e-46 vs |grad psi|^2=9.00801e-46; without corrector the error would be 3.60751e-26
+   Delta=2.43146e-26  per=2.41505e-26  tents(6.15)=1.64051e-28  tents by (6.17)=6.4861e-29 | Delta-per-tents=-2.04994e-46 vs |grad psi|^2=6.24749e-46; without corrector the error would be -3.06382e-26
+   Delta=1.84819e-26  per=1.69162e-26  tents(6.15)=1.56569e-27  tents by (6.17)=1.46287e-27 | Delta-per-tents=-1.22997e-45 vs |grad psi|^2=3.75783e-45; without corrector the error would be -7.25505e-26
+m=4 i=5 slow levels [3, 4] fast [0, 1, 2] rho=0.12314981 |rho|v|-1/2|=2.56e-18 max|p_i-rho v|=1.04e-19
+   slow level 3: f=0.0 f/kappa_j=0.0  W_k(p_i)/mu_j = ['1.0', '1.0', '-0.5', '-0.5']
+   slow level 4: f=0.0625 f/kappa_j=0.5  W_k(p_i)/mu_j = ['1.0303276', '1.0', '-0.48436172', '-0.51516379']
+   Delta=3.76319e-25  per=1.60975e-26  tents(6.15)=3.60221e-25  tents by (6.17)=3.60107e-25 | Delta-per-tents=8.99947e-46 vs |grad psi|^2=1.90395e-45; without corrector the error would be 1.01732e-25
+   Delta=3.14709e-26  per=3.11256e-26  tents(6.15)=3.45328e-28  tents by (6.17)=3.25158e-28 | Delta-per-tents=-3.40243e-46 vs |grad psi|^2=9.30434e-46; without corrector the error would be -1.4591e-26
+   Delta=2.43503e-26  per=2.42082e-26  tents(6.15)=1.42129e-28  tents by (6.17)=3.74463e-29 | Delta-per-tents=-2.10323e-46 vs |grad psi|^2=5.29643e-46; without corrector the error would be 1.14626e-26
+   Delta=1.85715e-26  per=1.69472e-26  tents(6.15)=1.62431e-27  tents by (6.17)=1.51578e-27 | Delta-per-tents=-2.17661e-45 vs |grad psi|^2=5.73502e-45; without corrector the error would be 3.63291e-26
+m=5 i=16 slow levels [0, 5] fast [1, 2, 3, 4] rho=0.11422745 |rho|v|-1/2|=2.57e-18 max|p_i-rho v|=1.06e-19
+   slow level 0: f=0.0 f/kappa_j=0.0  W_k(p_i)/mu_j = ['1.0', '1.0', '-0.5', '-0.5']
+   slow level 5: f=0.03125 f/kappa_j=0.25  W_k(p_i)/mu_j = ['1.0', '0.98561815', '-0.50708896', '-0.50708896']
+   Delta=4.61699e-25  per=2.01669e-26  tents(6.15)=4.41533e-25  tents by (6.17)=4.41723e-25 | Delta-per-tents=-8.98554e-47 vs |grad psi|^2=4.4568e-47; without corrector the error would be 6.66906e-26
+   Delta=1.45839e-26  per=1.46418e-26  tents(6.15)=-5.7884e-29  tents by (6.17)=2.81509e-29 | Delta-per-tents=-1.17678e-47 vs |grad psi|^2=1.08877e-47; without corrector the error would be -1.57907e-27
+   Delta=1.97851e-26  per=1.98134e-26  tents(6.15)=-2.82989e-29  tents by (6.17)=2.4736e-29 | Delta-per-tents=-1.45065e-48 vs |grad psi|^2=4.64734e-48; without corrector the error would be -1.62828e-27
+   Delta=2.41264e-26  per=2.36374e-26  tents(6.15)=4.89045e-28  tents by (6.17)=5.08354e-28 | Delta-per-tents=-1.53758e-47 vs |grad psi|^2=1.6532e-47; without corrector the error would be 4.2046e-27
+
+real	0m7.470s
+user	0m5.111s
+sys	0m0.032s
