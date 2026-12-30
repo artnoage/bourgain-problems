@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the first version of `RESULT-3.md`, and line numbers refer to it; the corrections F1 to F8 are made in the published version. sha256 of the original report: 43d977c241d833bc3f1d65925718d487373e525b7300279ae6b9458240c99131.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the first version of `RESULT-3.md`, and line numbers refer to it; the corrections F1 to F8 are made in the published version. sha256 of the original report: 646cd2b95252e91c4db48a803e2f0ab833807b33314e8eb529e60822c58cd518.*
 
 # AUDIT of RESULT-3.md (P156, third part: operators on Z² with two phases), Sections 5 to 11
 
@@ -12,7 +12,7 @@
 
 I found no gap and no error in the proofs of Sections 5 to 10. Theorems 1Z, 2Z and Corollary Z are proved as stated, given Sections 1 to 4 and the quoted lemmas of [R2]. (Those are not my part. I read them too and found no error there, see Section 7.)
 
-One clause about the size of N₀ is missing in Lemma 17Z. The other findings concern the wording on the state of the art and the credit, in Sections 0.3 and 11. No theorem, constant or exponent has to be changed.
+One half-sentence is missing in the proof of Lemma 17Z. The other findings concern the wording on the state of the art and the credit, in Sections 0.3 and 11. No theorem, constant or exponent has to be changed.
 
 **The part as a whole (Sections 5 to 11): VALID WITH MINOR FIXES.**
 
@@ -39,17 +39,17 @@ One clause about the size of N₀ is missing in Lemma 17Z. The other findings co
 
 None of them touches the mathematics of a theorem.
 
-### F1. Lemma 17Z: one more condition on N₀ (lines 613, 617)
+### F1. Lemma 17Z: an inequality without a reason (lines 613, 617)
 
-*What is wrong.* The lemma is stated for all N ≥ N₀ with the N₀ of Proposition FZ. The proof uses 64N²λ^(−N/8) ≤ 1/2 (and N/2 − 1 ≥ N/4, i.e. N ≥ 4). Nothing in the choice of N₀ (line 595) guarantees this. For λ = e the inequality is false for N = 114 and true for all N ≥ 115. In (10.1) the note says "increase N₀ if necessary", in Lemma 17Z it does not.
+*What is wrong.* The lemma is stated for N ≥ N₀, λ ≥ λ₀ with the numbers of Proposition FZ. The proof uses 64N²λ^(−N/8) ≤ 1/2 and gives no reason. It does not follow from the general convention λ ≥ e: for λ = e it is false for N = 114 and true for all N ≥ 115. In (10.1) the note says "increase N₀ if necessary", here it does not.
 
-*Seriousness.* Formal. N₀ may be increased with the same λ₀, because C(N) and LDT(N) hold for all larger N. In Theorem 1Z only the constant C changes. The repair is complete.
+*Seriousness.* Formal. The inequality is true for the λ₀ of the proof. Section 5 needs K = λ^(c₀/2) ≥ 100 with c₀ = 1/(16M), so λ₀ ≥ 100^(32M) ≥ 10^64, and then 64N²λ^(−N/8) ≤ 64N²·10^(−8N) ≤ 1/2 for every N ≥ 1. (The other condition, N/2 − 1 ≥ N/4, means N ≥ 4 and follows from (3.1).) One can also increase N₀ with the same λ₀, because C(N) and LDT(N) hold for all larger N; then only the constant C of Theorem 1Z changes. The repair is complete.
 
 *Corrected text*, before Lemma 17Z: "We increase N₀ once more, if necessary, so that (10.1) holds and N₀ ≥ 115. Then 64N²λ^(−N/8) ≤ 1/2 for all N ≥ N₀ and λ ≥ e. λ₀ is not changed."
 
 ### F2. State of the art: separable potentials (lines 41 and 670)
 
-*What is wrong.* "I found no exponent larger than 1/16 for a potential on Z² that depends on both phases" is not right for v = f(x) + g(y). Such v can satisfy (H), for instance cos 2πx + a cos 2πy with |a| ≠ 0, 1. For them H(z) = H_f ⊗ 1 + 1 ⊗ H_g, so 𝗇 = 𝗇_f ∗ 𝗇_g and
+*What is wrong.* "I found no exponent larger than 1/16 for a potential on Z² that depends on both phases" is, as a description of the state of the art, not right for v = f(x) + g(y). Such v can satisfy (H), for instance cos 2πx + a cos 2πy with |a| ≠ 0, 1. For them H(z) = H_f ⊗ 1 + 1 ⊗ H_g, so 𝗇 = 𝗇_f ∗ 𝗇_g and
 
 |k(E) − k(E')| ≤ sup_s |k_f(s + E − E') − k_f(s)|.
 
@@ -99,7 +99,7 @@ The note knows that this case is special (line 27: "not an interesting example")
 
 S. Jitomirskaya, W. Liu, Y. Shi, *Anderson localization for multi-frequency quasi-periodic operators on Z^d*, GAFA 30 (2020), 457–481, arXiv:1908.03805v1, contains the model of this note (Example 0 with d = 2). It proves, for frequencies outside a set of small measure, a large deviation estimate with an unspecified exponent γ ∈ (0,1) (Theorem 4.1) and localization (Theorem 1.1), if v is not constant on any horizontal and on any vertical line. There is no statement on the IDS. It also belongs to item 4 of 11.1 (lattices Z^d).
 
-A related optional remark for item 1 of 11.1: if v is constant on a segment that is neither horizontal nor vertical, [2, Proposition 4.6] still gives a large deviation estimate with an unspecified exponent for almost every (ω₁,ω₂). What is open there is the exponent 1 − ε.
+A related optional remark for item 1 of 11.1: if v is constant on some segment, but on no horizontal and on no vertical line, [2, Proposition 4.6] still gives a large deviation estimate with an unspecified exponent for almost every (ω₁,ω₂). What is open there is the exponent 1 − ε.
 
 *Seriousness.* Minor, completeness.
 
@@ -111,7 +111,7 @@ The sentence that two internal referees "found no error and no gap" is a stateme
 
 ## 3. Line-by-line check of Sections 5 to 10
 
-I went through these sections five times, with [R2] open at each "as in [R2]". The list gives the points on which each proof depends, with my own computation.
+I went through these sections eight times, with [R2] open at each "as in [R2]". The list gives the points on which each proof depends, with my own computation.
 
 ### 3.1 Order of the constants
 
@@ -152,7 +152,7 @@ Every constant depends on earlier ones only. None depends on e, z, N or q. In Se
 ### 3.5 Proposition AZ
 
 * C(N): a bad box contains a resonant site in [0,2N]². There are ≤ (2N)^(ε'/2) of them, each in D² boxes, and D²(2N)^(ε'/2) ≤ N^(ε').
-* LDT(N): the area of the excluded discs is ≤ M N^(ε'/2) C_R^(2/M) λ^(−8c₀) < λ^(−6c₀), so x₁ exists. At x₁ |v(T^k) − e| ≥ λ^(−4Mc₀) = λ^(−1/4), hence |φ_{Λ'}(x₁,y)| ≥ 1 for all Λ' with V ≠ ∅.
+* LDT(N): the total area of the excluded discs is ≤ π M N^(ε'/2) C_R^(2/M) λ^(−8c₀) < π λ^(−6c₀), so x₁ exists. At x₁ |v(T^k) − e| ≥ λ^(−4Mc₀) = λ^(−1/4), hence |φ_{Λ'}(x₁,y)| ≥ 1 for all Λ' with V ≠ ∅.
 * Lemma 5 gives ≤ (16/c₀)N^(ε'/2) discs of radius λ^(−x), x = (c₀/32)N^(β−ε'/2) − c₀/4 ≥ (c₀/64)N^(β−ε'/2).
 * Union over ≤ 2^(N^(8ε')) regions: 8ε' ≤ 1/15 < σ = 1 − 9ε' < β − ε'/2 = 1 − 6.5ε'.
 
@@ -200,7 +200,7 @@ Every constant depends on earlier ones only. None depends on e, z, N or q. In Se
 
 ## 4. Answers to the points of special care
 
-**(a) First scales and the number N² of sites.** N² enters in three places only: ‖G‖ ≤ |Λ|·max|G(m,n)|, the Hilbert–Schmidt against the operator norm (a factor N), and the number ≤ 4N² of box positions. All three are absorbed by N ≤ λ^(D/40) or by the factor λ^(N^β/2). The Schur complement has size |V| ≤ 256N^(ε')D², not N². So no exponent changes for this reason. The parameters β = 1 − 6ε', σ = 1 − 9ε' differ from [R2] (1 − 4ε', 1 − 7ε') because of the mesh g_N = N^(1−4ε') and the 2^(N^(8ε')) regions. The final exponent 1 − ε is the same.
+**(a) First scales and the number N² of sites.** N² enters only through polynomial factors: ‖G‖ ≤ |Λ|·max|G(m,n)|, the Hilbert–Schmidt against the operator norm (a factor N), the factor 4|U_i| in Lemma 2Z, and the number ≤ 4N² of box positions. All of them are absorbed by N ≤ λ^(D/40) or by powers λ^(cN^β). The Schur complement has size |V| ≤ 256N^(ε')D², not N². So no exponent changes for this reason. The parameters β = 1 − 6ε', σ = 1 − 9ε' differ from [R2] (1 − 4ε', 1 − 7ε') because of the mesh g_N = N^(1−4ε') and the 2^(N^(8ε')) regions. The final exponent 1 − ε is the same.
 
 The Schur complement bears 𝖪 ≤ C N^(ε') resonant cells for three reasons:
 * the envelopes have total diameter ≤ 36𝖪g_N = O(N^(1−3ε')), which is ≪ N;
@@ -257,13 +257,13 @@ These computations are evidence, not proof. The scripts are in `checks/part-3-au
 | Test | What was tried | Result |
 |---|---|---|
 | `exponents.py`, `exponents4.py` | all inequalities between exponents in Sections 4 to 10, exact rational arithmetic, ε' = 1/120 and smaller values (to about 10^(−8) for Sections 5 to 10, to 1/5000 for Section 4) | all true |
-| `test_regions.py` | Lemma L (2500 positions, D = 32 to 90), Lemma L' (6000 random unions of cells), small cells | no failure; \|∂Q\| = 4D is attained |
+| `test_regions.py` | Lemma L (3000 random positions, D = 32 to 90), Lemma L' (5000 random unions of cells), small cells | no failure; \|∂Q\| = 4D is attained |
 | `test_schur.py` | Lemma 3Z, 3980 random cases, 90 exact identities for (a) | no failure; (c) is attained |
 | `test_walk.py` | Lemma 2Z with D = 1, λ = 10^20, 10^60, 10^150, non-convex regions, corners and edges, ball arithmetic, 1.2·10^6 pairs (m,n) | no failure; smallest margin about 4 powers of λ |
-| `test_base.py` | Section 8, Steps 2 and 5, λ = 10^60: 114 configurations, 58 with three exactly resonant sites, 23 with neighbouring ones, 33 at critical levels; boxes and L-shapes | (8.2) exact in all cases; ‖K‖ ≤ 2; every zero of φ has λ\|v(T^k) − e\| ≤ 1 for some k ∈ V |
+| `test_base.py` | Section 8, Steps 2 and 5, λ = 10^60: 114 configurations (arguments `1 24`, `2 45`, `3 45`), 58 with three exactly resonant sites, 23 with neighbouring ones, 33 at critical levels; boxes and L-shapes | (8.2) correct in all cases; ‖K‖ ≤ 2; at each of the 144 computed zeros of φ, λ\|v(T^k) − e\| ≤ 1 (up to O(1/λ)) for some k ∈ V |
 | `test_17z.py` | combinatorics of Lemma 17Z for 132 pairs (N,L); 11.1 item 1 for even and odd D | no violation; parity effect of F5 |
-| `test_visits.py` | Lemma 9Z: maximum over all levels e of the number of visits with tolerance N^(−4), N ≤ 1000, five pairs (ω₁,ω₂) including ω₁ = ω₂ and ω₂ = 1 − ω₁ | at most 8 visits, no growth in N |
-| `test_visits.py` | the same for v = cos 2πx + cos 2πy + ½cos 2π(x+y), which is constant on x + y = ½ | N + 1 visits for ω₂ = 1 − ω₁: a hypothesis on v is needed |
+| `test_visits.py` | Lemma 9Z: maximum over all levels e of the number of visits with tolerance N^(−4) (2·10^(−12) for N = 1000), special and random starting points z, N ≤ 1000, four potentials with (H), five pairs (ω₁,ω₂) including ω₁ = ω₂ and ω₂ = 1 − ω₁ | at most 8 visits, no growth in N |
+| `test_visits.py` | the same for v = cos 2πx + cos 2πy + ½cos 2π(x+y), which is constant on x + y = ½ | N + 1 visits for ω₂ = ω₁ and for ω₂ = 1 − ω₁: a hypothesis on v is needed |
 | `test_extra.py` | separable potentials: eigenvalues of boxes are sums; the threshold N = 115 of F1 (interval arithmetic) | confirmed |
 
 I also looked for structural counterexamples:
@@ -277,13 +277,13 @@ To make the verdict unconditional I also read Sections 0 to 4 line by line: Lemm
 
 ## 8. Literature read for Section 11
 
-* W. Liu, Anal. PDE 15 (2022), no. 8, 2061–2108 (published version) and arXiv:2007.00578v1: p. 2063, Section 2, Theorems 3.16, 3.27, 3.28, Corollary 3.29, Remarks 3.30 and 9.2, Lemma 8.10. The quotations in the note are correct, including the numbers of the arXiv version.
-* J. Bourgain, I. Kachkovskiy, arXiv:1811.09692v2: Theorem 2.2, Remark 2.4(2), Theorem 5.1 with proof.
+* W. Liu, Anal. PDE 15 (2022), no. 8, 2061–2108 (published version) and arXiv:2007.00578v1 (1 July 2020): p. 2063, Section 2, Theorems 3.16, 3.27, 3.28, Corollary 3.29, Remarks 3.30 and 9.2, Lemma 8.10. The quotations in the note are correct, including the numbers of the arXiv version.
+* J. Bourgain, I. Kachkovskiy, arXiv:1811.09692v2 (24 December 2018): Theorem 2.2, Remark 2.4(2), Theorem 5.1 with proof.
 * J. Bourgain, M. Goldstein, W. Schlag, Acta Math. 188 (2002): Lemmas 3.1 and 3.3, (4.2), Proposition 4.6, Theorem 6.2. Quoted correctly; no statement on the IDS.
-* L. Ge, J. You, X. Zhao, arXiv:2009.08004v1; H. Cao, Y. Shi, Z. Zhang, arXiv:2603.07180v2: the introductions say about Schlag (2001) and Bourgain (2007) what the note says.
-* S. Jitomirskaya, W. Liu, Y. Shi, arXiv:1908.03805v1 (GAFA 30 (2020), 457–481): introduction, Theorems 1.1 and 4.1.
-* R. Han, W. Schlag, arXiv:2511.07607v2 (17 November 2025): introduction, Theorem 1.1. P. Duarte, S. Klein, arXiv:1211.4002v3: Theorem 2.3.
-* Looked at for a larger exponent for this model, without finding one: H. Cao, Y. Shi, Z. Zhang, arXiv:2209.03808v2 and arXiv:2303.01071v2; Y. Shi, L. Wen, arXiv:2408.01913v2; W. Liu, M. Powell, X. Wang, arXiv:2411.00176v1; B. Helffer, Q. Liu, Y. Qu, Q. Zhou, arXiv:2506.03577v1; W. Liu, M. Powell, Y. M. Tang, X. Wang, R. Zhang, J. Zhou, arXiv:2507.19783v1; the Hexagon text https://hexagonmath.org/abs/2612.05306 (v3).
+* L. Ge, J. You, X. Zhao, arXiv:2009.08004v1 (17 September 2020); H. Cao, Y. Shi, Z. Zhang, arXiv:2603.07180v2 (13 April 2026): the introductions say about Schlag (2001) and Bourgain (2007) what the note says.
+* S. Jitomirskaya, W. Liu, Y. Shi, arXiv:1908.03805v1 (10 August 2019; GAFA 30 (2020), 457–481): introduction, Theorems 1.1 and 4.1.
+* R. Han, W. Schlag, arXiv:2511.07607v2 (17 November 2025): introduction, Theorem 1.1. P. Duarte, S. Klein, arXiv:1211.4002v3 (5 July 2013): Theorem 2.3.
+* Looked at for a larger exponent for this model, without finding one: H. Cao, Y. Shi, Z. Zhang, arXiv:2209.03808v2 (5 October 2022) and arXiv:2303.01071v2 (10 September 2023); Y. Shi, L. Wen, arXiv:2408.01913v2 (5 November 2025); W. Liu, M. Powell, X. Wang, arXiv:2411.00176v1 (31 October 2024); B. Helffer, Q. Liu, Y. Qu, Q. Zhou, arXiv:2506.03577v1 (4 June 2025); W. Liu, M. Powell, Y. M. Tang, X. Wang, R. Zhang, J. Zhou, arXiv:2507.19783v1 (26 July 2025); Y. Shi, https://hexagonmath.org/abs/2612.05306 (v3, 21 December 2026). Searches on 30 December 2026 in the arXiv listings (20 queries, 492 titles, abstracts where relevant) and in Hexagon (8 queries) gave no other paper with an explicit exponent for this model.
 * *Not openly available:* W. Schlag, Comm. Math. Phys. 223 (2001), 47–65 (abstract and database reviews only); J. Bourgain, GAFA 17 (2007), 682–706. The note says the same about its own access. Goldstein and Schlag (2001) is quoted here through the introduction of Han and Schlag. A person with library access should look at the first two papers once before a claim of novelty is published.
 
 ## 9. Limits of this audit

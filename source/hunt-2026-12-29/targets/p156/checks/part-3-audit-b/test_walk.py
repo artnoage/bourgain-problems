@@ -1,5 +1,5 @@
 # Lemma 2Z: tests of the inequality in ball arithmetic (python-flint), regions = unions of rectangles, resonant sites
-# at arbitrary places (corners, edges, interior), D=1 (single sites) and D>1 (small boxes as Q).
+# at arbitrary places (corners, edges, interior), D=1 (Q = single sites).
 import random, math
 from flint import arb, arb_mat, ctx, fmpz
 ctx.prec=1400
