@@ -68,7 +68,7 @@ Pointer in the status table: Cao-Shi-Zhang arXiv:2303.01071, 2603.07180; W. Liu 
 \begin{itemize}
 \item\sloppy Source: the zbMATH review (Zbl 1031.82023) of W.~Schlag, "On the integrated density of states for Schr\"odinger operators on \(\mathbb Z^2\) with quasi periodic potential", Comm. Math. Phys. 223 (2001), 47--65, \url{https://doi.org/10.1007/PL00005584}. "There" is the paper of Bourgain, Goldstein and Schlag on the \(\mathbb Z^2\) model, Acta Math. 188 (2002), 41--86, and Schlag's paper is the first improvement. The review of Bourgain-Goldstein-Schlag, CMP 220 (2001) (Zbl 0994.82044), begins with the same paragraph, although that paper treats the skew-shift on \(\mathbb Z\). No target regularity is stated. (Both reviews were read in the copies of the MaRDI portal.)
 \item Z$^{d}$ QP: Cao-Shi-Zhang arXiv:2303.01071 (finite-volume (1/2-)-Holder, C$^{2}$-cosine-like) and arXiv:2603.07180 (2026): "Anderson localization and H{\"{o}}lder continuity of the integrated density of states for quasiperiodic Schr{\"{o}}dinger operators on $\mathbb{Z}^d$ with any non-constant analytic potential and any Diophantine frequency in the perturbative regime".
-\item\sloppy Explicit moduli of continuity (refereed): W.~Liu, "Quantitative inductive estimates for Green's functions of non-self-adjoint matrices", Anal. PDE 15 (2022), 2061--2108, arXiv:2007.00578. For almost every frequency and large \(\lambda\) the integrated density of states \(k\) satisfies \(|k(E_1)-k(E_2)|\le\exp\bigl(-(\log\tfrac1{|E_1-E_2|})^{s-\varepsilon}\bigr)\) for close \(E_1,E_2\), with \(s=1/16\) for the \(\mathbb Z^2\) model (Corollary 3.22; analytic potentials that are not constant on any segment) and \(s=1/18\) for the skew-shift on \(\T^2\) (Corollary 3.17; Bourgain-Goldstein-Schlag had \(1/24\)). This is weaker than H\"older continuity.
+\item\sloppy Explicit moduli of continuity (refereed): W.~Liu, "Quantitative inductive estimates for Green's functions of non-self-adjoint matrices", Anal. PDE 15 (2022), 2061--2108, arXiv:2007.00578. For almost every frequency and large \(\lambda\) the integrated density of states \(k\) satisfies \(|k(E_1)-k(E_2)|\le\exp\bigl(-(\log\tfrac1{|E_1-E_2|})^{s-\varepsilon}\bigr)\) for close \(E_1,E_2\), with \(s=1/16\) for the \(\mathbb Z^2\) model (Corollary 3.22; analytic potentials that are not constant on any segment) and \(s=1/18\) for the skew-shift on \(\T^2\) (Corollary 3.17; Bourgain-Goldstein-Schlag had \(1/24\)). Added on 30~December 2026: for the skew-shift with a potential \(v(x)\) that depends on the first variable only, \(s=1/4\) (Theorem 3.19 in arXiv version~1, Theorem 3.25 in the published paper). This is weaker than H\"older continuity.
 \item Skew-shift: K. Tao arXiv:1712.07900, non-perturbatively: "the Lyapunov exponent is week H{\"{o}}lder continuous".
 \item\sloppy Added on 29~December 2026, claimed: the skew-shift with other potentials. W.~Jian, Y.~Shi, D.~Yan, "All coupling localization for quadratic skew-shift Schr\"odinger operators", arXiv:2612.36474v1 (22~December 2026, unrefereed, AI-assisted, no formal proof). The potential is \(f(\{x+ny+n^2\alpha\})\), where \(f\) is nondecreasing and Lipschitz on \([0,1]\), \(f(0)<f(1)\), and the slope of \(f\) is bounded below by a positive constant on some interval. Then the integrated density of states is Lipschitz for every coupling and every irrational \(\alpha\) (Proposition 2.4, (2.10), with Lemma 2.3). On the circle such an \(f\) has a jump, so analytic potentials are not covered.
 \end{itemize}
@@ -76,7 +76,25 @@ Pointer in the status table: Cao-Shi-Zhang arXiv:2303.01071, 2603.07180; W. Liu 
 for analytic potentials: Holder IDS for the skew-shift; nonperturbative Holder IDS on Z$^{2}$.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress, 29~December 2026 (passed a hostile audit, for which the proof was divided between two auditors).}
+
+For the skew-shift with a potential on the circle and large coupling, the integrated density of states is almost H\"older continuous in the following sense.
+
+\emph{Setting.} Let \(v:\T\to\mathbb R\) be real analytic and not constant, \(\lambda>0\), and
+\[(H\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda\,v\Big(x+ky+\frac{k(k-1)}2\omega\Big)\psi(k)\qquad\text{on }\ell^2(\Z).\]
+Let \(\omega\) be Diophantine: \(\|n\omega\|\ge c|n|^{-A}\) for all \(n\ne0\), with some \(c>0\) and \(A\ge1\). There is a finite set \(F_v\subset\T\), which depends on \(v\) only, of exceptional frequencies; for \(v=\cos2\pi x\) it is \(\{0\}\), so that no Diophantine \(\omega\) is excluded.
+
+\emph{Theorem.} Let \(\omega\notin F_v\) be Diophantine. For every \(\varepsilon>0\) there is \(\lambda_0(v,\omega,\varepsilon)\) such that for all \(\lambda\ge\lambda_0\) the integrated density of states satisfies
+\[|k(E)-k(E')|\le C\exp\Big(-\Big(\log\frac1{|E-E'|}\Big)^{1-\varepsilon}\Big),\qquad 0<|E-E'|\le\tfrac12,\]
+with \(C=C(v,\omega,\varepsilon,\lambda)\). The proof also gives a large deviation estimate for the Green's functions of blocks of length \(N\) with exceptional sets of measure at most \(\lambda^{-N^{1-\varepsilon}}\), and it shows that every orbit of length \(N\) meets at most \(N^{\varepsilon}\) bad blocks of length \(O((\log N)^6)\).
+
+For this model the exponent \(1-\varepsilon\) replaces \(1/4\) (Liu, Theorem~3.19 in arXiv:2007.00578v1; \(1/3\) by a remark there), and \(1-\varepsilon=1\) would be H\"older continuity. In Liu's theorem the threshold for \(\lambda\) depends on \(v\) only; here it depends also on \(\omega\) and \(\varepsilon\).
+
+\emph{Method.} The number of bad blocks on an orbit is bounded with the determinant method of Bombieri and Pila. If there were more than \(N^\varepsilon\) of them, a piece of the curve of bad points would be extremely close to an algebraic curve of bounded degree. This property would pass on to much longer pieces at smaller scales, down to a scale where the curve is known explicitly and is not algebraic.
+
+\paragraph{What stays open} H\"older continuity for the skew-shift with analytic potentials; potentials that depend on both variables of \(\T^2\); a threshold that does not depend on \(\varepsilon\). Nothing is claimed for the \(\Z^2\) model.
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof and the reports of the two auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
