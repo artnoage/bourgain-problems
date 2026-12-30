@@ -1,0 +1,8 @@
+h1=0.20, relative gap size 0.02
+  sigma=1e-02: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.938 [(sigma/S)^(1/6)=0.681], S=sigma^.75: 0.981 [0.825];  sup E[|mu|T]/E[T]=0.180 at x=0.061 eta=4.8e-11 th=1.16
+  sigma=1e-04: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.615 [(sigma/S)^(1/6)=0.464], S=sigma^.75: 0.938 [0.681];  sup E[|mu|T]/E[T]=0.029 at x=0.001 eta=1.8e-08 th=2.25
+  sigma=1e-06: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.241 [(sigma/S)^(1/6)=0.316], S=sigma^.75: 0.818 [0.562];  sup E[|mu|T]/E[T]=0.001 at x=-0.589 eta=1.2e-10 th=1.36
+h1=0.05, relative gap size 0.02
+  sigma=1e-02: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.996 [(sigma/S)^(1/6)=0.681], S=sigma^.75: 0.999 [0.825];  sup E[|mu|T]/E[T]=0.173 at x=-0.619 eta=1.4e-07 th=2.65
+  sigma=1e-04: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.963 [(sigma/S)^(1/6)=0.464], S=sigma^.75: 0.997 [0.681];  sup E[|mu|T]/E[T]=0.053 at x=-0.154 eta=7.3e-07 th=2.94
+  sigma=1e-06: sup E[T;|Xi|>=S]/E[T]: S=sigma^.5: 0.673 [(sigma/S)^(1/6)=0.316], S=sigma^.75: 0.988 [0.562];  sup E[|mu|T]/E[T]=0.003 at x=0.008 eta=9.8e-09 th=2.54

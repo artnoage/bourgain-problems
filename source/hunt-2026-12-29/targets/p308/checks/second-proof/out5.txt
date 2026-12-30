@@ -1,0 +1,11 @@
+(a) min over lambda of max |tr word| (length<=7): 2.010 (must be >2)
+    words used: ['0011011', '011111', '011011', '11', '001001']  uncovered fraction 0.0930
+    K=2 period 54: |spec S_p in [1/2,2]| = 1.83e-01
+      best alpha=0.3105, distance of e^alpha from spec*spec = 0.0083
+      2D periodic operator: dist(E,spec) over 4 Bloch momenta = 0.0139 (>0)
+    K=3 period 162: |spec S_p in [1/2,2]| = 1.14e-01
+      best alpha=0.2360, distance of e^alpha from spec*spec = 0.0059
+    K=4 period 108: |spec S_p in [1/2,2]| = 1.10e-01
+      best alpha=0.2925, distance of e^alpha from spec*spec = 0.0052
+(b) max colour mass of a kernel vector: 0.8868 over 44535 kernels (bound 247/248=0.9960)
+(c) zero set meets A^5: 200 of 200 examples, mean number of trials 3.6

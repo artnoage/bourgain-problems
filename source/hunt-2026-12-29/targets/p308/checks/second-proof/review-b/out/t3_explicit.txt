@@ -1,0 +1,25 @@
+$ python3 t3_explicit.py 1e-2 1e-6 60 5
+S0=1e-02 s1=1e-06  A: min len/LB = 11.06 (375 starts, 112500 evaluations)
+S0=1e-02 s1=1e-06  B: min len*N^2/theta_eff = 6.10e-05 at N=1.00 |D|=0.050 r=0.90 beta/sigma=2.5e-03 (431 starts, 129300 evaluations); order of the provable constant 8.3e-07
+exit code 0
+$ python3 t3_explicit.py 1e-4 1e-8 60 5
+S0=1e-04 s1=1e-08  A: min len/LB = 15.83 (337 starts, 101100 evaluations)
+S0=1e-04 s1=1e-08  B: min len*N^2/theta_eff = 6.54e-05 at N=1.00 |D|=0.050 r=0.85 beta/sigma=2.5e-03 (370 starts, 111000 evaluations); order of the provable constant 8.3e-07
+exit code 0
+$ python3 t3_explicit.py 1e-6 1e-10 60 5
+S0=1e-06 s1=1e-10  A: min len/LB = 13.58 (303 starts, 90900 evaluations)
+S0=1e-06 s1=1e-10  B: min len*N^2/theta_eff = 6.43e-05 at N=1.00 |D|=0.050 r=0.90 beta/sigma=2.5e-03 (355 starts, 106500 evaluations); order of the provable constant 8.3e-07
+exit code 0
+$ python3 t3_explicit.py 1e-8 1e-12 60 5
+S0=1e-08 s1=1e-12  A: min len/LB = 18.98 (283 starts, 84900 evaluations)
+S0=1e-08 s1=1e-12  B: min len*N^2/theta_eff = 6.91e-05 at N=1.01 |D|=0.051 r=0.85 beta/sigma=2.5e-03 (339 starts, 101700 evaluations); order of the provable constant 8.3e-07
+exit code 0
+$ python3 t3_explicit.py 1e-10 1e-14 60 5
+S0=1e-10 s1=1e-14  A: min len/LB = 20.04 (265 starts, 79500 evaluations)
+S0=1e-10 s1=1e-14  B: min len*N^2/theta_eff = 6.37e-05 at N=1.00 |D|=0.050 r=0.90 beta/sigma=2.5e-03 (321 starts, 96300 evaluations); order of the provable constant 8.3e-07
+exit code 0
+$ python3 t3_explicit.py 1e-3 1e-14 60 5
+S0=1e-03 s1=1e-14  A: min len/LB = 20.06 (271 starts, 81300 evaluations)
+S0=1e-03 s1=1e-14  B: min len*N^2/theta_eff = 6.36e-05 at N=1.00 |D|=0.050 r=0.90 beta/sigma=2.5e-03 (320 starts, 96000 evaluations); order of the provable constant 8.3e-07
+exit code 0
+ALL DONE

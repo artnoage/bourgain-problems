@@ -1,0 +1,5 @@
+$ python3 t1_closing.py
+(a,b) {'unit': 2e-15, 'sym': 1.93e-15, 'formula': 3.87e-09, 'viol': -1.63e-08, 'm22': 9.87e-16, 'quad': 1.05e-13, 'tight': 0.996}  (viol must be <=0 up to rounding)
+(c) degenerate case error 5.6e-17
+(d) E Q^closed (MC, +-), Q^open: 0.5913(0.0006)<=0.6172 0.3537(0.0002)<=0.4868 0.1475(0.0002)<=0.3592 0.1405(0.0003)<=0.2601 0.6181(0.0005)<=0.6914 0.0663(0.0002)<=0.0836
+exit code 0

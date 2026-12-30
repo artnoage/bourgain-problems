@@ -1,0 +1,17 @@
+$ python3 t7_elines.py
+sigma=1e-03 gap density 0.00: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.011   sup|mu| = 0.01   (756 Xi)
+sigma=1e-03 gap density 0.02: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.151   sup|mu| = 1.84   (288 Xi)
+sigma=1e-03 gap density 0.05: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.290   sup|mu| = 2.61   (360 Xi)
+sigma=1e-03 gap density 0.10: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.425   sup|mu| = 3.05   (360 Xi)
+   mu formula (-0.11187-0.04205j)  definition (-0.11187-0.04205j)
+sigma=1e-03 gap density 0.20: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.554   sup|mu| = 2.33   (372 Xi)
+sigma=1e-03 gap density 0.40: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.792   sup|mu| = 1.63   (384 Xi)
+sigma=2e-04 gap density 0.00: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.005   sup|mu| = 0.00   (1440 Xi)
+sigma=2e-04 gap density 0.02: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.113   sup|mu| = 2.93   (384 Xi)
+sigma=2e-04 gap density 0.05: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.204   sup|mu| = 3.22   (384 Xi)
+sigma=2e-04 gap density 0.10: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.243   sup|mu| = 2.48   (384 Xi)
+   mu formula (-0.04973-0.01107j)  definition (-0.04973-0.01107j)
+sigma=2e-04 gap density 0.20: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.294   sup|mu| = 1.68   (384 Xi)
+sigma=2e-04 gap density 0.40: sup_(Xi,kappa) E[|mu|T]/E[T] = 0.436   sup|mu| = 1.45   (372 Xi)
+103 s
+exit code 0

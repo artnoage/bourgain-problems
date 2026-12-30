@@ -1,0 +1,10 @@
+$ python3 t2_tiles.py
+l=5 arc=19: cross sites determined in 3 rounds (paper: 4)
+l=5 arc=20: cross sites determined in 4 rounds (paper: 4)
+l=6 arc=21: cross sites determined in 3 rounds (paper: 4)
+l=6 arc=22: cross sites determined in 4 rounds (paper: 4)
+l=9 arc=27: cross sites determined in 3 rounds (paper: 4)
+l=9 arc=28: cross sites determined in 4 rounds (paper: 4)
+11.5/11.7: 17456 boundary pairs, all in crosses of normal tiles; max(i-i0-n_W)=1 (paper: <=2)
+11.6: disjoint quadruples ok for W'>=4;  W'=3 fails: True
+exit code 0

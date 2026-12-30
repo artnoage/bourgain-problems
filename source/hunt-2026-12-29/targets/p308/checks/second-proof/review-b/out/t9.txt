@@ -1,0 +1,22 @@
+$ python3 t9_cluster.py
+d supp r         max rel. error 1.8e-14
+d identity       max rel. error 3.7e-14
+a ImXi           max rel. error 3.6e-13
+a row e          max rel. error 0.0e+00
+a kappa e        max rel. error 0.0e+00
+b (6.1) Xinv     max rel. error 1.5e-13
+b (6.1) q        max rel. error 1.4e-13
+b G_CC           max rel. error 2.1e-11
+b G_jb           max rel. error 3.0e-11
+b G_jy           max rel. error 3.0e-11
+e T              max rel. error 2.2e-11
+e c(phi)         max rel. error 5.3e-15
+e q1             max rel. error 0.0e+00
+e K(phi)         max rel. error 0.0e+00
+c (6.2)          max rel. error 2.3e-12
+c (6.3) q        max rel. error 1.8e-12
+c (6.3) u        max rel. error 5.1e-11
+f step 4         max rel. error 1.1e-11
+f step 3         max rel. error 1.3e-11
+Lemma 6.2: max w*||1_Z G0 1_Z|| = 1.000 (must be <=1), while max ||G0|| = 7.1e+05 (resonant exteriors)
+exit code 0

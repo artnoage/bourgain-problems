@@ -1,0 +1,8 @@
+$ python3 t4_blocks.py
+(a)-(c) max errors: {'prod': 2.4e-14, 'uni': 1.9e-15, 'id1': 2.1e-14, 'id2': 3.6e-14, 'ident11': 1e-15, 'flux': 3.7e-16, 'abs113': -0.083, 'S': 4.4e-16}
+(d) sup s*P(|G_xy|>=s) = 1.663  (paper: 8)
+(e) connectivity threshold / c_1: min = 6.72 (must be >=1), failures 0
+(f) V1-E=0.0 V3-E=0.0 |det L| for three port entries: [0. 0. 0.]
+(f) V1-E=0.0 V3-E=0.3 |det L| for three port entries: [0.3 0.3 0.3]
+(f) V1-E=0.2 V3-E=0.3 |det L| for three port entries: [0.56  0.476 0.38 ]
+exit code 0

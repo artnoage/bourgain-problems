@@ -1,0 +1,5 @@
+$ python3 t5_selftest.py
+exact: [0.99853 0.47186 0.     ]  brute force: [0.99855 0.47438 0.     ]  trace: 0.06794 0.068173
+exact: [0.99818 0.86645 0.     ]  brute force: [0.99817 0.86802 0.     ]  trace: 0.039628 0.039719
+exact: [0.33793 0.      0.     ]  brute force: [0.33609 0.      0.     ]  trace: 0.0021603 0.0021675
+exit code 0
