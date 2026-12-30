@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{mathrsfs}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Curated by Paata Ivanisvili}}
+\setlist[itemize]{topsep=3pt,itemsep=2pt,leftmargin=1.4em}
+\setlist[enumerate]{topsep=3pt,itemsep=2pt,leftmargin=1.4em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\T}{\mathbb{T}}
+\providecommand{\E}{\mathbb{E}}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\title{Diffusion bound for the nonlinear Anderson model}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\begin{document}
+\maketitle
+
+\section{Statement}
+\subsection{Citation}
+\paragraph{Paper.} J. Bourgain, ``Nonlinear Schr{\"o}dinger equation with a random potential'', Illinois J. Math. 50 (2006), no.~1--4, 183--188. Link: \url{https://doi.org/10.1215/ijm/1258059474}
+\paragraph{Location.} Section~1, p.~184: the problem after (1.3), and problem (c) in the list after Theorem~1.1
+\paragraph{Year.} 2006.
+\paragraph{How the text was read.} journal pdf (Project Euclid, open access)
+
+\subsection{Verbatim quotation}
+\begin{quote}
+``Dynamical localization. This means that \(\sup_tD(t)<\infty\), where
+\[\text{(1.3)}\qquad D(t)=\Bigl(\sum j^2|q_j(t)|^2\Bigr)^{1/2}\]
+is the diffusion. Problem. What can be said about diffusion in the nonlinear models? In particular, what about nonlinear dynamical localization?''
+\end{quote}
+\paragraph{Further quotation.} In the list of problems after Theorem~1.1:
+\begin{quote}
+``(c) What may be said about the growth of \(D(t)\) in general?''
+\end{quote}
+
+\subsection{Restatement}
+\paragraph{Definitions.} (1.1) in the paper is the lattice equation
+\[i\,\dot q_j+V_jq_j+\varepsilon(q_{j-1}+q_{j+1})+\delta\,q_j|q_j|^2=0\qquad(j\in\Z)\]
+with a random potential \((V_j)\). (1.2) is a more general Hamiltonian with nonlinear terms of finite range; the term near the site \(j\) has the coefficient \(\lambda_j\). For \(\delta=0\), the Anderson model, there is dynamical localization.
+\paragraph{Question.}
+\begin{question}
+Let \(\delta\ne0\) and \(D(0)<\infty\). How fast can \(D(t)\) grow as \(t\to\infty\)? Is it bounded? Is \(D(t)<t^\kappa\) for every \(\kappa>0\) and all large \(t\), at least if \(\varepsilon\) and \(\delta\) are small?
+\end{question}
+The last form is ours. It is Theorem~3.1 of the paper without the assumption that the nonlinear terms decay in space; see below.
+
+\section{Previous results}
+Literature verdict: \textbf{OPEN}, changed on 30~December 2026.
+
+\paragraph{The solution that was cited here is withdrawn} Until 30~December 2026 this collection listed the problem as solved in the literature. The only source was the preprint of H.~Cong and Y.~Shi, ``Diffusion bound for the nonlinear Anderson model'', arXiv:2008.10171 (24~August 2020). It claimed that, if \(\varepsilon+\delta\) is small depending on \(\kappa\), then for almost every potential and all data with \(D(0)<\infty\) one has \(D(t)^2<t^\kappa\) as \(t\to\infty\). The authors withdrew the preprint on 6~March 2023 with this comment: ``While our Birkhoff normal form theory still works (from page 5 to page 17), we find the derivatives estimates on page 19 can not be obtained without any prior estimates of type H\textasciicircum a for small a\textgreater0''. We found no other proof.
+
+\paragraph{Evidence}
+\begin{itemize}
+\item \emph{Nonlinear terms that decay in space.} Theorem~3.1 of the paper, due to Bourgain and Wang (Ann. of Math. Stud. 163 (2007), 21--42; not read by us): if \(|\lambda_j|<\varepsilon|j|^{-\tau}\) with an arbitrary \(\tau>0\) and \(\varepsilon<\varepsilon(\tau,\kappa)\), then \(D(t)<t^\kappa\) for \(t\to\infty\). This was known when the question was asked.
+\item \emph{Long finite times, small \(\varepsilon\) and \(\delta\).} W.-M.~Wang and Z.~Zhang, J. Stat. Phys. 134 (2009), 953--968: localization up to times \(\varepsilon^{-A}\) for every \(A\). H.~Cong, Y.~Shi and Z.~Zhang, J. Stat. Phys. 182 (2021), 10, arXiv:2006.04332, and L.~Mi, Y.~Sun, P.~Wang and J.~Zhao, arXiv:2612.26818 (16~December 2026, unrefereed): longer times. In the last paper, for data with \(\|q(0)\|_{H_1}\le1\), the weighted norm \(\|q(t)\|_{H_1}\) stays below \(11\,\|q(0)\|_{H_1}\) for \(|t|\le\exp\bigl(|\ln\eta|^2/(6000\ln|\ln\eta|)\bigr)\), \(\eta=\varepsilon+\delta\), with high probability.
+\item \emph{All times, special data.} There are solutions that stay localized for all times: J.~Fr\"ohlich, T.~Spencer and C.~E.~Wayne (1986); J.~Bourgain and W.-M.~Wang, J. Eur. Math. Soc. 10 (2008), arXiv:0805.4632; W.~Liu and W.-M.~Wang, arXiv:2201.00173.
+\item \emph{All times, all data.} We found only linear bounds with a speed of the order of the hopping \(\varepsilon\), for example J.~Zhang, arXiv:2409.13762, Theorems~1.2 and~1.4.
+\item \emph{Called open.} W.~De~Roeck, L.~Giacomin, A.~Hannani and F.~Huveneers, Nonlinearity 39 (2026), 045002, arXiv:2502.02344, on the second moment \(q_2(t)\) of the energy in a related chain: ``obtaining interesting bounds on \(q_2(t)\) remains probably out of reach with current methods''. Mi, Sun, Wang and Zhao: ``For the standard nonlinear Anderson model, however, establishing comparable diffusion bounds remains a fundamental problem.''
+\end{itemize}
+
+\section{Our progress}
+\textbf{Label: the question is open. One bound from our work on P189 applies (30~December 2026; passed a hostile audit, not reconstructed independently).}
+
+Let the \(V_j\) be independent with a common bounded density of compact support, and let \(\varepsilon\ne0\) be fixed. There are \(c,C,s_0>0\), which depend only on \(\varepsilon\) and the density, and for almost every \(V\) a number \(C_V<\infty\), such that the following holds for all \(\delta\ne0\) and all data with \(D(0)<\infty\). Let \(\nu=\sum|q_j|^2\), which is conserved. If \(s:=|\delta|\nu\le s_0\), then
+\[D(t)\le10\,D(0)+\nu^{1/2}\Bigl(C_V+2\bigl(\log\tfrac1s\bigr)^{C}+2\,e^{-c\,\Theta(s)}\,|t|\Bigr)\quad\text{for all }t,\qquad\Theta(s)=\frac{(\log\frac1s)^2}{(\log\log\frac1s)^{2}}.\]
+So for small nonlinearity \(D(t)\) grows at most linearly, with a speed that is smaller than every power of the nonlinearity. This is not a bound of the form \(t^\kappa\), and it does not show \(D(t)=o(t)\). For bounded potentials we do not know whether \(D(t)=o(t)\). If \(\mathbb E|V_0|=\infty\), for example for the Cauchy distribution, then \(D(t)=o(t)\) for all \(\delta\) and all data with \(D(0)<\infty\).
+
+{\sloppy The proofs are in \texttt{RESULT-SECOND-MOMENT.md} and \texttt{RESULT-ONE-DIMENSION.md} in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p189} of this collection, next to the reports of the auditors; see also the sheet of P189. They were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them.\par}
+
+\bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
+\end{document}

@@ -444,7 +444,7 @@ Conventions
 - Posed in: J. Bourgain, Illinois J. Math. 50 (2006) 183-188 (cited in the arXiv:2008.10171 abstract; not opened).
 - Statement: "This gives a resolution to the problem of Bourgain (Illinois J. Math. 50: 183--188, 2006.) on diffusion bound for nonlinear disordered systems." (arXiv:2008.10171 abs)
 - Status evidence: SOLVED (claimed). arXiv:2008.10171 (Cong-Shi, 2020-08-24): power-law-in-time upper bound for the diffusion in the 1D discrete nonlinear Anderson model, removing the decay condition of Bourgain-Wang.
-- Note of 30 December 2026: the authors withdrew arXiv:2008.10171 on 6 March 2023, so there is no proof behind this status.
+- Note of 30 December 2026: the authors withdrew arXiv:2008.10171 on 6 March 2023, so there is no proof behind this status. Since 30 December 2026 this collection lists the problem as open.
 - Attackability: none (claimed solved).
 
 ### LD-037 Bourgain's problems on Hoelder regularity of the integrated density of states

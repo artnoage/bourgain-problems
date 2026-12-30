@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P070, P122, P151, P152, P223, P262, P301, P317, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P070, P122, P151, P152, P223, P262, P301, P317, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column) and P199 (30 December: open again, because the authors withdrew its only source, arXiv:2008.10171). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -2440,12 +2440,12 @@ problems:
   area: Partial differential equations and mathematical physics
   year: 2006
   paper: Bourgain, Ill. J. Math. 50 (2006)
-  status: SOLVED
-  status_label: 'SOLVED (claimed; the preprint was withdrawn by its authors)'
-  our_progress: ''
-  slug: ''
-  pdf: ''
-  solution: 'Claimed by H. Cong and Y. Shi, arXiv:2008.10171 (August 2020): for small hopping and small nonlinearity the second moment D(t) stays below t^κ for every κ > 0. Corrected on 30 December 2026: the authors withdrew this preprint on 6 March 2023, because the derivative estimates on its page 19 cannot be obtained without a prior estimate. This project found no other proof; W. De Roeck, L. Giacomin, A. Hannani and F. Huveneers, arXiv:2502.02344 (Nonlinearity 39 (2026)), write in the introduction that interesting bounds on the second moment remain "probably out of reach with current methods". For small nonlinearity this project proved an upper bound for all times, linear in t with a speed smaller than every power of the nonlinearity (see P189; audited, not refereed). Known are the case of a nonlinearity that decays in space (J. Bourgain and W.-M. Wang, Ann. of Math. Stud. 163 (2007), 21–42) and, claimed, a bounded second moment for long finite times if hopping and nonlinearity are small (L. Mi, Y. Sun, P. Wang and J. Zhao, arXiv:2612.26818)'
+  status: OPEN
+  status_label: 'OPEN (the claimed solution, arXiv:2008.10171, was withdrawn by its authors)'
+  our_progress: 'no answer; listed as solved until 30 December 2026, but the authors of the only source, arXiv:2008.10171, withdrew it on 6 March 2023. A bound from our work on P189 applies (passed a hostile audit, not reconstructed independently; AI-generated, not refereed, not checked by a human): for small nonlinearity the square root D(t) of the second moment grows for all times at most linearly, with a speed smaller than every power of the nonlinearity. Whether D(t) stays below every power of t, or at least D(t) = o(t) for bounded potentials, is open'
+  slug: diffusion-bound-nonlinear-anderson-model
+  pdf: problems/p199-diffusion-bound-nonlinear-anderson-model/problem.pdf
+  solution: ''
 - id: P200
   title: multilinear sums S_k(xi, A) with abs(A) > p^{1/k}
   area: Number theory

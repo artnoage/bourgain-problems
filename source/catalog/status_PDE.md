@@ -79,7 +79,7 @@ Conventions.
 | P191 | Bourgain's optimal Nekhoroshev-type stability time | PARTIALLY SOLVED | Bernier-Camps-Grebert-Wang arXiv:2310.16476; Yu-Li arXiv:2512.16299 | 2 |
 | P192 | Is the spectrum of the Chapter 15 (skew-shift) model an interval? | STILL OPEN | Kruger, MMNP 5 (2010); Damanik-Strungaru arXiv:2608.28917; K. Tao arXiv:1712.07900 | 2 |
 | P198 | Full-dimensional KAM tori for NLS | SOLVED | Cong-Wu-Wu arXiv:2106.13160; Tong-Li arXiv:2405.01864 | n/a |
-| P199 | Diffusion bound for the nonlinear Anderson model | SOLVED (claim withdrawn by its authors on 6 March 2023; see the entry) | Cong-Shi arXiv:2008.10171 (withdrawn) | n/a |
+| P199 | Diffusion bound for the nonlinear Anderson model | STILL OPEN (changed on 30 December 2026) | Cong-Shi arXiv:2008.10171 (withdrawn by its authors on 6 March 2023) | n/a |
 | P210 | BB JEMS Open Problem 2: bounded primitives in critical W^{s,p} | PARTIALLY SOLVED | Bousquet-Russ-Wang-Yung arXiv:1709.01762; Arsenio arXiv:2609.33876; Dai et al. arXiv:2608.07845 | 2 |
 | P211 | BB JEMS Open Problem 1: Lorentz L^{3/2,1} | SOLVED | Hernandez-Spector arXiv:2008.05639; Goodman-Hernandez-Spector arXiv:2606.12891 | n/a |
 | P212 | Minimal number r(n) of singular matrices (BB JEMS Open Problem 3) | STILL OPEN | deep status (targets/bb-singular/STATUS.md); Van Schaftingen JEMS 15 (2013) Section 6.3.5 | 5 |
@@ -543,10 +543,11 @@ Conventions.
   671-719 (d = 1), and on arXiv:2106.13160 (every d, unrefereed).
 - Searches done: ids1 batch (2106.13160, 2405.01864, 2610.22072 abstracts).
 
-### P199 Bourgain's diffusion-bound problem for the nonlinear Anderson model (MEM-032, LD-036, ZC-036 part) -- STATUS: SOLVED
+### P199 Bourgain's diffusion-bound problem for the nonlinear Anderson model (MEM-032, LD-036, ZC-036 part) -- STATUS: STILL OPEN (SOLVED until 30 December 2026)
 - Evidence: Cong-Shi arXiv:2008.10171: "we prove the power-law in time upper bound for the diffusion of a 1D discrete nonlinear Anderson model ... This gives a resolution to the problem of Bourgain (Illinois J. Math. 50: 183--188, 2006.) on diffusion bound for nonlinear disordered systems."
 - Update of 30 December 2026: arXiv:2008.10171 was withdrawn by its authors on 6 March 2023 ("the derivatives estimates on page 19 can not be
-  obtained without any prior estimates"). No other proof was found.
+  obtained without any prior estimates"). No other proof was found. So the status is changed from SOLVED to STILL OPEN; see the sheet
+  `problems/p199-diffusion-bound-nonlinear-anderson-model/problem.pdf`.
 - Searches done: ids1 batch (abstract); P189 queries.
 
 ### P210 Bounded primitives dX = dY in critical W^{s,p}, s ≠ 1, BB JEMS Open Problem 2 (ZC-003, LD-043) -- STATUS: PARTIALLY SOLVED
