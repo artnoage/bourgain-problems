@@ -1,0 +1,6 @@
+g_obs.py:65: ComplexWarning: Casting complex values to real discards the imaginary part
+  print('Lemma 10.1: sup s P(|G_xy|>=s)/||rho|| over random (a,b,e): %.2f (proof: 8)' % best)
+(U) max lhs/rhs 0.802   (D) 0.190  alpha=0: 0.081  (all must be <=1)
+graph: I u Y1 in one component in all cases: True
+Lemma 10.1: sup s P(|G_xy|>=s)/||rho|| over random (a,b,e): 1.86 (proof: 8)
+(10.1) 6.4e-14  10.3 2.7e-14  flux 6.3e-13

@@ -1,0 +1,5 @@
+cases 600
+identity (1), relative error to |g(v)-g_*|: 1.11e-46
+|g-g_*| = sigma d/(|q||q_*|), relative error: 1.94e-47
+max of |u_*|^2-(x-w x^2) and |u_*|^2-1/(4w) (must be <= 0): -0.0282
+max of d/(2(2 sigma+d))-|g-g_*| where |q_*|<=2 sigma (must be <= 0; -10 = no such case): -10.0
