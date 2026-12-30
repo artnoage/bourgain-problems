@@ -2430,22 +2430,22 @@ problems:
   year: 2005
   paper: Bourgain, J. Funct. Anal. 229 (2005)
   status: SOLVED
-  status_label: SOLVED
+  status_label: 'SOLVED (claimed for d >= 2)'
   our_progress: ''
   slug: ''
   pdf: ''
-  solution: Cong-Wu-Wu arXiv:2106.13160; Tong-Li arXiv:2405.01864
+  solution: 'Tori of full dimension for the NLS with a convolution potential, with actions of size exp(−r (log n)^σ), σ > 2: in dimension one H. Cong, Math. Ann. 390 (2024), 671–719; in every dimension H. Cong, X. Wu and Y. Wu, arXiv:2106.13160 (unrefereed preprint). Corrected on 30 December 2026: the second reference given here before, Z. Tong and Y. Li, arXiv:2405.01864, was withdrawn by its authors. Polynomially decaying actions are the subject of P130'
 - id: P199
   title: Diffusion bound for the nonlinear Anderson model
   area: Partial differential equations and mathematical physics
   year: 2006
   paper: Bourgain, Ill. J. Math. 50 (2006)
   status: SOLVED
-  status_label: SOLVED
+  status_label: 'SOLVED (claimed; the preprint was withdrawn by its authors)'
   our_progress: ''
   slug: ''
   pdf: ''
-  solution: Cong-Shi arXiv:2008.10171
+  solution: 'Claimed by H. Cong and Y. Shi, arXiv:2008.10171 (August 2020): for small hopping and small nonlinearity the second moment D(t) stays below t^κ for every κ > 0. Corrected on 30 December 2026: the authors withdrew this preprint on 6 March 2023, because the derivative estimates on its page 19 cannot be obtained without a prior estimate. This project found no other proof; W. De Roeck, L. Giacomin, A. Hannani and F. Huveneers, arXiv:2502.02344 (Nonlinearity 39 (2026)), write in the introduction that interesting bounds on the second moment remain "probably out of reach with current methods". Known are the case of a nonlinearity that decays in space (J. Bourgain and W.-M. Wang, Ann. of Math. Stud. 163 (2007), 21–42) and, claimed, a bounded second moment for long finite times if hopping and nonlinearity are small (L. Mi, Y. Sun, P. Wang and J. Zhao, arXiv:2612.26818)'
 - id: P200
   title: multilinear sums S_k(xi, A) with abs(A) > p^{1/k}
   area: Number theory

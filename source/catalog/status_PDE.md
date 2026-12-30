@@ -539,10 +539,14 @@ Conventions.
   - Cong-Wu-Wu arXiv:2106.13160: full-dimensional tori on T^d with I_n ~ e^{-r ln^σ\|\|n\|\|}, σ > 2: "This result confirms a conjecture by Bourgain [J. Funct. Anal. 229 (2005)...]".
   - Tong-Li arXiv:2405.01864: "we provide a positive answer to Bourgain's conjecture: full-dimensional invariant tori for 1D nonlinear Schrödinger equations do exist".
 - What remains: polynomial decay. Tong-Li arXiv:2610.22072 (2026) prove local nonpersistence for some multipliers; see P130.
+- Update of 30 December 2026: arXiv:2405.01864 (Tong-Li) was withdrawn by its authors. The solution rests on H. Cong, Math. Ann. 390 (2024),
+  671-719 (d = 1), and on arXiv:2106.13160 (every d, unrefereed).
 - Searches done: ids1 batch (2106.13160, 2405.01864, 2610.22072 abstracts).
 
 ### P199 Bourgain's diffusion-bound problem for the nonlinear Anderson model (MEM-032, LD-036, ZC-036 part) -- STATUS: SOLVED
 - Evidence: Cong-Shi arXiv:2008.10171: "we prove the power-law in time upper bound for the diffusion of a 1D discrete nonlinear Anderson model ... This gives a resolution to the problem of Bourgain (Illinois J. Math. 50: 183--188, 2006.) on diffusion bound for nonlinear disordered systems."
+- Update of 30 December 2026: arXiv:2008.10171 was withdrawn by its authors on 6 March 2023 ("the derivatives estimates on page 19 can not be
+  obtained without any prior estimates"). No other proof was found.
 - Searches done: ids1 batch (abstract); P189 queries.
 
 ### P210 Bounded primitives dX = dY in critical W^{s,p}, s ≠ 1, BB JEMS Open Problem 2 (ZC-003, LD-043) -- STATUS: PARTIALLY SOLVED
