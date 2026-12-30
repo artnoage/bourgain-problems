@@ -1,0 +1,20 @@
+mode 0 set 0 ic 0 G 2 nres 1 eps 0.20000 S 50.0  max|dJ|_1 = 0.02290 (/eps = 0.1145)  max|dJ|_2 = 0.01207  init speed dJ/ds = 0.004  massErr 1.7e-12
+mode 0 set 0 ic 0 G 2 nres 1 eps 0.10000 S 50.0  max|dJ|_1 = 0.01146 (/eps = 0.1146)  max|dJ|_2 = 0.00604  init speed dJ/ds = 0.004  massErr 6.6e-12
+mode 0 set 0 ic 0 G 2 nres 1 eps 0.05000 S 50.0  max|dJ|_1 = 0.00573 (/eps = 0.1146)  max|dJ|_2 = 0.00302  init speed dJ/ds = 0.004  massErr 2.7e-11
+mode 0 set 0 ic 0 G 2 nres 1 eps 0.02500 S 50.0  max|dJ|_1 = 0.00286 (/eps = 0.1146)  max|dJ|_2 = 0.00151  init speed dJ/ds = 0.004  massErr 1.1e-10
+mode 0 set 0 ic 0 G 2 nres 1 eps 0.01250 S 50.0  max|dJ|_1 = 0.00143 (/eps = 0.1145)  max|dJ|_2 = 0.00075  init speed dJ/ds = 0.004  massErr 4.3e-10
+mode 0 set 1 ic 0 G 3 nres 1 eps 0.20000 S 50.0  max|dJ|_1 = 0.00402 (/eps = 0.0201)  max|dJ|_2 = 0.00164  init speed dJ/ds = 0.000  massErr 7.3e-13
+mode 0 set 1 ic 0 G 3 nres 1 eps 0.10000 S 50.0  max|dJ|_1 = 0.00201 (/eps = 0.0201)  max|dJ|_2 = 0.00082  init speed dJ/ds = 0.000  massErr 2.9e-12
+mode 0 set 1 ic 0 G 3 nres 1 eps 0.05000 S 50.0  max|dJ|_1 = 0.00101 (/eps = 0.0202)  max|dJ|_2 = 0.00041  init speed dJ/ds = 0.000  massErr 1.2e-11
+mode 0 set 1 ic 0 G 3 nres 1 eps 0.02500 S 50.0  max|dJ|_1 = 0.00050 (/eps = 0.0202)  max|dJ|_2 = 0.00021  init speed dJ/ds = 0.000  massErr 4.6e-11
+mode 0 set 1 ic 0 G 3 nres 1 eps 0.01250 S 50.0  max|dJ|_1 = 0.00025 (/eps = 0.0202)  max|dJ|_2 = 0.00010  init speed dJ/ds = 0.000  massErr 1.9e-10
+--- all resonant sextuples, all actions equal (every k with sum k=0 is an exact resonance)
+mode 0 set 2 ic 0 G 3 nres 4 eps 0.20000 S 20.0  max|dJ|_1 = 0.00383 (/eps = 0.0192)  max|dJ|_2 = 0.00172  init speed dJ/ds = 0.000  massErr 1.4e-15
+mode 0 set 2 ic 0 G 3 nres 4 eps 0.10000 S 20.0  max|dJ|_1 = 0.00367 (/eps = 0.0367)  max|dJ|_2 = 0.00163  init speed dJ/ds = 0.000  massErr 4.0e-15
+mode 0 set 2 ic 0 G 3 nres 4 eps 0.05000 S 20.0  max|dJ|_1 = 0.00184 (/eps = 0.0367)  max|dJ|_2 = 0.00082  init speed dJ/ds = 0.000  massErr 7.9e-15
+mode 0 set 2 ic 0 G 3 nres 4 eps 0.02500 S 20.0  max|dJ|_1 = 0.00092 (/eps = 0.0367)  max|dJ|_2 = 0.00041  init speed dJ/ds = 0.000  massErr 1.1e-14
+--- all resonant sextuples, random data
+mode 0 set 2 ic 1 G 3 nres 4 eps 0.20000 S 20.0  max|dJ|_1 = 0.01893 (/eps = 0.0947)  max|dJ|_2 = 0.00989  init speed dJ/ds = 0.003  massErr 2.1e-12
+mode 0 set 2 ic 1 G 3 nres 4 eps 0.10000 S 20.0  max|dJ|_1 = 0.01573 (/eps = 0.1573)  max|dJ|_2 = 0.00827  init speed dJ/ds = 0.003  massErr 8.5e-12
+mode 0 set 2 ic 1 G 3 nres 4 eps 0.05000 S 20.0  max|dJ|_1 = 0.00132 (/eps = 0.0264)  max|dJ|_2 = 0.00064  init speed dJ/ds = 0.003  massErr 3.4e-11
+mode 0 set 2 ic 1 G 3 nres 4 eps 0.02500 S 20.0  max|dJ|_1 = 0.00032 (/eps = 0.0127)  max|dJ|_2 = 0.00015  init speed dJ/ds = 0.003  massErr 1.4e-10
