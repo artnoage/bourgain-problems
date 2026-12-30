@@ -76,9 +76,9 @@ Pointer in the status table: Cao-Shi-Zhang arXiv:2303.01071, 2603.07180; W. Liu 
 for analytic potentials: Holder IDS for the skew-shift; nonperturbative Holder IDS on Z$^{2}$.
 
 \section{Our progress}
-\textbf{Label: partial progress, 29 and 30~December 2026 (passed hostile audits; two auditors divided the proof of each of the two parts, and one read the supplement to Part~2).}
+\textbf{Label: partial progress, 29 and 30~December 2026 (passed hostile audits; two auditors divided the proof of each of the three parts, and one read the supplement to Part~2).}
 
-At large coupling the integrated density of states is almost H\"older continuous in the following sense: for the skew-shift with a potential on the circle (Part~1), and for the skew-shift and for quasi-periodic operators with two frequencies with many potentials on the torus \(\T^2\) (Part~2).
+At large coupling the integrated density of states is almost H\"older continuous in the following sense: for the skew-shift with a potential on the circle (Part~1), for the skew-shift and for quasi-periodic operators with two frequencies with many potentials on the torus \(\T^2\) (Part~2), and for the \(\mathbb Z^2\) model of Bourgain, Goldstein and Schlag with such potentials (Part~3).
 
 \paragraph{Part 1. Potentials of one variable}
 
@@ -102,13 +102,22 @@ where \(T\) is either the skew-shift \((x,y)\mapsto(x+y,y+\omega)\) with a Dioph
 
 \emph{Theorem 2.} (a) Let \(v\) be a trigonometric polynomial that is not constant on any segment, or \(v=\cos2\pi x+a\cos2\pi y\) with any \(a\ne0\). Then for every \(\varepsilon>0\) and all \(\lambda\ge\lambda_0(v,T,\varepsilon)\) the integrated density of states has the same modulus of continuity as in Theorem~1, at all energies. (b) Let \(v\) be a trigonometric polynomial that is not of the form \(u(ax+by)\) with integers \(a,b\). Then this holds at all energies \(\lambda e\) for which \(e\) has a distance at least \(\varrho>0\) from a finite set that depends on \(v\) only, if \(\lambda\ge\lambda_0(v,T,\varepsilon,\varrho)\). (c) For real analytic \(v\) it holds if no level curve of \(v\) contains a piece of an algebraic curve; complex branches at real points are included in this condition.
 
-The exponents known before are \(1/18\) for the skew-shift (Liu, see above) and every number below \(1/3\) for two frequencies (M.~Goldstein, W.~Schlag, Ann. of Math. 154 (2001), 155--203; read as preprint ESI~845, Proposition~10.2). They hold for all nonconstant analytic \(v\), with weaker conditions on \(\lambda\), but only for almost every frequency.
+The exponents known before are \(1/18\) for the skew-shift (Liu, see above) and every number below \(1/3\) for two frequencies (M.~Goldstein, W.~Schlag, Ann. of Math. 154 (2001), 155--203; read as preprint ESI~845, Proposition~10.2). They hold for all nonconstant analytic \(v\), with weaker conditions on \(\lambda\), for almost every frequency.
 
 \emph{Method.} The scheme of Part~1. At the first scale the curve of bad points is a level curve of \(v\). The condition on \(v\) says that it is nowhere algebraic, and for trigonometric polynomials an elementary argument reduces this to segments. For \(\cos2\pi x\pm\cos2\pi y\), which vanishes on lines, the second order of perturbation theory decides.
 
-\paragraph{What stays open} H\"older continuity for the skew-shift with analytic potentials; analytic potentials with algebraic level curves; a threshold that does not depend on \(\varepsilon\). Nothing is claimed for the \(\Z^2\) model.
+\paragraph{Part 3. The model on \(\mathbb Z^2\)} \emph{Setting.} Let \(v:\T^2\to\mathbb R\) be real analytic and not constant, let \(\omega_1\) and \(\omega_2\) be Diophantine numbers (no joint condition, \(\omega_1=\omega_2\) is allowed), and
+\[(H\psi)(n)=\sum_{|m-n|_1=1}\psi(m)+\lambda\,v(x+n_1\omega_1,\,y+n_2\omega_2)\,\psi(n)\qquad\text{on }\ell^2(\mathbb Z^2).\]
 
-{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs (\texttt{RESULT.md} for Part~1, \texttt{RESULT-2.md} with the supplement \texttt{RESULT-2S.md} for Part~2) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
+\emph{Theorem 3.} (a) Let \(v\) be a trigonometric polynomial that is not constant on any segment. Then for every \(\varepsilon>0\) and all \(\lambda\ge\lambda_0(v,\omega_1,\omega_2,\varepsilon)\) the integrated density of states has the modulus of continuity of Theorem~1, at all energies. (b) For every other trigonometric polynomial that is not of the form \(u(ax+by)\) with integers \(a,b\) this holds at the energies \(\lambda e\) for which \(e\) has a distance at least \(\varrho>0\) from a finite set that depends on \(v\) only, if \(\lambda\ge\lambda_0(v,\omega_1,\omega_2,\varepsilon,\varrho)\). (c) For real analytic \(v\) it holds under the condition of Theorem~2(c).
+
+The exponent \(1-\varepsilon\) replaces \(1/16\) (Liu, Corollary~3.22 in arXiv:2007.00578v1, for almost every \((\omega_1,\omega_2)\)). In (a) the condition on \(v\) is the one of Liu; for general analytic \(v\) ours is stronger. (For \(v=f(x)+g(y)\) the two directions separate, and H\"older continuity follows from the one-dimensional theory.)
+
+\emph{Method.} The points of an orbit near a curve now give integer points in \(\mathbb Z^4\) near a three-dimensional set. The determinant method, applied three times, puts them on three independent hypersurfaces of bounded degree, so the curve would be algebraic.
+
+\paragraph{What stays open} H\"older continuity for the skew-shift with analytic potentials, and on \(\mathbb Z^2\) for potentials that depend on both phases and do not separate; analytic potentials with algebraic level curves; a threshold that does not depend on \(\varepsilon\).
+
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs (\texttt{RESULT.md} for Part~1, \texttt{RESULT-2.md} with the supplement \texttt{RESULT-2S.md} for Part~2, \texttt{RESULT-3.md} for Part~3) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
