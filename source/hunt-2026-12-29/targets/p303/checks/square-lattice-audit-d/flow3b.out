@@ -1,0 +1,14 @@
+('DD', 'e2<0') 39002
+('DD-nu0', 'no positive point') 2
+('DD-nu0', 'positive point exists') 2
+('DH', 'e2<0') 13740
+('DH-samesign', 'no positive point') 912
+('HH-all1-nu<1', 'no positive point') 12
+('HH1', 'e2<0') 266
+('HH2', 'e2<0') 14
+fails 0 []
+12 J=[] FOLD(birth of a real pair: r 14 -> 16)(O-) nonreal 5.9e-10
+1 J=[] FOLD(birth of a real pair: r 14 -> 16)(O-) nonreal 2.9e-09
+7 J=[] WALL b2(None) nonreal 5.7e-03 -> J=[2] FOLD(birth of a real pair: r 14 -> 16)(O-) nonreal 6.7e-10
+9 J=[] FOLD(birth of a real pair: r 14 -> 16)(O-) nonreal 2.6e-10
+10 J=[] WALL b1(None) nonreal 3.6e-03 -> J=[1] FOLD(birth of a real pair: r 14 -> 16)(O-) nonreal 3.1e-10

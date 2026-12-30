@@ -1,0 +1,26 @@
+--- A_2: delta from the two critical values
+null dir. check c1 8.4e-21 c2 3.1e-21; |psi| 1.047; imaginary part of the critical values 2.2e-61; delta/h num 1.36286524917  formula 1.36286524917  rel.diff 1.4e-14
+null dir. check c1 -2.2e-20 c2 -8.6e-21; |psi| 1.278; imaginary part of the critical values 1.8e-61; delta/h num 1.22117611516  formula 1.22117611516  rel.diff 1.5e-14
+null dir. check c1 1.4e-20 c2 -8.7e-22; |psi| 1.088; imaginary part of the critical values 2.2e-61; delta/h num 0.238236728719  formula 0.238236728719  rel.diff 1.1e-13
+null dir. check c1 4.1e-20 c2 5.4e-20; |psi| 1.345; imaginary part of the critical values 2.0e-61; delta/h num 2.03950808865  formula 2.03950808865  rel.diff 5.2e-15
+null dir. check c1 4.4e-21 c2 2.8e-21; |psi| 1.739; imaginary part of the critical values 2.9e-61; delta/h num 2.57690569984  formula 2.57690569984  rel.diff 2.4e-14
+null dir. check c1 5.9e-20 c2 9.2e-22; |psi| 1.232; imaginary part of the critical values 1.9e-61; delta/h num 1.11674665591  formula 1.11674665591  rel.diff 7.4e-15
+null dir. check c1 -2.2e-20 c2 3.2e-21; |psi| 1.069; imaginary part of the critical values 2.5e-61; delta/h num 0.912242437393  formula 0.912242437393  rel.diff 2.0e-14
+null dir. check c1 5.3e-20 c2 -8.7e-21; |psi| 1.373; imaginary part of the critical values 1.3e-62; delta/h num 0.317439444324  formula 0.317439444324  rel.diff 1.5e-14
+null dir. check c1 1.2e-19 c2 1.1e-19; |psi| 1.121; imaginary part of the critical values 3.0e-61; delta/h num 2.22929715899  formula 2.22929715899  rel.diff 7.0e-15
+null dir. check c1 8.6e-22 c2 -9.2e-22; |psi| 1.763; imaginary part of the critical values 1.7e-61; delta/h num 0.290450946835  formula 0.290450946835  rel.diff 4.8e-13
+null dir. check c1 2.9e-19 c2 2.1e-19; |psi| 1.22; imaginary part of the critical values 1.1e-61; delta/h num 2.06641339521  formula 2.06641339521  rel.diff 3.7e-15
+null dir. check c1 -3.0e-20 c2 1.7e-19; |psi| 2.253; imaginary part of the critical values 2.4e-61; delta/h num 1.19400865121  formula 1.19400865121  rel.diff 7.6e-14
+--- symmetric A_3^-: (u,v) from the three critical values
+c2 -3.7e-21 c3 -1.5e-48; parities ['1.0e-52', '0.0', '1.4e-42']; |chi| 1.0; v/h num -1.251522294 formula -1.251522294; u/h num 1.1374983 formula 1.1374983; rel.diff v 1.6e-14 u 5.1e-16
+c2 -1.0e-21 c3 5.3e-46; parities ['2.5e-52', '4.2e-52', '2.0e-42']; |chi| 1.013; v/h num 0.9945362489 formula 0.9945362489; u/h num 0.87845766 formula 0.87845766; rel.diff v 1.2e-15 u 2.8e-15
+c2 -1.8e-20 c3 -1.9e-49; parities ['9.0e-62', '0.0', '2.9e-44']; |chi| 1.0; v/h num -2.862010358 formula -2.862010358; u/h num 0.34798712 formula 0.34798712; rel.diff v 8.8e-15 u 2.3e-13
+c2 -7.9e-21 c3 -6.9e-48; parities ['0.0', '0.0', '2.5e-44']; |chi| 1.04; v/h num 1.167830438 formula 1.167830438; u/h num 6.184274 formula 6.184274; rel.diff v 4.6e-14 u 2.7e-14
+c2 -1.6e-21 c3 -7.6e-48; parities ['0.0', '0.0', '2.5e-42']; |chi| 1.234; v/h num -0.5011293157 formula -0.5011293157; u/h num -1.9994033 formula -1.9994033; rel.diff v 8.2e-14 u 4.2e-15
+c2 -8.9e-21 c3 -2.1e-45; parities ['3.4e-53', '0.0', '3.7e-43']; |chi| 1.024; v/h num 1.296699745 formula 1.296699745; u/h num -1.2062093 formula -1.2062093; rel.diff v 1.7e-14 u 7.6e-15
+c2 -1.6e-19 c3 -5.6e-47; parities ['0.0', '0.0', '2.6e-43']; |chi| 1.055; v/h num 1.679273699 formula 1.679273699; u/h num 1.1658079 formula 1.1658079; rel.diff v 1.0e-14 u 2.2e-15
+c2 -5.1e-20 c3 8.8e-50; parities ['0.0', '0.0', '1.1e-43']; |chi| 1.1; v/h num 1.733101514 formula 1.733101514; u/h num -3.8399564 formula -3.8399564; rel.diff v 9.8e-15 u 1.8e-14
+c2 -6.2e-21 c3 -1.4e-45; parities ['6.6e-54', '2.6e-52', '2.1e-42']; |chi| 1.337; v/h num 0.2601670195 formula 0.2601670195; u/h num 3.6757194 formula 3.6757194; rel.diff v 4.0e-14 u 9.7e-15
+c2 -3.9e-20 c3 6.2e-45; parities ['1.4e-52', '4.7e-43', '4.6e-43']; |chi| 1.016; v/h num 0.2673105829 formula 0.2673105829; u/h num -1.4593186 formula -1.4593186; rel.diff v 4.0e-14 u 4.5e-15
+c2 -1.8e-20 c3 -4.0e-48; parities ['0.0', '0.0', '6.5e-43']; |chi| 1.003; v/h num 0.2166826332 formula 0.2166826332; u/h num 0.27206724 formula 0.27206724; rel.diff v 1.2e-14 u 8.6e-15
+c2 -3.0e-20 c3 -3.4e-45; parities ['8.5e-54', '0.0', '7.1e-43']; |chi| 1.028; v/h num 1.42099268 formula 1.42099268; u/h num 0.44064411 formula 0.44064411; rel.diff v 9.9e-15 u 1.1e-14

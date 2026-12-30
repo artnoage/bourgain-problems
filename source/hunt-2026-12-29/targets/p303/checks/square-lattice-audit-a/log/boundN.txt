@@ -1,0 +1,10 @@
+delta sign 1 : continuation against direct integration 2.4e-13  min |J_0| on the tested points 3.6617  max |J_0| 25.852
+delta sign -1 : continuation against direct integration 2.2e-13  min |J_0| on the tested points 3.5477  max |J_0| 5.2441
+trial 0 sup |N| for |e| = .5,.3,.1,.03,.01,.001: ['15.67', '1.247', '0.5768', '0.5568', '0.5526', '0.5508']  |delta_0^-1| = 0.5506
+trial 1 sup |N| for |e| = .5,.3,.1,.03,.01,.001: ['35.37', '79.97', '0.7747', '0.5465', '0.5117', '0.4985']  |delta_0^-1| = 0.4971
+trial 2 sup |N| for |e| = .5,.3,.1,.03,.01,.001: ['264.1', '1.418', '0.2119', '0.1876', '0.1862', '0.1858']  |delta_0^-1| = 0.1857
+trial 3 sup |N| for |e| = .5,.3,.1,.03,.01,.001: ['81.99', '50.75', '0.714', '0.4871', '0.4626', '0.4536']  |delta_0^-1| = 0.4527
+
+real	11m22.440s
+user	9m18.362s
+sys	0m0.631s

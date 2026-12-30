@@ -1,0 +1,12 @@
+seed 3215 T00 dist 0.0063 rate expected 0.218
+    2^17 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 8e-04, |a_n|rho^n for n = 1,4,8,12,16: 2.3e-02 6.4e-05 7.4e-08 1.1e-10 2.3e-13
+    2^19 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 5e-12, |a_n|rho^n for n = 1,4,8,12,16: 2.3e-02 6.4e-05 7.4e-08 1.1e-10 1.9e-13
+seed 3812 x1 dist 0.0058 rate expected 0.218
+    2^17 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 1e-04, |a_n|rho^n for n = 1,4,8,12,16: 3.4e-02 9.8e-05 1.1e-07 1.7e-10 2.9e-13
+    2^19 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 4e-14, |a_n|rho^n for n = 1,4,8,12,16: 3.4e-02 9.8e-05 1.1e-07 1.7e-10 3.0e-13
+seed 3812 T00 dist 0.0063 rate expected 0.218
+    2^17 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 6e-05, |a_n|rho^n for n = 1,4,8,12,16: 3.3e-02 9.5e-05 1.1e-07 1.7e-10 2.9e-13
+    2^19 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 5e-14, |a_n|rho^n for n = 1,4,8,12,16: 3.3e-02 9.5e-05 1.1e-07 1.7e-10 2.9e-13
+seed 3635 T00 dist 0.0140 rate expected 0.219
+    2^17 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 2e-06, |a_n|rho^n for n = 1,4,8,12,16: 1.2e-02 2.8e-05 3.3e-08 5.1e-11 8.7e-14
+    2^19 points: rate found 0.191, |M_n-M_{n/4}| on the whole contour <= 2e-14, |a_n|rho^n for n = 1,4,8,12,16: 1.2e-02 2.8e-05 3.3e-08 5.1e-11 8.7e-14

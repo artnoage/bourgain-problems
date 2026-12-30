@@ -1,0 +1,25 @@
+transitions (type, sign of xy) -letter-> :
+   (('D', False), 'e') -> {'FORBIDDEN'}
+   (('D', False), 's') -> {('O', False)}
+   (('D', True), 'e') -> {('O', True)}
+   (('D', True), 's') -> {'FORBIDDEN'}
+   (('G', None), 'e') -> {('O', False)}
+   (('G', None), 's') -> {'FORBIDDEN'}
+   (('N', None), 'e') -> {'FORBIDDEN'}
+   (('N', None), 's') -> {('O', True)}
+   (('O', False), 'e') -> {('D', False)}
+   (('O', False), 's') -> {('N', None)}
+   (('O', True), 'e') -> {('G', None)}
+   (('O', True), 's') -> {('D', True)}
+trace formula: cases 2520 bad 0 largest trace -14
+T_{2d-v} T_v T_d^2 = ((-1, 2), (0, -1))  -T_d^-2 = ((-1.0, 2.0), (-0.0, -1.0)) trace -2
+c_G delta_0 = (-1, 0)  Mon = c_G c_N = ((-1, 4), (0, -1)) trace -2
+i_q = 1 Mon = ((-1, 2), (0, -1)) trace -2 number of real letters 4
+i_q = 2 Mon = ((-1, 0), (0, -1)) trace -2 number of real letters 6
+i_q = 3 Mon = ((-1, -2), (0, -1)) trace -2 number of real letters 8
+i_q = 4 Mon = ((-1, -4), (0, -1)) trace -2 number of real letters 10
+i_q = 5 Mon = ((-1, -6), (0, -1)) trace -2 number of real letters 12
+
+real	0m0.532s
+user	0m0.325s
+sys	0m0.008s

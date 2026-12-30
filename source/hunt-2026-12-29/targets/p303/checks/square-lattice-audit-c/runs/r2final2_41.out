@@ -1,0 +1,2 @@
+double precision gave wrong r: 8 -> 10
+coins 350 by r {14: 23, 16: 11, 8: 172, 12: 53, 10: 90} | graph test ok 350 | integers found: double precision 344 (max residual 5.9e-07) , 50 digits 5 (max residual 3.7e-09) | wrong r in double precision 1 | failures 0 | next residual: min 1.4e-04 median 6.6e-01

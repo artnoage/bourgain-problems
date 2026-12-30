@@ -1,0 +1,9 @@
+fail W
+['G', 'G'] non non r after = [ 1. -2.], v after = [0. 1.] (r,v) before, err 8.3e-12; delta_0 before [ 0. -1.] after [ 0. -1.]
+['G', 'G'] non non r after = [1. 2.], v after = [0. 1.] (r,v) before, err 0.0e+00; delta_0 before [ 0. -1.] after [ 0. -1.]
+['G', 'G'] non non r after = [1. 2.], v after = [0. 1.] (r,v) before, err 2.8e-12; delta_0 before [ 0. -1.] after [ 0. -1.]
+['G', 'G'] non non r after = [ 1. -2.], v after = [0. 1.] (r,v) before, err 0.0e+00; delta_0 before [ 0. -1.] after [ 0. -1.]
+['N', 'N'] non real r after = [1. 0.], v after = [-2.  1.] (r,v) before, err 1.7e-33; delta_0 before [-1.  0.] after [-1.  0.]
+['N', 'N'] non real r after = [1. 0.], v after = [-2.  1.] (r,v) before, err 2.3e-33; delta_0 before [-1.  0.] after [-1.  0.]
+fail W
+(types, factors, |r after|, |v after|): {(('G', 'G'), 'non/non', (1, 2), (0, 1)): 11, (('N', 'N'), 'non/real', (1, 0), (2, 1)): 5} tried 40

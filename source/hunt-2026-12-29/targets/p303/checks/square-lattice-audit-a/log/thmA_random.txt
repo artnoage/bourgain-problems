@@ -1,0 +1,10 @@
+r = 8  coins: 308  smallest gap 0.00326, median 0.0437  largest |R_N-R_{N/2}| 0.0025  closest non-real level to the circle 4.2e-06
+r = 10  coins: 143  smallest gap 0.00639, median 0.0514  largest |R_N-R_{N/2}| 0.0009  closest non-real level to the circle 1.6e-06
+r = 12  coins: 103  smallest gap 0.00549, median 0.0372  largest |R_N-R_{N/2}| 0.0004  closest non-real level to the circle 4.4e-05
+r = 14  coins: 23  smallest gap 0.0105, median 0.0365  largest |R_N-R_{N/2}| 0.00019  closest non-real level to the circle 0.00011
+r = 16  coins: 23  smallest gap 0.0121, median 0.0264  largest |R_N-R_{N/2}| 0.00021  closest non-real level to the circle 9
+  small gap: seed 1103 r = 8 gap 0.00326 error estimate 4.3e-05 eigenvalues [0.4217  0.47795 0.4812  0.5669 ]
+  small gap: seed 1091 r = 8 gap 0.00327 error estimate 9.8e-05 eigenvalues [0.18751 0.23632 0.37395 0.37721]
+  small gap: seed 1141 r = 8 gap 0.00384 error estimate 5.1e-05 eigenvalues [0.51675 0.52059 0.53658 0.56303]
+  small gap: seed 1465 r = 8 gap 0.00529 error estimate 4.9e-05 eigenvalues [0.45012 0.46981 0.65067 0.65596]
+  small gap: seed 1594 r = 12 gap 0.00549 error estimate 7.4e-05 eigenvalues [0.16513 0.17062 0.264   0.30339]

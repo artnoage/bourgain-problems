@@ -1,0 +1,9 @@
+T coins 300 {'double': 30, 'skip': 262, '50 digits': 4, 'BAD': 4} r: {8: 38} max residual {'double': '5.2e-07', '50 digits': '1.1e-06', 'BAD': '3.0e-01'} min (x_-,h_j) 0.2153
+O coins 300 {'double': 285, '50 digits': 8, 'skip': 7} r: {8: 235, 12: 44, 16: 14} max residual {'double': '7.9e-07', '50 digits': '1.4e-09'} min (x_-,h_j) 0.1997
+PT coins 300 {'50 digits': 39, 'skip': 175, 'double': 64, 'wrong r': 21, 'BAD': 1} r: {8: 87, 10: 4, 12: 11, 14: 2} max residual {'50 digits': '4.9e-09', 'double': '8.3e-07', 'BAD': '1.5e-01'} min (x_-,h_j) 0.1692
+P coins 300 {'double': 81, 'skip': 191, '50 digits': 21, 'wrong r': 6, 'BAD': 1} r: {8: 90, 10: 5, 12: 7, 16: 1} max residual {'double': '8.6e-07', '50 digits': '6.6e-09', 'BAD': '1.6e-01'} min (x_-,h_j) 0.1849
+Q coins 300 {'skip': 299, 'double': 1} r: {12: 1} max residual {'double': '1.1e-11'} min (x_-,h_j) 0.3684
+
+real	42m50.860s
+user	20m44.076s
+sys	8m2.616s

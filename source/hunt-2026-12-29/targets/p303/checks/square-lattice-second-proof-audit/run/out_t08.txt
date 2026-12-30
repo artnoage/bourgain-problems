@@ -1,0 +1,5 @@
+quadrant 1 N -> G cycles [(0, 1), (2, -1)] x, 2d-x: True letters only ((-1, 4), (0, -1)) Mon ((-1, 2), (0, -1)) = product of twists True = -T^-2 True <a,-Mon a> {(1, 0): 0, (0, 1): 2, (1, 1): 2, (2, -3): 18}
+quadrant 2 G -> N cycles [(2, -1), (4, -1)] x, 2d-x: True letters only ((-1, 4), (0, -1)) Mon ((-1, 2), (0, -1)) = product of twists True = -T^-2 True <a,-Mon a> {(1, 0): 0, (0, 1): 2, (1, 1): 2, (2, -3): 18}
+quadrant 3 N -> G cycles [(4, -1), (-6, 1)] x, 2d-x: True letters only ((-1, 4), (0, -1)) Mon ((-1, 2), (0, -1)) = product of twists True = -T^-2 True <a,-Mon a> {(1, 0): 0, (0, 1): 2, (1, 1): 2, (2, -3): 18}
+quadrant 4 G -> N cycles [(6, -1), (8, -1)] x, 2d-x: True letters only ((-1, 4), (0, -1)) Mon ((-1, 2), (0, -1)) = product of twists True = -T^-2 True <a,-Mon a> {(1, 0): 0, (0, 1): 2, (1, 1): 2, (2, -3): 18}
+back at the start (up to T^N): True ((1, 16), (0, -1))

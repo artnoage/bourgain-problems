@@ -1,0 +1,19 @@
+('DD', 'e2<0') 39002
+('DD-nu0', 'no positive point') 2
+('DD-nu0', 'positive point exists') 2
+('DH', 'e2<0') 13740
+('DH-samesign', 'no positive point') 912
+('HH-all1-nu<1', 'no positive point') 12
+('HH1', 'e2<0') 266
+('HH2', 'e2<0') 14
+fails 0 []
+pair: |log|w|| in/out 0.003293563249453157 -0.00807508862782897 phase in O+ dist to letters [0.0079 1.6525] phase out O+ [0.0223 1.6353]
+ssseeeesssseee O+ closures 1e-09 9e-10 ['A1', 'B1', 'C1', 'G1', 'A2', 'B2', 'G2'] before [-1  0  1  0 -1  0  0] 6e-11 after [-1  0  1  0 -1  1  0] 7e-11 | values before/after [ 1.902  0.314  2.557 14.61   0.865  3.195 13.422] [ 1.631  0.292  2.825 14.608  0.757  3.062 13.469]
+pair: |log|w|| in/out 0.0034330497337562082 -0.004565978078640879 phase in N dist to letters [0.3171 1.2546] phase out N [0.317  1.2541]
+eesssseeesssee N closures 9e-10 9e-10 ['a1', 'b1', 'c1', 'h1', 'b2', 'c2', 'h2'] before [-1  1 -1  0 -1  1  0] 2e-10 after [-1  1 -1  0  0  1  0] 2e-10 | values before/after [ 0.804  6.711  0.83  13.677 10.52   1.61   9.868] [ 0.771  6.734  0.815 13.677 10.511  1.618  9.868]
+pair: |log|w|| in/out 0.0013721884711482147 -0.006616730314056183 phase in N dist to letters [0.3551 0.0058] phase out N [0.3469 0.0043]
+eesssseeeessse N closures 2e-09 2e-09 ['a1', 'b1', 'c1', 'h1', 'a2', 'b2', 'h2'] before [ 1  0 -1  0 -1  1  0] 1e-10 after [ 1  0 -1  0 -1  0  0] 9e-11 | values before/after [ 1.848  0.937  0.056 16.015  1.755  3.229 13.779] [ 1.81   0.926  0.097 16.026  1.892  3.087 13.783]
+pair: |log|w|| in/out 0.003883516515851641 -0.004121442341627236 phase in N dist to letters [0.0079 0.9281] phase out N [0.0079 0.9319]
+essseeeessssee N closures 2e-09 2e-09 ['b1', 'c1', 'h1', 'a2', 'b2', 'c2', 'h2'] before [ 0  1  0 -1  1 -1  0] 2e-10 after [-1  1  0 -1  1 -1  0] 3e-10 | values before/after [ 5.253  3.747 10.985  0.865  0.261  2.81  16.048] [ 5.274  3.697 10.985  0.917  0.214  2.856 16.046]
+pair: |log|w|| in/out 0.0029545280899791367 -0.005045748230467351 phase in N dist to letters [0.0546 1.7439] phase out N [0.0545 1.7454]
+eeesssseeessse N closures 2e-09 2e-09 ['a1', 'b1', 'c1', 'h1', 'b2', 'c2', 'h2'] before [ 1  0 -1  0  0 -1  0] 3e-10 after [ 1  0 -1  0  1 -1  0] 3e-10 | values before/after [ 2.022  1.179  0.825 19.047 11.27   1.231  9.747] [ 2.056  1.19   0.79  19.037 11.269  1.207  9.747]

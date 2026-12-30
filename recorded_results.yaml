@@ -195,10 +195,6 @@ P025:
   date: '2026-12-15 07:25'
   title: A set Lambda for which C_Lambda(T) fails the Dunford-Pettis property
   keywords: [Banach spaces, Dunford-Pettis property, translation-invariant subspaces, lacunary sets, complemented subspaces, spherical coordinates, Lean formalization]
-P303:
-  date: '2026-12-15 07:25'
-  title: Eigenvalue doubling of the site return operator for two-dimensional quantum walks
-  keywords: [quantum walks, quantum recurrence, monitored returns, site return operator, simple spectrum, Green functions, computer-assisted proof, Lean formalization]
 P367:
   date: '2026-12-15 07:25'
   title: Sidon subsystems of size (1-eps)n in bounded subgaussian orthonormal systems (Bourgain-Lewko Problem 10.1)
@@ -443,3 +439,7 @@ P035:
   date: '2026-12-30 11:26'
   title: 'The Dunford-Pettis property of the biduals for functions with one derivative and Hölder conditions in the other directions'
   keywords: [Dunford-Pettis property, biduals, Lipschitz functions, Hölder conditions, Lipschitz-free spaces, ultrametric spaces, Cantor sets, dyadic scales, cotype 2, martingales]
+P303:
+  date: '2026-12-30 11:31'
+  title: 'Almost no coin gives a repeated eigenvalue of the site return operator, on both lattices'
+  keywords: [quantum walks, quantum recurrence, monitored returns, site return operator, simple spectrum, coined walks on lattices, K3 surfaces, hyperbolic geometry, Picard-Lefschetz formula, computer-assisted proof, Lean formalization]

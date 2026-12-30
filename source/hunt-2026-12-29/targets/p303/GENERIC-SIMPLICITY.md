@@ -21,7 +21,7 @@ is not identically zero on any connected component of U(3) \ Sigma.
 component of G either Delta = 0 identically or Delta /= 0 almost everywhere. If the closure of a component contains a coin C' such
 that R(C') is simple and almost every zeta on the circle is a regular level of C' (Section 2), then the second case holds.
 
-For the square lattice this leaves open whether some component has Delta = 0; see Section 8.
+For the square lattice this leaves open whether some component has Delta = 0; see Section 8. (Settled in the meantime: no component has Delta = 0, see `SQUARE-LATTICE.md`. Added on 30 December 2026.)
 
 ## 2. Generating functions, regular levels, continuity
 
@@ -352,6 +352,8 @@ and compares 4 with a direct propagation.
 
 ## 8. Square lattice: what is proved, and where the proof stops
 
+(State of 29 December 2026. `SQUARE-LATTICE.md` proves the statement that is missing in 8.3. Added on 30 December 2026.)
+
 **8.1.** [E, Theorem 1] gives a coin C_sq in U(4) for which R has four different eigenvalues with gaps > 3/100, and [E, end of Section 7] shows
 that only finitely many levels of C_sq are critical. With Theorem 2: *R(C) is simple for almost every C in every component of G whose closure
 contains C_sq.* This uses [E, Theorem 1], which I have read but not re-computed; Theorem 1 above does not use [E].
@@ -375,7 +377,7 @@ of U(4) in the audit (sums over 200 steps); this is not a proof.
 Settled: on the oriented triangular lattice (the "hexagonal" lattice of [BGVW]) R(C) has simple spectrum for Haar-almost every C in U(3). So the doubled
 eigenvalues in the two hexagonal rows of the table are exceptional; they come from a symmetry or a conserved quantity (Section 7) that almost no coin has.
 Not settled:
-- the same statement for U(4) on the square lattice (8.3), although it holds on some components of G and for all large finite times;
+- the same statement for U(4) on the square lattice (8.3), although it holds on some components of G and for all large finite times (settled in `SQUARE-LATTICE.md`; added on 30 December 2026);
 - which coins are exceptional. Theorem 1 gives no information on a given coin, nor on coins in Sigma (for instance J = 0, which contains all real
   symmetric coins), and no lower bound for the gaps;
 - other lattices and other walk classes. For two-state walks with constant coin and steps +1, -1 on the line the statement is false: there R is a multiple

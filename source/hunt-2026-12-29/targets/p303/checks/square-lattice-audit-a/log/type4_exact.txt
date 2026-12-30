@@ -1,0 +1,14 @@
+C unitary exactly: True  C phi = phi: True
+bidegree 2 2 degree in w 2
+elimination of X : deg I, J = 8 12 ; Disc: lowest exponent 4 degree 20
+elimination of Y : deg I, J = 8 12 ; Disc: lowest exponent 4 degree 20
+Disc_X = Disc_Y exactly: True
+divisible by w^4(w-1)^4: True  residual degree 12 ; value at 0, 1 /= 0: True True
+gcd(D,D') has degree 0
+disc(D) /= 0: True ; |disc| ~ 12243595.
+denominators of the entries of C: {13: 1, 34301: 1, 477077: 1}
+reduction modulo 1000033 : degree 12 , gcd with derivative of degree 0 ; disc(D) mod P /= 0: True
+
+real	0m2.279s
+user	0m1.834s
+sys	0m0.083s

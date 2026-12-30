@@ -1,0 +1,14 @@
+('DD', 'e2<0') 39002
+('DD-nu0', 'no positive point') 2
+('DD-nu0', 'positive point exists') 2
+('DH', 'e2<0') 13740
+('DH-samesign', 'no positive point') 912
+('HH-all1-nu<1', 'no positive point') 12
+('HH1', 'e2<0') 266
+('HH2', 'e2<0') 14
+fails 0 []
+{'seed': 18, 'kind': 'DD-nu0 neg', 'end': 'FOLD', 'tau': 0.0279, 'V0': 539.0, 'Vmax': 549.0, 'gaps': {'ee_O': 0.42, 'se': 9.5e-07, 'ss_O': 0.35, 'ss_N': 0.35, 'ee_G': 0.63}, 'minval': 0.0723, 'steps': 6, 'time': 39.1}
+{'seed': 20, 'kind': 'DD-nu0 neg', 'end': 'FOLD', 'tau': 0.101, 'V0': 495.0, 'Vmax': 528.0, 'gaps': {'ee_O': 0.15, 'se': 3.8e-07, 'ss_O': 0.03, 'ss_N': 0.072, 'ee_G': 0.3}, 'minval': 0.0067, 'steps': 8, 'time': 59.9}
+{'seed': 13, 'kind': 'DH', 'end': 'FOLD', 'tau': 0.27, 'V0': 459.0, 'Vmax': 566.0, 'gaps': {'ee_G': 0.011, 'ee_O': 0.013, 'se': 7.7e-07, 'ss_O': 0.057, 'ss_N': 0.16}, 'minval': 0.0105, 'steps': 13, 'time': 83.1}
+{'seed': 6, 'kind': 'HH1', 'end': 'FOLD', 'tau': 0.166, 'V0': 500.0, 'Vmax': 577.0, 'gaps': {'ee_O': 0.24, 'se': 1.2e-08, 'ss_O': 0.012, 'ss_N': 0.79, 'ee_G': 0.092}, 'minval': 0.0028, 'steps': 12, 'time': 107.0}
+{'seed': 16, 'kind': 'DH', 'end': 'FOLD', 'tau': 0.391, 'V0': 422.0, 'Vmax': 541.0, 'gaps': {'ee_O': 0.002, 'se': 8.2e-08, 'ss_O': 0.0063, 'ss_N': 0.24, 'ee_G': 0.19}, 'minval': 0.0014, 'steps': 14, 'time': 118.0}

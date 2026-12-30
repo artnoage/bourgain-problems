@@ -1,0 +1,13 @@
+type G r 8 fam 2 |w_p|-1 -2.2e-03: d(omega^2) 1.7e-12 pred 9.9e-12 err(I) 6.1e-12 sign (1, 6) || |w_p|-1 -2.2e-03: d(omega^2) 3.4e-14 pred 2.6e-13 err(I) 2.2e-13 sign (1, 6)
+type N r 8 fam 2 |w_p|-1 -1.9e-04: d(omega^2) 3.7e-13 pred 5.2e-12 err(I) 2.4e-12 sign (1, 6) || |w_p|-1 -2.4e-04: d(omega^2) 9.0e-14 pred 1.2e-11 err(I) 1.3e-12 sign (1, 6)
+type N r 8 fam 2 |w_p|-1 -6.3e-04: d(omega^2) 9.4e-15 pred 3.4e-14 err(I) 6.9e-16 sign (1, 6) || |w_p|-1 -6.5e-04: d(omega^2) 9.3e-15 pred 2.3e-14 err(I) 1.1e-15 sign (1, 6)
+type G r 10 fam 1 |w_p|-1 -2.2e-05: d(omega^2) 5.0e-15 pred 6.5e-15 err(I) 1.6e-15 sign (1, 6) || |w_p|-1 -2.2e-05: d(omega^2) 1.3e-15 pred 4.2e-15 err(I) 9.5e-16 sign (1, 6)
+type G r 8 fam 1 |w_p|-1 -6.9e-04: d(omega^2) 1.0e-15 pred 4.3e-15 err(I) 1.8e-15 sign (1, 6) || |w_p|-1 -6.9e-04: d(omega^2) 8.0e-16 pred 8.2e-15 err(I) 8.9e-16 sign (1, 6)
+type G r 10 fam 2 |w_p|-1 -6.4e-04: d(omega^2) 6.3e-15 pred 3.5e-14 err(I) 1.8e-15 sign (1, 6) || |w_p|-1 -6.4e-04: d(omega^2) 3.7e-15 pred 1.6e-14 err(I) 1.4e-15 sign (1, 6)
+type G r 10 fam 2 |w_p|-1 -6.3e-04: d(omega^2) 2.6e-14 pred 1.4e-13 err(I) 2.2e-15 sign (1, 6) || |w_p|-1 -6.4e-04: d(omega^2) 5.4e-15 pred 9.0e-15 err(I) 5.3e-15 sign (1, 6)
+type N r 10 fam 2 |w_p|-1 -5.6e-03: d(omega^2) 2.2e-14 pred 1.5e-13 err(I) 1.5e-15 sign (1, 6) || |w_p|-1 -5.1e-03: d(omega^2) 1.4e-14 pred 8.4e-14 err(I) 1.1e-15 sign (1, 6)
+type N r 12 fam 2 |w_p|-1 -3.7e-04: d(omega^2) 3.9e-15 pred 2.0e-14 err(I) 8.9e-16 sign (1, 6) || |w_p|-1 -3.7e-04: d(omega^2) 3.6e-15 pred 1.6e-14 err(I) 1.6e-15 sign (1, 6)
+type N r 10 fam 2 |w_p|-1 -1.0e-03: d(omega^2) 2.5e-14 pred 3.1e-14 err(I) 4.1e-15 sign (1, 6) || |w_p|-1 -1.1e-03: d(omega^2) 1.6e-13 pred 1.2e-13 err(I) 6.8e-15 sign (1, 6)
+type N r 10 fam 1 |w_p|-1 -6.9e-04: d(omega^2) 1.5e-16 pred 8.1e-14 err(I) 3.8e-15 sign (1, 6) || ValueError('no agreement [np.complex128(1.8674902511220126+1.3911837878768398j), np.comple
+type G r 10 fam 1 |w_p|-1 -1.8e-04: d(omega^2) 4.3e-14 pred 4.6e-14 err(I) 5.4e-14 sign (1, 6) || |w_p|-1 -1.8e-04: d(omega^2) 5.5e-14 pred 1.5e-13 err(I) 4.8e-14 sign (1, 6)
+{('G', 8): 2, ('N', 8): 2, ('G', 10): 4, ('N', 10): 3, ('N', 12): 1}

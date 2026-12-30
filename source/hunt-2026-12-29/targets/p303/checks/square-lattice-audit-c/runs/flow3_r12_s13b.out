@@ -1,0 +1,4 @@
+coin 13 2 r 12 35s
+    J=() mu=(0, 0) m=(-1, 1, -1, -1) nu=0 EERR flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.013 (2 steps) crossings [] min flat 0.0004 dist of pairs in N_J 9 M1,M2 0.132 0.084
+    J=(2,) mu=(0, 0) m=(-1, 1, -1, -1) nu=0 EERR flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.167)] -> b1 at rho+0.227 (5 steps) crossings [] min flat 0.0004 dist of pairs in N_J 9 M1,M2 0.164 0.129
+    J=(1, 2) mu=(0, 0) m=(-1, 1, -1, -1) nu=0 EERR flow neg dimW0=2 dimV=4 h_j^2 on V_J [np.float64(0.0), np.float64(0.167)] -> FOLD at rho+0.097 (5 steps) crossings [] min flat 0.0011 dist of pairs in N_J 9 M1,M2 0.144 0.112 closest [(0.0, 'es', 0.004), (0.004793, 'ss', 1.999)] pairs [('7.8e-02', 'O/D'), ('2.4e-01', 'O/D')] b (0.0026,0.0014)

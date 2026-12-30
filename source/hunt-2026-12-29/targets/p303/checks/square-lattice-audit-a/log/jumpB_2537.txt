@@ -1,0 +1,31 @@
+Taylor coefficients of Y(h): sizes ['1.892e-71', '6.249e-69', '6.033e-58', '0.02972', '3.058', '88.99', '430.8']
+inner nodes 2124 512
+KL 6 side 1 k 0 |fit| 1.9534062e-60 |pred| 1.1354804e-70 |fit-pred|/|pred|    in units of the size at emax: 1.95e-60
+KL 6 side 1 k 1 |fit| 9.3204149e-47 |pred| 3.7491456e-68 |fit-pred|/|pred|    in units of the size at emax: 1.82e-52
+KL 6 side 1 k 2 |fit| 1.6717011e-35 |pred| 3.619767e-57 |fit-pred|/|pred|    in units of the size at emax: 6.36e-47
+KL 6 side 1 k 3 |fit| 0.1783109 |pred| 0.1783109 |fit-pred|/|pred| 7.904e-25   in units of the size at emax: 1.32e-18
+KL 6 side 1 k 4 |fit| 18.348863 |pred| 18.348863 |fit-pred|/|pred| 6.132e-18   in units of the size at emax: 2.65e-22
+KL 6 side 1 k 5 |fit| 533.95566 |pred| 533.95566 |fit-pred|/|pred| 2.119e-11   in units of the size at emax: 1.51e-26
+KL 6 side -1 k 0 |fit| 1.9140641e-60 |pred| 1.1354804e-70 |fit-pred|/|pred|    in units of the size at emax: 1.91e-60
+KL 6 side -1 k 1 |fit| 9.1500111e-47 |pred| 3.7491456e-68 |fit-pred|/|pred|    in units of the size at emax: 1.78e-52
+KL 6 side -1 k 2 |fit| 1.6447367e-35 |pred| 3.619767e-57 |fit-pred|/|pred|    in units of the size at emax: 6.25e-47
+KL 6 side -1 k 3 |fit| 0.1783109 |pred| 0.1783109 |fit-pred|/|pred| 7.796e-25   in units of the size at emax: 1.32e-18
+KL 6 side -1 k 4 |fit| 18.348863 |pred| 18.348863 |fit-pred|/|pred| 6.065e-18   in units of the size at emax: 2.65e-22
+KL 6 side -1 k 5 |fit| 533.95566 |pred| 533.95566 |fit-pred|/|pred| 2.102e-11   in units of the size at emax: 1.51e-26
+KL 8 side 1 k 0 |fit| 1.1769932e-62 |pred| 1.1354804e-70 |fit-pred|/|pred|    in units of the size at emax: 1.18e-62
+KL 8 side 1 k 1 |fit| 6.0898288e-49 |pred| 3.7491456e-68 |fit-pred|/|pred|    in units of the size at emax: 1.19e-54
+KL 8 side 1 k 2 |fit| 1.1707971e-37 |pred| 3.619767e-57 |fit-pred|/|pred|    in units of the size at emax: 4.45e-49
+KL 8 side 1 k 3 |fit| 0.1783109 |pred| 0.1783109 |fit-pred|/|pred| 5.922e-27   in units of the size at emax: 1.32e-18
+KL 8 side 1 k 4 |fit| 18.348863 |pred| 18.348863 |fit-pred|/|pred| 4.967e-20   in units of the size at emax: 2.65e-22
+KL 8 side 1 k 5 |fit| 533.95566 |pred| 533.95566 |fit-pred|/|pred| 1.915e-13   in units of the size at emax: 1.51e-26
+KL 8 side -1 k 0 |fit| 1.1769923e-62 |pred| 1.1354804e-70 |fit-pred|/|pred|    in units of the size at emax: 1.18e-62
+KL 8 side -1 k 1 |fit| 6.0898259e-49 |pred| 3.7491456e-68 |fit-pred|/|pred|    in units of the size at emax: 1.19e-54
+KL 8 side -1 k 2 |fit| 1.1707968e-37 |pred| 3.619767e-57 |fit-pred|/|pred|    in units of the size at emax: 4.45e-49
+KL 8 side -1 k 3 |fit| 0.1783109 |pred| 0.1783109 |fit-pred|/|pred| 5.922e-27   in units of the size at emax: 1.32e-18
+KL 8 side -1 k 4 |fit| 18.348863 |pred| 18.348863 |fit-pred|/|pred| 4.967e-20   in units of the size at emax: 2.65e-22
+KL 8 side -1 k 5 |fit| 533.95566 |pred| 533.95566 |fit-pred|/|pred| 1.915e-13   in units of the size at emax: 1.51e-26
+
+real	15m11.484s
+user	16m33.341s
+sys	0m1.426s
+done

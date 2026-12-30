@@ -1,0 +1,28 @@
+coin 13 1 r 12 237s
+    J=() mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RERE flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.067 (4 steps) crossings [] min flat 0.0180 dist of pairs in N_J 9 M1,M2 0.143 0.147
+    J=(2,) mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RERE flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.0)] -> b1 at rho+0.182 (6 steps) crossings [] min flat 0.0197 dist of pairs in N_J 9 M1,M2 0.116 0.116
+    J=(1, 2) mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RERE flow neg dimW0=2 dimV=4 h_j^2 on V_J [np.float64(0.167), np.float64(0.0)] -> FOLD(pair) at rho+0.155 (7 steps) crossings [] min flat 0.0313 dist of pairs in N_J 9 M1,M2 0.119 0.137 closest [(0.000496, 'ss', 1.924), (0.008074, 'ss', 0.549)] pairs [('5.0e-01', 'G2'), ('1.3e-08', 'O/D')] b (0.0002,0.0013)
+coin 13 2 r 12 115s
+    J=() mu=(0, 0) m=(-1, 1, -1, -1) nu=0 EERR flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.015 (1 steps) crossings [] min flat 0.0004 dist of pairs in N_J 9 M1,M2 0.132 0.085
+    J=(2,) mu=(0, 0) m=(-1, 1, -1, -1) nu=0 EERR flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.167)] -> STOP at rho+0.017 (6 steps) crossings [] min flat 0.0004 dist of pairs in N_J 9 M1,M2 0.136 0.089 closest [(1.2e-05, 'ss', 1.998), (0.001061, 'ss', 1.997)] pairs [('4.0e-01', 'O/D'), ('2.5e-01', 'O/D')] b (0.2357,0.0000)
+coin 13 3 r 12 189s
+    J=() mu=(0, 1) m=(-1, 1, 0, 0) nu=0 REER flow lor dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.023 (3 steps) crossings [] min flat 0.0474 dist of pairs in N_J 9 M1,M2 0.325 0.092
+    J=(2,) mu=(0, 1) m=(-1, 1, 0, 0) nu=0 REER flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.167)] -> FOLD at rho+0.101 (8 steps) crossings [] min flat 0.0505 dist of pairs in N_J 9 M1,M2 0.347 0.095 closest [(3e-06, 'se', 0.051), (0.004457, 'ss', 1.801)] pairs [('7.4e-02', 'O/D'), ('6.8e-01', 'O/D')] b (0.0662,0.0012)
+coin 13 4 r 12 168s
+    J=() mu=(0, 0) m=(-1, 1, -1, 1) nu=0 ERRE flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.007 (1 steps) crossings [] min flat 0.1231 dist of pairs in N_J 9 M1,M2 0.080 0.370
+    J=(2,) mu=(0, 0) m=(-1, 1, -1, 1) nu=0 ERRE flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.0)] -> FOLD at rho+0.045 (5 steps) crossings [] min flat 0.1294 dist of pairs in N_J 9 M1,M2 0.080 0.392 closest [(0.0, 'es', 0.004), (0.012755, 'ss', 0.486)] pairs [('3.5e-04', 'G2'), ('2.5e-02', 'O/D')] b (0.1999,0.0020)
+coin 13 5 r 12 247s
+    J=() mu=(0, 0) m=(-1, 1, 1, -1) nu=0 RREE flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b2 at rho+0.030 (1 steps) crossings [] min flat 0.0541 dist of pairs in N_J 9 M1,M2 0.508 0.078
+    J=(2,) mu=(0, 0) m=(-1, 1, 1, -1) nu=0 RREE flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.0)] -> b1 at rho+0.071 (4 steps) crossings [] min flat 0.0565 dist of pairs in N_J 9 M1,M2 0.516 0.075
+    J=(1, 2) mu=(0, 0) m=(-1, 1, 1, -1) nu=0 RREE flow neg dimW0=2 dimV=4 h_j^2 on V_J [np.float64(0.0), np.float64(0.0)] -> FOLD at rho+0.141 (8 steps) crossings [] min flat 0.0709 dist of pairs in N_J 9 M1,M2 0.480 0.085 closest [(0.0, 'se', 0.026), (0.002273, 'ss', 0.932)] pairs [('1.5e-01', 'O/D'), ('7.4e-01', 'O/D')] b (0.0008,0.0028)
+coin 13 6 r 12 98s
+    J=() mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RREE flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b1 at rho+0.116 (3 steps) crossings [] min flat 0.0240 dist of pairs in N_J 9 M1,M2 0.284 0.208
+    J=(1,) mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RREE flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.167)] -> b2 at rho+0.061 (4 steps) crossings [] min flat 0.0275 dist of pairs in N_J 9 M1,M2 0.289 0.220
+    J=(1, 2) mu=(0, 0) m=(-1, -1, -1, 1) nu=0 RREE flow neg dimW0=2 dimV=4 h_j^2 on V_J [np.float64(0.167), np.float64(0.0)] -> FOLD(pair) at rho+0.022 (5 steps) crossings [] min flat 0.0314 dist of pairs in N_J 9 M1,M2 0.281 0.221 closest [(0.006662, 'ss', 0.822), (0.007635, 'ss', 1.976)] pairs [('2.3e-07', 'O/D'), ('1.9e-02', 'O/D')] b (0.0016,0.0013)
+coin 13 7 r 12 53s
+    J=() mu=(0, 0) m=(-1, -1, 1, -1) nu=0 REER flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b1 at rho+0.026 (3 steps) crossings [] min flat 0.0785 dist of pairs in N_J 9 M1,M2 0.174 0.095
+    J=(1,) mu=(0, 0) m=(-1, -1, 1, -1) nu=0 REER flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.167)] -> b2 at rho+0.009 (2 steps) crossings [] min flat 0.0803 dist of pairs in N_J 9 M1,M2 0.174 0.095
+    J=(1, 2) mu=(0, 0) m=(-1, -1, 1, -1) nu=0 REER flow neg dimW0=2 dimV=4 h_j^2 on V_J [np.float64(0.167), np.float64(0.0)] -> FOLD at rho+0.141 (10 steps) crossings [] min flat 0.0982 dist of pairs in N_J 9 M1,M2 0.140 0.128 closest [(0.0, 'es', 0.003), (0.002484, 'ss', 1.861)] pairs [('4.9e-02', 'O/D'), ('5.5e-01', 'O/D')] b (0.0007,0.0012)
+coin 13 8 r 12 157s
+    J=() mu=(0, 0) m=(-1, 1, -1, 1) nu=0 ERRE flow deg dimW0=4 dimV=6 h_j^2 on V_J [] -> b1 at rho+0.088 (3 steps) crossings [] min flat 0.0316 dist of pairs in N_J 9 M1,M2 0.117 0.184
+    J=(1,) mu=(0, 0) m=(-1, 1, -1, 1) nu=0 ERRE flow neg dimW0=3 dimV=5 h_j^2 on V_J [np.float64(0.0)] -> FOLD(pair) at rho+0.103 (8 steps) crossings [] min flat 0.0352 dist of pairs in N_J 9 M1,M2 0.104 0.189 closest [(0.0, 'se', 0.003), (0.017838, 'ss', 0.595)] pairs [('2.9e-04', 'O/D'), ('4.7e-01', 'O/D')] b (0.0029,0.0435)

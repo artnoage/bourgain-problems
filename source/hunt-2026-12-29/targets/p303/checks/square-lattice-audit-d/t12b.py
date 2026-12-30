@@ -1,0 +1,56 @@
+"""a pair of non-real critical points crosses an N-phase (r = 14, q = 3): the integers of the seven classes on both sides.  auditor's code"""
+from flow2 import *
+from flow import B
+from collections import Counter
+def pairs(C):
+    return [(complex(c[0]),complex(c[1]),complex(c[2])) for c in crit(C) if not c[3]]
+def track(C,p,tol=.4):
+    P=pairs(C); d=[abs(np.log(q[0]/p[0]))+abs(np.log(abs(q[1]/p[1])))+abs(np.log(abs(q[2]/p[2]))) for q in P]; i=int(np.argmin(d)) if d else None
+    return (P[i],d[i]) if d and d[i]<tol else (None,9)
+rng=np.random.default_rng(21); done=0; stat=Counter()
+while done<1:
+    C=norm1(haar(rng)); cr=crit(C)
+    if any(c[1] is None for c in cr) or sum(c[3] for c in cr)!=14: continue
+    P=[p for p in pairs(C) if abs(p[0])<1]
+    if len(P)!=1: continue
+    p=P[0]; C0=C; states={}; ok=True
+    for it in range(60):
+        s=-np.log(abs(p[0])); 
+        if s<0.004 and 'in' not in states: states['in']=C; pin=p
+        if s<-0.004: states['out']=C; pout=p; break
+        g=[]
+        for b in B:
+            q1,_=track(C@expH(b,1e-5),p); q2,_=track(C@expH(b,-1e-5),p)
+            if q1 is None or q2 is None: ok=False; break
+            g.append((-np.log(abs(q1[0]))+np.log(abs(q2[0])))/2e-5)
+        if not ok: break
+        g=np.array(g); goal=-min(0.02,max(abs(s)*.5,0.004)); dx=g*goal/(g@g)
+        if np.linalg.norm(dx)>.05: dx*=.05/np.linalg.norm(dx)
+        C1=C@expH(np.tensordot(dx,B,1),1.)
+        if sum(c[3] for c in crit(C1))!=14: ok=False; break
+        q,_=track(C1,p)
+        if q is None: ok=False; break
+        C,p=C1,q
+    if not ok or len(states)<2: stat['no crossing reached']+=1; continue
+    d1=info(states['in'])
+    if d1 is None: stat['info']+=1; continue
+    d2=info(states['out'],(d1['ph'],d1['th']))
+    if d2 is None: stat['info']+=1; continue
+    def where(d,p):
+        t0=np.angle(p[0])%(2*np.pi)
+        for k in range(len(d['th'])):
+            for m in (-1,0,1):
+                a=d['th'][k]; b=d['th'][k+1] if k<len(d['th'])-1 else d['th'][0]+2*np.pi
+                if a<t0+2*np.pi*m<b: return k,(t0+2*np.pi*m-a),(b-t0-2*np.pi*m)
+    w1=where(d1,pin); w2=where(d2,pout); k=[w1[0]]
+    print('pair: |log|w|| in/out',-np.log(abs(pin[0])),-np.log(abs(pout[0])),'phase in',d1['ph'][w1[0]],'dist to letters',np.round(w1[1:],4),'phase out',d2['ph'][w2[0]],np.round(w2[1:],4))
+    done+=1; Ci,Co=states['in'],states['out']
+    U=Ci.conj().T@Co; w_,X=np.linalg.eig(U); H=X@np.diag(np.angle(w_))@np.linalg.inv(X); H=(H+H.conj().T)/2
+    print('norm of the step',np.linalg.norm(H))
+    np.savez('t12_states.npz',Ci=Ci,Co=Co,pin=np.array(pin[:3]),pout=np.array(pout[:3]))
+    for t in [0,0.1,0.2,0.26,0.28,0.3,0.32,0.35,0.4,0.5,0.6,0.7,0.8,0.9,1.0]:
+        Ct=Ci@expH(H,t); cr=crit(Ct); re=sorted([(np.angle(complex(c[0]))%(2*np.pi),) for c in cr if c[3]])
+        nr=[(-np.log(abs(complex(c[0]))),np.angle(complex(c[0]))%(2*np.pi)) for c in cr if not c[3]]
+        a0=np.angle(pin[0])%(2*np.pi)
+        near=[round(x[0],5) for x in re if abs((x[0]-a0+np.pi)%(2*np.pi)-np.pi)<0.12]
+        print('t %.2f r %d  real levels near the pair %s ; non-real: %s'%(t,len(re),near,[(round(a,6),round(b,5)) for a,b in nr if abs((b-a0+np.pi)%(2*np.pi)-np.pi)<0.12]),flush=True)

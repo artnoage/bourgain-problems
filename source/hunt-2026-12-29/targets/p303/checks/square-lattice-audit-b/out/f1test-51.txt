@@ -1,0 +1,9 @@
+['N', 'N'] r after = [1. 0.] (r,v) before, v after = [-1.  1.] (r,v) before, err 9.9e-33; delta_0 before [1. 0.] after [1. 0.]
+['N', 'N'] r after = [1. 0.] (r,v) before, v after = [-1.  1.] (r,v) before, err 6.2e-15; delta_0 before [1. 0.] after [1. 0.]
+['G', 'G'] r after = [1. 1.] (r,v) before, v after = [0. 1.] (r,v) before, err 5.8e-15; delta_0 before [ 0. -1.] after [ 0. -1.]
+['G', 'G'] r after = [1. 1.] (r,v) before, v after = [0. 1.] (r,v) before, err 6.9e-11; delta_0 before [ 0. -1.] after [ 0. -1.]
+['G', 'G'] r after = [ 1. -1.] (r,v) before, v after = [0. 1.] (r,v) before, err 0.0e+00; delta_0 before [ 0. -1.] after [ 0. -1.]
+['N', 'N'] r after = [1. 0.] (r,v) before, v after = [1. 1.] (r,v) before, err 4.1e-13; delta_0 before [-1.  0.] after [-1.  0.]
+['N', 'N'] r after = [1. 0.] (r,v) before, v after = [-1.  1.] (r,v) before, err 8.5e-15; delta_0 before [-1.  0.] after [-1.  0.]
+['G', 'G'] r after = [ 1. -1.] (r,v) before, v after = [0. 1.] (r,v) before, err 2.2e-16; delta_0 before [0. 1.] after [0. 1.]
+(type, |coefficients of r after|, |coefficients of v after|): {('N', (np.int64(1), np.int64(0)), (np.int64(1), np.int64(1))): 11, ('G', (np.int64(1), np.int64(1)), (np.int64(0), np.int64(1))): 13}

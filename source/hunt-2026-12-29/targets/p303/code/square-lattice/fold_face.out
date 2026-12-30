@@ -1,0 +1,3 @@
+coins: 160  a fold was the first wall in some direction: 159  directions needed: median 2 maximum 76
+no fold among the first walls in 400 directions (r, number of the coin, walls met): [(16, 119, {'levels': 400})]
+coin 119 : random walk inside the component (foldsearch.py): (True, Counter({'two saddle levels': 89, 'other': 48, 'fold': 1}))

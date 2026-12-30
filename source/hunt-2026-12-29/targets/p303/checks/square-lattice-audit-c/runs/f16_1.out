@@ -1,0 +1,28 @@
+coin 1 r 16 word (1, 1, 1, 1) classes [(0, 1), (1, -1)] mu (0, 1) m (-1, 1, 0, 0) nu 0 RRRR res 5.8e-10 #rays 3 e: ['0', '1', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.0300 closest levels: [(np.float64(0.0), 'es', np.float64(0.0074)), (np.float64(0.000968), 'se', np.float64(0.0956))] =>  FOLD 14s
+coin 2 r 16 word (1, 1, 1, 1) classes [(1, 0), (0, 1)] mu (0, 0) m (-1, -1, 1, 1) nu 0 RRRR res 7.5e-16 #rays 4 e: ['0', '1', '0', '1', '0', '0', '0', '0', '1']
+   EXIT at rho+0.0830 closest levels: [(np.float64(0.0), 'se', np.float64(0.0207)), (np.float64(0.054339), 'se', np.float64(1.0186))] =>  FOLD 3s
+coin 3 r 16 word (1, 1, 1, 1) classes [(0, 1), (0, 1)] mu (0, 0) m (-1, 1, 1, -1) nu 0 RRRR res 2.6e-11 #rays 4 e: ['1/2', '1/2', '0', '0', '0', '1/2', '0', '0', '1']
+   EXIT at rho+0.0321 closest levels: [(np.float64(0.0), 'se', np.float64(0.0056)), (np.float64(0.140408), 'es', np.float64(0.7745))] =>  FOLD 2s
+coin 4 r 16 word (1, 1, 1, 1) classes [(0, 1), (0, 1)] mu (0, 0) m (-1, -1, -1, 1) nu 0 RRRR res 2.8e-14 #rays 3 e: ['0', '0', '1/2', '1/2', '1/2', '0', '0', '0', '1']
+   EXIT at rho+0.0814 closest levels: [(np.float64(1e-06), 'se', np.float64(0.0154)), (np.float64(0.000511), 'es', np.float64(0.1541))] =>  FOLD 22s
+coin 5 r 16 word (1, 1, 1, 1) classes [(0, 1), (1, 0)] mu (0, 0) m (-1, 1, 1, -1) nu 0 RRRR res 1.4e-16 #rays 4 e: ['0', '0', '1/2', '1/2', '1/2', '0', '0', '0', '1']
+   EXIT at rho+0.0181 closest levels: [(np.float64(0.0), 'se', np.float64(0.0109)), (np.float64(0.024813), 'ee', np.float64(0.018))] =>  FOLD 3s
+coin 6 r 16 word (1, 1, 1, 1) classes [(0, 1), (1, 0)] mu (0, 0) m (-1, -1, 1, 1) nu 0 RRRR res 1.1e-13 #rays 4 e: ['1', '0', '0', '1', '0', '0', '0', '0', '1']
+   EXIT at rho+0.0215 closest levels: [(np.float64(0.0), 'es', np.float64(0.0211)), (np.float64(3.3e-05), 'se', np.float64(0.1109))] =>  FOLD 2s
+coin 7 r 16 word (1, 1, 1, 1) classes [(1, 1), (1, 1)] mu (1, -1) m (0, 0, 0, 0) nu 0 RRRR res 4.8e-14 #rays 8 e: ['1', '0', '0', '1', '0', '0', '0', '0', '1']
+   EXIT at rho+0.2062 closest levels: [(np.float64(1e-06), 'se', np.float64(0.0179)), (np.float64(0.003691), 'ss', np.float64(1.7219))] =>  FOLD 5s
+coin 8 r 16 word (1, 1, 1, 1) classes [(1, -1), (1, -1)] mu (-1, 1) m (0, 0, 0, 0) nu 0 RRRR res 8.3e-16 #rays 8 e: ['0', '1', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.1386 closest levels: [(np.float64(0.0), 'se', np.float64(0.0039)), (np.float64(0.013576), 'es', np.float64(0.5206))] =>  FOLD 3s
+coin 9 r 16 word (1, 1, 1, 1) classes [(0, 1), (1, 0)] mu (0, 0) m (-1, 1, 1, -1) nu 0 RRRR res 2.0e-14 #rays 4 e: ['1', '0', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.1752 closest levels: [(np.float64(0.0), 'es', np.float64(0.0111)), (np.float64(0.002826), 'se', np.float64(0.2219))] =>  FOLD 3s
+coin 10 r 16 word (1, 1, 1, 1) classes [(1, 0), (1, 0)] mu (0, 0) m (-1, -1, 1, 1) nu 0 RRRR res 3.6e-14 #rays 4 e: ['0', '1', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.1061 closest levels: [(np.float64(1e-06), 'se', np.float64(0.0097)), (np.float64(0.024228), 'es', np.float64(0.4683))] =>  FOLD 28s
+coin 11 r 16 word (1, 1, 1, 1) classes [(1, 0), (1, 0)] mu (0, 0) m (-1, -1, 1, -1) nu 0 RRRR res 7.6e-16 #rays 3 e: ['0', '1', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.2582 closest levels: [(np.float64(0.0), 'se', np.float64(0.009)), (np.float64(0.009719), 'ee', np.float64(1.0728))] =>  FOLD 5s
+coin 12 r 16 word (1, 1, 1, 1) classes [(0, 1), (1, 0)] mu (0, 0) m (-1, -1, 1, 1) nu 0 RRRR res 2.1e-06 #rays 4 e: ['1', '0', '1', '0', '0', '0', '0', '0', '1']
+   EXIT at rho+0.0032 closest levels: [(np.float64(0.0), 'es', np.float64(0.0065)), (np.float64(0.02306), 'es', np.float64(0.3332))] =>  FOLD 13s
+coin 13 r 16 word (1, 1, 1, 1) classes [(1, 0), (1, 1)] mu (0, -1) m (-1, -1, 0, 0) nu 0 RRRR res 8.9e-16 #rays 6 e: ['1', '0', '0', '1', '0', '0', '0', '0', '1']
+   EXIT at rho+0.2935 closest levels: [(np.float64(9.1e-05), 'es', np.float64(0.0713)), (np.float64(0.009949), 'ee', np.float64(0.633))] =>  FOLD 6s
+coin 14 r 16 word (1, 1, 1, 1) classes [(1, 0), (0, 1)] mu (0, 0) m (-1, -1, 1, 1) nu 0 RRRR res 2.0e-14 #rays 4 e: ['1', '0', '0', '1', '0', '0', '0', '0', '1']
+   EXIT at rho+0.0568 closest levels: [(np.float64(0.0), 'se', np.float64(0.005)), (np.float64(0.004244), 'ee', np.float64(1.5826))] =>  FOLD 15s

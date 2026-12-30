@@ -1,0 +1,14 @@
+transitions:
+   ('D+', 'e', 'impossible')
+   ('D+', 's', 'O+')
+   ('D-', 'e', 'O-')
+   ('D-', 's', 'impossible')
+   ('G', 'e', 'O+')
+   ('G', 's', 'impossible')
+   ('N', 'e', 'impossible')
+   ('N', 's', 'O-')
+   ('O+', 'e', 'D+')
+   ('O+', 's', 'N')
+   ('O-', 'e', 'G')
+   ('O-', 's', 'D-')
+formula (9.4) with N+q/2: mismatches 0  largest trace -14

@@ -1,0 +1,33 @@
+('DD', 'e2<0') 39002
+('DD-nu0', 'no positive point') 2
+('DD-nu0', 'positive point exists') 2
+('DH', 'e2<0') 13740
+('DH-samesign', 'no positive point') 912
+('HH-all1-nu<1', 'no positive point') 12
+('HH1', 'e2<0') 266
+('HH2', 'e2<0') 14
+fails 0 []
+{'seed': 6, 'kind': 'HH1', 'tau': 0.02458, 'V0': 499.5, 'V': 508.1, 'Vmax': 508.1, 'gaps': {'ee': 0.104, 'se': 0.103, 'ss': 0.0154}, 'end': 'jac', 'steps': 8, 'minpos': 0.003199, 'initmin': 0.003276, 'hess': [1.0, 1.2], 'time': 51.69}
+{'seed': 3, 'kind': 'HH1', 'tau': 0.1454, 'V0': 493.6, 'V': 545.4, 'Vmax': 545.4, 'gaps': {'ee': 0.128, 'se': 5.07e-10, 'ss': 0.0907}, 'end': 'jac', 'steps': 10, 'minpos': 0.02107, 'initmin': 0.008751, 'hess': [0.0014, 0.0014], 'time': 98.45}
+{'seed': 2, 'kind': 'HH1', 'tau': 0.06188, 'V0': 463.4, 'V': 476.5, 'Vmax': 476.5, 'gaps': {'ee': 0.0219, 'se': 2.29e-10, 'ss': 0.0922}, 'end': 'jac', 'steps': 14, 'minpos': 0.01806, 'initmin': 0.001744, 'hess': [0.002, 0.002], 'time': 107.5}
+{'seed': 7, 'kind': 'HH1', 'tau': 0.06164, 'V0': 533.6, 'V': 552.3, 'Vmax': 552.3, 'gaps': {'ee': 0.17, 'se': 5.88e-10, 'ss': 0.143}, 'end': 'jac', 'steps': 12, 'minpos': 0.03206, 'initmin': 0.03401, 'hess': [0.002, 0.002], 'time': 108.3}
+{'seed': 4, 'kind': 'HH1', 'tau': 0.1029, 'V0': 552.5, 'V': 627.5, 'Vmax': 627.5, 'gaps': {'ee': 0.0044, 'se': 3.43e-10, 'ss': 0.0147}, 'end': 'jac', 'steps': 12, 'minpos': 0.003693, 'initmin': 0.004067, 'hess': [0.0012, 0.0012], 'time': 150.1}
+{'seed': 8, 'kind': 'HH1', 'tau': 0.1007, 'V0': 668.7, 'V': 762.2, 'Vmax': 762.2, 'gaps': {'ee': 0.0217, 'se': 7.22e-10, 'ss': 0.147}, 'end': 'jac', 'steps': 13, 'minpos': 0.04425, 'initmin': 0.01008, 'hess': [0.001, 0.001], 'time': 151.9}
+{'seed': 1, 'kind': 'HH1', 'tau': 0.1505, 'V0': 508.4, 'V': 569.3, 'Vmax': 569.3, 'gaps': {'ee': 0.0106, 'se': 1.36e-09, 'ss': 0.0435}, 'end': 'jac', 'steps': 14, 'minpos': 0.01005, 'initmin': 0.01159, 'hess': [0.0022, 0.0022], 'time': 161.7}
+{'seed': 0, 'kind': 'HH1', 'tau': 0.2475, 'V0': 458.8, 'V': 545.3, 'Vmax': 545.3, 'gaps': {'ee': 0.0325, 'se': 7.12e-10, 'ss': 0.336}, 'end': 'jac', 'steps': 20, 'minpos': 0.07643, 'initmin': 0.002305, 'hess': [0.0021, 0.0021], 'time': 170.0}
+{'seed': 14, 'kind': 'HH1', 'tau': 0.09874, 'V0': 483.3, 'V': 535.3, 'Vmax': 535.3, 'gaps': {'ee': 0.053, 'se': 1.51e-10, 'ss': 0.117}, 'end': 'jac', 'steps': 9, 'minpos': 0.02559, 'initmin': 0.01814, 'hess': [0.0013, 0.0013], 'time': 76.54}
+{'seed': 11, 'kind': 'HH1', 'tau': 0.02822, 'V0': 562.5, 'V': 574.7, 'Vmax': 574.7, 'gaps': {'ee': 0.145, 'se': 3.23e-10, 'ss': 0.0522}, 'end': 'jac', 'steps': 10, 'minpos': 0.01296, 'initmin': 0.01331, 'hess': [0.0015, 0.0015], 'time': 102.3}
+{'seed': 18, 'kind': 'DD-nu0', 'end': 'no e'}
+{'seed': 20, 'kind': 'DD-nu0', 'end': 'no e'}
+{'seed': 9, 'kind': 'HH1', 'tau': 0.08449, 'V0': 566.0, 'V': 626.6, 'Vmax': 626.6, 'gaps': {'ee': 0.0841, 'se': 8.92e-10, 'ss': 0.223}, 'end': 'jac', 'steps': 15, 'minpos': 0.0546, 'initmin': 0.02873, 'hess': [0.0016, 0.0016], 'time': 160.9}
+{'seed': 15, 'kind': 'HH1', 'tau': 0.1289, 'V0': 536.1, 'V': 571.2, 'Vmax': 571.2, 'gaps': {'ee': 0.112, 'se': 4.99e-10, 'ss': 0.055}, 'end': 'jac', 'steps': 16, 'minpos': 0.01417, 'initmin': 0.01603, 'hess': [0.0017, 0.0017], 'time': 123.0}
+{'seed': 13, 'kind': 'DH', 'tau': 0.08509, 'V0': 459.5, 'V': 488.8, 'Vmax': 488.8, 'gaps': {'ee': 0.0245, 'se': 0.132, 'ss': 0.0629}, 'end': 'jac', 'steps': 12, 'minpos': 0.01134, 'initmin': 0.01186, 'hess': [0.77, 1.3], 'time': 85.6}
+{'seed': 12, 'kind': 'DH', 'tau': 0.0494, 'V0': 568.7, 'V': 579.1, 'Vmax': 579.1, 'gaps': {'ee': 0.241, 'se': 4.71e-10, 'ss': 0.00484}, 'end': 'jac', 'steps': 11, 'minpos': 0.001217, 'initmin': 0.001253, 'hess': [0.0017, 0.0017], 'time': 110.6}
+{'seed': 23, 'kind': 'DH', 'tau': 0.0078, 'V0': 623.3, 'V': 624.7, 'Vmax': 624.7, 'gaps': {'ee': 0.172, 'se': 1e-09, 'ss': 0.0463}, 'end': 'jac', 'steps': 9, 'minpos': 0.01341, 'initmin': 0.01347, 'hess': [0.002, 0.002], 'time': 72.68}
+{'seed': 28, 'kind': 'DH', 'tau': 0.05549, 'V0': 584.6, 'V': 590.5, 'Vmax': 590.5, 'gaps': {'ee': 0.0564, 'se': 1.93e-12, 'ss': 0.0248}, 'end': 'jac', 'steps': 11, 'minpos': 0.007474, 'initmin': 0.007747, 'hess': [0.00023, 0.00023], 'time': 72.97}
+{'seed': 16, 'kind': 'DH', 'tau': 0.3389, 'V0': 422.1, 'V': 518.5, 'Vmax': 518.5, 'gaps': {'ee': 0.00497, 'se': 0.0162, 'ss': 0.00667}, 'end': 'jac', 'steps': 21, 'minpos': 0.001427, 'initmin': 0.001728, 'hess': [0.27, 0.49], 'time': 140.0}
+{'seed': 33, 'kind': 'DH', 'tau': 0.181, 'V0': 579.0, 'V': 617.0, 'Vmax': 617.0, 'gaps': {'ee': 0.0253, 'se': 2.62e-10, 'ss': 0.011}, 'end': 'jac', 'steps': 12, 'minpos': 0.003814, 'initmin': 0.004236, 'hess': [0.00085, 0.00085], 'time': 108.0}
+{'seed': 5, 'kind': 'DH', 'tau': 0.09352, 'V0': 572.8, 'V': 612.4, 'Vmax': 612.4, 'gaps': {'ee': 0.00278, 'se': 8.14e-11, 'ss': 0.219}, 'end': 'jac', 'steps': 13, 'minpos': 0.05769, 'initmin': 0.01042, 'hess': [0.00033, 0.00033], 'time': 192.5}
+{'seed': 36, 'kind': 'DH', 'tau': 0.04317, 'V0': 515.1, 'V': 532.1, 'Vmax': 532.1, 'gaps': {'ee': 0.114, 'se': 6.71e-10, 'ss': 0.0516}, 'end': 'jac', 'steps': 16, 'minpos': 0.01179, 'initmin': 0.01204, 'hess': [0.0017, 0.0017], 'time': 117.7}
+{'seed': 39, 'kind': 'DH', 'tau': 0.1755, 'V0': 426.0, 'V': 478.7, 'Vmax': 478.7, 'gaps': {'ee': 0.071, 'se': 9.98e-10, 'ss': 0.0144}, 'end': 'jac', 'steps': 14, 'minpos': 0.002724, 'initmin': 0.003009, 'hess': [0.0028, 0.0028], 'time': 103.2}
+{'seed': 10, 'kind': 'DH', 'tau': 0.3931, 'V0': 449.9, 'V': 599.2, 'Vmax': 599.2, 'gaps': {'ee': 0.00397, 'se': 1.33e-09, 'ss': 0.129}, 'end': 'jac', 'steps': 26, 'minpos': 0.02129, 'initmin': 0.02549, 'hess': [0.00051, 0.00051], 'time': 225.6}

@@ -1,0 +1,45 @@
+== segments, mode r files 10 targets 240
+  r 8 {'end': 35, 'fold(pair)': 13}
+  r 10 {'end': 32, 'fold(pair)': 4, 'fold(se)': 12}
+  r 12 {'end': 35, 'fold(pair)': 5, 'fold(se)': 8}
+  r 14 {'fold(se)': 10, 'end': 33, 'fold(pair)': 5}
+  r 16 {'end': 42, 'fold(se)': 6}
+  all {'end': 177, 'fold(pair)': 27, 'fold(se)': 36}
+  folds: ratio 0.25..1.32, gap max 3.9e-09, res max 9.2e-08, s 0.018..0.991670
+    fold(pair) 27 ratio 0.25..1.32
+    fold(se) 36 ratio 0.48..1.30
+  ends: closest pair by wall and side: {'R+': {'pp*': 9}, 'R-': {'pp*': 12}, 'a+': {'ee': 29}, 'a-': {'ss': 17}, 'b+': {'ee': 25}, 'b-': {'ss': 38}, 'c+': {'ee': 22}, 'c-': {'ss': 24, 'pp*': 1}}
+  ends: closest pair {'ee': 76, 'ss': 79, 'pp*': 22} gap max 1.6e-03 res max 8.6e-10
+== corners, mode c files 9 targets 180
+  r 8 {'fold(pair)': 59, 'stop': 1}
+  r 10 {'fold(pair)': 7, 'fold(se)': 33}
+  r 12 {'fold(se)': 26, 'fold(pair)': 14}
+  r 14 {'fold(se)': 25, 'fold(pair)': 15}
+  all {'fold(pair)': 95, 'fold(se)': 84, 'stop': 1}
+  folds: ratio 0.16..1.33, gap max 7.4e-09, res max 1.3e-08, s 0.000..0.972954
+    fold(pair) 95 ratio 0.16..1.32
+    fold(se) 84 ratio 0.20..1.33
+  OTHER {'file': 'seg2_c_8_42.txt', 'r': 8, 't1': 'R3^2', 't2': 'R3^2', 'kind': 'stop', 's': 0.970119, 'gap': 0.000103, 'h': 0.0232, 'ratio': 0.11, 'pair': 'pp*', 'res': 1e-09}
+== geodesics
+  geo_haar_101.txt NOTE lines 29 NOFOLD [] | SUM sp 0 eps 0 seed 101 coins 150 bad 0 nofold 0 | by r: 8:73/73 10:38/38 12:17/17 14:18/18 16:4/4 | first shot: fold(pair)=33 fold(se)=9 pair=26 steps=10 xxe=32 xxs=40 | all: fold(pair)=103 fold(se)=47 pair=178 steps=29 xxe=302 xxs=440 | shots<=: 1:42 2:24 4:24 8:27 16:20 32:9 64:4
+  geo_haar_102.txt NOTE lines 39 NOFOLD [] | SUM sp 0 eps 0 seed 102 coins 150 bad 0 nofold 0 | by r: 8:73/73 10:38/38 12:29/29 14:5/5 16:5/5 | first shot: fold(pair)=28 fold(se)=10 pair=39 steps=11 xxe=34 xxs=28 | all: fold(pair)=96 fold(se)=54 pair=266 steps=39 xxe=329 xxs=304 | shots<=: 1:38 2:22 4:21 8:33 16:20 32:11 64:5
+  geo_haar_103.txt NOTE lines 30 NOFOLD ['NOFOLD seed 103 coin 100 r 14 after 200 shots'] | SUM sp 0 eps 0 seed 103 coins 150 bad 0 nofold 1 | by r: 8:68/68 10:46/46 12:20/20 14:8/9 16:7/7 | first shot: fold(pair)=27 fold(se)=12 pair=28 steps=14 xxe=28 xxs=41 | all: fold(pair)=96 fold(se)=53 pair=219 steps=30 xxe=577 xxs=411 | shots<=: 1:39 2:24 4:21 8:31 16:20 32:7 64:7
+  geo_haar_104.txt NOTE lines 35 NOFOLD [] | SUM sp 0 eps 0 seed 104 coins 150 bad 0 nofold 0 | by r: 8:77/77 10:38/38 12:25/25 14:7/7 16:3/3 | first shot: fold(pair)=24 fold(se)=4 pair=36 steps=8 xxe=42 xxs=36 | all: fold(pair)=109 fold(se)=41 pair=261 steps=35 xxe=310 xxs=241 | shots<=: 1:28 2:27 4:24 8:34 16:26 32:9 64:2
+  geo_haar_105.txt NOTE lines 45 NOFOLD [] | SUM sp 0 eps 0 seed 105 coins 150 bad 0 nofold 0 | by r: 8:78/78 10:37/37 12:25/25 14:6/6 16:4/4 | first shot: fold(pair)=28 fold(se)=10 pair=29 steps=15 xxe=38 xxs=30 | all: fold(pair)=100 fold(se)=50 pair=230 steps=45 xxe=236 xxs=287 | shots<=: 1:38 2:21 4:23 8:31 16:28 32:6 64:3
+  geo_haar_106.txt NOTE lines 46 NOFOLD [] | SUM sp 0 eps 0 seed 106 coins 150 bad 0 nofold 0 | by r: 8:76/76 10:40/40 12:20/20 14:8/8 16:6/6 | first shot: fold(pair)=24 fold(se)=13 pair=33 steps=13 xxe=38 xxs=29 | all: fold(pair)=94 fold(se)=56 pair=245 steps=46 xxe=213 xxs=276 | shots<=: 1:37 2:23 4:35 8:25 16:17 32:9 64:4
+  geo_sp1_0.02.txt NOTE lines 0 NOFOLD [] | SUM sp 1 eps 0.02 seed 201 coins 0 bad 40 nofold 0 | by r: | first shot: | all: | shots<=:
+  geo_sp1_0.2.txt NOTE lines 363 NOFOLD [] | not finished
+  geo_sp2_0.02.txt NOTE lines 94 NOFOLD [] | SUM sp 2 eps 0.02 seed 202 coins 40 bad 0 nofold 0 | by r: 8:8/8 10:1/1 12:20/20 14:1/1 16:10/10 | first shot: fold(pair)=7 fold(se)=6 pair=3 stuck=1 xxe=13 xxs=10 | all: fold(pair)=18 fold(se)=22 pair=26 steps=3 stuck=91 xxe=230 xxs=68 | shots<=: 1:13 2:5 4:6 8:6 16:4 32:3 64:3
+  geo_sp2_0.2.txt NOTE lines 8 NOFOLD [] | SUM sp 2 eps 0.2 seed 202 coins 40 bad 0 nofold 0 | by r: 8:17/17 10:4/4 12:14/14 14:3/3 16:2/2 | first shot: fold(pair)=4 fold(se)=1 pair=7 steps=1 stuck=1 xxe=14 xxs=12 | all: fold(pair)=25 fold(se)=15 pair=69 steps=7 stuck=1 xxe=131 xxs=82 | shots<=: 1:5 2:9 4:4 8:11 16:6 32:3 64:2
+  geo_sp3_0.02.txt NOTE lines 311 NOFOLD ['NOFOLD seed 203 coin 18 r 14 after 200 shots'] | not finished
+  geo_sp3_0.2.txt NOTE lines 13 NOFOLD [] | SUM sp 3 eps 0.2 seed 203 coins 40 bad 0 nofold 0 | by r: 8:4/4 10:16/16 12:11/11 14:8/8 16:1/1 | first shot: fold(pair)=12 fold(se)=3 pair=3 steps=1 xxe=14 xxs=7 | all: fold(pair)=26 fold(se)=14 pair=30 steps=9 stuck=4 xxe=154 xxs=35 | shots<=: 1:15 2:2 4:3 8:10 16:8 32:1 64:1
+  geo_sp4_0.02.txt NOTE lines 1683 NOFOLD ['NOFOLD seed 204 coin 0 r 0 after 200 shots', 'NOFOLD seed 204 coin 2 r 0 after 200 shots', 'NOFOLD seed 204 coin 3 r 0 after 200 shots', 'NOFOLD seed 204 coin 4 r 0 after 200 shots', 'NOFOLD seed 204 coin 5 r 0 after 200 shots', 'NOFOLD seed 204 coin 7 r 0 after 200 shots'] | not finished
+  geo_sp4_0.2.txt NOTE lines 438 NOFOLD ['NOFOLD seed 204 coin 15 r 0 after 200 shots'] | SUM sp 4 eps 0.2 seed 204 coins 4 bad 36 nofold 1 | by r: 0:3/4 | first shot: stuck=4 | all: fold(pair)=3 pair=47 stuck=386 | shots<=: 64:3
+  geo_sp5_0.02.txt NOTE lines 342 NOFOLD ['NOFOLD seed 205 coin 1 r 0 after 200 shots'] | not finished
+  geo_sp5_0.2.txt NOTE lines 142 NOFOLD [] | SUM sp 5 eps 0.2 seed 205 coins 1 bad 39 nofold 0 | by r: 0:1/1 | first shot: stuck=1 | all: fold(pair)=1 pair=6 stuck=126 | shots<=: 64:1
+  geo_sp6_0.2.txt NOTE lines 3 NOFOLD [] | not finished
+  Haar total {'coins': 900, 'bad': 0, 'nofold': 1}
+  by r {8: (445, 445), 10: (237, 237), 12: (136, 136), 14: (52, 53), 16: (29, 29)}
+  first shot {'fold(pair)': 164, 'fold(se)': 58, 'pair': 191, 'steps': 71, 'xxe': 212, 'xxs': 204}
+  all {'fold(pair)': 598, 'fold(se)': 301, 'pair': 1399, 'steps': 224, 'xxe': 1967, 'xxs': 1959}
+  shots {1: 222, 2: 141, 4: 148, 8: 181, 16: 131, 32: 51, 64: 25}

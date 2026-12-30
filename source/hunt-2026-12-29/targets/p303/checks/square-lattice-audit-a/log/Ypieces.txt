@@ -1,0 +1,162 @@
+seeds {(1, 1, 1): [5011, 5060], (-1, 1, 1): [5016, 5043], (1, 1, -1): [5028, 5036], (1, -1, 1): [5029, 5032], (1, -1, -1): [5044, 5112], (-1, -1, -1): [5046, 5065], (-1, -1, 1): [5145, 5148], (-1, 1, -1): [5245, 5450]}
+h 1.0e-6 mid 2.2716325e-7 delta 6.5266975e-7 s1-s2 (-4.059e-10 - 1.4221e-97j)
+h 1.0e-6 mid 2.8424554e-7 delta 3.8021505e-7 s1-s2 (1.8048e-10 + 6.3299e-97j)
+h 1.0e-6 mid 2.2357111e-7 delta 1.344843e-6 s1-s2 (-1.2006e-9 - 9.2661e-97j)
+h 1.0e-6 mid 2.5426235e-7 delta 6.3186882e-8 s1-s2 (1.2227e-11 + 5.1412e-97j)
+h -1.0e-6 mid -2.2357232e-7 delta -1.3448391e-6 s1-s2 (-2.1212e-96 + 1.2006e-9j)
+h -1.0e-6 mid -2.2716305e-7 delta -6.5266433e-7 s1-s2 (-1.1405e-96 + 4.0589e-10j)
+h -1.0e-6 mid -2.8424501e-7 delta -3.8021006e-7 s1-s2 (5.8027e-97 - 1.8047e-10j)
+h -1.0e-6 mid -2.542621e-7 delta -6.3186799e-8 s1-s2 (3.5872e-97 - 1.2227e-11j)
+  b0,b1 holomorphic: size of negative Fourier part 6.71e-86 1.01e-85  (other sign: 0.114 ) ; tail 2.18e-85 time 89
+  b0,b1 holomorphic: size of negative Fourier part 2.41e-84 3.39e-84  (other sign: 0.108 ) ; tail 1.03e-82 time 97
+  b0,b1 holomorphic: size of negative Fourier part 3.31e-85 4.13e-85  (other sign: 0.113 ) ; tail 5.8e-86 time 83
+  b0,b1 holomorphic: size of negative Fourier part 6.89e-86 2.39e-85  (other sign: 0.113 ) ; tail 5.8e-86 time 115
+  b0,b1 holomorphic: size of negative Fourier part 4.03e-88 5.27e-88  (other sign: 0.112 ) ; tail 1.58e-91 time 99
+  b0,b1 holomorphic: size of negative Fourier part 4.13e-88 4.24e-88  (other sign: 0.112 ) ; tail 1.58e-91 time 90
+  b0,b1 holomorphic: size of negative Fourier part 9.08e-86 9.92e-86  (other sign: 0.114 ) ; tail 2.18e-85 time 96
+  b0,b1 holomorphic: size of negative Fourier part 9.07e-85 1.93e-84  (other sign: 0.108 ) ; tail 1.03e-82 time 106
+  a: last coefficient/first 9.72e-73 time 1213
+  a: last coefficient/first 1.4e-72 time 1239
+  a: last coefficient/first 1.36e-72 time 1282
+  a: last coefficient/first 1.87e-73 time 1311
+  a: last coefficient/first 1.52e-72 time 1323
+  a: last coefficient/first 4.77e-73 time 1322
+  a: last coefficient/first 2.03e-72 time 1321
+  a: last coefficient/first 1.85e-73 time 1330
+  TEST of (4.1) at 4 other points: relative error 1.83e-73
+  TEST of (4.1) at 4 other points: relative error 2.62e-73
+  TEST of (4.1) at 4 other points: relative error 3.52e-74
+  TEST of (4.1) at 4 other points: relative error 2.53e-73
+  TEST of (4.1) at 4 other points: relative error 1.13e-73
+  TEST of (4.1) at 4 other points: relative error 2.09e-73
+  TEST of (4.1) at 4 other points: relative error 4.35e-74
+  TEST of (4.1) at 4 other points: relative error 2.8e-73
+h -1.0e-6 mid -2.323023e-7 delta 2.7740099e-6 s1-s2 (-3.5566e-9 - 8.9073e-97j)
+h 1.0e-6 mid 2.3230572e-7 delta -2.7740099e-6 s1-s2 (3.1098e-96 - 3.5566e-9j)
+piece (tau,v2,cubic) (-1, -1, -1) seed 5046 h 1e-6 delta 3.80215e-7 eigenvalues of Y/delta^3: ['-2.355749047', '0.08181379922', '-0.003022361911', '-1.514992799e-10'] 3.26e-81 2.09e-73 5.2
+h -1.0e-6 mid -2.2768465e-7 delta 1.7811835e-6 s1-s2 (-1.83e-9 + 5.8446e-97j)
+piece (tau,v2,cubic) (-1, -1, -1) seed 5046 h -1e-6 delta -3.8021e-7 eigenvalues of Y/delta^3: ['-2.355742037', '0.0818135744', '-0.003022362215', '1.515025657e-10'] 7.69e-81 2.8e-73 5.2
+piece (tau,v2,cubic) (-1, -1, -1) seed 5065 h 1e-6 delta 6.31869e-8 eigenvalues of Y/delta^3: ['-4.182124247', '0.07492077456', '-0.002672141533', '-2.906988635e-11'] 1.25e-78 2.53e-73 2.92
+piece (tau,v2,cubic) (-1, -1, -1) seed 5065 h -1e-6 delta -6.31868e-8 eigenvalues of Y/delta^3: ['-4.182114468', '0.07492068473', '-0.002672142567', '2.907015592e-11'] 1.28e-78 2.62e-73 2.92
+piece (tau,v2,cubic) (-1, -1, 1) seed 5145 h 1e-6 delta 6.5267e-7 eigenvalues of Y/delta^3: ['-10.5083889', '0.1123897382', '-0.001454902861', '-4.411475239e-9'] 8.21e-82 3.52e-74 1.16
+piece (tau,v2,cubic) (-1, -1, 1) seed 5145 h -1e-6 delta -6.52664e-7 eigenvalues of Y/delta^3: ['-10.508344', '0.1123887994', '-0.001454893343', '4.411524901e-9'] 5.49e-82 1.83e-73 1.16
+piece (tau,v2,cubic) (-1, -1, 1) seed 5148 h 1e-6 delta 1.34484e-6 eigenvalues of Y/delta^3: ['-15.5188852', '0.1165486548', '-0.001518181672', '-3.408766057e-9'] 1.59e-83 1.13e-73 1.25
+piece (tau,v2,cubic) (-1, -1, 1) seed 5148 h -1e-6 delta -1.34484e-6 eigenvalues of Y/delta^3: ['-15.5186079', '0.1165468975', '-0.00151807274', '3.409161857e-9'] 2.8e-83 4.35e-74 1.25
+h 1.0e-6 mid 2.2768461e-7 delta -1.7811841e-6 s1-s2 (3.5787e-97 - 1.83e-9j)
+h 1.0e-6 mid 2.229669e-7 delta 1.3269157e-6 s1-s2 (1.1766e-9 + 2.6429e-96j)
+h 1.0e-6 mid 2.4606686e-7 delta 1.2226334e-6 s1-s2 (1.0407e-9 - 3.1421e-97j)
+  b0,b1 holomorphic: size of negative Fourier part 1.62e-83 3.07e-83  (other sign: 0.118 ) ; tail 6.52e-86 time 123
+h -1.0e-6 mid -2.2296565e-7 delta -1.3269134e-6 s1-s2 (3.7119e-97 - 1.1766e-9j)
+  b0,b1 holomorphic: size of negative Fourier part 2.04e-83 2.5e-83  (other sign: 0.118 ) ; tail 6.52e-86 time 146
+h -1.0e-6 mid -2.4606764e-7 delta -1.2226257e-6 s1-s2 (2.6106e-96 - 1.0407e-9j)
+  b0,b1 holomorphic: size of negative Fourier part 6.54e-84 8.67e-84  (other sign: 0.113 ) ; tail 1.97e-95 time 165
+  b0,b1 holomorphic: size of negative Fourier part 6.41e-84 7.41e-84  (other sign: 0.113 ) ; tail 3.08e-95 time 141
+  b0,b1 holomorphic: size of negative Fourier part 2.72e-84 3.19e-84  (other sign: 0.109 ) ; tail 1.02e-90 time 179
+  b0,b1 holomorphic: size of negative Fourier part 8.78e-85 2.53e-84  (other sign: 0.115 ) ; tail 1.22e-83 time 162
+  b0,b1 holomorphic: size of negative Fourier part 1.45e-84 2.82e-84  (other sign: 0.109 ) ; tail 1.02e-90 time 154
+  b0,b1 holomorphic: size of negative Fourier part 3.75e-84 3.86e-84  (other sign: 0.115 ) ; tail 1.22e-83 time 142
+  a: last coefficient/first 5.2e-73 time 1354
+  a: last coefficient/first 1.12e-72 time 1263
+  a: last coefficient/first 6.39e-73 time 1345
+  TEST of (4.1) at 4 other points: relative error 1.5e-73
+  a: last coefficient/first 1.16e-72 time 1358
+  TEST of (4.1) at 4 other points: relative error 2.09e-73
+  TEST of (4.1) at 4 other points: relative error 1.85e-73
+  a: last coefficient/first 3.3e-73 time 1353
+  a: last coefficient/first 3.36e-73 time 1376
+  TEST of (4.1) at 4 other points: relative error 2.17e-73
+  a: last coefficient/first 6.02e-73 time 1437
+piece (tau,v2,cubic) (-1, 1, -1) seed 5245 h 1e-6 delta -2.77401e-6 eigenvalues of Y/delta^3: ['-11.56705608', '0.3326966088', '-0.002475308031', '1.114122282e-7'] 4.07e-84 1.85e-73 1.42
+piece (tau,v2,cubic) (-1, 1, -1) seed 5245 h -1e-6 delta 2.77401e-6 eigenvalues of Y/delta^3: ['-11.56736882', '0.3327080795', '-0.002475006624', '-1.113965383e-7'] 1.92e-84 1.5e-73 1.42
+piece (tau,v2,cubic) (-1, 1, -1) seed 5450 h 1e-6 delta -1.78118e-6 eigenvalues of Y/delta^3: ['-3.159871535', '0.04517843894', '-0.00261597156', '2.76285251e-9'] 4.69e-83 2.09e-73 3.33
+h -1.0e-6 mid -2.5772994e-7 delta 2.5811127e-6 s1-s2 (-3.1922e-9 - 1.3076e-96j)
+h 1.0e-6 mid 2.5773298e-7 delta -2.5811114e-6 s1-s2 (1.5006e-96 - 3.1922e-9j)
+  a: last coefficient/first 1.47e-72 time 1400
+piece (tau,v2,cubic) (-1, 1, -1) seed 5450 h -1e-6 delta 1.78118e-6 eigenvalues of Y/delta^3: ['-3.159898424', '0.04517879103', '-0.002615948221', '-2.76253522e-9'] 6.39e-83 2.17e-73 3.33
+  TEST of (4.1) at 4 other points: relative error 9.0e-74
+  TEST of (4.1) at 4 other points: relative error 8.05e-74
+h 1.0e-6 mid 2.3838957e-7 delta -2.0506255e-6 s1-s2 (5.1635e-97 - 2.2605e-9j)
+  TEST of (4.1) at 4 other points: relative error 1.47e-73
+h -1.0e-6 mid -2.3838829e-7 delta 2.0506233e-6 s1-s2 (-2.2605e-9 - 8.5892e-97j)
+  b0,b1 holomorphic: size of negative Fourier part 2.31e-83 4.4e-83  (other sign: 0.113 ) ; tail 4.49e-85 time 91
+  b0,b1 holomorphic: size of negative Fourier part 4.63e-84 9.18e-84  (other sign: 0.113 ) ; tail 4.5e-85 time 98
+  TEST of (4.1) at 4 other points: relative error 3.92e-73
+  b0,b1 holomorphic: size of negative Fourier part 1.55e-83 1.52e-83  (other sign: 0.113 ) ; tail 2.24e-84 time 89
+piece (tau,v2,cubic) (-1, 1, 1) seed 5016 h 1e-6 delta 1.32692e-6 eigenvalues of Y/delta^3: ['-1.269469179', '0.0670434197', '-0.0008652578426', '-2.076252991e-10'] 1.57e-82 1.47e-73 2.11
+piece (tau,v2,cubic) (-1, 1, 1) seed 5016 h -1e-6 delta -1.32691e-6 eigenvalues of Y/delta^3: ['-1.269467186', '0.06704060909', '-0.0008652280541', '2.076599399e-10'] 2.85e-82 8.05e-74 2.11
+piece (tau,v2,cubic) (-1, 1, 1) seed 5043 h 1e-6 delta 1.22263e-6 eigenvalues of Y/delta^3: ['-2.205765014', '0.08394576413', '-0.00164386596', '-3.232093424e-9'] 9.07e-83 9.0e-74 1.6
+  b0,b1 holomorphic: size of negative Fourier part 6.88e-84 8.08e-84  (other sign: 0.113 ) ; tail 2.24e-84 time 92
+h 1.0e-6 mid 2.6680461e-7 delta 2.0961511e-6 s1-s2 (2.3362e-9 + 4.3476e-96j)
+piece (tau,v2,cubic) (-1, 1, 1) seed 5043 h -1e-6 delta -1.22263e-6 eigenvalues of Y/delta^3: ['-2.205764727', '0.08394431027', '-0.001643856525', '3.23226024e-9'] 2.18e-82 3.92e-73 1.6
+h 1.0e-6 mid 2.6129699e-7 delta 1.6377845e-6 s1-s2 (1.6135e-9 + 2.9957e-96j)
+h -1.0e-6 mid -2.6680337e-7 delta -2.0961592e-6 s1-s2 (3.1093e-96 - 2.3362e-9j)
+h -1.0e-6 mid -2.612954e-7 delta -1.6377903e-6 s1-s2 (-7.2094e-96 - 1.6135e-9j)
+  b0,b1 holomorphic: size of negative Fourier part 1.11e-83 1.07e-83  (other sign: 0.113 ) ; tail 2.42e-86 time 71
+  b0,b1 holomorphic: size of negative Fourier part 1.07e-84 2.09e-84  (other sign: 0.112 ) ; tail 2.21e-81 time 87
+  b0,b1 holomorphic: size of negative Fourier part 8.74e-84 1.2e-83  (other sign: 0.113 ) ; tail 2.42e-86 time 85
+  b0,b1 holomorphic: size of negative Fourier part 3.21e-84 5.3e-84  (other sign: 0.112 ) ; tail 2.21e-81 time 108
+  a: last coefficient/first 1.73e-73 time 1027
+  a: last coefficient/first 8.37e-73 time 1026
+  a: last coefficient/first 1.53e-72 time 1004
+  a: last coefficient/first 6.81e-73 time 982
+  TEST of (4.1) at 4 other points: relative error 4.99e-74
+  TEST of (4.1) at 4 other points: relative error 2.29e-73
+  TEST of (4.1) at 4 other points: relative error 2.42e-73
+  TEST of (4.1) at 4 other points: relative error 1.02e-73
+piece (tau,v2,cubic) (1, -1, -1) seed 5044 h 1e-6 delta -2.58111e-6 eigenvalues of Y/delta^3: ['-1.224446293', '0.05358376884', '-0.002217427819', '2.441381605e-9'] 2.4e-83 2.42e-73 1.77
+  a: last coefficient/first 8.41e-73 time 1009
+piece (tau,v2,cubic) (1, -1, -1) seed 5044 h -1e-6 delta 2.58111e-6 eigenvalues of Y/delta^3: ['-1.224463382', '0.05358430037', '-0.002217463512', '-2.441206792e-9'] 3.33e-83 4.99e-74 1.77
+piece (tau,v2,cubic) (1, -1, -1) seed 5112 h 1e-6 delta -2.05063e-6 eigenvalues of Y/delta^3: ['-21.46070517', '0.1555106635', '-0.0009302922951', '1.806520722e-9'] 5.12e-84 2.29e-73 4.33
+piece (tau,v2,cubic) (1, -1, -1) seed 5112 h -1e-6 delta 2.05062e-6 eigenvalues of Y/delta^3: ['-21.4609678', '0.15551603', '-0.0009304040028', '-1.806306402e-9'] 5.16e-84 1.02e-73 4.34
+h -1.0e-6 mid -2.310399e-7 delta 6.258308e-7 s1-s2 (3.8112e-10 + 1.932e-97j)
+  a: last coefficient/first 6.75e-73 time 993
+  a: last coefficient/first 1.3e-73 time 1001
+h -1.0e-6 mid -2.2479878e-7 delta 4.9646302e-7 s1-s2 (2.6928e-10 + 1.0665e-97j)
+h 1.0e-6 mid 2.3103974e-7 delta -6.2582664e-7 s1-s2 (-1.8597e-96 + 3.8112e-10j)
+h 1.0e-6 mid 2.2479794e-7 delta -4.9644859e-7 s1-s2 (-8.8821e-97 + 2.6927e-10j)
+  a: last coefficient/first 4.13e-73 time 1015
+  TEST of (4.1) at 4 other points: relative error 1.93e-73
+  TEST of (4.1) at 4 other points: relative error 1.54e-73
+  b0,b1 holomorphic: size of negative Fourier part 2.73e-85 5.97e-85  (other sign: 0.113 ) ; tail 3.38e-95 time 68
+  b0,b1 holomorphic: size of negative Fourier part 8.71e-86 1.18e-85  (other sign: 0.116 ) ; tail 8.58e-87 time 64
+  b0,b1 holomorphic: size of negative Fourier part 1.7e-85 3.28e-85  (other sign: 0.113 ) ; tail 3.1e-95 time 64
+  b0,b1 holomorphic: size of negative Fourier part 6.44e-86 1.38e-85  (other sign: 0.116 ) ; tail 8.57e-87 time 62
+  TEST of (4.1) at 4 other points: relative error 2.84e-74
+piece (tau,v2,cubic) (1, -1, 1) seed 5029 h 1e-6 delta 2.09615e-6 eigenvalues of Y/delta^3: ['-33.71280677', '0.1278807329', '-0.00164376542', '-3.572989629e-9'] 3.04e-84 1.93e-73 2.03
+  TEST of (4.1) at 4 other points: relative error 8.96e-74
+piece (tau,v2,cubic) (1, -1, 1) seed 5029 h -1e-6 delta -2.09616e-6 eigenvalues of Y/delta^3: ['-33.7126701', '0.1278737216', '-0.001643671502', '3.573007071e-9'] 2.91e-84 1.54e-73 2.03
+h 1.0e-6 mid 2.2307415e-7 delta 1.0256429e-7 s1-s2 (-2.5286e-11 + 9.3106e-97j)
+piece (tau,v2,cubic) (1, -1, 1) seed 5032 h 1e-6 delta 1.63778e-6 eigenvalues of Y/delta^3: ['-89.9701907', '0.08987356449', '-0.0005754585087', '-3.970411286e-10'] 2.52e-84 2.84e-74 2.0
+h -1.0e-6 mid -2.2307422e-7 delta -1.025632e-7 s1-s2 (8.0226e-98 + 2.5285e-11j)
+piece (tau,v2,cubic) (1, -1, 1) seed 5032 h -1e-6 delta -1.63779e-6 eigenvalues of Y/delta^3: ['-89.97660629', '0.08986971928', '-0.0005753821446', '3.970418329e-10'] 2.7e-84 8.96e-74 2.0
+h 1.0e-6 mid 2.6129746e-7 delta 2.1836567e-7 s1-s2 (-7.8552e-11 + 3.5628e-97j)
+  b0,b1 holomorphic: size of negative Fourier part 1.9e-87 2.23e-87  (other sign: 0.108 ) ; tail 1.22e-86 time 82
+h -1.0e-6 mid -2.6129493e-7 delta -2.183648e-7 s1-s2 (2.0719e-97 + 7.8551e-11j)
+  b0,b1 holomorphic: size of negative Fourier part 3.36e-88 8.89e-88  (other sign: 0.108 ) ; tail 1.22e-86 time 64
+  b0,b1 holomorphic: size of negative Fourier part 2.11e-87 7.77e-87  (other sign: 0.114 ) ; tail 1.54e-95 time 84
+  b0,b1 holomorphic: size of negative Fourier part 2.42e-87 8.72e-87  (other sign: 0.114 ) ; tail 6.78e-96 time 98
+  a: last coefficient/first 4.61e-73 time 580
+  TEST of (4.1) at 4 other points: relative error 1.06e-73
+  a: last coefficient/first 5.26e-73 time 635
+  a: last coefficient/first 3.3e-73 time 656
+  TEST of (4.1) at 4 other points: relative error 1.24e-73
+  TEST of (4.1) at 4 other points: relative error 7.6e-74
+  a: last coefficient/first 8.09e-73 time 717
+  a: last coefficient/first 1.08e-72 time 578
+piece (tau,v2,cubic) (1, 1, -1) seed 5028 h 1e-6 delta -6.25827e-7 eigenvalues of Y/delta^3: ['-1.921925186', '0.05150006667', '-0.002384545024', '3.971176601e-10'] 1.56e-81 1.24e-73 1.55
+  TEST of (4.1) at 4 other points: relative error 1.92e-73
+  a: last coefficient/first 2.48e-73 time 508
+  TEST of (4.1) at 4 other points: relative error 3.02e-73
+  TEST of (4.1) at 4 other points: relative error 3.84e-74
+piece (tau,v2,cubic) (1, 1, -1) seed 5028 h -1e-6 delta 6.25831e-7 eigenvalues of Y/delta^3: ['-1.921916873', '0.05150021628', '-0.002384529369', '-3.971068191e-10'] 1.64e-81 1.92e-73 1.55
+piece (tau,v2,cubic) (1, 1, -1) seed 5036 h 1e-6 delta -4.96449e-7 eigenvalues of Y/delta^3: ['-10.43408754', '0.1524277669', '-0.0006751013754', '1.452940097e-8'] 3.72e-82 7.6e-74 1.82
+piece (tau,v2,cubic) (1, 1, -1) seed 5036 h -1e-6 delta 4.96463e-7 eigenvalues of Y/delta^3: ['-10.43409173', '0.1524278992', '-0.0006750841417', '-1.452956695e-8'] 6.3e-82 1.06e-73 1.82
+piece (tau,v2,cubic) (1, 1, 1) seed 5011 h 1e-6 delta 1.02564e-7 eigenvalues of Y/delta^3: ['-0.3106667991', '0.1578818935', '0.01656144859', '-1.285172594e-10'] 4.26e-78 3.02e-73 0.576
+  a: last coefficient/first 1.85e-73 time 601
+  a: last coefficient/first 2.35e-73 time 581
+  TEST of (4.1) at 4 other points: relative error 5.15e-74
+  TEST of (4.1) at 4 other points: relative error 3.63e-74
+piece (tau,v2,cubic) (1, 1, 1) seed 5011 h -1e-6 delta -1.02563e-7 eigenvalues of Y/delta^3: ['-0.3106696352', '0.1578833752', '0.01656141748', '1.285156997e-10'] 2.8e-78 5.15e-74 0.576
+piece (tau,v2,cubic) (1, 1, 1) seed 5060 h 1e-6 delta 2.18366e-7 eigenvalues of Y/delta^3: ['-5.647872046', '0.08130362606', '-0.001302861816', '-9.202823067e-10'] 1.16e-80 3.63e-74 3.31
+piece (tau,v2,cubic) (1, 1, 1) seed 5060 h -1e-6 delta -2.18365e-7 eigenvalues of Y/delta^3: ['-5.647860175', '0.08130333843', '-0.001302857369', '9.202796874e-10'] 8.77e-81 3.84e-74 3.31
+done

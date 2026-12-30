@@ -1,0 +1,6 @@
+seed 1 lambda 0.1 eps 1.0e-6  |C-C_3| 0.0609  distance of Phi_lambda from phi 0.099  (smallest sing. value of 1-zDC there 1.4e-18)
+r=0.3      winding of det M -1.000000 (step 0.04)  max|N| 1.258 | phi: off 2.41 low 1.73 | Phi_l: off 1.46 low 1.68 min|m11| 10.1 smin(low) 0.835 | |Y| 9.3327447e-28  sum|terms| 5.0e-20 tail 1.1e-12  20s
+r=0.01     winding of det M -1.000000 (step 0.04)  max|N| 1.220 | phi: off 3.09 low 1.81 | Phi_l: off 1.35 low 1.68 min|m11| 18.4 smin(low) 0.835 | |Y| 9.3327447e-28  sum|terms| 5.0e-20 tail 4.6e-20  |Y-Y_prev|/|Y| 6.69e-17  19s
+r=0.0001   winding of det M -1.000000 (step 0.04)  max|N| 1.205 | phi: off 5.13 low 2 | Phi_l: off 1.27 low 1.68 min|m11| 40.4 smin(low) 0.835 | |Y| 9.3327447e-28  sum|terms| 5.0e-20 tail 4.6e-30  |Y-Y_prev|/|Y| 1.03e-20  19s
+r=0.000001 winding of det M -1.000000 (step 0.04)  max|N| 1.201 | phi: off 9.72 low 2.41 | Phi_l: off 1.23 low 1.68 min|m11| 87.6 smin(low) 0.835 | |Y| 9.3327447e-28  sum|terms| 5.0e-20 tail 3.9e-25  |Y-Y_prev|/|Y| 4.75e-25  19s
+hermitian defect 9.34e-55  eigenvalues of Y ['-9.3243087e-28', '-9.3779952e-32', '-2.1339722e-39', '3.9672452e-29']

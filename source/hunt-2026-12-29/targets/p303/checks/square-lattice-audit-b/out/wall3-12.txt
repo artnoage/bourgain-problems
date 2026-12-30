@@ -1,0 +1,19 @@
+BAD 1 69 6 ['O', 'G'] 8 4.840324504547122e-09
+WORD 1 69 [('e', 'O', np.float64(0.727525)), ('s', 'N', np.float64(0.120989)), ('s', 'N', np.float64(0.0)), ('s', 'G', np.float64(0.045509)), ('e', 'O', np.float64(0.352662)), ('s', 'N', np.float64(2.332191)), ('s', 'O', np.float64(1.063192)), ('e', 'G', np.float64(1.641118))]
+BAD 1 167 2 ['N', '?1nc'] 8 3.2594525541466445e-05
+BAD 1 186 2 ['?mixed', 'N'] 8 4.3789731052077866e-05
+BAD 1 189 2 ['?1nc', '?1nc'] 7 5.838212979072979e-05
+WORD 1 189 [('s', 'G', np.float64(0.252237)), ('e', 'O', np.float64(0.244235)), ('s', 'N', np.float64(0.904125)), ('s', 'O', np.float64(0.11001)), ('e', 'G', np.float64(1.886374)), ('e', 'O', np.float64(0.283127)), ('s', 'N', np.float64(2.603077))]
+WORD 1 223 [('e', 'G', np.float64(0.148915)), ('e', 'O', np.float64(0.88334)), ('s', 'N', np.float64(0.092429)), ('s', 'G', np.float64(3e-06)), ('e', 'G', np.float64(0.005767)), ('e', 'O', np.float64(0.304907)), ('s', 'N', np.float64(3.681483)), ('s', 'O', np.float64(1.166342))]
+WORD 1 297 [('e', 'G', np.float64(0.79808)), ('s', 'N', np.float64(0.0)), ('s', 'O', np.float64(0.309858)), ('e', 'G', np.float64(1.486934)), ('e', 'O', np.float64(1.398656)), ('s', 'N', np.float64(1.019921)), ('s', 'O', np.float64(1.269736))]
+BAD 1 313 2 ['G', 'N'] 8 1.1997717883984567e-06
+BAD 1 403 2 ['?1nc', '?1nc'] 8 1.3500238033547689e-05
+BAD 1 434 2 ['O', 'G'] 5 0.00020090454567126153
+WORD 1 434 [('s', 'O', np.float64(1.238467)), ('e', 'G', np.float64(1.000487)), ('e', 'O', np.float64(0.081458)), ('e', 'O', np.float64(1.157216)), ('s', 'N', np.float64(2.805556))]
+WORD 1 612 [('s', 'N', np.float64(1.228163)), ('s', 'O', np.float64(1.04773)), ('e', 'G', np.float64(0.046337)), ('e', 'G', np.float64(0.0)), ('s', 'N', np.float64(0.187556)), ('s', 'O', np.float64(0.841765)), ('e', 'G', np.float64(1.044933)), ('e', 'O', np.float64(1.886701))]
+BAD 1 632 2 ['O', 'O'] 8 3.521434732218532e-07
+family 1 N 700 (number of critical points at the level, types on both sides): {(2, ('G', 'G')): 501, (2, ('N', 'N')): 185, (3, ('G', 'G')): 4, (6, ('O', 'G')): 1, (2, ('N', '?1nc')): 1, (2, ('?mixed', 'N')): 1, (2, ('?1nc', '?1nc')): 2, (5, ('N', 'N')): 1, (2, ('G', 'N')): 1, (2, ('O', 'G')): 1, (3, ('N', 'N')): 1, (2, ('O', 'O')): 1} bad 8 skipped 0 mp 436 words (r, ok): {(8, True): 656, (10, True): 36, (8, False): 3, (12, True): 1, (7, False): 2, (14, True): 1, (5, False): 1} min distance to a real level 4.8e-09 time 896.4
+WORD 2 50 [('e', 'O', np.float64(0.450168)), ('s', 'N', np.float64(0.06196)), ('s', 'O', np.float64(1.402572)), ('e', 'O', np.float64(0.658202)), ('s', 'N', np.float64(0.18173)), ('s', 'O', np.float64(0.935017)), ('e', 'G', np.float64(2.593537))]
+WORD 2 285 [('e', 'G', np.float64(0.285962)), ('e', 'O', np.float64(0.531366)), ('s', 'N', np.float64(0.299664)), ('e', 'G', np.float64(0.722759)), ('e', 'O', np.float64(1.73213)), ('s', 'N', np.float64(1.662235)), ('s', 'O', np.float64(1.04907))]
+WORD 2 667 [('s', 'N', np.float64(0.768397)), ('s', 'O', np.float64(0.346076)), ('e', 'G', np.float64(0.14471)), ('e', 'N', np.float64(1.333839)), ('s', 'O', np.float64(1.312418)), ('e', 'G', np.float64(0.305161)), ('e', 'O', np.float64(2.072584))]
+family 2 N 700 (number of critical points at the level, types on both sides): {(2, ('N', 'N')): 324, (2, ('G', 'G')): 371, (3, ('G', 'G')): 4, (5, ('G', 'G')): 1} bad 0 skipped 0 mp 339 words (r, ok): {(8, True): 527, (10, True): 150, (7, False): 3, (12, True): 18, (14, True): 2} min distance to a real level 8.8e-10 time 772.4

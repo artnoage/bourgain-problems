@@ -1,0 +1,40 @@
+model 1  |delta_0^-1| = 1.417  |delta_0| = 1.713
+  lam 0.2 |sigma| 0.5 lam|sigma|^(-1/6) = 0.22: sup|N| 1.159  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 5.98 off-diagonal 12.1 ; Phi_lam-splitting: last block 6.39 off-diagonal 4.79
+  lam 0.2 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.63: sup|N| 1.140  |Y(R)-Y(rho)|/|Y| 1.5e-22 ; phi-splitting: last block 9.08 off-diagonal 21.2 ; Phi_lam-splitting: last block 6.34 off-diagonal 3.9
+  lam 0.2 |sigma| 1e-5 lam|sigma|^(-1/6) = 1.36: sup|N| 1.138  |Y(R)-Y(rho)|/|Y| 1.7e-21 ; phi-splitting: last block 15.7 off-diagonal 38.4 ; Phi_lam-splitting: last block 6.34 off-diagonal 3.64
+  lam 0.2 |sigma| 1e-7 lam|sigma|^(-1/6) = 2.94: sup|N| 1.137  |Y(R)-Y(rho)|/|Y| 4.7e-20 ; phi-splitting: last block 31 off-diagonal 77.1 ; Phi_lam-splitting: last block 6.34 off-diagonal 3.52
+  lam 0.1 |sigma| 0.5 lam|sigma|^(-1/6) = 0.11: sup|N| 1.171  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 3 off-diagonal 12.8 ; Phi_lam-splitting: last block 3.32 off-diagonal 6.66
+  lam 0.1 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.32: sup|N| 1.159  |Y(R)-Y(rho)|/|Y| 1.3e-22 ; phi-splitting: last block 4.84 off-diagonal 22.5 ; Phi_lam-splitting: last block 3.3 off-diagonal 5.62
+  lam 0.1 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.68: sup|N| 1.158  |Y(R)-Y(rho)|/|Y| 1.9e-21 ; phi-splitting: last block 8.77 off-diagonal 41 ; Phi_lam-splitting: last block 3.3 off-diagonal 5.31
+  lam 0.1 |sigma| 1e-7 lam|sigma|^(-1/6) = 1.47: sup|N| 1.157  |Y(R)-Y(rho)|/|Y| 5.6e-20 ; phi-splitting: last block 17.8 off-diagonal 82.7 ; Phi_lam-splitting: last block 3.3 off-diagonal 5.17
+  lam 0.05 |sigma| 0.5 lam|sigma|^(-1/6) = 0.06: sup|N| 1.279  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 1.98 off-diagonal 13.1 ; Phi_lam-splitting: last block 2.1 off-diagonal 7.24
+  lam 0.05 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.16: sup|N| 1.223  |Y(R)-Y(rho)|/|Y| 3.6e-23 ; phi-splitting: last block 2.96 off-diagonal 23.1 ; Phi_lam-splitting: last block 2.09 off-diagonal 6.12
+  lam 0.05 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.34: sup|N| 1.217  |Y(R)-Y(rho)|/|Y| 7.6e-22 ; phi-splitting: last block 5.08 off-diagonal 42.4 ; Phi_lam-splitting: last block 2.09 off-diagonal 5.78
+  lam 0.05 |sigma| 1e-7 lam|sigma|^(-1/6) = 0.73: sup|N| 1.214  |Y(R)-Y(rho)|/|Y| 2.3e-20 ; phi-splitting: last block 9.91 off-diagonal 85.6 ; Phi_lam-splitting: last block 2.09 off-diagonal 5.63
+model 2  |delta_0^-1| = 1.071  |delta_0| = 2.361
+  lam 0.2 |sigma| 0.5 lam|sigma|^(-1/6) = 0.22: sup|N| 2.978  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 3.25 off-diagonal 8.66 ; Phi_lam-splitting: last block 2.9 off-diagonal 5.22
+  lam 0.2 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.63: sup|N| 1.439  |Y(R)-Y(rho)|/|Y| 3.2e-24 ; phi-splitting: last block 4.38 off-diagonal 14.4 ; Phi_lam-splitting: last block 2.89 off-diagonal 4.53
+  lam 0.2 |sigma| 1e-5 lam|sigma|^(-1/6) = 1.36: sup|N| 1.299  |Y(R)-Y(rho)|/|Y| 6.7e-23 ; phi-splitting: last block 7.03 off-diagonal 25.4 ; Phi_lam-splitting: last block 2.89 off-diagonal 4.33
+  lam 0.2 |sigma| 1e-7 lam|sigma|^(-1/6) = 2.94: sup|N| 1.251  |Y(R)-Y(rho)|/|Y| 2.3e-21 ; phi-splitting: last block 13.4 off-diagonal 50.2 ; Phi_lam-splitting: last block 2.89 off-diagonal 4.24
+  lam 0.1 |sigma| 0.5 lam|sigma|^(-1/6) = 0.11: sup|N| 1.846  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 2.66 off-diagonal 8.69 ; Phi_lam-splitting: last block 2.22 off-diagonal 5.42
+  lam 0.1 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.32: sup|N| 1.247  |Y(R)-Y(rho)|/|Y| 1.0e-23 ; phi-splitting: last block 3.2 off-diagonal 14.4 ; Phi_lam-splitting: last block 2.22 off-diagonal 4.75
+  lam 0.1 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.68: sup|N| 1.173  |Y(R)-Y(rho)|/|Y| 1.8e-22 ; phi-splitting: last block 4.45 off-diagonal 25.6 ; Phi_lam-splitting: last block 2.22 off-diagonal 4.55
+  lam 0.1 |sigma| 1e-7 lam|sigma|^(-1/6) = 1.47: sup|N| 1.146  |Y(R)-Y(rho)|/|Y| 5.8e-21 ; phi-splitting: last block 7.56 off-diagonal 50.3 ; Phi_lam-splitting: last block 2.22 off-diagonal 4.46
+  lam 0.05 |sigma| 0.5 lam|sigma|^(-1/6) = 0.06: sup|N| 1.416  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 2.51 off-diagonal 8.74 ; Phi_lam-splitting: last block 2.23 off-diagonal 5.46
+  lam 0.05 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.16: sup|N| 1.173  |Y(R)-Y(rho)|/|Y| 2.5e-23 ; phi-splitting: last block 2.77 off-diagonal 14.6 ; Phi_lam-splitting: last block 2.23 off-diagonal 4.79
+  lam 0.05 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.34: sup|N| 1.136  |Y(R)-Y(rho)|/|Y| 4.3e-22 ; phi-splitting: last block 3.35 off-diagonal 25.9 ; Phi_lam-splitting: last block 2.23 off-diagonal 4.59
+  lam 0.05 |sigma| 1e-7 lam|sigma|^(-1/6) = 0.73: sup|N| 1.121  |Y(R)-Y(rho)|/|Y| 1.4e-20 ; phi-splitting: last block 4.86 off-diagonal 51 ; Phi_lam-splitting: last block 2.23 off-diagonal 4.5
+model 3  |delta_0^-1| = 1.596  |delta_0| = 2.311
+  lam 0.2 |sigma| 0.5 lam|sigma|^(-1/6) = 0.22: sup|N| 1.050  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 11.5 off-diagonal 20.4 ; Phi_lam-splitting: last block 10.4 off-diagonal 5.17
+  lam 0.2 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.63: sup|N| 1.004  |Y(R)-Y(rho)|/|Y| 9.2e-23 ; phi-splitting: last block 20.2 off-diagonal 35.5 ; Phi_lam-splitting: last block 10.3 off-diagonal 3.52
+  lam 0.2 |sigma| 1e-5 lam|sigma|^(-1/6) = 1.36: sup|N| 0.997  |Y(R)-Y(rho)|/|Y| 1.4e-21 ; phi-splitting: last block 39 off-diagonal 64.5 ; Phi_lam-splitting: last block 10.3 off-diagonal 3.04
+  lam 0.2 |sigma| 1e-7 lam|sigma|^(-1/6) = 2.94: sup|N| 0.995  |Y(R)-Y(rho)|/|Y| 4.1e-20 ; phi-splitting: last block 82.6 off-diagonal 129 ; Phi_lam-splitting: last block 10.3 off-diagonal 2.82
+  lam 0.1 |sigma| 0.5 lam|sigma|^(-1/6) = 0.11: sup|N| 1.004  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 5.36 off-diagonal 21 ; Phi_lam-splitting: last block 6.13 off-diagonal 9.97
+  lam 0.1 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.32: sup|N| 0.982  |Y(R)-Y(rho)|/|Y| 1.2e-22 ; phi-splitting: last block 10.1 off-diagonal 36.6 ; Phi_lam-splitting: last block 6.06 off-diagonal 8.2
+  lam 0.1 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.68: sup|N| 0.978  |Y(R)-Y(rho)|/|Y| 1.9e-21 ; phi-splitting: last block 20.5 off-diagonal 66.5 ; Phi_lam-splitting: last block 6.06 off-diagonal 7.68
+  lam 0.1 |sigma| 1e-7 lam|sigma|^(-1/6) = 1.47: sup|N| 0.977  |Y(R)-Y(rho)|/|Y| 5.3e-20 ; phi-splitting: last block 44.1 off-diagonal 134 ; Phi_lam-splitting: last block 6.06 off-diagonal 7.43
+  lam 0.05 |sigma| 0.5 lam|sigma|^(-1/6) = 0.06: sup|N| 0.994  |Y(R)-Y(rho)|/|Y| 0.0 ; phi-splitting: last block 3.68 off-diagonal 21.2 ; Phi_lam-splitting: last block 3.37 off-diagonal 11.6
+  lam 0.05 |sigma| 1e-3 lam|sigma|^(-1/6) = 0.16: sup|N| 0.956  |Y(R)-Y(rho)|/|Y| 7.5e-23 ; phi-splitting: last block 6.12 off-diagonal 37.1 ; Phi_lam-splitting: last block 3.34 off-diagonal 9.8
+  lam 0.05 |sigma| 1e-5 lam|sigma|^(-1/6) = 0.34: sup|N| 0.952  |Y(R)-Y(rho)|/|Y| 1.2e-21 ; phi-splitting: last block 11.5 off-diagonal 67.6 ; Phi_lam-splitting: last block 3.34 off-diagonal 9.25
+  lam 0.05 |sigma| 1e-7 lam|sigma|^(-1/6) = 0.73: sup|N| 0.950  |Y(R)-Y(rho)|/|Y| 3.6e-20 ; phi-splitting: last block 23.7 off-diagonal 136 ; Phi_lam-splitting: last block 3.34 off-diagonal 9
+done

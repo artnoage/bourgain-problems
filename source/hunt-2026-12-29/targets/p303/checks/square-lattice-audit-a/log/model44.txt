@@ -1,0 +1,25 @@
+closing error 1.16e-29
+S_ij/eps^3 (0,1,2,3,r):
+    -2.996e-31  -7.308e-30   9.959e-05  -3.738e-04  -5.692e-30
+    -1.654e-29  -3.509e-30  -3.129e-04   1.174e-03  -5.863e-29
+     9.959e-05  -3.129e-04   7.189e-03   2.193e-02  -2.486e-28
+    -3.738e-04   1.174e-03   2.193e-02   3.633e-02   2.027e-28
+    -1.729e-29  -3.052e-29  -1.989e-28  -9.587e-30  -1.027e-28
+model 1 |h| = 11.183 |nu| = 1.934 |xi_0| = 1.247 |eta'| = 1.327 |mu'| = 2.115 |chi^| = 1.861
+  lam 0.1  |Y|/(lam^2 eps^3) = 0.00321185   leading form: 0.117338   |Y-leading|/|leading| = 1.024
+  lam 0.01  |Y|/(lam^2 eps^3) = 0.636551   leading form: 0.186705   |Y-leading|/|leading| = 4.383
+  lam 0.001  |Y|/(lam^2 eps^3) = 0.0817616   leading form: 0.194439   |Y-leading|/|leading| = 0.6014
+  lam 0.0001  |Y|/(lam^2 eps^3) = 0.183616   leading form: 0.19522   |Y-leading|/|leading| = 0.06038
+  lam 1.0e-5  |Y|/(lam^2 eps^3) = 0.194136   leading form: 0.195298   |Y-leading|/|leading| = 0.006038
+  lam 1.0e-6  |Y|/(lam^2 eps^3) = 0.19519   leading form: 0.195306   |Y-leading|/|leading| = 0.0006038
+model 2 |h| = 2.117 |nu| = 0.697 |xi_0| = 1.574 |eta'| = 1.426 |mu'| = 0.788 |chi^| = 1.477
+  lam 0.1  |Y|/(lam^2 eps^3) = 0.326396   leading form: 0.00414912   |Y-leading|/|leading| = 79.36
+  lam 0.01  |Y|/(lam^2 eps^3) = 0.0109645   leading form: 0.00264734   |Y-leading|/|leading| = 5.039
+  lam 0.001  |Y|/(lam^2 eps^3) = 0.00180435   leading form: 0.0026232   |Y-leading|/|leading| = 0.3535
+  lam 0.0001  |Y|/(lam^2 eps^3) = 0.00254063   leading form: 0.00262236   |Y-leading|/|leading| = 0.03399
+  lam 1.0e-5  |Y|/(lam^2 eps^3) = 0.00261413   leading form: 0.00262229   |Y-leading|/|leading| = 0.003385
+  lam 1.0e-6  |Y|/(lam^2 eps^3) = 0.00262147   leading form: 0.00262228   |Y-leading|/|leading| = 0.0003384
+
+real	7m6.179s
+user	1m15.435s
+sys	0m0.078s
