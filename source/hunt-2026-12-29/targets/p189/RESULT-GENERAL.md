@@ -1,4 +1,4 @@
-*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). Two other AI agents divided the audit of the first version: `AUDIT-GENERAL-A.md` (Sections 0 to 4) and `AUDIT-GENERAL-B.md` (Sections 5 to 9). They found every statement and every proof correct. This is the second version; it contains the corrections of the second audit (credits, wording, one short justification, and the remark at the end of Section 8.1) and, in Sections 3.2 and 4.5, three explanations that the first audit suggests. The sha256 of the file before these three explanations and this heading is 4d7b322a5c77054bb6a953878c9a3d8fd144c8a1a17a0159ff035287db69bd4c. The proof is unrefereed and has not been checked by a human.*
+*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). Two other AI agents divided the audit of the first version: `AUDIT-GENERAL-A.md` (Sections 0 to 4) and `AUDIT-GENERAL-B.md` (Sections 5 to 9). They found every statement and every proof correct. This is the second version; it contains the corrections of the second audit (credits, wording, one short justification, and the remark at the end of Section 8.1) and, in Sections 3.2, 4.3 and 4.5, four explanations that the first audit suggests. The sha256 of the file before these four explanations and this heading is 4d7b322a5c77054bb6a953878c9a3d8fd144c8a1a17a0159ff035287db69bd4c. The proof is unrefereed and has not been checked by a human.*
 
 # The maximum does not decay like a power of time for the random discrete nonlinear Schrödinger equation: every dimension in the localized regime, and a better exponent in dimension one
 
@@ -266,7 +266,7 @@ The numbers \(a_1,\dots,a_5\ge1\) are chosen in this order; each \(a_i\) depends
 
 \[ R\ge8d+6 . \tag{4.6}\]
 
-So "for large \(N\)" is no restriction in the following.
+So "for large \(N\)" is no restriction in the following. Here and in the rest of Section 4, "for large \(N\)" means: for all \(N\ge N_0\), where \(N_0\) depends only on \(A,D,B,\rho_0,C_{\rm loc},g\) and \(a_1,\dots,a_5\), but not on \(m\) and \(k\). (The number \(m\) enters only through \(m\le N^{1/2}\) and through exponents that improve when \(m\) grows.)
 
 Let \(\Lambda^0=\{z\in\Lambda:\Lambda_{d+1}(z)\subset\Lambda\}\). For \(z\in\Lambda^0\) let \(Y_z=\{y:y\sim z\}\), a set of \(2D\) points, no two of which are neighbours, and
 
