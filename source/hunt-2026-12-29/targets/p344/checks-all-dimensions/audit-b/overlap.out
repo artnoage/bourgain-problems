@@ -1,0 +1,22 @@
+lacunary x lacunary M=8 g=8 caps=  64 dyadic R tested=  19  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:   9 scales, max O/slab=1.000, max L2 ratio=0.956, max number of cells with a common frequency=7
+lacunary x lacunary M=12 g=8 caps= 144 dyadic R tested=  31  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  15 scales, max O/slab=1.000, max L2 ratio=0.967, max number of cells with a common frequency=11
+lacunary x lacunary M=16 g=8 caps= 256 dyadic R tested=  43  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  21 scales, max O/slab=1.000, max L2 ratio=0.973, max number of cells with a common frequency=15
+lacunary x lacunary M=16 g=64 caps= 256 dyadic R tested=  85  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  42 scales, max O/slab=1.000, max L2 ratio=0.973, max number of cells with a common frequency=15
+lacunary, random weights   caps= 256 dyadic R tested=  43  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  18 scales, max O/slab=1.000, max L2 ratio=0.837, max number of cells with a common frequency=15
+Cantor x Cantor 3 g=16     caps=  64 dyadic R tested=   9  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:   8 scales, max O/slab=1.000, max L2 ratio=0.912, max number of cells with a common frequency=4
+Cantor x Cantor 4 g=16     caps= 256 dyadic R tested=  13  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  12 scales, max O/slab=1.000, max L2 ratio=0.884, max number of cells with a common frequency=8
+Cantor x Cantor 4 g=256    caps= 256 dyadic R tested=  25  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  24 scales, max O/slab=1.000, max L2 ratio=0.884, max number of cells with a common frequency=8
+Cantor x lacunary          caps= 256 dyadic R tested=  61  max O(zeta)/slab mass=1.000  max ||sum h_Q||^2/(max O * sum m_Q^-1||h_Q||^2)=1.000  max O/total=1.000
+                             only R with all m_Q <= total/4:  18 scales, max O/slab=1.000, max L2 ratio=1.000, max number of cells with a common frequency=16
+
+real	0m40.205s
+user	0m34.710s
+sys	0m0.161s

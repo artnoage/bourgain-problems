@@ -1,0 +1,8 @@
+2.2 phase True ; defect True
+det s**5
+2.3(iii) True
+2.3(ii) True
+Cor D, standard torus True
+Cor D, irrational: remainder free of k: True  remainder = N*(N*b1*t + N*b2*t + N*b3*t - x1 - x2 - x3)
+(4.1): all sampled ratios <= C_1; e.g. d=3,b=2,j=3,J=3,L=1,A=5: 10.578845012653346 C_1= 15.464101615137753
+exit 0

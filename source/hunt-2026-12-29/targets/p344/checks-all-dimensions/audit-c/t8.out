@@ -1,0 +1,11 @@
+m=3 N=64 p=3.0 r=inf ratio(a=1)=1.4285 best=1.4285 (one)  23s [('one', np.float64(1.4285)), ('cantor', np.float64(1.3497)), ('rand2', np.float64(1.3283))]
+m=3 N=64 p=3.0 r=4.0 ratio(a=1)=1.4285 best=1.4307 (one)  31s [('one', np.float64(1.4307)), ('cantor', np.float64(1.3512)), ('rand2', np.float64(1.3283))]
+m=3 N=64 p=3.0 r=2.0 ratio(a=1)=1.4285 best=1.4723 (one)  64s [('one', np.float64(1.4723)), ('cantor', np.float64(1.32)), ('rand2', np.float64(1.329))]
+m=3 N=64 p=3.2 r=inf ratio(a=1)=1.5980 best=1.5980 (one)  25s [('one', np.float64(1.598)), ('cantor', np.float64(1.5433)), ('rand2', np.float64(1.3974))]
+m=3 N=64 p=3.2 r=4.0 ratio(a=1)=1.5980 best=1.6038 (cantor)  29s [('one', np.float64(1.6038)), ('cantor', np.float64(1.6038)), ('rand2', np.float64(1.3974))]
+m=3 N=64 p=3.2 r=2.0 ratio(a=1)=1.5980 best=1.6647 (one)  58s [('one', np.float64(1.6647)), ('cantor', np.float64(1.641)), ('rand2', np.float64(1.3984))]
+m=3 N=128 p=3.0 r=2.0 ratio(a=1)=1.4414 best=1.4908 (one)  237s [('one', np.float64(1.4908)), ('cantor', np.float64(1.3259))]
+m=3 N=128 p=3.0 r=inf ratio(a=1)=1.4414 best=1.4414 (one)  24s [('one', np.float64(1.4414)), ('cantor', np.float64(1.3679))]
+m=3 N=128 p=3.2 r=2.0 ratio(a=1)=1.6341 best=1.7118 (one)  250s [('one', np.float64(1.7118)), ('cantor', np.float64(1.4006))]
+m=3 N=128 p=3.2 r=inf ratio(a=1)=1.6341 best=1.6341 (one)  27s [('one', np.float64(1.6341)), ('cantor', np.float64(1.5689))]
+done

@@ -1,0 +1,459 @@
+n=3: raise rank 1->2, i=1, R=0.009769, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 2.5632e-63
+     off-diagonal block of B_new : 1.6117e-65
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.4117e-60
+     w_new identity : 3.1115e-61
+n=3: raise rank 2->3, i=1, R=0.02853, |zl-zh|/R=1.001
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 7.5965e-65
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.4853e-59
+     w_new identity : 3.2035e-55
+== n=3 trial 0: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 4.2227e-60
+     |nu|/(2 sqrt n) : 0.40833
+     n_i.nu-1 : 7.7788e-61
+     (3.5) rel : 6.4886e-53
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.040944
+     singular values u_j : [['800.0', '40.0'], ['3.97e+4', '28.3'], ['800.0', '40.0']]
+     beta : ['1.0', '0.0285', '1.0']
+== n=3 trial 1: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 5.4182e-57
+     |nu|/(2 sqrt n) : 0.40825
+     n_i.nu-1 : 1.6899e-57
+     (3.5) rel : 5.4528e-49
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.059276
+     singular values u_j : [['1.37e+6', '28.3'], ['800.0', '40.0'], ['800.0', '40.0']]
+     beta : ['0.000828', '1.0', '1.0']
+== n=3 trial 2: Section 3
+     B-LL^T : 1.5193e-64
+     (3.2) rel : 2.8358e-58
+     |nu|/(2 sqrt n) : 0.40827
+     n_i.nu-1 : 2.5125e-59
+     (3.5) rel : 1.4754e-51
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.31126
+     singular values u_j : [['7.33e+4', '28.3'], ['800.0', '40.0'], ['800.0', '40.0']]
+     beta : ['0.0154', '1.0', '1.0']
+n=4: raise rank 1->2, i=1, R=0.0006158, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 7.7788e-62
+     off-diagonal block of B_new : 9.3372e-64
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 3.952e-60
+     w_new identity : 0.0
+n=4: raise rank 2->3, i=2, R=0.00286, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 7.7788e-62
+     off-diagonal block of B_new : 1.2881e-63
+     B_V - I : 7.7788e-62
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.5319e-56
+     w_new identity : 7.7788e-62
+n=4: raise rank 3->4, i=2, R=0.002102, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.5193e-64
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 4.9378e-54
+     w_new identity : 0.0
+== n=4 trial 0: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 8.4095e-54
+     |nu|/(2 sqrt n) : 0.35355
+     n_i.nu-1 : 2.801e-54
+     (3.5) rel : 7.0357e-42
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.0049596
+     singular values u_j : [['3.76e+9', '800.0', '28.3'], ['1.6e+4', '800.0', '40.0'], ['5.38e+5', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['6.01e-6', '1.0', '0.0021', '1.0']
+== n=4 trial 1: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 7.3436e-55
+     |nu|/(2 sqrt n) : 0.35363
+     n_i.nu-1 : 8.9888e-57
+     (3.5) rel : 6.1055e-45
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.0079226
+     singular values u_j : [['3.24e+8', '800.0', '28.3'], ['1.6e+4', '800.0', '40.0'], ['3.87e+4', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['7.0e-5', '1.0', '0.0292', '1.0']
+== n=4 trial 2: Section 3
+     B-LL^T : 6.4835e-67
+     (3.2) rel : 2.8403e-56
+     |nu|/(2 sqrt n) : 0.35356
+     n_i.nu-1 : 3.436e-57
+     (3.5) rel : 8.1575e-45
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.06161
+     singular values u_j : [['1.6e+4', '800.0', '40.0'], ['4.02e+8', '800.0', '28.3'], ['1.67e+5', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['1.0', '5.63e-5', '0.00676', '1.0']
+n=5: raise rank 1->2, i=1, R=0.001213, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 7.7788e-62
+     off-diagonal block of B_new : 6.485e-64
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 3.242e-60
+     w_new identity : 4.2472e-59
+n=5: raise rank 2->3, i=1, R=0.004513, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 3.5083e-62
+     off-diagonal block of B_new : 2.709e-63
+     B_V - I : 7.7788e-62
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 8.5293e-57
+     w_new identity : 7.7788e-62
+n=5: raise rank 3->4, i=1, R=0.002071, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.143e-61
+     Hessian (W5) vs B_new : 2.2277e-63
+     off-diagonal block of B_new : 1.2003e-63
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 6.7971e-53
+     w_new identity : 0.0
+n=5: raise rank 4->5, i=1, R=0.0003655, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1162e-61
+     Hessian (W5) vs B_new : 7.5965e-65
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 5.9142e-50
+     w_new identity : 1.5931e-58
+== n=5 trial 0: Section 3
+     B-LL^T : 3.2687e-66
+     (3.2) rel : 1.2325e-49
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 1.6426e-50
+     (3.5) rel : 6.5167e-34
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.00032133
+     singular values u_j : [['3.2e+5', '1.6e+4', '800.0', '40.0'], ['1.32e+14', '1.6e+4', '800.0', '28.3'], ['2.99e+10', '3.2e+5', '800.0', '28.3'], ['3.1e+6', '3.2e+5', '1.6e+4', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0']]
+     beta : ['1.0', '3.42e-9', '7.57e-7', '0.000365', '1.0']
+== n=5 trial 1: Section 3
+     B-LL^T : 1.5193e-64
+     (3.2) rel : 2.5681e-50
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 5.2883e-51
+     (3.5) rel : 1.8223e-33
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 1.5473e-5
+     singular values u_j : [['7.04e+7', '3.2e+5', '566.0', '40.0'], ['2.64e+14', '7.04e+7', '566.0', '28.3'], ['3.09e+10', '3.2e+5', '800.0', '28.3'], ['3.09e+10', '3.2e+5', '800.0', '28.3'], ['7.04e+7', '3.2e+5', '566.0', '40.0']]
+     beta : ['1.0', '1.71e-9', '0.00228', '0.00228', '1.0']
+== n=5 trial 2: Section 3
+     B-LL^T : 2.2789e-64
+     (3.2) rel : 2.0437e-50
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 7.3258e-51
+     (3.5) rel : 8.5699e-37
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.001558
+     singular values u_j : [['3.2e+5', '1.6e+4', '800.0', '40.0'], ['4.06e+12', '1.6e+4', '800.0', '28.3'], ['5.98e+9', '3.2e+5', '800.0', '28.3'], ['3.2e+5', '1.52e+5', '1.6e+4', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0']]
+     beta : ['1.0', '1.11e-7', '3.78e-6', '0.00744', '1.0']
+n=3: raise rank 1->2, i=1, R=0.02074, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1985e-61
+     Hessian (W5) vs B_new : 7.652e-64
+     off-diagonal block of B_new : 7.652e-64
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.129e-60
+     w_new identity : 1.478e-58
+n=3: raise rank 2->3, i=1, R=0.0005727, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 7.5965e-65
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.5382e-57
+     w_new identity : 7.7788e-62
+== n=3 trial 0: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 1.2544e-58
+     |nu|/(2 sqrt n) : 0.40825
+     n_i.nu-1 : 7.2965e-59
+     (3.5) rel : 1.8018e-49
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.17917
+     singular values u_j : [['800.0', '40.0'], ['1.98e+6', '28.3'], ['800.0', '40.0']]
+     beta : ['1.0', '0.000573', '1.0']
+== n=3 trial 1: Section 3
+     B-LL^T : 2.8943e-66
+     (3.2) rel : 2.3817e-59
+     |nu|/(2 sqrt n) : 0.40825
+     n_i.nu-1 : 7.7788e-61
+     (3.5) rel : 2.921e-50
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.31432
+     singular values u_j : [['800.0', '40.0'], ['1.02e+6', '28.3'], ['800.0', '40.0']]
+     beta : ['1.0', '0.00111', '1.0']
+== n=3 trial 2: Section 3
+     B-LL^T : 5.1689e-67
+     (3.2) rel : 3.0727e-57
+     |nu|/(2 sqrt n) : 0.40825
+     n_i.nu-1 : 2.8431e-58
+     (3.5) rel : 4.5609e-49
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.095157
+     singular values u_j : [['800.0', '40.0'], ['1.74e+6', '28.3'], ['800.0', '40.0']]
+     beta : ['1.0', '0.000649', '1.0']
+n=4: raise rank 1->2, i=1, R=0.009173, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.5558e-61
+     off-diagonal block of B_new : 3.2776e-64
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.6873e-60
+     w_new identity : 4.7314e-59
+n=4: raise rank 2->3, i=1, R=0.01534, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 7.7788e-62
+     off-diagonal block of B_new : 2.3403e-63
+     B_V - I : 7.7788e-62
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.5977e-57
+     w_new identity : 4.9784e-60
+n=4: raise rank 3->4, i=3, R=0.0004098, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.143e-61
+     Hessian (W5) vs B_new : 2.2789e-64
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.4279e-54
+     w_new identity : 7.7788e-62
+== n=4 trial 0: Section 3
+     B-LL^T : 2.2789e-64
+     (3.2) rel : 3.3576e-55
+     |nu|/(2 sqrt n) : 0.35355
+     n_i.nu-1 : 2.6177e-56
+     (3.5) rel : 4.4328e-43
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.0033963
+     singular values u_j : [['2.76e+6', '1.6e+4', '28.3'], ['3.6e+9', '800.0', '28.3'], ['1.6e+4', '800.0', '40.0'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['0.00041', '6.29e-6', '1.0', '1.0']
+== n=4 trial 1: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 9.1648e-55
+     |nu|/(2 sqrt n) : 0.35355
+     n_i.nu-1 : 8.0977e-55
+     (3.5) rel : 2.6508e-42
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.004641
+     singular values u_j : [['1.6e+4', '800.0', '40.0'], ['1.58e+10', '800.0', '28.3'], ['9.6e+5', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['1.0', '1.43e-6', '0.00118', '1.0']
+== n=4 trial 2: Section 3
+     B-LL^T : 1.5193e-64
+     (3.2) rel : 3.5058e-54
+     |nu|/(2 sqrt n) : 0.35361
+     n_i.nu-1 : 2.2001e-56
+     (3.5) rel : 3.282e-43
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.016098
+     singular values u_j : [['2.38e+9', '800.0', '28.3'], ['1.6e+4', '800.0', '40.0'], ['4.39e+4', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['9.51e-6', '1.0', '0.0258', '1.0']
+n=5: raise rank 1->2, i=1, R=0.003223, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 2.3336e-61
+     off-diagonal block of B_new : 1.2168e-63
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.7177e-60
+     w_new identity : 4.7606e-59
+n=5: raise rank 2->3, i=2, R=0.002357, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 3.1115e-61
+     off-diagonal block of B_new : 1.3874e-63
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.4145e-56
+     w_new identity : 9.7235e-63
+n=5: raise rank 3->4, i=2, R=0.006492, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.5558e-61
+     off-diagonal block of B_new : 1.2769e-63
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 3.1616e-53
+     w_new identity : 9.9568e-60
+n=5: raise rank 4->5, i=2, R=0.001009, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 7.5965e-65
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 3.4838e-50
+     w_new identity : 1.9914e-59
+== n=5 trial 0: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 3.0972e-50
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 1.9185e-51
+     (3.5) rel : 2.914e-35
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.0018864
+     singular values u_j : [['2.93e+13', '1.6e+4', '800.0', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0'], ['3.46e+9', '3.2e+5', '800.0', '28.3'], ['1.12e+6', '3.2e+5', '1.6e+4', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0']]
+     beta : ['1.54e-8', '1.0', '6.55e-6', '0.00101', '1.0']
+== n=5 trial 1: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 2.8842e-51
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 3.9483e-52
+     (3.5) rel : 1.361e-37
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 2.9107e-5
+     singular values u_j : [['6.32e+11', '2.63e+6', '566.0', '28.3'], ['8.04e+8', '3.2e+5', '800.0', '28.3'], ['2.63e+6', '3.2e+5', '566.0', '40.0'], ['8.04e+8', '3.2e+5', '800.0', '28.3'], ['2.63e+6', '3.2e+5', '566.0', '40.0']]
+     beta : ['7.16e-7', '0.00327', '1.0', '0.00327', '1.0']
+== n=5 trial 2: Section 3
+     B-LL^T : 2.2789e-64
+     (3.2) rel : 9.6818e-51
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 1.8586e-51
+     (3.5) rel : 1.7251e-36
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 1.2404e-7
+     singular values u_j : [['5.59e+12', '1.6e+4', '800.0', '28.3'], ['1.15e+10', '1.6e+4', '566.0', '40.0'], ['5.59e+12', '4.45e+6', '566.0', '28.3'], ['5.59e+12', '1.6e+4', '800.0', '28.3'], ['1.15e+10', '1.6e+4', '566.0', '40.0']]
+     beta : ['0.00206', '1.0', '1.05e-5', '0.00206', '1.0']
+n=3: raise rank 1->2, i=1, R=0.0004657, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.5558e-61
+     off-diagonal block of B_new : 1.3445e-63
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.9573e-60
+     w_new identity : 0.0
+n=3: raise rank 2->3, i=1, R=0.01518, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 1.5193e-64
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.0138e-58
+     w_new identity : 4.9784e-60
+== n=3 trial 0: Section 3
+     B-LL^T : 2.2789e-64
+     (3.2) rel : 3.0561e-58
+     |nu|/(2 sqrt n) : 0.40827
+     n_i.nu-1 : 9.1945e-59
+     (3.5) rel : 1.2224e-51
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.33538
+     singular values u_j : [['800.0', '40.0'], ['7.45e+4', '28.3'], ['800.0', '40.0']]
+     beta : ['1.0', '0.0152', '1.0']
+== n=3 trial 1: Section 3
+     B-LL^T : 1.5193e-64
+     (3.2) rel : 8.3536e-59
+     |nu|/(2 sqrt n) : 0.40831
+     n_i.nu-1 : 1.089e-60
+     (3.5) rel : 1.1572e-52
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.085063
+     singular values u_j : [['4.58e+4', '28.3'], ['800.0', '40.0'], ['800.0', '40.0']]
+     beta : ['0.0247', '1.0', '1.0']
+== n=3 trial 2: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 1.1869e-58
+     |nu|/(2 sqrt n) : 0.40826
+     n_i.nu-1 : 1.5558e-60
+     (3.5) rel : 6.1936e-52
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.14953
+     singular values u_j : [['1.23e+5', '28.3'], ['800.0', '40.0'], ['800.0', '40.0']]
+     beta : ['0.00921', '1.0', '1.0']
+n=4: raise rank 1->2, i=1, R=0.002302, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.5558e-61
+     off-diagonal block of B_new : 7.519e-65
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.3585e-60
+     w_new identity : 1.5558e-61
+n=4: raise rank 2->3, i=1, R=0.003473, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 1.9305e-63
+     off-diagonal block of B_new : 2.4633e-63
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 7.2289e-57
+     w_new identity : 3.9827e-59
+n=4: raise rank 3->4, i=1, R=0.0003769, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 7.5965e-65
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.4845e-53
+     w_new identity : 4.0783e-56
+== n=4 trial 0: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 3.1675e-53
+     |nu|/(2 sqrt n) : 0.35355
+     n_i.nu-1 : 6.8192e-54
+     (3.5) rel : 2.6221e-41
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.009772
+     singular values u_j : [['1.6e+4', '800.0', '40.0'], ['1.73e+10', '800.0', '28.3'], ['3.0e+6', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['1.0', '1.31e-6', '0.000377', '1.0']
+== n=4 trial 1: Section 3
+     B-LL^T : 1.4512e-66
+     (3.2) rel : 3.3523e-55
+     |nu|/(2 sqrt n) : 0.35364
+     n_i.nu-1 : 4.4933e-56
+     (3.5) rel : 1.3834e-45
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.01672
+     singular values u_j : [['8.64e+7', '800.0', '28.3'], ['1.6e+4', '800.0', '40.0'], ['3.72e+4', '1.6e+4', '28.3'], ['1.6e+4', '800.0', '40.0']]
+     beta : ['0.000262', '1.0', '0.0304', '1.0']
+== n=4 trial 2: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 5.9945e-55
+     |nu|/(2 sqrt n) : 0.35356
+     n_i.nu-1 : 2.2345e-55
+     (3.5) rel : 3.0935e-43
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 2.9285e-6
+     singular values u_j : [['2.19e+7', '566.0', '40.0'], ['3.03e+9', '800.0', '28.3'], ['3.03e+9', '800.0', '28.3'], ['2.19e+7', '566.0', '40.0']]
+     beta : ['1.0', '0.00721', '0.00721', '1.0']
+n=5: raise rank 1->2, i=1, R=0.006821, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 0.0
+     Hessian (W5) vs B_new : 3.1115e-61
+     off-diagonal block of B_new : 5.725e-64
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.3371e-60
+     w_new identity : 1.9933e-60
+n=5: raise rank 2->3, i=2, R=0.01209, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 1.1704e-61
+     Hessian (W5) vs B_new : 3.1115e-61
+     off-diagonal block of B_new : 1.3964e-63
+     B_V - I : 1.5558e-61
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 2.1445e-57
+     w_new identity : 4.9784e-60
+n=5: raise rank 3->4, i=2, R=0.0004422, |zl-zh|/R=1.0
+     s D0 - c* Lam rho : 2.286e-61
+     Hessian (W5) vs B_new : 4.6673e-61
+     off-diagonal block of B_new : 8.2783e-64
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 3.8484e-53
+     w_new identity : 7.9655e-59
+n=5: raise rank 4->5, i=1, R=0.02598, |zl-zh|/R=1.001
+     s D0 - c* Lam rho : 2.2324e-61
+     Hessian (W5) vs B_new : 3.0386e-64
+     off-diagonal block of B_new : 0.0
+     B_V - I : 0.0
+     norm B_W (size) : 0.00125
+     g_new identity (index j of e_j/beta_j!) : 1.343e-51
+     w_new identity : 2.4892e-60
+== n=5 trial 0: Section 3
+     B-LL^T : 3.7982e-64
+     (3.2) rel : 5.9004e-52
+     |nu|/(2 sqrt n) : 0.31633
+     n_i.nu-1 : 1.2773e-52
+     (3.5) rel : 3.4166e-37
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 3.1046e-9
+     singular values u_j : [['8.46e+10', '1.6e+4', '566.0', '40.0'], ['3.26e+12', '1.6e+4', '800.0', '28.3'], ['3.26e+12', '5.12e+7', '566.0', '28.3'], ['3.26e+12', '1.6e+4', '800.0', '28.3'], ['8.46e+10', '1.6e+4', '566.0', '40.0']]
+     beta : ['1.0', '0.026', '1.15e-5', '0.026', '1.0']
+== n=5 trial 1: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 3.1474e-52
+     |nu|/(2 sqrt n) : 0.31623
+     n_i.nu-1 : 3.2825e-53
+     (3.5) rel : 1.103e-38
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 0.0020598
+     singular values u_j : [['4.11e+11', '1.6e+4', '800.0', '28.3'], ['8.99e+7', '3.2e+5', '800.0', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0'], ['3.2e+5', '1.38e+5', '1.6e+4', '28.3'], ['3.2e+5', '1.6e+4', '800.0', '40.0']]
+     beta : ['1.1e-6', '0.000252', '1.0', '0.0082', '1.0']
+== n=5 trial 2: Section 3
+     B-LL^T : 7.5965e-65
+     (3.2) rel : 5.7652e-53
+     |nu|/(2 sqrt n) : 0.31624
+     n_i.nu-1 : 4.4404e-53
+     (3.5) rel : 7.5432e-39
+     (3.8): |D.e_i|/(4|g_i^*|) (<= 1/2 expected) : 2.0085e-8
+     singular values u_j : [['3.45e+9', '1.6e+4', '566.0', '40.0'], ['4.81e+11', '1.6e+4', '800.0', '28.3'], ['4.81e+11', '1.12e+6', '566.0', '28.3'], ['4.81e+11', '1.6e+4', '800.0', '28.3'], ['3.45e+9', '1.6e+4', '566.0', '40.0']]
+     beta : ['1.0', '0.00717', '0.000144', '0.00717', '1.0']

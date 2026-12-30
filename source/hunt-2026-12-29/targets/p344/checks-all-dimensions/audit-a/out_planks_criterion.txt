@@ -1,0 +1,10 @@
+lambda_max(sum pi_l) over all admitted perturbations; bounded iff a*lambda_max <= 1
+n=3 k=3 tubes                mu=0.02 lambda_max=2.0561 : a=0.35 -> 0.720 bounded, a=0.45 -> 0.925 bounded
+n=3 k=3 tubes                mu=0.10 lambda_max=2.2701 : a=0.35 -> 0.795 bounded, a=0.45 -> 1.022 UNBOUNDED
+n=3 k=3 tubes                mu=0.30 lambda_max=2.6959 : a=0.35 -> 0.944 bounded, a=0.45 -> 1.213 UNBOUNDED
+n=3 k=2 planks(0,1)+tube     mu=0.02 lambda_max=1.0483 : a=0.70 -> 0.734 bounded, a=0.90 -> 0.943 bounded
+n=3 k=2 planks(0,1)+tube     mu=0.10 lambda_max=1.2379 : a=0.70 -> 0.866 bounded, a=0.90 -> 1.114 UNBOUNDED
+n=3 k=2 planks(0,1)+tube     mu=0.30 lambda_max=1.6386 : a=0.70 -> 1.147 UNBOUNDED, a=0.90 -> 1.475 UNBOUNDED
+n=4 k=3 planks(0,1)+2 tubes  mu=0.02 lambda_max=2.0639 : a=0.35 -> 0.722 bounded, a=0.45 -> 0.929 bounded
+n=4 k=3 planks(0,1)+2 tubes  mu=0.10 lambda_max=2.3056 : a=0.35 -> 0.807 bounded, a=0.45 -> 1.038 UNBOUNDED
+n=4 k=3 planks(0,1)+2 tubes  mu=0.30 lambda_max=2.7607 : a=0.35 -> 0.966 bounded, a=0.45 -> 1.242 UNBOUNDED

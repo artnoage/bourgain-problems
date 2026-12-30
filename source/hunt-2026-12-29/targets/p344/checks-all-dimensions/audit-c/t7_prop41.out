@@ -1,0 +1,60 @@
+one     N= 64 j=1 | p=3: LHS   1.105 RHS   2.196 ratio 0.503 | p=4: LHS   1.218 RHS   2.403 ratio 0.507 | p=5: LHS   1.365 RHS   2.655 ratio 0.514 | p=8: LHS   2.353 RHS   4.042 ratio 0.582
+one     N= 64 j=2 | p=3: LHS   1.053 RHS   2.137 ratio 0.493 | p=4: LHS   1.111 RHS   2.295 ratio 0.484 | p=5: LHS   1.184 RHS   2.525 ratio 0.469 | p=8: LHS   1.664 RHS   3.475 ratio 0.479
+one     N= 64 j=3 | p=3: LHS   1.026 RHS   2.008 ratio 0.511 | p=4: LHS   1.053 RHS   2.072 ratio 0.508 | p=5: LHS   1.086 RHS   2.278 ratio 0.477 | p=8: LHS   1.280 RHS   2.915 ratio 0.439
+one     N= 64 j=4 | p=3: LHS   1.012 RHS   1.886 ratio 0.537 | p=4: LHS   1.023 RHS   1.871 ratio 0.547 | p=5: LHS   1.036 RHS   2.045 ratio 0.506 | p=8: LHS   1.093 RHS   2.468 ratio 0.443
+one     N= 64 j=5 | p=3: LHS   1.004 RHS   1.761 ratio 0.570 | p=4: LHS   1.008 RHS   1.678 ratio 0.601 | p=5: LHS   1.011 RHS   1.809 ratio 0.559 | p=8: LHS   1.024 RHS   2.076 ratio 0.494
+one     N= 64 j=6 | p=3: LHS   1.000 RHS   1.600 ratio 0.625 | p=4: LHS   1.000 RHS   1.465 ratio 0.682 | p=5: LHS   1.000 RHS   1.542 ratio 0.648 | p=8: LHS   1.000 RHS   1.682 ratio 0.594
+one     N=128 j=1 | p=3: LHS   1.105 RHS   2.197 ratio 0.503 | p=4: LHS   1.222 RHS   2.409 ratio 0.507 | p=5: LHS   1.382 RHS   2.682 ratio 0.515 | p=8: LHS   2.784 RHS   4.610 ratio 0.604
+one     N=128 j=2 | p=3: LHS   1.054 RHS   2.140 ratio 0.493 | p=4: LHS   1.115 RHS   2.306 ratio 0.483 | p=5: LHS   1.198 RHS   2.563 ratio 0.467 | p=8: LHS   1.939 RHS   3.934 ratio 0.493
+one     N=128 j=3 | p=3: LHS   1.027 RHS   2.013 ratio 0.510 | p=4: LHS   1.057 RHS   2.089 ratio 0.506 | p=5: LHS   1.097 RHS   2.328 ratio 0.471 | p=8: LHS   1.434 RHS   3.270 ratio 0.439
+one     N=128 j=4 | p=3: LHS   1.013 RHS   1.898 ratio 0.534 | p=4: LHS   1.027 RHS   1.901 ratio 0.540 | p=5: LHS   1.044 RHS   2.113 ratio 0.494 | p=8: LHS   1.164 RHS   2.756 ratio 0.422
+one     N=128 j=5 | p=3: LHS   1.006 RHS   1.789 ratio 0.562 | p=4: LHS   1.012 RHS   1.732 ratio 0.584 | p=5: LHS   1.018 RHS   1.910 ratio 0.533 | p=8: LHS   1.050 RHS   2.346 ratio 0.447
+one     N=128 j=6 | p=3: LHS   1.002 RHS   1.678 ratio 0.597 | p=4: LHS   1.004 RHS   1.570 ratio 0.639 | p=5: LHS   1.006 RHS   1.704 ratio 0.590 | p=8: LHS   1.012 RHS   1.987 ratio 0.510
+rand    N= 64 j=1 | p=3: LHS   1.107 RHS   2.199 ratio 0.504 | p=4: LHS   1.212 RHS   2.390 ratio 0.507 | p=5: LHS   1.313 RHS   2.576 ratio 0.510 | p=8: LHS   1.603 RHS   3.105 ratio 0.516
+rand    N= 64 j=2 | p=3: LHS   1.055 RHS   2.149 ratio 0.491 | p=4: LHS   1.109 RHS   2.299 ratio 0.483 | p=5: LHS   1.162 RHS   2.474 ratio 0.470 | p=8: LHS   1.312 RHS   2.947 ratio 0.445
+rand    N= 64 j=3 | p=3: LHS   1.032 RHS   2.051 ratio 0.503 | p=4: LHS   1.064 RHS   2.130 ratio 0.500 | p=5: LHS   1.096 RHS   2.298 ratio 0.477 | p=8: LHS   1.190 RHS   2.724 ratio 0.437
+rand    N= 64 j=4 | p=3: LHS   1.014 RHS   1.962 ratio 0.517 | p=4: LHS   1.028 RHS   1.982 ratio 0.518 | p=5: LHS   1.041 RHS   2.125 ratio 0.490 | p=8: LHS   1.081 RHS   2.454 ratio 0.441
+rand    N= 64 j=5 | p=3: LHS   1.005 RHS   1.858 ratio 0.541 | p=4: LHS   1.009 RHS   1.814 ratio 0.556 | p=5: LHS   1.013 RHS   1.918 ratio 0.529 | p=8: LHS   1.026 RHS   2.120 ratio 0.484
+rand    N= 64 j=6 | p=3: LHS   1.000 RHS   1.734 ratio 0.577 | p=4: LHS   1.000 RHS   1.629 ratio 0.614 | p=5: LHS   1.000 RHS   1.690 ratio 0.592 | p=8: LHS   1.000 RHS   1.793 ratio 0.558
+rand    N=128 j=1 | p=3: LHS   1.111 RHS   2.204 ratio 0.504 | p=4: LHS   1.219 RHS   2.403 ratio 0.507 | p=5: LHS   1.324 RHS   2.597 ratio 0.510 | p=8: LHS   1.630 RHS   3.163 ratio 0.515
+rand    N=128 j=2 | p=3: LHS   1.057 RHS   2.142 ratio 0.493 | p=4: LHS   1.112 RHS   2.293 ratio 0.485 | p=5: LHS   1.167 RHS   2.488 ratio 0.469 | p=8: LHS   1.325 RHS   3.038 ratio 0.436
+rand    N=128 j=3 | p=3: LHS   1.028 RHS   2.016 ratio 0.510 | p=4: LHS   1.056 RHS   2.082 ratio 0.507 | p=5: LHS   1.083 RHS   2.277 ratio 0.475 | p=8: LHS   1.163 RHS   2.803 ratio 0.415
+rand    N=128 j=4 | p=3: LHS   1.015 RHS   1.933 ratio 0.525 | p=4: LHS   1.030 RHS   1.945 ratio 0.529 | p=5: LHS   1.044 RHS   2.127 ratio 0.491 | p=8: LHS   1.088 RHS   2.587 ratio 0.421
+rand    N=128 j=5 | p=3: LHS   1.006 RHS   1.848 ratio 0.544 | p=4: LHS   1.012 RHS   1.812 ratio 0.558 | p=5: LHS   1.018 RHS   1.962 ratio 0.519 | p=8: LHS   1.035 RHS   2.306 ratio 0.449
+rand    N=128 j=6 | p=3: LHS   1.002 RHS   1.755 ratio 0.571 | p=4: LHS   1.004 RHS   1.672 ratio 0.601 | p=5: LHS   1.006 RHS   1.784 ratio 0.564 | p=8: LHS   1.012 RHS   2.009 ratio 0.504
+k^-1/2  N= 64 j=1 | p=3: LHS   1.144 RHS   2.189 ratio 0.523 | p=4: LHS   1.296 RHS   2.383 ratio 0.544 | p=5: LHS   1.466 RHS   2.595 ratio 0.565 | p=8: LHS   2.279 RHS   3.577 ratio 0.637
+k^-1/2  N= 64 j=2 | p=3: LHS   1.102 RHS   2.173 ratio 0.507 | p=4: LHS   1.211 RHS   2.351 ratio 0.515 | p=5: LHS   1.332 RHS   2.551 ratio 0.522 | p=8: LHS   1.840 RHS   3.318 ratio 0.555
+k^-1/2  N= 64 j=3 | p=3: LHS   1.066 RHS   2.135 ratio 0.499 | p=4: LHS   1.136 RHS   2.276 ratio 0.499 | p=5: LHS   1.211 RHS   2.454 ratio 0.494 | p=8: LHS   1.486 RHS   3.003 ratio 0.495
+k^-1/2  N= 64 j=4 | p=3: LHS   1.038 RHS   2.083 ratio 0.498 | p=4: LHS   1.075 RHS   2.176 ratio 0.494 | p=5: LHS   1.113 RHS   2.321 ratio 0.480 | p=8: LHS   1.233 RHS   2.676 ratio 0.461
+k^-1/2  N= 64 j=5 | p=3: LHS   1.015 RHS   2.006 ratio 0.506 | p=4: LHS   1.030 RHS   2.030 ratio 0.507 | p=5: LHS   1.044 RHS   2.128 ratio 0.491 | p=8: LHS   1.084 RHS   2.319 ratio 0.467
+k^-1/2  N= 64 j=6 | p=3: LHS   1.000 RHS   1.853 ratio 0.540 | p=4: LHS   1.000 RHS   1.788 ratio 0.559 | p=5: LHS   1.000 RHS   1.827 ratio 0.547 | p=8: LHS   1.000 RHS   1.888 ratio 0.530
+k^-1/2  N=128 j=1 | p=3: LHS   1.152 RHS   2.193 ratio 0.525 | p=4: LHS   1.313 RHS   2.391 ratio 0.549 | p=5: LHS   1.496 RHS   2.615 ratio 0.572 | p=8: LHS   2.543 RHS   3.864 ratio 0.658
+k^-1/2  N=128 j=2 | p=3: LHS   1.113 RHS   2.180 ratio 0.511 | p=4: LHS   1.236 RHS   2.366 ratio 0.522 | p=5: LHS   1.376 RHS   2.585 ratio 0.532 | p=8: LHS   2.086 RHS   3.614 ratio 0.577
+k^-1/2  N=128 j=3 | p=3: LHS   1.079 RHS   2.148 ratio 0.503 | p=4: LHS   1.166 RHS   2.307 ratio 0.505 | p=5: LHS   1.264 RHS   2.514 ratio 0.503 | p=8: LHS   1.694 RHS   3.303 ratio 0.513
+k^-1/2  N=128 j=4 | p=3: LHS   1.051 RHS   2.110 ratio 0.498 | p=4: LHS   1.106 RHS   2.235 ratio 0.495 | p=5: LHS   1.166 RHS   2.418 ratio 0.482 | p=8: LHS   1.391 RHS   2.980 ratio 0.467
+k^-1/2  N=128 j=5 | p=3: LHS   1.029 RHS   2.060 ratio 0.500 | p=4: LHS   1.058 RHS   2.138 ratio 0.495 | p=5: LHS   1.088 RHS   2.288 ratio 0.476 | p=8: LHS   1.184 RHS   2.652 ratio 0.447
+k^-1/2  N=128 j=6 | p=3: LHS   1.012 RHS   1.984 ratio 0.510 | p=4: LHS   1.023 RHS   1.996 ratio 0.513 | p=5: LHS   1.034 RHS   2.098 ratio 0.493 | p=8: LHS   1.065 RHS   2.298 ratio 0.464
+cantor  N= 64 j=1 | p=3: LHS   1.090 RHS   2.170 ratio 0.502 | p=4: LHS   1.173 RHS   2.323 ratio 0.505 | p=5: LHS   1.250 RHS   2.462 ratio 0.508 | p=8: LHS   1.458 RHS   2.805 ratio 0.520
+cantor  N= 64 j=2 | p=3: LHS   1.090 RHS   2.042 ratio 0.534 | p=4: LHS   1.173 RHS   2.112 ratio 0.555 | p=5: LHS   1.250 RHS   2.272 ratio 0.550 | p=8: LHS   1.458 RHS   2.655 ratio 0.549
+cantor  N= 64 j=3 | p=3: LHS   1.032 RHS   2.006 ratio 0.514 | p=4: LHS   1.061 RHS   2.030 ratio 0.523 | p=5: LHS   1.087 RHS   2.130 ratio 0.510 | p=8: LHS   1.159 RHS   2.326 ratio 0.498
+cantor  N= 64 j=4 | p=3: LHS   1.032 RHS   1.896 ratio 0.544 | p=4: LHS   1.061 RHS   1.866 ratio 0.568 | p=5: LHS   1.087 RHS   1.984 ratio 0.548 | p=8: LHS   1.159 RHS   2.216 ratio 0.523
+cantor  N= 64 j=5 | p=3: LHS   1.000 RHS   1.794 ratio 0.558 | p=4: LHS   1.000 RHS   1.707 ratio 0.586 | p=5: LHS   1.000 RHS   1.758 ratio 0.569 | p=8: LHS   1.000 RHS   1.841 ratio 0.543
+cantor  N= 64 j=6 | p=3: LHS   1.000 RHS   1.707 ratio 0.586 | p=4: LHS   1.000 RHS   1.595 ratio 0.627 | p=5: LHS   1.000 RHS   1.660 ratio 0.602 | p=8: LHS   1.000 RHS   1.771 ratio 0.565
+cantor  N=128 j=1 | p=3: LHS   1.102 RHS   2.191 ratio 0.503 | p=4: LHS   1.199 RHS   2.369 ratio 0.506 | p=5: LHS   1.293 RHS   2.539 ratio 0.509 | p=8: LHS   1.572 RHS   3.015 ratio 0.521
+cantor  N=128 j=2 | p=3: LHS   1.046 RHS   2.115 ratio 0.495 | p=4: LHS   1.090 RHS   2.231 ratio 0.488 | p=5: LHS   1.132 RHS   2.380 ratio 0.476 | p=8: LHS   1.260 RHS   2.741 ratio 0.460
+cantor  N=128 j=3 | p=3: LHS   1.046 RHS   2.042 ratio 0.512 | p=4: LHS   1.090 RHS   2.112 ratio 0.516 | p=5: LHS   1.132 RHS   2.272 ratio 0.498 | p=8: LHS   1.260 RHS   2.655 ratio 0.475
+cantor  N=128 j=4 | p=3: LHS   1.016 RHS   1.959 ratio 0.519 | p=4: LHS   1.031 RHS   1.958 ratio 0.526 | p=5: LHS   1.045 RHS   2.067 ratio 0.506 | p=8: LHS   1.087 RHS   2.279 ratio 0.477
+cantor  N=128 j=5 | p=3: LHS   1.016 RHS   1.896 ratio 0.536 | p=4: LHS   1.031 RHS   1.866 ratio 0.552 | p=5: LHS   1.045 RHS   1.984 ratio 0.527 | p=8: LHS   1.087 RHS   2.216 ratio 0.490
+cantor  N=128 j=6 | p=3: LHS   1.000 RHS   1.757 ratio 0.569 | p=4: LHS   1.000 RHS   1.658 ratio 0.603 | p=5: LHS   1.000 RHS   1.715 ratio 0.583 | p=8: LHS   1.000 RHS   1.811 ratio 0.552
+onetau  N= 64 j=1 | p=3: LHS   1.175 RHS   2.188 ratio 0.537 | p=4: LHS   1.349 RHS   2.373 ratio 0.568 | p=5: LHS   1.528 RHS   2.564 ratio 0.596 | p=8: LHS   2.137 RHS   3.228 ratio 0.662
+onetau  N= 64 j=2 | p=3: LHS   1.168 RHS   2.184 ratio 0.535 | p=4: LHS   1.335 RHS   2.365 ratio 0.565 | p=5: LHS   1.509 RHS   2.556 ratio 0.591 | p=8: LHS   2.099 RHS   3.205 ratio 0.655
+onetau  N= 64 j=3 | p=3: LHS   1.164 RHS   2.178 ratio 0.535 | p=4: LHS   1.328 RHS   2.353 ratio 0.565 | p=5: LHS   1.498 RHS   2.541 ratio 0.590 | p=8: LHS   2.060 RHS   3.151 ratio 0.654
+onetau  N= 64 j=4 | p=3: LHS   1.079 RHS   2.158 ratio 0.500 | p=4: LHS   1.152 RHS   2.302 ratio 0.500 | p=5: LHS   1.221 RHS   2.443 ratio 0.500 | p=8: LHS   1.421 RHS   2.796 ratio 0.508
+onetau  N= 64 j=5 | p=3: LHS   1.028 RHS   2.065 ratio 0.498 | p=4: LHS   1.053 RHS   2.121 ratio 0.497 | p=5: LHS   1.077 RHS   2.209 ratio 0.487 | p=8: LHS   1.143 RHS   2.383 ratio 0.479
+onetau  N= 64 j=6 | p=3: LHS   1.000 RHS   1.840 ratio 0.544 | p=4: LHS   1.000 RHS   1.769 ratio 0.565 | p=5: LHS   1.000 RHS   1.811 ratio 0.552 | p=8: LHS   1.000 RHS   1.877 ratio 0.533
+onetau  N=128 j=1 | p=3: LHS   1.180 RHS   2.194 ratio 0.538 | p=4: LHS   1.369 RHS   2.394 ratio 0.572 | p=5: LHS   1.582 RHS   2.621 ratio 0.604 | p=8: LHS   2.519 RHS   3.635 ratio 0.693
+onetau  N=128 j=2 | p=3: LHS   1.173 RHS   2.190 ratio 0.536 | p=4: LHS   1.356 RHS   2.386 ratio 0.568 | p=5: LHS   1.564 RHS   2.614 ratio 0.598 | p=8: LHS   2.481 RHS   3.617 ratio 0.686
+onetau  N=128 j=3 | p=3: LHS   1.170 RHS   2.184 ratio 0.536 | p=4: LHS   1.349 RHS   2.375 ratio 0.568 | p=5: LHS   1.553 RHS   2.600 ratio 0.597 | p=8: LHS   2.430 RHS   3.550 ratio 0.684
+onetau  N=128 j=4 | p=3: LHS   1.087 RHS   2.175 ratio 0.500 | p=4: LHS   1.176 RHS   2.348 ratio 0.501 | p=5: LHS   1.271 RHS   2.536 ratio 0.501 | p=8: LHS   1.639 RHS   3.147 ratio 0.521
+onetau  N=128 j=5 | p=3: LHS   1.040 RHS   2.103 ratio 0.495 | p=4: LHS   1.079 RHS   2.210 ratio 0.488 | p=5: LHS   1.118 RHS   2.361 ratio 0.474 | p=8: LHS   1.254 RHS   2.731 ratio 0.459
+onetau  N=128 j=6 | p=3: LHS   1.014 RHS   1.948 ratio 0.520 | p=4: LHS   1.027 RHS   1.942 ratio 0.529 | p=5: LHS   1.039 RHS   2.053 ratio 0.506 | p=8: LHS   1.078 RHS   2.269 ratio 0.475
