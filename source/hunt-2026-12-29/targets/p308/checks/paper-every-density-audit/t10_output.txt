@@ -1,0 +1,18 @@
+gap 0.5/(j+2)  intervals 2177  measure 0.747
+  sigma=1e-03  max over X of the mean of |mu| = 0.6173   (sup of |mu| on the sample 1.53, fraction of s used 1.00)
+  sigma=1e-04  max over X of the mean of |mu| = 0.6644   (sup of |mu| on the sample 1.72, fraction of s used 0.92)
+  sigma=1e-05  max over X of the mean of |mu| = 0.5322   (sup of |mu| on the sample 1.28, fraction of s used 0.75)
+  sigma=1e-06  max over X of the mean of |mu| = 0.4127   (sup of |mu| on the sample 1.43, fraction of s used 0.87)
+  sigma=1e-07  max over X of the mean of |mu| = 0.3859   (sup of |mu| on the sample 1.12, fraction of s used 0.74)
+gap 0.5*0.8^j  intervals 2177  measure 0.161
+  sigma=1e-03  max over X of the mean of |mu| = 0.9631   (sup of |mu| on the sample 2.00, fraction of s used 0.68)
+  sigma=1e-04  max over X of the mean of |mu| = 0.7360   (sup of |mu| on the sample 2.77, fraction of s used 0.83)
+  sigma=1e-05  max over X of the mean of |mu| = 0.8190   (sup of |mu| on the sample 7.10, fraction of s used 0.53)
+  sigma=1e-06  max over X of the mean of |mu| = 0.5048   (sup of |mu| on the sample 2.99, fraction of s used 0.53)
+  sigma=1e-07  max over X of the mean of |mu| = 0.3911   (sup of |mu| on the sample 2.29, fraction of s used 0.70)
+constant gap 0.1 (c_0 is no density point)  intervals 2177  measure 0.870
+  sigma=1e-03  max over X of the mean of |mu| = 0.8044   (sup of |mu| on the sample 2.92, fraction of s used 0.91)
+  sigma=1e-04  max over X of the mean of |mu| = 0.9833   (sup of |mu| on the sample 3.23, fraction of s used 0.63)
+  sigma=1e-05  max over X of the mean of |mu| = 0.7356   (sup of |mu| on the sample 2.34, fraction of s used 0.87)
+  sigma=1e-06  max over X of the mean of |mu| = 1.2340   (sup of |mu| on the sample 14.04, fraction of s used 0.51)
+  sigma=1e-07  max over X of the mean of |mu| = 0.9276   (sup of |mu| on the sample 4.21, fraction of s used 0.57)

@@ -1,0 +1,1852 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={A polynomial lower bound for the Lyapunov exponents of the Anderson model on strips with a bounded single-site density},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=1.5em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\La}{\Lambda}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\rinf}{\norm{\rho}_\infty}
+\newcommand{\ol}{\overline}
+\newcommand{\tran}{{\mathsf{T}}}
+% site matrix, ports, energy, shares
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\Ups}{\Upsilon}
+\newcommand{\En}{\mathcal{E}}
+\newcommand{\Sh}{\mathcal{M}}
+\newcommand{\rc}{\mathsf{c}}
+% cell
+\newcommand{\bd}{\Gamma}
+\newcommand{\col}{\mathcal{Y}}
+\newcommand{\fr}{\mathfrak{f}}
+\newcommand{\tT}{\mathcal{T}}
+\newcommand{\sK}{\mathsf{K}}
+\newcommand{\sr}{\mathsf{r}}
+\newcommand{\st}{\mathsf{t}}
+\newcommand{\sg}{\mathsf{g}}
+\newcommand{\xx}{\mathfrak{x}}
+\newcommand{\Nb}{\mathsf{N}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\bz}{\mathbf{z}}
+\newcommand{\bq}{\mathbf{q}}
+\newcommand{\bg}{\mathbf{g}}
+\newcommand{\by}{\mathbf{y}}
+\newcommand{\bx}{\mathbf{x}}
+\newcommand{\bh}{\mathbf{h}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bff}{\mathbf{f}}
+\newcommand{\Cp}{C_{\mathrm p}}
+\newcommand{\hp}{\hat p}
+\newcommand{\hw}{\hat w}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\dv}{\mathsf{d}}
+\newcommand{\Law}{\mathcal{P}}
+\newcommand{\dens}{\mathfrak{p}}
+\newcommand{\rden}{\vartheta}
+\newcommand{\pw}{\varpi}
+% designs
+\newcommand{\pj}{\varrho}
+\newcommand{\sfj}{\mathsf{f}}
+\newcommand{\ssj}{\mathsf{s}}
+\newcommand{\sbj}{\mathsf{b}}
+\newcommand{\pa}{\varkappa}
+\newcommand{\sa}{\mathsf{a}}
+\newcommand{\sD}{\mathsf{D}}
+% strip
+\newcommand{\bL}{\bar L}
+\newcommand{\tile}{\square}
+\newcommand{\Kap}{\mathcal{K}}
+\newcommand{\Om}{\Omega_{\mathrm{g}}}
+\newcommand{\cost}{\mathfrak{d}}
+\newcommand{\sv}{\mathfrak{s}}
+\newcommand{\sG}{\mathsf{G}}
+\newcommand{\sGh}{\mathsf{G}^{\mathsf{h}}}
+\newcommand{\Good}{\mathsf{Good}}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\dep}{dep}
+\DeclareMathOperator{\stt}{st}
+\DeclareMathOperator{\sign}{sign}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+
+\begin{document}
+
+\title[Lyapunov exponents on strips]{A polynomial lower bound for the Lyapunov exponents\\ of the Anderson model on strips\\ with a bounded single-site density}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 82B44, 47B80; Secondary 37H15, 60H25, 81Q10}
+
+\keywords{Anderson model, strip, Lyapunov exponent, localization length, scattering matrix, Cauchy transform}
+
+\begin{abstract}
+We consider the Anderson model $H=A+V$ on the strip $\Z\times(\Z/W\Z)$. The site potentials are independent with a common bounded density $\rho$ that has a finite absolute moment of some positive order. Let $\gamma_W(E)$ be the smallest non-negative Lyapunov exponent at the energy $E$. Bourgain (2013) proved a lower bound that is roughly exponentially small in $W$, and wrote that a powerlike behaviour could be conjectured. We prove $\gamma_W(E)\ge c\,W^{-150}$ for all $W\ge3$ and all real $E$, where $c>0$ depends only on $\rho$. So almost surely every eigenfunction decays exponentially at least with the rate $c\,W^{-150}$. No interval is needed on which $\rho$ is bounded below. The proof uses absorbing ports, which are closed one after the other in a random order; this method comes in part from recent unrefereed work on the planar model. The main new part is an inequality for one cell with a narrow resonance at its centre, for potentials in an arbitrary set of positive measure and for an arbitrary environment of the cell; for uniform laws such an inequality is contained in that work. The exponent is not optimized, the constant is not effective, and singular laws, for example Bernoulli laws, are not covered. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $W\ge3$ and $\Z_W=\Z/W\Z$. In the graph $\Z\times\Z_W$ the site $(j,i)$ has the four neighbours $(j\pm1,i)$ and $(j,i\pm1)$. Let $A$ be the adjacency matrix of this graph, $(Au)_x=\sum_{y\sim x}u_y$. The Anderson model on the strip is the operator $H=A+V$, where $V$ is the multiplication by independent real random variables $V_x$, $x\in\Z\times\Z_W$, with a common law. A coupling constant is contained in this law. For real $E$ the equation $(H-E)u=0$ is a recursion for the restrictions of $u$ to the slices $\{j\}\times\Z_W$, and its transfer matrices are independent random matrices in $\mathrm{Sp}(2W,\R)$. Let $\gamma_W(E)\ge0$ be the smallest non-negative Lyapunov exponent of their products; the definition is recalled in Section~\ref{subsec:exponents}. Its inverse is an upper bound for the localization length of the strip: if the law of $V_x$ has a density with a finite absolute moment of some positive order, then almost surely every eigenfunction with an eigenvalue $E$ decays exponentially at least with the rate $\gamma_W(E)$, by \cite[Theorem~1]{MS22}. For every fixed $W$ it is known that $\gamma_W(E)>0$. The question is how small this number can be if $W$ is large.
+
+Bourgain \cite[Section~1]{Bo13} wrote about this model, with $SO$ for ``Schr\"odinger operator'':
+\begin{quote}
+``We settle here for the modest goal of establishing an explicit upper bound on the localization length for random $SO$ on a $W$-strip, assuming for simplicity that the site distribution of the potential has a bounded density. It is possible to adjust the argument to treat other (continuous) densities, but definitively the Bernoulli model is not captured (mainly due to the lack of a quantitative Wegner estimate in the Bernoulli-setting). Our estimate is roughly exponential in $W$ (while one could again conjecture that a powerlike behavior is the true answer).''
+\end{quote}
+His lower bound for the positive exponents is $C^{-W(\log W)^4}$ \cite[Corollary~6]{Bo13}. In a later paper he wrote about strips of the width $d$ that the true behaviour of the exponents ``is believed to be rather of the form $d^{-C}$'' \cite[Section~1, Comment]{Bo17}. So the question is whether $\gamma_W(E)\ge c\,W^{-C}$ for every bounded density.
+
+\subsection{Results}\label{subsec:results}
+
+\begin{theorem}\label{thm:main}
+Let $\rho$ be a bounded probability density on $\R$ with $\int|v|^\beta\rho(v)\,dv<\infty$ for some $\beta>0$. For every real $E$ there is a constant $c=c(\rho,E)>0$ with
+\[
+\gamma_W(E)\ge c\,W^{-150}\qquad\text{for all }W\ge3 .
+\]
+\end{theorem}
+
+The theorem needs no interval on which $\rho$ is bounded below by a positive constant. For example, $\rho$ can be the normalized indicator function of a compact nowhere dense set of positive measure. The moment condition is an assumption that is not in the quotation above; its role is discussed in Section~\ref{sec:open}.
+
+\begin{theorem}\label{thm:far}
+Let $\rho$ be a probability density on $\R$ with $\int|v|^\beta\rho(v)\,dv<\infty$ for some $\beta>0$, and let $E$ be a real number with $\dist(E,\supp\rho)\ge4$. Then $\zeta:=\int4|v-E|^{-1}\rho(v)\,dv<1$, and
+\[
+\gamma_W(E)\ge\log\frac1\zeta>0\qquad\text{for all }W\ge3 .
+\]
+\end{theorem}
+
+Here the bound does not depend on $W$. As $\norm A=4$, the spectrum of $H$ is almost surely contained in the set $\{E:\dist(E,\supp\rho)\le4\}$. So the energies in Theorem~\ref{thm:far} are almost surely outside the spectrum, except possibly those whose distance to $\supp\rho$ is exactly $4$. The next theorem treats all energies together.
+
+\begin{theorem}\label{thm:uniform}
+Let $\rho$ be a bounded probability density on $\R$ with $\int|v|^\beta\rho(v)\,dv<\infty$ for some $\beta>0$.
+\begin{enumerate}
+\item[(a)] There is $c=c(\rho)>0$ with $\gamma_W(E)\ge c\,W^{-150}$ for all real $E$ and all $W\ge3$.
+\item[(b)] If $\dist(E_*,\supp\rho)\ge4$, then there are $\delta_0>0$ and $c>0$ with $\gamma_W(E)\ge c$ for all $|E-E_*|\le\delta_0$ and all $W\ge3$.
+\item[(c)] $\inf_{W\ge3}\gamma_W(E)\to\infty$ as $|E|\to\infty$. In particular there is $E_1=E_1(\rho)<\infty$ with $\gamma_W(E)\ge\log2$ for all real $E$ with $|E|\ge E_1$ and all $W\ge3$.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{cor:loc}
+Let $\rho$ and $c=c(\rho)$ be as in Theorem~\ref{thm:uniform}(a), and let $W\ge3$. Almost surely the spectrum of $H$ is pure point, and every eigenfunction $\psi\in\ell^2(\Z\times\Z_W)$ of $H$ satisfies
+\[
+\limsup_{|j|\to\infty}\frac1{|j|}\log|\psi_j|\le-c\,W^{-150},
+\]
+where $\psi_j$ is the restriction of $\psi$ to the slice $j$.
+\end{corollary}
+
+The set of all $E$ with $\dist(E,\supp\rho)\ge4$ is closed. So (b), (c) and compactness give one constant $c>0$ with $\gamma_W(E)\ge c$ for all these energies and all $W\ge3$. That the spectrum in Corollary~\ref{cor:loc} is pure point is known, see \cite{MS22}; only the rate is new. Theorems~\ref{thm:main} and~\ref{thm:far} are proved in Sections~\ref{sec:ports}--\ref{sec:far}, and the proof of Theorem~\ref{thm:main} is completed at the end of Section~\ref{sec:far}. Theorem~\ref{thm:uniform} and Corollary~\ref{cor:loc} are proved in Appendix~\ref{app:uniform}, which can be read separately.
+
+\emph{External theorems.} Besides textbook facts we use the theorem of Goldsheid and Margulis \cite{GM89}, together with a theorem of Goldsheid \cite{G95}, for the statement that $\gamma_W(E)>0$ at a fixed width. We quote it with its hypotheses from \cite{MS22} in Section~\ref{subsec:small-w}, and we use it only for the finitely many widths $W$ that are too small for the main argument. In the appendix we use in addition the continuity of $\gamma_W$ at such a width, and Corollary~\ref{cor:loc} rests on \cite[Theorem~1]{MS22}.
+
+\subsection{What was known}\label{subsec:known}
+\begin{itemize}
+\item \emph{Fixed width.} The theorems of Goldsheid and Margulis \cite{GM89} and of Goldsheid \cite{G95} imply, under a moment condition, that all exponents $\gamma_1(E)>\dots>\gamma_W(E)$ are positive for every $W$ and every real $E$, also for singular laws such as Bernoulli laws. They give no bound in terms of $W$. Macera and Sodin \cite{MS22} proved localization on the strip, and for more general quasi-one-dimensional operators, with the rate $\gamma_W(E)$ of the exponential decay. The history of localization on strips is described there.
+\item \emph{Bounds in terms of $W$.} Besides Bourgain's bound for bounded densities there is a bound of Binder, Goldstein and Voda \cite[Theorem~1.2 and the remark after it]{BGV15}: $\gamma_W(E)\ge\exp(-CW^2)$ for bounded densities that satisfy $\PP(|V_x|\ge T)\le C/T$ for $T\ge1$ and are not too small on a certain long interval. They remark that better bounds for the fluctuations of the Green function could in principle give polynomial bounds. In \cite{BGV17} they bound, under similar assumptions on the density, the sum $\gamma_1+\dots+\gamma_W$ from below by $c_\epsilon W^{-\epsilon}$, for every $\epsilon>0$. According to the abstract of \cite{BGV17} it is conjectured that $\gamma_W(E)$ has a lower bound of the order $W^{-1}$. For the potential $\lambda V$, where the $V_x$ are centered and have the variance $1$, Schulz-Baldes \cite[Theorem~1]{SB04} proved $\gamma_W(E)\ge\lambda^2/(8W)+O(\lambda^3)$ as $\lambda\to0$, for energies in the spectrum of $A$ that are not exceptional; the error is not controlled uniformly in $W$.
+\item \emph{Band matrices and block models.} For certain random band matrices with the band width $W$ bounds for the localization length that are polynomial in $W$ are known since Schenker \cite{Sch09}. In a preprint Drogin \cite[Theorem~1]{Dr25} proved localization at the scale $W^2$ for a large class of such matrices. For the block model, in which the diagonal blocks of $H$ are full GOE matrices, he proved in \cite[Theorem~1.2]{Dr26} that all gaps between consecutive exponents are at least $c(E)/W$. In these models each slice contains of the order $W^2$ independent random variables, and in the model of the present paper it contains only $W$. Bourgain \cite[Section~1]{Bo13} wrote that there does not appear to be an easy way to adjust Schenker's technique to the strip. In \cite{Dr25} (in the list of open problems at the end of the introduction) a localization length that is polynomial in $W$ is stated as a conjecture for the strip, and Bourgain's bound is called the best one.
+\item \emph{An announcement.} According to \cite[Section~1.3]{P308a}, an announcement by Y.~Shmalo and S.~Sodin with restricted files (Zenodo, 13~December 2026, doi:\href{https://doi.org/10.5281/zenodo.25156700}{10.5281/zenodo.25156700}) claimed in its public abstract a lower bound $c/W$ for independent Gaussian site potentials, uniformly in the energy, and the public page says that the record was removed by its owner on 24~December 2026, with the reason ``Retraction/Withdrawal of a record''. We could not check this claim.
+\end{itemize}
+
+\emph{Comparison with the earlier paper \cite{P308a} of this collection.} That paper proves polynomial bounds for a smaller class of densities. For a density with a finite absolute moment of the order $\beta\in(0,1]$ that is bounded below by a positive constant on an interval around $E_1$, whose length is a certain absolute constant, it gives $\gamma_W(E)\ge c\,W^{-3-180/\beta}$ for $|E-E_1|\le1$ \cite[Theorem~1]{P308a}. The hypotheses of the present Theorem~\ref{thm:uniform} are weaker, and the exponent $150$ is better than $3+180/\beta\ge183$. For densities with $\rho(v)\ge c_0/(1+v^2)$ the exponent in \cite[Theorem~2]{P308a} is $1+90/\beta$; here $\beta<1$, and this is better than $150$ if $\beta>90/149$. The same exponent holds there for laws with a Cauchy component and for an arbitrary finite graph in place of the cycle $\Z_W$ \cite[Theorem~5]{P308a}; other cross-sections than the cycle are not treated here. A separate result is \cite[Theorem~3]{P308a}: if the planar Anderson model with the same density satisfies a finite-volume criterion at the energy $E$ in one box, then $\gamma_W(E)$ has a positive lower bound that does not depend on $W$. It is applied there to large coupling constants, to large energies and to the outer edges of the spectrum \cite[Theorem~4]{P308a}. Here lower bounds that do not depend on $W$ are proved only for the energies in Theorems~\ref{thm:far} and~\ref{thm:uniform}(b), (c); for large energies and at the outer edges these results overlap with \cite[Theorem~4]{P308a}. There are recent unrefereed manuscripts on localization in the plane, for example \cite{OAI26} for uniform laws. Five of them are listed in \cite[Section~8]{P308a}, together with the lower bounds independent of $W$ that they would imply through this criterion if they are correct. We have not checked their proofs, and we do not use them. The present paper does not use the theorems of \cite{P308a} either; the steps that are taken from there are named below and are proved again.
+
+\subsection{Sources of the method, and what is new}\label{subsec:credits}
+The method comes in part from the manuscript \cite{OAI26} on the planar Anderson model with uniform laws. This manuscript is written by an AI model and is not refereed. We take from it:
+\begin{itemize}
+\item ports, the scattering matrix, its energy, and the comparison of the energies before and after the closing of one port \cite[Lemmas~3.1--3.3]{OAI26}; the closing with a Cauchy law that is cut off \cite[Lemma~3.4]{OAI26};
+\item the cell with a resonance of an exponentially small width at its root: the calibrated reference potential, the bound for inverse matrices by the monotonicity of a Dirichlet form, and the independent small variations of the potentials, with exponentially small widths in the interior of the cell \cite[Sections~4.2 and~4.3]{OAI26}; the reduction to the boundary of the cell for an arbitrary exterior \cite[Section~5]{OAI26}; the chain of large resolvent entries and the small variation of the potentials along it \cite[Section~6]{OAI26}; the inequality for one cell itself, that is, the smallness of the closing error relative to the share of the port for every exterior, in the case of uniform laws and a smooth cut-off function \cite[Proposition~6.1]{OAI26};
+\item the realization of an i.i.d.\ potential with cells at random places, and the removal of the ports in a random way \cite[Section~7]{OAI26}; the observation lemma, and the cut-off function that is built from the costs $0$ and $1$ of bonds \cite[Lemma~8.1, Propositions~8.2 and~8.3]{OAI26}.
+\end{itemize}
+From \cite{P308a} we take the energy $O(W/N)$ of a cut-off function on the strip, the closing of the ports in a uniformly random order, and the removal of the ports in the two end slices \cite[Sections~4, 6.6 and~3.3]{P308a}. At the beginning of each section it is said what is taken from where. Every step is proved here, so no result rests on these two unrefereed texts. The two-dimensional part of \cite{OAI26} is not used: there the energy tends to zero because of the dimension two, and here it is small because the strip is long.
+
+The following points are new, as far as we know:
+\begin{enumerate}
+\item[(1)] \emph{Closed corners} (Section~\ref{sec:corners}). The exterior of a cell can block a corner of the cell for all values of the potentials near this corner. We show that after the front of the corner is cut off the corner is not blocked again. This replaces every regularity assumption on the law near the boundary of the cell.
+\item[(2)] \emph{Propagation} through the cell for independent potentials in sets of positive measure (Proposition~\ref{prop:prop}). As in \cite[Section~6.1]{OAI26}, the exterior is arbitrary and no norm bound is assumed.
+\item[(3)] \emph{The closing law} with a bounded Cauchy transform on an arbitrary compact set of positive measure, and the average over a one-parameter family of reference potentials (Sections~\ref{subsec:family} and~\ref{sec:closing}, Theorem~\ref{thm:cell}).
+\item[(4)] \emph{A reference potential with only two values}, both of which are density points of a given set of positive measure (Lemma~\ref{lem:values}).
+\item[(5)] \emph{The other energies}: the bounds at a distance of at least $4$ from the support, also in the gaps of the support, and the uniformity in the energy (Section~\ref{sec:far}, Appendix~\ref{app:uniform}). Here known methods are combined, namely a path expansion and the finite-volume criterion of \cite{ASFH01}.
+\end{enumerate}
+
+\subsection{Idea of the proof}\label{subsec:idea}
+Let $\dist(E,\supp\rho)<4$. The other energies are treated by a path expansion in Section~\ref{sec:far}.
+
+\emph{The energy of a cut-off function.} Let $\La=\{0,\dots,N\}\times\Z_W$. A \emph{port} is a site at which $-\ii\sigma$ is added to the diagonal of $H_\La-E$; it absorbs. We put a port of the strength $1$ at every site of the slices $0$ and $N$, and one weak port in each of many disjoint cells, which are boxes of a fixed side $2L+1$. The scattering matrix $S$ between the ports is unitary, and a real function $f$ on the set of the ports has the energy $\frac12\sum_{a,b}|S_{ab}|^2(f_a-f_b)^2$. For the function $\vphi$ on $\La$ that increases from $0$ to $1$ with a gradient of the size $O(1/N)$ this energy is at most $CW/N$. Indeed, it is the square of the Hilbert--Schmidt norm of a commutator with $O(NW)$ entries of the size $O(1/N)$, multiplied by resolvents. The resolvents are bounded where the weak ports see everything: if $u$ solves the equation in a box of a fixed large size and vanishes at the ports, then $u$ vanishes in the middle of the box (Lemma~\ref{lem:observe}). We let $\vphi$ vary only there. This is possible because the cells form a sufficiently dense net.
+
+\emph{Closing the ports.} The weak ports are replaced one after the other, in a random order, by random real potentials. If the law of such a potential is a Cauchy law whose width is the strength $\sigma$ of the port, then the mean energy does not increase. We have to cut off this law by a function $\Phi$, because the potentials have the density $\rho$. Then the energy increases at most by $2|\mu|$ times the share of the port in the energy, where $\mu$ is an average that depends on the exterior of the cell (Lemma~\ref{lem:close}). Suppose that $|\mu|$ is small in the mean, \emph{also with the share as a weight}. Then the closing of a port, if there are $k$ weak ports, costs a factor of at most $1+\frac1{4k}$, up to an error $O(N^{-2})$. All $n\le NW$ closings together cost a factor $2n^{1/4}$. At the end only the ports in the slices $0$ and $N$ are left, and the energy is at most $CW^{5/4}N^{-3/4}$. This is small if $N$ is a large power of $W$. The energy now bounds the mean square of the Green function between the slices $0$ and $N$. For $N=\lceil W^{150}\rceil$ this bound is so small that the ports in the two slices can be removed and the blocks of the length $N+1$ can be glued together with simple weak type bounds, and we get $\gamma_W(E)\ge\log W/(N+1)$.
+
+\emph{The cell inequality.} So everything depends on the smallness of $\mu$ in an arbitrary exterior (Theorem~\ref{thm:cell}). The potentials in the cell are close to a reference potential for which the equation at the energy $E$ has a solution that is concentrated at the centre of the cell, the root, and decays exponentially. So there is a resonance of an exponentially small width at the root, and there we put the port. If $h$ is the Cauchy transform of $\Phi$, then $\mu$ is essentially the difference of the values of $h$ at two points that are extremely close to each other and to the reference potential $\rc_0$ of the root. For a continuous function $h$ this is small. For a general density we have only a set $F$ of positive measure on which $\rho$ is bounded below. We choose $\Phi$ on $F$ with a bounded Cauchy transform $h$, and $\rc_0$ is a Lebesgue point of the boundary values of $h$. There are three difficulties.
+\begin{enumerate}
+\item[(i)] The boundary values of $h$ are controlled only in the mean. So we move the reference potential of the root and of its four neighbours together, by a real parameter $s$, such that the localized solution is kept. The point at which $h$ is evaluated moves with $s$ in an almost linear way, and the share of the port is almost constant (Lemma~\ref{lem:dep}). Then the average over $s$ is small.
+\item[(ii)] The reference potential must have its values in the set of the good points of $F$, and we need a bound for the inverse matrices in the cell. We use a periodic profile for which the reference potential has only two values (Section~\ref{sec:designs}).
+\item[(iii)] The share of the port is the square of an amplitude, and this amplitude can be small if the exterior does not let the wave into the cell. We show that a wave which arrives at the boundary of the cell reaches the root with an amplitude of at least $e^{-C\fa^2}$ times its strength, except with a probability of at most $e^{-\fa}$ (Proposition~\ref{prop:prop}). This can fail if the exterior blocks a corner. Then we cut off the front of this corner and consider the smaller cell. The key point is that no corner is blocked twice (Lemma~\ref{lem:once}).
+\end{enumerate}
+Since $\rho\ge c_\rho$ on $F$, the potential of the strip can be realized such that each of the disjoint cells carries the special law with a fixed probability, independently of the others. This gives the net of cells.
+
+\subsection{What stays open}\label{subsec:stays}
+The power $150$ is not optimized, and it is far from the conjectured power $1$. The constant is not effective. Singular laws, for example Bernoulli laws, are not covered, and also not bounded densities without any finite absolute moment. More details are in Section~\ref{sec:open}.
+
+\subsection{Notation and the order of the constants}\label{subsec:notation}
+$|x|_\infty$ and $|x|_1$ are norms on $\Z^2$, and $x\sim y$ means that $x$ and $y$ are neighbours. For vectors $|\cdot|$ or $\norm\cdot$ is the $\ell^2$-norm; for matrices $\norm\cdot$ is the operator norm and $\norm\cdot_\HS$ the Hilbert--Schmidt norm. We write $\ang{a,b}=\sum\ol{a_x}\,b_x$ and $a^\tran b=\sum a_xb_x$. A \emph{symmetric} matrix is a complex matrix $D$ with $D^\tran=D$. By $B|_X$ or $B_{XX}$ we denote the block of the matrix $B$ with the rows and columns in $X$. $\one_X$ is an indicator function, also used as a projection, and $\delta_x$ is the unit vector at $x$. We write $|F|$ for the Lebesgue measure of a set $F\subset\R$ and for the number of the elements of a finite set. $C,c>0$ are constants that may change from line to line; in each section it is said on what they depend. ``For $L\ge L_0$'' means: for all $L$ above a bound that depends on the same constants. The \emph{exterior} of a cell means everything outside the cell: potentials, ports, geometry.
+
+For $\dist(E,\supp\rho)<4$ the constants are chosen in the following order.
+\begin{enumerate}
+\item[1.] $\rho$ and $E$ are given, and $\rinf$ is the supremum of $\rho$. Then we choose $c_\rho$ and the compact set $F\subset(E-4,E+4)$ with $\rho\ge c_\rho$ on $F$ and $|F|>0$ (Section~\ref{subsec:good}), and then $h,\Phi,F_*,\omega,c_\Phi$ (Sections~\ref{subsec:cauchy} and~\ref{subsec:uniform}).
+\item[2.] The odd number $q$, the value $\sa$, the numbers $C_1=5$, $C_2=6$, $C_3,c_E$, and then $\nu$ (Section~\ref{sec:designs}). These numbers do not depend on $L$.
+\item[3.] $K=20$, $\Delta=2C_2+30$, $\kappa=\frac1{40}$; then $\fa_0,\Cp$ (Proposition~\ref{prop:prop}), $\fa_1$ (proof of Theorem~\ref{thm:cell}) and $L_0$. The numbers $\fa_0,\Cp,\fa_1$ depend only on 2 and on $K$, and $L_0$ depends in addition on $c_\Phi$, on the function $\omega$ and, through Proposition~\ref{prop:design}, on the numbers $c_4$ and $|\mathsf U|$ that occur there.
+\item[4.] $L$ is fixed so large that $L\ge L_0$ and $\theta_L\le\frac1{64}$. This fixes $\eps=e^{-\nu L}$, $\sigma=\eps^2$, $s_0=\eps^{3/2}$, the design, the law $\Law$, the weight $\pw$ and $H_\mu$: the \emph{good cell} (Section~\ref{subsec:good}).
+\item[5.] $\eps_1=32^{-510}$; then $l$, then $\Kap_0$ and $W_0$ (Section~\ref{sec:insertion}). Now $W\ge W_0$ and $N\ge\max(W,16l)$ are arbitrary, and no constant depends on $W$ and $N$.
+\item[6.] $N=\lceil W^{150}\rceil$ and $W\ge W_1$ (Section~\ref{sec:exponent}). The widths $3\le W<W_1$ are treated by the theorem of Goldsheid and Margulis.
+\end{enumerate}
+
+\section{Dissipative matrices, ports, and the closing of one port}\label{sec:ports}
+
+\emph{Source.} Ports, the scattering matrix, its energy and the exact comparison for the closing of one port are taken from \cite[Section~3, Lemmas~3.1--3.3]{OAI26}. That the mean of the coefficient in this comparison is small for a cut-off Cauchy law with a smooth cut-off function is \cite[Lemma~3.4]{OAI26}. Here we need a formula for this mean that holds for an arbitrary cut-off function, see \eqref{eq:mu}. All proofs are given.
+
+\subsection{Dissipative matrices}\label{subsec:diss}
+For a complex symmetric matrix $D$ on a finite set, $\im D=(D-\ol D)/(2\ii)$ is the real symmetric matrix of the imaginary parts of the entries. We call $D$ \emph{dissipative} if it is symmetric and $\im D\le0$. For every vector $x$ we have $\im\ang{x,Dx}=\ang{x,(\im D)x}$, because $D=\re D+\ii\im D$ with two real symmetric matrices. The following facts are used throughout the paper.
+
+\smallskip
+\emph{(1)} Let $D$ be dissipative and invertible, and let $\Pi$ be real symmetric with $0\le\Pi\le-\im D$. Then for all vectors $h$
+\begin{equation}\label{eq:ward}
+\ang{D^{-1}h,\Pi D^{-1}h}\le\im\ang{h,D^{-1}h} .
+\end{equation}
+Indeed, with $x=D^{-1}h$ we have $\im\ang{h,x}=\im\ang{Dx,x}=-\im\ang{x,Dx}=\ang{x,(-\im D)x}\ge\ang{x,\Pi x}$.
+
+\smallskip
+\emph{(2)} If $D$ is dissipative and invertible, then
+\begin{equation}\label{eq:psd}
+\im D^{-1}\ \text{is positive semidefinite.}
+\end{equation}
+This is \eqref{eq:ward} with $\Pi=0$, since $D^{-1}$ is symmetric.
+
+\smallskip
+\emph{(3)} \emph{Schur complements of dissipative matrices are dissipative.} Let the index set be split in two parts and let $D_{22}$ be invertible. The matrix $D_{11}-D_{12}D_{22}^{-1}D_{21}$ is symmetric. For a vector $x_1$ on the first part put $x_2=-D_{22}^{-1}D_{21}x_1$ and $x=(x_1,x_2)$. Then $(Dx)_2=0$, and so
+\begin{equation}\label{eq:schur}
+\ang{x,Dx}=\ang{x_1,(D_{11}-D_{12}D_{22}^{-1}D_{21})x_1}.
+\end{equation}
+
+\smallskip
+\emph{(4)} \emph{One site.} Let $x$ be an index, let $D=D^\circ+v\,\delta_x\delta_x^\tran$ with $v$ real, let $D$ be dissipative, and suppose that the matrix $D_{(x)}$, which arises from $D$ if the row and the column $x$ are deleted, is invertible. Let $w$ be the vector with $w_x=1$ and $(Dw)_y=0$ for all $y\ne x$. It does not depend on $v$, and $(Dw)_x=v-\xi$ with a number $\xi$ that does not depend on $v$. By block inversion
+\begin{equation}\label{eq:onesite}
+\begin{gathered}
+D\text{ is invertible if and only if }v\ne\xi,\qquad D^{-1}=0\oplus D_{(x)}^{-1}+\frac{w\,w^\tran}{v-\xi},\\
+(D^{-1})_{xx}=\frac1{v-\xi},\qquad \im\xi=\ang{w,(-\im D)w}\ge0 .
+\end{gathered}
+\end{equation}
+The last formula follows from $v-\xi=\ol{w_x}\,(Dw)_x=\ang{w,Dw}$. Since $v$ is real, $\im\xi\le|v-\xi|$, and so $\im\frac1{v-\xi}=\frac{\im\xi}{|v-\xi|^2}\le\frac1{|v-\xi|}$. Hence
+\begin{equation}\label{eq:test}
+\text{if }\im(D^{-1})_{xx}\ge b>0,\ \text{ then }\ |v-\xi|\le\frac1b .
+\end{equation}
+If $D$ is invertible and $D_{(x)}$ is not, then $(D^{-1})_{xx}=\det D_{(x)}/\det D=0$. So under the hypothesis of \eqref{eq:test} the matrix $D_{(x)}$ is invertible automatically.
+
+\subsection{Ports}\label{subsec:portsdef}
+Let $\La$ be a finite graph with the adjacency matrix $A_\La$, and let $v$ be a real potential on $\La$. A \emph{port} $a$ is a site $x(a)\in\La$ together with a \emph{strength} $\sigma_a>0$. For a finite list $P$ of ports let $\Ups$ be the real matrix with the columns $\Ups_a:=\Ups\delta_a:=\sqrt{\sigma_a}\,\delta_{x(a)}$, $a\in P$, and put
+\begin{equation}\label{eq:site}
+\cD:=A_\La+v-E-\ii\Ups\Ups^\tran,\qquad G:=\cD^{-1},\qquad S:=1+2\ii\,\Ups^\tran G\,\Ups .
+\end{equation}
+So a port adds $-\ii\sigma_a$ to the diagonal of $A_\La+v-E$ at the site $x(a)$: it absorbs. The matrix $\cD$ is dissipative, and the \emph{scattering matrix} $S$ is symmetric. From
+\[
+G-G^*=G^*(\cD^*-\cD)G=2\ii\,G^*\Ups\Ups^\tran G
+\]
+we get
+\[
+S^*S=1+2\ii\,\Ups^\tran(G-G^*)\Ups+4\,\Ups^\tran G^*\Ups\Ups^\tran G\,\Ups=1 .
+\]
+So $S$ is unitary.
+
+If $\cD x=0$, then $|\Ups^\tran x|^2=-\im\ang{x,\cD x}=0$. So $x$ vanishes at all sites that carry a port, and the restriction of $x$ to the set $\La'$ of the other sites is in the kernel of $A_{\La'}+v-E$. Hence
+\begin{equation}\label{eq:inv}
+\begin{gathered}
+\text{if the potentials at the sites without a port have a joint density,}\\
+\text{then }\cD\text{ is invertible almost surely,}
+\end{gathered}
+\end{equation}
+because $\det(A_{\La'}+v-E)$ is a polynomial in the variables $v_x$, $x\in\La'$, in which the monomial $\prod_{x\in\La'}v_x$ has the coefficient $1$, and a polynomial that is not identically zero is different from $0$ almost everywhere. This remains true if the potentials at the sites with a port are functions of the other ones.
+
+For real data $f:P\to\R$ we define the \emph{energy} of $f$ and the \emph{share} of a port $a$ by
+\begin{equation}\label{eq:energy}
+\En_S(f):=\frac12\sum_{a,b\in P}|S_{ab}|^2(f_a-f_b)^2,\qquad \Sh_a:=\sum_{j\in P,\,j\ne a}|S_{ja}|^2(f_j-f_a)^2 .
+\end{equation}
+Since $S$ is symmetric, $\sum_{a\in P}\Sh_a=2\,\En_S(f)$.
+
+\subsection{Closing a port}\label{subsec:close}
+
+\begin{lemma}\label{lem:close}
+Let $\cD$ be invertible, let $a$ be a port of strength $\sigma$ at a site that carries no other port, let $\rc$ be the potential at this site, and suppose that $\cD$ without the row and the column $x(a)$ is invertible too. For real $t$ let $S(t)$ be the scattering matrix of the ports $P'=P\setminus\{a\}$ when the port $a$ is removed and the potential at $x(a)$ is changed to $\rc+\sigma t$. Define $X$ by $\sigma\,G(x(a),x(a))=-1/(X+\ii)$. Then $\im X\ge0$.
+
+If $\im X=0$, then $S_{ja}=0$ for all $j\in P'$, $\Sh_a=0$, and $\En_{S(t)}(f|_{P'})=\En_S(f)$ for all $t\ne X$.
+
+If $\im X>0$, then $S(t)$ exists for all real $t$, and for every probability density $\chi$ on $\R$
+\begin{equation}\label{eq:close}
+\int_\R\En_{S(t)}(f|_{P'})\,\chi(t)\,dt\le\En_S(f)+2|\mu|\,\Sh_a,\qquad \mu:=\int_\R\mathsf m(t)\,\chi(t)\,dt,\quad \mathsf m(t):=\frac{(X+\ii)(t+\ii)}{2\ii\,(t-X)} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $e:=\delta_{x(a)}$ and $b:=S_{aa}=1+2\ii\sigma\,G(x(a),x(a))$. We apply \eqref{eq:onesite} to the dissipative matrix $\cD+\ii\sigma ee^\tran$, in which the port $a$ is removed, and to the index $x(a)$. The vector $w$ is the same for this matrix and for $\cD$, and $(\cD w)_{x(a)}=\rc-\xi-\ii\sigma$, where $\xi$ does not depend on $\rc$ and $\sigma$, and $\im\xi\ge0$. Hence $G(x(a),x(a))=1/(\rc-\ii\sigma-\xi)$. So $X=(\xi-\rc)/\sigma$ is well defined, $\im X\ge0$, and
+\[
+b=1-\frac{2\ii}{X+\ii}=\frac{X-\ii}{X+\ii} .
+\]
+Let $z=(t+\ii)/(t-\ii)$. The new site matrix is $\cD+\sigma(t+\ii)ee^\tran$, and
+\[
+1+\sigma(t+\ii)\,G(x(a),x(a))=1+\frac{(t+\ii)(b-1)}{2\ii}=-\frac{(t-\ii)(1-zb)}{2\ii} .
+\]
+If this number is not zero, then the new site matrix is invertible, and by the formula for a perturbation of rank one its inverse is
+\[
+G-\frac{\sigma(t+\ii)}{1+\sigma(t+\ii)G(x(a),x(a))}\,G\,ee^\tran G=G+2\ii\sigma\,\mathsf m\,G\,ee^\tran G\qquad\text{with}\quad \mathsf m=\frac z{1-zb} .
+\]
+The identity $(t-\ii)(X+\ii)-(t+\ii)(X-\ii)=2\ii(t-X)$ shows that $(t-\ii)(1-zb)=2\ii(t-X)/(X+\ii)$. This gives the formula for $\mathsf m=\mathsf m(t)$ in \eqref{eq:close}, and it shows that the new inverse exists for all real $t\ne X$. For $j,k\in P'$ we have $S_{ja}S_{ak}=(2\ii)^2\sigma\sqrt{\sigma_j\sigma_k}\;G(x(j),x(a))\,G(x(a),x(k))$, and so
+\begin{equation}\label{eq:newS}
+S(t)_{jk}=S_{jk}+\mathsf m\,S_{ja}S_{ak}\qquad(j,k\in P').
+\end{equation}
+
+Let $m_j=|S_{ja}|^2$ for $j\in P'$, and
+\[
+\bar m:=\sum_{j\in P'}m_j=1-|b|^2=\frac{4\im X}{|X+\ii|^2} .
+\]
+If $\im X=0$, then $\bar m=0$. So $S_{ja}=0$ for all $j\in P'$, the share $\Sh_a$ is $0$, and $S(t)$ is the restriction of $S$ to $P'$ by \eqref{eq:newS}. This is the first claim.
+
+Let $\im X>0$. Let $\bar f=\bar m^{-1}\sum_{j\in P'}m_jf_j$, $d_j=f_j-\bar f$ and $\mathcal V_a=\sum_{j\in P'}m_jd_j^2$. The mean value $\bar f$ minimizes $c\mapsto\sum m_j(f_j-c)^2$, and so $\mathcal V_a\le\Sh_a$. We insert \eqref{eq:newS} in the definition of $\En_{S(t)}$ and expand the square. The energy $\En_S(f)$ contains in addition the terms with $a$, and their sum is $\Sh_a$. So
+\[
+\En_{S(t)}(f|_{P'})-\En_S(f)=-\Sh_a+\re\Bigl[\mathsf m\sum_{j,k\in P'}\ol{S_{jk}}\,S_{ja}S_{ak}(d_j-d_k)^2\Bigr]+\frac12|\mathsf m|^2\sum_{j,k\in P'}m_jm_k(d_j-d_k)^2 .
+\]
+As $\sum_jm_jd_j=0$, the last term is $\bar m|\mathsf m|^2\,\mathcal V_a$. Since $S$ is unitary and symmetric, $\sum_{k\in P}\ol{S_{jk}}S_{ka}=0$ for $j\ne a$, that is,
+\[
+\sum_{k\in P'}\ol{S_{jk}}\,S_{ak}=-b\,\ol{S_{ja}}\qquad(j\in P').
+\]
+So the terms with $d_j^2$ and those with $d_k^2$ contribute $-b\mathcal V_a$ each to the sum in the middle, and this sum is $-2b\,\mathcal V_a-2r_a$ with
+\[
+r_a=\sum_{j,k\in P'}d_jS_{ja}\,\ol{S_{jk}}\,d_kS_{ak} .
+\]
+We have $|r_a|\le\mathcal V_a$, because $(\ol{S_{jk}})_{j,k\in P'}$ is a contraction and the vector $(d_jS_{ja})_{j\in P'}$ has the squared norm $\mathcal V_a$. Moreover, since $|z|=1$,
+\[
+\bar m|\mathsf m|^2=\frac{1-|b|^2}{|1-zb|^2}=1+2\re\frac{zb}{1-zb}=1+2\re(b\,\mathsf m).
+\]
+Altogether
+\[
+\En_{S(t)}(f|_{P'})-\En_S(f)=-(\Sh_a-\mathcal V_a)-2\re(\mathsf m(t)\,r_a).
+\]
+The function $\mathsf m$ is bounded on $\R$, as $\im X>0$, and $r_a$ does not depend on $t$. We integrate against $\chi$. The mean of the right side is at most $2|\mu||r_a|\le2|\mu|\mathcal V_a\le2|\mu|\Sh_a$.
+\end{proof}
+
+For the exact Cauchy density $\chi(t)=1/(\pi(1+t^2))$ we have
+\[
+\mu=\frac{X+\ii}{2\pi\ii}\int_\R\frac{dt}{(t-\ii)(t-X)}=0 ,
+\]
+because both poles are in the upper half plane. So in this case the closing of a port does not increase the energy in the mean. For a cut-off Cauchy law one has to control $\mu$.
+
+\subsection{The coefficient for a cut-off Cauchy law}\label{subsec:cutoff}
+Let $\Phi:\R\to[0,1]$ be a measurable function with bounded support that is not zero almost everywhere. Its \emph{Cauchy transform} is
+\[
+h_\Phi(z)=\int_\R\frac{\Phi(y)\,dy}{y-z}\qquad(\im z>0).
+\]
+Suppose that $|h_\Phi|\le C_0$ in the upper half plane. Let $\rc$ be real and $\sigma>0$, and let the potential $\rc+\sigma t$ have the density
+\begin{equation}\label{eq:rootlaw}
+\rden(y)=\frac{\Phi(y)\,\sigma}{\pi\cN\bigl((y-\rc)^2+\sigma^2\bigr)},\qquad \cN=\int_\R\frac{\Phi(y)\,\sigma}{\pi\bigl((y-\rc)^2+\sigma^2\bigr)}\,dy=\frac1\pi\im h_\Phi(\rc+\ii\sigma)>0 .
+\end{equation}
+Then the number $\mu=\mu(X)$ in \eqref{eq:close} satisfies
+\begin{equation}\label{eq:mu}
+\begin{gathered}
+\mu(X)=\frac{X+\ii}{X-\ii}\cdot\frac{h_\Phi(\rc+\sigma X)-h_\Phi(\rc+\ii\sigma)}{2\pi\ii\,\cN}\qquad(\im X>0,\ X\ne\ii),\\
+|\mu(X)|\le\frac{2C_0}{\cN}\qquad\text{for all }X\text{ with }\im X>0 .
+\end{gathered}
+\end{equation}
+
+\begin{proof}[Proof of \eqref{eq:mu}]
+The law of $t$ has the density $\chi(t)=\Phi(\rc+\sigma t)/(\pi\cN(1+t^2))$, and $(t+\ii)/(1+t^2)=1/(t-\ii)$. So
+\[
+\mu(X)=\frac{X+\ii}{2\pi\ii\,\cN}\int_\R\frac{\Phi(\rc+\sigma t)\,dt}{(t-\ii)(t-X)} .
+\]
+If $X\ne\ii$, use
+\[
+\frac1{(t-\ii)(t-X)}=\frac1{X-\ii}\Bigl(\frac1{t-X}-\frac1{t-\ii}\Bigr)
+\]
+and substitute $y=\rc+\sigma t$. This gives the formula. If $|X-\ii|\ge\frac12$, then $|X+\ii|/|X-\ii|\le1+2/|X-\ii|\le5$, and $|\mu|\le10C_0/(2\pi\cN)\le2C_0/\cN$. If $0<|X-\ii|<\frac12$, consider the function $X'\mapsto h_\Phi(\rc+\sigma X')$. It is analytic and bounded by $C_0$ in the disc $|X'-\ii|<1$. By Cauchy's estimate its derivative is at most $2C_0$ for $|X'-\ii|\le\frac12$. So $|\mu|\le|X+\ii|\,2C_0/(2\pi\cN)\le5C_0/(2\pi\cN)$. For $X=\ii$ the bound follows by continuity in $X$, which is clear from the integral.
+\end{proof}
+
+\section{A cell in an arbitrary exterior}\label{sec:exterior}
+
+\emph{Source.} The reduction to the boundary of the cell and the weight $|\sr|^2$ are from \cite[Sections~5 and~6]{OAI26}. The family of shapes is new.
+
+\subsection{Shapes}\label{subsec:shapes}
+Put $K:=20$, let $L\ge100$ be an integer, and let $\dep(x):=L-|x|_\infty$ for $x\in\Z^2$. The four elements $\tau$ of $\{-1,1\}^2$ are called \emph{corners}, and $\tau\cdot x=\tau_1x_1+\tau_2x_2$. For $k=(k_\tau)_\tau$ with $k_\tau\in\{K,K+1\}$ let
+\[
+U_k:=\{x\in\Z^2:|x|_\infty\le L,\ \tau\cdot x\le2L-k_\tau\text{ for all four corners }\tau\} .
+\]
+These $16$ sets are called \emph{shapes}. The largest one is $Q:=U_{(K,K,K,K)}$. So a shape is a square with four corners cut off along diagonals.
+
+Let $U=U_k$ be a shape. We use the following notation:
+\begin{itemize}
+\item $U^*=U\setminus\{0\}$; the site $0$ is called the \emph{root};
+\item $\bd$ is the set of the sites of $U$ that have a neighbour in $\Z^2\setminus U$ (the \emph{inner boundary});
+\item $U^\circ=U\setminus\bd$ and $U^{\circ*}=U^\circ\setminus\{0\}$;
+\item $\col$ is the set of the $y\in U^\circ$ whose $\ell^1$-distance to $\bd$ is at most $2$.
+\end{itemize}
+For a corner $\tau$ with $k=k_\tau$ we put (written for $\tau=(1,1)$; for the other corners by reflection)
+\[
+x_i:=(L-i,\,L-k+i)\quad(0\le i\le k),\qquad a_i:=(L-i-1,\,L-k+i)\quad(0\le i\le k-1),
+\]
+and $\fr_\tau:=\{x_0,\dots,x_k\}$ is called the \emph{front} of $\tau$. The front depends only on $\tau$ and $k_\tau$. We need the following facts.
+
+\begin{itemize}
+\item[(G1)] $\fr_\tau\subset\bd$ and $a_i\in U^\circ$. The neighbours of $a_i$ in $\bd$ are exactly $x_i$ and $x_{i+1}$; its two other neighbours are in $U^\circ$. The fronts of different corners have a distance of at least $L$.
+\item[(G2)] The sites of $\bd$ that are on no front are called \emph{side sites}. A side site $z$ has $|z|_\infty=L$. Its neighbour $z^-$ with $|z^-|_\infty=L-1$ is in $U^\circ$ and has no other neighbour in $\bd$.
+\item[(G3)] The set $\bd_1$ of the sites in $U^\circ$ that have a neighbour in $\bd$ consists of the sites $a_i$ (for all corners) and the sites $z^-$. Put $\bd_+:=\bd\cup\bd_1$. On $\bd\cup\col$ we have $\dep\le12$. Moreover $|\bd|\le8L$, $|\col|\le200L$ and $|U|\le5L^2$.
+\item[(G4)] $U^\circ=\{x:|x|_\infty\le L-1,\ \tau\cdot x\le2L-k_\tau-1\text{ for all }\tau\}$. If $x\in U^\circ$ and $x_j\ne0$, then $x-\sign(x_j)e_j\in U^\circ$, where $e_1,e_2$ are the unit vectors.
+\item[(G5)] If $k_\tau=K$, then $U\setminus\fr_\tau$ is the shape in which $k_\tau$ is replaced by $K+1$, and its front at $\tau$ consists of $x_0-e_2$, $a_0,\dots,a_{K-1}$, $x_K-e_1$, in this order (for $\tau=(1,1)$).
+\end{itemize}
+
+\begin{proof}
+We start with (G4). Let $x\in U$. If $|x|_\infty=L$ or $\tau\cdot x=2L-k_\tau$ for some $\tau$, then $x$ has a neighbour outside $U$. If $|x|_\infty\le L-1$ and $\tau\cdot x\le2L-k_\tau-1$ for all $\tau$, then all neighbours are in $U$. This is the first claim. Let $x\in U^\circ$, $x_j\ne0$ and $x'=x-\sign(x_j)e_j$. Then $|x'|_\infty\le|x|_\infty$. If $\tau_j=\sign x_j$, then $\tau\cdot x'<\tau\cdot x$. If $\tau_j=-\sign x_j$ and $i$ is the other index, then $\tau\cdot x'=\tau_ix_i-|x_j|+1\le|x_i|\le L-1\le2L-k_\tau-1$. So $x'\in U^\circ$.
+
+By (G4), $\bd=\{x\in U:|x|_\infty=L\text{ or }\tau\cdot x=2L-k_\tau\text{ for some }\tau\}$. The points of $U$ with $x_1+x_2=2L-k$, $k=k_{(1,1)}$, are the points $x_0,\dots,x_k$. For $a_i$ the sum of the coordinates is $2L-k-1$ and both coordinates are at most $L-1$; so $a_i\in U^\circ$. Its neighbours $a_i+e_1=x_i$ and $a_i+e_2=x_{i+1}$ are on the front. For the two other neighbours the sum of the coordinates is $2L-k-2$ and the coordinates are at most $L-1$; so they are in $U^\circ$. The coordinates of the points of $\fr_{(1,1)}$ are at least $L-k\ge L-21$. So the distance of two fronts is at least $2(L-21)\ge L$. This proves (G1).
+
+A side site $z$ has $|z|_\infty=L$ and $\tau\cdot z\le2L-k_\tau-1$ for all $\tau$. Say $z=(L,z_2)$; then $|z_2|\le L-K-1$. Now $z^-=(L-1,z_2)$ and its neighbours $(L-2,z_2)$, $(L-1,z_2\pm1)$ have the maximum norm at most $L-1$, and $\tau\cdot x\le2L-k_\tau-1$ for these points and all $\tau$. So they are in $U^\circ$. This proves (G2). The neighbours of $z$ in $U$ are $z^-$ and $(L,z_2\pm1)\in\bd$. The neighbours of $x_i$ in $U$ are $x_i-e_1=a_i$ for $i<k$ and $x_i-e_2=a_{i-1}$ for $i>0$, and for $i=0$ and $i=k$ in addition the side sites $x_0-e_2$ and $x_k-e_1$. So $\bd_1$ is as claimed. We have $|x_i|_\infty\ge L-k/2$, so $\dep\le10$ on $\bd$ and $\dep\le12$ on $\col$. There are $4(k+1)$ front sites if all $k_\tau$ are equal to $k$, and $8(L-k)-4$ side sites; in general $|\bd|\le8L$. A point has $12$ other points at an $\ell^1$-distance of at most $2$, so $|\col|\le96L$. Finally $|U|\le(2L+1)^2\le5L^2$. This proves (G3). (G5) follows from the formulas for $x_i$ and $a_i$ with $K$ and $K+1$ in place of $k$.
+\end{proof}
+
+We call the step from $x$ to $x-\sign(x_j)e_j$ in (G4) an \emph{inward move}.
+
+\subsection{Elimination of the exterior}\label{subsec:elim}
+Let $\La$ be a finite graph that contains $Q$, such that the neighbours in $\La$ of every $x\in Q$ are its four neighbours in $\Z^2$. Let $\cD$ be a matrix on $\La$ as in \eqref{eq:site} with exactly one port in $Q$, namely the port $a$ of strength $\sigma$ at the root $0$, where the potential is a real number $\rc$. Everything in $\La\setminus Q$ (the graph, the potentials and the ports) is arbitrary and fixed, but such that $\cD|_{\La\setminus Q}$ is invertible. We call this an \emph{exterior of $Q$}.
+
+Let $U$ be a shape. Let the potentials on $Q\setminus U$ be fixed too, and suppose that
+\[
+\tT:=\cD|_{\La\setminus U}
+\]
+is invertible. The number $\det\tT$ is a polynomial in the potentials on $Q\setminus U$, in which the monomial $\prod_{x\in Q\setminus U}v_x$ has the coefficient $\det(\cD|_{\La\setminus Q})$ and which has degree at most one in each variable. So $\tT$ is invertible for almost all of these potentials. In the same way, for almost all potentials on $U^*$ the matrix $\cD$ is invertible (the leading coefficient is $\det\tT\cdot(\rc-E-\ii\sigma)$), and so is $\cD$ without the row and the column of the root (the leading coefficient is $\det\tT$). Then $G(0,0)\ne0$, so that the number $X$ in \eqref{eq:amp} is defined.
+
+For $y\in\CC^{\La\setminus U}$ let $(My)_z=\sum_{b\in\La\setminus U,\,b\sim z}y_b$, $z\in\bd$. So $M$ is the block of the adjacency matrix of $\La$ between $\bd$ and $\La\setminus U$, and the sites in $U\setminus\bd$ have no neighbours in $\La\setminus U$. Let $j$ be a port in $\La\setminus Q$; we call it the \emph{source}. Let
+\begin{equation}\label{eq:amp}
+\begin{gathered}
+\Psi:=G\Ups_j,\qquad u:=\sqrt\sigma\,G\delta_0,\\
+\st:=\sqrt\sigma\,\Psi_0=\Ups_j^\tran u=\frac1{2\ii}S_{ja},\qquad \sg:=\sqrt\sigma\,u_0=\sigma G(0,0)=-\frac1{X+\ii},\qquad\im X\ge0,
+\end{gathered}
+\end{equation}
+\begin{equation}\label{eq:theta}
+\tT_1:=\tT-\ii M^\tran M,\qquad\Theta:=M\tT^{-1}M^\tran,\qquad\sK:=M\tT_1^{-1}M^\tran,\qquad\sr:=M\tT_1^{-1}\Ups_j\in\CC^\bd .
+\end{equation}
+Here $\Psi$ is the wave that comes from the port $j$ and $u$ is the wave that comes from the root; $\st$ is the \emph{amplitude} between the source and the root, and $X$ is the number in Lemma~\ref{lem:close}, in which $\im X\ge0$ is proved. The vector $\sr$ describes the wave that arrives at the boundary of $U$ if one puts absorbers behind this boundary; $|\sr|^2$ measures its strength.
+
+The matrix $\tT_1$ is invertible: if $\tT_1x=0$, then $0=\im\ang{x,\tT_1x}\le-|Mx|^2$, so $Mx=0$ and $\tT x=0$. By \eqref{eq:psd} the symmetric matrix $\Theta$ satisfies $\im\Theta\ge0$, as $\im\ang{x,\Theta x}=\im\ang{M^\tran x,\tT^{-1}M^\tran x}$. \emph{There is no bound for $\norm\Theta$.} By \eqref{eq:ward} with $D=\tT_1$, $\Pi=M^\tran M$ and $h=M^\tran x$ we have $|\sK x|^2\le\im\ang{x,\sK x}$, and so $\norm{\sK}\le1$. From
+\[
+\re\ang{x,(1-\ii\Theta)x}=|x|^2+\im\ang{x,\Theta x}\ge|x|^2
+\]
+we get $\norm{(1-\ii\Theta)^{-1}}\le1$. The resolvent identity $\tT_1^{-1}=\tT^{-1}+\ii\,\tT^{-1}M^\tran M\tT_1^{-1}$ gives $\sK=\Theta+\ii\Theta\sK$ and $\sr=M\tT^{-1}\Ups_j+\ii\Theta\sr$, that is,
+\begin{equation}\label{eq:thetaK}
+(1-\ii\Theta)\sK=\Theta,\qquad M\tT^{-1}\Ups_j=(1-\ii\Theta)\sr .
+\end{equation}
+
+Let $\cD_U:=A_U+v-E-\ii\sigma\delta_0\delta_0^\tran$, where the potential at the root is $\rc$. We solve the equations $\cD\Psi=\Ups_j$ and $\cD u=\sqrt\sigma\delta_0$ on $\La\setminus U$: this gives $\Psi|_{\La\setminus U}=\tT^{-1}(\Ups_j-M^\tran\Psi_\bd)$ and $u|_{\La\setminus U}=-\tT^{-1}M^\tran u_\bd$. We insert this in the equations on $U$ and use \eqref{eq:thetaK}. So on $U$
+\begin{equation}\label{eq:cell}
+(\cD_U-\Theta)\Psi_U=-(1-\ii\Theta)\sr,\qquad(\cD_U-\Theta)u_U=\sqrt\sigma\,\delta_0 .
+\end{equation}
+Here and below a matrix on $\CC^\bd$ and a vector in $\CC^\bd$ are extended by $0$ to $U$. Note that $\Theta$ and $\sr$ depend on the exterior and on the potentials on $Q\setminus U$, but not on the potentials in $U$. The matrix $\cD_U-\Theta$ is a Schur complement of $\cD$; so it is dissipative, and it is invertible if and only if $\cD$ is.
+
+\begin{lemma}\label{lem:ampl}
+Let $|v_x-E|\le C_1$ for $x\in\bd$, and let $C=5+C_1$.
+\begin{enumerate}
+\item[(a)] $|\st|\le C\,|\sr|\,|u_{\bd_+}|$.
+\item[(b)] If $\bz\in\CC^{U^*}$ satisfies $((A+v-E-\Theta)\bz)_x=-((1-\ii\Theta)\sr)_x$ for all $x\in\bd$, then $|\sr|\le C\,|\bz_{\bd_+}|$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) By \eqref{eq:amp}, \eqref{eq:thetaK} and the symmetry of $\Theta$ and $\tT$
+\[
+\st=\Ups_j^\tran u=-\Ups_j^\tran\tT^{-1}M^\tran u_\bd=-\bigl((1-\ii\Theta)\sr\bigr)^\tran u_\bd=-\sr^\tran u_\bd+\ii\,\sr^\tran\Theta u_\bd .
+\]
+The root is not in $\bd$. So $\Theta u_\bd=((A+v-E)u)_\bd$ by \eqref{eq:cell}, where $A=A_U$. The neighbours in $U$ of a point of $\bd$ are in $\bd_+$, and the norm of an adjacency matrix with at most four neighbours per site is at most $4$. So $|\Theta u_\bd|\le(4+C_1)|u_{\bd_+}|$.
+
+(b) We have $(1-\ii\Theta)\sr=\Theta\bz_\bd-((A+v-E)\bz)_\bd$. By \eqref{eq:thetaK}, $\sr=\sK\bz_\bd-(1-\ii\Theta)^{-1}((A+v-E)\bz)_\bd$. Now $\norm{\sK}\le1$ and $\norm{(1-\ii\Theta)^{-1}}\le1$.
+\end{proof}
+
+\begin{lemma}[tests]\label{lem:test}
+Let $D$ be dissipative and invertible on a finite set, let $R$ be a set of $n$ indices, and let $b>0$. If $\norm{(D^{-1})_{RR}}>b$, then $\im\bigl((D-\ii b^{-1}\one_R)^{-1}\bigr)_{yy}\ge b/(4n)$ for some $y\in R$. If a real variable $v_y$ enters in $D$ only as a summand of $D_{yy}$, then this inequality forces $v_y$ to be in an interval of length $8n/b$ that does not depend on $v_y$.
+\end{lemma}
+
+\begin{proof}
+Let $D_1:=D-\ii b^{-1}\one_R$. It is dissipative, and it is invertible: if $D_1x=0$, then $0=\im\ang{x,D_1x}\le-b^{-1}|\one_Rx|^2$, so $\one_Rx=0$ and $Dx=0$. Let $B:=(D_1^{-1})_{RR}$. The resolvent identity gives $(D^{-1})_{RR}(1+\ii b^{-1}B)=B$. If $\norm B\le b/2$, then $\norm{(D^{-1})_{RR}}\le\frac b2\cdot2=b$, which is excluded. So there is a unit vector $x\in\CC^R$ with $|Bx|>b/2$, and \eqref{eq:ward} for $D_1$ with $\Pi=b^{-1}\one_R$ gives $\im\ang{x,Bx}\ge b^{-1}|Bx|^2>b/4$. By \eqref{eq:psd} the matrix $\im B$ is positive semidefinite. So its trace is at least $b/4$, and one of the $n$ diagonal entries is at least $b/(4n)$. The last claim follows from \eqref{eq:test} for $D_1$ and the index $y$: we get $|v_y-\xi|\le4n/b$, where $\xi$ does not depend on $v_y$.
+\end{proof}
+
+\begin{lemma}[one site]\label{lem:site}
+Let $x\in U^*$. Let all variables except $v_x$ be fixed, such that $\cD_U-\Theta$ without the row and the column $x$ is invertible; this holds for almost all values of $v_y$, $y\in U^*\setminus\{x\}$ (the leading coefficient of the determinant is $\rc-E-\ii\sigma$). Apply \eqref{eq:onesite} to $\cD_U-\Theta$ and the site $x$: let $w$ be the vector on $U$ with $w_x=1$, $((\cD_U-\Theta)w)_y=0$ for $y\ne x$, and $((\cD_U-\Theta)w)_x=v_x-\xi_x$. Then
+\begin{equation}\label{eq:site1}
+\begin{gathered}
+u_x=\frac{\sqrt\sigma\,w_0}{v_x-\xi_x},\qquad\im\xi_x\ge\sigma|w_0|^2,\\
+|u_x|^2\le\frac{\im\xi_x}{|v_x-\xi_x|^2},\qquad\int_\R|u_x|^2\,dv_x\le\pi,\qquad|u_x|^2\le\frac1{\im\xi_x} .
+\end{gathered}
+\end{equation}
+The last bound is meant for $\im\xi_x>0$. The numbers $\xi_x$ and $w$ do not depend on $v_x$.
+\end{lemma}
+
+\begin{proof}
+We have $u_U=(\cD_U-\Theta)^{-1}\sqrt\sigma\,\delta_0$, and in \eqref{eq:onesite} the row $x$ of the first summand of the inverse is zero. This gives the formula for $u_x$. Since $\im\Theta\ge0$, $-\im(\cD_U-\Theta)=\sigma\delta_0\delta_0^\tran+\im\Theta\ge\sigma\delta_0\delta_0^\tran$, and so $\im\xi_x\ge\sigma|w_0|^2$ by \eqref{eq:onesite}. This implies the third relation. If $\im\xi_x=0$, then $w_0=0$ and $u_x=0$. If $\im\xi_x>0$, the integral of $\im\xi_x/|v_x-\xi_x|^2$ over $v_x\in\R$ is $\pi$, and $|v_x-\xi_x|\ge\im\xi_x$.
+\end{proof}
+
+\section{Closed corners}\label{sec:corners}
+
+\emph{This section is new.} The potentials near a corner of the cell can be useless: it is possible that a wave which arrives at the front of a corner is reflected without entering the cell, for all values of the potentials near the corner. This happens, for example, if $\Theta$ is very large on the span of the vectors $\delta_{x_i}+\delta_{x_{i+1}}$ and of the vectors $\delta_z$ for the two side sites $z$ next to the ends of the front, and is nearly zero on the alternating vector $\sum_i(-1)^i\delta_{x_i}$: this vector does not couple to the sites $a_i$. We do not know how to exclude such matrices $\Theta$ for an arbitrary exterior. Instead we show that in this case the front can be cut off, and that after the cut the corner is not closed again. The potentials on the front that is cut off are arbitrary; no regularity of their law is used.
+
+In this section $C$ denotes constants that depend only on $C_1$; recall that $K=20$ is fixed.
+
+\subsection{Definition}\label{subsec:closed}
+Let $U$ be a shape, $\Theta$ a complex symmetric matrix on $\CC^\bd$, $v\in\R^{U^*}$, and let $\xx\subset\bd$ be a set with at most one element. Put
+\[
+\cH^\xx_v:=(A+v-E-\Theta)|_{U^*\setminus\xx},\qquad G^\xx_v:=(\cH^\xx_v)^{-1}\ \text{ if it exists.}
+\]
+The corner $\tau$ is \emph{closed} for $(U,\Theta)$ if there are $v\in[E-C_1,E+C_1]^{U^*}$ and $\xx$ such that $\cH^\xx_v$ is invertible and
+\[
+|G^\xx_v(y,x)|\le\frac1L\qquad\text{for all }y\in\col,\ x\in\fr_\tau\setminus\xx .
+\]
+Otherwise $\tau$ is \emph{open}.
+
+For $\alpha=(\alpha_0,\dots,\alpha_{k-1})\in\CC^k$, $k=k_\tau$, let
+\[
+\bq_\alpha:=\sum_{i=0}^{k-1}\alpha_i(\delta_{x_i}+\delta_{x_{i+1}})\in\CC^\bd .
+\]
+
+\begin{lemma}\label{lem:closed}
+If $\tau$ is closed for $(U,\Theta)$, then there are a linear subspace $\cW\subset\CC^k$ with $\dim\cW\ge k-6$ and a linear map $\alpha\mapsto\by_\alpha$ from $\cW$ to $\CC^\bd$ with
+\begin{equation}\label{eq:closed}
+|\by_\alpha|\le CL^{-1/2}|\alpha|,\qquad|\Theta\by_\alpha+\bq_\alpha|\le CL^{-1/2}|\alpha|\qquad(\alpha\in\cW).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take $v$ and $\xx$ from the definition, and let $G=G^\xx_v$. This matrix is symmetric. Let $\cW_1$ be the space of all $\alpha\in\CC^k$ with $\alpha_i=0$ whenever $\xx$ meets $\{x_i,x_{i+1}\}$. A site is in at most two of these pairs, so $\dim\cW_1\ge k-2$. For $\alpha\in\cW_1$ the vector $\bq_\alpha$ vanishes on $\xx$. Let $\bg_\alpha:=G\bq_\alpha$ on $U^*\setminus\xx$ and $\bg_\alpha:=0$ on $\xx$. We estimate $\bg_\alpha$ near $\bd$. We use that a row of $\cH^\xx_v$ that belongs to a site in $U^\circ$ contains no entry of $\Theta$, and that the sites $a_i$, $z^-$ and their neighbours in $U^\circ$ are in $\col$ and are different from the root.
+
+\emph{On $\col$.} If $\alpha_i\ne0$, then $x_i,x_{i+1}\in\fr_\tau\setminus\xx$. So $|\bg_\alpha(y)|\le\sum_i|\alpha_i|\,2/L\le C|\alpha|/L$ for $y\in\col$.
+
+\emph{On $\fr_\tau\setminus\xx$.} Let $x_j\in\fr_\tau\setminus\xx$ and $\alpha_i\ne0$. The neighbours of $a_i$ are $x_i$, $x_{i+1}$ and two sites in $U^\circ$, and none of them is in $\xx$. So the row $a_i$ of the equation $\cH^\xx_vG=1$ in the column $x_j$ is
+\[
+G(x_i,x_j)+G(x_{i+1},x_j)+\sum_{b\sim a_i,\,b\in U^\circ}G(b,x_j)+(v_{a_i}-E)\,G(a_i,x_j)=0 .
+\]
+The sites $a_i$ and $b$ are in $\col$, and so $|G(x_i,x_j)+G(x_{i+1},x_j)|\le(2+C_1)/L$. By the symmetry of $G$,
+\[
+\bg_\alpha(x_j)=\sum_i\alpha_i\bigl(G(x_i,x_j)+G(x_{i+1},x_j)\bigr),\qquad\text{and so}\quad|\bg_\alpha(x_j)|\le C|\alpha|/L .
+\]
+
+\emph{At a side site $z\notin\xx$.} The row $z^-$ of the equation $\cH^\xx_v\bg_\alpha=\bq_\alpha$ gives $|\bg_\alpha(z)|\le C|\alpha|/L$, because $\bq_\alpha(z^-)=0$ and $z^-$ and its three neighbours in $U^\circ$ are in $\col$.
+
+\emph{At another corner $\tau'$} with the front $x'_0,\dots,x'_{k'}$ and the inner neighbours $a'_i$: the rows $a'_i$ of the same equation give $|\bg_\alpha(x'_i)+\bg_\alpha(x'_{i+1})|\le C|\alpha|/L$; this is true also if $x'_i$ or $x'_{i+1}$ is in $\xx$, since $\bg_\alpha=0$ there. As $k'\le K+1$, we get $|\bg_\alpha(x'_i)-(-1)^i\bg_\alpha(x'_0)|\le C|\alpha|/L$ for all $i$. Let $\cW_2$ be the space of all $\alpha\in\cW_1$ with $\bg_\alpha(x'_0)=0$ for the three corners $\tau'\ne\tau$.
+
+\emph{Conclusion.} For $\alpha\in\cW_2$ we have $|\bg_\alpha|\le C|\alpha|/L$ at all sites of $\bd\cup\col$. Put $\by_\alpha:=\bg_\alpha|_\bd$. Since $|\bd|\le8L$, $|\by_\alpha|\le CL^{-1/2}|\alpha|$. For $z\in\bd\setminus\xx$ the row $z$ of $\cH^\xx_v\bg_\alpha=\bq_\alpha$ is
+\[
+((A+v-E)\bg_\alpha)_z-(\Theta\by_\alpha)_z=\bq_\alpha(z),
+\]
+and the first term is at most $C|\alpha|/L$, because the neighbours of $z$ in $U$ are in $\bd\cup\col$. If $\xx=\{x\}$, then $\bq_\alpha(x)=0$; in this case let $\cW$ be the space of all $\alpha\in\cW_2$ with $(\Theta\by_\alpha)_x=0$. If $\xx=\emptyset$, let $\cW=\cW_2$. Then $|(\Theta\by_\alpha+\bq_\alpha)_z|\le C|\alpha|/L$ for all $z\in\bd$ and $\alpha\in\cW$, and \eqref{eq:closed} follows. The dimension is at least $k-2-3-1$.
+\end{proof}
+
+\begin{lemma}\label{lem:orth}
+In the situation of Lemma~\ref{lem:closed}, $|\bq_\alpha^\tran\bx|\le CL^{-1/2}|\alpha|\,(|\bx|+|\Theta\bx|)$ for all $\bx\in\CC^\bd$ and $\alpha\in\cW$.
+\end{lemma}
+
+\begin{proof}
+As $\Theta$ is symmetric, $\bq_\alpha^\tran\bx=(\bq_\alpha+\Theta\by_\alpha)^\tran\bx-\by_\alpha^\tran\Theta\bx$. Use \eqref{eq:closed}.
+\end{proof}
+
+\subsection{A corner is cut at most once}\label{subsec:cutonce}
+
+\begin{lemma}\label{lem:once}
+There is $L_0(C_1)$ such that the following holds for $L\ge L_0(C_1)$. Let an exterior of $Q$ be given. Let $Q=U_0\supset U_1\supset\dots\supset U_m$ be shapes with $U_{i+1}=U_i\setminus\fr_{\tau_i}(U_i)$, where $\tau_0,\dots,\tau_{m-1}$ are different corners and $\fr_\tau(U_i)$ is the front of $\tau$ in $U_i$. Let the potentials on $Q\setminus U_m$ be in $[E-C_1,E+C_1]$, and let $\tT_i:=\cD|_{\La\setminus U_i}$ be invertible for all $i$. Let $\Theta_i$ be the matrix $\Theta$ in \eqref{eq:theta} for $U_i$. If $j<m$ and $\tau_j$ is closed for $(U_j,\Theta_j)$, then $\tau_j$ is open for $(U_m,\Theta_m)$.
+\end{lemma}
+
+\begin{proof}
+Suppose that $\tau:=\tau_j$ is closed for both. We write $U,\bd,\Theta,M,\tT$ for the objects that belong to $U_j$, and $U',\bd',\Theta',M',\tT'$ for those that belong to $U_m$. Let $x_i,a_i$ be the sites of Section~\ref{subsec:shapes} for $U$ and $\tau$; here $k_\tau=K$. Let $\cR:=U\setminus U'$. A front depends only on the corner and on the number $k$ at this corner. So $\cR$ is the union of at most four fronts of $U$ at different corners, among them $\fr_\tau$. By (G5) the front of $U'$ at $\tau$ is $x'_0,\dots,x'_{K+1}$ with $x'_{i+1}=a_i$ for $0\le i<K$.
+
+\emph{Step 1: a solution in the exterior of $U'$.} Lemma~\ref{lem:closed} for $U'$ gives $\cW'\subset\CC^{K+1}$ with $\dim\cW'\ge K-5$ and vectors $\by'_\alpha\in\CC^{\bd'}$, $\alpha\in\cW'$. Let $\bq'_\alpha=\sum_{i=0}^K\alpha_i(\delta_{x'_i}+\delta_{x'_{i+1}})$. If $\alpha_0=\alpha_K=0$, then $\bq':=\bq'_\alpha$ is supported on $\{a_0,\dots,a_{K-1}\}$. For such an $\alpha\in\cW'$ put $\by':=\by'_\alpha$, and let
+\[
+\bh:=\by'\ \text{ on }\bd',\qquad\bh:=-\tT'^{-1}M'^\tran\by'\ \text{ on }\La\setminus U' .
+\]
+There is no port in $\cR$, and every neighbour of a site $x\in\cR$ is in $\La\setminus U'$ or in $\bd'$. So
+\begin{equation}\label{eq:sol}
+\begin{aligned}
+\sum_{b\sim x}\bh_b+(v_x-E)\bh_x&=0&&\text{for }x\in\cR,\\
+\sum_{b\in\La\setminus U',\,b\sim z}\bh_b&=-(\Theta'\by')_z&&\text{for }z\in\bd' .
+\end{aligned}
+\end{equation}
+By \eqref{eq:closed}, $-(\Theta'\by')_z=\bq'_z+\be_z$ with a vector $\be$ such that $|\be|\le CL^{-1/2}|\alpha|$. The neighbours of $a_i$ outside $U'$ are exactly $x_i$ and $x_{i+1}$: by (G1) the two others are in $U^\circ$, so they are on no front of $U$ and belong to $U'$. Hence
+\begin{equation}\label{eq:pairs}
+\bh(x_i)+\bh(x_{i+1})=\bq'(a_i)+O(L^{-1/2}|\alpha|)\qquad(0\le i<K).
+\end{equation}
+On another front in $\cR$, with the sites $x''_i$ and the inner neighbours $a''_i\in\bd'$, we get in the same way $\bh(x''_i)+\bh(x''_{i+1})=O(L^{-1/2}|\alpha|)$, because $\bq'$ vanishes at $a''_i$. So on each front in $\cR$ the function $\bh$ is determined by its value at the first site, up to an error of at most $C|\alpha|$. Let $\cW'_1$ be the space of all $\alpha\in\cW'$ with $\alpha_0=\alpha_K=0$ for which $\bh$ vanishes at the first site of each front in $\cR$. Then $\dim\cW'_1\ge K-5-2-4=K-11$, and for $\alpha\in\cW'_1$
+\begin{equation}\label{eq:solbd}
+|\bh_\cR|\le C|\alpha|,\qquad|\by'|\le C|\alpha|,\qquad|\Theta'\by'|\le C|\alpha| .
+\end{equation}
+
+\emph{Step 2: the same solution seen from $U$.} We have $\bd\subset\cR\cup\bd'$. Let $\bx:=\bh|_\bd$. The equation $\tT'\bh_{\La\setminus U'}=-M'^\tran\by'$ at the points of $\La\setminus U$ says that $\tT\bh_{\La\setminus U}=-M^\tran\bx$, because the neighbours in $U$ of a point of $\La\setminus U$ are in $\bd$. So
+\[
+(\Theta\bx)_z=(M\tT^{-1}M^\tran\bx)_z=-\sum_{b\in\La\setminus U,\,b\sim z}\bh_b\qquad(z\in\bd).
+\]
+If $z\in\cR$, then by \eqref{eq:sol} this is $(v_z-E)\bh_z+\sum_{b\in U,\,b\sim z}\bh_b$, and these sites $b$ are in $\cR\cup\bd'$. If $z\in\bd\setminus\cR$, then $z\in\bd'$, and this is $(\Theta'\by')_z+\sum_{b\in\cR,\,b\sim z}\bh_b$. With \eqref{eq:solbd} we get
+\[
+|\bx|+|\Theta\bx|\le C|\alpha| .
+\]
+
+\emph{Step 3: a contradiction.} Lemma~\ref{lem:closed} for $U$ gives $\cW\subset\CC^K$ with $\dim\cW\ge K-6$. By Lemma~\ref{lem:orth}, $|\bq_{\alpha'}^\tran\bx|\le CL^{-1/2}|\alpha'||\alpha|$ for $\alpha'\in\cW$ and $\alpha\in\cW'_1$. By \eqref{eq:pairs},
+\[
+\bq_{\alpha'}^\tran\bx=\sum_{i=0}^{K-1}\alpha'_i\bigl(\bh(x_i)+\bh(x_{i+1})\bigr)=\alpha'^\tran\bp+O(L^{-1/2}|\alpha'||\alpha|),\qquad\bp=\bp(\alpha):=(\bq'_\alpha(a_i))_{0\le i<K}\in\CC^K .
+\]
+We have $\bq'_\alpha(a_i)=\alpha_i+\alpha_{i+1}$ and $\alpha_0=0$. So $\alpha$ can be computed from $\bp$ step by step, and $|\alpha|\le C|\bp|$. Hence the space $\cW'':=\{\bp(\alpha):\alpha\in\cW'_1\}$ has a dimension of at least $K-11$, and $|\alpha'^\tran\bp|\le CL^{-1/2}|\alpha'||\bp|$ for $\alpha'\in\cW$ and $\bp\in\cW''$. The space of the complex conjugates of the vectors in $\cW$ has the same dimension as $\cW$. Since $(K-6)+(K-11)=23>20=K$, there is $\bp\ne0$ in $\cW''$ whose complex conjugate $\ol{\bp}$ is in $\cW$. With $\alpha'=\ol{\bp}$ we get $|\bp|^2\le CL^{-1/2}|\bp|^2$. This is false for $L\ge L_0(C_1)$.
+\end{proof}
+
+\subsection{The final shape}\label{subsec:final}
+Let $L\ge L_0(C_1)$, let an exterior of $Q$ be given, and let $(v_x)_{x\in Q^*}$ be random variables with values in $[E-C_1,E+C_1]$ and with a joint density. Almost surely the matrix $\cD|_{\La\setminus U'}$ is invertible for each of the $16$ shapes $U'$. We define shapes $U_0\supset U_1\supset\cdots$ as follows. Let $U_0:=Q$. If $U_i$ is defined and all four corners are open for $(U_i,\Theta_i)$, we stop and put $U:=U_i$. Otherwise let $\tau_i$ be the first closed corner, in a fixed order of the corners, and let $U_{i+1}:=U_i\setminus\fr_{\tau_i}(U_i)$.
+
+By induction $\tau_0,\tau_1,\dots$ are different: by Lemma~\ref{lem:once} each of the corners $\tau_0,\dots,\tau_{i-1}$ is open for $(U_i,\Theta_i)$. So the number $k$ of $U_i$ at the corner $\tau_i$ is $K$, $U_{i+1}$ is a shape by (G5), and the procedure stops after at most four steps. The shape $U$ is called the \emph{final shape}.
+
+\begin{lemma}\label{lem:final}
+All corners are open for the final shape $U$ and its matrix $\Theta$. For a fixed shape $U'$ the event $\{U=U'\}$ is a Borel set that depends only on the exterior and on $(v_x)_{x\in Q\setminus U'}$. So, if a family of random variables is independent of $(v_x)_{x\in Q\setminus U'}$, then its law does not change if we condition on $\{U=U'\}$ and on $(v_x)_{x\in Q\setminus U'}$.
+\end{lemma}
+
+\begin{proof}
+The first claim holds by construction. The matrix $\Theta_i$ is a function of the exterior and of the potentials on $Q\setminus U_i$, and whether a corner is closed for $(U_i,\Theta_i)$ depends only on $\Theta_i$. The event $\{U=U'\}$ occurs if and only if there is a sequence $\tau_0,\dots,\tau_{m-1}$ of different corners such that $U_i=Q\setminus(\fr_{\tau_0}(Q)\cup\dots\cup\fr_{\tau_{i-1}}(Q))$ satisfies: $U_m=U'$, $\tau_i$ is the first closed corner for $(U_i,\Theta_i)$ for $i<m$, and all corners are open for $(U',\Theta_m)$. All $U_i$ contain $U'$. So this is decided by the exterior and the potentials on $Q\setminus U'$.
+
+It remains to show that the set of the matrices $\Theta$ for which $\tau$ is closed is a Borel set. For each of the finitely many $\xx$ let $\mathfrak K_\xx$ be the set of all pairs $(\Theta,v)$ with $v\in[E-C_1,E+C_1]^{U^*}$ that satisfy the two conditions in the definition, that is, $\det\cH^\xx_v\ne0$ and $|G^\xx_v(y,x)|\le\frac1L$ for the given $y,x$. By the formula with cofactors the second condition is an inequality $|P_{yx}|\le\frac1L|\det\cH^\xx_v|$ with a polynomial $P_{yx}$ in the entries of $\Theta$ and $v$. So $\mathfrak K_\xx$ is the intersection of an open set and a closed set, hence a countable union of compact sets. Then its projection to the space of the matrices $\Theta$ is a countable union of compact sets as well. So the set in question is a Borel set. The last claim follows from the first two.
+\end{proof}
+
+\emph{Remark.} It is essential that ``closed'' is a property of $\Theta$ alone: one single configuration $v$ at which the resolvent entries are small gives the information \eqref{eq:closed} on the exterior.
+
+\section{The cell}\label{sec:cell}
+
+\emph{Source.} The calibrated reference potential, and the independent variation of the potentials in small intervals whose lengths are exponentially small in the interior of the cell, are from \cite[Sections~4.2 and~4.3]{OAI26}; there only two different lengths occur \cite[(4.20)]{OAI26}. The widths $r_x$ in \eqref{eq:param} and the variable $s$ in Section~\ref{subsec:family} are new.
+
+\subsection{Designs}\label{subsec:design}
+In Sections~\ref{sec:cell}--\ref{sec:closing}, $F\subset(E-4,E+4)$ is a compact set and $F_*\subset F$ is a measurable set with the following property:
+\begin{itemize}
+\item[(F1)] $|F\cap[y-r,y+r]|\ge(1-\omega(r))\,2r$ for all $y\in F_*$ and $0<r\le1$, where $\omega$ is a non-decreasing function and $\omega(r)\to0$ as $r\to0$.
+\end{itemize}
+We put $C_1:=5$. A \emph{design} of size $L$ with the constants $0<\nu\le1$, $C_2,C_3\ge1$ and $c_E>0$ is a pair of real functions $v^\circ,\psi$ on $\{x\in\Z^2:|x|_\infty\le L+1\}$ with
+\begin{itemize}
+\item[(D1)] $v^\circ_x\in F_*$ for all $x\in Q$ (also for $x=0$), and $|v^\circ_0-E|\ge c_E$;
+\item[(D2)] for each of the $16$ shapes $U$ the matrix $(A+v^\circ-E)|_{U^{\circ*}}$ is invertible, and its inverse has a norm of at most $L^{C_2}$;
+\item[(D3)] $\psi_0=1$, $\ C_3^{-1}e^{-\nu|x|_\infty}\le|\psi_x|\le C_3e^{-\nu|x|_\infty}$ for all $x$, and $\sum_{y\sim x}\psi_y+(v^\circ_x-E)\psi_x=0$ for all $x\in Q$.
+\end{itemize}
+So $v^\circ$ is a potential with values in $F_*$ for which there is a solution of the eigenvalue equation at the energy $E$ on $Q$ that is localized at the root. Designs are constructed in Section~\ref{sec:designs}.
+
+In Sections~\ref{sec:cell}--\ref{sec:closing} the letters $C,c$ denote positive constants that depend only on $\nu,C_2,C_3,c_E$ and on the numbers $C_1=5$ and $K=20$, and we assume $L\ge L_0$, where $L_0$ may depend in addition on the function $\omega$. Let
+\begin{equation}\label{eq:param}
+\begin{gathered}
+\eps:=e^{-\nu L},\qquad\sigma:=\eps^2,\qquad s_0:=\eps^{3/2},\qquad\Delta:=2C_2+30,\\
+r_x:=L^{-\Delta}e^{-2\nu\dep(x)}\ \ (x\in Q),\qquad\Nb:=\{x\in\Z^2:x\sim0\},\qquad p:=\one_\Nb .
+\end{gathered}
+\end{equation}
+The numbers $r_x$ are the widths of the intervals in which the potentials will vary. We have $L^{-\Delta}\eps^2\le r_x\le L^{-\Delta}$.
+
+\subsection{The one-parameter family}\label{subsec:family}
+For $|s|\le s_0$ put
+\begin{gather*}
+\rc_s:=E+(1+s)(v^\circ_0-E),\qquad\psi^s_0:=1,\qquad\psi^s_x:=(1+s)\psi_x\quad(x\ne0),\\
+v^\circ_x(s):=v^\circ_x+\varsigma_x(s),\quad\varsigma_x(s):=\frac s{(1+s)\psi_x}\quad(x\in\Nb),\qquad v^\circ_x(s):=v^\circ_x\quad(x\in Q\setminus(\Nb\cup\{0\})).
+\end{gather*}
+Then
+\begin{equation}\label{eq:family}
+\sum_{y\sim x}\psi^s_y+(v^\circ_x(s)-E)\psi^s_x=0\quad(x\in Q,\ x\ne0),\qquad\sum_{y\sim0}\psi^s_y+(\rc_s-E)=0 .
+\end{equation}
+Indeed, for $x\notin\Nb$, $x\ne0$, the first equation is $(1+s)$ times the equation in (D3), and so is the second equation. For $x\in\Nb$ the left side is
+\[
+1+(1+s)\Bigl[\sum_{y\sim x,\,y\ne0}\psi_y+(v^\circ_x-E)\psi_x\Bigr]+s=1-(1+s)+s=0 .
+\]
+So the family moves the reference potential of the root, and the changes at the four neighbours of the root keep the solution proportional to $\psi$ away from the root.
+
+\emph{Admissible potentials.} Let $U$ be a shape and $|s|\le s_0$. We call $v\in\R^{U^*}$ $s$-\emph{admissible} if $|v_x-v^\circ_x(s)|\le r_x$ for all $x\in U^*$. Since $F\subset(E-4,E+4)$ and $|\varsigma_x(s)|\le Cs_0$, we then have $|v_x-E|\le C_1$ for all $x\in U^*$.
+
+\begin{lemma}\label{lem:cell}
+Let $U$ be a shape, let $v$ be $s$-admissible, and let
+\[
+\cH^\circ_v:=(A+v-E)|_{U^{\circ*}},\qquad B:=A_{\bd,U^{\circ*}} .
+\]
+Let $\psi_v$ be the function on $U^\circ$ with $\psi_v=1$ at the root and $\psi_v=-(\cH^\circ_v)^{-1}p$ on $U^{\circ*}$, and let $b_v:=B\,\psi_v|_{U^{\circ*}}\in\CC^\bd$. Then for $L\ge L_0$ the matrix $\cH_v^\circ$ is invertible and
+\begin{equation}\label{eq:cellbd}
+\begin{aligned}
+\norm{(\cH^\circ_v)^{-1}}&\le2L^{C_2},&\qquad|\psi_v-\psi|_{\ell^2(U^\circ)}&\le CL^{C_2+1}\eps,\\
+|b_v|&\le CL^{C_2+1}\eps,&\qquad|E+p^\tran(\cH^\circ_v)^{-1}p-\rc_s|&\le CL^{C_2+2}\eps^2 .
+\end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We have $|v_x-v^\circ_x|\le L^{-\Delta}+Cs_0\le\frac12L^{-C_2}$ for $L\ge L_0$. This and (D2) give the first bound. The neighbours in $\Z^2$ of a site of $U^\circ$ are all in $U$. So by \eqref{eq:family}
+\[
+\cH^\circ_v\,\psi^s|_{U^{\circ*}}=-p-B^\tran\psi^s_\bd+(v-v^\circ(s))\psi^s\qquad\text{on }U^{\circ*} .
+\]
+As $\cH^\circ_v\,\psi_v|_{U^{\circ*}}=-p$ and $\psi_v=\psi^s=1$ at the root,
+\begin{equation}\label{eq:defe}
+\cH^\circ_v\,(\psi_v-\psi^s)|_{U^{\circ*}}=B^\tran\psi^s_\bd-(v-v^\circ(s))\psi^s=:\be .
+\end{equation}
+On $\bd_+=\bd\cup\bd_1$ we have $|\psi|\le C\eps$, because $\dep\le12$ there. Moreover
+\[
+|r_x\psi_x|\le C_3L^{-\Delta}e^{-2\nu\dep(x)}e^{-\nu(L-\dep(x))}=C_3L^{-\Delta}\eps\,e^{-\nu\dep(x)} .
+\]
+So $|\be|\le C\sqrt L\,\eps$, and by the first bound $|\psi_v-\psi^s|\le CL^{C_2+1/2}\eps$ in $\ell^2(U^\circ)$. Moreover $|\psi^s-\psi|\le s_0|\psi|\le CLs_0$ in $\ell^2(U^\circ)$. This gives the second bound. The third one follows, because $b_v$ contains only the values of $\psi_v$ on $\bd_1$.
+
+By \eqref{eq:family} we have $E-\rc_s=p^\tran\psi^s$, and $p^\tran(\cH^\circ_v)^{-1}p=-p^\tran\psi_v$. As $p=-\cH^\circ_v\psi_v$ on $U^{\circ*}$ and $\cH^\circ_v$ is symmetric,
+\[
+E+p^\tran(\cH^\circ_v)^{-1}p-\rc_s=-p^\tran(\psi_v-\psi^s)=\psi_v^\tran\cH^\circ_v(\psi_v-\psi^s)=\psi_v^\tran\be ,
+\]
+where the sums are over $U^{\circ*}$. We estimate the two parts of $\be$. First, $|\psi_v^\tran B^\tran\psi^s_\bd|=|b_v^\tran\psi^s_\bd|\le CL^{C_2+1}\eps\cdot\sqrt L\,\eps$. Second, $|\psi_v(x)|\le|\psi_x|+|\psi_v-\psi|\le CL^{C_2+1}\eps e^{\nu\dep(x)}$ and $|\psi^s_x|\le C\eps e^{\nu\dep(x)}$, and so
+\[
+\Bigl|\sum_x\psi_v(x)(v_x-v^\circ_x(s))\psi^s_x\Bigr|\le\sum_xCL^{C_2+1}\bigl(\eps e^{\nu\dep(x)}\bigr)^2r_x\le CL^{C_2+3-\Delta}\eps^2 .
+\]
+This gives the last bound.
+\end{proof}
+
+\subsection{The solution on the cell}\label{subsec:solution}
+Let an exterior, a shape $U$ and the potentials on $Q\setminus U$ be given as in Section~\ref{subsec:elim}. Let the root potential be $\rc=\rc_s$, let the strength of the port at the root be $\sigma=\eps^2$, and let $v$ be $s$-admissible. Put
+\[
+\cH_v:=(A+v-E-\Theta)|_{U^*} .
+\]
+Since $\cH^\circ_v$ is invertible, $\det\cH_v$ is $\det\cH^\circ_v$ times a polynomial in $(v_z)_{z\in\bd}$ with the leading monomial $\prod_{z\in\bd}v_z$. So \emph{for every admissible choice of $(v_x)_{x\in U^{\circ*}}$ the matrix $\cH_v$ is invertible for almost all $(v_z)_{z\in\bd}$}. Then $\cD_U-\Theta$ is invertible too, because $\im p^\tran\cH_v^{-1}p\ge0$ by \eqref{eq:psd}, so that the Schur complement $\rc_s-E-\ii\sigma-p^\tran\cH_v^{-1}p$ is not zero.
+
+Put $G_v:=\cH_v^{-1}$ and let $G_{\bd\bd}$ be its $\bd\times\bd$ block. By block elimination
+\begin{gather}
+\label{eq:blocks}
+(G_v)_{U^{\circ*}\bd}=-(\cH^\circ_v)^{-1}B^\tran G_{\bd\bd},\qquad(G_v)_{U^{\circ*}U^{\circ*}}=(\cH^\circ_v)^{-1}+(\cH^\circ_v)^{-1}B^\tran G_{\bd\bd}B(\cH^\circ_v)^{-1},\\
+\label{eq:Gnorm}
+\norm{G_v}\le CL^{2C_2}(1+\norm{G_{\bd\bd}}),\\
+\label{eq:Gp}
+\begin{aligned}
+-G_vp&=\psi_v+(\cH^\circ_v)^{-1}B^\tran G_{\bd\bd}b_v&&\text{on }U^{\circ*},\\
+-G_vp&=-G_{\bd\bd}b_v&&\text{on }\bd,\\
+p^\tran G_vp&=p^\tran(\cH^\circ_v)^{-1}p+b_v^\tran G_{\bd\bd}b_v .
+\end{aligned}
+\end{gather}
+In \eqref{eq:Gp} we used that $p$ is supported in $U^{\circ*}$ and that $B(\cH^\circ_v)^{-1}p=-b_v$.
+
+Let
+\begin{equation}\label{eq:zv}
+\bz_v:=-G_v(1-\ii\Theta)\sr\in\CC^{U^*},\qquad\hp:=\eps^{-1}p .
+\end{equation}
+The equations \eqref{eq:cell} on $U^*$ give $\Psi_{U^*}=\bz_v-\Psi_0\,G_vp$ and $u_{U^*}=-u_0\,G_vp$. We insert this in the equations at the root and get $(\rc_s-E-\ii\sigma-p^\tran G_vp)\Psi_0=-p^\tran\bz_v$ and $(\rc_s-E-\ii\sigma-p^\tran G_vp)u_0=\sqrt\sigma$. Since $\sqrt\sigma=\eps$, \eqref{eq:amp} becomes
+\begin{equation}\label{eq:X}
+\sg=\frac\sigma{\rc_s-E-\ii\sigma-p^\tran G_vp}=-\frac1{X+\ii},\qquad X=\frac{E+p^\tran G_vp-\rc_s}\sigma,\qquad\st=-\sg\,\hp^\tran\bz_v .
+\end{equation}
+
+From $G_v\cH_v=1$ we have $G_v\Theta=G_v(A+v-E)-1$ on $\CC^{U^*}$. So
+\[
+\bz_v=-\ii\,\sr-G_v\bigl(1-\ii(A+v-E)\bigr)\sr .
+\]
+As $\bz_v$ solves the homogeneous equation $(\cH_v\bz_v)_x=0$ for $x\in U^{\circ*}$, we have $\bz_v|_{U^{\circ*}}=-(\cH^\circ_v)^{-1}B^\tran\bz_v|_\bd$, and so $p^\tran\bz_v=b_v^\tran\bz_v|_\bd$. Hence, by \eqref{eq:cellbd},
+\begin{equation}\label{eq:Xbd}
+|X|\le CL^{2C_2+2}(1+\norm{G_{\bd\bd}}),\qquad|\bz_v|\le C(1+\norm{G_v})|\sr|,\qquad|\hp^\tran\bz_v|\le CL^{C_2+1}|\bz_v| .
+\end{equation}
+\emph{No bound for $\Theta$ enters in these formulas.}
+
+\section{Propagation from the boundary to the interior}\label{sec:propagation}
+
+\emph{Source.} The chain of large resolvent entries in Lemma~\ref{lem:chain}, the start of the path at the boundary and the small variation of the potentials along this chain are taken from \cite[Section~6]{OAI26}. The form with a parameter $\fa$ and for potentials in a set of positive measure is new. As in \cite[Section~6.1]{OAI26}, the matrix $\Theta$ is arbitrary.
+
+\subsection{Two lemmas on symmetric matrices}
+
+\begin{lemma}[chain]\label{lem:chain}
+Let $D$ be an invertible symmetric matrix on a finite set $\cV$. For $j\in\cV$ let $\stt(j)=\{j\}\cup\{a:D_{ja}\ne0\}$. Let $y\ne j$, $D_{yj}=1$, $|\stt(y)|,|\stt(j)|\le5$, and $|D_{ja}|,|D_{ya}|\le5$ for all $a$. Then $y$ and $j$ are joined by a chain of at most $9$ pairs $\{a,b\}$ with $a,b\in\stt(y)\cup\stt(j)$ and $|(D^{-1})_{ab}|\ge\frac1{625}$.
+\end{lemma}
+
+\begin{proof}
+Let $\cC$ be the set of the points that can be reached from $j$ by such pairs $\{a,b\}$ with $a\in\stt(j)$ and $b\in\stt(y)$, and suppose that $y\notin\cC$. Let $\one_\cC$ be the diagonal matrix of the indicator function of $\cC$. Then
+\[
+\one_\cC D-D\one_\cC=D\,(D^{-1}\one_\cC-\one_\cC D^{-1})\,D .
+\]
+The entry $(j,y)$ of the left side is $1$. On the right side only the entries $(a,b)$ with $a\in\stt(j)$ and $b\in\stt(y)$ of the bracket contribute to the entry $(j,y)$. Such an entry is $0$, or it is $\pm(D^{-1})_{ab}$ with exactly one of the points $a,b$ in $\cC$, and then its absolute value is smaller than $\frac1{625}$. So $1<5\cdot5\cdot5\cdot5\cdot\frac1{625}=1$, a contradiction. The chain can be taken without repetitions, and $|\stt(y)\cup\stt(j)|\le10$.
+\end{proof}
+
+\begin{lemma}[jitter along a chain]\label{lem:jitter}
+Let $D_v=D^\circ+\diag(v)$ be symmetric matrices on a finite set $\cV$, where $v\in\cJ=\prod_xJ_x$ with bounded intervals $J_x$. Let $\be,\bff\in\CC^\cV$ and $\bz_v:=-D_v^{-1}\be$. Let $x_0,\dots,x_m$ be distinct points of $\cV$, let $b\ge1$, $\lambda>0$, $n_0>0$, and suppose that for all $v\in\cJ$
+\[
+\begin{gathered}
+\norm{D_v^{-1}}\le b,\qquad|J_{x_i}|\le\frac1{8b}\ (0\le i\le m),\qquad|(D_v^{-1})_{x_{i-1}x_i}|\ge\lambda\ (1\le i\le m),\\
+|\bff^\tran D_v^{-1}\delta_{x_m}|\ge\lambda,\qquad|\bz_v(x_0)|\ge n_0 .
+\end{gathered}
+\]
+Let the variables $v_{x_0},\dots,v_{x_m}$ be independent, and let $v_{x_i}$ be uniform on a set $F_i\subset J_{x_i}$ with $|F_i|\ge\eta|J_{x_i}|>0$. Let $0<\delta\le\eta$ and $J_{\min}=\min_i|J_{x_i}|$. Then for every choice of the other variables
+\[
+\PP\Bigl(|\bff^\tran\bz_v|\ge\Bigl(\frac{\delta\lambda J_{\min}}5\Bigr)^{m+1}n_0\Bigr)\ge1-(m+1)\frac\delta\eta .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{One step.} Let $x=x_i$ for some $i$. Let all variables except $v_x$ be fixed, let $v'_x\in J_x$ be a reference value, and let $G$ and $\bz$ be the values of $D_v^{-1}$ and $\bz_v$ at this value. Suppose that $|\bz(x)|\ge n'$ and $|\bff^\tran G\delta_x|\ge\lambda$. For $v_x=v'_x+h$ we have
+\[
+\bz_v=\bz-\frac{h\,\bz(x)}{1+hG_{xx}}\,G\delta_x .
+\]
+So $(1+hG_{xx})\,\bff^\tran\bz_v=a'+b'h$ with $a'=\bff^\tran\bz$ and $b'=a'G_{xx}-(\bff^\tran G\delta_x)\bz(x)$, and $|1+hG_{xx}|\le\frac98$.
+
+If $|b'|\ge\lambda n'/2$, then $|a'+b'h|<\delta|J_x|\lambda n'/4$ only for $h$ in an interval of length at most $\delta|J_x|$. If $|b'|<\lambda n'/2$, then $b|a'|\ge|a'G_{xx}|>\lambda n'/2$, and so
+\[
+|a'+b'h|\ge\frac{\lambda n'}{2b}-\frac{\lambda n'}2\cdot\frac1{8b}\ge\frac{\delta|J_x|\lambda n'}4 .
+\]
+So with a probability of at least $1-\delta/\eta$ in the variable $v_x$ we have $|\bff^\tran\bz_v|\ge\frac89\cdot\frac{\delta|J_x|\lambda n'}4\ge\frac{\delta\lambda J_{\min}}5\,n'$.
+
+\emph{Induction.} We claim that for $0\le i\le m$ and every choice of the variables other than $v_{x_0},\dots,v_{x_{i-1}}$
+\[
+\PP\Bigl(|\bz_v(x_i)|\ge\Bigl(\frac{\delta\lambda J_{\min}}5\Bigr)^in_0\Bigr)\ge1-i\,\frac\delta\eta .
+\]
+This holds for $i=0$. Let $i\ge1$ and let it hold for $i-1$. Fix the variables other than $v_{x_0},\dots,v_{x_{i-1}}$, and fix a reference value of $v_{x_{i-1}}$. By the claim for $i-1$, with a probability of at least $1-(i-1)\delta/\eta$ in $(v_{x_0},\dots,v_{x_{i-2}})$ we have $|\bz_v(x_{i-1})|\ge(\delta\lambda J_{\min}/5)^{i-1}n_0$ at the reference value. Then we vary $v_{x_{i-1}}$ and use the first step with $x=x_{i-1}$ and with $\delta_{x_i}$ in place of $\bff$. This proves the claim. A last step with $x=x_m$ and $\bff$ proves the lemma.
+\end{proof}
+
+\subsection{Setting}\label{subsec:setting}
+Let an exterior of $Q$ be given, and let $U$ be a shape, with fixed potentials on $Q\setminus U$ in $[E-C_1,E+C_1]$ and $\tT$ invertible, such that \emph{all corners are open for $(U,\Theta)$}. Let $|s|\le s_0$, let the root potential be $\rc=\rc_s$ and the strength of the port at the root $\sigma=\eps^2$, and let the potentials at the four points of $\Nb$ be fixed with $|v_x-v^\circ_x(s)|\le r_x$. The potentials $v_x$, $x\in U^*\setminus\Nb$, are independent, and $v_x$ is uniform on
+\[
+F\cap I_x,\qquad I_x:=[v^\circ_x-r_x,\,v^\circ_x+r_x] .
+\]
+We denote by $\PP_U$ and $\EE_U$ the probability and the expectation with respect to these variables. By (F1), $|F\cap I_x|\ge r_x=|I_x|/2$ for $L\ge L_0$. All $v$ with $v_x\in I_x$ for $x\in U^*\setminus\Nb$ are $s$-admissible.
+
+For $x\in\bd$ let $G^{(x)}_v$ be the inverse of $\cH_v|_{U^*\setminus\{x\}}$, and let $\hw^x$ be the vector on $U^*$ with $\hw^x_x=1$ and $(\cH_v\hw^x)_y=0$ for all $y\ne x$. They exist for almost all $v$, and both do not depend on $v_x$. Let $\xi_x$ and $w$ be as in Lemma~\ref{lem:site}. The equations for $w$ on $U^*\setminus\{x\}$ and at the root give (note that $x\notin\Nb$)
+\[
+w|_{U^*}=\hw^x-w_0\,G^{(x)}_vp,\qquad(\rc_s-E-\ii\sigma-p^\tran G^{(x)}_vp)\,w_0=-p^\tran\hw^x .
+\]
+As $\im p^\tran G^{(x)}_vp\ge0$, the bracket is not zero. By \eqref{eq:site1} we have $\im\xi_x\ge\sigma|w_0|^2$, and $\sigma|p^\tran\hw^x|^2=\sigma^2|\hp^\tran\hw^x|^2$. Hence
+\begin{equation}\label{eq:zetalow}
+\im\xi_x\ge|\hp^\tran\hw^x|^2\cdot\frac{\sigma^2}{|\rc_s-E-\ii\sigma-p^\tran G^{(x)}_vp|^2} .
+\end{equation}
+
+\subsection{The propagation estimate}
+
+\begin{proposition}\label{prop:prop}
+There are constants $\fa_0,\Cp\ge1$, which depend only on $\nu,C_2,C_3$ (and on $C_1,K$), and a number $L_0$ such that in the setting of Section~\ref{subsec:setting}, for $L\ge L_0$ and $\fa_0\log L\le\fa\le L^{1/4}$,
+\begin{enumerate}
+\item[(i)] $\PP_U\bigl(|\st|<e^{-\Cp\fa^2}|\sr|\bigr)\le e^{-\fa}$ for every source $j$;
+\item[(ii)] $\PP_U\bigl(\im\xi_x<e^{-\Cp\fa^2}\bigr)\le e^{-\fa}$ for every $x\in\bd$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We prove both parts together. In case (i) we may assume $\sr\ne0$; let $\xx:=\emptyset$ and let $\bz_v$ be the vector in \eqref{eq:zv}. In case (ii) let $\xx:=\{x\}$ and $\bz_v:=\hw^x$. Let $\cV:=U^*\setminus\xx$, let $\cH^\xx_v=\cH_v|_\cV$ and $G^\xx_v=(\cH^\xx_v)^{-1}$ be as in Section~\ref{subsec:closed}, and let $n_v:=|\bz_v|$ be the norm in $\CC^{U^*}$. In both cases there is a vector $\be\in\CC^\cV$ that does not depend on $(v_y)_{y\in\cV}$, with
+\[
+\cH^\xx_v(\bz_v|_\cV)=-\be .
+\]
+Indeed $\be=(1-\ii\Theta)\sr$ in case (i), and in case (ii) $\be$ is the column $x$ of $A-\Theta$ without the entry at $x$. Moreover
+\begin{equation}\label{eq:hom}
+\begin{gathered}
+(\cH_v\bz_v)_y=0\quad\text{for }y\in U^{\circ*},\\
+n_v\ge c|\sr|\ \text{ in case (i), by Lemma~\ref{lem:ampl}(b)},\qquad n_v\ge1\ \text{ in case (ii)}.
+\end{gathered}
+\end{equation}
+The formulas \eqref{eq:blocks}--\eqref{eq:Gp}, and the statement on invertibility in Section~\ref{subsec:solution}, hold for $\cH^\xx_v$ and $G^\xx_v$ with $\bd\setminus\xx$ in place of $\bd$, because $U^{\circ*}$ is not changed. The constants $C,c$ do not depend on $\fa$. The number $\fa_0$ is chosen at the end; it is used to absorb powers of $L$: we have $L^C\le e^\fa$ if $\fa_0\ge C$.
+
+\smallskip
+\emph{Step 1 (tests).} Let $b_1:=e^{2\fa}$, and let $\cG$ be the set of all $v$ for which $\cH^\xx_v$ is invertible and the block of $G^\xx_v$ on $\bd\setminus\xx$ has a norm of at most $b_1$. We use Lemma~\ref{lem:test} with $R=\bd\setminus\xx$; here $|R|\le8L$. For $y\in\bd$ the variable $v_y$ has a density of at most $1/r_y\le CL^\Delta$. So
+\[
+\PP_U(\cG^c)\le8L\cdot\frac{64L}{b_1}\cdot CL^\Delta\le\frac{e^{-\fa}}8 .
+\]
+On $\cG$ we have by \eqref{eq:Gnorm}
+\[
+\norm{G^\xx_v}\le b_2:=L^{C_4}e^{2\fa}
+\]
+with a constant $C_4$.
+
+\smallskip
+\emph{Step 2 (start).} Let $\cB_1$ be the set of all $v\in\cG$ with $|\bz_v(y)|\le e^{-4\fa}n_v$ for all $y\in\col$. We claim that
+\begin{equation}\label{eq:start}
+\PP_U(\cB_1)\le\frac{e^{-\fa}}8 .
+\end{equation}
+Let $v\in\cB_1$. By \eqref{eq:hom}, $\cH^\circ_v\,\bz_v|_{U^{\circ*}}=-B^\tran\bz_v|_\bd$, and so $n_v\le CL^{C_2}\bigl|\bz_v|_\bd\bigr|$. The rows $z^-$ of \eqref{eq:hom} give $|\bz_v(z)|\le Ce^{-4\fa}n_v$ for all side sites $z$, and the rows $a_i$ give $|\bz_v(x_i)+\bz_v(x_{i+1})|\le Ce^{-4\fa}n_v$ on every front; here we use that the sites $z^-$ and $a_i$ and their neighbours in $U^\circ$ are in $\col$. If $|\bz_v(x_0)|$ were smaller than $c'L^{-C_2}n_v$ for the first site $x_0$ of each front, with a small constant $c'$, then $\bigl|\bz_v|_\bd\bigr|\le C(\sqrt L\,e^{-4\fa}+c'L^{-C_2})n_v$, a contradiction. So there is a corner $\tau$ with
+\begin{equation}\label{eq:front}
+|\bz_v(x_l)|\ge c''L^{-C_2}n_v\qquad\text{for all sites }x_l\in\fr_\tau .
+\end{equation}
+The corner $\tau$ is open. So there are $y\in\col$ and $x_l\in\fr_\tau\setminus\xx$ with
+\begin{equation}\label{eq:big}
+|G^\xx_v(y,x_l)|>\frac1L .
+\end{equation}
+For $y\in\col$ and a front site $x_l\notin\xx$ let $\cB(y,x_l)$ be the set of all $v\in\cB_1$ for which \eqref{eq:front} holds for the corner of $x_l$ and \eqref{eq:big} holds for $(y,x_l)$. Let $v$ and $v'=v+h\delta_{x_l}$ both be in $\cB(y,x_l)$, and let $D:=1+hG^\xx_v(x_l,x_l)$. Then $D\ne0$, and
+\[
+D\,\bz_{v'}=D\,\bz_v-h\,\bz_v(x_l)\,G^\xx_v\delta_{x_l}\ \text{ on }\cV,\qquad\bz_{v'}=\bz_v\ \text{ on }\xx .
+\]
+So $|D|\le1+|h|b_2$ and $|D|n_{v'}\le(1+2|h|b_2)n_v$, and the coordinate $y$ gives
+\[
+|h|\,\frac1L\,c''L^{-C_2}n_v\le|h\,\bz_v(x_l)\,G^\xx_v(y,x_l)|\le e^{-4\fa}|D|n_{v'}+e^{-4\fa}|D|n_v\le e^{-4\fa}(2+3|h|b_2)n_v .
+\]
+The number $3e^{-4\fa}b_2=3L^{C_4}e^{-2\fa}$ is smaller than $\frac12c''L^{-C_2-1}$ if $\fa_0$ is large. So $|h|\le CL^{C_2+1}e^{-4\fa}$. Hence, for fixed other variables, the set of the $v_{x_l}$ with $v\in\cB(y,x_l)$ has a diameter of at most $CL^{C_2+1}e^{-4\fa}$, and $\PP_U(\cB(y,x_l))\le CL^{C_2+1+\Delta}e^{-4\fa}$. There are at most $CL$ pairs $(y,x_l)$. So $\PP_U(\cB_1)\le CL^{C_2+\Delta+2}e^{-4\fa}$, and \eqref{eq:start} follows.
+
+\smallskip
+\emph{Step 3 (subcells).} The matrix $\cH^\xx_v$, the vector $\bz_v$ and the sets $\cG,\cB_1$ do not depend on $v_x$ in case (ii). For $y\in\cV\setminus\Nb$ with $|I_y|>e^{-8\fa}$ we divide $I_y$ into equal intervals with lengths in $[\frac12e^{-8\fa},e^{-8\fa}]$; for the other $y\in\cV\setminus\Nb$ we take only the interval $I_y$ itself. We write $J_y$ for these intervals, and for $y\in\Nb$ let $J_y$ be the set that contains only the fixed potential at $y$. The products $\cJ=\prod_{y\in\cV}J_y$ are called \emph{subcells}. A subcell is \emph{good} if
+\begin{enumerate}
+\item[($\alpha$)] $|F\cap J_y|\ge e^{-2\fa}|J_y|$ for all $y\in\cV\setminus\Nb$, and
+\item[($\beta$)] there is a point $v^*\in\cJ$, with $v^*_y\in F$ for all $y\in\cV\setminus\Nb$, which belongs to $\cG\setminus\cB_1$.
+\end{enumerate}
+The probability that $v_y$ is in an interval $J_y$ that violates the condition in ($\alpha$) is at most $e^{-2\fa}|I_y|/|F\cap I_y|\le2e^{-2\fa}$. If $v\in\cG\setminus\cB_1$ has the coordinates $v_y\in F$, $y\in\cV\setminus\Nb$, then the subcell of $v$ satisfies ($\beta$) with $v^*=v$. So the good subcells have together a probability of at least $1-10L^2e^{-2\fa}-\frac14e^{-\fa}\ge1-\frac12e^{-\fa}$.
+
+\emph{Fix a good subcell and $v^*$.} Conditionally on $v\in\cJ$ the variables $v_y$, $y\in\cV\setminus\Nb$, are independent and uniform on $F\cap J_y$. For all $v\in\cJ$, also for those with coordinates outside $F$, we have $\norm{v-v^*}_\infty\le e^{-8\fa}$, and $b_2e^{-8\fa}\le\frac12$. So for large $\fa_0$ the matrix $\cH^\xx_v$ is invertible for all $v\in\cJ$, and
+\begin{equation}\label{eq:sub}
+\begin{gathered}
+\norm{G^\xx_v}\le2b_2,\qquad\norm{G^\xx_v-G^\xx_{v^*}}\le2b_2^2e^{-8\fa}\le\frac1{1250},\\
+|\bz_v-\bz_{v^*}|=|G^\xx_v(v-v^*)\bz_{v^*}|\le2b_2e^{-8\fa}n_{v^*}\le\tfrac12e^{-4\fa}n_{v^*} .
+\end{gathered}
+\end{equation}
+As $v^*\in\cG\setminus\cB_1$, there is $y_0\in\col$ with $|\bz_{v^*}(y_0)|>e^{-4\fa}n_{v^*}$. So
+\[
+|\bz_v(y_0)|\ge n_0:=\tfrac12e^{-4\fa}n_{v^*}\qquad\text{for all }v\in\cJ .
+\]
+
+\smallskip
+\emph{Step 4 (path and chain).} Let $d_1:=\lceil3\fa/\nu\rceil$. For $L\ge L_0$ we have $12\le d_1<L/4$. Starting from $y_0$, we decrease by one the absolute value of a coordinate with the largest absolute value, and we repeat this. By (G4) we get a path $y_0=j_0,j_1,\dots,j_n$ in $U^{\circ*}$ with $\dep(j_i)\le d_1$ and $\dep(j_n)=d_1$. In two successive steps the depth increases at least by one, so $n\le2d_1$. The rows of $\cH^\xx_{v^*}$ at the points $j_i$ contain no entry of $\Theta$; they have at most $5$ non-zero entries, which are bounded by $5$, and the entry $(j_{i-1},j_i)$ is $1$. By Lemma~\ref{lem:chain} $j_0$ and $j_n$ are joined by a chain of at most $18d_1$ pairs $\{a,b\}$ with $|G^\xx_{v^*}(a,b)|\ge\frac1{625}$, whose points are in $\cV$ and have a depth of at most $d_1+1$. Take a shortest chain. Its points $x_0=y_0,x_1,\dots,x_m=j_n$ are distinct. By \eqref{eq:sub}, $|G^\xx_v(x_{i-1},x_i)|\ge\frac1{1250}$ for all $v\in\cJ$. As $\dep(x_i)\le d_1+1$, no $x_i$ is in $\Nb$, and
+\[
+|J_{x_i}|\ge\min\bigl(\tfrac12e^{-8\fa},\ 2L^{-\Delta}e^{-2\nu(d_1+1)}\bigr)\ge e^{-C\fa} .
+\]
+
+\smallskip
+\emph{Step 5 (the end of the chain).} The point $x_m$ is in $U^{\circ*}$ and has the depth $d_1$. So by \eqref{eq:Gp}, \eqref{eq:cellbd}, (D3) and \eqref{eq:sub}, for all $v\in\cJ$
+\[
+|\hp^\tran G^\xx_v\delta_{x_m}|=\eps^{-1}|(G^\xx_vp)(x_m)|\ge\eps^{-1}|\psi_{x_m}|-CL^{C_2+1}-CL^{2C_2+1}b_2\ge C_3^{-1}e^{\nu d_1}-L^Cb_2\ge1 ,
+\]
+if $\fa_0$ is large, because $e^{\nu d_1}\ge e^{3\fa}$ and $b_2=L^{C_4}e^{2\fa}$.
+
+\smallskip
+\emph{Step 6 (jitter).} We apply Lemma~\ref{lem:jitter} on $\cJ$ to $D_v=\cH^\xx_v$ and $\bff=\hp$ with $b=2b_2$, $\lambda=\frac1{1250}$, $\eta=e^{-2\fa}$ and $\delta=e^{-4\fa}$; note that $|J_y|\le e^{-8\fa}\le1/(16b_2)$ for all $y\in\cV$. We have $m+1\le C\fa$. So with a conditional probability of at least $1-(m+1)e^{-2\fa}\ge1-\frac18e^{-\fa}$
+\begin{equation}\label{eq:jit}
+|\hp^\tran\bz_v|\ge(e^{-C\fa})^{m+1}n_0\ge e^{-C\fa^2}n_{v^*}\ge\tfrac12e^{-C\fa^2}n_v ,
+\end{equation}
+where the last inequality follows from \eqref{eq:sub}. Altogether, with a $\PP_U$-probability of at least $1-e^{-\fa}$, $v$ is in a good subcell and \eqref{eq:jit} holds.
+
+\smallskip
+\emph{Step 7 (conclusion).} (i) By \eqref{eq:Xbd} and \eqref{eq:sub}, $|X|\le L^Cb_2$. So by \eqref{eq:X}, \eqref{eq:jit} and \eqref{eq:hom}
+\[
+|\st|=\frac{|\hp^\tran\bz_v|}{|X+\ii|}\ge e^{-C\fa^2}n_v\ge e^{-\Cp\fa^2}|\sr| .
+\]
+
+(ii) By \eqref{eq:hom} and \eqref{eq:jit} $|\hp^\tran\hw^x|\ge e^{-C\fa^2}$. By \eqref{eq:Gp} for $G^\xx_v=G^{(x)}_v$, by \eqref{eq:cellbd} and by \eqref{eq:sub}
+\[
+|\rc_s-E-\ii\sigma-p^\tran G^{(x)}_vp|\le\sigma L^Cb_2 .
+\]
+Now use \eqref{eq:zetalow}.
+\end{proof}
+
+\section{The closing law and the cell inequality}\label{sec:closing}
+
+\emph{Source.} For uniform laws and a smooth cut-off function, an inequality of the type of Theorem~\ref{thm:cell}, which also holds for every exterior, is \cite[Proposition~6.1, (6.5)]{OAI26}. There one averages over a common shift of the potentials near the boundary of the cell. The closing law for a general density, the average over the parameter $s$ and the proofs in this section are new.
+
+If $\rho$ is bounded below on an interval, then the cut-off function $\Phi$ in \eqref{eq:rootlaw} can be smooth, and $h_\Phi$ is continuous up to the real line. For a general density we only have a bounded function $h_\Phi$. Its boundary values are merely measurable, and they are needed at points that depend on the exterior. For this reason we average over the parameter $s$ of Section~\ref{subsec:family}.
+
+\subsection{A bounded Cauchy transform}\label{subsec:cauchy}
+Let $F\subset\R$ be compact with $|F|>0$. For $\im z>0$ let
+\[
+g_F(z):=\frac12\int_F\frac{dy}{y-z},\qquad h(z):=\pi\tanh\frac{g_F(z)}2 .
+\]
+The imaginary part of $g_F(z)$ is in $(0,\frac\pi2)$. For real $a$ and $0<b<\frac\pi2$ we have
+\[
+\tanh\frac{a+\ii b}2=\frac{\sinh a+\ii\sin b}{\cosh a+\cos b},\qquad\Bigl|\tanh\frac{a+\ii b}2\Bigr|^2=\frac{\cosh a-\cos b}{\cosh a+\cos b}<1 .
+\]
+So $h$ is analytic in the upper half plane, $|h|<\pi$, $\im h>0$, and $h(z)=O(1/|z|)$ as $|z|\to\infty$.
+
+By Fatou's theorem the boundary values $h^*$ of $h$ exist almost everywhere on $\R$, and $h$ is the Poisson integral of $h^*$. On $\R\setminus F$ the function $g_F$ is real, and so $h^*$ is real there. For almost all $y\in F$ the boundary value of $\im g_F$ is $\frac\pi2$ and the boundary value $a(y)$ of $\re g_F$ is finite; so $\im h^*(y)=\pi/\cosh a(y)$. Let $\Phi:=\pi^{-1}\im h^*$ on $F$ and $\Phi:=0$ on $\R\setminus F$. Then $0\le\Phi\le1$, $\Phi>0$ almost everywhere on $F$, and
+\begin{equation}\label{eq:hphi}
+h(z)=\int_\R\frac{\Phi(y)\,dy}{y-z}=h_\Phi(z),\qquad|h_\Phi(z)|\le\pi\qquad(\im z>0).
+\end{equation}
+Indeed, the two sides are analytic, they have the same imaginary part, namely the Poisson integral of $\im h^*$, and both tend to $0$ if $z=\ii t$ and $t\to\infty$.
+
+\subsection{Uniform points}\label{subsec:uniform}
+For $y\in F$ such that $h^*(y)$ exists, and for $r>0$, let
+\[
+\mathfrak m_r(y):=\sup_{0<t\le r}\frac1{2t}\int_{y-t}^{y+t}\bigl(\one_{\R\setminus F}(y')+|h^*(y')-h^*(y)|\bigr)dy' .
+\]
+By Lebesgue's theorem $\mathfrak m_r(y)\to0$ as $r\to0$ for almost all $y\in F$. By Egorov's theorem there are a measurable set $F_*\subset F$ with $|F_*|>0$ and a number $c_\Phi>0$ such that this convergence is uniform on $F_*$ and $\im h^*\ge\pi c_\Phi$ on $F_*$. Let $\omega(r):=\sup_{y\in F_*}\mathfrak m_r(y)$ for $0<r\le1$. This function is non-decreasing and bounded, $\omega(r)\to0$ as $r\to0$, and
+\begin{equation}\label{eq:unif}
+\mathfrak m_r(y)\le\omega(r),\qquad\im h^*(y)\ge\pi c_\Phi\qquad(y\in F_*,\ 0<r\le1).
+\end{equation}
+In particular (F1) holds.
+
+\emph{In the rest of this section let $F\subset(E-4,E+4)$, let $h,\Phi,F_*,\omega,c_\Phi$ be as above, and let $v^\circ,\psi$ be a design of size $L$ for $F_*$ with the constants $\nu,C_2,C_3,c_E$.} The constants $C,c$ may now depend also on $c_\Phi$; as before, $L_0$ may depend on $\omega$ too.
+
+We have $\rc_0=v^\circ_0\in F_*$. Let $\dv:=|h^*-h^*(\rc_0)|$ on $\R$, so that $0\le\dv\le2\pi$, and for $\im z>0$ let
+\[
+\dv(z):=\frac1\pi\int_\R\frac{\im z}{|y-z|^2}\,\dv(y)\,dy
+\]
+be its Poisson integral. As $h-h^*(\rc_0)$ is the Poisson integral of its boundary values,
+\begin{equation}\label{eq:poisson}
+|h(z)-h^*(\rc_0)|\le\dv(z)\qquad(\im z>0).
+\end{equation}
+
+\begin{lemma}\label{lem:avg}
+Let $a(s)$ be a continuously differentiable real function on $[-s_0,s_0]$ with $|a'(s)|\ge c_E/2$ and $|a(s)-\rc_0|\le5s_0$, and let $b(s)$ be a measurable function with $0<b(s)\le\eps^{3/2}$. Then for $L\ge L_0$
+\[
+\frac1{s_0}\int_{-s_0}^{s_0}\dv\bigl(a(s)+\ii b(s)\bigr)ds\le\theta_1(L),\qquad\theta_1(L):=C\bigl(\omega(2\eps)^{1/2}+\omega(2\eps)+\eps^{1/2}\bigr),
+\]
+and $\theta_1(L)\to0$ as $L\to\infty$.
+\end{lemma}
+
+\begin{proof}
+For $L\ge L_0$ we have $5s_0\le\eps$ and $10s_0\le2\eps\le1$; so all radii below are in $(0,1]$, where $\omega$ is defined. Let $z=a+\ii b$ with $0<b\le\eps^{3/2}$ and $|a-\rc_0|\le5s_0$. The part $|y-a|\ge\eps$ of the integral $\dv(z)$ is at most $\frac{2b}{\pi\eps}\cdot2\pi\le4\eps^{1/2}$. The Poisson kernel, restricted to $|y-a|<\eps$, is an even and decreasing function of the distance $|y-a|$. So it is a mixture of the kernels $\frac1{2t}\one_{|y-a|<t}$, $0<t\le\eps$, with a total mass of at most $1$. Hence the part $|y-a|<\eps$ of the integral is at most
+\[
+\sup_{0<t\le\eps}\frac1{2t}\int_{a-t}^{a+t}\dv(y)\,dy .
+\]
+If $5s_0\le t\le\eps$, then $[a-t,a+t]\subset[\rc_0-2t,\rc_0+2t]$, and the average is at most $2\,\mathfrak m_{2t}(\rc_0)\le2\omega(2\eps)$. If $t<5s_0$, then only the values of $\dv$ on the interval $I_0:=[\rc_0-10s_0,\rc_0+10s_0]$ enter, and the average is at most $\mathfrak M(a)$, where $\mathfrak M$ is the maximal function of Hardy and Littlewood of $\dv\one_{I_0}$. By the maximal theorem in $L^2(\R)$
+\[
+\int_{I_0}\mathfrak M\,dy\le|I_0|^{1/2}\,C\,\norm{\dv\one_{I_0}}_2\le C|I_0|^{1/2}\Bigl(2\pi\int_{I_0}\dv\,dy\Bigr)^{1/2}\le Cs_0\,\omega(10s_0)^{1/2} .
+\]
+Altogether $\dv(z)\le4\eps^{1/2}+2\omega(2\eps)+\mathfrak M(a)$. We insert $z=a(s)+\ii b(s)$ and integrate over $s$. The function $a(s)$ is strictly monotone with values in $I_0$, and $ds\le(2/c_E)\,da$. So $\int_{-s_0}^{s_0}\mathfrak M(a(s))\,ds\le(2/c_E)\int_{I_0}\mathfrak M\,dy\le Cs_0\,\omega(2\eps)^{1/2}$.
+\end{proof}
+
+\subsection{The cell law}\label{subsec:celllaw}
+For $x\in\Nb$ let $\eta_x$ be independent random variables that are uniform on $[-r_x,r_x]$, and let $\eta=(\eta_x)_{x\in\Nb}$. Let
+\[
+\cN_s:=\frac1\pi\im h(\rc_s+\ii\sigma)
+\]
+be the number $\cN$ in \eqref{eq:rootlaw} for $\rc=\rc_s$, and let
+\[
+\cS(\eta):=\bigl\{s\in[-s_0,s_0]:\ v^\circ_x(s)+\eta_x\in F\text{ for all }x\in\Nb,\ \text{ and }\ \cN_s\ge\tfrac12c_\Phi\bigr\} .
+\]
+\emph{For $L\ge L_0$ and all $\eta$ we have $|\cS(\eta)|\ge s_0$.} Indeed, let $x\in\Nb$. The function $s\mapsto v^\circ_x(s)+\eta_x$ has the derivative $1/((1+s)^2\psi_x)$, whose absolute value is between $c$ and $C$ by (D3). Its values are in $[v^\circ_x-Cs_0,v^\circ_x+Cs_0]$, because $r_x\le\eps^2e^{2\nu}\le s_0$. So by (F1) the set of the $s$ with $v^\circ_x(s)+\eta_x\notin F$ has a measure of at most $C\omega(Cs_0)s_0$. By \eqref{eq:unif} and \eqref{eq:poisson} $\cN_s\ge c_\Phi-\pi^{-1}\dv(\rc_s+\ii\sigma)$. We have $\frac{d}{ds}\rc_s=\rc_0-E$, $c_E\le|\rc_0-E|\le4$ and $\sigma\le\eps^{3/2}$. So Lemma~\ref{lem:avg} with $a(s)=\rc_s$ and $b(s)=\sigma$ shows that the measure of $\{s:\cN_s<\frac12c_\Phi\}$ is at most $C\theta_1(L)s_0$. For $L\ge L_0$ the sum of these measures is at most $s_0$.
+
+\smallskip
+\emph{The law $\Law$ of $(s,v_{Q^*})$.} First $\eta$ is chosen. Then $s$ is chosen uniformly in $\cS(\eta)$, and $v_x:=v^\circ_x(s)+\eta_x$ for $x\in\Nb$. The $v_x$, $x\in Q^*\setminus\Nb$, are independent of $(\eta,s)$ and of each other, and $v_x$ is uniform on $F\cap I_x$, where $I_x=[v^\circ_x-r_x,v^\circ_x+r_x]$ as in Section~\ref{subsec:setting}.
+
+\smallskip
+\emph{The law of the root potential for a given $s$} has the density \eqref{eq:rootlaw} with $\Phi$, $\rc=\rc_s$ and $\cN=\cN_s$:
+\begin{equation}\label{eq:rden}
+\rden_s(y)=\frac{\Phi(y)\,\sigma}{\pi\cN_s\bigl((y-\rc_s)^2+\sigma^2\bigr)}\le\frac{2}{\pi c_\Phi\sigma}\,\one_F(y)\qquad\text{if }\cN_s\ge\tfrac12c_\Phi .
+\end{equation}
+Under the law $\Law$ we always have $s\in\cS(\eta)$, and so $\cN_s\ge\frac12c_\Phi$.
+
+\smallskip
+The law $\Law$ has a density $\dens(s,v_{Q^*})$ that vanishes if $\cN_s<\frac12c_\Phi$ or if $v_x\notin F$ for some $x\in Q^*$. The map $(s,\eta)\mapsto(s,v_\Nb)$ has the Jacobian $1$, and $|F\cap I_x|\ge r_x$. So $\dens$ is bounded by the number
+\[
+C(L):=\frac1{s_0}\prod_{x\in\Nb}\frac1{2r_x}\prod_{x\in Q^*\setminus\Nb}\frac1{r_x} .
+\]
+Hence, if $\rho\ge c_\rho>0$ almost everywhere on $F$, then
+\begin{equation}\label{eq:mix}
+\prod_{x\in Q}\rho(v_x)\ge\pw\int_{-s_0}^{s_0}\rden_s(v_0)\,\dens(s,v_{Q^*})\,ds\qquad\text{for almost all }v_Q,
+\end{equation}
+where $\pw:=\min\bigl(\frac12,\ c_\rho^{|Q|}\,\pi c_\Phi\sigma/(4s_0C(L))\bigr)$ depends on $L$. (If $\cN_s<\frac12c_\Phi$, the integrand is $0$.) Indeed, by \eqref{eq:rden} the integral on the right side is at most $2s_0\cdot\frac2{\pi c_\Phi\sigma}\cdot C(L)$, and it vanishes if $v_x\notin F$ for some $x\in Q$.
+
+\smallskip
+For a given exterior of $Q$ and a source $j$ we consider the system in which the port $a$ at the root has the strength $\sigma$ and the potential $\rc=\rc_s$. By \eqref{eq:mu} and \eqref{eq:hphi} we have, if $\im X>0$ and $\cN_s\ge\frac12c_\Phi$,
+\begin{equation}\label{eq:mus}
+\mu=\mu_s(X)=\frac{X+\ii}{X-\ii}\cdot\frac{h(\rc_s+\sigma X)-h(\rc_s+\ii\sigma)}{2\pi\ii\,\cN_s},\qquad|\mu|\le H_\mu:=\frac{4\pi}{c_\Phi},
+\end{equation}
+where the formula is meant for $X\ne\ii$. We put $\mu:=0$ if $\im X=0$; in this case $\st=0$ for every source, by Lemma~\ref{lem:close}.
+
+\subsection{Dependence on the parameter}\label{subsec:dep}
+
+\begin{lemma}\label{lem:dep}
+Let $\kappa:=\frac1{40}$. Let an exterior, a shape $U$ and the potentials on $Q\setminus U$ be given as in Section~\ref{subsec:setting}; here the corners need not be open. Let $v_x\in I_x$ for $x\in U^*\setminus\Nb$ and $|\eta_x|\le r_x$ for $x\in\Nb$, and for $|s|\le s_0$ let $v_x(s):=v^\circ_x(s)+\eta_x$ for $x\in\Nb$. We denote the quantities of Section~\ref{subsec:solution} for the parameter $s$ and the root potential $\rc_s$ by $G_s,X_s,\sg_s,\st_s$. Suppose that for $s=0$ the matrix $\cH_v$ is invertible and $\norm{(G_0)_{\bd\bd}}\le\eps^{-\kappa}$. Then for $L\ge L_0$ all these quantities are defined for $|s|\le s_0$, and with $\xi_0(s):=\rc_s+\sigma X_s=E+p^\tran G_sp$ we have
+\[
+\Bigl|\frac{d\xi_0}{ds}(s)-(\rc_0-E)\Bigr|\le\eps^{1/2},\qquad|\xi_0(s)-\rc_s|\le\eps^{3/2},\qquad|\st_s-\st_0|\le\eps^{1/4}|\sr| .
+\]
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:Gnorm} $\norm{G_0}\le\eps^{-2\kappa}$. The potential for the parameter $s$ is the potential for $s=0$ plus $\Sigma_s:=\sum_{x\in\Nb}\varsigma_x(s)\,\delta_x\delta_x^\tran$, and $|\varsigma_x(s)|\le Cs_0$. As $s_0\eps^{-2\kappa}$ is small, the matrix $\cH_v$ is invertible for all $|s|\le s_0$, and $\norm{G_s}\le2\eps^{-2\kappa}$. By \eqref{eq:Gp} and \eqref{eq:cellbd}, $|(G_0p)(x)+\psi_x|\le\eps^{1-2\kappa}$ for $x\in\Nb$. The vector $G_sp-G_0p=-G_s\Sigma_sG_0p$ has a norm of at most $C\eps^{3/2-2\kappa}$. So
+\begin{equation}\label{eq:Gsp}
+(G_sp)(x)=-\psi_x+O(\eps^{1-2\kappa})\qquad(x\in\Nb),
+\end{equation}
+uniformly in $s$. Since $\varsigma_x'(s)=1/((1+s)^2\psi_x)$ and $\sum_{x\in\Nb}\psi_x=-(v^\circ_0-E)$ by (D3),
+\[
+\frac{d\xi_0}{ds}=-\sum_{x\in\Nb}\varsigma_x'(s)\,\bigl((G_sp)(x)\bigr)^2=-\sum_{x\in\Nb}\psi_x+O(\eps^{1-2\kappa})=\rc_0-E+O(\eps^{1-2\kappa}).
+\]
+This gives the first estimate. As $\frac{d}{ds}\rc_s=\rc_0-E$,
+\[
+X_s-X_0=\frac{\xi_0(s)-\xi_0(0)-(\rc_s-\rc_0)}\sigma=O\bigl(s_0\,\eps^{1-2\kappa}\,\eps^{-2}\bigr)=O(\eps^{1/2-2\kappa}),
+\]
+and $|X_0|\le\eps^{-3\kappa/2}$ by \eqref{eq:Xbd}. So $|\xi_0(s)-\rc_s|=\sigma|X_s|\le\eps^{2-2\kappa}\le\eps^{3/2}$. As $\im X_s\ge0$, we have $|\sg_s|\le1$, and
+\[
+|\sg_s-\sg_0|=|X_s-X_0|\,|\sg_s|\,|\sg_0|\le C\eps^{1/2-2\kappa} .
+\]
+Let $\bz_s:=-G_s(1-\ii\Theta)\sr$. By \eqref{eq:Xbd} $|\bz_0|\le C\eps^{-2\kappa}|\sr|$ and $|\hp^\tran\bz_0|\le\eps^{-3\kappa}|\sr|$. From $\bz_s-\bz_0=-G_s\Sigma_s\bz_0$ and \eqref{eq:Gsp} we get
+\[
+|\hp^\tran(\bz_s-\bz_0)|=\eps^{-1}|(G_sp)^\tran\Sigma_s\bz_0|\le C\eps^{-1}s_0|\bz_0|\le C\eps^{1/2-2\kappa}|\sr| .
+\]
+By \eqref{eq:X} $|\st_s-\st_0|\le|\sg_s|\,|\hp^\tran(\bz_s-\bz_0)|+|\sg_s-\sg_0|\,|\hp^\tran\bz_0|\le C\eps^{1/2-5\kappa}|\sr|$, and $\frac12-5\kappa=\frac38$.
+\end{proof}
+
+\subsection{The cell inequality}\label{subsec:cellineq}
+The next theorem is the main step of the proof. It says that under the law $\Law$ the number $|\mu|$ is small in the mean, also with the weight $|\st|^2=\frac14|S_{ja}|^2$ from \eqref{eq:amp}. By \eqref{eq:energy} and Lemma~\ref{lem:close} this is what we need for the closing of the port at the root.
+
+\begin{theorem}[cell inequality]\label{thm:cell}
+There are numbers $\theta_L$ with $\theta_L\to0$ as $L\to\infty$, which depend only on $\nu,C_2,C_3,c_E,c_\Phi$ and on the function $\omega$, such that for $L\ge L_0$, for every exterior of $Q$ and for every source $j$
+\begin{equation}\label{eq:cellineq}
+\EE_\Law\bigl[|\mu||\st|^2\bigr]\le\theta_L\,\EE_\Law|\st|^2 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Under $\Law$ the variables $(v_x)_{x\in Q^*}$ have a joint density and values in $F\subset[E-C_1,E+C_1]$. Let $U$ be the final shape of Section~\ref{subsec:final}. It is determined by the exterior and by $v_{Q\setminus U}$, and no point of $Q\setminus U$ is in $\Nb$. We fix $U$ and $v_{Q\setminus U}$. By Lemma~\ref{lem:final} all corners are open for $(U,\Theta)$, and the other variables have the law described in Section~\ref{subsec:celllaw}: there are $(\eta,s)$, and, independent of $(\eta,s)$, the $v_x$, $x\in U^*\setminus\Nb$, with the law $\PP_U$ of Section~\ref{subsec:setting}. We prove the inequality for this conditional law, with the same $\theta_L$ for all $U$ and $v_{Q\setminus U}$. Then the theorem follows by integration. The vector $\sr$ is now fixed, and it does not depend on $s$. If $\sr=0$, then $\st=0$ by Lemma~\ref{lem:ampl}(a). So let $\sr\ne0$. We write $\st_s,\mu_s,X_s$ for the values of $\st,\mu,X$ if the parameter is $s$.
+
+\smallskip
+\emph{(a) A lower bound.} Proposition~\ref{prop:prop}(i) with $\fa=\fa_0\log L$ gives for all $(\eta,s)$
+\begin{equation}\label{eq:low}
+\EE_U|\st_s|^2\ge\tfrac12\exp\bigl(-2\Cp\fa_0^2(\log L)^2\bigr)|\sr|^2 .
+\end{equation}
+
+\smallskip
+\emph{(b) The bad set.} Let $\cB$ be the set of all $(\eta,(v_x)_{x\in U^*\setminus\Nb})$ for which the hypothesis of Lemma~\ref{lem:dep} at $s=0$ is violated. As in Step~1 of the proof of Proposition~\ref{prop:prop}, Lemma~\ref{lem:test} with $R=\bd$ and $b=\eps^{-\kappa}$ gives $\PP_U(\cB)\le L^C\eps^\kappa$ for every $\eta$. By \eqref{eq:cell}
+\[
+u=u_0\,\psi_v-(\cH^\circ_v)^{-1}B^\tran u_\bd\quad\text{on }U^{\circ*},\qquad|u_0|=\frac{|\sg_s|}\eps\le\frac1\eps .
+\]
+On $\bd_1$ we have $|\psi|\le C\eps$. So $|u_{\bd_1}|\le L^C(1+|u_\bd|)$ by \eqref{eq:cellbd}, and by Lemma~\ref{lem:ampl}(a)
+\[
+|\st_s|^2\le L^C|\sr|^2\Bigl(1+\sum_{x\in\bd}|u_x|^2\Bigr).
+\]
+Let $\fa:=\fa_1(\log L)^2$ with $\fa_1:=2\Cp\fa_0^2+1$. For $x\in\bd$ let $\cB_x:=\{\im\xi_x<e^{-\Cp\fa^2}\}$. This event does not depend on $v_x$, and $\PP_U(\cB_x)\le e^{-\fa}$ by Proposition~\ref{prop:prop}(ii). The density of $v_x$ is at most $1/r_x\le CL^\Delta$. So by \eqref{eq:site1}
+\[
+\EE_U[|u_x|^2;\cB_x]\le\frac\pi{r_x}\PP_U(\cB_x)\le L^Ce^{-\fa},\qquad\EE_U[|u_x|^2;\cB\setminus\cB_x]\le e^{\Cp\fa^2}\,\PP_U(\cB).
+\]
+As $\fa^2=\fa_1^2(\log L)^4$ and $\eps^\kappa=e^{-\kappa\nu L}$, we get with \eqref{eq:low} for all $(\eta,s)$ and $L\ge L_0$
+\begin{equation}\label{eq:bad}
+\EE_U[|\st_s|^2;\cB]\le L^C|\sr|^2\bigl(e^{-\fa}+e^{\Cp\fa^2}\eps^\kappa\bigr)\le L^{-1}\,\EE_U|\st_s|^2 .
+\end{equation}
+
+\smallskip
+\emph{(c) The mean over $s$.} Let $(\eta,(v_x)_{x\in U^*\setminus\Nb})$ be not in $\cB$, and let $\EE_s$ be the mean over $s\in\cS(\eta)$. By Lemma~\ref{lem:dep} $|\st_s|^2\le2|\st_0|^2+2\eps^{1/2}|\sr|^2$ and $|\st_0|^2\le2|\st_s|^2+2\eps^{1/2}|\sr|^2$. So
+\begin{equation}\label{eq:means}
+\EE_s\bigl[|\mu_s||\st_s|^2\bigr]\le2|\st_0|^2\,\EE_s|\mu_s|+2H_\mu\eps^{1/2}|\sr|^2\le4\,\EE_s|\mu_s|\;\EE_s|\st_s|^2+C\eps^{1/2}|\sr|^2 .
+\end{equation}
+We claim that $\EE_s|\mu_s|\le C\theta_1(L)$. For this we show that
+\begin{equation}\label{eq:mupt}
+|\mu_s|\le C\bigl(\dv(\xi_0(s))+\dv(\rc_s+\ii\sigma)\bigr)\qquad\text{if }\im X_s>0 ;
+\end{equation}
+note that $\rc_s+\sigma X_s=\xi_0(s)$, and that $\cN_s\ge\frac12c_\Phi$ for $s\in\cS(\eta)$. If $|X_s-\ii|\ge\frac12$, then $|X_s+\ii|/|X_s-\ii|\le5$, and \eqref{eq:mupt} follows from \eqref{eq:mus} and \eqref{eq:poisson}. If $0<|X_s-\ii|<\frac12$, then the quotient $|h(\rc_s+\sigma X_s)-h(\rc_s+\ii\sigma)|/|X_s-\ii|$ is at most the supremum of the modulus of the derivative of $X'\mapsto h(\rc_s+\sigma X')$ over $|X'-\ii|\le\frac12$. By Cauchy's estimate for the function $h(\rc_s+\sigma X')-h^*(\rc_0)$ with the radius $\frac14$ and by \eqref{eq:poisson}, this is at most
+\[
+4\sup\bigl\{\dv(\rc_s+\sigma X'):|X'-\ii|\le\tfrac34\bigr\}\le28\,\dv(\rc_s+\ii\sigma),
+\]
+where the last step is Harnack's inequality in the disc $|X'-\ii|<1$ for the non-negative harmonic function $X'\mapsto\dv(\rc_s+\sigma X')$. The case $X_s=\ii$ follows by continuity in $X$. This proves \eqref{eq:mupt}.
+
+The law of $s$ has a density of at most $1/s_0$. We apply Lemma~\ref{lem:avg} to $\rc_s+\ii\sigma$, and to $\xi_0(s)$ with $a(s)=\re\xi_0(s)$ and $b(s)=\im\xi_0(s)=\sigma\im X_s$. The hypotheses hold by Lemma~\ref{lem:dep}, because $c_E\le|\rc_0-E|\le4$. If $\im X_s=0$, then $\mu_s=0$; for these $s$ we put $b(s):=\sigma$. This proves the claim.
+
+\smallskip
+\emph{(d) Conclusion.} We integrate \eqref{eq:means} over the complement of $\cB$. On $\cB$ we use $|\mu|\le H_\mu$ and \eqref{eq:bad}. By \eqref{eq:low} the terms $C\eps^{1/2}|\sr|^2$ are together at most $L^{-1}\EE|\st|^2$. So
+\[
+\EE\bigl[|\mu||\st|^2\bigr]\le\theta_L\,\EE|\st|^2\qquad\text{with}\quad\theta_L:=C\theta_1(L)+(1+H_\mu)L^{-1} .\qedhere
+\]
+\end{proof}
+
+\emph{Remark.} The proof gives no rate for $\theta_L$, because nothing is known about the function $\omega$. No rate is needed: in Section~\ref{sec:insertion} we use one fixed $L$ with $\theta_L\le\frac1{64}$.
+
+\section{Designs for sets of positive measure}\label{sec:designs}
+
+\emph{Source.} The profile $\pj_je^{\pa\sfj_j}$ with a recursion for the signs, and the bound for the inverse matrices by the monotonicity of a Dirichlet form in the parameter $\pa$ and by the law of inertia, are from \cite[Section~4.2, (4.7)--(4.14) and Lemma~4.2]{OAI26}. The two-valued profile \eqref{eq:two} and Lemmas~\ref{lem:values} and~\ref{lem:density} are new.
+
+\subsection{The profile}\label{subsec:profile}
+Let $q\ge3$ be odd, and let $(\pj_j)_{j\in\Z}$ be a real $q$-periodic sequence without zeros. Put
+\begin{gather*}
+\sbj_j:=E-\frac{2(\pj_{j+1}+\pj_{j-1})}{\pj_j},\qquad\ssj_j:=\sign(\pj_j\pj_{j+1}),\qquad\sfj_j:=\frac12\sum_{i=0}^{q-1}(-1)^i\,\ssj_{j+i},\\
+j(x):=x_1+x_2+1,\qquad\hat\psi_x(\nu,\pa):=e^{-\nu|x|_\infty}\,\pj_{j(x)}\,e^{\pa\sfj_{j(x)}},\qquad v^\circ_x(\nu,\pa):=E-\sum_{y\sim x}\frac{\hat\psi_y}{\hat\psi_x}\qquad(x\in\Z^2).
+\end{gather*}
+
+\begin{lemma}\label{lem:profile}
+\begin{enumerate}
+\item[(P1)] $\sfj_j+\sfj_{j+1}=\ssj_j$ and $|\sfj_j|\le q/2$ for all $j$.
+\item[(P2)] There are at most $81q$ different functions among the functions $v^\circ_x(\nu,\pa)$, $x\in\Z^2$. Each of them is real-analytic on $\R^2$, and $v^\circ_x(0,0)=\sbj_{j(x)}$.
+\item[(P3)] There is $c_4>0$, which depends only on the sequence $(\pj_j)$, such that for $L\ge100$, for each shape $U$ and for $0\le\nu\le1$, $0<\delta\le c_4L^{-3}$ the matrices $\cH^\circ_{\nu,\pa}:=(A+v^\circ(\nu,\pa)-E)|_{U^{\circ*}}$ satisfy
+\[
+\bigl|\{\pa\in[-1,1]:\cH^\circ_{\nu,\pa}\text{ is not invertible or }\norm{(\cH^\circ_{\nu,\pa})^{-1}}>1/\delta\}\bigr|\le\frac{L^5\delta}{c_4} .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(P1) The sum telescopes: $\sfj_j+\sfj_{j+1}=\frac12\bigl(\ssj_j+(-1)^{q-1}\ssj_{j+q}\bigr)=\ssj_j$, because $q$ is odd and $(\ssj_j)$ is $q$-periodic. The bound is clear.
+
+(P2) The quotient $\hat\psi_y/\hat\psi_x$ depends on $j(x)$ modulo $q$, on $j(y)-j(x)=\pm1$ and on $|y|_\infty-|x|_\infty\in\{-1,0,1\}$. Two of the four neighbours $y$ of $x$ have $j(y)=j(x)+1$, the two others have $j(y)=j(x)-1$. So there are at most $q\cdot3^4$ functions, and the value at $(0,0)$ is $E-(2\pj_{j+1}+2\pj_{j-1})/\pj_j$ with $j=j(x)$.
+
+(P3) Fix $\nu\in[0,1]$. We write $\hat\psi$ for $\hat\psi(\nu,\pa)$. For $\bh:U^{\circ*}\to\R$ put $\bh:=0$ outside $U^{\circ*}$, and let $g_x:=\bh_x/\hat\psi_x$. As $v^\circ_x-E=-\sum_{y\sim x}\hat\psi_y/\hat\psi_x$,
+\begin{equation}\label{eq:dirichlet}
+\ang{\bh,\cH^\circ_{\nu,\pa}\bh}=\sum_{x\in U^{\circ*}}\sum_{y\sim x}\hat\psi_x\hat\psi_y\,g_x(g_y-g_x)=-\sum_{\{x,y\}}\hat\psi_x\hat\psi_y\,(g_x-g_y)^2 ,
+\end{equation}
+where the last sum is over the bonds of $\Z^2$ that meet $U^{\circ*}$. If $\{x,y\}$ is a bond with $j(y)=j(x)+1$, then by (P1)
+\begin{equation}\label{eq:mono}
+\partial_\pa(\hat\psi_x\hat\psi_y)=(\sfj_{j(x)}+\sfj_{j(y)})\,\hat\psi_x\hat\psi_y=\ssj_{j(x)}\,\hat\psi_x\hat\psi_y=|\hat\psi_x\hat\psi_y| .
+\end{equation}
+
+\emph{A lower bound.} Let $\pj_-:=\min_j|\pj_j|\,e^{-q/2}$, $\pj_+:=\max_j|\pj_j|\,e^{q/2}$, and
+\[
+\mathfrak E:=\sum_{\{x,y\}}|\hat\psi_x\hat\psi_y|\,(g_x-g_y)^2 .
+\]
+We claim that for $|\pa|\le1$
+\begin{equation}\label{eq:lower}
+\mathfrak E\ge c_5L^{-3}|\bh|^2,\qquad c_5:=\frac{(\pj_-/\pj_+)^2}{10} .
+\end{equation}
+For $x\in U^{\circ*}$ let $x=x_0,x_1,\dots,x_n=0$ be the lattice path that first moves the first coordinate to $0$ and then the second one. We have $n\le2L$, $|x_i|_\infty\le|x|_\infty$, $x_i\in U^\circ$ by (G4), and $g_0=0$. Since $\pj_-e^{-\nu|y|_\infty}\le|\hat\psi_y|\le\pj_+e^{-\nu|y|_\infty}$ for all $y$,
+\[
+|\hat\psi_{x_i}\hat\psi_{x_{i+1}}|\ge\pj_-^2e^{-2\nu|x|_\infty}\ge(\pj_-/\pj_+)^2\,\hat\psi_x^2 .
+\]
+So
+\[
+\bh_x^2=\hat\psi_x^2g_x^2\le\hat\psi_x^2\,n\sum_{i<n}(g_{x_i}-g_{x_{i+1}})^2\le2L\,(\pj_+/\pj_-)^2\,\mathfrak E .
+\]
+The sum over the at most $5L^2$ sites $x\in U^{\circ*}$ gives \eqref{eq:lower}.
+
+\emph{Monotonicity.} For real $l$ let $N_l(\pa)$ be the number of the eigenvalues of $\cH^\circ_{\nu,\pa}$, with multiplicities, that are smaller than $l$. Let $0<\delta\le c_5L^{-3}/(2q)$ and $\tau_*:=4\delta L^3/c_5$, so that $\tau_*\le2/q<1$. We claim that
+\begin{equation}\label{eq:inertia}
+N_\delta(\pa_0)\le N_{-\delta}(\pa_0+\tau_*)\qquad\text{for }-1\le\pa_0\le1-\tau_* .
+\end{equation}
+Fix real numbers $g_x$, $x\in U^{\circ*}$, and for $\pa_0\le\pa\le\pa_0+\tau_*$ let $\bh_x(\pa):=\hat\psi_x(\nu,\pa)\,g_x$ and $l(\pa):=\delta-2\delta(\pa-\pa_0)/\tau_*$. So $l$ decreases from $\delta$ to $-\delta$. Since $\partial_\pa\hat\psi_x=\sfj_{j(x)}\hat\psi_x$, we get from \eqref{eq:dirichlet}, \eqref{eq:mono}, \eqref{eq:lower} and $|\sfj_j|\le q/2$
+\begin{equation}\label{eq:deriv}
+\begin{aligned}
+\frac d{d\pa}\bigl\langle\bh,(\cH^\circ_{\nu,\pa}-l(\pa))\bh\bigr\rangle&=-\mathfrak E-2\,l(\pa)\sum_x\sfj_{j(x)}\bh_x^2+\frac{2\delta}{\tau_*}|\bh|^2\\
+&\le\Bigl(-c_5L^{-3}+q\delta+\frac{c_5L^{-3}}2\Bigr)|\bh|^2\le0 .
+\end{aligned}
+\end{equation}
+So for each $g$ the value of this quadratic form at $\pa=\pa_0+\tau_*$ is not larger than its value at $\pa=\pa_0$. The map $g\mapsto\bh(\pa)$ is linear and bijective for each $\pa$. By Sylvester's law of inertia the number $N_{l(\pa)}(\pa)$ is the maximal dimension of a space of vectors $g$ on which the quadratic form $g\mapsto\ang{\bh(\pa),(\cH^\circ_{\nu,\pa}-l(\pa))\bh(\pa)}$ is negative definite. This proves \eqref{eq:inertia}.
+
+\emph{Conclusion.} We integrate \eqref{eq:inertia} over $\pa_0$. As $0\le N_{-\delta}\le|U^{\circ*}|$,
+\[
+\int_{-1}^{1-\tau_*}(N_\delta-N_{-\delta})\,d\pa\le\int_{-1+\tau_*}^{1}N_{-\delta}\,d\pa-\int_{-1}^{1-\tau_*}N_{-\delta}\,d\pa\le\int_{1-\tau_*}^1N_{-\delta}\,d\pa\le\tau_*|U^{\circ*}| .
+\]
+If $\cH^\circ_{\nu,\pa}$ is not invertible or has an inverse with a norm larger than $1/\delta$, then it has an eigenvalue in $(-\delta,\delta)$, and so $N_\delta(\pa)-N_{-\delta}(\pa)\ge1$. Hence the set in (P3) has a measure of at most $\tau_*|U^{\circ*}|+\tau_*=\tau_*|U^\circ|\le5L^2\tau_*=20L^5\delta/c_5$. So (P3) holds with $c_4:=\min\bigl(c_5/(2q),\,c_5/20\bigr)$.
+\end{proof}
+
+\subsection{The values of the profile}\label{subsec:values}
+Let $F,F_*$ be as in Section~\ref{subsec:uniform}; so $F_*\subset F\subset(E-4,E+4)$. Let $\sD$ be the set of the points of $F_*$ that are density points of $F_*$. By Lebesgue's theorem $|\sD|=|F_*|>0$. For $a\in(E-4,E+4)$ let $\theta=\theta(a)\in(0,\pi)$ be defined by $4\cos\theta=E-a$, and for odd $q$ let
+\begin{equation}\label{eq:Rq}
+R_q(a):=a-4\sin\theta\,\tan\frac{q\theta}2\qquad\text{if }\cos\frac{q\theta}2\ne0 .
+\end{equation}
+
+\begin{lemma}\label{lem:values}
+There are an odd $q\ge3$ and $\sa\in\sD$ with $\sa\ne E$, such that $R_q(\sa)\in\sD$ and $\cos(\theta(\sa)(j-\frac q2))\ne0$ for $0\le j\le q$.
+\end{lemma}
+
+\begin{proof}
+Let $I\subset(E-4,E+4)$ be a compact interval with $|\sD\cap I|>0$. On $I$ we have $|\cot\theta|\le m_0$ and $\sin\theta\ge c$ with constants $m_0$ and $c>0$.
+
+\emph{(a) Uniform absolute continuity.} We have $\theta'(a)=1/(4\sin\theta)$. So with $T:=\tan(q\theta/2)$
+\[
+R_q'(a)=1-T\cot\theta-\frac q2(1+T^2)\le-\Bigl(\frac q2-1-m_0\Bigr)(1+T^2)\le-\frac q4\qquad\text{for }q\ge4(1+m_0).
+\]
+The function $\tan(q\theta/2)$ has $\frac{q-1}2$ poles in $0<\theta<\pi$. They divide $I$ in at most $\frac{q+1}2$ intervals, and $R_q$ is monotone on each of them. So for $q\ge4(1+m_0)$ and every measurable set $B\subset\R$
+\begin{equation}\label{eq:abscont}
+|\{a\in I:R_q(a)\in B\}|\le\frac{q+1}2\cdot\frac4q\,|B|\le4|B| .
+\end{equation}
+
+\emph{(b) Equidistribution.} Let $f$ be a continuous function on $\R$ with compact support. Let $H(a,\alpha):=f(a-4\sin\theta(a)\tan\alpha)$, and $H(a,\alpha):=0$ for $\alpha\in\frac\pi2+\pi\Z$. Since $\sin\theta\ge c$ on $I$, this function is continuous on $I\times\R$, and it is $\pi$-periodic in $\alpha$. So by Fej\'er's theorem it is a uniform limit of finite sums $\sum_kc_k(a)e^{2\ii k\alpha}$ with continuous functions $c_k$ and with $c_0(a)=\frac1\pi\int_0^\pi H(a,\alpha)\,d\alpha$. We have $f(R_q(a))=H(a,q\theta(a)/2)$. By the Riemann--Lebesgue lemma, in the variable $\theta$, $\int_{\sD\cap I}c_k(a)e^{\ii kq\theta(a)}da\to0$ for $k\ne0$ and $q\to\infty$. So
+\begin{equation}\label{eq:equi}
+\int_{\sD\cap I}f(R_q(a))\,da\ \longrightarrow\ \int_{\sD\cap I}\frac1\pi\int_0^\pi f\bigl(a-4\sin\theta(a)\tan\alpha\bigr)\,d\alpha\,da\qquad(q\to\infty,\ q\text{ odd}).
+\end{equation}
+If $f$ is replaced by another function $\tilde f$, then both sides change at most by $C\norm{f-\tilde f}_{L^1}$: for the left side and $q\ge4(1+m_0)$ this follows from \eqref{eq:abscont}, and for the right side we substitute $y=a-4\sin\theta\tan\alpha$, where $d\alpha\le dy/(4\sin\theta)$. So \eqref{eq:equi} holds for $f=\one_\sD$ too. In this case the right side is positive: for every $a\in I$ the map $\alpha\mapsto a-4\sin\theta\tan\alpha$ is a diffeomorphism of $(-\frac\pi2,\frac\pi2)$ onto $\R$, and so the inner integral is positive.
+
+Hence for some odd $q\ge3$ the set $\{a\in\sD:R_q(a)\in\sD\}$ has a positive measure. For this $q$ the conditions $a\ne E$ and $\cos(\theta(a)(j-\frac q2))\ne0$, $0\le j\le q$, exclude only finitely many $a$, because $j-\frac q2\ne0$.
+\end{proof}
+
+\emph{We fix such $q$ and $\sa$, and put $\theta:=\theta(\sa)$.} Let $\pj_j:=\cos(\theta(j-\frac q2))$ for $0\le j\le q$. As $\pj_0=\pj_q$, this extends to a $q$-periodic sequence without zeros. For $1\le j\le q-1$ we have $\pj_{j+1}+\pj_{j-1}=2\cos\theta\,\pj_j$, and $\pj_1+\pj_{-1}=\pj_1+\pj_{q-1}=2\cos(\frac{q\theta}2-\theta)$. So
+\begin{equation}\label{eq:two}
+\begin{aligned}
+\sbj_j&=E-4\cos\theta=\sa\qquad\text{if }j\text{ is not divisible by }q,\\
+\sbj_0&=E-\frac{4\cos(\frac{q\theta}2-\theta)}{\cos\frac{q\theta}2}=\sa-4\sin\theta\tan\frac{q\theta}2=R_q(\sa) .
+\end{aligned}
+\end{equation}
+All values $\sbj_j$ are in $\sD$. For the root we have $j(0)=1$, and so $v^\circ_0(0,0)=\sa\ne E$.
+
+\subsection{Small values of the parameters}\label{subsec:small}
+
+\begin{lemma}\label{lem:density}
+Let $\mathsf V_1,\dots,\mathsf V_n$ be real-analytic functions near $0\in\R^2$ with $\mathsf V_i(0,0)\in\sD$. Then, as $t\to0+$, the set of all $(\nu,\pa)\in[0,t]\times[-t,t]$ for which $\mathsf V_i(\nu,\pa)\notin F_*$ for some $i$ has the measure $o(t^2)$.
+\end{lemma}
+
+\begin{proof}
+It suffices to consider one function $\mathsf V$, and we may assume that it is not constant; if $\mathsf V$ is constant, then $\mathsf V=\mathsf V(0,0)\in F_*$. So $\mathsf V(\nu,\pa)=\mathsf V(0,0)+P(\nu,\pa)+O(|(\nu,\pa)|^{m+1})$ with a homogeneous polynomial $P\ne0$ of degree $m\ge1$. On the rectangle $\mathsf R:=[0,1]\times[-1,1]$ let
+\[
+\mathsf W_t(\nu',\pa'):=t^{-m}\bigl(\mathsf V(t\nu',t\pa')-\mathsf V(0,0)\bigr).
+\]
+Then $\mathsf W_t\to P$ in $C^1(\mathsf R)$ as $t\to0+$. We have to show that the measure of $\{\mathsf W_t\in\mathsf O_t\}$ tends to $0$, where
+\[
+\mathsf O_t:=t^{-m}\bigl((\R\setminus F_*)-\mathsf V(0,0)\bigr).
+\]
+Let $m_1:=1+\max_{\mathsf R}|P|$. For small $t$ we have $|\mathsf W_t|\le m_1$ on $\mathsf R$, and $|\mathsf O_t\cap[-m_1,m_1]|\to0$ because $\mathsf V(0,0)$ is a density point of $F_*$.
+
+Let $\delta>0$. For small $t$ we have $|\partial_{\pa'}\mathsf W_t|\ge\delta$ on the set $\{|\partial_{\pa'}P|>2\delta\}$. For fixed $\nu'$ this set consists of at most $2m$ intervals in the variable $\pa'$, because $\partial_{\pa'}P$ is a polynomial in $\pa'$ of a degree of at most $m-1$. On each of these intervals $\mathsf W_t$ is strictly monotone in $\pa'$. So
+\[
+\bigl|\{\mathsf W_t\in\mathsf O_t,\ |\partial_{\pa'}P|>2\delta\}\bigr|\le2m\,\frac{|\mathsf O_t\cap[-m_1,m_1]|}\delta\ \longrightarrow\ 0\qquad(t\to0+).
+\]
+In the same way, with the roles of $\nu'$ and $\pa'$ exchanged, the measure of $\{\mathsf W_t\in\mathsf O_t,\ |\partial_{\nu'}P|>2\delta\}$ tends to $0$. The measure of the set where $|\partial_{\nu'}P|\le2\delta$ and $|\partial_{\pa'}P|\le2\delta$ tends to the measure of $\{\nabla P=0\}$ as $\delta\to0$. By Euler's identity $mP=\nu'\partial_{\nu'}P+\pa'\partial_{\pa'}P$ the polynomial $P$ vanishes on this set. So it is a null set, because $P\ne0$.
+\end{proof}
+
+\begin{proposition}\label{prop:design}
+Let $F,F_*$ be as in Section~\ref{subsec:uniform}. There are constants $\nu\in(0,1]$, $C_2=6$, $C_3\ge1$, $c_E>0$ and a number $L_0$ such that for every $L\ge L_0$ there is a design of size $L$ for $F_*$ with these constants, in the sense of Section~\ref{subsec:design}.
+\end{proposition}
+
+\begin{proof}
+Let $\pj_-,\pj_+$ be the numbers in the proof of Lemma~\ref{lem:profile} for the sequence $(\pj_j)$ fixed above, and let $C_3:=\pj_+/\pj_-$, $c_E:=|\sa-E|/2$. By (P2) there are only finitely many different functions $v^\circ_x(\nu,\pa)$, and by \eqref{eq:two} their values at $(0,0)$ are in $\sD$. So by Lemma~\ref{lem:density} there is $t\in(0,1]$ such that $|v^\circ_0(\nu,\pa)-\sa|\le c_E$ on $[0,t]\times[-t,t]$, and such that the set of all $(\nu,\pa)$ in this rectangle for which $v^\circ_x(\nu,\pa)\notin F_*$ for some $x\in\Z^2$ has a measure smaller than $2t^2$. By Fubini's theorem there is $\nu\in(0,t]$ such that the set $\mathsf U$ of all $\pa\in[-t,t]$ with $v^\circ_x(\nu,\pa)\in F_*$ for all $x\in\Z^2$ has a positive measure. The numbers $t,\nu,|\mathsf U|$ do not depend on $L$.
+
+By (P3) with $\delta=L^{-6}$, for $L\ge L_0$ the set of all $\pa\in[-1,1]$ for which one of the $16$ matrices in (D2) is not invertible or has an inverse with a norm larger than $L^6$ has a measure of at most $16L^{-1}/c_4<|\mathsf U|$. So we can choose $\pa_L\in\mathsf U$ outside this set. Let
+\[
+v^\circ_x:=v^\circ_x(\nu,\pa_L),\qquad\psi_x:=\frac{\hat\psi_x(\nu,\pa_L)}{\hat\psi_0(\nu,\pa_L)} .
+\]
+(D1) and (D2) hold by the choice of $\pa_L$, and (D3) follows from the definition of $v^\circ_x(\nu,\pa)$ and from $\pj_-e^{-\nu|x|_\infty}\le|\hat\psi_x|\le\pj_+e^{-\nu|x|_\infty}$.
+\end{proof}
+
+\subsection{The good cell}\label{subsec:good}
+Let $\rho$ be a bounded density and let $E$ be an energy with $\dist(E,\supp\rho)<4$. Then $\int_{(E-4,E+4)}\rho>0$. So there is $c_\rho>0$ such that the set $\{\rho\ge c_\rho\}\cap(E-4,E+4)$ has a positive measure. Let $F$ be a compact subset of this set with $|F|>0$. We take $h,\Phi,F_*,\omega,c_\Phi$ from Sections~\ref{subsec:cauchy} and~\ref{subsec:uniform}, and designs from Proposition~\ref{prop:design}. By Theorem~\ref{thm:cell} we can fix $L$ such that $\theta_L\le\frac1{64}$. \emph{From now on $L$, the design, the numbers $\eps,\sigma,s_0,\rc_s$, the densities $\rden_s$, the law $\Law$ with the density $\dens$, and the numbers $\pw$ and $H_\mu$ are fixed.} They have the following two properties:
+\begin{itemize}
+\item[(C1)] $\displaystyle\prod_{x\in Q}\rho(v_x)\ge\pw\int_{-s_0}^{s_0}\rden_s(v_0)\,\dens(s,v_{Q^*})\,ds$ for almost all $v_Q$, and every $\rden_s$ has the form \eqref{eq:rootlaw} with $\rc=\rc_s$;
+\item[(C2)] $|\mu|\le H_\mu$, and $\EE_\Law\bigl[|\mu||\st|^2\bigr]\le\frac1{64}\,\EE_\Law|\st|^2$ for every exterior of $Q$ in the sense of Section~\ref{subsec:elim} and every source $j$, where the root has the potential $\rc_s$, the port $a$ has the strength $\sigma$, and $\mu$ is the number \eqref{eq:mus} for $\rden_s$.
+\end{itemize}
+Besides these two properties, only the size $L$ of the cell and the bounds $\sigma\le1$ and $\pw\le\frac12$ are used in Sections~\ref{sec:insertion} and~\ref{sec:exponent}.
+
+\section{Insertion of the cells in the strip}\label{sec:insertion}
+
+\emph{Source.} The realization of an i.i.d. potential that contains cells with a prescribed law at random places is from \cite[Section~7.1, Proposition~7.1 and Lemma~7.2]{OAI26}. Lemma~\ref{lem:observe} is, with small changes, \cite[Lemma~8.1]{OAI26}. The costs $0$ and $1$ for bonds, the bound for the resolvent on the good regions and a cut-off function that is built from the cost are in \cite[Proposition~8.2 and its proof]{OAI26}, and a lower bound for the cost of crossings is \cite[Proposition~8.3]{OAI26}. That relative errors can be summed if the ports are removed in a random way is \cite[Theorem~7.3 and its proof]{OAI26}. The energy of a cut-off function on the strip and the closing of the ports in a uniformly random order are taken from the earlier paper \cite[Sections~4 and~6.6]{P308a} of this collection. We give all proofs in full for the present cells.
+
+In this section $E$ is a real number with $\dist(E,\supp\rho)<4$, and the good cell of Section~\ref{subsec:good} is fixed. The constants $C$ may depend on $\rho$, on $E$, on the good cell, and later on $l$ and $\Kap_0$. They do not depend on $W$ and $N$.
+
+\subsection{The mixture}\label{subsec:mixture}
+Let $\bL:=2L+9$ and $W\ge\bL$. The \emph{candidate roots} are the points
+\[
+o=(i\bL,\,k\bL+L+4),\qquad i\in\Z,\quad0\le k<\lfloor W/\bL\rfloor,
+\]
+of $\Z\times\Z_W$. The \emph{tile} of $o$ is $\tile_o:=o+\{-L-4,\dots,L+4\}^2$. The tiles are disjoint, and $o+Q$ and all neighbours of its points are in $\tile_o$. By (C1) an i.i.d.\ potential $V$ with the density $\rho$ can be realized as follows. There are independent random variables $\iota_o\in\{0,1\}$ (\emph{coins}) with $\PP(\iota_o=1)=\pw$. If $\iota_o=1$, then the tile $\tile_o$ is called \emph{active}, a pair $(s_o,V|_{o+Q^*})$ is drawn from $\Law$, and then $V_o$ is drawn with the density $\rden_{s_o}$. If $\iota_o=0$, then $V|_{o+Q}$ has the density
+\[
+(1-\pw)^{-1}\Bigl(\prod_{x\in Q}\rho(v_x)-\pw\int_{-s_0}^{s_0}\rden_s(v_0)\,\dens(s,v_{Q^*})\,ds\Bigr).
+\]
+The potentials at the other sites have the density $\rho$. Everything that belongs to different tiles and different sites is independent.
+
+Let $N\ge1$ and $\La=\{0,\dots,N\}\times\Z_W$. The set $\{j\}\times\Z_W$ is called the \emph{slice} $j$. An active tile is \emph{used} if $\tile_o\subset\{1,\dots,N-1\}\times\Z_W$. Let $O$ be the set of the roots of the used tiles. Put
+\[
+v_o:=\rc_{s_o}\quad(o\in O),\qquad v:=V\ \text{ on }\La\setminus O .
+\]
+Given the coins and the numbers $s_o$, $o\in O$, the potentials $v_x$, $x\in\La\setminus O$, have a joint density and are independent of $(V_o)_{o\in O}$, and the $V_o$ are independent with the densities $\rden_{s_o}$.
+
+\subsection{Observation}\label{subsec:observe}
+Let $B_r=\{x\in\Z^2:|x|_\infty\le r\}$, let $l\ge1$ be an integer, $m:=\lceil l^{1/4}\rceil$, and $W\ge6l+3$. Then $z+B_{3l+1}$ is for every $z\in\Z\times\Z_W$ an injective image of a planar box. We write $|\cdot|_1$ for the $\ell^1$-norm in such a box.
+
+\begin{lemma}[observation]\label{lem:observe}
+There is an absolute constant $l_0$ such that the following holds for $l\ge l_0$. Let $z+B_{3l+1}\subset\La$, and let the coins and the numbers $s_o$ be fixed such that
+\begin{equation}\label{eq:net}
+\text{every }x\in z+B_{2l}\text{ has a point }o\in O\text{ with }|x-o|_1\le m .
+\end{equation}
+Then for almost every value of the potentials on $\La\setminus O$: if $u:z+B_{3l+1}\to\CC$ satisfies $\sum_{y\sim x}u_y+(v_x-E)u_x=0$ for all $x\in z+B_{3l}$ and $u=0$ on $O\cap(z+B_{3l})$, then $u=0$ on $z+B_l$.
+\end{lemma}
+
+\begin{proof}
+Let $z=0$. We may take $u$ real. Suppose that $u$ is not identically $0$ on $B_l$. Let $\mathsf S:=\{x\in B_{3l+1}:u_x\ne0\}$ and $n(r):=|\mathsf S\cap B_r|$; so $n(l)\ge1$.
+
+\emph{(a) A good radius.} There is an integer $r\in[l+m,2l]$ with
+\begin{equation}\label{eq:radius}
+n(r+1)-n(r-m)\le\frac{n(r-m)}{50m^2} .
+\end{equation}
+Otherwise put $r_i:=l+m+i(m+1)$ for $0\le i<J$ with $J:=\lfloor\frac{l-m}{m+1}\rfloor+1$, so that $r_{J-1}\le2l$. Since $r_i+1=r_{i+1}-m$, we get
+\[
+(6l+3)^2\ge n(r_{J-1}+1)\ge\Bigl(1+\frac1{50m^2}\Bigr)^Jn(l)\ge\exp\Bigl(\frac J{100m^2}\Bigr),
+\]
+and $J/m^2\ge c\,l^{1/4}$. This is false for $l\ge l_0$.
+
+\emph{(b) Many equations.} Fix this $r$, and let $d:=n(r-m)\ge1$. Let $\mathsf Z_0$ be the set of all $y\in B_r$ with $u_y=0$ that have a neighbour in $\mathsf S$. Let $x\in\mathsf S\cap B_{r-m}$. By \eqref{eq:net} there is $o\in O$ with $|x-o|_1\le m$. Then $o\in B_r$, and so $u_o=0$. A shortest lattice path from $x$ to $o$ stays in $B_r$, and its first vertex outside $\mathsf S$ is a point of $\mathsf Z_0$ with an $\ell^1$-distance of at most $m$ from $x$. Let $\mathsf Z'$ be a maximal subset of $\mathsf Z_0$ whose points have mutual $\ell^1$-distances of at least $3$. Then each $x\in\mathsf S\cap B_{r-m}$ has a point of $\mathsf Z'$ at an $\ell^1$-distance of at most $m+2$. An $\ell^1$-ball with this radius has at most $25m^2$ points. So $|\mathsf Z'|\ge d/(25m^2)$.
+
+At $y\in\mathsf Z'$ the equation for $u$ is $\sum_{y'\sim y}u_{y'}=0$. This is a non-trivial linear equation for the numbers $u_{y'}$, $y'\in\mathsf S\cap B_{r+1}$, and the equations of different points of $\mathsf Z'$ contain different unknowns. So the vector $(u_{y'})_{y'\in\mathsf S\cap B_{r+1}}$ is in a linear space $\cL=\cL(\mathsf S,r,\mathsf Z')$ of the dimension $n(r+1)-|\mathsf Z'|$. By \eqref{eq:radius} $n(r+1)-n(r)\le d/(50m^2)<|\mathsf Z'|$. So $\dim\cL<n(r)$.
+
+\emph{(c) The potential is exceptional.} At the $n(r)$ points $x\in\mathsf S\cap B_r$ we have $u_x\ne0$. So $x\notin O$ and
+\[
+v_x=V_x=E-\frac1{u_x}\sum_{y\sim x}u_y .
+\]
+So the vector $(V_x)_{x\in\mathsf S\cap B_r}$ is in the image of a smooth map from an open subset of $\cL$ to $\R^{n(r)}$. This image is a null set. There are finitely many triples $(\mathsf S,r,\mathsf Z')$, and the $V_x$, $x\in\La\setminus O$, have a joint density. This proves the lemma. Note that the exceptional null set can be chosen independent of the numbers $s_o$, because the values $v_o$, $o\in O$, do not enter.
+\end{proof}
+
+\begin{corollary}\label{cor:observe}
+For $z+B_{3l+1}\subset\La$ let $\Kap(z)\in[0,\infty]$ be the smallest number such that for all $u:z+B_{3l+1}\to\CC$
+\begin{equation}\label{eq:kap}
+\norm u_{\ell^2(z+B_l)}\le\Kap(z)\Bigl(\norm{(A+v-E)u}_{\ell^2(z+B_{3l})}+\norm u_{\ell^2(O\cap(z+B_{3l}))}\Bigr).
+\end{equation}
+For every $\eps_1>0$ there are $l$ and $\Kap_0<\infty$, which depend only on $\rho$, $E$, $\eps_1$ and the good cell, with $\PP(\Kap(z)\le\Kap_0)\ge1-\eps_1$ for all $W\ge9l$, all $N$ and all $z$ with $z+B_{3l+1}\subset\La$. Here $l$ can be taken arbitrarily large.
+\end{corollary}
+
+\begin{proof}
+Let $m\ge4\bL$ and $m+L+4\le l$. If $x\in z+B_{2l}$, then all tiles $\tile_o$ with $|x-o|_1\le m$ are contained in $z+B_{3l}\subset\{1,\dots,N-1\}\times\Z_W$. Consecutive first coordinates of candidate roots differ by $\bL$, and consecutive second coordinates differ by at most $2\bL$, also across the point of $\Z_W$ where the rows of tiles close up. So the number of the candidate roots $o$ whose two coordinates differ from those of $x$ by at most $\frac m2$ is at least
+\[
+\Bigl(\frac m{\bL}-1\Bigr)\Bigl(\frac m{2\bL}-1\Bigr)\ge\frac{3m^2}{16\bL^2} .
+\]
+Each of them is in $O$ with the probability $\pw$, independently of the others. So \eqref{eq:net} fails with a probability of at most $(4l+1)^2(1-\pw)^{3m^2/(16\bL^2)}$. As $m^2\ge l^{1/2}$, we can fix $l\ge l_0$ such that this is at most $\eps_1/2$.
+
+If \eqref{eq:net} holds, then by Lemma~\ref{lem:observe} almost surely the kernel of the linear map
+\[
+u\mapsto\bigl(((A+v-E)u)|_{z+B_{3l}},\ u|_{O\cap(z+B_{3l})}\bigr)
+\]
+is contained in the kernel of the restriction to $z+B_l$, and so $\Kap(z)<\infty$. The joint law of $O\cap(z+B_{3l})$ and of $v|_{z+B_{3l}}$ depends only on the position of the box relative to the candidate tiles that meet the box, and on the question which of these tiles are contained in $\{1,\dots,N-1\}\times\Z_W$. As $W\ge9l>6l+1+2\bL$, no tile meets the box from two sides. So these are finitely many patterns, and their number is bounded in terms of $l$ and $L$. Hence there is one number $\Kap_0$ with $\PP(\Kap(z)>\Kap_0)\le\eps_1$ for all of them.
+\end{proof}
+
+\subsection{The cut-off function}\label{subsec:cut}
+Let $\eps_1:=32^{-510}$, and take $l$ and $\Kap_0$ from Corollary~\ref{cor:observe} with $l\ge2\bL$. Let $W\ge W_0:=9l$ and $N\ge16l$. The \emph{coarse points} are the points
+\[
+z=(il,kl),\qquad i\in\Z,\quad0\le k\le\lfloor(W-1)/l\rfloor .
+\]
+The \emph{block} of $z$ is $\mathsf Q(z):=\{il,\dots,il+l-1\}\times\{kl,\dots,\min(kl+l-1,W-1)\}$. These blocks are a partition of $\Z\times\Z_W$, and a block has bonds to at most $4$ other blocks. The set $\mathsf Q(z)$ and all neighbours of its sites are in $z+B_l$. A coarse point $z$ is \emph{admissible} if $z+B_{3l+1}\subset\La$, that is, if $4\le i\le i_*:=\lfloor(N-3l-1)/l\rfloor$. It is \emph{good} if it is admissible and $\Kap(z)\le\Kap_0$. Let $\Om$ be the union of the sets $z+B_l$ over all good $z$.
+
+A bond of $\La$ has the \emph{cost} $1$ if both its end points are in $\Om$, and otherwise it has the cost $0$. The cost of a path is the sum of the costs of its steps. Let $\cost(x)$ be the smallest cost of a path in $\La$ from the slice $0$ to $x$, and
+\[
+\vphi(x):=\min\Bigl(1,\frac{4l\,\cost(x)}N\Bigr).
+\]
+Then $0\le\vphi\le1$, $\vphi=0$ on the slice $0$, and for every bond $\{x,y\}$ of $\La$ and for all configurations
+\begin{equation}\label{eq:grad}
+|\vphi(x)-\vphi(y)|\le\frac{4l}N\,\one\{x\in\Om\text{ and }y\in\Om\} .
+\end{equation}
+The function $\vphi$ depends on the coins, on the numbers $s_o$, $o\in O$, and on the potentials on $\La\setminus O$. It does not depend on the $V_o$, $o\in O$.
+
+\begin{lemma}\label{lem:crossing}
+Let $\Good$ be the event that $\vphi=1$ on the slice $N$. Then $\PP(\Good^c)\le CW4^{-N/l}$.
+\end{lemma}
+
+\begin{proof}
+Take a path in $\La$ from the slice $0$ to the slice $N$, and consider the sequence of the blocks that it visits. The index $i$ of the block changes at most by one from each block to the next. Consider the piece of the path from the last visit to the column $i=4$ before the first visit to the column $i=i_*$ up to this first visit, and erase the loops in the corresponding sequence of coarse points. We get a self-avoiding path of $n+1$ coarse points, each adjacent to the next one, from the column $4$ to the column $i_*$, and all these points are admissible. Since $i_*\ge N/l-4$,
+\[
+n+1\ge i_*-3\ge\frac Nl-7\ge\frac N{2l} .
+\]
+Let $z$ be one of these coarse points, and let it be good. The path does not end in $\mathsf Q(z)$. So at its first visit to $\mathsf Q(z)$ it continues with a step that starts in $\mathsf Q(z)$. Both end points of this step are in $z+B_l\subset\Om$, and so the step has the cost $1$. For different $z$ these are different steps. So the cost of the path is at least the number of the good points among the $n+1$ coarse points. If this number is at least $(n+1)/2$ for every such coarse path, then $\cost\ge N/(4l)$ on the slice $N$, and so $\vphi=1$ there.
+
+Otherwise there are a self-avoiding coarse path and at least $(n+1)/2$ points $z$ on it with $\Kap(z)>\Kap_0$. The number $\Kap(z)$ depends only on the coins, the numbers $s_o$ and the potentials of the tiles and sites that meet $z+B_{3l}$. Let $z=(il,kl)$ and $z'=(i'l,k'l)$. If $|i-i'|\ge8$, or if the cyclic distance of the indices $k,k'$ is at least $9$, then the boxes $z+B_{3l}$ and $z'+B_{3l}$ have a distance of at least $2l>\bL$. In the second case this is true also across the point of $\Z_W$ where the last block may be shorter: if $k$ takes $B$ values, then $W>(B-1)l$, and so $z$ and $z'$ have a distance of at least $8l$. So no tile meets both boxes. Hence, among any $k_0$ coarse points there are at least $k_0/255$, where $255=15\cdot17$, for which the variables $\Kap$ are independent. There are at most $W$ starting points, $4^n$ paths and $2^{n+1}$ subsets. As $\eps_1^{1/510}=\frac1{32}$, the probability is at most
+\[
+\sum_{n+1\ge N/l-7}W\,4^n\,2^{n+1}\,\eps_1^{(n+1)/510}\le W\sum_{n+1\ge N/l-7}4^{-(n+1)}\le CW4^{-N/l} .\qedhere
+\]
+\end{proof}
+
+\subsection{The open system}\label{subsec:open}
+We take a port of the strength $\sigma$ at every $o\in O$ (\emph{soft ports}), a port of the strength $1$ at every site of the slices $0$ and $N$ (\emph{hard ports}), the potential $v$, and the data $f_a:=\vphi(x(a))$. By \eqref{eq:inv} the matrix $\cD$ is invertible almost surely.
+
+\begin{lemma}\label{lem:open}
+Almost surely $\En_S(f)\le C_5W/N$.
+\end{lemma}
+
+\begin{proof}
+Let $P$ be the set of the ports, $\alpha\in\CC^P$, $|\alpha|=1$, and $u:=G\Ups\alpha$. As $\Ups^\tran G\Ups=(S-1)/(2\ii)$, we have $|\Ups^\tran u|\le1$, and so $\norm u_{\ell^2(O)}\le\sigma^{-1/2}$. Moreover $\norm\Ups\le1$, and $(A_\La+v-E)u=\Ups\alpha+\ii\Ups\Ups^\tran u$ has a norm of at most $2$. If $z$ is good, then all neighbours of the points of $z+B_{3l}$ are in $\La$. So \eqref{eq:kap} gives
+\[
+\norm u^2_{\ell^2(z+B_l)}\le2\Kap_0^2\Bigl(\norm{(A_\La+v-E)u}^2_{\ell^2(z+B_{3l})}+\norm u^2_{\ell^2(O\cap(z+B_{3l}))}\Bigr).
+\]
+A site is in at most $7\cdot8=56$ of the boxes $z+B_{3l}$. Hence
+\[
+\norm u^2_{\ell^2(\Om)}\le112\,\Kap_0^2\Bigl(4+\frac1\sigma\Bigr)\le\Kap_1^2:=\frac{560\,\Kap_0^2}\sigma .
+\]
+So $\norm{\one_{\Om}G\Ups}\le\Kap_1$, and by transposition $\norm{\Ups^\tran G\one_{\Om}}\le\Kap_1$. We write $\vphi$ also for the multiplication by $\vphi$. Since $\diag(f)\Ups^\tran=\Ups^\tran\vphi$,
+\[
+\begin{gathered}
+\En_S(f)=\tfrac12\norm{\diag(f)S-S\diag(f)}^2_\HS=2\,\norm{\Ups^\tran(\vphi G-G\vphi)\Ups}^2_\HS=2\,\norm{\Ups^\tran G\,\mathsf B\,G\Ups}^2_\HS,\\
+\mathsf B:=A_\La\vphi-\vphi A_\La .
+\end{gathered}
+\]
+By \eqref{eq:grad} $\mathsf B=\one_{\Om}\mathsf B\,\one_{\Om}$. There are at most $2(N+1)W$ bonds in $\La$. So $\norm{\mathsf B}^2_\HS\le4(N+1)W(4l/N)^2\le128\,l^2W/N$. Hence $\En_S(f)\le256\,\Kap_1^4\,l^2W/N$.
+\end{proof}
+
+\subsection{Dependence on one tile}\label{subsec:onetile}
+For a used tile with the root $o$ let $\tilde\vphi_o$ be defined like $\vphi$, but with all coarse points $z$ for which $z+B_{3l}$ meets $\tile_o$ counted as not good. Then $\tilde\vphi_o$ does not depend on $s_o$ and on the potentials in $\tile_o$. Let $\tilde\cost_o$ be the corresponding cost. Then $\tilde\cost_o\le\cost$. The number of the bonds that have the cost $1$ for $\cost$ and the cost $0$ for $\tilde\cost_o$ is at most $C$, and an optimal path for $\tilde\cost_o$ can be taken without repeated vertices. So $\cost\le\tilde\cost_o+C$. Hence $|\vphi-\tilde\vphi_o|\le C_6/N$ on $\La$.
+
+For a system of ports that contains a port at $o$ let $\Sh_o=\sum_{j\ne o}|S_{jo}|^2(\vphi(x(j))-\vphi(o))^2$ be the share \eqref{eq:energy} of this port, and let $\tilde\Sh_o$ be the same sum with $\tilde\vphi_o$ in place of $\vphi$. As $\sum_j|S_{jo}|^2=1$,
+\begin{equation}\label{eq:tilde}
+\Sh_o\le2\tilde\Sh_o+8C_6^2N^{-2},\qquad\tilde\Sh_o\le2\Sh_o+8C_6^2N^{-2} .
+\end{equation}
+
+\subsection{Closing the soft ports in random order}\label{subsec:order}
+We fix the coins. So $O$ is fixed, and $n:=|O|\le NW$. For $\cA\subset O$ consider the system with the soft ports at the points of $\cA$, with all hard ports, and with the following potential: $\rc_{s_o}$ at $o\in\cA$, $V_o$ at $o\in O\setminus\cA$, and $v$ on $\La\setminus O$. By \eqref{eq:inv} its matrix is almost surely invertible, also if the row and the column of one point $o\in\cA$ are deleted. Let $\En(\cA)$ be the energy of this system for the data $\vphi$. For $0\le k\le n$ let $\cA_k$ be a random subset of $O$ with $k$ elements, uniformly distributed and independent of everything else, and let $e_k:=\EE[\En(\cA_k)]$, where the coins are fixed. Lemma~\ref{lem:open} gives $e_n\le C_5W/N$.
+
+Let $k\ge1$, and let $o$ be uniformly distributed in $\cA_k$. Then $\cA_k\setminus\{o\}$ has the law of $\cA_{k-1}$. The system for $\cA_k\setminus\{o\}$ arises from the system for $\cA_k$ if the port $o$ is closed and the potential at $o$ becomes $V_o$. Given all other variables, $V_o$ has the density $\rden_{s_o}$, and the system for $\cA_k$ and the data $\vphi$ do not depend on $V_o$. Let $\mu_o$ be the number \eqref{eq:mus} for this port, with $\rc=\rc_{s_o}$, and $\mu_o:=0$ if $\im X=0$. By Lemma~\ref{lem:close}
+\begin{equation}\label{eq:step}
+e_{k-1}\le e_k+2\,\EE\bigl[|\mu_o|\,\Sh_o\bigr] .
+\end{equation}
+
+We condition on everything except $(s_o,V|_{o+Q^*})$ and $V_o$; the variable $V_o$ does not enter in $\mu_o$, $\Sh_o$ and $\tilde\Sh_o$. The pair $(s_o,V|_{o+Q^*})$ has the law $\Law$, and $\tilde\vphi_o$ does not depend on it. The tile of $o$ is used. So the neighbours in $\La$ of the points of $o+Q$ are their four neighbours in the plane, and all other ports are outside $o+Q$. The matrix $\cD|_{\La\setminus(o+Q)}$ is almost surely invertible by \eqref{eq:inv}. So we have an exterior of $Q$ in the sense of Section~\ref{subsec:elim}. By \eqref{eq:amp}
+\[
+\tilde\Sh_o=4\sum_{j\ne o}|\st_j|^2\bigl(\tilde\vphi_o(x(j))-\tilde\vphi_o(o)\bigr)^2 ,
+\]
+where $\st_j$ is the amplitude $\st$ for the source $j$. By (C2), applied to each $j$, $\EE[|\mu_o|\tilde\Sh_o]\le\frac1{64}\EE[\tilde\Sh_o]$. With \eqref{eq:tilde} and $|\mu_o|\le H_\mu$
+\[
+\EE[|\mu_o|\Sh_o]\le2\,\EE[|\mu_o|\tilde\Sh_o]+CN^{-2}\le\tfrac1{32}\EE[\tilde\Sh_o]+CN^{-2}\le\tfrac1{16}\EE[\Sh_o]+CN^{-2} .
+\]
+The sum of the shares of all ports of the system for $\cA_k$ is $2\En(\cA_k)$, and $o$ is uniformly distributed in $\cA_k$. So $\EE[\Sh_o]\le\frac2ke_k$. Altogether
+\begin{equation}\label{eq:rec}
+e_{k-1}\le\Bigl(1+\frac1{4k}\Bigr)e_k+C_7N^{-2} .
+\end{equation}
+For $n\ge1$ we have $\prod_{i\le n}(1+\frac1{4i})\le\exp(\frac14(1+\log n))\le2n^{1/4}$. As $n\le NW$ and $N^{-1/4}\le1\le W^{1/4}$, we get, also for $n=0$,
+\begin{equation}\label{eq:ezero}
+e_0\le2\max(n,1)^{1/4}\bigl(e_n+nC_7N^{-2}\bigr)\le C\,W^{5/4}N^{-3/4} .
+\end{equation}
+
+\subsection{The crossing estimate}\label{subsec:crossing}
+
+\begin{proposition}\label{prop:crossing}
+Let $\rho$ be a bounded density, and let $\dist(E,\supp\rho)<4$. There are $W_0$, $l$ and $C_8$ such that the following holds for $W\ge W_0$ and $N\ge\max(W,16l)$. Let $\La=\{0,\dots,N\}\times\Z_W$ and $H_\La=A_\La+V$, and let $\one_{(j)}$ be the projection on the slice $j$. Then
+\[
+\EE\,\bnorm{\one_{(0)}\bigl(H_\La-E-\ii\one_{(0)}-\ii\one_{(N)}\bigr)^{-1}\one_{(N)}}^2_\HS\le C_8\,W^{5/4}N^{-3/4} .
+\]
+\end{proposition}
+
+\begin{proof}
+In the system for $\cA=\emptyset$ the potential is $V$, and there are only the hard ports. Let $\tau_S:=\sum|S_{ab}|^2$, where $a$ runs through the ports of the slice $0$ and $b$ through those of the slice $N$. Since $S_{ab}=2\ii\,G(x(a),x(b))$ for these ports, $\tau_S$ is $4$ times the square of the norm in the proposition. On the event $\Good$ the data are $0$ on the slice $0$ and $1$ on the slice $N$, and so $\tau_S\le\En(\emptyset)$. We always have $\tau_S\le W$, because $S$ is unitary. The estimate \eqref{eq:ezero} holds for all values of the coins. So by Lemma~\ref{lem:crossing}
+\[
+\EE\,\tau_S\le CW^{5/4}N^{-3/4}+W\cdot CW4^{-N/l},
+\]
+and for $N\ge W$ the last term is at most $CW^{5/4}N^{-3/4}$, where $C$ depends on $l$.
+\end{proof}
+
+\section{From the crossing estimate to the exponent}\label{sec:exponent}
+
+\emph{Source.} The formula~\eqref{eq:hard} for the removal of the hard ports is taken from the earlier paper \cite[Section~3.3, (3.9)]{P308a} of this collection. Lemma~\ref{lem:weak} is, for bounded densities, the estimate \cite[Appendix~B, (B.5)]{ASFH01}; the elementary proof given here is the one of \cite[Lemma~6]{P308a}. The relation between the Green function and the transfer matrix in Section~\ref{subsec:large} is well known. All proofs are given in full.
+
+\subsection{The exponents}\label{subsec:exponents}
+For a function $u$ on $\Z\times\Z_W$ let $u_j\in\CC^W$ be its restriction to the slice $j$. Let $J$ be the adjacency matrix of the cycle $\Z_W$, and let $V_j$ be the diagonal matrix of the potential on the slice $j$. The equation $(H-E)u=0$ on the slice $j$ means that $(u_{j+1},u_j)^\tran=T_j\,(u_j,u_{j-1})^\tran$ with
+\[
+T_j=\begin{pmatrix}E-V_j-J&-1\\1&0\end{pmatrix}\in\mathrm{Sp}(2W,\R).
+\]
+Let $\sv_1\ge\dots\ge\sv_{2W}$ denote the singular values of a $2W\times2W$ matrix. As $\EE|V_x|^\beta<\infty$ for some $\beta>0$, we have $\EE\log^+\norm{T_j^{\pm1}}<\infty$. So by subadditivity the limits
+\[
+\gamma_1+\dots+\gamma_k:=\lim_{n\to\infty}\frac1n\,\EE\log\bnorm{\textstyle\bigwedge^k(T_n\cdots T_1)}\qquad(1\le k\le2W)
+\]
+exist and are finite. The norm of $\bigwedge^kT$ is $\sv_1(T)\cdots\sv_k(T)$. Hence $\gamma_k=\lim_n\frac1n\EE\log\sv_k(T_n\cdots T_1)$. The matrices $T_j$ are symplectic. So $\gamma_{2W+1-k}=-\gamma_k$, and $\gamma_W=\gamma_W(E)\ge0$ is the smallest non-negative exponent.
+
+\begin{theorem}\label{thm:near}
+Let $\rho$ be a bounded probability density with $\int|v|^\beta\rho(v)\,dv<\infty$ for some $\beta>0$, and let $E$ be a real number with $\dist(E,\supp\rho)<4$. Then there is $c>0$ with $\gamma_W(E)\ge c\,W^{-150}$ for all $W\ge3$.
+\end{theorem}
+
+The proof is in Sections~\ref{subsec:weak}--\ref{subsec:small-w}. For a finite set $\La\subset\Z\times\Z_W$ let $H_\La=A_\La+V$ and $G_\La=(H_\La-E)^{-1}$. This inverse exists almost surely.
+
+\subsection{A weak type bound}\label{subsec:weak}
+
+\begin{lemma}\label{lem:weak}
+Let $\La$ be a finite graph, let $x,y\in\La$, and let the potentials be independent with densities that are at most $\rinf$. Then
+\[
+\PP(|G_\La(x,y)|>t)\le\frac{8\rinf}t\qquad\text{for }t>0 .
+\]
+\end{lemma}
+
+\begin{proof}
+We fix all potentials except $V_x$ and $V_y$. If $x=y$, then $G_\La(x,x)=1/(V_x-\xi)$ with a real number $\xi$ that does not depend on $V_x$, and the probability is at most $2\rinf/t$. Let $x\ne y$. The compression of $G_\La$ to $\{x,y\}$ is $(\diag(V_x,V_y)-m)^{-1}$ with a real symmetric $2\times2$ matrix $m$ that does not depend on $V_x,V_y$. Put $u:=V_x-m_{xx}$, $v:=V_y-m_{yy}$ and $\alpha:=|m_{xy}|$. If $\alpha=0$, then $G_\La(x,y)=0$. Let $\alpha>0$. Then $|G_\La(x,y)|=\alpha/|uv-\alpha^2|$, and the event is $|uv-\alpha^2|<\alpha/t$. If $|v|\ge\alpha$, then for given $v$ the number $u$ is in an interval of a length of at most $2/t$; this part has a probability of at most $2\rinf/t$. The same holds for the part $|u|\ge\alpha$. In the part $|u|,|v|<\alpha$ we put $u=\alpha r$, $v=\alpha r'$ and $\delta:=1/(t\alpha)$. Then $|r|,|r'|<1$ and $rr'>1-\delta$. The area of this set of points $(r,r')$ is $2(\delta+(1-\delta)\log(1-\delta))\le2\delta^2$ if $\delta<1$, and it is at most $4\le4\delta^2$ if $\delta\ge1$. So this part has a probability of at most $4\rinf^2\alpha^2\delta^2=4\rinf^2/t^2$. The sum is at most $4\rinf/t+4\rinf^2/t^2\le8\rinf/t$ if $t\ge\rinf$. If $t<\rinf$, then $8\rinf/t\ge1$.
+\end{proof}
+
+\emph{Consequence.} Let $\sG$ be the $W\times W$ block of $G_\La$ between two slices, where $\La$ consists of finitely many slices of $\Z\times\Z_W$. Then $\norm\sG\le W\max|\sG_{xy}|$, and so for $s>0$
+\begin{equation}\label{eq:weak}
+\begin{gathered}
+\PP(\norm\sG>s)\le\frac{8\rinf W^3}s,\\
+\EE\log(1+\norm\sG)=\int_0^\infty\PP(\norm\sG>s)\frac{ds}{1+s}\le\log(1+8\rinf W^3)+1\le3\log W+C .
+\end{gathered}
+\end{equation}
+In this section $C$ denotes constants that do not depend on $W$ and $N$.
+
+\subsection{Removal of the hard ports}\label{subsec:hard}
+Let $W\ge W_0$ be so large that $N:=\lceil W^{150}\rceil\ge\max(W,16l)$, and let $\La=\{0,\dots,N\}\times\Z_W$. Let $\sG$ and $\sGh$ be the compressions of $G_\La$ and of $(H_\La-E-\ii\one_{(0)}-\ii\one_{(N)})^{-1}$ to the union of the two slices $0$ and $N$. We write them as $2\times2$ matrices of $W\times W$ blocks, with the index $0$ for the slice $0$ and the index $1$ for the slice $N$. The matrix $\sG$ is real symmetric, and the resolvent identity gives $(1-\ii\sG)\sGh=\sG$. The $(1,1)$ block of this equation gives $\sGh_{11}=(1-\ii\sG_{11})^{-1}(\sG_{11}+\ii\sG_{10}\sGh_{01})$. We insert this in the $(0,1)$ block $(1-\ii\sG_{00})\sGh_{01}-\ii\sG_{01}\sGh_{11}=\sG_{01}$ and use $1+\ii(1-\ii\sG_{11})^{-1}\sG_{11}=(1-\ii\sG_{11})^{-1}$. This gives
+\begin{equation}\label{eq:hard}
+\begin{gathered}
+\sG_{01}=\bigl[1-\ii\sG_{00}+\sG_{01}(1-\ii\sG_{11})^{-1}\sG_{10}\bigr]\,\sGh_{01}\,(1-\ii\sG_{11}),\\
+\norm{\sG_{01}}\le(1+\norm{\sG_{00}}+\norm{\sG_{01}}^2)(1+\norm{\sG_{11}})\norm{\sGh_{01}},
+\end{gathered}
+\end{equation}
+because $\norm{(1-\ii\sG_{11})^{-1}}\le1$.
+
+By \eqref{eq:weak} the norms of $\sG_{00}$, $\sG_{01}$ and $\sG_{11}$ are at most $W^{10}$, except with a probability of at most $24\rinf W^{-7}$. By Proposition~\ref{prop:crossing} and Chebyshev's inequality $\norm{\sGh_{01}}\le W^{-49}/6$, except with a probability of at most $36\,W^{98}\,C_8W^{5/4}W^{-112.5}\le CW^{-13}$. If both hold, then
+\[
+\norm{\sG_{01}}\le3W^{20}\cdot2W^{10}\cdot\tfrac16W^{-49}=W^{-19} .
+\]
+The block $\sG_{01}$ is the block $G_\La(0,N)$ of the Green function between the slices $0$ and $N$. So for $W\ge W_0$
+\[
+\pi_W:=\PP\bigl(\norm{G_\La(0,N)}>W^{-19}\bigr)\le CW^{-7} .
+\]
+On the exceptional event $\cB:=\{\norm{G_\La(0,N)}>W^{-19}\}$ we use \eqref{eq:weak} again:
+\[
+\EE\bigl[\log(1+\norm{G_\La(0,N)});\cB\bigr]\le\int_0^{W^{10}}\pi_W\frac{ds}{1+s}+\int_{W^{10}}^\infty\frac{8\rinf W^3}{s^2}\,ds\le11\,\pi_W\log W+8\rinf W^{-7} .
+\]
+Hence there is $W_1\ge W_0$ such that for $W\ge W_1$
+\begin{equation}\label{eq:block}
+\EE\log\norm{G_{\{0,\dots,N\}\times\Z_W}(0,N)}\le-19(1-\pi_W)\log W+11\,\pi_W\log W+8\rinf W^{-7}\le-18\log W .
+\end{equation}
+
+\subsection{Gluing}\label{subsec:glue}
+Let $\La_1=\{1,\dots,m\}\times\Z_W$, $\La_2=\{m+1,\dots,m+n\}\times\Z_W$ and $\La'=\La_1\cup\La_2$. We write $G_1,G_2,G$ for the Green functions of $\La_1,\La_2,\La'$, and $G(i,j)$ for the $W\times W$ block between the slices $i$ and $j$. The resolvent identity for the bonds between the slices $m$ and $m+1$ gives
+\begin{align*}
+G(1,m+n)&=-G_1(1,m)\,G(m+1,m+n),\\
+G(m,m+n)&=-G_1(m,m)\,G(m+1,m+n),\\
+G(m+1,m+n)&=G_2(m+1,m+n)-G_2(m+1,m+1)\,G(m,m+n),\\
+G(m,m+1)&=-G_1(m,m)\,G(m+1,m+1),\\
+G(m+1,m+1)&=G_2(m+1,m+1)-G_2(m+1,m+1)\,G(m,m+1) .
+\end{align*}
+Let $R:=1-G_2(m+1,m+1)G_1(m,m)$. The second and the third equation give $R\,G(m+1,m+n)=G_2(m+1,m+n)$, and the last two give $R\,G(m+1,m+1)=G_2(m+1,m+1)$. From the last relation, $R\,(1+G(m+1,m+1)G_1(m,m))=R+G_2(m+1,m+1)G_1(m,m)=1$. So $R^{-1}=1+G(m+1,m+1)G_1(m,m)$, and
+\begin{equation}\label{eq:glue}
+G(1,m+n)=-G_1(1,m)\,\bigl[1+G(m+1,m+1)\,G_1(m,m)\bigr]\,G_2(m+1,m+n) .
+\end{equation}
+Now take $k$ consecutive blocks of $N+1$ slices, and let $n:=k(N+1)$. We apply \eqref{eq:glue} $k-1$ times, where $\La_1$ is the union of the first $j$ blocks and $\La_2$ is the block $j+1$, $1\le j\le k-1$. By $\log(1+ab)\le\log(1+a)+\log(1+b)$ for $a,b\ge0$, by \eqref{eq:weak} and by \eqref{eq:block}
+\begin{equation}\label{eq:glued}
+\EE\log\norm{G_{\{1,\dots,n\}\times\Z_W}(1,n)}\le-18k\log W+(k-1)(6\log W+C)\le-k\log W\qquad(W\ge W_1),
+\end{equation}
+if $W_1$ is large enough.
+
+\subsection{End of the proof for large widths}\label{subsec:large}
+Let $A_n:=T_n\cdots T_1$, and let $a$ be its upper left $W\times W$ block. Let $G:=G_{\{1,\dots,n\}\times\Z_W}$, $\alpha\in\CC^W$, and let $u$ be the solution of $(H_{\{1,\dots,n\}\times\Z_W}-E)u=\delta_n\otimes\alpha$, where $\delta_n\otimes\alpha$ is the function that is $\alpha$ on the slice $n$ and $0$ on the other slices. So $u_1=G(1,n)\alpha$. We put $u_0:=0$ and $u_{n+1}:=-\alpha$. Then the homogeneous equation holds on the slices $1,\dots,n$, and so $(u_{n+1},u_n)^\tran=A_n(u_1,0)^\tran$. Hence $-\alpha=au_1=a\,G(1,n)\alpha$ for all $\alpha$, that is,
+\begin{equation}\label{eq:green}
+a^{-1}=-G(1,n) .
+\end{equation}
+The singular values of a block of a matrix are at most the corresponding singular values of the matrix. So
+\begin{equation}\label{eq:sing}
+\sv_W(A_n)\ge\sv_W(a)=\frac1{\norm{a^{-1}}}=\frac1{\norm{G(1,n)}} .
+\end{equation}
+With \eqref{eq:glued} we get $\EE\log\sv_W(A_n)\ge k\log W$ for $n=k(N+1)$. We divide by $n$ and let $k\to\infty$. So $\gamma_W(E)\ge\log W/(N+1)\ge c\,W^{-150}$ for $W\ge W_1$.
+
+\subsection{The finitely many smaller widths}\label{subsec:small-w}
+For $3\le W<W_1$ we only need $\gamma_W(E)>0$. This is a known theorem. We quote it from Macera and Sodin \cite{MS22}. They consider the operator
+\[
+(\mathsf H\psi)(x)=L_x\psi(x+1)+\mathsf V_x\psi(x)+L_{x-1}^\tran\psi(x-1),\qquad x\in\Z,
+\]
+on $\ell^2(\Z\to\CC^W)$, where the $L_x$ are identically distributed random matrices in $\mathrm{GL}(W,\R)$, the $\mathsf V_x$ are identically distributed random real symmetric $W\times W$ matrices, and all these matrices are jointly independent. Let $\mathcal L$ and $\mathcal V$ be the supports of $L_0$ and $\mathsf V_0$. The assumptions are \cite[Section~1.1]{MS22}:
+\begin{enumerate}
+\item[(A)] $\EE(\norm{\mathsf V_0}^\eta+\norm{L_0}^\eta+\norm{L_0^{-1}}^\eta)<\infty$ for some $\eta>0$;
+\item[(B)] the Zariski closure of the group generated by $\mathcal L\mathcal L^{-1}$ in $\mathrm{GL}(W,\R)$ intersects $\mathcal L$, and this holds, for example, if $1\in\mathcal L$;
+\item[(C)] $\mathcal V$ is irreducible, that is, it has no common invariant subspaces except for $\{0\}$ and $\R^W$, and $\mathcal V-\mathcal V$ contains a matrix of rank one.
+\end{enumerate}
+\emph{Under these assumptions $\gamma_1(E)>\dots>\gamma_W(E)>0$ for every real $E$} \cite[Section~3.2, Corollary~3.2]{MS22}. This follows from the theorem of Goldsheid and Margulis \cite{GM89}: if $g_1,g_2,\dots$ are independent and identically distributed random matrices in $\mathrm{Sp}(2W,\R)$ and the group generated by the support of $g_1$ is Zariski dense in $\mathrm{Sp}(2W,\R)$, then the exponents of the products $g_n\cdots g_1$ satisfy $\gamma_1>\dots>\gamma_W>0$. That the group is Zariski dense for every $E$ if $L_x=1$ and (C) holds is a theorem of Goldsheid \cite{G95}. We have read both theorems in the form in which they are quoted in \cite[Section~3.2]{MS22}.
+
+In our case $L_x=1$ and $\mathsf V_x=J+\diag\bigl((V_{(x,i)})_{i\in\Z_W}\bigr)$. The assumption (A) holds with $\eta=\min(\beta,1)$, and (B) is clear. We check (C). The law of one $V_{(0,i)}$ has a density, so its support contains two different points. Hence the set $\mathcal V-\mathcal V$ contains for each $i$ a non-zero multiple of the matrix unit $\delta_i\delta_i^\tran$, which has rank one. A subspace that is invariant under all matrices in $\mathcal V$ is invariant under all $\delta_i\delta_i^\tran$. So it is spanned by some of the coordinate vectors $\delta_i$. It is also invariant under $J$, and the cycle is connected. So it is $\{0\}$ or $\R^W$.
+
+We take for $c$ the minimum of the constant in Section~\ref{subsec:large} and of the numbers $\gamma_W(E)W^{150}$, $3\le W<W_1$. This proves Theorem~\ref{thm:near}.\qed
+
+\section{Energies at a distance of at least \texorpdfstring{$4$}{4} from the support}\label{sec:far}
+
+\emph{Source.} The expansion of the Green function in lattice paths is standard. The proof is given.
+
+\begin{proof}[Proof of Theorem~\ref{thm:far}]
+We have $|v-E|\ge4$ for $v\in\supp\rho$, with equality for at most two points $v$. So almost surely $4/|V_x-E|<1$ for all $x$, and $0<\zeta<1$. Let $\La=\{1,\dots,n\}\times\Z_W$ and $D:=\diag((V_x-E)_{x\in\La})$. Almost surely $\max_{x\in\La}4/|V_x-E|<1$. Then the norm of $D^{-1}A_\La$ on $\ell^\infty(\La)$ is smaller than $1$, because a site has at most $4$ neighbours in $\La$. So $H_\La-E=D(1+D^{-1}A_\La)$ is invertible,
+\[
+G:=(H_\La-E)^{-1}=\sum_{k\ge0}(-D^{-1}A_\La)^kD^{-1},\qquad|G(x,y)|\le\sum_{k\ge0}\ \sum_{(x_0,\dots,x_k)}\ \prod_{i=0}^k\frac1{|V_{x_i}-E|},
+\]
+where the inner sum is over the lattice paths $x=x_0,x_1,\dots,x_k=y$ in $\La$.
+
+For one path the number $\prod_{i=0}^k4|V_{x_i}-E|^{-1}$ is at most the product of the factors over the \emph{different} sites of the path, with one factor for each site. The potentials are independent. So the expectation of this product is at most $\zeta^R$, where $R$ is the number of the different first coordinates of $x_0,\dots,x_k$. Let $(X_k)$ be the simple random walk on $\Z\times\Z_W$ that starts at $x$, and let $\EE^x$ be the expectation for this walk. Each path with $k$ steps has the probability $4^{-k}$. Let $R_k$ be the number of the different first coordinates of $X_0,\dots,X_k$. If $x$ is in the slice $1$ and $X_k$ is in the slice $n$, then $R_k\ge n$. So for $x$ in the slice $1$
+\[
+\EE\sum_{y\in\{n\}\times\Z_W}|G(x,y)|\le\frac14\sum_{k\ge0}\EE^x\bigl[\zeta^{R_k};\,X_k\in\{n\}\times\Z_W\bigr]\le\frac14\sum_{m\ge n}\zeta^m\,\EE^x\#\{k:R_k=m\} .
+\]
+The first coordinate of $X_k$ is a lazy walk on $\Z$ with the steps $+1,-1,0$ of the probabilities $\frac14,\frac14,\frac12$. At the time when the number of its visited points becomes $m$, it is at an end point of an interval of $m$ points, and it leaves this interval after an expected time of $2\cdot1\cdot m$. Indeed, the exit time of the simple walk on $\Z$ from $\{1,\dots,m\}$ with the start at $1$ has the mean $1\cdot m$, and the lazy walk needs twice this time. So $\EE^x\#\{k:R_k=m\}=2m$, and
+\begin{equation}\label{eq:farG}
+\EE\norm{G(1,n)}\le\sum_{x\in\{1\}\times\Z_W}\EE\sum_{y\in\{n\}\times\Z_W}|G(x,y)|\le\frac W2\sum_{m\ge n}m\zeta^m\le\frac{Wn\zeta^n}{(1-\zeta)^2} .
+\end{equation}
+The argument for \eqref{eq:green} and \eqref{eq:sing} does not use that $\rho$ is bounded. So $\sv_W(T_n\cdots T_1)\ge1/\norm{G(1,n)}$. By Jensen's inequality
+\[
+\EE\log\sv_W(T_n\cdots T_1)\ge-\log\EE\norm{G(1,n)}\ge n\log\frac1\zeta-\log\frac{Wn}{(1-\zeta)^2} .
+\]
+We divide by $n$ and let $n\to\infty$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+If $\dist(E,\supp\rho)<4$, this is Theorem~\ref{thm:near}. If $\dist(E,\supp\rho)\ge4$, then Theorem~\ref{thm:far} gives $\gamma_W(E)\ge\log(1/\zeta)\ge\log(1/\zeta)\,W^{-150}$ for all $W\ge3$, and $\zeta$ does not depend on $W$.
+\end{proof}
+
+\section{What is not settled, and two remarks}\label{sec:open}
+
+\begin{itemize}
+\item \emph{The exponent.} The power $150$ is far from optimal, and we made no attempt to improve it. It is conjectured that $\gamma_W(E)$ is at least of the order $W^{-1}$ \cite[abstract]{BGV17}. About the other exponents $\gamma_1,\dots,\gamma_{W-1}$ we only know $\gamma_j\ge\gamma_W$.
+\item \emph{The constant.} The constant $c$ is not effective. It depends on the function $\omega$ of Section~\ref{subsec:uniform}, about which nothing is known, on a compactness argument (the number $\Kap_0$ in Corollary~\ref{cor:observe}), and for small $W$ on the theorem of Goldsheid and Margulis.
+\item \emph{Uniformity.} The proof of Theorem~\ref{thm:main} in Sections~\ref{sec:ports}--\ref{sec:far} gives no uniformity in $E$: the set $F_*$ and the numbers $\sa,\nu,L,\Kap_0$ depend on $E$. Appendix~\ref{app:uniform} shows that the constant can be chosen independent of $E$. (In Theorem~\ref{thm:far} the bound $\log(1/\zeta)$ is continuous in $E$.) We do not study how $c$ depends on $\rho$.
+\item \emph{Singular laws.} Laws without a density, for example Bernoulli laws, are not treated. The density is used in the weak type bound (Lemma~\ref{lem:weak}), in the observation lemma (Lemma~\ref{lem:observe}), in the tests (Lemma~\ref{lem:test}) and in the property (C1). For singular laws the method gives nothing. Bourgain's bound does not cover Bernoulli laws either \cite[Section~1]{Bo13}.
+\item \emph{Laws without moments.} We assume that $\rho$ has a finite absolute moment of some positive order. This is used for the existence of the exponents and in the theorem that we quote for the finitely many small widths. For the existence of the exponents $\EE\log^+|V_x|<\infty$ is enough. So under this weaker assumption the proof still gives $\gamma_W(E)\ge c\,W^{-150}$ for all sufficiently large $W$. Bounded densities with $\EE\log^+|V_x|=\infty$ are not covered at all.
+\item \emph{Geometry.} The strip has the periodic boundary condition. For the strip with free edges one would need Corollary~\ref{cor:observe} also for boxes that touch an edge. The theorems are statements on strips. Localization for the Anderson model on $\Z^2$ is not a consequence of a polynomial bound.
+\end{itemize}
+
+\emph{Remark: why not a more regular subset of $F$?} Section~\ref{sec:corners} would be easier if one could replace $F$ by a subset $K'$ of positive measure that has a relative density of at least some $\tau>0$ in all its dyadic intervals, that is, $|K'\cap I|\ge\tau|I|$ for every dyadic interval $I\subset[0,1]$ with $|K'\cap I|>0$ (say $F\subset[0,1]$). Such subsets do not always exist. For an integer $j\ge1$ let $S_0:=\emptyset$, and let $S_{n+1}$ consist of one of the $2^j$ dyadic intervals of the length $2^{-j}$ and of copies of $S_n$, scaled by the factor $2^{-j}$, in the others. Then $|S_n|=1-(1-2^{-j})^n\to1$ as $n\to\infty$. If $\tau>2^{-j}$, then every $K'\subset S_n$ with the property above is a null set. This follows by induction on $n$: $K'$ is a null set in each of the small copies, so $|K'|\le2^{-j}<\tau$, and then the property for $I=[0,1]$ gives $|K'|=0$. For every $j\ge1$ take such a set $S^{(j)}$ with $|S^{(j)}|\ge1-4^{-j}$. The intersection $F$ of the sets $S^{(j)}$ has a measure of at least $\frac23$, and it has no subset of positive measure with this property for any $\tau>0$. If all intervals are taken closed, then $F$ is compact.
+
+\emph{Remark on numerical tests.} The algebraic identities in Sections~\ref{sec:ports}--\ref{sec:exponent} were tested by small programs with random data, and the cell inequality of Theorem~\ref{thm:cell} was tested on small cells for a set $F$ with gaps on all scales. The results agree with the statements. They are evidence only, and no part of the proofs rests on them. The programs and their output are in the folders \nolinkurl{every-density}, \nolinkurl{every-density-audit-a}, \nolinkurl{every-density-audit-b} and \nolinkurl{every-density-appendix} of \nolinkurl{source/hunt-2026-12-29/targets/p308/checks} in the repository named in \cite{P308a}.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. One AI agent wrote the statements with complete proofs. The full proof passed two hostile audits by other AI agents, who had not written it. Each of the two auditors examined one part line by line, and the two parts together are the whole proof of Theorems~\ref{thm:main} and~\ref{thm:far}. The first part is the material of Sections~\ref{sec:ports}--\ref{sec:propagation} and~\ref{sec:designs}: the reduction to one cell in an arbitrary exterior, the closed corners, the propagation through the cell, and the designs. The second part is the closing argument, that is, the material of Sections~\ref{sec:ports}, \ref{sec:closing}, \ref{sec:insertion}, \ref{sec:exponent} and~\ref{sec:far}. Both auditors also checked the order of the constants and the way in which the two parts fit together. Appendix~\ref{app:uniform}, on one constant for all energies, was audited separately. The auditors found no gap and asked for small corrections, which have been made. One of these corrections concerned a formula in the proof of (P3) in Lemma~\ref{lem:profile}, which was not true for every choice of an eigenvector if an eigenvalue is multiple. Here we give another proof of (P3), which is taken from the report of the audit and does not use eigenvectors. The AI agent that coordinated the work also read the proof line by line. Another AI agent wrote the present version in one notation and derived each step again; the audits mentioned so far were made on the text on which this version is based. After that a further AI agent audited the whole present version line by line and derived every step again. It found no gap; its corrections, which concern credit and wording, are made here. Another AI agent, which was given only the statement and the open literature, wrote an independent proof. Its power of $W$ is absolute, but larger than $150$, and its constant may depend on the energy. It is in the file \nolinkurl{source/hunt-2026-12-29/targets/p308/SECOND-PROOF.md} of the repository named in \cite{P308a}, and it is not used here. No human has checked the paper.
+
+\appendix
+
+\section{Uniformity in the energy}\label{app:uniform}
+
+In this appendix we prove Theorem~\ref{thm:uniform} and Corollary~\ref{cor:loc}. The earlier sections do not depend on it. The density $\rho$ satisfies the hypotheses of Theorem~\ref{thm:main}, and $\Z\times\Z_W$ is the strip.
+
+\begin{proof}[Proof of Corollary~\ref{cor:loc}, given Theorem~\ref{thm:uniform}(a)]
+Theorem~1 of \cite{MS22} says: under the assumptions (A)--(C) of Section~\ref{subsec:small-w}, almost surely the spectrum of $H$ is pure point, and for all eigenpairs $(E,\psi)$ of $H$ the upper limit of $|j|^{-1}\log|\psi_j|$ is at most $-\gamma_W(E)$. The assumptions (A)--(C) were checked in Section~\ref{subsec:small-w}. By Theorem~\ref{thm:uniform}(a), $\gamma_W(E)\ge c\,W^{-150}$ for all real $E$.
+\end{proof}
+
+In the same way Theorem~2 of \cite{MS22} gives a statement on dynamical localization: for every compact interval $I$ and every slice $i$, almost surely $\limsup_{|j|\to\infty}|j|^{-1}\log Q_I(j,i)\le-c\,W^{-150}$, where $Q_I$ is the eigenfunction correlator of \cite{MS22}.
+
+\subsection{Reduction}\label{subsec:reduction}
+Part (c) of Theorem~\ref{thm:uniform} is proved in Section~\ref{subsec:largeE}. By (c), the bound in (a) has to be proved only for $|E|\le E_1$. It suffices to find for a given $E_*$ numbers $\delta_0>0$, $W_2$ and $c>0$ such that for $|E-E_*|\le\delta_0$ and $W\ge W_2$
+\begin{itemize}
+\item[] $\gamma_W(E)\ge c\,W^{-150}$ (for (a), for every real $E_*$),\quad respectively
+\item[] $\gamma_W(E)\ge c$ (for (b), for the given $E_*$ with $\dist(E_*,\supp\rho)\ge4$).
+\end{itemize}
+Indeed, for each of the finitely many widths $3\le W<W_2$ the function $\gamma_W$ is positive by Section~\ref{subsec:small-w}, and it is continuous on $\R$. So it has a positive minimum on $[E_*-\delta_0,E_*+\delta_0]$. And the interval $[-E_1,E_1]$ is covered by finitely many of the intervals $(E_*-\delta_0,E_*+\delta_0)$.
+
+\emph{The continuity of $\gamma_W$.} It is stated in \cite[Section~1.1]{MS22}, where it is attributed to Furstenberg and Kifer. It also follows from the large deviation estimate \cite[Proposition~3.3]{MS22}: \emph{under the assumptions (A)--(C), for every compact interval $I$ and every $\epsilon>0$ there are $C,c>0$ with}
+\[
+\PP\Bigl(\Bigl|\frac1n\log\sv_W(T_n\cdots T_1)-\gamma_W(E)\Bigr|\ge\epsilon\Bigr)\le Ce^{-cn}\qquad\text{\emph{for all $E\in I$ and all $n$.}}
+\]
+Choose $n$ with $Ce^{-cn}<\frac13$. For this $n$ and every realization of the potential, $\sv_W(T_n\cdots T_1)$ is a positive continuous function of $E$. So for $E'\in I$ sufficiently close to $E\in I$ the numbers $\frac1n\log\sv_W(T_n\cdots T_1)$ for $E$ and for $E'$ differ by at most $\epsilon$ with a probability of more than $\frac23$, and hence $|\gamma_W(E)-\gamma_W(E')|\le3\epsilon$.
+
+\subsection{Energies with \texorpdfstring{$\dist(E_*,\supp\rho)<4$}{distance smaller than 4}}\label{subsec:nearE}
+For $\delta\in\R$ let $\rho_\delta(v):=\rho(v+\delta)$. We have $H-(E_*+\delta)=A+(V-\delta)-E_*$, and the numbers $V_x-\delta$ are independent with the density $\rho_\delta$. So \emph{the exponent $\gamma_W(E_*+\delta)$ for the density $\rho$ is the exponent $\gamma_W(E_*)$ for the density $\rho_\delta$}. The proof of Theorem~\ref{thm:near} for $W\ge W_1$ (Sections~\ref{subsec:weak}--\ref{subsec:large}) uses of the density only the following: the moment condition, for the existence of the exponents, which holds for every $\rho_\delta$, and no constant depends on it; the number $\rinf$, which is the same for all $\rho_\delta$; and Proposition~\ref{prop:crossing}. So we have to show:
+\begin{equation}\label{eq:goal}
+\begin{minipage}{0.86\textwidth}
+\emph{There is $\delta_0>0$ such that Proposition~\ref{prop:crossing} holds for the energy $E_*$ and for every density $\rho_\delta$, $|\delta|\le\delta_0$, with the same numbers $W_0,l,C_8$.}
+\end{minipage}
+\end{equation}
+
+The idea is that $L$ is fixed first. For a fixed $L$ the properties of the set $F$ near the reference points are used only on scales $r\ge r_L>0$, where $r_L$ is defined below, and there they are stable if $F$ is changed by a set of small measure.
+
+Let $c_\rho,F,h,\Phi,F_*,\omega,c_\Phi$ be as in Section~\ref{subsec:good} for $\rho$ and $E=E_*$, and take the designs of Proposition~\ref{prop:design} for $F_*$. We may assume that $\omega(r)\ge r$ for $0<r\le1$; otherwise we replace $\omega(r)$ by $\max(\omega(r),r)$. So $\omega>0$. For $L\ge L_0$ let $r_L:=\min_{x\in Q^*}r_x>0$.
+
+\smallskip
+\emph{Step 1 (the sets $F_\delta$).} Let $F_\delta:=\{v\in F:v+\delta\in F\}$. This set is compact, and $\rho_\delta\ge c_\rho$ on $F_\delta$. Let $\alpha(\delta):=|F\setminus F_\delta|$. Since translations are continuous in $L^1(\R)$, $\alpha(\delta)\to0$ as $\delta\to0$. Let $\delta$ be so small that $|F_\delta|>0$, and let $h_\delta,\Phi_\delta$ be the functions of Section~\ref{subsec:cauchy} for the set $F_\delta$ in place of $F$. Then $|h_\delta|<\pi$, $0\le\Phi_\delta\le1$, $\Phi_\delta=0$ outside $F_\delta$, $h_\delta=h_{\Phi_\delta}$, and the boundary values satisfy
+\begin{equation}\label{eq:L2}
+\norm{h_\delta^*-h^*}_{L^2(\R)}\le\pi^2\alpha(\delta)^{1/2} .
+\end{equation}
+Indeed, $h=\pi\tanh(g_F/2)$ and $h_\delta=\pi\tanh(g_{F_\delta}/2)$, and the values of $g_F$ and $g_{F_\delta}$ are in the convex strip $0\le\im g\le\frac\pi2$. In this strip $|\cosh\frac g2|^2=\frac12(\cosh\re g+\cos\im g)\ge\frac12$. So the derivative $1/(2\cosh^2\frac g2)$ of $\tanh\frac g2$ is bounded by $1$. Hence $|h_\delta^*-h^*|\le\pi|g_{F_\delta}^*-g_F^*|$ almost everywhere. The function $g_F-g_{F_\delta}$ is $\frac12$ times the Cauchy integral $\int k(y)\,dy/(y-z)$ of $k:=\one_{F\setminus F_\delta}$. The Fourier transform of the boundary values of this integral is $2\pi\ii$ times the product of $\hat k$ and the indicator function of a half line. So their $L^2$-norm is at most $2\pi\norm k_2$, and $\norm{g^*_{F_\delta}-g^*_F}_2\le\pi\alpha(\delta)^{1/2}$.
+
+\smallskip
+\emph{Step 2 (the cell inequality for $F_\delta$).} For some $L\ge L_0$ and some $\delta$ consider the two conditions
+\begin{equation}\label{eq:stable}
+\begin{aligned}
+|F_\delta\cap[y-r,y+r]|&\ge(1-2\omega(r))\,2r&&\text{for }y\in F_*,\ r_L\le r\le1,\\
+\frac1{2r}\int_{\rc_0-r}^{\rc_0+r}|h_\delta^*(y)-h^*(\rc_0)|\,dy&\le2\omega(r)&&\text{for }r_L\le r\le1,
+\end{aligned}
+\end{equation}
+where $\rc_0=v^\circ_0\in F_*$. Let $\Law_\delta$ and $\rden^\delta_s$ be the laws of Section~\ref{subsec:celllaw} for $F_\delta,h_\delta,\Phi_\delta$ in place of $F,h,\Phi$, \emph{but with the same design $v^\circ,\psi$, the same numbers $\eps,\sigma,s_0,r_x$, the same $\rc_s$ and the same number $c_\Phi$}.
+
+\emph{Claim. There are numbers $\theta_L$ with $\theta_L\to0$ as $L\to\infty$, which depend only on $\nu,C_2,C_3,c_E,c_\Phi$ and $\omega$, and a number $L_0$, such that for $L\ge L_0$ and for every $\delta$ with \eqref{eq:stable} Theorem~\ref{thm:cell} holds for $\Law_\delta$ and $\rden_s^\delta$ in place of $\Law$ and $\rden_s$.}
+
+\emph{Proof of the claim.} The proof of Theorem~\ref{thm:cell} is used without change. The points $v^\circ_x\in F_*$ need not be in $F_\delta$. That they are in $F$ is used only through (F1), \eqref{eq:unif} and the bound $|v^\circ_x-E_*|<4$ (in Section~\ref{subsec:family}, and for $\rc_0$ in Section~\ref{subsec:celllaw} and in part (c) of the proof of Theorem~\ref{thm:cell}). The design is the same as before, so this bound remains true. We list all places where properties of $F,\Phi,h$ are used.
+\begin{itemize}
+\item[(i)] Beginning of the proof of Theorem~\ref{thm:cell}: under $\Law_\delta$ the $v_x$, $x\in Q^*$, have a joint density and values in $F_\delta\subset(E_*-4,E_*+4)$.
+\item[(ii)] Section~\ref{subsec:setting}, Proposition~\ref{prop:prop} and part (b) of the proof of Theorem~\ref{thm:cell}: $|F\cap I_x|\ge r_x$ for $x\in U^*\setminus\Nb$. For $F_\delta$ this follows from \eqref{eq:stable} with $y=v^\circ_x$ and $r=r_x$, if $2\omega(r_x)\le\frac12$. Nothing else is used of the sets $F\cap I_x$.
+\item[(iii)] The bound \eqref{eq:poisson}: let $\dv_\delta:=|h_\delta^*-h^*(\rc_0)|$ on $\R$. As $h_\delta-h^*(\rc_0)$ is the Poisson integral of its boundary values, $|h_\delta(z)-h^*(\rc_0)|\le\dv_\delta(z)$ for $\im z>0$, where $\dv_\delta(z)$ is the Poisson integral of $\dv_\delta$. Moreover $0\le\dv_\delta\le2\pi$.
+\item[(iv)] Lemma~\ref{lem:avg} for $\dv_\delta$ in place of $\dv$: its proof uses the averages of $\dv$ over the intervals with the centre $\rc_0$ and the radii $2t$, $5s_0\le t\le\eps$, and $10s_0$. For $L\ge L_0$ these radii are in $[r_L,1]$, because $r_L=L^{-\Delta}e^{2\nu}\eps^2\le10s_0$ and $2\eps\le1$. Smaller radii occur only in the maximal function $\mathfrak M$, which is controlled in $L^2$ by the average over the radius $10s_0$. So by \eqref{eq:stable} the lemma holds for $\dv_\delta$ with $2\omega$ in place of $\omega$.
+\item[(v)] The bound $|\cS(\eta)|\ge s_0$ in Section~\ref{subsec:celllaw}: here (F1) is used for the points $v^\circ_x$, $x\in\Nb$, and for the radius $Cs_0$, where $r_L\le Cs_0\le1$; and the inequality $\cN_s\ge c_\Phi-\pi^{-1}\dv(\rc_s+\ii\sigma)$ is used. By \eqref{eq:stable}, and since $\im h^*(\rc_0)\ge\pi c_\Phi$, both hold for $F_\delta$, for $\cN_s^\delta:=\pi^{-1}\im h_\delta(\rc_s+\ii\sigma)$ and for $\dv_\delta$, with $2\omega$ in place of $\omega$.
+\item[(vi)] The bound in \eqref{eq:mus}: since $|h_\delta|\le\pi$, and since $\cN_s^\delta\ge\frac12c_\Phi$ for all $s$ that occur under $\Law_\delta$, the number $H_\mu=4\pi/c_\Phi$ does not depend on $\delta$.
+\item[(vii)] Lemma~\ref{lem:dep} does not contain $F$, and the parts (a)--(d) of the proof of Theorem~\ref{thm:cell} use only (i)--(vi).
+\end{itemize}
+This proves the claim.
+
+\smallskip
+\emph{Step 3 (the good cells).} Now we fix $L\ge L_0$ such that $\theta_L\le\frac1{64}$ for the numbers of Step~2, and we fix the design of size $L$. \emph{After this choice} there is $\delta_1\in(0,1]$ such that \eqref{eq:stable} holds for all $|\delta|\le\delta_1$. Indeed, for $r_L\le r\le1$
+\begin{gather*}
+|F_\delta\cap[y-r,y+r]|\ge|F\cap[y-r,y+r]|-\alpha(\delta)\ge(1-\omega(r))\,2r-\alpha(\delta),\\
+\frac1{2r}\int_{\rc_0-r}^{\rc_0+r}|h_\delta^*-h^*(\rc_0)|\,dy\le\omega(r)+(2r)^{-1/2}\norm{h_\delta^*-h^*}_2\le\omega(r)+(2r_L)^{-1/2}\pi^2\alpha(\delta)^{1/2} ,
+\end{gather*}
+and since $\omega$ is non-decreasing, it suffices that $\alpha(\delta)\le2r_L\,\omega(r_L)$ and $(2r_L)^{-1/2}\pi^2\alpha(\delta)^{1/2}\le\omega(r_L)$. (Then also $|F_\delta|>0$, by the first line of \eqref{eq:stable}, because $2\omega(r_L)\le\frac12$ by (ii).) So the property (C2) of Section~\ref{subsec:good} holds for $\Law_\delta,\rden_s^\delta$ and $|\delta|\le\delta_1$, with the same $H_\mu$. By (ii) and (v) the density $\dens_\delta$ of $\Law_\delta$ is bounded by the same number $C(L)$ as in Section~\ref{subsec:celllaw}. It vanishes if $v_x\notin F_\delta$ for some $x\in Q^*$. For all $s$ that occur under $\Law_\delta$ we have $\cN_s^\delta\ge\frac12c_\Phi$, and so $\rden_s^\delta\le\frac2{\pi c_\Phi\sigma}\one_{F_\delta}$. As $\rho_\delta\ge c_\rho$ on $F_\delta$, the property (C1) holds for $\rho_\delta,\Law_\delta,\rden_s^\delta$ with the number $\pw\in(0,\frac12]$ of \eqref{eq:mix}, which does not depend on $\delta$.
+
+\smallskip
+\emph{Step 4 (the constants $l$ and $\Kap_0$).} Let $V^\delta$ be a potential with the density $\rho_\delta$, realized as in Section~\ref{subsec:mixture} with $\Law_\delta$, $\rden_s^\delta$ and $\pw$. The bound for the probability that \eqref{eq:net} fails contains only $l,\bL,\pw$. So $l$ can be chosen independent of $\delta$. We show that $\Kap_0$ can be chosen independent of $\delta$ too: $\PP(\Kap(z)>\Kap_0)\le\eps_1$ for all $|\delta|\le\delta_1$ and for all $W,N,z$ as in Corollary~\ref{cor:observe}.
+
+Consider one of the finitely many patterns, that is, a position of the box $z+B_{3l}$ relative to the candidate tiles and to the slices $0$ and $N$, and one value of the coins of the tiles that meet the box, such that \eqref{eq:net} holds. Let $\tilde B$ be the union of the box and of the tiles that meet it, let $O_1$ be the set of the roots of the used tiles among them, and let
+\[
+\Xi:=\bigl((s_o)_{o\in O_1},\,(V^\delta_x)_{x\in\tilde B\setminus O_1}\bigr).
+\]
+Given the coins, $\Xi$ has a density with respect to the Lebesgue measure on $[-s_0,s_0]^{O_1}\times\R^{\tilde B\setminus O_1}$ that is bounded by a constant which does not depend on $\delta$. Indeed, a used tile contributes $\dens_\delta\le C(L)$ for the set $o+Q^*$ and for $s_o$; an active tile that is not used contributes $\int\rden_s^\delta\,\dens_\delta\,ds\le\pw^{-1}\prod\rho_\delta$ for the set $o+Q$, by (C1); an inactive tile contributes at most $(1-\pw)^{-1}\prod\rho_\delta$ for the set $o+Q$; and the other sites contribute $\rho_\delta\le\rinf$. For the same reason $\PP(|V^\delta_x|>R\text{ for some }x\in\tilde B\setminus O_1)$ tends to $0$ as $R\to\infty$, uniformly in $|\delta|\le1$: the potentials in the sets $o+Q^*$ of used tiles are in the bounded set $F$, and for the other sites the probability is at most $\pw^{-1}\PP(|V_x|>R-1)$.
+
+We write $\Kap(\xi)$ for the value of $\Kap(z)$ at $\Xi=\xi=((s_o),(v_x))$. By \eqref{eq:kap} this function of $\xi$ does not contain $\delta$: the energy is $E_*$, and $v_o=\rc_{s_o}$ with the same function $s\mapsto\rc_s$. The set $\{\xi:\Kap(\xi)\le K'\}$ is closed for every $K'$, because for every fixed $u$ both sides of \eqref{eq:kap} are continuous in $\xi$. By Lemma~\ref{lem:observe} and the note at the end of its proof, $\Kap(\xi)<\infty$ for every value of the $s_o$ and for Lebesgue-almost every value of the $v_x$. So for every $R$ the set of all $\xi\in[-s_0,s_0]^{O_1}\times[-R,R]^{\tilde B\setminus O_1}$ with $\Kap(\xi)>K'$ does not depend on $\delta$, has a finite Lebesgue measure, and decreases to a null set as $K'\to\infty$. So its measure tends to $0$. We choose first $R$ and then $\Kap_0$.
+
+\smallskip
+\emph{Step 5 (end).} All other constants in Section~\ref{sec:insertion} depend only on $L,\sigma,\pw,H_\mu,l,\Kap_0$, and these numbers do not depend on $\delta$. So \eqref{eq:goal} holds with $\delta_0:=\delta_1$. As in Section~\ref{subsec:large} we get $\gamma_W(E_*+\delta)\ge\log W/(N+1)\ge c\,W^{-150}$ for $|\delta|\le\delta_0$ and $W\ge W_1$, where $c$ and $W_1$ do not depend on $\delta$. By Section~\ref{subsec:reduction} this proves (a) near the energies with $\dist(E_*,\supp\rho)<4$.
+
+\subsection{Energies with \texorpdfstring{$\dist(E_*,\supp\rho)\ge4$}{distance at least 4}}\label{subsec:farE}
+If $\dist(E_*,\supp\rho)>4$, then (b) also follows from Theorem~\ref{thm:far}, because then $\zeta$ is a continuous function of the energy near $E_*$. The case of equality is not covered by Theorem~\ref{thm:far}, which says nothing on the side where the distance is smaller than $4$. The following proof treats both cases.
+
+\emph{Source.} Step~3 below is, in a simple form, the finite-volume criterion of Aizenman, Schenker, Friedrich and Hundertmark \cite[Theorem~1.1]{ASFH01}; its hypothesis is \eqref{eq:finite}. In Step~2 this hypothesis is verified near $E_*$ by the continuity of finite-volume moments, as at the end of the proof of \cite[Theorem~4.1]{ASFH01}. The initial estimate in Step~1 is the path expansion of Section~\ref{sec:far}. We give the proofs.
+
+Let $\zeta:=\int4|v-E_*|^{-1}\rho(v)\,dv$. As in Theorem~\ref{thm:far}, $0<\zeta<1$. For a finite set $\La'\subset\Z\times\Z_W$ let $G_{\La'}(x,y;E)$ be the entries of $(H_{\La'}-E)^{-1}$. For every $E$ this inverse exists almost surely. In the proof of Lemma~\ref{lem:weak} all potentials except $V_x,V_y$ are fixed. So
+\begin{equation}\label{eq:half}
+\EE\bigl[|G_{\La'}(x,y;E)|^{1/2}\,\big|\,V_b,\ b\ne x,y\bigr]\le\int_0^\infty\min\Bigl(1,\frac{8\rinf}{\tau^2}\Bigr)d\tau=2(8\rinf)^{1/2}=:C_9 .
+\end{equation}
+
+\smallskip
+\emph{Step 1 (planar boxes at the energy $E_*$).} Let $\ell\ge1$, $B_\ell=\{x\in\Z^2:|x|_\infty\le\ell\}$, $0\in B\subset B_\ell$, $u\in B$ and $|u|_\infty=\ell$. \emph{Then $\EE|G_B(0,u;E_*)|\le\kappa_\ell:=(\ell+1)\zeta^{\ell+1}/(1-\zeta)^2$.} As in the proof of Theorem~\ref{thm:far}, $|G_B(0,u;E_*)|$ is at most the sum of $\prod_i|V_{x_i}-E_*|^{-1}$ over the lattice paths in $B$ from $0$ to $u$. One coordinate of $u$ has the absolute value $\ell$; we call it the long coordinate. The expectation of the product for one path with $k$ steps is at most $4^{-k-1}\zeta^R$, where $R$ is the number of the different values of the long coordinate on the path, and $R\ge\ell+1$. The long coordinate of the simple random walk on $\Z^2$ is the lazy walk of Section~\ref{sec:far}. So the expectation is at most $\frac14\sum_{m\ge\ell+1}2m\zeta^m\le\kappa_\ell$.
+
+\smallskip
+\emph{Step 2 (nearby energies).} For a fixed $\ell$ there are finitely many pairs $(B,u)$. For each of them the expectation of $|G_B(0,u;E)|^{1/2}$ is a continuous function of the energy $E$ at $E=E_*$. Indeed, almost surely $E_*$ is not an eigenvalue of $H_B$, and so $G_B(0,u;E)\to G_B(0,u;E_*)$ as $E\to E_*$. By Lemma~\ref{lem:weak} the moments $\EE|G_B(0,u;E)|^{3/4}$ are bounded uniformly in $E$, and so the variables $|G_B(0,u;E)|^{1/2}$ are uniformly integrable. At $E_*$ the value is at most $\kappa_\ell^{1/2}$. So we can choose first $\ell$ and then $\delta_0>0$ such that
+\begin{equation}\label{eq:finite}
+C_9\cdot4(2\ell+1)\cdot4(2\ell+3)\;\EE|G_B(0,u;E)|^{1/2}\le\frac12\qquad\text{for all these }(B,u)\text{ and all }|E-E_*|\le\delta_0 .
+\end{equation}
+
+\smallskip
+\emph{Step 3 (recursion).} Let $W\ge W_2:=2\ell+5$ and $|E-E_*|\le\delta_0$. We omit $E$ in the notation. The boxes $x+B_{\ell+1}$, $x\in\Z\times\Z_W$, are injective images of planar boxes, and the bonds of $\Z\times\Z_W$ between two points of $x+B_{\ell+1}$ are the planar ones. For $n\ge0$ let
+\begin{equation}\label{eq:gn}
+g(n):=\sup\,\EE|G_{\La'}(x,y)|^{1/2},
+\end{equation}
+where the supremum is over all finite $\La'\subset\Z\times\Z_W$ and all $x,y\in\La'$ whose first coordinates differ by at least $n$. By \eqref{eq:half} $g(n)\le C_9$. \emph{We claim that $g(n)\le\frac12g(n-\ell-2)$ for $n\ge\ell+2$.}
+
+Let $\La',x,y$ be given, $B:=\La'\cap(x+B_\ell)$ and $B^+:=\La'\cap(x+B_{\ell+1})$. Then $y\notin B^+$. The resolvent identity, first for the bonds between $B$ and $\La'\setminus B$, then for the bonds between $B^+$ and $\La'\setminus B^+$, gives
+\begin{equation}\label{eq:twice}
+G_{\La'}(x,y)=-\sum_{(u,u')}G_B(x,u)\,G_{\La'}(u',y)=\sum_{(u,u')}\sum_{(v,v')}G_B(x,u)\,G_{\La'}(u',v)\,G_{\La'\setminus B^+}(v',y),
+\end{equation}
+where $(u,u')$ are the bonds with $u\in B$, $u'\in\La'\setminus B$, and $(v,v')$ are the bonds with $v\in B^+$, $v'\in\La'\setminus B^+$. Here $|u-x|_\infty=\ell$, and $u'$ and $v$ are in $B^+\setminus B$. There are at most $4(2\ell+1)$ bonds $(u,u')$ and at most $4(2\ell+3)$ bonds $(v,v')$. The first factor depends only on the potentials in $B$, and the third one only on those in $\La'\setminus B^+$. So these two factors are independent of each other and do not contain $V_{u'},V_v$. As $|\sum a_i|^{1/2}\le\sum|a_i|^{1/2}$, we can take first the conditional expectation of the middle factor, by \eqref{eq:half}, and we get
+\[
+\EE|G_{\La'}(x,y)|^{1/2}\le C_9\sum_{(u,u')}\sum_{(v,v')}\EE|G_B(x,u)|^{1/2}\;\EE|G_{\La'\setminus B^+}(v',y)|^{1/2}\le\tfrac12\,g(n-\ell-2)
+\]
+by \eqref{eq:finite}, because the first coordinates of $v'$ and $x$ differ by at most $\ell+2$. This proves the claim. Hence $g(n)\le C_9\,2^{-\lfloor n/(\ell+2)\rfloor}$.
+
+\smallskip
+\emph{Step 4 (end).} Let $G(1,n)$ be the block of $G_{\{1,\dots,n\}\times\Z_W}$ between the slices $1$ and $n$. We have $\norm{G(1,n)}^{1/2}\le\sum_{x,y}|G(x,y)|^{1/2}$, where the sum is over the sites $x$ of the slice $1$ and $y$ of the slice $n$. So $\EE\norm{G(1,n)}^{1/2}\le W^2C_9\,2^{-\lfloor(n-1)/(\ell+2)\rfloor}$. By \eqref{eq:sing} and by Jensen's inequality
+\[
+\EE\log\sv_W(T_n\cdots T_1)\ge-2\,\EE\log\norm{G(1,n)}^{1/2}\ge-2\log\EE\norm{G(1,n)}^{1/2} .
+\]
+We divide by $n$ and let $n\to\infty$. This gives $\gamma_W(E)\ge2\log2/(\ell+2)$ for all $|E-E_*|\le\delta_0$ and $W\ge W_2$. With Section~\ref{subsec:reduction} this proves (b), and also (a) near these energies.
+
+\smallskip
+\emph{Remark.} One can prove (b) without \cite{MS22}. For a fixed width $3\le W<W_2$ we replace the boxes $x+B_\ell$, $x+B_{\ell+1}$ by the slabs $\{z:|z_1-x_1|\le\ell\}$, $\{z:|z_1-x_1|\le\ell+1\}$. Then there are at most $2W$ bonds $(u,u')$ and at most $2W$ bonds $(v,v')$, and no condition on $W$ is needed. Step~1 holds with the first coordinate as the long coordinate, and Steps~2--4 are the same, where now $\ell$ and $\delta_0$ depend on $W$.
+
+\subsection{Large energies}\label{subsec:largeE}
+\emph{Source.} This is \cite[Theorem~1.1]{ASFH01} for a region that consists of a single site. The number $48=4\cdot12$ below is the one which this theorem gives; the Corollary after it, as printed in the version that we have read, has the factor $2d(2d-1)=12$, and we do not use it. The proof is given.
+
+Let $e(E):=\int|v-E|^{-1/2}\rho(v)\,dv$. \emph{We have $e(E)\to0$ as $|E|\to\infty$.} Indeed, for $0<\eta<R$
+\[
+e(E)\le4\rinf\,\eta^{1/2}+\eta^{-1/2}\,\PP(|V_0-E|\le R)+R^{-1/2} .
+\]
+We choose first $R$ large and $\eta$ small, and then $|E|$ large. Let $q(E):=48\,C_9\,e(E)$. \emph{We claim: if $q(E)<1$, then $\gamma_W(E)\ge\log(1/q(E))$ for all $W\ge3$.} This proves (c).
+
+Fix such an $E$, let $W\ge3$, and let $g(n)$ be defined by \eqref{eq:gn} for this $E$. By \eqref{eq:half} $g(n)\le C_9$. \emph{For $n\ge2$ we have $g(n)\le q(E)\,g(n-2)$.} Let $\La',x,y$ be given, let $\mathsf N(x)$ be the set of the neighbours of $x$ in $\La'$, and $B^+:=\{x\}\cup\mathsf N(x)$. Then $y\notin B^+$. The resolvent identity, first for the bonds between $x$ and $\mathsf N(x)$, then for the bonds between $B^+$ and $\La'\setminus B^+$, gives
+\[
+G_{\La'}(x,y)=\sum_{u'\in\mathsf N(x)}\sum_{(v,v')}(V_x-E)^{-1}\,G_{\La'}(u',v)\,G_{\La'\setminus B^+}(v',y),
+\]
+where $(v,v')$ are the bonds with $v\in B^+$ and $v'\in\La'\setminus B^+$. All neighbours of $x$ in $\La'$ are in $B^+$, so $v\in\mathsf N(x)$. There are at most $4$ points $u'$ and at most $4\cdot3=12$ bonds $(v,v')$. The first and the third factor are independent of each other and do not contain $V_{u'},V_v$. With \eqref{eq:half} for the middle factor
+\[
+\EE|G_{\La'}(x,y)|^{1/2}\le48\,C_9\,e(E)\,g(n-2)=q(E)\,g(n-2),
+\]
+because the first coordinates of $v'$ and $x$ differ by at most $2$. Hence $g(n)\le C_9\,q(E)^{\lfloor n/2\rfloor}$, and as in Step~4 of Section~\ref{subsec:farE} $\gamma_W(E)\ge\log(1/q(E))$. This completes the proof of Theorem~\ref{thm:uniform}.\qed
+
+\begin{thebibliography}{99}
+
+\bibitem[ASFH01]{ASFH01} M.~Aizenman, J.~H.~Schenker, R.~M.~Friedrich and D.~Hundertmark, \emph{Finite-volume fractional-moment criteria for Anderson localization}, Comm. Math. Phys. \textbf{224} (2001), no.~1, 219--253; arXiv:math-ph/9910022v3, 6~April 2000. We use the numbering of the arXiv version.
+
+\bibitem[BGV15]{BGV15} I.~Binder, M.~Goldstein and M.~Voda, \emph{On fluctuations and localization length for the Anderson model on a strip}, J. Spectr. Theory \textbf{5} (2015), no.~1, 193--225; arXiv:1310.0514v2, 4~May 2014. We use the numbering of the arXiv version.
+
+\bibitem[BGV17]{BGV17} I.~Binder, M.~Goldstein and M.~Voda, \emph{On the sum of the non-negative Lyapunov exponents for some cocycles related to the Anderson model}, Ergodic Theory Dynam. Systems \textbf{37} (2017), no.~2, 369--388; arXiv:1408.0538v1, 3~August 2014.
+
+\bibitem[Bo13]{Bo13} J.~Bourgain, \emph{A lower bound for the Lyapounov exponents of the random Schr\"odinger operator on a strip}, J. Stat. Phys. \textbf{153} (2013), no.~1, 1--9; arXiv:1305.0176v1, 1~May 2013. We use the numbering of the arXiv version.
+
+\bibitem[Bo17]{Bo17} J.~Bourgain, \emph{On random walks in large compact Lie groups}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Math. \textbf{2169}, Springer, 2017, 55--63; arXiv:1501.01597v2, 15~May 2015.
+
+\bibitem[Dr25]{Dr25} R.~Drogin, \emph{Localization of one-dimensional random band matrices}, arXiv:2508.05802v2, 27~August 2025. Preprint.
+
+\bibitem[Dr26]{Dr26} R.~Drogin, \emph{Quantitative Furstenberg theory for large random matrices}, arXiv:2608.22543v1, 23~August 2026. Preprint.
+
+\bibitem[G95]{G95} I.~Ya.~Goldsheid, \emph{Zariski closure of subgroups of the symplectic group and Lyapunov exponents of the Schr\"odinger operator on the strip}, Comm. Math. Phys. \textbf{174} (1995), no.~2, 347--365. Quoted from \cite{MS22}.
+
+\bibitem[GM89]{GM89} I.~Ya.~Goldsheid and G.~A.~Margulis, \emph{Lyapunov indices of a product of random matrices}, Russian Math. Surveys \textbf{44} (1989), no.~5, 11--71. Quoted from \cite{MS22}.
+
+\bibitem[MS22]{MS22} D.~Macera and S.~Sodin, \emph{Anderson localisation for quasi-one-dimensional random operators}, Ann. Henri Poincar\'e \textbf{23} (2022), no.~12, 4227--4247; arXiv:2110.00097v2, 17~April 2022. We use the numbering of the arXiv version.
+
+\bibitem[OAI26]{OAI26} OpenAI, \emph{Pure-point spectrum for the two-dimensional Anderson model at every positive disorder}, manuscript of 23~September 2026, \url{https://github.com/openai/math}, family 261. Not refereed; written by an AI model.
+
+\bibitem[P308a]{P308a} \emph{Polynomial lower bounds for the smallest non-negative Lyapunov exponent of the Anderson model on a periodic strip}, curated by P.~Ivanisvili, 30~December 2026; file \nolinkurl{papers/p308-anderson-strip-lyapunov-exponents.pdf} in the repository \url{https://github.com/paatai/bourgain-problems}. Generated with an AI system, not refereed.
+
+\bibitem[SB04]{SB04} H.~Schulz-Baldes, \emph{Perturbation theory for Lyapunov exponents of an Anderson model on a strip}, Geom. Funct. Anal. \textbf{14} (2004), no.~5, 1089--1117; arXiv:math-ph/0405018v1.
+
+\bibitem[Sch09]{Sch09} J.~Schenker, \emph{Eigenvector localization for random band matrices with power law band width}, Comm. Math. Phys. \textbf{290} (2009), 1065--1097; arXiv:0809.4405v2, 7~January 2009.
+
+\end{thebibliography}
+
+\end{document}
