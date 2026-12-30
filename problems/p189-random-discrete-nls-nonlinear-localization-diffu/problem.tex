@@ -77,15 +77,35 @@ Pointer in the status table: Liu-Wang arXiv:2201.00173; Shi-Wang arXiv:2405.1751
 \item Localized stationary solutions, before Bourgain-Wang: C.~Albanese, J.~Fr\"ohlich, "Periodic solutions of some infinite-dimensional Hamiltonian systems associated with non-linear partial difference equations. I", Comm. Math. Phys. 116 (1988), 475--502, Theorem~NL2 (proof in part~II, with T.~Spencer, Comm. Math. Phys. 119 (1988), 677--699). For Gaussian $V$, every dimension and every strength of the cubic term, the stationary equation has infinitely many normalized solutions for almost every $V$, and their eigenvalues are dense in $\{|E|>E_1\}$.
 \item Liu-Wang arXiv:2201.00173 (nonlinear Anderson localized states at arbitrary disorder; "a KAM-type persistence result").
 \item Shi-Wang arXiv:2405.17513 (localized states, quasi-periodic NLS on Z$^{d}$).
-\item Cong-Shi arXiv:2008.10171 (power-law diffusion bound, P199).
+\item Corrected on 30~December 2026: the sheet cited Cong-Shi arXiv:2008.10171 for a power-law bound of the diffusion (P199). The authors withdrew this preprint on 6~March 2023; by their comment the derivative estimates on page~19 cannot be obtained without a prior estimate.
 \item\sloppy Added on 29~December 2026, claimed: L.~Mi, Y.~Sun, P.~Wang, J.~Zhao, "Super power-law long time dynamical localization for nonlinear disordered Schr\"odinger equation", arXiv:2612.26818v1 (16~December 2026, unrefereed, AI-assisted, no formal proof), Theorem~1.1. In dimension one, for the cubic equation with small hopping $\varepsilon_1$ and small nonlinearity $\varepsilon_2$ and with $V$ independent and uniform on $[0,1]$: with probability close to $1$, simultaneously for all data with $\sum(1+j^2)|q_j(0)|^2\le1$, the sum $\sum(1+j^2)|q_j(t)|^2$ stays below a constant times its initial value for $|t|\le\exp(c|\ln\varepsilon|^2/\ln|\ln\varepsilon|)$, $\varepsilon=\varepsilon_1+\varepsilon_2$. This time is longer than every power of $1/\varepsilon$, but finite.
-\item Whether typical localized initial data stay localized for all time, or diffuse, is open. None of the results above gives localization of general data for all times or a diffusion rate for (3.15).
+\item Whether typical localized initial data stay localized for all time, or diffuse, is open. None of the results above gives localization of general data for all times or a diffusion rate for (3.15). For lower bounds of the maximum and for long finite times see ``Our progress''.
 \end{itemize}
 \paragraph{Most recent source confirming openness}
 De~Roeck, Giacomin, Hannani and Huveneers (2026), Introduction, on the second moment $q_2(t)$ of the packet: "obtaining interesting bounds on $q_2(t)$ remains probably out of reach with current methods." Before that: Shi-Wang arXiv:2405.17513 (2024). They construct "large sets of Anderson localized states" only, not all-time localization of general data.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress, 29~December 2026 (passed a hostile audit).}
+
+In dimension one the maximum of a solution does not decay as fast as any power of \(t\), and for small nonlinearity and fixed hopping a packet stays localized for times longer than every power of \(1/|\lambda|\). Localization for all times, and a bound for the diffusion, stay open.
+
+\emph{Setting.} \(i\,\partial_tu=\varepsilon\Delta u+Vu+\lambda|u|^{2p}u\) on \(\Z\), with an integer \(p\ge1\), real \(\lambda\), and fixed \(\varepsilon\ne0\) of any size. This is (3.15) with \(D=1\); the coefficient \(\delta\) is called \(\lambda\) here. The \(V_x\) are independent with a common bounded density of compact support. Let \(M(t)=\max_x|u(x,t)|^2\).
+
+\emph{Theorem 1.} For almost every \(V\), all \(p\) and \(\lambda\), and every \(u(0)\in\ell^2(\Z)\), \(u(0)\ne0\), there is \(t^*<\infty\) with
+\[M(t)\ge\exp\bigl(-C(\log t)^{3/4}\bigr)\qquad(t\ge t^*),\]
+where \(C\) depends only on \(p\), \(\varepsilon\) and the density. So \(M(t)\ge t^{-\gamma}\) for every \(\gamma>0\) and all large \(t\), and the participation number \((\sum|u|^2)^2/\sum|u|^4\) grows more slowly than every power of \(t\).
+
+\emph{Theorem 2.} There are \(c,C,s_0>0\), depending on \(p\), \(\varepsilon\) and the density, such that for all \(X\ge0\), \(\nu_0>0\) and \(0<s:=|\lambda|^{1/p}\nu_0\le s_0\) the following holds with probability at least \(1-\exp(-c(\log\frac1s)^{2/3})\): every solution with \(\sum_x|u(x,0)|^2\le\nu_0\) satisfies
+\[\sum_{|x|>X+W}|u(x,t)|^2\le\sum_{|x|>X}|u(x,0)|^2+s^{p-1/2}\nu_0,\qquad W=C\bigl(\log\tfrac1s\bigr)^{5/3},\qquad |t|\le\exp\bigl(c(\log\tfrac1s)^{4/3}\bigr).\]
+This is a version of question (1.4) of Bourgain and Wang for small \(\lambda\) and long finite times.
+
+\emph{Main step.} The small denominators are integer combinations \(\sum k_iE_i\) of the eigenvalues of the Anderson operator in a box of length \(n\). With probability at least \(1-C\,n^2\kappa^{1/(16m)}\) all combinations with \(0<\sum|k_i|\le m\) satisfy \(|\sum k_iE_i|>\kappa\), if \(n\ge Cm^3\) and \(\log\frac1\kappa\ge C(m^3+m\log n)\). Aizenman--Warzel and Fishman--Krivolapov--Soffer had asked for estimates of this kind because of the equation above.
+
+\emph{Relation to known results.} For the chain with a quartic coupling in place of linear hopping (see ``Previous results'') Theorem~1 is due to De~Roeck, Giacomin, Hannani and Huveneers, and the plan of the proof is theirs. Localization for long finite times was known when the hopping tends to \(0\) together with \(\lambda\). For large data conservation of energy keeps \(M(t)\) away from \(0\) for all times (Kopidakis, Komineas, Flach, Aubry).
+
+\emph{What stays open.} Whether \(u(t)\) stays localized for all times; whether \(M(t)\) stays away from \(0\) for small data; bounds for the growth of \(\sum x^2|u(x,t)|^2\) for all times; dimensions \(D\ge2\).
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof and the report of the auditor are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p189} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
