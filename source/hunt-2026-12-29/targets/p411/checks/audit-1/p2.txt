@@ -1,0 +1,11 @@
+Thouless/L=log lam on Sigma_q:  [np.float64(-0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+Im w = pi(1-N): 3.26405569239796e-14
+closed form vs quadrature: 2.220446049250313e-16
+G=v2+mu v+c': 4.577566798522237e-16  Pi identity: 6.4047456679787536e-15  boundary values of G: 2.0872266680842664e-14  jump v^2: 8.881784197001252e-16  jump v2^2: 2.384847605964897e-16
+rad 0.3 contour integral of V: 2.943075387978825e-17  Cauchy formula defect: 1.8767912276947502e-16   same for v^2 without subtraction: 1.8918044842017227e-16
+rad 0.8 contour integral of V: 6.550880341146756e-17  Cauchy formula defect: 2.046368342495052e-16   same for v^2 without subtraction: 1.9808634800128856e-16
+rad 1.5 contour integral of V: 2.2998505102521085e-16  Cauchy formula defect: 2.4303092439181226e-16   same for v^2 without subtraction: 0.004091912437686145
+
+real	1m12.083s
+user	1m14.174s
+sys	0m0.037s

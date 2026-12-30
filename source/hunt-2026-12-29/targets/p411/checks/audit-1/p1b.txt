@@ -1,0 +1,29 @@
+golden random                lam=1.5 #x= 25  max S1*kappa^2=0.00401  max S1=1.17  max S1*kappa=0.0616  max|centre|=0  resid=6e-80  |E-E_q|<=2e-15
+CENTRE OUTSIDE BOX 0.05 -183
+CENTRE OUTSIDE BOX 0.3590163934426229 -184
+CENTRE OUTSIDE BOX 1.2860655737704918 -187
+CENTRE OUTSIDE BOX -1.8040983606557377 -177
+golden near-resonant         lam=1.5 #x= 55  max S1*kappa^2=0.000992  max S1=6.06  max S1*kappa=0.0307  max|centre|=0  resid=7e-80  |E-E_q|<=4e-15
+golden random                lam=2.0 #x= 25  max S1*kappa^2=0.00557  max S1=1.2  max S1*kappa=0.0704  max|centre|=0  resid=5e-80  |E-E_q|<=4e-15
+CENTRE OUTSIDE BOX 0.05 -183
+CENTRE OUTSIDE BOX 0.3590163934426229 -184
+CENTRE OUTSIDE BOX -0.25901639344262295 -182
+CENTRE OUTSIDE BOX -1.8040983606557377 -177
+CENTRE OUTSIDE BOX 2.5221311475409838 -191
+golden near-resonant         lam=2.0 #x= 55  max S1*kappa^2=0.00102  max S1=27.4  max S1*kappa=0.0315  max|centre|=0  resid=6e-80  |E-E_q|<=6e-15
+golden random                lam=4.0 #x= 25  max S1*kappa^2=0.00532  max S1=2.27  max S1*kappa=0.0725  max|centre|=0  resid=6e-80  |E-E_q|<=4e-15
+CENTRE OUTSIDE BOX -0.25901639344262295 -182
+CENTRE OUTSIDE BOX 0.6680327868852459 -185
+CENTRE OUTSIDE BOX -0.8770491803278688 -180
+CENTRE OUTSIDE BOX -1.8040983606557377 -177
+golden near-resonant         lam=4.0 #x= 55  max S1*kappa^2=0.00641  max S1=41  max S1*kappa=0.0797  max|centre|=0  resid=1e-79  |E-E_q|<=2e-14
+larger a_k random            lam=1.5 #x= 25  max S1*kappa^2=0.00793  max S1=1.44  max S1*kappa=0.0944  max|centre|=2  resid=3e-80  |E-E_q|<=4e-15
+larger a_k near-resonant     lam=1.5 #x= 55  max S1*kappa^2=0.00736  max S1=5.91  max S1*kappa=0.0893  max|centre|=2  resid=5e-80  |E-E_q|<=5e-15
+larger a_k random            lam=2.0 #x= 25  max S1*kappa^2=0.0151  max S1=2.53  max S1*kappa=0.115  max|centre|=0  resid=6e-80  |E-E_q|<=4e-15
+larger a_k near-resonant     lam=2.0 #x= 55  max S1*kappa^2=0.0157  max S1=19.9  max S1*kappa=0.118  max|centre|=0  resid=5e-80  |E-E_q|<=1e-14
+larger a_k random            lam=4.0 #x= 25  max S1*kappa^2=0.0206  max S1=17.6  max S1*kappa=0.143  max|centre|=0  resid=8e-80  |E-E_q|<=8e-15
+larger a_k near-resonant     lam=4.0 #x= 55  max S1*kappa^2=0.0174  max S1=64.2  max S1*kappa=0.131  max|centre|=0  resid=8e-80  |E-E_q|<=2e-14
+
+real	0m43.146s
+user	5m42.037s
+sys	0m2.371s

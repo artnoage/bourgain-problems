@@ -69,23 +69,41 @@ Pointer in the status table: source.
 \paragraph{Evidence}
 \begin{itemize}
 \item Source (Bourgain-Kachkovskiy, two interacting quasiperiodic particles): "a similar question in the quasiperiodic case remains largely open".
-\item No later paper proves localization for small interaction U throughout the single-particle localization regime for analytic quasiperiodic potentials.
+\item No later paper proves localization for small interaction U throughout the single-particle localization regime for analytic quasiperiodic potentials (for the almost Mathieu potential see ``Our progress'').
 \item Added on 22~December 2026: a theorem for specially built potentials (refereed). V.~Chulaevsky, "Uniform decay of unimodal states and non-local Minami estimates for a class of Fermionic Anderson models with deterministic potentials", J. Spectr. Theory 14 (2024), 891--931, doi:10.4171/jst/491, Theorem~2.1. The model is $-\varepsilon\Delta+U+V$ for two fermions on Z with a finite-range interaction $U$ that need not be small. The potential is $v(T^x\omega;\vartheta)$ over a Diophantine rotation $T$, where $v$ is a series of step functions on dyadic intervals with infinitely many free parameters $\vartheta$. For $\varepsilon<\varepsilon_*$ and all $\vartheta$ outside a set of measure $O(\varepsilon^{1/4})$ the spectrum is simple and pure point, with uniformly localized eigenfunctions, for every phase $\omega$. This is the regime of strong disorder. The function $v$ is not continuous, so the analytic potentials of the source are not covered, and neither is the whole single-particle localization regime.
 \end{itemize}
 \paragraph{Most recent source confirming openness}
 none newer than the source found.
 
 \section{Our progress}
-\textbf{Label: a negative partial result for special phases, verified (passed hostile audit and blind reconstruction). The question stays open.}
+\textbf{Label: partial progress. Theorem 1 (localization): 29~December 2026, passed a hostile audit, for which the proof was divided between two auditors. Theorem 2 (special phases): verified (passed hostile audit and blind reconstruction).}
 
-\emph{Setting.} As in the paper, let
-\[H(\theta_1,\theta_2)=\Delta+\lambda\big(v(n_1\omega+\theta_1)+v(n_2\omega+\theta_2)\big)+U(n_1,n_2)\qquad\text{on }\ell^2(\Z^2).\] Let \(v(\theta)=\cos2\pi\theta\), \(\lambda>2\), \(\omega\) Diophantine, \(U=u\,\mathbf 1_{n_1=n_2}\) and \(\theta_2=\theta_1+1/2\), so that the two particles see opposite potentials.
+For the almost Mathieu potential the answer is yes in the whole regime in which one particle is localized. For general analytic potentials the question stays open.
 
-\emph{Theorem.} For \(u=0\) and almost every \(\theta_1\) the system is dynamically localized. This is known (F.~Germinet, S.~Jitomirskaya, Rev. Math. Phys. 13 (2001) 755--765; S.~Jitomirskaya, H.~Kr\"uger, Comm. Math. Phys. 322 (2013) 877--882). There is a countable set \(E_*\), which depends on \(\lambda\) and \(\omega\), such that for every \(u\) outside \(E_*\), hence for arbitrarily small \(u\), for almost every \(\theta_1\) and every \(k\), all moments of order \(p>1\) of the wave packet that starts at \(n_1=n_2=k\) are unbounded in time.
+\emph{Setting.} For \(\lambda>0\) let \(h_\lambda(\theta)\) be the almost Mathieu operator on \(\ell^2(\Z)\),
+\[(h_\lambda(\theta)\varphi)(n)=\varphi(n+1)+\varphi(n-1)+2\lambda\cos2\pi(\theta+n\omega)\,\varphi(n).\]
+For almost all \(\omega\) and \(\theta\) it is localized if \(\lambda>1\), and it has no eigenvalues if \(\lambda\le1\). Let \(\lambda_1,\lambda_2>1\) and
+\[H=h_{\lambda_1}(\theta_1)\otimes1+1\otimes h_{\lambda_2}(\theta_2)+U(n_1,n_2)\qquad\text{on }\ell^2(\Z^2).\]
+For \(\lambda_1=\lambda_2\) this is the model of the paper with \(v(\theta)=2\cos2\pi\theta\). Let \(U(n_1,n_2)=u(n_1-n_2)\), where \(u\) has finite support; more generally, \(U\) may be any bounded function that has at most \((2M+1)^C\) different patterns on the squares of side \(2M+1\), for all \(M\ge1\).
 
-So at these phases, which have measure zero, a small interaction does destroy localization if localization is understood dynamically. The idea of the proof and the sources are on the sheet of problem P412. The theorem on random potentials to which the question refers is about particles in the same potential; the example is about opposite potentials, and it exists for random potentials as well.
+\emph{Theorem 1.} There are numbers \(\varepsilon_0(\omega,\delta)>0\) for almost every \(\omega\) and all \(0<\delta\le1\), which depend on \(\lambda_1\), \(\lambda_2\) and the range of the interaction (or the constant \(C\)), but neither on the phases nor on \(U\) itself, such that the following holds for every pair of phases, every such \(U\), every \(\delta\) and almost every \(\omega\) with \(\sup|U|\le\varepsilon_0(\omega,\delta)\).
+\begin{itemize}
+\item[(a)] If \(\lambda_1=\lambda_2\), the spectrum of \(H\) in \(\{|E|\ge\delta\}\) is pure point, and all eigenfunctions with these energies decay exponentially.
+\item[(b)] If \(\lambda_1\ne\lambda_2\), the same is true at all energies, and \(\varepsilon_0\) does not depend on \(\delta\).
+\end{itemize}
+So for almost every such \(\omega\) the statement also holds for almost every pair of phases. Bourgain and Kachkovskiy prove localization for large \(\lambda\) and interactions that need not be small. Here every \(\lambda>1\) is allowed, and \(U\) is small.
 
-\emph{What stays open.} The question itself: almost every pair of phases; equal phases, the analogue of the random case; potentials without the symmetry \(v(\theta+1/2)=-v(\theta)\); and, even at these special phases, Anderson localization in the spectral sense.
+In (a) a statement on every pair of phases has to exclude energies near \(0\): if \(\theta_2=\theta_1+1/2\) and \(U=u\,\mathbf 1_{n_1=n_2}\), then \(\psi(n_1,n_2)=(-1)^{n_1}\mathbf 1_{n_1=n_2}\) is a bounded solution of \(H\psi=u\psi\) (this example is due to Bourgain and Kachkovskiy for \(u=0\)).
+
+\emph{Method.} The pairs of one-particle energies with sum \(E\) form a line. In the coordinates that are given by the two integrated densities of states this line becomes a curve, and the main new step shows that the curve is not close to a straight segment on a set that is not too small. This replaces the place where a large coupling was needed. The rest is a multi-scale analysis after Bourgain and Kachkovskiy, in a form that works for every positive Lyapunov exponent.
+
+\emph{Theorem 2.} Let \(\lambda_1=\lambda_2>1\), \(\omega\) Diophantine, \(U=u\,\mathbf 1_{n_1=n_2}\) and \(\theta_2=\theta_1+1/2\), so that the two particles see opposite potentials. For \(u=0\) and almost every \(\theta_1\) the system is dynamically localized; this is known (Germinet and Jitomirskaya 2001, Jitomirskaya and Kr\"uger 2013). There is a countable set \(E_*\), which depends on \(\lambda_1\) and \(\omega\), such that for every \(u\) outside \(E_*\), hence for arbitrarily small \(u\), for almost every \(\theta_1\) and every \(k\), all moments of order \(p>1\) of the wave packet that starts at \(n_1=n_2=k\) are unbounded in time.
+
+So at these phases, which have measure zero, a small interaction does destroy localization if localization is understood dynamically. Theorem 1 is about localization in the spectral sense, and it excludes the energies near \(u\). For the idea of the proof and the sources see the sheet of problem P412. Such examples exist for opposite random potentials as well; the theorem to which the question refers is about particles in the same potential.
+
+\emph{What stays open.} General analytic potentials; energies near \(0\) for equal couplings and almost every pair of phases; dynamical localization; every Diophantine frequency; more than two particles.
+
+{\sloppy The proof of Theorem 1 was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof and the reports of the two auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p411} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

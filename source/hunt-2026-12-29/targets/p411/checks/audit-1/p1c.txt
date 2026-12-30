@@ -1,0 +1,12 @@
+golden random q=610          lam=1.2 #x= 20  max S1*kappa^2=0.00271  max S1=1.21  max S1*kappa=0.0442  max|centre|=0  resid=4e-80  |E-E_q|<=3e-15
+golden near-res q=610        lam=1.2 #x= 40  max S1*kappa^2=0.000795  max S1=9.06e+06  max S1*kappa=0.025  max|centre|=180  resid=5e-80  |E-E_q|<=4e-15
+golden random q=610          lam=1.1 #x= 20  max S1*kappa^2=0.0031  max S1=1.24  max S1*kappa=0.044  max|centre|=0  resid=5e-80  |E-E_q|<=2e-15
+golden near-res q=610        lam=1.1 #x= 40  max S1*kappa^2=0.000712  max S1=2.53e+03  max S1*kappa=0.0224  max|centre|=180  resid=5e-38  |E-E_q|<=2e-11
+larger a_k random q=696      lam=1.2 #x= 20  max S1*kappa^2=0.0078  max S1=0.836  max S1*kappa=0.0775  max|centre|=5  resid=4e-80  |E-E_q|<=2e-15
+larger a_k near-res q=696    lam=1.2 #x= 40  max S1*kappa^2=0.00552  max S1=0.926  max S1*kappa=0.0586  max|centre|=4  resid=4e-80  |E-E_q|<=3e-15
+larger a_k random q=696      lam=1.1 #x= 20  max S1*kappa^2=0.00593  max S1=0.685  max S1*kappa=0.0564  max|centre|=5  resid=8e-77  |E-E_q|<=3e-15
+larger a_k near-res q=696    lam=1.1 #x= 40  max S1*kappa^2=0.00443  max S1=0.681  max S1*kappa=0.0471  max|centre|=5  resid=5e-80  |E-E_q|<=4e-15
+
+real	0m41.383s
+user	4m49.005s
+sys	0m1.319s

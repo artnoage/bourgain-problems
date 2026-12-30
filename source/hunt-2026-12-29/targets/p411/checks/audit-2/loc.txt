@@ -1,0 +1,22 @@
+lam=(1.5, 1.5) th=(0.0, 0.0) u=0.00  rate at distance 15: |E|>=0.3: min 0.034 med 0.184 | |E|<0.3: min 0.067 med 0.091 | log(lam_min)=0.405
+lam=(1.5, 1.5) th=(0.0, 0.0) u=0.02  rate at distance 15: |E|>=0.3: min 0.034 med 0.163 | |E|<0.3: min 0.076 med 0.097 | log(lam_min)=0.405
+lam=(1.5, 1.5) th=(0.123, 0.623) u=0.00  rate at distance 15: |E|>=0.3: min 0.417 med 0.464 | |E|<0.3: min 0.089 med 0.475 | log(lam_min)=0.405
+lam=(1.5, 1.5) th=(0.123, 0.623) u=0.02  rate at distance 15: |E|>=0.3: min 0.417 med 0.467 | |E|<0.3: min 0.178 med 0.472 | log(lam_min)=0.405
+lam=(1.5, 1.5) th=(0.31, 0.77) u=0.00  rate at distance 15: |E|>=0.3: min 0.235 med 0.403 | |E|<0.3: min 0.287 med 0.375 | log(lam_min)=0.405
+lam=(1.5, 1.5) th=(0.31, 0.77) u=0.02  rate at distance 15: |E|>=0.3: min 0.190 med 0.401 | |E|<0.3: min 0.248 med 0.409 | log(lam_min)=0.405
+lam=(2.0, 2.0) th=(0.0, 0.0) u=0.00  rate at distance 15: |E|>=0.3: min 0.028 med 0.211 | |E|<0.3: min 0.050 med 0.109 | log(lam_min)=0.693
+lam=(2.0, 2.0) th=(0.0, 0.0) u=0.02  rate at distance 15: |E|>=0.3: min 0.028 med 0.205 | |E|<0.3: min 0.072 med 0.083 | log(lam_min)=0.693
+lam=(2.0, 2.0) th=(0.123, 0.623) u=0.00  rate at distance 15: |E|>=0.3: min 0.670 med 0.728 | |E|<0.3: min 0.147 med 0.702 | log(lam_min)=0.693
+lam=(2.0, 2.0) th=(0.123, 0.623) u=0.02  rate at distance 15: |E|>=0.3: min 0.670 med 0.726 | |E|<0.3: min 0.117 med 0.703 | log(lam_min)=0.693
+lam=(2.0, 2.0) th=(0.31, 0.77) u=0.00  rate at distance 15: |E|>=0.3: min 0.522 med 0.669 | |E|<0.3: min 0.615 med 0.659 | log(lam_min)=0.693
+lam=(2.0, 2.0) th=(0.31, 0.77) u=0.02  rate at distance 15: |E|>=0.3: min 0.516 med 0.667 | |E|<0.3: min 0.599 med 0.691 | log(lam_min)=0.693
+lam=(1.5, 2.0) th=(0.0, 0.0) u=0.00  rate at distance 15: |E|>=0.3: min 0.028 med 0.193 | |E|<0.3: min 0.055 med 0.071 | log(lam_min)=0.405
+lam=(1.5, 2.0) th=(0.0, 0.0) u=0.02  rate at distance 15: |E|>=0.3: min 0.028 med 0.193 | |E|<0.3: min 0.055 med 0.123 | log(lam_min)=0.405
+lam=(1.5, 2.0) th=(0.123, 0.623) u=0.00  rate at distance 15: |E|>=0.3: min 0.415 med 0.491 | |E|<0.3: min 0.479 med 0.492 | log(lam_min)=0.405
+lam=(1.5, 2.0) th=(0.123, 0.623) u=0.02  rate at distance 15: |E|>=0.3: min 0.334 med 0.487 | |E|<0.3: min 0.464 med 0.493 | log(lam_min)=0.405
+lam=(1.5, 2.0) th=(0.31, 0.77) u=0.00  rate at distance 15: |E|>=0.3: min 0.347 med 0.403 | |E|<0.3: min 0.370 med 0.420 | log(lam_min)=0.405
+lam=(1.5, 2.0) th=(0.31, 0.77) u=0.02  rate at distance 15: |E|>=0.3: min 0.298 med 0.410 | |E|<0.3: min 0.231 med 0.387 | log(lam_min)=0.405
+
+real	0m35.854s
+user	2m5.767s
+sys	0m1.382s
