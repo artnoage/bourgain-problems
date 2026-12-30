@@ -3877,7 +3877,7 @@ problems:
   paper: Bourgain, arXiv:1308.4562 (2013)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED (claimed)
-  our_progress: No progress yet.
+  our_progress: 'partial: a complete solution is claimed. Given the Lipschitz theorem of P183, it passed two hostile audits, and two independent agents proved it again from the statement alone; it counts as solved here as soon as P183 has an independent second proof. For 0 < absolute value of λ ≤ λ₀, without any arithmetic condition on λ, and for every energy E₀ in the interior of the spectrum the eigenvalues of H on N sites, rescaled as N(E−E₀), converge to a Poisson process; its intensity is the density of states at E₀, which exists and is positive. AI-generated proof, not refereed, not checked by a human'
   slug: poisson-eigenvalue-statistics-b-all-small-coupli
   pdf: problems/p319-poisson-eigenvalue-statistics-b-all-small-coupli/problem.pdf
   solution: ''
@@ -3910,7 +3910,7 @@ problems:
   paper: Bourgain, arXiv:1308.4905 (2013)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'partial: a complete solution is claimed. Given the Lipschitz theorem of P183, it passed two hostile audits, and two independent agents proved it again from the statement alone; it counts as solved here as soon as P183 has an independent second proof. For 0 < absolute value of λ ≤ λ₀, without any arithmetic condition on λ, for all boxes with N sites and all intervals of length δ < 1/2, band edges included, the probability of two eigenvalues in the interval is at most C(λ) (Nδ + δ^{3/4} log(1/δ))²; this contains the estimate (1.14) of Bourgain with β = 1/2. AI-generated proof, not refereed, not checked by a human'
   slug: minami-type-estimate-1d-b-small-disorder
   pdf: problems/p322-minami-type-estimate-1d-b-small-disorder/problem.pdf
   solution: ''

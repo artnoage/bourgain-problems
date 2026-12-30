@@ -1,0 +1,971 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Eigenvalue statistics of the one-dimensional Anderson-Bernoulli model at small coupling},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{inputtheorem}{Theorem A}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\PP}{\mathrm{P}^1}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\la}{\lambda}
+\newcommand{\La}{\Lambda}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Est}{E_*}
+\newcommand{\Kst}{K_*}
+\newcommand{\slt}{\mathfrak{sl}_2(\R)}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Ad}{Ad}
+\DeclareMathOperator{\ad}{ad}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\arccot}{arccot}
+\DeclareMathOperator{\arccosh}{arccosh}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+
+\title[Eigenvalue statistics of the Anderson--Bernoulli model]{Eigenvalue statistics of the one-dimensional Anderson--Bernoulli model at small coupling}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 47B80; Secondary 47B36, 60G55, 60H25, 82B44}
+\keywords{Anderson--Bernoulli model, Minami estimate, eigenvalue statistics, Poisson process, density of states, Furstenberg measure}
+\begin{document}
+
+\begin{abstract}
+We study the eigenvalues of the one-dimensional Anderson--Bernoulli model on finite boxes: the potential takes the values $\pm\la$, and the signs are fair and independent. There is an absolute constant $\la_0>0$ such that the following holds for every real $\la$ with $0<\abs\la\le\la_0$, without any arithmetic condition. (1)~The probability that a box of $n$ sites has at least two eigenvalues in an interval $I$ is at most $C(n\abs I+\abs I^{3/4}\log\frac1{\abs I})^2$ with $C=C(\la)$, for all $n$ and all intervals $I\subset\R$ with $0<\abs I<\frac12$, the edges of the spectrum included. (2)~For every real $E_0$ the eigenvalues, rescaled by $n$ around $E_0$, converge in law to a Poisson process with intensity $\cN'(E_0)$, where $\cN$ is the integrated density of states, and $\cN'(E_0)>0$ exactly for $\abs{E_0}<2+\abs\la$. In 2013 Bourgain suggested as conjectures an estimate like~(1) and, for energies inside $(-2,2)$, Poisson statistics as in~(2). Our proof depends on a theorem of a companion paper: for these $\la$ the Furstenberg measures have densities that are bounded in $L^4$, and $\cN$ is Lipschitz and continuously differentiable. Given this and the positivity of $\cN'$, the limit in~(2) for $\abs{E_0}<2+\abs\la$ also follows from recent theorems of Hislop and Nakano and of Han. The new step in the proof of~(1) is a distortion inequality for the phases of the solutions. It comes from the fact that the cotangents of the phases are rational Herglotz functions of the energy, and it makes the use of localization unnecessary. We also show, without the companion paper, that the estimate~(1) is false for $\abs\la\ge0.109$, whatever the constant is. For $\abs\la>\frac14$ no estimate of the form suggested by Bourgain holds near the edges of the spectrum, and the Poisson limit fails at some energies there. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The model}\label{subsec:model}
+Let $\la\in\R\setminus\{0\}$ and $v_j=\la V_j$ for $j\in\Z$, where the $V_j$ are independent random variables with $\Prob(V_j=1)=\Prob(V_j=-1)=\frac12$. The one-dimensional \emph{Anderson--Bernoulli model} is the random operator
+\[
+(Hu)_j=u_{j+1}+u_{j-1}+v_ju_j\qquad(j\in\Z)
+\]
+on $\ell^2(\Z)$. A \emph{box} $\Omega$ is a set of $\abs\Omega\ge1$ consecutive integers. Let $H_\Omega$ be the restriction of $H$ to $\Omega$ with zero boundary conditions. This is a real symmetric matrix, and its eigenvalues are simple (Section~\ref{subsec:leftright}). For an interval $I\subset\R$ let $X_\Omega(I)$ be the number of eigenvalues of $H_\Omega$ in $I$. The law of $X_\Omega(I)$ depends only on $\abs\Omega$ and $I$. For $\Omega=\{1,\dots,n\}$ we write $H_n$ and $X_n$. The \emph{integrated density of states} is
+\begin{equation}\label{eq:ids}
+\cN(E)=\lim_{n\to\infty}\frac1n\,\Ex X_n((-\infty,E])\qquad(E\in\R) .
+\end{equation}
+It is well known that this limit exists and that $\cN$ is continuous; see Lemma~\ref{lem:rotation}. For every polynomial $p$ we have $\ang{\delta_j,p(H_n)\delta_j}=\ang{\delta_j,p(H)\delta_j}$ if the distance of $j$ to $\{1,n\}$ is larger than the degree of $p$. So the measures $\frac1n\Ex\,dX_n$ converge weakly to the measure with the distribution function $\Ex\ang{\delta_0,\one_{(-\infty,E]}(H)\delta_0}$. Since $\cN$ is continuous, it is equal to this function, which is the definition of $\cN$ in \cite{P183}. With probability one the spectrum of $H$ is
+\[
+\Sigma=\bigl\{E\in\R:\babs{\abs E-\abs\la}\le2\bigr\}
+\]
+\cite[(2.2)]{BDF19}. For $\abs\la\le2$ this is the interval $[-2-\abs\la,2+\abs\la]$.
+
+\subsection{Two questions of Bourgain}\label{subsec:questions}
+\emph{Two eigenvalues in one interval.} If the $v_j$ are independent with a common density that is bounded by $\varrho$, then $\Prob(X_\Omega(I)\ge2)\le\frac12(\pi\varrho\abs\Omega\abs I)^2$ by a theorem of Minami \cite{Min96}. For site laws that satisfy only a H\"older condition $\Prob(v_0\in J)\le C\abs J^\beta$ for all intervals $J$, Bourgain \cite[Proposition~4]{Bo14c} proved
+\begin{equation}\label{eq:B14}
+\Prob(X_\Omega(I)\ge2)\le C\abs\Omega^2\abs I^2+C\abs\Omega\log^2\Bigl(\abs\Omega+\frac1{\abs I}\Bigr)\abs I^{1+\beta} .
+\end{equation}
+About potentials with two values he writes in \cite[Section~5]{Bo14c}, after a reference to the theorem of \cite{Bo14a} on the density of states $k=\cN'$ for special algebraic $\la$:
+\begin{quote}
+``In particular $k\in L^\infty$ and one could ask if Proposition~4 remains valid in this situation. One could actually conjecture that the analogue of Proposition~4 holds for the A-B model in 1D, at small disorder.''
+\end{quote}
+There the values of the potential are $0$ and $\la$, and their probabilities are not stated. If both are $\frac12$, as in \cite{Bo14b}, then after a shift of the energy by $\la/2$ this is our model with $\la/2$ in place of $\la$. In Proposition~4 the number $\beta$ is the H\"older exponent of the site law. A law with atoms has no such exponent, so we read the conjecture as an estimate of the form \eqref{eq:B14} with some $\beta>0$.
+
+\emph{Poisson statistics.} In \cite{Bo14b} Bourgain considers the model of Section~\ref{subsec:model}. His Proposition~2 says:
+\begin{quote}
+``With $H$ as in Proposition~1, the rescaled eigenvalues of $H_N$
+\[
+\{N(E-E_0)\mathcal X_I(E)\}_{E\in\operatorname{Spec}H_N}
+\]
+where $I=[E_0,E_0+\frac LN]$ and we let first $N\to\infty$, then $L\to\infty$, obey Poisson statistics.''
+\end{quote}
+Here Proposition~1 requires that $\la$ is a small algebraic number with certain properties and that $\abs E<2-\delta_0$ for a fixed $\delta_0>0$. He continues:
+\begin{quote}
+``Again one could conjecture the above statement to hold under the sole assumption that $\la$ be sufficiently small.''
+\end{quote}
+
+\subsection{The input}\label{subsec:input}
+Our main results depend on a theorem of the companion paper \cite{P183}. For $v,E\in\R$ let $T_{v,E}$ be the action of the transfer matrix
+\begin{equation}\label{eq:letter}
+A_{v,E}=\begin{pmatrix}E-v&-1\\1&0\end{pmatrix}\in\SL_2(\R)
+\end{equation}
+on the projective line $\PP=\R/\pi\Z$, where $t\in\R$ stands for the direction of the vector $e_t=(\cos t,\sin t)$. We call the two matrices $A_{\la,E}$ and $A_{-\la,E}$ the \emph{letters} for the energy $E$. A probability measure $\nu$ on $\PP$ is \emph{stationary} for the energy $E$ if
+\[
+\nu=\tfrac12\sum_{v=\pm\la}(T_{v,E})_*\nu .
+\]
+
+\begin{inputtheorem}[{\cite[Theorems~1, 2 and~3]{P183}}]
+There is an absolute constant $\la_0>0$ such that for all real $\la$ with $0<\abs\la\le\la_0$:
+\begin{enumerate}
+\item[(A1)] For $\abs E\le2+\abs\la$ there is only one stationary probability measure $\nu_E$ on $\PP$. It has a density $f_E$ with respect to the angle $t\in\R/\pi\Z$, and $\norm{f_E}_{L^2}\le\abs\la^{-2400}$, $\norm{f_E}_{L^4}\le\abs\la^{-4800}$.
+\item[(A2)] $\abs{\cN(E)-\cN(E')}\le\abs\la^{-4800}\abs{E-E'}$ for all $E,E'\in\R$.
+\item[(A3)] $\cN$ is continuously differentiable on $\R$. We have $\cN'(E)=0$ for $\abs E\ge2+\abs\la$, and
+\[
+\cN'(E)=\frac12\sum_{v=\pm\la}\int_\R F_E(t)\,F_E(E-v-t)\,dt\quad(\abs E\le2+\abs\la),\qquad F_E(t)=\frac{f_E(\arctan t)}{1+t^2} .
+\]
+\end{enumerate}
+\end{inputtheorem}
+
+We do not use the bound in $L^2$, and about the constants in the bounds for $\norm{f_E}_{L^4}$ and $\cN$ we only use that they depend on $\la$ alone. Part (A3) is used only for Theorem~\ref{thm:poisson} below. We may replace $\la_0$ by a smaller number, and we assume from now on that $\la_0\le\frac14$. (By Theorem~\ref{thm:hoelder} this is no restriction.) \emph{Theorems~\ref{thm:minami} and~\ref{thm:poisson} depend on Theorem~A.} The companion paper is unrefereed, its proofs were generated by AI, and no human has checked them. Theorems~\ref{thm:necessary}, \ref{thm:hoelder} and~\ref{thm:wells} do not depend on Theorem~A.
+
+\subsection{Results}\label{subsec:results}
+
+\begin{theorem}[two eigenvalues in one interval]\label{thm:minami}
+Let $0<\abs\la\le\la_0$ with $\la_0$ from Theorem~A. There is a constant $C=C(\la)$ such that for every box $\Omega$ and every interval $I\subset\R$ with $0<\abs I<\frac12$
+\begin{equation}\label{eq:minami}
+\Prob(X_\Omega(I)\ge2)\le C\Bigl(\abs\Omega\abs I+\abs I^{3/4}\log\frac1{\abs I}\Bigr)^2 .
+\end{equation}
+Consequently, for every $\beta\in(0,\frac12)$ there is $C=C(\la,\beta)$ with
+\begin{equation}\label{eq:minamibeta}
+\Prob(X_\Omega(I)\ge2)\le C\abs\Omega^2\abs I^2+C\abs I^{1+\beta} .
+\end{equation}
+\end{theorem}
+
+Since $\abs\Omega\ge1$ and $\log\frac1{\abs I}\le\log(\abs\Omega+\frac1{\abs I})$, the estimate \eqref{eq:minami} implies \eqref{eq:B14} with $\beta=\frac12$ for $0<\abs I<\frac12$. For $\abs I\ge\frac12$ the estimate \eqref{eq:B14} is trivial if $C\ge4$, and an interval of length $0$ contains at most one eigenvalue. So Theorem~\ref{thm:minami} is an analogue of \cite[Proposition~4]{Bo14c} for the Anderson--Bernoulli model at small coupling, for all boxes and all intervals. The interval may contain an edge $\pm(2+\abs\la)$ of the spectrum, and no condition relates $\abs\Omega$ and $\abs I$. In \eqref{eq:minami} and \eqref{eq:minamibeta} the second term has no factor $\abs\Omega$.
+
+\begin{theorem}[Poisson statistics]\label{thm:poisson}
+Let $0<\abs\la\le\la_0$ with $\la_0$ from Theorem~A, and let $E_0\in\R$.
+\begin{enumerate}
+\item[(a)] $\cN'(E_0)>0$ if $\abs{E_0}<2+\abs\la$, and $\cN'(E_0)=0$ if $\abs{E_0}\ge2+\abs\la$.
+\item[(b)] Let $E_{1,n}<\dots<E_{n,n}$ be the eigenvalues of $H_n$. As $n\to\infty$, the point processes
+\[
+\zeta_n=\sum_{j=1}^n\delta_{n(E_{j,n}-E_0)}
+\]
+converge in law to the Poisson process $\Pi$ on $\R$ with intensity $\cN'(E_0)\,dx$. This means that $\int\psi\,d\zeta_n\to\int\psi\,d\Pi$ in law for every continuous function $\psi$ with compact support. For every $L>0$ the restrictions of $\zeta_n$ to $[0,L]$, that is, the points $n(E_{j,n}-E_0)$ with $E_{j,n}\in[E_0,E_0+\frac Ln]$, converge in law to the restriction of $\Pi$ to $[0,L]$, in the same sense with continuous functions $\psi$ on $[0,L]$.
+\end{enumerate}
+\end{theorem}
+
+If $\abs{E_0}\ge2+\abs\la$, the limit is the empty configuration. For $\abs{E_0}\le2-\delta_0$ the last statement of the theorem, followed by $L\to\infty$, is the statement that Bourgain suggested as a conjecture. The number $\la_0$ does not depend on $\delta_0$.
+
+The coupling must be small in both theorems. This follows from the next three theorems, which hold for every $\la\ne0$.
+
+\begin{theorem}\label{thm:necessary}
+Let $\la\ne0$, and let $K\subset\R$ be a compact interval. Suppose that there are constants $C_0,\beta>0$ such that
+\begin{equation}\label{eq:hypothesis}
+\Prob(X_\Omega(I)\ge2)\le C_0\abs\Omega^2\abs I^2+C_0\abs\Omega\log^{C_0}\Bigl(\abs\Omega+\frac1{\abs I}\Bigr)\abs I^{1+\beta}
+\end{equation}
+for all boxes $\Omega$ and all intervals $I\subset K$ with $0<\abs I<\frac12$. Then $\cN$ is Lipschitz on $K$.
+\end{theorem}
+
+\begin{theorem}\label{thm:hoelder}
+Let $\la\neq0$, let $E_0\in\Sigma$ with $\abs{E_0}+\abs\la>\frac52$, and let $\rho_0>2$ be the number with $\rho_0+\rho_0^{-1}=\abs{E_0}+\abs\la$. If $\cN$ is H\"older continuous of order $\alpha$ in a neighbourhood of $E_0$, then
+\[
+\alpha\le\frac{\log2}{\log\rho_0}<1 .
+\]
+So $\cN$ is not Lipschitz in any neighbourhood of $E_0$. Moreover, every neighbourhood of $E_0$ contains an energy at which $\cN$ is not differentiable.
+\end{theorem}
+
+Let $E_0\in\Sigma$ and $\abs{E_0}+\abs\la>\frac52$. By these two theorems the estimate \eqref{eq:hypothesis} fails for some boxes and some intervals in every neighbourhood of $E_0$, whatever the constants $C_0,\beta>0$ are. For $\abs\la>\frac14$ this applies to the edges $E_0=\pm(2+\abs\la)$ of the spectrum. There one can say more.
+
+\begin{theorem}\label{thm:wells}
+Let $\la\ne0$ and $E_1<2+\abs\la$, and let $\rho_0>1$ be the number with $\rho_0+\rho_0^{-1}=2+2\abs\la$. Suppose that \eqref{eq:hypothesis} holds with some $C_0>0$ and $\beta\in(0,1]$ for all boxes $\Omega$ and all intervals $I\subset[E_1,2+\abs\la]$ with $0<\abs I<\frac12$. Then $\rho_0^{1+\beta}\le2$.
+\end{theorem}
+
+The estimate \eqref{eq:minami} implies \eqref{eq:hypothesis} with $\beta=\frac12$ and some $C_0$. So \eqref{eq:minami} is false for some boxes and intervals, whatever $C$ is, if $\rho_0>2^{2/3}$, and in particular if $\abs\la\ge0.109$. Theorem~\ref{thm:poisson} is false for $\abs\la>\frac14$: by Theorem~\ref{thm:hoelder} there are energies $E_0$ near the edges at which $\cN'(E_0)$ does not exist, and by Proposition~\ref{prop:converse} the processes $\zeta_n$ at such an energy do not converge in law to a Poisson process with a constant intensity.
+
+\subsection{What was known}\label{subsec:known}
+\emph{Site laws without atoms.} For site laws with a bounded density Minami \cite{Min96} proved his estimate and derived Poisson statistics from it in the localized regime. Combes, Germinet and Klein found a simple proof, which works for all site laws without atoms \cite[Section~1 and Theorem~2.1]{CGK09}. The proofs use averages over the values of the potential at single sites. For site laws with atoms this does not work \cite[Section~1]{Bo14b}. Klopp \cite[Theorem~1.1]{Klo14} derived estimates of this type in dimension one, for operators on the line, from a Wegner estimate and localization. Shirley \cite[Theorem~1.3]{Shi15} did the same for discrete models. In these theorems a power of $\log\abs\Omega$ or a small power of $\abs\Omega\abs I$ is lost, and there are additional error terms or conditions that relate $\abs\Omega$ and $\abs I$. For the Anderson--Bernoulli model Klopp \cite[Section~1.1]{Klo14} names the Wegner estimate as the missing part. Germinet and Klopp \cite{GK14} described the statistics of the eigenvalues in the localized regime, given estimates of Wegner and Minami type.
+
+\emph{Potentials with two values: two eigenvalues.} For the special algebraic $\la$ of \cite[Proposition~1]{Bo14b} and for intervals $I=[E_0-\delta,E_0+\delta]\subset[-2+\delta_0,2-\delta_0]$ with $\log\frac1\delta<c\sqrt N$, Bourgain \cite[Proposition~5]{Bo14b} proved
+\[
+\Prob(X_N(I)\ge2)\le CN^2\delta^2+C\delta\log\bigl(N+\tfrac1\delta\bigr) .
+\]
+Hislop and Nakano \cite[Theorem~3.14]{HN26} prove an estimate of this kind for random polymer models, and they say that their method also applies to our model \cite[Corollary~1.7]{HN26}, for every $\la\ne0$. Let $\varrho\in(0,1]$ be a local H\"older exponent of $\cN$. If $\abs I=cL^{-\gamma}$ and $\abs\Omega$ is of order $L^\beta$ with $\beta\le\varrho\gamma$, then their bound is $C_\eps(\abs\Omega\abs I^{\varrho/(1+\eps)})^2$ for every $\eps>0$. Even if $\varrho=1$, which is allowed after Theorem~A, a small power of $\abs I$ is lost, and \eqref{eq:B14} does not follow if $\abs\Omega$ is close to $\abs I^{-1}$. For every $\la\neq0$ the eigenvalues of $H_N$ have distances of at least $N^{-C}$ with large probability \cite[Proposition~6]{Bo14c}, and distances of at least $e^{-CN}$ in all cases, by a theorem of Rivkind, Krivolapov, Fishman and Soffer \cite[Theorem~1]{RKFS11}. Here $C$ depends on $\la$.
+
+\emph{Potentials with two values: Poisson statistics.} Besides Bourgain's theorem \cite[Proposition~2]{Bo14b} for special $\la$ there are two recent results. Han \cite[Theorem~1.1]{Han26} (a preprint with a formalization in Lean) treats all site laws with compact support that are not a point mass, and all energies $E_0$ in the interior of the spectrum. He proves that the unfolded eigenvalues $n(\cN(E_{j,n})-\cN(E_0))$ converge to a Poisson process with intensity one. If $\cN'(E_0)$ exists and is positive and finite, he gets the limit in the linear scale that Bourgain uses. ``Our argument neither assumes nor proves that the density-of-states measure $dN$ has a density'' \cite[Section~1.3]{Han26}. For two crossings in one of $m$ parts of the box he has a bound of order $m^{-2}$ in the limit $n\to\infty$, without a rate in $\abs I$ \cite[proof of Proposition~5.1]{Han26}. Hislop and Nakano \cite[Corollary~1.7, Theorem~3.3 and Remark~3.4(1)]{HN26} prove the unfolded limit if near $E_0$ the function $\cN$ is H\"older continuous of order $\varrho_1$, its inverse is H\"older continuous of order $\varrho_2$, and $\varrho_1\varrho_2>\frac23$. They write that they do not know an example for this condition.
+
+By (A3) and Theorem~\ref{thm:poisson}(a) this condition holds with $\varrho_1=\varrho_2=1$ if $0<\abs\la\le\la_0$ and $\abs{E_0}<2+\abs\la$, and at such energies the unfolded limit and the limit in the linear scale are equivalent. \emph{So, given Theorem~A and Theorem~\ref{thm:poisson}(a), the conjecture of Bourgain on Poisson statistics, and Theorem~\ref{thm:poisson}(b) for $\abs{E_0}<2+\abs\la$, also follow from the theorem of Hislop and Nakano, and also from the theorem of Han.}
+
+\emph{The density of states.} For the history of the bounds for $\cN$ at small coupling we refer to \cite{P183}. Hokanson \cite[Corollary~1.2]{Hok26} recently proved that the measure $d\cN$ is absolutely continuous if $\la\ne0$ is small, without a bound for its density (an unrefereed text, generated by AI).
+
+\emph{Large coupling.} Bourgain notes in \cite[Section~5]{Bo14c} that for large $\abs\la$ the density of states is not bounded. By a theorem of Halperin and of Simon and Taylor \cite{ST85}, which we quote from \cite[(0.1)]{Bo12} and \cite[Section~1.4]{HV17}, $\cN$ is not H\"older continuous of any order larger than $2\log2/\arccosh(1+\abs\la)$. This number is less than $1$ for $\abs\la>\frac98$. Bezerra and Duarte \cite[Corollary~B]{BD23} proved for site laws with finitely many values that near an energy $E_0$ of the spectrum $\cN$ is not H\"older continuous of any order larger than the quotient of the entropy of the site law and the Lyapunov exponent $L(E_0)$. In our model this quotient is $\log2/L(E_0)$. In Theorem~\ref{thm:hoelder} the number $\log\rho_0$ takes the place of $L(E_0)$. It is the logarithm of the spectral radius of one letter. At the edge $E_0=2+\abs\la$ it is larger than $L(E_0)$, and the bound $\log2/\log\rho_0=\log2/\arccosh(1+\abs\la)$ is one half of Halperin's. See the remarks at the end of Section~\ref{sec:necessity}.
+
+\subsection{Sources, and what is new}\label{subsec:new}
+The following is taken from other papers.
+\begin{itemize}
+\item The problems and the form of the estimates are due to Bourgain \cite{Bo14b,Bo14c}.
+\item The function $h_E$ in Section~\ref{sec:stationary}, the identity \eqref{eq:drift}, the process $W_j$ in Section~\ref{sec:stopping} with its constant drift, and the use of stopping times at which a phase gap crosses a multiple of $\pi$ are due to Han \cite[Lemma~2.3, Definition~2.2 and Section~3]{Han26}, who notes in his Section~1.4 that the construction of $h_E$ is standard in the dynamics of random maps of the circle. Lemma~\ref{lem:omega} is a quantitative form of \cite[Lemma~2.6]{Han26}. The two facts (g1) and (g2) on the phases in the proof of Lemma~\ref{lem:additivity} are those of \cite[Lemma~3.5]{Han26} and \cite[Lemma~4.5]{Han26}, and we pass from the phases to the numbers of eigenvalues as in \cite[Lemma~5.2]{Han26}. The division of the box into $m$ parts with $n\to\infty$ before $m\to\infty$ is used in \cite[Proposition~5.1]{Han26}, too.
+\item The formula in Lemma~\ref{lem:DGK} is due to Duarte, Gorodetski and Kleptsyn \cite[Theorem~2.4 and Corollary~2.5]{DGK25}.
+\item The contraction in Lemma~\ref{lem:contraction} is a theorem of Le Page in general. Our proof is close to that of \cite[Lemma~3.3]{Han26}.
+\item That two eigenvalues in $I$ force events on two disjoint parts of the box, so that a square of a probability appears, is a known principle: \cite[Lemma~3]{Bo14b}, \cite[Theorem~2.1]{Klo14}, \cite[Theorem~3.1]{Shi15}, \cite[Appendix~D]{HN26}. There $I$ is enlarged by a factor that is a power of $\abs\Omega$, or a power of $\abs\Omega$ is lost in the probability.
+\item The idea to break the regularity of $\cN$ with a word that maps an expanding direction of one hyperbolic matrix to a contracting direction of another one is due to Bezerra and Duarte \cite{BD23}; Halperin's example is older.
+\item For contracting systems it is known that a stationary measure with a density is equivalent to Lebesgue measure on the attractor: Mauldin and Simon \cite[Theorem~2]{MS98} proved this for Bernoulli convolutions, and Hu, Lau and Wang \cite[Theorem~1.1]{HLW02} for self-conformal systems with bounded distortion. Lemma~\ref{lem:positive} is a statement of this kind, but it is not a special case, because here one of the two maps is conjugate to a rotation. For site laws with a density that is bounded from below on an interval, Hislop and M\"uller \cite[Theorem~1]{HM08} proved a positive lower bound for the density of states.
+\item Rational functions that preserve the upper half-plane, and interlacing, are standard tools.
+\end{itemize}
+As far as we know, the following is new. We made only a short search of the literature, on 30 December 2026.
+\begin{itemize}
+\item Theorem~\ref{thm:minami}, and its proof by the product bound \eqref{eq:product} and by Lemma~\ref{lem:distortion}. Here it is enough to enlarge $I$ by a constant factor, and neither localization nor a condition on the length of the box is needed.
+\item Theorem~\ref{thm:poisson}(a) on the whole open spectrum, also where only one of the two letters is elliptic.
+\item The form of Lemma~\ref{lem:additivity} (the mean number of eigenvalues up to $o(1)$, and the additivity of the numbers of eigenvalues when a box is cut, from the phases of both sides), and the proof of Theorem~\ref{thm:poisson}(b) from the first two moments. As explained in Section~\ref{subsec:known}, for $\abs{E_0}<2+\abs\la$ the statement itself also follows from \cite{HN26} and from \cite{Han26}. Our proof does not use these theorems, but it uses the process $W_j$ of Han.
+\item Theorem~\ref{thm:necessary}, the explicit exponent in Theorem~\ref{thm:hoelder}, Theorem~\ref{thm:wells} and Proposition~\ref{prop:converse}. (To use two equal wells, as in the proof of Theorem~\ref{thm:wells}, is a standard idea.)
+\end{itemize}
+
+\subsection{What is not settled}\label{subsec:open}
+The number $\la_0$ is absolute, but it is not explicit; it comes from the companion paper, where it is extremely small. For $\la_0<\abs\la\le\frac14$ we prove nothing positive. We do not know whether \eqref{eq:minami} holds for $\la_0<\abs\la<0.109$, whether \eqref{eq:hypothesis} holds with some $\beta>0$ for $0.109\le\abs\la\le\frac14$, and whether $\cN$ is differentiable at every energy for these $\la$. Potentials whose two values have different probabilities are not treated, because Theorem~A is proved for fair signs only. We do not claim that the second term in \eqref{eq:minami} is optimal (see the second remark in Section~\ref{sec:remarks}), and we do not compute how $C(\la)$ depends on $\la$.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+Let $I=[a,b]$, and let $\theta_j(E)$ be the direction of $(u_{j+1},u_j)$ for the solution of $Hu=Eu$ that vanishes at the left end of the box. The left gap $\theta_j(a)-\theta_j(b)$ is nonnegative.
+\begin{enumerate}
+\item If $H_n$ has two eigenvalues in $I$, then at the first site $j$ where the left gap is at least $\frac14$ the corresponding gap from the right is at least $\frac14$, too. The two gaps depend on disjoint parts of the potential. So $\Prob(X_n(I)\ge2)$ is at most the square of the probability that the left gap reaches $\frac14$.
+\item The function $E\mapsto\cot\theta_j(E)$ maps the upper half-plane into itself. This gives a distortion inequality: if the left gap for $I$ is at least $\frac14$, then for the interval $I'=[a',b']$ that is longer by a large \emph{constant} factor the left gap is almost $\pi$ or larger. Then its mass for a certain stationary measure is at least $\frac12$.
+\item This mass is almost equal to Han's process $W_j$, whose mean increment is exactly $\cN(b')-\cN(a')$. By optional stopping the mass reaches $\frac12$ within $n$ steps with probability at most $2n(\cN(b')-\cN(a'))$ plus a small error. By Theorem~A this is at most $C(n\abs I+\abs I^{3/4}\log\frac1{\abs I})$.
+\item Intervals that are close to an edge of the spectrum or contain it are treated by interlacing.
+\end{enumerate}
+The first three steps are carried out in Sections~\ref{sec:phases}--\ref{sec:distortion}, and the proof of Theorem~\ref{thm:minami} is completed in Section~\ref{sec:minami}. For part (a) of Theorem~\ref{thm:poisson} we show in Section~\ref{sec:positivity} that the zero set of $f_E$ is invariant under a closed semigroup of matrices that turns out to be $\SL_2(\R)$. For part (b) we divide the box into $m$ independent parts in Section~\ref{sec:poisson}. The mean number of eigenvalues in a short interval is given by $\cN'(E_0)$, and by Theorem~\ref{thm:minami} two eigenvalues in one part have a probability of order $m^{-2}$. Theorems~\ref{thm:necessary}, \ref{thm:hoelder} and~\ref{thm:wells} are proved in Section~\ref{sec:necessity}, and Section~\ref{sec:remarks} contains some remarks. When we cite a paper that is on arXiv, we use the numbering of the arXiv version given in the bibliography.
+\section{Phases}\label{sec:phases}
+
+In Sections~\ref{sec:phases}--\ref{sec:distortion}, in Lemma~\ref{lem:additivity} and in Section~\ref{sec:necessity}, $\la\neq0$ is an arbitrary real number. Only in Sections~\ref{sec:minami}--\ref{sec:poisson} we assume that $\abs\la\le\la_0$. We put
+\[
+\Est=2+\abs\la,\qquad\Kst=[-\Est,\Est],\qquad\La=(2+2\abs\la)^2+2 .
+\]
+Since $\norm{H_\Omega}\le\Est$, all eigenvalues of all $H_\Omega$ lie in $\Kst$. The letters $C,c>0$ denote constants that depend only on $\la$ and may change from line to line.
+
+\subsection{Lifted maps}\label{subsec:lifts}
+Recall from Section~\ref{subsec:input} that $e_t=(\cos t,\sin t)$ and that $T_{v,E}$ is the action of $A_{v,E}$ on $\PP=\R/\pi\Z$. For $t\in[-\frac\pi2,\frac\pi2]$ let $F_{v,E}(t)\in[0,\pi]$ be the argument of the vector $A_{v,E}e_t=((E-v)\cos t-\sin t,\cos t)$, and let $F_{v,E}(t+\pi)=F_{v,E}(t)+\pi$ for all $t\in\R$. This defines a lift of $T_{v,E}$ to $\R$ with $F_{v,E}(-\frac\pi2)=0$ and $F_{v,E}(\frac\pi2)=\pi$. From $d\arg(x,y)=(x\,dy-y\,dx)/(x^2+y^2)$ we get
+\begin{equation}\label{eq:derivatives}
+\partial_tF_{v,E}(t)=\frac1{\abs{A_{v,E}e_t}^2},\qquad\partial_EF_{v,E}(t)=-\frac{\cos^2t}{\abs{A_{v,E}e_t}^2}\in[-1,0],\qquad\cot F_{v,E}(t)=E-v-\tan t .
+\end{equation}
+So $F_{v,E}$ is increasing, and
+\begin{equation}\label{eq:energyshift}
+0\le F_{v,a}(t)-F_{v,b}(t)\le b-a\qquad(a<b,\ t\in\R).
+\end{equation}
+For $v=\pm\la$ and $E\in\Kst$ we have $\abs{E-v}\le2+2\abs\la$. Hence $\norm{A_{v,E}^{-1}}^2=\norm{A_{v,E}}^2\le(E-v)^2+2\le\La$, and $F_{v,E}$ is Lipschitz with the constant $\La$. If $\abs\la\le\frac14$, then $\La<9$.
+
+\subsection{Left and right phases}\label{subsec:leftright}
+Let $v_1,\dots,v_n\in\R$ be given. We put
+\begin{align*}
+\theta_0(E)&=0,&\theta_j(E)&=F_{v_j,E}(\theta_{j-1}(E)),\\
+\vphi_n(E)&=\tfrac\pi2,&\vphi_{j-1}(E)&=F_{v_j,E}^{-1}(\vphi_j(E))\qquad(1\le j\le n).
+\end{align*}
+If $u_0=0$, $u_1=1$ and $u_{j+1}+u_{j-1}+v_ju_j=Eu_j$ for $1\le j\le n$, then $(u_{j+1},u_j)$ is the image of $(u_j,u_{j-1})$ under $A_{v_j,E}$, and so $(u_{j+1},u_j)$ has the direction $\theta_j(E)$ for $0\le j\le n$. Now $E$ is an eigenvalue of $H_n$ if and only if $u_{n+1}=0$, that is, $\theta_n(E)\in\frac\pi2+\pi\Z$. We apply the maps $F_{v_j,E}^{-1}$, which commute with the translation by $\pi$. It follows that $E$ is an eigenvalue of $H_n$ if and only if
+\begin{equation}\label{eq:matching}
+\vphi_j(E)-\theta_j(E)\in\pi\Z\quad\text{for one }j\in\{0,\dots,n\},\quad\text{equivalently for all }j\in\{0,\dots,n\}.
+\end{equation}
+
+By \eqref{eq:derivatives} we have $\partial_E\theta_1(E)=-\abs{A_{v_1,E}e_0}^{-2}<0$, and by induction $\theta_j$ is strictly decreasing in $E$ for $j\ge1$. The function $\vphi_{n-1}(E)=\arctan(E-v_n)$ is strictly increasing, and by \eqref{eq:energyshift} $F_{v,E}^{-1}(s)$ is nondecreasing in $E$ and strictly increasing in $s$. So $\vphi_j$ is nondecreasing in $E$, and strictly increasing for $j\le n-1$. By \eqref{eq:derivatives} and induction $\theta_j(E)$ tends to $0$ from above as $E\to+\infty$. When $E$ decreases from $+\infty$, the phase $\theta_n(E)$ increases and passes the points $\frac\pi2,\frac{3\pi}2,\dots$ exactly at the eigenvalues of $H_n$. All eigenvalues are simple, because the solution $u$ is determined by $E$ up to a factor. So
+\begin{equation}\label{eq:oscillation}
+X_n((E,\infty))=\Bigl\lceil\frac{\theta_n(E)}\pi-\frac12\Bigr\rceil\qquad(E\in\R).
+\end{equation}
+
+\subsection{Reflection}\label{subsec:reflection}
+Let $S(t)=\frac\pi2-t$. The matrix $J=\bigl(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\bigr)$ maps $e_t$ to $e_{S(t)}$, and $A_{v,E}^{-1}=JA_{v,E}J$. So $F_{v,E}^{-1}$ and $S\circ F_{v,E}\circ S$ are lifts of the same map. Both send $0$ to $-\frac\pi2$, and therefore they are equal. By induction
+\begin{equation}\label{eq:reflection}
+\vphi_j(E)=S(\theta'_{n-j}(E))\qquad(0\le j\le n),
+\end{equation}
+where $\theta'_0,\dots,\theta'_n$ are the left phases of the reversed potential $v_n,\dots,v_1$.
+
+\subsection{Gaps}\label{subsec:gaps}
+For $a<b$ let
+\[
+\Delta_j=\theta_j(a)-\theta_j(b)\ge0,\qquad\Delta_j^+=\vphi_j(b)-\vphi_j(a)\ge0\qquad(0\le j\le n).
+\]
+The left gap $\Delta_j$ is a function of $v_1,\dots,v_j$. By \eqref{eq:reflection} the right gap $\Delta_j^+$ is a function of $v_{j+1},\dots,v_n$, and for independent identically distributed $v_1,\dots,v_n$ it has the law of $\Delta_{n-j}$. If $v_{j+1}=\pm\la$ and $a,b\in\Kst$, then \eqref{eq:energyshift} and the Lipschitz bound give
+\begin{equation}\label{eq:gapgrowth}
+\begin{split}
+\Delta_{j+1}&=\bigl[F_{v_{j+1},a}(\theta_j(a))-F_{v_{j+1},a}(\theta_j(b))\bigr]+\bigl[F_{v_{j+1},a}(\theta_j(b))-F_{v_{j+1},b}(\theta_j(b))\bigr]\\
+&\le\La\Delta_j+(b-a) .
+\end{split}
+\end{equation}
+
+\begin{lemma}\label{lem:twogaps}
+Let $a<b$.
+\begin{enumerate}
+\item[(i)] If $X_n([a,b])\ge2$, then $\Delta_j+\Delta_j^+\ge\pi$ for all $0\le j\le n$.
+\item[(ii)] If $X_n([a,b])\ge k+1$ with $k\ge1$, then $\Delta_n\ge k\pi$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Let $E_1<E_2$ be eigenvalues of $H_n$ in $[a,b]$. The function $\vphi_j-\theta_j$ is strictly increasing, because at least one of its two terms is, and by \eqref{eq:matching} its values at $E_1$ and $E_2$ are in $\pi\Z$. Hence
+\[
+\bigl[\theta_j(E_1)-\theta_j(E_2)\bigr]+\bigl[\vphi_j(E_2)-\vphi_j(E_1)\bigr]\ge\pi .
+\]
+By monotonicity the two brackets are at most $\Delta_j$ and $\Delta_j^+$.
+
+(ii) The function $\theta_n$ is strictly decreasing, and at each eigenvalue its value is in $\frac\pi2+\pi\Z$. So it decreases by at least $k\pi$ between the smallest and the largest of $k+1$ eigenvalues in $[a,b]$.
+\end{proof}
+\section{Stationary measures}\label{sec:stationary}
+
+From now on $v_1,v_2,\dots$ are independent and take the values $\pm\la$ with probability $\frac12$ each. Stationary measures were defined in Section~\ref{subsec:input}. Let $M_k(E)=A_{v_k,E}\cdots A_{v_1,E}$ and $d(x,y)=\abs{\sin(x-y)}$ for $x,y\in\PP$. For $M\in\SL_2(\R)$ we write $Mx$ for the direction of $Me_x$. Since $d(x,y)$ is the area of the parallelogram spanned by $e_x$ and $e_y$,
+\begin{equation}\label{eq:sine}
+d(Mx,My)=\frac{d(x,y)}{\abs{Me_x}\abs{Me_y}} .
+\end{equation}
+
+\begin{lemma}[contraction up to the edges]\label{lem:contraction}
+There are constants $s\in(0,\frac12]$ and $C,c>0$ with
+\[
+\Ex\,d(M_k(E)x,M_k(E)y)^s\le Ce^{-ck}\qquad(E\in\Kst,\ x,y\in\PP,\ k\ge0).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $E\in\Kst$. By Furstenberg's theorem the Lyapunov exponent $L(E)$ is positive, and $\frac1m\log\abs{M_m(E)e_x}\to L(E)$ in probability as $m\to\infty$, uniformly in $x$. In this form the statement is proved in \cite[Theorem~2.3 and Proposition~3.2]{BDF19}, for all site laws with compact support that contains at least two points and for $\abs E\le2+\max\abs{\operatorname{supp}}$, which here is $E\in\Kst$. Since $\norm{A_{v,E}^{\pm1}}^2\le\La$, we have $\abs{\log\abs{M_m(E)e_x}}\le\frac m2\log\La$. So there is $m(E)\ge1$ with $\Ex\log\abs{M_{m(E)}(E)e_x}\ge\frac12m(E)L(E)$ for all $x$. The left side is a continuous function of $E$, uniformly in $x$. Hence there are $\eta_E>0$ and a neighbourhood of $E$ in $\Kst$ such that
+\[
+\Ex\log\abs{M_{m(E)}(E')e_x}\ge\eta_E
+\]
+for all $x$ and all $E'$ in this neighbourhood. By independence
+\[
+\inf_x\Ex\log\abs{M_{lm}(E')e_x}\ge l\,\inf_x\Ex\log\abs{M_m(E')e_x}\qquad(l,m\ge1).
+\]
+Since $\Kst$ is compact, finitely many neighbourhoods cover it. We take for $k_0$ a large common multiple of the corresponding numbers $m(E)$ and get $\Ex\log\abs{M_{k_0}(E)e_x}\ge1$ for all $E\in\Kst$ and all $x$.
+
+Let $B=\frac{k_0}2\log\La$. For $\abs t\le B$ we have $e^{-2st}\le1-2st+2s^2t^2e^{2s\abs t}$. With $t=\log\abs{M_{k_0}(E)e_x}$ this gives
+\[
+\Ex\abs{M_{k_0}(E)e_x}^{-2s}\le1-2s+2s^2B^2e^{2sB}=:\varrho<1
+\]
+for a small $s\in(0,\frac12]$, and we fix such an $s$. By \eqref{eq:sine} and the Cauchy--Schwarz inequality $\Ex\,d(M_{k_0}(E)x,M_{k_0}(E)y)^s\le\varrho\,d(x,y)^s$. We use this for the last $\lfloor k/k_0\rfloor k_0$ letters of $M_k(E)$, in blocks of length $k_0$, and $d\le1$ for the others. This gives $\Ex\,d(M_k(E)x,M_k(E)y)^s\le\varrho^{\lfloor k/k_0\rfloor}$.
+\end{proof}
+
+For $t>0$ let
+\[
+\kappa(t)=\sup\{\nu(J):E\in\Kst,\ \nu\text{ stationary for }E,\ J\subset\PP\text{ an arc},\ \abs J\le t\} .
+\]
+
+\begin{lemma}\label{lem:stationary}
+\begin{enumerate}
+\item[(i)] For every $E\in\Kst$ there is exactly one stationary measure $\nu_E$.
+\item[(ii)] If $E_i\to E$ in $\Kst$, then $\nu_{E_i}\to\nu_E$ weakly.
+\item[(iii)] The measures $\nu_E$, $E\in\Kst$, have no atoms.
+\item[(iv)] $\kappa(t)\to0$ as $t\to0$. Moreover $\kappa(mt)\le m\kappa(t)$ for $t>0$ and integers $m\ge1$, and $\kappa(t)\ge\frac t5$ for $0<t\le1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Stationary measures exist, because $\PP$ is compact and the maps $T_{v,E}$ are continuous. Let $\nu,\nu'$ be stationary for $E$ and let $\psi$ be a Lipschitz function on $\PP$. For every $k$
+\[
+\int\psi\,d\nu-\int\psi\,d\nu'=\iint\Ex\bigl[\psi(M_k(E)x)-\psi(M_k(E)y)\bigr]d\nu(x)\,d\nu'(y) .
+\]
+By Lemma~\ref{lem:contraction} the right side tends to $0$ as $k\to\infty$. So $\nu=\nu'$.
+
+(ii) The maps $T_{v,E_i}$ converge to $T_{v,E}$ uniformly. So every weak limit of a subsequence of $(\nu_{E_i})$ is stationary for $E$, and by (i) it is $\nu_E$.
+
+(iii) Suppose that $\nu_E$ has an atom. Let $p>0$ be the largest mass of a point, and let $Z$ be the finite non-empty set of points of mass $p$. For $z\in Z$ we have $p=\frac12\sum_{v=\pm\la}\nu_E(\{T_{v,E}^{-1}z\})$, so both points $T_{\pm\la,E}^{-1}z$ belong to $Z$. Hence $T_{v,E}^{-1}Z=Z$ for $v=\pm\la$, and $Z$ is invariant under the action of
+\begin{equation}\label{eq:unipotent}
+A_{v,E}A_{v',E}^{-1}=\begin{pmatrix}1&v'-v\\0&1\end{pmatrix}\qquad(v=\la,\ v'=-\la) .
+\end{equation}
+Every point of $\PP$ except the direction $0$ of $e_0=(1,0)$ has an infinite orbit under this matrix. So $Z=\{0\}$. But $A_{v,E}^{-1}e_0=(0,-1)$ has the direction $\frac\pi2$, and $\frac\pi2\notin Z$. This is a contradiction.
+
+(iv) If the first statement were false, there would be $c>0$, energies $E_i\in\Kst$ and arcs $J_i$ with $\abs{J_i}\to0$ and $\nu_{E_i}(J_i)\ge c$. We may assume that $E_i\to E$ and that the arcs $J_i$ converge to a point $x$. Every closed arc $J$ that contains $x$ in its interior contains $J_i$ for large $i$. By (ii) $\nu_E(J)\ge\limsup_i\nu_{E_i}(J)\ge c$. So $\nu_E(\{x\})\ge c$, in contradiction to (iii). The second statement holds because an arc of length at most $mt$ is a union of $m$ arcs of length at most $t$. The third one holds because $\PP$ is a union of at most $\frac\pi t+1\le\frac5t$ arcs of length at most $t$.
+\end{proof}
+
+Let $\sigma_E=S_*\nu_E$, where $S(t)=\frac\pi2-t$ is the reflection of Section~\ref{subsec:reflection}. Since $T_{v,E}^{-1}S=ST_{v,E}$, the stationarity of $\nu_E$ means that
+\begin{equation}\label{eq:sigma}
+\sigma_E(J)=\tfrac12\sum_{v=\pm\la}\sigma_E(T_{v,E}J)\qquad\text{for all Borel sets }J\subset\PP ,
+\end{equation}
+and $\sigma_E(J)\le\kappa(\abs J)$ for arcs $J$. Let $h_E:\R\to\R$ be the continuous nondecreasing function with $h_E(0)=0$ and $h_E(y)-h_E(x)=\sigma_E([x,y])$ for $x\le y\le x+\pi$. Then
+\[
+h_E(x+\pi)=h_E(x)+1,\qquad\Bigl|h_E(x)-\frac x\pi\Bigr|\le1\qquad(x\in\R) .
+\]
+For $t>0$ let
+\[
+\omega(t)=\sup\bigl\{\abs{h_a(x)-h_b(x)}:x\in\R,\ a,b\in\Kst,\ \abs{a-b}\le t\bigr\} .
+\]
+
+The first part of the next lemma is \cite[Lemma~2.3]{Han26}. We include the short proof.
+
+\begin{lemma}\label{lem:rotation}
+\begin{enumerate}
+\item[(i)] The limit $\cN(E)=\lim_nn^{-1}\Ex X_n((-\infty,E])$ exists for every $E\in\R$. For all $E\in\Kst$ and $x\in\R$
+\begin{equation}\label{eq:drift}
+\tfrac12\sum_{v=\pm\la}h_E(F_{v,E}(x))-h_E(x)=1-\cN(E) .
+\end{equation}
+\item[(ii)] $\cN$ is continuous on $\R$, $\cN(E)=0$ for $E\le-\Est$ and $\cN(E)=1$ for $E\ge\Est$.
+\item[(iii)] $\omega(t)\to0$ as $t\to0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) For $E<-\Est$ and $E\ge\Est$ the limit exists and is $0$ and $1$, because all eigenvalues of $H_n$ are in $\Kst$. Let $E\in\Kst$. By \eqref{eq:sigma} we have for $x\le y\le x+\pi$
+\[
+h_E(y)-h_E(x)=\tfrac12\sum_{v=\pm\la}\bigl[h_E(F_{v,E}(y))-h_E(F_{v,E}(x))\bigr] .
+\]
+So the left side of \eqref{eq:drift} is a constant $D_E$. Since $\theta_{j-1}(E)$ and $v_j$ are independent, $\Ex h_E(\theta_j(E))-\Ex h_E(\theta_{j-1}(E))=D_E$ for $j\ge1$, and hence $\Ex h_E(\theta_n(E))=nD_E$. By \eqref{eq:oscillation} $\abs{X_n((E,\infty))-h_E(\theta_n(E))}\le2$. We divide by $n$ and let $n\to\infty$. This shows that $n^{-1}\Ex X_n((E,\infty))$ converges to $D_E$, so $\cN(E)$ exists and $D_E=1-\cN(E)$.
+
+(ii), (iii) Let $E_i\to E$ in $\Kst$. By Lemma~\ref{lem:stationary}(ii),(iii) $h_{E_i}(x)\to h_E(x)$ for every $x$. These functions are nondecreasing and $h_E$ is continuous, so the convergence is uniform on $[0,\pi]$, and by periodicity of $h_{E_i}-h_E$ it is uniform on $\R$. Thus $E\mapsto h_E$ is continuous on the compact set $\Kst$ with respect to the supremum norm of differences, hence uniformly continuous, and this is (iii). By \eqref{eq:drift} with $x=0$ we have $\cN(E)=1-\frac12\sum_vh_E(F_{v,E}(0))$ on $\Kst$. So $\cN$ is continuous on $\Kst$. Finally $\cN(\Est)=1$ by (i), and $\cN(-\Est)=0$, because $H_n$ has no eigenvalue below $-\Est$ and at most one at $-\Est$.
+\end{proof}
+
+The next lemma gives a rate in Lemma~\ref{lem:rotation}(iii). It is only used in the proof of Theorem~\ref{thm:minami}.
+
+\begin{lemma}[dependence on the energy]\label{lem:omega}
+For $0<\delta\le\frac12$ we have $\omega(\delta)\le C\kappa(\delta)\log\frac1\delta$.
+\end{lemma}
+
+\begin{proof}
+Let $a<b\le a+\delta$ be in $\Kst$. The function $h_a-h_b$ has period $\pi$ and vanishes at $0$. So let $0<x<\pi$. Put $x_0=x$, $y_0=0$ and
+\[
+x_i=F_{v_i,b}(x_{i-1}),\qquad y_i=F_{v_i,b}(y_{i-1})\qquad(i\ge1) .
+\]
+Then $0\le x_i-y_i\le\pi$. By \eqref{eq:drift} at the energy $b$
+\[
+\Ex[h_b(x_k)-h_b(y_k)]=h_b(x)\qquad(k\ge0) .
+\]
+By \eqref{eq:energyshift} $h_a(F_{v,a}(t))-h_a(F_{v,b}(t))\in[0,\kappa(\delta)]$ for all $t$. So by \eqref{eq:drift} at the energy $a$ each of the numbers $\Ex h_a(x_i)$ and $\Ex h_a(y_i)$ changes from $i-1$ to $i$ by $1-\cN(a)$ minus a number in $[0,\kappa(\delta)]$. It follows that
+\[
+\babs{\Ex[h_a(x_k)-h_a(y_k)]-h_a(x)}\le k\kappa(\delta) .
+\]
+By Lemma~\ref{lem:contraction} and Markov's inequality $\abs{\sin(x_k-y_k)}\le\frac\delta2$ outside an event of probability at most $C\delta^{-s}e^{-ck}$. If this inequality holds, then $x_k-y_k\in[0,\delta]\cup[\pi-\delta,\pi]$, and the numbers $h_a(x_k)-h_a(y_k)$ and $h_b(x_k)-h_b(y_k)$ are both in $[0,\kappa(\delta)]$ or both in $[1-\kappa(\delta),1]$. In all cases both are in $[0,1]$. Altogether
+\[
+\abs{h_a(x)-h_b(x)}\le(k+1)\kappa(\delta)+C\delta^{-s}e^{-ck} .
+\]
+We take $k=\lceil C'\log\frac1\delta\rceil$ with a constant $C'$ so large that the last term is at most $\delta$. By Lemma~\ref{lem:stationary}(iv) $\delta\le5\kappa(\delta)$.
+\end{proof}
+\section{A stopping argument}\label{sec:stopping}
+
+Let $[a,b]\subset\Kst$ with $0<\delta=b-a\le\frac12$, and let $\Delta\cN=\cN(b)-\cN(a)$. For $j\ge0$ we put
+\begin{equation}\label{eq:mW}
+m_j=h_a(\theta_j(a))-h_a(\theta_j(b)),\qquad W_j=h_a(\theta_j(a))-h_b(\theta_j(b)) .
+\end{equation}
+The number $m_j$ is the $\sigma_a$-mass, counted with multiplicity, of the path $[\theta_j(b),\theta_j(a)]$ of length $\Delta_j$. The process $W_j$ was introduced by Han \cite[Definition~2.2 and Proposition~2.5]{Han26}. Its mean increment is known exactly: let $\cF_j$ be the $\sigma$-algebra generated by $v_1,\dots,v_j$. By \eqref{eq:drift} at the energies $a$ and $b$, and by the definition of $\omega$,
+\begin{equation}\label{eq:martingale}
+m_0=W_0=0,\qquad m_j\ge0,\qquad\Ex[W_{j+1}-W_j\mid\cF_j]=\Delta\cN,\qquad\abs{W_j-m_j}\le\omega(\delta) .
+\end{equation}
+
+\begin{lemma}\label{lem:stopping}
+For all $n\ge1$:
+\begin{enumerate}
+\item[(a)] $\Prob(\max_{0\le j\le n}m_j\ge\frac12)\le2\bigl(n\Delta\cN+\omega(\delta)\bigr)$.
+\item[(b)] $\Prob(X_n([a,b])\ge k+1)\le\eta_n^k$ for all $k\ge1$, where $\eta_n=n\Delta\cN+2\omega(\delta)+\kappa(\delta)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let $\tau$ be the minimum of $n$ and of the first $j$ with $m_j\ge\frac12$. By \eqref{eq:martingale} and optional stopping
+\[
+\tfrac12\Prob\bigl(\max_{0\le j\le n}m_j\ge\tfrac12\bigr)\le\Ex m_\tau\le\Ex W_\tau+\omega(\delta)=\Delta\cN\,\Ex\tau+\omega(\delta)\le n\Delta\cN+\omega(\delta) .
+\]
+
+(b) For integers $r\ge0$ let $T_r=\min\{j\ge0:\Delta_j\ge r\pi\}$, with $T_r=\infty$ if there is no such $j$. So $T_0=0\le T_1\le T_2\le\dots$. If $\theta_i(a)\ge\theta_i(b)+r\pi$, then by \eqref{eq:energyshift}
+\[
+\theta_{i+1}(a)\ge F_{v_{i+1},a}(\theta_i(b))+r\pi\ge\theta_{i+1}(b)+r\pi .
+\]
+So $\Delta_j\ge r\pi$ and $m_j\ge r$ for all $j\ge T_r$. If $r\ge1$ and $T_r=i+1<\infty$, then $\theta_i(a)<\theta_i(b)+r\pi$, and by \eqref{eq:energyshift}
+\[
+\theta_{i+1}(a)<F_{v_{i+1},a}(\theta_i(b))+r\pi\le\theta_{i+1}(b)+\delta+r\pi .
+\]
+Hence $m_{T_r}\le r+\kappa(\delta)$, and this also holds for $r=0$. On the event $\{T_r\le n\}$ let $\tau=\min(T_{r+1},n)\ge T_r$. Then $m_\tau\ge r$, and $m_\tau\ge r+1$ if $T_{r+1}\le n$. By optional stopping and \eqref{eq:martingale} we have on this event
+\begin{align*}
+r+\Prob(T_{r+1}\le n\mid\cF_{T_r})&\le\Ex[m_\tau\mid\cF_{T_r}]\le\Ex[W_\tau\mid\cF_{T_r}]+\omega(\delta)\\
+&\le W_{T_r}+n\Delta\cN+\omega(\delta)\le r+\kappa(\delta)+n\Delta\cN+2\omega(\delta) .
+\end{align*}
+So $\Prob(T_{r+1}\le n)\le\eta_n\Prob(T_r\le n)$ for all $r\ge0$, and $\Prob(T_k\le n)\le\eta_n^k$. By Lemma~\ref{lem:twogaps}(ii) $X_n([a,b])\ge k+1$ implies $\Delta_n\ge k\pi$, that is, $T_k\le n$.
+\end{proof}
+\section{A distortion inequality}\label{sec:distortion}
+
+This section is deterministic. It contains the step that is new in comparison with the earlier estimates for two eigenvalues.
+
+\begin{lemma}\label{lem:distortion}
+Let $j\ge1$ and $v_1,\dots,v_j\in\R$, and let $a'<a<b<b'$ be such that $\theta_j(a')-\theta_j(b')<\pi$. Then
+\[
+\sin\bigl(\theta_j(a)-\theta_j(b)\bigr)\cdot\sin\bigl(\theta_j(a')-\theta_j(b')\bigr)\le Q:=\frac{(b-a)(b'-a')}{(a-a')(b'-b)} .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\psi_E=\theta_j(E)-\theta_j(b')$. Since $\theta_j$ is strictly decreasing, $0=\psi_{b'}<\psi_b<\psi_a<\psi_{a'}<\pi$. We consider the function $G(E)=\cot\psi_E$.
+
+\emph{Step 1: $G$ is a rational function that maps the upper half-plane $\C_+$ into itself.} By \eqref{eq:derivatives} $\cot\theta_1(E)=E-v_1$ and $\cot\theta_i(E)=E-v_i-1/\cot\theta_{i-1}(E)$ for $i\ge2$. By induction $g(E)=\cot\theta_j(E)$ is a rational function of $E$ that is real on $\R$ and maps $\C_+$ into itself, because $z\mapsto-1/z$ does so. With $\vartheta=\theta_j(b')$ we have
+\[
+G=\frac{g\cos\vartheta+\sin\vartheta}{\cos\vartheta-g\sin\vartheta} .
+\]
+This is the image of $g$ under a real M\"obius map with determinant $1$, and so $G$ has the same properties.
+
+\emph{Step 2: partial fractions.} A rational function that is real on $\R$ and maps $\C_+$ into itself maps $\C\setminus\R$ into itself, so all its poles are real. Near a real pole of order at least $2$, or near a simple pole with a positive residue, the image of $\C_+$ meets the lower half-plane. The same argument at infinity shows that the function is $\alpha E+O(1)$ there with $\alpha\ge0$. Hence
+\[
+G(E)=\alpha E+\beta+\sum_i\frac{\gamma_i}{p_i-E},\qquad\alpha\ge0,\ \beta\in\R,\ \gamma_i>0,\ p_i\in\R,
+\]
+with finitely many terms. For $a'\le E<b'$ we have $\psi_E\in(0,\pi)$, so $G$ is finite there. Therefore every $p_i$ satisfies $p_i<a'$ or $p_i\ge b'$.
+
+\emph{Step 3: comparison of increments.} We claim that
+\begin{equation}\label{eq:increments}
+G(b)-G(a)\le Q\,\bigl(G(a)-G(a')\bigr) .
+\end{equation}
+It is enough to show this for each term of the sum. For the term $\alpha E$ the increments are $\alpha(b-a)$ and $\alpha(a-a')$, and $\frac{b-a}{a-a'}\le Q$. For the term $\frac{\gamma_i}{p_i-E}$ the increments are
+\[
+\frac{\gamma_i(b-a)}{(p_i-a)(p_i-b)}>0\qquad\text{and}\qquad\frac{\gamma_i(a-a')}{(p_i-a')(p_i-a)}>0,
+\]
+and the quotient of the first and the second is $\frac{b-a}{a-a'}\cdot\frac{p_i-a'}{p_i-b}$. If $p_i\ge b'$, then
+\[
+\frac{p_i-a'}{p_i-b}=1+\frac{b-a'}{p_i-b}\le1+\frac{b-a'}{b'-b}=\frac{b'-a'}{b'-b} ,
+\]
+and the quotient is at most $Q$. If $p_i<a'$, then $0<\frac{p_i-a'}{p_i-b}<1$, and the quotient is at most $\frac{b-a}{a-a'}\le Q$.
+
+\emph{Step 4: conclusion.} Since $\cot x-\cot y=\frac{\sin(y-x)}{\sin x\,\sin y}$, the inequality \eqref{eq:increments} says that
+\[
+\frac{\sin(\psi_a-\psi_b)}{\sin\psi_a\,\sin\psi_b}\le Q\,\frac{\sin(\psi_{a'}-\psi_a)}{\sin\psi_{a'}\,\sin\psi_a} .
+\]
+All sines are positive. So $\sin(\psi_a-\psi_b)\sin\psi_{a'}\le Q\sin\psi_b\,\sin(\psi_{a'}-\psi_a)\le Q$, and this is the assertion, because $\psi_a-\psi_b=\theta_j(a)-\theta_j(b)$ and $\psi_{a'}=\theta_j(a')-\theta_j(b')$.
+\end{proof}
+
+If one does not estimate the factors $\sin\psi_b$ and $\sin(\psi_{a'}-\psi_a)$ by $1$ in Step~4, one gets a little more: a cross-ratio of the four directions $\theta_j(a'),\theta_j(a),\theta_j(b),\theta_j(b')$ is at most the corresponding cross-ratio $Q$ of the four energies. For $j=1$ there is equality.
+
+\begin{corollary}\label{cor:enlarge}
+Let $\delta=b-a>0$, $C_1\ge80$, $a'=a-C_1\delta$, $b'=b+C_1\delta$ and $j\ge1$. If $\theta_j(a)-\theta_j(b)\ge\frac14$, then $\theta_j(a')-\theta_j(b')\ge\pi-\frac{20}{C_1}$.
+\end{corollary}
+
+\begin{proof}
+Let $\Delta'=\theta_j(a')-\theta_j(b')$. We may assume that $\Delta'<\pi$. By continuity there is $b_0\in(a,b]$ with $\theta_j(a)-\theta_j(b_0)=\frac14$. Lemma~\ref{lem:distortion} for $a'<a<b_0<b'$ gives
+\[
+\sin\tfrac14\,\sin\Delta'\le\frac{\delta\,(2C_1+1)\delta}{(C_1\delta)^2}\le\frac3{C_1} .
+\]
+Since $\sin\frac14>0.247$ and $C_1\ge80$, we get $\sin\Delta'\le\frac{12.2}{C_1}<\sin\frac14$. On the other hand $\Delta'\ge\theta_j(a)-\theta_j(b)\ge\frac14$. So $\Delta'>\pi-\frac14$, and $\pi-\Delta'\le\frac\pi2\sin\Delta'\le\frac{20}{C_1}$.
+\end{proof}
+
+In words: if the left gap for $I=[a,b]$ is at least $\frac14$, then the left gap for an interval that is longer by a large \emph{constant} factor is almost $\pi$ or larger.
+\section{The two-eigenvalue estimate}\label{sec:minami}
+
+In this section $0<\abs\la\le\la_0\le\frac14$. By (A1) and H\"older's inequality
+\begin{equation}\label{eq:kappaL4}
+\kappa(t)\le Ct^{3/4}\qquad(t>0) .
+\end{equation}
+We also write (A2) in the form $\abs{\cN(E)-\cN(E')}\le D\abs{E-E'}$ with $D=D(\la)$. Nothing else from Theorem~A is used in the proof of Theorem~\ref{thm:minami}.
+
+\begin{lemma}[one-sided intervals]\label{lem:edge}
+Let $\la\ne0$ be arbitrary. For $a\in\R$ and $n\ge1$
+\[
+\Prob\bigl(X_n([a,\infty))\ge2\bigr)\le\Prob\bigl(X_n([a,\infty))\ge1\bigr)^2\le\bigl[(n+1)(1-\cN(a))\bigr]^2 .
+\]
+\end{lemma}
+
+\begin{proof}
+For $i\le j$ let $X_{[i,j]}$ be the number of eigenvalues in $[a,\infty)$ of the restriction of $H$ to $\{i,\dots,j\}$, and let $X_{[i,j]}=0$ if $i>j$. If one site is removed from a box, the matrix is compressed to a subspace of codimension one. By Cauchy's interlacing theorem this does not increase the number of eigenvalues in $[a,\infty)$, and lowers it by at most $1$.
+
+Let $\tau$ be the least $j$ with $X_{[1,j]}\ge1$. If $X_{[1,n]}\ge2$, then $\tau\le n$. After the removal of the site $\tau$ the box splits, and $X_{[1,\tau-1]}+X_{[\tau+1,n]}\ge1$. By the choice of $\tau$ we have $X_{[1,\tau-1]}=0$, so $X_{[\tau+1,n]}\ge1$. The event $\{\tau=j\}$ depends only on $v_1,\dots,v_j$. By independence
+\[
+\Prob(X_{[1,n]}\ge2)\le\sum_{j=1}^n\Prob(\tau=j)\,\Prob(X_{[j+1,n]}\ge1)\le\Prob(\tau\le n)\,\Prob(X_{[1,n]}\ge1),
+\]
+and $\{\tau\le n\}=\{X_{[1,n]}\ge1\}$. This is the first inequality.
+
+Let $u_n=\Ex X_{[1,n]}$ and $u_0=0$. If we remove the site $n+1$ from a box with $n+1+l$ sites, we get $u_{n+1+l}\ge u_n+u_l$. So $u_{k(n+1)}\ge ku_n$ for all $k\ge1$. Since eigenvalues are simple, $\abs{X_n([a,\infty))-X_n((a,\infty))}\le1$, and hence $u_k/k\to1-\cN(a)$. We divide by $k(n+1)$, let $k\to\infty$ and get $\frac{u_n}{n+1}\le1-\cN(a)$. Finally $\Prob(X_{[1,n]}\ge1)\le u_n$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:minami}]
+We may replace $I$ by its closure, since this does not change $\abs I$. So let $I=[a,b]$, $\delta=b-a\in(0,\frac12)$ and $n=\abs\Omega$. By \eqref{eq:kappaL4} we can fix a number $C_1\ge80$ that depends only on $\la$ such that $\kappa(20/C_1)\le\frac12$. Let
+\[
+a'=a-C_1\delta,\qquad b'=b+C_1\delta,\qquad\delta'=b'-a'=(2C_1+1)\delta .
+\]
+
+\emph{Case 1: $\delta'>\frac12$.} Then $\delta$ is bounded from below by a positive number that depends only on $\la$, and \eqref{eq:minami} is trivial if $C$ is large.
+
+\emph{Case 2: $\delta'\le\frac12$, and $b'>\Est$ or $a'<-\Est$.} Let first $b'>\Est$. If $a>\Est$, then $X_n(I)=0$. If $a\le\Est$, then $0\le\Est-a<(C_1+1)\delta$. Since $\cN(\Est)=1$, (A2) gives $1-\cN(a)\le D(C_1+1)\delta$. By Lemma~\ref{lem:edge}
+\[
+\Prob(X_n(I)\ge2)\le\Prob\bigl(X_n([a,\infty))\ge2\bigr)\le\bigl[2nD(C_1+1)\delta\bigr]^2 .
+\]
+The case $a'<-\Est$ follows by symmetry: the unitary map $u_j\mapsto(-1)^ju_j$ transforms $H_\Omega$ into $-H_\Omega$ with the potential $-v$ in place of $v$, and $-v$ has the law of $v$. So $X_n([a,b])$ has the law of $X_n([-b,-a])$.
+
+\emph{Case 3: $\delta'\le\frac12$ and $[a',b']\subset\Kst$.} Let $\tau$ be the least $j\in\{1,\dots,n\}$ with $\Delta_j\ge\frac14$, and $\tau=\infty$ if there is none. Recall that $\Delta_0=0$. Suppose that $X_n(I)\ge2$. By Lemma~\ref{lem:twogaps}(ii) $\Delta_n\ge\pi$, so $\tau\le n$. By \eqref{eq:gapgrowth}, with $\La<9$,
+\[
+\Delta_\tau\le9\cdot\tfrac14+\delta<2.75<\pi-\tfrac14 .
+\]
+By Lemma~\ref{lem:twogaps}(i) it follows that $\Delta_\tau^+\ge\pi-\Delta_\tau>\frac14$. The event $\{\tau=j\}$ depends only on $v_1,\dots,v_j$, and $\Delta_j^+$ depends only on $v_{j+1},\dots,v_n$ and has the law of $\Delta_{n-j}$. Hence
+\begin{equation}\label{eq:product}
+\Prob(X_n(I)\ge2)\le\sum_{j=1}^n\Prob(\tau=j)\,\Prob\bigl(\Delta_{n-j}\ge\tfrac14\bigr)\le\Prob\bigl(\max_{0\le j\le n}\Delta_j\ge\tfrac14\bigr)^2 .
+\end{equation}
+
+Let $m'_j=h_{a'}(\theta_j(a'))-h_{a'}(\theta_j(b'))$ be the quantity $m_j$ of Section~\ref{sec:stopping} for the interval $[a',b']$. Suppose that $\Delta_j\ge\frac14$. Then $j\ge1$, and by Corollary~\ref{cor:enlarge} the path $[\theta_j(b'),\theta_j(a')]$ has length at least $\pi-\frac{20}{C_1}$. So either its length is at least $\pi$ and $m'_j\ge1$, or it is an arc whose complement has length at most $\frac{20}{C_1}$, and then $m'_j\ge1-\kappa(\frac{20}{C_1})\ge\frac12$. By Lemma~\ref{lem:stopping}(a) for the interval $[a',b']$, by (A2), Lemma~\ref{lem:omega} and \eqref{eq:kappaL4}
+\begin{align*}
+\Prob\bigl(\max_{0\le j\le n}\Delta_j\ge\tfrac14\bigr)&\le\Prob\bigl(\max_{0\le j\le n}m'_j\ge\tfrac12\bigr)\le2\bigl(n(\cN(b')-\cN(a'))+\omega(\delta')\bigr)\\
+&\le2nD\delta'+C(\delta')^{3/4}\log\tfrac1{\delta'}\le C\bigl(n\delta+\delta^{3/4}\log\tfrac1\delta\bigr) .
+\end{align*}
+We insert this in \eqref{eq:product} and get \eqref{eq:minami}. The inequality \eqref{eq:minamibeta} follows from $(x+y)^2\le2x^2+2y^2$ and $\delta^{3/2}\log^2\frac1\delta\le C_\beta\delta^{1+\beta}$ for $\beta<\frac12$.
+\end{proof}
+\section{The density of states is positive inside the spectrum}\label{sec:positivity}
+
+In this section $0<\abs\la\le\la_0\le\frac14$. We prove Theorem~\ref{thm:poisson}(a). For $\abs{E_0}\ge\Est$ see (A3). Let $\abs E<\Est$, and let $f_E$ be a fixed Borel version of the density of $\nu_E$. We write $\abs Z$ for the Lebesgue measure of a Borel set $Z\subset\PP$.
+
+\begin{lemma}\label{lem:positive}
+Let $\abs E<\Est$. Then $f_E>0$ almost everywhere on $\PP$.
+\end{lemma}
+
+\begin{proof}
+Let $Z=\{f_E=0\}$. Then $0=\nu_E(Z)=\frac12\sum_v\nu_E(T_{v,E}^{-1}Z)$, and therefore $\abs{T_{v,E}^{-1}Z\setminus Z}=0$ for $v=\pm\la$. Let $\cS$ be the set of all $g\in\SL_2(\R)$ with $\abs{g^{-1}Z\setminus Z}=0$, where $g$ acts on $\PP$. So $A_{\la,E},A_{-\la,E}\in\cS$. We use three properties of $\cS$.
+\begin{itemize}
+\item $\cS$ is a semigroup. For $g,h\in\cS$ we have $(gh)^{-1}Z=h^{-1}(g^{-1}Z)$. Up to null sets $g^{-1}Z\subset Z$ and $h^{-1}Z\subset Z$, and $h^{-1}$ preserves null sets.
+\item $\cS$ is closed. If $g_i\to g$ in $\SL_2(\R)$, then $\one_Z\circ g_i\to\one_Z\circ g$ in $L^1(\PP)$. (Approximate $\one_Z$ in $L^1$ by a continuous function and use that the Jacobians are bounded.)
+\item If $g\in\cS$ is elliptic, that is $\abs{\tr g}<2$, then $g^{-1}\in\cS$. Indeed $g$ is conjugate to a rotation, so $g^{-1}$ is a limit of positive powers of $g$.
+\end{itemize}
+
+\emph{Step 1: $\cS$ contains a non-trivial closed group.} We have $\min_{v=\pm\la}\abs{E-v}=\babs{\abs E-\abs\la}<2$. So one of the two letters is elliptic, say $A=A_{v,E}$ with $v\in\{\la,-\la\}$. Let $A'=A_{-v,E}$ be the other one, and $t=2v$. Then $A^{-1}\in\cS$, and by a short computation (compare \eqref{eq:unipotent})
+\[
+U:=A'A^{-1}=\begin{pmatrix}1&t\\0&1\end{pmatrix}\in\cS,\qquad Y:=A^{-1}A'=\begin{pmatrix}1&0\\-t&1\end{pmatrix}\in\cS,\qquad\tr UY=2-t^2 .
+\]
+Since $0<\abs t\le\frac12$, the matrix $UY$ is elliptic. So $(UY)^{-1}\in\cS$, and
+\[
+Y^{-1}=(UY)^{-1}U\in\cS,\qquad U^{-1}=Y(UY)^{-1}\in\cS .
+\]
+Hence $\cS$ contains the closed subgroup $\Gamma$ of $\SL_2(\R)$ generated by $U$ and $Y$.
+
+\emph{Step 2: $\Gamma=\SL_2(\R)$.} Let $B_0=Y$ and $B_{i+1}=B_iUB_i^{-1}\in\Gamma$. If $(a_i,c_i)$ is the first column of $B_i$, then
+\[
+B_{i+1}=\begin{pmatrix}1-ta_ic_i&ta_i^2\\-tc_i^2&1+ta_ic_i\end{pmatrix},\qquad\text{so}\quad c_{i+1}=-tc_i^2,\quad a_{i+1}=1-ta_ic_i,\quad a_0=1,\ c_0=-t .
+\]
+Therefore $\abs{c_i}=\abs t^{2^{i+1}-1}$, so that $c_i\ne0$, $\abs{c_i}\le\abs t$ and $c_i\to0$. Moreover $\abs{a_{i+1}}\le1+t^2\abs{a_i}$, so the sequence $(a_i)$ is bounded and $a_i\to1$. It follows that $B_i\to U$ and $B_i\ne U$ for all $i$. Hence $\Gamma$ is not discrete. By Cartan's theorem $\Gamma$ is a Lie group, and its Lie algebra $\mathfrak g\subset\slt$ is not $0$. Let $e=\bigl(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\bigr)$ and $f=\bigl(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\bigr)$. The space $\mathfrak g$ is invariant under $\Ad U=\exp(t\ad e)$ and $\Ad Y=\exp(-t\ad f)$. Since $\ad e$ and $\ad f$ are nilpotent on $\slt$, they are polynomials in $\Ad U-1$ and $\Ad Y-1$, respectively. So $\mathfrak g$ is invariant under $\ad e$ and $\ad f$. A nilpotent map has a non-zero kernel on every non-zero invariant subspace, and the kernels of $\ad e$ and $\ad f$ on $\slt$ are $\R e$ and $\R f$. Hence $e,f,[e,f]\in\mathfrak g$, so $\mathfrak g=\slt$. Since $\SL_2(\R)$ is connected, $\Gamma=\SL_2(\R)$.
+
+\emph{Step 3: conclusion.} Now $\cS=\SL_2(\R)$ contains all rotations. Let $R_\alpha$ be the rotation of $\PP$ by $\alpha$. By Fubini's theorem
+\[
+0=\int_0^\pi\abs{R_\alpha^{-1}Z\setminus Z}\,d\alpha=\abs Z\cdot\abs{\PP\setminus Z} .
+\]
+Since $\int f_E=1$, the set $\PP\setminus Z$ has positive measure. So $\abs Z=0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:poisson}(a)]
+Let $\abs{E_0}<\Est$. By Lemma~\ref{lem:positive} the function $F_{E_0}(t)=f_{E_0}(\arctan t)/(1+t^2)$ is positive for almost every $t\in\R$. So both integrals in the formula for $\cN'(E_0)$ in (A3) are positive.
+\end{proof}
+\section{Poisson statistics}\label{sec:poisson}
+
+The first lemma holds for every $\la\ne0$. Its part (i) is also used in Section~\ref{sec:necessity}.
+
+\begin{lemma}\label{lem:additivity}
+Let $\la\neq0$. The following holds uniformly for $a<b$ in $\Kst$.
+\begin{enumerate}
+\item[(i)] $\Ex X_n((a,b])-n(\cN(b)-\cN(a))\to0$ as $n\to\infty$ and $b-a\to0$.
+\item[(ii)] For $1\le q<n$ let $X^{(1)}$ and $X^{(2)}$ be the numbers of eigenvalues in $(a,b]$ of the restrictions of $H$ to $\{1,\dots,q\}$ and $\{q+1,\dots,n\}$. Then
+\[
+\Prob\bigl(X_n((a,b])\ne X^{(1)}+X^{(2)}\bigr)\to0
+\]
+as $\min(q,n-q)\to\infty$ and $b-a\to0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Fix $0<\eps<\frac1{10}$, and let $\dist$ be the distance in $\R$. For $1\le q\le n$ we consider the two events
+\begin{enumerate}
+\item[(g1)] $\dist\bigl(\theta_q(a)-\theta_q(b),\pi\Z\bigr)\le2\eps$,
+\item[(g2)] $\dist\bigl(\theta_q(a),y_0+\pi\Z\bigr)>5\eps$, where $y_0$ is a real random variable that is independent of $v_1,\dots,v_q$ (for example a constant).
+\end{enumerate}
+Let $s$ and $c$ be the constants of Lemma~\ref{lem:contraction}.
+
+\emph{The event \textup{(g1)}.} Let $1\le\ell\le q$ be such that $(b-a)\La^\ell\le\frac\eps4$, and let $y$ be the image of $\theta_{q-\ell}(b)$ under $F_{v_q,a}\circ\dots\circ F_{v_{q-\ell+1},a}$. By the argument for \eqref{eq:gapgrowth}, applied $\ell$ times, $\abs{y-\theta_q(b)}\le(b-a)\La^\ell\le\frac\eps4$, because $\La\ge2$. The points $\theta_q(a)$ and $y$ are the images of $\theta_{q-\ell}(a)$ and $\theta_{q-\ell}(b)$ under the same $\ell$ maps, which are independent of these two points. By Lemma~\ref{lem:contraction} and Markov's inequality $\dist(\theta_q(a)-y,\pi\Z)\le\frac\pi2\eps$ outside an event of probability at most $C\eps^{-s}e^{-c\ell}$. Outside this event (g1) holds.
+
+\emph{The event \textup{(g2)}.} The direction of $\theta_q(a)$ is $M_q(a)e_0$. Let $x$ be a random direction with the law $\nu_a$ that is independent of the potential and of $y_0$. Then $M_q(a)x$ has the law $\nu_a$ and is independent of $y_0$. By Lemma~\ref{lem:contraction} its distance in $\PP$ from $\theta_q(a)$ is at most $\frac\pi2\eps$ outside an event of probability at most $C\eps^{-s}e^{-cq}$. If (g2) fails and this distance is at most $\frac\pi2\eps$, then $M_q(a)x$ is in the arc of length $14\eps$ with the centre $y_0$. So (g2) fails with probability at most $\kappa(14\eps)+C\eps^{-s}e^{-cq}$.
+
+We let $q\to\infty$ and $b-a\to0$, and choose $\ell\to\infty$ with $(b-a)\La^\ell\to0$ and $\ell\le q$. It follows that the probability that (g1) fails tends to $0$, and the upper limit of the probability that (g2) fails is at most $\kappa(14\eps)$, uniformly in $a$, $b$ and $y_0$.
+
+(i) Let $q=n$ and $y_0=\frac\pi2$. The function $r_E(x)=\lceil\frac x\pi-\frac12\rceil-h_E(x)$ has the period $\pi$, and it is equal to $-h_E$ on $(-\frac\pi2,\frac\pi2]$. So $\abs{r_E}\le1$, and $\abs{r_a-r_b}\le\omega(b-a)$. By \eqref{eq:oscillation} and \eqref{eq:mW}
+\[
+X_n((a,b])=W_n+r_a(\theta_n(a))-r_b(\theta_n(b)),
+\]
+and $\Ex W_n=n(\cN(b)-\cN(a))$ by \eqref{eq:martingale}. If (g1) and (g2) hold, then $\theta_n(b)$ is congruent modulo $\pi$ to a point at distance at most $2\eps$ from $\theta_n(a)$, and there is no point of $\frac\pi2+\pi\Z$ between these two points. Hence $\abs{r_a(\theta_n(a))-r_a(\theta_n(b))}\le\kappa(2\eps)$. Therefore
+\[
+\babs{\Ex X_n((a,b])-n(\cN(b)-\cN(a))}\le\omega(b-a)+\kappa(2\eps)+2\,\Prob\bigl(\text{(g1) or (g2) fails}\bigr) .
+\]
+We let $n\to\infty$ and $b-a\to0$, and then $\eps\to0$. By Lemma~\ref{lem:stationary}(iv) and Lemma~\ref{lem:rotation}(iii) the right side tends to $0$.
+
+(ii) We apply \eqref{eq:matching} at $j=q$ to the three boxes. The site $q$ is the right end of the first box, where the right phase is $\frac\pi2$, and $\{q+1,\dots,n\}$ begins to the right of $q$ with the left phase $0$. So an energy $E$ is an eigenvalue of $H$ restricted to $\{1,\dots,q\}$, to $\{q+1,\dots,n\}$ and to $\{1,\dots,n\}$ if and only if, respectively,
+\[
+-\theta_q(E)\in\tfrac\pi2+\pi\Z,\qquad\vphi_q(E)\in\pi\Z,\qquad\vphi_q(E)-\theta_q(E)\in\pi\Z .
+\]
+The three functions $-\theta_q$, $\vphi_q$ and $\vphi_q-\theta_q$ are continuous and strictly increasing. We use the estimates above for $\theta_q$ with $y_0=\frac\pi2$ and with $y_0=\vphi_q(a)$, which is independent of $v_1,\dots,v_q$, and by \eqref{eq:reflection} we use them also for $\vphi_q$, with $n-q$ in place of $q$ and $y_0=\frac\pi2$. It follows that outside an event whose probability has an upper limit of at most $3\kappa(14\eps)$ we have:
+\begin{itemize}
+\item $\theta_q(a)-\theta_q(b)$ and $\vphi_q(b)-\vphi_q(a)$ differ by at most $2\eps$ from $k_1\pi$ and $k_2\pi$ with integers $k_1,k_2\ge0$;
+\item at $E=a$ each of the three functions has a distance larger than $5\eps$ from the set $\frac\pi2+\pi\Z$, $\pi\Z$ and $\pi\Z$, respectively.
+\end{itemize}
+The increments of the three functions over $(a,b]$ are then $k_1\pi$, $k_2\pi$ and $(k_1+k_2)\pi$ up to errors of at most $2\eps$, $2\eps$ and $4\eps$. So the numbers of eigenvalues in $(a,b]$ are $k_1$, $k_2$ and $k_1+k_2$. We let $\eps\to0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:poisson}(b)]
+\emph{The case $\abs{E_0}\ge\Est$.} By the symmetry in Case~2 of the proof of Theorem~\ref{thm:minami} we may assume that $E_0\ge\Est$. Then $\cN(E_0)=1$ and $\cN'(E_0)=0$. By Lemma~\ref{lem:edge}
+\[
+\Prob\bigl(\zeta_n([-r,\infty))\ge1\bigr)\le(n+1)\bigl(1-\cN(E_0-\tfrac rn)\bigr)\to0\qquad(n\to\infty)
+\]
+for every $r>0$. So $\zeta_n$ converges to the empty configuration.
+
+\emph{The case $\abs{E_0}<\Est$.} Let $\rho=\cN'(E_0)$. By part (a) and (A3) $\rho\in(0,\infty)$. Let $\alpha<\beta$, let $U_1,\dots,U_r$ be disjoint intervals $U_l=(\alpha_l,\beta_l]\subset(\alpha,\beta]$, and put
+\[
+I_l=E_0+\tfrac1nU_l,\qquad I=E_0+\tfrac1n[\alpha,\beta] .
+\]
+For large $n$ these intervals are in $\Kst$. We fix $m\ge1$ and divide $\{1,\dots,n\}$ into $m$ consecutive boxes $\Omega_1,\dots,\Omega_m$ with $n_i=\frac nm+O(1)$ sites.
+
+\emph{Step 1: the box splits.} We apply Lemma~\ref{lem:additivity}(ii) $m-1$ times for each $l$. As $n\to\infty$, the probability that $X_n(I_l)=\sum_iX_{\Omega_i}(I_l)$ for all $l$ tends to $1$. The vectors $Z_i=(X_{\Omega_i}(I_l))_{1\le l\le r}$, $1\le i\le m$, are independent.
+
+\emph{Step 2: moments.} By Lemma~\ref{lem:additivity}(i) and the definition of $\rho$
+\begin{equation}\label{eq:firstmoment}
+\Ex X_{\Omega_i}(I_l)=n_i\Bigl[\cN\bigl(E_0+\tfrac{\beta_l}n\bigr)-\cN\bigl(E_0+\tfrac{\alpha_l}n\bigr)\Bigr]+o(1)=\frac{\rho\abs{U_l}}m+o(1)\qquad(n\to\infty).
+\end{equation}
+Let $Y_i=X_{\Omega_i}(I)$. By Theorem~\ref{thm:minami} $\limsup_n\Prob(Y_i\ge2)\le C(\beta-\alpha)^2m^{-2}$. By Lemma~\ref{lem:stopping}(b) $\Prob(Y_i\ge k+1)\le\eta^k$, where $\eta\to\rho(\beta-\alpha)/m$ as $n\to\infty$. So for $m>2\rho(\beta-\alpha)$
+\begin{equation}\label{eq:secondmoment}
+\limsup_{n\to\infty}\Ex[Y_i;Y_i\ge2]=\limsup_{n\to\infty}\Bigl(2\,\Prob(Y_i\ge2)+\sum_{k\ge2}\Prob(Y_i\ge k+1)\Bigr)\le\frac{C'}{m^2},
+\end{equation}
+where $C'$ does not depend on $m$.
+
+\emph{Step 3: the joint law of the counts.} Let $t\in\R^r$. For $z\in\Z_{\ge0}^r$ with $\abs z=\sum_lz_l$ the number
+\[
+e^{it\cdot z}-1-\sum_lz_l(e^{it_l}-1)
+\]
+is $0$ if $\abs z\le1$, and its modulus is at most $2+2\abs z\le3\abs z$ if $\abs z\ge2$. We insert $z=Z_i$. Since $\abs{Z_i}\le Y_i$, \eqref{eq:firstmoment} and \eqref{eq:secondmoment} give with $w=\rho\sum_l\abs{U_l}(e^{it_l}-1)$
+\[
+\limsup_{n\to\infty}\Bigl|\Ex e^{it\cdot Z_i}-1-\frac wm\Bigr|\le\frac{3C'}{m^2} .
+\]
+Since $\operatorname{Re}w\le0$, we have $\abs{e^{w/m}}\le1$, and $\abs{e^{w/m}-1-\frac wm}\le\frac{\abs w^2}{m^2}$ for $m\ge\abs w$. We compare the products of $m$ factors of modulus at most $1$ and use Step~1:
+\[
+\limsup_{n\to\infty}\Bigl|\Ex\exp\Bigl(i\sum_lt_lX_n(I_l)\Bigr)-e^w\Bigr|\le\frac{3C'+\abs w^2}m .
+\]
+The left side does not depend on $m$, so it is $0$. Now $X_n(I_l)=\zeta_n(U_l)$, and $e^w$ is the characteristic function at $t$ of a vector of independent Poisson variables with the means $\rho\abs{U_l}$. Hence
+\begin{equation}\label{eq:joint}
+\bigl(\zeta_n(U_1),\dots,\zeta_n(U_r)\bigr)\to\bigl(\Pi(U_1),\dots,\Pi(U_r)\bigr)\qquad\text{in law},
+\end{equation}
+where $\Pi$ is the Poisson process on $\R$ with intensity $\rho\,dx$.
+
+\emph{Step 4: convergence of the point process.} Let $\psi$ be a continuous function with support in $(\alpha,\beta)$, and let $\eps>0$. There is a step function $\psi_\eps=\sum_lc_l\one_{U_l}$ with disjoint intervals $U_l=(\alpha_l,\beta_l]$ whose union is $(\alpha,\beta]$, such that $\abs{\psi-\psi_\eps}\le\eps$ on $(\alpha,\beta]$. Then $\babs{\int\psi\,d\zeta_n-\int\psi_\eps\,d\zeta_n}\le\eps\,\zeta_n((\alpha,\beta])$, and the same holds for $\Pi$. By \eqref{eq:joint} $\int\psi_\eps\,d\zeta_n\to\int\psi_\eps\,d\Pi$ in law. By \eqref{eq:firstmoment} for $m=1$ the expectation of $\zeta_n((\alpha,\beta])$ converges to $\rho(\beta-\alpha)$. So for every $\xi\in\R$
+\[
+\limsup_{n\to\infty}\babs{\Ex e^{i\xi\int\psi\,d\zeta_n}-\Ex e^{i\xi\int\psi\,d\Pi}}\le2\eps\abs\xi\rho(\beta-\alpha) .
+\]
+We let $\eps\to0$. So $\int\psi\,d\zeta_n\to\int\psi\,d\Pi$ in law for every continuous function $\psi$ with compact support. It is well known that this is equivalent to the convergence in law of $\zeta_n$ to $\Pi$ with respect to the vague topology.
+
+\emph{Step 5: the windows $[0,L]$.} Let $\zeta_n^L$ be the restriction of $\zeta_n$ to $[0,L]$, and let $\psi$ be a continuous function on $[0,L]$. For every $r>0$ we have $\limsup_n\Prob(\zeta_n(\{0\})\ge1)\le\lim_n\Ex\zeta_n((-r,0])=\rho r$ by \eqref{eq:firstmoment}, so $\Prob(\zeta_n(\{0\})\ge1)\to0$. If $\zeta_n(\{0\})=0$, then $\int\psi\,d\zeta_n^L=\int_{(0,L]}\psi\,d\zeta_n$. We approximate $\psi$ on $(0,L]$ by step functions as in Step~4 and get $\int\psi\,d\zeta_n^L\to\int_{[0,L]}\psi\,d\Pi$ in law. So $\zeta^L_n$ converges in law to the restriction of $\Pi$ to $[0,L]$.
+\end{proof}
+\section{The coupling must be small}\label{sec:necessity}
+
+In this section $\la\neq0$ is an arbitrary real number, and Theorem~A is not used. We prove Theorems~\ref{thm:necessary}, \ref{thm:hoelder} and~\ref{thm:wells}, and then a converse of Theorem~\ref{thm:poisson}(b).
+
+\begin{proof}[Proof of Theorem~\ref{thm:necessary}]
+By Lemma~\ref{lem:rotation}(ii) $\cN$ is continuous, and it is constant on both components of $\R\setminus\Kst$. So we may assume that $K\subset\Kst$. Let $I=[a,b]\subset K$, $\delta=b-a$, and suppose that $\Delta\cN=\cN(b)-\cN(a)>0$. Let $n=\lceil3/\Delta\cN\rceil$, so that
+\[
+3\le n\Delta\cN\le4 .
+\]
+Since $\cN$ is uniformly continuous, $n\to\infty$ as $\delta\to0$, uniformly in $I$. We show that $H_n$ has at least two eigenvalues in $I$ with a probability that is bounded from below.
+
+\emph{Step 1: the first moment.} By Lemma~\ref{lem:additivity}(i) there is $\delta_1\in(0,\frac12)$ such that $\Ex X_n(I)\ge n\Delta\cN-1\ge2$ for $\delta\le\delta_1$. We choose $\delta_1$ so small that also $n\ge31$ for $\delta\le\delta_1$.
+
+\emph{Step 2: the second moment.} We remove $15$ sites from $\{1,\dots,n\}$ such that $16$ boxes $\Omega_1,\dots,\Omega_{16}$ with at most $\frac n{16}+1$ sites remain. For these boxes the number $\eta$ of Lemma~\ref{lem:stopping}(b) is at most
+\[
+\bigl(\tfrac n{16}+1\bigr)\Delta\cN+2\omega(\delta)+\kappa(\delta)\le\tfrac14+\Delta\cN+2\omega(\delta)+\kappa(\delta) .
+\]
+By Lemma~\ref{lem:stationary}(iv) and Lemma~\ref{lem:rotation}(ii),(iii) this is at most $\frac12$ if $\delta\le\delta_2$ for some $\delta_2\in(0,\delta_1]$. Then $\Prob(X_{\Omega_i}(I)\ge k+1)\le2^{-k}$ for all $k\ge0$, and
+\[
+\Ex X_{\Omega_i}(I)^2=\sum_{k\ge0}(2k+1)\,\Prob(X_{\Omega_i}(I)\ge k+1)\le\sum_{k\ge0}(2k+1)2^{-k}=6 .
+\]
+By Cauchy's interlacing theorem the removal of one site changes the number of eigenvalues in $I$ by at most $1$. So $X_n(I)\le15+\sum_iX_{\Omega_i}(I)$, and there is an absolute constant $C_2$ with $\Ex X_n(I)^2\le C_2$.
+
+\emph{Step 3: a lower bound for the probability.} By the Cauchy--Schwarz inequality
+\[
+2\le\Ex X_n(I)\le1+\Ex[X_n(I);X_n(I)\ge2]\le1+\bigl(C_2\,\Prob(X_n(I)\ge2)\bigr)^{1/2},
+\]
+and therefore $\Prob(X_n(I)\ge2)\ge1/C_2$ for $\delta\le\delta_2$.
+
+\emph{Step 4: conclusion.} Let $q=\Delta\cN/\delta$, and suppose that $q\ge1$. Then $n\le\frac4{\Delta\cN}=\frac4{q\delta}\le\frac4\delta$. For $\delta\le\delta_2$ we insert $\abs\Omega=n$ in \eqref{eq:hypothesis} and get
+\[
+\frac1{C_2}\le\frac{16C_0}{q^2}+\frac{4C_0}q\,\delta^\beta\log^{C_0}\frac5\delta\le\frac{C_3}q ,
+\]
+where $C_3$ depends only on $C_0$ and $\beta$. So $q\le C_2C_3$. We have shown that $\cN(b)-\cN(a)\le C(b-a)$ for all $[a,b]\subset K$ with $b-a\le\delta_2$. Hence $\cN$ is Lipschitz on $K$.
+\end{proof}
+
+The proof of Theorem~\ref{thm:hoelder} uses the following formula for an arbitrary number of steps. For one step it is a formula of Duarte, Gorodetski and Kleptsyn \cite[Theorem~2.4 and Corollary~2.5]{DGK25}. Let $i\ge1$, and for $E\in\R$ let $\Phi_E=F_{v_i,E}\circ\dots\circ F_{v_1,E}$.
+
+\begin{lemma}\label{lem:DGK}
+Let $a<b$ be in $\Kst$, and let $x$ be a real random variable that is independent of $v_1,\dots,v_i$ and whose class modulo $\pi$ has the law $\nu_b$. Then $\Phi_a(x)\ge\Phi_b(x)$ and
+\[
+i\,(\cN(b)-\cN(a))=\Ex\bigl[h_a(\Phi_a(x))-h_a(\Phi_b(x))\bigr] .
+\]
+\end{lemma}
+
+\begin{proof}
+We may assume that $x\in[0,\pi)$, because $\Phi_a$, $\Phi_b$ commute with the translation by $\pi$ and $h_a(y+\pi)=h_a(y)+1$. The first assertion follows from \eqref{eq:energyshift}. By \eqref{eq:drift}, applied $i$ times,
+\[
+\Ex h_a(\Phi_a(x))=\Ex h_a(x)+i(1-\cN(a)),\qquad\Ex h_b(\Phi_b(x))=\Ex h_b(x)+i(1-\cN(b)) .
+\]
+The function $g=h_a-h_b$ has the period $\pi$. The classes of $x$ and of $\Phi_b(x)$ modulo $\pi$ have the same law $\nu_b$. So $\Ex g(\Phi_b(x))=\Ex g(x)$, and
+\[
+\Ex h_a(\Phi_b(x))=\Ex h_b(\Phi_b(x))+\Ex g(\Phi_b(x))=\Ex h_a(x)+i(1-\cN(b)) .
+\]
+We subtract this from the first equation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hoelder}]
+The unitary map $u_j\mapsto(-1)^ju_j$ shows that $\cN(-E)=1-\cN(E)$, and $\cN$ does not change if $\la$ is replaced by $-\la$. So we may assume that $\la>0$ and $E_0>0$. Then $\abs{E_0-\la}\le2$ and $E_0+\la>\frac52$. Let $\alpha'>\log2/\log\rho_0$ and let $O$ be a neighbourhood of $E_0$. We show that $\cN$ is not H\"older continuous of order $\alpha'$ on $O$, and that there is an energy $\bar E\in O$ at which $\cN$ is not differentiable.
+
+For $E>2-\la$ let $\rho(E)>1$ be the root of $\rho+\rho^{-1}=E+\la$. This is a strictly increasing smooth function, and $\rho(E_0)=\rho_0$. We choose a compact interval $J\subset O$ of positive length such that $\abs{E-\la}<2$ for all $E\in J$ and
+\[
+\alpha:=\frac{\log2}{\log\rho_1}<\min(\alpha',1),\qquad\text{where }\rho_1:=\min_J\rho>2 .
+\]
+This is possible, because $E_0$ is in the closed interval $[\la-2,\la+2]$ and $\rho$ is continuous. Since $\la>0$, we have $J\subset(\la-2,\la+2)\subset\Kst$. Constants $C,c>0$ in this proof do not depend on the parameters $h$ and $k$ below.
+
+\emph{Step 1: the hyperbolic letter.} Let $E\in J$ and $B_E=A_{-\la,E}$. This matrix has the trace $E+\la=\rho+\rho^{-1}$, $\rho=\rho(E)$, and
+\[
+B_E\begin{pmatrix}\rho\\1\end{pmatrix}=\rho\begin{pmatrix}\rho\\1\end{pmatrix},\qquad B_E\begin{pmatrix}1\\\rho\end{pmatrix}=\frac1\rho\begin{pmatrix}1\\\rho\end{pmatrix} .
+\]
+Let $x_+(E)=\arctan(1/\rho)\in(0,\frac\pi4)$ and $x_-(E)=\frac\pi2-x_+(E)$ be the directions of the two eigenvectors. Both are smooth functions of $E$ with
+\begin{equation}\label{eq:derfix}
+x_+'(E)<0<x_-'(E) .
+\end{equation}
+Let $x\in\PP$, $k\ge0$ and $u=B_E^ke_x$. If we write $e_x$ as a combination of $e_{x_+}$ and $e_{x_-}$, we see that $\abs{u\wedge e_{x_-}}=\rho^k\abs{e_x\wedge e_{x_-}}$. So $\abs u\ge\rho^k\,d(x,x_-)$, and by \eqref{eq:sine}
+\begin{equation}\label{eq:attract}
+d(B_E^kx,x_+(E))=\frac{d(x,x_+)}{\rho^k\abs{B_E^ke_x}}\le\frac1{\rho^{2k}\,d(x,x_-(E))} .
+\end{equation}
+
+\emph{Step 2: small arcs with large mass.} By Lemma~\ref{lem:stationary}(iv) there is $\eps_0\in(0,\frac12)$ with $\kappa(2\eps_0)\le\frac12$. For $y\in\PP$ and $r>0$ let $B(y,r)$ be the closed arc of length $2r$ with the centre $y$. Let $E\in J$, and let $x$ have the law $\nu_E$. By stationarity $M_k(E)x$ has the law $\nu_E$. With probability $2^{-k}$ all letters of $M_k(E)$ are equal to $B_E$, and with probability at least $\frac12$ the point $x$ is not in $B(x_-(E),\eps_0)$. By \eqref{eq:attract} there is a constant $C_4$ with
+\begin{equation}\label{eq:arcmass}
+\nu_E\bigl(B(x_+(E),r)\bigr)\ge2^{-k-1}\qquad\text{and}\qquad\sigma_E\bigl(B(x_-(E),r)\bigr)\ge2^{-k-1}\qquad\text{if }C_4\rho_1^{-2k}\le r\le1 .
+\end{equation}
+The second bound follows from the first one, because $\sigma_E=S_*\nu_E$ and $S(x_+(E))=x_-(E)$.
+
+\emph{Step 3: a connection from $x_+$ to $x_-$.} For $E\in J$ let $\Psi_i(E,x)$ be the image of $x\in\R$ under the $i$-th iterate of $F_{\la,E}$. We claim that there are $i\ge1$, a point $\bar E$ in the interior of $J$ and $l\in\Z$ with
+\begin{equation}\label{eq:connection}
+\Psi_i(\bar E,x_+(\bar E))=x_-(\bar E)+l\pi .
+\end{equation}
+Let $J=[E_1,E_2]$. The box with $i$ sites and with the constant potential $\la$ has the eigenvalues $\la+2\cos\frac{\pi l}{i+1}$, $1\le l\le i$. Since $J\subset(\la-2,\la+2)$, the number of these eigenvalues in $(E_1,E_2]$ tends to infinity as $i\to\infty$. By \eqref{eq:oscillation} $\Psi_i(E_1,0)-\Psi_i(E_2,0)\to\infty$. Since $0\le\Psi_i(E,x_+(E))-\Psi_i(E,0)\le\pi$ and $x_-$ is bounded, the continuous function $E\mapsto\Psi_i(E,x_+(E))-x_-(E)$ takes a value in $\pi\Z$ in the interior of $J$ if $i$ is large. We fix $i$, $\bar E$, $l$ and write $\Psi=\Psi_i$.
+
+\emph{Step 4: the connection is crossed when the energy changes.} At the point $(\bar E,x_+(\bar E))$ let
+\[
+e_1=-\partial_E\Psi,\qquad e_2=-\partial_x\Psi\cdot x_+'(\bar E),\qquad s_1=x_-'(\bar E) .
+\]
+By the chain rule $\partial_E\Psi$ is a sum of $i$ terms, one for each of the $i$ maps. By \eqref{eq:derivatives} they are all nonpositive, and the term of the first map is negative, because $\cos x_+(\bar E)\ne0$. So $e_1>0$. By \eqref{eq:derfix} and $\partial_x\Psi>0$ also $e_2>0$ and $s_1>0$. Since
+\[
+s_1e_2<(e_1+s_1)(e_1+e_2),
+\]
+we can fix a number $\varkappa>0$ with $\frac{s_1}{e_1+e_2}<\varkappa<\frac{e_1+s_1}{e_2}$. For small $h>0$ let
+\[
+a=\bar E-h,\qquad b=\bar E+\varkappa h .
+\]
+By Taylor's formula at $\bar E$, with an error $o(h)$ as $h\to0$,
+\begin{align*}
+\Psi(b,x_+(b))-x_-(a)-l\pi&=-\varkappa h(e_1+e_2)+hs_1+o(h),\\
+\Psi(a,x_+(b))-x_-(a)-l\pi&=he_1-\varkappa he_2+hs_1+o(h) .
+\end{align*}
+By the choice of $\varkappa$ the first number is at most $-3c_1h$ and the second one is at least $3c_1h$ for some $c_1>0$ and all small $h$. Since $\Psi$ is continuously differentiable, there is a constant $c_2\in(0,c_1]$ such that for small $h$
+\begin{equation}\label{eq:crossing}
+\Psi(b,x)\le x_-(a)+l\pi-c_2h\quad\text{and}\quad\Psi(a,x)\ge x_-(a)+l\pi+c_2h\qquad\text{if }\abs{x-x_+(b)}\le c_2h .
+\end{equation}
+
+\emph{Step 5: conclusion.} Let $h>0$ be small, and let $k\ge1$ be the least integer with $C_4\rho_1^{-2k}\le c_2h$. We use Lemma~\ref{lem:DGK} for $a$ and $b$. The integrand there is nonnegative. We consider the event that $v_1=\dots=v_i=\la$, which has the probability $2^{-i}$, and that $x\in B(x_+(b),c_2h)$ modulo $\pi$, which has a probability of at least $2^{-k-1}$ by \eqref{eq:arcmass}. On this event \eqref{eq:crossing} shows that the interval $[\Phi_b(x),\Phi_a(x)]$ contains, up to a translation by a multiple of $\pi$, the interval $[x_-(a)-c_2h,x_-(a)+c_2h]$. So by \eqref{eq:arcmass} the integrand is at least $2^{-k-1}$ there. It follows that
+\[
+i\,(\cN(b)-\cN(a))\ge2^{-i}\cdot2^{-2k-2} .
+\]
+By the choice of $k$ we have $\rho_1^{2k}\le C/h$ and hence $2^{2k}=(\rho_1^{2k})^\alpha\le Ch^{-\alpha}$. So
+\[
+\cN(\bar E+\varkappa h)-\cN(\bar E-h)\ge ch^\alpha
+\]
+for all small $h>0$, with $c>0$ independent of $h$. Since $\alpha<\alpha'$, $\cN$ is not H\"older continuous of order $\alpha'$ on $J\subset O$. Since $\alpha<1$, $\cN$ is not differentiable at $\bar E$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:wells}]
+The law of the potential does not change if $\la$ is replaced by $-\la$, so let $\la>0$. Let $l\ge1$ be so large that $\bar\mu:=\la+2\cos\frac\pi{l+1}$ satisfies $\bar\mu>E_1$ and $\bar\mu+\la>2$, and let $\rho_l>1$ be the number with $\rho_l+\rho_l^{-1}=\bar\mu+\la$. Let $k\ge1$ and $n=2l+2k-1$. We consider one potential on $\{1,\dots,n\}$: it is equal to $\la$ at the first $l$ sites and at the last $l$ sites, and equal to $-\la$ at the $2k-1$ sites between them. For this potential let $\mu_1>\mu_2$ be the two largest eigenvalues of $H_n$. Constants $C,C'$ in this proof do not depend on $k$.
+
+The restrictions of $H_n$ to the first $l$ sites and to the last $l$ sites both have the largest eigenvalue $\bar\mu$. The two sets of sites are not adjacent. So the two eigenvectors, extended by zero, span a plane on which the quadratic form of $H_n$ is equal to $\bar\mu\abs{\,\cdot\,}^2$, and $\mu_2\ge\bar\mu$ by the min-max principle.
+
+Let $u$ be the normalized eigenvector for $\mu_1$. By the Perron--Frobenius theorem we may assume that $u_j>0$ for all $j$, and $u$ is symmetric about the centre $c=l+k$ of the box. Let $w_j=u_j$ for $j<c$, $w_c=0$, and $w_j=-u_j$ for $j>c$. Then $w\perp u$, and so $\ang{w,H_nw}\le\mu_2\abs w^2$. Since $H_nu=\mu_1u$, the vector $(\mu_1-H_n)w$ vanishes at all sites except perhaps at $c-1$, $c$ and $c+1$, and it has the values $u_c$ at $c-1$ and $-u_c$ at $c+1$. Hence
+\[
+(\mu_1-\mu_2)\abs w^2\le\ang{w,(\mu_1-H_n)w}=u_{c-1}u_c+u_{c+1}u_c=2u_cu_{c+1} .
+\]
+Let $\rho>1$ be the number with $\rho+\rho^{-1}=\mu_1+\la$. Since $\mu_1\ge\bar\mu$, we have $\rho\ge\rho_l$. At the sites with the potential $-\la$ we have $u_{j+1}+u_{j-1}=(\rho+\rho^{-1})u_j$, and by the symmetry it follows that $u_{c\pm i}=\frac12u_c(\rho^i+\rho^{-i})$ for $0\le i\le k$. So $1\ge u_{c+k}\ge\frac12u_c\rho^k$, that is, $u_c\le2\rho^{-k}\le2\rho_l^{-k}$, and $u_{c+1}\le\rho u_c\le(2+2\la)u_c$. For large $k$ we also have $\abs w^2=1-u_c^2\ge\frac12$. Therefore
+\[
+\mu_1-\mu_2\le\delta:=C\rho_l^{-2k}\qquad\text{for all large }k .
+\]
+Both $\mu_1$ and $\mu_2$ are in $[\bar\mu,2+\la]\subset[E_1,2+\la]$. So for large $k$ there is an interval $I\subset[E_1,2+\la]$ of the length $\delta<\frac12$ that contains both of them. Our potential has the probability $2^{-n}$. By \eqref{eq:hypothesis} and since $\beta\le1$,
+\[
+2^{-2l-2k+1}\le\Prob(X_n(I)\ge2)\le C_0n^2\delta^2+C_0n\log^{C_0}\bigl(n+\tfrac1\delta\bigr)\,\delta^{1+\beta}\le C'k^{C'}\rho_l^{-2k(1+\beta)} .
+\]
+We take the root of order $2k$, let $k\to\infty$ and get $\rho_l^{1+\beta}\le2$. Since $\rho_l\to\rho_0$ as $l\to\infty$, this proves the theorem.
+\end{proof}
+
+\begin{proposition}\label{prop:converse}
+Let $\la\ne0$, $E_0\in\R$ and $\rho\in[0,\infty)$, and let $\zeta_n$ be as in Theorem~\ref{thm:poisson}. If $\zeta_n$ converges in law to the Poisson process with intensity $\rho\,dx$, then $\cN$ is differentiable at $E_0$, and $\cN'(E_0)=\rho$.
+\end{proposition}
+
+\begin{proof}
+We consider the right derivative of $\cN$ at $E_0$. The left one is treated in the same way, with intervals to the left of $E_0$. If $E_0\ge\Est$ or $E_0<-\Est$, then $\cN$ is constant on an interval $[E_0,E_0+h]$ with $h>0$, and $\zeta_n((0,x])=0$ for every $x>0$ and all large $n$. So the right derivative is $0$, and $\rho=0$. Now let $-\Est\le E_0<\Est$. For $x>0$ we put
+\[
+X_n^x=\zeta_n((0,x])=X_n\bigl((E_0,E_0+\tfrac xn]\bigr),\qquad M_n(x)=n\bigl[\cN(E_0+\tfrac xn)-\cN(E_0)\bigr] .
+\]
+By Lemma~\ref{lem:additivity}(i) and Lemma~\ref{lem:stopping}(b) we have $\Ex X_n^x=M_n(x)+o(1)$ and $\Prob(X_n^x\ge k+1)\le(M_n(x)+o(1))^k$ for $k\ge1$ as $n\to\infty$, uniformly for $x$ in bounded sets. So if $n$ is large and $M_n(x)\le\frac14$, then $\Ex(X_n^x)^2\le6$, as in Step~2 of the proof of Theorem~\ref{thm:necessary}.
+
+Let $x>0$ be so small that $6(1-e^{-\rho x})<\frac1{16}$. We claim that $M_n(x)\le\frac14$ for all large $n$. Otherwise, since $\cN$ is continuous, there are infinitely many $n$ for which there is $x_n\in(0,x)$ with $M_n(x_n)=\frac14$. By the Cauchy--Schwarz inequality
+\[
+\tfrac14+o(1)=\Ex X_n^{x_n}\le\bigl(6\,\Prob(X_n^{x_n}\ge1)\bigr)^{1/2}\le\bigl(6\,\Prob(X_n^x\ge1)\bigr)^{1/2}\longrightarrow\bigl(6(1-e^{-\rho x})\bigr)^{1/2}<\tfrac14 ,
+\]
+a contradiction. So the second moments of the variables $X_n^x$ are bounded for large $n$. These variables converge in law to a Poisson variable with mean $\rho x$, because the limit process has almost surely no point at $0$ and at $x$. Hence $\Ex X_n^x\to\rho x$, and $M_n(x)\to\rho x$, that is, $\frac nx\bigl[\cN(E_0+\frac xn)-\cN(E_0)\bigr]\to\rho$. Since $\cN$ is nondecreasing and $\frac{n+1}n\to1$, the right derivative of $\cN$ at $E_0$ exists, and it is equal to $\rho$.
+\end{proof}
+
+\emph{Remark 1: comparison with the Lyapunov exponent.} We compare Theorem~\ref{thm:hoelder} at the edge $E_0=2+\abs\la$ with \cite[Corollary~B]{BD23}, where $L(E_0)$ stands in place of $\log\rho_0$. Let $\la>0$. If $r_{j-1}\in[1,\rho_0]$ and $r_j=E_0-v_j-1/r_{j-1}$ with $v_j=\pm\la$, then $1\le r_j\le\rho_0$, because $E_0-v_j\in\{2,\rho_0+\rho_0^{-1}\}$. If $v_j=\la$, then even $r_j\le2-1/\rho_0$. So the stationary process of the numbers $r_j$ has values in $[1,\rho_0]$. Since $r_j$ is the quotient $u_{j+1}/u_j$ for a solution $u$ of $Hu=E_0u$, we get
+\[
+L(E_0)=\Ex\log r_j\le\tfrac12\log\rho_0+\tfrac12\log\bigl(2-\tfrac1{\rho_0}\bigr)=\tfrac12\log(2\rho_0-1)<\log\rho_0 .
+\]
+So the exponent $\log2/\log\rho_0$ is smaller than $\log2/L(E_0)$. For $\frac14<\la\le0.45$ we have $2<\rho_0\le\frac52$ and hence $\log2/L(E_0)\ge1$. For these $\la$ the second exponent does not exclude that $\cN$ is Lipschitz near the edge.
+
+\emph{Remark 2: the size of $\la_0$.} By (A2) and Theorem~\ref{thm:hoelder} the number $\la_0$ in Theorem~A is at most $\frac14$. By (A1) it is even less than $0.109$, the bound that we also get from Theorems~\ref{thm:minami} and~\ref{thm:wells}. To see this let $\la>0$ and $E=2+\la$. Then $\rho(E)=\rho_0$ with $\rho_0+\rho_0^{-1}=2+2\la$. Steps~1 and~2 of the proof of Theorem~\ref{thm:hoelder} need only $\rho(E)>1$, and they give $\nu_E(B(x_+(E),C\rho_0^{-2k}))\ge2^{-k-1}$ for all large $k$. If $f_E\in L^4$, then the left side is at most $C\rho_0^{-3k/2}$ by H\"older's inequality. So $\rho_0\le2^{2/3}$, that is, $2+2\la\le2^{2/3}+2^{-2/3}<2.218$, and $\la<0.109$.
+\section{Remarks}\label{sec:remarks}
+
+These remarks are not used in the proofs.
+
+\emph{1. Another proof of a slightly weaker estimate.} We sketch a second way to an estimate of the form \eqref{eq:B14} for all intervals. One keeps the interval $I=[a,b]$, $\delta=b-a$, and stops at the last site $j$ before the $\sigma_a$-mass of the left path reaches $\frac14$. For small $\delta$ this mass is at least $\frac1{10}$ at $j$. If the $\nu_a$-mass of the right path $[\vphi_j(a),\vphi_j(b)]$ is at least $\frac14$, then two events occur that depend on disjoint parts of the potential, and each of them has a probability of order $n\Delta\cN+\omega(\delta)$. Otherwise the distance of both gaps at $j$ from $\pi\Z$ is larger than a constant. At one fixed site this has a probability of at most $C\log^4(\frac1\delta)\,\kappa(\delta)^2$, and one sums over the sites. The result is
+\[
+\Prob(X_\Omega(I)\ge2)\le C\abs\Omega^2\abs I^2+C\abs\Omega\abs I^{1+\beta}\qquad(0<\abs\la\le\la_0,\ 0<\beta<\tfrac12) .
+\]
+
+\emph{2. Densities in $L^q$.} If $\sup_{E\in\Kst}\norm{f_E}_{L^q}<\infty$ for some $q>4$, then the proof of Theorem~\ref{thm:minami} gives \eqref{eq:minami} with $\abs I^{1-1/q}$ in place of $\abs I^{3/4}$, and \eqref{eq:minamibeta} for all $\beta<1-\frac2q$. According to \cite[Section~1.2]{P183} such a bound holds for every $q<\infty$ if $\abs\la$ is small in terms of $q$. So for every $\beta<1$ the estimate \eqref{eq:minamibeta} holds if $\la\ne0$ is small in terms of $\beta$.
+
+\emph{3. Other site laws.} Let $\mu$ be a site law with compact support that is not a point mass, and let $K\subset\R$ be a compact interval. The definitions of $\cN$, $\nu_E$, $\kappa$ and $\omega$ make sense for $\mu$ and $E\in K$. (For the contraction at an arbitrary real energy one writes $A_{v,E}=A_{v-E,0}$.) The proof in Case~3 of Section~\ref{sec:minami} shows that there are $C_1,\delta_0>0$, which depend on $\mu$ and $K$, with
+\[
+\Prob(X_\Omega([a,b])\ge2)\le4\bigl(\abs\Omega(\cN(b')-\cN(a'))+\omega(b'-a')\bigr)^2
+\]
+for all boxes $\Omega$ and all $a<b\le a+\delta_0$ with $[a',b']=[a-C_1(b-a),b+C_1(b-a)]\subset K$. Here $\frac14$ is replaced by a number $g\in(0,\frac14]$ with $(L_K+1)g+\delta_0\le\pi$, where $L_K$ is the supremum of $\norm{A_{v,E}}^2$ for $v\in\operatorname{supp}\mu$ and $E\in K$. Then a gap that reaches $g$ in one step is still at most $\pi-g$. One chooses $C_1>3/\sin^2g$ so large that $\nu_E(J)\le\frac12$ for all $E\in K$ and all arcs $J$ with $\abs J\le5/(C_1\sin g)$. This is possible, because $\nu_E$ has no atoms and depends weakly continuously on $E$. So without any assumption on the density of states there is an estimate in terms of the increment of $\cN$ on an interval that is longer by a constant factor.
+
+\emph{4. Poisson statistics without Theorem~A.} Let $0<\abs\la\le\frac14$ and $\abs{E_0}<2+\abs\la$. The proof of Theorem~\ref{thm:poisson}(b) uses Theorem~A only to show that the derivative $\rho=\cN'(E_0)\in(0,\infty)$ exists. Indeed, Theorem~\ref{thm:minami} is used in Section~\ref{sec:poisson} only for the bound $\limsup_n\Prob(Y_i\ge2)\le C'm^{-2}$, where $Y_i$ is the number of eigenvalues of a box with $n_i=\frac nm+O(1)$ sites in an interval $I=[E_0+\frac\alpha n,E_0+\frac\beta n]$. Let $C_1\ge80$ be so large that $\kappa(20/C_1)\le\frac12$; this is possible by Lemma~\ref{lem:stationary}(iv). Let $[a',b']$ be the interval that belongs to $I$ as in Section~\ref{sec:minami}. As in Case~3 there, \eqref{eq:product}, Corollary~\ref{cor:enlarge} and Lemma~\ref{lem:stopping}(a) give
+\[
+\Prob(Y_i\ge2)\le4\bigl(n_i(\cN(b')-\cN(a'))+\omega(b'-a')\bigr)^2\longrightarrow4\bigl((2C_1+1)\rho(\beta-\alpha)\bigr)^2m^{-2}\qquad(n\to\infty) .
+\]
+With the changes of the third remark one gets the Poisson limit for every site law with compact support that is not a point mass, at every energy $E_0$ at which the derivative $\cN'(E_0)\in(0,\infty)$ exists. This is \cite[Theorem~1.1(2)]{Han26}. Conversely, by Proposition~\ref{prop:converse}, whose proof works for these site laws, too, a Poisson limit with intensity $\rho\,dx$ at $E_0$ implies that $\cN'(E_0)=\rho$.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. One AI agent found the proofs of Theorems~\ref{thm:minami} and~\ref{thm:poisson}, given Theorem~A, and first versions of Theorems~\ref{thm:necessary} and~\ref{thm:hoelder}. Another one found the proof that is sketched in the first remark of Section~\ref{sec:remarks}. Two other AI agents audited the proof and found no gap. Their corrections of the wording and of the credits are included, and Theorem~\ref{thm:wells}, the proof of Proposition~\ref{prop:converse} and the fourth remark of Section~\ref{sec:remarks} are due to them. Another AI agent wrote the present text. It added the parts on the uniqueness and the continuity of the stationary measures and on the existence and the continuity of $\cN$, and it changed the statements and the proofs of Theorems~\ref{thm:necessary} and~\ref{thm:hoelder}. The audits concern the text on which this paper is based; the present text has not been audited. After the audits two further AI agents, who were given only the statements of Theorems~\ref{thm:minami} and~\ref{thm:poisson} and Theorem~A, found proofs of both theorems on their own. One of these proofs is in the folder \texttt{source/hunt-2026-12-29/targets/p322} of the collection \cite{P183}. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[BD23]{BD23} J.~Bezerra and P.~Duarte, \emph{Upper bound on the regularity of the Lyapunov exponent for random products of matrices}, Comm. Math. Phys. \textbf{403} (2023), no.~2, 829--875; arXiv:2208.03575v1, 6~August 2022.
+
+\bibitem[BDF19]{BDF19} V.~Bucaj, D.~Damanik, J.~Fillman, V.~Gerbuz, T.~VandenBoom, F.~Wang and Z.~Zhang, \emph{Localization for the one-dimensional Anderson model via positivity and large deviations for the Lyapunov exponent}, Trans. Amer. Math. Soc. \textbf{372} (2019), no.~5, 3619--3667; arXiv:1706.06135v2, 3~August 2017.
+
+\bibitem[Bo12]{Bo12} J.~Bourgain, \emph{On the Furstenberg measure and density of states for the Anderson--Bernoulli model at small disorder}, J. Anal. Math. \textbf{117} (2012), 273--295; arXiv:1101.2148v1, 11~January 2011.
+
+\bibitem[Bo14a]{Bo14a} J.~Bourgain, \emph{An application of group expansion to the Anderson--Bernoulli model}, Geom. Funct. Anal. \textbf{24} (2014), no.~1, 49--62; arXiv:1307.6867v1, 25~July 2013.
+
+\bibitem[Bo14b]{Bo14b} J.~Bourgain, \emph{On the local eigenvalue spacings for certain Anderson--Bernoulli Hamiltonians}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Math. \textbf{2116}, Springer, Cham, 2014, 85--96; arXiv:1308.4562v1, 21~August 2013.
+
+\bibitem[Bo14c]{Bo14c} J.~Bourgain, \emph{On eigenvalue spacings for the 1-D Anderson model with singular site distribution}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Math. \textbf{2116}, Springer, Cham, 2014, 71--83; arXiv:1308.4905v1, 22~August 2013.
+
+\bibitem[CGK09]{CGK09} J.-M.~Combes, F.~Germinet and A.~Klein, \emph{Generalized eigenvalue-counting estimates for the Anderson model}, J. Stat. Phys. \textbf{135} (2009), no.~2, 201--216; arXiv:0804.3202v3, 19~March 2009.
+
+\bibitem[DGK25]{DGK25} P.~Duarte, A.~Gorodetski and V.~Kleptsyn, \emph{The fibered rotation number}, preprint, not refereed, arXiv:2512.00195v1, 28~November 2025.
+
+\bibitem[GK14]{GK14} F.~Germinet and F.~Klopp, \emph{Spectral statistics for random Schr\"odinger operators in the localized regime}, J. Eur. Math. Soc. \textbf{16} (2014), no.~9, 1967--2031; arXiv:1011.1832v3, 10~October 2012.
+
+\bibitem[Han26]{Han26} Y.~Han, \emph{Poisson statistics for one-dimensional Anderson--Bernoulli Schr\"odinger operators}, preprint, not refereed, arXiv:2610.21268v2, 3~November 2026.
+
+\bibitem[HV17]{HV17} E.~Hart and B.~Vir\'ag, \emph{H\"older continuity of the integrated density of states in the one-dimensional Anderson model}, Comm. Math. Phys. \textbf{355} (2017), no.~3, 839--863; arXiv:1506.06385v1, 21~June 2015.
+
+\bibitem[HN26]{HN26} P.~D.~Hislop and F.~Nakano, \emph{Eigenvalue statistics for random polymer models: Localization and delocalization}, J. Spectr. Theory, published online on 7~July 2026, \href{https://doi.org/10.4171/jst/608}{doi:10.4171/jst/608}; arXiv:2508.21215v1, 28~August 2025.
+
+\bibitem[HM08]{HM08} P.~D.~Hislop and P.~M\"uller, \emph{A lower bound for the density of states of the lattice Anderson model}, Proc. Amer. Math. Soc. \textbf{136} (2008), no.~8, 2887--2893; arXiv:0705.1707v2, 9~October 2007.
+
+\bibitem[Hok26]{Hok26} S.~Hokanson, \emph{Site entropy and the regularity of the density of states in the one-dimensional Anderson model}, \url{https://github.com/shok-ing/maths-2026}, folder \texttt{papers/density-of-states-1d}, commit 1c5569b, 23~December 2026. Not refereed; AI-generated.
+
+\bibitem[HLW02]{HLW02} T.-Y.~Hu, K.-S.~Lau and X.-Y.~Wang, \emph{On the absolute continuity of a class of invariant measures}, Proc. Amer. Math. Soc. \textbf{130} (2002), no.~3, 759--767.
+
+\bibitem[Klo14]{Klo14} F.~Klopp, \emph{Inverse tunneling estimates and applications to the study of spectral statistics of random operators on the real line}, J. Reine Angew. Math. \textbf{690} (2014), 79--113; arXiv:1101.0900v4, 22~January 2012.
+
+\bibitem[MS98]{MS98} R.~D.~Mauldin and K.~Simon, \emph{The equivalence of some Bernoulli convolutions to Lebesgue measure}, Proc. Amer. Math. Soc. \textbf{126} (1998), no.~9, 2733--2736. We use the numbering of the version of 6~February 1997 on the web page of the first author.
+
+\bibitem[Min96]{Min96} N.~Minami, \emph{Local fluctuation of the spectrum of a multidimensional Anderson tight binding model}, Comm. Math. Phys. \textbf{177} (1996), no.~3, 709--725. We have not seen this paper. It is quoted from \cite[Section~1]{CGK09}.
+
+\bibitem[P183]{P183} \emph{The integrated density of states of the one-dimensional Anderson--Bernoulli model is Lipschitz at every small coupling}, curated by P.~Ivanisvili, 30~December 2026, \url{https://github.com/paatai/bourgain-problems}, folder \texttt{papers}, file \texttt{p183-lipschitz-density-of-states-anderson-bernoulli.pdf}. Not refereed; AI-generated.
+
+\bibitem[RKFS11]{RKFS11} A.~Rivkind, Y.~Krivolapov, S.~Fishman and A.~Soffer, \emph{Eigenvalue repulsion estimates and some applications for the one-dimensional Anderson model}, J. Phys. A \textbf{44} (2011), no.~30, 305206; arXiv:1102.2109v1, 10~February 2011.
+
+\bibitem[Shi15]{Shi15} C.~Shirley, \emph{Decorrelation estimates for random discrete Schr\"odinger operators in dimension one and applications to spectral statistics}, J. Stat. Phys. \textbf{158} (2015), no.~6, 1298--1340; arXiv:1311.6036v1, 23~November 2013.
+
+\bibitem[ST85]{ST85} B.~Simon and M.~Taylor, \emph{Harmonic analysis on $\mathrm{SL}(2,\mathbf R)$ and smoothness of the density of states in the one-dimensional Anderson model}, Comm. Math. Phys. \textbf{101} (1985), no.~1, 1--19. We have not seen this paper. It is quoted from \cite{Bo12} and \cite{HV17}.
+
+\end{thebibliography}
+
+\end{document}

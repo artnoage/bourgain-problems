@@ -70,13 +70,21 @@ Pointer in the status table: Bourgain arXiv:1308.4905 (source); Hislop-Nakano, J
 Bourgain arXiv:1308.4905 conjectures it. arXiv:1308.4562 handles special algebraic $\lambda{}$. No generic-$\lambda{}$ result was found.
 
 Added on 22~December 2026: a weaker estimate holds at every coupling. P.~D.~Hislop, F.~Nakano, "Eigenvalue statistics for random polymer models: localization and delocalization", J. Spectr. Theory (online 7~July 2026), doi:10.4171/jst/608, arXiv:2508.21215 (refereed), Theorem~3.14. Their random polymer models contain the Anderson-Bernoulli model (two polymers of length one). Let $\rho_1\le1$ be the local H\"older exponent of the integrated density of states. For an interval $I$ away from finitely many critical energies and a box with $|\Omega|\le|I|^{-\rho_1}$, the probability of at least two eigenvalues in $I$ is at most $C_\varepsilon(|\Omega|\,|I|^{\rho_1/(1+\varepsilon)})^2$. Here $\rho_1$ is close to 1 at small disorder: E.~Hart, B.~Vir\'ag, "H\"older continuity of the integrated density of states in the one-dimensional Anderson model", Comm. Math. Phys. 355 (2017), 839--863, arXiv:1506.06385, Theorem~1, gives the exponent $1-C_\gamma\lambda$ on $(-2+\gamma,-\gamma)\cup(\gamma,2-\gamma)$. So at small $\lambda$ a small power of $|I|$ is lost.
-\paragraph{What remains}
+\paragraph{What remained before ``Our progress''}
 the estimate of Proposition~4 itself, without a loss in the power of $|I|$, for generic small $\lambda$.
 \paragraph{Most recent source confirming openness}
 none newer than the source states the question. Hislop and Nakano (2026) write: "The standard proofs of the Minami estimate [11, 26] do not apply to Bernoulli probability measures".
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: a complete solution is claimed, given the theorem of sheet P183 (29~December 2026). It passed two hostile audits, and an independent agent proved it again from the statement alone. Sheet P183 still lacks an independent second proof, so this problem counts as partially solved here.}
+
+\textbf{Theorem (30~December 2026; it uses the theorem of sheet P183).} There is an absolute constant \(\lambda_0>0\) such that the following holds for all real \(\lambda\) with \(0<|\lambda|\le\lambda_0\) and \(v_j=\pm\lambda\) with independent fair signs. For every box \(\Omega\) and every interval \(I\subset\R\) with \(0<|I|<\frac12\), the operator \(H_\Omega\) has at least two eigenvalues in \(I\) with probability at most \(C(\lambda)(|\Omega||I|+|I|^{3/4}\log\frac1{|I|})^2\). This implies the estimate of Proposition~4 with \(\beta=\frac12\). For \(|\lambda|\ge0.109\) the bound is false.
+
+\emph{Method.} A distortion inequality for the phases of the solutions, optional stopping for a process of Y.~Han (arXiv:2610.21268v2), and the bounds of sheet P183.
+
+{\sloppy Paper: \texttt{papers/}\allowbreak\texttt{p319-}\allowbreak\texttt{p322-}\allowbreak\texttt{eigenvalue-}\allowbreak\texttt{statistics-}\allowbreak\texttt{anderson-}\allowbreak\texttt{bernoulli.pdf} (22~pages). Companion paper: \texttt{papers/}\allowbreak\texttt{p183-}\allowbreak\texttt{lipschitz-}\allowbreak\texttt{density-}\allowbreak\texttt{of-}\allowbreak\texttt{states-}\allowbreak\texttt{anderson-}\allowbreak\texttt{bernoulli.pdf}. The proof was generated using Grok Bot using Grok Build. Two AI agents audited it before it was written up and found no gap. Two further agents, who knew only the statements and the theorem of sheet P183, found proofs of their own. It is not refereed, and no human has checked it.\par}
+
+{\sloppy The audited note, the two reports and the second proof are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p322} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
