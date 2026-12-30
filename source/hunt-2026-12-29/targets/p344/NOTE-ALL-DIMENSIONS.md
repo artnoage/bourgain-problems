@@ -10,7 +10,7 @@
   range \(p<4\), which was known ([P3], same project, unrefereed; the papers [P] and [P3] are named in Part I, Section 2); here the top rank has a second proof. For \(n\ge4\) a constant was known before only for \(p<\frac{2n}{n-1}+\varepsilon_n\) ([P], same project, unrefereed).
   In the formulation of Bourgain and Demeter: for functions \(f\) whose Fourier transform vanishes outside the union of the regions \(R_\theta\) (Corollary 2) the factor \(\delta^{-\varepsilon}\) can be replaced by a constant.
 * **Part II, Theorems A, B, Corollaries C-E.** For all \(n\ge2\) and *all* \(p<p_c\): \(\ell^r\) decoupling holds without loss for every \(r>2\) (in particular \(\ell^p\) decoupling), and \(\ell^2\) decoupling holds without loss for families whose masses do not concentrate near hyperplanes.
-* **Open:** \(\ell^2\) decoupling without loss for arbitrary families, \(n\ge4\), \(\frac{2(n-1)}{n-2}\le p<p_c\).
+* **Open:** \(\ell^2\) decoupling without loss for arbitrary families, \(n\ge4\), \(\frac{2(n-1)}{n-2}\le p<p_c\). *With the loss \(\exp(C(\log(3+\log\frac1\delta))^C)\) in place of a constant the inequality is proved in `NOTE-SMALL-LOSS-WHOLE-RANGE.md`: for \(n=4,5,6\) in this whole range, for \(n\ge7\) in a part of it.*
 
 The two parts are independent of each other. References to sections, formulas and lemmas are always to the same part. The Fourier transform is normalised with \(e^{-2\pi ix\cdot z}\) in Part I and with \(e^{-ix\cdot z}\) in Part II.
 
