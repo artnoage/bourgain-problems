@@ -1,0 +1,22 @@
+slope 2
+  character e(20u)   heaviest window (width 4): 0.987 | phi=0: 1.000 | phi random on 16 cells: 1.000 | on 64 cells: 1.000
+  chirp e(8u^2)      heaviest window (width 4): 0.069 | phi=0: 1.000 | phi random on 16 cells: 0.502 | on 64 cells: 0.370
+  chirp e(20u^2)     heaviest window (width 4): 0.030 | phi=0: 1.000 | phi random on 16 cells: 0.442 | on 64 cells: 0.323
+  cubic e(4u^3)      heaviest window (width 4): 0.124 | phi=0: 0.654 | phi random on 16 cells: 0.378 | on 64 cells: 0.309
+  random signs       heaviest window (width 4): 0.070 | phi=0: 0.286 | phi random on 16 cells: 0.266 | on 64 cells: 0.259
+slope -1
+  character e(20u)   heaviest window (width 4): 0.987 | phi=0: 1.000 | phi random on 16 cells: 1.000 | on 64 cells: 1.000
+  chirp e(8u^2)      heaviest window (width 4): 0.069 | phi=0: 0.641 | phi random on 16 cells: 0.499 | on 64 cells: 0.358
+  chirp e(20u^2)     heaviest window (width 4): 0.030 | phi=0: 0.626 | phi random on 16 cells: 0.390 | on 64 cells: 0.300
+  cubic e(4u^3)      heaviest window (width 4): 0.124 | phi=0: 0.586 | phi random on 16 cells: 0.463 | on 64 cells: 0.397
+  random signs       heaviest window (width 4): 0.095 | phi=0: 0.314 | phi random on 16 cells: 0.263 | on 64 cells: 0.256
+slope 3
+  character e(20u)   heaviest window (width 4): 0.987 | phi=0: 1.000 | phi random on 16 cells: 1.000 | on 64 cells: 1.000
+  chirp e(8u^2)      heaviest window (width 4): 0.069 | phi=0: 1.000 | phi random on 16 cells: 0.537 | on 64 cells: 0.370
+  chirp e(20u^2)     heaviest window (width 4): 0.030 | phi=0: 1.000 | phi random on 16 cells: 0.433 | on 64 cells: 0.305
+  cubic e(4u^3)      heaviest window (width 4): 0.124 | phi=0: 0.497 | phi random on 16 cells: 0.323 | on 64 cells: 0.281
+  random signs       heaviest window (width 4): 0.083 | phi=0: 0.230 | phi random on 16 cells: 0.251 | on 64 cells: 0.240
+
+real	3m12.854s
+user	12m42.778s
+sys	0m1.752s

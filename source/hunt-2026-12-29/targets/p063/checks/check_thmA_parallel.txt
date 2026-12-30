@@ -1,0 +1,72 @@
+chirp Q=4, phi=0                               a= 2.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.668  max|X|^2=0.03
+chirp Q=4, phi random                          a= 2.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.358  max|X|^2=0.14
+random u on 4 cells, phi on 8 cells            a= 2.00 W=  8: s=sup|b|=0.812  w=0.995  norm>=0.584  max|X|^2=0.17
+chirp Q=8, phi=0                               a= 2.00 W= 16: s=sup|b|=0.297  w=0.991  norm>=0.664  max|X|^2=0.02
+chirp Q=8, phi random                          a= 2.00 W= 16: s=sup|b|=0.330  w=0.991  norm>=0.270  max|X|^2=0.11
+random u on 8 cells, phi on 8 cells            a= 2.00 W= 16: s=sup|b|=0.768  w=0.996  norm>=0.520  max|X|^2=0.10
+chirp Q=16, phi=0                              a= 2.00 W= 32: s=sup|b|=0.213  w=0.981  norm>=0.648  max|X|^2=0.01
+chirp Q=16, phi random                         a= 2.00 W= 32: s=sup|b|=0.325  w=0.981  norm>=0.238  max|X|^2=0.15
+random u on 16 cells, phi on 8 cells           a= 2.00 W= 32: s=sup|b|=0.650  w=0.996  norm>=0.393  max|X|^2=0.09
+chirp Q=4, phi=0                               a=-1.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.668  max|X|^2=0.04
+chirp Q=4, phi random                          a=-1.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.361  max|X|^2=0.19
+random u on 4 cells, phi on 8 cells            a=-1.00 W=  8: s=sup|b|=0.812  w=0.994  norm>=0.577  max|X|^2=0.22
+chirp Q=8, phi=0                               a=-1.00 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.664  max|X|^2=0.02
+chirp Q=8, phi random                          a=-1.00 W= 16: s=sup|b|=0.327  w=0.990  norm>=0.289  max|X|^2=0.16
+random u on 8 cells, phi on 8 cells            a=-1.00 W= 16: s=sup|b|=0.764  w=0.995  norm>=0.657  max|X|^2=0.07
+chirp Q=16, phi=0                              a=-1.00 W= 32: s=sup|b|=0.213  w=0.981  norm>=0.648  max|X|^2=0.01
+chirp Q=16, phi random                         a=-1.00 W= 32: s=sup|b|=0.325  w=0.968  norm>=0.215  max|X|^2=0.13
+random u on 16 cells, phi on 8 cells           a=-1.00 W= 32: s=sup|b|=0.653  w=0.994  norm>=0.445  max|X|^2=0.10
+chirp Q=4, phi=0                               a= 0.50 W=  8: s=sup|b|=0.418  w=0.995  norm>=0.931  max|X|^2=0.02
+chirp Q=4, phi random                          a= 0.50 W=  8: s=sup|b|=0.418  w=0.995  norm>=0.376  max|X|^2=0.21
+random u on 4 cells, phi on 8 cells            a= 0.50 W=  8: s=sup|b|=0.809  w=0.993  norm>=0.646  max|X|^2=0.22
+chirp Q=8, phi=0                               a= 0.50 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.926  max|X|^2=0.01
+chirp Q=8, phi random                          a= 0.50 W= 16: s=sup|b|=0.325  w=0.990  norm>=0.291  max|X|^2=0.18
+random u on 8 cells, phi on 8 cells            a= 0.50 W= 16: s=sup|b|=0.767  w=0.994  norm>=0.669  max|X|^2=0.07
+chirp Q=16, phi=0                              a= 0.50 W= 32: s=sup|b|=0.213  w=0.968  norm>=0.904  max|X|^2=0.01
+chirp Q=16, phi random                         a= 0.50 W= 32: s=sup|b|=0.326  w=0.967  norm>=0.252  max|X|^2=0.22
+random u on 16 cells, phi on 8 cells           a= 0.50 W= 32: s=sup|b|=0.653  w=0.993  norm>=0.540  max|X|^2=0.04
+chirp Q=4, phi=0                               a= 1.20 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.865  max|X|^2=0.02
+chirp Q=4, phi random                          a= 1.20 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.370  max|X|^2=0.15
+random u on 4 cells, phi on 8 cells            a= 1.20 W=  8: s=sup|b|=0.814  w=0.994  norm>=0.651  max|X|^2=0.16
+chirp Q=8, phi=0                               a= 1.20 W= 16: s=sup|b|=0.297  w=0.991  norm>=0.860  max|X|^2=0.01
+chirp Q=8, phi random                          a= 1.20 W= 16: s=sup|b|=0.330  w=0.991  norm>=0.276  max|X|^2=0.15
+random u on 8 cells, phi on 8 cells            a= 1.20 W= 16: s=sup|b|=0.765  w=0.995  norm>=0.589  max|X|^2=0.09
+chirp Q=16, phi=0                              a= 1.20 W= 32: s=sup|b|=0.213  w=0.981  norm>=0.840  max|X|^2=0.00
+chirp Q=16, phi random                         a= 1.20 W= 32: s=sup|b|=0.326  w=0.974  norm>=0.248  max|X|^2=0.18
+random u on 16 cells, phi on 8 cells           a= 1.20 W= 32: s=sup|b|=0.650  w=0.995  norm>=0.469  max|X|^2=0.04
+chirp Q=4, phi=0                               a= 0.80 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.932  max|X|^2=0.02
+chirp Q=4, phi random                          a= 0.80 W=  8: s=sup|b|=0.418  w=0.995  norm>=0.374  max|X|^2=0.18
+random u on 4 cells, phi on 8 cells            a= 0.80 W=  8: s=sup|b|=0.813  w=0.993  norm>=0.671  max|X|^2=0.18
+chirp Q=8, phi=0                               a= 0.80 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.926  max|X|^2=0.01
+chirp Q=8, phi random                          a= 0.80 W= 16: s=sup|b|=0.331  w=0.990  norm>=0.285  max|X|^2=0.15
+random u on 8 cells, phi on 8 cells            a= 0.80 W= 16: s=sup|b|=0.766  w=0.995  norm>=0.627  max|X|^2=0.11
+chirp Q=16, phi=0                              a= 0.80 W= 32: s=sup|b|=0.213  w=0.980  norm>=0.904  max|X|^2=0.00
+chirp Q=16, phi random                         a= 0.80 W= 32: s=sup|b|=0.325  w=0.967  norm>=0.251  max|X|^2=0.21
+random u on 16 cells, phi on 8 cells           a= 0.80 W= 32: s=sup|b|=0.654  w=0.994  norm>=0.531  max|X|^2=0.02
+chirp Q=4, phi=0                               a= 0.20 W=  8: s=sup|b|=0.418  w=0.995  norm>=0.932  max|X|^2=0.02
+chirp Q=4, phi random                          a= 0.20 W=  8: s=sup|b|=0.418  w=0.995  norm>=0.376  max|X|^2=0.21
+random u on 4 cells, phi on 8 cells            a= 0.20 W=  8: s=sup|b|=0.807  w=0.992  norm>=0.671  max|X|^2=0.15
+chirp Q=8, phi=0                               a= 0.20 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.926  max|X|^2=0.01
+chirp Q=8, phi random                          a= 0.20 W= 16: s=sup|b|=0.326  w=0.990  norm>=0.294  max|X|^2=0.18
+random u on 8 cells, phi on 8 cells            a= 0.20 W= 16: s=sup|b|=0.759  w=0.993  norm>=0.694  max|X|^2=0.08
+chirp Q=16, phi=0                              a= 0.20 W= 32: s=sup|b|=0.213  w=0.966  norm>=0.905  max|X|^2=0.01
+chirp Q=16, phi random                         a= 0.20 W= 32: s=sup|b|=0.325  w=0.966  norm>=0.249  max|X|^2=0.23
+random u on 16 cells, phi on 8 cells           a= 0.20 W= 32: s=sup|b|=0.651  w=0.992  norm>=0.508  max|X|^2=0.04
+chirp Q=4, phi=0                               a= 1.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.927  max|X|^2=0.02
+chirp Q=4, phi random                          a= 1.00 W=  8: s=sup|b|=0.418  w=0.996  norm>=0.372  max|X|^2=0.18
+random u on 4 cells, phi on 8 cells            a= 1.00 W=  8: s=sup|b|=0.812  w=0.994  norm>=0.663  max|X|^2=0.18
+chirp Q=8, phi=0                               a= 1.00 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.925  max|X|^2=0.01
+chirp Q=8, phi random                          a= 1.00 W= 16: s=sup|b|=0.327  w=0.990  norm>=0.280  max|X|^2=0.16
+random u on 8 cells, phi on 8 cells            a= 1.00 W= 16: s=sup|b|=0.764  w=0.995  norm>=0.607  max|X|^2=0.13
+chirp Q=16, phi=0                              a= 1.00 W= 32: s=sup|b|=0.213  w=0.981  norm>=0.904  max|X|^2=0.00
+chirp Q=16, phi random                         a= 1.00 W= 32: s=sup|b|=0.325  w=0.968  norm>=0.250  max|X|^2=0.21
+random u on 16 cells, phi on 8 cells           a= 1.00 W= 32: s=sup|b|=0.653  w=0.994  norm>=0.597  max|X|^2=0.02
+chirp Q=4, phi=0                               a= 0.00 W=  8: s=sup|b|=0.418  w=0.994  norm>=0.928  max|X|^2=0.02
+chirp Q=4, phi random                          a= 0.00 W=  8: s=sup|b|=0.418  w=0.994  norm>=0.375  max|X|^2=0.27
+random u on 4 cells, phi on 8 cells            a= 0.00 W=  8: s=sup|b|=0.812  w=0.991  norm>=0.655  max|X|^2=0.07
+chirp Q=8, phi=0                               a= 0.00 W= 16: s=sup|b|=0.297  w=0.990  norm>=0.925  max|X|^2=0.01
+chirp Q=8, phi random                          a= 0.00 W= 16: s=sup|b|=0.329  w=0.990  norm>=0.294  max|X|^2=0.23
+random u on 8 cells, phi on 8 cells            a= 0.00 W= 16: s=sup|b|=0.768  w=0.993  norm>=0.707  max|X|^2=0.10
+chirp Q=16, phi=0                              a= 0.00 W= 32: s=sup|b|=0.213  w=0.966  norm>=0.904  max|X|^2=0.01
+chirp Q=16, phi random                         a= 0.00 W= 32: s=sup|b|=0.319  w=0.966  norm>=0.246  max|X|^2=0.32
+random u on 16 cells, phi on 8 cells           a= 0.00 W= 32: s=sup|b|=0.644  w=0.992  norm>=0.630  max|X|^2=0.03

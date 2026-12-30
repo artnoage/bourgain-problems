@@ -1,0 +1,9 @@
+Step 1, |inner|^2 identity: 3.9837258895844486e-13
+Step 1, |Phi_t(y)|^2 identity: 8.55249409730023e-14
+Step 2, hat K_{r,s} formula: 4.4286628067688116e-14
+Step 3, D_s F conj D_s F(.+sigma) = D_sigma F conj D_sigma F(.+s): 4.440892098500626e-16
+Step 3, correlation = FT of |hat D_sigma F|^2: 1.7763568394002505e-15
+Step 3, int_{E_t} e(-zeta s(y,t)) dy = FT of |hat q|^2: 1.4054300946555645e-14
+Step 3, N(zeta) <= C(int |hat q|^4)^(1/2): 74.43185345297418 <= 100.31070347234007 <= 138.2764833643762
+Step 4, hat D_sigma F(zeta) formula: 2.5121479338940403e-15
+Step 3, (2.11) chain: 2410.3070 <= 6632.0725

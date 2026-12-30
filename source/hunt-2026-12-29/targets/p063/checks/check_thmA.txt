@@ -1,0 +1,14 @@
+1. chirp weight u = e(Q y^2): phi = 0 ((*)_a false) against phi with values spread over [0,1]
+chirp Q=8, phi=0                               a= 2.00 W= 16: s=sup|b|=0.297  w=0.997  norm>=0.668  max|X|^2=0.02
+chirp Q=8, phi random in [0,1]                 a= 2.00 W= 16: s=sup|b|=0.316  w=0.997  norm>=0.274  max|X|^2=0.13
+chirp Q=8, phi=y^3-type increasing             a= 2.00 W= 16: s=sup|b|=0.819  w=0.999  norm>=0.519  max|X|^2=0.03
+chirp Q=16, phi=0                              a= 2.00 W= 32: s=sup|b|=0.213  w=0.991  norm>=0.664  max|X|^2=0.01
+chirp Q=16, phi random in [0,1]                a= 2.00 W= 32: s=sup|b|=0.228  w=0.991  norm>=0.203  max|X|^2=0.12
+chirp Q=16, phi=y^3-type increasing            a= 2.00 W= 32: s=sup|b|=0.661  w=0.999  norm>=0.480  max|X|^2=0.01
+chirp Q=32, phi=0                              a= 2.00 W= 64: s=sup|b|=0.149  w=0.981  norm>=0.648  max|X|^2=0.00
+chirp Q=32, phi random in [0,1]                a= 2.00 W= 64: s=sup|b|=0.211  w=0.981  norm>=0.162  max|X|^2=0.09
+Terminated
+
+real	20m26.543s
+user	103m34.590s
+sys	6m4.525s

@@ -786,9 +786,7 @@ problems:
   paper: Bourgain, J. Anal. Math. 50 (1988)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED
-  our_progress: 'verified (passed hostile audit and blind reconstruction): a sufficient condition for
-    C^2 alpha, and a C^infinity alpha that is exceptional on no interval but fails the compactness property;
-    a characterization for smooth alpha was claimed by Z. Wang on 27 December 2026 (hexagon:2612.09441v1); it is not explicit if the derivative of alpha is constant on a set of positive measure'
+  our_progress: 'verified (passed hostile audit and blind reconstruction): a sufficient condition for C^2 alpha, and a C^infinity alpha that is exceptional on no interval but fails the compactness property; own result of 29 December 2026 (passed a hostile audit): if the derivative of alpha equals a constant a other than 0 and 1 on a set of positive measure, the test on pairs of characters is sufficient for the compactness property on that set, and for a = 1 it is not; with a characterization claimed by Z. Wang on 27 December 2026 (hexagon:2612.09441v1, unrefereed) this gives an explicit criterion for every smooth alpha whose derivative is 0 or 1 only on a null set; open: the slopes 0 and 1'
   slug: nonlinear-roth-real-line-which-maps
   pdf: problems/p063-nonlinear-roth-real-line-which-maps/problem.pdf
   solution: ''
