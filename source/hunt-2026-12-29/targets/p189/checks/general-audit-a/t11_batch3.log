@@ -1,0 +1,13 @@
+random seed=4 N=2261 d=140 m=4: gamma=4.63e-07 sigma=1.16e-07 eta4=125e-57 eta5=211e-57; (4.7), C1=1000: True
+   modes in the inner half: 1131, i_1 centre 565, z=986; injective True; max |E-lam|/(2 eta)=137e-186; max c/theta^2=239e-306; min|V_z-v_j|/sigma1=1.12e+05
+   max |lam-lam~|/(4 sqrt N eta)=126e-188; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=216e-68; min_(i<i')|v-v'|/sigma=10.556; c_(i1)=539e-543 >= xi=253e-1114
+   ALL CONCLUSIONS HOLD   (183s)
+sym seed=4 N=2261 d=140 m=4: gamma=4.99e-06 sigma=1.25e-06 eta4=407e-57 eta5=324e-69; (4.7), C1=1000: True
+   modes in the inner half: 1131, i_1 centre 565, z=985; injective True; max |E-lam|/(2 eta)=620e-187; max c/theta^2=111e-344; min|V_z-v_j|/sigma1=1.83e+04
+   max |lam-lam~|/(4 sqrt N eta)=102e-188; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=312e-93; min_(i<i')|v-v'|/sigma=45.874; c_(i1)=194e-561 >= xi=294e-1112
+   ALL CONCLUSIONS HOLD   (188s)
+twolevel seed=3 N=4021 d=250 m=4: gamma=1.05e-07 sigma=2.61e-08 eta4=111e-62 eta5=985e-69; (4.7), C1=1000: True
+   modes in the inner half: 2011, i_1 centre 1005, z=1756; injective True; max |E-lam|/(2 eta)=228e-181; max c/theta^2=165e-368; min|V_z-v_j|/sigma1=2.18e+05
+   max |lam-lam~|/(4 sqrt N eta)=231e-183; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=384e-89; min_(i<i')|v-v'|/sigma=61.416; c_(i1)=650e-476 >= xi=151e-1974
+   ALL CONCLUSIONS HOLD   (664s)
+FINISHED

@@ -1,0 +1,12 @@
+plateau seed=1 N=2261 d=140 m=4: gamma=3.17e-08 sigma=7.94e-09 eta4=114e-35 eta5=372e-46; (4.7), C1=1000: False
+   modes in the inner half: 1131, i_1 centre 565, z=985; injective True; max |E-lam|/(2 eta)=135e-207; max c/theta^2=766e-212; min|V_z-v_j|/sigma1=2.84e+04
+   max |lam-lam~|/(4 sqrt N eta)=256e-143; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=160e-65; min_(i<i')|v-v'|/sigma=116.306; c_(i1)=114e-327 >= xi=292e-1782
+   ALL CONCLUSIONS HOLD   (175s)
+plateau seed=2 N=2261 d=140 m=4: gamma=6.16e-09 sigma=1.54e-09 eta4=143e-35 eta5=310e-41; (4.7), C1=1000: False
+   modes in the inner half: 1131, i_1 centre 565, z=985; injective True; max |E-lam|/(2 eta)=369e-204; max c/theta^2=298e-191; min|V_z-v_j|/sigma1=1.02e+06
+   max |lam-lam~|/(4 sqrt N eta)=197e-124; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=341e-62; min_(i<i')|v-v'|/sigma=15.995; c_(i1)=264e-251 >= xi=110e-1783
+   ALL CONCLUSIONS HOLD   (178s)
+plateau seed=3 N=2261 d=140 m=4: gamma=1.51e-07 sigma=3.79e-08 eta4=797e-36 eta5=135e-41; (4.7), C1=1000: False
+   modes in the inner half: 1130, i_1 centre 564, z=984; injective True; max |E-lam|/(2 eta)=169e-207; max c/theta^2=682e-227; min|V_z-v_j|/sigma1=8.54e+06
+   max |lam-lam~|/(4 sqrt N eta)=993e-162; max |v-Phi(lam~)|/(76 sqrt N eta/gamma^2)=299e-57; min_(i<i')|v-v'|/sigma=1707.062; c_(i1)=286e-1043 >= xi=665e-1781
+   ALL CONCLUSIONS HOLD   (178s)

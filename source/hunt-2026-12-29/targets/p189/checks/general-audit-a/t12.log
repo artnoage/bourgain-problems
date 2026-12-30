@@ -1,0 +1,59 @@
+D=2 N=3721 R=30 d=3 B=1000000.0 seed=1 m=4: S=[193, 2347] centres=[(12, -15), (7, -11)] z=(21, -15) steps=9
+   gamma=1.087e-01 sigma=1.181e-02 sigma1=2.952e-03 eta(4.9)=3.080e-30 Q5(double)=1.48e-11  N^.5*eta=1.88e-28  sigma1^2 gamma^4=1.22e-09  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=193: E-lam=-4.505868e-98  c/(v_j-V_z)=-4.505868e-98  |diff|/bound=6.56e-04  c_j=1.087e-92  v_j=-911237.460208  Phi(lam~)=-911237.460208 resid=0.0e+00,0.0e+00,0.0e+00
+   i=2347: E-lam=1.154599e-191  c/(v_j-V_z)=1.154599e-191  |diff|/bound=6.56e-04  c_j=1.075e-185  v_j=260602.224149  Phi(lam~)=260602.224149 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 153s
+D=2 N=3721 R=30 d=3 B=1000000.0 seed=3 m=4: S=[1445, 1447] centres=[(-6, -5), (-4, 4)] z=(5, 4) steps=9
+   gamma=1.646e-01 sigma=2.709e-02 sigma1=6.773e-03 eta(4.9)=6.885e-28 Q5(double)=7.87e-11  N^.5*eta=4.20e-26  sigma1^2 gamma^4=3.37e-08  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=1445: E-lam=-3.591963e-209  c/(v_j-V_z)=-3.591963e-209  |diff|/bound=1.51e-03  c_j=1.332e-203  v_j=-243041.358866  Phi(lam~)=-243041.358866 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1447: E-lam=-1.335550e-95  c/(v_j-V_z)=-1.335550e-95  |diff|/bound=1.51e-03  c_j=4.939e-90  v_j=-241925.520251  Phi(lam~)=-241925.520251 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 156s
+D=2 N=3721 R=30 d=3 B=1000000.0 seed=4 m=4: S=[1917, 1914] centres=[(-4, -5), (5, 9)] z=(14, 9) steps=9
+   gamma=1.580e-01 sigma=2.496e-02 sigma1=6.241e-03 eta(4.9)=3.793e-29 Q5(double)=1.30e-10  N^.5*eta=2.31e-27  sigma1^2 gamma^4=2.43e-08  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=1917: E-lam=-0.000000e+00  c/(v_j-V_z)=-0.000000e+00  |diff|/bound=1.39e-03  c_j=3.552e-320  v_j=32707.176247  Phi(lam~)=32707.176247 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1914: E-lam=-7.171015e-97  c/(v_j-V_z)=-7.171015e-97  |diff|/bound=1.39e-03  c_j=4.194e-91  v_j=31555.792961  Phi(lam~)=31555.792961 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 191s
+D=2 N=3721 R=30 d=3 B=1000000.0 seed=2 m=4: S=[525, 527, 1149] centres=[(6, 15), (-2, -7), (7, -2)] z=(16, -2) steps=9
+   gamma=1.831e-02 sigma=3.352e-04 sigma1=8.380e-05 eta(4.9)=4.940e-29 Q5(double)=3.55e-10  N^.5*eta=3.01e-27  sigma1^2 gamma^4=7.89e-16  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=525: E-lam=4.921488e-287  c/(v_j-V_z)=4.921488e-287  |diff|/bound=1.86e-05  c_j=1.212e-281  v_j=-702821.589452  Phi(lam~)=-702821.589452 resid=0.0e+00,0.0e+00,0.0e+00
+   i=527: E-lam=6.742199e-244  c/(v_j-V_z)=6.742199e-244  |diff|/bound=1.86e-05  c_j=1.663e-238  v_j=-702583.507581  Phi(lam~)=-702583.507581 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1149: E-lam=2.790622e-98  c/(v_j-V_z)=2.790622e-98  |diff|/bound=1.86e-05  c_j=1.619e-92  v_j=-369107.140298  Phi(lam~)=-369107.140298 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 224s
+   t12 random: eta(E5)=7.87e-11; (4.7) with C_1=1000, all of eta: False; max|v_j-Phi(lam~)|=1.58e-41 (bound 256 N^.5 eta/gamma^2 = 4.54e-05, sigma/2 = 1.35e-02, min|Phi(lam~)-lam~| = 8.40e-06); max|lam-lam~|=5.40e-61 (bound 3.84e-08); OK
+   t12 random: eta(E5)=1.48e-11; (4.7) with C_1=1000, all of eta: False; max|v_j-Phi(lam~)|=4.21e-38 (bound 256 N^.5 eta/gamma^2 = 1.96e-05, sigma/2 = 5.90e-03, min|Phi(lam~)-lam~| = 3.63e-05); max|lam-lam~|=1.11e-64 (bound 7.24e-09); OK
+   t12 random: eta(E5)=1.30e-10; (4.7) with C_1=1000, all of eta: False; max|v_j-Phi(lam~)|=7.49e-36 (bound 256 N^.5 eta/gamma^2 = 8.11e-05, sigma/2 = 1.25e-02, min|Phi(lam~)-lam~| = 5.99e-05); max|lam-lam~|=7.52e-63 (bound 6.33e-08); OK
+   t12 random: eta(E5)=3.55e-10; (4.7) with C_1=1000, all of eta: False; max|v_j-Phi(lam~)|=3.07e-38 (bound 256 N^.5 eta/gamma^2 = 1.65e-02, sigma/2 = 1.68e-04, min|Phi(lam~)-lam~| = 1.13e-06); max|lam-lam~|=3.11e-63 (bound 1.73e-07); OK
+D=2 N=3721 R=30 d=3 B=10000000.0 seed=1 m=4: S=[193, 2347] centres=[(12, -15), (7, -11)] z=(21, -15) steps=9
+   gamma=1.000e+00 sigma=5.000e-01 sigma1=1.250e-01 eta(4.9)=3.080e-35 Q5(double)=1.48e-13  N^.5*eta=1.88e-33  sigma1^2 gamma^4=1.56e-02  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=193: E-lam=-4.505868e-115  c/(v_j-V_z)=-4.505868e-115  |diff|/bound=5.56e-02  c_j=1.087e-108  v_j=-9112374.601135  Phi(lam~)=-9112374.601135 resid=0.0e+00,0.0e+00,0.0e+00
+   i=2347: E-lam=1.154599e-226  c/(v_j-V_z)=1.154599e-226  |diff|/bound=5.56e-02  c_j=1.075e-219  v_j=2606022.241810  Phi(lam~)=2606022.241810 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 165s
+D=2 N=3721 R=30 d=3 B=10000000.0 seed=3 m=4: S=[1445, 1447] centres=[(-6, -5), (-4, 4)] z=(5, 4) steps=9
+   gamma=1.000e+00 sigma=5.000e-01 sigma1=1.250e-01 eta(4.9)=6.885e-33 Q5(double)=7.87e-13  N^.5*eta=4.20e-31  sigma1^2 gamma^4=1.56e-02  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=1445: E-lam=-3.591963e-248  c/(v_j-V_z)=-3.591963e-248  |diff|/bound=5.56e-02  c_j=1.332e-241  v_j=-2430413.588459  Phi(lam~)=-2430413.588459 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1447: E-lam=-1.335550e-112  c/(v_j-V_z)=-1.335550e-112  |diff|/bound=5.56e-02  c_j=4.939e-106  v_j=-2419255.202256  Phi(lam~)=-2419255.202256 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 161s
+D=2 N=3721 R=30 d=3 B=10000000.0 seed=2 m=4: S=[525, 527, 1149] centres=[(6, 15), (-2, -7), (7, -2)] z=(16, -2) steps=9
+   gamma=1.832e-01 sigma=3.356e-02 sigma1=8.391e-03 eta(4.9)=4.940e-34 Q5(double)=3.55e-12  N^.5*eta=3.01e-32  sigma1^2 gamma^4=7.93e-08  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=525: E-lam=0.000000e+00  c/(v_j-V_z)=0.000000e+00  |diff|/bound=1.86e-03  c_j=0.000e+00  v_j=-7028215.894512  Phi(lam~)=-7028215.894512 resid=0.0e+00,0.0e+00,0.0e+00
+   i=527: E-lam=6.742199e-289  c/(v_j-V_z)=6.742199e-289  |diff|/bound=1.86e-03  c_j=1.663e-282  v_j=-7025835.075867  Phi(lam~)=-7025835.075867 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1149: E-lam=2.790621e-115  c/(v_j-V_z)=2.790621e-115  |diff|/bound=1.86e-03  c_j=1.619e-108  v_j=-3691071.402295  Phi(lam~)=-3691071.402295 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 209s
+   t12 random: eta(E5)=1.48e-13; (4.7) with C_1=1000, all of eta: True; max|v_j-Phi(lam~)|=4.21e-45 (bound 256 N^.5 eta/gamma^2 = 2.32e-09, sigma/2 = 2.50e-01, min|Phi(lam~)-lam~| = 3.63e-06); max|lam-lam~|=1.11e-75 (bound 7.24e-11); OK
+D=2 N=3721 R=30 d=3 B=10000000.0 seed=4 m=4: S=[1917, 1914] centres=[(-4, -5), (5, 9)] z=(14, 9) steps=9
+   gamma=1.000e+00 sigma=5.000e-01 sigma1=1.250e-01 eta(4.9)=3.793e-34 Q5(double)=1.30e-12  N^.5*eta=2.31e-32  sigma1^2 gamma^4=1.56e-02  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=1917: E-lam=-0.000000e+00  c/(v_j-V_z)=-0.000000e+00  |diff|/bound=5.56e-02  c_j=0.000e+00  v_j=327071.761538  Phi(lam~)=327071.761538 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1914: E-lam=-7.171015e-114  c/(v_j-V_z)=-7.171015e-114  |diff|/bound=5.56e-02  c_j=4.194e-107  v_j=315557.929040  Phi(lam~)=315557.929040 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 155s
+   t12 random: eta(E5)=7.87e-13; (4.7) with C_1=1000, all of eta: True; max|v_j-Phi(lam~)|=1.58e-48 (bound 256 N^.5 eta/gamma^2 = 1.23e-08, sigma/2 = 2.50e-01, min|Phi(lam~)-lam~| = 8.40e-07); max|lam-lam~|=5.40e-72 (bound 3.84e-10); OK
+   t12 random: eta(E5)=1.30e-12; (4.7) with C_1=1000, all of eta: True; max|v_j-Phi(lam~)|=7.49e-43 (bound 256 N^.5 eta/gamma^2 = 2.03e-08, sigma/2 = 2.50e-01, min|Phi(lam~)-lam~| = 5.99e-06); max|lam-lam~|=7.52e-74 (bound 6.33e-10); OK
+   t12 random: eta(E5)=3.55e-12; (4.7) with C_1=1000, all of eta: False; max|v_j-Phi(lam~)|=3.07e-45 (bound 256 N^.5 eta/gamma^2 = 1.65e-06, sigma/2 = 1.68e-02, min|Phi(lam~)-lam~| = 1.13e-07); max|lam-lam~|=3.11e-74 (bound 1.73e-09); OK
+FINISHED

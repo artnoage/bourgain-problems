@@ -1,0 +1,22 @@
+t2_section3.py:128: RuntimeWarning: divide by zero encountered in divide
+  K = rho(e - xg[:, None] - 1 / xg[None, :])
+t2_section3.py:130: RuntimeWarning: invalid value encountered in divide
+  T1 = lambda f: K @ (f * jac / np.abs(xg)) * dth
+t2_section3.py:140: RuntimeWarning: divide by zero encountered in divide
+  th2 = np.arctan(1 / xg)
+t2_section3.py:141: RuntimeWarning: invalid value encountered in divide
+  Uh = np.interp(th2, th, h) / np.abs(xg)
+t2_section3.py:130: RuntimeWarning: divide by zero encountered in divide
+  T1 = lambda f: K @ (f * jac / np.abs(xg)) * dth
+t2_section3.py:130: RuntimeWarning: invalid value encountered in matmul
+  T1 = lambda f: K @ (f * jac / np.abs(xg)) * dth
+(1) recursion for G exact: True
+    4 r d^{1/2} + d^{-1/2} - 4 r^{1/2} = 0
+    E=0.0: q0=0.956, max over y of E|G|^(1/2)/(4 rho0^.5 q0^|x-y|) = 0.7116551392397846
+    E=50.0: q0=0.956, max over y of E|G|^(1/2)/(4 rho0^.5 q0^|x-y|) = 0.6970914377373041
+    E=139.0: q0=0.956, max over y of E|G|^(1/2)/(4 rho0^.5 q0^|x-y|) = 0.5261292218714247
+(3) max deviation of |det J| phi(c)^2 from 1: 8.44147085565794e-10
+(4) n=2: Monte Carlo E Q(1,2) = 0.9343145429190882  int Xi = 0.934318111780278
+    n=3, c=1, y=3: MC = (np.float64(0.9139086978842477), np.float64(0.000137429699382162))  transfer = nan
+    n=4, c=2, y=4: MC = (np.float64(0.7991561643667312), np.float64(0.00013439707863964362))  transfer = nan
+    n=5, c=2, y=4: MC = (np.float64(0.8243294769863748), np.float64(0.00020460425187284362))  transfer = nan

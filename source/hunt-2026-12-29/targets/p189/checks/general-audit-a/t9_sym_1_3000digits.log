@@ -1,0 +1,9 @@
+KIND sym
+D=1 N=1321 R=660 d=80 B=8.0 seed=1 m=4: S=[876, 874, 1197, 1211] centres=[(-60,), (60,), (-57,), (-309,)] z=(300,) steps=215
+   gamma=1.356e-05 sigma=1.840e-10 sigma1=4.599e-11 eta(4.9)=4.712e-74 Q5(double)=9.60e-33  N^.5*eta=1.71e-72  sigma1^2 gamma^4=7.16e-41  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: True
+   i=876: E-lam=0.000000e+00  c/(v_j-V_z)=0.000000e+00  |diff|/bound=2.34e-09  c_j=0.000e+00  v_j=13.155318  Phi(lam~)=13.155318 resid=0.0e+00,0.0e+00,0.0e+00
+   i=874: E-lam=1.626453e-217  c/(v_j-V_z)=1.626453e-217  |diff|/bound=2.13e-09  c_j=1.497e-216  v_j=12.646115  Phi(lam~)=12.646115 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1197: E-lam=0.000000e+00  c/(v_j-V_z)=0.000000e+00  |diff|/bound=2.19e-11  c_j=0.000e+00  v_j=6.335073  Phi(lam~)=6.335073 resid=0.0e+00,0.0e+00,0.0e+00
+   i=1211: E-lam=0.000000e+00  c/(v_j-V_z)=0.000000e+00  |diff|/bound=2.18e-11  c_j=0.000e+00  v_j=6.503493  Phi(lam~)=6.503493 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 1402s

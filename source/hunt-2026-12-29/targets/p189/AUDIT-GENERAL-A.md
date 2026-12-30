@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the note. No human has checked it. The report is about the first version of `RESULT-GENERAL.md`; the present version contains the additions F1 to F3. sha256 of the original report: 9e4a5524a3bf3c2a3a5f454b93eab8eae0368f425ddec8711e634724e20b29e3.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the note. No human has checked it. The report is about the first version of `RESULT-GENERAL.md`; the present version contains the additions F1 to F3. sha256 of the original report: 59f64866992f8efb9d33a2c03cff347d10d7d212803e3486be42727844633373.*
 
 # Audit of RESULT-GENERAL.md (v1), Sections 0 to 4
 
@@ -6,7 +6,7 @@ Date: 30 December 2026.
 
 **Object.** The first version of `RESULT-GENERAL.md`, sha256 `13c7602e5e09f82adedaf2d67f2d7a4ff705d4a063cbdad6bf28de09536096b2` (checked at the start and at the end).
 
-**Scope.** Sections 0 to 4: the reductions, the four elementary tools, Proposition 1 with both proofs, Proposition 2. I derived every displayed formula of Sections 1 to 4 again by hand, in two complete passes. Sections 5 to 9 I read once for the logic; they are not part of my verdict. I did not look at reports of other readers or at the companion note.
+**Scope.** Sections 0 to 4: the reductions, the four elementary tools, Proposition 1 with both proofs, Proposition 2. I derived every displayed formula of Sections 1 to 4 again by hand, in four complete passes. Sections 5 to 9 I read for the logic only; they are not part of my verdict. I did not look at reports of other readers or at the companion note.
 
 ## 1. Verdict
 
@@ -51,7 +51,7 @@ All six are cosmetic: the mathematics is right without them.
 - Section 3.1: put \(G^\circ=0\) at the finitely many eigenvalues of \(H_{\Lambda\setminus\{x\}}\).
 - Section 0: \(Q_\Lambda\) has to be fixed in some way on the null set where the spectrum is not simple.
 
-**F5. "For large \(N\)" in Lemmas 4 and 5.** This should be read as "for \(N\ge N_0\) with \(N_0\) independent of \(m\)". It is true at every place. The number \(m\) enters only through \(\sqrt m\le N^{1/4}\), through \(m^2\le N\), and through exponents that improve when \(m\) grows. One sentence in Section 4.3 would be enough.
+**F5. "For large \(N\)" in Lemmas 4 and 5.** This should be read as "for \(N\ge N_0\) with \(N_0\) independent of \(m\)". It is true at every place. The number \(m\) enters only through \(\sqrt m\le N^{1/4}\), through \(m^2\le N\), and through exponents that improve when \(m\) grows. One sentence in Section 4.3 would be enough: "For large \(N\)" means \(N\ge N_0\), where \(N_0\) depends on \(A,D,B,\rho_0,C_{\rm loc},g,a_1,\dots,a_5\), but not on \(m\) and \(k\).
 
 **F6. Small things.** In Lemma 5 the distance "\(3d+2\)" is in fact at most \(3d+1\). The letter \(b\) is the centre of the box in Proposition 2 and an exponent in Section 4.5, and \(b_j\) in Lemma 3 is something else.
 
@@ -90,18 +90,20 @@ All six are cosmetic: the mathematics is right without them.
 
 *Why \(V_z\) is in the range.* If \(|V_z-v_j|<\sigma_1\), Lemma 2(iii) gives two eigenvalues of \(H_\Lambda\) at distance at most \(4(\sigma_1+\vartheta)<\gamma\), against (E1). The two trial vectors in the proof of (iii) are orthogonal, and both formulas for \((H_v-\lambda_j)\) applied to them are right.
 
-*Equal or nearly equal poles.* This can happen: \(v_i\approx v_j\) means \(\Phi_z(\tilde\lambda_i)\approx\Phi_z(\tilde\lambda_j)\), and for given \(E\neq E'\) one can solve \(\Phi_z(E)=\Phi_z(E')\) for one of the \(V_y\), \(y\sim z\). (E3) excludes a neighbourhood of this set of potentials, and Lemma 1(b) bounds its probability.
+*Equal or nearly equal poles.* This can happen: \(v_i\approx v_j\) means \(\Phi_z(\tilde\lambda_i)\approx\Phi_z(\tilde\lambda_j)\). For example, for \(D=1\) and \(d=1\)
+\[ \Phi_z(E)-\Phi_z(E')=(E-E')\Bigl(1+\sum_{y\sim z}\frac1{(E-V_y)(E'-V_y)}\Bigr), \]
+and for all \(E\ne E'\) this vanishes for suitable \(V_{z-1},V_{z+1}\). (E3) excludes a neighbourhood of this set of potentials, and Lemma 1(b) bounds its probability.
 
 *Lemma 3.*
-- \(P\) is a polynomial of degree at most \(q=|J|\le m\).
+- \(P\) is a polynomial of degree at most \(q=|J|\le m\). No normalisation is needed: the proof uses only one value of \(P\), and \(a_0\) may be 0.
 - In \(\mathsf r(v_-)-\mathsf r(v_+)\) the constant \(a_0\) cancels. The term of \(j_0\) is \(2k_{j_0}c_*/\sigma_1\), and all others together are at most \(2c_*/(3\sigma_1)\), because \(\sigma^2=4m\sigma_1^2\). So one of \(|a_0+\mathsf r(v_\pm)|\) is at least \(2c_*/(3\sigma_1)\ge c_*/(2\sigma_1)\).
-- Both points \(v_\pm\) have distance at least \(\sigma_1\) from all poles and lie in \(I\). They need not lie in the support of \(\rho\); this is not needed.
+- Both points \(v_\pm\) have distance at least \(\sigma_1\) from all poles and lie in \(I\). They may lie outside the support of \(\rho\), but this does no harm: only the size of \(P\) at these points is used.
 - The factor \((2L_1/\sigma_1)^q\) becomes \(2L_1/\sigma_1\) after the \(q\)-th root, and \(\omega^{1/q}\le\omega^{1/m}\) since \(\omega\le1\).
-- Poles inside \(\operatorname{supp}\rho\) are allowed. Their neighbourhoods are cut out by \(\mathcal D_J\), and \(V_z\in\mathcal D_J\) by the previous paragraph.
+- Poles inside \(\operatorname{supp}\rho\) are allowed. Their neighbourhoods are cut out by \(\mathcal D_J\), and \(V_z\in\mathcal D_J\), as explained above.
 
 *Separation of the poles, (E3).* The points of \(Y_z\) are not neighbours of each other, so \(V_y\) occurs only in the diagonal entry \(y\) of \(E-V_Y-\Sigma(E)\). Hence \(\mathcal D_E,\mathcal P_E\) have degree at most 1 and \(\mathcal N\) has degree at most 2 in each \(V_y\). \(E,E'\) and \(\Sigma\) do not depend on \(V_Y\) and \(V_z\). At \(V_y=\mathcal L\) one gets \(|\mathcal N|\ge\frac\gamma2-\frac{8D}{\mathcal L}\ge\frac\gamma4\). The exponents give \(CN^{3+3a_1-(A+5+3a_1)}=CN^{-A-2}\).
 
-*The site \(z\).* Each step of the path loses at most the factor \(D_0^{-1}\), since \(|E-V_{y^+}|+(2D-1)\le2B+4D-1\). There are at most \(3d\) steps, and the path stays in \(\Lambda\) because \(R/2\ge4d+3\). All centres have first coordinate at most \(a\), and all points of \(\Lambda_{d+1}(z)\) have first coordinate at least \(a+2d-1\). So (4.9) holds for all \(i\in S\) at once, however far the other centres are and however much the path moves sideways.
+*The site \(z\).* Each step of the path loses at most the factor \(D_0^{-1}\), since \(|E-V_{y^+}|+(2D-1)\le2B+4D-1\). There are at most \(3d\) steps, and the path stays in \(\Lambda\) because \(R/2\ge4d+3\). All centres \(x_i\), \(i\in S\), have first coordinate at most \(a\), and all points of \(\Lambda_{d+1}(z)\) have first coordinate at least \(a+2d-1\). So (4.9) holds for all \(i\in S\) at once, however far the other centres are and however much the path moves sideways.
 
 *Lower bound for \(c_j\).* It is needed only for one index: \(c_{j(i_1)}\ge\frac9{16}\sigma_1^2\varphi_{i_1}(z)^2\ge\xi\). The other \(c_j\) may be arbitrarily small or 0.
 
@@ -154,7 +156,7 @@ Scripts and logs are in the folder `checks/general-audit-a`.
 | (2.4) for a symmetric chain and the symmetric square | equality |
 | At most one eigenvalue more or less in an interval, 20000 samples | no violation |
 | (2.5), second bound, two interval lengths | 0.0645 against 0.405; 0.00138 against 0.0253 |
-| Constant in Lemma 1(a) | extremal value at most 3.93, claimed 6 |
+| Constant in Lemma 1(a), extremal case (Chebyshev polynomials) | at most 3.93, claimed 6 |
 | Claim of 3.1 for \(D=2\), \(q_0=0.956\) | ratio to the bound at most 0.71 |
 | Jacobian in 3.2 | relative error below \(10^{-9}\) |
 | \(\mathbb E\,Q=\int\Xi\), \(n=2\) | 0.93431 (simulation), 0.93432 (integral) |
@@ -163,11 +165,21 @@ Scripts and logs are in the folder `checks/general-audit-a`.
 | Lemma 2, 400 random and extreme configurations, 60 digits | no violation |
 | Lemma 3, lower bound at \(v_\pm\) in units of \(c_*/\sigma_1\) | at least 0.78, needed 0.5 |
 | (E3): formula and degrees for \(D=1\) and \(D=2\) | exact (symbolic) |
-| Lemma 5, \(D=1\), \(N=661\), \(d=40\), up to 1300 digits: 10 random and 20 structured potentials | no violation |
-| Lemma 5, \(D=2\), \(N\) up to 3721: random and 4 structured potentials | no violation |
+| (T1) Lemma 5 step by step, \(D=1\), \(N=661\), \(d=40\), up to 1300 digits: 10 random, 20 structured potentials | no violation |
+| (T2) Lemma 5(b), \(\lvert v_j-\Phi_z(\tilde\lambda_j)\rvert\), \(D=1\), \(N=1321\), \(d=80\), 1500 digits: 24 samples | at most \(10^{-22}\) times the bound of the proof |
+| (T3) Lemma 5, second implementation, \(D=1\), \(N\) from 2261 to 6421, \(d\) from 140 to 400: 28 samples, all modes of the inner half at once; in 15 samples all hypotheses hold | all conclusions hold, in all 28 samples |
+| (T4) Lemma 5, \(D=2\), \(N\) up to 3721, \(B\le60\): path, (a) and (c) for 6 random, 4 structured potentials | no violation |
+| (T5) Lemma 5, \(D=2\), \(N=3721\), \(B=10^6\) and \(10^7\), 800 digits, (b) included: 8 samples | no violation |
 | Smallest \(\lvert\sum k_iE_i\rvert\) for \(m\le4\), \(D=1,2\), small boxes | distribution function linear near 0, no anomaly |
 
-"Structured" means mirror symmetric, periodic blocks, plateaus or two values, each with a small random perturbation; often a nearly degenerate pair was forced into the combination. In the tests of Lemma 5, \(\gamma,\sigma,\eta\) were measured on the sample. The smallness (4.7) held for the measured numbers only in part of the \(D=1\) samples and in none of the structured \(D=2\) samples. So the \(D=2\) tests check the identities and the choice of \(z\), not the full set of hypotheses.
+"Structured" means mirror symmetric, periodic blocks, plateaus or two values, each with a small random perturbation. In (T1), (T2), (T4) and (T5) a nearly degenerate pair was often forced into the combination.
+
+*Which hypotheses hold in these tests.* \(\gamma,\sigma,\eta\) were measured on the sample. (4.7) was tested with \(C_1=1000\); for \(D\le2\) this is large enough for all steps of the proof.
+
+- (T3): the numbers were measured in such a way that (E1) to (E5) hold for the \(z\) of the lemma, so only (4.7) can fail. It holds for 15 samples: 4 random, 4 symmetric, 3 two-level, 3 plateau, 1 with periodic blocks.
+- (T1), (T2), (T4), (T5): here \(\eta\) is only the maximum in (4.9) for the modes of the combination, in (T2) and (T5) together with (E5). With this \(\eta\), (4.7) holds for 9 of 30 samples in (T1), for 3 of 8 in (T5), and for none in (T2) and (T4). In (T4) part (b) was therefore not tested.
+
+*Flags in the logs.* In `t4_2_1.log` the box (\(R=5\)) is smaller than (4.6) allows, so \(z\notin\Lambda^0\). In `t8_sym_2.log` and in one line of `t9.log` (symmetric, seed 1) the test of (4.4) is flagged for a mode with \(c_j^2\) below the last digit; with more digits both samples pass (`t8_sym_2_1300digits.log`, `t9_sym_1_3000digits.log`). The lines `transfer = nan` in `t2_section3.log` and the values in `t2c.log` come from first, unsuitable discretisations of the integral in 3.2 for \(n\ge3\); the value above is the extrapolation from `t2f.log`.
 
 ## 6. Sources read
 
