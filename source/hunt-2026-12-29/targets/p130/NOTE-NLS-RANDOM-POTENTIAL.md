@@ -788,7 +788,7 @@ If two of these tori have a common point \(u_0\), they are equal: bounded soluti
 
 3. *Smooth and analytic potentials.* The proof needs the lower bound \(\kappa_i\ge c_0i^{-K}\) for some \(K\), so that a typical \(V_v\) has only finitely many derivatives. \(K\) is arbitrary, but \(M\) has to be large compared with \(K\). If \(\kappa_i\) decays faster than every power, the proof gives nothing for polynomially decaying actions.
 
-4. *Large potentials.* \(\|V_v\|_\infty\) is smaller than an absolute constant. (This is used for (H1) and for the large divisors.)
+4. *Large potentials.* \(\|V_v\|_\infty\) is smaller than an absolute constant. (This is used for (H1) and for the large divisors.) *Added later on 30 December 2026:* this condition is removed in `ADDENDUM-NLS-RANDOM-POTENTIAL.md`.
 
 5. *The wave equation* \(y_{tt}-y_{xx}+V(x)y+\varepsilon F'(y)=0\), which is the example in Section 6 of Bourgain's paper of 1996, is not treated. There the frequencies grow like \(j\), and the divisors of the terms \(q_{n+k}\bar q_n\) times low modes, which are large in Section 3, are bounded for \(n\to\infty\). *Periodic boundary conditions* are not treated either: the eigenvalues come in pairs whose differences are small, and Lemma 3.2 fails. The nonlinearity is a polynomial in \(|u|^2\) times \(u\), which does not depend on \(x\). Nonlinearities \(f(x,|u|^2)u\), and analytic ones which are not polynomials, are not treated.
 
