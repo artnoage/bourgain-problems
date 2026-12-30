@@ -1,0 +1,20 @@
+lambda=4.0, mu=0.9: 1201 labels, max|g|=59.2, min|g|=3.75e-02, mean of 1-M_aa = 0.136
+  eta/s=      0: median spread     0.00  max spread     0.00  min IPR 1.0000
+  eta/s=      1: median spread     0.00  max spread     0.48  min IPR 0.5423
+  eta/s=     10: median spread     0.02  max spread     0.94  min IPR 0.5000
+  eta/s=    100: median spread     0.28  max spread     3.00  min IPR 0.2349
+  eta/s=    300: median spread     0.58  max spread     3.14  min IPR 0.2018
+  eta/s=   1000: median spread     1.64  max spread    54.49  min IPR 0.0207
+  eta/s=   3000: median spread     2.60  max spread   382.41  min IPR 0.0019
+  eta/s=  10000: median spread     2.68  max spread   411.11  min IPR 0.0013
+  eta/s= 100000: median spread     2.53  max spread   407.68  min IPR 0.0012
+lambda=1.3, mu=0.05: 1201 labels, max|g|=6.0, min|g|=2.03e-03, mean of 1-M_aa = 0.554
+  eta/s=      0: median spread     0.00  max spread     0.00  min IPR 1.0000
+  eta/s=      1: median spread     0.44  max spread     6.41  min IPR 0.3032
+  eta/s=     10: median spread     3.30  max spread    47.56  min IPR 0.0276
+  eta/s=    100: median spread     7.93  max spread   392.69  min IPR 0.0012
+  eta/s=    300: median spread     7.83  max spread   375.21  min IPR 0.0012
+  eta/s=   1000: median spread     7.46  max spread   372.20  min IPR 0.0012
+  eta/s=   3000: median spread     7.42  max spread   371.52  min IPR 0.0012
+  eta/s=  10000: median spread     7.35  max spread   371.30  min IPR 0.0012
+  eta/s= 100000: median spread     7.43  max spread   371.21  min IPR 0.0012

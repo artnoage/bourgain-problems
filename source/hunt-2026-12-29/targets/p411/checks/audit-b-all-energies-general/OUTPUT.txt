@@ -1,0 +1,18 @@
+== t1_transform.py
+1 0 8.881784197001252e-16 0.0
+1 1 9.325873406851315e-15 0.0
+1 2 3.552713678800501e-15 0.0
+-1 0 1.7763568394002505e-15 0.0
+-1 1 1.865174681370263e-14 0.0
+-1 2 3.552713678800501e-15 0.0
+
+== t2_crossing.py
+
+== t3_ae52.py
+Hall + positivity of residues: ok in 60 random cases ( 109 tried)
+Boole identity ok
+
+== t4_own_lemma.py
+ok: 4000 random configurations, largest defect 14 , largest number of unbounded intervals 14
+
+c3 = 0.09614210898704967 ; all relations hold for the tested (i, C_int, eps_a)

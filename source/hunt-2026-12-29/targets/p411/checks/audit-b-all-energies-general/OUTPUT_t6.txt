@@ -1,0 +1,5 @@
+eta=0.3: exact crossing, line modes with 1e-9<|d|<1: 14, max spread 0.48; numerically zero modes: 45
+eta=0.03: exact crossing, line modes with 1e-9<|d|<1: 13, max spread 0.48; numerically zero modes: 46
+d=+0e+00: |s|<1e-3, quantiles of min|spec(K-d)| over 60 random s: min 3.0e-05  10% 1.5e-04  50% 5.6e-04
+d=+1e-05: |s|<1e-3, quantiles of min|spec(K-d)| over 60 random s: min 2.9e-07  10% 7.4e-05  50% 6.6e-04
+d=-1e-07: |s|<1e-3, quantiles of min|spec(K-d)| over 60 random s: min 1.6e-05  10% 1.5e-04  50% 5.6e-04

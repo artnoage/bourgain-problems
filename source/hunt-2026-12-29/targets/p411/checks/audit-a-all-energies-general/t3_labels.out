@@ -1,0 +1,58 @@
+== A: 4cos(2pi x)+0.4cos(4pi x)  x = 0.31830988618
+  e0=-4.2093  l(e0)=0.5534  c_+=(0.4934219743+3.937e-07j)  c_-=(0.4032524644-3.937e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.5e-07, 90% 4.8e-07, max 5.2e-07; |j| of the matches: median 17, 90% 22, max 22; types +/-: 301/300; defect of the wrong type: median 1.6e-03
+  number of defects > 3e-6: 0
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 3.67e-03 (k^-2=1.1e-03), min |g_a| = 1.028e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 2.03e-04 (k^-2=1.0e-04), min |g_a| = 4.192e-02, fraction with |g_a|<0.1: 0.005
+  k= 300: number 601, min spacing 4.79e-05 (k^-2=1.1e-05), min |g_a| = 4.192e-02, fraction with |g_a|<0.1: 0.003
+  k=1000: number 2001, min spacing 2.16e-06 (k^-2=1.0e-06), min |g_a| = 6.616e-03, fraction with |g_a|<0.1: 0.008
+== B: 4cos(2pi x)+0.4sin(4pi x)  x = 0.31830988618
+  e0=-4.6678  l(e0)=0.3747  c_+=(0.7519864432+1.5264e-06j)  c_-=(0.0782231403-1.5264e-06j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 1.6e-06, 90% 1.7e-06, max 1.7e-06; |j| of the matches: median 23, 90% 23, max 23; types +/-: 320/281; defect of the wrong type: median 2.1e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 1.0e-03; range of a on the spectrum: 0.0632
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 62, min spacing 1.11e-03 (k^-2=1.1e-03), min |g_a| = 6.459e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 6.58e-05 (k^-2=1.0e-04), min |g_a| = 8.452e-03, fraction with |g_a|<0.1: 0.010
+  k= 300: number 601, min spacing 7.29e-06 (k^-2=1.1e-05), min |g_a| = 8.452e-03, fraction with |g_a|<0.1: 0.003
+  k=1000: number 2001, min spacing 1.44e-07 (k^-2=1.0e-06), min |g_a| = 3.587e-03, fraction with |g_a|<0.1: 0.004
+== C: 4cos(2pi x)+0.4cos(4pi x+1)  x = 0.31830988618
+  e0=-4.4555  l(e0)=0.4213  c_+=(0.6765205502+2.316e-07j)  c_-=(0.294553886-2.316e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.0e-07, 90% 4.7e-07, max 5.7e-07; |j| of the matches: median 19, 90% 20, max 21; types +/-: 284/317; defect of the wrong type: median 2.1e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 1.4e-03; range of a on the spectrum: 0.0567
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 6.59e-04 (k^-2=1.1e-03), min |g_a| = 1.689e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 2.14e-04 (k^-2=1.0e-04), min |g_a| = 1.295e-01, fraction with |g_a|<0.1: 0.000
+  k= 300: number 601, min spacing 5.82e-07 (k^-2=1.1e-05), min |g_a| = 8.965e-03, fraction with |g_a|<0.1: 0.005
+  k=1000: number 2001, min spacing 5.82e-07 (k^-2=1.0e-06), min |g_a| = 5.558e-03, fraction with |g_a|<0.1: 0.007
+== A: 4cos(2pi x)+0.4cos(4pi x)  x = 0.7071067811
+  e0=-4.2093  l(e0)=0.5534  c_+=(0.4934219743+3.937e-07j)  c_-=(0.4032524644-3.937e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.5e-07, 90% 5.3e-07, max 5.8e-07; |j| of the matches: median 22, 90% 22, max 22; types +/-: 300/301; defect of the wrong type: median 2.1e-03
+  number of defects > 3e-6: 0
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.248
+  k=  30: number 61, min spacing 1.10e-03 (k^-2=1.1e-03), min |g_a| = 2.270e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 2.59e-04 (k^-2=1.0e-04), min |g_a| = 3.468e-02, fraction with |g_a|<0.1: 0.005
+  k= 300: number 601, min spacing 1.24e-05 (k^-2=1.1e-05), min |g_a| = 3.468e-02, fraction with |g_a|<0.1: 0.007
+  k=1000: number 2001, min spacing 1.64e-06 (k^-2=1.0e-06), min |g_a| = 1.944e-04, fraction with |g_a|<0.1: 0.009
+== B: 4cos(2pi x)+0.4sin(4pi x)  x = 0.7071067811
+  e0=-4.6678  l(e0)=0.3747  c_+=(0.7519864432+1.5264e-06j)  c_-=(0.0782231403-1.5264e-06j)
+  eigenpairs with |n_a|<=300: 600; label defect: median 1.6e-06, 90% 1.7e-06, max 1.7e-06; |j| of the matches: median 23, 90% 23, max 23; types +/-: 321/279; defect of the wrong type: median 2.1e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 1.0e-03; range of a on the spectrum: 0.0632
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 4.08e-03 (k^-2=1.1e-03), min |g_a| = 8.438e-02, fraction with |g_a|<0.1: 0.016
+  k= 100: number 201, min spacing 6.02e-05 (k^-2=1.0e-04), min |g_a| = 8.438e-02, fraction with |g_a|<0.1: 0.005
+  k= 300: number 600, min spacing 1.10e-06 (k^-2=1.1e-05), min |g_a| = 2.699e-02, fraction with |g_a|<0.1: 0.005
+  k=1000: number 2001, min spacing 1.10e-06 (k^-2=1.0e-06), min |g_a| = 3.787e-03, fraction with |g_a|<0.1: 0.004
+== C: 4cos(2pi x)+0.4cos(4pi x+1)  x = 0.7071067811
+  e0=-4.4555  l(e0)=0.4213  c_+=(0.6765205502+2.316e-07j)  c_-=(0.294553886-2.316e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.1e-07, 90% 5.0e-07, max 6.1e-07; |j| of the matches: median 19, 90% 20, max 45; types +/-: 282/319; defect of the wrong type: median 2.0e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 1.4e-03; range of a on the spectrum: 0.0567
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 1.75e-03 (k^-2=1.1e-03), min |g_a| = 1.590e-02, fraction with |g_a|<0.1: 0.016
+  k= 100: number 201, min spacing 7.83e-05 (k^-2=1.0e-04), min |g_a| = 1.590e-02, fraction with |g_a|<0.1: 0.010
+  k= 300: number 601, min spacing 5.68e-06 (k^-2=1.1e-05), min |g_a| = 1.590e-02, fraction with |g_a|<0.1: 0.003
+  k=1000: number 2001, min spacing 8.38e-07 (k^-2=1.0e-06), min |g_a| = 5.644e-04, fraction with |g_a|<0.1: 0.005

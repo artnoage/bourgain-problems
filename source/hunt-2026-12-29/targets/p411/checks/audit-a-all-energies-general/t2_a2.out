@@ -1,0 +1,18 @@
+== A': 4cos(2pi x)+0.2cos(4pi x)
+e=(0.3+0.3j)  y+=0.019575 y-=-0.019575 | n(zeros type +)=40, j-range [-20,39], median lattice defect 2.6e-10, Im z0-y+=-7.6e-17 | type -: 40, [-42,17], 2.6e-10, 1.7e-16
+e=(1.1+0.35j)  y+=0.039385 y-=-0.039385 | n(zeros type +)=39, j-range [-20,68], median lattice defect 6.2e-12, Im z0-y+=4.2e-17 | type -: 39, [-66,22], 6.2e-12, 7.6e-17
+e=(-1.7+0.4j)  y+=0.049412 y-=-0.049412 | n(zeros type +)=39, j-range [-66,22], median lattice defect 7.2e-12, Im z0-y+=6.9e-18 | type -: 39, [-15,73], 7.3e-12, 0.0e+00
+e=(2.5+0.5j)  y+=0.033521 y-=-0.033521 | n(zeros type +)=40, j-range [-14,74], median lattice defect 1.4e-11, Im z0-y+=2.8e-17 | type -: 40, [-72,16], 1.4e-11, 4.9e-17
+  type +1  zeta(e2)-zeta(e1) - int theta' : defect 1.6e-15 (j=0)
+  type -1  zeta(e2)-zeta(e1) - int theta' : defect 6.9e-17 (j=-5)
+  sum of zeros: defect with 2(a(e2)-a(e1)) 1.8e-15 (j=-5); a(e2)-a(e1)=0j; defect without the a-term 1.8e-15 (j=-5)
+  type +1  zeta(e2)-zeta(e1) - int theta' : defect 5.1e-10 (j=-5)
+  type -1  zeta(e2)-zeta(e1) - int theta' : defect 5.1e-10 (j=-5)
+  sum of zeros: defect with 2(a(e2)-a(e1)) 2.7e-15 (j=-10); a(e2)-a(e1)=(-0+0j); defect without the a-term 2.7e-15 (j=-10)
+  type +1  zeta(e2)-zeta(e1) - int theta' : defect 1.5e-11 (j=-6)
+  type -1  zeta(e2)-zeta(e1) - int theta' : defect 1.5e-11 (j=1)
+  sum of zeros: defect with 2(a(e2)-a(e1)) 2.7e-15 (j=-5); a(e2)-a(e1)=0j; defect without the a-term 2.7e-15 (j=-5)
+  symmetric case: zeta_+ + zeta_- - c_r in Z+wZ: defect 3.6e-15 (j=-36)
+  symmetric case: zeta_+ + zeta_- - c_r in Z+wZ: defect 1.2e-16 (j=-41)
+  symmetric case: zeta_+ + zeta_- - c_r in Z+wZ: defect 6.2e-17 (j=-46)
+  symmetric case: zeta_+ + zeta_- - c_r in Z+wZ: defect 7.6e-17 (j=-41)

@@ -1,0 +1,20 @@
+== A': 4cos(2pi x)+0.2cos(4pi x)  x = 0.31830988618
+  e0=-4.3978  l(e0)=0.4587  c_+=(0.8753878419+2.049e-07j)  c_-=(0.6393205856-2.049e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.2e-07, 90% 4.7e-07, max 5.3e-07; |j| of the matches: median 18, 90% 20, max 20; types +/-: 301/300; defect of the wrong type: median 1.6e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 4.2e-07; range of a on the spectrum: 0.0000
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 3.10e-03 (k^-2=1.1e-03), min |g_a| = 1.481e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 2.92e-04 (k^-2=1.0e-04), min |g_a| = 3.542e-02, fraction with |g_a|<0.1: 0.005
+  k= 300: number 601, min spacing 6.90e-05 (k^-2=1.1e-05), min |g_a| = 3.542e-02, fraction with |g_a|<0.1: 0.003
+  k=1000: number 2001, min spacing 1.90e-06 (k^-2=1.0e-06), min |g_a| = 8.826e-03, fraction with |g_a|<0.1: 0.006
+== A': 4cos(2pi x)+0.2cos(4pi x)  x = 0.7071067811
+  e0=-4.3978  l(e0)=0.4587  c_+=(0.8753878419+2.049e-07j)  c_-=(0.6393205856-2.049e-07j)
+  eigenpairs with |n_a|<=300: 601; label defect: median 4.1e-07, 90% 5.4e-07, max 6.1e-07; |j| of the matches: median 20, 90% 20, max 20; types +/-: 300/301; defect of the wrong type: median 2.1e-03
+  number of defects > 3e-6: 0
+  the same without the term a(e): median defect 4.1e-07; range of a on the spectrum: 0.0000
+  decay: max over a (|n_a|<=1000), |n-n_a|>=30 of log|psi_a(n)|/|n-n_a| = -0.276
+  k=  30: number 61, min spacing 1.58e-03 (k^-2=1.1e-03), min |g_a| = 1.918e-01, fraction with |g_a|<0.1: 0.000
+  k= 100: number 201, min spacing 3.74e-04 (k^-2=1.0e-04), min |g_a| = 4.997e-02, fraction with |g_a|<0.1: 0.005
+  k= 300: number 601, min spacing 1.79e-05 (k^-2=1.1e-05), min |g_a| = 4.997e-02, fraction with |g_a|<0.1: 0.007
+  k=1000: number 2001, min spacing 1.39e-06 (k^-2=1.0e-06), min |g_a| = 2.802e-04, fraction with |g_a|<0.1: 0.008

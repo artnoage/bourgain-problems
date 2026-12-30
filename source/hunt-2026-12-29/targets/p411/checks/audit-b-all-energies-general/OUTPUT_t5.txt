@@ -1,0 +1,23 @@
+U=eta*1[n1=n2], p=0; line modes: number, energies range, median and max spread along the diagonal, min IPR
+s=0.0500 eta=0.00000: line modes 15  spread median 0.11 max 0.29 min IPR 0.447
+s=0.0500 eta=0.00500: line modes 15  spread median 0.15 max 0.29 min IPR 0.446
+s=0.0500 eta=0.05000: line modes 18  spread median 0.12 max 0.29 min IPR 0.444
+s=0.0500 eta=0.50000: line modes 44  spread median 0.19 max 0.49 min IPR 0.439
+s=0.0050 eta=0.00000: line modes 10  spread median 0.08 max 0.36 min IPR 0.271
+s=0.0050 eta=0.00050: line modes 10  spread median 0.08 max 0.36 min IPR 0.271
+s=0.0050 eta=0.00500: line modes 11  spread median 0.09 max 0.37 min IPR 0.272
+s=0.0050 eta=0.05000: line modes 31  spread median 0.15 max 0.51 min IPR 0.287
+s=0.0050 eta=0.50000: line modes 41  spread median 0.30 max 0.73 min IPR 0.334
+s=0.0005 eta=0.00000: line modes 10  spread median 0.08 max 0.37 min IPR 0.245
+s=0.0005 eta=0.00005: line modes 10  spread median 0.08 max 0.37 min IPR 0.245
+s=0.0005 eta=0.00050: line modes 11  spread median 0.08 max 0.38 min IPR 0.247
+s=0.0005 eta=0.00500: line modes 31  spread median 0.16 max 0.96 min IPR 0.313
+s=0.0005 eta=0.05000: line modes 36  spread median 0.28 max 1.68 min IPR 0.308
+periodic along the diagonal: U=eta*1[n1=n2]*(-1)^n1
+s=0.0500 eta=0.00500: line modes 16  spread median 0.14 max 0.29 min IPR 0.447
+s=0.0050 eta=0.00050: line modes 10  spread median 0.08 max 0.36 min IPR 0.271
+s=0.0050 eta=0.05000: line modes 32  spread median 0.15 max 0.36 min IPR 0.269
+s=0.0005 eta=0.05000: line modes 36  spread median 0.20 max 0.38 min IPR 0.247
+exact resonance s=0:
+s=0 eta=0.001: line modes 43 spread median 5.06 max 22.35 min IPR 0.016
+s=0 eta=0.05: line modes 43 spread median 5.02 max 22.36 min IPR 0.016

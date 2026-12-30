@@ -1,0 +1,21 @@
+(a) A: 4cos(2pi x)+0.4cos(4pi x) largest bounded gap 1.9310; r=2.05: max |slope/2pi - 1| on [0.24,0.27] over 2104 energies = 4.00e-01
+(b) A: 4cos(2pi x)+0.4cos(4pi x) smallest singular value over 9 discs (Y=0.2) and both signs: 8.793e-04
+(c) A: 4cos(2pi x)+0.4cos(4pi x) M=20 q1=-18 q2=4: ||(K-d)g-delta_0|| = 2.05e-02, ||g|| = 6.53e+00, min |e_a-e_b| = 5.39e-02
+(c) A: 4cos(2pi x)+0.4cos(4pi x) M=40 q1=-28 q2=14: ||(K-d)g-delta_0|| = 9.41e-04, ||g|| = 1.39e+01, min |e_a-e_b| = 7.92e-03
+(c) A: 4cos(2pi x)+0.4cos(4pi x) M=60 q1=-38 q2=24: ||(K-d)g-delta_0|| = 6.34e-05, ||g|| = 3.34e+00, min |e_a-e_b| = 1.68e-03
+(c) A: 4cos(2pi x)+0.4cos(4pi x) M=80 q1=-48 q2=34: ||(K-d)g-delta_0|| = 1.56e-04, ||g|| = 7.08e+00, min |e_a-e_b| = 2.82e-03
+(c) A: 4cos(2pi x)+0.4cos(4pi x) M=120 q1=-68 q2=54: ||(K-d)g-delta_0|| = 1.39e-07, ||g|| = 1.35e+01, min |e_a-e_b| = 8.68e-04
+(a) B: 4cos(2pi x)+0.4sin(4pi x) largest bounded gap 1.8940; r=2.05: max |slope/2pi - 1| on [0.24,0.27] over 2136 energies = 4.22e-15
+(b) B: 4cos(2pi x)+0.4sin(4pi x) smallest singular value over 9 discs (Y=0.2) and both signs: 7.423e-04
+(c) B: 4cos(2pi x)+0.4sin(4pi x) M=20 q1=-18 q2=4: ||(K-d)g-delta_0|| = 1.67e-02, ||g|| = 4.45e+00, min |e_a-e_b| = 1.96e-02
+(c) B: 4cos(2pi x)+0.4sin(4pi x) M=40 q1=-28 q2=14: ||(K-d)g-delta_0|| = 3.31e-04, ||g|| = 3.82e+00, min |e_a-e_b| = 3.34e-04
+(c) B: 4cos(2pi x)+0.4sin(4pi x) M=60 q1=-38 q2=24: ||(K-d)g-delta_0|| = 1.26e-05, ||g|| = 2.37e+00, min |e_a-e_b| = 3.34e-04
+(c) B: 4cos(2pi x)+0.4sin(4pi x) M=80 q1=-48 q2=34: ||(K-d)g-delta_0|| = 2.21e-07, ||g|| = 3.05e+00, min |e_a-e_b| = 3.34e-04
+(c) B: 4cos(2pi x)+0.4sin(4pi x) M=120 q1=-68 q2=54: ||(K-d)g-delta_0|| = 4.66e-10, ||g|| = 2.21e+01, min |e_a-e_b| = 3.76e-04
+(a) C: 4cos(2pi x)+0.4cos(4pi x+1) largest bounded gap 1.9020; r=2.05: max |slope/2pi - 1| on [0.24,0.27] over 2128 energies = 4.22e-15
+(b) C: 4cos(2pi x)+0.4cos(4pi x+1) smallest singular value over 9 discs (Y=0.2) and both signs: 1.294e-03
+(c) C: 4cos(2pi x)+0.4cos(4pi x+1) M=20 q1=-18 q2=4: ||(K-d)g-delta_0|| = 2.59e-02, ||g|| = 1.54e+01, min |e_a-e_b| = 5.18e-03
+(c) C: 4cos(2pi x)+0.4cos(4pi x+1) M=40 q1=-28 q2=14: ||(K-d)g-delta_0|| = 2.59e-03, ||g|| = 8.56e+00, min |e_a-e_b| = 2.88e-03
+(c) C: 4cos(2pi x)+0.4cos(4pi x+1) M=60 q1=-38 q2=24: ||(K-d)g-delta_0|| = 9.55e-06, ||g|| = 3.87e+00, min |e_a-e_b| = 2.88e-03
+(c) C: 4cos(2pi x)+0.4cos(4pi x+1) M=80 q1=-48 q2=34: ||(K-d)g-delta_0|| = 1.11e-06, ||g|| = 2.12e+00, min |e_a-e_b| = 9.13e-04
+(c) C: 4cos(2pi x)+0.4cos(4pi x+1) M=120 q1=-68 q2=54: ||(K-d)g-delta_0|| = 1.93e-09, ||g|| = 6.11e+00, min |e_a-e_b| = 9.13e-04

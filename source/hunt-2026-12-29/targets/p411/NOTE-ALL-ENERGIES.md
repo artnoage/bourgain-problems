@@ -785,7 +785,7 @@ The symmetry cos2π(x+½) = −cos2πx creates resonances of two kinds. If θ₁
 1. General U ∈ 𝒰(C_int) without decay near E = 0, see above.
 2. Whether the smallness of U really has to depend on θ₂−θ₁ (and not only on ω) for a.e. θ. In the proof it does, since the slopes and the gaps (6.4) degenerate when θ₂−θ₁ approaches ½+kω; by (1.3) it is enough, for fixed ω, that log(1/sup|U|) is at least C(ω) times a fixed power of 1+log(1/c₀) (Remark (4) in 1.2).
 3. The spectrum for the exceptional phase differences ½+kω and U ≠ 0: for |E| < δ, and for U of infinite range at all energies (V1 covers |E| ≥ δ for U ∈ 𝒰(C′); for k ≠ 0 it is applied after a translation of the second particle, and 𝒰(C′) is invariant under translations). In particular the type of the spectrum near the energy E_ε of Theorem 3 for weak interactions, the countable exceptional set 𝒞 there, and interactions that satisfy none of the conditions (i)–(iii).
-4. Theorem 1 for other potentials with a symmetry of this kind (v(x+½) = −v(x)). (A text on general analytic potentials of acceleration one is being audited.)
+4. Theorem 1 for other potentials with a symmetry of this kind (v(x+½) = −v(x)). (For general analytic potentials of acceleration one see `NOTE-ALL-ENERGIES-GENERAL-POTENTIALS.md`.)
 5. Every Diophantine frequency; one null set for all U; more than two particles; bounds in (1.4) that are exponential in |m−n| and have a controlled dependence on n. (For φ = 0 and U(n₁,n₂) = U(n₂,n₁) the distance |m−n| has in general to be replaced by min(|m−n|,|m−n*|), n* = (n₂,n₁), because H commutes with the exchange of the particles.)
 6. Interactions that are not weak, for fixed λ > 1.
 
