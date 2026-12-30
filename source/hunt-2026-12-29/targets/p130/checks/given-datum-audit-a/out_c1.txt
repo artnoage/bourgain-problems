@@ -1,0 +1,53 @@
+c_s = 6.642762037  c_2 = 0.000470437  C(4.1) = 132.85524  C(4.3) = 7913.0516
+
+margins (log2, >=0 is satisfied) at m_0 = 40000
+  C1  [[F]]<=2^-.27m                            249.8415
+  C2  <=c2 delta^2                              10778.946
+  C3  8/delta 2^-.27m<=f_n                      192.0
+  C4  E                                         220.30652
+  C6  kappa<=rho                                56000.0
+  C7  rho^s<=1/4                                4998.0
+  C8  rho^-s kappa^2s                           6200.0
+  C9  q_{n+1}                                   997.0
+  C10 X_2 (text: delta_n)                       140477.54
+  C10b X_2 (true gain 8 delta_n)                1199420.3
+  C11a cond. expectation, factor of r_n         96.0
+  C11b inhomogeneous term                       398.41504
+  C12 eps_{n+1}                                 100.0
+  C14 Lemma 4.4(a)                              470.83007
+  C16 C41*2f_n<=delta_n                         10586.946
+  C5  sum kappa<=1/16                           105996.0
+  C13 sum 2^-.03m_n<=1 (n>=1)                   1500.0
+  C15 sum 2^-3m_k<=1/4                          119998.0
+  C17 prod(1+C f/delta)<=2 (sum<=ln 2)          10587.418
+  C18 2 sum f<=2^-.2m0                          2599.0
+  C19 sum kappa<=2^-2.6m0                       2000.0
+  C21 freq                                      0.5849625
+
+thresholds for m_0
+  C1  [[F]]<=2^-.27m                            38
+  C2  <=c2 delta^2                              78
+  C3  8/delta 2^-.27m<=f_n                      1601
+  C4  E                                         4762
+  C6  kappa<=rho                                2
+  C7  rho^s<=1/4                                13
+  C8  rho^-s kappa^2s                           2
+  C9  q_{n+1}                                   117
+  C10 X_2 (text: delta_n)                       33497
+  C10b X_2 (true gain 8 delta_n)                28309
+  C11a cond. expectation, factor of r_n         1601
+  C11b inhomogeneous term                       159
+  C12 eps_{n+1}                                 150
+  C14 Lemma 4.4(a)                              351
+  C16 C41*2f_n<=delta_n                         50
+  C5  sum kappa<=1/16                           2
+  C13 sum 2^-.03m_n<=1 (n>=1)                   42
+  C15 sum 2^-3m_k<=1/4                          2
+  C17 prod(1+C f/delta)<=2 (sum<=ln 2)          49
+  C18 2 sum f<=2^-.2m0                          24
+  C19 sum kappa<=2^-2.6m0                       5
+  C21 freq                                      2
+
+real	4m48.426s
+user	4m19.032s
+sys	0m0.076s

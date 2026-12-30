@@ -1,0 +1,14 @@
+1s p = 1  #Y = 19  max|l| = 4
+1s p = 2  #Y = 57  max|l| = 4
+(B) exact identity sum_{n<=K} ad^n H/n! = N0 + Z + T' : True   orders in T': {3: 4, 4: 3, 5: 1}
+    real: True True  sizes: 1370 4619
+(E) test of the normal form identity at random points (K = 2)
+   LHS-(N0+Z) =  1.398330e-05   T' =  1.393620e-05   integral =  4.709617e-08   defect =  6.3e-18
+   LHS-(N0+Z) =  7.370008e-06   T' =  7.434901e-06   integral = -6.489252e-08   defect =  2.6e-17
+   LHS-(N0+Z) =  1.146548e-05   T' =  1.139395e-05   integral =  7.153056e-08   defect = -6.3e-18
+   LHS-(N0+Z) = -1.382016e-08   T' =  1.885979e-08   integral = -3.267995e-08   defect =  5.9e-21
+(D) max | i q' - dH/dqbar | and | H(q) - H_* - const(v) | : 4.2228287619327633e-10
+
+real	0m11.437s
+user	0m10.528s
+sys	0m0.156s

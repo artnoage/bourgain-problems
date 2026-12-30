@@ -1,0 +1,12 @@
+n=4 eps=0.001 T=3162.28 dt=0.05 S=2000 bmode=0 vmode=0 gauge=1 monomials=18 | locked 0.2015  escaped(J>50) 0.0000 | frac dev>eps^p: p=0.250: 0.7645 p=0.375: 0.9510 p=0.450: 0.9980 p=0.500: 1.0000 | min divisor>=eps^0.375: 0.6365 of samples, max dev there 0.831, locked there 178
+     quantiles of dev/eps: 50% 415  90% 628  99% 757  max 883 ; dev/eps^0.5: 50% 13.1 90% 19.9 99% 23.9 max 27.9
+n=4 eps=0.0001 T=10000 dt=0.05 S=2000 bmode=0 vmode=0 gauge=1 monomials=18 | locked 0.1950  escaped(J>50) 0.0000 | frac dev>eps^p: p=0.250: 0.1570 p=0.375: 0.4350 p=0.450: 0.7165 p=0.500: 0.8845 | min divisor>=eps^0.375: 0.8235 of samples, max dev there 0.309, locked there 175
+     quantiles of dev/eps: 50% 268  90% 1.31e+03  99% 2.37e+03  max 3.09e+03 ; dev/eps^0.5: 50% 2.68 90% 13.1 99% 23.7 max 30.9
+n=4 eps=1e-05 T=31622.8 dt=0.05 S=2000 bmode=0 vmode=0 gauge=1 monomials=18 | locked 0.0990  escaped(J>50) 0.0000 | frac dev>eps^p: p=0.250: 0.0050 p=0.375: 0.1055 p=0.450: 0.2760 p=0.500: 0.4545 | min divisor>=eps^0.375: 0.9140 of samples, max dev there 0.0879, locked there 72
+     quantiles of dev/eps: 50% 277  90% 1.39e+03  99% 4.84e+03  max 8.79e+03 ; dev/eps^0.5: 50% 0.874 90% 4.41 99% 15.3 max 27.8
+n=4 eps=1e-06 T=100000 dt=0.05 S=2000 bmode=0 vmode=0 gauge=1 monomials=18 | locked 0.0380  escaped(J>50) 0.0000 | frac dev>eps^p: p=0.250: 0.0000 p=0.375: 0.0245 p=0.450: 0.0830 p=0.500: 0.1600 | min divisor>=eps^0.375: 0.9630 of samples, max dev there 0.0301, locked there 19
+     quantiles of dev/eps: 50% 278  90% 1.61e+03  99% 8.64e+03  max 3.01e+04 ; dev/eps^0.5: 50% 0.278 90% 1.61 99% 8.64 max 30.1
+---- b alternating, V=0, all monomials, T = 1/eps
+n=4 eps=0.001 T=1000 dt=0.05 S=2000 bmode=1 vmode=0 gauge=0 monomials=84 | locked 0.0060  escaped(J>50) 0.6130 | frac dev>eps^p: p=0.250: 0.8900 p=0.375: 0.9995 p=0.450: 1.0000 p=0.500: 1.0000 | min divisor>=eps^0.375: 0.6365 of samples, max dev there 1e+09, locked there 8
+     quantiles of dev/eps: 50% 1e+12  90% 1e+12  99% 1e+12  max 1e+12 ; dev/eps^0.5: 50% 3.16e+10 90% 3.16e+10 99% 3.16e+10 max 3.16e+10
+(stopped here on purpose: the remaining blocks are replaced by runs2.sh)

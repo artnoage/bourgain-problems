@@ -1,0 +1,6 @@
+six sites, degree 1..2
+  n= 0 r=2.07e-04 q=6.60e-06 |X|=3.77e-21 (0 postponed, chi=5.0e-03) P_n=1.0e+00 |z|=0.000e+00 |x-th*|=0.00e+00
+  n= 1 r=1.33e-07 q=9.49e-08 |X|=1.22e-16 (0 postponed, chi=1.5e-03) P_n=1.4e-02 |z|=2.884e-05 |x-th*|=3.39e-05
+  n= 2 r=7.87e-13 q=9.49e-11 |X|=1.04e-16 (0 postponed, chi=4.5e-04) P_n=1.4e-05 |z|=2.884e-05 |x-th*|=3.39e-05
+  => K(x*)-(theta*,0): 8.9e-16 1.1e-19 | sup_{t<=1000}|K(x*+t om)-solution|: theta 1.8e-12, y 6.8e-17 (sup|y| on the orbit 7.8e-05)
+     |z|=2.884e-05 |x*-th*|=3.39e-05 |om-om0|=4.6e-06 | max_j |int_{gamma_j}/(2 pi I_j) - z_j| = 1.1e-20 | 106s

@@ -1,0 +1,50 @@
+kappa = 0.25
+a=1.1 b=(1, 1)  X=1e-4   e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 1.546e+00  (<=1: False)  quotient to prediction 9.754  librates away from 0: True
+a=1.1 b=(1, 1)  X=1e-8   e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.546e-01  (<=1: True)  quotient to prediction 6.156  librates away from 0: True  local exponent in e_0: 0.3125 (predicted 0.2500)
+a=1.1 b=(1, 1)  X=1e-16  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.793e-03  (<=1: True)  quotient to prediction 6.012  librates away from 0: True  local exponent in e_0: 0.2516 (predicted 0.2500)
+a=1.1 b=(1, 1)  X=1e-32  e_0=2.5e-26 nu_0/xi_0=2.5e-10 | dev/I_0 = 2.393e-06  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(1, 1)  X=1e-64  e_0=6.3e-52 nu_0/xi_0=6.3e-20 | dev/I_0 = 9.525e-13  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(1, -1) X=1e-4   e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 9.600e-01  (<=1: True)  quotient to prediction 6.057  librates away from 0: True
+a=1.1 b=(1, -1) X=1e-8   e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.510e-01  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2511 (predicted 0.2500)
+a=1.1 b=(1, -1) X=1e-16  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.792e-03  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(1, -1) X=1e-32  e_0=2.5e-26 nu_0/xi_0=2.5e-10 | dev/I_0 = 2.393e-06  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(1, -1) X=1e-64  e_0=6.3e-52 nu_0/xi_0=6.3e-20 | dev/I_0 = 9.525e-13  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(-1, 1) X=1e-4   e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 9.600e-01  (<=1: True)  quotient to prediction 6.057  librates away from 0: True
+a=1.1 b=(-1, 1) X=1e-8   e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.510e-01  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2511 (predicted 0.2500)
+a=1.1 b=(-1, 1) X=1e-16  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.792e-03  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(-1, 1) X=1e-32  e_0=2.5e-26 nu_0/xi_0=2.5e-10 | dev/I_0 = 2.393e-06  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.1 b=(-1, 1) X=1e-64  e_0=6.3e-52 nu_0/xi_0=6.3e-20 | dev/I_0 = 9.525e-13  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.2500 (predicted 0.2500)
+a=1.25 b=(1, 1)  X=1e-4   e_0=1.0e-02 nu_0/xi_0=1.8e-01 | dev/I_0 = 1.281e+00  (<=1: False)  quotient to prediction 9.603  librates away from 0: True
+a=1.25 b=(1, 1)  X=1e-8   e_0=1.0e-04 nu_0/xi_0=3.2e-02 | dev/I_0 = 1.095e-01  (<=1: True)  quotient to prediction 6.158  librates away from 0: True  local exponent in e_0: 0.5340 (predicted 0.4375)
+a=1.25 b=(1, 1)  X=1e-16  e_0=1.0e-08 nu_0/xi_0=1.0e-03 | dev/I_0 = 1.901e-03  (<=1: True)  quotient to prediction 6.012  librates away from 0: True  local exponent in e_0: 0.4401 (predicted 0.4375)
+a=1.25 b=(1, 1)  X=1e-32  e_0=1.0e-16 nu_0/xi_0=1.0e-06 | dev/I_0 = 6.010e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(1, 1)  X=1e-64  e_0=1.0e-32 nu_0/xi_0=1.0e-12 | dev/I_0 = 6.010e-14  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(1, -1) X=1e-4   e_0=1.0e-02 nu_0/xi_0=1.8e-01 | dev/I_0 = 8.048e-01  (<=1: True)  quotient to prediction 6.035  librates away from 0: True
+a=1.25 b=(1, -1) X=1e-8   e_0=1.0e-04 nu_0/xi_0=3.2e-02 | dev/I_0 = 1.069e-01  (<=1: True)  quotient to prediction 6.012  librates away from 0: True  local exponent in e_0: 0.4383 (predicted 0.4375)
+a=1.25 b=(1, -1) X=1e-16  e_0=1.0e-08 nu_0/xi_0=1.0e-03 | dev/I_0 = 1.901e-03  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(1, -1) X=1e-32  e_0=1.0e-16 nu_0/xi_0=1.0e-06 | dev/I_0 = 6.010e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(1, -1) X=1e-64  e_0=1.0e-32 nu_0/xi_0=1.0e-12 | dev/I_0 = 6.010e-14  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(-1, 1) X=1e-4   e_0=1.0e-02 nu_0/xi_0=1.8e-01 | dev/I_0 = 8.048e-01  (<=1: True)  quotient to prediction 6.035  librates away from 0: True
+a=1.25 b=(-1, 1) X=1e-8   e_0=1.0e-04 nu_0/xi_0=3.2e-02 | dev/I_0 = 1.069e-01  (<=1: True)  quotient to prediction 6.012  librates away from 0: True  local exponent in e_0: 0.4383 (predicted 0.4375)
+a=1.25 b=(-1, 1) X=1e-16  e_0=1.0e-08 nu_0/xi_0=1.0e-03 | dev/I_0 = 1.901e-03  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(-1, 1) X=1e-32  e_0=1.0e-16 nu_0/xi_0=1.0e-06 | dev/I_0 = 6.010e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.25 b=(-1, 1) X=1e-64  e_0=1.0e-32 nu_0/xi_0=1.0e-12 | dev/I_0 = 6.010e-14  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 0.4375 (predicted 0.4375)
+a=1.4 b=(1, 1)  X=1e-4   e_0=1.6e-01 nu_0/xi_0=5.0e-01 | dev/I_0 = 1.223e+00  (<=1: False)  quotient to prediction 10.897  librates away from 0: True
+a=1.4 b=(1, 1)  X=1e-8   e_0=2.5e-02 nu_0/xi_0=2.5e-01 | dev/I_0 = 7.766e-02  (<=1: True)  quotient to prediction 6.168  librates away from 0: True  local exponent in e_0: 1.4964 (predicted 1.1875)
+a=1.4 b=(1, 1)  X=1e-16  e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 9.528e-04  (<=1: True)  quotient to prediction 6.012  librates away from 0: True  local exponent in e_0: 1.1945 (predicted 1.1875)
+a=1.4 b=(1, 1)  X=1e-32  e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.510e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+a=1.4 b=(1, 1)  X=1e-64  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.792e-15  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+a=1.4 b=(1, -1) X=1e-4   e_0=1.6e-01 nu_0/xi_0=5.0e-01 | dev/I_0 = 6.949e-01  (<=1: True)  quotient to prediction 6.193  librates away from 0: True
+a=1.4 b=(1, -1) X=1e-8   e_0=2.5e-02 nu_0/xi_0=2.5e-01 | dev/I_0 = 7.581e-02  (<=1: True)  quotient to prediction 6.021  librates away from 0: True  local exponent in e_0: 1.2028 (predicted 1.1875)
+a=1.4 b=(1, -1) X=1e-16  e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 9.526e-04  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1880 (predicted 1.1875)
+a=1.4 b=(1, -1) X=1e-32  e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.510e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+a=1.4 b=(1, -1) X=1e-64  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.792e-15  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+a=1.4 b=(-1, 1) X=1e-4   e_0=1.6e-01 nu_0/xi_0=5.0e-01 | dev/I_0 = 6.949e-01  (<=1: True)  quotient to prediction 6.193  librates away from 0: True
+a=1.4 b=(-1, 1) X=1e-8   e_0=2.5e-02 nu_0/xi_0=2.5e-01 | dev/I_0 = 7.581e-02  (<=1: True)  quotient to prediction 6.021  librates away from 0: True  local exponent in e_0: 1.2028 (predicted 1.1875)
+a=1.4 b=(-1, 1) X=1e-16  e_0=6.3e-04 nu_0/xi_0=6.3e-02 | dev/I_0 = 9.526e-04  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1880 (predicted 1.1875)
+a=1.4 b=(-1, 1) X=1e-32  e_0=4.0e-07 nu_0/xi_0=4.0e-03 | dev/I_0 = 1.510e-07  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+a=1.4 b=(-1, 1) X=1e-64  e_0=1.6e-13 nu_0/xi_0=1.6e-05 | dev/I_0 = 3.792e-15  (<=1: True)  quotient to prediction 6.010  librates away from 0: True  local exponent in e_0: 1.1875 (predicted 1.1875)
+
+real	1m11.509s
+user	1m11.443s
+sys	0m0.013s

@@ -1,0 +1,90 @@
+== b alternating, V=0, all monomials
+n=3 eps=0.0001 T=5000 dt=0.05 S=800 b:alternating V:0 monomials=56 | locked 0.0025 escaped 0.0638
+   largest min-divisor among locked: 0.0497 = 4.97 eps^0.5 ; among escaped: 0.0622 = 6.22 eps^0.5
+   d in [0.5,1) = [50,100) eps^0.5: n=  42 locked=  0 escaped=  0  max dev=0.0171  max dev*d/eps=95.5  max dev/eps^0.375=0.542
+   d in [0.25,0.5) = [25,50) eps^0.5: n= 186 locked=  0 escaped=  0  max dev=0.0357  max dev*d/eps=109  max dev/eps^0.375=1.13
+   d in [0.125,0.25) = [12.5,25) eps^0.5: n= 221 locked=  0 escaped=  0  max dev=0.0858  max dev*d/eps=127  max dev/eps^0.375=2.71
+   d in [0.0625,0.125) = [6.25,12.5) eps^0.5: n= 162 locked=  0 escaped=  0  max dev=0.287  max dev*d/eps=205  max dev/eps^0.375=9.07
+   d in [0.03125,0.0625) = [3.12,6.25) eps^0.5: n=  79 locked=  1 escaped=  9  max dev=2.14  max dev*d/eps=1.06e+03  max dev/eps^0.375=67.7
+   d in [0.01562,0.03125) = [1.56,3.12) eps^0.5: n=  51 locked=  1 escaped=  4  max dev=0.909  max dev*d/eps=229  max dev/eps^0.375=28.7
+   d in [0.007812,0.01562) = [0.781,1.56) eps^0.5: n=  23 locked=  0 escaped= 13  max dev=0.507  max dev*d/eps=64.7  max dev/eps^0.375=16
+   d in [0.003906,0.007812) = [0.391,0.781) eps^0.5: n=  17 locked=  0 escaped=  9  max dev=1.15  max dev*d/eps=64.6  max dev/eps^0.375=36.2
+   d in [0.001953,0.003906) = [0.195,0.391) eps^0.5: n=  10 locked=  0 escaped=  8  max dev=0.769  max dev*d/eps=23.3  max dev/eps^0.375=24.3
+n=3 eps=1e-05 T=30000 dt=0.05 S=800 b:alternating V:0 monomials=56 | locked 0.0000 escaped 0.0075
+   largest min-divisor among locked: 0 = 0 eps^0.5 ; among escaped: 0.00319 = 1.01 eps^0.5
+   d in [0.5,1) = [158,316) eps^0.5: n=  42 locked=  0 escaped=  0  max dev=0.00173  max dev*d/eps=96.6  max dev/eps^0.375=0.13
+   d in [0.25,0.5) = [79.1,158) eps^0.5: n= 186 locked=  0 escaped=  0  max dev=0.00369  max dev*d/eps=111  max dev/eps^0.375=0.276
+   d in [0.125,0.25) = [39.5,79.1) eps^0.5: n= 221 locked=  0 escaped=  0  max dev=0.0073  max dev*d/eps=110  max dev/eps^0.375=0.548
+   d in [0.0625,0.125) = [19.8,39.5) eps^0.5: n= 162 locked=  0 escaped=  0  max dev=0.0132  max dev*d/eps=90.7  max dev/eps^0.375=0.991
+   d in [0.03125,0.0625) = [9.88,19.8) eps^0.5: n=  79 locked=  0 escaped=  0  max dev=0.0308  max dev*d/eps=113  max dev/eps^0.375=2.31
+   d in [0.01562,0.03125) = [4.94,9.88) eps^0.5: n=  51 locked=  0 escaped=  0  max dev=0.0385  max dev*d/eps=76.9  max dev/eps^0.375=2.89
+   d in [0.007812,0.01562) = [2.47,4.94) eps^0.5: n=  23 locked=  0 escaped=  0  max dev=0.311  max dev*d/eps=471  max dev/eps^0.375=23.3
+   d in [0.003906,0.007812) = [1.24,2.47) eps^0.5: n=  17 locked=  0 escaped=  0  max dev=2.57  max dev*d/eps=1.16e+03  max dev/eps^0.375=193
+   d in [0.001953,0.003906) = [0.618,1.24) eps^0.5: n=  10 locked=  0 escaped=  2  max dev=0.665  max dev*d/eps=220  max dev/eps^0.375=49.9
+== b = 1, V = 0, all monomials
+n=3 eps=0.0001 T=5000 dt=0.05 S=800 b:1 V:0 monomials=56 | locked 0.1800 escaped 0.0000
+   largest min-divisor among locked: 0.145 = 14.5 eps^0.5 ; among escaped: 0 = 0 eps^0.5
+   d in [0.5,1) = [50,100) eps^0.5: n=  42 locked=  0 escaped=  0  max dev=0.014  max dev*d/eps=84  max dev/eps^0.375=0.442
+   d in [0.25,0.5) = [25,50) eps^0.5: n= 186 locked=  0 escaped=  0  max dev=0.0325  max dev*d/eps=96.1  max dev/eps^0.375=1.03
+   d in [0.125,0.25) = [12.5,25) eps^0.5: n= 221 locked=  3 escaped=  0  max dev=0.233  max dev*d/eps=347  max dev/eps^0.375=7.36
+   d in [0.0625,0.125) = [6.25,12.5) eps^0.5: n= 162 locked= 27 escaped=  0  max dev=0.256  max dev*d/eps=292  max dev/eps^0.375=8.1
+   d in [0.03125,0.0625) = [3.12,6.25) eps^0.5: n=  79 locked= 40 escaped=  0  max dev=0.199  max dev*d/eps=96.5  max dev/eps^0.375=6.28
+   d in [0.01562,0.03125) = [1.56,3.12) eps^0.5: n=  51 locked= 33 escaped=  0  max dev=0.182  max dev*d/eps=41.1  max dev/eps^0.375=5.75
+   d in [0.007812,0.01562) = [0.781,1.56) eps^0.5: n=  23 locked= 14 escaped=  0  max dev=0.196  max dev*d/eps=22.1  max dev/eps^0.375=6.2
+   d in [0.003906,0.007812) = [0.391,0.781) eps^0.5: n=  17 locked= 13 escaped=  0  max dev=0.184  max dev*d/eps=12.6  max dev/eps^0.375=5.82
+   d in [0.001953,0.003906) = [0.195,0.391) eps^0.5: n=  10 locked=  8 escaped=  0  max dev=0.163  max dev*d/eps=5.19  max dev/eps^0.375=5.14
+n=3 eps=1e-05 T=30000 dt=0.05 S=800 b:1 V:0 monomials=56 | locked 0.0725 escaped 0.0000
+   largest min-divisor among locked: 0.0462 = 14.6 eps^0.5 ; among escaped: 0 = 0 eps^0.5
+   d in [0.5,1) = [158,316) eps^0.5: n=  42 locked=  0 escaped=  0  max dev=0.00137  max dev*d/eps=81.7  max dev/eps^0.375=0.102
+   d in [0.25,0.5) = [79.1,158) eps^0.5: n= 186 locked=  0 escaped=  0  max dev=0.00343  max dev*d/eps=102  max dev/eps^0.375=0.257
+   d in [0.125,0.25) = [39.5,79.1) eps^0.5: n= 221 locked=  0 escaped=  0  max dev=0.00585  max dev*d/eps=87.9  max dev/eps^0.375=0.439
+   d in [0.0625,0.125) = [19.8,39.5) eps^0.5: n= 162 locked=  0 escaped=  0  max dev=0.00846  max dev*d/eps=86.7  max dev/eps^0.375=0.634
+   d in [0.03125,0.0625) = [9.88,19.8) eps^0.5: n=  79 locked=  4 escaped=  0  max dev=0.0705  max dev*d/eps=258  max dev/eps^0.375=5.28
+   d in [0.01562,0.03125) = [4.94,9.88) eps^0.5: n=  51 locked= 16 escaped=  0  max dev=0.0402  max dev*d/eps=110  max dev/eps^0.375=3.02
+   d in [0.007812,0.01562) = [2.47,4.94) eps^0.5: n=  23 locked=  9 escaped=  0  max dev=0.0356  max dev*d/eps=40.2  max dev/eps^0.375=2.67
+   d in [0.003906,0.007812) = [1.24,2.47) eps^0.5: n=  17 locked= 13 escaped=  0  max dev=0.0368  max dev*d/eps=21.1  max dev/eps^0.375=2.76
+   d in [0.001953,0.003906) = [0.618,1.24) eps^0.5: n=  10 locked=  8 escaped=  0  max dev=0.0568  max dev*d/eps=18.8  max dev/eps^0.375=4.26
+== b = 1, V = -1.5 b, all monomials
+n=3 eps=0.0001 T=5000 dt=0.05 S=800 b:1 V:-1.5b monomials=56 | locked 0.1925 escaped 0.0000
+   largest min-divisor among locked: 0.127 = 12.7 eps^0.5 ; among escaped: 0 = 0 eps^0.5
+   d in [0.25,0.5) = [25,50) eps^0.5: n=   7 locked=  0 escaped=  0  max dev=0.525  max dev*d/eps=1.87e+03  max dev/eps^0.375=16.6
+   d in [0.125,0.25) = [12.5,25) eps^0.5: n=  43 locked=  1 escaped=  0  max dev=0.555  max dev*d/eps=805  max dev/eps^0.375=17.5
+   d in [0.0625,0.125) = [6.25,12.5) eps^0.5: n= 140 locked= 17 escaped=  0  max dev=0.698  max dev*d/eps=595  max dev/eps^0.375=22.1
+   d in [0.03125,0.0625) = [3.12,6.25) eps^0.5: n= 201 locked= 36 escaped=  0  max dev=0.582  max dev*d/eps=292  max dev/eps^0.375=18.4
+   d in [0.01562,0.03125) = [1.56,3.12) eps^0.5: n= 185 locked= 44 escaped=  0  max dev=0.584  max dev*d/eps=163  max dev/eps^0.375=18.5
+   d in [0.007812,0.01562) = [0.781,1.56) eps^0.5: n=  96 locked= 26 escaped=  0  max dev=0.602  max dev*d/eps=72.1  max dev/eps^0.375=19
+   d in [0.003906,0.007812) = [0.391,0.781) eps^0.5: n=  61 locked= 17 escaped=  0  max dev=0.49  max dev*d/eps=33.6  max dev/eps^0.375=15.5
+   d in [0.001953,0.003906) = [0.195,0.391) eps^0.5: n=  36 locked=  8 escaped=  0  max dev=0.528  max dev*d/eps=18.9  max dev/eps^0.375=16.7
+n=3 eps=1e-05 T=30000 dt=0.05 S=800 b:1 V:-1.5b monomials=56 | locked 0.1950 escaped 0.0000
+   largest min-divisor among locked: 0.0466 = 14.8 eps^0.5 ; among escaped: 0 = 0 eps^0.5
+   d in [0.25,0.5) = [79.1,158) eps^0.5: n=   7 locked=  0 escaped=  0  max dev=0.0101  max dev*d/eps=261  max dev/eps^0.375=0.758
+   d in [0.125,0.25) = [39.5,79.1) eps^0.5: n=  43 locked=  0 escaped=  0  max dev=0.0102  max dev*d/eps=151  max dev/eps^0.375=0.765
+   d in [0.0625,0.125) = [19.8,39.5) eps^0.5: n= 140 locked=  0 escaped=  0  max dev=0.11  max dev*d/eps=809  max dev/eps^0.375=8.24
+   d in [0.03125,0.0625) = [9.88,19.8) eps^0.5: n= 201 locked= 13 escaped=  0  max dev=0.129  max dev*d/eps=495  max dev/eps^0.375=9.64
+   d in [0.01562,0.03125) = [4.94,9.88) eps^0.5: n= 185 locked= 44 escaped=  0  max dev=0.179  max dev*d/eps=437  max dev/eps^0.375=13.4
+   d in [0.007812,0.01562) = [2.47,4.94) eps^0.5: n=  96 locked= 36 escaped=  0  max dev=0.185  max dev*d/eps=214  max dev/eps^0.375=13.9
+   d in [0.003906,0.007812) = [1.24,2.47) eps^0.5: n=  61 locked= 27 escaped=  0  max dev=0.145  max dev*d/eps=77.5  max dev/eps^0.375=10.8
+   d in [0.001953,0.003906) = [0.618,1.24) eps^0.5: n=  36 locked= 17 escaped=  0  max dev=0.169  max dev*d/eps=57.8  max dev/eps^0.375=12.7
+== b alternating, V = -1.5 b, all monomials
+n=3 eps=0.0001 T=5000 dt=0.05 S=800 b:alternating V:-1.5b monomials=56 | locked 0.0813 escaped 0.1450
+   largest min-divisor among locked: 0.112 = 11.2 eps^0.5 ; among escaped: 0.259 = 25.9 eps^0.5
+   d in [0.25,0.5) = [25,50) eps^0.5: n=   7 locked=  0 escaped=  1  max dev=0.477  max dev*d/eps=1.7e+03  max dev/eps^0.375=15.1
+   d in [0.125,0.25) = [12.5,25) eps^0.5: n=  43 locked=  0 escaped=  1  max dev=1.56  max dev*d/eps=2.3e+03  max dev/eps^0.375=49.5
+   d in [0.0625,0.125) = [6.25,12.5) eps^0.5: n= 140 locked= 11 escaped=  7  max dev=1.82  max dev*d/eps=1.56e+03  max dev/eps^0.375=57.5
+   d in [0.03125,0.0625) = [3.12,6.25) eps^0.5: n= 201 locked= 17 escaped= 24  max dev=1.41  max dev*d/eps=581  max dev/eps^0.375=44.4
+   d in [0.01562,0.03125) = [1.56,3.12) eps^0.5: n= 185 locked= 17 escaped= 29  max dev=2.64  max dev*d/eps=520  max dev/eps^0.375=83.6
+   d in [0.007812,0.01562) = [0.781,1.56) eps^0.5: n=  96 locked=  9 escaped= 17  max dev=1.88  max dev*d/eps=193  max dev/eps^0.375=59.5
+   d in [0.003906,0.007812) = [0.391,0.781) eps^0.5: n=  61 locked=  5 escaped= 17  max dev=3.49  max dev*d/eps=197  max dev/eps^0.375=110
+   d in [0.001953,0.003906) = [0.195,0.391) eps^0.5: n=  36 locked=  5 escaped=  8  max dev=1.21  max dev*d/eps=36.7  max dev/eps^0.375=38.3
+done
+== b alternating, V = -1.5 b, eps = 1e-5 (added afterwards)
+n=3 eps=1e-05 T=30000 dt=0.05 S=800 b:alternating V:-1.5b monomials=56 | locked 0.0800 escaped 0.0088
+   largest min-divisor among locked: 0.0546 = 17.3 eps^0.5 ; among escaped: 0.0321 = 10.2 eps^0.5
+   d in [0.25,0.5) = [79.1,158) eps^0.5: n=   7 locked=  0 escaped=  0  max dev=0.0101  max dev*d/eps=261  max dev/eps^0.375=0.758
+   d in [0.125,0.25) = [39.5,79.1) eps^0.5: n=  43 locked=  0 escaped=  0  max dev=0.0107  max dev*d/eps=169  max dev/eps^0.375=0.8
+   d in [0.0625,0.125) = [19.8,39.5) eps^0.5: n= 140 locked=  0 escaped=  0  max dev=0.175  max dev*d/eps=1.29e+03  max dev/eps^0.375=13.1
+   d in [0.03125,0.0625) = [9.88,19.8) eps^0.5: n= 201 locked= 12 escaped=  1  max dev=0.166  max dev*d/eps=908  max dev/eps^0.375=12.5
+   d in [0.01562,0.03125) = [4.94,9.88) eps^0.5: n= 185 locked= 17 escaped=  0  max dev=31  max dev*d/eps=6.45e+04  max dev/eps^0.375=2.33e+03
+   d in [0.007812,0.01562) = [2.47,4.94) eps^0.5: n=  96 locked= 14 escaped=  1  max dev=0.522  max dev*d/eps=474  max dev/eps^0.375=39.1
+   d in [0.003906,0.007812) = [1.24,2.47) eps^0.5: n=  61 locked= 11 escaped=  1  max dev=1.16  max dev*d/eps=463  max dev/eps^0.375=87.2
+   d in [0.001953,0.003906) = [0.618,1.24) eps^0.5: n=  36 locked=  5 escaped=  3  max dev=42.8  max dev*d/eps=1.66e+04  max dev/eps^0.375=3.21e+03

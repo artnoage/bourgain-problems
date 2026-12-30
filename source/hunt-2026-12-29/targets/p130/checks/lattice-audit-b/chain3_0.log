@@ -1,0 +1,8 @@
+n=3 eps=1e-05 nu=0.0133 T=942 S=160 b:alternating V:0 monomials=56 | escaped 0 | max dev/nu = 4.825  mean dev/nu = 1.364 | max dev*nu/eps = 85.8
+n=3 eps=1e-05 nu=0.0133 T=942 S=160 b:1 V:0 monomials=56 | escaped 0 | max dev/nu = 3.544  mean dev/nu = 1.115 | max dev*nu/eps = 63.03
+n=3 eps=1e-06 nu=0.00562 T=2.23e+03 S=160 b:alternating V:0 monomials=56 | escaped 0 | max dev/nu = 2.053  mean dev/nu = 0.7146 | max dev*nu/eps = 64.93
+n=3 eps=1e-06 nu=0.00562 T=2.23e+03 S=160 b:1 V:0 monomials=56 | escaped 0 | max dev/nu = 3.14  mean dev/nu = 0.6932 | max dev*nu/eps = 99.3
+n=3 eps=1e-07 nu=0.00237 T=5.3e+03 S=160 b:alternating V:0 monomials=56 | escaped 0 | max dev/nu = 1.173  mean dev/nu = 0.3905 | max dev*nu/eps = 65.96
+n=3 eps=1e-07 nu=0.00237 T=5.3e+03 S=160 b:1 V:0 monomials=56 | escaped 0 | max dev/nu = 2.314  mean dev/nu = 0.3794 | max dev*nu/eps = 130.1
+n=3 eps=1e-08 nu=0.001 T=1.26e+04 S=160 b:alternating V:0 monomials=56 | escaped 0 | max dev/nu = 0.6624  mean dev/nu = 0.217 | max dev*nu/eps = 66.24
+n=3 eps=1e-08 nu=0.001 T=1.26e+04 S=160 b:1 V:0 monomials=56 | escaped 0 | max dev/nu = 1.407  mean dev/nu = 0.1731 | max dev*nu/eps = 140.7

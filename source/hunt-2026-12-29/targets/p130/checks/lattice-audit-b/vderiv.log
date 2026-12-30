@@ -1,0 +1,13 @@
+kappa = 1/4: predicted bounds: exponent kappa/4 = 0.0625 for all columns; expected true exponents: y* 3k/4 = 0.1875 (from the coupling)
+A=1e-8    b=[1, -1, 1]  |y*|  8.47e-02 (exp 0.134)  |th*-th0|  2.69e-05 (exp 0.571)  (H1) sum|d_v zeta|  5.35e-02 (exp 0.159)  (H4) tau sum|d_v th*|  5.37e-07 (exp 0.784)  tau sum|d_v y*|  1.69e-03 (exp 0.346)   e^(k/4)=3.2e-01  ode err 4e-118
+A=1e-16   b=[1, -1, 1]  |y*|  2.67e-03 (exp 0.161)  |th*-th0|  2.68e-10 (exp 0.598)  (H1) sum|d_v zeta|  5.35e-04 (exp 0.204)  (H4) tau sum|d_v th*|  5.37e-12 (exp 0.704)  tau sum|d_v y*|  5.35e-05 (exp 0.267)   e^(k/4)=1.0e-01  ode err 3e-118
+A=1e-32   b=[1, -1, 1]  |y*|  2.67e-06 (exp 0.174)  |th*-th0|  2.68e-20 (exp 0.612)  (H1) sum|d_v zeta|  5.35e-08 (exp 0.227)  (H4) tau sum|d_v th*|  5.37e-22 (exp 0.665)  tau sum|d_v y*|  5.35e-08 (exp 0.227)   e^(k/4)=1.0e-02  ode err 2e-118
+A=1e-64   b=[1, -1, 1]  |y*|  2.67e-12 (exp 0.181)  |th*-th0|  2.68e-40 (exp 0.618)  (H1) sum|d_v zeta|  5.35e-16 (exp 0.239)  (H4) tau sum|d_v th*|  5.37e-42 (exp 0.645)  tau sum|d_v y*|  5.35e-14 (exp 0.207)   e^(k/4)=1.0e-04  ode err 2e-118
+A=1e-8    b=[1, 1, 1]  |y*|  1.59e-02 (exp 0.225)  |th*-th0|  5.85e-05 (exp 0.529)  (H1) sum|d_v zeta|  3.73e-03 (exp 0.304)  (H4) tau sum|d_v th*|  6.76e-07 (exp 0.771)  tau sum|d_v y*|  1.18e-04 (exp 0.491)   e^(k/4)=3.2e-01  ode err 3e-118
+A=1e-16   b=[1, 1, 1]  |y*|  5.02e-04 (exp 0.206)  |th*-th0|  5.85e-10 (exp 0.577)  (H1) sum|d_v zeta|  3.73e-05 (exp 0.277)  (H4) tau sum|d_v th*|  6.76e-12 (exp 0.698)  tau sum|d_v y*|  3.73e-06 (exp 0.339)   e^(k/4)=1.0e-01  ode err 1e-118
+A=1e-32   b=[1, 1, 1]  |y*|  5.02e-07 (exp 0.197)  |th*-th0|  5.85e-20 (exp 0.601)  (H1) sum|d_v zeta|  3.73e-09 (exp 0.263)  (H4) tau sum|d_v th*|  6.76e-22 (exp 0.662)  tau sum|d_v y*|  3.73e-09 (exp 0.263)   e^(k/4)=1.0e-02  ode err 2e-118
+A=1e-64   b=[1, 1, 1]  |y*|  5.02e-13 (exp 0.192)  |th*-th0|  5.85e-40 (exp 0.613)  (H1) sum|d_v zeta|  3.73e-17 (exp 0.257)  (H4) tau sum|d_v th*|  6.76e-42 (exp 0.643)  tau sum|d_v y*|  3.73e-15 (exp 0.225)   e^(k/4)=1.0e-04  ode err 7e-119
+
+real	0m17.885s
+user	0m11.889s
+sys	0m0.016s

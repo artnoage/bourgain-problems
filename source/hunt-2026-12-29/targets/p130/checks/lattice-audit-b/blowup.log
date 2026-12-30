@@ -1,0 +1,10 @@
+eps=0.01  blow-up fraction 0.47489  (/eps = 47.49)   max |D| among them 0.503 (/eps = 50.3)   excluded zone |D|<=nu/2=0.0889
+eps=0.001  blow-up fraction 0.05826  (/eps = 58.26)   max |D| among them 0.0647 (/eps = 64.7)   excluded zone |D|<=nu/2=0.0375
+eps=0.0001  blow-up fraction 0.00579  (/eps = 57.92)   max |D| among them 0.00626 (/eps = 62.6)   excluded zone |D|<=nu/2=0.0158
+eps=1e-05  blow-up fraction 0.00062  (/eps = 62.25)   max |D| among them 0.000582 (/eps = 58.2)   excluded zone |D|<=nu/2=0.00667
+sin(phi)=+1: J0(0.99 T*) = 10; formula x0/sqrt(1 -+ 12 eps x0^2 t) = 10
+sin(phi)=-1: J0(0.99 T*) = 0.708881; formula x0/sqrt(1 -+ 12 eps x0^2 t) = 0.708881
+
+real	0m40.003s
+user	0m31.512s
+sys	0m4.324s

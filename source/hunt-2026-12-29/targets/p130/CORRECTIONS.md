@@ -61,7 +61,7 @@ Source: report of an internal referee who read the complete text (verdict: "corr
 ## D. References to be added in Section 9
 
 * For power-law decay in related but different systems see L. Corsi, G. Gentile, M. Procesi, arXiv:2404.09025v1 (13 April 2024), and R. Bottini, L. Corsi, arXiv:2612.20670v1 (13 December 2026): maximal tori with power-law actions for infinitely many rotators; the coupling has to decay with the site faster than any power (no random frequencies), so (3.24) is not covered.
-* H. Cong, Z. Liu, Z. Zhang, J. Zhao, J. Stat. Phys. 193 (2026), no. 10, 132: short range lattice systems for any fixed \(V\), most initial actions, decay \(e^{-\ln^\sigma|j|}\), \(\sigma>1\).
+* H. Cong, Z. Liu, Z. Zhang, J. Zhao, J. Stat. Phys. 193 (2026), no. 10, 132: short range lattice systems for any fixed \(V\), "plenty of full-dimensional KAM tori" (abstract), decay \(e^{-\ln^\sigma|j|}\), \(\sigma>1\).
 * G. Benettin, J. Fröhlich, A. Giorgilli, Comm. Math. Phys. 119 (1988), 95–108: random lattice systems with power-law data, for long finite times.
 * X. Yuan, arXiv:1212.4559v1: Theorem 1 (statement of the theorem of Fröhlich, Spencer and Wayne) and Problem 1.
 
@@ -96,3 +96,5 @@ No theorem and no constant changes. The findings F1, F2, F3, F6, F7 and F8 of `A
 **23. (F5) Theorem 2 for odd degrees.** Theorem 2 is proved for integers \(r\). `AUDIT-2.md`, finding F5, contains a short proof that the same borderline holds for every \(r\) with \(2r\in\mathbb N\), with a coupling on single sites that is not gauge invariant.
 
 **24. (F9) Title.** "failure below it" stands for: failure at and below the borderline, for a suitable coupling and for prescribed actions.
+
+**25. (Added later on 30 December 2026) Section 8, "Quantifiers", last sentence.** On the union of the tori see now `NOTE-GIVEN-DATUM.md` in this folder: for small \(\varepsilon\), most \(v\) and random data of polynomial decay with independent components, for instance Gaussian ones, the initial data whose solutions lie on tori of full dimension have nearly full measure with respect to the law of the data (Corollary 1 there). For lattices with an on-site quartic term and arbitrary fixed \(V_j\), without random parameters, see `NOTE-LATTICE-WITHOUT-PARAMETERS.md`.

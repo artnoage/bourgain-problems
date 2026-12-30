@@ -1,0 +1,19 @@
+kappa = 0.25   prediction: dev/I ~ const * e^{3 kappa/4}
+S  X=e=1e-4  dev/I = 2.1097e+00   dev<=I: False  bounded: True
+S  X=e=1e-6  dev/I = 1.7941e+00   dev<=I: False  bounded: True  local exponent 0.0352
+S  X=e=1e-8  dev/I = 1.6630e+00   dev<=I: False  bounded: True  local exponent 0.0165
+S  X=e=1e-12  dev/I = 2.6530e-01   dev<=I: True  bounded: True  local exponent 0.1993
+S  X=e=1e-16  dev/I = 4.1004e-02   dev<=I: True  bounded: True  local exponent 0.2027
+S  X=e=1e-24  dev/I = 1.2809e-03   dev<=I: True  bounded: True  local exponent 0.1882
+S  X=e=1e-32  dev/I = 4.0500e-05   dev<=I: True  bounded: True  local exponent 0.1875
+S  X=e=1e-48  dev/I = 4.0500e-08   dev<=I: True  bounded: True  local exponent 0.1875
+S  X=e=1e-64  dev/I = 4.0500e-11   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-4  dev/I = 8.3863e+00   dev<=I: False  bounded: True
+O  X=e=1e-6  dev/I = 3.0592e+00   dev<=I: False  bounded: True  local exponent 0.2190
+O  X=e=1e-8  dev/I = 1.2812e+00   dev<=I: False  bounded: True  local exponent 0.1890
+O  X=e=1e-12  dev/I = 2.2775e-01   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-16  dev/I = 4.0500e-02   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-24  dev/I = 1.2807e-03   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-32  dev/I = 4.0500e-05   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-48  dev/I = 4.0500e-08   dev<=I: True  bounded: True  local exponent 0.1875
+O  X=e=1e-64  dev/I = 4.0500e-11   dev<=I: True  bounded: True  local exponent 0.1875

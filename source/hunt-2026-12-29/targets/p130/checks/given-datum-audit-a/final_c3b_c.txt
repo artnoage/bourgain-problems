@@ -1,0 +1,16 @@
+four sites, degree 2, seed 0
+  n= 0 r=1.14e-03 q=1.44e-04 |X|=2.74e-20 (0 postponed, chi=1.0e-02) P_n=1.0e+00 |z|=0.000e+00 |x-th*|=0.00e+00
+  n= 1 r=6.60e-05 q=4.88e-06 |X|=4.67e-17 (0 postponed, chi=3.0e-03) P_n=3.4e-02 |z|=2.755e-04 |x-th*|=2.99e-04
+  n= 2 r=2.39e-08 q=3.96e-08 |X|=6.03e-14 (2 postponed, chi=9.0e-04) P_n=2.7e-04 |z|=2.760e-04 |x-th*|=2.98e-04
+  n= 3 r=8.00e-11 q=3.96e-11 |X|=0.00e+00 (0 postponed, chi=2.7e-04) P_n=2.7e-07 |z|=2.760e-04 |x-th*|=2.98e-04
+  => K(x*)-(theta*,0): 8.9e-16 2.0e-19 | sup_{t<=2000}|K(x*+t om)-solution|: theta 4.1e-12, y 1.0e-13 (sup|y| on the orbit 2.3e-03)
+     |z|=2.760e-04 |x*-th*|=2.98e-04 |om-om0|=1.8e-04 | max_j |int_{gamma_j}/(2 pi I_j) - z_j| = 1.6e-19 | 81s
+  control (no shift of the centre, scheme of [B]): the torus over theta* has y = [ 6.351e-05  1.492e-05 -2.763e-04 -2.458e-04], i.e. it misses the point by 2.76e-04
+four sites, degree 2, seed 1
+  n= 0 r=1.41e-03 q=1.48e-04 |X|=2.71e-20 (0 postponed, chi=1.0e-02) P_n=1.0e+00 |z|=0.000e+00 |x-th*|=0.00e+00
+  n= 1 r=5.25e-05 q=5.56e-06 |X|=5.63e-16 (2 postponed, chi=3.0e-03) P_n=3.8e-02 |z|=2.828e-03 |x-th*|=3.66e-04
+  n= 2 r=1.71e-08 q=4.03e-08 |X|=4.27e-13 (2 postponed, chi=9.0e-04) P_n=2.7e-04 |z|=2.828e-03 |x-th*|=3.66e-04
+  n= 3 r=6.32e-10 q=4.03e-11 |X|=0.00e+00 (0 postponed, chi=2.7e-04) P_n=2.7e-07 |z|=2.828e-03 |x-th*|=3.66e-04
+  => K(x*)-(theta*,0): 1.3e-15 8.6e-19 | sup_{t<=2000}|K(x*+t om)-solution|: theta 5.9e-12, y 2.1e-13 (sup|y| on the orbit 6.2e-03)
+     |z|=2.828e-03 |x*-th*|=3.66e-04 |om-om0|=1.1e-04 | max_j |int_{gamma_j}/(2 pi I_j) - z_j| = 4.3e-19 | 78s
+  control (no shift of the centre, scheme of [B]): the torus over theta* has y = [-7.276e-04  2.828e-03  1.485e-05 -3.207e-04], i.e. it misses the point by 2.83e-03

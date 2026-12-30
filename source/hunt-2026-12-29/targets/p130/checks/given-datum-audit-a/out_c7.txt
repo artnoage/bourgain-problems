@@ -1,0 +1,8 @@
+u_n<=f_n                         first m_0:    728   largest failing m_0 <6000:    729   holds on the grid up to 40000: True
+rho^-s kappa^s<=1                first m_0:     10   largest failing m_0 <6000:      0   holds on the grid up to 40000: True
+shifted Q_n                      first m_0:   1720   largest failing m_0 <6000:   1729   holds on the grid up to 40000: True
+conditional expectation          first m_0:   1457   largest failing m_0 <6000:   1596   holds on the grid up to 40000: True
+eps_{n+1}                        first m_0:     48   largest failing m_0 <6000:    125   holds on the grid up to 40000: True
+2 kappa_n<=1/2, kappa<=1/8       first m_0:     10   largest failing m_0 <6000:      0   holds on the grid up to 40000: True
+sup (x+1)exp(-x/4) = 4exp(-3/4) = 1.8895 <= 2
+|m| 8^{-(|m|-1)}, |m|=1..5: [1.0, 0.25, 0.046875, 0.0078125, 0.001220703125]

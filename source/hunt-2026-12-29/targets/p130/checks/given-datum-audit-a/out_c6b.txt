@@ -1,0 +1,12 @@
+v = [0.01130764 0.01959726 0.33939018] smallest divisor 0.0030180107530024536 l = (-2, 1, 0)
+  chi0=0.01 nmax=9: error theta 1.2e-09, y 1.6e-14, |z|=3.55e-05
+  n= 0 r=1.45e-05 q=5.30e-06 |X|=2.44e-06 (2 postponed, chi=1.0e-02) P_n=1.0e+00 |z|=0.000e+00 |x-th*|=0.00e+00
+  n= 1 r=2.44e-06 q=2.02e-08 |X|=2.44e-06 (2 postponed, chi=4.0e-03) P_n=3.8e-03 |z|=3.553e-05 |x-th*|=3.53e-05
+  n= 2 r=5.59e-06 q=3.16e-11 |X|=7.88e-18 (0 postponed, chi=1.6e-03) P_n=6.0e-06 |z|=3.553e-05 |x-th*|=3.53e-05
+  n= 3 r=2.36e-09 q=7.49e-14 |X|=0.00e+00 (0 postponed, chi=6.4e-04) P_n=1.4e-08 |z|=3.553e-05 |x-th*|=5.14e-04
+  chi0=0.01 nmax=14: error theta 1.2e-09, y 1.6e-14, |z|=3.55e-05
+  chi0=0.002 nmax=9: error theta 4.5e-13, y 7.8e-17, |z|=3.55e-05
+
+real	0m5.611s
+user	0m9.174s
+sys	0m0.239s

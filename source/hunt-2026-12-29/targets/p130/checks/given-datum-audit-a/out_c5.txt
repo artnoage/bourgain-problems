@@ -1,0 +1,16 @@
+seed 0, eps=1e-03, omega=[0.637 0.27  0.041], min divisor |l|<=6: 0.015
+  n=0 r=7.5e-03 q=3.0e-03 |c|=5.1e-03 | contraction: 5e-03 2e-05 4e-08 7e-11 1e-13 2e-16 ; |xi-(x_{n+1}-x_n)|=0e+00 |c-c_n|=6e-18 | (S Q_n)_{<=1}: 6.6e-06  E: 3.5e-05  rho^{-1}E_{<=1}: 2.3e-04  r*q/min div: 1.5e-03
+  n=1 r=2.4e-04 q=2.6e-04 |c|=1.1e-04 | contraction: 1e-04 5e-09 6e-14 9e-16 4e-16 1e-16 ; |xi-(x_{n+1}-x_n)|=0e+00 |c-c_n|=2e-18 | (S Q_n)_{<=1}: 2.8e-08  E: 9.6e-08  rho^{-1}E_{<=1}: 7.9e-07  r*q/min div: 4.4e-06
+  n=2 r=8.2e-07 q=4.1e-06 |c|=4.8e-08 | contraction: 5e-08 1e-14 9e-16 9e-16 9e-16 9e-16 ; |xi-(x_{n+1}-x_n)|=9e-16 |c-c_n|=9e-22 | (S Q_n)_{<=1}: 1.9e-13  E: 5.7e-12  rho^{-1}E_{<=1}: 9.2e-11  r*q/min div: 2.4e-10
+seed 1, eps=1e-03, omega=[0.512 0.95  0.144], min divisor |l|<=6: 0.006
+  n=0 r=7.8e-03 q=2.1e-03 |c|=8.8e-03 | contraction: 9e-03 5e-06 4e-08 1e-10 3e-13 1e-15 ; |xi-(x_{n+1}-x_n)|=9e-16 |c-c_n|=7e-18 | (S Q_n)_{<=1}: 8.7e-06  E: 3.0e-05  rho^{-1}E_{<=1}: 2.0e-04  r*q/min div: 2.7e-03
+  n=1 r=2.0e-04 q=1.9e-04 |c|=1.0e-04 | contraction: 1e-04 8e-10 2e-14 9e-16 4e-16 4e-16 ; |xi-(x_{n+1}-x_n)|=2e-15 |c-c_n|=7e-19 | (S Q_n)_{<=1}: 1.7e-08  E: 6.8e-08  rho^{-1}E_{<=1}: 4.3e-07  r*q/min div: 6.0e-06
+  n=2 r=4.5e-07 q=2.7e-06 |c|=3.9e-07 | contraction: 4e-07 7e-14 9e-16 2e-16 9e-16 5e-21 ; |xi-(x_{n+1}-x_n)|=2e-16 |c-c_n|=8e-22 | (S Q_n)_{<=1}: 6.4e-13  E: 3.6e-12  rho^{-1}E_{<=1}: 8.3e-11  r*q/min div: 1.9e-10
+seed 2, eps=1e-03, omega=[0.262 0.298 0.814], min divisor |l|<=6: 0.007
+  n=0 r=6.1e-03 q=2.9e-03 |c|=1.3e-03 | contraction: 1e-03 2e-06 5e-09 2e-11 7e-14 9e-16 ; |xi-(x_{n+1}-x_n)|=9e-16 |c-c_n|=5e-18 | (S Q_n)_{<=1}: 2.2e-06  E: 2.2e-05  rho^{-1}E_{<=1}: 1.5e-04  r*q/min div: 2.4e-03
+  n=1 r=1.6e-04 q=2.3e-04 |c|=4.7e-05 | contraction: 5e-05 1e-09 8e-14 2e-15 2e-15 2e-15 ; |xi-(x_{n+1}-x_n)|=1e-16 |c-c_n|=2e-19 | (S Q_n)_{<=1}: 1.2e-08  E: 4.1e-08  rho^{-1}E_{<=1}: 3.6e-07  r*q/min div: 4.8e-06
+  n=2 r=3.7e-07 q=2.9e-06 |c|=8.4e-08 | contraction: 5e-07 3e-13 3e-17 9e-16 9e-16 1e-16 ; |xi-(x_{n+1}-x_n)|=9e-16 |c-c_n|=6e-22 | (S Q_n)_{<=1}: 1.7e-13  E: 3.5e-12  rho^{-1}E_{<=1}: 1.9e-10  r*q/min div: 1.4e-10
+
+real	0m2.450s
+user	0m14.901s
+sys	0m0.176s
