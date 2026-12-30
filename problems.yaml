@@ -2521,7 +2521,7 @@ problems:
   paper: Bourgain–Kozma, JEMS 9 (2007)
   status: OPEN
   status_label: OPEN
-  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found; partial progress: circle maps with different winding numbers and f^(n) = +-g^(n) for all n outside an arbitrarily sparse set of frequencies, on which fixed non-real phases are used; the winding numbers must agree when the signs are periodic outside a finite set; the question with signs at every frequency remains open'
+  our_progress: 'partial: (1) claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: circle maps with different winding numbers and f^(n) = +-g^(n) for all n outside an arbitrarily sparse set of frequencies, on which fixed non-real phases are used; the winding numbers must agree when the signs are periodic outside a finite set; (2) own result (29 December 2026, passed a hostile audit): the winding numbers agree if f-g has bounded variation, and if the signs are 2-periodic for large n and for large -n, with possibly different patterns at the two ends; the question with signs at every frequency remains open'
   slug: pauli-partners-hat-f-hat-g-different-winding-num
   pdf: problems/p206-pauli-partners-hat-f-hat-g-different-winding-num/problem.pdf
   solution: ''

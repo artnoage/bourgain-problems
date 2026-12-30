@@ -1,0 +1,465 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.85in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Signs of Fourier coefficients and the winding number: two rigidity theorems},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\D}{\mathbb{D}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\sff}{\mathsf{f}}
+\newcommand{\sfg}{\mathsf{g}}
+\newcommand{\sfu}{\mathsf{u}}
+\newcommand{\sfw}{\mathsf{w}}
+\newcommand{\sfG}{\mathsf{G}}
+\newcommand{\sfk}{\mathsf{k}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\wt}{\widetilde}
+\newcommand{\wh}{\widehat}
+\newcommand{\ov}{\overline}
+\newcommand{\half}{\tfrac12}
+\DeclareMathOperator{\wind}{wind}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\osc}{osc}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+
+\begin{document}
+
+\title[Signs of Fourier coefficients and the winding number]{Signs of Fourier coefficients and the winding number:\\ two rigidity theorems}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{29 December 2026}
+
+\subjclass[2020]{Primary 42A16, 55M25; Secondary 30H10, 32B20}
+
+\keywords{Winding number, Fourier coefficients, Pauli partners, bounded variation, inner--outer factorization}
+
+\begin{abstract}
+Bourgain and Kozma (2007) constructed continuous maps $f,g:\T\to S^1$ with $|\wh f(n)|=|\wh g(n)|$ for all $n\in\Z$ and with different winding numbers, and they asked whether one can even have $\wh f(n)=\pm\wh g(n)$ for all $n$. We do not answer this question. We prove, for continuous maps with $|\wh f(n)|=|\wh g(n)|$ for all $n$, that the winding numbers are equal in two situations: first, if $g(x)-cf(x+s)$ has bounded variation for some constants $c\in S^1$ and $s$; second, if the quotients $\wh g(n)/\wh f(n)$ are signs that are $2$-periodic in $n$ for all large $n$ and for all large $-n$, or if they are constant for all large $n$ and for all large $-n$. In the second result the patterns at the two ends may be different; if they are the same, it is due to Eriksson (2026). Both results follow from formulas for the difference of the winding numbers that do not assume that all moduli are equal. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $\T=\R/\Z$, let $S^1$ be the unit circle in $\C$, and write $e(x)=e^{2\pi ix}$ and $\wh h(n)=\int_0^1h(x)e(-nx)\,dx$. A continuous map $f:\T\to S^1$ can be written as $f=e^{i\vphi}$ with a continuous function $\vphi:\R\to\R$, a \emph{lift} of $f$, and $\wind f=(\vphi(1)-\vphi(0))/2\pi\in\Z$ is its winding number. If $f$ is smooth, or only absolutely continuous with $f'\in L^2(\T)$, then
+\begin{equation}\label{eq:wind}
+\wind f=\frac1{2\pi i}\int_0^1\bar f f'\,dx=\sum_{n\in\Z}n|\wh f(n)|^2 .
+\end{equation}
+So the moduli of the Fourier coefficients of a smooth map determine its winding number. Bourgain and Kozma \cite[p.~638]{BK07} proved that this is false for continuous maps: there are continuous $f,g:\T\to S^1$ with $|\wh f(n)|=|\wh g(n)|$ for all $n\in\Z$ and $\wind f\ne\wind g$. They add \cite[p.~639]{BK07}:
+\begin{quote}
+``Another interesting question which we cannot address at this time is whether one can strengthen $|\wh f(n)|=|\wh g(n)|$ to $\wh f(n)=\pm\wh g(n)$.''
+\end{quote}
+We call this the \emph{sign question}. As far as we know it is open, and it stays open here. We prove two theorems that restrict the possible examples.
+
+\subsection{Results}\label{subsec:results}
+
+\begin{theorem}\label{thm:A}
+Let $f,g:\T\to S^1$ be continuous. Suppose that for some $c\in S^1$ and $s\in\T$ the function $g(x)-cf(x+s)$ has bounded variation on $\T$. Then
+\begin{equation}\label{eq:A}
+\wind g-\wind f=\lim_{r\to1^-}\sum_{n\in\Z}n\,r^{|n|}\bigl(|\wh g(n)|^2-|\wh f(n)|^2\bigr).
+\end{equation}
+In particular, $\wind f=\wind g$ if $|\wh f(n)|=|\wh g(n)|$ for all $n$.
+\end{theorem}
+
+\begin{theorem}\label{thm:B}
+Let $f,g:\T\to S^1$ be continuous, and let $N\ge1$ be an integer. Assume one of the following.
+\begin{enumerate}
+\item[(B1)] There are $a,b\in S^1$ such that $\wh g(n)=a\wh f(n)$ for all $n\ge N$ and $\wh g(n)=b\wh f(n)$ for all $n\le-N$.
+\item[(B2)] There are $2$-periodic sequences $\sigma^+,\sigma^-:\Z\to\{1,-1\}$ such that $\wh g(n)=\sigma^+_n\wh f(n)$ for all $n\ge N$ and $\wh g(n)=\sigma^-_n\wh f(n)$ for all $n\le-N$.
+\end{enumerate}
+Then
+\begin{equation}\label{eq:B}
+\wind g-\wind f=\sum_{|n|<N}n\bigl(|\wh g(n)|^2-|\wh f(n)|^2\bigr).
+\end{equation}
+In particular, $\wind f=\wind g$ if $|\wh f(n)|=|\wh g(n)|$ for all $n$.
+\end{theorem}
+
+We may apply Theorem~\ref{thm:B} to $cf(\cdot+s)$ in place of $f$. So all phases that are prescribed in (B1) or (B2) may be multiplied by a common factor $c\,e(ns)$ with $c\in S^1$ and $s\in\T$. The right side of \eqref{eq:B} need not vanish: for $f=e(x)$, $g=1$ and $N=2$ both sides are equal to $-1$.
+
+\begin{corollary}\label{cor:sign}
+Let $f,g:\T\to S^1$ be continuous, let $\wh g(n)=\lambda_n\wh f(n)$ with $\lambda_n\in\{1,-1\}$ for all $n\in\Z$, and suppose that $\wind f\ne\wind g$.
+\begin{enumerate}
+\item[(1)] There are no $2$-periodic sequences $\sigma^+,\sigma^-:\Z\to\{1,-1\}$ such that $\lambda_n=\sigma^+_n$ for all large $n$ and $\lambda_n=\sigma^-_n$ for all large $-n$. This remains true if all $n$ with $\wh f(n)=0$ are ignored. For example, it is impossible that $\lambda_n=\sgn n$ for all but finitely many $n$.
+\item[(2)] None of the functions $f-g$, $f+g$, $f-g(\cdot+\half)$ and $f+g(\cdot+\half)$ has bounded variation. Moreover
+\begin{equation}\label{eq:H1}
+\sum_{\lambda_n=1}n^2|\wh f(n)|^2=\sum_{\lambda_n=-1}n^2|\wh f(n)|^2=\infty,
+\end{equation}
+and the same is true for the sums over the sets $\{n:\lambda_n=(-1)^n\}$ and $\{n:\lambda_n=-(-1)^n\}$.
+\end{enumerate}
+\end{corollary}
+
+\subsection{What was known}\label{subsec:known}
+\emph{One map.} Formula \eqref{eq:wind} holds for all continuous $f\in H^{1/2}$ (Brezis \cite{Br06}, see \cite[Theorem~5.3]{Br23}). For continuous maps of bounded variation the symmetric partial sums and the Abel means $\sum_nn\,r^{|n|}|\wh f(n)|^2$, $r\to1^-$, of this series still give $\wind f$, but for general continuous maps both can fail (Korevaar \cite{Ko99}, see \cite[p.~638]{BK07} and \cite[Question~1]{Ka10}). For H\"older continuous maps with an exponent larger than $\frac13$ the Abel means and the Riemann means $\sum_nn|\wh f(n)|^2\frac{\sin nt}{nt}$, $t\to0$, give $\wind f$, and for the exponent $\frac13$ this fails (Kahane \cite[P4]{Ka05}, \cite[Question~3]{Ka10}). Brezis extended the positive result for Riemann means to $W^{1/3,3}$ \cite[Theorem~5.6]{Br23}.
+
+\emph{Two maps with equal moduli (Pauli partners).} Let $|\wh f(n)|=|\wh g(n)|$ for all $n$. Then $\wind f=\wind g$ if $f,g\in W^{1/3,3}$ \cite[Theorem~5.5]{Br23}. Tao and Zou (\cite{TZ26}, a preprint) found the sharp H\"older exponents: for $0<\beta\le\alpha\le1$ the winding numbers agree for all such pairs with $f\in C^{0,\alpha}$ and $g\in C^{0,\beta}$ if and only if $2\alpha+\beta>1$ \cite[Theorem~1.2(i)]{TZ26}. If $\frac13\le\alpha<\frac12$ and $\beta=1-2\alpha$, then there are such pairs with $\wind f=1$ and $\wind g=0$ for which, in addition, $\wh f(n)=\wh g(n)$ for all $n\notin6\Z$ \cite[Theorem~1.1]{TZ26}. The sign question is not considered in \cite{TZ26}.
+
+\emph{Signs and phases.} Let $\wh g(n)=\lambda_n\wh f(n)$ with $|\lambda_n|=1$ for all $n$. Eriksson (\cite{Er26}, not refereed) proved that $\wind f=\wind g$ if $\lambda$ agrees outside a finite set with a periodic sequence \cite[Theorem~1]{Er26}. His proof gives more. The last display of that proof, up to its last equality sign, does not use that all moduli are equal. It is formula \eqref{eq:B} for all continuous $f,g:\T\to S^1$ such that $\wh g(n)=\mu_n\wh f(n)$ for $|n|\ge N$ with a periodic sequence $\mu:\Z\to S^1$ of any period. So the case $a=b$ of (B1) and the case $\sigma^+=\sigma^-$ of (B2) are due to Eriksson. He also proved that there are infinite sets $E\subset\Z$, as sparse as we like, and non-real phases $\lambda_n$, $n\in E$, such that for every choice of the signs $\lambda_n=\pm1$, $n\notin E$, there are continuous $f,g$ as above with $\wind f\ne\wind g$ \cite[Theorem~2]{Er26}.
+
+\subsection{What is new, and what stays open}\label{subsec:open}
+The following is new as far as we know: Theorem~\ref{thm:A}; the case $a\ne b$ of (B1); the case $\sigma^+\ne\sigma^-$ of (B2); and Corollary~\ref{cor:sign}, except for the case $\sigma^+=\sigma^-$ in (1). In Theorem~\ref{thm:A} neither $f$ nor $g$ needs any regularity beyond continuity. For $f\equiv1$ it is Korevaar's theorem on the Abel means of continuous maps of bounded variation, and if $g-cf(\cdot+s)$ is a trigonometric polynomial, it is contained in \cite{Er26}. Our search of the literature was not exhaustive, and Theorem~\ref{thm:A} may be known to experts.
+
+The sign question itself stays open. We have neither an example with different winding numbers in which all phases are signs nor a proof that the winding numbers agree for all sequences of signs. We do not treat periodic patterns of a period larger than $2$ that are different at the two ends, conditions at one end only, signs that follow a pattern only outside an infinite set, however sparse, or maps in VMO.
+
+Some limits are known. In Theorem~\ref{thm:A} the assumption of bounded variation cannot be omitted \cite{BK07}, and it cannot even be replaced by H\"older continuity with exponent $\frac13$ (\cite[Theorem~1.1]{TZ26} with $\alpha=\beta=\frac13$). In Theorem~\ref{thm:B}, for maps with equal moduli, it is not enough to prescribe $\wh g(n)$ for all $n\notin6\Z$ \cite[Theorem~1.1]{TZ26} or, if non-real phases are allowed at the exceptional $n$, outside certain sets that are as sparse as we like \cite[Theorem~2]{Er26}.
+
+\subsection{Idea of the proofs}\label{subsec:idea}
+\emph{Theorem~\ref{thm:A}.} Let $c=1$ and $s=0$, and write $g=fe^{i\psi}$. Then $2\pi(\wind g-\wind f)$ is the increment of $\psi+\sin\psi$ over one period, and formally $d(\psi+\sin\psi)=\im((\bar f+\bar g)\,d(g-f))$. The point is that this identity between measures is true although only $g-f$ has bounded variation.
+
+\emph{Theorem~\ref{thm:B}.} In case (B1) with $a\ne b$ we write $f=u+\bar w$ and $g=au+b\bar w$, where $u$ and $w$ have only finitely many negative frequencies. Since $|f|=|g|$, the product $uw$ is a trigonometric polynomial. This forces $u$ and $w$ to be absolutely continuous with derivatives in $L^2(\T)$, and we can apply \eqref{eq:wind} to $f$ and to $g$.
+
+The main case of (B2) is $\sigma^+_n=1$, $\sigma^-_n=(-1)^n$. The numbers $f(x)$, $f(x+\half)$, $g(x)$, $g(x+\half)$ lie on a circle, so that their cross-ratio is real. This gives an algebraic relation between two functions $u$ and $w$ that again have only finitely many negative frequencies, but now $u$ and $w$ need not be regular. We study the error $\cS$ in the formal identity for the derivative of the sum of the arguments of $g(x)$, $g(x+\half)$, $\ov{f(x)}$ and $\ov{f(x+\half)}$. This distribution on $\T$ is supported on a finite set, and it is less singular than a point mass. So $\cS=0$, and this is \eqref{eq:B}.
+
+\section{Preliminaries}\label{sec:prep}
+
+\subsection{The Poisson kernel}\label{subsec:poisson}
+For $0<r<1$ let
+\begin{equation}\label{eq:K}
+K_r(x)=\sum_{n\in\Z}r^{|n|}e(nx)=\frac{1-r^2}{(1-r)^2+4r\sin^2\pi x}
+\end{equation}
+be the Poisson kernel. It is positive and even, it decreases on $[0,\half]$, and its integral over $\T$ is $1$. For a function or a distribution $h$ on $\T$ let $h_r=K_r*h=\sum_nr^{|n|}\wh h(n)e(nx)$. If $h$ is continuous, then $h_r\to h$ uniformly as $r\to1$; here and below $r\to1$ means $r\to1^-$. Moreover
+\begin{equation}\label{eq:little}
+\sup_x|(h_r)'(x)|=o\bigl((1-r)^{-1}\bigr)\quad(r\to1)\qquad\text{for every continuous $h$ on $\T$.}
+\end{equation}
+This is clear if $h$ is a trigonometric polynomial. In general let $\eps>0$, and let $h_0$ be a trigonometric polynomial with $|h-h_0|\le\eps$. Since $\int_\T|K_r'|\,dx=2(K_r(0)-K_r(\half))\le2K_r(0)\le4/(1-r)$, the derivatives of $h_r$ and $(h_0)_r$ differ by at most $4\eps/(1-r)$, and \eqref{eq:little} follows.
+
+\subsection{Functions of bounded variation}\label{subsec:bv}
+Let $q$ be a real or complex continuous function of bounded variation on an interval $[\alpha,\beta]$. We denote by $dq$ its Lebesgue--Stieltjes measure and by $|dq|$ the total variation of this measure. There are no atoms, and $|dq|([x,x'])=\Var(q;[x,x'])$.
+
+\begin{lemma}\label{lem:level}
+Let $q$ be real, continuous and of bounded variation on $[\alpha,\beta]$, and let $y\in\R$. Then $|dq|(\{q=y\})=0$.
+\end{lemma}
+
+\begin{proof}
+Let $U=\{q\ne y\}$. Take a partition of $[\alpha,\beta]$. To every interval of the partition that meets $\{q=y\}$ we add the first and the last point of $\{q=y\}$ in this interval as new partition points. After this, every interval of the partition has its interior in $U$, or $q=y$ at both of its end points. Since there are no atoms, the sum of the numbers $|q(t_i)-q(t_{i-1})|$ over the new partition is at most $|dq|(U)$. We take the supremum over all partitions and get $|dq|([\alpha,\beta])\le|dq|(U)$. The claim follows, because $|dq|$ is finite.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:A}}\label{sec:A}
+
+If we replace $f$ by $cf(\cdot+s)$, then $\wind f$ and the moduli $|\wh f(n)|$ do not change. So we may assume that $p=g-f$ has bounded variation. Let $\vphi_f$ and $\vphi_g$ be lifts of $f$ and $g$, and put
+\[
+\psi=\vphi_g-\vphi_f,\qquad H=\psi+\sin\psi,\qquad \ell=\wind g-\wind f,\qquad m(y)=2|\sin(y/2)|\quad(y\in\R).
+\]
+Then $g=fe^{i\psi}$, and
+\begin{equation}\label{eq:p}
+|p|=|e^{i\psi}-1|=m(\psi),\qquad \psi(x+1)=\psi(x)+2\pi\ell,\qquad H(x+1)=H(x)+2\pi\ell .
+\end{equation}
+
+\emph{Step 1: $H$ has bounded variation on $[0,1]$, and $|dH|\le2|dp|$.} Let $k\in\Z$. On the interval $[k\pi,(k+1)\pi]$ the function $m$ is monotone, $|m'(y)|=|\cos(y/2)|$, and $(y+\sin y)'=2\cos^2(y/2)\le2|m'(y)|$. Hence, if $\psi(x)$ and $\psi(x')$ both lie in this interval, then
+\begin{equation}\label{eq:step1}
+|H(x)-H(x')|\le2|m(\psi(x))-m(\psi(x'))|=2\bigl||p(x)|-|p(x')|\bigr|\le2|p(x)-p(x')| .
+\end{equation}
+Now let $x<x'$ be arbitrary. We divide $[x,x']$ into finitely many intervals on each of which the oscillation of $\psi$ is less than $\pi$. If the values of $\psi$ at the end points of such an interval do not lie in a common interval $[k\pi,(k+1)\pi]$, then there is exactly one multiple of $\pi$ between them, and we add a point at which $\psi$ has this value. After this, \eqref{eq:step1} applies to any two neighbouring points of the partition. We add up and get $|H(x)-H(x')|\le2\Var(p;[x,x'])$. This proves the claim.
+
+\emph{Step 2: $dH=\im\bigl((\bar f+\bar g)\,dp\bigr)$ as measures on $[0,1]$.} By \eqref{eq:p}, $[0,1]$ is the union of the sets $\{p=0\}$, $\{|p|=2\}$ and $\{0<|p|<2\}$. We show that the two measures agree on each of them.
+
+On $\{p=0\}$ both $\re p$ and $\im p$ vanish. We apply Lemma~\ref{lem:level} to $\re p$ and to $\im p$ and get $|dp|(\{p=0\})=0$. Then $|dH|(\{p=0\})=0$ by Step~1. So both measures vanish on $\{p=0\}$.
+
+On $\{|p|=2\}$ we have $e^{i\psi}=-1$. So $g=-f$, $\bar f+\bar g=0$, and the measure on the right vanishes on this set. Moreover $\psi\in\pi+2\pi\Z$ and $H=\psi$ on this set, so that $H$ takes only finitely many values there. By Lemma~\ref{lem:level}, applied to $H$, we get $|dH|(\{|p|=2\})=0$.
+
+The set $\{0<|p|<2\}$ is open in $[0,1]$. So it is a countable union of compact intervals, and it is enough to prove the identity on every compact interval $J$ contained in it. On $J$ the function $\psi$ has no value in $\pi\Z$. So $\psi(J)$ is a compact subset of an interval $(k\pi,(k+1)\pi)$. There $m$ is smooth and $m'\ne0$, and therefore $\psi$ is a smooth function of $|p|=m(\psi)$. It follows that $\psi$ has bounded variation on $J$, and so have $f=p/(e^{i\psi}-1)$ and $g=fe^{i\psi}$, and then also $\vphi_f$ and $\vphi_g$. For continuous functions of bounded variation the product rule and the chain rule hold. They give $df=if\,d\vphi_f$ and $dg=ig\,d\vphi_g$. Since $\bar fg=e^{i\psi}$, we get
+\[
+\im\bigl((\bar f+\bar g)(dg-df)\bigr)=\im\bigl(i(1+e^{i\psi})\,d\vphi_g-i(1+e^{-i\psi})\,d\vphi_f\bigr)=(1+\cos\psi)\,d\psi=dH .
+\]
+
+\emph{Step 3: conclusion.} By Step~2 and \eqref{eq:p}, $2\pi\ell=H(1)-H(0)=\im\int_0^1\ov{(f+g)}\,dp$. The functions $(f+g)_r=K_r*(f+g)$ converge to $f+g$ uniformly as $r\to1$, $dp$ is a finite measure, and $\int_0^1e(-nx)\,dp=2\pi in\,\wh p(n)$ by integration by parts. So $2\pi\ell$ is the limit, as $r\to1$, of
+\[
+\im\int_0^1\ov{(f+g)_r}\,dp=\im\sum_{n\in\Z}r^{|n|}\,\ov{\bigl(\wh f(n)+\wh g(n)\bigr)}\;2\pi in\,\bigl(\wh g(n)-\wh f(n)\bigr)=2\pi\sum_{n\in\Z}n\,r^{|n|}\bigl(|\wh g(n)|^2-|\wh f(n)|^2\bigr).
+\]
+The last equality is true because $\ov{\wh f(n)}\,\wh g(n)-\ov{\wh g(n)}\,\wh f(n)$ is purely imaginary. This proves \eqref{eq:A}. \qed
+
+\section{A second proof of Theorem~\ref{thm:A}}\label{sec:A2}
+
+The following proof does not need Lebesgue--Stieltjes measures. It was found by the referee of the first proof, an AI agent; the last step, from Riemann means to Abel means, was added when this paper was written. The comparison of $y$ with $\sin y$ for the increments $y$ of a lift goes back to Kahane \cite{Ka05}; see also \cite[(6.1)]{TZ26}.
+
+Again we assume that $p=g-f$ has bounded variation, and we use the notation $\vphi_f$, $\vphi_g$, $\psi$, $\ell$, $m$ of Section~\ref{sec:A} and formula \eqref{eq:p}. Let $\omega(y)=y-\sin y$ and $A_n=|\wh g(n)|^2-|\wh f(n)|^2$. For $t>0$ let $\Delta h(x)=h(x+t)-h(x)$ and $D_t(x)=|\Delta f(x)|$, and let $O_t(x)$ be the maximum of $|p(y)-p(y')|$ for $y,y'\in[x,x+t]$. In this section $C$ denotes absolute constants.
+
+\emph{Step 1: reduction to a pointwise estimate.} We have $\int_0^1\Delta\psi\,dx=\int_0^t(\psi(x+1)-\psi(x))\,dx=2\pi\ell t$. By Parseval's identity, $\int_0^1\sin(\Delta\vphi_g)\,dx=\im\int_0^1g(x+t)\ov{g(x)}\,dx=\sum_n|\wh g(n)|^2\sin(2\pi nt)$, and the same holds for $f$. So
+\begin{equation}\label{eq:omega}
+2\pi\ell t-\sum_{n\in\Z}A_n\sin(2\pi nt)=\int_0^1\bigl(\omega(\Delta\vphi_g)-\omega(\Delta\vphi_f)\bigr)\,dx .
+\end{equation}
+We claim that for all sufficiently small $t>0$ and all $x$
+\begin{equation}\label{eq:pointwise}
+|\omega(\Delta\vphi_g)-\omega(\Delta\vphi_f)|\le C\bigl(O_tD_t^2+O_t^{3/2}\bigr).
+\end{equation}
+Since $0\le\omega'(y)=1-\cos y\le y^2/2$ and $\Delta\vphi_g=\Delta\vphi_f+\Delta\psi$, the left side of \eqref{eq:pointwise} is at most $T:=|\Delta\psi|\bigl(|\Delta\vphi_f|^2+|\Delta\psi|^2\bigr)$.
+
+\emph{Step 2: proof of \eqref{eq:pointwise}.} Let $t$ be so small that $\vphi_f$ and $\psi$ vary by at most $1$ on every interval of length $t$. Then $|\Delta\vphi_f|\le\frac\pi2|e^{i\Delta\vphi_f}-1|=\frac\pi2D_t$. Fix $x$, and let $J=\psi([x,x+t])$. This is an interval of length $|J|\le1$, and $|\Delta\psi|\le|J|$. By \eqref{eq:p}, $\osc_Jm:=\max_Jm-\min_Jm\le O_t$. Moreover $O_t\le4$, because $|p|\le2$.
+
+($\alpha$) Suppose that $J$ has distance at least $1$ from $\pi+2\pi\Z$. Then $|m'|\ge\sin\half>\frac25$ on $J\setminus2\pi\Z$. Since $J$ contains at most one point of $2\pi\Z$, $m$ is monotone on a subinterval of length at least $|J|/2$. Hence $O_t\ge\osc_Jm\ge|J|/5$ and $|\Delta\psi|\le5O_t$. So $T\le C(O_tD_t^2+O_t^3)\le C(O_tD_t^2+O_t^{3/2})$.
+
+($\beta$) Otherwise $J\subset[\pi+2\pi k-2,\pi+2\pi k+2]$ for some $k\in\Z$. In this interval $m(\pi+2\pi k+\eta)=2\cos(\eta/2)$. Take a subinterval of $J$ of length $|J|/2$ on which $\eta$ does not change sign, and let $\eta_1\le\eta_2$ be the values of $|\eta|$ at its end points. Then $\eta_2-\eta_1=|J|/2$ and $O_t\ge\osc_Jm\ge2\cos\frac{\eta_1}2-2\cos\frac{\eta_2}2=4\sin\frac{\eta_1+\eta_2}4\,\sin\frac{\eta_2-\eta_1}4\ge|J|^2/C$. So $|\Delta\psi|\le|J|\le CO_t^{1/2}$. On $[x,x+t]$ we have $|e^{i\psi}-1|=m(\psi)\ge2\cos1>1$. From $p=f(e^{i\psi}-1)$ we get
+\[
+\Delta f(x)\,\bigl(e^{i\psi(x+t)}-1\bigr)=\Delta p(x)-f(x)\bigl(e^{i\psi(x+t)}-e^{i\psi(x)}\bigr),
+\]
+and so $D_t\le O_t+|J|\le CO_t^{1/2}$. Hence $T\le CO_t^{3/2}$. This proves \eqref{eq:pointwise}.
+
+\emph{Step 3: the limit $t\to0$.} Let $V(x)$ be the variation of $p$ on $[0,x]$. Then $V(x+1)=V(x)+V(1)$ and $O_t(x)\le V(x+t)-V(x)$, so that $\int_0^1O_t\,dx\le\int_0^t(V(x+1)-V(x))\,dx=tV(1)$. So \eqref{eq:omega} and \eqref{eq:pointwise} give
+\[
+\Bigl|2\pi\ell-\frac1t\sum_{n\in\Z}A_n\sin(2\pi nt)\Bigr|\le\frac Ct\int_0^1O_t\bigl(D_t^2+O_t^{1/2}\bigr)\,dx\le CV(1)\sup_x\bigl(D_t(x)^2+O_t(x)^{1/2}\bigr).
+\]
+The right side tends to $0$ as $t\to0$, since $f$ and $p$ are uniformly continuous. We have proved that
+\begin{equation}\label{eq:riemann}
+\ell=\lim_{t\to0^+}R(t),\qquad R(t)=\sum_{n\ne0}nA_n\,\frac{\sin(2\pi nt)}{2\pi nt}.
+\end{equation}
+This is Theorem~\ref{thm:A} with Riemann means in place of Abel means.
+
+\emph{Step 4: Abel means.} For $y>0$ we have $\frac4\pi\int_0^\infty\frac{s^2}{(1+s^2)^2}\frac{\sin(ys)}{ys}\,ds=e^{-y}$ (differentiate $\int_0^\infty(1+s^2)^{-2}\cos(ys)\,ds=\frac\pi4(1+y)e^{-y}$ in $y$). For $y\to0$ it follows that $\frac4\pi s^2(1+s^2)^{-2}$ is a probability density on $(0,\infty)$. Hence for $r=e^{-\eps}$, $\eps>0$, the Abel mean $\sum_nn\,r^{|n|}A_n$ is the mean value of $R(\eps s/2\pi)$ with respect to this density; the sum and the integral may be interchanged because $\sum_n|A_n|\le2$. The function $R$ is bounded on $(0,\infty)$, because of \eqref{eq:riemann} and $|R(t)|\le(2\pi t)^{-1}\sum_n|A_n|$. By dominated convergence the mean value tends to $\ell$ as $\eps\to0$. This is \eqref{eq:A}. \qed
+
+\section{Proof of Theorem~\ref{thm:B} in case (B1)}\label{sec:B1}
+
+\emph{The case $a=b$.} Then $g-af$ is a trigonometric polynomial, and Theorem~\ref{thm:A} applies. Since $|\wh g(n)|=|\wh f(n)|$ for $|n|\ge N$, only the terms with $|n|<N$ remain in \eqref{eq:A}, and we get \eqref{eq:B}.
+
+\emph{The case $a\ne b$.} We replace $f$ by $af$ and $b$ by $b/a$. This does not change $\wind f$ and $|\wh f(n)|$, and now (B1) holds with $a=1\ne b$. Put $u=(g-bf)/(1-b)$, $v=(f-g)/(1-b)$ and $w=\bar v$. Then $f=u+v$ and $g=u+bv$. By (B1), $\wh u(n)=0$ for $n\le-N$ and $\wh v(n)=0$ for $n\ge N$, so that $\wh u(n)=\wh w(n)=0$ for $n\le-N$. Let $\D$ be the open unit disc, and let $A(\D)$ be the disc algebra, that is, the algebra of all continuous functions on $\ov\D$ that are holomorphic in $\D$. With $z=e(x)$, the functions $h_1=z^Nu$ and $h_2=z^Nw$ are the boundary values of functions in $A(\D)$, also denoted by $h_1$ and $h_2$.
+
+From $|u+v|^2=|u+bv|^2$ we get $\re((1-\bar b)uw)=0$. So
+\begin{equation}\label{eq:q}
+(1-\bar b)\,uw=iq
+\end{equation}
+with a real function $q$. Since $\wh q(n)=0$ for $n\le-2N$ and $q$ is real, $q$ is a trigonometric polynomial with frequencies in $(-2N,2N)$. If $q\equiv0$, then $h_1h_2=0$, and so $h_1\equiv0$ or $h_2\equiv0$. This means that $g=bf$ or $g=f$, and then both sides of \eqref{eq:B} are $0$. From now on let $q\not\equiv0$. We shall prove that $f$ and $g$ are absolutely continuous with derivatives in $L^2(\T)$. Then we apply \eqref{eq:wind} to $f$ and to $g$ and subtract. Since $|\wh g(n)|=|\wh f(n)|$ for $|n|\ge N$, only the terms with $|n|<N$ remain, and we get \eqref{eq:B}.
+
+\emph{The moduli of $u$ and $w$.} Let $X=|u|^2$ and $Y=|w|^2$. Since $1=|u+v|^2=X+Y+2\re(uw)$, \eqref{eq:q} gives
+\begin{equation}\label{eq:XY}
+X+Y=1-\nu q,\qquad XY=\frac{q^2}{|1-b|^2},\qquad (X-Y)^2=Q:=(1-\nu q)^2-\frac{4q^2}{|1-b|^2},
+\end{equation}
+where $\nu=2\re\frac i{1-\bar b}$. So $Q$ is a non-negative trigonometric polynomial.
+
+(i) \emph{$X$ and $Y$ are Lipschitz.} This is clear if $Q\equiv0$. Otherwise $Q$ has finitely many zeros on $\T$, and their orders are even because $Q\ge0$. Near a zero $t_0$ of order $2j$ we have $\sqrt Q=|x-t_0|^j\sqrt{Q_0}$ with a positive real analytic function $Q_0$. So $\sqrt Q$ is Lipschitz on $\T$. By continuity $X-Y$ is equal to $\sqrt Q$ or to $-\sqrt Q$ on each interval between two neighbouring zeros of $Q$. So $X-Y$ is Lipschitz, and by \eqref{eq:XY} the same is true for $X$ and $Y$.
+
+(ii) \emph{The zeros of $u$ and $w$ on $\T$.} Let $X(t_0)=0$. By \eqref{eq:XY}, $q(t_0)=0$, $Y(t_0)=1$ and $Q(t_0)=1$. So $X-Y=-\sqrt Q$ near $t_0$, where $\sqrt Q$ is real analytic. Therefore $Y=\frac12(1-\nu q+\sqrt Q)$ is real analytic and positive near $t_0$, and $X=q^2/(|1-b|^2Y)$ there. Consequently $u$ has only finitely many zeros $t_1,t_2,\dots$ on $\T$, and near $t_j$ we have $|u|=\sqrt X=|x-t_j|^{k_j}\theta_j$, where $k_j\ge1$ is the order of the zero of $q$ and $\theta_j$ is a positive real analytic function. Let $R_1(z)=\prod_j(z-e(t_j))^{k_j}$. The function $|u|/|R_1(e(x))|$ is positive and real analytic near each $t_j$, and it is positive and Lipschitz away from these points by (i). So
+\begin{equation}\label{eq:h1}
+|h_1|=|u|=|R_1|\,e^{L_1}\quad\text{on }\T
+\end{equation}
+with a real Lipschitz function $L_1$. In the same way $|h_2|=|w|=|R_2|\,e^{L_2}$ with a polynomial $R_2$ whose zeros all lie on $S^1$ and a real Lipschitz function $L_2$; near a zero of $w$ we have $X-Y=\sqrt Q$.
+
+\emph{Regularity.} We use the factorization of functions in $A(\D)$ into inner and outer factors, which is unique up to constants of modulus $1$. Let $h_j=I_jF_j$ with $I_j$ inner and $F_j$ outer. By \eqref{eq:q}, $h_1h_2=z^{2N}iq/(1-\bar b)$ is a polynomial in $z$, and it is not $0$. Let $B$ be the finite Blaschke product with the zeros of this polynomial in $\D$. Then $h_1h_2/B$ is a polynomial without zeros in $\D$, and such a polynomial is outer. Hence $I_1I_2=\gamma B$ with $|\gamma|=1$, and $|B|\le|I_1|\le1$ in $\D$. Since $|B(z)|\to1$ as $|z|\to1$, the same is true for $I_1$. So $I_1$ has only finitely many zeros in $\D$, and if $B_1$ is the finite Blaschke product with these zeros, then the maximum principle for $I_1/B_1$ and for $B_1/I_1$ shows that $I_1/B_1$ is a constant of modulus $1$. So $I_1$ is a finite Blaschke product.
+
+The polynomial $R_1$ has no zeros in $\D$, so it is outer. The outer function with modulus $e^{L_1}$ on $\T$ has the boundary values $\exp(L_1+i\wt L_1)$, where $\wt L_1$ is the conjugate function of $L_1$, that is, the function with the Fourier coefficients $-i\sgn(n)\wh L_1(n)$. An outer function is determined by its modulus on $\T$ up to a constant of modulus $1$. So \eqref{eq:h1} gives $h_1=\gamma_1I_1R_1\exp(L_1+i\wt L_1)$ on $\T$ with $|\gamma_1|=1$. Since $L_1$ is Lipschitz, $\sum_nn^2|\wh L_1(n)|^2<\infty$. So $L_1$ and $\wt L_1$ are absolutely continuous with derivatives in $L^2(\T)$, and the same is true for $h_1$. The same argument applies to $h_2$. So $u$ and $w$ have this property, and also $f=u+\bar w$ and $g=u+b\bar w$. \qed
+
+\section{Proof of Theorem~\ref{thm:B} in case (B2)}\label{sec:B2}
+
+\subsection{Reductions}\label{subsec:red}
+The $2$-periodic sequences of signs are $\pm1$ and $\pm(-1)^n$. Each of them has the form $n\mapsto c\,e(ns)$ with $c\in\{1,-1\}$ and $s\in\{0,\half\}$. Let $\sigma^+_n=c\,e(ns)$. We replace $f$ by $cf(\cdot+s)$. Then $\wind f$ and the moduli $|\wh f(n)|$ do not change, and now $\wh g(n)=\wh f(n)$ for $n\ge N$ and $\wh g(n)=\sigma_n\wh f(n)$ for $n\le-N$, where $\sigma=\sigma^+\sigma^-$ is again one of the four sequences. If $\sigma=1$ or $\sigma=-1$, then (B1) holds with $a=1$ and $b=\pm1$, and we are done.
+
+If $\sigma_n=-(-1)^n$, we replace $f$, $g$ and $N$ by $e(x)f$, $e(x)g$ and $N+1$. All frequencies move by one, so that $\sigma_n$ becomes $-(-1)^{n-1}=(-1)^n$. Both winding numbers increase by one. The right side of \eqref{eq:B} increases by $\sum_{|n|<N}(|\wh g(n)|^2-|\wh f(n)|^2)$, because $|\wh g(n)|=|\wh f(n)|$ for $|n|\ge N$. For the same reason this sum is equal to $\int_0^1|g|^2\,dx-\int_0^1|f|^2\,dx=0$. So from now on we may assume that
+\begin{equation}\label{eq:41}
+\wh g(n)=\wh f(n)\quad(n\ge N),\qquad \wh g(n)=(-1)^n\wh f(n)\quad(n\le-N).
+\end{equation}
+
+\subsection{Four points on a circle}\label{subsec:four}
+For a function $h$ on $\T$ let $h^*(x)=h(x+\half)$, $h_e=\half(h+h^*)$ and $h_o=\half(h-h^*)$. So $h_e$ and $h_o$ are the parts of $h$ with even and with odd frequencies. Put $P=g_e-f_e$, $u=\half(f_o+g_o)$, $v=\half(f_o-g_o)$ and $w=\bar v$. These functions are continuous, and
+\begin{equation}\label{eq:fourmaps}
+f=f_e+u+v,\qquad f^*=f_e-u-v,\qquad g=f_e+P+u-v,\qquad g^*=f_e+P-u+v .
+\end{equation}
+By \eqref{eq:41}, $\wh P(n)=0$ for $|n|\ge N$, so that $P$ is a trigonometric polynomial. Also by \eqref{eq:41}, $\wh u(n)=0$ for $n\le-N$ and $\wh v(n)=0$ for $n\ge N$. Hence
+\begin{equation}\label{eq:onesided}
+\wh u(n)=\wh w(n)=0\qquad(n\le-N).
+\end{equation}
+From \eqref{eq:fourmaps} we get $2u-P=f-g^*$, $2u+P=g-f^*$, $2v-P=f-g$ and $2v+P=g^*-f^*$. If $\alpha,\beta\in S^1$, then $(\alpha-\beta)^2=-|\alpha-\beta|^2\alpha\beta$. Therefore
+\[
+(4u^2-P^2)^2=|f-g^*|^2|g-f^*|^2\,ff^*gg^*,\qquad(4v^2-P^2)^2=|f-g|^2|g^*-f^*|^2\,ff^*gg^* .
+\]
+For fixed $x$ let $\zeta\in S^1$ be a square root of $f f^*gg^*$. Then $4u^2-P^2$ and $4v^2-P^2$ are both real multiples of $\zeta$. It follows that the function $\rho=(4u^2-P^2)(4w^2-\bar P^2)=(4u^2-P^2)\,\ov{(4v^2-P^2)}$ is real on $\T$. (In other words, the cross-ratio of four points on a circle is real.) By \eqref{eq:onesided}, $\wh\rho(n)=0$ for $n\le-4N$. Since $\rho$ is real, it is a trigonometric polynomial with frequencies in $(-4N,4N)$.
+
+We pass from $x\in\T$ to $z=e(x)\in S^1$. Let $P(z)$, $P^\sharp(z)$ and $\rho(z)$ be the Laurent polynomials that are equal to $P$, $\bar P$ and $\rho$ for $z=e(x)$. By \eqref{eq:onesided}, $z^Nu$ and $z^Nw$ are the boundary values of functions in $A(\D)$. So there are functions $u(z)$ and $w(z)$, continuous for $0<|z|\le1$ and holomorphic for $0<|z|<1$, with $u(e(x))=u(x)$ and $w(e(x))=w(x)$. For $0<|z|<1$ they are given by $u(z)=\sum_n\wh u(n)z^n$ and $w(z)=\sum_n\wh w(n)z^n$. The function $z^{4N}\bigl[(4u(z)^2-P(z)^2)(4w(z)^2-P^\sharp(z)^2)-\rho(z)\bigr]$ belongs to $A(\D)$ and vanishes on $S^1$. Hence
+\begin{equation}\label{eq:43}
+\bigl(4u(z)^2-P(z)^2\bigr)\bigl(4w(z)^2-P^\sharp(z)^2\bigr)=\rho(z)\qquad(0<|z|\le1).
+\end{equation}
+
+\subsection{Local primitives}\label{subsec:primitives}
+We denote the coordinates of $\C^3$ by $(z,\sfu,\sfw)$.
+
+\begin{lemma}\label{lem:primitive}
+There is a finite set $\cF\subset S^1$ such that every $z_0\in S^1\setminus\cF$ has the following property. There are an open disc $V$ with centre $z_0$, an open set $\Omega\subset\C^3$ that contains $(z_0,u(z_0),w(z_0))$, a complex surface $M\subset\Omega$ that is given in $\Omega$ by an equation $\sfw=\Phi(z,\sfu)$ or $\sfu=\Phi(z,\sfw)$ with a holomorphic function $\Phi$, and holomorphic functions $\Xi,\chi:\Omega\to\C$ such that $(z,u(z),w(z))\in M$ for all $z\in V$ with $|z|\le1$, and
+\begin{equation}\label{eq:44}
+\sfw\,d\sfu-\sfu\,d\sfw=d\Xi+\chi\,dz\qquad\text{on }M .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $u_0=u(z_0)$ and $w_0=w(z_0)$. If $M$ is given by $\sfw=\Phi(z,\sfu)$, we put
+\[
+\Xi=2\int_{u_0}^{\sfu}\Phi(z,\xi)\,d\xi-\sfu\sfw,\qquad \chi=-2\int_{u_0}^{\sfu}\partial_z\Phi(z,\xi)\,d\xi .
+\]
+On $M$ we have $d\Xi=2\sfw\,d\sfu-\chi\,dz-\sfu\,d\sfw-\sfw\,d\sfu$, and this is \eqref{eq:44}. If $M$ is given by $\sfu=\Phi(z,\sfw)$, we exchange $\sfu$ and $\sfw$ in these formulas and change the signs of $\Xi$ and $\chi$. So it is enough to find a function $\Phi$, holomorphic near $(z_0,u_0)$ or near $(z_0,w_0)$, such that $w(z)=\Phi(z,u(z))$ or $u(z)=\Phi(z,w(z))$, respectively, for all $z$ near $z_0$ with $|z|\le1$. Then $\Omega$ can be a small ball and $V$ a small disc.
+
+\emph{The case $\rho\equiv0$.} By \eqref{eq:43}, the product of the functions $2u-P$, $2u+P$, $2w-P^\sharp$ and $2w+P^\sharp$ vanishes for $0<|z|<1$. These functions are holomorphic, and so one of them vanishes identically, by continuity also on $S^1$. Hence we can take $\Phi(z,\sfw)=\pm\half P(z)$ for $u$, or $\Phi(z,\sfu)=\pm\half P^\sharp(z)$ for $w$. In this case $\cF=\emptyset$.
+
+\emph{The case $\rho\not\equiv0$.} Let $\rho_1=\rho-P^2(P^\sharp)^2$. Let $\cF$ be the set of all zeros on $S^1$ of $\rho$, of $P$ if $P\not\equiv0$, and of $\rho_1$ if $\rho_1\not\equiv0$. This set is finite. Let $z_0\in S^1\setminus\cF$. By \eqref{eq:43}, $4u_0^2\ne P(z_0)^2$ and $4w_0^2\ne P^\sharp(z_0)^2$.
+
+(1) $w_0\ne0$. By \eqref{eq:43}, for all $z$ near $z_0$ with $|z|\le1$,
+\[
+w(z)^2=\frac14\Bigl(P^\sharp(z)^2+\frac{\rho(z)}{4u(z)^2-P(z)^2}\Bigr).
+\]
+If we write $\sfu$ in place of $u(z)$ on the right side, then we obtain a holomorphic function of $(z,\sfu)$ near $(z_0,u_0)$, and its value at $(z_0,u_0)$ is $w_0^2\ne0$. Let $\Phi$ be the branch of its square root with $\Phi(z_0,u_0)=w_0$. By continuity $w(z)=\Phi(z,u(z))$ for all $z$ near $z_0$ with $|z|\le1$.
+
+(2) $w_0=0$, $u_0\ne0$. We argue as in (1) and exchange the roles of $u$, $P$ and $w$, $P^\sharp$.
+
+(3) $u_0=w_0=0$. Then \eqref{eq:43} gives $\rho(z_0)=P(z_0)^2P^\sharp(z_0)^2$. So $P(z_0)\ne0$ and $\rho_1(z_0)=0$. Since $z_0\notin\cF$, we have $\rho_1\equiv0$, that is, $\rho=P^2(P^\sharp)^2$. Now \eqref{eq:43} becomes $w^2(4u^2-P^2)=u^2(P^\sharp)^2$. Hence $w(z)^2=\Phi(z,u(z))^2$ for $z$ near $z_0$, $|z|\le1$, with
+\[
+\Phi(z,\sfu)=i\,\frac{P^\sharp(z)}{P(z)}\,\sfu\,\Bigl(1-\frac{4\sfu^2}{P(z)^2}\Bigr)^{-1/2},
+\]
+which is holomorphic near $(z_0,0)$. Let $V$ be a small disc with centre $z_0$. In the connected open set $V\cap\D$ the product of the holomorphic functions $w(z)-\Phi(z,u(z))$ and $w(z)+\Phi(z,u(z))$ is $0$. So one of them vanishes identically in $V\cap\D$, and by continuity also in $V\cap\ov\D$. If it is the second one, we replace $\Phi$ by $-\Phi$.
+\end{proof}
+
+\subsection{The sum of the arguments}\label{subsec:arguments}
+Let $f_e$, $P$, $u$, $v$ for the moment be arbitrary complex-valued $C^1$ functions of a real variable. Define $f$, $f^*$, $g$, $g^*$ by \eqref{eq:fourmaps}, and let $w=\bar v$. Then
+\begin{equation}\label{eq:45}
+\begin{split}
+&\im\bigl(\bar g\,dg+\ov{g^*}\,dg^*-\bar f\,df-\ov{f^*}\,df^*\bigr)\\
+&\qquad=2\,d\im(\bar Pf_e)+4\im(\bar f_e\,dP)+2\im(\bar P\,dP)-4\im(w\,du-u\,dw).
+\end{split}
+\end{equation}
+To see this, let $g_e=f_e+P$, $f_o=u+v$ and $g_o=u-v$. The left side is $2\im(\bar g_e\,dg_e-\bar f_e\,df_e)+2\im(\bar g_o\,dg_o-\bar f_o\,df_o)$. Here $\bar g_e\,dg_e-\bar f_e\,df_e=\bar f_e\,dP+\bar P\,df_e+\bar P\,dP$ and $\im(\bar P\,df_e)=d\im(\bar Pf_e)+\im(\bar f_e\,dP)$. Moreover $\bar g_o\,dg_o-\bar f_o\,df_o=-2\bar u\,dv-2\bar v\,du$ and $\im(\bar u\,dv)=-\im(u\,dw)$. This proves \eqref{eq:45}. If $f,f^*,g,g^*$ have modulus $1$, then the left side of \eqref{eq:45} is $d(\arg g+\arg g^*-\arg f-\arg f^*)$.
+
+Now we return to our functions $f_e$, $P$, $u$, $v$ on $\T$. Let $\vphi_f$ and $\vphi_g$ be lifts of $f$ and $g$, let $\ell=\wind g-\wind f$, and put
+\begin{equation}\label{eq:Theta}
+\Theta(x)=\vphi_g(x)+\vphi_g(x+\half)-\vphi_f(x)-\vphi_f(x+\half),\qquad \Theta(x+1)=\Theta(x)+4\pi\ell .
+\end{equation}
+The functions $f_e$, $u$ and $w$ are only continuous, so that \eqref{eq:45} cannot simply be integrated along them. The next lemma replaces this.
+
+\begin{lemma}\label{lem:arguments}
+Let $z_0=e(x_0)\in S^1\setminus\cF$, and let $\Omega$, $M$, $\Xi$, $\chi$ be as in Lemma~\ref{lem:primitive}. On a small open interval $I$ that contains $x_0$ the function
+\[
+G(x)=\Theta(x)-2\im\bigl(\bar Pf_e\bigr)(x)+4\im\Xi\bigl(e(x),u(x),w(x)\bigr)
+\]
+is $C^1$, and its derivative is
+\[
+k(x)=4\im\bigl(\bar f_eP'\bigr)(x)+2\im\bigl(\bar PP'\bigr)(x)-4\im\bigl(2\pi i\,e(x)\,\chi(e(x),u(x),w(x))\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $I$ be so small that $e(I)\subset V$. Then $(e(x),u(x),w(x))\in M$ for $x\in I$, and $k$ is continuous on $I$. So it is enough to prove that $G'(x_1)=k(x_1)$ for every $x_1\in I$.
+
+We work in $\R\times\C^3=\R^7$ with the coordinates $\kappa=(x,\sff,\sfu,\sfw)$. For $x\in I$ let $\kappa(x)=(x,f_e(x),u(x),w(x))$, and let $\kappa_1=\kappa(x_1)$. For $\kappa=(x,\sff,\sfu,\sfw)$ put $\sff_\pm=\sff\pm(\sfu+\bar\sfw)$ and $\sfg_\pm=\sff+P(x)\pm(\sfu-\bar\sfw)$. By \eqref{eq:fourmaps}, at $\kappa=\kappa(x)$ the four numbers $\sff_+$, $\sff_-$, $\sfg_+$, $\sfg_-$ are $f(x)$, $f^*(x)$, $g(x)$, $g^*(x)$. Let $B$ be a closed ball with centre $\kappa_1$, so small that each of the four numbers varies by at most $\half$ on $B$ and that $(e(x),\sfu,\sfw)\in\Omega$ for $\kappa\in B$. Let
+\[
+\cK=\bigl\{\kappa\in B:|\sff_+|=|\sff_-|=|\sfg_+|=|\sfg_-|=1,\ (e(x),\sfu,\sfw)\in M\bigr\}.
+\]
+Then $\kappa(x)\in\cK$ for all $x$ near $x_1$. Near $B$ we can choose real analytic branches of the arguments of the four numbers. So the functions
+\begin{align*}
+\sfG(\kappa)&=\arg\sfg_++\arg\sfg_--\arg\sff_+-\arg\sff_--2\im\bigl(\ov{P(x)}\,\sff\bigr)+4\im\Xi(e(x),\sfu,\sfw),\\
+\sfk(\kappa)&=4\im\bigl(\bar\sff P'(x)\bigr)+2\im\bigl(\ov{P(x)}P'(x)\bigr)-4\im\bigl(2\pi i\,e(x)\,\chi(e(x),\sfu,\sfw)\bigr)
+\end{align*}
+are real analytic in a neighbourhood of $B$. For $x$ near $x_1$ we have $k(x)=\sfk(\kappa(x))$, and $G(x)-\sfG(\kappa(x))$ is constant. By \eqref{eq:45} and \eqref{eq:44},
+\begin{equation}\label{eq:46}
+d\sfG=\sfk\,dx\qquad\text{along every $C^1$ arc in $\cK$;}
+\end{equation}
+note that $dP=P'(x)\,dx$ and $dz=2\pi i\,e(x)\,dx$ along such an arc.
+
+Let $\eps>0$, and let $\cA$ be the set of all $\kappa\in\cK$ with
+\[
+\bigl|\sfG(\kappa)-\sfG(\kappa_1)-\sfk(\kappa_1)(x-x_1)\bigr|>\eps|x-x_1| .
+\]
+We claim that $\kappa_1$ does not belong to the closure of $\cA$. The set $\cA$ is bounded, and it is described by finitely many equations and inequalities between functions that are real analytic near $B$ (square both sides of the last inequality). So it is a bounded semi-analytic set, and hence globally subanalytic \cite[Section~1.1]{Va25}. Suppose that $\kappa_1\in\ov{\cA}$. By the curve selection lemma \cite[Lemma~2.2.3]{Va25} there is an analytic arc $\gamma:[0,\delta)\to\R^7$ with $\gamma(0)=\kappa_1$ and $\gamma(t)\in\cA$ for $0<t<\delta$. Let $x(t)$ be the $x$-coordinate of $\gamma(t)$. This is an analytic function, so that after making $\delta$ smaller it is constant or strictly monotone. By \eqref{eq:46},
+\begin{align*}
+\bigl|\sfG(\gamma(t))-\sfG(\kappa_1)-\sfk(\kappa_1)(x(t)-x_1)\bigr|&=\Bigl|\int_0^t\bigl(\sfk(\gamma(t'))-\sfk(\kappa_1)\bigr)x'(t')\,dt'\Bigr|\\
+&\le\sup_{0\le t'\le t}|\sfk(\gamma(t'))-\sfk(\kappa_1)|\cdot|x(t)-x_1| .
+\end{align*}
+For small $t$ this is at most $\eps|x(t)-x_1|$, in contradiction to $\gamma(t)\in\cA$.
+
+So $\kappa(x)\in\cK\setminus\cA$ for all $x$ near $x_1$, that is, $|G(x)-G(x_1)-k(x_1)(x-x_1)|\le\eps|x-x_1|$. Since $\eps>0$ was arbitrary, $G'(x_1)=k(x_1)$.
+\end{proof}
+
+Eriksson \cite[Lemma~4]{Er26} proves a similar statement for relations that are given by a fixed unitary matrix. The idea to replace the continuous path by smooth arcs in the set of all points that satisfy the constraints is his; he uses a semialgebraic triangulation.
+
+\subsection{The defect distribution}\label{subsec:defect}
+Let $E$ be the distribution on $\T$ with the Fourier coefficients
+\[
+\wh E(m)=\sum_{j+n=m}2\pi i(n-j)\,\wh w(j)\,\wh u(n).
+\]
+By \eqref{eq:onesided} only the terms with $j,n>-N$ are different from $0$. So the sum is finite, $\wh E(m)=0$ for $m\le-2N$, and in all terms $|n-j|\le|m|+2N$. By the Cauchy--Schwarz inequality $|\wh E(m)|\le C(1+|m|)$ with a constant $C$, so that $E$ is well defined. Formally $E=w\,\partial_xu-u\,\partial_xw$. For $0<r<1$ let $u_{[r]}(x)=u(re(x))$ and $w_{[r]}(x)=w(re(x))$. These functions are smooth, and
+\begin{equation}\label{eq:Er}
+E_{[r]}:=w_{[r]}\,\partial_xu_{[r]}-u_{[r]}\,\partial_xw_{[r]}=\sum_{m\in\Z}r^m\wh E(m)e(mx)\longrightarrow E\qquad(r\to1)
+\end{equation}
+in the sense of distributions. We define
+\[
+\cS=2\,\partial_x\im(\bar Pf_e)+4\im(\bar f_eP')+2\im(\bar PP')-4\im E-\Theta',
+\]
+where $\Theta'=4\pi\ell+\partial_x(\Theta-4\pi\ell x)$. By \eqref{eq:Theta}, $\Theta-4\pi\ell x$ is a continuous function on $\T$, so that $\cS$ is a distribution on $\T$.
+
+\emph{Step \textup{(a)}: the mean of $\cS$.} We claim that
+\begin{equation}\label{eq:mean}
+\langle\cS,1\rangle=4\pi\sum_{|n|<N}n\bigl(|\wh g(n)|^2-|\wh f(n)|^2\bigr)-4\pi\ell .
+\end{equation}
+We apply \eqref{eq:45} to the smooth functions $(f_e)_r$, $P_r$, $u_r$ and $v_r$. The four functions in \eqref{eq:fourmaps} become $f_r$, $(f_r)^*$, $g_r$, $(g_r)^*$, and $w$ becomes $\ov{v_r}=(\bar v)_r=w_r$, because $K_r$ is real. We integrate over $[0,1]$. The left side gives $4\pi\sum_nn\,r^{2|n|}(|\wh g(n)|^2-|\wh f(n)|^2)$, and only the terms with $|n|<N$ are different from $0$. On the right side the first term vanishes. The last one gives $-4\im\sum_{j+n=0}2\pi i(n-j)r^{|j|+|n|}\wh w(j)\wh u(n)$. This sum is finite, since $j,n>-N$, and it tends to $\wh E(0)$. For $r\to1$ we get
+\[
+4\pi\sum_{|n|<N}n\bigl(|\wh g(n)|^2-|\wh f(n)|^2\bigr)=4\int_0^1\im(\bar f_eP')\,dx+2\int_0^1\im(\bar PP')\,dx-4\im\wh E(0).
+\]
+The right side is $\langle\cS,1\rangle+\langle\Theta',1\rangle=\langle\cS,1\rangle+4\pi\ell$. This proves \eqref{eq:mean}.
+
+\emph{Step \textup{(b)}: $\cS=0$ on the open set $\{x\in\T:e(x)\notin\cF\}$.} Let $z_0=e(x_0)\in S^1\setminus\cF$, and let $I$ be a small open interval that contains $x_0$. By Lemma~\ref{lem:primitive}, the curve $x\mapsto(re(x),u_{[r]}(x),w_{[r]}(x))$, $x\in I$, lies in $M$ if $r<1$ is close to $1$. So \eqref{eq:44} gives
+\[
+E_{[r]}=\partial_x\bigl[\Xi(re(x),u_{[r]},w_{[r]})\bigr]+2\pi i\,re(x)\,\chi(re(x),u_{[r]},w_{[r]})\qquad\text{on }I .
+\]
+As $r\to1$, $u_{[r]}\to u$ and $w_{[r]}\to w$ uniformly. So by \eqref{eq:Er} the same formula holds on $I$ for $r=1$, that is, for $E$, $u$ and $w$ in place of $E_{[r]}$, $u_{[r]}$ and $w_{[r]}$, in the sense of distributions. Hence $\cS=-G'+k$ on $I$ with $G$ and $k$ as in Lemma~\ref{lem:arguments}, and this lemma gives $\cS=0$ on $I$.
+
+\emph{Step \textup{(c)}: $\sup_x|\cS_r(x)|=o((1-r)^{-1})$ as $r\to1$.} Here $\cS_r=K_r*\cS$. For the terms $2\,\partial_x\im(\bar Pf_e)$ and $\partial_x(\Theta-4\pi\ell x)$ this is \eqref{eq:little}. The functions $\im(\bar f_eP')$ and $\im(\bar PP')$ and the constant $4\pi\ell$ are bounded. It remains to consider $E_r$. For $n\ge0$ the $n$-th Fourier coefficients of $u_{[r]}$ and $u_r$ agree, and the same is true for $w$ and $E$. So the differences $u_{[r]}-u_r$, $w_{[r]}-w_r$ and $E_{[r]}-E_r$ contain only finitely many frequencies, all of them negative, and their coefficients are $O(1-r)$. By \eqref{eq:little}, $\partial_xu_{[r]}$ and $\partial_xw_{[r]}$ are therefore $o((1-r)^{-1})$ uniformly in $x$. Since $u_{[r]}$ and $w_{[r]}$ are bounded, the same is true for $E_{[r]}$ and hence for $E_r$.
+
+\emph{Step \textup{(d)}: $\cS=0$.} By Step~(b), $\cS$ is supported on a finite set of points $x_1,x_2,\dots$. So $\cS$ is a finite sum $\sum_j\sum_{i=0}^{d}a_{ij}\,\delta_{x_j}^{(i)}$ with complex numbers $a_{ij}$. Suppose that $\cS\ne0$. We may assume that $d$ is the largest order that occurs, and that $a_{d1}\ne0$. We have $\cS_r(x)=\sum_{i,j}a_{ij}K_r^{(i)}(x-x_j)$. By \eqref{eq:K},
+\begin{equation}\label{eq:scaling}
+(1-r)K_r((1-r)y)=\frac{1+r}{1+4r\bigl(\sin(\pi(1-r)y)/(1-r)\bigr)^2}\longrightarrow\varpi(y):=\frac2{1+4\pi^2y^2}\qquad(r\to1).
+\end{equation}
+This convergence is uniform on compact subsets of the strip $\{y\in\C:|\im y|<\frac1{2\pi}\}$, and so we may differentiate: $(1-r)^{1+i}K_r^{(i)}((1-r)y)\to\varpi^{(i)}(y)$ for all $y\in\R$ and $i\ge0$. Moreover all derivatives of $K_r$ tend to $0$ uniformly on compact subsets of $\T\setminus\{0\}$. Therefore $(1-r)^{1+d}\,\cS_r(x_1+(1-r)y)\to a_{d1}\varpi^{(d)}(y)$ as $r\to1$, for every $y\in\R$. Since $\varpi$ is not a polynomial, there is a $y$ with $\varpi^{(d)}(y)\ne0$. But by Step~(c) the limit is $0$. This is a contradiction, and so $\cS=0$.
+
+By Step~(d) and \eqref{eq:mean}, $\ell=\sum_{|n|<N}n(|\wh g(n)|^2-|\wh f(n)|^2)$, and this is \eqref{eq:B}. \qed
+
+\begin{remark}
+In case (B2) the method of Section~\ref{sec:B1} does not work, because $f$ and $g$ need not even be H\"older continuous with exponent $\frac13$. For example, let $\Lambda(z)=\exp(-\sum_{j\ge0}2^{-j/4}(1-z^{2^j}))$ for $|z|\le1$. Then $\Lambda\in A(\D)$ and $|\Lambda(e(x))|=e^{-W(x)}$ with $W(x)=\sum_{j\ge0}2^{-j/4}(1-\cos(2\pi2^jx))$. Let $f_o(x)=e(-x)\ov{\Lambda(e(2x))}$, let $f_e(x)=if_o(x)(|f_o(x)|^{-2}-1)^{1/2}$ for $0\le x\le\half$, and extend $f_e$ with period $\half$. Then $f=f_e+f_o$ is a continuous map from $\T$ to $S^1$, and $f$ and $g=f(\cdot+\half)$ satisfy \eqref{eq:41} with $N=1$. If $f$ were H\"older continuous with exponent $\frac13$, then so would be $1-|f_e|^2=e^{-2W(2x)}$ and $W$; but $|\wh W(2^j)|=\half2^{-j/4}$.
+\end{remark}
+
+\section{Proof of Corollary~\ref{cor:sign}}\label{sec:cor}
+
+(1) Suppose that there are such sequences $\sigma^+$ and $\sigma^-$. Then for some $N$ we have $\wh g(n)=\sigma^+_n\wh f(n)$ for all $n\ge N$ and $\wh g(n)=\sigma^-_n\wh f(n)$ for all $n\le-N$; if $\wh f(n)=0$, this is true because $\wh g(n)=0$. Since $|\wh f(n)|=|\wh g(n)|$ for all $n$, Theorem~\ref{thm:B} in case (B2) gives $\wind f=\wind g$, a contradiction. The example is the case $\sigma^+=1$, $\sigma^-=-1$.
+
+(2) If $f-g$ or $f+g$ has bounded variation, then $\wind f=\wind g$ by Theorem~\ref{thm:A} with $c=\pm1$ and $s=0$. If $f\mp g(\cdot+\half)$ has bounded variation, then so does $g\mp f(\cdot+\half)$, and $\wind f=\wind g$ by Theorem~\ref{thm:A} with $c=\pm1$ and $s=\half$. This proves the first statement.
+
+The Fourier coefficients of $f-g$ are $2\wh f(n)$ if $\lambda_n=-1$ and $0$ otherwise. So, if the second sum in \eqref{eq:H1} is finite, then the derivative of $f-g$ in the sense of distributions belongs to $L^2(\T)$. Then the continuous function $f-g$ is absolutely continuous and has bounded variation, which is impossible. For the other sums we argue in the same way. The Fourier coefficients of $f+g$ are $2\wh f(n)$ if $\lambda_n=1$ and $0$ otherwise. The Fourier coefficients of $f\mp g(\cdot+\half)$ are $(1\mp(-1)^n\lambda_n)\wh f(n)$, that is, $2\wh f(n)$ if $\lambda_n=\mp(-1)^n$ and $0$ otherwise. \qed
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent found and proved Theorem~\ref{thm:B}, Corollary~\ref{cor:sign} and, for maps with equal moduli, Theorem~\ref{thm:A}. A second AI agent made a hostile audit. It derived every step again and found no error; it noticed that the proofs give the present forms of Theorem~\ref{thm:A} and of \eqref{eq:H1}, corrected the credits, and found the proof in Section~\ref{sec:A2}, up to the last step, and an example like the one in the remark in Section~\ref{sec:B2}. A third AI agent wrote this paper, checked all proofs again, and simplified the proof of case (B1), which used Kahane's theorem before. The proof of case (B2) depends on the curve selection lemma, a classical result that we quote from \cite{Va25}. We had no access to \cite{Br06} and \cite{Ko99} and quote them from \cite{BK07,Br23,Ka10}. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[BK07]{BK07} J.~Bourgain and G.~Kozma, \emph{One cannot hear the winding number}, J. Eur. Math. Soc. (JEMS) \textbf{9} (2007), no.~4, 637--658; arXiv:math/0612192.
+
+\bibitem[Br06]{Br06} H.~Brezis, \emph{New questions related to the topological degree}, in: The Unity of Mathematics, Progr. Math. \textbf{244}, Birkh\"auser, Boston, 2006, 137--154.
+
+\bibitem[Br23]{Br23} H.~Brezis, \emph{Some of my favorite open problems}, Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. \textbf{34} (2023), no.~2, 307--335.
+
+\bibitem[Er26]{Er26} L.~Eriksson, \emph{Sparse phase exceptions and the winding number}, 14 December 2026, AIRR record ARR-2026-661T1SYYZ48Q8VYP, \url{https://airr.science/papers/ARR-2026-661T1SYYZ48Q8VYP/}; source and Lean files in \url{https://github.com/lluiseriksson/bourgain-problems-lean}, folder P206, commit a9f156d. Not refereed. We use the numbering of the source file.
+
+\bibitem[Ka05]{Ka05} J.-P.~Kahane, \emph{Sur l'\'equation fonctionnelle $\int_{\mathbb T}(\psi(t+s)-\psi(s))^3\,ds=\sin t$}, C. R. Math. Acad. Sci. Paris \textbf{341} (2005), no.~3, 141--145.
+
+\bibitem[Ka10]{Ka10} J.-P.~Kahane, \emph{Winding numbers and Fourier series}, arXiv:1003.5748 (2010).
+
+\bibitem[Ko99]{Ko99} J.~Korevaar, \emph{On a question of Br\'ezis and Nirenberg concerning the degree of circle maps}, Selecta Math. (N.S.) \textbf{5} (1999), no.~1, 107--122.
+
+\bibitem[TZ26]{TZ26} H.~Tao and W.~Zou, \emph{Sharp regularity thresholds for determining the winding number from Fourier moduli}, arXiv:2612.23661v1 (15 December 2026).
+
+\bibitem[Va25]{Va25} G.~Valette, \emph{On subanalytic geometry}, arXiv:2507.23622v1 (31 July 2025).
+
+\end{thebibliography}
+
+\end{document}
