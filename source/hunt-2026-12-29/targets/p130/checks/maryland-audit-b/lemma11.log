@@ -1,0 +1,15 @@
+A: max |d_j-1|/e_* = 2.005 (claimed <= 3);  max |d_m|/((1+|m-j|)^{M/2}|E_mj|) = 1.415 (<= 1.5);  max sum|d_m-delta|/e_* = 2.005 (<= 5);  min |sum l'd|/(b_0|l_j|) = 0.8706 (>= 0.75)
+B: max over x of |q'_x-q_x| / (tau_x a_x^{-1/2}) for |u'_j-u_j| = tau_j a_j^{-1/2}, phases aligned
+   sites    5 : 1.0132
+   sites   11 : 1.0210
+   sites   21 : 1.0139
+   sites   41 : 1.0109
+   sites   81 : 1.0104
+   sites  161 : 1.0104
+C: R_j = E[|hull|/|fibre|] (the product case would give 0.55/0.5 = 1.1), max over j in {center, 1, edge}
+   sites   3 : max R_j = 1.1029 +- 0.0000
+   sites   5 : max R_j = 1.1007 +- 0.0001
+   sites   9 : max R_j = 1.1822 +- 0.0832
+   sites  17 : max R_j = 1.1028 +- 0.0040
+   sites  33 : max R_j = 1.1005 +- 0.0001
+   sites  65 : max R_j = 1.1012 +- 0.0006

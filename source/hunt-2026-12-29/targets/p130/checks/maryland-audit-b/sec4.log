@@ -1,0 +1,17 @@
+d=1 M=1 ell=1 log A=-72 : R1, R2 ok True
+d=1 M=1 ell=4 log A=-72 : R1, R2 ok True
+d=1 M=5 ell=1 log A=-120 : R1, R2 ok True
+d=1 M=5 ell=4 log A=-120 : R1, R2 ok True
+d=1 M=15 ell=1 log A=-360 : R1, R2 ok True
+d=1 M=15 ell=4 log A=-360 : R1, R2 ok True
+d=2 M=1 ell=1 log A=-72 : R1, R2 ok True
+d=2 M=1 ell=4 log A=-72 : R1, R2 ok True
+d=2 M=5 ell=1 log A=-120 : R1, R2 ok True
+d=2 M=5 ell=4 log A=-120 : R1, R2 ok True
+d=2 M=15 ell=1 log A=-360 : R1, R2 ok True
+d=2 M=15 ell=4 log A=-360 : R1, R2 ok True
+Lemma 8, explicit inequality: max lhs/rhs = 0.0311 (<= 1)
+
+real	0m24.401s
+user	0m17.687s
+sys	0m0.015s

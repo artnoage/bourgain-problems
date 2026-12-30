@@ -558,7 +558,7 @@ is a continuous choice of the argument of \(q_i(t)\bar q_{i'}(t)\) on \(\mathbb 
 
 4. *The on-site nonlinearity.* The condition \(|b_j|\ge1\) cannot simply be dropped: if \(V=0\) and \(b=0\), then the frequencies are determined by \(P\) alone, and for \(P=0\) all solutions are constant, so that the assertion of Theorem 1 is false. The signs of the \(b_j\) are arbitrary; no convexity is used.
 
-5. *No linear coupling*, and hence no statement on the discrete nonlinear Schrödinger equation with hopping.
+5. *No linear coupling*, and hence no statement on the discrete nonlinear Schrödinger equation with hopping. *Added later on 30 December 2026:* for some fixed potentials, among them the one of the Maryland model, small hopping is treated in `NOTE-MARYLAND-MODEL.md`.
 
 6. *Points, not actions.* The torus passes through the given point \(q^0\), and \(|K_j(\theta)|^2\) is close to \(|q_j^0|^2\) on the whole torus. The actions of the torus (the integrals of the canonical one-form over the basic cycles) are not prescribed, and we do not compute them. Nothing is said about the regularity of the family of the tori.
 

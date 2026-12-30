@@ -1,0 +1,15 @@
+== test_chain.py
+terms of degree <= 5: max deviation from N+Z_B: 8.76e-47  #T1 = 1359 min degree of T2: 10
+
+A = 1e-2:  |(5.4) defect|/A^{K1+2} = 0.01265   |xi'-J(phi^-1)|/A^{K1+2} = 0.03578
+  Lemma 13: spread of H-N_0-P_* over (theta,y): 3.694e-12;  spread of P_*: 6.468e-7;  nu I = 3.162e-6;  A^{K1+2} = 1.0e-10
+  given point: |y^1| = 8.43e-9, |theta^1-theta^0| = 0.001908
+
+A = 1e-3:  |(5.4) defect|/A^{K1+2} = 0.0114   |xi'-J(phi^-1)|/A^{K1+2} = 0.02728
+  Lemma 13: spread of H-N_0-P_* over (theta,y): 1.878e-17;  spread of P_*: 8.848e-10;  nu I = 5.623e-9;  A^{K1+2} = 1.0e-15
+  given point: |y^1| = 1.805e-12, |theta^1-theta^0| = 0.00018
+
+A = 1e-4:  |(5.4) defect|/A^{K1+2} = 0.01086   |xi'-J(phi^-1)|/A^{K1+2} = 0.02415
+  Lemma 13: spread of H-N_0-P_* over (theta,y): 1.392e-22;  spread of P_*: 1.258e-12;  nu I = 1.0e-11;  A^{K1+2} = 1.0e-20
+  given point: |y^1| = 4.433e-16, |theta^1-theta^0| = 1.756e-5
+exit code 0

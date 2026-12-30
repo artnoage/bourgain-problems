@@ -1,0 +1,12 @@
+== Lemma 3: min of |det| / (pi^3 prod |sin|) (claimed >= 1; for eps=0 it is 2)
+d=1 eps=0: det/(pi^3 prod sin) in [2.0, 2.0], max|w| 19.7392
+d=1 eps=0.05: det/(pi^3 prod sin) in [1.9872221, 2.0132947], max|w| 19.7392
+d=1 eps=-0.05: det/(pi^3 prod sin) in [1.9866658, 2.0181002], max|w| 19.7392
+d=1 eps=0.12: det/(pi^3 prod sin) in [1.9219876, 2.0717603], max|w| 19.7392
+d=1 eps=0.25: det/(pi^3 prod sin) in [1.636478, 2.2740251], max|w| 19.7392
+d=2 eps=0.05: det/(pi^3 prod sin) in [1.9868958, 2.0242142], max|w| 19.7392
+d=2 eps=-0.1: det/(pi^3 prod sin) in [1.9532396, 2.0910821], max|w| 19.7392
+
+real	8m43.623s
+user	8m44.290s
+sys	0m0.045s

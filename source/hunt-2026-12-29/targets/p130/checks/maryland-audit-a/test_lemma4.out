@@ -1,0 +1,94 @@
+--- d=1 eps=0.0: error of the Fourier representation 2.1e-16, sup|delta'| = 0.0000
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 5.5e+03 (rho=0.486, value 72.3); min max|f^(k)|/rho^2 = 271
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.04e+04 (rho=0.495, value 153); min max|f^(k)|/rho^2 = 542
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 3.07e+04 (rho=0.256, value 8.66); min max|f^(k)|/rho^2 = 29.3
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 1.75e+04 (rho=0.298, value 12.4); min max|f^(k)|/rho^2 = 43
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 9.04e+05 (rho=0.157, value 13.3); min max|f^(k)|/rho^2 = 113
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 3.51e+05 (rho=0.173, value 9.57); min max|f^(k)|/rho^2 = 94.8
+  near the poles: min |f| rho = 11.875 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0765 at (rho,eta,measure)=(np.float64(0.17020649999999998), 1, np.float64(0.4492415))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.0406 at (rho,eta,measure)=(np.float64(0.09182099999999999), 1, np.float64(0.442637))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0612 at (rho,eta,measure)=(np.float64(0.056045), 0.1, np.float64(0.345229))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0671 at (rho,eta,measure)=(np.float64(0.0114685), 0.01, np.float64(0.5847735))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.042 at (rho,eta,measure)=(np.float64(0.025096), 0.1, np.float64(0.529162))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0388 at (rho,eta,measure)=(np.float64(0.08653449999999999), 1, np.float64(0.447961))
+  (b) max over all of measure*rho^13/eta^(1/2) = 4.79e-09
+--- d=1 eps=0.05: error of the Fourier representation 7.9e-17, sup|delta'| = 0.0050
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 5.45e+03 (rho=0.487, value 72.6); min max|f^(k)|/rho^2 = 270
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.01e+04 (rho=0.499, value 157); min max|f^(k)|/rho^2 = 540
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 1.69e+04 (rho=0.323, value 19.3); min max|f^(k)|/rho^2 = 62.3
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 3.26e+04 (rho=0.278, value 15); min max|f^(k)|/rho^2 = 55.6
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 2.15e+05 (rho=0.202, value 14.4); min max|f^(k)|/rho^2 = 161
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 6.08e+05 (rho=0.137, value 4.05); min max|f^(k)|/rho^2 = 111
+  near the poles: min |f| rho = 11.835 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0756 at (rho,eta,measure)=(np.float64(0.16055399999999997), 1, np.float64(0.470896))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.0405 at (rho,eta,measure)=(np.float64(0.08939450000000002), 1, np.float64(0.4526225))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0742 at (rho,eta,measure)=(np.float64(0.020975499999999994), 0.01, np.float64(0.353884))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0532 at (rho,eta,measure)=(np.float64(0.028593499999999994), 0.1, np.float64(0.587984))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.0344 at (rho,eta,measure)=(np.float64(0.05933050000000001), 0.1, np.float64(0.183282))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0374 at (rho,eta,measure)=(np.float64(0.08744349999999998), 1, np.float64(0.4279525))
+  (b) max over all of measure*rho^13/eta^(1/2) = 1.99e-09
+--- d=1 eps=-0.05: error of the Fourier representation 1.3e-16, sup|delta'| = 0.0050
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 5.05e+03 (rho=0.500, value 78.6); min max|f^(k)|/rho^2 = 270
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.04e+04 (rho=0.495, value 153); min max|f^(k)|/rho^2 = 540
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 1.65e+04 (rho=0.308, value 14); min max|f^(k)|/rho^2 = 43.6
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 2.14e+04 (rho=0.316, value 21.3); min max|f^(k)|/rho^2 = 58.9
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 7e+05 (rho=0.171, value 17.7); min max|f^(k)|/rho^2 = 211
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 3.16e+05 (rho=0.224, value 40.1); min max|f^(k)|/rho^2 = 170
+  near the poles: min |f| rho = 11.911 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0751 at (rho,eta,measure)=(np.float64(0.1561585), 1, np.float64(0.4807735))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.0408 at (rho,eta,measure)=(np.float64(0.096612), 1, np.float64(0.422169))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0793 at (rho,eta,measure)=(np.float64(0.084816), 0.1, np.float64(0.295568))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0651 at (rho,eta,measure)=(np.float64(0.04909999999999999), 0.1, np.float64(0.41942))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.0406 at (rho,eta,measure)=(np.float64(0.03128), 0.1, np.float64(0.409948))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0264 at (rho,eta,measure)=(np.float64(0.0347635), 0.1, np.float64(0.2404675))
+  (b) max over all of measure*rho^13/eta^(1/2) = 7.2e-09
+--- d=1 eps=0.12: error of the Fourier representation 1.1e-17, sup|delta'| = 0.0284
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 4.99e+03 (rho=0.500, value 77.6); min max|f^(k)|/rho^2 = 263
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.02e+04 (rho=0.495, value 151); min max|f^(k)|/rho^2 = 527
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 2.4e+04 (rho=0.288, value 13.8); min max|f^(k)|/rho^2 = 56.2
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 1.91e+04 (rho=0.320, value 20.5); min max|f^(k)|/rho^2 = 56.2
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 2.75e+05 (rho=0.188, value 12.3); min max|f^(k)|/rho^2 = 105
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 3.79e+05 (rho=0.187, value 16.1); min max|f^(k)|/rho^2 = 153
+  near the poles: min |f| rho = 11.924 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0766 at (rho,eta,measure)=(np.float64(0.1766575), 1, np.float64(0.4335175))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.0406 at (rho,eta,measure)=(np.float64(0.094485), 1, np.float64(0.430011))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0725 at (rho,eta,measure)=(np.float64(0.042958500000000004), 0.1, np.float64(0.53343))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0803 at (rho,eta,measure)=(np.float64(0.0785035), 0.1, np.float64(0.32364))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.0431 at (rho,eta,measure)=(np.float64(0.01017599999999999), 0.01, np.float64(0.42356))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0333 at (rho,eta,measure)=(np.float64(0.16128449999999994), 1, np.float64(0.206762))
+  (b) max over all of measure*rho^13/eta^(1/2) = 3.87e-09
+--- d=2 eps=0.05: error of the Fourier representation 3.3e-17, sup|delta'| = 0.0099
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 5.25e+03 (rho=0.493, value 75); min max|f^(k)|/rho^2 = 268
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.1e+04 (rho=0.485, value 143); min max|f^(k)|/rho^2 = 537
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 1.74e+04 (rho=0.300, value 12.8); min max|f^(k)|/rho^2 = 29.4
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 1.59e+04 (rho=0.322, value 17.9); min max|f^(k)|/rho^2 = 34.2
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 5.67e+05 (rho=0.197, value 33); min max|f^(k)|/rho^2 = 103
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 5.16e+05 (rho=0.204, value 36.8); min max|f^(k)|/rho^2 = 239
+  near the poles: min |f| rho = 11.830 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0749 at (rho,eta,measure)=(np.float64(0.208179), 1, np.float64(0.35982))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.0407 at (rho,eta,measure)=(np.float64(0.10159749999999995), 1, np.float64(0.4002975))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0579 at (rho,eta,measure)=(np.float64(0.11550149999999998), 1, np.float64(0.501153))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0696 at (rho,eta,measure)=(np.float64(0.04622999999999999), 0.1, np.float64(0.475755))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.0344 at (rho,eta,measure)=(np.float64(0.097445), 1, np.float64(0.3531015))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0366 at (rho,eta,measure)=(np.float64(0.041101), 0.1, np.float64(0.281767))
+  (b) max over all of measure*rho^13/eta^(1/2) = 8.68e-09
+--- d=2 eps=-0.06: error of the Fourier representation 5.5e-17, sup|delta'| = 0.0141
+  (a) l=(1, -1): min max|f^(k)|/rho^6 = 5.19e+03 (rho=0.494, value 75.5); min max|f^(k)|/rho^2 = 267
+  (a) l=(2, -2): min max|f^(k)|/rho^6 = 1.01e+04 (rho=0.499, value 156); min max|f^(k)|/rho^2 = 535
+  (a) l=(2, -1, -1): min max|f^(k)|/rho^6 = 2.04e+04 (rho=0.274, value 8.6); min max|f^(k)|/rho^2 = 42.7
+  (a) l=(-2, 1, 1): min max|f^(k)|/rho^6 = 1.95e+04 (rho=0.301, value 14.5); min max|f^(k)|/rho^2 = 61.5
+  (a) l=(1, 1, -1, -1): min max|f^(k)|/rho^6 = 1.03e+06 (rho=0.180, value 34.7); min max|f^(k)|/rho^2 = 96
+  (a) l=(1, -1, 1, -1): min max|f^(k)|/rho^6 = 3.4e+05 (rho=0.198, value 20.2); min max|f^(k)|/rho^2 = 156
+  near the poles: min |f| rho = 11.865 (claimed >= 9.4)
+  (b) l=(1, -1): max measure*rho/eta^(1/2) = 0.0761 at (rho,eta,measure)=(np.float64(0.16608150000000002), 1, np.float64(0.4582245))
+  (b) l=(2, -2): max measure*rho/eta^(1/2) = 0.038 at (rho,eta,measure)=(np.float64(0.0728395), 1, np.float64(0.5213165))
+  (b) l=(2, -1, -1): max measure*rho/eta^(1/2) = 0.0472 at (rho,eta,measure)=(np.float64(0.11159799999999999), 1, np.float64(0.422553))
+  (b) l=(-2, 1, 1): max measure*rho/eta^(1/2) = 0.0501 at (rho,eta,measure)=(np.float64(0.06568), 0.1, np.float64(0.2414415))
+  (b) l=(1, 1, -1, -1): max measure*rho/eta^(1/2) = 0.0449 at (rho,eta,measure)=(np.float64(0.132305), 1, np.float64(0.339255))
+  (b) l=(1, -1, 1, -1): max measure*rho/eta^(1/2) = 0.0348 at (rho,eta,measure)=(np.float64(0.021557), 0.1, np.float64(0.5100545))
+  (b) max over all of measure*rho^13/eta^(1/2) = 2.67e-09
+
+real	5m33.638s
+user	5m32.179s
+sys	0m2.664s

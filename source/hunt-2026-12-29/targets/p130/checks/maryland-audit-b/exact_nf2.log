@@ -1,0 +1,56 @@
+== test_nf2.py 1 3 3
+P_*: 11 monomials
+q=1: #Y=11 #Z=3  (0.0s)
+q=2: #Y=19 #Z=1  (0.1s)
+q=3: #Y=55 #Z=3  (0.1s)
+order 1 of the finite Taylor sum = Z^(1): ok (3 monomials, all with l=0)
+order 2 of the finite Taylor sum = Z^(2): ok (1 monomials, all with l=0)
+order 3 of the finite Taylor sum = Z^(3): ok (3 monomials, all with l=0)
+ALL OK seed=1 n=3 K2=3 (0.1s)
+exit code 0
+== test_nf2.py 2 3 3
+P_*: 11 monomials
+q=1: #Y=11 #Z=3  (0.0s)
+q=2: #Y=31 #Z=1  (0.0s)
+q=3: #Y=131 #Z=5  (0.0s)
+order 1 of the finite Taylor sum = Z^(1): ok (3 monomials, all with l=0)
+order 2 of the finite Taylor sum = Z^(2): ok (1 monomials, all with l=0)
+order 3 of the finite Taylor sum = Z^(3): ok (5 monomials, all with l=0)
+ALL OK seed=2 n=3 K2=3 (0.0s)
+exit code 0
+== test_nf2.py 3 4 3
+P_*: 11 monomials
+q=1: #Y=11 #Z=3  (0.0s)
+q=2: #Y=50 #Z=4  (0.0s)
+q=3: #Y=259 #Z=11  (0.0s)
+order 1 of the finite Taylor sum = Z^(1): ok (3 monomials, all with l=0)
+order 2 of the finite Taylor sum = Z^(2): ok (4 monomials, all with l=0)
+order 3 of the finite Taylor sum = Z^(3): ok (11 monomials, all with l=0)
+ALL OK seed=3 n=4 K2=3 (0.1s)
+exit code 0
+== test_nf2.py 5 3 4
+P_*: 11 monomials
+q=1: #Y=11 #Z=3  (0.0s)
+q=2: #Y=31 #Z=1  (0.1s)
+q=3: #Y=131 #Z=3  (0.2s)
+q=4: #Y=318 #Z=6  (0.5s)
+order 1 of the finite Taylor sum = Z^(1): ok (3 monomials, all with l=0)
+order 2 of the finite Taylor sum = Z^(2): ok (1 monomials, all with l=0)
+order 3 of the finite Taylor sum = Z^(3): ok (3 monomials, all with l=0)
+order 4 of the finite Taylor sum = Z^(4): ok (6 monomials, all with l=0)
+ALL OK seed=5 n=3 K2=4 (0.6s)
+exit code 0
+== test_nf2.py 6 3 5
+P_*: 11 monomials
+q=1: #Y=11 #Z=3  (0.0s)
+q=2: #Y=42 #Z=0  (0.0s)
+q=3: #Y=206 #Z=2  (0.1s)
+q=4: #Y=801 #Z=7  (0.6s)
+q=5: #Y=2572 #Z=16  (5.0s)
+order 1 of the finite Taylor sum = Z^(1): ok (3 monomials, all with l=0)
+order 2 of the finite Taylor sum = Z^(2): ok (0 monomials, all with l=0)
+order 3 of the finite Taylor sum = Z^(3): ok (2 monomials, all with l=0)
+order 4 of the finite Taylor sum = Z^(4): ok (7 monomials, all with l=0)
+order 5 of the finite Taylor sum = Z^(5): ok (16 monomials, all with l=0)
+ALL OK seed=6 n=3 K2=5 (8.5s)
+exit code 0

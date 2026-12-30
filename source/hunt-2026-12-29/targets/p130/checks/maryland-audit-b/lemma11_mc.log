@@ -1,0 +1,10 @@
+l=(0, 0, 1, 0, 0)    | A=1e-02 min|der|/b0=0.945 P=0.9919 bound=2.109 | A=1e-03 min|der|/b0=0.994 P=0.3819 bound=0.766 | A=1e-04 min|der|/b0=0.999 P=0.1396 bound=0.278
+l=(1, 0, -1, 0, 0)   | A=1e-02 min|der|/b0=1.184 P=0.9718 bound=47.726 | A=1e-03 min|der|/b0=1.288 P=0.3840 bound=17.328 | A=1e-04 min|der|/b0=1.297 P=0.1383 bound=6.292
+l=(0, 1, -2, 1, 0)   | A=1e-02 min|der|/b0=1.803 P=0.4341 bound=2.109 | A=1e-03 min|der|/b0=2.045 P=0.1691 bound=0.766 | A=1e-04 min|der|/b0=2.069 P=0.0617 bound=0.278
+l=(1, -1, 1, -1, 0)  | A=1e-02 min|der|/b0=1.218 P=0.5283 bound=47.726 | A=1e-03 min|der|/b0=1.242 P=0.2048 bound=17.328 | A=1e-04 min|der|/b0=1.244 P=0.0744 bound=6.292
+l=(2, 0, -3, 0, 1)   | A=1e-02 min|der|/b0=2.890 P=0.3535 bound=2.109 | A=1e-03 min|der|/b0=2.957 P=0.1324 bound=0.766 | A=1e-04 min|der|/b0=2.963 P=0.0485 bound=0.278
+l=(0, 0, 3, -2, -1)  | A=1e-02 min|der|/b0=1.632 P=0.2245 bound=2.109 | A=1e-03 min|der|/b0=2.954 P=0.1044 bound=0.766 | A=1e-04 min|der|/b0=3.092 P=0.0376 bound=0.278
+
+real	1m46.678s
+user	1m18.814s
+sys	0m8.204s

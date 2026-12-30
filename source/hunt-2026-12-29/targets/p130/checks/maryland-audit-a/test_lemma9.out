@@ -1,0 +1,12 @@
+modes=2 p=5 degrees of P=[4] gauge=True seed=1: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2), (10, 3)]; F_n: [(4, 1)]; bounds hold: True; real: True; 0.0s
+modes=3 p=5 degrees of P=[4] gauge=True seed=2: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2)]; F_n: [(4, 1)]; bounds hold: True; real: True; 0.1s
+modes=3 p=5 degrees of P=[4, 6] gauge=True seed=3: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2)]; F_n: [(4, 1)]; bounds hold: True; real: True; 0.0s
+modes=2 p=7 degrees of P=[4, 6] gauge=True seed=4: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2), (10, 3), (12, 4)]; F_n: [(4, 1), (6, 2)]; bounds hold: True; real: True; 0.2s
+modes=3 p=7 degrees of P=[4] gauge=True seed=5: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2), (10, 3)]; F_n: [(4, 1), (6, 2)]; bounds hold: True; real: True; 0.7s
+modes=2 p=9 degrees of P=[4, 6, 8] gauge=True seed=6: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (8, 2), (10, 3), (12, 4)]; F_n: [(4, 1), (6, 2), (8, 3)]; bounds hold: True; real: True; 0.2s
+modes=2 p=5 degrees of P=[4, 5, 6] gauge=False seed=7: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (7, 1), (8, 2), (9, 2)]; F_n: [(4, 1), (5, 1)]; bounds hold: True; real: True; 0.4s
+modes=2 p=6 degrees of P=[4, 5] gauge=False seed=8: terms of degree<=p equal N+Z: True; max number of divisors by degree [(4, 0), (6, 1), (7, 1), (8, 2), (9, 2)]; F_n: [(4, 1), (5, 1), (6, 2)]; bounds hold: True; real: True; 0.3s
+
+real	0m1.913s
+user	0m1.912s
+sys	0m0.001s

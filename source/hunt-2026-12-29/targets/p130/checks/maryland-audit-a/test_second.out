@@ -1,0 +1,10 @@
+d=1 eps=0: D_eps/(prod sin prod sin) in [-1.0, -1.0];  max |M_a|/|sin| = 0.586388
+d=1 eps=0.05: D_eps/(prod sin prod sin) in [-1.009320515, -0.996150423];  max |M_a|/|sin| = 0.581439
+d=1 eps=-0.05: D_eps/(prod sin prod sin) in [-1.005930244, -0.9944494472];  max |M_a|/|sin| = 0.62766
+d=1 eps=0.12: D_eps/(prod sin prod sin) in [-1.041834471, -0.966602813];  max |M_a|/|sin| = 0.568353
+d=2 eps=0.05: D_eps/(prod sin prod sin) in [-1.012441326, -0.9938414004];  max |M_a|/|sin| = 0.603827
+d=2 eps=-0.1: D_eps/(prod sin prod sin) in [-1.041279452, -0.9780020726];  max |M_a|/|sin| = 0.665091
+
+real	15m38.425s
+user	15m39.043s
+sys	0m0.033s
