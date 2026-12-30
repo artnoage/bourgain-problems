@@ -1,0 +1,20 @@
+(1) Gauss sums
+  p=   17: sqrt(p)*max|coef| = 1.000000 (must be <= 1),  max_t sum_j|a_j(t)|/log p = 0.976
+  p=  101: sqrt(p)*max|coef| = 1.000000 (must be <= 1),  max_t sum_j|a_j(t)|/log p = 0.845
+  p=  257: sqrt(p)*max|coef| = 1.000000 (must be <= 1),  max_t sum_j|a_j(t)|/log p = 0.810
+  p= 1009: sqrt(p)*max|coef| = 1.000000 (must be <= 1),  max_t sum_j|a_j(t)|/log p = 0.776
+  p= 4099: sqrt(p)*max|coef| = 1.000000 (must be <= 1),  max_t sum_j|a_j(t)|/log p = 0.752
+(2) symmetric Cantor set, product formula
+  constant c of the text: 0.44094126
+  smallest product over the tested m: 0.93059492 at m = 15 (must be >= c)
+(3) random digits, levels 1..4 only (finite model)
+  lambda=       0: sup_mu |sum over the 16 cells| <= 1.000
+  lambda=       2: sup_mu |sum over the 16 cells| <= 0.996
+  lambda=      16: sup_mu |sum over the 16 cells| <= 0.749
+  lambda=      64: sup_mu |sum over the 16 cells| <= 0.839
+  lambda=    1024: sup_mu |sum over the 16 cells| <= 0.673
+  lambda=   65536: sup_mu |sum over the 16 cells| <= 0.498
+
+real	0m4.777s
+user	0m4.733s
+sys	0m0.040s

@@ -1,0 +1,9 @@
+p=      17 q=    2 k= 1  mean |T - I0 c(-qx)| = 0.6374  (bound 2/k = 2.000)   p^(1/2) max|coef| = 1.0000
+p=     257 q=    8 k= 2  mean |T - I0 c(-qx)| = 0.3164  (bound 2/k = 1.000)   p^(1/2) max|coef| = 1.0000
+p=    4099 q=   64 k= 4  mean |T - I0 c(-qx)| = 0.1571  (bound 2/k = 0.500)   p^(1/2) max|coef| = 1.0000
+p=   65537 q= 1024 k= 8  mean |T - I0 c(-qx)| = 0.0780  (bound 2/k = 0.250)   p^(1/2) max|coef| = 1.0000
+p= 1000003 q= 4096 k=16  mean |T - I0 c(-qx)| = 0.0402  (bound 2/k = 0.125)   p^(1/2) max|coef| = 1.0000
+
+real	0m2.025s
+user	0m1.616s
+sys	0m0.256s
