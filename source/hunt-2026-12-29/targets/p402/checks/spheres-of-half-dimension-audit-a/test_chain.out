@@ -1,0 +1,61 @@
+d = 1  L = 4
+   (1.2) lambda                                   7.28e-242
+   (1.2) O                                        1.45e-421
+   (1.2) |p_gh-p_g|                               3.6e-344
+   (1.2) |q_gh-q_h|                               1.99e-302
+   (2.5)                                          4.39e-338
+   B(v(z),w_{i+1,j})                              4.39e-338
+   same, by lambda of the word                    7.28e-242
+   1/lam(gh)=B(v(p_h),v(q_g))/(lam_g lam_h)       6.55e-195
+   g_j h^(i) = g_{i,j} h_i'                       1.04e-241
+   sing. values: smallest s_{d+2}/s_1 = 3.66e-37   largest s_{d+3}/s_1 = 5.14e-230
+  sizes 1/lambda * lambda_ref (rows i=0..L-1, columns j=0..L), log_vs:
+    ['0.288', '-2.07', '-3.53', '-5.97', '-7.74', '-9.13']
+    ['0.316', '-0.219', '-1.71', '-4.15', '-5.93', '-7.32']
+    ['0.146', '0.435', '0.781', '-1.8', '-3.58', '-4.96']
+    ['0.272', '0.559', '0.579', '-0.406', '-2.18', '-3.56']
+    ['0.588', '0.876', '0.905', '0.746', '0.449', '-1.02']
+d = 2  L = 5
+   (1.2) lambda                                   3.25e-241
+   (1.2) O                                        9.52e-241
+   (1.2) |p_gh-p_g|                               4.66e-338
+   (1.2) |q_gh-q_h|                               1.15e-301
+   (2.5)                                          1.74e-332
+   B(v(z),w_{i+1,j})                              1.74e-332
+   same, by lambda of the word                    3.25e-241
+   1/lam(gh)=B(v(p_h),v(q_g))/(lam_g lam_h)       1.25e-185
+   g_j h^(i) = g_{i,j} h_i'                       5.59e-241
+   sing. values: smallest s_{d+2}/s_1 = 2.22e-51   largest s_{d+3}/s_1 = 6.86e-234
+d = 3  L = 6
+   (1.2) lambda                                   1.35e-239
+   (1.2) O                                        5.58e-239
+   (1.2) |p_gh-p_g|                               2.78e-332
+   (1.2) |q_gh-q_h|                               1.94e-300
+   (2.5)                                          6.21e-327
+   B(v(z),w_{i+1,j})                              6.21e-327
+   same, by lambda of the word                    1.35e-239
+   1/lam(gh)=B(v(p_h),v(q_g))/(lam_g lam_h)       1.99e-173
+   g_j h^(i) = g_{i,j} h_i'                       3.59e-239
+   sing. values: smallest s_{d+2}/s_1 = 1.47e-65   largest s_{d+3}/s_1 = 6.09e-229
+d = 4  L = 7
+   (1.2) lambda                                   1.56e-238
+   (1.2) O                                        3.53e-238
+   (1.2) |p_gh-p_g|                               2.31e-325
+   (1.2) |q_gh-q_h|                               8.18e-299
+   (2.5)                                          8.66e-319
+   B(v(z),w_{i+1,j})                              8.66e-319
+   same, by lambda of the word                    1.56e-238
+   1/lam(gh)=B(v(p_h),v(q_g))/(lam_g lam_h)       5.68e-155
+   g_j h^(i) = g_{i,j} h_i'                       1.8e-238
+   sing. values: smallest s_{d+2}/s_1 = 1.49e-83   largest s_{d+3}/s_1 = 1.41e-221
+d = 5  L = 8
+   (1.2) lambda                                   4.0e-237
+   (1.2) O                                        9.84e-237
+   (1.2) |p_gh-p_g|                               3.08e-316
+   (1.2) |q_gh-q_h|                               1.21e-297
+   (2.5)                                          4.44e-310
+   B(v(z),w_{i+1,j})                              4.44e-310
+   same, by lambda of the word                    4.0e-237
+   1/lam(gh)=B(v(p_h),v(q_g))/(lam_g lam_h)       2.71e-134
+   g_j h^(i) = g_{i,j} h_i'                       7.65e-237
+   sing. values: smallest s_{d+2}/s_1 = 1.97e-102   largest s_{d+3}/s_1 = 1.27e-213

@@ -1,0 +1,9 @@
+Lemma 1, p=1: min cosh d_g/prod(cosh d_i/2) (claim >=1)                                         2.0
+Prop. 2, p=1: max LHS/RHS (claim <=1)                                                           0.048373074
+three factors, p=1: |log cosh d(g1g2g3)-sum| (claim 0)                                          1.3494013e-79
+pattern 0,1,0, p=1, middle block cosh=50: log ratio (not 0; expected log(1-1/50))               -0.020202707
+Lemma 1, p=2: min cosh d_g/prod(cosh d_i/2) (claim >=1)                                         2.0
+Prop. 2, p=2: max LHS/RHS (claim <=1)                                                           0.052795154
+three factors, p=2: |log cosh d(g1g2g3)-sum| (claim 0)                                          1.3494013e-79
+pattern 0,1,0, p=2, middle block cosh=50: log ratio (not 0; expected log(1-1/50))               -0.020202707
+log(1-1/50) = -0.020202707

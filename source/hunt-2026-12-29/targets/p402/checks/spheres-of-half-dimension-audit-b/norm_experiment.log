@@ -1,0 +1,48 @@
+
+== d=3, two linked circles at constant distance (alpha_1 small: excluded class): delta=0.5734, total mass 1.000
+  T= 3.2e+01 N=   56 max||B_T||=0.7409 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.201 sqrt(prod)=0.2009
+  T= 1.0e+02 N=  356 max||B_T||=0.4903 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.201 sqrt(prod)=0.2009
+  T= 3.2e+02 N=  392 max||B_T||=0.3989 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.201 sqrt(prod)=0.2009
+  T= 1.0e+03 N=  392 max||B_T||=0.3828 (||B_0||=0.875)  mu(S1^(1/T))=0.111 mu(S2^(1/T))=0.111 sqrt(prod)=0.1109
+  T= 3.2e+03 N= 2648 max||B_T||=0.2272 (||B_0||=0.875)  mu(S1^(1/T))=0.081 mu(S2^(1/T))=0.081 sqrt(prod)=0.0807
+  T= 1.0e+04 N= 2744 max||B_T||=0.1810 (||B_0||=0.875)  mu(S1^(1/T))=0.081 mu(S2^(1/T))=0.081 sqrt(prod)=0.0807
+  T= 3.2e+04 N= 3200 max||B_T||=0.1489 (||B_0||=0.875)  mu(S1^(1/T))=0.054 mu(S2^(1/T))=0.054 sqrt(prod)=0.0536
+  T=1e+05: too many cylinders, stopped
+  slope of log||B_T|| (all / last half): -0.229 / -0.266;  -delta/2=-0.287
+
+== d=3, same lengths, generic position (alpha_1 not small): delta=0.5872, total mass 1.000
+  T= 3.2e+01 N=  110 max||B_T||=0.5355 (||B_0||=0.874)
+  T= 1.0e+02 N=  404 max||B_T||=0.3987 (||B_0||=0.874)
+  T= 3.2e+02 N=  494 max||B_T||=0.3014 (||B_0||=0.874)
+  T= 1.0e+03 N= 1052 max||B_T||=0.2570 (||B_0||=0.874)
+  T= 3.2e+03 N= 2600 max||B_T||=0.1976 (||B_0||=0.874)
+  T= 1.0e+04 N= 4052 max||B_T||=0.1402 (||B_0||=0.874)
+  T= 3.2e+04 N= 8522 max||B_T||=0.1195 (||B_0||=0.874)
+  T=1e+05: too many cylinders, stopped
+  slope of log||B_T|| (all / last half): -0.218 / -0.229;  -delta/2=-0.294
+
+== d=4, orthogonal 2-spheres, generic inside them (alpha_2 small, alpha_1 not small: covered by Theorem C): delta=0.5760, total mass 1.000
+  T= 3.2e+01 N=   56 max||B_T||=0.6885 (||B_0||=0.875)  mu(S1^(1/T))=0.334 mu(S2^(1/T))=0.336 sqrt(prod)=0.3352
+  T= 1.0e+02 N=  350 max||B_T||=0.4825 (||B_0||=0.875)  mu(S1^(1/T))=0.199 mu(S2^(1/T))=0.202 sqrt(prod)=0.2006
+  T= 3.2e+02 N=  392 max||B_T||=0.3305 (||B_0||=0.875)  mu(S1^(1/T))=0.199 mu(S2^(1/T))=0.202 sqrt(prod)=0.2006
+  T= 1.0e+03 N=  620 max||B_T||=0.2975 (||B_0||=0.875)  mu(S1^(1/T))=0.127 mu(S2^(1/T))=0.127 sqrt(prod)=0.1270
+  T= 3.2e+03 N= 2444 max||B_T||=0.2049 (||B_0||=0.875)  mu(S1^(1/T))=0.080 mu(S2^(1/T))=0.081 sqrt(prod)=0.0804
+  T= 1.0e+04 N= 2744 max||B_T||=0.1467 (||B_0||=0.875)  mu(S1^(1/T))=0.080 mu(S2^(1/T))=0.081 sqrt(prod)=0.0804
+  T= 3.2e+04 N= 5858 max||B_T||=0.1318 (||B_0||=0.875)  mu(S1^(1/T))=0.052 mu(S2^(1/T))=0.053 sqrt(prod)=0.0529
+  T=1e+05: too many cylinders, stopped
+  slope of log||B_T|| (all / last half): -0.242 / -0.241;  -delta/2=-0.288
+
+== d=4, circle {h=0} in Sigma_1 and generic set in Sigma_2 (distance constant; alpha_1 small: excluded class): delta=0.5737, total mass 1.000
+  T= 3.2e+01 N=   56 max||B_T||=0.6822 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.203 sqrt(prod)=0.2019
+  T= 1.0e+02 N=  356 max||B_T||=0.5111 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.203 sqrt(prod)=0.2019
+  T= 3.2e+02 N=  392 max||B_T||=0.3916 (||B_0||=0.875)  mu(S1^(1/T))=0.201 mu(S2^(1/T))=0.203 sqrt(prod)=0.2019
+  T= 1.0e+03 N=  422 max||B_T||=0.3641 (||B_0||=0.875)  mu(S1^(1/T))=0.111 mu(S2^(1/T))=0.131 sqrt(prod)=0.1205
+  T= 3.2e+03 N= 2624 max||B_T||=0.2513 (||B_0||=0.875)  mu(S1^(1/T))=0.080 mu(S2^(1/T))=0.083 sqrt(prod)=0.0815
+  T= 1.0e+04 N= 2744 max||B_T||=0.1879 (||B_0||=0.875)  mu(S1^(1/T))=0.080 mu(S2^(1/T))=0.083 sqrt(prod)=0.0815
+  T= 3.2e+04 N= 3986 max||B_T||=0.1526 (||B_0||=0.875)  mu(S1^(1/T))=0.053 mu(S2^(1/T))=0.050 sqrt(prod)=0.0515
+  T=1e+05: too many cylinders, stopped
+  slope of log||B_T|| (all / last half): -0.215 / -0.252;  -delta/2=-0.287
+
+real	3m6.371s
+user	14m39.751s
+sys	1m15.737s

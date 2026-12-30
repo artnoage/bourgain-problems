@@ -1,0 +1,8 @@
+A. chart identity, max rel. error: 3.87e-121
+B. Lemma 1: cases (|l0|<=w^1/4, >w^1/4) = [7472, 12528]  max |x1-x0|/w^{3/4} = 2.59  max |x-x0|/w^{1/8} for x in E, case 1 = 0.383
+C. d=1: min A_{i,i+1}/(vs^{2(L-i-1)}rho^{2a2}) = 0.0117, max |A_ij|/vs^{2(L-j)} (j>i) = 0.0884, column 0: 154.0, |p_k-p_c|/vs <= 5.18
+C. d=2: min A_{i,i+1}/(vs^{2(L-i-1)}rho^{2a2}) = 0.0222, max |A_ij|/vs^{2(L-j)} (j>i) = 0.123, column 0: 99.9, |p_k-p_c|/vs <= 4.24
+C. d=3: min A_{i,i+1}/(vs^{2(L-i-1)}rho^{2a2}) = 0.0169, max |A_ij|/vs^{2(L-j)} (j>i) = 0.217, column 0: 266.0, |p_k-p_c|/vs <= 2.96
+C. d=4: min A_{i,i+1}/(vs^{2(L-i-1)}rho^{2a2}) = 0.00105, max |A_ij|/vs^{2(L-j)} (j>i) = 1.31, column 0: 3.3e+3, |p_k-p_c|/vs <= 3.26
+C. d=5: min A_{i,i+1}/(vs^{2(L-i-1)}rho^{2a2}) = 4.92e-5, max |A_ij|/vs^{2(L-j)} (j>i) = 213.0, column 0: 1.72e+5, |p_k-p_c|/vs <= 2.19
+D. y at distance K0^{-2}/T from C_0: max |phase - sum of block phases| / (K0^{-2}(40q T^{-2 theta0}+2)) = 0.5 (claim <= 1)

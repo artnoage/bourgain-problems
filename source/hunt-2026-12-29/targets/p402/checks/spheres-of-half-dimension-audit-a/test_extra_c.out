@@ -1,0 +1,45 @@
+d = 1
+   seed 1 vs=1e-6   min A_{i,i+1}/(..) = 0.05691    max |A_ij|/(..), j>i = 0.01889    column 0 = 9.933      |p_k-p_c|/vs = 2.621
+   seed 1 vs=1e-8   min A_{i,i+1}/(..) = 0.05299    max |A_ij|/(..), j>i = 0.001973   column 0 = 10.42      |p_k-p_c|/vs = 2.621
+   seed 1 vs=1e-10  min A_{i,i+1}/(..) = 0.05174    max |A_ij|/(..), j>i = 0.0002001  column 0 = 10.58      |p_k-p_c|/vs = 2.621
+   seed 1 vs=1e-12  min A_{i,i+1}/(..) = 0.05134    max |A_ij|/(..), j>i = 2.009e-5   column 0 = 10.63      |p_k-p_c|/vs = 2.621
+   seed 2 vs=1e-6   min A_{i,i+1}/(..) = 0.1171     max |A_ij|/(..), j>i = 0.001131   column 0 = 1.861      |p_k-p_c|/vs = 2.416
+   seed 2 vs=1e-8   min A_{i,i+1}/(..) = 0.109      max |A_ij|/(..), j>i = 0.0001229  column 0 = 2.016      |p_k-p_c|/vs = 2.416
+   seed 2 vs=1e-10  min A_{i,i+1}/(..) = 0.1065     max |A_ij|/(..), j>i = 1.26e-5    column 0 = 2.067      |p_k-p_c|/vs = 2.416
+   seed 2 vs=1e-12  min A_{i,i+1}/(..) = 0.1057     max |A_ij|/(..), j>i = 1.27e-6    column 0 = 2.083      |p_k-p_c|/vs = 2.416
+d = 2
+   seed 1 vs=1e-6   min A_{i,i+1}/(..) = 0.006227   max |A_ij|/(..), j>i = 0.007943   column 0 = 9.347      |p_k-p_c|/vs = 3.7
+   seed 1 vs=1e-8   min A_{i,i+1}/(..) = 0.006289   max |A_ij|/(..), j>i = 0.0007644  column 0 = 8.994      |p_k-p_c|/vs = 3.7
+   seed 1 vs=1e-10  min A_{i,i+1}/(..) = 0.006312   max |A_ij|/(..), j>i = 7.551e-5   column 0 = 8.884      |p_k-p_c|/vs = 3.7
+   seed 1 vs=1e-12  min A_{i,i+1}/(..) = 0.006319   max |A_ij|/(..), j>i = 7.522e-6   column 0 = 8.849      |p_k-p_c|/vs = 3.7
+   seed 2 vs=1e-6   min A_{i,i+1}/(..) = 0.2732     max |A_ij|/(..), j>i = 0.002555   column 0 = 1.077      |p_k-p_c|/vs = 1.522
+   seed 2 vs=1e-8   min A_{i,i+1}/(..) = 0.2844     max |A_ij|/(..), j>i = 0.0002486  column 0 = 1.105      |p_k-p_c|/vs = 1.522
+   seed 2 vs=1e-10  min A_{i,i+1}/(..) = 0.2882     max |A_ij|/(..), j>i = 2.464e-5   column 0 = 1.114      |p_k-p_c|/vs = 1.522
+   seed 2 vs=1e-12  min A_{i,i+1}/(..) = 0.2894     max |A_ij|/(..), j>i = 2.457e-6   column 0 = 1.117      |p_k-p_c|/vs = 1.522
+d = 3
+   seed 1 vs=1e-6   min A_{i,i+1}/(..) = 0.08446    max |A_ij|/(..), j>i = 0.02995    column 0 = 12.46      |p_k-p_c|/vs = 1.977
+   seed 1 vs=1e-8   min A_{i,i+1}/(..) = 0.08353    max |A_ij|/(..), j>i = 0.002914   column 0 = 12.12      |p_k-p_c|/vs = 1.977
+   seed 1 vs=1e-10  min A_{i,i+1}/(..) = 0.08329    max |A_ij|/(..), j>i = 0.0002889  column 0 = 12.01      |p_k-p_c|/vs = 1.977
+   seed 1 vs=1e-12  min A_{i,i+1}/(..) = 0.08322    max |A_ij|/(..), j>i = 2.881e-5   column 0 = 11.98      |p_k-p_c|/vs = 1.977
+   seed 2 vs=1e-6   min A_{i,i+1}/(..) = 0.02204    max |A_ij|/(..), j>i = 0.0008367  column 0 = 0.3817     |p_k-p_c|/vs = 1.756
+   seed 2 vs=1e-8   min A_{i,i+1}/(..) = 0.02149    max |A_ij|/(..), j>i = 8.46e-5    column 0 = 0.386      |p_k-p_c|/vs = 1.756
+   seed 2 vs=1e-10  min A_{i,i+1}/(..) = 0.02133    max |A_ij|/(..), j>i = 8.491e-6   column 0 = 0.3874     |p_k-p_c|/vs = 1.756
+   seed 2 vs=1e-12  min A_{i,i+1}/(..) = 0.02128    max |A_ij|/(..), j>i = 8.501e-7   column 0 = 0.3878     |p_k-p_c|/vs = 1.756
+d = 4
+   seed 1 vs=1e-6   min A_{i,i+1}/(..) = 0.07643    max |A_ij|/(..), j>i = 0.1727     column 0 = 121.2      |p_k-p_c|/vs = 1.092
+   seed 1 vs=1e-8   min A_{i,i+1}/(..) = 0.07746    max |A_ij|/(..), j>i = 0.01714    column 0 = 120.3      |p_k-p_c|/vs = 1.092
+   seed 1 vs=1e-10  min A_{i,i+1}/(..) = 0.07778    max |A_ij|/(..), j>i = 0.00171    column 0 = 120.0      |p_k-p_c|/vs = 1.092
+   seed 1 vs=1e-12  min A_{i,i+1}/(..) = 0.07788    max |A_ij|/(..), j>i = 0.0001709  column 0 = 120.0      |p_k-p_c|/vs = 1.092
+   seed 2 vs=1e-6   min A_{i,i+1}/(..) = 0.3774     max |A_ij|/(..), j>i = 0.06127    column 0 = 59.17      |p_k-p_c|/vs = 1.872
+   seed 2 vs=1e-8   min A_{i,i+1}/(..) = 0.3853     max |A_ij|/(..), j>i = 0.006027   column 0 = 58.28      |p_k-p_c|/vs = 1.872
+   seed 2 vs=1e-10  min A_{i,i+1}/(..) = 0.388      max |A_ij|/(..), j>i = 0.0005998  column 0 = 58.0       |p_k-p_c|/vs = 1.872
+   seed 2 vs=1e-12  min A_{i,i+1}/(..) = 0.3888     max |A_ij|/(..), j>i = 5.989e-5   column 0 = 57.91      |p_k-p_c|/vs = 1.872
+d = 5
+   seed 1 vs=1e-6   min A_{i,i+1}/(..) = 0.01629    max |A_ij|/(..), j>i = 4.11       column 0 = 2244.0     |p_k-p_c|/vs = 1.626
+   seed 1 vs=1e-8   min A_{i,i+1}/(..) = 0.01595    max |A_ij|/(..), j>i = 0.4032     column 0 = 2205.0     |p_k-p_c|/vs = 1.626
+   seed 1 vs=1e-10  min A_{i,i+1}/(..) = 0.01585    max |A_ij|/(..), j>i = 0.04009    column 0 = 2192.0     |p_k-p_c|/vs = 1.626
+   seed 1 vs=1e-12  min A_{i,i+1}/(..) = 0.01581    max |A_ij|/(..), j>i = 0.004001   column 0 = 2188.0     |p_k-p_c|/vs = 1.626
+   seed 2 vs=1e-6   min A_{i,i+1}/(..) = 0.01424    max |A_ij|/(..), j>i = 0.4328     column 0 = 599.1      |p_k-p_c|/vs = 2.002
+   seed 2 vs=1e-8   min A_{i,i+1}/(..) = 0.01486    max |A_ij|/(..), j>i = 0.04349    column 0 = 601.9      |p_k-p_c|/vs = 2.002
+   seed 2 vs=1e-10  min A_{i,i+1}/(..) = 0.01506    max |A_ij|/(..), j>i = 0.004355   column 0 = 602.8      |p_k-p_c|/vs = 2.002
+   seed 2 vs=1e-12  min A_{i,i+1}/(..) = 0.01513    max |A_ij|/(..), j>i = 0.0004357  column 0 = 603.1      |p_k-p_c|/vs = 2.002
