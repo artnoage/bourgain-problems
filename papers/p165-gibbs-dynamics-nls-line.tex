@@ -1,0 +1,1288 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Gibbs dynamics for the defocusing nonlinear Schroedinger equation on the line beyond the quintic power},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{thmx}{Theorem}
+\renewcommand{\thethmx}{\Alph{thmx}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\dyad}{2^{\mathbb{N}_0}}
+\newcommand{\gL}{\mathfrak{g}_L}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\vphi}{\varphi}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\La}{\Lambda}
+\newcommand{\Lx}[1]{\Lambda(#1)}
+\newcommand{\vr}{\varrho}
+\newcommand{\vp}{\varpi}
+\newcommand{\sm}{\mathsf{m}}
+\newcommand{\wh}{\widehat}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\Oinf}{O(\Lambda^{-\infty})}
+\DeclareMathOperator{\Law}{Law}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+
+\begin{document}
+
+\title[Gibbs dynamics for NLS on the line]{Gibbs dynamics for the defocusing nonlinear\\ Schr\"odinger equation on the line\\ beyond the quintic power}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 35Q55; Secondary 35R60, 37A05, 82C05}
+
+\keywords{Nonlinear Schr\"odinger equation, Gibbs measure, infinite volume, invariant measure, interaction Morawetz estimate}
+
+\begin{abstract}
+We study the defocusing nonlinear Schr\"odinger equation $iu_t+u_{xx}=|u|^{p-1}u$ on the real line with random initial data whose law is the Gibbs measure. Bourgain (2000) obtained weak solutions as limits of periodic solutions for every power, and uniqueness for $1<p\le3$. Bringmann and Staffilani (2025) proved for $3\le p\le5$ that the periodic solutions converge almost surely and that the Gibbs measure is invariant under the limit dynamics. We prove the same for $1<p\le\frac{21}4$; the new range is $5<p\le\frac{21}4$. We also show that the limit is the only solution with the given data in an explicit class of functions, and that the limit dynamics are a measure preserving flow on a Borel set of full measure. For $p>5$ the known bound for the maximum of $|u|^{p-1}$ over a long interval is too large for Gronwall's inequality. For $p\le\frac{21}4$ we show that the average of this maximum over a short time is smaller. The reason is that a peak of the solution carries much energy, so that only few short intervals can contain one, and that by a localized interaction Morawetz estimate the peaks are present only during a small part of the time. For every $p>1$ we reduce the convergence to a bound of this type for one periodic solution. The case $p>\frac{21}4$ stays open, except for weak solutions with invariant law, which were known before. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The equation and the measure}\label{subsec:measure}
+Let $p>1$. We study the defocusing nonlinear Schr\"odinger equation
+\begin{equation}\label{eq:NLS}
+i\partial_tu+\partial_x^2u=|u|^{p-1}u\qquad(t,x\in\R)
+\end{equation}
+with random initial data whose law is the Gibbs measure. Formally, this is the measure
+\[
+\frac1Z\exp\Bigl(-\int_\R\Bigl(\tfrac12|\vphi|^2+\tfrac12|\vphi_x|^2+\tfrac1{p+1}|\vphi|^{p+1}\Bigr)dx\Bigr)\,d\vphi .
+\]
+The integral is a sum of two conserved quantities, the energy and one half of the mass. So one expects that the measure is invariant under the flow of \eqref{eq:NLS}. But a typical function $\vphi$ has no decay at infinity; it even grows logarithmically \cite[p.~2]{BS26}. Since \eqref{eq:NLS} has no finite speed of propagation, it is not clear that there is a solution with such data, and that it is unique.
+
+The measure is defined through periodic functions. Let $\dyad=\{1,2,4,\dots\}$; the elements of this set are called dyadic numbers. For $L\in\dyad$ let $\T_L=\R/2\pi L\Z$, $\Z_L=L^{-1}\Z$ and $\ang n=(1+n^2)^{1/2}$, and let $\gL$ be the law of the random function
+\begin{equation}\label{eq:gL}
+\vphi(x)=\frac1{\sqrt{2\pi L}}\sum_{n\in\Z_L}\frac{g_n}{\ang n}\,e^{inx},
+\end{equation}
+where the $g_n$ are independent complex Gaussian random variables whose real and imaginary parts are independent, with mean $0$ and variance $1$. The periodic Gibbs measure is
+\begin{equation}\label{eq:muL}
+d\mu_L=\frac1{Z_L}\exp\Bigl(-\frac1{p+1}\int_{\T_L}|\vphi|^{p+1}dx\Bigr)\,d\gL .
+\end{equation}
+We regard $2\pi L$-periodic functions also as functions on $\R$. The space $C(\R;\C)$ carries the topology of locally uniform convergence. As $L\to\infty$, the measures $\mu_L$ converge weakly to a probability measure $\mu$ on $C(\R;\C)$, see \cite[Lemma~3.15]{BS26}. This is the Gibbs measure on the line.
+
+In this paper a \emph{solution} of \eqref{eq:NLS} on $J\times\R$, where $J$ is an interval, is a continuous function on $J\times\R$ that solves \eqref{eq:NLS} in the sense of distributions in the interior of this set. For every $L$ and $\mu_L$-almost every $\vphi$ there is exactly one solution on $\R\times\R$ that is $2\pi L$-periodic in $x$ and equal to $\vphi$ at $t=0$, and the measure $\mu_L$ is invariant. This goes back to Bourgain \cite[pp.~17 and~19]{Bo94}. We give a proof that covers all real $p>1$ in Proposition~\ref{prop:flow}. If $\vphi_L$ is a random function with law $\mu_L$, then $u_L$ denotes the periodic solution with $u_L(0)=\vphi_L$.
+
+\subsection{Bourgain's question}\label{subsec:question}
+What happens with the solutions $u_L$ as $L\to\infty$? In Bourgain's survey \cite[Section~11]{Bo02} the third item in the list of problems on invariant measures begins with the words
+\begin{quote}
+``Invariant measures on the line. Thus we let the period $\to\infty$ in the preceding.''
+\end{quote}
+The example that follows is the equation $iu_t+u_{xx}-\rho u-u|u|^{p-2}=0$ with $\rho>0$ \cite[(11.21)]{Bo02}, and the text ends with
+\begin{quote}
+``For $p\ge4$ in Eq.\ 11.21, existence of a unique invariant dynamics in the limit for $L\to\infty$ may be shown.''
+\end{quote}
+Bourgain's $p$ is our $p+1$, and if $u$ solves his equation, then $e^{i\rho t}u$ solves the equation without the term $\rho u$. The condition $p\ge4$ is a misprint for $p\le4$. Indeed, the abstract of Bourgain's paper on this subject \cite{Bo00} says: ``If $p\le4$, uniqueness and continuous dependence on the initial data may be shown'', and the paper ends with the sentence ``For $p>4$, the uniqueness issue remains open'' \cite[p.~620]{Bo00}. So the question is, in our notation: for which powers $p>3$ do the periodic solutions converge to a unique invariant dynamics on the line?
+
+\subsection{Results}\label{subsec:results}
+For an interval $I$ let $\norm f_{C^0(I)}=\sup_I|f|$, and for $0<\alpha\le1$ let $\norm f_{C^\alpha(I)}$ be the sum of $\norm f_{C^0(I)}$ and of the supremum of $|f(x)-f(y)|\,|x-y|^{-\alpha}$ over $x,y\in I$ with $0<|x-y|\le1$. The norm in $C^0_tC^\alpha_x(J\times I)$ is $\sup_{t\in J}\norm{f(t)}_{C^\alpha(I)}$.
+
+\begin{thmx}\label{thm:A}
+Let $1<p\le\frac{21}4$. Let $\vphi_L$ $(L\in\dyad)$ and $\vphi$ be random continuous functions on one probability space with $\Law(\vphi_L)=\mu_L$ and $\Law(\vphi)=\mu$. Suppose that for some $C\ge1$, $\eta>0$ and all $L\in\dyad$
+\begin{equation}\label{eq:coupling}
+\PP\bigl(\norm{\vphi-\vphi_L}_{C^0([-L^\eta,L^\eta])}>L^{-\eta}\bigr)\le CL^{-\eta}.
+\end{equation}
+Then there is a random continuous function $u:\R\times\R\to\C$ such that for all $T\ge1$ and $0\le\alpha<\frac12$ there are $C',\eta'>0$, depending only on $p,\alpha,C,\eta,T$, with
+\begin{equation}\label{eq:rate}
+\PP\bigl(\norm{u-u_L}_{C^0_tC^\alpha_x([-T,T]\times[-L^{\eta'},L^{\eta'}])}>L^{-\eta'}\bigr)\le C'L^{-\eta'}\qquad(L\in\dyad).
+\end{equation}
+In particular, almost surely $u_L\to u$ in $C^0_tC^\alpha_x([-T,T]\times I)$ for all $T\ge1$, all $\alpha<\frac12$ and all compact intervals $I$. Almost surely $u$ is a solution of \eqref{eq:NLS} with $u(0)=\vphi$, and $\Law(u(t))=\mu$ for all $t\in\R$.
+\end{thmx}
+
+For $3\le p\le5$ this is \cite[Theorem~1.1]{BS26}. The main point is the range $5<p\le\frac{21}4$. The time $T$ is arbitrary. Couplings with \eqref{eq:coupling} exist for every $p>1$, see \cite[Proposition~3.12]{BS26}.
+
+The new ingredient is an estimate for \emph{one} periodic solution. Put
+\begin{equation}\label{eq:g}
+g=\frac{2(p-1)}{p+3} .
+\end{equation}
+With high probability the maximum of $|u_L|^{p-1}$ over $[-T,T]\times[-R,R]$ is at most of order $(\log R)^g$, see \cite[Proposition~4.1]{BS26}. We have $g>1$ exactly for $p>5$, and this is why the argument in \cite{BS26} stops at $p=5$. The next theorem says that the maximum over a long interval of space, \emph{averaged over a short time}, is smaller than $\log R$.
+
+\begin{thmx}\label{thm:B}
+Let $5\le p\le\frac{21}4$ and $T\ge1$. There are $C$ and $R_0$, depending only on $p$ and $T$, such that for all dyadic $R\ge R_0$ and all $L\in\dyad$ with $L\ge4R^2$ the following holds with probability at least $1-CR^{-10}$: for every interval $J\subset[0,T]$ with $|J|\le(\log R)^{-3/4}$ and every $x_0\in[-2R^2,2R^2]$
+\begin{equation}\label{eq:B}
+\int_J\ \sup_{|x-x_0|\le\exp((\log R)^{1/4})}|u_L(t,x)|^{p-1}\,dt\ \le\ (\log R)^{-3/4}\,(\log R)^{1-\frac1{1000}} .
+\end{equation}
+\end{thmx}
+
+The bound for the maximum that we quoted above gives \eqref{eq:B} only with $C(\log R)^g$ instead of $(\log R)^{1-\frac1{1000}}$, and $g\ge1$ for $p\ge5$. The next theorem says that a bound for such time averages is all that is needed for the convergence. It holds for all powers.
+
+\begin{thmx}\label{thm:C}
+Let $p>1$. Suppose that for every $T\ge1$ there are $R_T\ge1$ and functions $\theta(R)\in(0,1]$, $D(R)\in[1,R]$, $\Gamma(R)\ge0$ of the dyadic numbers $R\ge R_T$ with
+\begin{equation}\label{eq:C-param}
+\frac{\log D}{\log\log R}\to\infty,\qquad\frac{\Gamma}{\log D}\to0,\qquad\frac{1+\Gamma}{\theta\,\log R}\to0\qquad(R\to\infty),
+\end{equation}
+and numbers $C_T,c_T>0$ such that for all dyadic $R\ge R_T$ and all $L\in\dyad$ with $L\ge4R^2$, with probability at least $1-C_TR^{-c_T}$,
+\begin{equation}\label{eq:C-hyp}
+\begin{gathered}
+\int_J\ \sup_{|x-x_0|\le D}|u_L(t,x)|^{p-1}\,dt\le\Gamma\\
+\text{for all intervals }J\subset[0,T]\text{ with }|J|\le\theta\text{ and all }x_0\in[-2R^2,2R^2].
+\end{gathered}
+\end{equation}
+Then the conclusion of Theorem~\ref{thm:A} holds for this $p$, where $C'$ and $\eta'$ may depend also on the functions $\theta,D,\Gamma$ and on $C_T,c_T,R_T$.
+\end{thmx}
+
+For $5\le p\le\frac{21}4$ Theorem~\ref{thm:B} gives \eqref{eq:C-hyp} with $\theta=(\log R)^{-3/4}$, $D=\exp((\log R)^{1/4})$ and $\Gamma=(\log R)^{\frac14-\frac1{1000}}$, and these functions satisfy \eqref{eq:C-param}. So Theorems~\ref{thm:B} and~\ref{thm:C} imply Theorem~\ref{thm:A} for these $p$. For $1<p<5$ we have $g<1$, and \eqref{eq:C-hyp} follows from the bound for the maximum.
+
+The last theorem describes the limit $u$. The space $C(\R\times\R;\C)$ also carries the topology of locally uniform convergence. For $p>1$ and $\kappa\in(0,\frac14)$ let $\delta_p=\frac1{1000}\min(1,p-1)$, and let $\cX_{p,\kappa}$ be the set of all $u\in C(\R\times\R;\C)$ such that for every $T\ge1$ there are $A\ge1$ and a dyadic $R_1\ge4$ with the following two properties.
+\begin{enumerate}
+\item[(X1)] For all $t,t'\in[-T,T]$ and $x,y\in\R$ with $|x-y|\le1$ and $|t-t'|\le1$
+\begin{gather*}
+|u(t,x)|\le A\,(\log(2+|x|))^{\frac12},\qquad|u(t,x)-u(t,y)|\le A\,(\log(2+|x|))^{\frac12}\,|x-y|^{\frac12-\delta_p},\\
+|u(t,x)-u(t',x)|\le A\,(\log(2+|x|))^{\frac12}\,|t-t'|^{\frac15}.
+\end{gather*}
+\item[(X2)] For all dyadic $R\ge R_1$, all intervals $J\subset[-T,T]$ with $|J|\le(\log R)^{-3/4}$ and all $|x_0|\le2R^2$
+\[
+\int_J\ \sup_{|x-x_0|\le\exp((\log R)^{1/4})}|u(t,x)|^{p-1}\,dt\le(\log R)^{\frac14-\kappa} .
+\]
+\end{enumerate}
+
+\begin{thmx}\label{thm:D}
+\textup{(D1)} Let $p>1$ and $\kappa\in(0,\frac14)$. If $u_1,u_2\in\cX_{p,\kappa}$ are solutions of \eqref{eq:NLS} and $u_1(t_0)=u_2(t_0)$ for some $t_0\in\R$, then $u_1=u_2$.
+
+Now let $1<p\le\frac{21}4$. Put $\kappa_p=\frac1{1000}$ if $p\ge5$, $\kappa_p=\min\bigl\{\frac1{1000},\frac{5-p}{2(p+3)}\bigr\}$ if $p<5$, and $\cX=\cX_{p,\kappa_p}$.
+
+\textup{(D2)} There are a Borel set $\Sigma\subset C(\R;\C)$ with $\mu(\Sigma)=1$ and maps $S_t:\Sigma\to\Sigma$ $(t\in\R)$ with the following properties. For every $t$ the map $S_t$ is Borel, and for every $\vphi\in\Sigma$ the map $t\mapsto S_t\vphi\in C(\R;\C)$ is continuous. We have $S_0=\mathrm{id}$ and $S_{t+s}=S_t\circ S_s$ for all $s,t\in\R$, and $\mu(S_t^{-1}(E))=\mu(E)$ for all Borel sets $E\subset\Sigma$ and all $t\in\R$. For every $\vphi\in\Sigma$ the function $(t,x)\mapsto(S_t\vphi)(x)$ belongs to $\cX$ and is a solution of \eqref{eq:NLS}; by \textup{(D1)} it is the only solution in $\cX$ that is equal to $\vphi$ at $t=0$.
+
+\textup{(D3)} For every coupling as in Theorem~\ref{thm:A} the limit is almost surely $u(t)=S_t\vphi$ for all $t\in\R$.
+\end{thmx}
+
+So the limit of the periodic solutions depends only on $\vphi$ and not on the coupling, and the limit dynamics are a measure preserving flow. For $p>3$ we do not claim uniqueness in the larger class that is given by (X1) alone. For $1<p\le3$ uniqueness under bounds of this type is due to Bourgain, see Section~\ref{subsec:known}. For $p<5$ condition (X2) may be replaced by a pointwise bound, see Remark~\ref{rem:pointwise}.
+
+\subsection{What was known, and what is new}\label{subsec:known}
+Gibbs measures for nonlinear Schr\"odinger equations were first studied by Lebowitz, Rose and Speer \cite{LRS88}, for the focusing equation on the circle. Bourgain \cite{Bo94} constructed the dynamics in the periodic case.
+
+\emph{Weak solutions with invariant law.} For every power, Bourgain \cite[Theorem, part~(3), p.~606]{Bo00} considers sequences of periodic solutions with typical data and periods tending to infinity. If the data and the solutions converge weakly, then the solutions converge uniformly on bounded sets of space-time, and the limit is a solution of the equation. Cacciafesta and de Suzzoni \cite[Theorem~1]{CdS20} treat a class of Hamiltonian equations on the line that contains \eqref{eq:NLS} for $p\ge3$. They construct a random weak solution whose law at time $t$ is a Gibbs measure that does not depend on $t$, and they remark that it is possibly not unique. For the cubic equation in the plane with a Wick ordered nonlinearity see Barashkov and Laarne \cite[Theorem~1.2]{BaL22}. So weak solutions with invariant law were known also for $p>5$. As Bringmann and Staffilani point out \cite[Section~1.2]{BS26}, such methods give convergence in law of a subsequence of the periodic solutions, but not almost sure convergence.
+
+\emph{Uniqueness and strong convergence.} For $1<p\le3$ Bourgain proves uniqueness and continuous dependence on the data for solutions that satisfy bounds of the type (X1) \cite[Sections~3 and~4]{Bo00}. (The proof is written for $p=3$, and a remark at the end says that it extends to smaller powers.) For $3\le p\le5$ Theorem~\ref{thm:A} is due to Bringmann and Staffilani \cite[Theorem~1.1]{BS26}. Their new ingredient is a bound for the maximum of $|\vphi|$ on $[-R,R]$ under $\mu_L$ by a multiple of $(\log R)^{2/(p+3)}$ \cite[Theorem~1.3]{BS26}; the comparison with the Gaussian measure in \cite{Bo00} gives only $(\log R)^{1/2}$. They exclude $p<3$ ``to avoid technical difficulties related to the regularity of the function $z\mapsto|z|^{p-1}z$'', and expect that ``minor modifications'' of their arguments suffice there \cite[p.~3]{BS26}. About $p>5$ they write: ``At present, we know of neither a proof nor an obstruction beyond this threshold'' \cite[p.~4]{BS26}. For $3\le p\le5$ their theorem has a formal proof in Lean \cite{Br26}.
+
+\emph{New for $5<p\le\frac{21}4$} are, as far as we know, the almost sure convergence of the whole sequence $u_L$, with a rate and for every coupling with \eqref{eq:coupling}, the uniqueness of the limit in the class $\cX$, and the measure preserving flow. In particular $p=5$ is not a threshold for this problem. The existence of weak solutions with invariant law is not new. For $1<p<3$ Theorem~\ref{thm:A} adds to Bourgain's theorem only the rate of convergence. Theorems~\ref{thm:B} and~\ref{thm:C} are new as far as we know, and so is Theorem~\ref{thm:D} for $p>3$. For $1<p\le3$ Bourgain's uniqueness theorem does not need a condition like (X2), and we claim no novelty for Theorem~\ref{thm:D}.
+
+\emph{Other equations.} McKean and Vaninsky \cite[Section~8.6]{MV94} proved the invariance of the Gibbs measure for nonlinear wave equations on the whole line, where the finite speed of propagation makes it possible to pass from the circle to the line. (For a wave equation on a circle that is coupled to heat baths see Rey-Bellet and Thomas \cite{RBT05}.) Forlano, Killip and Vi\c san \cite[Theorems~1.1 and~1.2]{FKV24} construct measure preserving dynamics on the line for the completely integrable equations mKdV and KdV, with the method of commuting flows; see also the references there. For the focusing equation with the power $|u|^{p-1}u$, $1<p<5$, and a cut-off of the mass that is proportional to the period, the periodic Gibbs measures converge to the point mass at $u=0$, see Tolomeo and Weber \cite[Theorem~1.1(i)]{TW26}.
+
+\emph{The tools.} The comparison of two solutions by means of a localized and frequency-truncated mass is due to Bourgain \cite[Section~4]{Bo00}. Bringmann and Staffilani apply it to $u_L$ and $u_{L/2}$, and we follow them in this. Bourgain also introduced the inequality of Brascamp and Lieb \cite{BL76} into this problem. Bounds for the exponential moments of $\int_{-1}^1|\vphi|^{p+1}dx$ that are uniform in $L$ are in \cite[Proposition~3.1]{BS26}, and \cite[Remark~3.11]{BS26} derives them from the inequality of Brascamp and Lieb, applied to a measure with an additional exponential factor. Lemma~\ref{lem:moments} extends this to the local energy. The passage from $L^2$ to $C^\alpha$ and the identification of the limit in Section~\ref{subsec:proofC} follow \cite[Section~6]{BS26}. Interaction Morawetz estimates were introduced by Colliander, Keel, Staffilani, Takaoka and Tao \cite[Section~2.2]{CKSTT04} in dimension three. In dimension one they are due to Planchon and Vega \cite[Theorem~2.2 and~(2.9)]{PV09} and, independently, to Colliander, Grillakis and Tzirakis \cite[Theorem~1.2]{CGT09}. We prove and use a version that is localized to an interval and has a forcing term (Lemma~\ref{lem:morawetz}). As far as we know, the following steps have not been used for this problem before: the interaction Morawetz estimate as a bound for time averages of the maximum, the space-time weight in Proposition~\ref{prop:difference}, and the normal form for the high frequencies in the same place.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+In this subsection $\La=\log R$.
+
+(1)~\emph{Two solutions.} The difference $w=u_L-u_{L/2}$ satisfies an equation $iw_t+w_{xx}=aw+b\bar w$ with $a$ real and $|b|\le p(|u_L|^{p-1}+|u_{L/2}|^{p-1})$. One wants to show that a localized version of $\int_{|x|\le R}|w|^2$ stays small. At time $0$ it is at most a negative power of $R$, and so is the error that comes from high frequencies and from outside. The growth is at most $\exp(C\int\sup|b|\,dt)$. This has to be compared with a small power of $R=e^\La$. The pointwise bound $\sup|b|\le C\La^g$ is sufficient only for $g\le1$. But only the term $b\bar w$ produces growth, because $a$ is real. It does so only at low frequencies, because at high frequencies this term is not resonant and can be removed by a normal form. For the low frequencies we use the weight $e^{-\int\Theta\,dt}$, where $\Theta\ge2|b|$ is a function that varies in $x$ only at the large scale $D$. This weight absorbs the growth. If $\int_J\Theta\,dt\le C\Gamma$ for all intervals $J$ of length $\theta$, then the price is a factor $\exp(C(1+\Gamma)/\theta)$ per unit of time. So only time averages of $\sup|u_L|^{p-1}$ enter.
+
+(2)~\emph{One solution.} We divide the line into cells of length $\ell=\La^{-1/3}$. With high probability the following is true for all times $t\in[0,T]$ and all intervals of length $4\exp(\La^{1/4})$ with centre in $[-2R^2,2R^2]$: the energy of a frequency-truncated solution in any family of at most $\La^{3/5}$ cells in such an interval is at most $C\La$. This follows from the invariance of $\mu_L$ and from exponential moments of the local energy. Suppose that $|u_L|^{p-1}$ reaches a height of almost $\La$ in some cell. Then this cell carries an energy of order at least $\La^{1/g}$, up to a small loss in the exponent, and since the time derivative of the truncated solution is under control, it does so for a certain time. Hence during a time interval $J$ of length $\La^{-3/4}$ only few cells see such a peak. In each of these cells the interaction Morawetz estimate bounds the space-time integral of $(\partial_x|u|^2)^2+|u|^{p+3}$ in terms of mass and energy. This integral is large as long as there is a peak in the cell. So the peaks are present only during a small part of $J$, and \eqref{eq:B} follows.
+
+\subsection{What stays open}\label{subsec:open}
+We do not know whether the periodic solutions converge, and whether the limit dynamics are unique, for $p>\frac{21}4$, in particular for $p=7$. By Theorem~\ref{thm:C} it would be sufficient for the convergence to prove \eqref{eq:C-hyp} with functions $\theta,D,\Gamma$ that satisfy \eqref{eq:C-param}. We have no obstruction either. For $p>3$ we do not know whether (X1) alone implies uniqueness. The number $\frac{21}4$ is not a natural threshold; Section~\ref{sec:remarks} explains where the method loses. Ergodic properties of the flow $S_t$, which are the subject of another problem in \cite[Section~11]{Bo02}, are not studied here.
+
+\subsection{About this text}\label{subsec:about}
+The paper uses some results of the preprint \cite{BS26} on the measures $\mu_L$ and on the periodic solutions, and the inequality of Brascamp and Lieb. They are listed in Section~\ref{subsec:quoted}. Apart from standard facts everything else is proved here. Another AI agent audited the proof and found no gap. (The audit was made on a working text that contains the same proofs in a shorter form. Lemmas~\ref{lem:hoelder} and~\ref{lem:truncate} and some details in the proof of Proposition~\ref{prop:flow} were written out later.)
+
+Section~\ref{sec:prelim} contains notation and the periodic flow. In Section~\ref{sec:energy} we define an event of high probability on which the energy in cells is under control. Theorem~\ref{thm:B} is proved in Section~\ref{sec:one}, the estimate for the difference of two solutions in Section~\ref{sec:two}, Theorems~\ref{thm:C} and~\ref{thm:A} in Section~\ref{sec:conv}, and Theorem~\ref{thm:D} in Section~\ref{sec:flow}.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Notation}\label{subsec:notation}
+The letters $C$ and $c$ denote positive constants that may change from line to line. If nothing else is said, they depend only on $p$, $T$, $\delta$ and $A_0$. Here $\delta$ is a small parameter, and $A_0$ is the constant in the definition of the good event in Section~\ref{sec:energy}; it is chosen in Lemma~\ref{lem:good} and depends only on $p$, $T$ and $\delta$. The letter $R$ always denotes a dyadic number with $R\ge8$. We write
+\[
+\La=\log R,\qquad\Lx x=\log(R+|x|).
+\]
+A statement holds \emph{for large $R$} if it holds for all dyadic $R\ge R_0$, where $R_0$ depends on the same quantities as the constants. Since $R+|x+z|\le(R+|x|)(1+|z|)$ and $R+4R^2\le R^3$, we have
+\begin{equation}\label{eq:Lx}
+\Lx{x+z}\le\Lx x+\log(1+|z|)\le(1+|z|)\,\Lx x,\qquad\Lx x\le3\La\ \text{ if }|x|\le4R^2 .
+\end{equation}
+Let $f_p(z)=|z|^{p-1}z$ for $z\in\C$. As a map of the real plane, $f_p$ is $C^1$, and its derivative at $z$ has norm $p|z|^{p-1}$. So
+\begin{equation}\label{eq:fp}
+|f_p(z)-f_p(z')|\le p\,(|z|+|z'|)^{p-1}|z-z'| .
+\end{equation}
+
+\subsection{Littlewood--Paley operators}\label{subsec:LP}
+Let $\rho\in C_c^\infty(\R)$ be even with $0\le\rho\le1$, $\rho=1$ on $[-1,1]$ and $\rho=0$ outside $[-\frac98,\frac98]$. For dyadic $N$ let $P_{\le N}$ be the Fourier multiplier with symbol $\rho(\xi/N)$, and let $P_{>N}=1-P_{\le N}$, $P_1=P_{\le1}$, and $P_N=P_{\le N}-P_{\le N/2}$ for $N\ge2$. These are the operators in \cite[(2.3), (2.4)]{BS26}. We have $P_{\le N}f=k_N*f$, where $k_N(z)=Nk_1(Nz)$ and $k_1$ is a real and even Schwartz function. So for all $m,j\ge0$
+\begin{equation}\label{eq:kN}
+|\partial_z^jk_N(z)|\le C_{m,j}\,N^{1+j}(1+N|z|)^{-m},\qquad\int k_N(z)\,dz=1 .
+\end{equation}
+The operators act on all measurable functions of at most polynomial growth, and they commute with complex conjugation. On a $2\pi L$-periodic function they act as multipliers on the Fourier coefficients with $n\in\Z_L$. The supports of the symbols give
+\begin{equation}\label{eq:PN}
+P_{\le N}=P_{\le N}P_{\le N'}\quad(N'\ge2N),\qquad P_N=P_NP_{>N/4}\quad(N\ge4).
+\end{equation}
+
+\begin{lemma}\label{lem:hoelder}
+Let $0<h\le1$ and $m\ge0$. Let $f:\R\to\C$ and $H:\R\to[0,\infty)$ be measurable functions such that for all $x,z\in\R$
+\[
+|f(x)-f(x-z)|\le H(x)\,|z|^h(1+|z|)^m\qquad\text{and}\qquad H(x-z)\le H(x)(1+|z|)^m .
+\]
+Then for all dyadic $N$ and all $x$
+\begin{equation}\label{eq:high}
+|P_{>N}f(x)|\le CN^{-h}H(x),\qquad|\partial_x^jP_Nf(x)|\le CN^{j-h}H(x)\quad(N\ge4,\ j=0,1,2),
+\end{equation}
+where $C$ depends only on $m$.
+\end{lemma}
+
+\begin{proof}
+Since $\int k_N=1$, we have $P_{>N}f(x)=\int k_N(z)(f(x)-f(x-z))\,dz$. We use \eqref{eq:kN} with $m+4$ in place of $m$ and substitute $z=y/N$. This gives
+\[
+|P_{>N}f(x)|\le CH(x)\int N(1+N|z|)^{-m-4}|z|^h(1+|z|)^m\,dz\le CN^{-h}H(x)\int(1+|y|)^{-4}|y|^h\,dy .
+\]
+For $N\ge4$ we have $\partial_x^jP_Nf=\partial_x^jP_N(P_{>N/4}f)$ by \eqref{eq:PN}. The kernel of $\partial_x^jP_N$ is bounded by $CN^{1+j}(1+N|z|)^{-m-2}$. With the first estimate and the second hypothesis we get
+\[
+|\partial_x^jP_Nf(x)|\le CN^{1+j-h}\int(1+N|z|)^{-m-2}H(x-z)\,dz\le CN^{j-h}H(x)\int N(1+N|z|)^{-2}\,dz . \qedhere
+\]
+\end{proof}
+
+The next lemma says that the equation may be truncated in frequency, also for functions that are not periodic.
+
+\begin{lemma}\label{lem:truncate}
+Let $J\subset\R$ be a compact interval, let $u\in C(J\times\R;\C)$ be a solution of \eqref{eq:NLS}, and suppose that $|u(t,x)|\le C(1+|x|)$. Let $k$ be a Schwartz function on $\R$, and let $k*u$ be the convolution in $x$. Then $k*u$ is smooth in $x$. All derivatives $\partial_x^j(k*u)$ are $C^1$ in $t\in J$, with one-sided derivatives at the end points, these functions and their $t$-derivatives are continuous on $J\times\R$, and
+\begin{equation}\label{eq:truncated}
+i\partial_t(k*u)+\partial_x^2(k*u)=k*(|u|^{p-1}u)\qquad\text{on }J\times\R .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $\psi\in C_c^\infty(\R)$. We test \eqref{eq:NLS} with $\eta(t)\psi(x)$, where $\eta$ is a test function on the interior of $J$. So on the interior of $J$ the continuous function $t\mapsto\int u(t,y)\psi(y)\,dy$ has the distributional derivative
+\begin{equation}\label{eq:weakform}
+i\int u(t,y)\psi''(y)\,dy-i\int f_p(u(t,y))\psi(y)\,dy .
+\end{equation}
+Since $u$ and $f_p(u)$ grow at most polynomially, the same is true for every Schwartz function $\psi$: multiply $\psi$ by a cut-off function $\chi(\cdot/n)$ and let $n\to\infty$. The expression \eqref{eq:weakform} is continuous in $t\in J$. Hence $\int u(t,y)\psi(y)\,dy$ is $C^1$ in $t\in J$ with this derivative. The lemma follows with $\psi(y)=k^{(j)}(x-y)$; the continuity in $(t,x)$ follows by dominated convergence.
+\end{proof}
+
+\subsection{Results that are quoted}\label{subsec:quoted}
+For an interval $I$ and $\alpha,\beta\in[0,1)$ the norm in $C^\alpha_tC^\beta_x(J\times I)$ is the norm in $C^\alpha(J)$ of the function $t\mapsto u(t)$ with values in $C^\beta(I)$. We use the following facts. They hold for every $p>1$.
+\begin{enumerate}
+\item[(Q1)] \cite[Proposition~4.1]{BS26} There are $C,c>0$, depending only on $p$, such that for all $T\ge1$, $r\ge10$, $\lambda>0$ and $L\ge10$
+\[
+\PP\bigl(\norm{u_L}_{C^0([-T,T]\times[-r,r])}>C(\log(T+r)+\lambda)^{\frac2{p+3}}+C(Tr)^{-20}\lambda^{\frac12}\bigr)\le Ce^{-c\lambda}.
+\]
+\item[(Q2)] \cite[Proposition~4.2]{BS26} Let $\alpha,\beta\in[0,1)$ with $2\alpha+\beta<\frac12$. There are $C,c>0$, depending only on $p,\alpha,\beta$, such that for all $T\ge1$, $r\ge10$, $\lambda>0$ and $L\ge10$
+\[
+\PP\bigl(\norm{u_L}_{C^\alpha_tC^\beta_x([-T,T]\times[-r,r])}>C(\log(T+r)+\lambda)^{\frac12}\bigr)\le Ce^{-c\lambda}.
+\]
+\item[(Q3)] (Brascamp and Lieb \cite[Theorem~5.1]{BL76}; we quote it from \cite[Lemma~3.9]{BS26}.) Let $q$ be a positive definite quadratic form on $\R^n$, let $W:\R^n\to\R$ be even and convex, and let $\nu$ and $\gamma$ be the probability measures with densities proportional to $e^{-q-W}$ and $e^{-q}$. Then $\int|f|^r\,d\nu\le\int|f|^r\,d\gamma$ for all linear $f:\R^n\to\R$ and all $r\ge1$.
+\item[(Q4)] The measures $\mu_L$ converge weakly to $\mu$ \cite[Lemma~3.15]{BS26}, and there are couplings with \eqref{eq:coupling} \cite[Proposition~3.12]{BS26}.
+\end{enumerate}
+In (Q1) and (Q2) the function $u_L$ is the periodic solution whose data have the law $\mu_L$. The proofs in \cite[Section~4]{BS26} use that the law of the process $u_L$ is invariant under translations in time. For all $p>1$ this is part~(c) of the following proposition.
+
+\subsection{The periodic flow}\label{subsec:flow}
+
+\begin{proposition}\label{prop:flow}
+Let $p>1$ and $L\in\dyad$.
+
+\textup{(a)} For $T>0$ and $\vphi\in C(\T_L;\C)$ there is at most one solution $u\in C([-T,T]\times\T_L;\C)$ of \eqref{eq:NLS} with $u(0)=\vphi$.
+
+\textup{(b)} There are a Borel set $\cD_L\subset C(\T_L;\C)$ with $\mu_L(\cD_L)=1$ and a Borel map $\Psi_L:\cD_L\to C(\R\times\T_L;\C)$ such that for every $\vphi\in\cD_L$ the function $u=\Psi_L(\vphi)$ is a solution of \eqref{eq:NLS} with $u(0)=\vphi$. If $\Law(\vphi)=\mu_L$, then $\Law(u(t))=\mu_L$ for all $t\in\R$.
+
+\textup{(c)} Let $\Law(\vphi)=\mu_L$, $u=\Psi_L(\vphi)$ and $t_0\in\R$. Then the random functions $(t,x)\mapsto u(t_0+t,x)$ and $(t,x)\mapsto\overline{u(-t,x)}$ have the same law on $C(\R\times\T_L;\C)$ as $u$.
+\end{proposition}
+
+\begin{proof}
+In this proof the constants may depend on $p$, $L$ and $T$.
+
+(a) Choose $\chi\in C_c^\infty(\R)$ with $\sum_{k\in\Z}\chi(x+2\pi Lk)=1$, and test \eqref{eq:NLS} with $\eta(t)\chi(x)e^{-inx}$ for $n\in\Z_L$. We see that the Fourier coefficients of a solution satisfy
+\[
+i\partial_t\wh u(t,n)-n^2\,\wh u(t,n)=\wh{f_p(u)}(t,n)
+\]
+in the sense of distributions on $(-T,T)$. The right side is continuous on $[-T,T]$. So $\wh u(\cdot,n)$ is $C^1$, and Duhamel's formula holds in $L^2(\T_L)$. Let $u_1$ and $u_2$ be two solutions with the same data. By \eqref{eq:fp}
+\[
+\norm{(u_1-u_2)(t)}_{L^2}\le p\,\sup(|u_1|+|u_2|)^{p-1}\Bigl|\int_0^t\norm{(u_1-u_2)(s)}_{L^2}\,ds\Bigr| ,
+\]
+and Gronwall's inequality gives $u_1=u_2$.
+
+(b) \emph{The truncated equation.} For $M\in\N$ let $\Pi_M$ be the projection to the frequencies $n\in\Z_L$ with $|n|\le M$. Its range $\cF_M$ is a real vector space of finite dimension with the inner product $\re\int_{\T_L}v\bar w\,dx$. On $\cF_M$ we consider
+\begin{equation}\label{eq:galerkin}
+iv_t+v_{xx}=\Pi_Mf_p(v),\qquad H(v)=\int_{\T_L}\Bigl(\tfrac12|v_x|^2+\tfrac1{p+1}|v|^{p+1}\Bigr)dx .
+\end{equation}
+The gradient of $H$ is $\nabla H(v)=-v_{xx}+\Pi_Mf_p(v)$. So the equation is the ordinary differential equation $v_t=-i\nabla H(v)$. The function $H$ is $C^2$, since $z\mapsto|z|^{p+1}$ is $C^2$ for $p>1$. Hence the vector field is $C^1$. Its derivative is the product of the antisymmetric map $-i$ and a symmetric map, and so its divergence is $0$. The flow conserves $H$, since $-i\nabla H$ is orthogonal to $\nabla H$. It also conserves $\int|v|^2$, because
+\[
+\frac d{dt}\int|v|^2=2\re\int\bar vv_t=2\im\int\bar v\,\nabla H(v)=2\im\int\bigl(|v_x|^2+|v|^{p+1}\bigr)=0 .
+\]
+Therefore the solutions are bounded, and the flow exists for all times. By Liouville's theorem it preserves the Lebesgue measure $dv$ on $\cF_M$, and hence also the probability measure $\mu^{(M)}$ with density proportional to $\exp(-\frac12\int|v|^2-H(v))$.
+
+Let $\vphi$ be a random function with law $\gL$. The functions $(2\pi L)^{-1/2}e^{inx}$, $n\in\Z_L$, are orthonormal in $L^2(\T_L)$. So by \eqref{eq:gL} the law of $\Pi_M\vphi$ on $\cF_M$ has a density proportional to
+\begin{equation}\label{eq:gauss}
+\exp\Bigl(-\tfrac12\int_{\T_L}\bigl(|v|^2+|v_x|^2\bigr)dx\Bigr).
+\end{equation}
+Let $\mathsf q_M=\exp(-\frac1{p+1}\int|\Pi_M\vphi|^{p+1})$ and $\mathsf q=\exp(-\frac1{p+1}\int|\vphi|^{p+1})$, and let $Z_M$ and $Z$ be the expectations of $\mathsf q_M$ and $\mathsf q$. Then $\mu^{(M)}$ is the law of $\Pi_M\vphi$ under the probability measure $Z_M^{-1}\mathsf q_M\,d\PP$, and $\mu_L$ is the law of $\vphi$ under $Z^{-1}\mathsf q\,d\PP$. For every $x$ the random variable $(\vphi-\Pi_M\vphi)(x)$ is Gaussian, and $\EE|(\vphi-\Pi_M\vphi)(x)|^2=\frac1{\pi L}\sum_{|n|>M}\ang n^{-2}$. So $\EE\int|\vphi-\Pi_M\vphi|^{p+1}dx\to0$ as $M\to\infty$. Hence $\mathsf q_M\to\mathsf q$ in probability and $Z_M\to Z$. Note that $0<\mathsf q_M\le1$ and $\mathsf q>0$. Let $v^{(M)}$ be the solution of \eqref{eq:galerkin} with $v^{(M)}(0)=\Pi_M\vphi$.
+
+\emph{Uniform bounds.} Let $r=48$ and $\nu=\frac1{50}$, and let $[v]_*$ be the sum of the norms of $v$ in $C^\nu_tC^0_x$ and in $C^0_tC^\nu_x$ on $[-T,T]\times\T_L$. Let $v$ be the solution of \eqref{eq:galerkin} for which $v(0)$ has the law $\mu^{(M)}$. We claim that
+\begin{equation}\label{eq:unif}
+\EE\,[v]_*^r\le C\qquad\text{with $C$ independent of }M .
+\end{equation}
+For every $t$ the law of $v(t)$ is $\mu^{(M)}$. This measure has the form required in (Q3): the quadratic form is that in \eqref{eq:gauss}, and $v\mapsto\frac1{p+1}\int|v|^{p+1}$ is even and convex. Let $N$ be dyadic. The real and imaginary parts of $P_Nv(t,x)$, $\partial_x^2P_Nv(t,x)$ and $v(t,x)$ are linear functions of $v(t)$. For the Gaussian measure \eqref{eq:gauss} the second moments of these three quantities are at most $CN^{-1}$, $CN^3$ and $C$, because there are at most $CLN$ numbers $n\in\Z_L$ with $|n|\le\frac98N$ and $P_N$ removes $|n|<N/2$ if $N\ge2$. So (Q3) gives for all $t$ and $x$
+\[
+\EE|P_Nv(t,x)|^r\le CN^{-\frac r2},\qquad\EE|\partial_x^2P_Nv(t,x)|^r\le CN^{\frac{3r}2},\qquad\EE|v(t,x)|^{pr}\le C .
+\]
+The operators $\Pi_M$ (by M.~Riesz' theorem on conjugate functions) and $P_N$ are bounded on $L^r(\T_L)$, uniformly in $M$ and $N$. Hence the equation $\partial_tP_Nv=i\partial_x^2P_Nv-iP_N\Pi_Mf_p(v)$ implies
+\[
+\EE\int_{-T}^T\int_{\T_L}|\partial_tP_Nv|^r\,dx\,dt\le CN^{\frac{3r}2}.
+\]
+For $x\in\T_L$ put $m_x=\sup_{|t|\le T}|P_Nv(t,x)|$ and $d_x=(\int_{-T}^T|\partial_tP_Nv(t,x)|^rdt)^{1/r}$. For every $C^1$ function $h$ on $[-T,T]$ we have $\sup|h|^r\le\frac1{2T}\int|h|^rdt+r\int|h|^{r-1}|h'|dt$. With H\"older's inequality we get
+\[
+\EE\int_{\T_L}m_x^r\,dx\le CN^{-\frac r2}+C\bigl(N^{-\frac r2}\bigr)^{\frac{r-1}r}\bigl(N^{\frac{3r}2}\bigr)^{\frac1r}\le CN^{-\frac r2+2}.
+\]
+Let $\nu'=\nu/(1-\frac1r)$. Then $\nu'=\frac{24}{1175}<\frac1{48}$. For $t,t'\in[-T,T]$ we have
+\[
+|P_Nv(t,x)-P_Nv(t',x)|\le\min\bigl(2m_x,\ |t-t'|^{1-\frac1r}d_x\bigr)\le2\,|t-t'|^\nu\,m_x^{1-\nu'}d_x^{\nu'} .
+\]
+So for the norm $s_x$ of $P_Nv(\cdot,x)$ in $C^\nu([-T,T])$ H\"older's inequality gives
+\[
+\EE\int_{\T_L}s_x^r\,dx\le CN^{-\frac r2+2}+CN^{(-\frac r2+2)(1-\nu')+\frac{3r}2\nu'}\le CN^{-\frac r2+4},
+\]
+because the last exponent is $-\frac r2+2+(2r-2)\nu'$ and $(2r-2)\nu'=94\,\nu'<2$. We have $P_N=P_{\le4N}P_N$, and the periodic kernel of $P_{\le4N}$ has norm at most $CN^{1/r}$ in $L^{r/(r-1)}(\T_L)$. We apply this to the differences $P_Nv(t)-P_Nv(t')$ and get
+\[
+\EE\,\norm{P_Nv}_{C^\nu_tC^0_x}^r\le CN\,\EE\int_{\T_L}s_x^r\,dx\le CN^{-\frac r2+5}=CN^{-19}\le CN^{-\frac r3}.
+\]
+Moreover $\norm{P_Nv}_{C^0_tC^\nu_x}\le CN^\nu\norm{P_Nv}_{C^0_tC^0_x}$. So the $L^r$-norm of the random variable $[P_Nv]_*$ is at most $CN^{-\frac13+\nu}$. The sum over all dyadic $N$ is finite, and \eqref{eq:unif} follows.
+
+Now let $\Law(\vphi)=\gL$ again. For $\eps,B>0$ we have by \eqref{eq:unif} and $Z_M\le1$
+\[
+\PP([v^{(M)}]_*>B)\le\PP(\mathsf q_M<\eps)+\eps^{-1}\,\EE\bigl(\mathsf q_M1_{\{[v^{(M)}]_*>B\}}\bigr)\le\PP(\mathsf q_M<\eps)+C\eps^{-1}B^{-r}.
+\]
+We let first $M\to\infty$, then $B\to\infty$ and then $\eps\to0$. Since $\mathsf q>0$, we get
+\begin{equation}\label{eq:tight}
+\lim_{B\to\infty}\limsup_{M\to\infty}\PP\bigl([v^{(M)}]_*>B\bigr)=0 .
+\end{equation}
+
+\emph{Convergence.} Let $M<M'$, $v=v^{(M)}$ and $v'=v^{(M')}$, and suppose that $[v]_*,[v']_*\le B$. Then
+\[
+i(v-v')_t+(v-v')_{xx}=\Pi_{M'}\bigl(f_p(v)-f_p(v')\bigr)-(\Pi_{M'}-\Pi_M)f_p(v).
+\]
+By \eqref{eq:fp} the norm of $f_p(v(t))$ in $C^\nu(\T_L)$ is at most $C_B$. Since $C^\nu(\T_L)$ is contained in the Sobolev space $H^{\nu/2}(\T_L)$, we get $\norm{(1-\Pi_M)f_p(v(t))}_{L^2}\le C_BM^{-\nu/2}$. Duhamel's formula, \eqref{eq:fp} and Gronwall's inequality give
+\[
+\sup_{|t|\le T}\norm{(v-v')(t)}_{L^2}\le e^{C_BT}\bigl(\norm{(1-\Pi_M)\vphi}_{L^2}+C_BTM^{-\nu/2}\bigr).
+\]
+A function that is bounded in $C^\nu(\T_L)$ and small in $L^2(\T_L)$ is small in $C^0(\T_L)$. Together with \eqref{eq:tight} this shows that $v^{(M)}$ is a Cauchy sequence in probability in $C([-T,T]\times\T_L;\C)$, for every $T\in\N$. So there is a sequence $M_j\to\infty$ such that $v^{(M_j)}$ converges almost surely in all these spaces to some $u\in C(\R\times\T_L;\C)$. Then $u(0)=\vphi$. For $T\in\N$ the set $\{f_p(u(t)):|t|\le T\}$ is compact in $L^2(\T_L)$, and so $\Pi_{M_j}f_p(v^{(M_j)})\to f_p(u)$ in $C([-T,T];L^2(\T_L))$. Hence $u$ is a solution of \eqref{eq:NLS}.
+
+\emph{The map $\Psi_L$.} We take $C(\T_L;\C)$ with the measure $\gL$ as the probability space. Then every $v^{(M)}$ is a continuous function of $\vphi$. Let $\cD_L$ be the set of all $\vphi$ for which $v^{(M_j)}$ converges in $C([-T,T]\times\T_L;\C)$ for all $T\in\N$ and the limit $u$ is a solution with $u(0)=\vphi$, and put $\Psi_L(\vphi)=u$. The set of all solutions is closed in $C(\R\times\T_L;\C)$. So $\cD_L$ and $\Psi_L$ are Borel. We have shown that $\gL(\cD_L)=1$, and so $\mu_L(\cD_L)=1$.
+
+\emph{Invariance.} Let $F:C(\T_L;\C)\to\R$ be bounded and continuous, and let $t\in\R$. The invariance of $\mu^{(M)}$ means that
+\[
+\EE\bigl[\mathsf q_MF(v^{(M)}(t))\bigr]=\EE\bigl[\mathsf q_MF(\Pi_M\vphi)\bigr].
+\]
+Let $M=M_j\to\infty$. Then $v^{(M)}(t)\to u(t)$ and $\Pi_M\vphi=v^{(M)}(0)\to\vphi$ in $C(\T_L;\C)$ almost surely, and $\mathsf q_M\to\mathsf q$ in probability. By dominated convergence $\EE[\mathsf qF(u(t))]=\EE[\mathsf qF(\vphi)]$. So the law of $\Psi_L(\vphi)(t)$ is $\mu_L$ if the law of $\vphi$ is $\mu_L$.
+
+(c) By (b) the law of $u(t_0)$ is $\mu_L$. So almost surely $u(t_0)\in\cD_L$, and $u(t_0+\cdot)=\Psi_L(u(t_0))$ by (a). The law of $\Psi_L(u(t_0))$ is that of $\Psi_L(\vphi)=u$. The function $\overline{u(-t,x)}$ is a solution with the data $\bar\vphi$, and the law of $\bar\vphi$ is $\mu_L$ as well. So it is almost surely equal to $\Psi_L(\bar\vphi)$, and its law is that of $u$.
+\end{proof}
+
+\section{The energy in short intervals}\label{sec:energy}
+
+In this section we define an event of high probability. On this event the solution satisfies growth and H\"older bounds, and at all times the energy in any family of not too many short intervals is at most a multiple of $\La$.
+
+\subsection{Exponential moments}\label{subsec:moments}
+We write $\EE_\nu$ for the expectation with respect to a probability measure $\nu$, and $|E|$ for the Lebesgue measure of a set $E$.
+
+\begin{lemma}\label{lem:moments}
+Let $p>1$. There are $\beta_0\in(0,1)$ and $C_1$, depending only on $p$, such that for all $L\in\dyad$, all dyadic $K$ and all measurable functions $\chi:\T_L\to[0,1]$
+\begin{gather*}
+\EE_{\mu_L}\exp(\beta_0Q)\le\exp\bigl(C_1K\,|\{\chi\ne0\}|\bigr),\\
+Q(\vphi)=\int_{\T_L}\chi\,\bigl(|\partial_xP_{\le K}\vphi|^2+K^2|P_{>K}\vphi|^2+|\vphi|^{p+1}\bigr)\,dx .
+\end{gather*}
+\end{lemma}
+
+\begin{proof}
+Let $\beta_0=\min\{\frac18,\frac1{2(p+1)}\}$. Let $\Pi_M$, $\cF_M$ and $\mu^{(M)}$ be as in the proof of Proposition~\ref{prop:flow}, and let
+\[
+q(\vphi)=\int_{\T_L}\bigl(|\vphi|^2+|\vphi_x|^2\bigr)dx .
+\]
+By \eqref{eq:gauss} the law of $\Pi_M\vphi$, where $\Law(\vphi)=\gL$, has a density on $\cF_M$ proportional to $e^{-q/2}$, and $\mu^{(M)}$ has a density proportional to $\exp(-\frac12q-\frac1{p+1}\int|\vphi|^{p+1})$.
+
+\emph{A family of measures.} For $0\le s\le\beta_0$ let $\nu_s$ be the probability measure on $\cF_M$ with $d\nu_s\propto e^{sQ}d\mu^{(M)}$. It has a density proportional to $e^{-\frac14q-W_s}$ with
+\[
+W_s(\vphi)=\Bigl[\tfrac14q(\vphi)-s\int_{\T_L}\chi\bigl(|\partial_xP_{\le K}\vphi|^2+K^2|P_{>K}\vphi|^2\bigr)dx\Bigr]+\int_{\T_L}\Bigl(\frac1{p+1}-s\chi\Bigr)|\vphi|^{p+1}dx .
+\]
+The bracket is a quadratic form. We show that it is not negative. Let $m=\rho(\xi/K)\in[0,1]$ be the symbol of $P_{\le K}$. If $|\xi|\le K$, then $m=1$ and $\xi^2m^2+K^2(1-m)^2=\xi^2$. If $|\xi|>K$, then $\xi^2m^2+K^2(1-m)^2\le\xi^2(m^2+(1-m)^2)\le\xi^2$. Since $0\le\chi\le1$, we get by Plancherel's theorem
+\[
+\int_{\T_L}\chi\bigl(|\partial_xP_{\le K}\vphi|^2+K^2|P_{>K}\vphi|^2\bigr)dx\le\int_{\T_L}|\vphi_x|^2dx .
+\]
+So the bracket is at least $(\frac14-s)\int|\vphi_x|^2dx\ge0$. Hence it is a convex and even function of $\vphi$. The second term of $W_s$ is convex and even as well, because $s\chi\le\frac1{p+1}$. So (Q3) applies to $\nu_s$: for every real linear function $f$ on $\cF_M$ and every $r\ge1$ we have $\EE_{\nu_s}|f|^r\le\EE_\gamma|f|^r$, where $\gamma$ has a density proportional to $e^{-q/4}$. This is the law of $\sqrt2\,\Pi_M\vphi$ with $\Law(\vphi)=\gL$.
+
+\emph{The expectation of $Q$.} We apply this to the real and imaginary parts of $\partial_xP_{\le K}\vphi(x)$, $P_{>K}\vphi(x)$ and $\vphi(x)$. For the Gaussian measure $\gamma$ we have, uniformly in $x$, $L$, $M$ and $K$,
+\begin{gather*}
+\EE_\gamma|\partial_xP_{\le K}\vphi(x)|^2\le\frac CL\,\#\{n\in\Z_L:|n|\le\tfrac98K\}\le CK,\\
+K^2\,\EE_\gamma|P_{>K}\vphi(x)|^2\le\frac{CK^2}L\sum_{n\in\Z_L,\,|n|>K}\frac1{n^2}\le CK,\qquad\EE_\gamma|\vphi(x)|^{p+1}\le C .
+\end{gather*}
+Therefore $\EE_{\nu_s}Q\le CK|\{\chi\ne0\}|$ for $0\le s\le\beta_0$, and
+\[
+\log\EE_{\mu^{(M)}}e^{\beta_0Q}=\int_0^{\beta_0}\frac d{ds}\log\EE_{\mu^{(M)}}e^{sQ}\,ds=\int_0^{\beta_0}\EE_{\nu_s}Q\,ds\le CK|\{\chi\ne0\}| .
+\]
+(The differentiation is allowed, since $W_s\ge0$ and so all densities in question are at most $e^{-q/4}$, up to a constant factor.)
+
+\emph{The limit $M\to\infty$.} Let $\Law(\vphi)=\gL$. In the proof of Proposition~\ref{prop:flow} we saw that $\Pi_M\vphi\to\vphi$ in $L^{p+1}(\T_L)$ in probability, and hence also in $L^2(\T_L)$. So there is a sequence of numbers $M$ along which the convergence is almost sure. For $M\ge2K$ we have $P_{\le K}\Pi_M=P_{\le K}$. Hence along this sequence $Q(\Pi_M\vphi)\to Q(\vphi)$ almost surely. Moreover
+\[
+\EE_{\mu^{(M)}}e^{\beta_0Q}=\frac{\EE\exp\bigl(\beta_0Q(\Pi_M\vphi)-\frac1{p+1}\int|\Pi_M\vphi|^{p+1}\bigr)}{\EE\exp\bigl(-\frac1{p+1}\int|\Pi_M\vphi|^{p+1}\bigr)} .
+\]
+In the numerator we use Fatou's lemma, and in the denominator dominated convergence. This gives $\EE_{\mu_L}e^{\beta_0Q}\le\exp(CK|\{\chi\ne0\}|)$.
+\end{proof}
+
+\subsection{The good event}\label{subsec:good}
+In the rest of this section we fix $p>1$, $T\ge1$ and $0<\delta\le\frac1{1000}$. For large $R$ let
+\begin{equation}\label{eq:param}
+\begin{gathered}
+\theta=\La^{-\frac34},\qquad\ell=\La^{-\frac13},\qquad K\in\dyad\cap\bigl(\tfrac12\La^{\frac7{10}},\La^{\frac7{10}}\bigr],\\
+n_*=\lfloor\La^{\frac35}\rfloor,\qquad D=\exp(\La^{\frac14}).
+\end{gathered}
+\end{equation}
+A \emph{cell} is an interval $c=[k\ell,(k+1)\ell)$ with $k\in\Z$. For such a cell let
+\[
+c^*=[(k-1)\ell,(k+2)\ell),\qquad c^{**}=[(k-2)\ell,(k+3)\ell).
+\]
+Let $L\in\dyad$ with $L\ge4R^2$, and let $u$ be a $2\pi L$-periodic solution on $\R\times\R$ such that $u(0)$ has the law $\mu_L$. We have $[-4R^2,4R^2]\subset(-\pi L,\pi L)$, so this interval is contained in one period. For a cell $c$ let
+\begin{equation}\label{eq:Yc}
+Y_c(t)=\int_{c^{**}}\bigl(|\partial_xP_{\le K}u|^2+K^2|P_{>K}u|^2+|u|^{p+1}\bigr)(t,x)\,dx .
+\end{equation}
+Let $\cG_R(u)$ be the event that the following three statements are true.
+\begin{enumerate}
+\item[(G1)] $|u(t,x)|\le A_0\Lx x^{\frac2{p+3}}$ for all $(t,x)\in[0,T]\times\R$.
+\item[(G2)] For all $t,t'\in[0,T]$ and $x,y\in\R$ with $|x-y|\le1$ and $|t-t'|\le1$
+\[
+|u(t,x)-u(t,y)|\le A_0\Lx x^{\frac12}|x-y|^{\frac12-\delta},\qquad|u(t,x)-u(t',x)|\le A_0\Lx x^{\frac12}|t-t'|^{\frac15}.
+\]
+\item[(G3)] For all $t\in[0,T]$, all $x_0\in[-2R^2,2R^2]$ and every set $\cC$ of at most $n_*$ cells contained in $[x_0-2D,x_0+2D]$
+\[
+\sum_{c\in\cC}Y_c(t)\le A_0\La .
+\]
+\end{enumerate}
+Each of these conditions defines a closed subset of $C([0,T]\times\T_L;\C)$, and so do the conditions \eqref{eq:B} and \eqref{eq:C-hyp}. So all these events are measurable.
+
+Suppose that (G1) and (G2) hold. By \eqref{eq:Lx} and since $\frac2{p+3}<\frac12$, the function $f=u(t)$ satisfies the hypotheses of Lemma~\ref{lem:hoelder} with $h=\frac12-\delta$, $m=1$ and $H(x)=2A_0\Lx x^{1/2}$; for $|z|\le1$ we use (G2) and for $|z|>1$ we use (G1). Hence for all $t\in[0,T]$ and $x\in\R$
+\begin{equation}\label{eq:Phigh}
+\begin{gathered}
+|P_{>N}u(t,x)|\le CN^{-\frac12+\delta}\Lx x^{\frac12}\qquad(N\text{ dyadic}),\\
+|\partial_x^jP_Nu(t,x)|\le CN^{j-\frac12+\delta}\Lx x^{\frac12}\qquad(N\ge4\text{ dyadic},\ j=0,1,2).
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:good}
+Let $p>1$, $T\ge1$ and $0<\delta\le\frac1{1000}$. If $A_0=A_0(p,T,\delta)$ is large enough, then $\PP(\cG_R(u))\ge1-CR^{-10}$ for all large $R$, all $L\in\dyad$ with $L\ge4R^2$ and all $u$ as above.
+\end{lemma}
+
+\begin{proof}
+\emph{\textup{(G1)} and \textup{(G2)}.} For $k\ge0$ let $r_k=2^kR$ and $\lambda_k=C_2\log r_k$. We apply (Q1), and we apply (Q2) with $(\alpha,\beta)=(\frac15,0)$ and with $(\alpha,\beta)=(0,\frac12-\delta)$, on $[-T,T]\times[-r_k,r_k]$ with $\lambda=\lambda_k$. If $C_2$ is large enough, then the exceptional events have probability at most $Cr_k^{-11}$. The sum over all $k\ge0$ is at most $CR^{-10}$. For large $R$ we have $T+r_k\le r_k^2$. So outside of these events, for all $k\ge0$,
+\begin{gather*}
+\norm u_{C^0([0,T]\times[-r_k,r_k])}\le C(\log r_k)^{\frac2{p+3}},\\
+\norm u_{C^{1/5}_tC^0_x([0,T]\times[-r_k,r_k])}+\norm u_{C^0_tC^{1/2-\delta}_x([0,T]\times[-r_k,r_k])}\le C(\log r_k)^{\frac12},
+\end{gather*}
+where $C$ depends also on $C_2$. Let $x\in\R$. If $|x|\le R$, let $k=0$; otherwise let $k\ge1$ be the number with $r_{k-1}<|x|\le r_k$. In both cases $\log r_k\le2\Lx x$. This gives (G1) and the second inequality in (G2). If $|x-y|\le1$, then the interval $[-r_{k+1},r_{k+1}]$ contains $x$ and $y$, and $\log r_{k+1}\le2\log r_k\le4\Lx x$. This gives the first inequality in (G2).
+
+\emph{\textup{(G3)} for one time and one set of cells.} Fix $t\in[0,T]$ and a set $\cC$ as in (G3). Let $\chi$ be the indicator function of $\bigcup_{c\in\cC}c^{**}$. For large $R$ this set is contained in $[-3R^2,3R^2]$, and its measure is at most $5\ell n_*$. Every point belongs to at most five of the intervals $c^{**}$. So $\sum_{c\in\cC}Y_c(t)\le5\,Q(u(t))$ with $Q$ as in Lemma~\ref{lem:moments}. By Proposition~\ref{prop:flow}(a) and~(b) the law of $u(t)$ is $\mu_L$. Hence Lemma~\ref{lem:moments} and Markov's inequality give
+\[
+\PP\Bigl(\sum_{c\in\cC}Y_c(t)>\tfrac12A_0\La\Bigr)\le\exp\Bigl(5C_1K\ell n_*-\frac{\beta_0A_0}{10}\La\Bigr)\le\exp\Bigl(\La-\frac{\beta_0A_0}{10}\La\Bigr)
+\]
+for large $R$, because $K\ell n_*\le\La^{\frac7{10}-\frac13+\frac35}=\La^{\frac{29}{30}}$.
+
+\emph{Union bound.} Every window $[x_0-2D,x_0+2D]$ with $|x_0|\le2R^2$ is contained in one of the windows $[jD-3D,jD+3D]$ with $j\in\Z$ and $|jD|\le2R^2+D$. For large $R$ there are at most $7R^2$ of these. Each of them contains at most $6D/\ell$ cells. So the number of sets of at most $n_*$ cells in such a window is at most
+\[
+\Bigl(\frac{6D}\ell+1\Bigr)^{n_*}\le\exp\bigl(2\La^{\frac14}\cdot\La^{\frac35}\bigr)=\exp\bigl(2\La^{\frac{17}{20}}\bigr)\le R .
+\]
+We take the union over all these sets and over the at most $TR^{200}+1$ times $t\in[0,T]\cap R^{-200}\Z$. The probability that $\sum_{c\in\cC}Y_c(t)>\frac12A_0\La$ for one of these times and one of these sets is at most
+\[
+7R^2\cdot R\cdot(TR^{200}+1)\cdot R^{1-\beta_0A_0/10}\le R^{-20},
+\]
+if $A_0$ is large enough and $R$ is large.
+
+\emph{All times.} Suppose that (G1) and (G2) hold and that (G3) holds with $\frac12A_0$ in place of $A_0$ at the times in $R^{-200}\Z$. Let $t\in[0,T]$, and choose $t'\in[0,T]\cap R^{-200}\Z$ with $|t-t'|\le R^{-200}$. By (G2) we have $|u(t,x)-u(t',x)|\le A_0\Lx x^{1/2}R^{-40}$ for all $x$. By (G1), \eqref{eq:kN} and \eqref{eq:Lx} the functions $\partial_xP_{\le K}u$, $KP_{>K}u$ and $u$ are bounded on $[-3R^2,3R^2]$ by $CK\La$, and between the times $t$ and $t'$ they change there by at most $CK\La R^{-40}$. So $|Y_c(t)-Y_c(t')|\le R^{-30}$ for every cell $c$ with $c^{**}\subset[-3R^2,3R^2]$, if $R$ is large. Hence the sum in (G3) changes by at most $1$, and (G3) holds at the time $t$.
+\end{proof}
+
+\section{One solution: proof of Theorem~\ref{thm:B}}\label{sec:one}
+
+In this section $5\le p\le\frac{21}4$. We use the parameters \eqref{eq:param}, and $u$ is a solution as in Section~\ref{subsec:good} for which the event $\cG_R(u)$ occurs. Let $g$ be as in \eqref{eq:g}, and put
+\begin{equation}\label{eq:param2}
+v=P_{\le K}u,\qquad V=\La^{1-\frac2{1000}},\qquad a_1=\frac{998}{1000\,(p-1)},\qquad A_1=V^{\frac1{p-1}}=\La^{a_1}.
+\end{equation}
+A \emph{peak} is a place where $|v|\ge A_1$, that is, $|v|^{p-1}\ge V$.
+
+\subsection{The truncated equation}\label{subsec:trunc}
+We write $\Oinf$ for a quantity that is at most $C_m\La^{-m}$ for every $m$. The following remark on tails will be used several times. Let $k$ be a kernel with $|k(z)|\le C_mK^2(1+K|z|)^{-m}$ for all $m$, let $f$ be a function with $|f(y)|\le C\Lx y^C$, and let $|x|\le3R^2$. Then
+\begin{equation}\label{eq:tails}
+\int_{|x-y|\ge\ell}|k(x-y)|\,|f(y)|\,dy=\Oinf .
+\end{equation}
+Indeed, $\Lx y\le3\,(1+|x-y|)\,\La$ by \eqref{eq:Lx}. Hence the integral is at most
+\[
+C\La^CK^2\int_{|z|\ge\ell}(1+K|z|)^{-m}(1+|z|)^C\,dz\le C\La^CK\int_{|y|\ge K\ell}(1+|y|)^{-m+C}\,dy\le C\La^CK\,(K\ell)^{-m+C+1},
+\]
+and $K\ell\ge\frac12\La^{\frac7{10}-\frac13}=\frac12\La^{\frac{11}{30}}$, while $m$ is arbitrary. By \eqref{eq:kN}, (G1) and \eqref{eq:Lx} we have $|v(t,x)|\le C\Lx x^{2/(p+3)}$ and $|v_x(t,x)|\le CK\Lx x\le C\Lx x^2$ for all $t\in[0,T]$ and $x\in\R$, since $K\le\La\le\Lx x$. So \eqref{eq:tails} applies to $u$, $v$, $v_x$ and to products of powers of these functions, and to the kernels $k_K(z)$, $\partial_zk_K(z)$ and $zk_K(z)$.
+
+\begin{lemma}\label{lem:truncated}
+The function $v$ is a trigonometric polynomial in $x$ whose coefficients are $C^1$ in $t$, and
+\[
+iv_t+v_{xx}=|v|^{p-1}v+F,\qquad F=P_{\le K}(|u|^{p-1}u)-|v|^{p-1}v .
+\]
+Let $b_1=\frac12+\frac7{10}\bigl(\frac32+\delta\bigr)$. For $t\in[0,T]$ and all cells $c$ with $c^{**}\subset[-3R^2,3R^2]$ we have
+\begin{enumerate}
+\item[(a)] $\displaystyle\int_{c^*}\bigl(|v_x|^2+|v|^{p+1}\bigr)dx\le C\,Y_c+\Oinf$;
+\item[(b)] $\norm F_{L^2(c^*)}\le C\La^gK^{-1}Y_c^{\frac12}+\Oinf$.
+\end{enumerate}
+On $[0,T]\times[-3R^2,3R^2]$ we have
+\begin{enumerate}
+\item[(c)] $|v_t|\le B_1:=C_2\La^{b_1}$ with a constant $C_2\ge1$;
+\item[(d)] $|u-v|\le C\La^{\frac12}K^{-\frac12+\delta}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The first statement follows from Lemma~\ref{lem:truncate} with $k=k_K$, since $u$ is periodic.
+
+(a) By H\"older's inequality and $\norm{k_K}_{L^1}\le C$ we have $|v|^{p+1}\le C\,|k_K|*|u|^{p+1}$. We integrate over $c^*$. The part with $|x-y|\ge\ell$ is $\Oinf$ by \eqref{eq:tails}. In the other part $y\in c^{**}$, and it is at most $C\int_{c^{**}}|u|^{p+1}dy\le CY_c$. The integral of $|v_x|^2$ over $c^*$ is at most $Y_c$ by definition.
+
+(b) We write
+\[
+F=P_{\le K}\bigl(|u|^{p-1}u-|v|^{p-1}v\bigr)-P_{>K}\bigl(|v|^{p-1}v\bigr).
+\]
+By (G1) we have $|u|^{p-1}+|v|^{p-1}\le C\Lx x^g$, and $u-v=P_{>K}u$. So \eqref{eq:fp} gives $\bigl||u|^{p-1}u-|v|^{p-1}v\bigr|\le C\La^g|P_{>K}u|$ on $c^{**}$. With \eqref{eq:tails} the norm of the first term in $L^2(c^*)$ is at most
+\[
+C\La^g\norm{P_{>K}u}_{L^2(c^{**})}+\Oinf\le C\La^gK^{-1}Y_c^{\frac12}+\Oinf .
+\]
+For the second term let $f=|v|^{p-1}v$. Then $|f_x|\le p|v|^{p-1}|v_x|$ and
+\[
+P_{>K}f(x)=\int k_K(z)\bigl(f(x)-f(x-z)\bigr)dz .
+\]
+The part $|z|\ge\ell$ is $\Oinf$. For $|z|\le\ell$ we have $f(x)-f(x-z)=z\int_0^1f_x(x-sz)\,ds$, and $x-sz\in c^{**}$ if $x\in c^*$. So Minkowski's inequality gives
+\[
+\norm{P_{>K}f}_{L^2(c^*)}\le\int_{|z|\le\ell}|z|\,|k_K(z)|\,dz\ \norm{f_x}_{L^2(c^{**})}+\Oinf\le CK^{-1}\La^g\norm{v_x}_{L^2(c^{**})}+\Oinf ,
+\]
+and $\norm{v_x}_{L^2(c^{**})}\le Y_c^{1/2}$.
+
+(c) We have $v_t=iv_{xx}-iP_{\le K}(|u|^{p-1}u)$. By (G1) the last term is at most $C\La^{\frac{2p}{p+3}}$, and $\frac{2p}{p+3}<1.3<1.55\le b_1$. Moreover $v_{xx}=\partial_x^2P_{\le2}u+\sum\partial_x^2P_Nu$, where the sum is over the dyadic $N$ with $4\le N\le K$. The first term is at most $C\La^{1/2}$. By \eqref{eq:Phigh} the sum is at most $C\La^{\frac12}\sum_{N\le K}N^{\frac32+\delta}\le C\La^{\frac12}K^{\frac32+\delta}\le C\La^{b_1}$.
+
+(d) This is \eqref{eq:Phigh} with $N=K$.
+\end{proof}
+
+\subsection{A localized interaction Morawetz estimate}\label{subsec:morawetz}
+
+\begin{lemma}\label{lem:morawetz}
+Let $p>1$, $\ell>0$, let $c$ be an interval of length $\ell$, and let $c^*$ be the interval of length $3\ell$ with the same centre. Let $v$ and $F$ be functions on $[t_1,t_2]\times c^*$ with
+\[
+iv_t+v_{xx}=|v|^{p-1}v+F .
+\]
+Suppose that $v$ is smooth in $x$, that $v$ and all its $x$-derivatives are $C^1$ in $t$ with continuous derivatives, and that $F$ and $F_x$ are continuous. Let
+\[
+M=\int_{c^*}|v|^2dx,\qquad E=\int_{c^*}\bigl(|v_x|^2+|v|^{p+1}\bigr)dx .
+\]
+Then, with a constant $C$ that depends only on $p$,
+\begin{multline*}
+\int_{t_1}^{t_2}\int_c\bigl((\partial_x|v|^2)^2+|v|^{p+3}\bigr)dx\,dt\le C\sum_{i=1,2}\bigl(M^{\frac32}E^{\frac12}\bigr)(t_i)\\
++C\int_{t_1}^{t_2}\Bigl(\frac{ME}\ell+\frac{M^2}{\ell^3}+\Bigl(ME^{\frac12}+\frac{M^{\frac32}}\ell\Bigr)\norm F_{L^2(c^*)}\Bigr)dt .
+\end{multline*}
+\end{lemma}
+
+\begin{proof}
+Let $\vr=|v|^2$, $j=\im(\bar vv_x)$ and $c_p=\frac{2(p-1)}{p+1}$.
+
+\emph{Local conservation laws.} We have $v_t=iv_{xx}-i|v|^{p-1}v-iF$. So
+\begin{equation}\label{eq:rho-t}
+\vr_t=2\re(\bar vv_t)=-2\im(\bar vv_{xx})+2\im(\bar vF)=-2j_x+2\im(\bar vF).
+\end{equation}
+Next, $j_t=\im(\bar v_tv_x+\bar vv_{xt})=\partial_x\im(\bar vv_t)-2\im(\bar v_xv_t)$, and
+\begin{gather*}
+\im(\bar vv_t)=\re(\bar vv_{xx})-|v|^{p+1}-\re(\bar vF)=\tfrac12\vr_{xx}-|v_x|^2-|v|^{p+1}-\re(\bar vF),\\
+\im(\bar v_xv_t)=\tfrac12\partial_x|v_x|^2-\tfrac1{p+1}\partial_x|v|^{p+1}-\re(\bar v_xF).
+\end{gather*}
+Hence
+\begin{equation}\label{eq:j-t}
+\begin{gathered}
+j_t=-\partial_x\cT+G,\qquad\cT=2|v_x|^2-\tfrac12\vr_{xx}+\tfrac{p-1}{p+1}|v|^{p+1},\\
+G=2\re(\bar v_xF)-\partial_x\re(\bar vF).
+\end{gathered}
+\end{equation}
+
+\emph{The functional.} Let $\zeta\in C_c^\infty(\R)$ have its support in the interior of $c^*$, with $0\le\zeta\le1$, $\zeta=1$ on $c$ and $|\zeta'|\le C\ell^{-1}$, $|\zeta''|\le C\ell^{-2}$. Let
+\[
+\cM(t)=\iint\sgn(y-x)\,\zeta(x)\vr(t,x)\,\zeta(y)j(t,y)\,dx\,dy .
+\]
+We insert \eqref{eq:rho-t} and \eqref{eq:j-t} and integrate by parts, in $x$ in the term with $-2j_x$ and in $y$ in the term with $-\partial_y\cT$. Since $\partial_y\sgn(y-x)=2\delta(x-y)=-\partial_x\sgn(y-x)$, this gives
+\begin{equation}\label{eq:dM}
+\begin{aligned}
+\frac d{dt}\cM={}&\int\zeta^2\bigl(2\vr\cT-4j^2\bigr)dx+2\iint\sgn(y-x)\,\zeta'(x)j(x)\,\zeta(y)j(y)\,dx\,dy\\
+&+\iint\sgn(y-x)\,\zeta(x)\vr(x)\,\zeta'(y)\cT(y)\,dx\,dy+\cN,
+\end{aligned}
+\end{equation}
+where
+\begin{multline*}
+\cN=2\iint\sgn(y-x)\,\zeta(x)\im(\bar vF)(x)\,\zeta(y)j(y)\,dx\,dy\\
++\iint\sgn(y-x)\,\zeta(x)\vr(x)\,\zeta(y)G(y)\,dx\,dy .
+\end{multline*}
+
+\emph{The main term.} Since $|\bar vv_x|^2=(\re\bar vv_x)^2+(\im\bar vv_x)^2$, we have $4\vr|v_x|^2=\vr_x^2+4j^2$. Hence $2\vr\cT-4j^2=\vr_x^2-\vr\vr_{xx}+c_p|v|^{p+3}$. We integrate by parts in the second term and get
+\begin{equation}\label{eq:main}
+\int\zeta^2\bigl(2\vr\cT-4j^2\bigr)dx=\int\zeta^2\bigl(2\vr_x^2+c_p|v|^{p+3}\bigr)dx-\frac12\int(\zeta^2)''\vr^2dx .
+\end{equation}
+
+\emph{Auxiliary bounds.} By the Cauchy--Schwarz inequality
+\begin{equation}\label{eq:aux1}
+\int_{c^*}|j|\,dx\le M^{\frac12}E^{\frac12},\qquad\int_{c^*}|\vr_x|\,dx\le2M^{\frac12}E^{\frac12},\qquad\sup_{c^*}\vr\le\frac M{3\ell}+2M^{\frac12}E^{\frac12},
+\end{equation}
+where the last bound holds because $\vr\le\frac M{3\ell}$ at some point of $c^*$. Therefore
+\begin{equation}\label{eq:aux2}
+\ell^{-2}\int_{c^*}\vr^2dx\le\ell^{-2}M\sup_{c^*}\vr\le C\bigl(\ell^{-3}M^2+\ell^{-2}M^{\frac32}E^{\frac12}\bigr)\le C\bigl(\ell^{-3}M^2+\ell^{-1}ME\bigr),
+\end{equation}
+since $\ell^{-2}M^{\frac32}E^{\frac12}$ is the geometric mean of $\ell^{-3}M^2$ and $\ell^{-1}ME$.
+
+\emph{Error terms.} We write $\norm F=\norm F_{L^2(c^*)}$. The last term in \eqref{eq:main} is bounded by \eqref{eq:aux2}. The second term on the right side of \eqref{eq:dM} is at most $C\ell^{-1}ME$ by \eqref{eq:aux1}. In the third term the part of $\cT$ without $\vr_{yy}$ contributes at most $M\cdot C\ell^{-1}E$. For the other part we integrate by parts:
+\[
+-\frac12\int\sgn(y-x)\,\zeta'(y)\vr_{yy}(y)\,dy=\zeta'(x)\vr_x(x)+\frac12\int\sgn(y-x)\,\zeta''(y)\vr_y(y)\,dy .
+\]
+After multiplication with $\zeta(x)\vr(x)$ and integration this is at most
+\[
+\int\zeta|\zeta'|\,\vr\,|\vr_x|\,dx+C\ell^{-2}M\cdot M^{\frac12}E^{\frac12}\le\frac12\int\zeta^2\vr_x^2dx+C\ell^{-2}\int_{c^*}\vr^2dx+C\bigl(\ell^{-3}M^2+\ell^{-1}ME\bigr),
+\]
+and the second term on the right is bounded by \eqref{eq:aux2}. The first term of $\cN$ is at most $2M^{\frac12}\norm F\cdot M^{\frac12}E^{\frac12}=2ME^{\frac12}\norm F$. In the second term of $\cN$ we integrate by parts:
+\begin{multline*}
+\int\sgn(y-x)\,\zeta(y)G(y)\,dy=2\int\sgn(y-x)\,\zeta\re(\bar v_yF)\,dy\\
++2\zeta(x)\re(\bar vF)(x)+\int\sgn(y-x)\,\zeta'\re(\bar vF)\,dy .
+\end{multline*}
+So this term is at most
+\[
+2ME^{\frac12}\norm F+2\sup_{c^*}\vr\cdot M^{\frac12}\norm F+C\ell^{-1}M\cdot M^{\frac12}\norm F\le C\bigl(ME^{\frac12}+\ell^{-1}M^{\frac32}\bigr)\norm F .
+\]
+
+\emph{Conclusion.} From \eqref{eq:dM}, \eqref{eq:main} and these bounds we get
+\[
+\int\zeta^2\bigl(\vr_x^2+c_p|v|^{p+3}\bigr)dx\le\frac d{dt}\cM+C\Bigl(\frac{ME}\ell+\frac{M^2}{\ell^3}+\Bigl(ME^{\frac12}+\frac{M^{\frac32}}\ell\Bigr)\norm F\Bigr).
+\]
+We integrate over $[t_1,t_2]$ and use $|\cM|\le M\cdot M^{\frac12}E^{\frac12}$ and $\zeta=1$ on $c$.
+\end{proof}
+
+\subsection{Peaks}\label{subsec:peaks}
+
+\begin{lemma}\label{lem:peaks}
+Let $p>1$, let $c$ be an interval of length $\ell$, let $f\in C^1(\bar c;\C)$ and $\sm=\max_{\bar c}|f|>0$, and suppose that $\ell\ge2\sm^{-\frac{p-1}2}$. Then
+\[
+\textup{(i)}\ \int_c\bigl(|f_x|^2+|f|^{p+1}\bigr)dx\ge c_0\,\sm^{\frac{p+3}2},\qquad\textup{(ii)}\ \int_c\bigl((\partial_x|f|^2)^2+|f|^{p+3}\bigr)dx\ge c_0\,\sm^{\frac{p+7}2}
+\]
+with a constant $c_0=c_0(p)>0$.
+\end{lemma}
+
+\begin{proof}
+Let $r=\sm^{-(p-1)/2}\le\ell/2$. Let $I\subset\bar c$ be an interval of length $r$ such that $|f|=\sm$ at one of its end points. If $|f|\ge\sm/2$ on $I$, then $\int_I|f|^{p+1}\ge2^{-p-1}\sm^{p+1}r$ and $\int_I|f|^{p+3}\ge2^{-p-3}\sm^{p+3}r$. Otherwise $|f|$ falls on $I$ from $\sm$ to $\sm/2$, and the Cauchy--Schwarz inequality gives $\int_I|f_x|^2\ge\sm^2/(4r)$ and $\int_I(\partial_x|f|^2)^2\ge(\frac34\sm^2)^2/r$. In each case we insert the value of $r$.
+\end{proof}
+
+\subsection{The exponents}\label{subsec:exponents}
+The powers of $\La$ that occur in the proof of Theorem~\ref{thm:B} are compared in the following lemma. The numbers $a_1$, $b_1$ and $g$ were defined in \eqref{eq:param2}, Lemma~\ref{lem:truncated} and \eqref{eq:g}. Let
+\begin{equation}\label{eq:estar}
+e_*=\frac14-\frac2{1000}+\frac{9-p}2\,a_1 .
+\end{equation}
+
+\begin{lemma}\label{lem:exponents}
+For $5\le p\le\frac{21}4$ and $0<\delta\le\frac1{1000}$ the following numbers are positive. The last two columns contain their values for $\delta=\frac1{1000}$ at the end points.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{l|l|l|l}
+&&$p=5$&$p=\frac{21}4$\\\hline
+\textup{(E1)}&$a_1-\frac12+\frac7{10}\bigl(\frac12-\delta\bigr)$&$\frac{247}{2500}$&$\frac{14301}{170000}$\\
+\textup{(E2)}&$\frac35-\bigl[-\frac34+1+b_1-\frac{p+5}2a_1\bigr]$&$\frac{117}{2500}$&$\frac{471}{170000}$\\
+\textup{(E3)}&$b_1-a_1-\frac34$&$\frac{689}{1250}$&$\frac{96199}{170000}$\\
+\textup{(E4)}&$\frac{499}{1000}-\frac13$&$\frac{497}{3000}$&$\frac{497}{3000}$\\
+\textup{(E5.i)}&$e_*-\bigl[-\frac{p-1}{2(p+1)}+\frac35\cdot\frac{p-5}{2(p+1)}+\frac{p+7}{2(p+1)}\bigr]$&$\frac{241}{3000}$&$\frac{617}{17000}$\\
+\textup{(E5.ii)}&$e_*-\bigl[-\frac34+\frac2{3(p+1)}+\frac{p+3}{p+1}\bigr]$&$\frac{473}{9000}$&$\frac{593}{51000}$\\
+\textup{(E5.iii)}&$e_*-\bigl[-\frac34+\frac{p+5}{3(p+1)}+\frac35\cdot\frac{p-3}{p+1}+\frac4{p+1}\bigr]$&$\frac{673}{9000}$&$\frac{1817}{51000}$\\
+\textup{(E5.iv)}&$e_*-\bigl[-\frac34+g-\frac7{10}-\frac{p-1}{3(p+1)}+\frac{p+3}{p+1}\bigr]$&$\frac{773}{9000}$&$\frac{2741}{187000}$\\
+\textup{(E5.v)}&$e_*-\bigl[-\frac34+g-\frac7{10}+\frac4{3(p+1)}+\frac35\cdot\frac{p-3}{p+1}+\frac4{p+1}\bigr]$&$\frac{973}{9000}$&$\frac{7229}{187000}$
+\end{tabular}
+\end{center}
+\end{lemma}
+
+\begin{proof}
+A smaller $\delta$ increases (E1) and (E2), and it changes (E3) by less than $\frac1{1000}$. So it is enough to consider $\delta=\frac1{1000}$ and to show that all quantities are monotone functions of $p\in[5,\frac{21}4]$. The functions
+\[
+a_1=\frac{998}{1000(p-1)},\qquad\frac{p+5}2a_1=\frac{499}{1000}\Bigl(1+\frac6{p-1}\Bigr),\qquad\frac{9-p}2a_1=\frac{499}{1000}\Bigl(\frac8{p-1}-1\Bigr)
+\]
+are decreasing, and the derivative of the last one is $-\frac{499}{1000}\cdot\frac8{(p-1)^2}\le-0.22$. So (E1) and (E2) are decreasing, (E3) is increasing, and (E4) is constant. The five brackets in (E5) are equal to
+\begin{gather*}
+\frac3{10}+\frac{11}{5(p+1)},\qquad\frac14+\frac8{3(p+1)},\qquad\frac{11}{60}+\frac{44}{15(p+1)},\\
+-\frac{47}{60}+g+\frac8{3(p+1)},\qquad-\frac{17}{20}+g+\frac{44}{15(p+1)} .
+\end{gather*}
+Since $g=2-\frac8{p+3}$ is increasing, their derivatives are at least $-\frac{44}{15(p+1)^2}\ge-0.09$. So the five quantities in (E5) are decreasing. The smallest of all these numbers is (E2) at $p=\frac{21}4$; it is about $0.0028$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:B}}\label{subsec:proofB}
+Let $\delta=\frac1{1000}$, so that all constants depend only on $p$ and $T$. We consider a solution $u$ for which $\cG_R(u)$ occurs, and we show that \eqref{eq:B} holds for all $J$ and $x_0$ if $R$ is large. By Lemma~\ref{lem:good} this proves the theorem.
+
+Let $J\subset[0,T]$ be an interval with $|J|\le\theta$. Since $\theta\le1\le T$, there is a closed interval of length $\theta$ in $[0,T]$ that contains $J$, and the left side of \eqref{eq:B} does not decrease if we enlarge $J$. So we may assume that $J$ is closed and $|J|=\theta$. Let $|x_0|\le2R^2$ and $B=[x_0-D,x_0+D]$. Let $\cC_J$ be the set of all cells $c$ that meet $B$ and in which there is a peak during $J$, that is,
+\[
+\sup_{t\in J,\,x\in\bar c}|v(t,x)|\ge A_1 .
+\]
+These cells are contained in $[x_0-2D,x_0+2D]$. For large $R$ all intervals $c^{**}$ with $c\subset[x_0-2D,x_0+2D]$ are contained in $[-3R^2,3R^2]$.
+
+\emph{Step 1: $\cC_J$ has fewer than $n_*$ elements.} Suppose that there are $n_*$ different cells $c_1,\dots,c_{n_*}$ in $\cC_J$. Let $(t_i,x_i)\in J\times\bar c_i$ with $|v(t_i,x_i)|\ge A_1$. Let $B_1=C_2\La^{b_1}$ be as in Lemma~\ref{lem:truncated}(c), and put
+\[
+\tau=\frac{A_1}{2B_1}=\frac1{2C_2}\La^{a_1-b_1}.
+\]
+By (E3) we have $\tau\le\frac12\theta$ for large $R$. So there is an interval $J_i\subset J$ of length $\tau$ with $t_i\in J_i$. By Lemma~\ref{lem:truncated}(c)
+\[
+|v(t,x_i)|\ge A_1-\tau B_1=\tfrac12A_1\qquad(t\in J_i).
+\]
+Let $t\in J_i$ and $\sm=\max_{\bar c_i}|v(t)|\ge\frac12A_1$. By (E4) we have $\ell=\La^{-\frac13}\ge2(\frac12A_1)^{-\frac{p-1}2}\ge2\sm^{-\frac{p-1}2}$ for large $R$, since $A_1^{-\frac{p-1}2}=V^{-\frac12}=\La^{-\frac{499}{1000}}$. So Lemma~\ref{lem:peaks}(i) and Lemma~\ref{lem:truncated}(a) give
+\[
+Y_{c_i}(t)\ge C^{-1}A_1^{\frac{p+3}2}\qquad(t\in J_i).
+\]
+By (G3) the sum of $Y_{c_i}(t)$ over $i$ is at most $A_0\La$ for every $t\in J$. We integrate over $J$ and get
+\[
+n_*\,\tau\,C^{-1}A_1^{\frac{p+3}2}\le\int_J\sum_{i=1}^{n_*}Y_{c_i}(t)\,dt\le\theta A_0\La,\qquad\text{hence}\qquad n_*\le C\La^{-\frac34+1+b_1-\frac{p+5}2a_1}.
+\]
+For large $R$ this contradicts (E2), because $n_*=\lfloor\La^{3/5}\rfloor$.
+
+\emph{Step 2: reduction to space-time integrals.} Let $t\in J$, and let $c$ be a cell that meets $B$ with $\sm=\max_{\bar c}|v(t)|\ge A_1$. Then $c\in\cC_J$, and as in Step~1 we have $\ell\ge2\sm^{-\frac{p-1}2}$ for large $R$ by (E4). Since $\frac{p+7}2-(p-1)=\frac{9-p}2>0$, Lemma~\ref{lem:peaks}(ii) gives
+\[
+\sm^{p-1}\le A_1^{-\frac{9-p}2}\sm^{\frac{p+7}2}\le C\,A_1^{-\frac{9-p}2}\int_c\bigl((\partial_x|v|^2)^2+|v|^{p+3}\bigr)(t,x)\,dx .
+\]
+If $x\in B$ belongs to a cell $c$ with $\max_{\bar c}|v(t)|<A_1$, then $|v(t,x)|^{p-1}<A_1^{p-1}=V$. Therefore
+\begin{equation}\label{eq:reduction}
+\int_J\sup_B|v|^{p-1}dt\le\theta V+C\,A_1^{-\frac{9-p}2}\sum_{c\in\cC_J}\int_J\int_c\bigl((\partial_x|v|^2)^2+|v|^{p+3}\bigr)dx\,dt .
+\end{equation}
+
+\emph{Step 3: the Morawetz estimate.} Let $\wh Y_c=Y_c+\La^{-10}$. In the notation of Lemma~\ref{lem:morawetz} for the cell $c\in\cC_J$, Lemma~\ref{lem:truncated} and H\"older's inequality give at every time $t\in[0,T]$
+\begin{equation}\label{eq:MEF}
+E\le C\wh Y_c,\qquad M\le C\ell^{\frac{p-1}{p+1}}\wh Y_c^{\frac2{p+1}},\qquad\norm F_{L^2(c^*)}\le C\La^gK^{-1}\wh Y_c^{\frac12}.
+\end{equation}
+By Step 1 the set $\cC_J$ has at most $n_*$ elements. So by (G3) we have $\sum_{c\in\cC_J}\wh Y_c(t)\le C\La$ for every $t\in[0,T]$, and hence
+\begin{equation}\label{eq:sumY}
+\sum_{c\in\cC_J}\wh Y_c(t)^s\le C\La^s\quad(s\ge1),\qquad\sum_{c\in\cC_J}\wh Y_c(t)^s\le Cn_*^{1-s}\La^s\quad(0<s\le1).
+\end{equation}
+We insert \eqref{eq:MEF} in the five terms on the right side of Lemma~\ref{lem:morawetz} and sum over $c\in\cC_J$ with \eqref{eq:sumY}. At every time $t\in[0,T]$ this gives the following bounds.
+\begin{enumerate}
+\item[(i)] $\displaystyle\sum M^{\frac32}E^{\frac12}\le C\ell^{\frac{3(p-1)}{2(p+1)}}\sum\wh Y_c^{\frac{p+7}{2(p+1)}}\le C\ell^{\frac{3(p-1)}{2(p+1)}}\,n_*^{\frac{p-5}{2(p+1)}}\La^{\frac{p+7}{2(p+1)}}$. Here $\frac{p+7}{2(p+1)}\le1$, since $p\ge5$.
+\item[(ii)] $\displaystyle\sum\ell^{-1}ME\le C\ell^{-\frac2{p+1}}\La^{\frac{p+3}{p+1}}$.
+\item[(iii)] $\displaystyle\sum\ell^{-3}M^2\le C\ell^{-\frac{p+5}{p+1}}\,n_*^{\frac{p-3}{p+1}}\La^{\frac4{p+1}}$.
+\item[(iv)] $\displaystyle\sum ME^{\frac12}\norm F_{L^2(c^*)}\le C\La^gK^{-1}\ell^{\frac{p-1}{p+1}}\La^{\frac{p+3}{p+1}}$.
+\item[(v)] For each $c$ we have $\ell^{-1}M^{\frac32}\norm F_{L^2(c^*)}\le C\La^gK^{-1}\bigl(M\wh Y_c+\ell^{-2}M^2\bigr)$, because $\ell^{-1}M^{\frac32}\wh Y_c^{\frac12}$ is the geometric mean of $M\wh Y_c$ and $\ell^{-2}M^2$. The sum of the first part is bounded as in (iv). The sum of the second part is at most $C\La^gK^{-1}\ell^{-\frac4{p+1}}\,n_*^{\frac{p-3}{p+1}}\La^{\frac4{p+1}}$.
+\end{enumerate}
+Now we apply Lemma~\ref{lem:morawetz} on the time interval $J$ and sum over $c\in\cC_J$. The hypotheses of the lemma are satisfied: by Lemma~\ref{lem:truncated} $v$ is a trigonometric polynomial in $x$ with coefficients that are $C^1$ in $t$. The functions $F$ and $F_x$ are continuous, because $P_{\le K}(|u|^{p-1}u)$ is a trigonometric polynomial in $x$ with continuous coefficients and $z\mapsto|z|^{p-1}z$ is $C^1$. The bound (i) is used at the two end points of $J$. The bounds (ii) to (v) are integrated over $J$, which gives a factor $\theta=\La^{-3/4}$. After multiplication with $A_1^{-\frac{9-p}2}=\La^{-\frac{9-p}2a_1}$ the exponents of $\La$ in the five bounds are exactly
+\[
+[\,\cdots]-\frac{9-p}2\,a_1
+\]
+with the five brackets in (E5.i) to (E5.v); recall that $\ell=\La^{-1/3}$, $n_*\le\La^{3/5}$ and $K^{-1}\le2\La^{-7/10}$. By (E5) they are smaller than $\frac14-\frac2{1000}$, and $\La^{\frac14-\frac2{1000}}=\theta V$. So \eqref{eq:reduction} gives
+\[
+\int_J\sup_B|v|^{p-1}dt\le C\theta V .
+\]
+
+\emph{Step 4: from $v$ to $u$.} By Lemma~\ref{lem:truncated}(d) and (E1) we have $|u-v|\le C\La^{\frac12-\frac7{10}(\frac12-\delta)}\le A_1$ on $J\times B$ for large $R$, and so $|u|^{p-1}\le C(|v|^{p-1}+V)$. Hence for large $R$
+\[
+\int_J\sup_B|u|^{p-1}dt\le C\theta V=C\theta\La^{1-\frac2{1000}}\le\theta\La^{1-\frac1{1000}} .
+\]
+This is \eqref{eq:B}, and Theorem~\ref{thm:B} is proved.\qed
+
+\section{Two solutions: the difference estimate}\label{sec:two}
+
+In this section $p>1$. We compare two solutions of \eqref{eq:NLS}, which need not be periodic. Let
+\[
+\gamma=\min\{1,p-1\},\qquad0<\delta\le\frac\gamma{1000},\qquad T>0,\qquad A_0\ge1 .
+\]
+Let $R$ be large, and let $u_1,u_2\in C([0,T]\times\R;\C)$ be two solutions such that for $i=1,2$, all $t,t'\in[0,T]$ and all $x,y\in\R$ with $|x-y|\le1$ and $|t-t'|\le1$
+\begin{equation}\label{eq:apriori}
+\begin{gathered}
+|u_i(t,x)|\le A_0\Lx x^{\frac12},\qquad|u_i(t,x)-u_i(t,y)|\le A_0\Lx x^{\frac12}|x-y|^{\frac12-\delta},\\
+|u_i(t,x)-u_i(t',x)|\le A_0\Lx x^{\frac12}|t-t'|^{\frac15}.
+\end{gathered}
+\end{equation}
+In this section the constants $C$ and $c$, and the bound $R_0$ in ``for large $R$'', depend only on $p$, $\delta$ and $A_0$, and not on $T$.
+
+\subsection{The equation for the difference}\label{subsec:difference}
+Let $w=u_1-u_2$ and $z_s=u_2+sw$ for $0\le s\le1$. For $f_p(z)=|z|^{p-1}z$ we have $\partial_zf_p=\frac{p+1}2|z|^{p-1}$ and $\partial_{\bar z}f_p=\frac{p-1}2|z|^{p-3}z^2$, where the last function is $0$ at $z=0$. We write $f_p(u_1)-f_p(u_2)$ as the integral of $\frac d{ds}f_p(z_s)$ and get, as in \cite[(5.2)--(5.4)]{BS26},
+\begin{equation}\label{eq:w}
+iw_t+w_{xx}=aw+b\bar w,\qquad a=\frac{p+1}2\int_0^1|z_s|^{p-1}ds\in\R,\qquad b=\frac{p-1}2\int_0^1|z_s|^{p-3}z_s^2\,ds .
+\end{equation}
+The functions $q(z)=|z|^{p-1}$ and $q(z)=|z|^{p-3}z^2$ are homogeneous of degree $p-1>0$ and smooth on $\C\setminus\{0\}$. We claim that for both of them
+\begin{equation}\label{eq:q}
+|q(z)-q(z')|\le C\,(|z|+|z'|)^{p-1-\gamma}\,|z-z'|^\gamma .
+\end{equation}
+By homogeneity and symmetry we may assume that $|z|+|z'|=1$ and $|z|\ge\frac12$. If $|z-z'|\ge\frac14$, then \eqref{eq:q} holds because the left side is bounded. Otherwise the segment from $z$ to $z'$ is contained in the set where $\frac14\le|\cdot|\le1$, and $q$ is Lipschitz continuous there.
+
+Let $t,t'\in[0,T]$ with $|t-t'|\le1$, let $x,y\in\R$, and let $N$ be dyadic. By \eqref{eq:apriori} and Lemma~\ref{lem:hoelder}, applied to $w(t)$ with $h=\frac12-\delta$, $m=1$ and $H(x)=C\Lx x^{1/2}$,
+\begin{equation}\label{eq:wab}
+\begin{gathered}
+|w(t,x)|\le C\Lx x^{\frac12},\qquad|P_{>N}w(t,x)|\le CN^{-\frac12+\delta}\Lx x^{\frac12},\\
+|a(t,x)|+|b(t,x)|\le C\Lx x^p,\qquad|b(t,x)|\le p\,\bigl(|u_1|^{p-1}+|u_2|^{p-1}\bigr)(t,x).
+\end{gathered}
+\end{equation}
+From \eqref{eq:q}, \eqref{eq:apriori} and \eqref{eq:Lx} we get for $|y|\le1$, and from \eqref{eq:wab} and \eqref{eq:Lx} for $|y|>1$,
+\begin{equation}\label{eq:abhoelder}
+\begin{gathered}
+|a(t,x)-a(t,x-y)|+|b(t,x)-b(t,x-y)|\le C\Lx x^p(1+|y|)^p\,|y|^{\gamma(\frac12-\delta)},\\
+|b(t,x)-b(t',x)|\le C\Lx x^p\,|t-t'|^{\frac\gamma5}.
+\end{gathered}
+\end{equation}
+So Lemma~\ref{lem:hoelder} with $h=\gamma(\frac12-\delta)$ and $m=p$ gives
+\begin{equation}\label{eq:abhigh}
+|P_{>N}a(t,x)|+|P_{>N}b(t,x)|\le CN^{-\gamma(\frac12-\delta)}\Lx x^p .
+\end{equation}
+
+\subsection{Weights}\label{subsec:weights}
+Let $\sigma(x)=(1+x^2/R^2)^{-5}$. Then
+\begin{equation}\label{eq:sigma}
+\begin{gathered}
+|\sigma'|\le CR^{-1}\sigma,\qquad|\sigma''|\le CR^{-2}\sigma,\qquad\sigma(x)\le C\Bigl(1+\frac{|x-y|}R\Bigr)^{10}\sigma(y),\\
+\int\sigma(x)\Lx x^m\,dx\le C_mR\La^m,\qquad\int_{|x|>R^2}\sigma(x)\Lx x^m\,dx\le C_mR^{-7}.
+\end{gathered}
+\end{equation}
+For the integrals substitute $x=Ry$ and use $\Lx{Ry}=\La+\log(1+|y|)$. For a function $\vp>0$ we write $\norm f_\vp^2=\int|f|^2\vp\,dx$. All integrals below converge absolutely, because $\sigma$ decays like $|x|^{-10}$ and all other functions are bounded by powers of $\Lx x$.
+
+\begin{lemma}\label{lem:schur}
+Let $\lambda>0$, $m\ge0$ and $C_0\ge1$, and let $\vp>0$ be a measurable function with $\vp(x)\le C_0(1+\lambda|x-y|)^m\vp(y)$ for all $x,y\in\R$. If $|k(z)|\le\lambda(1+\lambda|z|)^{-m-2}$, then $\norm{k*f}_\vp\le2C_0^{1/2}\norm f_\vp$.
+\end{lemma}
+
+\begin{proof}
+The kernel $\vp(x)^{1/2}|k(x-y)|\vp(y)^{-1/2}$ is at most $C_0^{1/2}\lambda(1+\lambda|x-y|)^{-2}$. Its integrals in $x$ and in $y$ are at most $2C_0^{1/2}$, and the lemma follows from Schur's test.
+\end{proof}
+
+By \eqref{eq:sigma} this lemma applies to $\vp=\sigma$ and to all kernels with $|k(z)|\le C\lambda(1+\lambda|z|)^{-20}$ and $\lambda\ge R^{-1}$.
+
+\subsection{The estimate}\label{subsec:estimate}
+
+\begin{proposition}\label{prop:difference}
+Let $p>1$, $0<\delta\le\frac\gamma{1000}$ and $A_0\ge1$. There are $C_*,C_{**},R_0\ge1$, depending only on $p$, $\delta$ and $A_0$, such that the following holds for all dyadic $R\ge R_0$, all $T>0$ and all solutions $u_1,u_2$ on $[0,T]\times\R$ with \eqref{eq:apriori}. Let
+\[
+\theta\in(0,1],\qquad D\in[\La^{C_*},R],\qquad\Gamma\ge0\ \text{ with }\ C_{**}\Gamma\le\log D ,
+\]
+and suppose that for $i=1,2$
+\begin{equation}\label{eq:average}
+\begin{gathered}
+\int_J\ \sup_{|x-x_0|\le D}|u_i(t,x)|^{p-1}\,dt\le\Gamma\\
+\text{for all intervals }J\subset[0,T]\text{ with }|J|\le\theta\text{ and all }x_0\in[-2R^2,2R^2].
+\end{gathered}
+\end{equation}
+Then $w=u_1-u_2$ satisfies
+\begin{equation}\label{eq:difference}
+\sup_{0\le t\le T}\norm{P_{\le R}w(t)}_\sigma^2\le\exp\Bigl(C_{**}(T+1)\,\frac{1+\Gamma}\theta\Bigr)\Bigl(\norm{w(0)}_\sigma^2+R^{-\gamma+7\delta}\Bigr).
+\end{equation}
+\end{proposition}
+
+\subsection{Proof of Proposition~\ref{prop:difference}}\label{subsec:proofdiff}
+Let $N$ be the dyadic number with $\frac12D^{\frac12}<N\le D^{\frac12}$. We split $w=w_l+w_h+w_>$ with
+\[
+w_l=P_{\le N}w,\qquad w_h=P_hw,\quad P_h=P_{\le R}-P_{\le N},\qquad w_>=P_{>R}w .
+\]
+The Fourier support of $w_h$ is contained in $\{N\le|\xi|\le\frac98R\}$. By Lemma~\ref{lem:truncate} the functions $w_l$ and $w_h$ are smooth in $x$ and, with all their $x$-derivatives, $C^1$ in $t\in[0,T]$. We have $N\ge\frac12\La^{C_*/2}$. So if $C_*$ is large enough, then a bound of the form $C\La^CN^{-\gamma/4}$ is as small as we like for large $R$. This will be used a finite number of times.
+
+\medskip
+\emph{\textup{(a)} The weight for low frequencies.} We divide $[0,T]$ into $m_T=\lceil T/\theta\rceil\le(T+1)/\theta$ intervals $J_k=[t_k,t_{k+1}]$, $0\le k<m_T$, of equal length at most $\theta$. Let $\psi\in C_c^\infty((-1,1))$ with $\psi\ge0$ and $\int\psi=1$, and let $\psi_s=s^{-1}\psi(\cdot/s)$ for $s>0$. For $t\in[0,T]$ and $z\in\R$ let
+\[
+b^*(t,z)=\sup\bigl\{|b(t,y)|:\ |y-z|\le D,\ |y|\le R^2\bigr\},\qquad\sup\emptyset=0,
+\]
+and put
+\[
+\Theta(t,x)=2\int\psi_D(x-z)\,b^*(t,z)\,dz,\qquad\Xi(t,x)=\int_{t_k}^t\Theta(s,x)\,ds\quad(t\in J_k).
+\]
+The function $b^*(t,\cdot)$ is bounded and upper semicontinuous. It is continuous in $t$, uniformly in $z$, because $b$ is uniformly continuous on $[0,T]\times[-R^2,R^2]$. So $\Theta$ is continuous in $t$ and smooth in $x$. If $|x|\le R^2$ and $|x-z|\le D$, then $b^*(t,z)\ge|b(t,x)|$. Hence
+\begin{equation}\label{eq:Theta}
+\Theta(t,x)\ge2|b(t,x)|\qquad(|x|\le R^2).
+\end{equation}
+We have $b^*(t,z)=0$ for $|z|>2R^2$, since $D\le R\leq R^2$. So the last bound in \eqref{eq:wab} and \eqref{eq:average} give $\int_{J_k}b^*(t,z)\,dt\le2p\Gamma$ for all $z$. Therefore
+\begin{equation}\label{eq:Xi}
+0\le\Xi\le\Gamma':=4p\Gamma,\qquad|\partial_x\Xi|\le CD^{-1}\Gamma' .
+\end{equation}
+Let $C_{**}\ge400p/\gamma$. Then $\Gamma'\le\frac\gamma{100}\log D$, and since $D\le4N^2$,
+\begin{equation}\label{eq:eGamma}
+e^{\Gamma'}\le D^{\frac\gamma{100}}\le(2N)^{\frac\gamma{50}}\le2N^{\frac\gamma{50}} .
+\end{equation}
+On $J_k$ let
+\[
+\omega=\sigma e^{-\Xi},\qquad\text{so that}\qquad e^{-\Gamma'}\sigma\le\omega\le\sigma\quad\text{and}\quad\partial_t\omega=-\Theta\omega .
+\]
+For large $R$ we have $|\omega_x|\le C(R^{-1}+D^{-1}\Gamma')\omega\le CN^{-1}\omega$, because $D^{-1}\log D\le CD^{-1/2}\le CN^{-1}$. Moreover
+\begin{equation}\label{eq:omega}
+\omega(t,x)\le C(1+N|x-y|)^{11}\,\omega(t,y)\qquad(x,y\in\R).
+\end{equation}
+To see this, note that $\sigma(x)\le C(1+N|x-y|)^{10}\sigma(y)$ by \eqref{eq:sigma}. If $\Gamma'|x-y|\le D$, then $|\Xi(t,x)-\Xi(t,y)|\le C$ by \eqref{eq:Xi}. If $\Gamma'|x-y|>D$, then $|x-y|>1$, since $\Gamma'\le D$, and $|\Xi(t,x)-\Xi(t,y)|\le\Gamma'$ with $e^{\Gamma'}\le2N^{\gamma/50}\le2(1+N|x-y|)$. Hence Lemma~\ref{lem:schur} applies also to $\vp=\omega$ and to all kernels with $|k(z)|\le CN(1+N|z|)^{-20}$.
+
+\medskip
+\emph{\textup{(b)} The equations for $w_l$ and $w_h$.} The operators $P_{\le N}$ and $P_h$ commute with complex conjugation. So we get from \eqref{eq:w} and Lemma~\ref{lem:truncate}
+\begin{equation}\label{eq:wlwh}
+\begin{aligned}
+i\partial_tw_l+\partial_x^2w_l&=aw_l+b\bar w_l+g_l,&g_l&=[P_{\le N},a]w+[P_{\le N},b]\bar w,\\
+i\partial_tw_h+\partial_x^2w_h&=aw_h+b\bar w_h+g_h,&g_h&=[P_h,a]w+[P_h,b]\bar w .
+\end{aligned}
+\end{equation}
+We claim that
+\begin{equation}\label{eq:commutators}
+\norm{g_l}_\sigma+\norm{g_h}_\sigma\le C\La^pN^{-\gamma(\frac12-\delta)}\bigl(\norm{w_l}_\sigma+\norm{w_h}_\sigma\bigr)+CR^{-\frac\gamma2+3\delta}.
+\end{equation}
+Let $N'\in\{N,R\}$ and $f\in\{w_l,w_h,w_>\}$. We have $|f|\le C\Lx x$, and by \eqref{eq:abhoelder}
+\begin{align*}
+\bigl|[P_{\le N'},a]f(x)\bigr|&=\Bigl|\int k_{N'}(z)\bigl(a(x-z)-a(x)\bigr)f(x-z)\,dz\Bigr|\\
+&\le C\Lx x^p\int|k_{N'}(z)|\,(1+|z|)^p\,|z|^{\gamma(\frac12-\delta)}\,|f(x-z)|\,dz .
+\end{align*}
+For $|x|\le R^2$ the factor $\Lx x^p$ is at most $C\La^p$, and the kernel $|k_{N'}(z)|(1+|z|)^p|z|^{\gamma(\frac12-\delta)}$ is at most $CN'^{-\gamma(\frac12-\delta)}N'(1+N'|z|)^{-20}$ by \eqref{eq:kN}. For $|x|>R^2$ the right side is at most $C\Lx x^{p+1}$. So Lemma~\ref{lem:schur} with $\lambda=N'$ and \eqref{eq:sigma} give
+\begin{equation}\label{eq:comm1}
+\bnorm{[P_{\le N'},a]f}_\sigma\le C\La^pN'^{-\gamma(\frac12-\delta)}\norm f_\sigma+CR^{-3}.
+\end{equation}
+For $f=w_l$ and $f=w_h$ and both values of $N'$ this is sufficient for \eqref{eq:commutators}. By \eqref{eq:wab} and \eqref{eq:sigma} we have $\norm{w_>}_\sigma\le CR^{-\frac12+\delta}(R\La)^{\frac12}=CR^\delta\La^{\frac12}$. So \eqref{eq:comm1} is sufficient also for $f=w_>$ and $N'=R$.
+
+There remains the case $f=w_>$ and $N'=N$. Here we use the Fourier supports. We have $P_{\le N}w_>=0$, because $\frac98N<R$. The function $P_{\le R/8}a$ has its Fourier support in $|\xi|\le\frac9{64}R$, and that of $w_>$ is contained in $|\xi|\ge R$. So the Fourier support of the product $(P_{\le R/8}a)w_>$ is contained in $|\xi|\ge R-\frac9{64}R$. (These are tempered distributions, and one of the two has a compact Fourier support.) Since $R-\frac9{64}R>\frac98N$, we get $P_{\le N}((P_{\le R/8}a)w_>)=0$. Hence
+\[
+[P_{\le N},a]w_>=P_{\le N}(aw_>)=P_{\le N}\bigl((P_{>R/8}a)\,w_>\bigr).
+\]
+By \eqref{eq:abhigh} and \eqref{eq:wab} this is bounded by $CR^{-\gamma(\frac12-\delta)-\frac12+\delta}\Lx x^{p+1}\le CR^{-\frac\gamma2-\frac12+2\delta}\Lx x^{p+1}$, and by \eqref{eq:sigma} its norm $\norm\cdot_\sigma$ is at most $CR^{-\frac\gamma2+3\delta}$. The terms with $b$ and $\bar w$ are treated in the same way. This proves \eqref{eq:commutators}.
+
+\medskip
+\emph{\textup{(c)} Low frequencies.} Since $a$ is real, \eqref{eq:wlwh} gives
+\[
+\partial_t|w_l|^2=-2\partial_x\im(\bar w_l\partial_xw_l)+2\im\bigl(\bar w_l(b\bar w_l+g_l)\bigr).
+\]
+On $J_k$ we multiply with $\omega$ and integrate:
+\[
+\frac d{dt}\norm{w_l}_\omega^2=-\int\Theta\omega|w_l|^2+2\int\omega_x\im(\bar w_l\partial_xw_l)+2\im\int\omega b\bar w_l^2+2\im\int\omega\bar w_lg_l .
+\]
+By \eqref{eq:Theta} the third term is at most $\int\Theta\omega|w_l|^2$, up to the contribution of the region $|x|>R^2$, which is at most $C\int_{|x|>R^2}\sigma\Lx x^{p+2}dx\le CR^{-6}$. We have $\partial_xw_l=\partial_xP_{\le4N}w_l$, and so Lemma~\ref{lem:schur} with $\vp=\omega$ gives $\norm{\partial_xw_l}_\omega\le CN\norm{w_l}_\omega$. Since $|\omega_x|\le CN^{-1}\omega$, the second term is at most $C\norm{w_l}_\omega^2$. Therefore
+\begin{equation}\label{eq:low}
+\frac d{dt}\norm{w_l}_\omega^2\le C\norm{w_l}_\omega^2+2\norm{w_l}_\omega\norm{g_l}_\sigma+CR^{-6}\qquad(t\in J_k).
+\end{equation}
+
+\medskip
+\emph{\textup{(d)} High frequencies.} In the same way, with $|\sigma'|\le CR^{-1}\sigma$ and $\norm{\partial_xw_h}_\sigma\le CR\norm{w_h}_\sigma$, we get
+\begin{equation}\label{eq:high1}
+\frac d{dt}\norm{w_h}_\sigma^2\le C\norm{w_h}_\sigma^2+2\norm{w_h}_\sigma\norm{g_h}_\sigma+2\im\int\sigma b\bar w_h^2 .
+\end{equation}
+The last term is not resonant. To use this we first replace $b$ by a smooth function. Extend $b$ to $t\in\R$ by $b(t)=b(0)$ for $t<0$ and $b(t)=b(T)$ for $t>T$. Let $s_0=\La^{-10p/\gamma}$ and
+\[
+b_\sharp(t,x)=\iint\psi_{s_0}(s)\,\psi_{s_0}(z)\,b(t-s,x-z)\,ds\,dz .
+\]
+By \eqref{eq:abhoelder} we have $|b-b_\sharp|\le C\Lx x^ps_0^{\gamma/5}\le C$ for $|x|\le R^2$. By \eqref{eq:wab}
+\begin{equation}\label{eq:bsharp}
+|b_\sharp|+|\partial_tb_\sharp|+|\partial_xb_\sharp|+|\partial_x^2b_\sharp|\le Cs_0^{-2}\Lx x^p=C\La^{\frac{20p}\gamma}\Lx x^p .
+\end{equation}
+Hence
+\begin{equation}\label{eq:bbsharp}
+2\im\int\sigma b\bar w_h^2\le2\im\int\sigma b_\sharp\bar w_h^2+C\norm{w_h}_\sigma^2+CR^{-6}.
+\end{equation}
+
+Let $\partial_x^{-2}$ be the Fourier multiplier with symbol $-\xi^{-2}$. We apply it only to functions $f$ whose Fourier support is contained in $\{N\le|\xi|\le\frac98R\}$. For such $f$ we have $f=\sum P_{N'}f$, where the sum is over the dyadic numbers $N'\ge N$. Since $R$ is large, we have $N\ge2$, and so the symbol of $P_{N'}$ vanishes for $|\xi|\le N'/2$. Hence the kernel of $\partial_x^j\partial_x^{-2}P_{N'}$ is bounded by $C_mN'^{j-2}N'(1+N'|z|)^{-m}$ for all $m$ and $j=0,1$. So Lemma~\ref{lem:schur} and summation over $N'$ give
+\begin{equation}\label{eq:inverse}
+\norm{\partial_x^{-2}f}_\sigma\le CN^{-2}\norm f_\sigma,\qquad\norm{\partial_x\partial_x^{-2}f}_\sigma\le CN^{-1}\norm f_\sigma .
+\end{equation}
+Let
+\[
+W=\partial_x^{-2}\bar w_h,\qquad f_h=aw_h+b\bar w_h+g_h,\qquad\cI(t)=\int\sigma b_\sharp\bar w_hW\,dx .
+\]
+Then $\partial_x^2W=\bar w_h$. By \eqref{eq:wlwh} we have $f_h=P_h(aw+b\bar w)$, so $f_h$ has its Fourier support in $\{N\le|\xi|\le\frac98R\}$. The equation $i\partial_tw_h+\partial_x^2w_h=f_h$ gives
+\[
+\partial_t\bar w_h=-i\partial_x^2\bar w_h+i\bar f_h,\qquad\partial_tW=-i\bar w_h+i\partial_x^{-2}\bar f_h .
+\]
+We differentiate $\cI$ and integrate by parts twice in the term $-i\int\sigma b_\sharp W\partial_x^2\bar w_h$. This gives
+\begin{equation}\label{eq:dI}
+\frac{d\cI}{dt}=-2i\int\sigma b_\sharp\bar w_h^2\,dx+\cR
+\end{equation}
+with
+\begin{multline*}
+\cR=\int\sigma\,\partial_tb_\sharp\,\bar w_hW\,dx-i\int\bigl(2(\sigma b_\sharp)_xW_x+(\sigma b_\sharp)_{xx}W\bigr)\bar w_h\,dx\\
++i\int\sigma b_\sharp\bar f_hW\,dx+i\int\sigma b_\sharp\bar w_h\,\partial_x^{-2}\bar f_h\,dx .
+\end{multline*}
+We estimate these integrals separately on $|x|\le R^2$ and on $|x|>R^2$. For $|x|\le R^2$ the functions in \eqref{eq:bsharp} are bounded by $C\La^C$, and we use \eqref{eq:sigma}, \eqref{eq:inverse} and
+\[
+\norm{f_h}_\sigma\le C\La^p\norm{w_h}_\sigma+\norm{g_h}_\sigma+CR^{-3},
+\]
+which follows from \eqref{eq:wab} and \eqref{eq:sigma}. For $|x|>R^2$ we use the pointwise bounds
+\[
+|w_h|+|W|+|W_x|\le C\Lx x,\qquad|f_h|+|\partial_x^{-2}\bar f_h|\le C\Lx x^{p+1},
+\]
+which follow from the bounds for the kernels, together with \eqref{eq:bsharp} and the last integral in \eqref{eq:sigma}. We get
+\begin{equation}\label{eq:RI}
+|\cR|\le C\La^CN^{-1}\bigl(\norm{w_h}_\sigma^2+\norm{g_h}_\sigma^2\bigr)+CR^{-5},\qquad|\cI|\le C\La^CN^{-2}\norm{w_h}_\sigma^2+CR^{-5}.
+\end{equation}
+Since $\re(-2iz)=2\im z$, the identity \eqref{eq:dI} says that
+\begin{equation}\label{eq:normalform}
+2\im\int\sigma b_\sharp\bar w_h^2\,dx=\frac d{dt}\re\cI-\re\cR .
+\end{equation}
+
+\medskip
+\emph{\textup{(e)} Gronwall's inequality.} On $J_k$ let
+\[
+\mathsf e_k=\norm{w_l}_\omega^2+\norm{w_h}_\sigma^2+R^{-\gamma+7\delta},\qquad\cE_k=\mathsf e_k-\re\cI .
+\]
+If $C_*$ is large enough and $R$ is large, then \eqref{eq:RI} gives $|\cI|\le\frac12\mathsf e_k$, because $\gamma\le1$. Hence
+\begin{equation}\label{eq:equiv}
+\tfrac12\mathsf e_k\le\cE_k\le2\mathsf e_k .
+\end{equation}
+By \eqref{eq:eGamma} we have $\norm{w_l}_\sigma\le e^{\Gamma'/2}\norm{w_l}_\omega\le2N^{\frac\gamma{100}}\norm{w_l}_\omega$. The exponent of $N$ in \eqref{eq:commutators} satisfies $-\gamma(\frac12-\delta)+\frac\gamma{100}\le-\frac\gamma4$, and $R^{-\frac\gamma2+3\delta}\le\mathsf e_k^{1/2}$. So for large $C_*$ and large $R$
+\begin{equation}\label{eq:gbound}
+\norm{g_l}_\sigma+\norm{g_h}_\sigma\le C\,\mathsf e_k^{\frac12}\qquad\text{on }J_k .
+\end{equation}
+We add \eqref{eq:low} and \eqref{eq:high1}, insert \eqref{eq:bbsharp} and \eqref{eq:normalform}, and use \eqref{eq:RI} and \eqref{eq:gbound}. The derivative of $\re\cI$ cancels, and we get
+\[
+\frac d{dt}\cE_k\le C\,\mathsf e_k\le C\,\cE_k\qquad\text{on }J_k .
+\]
+Therefore $\cE_k(t)\le e^{C\theta}\cE_k(t_k)$ for $t\in J_k$. At the time $t_{k+1}$ the weight for the next interval is $\omega=\sigma$, while on $J_k$ we have $\omega\ge e^{-\Gamma'}\sigma$. So \eqref{eq:equiv} gives
+\[
+\cE_{k+1}(t_{k+1})\le2\,\mathsf e_{k+1}(t_{k+1})\le2e^{\Gamma'}\mathsf e_k(t_{k+1})\le4e^{\Gamma'}\cE_k(t_{k+1}).
+\]
+There are $m_T\le(T+1)/\theta$ intervals. Since $\theta\le1$, we get for all $k$ and all $t\in J_k$
+\[
+\cE_k(t)\le\bigl(4e^{\Gamma'+C}\bigr)^{m_T}\cE_0(0)\le\exp\Bigl(\frac{T+1}\theta\,(\Gamma'+C)\Bigr)\cE_0(0).
+\]
+Finally, $P_{\le R}w=w_l+w_h$, so that on $J_k$
+\[
+\norm{P_{\le R}w}_\sigma^2\le2\norm{w_l}_\sigma^2+2\norm{w_h}_\sigma^2\le2e^{\Gamma'}\mathsf e_k\le4e^{\Gamma'}\cE_k ,
+\]
+and by Lemma~\ref{lem:schur} $\cE_0(0)\le2\mathsf e_0(0)\le C(\norm{w(0)}_\sigma^2+R^{-\gamma+7\delta})$. Since $\Gamma'=4p\Gamma$ and $(T+1)/\theta\ge1$, these bounds give \eqref{eq:difference} for a sufficiently large $C_{**}$.\qed
+
+\section{Convergence: proof of Theorems~\ref{thm:C} and~\ref{thm:A}}\label{sec:conv}
+
+\subsection{Proof of Theorem~\ref{thm:C}}\label{subsec:proofC}
+Let $p>1$ and $\gamma=\min\{1,p-1\}$, and let $\vphi_L$, $\vphi$, $C$ and $\eta$ be as in Theorem~\ref{thm:A}. If \eqref{eq:coupling} holds for $\eta$, then it holds also for every smaller positive number. So we may assume that $\eta\le1$. Fix $T\ge1$ and $\alpha\in[0,\frac12)$. Let $\theta,D,\Gamma$ be the functions that belong to $T$ in the hypothesis of the theorem, and let
+\[
+\delta=\min\Bigl\{\frac\gamma{1000},\ \frac14\Bigl(\frac12-\alpha\Bigr)\Bigr\}.
+\]
+In this proof the constants, and the meaning of ``large'', may depend on $p,\alpha,C,\eta,T$, on the functions $\theta,D,\Gamma$ and on $C_T,c_T,R_T$.
+
+Let $L\in\dyad$ be large, and let $R$ be the largest dyadic number with $R\le L^{\eta/8}$. Then
+\begin{equation}\label{eq:RL}
+R>\tfrac12L^{\frac\eta8},\qquad8R^2\le L,\qquad R^2\le(L/2)^\eta,\qquad L^{-2\eta}\le R^{-16}.
+\end{equation}
+Let $w=u_L-u_{L/2}$.
+
+\emph{Step 1: the event $\cA_L$.} Let $\cA_L$ be the event that (G1), (G2) and \eqref{eq:C-hyp} hold for $u_L$ and for $u_{L/2}$, and that
+\[
+\norm{\vphi_L-\vphi_{L/2}}_{C^0([-R^2,R^2])}\le2(L/2)^{-\eta}.
+\]
+Since $L/2\ge4R^2$, Lemma~\ref{lem:good}, the hypothesis of the theorem and \eqref{eq:coupling} give
+\begin{equation}\label{eq:PAL}
+\PP(\cA_L)\ge1-CR^{-10}-2C_TR^{-c_T}-2C(L/2)^{-\eta}\ge1-CL^{-\eta_2}
+\end{equation}
+for some $\eta_2>0$. From now on until \eqref{eq:cauchy} we assume that $\cA_L$ occurs.
+
+\emph{Step 2: frequencies up to $R$.} The hypotheses \eqref{eq:apriori} and \eqref{eq:average} of Proposition~\ref{prop:difference} hold for $u_1=u_L$ and $u_2=u_{L/2}$, because $\frac2{p+3}<\frac12$ in (G1). For the initial data we have by \eqref{eq:sigma} and \eqref{eq:RL}
+\[
+\norm{w(0)}_\sigma^2\le4(L/2)^{-2\eta}\int\sigma\,dx+C\int_{|x|>R^2}\sigma\Lx x\,dx\le CRL^{-2\eta}+CR^{-7}\le CR^{-6}.
+\]
+By \eqref{eq:C-param} the parameters satisfy $D\ge\La^{C_*}$ and $C_{**}\Gamma\le\log D$ if $R$ is large, and the exponential factor in \eqref{eq:difference} is at most $R^\delta$. So
+\begin{equation}\label{eq:lowfreq}
+\sup_{0\le t\le T}\norm{P_{\le R}w(t)}_\sigma^2\le R^\delta\bigl(CR^{-6}+R^{-\gamma+7\delta}\bigr)\le R^{-\gamma+9\delta}.
+\end{equation}
+
+\emph{Step 3: from $L^2$ to $C^\alpha$.} Let $N_0$ be the largest dyadic number with $N_0\le R^{\gamma/8}$, and let $I_0=[-N_0,N_0]$. If $|x|\le R$, then $1+y^2/R^2\le3(1+|x-y|)^2$, and so
+\begin{equation}\label{eq:sigmainv}
+\sigma(y)^{-1}\le C(1+|x-y|)^{10}\qquad(|x|\le R,\ y\in\R).
+\end{equation}
+Since $R$ is large, we have $2N_0\le R$ and $P_{\le N_0}=P_{\le N_0}P_{\le R}$. So the Cauchy--Schwarz inequality and \eqref{eq:kN} give for $|x|\le2N_0$, $j=0,1$ and $0\le t\le T$
+\[
+|\partial_x^jP_{\le N_0}w(t,x)|\le\Bigl(\int|\partial_x^jk_{N_0}(x-y)|^2\sigma(y)^{-1}dy\Bigr)^{\frac12}\norm{P_{\le R}w(t)}_\sigma\le CN_0^{j+\frac12}\norm{P_{\le R}w(t)}_\sigma .
+\]
+By interpolation between $j=0$ and $j=1$ and by \eqref{eq:lowfreq}
+\[
+\norm{P_{\le N_0}w(t)}_{C^\alpha(I_0)}\le CN_0^{\alpha+\frac12}R^{-\frac\gamma2+\frac92\delta}\le CR^{\frac\gamma8-\frac\gamma2+5\delta}\le R^{-\frac\gamma4}.
+\]
+For the high frequencies we use \eqref{eq:Phigh} for $u_L$ and $u_{L/2}$. For dyadic $N'>N_0$, $j=0,1$ and $|x|\le2N_0$ it gives $|\partial_x^jP_{N'}w(t,x)|\le CN'^{j-\frac12+\delta}\La^{\frac12}$. Hence
+\[
+\sum_{N'>N_0}\norm{P_{N'}w(t)}_{C^\alpha(I_0)}\le C\La^{\frac12}\sum_{N'>N_0}N'^{\alpha-\frac12+\delta}\le C\La^{\frac12}N_0^{\alpha-\frac12+\delta},
+\]
+and $\alpha-\frac12+\delta<0$ by the choice of $\delta$. By the first bound in \eqref{eq:Phigh} we have $w=P_{\le N_0}w+\sum_{N'>N_0}P_{N'}w$. Since $N_0$ and $R$ are at least powers of $L$ with positive exponents, up to constant factors, it follows that there is $\eta'\in(0,1)$ such that for large $L$
+\begin{equation}\label{eq:cauchy}
+\sup_{0\le t\le T}\norm{u_L(t)-u_{L/2}(t)}_{C^\alpha([-L^{\eta'},L^{\eta'}])}\le L^{-2\eta'}\qquad\text{on }\cA_L .
+\end{equation}
+
+\emph{Step 4: negative times.} The random functions $\bar\vphi_L$ and $\bar\vphi$ have the laws $\mu_L$ and $\mu$, and they satisfy \eqref{eq:coupling} with the same constants. The periodic solutions with these data are $\overline{u_L(-t,x)}$. So \eqref{eq:cauchy} holds also for the supremum over $-T\le t\le0$, on an event whose probability has the lower bound in \eqref{eq:PAL}. Hence for large $L$
+\begin{equation}\label{eq:cauchy2}
+\PP\Bigl(\sup_{|t|\le T}\norm{u_L(t)-u_{L/2}(t)}_{C^\alpha([-L^{\eta'},L^{\eta'}])}>L^{-2\eta'}\Bigr)\le CL^{-\eta_2}.
+\end{equation}
+
+\emph{Step 5: the limit.} The sum of $L^{-\eta_2}$ over $L\in\dyad$ is finite. We apply the Borel--Cantelli lemma to \eqref{eq:cauchy2} for all $T\in\N$ and for a sequence of numbers $\alpha$ that increases to $\frac12$. So there is an event of probability $1$ on which $u_L$ converges in $C^0_tC^\alpha_x([-T,T]\times I)$ for all $T\ge1$, all $\alpha<\frac12$ and all compact intervals $I$. Let $u$ be the limit on this event, and let $u=0$ elsewhere. Then $u$ is a random continuous function.
+
+Let $T$ and $\alpha$ be fixed again, and let $L$ be large. By \eqref{eq:cauchy2} there is an event of probability at least $1-C\sum_{j\ge1}(2^jL)^{-\eta_2}\ge1-CL^{-\eta_2}$ on which for all $j\ge1$ the supremum in \eqref{eq:cauchy2}, with $2^jL$ in place of $L$, is at most $(2^jL)^{-2\eta'}$. On this event
+\[
+\norm{u-u_L}_{C^0_tC^\alpha_x([-T,T]\times[-L^{\eta'},L^{\eta'}])}\le\sum_{j\ge1}(2^jL)^{-2\eta'}\le CL^{-2\eta'} .
+\]
+This proves \eqref{eq:rate} for large $L$, if we replace $\eta'$ by $\min\{\eta',\eta_2\}$ and take $C'$ large. For the remaining finitely many $L$ we increase $C'$.
+
+\emph{Step 6: properties of the limit.} By \eqref{eq:coupling} and the Borel--Cantelli lemma $u_L(0)=\vphi_L\to\vphi$ locally uniformly, almost surely. So $u(0)=\vphi$ almost surely. Almost surely $u_L\to u$ and $|u_L|^{p-1}u_L\to|u|^{p-1}u$ locally uniformly on $\R\times\R$. Hence $u$ is a solution of \eqref{eq:NLS}. Let $F:C(\R;\C)\to\R$ be bounded and continuous, and let $t\in\R$. By Proposition~\ref{prop:flow}(b) and (Q4)
+\[
+\EE F(u(t))=\lim_{L\to\infty}\EE F(u_L(t))=\lim_{L\to\infty}\int F\,d\mu_L=\int F\,d\mu .
+\]
+So $\Law(u(t))=\mu$. This completes the proof of Theorem~\ref{thm:C}.\qed
+
+\subsection{Proof of Theorem~\ref{thm:A}}\label{subsec:proofA}
+Let $1<p\le\frac{21}4$, let $\theta=\La^{-3/4}$ and $D=\exp(\La^{1/4})$ be as in \eqref{eq:param}, and let
+\begin{equation}\label{eq:Gammap}
+\Gamma=\La^{\frac14-\kappa_p}
+\end{equation}
+with $\kappa_p$ as in Theorem~\ref{thm:D}. These functions do not depend on $T$. We have
+\begin{equation}\label{eq:quotients}
+\frac{\log D}{\log\log R}=\frac{\La^{1/4}}{\log\La}\to\infty,\qquad\frac\Gamma{\log D}=\La^{-\kappa_p}\to0,\qquad\frac{1+\Gamma}{\theta\log R}=\La^{-\frac14}+\La^{-\kappa_p}\to0 .
+\end{equation}
+So \eqref{eq:C-param} holds. Let $T\ge1$. If $5\le p\le\frac{21}4$, then Theorem~\ref{thm:B} gives \eqref{eq:C-hyp} with probability at least $1-CR^{-10}$, because $\theta\La^{1-\frac1{1000}}=\La^{\frac14-\frac1{1000}}=\Gamma$. If $1<p<5$, then (G1) implies for all intervals $J\subset[0,T]$ with $|J|\le\theta$ and all $|x_0|\le2R^2$
+\begin{equation}\label{eq:smallp}
+\int_J\sup_{|x-x_0|\le D}|u_L|^{p-1}dt\le C\theta\La^g=C\La^{\frac14-(1-g)}\le\La^{\frac14-\kappa_p}
+\end{equation}
+for large $R$, because $1-g=\frac{5-p}{p+3}\ge2\kappa_p>0$. So \eqref{eq:C-hyp} follows from Lemma~\ref{lem:good}. Hence Theorem~\ref{thm:C} applies, and it gives Theorem~\ref{thm:A}. The functions $\theta,D,\Gamma$ depend only on $p$, and the numbers $C_T,c_T,R_T$ only on $p$ and $T$. So $C'$ and $\eta'$ depend only on $p,\alpha,C,\eta$ and $T$.\qed
+
+\section{Uniqueness and the flow: proof of Theorem~\ref{thm:D}}\label{sec:flow}
+
+\subsection{Proof of \textup{(D1)}}\label{subsec:D1}
+Let $p>1$, $\kappa\in(0,\frac14)$ and $\gamma=\min\{1,p-1\}$, so that $\delta_p=\frac\gamma{1000}$. For large $R$ let
+\[
+\theta=\La^{-\frac34},\qquad D=\exp(\La^{\frac14}),\qquad\Gamma=\La^{\frac14-\kappa}.
+\]
+As in \eqref{eq:quotients}, these functions satisfy \eqref{eq:C-param}.
+
+If $u$ is a solution in $\cX_{p,\kappa}$, then so are $(t,x)\mapsto u(t+s,x)$ for every $s\in\R$ and $(t,x)\mapsto\overline{u(-t,x)}$. (For the first one use (X1) and (X2) with $T+|s|$ in place of $T$.) So it is enough to prove the following: if $u_1,u_2\in\cX_{p,\kappa}$ are solutions with $u_1(0)=u_2(0)$ and $T\ge1$, then $u_1=u_2$ on $[0,T]\times\R$.
+
+Let $A$ and $R_1$ be constants for which (X1) and (X2) hold for $u_1$ and $u_2$ on $[-T,T]$. Since $\log(2+|x|)\le\Lx x$, the bounds \eqref{eq:apriori} hold with $A_0=A$ and $\delta=\delta_p$ for all $R$. For $R\ge R_1$ condition (X2) gives \eqref{eq:average}. By \eqref{eq:C-param} the other hypotheses of Proposition~\ref{prop:difference} hold for all large $R$, and the exponential factor in \eqref{eq:difference} is at most $R^{\delta_p}$. Here and in the rest of this proof ``large'' may depend on $p,\kappa,A,R_1$ and $T$. Let $w=u_1-u_2$. Since $w(0)=0$,
+\[
+\sup_{0\le t\le T}\norm{P_{\le R}w(t)}_\sigma^2\le R^{-\gamma+8\delta_p}\qquad\text{for all large }R .
+\]
+Now fix a dyadic number $N$, a point $x\in\R$ and $t\in[0,T]$, and let $R\ge\max\{2N,|x|\}$ be large. Then $P_{\le N}w=P_{\le N}P_{\le R}w$. As in Step~3 of Section~\ref{subsec:proofC} the Cauchy--Schwarz inequality and \eqref{eq:sigmainv} give
+\[
+|P_{\le N}w(t,x)|\le C_N\norm{P_{\le R}w(t)}_\sigma\le C_NR^{-\frac\gamma2+4\delta_p}.
+\]
+The left side does not depend on $R$, and $4\delta_p<\frac\gamma2$. We let $R\to\infty$ and get $P_{\le N}w(t,x)=0$. This holds for all $N$, $x$ and $t\in[0,T]$. By \eqref{eq:wab} $P_{\le N}w(t,x)\to w(t,x)$ as $N\to\infty$. So $w=0$ on $[0,T]\times\R$.\qed
+
+\subsection{\texorpdfstring{The limit belongs to the class $\cX$}{The limit belongs to the class X}}\label{subsec:inX}
+
+\begin{lemma}\label{lem:inX}
+Let $1<p\le\frac{21}4$, and let $u$ be the limit in Theorem~\ref{thm:A}. Then almost surely $u\in\cX=\cX_{p,\kappa_p}$.
+\end{lemma}
+
+\begin{proof}
+If (X1) and (X2) hold for some $T$, then they hold for all smaller $T$. So it is enough to consider one $T\in\N$. Let $\theta$ and $D$ be as in \eqref{eq:param}, and let $\Gamma=\La^{\frac14-\kappa_p}$.
+
+Let $L\in\dyad$. By Proposition~\ref{prop:flow}(b) the function $u_L(t-T,x)$, $0\le t\le2T$, is a periodic solution whose value at $t=0$ has the law $\mu_L$. We apply Lemma~\ref{lem:good} with $\delta=\delta_p$ and with $2T$ in place of $T$, and we use \eqref{eq:C-hyp} for the time interval $[0,2T]$, which was verified in Section~\ref{subsec:proofA}. So there is a constant $A_0$ such that for all large $R$ and all $L\ge4R^2$ the following event $\cB_{R,L}$ has probability at least $1-CR^{-10}$: for all $t,t'\in[-T,T]$ and $x,y\in\R$ with $|x-y|\le1$ and $|t-t'|\le1$
+\begin{gather*}
+|u_L(t,x)|\le A_0\Lx x^{\frac12},\qquad|u_L(t,x)-u_L(t,y)|\le A_0\Lx x^{\frac12}|x-y|^{\frac12-\delta_p},\\
+|u_L(t,x)-u_L(t',x)|\le A_0\Lx x^{\frac12}|t-t'|^{\frac15},
+\end{gather*}
+and
+\[
+\int_J\sup_{|x-x_0|\le D}|u_L|^{p-1}dt\le\Gamma\quad\text{for all intervals }J\subset[-T,T]\text{ with }|J|\le\theta\text{ and all }|x_0|\le2R^2 .
+\]
+Let $\cB_R$ be the event that $u$ satisfies the same inequalities. All these conditions are preserved under locally uniform convergence. Almost surely $u_L\to u$ locally uniformly. So, up to an event of probability $0$, $\cB_R$ occurs if $\cB_{R,L}$ occurs for infinitely many $L$. Hence
+\[
+\PP(\cB_R)\ge\PP\bigl(\limsup_{L\to\infty}\cB_{R,L}\bigr)\ge\limsup_{L\to\infty}\PP(\cB_{R,L})\ge1-CR^{-10}.
+\]
+By the Borel--Cantelli lemma there is almost surely a random dyadic number $R_1\ge4$ such that $\cB_R$ occurs for all dyadic $R\ge R_1$. This gives (X2). It also gives (X1) with
+\[
+A=\max\{1,A_0\}\,\sup_{x\in\R}\Bigl(\frac{\log(R_1+|x|)}{\log(2+|x|)}\Bigr)^{\frac12}<\infty . \qedhere
+\]
+\end{proof}
+
+\subsection{Proof of \textup{(D2)} and \textup{(D3)}}\label{subsec:D23}
+Let $1<p\le\frac{21}4$. The spaces $C(\R;\C)$ and $C(\R\times\R;\C)$ with the topology of locally uniform convergence are Polish spaces. For fixed $T$, $A$ and $R_1$ the set of all $u$ with (X1) and (X2) is closed. It increases with $A$ and $R_1$, and it decreases when $T$ increases. So
+\[
+\cX=\bigcap_{T\in\N}\ \bigcup_{A\in\N}\ \bigcup_{R_1}\ \bigl\{u:\text{(X1) and (X2) hold with }T,A,R_1\bigr\}
+\]
+is a Borel set. The set of all solutions of \eqref{eq:NLS} is closed in $C(\R\times\R;\C)$. Hence the set
+\[
+\cS=\{u\in\cX:u\text{ is a solution of \eqref{eq:NLS}}\}
+\]
+is Borel. The map $r:\cS\to C(\R;\C)$, $r(u)=u(0)$, is continuous, and by (D1) it is injective. The theorem of Luzin and Souslin \cite[Theorem~14.3]{Ts26} says: if $X$ and $Y$ are Polish spaces, $f:X\to Y$ is a Borel map, $E\subset X$ is a Borel set and $f$ is injective on $E$, then $f(E)$ is a Borel set. We apply it to $u\mapsto u(0)$ and to the Borel subsets of $\cS$. It follows that $\Sigma:=r(\cS)$ is a Borel set and that $r^{-1}:\Sigma\to\cS$ is a Borel map. For $\vphi\in\Sigma$ and $t\in\R$ we put
+\[
+S_t\vphi=\bigl(r^{-1}(\vphi)\bigr)(t).
+\]
+
+\emph{The flow property.} By definition $S_t\vphi$ is a Borel function of $\vphi$ with values in $C(\R;\C)$, it is continuous in $t$, and $S_0\vphi=\vphi$. For $\vphi\in\Sigma$ the function $u=r^{-1}(\vphi)$, that is $u(t,x)=(S_t\vphi)(x)$, is a solution in $\cX$ with $u(0)=\vphi$. By (D1) it is the only one. Let $s\in\R$. Then $u(\cdot+s)\in\cS$, as we saw in Section~\ref{subsec:D1}. So $S_s\vphi=u(s)\in\Sigma$ and $r^{-1}(S_s\vphi)=u(\cdot+s)$. This means that $S_tS_s\vphi=u(t+s)=S_{t+s}\vphi$ for all $t\in\R$.
+
+\emph{Couplings and the measure.} Take any coupling as in Theorem~\ref{thm:A}, and let $u$ be the limit. By Theorem~\ref{thm:A} and Lemma~\ref{lem:inX} we have almost surely $u\in\cS$ and $u(0)=\vphi$. Then $\vphi\in\Sigma$ and $u=r^{-1}(\vphi)$, that is, $u(t)=S_t\vphi$ for all $t\in\R$. This is (D3). By (Q4) there is at least one such coupling. Since $\Law(\vphi)=\mu$, we get $\mu(\Sigma)=\PP(\vphi\in\Sigma)=1$. For $t\in\R$ and a Borel set $E\subset\Sigma$ we get
+\[
+\mu\bigl(S_t^{-1}(E)\bigr)=\PP(\vphi\in\Sigma,\ S_t\vphi\in E)=\PP(u(t)\in E)=\mu(E),
+\]
+because $\Law(u(t))=\mu$ by Theorem~\ref{thm:A}. This completes the proof of Theorem~\ref{thm:D}.\qed
+
+\begin{remark}\label{rem:pointwise}
+Let $1<p<5$, and let $u\in C(\R\times\R;\C)$ be a function such that for every $T\ge1$ there is $A$ with
+\[
+|u(t,x)|\le A\,(\log(2+|x|))^{\frac2{p+3}}\qquad(|t|\le T,\ x\in\R).
+\]
+Then (X2) holds with $\kappa=\kappa_p$, by the same computation as in \eqref{eq:smallp}. So for $1<p<5$ solutions with this pointwise bound and with the H\"older bounds in (X1) are uniquely determined by their values at one time. By (G1) and the proof of Lemma~\ref{lem:inX} the limit in Theorem~\ref{thm:A} satisfies the pointwise bound almost surely. For $1<p<3$ even the first bound in (X1) is sufficient, because it gives (X2) with every $\kappa<\min\{\frac14,\frac{3-p}2\}$. Compare Bourgain's uniqueness theorem \cite[Sections~3 and~4]{Bo00}, which includes $p=3$.
+\end{remark}
+
+\section{Remarks on the range of powers}\label{sec:remarks}
+
+\emph{The number $\frac{21}4$.} The proof of Theorem~\ref{thm:B} works as long as the numbers in Lemma~\ref{lem:exponents} are positive. The first one that vanishes when $p$ increases is (E2), the bound for the number of cells with a peak; this happens shortly after $p=\frac{21}4$. The powers of $\La$ in \eqref{eq:param} and in \eqref{eq:B} were chosen to be simple, not optimal. If one takes them as unknowns, then the conditions of Sections~\ref{sec:energy}, \ref{sec:one} and~\ref{sec:conv} form a linear program for each $p$. A numerical computation indicates that it has a solution for $p<5.35$ and none for $p\ge5.36$. We have not proved this, and it is not used in this paper. In any case $\frac{21}4$ is not a natural threshold.
+
+\emph{Where the method loses.} For larger $p$ the argument, as it stands, is not sufficient. It loses in four places.
+\begin{enumerate}
+\item[(1)] In \eqref{eq:MEF} the mass of a cell is estimated from its energy by H\"older's inequality, that is, by the worst case.
+\item[(2)] The force $F$ that the high frequencies exert on the truncated solution is estimated in absolute value, see Lemma~\ref{lem:truncated}(b).
+\item[(3)] The lower bound for the life-time of a peak in Step~1 of the proof of Theorem~\ref{thm:B} comes from the crude bound for $v_t$ in Lemma~\ref{lem:truncated}(c).
+\item[(4)] The factor $\exp(C_1K|\{\chi\ne0\}|)$ in Lemma~\ref{lem:moments} comes from the energy at high frequencies. It limits the number $n_*$ of cells for which (G3) can be proved by a union bound.
+\end{enumerate}
+
+\emph{The powers $p\le5$.} In \cite{BS26} the case $p=5$ needs an iteration over short time intervals in which $R$ decreases \cite[Lemma~5.5]{BS26}. In Proposition~\ref{prop:difference} this is not necessary: under the hypotheses \eqref{eq:C-param} the exponent in \eqref{eq:difference} is $o(\log R)$ for every fixed $T$. The hypothesis \eqref{eq:average} follows for $p<5$ from the bound for the maximum, and for $p=5$ from Theorem~\ref{thm:B}.
+
+\emph{The formal proof.} The repository \cite{Br26} contains formal proofs of \cite[Theorem~1.1]{BS26} for $3\le p\le5$, of the bound for the maximum of samples of $\mu_L$ and of the coupling for all $p>1$, and of the periodic flow for $3\le p\le5$. Proposition~\ref{prop:flow} and Theorem~\ref{thm:A} for $p<3$ and for $p>5$ are not covered by it, and neither are Theorems~\ref{thm:B}, \ref{thm:C} and~\ref{thm:D}.
+
+\begin{thebibliography}{CKSTT04}
+\raggedright
+
+\bibitem[BaL22]{BaL22}
+N.~Barashkov and P.~Laarne, \emph{Invariance of $\phi^4$ measure under nonlinear wave and Schr\"odinger equations on the plane}, Ann. Fenn. Math. \textbf{51} (2026), no.~2, 449--504; arXiv:2211.16111v5 (13 January 2026).
+
+\bibitem[Bo94]{Bo94}
+J.~Bourgain, \emph{Periodic nonlinear Schr\"odinger equation and invariant measures}, Comm. Math. Phys. \textbf{166} (1994), 1--26.
+
+\bibitem[Bo00]{Bo00}
+J.~Bourgain, \emph{Invariant measures for NLS in infinite volume}, Comm. Math. Phys. \textbf{210} (2000), 605--620.
+
+\bibitem[Bo02]{Bo02}
+J.~Bourgain, \emph{On the global Cauchy problem for the nonlinear Schr\"odinger equation}, Proc. Natl. Acad. Sci. USA \textbf{99} (2002), no.~24, 15262--15268.
+
+\bibitem[BL76]{BL76}
+H.~J. Brascamp and E.~H. Lieb, \emph{On extensions of the Brunn--Minkowski and Pr\'ekopa--Leindler theorems, including inequalities for log concave functions, and with an application to the diffusion equation}, J. Funct. Anal. \textbf{22} (1976), 366--389. (Quoted from \cite[Lemma~3.9]{BS26}; see also \cite[(1.8)]{Bo00}.)
+
+\bibitem[Br26]{Br26}
+B.~Bringmann, \emph{Invariant Gibbs measures for the one-dimensional quintic NLS in infinite volume: a Lean~4 formalization}, \url{https://github.com/bbringmann/NLSInfiniteVolume}, commit \texttt{b7735c1} (22 December 2026).
+
+\bibitem[BS26]{BS26}
+B.~Bringmann and G.~Staffilani, \emph{Invariant Gibbs measures for the one-dimensional quintic nonlinear Schr\"odinger equation in infinite volume}, preprint, arXiv:2505.22478v2 (22 December 2026; first version 28 May 2025).
+
+\bibitem[CdS20]{CdS20}
+F.~Cacciafesta and A.-S. de Suzzoni, \emph{Invariance of Gibbs measures under the flows of Hamiltonian equations on the real line}, Commun. Contemp. Math. \textbf{22} (2020), no.~2, 1950012; arXiv:1512.02069v3 (12 February 2019).
+
+\bibitem[CGT09]{CGT09}
+J.~Colliander, M.~Grillakis and N.~Tzirakis, \emph{Tensor products and correlation estimates with applications to nonlinear Schr\"odinger equations}, Comm. Pure Appl. Math. \textbf{62} (2009), 920--968; arXiv:0807.0871v2.
+
+\bibitem[CKSTT04]{CKSTT04}
+J.~Colliander, M.~Keel, G.~Staffilani, H.~Takaoka and T.~Tao, \emph{Global existence and scattering for rough solutions of a nonlinear Schr\"odinger equation on $\R^3$}, Comm. Pure Appl. Math. \textbf{57} (2004), 987--1014; arXiv:math/0301260v2.
+
+\bibitem[FKV24]{FKV24}
+J.~Forlano, R.~Killip and M.~Vi\c san, \emph{Invariant measures for mKdV and KdV in infinite volume}, preprint, arXiv:2401.04292v1 (9 January 2024).
+
+\bibitem[LRS88]{LRS88}
+J.~L. Lebowitz, H.~A. Rose and E.~R. Speer, \emph{Statistical mechanics of the nonlinear Schr\"odinger equation}, J. Stat. Phys. \textbf{50} (1988), 657--687.
+
+\bibitem[MV94]{MV94}
+H.~P. McKean and K.~L. Vaninsky, \emph{Statistical mechanics of nonlinear wave equations}, in: L.~Sirovich (ed.), Trends and Perspectives in Applied Mathematics, Appl. Math. Sci. \textbf{100}, Springer, New York, 1994, pp.~239--264.
+
+\bibitem[PV09]{PV09}
+F.~Planchon and L.~Vega, \emph{Bilinear virial identities and applications}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{42} (2009), 261--290; arXiv:0712.4076v2.
+
+\bibitem[RBT05]{RBT05}
+L.~Rey-Bellet and L.~E. Thomas, \emph{Low regularity solutions to a gently stochastic nonlinear wave equation in nonequilibrium statistical mechanics}, Stochastic Process. Appl. \textbf{115} (2005), 1041--1059; arXiv:math-ph/0312072v1.
+
+\bibitem[Ts26]{Ts26}
+A.~Tserunyan, \emph{Introduction to descriptive set theory}, lecture notes, version of 25 October 2026, \url{https://www.math.mcgill.ca/atserunyan/Teaching_notes/dst_lectures.pdf}.
+
+\bibitem[TW26]{TW26}
+L.~Tolomeo and H.~Weber, \emph{Phase transition for invariant measures of the focusing Schr\"odinger equation}, Comm. Math. Phys. \textbf{407} (2026), article~82; arXiv:2306.07697v3 (11 February 2026).
+
+\end{thebibliography}
+
+\end{document}
