@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P151, P152, P223, P262, P301, P317, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P070, P151, P152, P223, P262, P301, P317, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -870,12 +870,12 @@ problems:
   area: Convex and metric geometry
   year: 1988
   paper: Bourgain–Szarek, Israel J. Math. 62 (1988)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED (claimed)
-  our_progress: No progress yet.
-  slug: max-banach-mazur-distance-cube
-  pdf: problems/p070-max-banach-mazur-distance-cube/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-generated, with a formal proof in Lean that this project compiled and checked)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'The largest Banach–Mazur distance from an n-dimensional real normed space to the cube ℓ_∞ⁿ has the exact order n^(2/3) (log n)^(−1/6), for all n ≥ 2. Jim Broadbent, The Banach–Mazur radius of the cube (hexagon:2612.11668v1, 29 December 2026). Both bounds are new: before, the upper bound was O(n^(2/3)) (Friedland, Naor and Youssef, arXiv:2608.21112) and the lower bound c n^(2/3) (log n)^(−5/6) (Friedland, arXiv:2610.36917), and the proof builds on the methods of these two papers. The text is unrefereed; its page declares it as primarily AI-generated and not checked by a human. It comes with a complete formal proof in Lean 4. This project compiled the formal proof, compared its definitions and its statement with the question, had it accepted by a second, independent proof checker, and read the written proof without finding a gap (our check). The value of the constant is open'
 - id: P071
   title: nonsymmetric cube-distance problem
   area: Convex and metric geometry

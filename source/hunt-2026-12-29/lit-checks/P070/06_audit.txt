@@ -1,0 +1,218 @@
+project constants: 1782, theorems: 1403, axioms/opaque/unsafe: []
+CubeRadius.Spaces.radius_and_gaussian: constants used 60904 (project: 1349), axioms [Quot.sound,
+ Classical.choice,
+ propext], missing [], without value 0
+CubeRadius.main: constants used 60841 (project: 1326), axioms [Quot.sound,
+ Classical.choice,
+ propext], missing [], without value 0
+CubeRadius.Spaces.operator_bounds: constants used 60867 (project: 1327), axioms [Quot.sound,
+ Classical.choice,
+ propext], missing [], without value 0
+CubeRadius.Spaces.radius_and_gaussian : CubeRadius.Spaces.RadiusAndGaussian
+CubeRadius.main : CubeRadius.Goal
+CubeRadius.Spaces.operator_bounds : ∃ lower upper,
+  0 < lower ∧
+    0 < upper ∧
+      ∀ (dim : ℕ),
+        2 ≤ dim →
+          (∀ (Space : Type u_1) [inst : NormedAddCommGroup Space] [inst_1 : NormedSpace ℝ Space],
+              Module.finrank ℝ Space = dim →
+                ∃ iso, CubeRadius.Spaces.distortion iso ≤ upper * CubeRadius.Spaces.rate dim) ∧
+            ∃ Space x x_1,
+              Module.finrank ℝ Space = dim ∧
+                Nonempty (Space ≃L[ℝ] Fin dim → ℝ) ∧
+                  ∀ (iso : Space ≃L[ℝ] Fin dim → ℝ),
+                    lower * CubeRadius.Spaces.rate dim ≤ CubeRadius.Spaces.distortion iso
+def CubeRadius.Spaces.RadiusAndGaussian : Prop :=
+∃ (lower : ℝ) (upper : ℝ),
+  0 < lower ∧
+    0 < upper ∧
+      ∀ (dim : ℕ),
+        2 ≤ dim →
+          lower * CubeRadius.Spaces.rate dim ≤ CubeRadius.Spaces.radius dim ∧
+            CubeRadius.Spaces.radius dim ≤ upper * CubeRadius.Spaces.rate dim ∧
+              ∃ (good : Set (Fin dim × Fin (2 * dim) → ℝ)),
+                MeasurableSet good ∧
+                  1 - upper * Real.exp (-(lower * ↑dim)) ≤
+                      (MeasureTheory.Measure.pi fun (x : Fin dim × Fin (2 * dim)) =>
+                            ProbabilityTheory.gaussianReal 0 1).real
+                        good ∧
+                    ∀ sample ∈ good,
+                      ∃ (Space : Type) (x : NormedAddCommGroup Space) (x_1 : NormedSpace ℝ Space) (coord :
+                        (Fin dim → ℝ) ≃ₗ[ℝ] Space),
+                        Module.finrank ℝ Space = dim ∧
+                          (∀ (point : Fin dim → ℝ), ‖coord point‖ ≤ 1 ↔ point ∈ CubeRadius.Spaces.polar sample) ∧
+                            lower * CubeRadius.Spaces.rate dim ≤ CubeRadius.Spaces.bmDistance Space dim
+def CubeRadius.Spaces.distortion.{u_1} : {Space : Type u_1} →
+  [inst : NormedAddCommGroup Space] →
+    [inst_1 : @NormedSpace Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)] →
+      {dim : Nat} →
+        @ContinuousLinearEquiv Real Real Real.semiring Real.semiring
+            (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring))
+            (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) ⋯ ⋯ Space
+            (@UniformSpace.toTopologicalSpace Space
+              (@PseudoMetricSpace.toUniformSpace Space
+                (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+                  (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+            (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst)) (Fin dim → Real)
+            (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+              @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+            (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid)
+            (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+              inst_1)
+            (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+              (@Semiring.toModule Real Real.semiring)) →
+          Real :=
+fun {Space : Type u_1} [inst : NormedAddCommGroup Space]
+    [inst_1 : @NormedSpace Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)]
+    {dim : Nat}
+    (iso :
+      @ContinuousLinearEquiv Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring))
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) ⋯ ⋯ Space
+        (@UniformSpace.toTopologicalSpace Space
+          (@PseudoMetricSpace.toUniformSpace Space
+            (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+              (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+        (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst)) (Fin dim → Real)
+        (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+          @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+        (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid)
+        (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+          inst_1)
+        (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+          (@Semiring.toModule Real Real.semiring))) =>
+  @HMul.hMul Real Real Real (@instHMul Real Real.instMul)
+    (@norm
+      (@ContinuousLinearMap Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) Space
+        (@UniformSpace.toTopologicalSpace Space
+          (@PseudoMetricSpace.toUniformSpace Space
+            (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+              (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+        (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst)) (Fin dim → Real)
+        (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+          @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+        (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid)
+        (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+          inst_1)
+        (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+          (@Semiring.toModule Real Real.semiring)))
+      (@ContinuousLinearMap.hasOpNorm Real Real Space (Fin dim → Real)
+        (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+        (@Pi.seminormedAddCommGroup (Fin dim) (fun (a : Fin dim) => Real) (Fin.fintype dim) fun (i : Fin dim) =>
+          @NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+            (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+              (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+        (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField)
+        (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField) inst_1
+        (@Pi.normedSpace Real
+          (@NontriviallyNormedField.toNormedField Real
+            (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField))
+          (Fin dim) (fun (a : Fin dim) => Real) (Fin.fintype dim)
+          (fun (i : Fin dim) =>
+            @NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+              (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+                (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                  (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+          fun (i : Fin dim) =>
+          @InnerProductSpace.toNormedSpace Real Real Real.instRCLike
+            (@NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+              (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+                (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                  (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+            (@RCLike.toInnerProductSpaceReal Real Real.instRCLike))
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)))
+      (@ContinuousLinearEquiv.toContinuousLinearMap Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring))
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) ⋯ ⋯ Space
+        (@UniformSpace.toTopologicalSpace Space
+          (@PseudoMetricSpace.toUniformSpace Space
+            (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+              (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+        (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst)) (Fin dim → Real)
+        (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+          @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+        (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid)
+        (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+          inst_1)
+        (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+          (@Semiring.toModule Real Real.semiring))
+        iso))
+    (@norm
+      (@ContinuousLinearMap Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) (Fin dim → Real)
+        (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+          @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+        (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid) Space
+        (@UniformSpace.toTopologicalSpace Space
+          (@PseudoMetricSpace.toUniformSpace Space
+            (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+              (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+        (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst))
+        (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+          (@Semiring.toModule Real Real.semiring))
+        (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+          inst_1))
+      (@ContinuousLinearMap.hasOpNorm Real Real (Fin dim → Real) Space
+        (@Pi.seminormedAddCommGroup (Fin dim) (fun (a : Fin dim) => Real) (Fin.fintype dim) fun (i : Fin dim) =>
+          @NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+            (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+              (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+        (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+        (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField)
+        (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField)
+        (@Pi.normedSpace Real
+          (@NontriviallyNormedField.toNormedField Real
+            (@DenselyNormedField.toNontriviallyNormedField Real Real.denselyNormedField))
+          (Fin dim) (fun (a : Fin dim) => Real) (Fin.fintype dim)
+          (fun (i : Fin dim) =>
+            @NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+              (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+                (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                  (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+          fun (i : Fin dim) =>
+          @InnerProductSpace.toNormedSpace Real Real Real.instRCLike
+            (@NonUnitalSeminormedRing.toSeminormedAddCommGroup Real
+              (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing Real
+                (@SeminormedCommRing.toNonUnitalSeminormedCommRing Real
+                  (@NormedCommRing.toSeminormedCommRing Real Real.normedCommRing))))
+            (@RCLike.toInnerProductSpaceReal Real Real.instRCLike))
+        inst_1 (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)))
+      (@ContinuousLinearEquiv.toContinuousLinearMap Real Real Real.semiring Real.semiring
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring))
+        (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) ⋯ ⋯ (Fin dim → Real)
+        (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+          @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+        (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid) Space
+        (@UniformSpace.toTopologicalSpace Space
+          (@PseudoMetricSpace.toUniformSpace Space
+            (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+              (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+        (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst))
+        (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+          (@Semiring.toModule Real Real.semiring))
+        (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+          inst_1)
+        (@ContinuousLinearEquiv.symm Real Real Real.semiring Real.semiring
+          (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring))
+          (@RingHom.id Real (@Semiring.toNonAssocSemiring Real Real.semiring)) ⋯ ⋯ Space
+          (@UniformSpace.toTopologicalSpace Space
+            (@PseudoMetricSpace.toUniformSpace Space
+              (@SeminormedAddCommGroup.toPseudoMetricSpace Space
+                (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst))))
+          (@AddCommGroup.toAddCommMonoid Space (@NormedAddCommGroup.toAddCommGroup Space inst)) (Fin dim → Real)
+          (@Pi.topologicalSpace (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) =>
+            @UniformSpace.toTopologicalSpace Real (@PseudoMetricSpace.toUniformSpace Real Real.pseudoMetricSpace))
+          (@Pi.addCommMonoid (Fin dim) (fun (a : Fin dim) => Real) fun (i : Fin dim) => Real.instAddCommMonoid)
+          (@NormedSpace.toModule Real Space Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup Space inst)
+            inst_1)
+          (@Pi.Function.module (Fin dim) Real Real Real.semiring Real.instAddCommMonoid
+            (@Semiring.toModule Real Real.semiring))
+          iso)))
+
+real	0m40.089s
+user	0m26.803s
+sys	0m3.491s

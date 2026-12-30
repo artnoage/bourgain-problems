@@ -1,0 +1,64 @@
+def CubeRadius.Admissible : {n : ℕ} → (CubeRadius.Vec n → ℝ) → Prop :=
+fun {n} p =>
+  Continuous p ∧
+    (∀ (x : CubeRadius.Vec n), 0 ≤ p x) ∧
+      (∀ (x : CubeRadius.Vec n), p x = 0 ↔ x = 0) ∧
+        (∀ (a : ℝ) (x : CubeRadius.Vec n), p (a • x) = |a| * p x) ∧ ∀ (x y : CubeRadius.Vec n), p (x + y) ≤ p x + p y
+def CubeRadius.Fits : {n : ℕ} → (CubeRadius.Vec n → ℝ) → ℝ → Prop :=
+fun {n} p D => 1 ≤ D ∧ ∃ A, ∀ (x : CubeRadius.Vec n), ‖A x‖ ≤ p x ∧ p x ≤ D * ‖A x‖
+def CubeRadius.scale : ℕ → ℝ :=
+fun n => (↑n).rpow (2 / 3) / (Real.log ↑n).rpow (1 / 6)
+def CubeRadius.distance : {n : ℕ} → (CubeRadius.Vec n → ℝ) → ℝ :=
+fun {n} p => sInf {D | CubeRadius.Fits p D}
+def CubeRadius.radius : ℕ → ℝ :=
+fun n => sSup {d | ∃ p, CubeRadius.Admissible p ∧ d = CubeRadius.distance p}
+def CubeRadius.gaussianLaw : (n : ℕ) → MeasureTheory.Measure (CubeRadius.Sample n) :=
+fun n => MeasureTheory.Measure.pi fun x => ProbabilityTheory.gaussianReal 0 1
+def CubeRadius.polarGauge : {n : ℕ} → CubeRadius.Sample n → CubeRadius.Vec n → ℝ :=
+fun {n} g x => ‖fun j => ∑ i, g (i, j) * x i‖
+def CubeRadius.Goal : Prop :=
+CubeRadius.UniversalUpper ∧ CubeRadius.WitnessLower ∧ CubeRadius.RadiusOrder ∧ CubeRadius.GaussianLower
+def CubeRadius.Spaces.distortion.{u_1} : {Space : Type u_1} →
+  [inst : NormedAddCommGroup Space] → [inst_1 : NormedSpace ℝ Space] → {dim : ℕ} → (Space ≃L[ℝ] Fin dim → ℝ) → ℝ :=
+fun {Space} [NormedAddCommGroup Space] [NormedSpace ℝ Space] {dim} iso => ‖↑iso‖ * ‖↑iso.symm‖
+def CubeRadius.Spaces.bmDistance.{u_1} : (Space : Type u_1) →
+  [inst : NormedAddCommGroup Space] → [NormedSpace ℝ Space] → ℕ → ℝ :=
+fun Space [NormedAddCommGroup Space] [NormedSpace ℝ Space] dim => sInf (Set.range CubeRadius.Spaces.distortion)
+def CubeRadius.Spaces.distances : ℕ → Set ℝ :=
+fun dim => {value | ∃ Space x x_1, Module.finrank ℝ Space = dim ∧ value = CubeRadius.Spaces.bmDistance Space dim}
+def CubeRadius.Spaces.radius : ℕ → ℝ :=
+fun dim => sSup (CubeRadius.Spaces.distances dim)
+def CubeRadius.Spaces.rate : ℕ → ℝ :=
+fun dim => ↑dim ^ (2 / 3) / Real.log ↑dim ^ (1 / 6)
+def CubeRadius.Spaces.polar : {dim : ℕ} → (Fin dim × Fin (2 * dim) → ℝ) → Set (Fin dim → ℝ) :=
+fun {dim} sample =>
+  have column := fun col row => sample (row, col);
+  {point | ∀ vertex ∈ (convexHull ℝ) (Set.range column ∪ Set.range fun col => -column col), vertex ⬝ᵥ point ≤ 1}
+def CubeRadius.Spaces.RadiusAndGaussian : Prop :=
+∃ lower upper,
+  0 < lower ∧
+    0 < upper ∧
+      ∀ (dim : ℕ),
+        2 ≤ dim →
+          lower * CubeRadius.Spaces.rate dim ≤ CubeRadius.Spaces.radius dim ∧
+            CubeRadius.Spaces.radius dim ≤ upper * CubeRadius.Spaces.rate dim ∧
+              ∃ good,
+                MeasurableSet good ∧
+                  1 - upper * Real.exp (-(lower * ↑dim)) ≤
+                      (MeasureTheory.Measure.pi fun x => ProbabilityTheory.gaussianReal 0 1).real good ∧
+                    ∀ sample ∈ good,
+                      ∃ Space x x_1 coord,
+                        Module.finrank ℝ Space = dim ∧
+                          (∀ (point : Fin dim → ℝ), ‖coord point‖ ≤ 1 ↔ point ∈ CubeRadius.Spaces.polar sample) ∧
+                            lower * CubeRadius.Spaces.rate dim ≤ CubeRadius.Spaces.bmDistance Space dim
+'CubeRadius.universalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRadius.witnessLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRadius.radiusOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRadius.gaussianLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRadius.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRadius.Spaces.radius_and_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.849s
+user	0m2.919s
+sys	0m2.921s
+exit 0

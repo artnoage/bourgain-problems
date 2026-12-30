@@ -1,0 +1,75 @@
+theorem CubeRadius.Spaces.radius_and_gaussian : CubeRadius.Spaces.RadiusAndGaussian := _
+
+def CubeRadius.Spaces.RadiusAndGaussian :
+  Sort 0 :=
+  Exists
+    (fun (lower : Real) =>
+    Exists
+      (fun (upper : Real) =>
+      And (LT.lt (OfNat.ofNat 0) lower)
+        (And (LT.lt (OfNat.ofNat 0) upper)
+          (forall (dim : Nat),
+          LE.le (OfNat.ofNat 2) dim → And
+            (LE.le (HMul.hMul lower (CubeRadius.Spaces.rate dim)) (CubeRadius.Spaces.radius dim))
+            (And (LE.le (CubeRadius.Spaces.radius dim) (HMul.hMul upper (CubeRadius.Spaces.rate dim)))
+              (Exists
+                (fun (good : Set (Prod (Fin dim) (Fin (HMul.hMul (OfNat.ofNat 2) dim)) → Real)) =>
+                And (MeasurableSet good)
+                  (And
+                    (LE.le
+                      (HSub.hSub (OfNat.ofNat 1)
+                        (HMul.hMul upper (Real.exp (Neg.neg (HMul.hMul lower (Nat.cast dim))))))
+                      (MeasureTheory.Measure.real
+                        (MeasureTheory.Measure.pi
+                          (fun (x._@.CubeRadius.Spaces.3975124544._hygCtx._hyg.138 :
+                              Prod (Fin dim) (Fin (HMul.hMul (OfNat.ofNat 2) dim))) =>
+                          ProbabilityTheory.gaussianReal (OfNat.ofNat 0) (OfNat.ofNat 1))) good))
+                    (forall (sample : Prod (Fin dim) (Fin (HMul.hMul (OfNat.ofNat 2) dim)) → Real),
+                    Membership.mem good sample → Exists
+                      (fun (Space : Type 0) =>
+                      Exists
+                        (fun (x._@.CubeRadius.Spaces.3975124544._hygCtx._hyg.191 : NormedAddCommGroup Space) =>
+                        Exists
+                          (fun (x._@.CubeRadius.Spaces.3975124544._hygCtx._hyg.199 : NormedSpace Real Space) =>
+                          Exists
+                            (fun (coord : LinearEquiv (RingHom.id Real) (Fin dim → Real) Space) =>
+                            And (Eq (Module.finrank Real Space) dim)
+                              (And
+                                (forall (point : Fin dim → Real),
+                                Iff (LE.le (Norm.norm (DFunLike.coe coord point)) (OfNat.ofNat 1))
+                                  (Membership.mem (CubeRadius.Spaces.polar sample) point))
+                                (LE.le (HMul.hMul lower (CubeRadius.Spaces.rate dim))
+                                  (CubeRadius.Spaces.bmDistance Space dim))))))))))))))))
+
+def CubeRadius.Spaces.radius (a._@._internal._hyg.0 : Nat) : Real :=
+  SupSet.sSup (CubeRadius.Spaces.distances a._@._internal._hyg.0)
+
+def CubeRadius.Spaces.distances (dim : Nat) : Set Real :=
+  Set.ofPred
+    (fun (value : Real) =>
+    Exists
+      (fun (Space : Type 0) =>
+      Exists
+        (fun (x._@.CubeRadius.Spaces.4197897124._hygCtx._hyg.27 : NormedAddCommGroup Space) =>
+        Exists
+          (fun (x._@.CubeRadius.Spaces.4197897124._hygCtx._hyg.35 : NormedSpace Real Space) =>
+          And (Eq (Module.finrank Real Space) dim) (Eq value (CubeRadius.Spaces.bmDistance Space dim))))))
+
+def CubeRadius.Spaces.bmDistance.{u_1} (Space : Type u_1) :
+  forall [inst._@.CubeRadius.Spaces.1374581161._hygCtx._hyg.3 : NormedAddCommGroup Space]
+    [inst._@.CubeRadius.Spaces.1374581161._hygCtx._hyg.6 : NormedSpace Real Space],
+  Nat → Real :=
+  fun [inst._@.CubeRadius.Spaces.1374581161._hygCtx._hyg.3 : NormedAddCommGroup Space]
+    [inst._@.CubeRadius.Spaces.1374581161._hygCtx._hyg.6 : NormedSpace Real Space] (dim : Nat) =>
+  InfSet.sInf (Set.range CubeRadius.Spaces.distortion)
+
+def CubeRadius.Spaces.rate (a._@._internal._hyg.0 : Nat) : Real :=
+  HDiv.hDiv (HPow.hPow (Nat.cast a._@._internal._hyg.0) (HDiv.hDiv (OfNat.ofNat 2) (OfNat.ofNat 3)))
+    (HPow.hPow (Real.log (Nat.cast a._@._internal._hyg.0)) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 6)))
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

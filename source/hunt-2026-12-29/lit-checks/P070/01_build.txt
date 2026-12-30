@@ -1,0 +1,63 @@
+Wed Dec 30 01:41:21 AM UTC 2026
+commit: 17e65e48632a29fa649009091a2764a8ab4688f1
+git status: []
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+mathlib status: []
+✔ [6472/6570] Built CubeRadius.Target (11s)
+✔ [6474/6570] Built CubeRadius.Rounding (28s)
+✔ [6476/6570] Built CubeRadius.MatrixBasics (33s)
+✔ [6478/6570] Built CubeRadius.Interface (29s)
+✔ [6480/6570] Built CubeRadius.GaussianBasic (52s)
+✔ [6482/6570] Built CubeRadius.ScalarTail (46s)
+✔ [6483/6570] Built CubeRadius.Realize (36s)
+✔ [6486/6570] Built CubeRadius.Field (71s)
+✔ [6488/6570] Built CubeRadius.FiniteBounds (34s)
+✔ [6490/6570] Built CubeRadius.Partition (42s)
+✔ [6492/6570] Built CubeRadius.Frame (42s)
+✔ [6494/6570] Built CubeRadius.Scales (69s)
+✔ [6496/6570] Built CubeRadius.Fourth (31s)
+✔ [6498/6570] Built CubeRadius.Selection (23s)
+✔ [6500/6570] Built CubeRadius.Recombine (23s)
+✔ [6502/6570] Built CubeRadius.Budget (22s)
+✔ [6504/6570] Built CubeRadius.Euclidean (28s)
+✔ [6506/6570] Built CubeRadius.Moments (45s)
+✔ [6508/6570] Built CubeRadius.Union (24s)
+✔ [6510/6570] Built CubeRadius.Projection (12s)
+✔ [6512/6570] Built CubeRadius.Bodies (15s)
+✔ [6514/6570] Built CubeRadius.Variation (16s)
+✔ [6516/6570] Built CubeRadius.FixedTest (14s)
+✔ [6518/6570] Built CubeRadius.OptimalFrame (15s)
+✔ [6520/6570] Built CubeRadius.Generators (16s)
+✔ [6522/6570] Built CubeRadius.Potential (32s)
+✔ [6524/6570] Built CubeRadius.Normalize (14s)
+✔ [6526/6570] Built CubeRadius.ProjectionLaw (14s)
+✔ [6528/6570] Built CubeRadius.Records (16s)
+✔ [6530/6570] Built CubeRadius.Nets (22s)
+✔ [6532/6570] Built CubeRadius.Polar (18s)
+✔ [6534/6570] Built CubeRadius.NetTail (21s)
+✔ [6536/6570] Built CubeRadius.Widths (38s)
+✔ [6538/6570] Built CubeRadius.Defect (32s)
+✔ [6540/6570] Built CubeRadius.Deletion (51s)
+✔ [6542/6570] Built CubeRadius.Correlation (52s)
+✔ [6544/6570] Built CubeRadius.Exceptional (36s)
+✔ [6546/6570] Built CubeRadius.Lower (32s)
+✔ [6548/6570] Built CubeRadius.Greedy (38s)
+✔ [6550/6570] Built CubeRadius.Correction (21s)
+✔ [6552/6570] Built CubeRadius.Certificate (19s)
+✔ [6554/6570] Built CubeRadius.Ellipsoid (24s)
+✔ [6556/6570] Built CubeRadius.Draw (21s)
+✔ [6558/6570] Built CubeRadius.Costs (21s)
+✔ [6560/6570] Built CubeRadius.Shear (6.3s)
+✔ [6562/6570] Built CubeRadius.Upper (6.5s)
+✔ [6564/6570] Built CubeRadius.Main (4.2s)
+✔ [6566/6570] Built CubeRadius.Spaces (7.6s)
+✔ [6568/6570] Built CubeRadius (3.1s)
+Build completed successfully (6570 jobs).
+
+real	4m19.139s
+user	7m26.861s
+sys	2m4.312s
+lake build exit: 0
+Wed Dec 30 01:45:41 AM UTC 2026

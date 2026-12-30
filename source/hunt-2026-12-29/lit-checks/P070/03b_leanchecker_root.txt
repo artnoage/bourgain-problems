@@ -1,0 +1,22 @@
+command: lake env leanchecker --verbose CubeRadius
+start: 2026-12-30T02:10:04Z
+end: 2026-12-30T02:10:33Z
+exit code: 139
+
+kernel messages about crashes of leanchecker (command: dmesg | grep 'leanchecker.*segfault'); boot time 2026-12-29 23:39:41 UTC, numbers in brackets are seconds since boot:
+[ 8479.766180] leanchecker[15556]: segfault at d63997000a0 ip 00007f86ebc95f2c sp 00007f8513ff4a28 error 4 likely on CPU 0 (core 0, socket 0)
+[ 8479.769810] leanchecker[15558]: segfault at d63997000a0 ip 00007f86ebc95f2c sp 00007f846bff94d8 error 4
+[ 8677.164923] leanchecker[16038]: segfault at d63997000a0 ip 00007f82b8a95f2c sp 00007f81dfffc7f8 error 4 in libleanshared.so[9a94f2c,7f82b2635000+6623000] likely on CPU 1 (core 1, socket 0)
+[ 8677.167331] leanchecker[16039]: segfault at d63997000a0 ip 00007f82b8a95f2c sp 00007f819fffc018 error 4
+[ 8677.168067] leanchecker[16037]: segfault at d63997000a0 ip 00007f82b8a95f2c sp 00007f821fffe568 error 4 in libleanshared.so[9a94f2c,7f82b2635000+6623000] likely on CPU 2 (core 2, socket 0)
+[ 8724.750016] leanchecker[16134]: segfault at d63997000a0 ip 00007f85ae095f2c sp 00007f84cbffe578 error 4 likely on CPU 7 (core 7, socket 0)
+[ 8724.751031] leanchecker[16135]: segfault at d63997000a0 ip 00007f85ae095f2c sp 00007f848bffd2c8 error 4 in libleanshared.so[9a94f2c,7f85a7c35000+6623000]
+[ 8760.635655] leanchecker[16225]: segfault at d63997000a0 ip 000014d1f3c95f2c sp 000014cfcbffaaa8 error 4 likely on CPU 2 (core 2, socket 0)
+[ 8760.639846] leanchecker[16223]: segfault at d63997000a0 ip 000014d1f3c95f2c sp 000014d04bffd2c8 error 4
+[ 8760.639960] leanchecker[16220]: segfault at d63997000a0 ip 000014d1f3c95f2c sp 000014d11bffd2c8 error 4 likely on CPU 4 (core 4, socket 0)
+[ 9051.352207] leanchecker[16550]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fcf57ffb2c8 error 4 in libleanshared.so[9a94f2c,7fd1cae35000+6623000] likely on CPU 7 (core 7, socket 0)
+[ 9051.357587] leanchecker[16543]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fd137ffe2c8 error 4
+[ 9051.358754] leanchecker[16545]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fd0b7ffc2b8 error 4 in libleanshared.so[9a94f2c,7fd1cae35000+6623000] likely on CPU 6 (core 6, socket 0)
+[ 9051.360288] leanchecker[16548]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fcfd7ffd828 error 4 in libleanshared.so[9a94f2c,7fd1cae35000+6623000] likely on CPU 3 (core 3, socket 0)
+[ 9051.362138] leanchecker[16547]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fd017ffe2c8 error 4 in libleanshared.so[9a94f2c,7fd1cae35000+6623000] likely on CPU 4 (core 4, socket 0)
+[ 9051.363689] leanchecker[16549]: segfault at d63997000a0 ip 00007fd1d1295f2c sp 00007fcf97ffc2c8 error 4 in libleanshared.so[9a94f2c,7fd1cae35000+6623000] likely on CPU 0 (core 0, socket 0)
