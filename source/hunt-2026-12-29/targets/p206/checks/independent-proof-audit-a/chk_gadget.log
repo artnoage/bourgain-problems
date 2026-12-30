@@ -1,0 +1,47 @@
+m = 22  G(y+e1/2)+G(y) = 0.0
+sampling noise ~ 0.012909944487358056
+(C1)  n = 4
+    mean |t|           config 0.5581   iid 0.5561   diff 0.0020
+    max_i t_i          config 0.6537   iid 0.6483   diff 0.0054
+    |sum t|            config 1.0132   iid 1.0174   diff -0.0043
+    max offdiag corr   config 0.0232   iid 0.0000   diff 0.0232
+    mean               config 0.0079   iid 0.0000   diff 0.0079
+(C3)  n = 5
+    mean |t|           config 0.5575   iid 0.5559   diff 0.0016
+    max_i t_i          config 0.7107   iid 0.7159   diff -0.0052
+    |sum t|            config 1.1280   iid 1.1350   diff -0.0069
+    max offdiag corr   config 0.0249   iid 0.0000   diff 0.0249
+    mean               config 0.0147   iid 0.0000   diff 0.0147
+typical s: max_c prod|cos| = 1.98e-04, threshold 2^{-m/8} = 1.49e-01
+(C2) j1=1 j2=1, s typical  n = 7
+    mean |t|           config 0.5544   iid 0.5561   diff -0.0017
+    max_i t_i          config 0.7970   iid 0.7973   diff -0.0003
+    |sum t|            config 1.3260   iid 1.3377   diff -0.0117
+    max offdiag corr   config 0.0385   iid 0.0000   diff 0.0385
+    mean               config 0.0116   iid 0.0000   diff 0.0116
+(C2) j1=1 j2=4, s typical  n = 7
+    mean |t|           config 0.5543   iid 0.5563   diff -0.0019
+    max_i t_i          config 0.7955   iid 0.7977   diff -0.0021
+    |sum t|            config 1.3332   iid 1.3386   diff -0.0054
+    max offdiag corr   config 0.0216   iid 0.0000   diff 0.0216
+    mean               config 0.0147   iid 0.0000   diff 0.0147
+(C2) j1=2 j2=3, s typical  n = 7
+    mean |t|           config 0.5565   iid 0.5559   diff 0.0006
+    max_i t_i          config 0.7975   iid 0.7979   diff -0.0004
+    |sum t|            config 1.3571   iid 1.3378   diff 0.0194
+    max offdiag corr   config 0.0327   iid 0.0000   diff 0.0327
+    mean               config 0.0118   iid 0.0000   diff 0.0118
+(C2) j1=1 j2=4, s = 0 (exceptional)  n = 7
+    mean |t|           config 0.5541   iid 0.5559   diff -0.0017
+    max_i t_i          config 0.6451   iid 0.7975   diff -0.1524
+    |sum t|            config 1.8456   iid 1.3353   diff 0.5103
+    max offdiag corr   config 1.0000   iid 0.0000   diff 1.0000
+    mean               config 0.0073   iid 0.0000   diff 0.0073
+m=8: proportion of Exc_5: 0.01017   bound K 2^{m/8-(m-1)/2} = 0.88388
+m=16: proportion of Exc_5: 0.00003   bound K 2^{m/8-(m-1)/2} = 0.11049
+m=32: proportion of Exc_5: 0.00000   bound K 2^{m/8-(m-1)/2} = 0.00173
+m=64: proportion of Exc_5: 0.00000   bound K 2^{m/8-(m-1)/2} = 0.00000
+
+real	0m56.642s
+user	1m7.047s
+sys	0m2.747s

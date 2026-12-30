@@ -1,0 +1,14 @@
+p=101 P=81 n=2094336; overshoot b_max=pi/2+0.166 (<= 3pi/4: True); int Q_K H_K = 2.5e-21; sup|Q_K|=1.000 sup|H_K|=0.500; points in F_0: 1659
+(1) Q_0 = Q_K, H_0 = H_K on |t|<=1/(12p): 7.8e-16 2.8e-16 ; sup|Q_0-Q_K| = 0.1083, sup|H_0-H_K| = 0.0552, 2/sqrt p = 0.1990
+   correction Q: ||psi||=2.74e-11, sup|theta w|=8.85e-09, it=9, min Rayleigh seen 0.59 [30s]
+   correction H: ||psi||=1.42e-11, sup|theta w|=4.56e-09, it=8, min Rayleigh seen 0.61 [40s]
+(2) forbidden coefficients: Q~ on {S_1=-1}: 4.9e-20, H~ on {S_1=1}: 6.8e-20; largest allowed: 1.5e-04 2.3e-04
+    sup|x~|=0.1083 sup|y~|=0.0552; zero on |t|<=1/(12p): 7.8e-16 2.8e-16; int x~y~ = -3.3e-21
+   AREA p=101: int Q_K dH_K = 0.392699082 (pi/8 = 0.392699082); int x~ dy~ = -0.392699082; int Q~ dH~ = 0.0e+00; sup|x~| sup|y~| = 5.99e-03; needed frequency >= (pi/8)/(sup sup) = 66
+p=401 P=81 n=4157568; overshoot b_max=pi/2+0.166 (<= 3pi/4: True); int Q_K H_K = -6.5e-22; sup|Q_K|=1.000 sup|H_K|=0.500; points in F_0: 829
+(1) Q_0 = Q_K, H_0 = H_K on |t|<=1/(12p): 8.9e-16 3.9e-16 ; sup|Q_0-Q_K| = 0.0523, sup|H_0-H_K| = 0.0263, 2/sqrt p = 0.0999
+   correction Q: ||psi||=4.10e-09, sup|theta w|=2.25e-06, it=11, min Rayleigh seen 0.59 [47s]
+   correction H: ||psi||=2.03e-09, sup|theta w|=1.03e-06, it=11, min Rayleigh seen 0.61 [75s]
+(2) forbidden coefficients: Q~ on {S_1=-1}: 1.5e-20, H~ on {S_1=1}: 1.7e-20; largest allowed: 3.8e-05 5.7e-05
+    sup|x~|=0.0523 sup|y~|=0.0263; zero on |t|<=1/(12p): 8.9e-16 3.9e-16; int x~y~ = 1.8e-21
+   AREA p=401: int Q_K dH_K = 0.392699082 (pi/8 = 0.392699082); int x~ dy~ = -0.392699082; int Q~ dH~ = 1.1e-16; sup|x~| sup|y~| = 1.37e-03; needed frequency >= (pi/8)/(sup sup) = 286

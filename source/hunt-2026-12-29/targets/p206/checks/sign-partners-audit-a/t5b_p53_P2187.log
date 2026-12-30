@@ -1,0 +1,20 @@
+p=53 P=2187 s=136 N=3709152
+max b = 1.7696 (pi/2=1.5708, 3pi/4=2.3562),  sum Q_K H_K = 5.55e-17, points per iota = 175
+int q dh over C (discrete) = 0.390736, pi/8 = 0.392699
+Q0-Q_K, H0-H_K for |t|<=1/(100p): 7.771561172376096e-16 3.3306690738754696e-16
+sup outside: 0.15333536832000955 0.07961644124308193  bound 2/sqrt p = 0.27472112789737807
+kappa formula error 6.337924343939728e-15
+L=254400: forbidden part sup: 2.67e-02 3.82e-02
+CG: its 16,25  res 2.1e-14,8.4e-14  smallest Ritz value (estimate of c) 5.114e-01,2.460e-01  (39s)
+forbidden spectrum after correction: Q 2.2e-20  H 4.1e-20 (max coeff 1.7e-05)
+x~,y~ on |t|<=1/(100p): 7.8e-16 3.3e-16;  sup sqrt(p)|x~| = 1.131, sqrt(p)|y~| = 0.603  (claim: <= 3)
+mean of phi: 3.4e-22   sup phi: 5.551e-03 (9/p = 1.698e-01)
+J=(): rel. smallest singular value 9.24e-03; norms sup->sup of phi->A0,A1: 125.3, 195.0;  sup a1 1.00, sup a2 4.32, avg a1a2 1.000000000000  (1021s)
+J=(0,): rel. smallest singular value 9.25e-03; norms sup->sup of phi->A0,A1: 127.0, 194.7;  sup a1 1.30, sup a2 4.32, avg a1a2 1.000000000000  (2074s)
+psi: max |fibre sum| 6.6e-17
+n_c = 5   sup|sum A_nu B_nu - phi| = 5.88e-17 (sup phi 5.55e-03)
+ nu=1 pi2: forbidden spectrum A 3.4e-20 (max 7.3e-06), B 4.6e-16 (max 7.5e-02); sup|A|/lam=0.0 sup|B|/lam=4.3;  on |t|<=1/(300p): 0.0e+00 0.0e+00
+ nu=2 pi0: forbidden spectrum A 9.9e-19 (max 5.2e-05), B 9.5e-17 (max 1.2e-02); sup|A|/lam=11.1 sup|B|/lam=1.0;  on |t|<=1/(300p): 0.0e+00 0.0e+00
+ nu=3 pi1: forbidden spectrum A 4.9e-18 (max 1.2e-04), B 1.4e-16 (max 1.3e-02); sup|A|/lam=18.4 sup|B|/lam=1.0;  on |t|<=1/(300p): 0.0e+00 0.0e+00
+ nu=4 pi0: forbidden spectrum A 5.2e-19 (max 4.1e-05), B 1.3e-16 (max 1.7e-02); sup|A|/lam=6.7 sup|B|/lam=1.0;  on |t|<=1/(300p): 0.0e+00 0.0e+00
+ nu=5 pi1: forbidden spectrum A 3.6e-18 (max 9.1e-05), B 2.0e-16 (max 1.8e-02); sup|A|/lam=9.2 sup|B|/lam=1.0;  on |t|<=1/(300p): 0.0e+00 0.0e+00

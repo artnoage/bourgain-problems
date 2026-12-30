@@ -1,0 +1,5 @@
+D= 8  eigenvalues 3.71e-17 0.000331 0.000335 0.000335 0.000339 0.0384 0.0388   mu_2*D^4 = 1.36
+D=16  eigenvalues 3.18e-17 1.67e-05 1.69e-05 1.7e-05 1.71e-05 0.0304 0.0307   mu_2*D^4 = 1.1
+D=32  eigenvalues -9.03e-17 1e-06 1e-06 1.01e-06 1.02e-06 0.0278 0.028   mu_2*D^4 = 1.05
+D=64  eigenvalues -2.01e-17 6.02e-08 6.08e-08 6.11e-08 6.14e-08 0.0146 0.015   mu_2*D^4 = 1.01
+exact direction c_j sin^2 w_j, sum c = 0: max |sum_j E_j b_j|/sum_j E_j = 2.4e-16

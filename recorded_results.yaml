@@ -183,10 +183,6 @@ P159:
   date: '2026-12-14 20:30'
   title: sqrt(q) growth of the reverse smooth Littlewood-Paley square-function constant
   keywords: [Littlewood-Paley theory, square functions, best constants, martingale inequalities, lacunary polynomials, Hahn-Banach duality, Lean formalization]
-P206:
-  date: '2026-12-14 20:30'
-  title: Pauli partners with hat f = +- hat g and different winding numbers (Bourgain-Kozma)
-  keywords: [winding number, Fourier coefficients, phase retrieval, Pauli problem, circle maps, Rudin-Shapiro polynomials, Lean formalization]
 P215:
   date: '2026-12-14 20:30'
   title: Joint distribution of consecutive modular roots (Bourgain-Shparlinski)
@@ -443,3 +439,7 @@ P136:
   date: '2026-12-30 09:56'
   title: 'Nekhoroshev stability for perturbed cubic NLS on the circle: true for all entire data, false in a fixed strip, almost trivial for Sobolev data'
   keywords: [Nekhoroshev stability, nonlinear Schrödinger equation on the circle, actions of small analytic data, convexity, Arnold diffusion, almost optimal stability times]
+P206:
+  date: '2026-12-30 10:43'
+  title: 'Continuous circle maps with hat g = +- hat f at every frequency and different winding numbers: the answer to the question of Bourgain and Kozma is yes'
+  keywords: [winding number, Fourier coefficients, signs of Fourier coefficients, phase retrieval, Pauli problem, circle maps, disjoint Fourier spectra, Rudin-Shapiro polynomials, Lean formalization]

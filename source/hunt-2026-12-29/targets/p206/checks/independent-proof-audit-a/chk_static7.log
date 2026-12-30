@@ -1,0 +1,20 @@
+p=0.05 cot1+tan1+q++q- Ns=1e+06    K= 5 D=  8 Xi=40: eig -7.38e-16 0.106 0.403 0.444 0.462  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1+q++q- Ns=1e+06    K= 5 D= 16 Xi=40: eig 1.09e-17 0.0764 0.378 0.41 0.422  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1+q++q- Ns=5e+06    K= 5 D= 16 Xi=40: eig 6.87e-17 0.078 0.385 0.412 0.424  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1+q++q- Ns=5e+06    K= 5 D= 32 Xi=40: eig 3.5e-16 0.0553 0.064 0.29 0.405  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1 Ns=1e+06          K= 5 D=  8 Xi=40: eig -5.54e-16 0.0728 0.159 0.163 0.164  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1 Ns=1e+06          K= 5 D= 16 Xi=40: eig 5.12e-17 0.0547 0.126 0.127 0.136  corr(1st,sin2w)=1.0000000000
+Traceback (most recent call last):
+  File "chk_static7.py", line 18, in <module>
+    run(5, fam(p), 40., D, Ns, 'p=%g %s Ns=%.0e' % (p, '+'.join(use), Ns), use=use, scaled=True, prop=props()); sys.stdout.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 64, in run
+    W = np.stack([d.sample(chunk) for d in (prop or dens)], 1)
+                  ^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 16, in sample
+    def sample(self, N): return np.interp(rng.random(N), self.cdf, self.edges)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1697, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

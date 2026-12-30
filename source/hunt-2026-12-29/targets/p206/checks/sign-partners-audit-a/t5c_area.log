@@ -1,0 +1,15 @@
+p=13 P=243 s=15 N=808704
+max b = 1.7696 (pi/2=1.5708, 3pi/4=2.3562),  sum Q_K H_K = 1.67e-16, points per iota = 156
+int q dh over C (discrete) = 0.390222, pi/8 = 0.392699
+Q0-Q_K, H0-H_K for |t|<=1/(100p): 3.3306690738754696e-16 2.220446049250313e-16
+sup outside: 0.32896794824742787 0.1918979698109996  bound 2/sqrt p = 0.5547001962252291
+kappa formula error 6.949232954281495e-16
+L=62400: forbidden part sup: 2.58e-02 3.67e-02
+CG: its 15,26  res 5.6e-14,3.5e-14  smallest Ritz value (estimate of c) 5.399e-01,2.510e-01  (11s)
+forbidden spectrum after correction: Q 2.2e-19  H 9.4e-20 (max coeff 6.5e-05)
+x~,y~ on |t|<=1/(100p): 3.3e-16 2.2e-16;  sup sqrt(p)|x~| = 1.202, sqrt(p)|y~| = 0.720  (claim: <= 3)
+area identity: int Q~ dH~ = 0.00e+00 (must be 0), int x~ dy~ = -0.390222363, -int Q_K dH_K = -0.390222363
+
+real	0m13.311s
+user	0m27.079s
+sys	0m0.594s

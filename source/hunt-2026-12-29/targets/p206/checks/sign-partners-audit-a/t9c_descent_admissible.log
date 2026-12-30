@@ -1,0 +1,10 @@
+nu_P of the zero set of theta: 2  |R-| = 6  |R0| = 7  2s = 2
+default sign on T^2: forbidden Q 1.2e-04 -> 3.5e-18, H 4.0e-03 -> 9.2e-17; its 34,187; eig 2.31e-02,6.02e-04; sup change 2.7e-03,4.2e-01
+sup|Q^C| 1.00, sup|H^C| 1.06, sup|Q^C H^C| 2.9e-03, mean 6.3e-20; on r1-nbhd of F^C: 0.0e+00
+N1=3^5=243 (N1>=16(L+1): True) G=64638: forbidden before: sup 1.0e-07,1.6e-04; eig 2.31e-02,6.02e-04; its 39,194; forbidden after 1.1e-18,3.7e-18; sup corr 1.4e-07,2.5e-04; flux: sup|phi0| 2.9e-03, int phi0 9.0e-20; on nbhd of F: 1.6e-05,8.2e-05  [50s]
+N1=3^6=729 (N1>=16(L+1): True) G=190998: forbidden before: sup 6.0e-09,4.3e-07; eig 2.31e-02,6.02e-04; its 39,205; forbidden after 1.4e-18,3.0e-18; sup corr 8.9e-09,4.9e-07; flux: sup|phi0| 2.8e-03, int phi0 2.4e-20; on nbhd of F: 7.7e-06,4.2e-05  [43s]
+N1=3^7=2187 (N1>=16(L+1): True) G=568620: forbidden before: sup 2.7e-16,1.2e-13; eig 2.31e-02,6.02e-04; its 39,196; forbidden after 4.5e-19,2.4e-18; sup corr 4.0e-16,1.9e-13; flux: sup|phi0| 2.9e-03, int phi0 2.4e-23; on nbhd of F: 1.5e-05,9.9e-05  [65s]
+
+real	3m39.939s
+user	9m7.111s
+sys	0m3.295s

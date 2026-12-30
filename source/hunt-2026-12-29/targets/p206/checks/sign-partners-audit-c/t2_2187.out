@@ -1,0 +1,18 @@
+### N_1=2187
+kink: overshoot h=0.1775, sum Q_K H_K/N=4.21e-19, max|QH| outside its support:0
+C-state Q: CG it=18, forbidden part 3.9e-15, max|active|=0.457, vanishes near F^C: 0.0e+00
+C-state H: CG it=110, forbidden part 6.2e-15, max|active|=0.598, vanishes near F^C: 0.0e+00
+  int Q^C H^C = 1.66e-17   (322s)
+step D: N_1=2187, S^D well defined (max multiplicity 1), even: True
+  Q: error before correction (l2) 2.51e-07, min |(n,k)| of a frequency landing on a forbidden one: 2183 (claim >= N_1/4-L=543); CG it=17; sup of correction 5.26e-07; forbidden part after 1.6e-17; active part on (F^C)^[r_1]: 0.0e+00
+  H: error before correction (l2) 2.33e-07, min |(n,k)| of a frequency landing on a forbidden one: 2184 (claim >= N_1/4-L=543); CG it=94; sup of correction 8.34e-07; forbidden part after 2.3e-17; active part on (F^C)^[r_1]: 0.0e+00
+step E: |phi_0|=0.104 |phi|=0.104, avg_n phi+phi_0: 8.7e-19, int phi=6.02e-19, phi on F^(2): 0.0e+00, phi_0 where den=0: 0.0e+00
+  nu_P(F^(3))=2 <= 2s=2
+  Lemma 3.2: 22 index sets J, solver error 3.4e-14
+  n_c=9 pairs; max|sum A_nu B_nu - phi|=7.8e-16
+  spectra of A_nu, B_nu respect pi^0,pi^1,pi^2 (with the (0,0) exception): max forbidden coefficient 3.6e-17; values on F^(1): 2.2e-16
+  bound: max|A|,|B| / |phi|^(1/2) = 9.23
+  (S6) for the new state: max|avg_{K_+}(x_+ y_+)|=7.8e-16
+  (S1) for k_{b+}=0: max forbidden coefficient Q 1.2e-18, H 3.4e-18
+   nu_27(F_+^sharp)/27 = 0.0741;   nu_81(F_+^sharp)/81 = 0.0370;   nu_243(F_+^sharp)/243 = 0.0370;   nu_729(F_+^sharp)/729 = 0.0357;   nu_2187(F_+^sharp)/2187 = 0.0343;   nu_6561(F_+^sharp)/6561 = 0.0341;   nu_19683(F_+^sharp)/19683 = 0.0340;   nu_59049(F_+^sharp)/59049 = 0.0340;
+time 359s

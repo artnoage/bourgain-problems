@@ -1,0 +1,25 @@
+K= 4: | |p_l+-q|-1 |<=2.2e-16, |sum p_l-4ih|<=4.4e-16, max jump of f_1 0.061; wind f_1=1, wind g_1=0; f^=g^ off KZ: 0.0e+00, f^-g^=2q^: 2.0e-17, f^+g^=(8i/K)h^: 1.4e-17
+K= 6: | |p_l+-q|-1 |<=2.2e-16, |sum p_l-4ih|<=5.6e-16, max jump of f_1 0.061; wind f_1=2, wind g_1=1; f^=g^ off KZ: 1.1e-16, f^-g^=2q^: 3.4e-17, f^+g^=(8i/K)h^: 3.8e-17
+K= 8: | |p_l+-q|-1 |<=2.2e-16, |sum p_l-4ih|<=5.6e-16, max jump of f_1 0.077; wind f_1=3, wind g_1=2; f^=g^ off KZ: 0.0e+00, f^-g^=2q^: 2.0e-17, f^+g^=(8i/K)h^: 1.1e-17
+K=12: | |p_l+-q|-1 |<=2.2e-16, |sum p_l-4ih|<=5.6e-16, max jump of f_1 0.128; wind f_1=5, wind g_1=4; f^=g^ off KZ: 2.0e-17, f^-g^=2q^: 3.6e-17, f^+g^=(8i/K)h^: 2.3e-17
+K=20: | |p_l+-q|-1 |<=2.2e-16, |sum p_l-4ih|<=5.6e-16, max jump of f_1 0.230; wind f_1=9, wind g_1=8; f^=g^ off KZ: 2.9e-17, f^-g^=2q^: 2.0e-17, f^+g^=(8i/K)h^: 1.3e-17
+ K=1 (a,b)=(3,-2): wind f=3, wind g=-2; |f^-g^| outside j+KZ: 0.0e+00; all exceptional n in j+4KdZ: True
+ K=1 (a,b)=(0,1): wind f=0, wind g=1; |f^-g^| outside j+KZ: 0.0e+00; all exceptional n in j+4KdZ: True
+ K=1 (a,b)=(-4,-1): wind f=-4, wind g=-1; |f^-g^| outside j+KZ: 0.0e+00; all exceptional n in j+4KdZ: True
+ K=1 (a,b)=(7,6): wind f=7, wind g=6; |f^-g^| outside j+KZ: 0.0e+00; all exceptional n in j+4KdZ: True
+ K=2 (a,b)=(3,-2): wind f=3, wind g=-2; |f^-g^| outside j+KZ: 3.5e-18; all exceptional n in j+4KdZ: True
+ K=2 (a,b)=(0,1): wind f=0, wind g=1; |f^-g^| outside j+KZ: 3.3e-17; all exceptional n in j+4KdZ: True
+ K=2 (a,b)=(-4,-1): wind f=-4, wind g=-1; |f^-g^| outside j+KZ: 5.6e-17; all exceptional n in j+4KdZ: True
+ K=2 (a,b)=(7,6): wind f=7, wind g=6; |f^-g^| outside j+KZ: 3.5e-18; all exceptional n in j+4KdZ: True
+ K=3 (a,b)=(3,-2): wind f=3, wind g=-2; |f^-g^| outside j+KZ: 3.2e-17; all exceptional n in j+4KdZ: True
+ K=3 (a,b)=(0,1): wind f=0, wind g=1; |f^-g^| outside j+KZ: 2.8e-17; all exceptional n in j+4KdZ: True
+ K=3 (a,b)=(-4,-1): wind f=-4, wind g=-1; |f^-g^| outside j+KZ: 3.7e-17; all exceptional n in j+4KdZ: True
+ K=3 (a,b)=(7,6): wind f=7, wind g=6; |f^-g^| outside j+KZ: 3.8e-17; all exceptional n in j+4KdZ: True
+ K=5 (a,b)=(3,-2): wind f=3, wind g=-2; |f^-g^| outside j+KZ: 1.9e-17; all exceptional n in j+4KdZ: True
+ K=5 (a,b)=(0,1): wind f=0, wind g=1; |f^-g^| outside j+KZ: 2.3e-17; all exceptional n in j+4KdZ: True
+ K=5 (a,b)=(-4,-1): wind f=-4, wind g=-1; |f^-g^| outside j+KZ: 3.1e-17; all exceptional n in j+4KdZ: True
+ K=5 (a,b)=(7,6): wind f=7, wind g=6; |f^-g^| outside j+KZ: 4.4e-17; all exceptional n in j+4KdZ: True
+
+real	0m1.453s
+user	0m1.984s
+sys	0m0.252s

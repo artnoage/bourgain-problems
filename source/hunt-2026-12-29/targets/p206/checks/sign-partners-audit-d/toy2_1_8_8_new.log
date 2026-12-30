@@ -1,0 +1,31 @@
+TYPE 1 R=8 l=10 P=81 N=3^8 n=13122 L=1443 L/N=0.220
+avg_b(xhat yhat) - q0h0: 2.220446049250313e-16
+   correction Q^B: cols=2 |V|=2598 ||psi||_2=5.31e-06 -> residual 3.5e-17, sup_t|theta w| (single col)=2.35e-04, it=63, min Rayleigh seen=0.0337  [0s]
+   correction H^B: cols=2 |V|=2520 ||psi||_2=4.40e-06 -> residual 2.2e-17, sup_t|theta w| (single col)=2.07e-04, it=60, min Rayleigh seen=0.0375  [1s]
+   forbidden coefficients of Q^B, H^B: 6.7e-18 2.2e-18
+sizes: sup|A_G|=0.060 sup|B_G|=0.217, W1 max 1.010, W1 for rho>=4eps2: 1.9e-18
+avg_n(x^C* y^C*): sup over (t,a) = 3.0e-07
+claim 5.7(2): sup of columns of Q^C* with k_gad!=0, S_gad=-1: 4.5e-16 ; of H^C* with S_gad=+1: 6.7e-16
+nu_P(theta_C)=9, |R-|=40, |R0|=41
+   correction Q^C: cols=158 |V|=2598 ||psi||_2=8.23e-05 -> residual 1.8e-16, sup_t|theta w| (single col)=3.90e-03, it=375, min Rayleigh seen=0.00114  [152s]
+   correction H^C: cols=158 |V|=2520 ||psi||_2=1.57e-04 -> residual 1.2e-16, sup_t|theta w| (single col)=1.93e-02, it=298, min Rayleigh seen=0.00158  [281s]
+forbidden coefficients of Q^C, H^C w.r.t. S^C: 5.8e-17 2.2e-17
+on W_G: sup|x y|=9.4e-11 ; on W_G minus F_G: sup|x|,|y| = 9.2e-18 1.8e-16
+active part after step C: sup|x^C|=0.6053 sup|y^C|=0.5326 (alpha=1, 8/R bound of the text for smooth version; here chi<=0.263 off B); frozen parts sup 856.2, 985.6
+avg_n(x^C y^C) sup = 1.2e-06 ; near F_0: sup|x^C|,|y^C| for |t|<=.014: 4.4e-16 4.4e-16
+step D: wrong-sign part of Q^down: max coeff 2.4e-07, l2 6.1e-06 ; of H^down: 9.1e-07, 8.3e-06
+sup|phi_0| = 1.17e-06, int phi_0 = -1.06e-12, int Q H = -1.06e-12, int Q_f H_f = 9.3e-17
+step E: |avg_n phi + phi_0| sup = 2.6e-23, sup|phi|=1.17e-06, int phi=1.06e-12
+nu_P(F^(3)) = 9 (AB), 3 (other); 2s = 10
+   class AB: sheets violating nesting: 0, number of different J so far: 5
+   class oth: sheets violating nesting: 0, number of different J so far: 8
+Lemma 3.4: sup|sum A_nu B_nu - phi| = 2.5e-18 (sup|phi| = 1.2e-06); n_c = 649; sup|A_nu|,|B_nu| <= 23940.8, 9.2 times ||phi||^(1/2) = 1.1e-03; zero on F^(1): 1.8e-15
+   (0,0)-coefficient of the A of the pi^2 pair (mean over t and v): 9.8e-10
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^2 AB', np.float64(4.186701918492618e-22), np.float64(1.9477438343917978e-19), np.float64(5.185273956441504e-10))
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^0 AB beta=5', np.float64(2.255081371833415e-16), np.float64(3.9285242013938957e-16), 0)
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^0 oth beta=77', np.float64(1.627663037360815e-14), np.float64(4.758451338549013e-16), 0)
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^0 oth beta=68', np.float64(1.5622626975994162e-14), np.float64(4.758451338549013e-16), 0)
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^0 oth beta=129', np.float64(1.1079871147443426e-14), np.float64(4.758451338549011e-16), 0)
+   spectra (largest forbidden coefficient of A, of B; (0,0)-coefficient of A): ('pi^0 oth beta=139', np.float64(1.0163808812001564e-14), np.float64(4.758451338549011e-16), 0)
+(S6) of the new state: sup|avg(x_+ y_+)| = 2.5e-20 ; amplitude of new state: sup|x^D|=0.6053, sup|y^D|=0.5326 plus sqrt3*C*||phi||^(1/2)
+[292 s]

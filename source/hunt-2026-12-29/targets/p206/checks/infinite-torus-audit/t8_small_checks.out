@@ -1,0 +1,12 @@
+Lemma 8.1: vectors M tested 392  violations 0
+Lemma 8.2: zero-free members of V(T) tested 2551  max |int |F|^2 theta'| = 1.3988810110276972e-14
+Lemma 9.2: runs 20  max residual 6.1e-06  min |p|/|p_0| = 0.805  min coordinate 1.9e-03  max iterations 199999
+static cone, kappa=0.1: mean |residual| for 6 random targets orthogonal to sin2psi <= 0.0e+00;  for the target 1+kappa*sin2psi: 0.050
+static cone, kappa=0.3: mean |residual| for 6 random targets orthogonal to sin2psi <= 0.0e+00;  for the target 1+kappa*sin2psi: 0.150
+static cone, kappa=0.5: mean |residual| for 6 random targets orthogonal to sin2psi <= 0.0e+00;  for the target 1+kappa*sin2psi: 0.250
+static cone, kappa=0.7: mean |residual| for 6 random targets orthogonal to sin2psi <= 0.0e+00;  for the target 1+kappa*sin2psi: 0.350
+static cone, kappa=0.9: mean |residual| for 6 random targets orthogonal to sin2psi <= 0.0e+00;  for the target 1+kappa*sin2psi: 0.450
+
+real	0m39.131s
+user	0m34.979s
+sys	0m0.234s

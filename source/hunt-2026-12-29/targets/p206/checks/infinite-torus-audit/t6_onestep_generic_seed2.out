@@ -1,0 +1,20 @@
+N=4096 sites, m0=7, m=5, A=0.35, t=0.3, seed=2
+moments: <sin 2Psi> = -0.018, <sin Psi sin 2Psi> = -0.124 (law mu: 0, -0.125)
+near-resonant clusters with |sum cot| (|sum tan|) <= 0.0001: 43588 cot, 41243 tan; pairs 227;  8 s
+delta=1e-05: b/delta=0.094, g in [0.717,1.294], LP status 0 (474 s), max|energy-g|=4.7e-11, items used 4096, max clusters/site 11, min partner sin 0.81
+      sum 2|res| <= 2.67e-07   Q=2.90e-02   |f+ - f1| <= 2.25e-02 (delta^(1/4)=5.62e-02)
+      defect before: sup||f|^2-1| = 9.936e-06   after (300 random theta x 4096 sites): 5.341e-06   ratio 0.534
+delta=1e-06: b/delta=0.094, g in [0.717,1.294], LP status 0 (397 s), max|energy-g|=3.8e-11, items used 4096, max clusters/site 11, min partner sin 0.81
+      sum 2|res| <= 8.44e-08   Q=9.16e-03   |f+ - f1| <= 7.73e-03 (delta^(1/4)=3.16e-02)
+      defect before: sup||f|^2-1| = 9.936e-07   after (300 random theta x 4096 sites): 1.719e-07   ratio 0.172
+delta=1e-07: b/delta=0.094, g in [0.717,1.294], LP status 0 (421 s), max|energy-g|=2.4e-11, items used 4096, max clusters/site 11, min partner sin 0.81
+      sum 2|res| <= 2.67e-08   Q=2.90e-03   |f+ - f1| <= 2.29e-03 (delta^(1/4)=1.78e-02)
+      defect before: sup||f|^2-1| = 9.936e-08   after (300 random theta x 4096 sites): 1.986e-08   ratio 0.199
+pattern condition for the waves +-k_j: largest relative violation 4.3e-16, signs at chi=0: {-1}
+gluing: two orbits with phases at distance 3.223466922985807e-05
+      second list: items 4096 of which in the first list too: 858  LP status 0
+      v=0.00: waves 8192, sum 2|res| <= 8.44e-08, Q=9.16e-03, min partner sin 0.81, defect after 1.461e-07 (before 9.9e-07)
+      v=0.25: waves 8192, sum 2|res| <= 1.96e-07, Q=1.19e-02, min partner sin 0.81, defect after 1.776e-07 (before 9.9e-07)
+      v=0.50: waves 8192, sum 2|res| <= 2.21e-07, Q=1.23e-02, min partner sin 0.81, defect after 1.913e-07 (before 9.9e-07)
+      v=0.75: waves 8192, sum 2|res| <= 1.83e-07, Q=1.20e-02, min partner sin 0.81, defect after 1.653e-07 (before 9.9e-07)
+      v=1.00: waves 8192, sum 2|res| <= 8.88e-08, Q=9.43e-03, min partner sin 0.81, defect after 1.291e-07 (before 9.9e-07)

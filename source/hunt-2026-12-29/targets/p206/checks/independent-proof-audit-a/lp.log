@@ -1,0 +1,12 @@
+N=5 M=3 h=0.1: 3958 variables; profile E[w]: min 0.0295 median 0.606 max 4.47;  avg(E[w] sin2Psi) = 8.053e-05 (bound 2h avg w = 0.0424)
+   e = random         tol 0.1: min t = 16.1164  (Optimization terminated successfully. (H) [6s]
+   e = random signs   tol 0.1: min t = 30.5306  (Optimization terminated successfully. (H) [7s]
+   e = cos 2Psi       tol 0.1: min t = 30.4798  (Optimization terminated successfully. (H) [12s]
+   e = const          tol 0.1: min t = 30.5118  (Optimization terminated successfully. (H) [9s]
+   e = one t-slice    tol 0.1: min t = 30.4905  (Optimization terminated successfully. (H) [11s]
+   e = sin 2Psi       tol 0.1: min t = 37.1560  (Optimization terminated successfully. (H) [10s]
+N=5 M=4 h=0.02: 21216 variables; profile E[w]: min 0.0245 median 0.658 max 12.8;  avg(E[w] sin2Psi) = 7.743e-06 (bound 2h avg w = 0.0091)
+   e = random         tol 0.02: min t = 30.3328  (Optimization terminated successfully. (H) [961s]
+   e = random signs   tol 0.02: min t = None  (The problem is infeasible. (HiGHS Status) [8s]
+   e = cos 2Psi       tol 0.02: min t = None  (The problem is infeasible. (HiGHS Status) [7s]
+   e = const          tol 0.02: min t = None  (The problem is infeasible. (HiGHS Status) [10s]

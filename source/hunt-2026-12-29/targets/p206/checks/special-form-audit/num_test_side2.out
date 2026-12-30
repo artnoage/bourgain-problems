@@ -1,0 +1,12 @@
+G) q even, k odd, single symmetric kink b: -pi/2 -> pi/2
+   jump at y=1/2: 1.2e-16
+   gluing (S.2): 0.0e+00
+   max | |f|-1 | = 2.2e-16,  wind f = -2.000000000000
+   max | f(-x) + conj f(x) | = 1.2e-16
+   max |uhat| on 2+4Z = 0.0e+00,  max |vhat| on odd n = 0.0e+00
+   sheet values at y=0: [0.+1.j 0.+1.j 0.+1.j 0.+1.j]
+   -i f: max |Re(-if)(-x) - Re(-if)(x)| = 1.2e-16, max |Im(-if)(-x) + Im(-if)(x)| = 0.0e+00
+H) identities behind the parity lemma, random trigonometric polynomials with the 4-sheet pattern
+   u even, v odd: max error 7.3e-14;   u odd, v even: max error 6.6e-14
+I) S1 without hypothesis (4): cut at c_2, sheet increments / pi
+    [-0. -0. -0. -2.]  sum/2 = wind = -1.000000000  end values equal: 0.0e+00

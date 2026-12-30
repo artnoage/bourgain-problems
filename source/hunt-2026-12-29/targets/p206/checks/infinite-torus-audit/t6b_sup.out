@@ -1,0 +1,5 @@
+N=4096 sites, m0=7, m=5, A=0.35, t=0.3, seed=1
+moments: <sin 2Psi> = -0.043, <sin Psi sin 2Psi> = -0.083 (law mu: 0, -0.125)
+delta=1e-06: LP slack 1.9e-11, random theta: sup = 2.460e-07 (ratio 0.246);  independent phases, coordinate ascent at all 4096 sites: sup = 1.137e-06 (ratio 1.137), median over the sites 0.114;  first order bound 0.115, max number of phases per site 76  [585 s]
+delta=1e-07: LP slack 4.4e-05, random theta: sup = 3.077e-08 (ratio 0.308);  independent phases, coordinate ascent at all 4096 sites: sup = 4.265e-08 (ratio 0.427), median over the sites 0.074;  first order bound 0.365, max number of phases per site 76  [39 s]
+delta=1e-08: LP slack 4.9e-05, random theta: sup = 8.714e-09 (ratio 0.871);  independent phases, coordinate ascent at all 4096 sites: sup = 1.160e-08 (ratio 1.160), median over the sites 0.154;  first order bound 1.154, max number of phases per site 76  [45 s]

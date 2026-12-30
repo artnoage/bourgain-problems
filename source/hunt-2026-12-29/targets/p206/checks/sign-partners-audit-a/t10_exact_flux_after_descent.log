@@ -1,0 +1,14 @@
+nu_P of the zero set of theta: 2  |R-| = 6  |R0| = 7  2s = 2
+default sign on T^2: forbidden Q 1.2e-04 -> 3.5e-18, H 4.0e-03 -> 9.2e-17; its 34,187; eig 2.31e-02,6.02e-04; sup change 2.7e-03,4.2e-01
+sup|Q^C| 1.00, sup|H^C| 1.06, sup|Q^C H^C| 2.9e-03, mean 6.3e-20; on r1-nbhd of F^C: 0.0e+00
+N1=3^5=243 (N1>=16(L+1): True) G=64638: forbidden before: sup 1.0e-07,1.6e-04; eig 2.31e-02,6.02e-04; its 39,194; forbidden after 1.1e-18,3.7e-18; sup corr 1.4e-07,2.5e-04; flux: sup|phi0| 2.9e-03, int phi0 9.0e-20; on nbhd of F: 1.6e-05,8.2e-05  [29s]
+sup|Q^D H^D| on Phi^-1(F^(2)) (interpolation error of the grid): 7.594819383023891e-10
+mean of -Q^D H^D: -9.00e-20; change made to have phi=0 on F^(2) and mean 0 on the grid: 7.59e-10
+boxes used 9576, different J 6, lambda=5.36e-02; fibrewise forbidden spectrum 1.5e-14; on Phi^-1(F^(1)): 0.0e+00; sup|A|/lam 9.3, sup|B|/lam 1.0
+global FFT: first A on {pi2=-1} 2.3e-20, first A at n=0 1.2e-20; first B off {pi2=-1}, n!=0: 4.3e-18, at n=0: 1.000000 lambda
+            sum of the A of type pi0 on |n|_P<=s: 6.0e-19; type pi1 on n=2r mod P: 1.5e-18
+total flux Q^D H^D + sum A_nu B_nu: sup 7.6e-10  (sum A_nu B_nu - phi: 2.7e-17; sup|Q^D H^D| = 2.9e-03)
+
+real	1m44.638s
+user	4m0.534s
+sys	0m0.593s

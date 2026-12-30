@@ -1,0 +1,9 @@
+P=27 s=1 ell=1073741833: kernel dimension 1 (rank 4s+1=5) in all tests: True   [1.0s, 9 sets J]
+P=81 s=5 ell=1073743129: kernel dimension 1 (rank 4s+1=21) in all tests: True   [0.1s, 18 sets J]
+P=243 s=15 ell=1073749933: kernel dimension 1 (rank 4s+1=61) in all tests: True   [0.6s, 18 sets J]
+P=729 s=45 ell=1073751391: kernel dimension 1 (rank 4s+1=181) in all tests: True   [4.5s, 18 sets J]
+P=2187 s=136 ell=1073851993: kernel dimension 1 (rank 4s+1=545) in all tests: True   [101.8s, 18 sets J]
+
+real	1m49.054s
+user	1m31.591s
+sys	0m1.509s

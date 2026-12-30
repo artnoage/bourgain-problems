@@ -1,0 +1,10 @@
+TYPE 2 R=8 l=10 P=81 N=3^10 n=118098 L=6495 L/N=0.110
+avg_b(xhat yhat) - q0h0: 2.220446049250313e-16
+   correction Q^B: cols=2 |V|=26594 ||psi||_2=2.03e-10 -> residual 4.1e-17, sup_t|theta w| (single col)=1.27e-08, it=63, min Rayleigh seen=0.0363  [4s]
+   correction H^B: cols=2 |V|=25960 ||psi||_2=1.55e-10 -> residual 2.3e-17, sup_t|theta w| (single col)=1.05e-08, it=57, min Rayleigh seen=0.0366  [7s]
+   forbidden coefficients of Q^B, H^B: 5.4e-18 1.9e-18
+sizes: sup|A_G|=0.060 sup|B_G|=0.217, W1 max 1.010, W1 for rho>=4eps2: 1.9e-18
+avg_n(x^C* y^C*): sup over (t,a) = 1.2e-11
+claim 5.7(2): sup of columns of Q^C* with k_gad!=0, S_gad=-1: 6.3e-16 ; of H^C* with S_gad=+1: 6.7e-16
+nu_P(theta_C)=9, |R-|=40, |R0|=41
+   correction Q^C: cols=158 |V|=26594 ||psi||_2=1.95e-07 -> residual 2.2e-16, sup_t|theta w| (single col)=1.15e-05, it=469, min Rayleigh seen=0.00159  [1875s]

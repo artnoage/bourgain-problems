@@ -1,0 +1,4 @@
+constraint int xi at dxi = -2.6942423986264787e-18
+  trial 0 eps 0.25: sup|e(psi)-e(-psi)-a| = 0.2401   sup e = 68.5  min e = -1.1e-14  largest |xi_i| on support = 4.450  sup m = 0.59  O[mI] err = 0.0e+00
+  trial 0 eps 0.15: sup|e(psi)-e(-psi)-a| = 0.0943   sup e = 122.4  min e = -1.8e-14  largest |xi_i| on support = 4.250  sup m = 0.59  O[mI] err = 0.0e+00
+  trial 0 eps 0.10: sup|e(psi)-e(-psi)-a| = 0.0433   sup e = 188.5  min e = -2.8e-14  largest |xi_i| on support = 4.150  sup m = 0.59  O[mI] err = 0.0e+00

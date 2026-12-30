@@ -48,14 +48,14 @@
 
 \author{Curated by Paata Ivanisvili}
 
-\date{29 December 2026}
+\date{29 December 2026; note in Section~\ref{subsec:open} added on 30 December 2026}
 
 \subjclass[2020]{Primary 42A16, 55M25; Secondary 30H10, 32B20}
 
 \keywords{Winding number, Fourier coefficients, Pauli partners, bounded variation, inner--outer factorization}
 
 \begin{abstract}
-Bourgain and Kozma (2007) constructed continuous maps $f,g:\T\to S^1$ with $|\wh f(n)|=|\wh g(n)|$ for all $n\in\Z$ and with different winding numbers, and they asked whether one can even have $\wh f(n)=\pm\wh g(n)$ for all $n$. We do not answer this question. We prove, for continuous maps with $|\wh f(n)|=|\wh g(n)|$ for all $n$, that the winding numbers are equal in two situations: first, if $g(x)-cf(x+s)$ has bounded variation for some constants $c\in S^1$ and $s$; second, if the quotients $\wh g(n)/\wh f(n)$ are signs that are $2$-periodic in $n$ for all large $n$ and for all large $-n$, or if they are constant for all large $n$ and for all large $-n$. In the second result the patterns at the two ends may be different; if they are the same, it is due to Eriksson (2026). Both results follow from formulas for the difference of the winding numbers that do not assume that all moduli are equal. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+Bourgain and Kozma (2007) constructed continuous maps $f,g:\T\to S^1$ with $|\wh f(n)|=|\wh g(n)|$ for all $n\in\Z$ and with different winding numbers, and they asked whether one can even have $\wh f(n)=\pm\wh g(n)$ for all $n$. We do not answer this question here; a positive answer was found one day later (see Section~\ref{subsec:open}). We prove, for continuous maps with $|\wh f(n)|=|\wh g(n)|$ for all $n$, that the winding numbers are equal in two situations: first, if $g(x)-cf(x+s)$ has bounded variation for some constants $c\in S^1$ and $s$; second, if the quotients $\wh g(n)/\wh f(n)$ are signs that are $2$-periodic in $n$ for all large $n$ and for all large $-n$, or if they are constant for all large $n$ and for all large $-n$. In the second result the patterns at the two ends may be different; if they are the same, it is due to Eriksson (2026). Both results follow from formulas for the difference of the winding numbers that do not assume that all moduli are equal. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
 \end{abstract}
 
 \maketitle
@@ -71,7 +71,7 @@ So the moduli of the Fourier coefficients of a smooth map determine its winding 
 \begin{quote}
 ``Another interesting question which we cannot address at this time is whether one can strengthen $|\wh f(n)|=|\wh g(n)|$ to $\wh f(n)=\pm\wh g(n)$.''
 \end{quote}
-We call this the \emph{sign question}. As far as we know it is open, and it stays open here. We prove two theorems that restrict the possible examples.
+We call this the \emph{sign question}. It is not answered here; see the note in Section~\ref{subsec:open}. We prove two theorems that restrict the possible examples.
 
 \subsection{Results}\label{subsec:results}
 
@@ -117,10 +117,10 @@ and the same is true for the sums over the sets $\{n:\lambda_n=(-1)^n\}$ and $\{
 
 \emph{Signs and phases.} Let $\wh g(n)=\lambda_n\wh f(n)$ with $|\lambda_n|=1$ for all $n$. Eriksson (\cite{Er26}, not refereed) proved that $\wind f=\wind g$ if $\lambda$ agrees outside a finite set with a periodic sequence \cite[Theorem~1]{Er26}. His proof gives more. The last display of that proof, up to its last equality sign, does not use that all moduli are equal. It is formula \eqref{eq:B} for all continuous $f,g:\T\to S^1$ such that $\wh g(n)=\mu_n\wh f(n)$ for $|n|\ge N$ with a periodic sequence $\mu:\Z\to S^1$ of any period. So the case $a=b$ of (B1) and the case $\sigma^+=\sigma^-$ of (B2) are due to Eriksson. He also proved that there are infinite sets $E\subset\Z$, as sparse as we like, and non-real phases $\lambda_n$, $n\in E$, such that for every choice of the signs $\lambda_n=\pm1$, $n\notin E$, there are continuous $f,g$ as above with $\wind f\ne\wind g$ \cite[Theorem~2]{Er26}.
 
-\subsection{What is new, and what stays open}\label{subsec:open}
+\subsection{What is new, and what is not treated}\label{subsec:open}
 The following is new as far as we know: Theorem~\ref{thm:A}; the case $a\ne b$ of (B1); the case $\sigma^+\ne\sigma^-$ of (B2); and Corollary~\ref{cor:sign}, except for the case $\sigma^+=\sigma^-$ in (1). In Theorem~\ref{thm:A} neither $f$ nor $g$ needs any regularity beyond continuity. For $f\equiv1$ it is Korevaar's theorem on the Abel means of continuous maps of bounded variation, and if $g-cf(\cdot+s)$ is a trigonometric polynomial, it is contained in \cite{Er26}. Our search of the literature was not exhaustive, and Theorem~\ref{thm:A} may be known to experts.
 
-The sign question itself stays open. We have neither an example with different winding numbers in which all phases are signs nor a proof that the winding numbers agree for all sequences of signs. We do not treat periodic patterns of a period larger than $2$ that are different at the two ends, conditions at one end only, signs that follow a pattern only outside an infinite set, however sparse, or maps in VMO.
+The sign question itself is not answered in this paper. \emph{Note added on 30~December 2026.} One day after this paper was written, two AI agents found that the answer is yes: for all $a,b\in\Z$ there are continuous $f,g:\T\to S^1$ with $\wh g(n)=\pm\wh f(n)$ for all $n\in\Z$, $\wind f=a$ and $\wind g=b$. The two proofs are different; one of them gives only the pairs with $a\equiv b$ modulo $2$. They are in the files \texttt{NOTE-SIGN-PARTNERS.md} and \texttt{INDEPENDENT-PROOF.md} in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/}\allowbreak\texttt{p206} of the repository \texttt{github.com/}\allowbreak\texttt{paatai/}\allowbreak\texttt{bourgain-problems}, and they are unrefereed, too. By Corollary~\ref{cor:sign}, in every such example with $a\ne b$ the functions $f-g$ and $f+g$ have unbounded variation, and the signs are not $2$-periodic at both ends. In this paper we do not treat periodic patterns of a period larger than $2$ that are different at the two ends, conditions at one end only, signs that follow a pattern only outside an infinite set, however sparse, or maps in VMO.
 
 Some limits are known. In Theorem~\ref{thm:A} the assumption of bounded variation cannot be omitted \cite{BK07}, and it cannot even be replaced by H\"older continuity with exponent $\frac13$ (\cite[Theorem~1.1]{TZ26} with $\alpha=\beta=\frac13$). In Theorem~\ref{thm:B}, for maps with equal moduli, it is not enough to prescribe $\wh g(n)$ for all $n\notin6\Z$ \cite[Theorem~1.1]{TZ26} or, if non-real phases are allowed at the exceptional $n$, outside certain sets that are as sparse as we like \cite[Theorem~2]{Er26}.
 

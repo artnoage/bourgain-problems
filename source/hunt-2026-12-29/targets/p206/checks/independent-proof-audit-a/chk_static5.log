@@ -1,0 +1,21 @@
+uniform, all types                 K= 5 D=  8 Xi=20: eig 2.45e-16 0.38 0.381 0.381 0.382  corr(1st,sin2w)=1.0000000000
+uniform, all types                 K= 5 D= 16 Xi=20: eig -1.48e-15 0.378 0.38 0.38 0.381  corr(1st,sin2w)=1.0000000000
+uniform, all types                 K= 5 D= 32 Xi=20: eig -4.27e-16 0.375 0.376 0.376 0.377  corr(1st,sin2w)=1.0000000000
+uniform, cot1+tan1                 K= 5 D=  8 Xi=20: eig 2.86e-16 0.392 0.393 0.394 0.395  corr(1st,sin2w)=1.0000000000
+uniform, cot1+tan1                 K= 5 D= 16 Xi=20: eig -4.76e-16 0.359 0.36 0.361 0.362  corr(1st,sin2w)=1.0000000000
+uniform, cot1+tan1                 K= 5 D= 32 Xi=20: eig -7.13e-16 0.346 0.346 0.347 0.349  corr(1st,sin2w)=1.0000000000
+uniform, cot1                      K= 5 D=  8 Xi=20: eig -7.38e-18 0.00761 0.00766 0.00769 0.00771  corr(1st,sin2w)=1.0000000000
+uniform, cot1                      K= 5 D= 16 Xi=20: eig 1.72e-17 0.000383 0.000384 0.000386 0.000387  corr(1st,sin2w)=1.0000000000
+uniform, cot1                      K= 5 D= 32 Xi=20: eig -2.37e-16 2.3e-05 2.3e-05 2.32e-05 2.33e-05  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1+q++q-         K= 5 D=  8 Xi=40: eig 2.43e-16 0.0876 0.237 0.319 0.375  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1+q++q-         K= 5 D= 16 Xi=40: eig -5.22e-16 0.0235 0.0767 0.0942 0.12  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1+q++q-         K= 5 D= 32 Xi=40: eig -2.39e-16 0.011 0.0221 0.0231 0.0242  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1               K= 5 D=  8 Xi=40: eig 2.42e-16 0.0725 0.154 0.159 0.162  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1               K= 5 D= 16 Xi=40: eig 4.98e-16 0.0551 0.123 0.127 0.136  corr(1st,sin2w)=1.0000000000
+few p=0.05 cot1+tan1               K= 5 D= 32 Xi=40: eig 2.3e-16 0.0176 0.0259 0.0609 0.075  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1+q++q-          K= 5 D=  8 Xi=40: eig -1.48e-16 0.0432 0.0468 0.116 0.126  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1+q++q-          K= 5 D= 16 Xi=40: eig -1.03e-16 0.0269 0.0381 0.0995 0.104  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1+q++q-          K= 5 D= 32 Xi=40: eig 3.05e-16 0.0228 0.029 0.0919 0.0941  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1                K= 5 D=  8 Xi=40: eig 2.46e-16 0.0149 0.022 0.224 0.229  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1                K= 5 D= 16 Xi=40: eig -4.34e-16 0.00394 0.0134 0.106 0.176  corr(1st,sin2w)=1.0000000000
+few p=0.2 cot1+tan1                K= 5 D= 32 Xi=40: eig -2.07e-16 0.00163 0.0117 0.0738 0.0897  corr(1st,sin2w)=1.0000000000

@@ -1,0 +1,10 @@
+(output of: python3 testG_weights.py 3 h 6 0.02, 30 Dec 2026)
+K=5 m=3 h=0.1 Xi=6 : 625 points, 2873 active lines ; profile E[w]: min 0.024 mean 0.400 max 1.751 ; <E[w] sin2Psi> = 0.0001 (h = 0.1)
+<sin Psi sin 2Psi> = -0.1232 (law: -1/8)
+(a) random signs, corrected : status 0, q/theta = 40.80
+(c) sign(sin 2Psi) uncorrected: status 0, q/theta = 106.45  ; corrected: status 0, q/theta = 40.75
+(b) sin 2Psi : status 0, q/theta = 82.34
+K=5 m=3 h=0.05 Xi=6 : 625 points, 1372 active lines ; profile E[w]: min 0.021 mean 0.361 max 2.028 ; <E[w] sin2Psi> = 0.0001 (h = 0.05)
+(a) random signs, corrected : status 0, q/theta = 52.99
+(c) sign(sin 2Psi) uncorrected: status 0, q/theta = 367.29  ; corrected: status 0, q/theta = 33.04
+(b) sin 2Psi : status 0, q/theta = 285.23

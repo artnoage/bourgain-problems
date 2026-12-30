@@ -1,0 +1,10 @@
+nodes 82 edges 223 - no cycle
+design objects: 38 ; design objects depending on L_j, L_P, L_G, N_1: none
+the big parameters are chosen in the order L_1 < L_2 < L_3 < L_P < L_G < N_1 : consistent
+  c_0(A,1)     is fixed before L_1 ; depends on big parameters: -
+  c_0(A,2)     is fixed before L_2 ; depends on big parameters: ['L_1']
+  c_0(A,3)     is fixed before L_3 ; depends on big parameters: ['L_1', 'L_2']
+  c_0(B)       is fixed before L_P ; depends on big parameters: -
+  c_0(C)       is fixed before L_G ; depends on big parameters: -
+  c_0(D),N_*   is fixed before N_1 ; depends on big parameters: ['L_1', 'L_2', 'L_3', 'L_P', 'L_G']
+C_1,C_2,C_3,R_*,R_0,C_* independent of p; p independent of all states

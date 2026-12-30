@@ -1,0 +1,25 @@
+TYPE 1 R=8 l=10 P=81 N=3^8 n=13122 L=30 L/N=0.005
+avg_b(xhat yhat) - q0h0: 2.220446049250313e-16
+   correction Q^B: cols=2 |V|=3301 ||psi||_2=3.32e-02 -> residual 1.9e-14, sup_t|theta w| (single col)=8.01e-01, it=60, min Rayleigh seen=0.0326  [0s]
+   correction H^B: cols=2 |V|=3230 ||psi||_2=4.54e-02 -> residual 2.6e-14, sup_t|theta w| (single col)=8.28e-01, it=59, min Rayleigh seen=0.0375  [1s]
+   forbidden coefficients of Q^B, H^B: 1.7e-15 3.7e-15
+sizes: sup|A_G|=0.060 sup|B_G|=0.217, W1 max 1.010, W1 for rho>=4eps2: 1.9e-18
+avg_n(x^C* y^C*): sup over (t,a) = 4.1e-01
+claim 5.7(2): sup of columns of Q^C* with k_gad!=0, S_gad=-1: 4.7e-16 ; of H^C* with S_gad=+1: 5.6e-16
+nu_P(theta_C)=9, |R-|=40, |R0|=41
+   correction Q^C: cols=158 |V|=3301 ||psi||_2=1.67e-01 -> residual 3.0e-14, sup_t|theta w| (single col)=1.92e+00, it=365, min Rayleigh seen=0.00166  [124s]
+   correction H^C: cols=158 |V|=3230 ||psi||_2=1.27e-01 -> residual 2.1e-14, sup_t|theta w| (single col)=1.04e+00, it=328, min Rayleigh seen=0.00195  [211s]
+forbidden coefficients of Q^C, H^C w.r.t. S^C: 2.2e-15 3.7e-15
+on W_G: sup|x y|=1.0e-10 ; on W_G minus F_G: sup|x|,|y| = 8.6e-17 2.2e-16
+active part after step C: sup|x^C|=298.4275 sup|y^C|=160.9049 (alpha=1, 8/R bound of the text for smooth version; here chi<=0.263 off B); frozen parts sup 952.5, 1207.5
+avg_n(x^C y^C) sup = 4.1e-01 ; near F_0: sup|x^C|,|y^C| for |t|<=.014: 4.4e-16 4.4e-16
+step D: wrong-sign part of Q^down: max coeff 2.8e-05, l2 1.9e-04 ; of H^down: 2.7e-05, 2.4e-04
+nu_P(theta_D)=9 ; |R| = 40, 41 (needed: >= 2 nu for Lemma 2.3)
+      it 200  residual 4.8e-02  [475s]
+      it 400  residual 3.3e-07  [737s]
+   step D correction Q^D: ||error||_2=2.72e-04, sup|theta_D w|=2.93e-01, it=538, min Rayleigh 0.00012, remaining forbidden coefficient 4.9e-16  [923s]
+      it 200  residual 4.9e-02  [1207s]
+      it 400  residual 1.6e-02  [1537s]
+      it 600  residual 1.2e-02  [1832s]
+      it 800  residual 3.0e-03  [2116s]
+      it 1000  residual 8.2e-04  [2382s]

@@ -1,0 +1,21 @@
+q=0             | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [k, 0, 0, 0]  v-hat(n mod 4): [0, 0, r, 0]
+k=0, q>=0       | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [0, -I*s, 0, I*s]  v-hat(n mod 4): [q, 0, 1 - q, 0]
+k=0, q=-p<=0    | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [0, s, 0, s]  v-hat(n mod 4): [-p, 0, 1 - p, 0]
+kink [c1,c2]    | u^2+v^2=1: True | DFT pattern: True | Pi = 8*C**4 - 8*I*C**3*S - 8*C**2 + 4*I*C*S + 1
+      u-hat(n mod 4): [S, 0, 0, 0]  v-hat(n mod 4): [C, 0, 0, 0]
+[c2,c3]         | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [1, 0, 0, 0]  v-hat(n mod 4): [0, 0, 0, 0]
+[0,v] in I      | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [0, 0, 0, 0]  v-hat(n mod 4): [0, 0, 1, 0]
+[u+1,1] in I    | u^2+v^2=1: True | DFT pattern: True | Pi = 1
+      u-hat(n mod 4): [0, S/2 - I*S/2, 0, S/2 + I*S/2]  v-hat(n mod 4): [0, 0, C, 0]
+kink: Pi - exp(-4ib) = 0
+c_0  (q,k)=(0,0): [(0, 1), (0, -1), (0, 1), (0, -1)]
+c_1  (q,k)=(1,0): [(0, 1), (0, 1), (0, 1), (0, 1)]  kink at b=0: (0, 1)
+c_2  kink at b=pi/2: (1, 0)  [c2,c3]: (1,0)
+c_3  (q,k)=(0,1): [(1, 0), (1, 0), (1, 0), (1, 0)]
+u+1  psi=0 : [(0, 1), (0, -1), (0, 1), (0, -1)]
+y=1  psi=pi: [(0, -1), (0, 1), (0, -1), (0, 1)]  y=0: [(0, 1), (0, -1), (0, 1), (0, -1)]  (S.2): True

@@ -1,0 +1,34 @@
+##### L=14, |n| < 2048
+P=81 L=14 |R^-|=20 |R^0|=21 nu_P(theta_D)=3 (2 nu <= |R|: True)
+  Q^C: wrong-sign part ||psi||_2=1.11e-11, correction sup|theta w|=5.81e-11, it=34, remaining forbidden coefficient 4.2e-18
+  H^C: wrong-sign part ||psi||_2=2.43e-03, correction sup|theta w|=8.34e-03, it=514, remaining forbidden coefficient 7.8e-17
+  sup|Q^C|=1.142 sup|H^C|=0.940, int Q^C H^C = -9.0e-19
+  N_1=3^4 Q: wrong-sign part max coeff 1.4e-11, l2 4.0e-11; c_0=1.133e-01; correction sup|theta_D w|=1.5e-10 (it=31); after it: forbidden coefficient 5.6e-18; on the frozen set |theta_D w|=0e+00  [17s]
+  N_1=3^4 H: wrong-sign part max coeff 5.0e-05, l2 1.3e-04; c_0=3.647e-05; correction sup|theta_D w|=3.0e-03 (it=979); after it: forbidden coefficient 2.3e-17; on the frozen set |theta_D w|=0e+00  [19s]
+        int Q^D H^D = 4.3e-19; sup of all changes 3.0e-03
+  N_1=3^5 Q: wrong-sign part max coeff 1.4e-16, l2 5.8e-16; c_0=1.133e-01; correction sup|theta_D w|=3.8e-15 (it=34); after it: forbidden coefficient 8.2e-18; on the frozen set |theta_D w|=0e+00  [20s]
+  N_1=3^5 H: wrong-sign part max coeff 2.9e-06, l2 8.7e-06; c_0=4.561e-05; correction sup|theta_D w|=3.1e-04 (it=576); after it: forbidden coefficient 1.1e-17; on the frozen set |theta_D w|=0e+00  [30s]
+        int Q^D H^D = -8.0e-20; sup of all changes 3.1e-04
+  N_1=3^6 Q: wrong-sign part max coeff 6.2e-18, l2 7.0e-17; c_0=1.133e-01; correction sup|theta_D w|=4.7e-16 (it=36); after it: forbidden coefficient 4.6e-18; on the frozen set |theta_D w|=0e+00  [32s]
+  N_1=3^6 H: wrong-sign part max coeff 6.0e-10, l2 2.6e-09; c_0=4.535e-05; correction sup|theta_D w|=2.2e-08 (it=589); after it: forbidden coefficient 1.6e-17; on the frozen set |theta_D w|=0e+00  [48s]
+        int Q^D H^D = 3.2e-20; sup of all changes 2.2e-08
+  N_1=3^7 Q: wrong-sign part max coeff 1.1e-17, l2 1.1e-16; c_0=1.134e-01; correction sup|theta_D w|=9.2e-16 (it=36); after it: forbidden coefficient 1.4e-17; on the frozen set |theta_D w|=0e+00  [52s]
+  N_1=3^7 H: wrong-sign part max coeff 9.9e-17, l2 2.4e-15; c_0=4.535e-05; correction sup|theta_D w|=1.8e-13 (it=631); after it: forbidden coefficient 1.5e-18; on the frozen set |theta_D w|=0e+00  [107s]
+        int Q^D H^D = -1.9e-19; sup of all changes 1.8e-13
+##### L=24, |n| < 2048
+P=81 L=24 |R^-|=20 |R^0|=21 nu_P(theta_D)=3 (2 nu <= |R|: True)
+  Q^C: wrong-sign part ||psi||_2=1.11e-11, correction sup|theta w|=5.81e-11, it=41, remaining forbidden coefficient 4.1e-18
+  H^C: wrong-sign part ||psi||_2=8.76e-05, correction sup|theta w|=3.37e-04, it=498, remaining forbidden coefficient 1.4e-17
+  sup|Q^C|=1.142 sup|H^C|=0.948, int Q^C H^C = 4.6e-20
+  N_1=3^4 Q: wrong-sign part max coeff 3.7e-10, l2 1.1e-09; c_0=2.412e-02; correction sup|theta_D w|=5.4e-09 (it=39); after it: forbidden coefficient 1.1e-17; on the frozen set |theta_D w|=0e+00  [32s]
+  N_1=3^4 H: wrong-sign part max coeff 1.7e-06, l2 4.6e-06; c_0=2.139e-04; correction sup|theta_D w|=5.0e-05 (it=630); after it: forbidden coefficient 1.2e-17; on the frozen set |theta_D w|=0e+00  [32s]
+        int Q^D H^D = 4.6e-19; sup of all changes 5.0e-05
+  N_1=3^5 Q: wrong-sign part max coeff 1.4e-16, l2 8.1e-16; c_0=2.420e-02; correction sup|theta_D w|=1.5e-14 (it=44); after it: forbidden coefficient 8.9e-18; on the frozen set |theta_D w|=0e+00  [33s]
+  N_1=3^5 H: wrong-sign part max coeff 9.5e-08, l2 2.9e-07; c_0=4.610e-05; correction sup|theta_D w|=4.3e-06 (it=596); after it: forbidden coefficient 1.2e-17; on the frozen set |theta_D w|=0e+00  [42s]
+        int Q^D H^D = -3.2e-19; sup of all changes 4.3e-06
+  N_1=3^6 Q: wrong-sign part max coeff 5.0e-18, l2 7.4e-17; c_0=2.420e-02; correction sup|theta_D w|=4.8e-16 (it=42); after it: forbidden coefficient 5.5e-18; on the frozen set |theta_D w|=0e+00  [43s]
+  N_1=3^6 H: wrong-sign part max coeff 1.1e-11, l2 4.8e-11; c_0=4.541e-05; correction sup|theta_D w|=3.3e-10 (it=566); after it: forbidden coefficient 1.7e-17; on the frozen set |theta_D w|=0e+00  [62s]
+        int Q^D H^D = -1.0e-21; sup of all changes 3.3e-10
+  N_1=3^7 Q: wrong-sign part max coeff 1.7e-17, l2 1.1e-16; c_0=2.420e-02; correction sup|theta_D w|=7.7e-16 (it=42); after it: forbidden coefficient 7.9e-18; on the frozen set |theta_D w|=0e+00  [67s]
+  N_1=3^7 H: wrong-sign part max coeff 1.4e-17, l2 1.4e-16; c_0=4.541e-05; correction sup|theta_D w|=7.0e-15 (it=632); after it: forbidden coefficient 1.6e-18; on the frozen set |theta_D w|=0e+00  [122s]
+        int Q^D H^D = 6.2e-21; sup of all changes 7.0e-15

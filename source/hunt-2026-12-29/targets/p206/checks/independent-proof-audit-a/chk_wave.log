@@ -1,0 +1,22 @@
+(e): sign relation error, S symmetric, S=-1 on slow, (1.2) error, max(||A#|-|A||-|res|)
+5 5 cot1 (np.float64(1.5218182408308988e-15), True, np.True_, np.float64(1.4210854715202004e-14), np.float64(-0.0006816266997127229))
+5 5 tan1 (np.float64(1.1060518526157679e-15), True, np.True_, np.float64(1.4210854715202004e-14), np.float64(-0.0002598830123217155))
+5 5 q (np.float64(1.443556787877425e-15), True, np.True_, np.float64(1.4210854715202004e-14), np.float64(-0.0026469550346366333))
+5 5 random (np.float64(1.0934428697813141e-15), True, np.True_, np.float64(1.4210854715202004e-14), np.float64(-0.008604999078828612))
+35 5 cot1 (np.float64(2.6737711109153337e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-2.169303030541414e-07))
+35 5 tan1 (np.float64(2.220446049250313e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-1.1386964455795123e-05))
+35 5 q (np.float64(2.808666774861361e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-1.1042495941637753e-05))
+35 5 random (np.float64(2.8435583831733384e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-0.00012361881526601337))
+35 7 cot1 (np.float64(7.562566735475685e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-8.231740523001463e-06))
+35 7 tan1 (np.float64(6.684427777288334e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-5.130118552187923e-12))
+35 7 q (np.float64(5.497566137053743e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-9.13714161754342e-06))
+35 7 random (np.float64(7.0810995818524236e-15), True, np.True_, np.float64(2.2737367544323206e-13), np.float64(-1.477967701646321e-05))
+carriers: distinct, bound 3 I^4 OK; e.g. [1, 4, 10, 17, 29, 52]
+(1.3) error 6.963318810448982e-13
+F in V:  1.3368855554576669e-15
+(c): before correction: max |coef| of F~ on D_-: 0.31071990783426534  after: 1.2079226507921702e-16
+(c): sign relation error of F~-Q with S=-1 on D_-: 1.2934853084802262e-15  S=-1 on slow: True
+
+real	0m1.379s
+user	0m1.120s
+sys	0m0.097s

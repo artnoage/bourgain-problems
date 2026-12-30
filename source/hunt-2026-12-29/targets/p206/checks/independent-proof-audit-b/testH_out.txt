@@ -1,0 +1,24 @@
+h=0.05: 1372 waves, LP status 0, max|Omega'|/w = 0.971 (must be <= 1), theta = 0.015
+c_1 of the chosen directions v': min 0.117, median 0.226
+waves through a point: max 23, mean 11.0
+defect before the step: sup|1-|f|^2|/delta = 2.04
+delta=1e-03  (|f+|^2-1)/delta: first order 1.624 = 1.03 h delta^-1/2 ; rest 3.4725 ; rest with Omega=w only 3.5853 ; rest without Z_2 4.11 ; |Z| 7.0e-02 |Z2| 2.6e-02
+delta=1e-05  (|f+|^2-1)/delta: first order 16.242 = 1.03 h delta^-1/2 ; rest 0.4428 ; rest with Omega=w only 0.3274 ; rest without Z_2 4.11 ; |Z| 7.0e-03 |Z2| 2.6e-04
+delta=1e-07  (|f+|^2-1)/delta: first order 162.415 = 1.03 h delta^-1/2 ; rest 0.0467 ; rest with Omega=w only 0.0458 ; rest without Z_2 4.11 ; |Z| 7.0e-04 |Z2| 2.6e-06
+delta=1e-09  (|f+|^2-1)/delta: first order 1624.154 = 1.03 h delta^-1/2 ; rest 0.0079 ; rest with Omega=w only 0.0254 ; rest without Z_2 4.11 ; |Z| 7.0e-05 |Z2| 2.6e-08
+h=0.1: 2873 waves, LP status 0, max|Omega'|/w = 0.785 (must be <= 1), theta = 0.015
+c_1 of the chosen directions v': min 0.085, median 0.226
+waves through a point: max 42, mean 23.0
+defect before the step: sup|1-|f|^2|/delta = 1.74
+delta=1e-03  (|f+|^2-1)/delta: first order 3.306 = 1.05 h delta^-1/2 ; rest 6.3203 ; rest with Omega=w only 1.3495 ; rest without Z_2 4.76 ; |Z| 7.5e-02 |Z2| 1.2e-02
+delta=1e-05  (|f+|^2-1)/delta: first order 33.061 = 1.05 h delta^-1/2 ; rest 0.5119 ; rest with Omega=w only 0.1387 ; rest without Z_2 4.76 ; |Z| 7.5e-03 |Z2| 1.2e-04
+delta=1e-07  (|f+|^2-1)/delta: first order 330.609 = 1.05 h delta^-1/2 ; rest 0.0450 ; rest with Omega=w only 0.0292 ; rest without Z_2 4.76 ; |Z| 7.5e-04 |Z2| 1.2e-06
+delta=1e-09  (|f+|^2-1)/delta: first order 3306.091 = 1.05 h delta^-1/2 ; rest 0.0141 ; rest with Omega=w only 0.0273 ; rest without Z_2 4.76 ; |Z| 7.5e-05 |Z2| 1.2e-08
+h=0.05: 1372 waves, LP status 0, max|Omega'|/w = 0.323 (must be <= 1), theta = 0.005
+c_1 of the chosen directions v': min 0.117, median 0.226
+waves through a point: max 23, mean 11.0
+defect before the step: sup|1-|f|^2|/delta = 2.03
+delta=1e-03  (|f+|^2-1)/delta: first order 2.045 = 1.29 h delta^-1/2 ; rest 2.7139 ; rest with Omega=w only 3.5748 ; rest without Z_2 4.14 ; |Z| 6.8e-02 |Z2| 2.0e-02
+delta=1e-05  (|f+|^2-1)/delta: first order 20.453 = 1.29 h delta^-1/2 ; rest 0.2388 ; rest with Omega=w only 0.3171 ; rest without Z_2 4.14 ; |Z| 6.8e-03 |Z2| 2.0e-04
+delta=1e-07  (|f+|^2-1)/delta: first order 204.528 = 1.29 h delta^-1/2 ; rest 0.0226 ; rest with Omega=w only 0.0355 ; rest without Z_2 4.14 ; |Z| 6.8e-04 |Z2| 2.0e-06
+delta=1e-09  (|f+|^2-1)/delta: first order 2045.283 = 1.29 h delta^-1/2 ; rest 0.0069 ; rest with Omega=w only 0.0135 ; rest without Z_2 4.14 ; |Z| 6.8e-05 |Z2| 2.0e-08

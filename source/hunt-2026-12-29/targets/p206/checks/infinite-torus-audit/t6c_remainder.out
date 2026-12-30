@@ -1,0 +1,6 @@
+N=4096 sites, m0=7, m=5, A=0.35, t=0.3, seed=1
+moments: <sin 2Psi> = -0.043, <sin Psi sin 2Psi> = -0.083 (law mu: 0, -0.125)
+delta=1e-06: Q=1.14e-02 Q^3/delta=1.499 | first order <= 0.115 delta | energy mismatch 3.6e-05 delta | sup|T| = 1.1346 delta = 1135 delta^1.5 (median over sites 0.1118) | sup||f+|^2-1| = 1.156 delta  [682 s]
+delta=1e-07: Q=3.62e-03 Q^3/delta=0.474 | first order <= 0.365 delta | energy mismatch 1.5e-04 delta | sup|T| = 0.3602 delta = 1139 delta^1.5 (median over sites 0.0353) | sup||f+|^2-1| = 0.429 delta  [51 s]
+delta=1e-08: Q=1.14e-03 Q^3/delta=0.150 | first order <= 1.154 delta | energy mismatch 1.7e-04 delta | sup|T| = 0.1140 delta = 1140 delta^1.5 (median over sites 0.0112) | sup||f+|^2-1| = 1.161 delta  [55 s]
+delta=1e-09: Q=3.62e-04 Q^3/delta=0.047 | first order <= 3.650 delta | energy mismatch 1.5e-04 delta | sup|T| = 0.0361 delta = 1141 delta^1.5 (median over sites 0.0035) | sup||f+|^2-1| = 3.644 delta  [45 s]

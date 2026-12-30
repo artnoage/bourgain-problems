@@ -1,0 +1,16 @@
+sites 128  items 64  target g between 0.10589181436296465 and 5.260352521704733
+min over the items of min_a |sin(Psi_a+Psi_{a+s})| : 0.8190206736294999
+   delta     sup|2Re(conj u B)|   sup||B|^2+2Re(conj u E)-2 sum|A|^2|    sup | |f+|^2-1 |     ratio to delta   ratio to delta^1.5
+  1e-02      5.37e-16              2.36e-16                       3.676e-02          3.6762           36.76
+  1e-03      1.66e-16              1.91e-17                       1.126e-03          1.1264           35.62
+  1e-04      5.66e-17              1.73e-18                       3.715e-05          0.3715           37.15
+  1e-05      1.65e-17              2.03e-19                       1.186e-06          0.1186           37.52
+  1e-06      5.49e-18              2.03e-20                       3.815e-08          0.0382           38.15
+  1e-07      1.74e-18              1.48e-21                       1.086e-09          0.0109           34.35
+  1e-08      5.34e-19              1.59e-22                       3.838e-11          0.0038           38.38
+  1e-09      1.64e-19              1.65e-23                       1.098e-12          0.0011           34.71
+pattern condition conj Fhat(-n) = +-Fhat(n) for 64 waves and 192 correction frequencies, 32768 coefficients: largest relative violation 2.733327739575322e-16 ; sign -1 at chi=0: True
+
+real	0m0.699s
+user	0m0.650s
+sys	0m0.056s

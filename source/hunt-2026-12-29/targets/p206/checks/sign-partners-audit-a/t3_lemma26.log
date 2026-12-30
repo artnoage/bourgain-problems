@@ -1,0 +1,10 @@
+e=7 P=2187 s=136: |R-|=546 (P/5=437.4), |R+|=68 (3P/100=65.6), |R0|=547; nu(3P)<=16: OK
+   with R+ read mod P instead of 3P, (ii) would fail for g_{e+1}: True
+e=8 P=6561 s=410: |R-|=1640 (P/5=1312.2), |R+|=205 (3P/100=196.8), |R0|=1641; nu(3P)<=49: OK
+   with R+ read mod P instead of 3P, (ii) would fail for g_{e+1}: True
+e=9 P=19683 s=1230: |R-|=4920 (P/5=3936.6), |R+|=615 (3P/100=590.5), |R0|=4921; nu(3P)<=147: OK
+   with R+ read mod P instead of 3P, (ii) would fail for g_{e+1}: True
+
+real	0m1.270s
+user	0m0.658s
+sys	0m0.123s

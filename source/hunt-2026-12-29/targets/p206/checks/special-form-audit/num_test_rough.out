@@ -1,0 +1,20 @@
+A. rough pairs
+  seed 0: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.092  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 3.0e-17  max|v^(4j)-q^(j)| = 1.4e-17  range b2/pi = [0.00,0.57]
+  seed 1: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.079  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 2.9e-17  max|v^(4j)-q^(j)| = 2.0e-17  range b2/pi = [0.00,0.65]
+  seed 2: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.083  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 5.6e-17  max|v^(4j)-q^(j)| = 1.6e-17  range b2/pi = [0.00,0.66]
+  seed 3: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.098  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 3.1e-17  max|v^(4j)-q^(j)| = 1.5e-17  range b2/pi = [0.00,0.60]
+  seed 4: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.083  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 3.1e-17  max|v^(4j)-q^(j)| = 2.8e-17  range b2/pi = [0.00,0.63]
+  seed 5: max||f|-1| = 3.3e-16  wind = -1.000000000000  max|d arg| = 0.094  max_{4 !| n}|u^v^| = 0.0e+00  max|u^(4j)-k^(j)| = 1.5e-17  max|v^(4j)-q^(j)| = 1.4e-17  range b2/pi = [0.00,0.70]
+B. Riemann sums on odd grids (smooth pair): max over 1<=n<=40, 4 !| n of |u^(n) v^(n)|
+   M =     1001: 2.014e-05   (even n=2 mod 4: |u^| <= 9.23e-05, odd n: |v^| <= 1.97e-05)  wind = -1.0000000000
+   M =    10001: 6.121e-07   (even n=2 mod 4: |u^| <= 1.95e-06, odd n: |v^| <= 1.93e-07)  wind = -1.0000000000
+   M =   100003: 2.500e-08   (even n=2 mod 4: |u^| <= 7.73e-08, odd n: |v^| <= 3.24e-09)  wind = -1.0000000000
+   M =  1000003: 7.580e-10   (even n=2 mod 4: |u^| <= 2.34e-09, odd n: |v^| <= 3.24e-11)  wind = -1.0000000000
+   M =  4000037: 1.977e-10   (even n=2 mod 4: |u^| <= 6.13e-10, odd n: |v^| <= 2.29e-12)  wind = -1.0000000000
+C. f(x) = f_1(-d x)
+   d = -3: wind = -3.00000000, coefficient formula error 1.4e-08, Remark 2: 0.0e+00 0.0e+00 1.4e-08
+   d = -2: wind = -2.00000000, coefficient formula error 1.1e-08, Remark 2: 0.0e+00 0.0e+00 0.0e+00
+   d = -1: wind = -1.00000000, coefficient formula error 0.0e+00, Remark 2: 0.0e+00 0.0e+00 0.0e+00
+   d =  1: wind = 1.00000000, coefficient formula error 1.1e-16, Remark 2: 0.0e+00 0.0e+00 0.0e+00
+   d =  2: wind = 2.00000000, coefficient formula error 1.1e-08, Remark 2: 0.0e+00 0.0e+00 0.0e+00
+   d =  5: wind = 5.00000000, coefficient formula error 2.5e-08, Remark 2: 0.0e+00 0.0e+00 2.5e-08

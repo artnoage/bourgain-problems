@@ -1,0 +1,15 @@
+E: starting function
+  Nx=2^10, eps1=0.0625: |conj f0^ - S f0^| <= 1.5e-16 (coefficients up to 0.22); sup|Scal conj H'|=0.577; sup|<W_0>|=0.544 (m0=4 only); sup|f0-W0|=1.455
+  Nx=2^12, eps1=0.0156: |conj f0^ - S f0^| <= 1.5e-16 (coefficients up to 0.22); sup|Scal conj H'|=0.375; sup|<W_0>|=0.544 (m0=4 only); sup|f0-W0|=1.126
+  Nx=2^14, eps1=0.0039: |conj f0^ - S f0^| <= 1.5e-16 (coefficients up to 0.22); sup|Scal conj H'|=0.188; sup|<W_0>|=0.544 (m0=4 only); sup|f0-W0|=0.829
+F: circle, P = 1 + H' + S conj H'
+  eps1=2^-4: degree < 1024, sup||P|-1| (grid) = 0.5643, winding +1.000, |(conj P)^ - S P^| <= 4.2e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.36, sum n|P^(n)|^2 = -8.9e-16
+  eps1=2^-6: degree < 4096, sup||P|-1| (grid) = 0.2920, winding +1.000, |(conj P)^ - S P^| <= 4.2e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.15, sum n|P^(n)|^2 = -2.2e-16
+  eps1=2^-8: degree < 16384, sup||P|-1| (grid) = 0.1911, winding +1.000, |(conj P)^ - S P^| <= 3.9e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.30, sum n|P^(n)|^2 = -6.7e-16
+  eps1=2^-10: degree < 65536, sup||P|-1| (grid) = 0.1043, winding +1.000, |(conj P)^ - S P^| <= 9.0e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.27, sum n|P^(n)|^2 = -8.9e-16
+  eps1=2^-12: degree < 262144, sup||P|-1| (grid) = 0.0555, winding +1.000, |(conj P)^ - S P^| <= 2.9e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.23, sum n|P^(n)|^2 = -2.2e-16
+  eps1=2^-14: degree < 1048576, sup||P|-1| (grid) = 0.0480, winding +1.000, |(conj P)^ - S P^| <= 4.6e-17, sup/(eps1 log(1/eps1))^(1/2) = 1.97, sum n|P^(n)|^2 = -8.9e-16
+
+real	0m11.795s
+user	0m6.967s
+sys	0m3.113s

@@ -1,0 +1,19 @@
+p=0.2 cot1+tan1            D= 30 Ns=2e+06  eig 1.19e-12 0.000656 0.0112 0.0457 0.0572 0.0948 0.109  corr 1.0000000000
+p=0.2 cot1+tan1            D= 60 Ns=4e+06  eig 7.23e-14 0.000372 0.00952 0.0216 0.0356 0.0418 0.0779  corr 1.0000000000
+p=0.2 cot1+tan1            D=120 Ns=8e+06  eig 5.88e-15 0.000284 0.0088 0.0188 0.0308 0.0385 0.0704  corr 1.0000000000
+p=0.05 cot1+tan1            D=240 Ns=1e+07  eig 2.15e-10 5.25e-05 0.00242 0.00569 0.0108 0.0125 0.0187  corr 0.9999999996
+p=0.2 cot1+tan1            D=240 Ns=1e+07  eig -1.77e-16 0.000273 0.00864 0.0184 0.0305 0.0384 0.0698  corr 1.0000000000
+p=0.2 cot1+tan1+q++q-      D= 30 Ns=1e+06  eig 6.36e-11 0.0224 0.0276 0.132 0.167 0.194 0.206  corr 1.0000000000
+p=0.2 cot1+tan1+q++q-      D= 60 Ns=2e+06  eig 4.82e-12 0.0177 0.0252 0.105 0.131 0.153 0.162  corr 1.0000000000
+p=0.2 cot1+tan1+q++q-      D=120 Ns=4e+06  eig 3.51e-13 0.017 0.0254 0.105 0.13 0.149 0.161  corr 1.0000000000
+Traceback (most recent call last):
+  File "chk_static9.py", line 10, in <module>
+    mu, corr = run(5, fam(p), 40., D, int(Ns), '', use=use, scaled=True, prop=props(), verbose=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 91, in run
+    pdfl = np.array([dens[a].pdf(W[i, a:a+1])[0] for i, a in enumerate(l)]) if False else np.choose(l, [dens[a].pdf(W[r, l]) for a in range(K)])
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 15, in pdf
+    def pdf(self, w): return self.v[(np.floor((w % TP)/TP*self.n).astype(int)) % self.n]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

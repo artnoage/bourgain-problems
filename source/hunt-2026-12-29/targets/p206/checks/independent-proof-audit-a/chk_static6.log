@@ -1,0 +1,16 @@
+p=0.05 cot1+tan1+q++q- Ns=4e+05    K= 5 D= 16 Xi=40: eig -5.64e-16 0.0261 0.0589 0.0807 0.123  corr(1st,sin2w)=1.0000000000
+p=0.05 cot1+tan1+q++q- Ns=2e+06    K= 5 D= 16 Xi=40: eig -3.05e-16 0.0694 0.347 0.372 0.376  corr(1st,sin2w)=1.0000000000
+Traceback (most recent call last):
+  File "chk_static6.py", line 11, in <module>
+    run(5, fam(p), 40., D, Ns, 'p=%g %s Ns=%.0e' % (p, '+'.join(use), Ns), use=use, scaled=True); sys.stdout.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 64, in run
+    W = np.stack([d.sample(chunk) for d in dens], 1)
+                  ^^^^^^^^^^^^^^^
+  File "chk_static_s.py", line 16, in sample
+    def sample(self, N): return np.interp(rng.random(N), self.cdf, self.edges)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1697, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

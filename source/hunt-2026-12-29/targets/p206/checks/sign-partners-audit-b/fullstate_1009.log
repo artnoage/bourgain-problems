@@ -1,0 +1,13 @@
+p=1009 N=79440588 e=7 P=2187 iota=9.91e-06; (S1) for k=0: 1.5e-21 2.1e-21 (CG 16,25); sup|x~|=0.0324 sup|y~|=0.0163; |x~|,|y~| on |t|<=2 iota: 1.2e-15  [623s]
+int x~ dy~ = -0.392699 (-pi/8 = -0.392699)
+int phi = -2.21e-23, sup|phi| = 2.64e-04
+   pair first   pi^2: wrong classes 8.8e-21 / 4.2e-19; sup|A|=0.000 sup|B|=0.032; on F^(1): 0.0e+00  [667s]
+   J=[0]: null directions 1, next eigenvalue 1.5e-04, sup-norm of the right inverse 193.5
+   pair beta=1  pi^0: wrong classes 2.8e-19 / 9.5e-18; sup|A|=0.054 sup|B|=0.054; on F^(1): 0.0e+00  [1445s]
+   pair beta=1  pi^1: wrong classes 7.1e-20 / 1.9e-17; sup|A|=0.071 sup|B|=0.071; on F^(1): 0.0e+00  [1482s]
+   J=[]: null directions 1, next eigenvalue 1.5e-04, sup-norm of the right inverse 193.9
+   pair beta=2  pi^0: wrong classes 4.4e-18 / 1.3e-16; sup|A|=0.054 sup|B|=0.054; on F^(1): 0.0e+00  [1628s]
+   pair beta=2  pi^1: wrong classes 5.9e-19 / 2.5e-16; sup|A|=0.071 sup|B|=0.071; on F^(1): 0.0e+00  [1669s]
+(S6): sup |x~ y~ + sum A B| = 4.1e-16;   (S1) carriers: worst 2.5e-16
+(S4): bound for sup|x|, sup|y| over all b: 0.235, 0.386  (times sqrt p: 12.3)
+(S5): max over M = 3^7..3^13 of (floor(2 iota M)+1)/M = 4.57e-04 <= 1/400;  |O| = 2 iota = 1.98e-05
