@@ -1,0 +1,12 @@
+Omega<=3|mu|: worst ratio 0.6599996038417744 (1666000, {1666000: 1}, {}, Fraction(1, 1), Fraction(1700000, 1), 1.9799988115253233, 1)
+a>=3 worst ratio 1.0  Lemma 4.8 worst ratio 0.4999999999999524
+extreme: worst ratio 0.666000666000666 (1500, {1500: 1}, {}, Fraction(3, 2), Fraction(1500, 1), 1.998001998001998, 1) 1.0 0.49995000499950004
+classes J1,J2,N 2 5 14 max nu_a {1: 1, 2: 4, 3: 13, 4: 27} bounds {1: 6, 2: 6, 3: 1331, 4: 14641}
+classes J1,J2,N 3 8 20 max nu_a {1: 1, 2: 6, 3: 31} bounds {1: 9, 2: 9, 3: 4913}
+classes J1,J2,N 2 10 30 max nu_a {1: 1, 2: 9, 3: 73} bounds {1: 11, 2: 11, 3: 9261}
+classes J1,J2,N 4 30 90 max nu_a {1: 1, 2: 27} bounds {1: 31, 2: 31}
+classes J1,J2,N 1 6 12 max nu_a {1: 1, 2: 6, 3: 24, 4: 71} bounds {1: 7, 2: 7, 3: 2197, 4: 28561}
+
+real	0m26.620s
+user	0m22.433s
+sys	0m0.039s

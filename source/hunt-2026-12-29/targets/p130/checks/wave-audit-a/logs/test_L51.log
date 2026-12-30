@@ -1,0 +1,10 @@
+(5.4): max of log2(T^s) - log2(bound) = -7712.215022710836 (must be <=0); log2 of C^s = 57032.975563452164
+r,N,J0 4 14 2 families, max classes per family (bound J0+1), worst sum/(4 n3): 12600 3 0.4655612244897959
+r,N,J0 4 14 4 families, max classes per family (bound J0+1), worst sum/(4 n3): 12600 5 0.4655612244897959
+r,N,J0 4 18 6 families, max classes per family (bound J0+1), worst sum/(4 n3): 25992 7 0.4729938271604938
+r,N,J0 5 10 3 families, max classes per family (bound J0+1), worst sum/(4 n3): 30800 4 0.4525
+r,N,J0 6 7 2 families, max classes per family (bound J0+1), worst sum/(4 n3): 37632 3 0.4336734693877551
+
+real	0m24.966s
+user	0m21.919s
+sys	0m0.082s

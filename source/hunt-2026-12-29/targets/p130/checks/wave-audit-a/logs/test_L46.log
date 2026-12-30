@@ -1,0 +1,7 @@
+new worst ratio 0.001 (to second bound 0.002) m 5 J 3 N 60 log2chi -13.0 class size 48 q1,p1 0 -9 clow (np.int64(-1), np.int64(2), np.int64(2))
+new worst ratio 0.038 (to second bound 0.084) m 6 J 1 N 300 log2chi -14.0 class size 298 q1,p1 0 -1 clow (np.int64(1),)
+cases 144 worst P/bound 0.038318125
+
+real	12m10.642s
+user	26m40.847s
+sys	0m6.292s

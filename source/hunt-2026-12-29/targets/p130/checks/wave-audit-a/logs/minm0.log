@@ -1,0 +1,106 @@
+c' = 0.001
+   all 32 inequalities hold from m_0 = 16546495 on; the last one to fail: [(0, 'Gamma_n')]
+   (4.4)                  from m_0 = 299
+   (4.11) first           from m_0 = 1
+   (4.11) second          from m_0 = 112
+   4.6(a)                 from m_0 = 24
+   4.6(c)                 from m_0 = 1
+   4.6 start, a           from m_0 = 1
+   4.6 start, b           from m_0 = 6716
+   norm of e_i            from m_0 = 595524
+   (4.16)                 from m_0 = 2000
+   Gamma_n                from m_0 = 16546495
+   J_{n+1}                from m_0 = 1
+   Theta, a<=2            from m_0 = 2000
+   Theta, a>=3            from m_0 = 720
+   (4.17) first           from m_0 = 172
+   (4.17) second          from m_0 = 34
+   Y_200                  from m_0 = 4
+   S_2 <= 2^-m            from m_0 = 635
+   S_2 against Markov     from m_0 = 5
+   Markov                 from m_0 = 92
+   4.9, F                 from m_0 = 13792080
+   4.9, u                 from m_0 = 75000
+   4.9, factor            from m_0 = 79886
+   (4.18)                 from m_0 = 28813
+   4.9, T                 from m_0 = 13792080
+   4.9, X_T               from m_0 = 10000
+   (4.10) kept, value     from m_0 = 1
+   (4.10) kept, deriv.    from m_0 = 1
+   measure of G           from m_0 = 2
+   (4.19), product        from m_0 = 4899
+   (4.19)                 from m_0 = 1001
+   Theorem 2(b)           from m_0 = 2
+   Theorem 2(c)           from m_0 = 1
+c' = 0.0005
+   all 32 inequalities hold from m_0 = 34159657 on; the last one to fail: [(0, 'Gamma_n')]
+   (4.4)                  from m_0 = 299
+   (4.11) first           from m_0 = 1
+   (4.11) second          from m_0 = 112
+   4.6(a)                 from m_0 = 24
+   4.6(c)                 from m_0 = 1
+   4.6 start, a           from m_0 = 1
+   4.6 start, b           from m_0 = 6716
+   norm of e_i            from m_0 = 595524
+   (4.16)                 from m_0 = 2000
+   Gamma_n                from m_0 = 34159657
+   J_{n+1}                from m_0 = 1
+   Theta, a<=2            from m_0 = 2000
+   Theta, a>=3            from m_0 = 720
+   (4.17) first           from m_0 = 172
+   (4.17) second          from m_0 = 34
+   Y_200                  from m_0 = 4
+   S_2 <= 2^-m            from m_0 = 635
+   S_2 against Markov     from m_0 = 5
+   Markov                 from m_0 = 92
+   4.9, F                 from m_0 = 28469714
+   4.9, u                 from m_0 = 75000
+   4.9, factor            from m_0 = 79886
+   (4.18)                 from m_0 = 28813
+   4.9, T                 from m_0 = 28469714
+   4.9, X_T               from m_0 = 10000
+   (4.10) kept, value     from m_0 = 1
+   (4.10) kept, deriv.    from m_0 = 1
+   measure of G           from m_0 = 2
+   (4.19), product        from m_0 = 4899
+   (4.19)                 from m_0 = 1001
+   Theorem 2(b)           from m_0 = 2
+   Theorem 2(c)           from m_0 = 1
+c' = 0.0001
+   all 32 inequalities hold from m_0 = 183181900 on; the last one to fail: [(0, 'Gamma_n')]
+   (4.4)                  from m_0 = 299
+   (4.11) first           from m_0 = 1
+   (4.11) second          from m_0 = 112
+   4.6(a)                 from m_0 = 24
+   4.6(c)                 from m_0 = 1
+   4.6 start, a           from m_0 = 1
+   4.6 start, b           from m_0 = 6716
+   norm of e_i            from m_0 = 595524
+   (4.16)                 from m_0 = 2000
+   Gamma_n                from m_0 = 183181900
+   J_{n+1}                from m_0 = 1
+   Theta, a<=2            from m_0 = 2000
+   Theta, a>=3            from m_0 = 720
+   (4.17) first           from m_0 = 172
+   (4.17) second          from m_0 = 34
+   Y_200                  from m_0 = 4
+   S_2 <= 2^-m            from m_0 = 635
+   S_2 against Markov     from m_0 = 5
+   Markov                 from m_0 = 92
+   4.9, F                 from m_0 = 152654916
+   4.9, u                 from m_0 = 75000
+   4.9, factor            from m_0 = 79886
+   (4.18)                 from m_0 = 28813
+   4.9, T                 from m_0 = 152654916
+   4.9, X_T               from m_0 = 10000
+   (4.10) kept, value     from m_0 = 1
+   (4.10) kept, deriv.    from m_0 = 1
+   measure of G           from m_0 = 2
+   (4.19), product        from m_0 = 4899
+   (4.19)                 from m_0 = 1001
+   Theorem 2(b)           from m_0 = 2
+   Theorem 2(c)           from m_0 = 1
+
+real	3m11.579s
+user	1m37.434s
+sys	0m0.089s

@@ -1,0 +1,15 @@
+G theta=0.5  r=0.05  max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =    7.6e+03 at j=3.6e+03   violates 4 j^(-3/2)
+G theta=0.5  r=0.1   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =        951 at j=898   violates 4 j^(-3/2)
+G theta=0.5  r=0.5   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =        7.6 at j=36   violates 4 j^(-3/2)
+G theta=0.5  r=2.0   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =      0.118 at j=2   no contradiction
+G theta=0.9  r=0.01  max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =        674 at j=293   violates 4 j^(-3/2)
+G theta=0.9  r=0.1   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =       14.5 at j=23   violates 4 j^(-3/2)
+G theta=0.9  r=0.5   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =      0.992 at j=4   no contradiction
+L sigma=1.5  r=0.2   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =    1.9e+05 at j=7.2e+10   violates 4 j^(-3/2)
+L sigma=1.5  r=0.5   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =       3.85 at j=150   no contradiction
+L sigma=1.5  r=1.0   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =     0.0528 at j=22   no contradiction
+L sigma=2.0  r=0.05  max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =   5.44e+04 at j=3.27e+06   violates 4 j^(-3/2)
+L sigma=2.0  r=0.1   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =        188 at j=2.14e+03   violates 4 j^(-3/2)
+L sigma=2.0  r=0.2   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =       4.52 at j=136   violates 4 j^(-3/2)
+L sigma=2.0  r=0.5   max_j j^(3/2) 2^(-1/2) e^(-r h(j)) =    0.00616 at j=28   no contradiction
+example theta=1/2, r=0.1, j=900: sqrt(I_j) >= 0.0352, 4 j^(-3/2) = 1.48e-04

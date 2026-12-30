@@ -1,0 +1,26 @@
+seed 7 P: {((1, -1), (0, 1)): (-4+-2i), ((-1, 1), (0, 1)): (-4+2i), ((0, -1), (0, 0)): (4+9/5i), ((0, 1), (0, 0)): (4+-9/5i), ((-1, 2), (0, 0)): (9+-3/8i), ((1, -2), (0, 0)): (9+3/8i)} I [Fraction(2, 1), Fraction(7, 1)] vs 1/3 rho 1/3
+   postponed charge vectors at level 0: [(-1, 1), (-1, 2), (1, -2), (1, -1)]
+   substep 0 lowest order of Y: 2 terms 21
+   substep 1 lowest order of Y: 3 terms 52
+   lowest order of the postponed terms in H_1: 1
+   substep 0 lowest order of Y: 2 terms 239
+   substep 1 lowest order of Y: 4 terms 153
+   substep 2 lowest order of Y: None terms 125
+   substep 3 lowest order of Y: None terms 125
+   remaining |m|<=1 terms start at order 5 omega shift [['0', '0'], ['-55969/72128', '-61321363/112086912']]
+   invariance equation holds exactly up to order 4 (truncation order 4 )
+   action integrals are exactly I_j to order 4
+   time 5.3
+seed 8 P: {((1, 1), (1, 1)): (9/4+3/2i), ((-1, -1), (1, 1)): (9/4+-3/2i), ((-1, 0), (1, 0)): (3/2+-1/2i), ((1, 0), (1, 0)): (3/2+1/2i), ((0, 2), (0, 0)): (1/4+-7/8i), ((0, -2), (0, 0)): (1/4+7/8i)} I [Fraction(2, 3), Fraction(7, 3)] vs 1/5 rho 1/2
+   postponed charge vectors at level 0: [(0, -2), (0, 2)]
+   substep 0 lowest order of Y: 3 terms 37
+   substep 1 lowest order of Y: None terms 35
+   lowest order of the postponed terms in H_1: 1
+   substep 0 lowest order of Y: 2 terms 91
+   substep 1 lowest order of Y: 4 terms 162
+   substep 2 lowest order of Y: None terms 156
+   substep 3 lowest order of Y: None terms 156
+   remaining |m|<=1 terms start at order 5 omega shift [['0', '0'], ['-4365/328', '-46269/7134400']]
+   invariance equation holds exactly up to order 4 (truncation order 4 )
+   action integrals are exactly I_j to order 4
+   time 6.1

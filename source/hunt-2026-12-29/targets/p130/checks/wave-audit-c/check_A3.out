@@ -1,0 +1,32 @@
+(1) V = 6 + (3 pi^2/8) cos x: smallest sup-norm of (e,e') over random sign vectors
+    smallest singular value of B (even only), N=80: 1.28e-14
+    J=10  odd parameters i<= 0 : worst finite sup-norm 1.721 | residual > 1/16 even with |e|,|e'|<=200: 11 of 12 | solver failures: 0
+    J=10  odd parameters i<= 1 : worst finite sup-norm 6.306 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=10  odd parameters i<= 2 : worst finite sup-norm 2.201 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=10  odd parameters i<= 4 : worst finite sup-norm 1.345 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=10  odd parameters i<=10 : worst finite sup-norm 1.083 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=20  odd parameters i<= 0 : worst finite sup-norm   -   | residual > 1/16 even with |e|,|e'|<=200: 12 of 12 | solver failures: 0
+    J=20  odd parameters i<= 1 : worst finite sup-norm 5.266 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=20  odd parameters i<= 2 : worst finite sup-norm 2.411 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=20  odd parameters i<= 4 : worst finite sup-norm 1.363 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=20  odd parameters i<=10 : worst finite sup-norm 1.057 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=40  odd parameters i<= 0 : worst finite sup-norm 1.398 | residual > 1/16 even with |e|,|e'|<=200: 11 of 12 | solver failures: 0
+    J=40  odd parameters i<= 1 : worst finite sup-norm 6.306 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=40  odd parameters i<= 2 : worst finite sup-norm 2.372 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=40  odd parameters i<= 4 : worst finite sup-norm 1.371 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=40  odd parameters i<=10 : worst finite sup-norm 1.127 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+(1b) a rough large potential in the case (F)
+    smallest singular value of B (even only): 1.159e-01
+    J=10  odd parameters i<=10 : worst finite sup-norm 1.467 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=20  odd parameters i<=10 : worst finite sup-norm 1.642 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+    J=40  odd parameters i<=10 : worst finite sup-norm 1.520 | residual > 1/16 even with |e|,|e'|<=200: 0 of 12 | solver failures: 0
+(2) Lemma 4 of the addendum to [B]: S = G^2 (x-pi/2)^2, V = A + S with A antisymmetric, w_m the dual functions of psi_j(S)^2.
+    M_mj = int psi_j(V)^2 w_m dx; the lemma needs sup_m |c_m - ...|, i.e. r = sup_m sum_j |M_mj - delta_mj| < 1, r <= C a^2 G^(-2/3).
+    A = 3 cos x          G= 5  r (N=120): 0.1577  r (N=180): 0.1577   largest entry 7.65e-02  r*G^(2/3): 0.461
+    A = 3 cos x          G=10  r (N=120): 0.0487  r (N=180): 0.0487   largest entry 2.32e-02  r*G^(2/3): 0.226
+    A = 3 cos x          G=20  r (N=120): 0.0136  r (N=180): 0.0136   largest entry 6.40e-03  r*G^(2/3): 0.100
+    A = 3 cos x          G=40  r (N=120): 0.0036  r (N=180): 0.0036   largest entry 1.68e-03  r*G^(2/3): 0.042
+    A = 6 sign(pi/2-x)   G= 5  r (N=120): 1.2309  r (N=180): 1.2309   largest entry 5.15e-01  r*G^(2/3): 3.599
+    A = 6 sign(pi/2-x)   G=10  r (N=120): 0.3934  r (N=180): 0.3935   largest entry 1.53e-01  r*G^(2/3): 1.826
+    A = 6 sign(pi/2-x)   G=20  r (N=120): 0.1065  r (N=180): 0.1066   largest entry 4.02e-02  r*G^(2/3): 0.785
+    A = 6 sign(pi/2-x)   G=40  r (N=120): 0.0273  r (N=180): 0.0273   largest entry 1.02e-02  r*G^(2/3): 0.319
