@@ -1,0 +1,48 @@
+lam (2.0, 2.0) | independent | theta2 = theta1+1/2 | U=0 | {'max_radius': 12, 'mean_radius': np.float64(8.86), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.3291860626061265e-06, 'max_radius_near0': 9}
+lam (2.0, 2.0) | independent | theta2 = theta1+1/2 | contact .05 | {'max_radius': 15, 'mean_radius': np.float64(8.87), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.6367075782453e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | independent | theta2 = theta1+1/2 | exp .05 | {'max_radius': 17, 'mean_radius': np.float64(8.92), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.3657569049605485e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | independent | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 19, 'mean_radius': np.float64(9.14), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.632434714133218e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | independent | generic | U=0 | {'max_radius': 12, 'mean_radius': np.float64(8.83), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.466524894805815e-06, 'max_radius_near0': 10}
+lam (2.0, 2.0) | independent | generic | contact .05 | {'max_radius': 14, 'mean_radius': np.float64(8.88), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.466513768150662e-06, 'max_radius_near0': 10}
+lam (2.0, 2.0) | independent | generic | exp .05 | {'max_radius': 17, 'mean_radius': np.float64(8.93), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.443362641801343e-06, 'max_radius_near0': 10}
+lam (2.0, 2.0) | independent | generic | period 2 .05 | {'max_radius': 17, 'mean_radius': np.float64(9.18), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.740686737089941e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | U=0 | {'max_radius': 16, 'mean_radius': np.float64(9.88), 'n': 1681, 'E_near_0': 0, 'min_gap': 8.9908140654682e-08, 'max_radius_near0': None}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | contact .05 | {'max_radius': 21, 'mean_radius': np.float64(9.92), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.805560716523381e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | exp .05 | {'max_radius': 22, 'mean_radius': np.float64(9.97), 'n': 1681, 'E_near_0': 0, 'min_gap': 8.56531635140545e-06, 'max_radius_near0': 9}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 17, 'mean_radius': np.float64(10.14), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.2669332128421047e-06, 'max_radius_near0': 13}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | generic | U=0 | {'max_radius': 17, 'mean_radius': np.float64(9.68), 'n': 1681, 'E_near_0': 0, 'min_gap': 5.299400429592538e-07, 'max_radius_near0': 11}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | generic | contact .05 | {'max_radius': 17, 'mean_radius': np.float64(9.72), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.3988842802348245e-05, 'max_radius_near0': 11}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | generic | exp .05 | {'max_radius': 20, 'mean_radius': np.float64(9.78), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.6393237794186675e-06, 'max_radius_near0': 11}
+lam (2.0, 2.0) | near, |w1-w2| = 1e-2 | generic | period 2 .05 | {'max_radius': 22, 'mean_radius': np.float64(10.0), 'n': 1681, 'E_near_0': 0, 'min_gap': 9.330753008907067e-06, 'max_radius_near0': 11}
+lam (2.0, 2.0) | equal | theta2 = theta1+1/2 | U=0 | {'max_radius': 40, 'mean_radius': np.float64(9.15), 'n': 1681, 'E_near_0': 41, 'min_gap': 7.516262017363908e-18, 'max_radius_near0': 40}
+lam (2.0, 2.0) | equal | theta2 = theta1+1/2 | contact .05 | {'max_radius': 40, 'mean_radius': np.float64(9.04), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.1702491902187973e-06, 'max_radius_near0': 8}
+lam (2.0, 2.0) | equal | theta2 = theta1+1/2 | exp .05 | {'max_radius': 40, 'mean_radius': np.float64(9.1), 'n': 1681, 'E_near_0': 0, 'min_gap': 9.329971025984207e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | equal | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 40, 'mean_radius': np.float64(9.39), 'n': 1681, 'E_near_0': 1, 'min_gap': 4.028919487086835e-06, 'max_radius_near0': 40}
+lam (2.0, 2.0) | equal | generic | U=0 | {'max_radius': 11, 'mean_radius': np.float64(8.6), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.1006721073181236e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | equal | generic | contact .05 | {'max_radius': 17, 'mean_radius': np.float64(8.65), 'n': 1681, 'E_near_0': 0, 'min_gap': 6.395719409080236e-07, 'max_radius_near0': 8}
+lam (2.0, 2.0) | equal | generic | exp .05 | {'max_radius': 14, 'mean_radius': np.float64(8.67), 'n': 1681, 'E_near_0': 0, 'min_gap': 4.894372117369983e-06, 'max_radius_near0': None}
+lam (2.0, 2.0) | equal | generic | period 2 .05 | {'max_radius': 17, 'mean_radius': np.float64(9.01), 'n': 1681, 'E_near_0': 0, 'min_gap': 7.743606574989181e-07, 'max_radius_near0': None}
+lam (1.5, 1.5) | independent | theta2 = theta1+1/2 | U=0 | {'max_radius': 20, 'mean_radius': np.float64(15.79), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.139708518062889e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | independent | theta2 = theta1+1/2 | contact .05 | {'max_radius': 30, 'mean_radius': np.float64(15.92), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.2549157128182173e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | independent | theta2 = theta1+1/2 | exp .05 | {'max_radius': 30, 'mean_radius': np.float64(15.87), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.1216411429113577e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | independent | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 35, 'mean_radius': np.float64(16.17), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.6533345990055182e-06, 'max_radius_near0': 15}
+lam (1.5, 1.5) | independent | generic | U=0 | {'max_radius': 19, 'mean_radius': np.float64(15.06), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.4780161956890895e-06, 'max_radius_near0': 14}
+lam (1.5, 1.5) | independent | generic | contact .05 | {'max_radius': 24, 'mean_radius': np.float64(15.13), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.9005373609614082e-06, 'max_radius_near0': 14}
+lam (1.5, 1.5) | independent | generic | exp .05 | {'max_radius': 34, 'mean_radius': np.float64(15.2), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.419381766816109e-06, 'max_radius_near0': 14}
+lam (1.5, 1.5) | independent | generic | period 2 .05 | {'max_radius': 30, 'mean_radius': np.float64(15.81), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.1179132959338034e-05, 'max_radius_near0': 16}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | U=0 | {'max_radius': 21, 'mean_radius': np.float64(16.49), 'n': 1681, 'E_near_0': 0, 'min_gap': 4.0361988573600627e-07, 'max_radius_near0': 19}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | contact .05 | {'max_radius': 34, 'mean_radius': np.float64(16.76), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.9197449835649536e-06, 'max_radius_near0': 19}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | exp .05 | {'max_radius': 30, 'mean_radius': np.float64(16.83), 'n': 1681, 'E_near_0': 0, 'min_gap': 5.480609060803943e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 33, 'mean_radius': np.float64(17.12), 'n': 1681, 'E_near_0': 0, 'min_gap': 6.503204901253667e-07, 'max_radius_near0': None}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | generic | U=0 | {'max_radius': 24, 'mean_radius': np.float64(15.86), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.4326764913595866e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | generic | contact .05 | {'max_radius': 34, 'mean_radius': np.float64(16.07), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.5817014524799333e-06, 'max_radius_near0': 16}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | generic | exp .05 | {'max_radius': 28, 'mean_radius': np.float64(16.15), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.2531094289467433e-06, 'max_radius_near0': 16}
+lam (1.5, 1.5) | near, |w1-w2| = 1e-2 | generic | period 2 .05 | {'max_radius': 35, 'mean_radius': np.float64(16.5), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.3674581307864262e-07, 'max_radius_near0': 15}
+lam (1.5, 1.5) | equal | theta2 = theta1+1/2 | U=0 | {'max_radius': 40, 'mean_radius': np.float64(14.93), 'n': 1681, 'E_near_0': 41, 'min_gap': 2.0620757077206487e-17, 'max_radius_near0': 40}
+lam (1.5, 1.5) | equal | theta2 = theta1+1/2 | contact .05 | {'max_radius': 40, 'mean_radius': np.float64(14.95), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.6314507872206008e-05, 'max_radius_near0': 14}
+lam (1.5, 1.5) | equal | theta2 = theta1+1/2 | exp .05 | {'max_radius': 40, 'mean_radius': np.float64(15.16), 'n': 1681, 'E_near_0': 0, 'min_gap': 1.112035972372638e-05, 'max_radius_near0': None}
+lam (1.5, 1.5) | equal | theta2 = theta1+1/2 | period 2 .05 | {'max_radius': 40, 'mean_radius': np.float64(15.78), 'n': 1681, 'E_near_0': 1, 'min_gap': 2.6406369393328077e-06, 'max_radius_near0': 40}
+lam (1.5, 1.5) | equal | generic | U=0 | {'max_radius': 18, 'mean_radius': np.float64(14.23), 'n': 1681, 'E_near_0': 0, 'min_gap': 6.669629014743883e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | equal | generic | contact .05 | {'max_radius': 26, 'mean_radius': np.float64(14.34), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.0471368120666966e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | equal | generic | exp .05 | {'max_radius': 26, 'mean_radius': np.float64(14.44), 'n': 1681, 'E_near_0': 0, 'min_gap': 3.5313639279443976e-06, 'max_radius_near0': None}
+lam (1.5, 1.5) | equal | generic | period 2 .05 | {'max_radius': 35, 'mean_radius': np.float64(15.08), 'n': 1681, 'E_near_0': 0, 'min_gap': 2.051240432621171e-06, 'max_radius_near0': 14}

@@ -1,0 +1,5 @@
+freezing: max |V(H(s))-V(H^fr(s))| / (Lip*2M/WW) = 0.4983 (must be <= 1)
+N=1 (bound of the text: 2N^3(2N+1)^4 = 162):
+  U = 0       : factors, d0, distinct nonzero zeros of disc: (2, 9, 28, 303464448*z**6)
+  U = 1/10 at (0,0): (2, 9, 48, 1517322240*z**6)
+  U on diagonal    : (1, 9, 72, 37933056000*z**6)
