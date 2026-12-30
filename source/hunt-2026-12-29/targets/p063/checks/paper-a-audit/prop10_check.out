@@ -1,0 +1,11 @@
+total length of C_7: 0.833343505859375
+int_C tau ~ 0.660062 (gaps up to step 7 removed)
+m = 1:  int tau e(q_m b) ~ 0.860779 +0.000000i   difference to int_C tau: 2.01e-01
+m = 2:  int tau e(q_m b) ~ 0.763561 +0.000000i   difference to int_C tau: 1.03e-01
+m = 3:  int tau e(q_m b) ~ 0.700780 +0.000000i   difference to int_C tau: 4.07e-02
+m = 4:  int tau e(q_m b) ~ 0.661449 +0.000000i   difference to int_C tau: 1.39e-03
+(for m = 4 the gap integrals with frequency 2^(64-k^3), k <= 3, are replaced by 0)
+
+real	0m3.913s
+user	0m3.740s
+sys	0m0.955s
