@@ -79,7 +79,7 @@ Conventions.
 | P191 | Bourgain's optimal Nekhoroshev-type stability time | PARTIALLY SOLVED | Bernier-Camps-Grebert-Wang arXiv:2310.16476; Yu-Li arXiv:2512.16299 | 2 |
 | P192 | Is the spectrum of the Chapter 15 (skew-shift) model an interval? | STILL OPEN | Kruger, MMNP 5 (2010); Damanik-Strungaru arXiv:2608.28917; K. Tao arXiv:1712.07900 | 2 |
 | P198 | Full-dimensional KAM tori for NLS | SOLVED | Cong-Wu-Wu arXiv:2106.13160; Tong-Li arXiv:2405.01864 | n/a |
-| P199 | Diffusion bound for the nonlinear Anderson model | SOLVED | Cong-Shi arXiv:2008.10171 | n/a |
+| P199 | Diffusion bound for the nonlinear Anderson model | SOLVED (claim withdrawn by its authors on 6 March 2023; see the entry) | Cong-Shi arXiv:2008.10171 (withdrawn) | n/a |
 | P210 | BB JEMS Open Problem 2: bounded primitives in critical W^{s,p} | PARTIALLY SOLVED | Bousquet-Russ-Wang-Yung arXiv:1709.01762; Arsenio arXiv:2609.33876; Dai et al. arXiv:2608.07845 | 2 |
 | P211 | BB JEMS Open Problem 1: Lorentz L^{3/2,1} | SOLVED | Hernandez-Spector arXiv:2008.05639; Goodman-Hernandez-Spector arXiv:2606.12891 | n/a |
 | P212 | Minimal number r(n) of singular matrices (BB JEMS Open Problem 3) | STILL OPEN | deep status (targets/bb-singular/STATUS.md); Van Schaftingen JEMS 15 (2013) Section 6.3.5 | 5 |
@@ -491,7 +491,7 @@ Conventions.
   - Only long-time (not all-time) or partial-measure results are known: Bourgain-Wang, JEMS 10 (2008) (quasi-periodic solutions).
   - Liu-Wang arXiv:2201.00173 (nonlinear Anderson localized states at arbitrary disorder; "a KAM-type persistence result").
   - Shi-Wang arXiv:2405.17513 (localized states, quasi-periodic NLS on Z^d).
-  - Cong-Shi arXiv:2008.10171 (power-law diffusion bound, P199).
+  - Cong-Shi arXiv:2008.10171 (power-law diffusion bound, P199; withdrawn by its authors on 6 March 2023).
   - Whether typical localized initial data stay localized for all time, or diffuse, is open.
   - Corrected 22 December 2026: the first item is wrong. There are results for all times: Kopidakis-Komineas-Flach-Aubry, Phys. Rev. Lett. 100 (2008), 084103 (no complete spreading at large amplitude); De Roeck-Giacomin-Hannani-Huveneers, Nonlinearity 39 (2026), 045002, Theorem 1 (a chain without linear hopping).
 - Searches done: arXiv `(abs:"nonlinear random Schrodinger" OR abs:"nonlinear Anderson" OR abs:"disordered nonline...")` (17); `(abs:Schrödinger OR abs:Schrodinger) AND abs:"random" AND abs:"nonlinear" AND (abs:"diffus...")` (16).

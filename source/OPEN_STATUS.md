@@ -288,7 +288,7 @@ Sorted by problem number. Short name, key citation and attackability are the bat
 | [P196](#p196) | Kronecker's degree bound as the limit p -> N | Bourgain–Brezis–Mironescu, CPAM 58 (2005) | **SOLVED** [claimed] [worker] | Nguyen, CRAS 355 (2017) plus layer cake (N >= 2); Martino-Mazowiecka-Schikorra arXiv:2606.15713 (N = 1) | n/a |  |
 | [P197](#p197) | Bourgain's 2005 F_p questions: curves, A(A+1), expanders | Bourgain, Int. J. Number Theory 1 (2005) | **PARTIALLY SOLVED** [part claimed] | Stevens-de Zeeuw arXiv:1609.06284; Le Quang-Ham arXiv:2609.33327; Yao Zhi arXiv:2611.24034 | 2 |  |
 | [P198](#p198) | Full-dimensional KAM tori for NLS | Bourgain, J. Funct. Anal. 229 (2005) | **SOLVED** | Cong-Wu-Wu arXiv:2106.13160; Tong-Li arXiv:2405.01864 | n/a |  |
-| [P199](#p199) | Diffusion bound for the nonlinear Anderson model | Bourgain, Ill. J. Math. 50 (2006) | **SOLVED** | Cong-Shi arXiv:2008.10171 | n/a |  |
+| [P199](#p199) | Diffusion bound for the nonlinear Anderson model | Bourgain, Ill. J. Math. 50 (2006) | **SOLVED** (claim withdrawn by its authors on 6 March 2023; see the entry) | Cong-Shi arXiv:2008.10171 (withdrawn) | n/a |  |
 | [P200](#p200) | multilinear sums S_k(xi, A) with abs(A) > p^{1/k} | Bourgain–Glibichuk–Konyagin, J. Lond. Math. Soc., II. Ser. 73 (2006) | **SOLVED** | Bourgain, GAFA 18 (2009) | n/a |  |
 | [P201](#p201) | uniform expansion of SL_2(Z/qZ), composite q | Bourgain–Gamburd, C. R. Math. Acad. Sci. Paris 342 (2006) | **SOLVED** | Bourgain-Varju, Invent. Math. 188 (2012) | n/a |  |
 | [P202](#p202) | Affine-sieve prime asymptotics (non-Abelian Schinzel) | Bourgain–Gamburd–Sarnak, C. R. Math. Acad. Sci. Paris 343 (2006) | **STILL OPEN** | BGS Acta Math. 207 (2011); Sarkar arXiv:2606.18674 | 1 |  |
@@ -3092,7 +3092,7 @@ Copied verbatim from the batch files, sorted by problem number. The line after e
   - Only long-time (not all-time) or partial-measure results are known: Bourgain-Wang, JEMS 10 (2008) (quasi-periodic solutions).
   - Liu-Wang arXiv:2201.00173 (nonlinear Anderson localized states at arbitrary disorder; "a KAM-type persistence result").
   - Shi-Wang arXiv:2405.17513 (localized states, quasi-periodic NLS on Z^d).
-  - Cong-Shi arXiv:2008.10171 (power-law diffusion bound, P199).
+  - Cong-Shi arXiv:2008.10171 (power-law diffusion bound, P199; withdrawn by its authors on 6 March 2023).
   - Whether typical localized initial data stay localized for all time, or diffuse, is open.
   - Corrected 22 December 2026: the first item is wrong. There are results for all times: Kopidakis-Komineas-Flach-Aubry, Phys. Rev. Lett. 100 (2008), 084103 (no complete spreading at large amplitude); De Roeck-Giacomin-Hannani-Huveneers, Nonlinearity 39 (2026), 045002, Theorem 1 (a chain without linear hopping).
 - Searches done: arXiv `(abs:"nonlinear random Schrodinger" OR abs:"nonlinear Anderson" OR abs:"disordered nonline...")` (17); `(abs:Schrödinger OR abs:Schrodinger) AND abs:"random" AND abs:"nonlinear" AND (abs:"diffus...")` (16).
