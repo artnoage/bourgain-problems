@@ -1,0 +1,21 @@
+[M,(2.10)] gauss       R=2 r=1 K=1  max|V|=10^0.5  log10 rel.err = -79.7  log10 resonant coeff = -inf  monomials(U)=210
+[M,(2.10)] gauss       R=3 r=1 K=1  max|V|=10^0.6  log10 rel.err = -79.9  log10 resonant coeff = -inf  monomials(U)=672
+[M,(2.10)] gauss       R=2 r=1 K=2  max|V|=10^0.7  log10 rel.err = -79.9  log10 resonant coeff = -82.6  monomials(U)=1400
+[G,(6.11)] gauss       ell=3 I=0 r=1 K=1  max|V|=10^0.6  log10 rel.err = -inf  log10 resonant coeff = -inf  J_{K+1} local: True  monomials(U)=0
+[G,(6.11)] gauss       ell=3 I=1 r=1 K=2  max|V|=10^0.6  log10 rel.err = -79.6  log10 resonant coeff = -82.5  J_{K+1} local: True  monomials(U)=1090
+[M,(2.10)] cantor*5    R=2 r=1 K=1  max|V|=10^0.7  log10 rel.err = -79.9  log10 resonant coeff = -inf  monomials(U)=210
+[M,(2.10)] cantor*5    R=3 r=1 K=1  max|V|=10^0.7  log10 rel.err = -79.4  log10 resonant coeff = -inf  monomials(U)=672
+[M,(2.10)] cantor*5    R=2 r=1 K=2  max|V|=10^0.5  log10 rel.err = -80.1  log10 resonant coeff = -80.7  monomials(U)=1400
+[G,(6.11)] cantor*5    ell=3 I=0 r=1 K=1  max|V|=10^0.7  log10 rel.err = -inf  log10 resonant coeff = -inf  J_{K+1} local: True  monomials(U)=0
+[G,(6.11)] cantor*5    ell=3 I=1 r=1 K=2  max|V|=10^0.7  log10 rel.err = -79.5  log10 resonant coeff = -81.6  J_{K+1} local: True  monomials(U)=636
+[M,(2.10)] cauchy*1e6  R=2 r=1 K=1  max|V|=10^6.1  log10 rel.err = -81.3  log10 resonant coeff = -inf  monomials(U)=210
+[M,(2.10)] cauchy*1e6  R=3 r=1 K=1  max|V|=10^6.7  log10 rel.err = -80.5  log10 resonant coeff = -inf  monomials(U)=672
+[M,(2.10)] cauchy*1e6  R=2 r=1 K=2  max|V|=10^6.8  log10 rel.err = -79.2  log10 resonant coeff = -111.4  monomials(U)=1400
+[G,(6.11)] cauchy*1e6  ell=3 I=0 r=1 K=1  max|V|=10^6.6  log10 rel.err = -69.2  log10 resonant coeff = -106.4  J_{K+1} local: True  monomials(U)=48
+[G,(6.11)] cauchy*1e6  ell=3 I=1 r=1 K=2  max|V|=10^6.9  log10 rel.err = -70.2  log10 resonant coeff = -91.2  J_{K+1} local: True  monomials(U)=636
+[M,(2.10)] heavy       R=2 r=1 K=1  max|V|=10^7.1  log10 rel.err = -76.5  log10 resonant coeff = -inf  monomials(U)=210
+[M,(2.10)] heavy       R=3 r=1 K=1  max|V|=10^5.7  log10 rel.err = -80.2  log10 resonant coeff = -inf  monomials(U)=672
+[M,(2.10)] heavy       R=2 r=1 K=2  max|V|=10^1.4  log10 rel.err = -78.8  log10 resonant coeff = -81.3  monomials(U)=1400
+[G,(6.11)] heavy       ell=3 I=0 r=1 K=1  max|V|=10^7.5  log10 rel.err = -74.5  log10 resonant coeff = -86.7  J_{K+1} local: True  monomials(U)=48
+[G,(6.11)] heavy       ell=3 I=1 r=1 K=2  max|V|=10^6.6  log10 rel.err = -75.2  log10 resonant coeff = -86.7  J_{K+1} local: True  monomials(U)=636
+done
