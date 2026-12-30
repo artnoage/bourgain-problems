@@ -1,0 +1,9 @@
+m=2 i=1 eps=1.0e-8 g=0.01 rho=0.25 omf=0.3 slow [1, 2] w=1.6e-22: min (X+10e')/[lower form] = 0.5,  max X/[upper form] = 1.967
+m=3 i=1 eps=1.0e-9 g=0.01 rho=0.25 omf=0.3 slow [1, 2, 3] w=1.6e-24: min (X+10e')/[lower form] = 0.5,  max X/[upper form] = 1.784
+m=3 i=3 eps=1.0e-9 g=0.01 rho=0.25 omf=0.3 slow [0, 1, 2, 3] w=1.6e-24: min (X+10e')/[lower form] = 0.5,  max X/[upper form] = 1.304
+m=3 i=2 eps=1.0e-9 g=0.001 rho=0.125 omf=1.0e-7 slow [1] w=2.0e-27: min (X+10e')/[lower form] = 0.5,  max X/[upper form] = 1.879
+m=5 i=11 eps=1.0e-10 g=0.001 rho=0.125 omf=0.07 slow [2, 3, 4, 5] w=2.0e-29: min (X+10e')/[lower form] = 0.5,  max X/[upper form] = 1.322
+
+real	8m57.774s
+user	8m59.396s
+sys	0m0.115s

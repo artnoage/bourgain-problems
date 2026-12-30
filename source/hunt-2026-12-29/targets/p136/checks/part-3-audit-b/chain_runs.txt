@@ -1,0 +1,100 @@
+m=5 w^.5=1 edges 0..16 R=0.5 2^-m/w^.5=0.0312 crossing scale 0.177 unknowns 102612
+  start 0: F0=0.00000 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.7e-12, 1s
+  start 1: F0=93.08458 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 5.9e-12, 3s
+  start 2: F0=20.13315 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.8e-12, 4s
+  start 3: F0=60.17320 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.2e-12, 6s
+  start 4: F0=45.42445 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.2e-12, 8s
+  start 5: F0=93.59240 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.6e-12, 10s
+  start 6: F0=21.43655 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.1e-12, 11s
+  start 7: F0=103.51030 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 7.8e-12, 14s
+  spread of the minimizers (xi): 3.21e-11;  F spread 3.18e-14
+m=6 w^.5=1 edges 0..32 R=0.5 2^-m/w^.5=0.0156 crossing scale 0.125 unknowns 464541
+  start 0: F0=-0.00000 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 3.7e-11, 6s
+  start 1: F0=207.71499 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.6e-11, 17s
+  start 2: F0=53.63815 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.5e-11, 24s
+  start 3: F0=194.61861 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 3.8e-11, 31s
+  start 4: F0=60.66645 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 3.3e-11, 40s
+  start 5: F0=209.74801 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.6e-11, 59s
+  start 6: F0=45.47455 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.5e-11, 65s
+  start 7: F0=134.42370 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 8.6e-09, 79s
+  spread of the minimizers (xi): 7.37e-08;  F spread 3.31e-14
+m=7 w^.5=1 edges 0..64 R=0.5 2^-m/w^.5=0.00781 crossing scale 0.0884 unknowns 2091440
+  start 0: F0=0.00000 -> F=-1.44470109  max|xi|_inf=0.1480 (corner 43), corners on the boundary: 0, max excess per edge 0.0216, grad 1.1e-10, 41s
+  start 1: F0=384.98407 -> F=-1.44470109  max|xi|_inf=0.1480 (corner 43), corners on the boundary: 0, max excess per edge 0.0216, grad 1.1e-10, 124s
+  start 2: F0=154.01411 -> F=-1.44470109  max|xi|_inf=0.1480 (corner 43), corners on the boundary: 0, max excess per edge 0.0216, grad 1.1e-10, 183s
+  start 3: F0=306.10065 -> F=-1.44470109  max|xi|_inf=0.1480 (corner 43), corners on the boundary: 0, max excess per edge 0.0216, grad 1.1e-10, 287s
+  start 4: F0=114.99538 -> F=-1.44470109  max|xi|_inf=0.1480 (corner 43), corners on the boundary: 0, max excess per edge 0.0216, grad 1.1e-10, 338s
+  spread of the minimizers (xi): 3.64e-12;  F spread 3.44e-14
+m=5 w^.5=1 edges 0..16 R=0.5 2^-m/w^.5=0.0312 crossing scale 0.177 unknowns 102612
+  start 0: F0=0.00000 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.7e-12, 1s
+  start 1: F0=12329.98326 -> F=34.38716429  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 36.2301, grad 1.8e-10, 6s
+  start 2: F0=12449.20618 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.3e-12, 9s
+  start 3: F0=12841.95449 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.2e-12, 12s
+  start 4: F0=12468.69314 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.2e-12, 18s
+  start 5: F0=12458.03793 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.1e-12, 25s
+  start 6: F0=13360.60671 -> F=-1.78307428  max|xi|_inf=0.2570 (corner 11), corners on the boundary: 0, max excess per edge 0.1050, grad 6.2e-12, 29s
+  start 7: F0=11952.35464 -> F=453.59107498  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 2, max excess per edge 202.5228, grad 9.9e-09, 42s
+  spread of the minimizers (xi): 6.89e-01;  F spread 4.55e+02
+m=6 w^.5=1 edges 0..32 R=0.5 2^-m/w^.5=0.0156 crossing scale 0.125 unknowns 464541
+  start 0: F0=-0.00000 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 3.7e-11, 5s
+  start 1: F0=58708.62962 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.6e-11, 115s
+  start 2: F0=56821.11056 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.7e-11, 255s
+  start 3: F0=59721.22788 -> F=-1.63723148  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 0.0489, grad 2.5e-11, 318s
+  start 4: F0=59135.68906 -> F=123.47733673  max|xi|_inf=0.1971 (corner 22), corners on the boundary: 0, max excess per edge 125.1450, grad 6.9e-11, 431s
+  spread of the minimizers (xi): 1.35e-04;  F spread 1.25e+02
+m=6 w^.5=0.5 edges 0..32 R=0.5 2^-m/w^.5=0.0312 crossing scale 0.177 unknowns 464541
+  start 0: F0=-0.00000 -> F=-2.32096607  max|xi|_inf=0.2796 (corner 22), corners on the boundary: 0, max excess per edge 0.0693, grad 2.6e-11, 5s
+  start 1: F0=89.86135 -> F=-2.32096607  max|xi|_inf=0.2796 (corner 22), corners on the boundary: 0, max excess per edge 0.0693, grad 2.5e-11, 12s
+  start 2: F0=31.37301 -> F=-2.32096607  max|xi|_inf=0.2796 (corner 22), corners on the boundary: 0, max excess per edge 0.0693, grad 2.5e-11, 18s
+  start 3: F0=82.85242 -> F=-2.32096607  max|xi|_inf=0.2796 (corner 22), corners on the boundary: 0, max excess per edge 0.0693, grad 3.1e-11, 27s
+  spread of the minimizers (xi): 4.39e-10;  F spread 1.11e-14
+m=6 w^.5=0.3 edges 0..32 R=0.5 2^-m/w^.5=0.0521 crossing scale 0.228 unknowns 464541
+  start 0: F0=-0.00000 -> F=-3.00733474  max|xi|_inf=0.3629 (corner 22), corners on the boundary: 0, max excess per edge 0.0899, grad 3.8e-11, 5s
+  start 1: F0=65.77231 -> F=-3.00733474  max|xi|_inf=0.3629 (corner 22), corners on the boundary: 0, max excess per edge 0.0899, grad 2.5e-11, 13s
+  start 2: F0=22.80668 -> F=-3.00733474  max|xi|_inf=0.3629 (corner 22), corners on the boundary: 0, max excess per edge 0.0899, grad 1.8e-10, 21s
+  start 3: F0=58.29760 -> F=-3.00733474  max|xi|_inf=0.3629 (corner 22), corners on the boundary: 0, max excess per edge 0.0899, grad 2.6e-11, 29s
+  spread of the minimizers (xi): 6.94e-09;  F spread 4.31e-14
+m=6 w^.5=0.2 edges 0..32 R=0.5 2^-m/w^.5=0.0781 crossing scale 0.28 unknowns 464541
+  start 0: F0=-0.00000 -> F=-3.70193502  max|xi|_inf=0.4479 (corner 22), corners on the boundary: 0, max excess per edge 0.1108, grad 2.8e-11, 7s
+  start 1: F0=51.33554 -> F=-3.70193502  max|xi|_inf=0.4479 (corner 22), corners on the boundary: 0, max excess per edge 0.1108, grad 2.6e-11, 16s
+  start 2: F0=17.97856 -> F=-3.70193502  max|xi|_inf=0.4479 (corner 22), corners on the boundary: 0, max excess per edge 0.1108, grad 2.8e-11, 22s
+  start 3: F0=45.05793 -> F=-3.70193502  max|xi|_inf=0.4479 (corner 22), corners on the boundary: 0, max excess per edge 0.1108, grad 3.1e-11, 30s
+  spread of the minimizers (xi): 2.40e-09;  F spread 1.38e-14
+m=6 w^.5=0.1 edges 0..32 R=0.5 2^-m/w^.5=0.156 crossing scale 0.395 unknowns 464541
+  start 0: F0=-0.00000 -> F=-5.22209758  max|xi|_inf=0.5000 (corner 2), corners on the boundary: 31, max excess per edge 0.1259, grad 2.8e-11, 12s
+  start 1: F0=33.14788 -> F=-5.22209758  max|xi|_inf=0.5000 (corner 2), corners on the boundary: 31, max excess per edge 0.1259, grad 3.0e-07, 36s
+  start 2: F0=11.49197 -> F=-5.22209758  max|xi|_inf=0.5000 (corner 2), corners on the boundary: 31, max excess per edge 0.1259, grad 2.8e-11, 50s
+  start 3: F0=29.60613 -> F=-5.22209758  max|xi|_inf=0.5000 (corner 2), corners on the boundary: 31, max excess per edge 0.1259, grad 2.5e-11, 62s
+  spread of the minimizers (xi): 1.82e-09;  F spread 2.58e-14
+m=6 w^.5=0.05 edges 0..32 R=0.5 2^-m/w^.5=0.312 crossing scale 0.559 unknowns 464541
+  start 0: F0=-0.00000 -> F=-6.58264976  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0906, grad 6.8e-09, 25s
+  start 1: F0=20.33195 -> F=-6.58264976  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0906, grad 2.2e-10, 42s
+  start 2: F0=7.01073 -> F=-6.58264976  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0906, grad 2.5e-11, 54s
+  start 3: F0=19.37862 -> F=-6.58264976  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0906, grad 2.6e-11, 64s
+  spread of the minimizers (xi): 3.40e-11;  F spread 4.26e-14
+m=6 w^.5=0.01 edges 0..32 R=0.5 2^-m/w^.5=1.56 crossing scale 1.25 unknowns 464541
+  start 0: F0=-0.00000 -> F=-8.22341631  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0435, grad 1.6e-10, 13s
+  start 1: F0=5.73812 -> F=-8.22341631  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0435, grad 4.9e-11, 27s
+  start 2: F0=1.89777 -> F=-8.22341631  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0435, grad 2.9e-11, 51s
+  start 3: F0=5.97151 -> F=-8.22341631  max|xi|_inf=0.5000 (corner 1), corners on the boundary: 32, max excess per edge 0.0435, grad 2.6e-11, 66s
+  spread of the minimizers (xi): 0.00e+00;  F spread 2.84e-14
+m=10 w^.5=1 edges 170..172 R=0.1 2^-m/w^.5=0.000977 crossing scale 0.0312 unknowns 1061610
+  start 0: F0=0.00000 -> F=-0.00339404  max|xi|_inf=0.0569 (corner 171), corners on the boundary: 0, max excess per edge 0.0009, grad 3.4e-11, 34s
+  start 1: F0=8.04035 -> F=-0.00339404  max|xi|_inf=0.0569 (corner 171), corners on the boundary: 0, max excess per edge 0.0009, grad 4.9e-11, 95s
+  start 2: F0=2.14162 -> F=-0.00339404  max|xi|_inf=0.0569 (corner 171), corners on the boundary: 0, max excess per edge 0.0009, grad 2.7e-11, 130s
+  start 3: F0=7.67296 -> F=-0.00339404  max|xi|_inf=0.0569 (corner 171), corners on the boundary: 0, max excess per edge 0.0009, grad 2.7e-11, 168s
+  start 4: F0=0.73334 -> F=-0.00339404  max|xi|_inf=0.0569 (corner 171), corners on the boundary: 0, max excess per edge 0.0009, grad 2.7e-11, 202s
+  spread of the minimizers (xi): 7.96e-12;  F spread 6.56e-14
+m=10 w^.5=0.2 edges 170..172 R=0.1 2^-m/w^.5=0.00488 crossing scale 0.0699 unknowns 1061610
+  start 0: F0=0.00000 -> F=-0.00732270  max|xi|_inf=0.1000 (corner 171), corners on the boundary: 2, max excess per edge 0.0014, grad 2.5e-11, 47s
+  start 1: F0=3.96556 -> F=-0.00732270  max|xi|_inf=0.1000 (corner 171), corners on the boundary: 2, max excess per edge 0.0014, grad 2.6e-11, 92s
+  start 2: F0=0.82038 -> F=-0.00732270  max|xi|_inf=0.1000 (corner 171), corners on the boundary: 2, max excess per edge 0.0014, grad 2.6e-11, 144s
+  start 3: F0=2.37016 -> F=-0.00732270  max|xi|_inf=0.1000 (corner 171), corners on the boundary: 2, max excess per edge 0.0014, grad 2.5e-11, 196s
+  start 4: F0=0.19183 -> F=-0.00732270  max|xi|_inf=0.1000 (corner 171), corners on the boundary: 2, max excess per edge 0.0014, grad 2.6e-11, 241s
+  spread of the minimizers (xi): 1.32e-16;  F spread 2.87e-14
+m=11 w^.5=1 edges 341..343 R=0.1 2^-m/w^.5=0.000488 crossing scale 0.0221 unknowns 2316240
+  start 0: F0=-0.00000 -> F=-0.00139251  max|xi|_inf=0.0415 (corner 342), corners on the boundary: 0, max excess per edge 0.0005, grad 1.0e-10, 107s
+  start 1: F0=0.62401 -> F=-0.00139251  max|xi|_inf=0.0415 (corner 342), corners on the boundary: 0, max excess per edge 0.0005, grad 1.0e-10, 282s
+  start 2: F0=0.75613 -> F=-0.00139251  max|xi|_inf=0.0415 (corner 342), corners on the boundary: 0, max excess per edge 0.0005, grad 9.9e-11, 418s
+  start 3: F0=1.20464 -> F=-0.00139251  max|xi|_inf=0.0415 (corner 342), corners on the boundary: 0, max excess per edge 0.0005, grad 1.1e-10, 583s
+  spread of the minimizers (xi): 5.68e-14;  F spread 2.48e-14

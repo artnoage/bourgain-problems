@@ -1,0 +1,28 @@
+m=3 w=1 g=1e-06 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-1.75470370  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 12s
+  start 1: F0=94499.0290 -> F=-1.75470370  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 94s
+  start 2: F0=97392.7991 -> F=-1.75470373  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 172s
+m=3 w=1 g=1e-05 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-1.77598253  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 14s
+  start 1: F0=29833.7516 -> F=-1.77598253  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 71s
+  start 2: F0=30748.7385 -> F=-1.77598254  max|y(xi)|=0.3990, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 129s
+m=3 w=1 g=0.0001 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-1.98896972  max|y(xi)|=0.3996, on the boundary: 0, max|Q| on the chain 0.0001, max|Q(xi)| 0.0001, 11s
+  start 1: F0=9386.4485 -> F=-1.98896972  max|y(xi)|=0.3996, on the boundary: 0, max|Q| on the chain 0.0001, max|Q(xi)| 0.0001, 47s
+  start 2: F0=9675.5840 -> F=-1.98896972  max|y(xi)|=0.3996, on the boundary: 0, max|Q| on the chain 0.0001, max|Q(xi)| 0.0001, 107s
+m=3 w=1 g=0.001 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-4.12897206  max|y(xi)|=0.4053, on the boundary: 0, max|Q| on the chain 0.0011, max|Q(xi)| 0.0006, 43s
+  start 1: F0=2922.6442 -> F=-4.12897206  max|y(xi)|=0.4053, on the boundary: 0, max|Q| on the chain 0.0011, max|Q(xi)| 0.0006, 84s
+  start 2: F0=3013.6164 -> F=-4.12897206  max|y(xi)|=0.4053, on the boundary: 0, max|Q| on the chain 0.0011, max|Q(xi)| 0.0006, 121s
+m=3 w=0.04 g=1e-06 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-3.433344 max|xi|=0.5000
+  start 0: F0=0.0000 -> F=-3.43344737  max|y(xi)|=0.5000, on the boundary: 4, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 20s
+  start 1: F0=88223.9367 -> F=-3.43344737  max|y(xi)|=0.5000, on the boundary: 4, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 66s
+  start 2: F0=94662.6099 -> F=-3.43344737  max|y(xi)|=0.5000, on the boundary: 4, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 113s
+m=4 w=1 g=1e-06 edges 0..8 dim H=198 nodes 3627; reduced model on V_1: F=-1.838774 max|xi|=0.3268
+  start 0: F0=-0.0000 -> F=-1.84856193  max|y(xi)|=0.3268, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 87s
+  start 1: F0=191545.6580 -> F=-1.84856193  max|y(xi)|=0.3268, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 363s
+  start 2: F0=176877.9164 -> F=-1.84856194  max|y(xi)|=0.3268, on the boundary: 0, max|Q| on the chain 0.0000, max|Q(xi)| 0.0000, 805s
+m=3 w=1 g=0.01 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-26.63341977  max|y(xi)|=0.5000, on the boundary: 1, max|Q| on the chain 0.0118, max|Q(xi)| 0.0078, 66s
+m=3 w=1 g=0.1 edges 0..4 dim H=158 nodes 1010; reduced model on V_1: F=-1.752328 max|xi|=0.3990
+  start 0: F0=0.0000 -> F=-66.74744997  max|y(xi)|=0.0009, on the boundary: 0, max|Q| on the chain 0.0298, max|Q(xi)| 0.0002, 112s
