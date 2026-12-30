@@ -1,0 +1,159 @@
+=== majorant.py
+closed form check: 0.10000000000000009 0.1  sum e_s x^s: 1.1189750324093346 1.1189750324093346
+ratio A_{s+1}/A_s -> 3.6387285612390077  1/(2-sqrt3) = 3.732050807568876
+max_s A_s s^2/32^(s-1) = 1.0  max_s e_s 16 s^2/32^s = 0.5
+
+real	0m0.067s
+user	0m0.050s
+sys	0m0.010s
+=== section23.py
+A) (2.5), (2.6) and the counting step of Lemma 3: no violation; 300 samples (182 with a barrier at y=0), 234426 values of x
+B) X_*(1), Bernoulli(1/2): max over 4000 samples: 5173  window 60000 ; subtracted constant 600/theta log(2400/theta) = 101336
+   P(X_*>500) ~ 0.6028   bound (2.3): 1.0000   exp(-theta X/200)=0.8553
+   P(X_*>1000) ~ 0.2517   bound (2.3): 1.0000   exp(-theta X/200)=0.7316
+   P(X_*>2000) ~ 0.0352   bound (2.3): 1.0000   exp(-theta X/200)=0.5353
+   P(X_*>4000) ~ 0.0013   bound (2.3): 1.0000   exp(-theta X/200)=0.2865
+   P(X_*>8000) ~ 0.0000   bound (2.3): 1.0000   exp(-theta X/200)=0.0821
+C) n=1 Bernoulli, eps=0.03, lam=0.05: 9 barriers; effective omega=1.009e-03, |U|/m<= 1.832e-02; (3.3) ok; S-tilde non-increasing: True; S(t)/S(0) max = 1.0000 (allowed 3/2)
+
+real	0m6.629s
+user	0m5.910s
+sys	0m0.142s
+=== lemma1.py
+n=1 p=1 V=exact : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.0]
+n=1 p=1 V=inner : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=1 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=1 V=random: C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.2492]
+n=1 p=2 V=exact : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.0]
+n=1 p=2 V=inner : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=2 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=2 V=random: C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.8458]
+n=1 p=3 V=exact : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.0]
+n=1 p=3 V=inner : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=3 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=3 V=random: C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.1655]
+n=1 p=4 V=exact : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.0]
+n=1 p=4 V=inner : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=4 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [0.5]
+n=1 p=4 V=random: C1-C5 ok; #monomials Psi_n=10, U=2, R=8; min|f_k|/Delta by order: [1.1527]
+n=2 p=1 V=exact : C1-C5 ok; #monomials Psi_n=10, U=12, R=30; min|f_k|/Delta by order: [1.0, 1.0]
+n=2 p=1 V=inner : C1-C5 ok; #monomials Psi_n=10, U=12, R=30; min|f_k|/Delta by order: [0.75, 0.75]
+n=2 p=1 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=12, R=36; min|f_k|/Delta by order: [1.25, 1.0]
+n=2 p=1 V=random: C1-C5 ok; #monomials Psi_n=10, U=12, R=36; min|f_k|/Delta by order: [1.181, 1.0256]
+n=2 p=2 V=exact : C1-C5 ok; #monomials Psi_n=10, U=12, R=32; min|f_k|/Delta by order: [1.0, 1.0]
+n=2 p=2 V=inner : C1-C5 ok; #monomials Psi_n=10, U=12, R=32; min|f_k|/Delta by order: [0.75, 0.75]
+n=2 p=2 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=12, R=38; min|f_k|/Delta by order: [1.25, 1.0]
+n=2 p=2 V=random: C1-C5 ok; #monomials Psi_n=10, U=12, R=38; min|f_k|/Delta by order: [1.0925, 0.9505]
+n=2 p=3 V=exact : C1-C5 ok; #monomials Psi_n=10, U=12, R=32; min|f_k|/Delta by order: [1.0, 1.0]
+n=2 p=3 V=inner : C1-C5 ok; #monomials Psi_n=10, U=12, R=32; min|f_k|/Delta by order: [0.75, 0.75]
+n=2 p=3 V=alt   : C1-C5 ok; #monomials Psi_n=10, U=12, R=38; min|f_k|/Delta by order: [1.25, 1.0]
+n=2 p=3 V=random: C1-C5 ok; #monomials Psi_n=10, U=12, R=38; min|f_k|/Delta by order: [1.0958, 0.9029]
+n=3 p=1 V=exact : C1-C5 ok; #monomials Psi_n=39, U=49, R=112; min|f_k|/Delta by order: [1.0, 1.0, 1.0]
+n=3 p=1 V=inner : C1-C5 ok; #monomials Psi_n=39, U=49, R=112; min|f_k|/Delta by order: [0.8333, 0.8333, 0.8333]
+n=3 p=1 V=alt   : C1-C5 ok; #monomials Psi_n=39, U=49, R=124; min|f_k|/Delta by order: [0.8333, 0.8333, 0.6667]
+n=3 p=1 V=random: C1-C5 ok; #monomials Psi_n=39, U=49, R=128; min|f_k|/Delta by order: [1.015, 0.9941, 0.8735]
+n=3 p=2 V=exact : C1-C5 ok; #monomials Psi_n=42, U=52, R=136; min|f_k|/Delta by order: [1.0, 1.0, 1.0]
+n=3 p=2 V=inner : C1-C5 ok; #monomials Psi_n=42, U=52, R=136; min|f_k|/Delta by order: [0.8333, 0.8333, 0.8333]
+n=3 p=2 V=alt   : C1-C5 ok; #monomials Psi_n=42, U=52, R=152; min|f_k|/Delta by order: [0.8333, 0.8333, 0.6667]
+n=3 p=2 V=random: C1-C5 ok; #monomials Psi_n=42, U=52, R=156; min|f_k|/Delta by order: [0.9981, 0.887, 0.8808]
+
+real	0m0.356s
+user	0m0.206s
+sys	0m0.030s
+=== norms.py
+ n p mode    max_s ||Psi_s||/(g Y^(s-1)/s^2)   max_m ||U_m||/(Y^m/(8m^2))   ||R||/(Delta Y^(n+1))   K_eff=(||R||/Delta)^(1/(n+1)) Delta/(p n (eps+lam rho^2p))
+ 1 1 inner     6.5317e-01     3.2000e-03     9.2229e-08       1.518   (#R=8)
+ 1 1 alt       6.5317e-01     3.2000e-03     9.2229e-08       1.518   (#R=8)
+ 2 1 inner     6.8180e-01     1.0667e-03     3.0660e-12       0.726   (#R=30)
+ 2 1 alt       6.8180e-01     6.4000e-04     1.2427e-12       0.538   (#R=36)
+ 3 1 inner     6.9088e-01     6.4000e-04     1.3550e-16       0.539   (#R=112)
+ 3 1 alt       6.9088e-01     6.4000e-04     1.3745e-16       0.541   (#R=124)
+ 4 1 inner     6.9421e-01     4.5714e-04     4.8003e-21       0.432   (#R=382)
+ 4 1 alt       6.9421e-01     3.5556e-04     1.8614e-21       0.357   (#R=430)
+ 5 1 inner     6.9546e-01     3.5556e-04     1.3992e-25       0.360   (#R=1244)
+ 5 1 alt       6.9546e-01     3.5556e-04     1.3602e-25       0.359   (#R=1416)
+ 1 2 inner     6.2421e-01     1.6000e-03     1.9642e-08       0.701   (#R=8)
+ 1 2 alt       6.2421e-01     1.6000e-03     1.9642e-08       0.701   (#R=8)
+ 2 2 inner     6.4328e-01     5.3333e-04     3.2570e-13       0.344   (#R=32)
+ 2 2 alt       6.4328e-01     3.2000e-04     1.3253e-13       0.255   (#R=38)
+ 3 2 inner     6.4782e-01     3.2000e-04     6.7456e-18       0.255   (#R=136)
+ 3 2 alt       6.4782e-01     3.2000e-04     6.7358e-18       0.255   (#R=152)
+ 4 2 inner     6.4923e-01     2.2857e-04     1.4690e-22       0.215   (#R=548)
+ 4 2 alt       6.4923e-01     1.7778e-04     6.3686e-23       0.182   (#R=622)
+ 1 3 inner     6.1308e-01     1.0667e-03     9.2160e-09       0.480   (#R=8)
+ 1 3 alt       6.1308e-01     1.0667e-03     9.2160e-09       0.480   (#R=8)
+ 2 3 inner     6.2787e-01     3.5556e-04     1.0674e-13       0.237   (#R=32)
+ 2 3 alt       6.2787e-01     2.1333e-04     4.2494e-14       0.174   (#R=38)
+ 3 3 inner     6.3080e-01     2.1333e-04     1.9491e-18       0.187   (#R=144)
+ 3 3 alt       6.3080e-01     2.1333e-04     1.9786e-18       0.188   (#R=160)
+ 1 5 inner     6.0146e-01     6.4000e-04     3.8193e-09       0.309   (#R=8)
+ 1 5 alt       6.0146e-01     6.4000e-04     3.8193e-09       0.309   (#R=8)
+ 2 5 inner     6.1114e-01     2.1333e-04     3.1712e-14       0.158   (#R=32)
+ 2 5 alt       6.1114e-01     1.2800e-04     1.2184e-14       0.115   (#R=38)
+
+real	2m56.150s
+user	2m35.992s
+sys	0m0.113s
+=== dynamics.py
+(1) identity (1.4) along solutions, not small parameters
+n=1 p=1: max defect of (1.4) integrated = 5.15e-13; Im parts 9.4e-18; norm defect 6.9e-13; osc N_y=2.045e-01, osc(N_y+U)=5.569e-02
+n=1 p=2: max defect of (1.4) integrated = 1.72e-12; Im parts 1.1e-17; norm defect 1.8e-12; osc N_y=3.907e-01, osc(N_y+U)=2.623e-01
+n=1 p=3: max defect of (1.4) integrated = 2.82e-12; Im parts 7.0e-18; norm defect 2.9e-12; osc N_y=2.588e-01, osc(N_y+U)=1.812e-01
+n=2 p=1: max defect of (1.4) integrated = 5.67e-13; Im parts 2.4e-17; norm defect 6.7e-13; osc N_y=4.088e-01, osc(N_y+U)=3.113e-02
+n=2 p=2: max defect of (1.4) integrated = 4.79e-13; Im parts 2.9e-17; norm defect 6.1e-13; osc N_y=4.134e-01, osc(N_y+U)=5.026e-02
+n=2 p=3: max defect of (1.4) integrated = 1.21e-12; Im parts 2.3e-17; norm defect 2.3e-12; osc N_y=3.574e-01, osc(N_y+U)=4.998e-02
+n=3 p=1: max defect of (1.4) integrated = 3.74e-13; Im parts 8.9e-18; norm defect 5.9e-13; osc N_y=1.523e-01, osc(N_y+U)=4.441e-03
+n=3 p=2: max defect of (1.4) integrated = 6.26e-13; Im parts 2.8e-17; norm defect 1.2e-12; osc N_y=2.876e-01, osc(N_y+U)=6.183e-03
+n=3 p=3: max defect of (1.4) integrated = 1.22e-12; Im parts 9.5e-18; norm defect 3.1e-12; osc N_y=1.780e-01, osc(N_y+U)=4.555e-03
+(2) scaling of the remainder; single site datum inside the barrier (x=y), and spread datum
+n=1 site y   eps=lam=0.080: osc N_y=4.80e-02  max|U|=2.61e-02  max|R|=2.10e-03  osc(N_y+U)=2.60e-02
+n=1 site y   eps=lam=0.040: osc N_y=9.33e-03  max|U|=7.00e-03  max|R|=2.72e-04  osc(N_y+U)=3.41e-03   ratios: U 3.73  R 7.72 (2^(n+1)=4)
+n=1 site y   eps=lam=0.020: osc N_y=1.93e-03  max|U|=1.81e-03  max|R|=2.57e-05  osc(N_y+U)=2.35e-04   ratios: U 3.87  R 10.61 (2^(n+1)=4)
+n=1 site y   eps=lam=0.010: osc N_y=4.63e-04  max|U|=4.58e-04  max|R|=2.69e-06  osc(N_y+U)=1.58e-05   ratios: U 3.95  R 9.54 (2^(n+1)=4)
+n=1 site y+1 eps=lam=0.080: osc N_y=7.24e-02  max|U|=2.98e-02  max|R|=2.85e-03  osc(N_y+U)=4.40e-02
+n=1 site y+1 eps=lam=0.040: osc N_y=1.08e-02  max|U|=7.60e-03  max|R|=2.51e-04  osc(N_y+U)=3.44e-03   ratios: U 3.92  R 11.37 (2^(n+1)=4)
+n=1 site y+1 eps=lam=0.020: osc N_y=2.14e-03  max|U|=1.89e-03  max|R|=2.84e-05  osc(N_y+U)=2.74e-04   ratios: U 4.03  R 8.83 (2^(n+1)=4)
+n=1 site y+1 eps=lam=0.010: osc N_y=4.88e-04  max|U|=4.68e-04  max|R|=3.03e-06  osc(N_y+U)=2.03e-05   ratios: U 4.03  R 9.37 (2^(n+1)=4)
+n=1 random   eps=lam=0.080: osc N_y=3.50e-02  max|U|=1.45e-02  max|R|=1.52e-03  osc(N_y+U)=1.41e-02
+n=1 random   eps=lam=0.040: osc N_y=1.71e-02  max|U|=6.50e-03  max|R|=2.79e-04  osc(N_y+U)=5.73e-03   ratios: U 2.23  R 5.46 (2^(n+1)=4)
+n=1 random   eps=lam=0.020: osc N_y=7.88e-03  max|U|=3.08e-03  max|R|=7.72e-05  osc(N_y+U)=2.05e-03   ratios: U 2.11  R 3.61 (2^(n+1)=4)
+n=1 random   eps=lam=0.010: osc N_y=3.52e-03  max|U|=1.51e-03  max|R|=1.97e-05  osc(N_y+U)=5.81e-04   ratios: U 2.03  R 3.92 (2^(n+1)=4)
+n=2 site y   eps=lam=0.080: osc N_y=1.76e-02  max|U|=1.24e-02  max|R|=1.46e-04  osc(N_y+U)=2.77e-04
+n=2 site y   eps=lam=0.040: osc N_y=4.81e-03  max|U|=3.51e-03  max|R|=9.04e-06  osc(N_y+U)=2.16e-05   ratios: U 3.54  R 16.20 (2^(n+1)=8)
+n=2 site y   eps=lam=0.020: osc N_y=1.25e-03  max|U|=9.27e-04  max|R|=5.67e-07  osc(N_y+U)=2.46e-06   ratios: U 3.78  R 15.93 (2^(n+1)=8)
+n=2 site y   eps=lam=0.010: osc N_y=3.19e-04  max|U|=2.38e-04  max|R|=3.51e-08  osc(N_y+U)=1.99e-07   ratios: U 3.89  R 16.16 (2^(n+1)=8)
+n=2 site y+1 eps=lam=0.080: osc N_y=2.31e-02  max|U|=1.76e-02  max|R|=1.85e-04  osc(N_y+U)=1.18e-03
+n=2 site y+1 eps=lam=0.040: osc N_y=5.55e-03  max|U|=4.23e-03  max|R|=9.90e-06  osc(N_y+U)=1.39e-04   ratios: U 4.17  R 18.66 (2^(n+1)=8)
+n=2 site y+1 eps=lam=0.020: osc N_y=1.35e-03  max|U|=1.02e-03  max|R|=6.59e-07  osc(N_y+U)=1.29e-05   ratios: U 4.15  R 15.03 (2^(n+1)=8)
+n=2 site y+1 eps=lam=0.010: osc N_y=3.31e-04  max|U|=2.50e-04  max|R|=4.15e-08  osc(N_y+U)=6.84e-07   ratios: U 4.09  R 15.89 (2^(n+1)=8)
+n=2 random   eps=lam=0.080: osc N_y=2.89e-02  max|U|=1.49e-02  max|R|=1.99e-04  osc(N_y+U)=6.15e-04
+n=2 random   eps=lam=0.040: osc N_y=1.10e-02  max|U|=5.62e-03  max|R|=2.29e-05  osc(N_y+U)=1.92e-04   ratios: U 2.66  R 8.66 (2^(n+1)=8)
+n=2 random   eps=lam=0.020: osc N_y=4.56e-03  max|U|=2.38e-03  max|R|=2.59e-06  osc(N_y+U)=3.36e-05   ratios: U 2.36  R 8.86 (2^(n+1)=8)
+n=2 random   eps=lam=0.010: osc N_y=2.39e-03  max|U|=1.22e-03  max|R|=3.39e-07  osc(N_y+U)=3.65e-06   ratios: U 1.95  R 7.64 (2^(n+1)=8)
+n=3 site y   eps=lam=0.080: osc N_y=2.38e-02  max|U|=1.77e-02  max|R|=6.56e-05  osc(N_y+U)=2.29e-04
+n=3 site y   eps=lam=0.040: osc N_y=6.59e-03  max|U|=4.93e-03  max|R|=2.29e-06  osc(N_y+U)=1.32e-05   ratios: U 3.58  R 28.65 (2^(n+1)=16)
+n=3 site y   eps=lam=0.020: osc N_y=1.73e-03  max|U|=1.30e-03  max|R|=6.18e-08  osc(N_y+U)=4.58e-07   ratios: U 3.81  R 37.08 (2^(n+1)=16)
+n=3 site y   eps=lam=0.010: osc N_y=4.42e-04  max|U|=3.32e-04  max|R|=1.63e-09  osc(N_y+U)=1.20e-08   ratios: U 3.91  R 37.78 (2^(n+1)=16)
+n=3 site y+1 eps=lam=0.080: osc N_y=3.24e-02  max|U|=2.40e-02  max|R|=7.03e-05  osc(N_y+U)=3.51e-04
+n=3 site y+1 eps=lam=0.040: osc N_y=7.78e-03  max|U|=5.82e-03  max|R|=2.49e-06  osc(N_y+U)=1.95e-05   ratios: U 4.12  R 28.26 (2^(n+1)=16)
+n=3 site y+1 eps=lam=0.020: osc N_y=1.88e-03  max|U|=1.41e-03  max|R|=7.17e-08  osc(N_y+U)=9.76e-07   ratios: U 4.13  R 34.66 (2^(n+1)=16)
+n=3 site y+1 eps=lam=0.010: osc N_y=4.61e-04  max|U|=3.46e-04  max|R|=1.99e-09  osc(N_y+U)=2.99e-08   ratios: U 4.08  R 35.95 (2^(n+1)=16)
+n=3 random   eps=lam=0.080: osc N_y=2.16e-02  max|U|=1.10e-02  max|R|=2.68e-05  osc(N_y+U)=1.45e-04
+n=3 random   eps=lam=0.040: osc N_y=1.16e-02  max|U|=5.85e-03  max|R|=1.96e-06  osc(N_y+U)=5.95e-06   ratios: U 1.87  R 13.65 (2^(n+1)=16)
+n=3 random   eps=lam=0.020: osc N_y=5.94e-03  max|U|=3.09e-03  max|R|=1.29e-07  osc(N_y+U)=6.35e-07   ratios: U 1.89  R 15.20 (2^(n+1)=16)
+n=3 random   eps=lam=0.010: osc N_y=2.88e-03  max|U|=1.45e-03  max|R|=8.94e-09  osc(N_y+U)=5.46e-08   ratios: U 2.14  R 14.43 (2^(n+1)=16)
+
+real	0m28.442s
+user	0m23.284s
+sys	0m0.123s
+=== n1_random.py
+max ratio in (N1): 0.3572  max ratio in (N2): 1.0  (both must be <= 1)
+
+=== sharp.py
+n = 1 : (splitting*Delta^n/eps^(n+1), norm right of the bond at t=pi/splitting), eps=0.08,0.04,0.02: [('1.9747', '0.9766'), ('1.9936', '0.997'), ('1.9984', '0.9984')]
+n = 2 : (splitting*Delta^n/eps^(n+1), norm right of the bond at t=pi/splitting), eps=0.08,0.04,0.02: [('1.6255', '0.9822'), ('1.5168', '0.9996'), ('1.4647', '0.9994')]
+n = 3 : (splitting*Delta^n/eps^(n+1), norm right of the bond at t=pi/splitting), eps=0.08,0.04,0.02: [('1.4099', '0.9883'), ('1.4132', '0.9982'), ('1.414', '0.9996')]
+n = 4 : (splitting*Delta^n/eps^(n+1), norm right of the bond at t=pi/splitting), eps=0.08,0.04,0.02: [('1.4541', '0.9906'), ('1.3195', '0.9993'), ('1.2592', '0.9994')]
+n = 5 : (splitting*Delta^n/eps^(n+1), norm right of the bond at t=pi/splitting), eps=0.08,0.04,0.02: [('1.4913', '0.9934'), ('1.2117', '0.9974'), ('1.1553', '0.9995')]
+
+FINISHED
