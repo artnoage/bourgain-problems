@@ -1,0 +1,7 @@
+field F_q, q = 2147478581 ; gadget R=8,l=10: all identities of Lemma 4.4 exact in F_q
+grid points 199680  cells 96  wall points 46080  max walls in a 13-fibre 3
+gadgets: 1872 {1: 149, 2: 95, 'Q': 1060, 'H': 568}  n_U values [0, 1, 2, 3]
+(5.6) sum over K-hat of q0*h0 = 0: exact
+(5.7) avg_b(xhat yhat) = q0 h0: exact, |K| = 4, n_U values [0, 1, 2, 3]
+Table 2: non-zero coefficients 96072 , on the wrong side: 0
+Step C, gadgets tested {1: 12, 2: 12, 'Q': 12, 'H': 12} : Table 3 non-zero coefficients 10466176 , on the wrong side: 0 ; points with flux != 0: 0 ; frozen-set violations: 0

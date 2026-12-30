@@ -1,0 +1,1186 @@
+% Version 3 (30 December 2026)
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,booktabs,array,longtable}
+\usepackage[hmargin=1in,vmargin=0.87in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Circle maps with the same Fourier coefficients up to sign and different winding numbers},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=2em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\Sph}{S^1}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\wh}{\widehat}
+\newcommand{\wt}{\widetilde}
+\newcommand{\ol}{\overline}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\nz}[1]{\lVert#1\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\fN}{\mathfrak{N}}
+\newcommand{\sg}{\mathsf{g}}
+\newcommand{\sq}{\mathsf{q}}
+\newcommand{\sm}{\mathsf{m}}
+\newcommand{\ssg}{\mathsf{s}}
+\newcommand{\sff}{\mathsf{f}}
+\newcommand{\cp}{c_{\mathrm{p}}}
+\newcommand{\Qf}{Q_{\mathrm{f}}}
+\newcommand{\Hf}{H_{\mathrm{f}}}
+\newcommand{\QK}{Q_{\mathrm{k}}}
+\newcommand{\HK}{H_{\mathrm{k}}}
+\newcommand{\hK}{\wh K}
+\newcommand{\down}{\downarrow}
+\newcommand{\Snew}{S_{\mathrm{new}}}
+\newcommand{\Sgad}{S_{\mathrm{gad}}}
+\newcommand{\knew}{k_{\mathrm{new}}}
+\newcommand{\kgad}{k_{\mathrm{gad}}}
+\newcommand{\ev}{\mathrm{ev}}
+\newcommand{\od}{\mathrm{od}}
+\newcommand{\qs}{q^\sharp}
+\newcommand{\hs}{h^\sharp}
+\DeclareMathOperator{\wind}{wind}
+\DeclareMathOperator{\spec}{spec}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\avg}{avg}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\inn}{int}
+
+\begin{document}
+
+\title[Fourier coefficients up to sign and winding numbers]{Circle maps with the same Fourier coefficients up to sign\\ and different winding numbers}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 42A16, 55M25; Secondary 42A05, 42A55}
+
+\keywords{Winding number, Fourier coefficients, Pauli partners, circle-valued maps, disjoint spectra}
+
+\begin{abstract}
+Bourgain and Kozma constructed two continuous maps $f,g$ of the circle to itself with $|\wh f(n)|=|\wh g(n)|$ for all $n$ and with different winding numbers. They asked whether the condition can be strengthened to $\wh g(n)=\pm\wh f(n)$. Eriksson recently proved that this is possible for all $n$ outside a set that can be arbitrarily sparse; on this set the unimodular factors are not real. We show that it is possible for all $n$. For all integers $a,b$ there are continuous $f,g:\T\to\Sph$ with $\wh g(n)\in\{\wh f(n),-\wh f(n)\}$ for every integer $n$ and with the winding numbers $a$ and $b$. If $a\ne b$, then for every $K$ one can have $\wh g(n)=\wh f(n)$ for all $n$ outside one residue class modulo $K$. Moreover, for every integer $d$ there is a continuous $f=e^{\ii\vartheta}$ with the winding number $d$ such that $\cos\vartheta$ and $\sin\vartheta$ have disjoint Fourier spectra. Then the complex conjugate of $f$ has the same Fourier coefficients as $f$ up to signs. The proof reduces the problem to two real functions with disjoint spectra whose product vanishes outside one short interval, and constructs them by an iteration with infinitely many scales in which the spectra are exactly disjoint at every step. The method gives no explicit modulus of continuity. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\setcounter{section}{-1}
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $\T=\R/\Z$, $e(x)=e^{2\pi\ii x}$ and $\wh f(n)=\int_\T f(x)e(-nx)\,dx$. We write $\wind(f)$ for the winding number of a continuous map $f$ from $\T$ to $\Sph=\{z\in\CC:|z|=1\}$. If $f$ is smooth, then
+\[
+\wind(f)=\frac1{2\pi\ii}\int_\T\ol f\,f'\,dx=\sum_{n\in\Z}n\,|\wh f(n)|^2 .
+\]
+So the moduli of the Fourier coefficients determine the winding number of a smooth map. Brezis asked whether this remains true for maps that are only continuous \cite[Open Problem~2]{Br}. Kahane proved that it is true for H\"older continuous maps with an exponent larger than $\frac13$ (see \cite[Corollary~3]{Br}). For continuous maps it is false: Bourgain and Kozma \cite{BK} constructed continuous $f,g:\T\to\Sph$ with $|\wh f(n)|=|\wh g(n)|$ for all $n$ and $\wind(f)\ne\wind(g)$. In the introduction of \cite{BK} they name as an interesting question which they cannot address ``whether one can strengthen $|\wh f(n)|=|\wh g(n)|$ to $\wh f(n)=\pm\wh g(n)$''.
+
+As far as we know, the first theorem in the direction of this question is due to L.~Eriksson \cite[Theorem~2]{Er}. Let $B:\N_0\to\N_0$ be nondecreasing and unbounded. Eriksson constructs a set $E$ of non-zero integers with at most $B(N)$ elements in $[-N,N]$ for every $N\ge0$, and non-real unimodular numbers $\rho_n$, $n\in E$, with the following property. For every choice of signs $\lambda_n=\pm1$, $n\notin E$, and for every pair of integers there are continuous $f,g:\T\to\Sph$ that have these two integers as winding numbers and satisfy $\wh g(n)=\lambda_n\wh f(n)$ for all $n\notin E$ and $\wh g(n)=\rho_n\wh f(n)$ for all $n\in E$. So signs, and even prescribed signs, are possible at all frequencies outside a set that is as sparse as one likes. The same paper proves that $\wind(f)=\wind(g)$ if $\wh g(n)=\lambda_n\wh f(n)$ for all $n$, where the unimodular numbers $\lambda_n$ agree with a periodic sequence outside a finite set \cite[Theorem~1]{Er}. The abstract of \cite{Er} says that the question with signs at every frequency remains open. It is answered here.
+
+For general unimodular factors Tao and Zou \cite{TZ} determined in which H\"older and Sobolev classes equal moduli imply equal winding numbers.
+
+\subsection{Results}\label{subsec:results}
+We call two continuous maps $f,g:\T\to\Sph$ \emph{sign partners} if for every integer $n$, including $n=0$, we have $\wh g(n)=\wh f(n)$ or $\wh g(n)=-\wh f(n)$.
+
+\begin{mainthm}\label{thm:A}
+For all integers $a$ and $b$ there are sign partners $f$ and $g$ with $\wind(f)=a$ and $\wind(g)=b$. If $a\ne b$, then for every integer $K\ge1$ they can be chosen such that $\wh g(n)=\wh f(n)$ for all $n$ outside one residue class modulo $K$.
+\end{mainthm}
+
+\begin{mainthm}\label{thm:B}
+For every integer $d$ there is a continuous $f:\T\to\Sph$ with $\wind(f)=d$ such that the real functions $\re f$ and $\im f$ have disjoint spectra: for every integer $n$ at least one of the numbers $\wh{\re f}(n)$ and $\wh{\im f}(n)$ is $0$.
+\end{mainthm}
+
+In Theorem~\ref{thm:B} put $g=\ol f$. Then $\wh f(n)=\wh{\re f}(n)+\ii\,\wh{\im f}(n)$ and $\wh g(n)=\wh{\re f}(n)-\ii\,\wh{\im f}(n)$. So $f$ and $\ol f$ are sign partners, and their winding numbers are $d$ and $-d$. In other words, there is a continuous real function $\vartheta$ on $\R$ with $\vartheta(x+1)=\vartheta(x)+2\pi d$ such that $\cos\vartheta$ and $\sin\vartheta$ have disjoint Fourier spectra. Theorem~\ref{thm:B} gives only pairs of winding numbers with an even difference, so it does not contain Theorem~\ref{thm:A}.
+
+\emph{Regularity.} By \cite[Theorem~1.2(i)]{TZ} equal moduli imply equal winding numbers if $f\in C^{0,\alpha}$, $g\in C^{0,\beta}$, $0<\beta\le\alpha\le1$ and $2\alpha+\beta>1$; for $\alpha=\beta$ this is the theorem of Kahane quoted above. So sign partners with different winding numbers are never of this regularity, and for $d\ne0$ the function in Theorem~\ref{thm:B} is in no class $C^{0,\alpha}$ with $\alpha>\frac13$. Our functions are continuous, and the proof gives no explicit modulus of continuity (Section~\ref{subsec:open}).
+
+\subsection{Idea of the proof}\label{subsec:idea}
+\emph{Two real functions.} Put $p=(f+g)/2$ and $q=(f-g)/2$. Then $f$ and $g$ are sign partners if and only if $p$ and $q$ have disjoint spectra, and $|f|=|g|=1$ means that $|p|^2+|q|^2=1$ and $\re(p\,\ol q)=0$. We look for a real function of the form $q(4x)$ in place of $q$. On each fibre $\{x,x+\frac14,x+\frac12,x+\frac34\}$ the function $p$ then has four values. If $q\ne0$ they are $\pm\ii\sqrt{1-q^2}$, and if $q=0$ they are arbitrary points of $\Sph$. Only their mean matters for the frequencies in $4\Z$, and we let it be $\ii h(4x)$ with a real function $h$. If $qh=0$, then the four values can be chosen as continuous functions of $(q,h)$. In this way the problem is reduced to the following one (Section~\ref{sec:relaxed}): \emph{find continuous real functions $q,h$ on $\T$ with disjoint spectra such that the point $(q,h)$ stays on the cross $\{qh=0\}$ except on one short interval, where it runs along a fixed curve from $(1,0)$ to $(0,\frac12)$.} We call this curve the \emph{kink}. Each passage through the kink changes $\wind(f)-\wind(g)$ by one. The same functions $q,h$, with another choice of four values, give Theorem~\ref{thm:B} (Section~\ref{sec:special}).
+
+\emph{Why infinitely many scales are needed.} If $h$ had bounded variation, then disjoint spectra would give $\int q\,dh=0$. The cross contributes nothing to this integral, and the kink contributes $\pi/8$. So outside the kink the curve $(q,h)$ has to compensate this area by oscillations that do not have bounded variation.
+
+\emph{The iteration.} A state of the iteration consists of two smooth functions $Q(t,a)$ and $H(t,a)$, where $t\in\T$ is slow and $a\in\T^m$ is fast. Their spectra are disjoint; they are separated by a sign $S(n,k)=\pm1$ on $\Z\times\Z^m$. On a closed \emph{frozen} set $F$ we already have $QH=0$, or the kink. Outside $F$ both functions are at most $\alpha$ in size. One stage (Proposition~\ref{prop:stage}) replaces $\alpha$ by $\alpha/2$. For this, most of the $L^2$-mass of the active part is moved to a small set, on which one of the two functions is made equal to zero and which is then added to the frozen set. This is done with new fast variables and with an explicit combinatorial function on a cube $\{\pm1\}^{l+1}$, the \emph{gadget} of Lemma~\ref{lem:gadget}. It changes $Q$ and $H$ by at most $C2^l\alpha$ and freezes a set of measure at most $l2^{-l}$. We take $2^l$ of the size $i^2$ in the $i$-th stage. Then the changes are summable and the measures of all frozen sets are summable. At the end of a stage the old fast variables $a$ are replaced by $Nt=(N_1t,\dots,N_mt)$ with large powers $N_j$ of $3$.
+
+\emph{Exactness.} There are two obstacles. First, disjoint spectra force $\int QH=0$, and the construction needs a local form of this: the average of the product of the active parts over the orbits of a finite group vanishes. We call this average the \emph{flux}, and we carry its vanishing along exactly. Second, the substitution $a=Nt$ produces tiny errors in the disjointness of the spectra. They are removed by corrections that vanish near the frozen set. Such corrections exist if there is a lower bound $\int\theta|w|^2\ge c\int|w|^2$ for all functions $w$ whose spectrum lies in the forbidden set, where $\theta\ge0$ vanishes near the frozen set, and it is important that $c$ does not depend on $N$ (Lemma~\ref{lem:posN}). For this purpose the sign $S(n,k)$ is a periodic function of $n$ for large $|n|$, with a period $3^e$, and the frozen set meets every coset of $3^{-e}\Z/\Z$ in few points. The corrections disturb the flux a little. The last lemma of Section~\ref{sec:flux} removes a small flux exactly, by products of functions with new frequencies.
+
+\subsection{Sources, and what is new}\label{subsec:credits}
+The question is from \cite{BK}, and as far as we know the first theorem in its direction is Eriksson's \cite[Theorem~2]{Er}; see Section~\ref{subsec:question}. We do not use this theorem, and our method is different. The reformulation of the condition on the signs by the disjoint spectra of $(f+g)/2$ and $(f-g)/2$ (Section~\ref{subsec:idea}) was not found by the AI agent that found the proofs; this agent received it together with the question. We quote \cite{BK}, \cite{BV} and \cite{KN} from their arXiv versions.
+
+\emph{Bourgain and Kozma.} The architecture of the proof is that of \cite[Section~1.1]{BK}. Their construction starts with functions with values outside $\Sph$, and at each stage it extends them in such a way that $|\wh f(n)|=|\wh g(n)|$ remains true and the values come closer to $\Sph$. Here, too, the condition on the Fourier coefficients holds exactly at every stage, and the pointwise condition is reached only in the limit. (Bourgain and Kozma say that their scheme was inspired by de Leeuw, Kahane and Katznelson.) The single stages are different: our functions are real, their spectra are exactly disjoint, and no random signs are used.
+
+\emph{Tao and Zou.} The passage from averages to circle-valued maps by several sheets is taken from \cite[Section~2, ``Circle-valued maps on the line'' and ``Passage to the circle'']{TZ}. There six copies with a common difference $f_l-g_l$ are concatenated, so that $\wh f(n)=\wh g(n)$ for $6\nmid n$, and a rotation in a free interval permutes the copies. At the beginning of \cite[Section~3]{TZ} one of the copies carries the difference of the winding numbers, and in \cite[Section~4.3]{TZ} the difference $D$ is real and the mean $H$ is different from $0$ only where $D=0$. Theorem~\ref{thm:relaxed} and its addendum are a variant of this with four or $K$ sheets.
+
+\emph{Standard tools.} Gauss sums, Vandermonde determinants, the solution of an equation $P_\cV(\theta w)=\psi$ by positivity (Lemma~\ref{lem:corr}), partitions of unity and equidistribution are standard. To change the mean of a product by oscillating terms in both factors, as we do with the carriers in Section~\ref{sec:flux}, is the basic device of convex integration; see for example \cite[(4.3) and (4.4)]{BV}. Lower bounds by folding onto the points of a fibre, with invertible Vandermonde minors, are in the proof of \cite[Section~3, Lemma~2]{KN}. This is close to Lemmas~\ref{lem:vandermonde} and~\ref{lem:pos}, but it does not contain Lemma~\ref{lem:posN}.
+
+We have not found the following in \cite{BK}, \cite{TZ} and \cite{Er}, and as far as we know it is new: the relaxed problem with disjoint spectra and its solution; the positivity that is uniform in $N$ (Lemma~\ref{lem:posN}); the exact removal of a small flux (Lemmas~\ref{lem:transport}--\ref{lem:flux}); the walls (Lemma~\ref{lem:walls}) and the gadget (Lemma~\ref{lem:gadget}); Proposition~\ref{prop:stage}; Theorems~\ref{thm:A} and~\ref{thm:B}.
+
+\subsection{Conventions}\label{subsec:conv}
+All functions are $C^\infty$ and real-valued unless something else is said; $e(\cdot)$ and Fourier coefficients are complex, of course. The distance of two points of $\T^d$ is the maximum of $\nz{\cdot}$ over the coordinates of their difference, where $\nz\cdot$ is the distance to the nearest integer. For a closed set $F$ let $F^{[r]}$ be the closed $r$-neighbourhood. For a function $f$ on $\T^d$ let $\spec f\subset\Z^d$ be the set of all frequencies with a non-zero Fourier coefficient. A \emph{sign} on $\Z^d$ is a function $S:\Z^d\to\{1,-1\}$ with $S(-\xi)=S(\xi)$. If $\spec Q\subset\{S=1\}$ and $\spec H\subset\{S=-1\}$, then $\int QH=0$. A set $\cV\subset\Z^d$ is \emph{symmetric} if $-\cV=\cV$. $P_\cV$ is the orthogonal projection of $L^2(\T^d)$ onto the functions with spectrum in $\cV$; for symmetric $\cV$ it maps real functions to real functions. $|r|_P$ is the distance of the integer $r$ to $P\Z$. For a function $\vphi$ on $\Z/P$ let $\wh\vphi(r)=P^{-1}\sum_j\vphi(j)e(-rj/P)$. $|E|$ is the measure of $E$, or the number of the elements of a finite set $E$. ``$\avg$'' denotes an average, and $\EE$ an average over a finite set of signs. In Section~\ref{sec:step} we write \ref{subsec:stepB}(7), for example, for part (7) of Section~\ref{subsec:stepB}, while \eqref{eq:qh0} is an equation.
+
+Some letters have more than one meaning. $K$ is an integer in Theorem~\ref{thm:A} and in Section~\ref{sec:relaxed}, a finite set in Lemma~\ref{lem:dyadic}, and a group of translations in Section~\ref{sec:step}. $b$ is a function in Definition~\ref{def:RR} and in Section~\ref{subsec:kink}, while $b^\nu$, $b^G$ and $b_+^\nu$ are variables. $C=[c_0,c_3]$ is an arc, while $C_1,C_2,C_3,C_*,C_K$ and $C(P)$ are constants. $p$ is a prime in Sections~\ref{sec:first} and~\ref{sec:proof}, a point of $\T^D$ in Section~\ref{subsec:stepB}, and $(f+g)/2$ in Section~\ref{subsec:idea}. $\alpha$ is a H\"older exponent in Sections \ref{subsec:results} and~\ref{subsec:open} and an amplitude in Section~\ref{subsec:idea} and in Sections \ref{sec:step}--\ref{sec:proof}. $c$ is a constant in Section~\ref{sec:positivity} and in the proof of Lemma~\ref{lem:first}, $c,c'$ and $c_1,c_1'$ are functions in Sections \ref{sec:tools} and~\ref{sec:step}, and $c_0,\dots,c_3$ are points. $e(\cdot)$ is a function, while $e,e_+,e_i$ are levels. $J$ is a set of indices in Sections \ref{sec:positivity} and~\ref{sec:flux}, and the number $e_+-e$ in Section~\ref{sec:step}. $M$ is the number of the points of a fibre in Lemma~\ref{lem:counts}, and an integer in Section~\ref{subsec:stepB}. $\delta$ is a small number in Section~\ref{sec:positivity} and in Lemma~\ref{lem:dyadic}, and the given number in Proposition~\ref{prop:stage}; $\delta_i$ is the value of the latter at the $i$-th stage in Section~\ref{sec:proof}, $\delta_*$ is a parameter inside one stage, and $\delta_l=(-1)^l$ in Section~\ref{sec:special}. $k$ is a frequency, but the function $2h$ in Section~\ref{sec:special}. $D$ is a dimension in Section~\ref{subsec:stepB} and a winding number in question (3) of Section~\ref{subsec:open}; as upper indices $A$, $B$, $C$ and $D$ name the step in which an object is made.
+
+\section{The relaxed problem}\label{sec:relaxed}
+
+\begin{definition}\label{def:RR}
+A \emph{solution of} (RR) is a pair of continuous functions $q,h:\T\to\R$ with the following properties.
+\begin{enumerate}
+\item[(1)] $\wh q(k)\,\wh h(k)=0$ for every integer $k$, including $k=0$.
+\item[(2)] There are points $c_0<c_1<c_2<c_3$ of an arc $C=[c_0,c_3]\ne\T$ and a continuous function $b:[c_0,c_2]\to[-\frac\pi2,\pi]$ with $b(c_0)=-\frac\pi2$, $b\le0$ on $[c_0,c_1]$, $b(c_1)=0$, $b\ge0$ on $[c_1,c_2]$, $b(c_2)=\frac\pi2$, such that
+\begin{align*}
+q&=\cos b,& h&=0 &&\text{on }[c_0,c_1],\\
+q&=\cos b,& h&=\tfrac12\sin b &&\text{on }[c_1,c_2],\\
+q&=0,& h&=\tfrac12 &&\text{on }[c_2,c_3].
+\end{align*}
+\item[(3)] Outside $C$ we have $qh=0$, $|q|<1$ and $|h|\le1$.
+\item[(4)] $q=h=0$ on an open interval $I$ that is disjoint from $C$.
+\end{enumerate}
+\end{definition}
+
+On $C$ the point $(q,h)$ runs from $(0,0)$ along the first axis to $(1,0)$, then along the curve $(\cos b,\frac12\sin b)$ to $(0,\frac12)$, where it rests. The part on $[c_1,c_2]$ is the kink. (Why are values of $b$ up to $\pi$ allowed? By (1) and (3) we have $\int_Cqh=0$. Moreover $qh=\frac14\sin2b$ on $[c_1,c_2]$, and $qh=0$ on the rest of $C$. So $b$ must be larger than $\frac\pi2$ somewhere on $[c_1,c_2]$.)
+
+\begin{theorem}\label{thm:relaxed}
+If \textup{(RR)} has a solution, then there are sign partners $f,g:\T\to\Sph$ with $\wind(f)-\wind(g)=1$.
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1: four functions $p_l$.} For $(a,h)\in[-1,1]^2$ with $ah=0$ put $h^+=\max(h,0)$, $h^-=\max(-h,0)$, $\phi^\pm=\arccos(1-2h^\pm)\in[0,\pi]$, $r=\sqrt{1-a^2}$ and
+\[
+p_1^0=\ii r e^{\ii\phi^-},\qquad p_2^0=\ii r e^{-\ii\phi^-},\qquad p_3^0=-\ii r e^{\ii\phi^+},\qquad p_4^0=-\ii r e^{-\ii\phi^+} .
+\]
+These are continuous functions of $(a,h)$ on the closed set $\{ah=0\}$. We have
+\[
+\tfrac14(p_1^0+p_2^0+p_3^0+p_4^0)=\tfrac12\ii r(\cos\phi^--\cos\phi^+)=\ii r(h^+-h^-)=\ii rh=\ii h,
+\]
+because $r=1$ when $h\ne0$. If $a=0$, then $|p_l^0|=1$. If $a\ne0$, then $h=0$, $\phi^\pm=0$ and $p_l^0=\pm\ii\sqrt{1-a^2}$. So in all cases
+\begin{equation}\label{eq:unit0}
+|p_l^0+a|=|p_l^0-a|=1 .
+\end{equation}
+For $(a,h)=(0,0)$ we have $(p_1^0,\dots,p_4^0)=(\ii,\ii,-\ii,-\ii)$. For $(a,h)=(0,\frac12)$ we have $\phi^+=\frac\pi2$ and $(p_1^0,\dots,p_4^0)=(\ii,\ii,1,-1)$.
+
+We may translate $q$ and $h$ together, since this does not change (1)--(4). So let $0$ be the midpoint of $I=(u,v)$, and identify $\T$ with $[0,1]$. Then $(0,v)$ and $(u+1,1)$ are the two halves of $I$, and $C\subset(0,1)$. We define continuous functions $p_1,\dots,p_4$ on $[0,1]$ such that everywhere
+\begin{equation}\label{eq:four}
+\tfrac14(p_1+p_2+p_3+p_4)=\ii h,\qquad |p_l+q|=|p_l-q|=1 .
+\end{equation}
+\begin{itemize}
+\item Outside $C$ and $I$ let $p_l(y)=p_l^0(q(y),h(y))$.
+\item On $[c_0,c_2]$ let $s=|\sin b|$ and $(p_1,p_2,p_3,p_4)=(\ii s,\ii s,\ii\sin b,-\ii s)$. The sum is $\ii(s+\sin b)$. This is $0$ on $[c_0,c_1]$ and $2\ii\sin b=4\ii h$ on $[c_1,c_2]$. Moreover $|p_l\pm q|^2=\sin^2b+\cos^2b=1$. At $c_0$ we get $(\ii,\ii,-\ii,-\ii)$, as in the first case. At $c_2$ we get $(\ii,\ii,\ii,-\ii)$.
+\item On $[c_2,c_3]$ let $(p_1,p_2,p_3,p_4)=(\ii,\ii,e^{\ii\psi},-e^{\ii\psi})$ with a continuous function $\psi$ that runs from $\frac\pi2$ at $c_2$ to $0$ at $c_3$. The sum is $2\ii=4\ii h$, and $q=0$. At $c_3$ we get $(\ii,\ii,1,-1)$, as in the first case.
+\item On $[0,v]$ let $(p_1,p_2,p_3,p_4)=(\ii,\ii,-\ii,-\ii)$. On $[u+1,1]$ let $p_1=\ii$, $p_3=-\ii$, $p_2=\ii e^{\ii\psi}$, $p_4=-\ii e^{\ii\psi}$ with a continuous function $\psi$ that runs from $0$ to $\pi$. Here $q=h=0$, and the sum is $0$. At $u+1$ we have $(\ii,\ii,-\ii,-\ii)$, and at $1$ we have $(\ii,-\ii,-\ii,\ii)$. Hence
+\begin{equation}\label{eq:close}
+p_l(1)=p_{l+1}(0)\qquad\text{for }l=1,\dots,4\ \text{(indices modulo $4$).}
+\end{equation}
+\end{itemize}
+
+\emph{Step 2: $f$ and $g$.} For $x=(y+l-1)/4$ with $y\in[0,1]$ and $l=1,\dots,4$ put $f(x)=p_l(y)+q(y)$ and $g(x)=p_l(y)-q(y)$. By \eqref{eq:close} and the periodicity of $q$ these are well defined continuous functions from $\T$ to $\Sph$.
+
+\emph{Step 3: signs.} We have $f(x)-g(x)=2q(4x)$ and $\sum_{j=0}^3(f+g)(x+\frac j4)=2\sum_lp_l(4x\bmod1)=8\ii h(4x)$. So $\wh f(n)-\wh g(n)=0$ if $4\nmid n$, and for $n=4k$
+\[
+\wh f(n)-\wh g(n)=2\,\wh q(k),\qquad \wh f(n)+\wh g(n)=2\ii\,\wh h(k) .
+\]
+By (1) one of these two numbers is $0$. So $\wh g(n)=\pm\wh f(n)$ for all $n$.
+
+\emph{Step 4: winding numbers.} Let $F_l=p_l+q$ and $G_l=p_l-q$ on $[0,1]$. We follow the argument of $F_l/G_l$. At all points with $q=0$ we have $F_l=G_l$. Such points are $0,1,c_0,c_2,c_3$ and all points of $[c_2,c_3]$.
+
+On $[c_0,c_2]$ we have $F_3=e^{\ii b}$, $G_3=-e^{-\ii b}$ and $F_3/G_3=-e^{2\ii b}$, so the argument increases by $2\pi$. For $l=1,2$ we have $F_l=e^{\ii|b|}$, $G_l=-e^{-\ii|b|}$ and $F_l/G_l=-e^{2\ii|b|}$, and for $l=4$ we have $F_4/G_4=-e^{-2\ii|b|}$ (note that $\sin|b|=|\sin b|$ and $\cos|b|=\cos b$, because $|b|\le\pi$). Since $|b|=\frac\pi2$ at $c_0$ and at $c_2$, the increment is $0$ for $l=1,2,4$.
+
+Outside $C$ we have $|F_l-G_l|=2|q|<2$, so $F_l/G_l$ never equals $-1$. So along each of the two components of $[0,1]\setminus C$ the function $F_l/G_l$ has the value $1$ at both end points and avoids $-1$, and the increment of its argument is $0$.
+
+Altogether the argument of $f/g$ increases by $2\pi$ along $\T$, that is $\wind(f)-\wind(g)=\wind(f/g)=1$.
+\end{proof}
+
+\noindent\textbf{Addendum.} \emph{For every even $K\ge4$ one can choose $f,g$ in Theorem~\ref{thm:relaxed} such that moreover $\wh g(n)=\wh f(n)$ for all $n$ that are not divisible by $K$.}
+
+\begin{proof}
+We use $K$ sheets instead of $4$. Outside $I$ let $p_1,\dots,p_4$ be as above, and for $l=5,\dots,K$ let $p_l=\eps_l\ii\sqrt{1-q^2}$, where $\eps_l=\pm1$ and each sign occurs $\frac K2-2$ times. Then $\sum_{l\le K}p_l=4\ii h$ and $|p_l\pm q|=1$. On $I$ we have $q=h=0$. There a value $\ii$ and a value $-\ii$ can be interchanged by $(\ii e^{\ii\psi},-\ii e^{\ii\psi})$, $0\le\psi\le\pi$, while all other values are constant. By finitely many such steps we get $p_l(1)=p_{l+1}(0)$ with indices modulo $K$. For $x=(y+l-1)/K$ let $f(x)=p_l(y)+q(y)$ and $g(x)=p_l(y)-q(y)$. As in Step~3 we get $\wh f(n)=\wh g(n)$ if $K\nmid n$, and
+\[
+\wh f(Kk)-\wh g(Kk)=2\,\wh q(k),\qquad \wh f(Kk)+\wh g(Kk)=\tfrac{8\ii}K\,\wh h(k) .
+\]
+In Step~4 the sheets $l\ge5$ contribute $0$, because $F_l/G_l=-e^{\pm2\ii|b|}$ on $[c_0,c_2]$.
+\end{proof}
+
+\begin{remark}
+(Not used in the proofs of the theorems; it is used in Section~\ref{subsec:bv}.) Condition (1) means that $\int q(y)h(y+t)\,dy=0$ for all $t$. If $h$ had bounded variation, then the derivative of this integral at $t=0$ would be $\int q\,dh=\int_Cq\,dh=\frac\pi8$, since $q\,dh=0$ outside $C$. If $q$ had bounded variation, then in the same way the derivative would be $-\int h\,dq=-\int_Ch\,dq=\frac12\int_0^{\pi/2}\sin^2b\,db=\frac\pi8$. So in a solution of (RR) neither $q$ nor $h$ has bounded variation, and infinitely many scales are needed.
+\end{remark}
+
+\section{Positivity on restricted spectra, corrections, sign patterns}\label{sec:positivity}
+
+Let $P\ge1$ be an integer. For $\cR\subset\Z/P$, $j\in\Z/P$ and $J\subset\Z/P$ let
+\[
+V_j=\bigl(e(-rj/P)\bigr)_{r\in\cR}\in\CC^{\cR},\qquad V(J)=\spn\{V_j:j\in J\}.
+\]
+A set $\cR\subset\Z/P$ is a \emph{progression} if $\cR=\{r_0+id:0\le i<|\cR|\}$ with $\gcd(d,P)=1$.
+
+\begin{lemma}\label{lem:vandermonde}
+Let $\cR\subset\Z/P$; in \textup{(i)} and \textup{(ii)} let $\cR$ be a progression.
+\begin{enumerate}
+\item[(i)] If $|J|\le|\cR|$, then the vectors $V_j$, $j\in J$, are linearly independent.
+\item[(ii)] If $A,B\subset\Z/P$ and $|A\cup B|\le|\cR|$, then $V(A)\cap V(B)=V(A\cap B)$.
+\item[(iii)] If $\vphi:\Z/P\to\CC$ is supported in $J$, if $\wh\vphi(r)=0$ for all $r\in\cR$, and if the vectors $V_j$, $j\in J$, are independent, then $\vphi=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The $i$-th entry of $V_j$ is $e(-r_0j/P)z_j^i$ with $z_j=e(-dj/P)$, and the $z_j$ are distinct. So (i) is Vandermonde's determinant. (ii) follows from (i) for $A\cup B$. For (iii) note that $\sum_{j\in J}\vphi(j)V_j=0$.
+\end{proof}
+
+Let $X$ be a torus or a point. The \emph{$P$-fibre} of $(t,x)\in\T\times X$ is the set $\{(t+j/P,x):j\in\Z/P\}$. For $\theta\ge0$ on $\T\times X$ let $\nu_P(\theta)$ be the maximal number of zeros of $\theta$ in a $P$-fibre. For a closed set $F\subset\T\times X$ let $\nu_P(F)$ be the maximal number of points of $F$ in a $P$-fibre.
+
+\begin{lemma}\label{lem:pos}
+Let $\theta\ge0$ be continuous on $\T\times X$ and $\cR\subset\Z/P$. Suppose that for every $(t,x)$ the vectors $V_j$ with $\theta(t+j/P,x)=0$ are independent in $\CC^{\cR}$. (If $\cR$ is a progression, it is enough that $|\cR|\ge\nu_P(\theta)$.) Then there is $c=c(\theta,P,\cR)\in(0,1]$ with
+\[
+\int\theta\,|w|^2\ \ge\ c\int|w|^2\qquad\text{for all }w\in L^2(\T\times X)\text{ with }\spec w\subset\{(n,k):n\bmod P\notin\cR\}.
+\]
+\end{lemma}
+
+\begin{proof}
+For almost all $(t,x)$ the vector $v_j=w(t+j/P,x)$ satisfies $P^{-1}\sum_jv_je(-rj/P)=\sum_{n\equiv r}w_n(x)e(nt)=0$ for $r\in\cR$, where $w_n$ is the $n$-th Fourier coefficient in $t$. On the compact set of all $(t,x,v)$ with $|v|=1$ and $\wh v=0$ on $\cR$ the continuous function $\sum_j\theta(t+j/P,x)|v_j|^2$ is positive by Lemma~\ref{lem:vandermonde}(iii). So it is at least $c$ for some $c\in(0,1]$. We integrate over $(t,x)$.
+\end{proof}
+
+The number $c$ does not depend on the set of the allowed frequencies. The next lemma admits an exceptional set of frequencies (all $(n,k)$ such that $n$ has at most the distance $L$ from $N_1\Z$; for $m=0$ all $(n,k)$ with $|n|\le L$) and fast variables. The important point is that $c$ does not depend on $N$.
+
+\begin{lemma}\label{lem:posN}
+Let $\theta\ge0$ be continuous on $\T\times\T^m\times X$, $m\ge0$, let $\cR$ be a progression in $\Z/P$ with $|\cR|\ge2\nu_P(\theta)$, and let $L\ge0$. There are $c\in(0,1]$ and $N_*$ such that for all integers $P\mid N_1\mid N_2\mid\dots\mid N_m$ with $N_1\ge N_*$, for $N=(N_1,\dots,N_m)$ and for all $w\in L^2(\T\times X)$ with
+\[
+\spec w\subset\{(n,k):n\bmod P\notin\cR\ \text{ or }\ \dist(n,N_1\Z)\le L\}
+\]
+we have
+\[
+\int\theta(t,Nt,x)\,|w(t,x)|^2\,dt\,dx\ \ge\ c\int|w|^2 .
+\]
+For $m=0$ this holds for $\spec w\subset\{(n,k):n\bmod P\notin\cR\text{ or }|n|\le L\}$.
+\end{lemma}
+
+\begin{proof}
+On a coset $t_0+N_1^{-1}\Z/\Z$ the vector $Nt$ is constant. By restriction to these cosets it is enough to prove the following. (For $m=0$ we use one number $N_1\ge N_*$ with $P\mid N_1$.)
+
+\emph{Claim.} There are $c\in(0,1]$ and $N_*$ such that for $P\mid N_1$, $N_1\ge N_*$, $(t_0,y,x)\in\T\times\T^m\times X$ and every $v:\Z/N_1\to\CC$ with $\wh v(s)=0$ for all $s$ with $s\bmod P\in\cR$ and $|s|_{N_1}>L$
+\[
+\sum_i\theta(t_0+i/N_1,y,x)\,|v(i)|^2\ \ge\ c\sum_i|v(i)|^2 .
+\]
+
+Suppose that this is false. Then there are $N_1\to\infty$, points $(t_0,y,x)\to(t^*,y^*,x^*)$ and functions $v=v^{(N_1)}$ with $\avg|v|^2=1$ and $\avg\theta|v|^2\to0$. For $r\in\cR$ let
+\[
+v_r(i)=\frac1P\sum_{j}v(i+jN_1/P)\,e(-rj/P)=\sum_{s\equiv r\bmod P}\wh v(s)\,e(si/N_1).
+\]
+Here only $s$ with $|s|_{N_1}\le L$ contribute, and $|\wh v(s)|\le1$. After passing to a subsequence, $v_r(i)-p_r(i/N_1)\to0$ uniformly in $i$, where $p_r$ is a trigonometric polynomial with frequencies $s\equiv r\bmod P$, $|s|\le L$. Put $p=(p_r)_{r\in\cR}:\T\to\CC^{\cR}$.
+
+For $\tau\in\T$ let $J(\tau)=\{j:\theta(t^*+\tau+j/P,y^*,x^*)=0\}$, so $|J(\tau)|\le\nu:=\nu_P(\theta)$. Every $\tau_0$ has an open neighbourhood $U$ such that $\theta(t_0+\tau+j/P,y,x)\ge\delta>0$ for $\tau\in U$, $j\notin J(\tau_0)$ and all large $N_1$. So
+\begin{equation}\label{eq:small}
+\frac1{N_1}\sum_{i\,:\,i/N_1\in U}|v(i+jN_1/P)|^2\ \longrightarrow\ 0\qquad\text{for every }j\notin J(\tau_0).
+\end{equation}
+Since $(v_r(i))_r=P^{-1}\sum_jv(i+jN_1/P)V_j$, it follows from \eqref{eq:small} that $\int_U|\ell(p(\tau))|^2d\tau=0$ for every linear functional $\ell$ on $\CC^{\cR}$ that vanishes on $V(J(\tau_0))$. The trigonometric polynomial $\ell\circ p$ vanishes on $U$, so it vanishes everywhere. Hence $p(\tau)\in V(J_1)$ for \emph{all} $\tau$, with one fixed set $J_1=J(\tau_0)$.
+
+Moreover $p_r(\tau+g/P)=e(rg/P)p_r(\tau)$, and the matrix $\operatorname{diag}(e(rg/P))$ maps $V_j$ to $V_{j-g}$. So $p(\tau)\in V(J_1-g)$ for all $g\in\Z/P$. As $|\cR|\ge2\nu$, repeated use of Lemma~\ref{lem:vandermonde}(ii) gives $p(\tau)\in V\bigl(\bigcap_g(J_1-g)\bigr)=V(\emptyset)=0$; here $J_1\ne\Z/P$, because $|J_1|\le|\cR|/2<P$. So $v_r\to0$ uniformly for $r\in\cR$.
+
+Now let $\tau_0$ and $U$ be as above. By \eqref{eq:small}, $\sum_{j\in J(\tau_0)}v(i+jN_1/P)V_j\to0$ in the mean square over $i/N_1\in U$, and the vectors $V_j$, $j\in J(\tau_0)$, are independent. So \eqref{eq:small} holds for all $j$. We cover $\T$ by finitely many such sets $U$ and get $\avg|v|^2\to0$, a contradiction.
+\end{proof}
+
+\begin{remark}
+(Not used.) Suppose that $N_1$ runs only through the multiples of one number $N_0$ with $P\mid N_0$ and $N_0>2^{P+1}L$; in Section~\ref{sec:step} all these numbers are powers of $3$. Then the limit in the proof of the Claim can be avoided. Call $v$ \emph{admissible for} $N_1$ if it satisfies the condition of the Claim. If $v$ is admissible for $N_1$, then its restriction to a coset of $(N_1/N_0)\Z$ is admissible for $N_0$, because $s'\equiv s\bmod N_0$ implies $|s'|_{N_1}\ge|s|_{N_0}$ and $s'\equiv s\bmod P$. So the constant for $N_0$ is good for all these $N_1$. By compactness it is positive if there is no admissible $v\ne0$ for $N_0$ that vanishes at all points $i$ with $\theta(t_0+i/N_0,y,x)\ne0$. For such $v$ we have $v_r(i)=p_r(i/N_0)$, and $p(i/N_0)\in V(J(i))$, where $J(i)$ is the set of the indices $j$ with $\theta(t_0+\frac i{N_0}+\frac jP,y,x)=0$. One set $J_1$ occurs for more than $2L$ indices $i$. If $\ell$ vanishes on $V(J_1)$, then $\ell\circ p$ is a trigonometric polynomial of degree at most $L$ with more than $2L$ zeros, so it is $0$. Hence $p(\tau)\in V(J_1)$ for all $\tau$, which gives $p=0$ as in the proof. So $\sum_{j\in J(i)}v(i+jN_0/P)V_j=0$ for all $i$, and $v=0$, since the $V_j$ with $j\in J(i)$ are independent.
+\end{remark}
+
+\begin{remark}
+(A direct proof of the Claim, which shows how $c$ depends on $\theta$; not used.) Let $\nu=\nu_P(\theta)$. By compactness there is $\delta\in(0,1]$ such that every $P$-fibre contains at most $\nu$ points with $\theta\le\delta$. Let $v$ be as in the Claim, with $N_1>2L$. For $i\in\Z/N_1$ let $J_i$ be the set of all $j\in\Z/P$ with $\theta(t_0+\frac i{N_1}+\frac jP,y,x)\le\delta$, and let $a_i\ge0$ with $a_i^2=\sum_{j\notin J_i}|v(i+jN_1/P)|^2$. Then $|J_i|\le\nu$ and $\avg_ia_i^2\le P\delta^{-1}\avg\theta|v|^2$. For $r\in\cR$ we have $v_r(i)=p_r(i/N_1)$ with $p_r(\tau)=\sum\wh v(s)e(s\tau)$, where the sum is over all $s\equiv r\bmod P$ with $|s|\le L$. Let $p=(p_r)_{r\in\cR}$. So $p(i/N_1)=P^{-1}\sum_jv(i+jN_1/P)V_j$. Since $|V_j|\le P^{1/2}$, the Euclidean distance from $p(i/N_1)$ to $V(J_i)$ is at most $a_i$.
+
+For every such $p$ let $\Delta_p(\tau)$ be the minimum, over all $J\subset\Z/P$ with $|J|\le\nu$, of the squared Euclidean distance from $p(\tau)$ to $V(J)$. If $\int_\T\Delta_p\,d\tau=0$, then there is one set $J_1$ with $|J_1|\le\nu$ and $p(\tau)\in V(J_1)$ for infinitely many $\tau$, hence for all $\tau$, and $p=0$ follows as in the proof above. The functions $p$ form a finite-dimensional space that depends only on $P,\cR,L$. So by compactness $\int\Delta_p\ge c_*\int|p|^2$, where $c_*\in(0,1]$ depends only on $P,\cR,L,\nu$. Moreover $|p|$ and $|p'|$ are at most $C(P,L)(\int|p|^2)^{1/2}$, so $\Delta_p$ has a Lipschitz constant at most $C(P,L)\int|p|^2$. Hence
+\[
+\avg_ia_i^2\ \ge\ \avg_i\Delta_p(i/N_1)\ \ge\ \tfrac12c_*\int|p|^2
+\]
+if $N_1$ is large enough, depending on $P,\cR,L,\nu$. Since the vectors $V_j$, $j\in J_i$, are independent, we have $\sum_j|v(i+jN_1/P)|^2\le C(P,\cR)(|p(i/N_1)|^2+a_i^2)$. We take the average over $i$; the average of $|p(i/N_1)|^2$ is $\int|p|^2$, because $N_1>2L$. We get
+\[
+\avg|v|^2\ \le\ C(P,\cR)\,(1+2/c_*)\,\delta^{-1}\avg\theta|v|^2 .
+\]
+So $c$ depends on $\theta$ only through $\nu$ and $\delta$, and $N_*$ depends on $\theta$ only through $\nu$.
+\end{remark}
+
+\begin{lemma}[corrections]\label{lem:corr}
+Let $\theta\in C^\infty(\T^d)$, $\theta\ge0$, let $\cV\subset\Z^d$ be symmetric, and let $c\in(0,1]$ with $\int\theta|w|^2\ge c\int|w|^2$ for all $w\in L^2$ with $\spec w\subset\cV$. Let $\psi\in C^\infty(\T^d)$ be real with $\spec\psi\subset\cV$. Then there is a real $w\in C^\infty(\T^d)$ with $\spec w\subset\cV$ and $P_\cV(\theta w)=\psi$, and for all integers $s\ge0$
+\[
+\norm w_{H^s}\le C(s,d)\,c^{-s-1}\,(1+\norm\theta_{C^s})^s\,\norm\psi_{H^s} .
+\]
+\end{lemma}
+
+\begin{proof}
+On the space of all $w\in L^2$ with $\spec w\subset\cV$ the operator $w\mapsto P_\cV(\theta w)$ is selfadjoint and at least $c$. So $w$ exists and is unique, and it is real because its complex conjugate is also a solution. $P_\cV$ commutes with translations. Taking difference quotients of $P_\cV(\theta w)=\psi$ we get $w\in H^1$ and $P_\cV(\theta\,\partial_iw)=\partial_i\psi-P_\cV((\partial_i\theta)w)$. By induction $w\in H^s$ for all $s$, and
+\[
+P_\cV(\theta\,\partial^\beta w)=\partial^\beta\psi-\sum_{0\ne\gamma\le\beta}\binom\beta\gamma P_\cV(\partial^\gamma\theta\,\partial^{\beta-\gamma}w).
+\]
+So $\norm{\partial^\beta w}\le c^{-1}(\norm{\partial^\beta\psi}+C\norm\theta_{C^s}\norm w_{H^{|\beta|-1}})$ for $|\beta|\le s$.
+\end{proof}
+
+\emph{How the lemma is used.} If a real function $Q$ has a small part $\psi=P_\cV Q$ in a forbidden set $\cV$, then $Q-\theta w$, with $w$ from the lemma, has no spectrum in $\cV$, and it is equal to $Q$ where $\theta=0$. Note that $\theta w$ can have spectrum outside $\cV$.
+
+\begin{lemma}[fibre counts]\label{lem:counts}
+Let $F\subset\T\times X$ be closed and $F_x=\{t:(t,x)\in F\}$.
+\begin{enumerate}
+\item[(i)] For every $\delta>0$ there is $M_*$ with $\nu_M(F)\le(\sup_x|F_x|+\delta)M$ for all integers $M\ge M_*$.
+\item[(ii)] For every integer $M\ge1$ there is $r>0$ with $\nu_M(F^{[r]})=\nu_M(F)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Let $g_r=\max(0,1-\dist(\cdot,F)/r)$. As $r\down0$ the continuous functions $x\mapsto\int g_r(t,x)\,dt$ decrease to $|F_x|$. By compactness, as in Dini's theorem, there is $r$ with $\int g_r(t,x)\,dt\le\sup_x|F_x|+\delta/2$ for all $x$. The average of $g_r$ over an $M$-fibre differs from $\int g_r(t,x)\,dt$ at most by the modulus of continuity of $g_r$ at $1/M$.
+
+(ii) Otherwise there are $r_i\to0$, points $(t_i,x_i)\to(t,x)$ and a fixed set $J\subset\Z/M$ with $|J|>\nu_M(F)$ and $(t_i+j/M,x_i)\in F^{[r_i]}$ for $j\in J$. In the limit $(t+j/M,x)\in F$ for $j\in J$, a contradiction.
+\end{proof}
+
+\noindent\textbf{Sign patterns.} Let $e\ge7$, $P=3^e$ and $s=s_e=\lfloor P/16\rfloor$. We define four even functions $\Z\to\{1,-1\}$ with the period $P$:
+\begin{align*}
+g_e(n)&=-1\iff|n|_P\le P/8,\\
+g_e^0(n)&=-1\iff|n|_P\le s,\\
+g_e^1(n)&=-1\iff n\equiv2r\bmod P\text{ for some }|r|\le s,\\
+g_e^2(n)&=-1\iff0<|n|_P\le2s .
+\end{align*}
+Let $\cG_e=\{g_e,g_e^0,g_e^1,g_e^2\}$. We denote elements of $\cG_e$ by $\sg$.
+
+\begin{lemma}\label{lem:patterns}
+Let $e\ge7$ and $P=3^e$. The set $\cR_e^-=\{r\in\Z/P:3P/8<r<5P/8\}$ is a progression in $\Z/P$ of length at least $P/5$. The set $\cR_e^+=\{2,4,\dots,2\lfloor s_e/2\rfloor\}$ is a progression in $\Z/3P$ of length at least $3P/100$. The set $\cR_e^0=\{|r|_P\le P/8\}$ is a progression in $\Z/P$ of length at least $P/5$. Moreover:
+\begin{enumerate}
+\item[(i)] If $\sg\in\cG_e\cup\{g_{e+1}\}$ and $\sg(n)=-1$, then $n\bmod P\notin\cR_e^-$.
+\item[(ii)] If $\sg\in\cG_e\cup\{g_{e+1}\}$ and $\sg(n)=1$, then $n\bmod3P\notin\cR_e^+$.
+\item[(iii)] If $g_e(n)=1$, then $n\bmod P\notin\cR_e^0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$P\ge2187$. The lengths are at least $P/4-1$, at least $P/32-1\ge3P/100$ and at least $P/4-1$. The differences $1$, $2$, $1$ are prime to $3$. (i) For $\sg\in\cG_e$ the condition $\sg(n)=-1$ implies $|n|_P\le P/8$. If $g_{e+1}(n)=-1$, then $n\equiv j\bmod3P$ with $|j|\le3P/8$, so $|n|_P\le3P/8$. (ii) Let $n\equiv2r\bmod3P$ with $1\le r\le s/2$. Then $0<2r\le s$, so $\sg(n)=-1$ for all $\sg\in\cG_e$, and $g_{e+1}(n)=-1$, since $2r\le3P/8$. (iii) is the definition.
+\end{proof}
+
+\section{Carriers and the exact removal of a small flux}\label{sec:flux}
+
+\begin{lemma}[carrier]\label{lem:carrier}
+For $b=(b_1,b_2)\in\T^2$ let $\mathsf c_i=\cos2\pi b_i$, $\mathsf s_i=\sin2\pi b_i$ and
+\[
+\rho(b)=\frac{\mathsf c_1+\mathsf c_2+\mathsf s_1\mathsf s_2}{\sqrt{\mathsf c_1^2+\mathsf c_2^2+\mathsf s_1^2\mathsf s_2^2}} .
+\]
+Then $\rho$ is real and smooth, and $|\rho|\le\sqrt3$. The averages of $\rho$ and of $\rho^2$ over the orbits of the group $\{0,\frac12\}^2$ of translations are $0$ and $1$. All frequencies of $\rho$ lie in $\Z^2\setminus(2\Z)^2$; in particular they are not $0$.
+\end{lemma}
+
+\begin{proof}
+The denominator is not $0$, because $\mathsf c_1=\mathsf c_2=0$ implies $\mathsf s_1^2\mathsf s_2^2=1$, and it is invariant under $\{0,\frac12\}^2$. The shifts change $(\mathsf c_1,\mathsf c_2,\mathsf s_1\mathsf s_2)$ to $(\eps_1\mathsf c_1,\eps_2\mathsf c_2,\eps_1\eps_2\mathsf s_1\mathsf s_2)$ with $\eps_i=\pm1$. The average over the four choices is $0$ for the sum and $\mathsf c_1^2+\mathsf c_2^2+\mathsf s_1^2\mathsf s_2^2$ for its square. $|\rho|\le\sqrt3$ is the Cauchy--Schwarz inequality. A function whose averages over the orbits of $\{0,\frac12\}^2$ are $0$ has no frequencies in $(2\Z)^2$.
+\end{proof}
+
+\emph{How the carrier is used.} If $x,y,A,B$ do not depend on $b$, then $(x+\rho(b)A)(y+\rho(b)B)$ has the average $xy+AB$ over the orbits of $\{0,\frac12\}^2$. So with a carrier we can change the flux by $AB$, and the spectra of $\rho A$ and $\rho B$ lie in new bands, in which we can prescribe the signs.
+
+\medskip
+In the rest of this section $P=3^e$ with $e\ge7$, and $s=s_e=\lfloor P/16\rfloor$.
+
+\begin{lemma}\label{lem:transport}
+Let $J\subset\Z/P$, $|J|\le2s$. There are real functions $B_0,B_1$ on $\Z/P$, both zero exactly on $J$, with $\wh B_0(r)=0$ unless $|r|_P\le s$, and $\wh B_1(r)=0$ unless $r\in\{2r':|r'|\le s\}$ modulo $P$, and there are linear maps $\vphi\mapsto A_0$, $\vphi\mapsto A_1$ from the space of all real functions $\vphi$ on $\Z/P$ with $\vphi=0$ on $J$ and $\sum\vphi=0$ to real functions on $\Z/P$, such that
+\[
+\vphi=A_0B_0+A_1B_1,\qquad A_0=A_1=0\text{ on }J,\qquad \wh A_0(r)=0\text{ for }|r|_P\le s,\qquad \wh A_1(2r')=0\text{ for }|r'|\le s .
+\]
+\end{lemma}
+
+\begin{proof}
+Choose $2s-|J|$ different elements $g\in\Z/P$, and let $z_1,\dots,z_{2s}\in\T$ be the points $j/P$, $j\in J$, and $(g+\frac13)/P$. We fix representatives $z_i\in[0,1)$, because the factor $2\sin\pi(x-z_i)$ below is determined by the point $z_i$ of $\T$ only up to its sign. Since $P$ is odd, the $4s$ points $z_i$, $z_i+\frac12$ are different (in units of $1/P$ their fractional parts are $0,\frac13,\frac12,\frac56$), and among them only the points $j/P$, $j\in J$, lie in $P^{-1}\Z/\Z$. Put on $\T$
+\[
+B_0(x)=\prod_{i=1}^{2s}2\sin\pi(x-z_i),\qquad B_1(x)=\prod_{i=1}^{2s}2\sin2\pi(x-z_i).
+\]
+These are real trigonometric polynomials with frequencies in $\{|r|\le s\}$ and in $\{2r':|r'|\le s\}$, and on $P^{-1}\Z/\Z$ both vanish exactly at the points $j/P$, $j\in J$. We also write $B_i(j)$ for $B_i(j/P)$.
+
+Let $\mathcal M$ be the space of all functions $A_0B_0+A_1B_1$ with complex-valued $A_0,A_1$ that satisfy the last three conditions of the lemma. Let $\mu:J^c\to\CC$ be orthogonal to $\mathcal M$, that is $\sum_{j\notin J}\mu(j)\vphi(j)=0$ for all $\vphi\in\mathcal M$. The admissible functions $A_0$ on $J^c$ are exactly those that are orthogonal to the functions $e(rj/P)|_{J^c}$, $|r|\le s$. So there is a trigonometric polynomial $p_0$ with frequencies $|r|\le s$ and $\mu B_0=p_0$ on $J^c$. In the same way $\mu B_1=p_1$ on $J^c$, where $p_1$ has frequencies in $\{2r':|r'|\le s\}$. So $p_0B_1-p_1B_0=0$ at all points of $P^{-1}\Z/\Z$; on $J$ this holds because $B_0=B_1=0$ there. This function is a trigonometric polynomial of degree at most $3s$, and $6s+1\le P$. So $p_0B_1=p_1B_0$ on $\T$.
+
+At $z_i+\frac12$ we have $B_1=0$ and $B_0\ne0$, so $p_1(z_i+\frac12)=0$, and hence $p_1(z_i)=0$, because $p_1$ has only even frequencies. So $p_1B_0$ has a zero of order at least $2$ at $z_i$, while the zero of $B_1$ at $z_i$ is simple. So $p_0(z_i)=0$ for $i=1,\dots,2s$. Since $p_0$ has degree at most $s$ and vanishes at the $2s$ zeros of $B_0$, we get $p_0=\mathrm{const}\cdot B_0$.
+
+So $\mu$ is constant on $J^c$. Hence $\mathcal M$ contains all $\vphi$ with $\vphi=0$ on $J$ and $\sum\vphi=0$. We choose a linear right inverse and take real parts; this is possible, because $B_0,B_1$ are real and the conditions on $A_0,A_1$ are symmetric under $r\to-r$.
+\end{proof}
+
+\begin{remark}
+(A shorter way to $p_0=\mathrm{const}\cdot B_0$ in this proof, and why the products $A_0B_0$ alone are not enough; not used.) We have $B_1(x)=B_0(x)B_0(x+\frac12)$ on $\T$, because $2\sin2\pi y=2\sin\pi y\cdot2\sin\pi(y+\frac12)$. So $\mu B_0=p_0$ and $\mu B_1=p_1$ give $p_1(x)=p_0(x)B_0(x+\frac12)$ on $J^c$. Both sides are trigonometric polynomials of degree at most $2s$, and $|J^c|\ge P-2s\ge4s+1$. So this holds on $\T$. The left-hand side has the period $\frac12$, and hence $p_0(x)B_0(x+\frac12)=p_0(x+\frac12)B_0(x)$ for all $x$. At $x=z_i$ this gives $p_0(z_i)=0$, because $B_0(z_i)=0\ne B_0(z_i+\frac12)$.
+
+With the products $A_0B_0$ alone the lemma would be false. On $J^c$ they are orthogonal to $p_0/B_0$ for every trigonometric polynomial $p_0$ of degree at most $s$, and not only to the constants. So they form a space of codimension at least $2s+1$ in the space of all functions on $J^c$, but the lemma needs codimension $1$.
+\end{remark}
+
+\begin{lemma}\label{lem:mean}
+Let $J\subset\Z/P$, $|J|\le2s$. There are real functions $\alpha_1,\alpha_2$ on $\Z/P$, zero on $J$, with $\wh\alpha_1(0)=\wh\alpha_2(0)=1$, $\wh\alpha_1(r)=0$ for $0<|r|_P\le2s$ and $\wh\alpha_2(r)=0$ for $|r|_P>2s$. (So $\avg\alpha_1\alpha_2=1$.)
+\end{lemma}
+
+\begin{proof}
+Let $\alpha_2=B_0^2/\avg(B_0^2)$ with $B_0$ from Lemma~\ref{lem:transport}. For $\alpha_1$ note that the $4s+1$ functions $e(rj/P)$, $|r|\le2s$, are independent on $J^c$, since $|J^c|\ge P-2s\ge4s+1$ (Vandermonde). So there is a function on $J^c$ with the prescribed values of $\wh\alpha_1(r)$, $|r|\le2s$. We take its real part.
+\end{proof}
+
+\begin{lemma}[flux removal]\label{lem:flux}
+Let $Y,Y'$ be tori or points, and let $F^{(1)}\subset F^{(2)}\subset F^{(3)}\subset\T\times Y$ be closed sets with $F^{(i)}\subset\inn F^{(i+1)}$ and $\nu_P(F^{(3)})\le2s$. Let $\Phi:\T\times Y'\to\T\times Y$, $\Phi(t,y')=(t,G(t,y'))$, be smooth with $G(t+1/P,y')=G(t,y')$. There are a constant $C=C(P)$ and an integer $n_c=n_c(P,F^{(1)},F^{(2)},F^{(3)})$, both independent of $Y'$ and $\Phi$, with the following property.
+
+Let $\vphi\in C^\infty(\T\times Y')$ be real with $\int\vphi=0$ and $\vphi=0$ on $\Phi^{-1}(F^{(2)})$. Then there are real $A_\nu,B_\nu\in C^\infty(\T\times Y')$, $\nu=1,\dots,n_c$, zero on $\Phi^{-1}(F^{(1)})$, such that
+\[
+\sum_\nu A_\nu B_\nu=\vphi,\qquad |A_\nu|,|B_\nu|\le C\,\norm\vphi_\infty^{1/2},
+\]
+and for each $\nu$ there is $\sg\in\{g_e^0,g_e^1,g_e^2\}$ such that $\spec A_\nu\subset\{(n,k):\sg(n)=1\}$ and $\spec B_\nu\subset\{(n,k):\sg(n)=-1\}$, with one exception: if $\sg=g_e^2$, then the frequency $(0,0)$ is allowed for $B_\nu$ and forbidden for $A_\nu$.
+
+Moreover, let $(U_\beta)$ be any finite open cover of the orbit space of the action $t\to t+j/P$ of $\Z/P$ on $\T\times Y$ such that the part of $\T\times Y$ over each $U_\beta$ is a disjoint union of $P$ open sets $W_\beta+j/P$, $j\in\Z/P$ \textup{(}sheets\textup{)}, and every sheet that meets $F^{(1)}$ is contained in $F^{(2)}$. Then one can take $n_c=1+2\cdot\#\{\beta\}$.
+\end{lemma}
+
+\begin{proof}
+The group $\Z/P$ acts freely on $\T\times Y$ by $t\to t+j/P$. Let $\cO$ be the orbit space, a compact manifold. By compactness there is a finite cover of $\cO$ by open sets $U_\beta$ such that the part of $\T\times Y$ over $U_\beta$ is a disjoint union of $P$ sheets $\{\sigma_\beta+j/P\}$, $j\in\Z/P$, with a smooth local section $\sigma_\beta$, and such that every sheet that meets $F^{(1)}$ is contained in $F^{(2)}$. (Only these two properties of the cover are used below. If $U_\beta$ and $W_\beta$ are given as at the end of the lemma, then the projection $W_\beta\to U_\beta$ is a bijective local diffeomorphism, and its inverse is a smooth local section $\sigma_\beta$.) There is a similar cover $(U'_\gamma)$ for which every sheet that meets $F^{(2)}$ is contained in $F^{(3)}$. Let $J_\beta,J'_\gamma\subset\Z/P$ be the sets of these sheets. We have $|J_\beta|,|J'_\gamma|\le2s$, since each $P$-fibre over $U_\beta$ or $U'_\gamma$ has one point in each of these sheets, and these points lie in $F^{(3)}$. Let $(\mu_\beta)$ and $(\mu'_\gamma)$ be smooth partitions of unity subordinate to the two covers, and let $\wt\mu_\beta\in C^\infty(\cO)$ have values in $[0,1]$, support in $U_\beta$, and $\wt\mu_\beta=1$ on $\supp\mu_\beta$. We regard these functions as $\Z/P$-invariant functions on $\T\times Y$, and by composition with $\Phi$ as functions on $\T\times Y'$; they are invariant under $t\to t+1/P$. In the same way a function on $\Z/P$ gives, by the numbering of the sheets, a function on the part over $U_\beta$ or $U'_\gamma$. For a function $f=\sum_nf_n(y')e(nt)$ on $\T\times Y'$ the component $\sum_{n\equiv r\bmod P}f_n(y')e(nt)$ is $P^{-1}\sum_jf(t+j/P,y')e(-rj/P)$. So conditions on $n$ modulo $P$ can be checked on each $P$-fibre of $\T\times Y'$, and $\Phi$ maps $P$-fibres to $P$-fibres and respects the numbering of the sheets.
+
+If $\vphi=0$, we take all $A_\nu=B_\nu=0$. Otherwise let $\lambda=\norm\vphi_\infty^{1/2}>0$. Let $\alpha_i=\sum_\gamma\mu'_\gamma\,\alpha_i^{J'_\gamma}$, $i=1,2$, with the functions of Lemma~\ref{lem:mean} for $J=J'_\gamma$. On each $P$-fibre $\alpha_1,\alpha_2$ have the properties listed there, since these are preserved by shifts of the numbering of the sheets and by convex combinations; so $\avg\alpha_1\alpha_2=1$ on each $P$-fibre, and $\alpha_1=\alpha_2=0$ on $F^{(2)}$. Let $\ol\vphi(t,y')=P^{-1}\sum_j\vphi(t+j/P,y')$. The first pair is
+\[
+A=\ol\vphi\,\alpha_1/\lambda,\qquad B=\lambda\,\alpha_2,\qquad\sg=g_e^2 .
+\]
+$A$ has frequencies with $|n|_P>2s$, and with $n\equiv0\bmod P$, where the component is $\ol\vphi/\lambda$; its coefficient at $(0,0)$ is $\int\vphi/\lambda=0$. $B$ has frequencies with $0<|n|_P\le2s$, and its component with $n\equiv0\bmod P$ is the constant $\lambda$. So the spectra are as claimed.
+
+The function $\psi=\vphi-\ol\vphi\alpha_1\alpha_2$ is zero on $\Phi^{-1}(F^{(2)})$, and its sum over each $P$-fibre is $0$. On each fibre over $U_\beta$ it vanishes on $J_\beta$. So Lemma~\ref{lem:transport} with $J=J_\beta$ gives smooth functions $A_0^\beta,A_1^\beta$ on the part over $U_\beta$, namely fixed linear combinations of the values of $\psi$ on the sheets, with $\psi=A_0^\beta B_0^\beta+A_1^\beta B_1^\beta$. The other pairs are
+\[
+\bigl(\mu_\beta A_i^\beta/\lambda,\ \lambda\,\wt\mu_\beta B_i^\beta\bigr),\qquad i=0,1,\qquad\sg=g_e^i .
+\]
+The sum of all products is $\vphi$, and all functions vanish on $\Phi^{-1}(F^{(1)})$. The bounds are clear. $C$ depends only on $P$, since there are finitely many sets $J$, and $n_c=1+2\cdot\#\{\beta\}$.
+\end{proof}
+
+\section{Walls, labels, dyadic vectors, gadgets}\label{sec:tools}
+
+For a prime $\sq\equiv1\bmod4$ let $S_\sq(n)=(\frac n\sq)$ be the Legendre symbol if $\sq\nmid n$, and $S_\sq(n)=1$ if $\sq\mid n$. This is an even function. We also write $S_\sq$ for the operator on $L^2(\T)$ with the multiplier $S_\sq(n)$.
+
+\begin{lemma}[walls]\label{lem:walls}
+\begin{enumerate}
+\item[(i)] $S_\sq f(y)=f(y)/\sq+T_\sq f(y)$ with $T_\sq f(y)=\sum_{j=1}^{\sq-1}\kappa_\sq(j)f(y+j/\sq)$, where the numbers $\kappa_\sq(j)$ are real and $|\kappa_\sq(j)|\le2/\sqrt\sq$.
+\item[(ii)] Let $X$ be a torus or a point, let $\zeta\in C^\infty(\T\times X)$, $0\le\zeta\le1$, and suppose that for every $x$ every $\sq$-fibre $\{(y+j/\sq,x):j\in\Z/\sq\}$ contains at most $\sqrt\sq/16$ points of $\supp\zeta$. Then there are real $c,c'\in C^\infty(\T\times X)$ with
+\[
+\tfrac12(1-\zeta)\le c\le3(1-\zeta),\qquad\tfrac12(1-\zeta)\le c'\le3(1-\zeta),\qquad\int c(y,x)\,dy=\int c'(y,x)\,dy=1\ \text{ for all }x,
+\]
+such that all frequencies $n\ne0$ of $c$ in the variable $y$ have $S_\sq(n)=1$, and all frequencies $n\ne0$ of $c'$ in $y$ have $S_\sq(n)=-1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $\kappa_\sq(j)=\sq^{-1}\sum_{r\bmod\sq}S_\sq(r)e(rj/\sq)=\bigl(1+(\frac j\sq)\sqrt\sq\bigr)/\sq$ for $j\not\equiv0$ by the Gauss sum, and for $j=0$ the same sum is $1/\sq$.
+
+(ii) Consider the equations
+\[
+\beta=(1+1/\sq)^{-1}\,\zeta\,(1-T_\sq\beta),\qquad\beta'=(1-1/\sq)^{-1}\,\zeta\,(1+T_\sq\beta'),
+\]
+where $T_\sq$ acts in $y$. On each $\sq$-fibre each of them is a system of $\sq$ linear equations. If $v$ is supported in $\supp\zeta$, then $|T_\sq v|\le(\sqrt\sq/16)(2/\sqrt\sq)\max|v|=\max|v|/8$, where the maximum is taken over the fibre. Since $\sq\ge5$, we have $(1-1/\sq)^{-1}\le\frac54$. So the homogeneous equations have only the solution $0$, and the inhomogeneous equations have unique solutions. These are smooth functions of $(y,x)$ and supported in $\supp\zeta$. Moreover $\max|\beta|\le1+\max|\beta|/8$, so $|\beta|\le\frac87$ and $|T_\sq\beta|\le\frac17$; and $\max|\beta'|\le\frac54(1+\max|\beta'|/8)$, so $|\beta'|\le2$ and $|T_\sq\beta'|\le\frac14$. Put
+\[
+c=\frac{1-(1+S_\sq)\beta}{1-2\int\beta\,dy},\qquad c'=1-(1-S_\sq)\beta'.
+\]
+Since $(1+S_\sq)\beta=(1+1/\sq)\beta+T_\sq\beta=\zeta(1-T_\sq\beta)+T_\sq\beta$, we get $1-(1+S_\sq)\beta=(1-\zeta)(1-T_\sq\beta)$. In the same way $(1-S_\sq)\beta'=\zeta(1+T_\sq\beta')-T_\sq\beta'$ and $c'=(1-\zeta)(1+T_\sq\beta')$. We have $|\int\beta\,dy|\le\frac87\cdot\frac{\sqrt\sq}{16}\cdot\frac1\sq=\frac1{14\sqrt\sq}$, so the denominator lies in $[\frac9{10},\frac{11}{10}]$. This gives the inequalities. The multiplier of $1+S_\sq$ takes the values $2$ and $0$, and that of $1-S_\sq$ the values $0$ and $2$, with $0$ at $n=0$. This gives the means and the frequencies.
+\end{proof}
+
+\noindent\emph{Sparse labels.} We fix once and for all a prime $\sq_1\ge1000$ with $\sq_1\equiv1\bmod4$ and a function $\zeta_1\in C^\infty(\T)$ with $0\le\zeta_1\le1$, $\zeta_1(z)=1$ for $\nz z\le\frac1{4\sq_1}$ and $\supp\zeta_1\subset\{\nz z<\frac1{2\sq_1}\}$. Every $\sq_1$-fibre contains at most one point of $\supp\zeta_1$, and $1<\sqrt{\sq_1}/16$. Let $c_1,c_1'$ be the functions of Lemma~\ref{lem:walls} for $\sq_1$ and $\zeta_1$, where $X$ is a point. For integers $n_1\ge1$ and $M_1\ge2$, $u\in\T^{n_1}$ and $t\in\T$ put
+\begin{gather*}
+c_S(u,t)=\prod_{\nu=1}^{n_1}c_1(u_\nu-M_1^\nu t),\quad\ c'_S(u,t)=\prod_{\nu=1}^{n_1}c_1'(u_\nu-M_1^\nu t),\quad\ \varrho_S(u,t)=\prod_{\nu=1}^{n_1}\bigl(1-\zeta_1(u_\nu-M_1^\nu t)\bigr),\\
+\operatorname{On}(u)=\bigl\{t:\nz{u_\nu-M_1^\nu t}\ge\tfrac1{4\sq_1}\text{ for }\nu=1,\dots,n_1\bigr\}.
+\end{gather*}
+
+\begin{lemma}[sparse labels]\label{lem:labels}
+\begin{enumerate}
+\item[(i)] $\varrho_S(u,t)=0$ for $t\notin\operatorname{On}(u)$. We have $3^{-n_1}\varrho_S\le c_S,c'_S\le3^{n_1}\varrho_S$, and $\int c_S\,du=\int c'_S\,du=1$ for every $t$.
+\item[(ii)] For every frequency of $c_S$ (of $c'_S$) and for every component $k$ of its part in $u$ we have $k=0$ or $S_{\sq_1}(k)=1$ (we have $k=0$ or $S_{\sq_1}(k)=-1$).
+\item[(iii)] One can choose $n_1$ and then $M_1$ such that $|\operatorname{On}(u)|\le5\cdot10^{-4}$ for all $u$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) and (ii) follow from Lemma~\ref{lem:walls}. (iii) The set $\{t:\nz{u_\nu-M_1^\nu t}\ge\frac1{4\sq_1}\}$ consists of $M_1^\nu$ arcs, is periodic with the period $M_1^{-\nu}$ and has the density $d=1-\frac1{2\sq_1}$. So its intersection with an arc of length $a$ has measure at most $da+M_1^{-\nu}$. The intersection of the first $\nu$ of these sets consists of at most $M_1+\dots+M_1^\nu\le2M_1^\nu$ arcs. By induction $|\operatorname{On}(u)|\le d^{n_1}+\frac{2/M_1}{1-d}$.
+\end{proof}
+
+We fix $n_1$ and $M_1$ as in (iii). So $\sq_1,\zeta_1,n_1,M_1$ and $C_1:=3^{n_1+1}$ are absolute constants.
+
+\begin{lemma}[dyadic isotropic vectors]\label{lem:dyadic}
+Let $K$ be a finite set, $x,y:K\to[-1,1]$, $\sum_\kappa x(\kappa)y(\kappa)=0$ and $0<\delta\le1$. There are $\sigma\in\N$ and $x^\circ,y^\circ:K\to2^{-\sigma}\Z\cap[-1,1]$ with $|x-x^\circ|\le\delta$, $|y-y^\circ|\le\delta$, $\sum_\kappa x^\circ(\kappa)y^\circ(\kappa)=0$, and $x^\circ(\kappa)=y^\circ(\kappa)=0$ whenever $x(\kappa)=y(\kappa)=0$. The same $\sigma$ can be used for finitely many pairs $(x,y)$.
+\end{lemma}
+
+\begin{proof}
+We replace $x,y$ by $(1-\frac\delta2)x$, $(1-\frac\delta2)y$. So we may assume that $|x|,|y|\le1-\frac\delta2$, and it is enough to find $x^\circ,y^\circ$ with values in $\Z[\frac12]$ and errors at most $\frac\delta2$. If $x(\kappa)y(\kappa)=0$ for all $\kappa$, we approximate all non-zero values and keep the values $0$. Otherwise let $x(\kappa_1)y(\kappa_1)\ne0$. Choose an odd integer $m_1$ and an integer $i$ such that $x^\circ(\kappa_1)=m_1/2^i$ is close to $x(\kappa_1)$. For $\kappa\ne\kappa_1$ choose $x^\circ(\kappa)\in m_1\Z[\frac12]$ close to $x(\kappa)$ and $y^\circ(\kappa)\in\Z[\frac12]$ close to $y(\kappa)$, equal to $0$ if $x(\kappa)=0$ or $y(\kappa)=0$, respectively. Put $y^\circ(\kappa_1)=-\sum_{\kappa\ne\kappa_1}x^\circ(\kappa)y^\circ(\kappa)/x^\circ(\kappa_1)$. This number lies in $\Z[\frac12]$, and it is close to $-\sum_{\kappa\ne\kappa_1}x(\kappa)y(\kappa)/x(\kappa_1)=y(\kappa_1)$ if the approximations are good enough.
+\end{proof}
+
+\begin{lemma}[gadget]\label{lem:gadget}
+Let $R\ge8$ be an integer, $l=R+2$, and $W=\{\pm1\}^{l+1}$ with elements $(w_1,\dots,w_l,w_0)$ and normalized counting measure; $\EE$ is the mean with respect to it. Let $\cC_0=\{w_1,\dots,w_l\}$ (as characters of $W$), and
+\[
+\omega=Rw_1+w_2+\dots+w_l,\qquad Z^+=\{\omega=1,\ w_0=1\},\qquad Z^-=\{\omega=1,\ w_0=-1\}.
+\]
+Then $|Z^+|=|Z^-|=l$, and there are functions $\chi,\chi',\chi_0:W\to\R$ such that
+\begin{enumerate}
+\item[(i)] $\EE\chi=\EE\chi'=\EE\chi_0=1$, and $\chi,\chi',\chi_0$ are orthogonal to all characters in $\cC_0$;
+\item[(ii)] $\chi=0$ on $Z^+$, $\chi'=0$ on $Z^-$, $\chi_0=0$ on $Z^+\cup Z^-$, and $\EE(\chi\chi')=0$;
+\item[(iii)] $|\chi|\le4/R$ outside $Z^-$, $|\chi'|\le4/R$ outside $Z^+$, $|\chi|,|\chi'|\le2^l$ and $|\chi_0|\le2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+In $\{\pm1\}^l$ the points with $\omega=1$ are the following. There are $l-1=R+1$ points with $w_1=1$ and exactly one of $w_2,\dots,w_l$ equal to $1$; we give them the weight $m=\frac1{2R}$. There is one point with $w_1=-1$, $w_2=\dots=w_l=1$; we give it the weight $m=\frac{R-1}{2R}$. Then
+\[
+\sum m=1,\qquad\sum m\,w_1=\frac1R,\qquad\sum m\,w_j=\frac{1-R}{2R}+\frac{R-1}{2R}=0\quad(j\ge2).
+\]
+Let $Z=Z^+\cup Z^-$, and let $\one^c$ be the indicator function of $W\setminus Z$. Let $\psi_0=1$ and $\psi_j=w_j$ for $1\le j\le l$. The matrix of the numbers $\EE(\one^c\psi_i\psi_j)$, $0\le i,j\le l$, is $I-G$, where $G\ge0$ and $\norm G\le\operatorname{trace}G=l(l+1)2^{-l}\le0.11$. So for each $v\in\R^{l+1}$ there is an affine function $\lambda=a_0+\sum_{j\ge1}a_jw_j$ with $\EE(\one^c\lambda)=v_0$ and $\EE(\one^c\lambda w_j)=v_j$, and
+\[
+|a-v|\le\tfrac{\norm G}{1-\norm G}|v|,\qquad\sup|\lambda|\le\sum_j|v_j|+\sqrt{l+1}\,\frac{l(l+1)2^{-l}}{0.89}\,|v|\le\sum_j|v_j|+\tfrac12|v|,
+\]
+because the factor of $|v|$ is decreasing in $l\ge10$ and at most $0.41$ for $l=10$. Let $\lambda$ belong to $v=(0,-\frac1R,0,\dots,0)$ and $\lambda^0$ to $v=(1,0,\dots,0)$. So $|\lambda|\le\frac3{2R}$ and $|\lambda^0|\le\frac32$. Let $\mu\ge0$ with $\mu^2=\EE(\one^c\lambda^2)/\EE(\one^c)$, so $\mu\le\frac3{2R}$. Put
+\[
+\chi=2^{l+1}m\one_{Z^-}+\one^c(\lambda+\mu w_0w_1),\qquad\chi'=2^{l+1}m\one_{Z^+}+\one^c(\lambda-\mu w_0w_1),\qquad\chi_0=\one^c\lambda^0 .
+\]
+Since $\one^c$ and $\lambda$ do not depend on $w_0$, we have $\EE\chi=\sum m+0=1$, $\EE\chi w_1=\frac1R-\frac1R=0$ and $\EE\chi w_j=0$ for $j\ge2$, and the same for $\chi'$ and $\chi_0$. Finally $\EE(\chi\chi')=\EE\,\one^c(\lambda^2-\mu^2w_0^2w_1^2)=0$. The bounds in (iii) are clear.
+\end{proof}
+
+\noindent\emph{Smooth version.} Let $K_v=\{0,\frac12\}^{l+1}\subset\T^{l+1}$. An element $\kappa\in K_v$ corresponds to the point $(e(\kappa_j))_j$ of $W$, and we write $\chi(\kappa)$ etc. Fix $\eta,\eta_1\in C^\infty(\T^{l+1})$ with values in $[0,1]$ and supports in the open cube $(-\frac14,\frac14)^{l+1}$, with $\int\eta\ge\frac12\cdot2^{-(l+1)}$ and $\eta_1=1$ in a neighbourhood of $\supp\eta$. Put
+\[
+\wt\chi(v)=\frac{\sum_\kappa\chi(\kappa)\,\eta(v-\kappa)}{2^{l+1}\int\eta},\qquad\wt\omega(v)=\sum_\kappa\omega(\kappa)\,\eta_1(v-\kappa),\qquad\sff(v)=1-\sum_{\kappa\in Z^+\cup Z^-}\eta_1(v-\kappa),
+\]
+and define $\wt\chi'$, $\wt\chi_0$ like $\wt\chi$. For each $v$ at most one term of each sum is not $0$. For $k\in\Z^{l+1}$ we write $[k]$ for the class of $k$ modulo $2$, which we identify with the character $w^k=\prod_jw_j^{k_j}$ of $W$. Let $\avg_v$ be the average over the translations of $v$ by $K_v$.
+
+\begin{lemma}[smooth gadget]\label{lem:smooth}
+\begin{enumerate}
+\item[(i)] The functions $\wt\chi,\wt\chi',\wt\chi_0$ and $\wt\omega$ satisfy
+\begin{equation}\label{eq:chispec}
+\parbox{0.8\textwidth}{$\wt\chi,\wt\chi',\wt\chi_0$ have mean $1$ and no frequencies $k$ with $[k]\in\cC_0$; all frequencies $k$ of $\wt\omega$ have $[k]\in\cC_0$.}
+\end{equation}
+\item[(ii)] $|\wt\chi|,|\wt\chi'|\le2^{l+1}$, $|\wt\chi_0|\le4$ and $|\wt\omega|\le R+l$. Outside $Z^-+\supp\eta$ we have $|\wt\chi|\le8/R$, and outside $Z^++\supp\eta$ we have $|\wt\chi'|\le8/R$.
+\item[(iii)] In a neighbourhood of $(Z^+\cup Z^-)+\supp\eta$ we have $\wt\omega=1$, $\wt\chi_0=0$ and $\sff=0$. In a neighbourhood of $Z^++\supp\eta$ we have $\wt\chi=0$, and in a neighbourhood of $Z^-+\supp\eta$ we have $\wt\chi'=0$. The set $(Z^+\cup Z^-)+\supp\eta$ has measure at most $2l\cdot2^{-(l+1)}=l2^{-l}$.
+\item[(iv)] $\avg_v(\wt\chi\wt\chi')=0$, $\avg_v(\wt\chi\wt\omega)=\avg_v(\wt\chi'\wt\omega)=\avg_v(\wt\chi_0\wt\omega)=0$, $\avg_v\wt\omega=0$, $\avg_v\wt\chi=\avg_v\wt\chi'=\avg_v\wt\chi_0$, and $\avg_v(\sff^2)\ge1-l2^{-l}\ge\frac12$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The Fourier coefficient of $\wt\chi$ at $k$ is $\EE(\chi w^k)\,\wh\eta(k)/\int\eta$, and that of $\wt\omega$ is $2^{l+1}\EE(\omega w^k)\,\wh\eta_1(k)$. So (i) follows from Lemma~\ref{lem:gadget}(i). For (ii) and (iii) use Lemma~\ref{lem:gadget}(ii), (iii), the value $\omega=1$ on $Z^+\cup Z^-$, and $2^{l+1}\int\eta\ge\frac12$. (iv) On an orbit of $K_v$ the average of $\wt\chi\wt\chi'$ is a multiple of $\EE(\chi\chi')$, that of $\wt\chi\wt\omega$ is a multiple of $\EE(\chi\omega)$, and so on. $\sff$ has values in $[0,1]$, and it is $1$ at all points of an orbit except at most $2l$.
+\end{proof}
+
+\section{The inductive step}\label{sec:step}
+\setcounter{equation}{-1}
+
+\subsection{The kink}\label{subsec:kink}
+Fix $\iota\in(0,10^{-5})$ and put $F_0=[-\iota,\iota]\subset\T$,
+\[
+(c_0,c_1,c_2,c_3)=(-\tfrac\iota4,0,\tfrac\iota4,\tfrac\iota2),\qquad C=[c_0,c_3],\qquad I=(-\iota,-\tfrac\iota2).
+\]
+Let $b:[c_0,c_2]\to[-\frac\pi2,\frac{3\pi}4]$ be smooth, with $b=-\frac\pi2$ near $c_0$, $b\le0$ on $[c_0,c_1]$, $b=0$ near $c_1$, $b\ge0$ on $[c_1,c_2]$, $b=\frac\pi2$ near $c_2$, and with $\int_{c_1}^{c_2}\sin2b\,dt=0$. Such functions exist, because $\sin2b$ is positive for $0<b<\frac\pi2$ and negative for $\frac\pi2<b<\pi$. Let $\QK=\cos b$ on $[c_0,c_2]$ and $\QK=0$ elsewhere. Let $\HK=\frac12\sin b$ on $[c_1,c_2]$, $\HK=\frac12$ on $[c_2,c_3]$, $\HK=0$ outside $[c_1,\frac{3\iota}4]$ and $0\le\HK\le\frac12$ on $[c_3,\frac{3\iota}4]$, such that $\QK,\HK\in C^\infty(\T)$. So
+\begin{equation}\label{eq:kink}
+\begin{gathered}
+\supp\QK,\ \supp\HK\subset F_0,\qquad|\QK|,|\HK|\le1,\qquad\QK=0\text{ outside }C,\\
+\QK=\HK=0\text{ on }I,\qquad\int_\T\QK\HK\,dt=\frac14\int_{c_1}^{c_2}\sin2b\,dt=0 .
+\end{gathered}
+\end{equation}
+
+\subsection{States}\label{subsec:state}
+\setcounter{lemma}{1}
+\begin{definition}\label{def:state}
+A \emph{state} of level $e\ge7$ and amplitude $\alpha>0$ consists of
+\begin{itemize}
+\item integers $m=m'+m''$ with $m',m''\ge0$; we write $a=(a',a'')\in\T^{m'}\times\T^{m''}$ and call $a'$ the passive and $a''$ the active variables;
+\item a sign $S$ on $\Z\times\Z^m$ and a number $L_0$;
+\item real $C^\infty$ functions $\Qf,\Hf,x,y$ on $\T\times\T^m$;
+\item closed sets $O\subset\T$ and $E\subset\T\times\T^m$.
+\end{itemize}
+Let $Q=\Qf+x$, $H=\Hf+y$, $F=(O\times\T^m)\cup E$, and let the group $K=\{0,\frac12\}^{m''}$ act by translations of $a''$. The following properties are required.
+\begin{enumerate}
+\item[(S1)] $\spec Q\subset\{S=1\}$ and $\spec H\subset\{S=-1\}$.
+\item[(S2)] For every $k\in\Z^m$ there is $\sg_k\in\cG_e$ with $S(n,k)=\sg_k(n)$ for all $|n|>L_0$.
+\item[(S3)] $F_0\subset O$. The functions $\Qf$ and $\Hf$ are supported in $F$, and $x=y=0$ in a neighbourhood of $F$. For $t\in F_0$ we have $\Qf(t,a)=\QK(t)$ and $\Hf(t,a)=\HK(t)$. For $t\notin F_0$ we have $\Qf\Hf=0$.
+\item[(S4)] $|x|\le\alpha$ and $|y|\le\alpha$.
+\item[(S5)] For $F^\sharp=F+K$ and $E^\sharp=E+K$ we have $\nu_{P'}(F^\sharp)\le P'/400$ for all $P'=3^{e'}$ with $e'\ge e$, and $|\{t:(t,a)\in E^\sharp\}|\le5\cdot10^{-4}$ for all $a$.
+\item[(S6)] $\avg_{\kappa\in K}(xy)(t,a+\kappa)=0$ for all $(t,a)$.
+\end{enumerate}
+\end{definition}
+
+$F$ is the frozen set, $\Qf,\Hf$ are the frozen parts and $x,y$ the active parts of $Q,H$. Condition (S6) says that the flux vanishes exactly.
+
+\subsection{One stage}\label{subsec:stage}
+\setcounter{lemma}{2}
+\begin{proposition}\label{prop:stage}
+There are absolute constants $R_*\ge8$ and $C_2$ with the following property. Let a state as above be given, with $|O|\le5\cdot10^{-4}$. Let $R\ge R_*$ be an integer, $l=R+2$ and $\delta>0$. Then there are a state of level $e_+>e$ and amplitude $\alpha/2$, whose data carry the index $+$, and a vector $N\in\N^m$ such that for all $t\in\T$ and for all values $a_+$ of the variables of the new state
+\begin{enumerate}
+\item[(a)] $\babs{\int Q_+(t,a_+)\,da_+-Q(t,Nt)}\le\delta$ and $\babs{\int H_+(t,a_+)\,da_+-H(t,Nt)}\le\delta$;
+\item[(b)] $|Q_+(t,a_+)-Q(t,Nt)|\le C_2\,2^l\,\alpha$ and $|H_+(t,a_+)-H(t,Nt)|\le C_2\,2^l\,\alpha$;
+\item[(c)] $|O_+|\le|O|+|E|+\delta$ and $|E_+|\le l\,2^{-l}$.
+\end{enumerate}
+\end{proposition}
+
+The constants $R_*$ and $C_2$ do not depend on $\iota$ or on the functions $\QK,\HK$. This is important in Section~\ref{sec:proof}, where $\iota$ is fixed after them.
+
+The rest of Section~\ref{sec:step} is the proof. We may assume that $\delta\le\alpha$. The proof has five steps. Step~A changes the sign $S$ for large frequencies, such that it is one periodic function of $n$ there. Step~B makes the active parts close to functions with the values $0,\pm\alpha$. Step~C applies gadgets on the sets where these functions are not $0$; a gadget makes the active parts small outside a small set, and on this small set it makes one of the two functions equal to $0$. Step~D replaces $a$ by $Nt$. Step~E makes the flux exactly $0$ again.
+
+\subsection{The order of the choices}\label{subsec:order}
+In Steps A--D numbers $L_1<\dots<L_J$ (with $L_1>L_0$), $L_P$, $L_G$ and $N_1$ occur. They are chosen in this order at the end, each one large depending on everything that was chosen before it. We call an object a \emph{design} object if it is constructed only from the given state, $R$, $\delta$ and earlier design objects, so that it does not depend on $L_1,\dots,N_1$. The following objects may depend on $L_1,\dots,N_1$ and are not design objects: the functions $Q_j$, $H_j$, all functions with an upper index $A$, $B*$, $B$, $C*$, $C$, $D$ or $\down$, the signs $S_j$, $S^A,\dots,S^D$, the constants $\cp$ in Steps A and D and $N_*$ in Step D, the functions $\vphi_0$ in Step D and $\vphi$, $A_\nu$, $B_\nu$ in Step E, and everything that is formed from these objects or from $L_1,\dots,N_1$, for example the corrections $w,w'$, the vector $N$ and the new state. Table~\ref{tab:order} shows the order of all choices. Lines 1--8 are the design. All cut-off functions and all auxiliary numbers, functions and sets that are formed from objects of these lines only, for example $\zeta_W$, $\vartheta_1$, $\vartheta_2$, $\vartheta_3$, $\qs$, $\hs$, $n_\cU$, $\lambda$, $\lambda'$, $\eta'$ or $E^C$, also belong to the design. So do the constants $\cp$ in \ref{subsec:stepB}(7) and \ref{subsec:stepC}(6), and the bound \eqref{eq:phibound} that the function $\vphi_0$ has to satisfy.
+
+\begin{table}[ht]
+\centering
+\caption{The order of the choices in the proof of Proposition~\ref{prop:stage}. Each object depends only on the given data and on earlier lines.}\label{tab:order}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{0.37\textwidth}>{\raggedright\arraybackslash}p{0.53\textwidth}@{}}
+\toprule
+ & Object & Conditions, place\\
+\midrule
+0 & the state with $e,\alpha,m,S,L_0,\Qf,\Hf,x,y,O,E$; $R$, $l=R+2$, $\delta$; the functions of Lemma~\ref{lem:smooth} for $R$ and $l$ & given; $\sq_1,\zeta_1,n_1,M_1,C_1$ are absolute constants (Section~\ref{sec:tools})\\
+1 & $e_+$, $P=3^{e_+}$ & \eqref{eq:eplus}; depends on $F$\\
+2 & $r_0$, $\theta$ & $x=y=0$ on $F^{[4r_0]}$, and few points of $F^{\sharp[2r_0]}$ in the fibres; see \ref{subsec:order}\\
+3 & $\eps_2$ & small, depends only on $l$; see \ref{subsec:stepC}(5)\\
+4 & $\delta_*$ & small, depends only on $l,\eps_2,|K|$; see \ref{subsec:stepC}(5)\\
+5 & $M_0$, $\cN$, $\sigma$, $x^\circ,y^\circ$ & $M_0\ge32$, $M_0\ge2/r_0$; the oscillation of $x,y$ at the distance $2/M_0$ is at most $\frac12\delta_*\alpha$; see \ref{subsec:stepB}(1)\\
+6 & $M$, $\sq$, $\eps$, $\zeta_0$, and so $c,c',\varrho$, the cells and the sheets & $M\ge2M_0$, $\sqrt\sq\ge16(M+D)$, $\eps<1/(4\sq)$; see \ref{subsec:stepB}(2)\\
+7 & $\cU,q_0,h_0,\wh x,\wh y,\Snew$; $A_\nu,B_\nu$ of \ref{subsec:stepB}(4); the gadgets, $X,X',\Psi,\Gamma_G,A_G,B_G,\Sgad$; $F_G,\cW_G,F^C,\cW,\theta_C,K_n$ & \ref{subsec:stepB}(3)--(6), \ref{subsec:stepC}(1)--(6); they use only the functions $x,y$ of the given state, never $x^A,y^A$\\
+8 & $r_1$, $\theta_D$, $F^{(i)}$, $\mu$, $n_c$, $C(P)$, the bound \eqref{eq:phibound} & \ref{subsec:stepD}(3), \ref{subsec:stepE}\\
+\midrule
+9 & $L_1<\dots<L_J$ & $L_j$ is large depending on $L_{j-1}$; see \ref{subsec:stepA}\\
+10 & $L_P$ & \ref{subsec:stepB}(7)\\
+11 & $L_G$ & \ref{subsec:stepC}(6)\\
+12 & $N_1$, a power of $3$; $N_j=N_1^j$ & large depending on everything else; the conditions are listed at the end of \ref{subsec:stepE}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A function that depends on $L_1,\dots,N_1$ is called \emph{negligible} if for each $s$ and each $\eps'>0$ its $C^s$-norm is smaller than $\eps'$, provided that $L_1$ is large enough, $L_2$ is large enough depending on $L_1$, and so on. It is \emph{sup-negligible} if this holds for the supremum norm. Sums of negligible functions are negligible, and so are the products of negligible functions with design functions that are smooth on the whole torus. (For bounded design functions that are not smooth on the whole torus, for example $q_0$ and $\one_G$, which are smooth only on the set $\Omega$ of \ref{subsec:stepB}(2), or $\one_{\cW_G}$, such products are sup-negligible. In \ref{subsec:stepC}(3)--(6), where they occur, only supremum norms are needed.) Sums of sup-negligible functions, and products of them with functions that are bounded uniformly in $L_1,\dots,N_1$, are sup-negligible. If all $H^s$-norms of a function are small, as in Lemma~\ref{lem:corr}, then all its $C^s$-norms are small by Sobolev's inequality.
+
+\emph{Lines 1--4.} Let $P=3^{e_+}$, where $e_+>e$ is so large that for all $P'=3^{e'}$ with $e'\ge e_+$
+\begin{equation}\label{eq:eplus}
+\nu_{P'}(F)\le1.1\cdot10^{-3}P',\qquad\nu_{P'}(\{(t,u):t\in\operatorname{On}(u)\})\le6\cdot10^{-4}P' .
+\end{equation}
+This is possible by Lemma~\ref{lem:counts}(i), since $|\{t:(t,a)\in F\}|\le|O|+5\cdot10^{-4}\le10^{-3}$ and, by Lemma~\ref{lem:labels}(iii), $|\operatorname{On}(u)|\le5\cdot10^{-4}$. Choose $r_0>0$ such that $x=y=0$ on $F^{[4r_0]}$ and $\nu_{P'}(F^{\sharp[2r_0]})\le P'/400$ for $P'=3^e,\dots,3^{e_+}$ (Lemma~\ref{lem:counts}(ii)). Let $\theta\in C^\infty(\T\times\T^m)$ be $K$-invariant, with values in $[0,1]$ and with the zero set $F^{\sharp[2r_0]}$. Let $\eps_2=\eps_2(l)\in(0,\frac1{10})$ and then $\delta_*=\delta_*(l,\eps_2,|K|)\in(0,1)$ be small numbers; the conditions are given in \ref{subsec:stepC}(5).
+
+\subsection{Step A: the default sign \texorpdfstring{$g_{e_+}$}{g}}\label{subsec:stepA}
+Let $J=e_+-e$, $S_0=S$, $Q_0=Q$, $H_0=H$, with $L_0$ as in (S2), and for $j=1,\dots,J$
+\[
+S_j(n,k)=S_{j-1}(n,k)\ \text{ if }|(n,k)|\le L_j,\qquad S_j(n,k)=g_{e+j}(n)\ \text{ if }|(n,k)|>L_j,
+\]
+where $|\cdot|$ is the maximum norm.
+
+\emph{Claim.} There are real smooth functions $Q_j,H_j$ with $\spec Q_j\subset\{S_j=1\}$ and $\spec H_j\subset\{S_j=-1\}$ and with $Q_j=Q_{j-1}$, $H_j=H_{j-1}$ on $\{\theta=0\}$, such that $Q_j-Q_{j-1}$ and $H_j-H_{j-1}$ tend to $0$ in every $C^s$ if $L_j\to\infty$ and all earlier choices are fixed.
+
+\emph{Proof.} Let $\cV=\{S_j=-1\}$. If $(n,k)\in\cV$ and $|n|>L_{j-1}$, then $\sg(n)=-1$ for some $\sg\in\cG_{e+j-1}\cup\{g_{e+j}\}$; for $j=1$ this uses (S2). By Lemma~\ref{lem:patterns}(i) $n\bmod3^{e+j-1}\notin\cR_{e+j-1}^-$. By (S5) and the choice of $r_0$ we have $\nu(\theta)\le3^{e+j-1}/400$ for the modulus $3^{e+j-1}$. So Lemma~\ref{lem:posN}, with $X=\T^m$ and with $0$ in place of $m$, gives $\int\theta|w|^2\ge\cp\int|w|^2$ for $\spec w\subset\cV$, where $\cp\in(0,1]$ depends on $L_{j-1}$, but not on $L_j$. The function $\psi=P_\cV Q_{j-1}$ has only frequencies with $|(n,k)|>L_j$, so its $H^s$-norms tend to $0$ for $L_j\to\infty$. Take $w$ from Lemma~\ref{lem:corr} and let $Q_j=Q_{j-1}-\theta w$. For $H_j$ use $\cV=\{S_j=1\}$, Lemma~\ref{lem:patterns}(ii), the modulus $3^{e+j}$ and $|\cR_{e+j-1}^+|\ge3^{e+j}/100$.\qed
+
+\smallskip
+Let $S^A=S_J$, $Q^A=Q_J=\Qf+x^A$ and $H^A=H_J=\Hf+y^A$. So $S^A(n,k)=g_{e_+}(n)$ for $|(n,k)|>L_J$. The functions $x^A-x$ and $y^A-y$ are negligible, and they vanish on $\{\theta=0\}\supset F^{[2r_0]}$.
+
+\subsection{Step B: active values close to \texorpdfstring{$0,\pm\alpha$}{0, +-alpha}}\label{subsec:stepB}
+
+\noindent(1) \emph{References.} Choose an integer $M_0\ge32$ with $M_0\ge2/r_0$ such that $|x(z)-x(z')|\le\frac12\delta_*\alpha$ and $|y(z)-y(z')|\le\frac12\delta_*\alpha$ if $\dist(z,z')\le2/M_0$. Let $\varpi:\T\times\T^m\to\T^{1+m}$, $\varpi(t,a',a'')=(t,a',2a'')$; this is a covering with the group $K$. Let $\cN\subset\T^{1+m}$ be a finite set such that every point has distance at most $1/M_0$ from $\cN$. By (S4) and (S6) we can apply Lemma~\ref{lem:dyadic}, with $\frac12\delta_*$ in place of $\delta$, to $x/\alpha$ and $y/\alpha$ on the $K$-orbits $\varpi^{-1}(\beta)$, $\beta\in\cN$. We get $\sigma\in\N$ and functions $x^\circ,y^\circ:\varpi^{-1}(\cN)\to\alpha2^{-\sigma}\Z\cap[-\alpha,\alpha]$ with $|x-x^\circ|,|y-y^\circ|\le\frac12\delta_*\alpha$ on $\varpi^{-1}(\cN)$, with $\sum_{\varpi^{-1}(\beta)}x^\circ y^\circ=0$ for all $\beta\in\cN$, and with $x^\circ=y^\circ=0$ at the points where $x=y=0$.
+
+\smallskip\noindent(2) \emph{New variables, walls, cells.} The new variables are $a^Q,a^H\in\T^\sigma$, $u\in\T^{n_1}$, $w\in\T$, and $b^\nu\in\T^2$ for $\nu\in\fN:=\{1,2\}\cup(K\setminus\{0\})$. Let $K_\sigma=\{0,\frac12\}^\sigma$. The group $\hK=K\times K_\sigma\times K_\sigma$ acts by translations of $(a'',a^Q,a^H)$. Let $D=1+m+2\sigma$ and
+\[
+p=(p_1,\dots,p_D)=(t,a',2a'',2a^Q,2a^H)\in\T^D ;
+\]
+this function is $\hK$-invariant. Choose an integer $M\ge2M_0$, a prime $\sq\equiv1\bmod4$ with $\sqrt\sq\ge16(M+D)$, a number $\eps\in(0,\frac1{4\sq})$ and $\zeta_0\in C^\infty(\T)$ with values in $[0,1]$, $\{\zeta_0=1\}=\{\nz z\le\eps\}$ and $\supp\zeta_0\subset\{\nz z\le2\eps\}$. Put
+\[
+\xi_0=Mw,\qquad\xi_i=Mp_i+w\quad(1\le i\le D),\qquad\zeta_W=1-\prod_{i=0}^D\bigl(1-\zeta_0(\xi_i)\bigr).
+\]
+For fixed $p$ the support of $\zeta_W$ is contained in the union of $M$ arcs of length $4\eps/M$ and $D$ arcs of length $4\eps$ on the $w$-circle. So a $\sq$-fibre in $w$ meets it in at most $M+D$ points. Let $c_W(w,p)$ and $c_W'(w,p)$ be the functions of Lemma~\ref{lem:walls} for $\sq$ and $\zeta_W$, with $y=w$ and $x=p$. Put
+\begin{equation}\label{eq:cprho}
+\begin{gathered}
+c=c_S(u,t)\,c_W(w,p),\qquad c'=c'_S(u,t)\,c'_W(w,p),\qquad\varrho=\varrho_S(u,t)\bigl(1-\zeta_W(w,p)\bigr),\\
+C_1^{-1}\varrho\le c,c'\le C_1\varrho .
+\end{gathered}
+\end{equation}
+Let $\Omega$ be the open set $\{\nz{\xi_i}>\eps/2,\ i=0,\dots,D\}$ in the space of all variables. If $\varrho>0$, then $\nz{\xi_i}>\eps$ for all $i$. Therefore:
+\begin{equation}\label{eq:extend}
+\parbox{0.86\textwidth}{\emph{if $G$ is a smooth function on $\Omega$, then $cG$ and $c'G$, extended by $0$, are smooth; the same holds for $\vartheta(\varrho)G$ if $\vartheta\in C^\infty(\R)$ vanishes in a neighbourhood of $(-\infty,0]$.}}
+\end{equation}
+The functions $c,c',\varrho$ are $\hK$-invariant.
+
+Consider the map $\Lambda:(t,a,a^Q,a^H,w)\mapsto(p,w)$, a covering with the group $\hK$, and the set of all points $(p,w)$ with $\nz{\xi_i}>\eps/2$ for all $i$. In a component $\Theta$ of this set (a \emph{cell}) $w$ runs through an open arc of length less than $1/M$, and for given $w$ each $p_i$ runs through an open arc of length less than $1/M$ which depends continuously on $w$. So $\Theta$ is contractible and has diameter at most $2/M$. Hence $\Lambda^{-1}(\Theta)$ is a disjoint union of $|\hK|$ open sets, the \emph{sheets} over $\Theta$. $\Lambda$ maps each of them homeomorphically to $\Theta$, $\hK$ permutes them simply transitively, and they have diameter at most $2/M$. (The variables $u$ and $b^\nu$ are free.) We number the sheets over $\Theta$ by $z=(\kappa,\kappa_Q,\kappa_H)\in\hK$ such that $z+z'$ is the translate of $z$ by $z'$. A function on $\Omega$ which is constant on each sheet is smooth on $\Omega$.
+
+\smallskip\noindent(3) \emph{The functions $x^\circ,y^\circ,q_0,h_0$ on $\Omega$.} Let $\Theta$ be a cell. Choose $\beta\in\cN$ with distance at most $1/M_0$ from a point of the projection of $\Theta$ to the coordinates $(t,a',2a'')$. The projection of the sheet $(\kappa,\kappa_Q,\kappa_H)$ to $\T\times\T^m$ depends only on $\kappa$, and there is exactly one point $\beta_\kappa\in\varpi^{-1}(\beta)$ with distance at most $1/M_0+2/M\le2/M_0$ from all its points; $\beta_{\kappa+\kappa'}=\beta_\kappa+\kappa'$. We define $x^\circ$ and $y^\circ$ on this sheet as the constants $x^\circ(\beta_\kappa)$ and $y^\circ(\beta_\kappa)$. So on $\Omega$
+\begin{equation}\label{eq:xcirc}
+|x-x^\circ|\le\delta_*\alpha,\qquad|y-y^\circ|\le\delta_*\alpha,\qquad\sum_{\kappa\in K}(x^\circ y^\circ)(\,\cdot\,+\kappa)=0 .
+\end{equation}
+If a sheet contains a point with $(t,a)\in F^{[2r_0]}$, then $(t,a)\in F^{[4r_0]}$ on the whole sheet and $\beta_\kappa\in F^{[4r_0]}$, because $2/M_0\le r_0$. So $x=y=x^\circ=y^\circ=0$ on this sheet. Let $\cU\subset\Omega$ be the union of all other sheets, and let $n_\cU$ be the number of the $\kappa\in K$ such that the sheets $(\kappa,\cdot,\cdot)$ belong to $\cU$; it is constant over each $\Theta$.
+
+For each $\Theta$ and $\kappa$ choose functions $q_0(\kappa,\cdot),h_0(\kappa,\cdot):K_\sigma\to\{0,\alpha,-\alpha\}$ with the mean values $x^\circ(\kappa)$ and $y^\circ(\kappa)$, and identically $0$ if the mean value is $0$. Let $q_0$ be the function on $\Omega$ with the value $q_0(\kappa,\kappa_Q)$ on the sheet $(\kappa,\kappa_Q,\kappa_H)$, and $h_0$ the function with the value $h_0(\kappa,\kappa_H)$. Put $\qs=q_0-x^\circ$ and $\hs=h_0-y^\circ$. Then
+\begin{equation}\label{eq:sharp}
+\parbox{0.86\textwidth}{$\qs$ has the average $0$ over the translations of $a^Q$ by $K_\sigma$ and is invariant under the translations of $a^H$ by $K_\sigma$; $\hs$ has the average $0$ over the translations of $a^H$ by $K_\sigma$ and is invariant under the translations of $a^Q$ by $K_\sigma$.}
+\end{equation}
+For every $\Theta$
+\begin{equation}\label{eq:qh0}
+\sum_{z\in\hK}q_0h_0=2^{2\sigma}\sum_{\kappa\in K}x^\circ y^\circ=0 .
+\end{equation}
+
+\smallskip\noindent(4) \emph{Carriers.} On $\Omega$ let $\eps_x=x-x^\circ$, $\eps_y=y-y^\circ$, $r=xy-x^\circ y^\circ$ and $\lambda=\sqrt{\delta_*}$. For $\tau\in K\setminus\{0\}$ let $\one_\tau$ be the indicator function of the union of the sheets $z\subset\cU$ with $z+\tau\subset\cU$. Put
+\begin{align*}
+A_1&=-\lambda\qs,& A_2&=\eps_x/\lambda,& A_\tau&=\lambda\alpha\one_\tau,\\
+B_1&=\eps_y/\lambda,& B_2&=-\lambda\hs,& B_\tau&=-\one_\tau\,\bigl(r-r(\,\cdot\,+\tau)\bigr)/(\lambda\alpha n_\cU).
+\end{align*}
+Here $B_\tau:=0$ outside $\cU$; on $\cU$ we have $n_\cU\ge1$. These functions are smooth on $\Omega$ and $0$ outside $\cU$. On $\cU$ we have $\sum_{\tau\ne0}\one_\tau(r-r(\,\cdot\,+\tau))=n_\cU r-\sum_{\kappa\in K}r(\,\cdot\,+\kappa)=n_\cU r$, because $r=0$ outside $\cU$ and $\sum_\kappa r(\,\cdot\,+\kappa)=0$ by (S6) and \eqref{eq:xcirc}. So $\sum_\nu A_\nu B_\nu=-\qs\eps_y-\eps_x\hs-r$. Let
+\[
+\wh x=x+\qs+\sum_{\nu\in\fN}\rho(b^\nu)A_\nu,\qquad\wh y=y+\hs+\sum_{\nu\in\fN}\rho(b^\nu)B_\nu\qquad\text{on }\Omega .
+\]
+Let $\avg_b$ be the average over the translations of all $b^\nu$ by $\{0,\frac12\}^2$. By Lemma~\ref{lem:carrier} $\avg_b(\wh x\wh y)=(x+\qs)(y+\hs)+\sum_\nu A_\nu B_\nu$. Since $(x+\qs)(y+\hs)-q_0h_0=r+\eps_x\hs+\qs\eps_y$, we get
+\begin{equation}\label{eq:avgb}
+\avg_b(\wh x\wh y)=q_0h_0\qquad\text{on }\Omega .
+\end{equation}
+Moreover $\wh x=q_0+\eps_x+\sum_\nu\rho(b^\nu)A_\nu$, and similarly for $\wh y$, and $|r|\le2\delta_*\alpha^2$. So
+\begin{equation}\label{eq:hatsize}
+|\wh x-q_0|,\ |\wh y-h_0|\le C_K\sqrt{\delta_*}\,\alpha,\qquad\text{where $C_K$ depends only on $|K|$.}
+\end{equation}
+
+\smallskip\noindent(5) \emph{Definition.} Let
+\[
+Q^{B*}=Q^A+(c-1)x+c\Bigl(\qs+\sum_\nu\rho(b^\nu)A_\nu\Bigr),\qquad H^{B*}=H^A+(c'-1)y+c'\Bigl(\hs+\sum_\nu\rho(b^\nu)B_\nu\Bigr).
+\]
+By \eqref{eq:extend} these are smooth functions of all variables, and
+\begin{equation}\label{eq:QBstar}
+Q^{B*}-\Qf=c\,\wh x+(x^A-x),\qquad H^{B*}-\Hf=c'\,\wh y+(y^A-y).
+\end{equation}
+
+\smallskip\noindent(6) \emph{Signs.} Let $\knew=(k_Q,k_H,k_u,k_w,k_b)$ with $k_b=(k_{b^\nu})_\nu$ be the frequencies of the new variables, and let $k=(k',k'')$ be those of $a=(a',a'')$. Let $\cK_\pm$ be the set of all $(k_u,k_w)\ne0$ such that each component $k$ of $k_u$ is $0$ or has $S_{\sq_1}(k)=\pm1$, and $k_w=0$ or $S_\sq(k_w)=\pm1$. So $\cK_+\cap\cK_-=\emptyset$. For $\knew\ne0$ we define $\Snew=\Snew(k''\bmod2,\knew)\in\{1,-1\}$ by Table~\ref{tab:Snew}, and $\Snew=1$ in all cases that are not in the table.
+
+\begin{table}[ht]
+\centering
+\caption{The sign $\Snew$, and the terms of $Q^{B*}$ and $H^{B*}$ that have the frequencies in each line.}\label{tab:Snew}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Frequency $\knew\ne0$ & $\Snew=1$ & $\Snew=-1$ & $Q^{B*}$ & $H^{B*}$\\
+\midrule
+$k_b=0$, not both $k_Q,k_H\in2\Z^\sigma$ & $k_Q\notin2\Z^\sigma$, $k_H\in2\Z^\sigma$ & $k_Q\in2\Z^\sigma$, $k_H\notin2\Z^\sigma$ & $c\,\qs$ & $c'\hs$\\
+$k_b=0$, $k_Q,k_H\in2\Z^\sigma$ & $(k_u,k_w)\in\cK_+$ & $(k_u,k_w)\in\cK_-$ & $(c-1)x$ & $(c'-1)y$\\
+only $k_{b^1}\ne0$ in $k_b$ & $k_Q\notin2\Z^\sigma$ & $k_Q\in2\Z^\sigma$ & $c\rho(b^1)A_1$ & $c'\rho(b^1)B_1$\\
+only $k_{b^2}\ne0$ in $k_b$ & $k_H\in2\Z^\sigma$ & $k_H\notin2\Z^\sigma$ & $c\rho(b^2)A_2$ & $c'\rho(b^2)B_2$\\
+only $k_{b^\tau}\ne0$ in $k_b$, $\tau\in K\setminus\{0\}$ & $e(k''\cdot\tau)=1$ & $e(k''\cdot\tau)=-1$ & $c\rho(b^\tau)A_\tau$ & $c'\rho(b^\tau)B_\tau$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+$\Snew$ is even. \emph{Claim:} the part of $Q^{B*}$ (of $H^{B*}$) with $\knew=0$ is $Q^A$ (is $H^A$); all frequencies of $Q^{B*}$ with $\knew\ne0$ have $\Snew=1$; all frequencies of $H^{B*}$ with $\knew\ne0$ have $\Snew=-1$.
+
+\emph{Proof.} The functions $c_W$ and $c_W'$ contain $a'',a^Q,a^H$ only through $2a'',2a^Q,2a^H$, and $x,y$ do not depend on the new variables. The frequencies of $(c-1)x$ have $k_b=0$, $k_Q,k_H\in2\Z^\sigma$ and $(k_u,k_w)\in\cK_+$, because the mean of $c$ over $(u,w)$ is $1$ (Lemmas~\ref{lem:walls} and~\ref{lem:labels}). Those of $c\qs$ have $k_b=0$, $k_Q\notin2\Z^\sigma$ and $k_H\in2\Z^\sigma$ by \eqref{eq:sharp}. For the carriers exactly one $k_{b^\nu}$ is not $0$ (Lemma~\ref{lem:carrier}). For $\nu=1$, $cA_1$ has only $k_Q\notin2\Z^\sigma$. For $\nu=2$, $cA_2=c(x-x^\circ)/\lambda$ is invariant under the translations of $a^H$ by $K_\sigma$, so $k_H\in2\Z^\sigma$. For $\nu=\tau$, $cA_\tau$ is invariant under $a''\mapsto a''+\tau$, so $e(k''\cdot\tau)=1$. In the same way $(c'-1)y$ has $(k_u,k_w)\in\cK_-$ and $k_Q,k_H\in2\Z^\sigma$; $c'\hs$ has $k_H\notin2\Z^\sigma$ and $k_Q\in2\Z^\sigma$; $c'B_1=c'(y-y^\circ)/\lambda$ has $k_Q\in2\Z^\sigma$; $c'B_2$ has $k_H\notin2\Z^\sigma$; and $c'B_\tau$ changes its sign under $a''\mapsto a''+\tau$, so $e(k''\cdot\tau)=-1$.\qed
+
+\smallskip\noindent(7) \emph{Correction.} (Here and in \ref{subsec:stepC}(6) and \ref{subsec:stepD}(3) the letters $w,w'$ in $\int\theta|w|^2$ and $\theta w$ denote functions, as in Section~\ref{sec:positivity}, and not the variable $w$ of (2).) Let $S^B=S^A$ for $\knew=0$. For $\knew\ne0$ let $S^B=\Snew$ if $|(n,k,\knew)|\le L_P$ and $S^B=g_{e_+}(n)$ if $|(n,k,\knew)|>L_P$. Let
+\[
+\cV=\{\knew\ne0,\ \Snew=1,\ |(n,k,\knew)|>L_P,\ g_{e_+}(n)=-1\}.
+\]
+By Lemma~\ref{lem:patterns}(i) and Lemma~\ref{lem:pos}, since $\nu_P(\theta)\le P/400\le|\cR^-_{e_+}|$, we have $\int\theta|w|^2\ge\cp\int|w|^2$ for $\spec w\subset\cV$, where $\cp$ does not depend on $L_P$. The function $P_\cV Q^{B*}$ is a tail of the Fourier series of a fixed smooth function. So it tends to $0$ in all $H^s$ for $L_P\to\infty$. Lemma~\ref{lem:corr} gives $w$, and we put $Q^B=Q^{B*}-\theta w$. Since $\theta$ depends only on $(t,a)$ and is $K$-invariant, the multiplication by $\theta$ changes only $n$, $k'$, and $k''$ by elements of $(2\Z)^{m''}$. So all frequencies of $\theta w$ have $\knew\ne0$ and $\Snew=1$. Hence $\spec Q^B\subset\{S^B=1\}$. For $H$ take $\cV=\{\knew\ne0,\ \Snew=-1,\ |(n,k,\knew)|>L_P,\ g_{e_+}(n)=1\}$ and Lemma~\ref{lem:patterns}(iii). The result is $\spec H^B\subset\{S^B=-1\}$, and $Q^B=\Qf+x^B$, $H^B=\Hf+y^B$ with
+\begin{equation}\label{eq:xB}
+x^B=c\,\wh x+\text{negligible},\qquad y^B=c'\,\wh y+\text{negligible},\qquad x^B=y^B=0\ \text{ for }(t,a)\in F^{[2r_0]} .
+\end{equation}
+The parts of $Q^B$ and $H^B$ with $\knew=0$ are $Q^A$ and $H^A$.
+
+\subsection{Step C: gadgets}\label{subsec:stepC}
+Choose smooth functions $\vartheta_1,\vartheta_2:\R\to[0,1]$ with $\vartheta_1(\varrho)=0$ for $\varrho\le\eps_2$ and $=1$ for $\varrho\ge2\eps_2$, and $\vartheta_2(\varrho)=0$ for $\varrho\le3\eps_2$ and $=1$ for $\varrho\ge4\eps_2$. In the following $\vartheta_1,\vartheta_2$ stand for $\vartheta_1(\varrho),\vartheta_2(\varrho)$ with the function $\varrho$ from \eqref{eq:cprho}.
+
+\smallskip\noindent(1) \emph{Gadgets.} (The idea, in the notation introduced below: on a pair of type~1 the large parts are the even part of $x^B$, which is about $cq_0$, and the odd part of $y^B$, which is about $c'h_0$. They get the factors $X$ and $X'$, whose product has the average $0$ for $\varrho\ge4\eps_2$. The small parts get the factor $\Psi$, which is $0$ on the new frozen set. For type~2 ``even'' and ``odd'' are exchanged.) Let $\Theta$ be a cell. By \eqref{eq:qh0} the number of sheets over $\Theta$ with $q_0h_0=\alpha^2$ is equal to the number of sheets over $\Theta$ with $q_0h_0=-\alpha^2$. Choose a bijection between them. This gives \emph{pairs} $\{z,z'\}$. Put $\tau=z'-z\in\hK$, so $z'=z+\tau$ and $z=z'+\tau$. A pair is of type~1 if $q_0(z)=q_0(z')$, $h_0(z)=-h_0(z')$, and of type~2 if $q_0(z)=-q_0(z')$, $h_0(z)=h_0(z')$. A sheet with $q_0=\pm\alpha$, $h_0=0$ is a \emph{$Q$-single}, a sheet with $q_0=0$, $h_0=\pm\alpha$ is an \emph{$H$-single}. The gadgets $G$ are all pairs and all singles over all cells; $U_G\subset\Omega$ denotes the union of the one or two sheets of $G$. The sets $U_G$ are disjoint, $U_G\subset\cU$, and $q_0=h_0=0$ on $\Omega\setminus\bigcup U_G$.
+
+Every gadget $G$ gets new variables $v_G\in\T^{l+1}$ and $b^G\in\T^2$ (for singles $b^G$ is not used). With the functions of Lemma~\ref{lem:smooth} for $R$ and $l$ let
+\begin{gather*}
+X=1+\vartheta_1\cdot\bigl((1-\vartheta_2)(\wt\chi_0(v_G)-1)+\vartheta_2(\wt\chi(v_G)-1)\bigr),\qquad\Psi=1-\vartheta_1\,\wt\omega(v_G),\\
+X'=1+\vartheta_1\cdot\bigl((1-\vartheta_2)(\wt\chi_0(v_G)-1)+\vartheta_2(\wt\chi'(v_G)-1)\bigr).
+\end{gather*}
+For a pair and a function $\psi$ on $U_G$ let $\psi_\ev=\frac12(\psi+\psi(\,\cdot\,+\tau))$ and $\psi_\od=\frac12(\psi-\psi(\,\cdot\,+\tau))$. $\one_G$ is the indicator function of $U_G$. We define $x^{C*}=x^B$, $y^{C*}=y^B$ outside $\bigcup U_G$, and on $U_G$ we define $x^{C*}$ and $y^{C*}$ by Table~\ref{tab:gadget}.
+
+\begin{table}[ht]
+\centering
+\caption{The functions $x^{C*},y^{C*}$ on $U_G$, and the sign $\Sgad$ if exactly one $(k_{v_G},k_{b^G})$ is not $0$; see (2) for the notation. In all other cases $\Sgad=1$.}\label{tab:gadget}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+$G$ & $x^{C*}$ & $y^{C*}$ & $\Sgad$, $k_{b^G}=0$ & $\Sgad$, $k_{b^G}\ne0$\\
+\midrule
+pair, type 1 & $x^B_\ev X+x^B_\od\Psi+\rho(b^G)A_G$ & $y^B_\od X'+y^B_\ev\Psi+\rho(b^G)B_G$ & $\ssg(k_{v_G})\,e(\wh k\cdot\tau)$ & $e(\wh k\cdot\tau)$\\
+pair, type 2 & $x^B_\od X+x^B_\ev\Psi+\rho(b^G)A_G$ & $y^B_\ev X'+y^B_\od\Psi+\rho(b^G)B_G$ & $-\ssg(k_{v_G})\,e(\wh k\cdot\tau)$ & $e(\wh k\cdot\tau)$\\
+$Q$-single & $x^BX$ & $y^B\Psi$ & $\ssg(k_{v_G})$ & $1$\\
+$H$-single & $x^B\Psi$ & $y^BX'$ & $-\ssg(k_{v_G})$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here, with $\sff=\sff(v_G)$, $\lambda'=\sqrt{\eps_2}\,\alpha$, $\sm_1=\avg_v(XX')$ and $\sm_2=\avg_v(\Psi^2)$,
+\begin{gather*}
+A_G=\one_G\,c\,\lambda'\sff,\qquad B_G=-\one_G\,\frac{c'\,\Gamma_G\,\sff}{\lambda'\avg_v(\sff^2)},\\
+\Gamma_G=\begin{cases}\sm_1\avg_b(\wh x_\ev\wh y_\od)+\sm_2\avg_b(\wh x_\od\wh y_\ev)&\text{for type 1},\\ \sm_1\avg_b(\wh x_\od\wh y_\ev)+\sm_2\avg_b(\wh x_\ev\wh y_\od)&\text{for type 2}.\end{cases}
+\end{gather*}
+The functions $\varrho,c,c'$ are $\hK$-invariant. Let $Q^{C*}=\Qf+x^{C*}$ and $H^{C*}=\Hf+y^{C*}$. Since $X-1$, $X'-1$ and $\Psi-1$ contain the factor $\vartheta_1(\varrho)$, and $A_G,B_G$ contain $c,c'$, the functions $Q^{C*}-Q^B$ and $H^{C*}-H^B$ are smooth by \eqref{eq:extend}. They are zero outside $\cU$, so they are zero for $(t,a)\in F^{[2r_0]}$.
+
+\smallskip\noindent(2) \emph{Signs.} Let $\kgad=(k_{v_G},k_{b^G})_G$. For $k\in\Z^{l+1}$ let $\ssg(k)=1$ if $[k]\notin\cC_0$ and $\ssg(k)=-1$ if $[k]\in\cC_0$. Let $\wh k=(k'',k_Q,k_H)$. For $\kgad\ne0$ the sign $\Sgad=\Sgad(\wh k\bmod2,\kgad)$ is defined in Table~\ref{tab:gadget}. It is even. \emph{Claim:} the parts of $Q^{C*}$ and $H^{C*}$ with $\kgad=0$ are $Q^B$ and $H^B$; all frequencies of $Q^{C*}$ with $\kgad\ne0$ have $\Sgad=1$, and all frequencies of $H^{C*}$ with $\kgad\ne0$ have $\Sgad=-1$.
+
+\emph{Proof.} A function on $U_G$, extended by $0$, which is even (odd) under the translation by $\tau$ has only frequencies with $e(\wh k\cdot\tau)=1$ (with $e(\wh k\cdot\tau)=-1$). By \eqref{eq:chispec} $X-1$ and $X'-1$ have only frequencies $k_{v_G}\ne0$ with $\ssg=1$, and $\Psi-1$ has only frequencies with $\ssg=-1$, which are also $\ne0$. For pairs of type~1 the contribution of $G$ to $Q^{C*}-Q^B$ is $x^B_\ev(X-1)+x^B_\od(\Psi-1)+\rho(b^G)A_G$ on $U_G$. The first term has $\ssg=1$ and $e(\wh k\cdot\tau)=1$. The second term has $\ssg=-1$ and $e(\wh k\cdot\tau)=-1$. The third term has $k_{b^G}\ne0$, and $A_G$ is even. In $H^{C*}-H^B$ the term $y^B_\od(X'-1)$ has $\ssg=1$ and $e(\wh k\cdot\tau)=-1$; the term $y^B_\ev(\Psi-1)$ has $\ssg=-1$ and $e(\wh k\cdot\tau)=1$; and $B_G$ is odd, because $c'$ is even and $\Gamma_G$ is odd. For type~2 the parities of the first two terms are exchanged. For singles the claim is clear.\qed
+
+\smallskip\noindent(3) \emph{The flux.} (An index $n$ as in $\avg_n$ stands for ``new'', not for a frequency.) Let $\avg_n$ be the average over the translations of all $b^\nu$ and $b^G$ by $\{0,\frac12\}^2$ and of all $v_G$ by $\{0,\frac12\}^{l+1}$. \emph{Claim:} $\avg_n(x^{C*}y^{C*})$ is sup-negligible.
+
+\emph{Proof.} We only need sup norms here. By \eqref{eq:xB}, \eqref{eq:avgb} and since $c,c'$ do not depend on the $b^\nu$, we have $\avg_b(x^By^B)=cc'q_0h_0+\text{negligible}$, where the first term is $0$ outside $\Omega$. Outside $\bigcup U_G$ this proves the claim. On $U_G$ only the averages over the $b^\nu$, $v_G$ and $b^G$ matter, and $x^B,y^B$ do not depend on $v_G,b^G$. By Lemma~\ref{lem:smooth}(iv)
+\[
+\avg_v(X\Psi)=\avg_vX-\vartheta_1\avg_v(X\wt\omega)=1-\vartheta_1+\vartheta_1\avg_v\wt\chi=:\sm_3 ,
+\]
+and $\avg_v(X'\Psi)$ has the same value. For singles the average is $\sm_3\avg_b(x^By^B)$, which is negligible since $q_0h_0=0$. For pairs of type~1 the averages over $b^G$ and $v_G$ give
+\[
+\sm_1x^B_\ev y^B_\od+\sm_2x^B_\od y^B_\ev+\sm_3\bigl(x^B_\ev y^B_\ev+x^B_\od y^B_\od\bigr)+\avg_v(A_GB_G).
+\]
+We have $x^B_\ev y^B_\ev+x^B_\od y^B_\od=(x^By^B)_\ev$, and $\avg_b$ of this is $cc'(q_0h_0)_\ev+\text{negligible}=\text{negligible}$, because $q_0h_0$ has opposite values on $z$ and $z'$. The average $\avg_b$ of the first two terms is $cc'\Gamma_G+\text{negligible}$. Since $\Gamma_G$ and $\avg_v(\sff^2)$ are invariant under the translations of $v_G$ by $\{0,\frac12\}^{l+1}$, we have $\avg_v(A_GB_G)=-cc'\Gamma_G$. Type~2 is the same.\qed
+
+\smallskip\noindent(4) \emph{The frozen set.} Let $F_G$ be the set of all points of $U_G$ with $\varrho\ge3\eps_2$ and $v_G\in(Z^+\cup Z^-)+\supp\eta$. This set is compact, because $\{\varrho\ge3\eps_2\}$ is a closed set contained in $\Omega$, and $U_G$ is open and closed relative to $\Omega$. Let $E^C=\bigcup_GF_G$ and $F^C=\{(t,a)\in F\}\cup E^C$, a closed set in the space of all variables. Let $\cW_G$ be the open set of all points of $U_G$ with $\varrho>2\eps_2$ and $v_G\in(Z^+\cup Z^-)+\inn\{\eta_1=1\}$. So $F_G\subset\cW_G$. On $\cW_G$ we have $\vartheta_1=1$ and $\wt\omega=1$, so $\Psi=0$; $\sff=0$, so $A_G=B_G=0$; $\wt\chi_0=0$, so $X=\vartheta_2\wt\chi$ and $X'=\vartheta_2\wt\chi'$; and $\wt\chi=0$ or $\wt\chi'=0$. Hence on $\cW_G$ we have $x^{C*}y^{C*}=0$, and $x^{C*}=y^{C*}=0$ at the points of $\cW_G\setminus F_G$. Put
+\[
+\Qf^C=\Qf+\sum_G\one_{\cW_G}x^{C*},\qquad\Hf^C=\Hf+\sum_G\one_{\cW_G}y^{C*}.
+\]
+These functions are smooth and supported in $F^C$, and $\Qf^C\Hf^C=0$ for $t\notin F_0$, because $U_G\subset\cU$ does not meet $\{(t,a)\in F\}$. The remaining parts $x^{C*}-\sum_G\one_{\cW_G}x^{C*}$ and $y^{C*}-\sum_G\one_{\cW_G}y^{C*}$ vanish on
+\[
+\cW=\{(t,a)\in F^{[2r_0]}\}\cup\bigcup_G\cW_G .
+\]
+This set is a neighbourhood of $F^C$ and belongs to the design. The product of the two remaining parts is $x^{C*}y^{C*}$ everywhere, since both products are $0$ on $\cW_G$. So by (3) its average $\avg_n$ is sup-negligible.
+
+\smallskip\noindent(5) \emph{Sizes.} Let $\eta'=C_K\sqrt{\delta_*}$ with $C_K$ from \eqref{eq:hatsize}; we require $\eta'\le1$. By \eqref{eq:cprho}, \eqref{eq:hatsize} and \eqref{eq:xB} we have $|x^B|,|y^B|\le2C_1\varrho\alpha+\text{negligible}$. For a pair of type~1 $q_0$ is even and $h_0$ is odd, so $|x^B_\od|,|y^B_\ev|\le C_1\eta'\alpha+\text{negligible}$; for type~2 the same holds for $x^B_\ev,y^B_\od$. We have $|y^B|\le C_1\eta'\alpha+\text{negligible}$ on $Q$-singles and $|x^B|\le C_1\eta'\alpha+\text{negligible}$ on $H$-singles. On $\Omega\setminus\bigcup U_G$ both are at most $C_1\eta'\alpha+\text{negligible}$, and outside $\Omega$ they are negligible. Also $|X|,|X'|\le2^{l+2}$ and $|\Psi|\le1+R+l\le2l$.
+
+For $\varrho\le4\eps_2$ we have $|\Gamma_G|\le4\alpha^2(4^{l+2}+4l^2)\le2^{2l+8}\alpha^2$. For $\varrho\ge4\eps_2$ we have $X=\wt\chi$, $X'=\wt\chi'$, so $\sm_1=0$ and $|\Gamma_G|\le4l^2\eta'^2\alpha^2$. Hence $|A_G|\le C_1\sqrt{\eps_2}\,\alpha$ and
+\[
+|B_G|\le C_1\cdot4\eps_2\cdot2^{2l+8}\alpha^2\cdot\frac{2}{\sqrt{\eps_2}\,\alpha}=C_12^{2l+11}\sqrt{\eps_2}\,\alpha\quad\text{if }\varrho\le4\eps_2,\qquad|B_G|\le\frac{8C_1l^2\eta'^2\alpha}{\sqrt{\eps_2}}\quad\text{if }\varrho\ge4\eps_2 .
+\]
+Now consider the remaining parts at a point of $U_G\setminus\cW_G$. If $\varrho\le4\eps_2$, they are at most
+\[
+8C_1\eps_2\alpha(2^{l+2}+2l)+\sqrt3\max(|A_G|,|B_G|)+\text{negligible}.
+\]
+If $\varrho>4\eps_2$, then $v_G\notin(Z^+\cup Z^-)+\supp\eta$, so $|X|,|X'|\le8/R$ by Lemma~\ref{lem:smooth}(ii), and the remaining parts are at most
+\[
+2C_1\alpha\cdot\tfrac8R+C_1\eta'\alpha\cdot2l+\sqrt3\max(|A_G|,|B_G|)+\text{negligible}.
+\]
+We put $R_*=\max(8,256C_1)$, so $16C_1/R\le\frac1{16}$. First we choose $\eps_2$ so small, depending on $l$, and then $\delta_*$ so small, depending on $l,\eps_2,|K|$, that the sum of all the other terms, without ``negligible'', is at most $\alpha/16$. This is the condition announced in \ref{subsec:order}. (For example $\sqrt{\eps_2}=2^{-2l-18}/C_1$ and $\sqrt{\delta_*}=\sqrt{\eps_2}/(64\,C_1C_K\,l)$ are small enough, where we may assume that $C_K\ge1$. Then the sum of the other terms is less than $0.02\,\alpha$.) With such a choice the remaining parts are at most $\alpha/8+\text{negligible}$ everywhere. The new frozen parts satisfy $|\one_{\cW_G}x^{C*}|,|\one_{\cW_G}y^{C*}|\le2C_1\alpha\cdot2^{l+2}+\text{negligible}$.
+
+\smallskip\noindent(6) \emph{Correction.} Let $S^C=S^B$ for $\kgad=0$. For $\kgad\ne0$ let $S^C=\Sgad$ if the maximum norm of the whole frequency vector is at most $L_G$, and $S^C=g_{e_+}(n)$ otherwise. Let $\vartheta_3=\vartheta_3(t,u)$ be a $C^\infty$ function with values in $[0,1]$ and the zero set $\{\varrho_S(u,t)\ge2\eps_2\}$, and let $\theta_C=\theta(t,a)\vartheta_3(t,u)$. Since $\varrho_S(u,t)>0$ only for $t\in\operatorname{On}(u)$, we have
+\[
+\nu_P(\theta_C)\le P/400+6\cdot10^{-4}P\le|\cR^-_{e_+}|,|\cR^0_{e_+}|
+\]
+by \eqref{eq:eplus}. The function $\theta_C$ is $K$-invariant and does not depend on $a^Q,a^H,v_G,b^G$. So the multiplication by $\theta_C$ does not change $\wh k\bmod2$ and $\kgad$, hence not $\Sgad$. So we can repeat \ref{subsec:stepB}(7) with $\theta_C,\Sgad,L_G$ instead of $\theta,\Snew,L_P$: there are $w,w'$ such that $Q^C=Q^{C*}-\theta_Cw$ and $H^C=H^{C*}-\theta_Cw'$ satisfy $\spec Q^C\subset\{S^C=1\}$ and $\spec H^C\subset\{S^C=-1\}$, and $\theta_Cw,\theta_Cw'$ are negligible and have only frequencies with $\kgad\ne0$. We have $\theta_C=0$ on $\{(t,a)\in F^{[2r_0]}\}$ and on $\{\varrho\ge2\eps_2\}$, because $\varrho\le\varrho_S$; so $\theta_C=0$ on $\cW$. Hence
+\begin{equation}\label{eq:xC}
+\begin{gathered}
+Q^C=\Qf^C+x^C,\qquad H^C=\Hf^C+y^C,\qquad x^C=y^C=0\ \text{ on }\cW,\\
+|x^C|,|y^C|\le\alpha/8+\text{negligible},\qquad\avg_n(x^Cy^C)\ \text{sup-negligible},
+\end{gathered}
+\end{equation}
+\begin{equation}\label{eq:SC}
+S^C(n,k,k_n)=g_{e_+}(n)\quad\text{if }|(n,k,k_n)|>L:=\max(L_J,L_P,L_G),
+\end{equation}
+where $k_n$ is the vector of the frequencies of all new variables $a_n=(a^Q,a^H,u,w;b^\nu,v_G,b^G)\in\T^{m_n}$. The parts of $Q^C$ and $H^C$ with $k_n=0$ are $Q^A$ and $H^A$.
+
+\subsection{Step D: descent}\label{subsec:stepD}
+Let $N_1$ be a power of $3$ with $N_1\ge P$ and $N_1\ge16(L+1)$, let $N_j=N_1^j$ and $N=(N_1,\dots,N_m)$, and let
+\[
+Q^\down(t,a_n)=Q^C(t,Nt,a_n),\qquad H^\down(t,a_n)=H^C(t,Nt,a_n).
+\]
+So a frequency $(n,k,k_n)$ becomes $(n+N\cdot k,k_n)$. (If $m=0$, then there is no $N$, and $Q^\down=Q^C$, $H^\down=H^C$. In this case $S^D=S^C$ in (1), nothing has to be corrected in (2) and (3), that is $w=w'=0$, the map $\Phi$ is the identity, and (S5) in \ref{subsec:stepE} follows for all $P'=3^{e'}$ with $e'\ge e_+$ directly from \eqref{eq:eplus}. In fact this case does not occur, because every state has $m''\ge1$: for $m''=0$ condition (S6) would say that $xy=0$ everywhere, so $x\,\partial_ty=0$ everywhere, while (S1), (S3) and \ref{subsec:kink} give $\iint x\,\partial_ty\,dt\,da=-\int\QK\,d\HK=-\frac\pi8$.)
+
+\smallskip\noindent(1) \emph{The new sign.} We have
+\begin{equation}\label{eq:Nd}
+|N\cdot d|\ge N_1/2\qquad\text{for }d\in\Z^m,\ 0<|d|\le N_1/4,
+\end{equation}
+because for the largest $j$ with $d_j\ne0$ we have $|N\cdot d|\ge N_1^j-\frac{N_1}4(N_1^{j-1}+\dots+N_1)\ge N_1^j/2$. In particular, if $n+N\cdot k=\wt n+N\cdot\wt k$ with $|n|,|\wt n|,|k|,|\wt k|\le L$, then $k=\wt k$ and $n=\wt n$, because $|k-\wt k|\le2L\le N_1/4$ and $|N\cdot(k-\wt k)|\le2L<N_1/2$. So we can define $S^D(n+N\cdot k,k_n)=S^C(n,k,k_n)$ for $|n|,|k|\le L$ and all $k_n$, and $S^D(n',k_n)=g_{e_+}(n')$ for all other $(n',k_n)$. $S^D$ is a sign, and $S^D(n',k_n)=g_{e_+}(n')$ if $|n'|>L(1+N_1+\dots+N_m)$.
+
+\smallskip\noindent(2) \emph{Errors.} \emph{Claim:} if $(n,k,k_n)$ is a frequency of $Q^C$ and $S^D(n',k_n)=-1$ for $n'=n+N\cdot k$, then $|(n,k)|\ge N_1/4-L$.
+
+\emph{Proof.} We have $S^C(n,k,k_n)=1$, so $|(n,k)|>L$ by the definition of $S^D$. By \eqref{eq:SC} and since $P\mid N_j$, $g_{e_+}(n')=g_{e_+}(n)=1$. So $n'=\wt n+N\cdot\wt k$ with $|\wt n|,|\wt k|\le L$, since otherwise $S^D(n',k_n)=g_{e_+}(n')=1$. The vector $d=k-\wt k$ is not $0$, since otherwise $n=\wt n$ and $|(n,k)|\le L$. If $|d|\le N_1/4$, then $|n|\ge N_1/2-L$ by \eqref{eq:Nd}; otherwise $|k|\ge N_1/4-L$.\qed
+
+Several $(n,k)$ can lead to the same $n'$. By the triangle inequality the $H^s$-norm of $P_{\{S^D=-1\}}Q^\down$ is at most the sum of $(1+|n'|+|k_n|)^s\,|\wh{Q^C}(n,k,k_n)|$ over all $(n,k,k_n)$ with $|(n,k)|\ge N_1/4-L$, up to a constant that depends only on $s$ and on the number of variables. So it is $O(N_1^{-A})$ for all $s$ and $A$ if all earlier choices are fixed, since $Q^C$ is smooth and $|n'|\le(1+mN_1^m)|(n,k)|$. The same is true for $P_{\{S^D=1\}}H^\down$.
+
+\smallskip\noindent(3) \emph{Correction.} In the space of all variables the $P$-fibres are the $P$-fibres in $t$, with all other variables fixed. By Lemma~\ref{lem:counts}(ii) and since $\cW$ is a neighbourhood of $F^C$, there is $r_1>0$, belonging to the design, with $(F^C)^{[r_1]}\subset\cW$ and $\nu_P((F^C)^{[r_1]})=\nu_P(F^C)$. The set $E^C$ is contained in $\{t\in\operatorname{On}(u)\}$, because $\varrho_S\ge\varrho\ge3\eps_2>0$ on $F_G$. So by \eqref{eq:eplus}
+\begin{equation}\label{eq:frozencount}
+\nu_{P'}(F^C)\le\nu_{P'}(F)+6\cdot10^{-4}P'\le1.7\cdot10^{-3}P'\qquad\text{for }P'=3^{e'},\ e'\ge e_+ .
+\end{equation}
+Let $\theta_D$ be a design function with values in $[0,1]$ and the zero set $(F^C)^{[r_1]}$. The set $\{S^D=-1\}$ is contained in $\{(n',k_n):\dist(n',N_1\Z)\le L\text{ or }n'\bmod P\notin\cR^-_{e_+}\}$, and $\{S^D=1\}$ is contained in the analogous set with $\cR^0_{e_+}$. We apply Lemma~\ref{lem:posN} with $\theta_D$ on $\T\times\T^m\times\T^{m_n}$; note that $2\cdot1.7\cdot10^{-3}P\le P/5$. For $N_1\ge N_*$ it gives
+\[
+\int\theta_D(t,Nt,a_n)\,|w|^2\ \ge\ \cp\int|w|^2\qquad\text{if }\spec w\subset\{S^D=-1\}\ \text{ or }\ \spec w\subset\{S^D=1\},
+\]
+where $\cp$ and $N_*$ depend on $L$, which is fixed before $N_1$, but not on $N_1$. (The constant $\cp$ may be exponentially small in $L$. This does no harm, because the errors in (2) are $O(N_1^{-A})$ for every $A$.) The $C^s$-norm of $\theta_D(t,Nt,a_n)$ is $O(N_1^{ms})$. So Lemma~\ref{lem:corr} and (2) give real smooth functions $w,w'$ whose $H^s$-norms are $O(N_1^{-A})$ for all $s$ and $A$, such that
+\[
+Q^D=Q^\down-\theta_D(t,Nt,a_n)\,w,\qquad H^D=H^\down-\theta_D(t,Nt,a_n)\,w'
+\]
+satisfy $\spec Q^D\subset\{S^D=1\}$ and $\spec H^D\subset\{S^D=-1\}$. We write $Q^D=\Qf^D+x^D$ and $H^D=\Hf^D+y^D$ with $\Qf^D(t,a_n)=\Qf^C(t,Nt,a_n)$ and $\Hf^D(t,a_n)=\Hf^C(t,Nt,a_n)$. Let $\Phi(t,a_n)=(t,Nt,a_n)$. Then $x^D$ and $y^D$ vanish on $\Phi^{-1}((F^C)^{[r_1]})$, we have $|x^D|,|y^D|\le\alpha/4$, and the supremum norm of
+\[
+\vphi_0:=\avg_n(x^Dy^D),
+\]
+a function of $(t,a_n)$, is as small as we like if $L_1,\dots,N_1$ are chosen suitably.
+
+\subsection{Step E: exact flux \texorpdfstring{$0$}{0}}\label{subsec:stepE}
+Let $F^{(i)}=(F^C)^{[ir_1/5]}$ for $i=1,2,3,4$, and let $\mu$ be a design function with values in $[0,1]$, $\mu=0$ on $F^{(2)}$ and $\mu=1$ outside $F^{(3)}$. Let $K_n$ be the group of the translations in $\avg_n$. Put
+\[
+\vphi=-\vphi_0\cdot\frac{\mu\circ\Phi}{\avg_n(\mu\circ\Phi)} .
+\]
+If $\vphi_0(z)\ne0$, then $z+\kappa\notin\Phi^{-1}(F^{(4)})$ for some $\kappa\in K_n$, so $\avg_n(\mu\circ\Phi)(z)\ge1/|K_n|$. If $\avg_n(\mu\circ\Phi)(z)=0$, then $z+\kappa\in\Phi^{-1}(F^{(3)})$ for all $\kappa\in K_n$, and $\vphi_0=0$ in a neighbourhood of $z$. So $\vphi$, defined as $0$ where the denominator is $0$, is smooth, $|\vphi|\le|K_n|\,\norm{\vphi_0}_\infty$, $\avg_n\vphi=-\vphi_0$, and $\vphi=0$ on $\Phi^{-1}(F^{(2)})$. Moreover
+\[
+\int\vphi=-\int\vphi_0=-\int x^Dy^D=-\int Q^DH^D+\int\Qf^D\Hf^D=0+\int_{F_0}\QK\HK\,dt=0,
+\]
+because the spectra of $Q^D$ and $H^D$ are disjoint, $x^D$ and $y^D$ vanish on the supports of $\Qf^D$ and $\Hf^D$, and by \eqref{eq:kink}. By \eqref{eq:frozencount} $\nu_P(F^{(3)})\le1.7\cdot10^{-3}P\le2s_{e_+}$, and $\Phi$ has the form required in Lemma~\ref{lem:flux}, since $P\mid N_j$. Lemma~\ref{lem:flux} gives $A_\nu,B_\nu$ for $\nu=1,\dots,n_c$ with $\sum_\nu A_\nu B_\nu=\vphi$ which vanish on $\Phi^{-1}(F^{(1)})$ and are bounded by $C(P)\norm\vphi_\infty^{1/2}$; here $n_c$ depends only on the design. With new variables $b_+^\nu\in\T^2$, $\nu=1,\dots,n_c$, let
+\[
+Q_+=Q^D+\sum_\nu\rho(b_+^\nu)A_\nu(t,a_n),\qquad H_+=H^D+\sum_\nu\rho(b_+^\nu)B_\nu(t,a_n).
+\]
+
+\noindent\emph{This is the new state.} The passive variables are $a_+'=(a^Q,a^H,u,w)$, the active variables are $a_+''=\bigl((b^\nu),(v_G),(b^G),(b_+^\nu)\bigr)$, and $K_+$ is the group of all translations of $a_+''$ by vectors with the components $0,\frac12$. Let
+\begin{gather*}
+Q_{\mathrm f,+}=\Qf^D,\qquad H_{\mathrm f,+}=\Hf^D,\qquad x_+=x^D+\sum_\nu\rho(b_+^\nu)A_\nu,\qquad y_+=y^D+\sum_\nu\rho(b_+^\nu)B_\nu,\\
+O_+=\{t:(t,Nt)\in F\},\qquad E_+=\{(t,a_+):\Phi(t,a_n)\in E^C\},\qquad\text{so }F_+=\{(t,a_+):\Phi(t,a_n)\in F^C\}.
+\end{gather*}
+Let $S_+=S^D(n,k_n)$ if all $k_{b_+^\nu}=0$. If exactly one $k_{b_+^\nu}$ is not $0$, let $S_+=\sg(n)$ with the function $\sg\in\{g^0_{e_+},g^1_{e_+},g^2_{e_+}\}$ that belongs to $\nu$ in Lemma~\ref{lem:flux}, except that $S_+=-1$ for $(n,k_n)=(0,0)$ if $\sg=g^2_{e_+}$. Let $S_+=g_{e_+}(n)$ in all other cases.
+
+\smallskip
+\emph{(S1)} holds by \ref{subsec:stepD}(3), Lemma~\ref{lem:flux} and Lemma~\ref{lem:carrier}. \emph{(S2)} holds by \ref{subsec:stepD}(1) with $e_+$ and with $L(1+N_1+\dots+N_m)$ in place of $L_0$.
+
+\emph{(S3):} $F_0\subset O_+$, since $F_0\times\T^m\subset F$. The supports are clear, and $x_+=y_+=0$ on $\Phi^{-1}(F^{(1)})$. For $t\in F_0$ we have $\Qf^D=\Qf(t,Nt)=\QK(t)$ and $\Hf^D=\HK(t)$. For $t\notin F_0$ we have $\Qf^C\Hf^C=0$.
+
+\emph{(S4)} with $\alpha/2$: we have $|x_+|,|y_+|\le\alpha/4+\sqrt3\,n_c\,C(P)\,\norm\vphi_\infty^{1/2}\le\alpha/2$, because $\norm\vphi_\infty\le|K_n|\norm{\vphi_0}_\infty$ and we can choose $L_1,\dots,N_1$ such that
+\begin{equation}\label{eq:phibound}
+\norm{\vphi_0}_\infty\le\frac{\alpha^2}{48\,n_c^2\,C(P)^2\,|K_n|} .
+\end{equation}
+The right-hand side belongs to the design.
+
+\emph{(S5):} If $(t,a_+)\in F_+^\sharp$, then $(t,Nt)\in F$ or $t\in\operatorname{On}(u)$, because $u$ is passive; and $(t,a_+)\in E_+^\sharp$ implies $t\in\operatorname{On}(u)$. So $|\{t:(t,a_+)\in E_+^\sharp\}|\le5\cdot10^{-4}$ by Lemma~\ref{lem:labels}(iii). Let $P'=3^{e'}$ with $e'\ge e_+$. If $P'\le N_1$, then $Nt$ is constant on $P'$-fibres, and as in \eqref{eq:frozencount} we get $\nu_{P'}(F_+^\sharp)\le1.7\cdot10^{-3}P'\le P'/400$. If $P'>N_1$, then a $P'$-fibre is a disjoint union of $N_1$-fibres, and the bound for $N_1$ gives the bound for $P'$.
+
+\emph{(S6):} The average over the $b_+^\nu$ gives $x^Dy^D+\vphi$, and then the average over $K_n$ gives $\vphi_0-\vphi_0=0$.
+
+\smallskip
+\noindent\emph{Proof of \textup{(a)}, \textup{(b)} and \textup{(c)}.} (a) We have $\int Q_+\,da_+=\int Q^D\,da_n$. Up to a small error this is $\int Q^C(t,Nt,a_n)\,da_n=Q^A(t,Nt)=Q(t,Nt)+\text{small}$. The same holds for $H$.
+
+(b) We have $Q_+-Q(t,Nt)=x_++\sum_G(\one_{\cW_G}x^{C*})(t,Nt,a_n)-x(t,Nt)$, and at most one summand of the sum is not $0$. So the absolute value is at most $\alpha/2+C_1\cdot2^{l+3}\alpha+\alpha+\text{small}\le C_22^l\alpha$ with $C_2=8C_1+3$.
+
+(c) $F$ is closed, and $\int\psi(t,Nt)\,dt=\int\psi$ for every trigonometric polynomial $\psi$ on $\T\times\T^m$ if $N_1$ is large. So $\limsup|\{t:(t,Nt)\in F\}|\le|F|\le|O|+|E|$ for $N_1\to\infty$. For fixed values of all variables except the $v_G$, the point belongs to at most one $U_G$, and if it is in $E^C$, then $v_G$ lies in a set of measure at most $l2^{-l}$. So $|E_+|\le l2^{-l}$.
+
+\smallskip
+The numbers $L_1,\dots,L_J,L_P,L_G,N_1$ can be chosen in this order, large enough (Table~\ref{tab:order}). The numbers $L_1,\dots,L_G$ are so large that the negligible and sup-negligible terms of Steps A--C are small enough for $|x^D|,|y^D|\le\alpha/4$, for \eqref{eq:phibound} and for (a) and (b). The last number $N_1$ is a power of $3$ with $N_1\ge P$, $N_1\ge16(L+1)$ and $N_1\ge N_*$, where $N_*$ is the number of Lemma~\ref{lem:posN} for $\theta_D$, $P$, $L$ and each of the progressions $\cR^-_{e_+}$ and $\cR^0_{e_+}$. Moreover it is so large that the corrections in \ref{subsec:stepD}(3) are small enough for the same conditions, and that the error in (c) is at most $\delta$. This proves Proposition~\ref{prop:stage}.\qed
+
+\section{The first state}\label{sec:first}
+
+\begin{lemma}\label{lem:first}
+There is an absolute constant $C_*$ such that for each prime $p\equiv1\bmod4$ with $p\ge10^4$ there is a state of level $7$ and amplitude $C_*p^{-1/2}$, for the kink of \textup{\ref{subsec:kink}} with $\iota=1/(400p)$, with $O=F_0$ and $E=\emptyset$. So $|O|=1/(200p)$.
+\end{lemma}
+
+\begin{proof}
+Let $P=3^7=2187$.
+
+(1) \emph{Two functions with disjoint spectra.} Put $Q_0=(1+1/p)^{-1}(1+S_p)\QK$ and $H_0=(1-1/p)^{-1}(1-S_p)\HK$ with the multiplier $S_p$ of Section~\ref{sec:tools}. Then $\spec Q_0\subset\{S_p=1\}$ and $\spec H_0\subset\{S_p=-1\}$. By Lemma~\ref{lem:walls}(i)
+\[
+Q_0=\QK+(1+1/p)^{-1}T_p\QK,\qquad H_0=\HK-(1-1/p)^{-1}T_p\HK .
+\]
+The supports of the functions $\QK(\,\cdot\,+j/p)$, $0\le j<p$, are disjoint, and the same holds for $\HK$. So $T_p\QK$ and $T_p\HK$ are bounded by $2p^{-1/2}$, and they are $0$ for $|t|\le1/(100p)$.
+
+(2) \emph{The default sign.} For $L>0$ let $S'(n)=S_p(n)$ if $|n|\le L$, and $S'(n)=g_7(n)$ if $|n|>L$. Let $\theta_0\in C^\infty(\T)$ have values in $[0,1]$ and the zero set $\{|t|\le1/(100p)\}$. \emph{Claim:} there is $c\in(0,1]$, independent of $L$, with $\int\theta_0|w|^2\ge c\int|w|^2$ whenever $\spec w\subset\{S'=-1\}$ or $\spec w\subset\{S'=1\}$.
+
+\emph{Proof.} We use Lemma~\ref{lem:pos}, where $X$ is a point, with the modulus $pP$. The indices $j\in\Z/pP$ of the zeros of $\theta_0$ in a $pP$-fibre lie in a set of at most $P/50+1<45$ consecutive integers. Let $\cR=\{r\bmod pP:r\equiv1\bmod p,\ |r|_P>P/8\}$. If $n\bmod pP\in\cR$, then $S_p(n)=g_7(n)=1$, so $S'(n)=1$ for every $L$. Thus $\{S'=-1\}\subset\{n\bmod pP\notin\cR\}$. The elements of $\cR$ are $r=1+pr'$, where $r'\in\Z/P$ runs through a progression with the difference $p^{-1}\bmod P$ (note that $\gcd(p,3)=1$) and with length at least $3P/4-1>45$. Now $e(-rj/(pP))=e(-j/(pP))\,e(-r'j/P)$, and the relevant $j$ are distinct modulo $P$. So the vectors $(e(-rj/(pP)))_{r\in\cR}$ are independent by Lemma~\ref{lem:vandermonde}(i), as Lemma~\ref{lem:pos} requires. For $\{S'=1\}$ use $\cR=\{r\bmod pP:r\equiv r_*\bmod p,\ |r|_P\le P/8\}$ with a quadratic non-residue $r_*$ modulo $p$; the length is at least $P/4-1>45$.\qed
+
+As in \ref{subsec:stepA}, $P_{\{S'=-1\}}Q_0$ and $P_{\{S'=1\}}H_0$ have only frequencies with $|n|>L$, so they tend to $0$ in all $H^s$ for $L\to\infty$. So for a suitable $L=L(p)$ Lemma~\ref{lem:corr} gives real smooth functions $\wt Q=\QK+\wt x$ and $\wt H=\HK+\wt y$ with $\spec\wt Q\subset\{S'=1\}$, $\spec\wt H\subset\{S'=-1\}$, $\wt x=\wt y=0$ for $|t|\le1/(100p)$, and $|\wt x|,|\wt y|\le3p^{-1/2}$.
+
+(3) \emph{The flux.} Let $\vphi=-\wt x\,\wt y$. Then $\vphi=0$ for $|t|\le1/(100p)$, $|\vphi|\le9/p$, and $\int\vphi=-\int\wt Q\wt H+\int\QK\HK=0$, since $\wt Q$ and $\wt H$ have disjoint spectra, $\wt x\HK=\wt y\QK=0$, and $\int\QK\HK=0$ by \eqref{eq:kink}. We apply Lemma~\ref{lem:flux} with $P=3^7$, where $Y$ and $Y'$ are points, $\Phi=\mathrm{id}$, and $F^{(i)}=\{|t|\le i/(300p)\}$ for $i=1,2,3$. The translates of $F^{(3)}$ by the multiples of $1/P$ are disjoint, because $6/(300p)<1/P$, that is $p>P/50=43.74$ (we have $p\ge10^4$). So $\nu_P(F^{(3)})=1$, and the following two covers have the properties that are needed in Lemma~\ref{lem:flux} and in its proof. We can use for $F^{(1)},F^{(2)}$ the cover of $\T/(P^{-1}\Z)$ by the two arcs which are the images of $\{|t|<2/(300p)\}$ and $\{t:\dist(t,P^{-1}\Z)>1/(300p)\}$, and for $F^{(2)},F^{(3)}$ the cover by the images of $\{|t|<3/(300p)\}$ and $\{t:\dist(t,P^{-1}\Z)>2/(300p)\}$. So $n_c=1+2\cdot2=5$ by the last sentence of Lemma~\ref{lem:flux}, and the constant $C(P)=C(3^7)$ is absolute. We get $A_\nu,B_\nu$ for $\nu=1,\dots,5$, zero for $|t|\le1/(300p)$, with $\sum_\nu A_\nu B_\nu=-\wt x\,\wt y$ and $|A_\nu|,|B_\nu|\le3C(3^7)p^{-1/2}$.
+
+(4) \emph{The state.} Let $m'=0$, $m''=10$ and $a=(b^1,\dots,b^5)$ with $b^\nu\in\T^2$. Let $\Qf=\QK(t)$, $\Hf=\HK(t)$, $x=\wt x(t)+\sum_\nu\rho(b^\nu)A_\nu(t)$, $y=\wt y(t)+\sum_\nu\rho(b^\nu)B_\nu(t)$, $O=F_0$ and $E=\emptyset$. Let $S(n,0)=S'(n)$. If exactly one $k_{b^\nu}$ is not $0$, let $S=\sg(n)$ with the function $\sg\in\{g_7^0,g_7^1,g_7^2\}$ that belongs to $\nu$, but $S=-1$ at $n=0$ if $\sg=g_7^2$. Let $S=g_7(n)$ for all other $k$.
+
+(S1), (S2) and (S3) are clear; note that $x=y=0$ for $|t|\le1/(300p)$ and $\iota=1/(400p)$. (S4) holds with $C_*=3+15\sqrt3\,C(3^7)$. (S5) holds, since $\nu_{P'}(F^\sharp)\le2\iota P'+1=P'/(200p)+1\le P'/400$ for $P'\ge3^7$. (S6) holds, since the average over the translations of the $b^\nu$ is $\wt x\wt y+\sum_\nu A_\nu B_\nu=0$.
+\end{proof}
+
+\section{The solution of (RR), and the proof of Theorem~\ref{thm:A}}\label{sec:proof}
+
+\begin{proposition}\label{prop:RR}
+\textup{(RR)} has a solution $(q,h)$ with the additional property that $|h|\le\frac12$ outside $C$.
+\end{proposition}
+
+\begin{proof}
+Let $R_*,C_2$ be the constants of Proposition~\ref{prop:stage} and $C_*$ that of Lemma~\ref{lem:first}. They depend neither on the kink nor on the prime $p$, which is chosen below. For an integer $R_0\ge R_*$ let
+\[
+R_i=R_0+2\lceil\log_2(i+1)\rceil,\qquad l_i=R_i+2\qquad(i\ge1).
+\]
+Then $2^{l_i}\le2^{R_0+4}(i+1)^2$ and $\sum_il_i2^{-l_i}\le2^{-R_0-2}\sum_i(R_0+4+2\log_2(i+1))(i+1)^{-2}$. We fix $R_0$ such that the right-hand side is at most $10^{-4}$. So $R_0$ is an absolute constant.
+
+\begin{table}[ht]
+\centering
+\caption{The order of the constants of the whole iteration.}\label{tab:constants}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.49\textwidth}@{}}
+\toprule
+ & Object & Depends on, place\\
+\midrule
+1 & $\sq_1,\zeta_1,n_1,M_1$, $C_1=3^{n_1+1}$ & absolute; Lemma~\ref{lem:labels}\\
+2 & $R_*=\max(8,256C_1)$, $C_2=8C_1+3$ & $C_1$; \ref{subsec:stepC}(5) and the end of \ref{subsec:stepE}\\
+3 & $C_*=3+15\sqrt3\,C(3^7)$ & absolute; Lemma~\ref{lem:first}\\
+4 & $R_0$, and so $R_i,l_i$ for all $i\ge1$ & $R_*$; $\sum_il_i2^{-l_i}\le10^{-4}$\\
+5 & $C_3$ & $C_2,R_0$; \eqref{eq:step} and below\\
+6 & the prime $p\equiv1\bmod4$, $p\ge10^4$, and so $\iota=1/(400p)$, the kink and $\alpha_1=C_*p^{-1/2}$ & $C_*,C_3$; $\alpha_1\le1$ and $(C_3+2)\alpha_1\le\frac12$\\
+7 & $L(p)$ and state $1$ & $p$; Lemma~\ref{lem:first}\\
+8 & for $i=1,2,\dots$: $\delta_i=2^{-i}\min(\alpha_1,10^{-4})$, then all choices of Table~\ref{tab:order} for state $i$ with $R=R_i$ and $\delta=\delta_i$, then state $i+1$ & state $i$; Proposition~\ref{prop:stage}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Let $p\equiv1\bmod4$ be a large prime. State $1$ is the state of Lemma~\ref{lem:first}, and $\alpha_1=C_*p^{-1/2}\le1$. We apply Proposition~\ref{prop:stage} inductively: state $i+1$ is the new state for state $i$ with $R=R_i$ and $\delta=\delta_i=2^{-i}\min(\alpha_1,10^{-4})$. The amplitude of state $i$ is $\alpha_i=2^{1-i}\alpha_1$. We write $Q_i,H_i,O_i,E_i,N^{(i)}$ etc. By (c), $|E_{i+1}|\le l_i2^{-l_i}$ and
+\[
+|O_{i+1}|\le|O_1|+\sum_{j\le i}(|E_j|+\delta_j)\le\tfrac1{200p}+10^{-4}+10^{-4}\le5\cdot10^{-4}.
+\]
+So the hypothesis $|O_i|\le5\cdot10^{-4}$ always holds. Table~\ref{tab:constants} shows the order of all constants.
+
+Let $q_i(t)=\int Q_i(t,a)\,da$ and $h_i(t)=\int H_i(t,a)\,da$. These are continuous functions on $\T$. By (a) for the states $i+1$ and $i+2$, and by (b) for the state $i+1$ at the point $a_+=N^{(i+1)}t$,
+\begin{equation}\label{eq:step}
+\begin{gathered}
+|q_{i+1}(t)-Q_i(t,N^{(i)}t)|\le\delta_i,\qquad|q_{i+2}(t)-Q_{i+1}(t,N^{(i+1)}t)|\le\delta_{i+1},\\
+|Q_{i+1}(t,N^{(i+1)}t)-Q_i(t,N^{(i)}t)|\le C_2\,2^{l_i}\alpha_i .
+\end{gathered}
+\end{equation}
+So $|q_{i+2}-q_{i+1}|\le C_22^{R_0+4}(i+1)^22^{1-i}\alpha_1+\delta_i+\delta_{i+1}$, and the same holds for $h$. Hence $q_i\to q$ and $h_i\to h$ uniformly, $q$ and $h$ are continuous and real, and $|q-q_2|,|h-h_2|\le C_3\alpha_1$ with $C_3$ independent of $p$. We show that $q$ and $h$ satisfy (RR).
+
+(1) For every $k\in\Z$ the coefficient $\wh q_i(k)$ is the coefficient of $Q_i$ at $(k,0)$, and the same holds for $h_i$ and $H_i$. By (S1) one of them is $0$. So $\wh q_i(k)\wh h_i(k)=0$ for every $i$, and this passes to the limit.
+
+(2), (4) For $t\in F_0$ we have $Q_i(t,a)=\QK(t)$ and $H_i(t,a)=\HK(t)$ for all $i$, so $q=\QK$ and $h=\HK$ on $F_0$. By \ref{subsec:kink} this gives (2), (4), and (3) on $F_0\setminus C$, where moreover $0\le h\le\frac12$.
+
+(3) Let $t\notin F_0$. In state $1$ the functions $\Qf$ and $\Hf$ vanish at $t$, so $|Q_1(t,\cdot)|,|H_1(t,\cdot)|\le\alpha_1$, and \eqref{eq:step} gives $|q_2(t)|,|h_2(t)|\le\alpha_1+\delta_1\le2\alpha_1$. So $|q(t)|,|h(t)|\le(C_3+2)\alpha_1\le\frac12$ if $p$ is large enough; we fix such a $p$. For every $i$ and $a$ we have $Q_iH_i(t,a)=0$ if $(t,a)\in F_i$ by (S3), and $|Q_iH_i(t,a)|=|xy|\le\alpha_i^2$ otherwise. The functions $Q_i,H_i$ are bounded uniformly in $i$ by (b). So by \eqref{eq:step} $|q_{i+1}(t)h_{i+1}(t)|\le\alpha_i^2+C\delta_i\to0$, that is $q(t)h(t)=0$. (The frozen sets do not fill $\T$, and the proof does not need that they do. We have $O_i\subset O_{i+1}=\{t:(t,N^{(i)}t)\in F_i\}$. If $t$ lies in no $O_i$, then $|Q_i|,|H_i|\le\alpha_i$ at $(t,N^{(i)}t)$ for every $i$, and so $q(t)=h(t)=0$ by \eqref{eq:step}. Hence $q=h=0$ outside a set of measure at most $5\cdot10^{-4}$.)
+
+So $(q,h)$ is a solution of (RR), and $|h|\le\frac12$ outside $C$ by (2), (4) and (3).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+By Proposition~\ref{prop:RR} and Theorem~\ref{thm:relaxed} there are sign partners $f_1,g_1:\T\to\Sph$ with $\wind(f_1)-\wind(g_1)=1$. Let $a,b$ be integers. If $a=b$, take $f(x)=g(x)=e(ax)$. If $d=a-b\ne0$, let $j=a-d\,\wind(f_1)$ and
+\[
+f(x)=e(jx)f_1(dx),\qquad g(x)=e(jx)g_1(dx).
+\]
+Then $\wh f(n)=\wh f_1((n-j)/d)$ if $d\mid n-j$ and $\wh f(n)=0$ otherwise, and the same holds for $g$ and $g_1$. So $f$ and $g$ are sign partners. Moreover $\wind(f)=j+d\,\wind(f_1)=a$ and $\wind(g)=j+d\,\wind(g_1)=a-d=b$. If $f_1,g_1$ are taken from the addendum to Theorem~\ref{thm:relaxed} with the number $4K$ in place of $K$, then $\wh g(n)=\wh f(n)$ unless $n\in j+4Kd\Z\subset j+K\Z$.
+\end{proof}
+
+\section{Real and imaginary part with disjoint spectra: proof of Theorem~\ref{thm:B}}\label{sec:special}
+
+Theorem~\ref{thm:B} follows from a second use of the solution $(q,h)$ of (RR). In the proof of Theorem~\ref{thm:relaxed} the function $2q(4x)$ is the difference of $f$ and $g$. Now we construct one function $f$ whose imaginary part has the Fourier coefficient $\wh q(j)$ at the frequency $4j$, and whose real part has the coefficient $2\wh h(j)$ there.
+
+\begin{proposition}\label{prop:special}
+Let $(q,h)$ be a solution of \textup{(RR)} with $|h|\le\frac12$ outside $C$. Then there is a continuous $f:\T\to\Sph$ with $\wind(f)=-1$ such that $\re f$ and $\im f$ have disjoint spectra.
+\end{proposition}
+
+\begin{proof}
+Put $k=2h$. Then $\wh q(j)\,\wh k(j)=0$ for all $j$. On $[c_0,c_1]$ we have $q=\cos b$, $k=0$ and $-\frac\pi2\le b\le0$. On $[c_1,c_2]$ we have $q=\cos b$ and $k=\sin b$, with $b(c_1)=0$ and $b(c_2)=\frac\pi2$. On $[c_2,c_3]$ we have $q=0$ and $k=1$. Outside $C$ we have $qk=0$, $|q|<1$ and $|k|\le1$. Finally $q=k=0$ on the interval $I$.
+
+\emph{Step 1: four functions.} Let the index $l$ run through $\Z/4=\{0,1,2,3\}$, and let
+\[
+\gamma_l=\cos\tfrac{\pi l}2=(1,0,-1,0),\qquad\sigma_l=\sin\tfrac{\pi l}2=(0,1,0,-1),\qquad\delta_l=(-1)^l .
+\]
+We look for continuous real functions $u_l,v_l$ on $[0,1]$, $l\in\Z/4$, such that for every $y$
+\begin{equation}\label{eq:S1}
+u_l^2+v_l^2=1,\qquad u_l=k(y)+a_1(y)\gamma_l+a_2(y)\sigma_l,\qquad v_l=q(y)+b_2(y)\delta_l
+\end{equation}
+with real numbers $a_1(y),a_2(y),b_2(y)$. For $(q,k)$ in the cross $\{qk=0,\ |q|,|k|\le1\}$ put
+\begin{align*}
+&\text{if }q=0:& U_l&=k,& V_l&=\sqrt{1-k^2}\,\delta_l;\\
+&\text{if }k=0,\ q\ge0:& U_l&=2\sqrt{q(1-q)}\,\sigma_l,& V_l&=q+(1-q)\delta_l;\\
+&\text{if }k=0,\ q\le0:& U_l&=2\sqrt{|q|(1-|q|)}\,\gamma_l,& V_l&=q+(1-|q|)\delta_l .
+\end{align*}
+The three formulas agree at $q=k=0$, where $U_l=0$ and $V_l=\delta_l$. So $U_l$ and $V_l$ are continuous on the cross. They have the form \eqref{eq:S1}, and $U_l^2+V_l^2=1$. This is clear in the first case. In the second case $V_l=1$, $U_l=0$ for even $l$, and $V_l=2q-1$, $|U_l|=2\sqrt{q(1-q)}$ for odd $l$. In the third case $V_l=-1$, $U_l=0$ for odd $l$, and $V_l=1-2|q|$, $|U_l|=2\sqrt{|q|(1-|q|)}$ for even $l$.
+
+As in the proof of Theorem~\ref{thm:relaxed} we may assume that the midpoint of $I=(y_-,y_+)$ is $0$, and we identify $\T$ with $[0,1]$. Then $(0,y_+)$ and $(y_-+1,1)$ are the two halves of $I$, and $C\subset(0,1)$. We define $(u_l,v_l)$ on $[0,1]$ as follows.
+\begin{itemize}
+\item Outside $(c_1,c_3)$ and outside $I$ let $(u_l,v_l)(y)=(U_l,V_l)$ for the point $(q(y),k(y))$ of the cross.
+\item On $[c_1,c_2]$ let $u_l=k=\sin b$ and $v_l=q=\cos b$ for all $l$.
+\item On $[c_2,c_3]$ let $u_l=1$ and $v_l=0$ for all $l$.
+\item On $[0,y_+]$ let $u_l=0$ and $v_l=\delta_l$. On $[y_-+1,1]$ let $u_l=\sin\psi\,(\gamma_l+\sigma_l)$ and $v_l=\cos\psi\,\delta_l$ with a continuous function $\psi$ that runs from $0$ to $\pi$.
+\end{itemize}
+All these functions have the form \eqref{eq:S1}; note that $\gamma_l+\sigma_l=\pm1$. They fit together. At $c_1$ we have $q=1$, $k=0$, and so $U_l=0$, $V_l=1$. At $c_2$ we have $b=\frac\pi2$, $u_l=1$ and $v_l=0$. At $c_3$ we have $q=0$, $k=1$, and so $U_l=1$, $V_l=0$. At $y_+$ and at $y_-+1$ we have $q=k=0$. So $u_l$ and $v_l$ are continuous on $[0,1]$. Since $v_l(1)=-\delta_l=\delta_{l+1}$ and $u_l(1)=0$, we have
+\begin{equation}\label{eq:S2}
+u_l(1)=u_{l+1}(0),\qquad v_l(1)=v_{l+1}(0)\qquad(l\in\Z/4).
+\end{equation}
+
+\emph{Step 2: spectra.} For $x=(y+l)/4$ with $y\in[0,1]$ and $l=0,\dots,3$ let $u(x)=u_l(y)$ and $v(x)=v_l(y)$. By \eqref{eq:S2} these are continuous real functions on $\T$, and $u^2+v^2=1$. For every integer $n$
+\[
+\wh u(n)=\int_0^1\Bigl(\frac14\sum_lu_l(y)\,e(-nl/4)\Bigr)e(-ny/4)\,dy,
+\]
+and the same holds for $v$. By \eqref{eq:S1} we have $\frac14\sum_lu_l(y)e(-nl/4)=0$ if $n\equiv2\bmod4$, and $\frac14\sum_lv_l(y)e(-nl/4)=0$ if $n$ is odd. For $n=4j$ these two sums are $k(y)$ and $q(y)$, so $\wh u(4j)=\wh k(j)$ and $\wh v(4j)=\wh q(j)$, and one of these numbers is $0$. So $\wh u(n)\,\wh v(n)=0$ for every $n$.
+
+\emph{Step 3: the winding number.} Let $f=u+\ii v$ and $f_l=u_l+\ii v_l$. Then $2\pi\wind(f)$ is the increment along $[0,1]$ of the argument of the product $\Pi=f_0f_1f_2f_3$. On $[c_1,c_2]$ we have $f_l=\sin b+\ii\cos b=\ii e^{-\ii b}$ and $\Pi=e^{-4\ii b}$. We claim that $\Pi=1$ everywhere else.
+\begin{itemize}
+\item If $q=0$ (outside $[c_1,c_2]$ and $I$), then $f_l=k+\ii\delta_l\sqrt{1-k^2}$, so $f_0=f_2=\ol{f_1}=\ol{f_3}$ and $\Pi=1$. This includes $[c_2,c_3]$, where $f_l=1$.
+\item If $k=0$ and $q\ge0$, then $f_0=f_2=\ii$ and $f_3=-\ol{f_1}$, so $\Pi=(-1)\cdot(-1)=1$.
+\item If $k=0$ and $q\le0$, then $f_1=f_3=-\ii$ and $f_2=-\ol{f_0}$, so $\Pi=1$.
+\item On $I$ we have $f_0=\sin\psi+\ii\cos\psi$, $f_1=\ol{f_0}$, $f_2=-\ol{f_0}$ and $f_3=-f_0$, so $\Pi=1$; here $\psi=0$ on the half $[0,y_+]$.
+\end{itemize}
+Since $b(c_1)=0$ and $b(c_2)=\frac\pi2$, the increment of the argument of $\Pi$ is $-2\pi$, and $\wind(f)=-1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+For $d=0$ let $f=1$. Let $d\ne0$, let $f_*$ be the function of Proposition~\ref{prop:special} for the solution $(q,h)$ of (RR) in Proposition~\ref{prop:RR}, and put $f(x)=f_*(-dx)$. The Fourier coefficient of $\re f$ at $n$ is that of $\re f_*$ at $-n/d$ if $d\mid n$, and $0$ otherwise, and the same holds for the imaginary parts. So $\re f$ and $\im f$ have disjoint spectra, and $\wind(f)=d$.
+\end{proof}
+
+\begin{remark}
+(Parity, and the signs.) The winding numbers of $f$ and $\ol f$ differ by $2d$. By multiplication of both functions with $e(jx)$ Theorem~\ref{thm:B} gives the pairs $(a,b)$ in Theorem~\ref{thm:A} for which $a-b$ is even. The pairs with odd $a-b$ are covered by Theorem~\ref{thm:A}, but not by Theorem~\ref{thm:B}.
+
+For the function $f$ of the proof and $d\ne0$ most of the signs are explicit. If $n\equiv2d\bmod4d$, then $\wh{\ol f}(n)=-\wh f(n)$, and if $n$ is an odd multiple of $d$, then $\wh{\ol f}(n)=\wh f(n)$. If $d\nmid n$, then both coefficients are $0$. Only for $n\in4d\Z$ does the sign depend on the solution of (RR).
+\end{remark}
+
+\section{Concluding remarks}\label{sec:remarks}
+
+\subsection{Two conditions that exclude different winding numbers}\label{subsec:bv}
+Let $f$ and $g$ be sign partners, $\wh g(n)=\lambda_n\wh f(n)$ with $\lambda_n=\pm1$. Each of the following two conditions implies that $\wind(f)=\wind(g)$:
+\begin{enumerate}
+\item[(i)] one of the functions $f-g$ and $f+g$ has bounded variation \cite[Theorem~A, Corollary~1]{Iv};
+\item[(ii)] outside a finite set $\lambda_n$ is equal to a periodic sequence \cite[Theorem~1]{Er}.
+\end{enumerate}
+So the sign partners with different winding numbers constructed here satisfy neither of them. It is instructive to see this directly; in (ii) we do this for the signs that the construction gives (the sign $\lambda_n$ is arbitrary if $\wh f(n)=0$).
+
+\emph{Bounded variation.} Let $(q,h)$ be the solution of (RR) from Proposition~\ref{prop:RR}, and let $f,g$ be the functions in the proof of Theorem~\ref{thm:relaxed}. Then $f(x)-g(x)=2q(4x)$, and the average of $f+g$ over the translations by multiples of $\frac14$ is $2\ii h(4x)$. By the remark at the end of Section~\ref{sec:relaxed} neither $q$ nor $h$ has bounded variation. So neither $f-g$ nor $f+g$ has bounded variation. On $C$ the functions $q$ and $h$ are smooth, so the oscillations that are not of bounded variation lie outside $C$.
+
+For Theorem~\ref{thm:B} condition (i) says that neither $\re f$ nor $\im f$ has bounded variation if $d\ne0$. That $f$ itself does not have bounded variation can also be seen from the Fourier coefficients. Suppose that it has, and let $u=\re f$ and $v=\im f$. Then $2\pi d=\int(u\,dv-v\,du)=2\int u\,dv$, and
+\[
+\int u\,dv=\lim_{N\to\infty}\sum_{|n|<N}\Bigl(1-\frac{|n|}N\Bigr)\,2\pi\ii n\,\wh v(n)\,\wh u(-n)=0,
+\]
+because $\wh u(-n)=\ol{\wh u(n)}$ and the spectra are disjoint. More generally, Korevaar proved that $\wind(f)$ is the limit of the symmetric partial sums of $\sum n|\wh f(n)|^2$ if $f$ is continuous and of bounded variation (see \cite[Introduction]{BK} and \cite[Remark~3]{Br}).
+
+\emph{Periodic signs.} Let $S_i$ and $e_i$ be the sign and the level of state $i$ in Section~\ref{sec:proof}, and let $L_1,\dots,L_J,L,N_1$ be the numbers of Section~\ref{sec:step} for the stage from state $i$ to state $i+1$. By construction $S_{i+1}(n,0)=S_i(n,0)$ for $|n|\le L_1$, and $S_{i+1}(n,0)=g_{e_{i+1}}(n)$ for $L_J<|n|<N_1-L$. In the next stage the number $L_1$ is larger than the number $L_0=L(1+N_1+\dots+N_m)$ of state $i+1$ (see \ref{subsec:stepD}(1)), and so it is larger than the present $N_1$. So $\sigma(n)=\lim_iS_i(n,0)$ exists for every $n$, and in the proof of Theorem~\ref{thm:relaxed} we have $\wh g(4n)=-\sigma(n)\wh f(4n)$ and $\wh g(n)=\wh f(n)$ for $4\nmid n$. If $N_1$ is large, then for $L_J<n<N_1-L$ the sequence $\sigma$ takes both values, and it is equal to $-1$ on runs of at least $3^{e_{i+1}}/5$ consecutive integers. Since $e_i\to\infty$, $\sigma$ is not equal to a periodic sequence outside a finite set, and the same holds for the signs $\lambda_{4n}=-\sigma(n)$, $\lambda_n=1$ for $4\nmid n$.
+
+\subsection{Regularity, and what remains open}\label{subsec:open}
+The functions in Theorems~\ref{thm:A} and~\ref{thm:B} are continuous. The proof gives no explicit modulus of continuity: the constant $c$ in Lemma~\ref{lem:posN} comes from a compactness argument, and so we have no explicit bound for the vectors $N^{(i)}$. Even with explicit constants the present scheme would not give a H\"older estimate. In the $i$-th stage the vector $N^{(i)}$ has the components $N_1^j$ for all $j$ up to the number of the old fast variables, while the change of the functions is only bounded by $C_22^{l_i}\alpha_i$ with $\alpha_i=2^{1-i}\alpha_1$. Such an estimate would need $|N^{(i)}|\le C^i$. But the number of the fast variables grows very fast with $i$: the variables $b^\nu$ alone are $2^{m''+1}+2$ new active variables, if the old state has $m''$ active variables.
+
+The reduction to (RR) itself fits the threshold $\frac13$. Let $(q,h)$ be a solution of (RR) with a smooth function $b$, and let $q\in C^{0,\beta}$ and $h\in C^{0,\gamma}$. The functions $p_l^0$ in the proof of Theorem~\ref{thm:relaxed} are smooth in $q$ for $|q|<1$, and in $h$ they are H\"older continuous with the exponent $\frac12$. So Theorem~\ref{thm:relaxed} gives $f$ and $g$ in $C^{0,\min(\beta,\gamma/2)}$. On the other hand $\beta+\gamma\le1$. To see this let $t\down0$. The integral of $q(y)h(y+t)$ over $C$ is $\frac\pi8t+o(t)$, because $\int_Cqh=0$ and $\int_Cq\,dh=\frac\pi8$. The integral over $\T\setminus C$ is $O(t^{\beta+\gamma})$, because $q$ and $h$ have a common zero in $[y,y+t]$ if $y\notin C$ and $q(y)h(y+t)\ne0$ (for $y+t\in C$ take $c_0$). The sum of the two integrals is $0$ by (1). Hence $\min(\beta,\gamma/2)\le\frac13$, with equality only for $\beta=\frac13$ and $\gamma=\frac23$. In Section~\ref{sec:special}, where $|h|\le\frac12$ on $\T$, square roots of $|q|$ occur instead of those of $|h|$, and also of $1-2|h|$, which matters where $|h|$ is close to $\frac12$, for example near $c_3$. So Section~\ref{sec:special} gives $f$ with the exponent $\min(\beta/2,\gamma)$ if $h$ is smooth near the points with $|h|=\frac12$ (then the square root of $1-2|h|\ge0$ is Lipschitz there), and in general only with $\min(\beta/2,\gamma/2)$. Both numbers are at most $\frac13$. We do not know whether (RR) has solutions with positive exponents.
+
+The following questions remain open here.
+\begin{enumerate}
+\item[(1)] Are there sign partners with different winding numbers in some class $C^{0,\alpha}$ with $\alpha>0$? For $\alpha>\frac13$ this is impossible by the theorem of Kahane \cite[Corollary~3]{Br}. For general unimodular factors in place of the signs Tao and Zou construct, for $\frac13\le\alpha<\frac12$ and $\beta=1-2\alpha$, such pairs with $f\in C^{0,\alpha}$ and $g\in C^{0,\beta}$ \cite[Theorem~1.1]{TZ}. For $\alpha=\frac13$ both functions are in $C^{0,1/3}$.
+\item[(2)] Which sequences of signs occur? Periodic sequences, and sequences that are periodic outside a finite set, do not occur for different winding numbers, see \ref{subsec:bv}. If non-real factors are allowed at the frequencies of a suitable sparse set, then all sequences of signs occur outside this set \cite[Theorem~2]{Er}.
+\item[(3)] Can $\vartheta$ in $f=e^{\ii\vartheta}$ in Theorem~\ref{thm:B} be chosen odd? This would imply that $f(-x)=\ol{f(x)}$ for all $x$. The functions of Section~\ref{sec:special} do not have this property for any $d\ne0$. This follows from the next statement.
+
+\emph{Let $f=u+\ii v$ be continuous with $|f|=1$, with $\wh u(n)=0$ for $n\equiv2\bmod4$ and with $\wh v(n)=0$ for odd $n$. If $f(-x)=\ol{f(x)}$ for all $x$, or $f(-x)=-\ol{f(x)}$ for all $x$, then $\wind(f)$ is even.}
+
+\emph{Proof.} Let $D=\wind(f)$ and $f=e^{\ii\vartheta}$. In both cases $\vartheta(x)+\vartheta(-x)$ is constant. Since $\vartheta(\frac12)-\vartheta(-\frac12)=2\pi D$, we get $\vartheta(\frac12)=\vartheta(0)+\pi D$ and $f(\frac12)=(-1)^Df(0)$. So it suffices to show that $f(\frac12)=f(0)$. By the hypothesis $v$ has the period $\frac12$, and $u(x)+u(x+\frac12)$ has the period $\frac14$. In the first case $u$ is even and $v$ is odd. So $v=0$ and $u=\pm1$ at $0$, $\frac14$ and $\frac12$, and $u(\frac34)=u(\frac14)$. From $u(0)+u(\frac12)=u(\frac14)+u(\frac34)=2u(\frac14)$ we get $u(\frac12)=u(0)$. In the second case $u$ is odd, so $u(0)=u(\frac12)=0$, and $v(\frac12)=v(0)$.\qed
+
+The function $f_*$ in the proof of Theorem~\ref{thm:B} and its translates satisfy the hypothesis on $\wh u$ and $\wh v$, and their winding number is $-1$. So they have neither of the two symmetries, and the same follows for $f(x)=f_*(-dx)$, $d\ne0$, and its translates (put $y=-dx$). Hence none of these functions $f$, and none of the functions $-\ii f$, has an odd phase. For even $d$ the statement does not exclude other functions made from four sheets, with a symmetric kink; but we have not carried out the iteration with a symmetry.
+\item[(4)] Is there an explicit pair?
+\end{enumerate}
+
+\subsection{Numerical checks}\label{subsec:checks}
+The proof uses no computation. Independently of the proof the following was tested with small programs: the identities \eqref{eq:unit0}--\eqref{eq:close}, the statement of the addendum and the winding numbers in Theorem~\ref{thm:relaxed}; the identities and the winding number in Proposition~\ref{prop:special}; the constant in Lemma~\ref{lem:posN} for $P=27$ and several $N_1$; Lemma~\ref{lem:patterns} for $7\le e\le11$; Lemma~\ref{lem:transport} for several sets $J$ and $P\le3^7$, by exact ranks modulo a prime; the construction of Lemma~\ref{lem:flux} for $P=81$; Lemma~\ref{lem:walls} for several primes $\sq\le10009$; Lemma~\ref{lem:gadget} for $8\le R\le40$ in exact arithmetic; and the identities, the sign tables and the flux in Steps B--E on finite groups with toy parameters. These tests concern identities and single lemmas with small parameters. The final constants were not used, and no complete stage was simulated in these tests. (One of the two AI agents that audited the whole paper computed one complete stage on finite groups, with toy parameters and without the labels $u$: the spectra were disjoint and the new flux was $0$, up to rounding errors.)
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. One AI agent found them and wrote the text. Several other AI agents, whom this agent had asked for help, read the text or parts of it and compared different versions of it.
+
+The text on which this paper is based was audited by five further AI agents, who had no part in finding the proofs: by the first one Sections \ref{sec:relaxed}, \ref{sec:positivity}, \ref{sec:flux} and~\ref{sec:first}, by the second one Section~\ref{sec:tools} and Sections \ref{subsec:kink}--\ref{subsec:stepC}, by the third one Sections \ref{subsec:order}, \ref{subsec:stepD}, \ref{subsec:stepE} and~\ref{sec:proof} and the statements about sources and open questions, by the fourth one the whole proof of Theorem~\ref{thm:A}, and by the fifth one the proof of Theorem~\ref{thm:B} for a given solution of (RR). They found no error and no gap in the proofs. Several references, corrections of the wording, some reasons that had been left out, and a correction in question (3) of Section~\ref{subsec:open} are due to them.
+
+Two further AI agents, who also had no part in finding the proofs, each audited the whole paper, in its version of 30 December 2026 with 28 pages. They found no error and no gap in the proofs. The changes that they suggested concern the wording; two of them complete a reason and correct an imprecise sentence in Section~\ref{subsec:open}. These changes have been made. The second remark after Lemma~\ref{lem:posN} and the remark after Lemma~\ref{lem:transport} are based on their reports.
+
+Another AI agent, which had not seen this proof, proved Theorem~\ref{thm:B} for $d=1$ by a different method, with many small resonant waves. This gives all pairs of winding numbers of the same parity. Both agents had started from the same page of heuristic remarks, which suggested the answer yes and the form $g=\ol f$. Two more agents audited the second proof and found no gap. It is in the file \nolinkurl{INDEPENDENT-PROOF.md} in the folder \nolinkurl{source/hunt-2026-12-29/targets/p206} of the repository named in \cite{Iv}. The notes on which the present paper is based and the reports of all audits are in the same folder.
+
+The present version differs from the one with 28 pages mainly by these changes and by those that followed from the first five audits: a few reasons and explanations that were added to the proofs, the last paragraph of Lemma~\ref{lem:flux}, new and changed remarks, a sentence about sources in Section~\ref{subsec:credits}, and changes of the notation and of the wording. It was not audited again as a whole, but the new passages were checked by some of the other AI agents that are mentioned in the first paragraph; a few small changes are due to them. The paper is unrefereed, and no human has checked it.
+
+\begin{thebibliography}{9}
+
+\bibitem[BK]{BK} J.~Bourgain and G.~Kozma, \emph{One cannot hear the winding number}, J. Eur. Math. Soc. (JEMS) \textbf{9} (2007), no.~4, 637--658; arXiv:math/0612192v1.
+
+\bibitem[Br]{Br} H.~Brezis, \emph{New questions related to the topological degree}, in: The Unity of Mathematics, Progress in Mathematics \textbf{244}, Birkh\"auser, Boston, 2006, pp.~137--154.
+
+\bibitem[BV]{BV} T.~Buckmaster and V.~Vicol, \emph{Convex integration and phenomenologies in turbulence}, EMS Surv. Math. Sci. \textbf{6} (2019), 173--263; arXiv:1901.09023v2.
+
+\bibitem[Er]{Er} L.~Eriksson, \emph{Sparse phase exceptions and the winding number}, 14 December 2026, AIRR record \href{https://airr.science/papers/ARR-2026-661T1SYYZ48Q8VYP/}{ARR-2026-661T1SYYZ48Q8VYP}. Preprint, not refereed. (The page of the record has the title ``Sparse Phase Exceptions and Winding Number Rigidity for Continuous Circle-Valued Functions''.)
+
+\bibitem[Iv]{Iv} \emph{Signs of Fourier coefficients and the winding number: two rigidity theorems}, curated by P.~Ivanisvili, 29 December 2026; file \nolinkurl{papers/p206-signs-winding-number-rigidity.pdf} in the repository \url{https://github.com/paatai/bourgain-problems}. AI-generated, not refereed.
+
+\bibitem[KN]{KN} G.~Kozma and S.~Nitzan, \emph{Combining Riesz bases}, Invent. Math. \textbf{199} (2015), 267--285; arXiv:1210.6383v2.
+
+\bibitem[TZ]{TZ} H.~Tao and W.~Zou, \emph{Sharp regularity thresholds for determining the winding number from Fourier moduli}, arXiv:2612.23661v1, 15 December 2026. Preprint.
+
+\end{thebibliography}
+
+\end{document}

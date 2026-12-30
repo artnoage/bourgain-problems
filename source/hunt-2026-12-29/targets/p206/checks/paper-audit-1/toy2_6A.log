@@ -1,0 +1,47 @@
+T=2916 N1=729 L=44 P=27 pattern A
+old state: spectral error 0.0 0.0
+walls: c/(1-zeta) in 0.691 1.809  c=0 on walls 0.0 0.0
+(5.7): |avg_b(xhat yhat) - q0 h0| = 0.0
+gadget: |Z| = 8 of 32  cond(I-G) = 2.0
+gadgets: [(13, 1, (np.int64(1), np.int64(0), np.int64(1))), (13, 1, (np.int64(1), np.int64(1), np.int64(0))), (13, 'Q', (np.int64(0), np.int64(0), np.int64(0))), (13, 'Q', (np.int64(0), np.int64(0), np.int64(0))), (13, 'H', (np.int64(0), np.int64(0), np.int64(0))), (13, 'H', (np.int64(0), np.int64(0), np.int64(0))), (40, 1, (np.int64(1), np.int64(1), np.int64(0))), (40, 1, (np.int64(1), np.int64(0), np.int64(1))), (40, 'Q', (np.int64(0), np.int64(0), np.int64(0))), (40, 'Q', (np.int64(0), np.int64(0), np.int64(0))), (40, 'H', (np.int64(0), np.int64(0), np.int64(0))), (40, 'H', (np.int64(0), np.int64(0), np.int64(0)))]
+zeros per 27-fibre: theta 1  theta_D 3   |R^-| = 6  |R^0| = 7
+   positivity B,Q: dim 735, smallest eigenvalue 7.29e-01
+   positivity B,H: dim 2092, smallest eigenvalue 2.35e-01
+   positivity C,Q: dim 735, smallest eigenvalue 6.36e-01
+   positivity C,H: dim 2092, smallest eigenvalue 1.59e-01
+   positivity A,Q: dim 367, smallest eigenvalue 7.28e-01
+   positivity A,H: dim 1046, smallest eigenvalue 2.37e-01
+   5.8(2), pattern par : smallest |(n,k)| of a wrong frequency 686 >= N1/4-L = 138.25
+   5.8(2), pattern (1, 1) : smallest |(n,k)| of a wrong frequency 699 >= N1/4-L = 138.25
+   5.8(2), pattern (1, -1) : smallest |(n,k)| of a wrong frequency 685 >= N1/4-L = 138.25
+   5.8(2), pattern (-1, 1) : smallest |(n,k)| of a wrong frequency 685 >= N1/4-L = 138.25
+   5.8(2), pattern (-1, -1) : smallest |(n,k)| of a wrong frequency 685 >= N1/4-L = 138.25
+   positivity D,Q,par: dim 848, smallest eigenvalue 3.32e-04
+   positivity D,Q,(1, 1): dim 672, smallest eigenvalue 6.42e-01
+   positivity D,Q,(1, -1): dim 850, smallest eigenvalue 2.97e-04
+   positivity D,Q,(-1, 1): dim 850, smallest eigenvalue 2.97e-04
+   positivity D,Q,(-1, -1): dim 1028, smallest eigenvalue 2.97e-04
+   positivity D,H,par: dim 2068, smallest eigenvalue 3.06e-05
+   positivity D,H,(1, 1): dim 2244, smallest eigenvalue 3.06e-05
+   positivity D,H,(1, -1): dim 2066, smallest eigenvalue 3.06e-05
+   positivity D,H,(-1, 1): dim 2066, smallest eigenvalue 3.06e-05
+   positivity D,H,(-1, -1): dim 1888, smallest eigenvalue 1.65e-01
+matrices ready 17 s
+Step A: |Q^A-Q| 0.12958557353806924  Step B: |x^B - c xhat| = 1.091933621124423  spectral error 3.6236261159792966e-17 24 s
+   gadget 0 1 done 240 s
+   gadget 1 1 done 420 s
+   gadget 2 Q done 563 s
+   gadget 3 Q done 697 s
+   gadget 4 H done 798 s
+   gadget 5 H done 899 s
+   gadget 6 1 done 1086 s
+   gadget 7 1 done 1287 s
+   gadget 8 Q done 1436 s
+   gadget 9 Q done 1592 s
+   gadget 10 H done 1720 s
+   gadget 11 H done 1840 s
+modes with gadget variables: 1384
+spectral errors (largest forbidden coefficient): Step B 3.6e-17, Step C 1.8e-18, after descent and correction (S^D) 3.6e-15
+product on W_G: 0.0e+00 ; active parts near F_0 after Step D: 1.1e-16 ; imaginary parts 2.0e-12
+int Q^D H^D = 3.58e-17 ; int phi_0 = 3.41e-17 ; sup|phi_0| = 2.626
+(a): sup_t |int Q_+ da - Q(t,Nt)| = 0.1296112727937835  for H: 0.2175816638104086
