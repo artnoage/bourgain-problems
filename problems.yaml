@@ -4789,7 +4789,7 @@ problems:
   paper: Bourgain–Dyatlov, Ann. of Math. 187 (2018)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'partial (passed two hostile audits): every convex cocompact hyperbolic 3-manifold with a non-elementary group and δ ≤ 1 + η, η > 0 absolute, has an essential spectral gap, also when the limit set contains round circles; for δ ≥ δ₀ and as long as 1 − δ + ε is positive the gap has at least the size 1 − δ + ε with ε depending only on δ₀. Open: limit sets with round circles and δ not close to 1, higher dimension, variable curvature in dimension three and higher'
   slug: zworski-s-essential-spectral-gap-conjecture
   pdf: problems/p399-zworski-s-essential-spectral-gap-conjecture/problem.pdf
   solution: ''
@@ -4822,7 +4822,7 @@ problems:
   paper: Bourgain–Dyatlov, GAFA 27 (2017)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED
-  our_progress: No progress yet.
+  our_progress: 'partial (passed two hostile audits): in three-dimensional hyperbolic space the improvement of the essential spectral gap depends only on the dimension δ of the limit set, for all convex cocompact groups, Zariski dense or not, as in the theorem of Bourgain and Dyatlov for surfaces; so there is a gap of size at least η, η absolute, for 1 ≤ δ ≤ 1 + η, also when the limit set contains round circles. The rate of Fourier decay is governed by δ and by the mass near circles: it has a positive lower bound in terms of δ exactly for δ > 1. In higher dimension the gain in the fractal uncertainty principle cannot depend only on δ for δ ≤ 1. Open: a gap in dimension three when the limit set contains a round circle and δ is not close to 1; the size of the gap in higher dimension'
   slug: kleinian-group-extension-fourier-dimension-gap-r
   pdf: problems/p402-kleinian-group-extension-fourier-dimension-gap-r/problem.pdf
   solution: ''

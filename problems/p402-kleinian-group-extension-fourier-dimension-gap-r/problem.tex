@@ -78,14 +78,29 @@ Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED}; evide
 
     - Gap for all \(\delta_\Gamma<d\) (unrefereed): Z.~Tao, "Spectral gap for surfaces of infinite volume with negative curvature", arXiv:2403.19550v2, appendix: if the limit set contains no round circle, there are only finitely many poles in \(\operatorname{Im}\lambda>-\beta\) for some \(\beta>0\).\par}
 
-- What remains (revised on 22~December 2026): (1) a gain \(\varepsilon_0\) and an exponent \(\kappa\) that depend only on \(\delta_\Gamma\), as in the theorem of Bourgain and Dyatlov; Baker, Khalil and Sahlsten write that this "remains open in higher dimensions". (2) A gap \(\operatorname{Im}\lambda>-\beta\) for \(\delta_\Gamma\ge\frac d2\) when the limit set contains a round circle; Tao calls this "an open problem".
+{\sloppy
+  - Added on 30~December 2026: three simultaneous preprints, not refereed and not checked here. Q.~Peng and P.~Wu, "Essential spectral gaps beyond the pressure line on convex cocompact real hyperbolic manifolds", doi:10.5281/zenodo.25736469, version 1.0.1 of 29~December 2026: an improvement of the gap for every non-elementary \(\Gamma\) in every dimension, with a bound that depends on the regularity constant of \(\mu\) and on the spread of the limit set. P.~Wu and Q.~Peng, doi:10.5281/zenodo.25676373 and doi:10.5281/zenodo.25679080, 27~December 2026: entropy bounds for quantum limits on closed hyperbolic manifolds, with related operator estimates at the dimension \(\frac d2\).\par}
+
+- What remained before ``Our progress'' (revised on 22~December 2026): (1) a gain \(\varepsilon_0\) and an exponent \(\kappa\) that depend only on \(\delta_\Gamma\), as in the theorem of Bourgain and Dyatlov; Baker, Khalil and Sahlsten write that this "remains open in higher dimensions". (2) A gap \(\operatorname{Im}\lambda>-\beta\) for \(\delta_\Gamma\ge\frac d2\) when the limit set contains a round circle; Tao calls this "an open problem".
 - Searches done: arXiv `abs:"fractal uncertainty" AND (abs:"higher dimension" OR abs:"higher dimensions" OR abs:"K...")` (4); `au:Cohen AND abs:"fractal uncertainty"` (3).
 - Attackability: 1.
 \end{quote}
 
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress (29~December 2026; passed two hostile audits).}
+
+Let \(\Gamma\subset\mathrm{PSL}_2(\C)\) be a non-elementary convex cocompact group whose limit set \(\Lambda\) is not the whole sphere, \(\delta\) its critical exponent, which is the dimension of \(\Lambda\), and \(\mu\) its Patterson--Sullivan measure. \(\Gamma\) need not be Zariski dense.
+\begin{enumerate}
+\item \emph{The spectral gap depends only on \(\delta\).} For every \(\delta_0\in(0,1)\) there is \(\varepsilon(\delta_0)>0\) with the following property. If \(\Gamma\) is torsion-free, \(\delta_0\le\delta<2\) and \(1-\delta+\varepsilon>0\), then \(M=\Gamma\backslash\mathbb H^3\) has an essential spectral gap of size \(1-\delta+\varepsilon\): for each \(\varepsilon_1>0\) only finitely many resonances have \(\operatorname{Im}\lambda>-(1-\delta+\varepsilon)+\varepsilon_1\). This is the analogue in \(\mathbb H^3\) of Theorem~1 of Bourgain and Dyatlov. In particular there is an absolute constant \(\eta>0\) such that all these manifolds with \(1\le\delta\le1+\eta\) have a gap of size at least \(\eta\), also when \(\Lambda\) contains round circles.
+\item \emph{The rate of Fourier decay does not depend only on \(\delta\).} It is governed by \(\delta\) and by the mass of \(\mu\) near circles: with constants that depend only on a lower bound for \(\delta\), the best decay exponent is comparable to the best \(\alpha\) such that \(\mu\) of the \(\rho\)-neighbourhood of each circle of radius bounded below is at most \(C\rho^\alpha\). So the exponent has a positive lower bound in terms of \(\delta\) if \(\delta>1\), and for each \(\delta\in(0,1]\) there are Zariski dense Schottky groups of dimension exactly \(\delta\) for which it is arbitrarily small.
+\item \emph{Higher dimension.} For groups of isometries of \(\mathbb H^{d+1}\), \(d\ge3\), and \(0<\delta\le1\) the gain in the fractal uncertainty principle of Dyatlov and Zahl over the trivial exponent \(\frac d2-\delta\) has no lower bound that depends only on \(\delta\), because \(\Lambda\) can contain large pieces of two linked round spheres.
+\end{enumerate}
+The proof of the first statement combines the sum-product method of Bourgain and Dyatlov, in the form that Li, Naud and Pan gave it for \(\C\), with an estimate for pairs of circles near which \(\mu\) may concentrate.
+
+\paragraph{What remains open} In \(\mathbb H^3\): a gap when \(\Lambda\) contains a round circle and \(\delta\) is not close to \(1\). For \(d\ge3\): whether the improvement of the gap itself, not of the uncertainty principle, can depend only on \(\delta\).
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. The note with all proofs, the two audit reports and the programs are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p402} of this collection; a paper is being written. The proof is unrefereed, and no human has checked it.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
