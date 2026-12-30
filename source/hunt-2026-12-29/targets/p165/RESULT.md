@@ -5,6 +5,8 @@
 The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human. An independent AI agent audited this text (`AUDIT.md`:
 Theorems A, B, C and D valid). The additions proposed there as F1 to F6 are made in this version; nothing else was changed.
 
+*Added on 30 December 2026.* `RESULT-LARGER-P.md` in this folder continues this note: convergence, uniqueness and the flow for all powers 1 < p <= 6, and this flow is the only invariant dynamics. It uses lemmas of this note, but not Theorem B.
+
 *Added on 30 December 2026.* The paper `papers/p165-gibbs-dynamics-nls-line.pdf` contains these proofs in more detail. It also corrects the credit: Bourgain's paper of 2000 (Comm. Math. Phys. 210, 605-620), which was not read when this note was written, proves uniqueness and continuous dependence for all powers 1 < p <= 3, not only for p = 3. So for 1 < p < 3 only the rate in Theorem A is new, and no novelty is claimed for Theorem D if p <= 3. Section 8 below says more than that and is superseded by Section 1.4 of the paper.
 
 BS = B. Bringmann, G. Staffilani, *Invariant Gibbs measures for the one-dimensional quintic nonlinear Schroedinger equation in
