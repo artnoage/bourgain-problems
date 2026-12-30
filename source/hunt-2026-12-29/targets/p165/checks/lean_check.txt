@@ -1,0 +1,216 @@
+# Machine check (not part of any proof in RESULT.md). Repository github.com/bbringmann/NLSInfiniteVolume, commit b7735c16970d, Lean 4.36.0-rc2, Mathlib tag v4.36.0-rc2.
+# 1. Private copy; hypothesis (hp5 : p <= 5) removed from the formal versions of BS Prop. 4.2 and 4.1 (file lean_check.patch below).
+# 2. lake build InfiniteVolume.Uniform.Linfty InfiniteVolume.Main.Coupling InfiniteVolume.Main.Measures : successful (7177 jobs).
+# 3. Output of AuditCheck.lean (#check, #print axioms):
+uniform_hoelder_tail : ∀ (p : ℝ),
+  3 ≤ p →
+    ∀ (α : ℝ),
+      0 ≤ α →
+        α < 1 / 4 →
+          ∃ C c,
+            1 ≤ C ∧
+              0 < c ∧
+                ∀ (L : ℝ),
+                  10 ≤ L →
+                    ∀ (Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ)),
+                      IsGibbsFlow p L Φ →
+                        ∀ (T : ℝ),
+                          1 ≤ T →
+                            ∀ (R : ℝ),
+                              10 ≤ R →
+                                ∀ (lam : ℝ),
+                                  0 < lam →
+                                    (gibbs p L)
+                                        {φ |
+                                          ENNReal.ofReal (C * (Real.log (T + R) + lam) ^ 2) <
+                                            mixedHolderNorm α 0 (Set.Icc (-T) T) (Set.Icc (-R) R) ⇑(Φ φ)} ≤
+                                      ENNReal.ofReal (C * Real.exp (-c * lam))
+uniform_linfty_tail : ∀ (p : ℝ),
+  3 ≤ p →
+    ∃ C c,
+      1 ≤ C ∧
+        0 < c ∧
+          ∀ (L : ℝ),
+            10 ≤ L →
+              ∀ (Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ)),
+                IsGibbsFlow p L Φ →
+                  ∀ (T : ℝ),
+                    1 ≤ T →
+                      ∀ (R : ℝ),
+                        10 ≤ R →
+                          ∀ (lam : ℝ),
+                            0 < lam →
+                              (gibbs p L)
+                                  {φ |
+                                    ENNReal.ofReal
+                                        (C * (Real.log (T + R) + lam) ^ (2 / (p + 3)) + C * (T * R) ^ (-20) * lam ^ 2) <
+                                      spaceTimeHolderNorm 0 T (Set.Icc (-R) R) ⇑(Φ φ)} ≤
+                                ENNReal.ofReal (C * Real.exp (-c * lam))
+Main.exists_gibbs_coupling : ∀ (p : ℝ) (hp : 1 < p),
+  ∃ C c η,
+    1 ≤ C ∧
+      0 < c ∧
+        0 < η ∧
+          ∃ μ,
+            Filter.Tendsto (fun n => gibbsPM p (2 ^ n) hp ⋯) Filter.atTop (nhds μ) ∧
+              ∃ Ω x P,
+                MeasureTheory.IsProbabilityMeasure P ∧
+                  ∃ φL φ,
+                    (∀ (n : ℕ), Measurable (φL n)) ∧
+                      Measurable φ ∧
+                        (∀ (n : ℕ), MeasureTheory.Measure.map (φL n) P = gibbs p (2 ^ n)) ∧
+                          MeasureTheory.Measure.map φ P = ↑μ ∧
+                            ∀ (n : ℕ),
+                              P
+                                  {ω |
+                                    ENNReal.ofReal ((2 ^ n) ^ (-η)) <
+                                      holderNorm 0 (Set.Icc (-(2 ^ n) ^ η) ((2 ^ n) ^ η)) fun x =>
+                                        (φ ω) x - (φL n ω) x} ≤
+                                ENNReal.ofReal (C * Real.exp (-c * (2 ^ n) ^ η))
+'InfiniteVolume.uniform_hoelder_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteVolume.uniform_linfty_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteVolume.Main.exists_gibbs_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# AuditCheck.lean
+import InfiniteVolume.Uniform.Linfty
+import InfiniteVolume.Main.Coupling
+import InfiniteVolume.Main.Measures
+
+open InfiniteVolume
+
+#check @InfiniteVolume.uniform_hoelder_tail
+#check @InfiniteVolume.uniform_linfty_tail
+#check @InfiniteVolume.Main.exists_gibbs_coupling
+#print axioms InfiniteVolume.uniform_hoelder_tail
+#print axioms InfiniteVolume.uniform_linfty_tail
+#print axioms InfiniteVolume.Main.exists_gibbs_coupling
+
+/-- the sup bound (Q1) in the range 5 < p ≤ 21/4, for every Gibbs flow -/
+example (p : ℝ) (h5 : 5 < p) (_h : p ≤ 21 / 4) :=
+  InfiniteVolume.uniform_linfty_tail p (by linarith)
+
+# lean_check.patch
+diff --git a/InfiniteVolume/Uniform/Holder.lean b/InfiniteVolume/Uniform/Holder.lean
+index 4e61759..6dfa78f 100644
+--- a/InfiniteVolume/Uniform/Holder.lean
++++ b/InfiniteVolume/Uniform/Holder.lean
+@@ -67,19 +67,19 @@ private theorem slice_observable_aemeasurable {p L : ℝ}
+   exact hmap.comp_aemeasurable' (slice_measurable hΦ t).aemeasurable
+ 
+ /-- The time-slice moment bound on every unit spatial window. -/
+-theorem moment_time_slice_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) :
++theorem moment_time_slice_le (p : ℝ) (hp3 : 3 ≤ p) :
+     ∃ C : ℝ, 0 < C ∧ ∀ L : ℝ, 10 ≤ L → ∀ Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ), IsGibbsFlow p L Φ →
+       ∀ t₀ x₀ r : ℝ, 1 ≤ r →
+         (∫⁻ φ, holderNorm 0 (Set.Icc (x₀ - 1) (x₀ + 1)) (fun x ↦ Φ φ (t₀, x)) ^ r ∂gibbs p L) ^
+             (1 / r) ≤ ENNReal.ofReal (C * Real.sqrt r) := by
+-  have hp : 1 < p := by linarith only [hp3, hp5]
++  have hp : 1 < p := by linarith only [hp3]
+   obtain ⟨C₀, hC₀, hm⟩ := moment_lpBlock_gibbs_le p hp
+   let a := fun j : ℕ ↦ (2 ^ j : ℝ) ^ (-(1 / 2 : ℝ)) * Real.sqrt (1 + Real.log (2 ^ j))
+   have ha : Summable a := summable_dyadic_weight _ (by norm_num)
+   have ha0 (j : ℕ) : 0 ≤ a j := by dsimp [a]; positivity
+-  let C := C₀ * (6 - p + ∑' j, a j)
++  let C := C₀ * (1 + ∑' j, a j)
+   have hsum0 : 0 ≤ ∑' j, a j := tsum_nonneg ha0
+-  refine ⟨C, mul_pos hC₀ (by linarith only [hp5, hsum0]), ?_⟩
++  refine ⟨C, mul_pos hC₀ (by linarith only [hsum0]), ?_⟩
+   intro L hL Φ hΦ t₀ x₀ r hr
+   let I := Set.Icc (x₀ - 1) (x₀ + 1)
+   let X := fun j φ ↦ holderNorm 0 I (lpBlock j ((Φ φ).curry t₀))
+@@ -123,7 +123,7 @@ theorem moment_time_slice_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) :
+       apply ENNReal.ofReal_le_ofReal
+       dsimp [C]
+       have hh := mul_le_mul_of_nonneg_left
+-        (show (∑' j, a j) ≤ 6 - p + ∑' j, a j by linarith only [hp5])
++        (show (∑' j, a j) ≤ 1 + ∑' j, a j by linarith)
+         (mul_nonneg hC₀.le (Real.sqrt_nonneg r))
+       nlinarith only [hh]
+ 
+@@ -443,7 +443,7 @@ private theorem lpBlockD_zero_fun (j : ℕ) (f : ℝ → ℂ) : lpBlockD 0 j f =
+   funext (lpBlockD_zero j f)
+ 
+ /-- Time increments on a unit spatial window, summed over dyadic blocks. -/
+-theorem moment_time_increment_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (γ : ℝ) (hγ0 : 0 < γ)
++theorem moment_time_increment_le (p : ℝ) (hp3 : 3 ≤ p) (γ : ℝ) (hγ0 : 0 < γ)
+     (hγ : γ < 1 / 4) :
+     ∃ C : ℝ, 0 < C ∧ ∀ L : ℝ, 10 ≤ L → ∀ Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ), IsGibbsFlow p L Φ →
+       ∀ x₀ s t r : ℝ, s < t → t ≤ s + 1 → 1 ≤ r →
+@@ -462,7 +462,7 @@ theorem moment_time_increment_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (γ :
+   have ha : Summable a := summable_dyadic_weight _ (by linarith)
+   have ha0 (j : ℕ) : 0 ≤ a j := by dsimp [a]; positivity
+   have hsum0 : 0 ≤ ∑' j, a j := tsum_nonneg ha0
+-  refine ⟨K * (6 - p + ∑' j, a j), mul_pos hK (by linarith), ?_⟩
++  refine ⟨K * (1 + ∑' j, a j), mul_pos hK (by linarith), ?_⟩
+   intro L hL Φ hΦ x₀ s t r hst ht hr
+   have hr0 : 0 < r := by linarith
+   have hgap : 0 < t - s ∧ t - s ≤ 1 := by constructor <;> linarith
+@@ -639,7 +639,7 @@ theorem moment_time_increment_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (γ :
+     _ ≤ _ := by
+       apply ENNReal.ofReal_le_ofReal
+       have hh := mul_le_mul_of_nonneg_left
+-        (show (∑' j, a j) ≤ 6 - p + ∑' j, a j by linarith)
++        (show (∑' j, a j) ≤ 1 + ∑' j, a j by linarith)
+         (show 0 ≤ K * r ^ 2 * (t - s) ^ γ by positivity)
+       nlinarith only [hh]
+ 
+@@ -780,7 +780,7 @@ private theorem moment_add_coarse {Ω : Type*} [MeasurableSpace Ω] (μ : Measur
+       gcongr
+ 
+ /-- Kolmogorov applied directly to paths with values in the spatial continuous-map space. -/
+-theorem moment_box_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (α : ℝ) (hα0 : 0 < α)
++theorem moment_box_le (p : ℝ) (hp3 : 3 ≤ p) (α : ℝ) (hα0 : 0 < α)
+     (hα : α < 1 / 4) :
+     ∃ C r₀ : ℝ, 0 < C ∧ 1 ≤ r₀ ∧ ∀ L : ℝ, 10 ≤ L → ∀ Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ),
+       IsGibbsFlow p L Φ → ∀ t₀ x₀ r : ℝ, r₀ ≤ r →
+@@ -793,8 +793,8 @@ theorem moment_box_le (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (α : ℝ) (hα0
+   have hγ : γ < 1 / 4 := by dsimp [γ]; linarith
+   have hαθ : α < θ := by dsimp [θ]; linarith
+   have hθ : θ < 1 := by dsimp [θ]; linarith
+-  obtain ⟨C₀, hC₀, hm₀⟩ := moment_time_slice_le p hp3 hp5
+-  obtain ⟨Cᵢ, hCᵢ, hmᵢ⟩ := moment_time_increment_le p hp3 hp5 γ hγ0 hγ
++  obtain ⟨C₀, hC₀, hm₀⟩ := moment_time_slice_le p hp3
++  obtain ⟨Cᵢ, hCᵢ, hmᵢ⟩ := moment_time_increment_le p hp3 γ hγ0 hγ
+   obtain ⟨Cₖ, hCₖ, hk⟩ := kolmogorov_continuity_estimate α θ hα0 hαθ hθ
+   let r₀ := max 1 (2 / (γ - α))
+   refine ⟨2 * C₀ + 4 * (Cₖ * Cᵢ), r₀, by positivity, le_max_left _ _, ?_⟩
+@@ -1042,7 +1042,7 @@ private theorem local_boxes_control {J : Type*} (α β T R B : ℝ)
+     ring)
+ 
+ /-- Uniform time Hölder tails on arbitrary compact boxes. -/
+-theorem uniform_hoelder_tail (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (α : ℝ) (hα0 : 0 ≤ α)
++theorem uniform_hoelder_tail (p : ℝ) (hp3 : 3 ≤ p) (α : ℝ) (hα0 : 0 ≤ α)
+     (hα : α < 1 / 4) :
+     ∃ C c : ℝ, 1 ≤ C ∧ 0 < c ∧ ∀ L : ℝ, 10 ≤ L → ∀ Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ),
+       IsGibbsFlow p L Φ → ∀ T : ℝ, 1 ≤ T → ∀ R : ℝ, 10 ≤ R → ∀ lam : ℝ, 0 < lam →
+@@ -1054,7 +1054,7 @@ theorem uniform_hoelder_tail (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) (α : ℝ
+   have hαβ : α < β := by dsimp [β]; linarith
+   have hβ : 0 < β := hα0.trans_lt hαβ
+   have hβ1 : β < 1 / 4 := by dsimp [β]; linarith
+-  obtain ⟨M, r₀, hM, hr₀, hm⟩ := moment_box_le p hp3 hp5 β hβ hβ1
++  obtain ⟨M, r₀, hM, hr₀, hm⟩ := moment_box_le p hp3 β hβ hβ1
+   obtain ⟨D, hD, hd⟩ := tail_of_lintegral_rpow_le 2 M r₀ (by norm_num) hM hr₀
+   have hD0 : 0 < D := by linarith
+   refine ⟨160 * D, 1, by linarith, by norm_num, ?_⟩
+diff --git a/InfiniteVolume/Uniform/Linfty.lean b/InfiniteVolume/Uniform/Linfty.lean
+index 6b252d8..9bcec01 100644
+--- a/InfiniteVolume/Uniform/Linfty.lean
++++ b/InfiniteVolume/Uniform/Linfty.lean
+@@ -312,7 +312,7 @@ private theorem spaceTimeHolderNorm_le_grid_add (T R δ : ℝ) (J : Type*)
+     _ ≤ _ := add_le_add (le_iSup_of_le j le_rfl) (hdiff t ht j hj)
+ 
+ /-- Uniform local space-time supremum tail, from the time grid and Hölder control. -/
+-theorem uniform_linfty_tail (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) :
++theorem uniform_linfty_tail (p : ℝ) (hp3 : 3 ≤ p) :
+     ∃ C c : ℝ, 1 ≤ C ∧ 0 < c ∧ ∀ L : ℝ, 10 ≤ L →
+       ∀ Φ : C(ℝ, ℂ) → C(ℝ × ℝ, ℂ), IsGibbsFlow p L Φ →
+       ∀ T : ℝ, 1 ≤ T → ∀ R : ℝ, 10 ≤ R → ∀ lam : ℝ, 0 < lam →
+@@ -324,7 +324,7 @@ theorem uniform_linfty_tail (p : ℝ) (hp3 : 3 ≤ p) (hp5 : p ≤ 5) :
+   have hp : 1 < p := by linarith
+   obtain ⟨G, g, hG, hg, hgibbs⟩ := gibbs_tail_estimate p hp
+   obtain ⟨H, hHrate, hHbound, hHratePos, hHtail⟩ :=
+-    uniform_hoelder_tail p hp3 hp5 (1 / 5) (by norm_num) (by norm_num)
++    uniform_hoelder_tail p hp3 (1 / 5) (by norm_num) (by norm_num)
+   let q : ℝ := (p + 3) / 2
+   have hq : 0 < q := by dsimp [q]; positivity
+   have hexp : 1 / q = 2 / (p + 3) := by dsimp [q]; field_simp

@@ -1995,7 +1995,7 @@ problems:
   paper: Bourgain, PNAS 99 (2002)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED (claimed)
-  our_progress: No progress yet.
+  our_progress: 'partial (passed a hostile audit): for the defocusing nonlinear Schrödinger equation on the line with a nonlinearity of degree p (p = 3 cubic, p = 5 quintic) the periodic solutions with Gibbs data converge almost surely, with a rate, to a solution whose law at every time is the Gibbs measure, for all 1 < p ≤ 21/4; for 3 ≤ p ≤ 5 this is due to Bringmann and Staffilani (arXiv:2505.22478), and 5 < p ≤ 21/4 is new. The limit is unique in an explicit class and gives a measure preserving flow on a set of full measure. For every p > 1 the convergence is reduced to one estimate for a single periodic solution. Open: p > 21/4, in particular p = 7, and ergodic properties. AI-generated proof, not refereed, not checked by a human'
   slug: invariant-measures-line-infinite-volume
   pdf: problems/p165-invariant-measures-line-infinite-volume/problem.pdf
   solution: ''
