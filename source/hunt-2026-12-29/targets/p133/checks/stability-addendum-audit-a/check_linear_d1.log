@@ -1,0 +1,37 @@
+(A) ||AP0-P0A||/||A|| = 2.9166958827124385e-05  ||P_c|| = 2.2308773146950074
+   tau =    0.25  ||U P_c|| = 2.7014   ||U P_0||/<tau>^3 = 4.1471
+   tau =    0.50  ||U P_c|| = 3.0415   ||U P_0||/<tau>^3 = 5.7024
+   tau =    1.00  ||U P_c|| = 3.0748   ||U P_0||/<tau>^3 = 6.5060
+   tau =    2.00  ||U P_c|| = 2.0339   ||U P_0||/<tau>^3 = 5.6333
+   tau =    4.00  ||U P_c|| = 2.2504   ||U P_0||/<tau>^3 = 4.7730
+   tau =    8.00  ||U P_c|| = 1.9743   ||U P_0||/<tau>^3 = 4.4466
+   tau =   16.00  ||U P_c|| = 2.3243   ||U P_0||/<tau>^3 = 4.3547
+   tau =   32.00  ||U P_c|| = 2.3959   ||U P_0||/<tau>^3 = 4.3310
+   tau =   64.00  ||U P_c|| = 2.0952   ||U P_0||/<tau>^3 = 4.3250
+   tau =  128.00  ||U P_c|| = 2.5010   ||U P_0||/<tau>^3 = 4.3235
+part (B)
+(B) order of vanishing m = 10
+   tau  4-> 6: local V 1.482e-02 slope 6.90 | local zeta 1.310e-02 slope 4.46 | ||V-zeta|| 1.974e-02 slope 7.27 | ||V||=1.0001
+   tau  6-> 9: local V 2.240e-03 slope 5.30 | local zeta 1.740e-03 slope 5.66 | ||V-zeta|| 2.726e-03 slope 5.55 | ||V||=1.0000
+   tau  9->13: local V 1.744e-04 slope 7.59 | local zeta 1.725e-04 slope 6.87 | ||V-zeta|| 2.082e-04 slope 7.64 | ||V||=1.0000
+   tau 13->18: local V 3.175e-05 slope 5.58 | local zeta 1.570e-05 slope 7.85 | ||V-zeta|| 3.593e-05 slope 5.75 | ||V||=1.0000
+   tau 18->25: local V 4.597e-06 slope 6.16 | local zeta 1.109e-06 slope 8.45 | ||V-zeta|| 5.912e-06 slope 5.75 | ||V||=1.0000
+   tau 25->34: local V 6.791e-07 slope 6.43 | local zeta 1.383e-07 slope 7.00 | ||V-zeta|| 9.425e-07 slope 6.18 | ||V||=1.0000
+   tau 34->43: local V 1.452e-07 slope 6.74 | local zeta 3.607e-08 slope 5.87 | ||V-zeta|| 2.211e-07 slope 6.34 | ||V||=1.0000
+(B) order of vanishing m = 11
+   tau  4-> 6: local V 1.109e-02 slope 4.87 | local zeta 1.109e-02 slope 4.67 | ||V-zeta|| 7.437e-03 slope 7.61 | ||V||=1.0000
+   tau  6-> 9: local V 1.314e-03 slope 5.98 | local zeta 1.314e-03 slope 5.98 | ||V-zeta|| 3.701e-04 slope 8.41 | ||V||=1.0000
+   tau  9->13: local V 1.122e-04 slope 7.31 | local zeta 1.122e-04 slope 7.31 | ||V-zeta|| 5.185e-05 slope 5.84 | ||V||=1.0000
+   tau 13->18: local V 8.546e-06 slope 8.43 | local zeta 8.546e-06 slope 8.43 | ||V-zeta|| 5.881e-06 slope 7.13 | ||V||=1.0000
+   tau 18->25: local V 4.781e-07 slope 9.19 | local zeta 4.781e-07 slope 9.19 | ||V-zeta|| 5.539e-07 slope 7.53 | ||V||=1.0000
+   tau 25->34: local V 2.961e-08 slope 9.36 | local zeta 2.956e-08 slope 9.36 | ||V-zeta|| 7.481e-08 slope 6.74 | ||V||=1.0000
+   tau 34->43: local V 6.631e-09 slope 6.54 | local zeta 4.390e-09 slope 8.33 | ||V-zeta|| 1.676e-08 slope 6.54 | ||V||=1.0000
+(B) order of vanishing m = 4
+   tau  4-> 6: local V 2.388e-01 slope 2.29 | local zeta 6.851e-02 slope 3.24 | ||V-zeta|| 2.668e-01 slope 2.44 | ||V||=1.0527
+   tau  6-> 9: local V 1.074e-01 slope 2.24 | local zeta 2.163e-02 slope 3.23 | ||V-zeta|| 1.246e-01 slope 2.13 | ||V||=1.0106
+   tau  9->13: local V 2.746e-02 slope 4.05 | local zeta 7.720e-03 slope 3.06 | ||V-zeta|| 3.582e-02 slope 3.70 | ||V||=1.0007
+   tau 13->18: local V 1.341e-02 slope 2.35 | local zeta 3.171e-03 slope 2.91 | ||V-zeta|| 1.561e-02 slope 2.72 | ||V||=1.0002
+   tau 18->25: local V 4.125e-03 slope 3.76 | local zeta 1.316e-03 slope 2.80 | ||V-zeta|| 6.783e-03 slope 2.66 | ||V||=1.0000
+   tau 25->34: local V 1.584e-03 slope 3.22 | local zeta 5.860e-04 slope 2.72 | ||V-zeta|| 2.959e-03 slope 2.79 | ||V||=1.0000
+   tau 34->43: local V 8.021e-04 slope 2.97 | local zeta 3.181e-04 slope 2.67 | ||V-zeta|| 1.601e-03 slope 2.68 | ||V||=1.0000
+exit 0

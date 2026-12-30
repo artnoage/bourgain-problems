@@ -1,0 +1,57 @@
+--- d = 1
+ok   composition: phase
+ok   composition: argument
+ok   associativity
+ok   inverse
+ok   (19): phase
+ok   (19): argument
+ok   (19): amplitude mu(t)=mu/g
+ok   (19): t'
+ok   t'(T)=0
+ok   -t' = (mu^2-4b)(T-t)/g
+ok   dt'/dt = (mu/g)^2
+ok   x(T)=x0
+ok   lambda=(T-t)/nu
+ok   velocity
+ok   (24) mu
+ok   (24) 4beta
+ok   (24) a
+ok   (24) w
+ok   S(t1)=G_q S(-1): phase
+ok   S(t1)=G_q S(-1): argument
+ok   T(p^)=T-h
+ok   x0(p^)=x0
+ok   nu(p^)=nu
+ok   v(p^)=v
+ok   p^ at h=0 is p
+ok   (p^)^ = p^ for h1+h2 (20 random rational points)
+ok   (26): t'(T)=0
+--- d = 2
+ok   composition: phase
+ok   composition: argument
+ok   associativity
+ok   inverse
+ok   (19): phase
+ok   (19): argument
+ok   (19): amplitude mu(t)=mu/g
+ok   (19): t'
+ok   t'(T)=0
+ok   -t' = (mu^2-4b)(T-t)/g
+ok   dt'/dt = (mu/g)^2
+ok   x(T)=x0
+ok   lambda=(T-t)/nu
+ok   velocity
+ok   (24) mu
+ok   (24) 4beta
+ok   (24) a
+ok   (24) w
+ok   S(t1)=G_q S(-1): phase
+ok   S(t1)=G_q S(-1): argument
+ok   T(p^)=T-h
+ok   x0(p^)=x0
+ok   nu(p^)=nu
+ok   v(p^)=v
+ok   p^ at h=0 is p
+ok   (p^)^ = p^ for h1+h2 (20 random rational points)
+ok   (26): t'(T)=0
+all symbolic checks passed

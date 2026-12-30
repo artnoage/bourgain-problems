@@ -1,0 +1,25 @@
+d= 1 coef u: 0  coef grad u: [0]  tp_t-mu(t)^2: 0
+   p(t1)=p: [0, 0, 0, 0, 0]
+   tp(T)=0: 0  |tp|: 0  lambda: 0
+   x0=x(T): [0]  g(T)-mu^2/(mu^2-4 be L): 0
+   (gamma_i(t)): [theta_1, -4*beta_1*(t - t1) + mu_1, A1 + 2*W1*(t - t1), W1, beta_1]  sigma: -2*(t - t1)*(2*beta_1*t - 2*beta_1*t1 - mu_1)
+d= 2 coef u: 0  coef grad u: [0, 0]  tp_t-mu(t)^2: 0
+   p(t1)=p: [0, 0, 0, 0, 0, 0, 0]
+   tp(T)=0: 0  |tp|: 0  lambda: 0
+   x0=x(T): [0, 0]  g(T)-mu^2/(mu^2-4 be L): 0
+   (gamma_i(t)): [theta_1, -4*beta_1*(t - t1) + mu_1, A1 + 2*W1*(t - t1), A2 + 2*W2*(t - t1), W1, W2, beta_1]  sigma: -2*(t - t1)*(2*beta_1*t - 2*beta_1*t1 - mu_1)
+d= 1 i 0
+d= 1 d/2+x.grad 0
+d= 1 -d_0 0
+d= 1 i x_0 0
+d= 1 i|x|^2 0
+d= 2 i 0
+d= 2 d/2+x.grad 0
+d= 2 -d_0 0
+d= 2 i x_0 0
+d= 2 -d_1 0
+d= 2 i x_1 0
+d= 2 i|x|^2 0
+q(t): modulus arg 0  amplitude 0  phase 0
+exponents ok for even M in [8,40] (linear inequalities, so for all M>=8)
+M=8,d=2: slack k1-kap-1/2 = 0  k1+M/2-(M+1) = 0  k1+kap-(M+3/2) = 0
