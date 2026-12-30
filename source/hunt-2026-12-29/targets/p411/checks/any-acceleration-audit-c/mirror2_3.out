@@ -1,0 +1,6 @@
+K=31 q=23 L=0.69 pL=4 pR=4 sig=(0,-2) dn=(0,-2) -log|E|/2L=24.61 small eigenvalues=(1,1): chain ok ; |sum|<=p1L+p1R holds from depth d=23
+K=26 q=16 L=0.12 pL=7 pR=6 sig=(3,-4) dn=(3,-4) -log|E|/2L=6.231 small eigenvalues=(5,4): chain ok ; |sum|<=p1L+p1R holds from depth d=16
+K=28 q=19 L=0.562 pL=4 pR=4 sig=(0,0) dn=(0,0) -log|E|/2L=19.75 small eigenvalues=(2,2): chain ok ; |sum|<=p1L+p1R holds from depth d=19
+K=26 q=18 L=0.709 pL=1 pR=1 sig=(-1,1) dn=(-1,1) -log|E|/2L=19.1 small eigenvalues=(0,0): chain ok ; |sum|<=p1L+p1R holds from depth d=18
+K=30 q=20 L=0.4 pL=0 pR=0 sig=(0,0) dn=(0,0) -log|E|/2L=180.4 small eigenvalues=(0,0): chain ok ; |sum|<=p1L+p1R holds from depth d=20
+K=34 q=27 L=0.811 pL=5 pR=6 sig=(-1,2) dn=(-1,2) -log|E|/2L=23.69 small eigenvalues=(1,2): chain ok ; |sum|<=p1L+p1R holds from depth d=27

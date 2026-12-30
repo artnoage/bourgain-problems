@@ -1,0 +1,10 @@
+AMO lam=2.5  cases 3000: max deficit/(1+log+ 1/d) = 1.04;  max(log 1/d - deficit) = 25.42  (log-size quantities, M=60)
+4cos1+5cos2  cases 3000: max deficit/(1+log+ 1/d) = 1.56;  max(log 1/d - deficit) = 15.75  (log-size quantities, M=60)
+6cos2        cases 3000: max deficit/(1+log+ 1/d) = 1.50;  max(log 1/d - deficit) = 23.11  (log-size quantities, M=60)
+AMO lam=2.5  sup |N_Lambda - |Lambda|N| : [(50, 1.5), (100, 2.0), (200, 2.0), (400, 2.0)]
+4cos1+5cos2  sup |N_Lambda - |Lambda|N| : [(50, 2.0), (100, 3.0), (200, 3.0), (400, 3.0)]
+6cos2        sup |N_Lambda - |Lambda|N| : [(50, 2.0), (100, 3.0), (200, 2.0), (400, 3.0)]
+AMO lam=2.5  max |X|/(2|F|nu(S)) = 0.351  (Lemma: <= 1)
+4cos1+5cos2  max |X|/(2|F|nu(S)) = 0.433  (Lemma: <= 1)
+6cos2        max |X|/(2|F|nu(S)) = 0.400  (Lemma: <= 1)
+done

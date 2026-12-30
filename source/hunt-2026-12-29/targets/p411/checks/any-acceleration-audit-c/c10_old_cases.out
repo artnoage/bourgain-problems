@@ -1,0 +1,12 @@
+acc2 quadratic side R radius 0.03 nodes 12000: p=7 p1=2 signature -1 change of count 1 DIFFERENT | smallest nonzero eigenvalue 1.57e-16, next 3.17e-19 | log(min/max) of |Q| on the circle -16.71, gap at the ends 2.1e-04
+acc2 quadratic side L radius 0.03 nodes 12000: p=8 p1=2 signature 0 change of count 0 AGREE | smallest nonzero eigenvalue 6.9e-19, next 8.76e-113 | log(min/max) of |Q| on the circle -16.96, gap at the ends 9.1e-03
+acc2 quadratic side R radius 0.0324 nodes 3000: p=8 p1=2 signature 0 change of count 0 AGREE | smallest nonzero eigenvalue 2.15e-19, next 1.34e-68 | log(min/max) of |Q| on the circle -12.92, gap at the ends 5.0e-02
+acc2 quadratic side L radius 0.0324 nodes 3000: p=10 p1=2 signature 2 change of count 2 AGREE | smallest nonzero eigenvalue 1.87e-19, next 5.15e-112 | log(min/max) of |Q| on the circle -15.29, gap at the ends 1.7e-02
+3 harmonics linear side R radius 0.04 nodes 12000: p=5 p1=1 signature -3 change of count -3 AGREE | smallest nonzero eigenvalue 1.3e-13, next 4.34e-53 | log(min/max) of |Q| on the circle -11.12, gap at the ends 3.9e-03
+3 harmonics linear side L radius 0.04 nodes 12000: p=4 p1=1 signature -2 change of count -2 AGREE | smallest nonzero eigenvalue 2.67e-15, next 1.59e-113 | log(min/max) of |Q| on the circle -10.65, gap at the ends 1.1e-02
+3 harmonics linear side R radius 0.0432 nodes 3000: p=6 p1=1 signature -2 change of count -2 AGREE | smallest nonzero eigenvalue 9.3e-14, next 3.06e-112 | log(min/max) of |Q| on the circle -12.0, gap at the ends 2.9e-02
+3 harmonics linear side L radius 0.0432 nodes 3000: p=5 p1=1 signature -3 change of count -3 AGREE | smallest nonzero eigenvalue 1.4e-15, next 2.64e-113 | log(min/max) of |Q| on the circle -10.53, gap at the ends 2.7e-02
+
+real	5m32.326s
+user	5m32.856s
+sys	0m0.140s

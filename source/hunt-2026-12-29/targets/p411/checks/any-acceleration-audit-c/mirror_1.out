@@ -1,0 +1,7 @@
+K=27 q=21 pL=6 pR=7 p1L=0 p1R=0 dnL=0 dnR=-1 sum=-1 LARGER
+K=33 q=27 pL=3 pR=4 p1L=1 p1R=2 dnL=1 dnR=0 sum=1 ok
+K=24 q=14 pL=0 pR=0 p1L=0 p1R=0 dnL=0 dnR=0 sum=0 ok
+K=24 q=15 pL=6 pR=5 p1L=1 p1R=1 dnL=0 dnR=-3 sum=-3 LARGER
+K=32 q=23 pL=5 pR=6 p1L=1 p1R=2 dnL=1 dnR=-2 sum=-1 ok
+K=24 q=15 pL=0 pR=0 p1L=0 p1R=0 dnL=0 dnR=0 sum=0 ok
+cases with |sum|>p1L+p1R: 2

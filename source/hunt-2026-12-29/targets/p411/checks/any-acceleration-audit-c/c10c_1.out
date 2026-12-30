@@ -1,0 +1,17 @@
+== acc2b seed 1/1 K=26 q=13 L=0.7162 rp=0.04036
+  L p=4 p1=2 h=12.47 sig=0 dcount=0 OK conv=True qerr=2.8e-52 smallest=3.15e-12 next=5.48e-89 C20>=-0.452
+  R p=5 p1=3 h=13.12 sig=3 dcount=3 OK conv=True qerr=5.7e-93 smallest=9.08e-20 next=2.07e-113 C20>=-0.102
+True
+== acc3 seed 1/2 K=18 q=12 L=0.7396 rp=0.04171
+  L p=6 p1=2 h=25.36 sig=0 dcount=0 OK conv=True qerr=6.9e-98 smallest=3.4e-18 next=4.99e-114 C20>=0.129
+  R p=11 p1=3 h=24.61 sig=-3 dcount=-3 OK conv=True qerr=1.9e-71 smallest=7.04e-15 next=3.34e-111 C20>=0.361
+True
+== acc2b seed 1/5 K=26 q=21 L=0.5755 rp=0.04267
+  L p=10 p1=2 h=25.15 sig=-2 dcount=-2 OK conv=True qerr=2.1e-81 smallest=1.18e-17 next=6.18e-112 C20>=0.286
+  R p=6 p1=1 h=25.19 sig=0 dcount=0 OK conv=True qerr=2.7e-33 smallest=1.3e-15 next=4.78e-56 C20>=0.294
+True
+== acc2 seed 1/6 K=29 q=22 L=0.6345 rp=0.02584
+  L p=6 p1=0 h=18.31 sig=0 dcount=0 OK conv=True qerr=3.0e-113 smallest=2.44e-13 next=5.02e-113 C20>=0.0269
+  R p=6 p1=2 h=18.26 sig=0 dcount=0 OK conv=True qerr=1.3e-57 smallest=4.24e-18 next=1.16e-111 C20>=0.328
+True
+done

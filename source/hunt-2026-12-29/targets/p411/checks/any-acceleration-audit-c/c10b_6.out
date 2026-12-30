@@ -1,0 +1,26 @@
+== acc2 seed 6/0 K=27 q=20 L=0.606 rp=0.03384
+  L p=7 p1=2 h=22.94 sig=-1 dcount=-1 OK conv=True qerr=1.6e-44 smallest=2.11e-19 next=5.44e-79 C20>=0.393
+  R p=7 p1=1 h=23.15 sig=-1 dcount=-1 OK conv=True qerr=2.3e-33 smallest=8.61e-17 next=2.74e-70 C20>=0.492
+== acc2 seed 6/1 K=28 q=23 L=0.9311 rp=0.03159
+  L p=0 p1=1 h=11.62 sig=0 dcount=0 OK conv=True qerr=3.1e-45 smallest=1.0 next=1.39e-66 C20>=-
+  R p=1 p1=0 h=11.22 sig=-1 dcount=-1 OK conv=True qerr=9.2e-42 smallest=1.45 next=1.85e-75 C20>=-3.93
+== acc2b seed 6/2 K=28 q=19 L=0.7755 rp=0.04917
+  L p=6 p1=2 h=18.19 sig=2 dcount=2 OK conv=True qerr=6.4e-28 smallest=2.49e-21 next=1.4e-111 C20>=-0.33
+  R p=5 p1=1 h=18.46 sig=1 dcount=1 OK conv=False qerr=5.8e-26 smallest=1.96e-24 next=1.88e-71 C20>=0.093
+== acc2 seed 6/3 K=19 q=9 L=0.6913 rp=0.02634
+  L p=2 p1=0 h=6.632 sig=0 dcount=0 OK conv=True qerr=2.0e-24 smallest=0.000154 next=8.4e-112 C20>=-0.657
+  R p=1 p1=0 h=6.185 sig=-1 dcount=-1 OK conv=True qerr=5.0e-51 smallest=1.91 next=1.77e-89 C20>=-2.23
+== acc2b seed 6/4 K=21 q=12 L=0.5595 rp=0.02072
+  L p=5 p1=0 h=7.813 sig=-1 dcount=-1 OK conv=True qerr=9.2e-44 smallest=1.77e-6 next=2.28e-112 C20>=-0.0952
+  R p=4 p1=2 h=8.243 sig=0 dcount=0 OK conv=True qerr=3.3e-53 smallest=5.99e-13 next=2.98e-113 C20>=0.15
+== amo seed 6/5 K=27 q=19 L=0.3832 rp=0.03065
+  L p=5 p1=1 h=9.168 sig=-1 dcount=-1 OK conv=True qerr=5.3e-25 smallest=2.48e-10 next=5.41e-111 C20>=-0.392
+  R p=2 p1=0 h=10.81 sig=-2 dcount=-2 OK conv=True qerr=9.3e-101 smallest=5.21e-9 next=2.39e-112 C20>=0.382
+== amo seed 6/6 K=25 q=16 L=0.8483 rp=0.03902
+  L p=0 p1=0 h=6.008 sig=0 dcount=0 OK conv=True qerr=2.2e-57 smallest=1.0 next=3.82e-98 C20>=-
+  R p=0 p1=0 h=5.801 sig=0 dcount=0 OK conv=True qerr=5.5e-75 smallest=1.0 next=2.43e-111 C20>=-
+== acc2 seed 6/7 K=21 q=14 L=0.5793 rp=0.02011
+  L p=4 p1=3 h=9.067 sig=0 dcount=0 OK conv=True qerr=2.8e-53 smallest=7.3e-12 next=3.95e-101 C20>=-1.91
+  R p=4 p1=3 h=9.233 sig=0 dcount=0 OK conv=True qerr=4.1e-99 smallest=3.8e-11 next=8.09e-112 C20>=0.394
+ALL CONVERGED CASES AGREE: True
+done

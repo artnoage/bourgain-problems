@@ -1,0 +1,8 @@
+== acc2 quadratic (old mismatch) K=32 q=24 L=0.5298 rp=0.04219
+  L p=12 p1=4 h=33.77 sig=0 dcount=0 OK conv=True qerr=7.9e-40 smallest=1.04e-22 next=1.65e-68 C20>=0.333
+  R p=10 p1=4 h=34.44 sig=0 dcount=0 OK conv=True qerr=1.5e-29 smallest=2.29e-22 next=3.76e-59 C20>=0.215
+== 3 harmonics linear (old mismatch) K=30 q=22 L=0.424 rp=0.0575
+  L p=6 p1=1 h=31.08 sig=-4 dcount=-4 OK conv=False qerr=2.1e-8 smallest=5.35e-17 next=2.29e-36 C20>=0.101
+  R p=8 p1=2 h=31.11 sig=-4 dcount=-4 OK conv=True qerr=2.2e-45 smallest=2.89e-16 next=3.14e-85 C20>=0.117
+ALL CONVERGED CASES AGREE: True
+done

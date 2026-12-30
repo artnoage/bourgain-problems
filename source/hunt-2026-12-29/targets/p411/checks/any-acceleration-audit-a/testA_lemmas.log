@@ -1,0 +1,8 @@
+Lemma 3.3: number of disjoint intervals with loss >= T
+AMO lam=2.5 2J= 2 counts {T:{number:frequency}} {8: {1: 23, 0: 1, 2: 12}, 12: {1: 22, 0: 3, 2: 11}, 16: {1: 28, 0: 5, 2: 3}}
+2cos-type 4cos2+5cos4 2J= 4 counts {T:{number:frequency}} {8: {1: 19, 2: 15, 0: 2}, 12: {1: 20, 2: 14, 0: 2}, 16: {1: 20, 2: 14, 0: 2}}
+6cos4pi x (accel 2) 2J= 4 counts {T:{number:frequency}} {8: {1: 18, 0: 3, 2: 15}, 12: {1: 18, 0: 4, 2: 14}, 16: {1: 23, 0: 4, 2: 9}}
+
+real	0m55.919s
+user	0m50.532s
+sys	0m0.070s

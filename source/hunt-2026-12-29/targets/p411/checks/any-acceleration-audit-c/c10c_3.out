@@ -1,0 +1,13 @@
+== acc3 seed 3/2 K=30 q=21 L=0.5046 rp=0.03232
+  L p=12 p1=3 h=36.15 sig=0 dcount=0 OK conv=True qerr=2.5e-45 smallest=6.26e-25 next=3.3e-111 C20>=0.472
+  R p=11 p1=3 h=36.8 sig=1 dcount=1 OK conv=True qerr=5.0e-113 smallest=2.64e-23 next=7.21e-113 C20>=0.343
+True
+== acc3 seed 3/3 K=24 q=17 L=0.6128 rp=0.05838
+  L p=15 p1=3 h=51.79 sig=-3 dcount=-3 OK conv=True qerr=2.0e-112 smallest=1.45e-26 next=4.92e-112 C20>=0.41
+  R p=15 p1=4 h=51.84 sig=1 dcount=1 OK conv=True qerr=8.7e-86 smallest=1.89e-26 next=9.85e-113 C20>=0.384
+True
+== acc3 seed 3/5 K=30 q=21 L=0.8192 rp=0.05795
+  L p=18 p1=4 h=54.38 sig=0 dcount=0 OK conv=True qerr=3.3e-72 smallest=7.62e-30 next=1.01e-112 C20>=0.269
+  R p=23 p1=5 h=53.76 sig=1 dcount=1 OK conv=False qerr=8.1e-34 smallest=1.1e-31 next=5.91e-112 C20>=0.275
+True
+done

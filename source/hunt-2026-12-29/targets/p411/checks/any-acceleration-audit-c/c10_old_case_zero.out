@@ -1,0 +1,5 @@
+real zeros, tau=(t-c)/r: ['-1.00039431479', '-0.624472268094', '-0.325964837215', '-0.132985784749', '-0.0527995921555', '0.603685711351', '0.638191498438', '0.778972850126', '1.12079807101']
+change of the count at each zero: [-1, 1, -1, 1, -1, 1, 1, -1, 1]
+real zeros inside: 7  sum of changes inside: 1  n(c+r)-n(c-r) = 1
+double precision counts (as in c10_test.py): (12, np.float64(0.16331287694706154)) (11, np.float64(0.00021362502319310916))
+form from the residues at the zeros inside: eigenvalues ['-0.00308', '2.42e-5', '5.34e-8', '-2.46e-9', '-3.74e-12', '5.32e-16', '5.25e-19', '2.41e-64', '3.39e-65']  signature of the first 7: 1

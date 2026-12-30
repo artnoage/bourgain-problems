@@ -1,0 +1,6 @@
+K=24 q=17 L=0.537 pL=1 pR=0 sig=(1,0) dn=(1,0) -log|E|/2L=20.84 small eigenvalues=(0,0): chain VIOLATED ; |sum|<=p1L+p1R holds from depth d=17
+K=28 q=20 L=0.603 pL=3 pR=2 sig=(1,0) dn=(1,0) -log|E|/2L=21.85 small eigenvalues=(2,1): chain ok ; |sum|<=p1L+p1R holds from depth d=20
+K=34 q=25 L=0.639 pL=5 pR=6 sig=(-1,0) dn=(-1,0) -log|E|/2L=26.64 small eigenvalues=(2,3): chain ok ; |sum|<=p1L+p1R holds from depth d=25
+K=28 q=18 L=0.615 pL=4 pR=4 sig=(0,0) dn=(0,0) -log|E|/2L=18.7 small eigenvalues=(2,2): chain ok ; |sum|<=p1L+p1R holds from depth d=18
+K=28 q=22 L=0.422 pL=3 pR=3 sig=(1,-1) dn=(1,-1) -log|E|/2L=23.71 small eigenvalues=(1,1): chain ok ; |sum|<=p1L+p1R holds from depth d=22
+K=25 q=16 L=0.942 pL=4 pR=4 sig=(0,0) dn=(0,0) -log|E|/2L=16.24 small eigenvalues=(1,1): chain ok ; |sum|<=p1L+p1R holds from depth d=16

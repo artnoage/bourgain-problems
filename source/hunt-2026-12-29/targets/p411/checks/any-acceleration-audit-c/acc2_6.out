@@ -1,0 +1,10 @@
+== acc=1.999 e0=-3.8945 job 6/0 K=18 q=11 L=0.5391 rp=0.03332
+  L p=3 p1=1 h=15.21 sig=3 dcount=3 OK conv=True qerr=3.3e-112 smallest=2.0e-11 next=2.69e-112 C20>=0.309
+  R p=5 p1=1 h=15.68 sig=3 dcount=3 OK conv=True qerr=5.5e-113 smallest=4.58e-12 next=2.59e-114 C20>=0.616
+== acc=1.998 e0=3.2431 job 6/1 K=28 q=23 L=0.3139 rp=0.04955
+  L p=8 p1=1 h=35.65 sig=-4 dcount=-4 OK conv=False qerr=8.3e-19 smallest=3.05e-17 next=1.23e-112 C20>=0.519
+  R p=8 p1=2 h=34.69 sig=-4 dcount=-4 OK conv=True qerr=2.0e-21 smallest=2.47e-17 next=5.84e-26 C20>=0.137
+== acc=1.998 e0=-2.1986 job 6/2 K=20 q=12 L=0.5349 rp=0.02266
+  L p=4 p1=1 h=11.07 sig=0 dcount=0 OK conv=True qerr=1.4e-112 smallest=1.48e-8 next=1.4e-112 C20>=-0.178
+  R p=4 p1=2 h=11.2 sig=0 dcount=0 OK conv=True qerr=1.3e-112 smallest=2.19e-13 next=1.67e-112 C20>=-0.128
+ALL CONVERGED CASES AGREE: True

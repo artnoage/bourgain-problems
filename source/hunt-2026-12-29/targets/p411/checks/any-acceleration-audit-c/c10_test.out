@@ -1,0 +1,23 @@
+== AMO linear  K=36 q=26 L4=0.47038  err(10.5)=9.69e-110 err(10.6)=1.6e-95
+  L: p=4 p1=2 h=13.61 sig=2 dcount=2 OK (min gap at ends 3.5e-02) logs of |eig|: ['-5.515', '-21.4', '-36.11', '-36.85'] | rank drop: ['-141.5', '-257.1'] | C20 needed: -0.2597
+  R: p=4 p1=1 h=14.24 sig=2 dcount=2 OK (min gap at ends 3.0e-02) logs of |eig|: ['-3.081', '-3.909', '-18.9', '-31.09'] | rank drop: ['-116.7', '-118.3'] | C20 needed: -0.4237
+== AMO quadratic  K=36 q=26 L4=0.47041  err(10.5)=6.0e-109 err(10.6)=2.43e-93
+  L: p=7 p1=1 h=22.42 sig=-1 dcount=-1 OK (min gap at ends 3.6e-02) logs of |eig|: ['1.799', '-6.099', '-11.19', '-13.08', '-21.91', '-34.24', '-39.89'] | rank drop: ['-157.5', '-163.2'] | C20 needed: 0.415
+  R: p=7 p1=1 h=22.77 sig=1 dcount=1 OK (min gap at ends 3.2e-02) logs of |eig|: ['-3.135', '-9.145', '-11.39', '-17.14', '-19.55', '-30.6', '-37.44'] | rank drop: ['-88.98', '-257.8'] | C20 needed: 0.2489
+== acc2 linear  K=32 q=24 L4=0.57719  err(10.5)=2.95e-109 err(10.6)=1.2e-91
+  L: p=8 p1=2 h=22.42 sig=0 dcount=0 OK (min gap at ends 3.4e-02) logs of |eig|: ['-1.937', '-2.805', '-7.615', '-8.403', '-34.74', '-36.86', '-38.44', '-43.83'] | rank drop: ['-79.34', '-103.7'] | C20 needed: 0.3827
+  R: p=9 p1=4 h=22.28 sig=1 dcount=1 OK (min gap at ends 3.5e-03) logs of |eig|: ['-5.03', '-6.394', '-11.87', '-14.61', '-21.84', '-40.36', '-40.93', '-47.69', '-49.23'] | rank drop: ['-256.6', '-257.1'] | C20 needed: -0.2893
+== acc2 constant energy  K=32 q=24 L4=0.57885  err(10.5)=5.09e-110 err(10.6)=1.18e-91
+  L: p=7 p1=1 h=22.93 sig=-1 dcount=-1 OK (min gap at ends 6.9e-02) logs of |eig|: ['0.132', '-3.475', '-14.72', '-22.68', '-30.93', '-33.2', '-38.73'] | rank drop: ['-93.69', '-229.4'] | C20 needed: 0.2107
+  R: p=6 p1=1 h=23.11 sig=0 dcount=0 OK (min gap at ends 1.4e-01) logs of |eig|: ['0.4637', '-12.46', '-19.96', '-20.56', '-28.19', '-41.29'] | rank drop: ['-182.2', '-209.1'] | C20 needed: -0.00737
+== acc2 quadratic  K=32 q=24 L4=0.52982  err(10.5)=2.69e-109 err(10.6)=6.85e-92
+  L: p=8 p1=2 h=23.97 sig=0 dcount=0 OK (min gap at ends 9.1e-03) logs of |eig|: ['-3.788', '-10.48', '-14.07', '-16.97', '-26.1', '-32.35', '-40.09', '-40.62'] | rank drop: ['-42.6', '-97.89'] | C20 needed: 0.2666
+  R: p=7 p1=2 h=24.68 sig=-1 dcount=1 *** MISMATCH *** (min gap at ends 2.1e-04) logs of |eig|: ['-5.781', '-10.63', '-16.75', '-19.82', '-26.31', '-31.78', '-36.5'] | rank drop: ['-42.6', '-181.5'] | C20 needed: 0.01414
+== 3 harmonics cubic  K=30 q=22 L4=0.45163  err(10.5)=1.82e-108 err(10.6)=3.98e-98
+  L: p=3 p1=2 h=7.268 sig=1 dcount=1 OK (min gap at ends 6.6e-02) logs of |eig|: ['-15.55', '-30.04', '-30.2'] | rank drop: ['-255.6', '-256.1'] | C20 needed: -0.6566
+  R: p=2 p1=2 h=9.013 sig=0 dcount=0 OK (min gap at ends 7.0e-03) logs of |eig|: ['-12.74', '-22.22'] | rank drop: ['-70.92', '-88.49'] | C20 needed: none
+== 3 harmonics linear  K=30 q=22 L4=0.42399  err(10.5)=1.11e-109 err(10.6)=5.24e-98
+  L: p=4 p1=1 h=17.76 sig=-2 dcount=-2 OK (min gap at ends 1.1e-02) logs of |eig|: ['-9.04', '-11.77', '-18.53', '-33.56'] | rank drop: ['-45.72', '-258.7'] | C20 needed: -0.03083
+  R: p=5 p1=1 h=17.96 sig=-1 dcount=-3 *** MISMATCH *** (min gap at ends 3.9e-03) logs of |eig|: ['-1.053', '-14.37', '-16.21', '-17.1', '-19.03'] | rank drop: ['-30.1', '-220.9'] | C20 needed: -0.1104
+ALL SIGNATURES AGREE: False
+done

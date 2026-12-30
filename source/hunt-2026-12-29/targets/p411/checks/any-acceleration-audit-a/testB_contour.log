@@ -1,0 +1,11 @@
+generic M 20 {'dmin': 0.763, 'nSA': 4, 'nSB': 3, 'res': 0.032, 'normg': 0.345, 'length': 7.07, 'maxu': 2.62, 'sep': 0.0409} e^{-gam M/4}=0.0041
+generic M 30 {'dmin': 0.763, 'nSA': 5, 'nSB': 4, 'res': 0.0173, 'normg': 0.345, 'length': 8.67, 'maxu': 2.86, 'sep': 0.0169} e^{-gam M/4}=0.00026
+generic M 40 {'dmin': 0.0673, 'nSA': 7, 'nSB': 8, 'res': 0.00295, 'normg': 0.346, 'length': 10.3, 'maxu': 2.27, 'sep': 0.0111} e^{-gam M/4}=1.7e-05
+generic M 60 {'dmin': 0.0361, 'nSA': 10, 'nSB': 11, 'res': 0.000922, 'normg': 0.346, 'length': 7.86, 'maxu': 75.0, 'sep': 0.0135} e^{-gam M/4}=7e-08
+near relation y=x+1/2+1e-7, E=0: M 20 {'dmin': 1.22e-07, 'nSA': 4, 'nSB': 4, 'res': 0.0458, 'normg': 459000.0, 'length': 2.17e-05, 'maxu': 1580000.0, 'sep': 0.5}
+near relation y=x+1/2+1e-7, E=0: M 30 {'dmin': 1.22e-07, 'nSA': 5, 'nSB': 5, 'res': 0.0142, 'normg': 459000.0, 'length': 2.92e-05, 'maxu': 1580000.0, 'sep': 0.5}
+near relation y=x+1/2+1e-7, E=0: M 40 {'dmin': 1.22e-07, 'nSA': 7, 'nSB': 7, 'res': 0.00289, 'normg': 459000.0, 'length': 3.99e-05, 'maxu': 1580000.0, 'sep': 0.5}
+
+real	0m0.957s
+user	0m0.829s
+sys	0m0.034s
