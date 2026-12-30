@@ -1,0 +1,4 @@
+W=2 N=1000: max|x_j-j|=6 ; 1500 random supports: injectivity failures 0, max |E_k(i)-lambda_i|=1.1e-03
+W=4 N=1000: max|x_j-j|=3 ; 1500 random supports: injectivity failures 0, max |E_k(i)-lambda_i|=5.3e-04
+W=8 N=1000: max|x_j-j|=2 ; 1500 random supports: injectivity failures 0, max |E_k(i)-lambda_i|=2.3e-08
+second derivative of eigenvalues: max |numerical-formula| = 3.6e-07 (size 5.6e-01)

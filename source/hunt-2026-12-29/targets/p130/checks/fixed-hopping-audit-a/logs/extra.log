@@ -1,0 +1,16 @@
+--- constant potential V=0.7 on the box: gradient of E_a+E_b-E_{n+1-a}-E_{n+1-b} vanishes exactly (phi_{n+1-k}(x)=+-(-1)^x phi_k(x))
+ n=50: min over quadruples of max|gradient| = 2.2e-16, gap=1.1e-02, value of f=-0.192, quadruple [13, 35, 14, 36]
+ n=101: min over quadruples of max|gradient| = 1.6e-16, gap=2.8e-03, value of f=-0.084, quadruple [23, 76, 24, 77]
+ n=200: min over quadruples of max|gradient| = 1.1e-16, gap=7.3e-04, value of f=-0.062, quadruple [92, 106, 93, 107]
+ perturbation of size 1e-03: min G in [5.3e-05,1.2e-04]
+ perturbation of size 1e-02: min G in [5.0e-04,1.1e-03]
+ perturbation of size 1e-01: min G in [5.7e-03,1.3e-02]
+--- exact classification (S^0=C^0=0 on a long interval), equations for the energies
+ alternating: gamma**2*(-E + r1)*(-E + r2)*(E**2 - E*r1 - E*r2 + r1*r2 - 4)
+ constant V=r1: gamma**2*(-E + r2)**2*(-E + r1 - 2)*(-E + r1 + 2)
+ gamma=0: b**2*(-E + r1 - 2)*(-E + r1 + 2)/4
+--- explicit constants of Lemma 4 (upper bounds), from the certificate of (3.9)
+ W=0.1: A=3.6e+03  C5=1.8e+06  C4=9.0e+04  log10 c=-449  log10 c3=-454
+ W=1: A=2.4e+04  C5=1.5e+06  C4=9.4e+05  log10 c=-529  log10 c3=-535
+ W=4: A=6.0e+05  C5=1.7e+07  C4=9.9e+07  log10 c=-719  log10 c3=-728
+ W=20: A=1.5e+08  C5=2.8e+09  C4=3.0e+11  log10 c=-1148  log10 c3=-1160

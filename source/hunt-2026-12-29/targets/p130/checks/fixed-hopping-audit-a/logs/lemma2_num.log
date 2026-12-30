@@ -1,0 +1,9 @@
+W=2: E sum|phi_j(x)phi_j(x+d)|, d=[1, 5, 10, 20, 40, 80]: ['7.9e-01', '6.1e-01', '4.8e-01', '3.2e-01', '1.7e-01', '5.6e-02'] ; right side of (2.3) (discretised T_1): ['3.0e+00', '2.8e+00', '2.5e+00', '2.1e+00', '1.4e+00', '6.4e-01']
+W=4: E sum|phi_j(x)phi_j(x+d)|, d=[1, 5, 10, 20, 40, 80]: ['7.5e-01', '4.0e-01', '2.1e-01', '6.5e-02', '1.0e-02', '2.0e-04'] ; right side of (2.3) (discretised T_1): ['2.0e+00', '1.5e+00', '1.0e+00', '4.6e-01', '9.5e-02', '4.1e-03']
+W=8: E sum|phi_j(x)phi_j(x+d)|, d=[1, 5, 10, 20, 40, 80]: ['6.4e-01', '1.5e-01', '3.0e-02', '1.4e-03', '1.7e-06', '1.6e-12'] ; right side of (2.3) (discretised T_1): ['1.5e+00', '6.1e-01', '1.5e-01', '1.0e-02', '4.2e-05', '7.6e-10']
+W=2 N=300 gamma=0.02: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True False, max|x_j-j|=4
+W=2 N=1000 gamma=0.02: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True True, max|x_j-j|=6
+W=4 N=300 gamma=0.05: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True True, max|x_j-j|=2
+W=4 N=1000 gamma=0.05: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True True, max|x_j-j|=3
+W=8 N=300 gamma=0.2: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True True, max|x_j-j|=2
+W=8 N=1000 gamma=0.2: t=3.00, (2.9) True True, (2.4) labels True decay True, (2.5) True True, max|x_j-j|=2

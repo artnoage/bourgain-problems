@@ -1,0 +1,26 @@
+n 2 Jacobian^2 - target^2 =  0
+n 3 Jacobian^2 - target^2 =  0
+n 4 Jacobian^2 - target^2 =  0
+n 5 Jacobian^2 - target^2 =  0
+n 6 Jacobian^2 - target^2 =  0
+relations (3.4)-(3.7) exact on 6400 random rational instances
+dependence statements checked
+S1 lead [0, 0, 0, 0]
+C1 lead {-1: c, 0: c, 1: c, -2: c, -3: c}
+S2 lead {-2: 2*c, -1: 2*c, 0: 2*c, 1: 2*c}
+C2 lead {-1: cprime, 0: cprime, -2: cprime}
+S3 lead {-1: 2*(Vm1*c + cprime), 0: 2*(V0*c + cprime)}
+C3 lead {-1: csecond, 0: csecond}
+S4 lead 2*V0**2*c + 2*V0*cprime + 2*csecond
+lead - (3.9) = 0
+error certificate: full - (3.9) = sum of
+    sm2 * -1
+    sm1 * -3*V0**2 - 2*V0*Vm1 + 2*V0*e1 - Vm1**2 + Vm1*e1 - e2 - 2
+    s0 * V0**4 - V0**3*e1 + V0**2*e2 - V0*e3 + e4
+    sp1 * 3*V0**2 + 2*V0*Vp1 - 2*V0*e1 + Vp1**2 - Vp1*e1 + e2 + 2
+    sp2 * 1
+    tm2 * -2*V0 - 2*Vm1 + e1
+    tm1 * -2*V0**3 + V0**2*e1 - 4*V0 + e1 - e3
+    t0 * 4*V0**3 - 3*V0**2*e1 + 2*V0*e2 + 4*V0 - e1 - e3
+    tp1 * 2*V0 + 2*Vp1 - e1
+identity full=0 exact for 100 random rational instances (m=3 with E_4=0, also coinciding)
