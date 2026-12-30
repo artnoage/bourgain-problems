@@ -1,0 +1,5 @@
+circles in Lambda with radius >= 2^-8: 73093
+kappa1=0.4 kappa2=0.1 points=3000  mean K=1.18 max K=3 | violations of (6.2): 0 | old-circle switches: 363 (right angle: 363), without a common point: 0, max |x-q|*2^(e+1) = 0.914
+kappa1=0.2 kappa2=0.05 points=3000  mean K=1.10 max K=3 | violations of (6.2): 0 | old-circle switches: 202 (right angle: 202), without a common point: 0, max |x-q|*2^(e+1) = 0.399
+kappa1=0.1 kappa2=0.02 points=3000  mean K=1.07 max K=3 | violations of (6.2): 0 | old-circle switches: 163 (right angle: 163), without a common point: 0, max |x-q|*2^(e+1) = 0.200
+kappa1=0.05 kappa2=0.01 points=3000  mean K=1.07 max K=2 | violations of (6.2): 0 | old-circle switches: 177 (right angle: 177), without a common point: 0, max |x-q|*2^(e+1) = 0.100

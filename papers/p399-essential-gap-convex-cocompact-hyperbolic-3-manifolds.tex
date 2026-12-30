@@ -1,0 +1,2037 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={An essential spectral gap for every convex cocompact hyperbolic three-manifold of infinite volume},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem*{thmBp}{Theorem B\textup{ (case $p=2$)}}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter
+\@secpenalty=0
+\newcommand{\keepwithlist}{\@beginparpenalty=10000 }
+\makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Ch}{\widehat{\mathbb{C}}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\Sp}{\mathbb{S}}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\ga}{\gamma}
+\newcommand{\de}{\delta}
+\newcommand{\De}{\Delta}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\vth}{\vartheta}
+\newcommand{\vrho}{\varrho}
+\newcommand{\La}{\Lambda}
+\newcommand{\la}{\lambda}
+\newcommand{\Om}{\Omega}
+\newcommand{\om}{\omega}
+\newcommand{\si}{\sigma}
+\newcommand{\Si}{\Sigma}
+\newcommand{\ka}{\kappa}
+\newcommand{\al}{\alpha}
+\newcommand{\be}{\beta}
+\newcommand{\ze}{\zeta}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\bfp}{\mathbf{p}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\bl}{\mathbf{l}}
+\newcommand{\bT}{\mathbf{T}}
+\newcommand{\Tch}{\mathsf{T}}
+\newcommand{\wt}{\widetilde}
+\newcommand{\wh}{\widehat}
+\newcommand{\ov}{\overline}
+\newcommand{\bs}{\backslash}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert#1\Bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\Xo}{X_\circ}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\hull}{hull}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\Isom}{Isom}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\arcosh}{arcosh}
+
+\begin{document}
+
+\title[Spectral gap for hyperbolic three-manifolds]{An essential spectral gap for every convex cocompact\\ hyperbolic three-manifold of infinite volume}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 58J50, 30F40; Secondary 28A80, 35P25, 42A38, 57K32}
+
+\keywords{Essential spectral gap, resonances, hyperbolic three-manifold, convex cocompact group, limit set, round circle, fractal uncertainty principle}
+
+\begin{abstract}
+We prove that every convex cocompact hyperbolic three-manifold $M$ of infinite volume has an essential spectral gap: there is $\be>0$ such that the resolvent of the Laplacian of $M$ has only finitely many resonances in the half-plane $\{\im\la>-\be\}$. This is the case of these manifolds in a conjecture of Zworski. It was known if the limit set $\La$ of the fundamental group contains no round circle, by Cohen's fractal uncertainty principle in higher dimensions, and if the dimension of $\La$ is at most slightly larger than $1$. For limit sets that contain round circles Zhongkai Tao called the existence of a gap an open problem. We show that $\La$ always satisfies the fractal uncertainty principle of Dyatlov and Zahl, which implies the gap by their theorem. The proof has three parts. The circles contained in $\La$ are locally finite, and no two of them are tangent. For the points that are not close to large circles in $\La$ at a positive proportion of the scales we adapt a recent elementary proof of Cohen's theorem due to Badalucco and Franchi. The points that are close to large circles in $\La$ at almost all scales are treated with one-dimensional oscillatory integrals on pairs of circles. The number $\be$ depends on $M$, and we do not compute it. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem}\label{subsec:problem}
+Let $d\ge1$ and let $M=\Ga\bs\HH^{d+1}$ be a convex cocompact hyperbolic manifold of infinite volume. So $\Ga$ is a discrete torsion-free group of isometries of $\HH^{d+1}$ without parabolic elements, and the convex core of $M$ is compact. The limit set $\La_\Ga$ of $\Ga$ is a closed subset of the sphere $\Sp^d=\partial\HH^{d+1}$ and $\La_\Ga\ne\Sp^d$. Let $\de_\Ga\in[0,d)$ be its Hausdorff dimension. The resolvent of the Laplacian
+\begin{equation}\label{eq:resolvent}
+R(\la)=\Bigl(-\De_M-\frac{d^2}4-\la^2\Bigr)^{-1}
+\end{equation}
+is defined on $L^2(M)$ for $\im\la>\frac d2$, and it continues meromorphically to $\la\in\C$ as a family of operators from $L^2_{\mathrm{comp}}(M)$ to $L^2_{\mathrm{loc}}(M)$. Its poles are the \emph{resonances} of $M$. We say that $M$ has an \emph{essential spectral gap} if there is $\be>0$ such that $R(\la)$ has only finitely many poles in $\{\im\la>-\be\}$. For applications of such gaps, for example to the decay of waves, see \cite[Section~1.1]{BD18}.
+
+Zworski \cite[Section~3.2, Conjecture~3]{Zw17} conjectured that there is a spectral gap whenever the underlying classical dynamics has a compact hyperbolic trapped set. In the formulation of Bourgain and Dyatlov \cite[Section~1.1]{BD18} the conjecture is:
+\begin{quote}
+``Suppose that $P$ is an operator for which the scattering resolvent admits a meromorphic continuation (e.g. $P=-\De_M$ where $(M,g)$ is a complete Riemannian manifold with Euclidean or asymptotically hyperbolic infinite ends). Assume that the underlying classical flow (e.g. the geodesic flow on $(M,g)$) has a compact hyperbolic trapped set. Then there exists $\be>0$ such that $(M,g)$ has an essential spectral gap of size $\be$, that is the scattering resolvent has only finitely many poles with $\im\la>-\be$.''
+\end{quote}
+The geodesic flow of a convex cocompact hyperbolic manifold has a compact hyperbolic trapped set. So the conjecture predicts an essential spectral gap for all manifolds $M$ as above.
+
+Dyatlov and Zahl \cite{DZ16} reduced the problem for these manifolds to an estimate on the limit set. We consider $\La_\Ga$ as a subset of $\Sp^d\subset\R^{d+1}$ and write $\La_\Ga(r)$ for the set of all points of $\Sp^d$ with distance at most $r$ from $\La_\Ga$. For $h>0$ and $\chi\in C_c^\infty(\{(y,y')\in\Sp^d\times\Sp^d:y\ne y'\})$ let
+\begin{equation}\label{eq:Bchi}
+\cB_\chi(h)v(y)=(2\pi h)^{-d/2}\int_{\Sp^d}|y-y'|^{2i/h}\,\chi(y,y')\,v(y')\,dy' ,
+\end{equation}
+where $|y-y'|$ is the distance in $\R^{d+1}$. Following \cite[Definition~1.1]{DZ16} we say that $\La_\Ga$ satisfies the \emph{fractal uncertainty principle with exponent $\be>0$} if for every $\eps>0$ there is $\rho\in(0,1)$ such that for all $\varsigma\ge1$ and all $\chi$ as above
+\begin{equation}\label{eq:FUP}
+\bnorm{1_{\La_\Ga(\varsigma h^\rho)}\,\cB_\chi(h)\,1_{\La_\Ga(\varsigma h^\rho)}}_{L^2(\Sp^d)\to L^2(\Sp^d)}\le Ch^{\be-\eps}\qquad\text{for }0<h<1 ,
+\end{equation}
+where $C$ may depend on $\varsigma$, $\chi$ and $\eps$. By \cite[Theorem~3]{DZ16} this implies that for every $\eps>0$ there are only finitely many resonances with $\im\la>-\be+\eps$. The definition makes sense for all discrete groups $\Ga$, also if they contain elements of finite order.
+
+An uncertainty principle of this kind cannot hold for all fractal sets. If $X$ and $Y$ are the $h$-neighbourhoods of two orthogonal segments in $\R^2$, then there are functions that are essentially concentrated on $X$ and have a semiclassical Fourier transform that is essentially concentrated on $Y$. Cohen \cite[Theorem~1.1]{Co25} proved that lines are the only obstruction in the following sense. If $X\subset\R^d$ is porous on balls and $Y\subset\R^d$ is \emph{porous on lines}, that is, if $Y$ has holes of comparable size on all segments at all scales, then there is a fractal uncertainty principle for $X$ and $Y$. The limit set $\La_\Ga$ is always porous on balls. It is porous on lines if and only if it does not contain a round circle \cite[Proposition~A.7]{Ta26}. In this way Tao proved \cite[Theorem~A.1]{Ta26}: if $\La_\Ga$ does not contain a round circle, then $M$ has an essential spectral gap. He continues:
+\begin{quote}
+``Note that there are non-trivial examples of limit sets that contain a round circle, see e.g. [MMO16]. It is an open problem whether such manifolds have an essential spectral gap.''
+\end{quote}
+In this paper we solve this problem for hyperbolic manifolds of dimension three.
+
+\subsection{Results}\label{subsec:results}
+
+\begin{theorem}\label{thm:fup}
+Let $\Ga\subset\PSL_2(\C)$ be a non-elementary convex cocompact group whose limit set $\La_\Ga\subset\Sp^2$ is not the whole sphere. Then there is $\be=\be(\Ga)>0$ such that $\La_\Ga$ satisfies the fractal uncertainty principle with exponent $\be$.
+\end{theorem}
+
+\begin{theorem}\label{thm:gap}
+Let $M$ be a convex cocompact hyperbolic three-manifold of infinite volume. Then $M$ has an essential spectral gap. More precisely, there is $\be=\be(M)>0$ such that for every $\eps>0$ the resolvent $R(\la)=(-\De_M-1-\la^2)^{-1}$ has only finitely many poles in $\{\im\la>-\be+\eps\}$ and satisfies the resolvent bound \eqref{eq:resbound} below.
+\end{theorem}
+
+There is no assumption on round circles in $\La_\Ga$ and no assumption that $\Ga$ is Zariski dense. In Theorem~\ref{thm:gap} $M$ may be non-orientable. The new case is the one in which $\La_\Ga$ contains a round circle, but is not a circle, and $\de_\Ga$ is not close to $1$. Here are two classes of examples.
+\begin{itemize}
+\item Suppose that the boundary of the convex core of $M$ is totally geodesic and not empty. Then $\Sp^2\setminus\La_\Ga$ is a union of round discs (see \cite[p.~20]{MMO22}), and $\La_\Ga$ contains the round circles that bound these discs.
+\item Let $\Ga$ contain a subgroup $\Ga_0$ that is conjugate to a cocompact subgroup of $\PSL_2(\R)$. Then $\La_\Ga$ contains the round circle $\La_{\Ga_0}$. An example is a free product of two conjugate cocompact Fuchsian groups that is described in \cite[Section~1.6]{UFP}.
+\end{itemize}
+We deduce Theorem~\ref{thm:gap} from Theorem~\ref{thm:fup} and from the theorem of Dyatlov and Zahl in Section~\ref{subsec:DZ}. The exponent in Theorem~\ref{thm:fup} comes from compactness arguments, and we do not give a value for it.
+
+\subsection{What was known}\label{subsec:known}
+For a convex cocompact hyperbolic manifold $M=\Ga\bs\HH^{d+1}$ of infinite volume the existence of an essential spectral gap was known in the following cases.
+\begin{itemize}
+\item If $\de_\Ga<\frac d2$, there are only finitely many resonances with $\im\la\ge-(\frac d2-\de_\Ga)$; this is the Patterson--Sullivan gap, see \cite[(1.2)]{DZ16}.
+\item If $\Ga$ is Zariski dense and $\de_\Ga<\frac d2+\eps_0$, where $\eps_0>0$ depends on $\Ga$: Backus, Leng and Tao \cite[Theorem~1.6]{BLT25}. According to \cite{BLT25} a gap of this kind, but without the resolvent bound, is due to Naud for $d=1$ and to Stoyanov for $d\ge2$.
+\item If $d=1$: Bourgain and Dyatlov \cite[Theorem~1]{BD18}.
+\item If $\La_\Ga$ contains no round circle: Tao, in his thesis \cite[Corollary~4.7.7]{Ta25} and in \cite[Theorem~A.1]{Ta26}. The proof uses Cohen's theorem \cite{Co25}, in the form that Kim and Miller \cite[Proposition~4.14]{KM25} gave to it for general phase functions. For quasi-Fuchsian groups in $\HH^3$ Jin, Zhang and Zhang \cite[Theorem~1.3]{JZZ26} give an explicit gap. If $\La_\Ga\subset\Sp^2$ is a circle, then the resonances can be computed \cite[Remark~1.4]{JZZ26}.
+\item If $d=2$ and $\de_\Ga\le1+\eta_0$, where $\eta_0>0$ is an absolute constant: this is proved in the paper \cite[Theorem~1 and Corollary~1]{UFP} of this collection. There the size of the gap is bounded from below by a number that depends only on $\de_\Ga$, also if $\La_\Ga$ contains round circles. The method is different. It uses multiplicative convolutions and gives nothing for larger $\de_\Ga$; in \cite[Sections~1.6 and~1.7]{UFP} the case that $\La_\Ga$ contains a round circle and $\de_\Ga$ is not close to $1$ is left open. This case is settled by Theorem~\ref{thm:gap}. Conversely, our proof does not give a gap whose size depends only on $\de_\Ga$.
+\end{itemize}
+In other settings, where the trapped set is also hyperbolic, there are gaps for the exterior of several strictly convex obstacles in the plane \cite{Va24}, for surfaces of variable negative curvature \cite{Ta26}, and for convex cocompact complex hyperbolic manifolds whose limit set contains no complex circle \cite{Cu26}.
+
+\emph{Simultaneous work.} Three preprints of P.~Wu and Q.~Peng appeared between 27 and 29 December 2026. They are not refereed, and we have not checked their proofs. In \cite[Theorem~1.1]{PW26g} it is stated that a non-elementary convex cocompact hyperbolic manifold of dimension $d+1\ge3$ has only finitely many resonances with $\im\la\ge\de_\Ga-\frac d2-\eps_M$, where $\eps_M>0$ depends on a regularity constant and on the spread of $\La_\Ga$ in the smallest round sphere that contains it. No assumption on circles is made. This gives an essential spectral gap if $\de_\Ga<\frac d2+\eps_M$. For $\de_\Ga>\frac d2$ the authors write that the theorem ``leaves open in general how far one can go below $\im\la=0$''. In \cite{WP26} they consider the operators with the phase $w\log|x-y|$ on pairs of subsets of $\R^2$ whose dimensions are close to $1$ in a suitable sense, for an application to quantum limits on closed hyperbolic three-manifolds; also there the main difficulty is that both sets may lie near a circle. See also \cite{PW26}.
+
+\emph{The uncertainty principle.} Our treatment of the points at which many scales are not circular follows the elementary proof of Cohen's theorem that Badalucco and Franchi \cite{BF26} found recently. From them we take the enlargement of discs by means of Chebyshev polynomials and of Kovrijkine's theorem, and the iteration with physical weights. According to \cite{BF26} another simple proof was found independently by Zhenhao Li and Zhongkai Tao. In \cite[Remark~2.6]{BF26} it is noted that the scales at which the frequency set is porous need not be consecutive, and Peng, Tang and Zheng \cite{PTZ26} prove an uncertainty principle if $X$ is porous on balls at a proportion $a$ of the scales and $Y$ is porous on lines at a proportion $b$ of the scales with $a+b>1$. In our situation the set of good scales depends on the point of $Y$. We deal with this by weights in the frequency variable.
+
+\emph{Circles in limit sets.} A round circle $S\subset\La_\Ga$ bounds a hyperbolic plane that is contained in the convex hull of $\La_\Ga$, and so it gives a totally geodesic surface in the convex core of $M$. It is known that the circles in $\La_\Ga$ form a locally finite family, which consists of finitely many $\Ga$-orbits. Lee and Oh \cite[Theorem~1.7]{LO26} prove a general theorem of this kind for geometrically finite groups; according to \cite[Remark~1.5]{LO26} the case of hyperbolic three-manifolds is due to McMullen, Mohammadi and Oh and to Benoist and Oh. In Section~\ref{sec:circles} we give a short and self-contained proof for convex cocompact groups in $\PSL_2(\C)$; it also shows that two circles in $\La_\Ga$ are never tangent. It uses minimal sets and the polynomial divergence of unipotent orbits, but no classification of invariant measures. The method is well known; compare \cite[Section~4]{MMO22}.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+We explain the proof for a reader who knows Cohen's theorem. After a stereographic projection $\La=\La_\Ga$ is a compact subset of $\C$, and the kernel is $(2\pi h)^{-1}|x-y|^{2i/h}\chi(x,y)$. We consider dyadic scales $2^{-j}$ for $x$ and at the same time $h2^j$ for $y$.
+
+\emph{Where does porosity on lines fail?} If $\La$, seen from one of its points at some scale, follows a long segment, then by compactness this happens because a round circle that is contained in $\La$ passes there (Lemma~\ref{lem:follow}). This is also the idea of \cite[Proposition~A.7]{Ta26}. The set $\cC$ of all circles in $\La$ has two important properties: two circles in $\cC$ are never tangent, and $\cC$ is locally finite in the sense of the corresponding hyperbolic planes (Propositions~\ref{prop:tangent} and~\ref{prop:finite}). So near every point and at every scale $\vrho$ there is only a bounded number of circles in $\cC$ with radius at least $\vrho$, and if two of them come close to each other, then they cross at an angle that is bounded from below.
+
+\emph{Two classes of points.} We fix a small number $\ka>0$ and call the scale $\vrho$ \emph{circular} at a point $y$ if a circle in $\cC$ with radius at least $\vrho$ has distance less than $\ka\vrho$ from $y$. We split $\La$ into the points at which at least a proportion $\al$ of the dyadic scales between $h$ and $1$ is not circular, and the remaining points, which follow circles at almost all scales.
+
+\emph{Points with many non-circular scales.} In \cite{BF26} one shows that a function $u$ whose frequencies lie in a set $Y$ is controlled on a disc by its values on a slightly smaller disc, up to a small error, if $Y$ has holes on all segments at one scale $\vrho$. Near a point $\xi_0$ at which the scale $\vrho$ is not circular $Y$ need not have holes on all segments, because there may be large circles at distances from $\ka\vrho$ to $C\vrho$ from $\xi_0$. We multiply the frequency side with a function $m$ that is equal to $1$ at $\xi_0$ and exponentially small in the $H$-neighbourhood of these circles, where $H=\mu\vrho$ with a small constant $\mu$. After the removal of these neighbourhoods $Y$ has holes of size $H$ on all segments of length $C(H\vrho)^{1/2}$ (Lemma~\ref{lem:holes}). The function $m$ is a high power of polynomials that vanish on the circles, multiplied with a function that decays. If the function $m$ is $2^{-N}$ on the neighbourhoods, then it has a kernel with support in a disc of radius about $N/(\vrho\log(1/\mu))$, whereas the method of \cite{BF26} allows a radius of about $N/\vrho$. So there is enough room if $\mu$ is small. In the iteration over the scales we use weights in the physical variable $x$ and in the frequency variable. The frequency weights store the gain at each frequency at the levels at which it occurs. In this way every proportion $\al>0$ of good scales gives a power of $h$ (Proposition~\ref{prop:linear}). We apply this to $x$ and to $y$ after linearising the phase on squares of side $h^{1/2}$.
+
+\emph{Points that follow circles.} Now let $x$ and $y$ both follow circles in $\cC$ at all but a proportion $\al$ of the scales. Here we need a gain $h^c$, where $c$ does not depend on $\al$ and $\ka$, because the number of possible histories of $x$ and $y$ is $h^{-\epsilon}$ with $\epsilon\to0$ for $\ka\to0$. We write the operator as a product of blocks that connect functions on cells of side $2^{-i}$ with functions on cells of side $2^{-i'}$, $i<i'$. Every block has a bounded norm, and a block gains a factor $2^{-g}$ in the following situations (Proposition~\ref{prop:blocks}).
+
+Suppose that in the block $x$ stays close to one circle $S_1$ and $y$ stays close to one circle $S_2$. The restriction of the phase $\log|x-y|$ to $S_1\times S_2$ has the mixed derivative $\theta=\cos\vth/|x-y|^2$ with an angle $\vth$. Where $\theta$ is not small, there is a gain by oscillation. Where $\theta$ is small, its derivative along $S_1$ is comparable to the curvature of $S_1$, except if $y$ is close to $S_1$. If the radius of $S_1$ is smaller than a constant, this leads to the bound $C2^{-(i'-i)/4}(\rad(S_1)/2^{-i})^{1/4}$ for the norm of the block (E2). So there is a gain if $S_1$ is not much larger than the cells at the beginning of the block, or, by symmetry, if $S_2$ is not much larger than the $y$-cells at its end. If both circles are much larger, then we use the following observation. Let $x$ begin to follow $S_1$ at a scale that is much smaller than $\rad(S_1)$. Then in the scales between $\rad(S_1)$ and this scale $x$ was close to a crossing point of $S_1$ and of the circle that it followed before, or it did not follow any circle. The first case leaves only a bounded number of cells, and there is a gain by counting (E1). The second case is rare. A combinatorial argument (Lemma~\ref{lem:density}) shows that the blocks with a gain have positive density. There is one exception, the case that $x$ and $y$ follow two circles of size about $1$ at almost all scales. For the finitely many pairs of such circles we show that $\theta$, $\partial_s\theta$, $\partial_r\theta$ and $\partial_r\partial_s\theta$ have no common zero, where $s$ and $r$ are the arc lengths. This gives a gain (E3).
+
+\subsection{What stays open}\label{subsec:open}
+\begin{itemize}
+\item \emph{Higher dimension.} We do not treat hyperbolic manifolds of dimension at least four. Several steps of our proof use that the boundary at infinity has dimension two.
+\item \emph{Variable curvature.} For manifolds of dimension at least three with variable negative curvature the conjecture is open, as far as we know. For surfaces see \cite{Ta26}.
+\item \emph{The size of the gap.} We give no value for $\be$. By the remark after \cite[Definition~1.1]{DZ16} the exponent in Theorem~\ref{thm:fup} is at most $1-\frac12\de_\Ga$. We do not know whether it can be bounded from below by a positive function of $\de_\Ga$ for all $\de_\Ga<2$; for $\de_\Ga\le1+\eta_0$ this is true by \cite{UFP}.
+\item \emph{Cusps.} We use that the convex core is compact. Geometrically finite manifolds with cusps are not treated.
+\end{itemize}
+
+\subsection{Plan of the paper and order of the constants}\label{subsec:plan}
+Section~\ref{sec:prelim} contains the conventions, the quoted theorems and the proof of Theorem~\ref{thm:gap} from Theorem~\ref{thm:fup}. Section~\ref{sec:circles} is about the circles in $\La$. In Section~\ref{sec:onescale} we prove the estimates for one scale and in Section~\ref{sec:allscales} the uncertainty principle for a linear phase. In Section~\ref{sec:cells} we reduce Theorem~\ref{thm:fup} to an estimate for separated points, introduce the dyadic cells, and treat the points with many non-circular scales. Section~\ref{sec:blocks} contains the estimates for blocks near pairs of circles and Section~\ref{sec:few} the points with few non-circular scales. The parameters are chosen in Section~\ref{sec:end}. The appendix contains a proof of the theorem of Kovrijkine that we use.
+
+{\sloppy The text on which this paper is based passed two hostile audits by AI agents. Their corrections are included here. Another AI agent, who was given only the statement of Theorem~\ref{thm:gap}, found an independent proof by a different route; it is in the file \texttt{SECOND-PROOF-3-MANIFOLDS.md} in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p399} of the collection \url{https://github.com/paatai/bourgain-problems}, together with the audited text and the reports. The present text, in which the proofs are written out in more detail, has not been audited. No human has checked the proof.\par}
+
+Table~\ref{tab:constants} lists the constants with an index and the parameters. They are chosen in the order of the table, from top to bottom; each of them depends only on $\Ga$ (and on the position of $\Ga$ fixed in Section~\ref{subsec:position}) and on the constants above it. The last two lines are the only ones in which the cut-off function $\chi$ occurs.
+
+\begin{table}[htbp]
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\textwidth}>{\raggedright\arraybackslash}p{0.29\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}@{}}
+\hline
+constant & introduced in & meaning\\
+\hline
+$C_K$; $c_2$; $c_\phi$; $C_8$ & Thm.~B; Lemma~\ref{lem:amplifier}; \eqref{eq:phi}; Lemma~\ref{lem:onestep} & absolute constants\\
+$R_0$, $c_\Ga$ & Section~\ref{subsec:position} & size of $\La$; separation of $x$ and $y$\\
+$N_\Ga(D)$, $c_0$, $\nu_0$ & Lemma~\ref{lem:models} & number and crossing of circles; porosity on discs\\
+$L_2$; $L_1$, $c_1$ & \eqref{eq:L2}; Lemma~\ref{lem:follow} & $\La$ follows a segment only along a circle\\
+$\ka_*$, $C_1$ & Lemma~\ref{lem:crossing} & crossing points\\
+$C_2$, $\gamma_0$ & \eqref{eq:gamma0} & holes on segments\\
+$C_{10}$, $C_{11}$, $C_{12}$ & Section~\ref{subsec:classes} & change of coordinates\\
+$c_9$; $q_0$; $C_{13}$; $\ka_1$ & Prop.~\ref{prop:blocks}; Section~\ref{subsec:windows}; \eqref{eq:kappa1} & block estimates; following circles\\
+$C_9$ & \eqref{eq:levels} & range of the levels\\
+$\ka$ (and $N_\ka$) & Section~\ref{sec:end}, (2) & threshold for circular scales\\
+$\al$ & Section~\ref{sec:end}, (3) & proportion of non-circular scales\\
+\hline
+\multicolumn{3}{@{}p{0.98\textwidth}@{}}{\emph{The next constants are chosen in the proof of Prop.~\ref{prop:linear}. It is applied with $\nu=\frac12\nu_0$, with $\frac12\al$ in place of $\al$, and with $\ka$ and $\ka'=\ka/C_{12}$.}}\\
+$\ka_0$, $r_*$, $c_8$ & Section~\ref{subsec:levels}, (1) & non-circularity near a frequency; holes in $x$\\
+$c_3,C_3,c_4,D_*,N_*,q$ & proof of Lemma~\ref{lem:enlarge} & localisation; number of circles to remove\\
+$\mu$, $\de$ & \eqref{eq:Theta} & size of the holes; enlargement of the discs\\
+$C_4,C_5,c_5,c_6$; $k_*,C_6,c_7$; $C_7$ & Lemmas~\ref{lem:enlarge}, \ref{lem:chain}, \ref{lem:together} & one scale; chain of scales; all frequencies\\
+$\eps$; $l_0$, $L$ & Section~\ref{subsec:levels}, (2) & error per level; smallest scale used\\
+$l_1$, $R$; $K_0$; $K_1$ & Section~\ref{subsec:levels}, (3) & range of scales; loss of a chain\\
+$c_*$; $\be_0$ & Section~\ref{subsec:levels}, (4) & reward per level; exponent for a linear phase\\
+\hline
+$\be_1$ & Prop.~\ref{prop:many} & exponent for points with many non-circular scales\\
+$\rho_0$ & Section~\ref{sec:end}, (5) & neighbourhood $\La(h^{\rho_0})$\\
+$\be$ & Section~\ref{sec:end} & exponent in Theorem~\ref{thm:fup}\\
+\hline
+$C_\chi$ & Section~\ref{subsec:conv2} & constants that depend on $\chi$\\
+$h_0$ & Section~\ref{subsec:conv2} & ``small $h$'' means $h\le h_0$\\
+\hline
+\end{tabular}
+\medskip
+\caption{The constants in the order in which they are chosen}\label{tab:constants}
+\end{table}
+
+\section{Conventions and quoted results}\label{sec:prelim}
+
+\subsection{Notation}\label{subsec:notation}
+For $z\in\C$ and $r>0$ let $B(z,r)$ be the open disc and $\ov B(z,r)$ the closed disc. For $E\subset\C$ we write
+\[
+E^{(r)}=\{z\in\C:\dist(z,E)<r\},\qquad E(r)=\{z\in\C:\dist(z,E)\le r\},
+\]
+where $\dist(z,\emptyset)=\infty$. If $E$ contains the point $\infty$, then this point is ignored here. We write $\N=\{1,2,\dots\}$, $\#$ for the number of elements of a finite set, $|\cdot|$ for the Lebesgue measure in $\R$ or $\R^2=\C$ and for the length of an interval or a segment, and $\ang x=(1+|x|^2)^{1/2}$. The Fourier transform and Fourier multipliers are
+\[
+\wh u(\xi)=\int_{\R^2}u(x)e^{-2\pi i\ang{x,\xi}}\,dx,\qquad m(D)u=(m\,\wh u)^\vee .
+\]
+The same normalisation is used on $\R$. Here $\ang{x,\xi}$ is the inner product of $\R^2$; for complex numbers $\ang{x,\xi}=\re(\bar x\xi)$. The kernel of $m(D)$ is $m^\vee(x-x')$, and by its support we mean the support of the distribution $m^\vee$.
+
+The letters $C\ge1$ and $c\in(0,1]$ denote constants that may change from line to line. If nothing else is said, then they depend only on the group $\Ga$ and its position in the upper half-space, which is fixed in Section~\ref{subsec:position}. If they also depend on other data, then we say so. An \emph{absolute} constant does not depend on anything, not even on $\Ga$. Constants with an index, such as $C_1$, $c_1$, $L_1$, are fixed once and for all when they are introduced. Table~\ref{tab:constants} lists them.
+
+\subsection{Convex cocompact groups}\label{subsec:groups}
+$\PSL_2(\C)$ acts on $\Ch=\C\cup\{\infty\}$ by M\"obius maps and on $\HH^3=\C\times(0,\infty)$ by orientation preserving isometries. We put $o=(0,1)\in\HH^3$. Let $\Ga\subset\PSL_2(\C)$ be a discrete group with limit set $\La\subset\Ch$. If $\La$ has at least two points, then $\hull(\La)\subset\HH^3$ is the hyperbolic convex hull of $\La$. The group $\Ga$ is \emph{convex cocompact} if it contains no parabolic elements and $\Ga\bs\hull(\La)$ is compact. It is \emph{non-elementary} if $\La$ has more than two points. A convex cocompact hyperbolic manifold $M=\Ga\bs\HH^3$ has infinite volume if and only if $\La\ne\Ch$.
+
+In Sections~\ref{sec:circles} to~\ref{sec:end} we assume that $\Ga$ is convex cocompact and non-elementary and that $\La\ne\Ch$. It may contain elliptic elements. We use only the following properties.
+\begin{enumerate}
+\item[(a)] There is a compact set $\cD\subset\HH^3$ with $\hull(\La)\subset\Ga\cD$.
+\item[(b)] $\Ga$ contains no parabolic elements.
+\item[(c)] $\La$ is closed and $\Ga$-invariant, and it has no interior points in $\Ch$.
+\end{enumerate}
+The first two are the definition. For (c) we recall that every non-empty closed $\Ga$-invariant subset of $\Ch$ contains $\La$, because $\Ga$ is non-elementary. The boundary of $\La$ in $\Ch$ is such a set, since $\emptyset\ne\La\ne\Ch$. So $\La$ is equal to its boundary.
+
+\subsection{The position of the group}\label{subsec:position}
+We conjugate $\Ga$ in $\PSL_2(\C)$ such that $\infty\notin\La$. This is possible since $\La\neq\Ch$. Then $\La$ is a compact subset of $\C$, and we fix $R_0\ge1$ with $\La\subset B(0,R_0)$. For $x_0\ne y_0$ in $\La$ the geodesic from $x_0$ to $y_0$ is contained in $\hull(\La)$, and it is a half circle of diameter $|x_0-y_0|$ that is orthogonal to $\C$. Let $t_0>0$ be the minimal height of the points of $\cD$. By (a) there is $\ga\in\Ga$ such that the geodesic from $\ga x_0$ to $\ga y_0$ contains a point of $\cD$. So $\frac12|\ga x_0-\ga y_0|\ge t_0$. We fix $c_\Ga\in(0,\frac14)$ with $c_\Ga\le t_0$ and $1/c_\Ga\ge R_0+2$. Then
+\begin{equation}\label{eq:separate}
+\text{for all }x_0\ne y_0\text{ in }\La\text{ there is }\ga\in\Ga\text{ with }|\ga x_0-\ga y_0|\ge2c_\Ga .
+\end{equation}
+
+\subsection{From the uncertainty principle to the spectral gap}\label{subsec:DZ}
+The fractal uncertainty principle and the resolvent $R(\la)$ were defined in Section~\ref{subsec:problem}. We need only the case $d=2$.
+
+\begin{thmA}[Dyatlov and Zahl {\cite[Theorem~3]{DZ16}}]
+Let $M=\Ga\bs\HH^3$ be a convex cocompact hyperbolic manifold with $\Ga\subset\PSL_2(\C)$, and suppose that $\La_\Ga$ satisfies the fractal uncertainty principle with exponent $\beta>0$. Then for every $\eps>0$ there is $C_0$, and for every $\psi\in C_c^\infty(M)$ there is $C$, such that
+\begin{equation}\label{eq:resbound}
+\norm{\psi R(\la)\psi}_{L^2\to L^2}\le C|\la|^{-1-2\min(0,\im\la)+\eps}\qquad\text{for }|\la|>C_0,\ \im\la\in[-\beta+\eps,1].
+\end{equation}
+In particular $R(\la)$ has only finitely many poles in $\{\im\la>-\beta+\eps\}$.
+\end{thmA}
+
+\begin{proof}[Proof of Theorem~\ref{thm:gap}, assuming Theorem~\ref{thm:fup}]
+Let first $M=\Ga\bs\HH^3$ with a torsion-free group $\Ga\subset\PSL_2(\C)$. If $\Ga$ is non-elementary, then Theorem~\ref{thm:fup} and Theorem~A give the assertion. If $\Ga$ is elementary, then $\La_\Ga$ has at most two points, and the area of $\La_\Ga(\varsigma h^\rho)$ is at most $Ch^{2\rho}$. The norm in \eqref{eq:FUP} is at most the Hilbert--Schmidt norm, so it is at most $Ch^{-1}h^{2\rho}$, where $C$ depends on $\varsigma$ and $\chi$. Hence $\La_\Ga$ satisfies the fractal uncertainty principle with exponent $1$, with $\rho=1-\eps/2$ for given $\eps\in(0,1)$, and we can use Theorem~A again.
+
+Now let $\Ga\subset\Isom(\HH^3)$ contain orientation reversing elements. The group $\Ga^+=\Ga\cap\PSL_2(\C)$ has index two in $\Ga$. It has the same limit set, and $\wt M=\Ga^+\bs\HH^3$ is a convex cocompact manifold and a twofold covering of $M$. We identify functions on $M$ with the functions on $\wt M$ that are invariant under the deck transformation. The Laplacian of $\wt M$ commutes with the deck transformation. So the resolvent of $M$ is the restriction of the resolvent of $\wt M$ to invariant functions, first for $\im\la>1$ and then for all $\la$ by analytic continuation. So the poles of the resolvent of $M$ are among the poles of the resolvent of $\wt M$, and \eqref{eq:resbound} for $\wt M$ implies \eqref{eq:resbound} for $M$.
+\end{proof}
+
+\subsection{A quantitative Logvinenko--Sereda theorem}\label{subsec:LS}
+The second result that we quote concerns functions of one variable.
+
+\begin{thmB}[Kovrijkine {\cite[Theorem~1]{Kov01}}]
+There is an absolute constant $C_K\ge1$ with the following property. Let $\gamma\in(0,1]$ and $\ell>0$, and let $E\subset\R$ be a measurable set such that $|E\cap I|\ge\gamma\ell$ for every interval $I$ of length $\ell$. If $q\in L^2(\R)$ and $\wh q$ vanishes outside of an interval of length $\la$, then
+\[
+\norm q_{L^2(E)}\ge\Bigl(\frac\gamma{C_K}\Bigr)^{C_K(\ell\la+1)}\norm q_{L^2(\R)} .
+\]
+\end{thmB}
+
+In \cite{Kov01} the theorem is proved for all $L^p$ norms. The important point is that the exponent of $\gamma$ is linear in $\ell\la$. For the convenience of the reader we give a complete proof for $p=2$ in the appendix; it follows \cite{Kov01} and the simplified version in \cite[Appendix~A]{BF26}.
+
+\section{Circles in the limit set}\label{sec:circles}
+
+\subsection{Equations of circles}\label{subsec:equations}
+A \emph{circle} is a Euclidean circle in $\C$ or a real line in $\C$ together with the point $\infty$. The radius of a circle $S$ is denoted by $\rad(S)\in(0,\infty]$; it is $\infty$ for lines. Two different circles are \emph{tangent} if they have exactly one common point in $\Ch$. For example, two different parallel lines are tangent. Every circle $S$ is the zero set in $\C$ of a function
+\[
+g_S(z)=a|z|^2+2\re(\bar bz)+e,\qquad a,e\in\R,\ b\in\C,\ |b|^2-ae=1,
+\]
+which is unique up to the sign. We call it the \emph{normalised equation} of $S$ and put
+\[
+n_S(z)=az+b .
+\]
+So $\nabla g_S=2n_S$ and $|a|=1/\rad(S)$. If $S$ is the Euclidean circle with centre $z_0$ and radius $r$, then $g_S(z)=\pm(|z-z_0|^2-r^2)/r$. If $S$ is a line, then $|g_S(z)|=2\dist(z,S)$. The definitions give
+\begin{equation}\label{eq:normal}
+|n_S(z)|^2=1+a\,g_S(z)
+\end{equation}
+and
+\begin{equation}\label{eq:gdist}
+\dist(z,S)\le|g_S(z)|\le\dist(z,S)\Bigl(2+\frac{\dist(z,S)}{\rad(S)}\Bigr).
+\end{equation}
+For Euclidean circles \eqref{eq:gdist} follows from $|g_S(z)|=\dist(z,S)(|z-z_0|+r)/r$ and $0\le|z-z_0|\le r+\dist(z,S)$. If $w=z+\vrho\ze$ with $\vrho>0$, then
+\begin{equation}\label{eq:rescale}
+\ze\mapsto\vrho^{-1}g_S(z+\vrho\ze)\ \text{ is a normalised equation of the circle }\vrho^{-1}(S-z),
+\end{equation}
+and the corresponding function $n$ takes at $\ze$ the value $n_S(w)$. Indeed, the coefficients of this function are $\vrho a$, $n_S(z)$ and $g_S(z)/\vrho$, and $|n_S(z)|^2-a\,g_S(z)=1$ by \eqref{eq:normal}.
+
+If $S$ is a circle, then $P_S=\hull(S)\subset\HH^3$ is the hyperbolic plane that is bounded by $S$. In coordinates, a point $(z,t)$ belongs to $P_S$ if and only if $g_S(z)+at^2=0$, with $a$ as above. We say that circles $S_i$ converge to a circle $S$ if the coefficients of $g_{S_i}$ converge to the coefficients of $g_S$, for a suitable choice of the signs. Then $S_i\to S$ as compact subsets of $\Ch$. The set of all circles $S$ for which $P_S$ meets a given compact subset of $\HH^3$ is compact. The group $\Isom(\HH^3)$ acts continuously on circles, and it acts linearly on the vectors $(a,b,e)$ up to the sign.
+
+\subsection{No two circles in the limit set are tangent}\label{subsec:tangent}
+Let $\cC$ be the set of all circles that are contained in $\La$. All of them are Euclidean circles, because $\infty\notin\La$. The set $\cC$ may be empty. If $S\in\cC$, then $P_S\subset\hull(\La)$. Since $\La$ is closed, a limit of circles in $\cC$ belongs to $\cC$.
+
+\begin{proposition}\label{prop:tangent}
+Two different circles in $\cC$ are never tangent.
+\end{proposition}
+
+The proof is an elementary version of an argument that is well known in the theory of unipotent flows. We compare nearby points on the orbits of a one-parameter unipotent group and use that they diverge in the direction of the normaliser of this group. For the literature see Section~\ref{subsec:known}. We quote nothing from it.
+
+\begin{proof}
+Let $G=\PSL_2(\C)$. For $t,r\in\R$ let $u_t,v_t,d_r\in G$ be the maps
+\[
+u_t(z)=z+t,\qquad v_t(z)=z+it,\qquad d_r(z)=e^rz,
+\]
+and let $U=\{u_t\}$, $V=\{v_t\}$ and $D=\{d_r\}$. The groups $U$ and $V$ commute, and $d_rv_td_r^{-1}=v_{e^rt}$. Let $\wh\R=\R\cup\{\infty\}$ and
+\[
+\cY=\{g\in G:g\wh\R\subset\La\}.
+\]
+This set is closed. We have $\Ga\cY=\cY$ since $\La$ is $\Ga$-invariant, and $\cY U=\cY D=\cY$ since $U$ and $D$ preserve $\wh\R$. If $g\in\cY$, then $go\in P_{g\wh\R}\subset\hull(\La)$, because $o\in P_{\wh\R}$. By (a) in Section~\ref{subsec:groups}, and because the stabiliser of $o$ is compact, there is a compact set $\cD'\subset G$ with
+\begin{equation}\label{eq:Ycompact}
+\cY\subset\Ga\cD' .
+\end{equation}
+
+Suppose that two different circles $S_1,S_2\in\cC$ are tangent at $p$. There is $g\in G$ with $g\infty=p$ and $g\wh\R=S_1$. Then $g^{-1}S_2$ is a circle that has only the point $\infty$ in common with $\wh\R$. So it is a line $\{z:\im z=s\}\cup\{\infty\}=v_s\wh\R$ with $s\ne0$. This means that $g$ belongs to
+\[
+\cZ_0:=\{g\in\cY:gv_s\in\cY\}.
+\]
+We fix this number $s$. The set $\cZ_0$ is closed, and $\Ga\cZ_0U=\cZ_0$ because $U$ commutes with $V$. Consider the family of all non-empty closed subsets $\cZ\subset\cZ_0$ with $\Ga\cZ U=\cZ$. By \eqref{eq:Ycompact} each of them meets $\cD'$. So the intersection of a chain of such sets is not empty, since the intersections with $\cD'$ are compact. By Zorn's lemma there is a minimal set $\cZ$ in this family.
+
+\emph{Step 1. For every $z\in\cZ$ there are $g_i\in G\setminus U$ with $g_i\to1$ and $zg_i\in\cZ$.} Suppose that this is false for some $z\in\cZ$. Then there is a neighbourhood $\cO$ of $1$ in $G$ with $z\cO\cap\cZ\subset zU$. So $\Ga zU$ is open in $\cZ$: if $w=\ga zu$ with $\ga\in\Ga$, $u\in U$, and if $w'\in\cZ$ is close to $w$, then $\ga^{-1}w'u^{-1}\in\cZ$ is close to $z$, hence it belongs to $zU$, and $w'\in\Ga zU$. Therefore $\cZ\setminus\Ga zU$ is a closed set that is invariant under $\Ga$ and $U$ and different from $\cZ$. By minimality it is empty, and $\cZ=\Ga zU$. Now let $t_i\to\infty$. By \eqref{eq:Ycompact} there are $\ga_i\in\Ga$ such that, after passing to a subsequence, $\ga_izu_{t_i}$ converges to an element of $\cZ$, which we write as $\ga zu_\tau$. We put $g_i=z^{-1}\ga^{-1}\ga_izu_{t_i-\tau}$. Then $zg_i=\ga^{-1}\ga_izu_{t_i-\tau}\in\cZ$, and $zg_i\to z$, so $g_i\to1$. Hence $g_i\in U$ for large $i$, and so $z^{-1}(\ga^{-1}\ga_i)z\in U$. An element of $\Ga$ that is conjugate to an element of $U\setminus\{1\}$ is parabolic. By (b) in Section~\ref{subsec:groups} we get $\ga^{-1}\ga_i=1$ and $g_i=u_{t_i-\tau}$ for large $i$. This does not converge to $1$, a contradiction.
+
+\emph{Step 2. Elements that preserve $\cZ$.} Let
+\[
+N=\{z\mapsto\al z+\be:\al\in\R\setminus\{0\},\ \be\in\C\}\subset G,\qquad N_\cZ=\{\ell\in N:\cZ\ell=\cZ\}.
+\]
+Every $\ell\in N$ satisfies $\ell U\ell^{-1}=U$, and $N_\cZ$ is a closed subgroup of $N$ that contains $U$. We use two observations.
+\begin{enumerate}
+\item[(i)] \emph{If $\ell\in N$ and $z'\ell\in\cZ$ for some $z'\in\cZ$, then $\ell\in N_\cZ$.} The set $\cZ\cap\cZ\ell^{-1}$ is closed and invariant under $\Ga$, and it is invariant under $U$ because $\ell$ normalises $U$. It contains $z'$. So it is equal to $\cZ$ by minimality, and $\cZ\ell\subset\cZ$. Now $\cZ\ell$ is itself a non-empty closed subset of $\cZ$ that is invariant under $\Ga$ and $U$, and again by minimality $\cZ\ell=\cZ$.
+\item[(ii)] \emph{If $z\in\cZ$, $zg_i\in\cZ$, $s_i,t_i\in\R$, and $u_{s_i}g_iu_{t_i}\to\ell\in N$, then $\ell\in N_\cZ$.} By \eqref{eq:Ycompact} there are $\ga_i\in\Ga$ such that $\ga_izu_{-s_i}\to z'\in\cZ$ for a subsequence. Then $\ga_izg_iu_{t_i}=(\ga_izu_{-s_i})(u_{s_i}g_iu_{t_i})\to z'\ell$. The elements on the left belong to $\cZ$. So $z'\ell\in\cZ$, and (i) applies.
+\end{enumerate}
+
+\emph{Claim. $N_\cZ\setminus U$ contains elements that are arbitrarily close to $1$.} Take $z\in\cZ$ and $g_i$ as in Step~1. If $g_i\in N$ for infinitely many $i$, then these $g_i$ belong to $N_\cZ$ by (i), and the claim is proved. So we may assume that $g_i\notin N$ for all $i$. We write
+\[
+g_i=\pm\begin{pmatrix}a_i&b_i\\c_i&d_i\end{pmatrix},\qquad a_i,d_i\to1,\quad b_i,c_i\to0,\quad a_id_i-b_ic_i=1 .
+\]
+For $\si,t\in\R$ we have, with $\al_i(\si)=a_i+\si c_i$,
+\begin{equation}\label{eq:ugu}
+u_\si g_iu_t=\pm\begin{pmatrix}\al_i(\si)&b_i+\si d_i+t\al_i(\si)\\c_i&d_i+tc_i\end{pmatrix}.
+\end{equation}
+Let $f_i(\si)=\im\bigl[(b_i+\si d_i)\ov{\al_i(\si)}\bigr]$. This is a real polynomial of degree at most $2$, and its coefficients $\im(b_i\bar a_i)$, $\im(b_i\bar c_i+d_i\bar a_i)$, $\im(d_i\bar c_i)$ tend to $0$. Let $\la_i$ be the supremum of all $\la>0$ such that
+\[
+\la|c_i|\le\tfrac14\qquad\text{and}\qquad|f_i|\le1\ \text{ on }[-\la,\la].
+\]
+Then $\la_i\to\infty$. Moreover $\la_i<\infty$: this is clear if $c_i\ne0$. If $c_i=0$, then $d_i=1/a_i$, and $g_i\notin N$ means that $a_i^2\notin\R$. So $\im(d_i\bar a_i)=\im(\bar a_i^2)/|a_i|^2\ne0$, and $f_i$ is a polynomial of degree one, which is unbounded. By the maximality of $\la_i$ we have $\la_i|c_i|=\frac14$ or $\max_{[-\la_i,\la_i]}|f_i|=1$. The polynomials $f_i(\la_i\,\cdot)$ have degree at most $2$ and are bounded by $1$ on $[-1,1]$. After passing to a subsequence, $\la_ic_i\to c_\infty\in\C$ and $f_i(\la_i\si)\to f(\si)$ uniformly for $|\si|\le1$, where $f$ is a real polynomial of degree at most $2$ with $f(0)=\lim\im(b_i\bar a_i)=0$, and
+\begin{equation}\label{eq:notboth}
+|c_\infty|=\tfrac14\qquad\text{or}\qquad\max_{[-1,1]}|f|=1 .
+\end{equation}
+
+\emph{The number $c_\infty$ is real.} Let $c_\infty\ne0$. The coefficient $\la_i^2\im(d_i\bar c_i)$ of $\si^2$ in $f_i(\la_i\si)$ is bounded, and $\la_i|c_i|\to|c_\infty|>0$. So $\im(d_i\bar c_i)/|c_i|=O(1/\la_i)\to0$. Since $d_i\to1$, it follows that $\im(c_i/|c_i|)\to0$. Hence $c_\infty=\lim\la_i|c_i|\,(c_i/|c_i|)$ is real.
+
+Now let $|\si|\le1$. Then $\al_i(\la_i\si)\to1+\si c_\infty\in[\frac34,\frac54]$, and $\re\al_i(\la_i\si)\ge\frac12$ for large $i$. In \eqref{eq:ugu} we replace $\si$ by $\la_i\si$ and choose $t=-\re(b_i+\la_i\si d_i)/\re\al_i(\la_i\si)$. Then the upper right entry has real part $0$, and its imaginary part is
+\[
+\frac{\im(b_i+\la_i\si d_i)\re\al_i(\la_i\si)-\re(b_i+\la_i\si d_i)\im\al_i(\la_i\si)}{\re\al_i(\la_i\si)}=\frac{f_i(\la_i\si)}{\re\al_i(\la_i\si)}\ \longrightarrow\ \frac{f(\si)}{1+\si c_\infty}.
+\]
+The lower left entry $c_i$ tends to $0$. Since the determinant is $1$, the lower right entry tends to $(1+\si c_\infty)^{-1}$. So the matrices converge to an element $\ell_\si$ of $N$, namely
+\[
+\ell_\si(z)=(1+\si c_\infty)^2z+if(\si).
+\]
+By (ii) $\ell_\si\in N_\cZ$. We have $\ell_\si\to1$ for $\si\to0$. If $c_\infty\ne0$, then $(1+\si c_\infty)^2\ne1$ for small $\si\neq0$. If $c_\infty=0$, then $f$ is not the zero polynomial by \eqref{eq:notboth}, and $f(\si)\ne0$ for small $\si\ne0$. In both cases $\ell_\si\notin U$ for small $\si\ne0$. This proves the claim.
+
+\emph{Step 3. End of the proof.} $N_\cZ$ is a closed subgroup of the Lie group $N$. By the claim $U$ is not open in $N_\cZ$, so $\dim N_\cZ\ge2$. The identity component of $N$ is $\{z\mapsto e^rz+\be:r\in\R,\be\in\C\}$. Its normal subgroup $U$ is the kernel of the action on $y=\im z$ by the maps $y\mapsto e^ry+\im\be$. So the identity component of $N_\cZ$ gives a non-trivial connected subgroup of the group of the affine maps $y\mapsto e^ry+y_0$ of $\R$. Such a group contains a non-trivial one-parameter group, that is, either all translations of $\R$ or, for some $y_1\in\R$, all maps $y\mapsto e^r(y-y_1)+y_1$. As $U\subset N_\cZ$, it follows that $V\subset N_\cZ$ or $v_{y_1}Dv_{y_1}^{-1}\subset N_\cZ$.
+
+If $V\subset N_\cZ$, take $z\in\cZ$. Then $zv_t\in\cZ\subset\cY$ for all $t\in\R$. So $z$ maps all horizontal lines into $\La$, hence $\La=\Ch$. This is a contradiction.
+
+If $v_{y_1}Dv_{y_1}^{-1}\subset N_\cZ$, let $\cZ'=\cZ v_{y_1}$. Then $\cZ'D=\cZ'$. We have $\cZ'v_{-y_1}=\cZ\subset\cY$, and $\cZ'v_{s-y_1}=\cZ v_s\subset\cY$ by the definition of $\cZ_0$. Since $s\ne0$, one of the numbers $-y_1$ and $s-y_1$ is not $0$. We call it $t_1$. For $z'\in\cZ'$ and $r\in\R$ we have $z'd_r\in\cZ'$, so $z'd_rv_{t_1}\in\cY$. As $\cY D=\cY$, also $z'v_{e^rt_1}=z'd_rv_{t_1}d_r^{-1}\in\cY$. So $z'$ maps all lines $\{\im z=t\}$, where $t$ has the same sign as $t_1$, into $\La$. Hence $\La$ has interior points. This contradicts (c) in Section~\ref{subsec:groups}.
+\end{proof}
+
+\subsection{Local finiteness}\label{subsec:finite}
+The following proposition is known. It is contained in \cite[Theorem~1.7]{LO26} and in the text after this theorem, which concern geometrically finite groups in all dimensions; according to \cite[Remark~1.5]{LO26} the case of hyperbolic three-manifolds is due to McMullen, Mohammadi and Oh and to Benoist and Oh. We give a short proof that is self-contained.
+
+\begin{proposition}\label{prop:finite}
+Every compact subset of $\HH^3$ meets $P_S$ for only finitely many circles $S\in\cC$.
+\end{proposition}
+
+\begin{proof}
+In the hyperboloid model of $\HH^3$ a plane $P$ has a unit normal vector, which is unique up to the sign. For two planes $P,P'$ let $I(P,P')\ge0$ be the absolute value of the Lorentz product of the unit normal vectors. This function is continuous and invariant under isometries. We have $I(P,P')<1$ if $P$ and $P'$ intersect in a geodesic, $I(P,P')>1$ if the closures of $P$ and $P'$ in $\HH^3\cup\Ch$ are disjoint, and $I(P,P')=1$ if $P=P'$ or if the circles that bound $P$ and $P'$ are tangent.
+
+Suppose that infinitely many planes $P_S$, $S\in\cC$, meet a compact set. Then there are different circles $S_i\in\cC$ that converge to a circle $S_\infty$. We have $S_\infty\in\cC$, and we may assume that $S_i\ne S_\infty$ for all $i$. Let $P_i=P_{S_i}$ and $P_\infty=P_{S_\infty}$. The continuous function $p\mapsto\dist(p,P_\infty)$ on $P_i$ is not bounded, because $S_i$ contains a point that does not belong to $S_\infty$. Its infimum tends to $0$ for $i\to\infty$ since $P_i\to P_\infty$. So for large $i$ there is $p_i\in P_i$ with $\dist(p_i,P_\infty)=1$. As $p_i\in\hull(\La)$, there is $\ga_i\in\Ga$ with $\ga_ip_i\in\cD$. The planes $\ga_iP_i$ and $\ga_iP_\infty$ meet the compact set $\{p:\dist(p,\cD)\le1\}$. After passing to a subsequence we have $\ga_ip_i\to p'$, $\ga_iS_i\to S'$ and $\ga_iS_\infty\to S''$ with $S',S''\in\cC$, and $p'\in P_{S'}$, $\dist(p',P_{S''})=1$. So $S'\ne S''$. On the other hand
+\[
+I(P_{S'},P_{S''})=\lim I(\ga_iP_i,\ga_iP_\infty)=\lim I(P_i,P_\infty)=I(P_\infty,P_\infty)=1 .
+\]
+So $S'$ and $S''$ are tangent. This contradicts Proposition~\ref{prop:tangent}.
+\end{proof}
+
+\begin{remark}
+Conversely, Proposition~\ref{prop:tangent} follows from Proposition~\ref{prop:finite}. So the reader can also take both statements from the literature. Suppose that $S,S'\in\cC$ are tangent at $p$. Let $p_i\in P_S$ converge to $p$ along a geodesic ray. Then $\dist(p_i,P_{S'})\to0$. There are $\ga_i\in\Ga$ with $\ga_ip_i\in\cD$. By Proposition~\ref{prop:finite} the pairs $(\ga_iS,\ga_iS')$ belong to a finite set. So for a subsequence they are equal to a fixed pair $(S_1,S_1')$, and $P_{S_1}$ and $P_{S_1'}$ have a common point in $\cD$. This is impossible, because $S_1$ and $S_1'$ are different and tangent.
+\end{remark}
+
+\subsection{Model sets}\label{subsec:models}
+We need the following facts not only for $\La$ but also for the images of $\La$ under certain inversions, which occur when the phase function $\log|x-y|$ is linearised. For $x_0\in B(0,R_0+1)$ let
+\[
+\iota_{x_0}(z)=\frac{z-x_0}{|z-x_0|^2}=\frac1{\ov{z-x_0}},
+\]
+and let $\cM$ be the set that consists of the identity and of all maps $\iota_{x_0}$ and $-\iota_{x_0}$ with $x_0\in B(0,R_0+1)$. For later use we note that
+\begin{equation}\label{eq:iotadist}
+|\iota_{x_0}(z)-\iota_{x_0}(z')|=\frac{|z-z'|}{|z-x_0||z'-x_0|}.
+\end{equation}
+A \emph{model set} is a set $\La'=\mu(\La)$ with $\mu\in\cM$. With it we always consider the family $\cC'=\mu(\cC)$ of circles contained in $\La'$. If $x_0\in\La$, then $\infty\in\La'$, and $\cC'$ may contain lines. The maps in $\cM$ extend to isometries of $\HH^3$; the extension of $\pm\iota_{x_0}$ is
+\begin{equation}\label{eq:extend}
+(z,t)\mapsto\Bigl(\frac{\pm(z-x_0)}{|z-x_0|^2+t^2},\frac t{|z-x_0|^2+t^2}\Bigr).
+\end{equation}
+For $z\in\C$ and $\vrho>0$ let $\De_{z,\vrho}(w)=(w-z)/\vrho$. The extension of $\De_{z,\vrho}$ to $\HH^3$ is the isometry $(w,t)\mapsto((w-z)/\vrho,t/\vrho)$, which maps $(z,\vrho)$ to $o$.
+
+\begin{lemma}\label{lem:models}
+There are a compact set $\cG\subset\Isom(\HH^3)$, a function $N_\Ga:[1,\infty)\to\N$ and numbers $c_0,\nu_0\in(0,1)$, all depending only on $\Ga$, such that the following holds for every model set $\La'$, every $z\in\La'$ with $|z|<4/c_\Ga$ and every $\vrho\in(0,1]$.
+\begin{enumerate}
+\item[(a)] There is $\si\in\cG$ with $\De_{z,\vrho}\La'=\si\La$ and $\De_{z,\vrho}\cC'=\si\cC$.
+\item[(b)] For $D\ge1$ at most $N_\Ga(D)$ circles $S\in\cC'$ with $\rad(S)\ge\vrho$ meet $B(z,D\vrho)$.
+\item[(c)] If $S,S'\in\cC'$ are different, $\rad(S),\rad(S')\ge\vrho$ and $w\in B(z,2\vrho)$, then
+\[
+\max\bigl\{\vrho^{-1}|g_S(w)|,\ \vrho^{-1}|g_{S'}(w)|,\ |\im(n_S(w)\ov{n_{S'}(w)})|\bigr\}\ge c_0 .
+\]
+\item[(d)] Every disc of radius $\vrho$ with centre in $B(0,3/c_\Ga)$ contains a disc of radius $\nu_0\vrho$ that is disjoint from $\La'$. (Here $z$ plays no role.)
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) We show that the point $(z,\vrho)\in\HH^3$ has bounded distance from $\mu(\hull(\La))$, where $\La'=\mu(\La)$. Let first $\mu$ be the identity. Since $\La$ has at least two points, there is $z'\in\La$ with $d:=|z-z'|\ge\frac12\diam\La$. The geodesic from $z$ to $z'$ is a half circle of diameter $d$, and it lies in $\hull(\La)$. If $\vrho\le d/2$, then it contains a point of height $\vrho$ whose horizontal distance $s\le d/2$ from $z$ satisfies $s(d-s)=\vrho^2$, so $s\le2\vrho^2/d\le\vrho$. The distance of this point from $(z,\vrho)$ is at most $1$. If $d/2<\vrho\le1$, then $(z,\vrho)$ has bounded distance from the highest point of the geodesic. So in both cases there is $\ga\in\Ga$ with $\dist((z,\vrho),\ga o)\le C$, by (a) in Section~\ref{subsec:groups}.
+
+Now let $\mu=\pm\iota_{x_0}$ and $z=\mu(z_0)$ with $z_0\in\La$. Since $\La\subset\C$ and $z\in\C$, we have $z_0\ne x_0$, and $r:=|z_0-x_0|=1/|z|>c_\Ga/4$. By \eqref{eq:extend} the extension of $\mu$ maps $(z_0,\vrho)$ to a point whose horizontal distance from $z$ is $r(r^{-2}-(r^2+\vrho^2)^{-1})\le\vrho^2r^{-3}\le C\vrho$, and whose height is between $\vrho/(r^2+1)$ and $\vrho/r^2$. As $r\le2R_0+1$, this point has bounded distance from $(z,\vrho)$. By the first part, applied to $z_0$, there is $\ga\in\Ga$ with $\dist((z_0,\vrho),\ga o)\le C$. So $\dist((z,\vrho),\mu\ga o)\le C$.
+
+In both cases let $\si=\De_{z,\vrho}\,\mu\,\ga$, as an isometry of $\HH^3$. Then $\dist(\si o,o)=\dist(\mu\ga o,(z,\vrho))\le C$, so $\si$ belongs to a fixed compact set $\cG$. We have $\si\La=\De_{z,\vrho}\mu\La=\De_{z,\vrho}\La'$ and in the same way $\si\cC=\De_{z,\vrho}\cC'$, because $\ga\La=\La$ and $\ga\cC=\cC$.
+
+(b) By (a) the number of these circles is the number of all $\wt S\in\cC$ such that $\si\wt S$ has radius at least $1$ and meets $B(0,D)$. Let $S_1$ be a circle of radius $r_1\in[1,\infty]$ that contains a point $q\in B(0,D)$. Then $P_{S_1}$ contains a point of the compact set $F_D=\ov B(0,D+1)\times\{1\}$. If $S_1$ is a line, this point is $(q,1)$. If $S_1$ has the centre $z_1$, let $w$ be the point on the segment from $q$ to $z_1$ with $|w-z_1|=(r_1^2-1)^{1/2}$. Then $(w,1)\in P_{S_1}$ and $|w-q|=r_1-(r_1^2-1)^{1/2}\le1$. So $P_{\wt S}$ meets the compact set $\cG^{-1}F_D$. By Proposition~\ref{prop:finite} there are only finitely many such circles $\wt S\in\cC$, and we let $N_\Ga(D)\ge1$ be an upper bound for their number.
+
+(c) Let $\ze=\De_{z,\vrho}(w)\in B(0,2)$. By \eqref{eq:rescale} the three numbers in the maximum are $|g_{S_1}(\ze)|$, $|g_{S_1'}(\ze)|$ and $|\im(n_{S_1}(\ze)\ov{n_{S_1'}(\ze)})|$, where $S_1=\De_{z,\vrho}S$ and $S_1'=\De_{z,\vrho}S'$. By (a) we have $S_1=\si\wt S$ and $S_1'=\si\wt S'$ with $\si\in\cG$ and different circles $\wt S,\wt S'\in\cC$. If the maximum is less than $1$, then by \eqref{eq:gdist} $S_1$ and $S_1'$ have distance less than $1$ from $\ze$. So they meet $B(0,3)$, and they have radius at least $1$. By the proof of (b) the circles $\wt S,\wt S'$ belong to a finite set that depends only on $\Ga$. For each of the finitely many pairs of different circles $\wt S,\wt S'$ in this set we consider the function
+\[
+(\si,\ze)\mapsto\max\bigl\{|g_{\si\wt S}(\ze)|,\ |g_{\si\wt S'}(\ze)|,\ |\im(n_{\si\wt S}(\ze)\ov{n_{\si\wt S'}(\ze)})|\bigr\}
+\]
+on the compact set $\cG\times\ov B(0,2)$. It is continuous, and it does not depend on the signs of the normalised equations. If it is $0$ at $(\si,\ze)$, then $\ze$ belongs to both circles $\si\wt S$ and $\si\wt S'$, and their normal vectors at $\ze$, which have length $1$, are parallel. So these two circles are equal or tangent, and then $\wt S$ and $\wt S'$ are equal or tangent. This is impossible by Proposition~\ref{prop:tangent}. So the function has a positive minimum for each pair. We choose $c_0\in(0,1)$ smaller than these finitely many minima.
+
+(d) Suppose that no $\nu_0$ has this property. Then for every $i\ge2$ there are a model set $\La_i'$, a point $w_i\in B(0,3/c_\Ga)$ and $\vrho_i\in(0,1]$ such that every disc of radius $\vrho_i/i$ in $B(w_i,\vrho_i)$ contains a point of $\La_i'$. In particular there is $z_i\in\La_i'$ with $|z_i-w_i|\le\vrho_i/i\le\frac12$. So $|z_i|<4/c_\Ga$, and by (a) $\De_{z_i,\vrho_i}\La_i'=\si_i\La$ with $\si_i\in\cG$. The disc $B(z_i,\vrho_i/2)$ is contained in $B(w_i,\vrho_i)$. So every disc of radius $1/i$ in $B(0,\frac12)$ contains a point of $\si_i\La$. After passing to a subsequence, $\si_i\to\si\in\cG$. If $\ze\in B(0,\frac12)$, then there are $\la_i\in\La$ with $\si_i\la_i\to\ze$, and for a subsequence $\la_i\to\la\in\La$. Hence $\ze=\si\la\in\si\La$. So $\si\La$ contains a disc. This contradicts (c) in Section~\ref{subsec:groups}.
+\end{proof}
+
+The next lemma says that $\La'$ can follow a long segment only if a circle in $\cC'$ does.
+
+\begin{lemma}\label{lem:follow}
+For every $L_2\ge1$ there are $L_1\ge2L_2$ and $c_1\in(0,\frac18)$, depending only on $\Ga$ and $L_2$, with the following property. Let $\La'$ be a model set and $0<\vrho\le1/L_1$. Let $I\subset\C$ be a segment of length $L_1\vrho$ with midpoint $w\in B(0,3/c_\Ga)$ such that $\dist(\xi,\La')\le c_1\vrho$ for all $\xi\in I$. Then there is $S\in\cC'$ with $\rad(S)\ge L_2\vrho$ and $\dist(\xi,S)\le\vrho/8$ for all $\xi\in I$ with $|\xi-w|\le L_2\vrho$.
+\end{lemma}
+
+\begin{proof}
+Suppose that this is false for some $L_2$. Then for every integer $i\ge\max(9,2L_2)$ the numbers $L_1=i$ and $c_1=1/i$ do not have this property. So there are model sets $\La_i'$ with families $\cC_i'$, numbers $\vrho_i\le1/i$, and segments $I_i$ of length $i\vrho_i$ with midpoints $w_i\in B(0,3/c_\Ga)$ such that $\dist(\xi,\La_i')\le\vrho_i/i$ for all $\xi\in I_i$, but no circle in $\cC_i'$ has the required property. Let $z_i\in\La_i'$ with $|z_i-w_i|\le\vrho_i/i$. By Lemma~\ref{lem:models}(a) we have $\De_{z_i,\vrho_i}\La_i'=\si_i\La$ and $\De_{z_i,\vrho_i}\cC_i'=\si_i\cC$ with $\si_i\in\cG$. The segment $I_i'=\De_{z_i,\vrho_i}I_i$ has length $i$, and its midpoint $w_i'$ satisfies $|w_i'|\le1/i$. We pass to a subsequence such that $\si_i\to\si\in\cG$ and such that the directions of the segments converge. Then the segments $I_i'$ converge to a line $\ell$ through $0$, uniformly on bounded sets. Every point $\ze$ of $\ell$ is a limit of points of $I_i'$, hence of points of $\si_i\La$, and as in the last proof $\ze\in\si\La$. So $\ell\cup\{\infty\}\subset\si\La$, because $\si\La$ is closed. This means that $S:=\si^{-1}(\ell\cup\{\infty\})\in\cC$. The circles $\si_iS\in\si_i\cC$ converge to $\ell\cup\{\infty\}$. So their radii tend to $\infty$, and their normalised equations, with suitable signs, converge to the normalised equation of $\ell$ uniformly on bounded sets. By \eqref{eq:gdist} we get $\dist(\ze,\si_iS)\le|g_{\si_iS}(\ze)|\le\frac18$ for all $\ze\in I_i'$ with $|\ze-w_i'|\le L_2$, if $i$ is large. So for large $i$ the circle $\De_{z_i,\vrho_i}^{-1}(\si_iS)\in\cC_i'$ has the required property, a contradiction.
+\end{proof}
+
+\begin{lemma}[crossing]\label{lem:crossing}
+Let $\ka_*=c_0^2/16$ and $C_1=2\sqrt2/c_0$. In the situation of Lemma~\ref{lem:models}\textup{(c)} suppose that $|g_S(w)|,|g_{S'}(w)|\le\ka\vrho$ with $\ka\le\ka_*$. Then $S$ and $S'$ have a common point $q$ with $|q-w|\le C_1\ka\vrho$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:rescale} we may assume that $\vrho=1$. Then the coefficients $a,a'$ of $|z|^2$ in $g_S$ and $g_{S'}$ satisfy $|a|,|a'|\le1$. Consider $F=(g_S,g_{S'}):\R^2\to\R^2$. The rows of the matrix $DF(w)$ are $2n_S(w)$ and $2n_{S'}(w)$. Since $\ka<c_0$, Lemma~\ref{lem:models}(c) gives $|\det DF(w)|=4|\im(n_S(w)\ov{n_{S'}(w)})|\ge4c_0$. By \eqref{eq:normal} $|n_S(w)|^2,|n_{S'}(w)|^2\le1+\ka\le2$, so the operator norm of $DF(w)$ is at most $4$. The operator norm of the inverse of a $2\times2$ matrix is the operator norm of the matrix divided by the absolute value of the determinant. So $\norm{DF(w)^{-1}}\le1/c_0$. For $x\in\R^2$ we have $\norm{DF(x)-DF(w)}\le2\sqrt2|x-w|$, because the rows of this matrix are $2a(x-w)$ and $2a'(x-w)$. Consider the map $\Psi(x)=x-DF(w)^{-1}F(x)$. If $|x-w|\le c_0/(4\sqrt2)$, then $\norm{D\Psi(x)}=\norm{DF(w)^{-1}(DF(w)-DF(x))}\le\frac12$. Moreover $|\Psi(w)-w|=|DF(w)^{-1}F(w)|\le\sqrt2\ka/c_0$. Since $2\sqrt2\ka/c_0\le c_0/(4\sqrt2)$ for $\ka\le\ka_*$, the map $\Psi$ sends the disc $\ov B(w,2\sqrt2\ka/c_0)$ into itself and is a contraction there. Its fixed point $q$ satisfies $F(q)=0$.
+\end{proof}
+
+\subsection{Holes on segments}\label{subsec:holes}
+Cohen's theorem requires that the frequency set has holes on all segments. A limit set that contains a circle does not have this property. We show that it has the property after neighbourhoods of the large circles are removed, for segments of a suitable length.
+
+Let $c_0$ be the number from Lemma~\ref{lem:models}, let
+\begin{equation}\label{eq:L2}
+L_2=65c_0^{-2},
+\end{equation}
+let $L_1$ and $c_1$ be the constants of Lemma~\ref{lem:follow} for this $L_2$, and let
+\begin{equation}\label{eq:gamma0}
+C_2=8L_1+24,\qquad\gamma_0=\frac{c_1}{320L_1}.
+\end{equation}
+
+\begin{lemma}\label{lem:holes}
+Let $\La'$ be a model set, let $0<H\le\vrho\le1$ with $\ell:=C_2(H\vrho)^{1/2}\le1$, and let
+\[
+\La^*=\La'\setminus\bigcup\{S^{(H)}:S\in\cC',\ \rad(S)\ge\vrho\}.
+\]
+Then every segment $I\subset B(0,3/c_\Ga)$ of length $\ell$ satisfies
+\[
+\bigl|\{\xi\in I:\dist(\xi,\La^*)\ge\tfrac12c_1H\}\bigr|\ge\gamma_0\ell .
+\]
+\end{lemma}
+
+The constants do not depend on the quotient $H/\vrho$. The set $\La^*$ may be empty. The length $(H\vrho)^{1/2}$ is natural: a segment can stay within distance $H$ of a circle of radius less than $\vrho$ only on a length of the order of $(H\vrho)^{1/2}$.
+
+\begin{proof}
+We call $\xi\in I$ \emph{good} if $\dist(\xi,\La^*)\ge\frac12c_1H$. The set of good points is closed in $I$. Let $\tau\in\C$, $|\tau|=1$, be the direction of $I$, and let $I_0$ be the middle half of $I$, that is, the segment of length $\ell/2$ with the same midpoint. For $\xi\in I$ let $I_\xi$ be the segment with direction $\tau$, midpoint $\xi$ and length $L_1H$. Since $H\le(H\vrho)^{1/2}$, we have $L_1H\le\ell/8\le1$, and $I_\xi\subset I$ for $\xi\in I_0$.
+
+\emph{Step 1.} Let $\xi\in I$ be such that $I_\xi\subset I$. \emph{If $I_\xi$ contains a point $\xi_1$ with $\dist(\xi_1,\La')\ge c_1H$, then the good points in $I_\xi$ have measure at least $\frac12c_1H$.} All points of $I_\xi$ with distance at most $\frac12c_1H$ from $\xi_1$ are good, since $\La^*\subset\La'$. At least one of the two parts into which $\xi_1$ divides $I_\xi$ has length at least $\frac12L_1H\ge\frac12c_1H$.
+
+\emph{Step 2.} Suppose that $I_\xi\subset I$ does not contain a point as in Step~1. Then $\dist(\xi',\La')<c_1H$ for all $\xi'\in I_\xi$, and Lemma~\ref{lem:follow} with $H$ in place of $\vrho$ gives a circle $S_\xi\in\cC'$ with
+\begin{equation}\label{eq:Sxi}
+\rad(S_\xi)\ge L_2H\quad\text{and}\quad\dist(\xi',S_\xi)\le\tfrac18H\ \text{ for all }\xi'\in I_\xi\text{ with }|\xi'-\xi|\le L_2H .
+\end{equation}
+\emph{If $\rad(S_\xi)\ge\vrho$, then $\xi$ is good}, because the points of $\La^*$ have distance at least $H$ from $S_\xi$, and so at least $\frac78H$ from $\xi$.
+
+\emph{Step 3.} Let $\xi\in I_0$ be as in Step~2 with $r:=\rad(S_\xi)<\vrho$. We write $S=S_\xi$ and denote its centre by $z_0$. Let $p_0$ be the point on the line through $I$ that is closest to $z_0$. We describe the points of this line by the parameter $s\in\R$, where $s$ stands for $p_0+s\tau$; intervals of the line and intervals of the parameter are identified. We choose the sign of $g_S$ such that the coefficient of $|z|^2$ is $1/r$. Then
+\[
+g_S(p_0+s\tau)=f(s):=\frac{s^2-ErH}r,\qquad E=\frac{r^2-|p_0-z_0|^2}{rH}\in\R .
+\]
+By \eqref{eq:gdist}, \eqref{eq:Sxi} and $r\ge L_2H\ge65H$ we have $|f|\le\frac18H(2+\frac1{520})\le\frac38H$ on the interval of length $2L_2H$ with midpoint $\xi$. Let $J$ be the connected component of $\{s:|f(s)|\le\frac38H\}$ that contains $\xi$, so that $|J|\ge2L_2H$. Let
+\[
+Q=\{s>0:H\le f(s)\le8H\}.
+\]
+We measure lengths in units of $(rH)^{1/2}$. Then $|f|\le\frac38H$ means $E-\frac38\le s^2\le E+\frac38$. In particular $E\ge-\frac38$, and $Q=[\sqrt{E+1},\sqrt{E+8}]$. If $E\le\frac38$, then $J=[-\sqrt{E+3/8},\sqrt{E+3/8}]$. If $E>\frac38$, we may assume by the symmetry $s\mapsto-s$ that $J=[\sqrt{E-3/8},\sqrt{E+3/8}]$. We claim that
+\begin{equation}\label{eq:JQ}
+|Q|\ge\tfrac12|J|\ge L_2H\qquad\text{and}\qquad|\hull(J\cup Q)|\le3|Q|\le6(rH)^{1/2},
+\end{equation}
+where $\hull$ denotes the convex hull in $\R$. The function $|Q|=7/(\sqrt{E+8}+\sqrt{E+1})$ is decreasing in $E$, and its values at $E=-\frac38$ and $E=\frac38$ are $1.970\ldots$ and $1.721\ldots$. This gives $3|Q|\le6$. If $E\le\frac38$, then $|J|\le2\sqrt{3/4}<1.74$, $|Q|\ge1.72$, and $|\hull(J\cup Q)|=\sqrt{E+8}+\sqrt{E+3/8}\le2.90+0.87<3|Q|$. If $E>\frac38$, then
+\[
+\frac{|Q|}{|J|}=\frac{7}{3/4}\cdot\frac{\sqrt{E+3/8}+\sqrt{E-3/8}}{\sqrt{E+8}+\sqrt{E+1}} .
+\]
+This is increasing in $E$, because each quotient of a term of the numerator and a term of the denominator is increasing; at $E=\frac38$ its value is $1.98\ldots$. Moreover
+\[
+\frac{|\hull(J\cup Q)|}{|Q|}=\frac{\sqrt{E+8}-\sqrt{E-3/8}}{\sqrt{E+8}-\sqrt{E+1}}=1+\frac{\sqrt{E+1}-\sqrt{E-3/8}}{\sqrt{E+8}-\sqrt{E+1}}=1+\frac{11}{56}\cdot\frac{\sqrt{E+8}+\sqrt{E+1}}{\sqrt{E+1}+\sqrt{E-3/8}} .
+\]
+The last quotient is decreasing in $E$, and at $E=\frac38$ it is less than $3.5$. So $|\hull(J\cup Q)|<1.7|Q|$. This proves \eqref{eq:JQ}.
+
+\emph{Claim. If $\xi'\in Q\cap I$ and $I_{\xi'}\subset I$, then $I_{\xi'}$ contains a point whose distance from $\La'$ is at least $c_1H$.} Suppose that this is false. Then Step~2, applied to $\xi'$, gives a circle $S'\in\cC'$ with $\rad(S')\ge L_2H$ and, by \eqref{eq:gdist}, $|g_{S'}|\le\frac38H$ on the part $\{|\xi''-\xi'|\le L_2H\}$ of $I_{\xi'}$. We have $S'\ne S$, because $|g_S(\xi')|=f(\xi')\ge H$. For a quadratic polynomial $p$ with $|p|\le K$ on $[-\la,\la]$ we have $|p'(0)|=|p(\la)-p(-\la)|/(2\la)\le K/\la$. We apply this to $p(s)=g_{S'}(\xi'+s\tau)$ and get
+\[
+|\ang{n_{S'}(\xi'),\tau}|\le\frac3{16L_2}.
+\]
+For the circle $S$ we have $2\ang{n_S(\xi'),\tau}=f'(s)=2s/r$, where $s$ is the parameter of $\xi'$. If $E\le1$, then $s\le3(rH)^{1/2}$ on $Q$, and $s/r\le3(H/r)^{1/2}\le3L_2^{-1/2}$. If $E>1$, then
+\[
+2L_2H\le|J|=\frac{\frac34(rH)^{1/2}}{\sqrt{E+3/8}+\sqrt{E-3/8}}\le\tfrac34(rH)^{1/2}E^{-1/2},
+\]
+hence $E^{1/2}(H/r)^{1/2}\le3/(8L_2)$. On $Q$ we have $s\le(E+8)^{1/2}(rH)^{1/2}\le3E^{1/2}(rH)^{1/2}$, and so $s/r\le3E^{1/2}(H/r)^{1/2}\le9/(8L_2)$. In both cases
+\[
+|\ang{n_S(\xi'),\tau}|\le3L_2^{-1/2}.
+\]
+By \eqref{eq:normal} we have $|n_S(\xi')|^2\le1+8H/r\le4$ and $|n_{S'}(\xi')|^2\le1+\frac38H/\rad(S')\le4$. For vectors $n,n'\in\C$ of length at most $2$ the inequality $|\im(n\bar n')|\le2|\ang{n,\tau}|+2|\ang{n',\tau}|$ holds, as one sees by expressing $n$ and $n'$ in the orthonormal basis $\tau,i\tau$. Therefore
+\[
+|\im(n_S(\xi')\ov{n_{S'}(\xi')})|\le2\bigl(3L_2^{-1/2}+L_2^{-1/2}\bigr)=8L_2^{-1/2}=\frac8{\sqrt{65}}c_0<c_0 .
+\]
+Now we use Lemma~\ref{lem:models}(c) at the scale $\vrho_1:=9H/c_0$. We have $\vrho_1\le L_2H\le1$, and the radii of $S$ and $S'$ are at least $L_2H\ge\vrho_1$. By our assumption there is $z\in\La'$ with $|z-\xi'|<c_1H\leq\vrho_1$, and $|z|<4/c_\Ga$. But $|g_S(\xi')|/\vrho_1\le8c_0/9$ and $|g_{S'}(\xi')|/\vrho_1\le c_0/24$. So all three numbers in Lemma~\ref{lem:models}(c) are less than $c_0$ at $w=\xi'$, a contradiction. This proves the claim.
+
+Let $Q_\xi$ be the interval $\hull(J\cup Q)$, prolonged by $\frac12L_1H$ on both sides. By \eqref{eq:JQ}, and because $r<\vrho$ and $H\le\vrho$, we have
+\[
+|Q_\xi|\le6(rH)^{1/2}+L_1H\le(6+L_1)(H\vrho)^{1/2}\le\tfrac14\ell .
+\]
+As $\xi\in Q_\xi$ and $\xi\in I_0$, it follows that $Q_\xi\subset I$. Let $k=\max(1,\lfloor|Q|/(L_1H)\rfloor)$, so that $|Q|\le2kL_1H$. There are $k$ points $\xi'$ in $Q$ with mutual distances at least $L_1H$. The corresponding segments $I_{\xi'}$ do not overlap and are contained in $Q_\xi$. By the claim and Step~1 each of them contains good points of measure at least $\frac12c_1H$. Since $|Q_\xi|\le3|Q|+L_1H\le7kL_1H$, the good points in $Q_\xi$ have measure at least
+\[
+\frac{kc_1H}2\ge\frac{c_1}{14L_1}|Q_\xi| .
+\]
+
+\emph{Step 4.} Let $I_1$ be the set of all $\xi\in I_0$ with $\dist(\xi,S)\le\frac18H$ for some $S\in\cC'$ with $\rad(S)\ge\vrho$. All circles $S$ that occur here meet the disc $B(z,3)$ about a point $z$ of one of them with $|z|<4/c_\Ga$. By Lemma~\ref{lem:models}(b) with $D=3/\vrho$ there are only finitely many of them, so $I_1$ is closed. As in Step~2 all points of $I_1$ are good. Let $\xi\in I_0\setminus I_1$. By Steps~1 to~3 there is a closed interval $Q'\subset I$ that contains $\xi$, has length at most $\frac14\ell$, and in which the good points have measure at least $\frac{c_1}{16L_1}|Q'|$: we take $Q'=I_\xi$ if $\xi$ is as in Step~1, and $Q'=Q_\xi$ otherwise. (The case $\rad(S_\xi)\ge\vrho$ in Step~2 is excluded because $\xi\notin I_1$.) By Vitali's covering lemma we can choose countably many disjoint intervals of this kind with total length at least $\frac15|I_0\setminus I_1|$. So the good points in $I$ have measure at least
+\[
+\max\Bigl(|I_1|,\frac{c_1}{80L_1}|I_0\setminus I_1|\Bigr)\ge\frac{c_1}{160L_1}|I_0|=\frac{c_1}{320L_1}\ell=\gamma_0\ell .\qedhere
+\]
+\end{proof}
+
+\section{One scale}\label{sec:onescale}
+
+\subsection{Circular scales}\label{subsec:circular}
+In this section and in the next one $x\in\R^2$ is the physical variable and $\xi\in\R^2=\C$ is the frequency variable. The frequencies lie near a dilated model set $Y=\la\La'$ with $\la\ge1$, and with $Y$ we always consider the family $\la\cC'$ of circles.
+
+\begin{definition}\label{def:circular}
+Let $\ka\in(0,1)$, let $\La'$ be a model set, $\la>0$, $\xi\in\C$ and $\vrho>0$. The scale $\vrho$ is \emph{$\ka$-circular for $\la\La'$ at $\xi$} if there is a circle $S\in\la\cC'$ with
+\[
+\rad(S)\ge\vrho\qquad\text{and}\qquad\dist(\xi,S)<\ka\vrho .
+\]
+Otherwise it is \emph{$\ka$-non-circular for $\la\La'$ at $\xi$}. So the scale $\vrho$ is $\ka$-circular for $\la\La'$ at $\xi$ if and only if $\vrho/\la$ is $\ka$-circular for $\La'$ at $\xi/\la$.
+\end{definition}
+
+If a scale $\vrho$ is non-circular at $\xi$, then there may still be large circles at a distance from $\xi$ that is comparable to $\vrho$. This is the main point in which the proof below differs from the proof for sets that are porous on lines.
+
+\subsection{Weights and multipliers}\label{subsec:weights}
+A function $\om:\R^2\to(0,1]$ is an \emph{admissible weight} with constant $C_\om$ if for all $x,x'\in\R^2$
+\begin{equation}\label{eq:admissible}
+\om(x)\le C_\om\ang{x-x'}^4\om(x')\quad\text{and}\quad|\om(x)-\om(x')|\le C_\om|x-x'|\ang{x-x'}^4\om(x').
+\end{equation}
+For $u\in L^2(\R^2)$ and $y\in\R^2$ we put
+\[
+\norm u_\om^2=\int\om|u|^2\,dx,\qquad\norm u_{(y)}^2=\int\ang{x-y}^{-8}|u(x)|^2\,dx,
+\]
+and $\ang{\cdot,\cdot}$ is also the inner product of $L^2(\R^2)$. All families of multipliers below are finite, and all multipliers are bounded smooth functions with bounded derivatives.
+
+\begin{lemma}\label{lem:multipliers}
+Let $\om$ be an admissible weight and $f,g,g_i\in L^2(\R^2)$. The constants $C$ in this lemma depend only on $C_\om$.
+\begin{enumerate}
+\item[(a)] If $\sum_i|\partial^\bk b_i(\xi)|^2\le B^2$ for all $\xi$ and all $|\bk|\le10$, then $\sum_i\norm{b_i(D)f}_\om^2\le CB^2\norm f_\om^2$.
+\item[(b)] Under the same assumption $\bnorm{\sum_ib_i(D)g_i}_\om^2\le CB^2\sum_i\norm{g_i}_\om^2$.
+\item[(c)] If $L\ge1$ and $|\partial^\bk b|\le L^{-|\bk|}$ for all $|\bk|\le10$, then
+\[
+|\ang{b(D)(\om f)-\om\,b(D)f,g}|\le CL^{-1}\norm f_\om\norm g_\om .
+\]
+\end{enumerate}
+The assertions \textup{(a)} and \textup{(b)} also hold, with an absolute constant $C$, if $\norm\cdot_\om$ is replaced by $\norm\cdot_{(y)}$.
+\end{lemma}
+
+\begin{proof}
+Let $\chi_0\in C_c^\infty(B(0,2))$ be equal to $1$ on $B(0,1)$, $\chi(x)=\chi_0(x)-\chi_0(2x)$ and $\chi_k(x)=\chi(2^{-k}x)$ for $k\ge1$. So $\sum_{k\ge0}\chi_k=1$, and $\frac12\le|x|\le2$ on the support of $\chi$. For a multiplier $b$ let $b^{(k)}=\wh{\chi_k}*b$, and let $T_k=b^{(k)}(D)$. The kernel of $T_k$ is $\chi_kb^\vee$, which is supported in $\ov B(0,2^{k+1})$. The sum $\sum_{k\le k_0}\chi_k$ is equal to $\chi_0(2^{-k_0}\cdot)$, whose Fourier transforms form an approximate identity for $k_0\to\infty$. So $\sum_kb^{(k)}=b$ with uniform convergence, and $b(D)=\sum_kT_k$ in the operator norm of $L^2$. For $k\ge1$ we have
+\[
+\chi_kb^\vee=\bigl(|x|^{-10}\chi_k\bigr)\bigl(|x|^{10}b^\vee\bigr),\qquad\text{so}\qquad b^{(k)}=\bigl(|x|^{-10}\chi_k\bigr)^\wedge*\bigl((-\De/4\pi^2)^5b\bigr).
+\]
+By scaling, the $L^1$ norm of $(|x|^{-10}\chi_k)^\wedge$ is $C2^{-10k}$. If $b=(b_i)$ is a family as in (a), then Minkowski's inequality gives
+\begin{equation}\label{eq:bk}
+\Bigl(\sum_i|b_i^{(k)}(\xi)|^2\Bigr)^{1/2}\le C2^{-10k}B\qquad\text{for all }\xi\text{ and }k\ge0 .
+\end{equation}
+
+(a), (b) Let $\om$ satisfy the first inequality in \eqref{eq:admissible}, or the same inequality with the exponent $8$. We fix $k$ and tile $\R^2$ by squares $Q$ of side $2^k$. Let $5Q$ be the concentric square of side $5\cdot2^k$. For $x\in Q$ the value $T_kf(x)$ depends only on the restriction of $f$ to $5Q$, and $\sup_Q\om\le C2^{8k}\inf_{5Q}\om$. By \eqref{eq:bk} and Plancherel's theorem
+\[
+\sum_i\norm{1_QT_{k,i}f}_\om^2\le\sup_Q\om\cdot C2^{-20k}B^2\norm{1_{5Q}f}_{L^2}^2\le C2^{-12k}B^2\norm{1_{5Q}f}_\om^2 ,
+\]
+where $T_{k,i}$ belongs to $b_i$. We sum over $Q$ and then use the triangle inequality for the sum over $k$. This proves (a). For (b) we replace \eqref{eq:bk} and Plancherel's theorem for one function by
+\[
+\Bnorm{\sum_iT_{k,i}(1_{5Q}g_i)}_{L^2}^2=\int\Bigl|\sum_ib_i^{(k)}\,\wh{1_{5Q}g_i}\Bigr|^2d\xi\le C2^{-20k}B^2\sum_i\norm{1_{5Q}g_i}_{L^2}^2 .
+\]
+
+(c) Now we use the partition of unity $\sum_k\chi_k(Lx)=1$, that is, we put $b^{(k)}=(\chi_k(L\,\cdot))^\wedge*b$. For $k\ge1$ the $L^1$ norm of $(|x|^{-10}\chi_k(Lx))^\wedge$ is $C(2^k/L)^{-10}$, and $|\De^5b|\le CL^{-10}$. So $|b^{(k)}|\le C2^{-10k}$ for all $k\ge0$. The kernel of $T_k=b^{(k)}(D)$ is supported in $\ov B(0,2^{k+1}/L)$. We tile $\R^2$ by squares $Q$ of side $2^k/L$ with centres $x_Q$. On $5Q$ we have $|x-x_Q|\le C2^k/L\le C2^k$, and by \eqref{eq:admissible}
+\[
+|\om(x)-\om(x_Q)|\le C\frac{2^k}L2^{4k}\om(x_Q),\qquad\om(x_Q)\le C2^{4k}\om(x).
+\]
+For $x\in Q$
+\[
+T_k(\om f)(x)-\om(x)T_kf(x)=T_k\bigl((\om-\om(x_Q))1_{5Q}f\bigr)(x)-(\om(x)-\om(x_Q))\,T_k(1_{5Q}f)(x).
+\]
+So the $L^2(Q)$ norm of this function is at most $C2^{-10k}\cdot2^{5k}L^{-1}\om(x_Q)\norm{1_{5Q}f}_{L^2}$. Its inner product with $1_Qg$ is at most
+\[
+C2^{-5k}L^{-1}\om(x_Q)\norm{1_{5Q}f}_{L^2}\norm{1_Qg}_{L^2}\le C2^{-k}L^{-1}\norm{1_{5Q}f}_\om\norm{1_Qg}_\om .
+\]
+We sum over $Q$ by the Cauchy--Schwarz inequality and then over $k$.
+\end{proof}
+
+\begin{lemma}\label{lem:bernstein}
+If $|b|\le1$ and $b^\vee$ is supported in $\ov B(0,1)$, then $|\partial^\bk b|\le C_\bk$ with absolute constants $C_\bk$.
+\end{lemma}
+
+\begin{proof}
+Let $\psi\in C_c^\infty(\R^2)$ be equal to $1$ in a neighbourhood of $\ov B(0,1)$. Then $b^\vee=\psi b^\vee$, so $b=\wh\psi*b$ and $|\partial^\bk b|\le\norm{\partial^\bk\wh\psi}_{L^1}$.
+\end{proof}
+
+\subsection{An amplifier}\label{subsec:amplifier}
+The next lemma is \cite[Lemma~2.4]{BF26}. For $y\in\R^2$, $r>0$, $\de\in(0,\frac1{16}]$ and a unit vector $\theta\in\R^2$ let
+\begin{equation}\label{eq:balls}
+z_\theta=y+\tfrac12r\theta,\qquad r_1=(\tfrac12+2\de)r,\qquad r_2=(\tfrac12+\de)r .
+\end{equation}
+
+\begin{lemma}\label{lem:amplifier}
+There is an absolute constant $c_2\in(0,1]$ such that for all $y,r,\de,\theta$ as above and every integer $N\ge1$ there is a function $\fa:\R^2\to\R$ with the following properties:
+\begin{enumerate}
+\item[(i)] $|\fa|\le1$ outside of $B(z_\theta,r_1)$;
+\item[(ii)] $\fa\ge\frac12\exp(c_2N\sqrt\de)$ on $B(z_\theta,r_2)$;
+\item[(iii)] $|\fa|\le4^N$;
+\item[(iv)] $\wh\fa$ is a finite complex measure supported in $\ov B(0,N/r_1)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $\Tch_N$ be the Chebyshev polynomial of degree $N$, so $\Tch_N(\cos t)=\cos(Nt)$ and $\Tch_N(\cosh t)=\cosh(Nt)$. Then $|\Tch_N|\le1$ on $[-1,1]$. For $0<t\le1$ we have $\cosh\sqrt t\le1+t$, so $\arcosh(1+t)\ge\sqrt t$ and $\Tch_N(1+t)\ge\frac12e^{N\sqrt t}$. Moreover $|\Tch_N|\le\cosh(N\arcosh2)\le(2+\sqrt3)^N\le4^N$ on $[0,2]$.
+
+There is a Schwartz function $\psi\ge0$ with $\supp\wh\psi\subset B(0,1)$, $(1+|x|^2)\psi(x)\le1$ and $c_\psi:=\inf_{B(0,1)}\psi>0$. For example, let $\psi=c|\wh{\psi_0}|^2$ with a small constant $c$ and with $0\le\psi_0\in C_c^\infty(B(0,\frac1{16}))$, $\int\psi_0=1$. We have $|\wh{\psi_0}(x)-1|\le2\pi|x|/16<\frac12$ for $|x|<1$, and $\wh\psi$ is supported in $B(0,\frac18)$. Let
+\[
+F(x)=1+(1-|x|^2)\psi(x),\qquad\fa(z_\theta+r_1x)=\Tch_N(F(x)).
+\]
+We have $|F-1|\le1$, so $0\le F\le2$ and (iii) holds. If $|x|\ge1$, then $0\le F(x)\le1$, and (i) follows. If $|x|<r_2/r_1=1-\de/(\frac12+2\de)$, then $1-|x|^2\ge1-|x|\ge\de$, and $F(x)-1\in[c_\psi\de,1]$. This gives (ii) with $c_2=\sqrt{c_\psi}$. Finally $\wh F$ is the sum of the Dirac measure at $0$ and of a function in $C_c^\infty(B(0,1))$. The Fourier transform of $F^k$ is a convolution power of $\wh F$, so for $k\le N$ it is a finite measure supported in $\ov B(0,N)$. After the change of variables we get (iv).
+\end{proof}
+
+We also need two facts about the discs in \eqref{eq:balls}. First,
+\begin{equation}\label{eq:strip}
+B(z_\theta,r_1)\setminus B(y,r)\subset\{x:(1-2\de-4\de^2)r<\ang{x-y,\theta}<(1+2\de)r\}.
+\end{equation}
+This is a strip of width at most $5\de r$ that is orthogonal to $\theta$. For the proof let $y=0$ and $t=\ang{x,\theta}$. If $|x|\ge r$ and $|x-\frac12r\theta|<r_1$, then $rt=|x|^2+\frac14r^2-|x-\frac12r\theta|^2>r^2(1+\frac14-(\frac12+2\de)^2)=r^2(1-2\de-4\de^2)$, and $t<\frac12r+r_1=(1+2\de)r$. Second, if $r\le|x-y|<(1+\frac12\de)r$ and $\theta$ is a unit vector with $|\theta-\theta_x|\le\de$, where $\theta_x=(x-y)/|x-y|$, then
+\begin{equation}\label{eq:caps}
+x\in B(z_\theta,r_2)\setminus B(y,r),
+\end{equation}
+because $|x-y-\frac12r\theta|\le|x-y-\frac12r\theta_x|+\frac12r\de<(1+\tfrac12\de)r-\tfrac12r+\tfrac12\de r=r_2$.
+
+\subsection{Enlargement of a disc}\label{subsec:enlarge}
+The following lemma is the version of \cite[Lemma~2.1]{BF26} that we need. In \cite{BF26} the frequency set has holes on all segments of a certain length. Here we have a frequency $\xi_0$ at which one scale is not circular, and we pay for this with a multiplier $m$ that is not small near $\xi_0$, but very small near all large circles.
+
+\begin{lemma}\label{lem:enlarge}
+Let $\ka_0,r_*\in(0,1)$. There are $\de\in(0,\frac1{16})$, $C_4,C_5\ge1$ and $c_5,c_6\in(0,1)$, depending only on $\Ga,\ka_0,r_*$, such that the following holds. Let $\La'$ be a model set, $\la\ge1$, $Y=\la\La'$, $C_5\le\vrho\le c_6\la$ and $r_*\le r\le3$. Let $\xi_0\in B(0,2\la/c_\Ga)$ be a point with $\dist(\xi_0,Y)\le3$ at which the scale $\vrho$ is $\ka_0$-non-circular for $Y$. Then there is a smooth function $m$ with
+\[
+0\le m\le1,\qquad m\ge\tfrac12\ \text{ on }B(\xi_0,2),\qquad\supp m^\vee\subset\ov B(0,\tfrac14\de r),
+\]
+such that for all $y\in\R^2$ and all $u\in L^2(\R^2)$ with $\supp\wh u\subset Y(1)$
+\begin{equation}\label{eq:enlarge}
+\norm{m(D)u}_{L^2(B(y,(1+\frac12\de)r))}\le C_4e^{C_4\vrho}\norm u_{L^2(B(y,(1+\frac14\de)r))}+C_4e^{-c_5\vrho}\norm u_{(y)} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Step 0: the parameters.} Let $\phi\in C_c^\infty(B(0,1))$ be a fixed even function with $\phi\ge0$ and $\int\phi=1$. Then $\wh\phi$ is real, and
+\begin{equation}\label{eq:phi}
+\wh\phi(\eta)\ge1-2\pi^2|\eta|^2,\qquad|\wh\phi(\eta)|\le(1+c_\phi|\eta|^2)^{-1}
+\end{equation}
+for all $\eta\in\R^2$ and some absolute $c_\phi\in(0,1)$. The first inequality follows from $1-\cos t\le\frac12t^2$. The second one holds for small $\eta$ since the Taylor polynomial of degree two of $\wh\phi$ at $0$ is $1$ minus a positive definite quadratic form, for large $\eta$ since $\wh\phi$ is a Schwartz function, and in between since $|\wh\phi(\eta)|<1$ for $\eta\ne0$, if $c_\phi$ is small.
+
+Let $c_1,C_2,\gamma_0$ be the constants of Lemma~\ref{lem:holes}, $c_2$ the constant of Lemma~\ref{lem:amplifier} and $C_K$ the constant of Theorem~B. We put
+\begin{gather*}
+c_3=\frac{c_1}{16},\qquad C_3=C_K\log\frac{C_K}{\gamma_0},\qquad c_4=\min\Bigl(\frac14,\frac{c_2c_3}{40C_3C_2}\Bigr),\\
+D_*=1+\frac{80c_3}{c_4^2\sqrt{c_\phi}},\qquad N_*=N_\Ga(D_*+4),\qquad q=2\Bigl\lceil\frac5{\ka_0^2c_\phi}\Bigr\rceil .
+\end{gather*}
+All these numbers depend only on $\Ga$ and $\ka_0$. Then we choose $\mu\in(0,\ka_0/32)$, depending only on these numbers, so small that
+\begin{equation}\label{eq:Theta}
+\Theta:=\log_2\frac{\ka_0}{16\mu}\ \ge\ \max\Bigl(1,\frac{160N_*q\,c_3}{c_4^2}\Bigr).
+\end{equation}
+It is important that $D_*$, $N_*$ and $q$ do not depend on $\mu$. Finally let
+\[
+\de=c_4^2\mu,\qquad H=\mu\vrho,\qquad N=\lfloor c_3rH\rfloor .
+\]
+In the rest of the proof $C$ and $c$ may depend on $\Ga,\ka_0,r_*$, and hence also on $\mu$ and $\de$. A statement ``for large $\vrho$'' means that it holds for $\vrho\ge C_5$, if $C_5$ is large enough depending on $\Ga,\ka_0,r_*$. For example, $N\ge1$ for large $\vrho$, since $c_3rH\ge c_3r_*\mu\vrho$.
+
+\emph{Step 1: the multiplier.} Let $s=\frac18\de r$ and
+\[
+m_{\mathrm{loc}}(\xi)=\wh\phi\Bigl(\frac{s(\xi-\xi_0)}{10N}\Bigr)^{10N}\ge0 .
+\]
+The kernel of $\wh\phi(s\,\cdot/(10N))$ is supported in $B(0,s/(10N))$. So the kernel of $m_{\mathrm{loc}}$ is supported in $B(0,s)$. By \eqref{eq:phi} $m_{\mathrm{loc}}(\xi)\le2^{-10N}$ if $\sqrt{c_\phi}\,s|\xi-\xi_0|\ge10N$. Since $10N/s\le80c_3H/\de=80c_3\vrho/c_4^2$, we get
+\begin{equation}\label{eq:mloc}
+m_{\mathrm{loc}}(\xi)\le2^{-10N}\qquad\text{for }|\xi-\xi_0|\ge(D_*-1)\vrho .
+\end{equation}
+
+Let $\cC_*$ be the set of all circles $S\in\la\cC'$ with $\rad(S)\ge\vrho$ that meet $B(\xi_0,(D_*+1)\vrho)$. We claim that $\#\cC_*\le N_*$. There is $z\in\La'$ with $|\la z-\xi_0|\le3$, and $|z|\le2/c_\Ga+3<4/c_\Ga$. The circles in $\cC_*$ meet $B(\la z,(D_*+4)\vrho)$. So the claim follows from Lemma~\ref{lem:models}(b) for $\La'$ at the scale $\vrho/\la\le1$.
+
+Let $S\in\cC_*$. We rescale the normalised equation of $S$ and put
+\[
+\tilde g(\ze)=\vrho^{-1}g_S(\xi_0+\vrho\ze)=a|\ze|^2+2\re(\bar b\ze)+e .
+\]
+By \eqref{eq:rescale} we have $|a|=\vrho/\rad(S)\le1$ and $|b|^2-ae=1$. Since $\vrho$ is $\ka_0$-non-circular at $\xi_0$, \eqref{eq:gdist} gives $|e|=|g_S(\xi_0)|/\vrho\ge\ka_0$. So
+\begin{equation}\label{eq:be}
+\frac{|b|^2}{e^2}=\frac{1+ae}{e^2}\le\frac1{\ka_0^2}+\frac1{\ka_0}\le\frac2{\ka_0^2} .
+\end{equation}
+We define
+\[
+F_S(\xi_0+\vrho\ze)=e^{-2}\,\tilde g(\ze)\,\tilde g(-\ze)\,\wh\phi(\ze)^q .
+\]
+This function is real, it is even in $\ze$, and $F_S(\xi_0)=1$. We have
+\[
+\frac{\tilde g(\ze)\tilde g(-\ze)}{e^2}=\Bigl(1+\frac{a|\ze|^2}e\Bigr)^2-\frac{4(\re\bar b\ze)^2}{e^2},
+\]
+and by \eqref{eq:be} the absolute value is at most $(1+|\ze|^2/\ka_0)^2+8|\ze|^2/\ka_0^2\le(1+5|\ze|^2/\ka_0^2)^2$. On the other hand \eqref{eq:phi}, Bernoulli's inequality and the choice of $q$ give
+\begin{equation}\label{eq:phiq}
+|\wh\phi(\ze)|^q\le\bigl(1+\tfrac q2c_\phi|\ze|^2\bigr)^{-2}\le\bigl(1+5|\ze|^2/\ka_0^2\bigr)^{-2} .
+\end{equation}
+So $|F_S|\le1$. The coefficients $a/e$ and $b/e$ are bounded in terms of $\ka_0$. Since $F_S$ is even in $\ze$, it follows that
+\begin{equation}\label{eq:Fat0}
+|F_S(\xi_0+\vrho\ze)-1|\le C|\ze|^2\qquad\text{for }|\ze|\le1 .
+\end{equation}
+Now let $\xi=\xi_0+\vrho\ze\in S^{(2H)}$. By \eqref{eq:gdist} $|\tilde g(\ze)|\le2\mu(2+2\mu)\le8\mu$. By \eqref{eq:be}
+\[
+\frac{|\tilde g(-\ze)|}{|e|}\le1+\frac{|\ze|^2}{\ka_0}+\frac{2\sqrt2|\ze|}{\ka_0}\le2+\frac{3|\ze|^2}{\ka_0^2}\le2\Bigl(1+\frac{5|\ze|^2}{\ka_0^2}\Bigr).
+\]
+Together with \eqref{eq:phiq} and $|e|\ge\ka_0$ this gives
+\begin{equation}\label{eq:Fsmall}
+|F_S|\le\frac{16\mu}{\ka_0}=2^{-\Theta}\qquad\text{on }S^{(2H)} .
+\end{equation}
+The kernel of $\wh\phi((\xi-\xi_0)/\vrho)^q$ is supported in $B(0,q/\vrho)$, and multiplication by a polynomial in $\xi$ corresponds to a differential operator acting on the kernel. So the kernel of $F_S$ is supported in $B(0,q/\vrho)$. Let $p$ be the even integer $2\lceil5N/\Theta\rceil$, so that $10N/\Theta\le p\le10N/\Theta+2$, and let
+\[
+m=m_{\mathrm{loc}}\prod_{S\in\cC_*}F_S^p .
+\]
+Then $0\le m\le1$. The kernel of the product over $\cC_*$ is supported in a disc about $0$ of radius
+\[
+\frac{N_*pq}\vrho\le N_*q\Bigl(\frac{10N}{\Theta\vrho}+\frac2\vrho\Bigr)\le\frac{10N_*q\,c_3r\mu}\Theta+\frac{2N_*q}\vrho\le\frac{c_4^2\mu r}{16}+\frac{2N_*q}\vrho\le\frac{\de r}8
+\]
+for large $\vrho$, where we used \eqref{eq:Theta}. So $m^\vee$ is supported in $\ov B(0,s+\frac18\de r)=\ov B(0,\frac14\de r)$. On $B(\xi_0,2)$ we have by \eqref{eq:phi} and Bernoulli's inequality $m_{\mathrm{loc}}\ge1-10N\cdot2\pi^2\cdot4s^2/(10N)^2\ge\frac34$, because $s\le\frac3{128}$. By \eqref{eq:Fat0} with $|\ze|\le2/\vrho$ we have $\prod_{S\in\cC_*}F_S^p\ge1-CN_*p\vrho^{-2}\ge\frac34$ for large $\vrho$, since $p\le C\vrho$. So $m\ge\frac12$ on $B(\xi_0,2)$.
+
+\emph{Step 2: the frequencies at which $m$ is not small.} Let
+\[
+Y^*=\Bigl(Y\setminus\bigcup\{S^{(H)}:S\in\la\cC',\ \rad(S)\ge\vrho\}\Bigr)\cap B(\xi_0,D_*\vrho).
+\]
+We claim that
+\begin{equation}\label{eq:msmall}
+m(\xi)\le2^{-10N}\qquad\text{if }\dist(\xi,Y)\le4\ \text{ and }\ \dist(\xi,Y^*)>4 .
+\end{equation}
+There is $\xi_1\in Y$ with $|\xi-\xi_1|\le4$, and $\xi_1\notin Y^*$. If $|\xi_1-\xi_0|\ge D_*\vrho$, then $|\xi-\xi_0|\ge(D_*-1)\vrho$ for large $\vrho$, and we use \eqref{eq:mloc}. Otherwise $\xi_1\in S^{(H)}$ for some $S\in\la\cC'$ with $\rad(S)\ge\vrho$. This circle meets $B(\xi_0,D_*\vrho+H)$, so $S\in\cC_*$. For large $\vrho$ we have $4\le H$, hence $\xi\in S^{(2H)}$, and \eqref{eq:Fsmall} gives $F_S(\xi)^p\le2^{-\Theta p}\le2^{-10N}$. This proves \eqref{eq:msmall}.
+
+We choose smooth functions $\psi,\psi_2:\R^2\to[0,1]$, whose derivatives are bounded by absolute constants, such that $\psi=1$ on $Y^*(6)$, $\psi=0$ outside of $Y^*(8)$, $\psi_2=1$ on $Y(1)$ and $\psi_2=0$ outside of $Y(3)$. Let $\tilde m=m(1-\psi)\psi_2$. If $\xi\in\supp\tilde m$, then \eqref{eq:msmall} applies to all points of $\ov B(\xi,1)$. By Lemma~\ref{lem:bernstein} all derivatives of $m$ are bounded by absolute constants. We use the following elementary fact: \emph{if $|f|\le\eps_0\le1$ on $\ov B(\xi,1)$ and the derivatives of $f$ of order at most $20$ are bounded by $C'$ there, then $|\partial^\bk f(\xi)|\le C\eps_0^{1/2}$ for $|\bk|\le10$, where $C$ depends only on $C'$.} To see this, let $e$ be a unit vector and $t=\eps_0^{1/20}$. The Taylor polynomial of degree $19$ at $0$ of $\tau\mapsto f(\xi+\tau e)$ is bounded by $\eps_0+CC't^{20}\le C\eps_0$ on $[0,t]$, so its coefficient of $\tau^j$ is at most $C\eps_0t^{-j}\le C\eps_0^{1/2}$ for $j\le10$. The derivatives $\partial^\bk f(\xi)$ with $|\bk|=j$ are linear combinations of the $j$-th derivatives of $f$ in finitely many directions $e$. Applying this to $f=m$ and $\eps_0=2^{-10N}$ and using the product rule we get
+\begin{equation}\label{eq:mtilde}
+|\partial^\bk\tilde m|\le C2^{-5N}\qquad\text{for }|\bk|\le10 .
+\end{equation}
+If $\supp\wh u\subset Y(1)$, then $\psi_2=1$ on $\supp\wh u$, and therefore
+\begin{equation}\label{eq:msplit}
+m(D)u=(m\psi)(D)u+\tilde m(D)u .
+\end{equation}
+
+\emph{Step 3: the estimate in a cap.} Let $\phi_1$ be a fixed Schwartz function with $\supp\wh{\phi_1}\subset B(0,1)$ and $|\phi_1|\ge1$ on $B(0,4)$, and let $\phi_y=\phi_1(\cdot-y)$. (For example, a multiple of the Fourier transform of a non-negative function in $C_c^\infty(B(0,\frac1{64}))$.) Let $y\in\R^2$, let $u$ be as in the lemma and
+\[
+v=\phi_y\cdot(m\psi)(D)u .
+\]
+Then $\wh v$ vanishes outside of $Y^*(9)$. As $|\phi_1(x)|^2\le C\ang x^{-8}$, Lemma~\ref{lem:multipliers}(a) for the norm $\norm\cdot_{(y)}$ gives
+\begin{equation}\label{eq:vbound}
+\norm v_{L^2}\le C\norm u_{(y)},\qquad\norm{\phi_y\,\tilde m(D)u}_{L^2}\le C2^{-5N}\norm u_{(y)} .
+\end{equation}
+
+Let $\theta$ be a unit vector, let $\fa$ be the function of Lemma~\ref{lem:amplifier} for $y,r,\de,\theta$ and $N$, and let
+\[
+E=B(z_\theta,r_1)\setminus B(y,r),\qquad E'=B(z_\theta,r_2)\setminus B(y,r).
+\]
+The Fourier transform of $\fa v$ is $\wh\fa*\wh v$. It vanishes outside of $Y^*(9+N/r_1)$, and $N/r_1\le2c_3H=\frac18c_1H$. So for large $\vrho$ it vanishes on the set
+\[
+\Om=\{\xi\in\R^2:\dist(\xi,Y^*)\ge\tfrac12c_1H\}.
+\]
+We claim that
+\begin{equation}\label{eq:thick}
+|I\cap\Om|\ge\gamma_0\ell\qquad\text{for every segment }I\text{ of length }\ell:=C_2(H\vrho)^{1/2}=C_2\mu^{1/2}\vrho .
+\end{equation}
+If $I$ does not meet $B(\xi_0,(D_*+1)\vrho)$, then $I\subset\Om$, because $Y^*\subset B(\xi_0,D_*\vrho)$ and $\frac12c_1H\le\vrho$. Otherwise $I\subset B(\xi_0,(D_*+1)\vrho+\ell)$. If $c_6$ is small enough, depending on $\Ga,\ka_0,r_*$, then $\vrho\le c_6\la$ implies $I\subset B(0,3\la/c_\Ga)$ and $\ell\le\la$. We apply Lemma~\ref{lem:holes} to $\La'$, to the segment $\la^{-1}I$ and to the numbers $H/\la$ and $\vrho/\la$. With the set $\La^*$ of that lemma we have $Y^*\subset\la\La^*$, and \eqref{eq:thick} follows.
+
+Let $h=1_E\fa v$. By \eqref{eq:strip} $h$ vanishes outside of a strip of width at most $5\de r$ that is orthogonal to $\theta$. So for every line parallel to $\theta$ the restriction of $\wh h$ to this line is the Fourier transform of a function of one variable that vanishes outside of an interval of length at most $5\de r$. This function is obtained from $h$ by the partial Fourier transform in the direction orthogonal to $\theta$, and it belongs to $L^2(\R)$ for almost every line. By \eqref{eq:thick} we can apply Theorem~B on almost every such line, with $\la=5\de r$ there and with $\gamma=\gamma_0$. After integration over the lines we get
+\begin{equation}\label{eq:slab}
+\norm h_{L^2}=\norm{\wh h}_{L^2}\le e^{C_3(1+5\de r\ell)}\norm{\wh h}_{L^2(\Om)} .
+\end{equation}
+On $\Om$ we have $\wh h=\wh{\fa v}-(1_{\R^2\setminus E}\,\fa v)^\wedge=-(1_{\R^2\setminus E}\,\fa v)^\wedge$. Since $\R^2\setminus E=B(y,r)\cup(\R^2\setminus B(z_\theta,r_1))$, Lemma~\ref{lem:amplifier} gives
+\[
+\tfrac12e^{c_2N\sqrt\de}\norm v_{L^2(E')}\le\norm h_{L^2}\le e^{C_3(1+5\de r\ell)}\bigl(4^N\norm v_{L^2(B(y,r))}+\norm v_{L^2}\bigr).
+\]
+Now we compare the exponents. We have $\de^{1/2}=c_4\mu^{1/2}$, so $\de\mu^{1/2}=c_4\de^{1/2}\mu$, and
+\[
+5C_3\de r\ell=5C_3C_2\,\de\mu^{1/2}r\vrho=5C_3C_2c_4\sqrt\de\,rH\le\tfrac18c_2c_3\sqrt\de\,rH
+\]
+by the choice of $c_4$, while $c_2N\sqrt\de\ge c_2c_3\sqrt\de\,rH-1$. This is the key point of the method of \cite{BF26}: the thickness of the strip costs a factor whose exponent is proportional to $\de$, or here to $c_4\sqrt\de$, and the amplifier gains a factor whose exponent is proportional to $\sqrt\de$. We obtain
+\begin{equation}\label{eq:cap}
+\norm v_{L^2(E')}\le Ce^{-\frac12c_2c_3\sqrt\de\,rH}\bigl(4^N\norm v_{L^2(B(y,r))}+\norm v_{L^2}\bigr).
+\end{equation}
+
+\emph{Step 4: end of the proof.} Choose at most $10/\de$ unit vectors $\theta$ such that every unit vector has distance at most $\de$ from one of them. By \eqref{eq:caps} the corresponding sets $E'$ together with $B(y,r)$ cover the disc $B(y,(1+\frac12\de)r)$. So \eqref{eq:cap} gives, with $c=\frac12c_2c_3\sqrt\de\,r_*\mu$,
+\[
+\norm v_{L^2(B(y,(1+\frac12\de)r))}\le C4^N\norm v_{L^2(B(y,r))}+Ce^{-c\vrho}\norm v_{L^2} .
+\]
+We have $1\le|\phi_y|\le C$ on $B(y,4)$, and $(1+\frac12\de)r<4$. By \eqref{eq:msplit} $v=\phi_ym(D)u-\phi_y\tilde m(D)u$. With \eqref{eq:vbound} we get
+\[
+\norm{m(D)u}_{L^2(B(y,(1+\frac12\de)r))}\le C4^N\norm{m(D)u}_{L^2(B(y,r))}+C\bigl(4^N2^{-5N}+e^{-c\vrho}\bigr)\norm u_{(y)} .
+\]
+Here $4^N2^{-5N}=2^{-3N}$, and $c_3r_*\mu\vrho-1\le N\le3c_3\mu\vrho$. So $4^N\le e^{C\vrho}$ and $2^{-3N}\le Ce^{-c'\vrho}$ with $c'>0$ depending on $\Ga,\ka_0,r_*$. Finally, on $B(y,r)$ the function $m(D)u$ is equal to $m(D)(1_{B'}u)$ with $B'=B(y,(1+\frac14\de)r)$, because the kernel of $m(D)$ is supported in $\ov B(0,\frac14\de r)$; up to a null set we can take the open disc here. As $|m|\le1$, we obtain $\norm{m(D)u}_{L^2(B(y,r))}\le\norm u_{L^2(B')}$. This proves \eqref{eq:enlarge}.
+\end{proof}
+
+\subsection{From small discs to large discs}\label{subsec:chain}
+We apply Lemma~\ref{lem:enlarge} several times, with increasing scales. The number of the scales depends only on $\Ga,\ka_0,r_*$. It does not depend on the size $\eps$ of the error that we allow.
+
+\begin{lemma}\label{lem:chain}
+Let $\ka_0,r_*\in(0,1)$. There are $k_*\in\N$, $C_6\ge2$, $c_6,c_7\in(0,1)$, depending only on $\Ga,\ka_0,r_*$, and for every $\eps\in(0,1)$ there is a number $\vrho_*(\eps)\ge1$, depending only on $\Ga,\ka_0,r_*,\eps$, such that the following holds. Let $\La'$ be a model set, $\la\ge1$, $Y=\la\La'$ and $R\le c_6\la$. Let $\xi_0\in B(0,2\la/c_\Ga)$ be a point with $\dist(\xi_0,Y)\le3$, and suppose that there are $k_*$ numbers
+\[
+\vrho_*(\eps)\le\vrho_1<\dots<\vrho_{k_*}\le R,\qquad\vrho_{j+1}\ge C_6\vrho_j,
+\]
+that are $\ka_0$-non-circular for $Y$ at $\xi_0$. Let $p_{\xi_0}(\xi)=\wh\phi(r_*(\xi-\xi_0)/100)$ with the function $\phi$ from \eqref{eq:phi}. Then there is a real function $a_{\xi_0}$ with
+\begin{equation}\label{eq:adecay}
+|\partial^\bk a_{\xi_0}(\xi)|\le C_{\bk,l}\ang{\xi-\xi_0}^{-l}\ \text{ for all }\bk,l,\qquad a_{\xi_0}\ge c_7\ \text{ on }B(\xi_0,2),
+\end{equation}
+such that for all $y\in\R^2$ and all $u\in L^2(\R^2)$ with $\supp\wh u\subset Y(1)$
+\begin{equation}\label{eq:chain}
+\norm{a_{\xi_0}(D)u}_{L^2(B(y,3))}\le K_1\norm{p_{\xi_0}(D)u}_{L^2(B(y,r_*))}+\eps\norm{p_{\xi_0}(D)u}_{(y)} .
+\end{equation}
+The constants $C_{\bk,l}$ depend only on $\bk,l,\Ga,\ka_0,r_*$. The constant $K_1$ depends only on $\Ga,\ka_0,r_*$ and $R$.
+\end{lemma}
+
+\begin{proof}
+Let $\de,C_4,C_5,c_5,c_6$ be the constants of Lemma~\ref{lem:enlarge} for $\ka_0$ and $\frac12r_*$ in place of $r_*$. Let
+\[
+\bar r_0=3,\qquad \bar r_j=\bar r_{j-1}\,\frac{1+\frac14\de}{1+\frac12\de},\qquad r^{(j)}=\frac{\bar r_{j-1}}{1+\frac12\de}\qquad(j\ge1),
+\]
+and let $k_*$ be the first index with $\bar r_{k_*}\le r_*$. For $j\le k_*$ we have $r_*<\bar r_{j-1}\le3$, so $\frac12r_*\le r^{(j)}\le3$. Let $m_j$ be the multiplier of Lemma~\ref{lem:enlarge} for the scale $\vrho_j$ and the radius $r^{(j)}$; for this we choose $\vrho_*(\eps)\ge C_5$. We put $a_{\xi_0}=m_1m_2\cdots m_{k_*}p_{\xi_0}$. The functions $m_j$ have bounded derivatives by Lemma~\ref{lem:bernstein}, and $\wh\phi$ is a Schwartz function. This gives the first part of \eqref{eq:adecay}. By \eqref{eq:phi} we have $p_{\xi_0}\ge0.9$ on $B(\xi_0,2)$, so there $a_{\xi_0}\ge0.9\cdot2^{-k_*}=:c_7$.
+
+Let $u_{k_*}=p_{\xi_0}(D)u$ and $u_{j-1}=m_j(D)u_j$ for $j=k_*,\dots,1$, so that $u_0=a_{\xi_0}(D)u$. The Fourier transforms of all $u_j$ vanish outside of $Y(1)$. Since $(1+\frac12\de)r^{(j)}=\bar r_{j-1}$ and $(1+\frac14\de)r^{(j)}=\bar r_j$, \eqref{eq:enlarge} gives
+\[
+\norm{u_{j-1}}_{L^2(B(y,\bar r_{j-1}))}\le K^{(j)}\norm{u_j}_{L^2(B(y,\bar r_j))}+\eps_j\norm{u_j}_{(y)},\qquad K^{(j)}=C_4e^{C_4\vrho_j},\ \eps_j=C_4e^{-c_5\vrho_j} .
+\]
+By Lemma~\ref{lem:multipliers}(a) and Lemma~\ref{lem:bernstein} we have $\norm{u_j}_{(y)}\le C'^{k_*}\norm{u_{k_*}}_{(y)}$ with an absolute constant $C'\ge1$. We insert these inequalities into each other, starting with $j=1$. As $\bar r_{k_*}\le r_*$, we get \eqref{eq:chain} with $K_1=K^{(1)}\cdots K^{(k_*)}$ and with
+\[
+C'^{k_*}\sum_{j=1}^{k_*}K^{(1)}\cdots K^{(j-1)}\,\eps_j\qquad\text{in place of }\eps .
+\]
+Let $C_6=\max(2,4C_4/c_5)$. Then $\vrho_1+\dots+\vrho_{j-1}\le2\vrho_{j-1}\le2\vrho_j/C_6$, and therefore
+\[
+K^{(1)}\cdots K^{(j-1)}\eps_j\le C_4^{k_*}\exp\bigl(2C_4\vrho_j/C_6-c_5\vrho_j\bigr)\le C_4^{k_*}e^{-\frac12c_5\vrho_j}\le C_4^{k_*}e^{-\frac12c_5\vrho_1} .
+\]
+So the sum above is at most $\eps$ if $\vrho_1\ge\vrho_*(\eps)$ and $\vrho_*(\eps)$ is large. Finally $K^{(1)}\cdots K^{(k_*)}\le C_4^{k_*}e^{2C_4R}$, and we can replace $K_1$ by this number, which depends only on $\Ga,\ka_0,r_*,R$.
+\end{proof}
+
+\subsection{All good frequencies together}\label{subsec:together}
+In the next lemma the scales $\vrho_j$ may depend on the frequency $\xi_0$. This is possible because the inequalities \eqref{eq:chain} for different $\xi_0$ can be added without a loss.
+
+\begin{lemma}\label{lem:together}
+Let $\ka_0,r_*,\eps\in(0,1)$, let $k_*,C_6,c_6,\vrho_*(\eps)$ be as in Lemma~\ref{lem:chain}, and let $\La'$, $\la$, $Y=\la\La'$ and $R\le c_6\la$ be as there. Let $\cG'$ be the set of all points $\xi_0$ that satisfy the assumptions of Lemma~\ref{lem:chain}, for some numbers $\vrho_1,\dots,\vrho_{k_*}$ that may depend on $\xi_0$. Let $\eta$ be a real smooth function with $\supp\eta\subset\cG'$ and $|\partial^\bk\eta|\le B_0$ for $|\bk|\le10$. For every square $Q$ of the tiling of $\R^2$ by unit squares let $y_Q$ be a point with $Q\subset B(y_Q,3)$, and let
+\[
+\cU=\bigcup_QB(y_Q,2r_*).
+\]
+Then for every admissible weight $\om$ and all $u\in L^2(\R^2)$ with $\supp\wh u\subset Y(1)$
+\begin{equation}\label{eq:together}
+\norm{\eta(D)u}_\om^2\le C_7\bigl(K_1^2\norm{1_{\cU}u}_\om^2+\eps^2\norm u_\om^2\bigr).
+\end{equation}
+Here $C_7$ depends only on $\Ga,\ka_0,r_*,B_0,C_\om$. It does not depend on $\eps$ and $R$. The constant $K_1$ is the one from Lemma~\ref{lem:chain}.
+\end{lemma}
+
+\begin{proof}
+In this proof $C$ may depend on $\Ga,\ka_0,r_*,B_0,C_\om$. The set $\cG'$ is bounded. Let $\Xi$ be a maximal subset of $\supp\eta$ whose points have mutual distances at least $1$. It is finite, and every point of $\supp\eta$ has distance less than $1$ from $\Xi$. For $\xi_0\in\Xi$ let $a_{\xi_0}$ be the function of Lemma~\ref{lem:chain}. By \eqref{eq:adecay} the function $\cS=\sum_{\xi_0\in\Xi}a_{\xi_0}^2$ has bounded derivatives, and $\cS\ge c_7^2$ on the set of all points with distance less than $1$ from $\supp\eta$. So the functions $b_{\xi_0}=\eta\,a_{\xi_0}/\cS$ (with $b_{\xi_0}=0$ outside of $\supp\eta$) are smooth and satisfy $|\partial^\bk b_{\xi_0}(\xi)|\le C\ang{\xi-\xi_0}^{-2}$ for $|\bk|\le10$, and hence
+\[
+\sum_{\xi_0\in\Xi}|\partial^\bk b_{\xi_0}(\xi)|^2\le C,\qquad\eta=\sum_{\xi_0\in\Xi}b_{\xi_0}a_{\xi_0} .
+\]
+By Lemma~\ref{lem:multipliers}(b), and since $\om\le C\om(y_Q)$ on $Q$ and $Q\subset B(y_Q,3)$,
+\[
+\norm{\eta(D)u}_\om^2\le C\sum_{\xi_0\in\Xi}\norm{a_{\xi_0}(D)u}_\om^2\le C\sum_{\xi_0\in\Xi}\sum_Q\om(y_Q)\norm{a_{\xi_0}(D)u}_{L^2(B(y_Q,3))}^2 .
+\]
+We use \eqref{eq:chain} with $y=y_Q$, and have to bound the sums
+\[
+\Si_1=\sum_{\xi_0\in\Xi}\sum_Q\om(y_Q)\norm{p_{\xi_0}(D)u}_{L^2(B(y_Q,r_*))}^2,\qquad\Si_2=\sum_{\xi_0\in\Xi}\sum_Q\om(y_Q)\norm{p_{\xi_0}(D)u}_{(y_Q)}^2 .
+\]
+The kernel of $p_{\xi_0}(D)$ is supported in $B(0,r_*/100)$. So on $B(y_Q,r_*)$ we can replace $u$ by $1_{B(y_Q,2r_*)}u$. As $\sum_{\xi_0\in\Xi}|p_{\xi_0}(\xi)|^2\le C$, Plancherel's theorem gives
+\[
+\Si_1\le C\sum_Q\om(y_Q)\norm{1_{B(y_Q,2r_*)}u}_{L^2}^2\le C\sum_Q\norm{1_{B(y_Q,2r_*)}u}_\om^2\le C\norm{1_{\cU}u}_\om^2 .
+\]
+In the last step we used that every point is contained in a bounded number of the discs $B(y_Q,2r_*)$, because $y_Q$ has distance less than $3$ from $Q$. For $\Si_2$ we use Lemma~\ref{lem:multipliers}(a) for the family $(p_{\xi_0})_{\xi_0\in\Xi}$ and the norm $\norm\cdot_{(y_Q)}$, and get
+\[
+\Si_2\le C\sum_Q\om(y_Q)\norm u_{(y_Q)}^2=C\int\Bigl(\sum_Q\om(y_Q)\ang{x-y_Q}^{-8}\Bigr)|u(x)|^2\,dx\le C\norm u_\om^2 ,
+\]
+because $\om(y_Q)\le C\ang{x-y_Q}^4\om(x)$ and $\sum_Q\ang{x-y_Q}^{-4}\le C$.
+\end{proof}
+
+\section{All scales, for a linear phase}\label{sec:allscales}
+
+\subsection{Statement}\label{subsec:linearstatement}
+We combine the estimates of Section~\ref{sec:onescale} for all scales. The result is an uncertainty principle for functions whose frequencies lie near a model set, if a positive proportion of the scales is not circular at each of these frequencies. The set of these scales may be different for different frequencies. Of the set in the variable $x$ we need only the usual porosity on discs.
+
+\begin{proposition}\label{prop:linear}
+Let $\ka,\al,\nu\in(0,1)$. There are $\be_0>0$ and $K_0,C\ge1$, depending only on $\Ga,\ka,\al,\nu$, with the following property. Let $\La'$ be a model set, $M>0$, $\bar n\in\N$, $t_{\max}=2^{\bar n}t_{\min}$, $t_{\min}M\ge K_0$, and
+\[
+s_j=\frac{2^j}{t_{\max}M}\qquad(0\le j\le\bar n),\qquad\text{so that }s_{\bar n}=\frac1{t_{\min}M}\le1 .
+\]
+Let $Z\subset B(0,3/(2c_\Ga))$ be a Borel set such that for every $\ze\in Z$
+\begin{enumerate}
+\item[(a)] $\dist(\ze,\La')\le s_0$, and
+\item[(b)] at least $\al\bar n$ of the scales $s_0,\dots,s_{\bar n}$ are $\ka$-non-circular for $\La'$ at $\ze$.
+\end{enumerate}
+Let $X_1\subset\R^2$ be a Borel set such that for every $t\in[t_{\min},t_{\max}]$ every disc of radius $t$ contains a disc of radius $\nu t$ that is disjoint from $X_1$. If $F\in L^2(\R^2)$ vanishes outside of $Z$ and
+\[
+f(x)=\int_Ze^{2\pi iM\ang{x,\ze}}F(\ze)\,d\ze ,
+\]
+then
+\begin{equation}\label{eq:linear}
+\int_{X_1}|f|^2\,dx\le C2^{-2\be_0\bar n}\norm f_{L^2}^2=C2^{-2\be_0\bar n}M^{-2}\norm F_{L^2}^2 .
+\end{equation}
+\end{proposition}
+
+The equality in \eqref{eq:linear} is Plancherel's theorem. If $\cC=\emptyset$, then every scale is non-circular at every point, and by Lemma~\ref{lem:follow} model sets are porous on lines. In this case the proposition follows from Cohen's theorem.
+
+\subsection{Parameters and good levels}\label{subsec:levels}
+We begin with the proof. The parameters are chosen in the following order.
+\begin{enumerate}
+\item[(1)] $\ka_0=\ka/4$ and $r_*=\nu/3$. Then $k_*$, $C_6$, $c_6$ and the function $\vrho_*(\eps)$ are given by Lemma~\ref{lem:chain}. Let $C_7$ be the constant of Lemma~\ref{lem:together} for certain absolute constants $B_0$ and $C_\om$, which will be clear from the proof. Let $k_*'=k_*(\lceil\log_2C_6\rceil+1)$ and
+\begin{equation}\label{eq:c8}
+c_8=1-\Bigl(\frac{1+r_*}{1+2r_*}\Bigr)^4\in(0,1).
+\end{equation}
+\item[(2)] $\eps\in(0,1)$ and then $l_0\in\N$, such that $2^{l_0}\ge\vrho_*(\eps)$, $L:=\ka2^{l_0}/4\ge1$ and
+\begin{equation}\label{eq:epsL}
+C_8\bigl(C_7\eps^2+L^{-2}\bigr)\le\frac\al4 .
+\end{equation}
+Here $C_8$ is an absolute constant that will appear in \eqref{eq:onestep}. Since $C_7$ does not depend on $\eps$ and $l_0$, we can first choose $\eps$ and then $l_0$.
+\item[(3)] $l_1>l_0$ with $l_1-l_0+1\ge2k_*'/\al$. We put $R=2^{l_1}$ and $K_0=R/c_6$. Let $K_1$ be the constant of Lemma~\ref{lem:chain} for this $R$.
+\item[(4)] $c_*\in(0,1]$ with $c_*\le c_8/(C_8C_7K_1^2)$.
+\end{enumerate}
+All these numbers depend only on $\Ga,\ka,\al,\nu$. We may assume that $X_1\ne\emptyset$ and that $\bar n\ge4l_1/\al$. In the remaining cases \eqref{eq:linear} is trivial, if $C$ is large.
+
+For $0\le i\le\bar n$ let
+\[
+t_i=2^{-i}t_{\max},\qquad\la_i=t_iM\ge K_0,\qquad Y_i=\la_i\La' .
+\]
+If we write $x=t_i\tilde x$, then the frequencies of $f$ with respect to $\tilde x$ lie in $\la_iZ$, and by (a)
+\begin{equation}\label{eq:spectrum}
+\la_iZ\subset Y_i(\la_is_0)=Y_i(2^{-i})\subset Y_i(1).
+\end{equation}
+The scale $2^l$ for $Y_i$ corresponds to the scale $2^l/\la_i=s_{i+l}$ for $\La'$.
+
+For $\ze\in Z$ let $\cJ(\ze)$ be the set of all $j\in\{0,\dots,\bar n\}$ for which $s_j$ is $\ka$-non-circular for $\La'$ at $\ze$. By (b) $\#\cJ(\ze)\ge\al\bar n$. A \emph{level} is an integer $i$ with $0\le i<\bar n$. We say that the level $i$ is \emph{good for $\ze$} if $\cJ(\ze)$ contains at least $k_*'$ of the numbers $i+l_0,i+l_0+1,\dots,i+l_1$.
+
+\begin{lemma}\label{lem:goodlevels}
+For every $\ze\in Z$ at least $\frac14\al\bar n$ levels are good.
+\end{lemma}
+
+\begin{proof}
+We count the pairs $(i,j)$ of a level $i$ and a number $j\in\cJ(\ze)$ with $i+l_0\le j\le i+l_1$. If $j\in\cJ(\ze)$ and $j\ge l_1$, then all numbers $i=j-l_1,\dots,j-l_0$ are levels, so $j$ belongs to $l_1-l_0+1$ pairs. There are at least $\al\bar n-l_1$ such $j$. On the other hand a level that is not good belongs to fewer than $k_*'$ pairs. So
+\[
+(l_1-l_0+1)(\al\bar n-l_1)\le(l_1-l_0+1)\#\{\text{good levels}\}+k_*'\bar n .
+\]
+We divide by $l_1-l_0+1\ge2k_*'/\al$ and use $l_1\le\frac14\al\bar n$. The number of good levels is at least $\al\bar n-\frac14\al\bar n-\frac12\al\bar n$.
+\end{proof}
+
+Let $Z_i$ be the set of all $\ze\in Z$ for which the level $i$ is good. There is a smooth function $\eta_i:\R^2\to[0,1]$ that is equal to $1$ on $(\la_iZ_i)(\frac13L)$ and vanishes outside of $(\la_iZ_i)(\frac23L)$, with
+\begin{equation}\label{eq:etaL}
+|\partial^\bk\eta_i|\le C_\bk L^{-|\bk|}
+\end{equation}
+for all multi-indices $\bk$, where $C_\bk$ is absolute. If $Z_i=\emptyset$, then $\eta_i=0$.
+
+\subsection{The estimate at one level}\label{subsec:onelevel}
+Let $0\le i<\bar n$. For every unit square $Q$ of the tiling of $\R^2$ let $x_Q$ be the centre of $Q$. By the assumption on $X_1$ for $t=t_i$ the disc $B(x_Q,1)$ contains a disc $B(y_Q,\nu)$ that is disjoint from $t_i^{-1}X_1$. Let
+\[
+\cU_i=\bigcup_QB(y_Q,2r_*).
+\]
+Since $\nu=3r_*$, we have
+\begin{equation}\label{eq:farU}
+\dist(\tilde x,t_i^{-1}X_1)\ge r_*\qquad\text{for all }\tilde x\in\cU_i .
+\end{equation}
+
+\begin{lemma}\label{lem:onelevel}
+Let $\om$ be an admissible weight with an absolute constant $C_\om$, and let $g\in L^2(\R^2)$ with $\supp\wh g\subset Y_i(1)$. Then
+\begin{equation}\label{eq:onelevel}
+\norm{\eta_i(D)g}_\om^2\le C_7\bigl(K_1^2\norm{1_{\cU_i}g}_\om^2+\eps^2\norm g_\om^2\bigr).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $\psi_2$ be a smooth function with values in $[0,1]$ and derivatives bounded by absolute constants, $\psi_2=1$ on $Y_i(1)$ and $\psi_2=0$ outside of $Y_i(2)$. Then $\eta_i(D)g=(\eta_i\psi_2)(D)g$, and the derivatives of $\eta_i\psi_2$ of order at most $10$ are bounded by an absolute constant $B_0$, because $L\ge1$. We have $Q\subset B(y_Q,3)$. So \eqref{eq:onelevel} follows from Lemma~\ref{lem:together}, if we show that every $\xi\in\supp(\eta_i\psi_2)$ satisfies the assumptions of Lemma~\ref{lem:chain} for $\la=\la_i$.
+
+We have $\dist(\xi,Y_i)\le2$, and there is $\ze\in Z_i$ with $|\xi-\la_i\ze|\le L$. In particular $|\xi|\le\frac{3\la_i}{2c_\Ga}+L<\frac{2\la_i}{c_\Ga}$, because $L<R\le c_6\la_i<\frac{\la_i}{2c_\Ga}$. Since the level $i$ is good for $\ze$, there are at least $k_*'$ integers $l\in[l_0,l_1]$ for which $s_{i+l}$ is $\ka$-non-circular for $\La'$ at $\ze$. This means that $2^l$ is $\ka$-non-circular for $Y_i$ at $\la_i\ze$. If $S\in\la_i\cC'$ and $\rad(S)\ge2^l$, then
+\[
+\dist(\xi,S)\ge\dist(\la_i\ze,S)-L\ge\ka2^l-\tfrac14\ka2^{l_0}\ge\ka_02^l .
+\]
+So $2^l$ is $\ka_0$-non-circular for $Y_i$ at $\xi$. If we take every $(\lceil\log_2C_6\rceil+1)$-th of these at least $k_*'$ integers $l$, we get $k_*$ scales $\vrho_1<\dots<\vrho_{k_*}$ with $\vrho_{j+1}\ge C_6\vrho_j$ and $\vrho_*(\eps)\le2^{l_0}\le\vrho_1$, $\vrho_{k_*}\le R\le c_6\la_i$.
+\end{proof}
+
+\subsection{Weights in the physical and in the frequency variable}\label{subsec:weightsboth}
+For $0\le i\le\bar n$ let
+\[
+\om_i(x)=\Bigl(1+\frac{\dist(x,X_1)}{t_i}\Bigr)^{-4},\qquad W_i(\xi)=\exp\Bigl(-2c_*\sum_{i\le i'<\bar n}\eta_{i'}(t_{i'}\xi)^2\Bigr),
+\]
+and
+\[
+\cE_i=\int\om_i\,|W_i^{1/2}(D)f|^2\,dx .
+\]
+The weights $\om_i$ decrease in $i$, and they concentrate more and more near $X_1$. The factor $W_i$ contains a reward for each good level: it is small at a frequency for which many levels $i'\ge i$ are good. We have $W_{\bar n}=1$ and $\om_{\bar n}=1$ on $X_1$, hence
+\begin{equation}\label{eq:Eend}
+\int_{X_1}|f|^2\,dx\le\cE_{\bar n} .
+\end{equation}
+If $\ze\in Z$ and the level $i'$ is good for $\ze$, then $\eta_{i'}(t_{i'}M\ze)=\eta_{i'}(\la_{i'}\ze)=1$. The Fourier transform of $f$ vanishes outside of $MZ$. By Lemma~\ref{lem:goodlevels}
+\begin{equation}\label{eq:Estart}
+\cE_0\le\sup_{\ze\in Z}W_0(M\ze)\,\norm f_{L^2}^2\le e^{-\frac12c_*\al\bar n}\norm f_{L^2}^2 .
+\end{equation}
+
+\begin{lemma}\label{lem:onestep}
+There is an absolute constant $C_8$ such that for $0\le i<\bar n$
+\begin{equation}\label{eq:onestep}
+\cE_{i+1}\le\bigl(1+C_8c_*(C_7\eps^2+L^{-2})\bigr)\cE_i ,
+\end{equation}
+if $c_*\in(0,1]$ and $c_*\le c_8/(C_8C_7K_1^2)$.
+\end{lemma}
+
+\begin{proof}
+We use the coordinates $\tilde x=x/t_i$ and write $d(\tilde x)=\dist(\tilde x,t_i^{-1}X_1)$. In these coordinates the weights $\om_i$ and $\om_{i+1}$ are
+\[
+\om(\tilde x)=(1+d(\tilde x))^{-4}\qquad\text{and}\qquad\om^+(\tilde x)=(1+2d(\tilde x))^{-4} .
+\]
+Both are admissible with an absolute constant. Indeed $|d(x)-d(x')|\le|x-x'|$. For $\tau\in\{1,2\}$ this gives $1+\tau d(x')\le(1+\tau d(x))(1+\tau|x-x'|)$ and hence the first inequality in \eqref{eq:admissible}. The derivative of $s\mapsto(1+\tau s)^{-4}$ is at most $4\tau(1+\tau s)^{-4}$ in absolute value. So the difference of the values of the weight at $x$ and $x'$ is at most $4\tau|x-x'|$ times the maximum of the two values, and the second inequality follows from the first one. Moreover $\om^+\le\om$, and by \eqref{eq:farU} and \eqref{eq:c8}
+\begin{equation}\label{eq:wgain}
+\om^+\le(1-c_8)\,\om\qquad\text{on }\cU_i ,
+\end{equation}
+because $(1+d)/(1+2d)$ is decreasing in $d$.
+
+Let $\eta=\eta_i$ and $g(\tilde x)=(W_i^{1/2}(D)f)(t_i\tilde x)$. We have $W_{i+1}^{1/2}(\xi)=W_i^{1/2}(\xi)\exp(c_*\eta(t_i\xi)^2)$, and a multiplier $b(t_i\xi)$ in the variable $x$ is the multiplier $b(\tilde\xi)$ in the variable $\tilde x$. So
+\[
+\cE_i=t_i^2\norm g_\om^2,\qquad\cE_{i+1}=t_i^2\bnorm{(e^{c_*\eta^2})(D)g}_{\om^+}^2 ,
+\]
+and $\supp\wh g\subset Y_i(1)$ by \eqref{eq:spectrum}. The function $G(s)=\bigl((e^{c_*s^2}-1)/(c_*s^2)\bigr)^{1/2}$, with $G(0)=1$, is smooth, and on $[0,1]$ its derivatives are bounded by constants that do not depend on $c_*\in(0,1]$. Let $\tilde\eta=\eta\,G(\eta)$. Then $e^{c_*\eta^2}=1+c_*\tilde\eta^2$. By \eqref{eq:etaL} the functions $\tilde\eta$ and $G(\eta)$ also satisfy \eqref{eq:etaL}, with other absolute constants. In this proof $C$ denotes absolute constants. Since $\tilde\eta$ is real,
+\begin{equation}\label{eq:expand}
+\bnorm{(e^{c_*\eta^2})(D)g}_{\om^+}^2=\norm g_{\om^+}^2+2c_*\re\ang{\tilde\eta(D)g,\tilde\eta(D)(\om^+g)}+c_*^2\norm{\tilde\eta(D)^2g}_{\om^+}^2 .
+\end{equation}
+By Lemma~\ref{lem:multipliers}(c), applied to $C^{-1}\tilde\eta$, the second term is at most
+\[
+2c_*\bigl(\norm{\tilde\eta(D)g}_{\om^+}^2+CL^{-1}\norm g_{\om^+}\norm{\tilde\eta(D)g}_{\om^+}\bigr)\le3c_*\norm{\tilde\eta(D)g}_{\om^+}^2+Cc_*L^{-2}\norm g_{\om^+}^2 .
+\]
+By Lemma~\ref{lem:multipliers}(a) the third term is at most $Cc_*\norm{\tilde\eta(D)g}_{\om^+}^2$. By the same lemma, since $\om^+\le\om$ and $\tilde\eta(D)g=G(\eta)(D)\,\eta(D)g$,
+\[
+\norm{\tilde\eta(D)g}_{\om^+}^2\le\norm{\tilde\eta(D)g}_\om^2\le C\norm{\eta(D)g}_\om^2 .
+\]
+We insert \eqref{eq:onelevel}, and for the first term in \eqref{eq:expand} we use \eqref{eq:wgain} and $\om^+\le\om$. The result is
+\[
+t_i^{-2}\cE_{i+1}\le\norm g_\om^2-c_8\norm{1_{\cU_i}g}_\om^2+Cc_*C_7\bigl(K_1^2\norm{1_{\cU_i}g}_\om^2+\eps^2\norm g_\om^2\bigr)+Cc_*L^{-2}\norm g_\om^2 .
+\]
+Let $C_8$ be the maximum of the two constants $C$ in this inequality. If $C_8c_*C_7K_1^2\le c_8$, then the terms with $\cU_i$ have a sum that is at most $0$, and \eqref{eq:onestep} follows.
+\end{proof}
+
+\begin{proof}[End of the proof of Proposition~\ref{prop:linear}]
+By \eqref{eq:Eend}, Lemma~\ref{lem:onestep}, \eqref{eq:Estart} and \eqref{eq:epsL}
+\[
+\int_{X_1}|f|^2\,dx\le\exp\bigl(C_8c_*(C_7\eps^2+L^{-2})\bar n-\tfrac12c_*\al\bar n\bigr)\norm f_{L^2}^2\le e^{-\frac14c_*\al\bar n}\norm f_{L^2}^2 .
+\]
+This is \eqref{eq:linear} with $2\be_0=c_*\al/(4\log2)$.
+\end{proof}
+
+\begin{remark}
+The iteration with the weights $\om_i$ is taken from \cite[Section~3]{BF26}. There are two changes. First, at each level the gain comes only from the frequencies for which this level is good, and it is stored in the weights $W_i$. All weights $W_i$ are Fourier multipliers, so they commute with each other and do not change the spectrum. The only commutator is the one of $\tilde\eta(D)$ with a physical weight. It has the size $L^{-1}$, and it enters only with the factor $c_*$, that is, it is small in comparison with the reward. Therefore a proportion $\al$ of good levels is sufficient, however small $\al$ is. Second, near a good frequency the large circles in $\La'$ are removed by the multipliers of Lemma~\ref{lem:enlarge}.
+\end{remark}
+
+\section{Dyadic cells, and points with many non-circular scales}\label{sec:cells}
+
+\subsection{Reduction to separated points}\label{subsec:reduction}
+For $h\in(0,1)$ and $\chi\in C_c^\infty(\C\times\C)$ that vanishes near the diagonal let
+\begin{equation}\label{eq:Kchi}
+\cK_\chi f(x)=(2\pi h)^{-1}\int_\C|x-y|^{2i/h}\chi(x,y)f(y)\,dy .
+\end{equation}
+Recall the numbers $R_0$ and $c_\Ga$ from Section~\ref{subsec:position}. The rest of the paper is devoted to the proof of the following estimate.
+
+\begin{theorem}\label{thm:main}
+There are $\rho_0\in(0,1)$ and $\be>0$, depending only on $\Ga$, with the following property. Let $\chi\in C_c^\infty(\C\times\C)$ be such that
+\begin{equation}\label{eq:chi}
+|x-y|\ge c_\Ga,\quad|x|\le R_0+1,\quad|y|\le R_0+1\qquad\text{for all }(x,y)\in\supp\chi .
+\end{equation}
+Then for $0<h<1$ and $X=\La(h^{\rho_0})$
+\[
+\norm{1_X\cK_\chi1_X}_{L^2(\C)\to L^2(\C)}\le Ch^\be ,
+\]
+where $C$ depends only on $\Ga$ and $\chi$.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fup}, assuming Theorem~\ref{thm:main}]
+Let $\Ga$ be as in Theorem~\ref{thm:fup}, with limit set $\La_\Ga\subset\Sp^2$. A rotation of $\Sp^2$ does not change the distances $|y-y'|$ in $\R^3$ and the measure $dy'$. So we may assume that the north pole $p$ does not belong to $\La_\Ga$. Let $\Pi:\Sp^2\setminus\{p\}\to\C$ be the stereographic projection. It identifies the boundary of the ball model with $\Ch$, the group with a subgroup of $\PSL_2(\C)$, which we also denote by $\Ga$, and $\La_\Ga$ with a compact set $\La\subset\C$. This is the situation of Section~\ref{subsec:position}. For $z=\Pi(y)$, $z'=\Pi(y')$ we have
+\[
+|y-y'|=2|z-z'|(1+|z|^2)^{-1/2}(1+|z'|^2)^{-1/2} .
+\]
+So $|y-y'|^{2i/h}$ is the product of $|z-z'|^{2i/h}$, of a function of $z$ and of a function of $z'$, where the last two functions have absolute value $1$.
+
+Let $\varsigma\ge1$ and $\chi_1\in C_c^\infty(\{(y,y')\in\Sp^2\times\Sp^2:y\ne y'\})$. Let $h$ be small. Then the set $\La_\Ga(\varsigma h^\rho)$ is contained in a fixed compact subset of $\Sp^2\setminus\{p\}$, and there $\Pi$ is bi-Lipschitz. So $\Pi$ maps $\La_\Ga(\varsigma h^\rho)$ into $\La(\varsigma'h^\rho)$ for some constant $\varsigma'$. We may multiply $\chi_1$ by smooth functions of $y$ and of $y'$ that are equal to $1$ on this compact set and vanish near $p$. The map $v\mapsto(v\circ\Pi^{-1})\,j^{1/2}$, where $j$ is the Jacobian of $\Pi^{-1}$, is an isometry from $L^2(\Sp^2)$ onto $L^2(\C)$. It follows that
+\[
+\norm{1_{\La_\Ga(\varsigma h^\rho)}\cB_{\chi_1}(h)1_{\La_\Ga(\varsigma h^\rho)}}\le\norm{1_{\La(\varsigma'h^\rho)}\cK_{\chi_2}1_{\La(\varsigma'h^\rho)}}
+\]
+with some $\chi_2\in C_c^\infty(\C\times\C)$ that vanishes near the diagonal.
+
+For every $(x_0,y_0)\in\supp\chi_2\cap(\La\times\La)$ we choose $\ga\in\Ga$ as in \eqref{eq:separate}. Since $\ga x_0,\ga y_0\in\La\subset B(0,R_0)$, there are discs $U$ and $U'$ with centres $x_0$ and $y_0$ such that $\ga$ has no pole in $\ov U\cup\ov{U'}$, and such that $|\ga x-\ga y|\ge c_\Ga$ and $|\ga x|,|\ga y|\le R_0+1$ for $x\in\ov U$, $y\in\ov{U'}$. Finitely many of the products $U_i\times U_i'$ cover the compact set $\supp\chi_2\cap(\La\times\La)$. With a partition of unity we write $\chi_2=\sum_i\chi_{(i)}+\chi_{(\infty)}$, where $\supp\chi_{(i)}\subset U_i\times U_i'$ is compact and $\supp\chi_{(\infty)}\cap(\La\times\La)=\emptyset$. For small $r$ the support of $\chi_{(\infty)}$ does not meet $\La(r)\times\La(r)$. So for small $h$ the part of the operator that belongs to $\chi_{(\infty)}$ vanishes. Now fix $i$ and write $\ga$ for the corresponding element of $\Ga$. Since
+\[
+|\ga x-\ga y|=|\ga'(x)|^{1/2}|\ga'(y)|^{1/2}|x-y| ,
+\]
+the change of variables $x'=\ga x$, $y'=\ga y$ transforms $\cK_{\chi_{(i)}}$ into $\cK_{\chi_{(i)}'}$ with
+\[
+\chi_{(i)}'(\ga x,\ga y)=\chi_{(i)}(x,y)|\ga'(x)|^{-1}|\ga'(y)|^{-1} ,
+\]
+up to multiplication from the left and from the right with functions of absolute value $1$. More precisely, the maps $f\mapsto|\ga'|\,(f\circ\ga)$ from $L^2(\ga U)$ to $L^2(U)$ and from $L^2(\ga U')$ to $L^2(U')$ are isometries, because the Jacobian of $\ga$ is $|\ga'|^2$. The function $\chi_{(i)}'$ satisfies \eqref{eq:chi}. The map $\ga$ is Lipschitz near $\ov U\cup\ov{U'}$ and $\ga\La=\La$. So for small $h$ it maps $\La(\varsigma'h^\rho)\cap U$ and $\La(\varsigma'h^\rho)\cap U'$ into $\La(\varsigma''h^\rho)$. Altogether, for small $h$
+\[
+\norm{1_{\La_\Ga(\varsigma h^\rho)}\cB_{\chi_1}(h)1_{\La_\Ga(\varsigma h^\rho)}}\le\sum_i\norm{1_{\La(\varsigma''h^\rho)}\cK_{\chi_{(i)}'}1_{\La(\varsigma''h^\rho)}} .
+\]
+Let $\rho=(1+\rho_0)/2$. Then $\varsigma''h^\rho\le h^{\rho_0}$ for small $h$, and Theorem~\ref{thm:main} bounds the right side by $Ch^\be$. For $h$ that are not small the bound is trivial, if $C$ is large. Here $\rho$ and $\be$ depend only on $\Ga$, and $C$ depends on $\Ga$, $\varsigma$ and $\chi_1$. So $\La_\Ga$ satisfies the fractal uncertainty principle with exponent $\be$.
+\end{proof}
+
+\subsection{Conventions for the rest of the paper}\label{subsec:conv2}
+We fix $\chi$ as in \eqref{eq:chi} and a number $\rho_0\in[\frac78,1)$, which will be chosen in Section~\ref{sec:end} and depends only on $\Ga$. As before, constants $C,c$ depend only on $\Ga$. Constants that may also depend on $\chi$ are denoted by $C_\chi$. A statement ``for small $h$'' holds for $h\le h_0$, where $h_0>0$ may depend on $\Ga$, $\chi$, $\rho_0$ and on the numbers $\ka,\al$ that are introduced below. It is enough to prove Theorem~\ref{thm:main} for small $h$. We put
+\[
+T=\frac2h,\qquad M=\frac T{2\pi}=\frac1{\pi h},\qquad\Phi(x,y)=\log|x-y|,
+\]
+so $|x-y|^{2i/h}=e^{iT\Phi(x,y)}$. Let $n\in\N$ be defined by $2^{-n-1}<h\le2^{-n}$. Then
+\begin{equation}\label{eq:Tn}
+2\le2^{-n}T<4\qquad\text{and}\qquad2^{-n}M<1 .
+\end{equation}
+For $j\ge0$ let $\cQ_j$ be the set of the half-open dyadic squares of side $2^{-j}$. If $Q$ is a square and $\tau>0$, then $\tau Q$ is the concentric square whose side is $\tau$ times as long. Let
+\begin{equation}\label{eq:levels}
+j_0=\lceil(1-\rho_0)n\rceil+C_9,\qquad j_1=n-j_0,
+\end{equation}
+where $C_9\ge2$ is an integer that depends only on $\Ga$. It is chosen large enough for Proposition~\ref{prop:many} and for Section~\ref{subsec:windows}. From now on a \emph{level} is an integer $j$ with $j_0\le j\le j_1$. At the level $j$ we use the squares $A\in\cQ_j$ for the variable $x$ and the squares $B\in\cQ_{n-j}$ for the variable $y$. So the product of the sides of $A$ and $B$ is always $2^{-n}$, and all these sides are at most $2^{-j_0}$, which tends to $0$ for $h\to0$. As $j_1\le\rho_0n-C_9$, we have
+\begin{equation}\label{eq:close}
+h^{\rho_0}\le2^{-C_9}2^{-j_1} .
+\end{equation}
+So every $x\in X=\La(h^{\rho_0})$ has distance at most $2^{-C_9}2^{-j}$ from $\La$, for every level $j$. We denote the centres of $A$ and $B$ by $x_A$ and $y_B$.
+
+A pair $(A,B)$ of squares is called \emph{separated} if $10A,10B\subset B(0,R_0+2)$ and $|x-y|\ge\frac12c_\Ga$ for all $x\in10A$, $y\in10B$. By \eqref{eq:chi} the following holds for small $h$:
+\begin{equation}\label{eq:sep}
+\begin{minipage}{0.86\textwidth}
+if $A$ and $B$ are squares with sides at most $2^{-j_0}$ and $(A\times B)\cap\supp\chi\ne\emptyset$, then $(A,B)$ is separated, and moreover $|x-y|\ge\frac34c_\Ga$ for $x\in10A$, $y\in10B$.
+\end{minipage}
+\end{equation}
+
+\emph{Derivatives of the phase.} In complex notation $\nabla_x\Phi(x,y)=1/\ov{(x-y)}=\iota_y(x)$ and $\nabla_y\Phi(x,y)=\iota_x(y)=-\iota_y(x)$, where $\iota$ is the inversion from Section~\ref{subsec:models}. If $x,y,y'\in B(0,R_0+2)$ and $|x-y|,|x-y'|\ge\frac12c_\Ga$, then
+\begin{equation}\label{eq:phase1}
+|\nabla_x(\Phi(x,y)-\Phi(x,y'))|=\frac{|y-y'|}{|x-y||x-y'|}\ge c|y-y'|,
+\end{equation}
+\begin{equation}\label{eq:phase2}
+|\partial_x^\bk(\Phi(x,y)-\Phi(x,y'))|\le C_\bk|y-y'|\qquad\text{for all multi-indices }\bk\ne0 .
+\end{equation}
+If $|y-y'|\le\frac14c_\Ga$, then the second inequality follows by integration over the segment from $y'$ to $y$, because all points of this segment have distance at least $\frac14c_\Ga$ from $x$. Otherwise it is trivial, because $|\partial_x^\bk\Phi(x,y)|$ and $|\partial_x^\bk\Phi(x,y')|$ are bounded. We use these inequalities for $x\in10A$ and for points $y\in10B$, $y'\in10B_1$, where the pairs $(A,B)$ and $(A,B_1)$ are separated; here $B=B_1$ is allowed.
+
+\emph{Integration by parts.} Let $\psi$ be a real smooth function in a neighbourhood of the support of $a\in C_c^3(\R^2)$. If $|\nabla\psi|\ge\la$ and $|\partial^\bk\psi|\le C'\la$ for $1\le|\bk|\le4$ on $\supp a$, with $\la>0$, then
+\begin{equation}\label{eq:parts}
+\Bigl|\int ae^{i\psi}\,dx\Bigr|\le C\la^{-3}\sum_{|\bk|\le3}\int|\partial^\bk a|\,dx,
+\end{equation}
+where $C$ depends only on $C'$. For the proof we write $e^{i\psi}=-i|\nabla\psi|^{-2}\nabla\psi\cdot\nabla e^{i\psi}$ and integrate by parts three times. By an approximation argument \eqref{eq:parts} holds also if $a$ is the product of two functions in $H^4(\R^2)$ with compact support.
+
+\subsection{Functions on cells}\label{subsec:cells}
+For $A\in\cQ_j$ and $v\in H^4(A)$ let
+\begin{equation}\label{eq:Anorm}
+\norm v_A^2=\sum_{|\bk|\le4}2^{-2j|\bk|}\norm{\partial^\bk v}_{L^2(A)}^2 .
+\end{equation}
+For $f\in L^2(\C)$, a level $j$, $A\in\cQ_j$ and $B\in\cQ_{n-j}$ we define
+\begin{equation}\label{eq:vAB}
+v_{A,B}(x)=e^{-iT\Phi(x,y_B)}\,\cK_\chi(1_Bf)(x)\quad(x\in A)\qquad\text{if }(A\times B)\cap\supp\chi\ne\emptyset,
+\end{equation}
+and $v_{A,B}=0$ otherwise. So $v_{A,B}\neq0$ only for separated pairs, and
+\begin{equation}\label{eq:sumB}
+\cK_\chi f=\sum_{B\in\cQ_{n-j}}e^{iT\Phi(\cdot,y_B)}v_{A,B}\qquad\text{on }A .
+\end{equation}
+
+\begin{lemma}\label{lem:cells}
+Let $j$ be a level and let $h$ be small.
+\begin{enumerate}
+\item[(a)] $\sum_{A\in\cQ_j}\norm{v_{A,B}}_A^2\le C_\chi\norm{1_Bf}_{L^2}^2$ for every $B\in\cQ_{n-j}$.
+\item[(b)] Let $A\in\cQ_j$, let $\cB\subset\cQ_{n-j}$ be a finite set such that $(A,B)$ is separated for all $B\in\cB$, and let $v_B\in H^4(A)$ for $B\in\cB$. Then
+\[
+\Bnorm{\sum_{B\in\cB}e^{iT\Phi(\cdot,y_B)}v_B}_{L^2(A)}^2\le C\sum_{B\in\cB}\norm{v_B}_A^2 .
+\]
+The constant $C$ depends only on $\Ga$. In particular $\norm{\cK_\chi f}_{L^2(A)}^2\le C\sum_{B\in\cQ_{n-j}}\norm{v_{A,B}}_A^2$.
+\item[(c)] Let $j\le j'$ be levels, $A'\in\cQ_{j'}$, $A\in\cQ_j$, $A'\subset A$ and $B'\in\cQ_{n-j'}$. If $(A,B')$ is separated, then
+\begin{equation}\label{eq:recursion}
+v_{A',B'}=\sum_{B\in\cQ_{n-j},\,B\subset B'}e^{iT(\Phi(\cdot,y_B)-\Phi(\cdot,y_{B'}))}\,v_{A,B}\qquad\text{on }A' .
+\end{equation}
+If $(A,B')$ is not separated, then $v_{A',B'}=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let $B$ be given. If $\chi(x,y)\ne0$ for some $y\in B$, then $x$ has distance at least $\frac12c_\Ga$ from $10B$ by \eqref{eq:sep}. We have
+\[
+v_{A,B}(x)=(2\pi h)^{-1}\int_Be^{iT(\Phi(x,y)-\Phi(x,y_B))}\chi(x,y)f(y)\,dy .
+\]
+By \eqref{eq:phase2} and \eqref{eq:Tn}, for $y\in B$ and $\bk\ne0$,
+\begin{equation}\label{eq:smallphase}
+2^{-j|\bk|}T|\partial_x^\bk(\Phi(x,y)-\Phi(x,y_B))|\le C_\bk2^{-j}T2^{-(n-j)}\le4C_\bk .
+\end{equation}
+So for $|\bk|\le4$
+\[
+(2^{-j}\partial_x)^\bk v_{A,B}(x)=e^{-iT\Phi(x,y_B)}(2\pi h)^{-1}\int_Be^{iT\Phi(x,y)}\chi_\bk(x,y)f(y)\,dy=:e^{-iT\Phi(x,y_B)}S_\bk f(x)
+\]
+with functions $\chi_\bk$ whose supports are contained in $\supp\chi$ and whose derivatives in $x$ are bounded by $C_\chi$. The kernel of $S_\bk^*S_\bk$ is
+\[
+(2\pi h)^{-2}\int e^{iT(\Phi(x,y')-\Phi(x,y))}\,\ov{\chi_\bk(x,y)}\,\chi_\bk(x,y')\,dx\qquad(y,y'\in B) .
+\]
+By \eqref{eq:phase1}, \eqref{eq:phase2} and \eqref{eq:parts} with $\la=cT|y-y'|$ its absolute value is at most $C_\chi h^{-2}(1+|y-y'|/h)^{-3}$. By Schur's test the norm of $S_\bk$ on $L^2(B)$ is at most $C_\chi$. The left side of (a) is at most $\sum_\bk\norm{S_\bk f}_{L^2(\C)}^2$.
+
+(b) There is a linear extension operator that maps $v\in H^4(A)$ to a function $\tilde v\in H^4(\R^2)$ with support in $2A$ and
+\[
+\sum_{|\bk|\le4}2^{-2j|\bk|}\norm{\partial^\bk\tilde v}_{L^2(\R^2)}^2\le C\norm v_A^2
+\]
+with an absolute constant $C$. For $j=0$ this is standard, and the general case follows by scaling. The left side of the inequality in (b) is at most
+\[
+\sum_{B,B_1\in\cB}\Bigl|\int\tilde v_B\,\ov{\tilde v_{B_1}}\,e^{iT(\Phi(x,y_B)-\Phi(x,y_{B_1}))}\,dx\Bigr| .
+\]
+Each term is at most $C\norm{v_B}_A\norm{v_{B_1}}_A$. For $B\ne B_1$ we use \eqref{eq:parts} with $\la=cT|y_B-y_{B_1}|$. A derivative of order $k$ of $\tilde v_B$ costs at most a factor $2^{jk}$. So the term is at most
+\[
+C\bigl(2^{-j}T|y_B-y_{B_1}|\bigr)^{-3}\norm{v_B}_A\norm{v_{B_1}}_A\le C\Bigl(\frac{|y_B-y_{B_1}|}{2^{-(n-j)}}\Bigr)^{-3}\norm{v_B}_A\norm{v_{B_1}}_A ,
+\]
+by \eqref{eq:Tn}. The points $y_B$ belong to a square lattice of mesh $2^{-(n-j)}$. So Schur's test gives (b). The last assertion follows from \eqref{eq:sumB}.
+
+(c) If $(A,B')$ is separated, then \eqref{eq:recursion} follows from the definitions and from $1_{B'}=\sum_{B\subset B'}1_B$. (If $(A\times B)\cap\supp\chi=\emptyset$, then $\cK_\chi(1_Bf)=0$ on $A$; if $(A'\times B')\cap\supp\chi=\emptyset$, then both sides vanish on $A'$.) If $(A,B')$ is not separated, then $(A\times B')\cap\supp\chi=\emptyset$ by \eqref{eq:sep}, and $v_{A',B'}=0$.
+\end{proof}
+
+\subsection{Three classes of points}\label{subsec:classes}
+Let $\ka,\al\in(0,1)$. They will be chosen in Section~\ref{sec:end} and depend only on $\Ga$. In the following definition circular scales refer to $\La$ itself, see Definition~\ref{def:circular} with $\la=1$. Let
+\begin{itemize}
+\item $X_{\mathrm c}$ be the set of all $x\in X$ such that more than $\frac12\al n$ of the scales $2^{-i}$ with $j_0\le i\le\frac n2$ are $\ka$-non-circular at $x$ (many coarse scales are not circular);
+\item $X_{\mathrm f}$ be the set of all $x\in X\setminus X_{\mathrm c}$ such that more than $\frac12\al n$ of the scales $2^{-i}$ with $\frac n2<i\le j_1$ are $\ka$-non-circular at $x$ (many fine scales are not circular);
+\item $\Xo=X\setminus(X_{\mathrm c}\cup X_{\mathrm f})$.
+\end{itemize}
+For every scale the set of the points at which it is circular is open. So these are Borel sets. By definition
+\begin{equation}\label{eq:few}
+\begin{minipage}{0.86\textwidth}
+if $x\in\Xo$, then at most $\al n$ of the scales $2^{-i}$, $j_0\le i\le j_1$, are $\ka$-non-circular at $x$.
+\end{minipage}
+\end{equation}
+
+\begin{proposition}\label{prop:many}
+The following holds if the integer $C_9$ in \eqref{eq:levels} is large enough, depending only on $\Ga$. For all $\ka,\al\in(0,1)$ there is $\be_1>0$, depending only on $\Ga,\ka,\al$, such that for every $\rho_0\in[\frac78,1)$ the four operators
+\[
+1_X\cK_\chi1_{X_{\mathrm f}},\qquad1_X\cK_\chi1_{X_{\mathrm c}},\qquad1_{X_{\mathrm f}}\cK_\chi1_X,\qquad1_{X_{\mathrm c}}\cK_\chi1_X
+\]
+have norm at most $Ch^{\be_1}$ on $L^2(\C)$ for $0<h<1$, where $C$ depends only on $\Ga,\chi,\ka,\al,\rho_0$.
+\end{proposition}
+
+In the proof we linearise the phase in one of the variables on squares with sides of the order of $h^{1/2}$ and apply Proposition~\ref{prop:linear}. In doing so we have to know how circular scales behave under the maps $\iota_{x_0}$.
+
+\begin{lemma}\label{lem:transport}
+There are $C_{11}\in\N$ and $C_{12}\ge1$, depending only on $\Ga$, with the following property. Let $x_0,y\in B(0,R_0+1)$ with $|x_0-y|\ge\frac12c_\Ga$, let $\mu=-\iota_{x_0}$, $\ka\in(0,1)$, $\ka'=\ka/C_{12}$ and $0<s\le1/C_{12}$. If the scale $s$ is $\ka$-non-circular for $\La$ at $y$, then the scale $2^{C_{11}}s$ is $2\ka'$-non-circular for $\mu(\La)$ at $\mu(y)$.
+\end{lemma}
+
+\begin{proof}
+Let $U=B(y,\frac14c_\Ga)$. For $w\in U$ we have $\frac14c_\Ga\le|w-x_0|\le2R_0+3$. By \eqref{eq:iotadist} there is a constant $L_0\ge1$ that depends only on $\Ga$ such that $L_0^{-1}|w-w'|\le|\mu(w)-\mu(w')|\le L_0|w-w'|$ for $w,w'\in U$. Since $\mu$ is a homeomorphism of $\Ch$, it follows that $\mu(U)\supset B(\mu(y),c_\Ga/(4L_0))$. We choose $C_{11}$ with $2^{C_{11}}\ge L_0$ and then $C_{12}$ large.
+
+Suppose that $s'=2^{C_{11}}s$ is $2\ka'$-circular for $\mu(\La)$ at $\mu(y)$. Then there is $S\in\cC$ such that $\rad(\mu(S))\ge s'$ and such that $\mu(S)$ contains a point with distance less than $2\ka's'\le2\cdot2^{C_{11}}/C_{12}^2\le c_\Ga/(4L_0)$ from $\mu(y)$. This point is $\mu(p)$ with $p\in S\cap U$ and $|p-y|\le2L_0\ka's'$. If $\rad(S)<s$, then $S\subset B(p,3s)\subset U$ for large $C_{12}$. So $2\rad(\mu(S))=\diam\mu(S)\le L_0\diam S<2L_0s\le2s'$, a contradiction. Hence $\rad(S)\ge s$ and $\dist(y,S)\le2L_0\ka's'=2L_02^{C_{11}}\ka s/C_{12}<\ka s$ for large $C_{12}$. This means that $s$ is $\ka$-circular for $\La$ at $y$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:many}]
+The adjoint of $\cK_\chi$ has the kernel $(2\pi h)^{-1}|x-y|^{-2i/h}\,\ov{\chi(y,x)}$. So it is the complex conjugate of an operator $\cK_{\chi'}$ with $\chi'(x,y)=\chi(y,x)$, which also satisfies \eqref{eq:chi}. Therefore it is enough to consider the first two operators. We may assume that $h$ is small. In this proof $C$ may depend on $\Ga,\chi,\ka,\al,\rho_0$, except where we say that a constant depends only on $\Ga$. Let $C_{10}\in\N$ be a constant that depends only on $\Ga$ and will be chosen below. Let $\nu_0$ be as in Lemma~\ref{lem:models}, and let $\ka'=\ka/C_{12}$. Let $\be_0$ and $K_0$ be the smaller one of the two numbers $\be_0$ and the larger one of the two numbers $K_0$ that Proposition~\ref{prop:linear} gives for the parameters $(\ka,\frac12\al,\frac12\nu_0)$ and $(\ka',\frac12\al,\frac12\nu_0)$. We show that $\be_1=\be_0/4$ has the required property.
+
+\smallskip
+\emph{Part \textup{(i)}: functions $f$ that vanish outside of $X_{\mathrm f}$.} Let $j=\lfloor n/2\rfloor$, $a=2^{-j}$ and $b=2^{-(n-j)}$, so that $ab=2^{-n}$ and $\frac12a\le b\le a$. For small $h$ this is a level. By Lemma~\ref{lem:cells}(b)
+\[
+\norm{1_X\cK_\chi f}^2\le\sum_{A\in\cQ_j,\,A\cap X\ne\emptyset}\norm{\cK_\chi f}_{L^2(A)}^2\le C\sum_{B\in\cQ_{n-j}}\ \sum_{A\in\cQ_j,\,A\cap X\ne\emptyset}\norm{v_{A,B}}_A^2 .
+\]
+So it is enough to prove for every $B\in\cQ_{n-j}$ with $B\cap X_{\mathrm f}\ne\emptyset$ that
+\begin{equation}\label{eq:fineclaim}
+\sum_{A\in\cQ_j,\,A\cap X\ne\emptyset}\norm{v_{A,B}}_A^2\le Ch^{2\be_1}\norm{1_Bf}_{L^2}^2 .
+\end{equation}
+Let $y_0=y_B$. For small $h$ we have $|y_0|\le R_0+1$. Let $X_B$ be the union of all $A\in\cQ_j$ with $A\cap X\neq\emptyset$ and $(A\times B)\cap\supp\chi\ne\emptyset$. By \eqref{eq:sep} we have $|x-y|\ge\frac34c_\Ga$ for $x\in X_B$ and $y\in10B$. Let
+\[
+\Xi(x)=\nabla_y\Phi(x,y_0)=-\iota_{y_0}(x) .
+\]
+
+\emph{Linearisation.} For $x\in X_B$ and $Y\in[-1,1]^2$ let
+\[
+q(x,Y)=T\bigl(\Phi(x,y_0+bY)-\Phi(x,y_0)-b\ang{\Xi(x),Y}\bigr) .
+\]
+All derivatives of $q$ with respect to $x$ and $Y$ are bounded, because $Tb^2\le4\cdot2^nb^2=4b/a\le4$. Let $\psi_0\in C_c^\infty((-1,1)^2)$ be equal to $1$ on $[-\frac12,\frac12]^2$. We expand the function $Y\mapsto\psi_0(Y)e^{iq(x,Y)}\chi(x,y_0+bY)$, extended periodically with period $2$ in both coordinates, into a Fourier series $\sum_{l\in\Z^2}c_l(x)e^{\pi i\ang{l,Y}}$. Its coefficients satisfy $|\partial_x^\bk c_l(x)|\le C_\bk\ang l^{-4}$. For $y\in B$ and $Y=(y-y_0)/b$ we have $T(\Phi(x,y)-\Phi(x,y_0))=2\pi M\ang{\Xi(x),y-y_0}+q(x,Y)$. So on $X_B$
+\[
+v_{A,B}(x)=\sum_{l\in\Z^2}c_l(x)G_l(\Xi(x)),\qquad G_l(x')=(2\pi h)^{-1}\int_Be^{2\pi iM\ang{x',y-y_0}}e^{\pi i\ang{l,y-y_0}/b}f(y)\,dy .
+\]
+The function $\Xi$ has bounded derivatives on $X_B$. The operator $(a\partial)^\bk$, applied to $G_l$, gives the additional factor $(2\pi iMa(y-y_0))^\bk$ under the integral, which is bounded for $y\in B$, because $Mab<1$. Hence the square root of the left side of \eqref{eq:fineclaim} is at most
+\[
+C\sum_{l\in\Z^2}\ang l^{-4}\max_{|\bk|\le4}\Bigl(\int_{X_B}|((a\partial)^\bk G_l)(\Xi(x))|^2\,dx\Bigr)^{1/2} .
+\]
+The Jacobian of $\Xi$ is $|x-y_0|^{-4}$, which is bounded from above and below on $X_B$. With $X_1=\Xi(X_B)$ we see that the left side of \eqref{eq:fineclaim} is at most
+\begin{equation}\label{eq:supG}
+C\sup_G\int_{X_1}|G(x')|^2\,dx',\qquad G(x')=(2\pi h)^{-1}\int_Be^{2\pi iM\ang{x',y-y_0}}\tilde f(y)\,dy ,
+\end{equation}
+where the supremum is taken over all measurable functions $\tilde f$ with $|\tilde f|\le C|f|$.
+
+\emph{Application of Proposition~\ref{prop:linear}.} We use this proposition for the model set $\La'=\La$ and
+\[
+Z=B\cap X_{\mathrm f},\qquad\bar n=j_1-j-C_{10},\qquad t_{\max}=\frac{2^{j_1}}M,\qquad t_{\min}=\frac{2^{j+C_{10}}}M .
+\]
+The scales $s_0,\dots,s_{\bar n}$ are the numbers $2^{-i}$ with $j+C_{10}\le i\le j_1$. Since $\rho_0\ge\frac78$, we have $j_0\le\frac n8+1+C_9$, and so $\frac n4\le\bar n\le\frac n2$ for small $h$. Also $t_{\min}M=2^{j+C_{10}}\ge K_0$ for small $h$. We have $Z\subset B(0,R_0+1)\subset B(0,3/(2c_\Ga))$. The condition (a) follows from \eqref{eq:close}. By the definition of $X_{\mathrm f}$ at least $\frac12\al n-C_{10}-1\ge\frac14\al n\ge\frac12\al\bar n$ of the scales $s_0,\dots,s_{\bar n}$ are $\ka$-non-circular for $\La$ at a given $\ze\in Z$. So (b) holds with $\frac12\al$ in place of $\al$.
+
+It remains to check the porosity of $X_1$. We have $|\Xi(x)|=|x-y_0|^{-1}\le\frac4{3c_\Ga}$ for $x\in X_B$, so $X_1\subset B(0,3/(2c_\Ga))$. Let $x\in X_B$. The square $A\in\cQ_j$ that contains $x$ meets $X$. By \eqref{eq:close} there is $z\in\La$ with $|x-z|\le3a$, and \eqref{eq:iotadist} gives $|\Xi(x)-\Xi(z)|\le Ca$, where $C$ depends only on $\Ga$. So $X_1$ is contained in the $Ca$-neighbourhood of the model set $\La''=-\iota_{y_0}(\La)$. Let $t\in[t_{\min},t_{\max}]$ and $w\in\C$. We have $t\le t_{\max}=\pi h2^{j_1}\le\pi2^{-j_0}\le\pi2^{-C_9}\le1$. If $|w|\ge3/c_\Ga$, then $B(w,t)$ does not meet $X_1$. If $|w|<3/c_\Ga$, then by Lemma~\ref{lem:models}(d) $B(w,t)$ contains a disc $B(w',\nu_0t)$ that is disjoint from $\La''$. All points of $B(w',\frac12\nu_0t)$ have distance at least $\frac12\nu_0t$ from $\La''$, and
+\[
+t\ge t_{\min}=\pi h2^{j+C_{10}}\ge\frac\pi22^{-n+j}2^{C_{10}}=\frac\pi22^{C_{10}}b\ge\frac\pi42^{C_{10}}a .
+\]
+If $C_{10}$ is large enough, depending only on $\Ga$, then $\frac12\nu_0t>Ca$, and $B(w',\frac12\nu_0t)$ is disjoint from $X_1$. So the assumption on $X_1$ holds with $\nu=\frac12\nu_0$.
+
+A function $G$ as in \eqref{eq:supG} has, up to a factor $e^{-2\pi iM\ang{x',y_0}}$, the form required in Proposition~\ref{prop:linear} with $F=(2\pi h)^{-1}1_B\tilde f$. As $Mh=1/\pi$ and $\bar n\ge\frac n4$, we get
+\[
+\int_{X_1}|G|^2\,dx'\le C2^{-2\be_0\bar n}(Mh)^{-2}\norm{\tilde f}_{L^2(B)}^2\le C2^{-\frac12\be_0n}\norm{1_Bf}_{L^2}^2\le Ch^{2\be_1}\norm{1_Bf}_{L^2}^2 .
+\]
+This proves \eqref{eq:fineclaim}.
+
+\smallskip
+\emph{Part \textup{(ii)}: functions $f$ that vanish outside of $X_{\mathrm c}$.} Let $j=\lceil n/2\rceil$, $a=2^{-j}$, $b=2^{-(n-j)}$, so that $ab=2^{-n}$ and $a\le b\le2a$. For $A\in\cQ_j$ with $A\cap X\ne\emptyset$ let $\cB_A$ be the set of all $B\in\cQ_{n-j}$ with $B\cap X_{\mathrm c}\ne\emptyset$ and $(A\times B)\cap\supp\chi\ne\emptyset$. We claim that
+\begin{equation}\label{eq:coarseclaim}
+\int_{A\cap X}\Bigl|\sum_{B\in\cB_A}e^{iT\Phi(x,y_B)}v_B(x)\Bigr|^2dx\le Ch^{2\be_1}\sum_{B\in\cB_A}\norm{v_B}_A^2
+\end{equation}
+for all $v_B\in H^4(A)$. If we use this with $v_B=v_{A,B}$, then \eqref{eq:sumB} and Lemma~\ref{lem:cells}(a) give
+\[
+\norm{1_X\cK_\chi f}^2\le Ch^{2\be_1}\sum_{A\in\cQ_j}\sum_{B\in\cQ_{n-j}}\norm{v_{A,B}}_A^2\le Ch^{2\be_1}\norm f^2 .
+\]
+
+\emph{Linearisation.} Let $x_0=x_A$. For small $h$ we have $|x_0|\le R_0+1$. For $B\in\cB_A$ let
+\[
+\Xi_B=\nabla_x\Phi(x_0,y_B)=-\iota_{x_0}(y_B) .
+\]
+Then $T\Phi(x,y_B)=T\Phi(x_0,y_B)+2\pi M\ang{\Xi_B,x-x_0}+q_B((x-x_0)/a)$, where $q_B$ and its derivatives are bounded on $[-1,1]^2$, because $Ta^2\le4\cdot2^na^2=4a/b\le4$. The function $x'\mapsto e^{iq_B(x')}v_B(x_0+ax')$ on the square $[-\frac12,\frac12)^2$ has an $H^4$ norm of at most $Ca^{-1}\norm{v_B}_A$. We extend it to a function in $H^4(\R^2)$ with support in $(-1,1)^2$ and comparable norm, and expand this function into a Fourier series $\sum_{l\in\Z^2}c_{B,l}e^{\pi i\ang{l,x'}}$ with
+\[
+\sum_{l\in\Z^2}\ang l^8|c_{B,l}|^2\le Ca^{-2}\norm{v_B}_A^2 .
+\]
+The function $e^{\pi i\ang{l,x-x_0}/a}$ does not depend on $B$ and has absolute value $1$. So the square root of the left side of \eqref{eq:coarseclaim} is at most
+\[
+\sum_{l\in\Z^2}\Bnorm{\sum_{B\in\cB_A}e^{iT\Phi(x_0,y_B)}c_{B,l}\,e^{2\pi iM\ang{\Xi_B,x-x_0}}}_{L^2(A\cap X)} .
+\]
+By the Cauchy--Schwarz inequality for the sum over $l$, and since $\sum_l\ang l^{-8}<\infty$, it is enough to show that
+\begin{equation}\label{eq:expsum}
+\int_{A\cap X}\Bigl|\sum_{B\in\cB_A}c_Be^{2\pi iM\ang{\Xi_B,x-x_0}}\Bigr|^2dx\le Ch^{2\be_1}a^2\sum_{B\in\cB_A}|c_B|^2
+\end{equation}
+for all complex numbers $c_B$. Let $\phi_1$ be the Schwartz function from the proof of Lemma~\ref{lem:enlarge}, so $|\phi_1|\ge1$ on $B(0,4)$ and $\supp\wh{\phi_1}\subset B(0,1)$, and let
+\[
+f_1(x)=\phi_1\Bigl(\frac{x-x_0}a\Bigr)\sum_{B\in\cB_A}c_Be^{2\pi iM\ang{\Xi_B,x-x_0}},\qquad Z=\bigcup_{B\in\cB_A}B\Bigl(\Xi_B,\frac1{aM}\Bigr).
+\]
+The left side of \eqref{eq:expsum} is at most $\int_{A\cap X}|f_1|^2$, and $\wh{f_1}$ vanishes outside of $MZ$. We have $1/(aM)=\pi h/a\le\pi b$. By \eqref{eq:iotadist} $|\Xi_B-\Xi_{B_1}|\ge c|y_B-y_{B_1}|$ for $B,B_1\in\cB_A$. So every point is contained in at most $C$ of the discs $B(\Xi_B,1/(aM))$, and
+\begin{equation}\label{eq:f1norm}
+\norm{f_1}_{L^2}^2\le C\sum_{B\in\cB_A}|c_B|^2\bnorm{\phi_1((\cdot-x_0)/a)}_{L^2}^2\le Ca^2\sum_{B\in\cB_A}|c_B|^2 .
+\end{equation}
+
+\emph{Application of Proposition~\ref{prop:linear}.} We use this proposition for the model set $\La'=-\iota_{x_0}(\La)$, the set $X_1=A\cap X$ and
+\[
+\bar n=n-j-C_{10}-j_0,\qquad t_{\max}=\frac{2^{n-j-C_{10}}}M,\qquad t_{\min}=\frac{2^{j_0}}M .
+\]
+The scales are $s_i=2^i\cdot2^{C_{10}}b$ for $0\le i\le\bar n$, and $s_{\bar n}=2^{-j_0}$. For small $h$ we have $\frac n4\le\bar n\le\frac n2$, and also $t_{\min}M=2^{j_0}\ge K_0$, because $j_0\ge(1-\rho_0)n$ and $\rho_0<1$. The function $f_1$ has the required form with $F(\ze)=M^2\wh{f_1}(M\ze)$.
+
+Let $\ze\in Z$. There are $B\in\cB_A$ and $y\in B\cap X_{\mathrm c}$ with $|\ze-\Xi_B|\le\pi b$. By \eqref{eq:iotadist}
+\begin{equation}\label{eq:zey}
+|\ze+\iota_{x_0}(y)|\le\pi b+|\iota_{x_0}(y_B)-\iota_{x_0}(y)|\le C'b ,
+\end{equation}
+where $C'$ depends only on $\Ga$. Since $|x_0-y_B|\ge\frac34c_\Ga$, we have $|\ze|\le\frac4{3c_\Ga}+\pi b<\frac3{2c_\Ga}$ for small $h$. Since $y\in X$, there is $z\in\La$ with $|y-z|\le h^{\rho_0}\le b$, and $|\iota_{x_0}(y)-\iota_{x_0}(z)|\le Cb$. So $\dist(\ze,\La')\le Cb\le2^{C_{10}}b=s_0$ if $C_{10}$ is large enough, depending only on $\Ga$. This is condition (a).
+
+For condition (b) let $j_0\le i\le\frac n2$ and suppose that $2^{-i}$ is $\ka$-non-circular for $\La$ at $y$. For small $h$ Lemma~\ref{lem:transport} applies to $x_0$, $y$ and $s=2^{-i}$. So the scale $2^{C_{11}-i}$ is $2\ka'$-non-circular for $\La'$ at $-\iota_{x_0}(y)$. If moreover $\ka'2^{C_{11}-i}\ge C'b$, then \eqref{eq:zey} shows that $2^{C_{11}-i}$ is $\ka'$-non-circular for $\La'$ at $\ze$. Except for at most $C$ values of $i$ in $[j_0,\frac n2]$ this last condition is satisfied and $2^{C_{11}-i}$ is one of the scales $s_0,\dots,s_{\bar n}$, because $b=2^{-\lfloor n/2\rfloor}$. By the definition of $X_{\mathrm c}$ at least $\frac12\al n-C\ge\frac14\al n\ge\frac12\al\bar n$ of the scales $s_0,\dots,s_{\bar n}$ are $\ka'$-non-circular for $\La'$ at $\ze$. So (b) holds with $\ka'$ and $\frac12\al$ in place of $\ka$ and $\al$.
+
+Finally we check the porosity of $X_1=A\cap X\subset\La(h^{\rho_0})$. Let $t\in[t_{\min},t_{\max}]$ and $w\in\C$. We have $t_{\max}\le\pi h2^{n-j}\le\pi a\le1$. If $|w|\ge3/c_\Ga$, then $B(w,t)$ does not meet $X$. Otherwise we use Lemma~\ref{lem:models}(d) for the model set $\La$. The disc $B(w,t)$ contains a disc $B(w',\nu_0t)$ that is disjoint from $\La$, and the points of $B(w',\frac12\nu_0t)$ have distance at least $\frac12\nu_0t$ from $\La$. Now
+\[
+t\ge t_{\min}=\pi h2^{j_0}\ge\pi h2^{(1-\rho_0)n}2^{C_9}\ge\pi h(2h)^{-(1-\rho_0)}2^{C_9}\ge2^{C_9}h^{\rho_0} .
+\]
+We assume that $2^{C_9}>2/\nu_0$. Then $\frac12\nu_0t>h^{\rho_0}$, and $B(w',\frac12\nu_0t)$ is disjoint from $X$. So the assumption on $X_1$ holds with $\nu=\frac12\nu_0$. Now Proposition~\ref{prop:linear} and \eqref{eq:f1norm} give
+\[
+\int_{A\cap X}|f_1|^2\,dx\le C2^{-2\be_0\bar n}\norm{f_1}_{L^2}^2\le C2^{-\frac12\be_0n}a^2\sum_{B\in\cB_A}|c_B|^2\le Ch^{2\be_1}a^2\sum_{B\in\cB_A}|c_B|^2 .
+\]
+This is \eqref{eq:expsum}.
+\end{proof}
+
+\section{Blocks of cells near pairs of circles}\label{sec:blocks}
+
+\subsection{Definition and estimates}\label{subsec:blockdef}
+The passage from one level to a finer level by \eqref{eq:recursion} is a linear map between functions on cells. In this section we estimate its norm if only cells near given circles are used. The cut-off function $\chi$ does not occur here, and all constants $C,c$ depend only on $\Ga$.
+
+Let $i<i'$ be levels and $w=i'-i$. Let $A\in\cQ_i$ and $B'\in\cQ_{n-i'}$ be such that $(A,B')$ is separated. We denote the sides of the squares by
+\[
+a=2^{-i},\qquad a'=2^{-i'}=2^{-w}a,\qquad b'=2^{-(n-i')},\qquad b=2^{-(n-i)}=2^{-w}b' .
+\]
+Then
+\begin{equation}\label{eq:sides}
+ab=a'b'=2^{-n}\in[h,2h),\qquad ab'=2^{w-n}\ge2^wh .
+\end{equation}
+Let $\cA$ be a non-empty set of squares $A'\in\cQ_{i'}$ with $A'\subset A$, and let $\cB$ be a non-empty set of squares $B\in\cQ_{n-i}$ with $B\subset B'$. The \emph{block} $\bT=\bT(\cA,\cB)$ maps a family $(v_B)_{B\in\cB}$ of functions $v_B\in H^4(A)$ to the family $(v'_{A'})_{A'\in\cA}$ of the functions
+\begin{equation}\label{eq:block}
+v'_{A'}=\sum_{B\in\cB}e^{iT(\Phi(\cdot,y_B)-\Phi(\cdot,y_{B'}))}\,v_B\Big|_{A'}\ \in H^4(A') .
+\end{equation}
+Its norm $\norm\bT$ is the smallest number such that $\sum_{A'\in\cA}\norm{v'_{A'}}_{A'}^2\le\norm\bT^2\sum_{B\in\cB}\norm{v_B}_A^2$ for all families $(v_B)$, where the norms are those in \eqref{eq:Anorm}.
+
+\begin{proposition}\label{prop:blocks}
+There is a number $c_9\in(0,1)$ that depends only on $\Ga$ such that the following estimates hold for small $h$.
+\begin{enumerate}
+\item[(E0)] $\norm\bT\le C$.
+\item[(E1)] $\norm\bT\le C(\#\cA\,\#\cB)^{1/2}2^{-w}$.
+\item[(E2)] Let $S_1,S_2\in\cC$ be circles with radii $\rho_1=\rad(S_1)\ge a$ and $\rho_2=\rad(S_2)\ge b'$ such that $\dist(A',S_1)\le a'$ for all $A'\in\cA$ and $\dist(B,S_2)\le b$ for all $B\in\cB$. Then
+\begin{align*}
+\norm\bT&\le C2^{-w/4}(\rho_1/a)^{1/4}+C2^{-w/2}\qquad\text{if }\rho_1\le c_9,\\
+\norm\bT&\le C2^{-w/4}(\rho_2/b')^{1/4}+C2^{-w/2}\qquad\text{if }\rho_2\le c_9 .
+\end{align*}
+\item[(E3)] Let $S_1,S_2$ be as in \textup{(E2)}, but $\rho_1,\rho_2\ge c_9/4$, and let $3a'\le h^{1/2}$. Then
+\[
+\norm\bT\le C\Bigl(\frac{h^{1/2}\log(2/h)}{ab'}\Bigr)^{1/2}+C2^{-w/2} .
+\]
+\end{enumerate}
+\end{proposition}
+
+Here $\dist(A',S)$ is the distance of the sets $A'$ and $S$. The estimate (E0) means that the constant loss per step does not depend on the length $w$ of the step. (E1) is a counting bound. It is useful if one of the sets $\cA,\cB$ has few elements. (E2) and (E3) come from the oscillation of $|x-y|^{2i/h}$ on pairs of circles. The estimate (E2) is good if one of the two circles is small and not much larger than the cells at the beginning of the step (for $x$) or at its end (for $y$).
+
+\subsection{Proof of \textup{(E0)} and \textup{(E1)}}\label{subsec:E01}
+For $B\in\cB$ we have $10B\subset10B'$. So $(A,B)$ is separated. By \eqref{eq:phase2}, \eqref{eq:sides} and \eqref{eq:Tn}
+\[
+a'^{|\bk|}T|\partial_x^\bk(\Phi(x,y_B)-\Phi(x,y_{B'}))|\le C_\bk a'Tb'\le4C_\bk\qquad(x\in A,\ \bk\ne0) .
+\]
+By the product rule we have on $A'\in\cA$, for $|\bk|\le4$,
+\begin{equation}\label{eq:blockderiv}
+(a'\partial)^\bk v'_{A'}=\sum_{B\in\cB}e^{iT(\Phi(\cdot,y_B)-\Phi(\cdot,y_{B'}))}\sum_{\bl\le\bk}2^{-w|\bl|}g_{\bk,\bl,B}\,(a\partial)^\bl v_B
+\end{equation}
+with functions $g_{\bk,\bl,B}$ on $A$ that are bounded together with their derivatives.
+
+\emph{(E0).} We fix $\bk$ and $\bl$ and take the $L^2(A)$ norm of the sum over $B$. If $\bl\ne0$, then by the Cauchy--Schwarz inequality and $\#\cB\le2^{2w}$ it is at most $C2^w2^{-w|\bl|}(\sum_B\norm{v_B}_A^2)^{1/2}\le C(\sum_B\norm{v_B}_A^2)^{1/2}$. If $\bl=0$, we use Lemma~\ref{lem:cells}(b) for the functions $g_{\bk,0,B}v_B$, whose norms are at most $C\norm{v_B}_A$. The factor $e^{-iT\Phi(\cdot,y_{B'})}$ has absolute value $1$.
+
+\emph{(E1).} By \eqref{eq:blockderiv} and the Cauchy--Schwarz inequality
+\[
+\norm{v'_{A'}}_{A'}^2\le C\,\#\cB\sum_{B\in\cB}\sum_{|\bl|\le4}2^{-2w|\bl|}\norm{(a\partial)^\bl v_B}_{L^2(A')}^2 .
+\]
+In the terms with $\bl\ne0$ we use $2^{-2w|\bl|}\le2^{-2w}$, and the sum of these terms over all $A'\in\cA$ is at most $C\,\#\cB\,2^{-2w}\sum_B\norm{v_B}_A^2$. For $\bl=0$ Sobolev's inequality on the square $A$, after scaling, gives $\sup_A|v_B|^2\le Ca^{-2}\norm{v_B}_A^2$, so
+\[
+\norm{v_B}_{L^2(A')}^2\le a'^2\sup_A|v_B|^2\le C2^{-2w}\norm{v_B}_A^2 .
+\]
+The sum over $A'\in\cA$ gives the factor $\#\cA$. This proves (E1).
+
+\subsection{Reduction to integral operators on circles}\label{subsec:circleops}
+Now let $S_1,S_2$ be as in (E2). If $w$ is bounded by a constant that depends only on $\Ga$, then (E2) and (E3) follow from (E0). So we may assume that $w$ is large. Let $z_1$ be the centre of $S_1$. For $z\in\R$ with $|z|\le3a'$ let $S_1^z$ be the circle with centre $z_1$ and radius $\rho_1+z$. As $3a'=3\cdot2^{-w}a\le\frac12\rho_1$, this radius belongs to $[\frac12\rho_1,2\rho_1]$. The part of a circle that lies in a disc of radius $r$ has length at most $2\pi r$. If $A'\in\cA$, then all points of $A'$ have distance at most $(1+\sqrt2)a'<3a'$ from $S_1$. So
+\begin{equation}\label{eq:unionA}
+P:=\bigcup_{A'\in\cA}A'\ \subset\ A\cap\bigcup_{|z|\le3a'}S_1^z .
+\end{equation}
+The area of the set on the right side is at most $Caa'$, and hence $\#\cA\le Ca/a'=C2^w$. In the same way $\#\cB\le Cb'/b=C2^w$. Let
+\[
+\cT_z:L^2(S_2\cap10B')\to L^2(S_1^z\cap10A),\qquad\cT_zu(x)=\int_{S_2\cap10B'}e^{iT\Phi(x,y)}u(y)\,|dy| ,
+\]
+where the $L^2$ spaces are defined with the arc length.
+
+\begin{lemma}\label{lem:Tz}
+$\displaystyle\norm\bT\le C2^{-w/2}+C(ab')^{-1/2}\sup_{|z|\le3a'}\norm{\cT_z}$.
+\end{lemma}
+
+\begin{proof}
+In \eqref{eq:blockderiv} we consider the terms with fixed $\bk,\bl$. If $\bl\ne0$, then the $L^2(A)$ norm of the sum over $B$ is at most $C(\#\cB)^{1/2}2^{-w}(\sum_B\norm{v_B}_A^2)^{1/2}\le C2^{-w/2}(\sum_B\norm{v_B}_A^2)^{1/2}$. So it remains to estimate the norm in $L^2(P)$ of $\sum_{B\in\cB}e^{iT\Phi(\cdot,y_B)}\tilde v_B$, where $\tilde v_B=g_{\bk,0,B}v_B$ and $\norm{\tilde v_B}_A\le C\norm{v_B}_A$.
+
+For $B\in\cB$ there is a point of $S_2$ with distance less than $2b$ from $y_B$. As $\rho_2\ge b'\ge b$, there is an arc $J_B\subset S_2\cap B(y_B,4b)$ of length $\frac12b$. We have $J_B\subset10B'$, and every point is contained in at most $C$ of these arcs. For $y\in J_B$ and $x\in A$ let
+\[
+E_B(x,y)=e^{iT(\Phi(x,y_B)-\Phi(x,y))}\,\tilde v_B(x),\qquad\text{so}\qquad e^{iT\Phi(x,y_B)}\tilde v_B(x)=\frac1{|J_B|}\int_{J_B}e^{iT\Phi(x,y)}E_B(x,y)\,|dy| .
+\]
+By \eqref{eq:phase2} we have $a^{|\bk|}T|\partial_x^\bk(\Phi(x,y_B)-\Phi(x,y))|\le CaTb\le C$ for $\bk\ne0$. Hence $\norm{E_B(\cdot,y)}_A\le C\norm{v_B}_A$. As in the proof of Proposition~\ref{prop:many} we extend $E_B(\cdot,y)$ from $A$ to a function with support in $2A$ and expand it into a Fourier series on $2A$,
+\[
+E_B(x,y)=\sum_{l\in\Z^2}c_{B,l}(y)\,e^{\pi i\ang{l,x-x_A}/a}\quad(x\in A),\qquad\sum_{l\in\Z^2}\ang l^8|c_{B,l}(y)|^2\le Ca^{-2}\norm{v_B}_A^2 .
+\]
+The extension operator is linear and bounded, so the coefficients are measurable functions of $y$. Let $u_l=\sum_{B\in\cB}|J_B|^{-1}1_{J_B}c_{B,l}$. Then on $A$
+\begin{equation}\label{eq:ul}
+\sum_{B\in\cB}e^{iT\Phi(x,y_B)}\tilde v_B(x)=\sum_{l\in\Z^2}e^{\pi i\ang{l,x-x_A}/a}\int_{S_2\cap10B'}e^{iT\Phi(x,y)}u_l(y)\,|dy| .
+\end{equation}
+Since the arcs $J_B$ have bounded overlap and length $\frac12b$,
+\begin{align*}
+\Bigl(\sum_l\norm{u_l}_{L^2(S_2)}\Bigr)^2&\le C\sum_l\ang l^8\norm{u_l}_{L^2(S_2)}^2\le C\sum_{B\in\cB}b^{-2}\int_{J_B}\sum_l\ang l^8|c_{B,l}(y)|^2\,|dy|\\
+&\le Cb^{-1}a^{-2}\sum_{B\in\cB}\norm{v_B}_A^2 .
+\end{align*}
+We use polar coordinates with centre $z_1$. By \eqref{eq:unionA} the $L^2(P)$ norm of the right side of \eqref{eq:ul} is at most
+\[
+\sum_l\Bigl(\int_{-3a'}^{3a'}\norm{\cT_zu_l}_{L^2(S_1^z\cap10A)}^2\,dz\Bigr)^{1/2}\le(6a')^{1/2}\sup_{|z|\le3a'}\norm{\cT_z}\sum_l\norm{u_l}_{L^2(S_2)} .
+\]
+Since $a'b^{-1}a^{-2}=2^{-w}/(ab)=1/(ab')$, the lemma follows.
+\end{proof}
+
+\subsection{The mixed derivative of the phase}\label{subsec:mixed}
+Let $x(s)$ and $y(r)$ be parametrisations of $S_1^z$ and $S_2$ by the arc length. As before we regard points of the plane as complex numbers. For $x(s)\ne y(r)$ let
+\[
+\theta(s,r)=\partial_s\partial_r\Phi(x(s),y(r)),\qquad\vth(s,r)=\arg\frac{x'(s)\,y'(r)}{(x(s)-y(r))^2}\in\R/2\pi\Z .
+\]
+From $\Phi=\re\log(x-y)$ we get $\partial_s\Phi=\re(x'/(x-y))$ and
+\begin{equation}\label{eq:theta}
+\theta=\re\frac{x'y'}{(x-y)^2}=\frac{\cos\vth}{|x-y|^2} .
+\end{equation}
+Moreover
+\begin{equation}\label{eq:dtheta}
+\partial_s\vth=\pm\frac{g_{S_1^z}(y)}{|x-y|^2},\qquad\partial_r\vth=\pm\frac{g_{S_2}(x)}{|x-y|^2},
+\end{equation}
+where the signs are constant and depend on the orientations and on the signs of the normalised equations. For the proof of the first formula let $r_z=\rho_1+z$ be the radius of $S_1^z$ and $x(s)=z_1+r_ze^{is/r_z}$. With $u=x-z_1$ we have $x'=iu/r_z$ and $x''/x'=i/r_z$, so
+\begin{align*}
+\partial_s\vth&=\im\Bigl(\frac{x''}{x'}-\frac{2x'}{x-y}\Bigr)=\frac1{r_z}\Bigl(1-\frac{2\ang{u,x-y}}{|x-y|^2}\Bigr)=\frac{|x-y|^2-2\ang{u,x-y}}{r_z|x-y|^2}\\
+&=\frac{|y-z_1|^2-r_z^2}{r_z|x-y|^2} ,
+\end{align*}
+because $y-z_1=u-(x-y)$ and $|u|=r_z$. The second formula follows by symmetry.
+
+If $x\in S_1^z\cap10A$ and $y\in S_2\cap10B'$, then $\frac12c_\Ga\le|x-y|\le C$. By \eqref{eq:dtheta} and \eqref{eq:gdist}
+\[
+|\partial_s\vth|\le C(1+1/\rho_1),\qquad|\partial_r\vth|\le C(1+1/\rho_2) .
+\]
+The set $S_1^z\cap10A$ consists of at most $C$ arcs, whose lengths are at most $Ca\le C\rho_1$, and $S_2\cap10B'$ consists of at most $C$ arcs, whose lengths are at most $Cb'\le C\rho_2$. So we can divide these sets into at most $C$ arcs $I$ and $J$, respectively, such that $\vth$ varies by at most $\frac1{10}$ on every product $I\times J$. We identify the arcs with intervals of the parameters $s$ and $r$. Let $\cT_{I,J}:L^2(J)\to L^2(I)$ be the operator with the kernel $e^{iT\Phi(x(s),y(r))}$. Then $\norm{\cT_z}\le\sum_{I,J}\norm{\cT_{I,J}}$. The operator $\cT_{I,J}^*\cT_{I,J}$ has the kernel
+\begin{equation}\label{eq:TstarT}
+K(r',r)=\int_Ie^{i\psi(s)}\,ds,\qquad\psi(s)=T\bigl(\Phi(x(s),y(r))-\Phi(x(s),y(r'))\bigr),\qquad\psi'(s)=T\int_{r'}^r\theta(s,r'')\,dr'' .
+\end{equation}
+By Schur's test $\norm{\cT_{I,J}}^2\le\sup_{r'\in J}\int_J|K(r',r)|\,dr$. We estimate $K$ by van der Corput's lemma: if $|\psi''|\ge\la>0$ on $I$, then $|K|\le8\la^{-1/2}$. If $\psi'$ has no zeros, then integration by parts gives
+\begin{equation}\label{eq:onestepparts}
+|K|\le\frac2{\min_I|\psi'|}+|I|\frac{\max_I|\psi''|}{\min_I|\psi'|^2} .
+\end{equation}
+
+\subsection{Proof of \textup{(E2)}}\label{subsec:E2}
+Let first $\rho_1\le c_9$, where $c_9\le c_\Ga/16$. Let $x\in S_1^z\cap10A$ and $y\in S_2\cap10B'$. Then $|y-z_1|\ge|x-y|-2\rho_1\ge\frac14c_\Ga$, and the function $g_{S_1^z}(y)=(|y-z_1|^2-r_z^2)/r_z$ is at least $c/\rho_1$. By \eqref{eq:dtheta} the function $\partial_s\vth$ has a constant sign on every product $I\times J$, and $|\partial_s\vth|\ge c/\rho_1$. We claim that
+\begin{equation}\label{eq:Kbound}
+|K(r',r)|\le C\Bigl(\frac{h\rho_1}{|r-r'|}\Bigr)^{1/2} .
+\end{equation}
+
+\emph{Case 1: $|\cos\vth|\ge\frac14$ at some point of $I\times J$.} Then $|\cos\vth|\ge\frac14-\frac1{10}>\frac18$ on $I\times J$, with a constant sign. So $|\psi'|\ge cT|r-r'|$ by \eqref{eq:TstarT} and \eqref{eq:theta}. Moreover $|\partial_s\theta|\le C/\rho_1$ and $|\psi''|\le CT|r-r'|/\rho_1$. Since $|I|\le C\rho_1$, \eqref{eq:onestepparts} gives $|K|\le C/(T|r-r'|)\le Ch/|r-r'|$. Also $|K|\le|I|\le C\rho_1$. The geometric mean of the two bounds is \eqref{eq:Kbound}.
+
+\emph{Case 2: $|\cos\vth|<\frac14$ on $I\times J$.} Then $|\sin\vth|>0.9$ with a constant sign. In
+\begin{equation}\label{eq:dstheta}
+\partial_s\theta=-\frac{\sin\vth}{|x-y|^2}\,\partial_s\vth+\cos\vth\,\partial_s|x-y|^{-2}
+\end{equation}
+the first term has a constant sign and is at least $c/\rho_1$ in absolute value, and the second term is bounded by $C$. If $c_9$ is small enough, then $|\partial_s\theta|\ge c/\rho_1$, with a constant sign. So $|\psi''|\ge cT|r-r'|/\rho_1$, and van der Corput's lemma gives \eqref{eq:Kbound}.
+
+Since $|J|\le Cb'$, we get $\norm{\cT_{I,J}}^2\le C(h\rho_1b')^{1/2}$ and by \eqref{eq:sides}
+\[
+(ab')^{-1}\norm{\cT_z}^2\le C\Bigl(\frac h{ab'}\cdot\frac{\rho_1}a\Bigr)^{1/2}\le C\Bigl(2^{-w}\frac{\rho_1}a\Bigr)^{1/2} .
+\]
+With Lemma~\ref{lem:Tz} this is the first inequality in (E2).
+
+Now let $\rho_2\le c_9$. We argue in the same way with $\cT_{I,J}\cT_{I,J}^*$, whose kernel is
+\[
+\int_Je^{iT(\Phi(x(s),y(r))-\Phi(x(s'),y(r)))}\,dr .
+\]
+The roles of the two circles are exchanged. We have $|\partial_r\vth|\ge c/\rho_2$ with a constant sign, $|J|\le C\rho_2$ and $|I|\le Ca$. This gives $\norm{\cT_{I,J}}^2\le C(h\rho_2a)^{1/2}$ and
+\[
+(ab')^{-1}\norm{\cT_z}^2\le C\Bigl(\frac h{ab'}\cdot\frac{\rho_2}{b'}\Bigr)^{1/2}\le C\Bigl(2^{-w}\frac{\rho_2}{b'}\Bigr)^{1/2} .
+\]
+The second inequality in (E2) follows.
+
+\subsection{Proof of \textup{(E3)}}\label{subsec:E3}
+There are only finitely many circles $S\in\cC$ with $\rad(S)\ge c_9/4$. Indeed, the disc that is bounded by such a circle is contained in $B(0,R_0)$, so $P_S$ contains a point of the compact set $\ov B(0,R_0)\times\{c_9/4\}$, and we can use Proposition~\ref{prop:finite}. So we may fix $S_1$ and $S_2$, and in this proof the constants $C,c$ may depend on them. We show that for small $h$
+\begin{equation}\label{eq:E3claim}
+\norm{\cT_z}^2\le Ch^{1/2}\log(2/h)\qquad\text{for all real }z\text{ with }|z|\le h^{1/2} .
+\end{equation}
+Since $3a'\le h^{1/2}$, (E3) then follows from Lemma~\ref{lem:Tz}.
+
+\emph{Step 1: the case $z=0$.} Let $x(s)$ and $y(r)$ be parametrisations of $S_1$ and $S_2$ by the arc length, let $\theta$ and $\vth$ be as in Section~\ref{subsec:mixed} for $z=0$, and let $\cW$ be the compact set of all $(s,r)$ with $|x(s)-y(r)|\ge\frac14c_\Ga$. We claim that at every point $(s,r)\in\cW$ at least one of the following statements holds, where $x=x(s)$ and $y=y(r)$:
+\begin{enumerate}
+\item[(1)] $\theta\ne0$;
+\item[(2)] $\partial_s\theta\ne0$;
+\item[(3)] $\partial_r\theta\ne0$;
+\item[(4)] $x$ and $y$ are the two common points of $S_1$ and $S_2$, we have $\theta(s',r)=0$ for all $s'$ with $x(s')\ne y$, and $\partial_r\partial_s\theta(s,r)\ne0$.
+\end{enumerate}
+Let $\theta(s,r)=0$. Then $\cos\vth=0$ and $|\sin\vth|=1$ at this point, and \eqref{eq:dstheta} gives $|\partial_s\theta|=|x-y|^{-2}|\partial_s\vth|=|x-y|^{-4}|g_{S_1}(y)|$. So (2) holds if $y\notin S_1$. In the same way (3) holds if $x\notin S_2$. It remains to consider the case that $x,y\in S_1\cap S_2$.
+
+In this case $S_1\ne S_2$. If $S_1=S_2$, then by \eqref{eq:dtheta} the derivatives of $\vth$ vanish. The set of all pairs of different points of $S_1$ is connected, so $\vth$ is constant. If $x$ and $y$ are antipodal points of $S_1$, then $x'y'$ and $(x-y)^2$ have a real quotient. So $|\cos\vth|=1$ everywhere, which contradicts $\theta(s,r)=0$.
+
+So $x$ and $y$ are the two common points of the different circles $S_1$ and $S_2$. Two circles with two common points are not tangent, so $S_1$ and $S_2$ intersect transversally at $x$ and at $y$. Since $y\in S_1$, \eqref{eq:dtheta} gives $\partial_s\vth(s',r)=0$ for all $s'$ with $x(s')\ne y$. So $\vth(s',r)$ does not depend on $s'$, and $\cos\vth(s',r)=0$, $\theta(s',r)=0$ for all these $s'$. Now we differentiate \eqref{eq:dstheta} with respect to $r$ at the point $(s,r)$. There $\cos\vth=0$ and $\partial_s\vth=0$, and also $\partial_r\vth=0$ because $x\in S_2$. Therefore
+\[
+|\partial_r\partial_s\theta(s,r)|=\frac{|\partial_r\partial_s\vth(s,r)|}{|x-y|^2}=\frac1{|x-y|^4}\Bigl|\frac d{dr}g_{S_1}(y(r))\Bigr|=\frac{2|\ang{n_{S_1}(y),y'(r)}|}{|x-y|^4}\ne0,
+\]
+because $n_{S_1}(y)$ is a unit normal vector of $S_1$ at $y$ and $y'(r)$ is not tangent to $S_1$. This proves the claim.
+
+In case (4) we write $(s_0,r_0)$ for the point. As $\partial_s\theta(s',r_0)=0$ for $s'$ near $s_0$, we have
+\[
+\partial_s\theta(s',r')=(r'-r_0)\,G(s',r')
+\]
+near $(s_0,r_0)$ with a smooth function $G$, and $G(s_0,r_0)=\partial_r\partial_s\theta(s_0,r_0)\ne0$. By compactness $\cW$ is covered by finitely many products of open arcs such that on each of them $|x-y|\ge\frac18c_\Ga$ and one of the following inequalities holds with some $c>0$:
+\[
+(1')\ |\theta|\ge c;\qquad(2')\ |\partial_s\theta|\ge c;\qquad(3')\ |\partial_r\theta|\ge c;\qquad(4')\ \partial_s\theta=(r-r_0)G\ \text{ with }|G|\ge c .
+\]
+We divide $S_1$ and $S_2$ into finitely many arcs $I$ and $J$ that are so short that every product $I\times J$ that meets $\cW$ is contained in one of these products of open arcs. In the case (4') we divide the arc $J$ at $r_0$ if necessary, so that $r_0$ is not an interior point of $J$.
+
+\emph{Step 2: perturbation.} Let $|z|\le h^{1/2}$, where $h$ is small. We parametrise $S_1^z$ by $x_z(s)=z_1+(1+z/\rho_1)(x(s)-z_1)$, where $s$ is still the arc length on $S_1$. This changes the norms only by a bounded factor. Let $\theta_z(s,r)=\partial_s\partial_r\Phi(x_z(s),y(r))$. On the products $I\times J$ that meet $\cW$ the functions $\theta_z-\theta$, $\partial_s(\theta_z-\theta)$, $\partial_r(\theta_z-\theta)$ are bounded by $C|z|$. So for small $h$ the inequalities (1'), (2'), (3') hold for $\theta_z$ with $c/2$ in place of $c$. In case (4')
+\begin{equation}\label{eq:case4}
+\partial_s\theta_z=(r-r_0)G+O(|z|) .
+\end{equation}
+If $x_z(s)\in10A$ and $y(r)\in10B'$, then $|x(s)-y(r)|\ge\frac12c_\Ga-|z|\ge\frac14c_\Ga$, so $(s,r)\in\cW$. The kernel of $\cT_z$ is the restriction of $e^{iT\Phi(x_z(s),y(r))}$ to a product set. So $\norm{\cT_z}$ is at most a constant times the sum of the norms of the operators $\cT_{I,J}:L^2(J)\to L^2(I)$ with the kernels $e^{iT\Phi(x_z(s),y(r))}$ for the finitely many products $I\times J$ that meet $\cW$. The formulas \eqref{eq:TstarT} hold with $x_z$ and $\theta_z$ in place of $x$ and $\theta$.
+
+\emph{Step 3: estimate of $\cT_{I,J}$.} In case (1') we have $|\psi'|\ge cT|r-r'|$ and $|\psi''|\le CT|r-r'|$. By \eqref{eq:onestepparts} $|K|\le C\min(1,h/|r-r'|)$, and Schur's test gives $\norm{\cT_{I,J}}^2\le Ch\log(2/h)$. In case (2') we have $|\psi''|\ge cT|r-r'|$, so $|K|\le C(h/|r-r'|)^{1/2}$ and $\norm{\cT_{I,J}}^2\le Ch^{1/2}$. In case (3') we get the same bound from the kernel of $\cT_{I,J}\cT_{I,J}^*$. In case (4') let
+\[
+u=|r'-r_0|,\qquad v=|r-r_0| .
+\]
+The numbers $r$ and $r'$ lie on the same side of $r_0$, and $(r''-r_0)G$ does not change its sign for $r''$ between them. By \eqref{eq:case4}
+\[
+|\psi''(s)|=T\Bigl|\int_{r'}^r\partial_s\theta_z(s,r'')\,dr''\Bigr|\ge T\Bigl(\frac c2|v^2-u^2|-C|z||v-u|\Bigr)=T|v-u|\Bigl(\frac c2(u+v)-C|z|\Bigr) .
+\]
+So there is a constant $C'$ such that $|\psi''|\ge\frac c4T|v-u|(u+v)$ if $u+v\ge C'|z|$. Then $|K|\le C(h/(|v-u|(u+v)))^{1/2}$. If $u+v<C'|z|$ or $v<h$, then we use $|K|\le C$. This gives
+\[
+\int_J|K(r',r)|\,dr\le C|z|+Ch+Ch^{1/2}\int_h^C\frac{dv}{(|v-u|(u+v))^{1/2}} .
+\]
+The integral over $v\le2u$ is at most $u^{-1/2}\int_0^{2u}|v-u|^{-1/2}dv=4$. For $v\ge2u$ the integrand is at most $2/v$, and the integral over these $v$ is at most $C\log(2/h)$. Hence $\norm{\cT_{I,J}}^2\le C(|z|+h+h^{1/2}\log(2/h))\le Ch^{1/2}\log(2/h)$. This proves \eqref{eq:E3claim}, and the proof of Proposition~\ref{prop:blocks} is complete. \qed
+
+\begin{remark}
+The case (4) occurs if and only if $S_1$ and $S_2$ intersect at a right angle. Indeed, let $x\ne y$ be common points of $S_1$ and $S_2$ and $e=(x-y)/|x-y|$. The tangent directions of a circle at $x$ and at $y$ are mirror images of each other with respect to the direction of the chord. So $S_1$ has the tangent directions $e^{i\vphi_1}e$ at $x$ and $e^{-i\vphi_1}e$ at $y$, up to the sign, and $S_2$ has the directions $e^{i\vphi_2}e$ and $e^{-i\vphi_2}e$. Hence $|\theta|=|\cos(\vphi_1-\vphi_2)|/|x-y|^2$ at $(x,y)$ by \eqref{eq:theta}. The bound \eqref{eq:E3claim} says that the operator with the kernel $|x-y|^{2i/h}$ between two fixed circles, restricted to separated arcs, has norm at most $Ch^{1/4}(\log(2/h))^{1/2}$. For this it is essential that $\theta$, $\partial_s\theta$, $\partial_r\theta$ and $\partial_r\partial_s\theta$ have no common zero.
+\end{remark}
+
+\section{Points with few non-circular scales}\label{sec:few}
+
+\subsection{Parameters}\label{subsec:fewparam}
+It remains to estimate the operator $1_{\Xo}\cK_\chi1_{\Xo}$. Let $\ka_*$ and $C_1$ be the constants of Lemma~\ref{lem:crossing} and
+\begin{equation}\label{eq:kappa1}
+\ka_1=\min\Bigl(\frac{\ka_*}3,\frac1{6C_1}\Bigr) .
+\end{equation}
+This number depends only on $\Ga$. In this section we assume that
+\begin{equation}\label{eq:fewassume}
+0<\ka\le\frac{\ka_1}{16},\qquad0<\al\le\frac14,\qquad j_0\le\frac n{32} .
+\end{equation}
+The last condition holds for small $h$ if $\rho_0\ge\frac{63}{64}$. We put
+\[
+N_\ka=\lfloor\log_2(\ka_1/\ka)\rfloor\ge4 .
+\]
+It is important in this section that the constants $C$ depend only on $\Ga$ and not on $\ka$ and $\al$. Recall that a level is an integer $j\in[j_0,j_1]$, and that $j_1=n-j_0$. In this section $r$ with an index denotes an integer.
+
+\subsection{Following circles}\label{subsec:following}
+Let $x\in\Xo$. We call a level $j$ \emph{circular for $x$} if the scale $2^{-j}$ is $\ka$-circular for $\La$ at $x$. By \eqref{eq:few} at most $\al n$ levels are not circular for $x$. For a circle $S\in\cC$ with $\dist(x,S)<\ka_12^{-j_0}$ let
+\[
+e_x(S)=\max\{j\in[j_0,j_1]:\dist(x,S)<\ka_12^{-j}\} .
+\]
+We imagine that $x$ follows the circle $S$ from the level at which the radius of $S$ is comparable to $2^{-j}$ until the level $e_x(S)$. To every $x\in\Xo$ we now assign a finite sequence of circles. The rule is that $x$ follows a circle as long as possible.
+
+Let $b_1$ be the smallest level that is circular for $x$. It exists because $\al n<j_1-j_0$. Suppose that $b_k$ is defined. Among all circles $S\in\cC$ with
+\begin{equation}\label{eq:admissiblecircle}
+\rad(S)\ge2^{-b_k}\qquad\text{and}\qquad\dist(x,S)<\ka_12^{-b_k}
+\end{equation}
+let $S_k=S_k(x)$ be one for which $e_x(S)$ is maximal. The set of these circles is finite by Lemma~\ref{lem:models}(b), and it is not empty because $b_k$ is circular for $x$ and $\ka<\ka_1$. If the maximum is attained by several circles, then we take the first one with respect to a fixed enumeration of $\cC$. Let $e_k=e_x(S_k)\ge b_k$. If there is a circular level that is larger than $e_k$, let $b_{k+1}$ be the smallest one. Otherwise the construction ends. Let $K$ be the number of the circles $S_1,\dots,S_K$. Finally let $r_k\ge0$ be the integer with
+\begin{equation}\label{eq:rk}
+2^{-r_k}\le\rad(S_k)<2^{1-r_k}\quad\text{if }\rad(S_k)<1,\qquad\text{and}\qquad r_k=0\quad\text{if }\rad(S_k)\ge1 .
+\end{equation}
+So $r_k$ is the level at which the circle $S_k$ becomes visible, $b_k$ is the level at which $x$ begins to follow it, and $e_k$ is the level at which $x$ leaves it.
+
+\begin{lemma}\label{lem:sequence}
+\begin{enumerate}
+\item[(a)] $e_k\ge\min(b_k+N_\ka,j_1)$. Hence $K\le n/N_\ka+1$.
+\item[(b)] $r_k\le b_k$ for all $k$, and $b_{k-1}<r_k$ for $k\ge2$.
+\item[(c)] If $k\ge2$ and $r_k\le e_{k-1}$, then $S_{k-1}$ and $S_k$ have a common point $q$ with $|x-q|\le2^{-(e_{k-1}+1)}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As $b_k$ is circular for $x$, there is $S\in\cC$ with $\rad(S)\ge2^{-b_k}$ and $\dist(x,S)<\ka2^{-b_k}\le\ka_12^{-b_k-N_\ka}$. This circle satisfies \eqref{eq:admissiblecircle}, and $e_x(S)\ge\min(b_k+N_\ka,j_1)$. If $b_{k+1}$ exists, then $e_k<b_{k+1}\le j_1$, and so $b_{k+1}>b_k+N_\ka$. This gives the bound for $K$.
+
+(b) The first inequality follows from $\rad(S_k)\ge2^{-b_k}$ and \eqref{eq:rk}. Let $k\ge2$ and suppose that $r_k\le b_{k-1}$. Then $\rad(S_k)\ge2^{-r_k}\ge2^{-b_{k-1}}$ and $\dist(x,S_k)<\ka_12^{-b_k}<\ka_12^{-b_{k-1}}$. So $S_k$ satisfies the condition \eqref{eq:admissiblecircle} for $b_{k-1}$. But $e_x(S_k)\ge b_k>e_{k-1}$, and this contradicts the choice of $S_{k-1}$.
+
+(c) Let $\vrho=2^{-e_{k-1}}$. The circles $S_{k-1}$ and $S_k$ are different, because $e_x(S_k)\ge b_k>e_{k-1}=e_x(S_{k-1})$. By assumption and by (b) we have $\rad(S_k)\ge2^{-r_k}\ge\vrho$ and $\rad(S_{k-1})\ge2^{-b_{k-1}}\ge\vrho$. The distance of $x$ from both circles is less than $\ka_1\vrho$. By \eqref{eq:gdist} $|g_{S_{k-1}}(x)|$ and $|g_{S_k}(x)|$ are at most $3\ka_1\vrho\le\ka_*\vrho$. By \eqref{eq:close} there is $z\in\La$ with $|x-z|\le\vrho$. So Lemma~\ref{lem:crossing} with $\La'=\La$, $w=x$ and $3\ka_1$ in place of $\ka$ gives a common point $q$ with $|x-q|\le3C_1\ka_1\vrho\le\frac12\vrho$.
+\end{proof}
+
+The inequality $b_{k-1}<r_k$ says that a new circle was not visible yet when $x$ began to follow the previous one. If the new circle becomes visible while $x$ still follows the previous circle, then by (c) the point $x$ is close to a crossing point of the two circles.
+
+\subsection{Steps, types and patterns}\label{subsec:types}
+A \emph{step} is a pair $(j,j+1)$ of consecutive levels. An interval $[i,i']$ of levels is also regarded as the set of its $i'-i$ steps. For $x\in\Xo$ let
+\[
+F_k=[b_k,\min(e_k,r_{k+1})]\ \text{ for }k<K,\qquad F_K=[b_K,e_K],
+\]
+\[
+D_k=[r_k,e_{k-1}+1]\ \text{ if }2\le k\le K\text{ and }r_k\le e_{k-1},\qquad D_k=\emptyset\ \text{ for all other }k .
+\]
+By Lemma~\ref{lem:sequence}(b) and since $e_{k-1}+1\le b_k$, these intervals do not overlap, and their order from left to right is $F_1,D_2,F_2,D_3,F_3,\dots$. A step in $F_k$ has the \emph{type} $F_k$; here $x$ follows $S_k$. A step in $D_k$ has the type $D_k$ (``double''); here $x$ is close to a crossing point of $S_{k-1}$ and $S_k$. All other steps have the type $0$. For $k\ge2$ let
+\[
+R_k=[r_k,b_k] ,
+\]
+the time between the birth of the circle $S_k$ and the moment when $x$ begins to follow it; see Figure~\ref{fig:types}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=0.05\textwidth,y=1cm]
+\draw[thick,dotted] (0,0)--(1,0) (8,0)--(9,0) (13,0)--(15,0);
+\draw[line width=2.5pt] (1,0)--(6,0) (9,0)--(13,0) (15,0)--(18,0);
+\draw[line width=2.5pt,gray!55] (6,0)--(8,0);
+\foreach \a in {0,1,6,8,9,13,14,15,18} \draw (\a,0.12)--(\a,-0.12);
+\foreach \a/\t in {0.5/$0$,3.5/$F_1$,7/$D_2$,8.5/$0$,11/$F_2$,14/$0$,16.5/$F_3$} \node[above] at (\a,0.1) {\t};
+\foreach \a/\t in {0/$j_0$,1/$b_1$,6/$r_2$,7.9/$e_1{+}1$,9.1/$b_2$,12.9/$e_2$,14/$r_3$,15.1/$b_3$,18/$j_1$} \node[below] at (\a,-0.1) {\t};
+\draw[|-|] (6,-0.85)--(9,-0.85) node[midway,below] {$R_2$};
+\draw[|-|] (14,-0.85)--(15,-0.85) node[midway,below] {$R_3$};
+\end{tikzpicture}
+\caption{The types of the steps for a point $x$ with $K=3$. The circle $S_2$ becomes visible at the level $r_2$, while $x$ still follows $S_1$; the circle $S_3$ becomes visible after $x$ has left $S_2$.}\label{fig:types}
+\end{figure}
+
+\begin{lemma}\label{lem:types}
+\begin{enumerate}
+\item[(a)] At most $\al n+K$ steps have the type $0$, and $[j_0,j_1]$ is divided into at most $3K$ intervals of constant type.
+\item[(b)] For $k\ge2$ the interval $R_k$ lies between $F_{k-1}$ and $F_k$, and all its steps have the type $D_k$ or $0$.
+\item[(c)] $b_1\le j_0+\al n$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By the choice of $b_1$ the levels $j_0,\dots,b_1-1$ are not circular for $x$. This gives (c). Let $k\ge2$. If $r_k\le e_{k-1}$, then $F_{k-1}$ ends at $r_k$, $D_k=[r_k,e_{k-1}+1]$, and the steps in $[e_{k-1}+1,b_k]$ have the type $0$. If $r_k>e_{k-1}$, then $F_{k-1}$ ends at $e_{k-1}$, $D_k=\emptyset$, and the steps in $[e_{k-1},b_k]$ have the type $0$. This proves (b), and it shows that there are at most two intervals of constant type between $F_{k-1}$ and $F_k$, and at most $b_k-e_{k-1}$ steps of type $0$. The $b_k-e_{k-1}-1$ levels strictly between $e_{k-1}$ and $b_k$ are not circular for $x$. The $j_1-e_K$ levels after $e_K$ are not circular either. So there are at most $\al n+K-1$ steps of type $0$. The number of intervals is at most $1+K+2(K-1)+1=3K$.
+\end{proof}
+
+The \emph{pattern} of $x\in\Xo$ is the sequence $\bfp=(b_k,e_k,r_k)_{1\le k\le K}$. The types of the steps depend only on the pattern. For a pattern $\bfp$ let $X_\bfp$ be the set of all $x\in\Xo$ with this pattern. This is a Borel set, because $\cC$ is countable and the conditions $\dist(x,S)<\ka_12^{-j}$ and $\dist(x,S)<\ka2^{-j}$ define open sets.
+
+\begin{lemma}\label{lem:patterns}
+There is a function $\epsilon:[4,\infty)\to(0,\infty)$ with $\epsilon(N)\to0$ for $N\to\infty$ such that for small $h$ the number of all patterns is at most $2^{\epsilon(N_\ka)n}$.
+\end{lemma}
+
+\begin{proof}
+The sequences $b_1<\dots<b_K$, $e_1<\dots<e_K$ and $r_2<\dots<r_K$ are strictly increasing by Lemma~\ref{lem:sequence}(b) and by the construction. Their elements and $r_1$ belong to $\{0,\dots,n\}$. By Lemma~\ref{lem:sequence}(a) $K\le n/N_\ka+1\le2(n+1)/N_\ka$ for small $h$. So the number of patterns is at most
+\[
+(n+1)\Bigl(\sum_{k\le2(n+1)/N_\ka}\binom{n+1}k\Bigr)^3\le(n+1)2^{3(n+1)\mathsf H(2/N_\ka)},
+\]
+where $\mathsf H(t)=-t\log_2t-(1-t)\log_2(1-t)$ is the entropy function; here we use $2/N_\ka\le\frac12$. For small $h$ this is at most $2^{\epsilon(N_\ka)n}$ with $\epsilon(N)=4\mathsf H(2/N)$.
+\end{proof}
+
+\begin{lemma}\label{lem:cellcount}
+Let $\bfp$ be a pattern, $i<i'$ levels, $A\in\cQ_i$ and
+\[
+\cA=\{A'\in\cQ_{i'}:A'\subset A,\ A'\cap X_\bfp\ne\emptyset\} .
+\]
+\begin{enumerate}
+\item[(a)] If $[i,i']\subset D_k$ for some $k$, then $\#\cA\le C$.
+\item[(b)] If $[i,i']\subset F_k$ for some $k$, then there are at most $C$ circles $S\in\cC$ with
+\[
+\rad(S)\ge2^{-r_k}\ge2^{-i},\qquad\rad(S)<2^{1-r_k}\ \text{ if }r_k\ge1,
+\]
+such that for every $A'\in\cA$ one of these circles satisfies $\dist(A',S)\le2^{-i'}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We may assume that $\cA\ne\emptyset$. By \eqref{eq:close} there is a point $z\in\La$ with distance at most $2^{-i}$ from a point of $A$. All points of $A$ have distance at most $(1+\sqrt2)2^{-i}$ from $z$.
+
+(b) For $A'\in\cA$ we choose $x\in A'\cap X_\bfp$ and take $S=S_k(x)$. Since $i'\le e_k$, we have $\dist(x,S)<\ka_12^{-i'}$. Moreover $r_k\le b_k\le i$, and the conditions on $\rad(S)$ follow from \eqref{eq:rk}. All circles that occur have a radius of at least $2^{-i}$ and meet $B(z,5\cdot2^{-i})$. By Lemma~\ref{lem:models}(b) there are at most $N_\Ga(5)$ of them.
+
+(a) Now $k\ge2$, $r_k\le i$ and $i'\le e_{k-1}+1$. For $A'\in\cA$ and $x\in A'\cap X_\bfp$ Lemma~\ref{lem:sequence}(c) gives a common point $q$ of $S_{k-1}(x)$ and $S_k(x)$ with $|x-q|\le2^{-i'}$. Both circles have radius at least $2^{-r_k}\ge2^{-i}$, since $b_{k-1}<r_k$, and they meet $B(z,5\cdot2^{-i})$. So there are at most $N_\Ga(5)^2$ such pairs of circles, and at most $2N_\Ga(5)^2$ such points $q$. For a given $q$ there are at most $C$ squares $A'\in\cQ_{i'}$ that contain a point with distance at most $2^{-i'}$ from $q$.
+\end{proof}
+
+\subsection{The variable \texorpdfstring{$y$}{y}}\label{subsec:variabley}
+For points $y\in\Xo$ we use the same construction. We denote the corresponding numbers and intervals by $\hat K,\hat b_l,\hat e_l,\hat r_l,\hat F_l,\hat D_l,\hat R_l$ with $1\le l\le\hat K$, and the pattern of $y$ by $\bfp'$. At the level $j$ the variable $y$ is localised to squares in $\cQ_{n-j}$. Therefore we reflect the levels by the map $j\mapsto n-j$, which preserves the interval $[j_0,j_1]$, and put
+\[
+F_l'=n-\hat F_l,\qquad D_l'=n-\hat D_l,\qquad R_l'=n-\hat R_l=[n-\hat b_l,n-\hat r_l] .
+\]
+The \emph{$y$-type} of a step in $F_l'$ or $D_l'$ is $F_l'$ or $D_l'$, respectively, and it is $0$ for the other steps. The \emph{$x$-type} is the type defined in Section~\ref{subsec:types}. The order of the intervals is reversed:
+\begin{equation}\label{eq:yorder}
+\begin{minipage}{0.86\textwidth}
+from left to right the order is $\dots,F_3',D_3',F_2',D_2',F_1'$. The right end of $F_l'$ is $n-\hat b_l$. For $l\ge2$ the interval $R_l'$ lies between $F_l'$ and $F_{l-1}'$, and the $y$-type of its steps is $D_l'$ or $0$. Moreover $\hat b_1-\hat r_1\le\hat b_1\le j_0+\al n$.
+\end{minipage}
+\end{equation}
+Lemma~\ref{lem:cellcount}, applied to $y$ and to the levels $n-i'<n-i$, says the following. Let $i<i'$ be levels, $B'\in\cQ_{n-i'}$ and $\cB=\{B\in\cQ_{n-i}:B\subset B',\ B\cap X_{\bfp'}\ne\emptyset\}$. If $[i,i']\subset D_l'$, then $\#\cB\le C$. If $[i,i']\subset F_l'$, then there are at most $C$ circles $S\in\cC$ with
+\begin{equation}\label{eq:ycircles}
+\rad(S)\ge2^{-\hat r_l}\ge2^{-(n-i')},\qquad\rad(S)<2^{1-\hat r_l}\ \text{ if }\hat r_l\ge1,
+\end{equation}
+such that for every $B\in\cB$ one of them satisfies $\dist(B,S)\le2^{-(n-i)}$.
+
+\subsection{Windows}\label{subsec:windows}
+We fix a pattern $\bfp$ for $x$ and a pattern $\bfp'$ for $y$. The end points of all intervals of constant $x$-type and of all intervals of constant $y$-type divide $[j_0,j_1]$ into intervals $W=[i,i']$, which we call \emph{windows}. In a window both types are constant. We always write $w=i'-i$ for the length of the window. By Lemma~\ref{lem:types}(a) and Lemma~\ref{lem:sequence}(a) the number of windows is at most
+\begin{equation}\label{eq:windownumber}
+3K+3\hat K\le\frac{6n}{N_\ka}+6 .
+\end{equation}
+Let $c_9$ be the constant of Proposition~\ref{prop:blocks} and $q_0=\lceil\log_2(2/c_9)\rceil$. So a circle $S$ with $\rad(S)<2^{1-q_0}$ satisfies $\rad(S)\le c_9$, and $2^{1-q_0}>\frac12c_9$. The number $q_0$ depends only on $\Ga$, and we choose the integer $C_9$ in \eqref{eq:levels} such that $C_9\ge q_0$. Then $j_0\ge q_0$. To each window $W=[i,i']$ we assign a number $g(W)\ge0$.
+\begin{itemize}
+\item[(0)] $g(W)=0$ if the $x$-type or the $y$-type is $0$.
+\item[(D)] $g(W)=w/2$ if none of the types is $0$ and at least one of them is some $D_k$ or $D_l'$.
+\item[(F)] If the types are $F_k$ and $F_l'$, then
+\[
+g(W)=\tfrac14\max\bigl(0,\ w-(i-r_k),\ w-(n-i'-\hat r_l)\bigr),
+\]
+where the second entry is omitted if $r_k<q_0$, and the third entry is omitted if $\hat r_l<q_0$.
+\item[(L)] There is one exception to (F): if the types are $F_1$ and $F_1'$, $r_1<q_0$, $\hat r_1<q_0$ and $w\ge\frac34(j_1-j_0)$, then $g(W)=n/20$.
+\end{itemize}
+
+\begin{lemma}\label{lem:windows}
+There is a constant $C_{13}$ that depends only on $\Ga$ such that the following holds for small $h$. Let $W=[i,i']$ be a window, and let $A\in\cQ_i$ and $B'\in\cQ_{n-i'}$ be such that $(A,B')$ is separated. Let $\cA$ be the set of all $A'\in\cQ_{i'}$ with $A'\subset A$ and $A'\cap X_\bfp\ne\emptyset$, and let $\cB$ be the set of all $B\in\cQ_{n-i}$ with $B\subset B'$ and $B\cap X_{\bfp'}\ne\emptyset$. If $\cA$ and $\cB$ are not empty, then
+\[
+\norm{\bT(\cA,\cB)}\le C_{13}2^{-g(W)} .
+\]
+\end{lemma}
+
+\begin{proof}
+We use the notation of Section~\ref{subsec:blockdef}.
+
+(0) This is (E0).
+
+(D) By Lemma~\ref{lem:cellcount} and its version for $y$ one of the numbers $\#\cA$ and $\#\cB$ is at most $C$. The other one is at most $C$ or at most $C2^w$. For example, if the $x$-type is $F_k$, then every $A'\in\cA$ has distance at most $a'$ from one of at most $C$ circles, and by Section~\ref{subsec:circleops} each circle has this property for at most $Ca/a'=C2^w$ squares $A'\subset A$ (for bounded $w$ this is trivial). So (E1) gives $\norm\bT\le C2^{w/2}2^{-w}$.
+
+(F) We decompose $\cA$ and $\cB$ into at most $C$ parts, such that all squares of one part belong to the same circle from Lemma~\ref{lem:cellcount}(b) or \eqref{eq:ycircles}. The norm of $\bT(\cA,\cB)$ is at most the sum of the norms of the blocks for pairs of parts. If $r_k\ge q_0$, then $\rho_1<2^{1-r_k}\le c_9$ and $\rho_1/a\le2\cdot2^{i-r_k}$ for the circles for $x$. Since $i\ge r_k$, the first inequality in (E2) gives
+\[
+C2^{-w/4}2^{(i-r_k)/4}+C2^{-w/2}\le2C2^{-\frac14(w-(i-r_k))} .
+\]
+If $\hat r_l\ge q_0$, then $\rho_2<2^{1-\hat r_l}\le c_9$ and $\rho_2/b'\le2\cdot2^{n-i'-\hat r_l}$ for the circles for $y$, with $n-i'\ge\hat r_l$, and we use the second inequality in (E2) in the same way. In all cases (E0) gives $\norm\bT\le C$. So we can take the maximum in the definition of $g(W)$.
+
+(L) Now all circles for $x$ and for $y$ have a radius of at least $2^{1-q_0}>\frac12c_9$. By \eqref{eq:fewassume} $j_1-j_0=n-2j_0\ge\frac{15}{16}n$. So $i'\ge w\ge\frac34\cdot\frac{15}{16}n>0.7n$, and $3a'=3\cdot2^{-i'}\le h^{1/2}$ for small $h$. We have $w\ge\frac34(n-2j_0)\ge\frac34n-\frac3{64}n$ and $ab'=2^{w-n}\ge2^{-\frac{19}{64}n}$. For each pair of parts (E3) gives the bound
+\[
+C\bigl(n2^{-\frac12n+\frac{19}{64}n}\bigr)^{1/2}+C2^{-0.35n}\le Cn^{1/2}2^{-\frac{13}{128}n}+C2^{-0.35n}\le C'2^{-n/20} .\qedhere
+\]
+\end{proof}
+
+\subsection{The product of the blocks}\label{subsec:product}
+
+\begin{lemma}\label{lem:product}
+For small $h$ and all patterns $\bfp,\bfp'$
+\[
+\norm{1_{X_\bfp}\cK_\chi1_{X_{\bfp'}}}_{L^2\to L^2}\le C_\chi\,C_{13}^m\,2^{-\sum_Wg(W)},
+\]
+where the sum is taken over all windows, and $m$ is the number of windows.
+\end{lemma}
+
+\begin{proof}
+Let $f\in L^2(\C)$ vanish outside of $X_{\bfp'}$, and let $j_0=i_0<i_1<\dots<i_m=j_1$ be the end points of the windows. For $0\le s\le m$ let
+\[
+\cN_s^2=\sum_{A\in\cQ_{i_s},\,A\cap X_\bfp\ne\emptyset}\ \sum_{B\in\cQ_{n-i_s}}\norm{v_{A,B}}_A^2 ,
+\]
+where $v_{A,B}$ is defined by \eqref{eq:vAB}. By Lemma~\ref{lem:cells}(a) $\cN_0\le C_\chi\norm f$, and by Lemma~\ref{lem:cells}(b) $\norm{1_{X_\bfp}\cK_\chi f}\le C\cN_m$. Let $W=[i_{s-1},i_s]$ be a window, $A\in\cQ_{i_{s-1}}$ with $A\cap X_\bfp\ne\emptyset$ and $B'\in\cQ_{n-i_s}$. If $(A,B')$ is not separated, then $v_{A',B'}=0$ for all $A'\in\cQ_{i_s}$ with $A'\subset A$. If it is separated, let $\cA$ and $\cB$ be as in Lemma~\ref{lem:windows}. Since $f$ vanishes outside of $X_{\bfp'}$, we have $v_{A,B}=0$ if $B\cap X_{\bfp'}=\emptyset$. So \eqref{eq:recursion} says that the block $\bT(\cA,\cB)$ maps $(v_{A,B})_{B\in\cB}$ to $(v_{A',B'})_{A'\in\cA}$, and Lemma~\ref{lem:windows} gives
+\[
+\sum_{A'\in\cA}\norm{v_{A',B'}}_{A'}^2\le C_{13}^22^{-2g(W)}\sum_{B\in\cQ_{n-i_{s-1}},\,B\subset B'}\norm{v_{A,B}}_A^2 .
+\]
+We sum over all pairs $(A,B')$ with $A\cap X_\bfp\ne\emptyset$. If $A'\in\cQ_{i_s}$ meets $X_\bfp$, then so does the square $A\in\cQ_{i_{s-1}}$ that contains $A'$. Hence every pair $(A',B')$ that occurs in $\cN_s$ occurs exactly once on the left side, and every pair $(A,B)$ occurs at most once on the right side. So $\cN_s\le C_{13}2^{-g(W)}\cN_{s-1}$. The lemma follows by induction on $s$.
+\end{proof}
+
+\subsection{Windows with a gain have positive density}\label{subsec:density}
+
+\begin{lemma}\label{lem:density}
+Let $\bfp,\bfp'$ be patterns with $X_\bfp\ne\emptyset$ and $X_{\bfp'}\ne\emptyset$, and let $\cL$ be the number of all steps whose $x$-type or $y$-type is $0$. For small $h$
+\[
+\sum_Wg(W)\ge\frac n{1300}-(\cL+\al n+j_0) .
+\]
+\end{lemma}
+
+\begin{proof}
+For $k\ge2$ we have $r_k>b_{k-1}\ge j_0\ge q_0$, and in the same way $\hat r_l\ge q_0$ for $l\ge2$. So $r_k<q_0$ is possible only for $k=1$, and $\hat r_l<q_0$ only for $l=1$.
+
+We call a window $W=[i,i']$ \emph{bad} if its types are $F_k$ and $F_l'$ for some $k,l$, and if
+\begin{equation}\label{eq:bad}
+w<2(i-r_k)\ \text{ in case }r_k\ge q_0,\qquad w<2(n-i'-\hat r_l)\ \text{ in case }\hat r_l\ge q_0 .
+\end{equation}
+(If $r_k<q_0$ and $\hat r_l<q_0$, then $W$ is always called bad.) If a window with types $F_k,F_l'$ is not bad, then one of the last two entries of the maximum in (F) is at least $w/2$, and $g(W)\ge w/8$. Let $G$ be the total length of all windows of kind (D) and of all windows with types $F_k,F_l'$ that are not bad. Then
+\begin{equation}\label{eq:Ggain}
+\sum_Wg(W)\ge\tfrac18G .
+\end{equation}
+The windows of kind (0) have total length at most $\cL$. We have to estimate the total length of the bad windows. Roughly speaking, a bad window is short in comparison with the time that has passed since the birth of the circle that $x$ or $y$ follows. We charge its length to steps of type $D_k$, $D_l'$ or $0$ before or after the window.
+
+\emph{A preliminary bound.} The intervals $R_k$, $k\ge2$, do not overlap, and by Lemma~\ref{lem:types}(b) their steps have the $x$-type $D_k$ or $0$. So these steps belong to windows of the kinds (D) and (0). The same holds for the intervals $R_l'$, $l\ge2$. With Lemma~\ref{lem:types}(c) we get
+\begin{equation}\label{eq:Rsum}
+\sum_{k\ge1}(b_k-r_k)\le G+\cL+j_0+\al n,\qquad\sum_{l\ge1}(\hat b_l-\hat r_l)\le G+\cL+j_0+\al n .
+\end{equation}
+
+\emph{Class $(\al)$: bad windows $W=[i,i']$ with $r_k\ge q_0$ and $i=b_k$.} For every $k$ there is at most one such window, and $w<2(b_k-r_k)$. By \eqref{eq:Rsum} their total length is at most $2(G+\cL+j_0+\al n)$.
+
+\emph{Class $(\be)$: bad windows $W=[i,i']$ with $\hat r_l\ge q_0$ and $i'=n-\hat b_l$.} For every $l$ there is at most one such window, and $w<2(\hat b_l-\hat r_l)$. The total length is at most $2(G+\cL+j_0+\al n)$.
+
+\emph{Class $(\ga)$: bad windows $W=[i,i']$ with $r_k\ge q_0$ that do not belong to $(\al)$ and $(\be)$.} Let $W$ be such a window with types $F_k$ and $F_l'$. Then $i>b_k$, and all steps in $[b_k,i']$ have the $x$-type $F_k$. The interval $[b_k,i]$ is a union of windows. Let $W_1=[i_1,i_1']$ be one of them, and suppose that $W_1$ is bad. Let $F_{l_1}'$ be its $y$-type. The point $i_1'$ is an interior point of $F_k$. So it is not an end point of an interval of constant $x$-type, and therefore the interval $F_{l_1}'$ ends at $i_1'$. By \eqref{eq:yorder} $i_1'=n-\hat b_{l_1}$. The window $W$ lies to the right of $i_1'$, and its $y$-type is $F_l'$. So $l<l_1$ by \eqref{eq:yorder}. In particular $l_1\ge2$ and $\hat r_{l_1}\ge q_0$. So $W_1$ belongs to $(\be)$, and its length is less than $2(\hat b_{l_1}-\hat r_{l_1})=2|R_{l_1}'|$. The interval $R_{l_1}'$ begins at $i_1'$, and it ends not later than $F_{l_1-1}'$ begins, hence not later than $F_l'$ begins. So $R_{l_1}'\subset[i_1',i]\subset[b_k,i]$. Its steps have the $x$-type $F_k$ and the $y$-type $D_{l_1}'$ or $0$, so they belong to windows of the kinds (D) and (0). For different $W_1$ the numbers $l_1$ are different and the intervals $R_{l_1}'$ do not overlap. Let $G_k$ be the number of steps in $[b_k,i]$ that belong to windows that are counted in $G$, and $\cL_k$ the number of steps in $[b_k,i]$ that belong to windows of kind (0). We have shown that the bad windows in $[b_k,i]$ have total length at most $2(G_k+\cL_k)$. Consequently $i-b_k\le3(G_k+\cL_k)$, and by \eqref{eq:bad}
+\begin{equation}\label{eq:gammawindow}
+w<2(i-r_k)=2(b_k-r_k)+2(i-b_k)\le2(b_k-r_k)+6(G_k+\cL_k) .
+\end{equation}
+How many such windows are there? If the right end $i'$ of $W$ is an end point of an interval of constant $x$-type, then $W$ is the last window in $F_k$. Otherwise the interval $F_l'$ ends at $i'$, that is, $i'=n-\hat b_l$. Since $W$ does not belong to $(\be)$, we have $\hat r_l<q_0$. So $l=1$, and $W$ is the last window in $F_1'$. Hence there is at most one window of the first kind for every $k$, and at most one window of the second kind altogether. The intervals $[b_k,i]$ for different $k$ do not overlap. So the sum of \eqref{eq:gammawindow} over the windows of the first kind is at most $2(G+\cL+j_0+\al n)+6(G+\cL)$ by \eqref{eq:Rsum}. The length of the window of the second kind has the same bound. The total length of the windows in $(\ga)$ is at most $16(G+\cL)+4(j_0+\al n)$.
+
+\emph{Class $(\ga')$: bad windows $W=[i,i']$ with $\hat r_l\ge q_0$ that do not belong to $(\al)$ and $(\be)$.} The reflection $j\mapsto n-j$ exchanges the roles of $x$ and $y$, of $F_k$ and $F_l'$, of $(\al)$ and $(\be)$, and of the two conditions in \eqref{eq:bad}. So the total length of these windows has the same bound as for $(\ga)$.
+
+\emph{The remaining bad windows} have $r_k<q_0$ and $\hat r_l<q_0$. Then $k=l=1$. There is at most one such window, namely $W_0=F_1\cap F_1'$. Let $w_0$ be its length, and $w_0=0$ if it does not exist.
+
+\emph{Conclusion.} The total length of all windows is $j_1-j_0$. So
+\[
+j_1-j_0\le37(G+\cL)+12(j_0+\al n)+w_0 .
+\]
+If $w_0\ge\frac34(j_1-j_0)$, then $g(W_0)=n/20$ by (L), and the lemma holds. Otherwise
+\[
+G\ge\frac{j_1-j_0}{148}-(\cL+j_0+\al n),
+\]
+and the lemma follows from \eqref{eq:Ggain}, because $j_1-j_0\ge\frac{15}{16}n$ and $8\cdot148\cdot\frac{16}{15}<1300$.
+\end{proof}
+
+\section{End of the proof}\label{sec:end}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We choose the parameters in the following order. All of them depend only on $\Ga$.
+\begin{enumerate}
+\item[(1)] The constants of Section~\ref{sec:circles}, the constant $c_9$ of Proposition~\ref{prop:blocks}, the number $\ka_1$ in \eqref{eq:kappa1} and the constant $C_{13}$ of Lemma~\ref{lem:windows}. The integer $C_9$ is so large that Proposition~\ref{prop:many} holds and that $C_9\ge q_0$.
+\item[(2)] $\ka\in(0,\ka_1/16]$ so small, that is, $N_\ka=\lfloor\log_2(\ka_1/\ka)\rfloor$ so large, that
+\[
+2\epsilon(N_\ka)+\frac6{N_\ka}\log_2C_{13}+\frac2{N_\ka}\le\frac1{5200} ,
+\]
+where $\epsilon$ is the function from Lemma~\ref{lem:patterns}. This is possible because $C_{13}$ does not depend on $\ka$.
+\item[(3)] $\al=1/15600$.
+\item[(4)] $\be_1=\be_1(\Ga,\ka,\al)>0$ is the number from Proposition~\ref{prop:many}.
+\item[(5)] $\rho_0=1-1/10400$.
+\end{enumerate}
+Then \eqref{eq:fewassume} holds for small $h$, since $j_0\le(1-\rho_0)n+1+C_9$. By Lemma~\ref{lem:types}(a) and Lemma~\ref{lem:sequence}(a) the number $\cL$ in Lemma~\ref{lem:density} is at most
+\[
+2\al n+K+\hat K\le2\al n+\frac{2n}{N_\ka}+2 .
+\]
+The set $\Xo$ is the disjoint union of the sets $X_\bfp$. With Lemmas~\ref{lem:patterns}, \ref{lem:product} and~\ref{lem:density} and with \eqref{eq:windownumber} we get for small $h$
+\begin{align*}
+\norm{1_{\Xo}\cK_\chi1_{\Xo}}&\le\sum_{\bfp,\bfp'}\norm{1_{X_\bfp}\cK_\chi1_{X_{\bfp'}}}\\
+&\le2^{2\epsilon(N_\ka)n}\cdot C_\chi\,C_{13}^{6n/N_\ka+6}\cdot2^{-\frac n{1300}+3\al n+\frac{2n}{N_\ka}+2+j_0} .
+\end{align*}
+By (2), (3) and (5) the right side is at most $C\,2^{\tau n}$ with
+\[
+\tau=-\frac1{1300}+\frac1{5200}+\frac3{15600}+\frac1{10400}=-\frac3{10400} ,
+\]
+where $C$ depends on $\Ga$ and $\chi$. Since $2^{-n}<2h$, it follows that
+\begin{equation}\label{eq:circularbound}
+\norm{1_{\Xo}\cK_\chi1_{\Xo}}\le Ch^{1/5200} .
+\end{equation}
+Finally we use the decomposition
+\[
+1_X\cK_\chi1_X=1_{\Xo}\cK_\chi1_{\Xo}+1_{X_{\mathrm c}\cup X_{\mathrm f}}\,\cK_\chi1_X+1_{\Xo}\cK_\chi1_{X_{\mathrm c}\cup X_{\mathrm f}} .
+\]
+By Proposition~\ref{prop:many} the norms of the last two operators are at most $Ch^{\be_1}$. So Theorem~\ref{thm:main} holds with $\be=\min(\be_1,1/5200)$ for small $h$. For the other $h$ the bound is trivial.
+\end{proof}
+
+With this, Theorem~\ref{thm:fup} is proved by Section~\ref{subsec:reduction}, and Theorem~\ref{thm:gap} by Section~\ref{subsec:DZ}. In \eqref{eq:circularbound} the exponent is an absolute constant. The dependence of $\be$ on $\Ga$ comes from the points at which a positive proportion of the scales is not circular.
+
+\appendix
+\section{Proof of Theorem~B for square integrable functions}\label{sec:appendix}
+
+We prove Theorem~B in the form in which it is stated in Section~\ref{subsec:LS}, that is, for $p=2$. In this appendix $C$ denotes absolute constants.
+
+\begin{proof}
+By scaling we may assume that $\ell=1$; then $\la$ is replaced by $\ell\la$. If we multiply $q$ with a function $e^{2\pi i\xi_0x}$, then the claim does not change. So we may assume that $\wh q$ vanishes outside of $[-\la/2,\la/2]$. Then $q$ is smooth, and by Plancherel's theorem
+\[
+\norm{q^{(k)}}_{L^2(\R)}\le(\pi\la)^k\norm q_{L^2(\R)}\qquad(k\ge0) .
+\]
+We divide $\R$ into intervals $I$ of length $1$ and call $I$ \emph{good} if $\norm{q^{(k)}}_{L^2(I)}\le(2\pi\la)^k\norm q_{L^2(I)}$ for all $k\ge1$. (If $\la=0$, then $q=0$ and there is nothing to prove.) The intervals that are not good satisfy
+\[
+\sum_{I\text{ not good}}\norm q_{L^2(I)}^2\le\sum_{k\ge1}(2\pi\la)^{-2k}\sum_I\norm{q^{(k)}}_{L^2(I)}^2\le\sum_{k\ge1}4^{-k}\norm q_{L^2(\R)}^2=\tfrac13\norm q_{L^2(\R)}^2 .
+\]
+So the good intervals carry at least $\frac23$ of $\norm q_{L^2(\R)}^2$, and it is enough to prove for every good interval $I$ that
+\begin{equation}\label{eq:goodinterval}
+\norm q_{L^2(I)}\le\Bigl(\frac C\gamma\Bigr)^{C(\la+1)}\norm q_{L^2(E\cap I)} .
+\end{equation}
+
+Let $I$ be good and let $N\ge2$ be an integer. For every $C^1$ function $g$ on $I$ we have $\sup_I|g|\le\norm g_{L^2(I)}+\norm{g'}_{L^2(I)}$, because $|g|\le\norm g_{L^2(I)}$ at some point of $I$. Hence
+\begin{equation}\label{eq:supderiv}
+\sup_I|q^{(N)}|\le(2\pi\la)^N(1+2\pi\la)\norm q_{L^2(I)} .
+\end{equation}
+The set $E_1$ of all $x\in E\cap I$ with $|q(x)|^2\le\frac2\gamma\norm q_{L^2(E\cap I)}^2$ has measure at least $\gamma/2$, because $|E\cap I|\ge\gamma$ and the part of $E\cap I$ where the inequality is false has measure at most $\gamma/2$. Let $d=\gamma/(4N)$. We can choose points $x_1<\dots<x_N$ in $E_1$ with $x_{j+1}-x_j\ge d$: having chosen $x_1,\dots,x_j$, $j<N$, we consider the set of all $x\in E_1$ that are not contained in $\bigcup_{i\le j}(x_i-d,x_i+d)$. It has measure at least $\gamma/2-2jd>0$, so we can choose a further point in it. Then we order the points. We have $|x_i-x_j|\ge|i-j|d$.
+
+Let $P$ be the polynomial of degree less than $N$ with $P(x_j)=q(x_j)$ for all $j$. By Lagrange's formula we have for $x\in I$
+\[
+|P(x)|\le\sum_{j=1}^N|q(x_j)|\prod_{i\ne j}\frac{|x-x_i|}{|x_j-x_i|}\le\max_j|q(x_j)|\sum_{j=1}^N\frac{d^{-(N-1)}}{(j-1)!(N-j)!}=\max_j|q(x_j)|\,\frac{(2/d)^{N-1}}{(N-1)!} .
+\]
+Since $2/d=8N/\gamma$ and $N^{N-1}/(N-1)!\le e^N$, we get
+\begin{equation}\label{eq:Pbound}
+\sup_I|P|\le e^N\Bigl(\frac8\gamma\Bigr)^{N-1}\Bigl(\frac2\gamma\Bigr)^{1/2}\norm q_{L^2(E\cap I)}\le\Bigl(\frac{8e}\gamma\Bigr)^N\norm q_{L^2(E\cap I)} .
+\end{equation}
+The remainder of the interpolation satisfies $|q-P|\le\frac2{N!}\sup_I|q^{(N)}|$ on $I$; we apply the usual formula to the real part and to the imaginary part. With \eqref{eq:supderiv} and $N!\ge(N/e)^N$
+\[
+\norm{q-P}_{L^2(I)}\le2\Bigl(\frac{2\pi e\la}N\Bigr)^N(1+2\pi\la)\norm q_{L^2(I)} .
+\]
+We choose $N=\lceil4\pi e(\la+1)\rceil$. Then the factor in front of $\norm q_{L^2(I)}$ is at most $2^{1-N}(1+2\pi\la)\le\frac12$, because $2^N\ge N\cdot2^{N/2}\ge4\pi e(\la+1)\cdot2^{17}$. So $\norm q_{L^2(I)}\le2\norm P_{L^2(I)}\le2\sup_I|P|$, and \eqref{eq:goodinterval} follows from \eqref{eq:Pbound}. Finally we square \eqref{eq:goodinterval} and sum over the good intervals.
+\end{proof}
+
+\begin{thebibliography}{MMO22}
+
+\bibitem[BD18]{BD18} J.~Bourgain and S.~Dyatlov, \emph{Spectral gaps without the pressure condition}, Ann. of Math. (2) \textbf{187} (2018), no.~3, 825--867; arXiv:1612.09040v2.
+
+\bibitem[BF26]{BF26} V.~Badalucco and L.~Franchi, \emph{A simple proof of the fractal uncertainty principle over $\R^d$}, arXiv:2612.35433v1, 21 December 2026. Preprint.
+
+\bibitem[BLT25]{BLT25} A.~Backus, J.~Leng and Z.~Tao, \emph{The fractal uncertainty principle via Dolgopyat's method in higher dimensions}, Anal. PDE \textbf{18} (2025), no.~7, 1769--1804; arXiv:2302.11708v3, 9 October 2023. We use the numbering of the arXiv version.
+
+\bibitem[Co25]{Co25} A.~Cohen, \emph{Fractal uncertainty in higher dimensions}, Ann. of Math. (2) \textbf{202} (2025), no.~1, 265--307; arXiv:2305.05022v2.
+
+\bibitem[Cu26]{Cu26} T.~Cunningham, \emph{Microlocal analysis and spectral gap for complex hyperbolic manifolds}, arXiv:2609.28853v1, 23 September 2026. Preprint.
+
+\bibitem[DZ16]{DZ16} S.~Dyatlov and J.~Zahl, \emph{Spectral gaps, additive energy, and a fractal uncertainty principle}, Geom. Funct. Anal. \textbf{26} (2016), no.~4, 1011--1094; arXiv:1504.06589v3, 11 May 2016. We use the numbering of the arXiv version.
+
+\bibitem[JZZ26]{JZZ26} L.~Jin, A.~Zhang and H.~Zhang, \emph{Quantitative FUP and spectral gap for quasi-Fuchsian group}, arXiv:2601.19663v1, 27 January 2026. Preprint.
+
+\bibitem[KM25]{KM25} E.~Kim and N.~Miller, \emph{Semiclassical measures on hyperbolic manifolds}, arXiv:2503.01528v2, 22 April 2025. Preprint.
+
+\bibitem[Kov01]{Kov01} O.~Kovrijkine, \emph{Some results related to the Logvinenko--Sereda theorem}, Proc. Amer. Math. Soc. \textbf{129} (2001), no.~10, 3037--3047; arXiv:math/0012186v1.
+
+\bibitem[LO26]{LO26} M.~Lee and H.~Oh, \emph{Properness and finiteness of totally geodesic submanifolds in the convex core}, arXiv:2511.09377v3, 10 October 2026. Preprint.
+
+\bibitem[MMO16]{MMO16} C.~T.~McMullen, A.~Mohammadi and H.~Oh, \emph{Horocycles in hyperbolic $3$-manifolds}, Geom. Funct. Anal. \textbf{26} (2016), no.~3, 961--973. Cited in the quotation from \cite{Ta26}.
+
+\bibitem[MMO22]{MMO22} C.~T.~McMullen, A.~Mohammadi and H.~Oh, \emph{Geodesic planes in the convex core of an acylindrical $3$-manifold}, Duke Math. J. \textbf{171} (2022), no.~5, 1029--1060; arXiv:1802.03853v2, 29 March 2021. We use the pages of the arXiv version.
+
+\bibitem[PTZ26]{PTZ26} Y.~Peng, H.~Tang and Z.~Zheng, \emph{A sharp density threshold for fractal uncertainty on nonconsecutive porous scales}, \href{https://hexagonmath.org/abs/2612.08029}{hexagon:2612.08029v1}, 26 December 2026. Preprint.
+
+\bibitem[PW26a]{PW26} Q.~Peng and P.~Wu, \emph{A uniform gap above half entropy for quantum limits on closed hyperbolic manifolds}, Zenodo, \href{https://doi.org/10.5281/zenodo.25679080}{doi:10.5281/zenodo.25679080}, version 2.0.0, 27 December 2026. Preprint.
+
+\bibitem[PW26b]{PW26g} Q.~Peng and P.~Wu, \emph{Essential spectral gaps beyond the pressure line on convex cocompact real hyperbolic manifolds}, Zenodo, \href{https://doi.org/10.5281/zenodo.25736469}{doi:10.5281/zenodo.25736469}, version 1.0.1, 29 December 2026. Preprint.
+
+\bibitem[Ta25]{Ta25} Z.~Tao, \emph{Scattering resonances in hyperbolic dynamical systems}, PhD thesis, University of California, Berkeley, 2025; \href{https://escholarship.org/uc/item/4jc1271q}{eScholarship, item 4jc1271q}.
+
+\bibitem[Ta26]{Ta26} Z.~Tao, \emph{Spectral gap for surfaces of infinite volume with negative curvature}, arXiv:2403.19550v2, 11 February 2026. Preprint. The appendix on convex cocompact manifolds is not in the first version. The author is Zhongkai Tao.
+
+\bibitem[UFP]{UFP} \emph{A uniform fractal uncertainty principle for convex cocompact Kleinian groups}, curated by P.~Ivanisvili, file \texttt{p402-uniform-fractal-uncertainty-kleinian-groups} in this collection, 30 December 2026. Preprint.
+
+\bibitem[Va24]{Va24} L.~Vacossin, \emph{Spectral gap for obstacle scattering in dimension $2$}, Anal. PDE \textbf{17} (2024), no.~3, 1019--1126; arXiv:2201.08259.
+
+\bibitem[WP26]{WP26} P.~Wu and Q.~Peng, \emph{A uniform gap above half entropy for quantum limits on closed hyperbolic three-manifolds}, Zenodo, \href{https://doi.org/10.5281/zenodo.25676373}{doi:10.5281/zenodo.25676373}, version 1.0.0, 27 December 2026. Preprint.
+
+\bibitem[Zw17]{Zw17} M.~Zworski, \emph{Mathematical study of scattering resonances}, Bull. Math. Sci. \textbf{7} (2017), no.~1, 1--85; arXiv:1609.03550.
+
+\end{thebibliography}
+
+\end{document}
