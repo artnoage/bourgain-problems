@@ -1,0 +1,1730 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The integrated density of states of the one-dimensional Anderson-Bernoulli model is Lipschitz at every small coupling},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\K}{\mathbb{K}}
+\newcommand{\Ss}{\mathbb{S}}
+\newcommand{\PP}{\mathrm{P}^1}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\sA}{\mathsf{A}}
+\newcommand{\sX}{\mathsf{X}}
+\newcommand{\sY}{\mathsf{Y}}
+\newcommand{\sD}{\mathsf{D}}
+\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sJ}{\mathsf{J}}
+\newcommand{\sR}{\mathsf{R}}
+\newcommand{\sP}{\mathsf{P}}
+\newcommand{\su}{\mathsf{u}}
+\newcommand{\sv}{\mathsf{v}}
+\newcommand{\sg}{\mathsf{g}}
+\newcommand{\sI}{\mathsf{I}}
+\newcommand{\sM}{\mathsf{M}}
+\newcommand{\la}{\lambda}
+\newcommand{\La}{\Lambda}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\wh}{\widehat}
+\newcommand{\wt}{\widetilde}
+\newcommand{\ch}{\mathbf{e}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Lip}{\mathrm{Lip}}
+\newcommand{\PB}{\mathrm{PB}}
+\newcommand{\slt}{\mathfrak{sl}_2(\R)}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\adj}{adj}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert#1\Bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+
+\begin{document}
+
+\title[Lipschitz density of states at small coupling]{The integrated density of states of the one-dimensional\\ Anderson--Bernoulli model is Lipschitz\\ at every small coupling}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 47B80; Secondary 37H15, 60B15, 60G30, 82B44}
+
+\keywords{Anderson--Bernoulli model, integrated density of states, Furstenberg measure, transfer matrices, random matrix products, entropy}
+
+\begin{abstract}
+Let $H=H_0+\la V$ on $\ell^2(\Z)$, where $H_0$ is the sum of the two shifts and $V=(V_n)$ is a sequence of independent fair signs. This is the one-dimensional Anderson--Bernoulli model. We prove that there is an absolute constant $\la_0>0$ such that for every real $\la$ with $0<|\la|\le\la_0$, without any arithmetic condition on $\la$, the integrated density of states $\cN$ of $H$ is Lipschitz on $\R$, with constant $|\la|^{-4800}$, and continuously differentiable. For every energy $|E|\le2+|\la|$, including the band edges and the centre of the band, the Furstenberg measure has a density whose norms in $L^2$ and $L^4$ are at most $|\la|^{-2400}$ and $|\la|^{-4800}$, and $\cN'(E)$ is given by a formula in terms of this density. Bourgain raised the question whether $\cN$ is Lipschitz for small $\la$ in papers that appeared between 2004 and 2014, and in 2014 he proved this for special algebraic $\la$, away from the band edges. The proof is an induction over scales. Its main steps are a spectral gap for the action of the transfer matrices on functions in a window of frequencies, a bound for the number of products of transfer matrices that are close to each other, and an entropy argument at a finite scale, which refines recent arguments of Hokanson, of Kittle and Kogler, and of Paik and Shmalo. The number $\la_0$ is not computed. Whether $\cN$ becomes arbitrarily smooth as $\la\to0$ remains open. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The model and the question}\label{subsec:model}
+Let $\la\in\R\setminus\{0\}$, and let $V=(V_n)_{n\in\Z}$ be independent random variables with $\Prob(V_n=1)=\Prob(V_n=-1)=\frac12$. The one-dimensional \emph{Anderson--Bernoulli model} is the random operator
+\[
+H=H_0+\la V,\qquad(H_0\psi)_n=\psi_{n+1}+\psi_{n-1},\qquad(V\psi)_n=V_n\psi_n,
+\]
+on $\ell^2(\Z)$. Its \emph{integrated density of states} is the distribution function
+\[
+\cN(E)=\Ex\ang{\delta_0,\one_{(-\infty,E]}(H)\,\delta_0}\qquad(E\in\R) .
+\]
+It is the limit of the normalised eigenvalue counting functions of the restrictions of $H$ to long intervals. Since $\norm H\le2+|\la|$, the function $\cN$ is $0$ for $E<-2-|\la|$ and $1$ for $E>2+|\la|$.
+
+A sequence $\psi$ satisfies $H\psi=E\psi$ if and only if $(\psi_{n+1},\psi_n)^t=A_{V_n}(E)(\psi_n,\psi_{n-1})^t$ for all $n$, with the \emph{transfer matrices}
+\[
+A_v(E)=\begin{pmatrix}E-\la v&-1\\1&0\end{pmatrix}\in\SL_2(\R)\qquad(v=\pm1) .
+\]
+They act on the projective line $\PP=\R/\pi\Z$, where $x\in\PP$ stands for the direction of the vector $(\cos x,\sin x)$. A probability measure $\nu$ on $\PP$ is \emph{stationary} for the energy $E$ if $\nu=\frac12A_1(E)_*\nu+\frac12A_{-1}(E)_*\nu$. If there is only one such measure, it is called the \emph{Furstenberg measure} $\nu_E$.
+
+Bourgain asked several times whether $\cN$ is Lipschitz if $\la$ is small.
+\begin{itemize}
+\item In 2004, according to the review of \cite{Bo04} in zbMATH: ``Given $\la\ne0$, $N(E)$ is known to have only a limited smoothness in the energy $E$ and this smoothness is expected to improve for $\la\to0$ (which is also heuristically reasonable). However, at this point, one does not even seem to be able to establish a Lipschitz property of $N(E)$, taking $\la$ small enough.''
+\item In 2012 \cite[Section~0, p.~2]{Bo12}: ``Thus the result in this Note just falls short of establishing the conjectured Lipschitz regularity of IDS of the A-B model for small $\la$.'' See also the first sentence of Section~5 there.
+\item In 2013 \cite[Section~0, p.~1]{Bo14a}: ``It is believed that in fact for $\la\to0$, $\cN(E)$ becomes arbitrarily smooth and in particular $\frac{d\cN(E)}{dE}$ is bounded for $|\la|$ small enough. No result of this type for the A-B model seems presently known.'' The theorem of that paper supports this conjecture for special algebraic numbers $\la$ and $|E|<2-\delta$. About the other energies he writes on p.~5: ``We did not explore here how to handle the edges of the spectrum.''
+\item In 2013 \cite[Section~1]{Bo14b}: ``It is believed that for $\la\ne0$ sufficiently small, the integrated density of states (IDS) $\cN$ of $H$ is Lipschitz and becomes arbitrary smooth for $\la\to0$. A first result in this direction was obtained in [B1], for small $\la$ with certain specific algebraic properties.'' Here [B1] is \cite{Bo14a}.
+\end{itemize}
+The papers \cite{Bo14a} and \cite{Bo14b} appeared in 2014. The pages are those of the arXiv versions.
+
+A condition on the size of $\la$ is necessary. By a theorem of Halperin, which Bourgain quotes from Simon and Taylor \cite{ST85} in \cite[(0.1)]{Bo12}, $\cN$ is not H\"older continuous of any order larger than $\alpha_0=2\log2/\mathrm{Arccosh}(1+|\la|)$. So $\cN$ is not Lipschitz for $|\la|>\frac98$. For $\la\to0$ we have $\alpha_0\to\infty$.
+
+\subsection{Results}\label{subsec:results}
+
+\begin{theorem}[density of the Furstenberg measure]\label{thm:density}
+There is an absolute constant $\la_0>0$ with the following property. Let $\la$ be a real number with $0<|\la|\le\la_0$, and let $|E|\le2+|\la|$. Then there is only one stationary probability measure $\nu_E$ on $\PP$. It has a density $f_E$ with respect to the angle $x\in\R/\pi\Z$, and
+\[
+\norm{f_E}_{L^2}\le|\la|^{-2400},\qquad\norm{f_E}_{L^4}\le|\la|^{-4800} .
+\]
+\end{theorem}
+
+\begin{theorem}[Lipschitz bound]\label{thm:lipschitz}
+Let $0<|\la|\le\la_0$ with $\la_0$ from Theorem~\ref{thm:density}. Then
+\[
+|\cN(E)-\cN(E')|\le|\la|^{-4800}\,|E-E'|\qquad\text{for all }E,E'\in\R .
+\]
+\end{theorem}
+
+\begin{theorem}[continuous derivative]\label{thm:C1}
+Let $0<|\la|\le\la_0$ with $\la_0$ from Theorem~\ref{thm:density}. Then $\cN\in C^1(\R)$. For $|E|\le2+|\la|$
+\[
+\cN'(E)=\frac12\sum_{v=\pm1}\int_\R F_E(t)\,F_E(E-\la v-t)\,dt,\qquad F_E(t)=\frac{f_E(\arctan t)}{1+t^2},
+\]
+where $F_E$ is the density of $\tan x$ for $x\sim\nu_E$, and $\cN'(E)=0$ for $|E|\ge2+|\la|$.
+\end{theorem}
+
+There is no arithmetic condition on $\la$, and no energy is excluded. In particular the theorems include the centre $E=0$ of the band, the energies near $\pm2$ and the band edges $\pm(2+|\la|)$. The proof also gives $\norm{f_E}_{L^q}\le|\la|^{-4800}$ for every fixed $q<\infty$, if $|\la|$ is small in terms of $q$; see the end of Section~\ref{sec:bands}. The constant $\la_0$ is absolute, but we do not compute it. The proof gives only an extremely small value: for example, the range of frequencies in Proposition~\ref{prop:decay} is empty for $10^{-519}\le|\la|\le\frac12$. We have not tried to find good exponents. The numbers $2400$ and $4800$ are not meant to be close to the truth.
+
+\subsection{What was known}\label{subsec:known}
+In this section $\delta>0$ is fixed, and ``for small $\la$'' means: for $0<|\la|\le\la_1$, where $\la_1>0$ may depend on $\delta$ and on the other fixed parameters.
+
+\emph{Regular site laws.} If the random variables $V_n$ have a sufficiently regular density, then the smoothness of $\cN$ is classical, see Simon and Taylor \cite{ST85}, quoted from \cite[Section~1]{H2}. The difficulty of the Anderson--Bernoulli model comes from the atoms of the site law.
+
+\emph{H\"older exponents close to $1$.} Bourgain \cite[Theorem~2]{Bo12} proved that for $\delta<|E|<2-\delta$ and small $\la$ the function $\cN$ is H\"older continuous with an exponent that tends to $1$ as $\la\to0$. Hart and Vir\'ag \cite[Theorem~1]{HV17} obtained the exponent $1-C_\delta|\la|$ for the same energies, also for other site laws with bounded support. For intervals that are not shorter than $e^{-1/|\la|}$ their bound is a Lipschitz bound with a constant $C_\delta|\la|^{-3}$.
+
+\emph{Special algebraic $\la$.} Bourgain \cite[Section~0]{Bo14a} proved that $\cN$ is $C^k$ on $(-2+\delta,2-\delta)$ if $|\la|\le\la_0(C,k)$ and if $\la$ is an algebraic number of degree less than $C$ that has a conjugate of modulus at least $1$ and a minimal polynomial with integer coefficients of size at most $|\la|^{-C}$. The proof uses a spectral gap theorem that depends on the arithmetic of $\la$.
+
+\emph{Finite scales.} By \cite[Theorem~4]{P311} for every $k\ge1$ and small $\la$ there is a $C^k$ function on $[-2+\delta,2-\delta]$ whose $C^k$ norm is at most $|\la|^{-C}$, with $C=C(\delta,k)$, and whose distance to $\cN$ is at most $\exp(-|\la|^{-1/12})$. This gives no information on smaller scales.
+
+\emph{Absolute continuity for every small $\la$.} Hokanson \cite[Theorem~1.1]{H2} proved, for every site law with finitely many values, that the measure $d\cN$ is absolutely continuous on the set of energies where the entropy of the site law is larger than the Lyapunov exponent, and singular on the rest. It follows that $d\cN$ is absolutely continuous on $\R$ if $\la\ne0$ is small enough \cite[Corollary~1.2]{H2}. This includes the band edges. There is no bound for the density, and the paper says that Bourgain's question remains open.
+
+\emph{Furstenberg measures.} Let $\mu$ be a probability measure with finite support in $\SL_2(\R)$ whose support generates an unbounded and strongly irreducible group, let $h$ be the entropy of its random walk and $\chi$ its Lyapunov exponent. If $h>2\chi$, then the stationary measure on $\PP$ is absolutely continuous. This was proved by Paik and Shmalo \cite[Theorem~1]{PS1} under the additional condition that different products of the same length are exponentially separated, and without this condition by Kittle and Kogler \cite[Theorem~1.1]{KK2} and by Hokanson \cite{H1}. The theorem in \cite{H1} also gives a density in $L^{1+\tau}$ for some $\tau>0$, and it says that the measure is singular if $h\le2\chi$. An earlier sufficient condition is due to Kittle \cite{Kit25}. For small $\la$ and $|E|\le2+|\la|$ the theorems of \cite{KK2} and \cite{H1} apply to the two transfer matrices, because the entropy is at least an absolute constant (Proposition~\ref{prop:exact}) and the Lyapunov exponent is small (Proposition~\ref{prop:coord}). But all these theorems are statements about one fixed measure $\mu$. They give no bound for the density of $\nu_E$ that is uniform in $E$, and so they do not give a Lipschitz bound for $\cN$.
+
+\emph{Local eigenvalue statistics.} For the special algebraic $\la$ mentioned above, Bourgain \cite[Proposition~2]{Bo14b} used the regularity of $\cN$ to prove that the rescaled eigenvalues of long boxes obey Poisson statistics. Han \cite[Theorem~1.1]{Han26} recently proved a Poisson limit for every $\la\ne0$ at every energy in the interior of the spectrum, for the eigenvalues unfolded by $\cN$. At energies where $\cN'(E)$ exists and is positive and finite, the usual linear rescaling gives the same limit. By Theorem~\ref{thm:C1} the derivative exists and is finite at every energy if $0<|\la|\le\la_0$.
+
+The texts \cite{H1,H2,Han26,KK1,KK2,P311,PS1,PS2} are recent and not refereed, and several of them were generated at least in part by AI models. We use ideas from them, as described in the next section, but none of their theorems.
+
+\subsection{Sources of the method, and what is new}\label{subsec:new}
+This paper is self-contained. It quotes only textbook facts, such as Hilbert's Nullstellensatz, the inequality of Azuma and Hoeffding, van der Corput's lemma and Haynsworth's formula for the inertia. But many ideas are taken from other papers.
+\begin{itemize}
+\item From Bourgain \cite{Bo14a} we take the unipotent matrices \eqref{eq:unip}, the coordinates of Section~\ref{sec:coordinates} for energies inside the band, and the way from a spectral gap for high frequencies to the stationary measure.
+\item The scheme of Sections~\ref{sec:gap} and~\ref{sec:base} is from \cite{P311}: words in the unipotent matrices, a lower bound for one dyadic scale, a gap in a window of frequencies, the two-step inequality of Lemma~\ref{lem:twostep}, and the comparison of the averaging operator with a unitary average. The base bound for $|E|\le2-\delta$ is contained there.
+\item The passage from close products to equal products at an algebraic parameter in Section~\ref{sec:coincidences} is from \cite{H1}.
+\item The reverse H\"older argument in Section~\ref{subsec:revholder} is from \cite{H1} and \cite[Lemma~2.1]{KK1}.
+\item The estimate for twisted averages in Section~\ref{sec:oscillation} follows \cite[Section~7]{H2}, where it replaces a theorem of J.~Li \cite[Theorem~4.19]{Li22}.
+\item The smoothing argument in Section~\ref{sec:smoothing} follows \cite{H1}.
+\item The surplus argument in Section~\ref{sec:descent} is due to Paik and Shmalo \cite[Lemmas~3 and~4]{PS1}; see also \cite[Section~3]{PS2}. Versions with explicit bounds for the exceptional probability are in \cite[Section~4]{KK2} and in \cite{H1}. See Section~\ref{subsec:sources} for details.
+\item We do not claim that the formula \eqref{eq:increments} for the increments of $\cN$ is new.
+\end{itemize}
+As far as we know, the following is new; we made only a short search of the literature, on 29 and 30 December 2026.
+\begin{itemize}
+\item Theorems~\ref{thm:density}, \ref{thm:lipschitz} and~\ref{thm:C1}.
+\item The bound for $\nu_E$ on arcs that are not too short, for all $|E|\le2+|\la|$ with one choice of coordinates, and for every starting point of the walk after $|\la|^{-1/3}$ steps (Proposition~\ref{prop:base}), and its extension to arcs of length $\exp(-|\la|^{-C})$ for every $C$ (Proposition~\ref{prop:longbase}).
+\item The bound for the number of close products uniformly for $E\in\R$ and $0<|\la|\le1$, with an elementary proof (Proposition~\ref{prop:noconc}), and a shorter proof of the gap in a window (Proposition~\ref{prop:gap}).
+\item An induction on scales in which the constant does not change (Proposition~\ref{prop:induction}).
+\item A smoothing lemma with arcs whose length depends on the scale, in which only the constant of the induction is lost (Lemma~\ref{lem:smoothing}).
+\item A form of the surplus argument for one fixed frequency, with constants that are powers of $1/|\la|$, uniformly in $E$ (Section~\ref{sec:descent}).
+\end{itemize}
+
+\subsection{What remains open}\label{subsec:open}
+Bourgain also expected that $\cN$ becomes arbitrarily smooth as $\la\to0$. \emph{This remains open:} we do not know whether for each $k\ge2$ there is $\la_0(k)>0$ such that $\cN\in C^k$ for $0<|\la|\le\la_0(k)$. Our bound for the part of $\nu_E$ with frequencies near $e^N$ is $\exp(-N^{1/33})$, and for a statement about derivatives of $f_E$ one would need a power of $e^{-N}$. We also do not prove the stronger contraction property \cite[(5.6)]{Bo12}, which Bourgain considered to be reasonable. We do not compute $\la_0$. Finally, we treat only the fair two-valued potential. The proof uses the identities \eqref{eq:unip} and the fact that the letters depend on two parameters, and we have not examined other site laws.
+
+\subsection{Overview of the proof}\label{subsec:overview}
+Let $\la>0$ be small, $\La=1/\la$, $|E|\le2+\la$ and $\nu=\nu_E$. We put $C_3=2000$, $N_1=\lfloor\La^{C_3}\rfloor$ and $M=\La^{C_3+400}$. For $r>0$ let $f_r(x)=\nu(B(x,r))/(2r)$, where $B(x,r)$ is the ball in $\PP=\R/\pi\Z$. Let $W_n=A_{v_1}\cdots A_{v_n}$ be the product of $n$ independent random transfer matrices.
+
+\emph{Scales that are not very small} (Sections~\ref{sec:coordinates}--\ref{sec:base} and~\ref{sec:contraction}). The matrices $A_-A_+^{-1}$ and $A_-^{-1}A_+$ are unipotent and do not depend on $E$. Commutators of moderate length in these two matrices approximate small unipotent matrices of any given size in a long range. This gives a lower bound of order $\la^{1/8}$, up to a power of the logarithm of the frequencies, for the distance by which the two unipotent matrices move a normalised function on the circle, if its frequencies lie between $\La^{32}$ and $\exp(\frac12\La^{1/32})$. In suitable coordinates both transfer matrices are within $O(\la^{1/3})$ of the same rotation, for all $|E|\le2+\la$. So the averaging operator of the walk is within $O(\la^{1/3})$ of an average of two unitary operators. In two steps this unitary average gains at least $c\la^{3/10}$, which is larger than the error $O(\la^{1/3})$. The result is that $\nu(I)\le\La^{131}|I|$ for all arcs with $|I|\ge\exp(-\La^{1/100})$. With the help of a function that is almost invariant under the walk, and of a supermartingale, we extend this to $\nu(I)\le\La^{C_3+275}|I|$ for $|I|\ge\exp(-\La^{C_3})$.
+
+\emph{The induction on scales} (Section~\ref{sec:bands}). Let $\Delta_N\nu$ be the part of $\nu$ with frequencies near $e^N$. The core of the proof is the following statement (Proposition~\ref{prop:band}): if $N\ge N_1$ and
+\begin{equation}\label{eq:introPB}
+(\nu\times\nu)\{(y,y'):|y-y'|\le r\}\le M^2r\qquad\text{for }e^{-N^{1/2}}\le r\le1,
+\end{equation}
+then $\norm{\Delta_N\nu}_{L^1}\le\exp(-N^{1/33})$. A reverse H\"older inequality at a finite scale combines these bounds with the bound from the first part, and gives $\norm{f_r}_{L^2}\le\frac12M$ at much smaller scales than before. This is again \eqref{eq:introPB}, with the same $M$. So the induction runs through all scales without any loss, and in the limit $\nu$ has a density with $\norm f_{L^2}\le M$. In the same way we get the bound in $L^4$.
+
+\emph{The band estimate} (Sections~\ref{sec:coincidences} and~\ref{sec:oscillation}--\ref{sec:descent}). By stationarity $\nu$ is the law of $\Pi W_\tau x$, where $x\sim\nu$, $\Pi$ is another product of letters and $\tau$ is a stopping time. Suppose that for some $j$ and $D$ the matrix $W_\tau$, restricted to a cell of size $e^{-j}$, is spread over many cells of size $e^{-j-D}$. Then the independent rest of the walk turns this randomness into cancellation at one frequency, by van der Corput's lemma (Lemma~\ref{lem:smoothing}). To find such $\tau$, $j$ and $D$ we compare information and depth. The depth of a matrix $g$ is $2\log\norm g$. By Section~\ref{sec:coincidences} no ball of radius $\exp(-l^{11/2})$ contains the product $W_l$ with probability more than $e^{-c_0l}$, so the information about $W_l$ at this scale is at least $c_0l$. The depth of $W_l$ is at most $C\la^{1/3}l$ for large $l$, by the coordinates of Section~\ref{sec:coordinates}. So there is a surplus of information. We extend the product and make the scale coarser at the same time. The surplus is kept, up to a small loss, as long as there is no scale with a large increment of information (Lemma~\ref{lem:propagation}). At the end the scale is so coarse that there is no room for the surplus. Hence, with a probability very close to $1$, there is a large increment on the way. We stop at the first one.
+
+\emph{The density of states} (Section~\ref{sec:dos}). For $E<E'$ the difference $\cN(E')-\cN(E)$ is the probability that $\tan\theta+\tan\theta'$ lies in a certain random interval of length $E'-E$, where $\theta\sim\nu_{E'}$ and $\theta'\sim\nu_E$ are independent. This gives Theorem~\ref{thm:lipschitz} by the Cauchy--Schwarz inequality. The derivative is continuous because $E\mapsto f_E\in L^2$ is continuous.
+
+Section~\ref{sec:notation} contains the notation. Appendix~\ref{sec:appendix} contains some complements to Sections~\ref{sec:base} and~\ref{sec:coincidences} that are not used in the proofs of the theorems.
+
+\subsection{The order of the constants}\label{subsec:order}
+The following table shows in which order the constants are chosen. Every constant depends only on the rows above it.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}r@{\quad}p{0.66\textwidth}@{\quad}l@{}}
+\hline
+&constant&place\\
+\hline
+1&$c_0,C_0,m_0$: absolute&Prop.~\ref{prop:coord}, \ref{prop:exact}, \ref{prop:noconc}\\
+2&rate $\la^6$ of the contraction; $\la^{13}$ in the large deviation bounds, for $s\ge\La^7$&Lemma~\ref{lem:contraction}\\
+3&twisted operator: time $\lceil\La^7\log|\zeta|\rceil$, rate $\la^8$. $M$ occurs only in the condition $|\zeta|\ge M^{20}$&Prop.~\ref{prop:twist}\\
+4&oscillation: $D\ge\La^{26}$, $n=\lceil\La^{10}D\rceil$, gain $\exp(-\la^{25}D)$. $M$ occurs only through $\log M\le C\log\La$&Lemma~\ref{lem:oscillation}\\
+5&smoothing: $j\ge2\La^{10}D$, gain $\exp(-\la^{26}D)$&Lemma~\ref{lem:smoothing}\\
+6&descent: $D_i=\la^{11}t_i$, at most $\La^{12}\log N$ steps&\eqref{eq:scales}, \eqref{eq:params}\\
+7&$C_3=2000$. The descent needs $b\ge\La^{61}$ with $b\approx N^{1/32}$, and this holds for $N\ge N_1$ if $C_3>32\cdot61$&Section~\ref{subsec:parameters}\\
+8&$N_1=\lfloor\La^{C_3}\rfloor$, $M_0=\La^{C_3+275}$, $M=\La^{C_3+400}$, $c_5=\frac1{33}$&\eqref{eq:NMM}\\
+9&$\la_0$&last\\
+\hline
+\end{tabular}
+\end{center}
+The exponents in rows 2 to 6 do not depend on $C_3$. The base bound of Proposition~\ref{prop:base} enters these rows only through Lemma~\ref{lem:contraction}(a), where its constant is multiplied by $\exp(-\La^{1/100})$. The conditions that contain $M$, for example $M^{100}\le e^{D/100}$ with $D\ge\La^{26}$, hold for every fixed $C_3$ if $\la$ is small. So there is no circle in the choice of the constants.
+
+\section{Notation and preliminaries}\label{sec:notation}
+
+\subsection{Constants}\label{subsec:constants}
+$C\ge1$ and $c>0$ denote absolute constants that may change from line to line. Constants with an index keep their value. We say that a statement holds \emph{for small $\la$} if there is a number $\la_1>0$ such that it holds for $0<\la\le\la_1$, where $\la_1$ depends only on absolute constants that have been fixed before. From Proposition~\ref{prop:longbase} on, $\la_1$ may also depend on an absolute exponent $C_3$, which is fixed in Section~\ref{sec:descent}. There are finitely many statements of this kind, and $\la_0$ in Theorems~\ref{thm:density}--\ref{thm:C1} is the smallest of all these numbers.
+
+Since $V$ and $-V$ have the same law, neither $\cN$ nor the Furstenberg measure changes if $\la$ is replaced by $-\la$. So \emph{we assume $\la>0$ from now on}, and we write $\La=1/\la$. The norm of a matrix is the operator norm for the Euclidean norm, $\log$ is the natural logarithm, and $\N=\{1,2,\dots\}$.
+
+\subsection{Matrices}\label{subsec:matrices}
+Let
+\[
+\sX=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad \sY=\begin{pmatrix}0&0\\1&0\end{pmatrix},\quad \sD=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad \sS=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \sJ=\sY-\sX=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+For matrices let $[P,Q]=PQ-QP$. Then $[\sX,\sY]=\sD$, $[\sD,\sX]=2\sX$ and $[\sY,\sD]=2\sY$. For elements of a group let $[a,b]=aba^{-1}b^{-1}$. Whether a bracket is a commutator of the group or of the Lie algebra $\slt$ will be clear from its entries.
+
+For $v=\pm1$ let
+\begin{equation}\label{eq:letters}
+A_v=A_v(E)=\begin{pmatrix}E-\la v&-1\\1&0\end{pmatrix},\qquad A_\pm=A_{\pm1}.
+\end{equation}
+We call $A_+$ and $A_-$ the \emph{letters}. With $s=2\la$ we have for every $E$
+\begin{equation}\label{eq:unip}
+\su:=A_-A_+^{-1}=\begin{pmatrix}1&s\\0&1\end{pmatrix}=e^{s\sX},\qquad \sv:=A_-^{-1}A_+=\begin{pmatrix}1&0\\s&1\end{pmatrix}=e^{s\sY}.
+\end{equation}
+This was observed by Bourgain \cite[(0.11)]{Bo14a}. The matrices $\su$ and $\sv$ do not depend on $E$. The identities \eqref{eq:unip} are polynomial, so they also hold for complex $E$ and $\la$. Moreover
+\begin{equation}\label{eq:sym}
+A_v^{-1}=\sS A_v\sS,\qquad A_v^t=\sD A_v\sD,\qquad A_v(-E)=-\sD A_{-v}(E)\sD .
+\end{equation}
+For $g\in\SL_2(\R)$ we have $\norm{g^{-1}}=\norm{g^t}=\norm g\ge1$. We call
+\[
+u(g)=2\log\norm g\ge0
+\]
+the \emph{depth} of $g$. Then $u(g^{-1})=u(g^t)=u(g)$ and $u(g)-u(h)\le u(gh)\le u(g)+u(h)$. Since $\norm{A_v}-\norm{A_v}^{-1}=|E-\la v|$, we have $\norm{A_\pm^{\pm1}}\le3$ for $|E|\le2+\la$ and small $\la$, and always $\norm{A_v^{\pm1}}\le|E|+\la+1$.
+
+\subsection{The projective line}\label{subsec:projective}
+Let $\PP=\R/\pi\Z$ be the projective line of $\R^2$, so $x\in\PP$ stands for the direction of the unit vector $e_x=(\cos x,\sin x)$, which is defined up to its sign. Let $e_x^\perp=(-\sin x,\cos x)$, and let $x^\perp=x+\frac\pi2$ be the direction of $e_x^\perp$. We write $|x-y|\in[0,\frac\pi2]$ for the distance of $x$ and $y$ in $\R/\pi\Z$, $B(x,r)$ for the closed ball with respect to this distance, $|I|$ for the length of an arc $I$, and
+\[
+d(x,y)=|\sin(x-y)|=|\det(e_x,e_y)|,\qquad \tfrac2\pi|x-y|\le d(x,y)\le|x-y| .
+\]
+$d$ is a metric. The group $\SL_2(\R)$ acts on $\PP$: $gx$ is the direction of $ge_x$. From $\det g=1$ we get
+\begin{equation}\label{eq:proj}
+d(gx,gy)=\frac{d(x,y)}{|ge_x|\,|ge_y|},\qquad g'(x)=|ge_x|^{-2},
+\end{equation}
+where $g'$ is the derivative of the map $x\mapsto gx$. In particular $\norm g^{-2}\le g'\le\norm g^2$ and $d(gx,gy)\le\norm g^2d(x,y)$. Since $(\log g')'(x)=-2\ang{ge_x,ge_x^\perp}/|ge_x|^2$, we have
+\begin{equation}\label{eq:logder}
+|(\log g')'(x)|\le2\norm g/|ge_x| .
+\end{equation}
+
+Let $\norm g>1$. We write $x_g$ for the direction that $g$ contracts most and $y_g=g(x_g^\perp)$. By the singular value decomposition
+\begin{equation}\label{eq:svd}
+ge_x=\pm\norm g\sin(x-x_g)\,e_{y_g}\pm\norm g^{-1}\cos(x-x_g)\,e_{y_g}^\perp .
+\end{equation}
+Consequently
+\begin{equation}\label{eq:contr}
+\norm g\,d(x,x_g)\le|ge_x|\le\norm g\,d(x,x_g)+\norm g^{-1},\qquad d(gx,y_g)\le\frac{\norm g^{-2}}{d(x,x_g)},
+\end{equation}
+and
+\begin{equation}\label{eq:directions}
+x_{g^{-1}}=y_g,\qquad y_{g^{-1}}=x_g,\qquad y_{g^t}=x_g^\perp,\qquad x_{g^t}=y_g^\perp .
+\end{equation}
+The isometries $\sS$ and $\sD$ act on $\PP$ by $x\mapsto\frac\pi2-x$ and $x\mapsto-x$.
+
+\subsection{The circle and a unitary representation}\label{subsec:circle}
+Let $\Ss=\R/2\pi\Z$ and $e(\theta)=(\cos\theta,\sin\theta)$. For $g\in\SL_2(\R)$ let $\vphi_g:\Ss\to\Ss$ be the map with $g\,e(\theta)=|g\,e(\theta)|\,e(\vphi_g(\theta))$. Then $\vphi_{gh}=\vphi_g\vphi_h$ and $\vphi_g'(\theta)=|g\,e(\theta)|^{-2}$. The map $\vphi_g$ is a lift of the action of $g$ on $\PP$.
+
+In $L^2(\Ss)$ we use the norm $\norm f=(\int_\Ss|f|^2\frac{d\theta}{2\pi})^{1/2}$. Let $\ch_n(\theta)=e^{in\theta}$ and $\hat f(n)=\int f\,\ch_{-n}\frac{d\theta}{2\pi}$. We say that $f$ \emph{has spectrum in} a set $\cS\subset\Z$ if $\hat f(n)=0$ for all $n\notin\cS$. For $R\ge0$ let $\sP_{\le R}$ be the orthogonal projection onto the functions with spectrum in $|n|\le R$, and $\sP_{>R}=1-\sP_{\le R}$. The formula
+\begin{equation}\label{eq:rep}
+\cU_gf(\theta)=\vphi_{g^{-1}}'(\theta)^{1/2}f(\vphi_{g^{-1}}(\theta))=|g^{-1}e(\theta)|^{-1}f(\vphi_{g^{-1}}(\theta))
+\end{equation}
+defines a unitary representation of $\SL_2(\R)$ on $L^2(\Ss)$, and $|\cU_gf|^2d\theta$ is the image of $|f|^2d\theta$ under $\vphi_g$.
+
+For $w\in\slt$ and $\theta\in\R$ let
+\begin{equation}\label{eq:pw}
+p_w(\theta)=\ang{we(\theta),e(\theta)^\perp}=\det(e(\theta),we(\theta)),\qquad e(\theta)^\perp=(-\sin\theta,\cos\theta).
+\end{equation}
+This is the angular speed of $e^{tw}e(\theta)$ at $t=0$. It is a trigonometric polynomial with spectrum in $\{-2,0,2\}$, it has period $\pi$ and is therefore also a function on $\PP$, it is linear in $w$, and
+\begin{equation}\label{eq:pwbound}
+|p_w|\le\norm w,\qquad p_w'(\theta)=-2\ang{we(\theta),e(\theta)},\qquad |p_w'|\le2\norm w,\qquad p_\sJ=1 .
+\end{equation}
+For smooth $f$ let $\delta_wf=\frac d{dt}\big|_{t=0}\cU_{e^{tw}}f$. From $e^{-tw}e(\theta)=e(\theta)-twe(\theta)+O(t^2)$ and \eqref{eq:rep} we get
+\begin{equation}\label{eq:delta}
+\delta_wf=-p_wf'-\tfrac12p_w'f,\qquad \delta_\sJ=-\partial,\qquad \partial=\frac d{d\theta}.
+\end{equation}
+So $\delta_w$ is linear in $w$, and if $f$ has spectrum in $|n|\le R$, then
+\begin{equation}\label{eq:deltabound}
+\delta_wf\ \text{has spectrum in}\ |n|\le R+2,\qquad \norm{\delta_wf}\le\norm w(R+1)\norm f .
+\end{equation}
+For $q\in\SL_2(\R)$ the identity $\cU_q\,\cU_{e^{tw}}\,\cU_q^{-1}=\cU_{\exp(tqwq^{-1})}$ gives
+\begin{equation}\label{eq:conj}
+\cU_q\,\delta_w\,\cU_q^{-1}=\delta_{qwq^{-1}} .
+\end{equation}
+Finally $\frac d{dt}\cU_{e^{tw}}f=\cU_{e^{tw}}\delta_wf$, and since $\cU$ is unitary, Taylor's formula gives for smooth $f$
+\begin{equation}\label{eq:taylor}
+\norm{\cU_{e^w}f-f}\le\norm{\delta_wf},\qquad \norm{\cU_{e^w}f-f-\delta_wf}\le\tfrac12\norm{\delta_w^2f} .
+\end{equation}
+
+\subsection{The random walk and stationary measures}\label{subsec:walk}
+Let $v_1,v_2,\dots$ be independent random variables with $\Prob(v_i=1)=\Prob(v_i=-1)=\frac12$, and
+\[
+W_n=A_{v_1}A_{v_2}\cdots A_{v_n},\qquad \wh W_n=A_{v_n}\cdots A_{v_2}A_{v_1},\qquad W_0=\wh W_0=1 .
+\]
+For fixed $n$ the products $W_n$ and $\wh W_n$ have the same law. The \emph{Lyapunov exponent} is $L=L(E)=\lim_n\frac1n\Ex\log\norm{W_n}$; the limit exists because $\Ex\log\norm{W_n}$ is subadditive.
+
+A probability measure $\nu$ on $\PP$ is \emph{stationary} if $\nu=\frac12(A_+)_*\nu+\frac12(A_-)_*\nu$. Such measures exist because $\PP$ is compact. For small $\la$ and $|E|\le2+\la$ there is only one; this is part of Lemma~\ref{lem:contraction}(c). It is the Furstenberg measure $\nu_E$. Until then, $\nu$ is any stationary measure. For a Borel set $J$ the sequence $\nu(W_n^{-1}J)$, $n\ge0$, is a martingale, because $\nu(J')=\frac12\sum_v\nu(A_v^{-1}J')$ for $J'=W_n^{-1}J$. So
+\begin{equation}\label{eq:stat}
+\nu(J)=\Ex\,\nu(W_T^{-1}J),\qquad \nu(A_v^{-1}J)\le2\nu(J),
+\end{equation}
+for every bounded stopping time $T$ of the sequence $(v_i)$.
+
+By \eqref{eq:sym} the matrices $A_v^{-1}$ (the \emph{inverse letters}) and $A_v^t$ (the \emph{transposed letters}) are conjugate to $A_v$ by the isometries $\sS$ and $\sD$ of $\PP$. We write
+\[
+\nu^*=\sS_*\nu,\qquad \nu^t=\sD_*\nu
+\]
+for the corresponding stationary measures. \emph{Every statement below about the walk and about $\nu$ that is invariant under isometries of $\PP$ also holds for the inverse letters with $\nu^*$ and for the transposed letters with $\nu^t$.}
+
+\subsection{Two lemmas on unitary representations}\label{subsec:unitary}
+We state both lemmas for abstract groups, because they are used for several representations.
+
+\begin{lemma}[two steps]\label{lem:twostep}
+Let $\pi$ be a unitary representation of a group, let $a,b$ be elements of the group, $T=\frac12(\pi(a)+\pi(b))$, and
+\[
+\cD_{a,b}(h)=\norm{h-\pi(ba^{-1})h}+\norm{h-\pi(a^{-1}b)h}.
+\]
+Then $\norm{T^2f}^2\le\norm f^2-\frac1{36}\cD_{a,b}(\pi(a)f)^2$ for all $f$.
+\end{lemma}
+
+\begin{proof}
+Let $h=\pi(a)f$, $\alpha=\norm{\pi(a)f-\pi(b)f}=\norm{h-\pi(ba^{-1})h}$ and $\beta=\norm{h-\pi(a^{-1}b)h}$. By the parallelogram law $\norm{Tf}^2=\norm f^2-\frac14\alpha^2$. Since $Tf-h=\frac12(\pi(b)f-\pi(a)f)$ has norm $\frac12\alpha$, we get $\norm{Tf-\pi(a^{-1}b)Tf}\ge\beta-\alpha$. The left side is equal to $\norm{\pi(a)Tf-\pi(b)Tf}$. So the parallelogram law for $Tf$ gives
+\[
+\norm{T^2f}^2\le\norm f^2-\tfrac14\alpha^2-\tfrac14\bigl(\max(\beta-\alpha,0)\bigr)^2 .
+\]
+If $\beta\le2\alpha$, then $\alpha\ge\frac13(\alpha+\beta)$. If $\beta>2\alpha$, then $\beta-\alpha>\frac13(\alpha+\beta)$. In both cases the sum of the two subtracted terms is at least $\frac1{36}(\alpha+\beta)^2$.
+\end{proof}
+
+The next lemma is a quantitative form of the ping-pong argument. It is applied to actions on the projective line over $\R$, over $\C$ and over non-archimedean fields.
+
+\begin{lemma}[ping-pong]\label{lem:pingpong}
+Let $\K$ be a field with an absolute value and $z\in\K$. Suppose that either $\K\subset\C$ with the usual absolute value and $|z|>2$, or that the absolute value is non-archimedean and $|2z|>1$. Let $\Delta$ be a group that is generated by two elements $a_1,a_2$, let $\iota:\Delta\to\SL_2(\K)$ be a homomorphism with
+\[
+\iota(a_1)=\begin{pmatrix}1&z\\0&1\end{pmatrix},\qquad \iota(a_2)=\begin{pmatrix}1&0\\z&1\end{pmatrix},
+\]
+and let $\pi$ be a unitary representation of $\Delta$. Let $\Omega_1,\Omega_2\subset\PP(\K)$ be the sets where the homogeneous coordinates satisfy $|x_1|\le|x_2|$ and $|x_2|\le|x_1|$, respectively. Suppose that to every unit vector $f$ of the representation there is a probability measure $\eta_f$ on $\PP(\K)$, for which all sets $\Omega=\iota(\delta)\Omega_i$, $\delta\in\Delta$, are measurable, with
+\begin{equation}\label{eq:etaf}
+\eta_{\pi(\delta)f}(\Omega)=\eta_f(\iota(\delta)^{-1}\Omega),\qquad |\eta_f(\Omega)-\eta_{f'}(\Omega)|\le2\norm{f-f'}
+\end{equation}
+for all these $\Omega$, all $\delta\in\Delta$ and all unit vectors $f,f'$. Then $\norm{f-\pi(a_1)f}+\norm{f-\pi(a_2)f}\ge\frac16$ for all unit vectors $f$.
+\end{lemma}
+
+\begin{proof}
+On $\PP(\K)$ we use the coordinate $t=x_1/x_2\in\K\cup\{\infty\}$. Then $\iota(a_1)$ acts by $t\mapsto t+z$ and $\iota(a_2)$ by $\frac1t\mapsto\frac1t+z$, and $\Omega_1=\{|t|\le1\}$, $\Omega_2=\{|\frac1t|\le1\}$. The sets $\iota(a_1)^j\Omega_1=\{|t-jz|\le1\}$, $j=0,1,2$, are pairwise disjoint. Indeed, a common point of two of them would give $|z|\le2$ or $|2z|\le2$ in the first case, and $|z|\le1$ or $|2z|\le1$ in the second case; but in the second case $|z|\ge|2z|>1$, because $|2|\le1$. In the same way the sets $\iota(a_2)^j\Omega_2$, $j=0,1,2$, are pairwise disjoint. Let $f$ be a unit vector and $\alpha_i=\norm{f-\pi(a_i)f}$. Then
+\[
+\eta_f(\iota(a_i)^j\Omega_i)=\eta_{\pi(a_i^{-j})f}(\Omega_i)\ge\eta_f(\Omega_i)-2j\alpha_i .
+\]
+We sum over $j=0,1,2$ and get $1\ge3\eta_f(\Omega_i)-6\alpha_i$. Now we add these inequalities for $i=1,2$ and use $\eta_f(\Omega_1)+\eta_f(\Omega_2)\ge1$, which holds because $\Omega_1\cup\Omega_2=\PP(\K)$. This gives $2\ge3-6(\alpha_1+\alpha_2)$.
+\end{proof}
+
+The second condition in \eqref{eq:etaf} holds whenever $\eta_f$ is the image of a measure $|f|^2dm$, because
+\begin{equation}\label{eq:l2l1}
+\int\bigl||f|^2-|f'|^2\bigr|\,dm\le\bnorm{|f|-|f'|}\,\bnorm{|f|+|f'|}\le2\norm{f-f'} .
+\end{equation}
+
+\section{Adapted coordinates and the Lyapunov exponent}\label{sec:coordinates}
+
+In this section we find coordinates in which both letters are close to one rotation, uniformly for $|E|\le2+\la$, and we prove an upper and a lower bound for the Lyapunov exponent.
+
+\begin{proposition}\label{prop:coord}
+\textup{(a)} There is an absolute constant $C_0\ge1$ such that for small $\la$ and $|E|\le2+\la$ there are $\sg=\sg(E,\la)\in\SL_2(\R)$ and a rotation $\sR$ with
+\[
+\norm\sg=\norm{\sg^{-1}}\le2\La^{1/3},\qquad \norm{\sg A_\pm\sg^{-1}-\sR}\le C_0\la^{1/3},\qquad\text{so that}\quad \norm{\sg A_\pm\sg^{-1}}\le1+C_0\la^{1/3}.
+\]
+
+\textup{(b)} For all real $E$, all $0<\la\le1$ and all $n\ge1$
+\[
+\Ex\norm{W_n}^{-1}\le\exp\Bigl(-\frac{\la^2}{10368}\Bigl\lfloor\frac n2\Bigr\rfloor\Bigr).
+\]
+
+\textup{(c)} $L(E)\ge\la^2/20736$ for all real $E$ and $0<\la\le1$, and $L(E)\le C_0\la^{1/3}$ for small $\la$ and $|E|\le2+\la$.
+\end{proposition}
+
+\begin{proof}
+\emph{Part \textup{(a)}, $E\ge0$.} Let $c=E/2\in[0,1+\frac\la2]$ and
+\[
+\kappa=\max\bigl(|1-c^2|^{1/2},\la^{2/3}\bigr),\qquad \sg=\kappa^{-1/2}\begin{pmatrix}1&-c\\0&\kappa\end{pmatrix}.
+\]
+For small $\la$ we have $|1-c^2|\le1$ and $c^2\le2$. So $\la^{2/3}\le\kappa\le1$, $\det\sg=1$ and $\norm\sg\le\kappa^{-1/2}(1+c^2+\kappa^2)^{1/2}\le2\kappa^{-1/2}\le2\La^{1/3}$. A direct computation gives
+\begin{equation}\label{eq:gAg}
+\sg A_v\sg^{-1}=\begin{pmatrix}c-\la v&(c^2-1-\la vc)/\kappa\\ \kappa&c\end{pmatrix}\qquad(v=\pm1).
+\end{equation}
+
+\emph{Case 1: $1-c^2\ge\la^{4/3}$.} Then $\kappa^2=1-c^2$, and $\sR=\bigl(\begin{smallmatrix}c&-\kappa\\\kappa&c\end{smallmatrix}\bigr)$ is a rotation. By \eqref{eq:gAg}
+\[
+\sg A_v\sg^{-1}-\sR=-\la v\begin{pmatrix}1&c/\kappa\\0&0\end{pmatrix},
+\]
+and the norm of the last matrix is $(1+c^2/\kappa^2)^{1/2}=1/\kappa$. So $\norm{\sg A_v\sg^{-1}-\sR}=\la/\kappa\le\la^{1/3}$.
+
+\emph{Case 2: $1-c^2<\la^{4/3}$.} Then $c>0$ and $c^2-1\le\la+\frac14\la^2$, so $\kappa^2=\max(|1-c^2|,\la^{4/3})\le2\la$ for small $\la$. Hence $|c-1|\le|c^2-1|\le2\la$, $|c^2-1|/\kappa\le\kappa\le(2\la)^{1/2}$ and $\la c/\kappa\le2\la^{1/3}$. By \eqref{eq:gAg} all entries of $\sg A_v\sg^{-1}-1$ are at most $C\la^{1/3}$ in absolute value, and we take $\sR=1$.
+
+\emph{Part \textup{(a)}, $E<0$.} We take $\sg(E)=\sD\sg(-E)\sD$. By the last identity in \eqref{eq:sym}
+\[
+\sg(E)A_v(E)\sg(E)^{-1}=-\sD\,\sg(-E)A_{-v}(-E)\sg(-E)^{-1}\,\sD .
+\]
+This differs from $-\sD\sR\sD$ by at most $C_0\la^{1/3}$, where $\sR$ belongs to the energy $-E$, and $-\sD\sR\sD$ is a rotation.
+
+\emph{Upper bound in \textup{(c)}.} By (a) $\norm{W_n}\le\norm\sg^2\norm{\sg W_n\sg^{-1}}\le\norm\sg^2(1+C_0\la^{1/3})^n$, so $L\le\log(1+C_0\la^{1/3})\le C_0\la^{1/3}$.
+
+\emph{Part \textup{(b)}.} Let $E\in\R$ and $0<\la\le1$. For $h\in L^2(\Ss)$ let
+\begin{equation}\label{eq:defD}
+\cD(h)=\norm{h-\cU_\su h}+\norm{h-\cU_\sv h}
+\end{equation}
+with $\su,\sv$ from \eqref{eq:unip}. We claim that
+\begin{equation}\label{eq:Dlower}
+\cD(h)\ge\tfrac\la{12}\norm h .
+\end{equation}
+Let $\norm h=1$ and $n_1=\lfloor\La\rfloor+1\le2\La$, so $z:=2\la n_1>2$. We apply Lemma~\ref{lem:pingpong} with $\K=\R$, $a_1=\su^{n_1}$, $a_2=\sv^{n_1}$, the inclusion $\iota$, $\pi=\cU$, and the image $\eta_f$ of $|f|^2\frac{d\theta}{2\pi}$ under the natural map $\Ss\to\PP$. By \eqref{eq:unip} $a_1$ and $a_2$ have the required form, and \eqref{eq:etaf} holds by the remark after \eqref{eq:rep} and by \eqref{eq:l2l1}. So $\norm{h-\cU_\su^{n_1}h}+\norm{h-\cU_\sv^{n_1}h}\ge\frac16$. The left side is at most $n_1\cD(h)$, and \eqref{eq:Dlower} follows.
+
+Let $\cQ_0=\frac12(\cU_{A_+}^{-1}+\cU_{A_-}^{-1})$. We apply Lemma~\ref{lem:twostep} with $a=A_+^{-1}$ and $b=A_-^{-1}$. Here $ba^{-1}=\sv$ and $a^{-1}b=\su^{-1}$, and $\norm{h-\cU_\su^{-1}h}=\norm{h-\cU_\su h}$. So the functional in the lemma is $\cD$, and by \eqref{eq:Dlower}
+\[
+\norm{\cQ_0^2f}^2\le\Bigl(1-\frac{\la^2}{36\cdot144}\Bigr)\norm f^2,\qquad
+\norm{\cQ_0^n}\le\Bigl(1-\frac{\la^2}{5184}\Bigr)^{\frac12\lfloor n/2\rfloor}\le\exp\Bigl(-\frac{\la^2}{10368}\Bigl\lfloor\frac n2\Bigr\rfloor\Bigr).
+\]
+Now $\cQ_0^n1=\Ex\,\cU_{\wh W_n^{-1}}1$, and $\cU_{\wh W_n^{-1}}1(\theta)=|\wh W_ne(\theta)|^{-1}\ge\norm{\wh W_n}^{-1}$ by \eqref{eq:rep}. Therefore
+\[
+\Ex\norm{W_n}^{-1}=\Ex\norm{\wh W_n}^{-1}\le\int_\Ss\cQ_0^n1\,\frac{d\theta}{2\pi}\le\norm{\cQ_0^n},
+\]
+which proves (b).
+
+\emph{Lower bound in \textup{(c)}.} By Jensen's inequality $\Ex\log\norm{W_n}\ge-\log\Ex\norm{W_n}^{-1}\ge\frac{\la^2}{10368}\lfloor\frac n2\rfloor$. We divide by $n$ and let $n\to\infty$.
+\end{proof}
+
+In Case~1 the matrix $\sg$ is the Figotin--Pastur transformation in the form of \cite[(0.15)--(0.17)]{Bo14a}. The point of (a) is that one formula covers all energies up to the band edges. A lower bound $c\la\norm f$ for $\norm{f-\cU_{A_+}f}+\norm{f-\cU_{A_-}f}$ is \cite[(0.13)]{Bo14a}, where it is attributed to Shubin, Vakilian and Wolff \cite{SVW98}; \eqref{eq:Dlower} is an analogue for $\su$ and $\sv$.
+
+\section{Short words and a spectral gap in a window of frequencies}\label{sec:gap}
+
+In this section $0<s<1$, $\su=e^{s\sX}$, $\sv=e^{s\sY}$, and $\cD$ is the functional \eqref{eq:defD} for these two matrices. We prove a lower bound for $\cD$ that is much larger than $s$, for functions whose frequencies lie in a long window. A \emph{word} is a finite product of factors $\su^{\pm1},\sv^{\pm1}$; its length is the number of factors. If $h$ is a word of length $\ell$, then $\norm{f-\cU_hf}\le\ell\,\cD(f)$. So we look for short words that are close to $e^{\vartheta\sX}$ and $e^{\vartheta\sY}$ for a given small $\vartheta$.
+
+\subsection{Iterated commutators}\label{subsec:words}
+The commutator of two matrices that are close to $1$ is given by the bracket of their logarithms, up to an error of higher order.
+
+\begin{lemma}\label{lem:commutator}
+There is an absolute constant $C_1$ such that for $P,Q\in\slt$ with $\norm P,\norm Q\le1/C_1$ we have $[e^P,e^Q]=e^Z$ with $Z\in\slt$ and $\norm{Z-[P,Q]}\le C_1(\norm P+\norm Q)\norm P\norm Q$.
+\end{lemma}
+
+\begin{proof}
+We expand $F=e^Pe^Qe^{-P}e^{-Q}-1$ in monomials in $P$ and $Q$. Since $F=0$ if $P=0$ or $Q=0$, only monomials that contain both letters remain, and those of degree $2$ add up to $PQ-QP$. Let $p=\norm P$, $q=\norm Q$. The monomials that contain both letters, before cancellation, have total norm at most $(e^{2p}-1)(e^{2q}-1)$, and those of degree $2$ contribute $4pq$ to this number. So $\norm{F-[P,Q]}\le(e^{2p}-1)(e^{2q}-1)-4pq\le C(p+q)pq$ for $p,q\le1$. In particular $\norm F\le Cpq$. For small $p,q$ the logarithm $Z=\log(1+F)=F+O(\norm F^2)$ is defined and real, $\norm{Z-F}\le Cp^2q^2$, and $\tr Z=0$ because $e^{\tr Z}=\det e^Z=1$.
+\end{proof}
+
+Let $n\in\N$ and $\sigma=ns<1$. We put $\cX_1=\su^n=e^{\sigma\sX}$, $\cY_1=\sv^n=e^{\sigma\sY}$, $c_1=1$, and define words $\cZ_k$ for even $k$ and $\cX_k,\cY_k$ for odd $k$, and numbers $c_k$, recursively.
+\begin{itemize}
+\item Let $k$ be even. If $k\equiv2$ mod $4$, let $i=j=\frac k2$; if $k\equiv0$ mod $4$, let $i=\frac k2-1$ and $j=\frac k2+1$. In both cases $i$ and $j$ are odd. Let $\cZ_k=[\cX_i,\cY_j]$ and $c_k=c_ic_j$.
+\item Let $k\ge3$ be odd. Let $i$ be the even and $j$ the odd number among $\frac{k-1}2,\frac{k+1}2$. Let $\cX_k=[\cZ_i,\cX_j]$, $\cY_k=[\cY_j,\cZ_i]$ and $c_k=2c_ic_j$.
+\end{itemize}
+By induction $1\le c_k\le2^{k-1}$. We say that $\cX_k,\cY_k,\cZ_k$ have the \emph{type} $\sX,\sY,\sD$. The brackets of the types are $[\sX,\sY]=\sD$, $[\sD,\sX]=2\sX$, $[\sY,\sD]=2\sY$, and this explains the choice of the words and of the numbers $c_k$.
+
+\begin{lemma}\label{lem:words}
+\textup{(a)} The length of $\cX_k$, $\cY_k$, $\cZ_k$ is at most $10nk^2$.
+
+\textup{(b)} There is an absolute constant $C_2$ such that, if $C_2k^3\sigma\le1$, then the word with index $k$ and type $\Xi\in\{\sX,\sY,\sD\}$ is equal to $\exp\bigl(c_k\sigma^k(\Xi+\cE)\bigr)$ with $\cE\in\slt$ and $\norm\cE\le C_2k^3\sigma$.
+\end{lemma}
+
+\begin{proof}
+(a) Let $n\ell_k$ be the length of the words with index $k$. Then $\ell_1=1$ and $\ell_k=2(\ell_i+\ell_j)$, so $\ell_2=4$, $\ell_3=10$, $\ell_4=22$, $\ell_5=28$. We show that $\ell_k\le10(k-2)^2$ for $k\ge3$. This is true for $k=3,4,5$. For $k\ge6$ we have $i,j\ge3$, $i+j=k$ and $|i-j|\le2$, so by induction
+\[
+\ell_k\le20\bigl((i-2)^2+(j-2)^2\bigr)=10\bigl((k-4)^2+(i-j)^2\bigr)\le10\bigl((k-4)^2+4\bigr)\le10(k-2)^2 .
+\]
+
+(b) Let $\epsilon_k$ be the maximum of $\norm\cE$ over the types that occur for $k$. Then $\epsilon_1=0$. Let $k\ge2$, suppose that $\epsilon_i,\epsilon_j\le1$, and let $\sigma$ be smaller than a suitable absolute constant. The two words whose commutator is taken are $e^P$ and $e^Q$ with
+\[
+\norm P\le2c_i\sigma^i\le(2\sigma)^i\le2\sigma,\qquad\norm Q\le2c_j\sigma^j\le2\sigma .
+\]
+The bracket $[P,Q]$ is $c_ic_j\sigma^k$ times the bracket of the types, up to an error of norm at most $6\max(\epsilon_i,\epsilon_j)c_ic_j\sigma^k$. The error in Lemma~\ref{lem:commutator} is at most $C_1\cdot4\sigma\cdot4c_ic_j\sigma^k$. Since $c_k$ is $c_ic_j$ or $2c_ic_j$, we get
+\[
+\epsilon_k\le6\max(\epsilon_i,\epsilon_j)+C\sigma,\qquad i,j\le\tfrac k2+1 .
+\]
+For $k\le30$ this gives $\epsilon_k\le C\sigma$. For $k>30$ and $\epsilon_i\le C_2i^3\sigma$, $\epsilon_j\le C_2j^3\sigma$ it gives
+\[
+\epsilon_k\le\Bigl(\frac68\Bigl(1+\frac2k\Bigr)^3C_2+\frac C{k^3}\Bigr)k^3\sigma\le(0.92\,C_2+C)k^3\sigma\le C_2k^3\sigma,
+\]
+if $C_2$ is large. As long as $C_2k^3\sigma\le1$, with $C_2$ large, $\sigma$ is as small as we need, and $\epsilon_i,\epsilon_j\le1$. So the induction works.
+\end{proof}
+
+\begin{proposition}\label{prop:words}
+There is an absolute $s_1>0$ with the following property. Let $0<s<s_1$ and $\exp(-s^{-1/32})\le\vartheta\le s^{32}$. Then there are words $h_\sX,h_\sY$ in $\su^{\pm1},\sv^{\pm1}$ of length at most $80s^{-1/8}(\log\frac1\vartheta)^2$ with
+\[
+\norm{h_\sX-e^{\vartheta\sX}}\le\tfrac1{120}\vartheta,\qquad\norm{h_\sY-e^{\vartheta\sY}}\le\tfrac1{120}\vartheta .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $y=\log\frac1\vartheta/\log\frac1s\ge32$. The interval $[\frac{16}{15}y,\frac87y]$ has length $\frac8{105}y\ge2$, so it contains an odd integer $k$. Then $k\le2y$, and $\vartheta^{1/k}=s^{y/k}$ lies in $[s^{15/16},s^{7/8}]$. Let $\sigma_*=(\vartheta/c_k)^{1/k}$. Since $1\le c_k^{1/k}<2$, we have $\frac12\vartheta^{1/k}<\sigma_*\le\vartheta^{1/k}$. Let $n=\lceil\sigma_*/s\rceil$ and $\sigma=ns$. For small $s$ we have $\sigma_*/s\ge\frac12s^{-1/16}\ge1$, hence
+\[
+n\le2\sigma_*/s\le2s^{-1/8},\qquad\sigma_*\le\sigma\le\sigma_*+s\le\sigma_*(1+2s^{1/16}),\qquad\sigma\le2s^{7/8} .
+\]
+For $s<1/e$ also $k\le2y\le2\log\frac1\vartheta\le2s^{-1/32}$. It follows that
+\[
+1\le\frac{c_k\sigma^k}\vartheta=\Bigl(\frac\sigma{\sigma_*}\Bigr)^k\le(1+2s^{1/16})^{2s^{-1/32}}\le1+Cs^{1/32},\qquad C_2k^3\sigma\le Cs^{-3/32}s^{7/8}=Cs^{25/32} .
+\]
+So for small $s$ Lemma~\ref{lem:words}(b) gives $\cX_k=\exp(\vartheta\sX+O(\vartheta s^{1/32}))$ and $\cY_k=\exp(\vartheta\sY+O(\vartheta s^{1/32}))$. Hence $h_\sX=\cX_k$ and $h_\sY=\cY_k$ satisfy the two inequalities if $s$ is small. By Lemma~\ref{lem:words}(a) their length is at most $10nk^2\le10\cdot2s^{-1/8}\cdot4y^2\le80s^{-1/8}(\log\frac1\vartheta)^2$.
+\end{proof}
+
+\subsection{One dyadic scale}\label{subsec:dyadic}
+Now we use words that are close to $e^{\vartheta\sX}$ and $e^{\vartheta\sY}$ for functions whose frequencies lie in one dyadic range.
+
+\begin{lemma}\label{lem:onescale}
+Let $R\ge1$, $\vartheta=\frac1{70R}$, and let $f$ have spectrum in $R\le|n|\le4R$. If $h_\sX,h_\sY\in\SL_2(\R)$ satisfy $\norm{h_\sX-e^{\vartheta\sX}}\le\frac1{120}\vartheta$ and $\norm{h_\sY-e^{\vartheta\sY}}\le\frac1{120}\vartheta$, then
+\[
+\norm{f-\cU_{h_\sX}f}+\norm{f-\cU_{h_\sY}f}\ge\tfrac1{280}\norm f .
+\]
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:delta} $\delta_\sY-\delta_\sX=\delta_\sJ=-\partial$, so $\norm{\delta_\sX f}+\norm{\delta_\sY f}\ge\norm{f'}\ge R\norm f$. By \eqref{eq:deltabound} $\norm{\delta_\Xi^2f}\le(4R+3)(4R+1)\norm f\le35R^2\norm f$ for $\Xi=\sX,\sY$. With \eqref{eq:taylor} we get
+\[
+\norm{f-\cU_{e^{\vartheta\sX}}f}+\norm{f-\cU_{e^{\vartheta\sY}}f}\ge\vartheta R\norm f-35\vartheta^2R^2\norm f=\tfrac1{70}\bigl(1-\tfrac{35}{70}\bigr)\norm f=\tfrac1{140}\norm f .
+\]
+Let $\Xi\in\{\sX,\sY\}$ and $h_\Xi=e^{\vartheta\Xi}h$. Then $\norm{h-1}\le(1+\vartheta)\frac\vartheta{120}$, so $h=e^w$ with $w\in\slt$, $\norm w\le1.2\cdot\frac\vartheta{120}=\frac\vartheta{100}$, and by \eqref{eq:taylor} and \eqref{eq:deltabound}
+\[
+\norm{\cU_{h_\Xi}f-\cU_{e^{\vartheta\Xi}}f}=\norm{\cU_hf-f}\le\norm w(4R+1)\norm f\le\tfrac{5\vartheta R}{100}\norm f=\tfrac1{1400}\norm f .
+\]
+The two errors together are at most $\frac1{700}\norm f$, and $\frac1{140}-\frac1{700}>\frac1{280}$.
+\end{proof}
+
+\subsection{The window}\label{subsec:window}
+We fix a real function $\chi\in C_c^\infty((1,4))$ with $\sum_{l\in\Z}\chi(2^{-l}t)^2=1$ for all $t>0$. For $l\ge0$ let $\chi_l$ be the Fourier multiplier $\chi_l\ch_n=\chi(2^{-l}|n|)\ch_n$.
+
+\begin{lemma}\label{lem:cutoff}
+$\norm{\cU_{e^w}\chi_l-\chi_l\,\cU_{e^w}}\le C\norm w$ for $w\in\slt$ and $l\ge0$, where $C$ depends only on $\chi$.
+\end{lemma}
+
+\begin{proof}
+On smooth functions the difference is $\int_0^1\cU_{e^{tw}}(\delta_w\chi_l-\chi_l\delta_w)\,\cU_{e^{(1-t)w}}\,dt$. By \eqref{eq:delta} we have $\delta_w\ch_n=\sum_{i\in\{-2,0,2\}}b_i(n)\ch_{n+i}$ with $|b_i(n)|\le C\norm w(|n|+1)$, so
+\[
+(\delta_w\chi_l-\chi_l\delta_w)\ch_n=\sum_{i\in\{-2,0,2\}}b_i(n)\bigl(\chi(2^{-l}|n|)-\chi(2^{-l}|n+i|)\bigr)\ch_{n+i} .
+\]
+The difference of the two values of $\chi$ is at most $C2^{-l}$, and it vanishes unless $|n|\le4\cdot2^l+2$. So each of the three terms defines an operator of norm at most $C\norm w$.
+\end{proof}
+
+\begin{proposition}[gap in a window]\label{prop:gap}
+There are absolute constants $s_2>0$ and $c>0$ such that for $0<s<s_2$, $s^{-32}\le R_1\le R_2\le\frac1{70}\exp(s^{-1/32})$ and all $f\in L^2(\Ss)$ with spectrum in $R_1\le|n|\le R_2$
+\[
+\cD(f)=\norm{f-\cU_\su f}+\norm{f-\cU_\sv f}\ge c\,s^{1/8}(\log R_2)^{-5/2}\,\norm f .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $l$ be such that $\chi_lf\ne0$. Then $\frac14R_1<2^l<R_2$, in particular $l\ge0$. Let $\vartheta_l=\frac1{70}2^{-l}$. Then $\exp(-s^{-1/32})\le\frac1{70R_2}\le\vartheta_l\le\frac4{70R_1}\le s^{32}$. So Proposition~\ref{prop:words} gives words $h_\sX,h_\sY$ of length at most $\ell_*:=80s^{-1/8}(\log(70R_2))^2$ with $\norm{h_\Xi-e^{\vartheta_l\Xi}}\le\frac1{120}\vartheta_l$ for $\Xi=\sX,\sY$. In particular $h_\Xi=e^w$ with $w\in\slt$, $\norm w\le C\vartheta_l$. The function $\chi_lf$ has spectrum in $2^l\le|n|\le4\cdot2^l$. By Lemma~\ref{lem:onescale} with $R=2^l$ and Lemma~\ref{lem:cutoff}
+\[
+\tfrac1{280}\norm{\chi_lf}\le\sum_{\Xi}\norm{\chi_lf-\cU_{h_\Xi}\chi_lf}\le\sum_\Xi\bigl(\norm{\chi_l(f-\cU_{h_\Xi}f)}+C\vartheta_l\norm f\bigr)\le2\ell_*\cD(f)+C\vartheta_l\norm f .
+\]
+There are at most $C\log R_2$ such $l$, and $\sum_l\vartheta_l^2\le CR_1^{-2}$. Since $\sum_l\norm{\chi_lf}^2=\norm f^2$, squaring and summing gives
+\[
+\norm f^2\le C\ell_*^2\,\cD(f)^2\log R_2+CR_1^{-2}\norm f^2 .
+\]
+For small $s$ the last term is at most $\frac12\norm f^2$, and $\log(70R_2)\le2\log R_2$. This gives $\norm f^2\le Cs^{-1/4}(\log R_2)^5\cD(f)^2$.
+\end{proof}
+
+The scheme of this section, words in $\su$ and $\sv$, a lower bound for one dyadic scale, and a sum over the scales, is that of \cite{P311}. Theorem~1 of \cite{P311} is a similar gap $\la^\tau(\log N)^{-5}$ for every $\tau\in(0,1)$, with a window that depends on $\tau$. There the words come from the Solovay--Kitaev iteration. The words $\cX_k,\cY_k$ are more elementary, and we need only the exponent $\frac18$.
+
+\section{The stationary measure on arcs that are not too short}\label{sec:base}
+
+\subsection{Localisation of frequencies}\label{subsec:local}
+For $q\in\SL_2(\R)$ let $\cC_q$ be the composition operator $\cC_qF=F\circ\vphi_q$ on functions on $\Ss$.
+
+\begin{lemma}\label{lem:local}
+Let $q\in\SL_2(\R)$, $\norm q\le B$, $K\in\N$, $1\le R_1\le R_2$, and let $F$ have spectrum in $R_1\le|n|\le R_2$. Let $U=\cU_q$ or $U=\cC_q$. Then for $R\ge0$ and $R'\ge1$
+\[
+\norm{\sP_{\le R}UF}\le\Bigl(\frac{B^2(R+2K+1)}{R_1}\Bigr)^KB\norm F,\qquad
+\norm{\sP_{>R'}UF}\le\Bigl(\frac{B^2(R_2+2K+1)}{R'}\Bigr)^KB\norm F .
+\]
+\end{lemma}
+
+\begin{proof}
+We write $F=\partial^KG$, where $G$ has the same spectrum and $\norm G\le R_1^{-K}\norm F$.
+
+\emph{The case $U=\cU_q$.} By \eqref{eq:conj} and $\partial=-\delta_\sJ$ we have $\cU_q\partial=\delta'\,\cU_q$ and $\partial\,\cU_q=\cU_q\,\delta''$ with $\delta'=-\delta_{q\sJ q^{-1}}$ and $\delta''=-\delta_{q^{-1}\sJ q}$. The norms of both matrices are at most $B^2$. By \eqref{eq:delta} the operator $\delta'$ changes frequencies by at most $2$, so $\sP_{\le R}\delta'=\sP_{\le R}\delta'\sP_{\le R+2}$, and $\norm{\delta'\sP_{\le R}}\le B^2(R+1)$ by \eqref{eq:deltabound}. Therefore
+\[
+\sP_{\le R}\,\cU_qF=\sP_{\le R}(\delta')^K\cU_qG=\sP_{\le R}\,\delta'\,\sP_{\le R+2}\,\delta'\,\sP_{\le R+4}\cdots\delta'\,\sP_{\le R+2K}\,\cU_qG
+\]
+has norm at most $(B^2(R+2K+1))^K\norm G$. Moreover
+\[
+\norm{\sP_{>R'}\,\cU_qF}\le R'^{-K}\norm{\partial^K\cU_qF}=R'^{-K}\norm{(\delta'')^KF}\le R'^{-K}\bigl(B^2(R_2+2K+1)\bigr)^K\norm F .
+\]
+
+\emph{The case $U=\cC_q$.} Let $\psi_q(\theta)=|q\,e(\theta)|^2$. This is a trigonometric polynomial with spectrum in $\{-2,0,2\}$, and $0<\psi_q\le B^2$. Since $\vphi_q'=1/\psi_q$, we have $(F\circ\vphi_q)'=\psi_q^{-1}\,F'\circ\vphi_q$, that is, $\cC_q\partial=\psi_q\partial\,\cC_q$. Since $\vphi_q'(\theta)=1/\vphi_{q^{-1}}'(\vphi_q(\theta))=\psi_{q^{-1}}(\vphi_q(\theta))$, we also have $\partial\,\cC_q=\cC_q\,\psi_{q^{-1}}\partial$. The operators $\psi_{q^{\pm1}}\partial$ change frequencies by at most $2$, and $\norm{\psi_{q^{\pm1}}\partial\,\sP_{\le R}}\le B^2R$. Finally $\norm{\cC_q}\le B$, because $\int|F\circ\vphi_q|^2d\theta=\int|F|^2\vphi_{q^{-1}}'d\theta$. So the two computations above work with $\psi_q\partial$ and $\psi_{q^{-1}}\partial$ in place of $\delta'$ and $\delta''$, and with an additional factor $B$.
+\end{proof}
+
+\subsection{Decay of characters under the walk}\label{subsec:decay}
+Let $\la$ be small and $|E|\le2+\la$. We take $\sg$ and $\sR$ from Proposition~\ref{prop:coord}(a) and put $\wt A_\pm=\sg A_\pm\sg^{-1}$. We suppose that $\la$ is so small that $C_0\la^{1/3}\le1$. Then $\norm{\wt A_\pm}\le1+C_0\la^{1/3}\le2$. For functions on $\Ss$ let
+\[
+\cP F=\tfrac12\bigl(F\circ\vphi_{\wt A_+}+F\circ\vphi_{\wt A_-}\bigr),\qquad
+\cQ F=\tfrac12\bigl(\cU_{\wt A_+}^{-1}F+\cU_{\wt A_-}^{-1}F\bigr)=\tfrac12\sum_\pm|\wt A_\pm e(\cdot)|^{-1}\,F\circ\vphi_{\wt A_\pm} .
+\]
+The number $|\wt A_\pm e(\theta)|^{-1}$ lies between $\norm{\wt A_\pm}^{-1}$ and $\norm{\wt A_\pm}$, so it differs from $1$ by at most $C_0\la^{1/3}$. Since $\norm{F\circ\vphi_{\wt A_\pm}}\le\norm{\wt A_\pm}\norm F\le2\norm F$, we get $\norm{\cP-\cQ}\le2C_0\la^{1/3}$, $\norm\cP\le2$, $\norm\cQ\le1$, and
+\begin{equation}\label{eq:PQ}
+\norm{\cP^2-\cQ^2}\le(\norm\cP+\norm\cQ)\norm{\cP-\cQ}\le6C_0\la^{1/3} .
+\end{equation}
+$\cP$ is a contraction for the supremum norm. For $\theta\in\Ss$ we have $\cP^jF(\theta)=\Ex F(\vphi_G(\theta))$ with $G=\wt A_{v_j}\cdots\wt A_{v_1}$, and $G$ has the law of $\sg W_j\sg^{-1}$.
+
+\begin{proposition}\label{prop:decay}
+For small $\la$, $|E|\le2+\la$, $k\in\Z$ with $\La^{130}\le|k|\le\exp(\La^{1/100})$ and all integers $j\ge\La^{1/3}$ we have $\norm{\cP^j\ch_k}_\infty\le k^{-2}$.
+\end{proposition}
+
+\begin{proof}
+Let $j_1=\lfloor\La^{1/3}\rfloor$, $F_j=\cP^j\ch_k$ and $K=20$.
+
+\emph{Step 1: $F_j$ lives on frequencies between $|k|^{1/2}$ and $k^2$.} Let $0\le j\le j_1$. $F_j$ is an average of functions $\ch_k\circ\vphi_G$ with $\norm G\le(1+C_0\la^{1/3})^j\le e^{C_0}$. Let $F_j'$ be the part of $F_j$ with spectrum in $|k|^{1/2}<|n|\le k^2$, and $F_j''=F_j-F_j'$. Lemma~\ref{lem:local} for $\cC_G$ with $R_1=R_2=|k|$, $R=|k|^{1/2}$ and $R'=k^2$ gives
+\begin{equation}\label{eq:Fpp}
+\norm{F_j''}\le C|k|^{-K/2}=C|k|^{-10} .
+\end{equation}
+
+\emph{Step 2: a gain in two steps.} We apply Lemma~\ref{lem:twostep} to $\cU$ with $a=\wt A_+^{-1}$ and $b=\wt A_-^{-1}$. Then $T=\cQ$, $ba^{-1}=\sg\sv\sg^{-1}$ and $a^{-1}b=\sg\su^{-1}\sg^{-1}$, so $\cD_{a,b}(f)=\cD(\cU_\sg^{-1}f)$ with $\cD$ from \eqref{eq:defD}. Since $\cU_\sg^{-1}\cU_a=\cU_q$ with $q=\sg^{-1}\wt A_+^{-1}=A_+^{-1}\sg^{-1}$, we get
+\begin{equation}\label{eq:Qgain}
+\norm{\cQ^2F_j'}^2\le\norm{F_j'}^2-\tfrac1{36}\cD(\cU_qF_j')^2,\qquad\norm q\le6\La^{1/3} .
+\end{equation}
+Let $h=\cU_qF_j'$, so $\norm h=\norm{F_j'}$. Let $h'$ be the part of $h$ with spectrum in $|k|^{1/4}<|n|\le k^4$, and $h''=h-h'$. We use Lemma~\ref{lem:local} for $\cU_q$ with $R_1=|k|^{1/2}$, $R_2=k^2$, $R=|k|^{1/4}$ and $R'=k^4$. Since $\norm q^2\le C\La^{2/3}\le C|k|^{1/195}$, we get
+\[
+\norm{h''}\le C\bigl(|k|^{1/195}|k|^{-1/4}\bigr)^K|k|^{1/390}\norm{F_j'}\le C|k|^{-3}\norm{F_j'} .
+\]
+Now we apply Proposition~\ref{prop:gap} to $h'$ with $s=2\la$, $R_1=|k|^{1/4}$ and $R_2=k^4$. This is allowed, because $|k|^{1/4}\ge\La^{32.5}\ge s^{-32}$ and, for small $\la$, $k^4\le\exp(4\La^{1/100})\le\frac1{70}\exp(s^{-1/32})$. Since $\cD(h'')\le4\norm{h''}$,
+\[
+\cD(h)\ge\cD(h')-4\norm{h''}\ge c\la^{1/8}(\log|k|)^{-5/2}\norm{h'}-4\norm{h''}\ge c\la^{1/8}(\log|k|)^{-5/2}\norm{F_j'} ;
+\]
+in the last step we used that $|k|^{-3}\le\la^{390}$ is much smaller than $\la^{1/8}(\log|k|)^{-5/2}\ge\la^{1/8+1/40}$. With \eqref{eq:Qgain} this gives $\norm{\cQ^2F_j'}\le(1-\gamma)\norm{F_j'}$, where
+\[
+\gamma=c\la^{1/4}(\log|k|)^{-5}\ge c\la^{1/4+1/20}=c\la^{3/10} .
+\]
+
+\emph{Step 3: iteration.} We have $F_{j+2}=\cQ^2F_j'+(\cP^2-\cQ^2)F_j'+\cP^2F_j''$. Since $\frac3{10}<\frac13$, we have $6C_0\la^{1/3}\le\frac\gamma2$ for small $\la$. So \eqref{eq:PQ} and \eqref{eq:Fpp} give
+\[
+\norm{F_{j+2}}\le\bigl(1-\tfrac\gamma2\bigr)\norm{F_j}+C|k|^{-10}\qquad(0\le j\le j_1) .
+\]
+Let $j_2=2\lfloor j_1/2\rfloor\ge\frac12\La^{1/3}$. Then
+\[
+\norm{F_{j_2}}\le e^{-\gamma j_2/4}+C\gamma^{-1}|k|^{-10}\le\exp\bigl(-c\La^{\frac13-\frac3{10}}\bigr)+C\La^{3/10}|k|^{-10}\le2|k|^{-6},
+\]
+because $\La^{1/30}$ is much larger than $6\log|k|\le6\La^{1/100}$.
+
+\emph{Step 4: the supremum norm.} We have $|(\ch_k\circ\vphi_G)'|\le|k|\norm G^2$, so $\norm{F_{j_2}'}_\infty\le C|k|$; here $'$ is the derivative. For $F\in C^1(\Ss)$
+\[
+\norm F_\infty^2\le\norm F^2+4\pi\norm F\norm{F'} ;
+\]
+to see this, integrate $(|F|^2)'$ from $\theta'$ to $\theta$ and average over $\theta'$. So $\norm{F_{j_2}}_\infty^2\le4|k|^{-12}+C|k|^{-6}|k|\le C|k|^{-5}$, and $\norm{F_{j_2}}_\infty\le C|k|^{-5/2}\le k^{-2}$. Since $\cP$ is a contraction for the supremum norm and $j_2\le\La^{1/3}$, the bound holds for all $j\ge\La^{1/3}$.
+\end{proof}
+
+\subsection{The base bound}\label{subsec:base}
+The decay of characters gives a bound for arcs. The starting point $x$ of the walk is arbitrary.
+
+\begin{proposition}[base bound]\label{prop:base}
+Let $\la$ be small, $|E|\le2+\la$, $x\in\PP$, $j\ge\La^{1/3}$ an integer, and let $I$ be an arc with $|I|\ge\exp(-\La^{1/100})$. Then
+\[
+\Prob(W_jx\in I)\le\La^{131}|I|\qquad\text{and}\qquad\Prob(\sg W_j\sg^{-1}x\in I)\le\La^{131}|I| .
+\]
+Consequently $\nu(I)\le\La^{131}|I|$ and $\sg_*\nu(I)\le\La^{131}|I|$ for every stationary measure $\nu$.
+\end{proposition}
+
+\begin{proof}
+Let $\theta\in\Ss$ represent $x$, and let $\zeta$ be the law of $\vphi_G(\theta)$ on $\Ss$, where $G=\wt A_{v_j}\cdots\wt A_{v_1}$. By Proposition~\ref{prop:decay} $|\int\ch_kd\zeta|\le k^{-2}$ for $\La^{130}\le|k|\le\exp(\La^{1/100})$, and always $|\int\ch_kd\zeta|\le1$. Let $m=\max(1,\lfloor1/|I|\rfloor)$. Then $m\le\exp(\La^{1/100})$, $\frac1m\le2|I|$, and $\frac12|I|\le\frac\pi m$, because $|I|\le\pi$. The Fej\'er kernel
+\[
+\Phi_m(t)=\sum_{|k|<m}\Bigl(1-\frac{|k|}m\Bigr)e^{ikt}=\frac1m\Bigl(\frac{\sin(mt/2)}{\sin(t/2)}\Bigr)^2
+\]
+is nonnegative, and $\Phi_m(t)\ge\frac4{\pi^2}m$ for $|t|\le\frac\pi m$, because then $|\sin\frac{mt}2|\ge\frac{m|t|}\pi$. The preimage of $I$ in $\Ss$ consists of two arcs $I_1,I_2$ of length $|I|$. If $\theta_i$ is the centre of $I_i$, then $\one_{I_i}\le\frac{\pi^2}{4m}\Phi_m(\cdot-\theta_i)$. Hence
+\[
+\Prob(\sg W_j\sg^{-1}x\in I)=\zeta(I_1)+\zeta(I_2)\le\frac{\pi^2}{2m}\sum_{|k|<m}\Bigl|\int\ch_kd\zeta\Bigr|\le\frac Cm\Bigl(\La^{130}+\sum_{k\ge1}k^{-2}\Bigr)\le C\La^{130}|I| .
+\]
+This is the second bound of the proposition, with a factor to spare. For the first one we write $\Prob(W_jx\in I)=\Prob(\sg W_j\sg^{-1}(\sg x)\in\sg I)$. By \eqref{eq:proj} $|\sg I|\le\norm\sg^2|I|\le4\La^{2/3}|I|$. If $|\sg I|<\exp(-\La^{1/100})$, we replace $\sg I$ by a larger arc of this length, which is at most $|I|$. So $\Prob(W_jx\in I)\le C\La^{130+\frac23}|I|\le\La^{131}|I|$ for small $\la$. The last statement follows from $\nu=\int\Prob(W_jx\in\cdot)\,d\nu(x)$ and the same formula for $\sg_*\nu$.
+\end{proof}
+
+\begin{corollary}\label{cor:mass}
+Let $\la$ be small and $|E|\le2+\la$. If $\nu(I)\ge\frac14$ or $\sg_*\nu(I)\ge\frac14$ for an arc $I$, then $|I|\ge\la^{132}$.
+\end{corollary}
+
+\begin{proof}
+If $|I|<\la^{132}$, then $I$ lies in an arc of length $\la^{132}\ge\exp(-\La^{1/100})$, whose measure is at most $\la$ by Proposition~\ref{prop:base}, and $\la<\frac14$.
+\end{proof}
+
+The comparison of $\cP$ with the unitary average $\cQ$ and the iteration in Proposition~\ref{prop:decay} are taken from \cite[Section~5]{P311}, where Proposition~\ref{prop:base} is contained in a remark for $|E|\le2-\delta$, with constants that depend on $\delta$. The way from a restricted spectral gap to the stationary measure goes back to \cite[Section~2]{Bo14a}. New are the uniformity up to $|E|=2+\la$ and the statement for every starting point.
+
+\section{Products of transfer matrices do not concentrate}\label{sec:coincidences}
+
+In this section $E$ is any real number and $0<\la\le1$. We show that the probability that $W_m$ lies in a fixed ball of radius $e^{-m^{11/2}}$ is at most $e^{-c_0m}$. First we bound the probability of exact coincidences, for arbitrary complex parameters. Then an effective form of Hilbert's Nullstellensatz in two variables is used to pass from close products to equal products.
+
+\subsection{Exact coincidences at complex parameters}\label{subsec:exact}
+For $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$ let $A_v^*=A_v(E_*,\la_*)\in\SL_2(\C)$ be the matrix \eqref{eq:letters} with $E_*,\la_*$ in place of $E,\la$, and let $W_m^*=A_{v_1}^*\cdots A_{v_m}^*$.
+
+\begin{proposition}\label{prop:exact}
+Let $c_0=\frac1{194400}$. For all $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$, all $m\ge2$ and all $g\in\SL_2(\C)$ we have $\Prob(W_m^*=g)\le e^{-c_0m}$.
+\end{proposition}
+
+\begin{proof}
+Let $\Gamma$ be the group generated by $A_+^*$ and $A_-^*$, regarded as a discrete group. Let $\cR$ be its left regular representation on $\ell^2(\Gamma)$, $(\cR(\gamma)f)(h)=f(\gamma^{-1}h)$. Let $z=2\la_*\ne0$ and
+\[
+\su_*=A_-^*(A_+^*)^{-1}=\begin{pmatrix}1&z\\0&1\end{pmatrix},\qquad\sv_*=(A_-^*)^{-1}A_+^*=\begin{pmatrix}1&0\\z&1\end{pmatrix},
+\]
+see \eqref{eq:unip}.
+
+\emph{Step 1.} We claim that
+\begin{equation}\label{eq:regular}
+\norm{f-\cR(\su_*)f}+\norm{f-\cR(\sv_*)f}\ge\tfrac1{30}\norm f\qquad(f\in\ell^2(\Gamma)) .
+\end{equation}
+Let $\iota:\Z[z]\to\K$ be a homomorphism of rings into a field with an absolute value. It induces a homomorphism $\iota:\SL_2(\Z[z])\to\SL_2(\K)$. Let $k\in\N$, and let $\Delta$ be the subgroup of $\Gamma$ that is generated by $\su_*^k$ and $\sv_*^k$; it lies in $\SL_2(\Z[z])$. We choose representatives $\gamma_i$ with $\Gamma=\bigsqcup_i\Delta\gamma_i$ and a point $o\in\PP(\K)$, and define $\varpi:\Gamma\to\PP(\K)$ by $\varpi(\delta\gamma_i)=\iota(\delta)o$ for $\delta\in\Delta$. Then $\varpi(\delta h)=\iota(\delta)\varpi(h)$ for $\delta\in\Delta$ and $h\in\Gamma$. For a unit vector $f\in\ell^2(\Gamma)$ let $\eta_f$ be the image of the probability measure $|f|^2$ under $\varpi$; it is defined on all subsets of $\PP(\K)$. Then
+\[
+\eta_{\cR(\delta)f}(\Omega)=\sum_{h:\,\varpi(\delta h)\in\Omega}|f(h)|^2=\eta_f(\iota(\delta)^{-1}\Omega)\qquad(\delta\in\Delta),
+\]
+and $|\eta_f(\Omega)-\eta_{f'}(\Omega)|\le2\norm{f-f'}$ by \eqref{eq:l2l1}. So Lemma~\ref{lem:pingpong}, with $a_1=\su_*^k$, $a_2=\sv_*^k$, $\pi=\cR|_\Delta$ and $\iota(kz)$ in place of $z$, gives $\norm{f-\cR(\su_*^k)f}+\norm{f-\cR(\sv_*^k)f}\ge\frac16\norm f$, and hence
+\[
+\norm{f-\cR(\su_*)f}+\norm{f-\cR(\sv_*)f}\ge\tfrac1{6k}\norm f,
+\]
+provided that $\K\subset\C$ and $|\iota(kz)|>2$, or that $\K$ is non-archimedean and $|\iota(2kz)|>1$. We choose $\iota$ and $k\le5$ as follows.
+\begin{itemize}
+\item \emph{$z$ is transcendental.} Then $\Z[z]$ is a polynomial ring. We take $\K=\R$, $\iota(z)=3$ and $k=1$.
+\item \emph{$z$ is algebraic, and $|2z|_w>1$ for some finite place $w$ of the number field $\Q(z)$.} We take the completion $\K=\Q(z)_w$, the inclusion $\iota$ and $k=1$.
+\item \emph{$z$ is algebraic, and $|2z|_w\le1$ for all finite places $w$.} Then $2z\ne0$ is an algebraic integer. The product of the numbers $\sigma(2z)$ over all embeddings $\sigma:\Q(z)\to\C$ is a nonzero integer, so $|\sigma(2z)|\ge1$ for some $\sigma$. We take $\K=\C$, $\iota=\sigma$ and $k=5$. Then $|\sigma(5z)|\ge\frac52>2$.
+\end{itemize}
+This proves \eqref{eq:regular}.
+
+\emph{Step 2.} Let $\cT_*=\frac12(\cR(A_+^*)+\cR(A_-^*))$. In Lemma~\ref{lem:twostep} with $\pi=\cR$, $a=A_+^*$ and $b=A_-^*$ we have $ba^{-1}=\su_*$ and $a^{-1}b=\sv_*^{-1}$. So \eqref{eq:regular} gives $\norm{\cT_*^2}^2\le1-\frac1{36\cdot900}$. Since $\lfloor\frac m2\rfloor\ge\frac m3$ for $m\ge2$, it follows that
+\[
+\norm{\cT_*^m}\le\norm{\cT_*^2}^{\lfloor m/2\rfloor}\le\Bigl(1-\frac1{32400}\Bigr)^{\frac12\lfloor m/2\rfloor}\le e^{-m/194400} .
+\]
+
+\emph{Step 3.} We may assume that $g\in\Gamma$. Since $\cT_*^m=\sum_{h\in\Gamma}\Prob(W_m^*=h)\cR(h)$, we have $\Prob(W_m^*=g)=\ang{\cT_*^m\one_{\{1\}},\one_{\{g\}}}\le\norm{\cT_*^m}$.
+\end{proof}
+
+\subsection{A planar effective Nullstellensatz}\label{subsec:nullst}
+The next lemma says that finitely many polynomials with integer coefficients cannot all be very small at a point with $\la\ne0$, if they have no common zero with $\la\ne0$.
+
+\begin{lemma}\label{lem:nullst}
+Let $m\in\N$, $\varkappa\ge1$, and let $P_1,\dots,P_k\in\Z[E,\la]$ have total degree at most $m$ and coefficients of absolute value at most $\varkappa$. Suppose that they have no common zero $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$. Then for all $E,\la\in\C$ with $0<|\la|\le1$
+\[
+\max_i|P_i(E,\la)|\ge|\la|^{3m^2}\max(1,|E|)^{-8m^2}\exp\bigl(-Cm^4\log(2m\varkappa)\bigr) .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: the common factor.} Not all $P_i$ are zero. Their greatest common divisor in $\Q[E,\la]$ has no zero with $\la\ne0$. So by the Nullstellensatz each of its irreducible factors over $\C$ divides a power of $\la$, and the greatest common divisor is a constant times $\la^{k_0}$ with $k_0\le m$. Let $\wt P_i=\la^{-k_0}P_i\in\Z[E,\la]$. These polynomials have degree at most $m$, coefficients bounded by $\varkappa$, and greatest common divisor $1$. If one of them is a nonzero constant, then $|P_i(E,\la)|\ge|\la|^{k_0}\ge|\la|^{3m^2}$ for this $i$, and we are done. This covers the case $k=1$. From now on we assume that none of them is a nonzero constant. Let $\cI$ be the ideal of $\Q[E,\la]$ that they generate. All its zeros in $\C^2$ satisfy $\la=0$.
+
+\emph{Step 2: elimination.} We may assume that $F:=\wt P_1\ne0$. For each of the finitely many irreducible factors $p$ of $F$ in $\Q[E,\la]$, the vectors $(r_2,\dots,r_k)\in\Q^{k-1}$ for which $p$ divides $\sum_{i\ge2}r_i\wt P_i$ form a proper subspace, because $p$ does not divide all $\wt P_i$. So there are rational $r_i$ for which $G:=\sum_{i\ge2}r_i\wt P_i$ and $F$ are coprime. Since $F$ is not constant, $G\ne0$. We claim that there is $r\in\Q[\la]\setminus\{0\}$ with
+\begin{equation}\label{eq:resultant}
+\deg r\le2m^2,\qquad r=aF+bG,\qquad\deg a,\deg b\le3m^2 .
+\end{equation}
+If $F$ does not depend on $E$, we take $r=F$, and if $G$ does not depend on $E$, we take $r=G$. Otherwise let $r$ be the resultant of $F$ and $G$ with respect to $E$. It is not zero, because $F$ and $G$ are coprime in $\Q(\la)[E]$ by Gauss's lemma. It is a determinant of size at most $2m$, whose entries are polynomials in $\la$ of degree at most $m$. The coefficients of $a$ and $b$, as polynomials in $E$ of degree less than $m$, are minors of this determinant up to signs. This proves \eqref{eq:resultant}. In the same way there is $r'\in\Q[E]\setminus\{0\}$ with $\deg r'\le2m^2$, $r'=a'F+b'G$ and $\deg a',\deg b'\le3m^2$.
+
+\emph{Step 3: a power of $\la$ in $\cI$.} Since $r,r'\in\cI$, the algebra $\cB=\Q[E,\la]/\cI$ has finite dimension. For $\mu\in\C\setminus\{0\}$ the polynomials in $\cI$ and $\la-\mu$ have no common zero, so $\la-\mu$ is invertible in $\cB\otimes\C$. Hence multiplication by $\la$ on $\cB$ has no eigenvalue except possibly $0$. It is nilpotent, and its minimal polynomial $\la^{k_1}$ divides $r(\la)$. (If $\cB=0$, then $k_1=0$.) So $k_1\le2m^2$ and
+\begin{equation}\label{eq:powerla}
+\la^{k_1}=\sum_ib_i\wt P_i\qquad\text{with }b_i\in\Q[E,\la] .
+\end{equation}
+
+\emph{Step 4: bounded degrees.} We show that one can take $\deg b_i\le8m^2$ in \eqref{eq:powerla}. We divide by $r(\la)$ and then by $r'(E)$ and write $b_i=b_i^0+r\beta_i+r'\beta_i'$ with $\deg_\la b_i^0<\deg r$ and $\deg_Eb_i^0<\deg r'$; if $r$ or $r'$ is a constant, then $b_i^0=0$. So $\deg b_i^0\le4m^2$, and $S:=\la^{k_1}-\sum_ib_i^0\wt P_i$ has degree at most $4m^2+m$ and lies in the ideal generated by $r$ and $r'$. We divide $S$ by $r(\la)$ and the remainder by $r'(E)$, so $S=r\beta+r'\beta'+S_2$ with $\deg_\la S_2<\deg r$ and $\deg_ES_2<\deg r'$; again $S_2=0$ if $r$ or $r'$ is a constant. Since $r$ and $r'$ are polynomials in one variable, these divisions do not increase the total degree, so $\deg(r\beta),\deg(r'\beta')\le4m^2+m$. The monomials $E^i\la^j$ with $i<\deg r'$ and $j<\deg r$ are linearly independent modulo the ideal generated by $r$ and $r'$, because the quotient of $\Q[E,\la]$ by this ideal is $\Q[E]/(r')\otimes\Q[\la]/(r)$. So $S_2=0$ in all cases. We insert $r=aF+bG$, $r'=a'F+b'G$, $F=\wt P_1$ and $G=\sum_{i\ge2}r_i\wt P_i$. This gives $S=\sum_ib_i^1\wt P_i$ with $\deg b_i^1\le4m^2+m+3m^2\le8m^2$, and $b_i^0+b_i^1$ are the desired coefficients.
+
+\emph{Step 5: Cramer's rule.} Let $\cL$ be the space of polynomials in $\Q[E,\la]$ of degree at most $9m^2$ with the basis of monomials, and let $n_0\le Cm^4$ be its dimension. By Step 4, $\la^{k_1}$ is a linear combination of the finitely many elements $E^i\la^j\wt P_l$, $i+j\le8m^2$, of $\cL$. Their coordinates are integers of absolute value at most $\varkappa$. We choose a maximal linearly independent subset $q_1,\dots,q_\rho$ of these elements, so $\rho\le n_0$ and $\la^{k_1}=\sum_ix_iq_i$ with $x_i\in\Q$. We choose $\rho$ coordinates for which the $\rho\times\rho$ determinant of $q_1,\dots,q_\rho$ is not zero. It is an integer, so its absolute value is at least $1$, and Cramer's rule gives $|x_i|\le\rho!\,\varkappa^\rho\le n_0!\,\varkappa^{n_0}$. For $0<|\la|\le1$ it follows that
+\[
+|\la|^{k_1}\le n_0\cdot n_0!\,\varkappa^{n_0}\max(1,|E|)^{8m^2}\max_l|\wt P_l(E,\la)| .
+\]
+Since $\wt P_l=\la^{-k_0}P_l$, $k_0+k_1\le m+2m^2\le3m^2$ and $\log(n_0\cdot n_0!\,\varkappa^{n_0})\le Cm^4\log(2m\varkappa)$, the lemma follows.
+\end{proof}
+
+\subsection{Near coincidences}\label{subsec:near}
+Now we pass from equal products to products that are close to each other.
+
+\begin{proposition}[no concentration]\label{prop:noconc}
+There is an absolute $m_0$ such that for all $E\in\R$, all $0<\la\le1$, all integers $m\ge\max\bigl(m_0,\log\La,(\log(2+|E|))^{1/2}\bigr)$ and all real $2\times2$ matrices $B$
+\[
+\Prob\bigl(\norm{W_m-B}\le e^{-m^{11/2}}\bigr)\le e^{-c_0m},\qquad c_0=\tfrac1{194400} .
+\]
+\end{proposition}
+
+\begin{proof}
+We have
+\begin{equation}\label{eq:crude}
+\la\ge e^{-m},\qquad2+|E|\le e^{m^2},\qquad\norm{A_v^{\pm1}}\le e^{m^2},\qquad\norm{W_m}\le e^{m^3} .
+\end{equation}
+For $\omega\in\{1,-1\}^m$ let $W_\omega=A_{\omega_1}\cdots A_{\omega_m}$. Let $r=e^{-m^{11/2}}$ and $\cS=\{\omega:\norm{W_\omega-B}\le r\}$. We may assume that $\cS$ is not empty.
+
+The entries of $W_\omega$ are polynomials in $\Z[E,\la]$ of degree at most $m$. For a matrix of polynomials consider the largest row sum, where each entry is replaced by the sum of the absolute values of its coefficients. This norm is submultiplicative, and it is $3$ for the letters. So the absolute values of the coefficients of one entry of $W_\omega$ add up to at most $3^m$. For $\omega,\omega'\in\cS$ the four entries of $W_\omega-W_{\omega'}$ are polynomials of degree at most $m$ with coefficients bounded by $\varkappa=2\cdot3^m$, and at the given real point $(E,\la)$ their absolute values are at most $2r$. Suppose that all these polynomials, for all pairs $\omega,\omega'\in\cS$, have no common zero $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$. Then Lemma~\ref{lem:nullst} and \eqref{eq:crude} give
+\[
+2e^{-m^{11/2}}\ge\exp\bigl(-3m^3-8m^4-Cm^4\log(4m3^m)\bigr)\ge\exp(-Cm^5),
+\]
+which is false for $m\ge m_0$. So there is a point $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$ at which the products $W_\omega^*$, $\omega\in\cS$, all coincide. By Proposition~\ref{prop:exact} $\Prob(\cS)\le e^{-c_0m}$.
+\end{proof}
+
+The passage from close products at the given parameters to equal products at one algebraic point is due to Hokanson \cite[section ``Product entropy at polynomial depth'']{H1}, for general finitely supported measures. There the algebraic point is found by a minimisation argument, and products at this point are distinguished with the help of heights and of Breuillard's height gap theorem. Here both steps are elementary, because there are only two variables and because of \eqref{eq:unip}, and the constants do not depend on $E$ and $\la$.
+
+\section{Contraction, large deviations and a longer range of scales}\label{sec:contraction}
+
+From now on $\la$ is small and $|E|\le2+\la$. For a function $f$ on $\PP$ let
+\[
+\norm f_\Lip=\sup|f|+\sup_{x\ne y}\frac{|f(x)-f(y)|}{|x-y|},\qquad\cA f(x)=\tfrac12\bigl(f(A_+x)+f(A_-x)\bigr) .
+\]
+Then $\cA^nf(x)=\Ex f(W_nx)$.
+
+\begin{lemma}\label{lem:contraction}
+Let $\alpha=\la^3$. For small $\la$, all integers $n\ge0$ and all $x,y\in\PP$ the following holds.
+
+\textup{(a)} $\Ex|W_ne_x|^{-2\alpha}\le Ce^{-\la^6n}$.
+
+\textup{(b)} $\Ex\,d(W_nx,W_ny)^\alpha\le Ce^{-\la^6n}d(x,y)^\alpha$, and the same with $\sg W_n\sg^{-1}$ in place of $W_n$, where $\sg$ is from Proposition~\ref{prop:coord}.
+
+\textup{(c)} There is only one stationary measure $\nu$, and $|\Ex f(W_nx)-\nu(f)|\le C\norm f_\Lip e^{-\la^6n}$.
+
+\textup{(d)} If $n\ge1$ and $s\ge\La^7$, then
+\[
+\Prob\bigl(\bigl|\log|W_ne_x|-nL\bigr|\ge s\bigr)\le2\exp(-\la^{13}s^2/n),\qquad\Prob\bigl(\bigl|\log\norm{W_n}-nL\bigr|\ge s\bigr)\le4\exp(-\la^{13}s^2/n) .
+\]
+\end{lemma}
+
+\begin{proof}
+(a) Let $n_0=\lceil\La^3\rceil$, $r_0=\exp(-\La^{1/100})$, $c_1=\frac1{41500}$ and $W=W_{n_0}$. By Proposition~\ref{prop:coord}(b) $\Ex\norm W^{-1}\le e^{-2c_1\La}$ for small $\la$, so $\Prob(\norm W\le e^{c_1\La})\le e^{-c_1\La}$. One of the two directions $y\in\{0,\frac\pi2\}$ satisfies $d(y,y_W)\ge2^{-1/2}$, and then $d(W^{-1}y,x_W)\le2\norm W^{-2}$ by \eqref{eq:contr} and \eqref{eq:directions} for $W^{-1}$. So if $\norm W>e^{c_1\La}$ and $d(x,x_W)\le r_0$, then $d(x,W^{-1}y)\le2r_0$ and $|x-W^{-1}y|\le4r_0$ for one of these two $y$. By Proposition~\ref{prop:base} for the inverse letters the probability of this is at most $2\cdot\La^{131}\cdot8r_0$. Hence, outside an event of probability $p_0\le16\La^{131}r_0+e^{-c_1\La}$, \eqref{eq:contr} gives $|We_x|\ge r_0e^{c_1\La}\ge e^{c_1\La/2}$. On the exceptional event $|We_x|\ge\norm W^{-1}\ge3^{-n_0}$. Since $2\alpha n_0\le3$, we get for small $\la$
+\[
+\Ex|W_{n_0}e_x|^{-2\alpha}\le e^{-\alpha c_1\La}+p_0\,3^{2\alpha n_0}\le1-\tfrac12c_1\la^2+27p_0\le1-\tfrac14c_1\la^2 .
+\]
+The number $\sup_x\Ex|W_ne_x|^{-2\alpha}=\sup_x\Ex|\wh W_ne_x|^{-2\alpha}$ is submultiplicative in $n$. Indeed, with $h=A_{v_{n+m}}\cdots A_{v_{n+1}}$ and $x'=\wh W_nx$ we have $|\wh W_{n+m}e_x|=|he_{x'}|\,|\wh W_ne_x|$. For $n\le n_0$ it is at most $27$. So (a) holds with the rate $\frac14c_1\la^2/n_0\ge\la^6$.
+
+(b) By \eqref{eq:proj} $d(W_nx,W_ny)^\alpha=d(x,y)^\alpha|W_ne_x|^{-\alpha}|W_ne_y|^{-\alpha}$, so the first statement follows from (a) and the Cauchy--Schwarz inequality. For the second one we use that $\sg$ and $\sg^{-1}$ change distances at most by the factor $\norm\sg^2$, and that $\norm\sg^{4\alpha}\le(2\La^{1/3})^{4\la^3}\le2$ for small $\la$.
+
+(c) Let $\nu$ be a stationary measure. For $p,q\in\PP$ we have $|f(p)-f(q)|\le\norm f_\Lip\min(2,|p-q|)\le2\norm f_\Lip d(p,q)^\alpha$. So by (b)
+\[
+|\Ex f(W_nx)-\nu(f)|\le\int\Ex|f(W_nx)-f(W_ny)|\,d\nu(y)\le C\norm f_\Lip e^{-\la^6n} .
+\]
+Hence $\nu(f)=\lim_n\Ex f(W_nx)$ is determined by $f$.
+
+(d) Let $\phi(v,x)=\log|A_ve_x|$, $\bar\phi=\frac12(\phi(1,\cdot)+\phi(-1,\cdot))$, $x_0=x$ and $x_k=A_{v_k}x_{k-1}$. Then $\log|\wh W_ne_x|=\sum_{k=1}^n\phi(v_k,x_{k-1})$, $|\phi|\le2$ and $\norm{\bar\phi}_\Lip\le C$. By (c) the series $\psi=\sum_{k\ge0}(\cA^k\bar\phi-\nu(\bar\phi))$ converges uniformly, $\norm\psi_\infty\le C\La^6$, and $\psi-\cA\psi=\bar\phi-\nu(\bar\phi)$. So
+\[
+\log|\wh W_ne_x|-n\nu(\bar\phi)=\sum_{k=1}^n\bigl(\phi(v_k,x_{k-1})-\bar\phi(x_{k-1})+\psi(x_k)-\cA\psi(x_{k-1})\bigr)+\psi(x_0)-\psi(x_n) .
+\]
+The sum is a martingale with increments of absolute value at most $C\La^6$. For $s\ge\frac12\La^7$ and small $\la$ the inequality of Azuma and Hoeffding gives
+\begin{equation}\label{eq:azuma}
+\Prob\bigl(\bigl|\log|W_ne_x|-n\nu(\bar\phi)\bigr|\ge s\bigr)\le2\exp(-2\la^{13}s^2/n) .
+\end{equation}
+Moreover $|W_ne_0|\le\norm{W_n}\le\sqrt2\max(|W_ne_0|,|W_ne_{\pi/2}|)$. So, if $\log\norm{W_n}$ differs from $n\nu(\bar\phi)$ by at least $s\ge\La^7$, then $\log|W_ne_y|$ differs from it by at least $s-1\ge\frac12\La^7$ for $y=0$ or $y=\frac\pi2$. Since $2(s-1)^2\ge s^2$, the second bound in (d) follows from \eqref{eq:azuma} with $\nu(\bar\phi)$ in place of $L$. In particular $\frac1n\log\norm{W_n}$, which is bounded, converges to $\nu(\bar\phi)$ in probability. So $L=\nu(\bar\phi)$.
+\end{proof}
+
+Proposition~\ref{prop:base} holds for arcs that are longer than $\exp(-\La^{1/100})$. We need this for much shorter arcs, whose length is still bounded from below in terms of $\la$ only. The following proposition gives such a statement for every exponent.
+
+\begin{proposition}[longer range of scales]\label{prop:longbase}
+Let $C_3\ge1$. If $\la$ is small, depending on $C_3$, and $|E|\le2+\la$, then $\nu(I)\le\La^{C_3+275}|I|$ for all arcs $I$ with $|I|\ge\exp(-\La^{C_3})$.
+\end{proposition}
+
+\begin{proof}
+We work on the circle $\Ss$ with $\wt A_\pm=\sg A_\pm\sg^{-1}$, $\wt W_n=\sg W_n\sg^{-1}$ and $\wt\nu=\sg_*\nu$. Let $q=\lceil\La^{1/3}\rceil$. By Proposition~\ref{prop:coord}(a) $\norm{\wt W_q}\le(1+C_0\la^{1/3})^q\le C$. For a function $h$ on $\Ss$ let
+\[
+\cL h(\theta)=\Ex\,h\bigl(\vphi_{\wt W_q^{-1}}(\theta)\bigr)\,\vphi_{\wt W_q^{-1}}'(\theta) .
+\]
+If $h\ge0$ is a probability density with respect to $\frac{d\theta}{2\pi}$, then $\cL h$ is the density of its image after $q$ steps of the walk.
+
+\emph{Step 1: a smooth function that is almost invariant.} Let $n_2=\lfloor\exp(\frac12\La^{1/100})\rfloor$, $m=\lfloor\frac{n_2}2\rfloor+1$, and let
+\[
+\cJ(t)=a\Bigl(\frac{\sin(mt/2)}{\sin(t/2)}\Bigr)^4,\qquad\int_{-\pi}^\pi\cJ(t)\,\frac{dt}{2\pi}=1,
+\]
+be the Jackson kernel. It is a trigonometric polynomial of degree $2(m-1)\le n_2$. For $|t|\le\frac\pi m$ the quotient of the sines is at least $\frac{2m}\pi$, so $a\le Cm^{-3}$, and
+\[
+\int_{-\pi}^\pi\cJ(t)|t|^{1/2}dt\le Cm^{-3}\Bigl(\int_{|t|\le1/m}m^4|t|^{1/2}dt+\int_{|t|>1/m}|t|^{-4+\frac12}dt\Bigr)\le Cm^{-1/2}\le Cn_2^{-1/2} .
+\]
+Let $g_0=1$ and $g_{k+1}(\theta)=\int\cJ(t)\,\cL g_k(\theta-t)\frac{dt}{2\pi}$. Then $g_k\ge0$ and $\int g_k\frac{d\theta}{2\pi}=1$. The Fourier coefficient $\hat g_{k+1}(n)$ is at most $1$ in absolute value, and it vanishes for $|n|>n_2$. For $\La^{130}\le|n|\le n_2$ it is at most
+\[
+\bigl|\wh{\cL g_k}(n)\bigr|=\Bigl|\int g_k(\theta)\,\Ex\,\ch_{-n}\bigl(\vphi_{\wt W_q}(\theta)\bigr)\frac{d\theta}{2\pi}\Bigr|\le n^{-2}
+\]
+in absolute value, by Proposition~\ref{prop:decay}. Hence $\norm{g_k}_\infty\le C\La^{130}$ and $\sum_n|n|^{1/2}|\hat g_k(n)|\le C\La^{195}$. The last bound gives $|g_k(\theta)-g_k(\theta')|\le C\La^{195}|\theta-\theta'|^{1/2}$. Since $\norm{\wt W_q}\le C$, the function $\cL g_k$ satisfies the same H\"older bound with another $C$. Therefore
+\[
+|g_{k+1}-\cL g_k|\le\eps_2:=C\La^{195}n_2^{-1/2} .
+\]
+Let $\delta=\la^{C_3+7}$ and $\bar g=\sum_{k\ge0}(1-\delta)^kg_k$. Then $1\le\bar g\le C\La^{130}/\delta=C\La^{C_3+137}$ and
+\begin{equation}\label{eq:almostinv}
+\cL\bar g\le\sum_{k\ge0}(1-\delta)^k(g_{k+1}+\eps_2)\le\frac{\bar g}{1-\delta}+\frac{\eps_2}\delta\le(1+2\delta)\bar g ;
+\end{equation}
+here we used $\bar g\ge1$, $(1-\delta)^{-1}\le1+\delta+2\delta^2$, and that $2\delta+\eps_2\delta^{-2}\le1$ for small $\la$.
+
+\emph{Step 2: a supermartingale.} Let $\Upsilon_k(\theta)=\bar g\bigl(\vphi_{\wt W_{kq}^{-1}}(\theta)\bigr)\vphi_{\wt W_{kq}^{-1}}'(\theta)$. We have $\wt W_{(k+1)q}=\wt W_{kq}V$, where $V$ has the law of $\wt W_q$ and is independent of $v_1,\dots,v_{kq}$. So $\vphi_{\wt W_{(k+1)q}^{-1}}=\vphi_{V^{-1}}\circ\vphi_{\wt W_{kq}^{-1}}$, and by the chain rule and \eqref{eq:almostinv}
+\[
+\Ex(\Upsilon_{k+1}(\theta)\mid v_1,\dots,v_{kq})=(\cL\bar g)\bigl(\vphi_{\wt W_{kq}^{-1}}(\theta)\bigr)\vphi_{\wt W_{kq}^{-1}}'(\theta)\le(1+2\delta)\Upsilon_k(\theta) .
+\]
+Thus $(1+2\delta)^{-k}\Upsilon_k(\theta)$ is a supermartingale. Since $\bar g\ge1$, we get for every stopping time $T$ with values in $\{0,1,\dots\}\cup\{\infty\}$ for the $\sigma$-algebras generated by $v_1,\dots,v_{kq}$, $k\ge0$, and for every $K_0\in\N$
+\begin{equation}\label{eq:supermart}
+\Ex\,\vphi_{\wt W_{q(T\wedge K_0)}^{-1}}'(\theta)\le\Ex\Upsilon_{T\wedge K_0}(\theta)\le(1+2\delta)^{K_0}\bar g(\theta)\le(1+2\delta)^{K_0}C\La^{C_3+137} .
+\end{equation}
+The derivative $\vphi_g'$ has period $\pi$, and it is also the derivative of the action of $g$ on $\PP$.
+
+\emph{Step 3: stopping.} Let $I\subset\PP$ be an arc with $\exp(-\La^{C_3})\le|I|\le\frac12$, and let $2I$ be the concentric arc of length $2|I|$. Let $T$ be the first $k\ge0$ with $\wt\nu(\wt W_{kq}^{-1}(2I))\ge\frac12$, with $T=\infty$ if there is none, and let $K_0=\lceil\La^{C_3+7}\rceil$. Both depend on $I$ only, and not on the point $\theta$ in \eqref{eq:supermart}. By \eqref{eq:stat} for the walk $\wt W_n$
+\[
+\wt\nu(I)=\Ex\,\wt\nu\bigl(\wt W_{q(T\wedge K_0)}^{-1}I\bigr)\le\Prob(T\le K_0)+\Ex\bigl[\wt\nu(\wt W_{qK_0}^{-1}I);\,T>K_0\bigr] .
+\]
+On $\{T>K_0\}$ we have $1\le2\bigl(1-\wt\nu(\wt W_{qK_0}^{-1}(2I))\bigr)$. Let $X,X'$ be independent with law $\wt\nu$, and independent of the walk. If $p\in I$ and $p'\notin2I$, then $|p-p'|\ge\frac12|I|$ and $d(p,p')\ge|I|/\pi$. So the last expectation is at most
+\[
+2\Prob\bigl(\wt W_{qK_0}X\in I,\ \wt W_{qK_0}X'\notin2I\bigr)\le2\Prob\bigl(d(\wt W_{qK_0}X,\wt W_{qK_0}X')\ge|I|/\pi\bigr)\le C|I|^{-1}e^{-\la^6qK_0}\le|I|
+\]
+by Lemma~\ref{lem:contraction}(b), because $\la^6qK_0\ge\La^{C_3+1}$ and $|I|^{-2}\le\exp(2\La^{C_3})$. On $\{T\le K_0\}$ Corollary~\ref{cor:mass} gives $|\wt W_{qT}^{-1}(2I)|\ge\la^{132}$. Hence by \eqref{eq:supermart}
+\[
+\la^{132}\,\Prob(T\le K_0)\le\int_{2I}\Ex\,\vphi_{\wt W_{q(T\wedge K_0)}^{-1}}'(\theta)\,d\theta\le C\La^{C_3+137}|I| ,
+\]
+because $\delta K_0\le2$. So $\wt\nu(I)\le C\La^{C_3+269}|I|+|I|$. This also holds for $|I|>\frac12$. Finally $\nu(I)=\wt\nu(\sg I)$ and $|\sg I|\le4\La^{2/3}|I|$. If $|\sg I|<\exp(-\La^{C_3})$, we replace $\sg I$ by a larger arc of this length, which is at most $|I|$. So $\nu(I)\le C\La^{C_3+269+\frac23}|I|\le\La^{C_3+275}|I|$ for small $\la$.
+\end{proof}
+
+\section{Reduction to one estimate for frequency bands}\label{sec:bands}
+
+\subsection{The band estimate}\label{subsec:bands}
+Let $C_3\ge1$ be an absolute constant; it is chosen in Section~\ref{sec:descent}, where $C_3=2000$. We put
+\begin{equation}\label{eq:NMM}
+N_1=\lfloor\La^{C_3}\rfloor,\qquad M_0=\La^{C_3+275},\qquad M=\La^{C_3+400} .
+\end{equation}
+For $0<r\le1$ let $f_r(x)=\nu(B(x,r))/(2r)$, so $\int_{\PP}f_r\,dx=1$. By Proposition~\ref{prop:longbase}
+\begin{equation}\label{eq:frM0}
+f_r\le M_0\qquad(e^{-N_1}\le r\le1) .
+\end{equation}
+
+The characters of $\PP=\R/\pi\Z$ are $e^{2ikx}$, $k\in\Z$. We fix an even function $\Psi\in C_c^\infty((-2,2))$ with $0\le\Psi\le1$ and $\Psi=1$ on $[-1,1]$. For $R\ge1$ let $S_R$ be the Fourier multiplier with $S_Re^{2ikx}=\Psi(k/R)e^{2ikx}$. It is the convolution with a kernel whose absolute value is at most $CR(1+R|x|)^{-2}$. So $S_R\eta$ is a smooth function for every finite measure $\eta$ on $\PP$. For integers $N\ge0$ let
+\[
+\Delta_N=S_{e^{N+1}}-S_{e^N} .
+\]
+The norm $\norm{\Delta_N\eta}_1$ is taken in $L^1(\PP,dx)$.
+
+For $R\ge0$ we denote by $\PB(R)$ (\emph{pair bound}) the statement
+\[
+(\nu\times\nu)\{(y,y'):|y-y'|\le r\}\le M^2r\qquad\text{for all }r\in[e^{-R},1] .
+\]
+$\PB(N_1)$ is true, because by \eqref{eq:frM0} the left side is at most $2rM_0\le M^2r$ for $r\in[e^{-N_1},1]$. $\PB(R)$ implies
+\begin{equation}\label{eq:PBball}
+\nu(B(x,r))\le2Mr^{1/2}\qquad(x\in\PP,\ e^{-R}\le r\le1),
+\end{equation}
+because $\nu(B(x,r))^2\le(\nu\times\nu)\{|y-y'|\le2r\}$; for $r>\frac12$ there is nothing to prove.
+
+\begin{proposition}[band estimate]\label{prop:band}
+There are absolute constants $C_3\ge1$ and $c_5\in(0,1)$ such that for all small $\la$, all $|E|\le2+\la$ and all integers $N\ge N_1$: if $\PB(N^{1/2})$ holds, then $\norm{\Delta_N\nu}_1\le\exp(-N^{c_5})$.
+\end{proposition}
+
+This is the core of the proof. It is proved in Sections~\ref{sec:oscillation}--\ref{sec:descent}. Here we show that it implies Theorem~\ref{thm:density}.
+
+\subsection{A reverse H\"older inequality at a finite scale}\label{subsec:revholder}
+Let $a_+=\max(a,0)$ for $a\in\R$. Recall that $f_r(x)=\nu(B(x,r))/(2r)$.
+
+\begin{proposition}\label{prop:revholder}
+There is an absolute $C$ such that the following holds for small $\la$, $|E|\le2+\la$ and all $q\ge2$. Let $0<r\le1$, $K\ge M_0$ and $\delta>0$ be such that $\int_{\PP}(f_{r'}-K)_+dx\le\delta$ for all $r'\in[r^3,1]$, and let $\eps_3=\sup_z\nu(B(z,r^2))$. If $(C\La^{133}K)^q(\delta+\eps_3)\le1$, then $\norm{f_r}_{L^q}^q\le(C\La^{133}KM_0)^{q-1}$.
+\end{proposition}
+
+\begin{proof}
+Let $a=160\La^{133}K$, $t\ge12M_0$, $\cE_t=\{f_r>at\}$ and $m(s)=\int_{\{f_r>s\}}f_r\,dx\le1$.
+
+\emph{Step 1: covering.} Let $x\in\cE_t$. Then $1\ge\nu(B(x,r))>2rat$, so $ar<1$. Let $\rho(x)$ be the largest $\rho\in[r,1]$ with $\nu(B(x,\rho))\ge2\rho t$. The set of these $\rho$ contains $r$, and it is closed, because the balls are closed and hence $\rho\mapsto\nu(B(x,\rho))$ is upper semicontinuous. So $\rho(x)$ exists. If $r\le\rho\le ar$, then $\nu(B(x,\rho))\ge\nu(B(x,r))>2rat\ge2\rho t$. Hence $\rho(x)\ge ar$. For $\rho>\rho(x)$ we have $\nu(B(x,\rho))\le2\rho t$, trivially if $\rho>1$. Since $f_\rho\le M_0<t$ for $e^{-N_1}\le\rho\le1$, we have $\rho(x)<e^{-N_1}$. By Vitali's covering lemma there are $x_i\in\cE_t$, finitely many because $\rho(x)\ge r$, such that with $\rho_i=\rho(x_i)$ the balls $B(x_i,\rho_i)$ are disjoint and $\cE_t\subset\bigcup_iB(x_i,5\rho_i)$. Since $\rho_i\ge r$,
+\[
+\int_{B(x_i,\rho_i)}f_r\,dx=\int\frac{|B(x_i,\rho_i)\cap B(y,r)|}{2r}\,d\nu(y)\ge\tfrac12\nu(B(x_i,\rho_i))\ge\rho_it .
+\]
+The part of the integral on the left where $f_r\le\frac t4$ is at most $\frac12\rho_it$. Summing over $i$ we get $t\sum_i\rho_i\le2m(\frac t4)$.
+
+We claim that
+\begin{equation}\label{eq:claimcover}
+\int_{B(x_i,5\rho_i)\cap\cE_t}f_r\,dx\le\eps\rho_it,\qquad\eps:=32000\,\La^{133}(\delta+\eps_3) .
+\end{equation}
+Then $m(at)\le\eps t\sum_i\rho_i\le2\eps m(\frac t4)$, that is, $m(4as)\le2\eps m(s)$ for all $s\ge s_0:=3M_0$. So $m((4a)^ks_0)\le(2\eps)^k$ and
+\[
+\int f_r^q\,dx\le s_0^{q-1}+\sum_{k\ge0}\bigl((4a)^{k+1}s_0\bigr)^{q-1}m\bigl((4a)^ks_0\bigr)\le3(4as_0)^{q-1},
+\]
+if $2\eps(4a)^{q-1}\le\frac12$. The last condition holds if $(C\La^{133}K)^q(\delta+\eps_3)\le1$ with $C=128000$, and $3(4as_0)^{q-1}\le(12as_0)^{q-1}\le(C\La^{133}KM_0)^{q-1}$. So it remains to prove \eqref{eq:claimcover}.
+
+\emph{Step 2: stopping.} We fix $i$ and write $\rho=\rho_i$, $I=B(x_i,5\rho)$ and $2I=B(x_i,10\rho)$. Then $\nu(2I)\le20\rho t$. By \eqref{eq:frM0} $\nu(2I)\le20M_0e^{-N_1}<\frac14$ for small $\la$. Let $T$ be the first $n\ge1$ with $\nu(W_n^{-1}(2I))\ge\frac14$, and $T=\infty$ if there is none. If $T<\infty$, then $\nu(W_T^{-1}(2I))\le\frac12$ by \eqref{eq:stat}. Also by \eqref{eq:stat}, for the stopping times $T\wedge n$, $\frac14\Prob(T<\infty)\le\nu(2I)$. So
+\begin{equation}\label{eq:PT}
+\Prob(T<\infty)\le80\rho t .
+\end{equation}
+For every Borel set $J\subset B(x_i,8\rho)$ we have
+\begin{equation}\label{eq:nomassloss}
+\nu(J)=\Ex\bigl[\nu(W_T^{-1}J);\,T<\infty\bigr] .
+\end{equation}
+Indeed, by \eqref{eq:stat} $\nu(J)-\Ex[\nu(W_T^{-1}J);T\le n]=\Ex[\nu(W_n^{-1}J);T>n]$, and on $\{T>n\}$ we have $1\le\frac43(1-\nu(W_n^{-1}(2I)))$. Let $X,X'$ be independent with law $\nu$, and independent of the walk. Then the right side is at most $\frac43\Prob(W_nX\in J,\,W_nX'\notin2I)\le\frac43\Prob(|W_nX-W_nX'|\ge2\rho)$, and this tends to $0$ by Lemma~\ref{lem:contraction}(b).
+
+\emph{Step 3: distortion.} Let $T<\infty$ and $g=W_T^{-1}$. The arc $g(\PP\setminus2I)$ has $\nu$-measure at least $\frac12$, so its length is at least $\la^{132}$ by Corollary~\ref{cor:mass}. For $x\in B(x_i,8\rho)$ and $y\notin2I$ \eqref{eq:proj} gives $g'(x)g'(y)=d(gx,gy)^2d(x,y)^{-2}\le d(x,y)^{-2}$. Hence
+\[
+\la^{132}\le\int_{\PP\setminus2I}g'(y)\,dy\le g'(x)^{-1}\int_{|x-y|\ge2\rho}\frac{\pi^2}{4|x-y|^2}\,dy\le\frac{2.5}{\rho\,g'(x)},
+\]
+and therefore, for small $\la$,
+\begin{equation}\label{eq:gprime}
+g'(x)\le\La^{133}/\rho\qquad(x\in B(x_i,8\rho)) .
+\end{equation}
+Next we show that $|(\log g')'|\le2\La^{133}/\rho$ on $B(x_i,7\rho)$. By \eqref{eq:logder} the left side at $x$ is at most $2\norm g/|ge_x|$, and it is $0$ if $\norm g=1$. If $\norm g>1$ and $x_g\in B(x_i,8\rho)$, then $\norm g^2=g'(x_g)\le\La^{133}/\rho$ by \eqref{eq:gprime}, and $|ge_x|\ge\norm g^{-1}$. If $\norm g>1$ and $x_g\notin B(x_i,8\rho)$, then $|ge_x|\ge\norm g\,d(x,x_g)\ge\frac2\pi\rho\norm g$. In both cases the bound follows. So on every arc in $B(x_i,7\rho)$ of length at most $\rho/(4\La^{133})$ the function $g'$ is constant up to a factor $2$.
+
+We divide $I$ into at most $100\La^{133}$ arcs $I_k$ of length at most $\rho/(8\La^{133})$. Let $I_k^+$ be the $r$-neighbourhood of $I_k$ and $\gamma_k=\sup_{I_k^+}g'\le\La^{133}/\rho$. Since $r\le\rho/a\le\rho/(160\La^{133})$, we have $I_k^+\subset B(x_i,7\rho)$ and $|I_k^+|\le\rho/(4\La^{133})$. So $g'\ge\frac12\gamma_k$ on $I_k^+$, and $gB(x,r)\subset B(gx,\gamma_kr)$ for $x\in I_k$.
+
+\emph{Step 4: two cases.} If $\gamma_k\ge r^2$, then $r_k:=\gamma_kr$ lies in $[r^3,1]$, because $\gamma_kr\le\La^{133}/a\le1$. For $x\in I_k$ we get
+\[
+\frac{\nu(gB(x,r))}{2r}\le\gamma_kf_{r_k}(gx)\le\frac{\La^{133}K}\rho+\gamma_k\bigl(f_{r_k}(gx)-K\bigr)_+,
+\]
+and
+\[
+\int_{I_k}\gamma_k\bigl(f_{r_k}(gx)-K\bigr)_+dx\le2\int_{I_k}\bigl(f_{r_k}(gx)-K\bigr)_+g'(x)\,dx\le2\int_{\PP}(f_{r_k}-K)_+dz\le2\delta .
+\]
+If $\gamma_k<r^2$, then $gI_k^+$ is an arc of length at most $r^2$, and
+\[
+\int_{I_k}\frac{\nu(gB(x,r))}{2r}\,dx=\int\frac{|\{x\in I_k:g^{-1}y\in B(x,r)\}|}{2r}\,d\nu(y)\le\nu(gI_k^+)\le\eps_3 .
+\]
+By \eqref{eq:nomassloss} $f_r(x)=\Ex[\nu(W_T^{-1}B(x,r))/(2r);T<\infty]$ for $x\in I$. So the two cases and \eqref{eq:PT} give a function $h\ge0$ with
+\[
+f_r\le80\La^{133}Kt+h\ \text{ on }I,\qquad\int_Ih\,dx\le80\rho t\cdot100\La^{133}(2\delta+\eps_3)\le16000\,\La^{133}(\delta+\eps_3)\rho t .
+\]
+On $I\cap\cE_t$ we have $f_r>at=2\cdot80\La^{133}Kt$, so $f_r\le2h$ there. This proves \eqref{eq:claimcover}.
+\end{proof}
+
+\subsection{The induction on scales}\label{subsec:induction}
+Now we use the band estimate and Proposition~\ref{prop:revholder} alternately.
+
+\begin{proposition}\label{prop:induction}
+Proposition~\ref{prop:band} implies the following. For all small $\la$ and all $|E|\le2+\la$ the pair bound $\PB(R)$ holds for all $R\ge0$, $\norm{\Delta_N\nu}_1\le\exp(-N^{c_5})$ holds for all integers $N\ge N_1$, and $\nu$ has a density $f$ with respect to $dx$ with $\norm f_{L^2}\le M$ and $\norm f_{L^4}\le M^2$.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: from bands to $f_{r'}$.} We show that there is an absolute constant $C_4\ge1$ such that for $0<r'\le1$
+\begin{equation}\label{eq:frbands}
+\int_{\PP}(f_{r'}-C_4M_0)_+dx\le\pi\sum\norm{\Delta_N\nu}_1,
+\end{equation}
+where the sum is over the integers $N$ with $N_1\le N<\log\frac1{r'}$. For $r'\ge e^{-N_1}$ this follows from \eqref{eq:frM0}. Let $r'<e^{-N_1}$ and $n=\lfloor1/r'\rfloor$, and let
+\[
+\Phi_n(x)=\frac1n\Bigl(\frac{\sin nx}{\sin x}\Bigr)^2=\sum_{|k|<n}\Bigl(1-\frac{|k|}n\Bigr)e^{2ikx}
+\]
+be the Fej\'er kernel of $\PP$. It is nonnegative and $\int_{\PP}\Phi_n\,dx=\pi$. If $|x|\le r'$, then $n|x|\le1$ and $\Phi_n(x)\ge n(\sin1)^2\ge0.7n$. Since $2r'\cdot0.7n\ge1$, we get $f_{r'}\le\Phi_n*\nu$. Let $N''=\lceil\log n\rceil$. Then $N''\ge N_1$, because $n>e^{N_1}-1$ and hence $\log n>N_1-1$. The multiplier $S_{e^{N''}}$ is the identity on the frequencies of $\Phi_n$. So
+\[
+\Phi_n*\nu=\Phi_n*S_{e^{N_1}}\nu+\sum_{N_1\le N<N''}\Phi_n*\Delta_N\nu .
+\]
+By the bound for the kernel of $S_R$ and by Proposition~\ref{prop:longbase} for arcs of length $e^{-N_1}$ we have $\norm{S_{e^{N_1}}\nu}_\infty\le CM_0$. Hence $\norm{\Phi_n*S_{e^{N_1}}\nu}_\infty\le C_4M_0$ and $\norm{\Phi_n*\Delta_N\nu}_1\le\pi\norm{\Delta_N\nu}_1$. If $N<N''$, then $N<\log n\le\log\frac1{r'}$. This proves \eqref{eq:frbands}.
+
+\emph{Step 2: induction.} Suppose that $\PB(R)$ holds for some integer $R\ge N_1$. Let $r=e^{-R'}$ with $R\le R'\le\frac14R^2$. For $r'\in[r^3,1]$ the integers $N$ in \eqref{eq:frbands} are smaller than $3R'\le R^2$. So $\PB(N^{1/2})$ holds for them, and Proposition~\ref{prop:band} gives $\norm{\Delta_N\nu}_1\le\exp(-N^{c_5})$. Hence the assumptions of Proposition~\ref{prop:revholder} hold with $K=C_4M_0$, $q=2$ and
+\begin{equation}\label{eq:deltaeps}
+\delta=\pi\sum_{N\ge N_1}\exp(-N^{c_5})\le\exp(-\tfrac12N_1^{c_5}),\qquad
+\eps_3\le\sup_z\nu(B(z,e^{-R}))\le2Me^{-N_1/2} ;
+\end{equation}
+the second bound follows from \eqref{eq:PBball}. The condition $(C\La^{133}C_4M_0)^2(\delta+\eps_3)\le1$ is satisfied for small $\la$, because $N_1=\lfloor\La^{C_3}\rfloor$ and $M_0,M$ are powers of $\La$. We obtain $\norm{f_r}_{L^2}^2\le C\La^{133}M_0^2=C\La^{2C_3+683}$. On the other hand,
+\[
+\int f_r^2\,dx=\frac1{4r^2}\iint|B(y,r)\cap B(y',r)|\,d\nu(y)\,d\nu(y')\ge\frac1{4r}(\nu\times\nu)\{|y-y'|\le r\} .
+\]
+So $(\nu\times\nu)\{|y-y'|\le r\}\le4r\norm{f_r}_{L^2}^2\le M^2r$, because $M^2=\La^{2C_3+800}$. This is $\PB(\frac14R^2)$, and it contains $\PB(R+1)$. Since $\PB(N_1)$ is true, $\PB(R)$ holds for all $R$, and by Proposition~\ref{prop:band} $\norm{\Delta_N\nu}_1\le\exp(-N^{c_5})$ for all $N\ge N_1$.
+
+\emph{Step 3: the limit.} Now \eqref{eq:deltaeps} holds with $R=N_1$, and by \eqref{eq:frbands} we can apply Proposition~\ref{prop:revholder} for every $r\le e^{-N_1}$, with $K=C_4M_0$ and with $q=2$ and $q=4$. For small $\la$ this gives $\norm{f_r}_{L^2}\le M$ and $\norm{f_r}_{L^4}\le(C\La^{133}M_0^2)^{3/4}\le M^2$. As $r\to0$, the measures $f_r\,dx$ converge weakly to $\nu$. So $\nu=f\,dx$ with the same bounds.
+\end{proof}
+
+\emph{The constant $M$ does not change in the induction.} This is the reason why Proposition~\ref{prop:revholder} is needed: the band estimate is used only for the small error $\delta$, and the size of $\norm{f_r}_{L^2}$ comes from $K$ and $M_0$, that is, from Proposition~\ref{prop:longbase}.
+
+\emph{Other exponents.} We need only $q=2$ and $q=4$. But Step~3 works for every fixed $q\ge2$, if $\la$ is small in terms of $q$, and gives $\norm f_{L^q}\le(C\La^{133}M_0^2)^{1-1/q}\le M^2$.
+
+The proof of Proposition~\ref{prop:revholder} is a version at a finite scale of the argument in \cite[section ``Absolute continuity and higher integrability'']{H1}, where a density in $L^{1+\tau}$ is obtained for an absolutely continuous stationary measure. The covering argument in Step~1 is that of \cite[Lemma~2.1]{KK1}.
+
+\section{Twisted averages and oscillation}\label{sec:oscillation}
+
+In this section and the next two, $\la$ is small, depending on $C_3$, and $|E|\le2+\la$. The constants $C,c$ do not depend on $C_3$. The pair bound $\PB(R)$ and \eqref{eq:PBball} are invariant under isometries of $\PP$. So they also hold for $\nu^*$ and $\nu^t$ as soon as they hold for $\nu$.
+
+\subsection{The twisted operator}\label{subsec:twisted}
+For $\zeta\in\R$ let $\cT_\zeta F(x)=\Ex\bigl[|A_{v_1}e_x|^{i\zeta}F(A_{v_1}x)\bigr]$. Then
+\begin{equation}\label{eq:twist}
+\cT_\zeta^nF(x)=\Ex\bigl[|\wh W_ne_x|^{i\zeta}F(\wh W_nx)\bigr] .
+\end{equation}
+As in Lemma~\ref{lem:contraction} let $\alpha=\la^3$. Let $[F]_\alpha=\sup_{x\ne y}|F(x)-F(y)|/d(x,y)^\alpha$, and for $|\zeta|\ge1$ let
+\[
+\norm F_\zeta=\norm F_\infty+(\La^7|\zeta|^\alpha)^{-1}[F]_\alpha .
+\]
+
+\begin{lemma}\label{lem:LY}
+For $|\zeta|\ge1$ and $m\ge0$ we have $\norm{\cT_\zeta^mF}_\infty\le\norm F_\infty$ and
+\[
+[\cT_\zeta^mF]_\alpha\le C\La^6|\zeta|^\alpha\norm F_\infty+Ce^{-\la^6m}[F]_\alpha .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $x_j=\wh W_jx$ and $y_j=\wh W_jy$ with the same letters. The functions $x\mapsto\log|A_\pm e_x|$ have Lipschitz constant at most $\norm{A_\pm}\norm{A_\pm^{-1}}\le9$, so $|\log|\wh W_me_x|-\log|\wh W_me_y||\le C\sum_{j<m}d(x_j,y_j)$. We have $|e^{i\zeta s}-1|\le2|\zeta s|^\alpha$ for real $s$, and $(\sum_js_j)^\alpha\le\sum_js_j^\alpha$ for $s_j\ge0$. So by Lemma~\ref{lem:contraction}(b) the expected difference of the factors $|\wh W_me_x|^{i\zeta}$ and $|\wh W_me_y|^{i\zeta}$ is at most $C|\zeta|^\alpha\sum_je^{-\la^6j}d(x,y)^\alpha\le C\La^6|\zeta|^\alpha d(x,y)^\alpha$. The expected difference of $F(x_m)$ and $F(y_m)$ is at most $[F]_\alpha\Ex d(x_m,y_m)^\alpha\le Ce^{-\la^6m}[F]_\alpha d(x,y)^\alpha$.
+\end{proof}
+
+\begin{proposition}\label{prop:twist}
+Let $\la$ be small, $|\zeta|\ge M^{20}$, and suppose that $\PB(2\log|\zeta|)$ holds. Then for all $n\ge0$ and all Lipschitz functions $F$
+\[
+\norm{\cT_\zeta^nF}_\infty\le|\zeta|e^{-\la^8n}\norm F_\Lip .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $Z=|\zeta|$ and $m_1=\lceil\La^7\log Z\rceil$, and let $\norm F_\zeta\le1$.
+
+\emph{Step 1: the contracted direction.} Let $g=\wh W_{m_1}$ and $\cG=\{\norm g\ge Z^{10\La^3}\}$. By Lemma~\ref{lem:contraction}(a)
+\[
+\Prob(\cG^c)\le(Z^{10\La^3})^{2\alpha}\,\Ex\norm g^{-2\alpha}\le CZ^{20}e^{-\la^6m_1}\le CZ^{20-\La}\le Z^{-1} .
+\]
+Let $X$ be independent of $g$ with law $\nu^*$. Since $g^{-1}$ is a product of $m_1$ independent inverse letters, $g^{-1}X$ has the law $\nu^*$. By \eqref{eq:PBball} for $\nu^*$ and the radius $\frac\pi2\cdot\frac1{32M^2}\ge Z^{-2}$ we have $\Prob\bigl(d(X,y_g)<\frac1{32M^2}\,\big|\,g\bigr)\le\frac12$. If $d(X,y_g)\ge\frac1{32M^2}$ and $g\in\cG$, then \eqref{eq:contr} and \eqref{eq:directions} for $g^{-1}$ give
+\[
+d(g^{-1}X,x_g)\le32M^2\norm g^{-2}\le\tfrac14Z^{-2},\qquad|g^{-1}X-x_g|\le\tfrac12Z^{-2} .
+\]
+Consequently, for $x\in\PP$ and $Z^{-2}\le\rho\le1$
+\begin{equation}\label{eq:repeller}
+\Prob(g\in\cG,\ |x_g-x|\le\rho)\le2\nu^*(B(x,2\rho))\le8M\rho^{1/2} .
+\end{equation}
+Let $\mu$ be the law of $x_g$ restricted to $\cG$, that is, $\mu(J)=\Prob(g\in\cG,x_g\in J)$. Let $t=Z^{-2}$, and let $u_t$ be the uniform probability density on $[-t,t]$. If we take two independent copies of $(g,X)$, we get in the same way
+\[
+(\mu\times\mu)\{|x-y|\le2t\}\le4(\nu^*\times\nu^*)\{|x-y|\le4t\}\le16M^2t .
+\]
+Hence
+\begin{equation}\label{eq:muL2}
+\norm{\mu*u_t}_{L^2}^2\le\frac1{2t}(\mu\times\mu)\{|x-y|\le2t\}\le8M^2 .
+\end{equation}
+
+\emph{Step 2: a convolution.} Let $\kappa(x)=|\sin x|^{i\zeta}$ for $x\in\PP\setminus\{0\}$ and $\kappa(0)=0$. Let $\sigma$ be the complex measure $\sigma=\Ex\bigl[\one_\cG(g)\norm g^{i\zeta}F(y_g)\delta_{x_g}\bigr]$ on $\PP$, where $\delta_p$ is the unit mass at $p$. Then $|\sigma|\le\mu$, because $\norm F_\infty\le1$. Let $g\in\cG$ and $d(x,x_g)\ge Z^{-1/2}$. By \eqref{eq:svd}
+\[
+|ge_x|^2=\norm g^2\sin^2(x-x_g)(1+\eps'),\qquad0\le\eps'\le Z\norm g^{-4},
+\]
+so $\bigl||ge_x|^{i\zeta}-\norm g^{i\zeta}\kappa(x-x_g)\bigr|\le Z\eps'\le Z^2\norm g^{-4}\le Z^{-1}$. Also $d(gx,y_g)\le\norm g^{-2}Z^{1/2}$ by \eqref{eq:contr}, and $\norm g^{-2\alpha}\le Z^{-20}$. Since $[F]_\alpha\le\La^7Z^\alpha$, we get $|F(gx)-F(y_g)|\le\La^7Z^\alpha Z^{-20}Z^{\alpha/2}\le Z^{-1}$. The event $\cG^c$ and the event that $d(x,x_g)<Z^{-1/2}$ are estimated by $Z^{-1}$ and by \eqref{eq:repeller} with $\rho=2Z^{-1/2}$. Altogether
+\begin{equation}\label{eq:convol}
+|\cT_\zeta^{m_1}F(x)-\kappa*\sigma(x)|\le CMZ^{-1/4}\qquad(x\in\PP),
+\end{equation}
+where $\kappa*\sigma(x)=\int\kappa(x-p)\,d\sigma(p)$. Let $\sigma_t=\sigma*u_t$. For $|b|\le t$ we also have
+\begin{equation}\label{eq:convshift}
+|\kappa*\sigma(x)-\kappa*\sigma_t(x+b)|\le CMZ^{-1/4} .
+\end{equation}
+Indeed, by \eqref{eq:repeller} the points $p$ with $|p-x|\le2Z^{-1/2}$ contribute at most $CMZ^{-1/4}$. For the other points $p$ the arguments of $\kappa$ differ by at most $2t$, and $|\kappa'|\le CZ\cdot Z^{1/2}$ between them. This costs at most $CZ^{3/2}t=CZ^{-1/2}$.
+
+\emph{Step 3: the mean with respect to $\nu$.} We average \eqref{eq:convshift} over $b$ with the density $u_t$ and over $x$ with respect to $\nu$. For $h\ge0$ we have $\iint h(x+b)u_t(b)\,db\,d\nu(x)=\int hf_t\,dx$ with $f_t$ as in Section~\ref{subsec:bands}. So \eqref{eq:convol} and \eqref{eq:convshift} give
+\[
+\int|\cT_\zeta^{m_1}F|\,d\nu\le CMZ^{-1/4}+\norm{\kappa*\sigma_t}_{L^2}\norm{f_t}_{L^2} .
+\]
+As in \eqref{eq:muL2}, $\norm{f_t}_{L^2}^2\le\frac1{2t}(\nu\times\nu)\{|y-y'|\le2t\}\le M^2$. By Plancherel's theorem $\norm{\kappa*\sigma_t}_{L^2}\le\sup_{k\in\Z}\bigl|\int_0^\pi\kappa(x)e^{-2ikx}dx\bigr|\,\norm{\sigma_t}_{L^2}$. The second derivative of the phase $\zeta\log\sin x-2kx$ on $(0,\pi)$ is $-\zeta/\sin^2x$. It has constant sign and modulus at least $Z$, so by van der Corput's lemma the supremum is at most $CZ^{-1/2}$. Since $|\sigma_t|\le\mu*u_t$, \eqref{eq:muL2} shows that the product of the two norms is at most $CM^2Z^{-1/2}$. Because of $Z\ge M^{20}$ we obtain
+\[
+\int|\cT_\zeta^{m_1}F|\,d\nu\le CMZ^{-1/4} .
+\]
+
+\emph{Step 4: iteration.} Let $h=|\cT_\zeta^{m_1}F|$. By Lemma~\ref{lem:LY} $[h]_\alpha\le C\La^7Z^\alpha$. By the stationarity of $\nu$ and Lemma~\ref{lem:contraction}(b)
+\[
+|\cT_\zeta^{2m_1}F(x)|\le\Ex h(\wh W_{m_1}x)\le\int h\,d\nu+C[h]_\alpha e^{-\la^6m_1}\le CMZ^{-1/4},
+\]
+because $e^{-\la^6m_1}\le Z^{-\La}$. By Lemma~\ref{lem:LY} for another $m_1$ steps, $\norm{\cT_\zeta^{3m_1}F}_\zeta\le CMZ^{-1/4}\le Z^{-1/8}$. This was proved for all $F$ with $\norm F_\zeta\le1$, so $\norm{\cT_\zeta^{3m_1k}F}_\zeta\le Z^{-k/8}\norm F_\zeta$ for all $k\in\N$ and all $F$. Since $m_1\le2\La^7\log Z$, it follows that $\norm{\cT_\zeta^nF}_\infty\le Z^{1/8}\exp(-\la^7n/48)\norm F_\zeta$ for all $n\ge0$. Finally $\norm F_\zeta\le3\norm F_\Lip$, as in the proof of Lemma~\ref{lem:contraction}(c).
+\end{proof}
+
+The scheme of this proof is that of \cite[Section~7]{H2}, where a bound of this type is proved at energies at which the stationary measure has dimension larger than $\frac12$. There it replaces a theorem of J.~Li \cite[Theorem~4.19]{Li22}. For us it is important that $M$ enters only through the condition $|\zeta|\ge M^{20}$, and that the rate $\la^8$ does not depend on $C_3$.
+
+\subsection{Small values of \texorpdfstring{$p_w$}{p\_w}}\label{subsec:sublevel}
+The next lemma bounds the set where $|p_w|$ is small. It covers the case in which $p_w$ has a double zero or no zero.
+
+\begin{lemma}\label{lem:sublevel}
+Let $w\in\slt$ and let $p_w$ be the function \eqref{eq:pw}. Then $\sup|p_w|=\norm w$. If $\norm w=1$ and $0<\tau\le1$, then the set $\{y\in\PP:|p_w(y)|\le\tau\}$ is contained in two arcs of length at most $2\pi\tau^{1/2}$.
+\end{lemma}
+
+\begin{proof}
+For $w=\bigl(\begin{smallmatrix}a&b\\c&-a\end{smallmatrix}\bigr)$ we have $p_w(y)=\frac{c-b}2+\frac{c+b}2\cos2y-a\sin2y=\alpha_0+\beta_0\cos(2y-\psi)$ with $\alpha_0=\frac{c-b}2$, $\beta_0=(a^2+\frac14(b+c)^2)^{1/2}$ and some $\psi$. So $\sup|p_w|=|\alpha_0|+\beta_0$. On the other hand $w$ is the sum of $\alpha_0\sJ$, whose norm is $|\alpha_0|$, and of a symmetric matrix with trace $0$, whose norm is $\beta_0$. Hence $\norm w\le\sup|p_w|\le\norm w$ by \eqref{eq:pwbound}.
+
+Let $\norm w=1$. For $\tau>\frac14$ there is nothing to prove, because $2\pi\tau^{1/2}>\pi$. Let $\tau\le\frac14$. If $\beta_0\le\frac14$, then $|p_w|\ge\frac34-\frac14>\tau$ everywhere. If $\beta_0>\frac14$, then $|p_w(y)|\le\tau$ implies $|\cos\phi-a_0|\le4\tau$ with $\phi=2y-\psi$ and $a_0=-\alpha_0/\beta_0$. In $[0,\pi]$ the set of these $\phi$ is empty or an interval $[\phi_1,\phi_2]$. With $\ell=\phi_2-\phi_1$ we have
+\[
+8\tau\ge\cos\phi_1-\cos\phi_2=2\sin\frac{\phi_1+\phi_2}2\,\sin\frac\ell2\ge2\sin^2\frac\ell2,
+\]
+so $\ell\le\pi\sin\frac\ell2\le2\pi\tau^{1/2}$. The same holds in $[-\pi,0]$.
+\end{proof}
+
+\subsection{The oscillation lemma}\label{subsec:oscillation}
+For $x\in\PP$ let
+\[
+\Theta_n=\Theta_n(x)=\log|\wh W_ne_x|-nL .
+\]
+
+\begin{lemma}\label{lem:oscillation}
+Let $\la$ be small, $D\ge\La^{26}$ and $n=\lceil\La^{10}D\rceil$, and suppose that $\PB(80D)$ holds. Then for all $x\in\PP$, all $w\in\slt$ with $\norm w=1$ and all $Q\in\R$ with $e^D\le|Q|\le e^{12D}$
+\[
+\Bigl|\Ex\exp\bigl(iQe^{2\Theta_n}p_w(\wh W_nx)\bigr)\Bigr|\le\exp(-\la^{25}D) .
+\]
+\end{lemma}
+
+\begin{proof}
+Since $M$ is a power of $\La$, we have $M^{100}\le e^{D/100}$ for small $\la$.
+
+\emph{Cut-offs.} With $\Psi$ from Section~\ref{subsec:bands} let $\chi_1(T)=\Psi(20T/D)$, $\chi_2(y)=1-\Psi(e^{D/8}p_w(y))$ and
+\[
+F(T,y)=\chi_1(T)\chi_2(y)\exp\bigl(iQe^{2T}p_w(y)\bigr)\qquad(T\in\R,\ y\in\PP) .
+\]
+On the support of $F$ we have $|T|\le\frac D{10}$ and $|p_w(y)|\ge e^{-D/8}$. By Lemma~\ref{lem:contraction}(d) with $s=\frac D{20}$, and since $n\le2\La^{10}D$, we get $\Prob(|\Theta_n|>\frac D{20})\le2\exp(-\la^{24}D)$. We apply Lemma~\ref{lem:contraction}(c) to the function $\Psi(\frac12e^{D/8}p_w)$, which is $1$ where $|p_w|\le2e^{-D/8}$. By Lemma~\ref{lem:sublevel} its support lies in two arcs of length at most $4\pi e^{-D/16}$. So \eqref{eq:PBball} gives
+\[
+\Prob\bigl(|p_w(\wh W_nx)|\le2e^{-D/8}\bigr)\le CMe^{-D/32}+Ce^{D/8}e^{-\la^6n}\le e^{-D/40} .
+\]
+Hence the expectation in the lemma differs from $\Ex F(\Theta_n,\wh W_nx)$ by at most $2\exp(-\la^{24}D)+e^{-D/40}$.
+
+\emph{Fourier inversion in $T$.} Let $\wh F(\zeta,y)=\frac1{2\pi}\int F(T,y)e^{-i\zeta T}dT$. By \eqref{eq:twist}
+\begin{equation}\label{eq:inversion}
+\Ex F(\Theta_n,\wh W_nx)=\int_\R e^{-i\zeta nL}\,\cT_\zeta^n[\wh F(\zeta,\cdot)](x)\,d\zeta .
+\end{equation}
+We consider three ranges of $\zeta$.
+
+\emph{The range $|\zeta|\le M^{20}$.} Let $\Phi(T)=Qe^{2T}p_w(y)-\zeta T$. On the support of $F$ we have $|2Qe^{2T}p_w(y)|\ge2e^{D-\frac D5-\frac D8}\ge2e^{D/2}$, and $|\zeta|\le e^{D/2}$. So $|\Phi'|\ge\frac12|2Qe^{2T}p_w(y)|\ge e^{D/2}$ and $|\Phi''|\le4|\Phi'|$. One integration by parts gives $|\wh F(\zeta,y)|\le CDe^{-D/2}$. This range contributes at most $CDM^{20}e^{-D/2}\le e^{-D/4}$.
+
+\emph{The range $M^{20}<|\zeta|\le e^{40D}$.} On the support of $F$ each derivative with respect to $T$ or $y$ costs a factor of at most $C|Q|e^{D/5}+Ce^{D/8}\le Ce^{13D}$. So three integrations by parts in $T$ give $\norm{\wh F(\zeta,\cdot)}_\Lip\le CD|\zeta|^{-3}e^{60D}$. Since $2\log|\zeta|\le80D$, Proposition~\ref{prop:twist} applies. As $\la^8n\ge\La^2D$, the contribution of this range is at most
+\[
+\int_{|\zeta|\ge1}|\zeta|e^{-\la^8n}\,CD|\zeta|^{-3}e^{60D}\,d\zeta\le CDe^{60D-\La^2D}\le e^{-D} .
+\]
+
+\emph{The range $|\zeta|>e^{40D}$.} Here $|\wh F(\zeta,y)|\le CD|\zeta|^{-3}e^{39D}$. So this range contributes at most $CDe^{39D-80D}\le e^{-D}$.
+
+Altogether the expectation in the lemma is at most $2\exp(-\la^{24}D)+e^{-D/40}+e^{-D/4}+2e^{-D}\le\exp(-\la^{25}D)$, because $\la^{24}D\ge\La^2$.
+\end{proof}
+
+\section{A smoothing lemma for one frequency band}\label{sec:smoothing}
+
+The next lemma turns a small amount of randomness of a matrix $G\exp(w)$ into decay of one frequency band. The randomness is measured by the concentration $\beta$ of $w$ in balls that are smaller than the range of $w$ by the factor $e^{-D-2}$.
+
+\begin{lemma}[smoothing]\label{lem:smoothing}
+Let $\la$ be small, $D\ge\La^{26}$, $j\ge2\La^{10}D$, $N\in\N$, $\beta\in[0,1]$, $G\in\SL_2(\R)$ with $u(G)>0$, and let $\omega$ be a probability measure on $\slt$ such that
+\begin{equation}\label{eq:smoothhyp}
+\begin{gathered}
+\norm w\le e^{-j}\ \text{ for $\omega$-almost all }w,\qquad\sup_{w'\in\slt}\omega\bigl\{w:\norm{w-w'}\le e^{-j-D-2}\bigr\}\le\beta,\\
+j+4D\le N-u(G)\le j+6D .
+\end{gathered}
+\end{equation}
+Suppose that $\PB(j)$ holds. Then
+\[
+\Bnorm{\Delta_N\int(G\exp(w))_*\nu\,d\omega(w)}_1\le CM\bigl(\beta^{1/2}+\exp(-\la^{26}D)\bigr) .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Set-up.} Let $n=\lceil\La^{10}D\rceil$ and $a=2nL$. By Proposition~\ref{prop:coord}(c) we have $10D\le a\le\La^{10}D$ for small $\la$, so $j-a\ge\La^{10}D$. Let $B=W_n$, let $X$ have the law $\nu$ and $w$ the law $\omega$, and let $B$, $X$, $w$ be independent. By stationarity $BX$ has the law $\nu$, so the measure in the lemma is the law of $x=G\exp(w)BX$. We divide $\PP$ into arcs $I_q$ of equal length $r_1$ with centres $x_q$, where
+\begin{equation}\label{eq:r1}
+\tfrac12e^{-(j+7D-a)/2}\le r_1\le e^{-(j+7D-a)/2} .
+\end{equation}
+We fix $q$. Let $z=Bx_q$, $\Theta=\log|Be_{x_q}|-nL$, and let $\cG_q$ be the event
+\[
+|\Theta|\le\tfrac D{100},\qquad\log\norm B\le nL+\tfrac D{100},\qquad d(z,x_G)\ge e^{-D/100} .
+\]
+Lemma~\ref{lem:contraction}(d) with $s=\frac D{100}$ bounds the probability that one of the first two conditions fails by $6\exp(-\la^{24}D)$. For the third one we use Lemma~\ref{lem:contraction}(c) for the function $\Psi(e^{D/100}d(\cdot,x_G))$ and \eqref{eq:PBball}. We get
+\[
+\Prob(\cG_q^c)\le6\exp(-\la^{24}D)+CMe^{-D/200}+Ce^{D/100}e^{-\la^6n}\le\exp(-\la^{25}D) .
+\]
+
+\emph{Linearisation on $\cG_q$.} Let $X=x_q+b$ with $|b|\le\frac12r_1$. We have $B'(x_q)=|Be_{x_q}|^{-2}=e^{-a-2\Theta}$. By \eqref{eq:contr}
+\[
+d(x_q,x_B)\ge\frac{|Be_{x_q}|}{\norm B}-\norm B^{-2}\ge e^{-D/50}-e^{-a+D/50}\ge\tfrac12e^{-D/50} .
+\]
+So for $X\in I_q$ we have $d(X,x_B)\ge\frac14e^{-D/50}$ and, by \eqref{eq:logder} and \eqref{eq:contr}, $|(\log B')'(X)|\le2/d(X,x_B)\le8e^{D/50}$. Hence $BX=z+B'(x_q)b+O(e^{-a+D/25}r_1^2)$. Moreover $\exp(w)y=y+p_w(y)+O(\norm w^2)$ and $|p_w'|\le2\norm w$. It follows that $\exp(w)BX=z+h$ with
+\[
+h=B'(x_q)b+p_w(z)+O\bigl(e^{-a+D/25}r_1^2+e^{-2j}+e^{-j-a+D/50}r_1\bigr),\qquad|h|\le C\bigl(e^{-a+D/50}r_1+e^{-j}\bigr) .
+\]
+For $|y-z|\le|h|$ we have $d(y,x_G)\ge\frac12e^{-D/100}$ and hence $|(\log G')'(y)|\le4e^{D/100}$. Also $e^{-u(G)}\le G'(z)\le e^{-u(G)+D/50}$. With $U:=G'(z)B'(x_q)$ we obtain
+\begin{equation}\label{eq:linear}
+x=G(z)+U\Bigl(b+\frac{p_w(z)}{B'(x_q)}\Bigr)+\mathrm{Err},\qquad|\mathrm{Err}|\le Ce^{-u(G)+D/10}\bigl(e^{-a}r_1^2+e^{-2j}+e^{-j-a}r_1\bigr) .
+\end{equation}
+By \eqref{eq:r1}, $j\ge7D$ and $a\ge7D$, each of the three terms in the last bracket is at most $e^{-j-7D}$. So by \eqref{eq:smoothhyp} $|\mathrm{Err}|\le Ce^{-u(G)-j-6.9D}\le Ce^{-N-0.9D}$.
+
+The convolution kernel of $\Delta_N$ has $L^1$-norm at most $C$, and its derivative has $L^1$-norm at most $Ce^N$. So, if for each $q$ we omit the event $\cG_q^c$, which depends only on $B$, and if we drop $\mathrm{Err}$, then the $L^1$-norm in the lemma changes by at most $C\exp(-\la^{25}D)+Ce^{-0.9D}$.
+
+\emph{Passage to the line.} For $B\in\cG_q$ let $\eta_{B,q}$ be the measure on $\R$ that is the image of $\nu|_{I_q}\times\omega$ under $(x_q+b,w)\mapsto G(z)+U(b+p_w(z)/B'(x_q))$; its mass is $\nu(I_q)$. Here $G(z)$ also denotes a fixed representative in $\R$. We have $|p_w(z)|/B'(x_q)\le e^{-j+a+D/50}\le r_1$, because $j-a\ge\La^{10}D$. So $\eta_{B,q}$ is carried by an interval of length $3Ur_1$ with centre $G(z)$. By Poisson's formula $\Delta_N$ of the image of $\eta_{B,q}$ in $\PP=\R/\pi\Z$ is the periodisation of $K_N*\eta_{B,q}$, where
+\[
+K_N(x)=\frac1\pi\int_\R\varphi(e^{-N}\xi)e^{2i\xi x}d\xi,\qquad\varphi(\xi)=\Psi(\xi/e)-\Psi(\xi),\qquad|K_N(x)|\le\frac{Ce^N}{(1+e^N|x|)^3} .
+\]
+On $\cG_q$ we get from \eqref{eq:smoothhyp}
+\begin{equation}\label{eq:UeN}
+\log(Ue^N)=N+\log G'(z)-a-2\Theta\in[j-a+3.98D,\ j-a+6.04D] .
+\end{equation}
+In particular $e^NUr_1\ge e^D$. So outside the interval $J$ of length $10Ur_1$ with centre $G(z)$ the $L^1$-norm of $K_N*\eta_{B,q}$ is at most $Ce^{-2D}\nu(I_q)$. In $J$ we use the Cauchy--Schwarz inequality and Plancherel's formula. We have
+\[
+\int e^{-2i\xi x}d\eta_{B,q}(x)=e^{-2i\xi G(z)}\,\hat\nu_q(U\xi)\,\Omega_{B,q}(U\xi),
+\]
+where
+\[
+\hat\nu_q(\kappa)=\int_{I_q}e^{-2i\kappa(X-x_q)}d\nu(X),\qquad\Omega_{B,q}(\kappa)=\int\exp\Bigl(-2i\kappa\frac{p_w(z)}{B'(x_q)}\Bigr)d\omega(w) .
+\]
+Since $|\varphi|\le1$ and $\varphi$ is supported in $1\le|\xi|\le2e$, the substitution $\kappa=U\xi$ and \eqref{eq:UeN} give
+\[
+\norm{K_N*\eta_{B,q}}_{L^1(J)}^2\le10Ur_1\cdot\frac1{\pi U}\int_{\cI}|\hat\nu_q(\kappa)|^2|\Omega_{B,q}(\kappa)|^2d\kappa
+\]
+with the set $\cI=\{\kappa\in\R:e^{j-a+3.98D}\le|\kappa|\le e^{j-a+6.04D+2}\}$, which does not depend on $B$ and $q$. We sum over $q$ and take the mean over $B$. We use the Cauchy--Schwarz inequality for the sum and the mean, $\sum_qr_1=\pi$, and we drop the restriction to $\cG_q$ in the last step:
+\begin{equation}\label{eq:sumq}
+\Ex_B\sum_q\one_{\cG_q}\norm{K_N*\eta_{B,q}}_{L^1(J)}\le C\Bigl(\sum_q\int_{\cI}|\hat\nu_q(\kappa)|^2\,\Ex_B|\Omega_{B,q}(\kappa)|^2\,d\kappa\Bigr)^{1/2} .
+\end{equation}
+
+\emph{The gain.} Since $1/B'(x_q)=e^{a+2\Theta}$ and $p_w-p_{w'}=p_{w-w'}$, we have
+\[
+\Ex_B|\Omega_{B,q}(\kappa)|^2=\iint\Ex_B\exp\bigl(-2i\kappa e^a\norm{w-w'}\,e^{2\Theta}p_{w_0}(Bx_q)\bigr)\,d\omega(w)\,d\omega(w'),\qquad w_0=\frac{w-w'}{\norm{w-w'}} .
+\]
+The pairs with $\norm{w-w'}\le e^{-j-D-2}$ contribute at most $\beta$. For the other pairs and $\kappa\in\cI$ the number $Q=-2\kappa e^a\norm{w-w'}$ satisfies
+\[
+e^D\le2e^{2.98D-2}\le|Q|\le4e^{6.04D+2}\le e^{12D} .
+\]
+So Lemma~\ref{lem:oscillation} applies, because $B=W_n$ has the law of $\wh W_n$, and because $\PB(80D)$ follows from $\PB(j)$. We get $\Ex_B|\Omega_{B,q}(\kappa)|^2\le\beta+\exp(-\la^{25}D)$ for all $\kappa\in\cI$ and all $q$.
+
+\emph{The loss.} Let $R_0=e^{j-a+6.04D+2}$. Then
+\begin{align*}
+\sum_q\int_{\cI}|\hat\nu_q|^2d\kappa&\le e\sum_q\int_\R e^{-\kappa^2/R_0^2}|\hat\nu_q(\kappa)|^2d\kappa\le CR_0\iint e^{-R_0^2|X-X'|^2}d\nu(X)\,d\nu(X')\\
+&\le CR_0\sum_{k\ge0}e^{-k^2}(\nu\times\nu)\Bigl\{|X-X'|\le\frac{k+1}{R_0}\Bigr\}\le CM^2
+\end{align*}
+by $\PB(j)$, because $R_0\le e^j$. So the right side of \eqref{eq:sumq} is at most $CM(\beta+\exp(-\la^{25}D))^{1/2}$. Altogether the $L^1$-norm in the lemma is at most
+\[
+C\exp(-\la^{25}D)+Ce^{-0.9D}+Ce^{-2D}+CM\bigl(\beta^{1/2}+\exp(-\tfrac12\la^{25}D)\bigr)\le CM\bigl(\beta^{1/2}+\exp(-\la^{26}D)\bigr) .\qedhere
+\]
+\end{proof}
+
+The scheme of this proof is that of \cite[section ``Cancellation in one frequency band'']{H1}. The difference is that the arcs $I_q$ have a length that depends on $j$. Then the linearisation has a small error, the measures $\nu|_{I_q}$ still see the relevant frequencies, and the sum of their energies is controlled by the pair bound alone. So only the factor $M$ is lost.
+
+\section{The entropy descent: proof of Proposition \ref{prop:band}}\label{sec:descent}
+
+We take $C_3=2000$ and $c_5=\frac1{33}$. So $N_1=\lfloor\La^{2000}\rfloor$, $M_0=\La^{2275}$ and $M=\La^{2400}$. Let $N\ge N_1$ be an integer, and suppose that $\PB(N^{1/2})$ holds.
+
+\subsection{Parameters}\label{subsec:parameters}
+Let $c_0$ be the constant of Proposition~\ref{prop:noconc} and
+\[
+l_0=\lfloor N^{1/16}\rfloor,\qquad b=l_0^{1/2},\qquad l_{\max}=N^2,\qquad t_0=2l_0^6 .
+\]
+For $i\ge0$ let
+\begin{equation}\label{eq:scales}
+D_i=\la^{11}t_i,\qquad j_i=t_i-5D_i,\qquad t_{i+1}=t_i-\tfrac14D_i,
+\end{equation}
+and let $i_*$ be the first $i$ with $t_i\le c_0l_0/100$. For small $\la$ and $0\le i\le i_*$ we have
+\begin{equation}\label{eq:params}
+b\ge\La^{61},\quad e^{b/1000}\ge M^{10}N^{10},\quad i_*\le\La^{12}\log N\le\la b,\quad D_i\ge\la^{12}l_0\ge\La^{49}b,\quad t_0\le N^{1/2} .
+\end{equation}
+Indeed, $N\ge\frac12\La^{2000}$ and $b\ge\frac12N^{1/32}$, so $b\ge\La^{61}$. Hence $M\le b^{40}$ and $N\le(2b)^{32}$, and the second inequality follows. If $i<i_*$, then $t_i>c_0l_0/100$, and $t_i=(1-\frac14\la^{11})^it_0$. This gives $i_*\le1+4\La^{11}\log(200l_0^5/c_0)\le\La^{12}\log N$, and $\La^{12}\log N\le\la b$ because $b\ge\La^{61}$. Finally $t_i\ge c_0l_0/200$ for $i\le i_*$, and $l_0=b^2$.
+
+\subsection{Balls and nets in the group}\label{subsec:nets}
+For $j\in\R$ let
+\[
+\cV_j=\{h\in\SL_2(\R):\norm{h-1}\le e^{-j}\} .
+\]
+We collect some elementary facts. We have $\cV_j^{-1}=\cV_j$, because $h^{-1}-1$ is the adjugate matrix of $h-1$. For $j\ge1$ we have $\cV_{j+1}\cV_{j+1}\subset\cV_j$. For all $h$ we have $h\cV_jh^{-1}\subset\cV_{j-u(h)}$, because $\norm h\norm{h^{-1}}=e^{u(h)}$. If $h\in\cV_1$, then $|u(gh)-u(g)|\le2\log(1+e^{-1})<1$. For $j\ge1$ the Haar measure of $\cV_j$ lies between $ce^{-3j}$ and $Ce^{-3j}$. For $k\ge0$ the Haar measure of $\{g:u(g)\le k\}$ is at most $Ce^k$, because the Haar measure is a constant times $\sinh(u)\,du$ in the coordinate $u$ of the Cartan decomposition.
+
+Let $\cS\subset\SL_2(\R)$ be bounded and $j\ge3$. A \emph{$j$-net} of $\cS$ is a maximal family $(g_k)$ of elements of $\cS$ such that the sets $g_k\cV_{j+3}$ are disjoint. It is finite, and
+\begin{equation}\label{eq:net}
+\cS\subset\bigcup_kg_k\cV_{j+2},\qquad\text{every }g\in\SL_2(\R)\text{ lies in at most $C$ of the sets }g_k\cV_{j-1} .
+\end{equation}
+The first statement follows from the maximality. For the second one, if $g\in g_k\cV_{j-1}$, then $g_k\cV_{j+3}\subset g\cV_{j-1}\cV_{j+3}\subset g\cV_{j-2}$, and we compare Haar measures. All numbers $j$ to which we apply this are larger than $3$, because $j_i\ge\frac12t_i\ge c_0l_0/400$.
+
+\subsection{Stopping times, information and surplus}\label{subsec:stopping}
+Let $\Pi$ be the product $A_{v'_1}A_{v'_2}\cdots$ of independent letters, stopped at the first time when its depth is at least $N-t_0$. This time is finite almost surely by Proposition~\ref{prop:coord}(b). One letter changes the depth at most by $2\log3<3$, so
+\begin{equation}\label{eq:depthPi}
+N-t_0\le u(\Pi)\le N-t_0+3 .
+\end{equation}
+Let $W_l=A_{v_1}\cdots A_{v_l}$ with letters that are independent of $\Pi$. \emph{From now on $\Pi$ is fixed, and $\Prob$, $\Ex$ are conditional on $\Pi$.} All estimates will be uniform in $\Pi$. Let
+\[
+\tau_0=l_0,\qquad\tau_i=\min\{l\ge l_0:u(\Pi W_l)\ge N-t_i\}\quad(i\ge1) .
+\]
+Let $\eta_i$ be the law of $W_{\tau_i}$ on the event $\{\tau_i\le l_{\max}\}$, that is, $\eta_i(\cS)=\Prob(\tau_i\le l_{\max},W_{\tau_i}\in\cS)$. This is a finite sum of point masses. For $g\in\SL_2(\R)$ let
+\[
+\sI^{(i)}_j(g)=-\log\eta_i(g\cV_j)
+\]
+be the \emph{information} at the scale $e^{-j}$.
+
+By Proposition~\ref{prop:coord}(a) $u(W_{l_0})\le2\log(4\La^{2/3})+2C_0\la^{1/3}l_0\le c_0l_0/100$. Since $N-t_1=N-t_0+\frac14D_0$ and $D_0=2\la^{11}l_0^6$ is much larger than $l_0$, we have $u(\Pi W_{l_0})<N-t_1$. So $\tau_0<\tau_1\le\tau_2\le\cdots$. For $i\ge1$ the depth of $\Pi W_l$ exceeds $N-t_i$ by at most $3$ at the time $l=\tau_i$. In all cases
+\begin{equation}\label{eq:depthi}
+|u(\Pi W_{\tau_i})-(N-t_i)|\le\tfrac1{100}D_i\qquad(0\le i\le i_*) .
+\end{equation}
+Moreover
+\begin{equation}\label{eq:lmax}
+\Prob(\tau_{i_*}>l_{\max})\le e^{-N} .
+\end{equation}
+Indeed, on this event $\norm{\Pi W_{l_{\max}}}\le e^{N/2}$. On the other hand $\norm{\Pi W_l}=\norm{W_l^t\Pi^t}\ge\norm\Pi|W_l^te|\ge|W_l^te|$ for a unit vector $e$ that depends only on $\Pi$. By Lemma~\ref{lem:contraction}(a) for the transposed letters $\Prob(|W_l^te|\le e^{N/2})\le e^{\alpha N}Ce^{-\la^6N^2}\le e^{-N}$ for $l=N^2$.
+
+We say that there is \emph{success at $i$}, $0\le i\le i_*$, if
+\[
+\tau_i\le l_{\max}\qquad\text{and}\qquad\sI^{(i)}_{j_i+D_i}(W_{\tau_i})-\sI^{(i)}_{j_i}(W_{\tau_i})\ge b .
+\]
+Given $\Pi$, this event is determined by the walk up to the time $\tau_i$. Success means that $W_{\tau_i}$ has a lot of randomness between the scales $e^{-j_i}$ and $e^{-j_i-D_i}$, and this is what the smoothing lemma needs.
+
+\begin{proposition}\label{prop:success}
+$\Prob(\text{there is no success at any }i\le i_*)\le e^{-b/22}$.
+\end{proposition}
+
+For the proof we consider the \emph{surplus}
+\[
+\Sigma_i=\sI^{(i)}_{j_i}(W_{\tau_i})-u(W_{\tau_i})\qquad\text{on }\{\tau_i\le l_{\max}\} ,
+\]
+the information minus the depth. The idea is as follows. At the beginning the surplus is at least $0.99c_0l_0$. The next lemma shows that the loss of surplus from $i$ to $i+1$ is small unless there is success at $i+1$. But at $i_*$ the surplus cannot be large, because $e^{-j_{i_*}}$ is not small enough for so much information.
+
+\emph{The surplus at the beginning.} We have $j_0\ge l_0^6$ and $\norm{W_{l_0}}\le3^{l_0}$. So $g\cV_{j_0}\subset\{B:\norm{B-g}\le\exp(-l_0^{11/2})\}$ for all $g$ in the support of $\eta_0$, and Proposition~\ref{prop:noconc} with $m=l_0$ gives
+\begin{equation}\label{eq:surplus0}
+\Sigma_0\ge c_0l_0-u(W_{l_0})\ge0.99\,c_0l_0 .
+\end{equation}
+
+\begin{lemma}[propagation of the surplus]\label{lem:propagation}
+Let $0\le i<i_*$, $\Gamma\in\R$ and $j'=j_{i+1}+D_{i+1}$. Then
+\[
+\Prob\Bigl(\tau_{i+1}\le l_{\max},\ \Sigma_i\ge\Gamma,\ \sI^{(i+1)}_{j'}(W_{\tau_{i+1}})<\Gamma+u(W_{\tau_{i+1}})-2b\Bigr)\le e^{-b/20} .
+\]
+\end{lemma}
+
+The following bound is used for the final step of the descent and in the proof of the lemma. Let $0\le i\le i_*$, $q\in\SL_2(\R)$ and $\Gamma\in\R$. Then
+\begin{equation}\label{eq:cellbound}
+\Prob\bigl(\tau_i\le l_{\max},\ W_{\tau_i}\in q\cV_{j_i+2},\ \Sigma_i\ge\Gamma\bigr)\le e^{1-\Gamma-u(q)} .
+\end{equation}
+To see this, suppose that the event is not empty, and let $w_0\in q\cV_{j_i+2}$ be a value of $W_{\tau_i}$ for which $\Sigma_i\ge\Gamma$, that is, $\eta_i(w_0\cV_{j_i})\le e^{-\Gamma-u(w_0)}$. Since $q\cV_{j_i+2}\subset w_0\cV_{j_i}$, the probability is at most $\eta_i(w_0\cV_{j_i})\le e^{-\Gamma-u(w_0)}\le e^{1-\Gamma-u(q)}$.
+
+\begin{proof}[Proof of Proposition~\ref{prop:success} from Lemma~\ref{lem:propagation}]
+Let $\Gamma_i=0.99c_0l_0-3bi$, and let $\cA_i$ be the event that $\tau_i\le l_{\max}$ and that there is no success at $0,1,\dots,i$. We show by induction that
+\[
+\Prob(\cA_i,\ \Sigma_i<\Gamma_i)\le i\,e^{-b/20} .
+\]
+For $i=0$ this is \eqref{eq:surplus0}. We have $\cA_{i+1}\subset\cA_i$. Suppose that $\cA_{i+1}$ holds, that $\Sigma_i\ge\Gamma_i$, and that the event of Lemma~\ref{lem:propagation} with $\Gamma=\Gamma_i$ does not hold. Since there is no success at $i+1$,
+\[
+\sI^{(i+1)}_{j_{i+1}}(W_{\tau_{i+1}})>\sI^{(i+1)}_{j_{i+1}+D_{i+1}}(W_{\tau_{i+1}})-b\ge\Gamma_i+u(W_{\tau_{i+1}})-3b,
+\]
+that is, $\Sigma_{i+1}>\Gamma_{i+1}$. This proves the induction step.
+
+By \eqref{eq:params} $3bi_*\le3\la b^2=3\la l_0$, so $\Gamma_{i_*}\ge0.7c_0l_0$. It remains to bound the probability that $\tau_{i_*}\le l_{\max}$ and $\Sigma_{i_*}\ge0.7c_0l_0$. Let $j=j_{i_*}\le c_0l_0/100$. For an integer $k\ge0$ the $j$-nets of $\{g:k\le u(g)<k+1\}$ have at most $Ce^{k+3j}$ elements, by a comparison of Haar measures. So by \eqref{eq:net} and \eqref{eq:cellbound}
+\[
+\Prob\bigl(\tau_{i_*}\le l_{\max},\ k\le u(W_{\tau_{i_*}})<k+1,\ \Sigma_{i_*}\ge0.7c_0l_0\bigr)\le Ce^{k+3j}e^{1-0.7c_0l_0-k}\le Ce^{-0.6c_0l_0} .
+\]
+Since $u(W_{\tau_{i_*}})\le u(\Pi)+u(\Pi W_{\tau_{i_*}})\le2N$, the sum over $k$ is at most $C(2N+1)e^{-0.6c_0l_0}\le e^{-b}$. Together with \eqref{eq:lmax} the probability in the proposition is at most $e^{-N}+i_*e^{-b/20}+e^{-b}\le e^{-b/22}$.
+\end{proof}
+
+\subsection{Proof of Lemma \ref{lem:propagation}}\label{subsec:propagation}
+We write $W=W_{\tau_i}$, $\sigma=\tau_{i+1}-\tau_i$, $\cW_s=A_{v_{\tau_i+1}}\cdots A_{v_{\tau_i+s}}$ and $W^+=W_{\tau_{i+1}}=W\cW_\sigma$. For fixed $s$ the product $\cW_s$ is independent of $(\tau_i,W)$ and has the law of $W_s$. For $g\in\SL_2(\R)$ let
+\[
+z_g=x_g^\perp=y_{g^t} .
+\]
+So $g^t$ maps some unit vector to $\norm g\,e_{z_g}$. If $\norm g=1$, we take an arbitrary direction $x_g$ and put $y_g=g(x_g^\perp)$; then \eqref{eq:svd} and \eqref{eq:contr} remain true.
+
+\emph{\textup{(a)} The increment has depth at most $\frac12D_i$.} We show that
+\begin{equation}\label{eq:increment}
+\Prob\bigl(u(\cW_\sigma)>\tfrac12D_i\bigr)\le e^{-b} .
+\end{equation}
+Let $g=\Pi W$ and $s_2=\lceil0.14D_i/L\rceil\le C\La^2D_i$. We have $\norm{g\cW_s}=\norm{\cW_s^tg^t}\ge\norm g\,|\cW_s^te_{z_g}|$, and $\cW_s^t$ is a product of $s$ transposed letters that are independent of $g$. By Lemma~\ref{lem:contraction}(d) for the transposed letters $\log|\cW_{s_2}^te_{z_g}|\ge s_2L-0.01D_i$ outside an event of probability at most $2\exp(-c\la^{15}D_i)$. Then \eqref{eq:depthi} gives
+\[
+u(g\cW_{s_2})\ge N-t_i-0.01D_i+0.28D_i-0.02D_i=N-t_{i+1},
+\]
+so $\sigma\le s_2$. By the same lemma $\log\norm{\cW_s}\le sL+0.1D_i\le0.25D_i$ for all $s\le s_2$, outside an event of probability at most $4s_2\exp(-c\la^{15}D_i)$. By \eqref{eq:params} $\la^{15}D_i\ge\La^{34}b$, so the sum of these probabilities is at most $e^{-b}$.
+
+\emph{\textup{(b)} A net.} Let
+\[
+\cK=\bigl\{g\in\SL_2(\R):\eta_{i+1}(g\cV_{j'})>e^{-\Gamma-u(g)+2b}\bigr\} .
+\]
+We have to bound the probability that $\tau_{i+1}\le l_{\max}$, $\Sigma_i\ge\Gamma$ and $W^+\in\cK$. The set $\cK$ is bounded, because the support of $\eta_{i+1}$ is finite. Let $(g_k)$ be a $j'$-net of $\cK$. Since $g_k\in\cK$, and since the sets $g_k\cV_{j'}$ have bounded overlap by \eqref{eq:net},
+\begin{equation}\label{eq:netsum}
+\sum_ke^{-u(g_k)}\le e^{\Gamma-2b}\sum_k\eta_{i+1}(g_k\cV_{j'})\le Ce^{\Gamma-2b} .
+\end{equation}
+Let $0\le s\le l_{\max}$, $W\cW_s\in g_k\cV_{j'+2}$ and $u(\cW_s)\le\frac12D_i$. Then
+\[
+W\in g_k\cW_s^{-1}\cdot\cW_s\cV_{j'+2}\cW_s^{-1}\subset g_k\cW_s^{-1}\cV_{j'+2-\frac12D_i}\subset g_k\cW_s^{-1}\cV_{j_i+2},
+\]
+because $j'=t_{i+1}-4D_{i+1}\ge t_i-4.25D_i$ and hence $j'-\frac12D_i\ge j_i$. We apply \eqref{eq:cellbound} with $q=g_k\cW_s^{-1}$ conditionally on $\cW_s$ and sum over the values $s$ of $\sigma$:
+\begin{equation}\label{eq:netprob}
+\begin{split}
+\Prob\bigl(\tau_{i+1}\le l_{\max},\ \Sigma_i\ge\Gamma,\ &u(\cW_\sigma)\le\tfrac12D_i,\ W^+\in g_k\cV_{j'+2}\bigr)\\
+&\le\sum_{s=0}^{l_{\max}}\Ex\bigl[e^{1-\Gamma-u(g_k\cW_s^{-1})};\,u(\cW_s)\le\tfrac12D_i\bigr] .
+\end{split}
+\end{equation}
+
+\emph{\textup{(c)} The depth of a product.} For $g,h\in\SL_2(\R)$ and $\delta=d(z_g,z_h)$ we have
+\begin{equation}\label{eq:depthproduct}
+e^{-u(gh^{-1})}\le\frac{10\,e^{-u(g)-u(h)}}{\delta^2+e^{-2u(g)}+e^{-2u(h)}} .
+\end{equation}
+To see this let $P=\norm g^2=e^{u(g)}$ and $Q=\norm h^2=e^{u(h)}$, and let $\norm\cdot_{HS}$ be the Hilbert--Schmidt norm. The matrix $g^t$ maps an orthonormal basis to $\pm P^{1/2}e_{z_g}$ and $\pm P^{-1/2}e_{x_g}$. By the singular value decomposition of $h$ we have $|h^{-t}e_y|^2=Q\,d(y,z_h)^2+Q^{-1}(1-d(y,z_h)^2)$ for $y\in\PP$, where $h^{-t}=(h^{-1})^t$. Since $d(x_g,z_h)^2=1-\delta^2$, it follows that
+\[
+e^{u(gh^{-1})}\ge\tfrac12\norm{h^{-t}g^t}_{HS}^2=\tfrac12\Bigl(PQ\delta^2+\Bigl(\frac PQ+\frac QP\Bigr)(1-\delta^2)+\frac{\delta^2}{PQ}\Bigr) .
+\]
+If $\delta^2\le\frac12$, the right side is at least $\frac14(PQ\delta^2+\frac PQ+\frac QP)$. If $\delta^2>\frac12$, then $\frac PQ+\frac QP\le2PQ\le4PQ\delta^2$, and the right side is at least $\frac12PQ\delta^2\ge\frac1{10}(PQ\delta^2+\frac PQ+\frac QP)$. In both cases we get \eqref{eq:depthproduct}.
+
+\emph{\textup{(d)} An average over the increment.} For $0<\kappa\le1$ and $z\in\PP$ let
+\begin{align*}
+F_\kappa(z)&=\max_{0\le s\le l_{\max}}\Ex\Bigl[\frac{e^{-u(\cW_s)}}{d(z,z_{\cW_s})^2+\kappa^2+e^{-2u(\cW_s)}};\,u(\cW_s)\le\tfrac12D_i\Bigr],\\
+\sM_\kappa(z)&=\max\Bigl(1,\sup\Bigl\{\frac{\nu^t(B(z,\rho))}{2\rho}:\max(\kappa,e^{-D_i/2})\le\rho\le1\Bigr\}\Bigr) .
+\end{align*}
+We claim that
+\begin{equation}\label{eq:FM}
+F_\kappa(z)\le C(D_i+1)M^2\,\sM_\kappa(z) .
+\end{equation}
+We fix $s$ and an integer $k$ with $0\le k\le\frac12D_i$. Let $h=\cW_s^t$, so $z_{\cW_s}=y_h$ and $u(h)=u(\cW_s)$. Let $Y$ have the law $\nu^t$ and be independent of $h$. Since $h$ is a product of $s$ transposed letters, $hY$ has the law $\nu^t$. As in Step~1 of the proof of Proposition~\ref{prop:twist}, \eqref{eq:PBball} for $\nu^t$ shows that $d(Y,x_h)\ge\frac1{32M^2}$ with conditional probability at least $\frac12$ given $h$, and then $d(hY,y_h)\le32M^2e^{-u(h)}$ by \eqref{eq:contr}. Let $\rho_0=\max(\kappa,e^{-k})$ and $\rho_0\le\rho\le1$. If $k\le u(h)<k+1$, $d(z,y_h)\le\rho$ and $d(Y,x_h)\ge\frac1{32M^2}$, then $|z-hY|\le\frac\pi2\cdot33M^2\rho\le52M^2\rho$. So
+\[
+\Prob\bigl(k\le u(h)<k+1,\ d(z,y_h)\le\rho\bigr)\le2\nu^t(B(z,52M^2\rho))\le CM^2\rho\,\sM_\kappa(z) ;
+\]
+this is trivial if $52M^2\rho>1$. If $k\le u(h)<k+1$, then the fraction in the definition of $F_\kappa$ is at most $Ce^{-k}\max(d(z,y_h),\rho_0)^{-2}$. We sum over the sets where $d(z,y_h)\le\rho_0$ and where $e^{m-1}\rho_0<d(z,y_h)\le e^m\rho_0$, $m\in\N$. So the part $k\le u(h)<k+1$ of the expectation is at most
+\[
+\sum_{m\ge0}Ce^{-k}(e^m\rho_0)^{-2}\cdot M^2e^m\rho_0\,\sM_\kappa(z)\le CM^2\sM_\kappa(z),
+\]
+because $e^{-k}\le\rho_0$. Summation over $k$ proves \eqref{eq:FM}.
+
+\emph{\textup{(e)} Net points with $F_\kappa(z_{g_k})\le e^b$, where $\kappa=e^{-u(g_k)}$.} By \eqref{eq:netprob}, \eqref{eq:depthproduct} with $g=g_k$ and $h=\cW_s$, and \eqref{eq:netsum}, the probability that the conditions on the left side of \eqref{eq:netprob} hold for one of these $k$ is at most
+\[
+\sum_k(l_{\max}+1)\cdot10\,e^{1-\Gamma-u(g_k)}F_\kappa(z_{g_k})\le CN^2e^{b-\Gamma}\sum_ke^{-u(g_k)}\le CN^2e^{-b} .
+\]
+
+\emph{\textup{(f)} Net points with $F_\kappa(z_{g_k})>e^b$, where $\kappa=e^{-u(g_k)}$.} Suppose that $W^+\in g_k\cV_{j'+2}$ for such a $k$. By \eqref{eq:FM} and \eqref{eq:params} $\sM_\kappa(z_{g_k})>e^{b/2}$. So there is $\rho$ with
+\[
+\max(e^{-u(g_k)},e^{-D_i/2})\le\rho\le1,\qquad\nu^t(B(z_{g_k},\rho))>2\rho e^{b/2} .
+\]
+In particular $\rho<e^{-b/2}$ and $u(g_k)>\frac b2>0$. We compare $z_{g_k}$ with $z_{W^+}$. Let $W^+=g_kh$ with $h\in\cV_{j'+2}$. The two sets $\{x:d(x,x_{g_k^t})<\frac14\}$ and $\{x:d(x,x_{(W^+)^t})<\frac14\}$ are arcs of total length less than $\pi$. So there is $x\in\PP$ outside both of them. By \eqref{eq:contr} for $g_k^t$ and $(W^+)^t$, and since $|u(W^+)-u(g_k)|\le1$,
+\[
+d(g_k^tx,z_{g_k})\le4e^{-u(g_k)}\le4\rho,\qquad d((W^+)^tx,z_{W^+})\le4e^{-u(W^+)}\le11\rho .
+\]
+Moreover $(W^+)^tx=h^tg_k^tx$, and $d(h^tp,p)\le e^{-j'}\le e^{-D_i/2}\le\rho$ for all $p\in\PP$, because $j'\ge t_i-4.25D_i\ge\frac12D_i$. So $d(z_{g_k},z_{W^+})\le16\rho$, $|z_{g_k}-z_{W^+}|\le26\rho$, and
+\begin{equation}\label{eq:heavy}
+\nu^t(B(z_{W^+},27\rho))>2\rho e^{b/2},\qquad\max(e^{-u(W^+)-1},e^{-D_i/2})\le\rho<e^{-b/2} .
+\end{equation}
+We bound the probability that $\tau_{i+1}\le l_{\max}$ and that \eqref{eq:heavy} holds for some $\rho$. Let $Y_0$ have the law $\nu^t$ and be independent of the walk, and let $Y_l=W_l^tY_0=A_{v_l}^t\cdots A_{v_1}^tY_0$. For every fixed $l$ the law of $Y_l$ is $\nu^t$. Let $\tau=\tau_{i+1}$. By \eqref{eq:contr} $d(Y_\tau,z_{W^+})\le e^{-u(W^+)}/d(Y_0,x_{(W^+)^t})$. By \eqref{eq:PBball} for $\nu^t$ we have $d(Y_0,x_{(W^+)^t})\ge e^{-b/8}$ outside an event of probability at most $3Me^{-b/16}$. Outside this event \eqref{eq:heavy} gives $|Y_\tau-z_{W^+}|\le\frac\pi2e^{1+b/8}\rho\le4.3e^{b/8}\rho$. So $B(z_{W^+},27\rho)\subset B(Y_\tau,\rho')$ with $\rho'=5e^{b/8}\rho\in[e^{-D_i/2},1]$, and
+\[
+\nu^t(B(Y_\tau,\rho'))>2\rho e^{b/2}=\tfrac25\rho'e^{3b/8}\ge2\rho'e^{b/4} .
+\]
+Hence $Y_\tau$ lies in the set
+\[
+\cB=\bigl\{y\in\PP:\nu^t(B(y,\rho'))>2\rho'e^{b/4}\text{ for some }\rho'\in[e^{-D_i/2},1]\bigr\} .
+\]
+If $y\in\cB$, then $\nu^t(B(y,e^{-m}))>\frac2ee^{-m}e^{b/4}$ for an integer $m$ with $0\le m\le\frac12D_i$. Since $\frac12D_i\le N^{1/2}$, the pair bound for $\nu^t$ gives $\int\nu^t(B(y,e^{-m}))\,d\nu^t(y)\le M^2e^{-m}$. By Chebyshev's inequality $\nu^t(\cB)\le2(D_i+1)M^2e^{-b/4}$. Since $\tau$ takes at most $N^2+1$ values,
+\[
+\Prob(\tau\le l_{\max},\ Y_\tau\in\cB)\le\sum_{l=0}^{l_{\max}}\Prob(Y_l\in\cB)\le(N^2+1)\cdot2(D_i+1)M^2e^{-b/4}\le e^{-b/5} .
+\]
+
+By \eqref{eq:net} the element $W^+\in\cK$ lies in one of the sets $g_k\cV_{j'+2}$. So we can add the bounds from (a), (e) and (f). The probability in Lemma~\ref{lem:propagation} is at most $e^{-b}+CN^2e^{-b}+3Me^{-b/16}+e^{-b/5}\le e^{-b/20}$ by \eqref{eq:params}.\qed
+
+\subsection{The first success}\label{subsec:firstsuccess}
+We finish the proof of Proposition~\ref{prop:band}. Let $i^\circ$ be the first $i\le i_*$ with success, and $i^\circ=\infty$ if there is none. Let $\tau^\circ=\tau_{i^\circ}$ if $i^\circ<\infty$, and $\tau^\circ=l_{\max}$ otherwise. Given $\Pi$, $\tau^\circ$ is a stopping time of the walk $(W_l)$ that is bounded by $l_{\max}$. The stopping time in the definition of $\Pi$ is finite almost surely, so \eqref{eq:stat} holds for it too, by dominated convergence. Therefore $\nu=\Ex(\Pi W_{\tau^\circ})_*\nu$, where the expectation is also over $\Pi$. Let $\eta^\circ_i(\cS)=\Prob(i^\circ=i,W_{\tau_i}\in\cS)$. Since $\norm{\Delta_N\eta}_1\le C\eta(\PP)$ for every positive measure $\eta$, Proposition~\ref{prop:success} gives
+\begin{equation}\label{eq:final}
+\norm{\Delta_N\nu}_1\le Ce^{-b/22}+\sup_\Pi\sum_{i\le i_*}\Bnorm{\Delta_N\int(\Pi g)_*\nu\,d\eta^\circ_i(g)}_1 .
+\end{equation}
+We fix $\Pi$ and $i$ and write $D=D_i$ and $j=j_i$. We have $\eta^\circ_i\le\eta_i$, and $\eta_i^\circ$ is carried by the finite set
+\[
+\cS=\bigl\{g\in\supp\eta_i:\eta_i(g\cV_{j+D})\le e^{-b}\eta_i(g\cV_j)\bigr\} .
+\]
+Let $(g_k)$ be a $j$-net of $\cS$, and let $\cS_k=(\cS\cap g_k\cV_{j+2})\setminus\bigcup_{k'<k}g_{k'}\cV_{j+2}$. These sets form a partition of $\cS$.
+
+\emph{Light cells.} By \eqref{eq:net} the $k$ with $\eta_i^\circ(\cS_k)<e^{-b/2}\eta_i(g_k\cV_{j-1})$ satisfy $\sum_k\eta_i^\circ(\cS_k)\le Ce^{-b/2}$. So they contribute at most $Ce^{-b/2}$ to the norm in \eqref{eq:final}.
+
+\emph{The other cells.} Let $\eta_i^\circ(\cS_k)>0$ and $\eta_i^\circ(\cS_k)\ge e^{-b/2}\eta_i(g_k\cV_{j-1})$. Every $g\in\cS_k$ can be written as $g=g_k\exp(w)$ with $w\in\slt$ and $\norm w\le e^{-j}$. Let $\omega_k$ be the law of $w$ under the normalised measure $\eta_i^\circ|_{\cS_k}/\eta_i^\circ(\cS_k)$. Consider a ball in $\slt$ with radius $e^{-j-D-2}$ and positive $\omega_k$-measure. Let $w_0$ be an atom of $\omega_k$ in this ball and $h_0=g_k\exp(w_0)\in\cS$. For every $w$ in the ball with $\norm w\le e^{-j}$ we have $\norm{\exp(-w_0)\exp(w)-1}\le3e^{-j-D-2}\le e^{-j-D}$, so $g_k\exp(w)\in h_0\cV_{j+D}$. Hence the $\omega_k$-measure of the ball is at most
+\[
+\frac{\eta_i(h_0\cV_{j+D})}{\eta_i^\circ(\cS_k)}\le\frac{e^{-b}\eta_i(h_0\cV_j)}{\eta_i^\circ(\cS_k)}\le\frac{e^{-b}\eta_i(g_k\cV_{j-1})}{\eta_i^\circ(\cS_k)}\le e^{-b/2} .
+\]
+We apply Lemma~\ref{lem:smoothing} with $G=\Pi g_k$, $\omega=\omega_k$ and $\beta=e^{-b/2}$. Its assumptions hold: by \eqref{eq:depthi} $|u(G)-(N-t_i)|\le\frac1{100}D$, and $t_i=j+5D$, so $j+4D\le N-u(G)\le j+6D$ and $u(G)>0$. By \eqref{eq:params} $D\ge\La^{26}$. We have $j=(\La^{11}-5)D\ge2\La^{10}D$, and $\PB(j)$ holds because $j\le t_0\le N^{1/2}$. Since $\la^{26}D\ge\La^{23}b$ by \eqref{eq:params}, we get
+\[
+\Bnorm{\Delta_N\int(\Pi g_k\exp(w))_*\nu\,d\omega_k(w)}_1\le CM\bigl(e^{-b/4}+\exp(-\la^{26}D)\bigr)\le CMe^{-b/4} .
+\]
+
+Since $\sum_{i,k}\eta_i^\circ(\cS_k)\le1$, \eqref{eq:final} yields
+\[
+\norm{\Delta_N\nu}_1\le Ce^{-b/22}+C(i_*+1)e^{-b/2}+CMe^{-b/4}\le e^{-b/23} .
+\]
+Finally $\frac b{23}\ge\frac1{46}N^{1/32}\ge N^{1/33}$ for $N\ge N_1$ and small $\la$. This proves Proposition~\ref{prop:band}.\qed
+
+\subsection{Sources of the argument}\label{subsec:sources}
+The surplus argument is not new. The information of a prefix starts above its depth, each new letter adds at least as much information as depth, and at the end there is no room for the surplus. So some tested prefix has a large increment, one stops at the first such prefix, and one discards light cells. The earliest version known to us is in Paik and Shmalo \cite[Lemmas~3 and~4]{PS1}; see also \cite[Section~3]{PS2}. Versions with explicit bounds for the exceptional probability are in Kittle and Kogler \cite[Section~4]{KK2} and in \cite[section ``Locating the gain at a prescribed frequency'']{H1}. What is new here is a form of the argument for one fixed frequency $e^N$ with constants that are powers of $\La$, uniformly in $E$. There is one descent from the depth $2l_0^6$ to the depth $c_0l_0/100$, without a separate treatment of very small scales. The depth is $2\log\norm W$ itself and not its mean $2lL$, and we stop when a given depth is reached and not after a given number of letters. Finally, the only information about $\nu$ that is used is the pair bound at scales larger than $e^{-N^{1/2}}$, so that the induction in Proposition~\ref{prop:induction} closes.
+
+\section{The density of states: proof of the three theorems}\label{sec:dos}
+
+\subsection{Proof of Theorem \ref{thm:density}}\label{subsec:proof1}
+By Lemma~\ref{lem:contraction}(c) and Propositions~\ref{prop:band} and~\ref{prop:induction} there is an absolute $\la_0>0$ such that for $0<\la\le\la_0$ and $|E|\le2+\la$ there is only one stationary measure $\nu_E$, and it has a density $f_E$ with
+\begin{equation}\label{eq:fEbounds}
+\norm{f_E}_{L^2}\le M,\qquad\norm{f_E}_{L^4}\le M^2,\qquad\norm{\Delta_N\nu_E}_1\le\exp(-N^{1/33})\quad(N\ge N_1),
+\end{equation}
+where $M=\La^{2400}$. This proves Theorem~\ref{thm:density}. Let
+\[
+F_E(t)=\frac{f_E(\arctan t)}{1+t^2}\qquad(t\in\R) .
+\]
+This is the density of $\tan x$ for $x\sim\nu_E$. The substitution $t=\tan x$ gives
+\begin{equation}\label{eq:FE}
+\norm{F_E}_{L^2(\R)}^2=\int_{\PP}f_E(x)^2\cos^2x\,dx\le M^2,\qquad\norm{F_E-F_{E'}}_{L^2(\R)}\le\norm{f_E-f_{E'}}_{L^2} .
+\end{equation}
+
+\subsection{A formula for the increments of \texorpdfstring{$\cN$}{N}}\label{subsec:increments}
+For a finite interval $I\subset\Z$ let $H_I$ be the restriction of $H$ to $\ell^2(I)$ with Dirichlet conditions, a real symmetric matrix. Let $\cZ$ be the set of all eigenvalues of all matrices $H_I$ for all finite intervals $I$ and all configurations $V\in\{1,-1\}^I$. This set is countable. For $\ell\in\N$ let $H_\ell=H_{\{1,\dots,\ell\}}$, and let $n_\ell(E)$ be the number of eigenvalues of $H_\ell$ that are smaller than $E$, counted with multiplicity. For every polynomial $p$ we have $\frac1\ell\Ex\tr p(H_\ell)\to\Ex\ang{\delta_0,p(H)\delta_0}$, because $\ang{\delta_k,p(H_\ell)\delta_k}=\ang{\delta_k,p(H)\delta_k}$ if the distance of $k$ to $\{1,\ell\}$ is larger than the degree of $p$. So the measures $\frac1\ell\Ex\,dn_\ell$ on $[-2-\la,2+\la]$ converge weakly to $d\cN$, and $\frac1\ell\Ex n_\ell(E)\to\cN(E)$ at every point $E$ of continuity of $\cN$.
+
+\begin{lemma}\label{lem:increment}
+Let $0<\la\le\la_0$, and let $E<E'=E+h$ be points of $[-2-\la,2+\la]\setminus\cZ$ at which $\cN$ is continuous. Then
+\begin{equation}\label{eq:increments}
+\cN(E')-\cN(E)=\frac12\sum_{v=\pm1}\int_{E-\la v}^{E-\la v+h}(F_{E'}*F_E)(s)\,ds .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $0\le j\le\ell$ let $Z_j$ be $H_\ell$ minus the diagonal matrix with the entries $E'$ at the sites $1,\dots,j$ and $E$ at the sites $j+1,\dots,\ell$. Let $n_-(Z)$ be the number of negative eigenvalues of $Z$. Then $n_\ell(E')-n_\ell(E)=\sum_{j=1}^\ell(n_-(Z_j)-n_-(Z_{j-1}))$. The matrices $Z_j$ and $Z_{j-1}$ differ only in the diagonal entry at $j$. If we delete the site $j$, both become the direct sum of $H_{\{1,\dots,j-1\}}-E'$ and $H_{\{j+1,\dots,\ell\}}-E$. These matrices are invertible because $E,E'\notin\cZ$. By Haynsworth's formula the inertia of $Z_j$ is the sum of the inertia of this direct sum and of the inertia of its Schur complement in $Z_j$, which is the number $\la V_j-E'+a_j+a_j'$ with
+\[
+a_j=\ang{\delta_{j-1},(E'-H_{\{1,\dots,j-1\}})^{-1}\delta_{j-1}},\qquad a_j'=\ang{\delta_{j+1},(E-H_{\{j+1,\dots,\ell\}})^{-1}\delta_{j+1}},\qquad a_1=a_\ell'=0 .
+\]
+For $Z_{j-1}$ we get $\la V_j-E+a_j+a_j'$. Hence
+\[
+n_-(Z_j)-n_-(Z_{j-1})=\one[0\le\la V_j-E+a_j+a_j'<h] .
+\]
+By the formula for Schur complements $a_j=(E'-\la V_{j-1}-a_{j-1})^{-1}$ for $j\ge2$. In the coordinate $t=\tan x$ of $\PP$ the action of $A_v(E)$ is $t\mapsto(E-\la v-t)^{-1}$. So $a_j=\tan\theta_j$ with $\theta_j=A_{V_{j-1}}(E')\cdots A_{V_1}(E')0$, and in the same way $a_j'=\tan\theta_j'$ with $\theta_j'=A_{V_{j+1}}(E)\cdots A_{V_\ell}(E)0$. The random variables $V_j,\theta_j,\theta_j'$ are independent. By Lemma~\ref{lem:contraction}(c) their joint law converges weakly, as $j\to\infty$ and $\ell-j\to\infty$, to the law of $(V,\theta,\theta')$, where $V$ is a fair sign, $\theta\sim\nu_{E'}$, $\theta'\sim\nu_E$, and these variables are independent. The boundary of the set $\{0\le\la V-E+\tan\theta+\tan\theta'<h\}$ has measure zero for the limit law, because $\nu_E$ and $\nu_{E'}$ have no atoms. We divide $\Ex(n_\ell(E')-n_\ell(E))$ by $\ell$ and let $\ell\to\infty$. The terms for which $j$ or $\ell-j$ is bounded do not matter in the limit. So
+\[
+\cN(E')-\cN(E)=\Prob\bigl(E-\la V\le\tan\theta+\tan\theta'<E-\la V+h\bigr),
+\]
+and this is \eqref{eq:increments}.
+\end{proof}
+
+We do not claim that this formula is new.
+
+\subsection{Proof of Theorem \ref{thm:lipschitz}}\label{subsec:proof2}
+Let $0<\la\le\la_0$. By \eqref{eq:increments}, the Cauchy--Schwarz inequality and \eqref{eq:FE}
+\[
+0\le\cN(E')-\cN(E)\le h\norm{F_{E'}}_{L^2}\norm{F_E}_{L^2}\le M^2h
+\]
+for all $E<E'=E+h$ in $[-2-\la,2+\la]$ outside a countable set. Since $\cN$ is monotone, this inequality holds for all $E<E'$ in the open interval $(-2-\la,2+\la)$. On both components of $\{|E|>2+\la\}$ the function $\cN$ is constant, because $\norm H\le2+\la$.
+
+It remains to exclude a jump of $\cN$ at $\pm(2+\la)$. If there is a jump, then with positive probability there is $\psi\in\ell^2(\Z)$ with $\norm\psi=1$ and $H\psi=\pm(2+\la)\psi$. Since $|\ang{\psi,H_0\psi}|\le2$ and $|\ang{\psi,\la V\psi}|\le\la$, it follows that $\ang{\psi,H_0\psi}=\pm2$, and since $\norm{H_0}\le2$, that $H_0\psi=\pm2\psi$. But the solutions $\psi_n=(\pm1)^n(\alpha+\beta n)$ of this equation are not in $\ell^2(\Z)$ unless $\psi=0$. Hence $\cN$ is Lipschitz on $\R$ with the constant $M^2=\La^{4800}$.\qed
+
+\subsection{Proof of Theorem \ref{thm:C1}}\label{subsec:proof3}
+Let $0<\la\le\la_0$. By H\"older's inequality with $\frac12=\frac13\cdot1+\frac23\cdot\frac14$ and by \eqref{eq:fEbounds}
+\[
+\norm{\Delta_Nf_E}_{L^2}\le\norm{\Delta_Nf_E}_{L^1}^{1/3}\norm{\Delta_Nf_E}_{L^4}^{2/3}\le CM^{4/3}\exp\bigl(-\tfrac13N^{1/33}\bigr)\qquad(N\ge N_1) .
+\]
+So $\norm{f_E-S_{e^N}f_E}_{L^2}\to0$ as $N\to\infty$, uniformly for $|E|\le2+\la$. If $E_n\to E$ in $[-2-\la,2+\la]$, then every weak limit of the measures $\nu_{E_n}$ is stationary for $E$, so it is $\nu_E$ by Lemma~\ref{lem:contraction}(c). Hence the Fourier coefficients of $\nu_E$ are continuous functions of $E$. It follows that $E\mapsto f_E\in L^2(\PP)$ is continuous, and by \eqref{eq:FE} $E\mapsto F_E\in L^2(\R)$ is continuous. Therefore $(E,E',s)\mapsto(F_{E'}*F_E)(s)$ is a continuous function. Since $\cN$ is continuous, \eqref{eq:increments} now holds for all $E<E'$ in $[-2-\la,2+\la]$. We divide by $h$ and let $E'\to E$, or $E\to E'$. This gives
+\begin{equation}\label{eq:Nprime}
+\cN'(E)=\frac12\sum_{v=\pm1}(F_E*F_E)(E-\la v)\qquad(|E|\le2+\la),
+\end{equation}
+with one-sided derivatives at the two ends. The right side is a continuous function of $E$.
+
+Let $E=2+\la$. The two letters act in the coordinate $t=\tan x$ by $t\mapsto(2-t)^{-1}$ and $t\mapsto(2+2\la-t)^{-1}$. Both maps send $[0,1]$ into itself. So there is a stationary measure that is carried by $\{\tan x\in[0,1]\}$, and by uniqueness it is $\nu_E$. Hence $F_E*F_E$ is a continuous function with support in $[0,2]$, and it vanishes at the two points $E-\la v\in\{2,2+2\la\}$. So \eqref{eq:Nprime} gives $\cN'(2+\la)=0$ for the left derivative. The unitary operator $(\psi_n)\mapsto((-1)^n\psi_n)$ transforms $H_0+\la V$ into $-(H_0-\la V)$, and $-V$ has the same law as $V$. So $\cN(-E)=1-\cN(E)$, because $\cN$ is continuous, and the right derivative of $\cN$ at $-2-\la$ vanishes too. Since $\cN$ is constant on both components of $\{|E|>2+\la\}$, we conclude that $\cN\in C^1(\R)$, that $\cN'(E)=0$ for $|E|\ge2+\la$, and that $\cN'$ is given by \eqref{eq:Nprime} for $|E|\le2+\la$. This is Theorem~\ref{thm:C1}.\qed
+
+\appendix
+
+\section{Complements on products of transfer matrices}\label{sec:appendix}
+
+The statements of this appendix are not used in the proofs of the three theorems. They are by-products of Sections~\ref{sec:base} and~\ref{sec:coincidences}. The notation of these sections is kept; in particular $c_0=\frac1{194400}$.
+
+\subsection{Cosets of amenable subgroups}\label{subsec:cosets}
+The bound of Proposition~\ref{prop:exact} for points extends to cosets of amenable subgroups.
+
+\begin{proposition}\label{prop:cosets}
+Let $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$, $m\ge2$ and $g\in\SL_2(\C)$, and let $\Xi$ be a subgroup of $\SL_2(\C)$ that is amenable as a discrete group. Then $\Prob(W_m^*\in g\Xi)\le e^{-c_0m}$.
+\end{proposition}
+
+\begin{proof}
+We use the group $\Gamma$, the representation $\cR$ and the operator $\cT_*$ from the proof of Proposition~\ref{prop:exact}. If $g\Xi\cap\Gamma=\emptyset$, the probability is $0$. Otherwise we may take $g\in\Gamma$, and then $g\Xi\cap\Gamma=g(\Xi\cap\Gamma)$. Subgroups of amenable groups are amenable, so we may assume $\Xi\subset\Gamma$. Let $\Phi\subset\Xi$ be finite and not empty. Since $\cT_*^m=\sum_{h\in\Gamma}\Prob(W_m^*=h)\cR(h)$, we have
+\[
+\norm{\cT_*^m}\ge\frac{\ang{\cT_*^m\one_\Phi,\one_{g\Phi}}}{|\Phi|}=\sum_{h\in\Gamma}\Prob(W_m^*=h)\frac{|h\Phi\cap g\Phi|}{|\Phi|}\ge\sum_{t\in\Xi}\Prob(W_m^*=gt)\frac{|t\Phi\cap\Phi|}{|\Phi|} .
+\]
+Only finitely many $t$ contribute to the last sum. By F\o lner's condition for $\Xi$ we can choose $\Phi$ such that $|t\Phi\cap\Phi|/|\Phi|$ is as close to $1$ as we like for all these $t$. So $\Prob(W_m^*\in g\Xi)\le\norm{\cT_*^m}\le e^{-c_0m}$.
+\end{proof}
+
+\subsection{Directions do not concentrate}\label{subsec:directions}
+The next proposition is an analogue of Proposition~\ref{prop:noconc} for directions in place of matrices.
+
+\begin{proposition}\label{prop:directions}
+There is an absolute $m_0$ such that for all $E\in\R$, all $0<\la\le1$, all integers $m\ge\max\bigl(m_0,\log\La,(\log(2+|E|))^{1/2}\bigr)$ and all $x,y\in\PP$
+\[
+\Prob\bigl(d(W_mx,y)\le e^{-m^{11/2}}\bigr)\le e^{-c_0m} .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $r=e^{-m^{11/2}}$ and $\cS=\{\omega\in\{1,-1\}^m:d(W_\omega x,y)\le r\}$. We may assume that $\cS$ is not empty. For $\omega,\omega'\in\cS$ let $G_{\omega\omega'}=W_\omega^{-1}W_{\omega'}$. We regard $\cG=(G_{\omega\omega'})$ as a family that is indexed by the pairs $(\omega,\omega')\in\cS\times\cS$. Its members are products of $2m$ factors $A_v^{\pm1}$, and by \eqref{eq:crude} their norms are at most $e^{2m^3}$.
+
+\emph{Step 1: the members of $\cG$ are almost triangular.} Let $G=G_{\omega\omega'}$. Since $d(W_{\omega'}x,W_\omega x)\le2r$, \eqref{eq:proj} and \eqref{eq:crude} give $d(Gx,x)\le2e^{2m^3}r$. In the orthonormal basis $(e_x,e_x^\perp)$ the lower left entry of $G$ has absolute value $|\ang{Ge_x,e_x^\perp}|=|Ge_x|\,d(Gx,x)\le2e^{4m^3}r$. Let $T_G$ be the upper triangular matrix that we get if we replace this entry by $0$. Then $\norm{G-T_G}\le2e^{4m^3}r$ and $|\det T_G-1|\le2e^{6m^3}r\le\frac12$, so $T_G$ is invertible, $\norm{T_G^{\pm1}}\le e^{Cm^3}$ and $\norm{G^{-1}-T_G^{-1}}\le e^{Cm^3}r$.
+
+\emph{Step 2: double commutators.} If $a,b,h$ are invertible upper triangular $2\times2$ matrices, then the commutators $[a,b]$ and $h[a,b]h^{-1}$ are upper triangular with diagonal entries $1$, so they commute. Hence for any three members $a,b,h$ of $\cG$ the matrix
+\[
+Q_{a,b,h}=\bigl[h[a,b]h^{-1},[a,b]\bigr]-1
+\]
+satisfies $\norm{Q_{a,b,h}}\le e^{Cm^3}r$; to see this, replace the $20$ factors $a^{\pm1},b^{\pm1},h^{\pm1}$ one after the other by $T_a^{\pm1},T_b^{\pm1},T_h^{\pm1}$. On the other hand, $Q_{a,b,h}+1$ is a product of $40m$ factors $A_v^{\pm1}$. So the entries of $Q_{a,b,h}$ are polynomials in $\Z[E,\la]$ of degree at most $40m$ with coefficients bounded by $3^{40m}+1$. If these polynomials, for all triples of members of $\cG$, had no common zero with $\la_*\ne0$, then Lemma~\ref{lem:nullst} with $40m$ in place of $m$ and \eqref{eq:crude} would give $e^{Cm^3}r\ge\exp(-Cm^5)$, which is false for $m\ge m_0$. So there is $(E_*,\la_*)\in\C^2$ with $\la_*\ne0$ such that, for $\cG^*=\{(W_\omega^*)^{-1}W_{\omega'}^*:\omega,\omega'\in\cS\}$,
+\begin{equation}\label{eq:commute}
+h[a,b]h^{-1}\ \text{ commutes with }\ [a,b]\qquad\text{for all }a,b,h\in\cG^* .
+\end{equation}
+
+\emph{Step 3: the group $\Xi$ generated by $\cG^*$ is solvable.} If $[a,b]\in\{1,-1\}$ for all $a,b\in\cG^*$, then the image of $\Xi$ in $\mathrm{PSL}_2(\C)$ is abelian, and $\Xi$ is solvable. Otherwise there are $a,b\in\cG^*$ with $n_0=[a,b]\ne\pm1$. For $n\in\SL_2(\C)\setminus\{1,-1\}$ the centraliser $Z(n)$ in $\SL_2(\C)$ consists of the elements of determinant $1$ of the commutative algebra $\C1+\C n$, and $Z(n')=Z(n)$ for all $n'\in Z(n)\setminus\{1,-1\}$. For $h\in\cG^*$ the matrix $hn_0h^{-1}$ lies in $Z(n_0)$ by \eqref{eq:commute}, so $hZ(n_0)h^{-1}=Z(hn_0h^{-1})=Z(n_0)$. So $\Xi$ is contained in the normaliser of $Z(n_0)$. If $n_0$ is diagonalisable, then $Z(n_0)$ is conjugate to the group of diagonal matrices, which has index $2$ in its normaliser. If not, then $Z(n_0)$ is conjugate to the group of the matrices $\pm\bigl(\begin{smallmatrix}1&t\\0&1\end{smallmatrix}\bigr)$, whose normaliser consists of upper triangular matrices. In both cases the normaliser is solvable, and so is $\Xi$.
+
+\emph{Step 4: conclusion.} Solvable groups are amenable. We fix $\omega_0\in\cS$. For $\omega\in\cS$ we have $W_\omega^*=W_{\omega_0}^*\cdot(W_{\omega_0}^*)^{-1}W_\omega^*\in W_{\omega_0}^*\Xi$. So $\Prob(\cS)\le e^{-c_0m}$ by Proposition~\ref{prop:cosets}.
+\end{proof}
+
+The use of double commutators and of an effective Nullstellensatz for a statement of this type is in the spirit of Breuillard and Gamburd \cite[Sections~2.1 and~2.2]{BG10}.
+
+\subsection{Quadratic forms}\label{subsec:forms}
+The last complement concerns the values of a quadratic form along the walk.
+
+\begin{proposition}\label{prop:forms}
+Let $\la$ be small, $|E|\le2+\la$, $x\in\PP$, $j\ge\La^{1/3}$ an integer and $t\ge\exp(-\La^{1/100})$. Let $p$ be a quadratic form on $\R^2$ with $\max_{|e|=1}|p(e)|=1$, and let $y$ be $W_jx$ or $\sg W_j\sg^{-1}x$, or a random direction with law $\nu$ or $\sg_*\nu$. Then $\Prob(|p(e_y)|\le t)\le\La^{132}t^{1/2}$.
+\end{proposition}
+
+\begin{proof}
+For $t>\frac14$ there is nothing to prove. We have $p(e_y)=\alpha_0+\beta_0\cos(2y-\psi)$ with $|\alpha_0|+\beta_0=1$ and $\beta_0\ge0$. By the proof of Lemma~\ref{lem:sublevel} the set $\{y\in\PP:|p(e_y)|\le t\}$ is contained in two arcs of length at most $2\pi t^{1/2}$. We may take arcs of length exactly $2\pi t^{1/2}\ge\exp(-\La^{1/100})$. By Proposition~\ref{prop:base} the probability is at most $4\pi\La^{131}t^{1/2}$.
+\end{proof}
+
+\subsection{Two remarks}\label{subsec:remarks}
+(1) Corollary~\ref{cor:mass} holds, with the same proof, for every fixed number $b_0\in(0,1)$ in place of $\frac14$. Then the condition that $\la$ is small depends on $b_0$. It also holds for the laws of $W_jx$ and $\sg W_j\sg^{-1}x$, $x\in\PP$, $j\ge\La^{1/3}$, in place of $\nu$ and $\sg_*\nu$.
+
+(2) Proposition~\ref{prop:noconc} is stated for balls with respect to the operator norm. Let $\mathrm{dist}$ be a left-invariant Riemannian metric on $\SL_2(\R)$. If two values $W',W''$ of $W_m$ lie in a ball of radius $e^{-m^6}$ for this metric, then $\norm{W''-W'}\le\norm{W'}\,\norm{W'^{-1}W''-1}\le e^{-m^{11/2}}$ for $m\ge m_0$, where $m_0$ now also depends on the metric, because $\norm{W_m}\le e^{m^3}$. So the bound $e^{-c_0m}$ holds for these balls too. If $\la$ is small and $|E|\le2+\la$, the same is true for $\sg W_m\sg^{-1}$ in place of $W_m$, because $\norm\sg^2\le4\La^{2/3}\le4e^m$.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. They were first written in two parts by two AI agents: the material of Sections~\ref{sec:coordinates}--\ref{sec:coincidences} and of the appendix in one part, and the material of Sections~\ref{sec:contraction}--\ref{sec:dos} in the other. Two further AI agents checked one part each, line by line, in hostile audits. They found all statements and proofs valid. They asked for a correction of the credits for the surplus argument, for the treatment of three degenerate cases in Lemma~\ref{lem:nullst}, and for several small additions and changes of wording. All of this has been carried out. Then another AI agent wrote the present text from the two parts, with one notation and with all steps in full. The present text itself has not been audited. The paper is unrefereed, and no human has checked the proofs.
+
+
+\begin{thebibliography}{99}
+
+\bibitem[BG10]{BG10} E.~Breuillard and A.~Gamburd, \emph{Strong uniform expansion in $\mathrm{SL}(2,p)$}, Geom. Funct. Anal. \textbf{20} (2010), no.~5, 1201--1209; arXiv:0911.3022v1, 16~November 2009. We use the numbering of the arXiv version.
+
+\bibitem[Bo04]{Bo04} J.~Bourgain, \emph{On localization for lattice Schr\"odinger operators involving Bernoulli variables}, in: Geometric Aspects of Functional Analysis (Israel Seminar 2002--2003), Lecture Notes in Math. \textbf{1850}, Springer, Berlin, 2004, 77--99. We have not seen this paper. It is quoted from its review by V.~G.~Papanicolaou in zbMATH, \url{https://zbmath.org/1083.35073}.
+
+\bibitem[Bo12]{Bo12} J.~Bourgain, \emph{On the Furstenberg measure and density of states for the Anderson--Bernoulli model at small disorder}, J. Anal. Math. \textbf{117} (2012), 273--295; arXiv:1101.2148v1, 11~January 2011. We use the numbering of the arXiv version.
+
+\bibitem[Bo14a]{Bo14a} J.~Bourgain, \emph{An application of group expansion to the Anderson--Bernoulli model}, Geom. Funct. Anal. \textbf{24} (2014), no.~1, 49--62; arXiv:1307.6867v1, 25~July 2013. We use the numbering of the arXiv version.
+
+\bibitem[Bo14b]{Bo14b} J.~Bourgain, \emph{On the local eigenvalue spacings for certain Anderson--Bernoulli Hamiltonians}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Math. \textbf{2116}, Springer, Cham, 2014, 85--96; arXiv:1308.4562v1, 21~August 2013. We use the numbering of the arXiv version.
+
+\bibitem[Han26]{Han26} Y.~Han, \emph{Poisson statistics for one-dimensional Anderson--Bernoulli Schr\"odinger operators}, arXiv:2610.21268v2, 3~November 2026. Preprint, not refereed.
+
+\bibitem[HV17]{HV17} E.~Hart and B.~Vir\'ag, \emph{H\"older continuity of the integrated density of states in the one-dimensional Anderson model}, Comm. Math. Phys. \textbf{355} (2017), no.~3, 839--863; arXiv:1506.06385v1, 21~June 2015. We use the numbering of the arXiv version.
+
+\bibitem[H1]{H1} S.~Hokanson, with GPT~6.3 Astra, Gemini Neon and Claude, \emph{An entropy criterion for absolute continuity on the real projective line}, \url{https://github.com/shok-ing/maths-2026}, folder \texttt{papers/projective-line-criterion}, commit 1c5569b, 23~December 2026. Not refereed; AI-generated.
+
+\bibitem[H2]{H2} S.~Hokanson, \emph{Site entropy and the regularity of the density of states in the one-dimensional Anderson model}, \url{https://github.com/shok-ing/maths-2026}, folder \texttt{papers/density-of-states-1d}, commit 1c5569b, 23~December 2026. Not refereed; AI-generated.
+
+\bibitem[Kit25]{Kit25} S.~Kittle, \emph{Absolutely continuous Furstenberg measures}, Proc. Lond. Math. Soc. (3) \textbf{131} (2025), no.~1, Paper No.~e70072; arXiv:2305.05757v4, 23~June 2025. We use the numbering of the arXiv version.
+
+\bibitem[KK1]{KK1} S.~Kittle and C.~Kogler, \emph{On $L^p$ density of self-similar measures and Bernoulli convolutions}, arXiv:2611.17277v1, 12~November 2026. Preprint, not refereed; its main idea is attributed to an AI model.
+
+\bibitem[KK2]{KK2} S.~Kittle and C.~Kogler, \emph{Absolute continuity of Furstenberg measures above the entropy threshold}, draft of 19~December 2026, \url{https://github.com/ckkogler/absolute-continuity-of-furstenberg-measures}, commit 81a4abd. Work in progress, not refereed.
+
+\bibitem[Li22]{Li22} J.~Li, \emph{Fourier decay, renewal theorem and spectral gaps for random walks on split semisimple Lie groups}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{55} (2022), no.~6, 1613--1686; arXiv:1811.06484v2, 27~April 2020. We use the numbering of the arXiv version.
+
+\bibitem[P311]{P311} \emph{The Anderson--Bernoulli model at small coupling: a spectral gap in a window of frequencies and the density of states at finite scales}, curated by P.~Ivanisvili, 22~December 2026, \url{https://github.com/paatai/bourgain-problems}, file \texttt{papers/p311-gap-window-anderson-bernoulli.pdf}. Not refereed; AI-generated.
+
+\bibitem[PS1]{PS1} J.~Paik and Y.~Shmalo, \emph{Reverse information and absolute continuity of Furstenberg measures on the projective line}, Zenodo, version~2, 13~December 2026, \href{https://doi.org/10.5281/zenodo.25158053}{doi:10.5281/zenodo.25158053}. Not refereed. By \cite{PS2} the proof was developed by AI agents.
+
+\bibitem[PS2]{PS2} J.~Paik and Y.~Shmalo, \emph{Absolute continuity of Furstenberg measures and barycentric subdivision}, arXiv:2612.37168v1, 22~December 2026. Announcement, not refereed.
+
+\bibitem[SVW98]{SVW98} C.~Shubin, R.~Vakilian and T.~Wolff, \emph{Some harmonic analysis questions suggested by Anderson--Bernoulli models}, Geom. Funct. Anal. \textbf{8} (1998), no.~5, 932--964. We have not seen this paper. It is quoted from \cite{Bo14a}.
+
+\bibitem[ST85]{ST85} B.~Simon and M.~Taylor, \emph{Harmonic analysis on $\mathrm{SL}(2,\mathbf R)$ and smoothness of the density of states in the one-dimensional Anderson model}, Comm. Math. Phys. \textbf{101} (1985), no.~1, 1--19. We have not seen this paper. It is quoted from \cite{Bo12} and \cite{H2}.
+
+\end{thebibliography}
+
+\end{document}

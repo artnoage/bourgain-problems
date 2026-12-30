@@ -79,13 +79,26 @@ Pointer in the status table: Bourgain, J. Anal. Math. 117 (2012); Bourgain, GAFA
 \item C$^{k}$-smooth IDS for special algebraic $\lambda{}$: Bourgain, GAFA 24 (2014) (arXiv:1307.6867, full text): "our Theorem applies in particular if $\lambda{}${}$^{-1}$ is a sufficiently large Pisot number and in this case the Furstenberg measure is absolutely continuous with C$^{k}$-density."
 \item\sloppy Added on 29~December 2026, claimed: absolute continuity of the density of states for every small \(\lambda\). S. Hokanson, "Site entropy and the regularity of the density of states in the one-dimensional Anderson model", GitHub archive shok-ing/maths-2026, commit 1c5569b (December 2026, unrefereed, AI-generated, no formal proof). Theorem~1.1: the density-of-states measure is absolutely continuous on the set of energies where the entropy of the site law exceeds the Lyapunov exponent, and singular on the rest. Corollary~1.2: for each fixed law with finitely many values, for example the fair coin, it is absolutely continuous on the whole line for all sufficiently small \(\lambda\ne0\). This is weaker than a Lipschitz bound: the paper does not show that the density is bounded or continuous.
 \end{itemize}
-\paragraph{What remains}
+\paragraph{What remained before ``Our progress''}
 Lipschitz IDS for generic small $\lambda{}$. This needs non-arithmetic spectral gaps (P263, P311).
 
 Remark (ours, 22~December 2026): For every small \(\lambda\) and energies away from the band edges the integrated density of states is within \(\exp(-\lambda^{-1/12})\) of a \(C^k\) function with norm at most \(\lambda^{-C}\), see the sheet P263, section ``Our progress'', Theorem~2; this says nothing about smaller scales, so it does not give the Lipschitz property. The proof is AI-generated, not refereed, and not checked by a human; another AI agent audited it.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: a complete solution is claimed (29~December 2026). It passed two hostile audits. The independent second proof that this collection asks for is still missing, so the problem counts as partially solved here.}
+
+The answer is yes. There is an absolute constant \(\lambda_0>0\) with the following property. Let \(0<|\lambda|\le\lambda_0\), without any arithmetic condition on \(\lambda\), and let the signs be independent and fair.
+\begin{enumerate}
+\item For \(|E|\le2+|\lambda|\) there is only one stationary measure on the projective line, and it has a density \(f_E\) in the angle with \(\|f_E\|_{L^2}\le|\lambda|^{-2400}\) and \(\|f_E\|_{L^4}\le|\lambda|^{-4800}\).
+\item The integrated density of states satisfies \(|\mathcal N(E)-\mathcal N(E')|\le|\lambda|^{-4800}|E-E'|\) for all real \(E,E'\).
+\item \(\mathcal N\in C^1(\R)\), with \(\mathcal N'(E)=0\) for \(|E|\ge2+|\lambda|\), and \(\mathcal N'(E)=\frac12\sum_{v=\pm1}\int_\R F_E(t)F_E(E-\lambda v-t)\,dt\) with \(F_E(t)=f_E(\arctan t)/(1+t^2)\) for \(|E|\le2+|\lambda|\).
+\end{enumerate}
+
+\emph{Method.} Induction on scales. A spectral gap in a window of frequencies (sheet P311, after Bourgain 2014) gives the first scales. The entropy argument of Paik and Shmalo, which was also used by Kittle and Kogler and by Hokanson, gives all smaller ones; here all bounds are powers of \(1/|\lambda|\) and uniform in \(E\). The size of \(\lambda_0\) is not computed; it is extremely small.
+
+\paragraph{What remains open} \(C^k\) bounds with \(k\to\infty\) as \(\lambda\to0\), which Bourgain also expected, and other site laws.
+
+{\sloppy The proof is written up in the paper ``The integrated density of states of the one-dimensional Anderson--Bernoulli model is Lipschitz at every small coupling'' (38 pages, 2026, \texttt{papers/}\allowbreak\texttt{p183-}\allowbreak\texttt{lipschitz-}\allowbreak\texttt{density-}\allowbreak\texttt{of-}\allowbreak\texttt{states-}\allowbreak\texttt{anderson-}\allowbreak\texttt{bernoulli.pdf}). It was generated using Grok Bot using Grok Build. Two AI agents audited one part of the proof each and found no gap; an audit of the assembled paper is under way. The paper is not refereed, and no human has checked it. The two audited notes and the two reports are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p183} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
