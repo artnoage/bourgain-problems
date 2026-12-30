@@ -79,12 +79,33 @@ Added on 22~December 2026: results on the quantization itself. Here \(Q\) is the
 \item\sloppy General mass (claimed): L.~Zhang, "Mass decomposition at finite-time blow-up for the focusing mass-critical nonlinear Schr\"odinger equation", arXiv:2612.14629v2 (11~December 2026; unrefereed; the author used OpenAI Codex "in developing and checking parts of the mathematical arguments"), Theorem~1.2. For every \(d\ge1\) and every \(H^1\) solution that blows up at \(T<\infty\) there are finitely many points \(a_j\) and a function \(u^*\in L^2\) such that \(|u(t)|^2\rightharpoonup|u^*|^2+\sum_jm_j\delta_{a_j}\), with \(m_j\ge\|Q\|_2^2\), and \(u(t)\to u^*\) in \(L^2\) outside every neighbourhood of these points. This gives the picture of finitely many blow-up points, but not the quantization of the masses \(m_j\).
 \end{itemize}
 \paragraph{What remains}
-the quantization conjecture itself (mass concentrating at blow-up equals k||Q||$_{2}${}$^{2}$) for general solutions. Revised on 22~December 2026: for mass slightly above \(\|Q\|_2^2\) the conjecture is a theorem (see above). For general mass the following remains: the masses \(m_j\) in Zhang's decomposition are integer multiples of \(\|Q\|_2^2\); the solution is smooth outside the points \(a_j\) for smooth data; and an independent check of Zhang's theorem.
+the quantization conjecture itself (mass concentrating at blow-up equals k||Q||$_{2}${}$^{2}$) for general solutions. Revised on 22~December 2026: for mass slightly above \(\|Q\|_2^2\) the conjecture is a theorem (see above). For general mass the following remains: the masses \(m_j\) in Zhang's decomposition are integer multiples of \(\|Q\|_2^2\); the solution is smooth outside the points \(a_j\) for smooth data; and an independent check of Zhang's theorem. Added on 30~December 2026: in the form with integer multiples the first of these statements is false in every dimension \(d\ge2\), see Section~3 (claimed, unrefereed); for \(d=1\), and for stable or generic blow-up, it stays open.
 \paragraph{Most recent source confirming openness}
 Zhang arXiv:2612.14629v2 (December 2026) writes about his theorem: "The mass condition is only the lower bound \(m_j\ge\mathcal M_Q\) for each atom; it is not an integer-multiple quantization statement" (\(\mathcal M_Q=\|Q\|_2^2\)). Martel and Rapha\"el (2018), Section~1.3, state the quantization for larger mass as a conjecture. Barbu-Roeckner-Zhang survey arXiv:2210.17010 (2022): BW-type multi-bubbles "provide new examples for the mass quantization conjecture"; no 2023-2026 resolution found.
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress, 29~December 2026 (passed one hostile audit).}
+
+The first question, in the form \(k\|Q\|_2^2\) quoted above, has a negative answer in every dimension \(d\ge2\).
+
+\emph{Theorem.} Let \(d\ge2\), and let \(Q\) be the ground state.
+\begin{enumerate}
+\item For all large integers \(m\) the equation \(-\Delta W+W=|W|^{4/d}W\) on \(\R^d\) has a solution \(W_m=e^{im\theta}R_m\), where \(\theta\) is the angle in the plane of the first two variables and \(R_m>0\) off the axis, with
+\[\|W_m\|_2^2=c_dm+\frac{c_d'}m+o\Big(\frac1m\Big),\qquad c_d>0,\quad c_d'>0.\]
+For \(d=2\) one has \(8\sqrt3\,\pi m<\|W_m\|_2^2\le8\sqrt3\,\pi m/(1-\frac1{3m^2})\) for every \(m\ge1\).
+\item If \(2m/d\) is an integer, then \(W_m\) is a Schwartz function, and the explicit pseudo-conformal solution built on it has Schwartz data, blows up at one point and concentrates there exactly the mass \(\|W_m\|_2^2\), with no residual mass.
+\item For all these \(m\) outside a set of density zero, \(\|W_m\|_2^2\) is not an integer multiple of \(\|Q\|_2^2\). The same is true for every other unit \(q>0\) in place of \(\|Q\|_2^2\), and for finitely many arithmetic progressions.
+\end{enumerate}
+
+The last part needs no numerical value: numbers \(cm+\varepsilon_m\) with \(0<\varepsilon_m\to0\) cannot stay in a lattice.
+
+\emph{What was known.} The solutions built on arbitrary bound states are classical (Weinstein; F.~Merle, Comm. Math. Phys. 129 (1990), 223--240), and Merle and Rapha\"el (2005) say explicitly that the masses of excited states occur as concentrated masses. Approximate values that are visibly not integer multiples of \(\|Q\|_2^2\) have been in print since 2005 (G.~Fibich, N.~Gavish, X.-P.~Wang, Physica D 211 (2005), 193--220). We found no earlier proof.
+
+\emph{What it does not say.} The solutions are special and must be expected to be unstable. The result does not contradict the theorem of Merle and Rapha\"el for mass slightly above \(\|Q\|_2^2\), nor their conjecture that every blow-up point carries at least the mass \(\|Q\|_2^2\). We know the form \(k\|Q\|_2^2\) of the question only from the two papers of Barbu, R\"ockner, Su and Zhang; the article of 2000 to which they refer was not accessible to us.
+
+\paragraph{What stays open} Dimension one; whether every concentrated mass is a sum of masses of bound states; stable and generic blow-up; the stability of the solutions of Bourgain and Wang.
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof, a list of corrections and the report of the auditor are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p133} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

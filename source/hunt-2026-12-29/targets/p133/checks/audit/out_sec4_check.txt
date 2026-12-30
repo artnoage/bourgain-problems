@@ -1,0 +1,25 @@
+ mu        it  minR      M/(8 sqrt3 pi sqrt(mu))   (T0+mu P0)/P2-1  2P2/F-1    P43/((2mu-2/9)P-23)-1   D/(mu H)
+   0.50   10 -3.65e-18  1.1934963071 (upper 3.000000)   4.95e-14  -4.44e-16  -1.74e-13   1.68564309   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+   1.00 Newton iteration did not converge from this starting guess; row skipped, see sec4_check2.py (continuation in mu)
+   1.50 Newton iteration did not converge from this starting guess; row skipped, see sec4_check2.py (continuation in mu)
+   2.00 Newton iteration did not converge from this starting guess; row skipped, see sec4_check2.py (continuation in mu)
+   3.00    7 -5.42e-20  1.0406272486 (upper 1.125000)   4.11e-14  -9.66e-15  -4.25e-14   1.15911986   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+   4.00   13 -2.67e-19  1.0308939700 (upper 1.090909)   2.00e-13  -8.78e-14  -3.01e-13   1.12205025   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+   6.00   15 -5.04e-19  1.0208620133 (upper 1.058824)   2.70e-13  -1.46e-13  -3.98e-13   1.08309569   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+   9.00   10 -6.92e-19  1.0140116314 (upper 1.038462)   1.29e-13  -5.07e-14  -2.46e-13   1.05605584   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+  16.00   47 -4.25e-19  1.0079223487 (upper 1.021277)  -6.89e-14   6.08e-14   6.35e-14   1.03176236   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+  25.00   20 -1.32e-18  1.0050793041 (upper 1.013514)  -3.10e-13   1.51e-13   4.62e-13   1.02036468   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+  36.00  142 -7.88e-19  1.0035299596 (upper 1.009346)  -5.96e-13   2.94e-13   8.82e-13   1.01414798   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+  64.00   88 -1.91e-18  1.0019867657 (upper 1.005236)   3.02e-13  -9.33e-14  -5.66e-13   1.00795776   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+ 100.00   50 -1.79e-18  1.0012717985 (upper 1.003344)  -2.75e-13   2.51e-13   3.04e-13   1.00509194   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+ 400.00  199 -3.52e-18  1.0003180192 (upper 1.000834)   2.69e-12  -1.30e-12  -3.95e-12   1.00127240   3V<=EY3EY-1-EY2: True  V>=(EY)^2/(9 T0/P0): True
+G strictly decreasing on the sample: True
+1 not converged here, see sec4_check2.py
+2 M = 89.7520717119544  M/|Q|^2 = 7.670529478110403   m(M - 8 sqrt3 pi m) = 5.379404457423902
+3 M = 132.4233829637762  M/|Q|^2 = 11.317370654960111   m(M - 8 sqrt3 pi m) = 5.489486216737532
+4 M = 175.5042158676314  M/|Q|^2 = 14.999211000563585   m(M - 8 sqrt3 pi m) = 5.517907604585957
+5 M = 218.76146433615423  M/|Q|^2 = 18.696128444259273   m(M - 8 sqrt3 pi m) = 5.52770314024059
+6 M = 262.1090883778121  M/|Q|^2 = 22.400769704069848   m(M - 8 sqrt3 pi m) = 5.53187956850843
+8 M = 348.94136806258706  M/|Q|^2 = 29.821763428996647   m(M - 8 sqrt3 pi m) = 5.535121036938108
+10 M = 435.8654763601005  M/|Q|^2 = 37.25060515194186   m(M - 8 sqrt3 pi m) = 5.536289438882704
+20 M = 870.9005699107413  M/|Q|^2 = 74.43024285214045   m(M - 8 sqrt3 pi m) = 5.537501566336687
