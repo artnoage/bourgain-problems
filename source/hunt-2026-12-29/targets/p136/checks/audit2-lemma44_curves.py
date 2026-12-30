@@ -1,13 +1,14 @@
 """Lemma 4.4 (integrated form) and Lemma 4.3(b) on random polygonal curves in the true geometry of the note (B=2, m=4), including curves
 which leave the ball |Q|<r_1, run to other zeros of single locks and come back.  Also the second alternative of Lemma 4.4 (f > -4).
 Evidence only.  All ratios must be >= 1 (4.4), and (excess)/(delta^2) bounded (4.3(b))."""
-import numpy as np, time
+import numpy as np, time, sys
 from scipy.integrate import quad
 from scipy.optimize import brentq
 from true_geometry import Model, R
 
 rng = np.random.default_rng(11)
-B, m, mu, eps0, lock = 2, 4, 1e-3, 1e-7, 1e-4
+B, m, mu, eps0, lock = 2, 4, 1e-3, 1e-7, (float(sys.argv[1]) if len(sys.argv) > 1 else 1e-4)
+nan = [0, 0]
 M = Model(B, m, mu, eps0, lock)
 d = M.nv + 3
 r1 = np.pi / (16 * (B + 1))
@@ -32,7 +33,8 @@ GX, GW = np.polynomial.legendre.leggauss(3)
 t0 = time.time()
 worst = np.inf
 nc = 0
-while time.time() - t0 < 240 and nc < 60:
+ncmax = int(sys.argv[2]) if len(sys.argv) > 2 else 60
+while time.time() - t0 < 240 and nc < ncmax:
     nc += 1
     nseg = rng.integers(1, 4)
     pts = []
@@ -50,6 +52,9 @@ while time.time() - t0 < 240 and nc < 60:
                 Ltot += gw / 8 * M.L(a + t * (b - a), b - a)[0]
     exc = Ltot - R * e @ (pts[-1][M.nv:M.nv + 2] - pts[0][M.nv:M.nv + 2])
     rhs = abs(SS(pts[0][-1], pts[-1][-1], -4.0)) + abs(C(pts[-1][:M.nv]) - C(pts[0][:M.nv]))
+    if not np.isfinite(exc):
+        nan[0] += 1
+        continue
     worst = min(worst, exc / rhs)
 print(f"Lemma 4.4, f=-4: {nc} random polygonal curves, min excess/(right side) = {worst:.3f} (must be >= 1)")
 
@@ -91,5 +96,9 @@ for n in range(40):
     a = np.concatenate([Q, X, [q]]); b = np.concatenate([0 * Q, X + e, [0.0]])
     for (p0, p1) in ((a, b), (np.concatenate([0 * Q, X - e, [0.0]]), a)):
         ex = sum(gw / 2 * M.L(p0 + (gx + 1) / 2 * (p1 - p0), p1 - p0)[0] for gx, gw in zip(GX, GW)) - R
+        if not np.isfinite(ex):
+            nan[1] += 1
+            continue
         mx = max(mx, ex / dl ** 2)
 print(f"Lemma 4.3(b): max excess/delta^2 = {mx:.4f} (bounded by an absolute constant; R/2+... = {R/2:.4f}+O(mu))")
+print(f"lock={lock}: samples without a value of L (iteration failed): {nan[0]} of {nc} curves in 4.4, {nan[1]} of 80 paths in 4.3(b)")

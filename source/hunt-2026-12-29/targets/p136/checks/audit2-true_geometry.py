@@ -113,6 +113,7 @@ def tests(B, m, mu, eps0, lock, ntest=400):
     up = {'d': -np.inf}
     sub = -np.inf
     l412 = [np.inf, -np.inf]
+    nan = [0, 0]
     for n in range(ntest):
         big = n % 2
         Qv = rng.normal(size=M.nv); Qv *= (rng.uniform(0, 6) if big else rng.uniform(0, r1)) / np.linalg.norm(Qv)
@@ -122,6 +123,9 @@ def tests(B, m, mu, eps0, lock, ntest=400):
         v = rng.normal(size=d); v[-1] *= 10.0 ** rng.uniform(-3, 2); v[:M.nv] *= 10.0 ** rng.uniform(-3, 1)
         nv_ = np.sqrt(v[:-1] @ v[:-1] + v[-1] ** 2 / 20)
         Lx, P = M.L(x, v)
+        if not np.isfinite(Lx):
+            nan[0] += 1
+            continue
         l412[0] = min(l412[0], Lx / (R * nv_)); l412[1] = max(l412[1], Lx / (R * nv_))
         e = rng.normal(size=2); e /= np.linalg.norm(e)
         s2 = np.sin(q) ** 2
@@ -167,12 +171,18 @@ def tests(B, m, mu, eps0, lock, ntest=400):
         qd = 20 * vp - mu * dm * (1 + eps0 * fs) * s2
         v = np.concatenate([-Q0, R * e, [qd]])
         Lx, P = M.L(x, v)
+        if not np.isfinite(Lx):
+            nan[1] += 1
+            continue
         lhs = Lx - (R * R + vp * qd)
         worst = max(worst, lhs / (3 * Q0 @ Q0))
     print(f"      (4.17): max of (L - p*.v0)/(3|Q0|^2) = {worst:.4f} (must be <= 1)")
+    print(f"      samples without a value of L (iteration failed): {nan[0]} of {ntest} in the first part, {nan[1]} of {ntest} in (4.17)")
 
 
 if __name__ == "__main__":
     tests(2, 4, 1e-3, 1e-7, 1e-4)
     tests(2, 4, 1e-2, 1e-6, 1e-3)
     tests(3, 4, 1e-3, 1e-8, 1e-4, 200)
+    tests(2, 4, 1e-3, 1e-7, 1e-6)
+    tests(3, 4, 1e-3, 1e-8, 1e-6, 200)
