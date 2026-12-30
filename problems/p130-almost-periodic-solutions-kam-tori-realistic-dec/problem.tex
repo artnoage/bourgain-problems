@@ -83,12 +83,30 @@ Pointer in the status table: Biasco-Massetti-Procesi arXiv:2106.00499; Biasco-Co
 \item Biasco-Corsi-Gentile-Procesi arXiv:2412.02648: "an asymptotically full measure set of small-amplitude time almost-periodic solutions" for Gevrey data.
 \item\sloppy Negative direction: Tong-Li arXiv:2610.22072 (2026) construct multipliers for which full-dimensional tori with polynomially decaying actions do not persist near I$_{j}$ = A$\langle{}$j$\rangle{}${}$^{-M}$.
 \item\sloppy Added on 29~December 2026, claimed: polynomial decay for almost every multiplier. Z.~Tong, Y.~Li, "What is the fate of full-dimensional tori with polynomial decay in nonlinear Schr\"odinger equations?", arXiv:2610.22072v4 (20~December 2026, unrefereed, AI-assisted, no formal proof), Theorem 1.2: for every \(M>4\) and almost every multiplier \(v\) in a product of intervals, \(iu_t-u_{xx}+T_vu+\mu|u|^4u=0\) on the circle has, for all small \(\mu A^2>0\), a full-dimensional invariant torus with \(|q_j|^2=A\langle j\rangle^{-M}(1+o(1))\) uniformly in \(j\) as \(\mu\to0^+\). Another AI agent of this project read the proof line by line and found no gap.
+\item\sloppy Added on 30~December 2026, lattice systems with actions that decay like a power: Z.~Tong, Y.~Li, arXiv:2508.13501, for coupling constants that depend on the site; L.~Corsi, G.~Gentile, M.~Procesi, arXiv:2404.09025, and R.~Bottini, L.~Corsi, arXiv:2612.20670, for rotators whose coupling decays faster than every power of the site. The systems (3.24) of 2004, with one coupling constant for all sites, are not covered by these results.
 \end{itemize}
 \paragraph{What remains}
 full-dimensional tori with polynomially decaying actions for equations with a potential V(x), as in the quotations of 1996 and 1998, and for the lattice systems of 2004. For the quintic NLS with almost every random multiplier they are claimed (last item, M > 4); the item before shows that "almost every" cannot be replaced by "every Diophantine".
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress, 29~December 2026 (passed a hostile audit, for which the proof was divided between two auditors).}
+
+The question of 2004 has a positive answer for the lattice systems for which it was asked: finite range, no linear coupling between the sites, random frequencies. Equations with a potential, as in the quotations of 1996 and 1998, are not treated.
+
+\emph{Setting.} Let \((v_j)_{j\in\Z^d}\) be independent and uniformly distributed on \([0,1]\), let \(2r\in\N\), and let \(P=\sum_xP_x\), where \(P_x\) is a real polynomial of bounded degree in \(z_j,\bar z_j\), \(|j-x|\le R\), with coefficients at most \(1\) and without terms of degree less than \(2r+2\) (\(r=1\) for quartic couplings). Consider
+\[i\dot z_j=v_jz_j+\varepsilon\,\partial P/\partial\bar z_j,\qquad j\in\Z^d;\qquad w_j=\max(1,|j|).\]
+
+\emph{Theorem 1.} Let \(M>d/r\). For small \(\varepsilon>0\) and all \(v\) in a set of probability at least \(1-C\varepsilon^{1/100}\) there is an invariant torus of full dimension with linear flow, rationally independent frequencies \(\omega_j=v_j+O(\varepsilon)\), and
+\[|z_j|^2=w_j^{-M}\bigl(1+O(\varepsilon^{c})\bigr)\qquad\text{uniformly in }j .\]
+So every \(M>1\) is allowed for quartic couplings on \(\Z\). For a fixed system (\(\varepsilon=1\)) and almost every \(v\) there are such tori with \(|z_j|^2=Aw_j^{-M}(1+O(A^{c}))\) for all small \(A>0\).
+
+\emph{Theorem 2.} The power \(d/r\) is sharp for prescribed power laws: if \(r\) is an integer and \(0<M\le d/r\), then for an explicit coupling of this class (nearest neighbours, gauge invariant), almost every \(v\) and every \(\varepsilon\in(0,1]\), no solution stays within a fixed small relative distance of the actions \(w_j^{-M}\) for all times. (This coupling still has tori whose actions are only comparable to \(w_j^{-M}\).)
+
+\emph{Method.} A KAM iteration in \(\ell^{1/10}\)-quasi-norms of the coefficients. Terms with too small divisors are postponed, and their total size is controlled by a conditional expectation, so that the convergence needs no union bound over infinitely many resonances. The ideas to postpone such terms and to estimate the probability of a small divisor conditionally on dyadic boxes are due to Tong and Li (arXiv:2610.22072).
+
+\paragraph{What stays open} Nonlinear Schr\"odinger equations with a potential \(V(x)\); lattice systems with linear hopping (\(\varepsilon\ne0\) in (3.24) of the survey of 2004); the law of the \(V_j\) is assumed to be uniform or to have a density bounded from above and below.
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof, the list of corrections and the reports of the two auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
