@@ -1,4 +1,4 @@
-*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). Three independent AI agents audited this text and divided it: `AUDIT-1-DIMENSION-3.md` (Sections 1 to 5), `AUDIT-2-DIMENSION-3.md` (Sections 6 to 10 and Appendix A), `AUDIT-3-DIMENSION-3.md` (Sections 2.1 to 2.3, 11 and Appendix B). The sha256 of the original file is bb865e99fca3f41c3dac240e60213e0bdebab9686028d96d11cbd3a90fa2d890; line numbers in the reports refer to it. Only this heading with the list of corrections was added. The proof is unrefereed and has not been checked by a human.*
+*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). Three independent AI agents audited this text and divided it: `AUDIT-1-DIMENSION-3.md` (Sections 1 to 5), `AUDIT-2-DIMENSION-3.md` (Sections 6 to 10 and Appendix A), `AUDIT-3-DIMENSION-3.md` (Sections 2.1 to 2.3, 11 and Appendix B). The sha256 of the original file is bb865e99fca3f41c3dac240e60213e0bdebab9686028d96d11cbd3a90fa2d890; line numbers in the reports refer to it. Only this heading with the list of corrections was added. The proof is written up in the paper `papers/p344-lossless-decoupling-paraboloid-three-dimensions.pdf` (63 pages), which three further AI agents audited (`AUDIT-PAPER-DIMENSION-3-A.md`, `-B.md`, `-C.md`). The proof is unrefereed and has not been checked by a human.*
 
 *"The note" (or "the project's note") in the text is an earlier version of the paper `papers/p344-lossless-subcritical-decoupling-paraboloid` of this collection, and `AUDIT_OF_NOTE.md` is the file `AUDIT.md` of this folder.*
 
@@ -13,6 +13,7 @@
 7. *Clarifications.* Section 2.1: K(ρ) ≤ (max #Θ)^q < ∞. Lemma 4.2(a): choose r ∈ 2^**Z** with ½min(R,r_+) < r ≤ min(R,r_+); lightness is assumed for the label mass 𝔪_F of F, and 𝔪 ≤ C𝔪_F gives the bound with β′. Lemma 4.4: each window occurs in at most C pairs; |k_A|²/a_A is read as 0 where a_A = 0. The conditions on the factor A in the bound for Σ_𝒢 w (Appendix A) and "b₂ is small" after (B.7) are not needed.
 8. *Notation.* μ in Section 3.5 is an absolute constant, fixed before κ and σ; Appendix B has its own μ(p). The letters λ, ω, k, ρ and 𝓡 are used with two meanings.
 9. *Section 11, size of the constant.* "Not explicit" is right. `AUDIT-3-DIMENSION-3.md`, Section 7.1, replaces the compactness argument in Lemma B.4 by a quantitative one.
+10. *Section 11, pruning.* In the papers of Guth, Maldague and Wang and of J. Du (n = 2, exponent 6) the pieces that are too large contribute little at the points under consideration. In the present proof they can be the main part. They are kept and enter the trilinear inequality; only the rest is estimated with the L⁴ theorem.
 
 ---
 
