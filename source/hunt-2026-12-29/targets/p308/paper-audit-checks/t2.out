@@ -1,0 +1,9 @@
+Lemma 19 (i): sup |E[chi_d w]| found: 0.640 at d=100, Z=-166+1.13j
+Lemma 19 (ii): sup of (majorant)/(eps+1/d) found: 1.63
+Lemma 20, d=2.0: max (E Q - Q_S)/(rhs without C_5) = 0.021;  max (E Q - Q_S)/M_U = 0.100 (random systems, 80 samples)
+Lemma 20, d=10.0: max (E Q - Q_S)/(rhs without C_5) = -0.039;  max (E Q - Q_S)/M_U = -0.040 (random systems, 80 samples)
+Lemma 20, d=50.0: max (E Q - Q_S)/(rhs without C_5) = -0.159;  max (E Q - Q_S)/M_U = -0.051 (random systems, 80 samples)
+
+real	0m55.792s
+user	0m37.908s
+sys	0m4.440s

@@ -1,0 +1,41 @@
+points in T1: 2778513  points in X: 5231769
+(5): 1/4 <= |q12|                                            max lhs/rhs =    0.7349   cases 1500
+(1)                                                          max lhs/rhs =    1.3280   cases 9000000
+(2a)                                                         max lhs/rhs =    0.8574   cases 18000000
+(2b)                                                         max lhs/rhs =    0.9108   cases 18000000
+(3)                                                          max lhs/rhs =    0.7859   cases 9000000
+Step A (lam=1e+05): D <= 5.1                                 max lhs/rhs =    0.1716   cases 1196725
+Step A (lam=1e+05): |t1-z1| <= 1.01 D                        max lhs/rhs =    0.9932   cases 1196725
+Step A (lam=1e+05): 0.99 D <= |t1-z1|                        max lhs/rhs =    0.9931   cases 1196725
+Step B (lam=1e+05): |q1|,|q2| < delta                        max lhs/rhs =    1.0000   cases 2801097
+Step B (lam=1e+05): 1/(9 delta) <= max|Gkk|                  max lhs/rhs =    0.3762   cases 1495
+Step C (lam=1e+05): |Bkk(t0)| <= 2                           max lhs/rhs =    0.4137   cases 2801097
+Step C (lam=1e+05): |det B(t0)| <= 18 delta                  max lhs/rhs =    0.1257   cases 2801097
+Step C (lam=1e+05): |B12| <= 3                               max lhs/rhs =    0.2757   cases 1495
+Step B (lam=1e+05): |S_k| <= 4 delta                         max lhs/rhs =    0.5030   cases 1495
+(9) (lam=1e+05): (|a|^2+|c|^2)/int n  [value]                max lhs/rhs =    0.8863   cases 1495
+Step A (lam=1e+06): D <= 5.1                                 max lhs/rhs =    0.1716   cases 947642
+Step A (lam=1e+06): |t1-z1| <= 1.01 D                        max lhs/rhs =    0.9911   cases 947642
+Step A (lam=1e+06): 0.99 D <= |t1-z1|                        max lhs/rhs =    0.9910   cases 947642
+Step B (lam=1e+06): |q1|,|q2| < delta                        max lhs/rhs =    1.0000   cases 1634553
+Step B (lam=1e+06): 1/(9 delta) <= max|Gkk|                  max lhs/rhs =    0.4376   cases 1353
+Step C (lam=1e+06): |Bkk(t0)| <= 2                           max lhs/rhs =    0.4136   cases 1634553
+Step C (lam=1e+06): |det B(t0)| <= 18 delta                  max lhs/rhs =    0.1550   cases 1634553
+Step C (lam=1e+06): |B12| <= 3                               max lhs/rhs =    0.2757   cases 1353
+Step B (lam=1e+06): |S_k| <= 4 delta                         max lhs/rhs =    0.5013   cases 1353
+(9) (lam=1e+06): (|a|^2+|c|^2)/int n  [value]                max lhs/rhs =    0.8863   cases 1353
+Step A (lam=1e+07): D <= 5.1                                 max lhs/rhs =    0.1706   cases 634146
+Step A (lam=1e+07): |t1-z1| <= 1.01 D                        max lhs/rhs =    0.9904   cases 634146
+Step A (lam=1e+07): 0.99 D <= |t1-z1|                        max lhs/rhs =    0.9903   cases 634146
+Step B (lam=1e+07): |q1|,|q2| < delta                        max lhs/rhs =    1.0000   cases 796119
+Step B (lam=1e+07): 1/(9 delta) <= max|Gkk|                  max lhs/rhs =    0.4258   cases 1195
+Step C (lam=1e+07): |Bkk(t0)| <= 2                           max lhs/rhs =    0.4135   cases 796119
+Step C (lam=1e+07): |det B(t0)| <= 18 delta                  max lhs/rhs =    0.1457   cases 796119
+Step C (lam=1e+07): |B12| <= 3                               max lhs/rhs =    0.2757   cases 1195
+Step B (lam=1e+07): |S_k| <= 4 delta                         max lhs/rhs =    0.5007   cases 1195
+(9) (lam=1e+07): (|a|^2+|c|^2)/int n  [value]                max lhs/rhs =    0.8863   cases 1195
+Step C: max of int_{S1xS2} n/(delta int n) = 15.750420846891604
+
+real	18m4.646s
+user	1m56.399s
+sys	1m47.425s

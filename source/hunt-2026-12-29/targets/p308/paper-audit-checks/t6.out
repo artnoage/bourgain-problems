@@ -1,0 +1,28 @@
+3000 random environments (half of them true lattice systems, potentials from 1e-3 to 1e2.5) and 87 near-extremal ones
+inequality (lhs <= rhs)                           max (lhs-rhs)/scale  max lhs/rhs    cases
+F1a: 1 <= Im nu0                                            -5.34e-03       0.9841     3087
+F1b: |nu0| <= 4                                             -1.15e-01       0.7672     3087
+F4: B = B0 + kk^T/nu0 (error)                               -1.43e-07       0.0000     3087
+F4: b_x = k/nu0 (error)                                     -1.12e-07       0.0000     3087
+F2                                                          -1.86e-04       0.9795     9261
+(6.11)                                                      -2.19e-08       1.0000     9261
+2nd: |V0| >= 1/4                                            -4.81e-02       0.7672     3087
+F3 (error)                                                  -2.16e-06       0.0000   101210
+2nd (1)                                                     -5.82e-03       0.9545   202420
+2nd (3)                                                     -2.33e-05       0.9933   202420
+2nd (2)                                                     -7.09e-04       0.9649   101210
+2nd (4)                                                     -1.96e-08       0.9455   101210
+2nd (5a): |G^(i)(y_o,y_o)| <= 4                             -2.34e-02       0.9486   202420
+2nd (5b)                                                    -5.71e-03       0.9212   202420
+2nd (5c): |V^(i)| <= 1                                      -3.48e-03       0.9896   202420
+2nd: V - V^(i) = rho^2/G (error)                            -2.01e-06       0.0000   202420
+Step 2: Im nu1 >= 1                                         -1.35e-03       0.9959   364641
+Step 2: |nu1| <= 3 rho                                      -2.71e-01       0.5669   364641
+Step 2: |kh/nu1|^2 <= T                                     -5.26e-04       0.9933   364641
+Step 2: |kh-(1-kap/th)|^2 <= 2 Im Z0                        -4.22e-07       0.9974   364641
+Step 2: |Z1-Z0| <= |kh|^2                                   -7.10e-06       0.9896   364641
+(6.12) (error)                                              -1.20e-06       0.0000   364641
+
+real	1m21.562s
+user	0m34.801s
+sys	0m0.171s

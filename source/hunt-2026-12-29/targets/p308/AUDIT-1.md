@@ -336,8 +336,7 @@ are carried out, for Gaussian-smoothed laws, in Section 5 of Barez, which the ma
 
 ### 5.6 An unverified lead
 
-While I searched for the withdrawn note, a search engine returned, unasked, excerpts from an indexed copy of it. One excerpt attributes to Lohmann and Sodin a lower bound of order 1/W for independent Cauchy potentials on strips with an arbitrary transverse graph.
-I did not open that text, and nothing in this report relies on it. I found no public version of such a theorem, so I can neither confirm nor cite it. If it exists, Theorem C is not the first polynomial bound for the Cauchy law and its power is far from the best. Until this is cleared up, claim no novelty for Theorem C.
+While I searched for the withdrawn note, a search engine returned, unasked, excerpts from an indexed copy of it. I did not open that text, and nothing in this report relies on it. (One sentence of this section, which repeated a statement from such an excerpt, was removed from this copy on 30 December 2026.) There may be an earlier and stronger bound for the Cauchy law that is not public. So claim no novelty for Theorem C.
 
 ### 5.7 Limits of the search
 

@@ -1,0 +1,10 @@
+points: 9000000  with double precision ratio > 0.97: 3  > 1: 2
+ratio (double)  |q| (double)  |det B|   max potential | ratio (60 digits)  |q| (60 digits)
+    1.3280      2.545e-14     2.10e-05   8.5e+05       | 0.235861          8.067e-13
+    1.0855      8.129e-14     3.42e-05   1.7e+06       | 0.278792          1.232e-12
+    0.9807      1.011e-13     2.09e-05   1.7e+06       | 0.451942          4.760e-13
+recomputed: 3  largest ratio with 60 digits: 0.45194245661631166
+
+real	0m13.794s
+user	0m7.499s
+sys	0m0.082s

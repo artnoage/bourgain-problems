@@ -1,0 +1,16 @@
+Lemma 22: min (#candidate blocks in the ball)/(mu^2/100) = 4.08 (>= 1 required)
+Lemma 22 / Section 6.5: overlaps between different sets U+ for W = 8..59: 0
+Lemma 17: a box meets at most 130 boxes (paper: 195);  Lemma 18: a site is in at most 56 boxes z+B_3l (paper: 56)
+Lemma 17 Step 2: density of good points 1.0, blocks single (0.0): min cost/#good = 19.06 (>= 0.25 required)
+Lemma 17 Step 2: density of good points 1.0, blocks 2x2 (0.25): min cost/#good = 10.00 (>= 0.25 required)
+Lemma 17 Step 2: density of good points 0.9, blocks 2x2 (0.25): min cost/#good = 9.22 (>= 0.25 required)
+Lemma 17 Step 2: density of good points 0.6, blocks 2x2 (0.2): min cost/#good = 13.36 (>= 0.25 required)
+Lemma 17 Step 2: density of good points 0.8, blocks single (1.0): min cost/#good = 20.67 (>= 0.25 required)
+Lemma 17 Step 2: density of good points 0.97, blocks 2x2 (2.0): min cost/#good = 8.80 (>= 0.25 required)
+Lemma 15, l=3: density of O 0.22; dim of the kernel [19, 15, 23, 19]; its largest value on B_l 1.9e-14 (0 required)
+Lemma 15, l=4: density of O 0.23; dim of the kernel [22, 19, 18, 19]; its largest value on B_l 1.9e-14 (0 required)
+Lemma 15, l=5: density of O 0.23; dim of the kernel [19, 18, 18, 20]; its largest value on B_l 1.8e-14 (0 required)
+
+real	1m20.591s
+user	0m44.978s
+sys	0m0.692s

@@ -1,0 +1,7 @@
+seed 12 lambda=    10  sup R found = 6.9213e-01   lambda*R = 6.921  lambda^(1/2)*R = 2.189  (M=7, E=-0.93)
+seed 12 lambda=    30  sup R found = 2.2856e-01   lambda*R = 6.857  lambda^(1/2)*R = 1.252  (M=7, E=0.60)
+Traceback (most recent call last):
+  File "t3_twovar.py", line 212, in <module>
+    print(f'seed {seed} lambda={lam:6d}  sup R found = {bestall[0]:.4e}   lambda*R = {lam * bestall[0]:.3f}  lambda^(1/2)*R = {lam ** 0.5 * bestall[0]:.3f}  (M={bestall[2]}, E={bestall[3]:.2f})', flush=True)
+                                                                                                                                                                 ~~~~~~~^^^
+IndexError: tuple index out of range

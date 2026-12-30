@@ -1,0 +1,20 @@
+Lemma 12/13, (3.4), (6.5), (6.6): largest errors
+   unitary    4.08e-15
+   sym        3.70e-15
+   imG        3.43e-16
+   Qcomm      8.44e-15
+   closing    1.91e-14
+   m          1.44e-15
+   Ew         1.06e-15
+   Ew2        1.12e-14
+   engid      7.11e-15
+   wZ         9.82e-15
+   Delta      7.57e-15
+   Xbound     2.22e-16
+   sumshare   3.55e-15
+(3.8): |4T_N - Q| max 1.3e-15;  max(4T_N - W) = 0.00 (<= 0 required);  Prop 14 identity error 5.7e-16;  (3.10) lhs/rhs max 0.654
+Prop 11 Step 2: block formulas, relative error 2.2e-14;  s_W / bracket, max 0.620 (<= 1 required)
+
+real	0m3.721s
+user	0m2.184s
+sys	0m0.058s

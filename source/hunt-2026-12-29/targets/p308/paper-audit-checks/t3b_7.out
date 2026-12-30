@@ -1,0 +1,7 @@
+seed 7 M=8 lambda=     5: sup R >= 1.0000e+00  lambda*R =    5.000  lambda^(1/2) R =   2.236  lambda^(1/7) R =  1.2585  lambda*R/log(lambda) = 3.107  E=0.31  [9 s]
+seed 7 M=8 lambda=    10: sup R >= 6.0782e-01  lambda*R =    6.078  lambda^(1/2) R =   1.922  lambda^(1/7) R =  0.8446  lambda*R/log(lambda) = 2.640  E=0.12  [32 s]
+seed 7 M=8 lambda=    20: sup R >= 2.4895e-01  lambda*R =    4.979  lambda^(1/2) R =   1.113  lambda^(1/7) R =  0.3819  lambda*R/log(lambda) = 1.662  E=0.97  [78 s]
+seed 7 M=8 lambda=    40: sup R >= 1.2550e-01  lambda*R =    5.020  lambda^(1/2) R =   0.794  lambda^(1/7) R =  0.2126  lambda*R/log(lambda) = 1.361  E=0.94  [101 s]
+seed 7 M=8 lambda=    80: sup R >= 5.3654e-02  lambda*R =    4.292  lambda^(1/2) R =   0.480  lambda^(1/7) R =  0.1003  lambda*R/log(lambda) = 0.980  E=0.93  [138 s]
+seed 7 M=8 lambda=   160: sup R >= 2.0944e-02  lambda*R =    3.351  lambda^(1/2) R =   0.265  lambda^(1/7) R =  0.0432  lambda*R/log(lambda) = 0.660  E=0.93  [183 s]
+seed 7 M=8 lambda=   320: sup R >= 7.9784e-03  lambda*R =    2.553  lambda^(1/2) R =   0.143  lambda^(1/7) R =  0.0182  lambda*R/log(lambda) = 0.443  E=0.92  [216 s]
