@@ -1,0 +1,15 @@
+m=0 third: [11.700896524559653878610236, 11.700896524559653878654870] inside claim: True; meets program 1: True; meets program 2: True
+m=1 third: [48.298349856168445434594736, 48.298349856168445434621333] inside claim: True; meets program 1: True; meets program 2: True
+      ratio: [4.127747797341202721818346, 4.127747797341202721836365] inside claim: True; no integer: True; meets program 2: True
+m=2 third: [89.752071711964434433160666, 89.752071711964434433168275] inside claim: True; meets program 1: True; meets program 2: True
+      ratio: [7.670529478111261422125125, 7.670529478111261422155035] inside claim: True; no integer: True; meets program 2: True
+m=3 third: [132.423382963786470154496213, 132.423382963786470154598528] inside claim: True; meets program 1: True; meets program 2: True
+      ratio: [11.317370654960990728548765, 11.317370654960990728600681] inside claim: True; no integer: True; meets program 2: True
+m=4 third: [175.504215867630064838484034, 175.504215867630064838510346] inside claim: True; meets program 1: True; meets program 2: True
+      ratio: [14.999211000563472569108917, 14.999211000563472569168382] inside claim: True; no integer: True; meets program 2: True
+15 - ratio(4) >= 0.000788999436527430831617
+program 2, m=0: upper bound of R(r1) = 2.697203e-11; < 1e-10: True
+program 2, m=1: upper bound of R(r1) = 1.947024e-11; < 1e-10: True
+program 2, m=2: upper bound of R(r1) = 9.731655e-12; < 1e-10: True
+program 2, m=3: upper bound of R(r1) = 3.569234e-11; < 1e-10: True
+program 2, m=4: upper bound of R(r1) = 1.685535e-11; < 1e-10: True

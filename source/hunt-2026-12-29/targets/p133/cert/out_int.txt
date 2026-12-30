@@ -1,0 +1,8 @@
+k = 0: zeros (A) 0, (B) 0 with H < 0, (C) 1;  mass in [11.7008965245596538785991, 11.7008965245596538786552]
+k = 1: zeros (A) 1, (B) 1 with H < 0, (C) 2;  mass in [77.1728792768259163702802, 77.1728792768259164015967]
+k = 2: zeros (A) 2, (B) 2 with H < 0, (C) 3;  mass in [195.8460984048710312832024, 195.8460984048710481490865]
+k = 3: zeros (A) 3, (B) 3 with H < 0, (C) 4;  mass in [367.3620791075549128328839, 367.3620791075639714060963]
+ratio 1/0 in [6.59546720329023717878, 6.59546720329023718150]:  strictly between 6 and 7, not an integer
+ratio 2/0 in [16.73770022611505938926, 16.73770022611506083077]:  strictly between 16 and 17, not an integer
+ratio 3/0 in [31.39606254413740721458, 31.39606254413818139245]:  strictly between 31 and 32, not an integer
+ALL CHECKS PASSED  (22.9 s, CPU 22.9 s)

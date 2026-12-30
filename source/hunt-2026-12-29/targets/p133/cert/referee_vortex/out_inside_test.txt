@@ -1,0 +1,14 @@
+calls of inside:
+   inside((lo, PI_DEN * ONE), (hi, PI_DEN * ONE), claim)
+   inside((M[m][0], M[0][1]), (M[m][1], M[0][0]), st['ratio'])
+inside against exact fractions: 200000 cases, 0 differences
+m = 0: (A) R > 0 on (0,24], (B) R'(r_-) > 0 at r_- = 60.0, (C) R(r_+) < 0 at r_+ = 59.375;  mass in [11.7008965245596538785991, 11.7008965245596538786552]
+m = 1: (A) R > 0 on (0,26], (B) R'(r_-) > 0 at r_- = 61.125, (C) R(r_+) < 0 at r_+ = 61.5;  mass in [48.2983498561684454345898, 48.2983498561684454346215]
+m = 2: (A) R > 0 on (0,28], (B) R'(r_-) > 0 at r_- = 62.25, (C) R(r_+) < 0 at r_+ = 61.625;  mass in [89.7520717119644344331598, 89.7520717119644344331683]
+m = 3: (A) R > 0 on (0,28], (B) R'(r_-) > 0 at r_- = 62.375, (C) R(r_+) < 0 at r_+ = 61.875;  mass in [132.4233829637864701544847, 132.4233829637864701545988]
+m = 4: (A) R > 0 on (0,30], (B) R'(r_-) > 0 at r_- = 61.75, (C) R(r_+) < 0 at r_+ = 62.5;  mass in [175.5042158676300648384831, 175.5042158676300648385104]
+m = 0: mass inside (Fractions): True
+m = 1: mass inside (Fractions): True; ratio inside (Fractions): True; 4 wrong claims rejected: True; old checks equivalent: True
+m = 2: mass inside (Fractions): True; ratio inside (Fractions): True; 4 wrong claims rejected: True; old checks equivalent: True
+m = 3: mass inside (Fractions): True; ratio inside (Fractions): True; 4 wrong claims rejected: True; old checks equivalent: True
+m = 4: mass inside (Fractions): True; ratio inside (Fractions): True; 4 wrong claims rejected: True; old checks equivalent: True

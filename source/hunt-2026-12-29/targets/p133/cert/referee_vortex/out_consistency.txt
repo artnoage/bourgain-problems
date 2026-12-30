@@ -1,0 +1,14 @@
+versions: 3.12.3 python-flint 0.9.0 FLINT 3.6.0
+n_m, r_1, decimals of alpha_m agree in text, JSON, outputs: True
+intervals of the theorem: text = JSON: True
+  m=1: claimed ratio width 1.0e-18, quotient of claimed masses has width 7.1e-17
+  m=2: claimed ratio width 2.0e-18, quotient of claimed masses has width 1.3e-16
+  m=3: claimed ratio width 1.0e-17, quotient of claimed masses has width 1.9e-16
+  m=4: claimed ratio width 1.0e-17, quotient of claimed masses has width 2.6e-16
+printed enclosures of both programs lie strictly inside the intervals of the theorem and intersect: True
+15 - ratio(4) > 0.00078899943652743 > 0.000788: True
+R(r1) printed < 1e-10: True 5
+PI_LO/PI_DEN < pi < (PI_LO+1)/PI_DEN: True  and with Arb: True
+-O: verify_vortex_arb.py exit 1 all checks are assert statements: run without -O
+-O: verify_vortex_int.py exit 1 all checks are assert statements: run without -O
+python-flint semantics (certain comparisons, outward radius, union, upper, abs_upper, str): as needed

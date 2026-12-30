@@ -1,6 +1,6 @@
 *Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). This is version 2 of the text, sha256 676a0c3d9853909ce20df310e79b96672137eb5640179032a0679523056740c5; only this heading was added. An independent AI agent audited Sections 1 to 5, 7 and 8 and the statements about the literature (`AUDIT.md`): every theorem there is correct. The proofs are unrefereed and have not been checked by a human.*
 
-**Not audited:** Section 6 (Theorem 3, computer-assisted), Corollary 4(c), and Appendices A and B (Theorem 9, Corollary 10, Theorem 11). A revised text of the appendices was audited later: `NOTE-TWO-FURTHER-THEOREMS.md`, `AUDIT-TWO-FURTHER-THEOREMS.md`. The result recorded in this collection does not use any of these parts.
+**Not audited:** Section 6 (Theorem 3, computer-assisted; its programs, data and detailed texts are in the folder `cert/`, which was added later), Corollary 4(c), and Appendices A and B (Theorem 9, Corollary 10, Theorem 11). A revised text of the appendices was audited later: `NOTE-TWO-FURTHER-THEOREMS.md`, `AUDIT-TWO-FURTHER-THEOREMS.md`. The result recorded in this collection does not use any of these parts.
 
 **Corrections.** The author's own list with old and new text is `CORRECTIONS.md`; the findings of the audit are F1 to F11 in `AUDIT.md`. The most important ones:
 

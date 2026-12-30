@@ -1,0 +1,8 @@
+m = 2, alpha = midpoint, r1 = 28; two starts r0 = 1/2, 5/8 differ by 1.02e-80 ; largest GBS error estimate 1.72e-83
+   R(r1)  = 9.731655325823933e-12  program 1: ('9.7316553e-12', '2.59e-20')  inside: True
+   R'(r1) = -9.927895078475026e-12  program 1: ('-9.9278951e-12', '2.16e-20')  inside: True
+   2 pi int_0^r1 R^2 r dr = 89.7520717119644344331598133052  program 1 (with tail): ('89.75207171196443443316', '8.30e-21')  inside: True
+   tail bound 2 pi U^2 (r1/2k + 1/4k^2) = 8.4795e-21  Pohozaev defect int R^2 r - (1/2) int R^4 r on (0,r1): -1.3229e-21
+   alpha_-: at r_- = 249/4: R = 1.8737735e-26, R' = 1.77912325836e-27; program 1: ('1.7791e-27', '2.33e-32'), inside: True; R > 0 at all grid points: True ; first grid point with R' > 0: 62.25
+   alpha_+: at r_+ = 493/8: R = -1.57866906905e-28, R' = -3.1744287e-26; program 1: ('-1.5787e-28', '3.10e-33'), inside: True; R' < 0 at all grid points: True ; first grid point with R < 0: 61.625
+   (22.7 s)

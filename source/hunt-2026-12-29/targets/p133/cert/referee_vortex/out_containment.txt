@@ -1,0 +1,9 @@
+arb  as programmed                              150 trials: Lemma 4 violated 0, Lemma 3 violated 0;  largest |error|/radius: 0.107, 0.013
+arb  remainders divided by 50                   40 trials: Lemma 4 violated 2, Lemma 3 violated 0;  largest |error|/radius: 4.890, 0.602
+int  as programmed                              200 trials: Lemma 5 violated 0;  largest |error|/bound: 1.000
+int  defect d divided by 5                      60 trials: Lemma 5 violated 1;  largest |error|/bound: 1.041
+int  factor (s/(s+1))^(2m+1) -> squared         200 trials: Lemma 5 violated 6;  largest |error|/bound: 1.134
+
+real	0m24.542s
+user	0m24.533s
+sys	0m0.008s

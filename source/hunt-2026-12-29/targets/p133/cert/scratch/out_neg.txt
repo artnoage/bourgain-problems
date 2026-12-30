@@ -1,0 +1,16 @@
+int 0 1 rejected: assert zm == k and abs(um) > eum and 2*(abs(vm)+evm)**2*ONE**2+(abs(um)+eum)**4 < 2*(abs(um)-eum)**2*ONE**2
+arb 0 1 rejected: assert zm == k and Hm < 0
+int 0 -1 rejected: assert zp >= k+1
+arb 0 -1 rejected: assert zp >= k+1
+int 1 1 rejected: assert zm == k and abs(um) > eum and 2*(abs(vm)+evm)**2*ONE**2+(abs(um)+eum)**4 < 2*(abs(um)-eum)**2*ONE**2
+arb 1 1 rejected: assert zm == k and Hm < 0
+int 1 -1 rejected: assert zp >= k+1
+arb 1 -1 rejected: assert zp >= k+1
+int 2 1 rejected: assert zm == k and abs(um) > eum and 2*(abs(vm)+evm)**2*ONE**2+(abs(um)+eum)**4 < 2*(abs(um)-eum)**2*ONE**2
+arb 2 1 rejected: assert zm == k and Hm < 0
+int 2 -1 rejected: assert zp >= k+1
+arb 2 -1 rejected: assert zp >= k+1
+int 3 1 rejected: assert zm == k and abs(um) > eum and 2*(abs(vm)+evm)**2*ONE**2+(abs(um)+eum)**4 < 2*(abs(um)-eum)**2*ONE**2
+arb 3 1 rejected: assert zm == k and Hm < 0
+int 3 -1 rejected: assert zp >= k+1
+arb 3 -1 rejected: assert zp >= k+1
