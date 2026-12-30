@@ -1,0 +1,1324 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amssymb,mathtools,enumitem,etoolbox}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Invariant tori of full dimension for the cubic wave equation with a random potential},
+  pdfauthor={Curated by Paata Ivanisvili}}
+
+% The author line is printed as it is written, not in capitals.
+\makeatletter
+\patchcmd{\@setauthors}{\MakeUppercase{\authors}}{\authors}{}{}
+\makeatother
+
+\numberwithin{equation}{section}
+\allowdisplaybreaks[1]
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Cx}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Zf}{\mathbb Z^{(\infty)}}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\fL}{\mathfrak L}
+\newcommand{\fa}{\mathfrak a}
+\newcommand{\fb}{\mathfrak b}
+\newcommand{\fc}{\mathfrak c}
+\newcommand{\sH}{\mathsf H}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ind}{\mathbf 1}
+% quasi-norm of Hamiltonians, norm of maps
+\newcommand{\qn}[1]{[[#1]]}
+\newcommand{\bqn}[1]{\bigl[\bigl[#1\bigr]\bigr]}
+\newcommand{\Bqn}[1]{\Bigl[\Bigl[#1\Bigr]\Bigr]}
+\newcommand{\tn}[1]{|\mkern-2mu|\mkern-2mu|#1|\mkern-2mu|\mkern-2mu|}
+\newcommand{\step}[1]{\medskip\noindent\emph{#1}}
+\newcommand{\head}[1]{\medskip\noindent\textbf{#1}}
+
+\title{Invariant tori of full dimension for the cubic wave equation with a random potential}
+\author{Curated by Paata Ivanisvili}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 37K55; Secondary 35B15, 35L71, 35R60}
+\keywords{Nonlinear wave equation, random potential, invariant tori of full dimension, almost periodic solutions, KAM theory}
+
+\begin{document}
+
+\begin{abstract}
+We consider the cubic wave equation $y_{tt}-y_{xx}+V(x)y+\mu y^3=0$ on $(0,\pi)$ with Dirichlet conditions and with the random potential $V=-2\sum_i v_i\cos 2ix$, where the $v_i$ are independent and uniform on $[-\kappa_i,\kappa_i]$ and $\sum_i\kappa_i$ is smaller than an absolute constant. Let $U\ge0$ be a nondecreasing function and let $\kappa_i\ge c_0e^{-U(i)}$. We prove that there are absolute constants $r$ and $M$ such that for all small $\mu$ and for every sequence of actions $0<I_j\le j^{-M}e^{-2rU(j)}$ the equation has, with probability at least $1-\mu^{1/6000}$, an invariant torus of full dimension which carries almost periodic solutions and whose actions are exactly the numbers $I_j$. Thus potentials with polynomially decaying random coefficients admit such tori with polynomially decaying actions, and random real analytic potentials with $\kappa_i\ge c_0e^{-ai}$ admit such tori with actions of the size $j^{-M}e^{-2raj}$. For a fixed sequence $(I_j)$ we obtain, for almost every potential and all small $\mu$, such tori with the actions $c(\mu)I_j$, where $1\le c(\mu)\le1+\mu^{1/13000}$. The question of weaker decay conditions on the amplitudes of such solutions was raised by Bourgain in 1996. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+\markboth{Curated by Paata Ivanisvili}{Invariant tori of full dimension for the cubic wave equation}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The equation and the question}\label{ssec:question}
+We consider the cubic wave equation
+\begin{equation}\label{eq:main}
+y_{tt}-y_{xx}+V(x)y+\mu y^3=0 ,\qquad 0<x<\pi,\quad t\in\R,
+\end{equation}
+for real functions $y=y(t,x)$ with the Dirichlet conditions $y(t,0)=y(t,\pi)=0$, with a small number $\mu>0$ and with the random potential
+\begin{equation}\label{eq:V}
+V=V_v(x)=-2\sum_{i\ge1}v_i\cos(2ix),
+\end{equation}
+where the $v_i$ are independent, $v_i$ is uniformly distributed on $[-\kappa_i,\kappa_i]$, $\kappa_i>0$, and $\sum_i\kappa_i<\infty$. Let $\lambda_j(V)^2$, $\lambda_j(V)>0$, and $\psi_j$ $(j\ge1)$ be the Dirichlet eigenvalues and the real normalised eigenfunctions of $-d^2/dx^2+V$ on $(0,\pi)$.
+
+For $\mu=0$ the solutions are $\sum_ja_j\cos(\theta_j+\lambda_jt)\,\psi_j(x)$. If the amplitudes $a_j>0$ are fixed and the angles $\theta_j$ vary, these solutions fill an invariant torus of \emph{full dimension}, that is, with one angle for every mode; its $j$-th action is $I_j=\frac12\lambda_ja_j^2$. We ask which of these tori persist for $\mu\ne0$, and in particular how slowly the amplitudes may decay as $j\to\infty$.
+
+Bourgain \cite[Section 6]{Bo} considered the wave equation $u_{tt}-u_{xx}+Vu+\eps f(u)=0$ under Dirichlet conditions, with an even, periodic, real analytic potential $V$ and an odd polynomial $f(u)=O(|u|^3)$, and constructed for typical $V$ almost periodic solutions with a full set of frequencies. He writes that these solutions
+\begin{quote}
+``are obtained starting from an unperturbed solution $u_0(x,t)=\sum_{j=1}^\infty a_j\cos\lambda_jt.\varphi_j(x)$, subject to a strong decay assumption $|a_j|\to0$ on the initial amplitudes $\{a_j\}$. The argument would need to be considerably refined to reach a more realistic decay''
+\end{quote}
+\cite[p.~202]{Bo}. The result, \cite[Proposition 6.1.3]{Bo}, concerns sequences which tend to zero ``sufficiently fast'', and the paper ends with the remark that
+\begin{quote}
+``there are strong decay conditions on the initial sequence of amplitudes $\{a_j\}$ in (6.3), which we did not attempt to make more explicit in previous argument. It looks worthwhile to try to reorganize it in order to get results for a less restrictive assumption''
+\end{quote}
+\cite[p.~230]{Bo}. In the present paper we treat the cubic nonlinearity and the random potentials \eqref{eq:V}, and we prove the persistence of full-dimensional tori under explicit decay conditions: polynomial decay of the actions if the coefficients $\kappa_i$ decay polynomially, and exponential decay with an explicit rate if they decay exponentially, so that the potential is real analytic.
+
+\subsection{Results}\label{ssec:results}
+Throughout the paper
+\begin{equation}\label{eq:absconst}
+r_*:=\frac1{2560},\qquad M:=2\cdot10^6,\qquad r:=10^8 .
+\end{equation}
+$\T=\R/2\pi\Z$, the infinite torus $\T^{\N}$ carries the product topology, $\langle\cdot,\cdot\rangle_{L^2}$ is the scalar product of $L^2(0,\pi)$, and $\PP$ denotes probability; the probability space is $\prod_i[-\kappa_i,\kappa_i]$ with the product of the uniform distributions, so that an event is a (Borel) set of sequences $v=(v_i)_{i\ge1}$. For a sequence $(I_j)$ of positive numbers put
+\begin{equation}\label{eq:aj}
+a_j:=\Bigl(\frac{2I_j}{\lambda_j(V)}\Bigr)^{1/2},\qquad
+(Y_0,Z_0)(\theta):=\Bigl(\sum_ja_j\cos\theta_j\,\psi_j,\ -\sum_j\lambda_j(V)\,a_j\sin\theta_j\,\psi_j\Bigr) .
+\end{equation}
+So $(Y_0,Z_0)$ is the torus of the linear equation with the actions $I_j$, written in the variables $(y,y_t)$.
+
+\begin{theorem}\label{thm:main}
+For every $c_0>0$ there is $\mu_0=\mu_0(c_0)>0$ with the following property. Let $U:\{1,2,3,\dots\}\to[0,\infty)$ be nondecreasing, and let
+\begin{equation}\label{eq:kappa}
+\kappa_i\ge c_0e^{-U(i)}\quad(i\ge1),\qquad \sum_{i\ge1}\kappa_i\le r_* .
+\end{equation}
+Let $0<\mu\le\mu_0$, and let $(I_j)_{j\ge1}$ be any sequence with
+\begin{equation}\label{eq:Ij}
+0<I_j\le j^{-M}e^{-2rU(j)}\qquad(j\ge1).
+\end{equation}
+Then there is an event $G$ with
+\[
+\PP(G)\ \ge\ 1-\mu^{1/6000},
+\]
+and for every $v\in G$, $V=V_v$, there are frequencies $\omega=(\omega_j)_{j\ge1}\in\R^{\N}$ and a continuous injective map $(Y,Z):\T^{\N}\to H^1_0(0,\pi)\times L^2(0,\pi)$ such that the following holds.
+\begin{enumerate}[label=\textup{(\roman*)},start=0,leftmargin=2.6em]
+\item[\textup{(0)}] $|\omega_j-\lambda_j(V)|\le\mu^{1/40}/j$ for all $j$, and the $\omega_j$ are rationally independent.
+\item[\textup{(i)}] For every $\theta\in\T^{\N}$ the function $y(t)=Y(\theta+t\omega)$, $t\in\R$, is a solution of \eqref{eq:main} in $C(\R;H^1_0)\cap C^1(\R;L^2)$, and $y_t(t)=Z(\theta+t\omega)$.
+\item[\textup{(ii)}] For every $j$ the $j$-th action of the torus,
+\[
+\frac1{2\pi}\int_0^{2\pi}\langle Z,\partial_{\theta_j}Y\rangle_{L^2}\,d\theta_j ,
+\]
+where the other angles are fixed and arbitrary, is equal to $I_j$.
+\item[\textup{(iii)}] For every $j$ the Fourier coefficient of $\theta\mapsto\langle\psi_j,Y(\theta)\rangle_{L^2}$ at $e^{-i\theta_j}$ is $\frac{a_j}2(1+\vartheta_j)$ with $|\vartheta_j|\le\mu^{1/40}$.
+\item[\textup{(iv)}] With an absolute constant $C$, for all $\theta,\theta'\in\R^{\N}$,
+\begin{align*}
+\|(Y,Z)(\theta)-(Y,Z)(\theta')\|_{H^1_0\times L^2}&\le C\sum_j(jI_j)^{1/2}\,|\theta_j-\theta'_j| ,\\
+\|(Y,Z)(\theta)-(Y_0,Z_0)(\theta)\|_{H^1_0\times L^2}&\le C\mu^{1/40}\sum_jI_j^{1/2} .
+\end{align*}
+\end{enumerate}
+\end{theorem}
+
+The quantity in (ii) is the action $\frac1{2\pi}\oint\int_0^\pi z\,dy\,dx$ over the $j$-th basic cycle of the torus. By (iv) the curves $\theta_j\mapsto Y(\theta)\in H^1_0$ are Lipschitz, so the derivative in (ii) exists for almost every $\theta_j$ and is bounded. The torus is a homeomorphic image of $\T^{\N}$, and it consists of the solutions $Y(\theta+t\omega)$, which are almost periodic functions of $t$ with values in $H^1_0$.
+
+The number $\mu_0$ depends on $c_0$ only. It does not depend on $U$, $(\kappa_i)$ or $(I_j)$, and neither does the bound for $\PP(G)$. The event $G$ which we construct depends on $\mu$, on $U$, on $(\kappa_i)$ and on the sequence $(I_j)$. Only an upper bound for the actions is assumed; they may be as small as one likes. The conditions \eqref{eq:kappa} can be satisfied only if $c_0\sum_ie^{-U(i)}\le r_*$; in particular $U(i)\to\infty$.
+
+We state four consequences. The proofs are short and are given in Section~\ref{sec:cor}.
+
+\begin{corollary}[polynomially decaying coefficients]\label{cor:poly}
+Let $K>1$, $c_0>0$, $\kappa_i\ge c_0i^{-K}$ for all $i\ge1$, and $\sum_i\kappa_i\le r_*$. Then the conclusions of Theorem~\ref{thm:main} hold for $0<\mu\le\mu_0(c_0)$ and for every sequence with
+\[
+0<I_j\le j^{-(M+2rK)},\qquad M+2rK=2\cdot10^6+2\cdot10^8K .
+\]
+In particular they hold for all sequences with $\frac12j^{-M'}\le I_j\le j^{-M'}$ if $M'\ge M+2rK$.
+\end{corollary}
+
+\begin{corollary}[real analytic potentials]\label{cor:analytic}
+Let $a>0$, $c_0>0$, $\kappa_i\ge c_0e^{-ai}$ for all $i\ge1$, and $\sum_i\kappa_i\le r_*$. Then the conclusions of Theorem~\ref{thm:main} hold for $0<\mu\le\mu_0(c_0)$ and for every sequence with $0<I_j\le j^{-M}e^{-2raj}$. In particular they hold for all sequences with $\frac12j^{-M'}e^{-2r'aj}\le I_j\le j^{-M'}e^{-2r'aj}$ if $M'\ge M$ and $r'\ge r$.
+\end{corollary}
+
+If $c_0e^{-ai}\le\kappa_i\le C_0e^{-ai}$, then all potentials $V_v$ are real analytic; they extend holomorphically to the strip $|\operatorname{Im}x|<a/2$. The amplitudes in (iii) are then at most $C j^{-(M+1)/2}e^{-raj}$.
+
+\begin{corollary}[no lower bound for the coefficients]\label{cor:nolower}
+There is an absolute constant $\bar\mu_0>0$ such that the conclusions of Theorem~\ref{thm:main} hold for every sequence $\kappa_i>0$ with $\sum_i\kappa_i\le r_*$, for every $0<\mu\le\bar\mu_0$ and for every sequence with
+\[
+0<I_j\le j^{-M}\bigl(\min_{i\le j}\kappa_i\bigr)^{2r}\qquad(j\ge1).
+\]
+\end{corollary}
+
+\begin{corollary}[almost every potential, all small $\mu$]\label{cor:ae}
+Let $c_0$, $U$ and $(\kappa_i)$ be as in Theorem~\ref{thm:main}, and fix a sequence $(I_j)$ with \eqref{eq:Ij}. For almost every $v\in\prod_i[-\kappa_i,\kappa_i]$ there is $\mu_1(v)>0$ such that for every $0<\mu\le\mu_1(v)$ the statements \textup{(0)--(iv)} hold with $c(\mu)I_j$ in place of $I_j$ $($also in \eqref{eq:aj}$)$ and with $2\mu^{1/40}$ in place of $\mu^{1/40}$. Here the number $c(\mu)$ depends on $\mu$ only, and $1\le c(\mu)\le1+\mu^{1/13000}$.
+\end{corollary}
+
+If $y$ solves \eqref{eq:main}, then $\mu^{1/2}y$ solves the same equation with $\mu=1$. So Corollary~\ref{cor:ae} is a statement on small solutions of the fixed equation $y_{tt}-y_{xx}+V_vy+y^3=0$: for almost every $v$ and all $0<\eps\le\eps_0(v)$ it has an invariant torus of full dimension with the actions $\eps\,c(\eps)I_j$.
+
+The constants $M$, $r$, $\mu_0$ and the exponents in these statements are not optimised. What is not proved is discussed in Section~\ref{sec:open}, and the relation to the literature, and to an earlier note with similar results, in Section~\ref{sec:credits}.
+
+\subsection{Idea of the proof}\label{ssec:idea}
+The torus is found by a KAM iteration in complex coordinates $z_j$, for the systems with $N$ modes and with bounds that do not depend on $N$; at the end $N\to\infty$. Let $A_j^2$ be the prescribed actions (after a scaling), and let $J_j=|z_j|^2-A_j^2$. A Hamiltonian $\sum_j\omega_jJ_j+E+Q$, where $E$ contains the terms of degree $\le1$ in $J$ and $Q$ the terms of degree $\ge2$, has the invariant torus $\{J=0\}$ if $E=0$. The iteration makes $E$ small and leaves $Q$ bounded. The main points are:
+
+\smallskip
+\emph{Quasi-norms with a small exponent.} Fourier coefficients are measured in $\ell^s$ with a tiny absolute exponent $s$. If $Ms$ is large, a torus with $|z_j|\sim j^{-M/2}$ has finite $\ell^s$ size, with room for a polynomial weight. A small divisor $\ge2^{-H}$ then costs only the factor $2^{sH}$.
+
+\smallskip
+\emph{Small divisors are not excluded but postponed.} At the scale $H$ all terms whose divisor is smaller than $2^{-H}$ are left in the perturbation. For a given Fourier index this happens with probability at most $2^{-H/4}$, uniformly in the index, and this gain is \emph{not} raised to the power $s$. Hence on average over small cells of the parameter space the total $\ell^s$ size of the postponed terms is at most $2^{-H/4}$, which is much smaller than any power $2^{-CsH}$ needed by the iteration. One application of Markov's inequality for each scale is enough. No Diophantine condition is imposed on the frequencies of the torus.
+
+\smallskip
+\emph{Two cut-offs.} If the coefficients $\kappa_i$ decay fast, only few parameters can be used at a given scale. For instance, if $\kappa_i\sim e^{-ai}$, then the parameter $v_i$ with $i\gg H/a$ moves the frequencies by much less than the divisors $2^{-H}$ in question. We therefore use two different cut-offs at the $n$-th scale $H_n$: the \emph{length} $L_n=2^{H_n/200}$ up to which Fourier indices are treated, and the set of \emph{low modes} $\cJ_n=\{j:e^{U(j)}<2^{H_n/400}\}$. Here the length of an index $k$ is $\sum_j|k_j|$, the number of its letters, of which $|k_j|$ belong to the mode $j$. An index is treated only if its length is at most $L_n$ and if at most two of its letters belong to high modes. The probability that its divisor is small is estimated by moving \emph{only the parameters of its low modes}; the at most two high letters disturb the derivative by less than one third of the contribution of the low part. An index with at most two letters, all of them high, has a divisor $\ge0.98$, because the frequencies are close to integers. There are infinitely many pairs of high modes $b,j$ with $\omega_b-\omega_j$ close to the same integer, but one event for each integer controls all such pairs with large $j$, and the other pairs are few.
+
+\smallskip
+\emph{Weights that are used up scale by scale.} The indices which are not treated at a given scale are controlled by a weight. The mode $j$ loses a large factor at every scale at which it is high, that is, as long as $H_n\le400\,U(j)/\log2$. The total loss is at most twice a fixed power of $e^{U(j)}$. This is why the actions have to decay like $e^{-2rU(j)}$ with a large absolute constant $r$.
+
+\subsection{Conventions}\label{ssec:conv}
+$C$ denotes absolute constants $\ge1$, which may differ at each occurrence; dependence on other quantities is always displayed. $\log$ is the natural logarithm and $\log_2$ the logarithm to base $2$. The proof contains a large parameter $H_0$, a multiple of $\log_2(1/\mu)$, see \eqref{eq:H0}. ``$H_0$ large'' means: larger than a constant which depends on $c_0$ only. Such lower bounds for $H_0$ are imposed finitely many times, and they never depend on the number $N$ of modes, on the mode, on the step of the iteration, on $U$, on $(\kappa_i)$ or on $(I_j)$. Fourier indices are denoted by $k$, $k'$.
+
+Some letters denote several objects, which the context separates. $Y$ is the map of Theorem~\ref{thm:main} in Sections~\ref{sec:intro} and \ref{sec:limit}--\ref{sec:open}, and a series in Sections~\ref{sec:step} and \ref{sec:iteration}. $D$ is a parameter domain, and $Df$ is a derivative. $A_j$ are amplitudes, but $A,B$ without index are series in Section~\ref{ssec:brackets}. $\eta_{jl}$ are coefficients of eigenfunctions (Section~\ref{sec:linear}), and $\eta$ is a number (Sections~\ref{sec:toriN}, \ref{sec:limit}). $P_a$, $P_{\le1}$, $P_{\ge2}$ are projections, $\cP$ is the perturbation \eqref{eq:H}. The monomials $U_k$ and the radii $r_i$ are not related to $U$ and $r$. $H$ and $H^{(n)}$ are Hamiltonians in Sections~\ref{sec:NN}--\ref{sec:toriN}, but $H_0$, $H_n$, $H_{n,i}$, $H_{[l]}$, $\sH$ and, in Sections~\ref{ssec:idea}, \ref{sec:open} and \ref{sec:credits}, also $H$ are numbers (scales). $G$, $G_n$, $G_N$, $G'_N$ are events in Section~\ref{sec:intro} and in Sections~\ref{sec:iteration}--\ref{sec:open}, but in Sections~\ref{sec:NN}--\ref{sec:step}, and in the majorant $|G|$, $G$ is a function or a series. $u$ is the parametrisation \eqref{eq:u} of the torus in Sections~\ref{sec:toriN} and \ref{sec:limit}; elsewhere, and in the proof of Lemma~\ref{lem:independent}, it is a number, a point or a function.
+
+\subsection{A reduction}\label{ssec:red}
+Replacing $y$ by $\mu^{-1/2}y$ in \eqref{eq:main} we obtain the equation
+\begin{equation}\label{eq:scaled}
+y_{tt}-y_{xx}+V(x)y+y^3=0,
+\end{equation}
+for which the prescribed actions are $\mu I_j$. We put
+\begin{equation}\label{eq:Aj}
+A_j:=(\mu I_j)^{1/2},\qquad 0<A_j\le\mu^{1/2}j^{-M/2}e^{-rU(j)} .
+\end{equation}
+
+The linear operator is studied in Section~\ref{sec:linear}. Section~\ref{sec:NN} introduces the systems with $N$ modes, Section~\ref{sec:norms} the norms, and Section~\ref{sec:step} one step of the iteration. The scales, the weights and the cells of the parameter space are defined in Section~\ref{sec:scales}; Section~\ref{sec:smalldiv} contains the estimates of the probabilities and Section~\ref{sec:iteration} the iteration. The tori of the systems with $N$ modes are constructed in Section~\ref{sec:toriN}, and the limit $N\to\infty$ is taken in Section~\ref{sec:limit}. No result from the literature is used apart from textbook facts.
+
+\section{The linear operator}\label{sec:linear}
+
+Let $\varphi_j(x)=\sqrt{2/\pi}\,\sin jx$, $j\ge1$. Since $\varphi_j\varphi_l=\frac1\pi(\cos(j-l)x-\cos(j+l)x)$, a direct computation gives for $V_v=-2\sum_iv_i\cos2ix$, $\sum_i|v_i|<\infty$,
+\begin{equation}\label{eq:W}
+\int_0^\pi\varphi_jV_v\varphi_l\,dx=W(v)_{jl}:=v_{(j+l)/2}-v_{|j-l|/2},\qquad v_a:=0\ \text{ if }a\notin\{1,2,3,\dots\}.
+\end{equation}
+The right side makes sense for every $v\in\ell^\infty(\N;\Cx)$, and $|W(v)_{jl}|\le2|v|_\infty$, $W(v)_{jj}=v_j$. For $l\ne j$,
+\begin{equation}\label{eq:gaps}
+|l^2-j^2|\ge3,\qquad\sum_{l\ge1,\,l\ne j}\frac1{|l^2-j^2|}\le2 .
+\end{equation}
+Indeed, $\sum_{l<j}\frac1{(j-l)(j+l)}\le\frac{1+\log j}{j}\le1$, and the sum over $l>j$ is $\sum_{n\ge1}\frac1{n(n+2j)}\le\sum_{n\ge1}\frac1{n(n+2)}=\frac34$.
+
+\begin{lemma}\label{lem:eigen}
+For $v\in\ell^\infty(\N;\Cx)$ with $|v|_\infty\le4r_*$ and for $j\ge1$ there are $\Lambda_j(v)\in\Cx$ and $(\eta_{jl}(v))_{l\ge1}$ with $\eta_{jj}=1$ such that:
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item $l^2\eta_{jl}+\sum_{l'}W(v)_{ll'}\eta_{jl'}=\Lambda_j\eta_{jl}$ for all $l\ge1$; $|\Lambda_j-j^2|\le4|v|_\infty$; $|\eta_{jl}|\le5|v|_\infty/|j^2-l^2|$ for $l\ne j$.
+\item $\Lambda_j$ and $\eta_{jl}$ are continuous on $\{|v|_\infty\le4r_*\}\subset\ell^\infty$, and they are analytic functions of $\zeta$ if $v$ depends analytically on finitely many complex parameters $\zeta$ and stays in this ball.
+\item If $|v|_\infty\le2r_*$, $d\in\ell^\infty(\N;\Cx)$ and $|d|_\infty\le1$, then $\bigl|\frac{d}{d\zeta}\Lambda_j(v+\zeta d)|_{\zeta=0}-d_j\bigr|\le\frac1{16}$.
+\item If $v$ is real and $\sum_i|v_i|\le r_*$, then $\Lambda_j(v)=\lambda_j(V_v)^2$, and $\psi_j=c_j\sum_l\eta_{jl}\varphi_l$ with $c_j=(\sum_l\eta_{jl}^2)^{-1/2}$ is a real normalised eigenfunction for $\lambda_j(V_v)^2$. The $\psi_j$ form an orthonormal basis of $L^2(0,\pi)$, and $\psi_j\in H^2\cap H^1_0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Fix $j$, let $\varrho=|v|_\infty\le4r_*=\frac1{640}$, and consider on
+\[
+\cX=\Bigl\{(\Lambda,\eta):\ |\Lambda-j^2|\le\tfrac12,\ \eta=(\eta_l)_{l\ne j},\ |\eta|_1:=\sum_{l\ne j}|\eta_l|\le1\Bigr\}
+\]
+the map $(\Lambda,\eta)\mapsto(\Lambda',\eta')$,
+\[
+\Lambda'=j^2+W_{jj}+\sum_{l'\ne j}W_{jl'}\eta_{l'},\qquad\eta'_l=-\frac{W_{lj}+\sum_{l'\ne j}W_{ll'}\eta_{l'}}{l^2-\Lambda}\quad(l\ne j).
+\]
+By \eqref{eq:gaps}, $|l^2-\Lambda|\ge\frac56|l^2-j^2|$. Hence $|\Lambda'-j^2|\le4\varrho\le\frac12$, $|\eta'_l|\le4\varrho\cdot\frac65/|l^2-j^2|\le5\varrho/|l^2-j^2|$ and $|\eta'|_1\le10\varrho\le1$. So the map sends $\cX$ into itself. For two elements of $\cX$ we have $|\Lambda'-\tilde\Lambda'|\le2\varrho|\eta-\tilde\eta|_1$ and
+\[
+|\eta'-\tilde\eta'|_1\le\sum_{l\ne j}\Bigl(\frac65\cdot\frac{2\varrho|\eta-\tilde\eta|_1}{|l^2-j^2|}+\frac{36}{25}\cdot\frac{4\varrho|\Lambda-\tilde\Lambda|}{|l^2-j^2|^2}\Bigr)\le5\varrho|\eta-\tilde\eta|_1+4\varrho|\Lambda-\tilde\Lambda| .
+\]
+So the map is a contraction with constant $7\varrho\le\frac12$ in the metric $|\Lambda-\tilde\Lambda|+|\eta-\tilde\eta|_1$. Its fixed point gives (a). The map is Lipschitz continuous in $v\in\ell^\infty$, uniformly on $\cX$, because $W(v)$ is linear in $v$; this gives the continuity in (b). The iterates which start from $(j^2,0)$ are analytic in the parameters, because the sums over $l'$ converge uniformly: $|\eta_{l'}|\le5\varrho/|l'^2-j^2|$ for every iterate. The iterates converge uniformly; this gives the analyticity.
+
+(c) We have $\Lambda_j=j^2+v_j+g_j(v)$ with $g_j=\sum_{l'\ne j}W_{jl'}\eta_{jl'}$ and $|g_j|\le2\varrho\cdot5\varrho\cdot2=20\varrho^2$. For $|\zeta|<2r_*$ we have $|v+\zeta d|_\infty\le4r_*$, so $|g_j(v+\zeta d)|\le320r_*^2$, and Cauchy's estimate gives $|\frac{d}{d\zeta}g_j(v+\zeta d)|_{\zeta=0}|\le160r_*=\frac1{16}$.
+
+(d) $V_v$ is continuous with $|V_v|\le2\sum_i|v_i|\le2r_*$, the iterates above are real, and $u=\sum_l\eta_{jl}\varphi_l\in L^2$, $u\ne0$. By (a), $l^2\eta_{jl}=\Lambda_j\eta_{jl}-\langle\varphi_l,V_vu\rangle_{L^2}$ is square summable in $l$. So $u\in H^2\cap H^1_0$ and $-u''+V_vu=\Lambda_ju$; that is, $\Lambda_j$ is a Dirichlet eigenvalue. By the min--max principle $|\lambda_n^2-n^2|\le2r_*$ for all $n$. Since $|\Lambda_j-j^2|\le\frac12$ and $|n^2-j^2|\ge3$ for $n\ne j$, we get $\Lambda_j=\lambda_j^2$. The Dirichlet eigenvalues are simple, and the normalised eigenfunctions form an orthonormal basis.
+\end{proof}
+
+We put $\lambda_j(v):=\Lambda_j(v)^{1/2}$ (principal branch), $c_j(v):=(\sum_l\eta_{jl}^2)^{-1/2}$ and $\psi_j(v):=c_j\sum_l\eta_{jl}\varphi_l$ also for complex $v$ with $|v|_\infty\le4r_*$. By Lemma~\ref{lem:eigen}(a), $|\Lambda_j-j^2|\le\frac1{160}$ and $|\sum_{l\ne j}\eta_{jl}^2|\le(10\varrho)^2\le\frac1{4096}$. Hence these functions are analytic in the sense of (b), $|c_j|\le2$, and, since $|\lambda_j+j|\ge j$,
+\begin{equation}\label{eq:lambda}
+|\lambda_j(v)-j|\le\frac1{160\,j},\qquad|\lambda_j(v)|\ge0.99\,j .
+\end{equation}
+No complex conjugation is used in the definition of $c_j$ and $\psi_j$. For complex $v$ with $|v|_\infty\le4r_*$ let
+\[
+\Omega_{j_1j_2j_3j_4}(v):=\int_0^\pi\psi_{j_1}\psi_{j_2}\psi_{j_3}\psi_{j_4}\,dx .
+\]
+
+\begin{lemma}\label{lem:Omega}
+There is an absolute constant $C_2$ with
+\[
+\sum_{b\ge1}b^{1/2}\sup_{|v|_\infty\le4r_*}|\Omega_{b\,j_1j_2j_3}(v)|\le C_2\,(j_1j_2j_3)^{1/2}\qquad(j_1,j_2,j_3\ge1).
+\]
+\end{lemma}
+
+\begin{proof}
+Put $e_{jj}=1$ and $e_{jl}=|j^2-l^2|^{-1}$ for $l\ne j$. By Lemma~\ref{lem:eigen}(a), $|\eta_{jl}|\le e_{jl}$ (as $5\varrho\le1$), and $e_{jl}=e_{lj}$. For all $j$
+\begin{equation}\label{eq:esum}
+\sum_{l\ge1}e_{jl}(l/j)^{1/2}\le5 .
+\end{equation}
+Indeed, the terms with $l\le j$ contribute at most $1+1$, and the terms with $l=j+n$ at most
+\[
+\sum_{n\ge1}\frac{(1+n/j)^{1/2}}{n(n+2j)}\le\sum_{n\ge1}\frac{(1+n)^{1/2}}{n(n+2)}\le\sum_{n\ge1}n^{-3/2}\le3 .
+\]
+The integral $\int_0^\pi\varphi_{b'}\varphi_{i'}\varphi_{j'}\varphi_{l'}\,dx$ is bounded by $\frac4{\pi^2}\cdot\pi\le2$, and it vanishes unless $\pm b'\pm i'\pm j'\pm l'=0$ for some choice of the signs. So for given $(i',j',l')$ there are at most $8$ admissible values of $b'$, and they satisfy $b'\le i'+j'+l'\le3i'j'l'$. We use $|c_j|\le2$ and \eqref{eq:esum}, first for the sum over $b$ (with $e_{bb'}=e_{b'b}$) and then for the sums over $i',j',l'$, and obtain
+\begin{align*}
+\sum_bb^{1/2}\sup_v|\Omega_{bj_1j_2j_3}|
+&\le16\cdot2\sum_{i',j',l'}e_{j_1i'}e_{j_2j'}e_{j_3l'}\sum_{b'}\sum_bb^{1/2}e_{bb'}\\
+&\le160\cdot8\sqrt3\sum_{i',j',l'}e_{j_1i'}e_{j_2j'}e_{j_3l'}(i'j'l')^{1/2}
+\le160\cdot8\sqrt3\cdot125\,(j_1j_2j_3)^{1/2},
+\end{align*}
+where $b'$ runs over the admissible values only.
+\end{proof}
+
+\section{The systems with \texorpdfstring{$N$}{N} modes}\label{sec:NN}
+
+Let $N\ge1$ and $v=(v_1,\dots,v_N)$, identified with the sequence $(v_1,\dots,v_N,0,0,\dots)$. For real $v$ in the box $\prod_{i\le N}[-\kappa_i,\kappa_i]$ consider the Galerkin system in the eigenbasis of $V_v$ (which depends on $N$),
+\begin{equation}\label{eq:galerkin}
+\ddot y_j+\lambda_j^2y_j+\int_0^\pi\psi_j\,y^3\,dx=0\quad(1\le j\le N),\qquad y=\sum_{l\le N}y_l\psi_l .
+\end{equation}
+With $p_j=\dot y_j$ it is the Hamiltonian system $\dot y_j=\partial_{p_j}H$, $\dot p_j=-\partial_{y_j}H$ of
+\[
+H=\frac12\sum_{j\le N}(p_j^2+\lambda_j^2y_j^2)+\frac14\int_0^\pi y^4\,dx .
+\]
+Introduce
+\begin{equation}\label{eq:z}
+z_j=\Bigl(\frac{\lambda_j}2\Bigr)^{1/2}y_j+\frac{i}{(2\lambda_j)^{1/2}}\,p_j,\qquad
+y_j=\frac{z_j+\bar z_j}{(2\lambda_j)^{1/2}},\qquad
+p_j=\frac1i\Bigl(\frac{\lambda_j}2\Bigr)^{1/2}(z_j-\bar z_j).
+\end{equation}
+Then $\sum_jdy_j\wedge dp_j=i\sum_jdz_j\wedge d\bar z_j$, the equations are $\dot z_j=-i\,\partial_{\bar z_j}H$, $\dot{\bar z}_j=i\,\partial_{z_j}H$, and
+\begin{equation}\label{eq:H}
+H=\sum_{j\le N}\lambda_jz_j\bar z_j+\cP,\qquad
+\cP=\frac14\int_0^\pi\Bigl(\sum_{j\le N}(2\lambda_j)^{-1/2}(z_j+\bar z_j)\psi_j\Bigr)^4dx .
+\end{equation}
+
+\head{Letters.} From now on $z=(z_j)$ and $\bar z=(\bar z_j)$ are treated as independent complex variables; the \emph{real} phase space is $\{\bar z_j=\overline{z_j}\}$. Let $\fL=\{1,\dots,N\}\times\{+,-\}$. For a letter $\fa=(j,\sigma)$ write
+\[
+[\fa]=j,\qquad\bar\fa=(j,-\sigma),\qquad\chi(\fa)=\sigma e_j\in\Z^N,\qquad z_{(j,+)}=z_j,\quad z_{(j,-)}=\bar z_j ,
+\]
+where $e_j$ is the $j$-th unit vector. So a point of the (complex) phase space is $\zeta=(\zeta_\fa)\in\Cx^{\fL}$. We use the two norms
+\begin{equation}\label{eq:norms}
+|\zeta|_0=\sum_\fa|\zeta_\fa|\ \le\ |\zeta|_1=\sum_\fa[\fa]\,|\zeta_\fa| .
+\end{equation}
+For a function $G(\zeta)$ let $X_G$ be its Hamiltonian vector field: $(X_G)_{(j,+)}=-i\,\partial_{(j,-)}G$, $(X_G)_{(j,-)}=i\,\partial_{(j,+)}G$. With
+\begin{equation}\label{eq:bracket}
+\{F,G\}:=-i\sum_j\bigl(\partial_{(j,+)}F\,\partial_{(j,-)}G-\partial_{(j,-)}F\,\partial_{(j,+)}G\bigr)
+\end{equation}
+one has $\frac{d}{dt}G=\{G,F\}$ along the flow $\Phi^t_F$ of $X_F$.
+
+\head{The torus.} Let
+\begin{equation}\label{eq:z0}
+z_0(\theta)\in\Cx^{\fL},\quad z_0(\theta)_{(j,\pm)}=A_je^{\mp i\theta_j}\ \ (\theta\in\T^N);\qquad
+T=z_0(\T^N);\qquad J_j:=z_j\bar z_j-A_j^2 .
+\end{equation}
+By \eqref{eq:z}, $z_j=A_je^{-i\theta_j}$ means $y_j=(2/\lambda_j)^{1/2}A_j\cos\theta_j$ and $p_j=-(2\lambda_j)^{1/2}A_j\sin\theta_j$, so
+\begin{equation}\label{eq:action0}
+\oint p_j\,dy_j=2\pi A_j^2=2\pi\,\mu I_j\qquad\text{over }\theta_j\in[0,2\pi] .
+\end{equation}
+$T$ does not depend on $v$; it is the torus of the linear equation with the actions $A_j^2=\mu I_j$. For $\rho>0$ let
+\[
+\cT_\rho:=\{z_0(\theta)+h:\ \theta\in\T^N,\ h\in\Cx^{\fL},\ |h|_0<\rho\},
+\]
+an open neighbourhood of $T$ in $\Cx^{\fL}$. For $\omega\in\Cx^N$ put $\langle\omega,J\rangle=\sum_j\omega_jJ_j$. Hamiltonians are considered modulo constants, so that by \eqref{eq:H} $H=\langle\lambda,J\rangle+\cP$.
+
+\section{Majorants, quasi-norms, brackets and flows}\label{sec:norms}
+
+Throughout this section $N$ is fixed, but \emph{no constant depends on $N$}. $s$ is a number with $0<s\le\frac1{100}$; it is fixed in \eqref{eq:const}.
+
+\subsection{The basis \texorpdfstring{$U_kJ^m$}{UkJm}}\label{ssec:basis}
+For $k\in\Z^N$ let
+\[
+U_k:=\prod_{k_j>0}z_j^{k_j}\prod_{k_j<0}\bar z_j^{\,|k_j|},\qquad J^m:=\prod_jJ_j^{m_j}\ \ (m\in\N_0^N),\qquad|k|_1=\sum_j|k_j| .
+\]
+Every monomial in $(z,\bar z)$ is $U_k\prod_j(z_j\bar z_j)^{c_j}=U_k\prod_j(A_j^2+J_j)^{c_j}$, so every polynomial has a unique representation $\sum c_{k,m}U_kJ^m$. We have the rules
+\begin{equation}\label{eq:UU}
+U_kU_{k'}=U_{k+k'}\prod_{j:\,k_jk'_j<0}(A_j^2+J_j)^{\min(|k_j|,|k'_j|)},
+\end{equation}
+and for $\fa=(j,\sigma)$
+\begin{equation}\label{eq:dU}
+\partial_\fa U_k=|k_j|\,U_{k-\chi(\fa)}\ \text{ if }\sigma k_j>0,\quad\partial_\fa U_k=0\ \text{ otherwise};\qquad\partial_\fa J_l=\delta_{jl}\,U_{-\chi(\fa)} .
+\end{equation}
+In particular, products and derivatives of polynomials whose coefficients in this basis are $\ge0$ again have coefficients $\ge0$ in this basis, and $\partial_\fa(U_kJ^m)$ contains only terms $U_{k-\chi(\fa)}J^{m'}$. We call $|m|_1$ the \emph{$J$-degree}. On $T$ we have $J=0$ and $U_k(z_0(\theta))=A^{|k|}e^{-ik\cdot\theta}$ with $A^{|k|}:=\prod_jA_j^{|k_j|}$.
+
+Let $D$ be an open set of parameters $v\in\Cx^N$. We consider series
+\begin{equation}\label{eq:series}
+G=\sum_{(k,m)\ne(0,0)}c_{k,m}(v)\,U_kJ^m,\qquad c_{k,m}:D\to\Cx\ \text{ bounded and analytic},
+\end{equation}
+modulo constants. $P_aG$, $P_{\le1}G$, $P_{\ge2}G$ denote the parts of $J$-degree $a$, $\le1$, $\ge2$. The \emph{majorant} of $G$ on $D$ is the series with constant coefficients
+\[
+|G|=|G|_D:=\sum\sup_{v\in D}|c_{k,m}(v)|\,U_kJ^m .
+\]
+A series with constant coefficients $\ge0$ is called \emph{nonnegative}. For a nonnegative $B$ and for $G$ as in \eqref{eq:series} we write $G\prec B$ if each coefficient of $|G|$ is at most the corresponding coefficient of $B$.
+
+\subsection{The quasi-norm}\label{ssec:qn}
+For a nonnegative $B$, letters $\fb,\fa_1,\dots,\fa_p$ and $k\in\Z^N$ let
+\[
+B[\fb;\fa_1\dots\fa_p]_k\in[0,\infty]
+\]
+be the $k$-th Fourier coefficient (the coefficient of $e^{-ik\cdot\theta}$) of $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}B$ at $z_0(\theta)$; that is, $A^{|k|}$ times the coefficient of $U_kJ^0$ in $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}B$. It is $\ge0$, and by \eqref{eq:dU}
+\begin{equation}\label{eq:select}
+\begin{gathered}
+\text{a term $U_{k'}J^m$ of $B$ contributes to $B[\fb;\fa_1\dots\fa_p]_k$ only if}\\
+k'=k+\chi(\fb)+\sum_i\chi(\fa_i)\quad\text{and}\quad|m|_1\le p+1 .
+\end{gathered}
+\end{equation}
+
+A \emph{weight} is a function $w(k)=\prod_j\xi_j^{-s|k_j|}$ on $\Z^N$ with numbers $0<\xi_j\le1$. Then $w\ge1$, $w(0)=1$ and $w(k+k')\le w(k)w(k')$. For $G$ as in \eqref{eq:series}, a weight $w$ and $\rho>0$ let
+\begin{equation}\label{eq:qn}
+\begin{aligned}
+g_{p,k}(G;\rho)&:=\frac{\rho^{p-1}}{p!}\ \sup_{\fa_1,\dots,\fa_p}\ \sum_\fb\,[\fb]\ |G|[\fb;\fa_1\dots\fa_p]_k ,\\
+\qn{G}_{w,\rho}&:=\sum_{p\ge0}\sum_{k\in\Z^N}w(k)\,g_{p,k}(G;\rho)^s .
+\end{aligned}
+\end{equation}
+We call the $g_{p,k}$ the \emph{entries} of $G$. If it is necessary to indicate the parameter domain, we write $\qn{G}_{w,\rho;D}$. The entries with $p=0$ describe the vector field on $T$, those with $p=1$ its first derivative on $T$, and so on. The quasi-norm is of $\ell^s$ type only in the summation indices $(p,k)$. In $\fb$ it is an $\ell^1$ norm with the weight $[\fb]$, and in $\fa_1,\dots,\fa_p$ a supremum. So $\rho^{1-p}g_{p,k}(G;\rho)$ is the norm of the $k$-th Fourier coefficient of the $p$-th Taylor coefficient of the vector field of $|G|$ along $T$, as a $p$-linear map from $|\cdot|_0$ to $|\cdot|_1$, see \eqref{eq:norms}. This is why $N$ does not enter the estimates.
+
+\begin{lemma}\label{lem:qn}
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item If $G\prec B$, then $\qn{G}_{w,\rho}\le\qn{B}_{w,\rho}$. For finite and countable sums $\qn{\sum_iG_i}\le\sum_i\qn{G_i}$; moreover $\qn{cG}=|c|^s\qn{G}$. If $b_{k,m}(v)$ are analytic with $|b_{k,m}|\le b$, then $\qn{\sum b_{k,m}c_{k,m}U_kJ^m}\le b^s\qn{G}$. In particular $P_a$, $P_{\le1}$, $P_{\ge2}$ and the restriction to any set of indices $(k,m)$ do not increase $\qn{\cdot}$.
+\item For $0<\rho'\le\rho$ we have $\qn{G}_{w,\rho'}\le(\rho/\rho')^s\qn{G}_{w,\rho}$. If $G=P_{\ge2}G$, then $\qn{G}_{w,\rho'}\le\qn{G}_{w,\rho}$. If $w'\le w$, then $\qn{G}_{w',\rho}\le\qn{G}_{w,\rho}$.
+\item If $G=\sum_jc_jJ_j$, then $j\,\sup_D|c_j|\le\qn{G}_{w,\rho}^{1/s}$ for all $j$.
+\item Let $f=\qn{G}_{w,\rho}<\infty$. For $v\in D$ the series $G$ and its termwise derivatives converge absolutely on $\cT_\rho$, $G$ is analytic there, and with $\|B\|_{0\to1}:=\sup_\fa\sum_\fb[\fb]\,|B_{\fb\fa}|$ for matrices,
+\[
+|X_G(\zeta)|_1\le\rho f^{1/s}\ \ (\zeta\in\cT_\rho),\qquad\|DX_G(\zeta)\|_{0\to1}\le f^{1/s}\ \ (\zeta\in\cT_{\rho/2}) .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) The coefficients of $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}(U_kJ^m)$ are $\ge0$, so the entries are monotone and countably subadditive in $|G|$; and $(\sum x_i)^s\le\sum x_i^s$. The sum $\sum_iG_i$ is meant coefficientwise. If $\sum_i\qn{G_i}<\infty$, it converges absolutely and uniformly on $D$ (so the coefficients of the sum are again bounded and analytic), because every coefficient is controlled by the entries. In fact, for $m\ne0$ the coefficient $c_{k,m}$ contributes at least $\sup_D|c_{k,m}|\,m!\,A^{|k|}A^m$ to $\sum_{k''}|G|[\fb;\fa_1\dots\fa_p]_{k''}$ if $(\fb,\fa_1,\dots,\fa_p)$ contains $(j,+)$ exactly $m_j$ times for each $j$; for $m=0$ and $k_j\ne0$ it contributes $\sup_D|c_{k,0}|\,|k_j|A^{|k|}/A_j$ to an entry with $p=0$; and all $A_j$ are positive. The other statements are clear.
+
+(b) The entries with $p\ge1$ do not increase when $\rho$ decreases. Those with $p=0$ are multiplied by $\rho/\rho'$, and by \eqref{eq:select} they vanish if $G=P_{\ge2}G$.
+
+(c) $|G|[(j,-);(j,+)]_0\ge\sup_D|c_j|$, so $g_{1,0}(G;\rho)\ge j\sup_D|c_j|$, and $w(0)=1$.
+
+(d) Let $\zeta=z_0(\theta)+h$, $|h|_0<\rho$, and $x_{(j,\pm)}=A_j+|h_{(j,\pm)}|$. Then $|\zeta_\fa|\le x_\fa$ and
+\[
+|J_j(\zeta)|=|A_je^{-i\theta_j}h_{(j,-)}+A_je^{i\theta_j}h_{(j,+)}+h_{(j,+)}h_{(j,-)}|\le x_{(j,+)}x_{(j,-)}-A_j^2=J_j(x).
+\]
+So the absolute values of the terms of $G$ and of its termwise derivatives at $\zeta$ are bounded by the corresponding terms of $|G|$ at $x$. All Taylor coefficients of $U_kJ^m$ at the point $x^0=(A_{[\fa]})_\fa=z_0(0)$ are $\ge0$. Hence
+\begin{align*}
+\sum_\fb[\fb]\,\partial_\fb|G|(x)
+&=\sum_p\frac1{p!}\sum_{\fa_1,\dots,\fa_p}|h_{\fa_1}|\cdots|h_{\fa_p}|\sum_k\sum_\fb[\fb]\,|G|[\fb;\fa_1\dots\fa_p]_k\\
+&\le\sum_p|h|_0^p\,\rho^{1-p}\sum_kg_{p,k}(G;\rho)\le\rho\sum_{p,k}g_{p,k}(G;\rho)\le\rho f^{1/s},
+\end{align*}
+because $\sum x_i\le(\sum x_i^s)^{1/s}$ and $w\ge1$. Moreover
+\begin{gather*}
+|G|(x^0)=\sum_{k\ne0}\sup_D|c_{k,0}|\,A^{|k|}\le\sum_\fb A_{[\fb]}\,\partial_\fb|G|(x^0)<\infty ,\\
+|G|(x)-|G|(x^0)=\int_0^1\sum_\fb|h_\fb|\,\partial_\fb|G|(x^0+\tau|h|)\,d\tau<\infty ,
+\end{gather*}
+where $|h|$ is the vector $(|h_\fb|)_\fb$. This proves the absolute convergence and the first bound. The convergence is locally uniform, because for $h$ near a given $h^0$ one can use the common point with the coordinates $A_{[\fa]}+|h^0_\fa|+\epsilon$, $\epsilon>0$ small, in place of $x$. In the same way, for $|h|_0<\rho/2$ and every letter $\fa$,
+\[
+\sum_\fb[\fb]\,\partial_\fb\partial_\fa|G|(x)\le\sum_p\frac{|h|_0^p}{p!}\,(p+1)!\,\rho^{-p}\sum_kg_{p+1,k}(G;\rho)\le\sum_p(p+1)2^{-p}\sum_kg_{p+1,k}(G;\rho)\le f^{1/s}.\qedhere
+\]
+\end{proof}
+
+\subsection{Brackets}\label{ssec:brackets}
+For nonnegative $A,B$ let
+\[
+\{A,B\}_+:=\sum_{\fc\in\fL}\partial_\fc A\;\partial_{\bar\fc}B ,
+\]
+a nonnegative series (modulo constants; its coefficients lie in $[0,\infty]$, and by part (b) of the next lemma they are finite if the quasi-norms of $A$ and $B$ are finite).
+
+\begin{lemma}\label{lem:bracket}
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item $\{A,B\}\prec\{|A|,|B|\}_+$ for series $A,B$ as in \eqref{eq:series}, whenever the right side has finite coefficients.
+\item For nonnegative $A,B$ and $0<\rho'<\rho$
+\[
+\bqn{\{A,B\}_+}_{w,\rho'}\le2\Bigl(\frac{\rho^2}{\rho'(\rho-\rho')}\Bigr)^s\qn{A}_{w,\rho}\,\qn{B}_{w,\rho} .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) By bilinearity it is enough to compare $\{\mathsf A,\mathsf B\}$ with $\{\mathsf A,\mathsf B\}_+$ for $\mathsf A=U_kJ^m$, $\mathsf B=U_{k'}J^{m'}$. By \eqref{eq:dU}, $\{J_j,U_{k'}\}=ik'_jU_{k'}$, $\{U_k,J_j\}=-ik_jU_k$ and $\{J_j,J_l\}=0$. So
+\begin{equation}\label{eq:monobracket}
+\{\mathsf A,\mathsf B\}=J^{m+m'}\{U_k,U_{k'}\}+i\sum_j(m_jk'_j-m'_jk_j)\,J^{m+m'-e_j}U_kU_{k'} .
+\end{equation}
+On the other hand, by the Leibniz rule and $\sum_{\fc:[\fc]=j}z_{\bar\fc}\,\partial_{\bar\fc}U_{k'}=|k'_j|U_{k'}$,
+\begin{align*}
+\{\mathsf A,\mathsf B\}_+={}&J^{m+m'}\sum_\fc\partial_\fc U_k\,\partial_{\bar\fc}U_{k'}+\sum_j(m_j|k'_j|+m'_j|k_j|)\,J^{m+m'-e_j}U_kU_{k'}\\
+&+U_kU_{k'}\sum_\fc\partial_\fc J^m\,\partial_{\bar\fc}J^{m'} ,
+\end{align*}
+with all products nonnegative in the basis. The coefficients of $\{U_k,U_{k'}\}$ are bounded by those of $\sum_\fc\partial_\fc U_k\,\partial_{\bar\fc}U_{k'}$, by \eqref{eq:bracket} and the triangle inequality. This gives (a).
+
+(b) Let $\alpha_{p,k}=g_{p,k}(A;\rho)$, $\beta_{p,k}=g_{p,k}(B;\rho)$ and $\gamma_{p,k}=g_{p,k}(\{A,B\}_+;\rho)$. By the Leibniz rule, $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}\{A,B\}_+$ is the sum over $S\subset\{1,\dots,p\}$ and $\fc$ of
+\[
+\bigl(\partial_\fb\partial_{\fa_S}\partial_\fc A\bigr)\bigl(\partial_{\fa_{S^c}}\partial_{\bar\fc}B\bigr)+\bigl(\partial_{\fa_S}\partial_\fc A\bigr)\bigl(\partial_\fb\partial_{\fa_{S^c}}\partial_{\bar\fc}B\bigr) .
+\]
+Fourier coefficients of products on $T$ are convolutions of nonnegative sequences. For $|S|=a$ the first term gives, for each pair $k_1+k_2=k$,
+\[
+\sum_\fc\Bigl(\sum_\fb[\fb]\,A[\fb;\fa_S\fc]_{k_1}\Bigr)B[\bar\fc;\fa_{S^c}]_{k_2}\le(a+1)!\,\rho^{-a}\alpha_{a+1,k_1}\cdot(p-a)!\,\rho^{1-p+a}\beta_{p-a,k_2} ,
+\]
+where we took the supremum over $\fc$ in the first factor and used $1\le[\fc]$ in the second one. There are $\frac{p!}{a!(p-a)!}$ sets $S$ with $|S|=a$. The second term is treated in the same way, with the roles of $A$ and $B$ exchanged. So
+\[
+\gamma_{p,k}\le\sum_{a=0}^p\ \sum_{k_1+k_2=k}\bigl[(a+1)\,\alpha_{a+1,k_1}\beta_{p-a,k_2}+(p-a+1)\,\alpha_{a,k_1}\beta_{p-a+1,k_2}\bigr] .
+\]
+Let $x=\rho'/\rho$. Then $g_{p,k}(\{A,B\}_+;\rho')=x^{p-1}\gamma_{p,k}$ and $(p+1)x^{p-1}\le x^{-1}(1+x+\dots+x^p)\le\frac1{x(1-x)}$. We take the $s$-th power (which is subadditive), multiply by $w(k)\le w(k_1)w(k_2)$ and sum over $p$ and $k$. This gives (b), since the maps $(p,a)\mapsto(a+1,p-a)$ and $(p,a)\mapsto(a,p-a+1)$ are injective.
+\end{proof}
+
+If $A,B$ are as in \eqref{eq:series} with finite $\qn{A}_{w,\rho}$, $\qn{B}_{w,\rho}$, then by Lemma~\ref{lem:bracket} and the proof of Lemma~\ref{lem:qn}(a) the coefficients of $\{A,B\}$ are series which converge absolutely and uniformly on $D$. So $\{A,B\}$ is again of the form \eqref{eq:series}.
+
+For nonnegative $F,G$ let $L_FG:=\{G,F\}_+$. For $\ad_FG:=\{G,F\}$ we have $\ad_F^lG\prec L_{|F|}^l|G|$.
+
+\begin{lemma}\label{lem:Lie}
+For nonnegative $F,G$ and $l\ge1$
+\[
+\bqn{\tfrac1{l!}L_F^lG}_{w,\rho/2}\le\bigl(3\,\qn{F}_{w,\rho}\bigr)^l\,\qn{G}_{w,\rho} .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\rho_i=\rho(1-\frac i{2l})$, $0\le i\le l$. Apply Lemma~\ref{lem:bracket}(b) from $\rho_i$ to $\rho_{i+1}$. The factor is at most $2\bigl(\rho^2/(\frac\rho2\cdot\frac\rho{2l})\bigr)^s=2(4l)^s$, and $\qn{F}_{w,\rho_i}\le2^s\qn{F}_{w,\rho}$ by Lemma~\ref{lem:qn}(b). So
+\[
+\bqn{\tfrac1{l!}L_F^lG}_{w,\rho/2}\le\Bigl(\frac{(8l)^l}{l!}\Bigr)^s\bigl(2\qn{F}_{w,\rho}\bigr)^l\qn{G}_{w,\rho} ,
+\]
+and $\frac{(8l)^l}{l!}\le(8e)^l$, $2(8e)^s\le3$ for $s\le\frac1{100}$.
+\end{proof}
+
+\subsection{Flows}\label{ssec:flows}
+
+\begin{lemma}\label{lem:flow}
+Let $F$ be as in \eqref{eq:series}, $\qn{F}_{w,\rho}\le\frac18$, and fix $v\in D$. For complex $|t|\le2$ the flow $\Phi^t_F$ is defined on $\cT_{\rho/2}$ and analytic, and $|\Phi^t_F(\zeta)-\zeta|_1\le|t|\,\rho\,\qn{F}_{w,\rho}^{1/s}$; so $\Phi^t_F(\cT_{\rho/2})\subset\cT_{3\rho/4}$. If $\qn{G}_{w,\rho}<\infty$, or if $G=\langle\omega,J\rangle$ with $\omega\in\Cx^N$, then
+\[
+G\circ\Phi^1_F=\sum_{l\ge0}\frac1{l!}\ad_F^lG\qquad\text{on }\cT_{\rho/2} .
+\]
+In the first case the series on the right, computed formally in the basis $U_kJ^m$, converges coefficientwise absolutely and represents the function on the left $($modulo a constant$)$.
+\end{lemma}
+
+\begin{proof}
+As $\qn{F}_{w,\rho}^{1/s}\le\frac18$, Lemma~\ref{lem:qn}(d) gives $|X_F|_1\le\rho/8$ on $\cT_\rho$, and $|t|\rho/8\le\rho/4$ for $|t|\le2$. This gives the first statements. For $\zeta\in\cT_{\rho/2}$ the function $t\mapsto G(\Phi^t_F(\zeta))$ is analytic for $|t|<2$, and its $l$-th derivative at $0$ is $(\ad_F^lG)(\zeta)$. Taylor's formula at $t=1$ gives the identity. By Lemma~\ref{lem:qn}(d) and Lemma~\ref{lem:bracket} the formal bracket of two series with finite quasi-norm is the bracket of the functions (absolutely convergent double series), and by Lemma~\ref{lem:Lie} the formal sum over $l$ converges absolutely.
+\end{proof}
+
+Finally we note the reality condition. If $D$ is invariant under conjugation and
+\begin{equation}\label{eq:real}
+c_{-k,m}(v)=\overline{c_{k,m}(\bar v)} ,
+\end{equation}
+then $G$ is real on the real phase space for real $v$, and $\Phi^t_G$, $t\in\R$, preserves the real phase space. The bracket and the projections preserve \eqref{eq:real}.
+
+\section{One step of the iteration}\label{sec:step}
+
+Let $D\subset\Cx^N$ be open and invariant under conjugation, $w$ a weight, $0<\rho\le1$, $\Delta\ge1$. Let
+\[
+H=\langle\omega,J\rangle+E+Q,\qquad E=P_{\le1}E,\quad Q=P_{\ge2}Q,
+\]
+with $\omega:D\to\Cx^N$ analytic and $E,Q$ as in \eqref{eq:series}. Let $\cR\subset\cK\subset\Z^N\setminus\{0\}$ and assume
+\begin{equation}\label{eq:divisors}
+|k\cdot\omega(v)|\ge1/\Delta\qquad\text{for all }k\in\cR,\ v\in D .
+\end{equation}
+For a series $G$ let $G_k$ be the part of $G$ with the index $k$, that is, $G_k=\sum_mc_{k,m}U_kJ^m$. Since $\{\langle\omega,J\rangle,U_k\}=i(k\cdot\omega)U_k$ and $\{J_j,J_l\}=0$,
+\begin{equation}\label{eq:homological}
+\{\langle\omega,J\rangle,G_k\}=i(k\cdot\omega)\,G_k .
+\end{equation}
+
+\head{Definitions.} Put $E^0=P_0E$ and
+\begin{equation}\label{eq:defstep}
+\begin{aligned}
+F^0&:=\sum_{k\in\cR}\frac i{k\cdot\omega}E^0_k,\qquad Y:=E+P_1\{Q,F^0\},\qquad F:=\sum_{k\in\cR}\frac i{k\cdot\omega}Y_k,\\
+W&:=\{E,F\}+\sum_{l\ge2}\frac1{l!}\ad_F^l(E+Q)-\sum_{l\ge2}\frac1{l!}\ad_F^{l-1}\sum_{k\in\cR}Y_k .
+\end{aligned}
+\end{equation}
+Since $Y$ has $J$-degree $\le1$, $P_0Y=E^0$ and $Y_0=\sum_j\sigma_j(v)J_j$ with functions $\sigma_j$ on $D$. So $P_0F=F^0$.
+
+\begin{lemma}\label{lem:triangular}
+$P_{\le1}\{Q,F\}=P_1\{Q,F^0\}$.
+\end{lemma}
+
+\begin{proof}
+Let $|m|_1\ge2$. By \eqref{eq:monobracket} and \eqref{eq:UU}, $\{U_kJ^m,U_{k'}\}$ has only terms of $J$-degree $\ge|m|_1-1\ge1$, and
+\[
+\{U_kJ^m,U_{k'}J_j\}=J_j\{U_kJ^m,U_{k'}\}+U_{k'}\{U_k,J_j\}J^m
+\]
+has only terms of $J$-degree $\ge2$.
+\end{proof}
+
+\head{Majorants.} Let $\hat E=P_{\le1}\hat E$ and $\hat Q=P_{\ge2}\hat Q$ be nonnegative with $E\prec\hat E$, $Q\prec\hat Q$ on $D$. Put $\hat E^0=P_0\hat E$ and
+\begin{equation}\label{eq:hats}
+\begin{aligned}
+\hat F^0&:=\Delta\sum_{k\in\cK}\hat E^0_k,\qquad\hat Y:=\hat E+P_1\{\hat Q,\hat F^0\}_+,\qquad\hat F:=\Delta\sum_{k\in\cK}\hat Y_k,\\
+\hat W&:=\{\hat E,\hat F\}_++\sum_{l\ge2}\frac1{l!}L^l_{\hat F}(\hat E+\hat Q)+\sum_{l\ge2}\frac1{l!}L^{l-1}_{\hat F}\hat Y,\\
+\hat E_+&:=\hat Y+P_{\le1}\hat W,\qquad\hat Q_+:=\hat Q+P_{\ge2}\{\hat Q,\hat F\}_++P_{\ge2}\hat W .
+\end{aligned}
+\end{equation}
+
+\begin{proposition}\label{prop:step}
+Let $\eps:=\qn{\hat E}_{w,\rho}$ and assume
+\begin{equation}\label{eq:stepcond}
+\qn{\hat Q}_{w,\rho}\le1,\qquad2000\,\Delta^{4s}\eps\le1 .
+\end{equation}
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item $Y\prec\hat Y$, $F\prec\hat F$, $W\prec\hat W$ on $D$, and
+\begin{gather*}
+\qn{\hat Y}_{w,\rho/2}\le5\Delta^s\eps,\qquad\qn{\hat F}_{w,\rho/2}\le5\Delta^{2s}\eps,\qquad\qn{\hat W}_{w,\rho/4}\le1000\,\Delta^{4s}\eps^2,\\
+\qn{\hat E_+}_{w,\rho/4}\le6\Delta^s\eps,\qquad\qn{\hat Q_+}_{w,\rho/4}\le\qn{\hat Q}_{w,\rho}+16\Delta^{2s}\eps,\qquad j\,|\sigma_j|\le(5\Delta^s\eps)^{1/s}\ \text{ on }D .
+\end{gather*}
+\item For $v\in D$ the time-one map $\Phi=\Phi^1_F$ is defined on $\cT_{\rho/4}$ with values in $\cT_{3\rho/8}$, and there, modulo constants,
+\begin{equation}\label{eq:newH}
+\begin{gathered}
+H\circ\Phi=\langle\omega+\sigma,J\rangle+E_++Q_+,\\
+E_+:=\sum_{k\notin\cR\cup\{0\}}Y_k+P_{\le1}W,\qquad Q_+:=Q+P_{\ge2}\{Q,F\}+P_{\ge2}W .
+\end{gathered}
+\end{equation}
+$E_+$ and $Q_+$ have $J$-degree $\le1$ and $\ge2$, and $E_+\prec\hat E_+$, $Q_+\prec\hat Q_+$ on $D$.
+\item If $\omega(\bar v)=\overline{\omega(v)}$ $($so that $\omega$ is real for real $v)$, $\cR=-\cR$ and $E,Q$ satisfy \eqref{eq:real}, then so do $F,E_+,Q_+$, and $\sigma(\bar v)=\overline{\sigma(v)}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) The relations $\prec$ follow from Lemma~\ref{lem:bracket}(a), from $|i/(k\cdot\omega)|\le\Delta$ on $D$ for $k\in\cR$ and from $\cR\subset\cK$. By Lemma~\ref{lem:qn}(a), $\qn{\hat F^0}_{w,\rho}\le\Delta^s\eps$. Lemma~\ref{lem:bracket}(b) with $\rho'=\rho/2$ has the constant $2\cdot4^s\le3$, so
+\[
+\qn{\hat Y}_{w,\rho/2}\le2^s\eps+3\cdot1\cdot\Delta^s\eps\le5\Delta^s\eps,\qquad\qn{\hat F}_{w,\rho/2}\le\Delta^s\qn{\hat Y}_{w,\rho/2}\le5\Delta^{2s}\eps .
+\]
+Put $f=5\Delta^{2s}\eps$; by \eqref{eq:stepcond}, $3f\le\frac12$. We pass from the radius $\rho/2$ to $\rho/4$ and use Lemmas~\ref{lem:bracket}(b), \ref{lem:Lie}, $\qn{\hat E}_{w,\rho/2}\le2^s\eps$ and $\qn{\hat Q}_{w,\rho/2}\le1$ (Lemma~\ref{lem:qn}(b)). At the radius $\rho/4$ we get
+\begin{gather*}
+\qn{\{\hat E,\hat F\}_+}\le3\cdot2^s\eps f\le16\Delta^{2s}\eps^2,\\
+\sum_{l\ge2}\Bqn{\frac1{l!}L^l_{\hat F}(\hat E+\hat Q)}\le\sum_{l\ge2}(3f)^l(2^s\eps+1)\le2(3f)^2\cdot\frac{11}{10}\le495\Delta^{4s}\eps^2,\\
+\sum_{l\ge2}\Bqn{\frac1{l!}L^{l-1}_{\hat F}\hat Y}\le\sum_{l\ge1}(3f)^l\,5\Delta^s\eps\le30f\Delta^s\eps\le150\Delta^{3s}\eps^2 .
+\end{gather*}
+The sum is at most $1000\Delta^{4s}\eps^2\le\frac12\eps$. Hence $\qn{\hat E_+}_{w,\rho/4}\le2^s5\Delta^s\eps+\frac12\eps\le6\Delta^s\eps$ and
+\[
+\qn{\hat Q_+}_{w,\rho/4}\le\qn{\hat Q}_{w,\rho}+3f+\tfrac12\eps\le\qn{\hat Q}_{w,\rho}+16\Delta^{2s}\eps .
+\]
+The bound for $\sigma$ is Lemma~\ref{lem:qn}(c) for $Y_0$.
+
+(b) $\qn{F}_{w,\rho/2}\le f\le\frac18$, so Lemma~\ref{lem:flow} applies with $\rho/2$ in place of $\rho$. By \eqref{eq:homological}, $\{\langle\omega,J\rangle,F\}=-\sum_{k\in\cR}Y_k$. Hence on $\cT_{\rho/4}$, modulo constants,
+\begin{align*}
+H\circ\Phi={}&\langle\omega,J\rangle-\sum_{k\in\cR}Y_k-\sum_{l\ge2}\frac1{l!}\ad_F^{l-1}\sum_{k\in\cR}Y_k\\
+&+E+Q+\{E,F\}+\{Q,F\}+\sum_{l\ge2}\frac1{l!}\ad^l_F(E+Q) .
+\end{align*}
+By Lemma~\ref{lem:triangular}, $E+P_{\le1}\{Q,F\}=Y$. So the right side is
+\[
+\langle\omega,J\rangle+\Bigl(Y-\sum_{k\in\cR}Y_k\Bigr)+Q+P_{\ge2}\{Q,F\}+W .
+\]
+Here $Y_0=\langle\sigma,J\rangle$ is moved to the normal form. This is \eqref{eq:newH}. The relations $\prec$ are clear from (a). The coefficients of $W,E_+,Q_+$ are infinite sums of analytic functions. On $D$ they are dominated termwise by the corresponding sums for $\hat W,\hat E_+,\hat Q_+$, which are finite by (a) and the proof of Lemma~\ref{lem:qn}(a). So they converge uniformly on $D$ and are bounded and analytic.
+
+(c) $\frac i{k\cdot\omega}$ changes into its complex conjugate under $(k,v)\to(-k,\bar v)$; the rest is clear.
+\end{proof}
+
+\begin{remark}\label{rem:step}
+(1) $\langle\omega,J\rangle$ enters the estimates only through \eqref{eq:divisors}; in particular no bound for $\omega$ is used.
+
+(2) We may take $\hat E=|E|$, $\hat Q=|Q|$, $\cK=\cR$. So all estimates of (a) hold for $Y,F,W,E_+,Q_+$ themselves with $\eps=\qn{E}_{w,\rho}$, if $\qn{Q}_{w,\rho}\le1$ and $2000\Delta^{4s}\qn{E}_{w,\rho}\le1$.
+
+(3) $Q$ is \emph{not} small. This is the reason for the triangular definition of $F$: the part $P_1\{Q,F^0\}$ of the term which is linear in $F$ is not of second order.
+
+(4) The bounds in (a) for $\hat Y,\hat F,\hat W,\hat E_+,\hat Q_+$ follow from \eqref{eq:stepcond} alone; $\omega,E,Q$ and $\cR$ do not enter.
+\end{remark}
+
+\section{Scales, weights, cells}\label{sec:scales}
+
+\subsection{Constants and scales}\label{ssec:scales}
+Fix
+\begin{equation}\label{eq:const}
+\alpha:=(5/4)^{18}=55.51\ldots,\qquad s:=\frac1{4000\,\alpha} .
+\end{equation}
+For $M=2\cdot10^6$ and $r=10^8$ we have
+\begin{equation}\label{eq:Mr}
+\frac{sM}4\ge2,\qquad587520\,\alpha<3.27\cdot10^7<\frac r3 ,
+\end{equation}
+because $\alpha<55.52$ and $8/s=32000\,\alpha<1.78\cdot10^6$. The parameter $H_0$ is defined by
+\begin{equation}\label{eq:H0}
+H_0:=\frac1{640}\log_2\frac1\mu,\qquad\text{so that }\ 2^{-80H_0}=\mu^{1/8},\quad2^{-160H_0}=\mu^{1/4} .
+\end{equation}
+For $n\ge0$ and $0\le i\le18$ let
+\begin{equation}\label{eq:scales}
+\begin{gathered}
+H_n:=\alpha^nH_0,\qquad H_{n,i}:=(5/4)^iH_n\ \ (\text{so }H_{n,18}=H_{n+1,0}=H_{n+1}),\qquad\rho_{n,i}:=2^{-80H_{n,i}},\\
+\Delta_n:=2\cdot2^{H_n},\qquad m_n:=\lceil2H_n\rceil,\quad m_{-1}:=0 .
+\end{gathered}
+\end{equation}
+$2^{-H_n}$ is the threshold for the small divisors at the level $n$, and $2^{-m_n}$ is the size of the parameter cells. The two cut-offs are given by
+\begin{equation}\label{eq:cutoffs}
+q_n:=2^{H_n/400},\qquad L_n:=q_n^2=2^{H_n/200},\qquad\cJ_n:=\{j\ge1:\ e^{U(j)}<q_n\} .
+\end{equation}
+$L_n$ is the length up to which Fourier indices are treated individually at the level $n$. The modes $j\in\cJ_n$ are called \emph{low at the level $n$}, all other modes are called \emph{high at the level $n$}. Finally let
+\begin{equation}\label{eq:tau}
+\tau_n:=\frac{80\,\alpha H_n}{L_n-2} .
+\end{equation}
+
+Since $U$ is nondecreasing, $\cJ_n$ is an initial segment of $\N$ (possibly empty; it is finite by the next display). So \emph{every high mode is larger than every low mode}. For $j\in\cJ_n$ we have $\kappa_j\ge c_0e^{-U(j)}>c_0/q_n$, and
+\[
+r_*\ \ge\ \sum_{i\le j}\kappa_i\ \ge\ c_0\,j\,e^{-U(j)}\ >\ c_0\,j/q_n ,\qquad\text{that is, }\ j<\frac{r_*}{c_0}\,q_n .
+\]
+We always assume that $H_0$ is so large that
+\begin{equation}\label{eq:H0basic}
+H_0\ge10,\qquad L_0\ge10,\qquad q_0\ge1+\frac{r_*}{c_0} .
+\end{equation}
+Then $\frac{r_*}{c_0}q_n\le(q_n-1)q_n\le L_n-1$, and therefore, for all $n\ge0$,
+\begin{equation}\label{eq:lowmodes}
+j\in\cJ_n\ \Longrightarrow\ j\le L_n-1\ \text{ and }\ \kappa_j>c_0/q_n;\qquad\#\cJ_n\le L_n .
+\end{equation}
+
+\subsection{Weights}\label{ssec:weights}
+Put $\xi_j^{(0)}:=\mu^{1/4}j^{-M/4}e^{-rU(j)/2}$ and, for $n\ge0$ and $0\le i\le18$,
+\begin{equation}\label{eq:weights}
+\begin{gathered}
+\xi_j^{(n,i)}:=\xi_j^{(n)}\cdot2^{i\tau_n}\cdot
+\begin{cases}2^{80\alpha iH_n}&\text{if }j\notin\cJ_n,\\1&\text{if }j\in\cJ_n,\end{cases}
+\qquad\xi_j^{(n+1)}:=\xi_j^{(n,18)},\\
+w_{n,i}(k):=\prod_j\bigl(\xi_j^{(n,i)}\bigr)^{-s|k_j|},\qquad w_n:=w_{n,0} .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:weights}
+Let $H_0$ be larger than an absolute constant.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item $\xi_j^{(n,i)}\le2\mu^{1/4}j^{-M/4}e^{-rU(j)/6}\le2\mu^{1/4}j^{-M/4}\le1$ for all $n,i,j$. So the $w_{n,i}$ are weights in the sense of Section~\ref{ssec:qn}; they do not increase when $(n,i)$ increases. The limits $\xi_j^\infty:=\lim_n\xi_j^{(n)}\le2\mu^{1/4}j^{-M/4}e^{-rU(j)/6}$ and $w_\infty(k):=\prod_j(\xi_j^\infty)^{-s|k_j|}\le w_{n,i}(k)$ exist and do not depend on $N$.
+\item If $k\in\Z^N$ satisfies $|k|_1\ge L_n-2$, or $k_j\ne0$ for some $j\notin\cJ_n$, then
+\[
+w_{n,i+1}(k)\le2^{-80\alpha sH_n}\,w_{n,i}(k)\qquad(0\le i<18).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) At the level $n'$ the $18$ sub-steps multiply $\xi_j$ by $2^{18\tau_{n'}}$, and in addition by $2^{1440\alpha H_{n'}}$ if $j\notin\cJ_{n'}$. So
+\[
+\xi_j^{(n,i)}\le\xi_j^{(0)}\cdot2^{18\sum_{n'}\tau_{n'}}\cdot2^{1440\alpha\Sigma_j}\qquad\text{with}\quad\Sigma_j:=\sum\{H_{n'}:\ n'\ge0,\ j\notin\cJ_{n'}\}.
+\]
+By definition $j\notin\cJ_{n'}$ means $q_{n'}\le e^{U(j)}$, that is, $H_{n'}\le400\,U(j)/\log2$. The $H_{n'}$ form a geometric progression with ratio $\alpha>55$, so $\Sigma_j\le1.02\cdot400\,U(j)/\log2$ and
+\[
+2^{1440\alpha\Sigma_j}\le e^{1440\cdot1.02\cdot400\,\alpha U(j)}=e^{587520\,\alpha U(j)}\le e^{rU(j)/3}
+\]
+by \eqref{eq:Mr}. Moreover $18\sum_{n'}\tau_{n'}\le1$ if $H_0$ is larger than an absolute constant, and $\frac r2-\frac r3=\frac r6$. Finally $2\mu^{1/4}\le1$. The numbers $\xi_j^{(n,i)}$ increase with $(n,i)$; this gives the remaining statements.
+
+(b) $w_{n,i+1}(k)=w_{n,i}(k)\,2^{-s(\tau_n|k|_1+80\alpha H_n\sum_{j\notin\cJ_n}|k_j|)}$, and $\tau_n(L_n-2)=80\alpha H_n$.
+\end{proof}
+
+\subsection{Cells}\label{ssec:cells}
+The probability space for $N$ modes is the box $\cB_N=\prod_{i\le N}[-\kappa_i,\kappa_i)$ with normalised Lebesgue measure, again denoted by $\PP$. Its points are $v_i=\kappa_it_i$ with $t\in[-1,1)^N$. For an integer $m\ge0$ divide $[-1,1)^N$ into $2^{mN}$ cubes of side $2^{1-m}$. The images in $\cB_N$ of these cubes for $m=m_{n-1}$ are the \emph{cells of level $n$}, $n\ge0$; the only cell of level $0$ is $\cB_N$. A cell $\cC$ of level $n$ is a box with the half-sides
+\begin{equation}\label{eq:halfsides}
+\ell_i=\kappa_i2^{-m_{n-1}}\qquad(i\le N) .
+\end{equation}
+Since $m_n\ge m_{n-1}+1$, it is a disjoint union of cells $\cC'$ of level $n+1$, its \emph{sub-cells}, which have equal measure. For a cell $\cC$ of level $n$ let
+\begin{equation}\label{eq:Cstar}
+\cC_*:=\{v\in\Cx^N:\ |v-v'|_\infty<r_*2^{-m_{n-1}}\text{ for some }v'\in\cC\} .
+\end{equation}
+This set is convex, open and invariant under conjugation, and $\cC'_*\subset\cC_*$ for a sub-cell $\cC'$. Since $|v'|_\infty\le\sum_i\kappa_i\le r_*$ on $\cB_N$, we have $\cC_*\subset\{|v|_\infty<2r_*\}$, so all results of Section~\ref{sec:linear} can be used on $\cC_*$. Note that the neighbourhood in \eqref{eq:Cstar} is taken in the sup norm of $v$, not of $t$; it is much wider than the cell in the directions with small $\kappa_i$. $\PP(\,\cdot\,|\cC)$ denotes normalised Lebesgue measure on $\cC$.
+
+\begin{lemma}[slicing]\label{lem:slicing}
+Let $\cC\subset\R^N$ be a box with half-sides $\ell_i>0$, $f\in C^1(\overline{\cC};\R)$, $d\in\{-1,0,1\}^N$, $S=\{i:d_i\ne0\}\ne\emptyset$, and $\sum_id_i\partial_if\ge\beta>0$ on $\cC$. Then for all $c\in\R$ and $u>0$
+\[
+\PP(|f-c|\le u\,|\,\cC)\le\sum_{i\in S}\frac u{\ell_i\,\beta} .
+\]
+\end{lemma}
+
+\begin{proof}
+Each line $\{e+td:t\in\R\}$ which meets the interior of the box enters it, for increasing $t$, through a face $\cF_i$ orthogonal to the $i$-th coordinate direction with $i\in S$; the lines which enter through a point of two such faces cover only a null set. On $\{e+td:e\in\cF_i,\ t\ge0\}$ we have $dv=de\,dt$, because $|d_i|=1$. On each line the set $\{|f-c|\le u\}\cap\cC$ has length at most $2u/\beta$ (in the parameter $t$). So its measure is at most $\sum_{i\in S}|\cF_i|\,2u/\beta$, and $|\cF_i|=|\cC|/(2\ell_i)$.
+\end{proof}
+
+\subsection{The start}\label{ssec:start}
+Let $E^{(0)}:=P_{\le1}\cP$ and $Q^{(0)}:=P_{\ge2}\cP$ with $\cP$ from \eqref{eq:H}. So $H=\langle\lambda,J\rangle+E^{(0)}+Q^{(0)}$ modulo constants. The coefficients are analytic on $(\cB_N)_*$ and satisfy \eqref{eq:real}.
+
+\begin{lemma}\label{lem:start}
+There is an absolute constant $C_4$ with
+\[
+\qn{\cP}_{w_0,\rho_{0,0}}\le C_4\,\mu^{s/4}=C_4\,2^{-160sH_0}
+\]
+for the parameter domain $(\cB_N)_*$ and for all $N$. Therefore, if $H_0$ is larger than an absolute constant, $\qn{E^{(0)}}_{w_0,\rho_{0,0}}\le2^{-40sH_0}$ and $\qn{Q^{(0)}}_{w_0,\rho_{0,0}}\le\frac12$.
+\end{lemma}
+
+\begin{proof}
+We have $\cP=\frac14\sum\beta_{[\fa_1][\fa_2][\fa_3][\fa_4]}z_{\fa_1}z_{\fa_2}z_{\fa_3}z_{\fa_4}$ with $\beta_{j_1j_2j_3j_4}=(16\lambda_{j_1}\lambda_{j_2}\lambda_{j_3}\lambda_{j_4})^{-1/2}\,\Omega_{j_1j_2j_3j_4}$, where the root is the product of the principal branches $(2\lambda_{j_i})^{-1/2}$. Let $\bar\beta=\sup|\beta|$ over $|v|_\infty<2r_*$. By \eqref{eq:lambda} and Lemma~\ref{lem:Omega}, with an absolute constant $C_3$,
+\begin{equation}\label{eq:betabar}
+\sum_\fb[\fb]\,\bar\beta_{[\fb]j_1j_2j_3}\le C_3\qquad\text{for all }j_1,j_2,j_3 .
+\end{equation}
+Every monomial is a nonnegative series in the basis $U_kJ^m$, hence $\cP\prec\hat{\cP}:=\frac14\sum\bar\beta_{[\fa_1]\dots[\fa_4]}z_{\fa_1}\cdots z_{\fa_4}$. On $T$, $z_\fa=A_{[\fa]}e^{-i\chi(\fa)\cdot\theta}$. The coefficients $\bar\beta$ are symmetric. So for $p=0,1,2,3$ the derivative $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}\hat{\cP}$ is $\frac{3!}{(3-p)!}$ times the sum of $\bar\beta\,z\cdots z$ over the remaining $3-p$ letters, and it vanishes for $p\ge4$. By \eqref{eq:betabar}, with $\varrho=\rho_{0,0}$,
+\[
+g_{p,k}(\hat{\cP};\varrho)\le6C_3\,\varrho^{p-1}\sum_{\chi(\fc_1)+\dots+\chi(\fc_{3-p})=k}A_{[\fc_1]}\cdots A_{[\fc_{3-p}]} .
+\]
+Since $w_0(k)\le\prod_i(\xi^{(0)}_{[\fc_i]})^{-s}$ for each term, $\sum_kw_0(k)\,g_{p,k}^s\le(6C_3)^s\varrho^{s(p-1)}\mathfrak S^{3-p}$ with $\mathfrak S=\sum_\fc(A_{[\fc]}/\xi^{(0)}_{[\fc]})^s$. By \eqref{eq:Aj} and \eqref{eq:weights}, $A_j/\xi_j^{(0)}\le\mu^{1/4}j^{-M/4}e^{-rU(j)/2}\le\mu^{1/4}j^{-M/4}$, so by \eqref{eq:Mr}
+\[
+\mathfrak S\le2\mu^{s/4}\sum_jj^{-sM/4}\le2\mu^{s/4}\sum_jj^{-2}\le4\mu^{s/4} .
+\]
+As $\varrho=\mu^{1/8}$, the four contributions $p=0,1,2,3$ are at most $(6C_3)^s$ times $64\mu^{\frac{3s}4-\frac s8}$, $16\mu^{\frac s2}$, $4\mu^{\frac s8+\frac s4}$ and $\mu^{\frac s4}$. The last statement follows with Lemma~\ref{lem:qn}(a).
+\end{proof}
+
+\section{Small divisors and their probability}\label{sec:smalldiv}
+
+Let $\cC$ be a cell of level $n\ge0$, and let $\cC=\cC_n\subset\cC_{n-1}\subset\dots\subset\cC_0=\cB_N$ be the cells of the levels $n,n-1,\dots,0$ which contain it. In this section we assume that $\omega^{(n)}:\cC_*\to\Cx^N$ has the form
+\begin{equation}\label{eq:omegan}
+\begin{gathered}
+\omega^{(n)}=\lambda+\sum_{n'=0}^{n-1}\sigma^{(n')},\qquad\sigma^{(n')}\text{ analytic on }(\cC_{n'+1})_*,\\
+\sigma^{(n')}(\bar v)=\overline{\sigma^{(n')}(v)},\qquad|\sigma_j^{(n')}|\le2^{-20H_{n'}}/j .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:freq}
+Let $H_0$ be larger than an absolute constant, and let \eqref{eq:omegan} hold.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item $|\omega_j^{(n)}-j|\le\frac1{100j}$ on $\cC_*$.
+\item For real $v\in\cC$ and $d\in\R^N$ with $|d|_\infty\le1$: $2\lambda_j(v)\,D\omega_j^{(n)}(v)[d]=d_j+\vartheta_j$ with $|\vartheta_j|\le\frac18$.
+\item Let $\cC'$ be a sub-cell of $\cC$, $v\in\cC'$ and $v_0\in\cC'_*$. Then $|\omega_j^{(n)}(v)-\omega_j^{(n)}(v_0)|\le2^{-2H_n}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) This follows from \eqref{eq:lambda} and $\sum_{n'}2^{-20H_{n'}}\le2\cdot2^{-20H_0}$.
+
+(b), (c) Let $u\in\cC'_*$ for some sub-cell $\cC'$ of $\cC$, or $u\in\cC$ real; let $d\in\Cx^N$, $|d|_\infty\le1$. In both cases $u$ has distance $<r_*2^{-m_n}\le\frac12r_*2^{-m_{n'}}$ from $\cC\subset\cC_{n'+1}$ for all $n'<n$. Hence $u+\zeta d\in(\cC_{n'+1})_*$ for $|\zeta|<\frac12r_*2^{-m_{n'}}$. Cauchy's estimate and $2^{m_{n'}}\le2^{2H_{n'}+1}$ give
+\[
+|D\sigma_j^{(n')}(u)[d]|\le\frac{2\cdot2^{m_{n'}}}{r_*}\cdot\frac{2^{-20H_{n'}}}j\le\frac{4\cdot2^{-18H_{n'}}}{r_*\,j},\qquad
+\sum_{n'<n}|D\sigma_j^{(n')}(u)[d]|\le\frac{8\cdot2^{-18H_0}}{r_*\,j}\le\frac1{100j} .
+\]
+By Lemma~\ref{lem:eigen}(c), $2\lambda_jD\lambda_j[d]=D\Lambda_j[d]=d_j+\vartheta'_j$ with $|\vartheta'_j|\le\frac1{16}$. With $|\lambda_j|\le1.01j$ this gives (b). With $|\lambda_j|\ge0.99j$ it gives $|D\omega_j^{(n)}(u)[d]|\le\frac{17/16}{1.98j}+\frac1{100j}\le\frac1j$ for all $u\in\cC'_*$. In (c), $|v-v_0|_\infty\le2r_*2^{-m_n}+r_*2^{-m_n}=3r_*2^{-m_n}$, because $\kappa_i\le r_*$, and the segment from $v_0$ to $v$ lies in the convex set $\cC'_*$. So the difference is at most $3r_*2^{-m_n}\le2^{-2H_n}$.
+\end{proof}
+
+\head{Relevant indices.} Let
+\begin{equation}\label{eq:Kn}
+\cK_n:=\Bigl\{k\in\Z^N\setminus\{0\}:\ |k|_1\le L_n,\ \sum_{j\notin\cJ_n}|k_j|\le2\Bigr\} .
+\end{equation}
+For a sub-cell $\cC'$ of $\cC$ put
+\begin{equation}\label{eq:R}
+\cR(\cC'):=\{k\in\cK_n:\ |k\cdot\omega^{(n)}(v)|\ge2^{-H_n}\ \text{ for all }v\in\cC'_*\} .
+\end{equation}
+These are the indices which will be removed on $\cC'$; the indices in $\cK_n\setminus\cR(\cC')$ are \emph{postponed}. We have $\cR(\cC')=-\cR(\cC')$. We call $k\in\Z^N$ \emph{low at the level $n$} if $k_j=0$ for all $j\notin\cJ_n$ and $|k|_1<L_n-2$. For low $k$ let
+\begin{equation}\label{eq:Dk}
+\cD(k):=\{\text{sub-cells }\cC'\text{ of }\cC:\ \text{there is }k'\in\cK_n\setminus\cR(\cC')\text{ with }|k'-k|_1\le2\} .
+\end{equation}
+For $k'\in\Z^N$ write $k'=k'^\flat+k'^\sharp$, where $k'^\flat$ is supported in $\cJ_n$ and $k'^\sharp$ in the complement of $\cJ_n$.
+
+\begin{lemma}[one index]\label{lem:oneindex}
+Let $H_0$ be larger than an absolute constant, let \eqref{eq:H0basic} and \eqref{eq:omegan} hold, and let $k'\in\cK_n$.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item If $k'^\flat=0$, then $|k'\cdot\omega^{(n)}|\ge\frac{98}{100}$ on $\cC_*$.
+\item If $k'^\flat\ne0$, then for all $c\in\R$ and $u>0$
+\begin{equation}\label{eq:oneindex}
+\PP\bigl(|k'\cdot\omega^{(n)}-c|\le u\,\big|\,\cC\bigr)\le4c_0^{-1}q_n^5\,2^{m_{n-1}}\,u .
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $k'=k'^\sharp\ne0$ has length $\le2$, so $k'\in\{\pm e_b,\ \pm2e_b,\ \pm(e_b+e_j),\ \pm(e_b-e_j):\ b\ne j\}$. Hence $\sum_jjk'_j$ is a nonzero integer, and by Lemma~\ref{lem:freq}(a) $k'\cdot\omega^{(n)}$ differs from it by at most $\frac2{100}$.
+
+(b) Let $S:=\supp k'^\flat\subset\cJ_n$, $d_i:=\sgn k'_i$ for $i\in S$ and $d_i:=0$ for $i\notin S$. By Lemma~\ref{lem:freq}(b), for $v\in\cC$,
+\[
+D(k'\cdot\omega^{(n)})(v)[d]=\sum_{i\in S}\frac{k'_i(d_i+\vartheta_i)}{2\lambda_i}+\sum_{b\notin\cJ_n}\frac{k'_b\,\vartheta_b}{2\lambda_b}\ \ge\ \frac7{16}\sum_{i\in S}\frac{|k'_i|}{\lambda_i}-\frac1{16}\sum_{b\notin\cJ_n}\frac{|k'_b|}{\lambda_b} .
+\]
+Fix some $i_0\in S$. Every $b\notin\cJ_n$ satisfies $b\ge i_0+1$, so $\lambda_b\ge b-\frac1{160}>i_0+\frac1{160}\ge\lambda_{i_0}$ by \eqref{eq:lambda}. Since $\sum_{b\notin\cJ_n}|k'_b|\le2$ and $\lambda_{i_0}\le i_0+\frac1{160}\le L_n$ by \eqref{eq:lowmodes},
+\[
+D(k'\cdot\omega^{(n)})(v)[d]\ \ge\ \Bigl(\frac7{16}-\frac2{16}\Bigr)\frac1{\lambda_{i_0}}\ \ge\ \frac5{16L_n}\ \ge\ \frac1{4L_n}\qquad(v\in\cC) .
+\]
+We apply Lemma~\ref{lem:slicing} with $\beta=\frac1{4L_n}$. The half-sides of $\cC$ in the directions $i\in S$ are $\kappa_i2^{-m_{n-1}}>c_0q_n^{-1}2^{-m_{n-1}}$ by \eqref{eq:halfsides} and \eqref{eq:lowmodes}, and $\#S\le\#\cJ_n\le L_n$. So the probability is at most $L_n\cdot u\cdot4L_n\cdot c_0^{-1}q_n2^{m_{n-1}}$, which is \eqref{eq:oneindex} as $L_n=q_n^2$.
+\end{proof}
+
+\begin{proposition}\label{prop:prob}
+There is $H_*(c_0)$, independent of $N$, $n$, $U$, $(\kappa_i)$ and $(I_j)$, such that for $H_0\ge H_*(c_0)$, under the assumption \eqref{eq:omegan}, for every low $k$ the proportion of sub-cells of $\cC$ which belong to $\cD(k)$ is at most $2^{-H_n/4}$.
+\end{proposition}
+
+\begin{proof}
+Write $\omega=\omega^{(n)}$, $L=L_n\ge10$, $q=q_n$, $u_0:=2\cdot2^{-H_n}\le\frac12$ and $B:=4L^2$.
+
+\step{Step 0: reduction.} Let $\cC'\in\cD(k)$ with $k'$ as in \eqref{eq:Dk}. There is $v_0\in\cC'_*$ with $|k'\cdot\omega(v_0)|<2^{-H_n}$. By Lemma~\ref{lem:freq}(c), $|k'\cdot\omega(v)|\le2^{-H_n}+L2^{-2H_n}\le u_0$ for all $v\in\cC'$. The sub-cells have equal measure. So the proportion in question is at most
+\begin{equation}\label{eq:union}
+\PP\bigl(\{v\in\cC:\ \exists\,k'\in\cK_n,\ |k'-k|_1\le2,\ |k'\cdot\omega(v)|\le u_0\}\,\big|\,\cC\bigr) .
+\end{equation}
+By Lemma~\ref{lem:oneindex}(a) only indices $k'$ with $k'^\flat\ne0$ contribute to this event. We write $k'=k+\delta$, $|\delta|_1\le2$, and estimate the event by a union over $\delta$. By Lemma~\ref{lem:freq}(a) and \eqref{eq:lowmodes},
+\begin{equation}\label{eq:lowpart}
+|k'^\flat\cdot\omega|\le|k'|_1\max_{i\in\cJ_n}|\omega_i|\le L\bigl(L-1+\tfrac1{100}\bigr)\le L^2 .
+\end{equation}
+
+\step{Step 1: all $j$ with $\delta_j\ne0$ are $<B$.} There are at most $(2B+1)^2\le81L^4=81q^8$ such $\delta$. By \eqref{eq:oneindex} with $c=0$, $u=u_0$ they contribute at most
+\begin{equation}\label{eq:contr1}
+81q^8\cdot4c_0^{-1}q^5\,2^{m_{n-1}}\cdot2\cdot2^{-H_n}=648\,c_0^{-1}q^{13}\,2^{m_{n-1}-H_n} .
+\end{equation}
+
+\step{Step 2: $\delta_b\ne0$ for some $b\ge B$; let $b$ be the largest such index.} Then $b\ge4L^2>L$, so $b$ is a high mode, and $\omega_b\ge4L^2-\frac1{100}$. As $k$ is low, $k'^\sharp=\delta^\sharp$, and this is one of $\pm e_b$, $\pm2e_b$, $\pm(e_b+e_j)$, $\pm(e_b-e_j)$ with $j\notin\cJ_n$, $j<b$. In the first three cases \eqref{eq:lowpart} gives $|k'\cdot\omega|\ge\omega_b-L^2\ge3L^2-\frac1{100}>u_0$. So only $\delta=\pm(e_b-e_j)$ with $j\notin\cJ_n$, $j<b$ is left; then $\delta^\flat=0$ and $k'^\flat=k$, so $k\ne0$. Now $|k'\cdot\omega|\le u_0$ is possible only if $\omega_b-\omega_j\le L^2+\frac12$, hence only if $b-j\le L^2+1$.
+
+\step{Step 2a: $j\le2^{H_n/3}$.} There are at most $2\cdot2^{H_n/3}(L^2+1)\le4\cdot2^{H_n/3}q^4$ such $\delta$. By \eqref{eq:oneindex} with $c=0$, $u=u_0$ they contribute at most
+\begin{equation}\label{eq:contr2a}
+4\cdot2^{H_n/3}q^4\cdot4c_0^{-1}q^5\,2^{m_{n-1}}\cdot2\cdot2^{-H_n}=32\,c_0^{-1}q^9\,2^{m_{n-1}-\frac23H_n} .
+\end{equation}
+
+\step{Step 2b: $j>2^{H_n/3}$.} By Lemma~\ref{lem:freq}(a), $|\omega_b-\omega_j-(b-j)|\le\frac1{50}2^{-H_n/3}$. So $|k'\cdot\omega|\le u_0$ implies
+\[
+|k\cdot\omega-c|\le u_0+\tfrac1{50}2^{-H_n/3}\le2^{-H_n/3}\qquad\text{for the integer }c=\mp(b-j),\quad1\le|c|\le L^2+1 .
+\]
+Hence all pairs $(b,j)$ of this kind together are covered by at most $2(L^2+1)\le4q^4$ events. Each of them is estimated by \eqref{eq:oneindex} with $k'=k$ and $u=2^{-H_n/3}$ (note that $k\in\cK_n$ and $k^\flat=k\ne0$). Their total contribution is at most
+\begin{equation}\label{eq:contr2b}
+4q^4\cdot4c_0^{-1}q^5\,2^{m_{n-1}}\cdot2^{-H_n/3}=16\,c_0^{-1}q^9\,2^{m_{n-1}-\frac13H_n} .
+\end{equation}
+
+\step{Conclusion.} We have $q=2^{H_n/400}$ and $\frac{13}{400}-1<\frac9{400}-\frac13$. So the sum of \eqref{eq:contr1}, \eqref{eq:contr2a} and \eqref{eq:contr2b} is at most $696\,c_0^{-1}2^{m_{n-1}+(\frac9{400}-\frac13)H_n}$. Here $m_{n-1}\le2H_{n-1}+1\le\frac{H_n}{27}+1$ for $n\ge1$, and $m_{-1}=0$. Since $\frac13-\frac1{27}-\frac9{400}=0.2737\ldots>\frac14+\frac1{50}$, the sum is at most $1392\,c_0^{-1}2^{-H_n/50}\,2^{-H_n/4}$, and this is $\le2^{-H_n/4}$ if $2^{H_0/50}\ge1392\,c_0^{-1}$.
+\end{proof}
+
+\begin{remark}\label{rem:empty}
+If $\cJ_n=\emptyset$, then $k=0$ is the only low index, and $\cD(0)=\emptyset$ by Lemma~\ref{lem:oneindex}(a). At the beginning of the iteration this can happen if $\kappa_1$ is very small; it does no harm.
+\end{remark}
+
+\section{The iteration}\label{sec:iteration}
+
+\head{Admissible cells.} A cell $\cC$ of level $n$ together with a Hamiltonian
+\[
+H^{(n)}=\langle\omega^{(n)},J\rangle+E^{(n)}+Q^{(n)},\qquad E^{(n)}=P_{\le1}E^{(n)},\quad Q^{(n)}=P_{\ge2}Q^{(n)},
+\]
+with coefficients analytic on $\cC_*$ and satisfying \eqref{eq:real}, is called \emph{admissible} if $\omega^{(n)}$ has the form \eqref{eq:omegan} and
+\begin{equation}\label{eq:admissible}
+\qn{E^{(n)}}_{w_n,\rho_{n,0};\,\cC_*}\le2^{-40sH_n},\qquad\qn{Q^{(n)}}_{w_n,\rho_{n,0};\,\cC_*}\le1-2^{-n-1} .
+\end{equation}
+By Lemma~\ref{lem:start}, $\cB_N$ with $H^{(0)}=H$, $\omega^{(0)}=\lambda$ is admissible ($n=0$).
+
+\begin{proposition}\label{prop:iteration}
+There is $H_{**}(c_0)$, independent of $N$, $n$, $U$, $(\kappa_i)$ and $(I_j)$, such that the following holds for $H_0\ge H_{**}(c_0)$. Let $\cC$, $H^{(n)}$ be admissible of level $n$. Then for all sub-cells $\cC'$ of $\cC$, except for a proportion $\le2^{-H_n/8}$, there are series $F_{n,i}$, $0\le i<18$, with coefficients analytic on $\cC'_*$ and satisfying \eqref{eq:real}, with
+\begin{equation}\label{eq:Fbound}
+\qn{F_{n,i}}_{w_{n,i},\,\rho_{n,i}/2;\,\cC'_*}\le2^{-37sH_{n,i}} ,
+\end{equation}
+such that for all $v\in\cC'_*$, with $\Phi_{n,i}:=\Phi^1_{F_{n,i}}:\cT_{\rho_{n,i}/4}\to\cT_{3\rho_{n,i}/8}$,
+\[
+H^{(n)}\circ\Phi_{n,0}\circ\Phi_{n,1}\circ\dots\circ\Phi_{n,17}=H^{(n+1)}\quad\text{on }\cT_{\rho_{n,17}/4}\supset\cT_{\rho_{n+1,0}}\ \text{(modulo a constant)},
+\]
+and $\cC'$, $H^{(n+1)}$ is admissible of level $n+1$, with $\omega^{(n+1)}=\omega^{(n)}+\sigma^{(n)}$ and $|\sigma^{(n)}_j|\le2^{-20H_n}/j$ on $\cC'_*$.
+\end{proposition}
+
+\begin{proof}
+In this proof ``$H_0$ large'' without further comment means: larger than an absolute constant (recall that $s,\alpha$ are absolute). In addition we assume \eqref{eq:H0basic} and $H_0\ge H_*(c_0)$ from Proposition~\ref{prop:prob}.
+
+\step{Step 1: majorants on the parent cell.} Put $r_i:=4^{-i}\rho_{n,0}$ for $0\le i\le18$. Starting from $\hat E_0:=|E^{(n)}|_{\cC_*}$ and $\hat Q_0:=|Q^{(n)}|_{\cC_*}$ define $\hat Y_i,\hat F_i,\hat E_{i+1},\hat Q_{i+1}$ for $0\le i<18$ by \eqref{eq:hats} with $\hat E=\hat E_i$, $\hat Q=\hat Q_i$, $\Delta=\Delta_n$, $\cK=\cK_n$. These series have constant coefficients and depend on $\cC$ only. Let $x_i:=\qn{\hat E_i}_{w_n,r_i}$. We claim that for $0\le i\le18$
+\begin{equation}\label{eq:parent}
+x_i\le(6\Delta_n^s)^i\,2^{-40sH_n},\qquad\qn{\hat Q_i}_{w_n,r_i}\le1-2^{-n-2} .
+\end{equation}
+Indeed, $\Delta_n^s=2^s2^{sH_n}$, so for $i\le17$ the bound \eqref{eq:parent} gives
+\[
+2000\Delta_n^{4s}x_i\le2000\cdot2^{21s}6^{17}\,2^{(21-40)sH_n}\le1
+\]
+for $H_0$ large. So the bounds of Proposition~\ref{prop:step}(a) for the series with a hat hold with $(w,\rho)=(w_n,r_i)$, see Remark~\ref{rem:step}(4). They give $x_{i+1}\le6\Delta_n^sx_i$ and
+\[
+\qn{\hat Q_{i+1}}_{w_n,r_{i+1}}\le\qn{\hat Q_i}_{w_n,r_i}+16\Delta_n^{2s}x_i\le\qn{\hat Q_i}_{w_n,r_i}+C2^{(19-40)sH_n} .
+\]
+For $H_0$ large, $18\,C2^{-21sH_n}\le2^{-n-2}$ for all $n\ge0$, and \eqref{eq:parent} follows by induction. Also
+\begin{equation}\label{eq:Yhat}
+\qn{\hat Y_i}_{w_n,r_i/2}\le5\Delta_n^sx_i\le C\,2^{(18-40)sH_n}\qquad(0\le i<18) .
+\end{equation}
+
+\step{Step 2: the transformations on a sub-cell.} Let $\cC'$ be any sub-cell of $\cC$, $D:=\cC'_*$, and $\cR:=\cR(\cC')$ from \eqref{eq:R}; by definition $\cR\subset\cK_n$. Starting from the restrictions of $\omega^{(n)},E^{(n)},Q^{(n)}$ to $D$ we define for $i=0,\dots,17$ by \eqref{eq:defstep} and \eqref{eq:newH}, with $\cR$ and $D$ independent of $i$,
+\[
+(\omega^{(n,i)},E_i,Q_i)\ \longmapsto\ Y_i,\ F_{n,i},\ W_i,\qquad\omega^{(n,i+1)}=\omega^{(n,i)}+\sigma^{(n,i)},\ E_{i+1},\ Q_{i+1} .
+\]
+We claim that this is possible and that on $D$
+\begin{equation}\label{eq:domination}
+E_i\prec\hat E_i,\quad Q_i\prec\hat Q_i,\quad Y_i\prec\hat Y_i,\qquad|k\cdot\omega^{(n,i)}|\ge1/\Delta_n\ \text{ for }k\in\cR .
+\end{equation}
+If this is true up to the index $i$, then by Lemma~\ref{lem:qn}(c) and \eqref{eq:Yhat}
+\begin{equation}\label{eq:sigma}
+j\,|\sigma^{(n,i')}_j|\le\qn{\hat Y_{i'}}_{w_n,r_{i'}/2}^{1/s}\le C^{1/s}2^{-22H_n}\le\tfrac1{18}2^{-20H_n}\qquad(i'\le i)
+\end{equation}
+for $H_0$ large. For $k\in\cR$ we have $|k|_1\le L_n=2^{H_n/200}$ by \eqref{eq:Kn}, so
+\[
+|k\cdot\omega^{(n,i+1)}|\ge2^{-H_n}-L_n2^{-20H_n}\ge\tfrac12\,2^{-H_n}=1/\Delta_n .
+\]
+The relations $\prec$ for $i+1$ follow from Proposition~\ref{prop:step}, whose hypothesis \eqref{eq:stepcond} for $(\hat E_i,\hat Q_i)$ at $(w_n,r_i)$ was checked in Step 1. This proves the claim. Put $\sigma^{(n)}=\sum_{i<18}\sigma^{(n,i)}$; then $|\sigma^{(n)}_j|\le2^{-20H_n}/j$ on $D$.
+
+\step{Step 3: good sub-cells.} For low $k$ (in the sense of Section~\ref{sec:smalldiv}) let
+\[
+d_k:=w_n(k)\sum_{i=0}^{17}\sum_{p=0}^1g_{p,k}(\hat Y_i;r_i/2)^s .
+\]
+$d_k$ depends on $\cC$ only (this is the purpose of Step 1), so it is a constant when we average over the sub-cells of $\cC$. Moreover $\sum_kd_k\le\sum_i\qn{\hat Y_i}_{w_n,r_i/2}\le1$ by \eqref{eq:Yhat} for $H_0$ large. By Proposition~\ref{prop:prob} (its assumption \eqref{eq:omegan} is part of admissibility), the average over all sub-cells $\cC'$ of $\cC$ of
+\[
+\Sigma(\cC'):=\sum_{k\text{ low}}d_k\,\ind[\cC'\in\cD(k)]
+\]
+is at most $2^{-H_n/4}$. We call $\cC'$ \emph{good} if $\Sigma(\cC')\le2^{-H_n/8}$. By Markov's inequality the proportion of sub-cells which are not good is at most $2^{-H_n/8}$.
+
+\step{Step 4: estimates on a good sub-cell.} Let $\cC'$ be good. We show by induction on $i$ that
+\begin{equation}\label{eq:Ei}
+\qn{E_i}_{w_{n,i},\rho_{n,i}}\le2^{-40sH_{n,i}}\qquad(0\le i\le18),
+\end{equation}
+with the parameter domain $D=\cC'_*$. For $i=0$ this is \eqref{eq:admissible}. Let \eqref{eq:Ei} hold for some $i\le17$, and write $\sH=H_{n,i}\in[H_n,\alpha H_n]$, $\rho=\rho_{n,i}$, $\rho'=\rho_{n,i+1}$, $w=w_{n,i}$, $w'=w_{n,i+1}$. Then
+\[
+H_{n,i+1}=\tfrac54\sH,\qquad\rho/\rho'=2^{20\sH},\qquad\text{and we have to prove }\ \qn{E_{i+1}}_{w',\rho'}\le2^{-50s\sH} .
+\]
+By Lemma~\ref{lem:weights}(a), $w'\le w\le w_n$. We have $\rho_{n,i}\le r_i$ for $0\le i\le18$, because $(5/4)^i-1\ge i/4$ and so $\rho_{n,i}\le2^{-20iH_n}\rho_{n,0}$. Since $\rho\le r_i$, $w\le w_n$ and $Q_i=P_{\ge2}Q_i\prec\hat Q_i$, Lemma~\ref{lem:qn}(b) gives $\qn{Q_i}_{w,\rho}\le\qn{\hat Q_i}_{w_n,r_i}\le1$. With $\eps:=\qn{E_i}_{w,\rho}\le2^{-40s\sH}$ we have $2000\Delta_n^{4s}\eps\le1$ for $H_0$ large. So Remark~\ref{rem:step}(2) gives
+\begin{equation}\label{eq:stepi}
+\begin{gathered}
+\qn{Y_i}_{w,\rho/2}\le5\Delta_n^s\eps\le6\cdot2^{-39s\sH},\qquad\qn{F_{n,i}}_{w,\rho/2}\le5\Delta_n^{2s}\eps\le6\cdot2^{-38s\sH}\le2^{-37s\sH},\\
+\qn{W_i}_{w,\rho/4}\le1000\Delta_n^{4s}\eps^2\le1100\cdot2^{-76s\sH} .
+\end{gathered}
+\end{equation}
+This contains \eqref{eq:Fbound}. By \eqref{eq:newH},
+\[
+E_{i+1}=\widetilde Y_i+P_{\le1}W_i,\qquad\widetilde Y_i:=\sum_{k'\notin\cR\cup\{0\}}(Y_i)_{k'} ;
+\]
+$\widetilde Y_i$ is the part of $Y_i$ which is not removed in this step. We estimate the contributions to $\qn{E_{i+1}}_{w',\rho'}$.
+
+\smallskip
+(1) \emph{The term $W_i$.} As $\rho'\le\rho/4$, Lemma~\ref{lem:qn}(b) gives $\qn{W_i}_{w',\rho'}\le(\rho/\rho')^s\qn{W_i}_{w,\rho/4}\le1100\cdot2^{-56s\sH}$.
+
+\smallskip
+(2) \emph{The entries of $\widetilde Y_i$ with $p\ge2$.} Passing from the radius $\rho/2$ to $\rho'$ multiplies $g_{p,k}$ by $(2\rho'/\rho)^{p-1}\le2\rho'/\rho$. So their contribution to $\qn{\widetilde Y_i}_{w',\rho'}$ is at most $(2\rho'/\rho)^s\qn{Y_i}_{w,\rho/2}\le7\cdot2^{-59s\sH}$.
+
+\smallskip
+(3) \emph{The entries of $\widetilde Y_i$ with $p\le1$ and $k$ not low.} Then $|k|_1\ge L_n-2$ or $k_j\ne0$ for some $j\notin\cJ_n$. This is the hypothesis of Lemma~\ref{lem:weights}(b), so $w'(k)\le2^{-80\alpha sH_n}w(k)\le2^{-80s\sH}w(k)$. Passing from the radius $\rho/2$ to $\rho'$ multiplies these entries by at most $\rho/\rho'=2^{20\sH}$. So their contribution is at most
+\[
+2^{20s\sH}\,2^{-80s\sH}\qn{Y_i}_{w,\rho/2}\le6\cdot2^{-99s\sH} .
+\]
+
+\smallskip
+(4) \emph{The entries of $\widetilde Y_i$ with $p\le1$ and $k$ low.} By \eqref{eq:select} the entry $g_{p,k}(\widetilde Y_i;\cdot)$ is built from the terms $(Y_i)_{k'}$ with $k'\notin\cR(\cC')\cup\{0\}$ and $|k'-k|_1\le p+1\le2$. As $k$ is low, $|k'|_1<L_n$ and
+\[
+\sum_{j\notin\cJ_n}|k'_j|=\sum_{j\notin\cJ_n}|k'_j-k_j|\le2 .
+\]
+So $k'\in\cK_n\setminus\cR(\cC')$, and the entry vanishes unless $\cC'\in\cD(k)$. By \eqref{eq:domination}, $\widetilde Y_i\prec\hat Y_i$. Passing from the radius $r_i/2$ to $\rho'<r_i/2$ multiplies the entries with $p\le1$ by at most $1/\rho'=2^{80H_{n,i+1}}\le2^{80\alpha H_n}$. As $w'\le w_n$, the contribution of these entries to $\qn{\widetilde Y_i}_{w',\rho'}$ is at most
+\[
+2^{80\alpha sH_n}\sum_{k\text{ low}}d_k\,\ind[\cC'\in\cD(k)]\le2^{80\alpha sH_n-H_n/8}=2^{(\frac1{50}-\frac18)H_n} .
+\]
+
+\smallskip
+The required bound is $2^{-50s\sH}$, and $50s\sH\le50s\cdot\frac45\alpha H_n=\frac{H_n}{100}$, because $\sH=H_{n,i}\le\frac45H_{n+1}$ for $i\le17$. For $H_0$ larger than an absolute constant each of the four contributions is $\le\frac14\,2^{-50s\sH}$: for (1)--(3) because $56,59,99>50$ and $s\sH\ge sH_0$ is large, for (4) because $\frac1{50}-\frac18<-\frac1{100}$. This proves \eqref{eq:Ei} for $i+1$.
+
+\step{Step 5: end of the proof.} For a good $\cC'$ put $H^{(n+1)}:=\langle\omega^{(n,18)},J\rangle+E_{18}+Q_{18}$. By Proposition~\ref{prop:step}(b), applied with $(w,\rho)=(w_{n,i},\rho_{n,i})$ and the majorants of Remark~\ref{rem:step}(2), $H^{(n)}\circ\Phi_{n,0}\circ\dots\circ\Phi_{n,17}=H^{(n+1)}$ modulo constants where the composition is defined; as $3\rho_{n,i+1}/8\le\rho_{n,i}/4$, it is defined on $\cT_{\rho_{n,17}/4}$. \eqref{eq:Ei} with $i=18$ is the first bound of \eqref{eq:admissible} for $n+1$, since $w_{n,18}=w_{n+1}$, $\rho_{n,18}=\rho_{n+1,0}$ and $H_{n,18}=H_{n+1}$. The second one is
+\[
+\qn{Q_{18}}_{w_{n+1},\rho_{n+1,0}}\le\qn{\hat Q_{18}}_{w_n,r_{18}}\le1-2^{-n-2}
+\]
+(Lemma~\ref{lem:qn}(a), (b), with $Q_{18}\prec\hat Q_{18}$, $w_{n+1}\le w_n$ and $\rho_{n+1,0}\le r_{18}$). \eqref{eq:omegan} for $n+1$ follows from \eqref{eq:sigma}, and \eqref{eq:real} from Proposition~\ref{prop:step}(c).
+\end{proof}
+
+\head{The good set.} From now on $H_0\ge H_{**}(c_0)$. We call $\cB_N$ \emph{selected}, and we call a cell of level $n+1$ \emph{selected} if it is one of the good sub-cells obtained by Proposition~\ref{prop:iteration} from a selected cell of level $n$; it is equipped with the Hamiltonian constructed there. So selected cells are admissible. Let $G_N\subset\cB_N$ be the set of all $v$ which lie in a selected cell of level $n$ for every $n\ge0$. It is a countable intersection of finite unions of cells, and
+\begin{equation}\label{eq:GN}
+\PP(\cB_N\setminus G_N)\le\sum_{n\ge0}2^{-H_n/8}\le2\cdot2^{-H_0/8} .
+\end{equation}
+
+\section{The tori of the systems with \texorpdfstring{$N$}{N} modes}\label{sec:toriN}
+
+Fix $N$ and a real $v\in G_N$. We number all steps consecutively: for $l=18n+i$ ($0\le i<18$) write $H_{[l]}=H_{n,i}=(5/4)^lH_0$, $\rho_l=\rho_{n,i}=2^{-80H_{[l]}}$, $F_l=F_{n,i}$, $\Phi_l=\Phi_{n,i}$. By \eqref{eq:Fbound} and since $w_\infty\le w_{n,i}$,
+\begin{equation}\label{eq:Fl}
+\qn{F_l}_{w_\infty,\rho_l/2}\le\eps_l:=2^{-37sH_{[l]}} .
+\end{equation}
+Here the parameter domain is the one point $\{v\}$: the supremum over $D$ in the definition of $|G|$ is dropped, and the results of Section~\ref{sec:norms} used below hold with the same proofs. All maps below are considered for this $v$. For $l\ge0$ put
+\begin{equation}\label{eq:Psi}
+\Psi_l:=\Phi_0\circ\Phi_1\circ\dots\circ\Phi_l:\ \cT_{\rho_l/4}\to\cT_{\rho_0},\qquad H\circ\Psi_l=\langle\omega_{[l+1]},J\rangle+E_{[l+1]}+Q_{[l+1]} ,
+\end{equation}
+modulo constants, where the objects with the index $[l]$ are those before the $l$-th step. By \eqref{eq:Ei} and \eqref{eq:sigma}, $\qn{E_{[l]}}_{w_\infty,\rho_l}\le2^{-40sH_{[l]}}$, $Q_{[l]}=P_{\ge2}Q_{[l]}$, and $\omega_{[l]}\to\omega^\infty$ with
+\begin{equation}\label{eq:omegainf}
+|\omega_j^\infty-\lambda_j(v)|\le2^{-19H_0}/j,\qquad|\omega_j^\infty-\omega_j^{(n)}|\le2^{-19H_n}/j .
+\end{equation}
+
+\head{A norm for maps.} For a function $h:[0,1]\times\T^N\to\Cx^{\fL}$, $h(t,\theta)=\sum_kh_k(t)e^{-ik\cdot\theta}$, continuous in $t$ (functions of $\theta$ alone are regarded as constant in $t$), let
+\begin{equation}\label{eq:tn}
+\tn{h}:=\sum_kw_\infty(k)\,\sup_t|h_k(t)|_1^s ;\qquad\text{then}\quad\sup|h|_0\le\sup|h|_1\le\tn{h}^{1/s} .
+\end{equation}
+
+\begin{lemma}\label{lem:maps}
+Let $\qn{F}_{w_\infty,\rho}\le\frac18$ and let $h:\T^N\to\Cx^{\fL}$ satisfy $\tn{h}\le\frac14\rho^s$. Then
+\[
+\Phi^1_F(z_0(\theta)+h(\theta))=z_0(\theta)+h(\theta)+h'(\theta)\qquad\text{with}\quad\tn{h'}\le\rho^s\qn{F}_{w_\infty,\rho} .
+\]
+\end{lemma}
+
+\begin{proof}
+Let first $g(t,\theta)$ satisfy $\tn{g}\le\rho^s/2$. Taylor's formula for $X_F$ at $z_0(\theta)$ gives
+\[
+X_F(z_0+g)=\sum_p\frac1{p!}\sum_{\fa_1,\dots,\fa_p}\bigl(\partial_{\fa_1}\cdots\partial_{\fa_p}X_F\bigr)(z_0(\theta))\,g_{\fa_1}\cdots g_{\fa_p} .
+\]
+The $k_0$-th Fourier coefficient of $\partial_\fb\partial_{\fa_1}\cdots\partial_{\fa_p}F(z_0(\theta))$ is at most $|F|[\fb;\fa_1\dots\fa_p]_{k_0}$ in absolute value. So the $k$-th Fourier coefficient of $X_F(z_0+g)$ has $|\cdot|_1$-norm at most
+\[
+\sum_p\ \sum_{k_0+\dots+k_p=k}\rho^{1-p}g_{p,k_0}(F;\rho)\,\prod_{i=1}^p\sup_t|g_{k_i}(t)|_0 .
+\]
+Taking $s$-th powers and using $w_\infty(k)\le\prod_iw_\infty(k_i)$ we get
+\begin{equation}\label{eq:XF}
+\tn{X_F(z_0+g)}\le\sum_p\rho^{s(1-p)}\Bigl(\sum_kw_\infty(k)\,g_{p,k}(F;\rho)^s\Bigr)\tn{g}^p\le\rho^s\qn{F}_{w_\infty,\rho} .
+\end{equation}
+Now consider the Picard iterates $g^0=h$, $g^{\iota+1}(t)=h+\int_0^tX_F(z_0+g^\iota)\,dt'$ for $0\le t\le1$. By \eqref{eq:XF} and induction, $\tn{g^\iota-h}\le\rho^s\qn{F}_{w_\infty,\rho}\le\frac18\rho^s$ and $\tn{g^\iota}\le\frac12\rho^s$, so $\sup|g^\iota|_0\le2^{-1/s}\rho<\rho/2$. By Lemma~\ref{lem:qn}(d), $X_F$ is Lipschitz on $\cT_{\rho/2}$ along the segments between such points with a constant $\le\frac18$ in $|\cdot|_0$, so the iterates converge uniformly to $\Phi^t_F(z_0+h)-z_0$. The bound $\tn{g^\iota-h}\le\rho^s\qn{F}_{w_\infty,\rho}$ is preserved in the limit (Fatou).
+\end{proof}
+
+\begin{lemma}\label{lem:compose}
+Let $H_0$ be larger than an absolute constant. For $0\le l'\le l$ put $h^l_{l'}:=\Phi_{l'}\circ\dots\circ\Phi_l\circ z_0-z_0$. Then $\tn{h^l_{l'}}\le2(\rho_{l'}/2)^s\eps_{l'}$. In particular $\tn{\Psi_l\circ z_0-z_0}\le2\rho_0^s\eps_0\le1$.
+\end{lemma}
+
+\begin{proof}
+Downward induction on $l'$, with $h^l_{l+1}:=0$. If the bound holds for $l'+1$ (or if $l'=l$), then $\tn{h^l_{l'+1}}\le\frac14(\rho_{l'}/2)^s$, and Lemma~\ref{lem:maps} with $\rho=\rho_{l'}/2$ gives $\tn{h^l_{l'}}\le\tn{h^l_{l'+1}}+(\rho_{l'}/2)^s\eps_{l'}$. So $\tn{h^l_{l'}}\le\sum_{l''\ge l'}(\rho_{l''}/2)^s\eps_{l''}\le2(\rho_{l'}/2)^s\eps_{l'}$, because $\eps_{l''+1}/\eps_{l''}=2^{-37sH_{[l'']}/4}\le\frac12$.
+\end{proof}
+
+\begin{lemma}\label{lem:derivative}
+Let $\eta:=2^{-36H_0}$, and let $H_0$ be larger than an absolute constant. For all $l$ and all $\zeta\in\cT_{\rho_{l+1}}$, $\|D\Psi_l(\zeta)-I\|_{0\to1}\le\eta$. Consequently $|D\Psi_l(\zeta)x|_1\le|x|_1+\eta|x|_0\le2|x|_1$ for all $x\in\Cx^{\fL}$.
+\end{lemma}
+
+\begin{proof}
+Let $f_l:=\eps_l^{1/s}=2^{-37H_{[l]}}$. If $\zeta\in\cT_{\rho_l/8}$, then $\Phi^t_{F_l}(\zeta)\in\cT_{\rho_l/4}$ for $0\le t\le1$ by Lemma~\ref{lem:flow}, and there $\|DX_{F_l}\|_{0\to1}\le f_l$ by Lemma~\ref{lem:qn}(d). Since $|\cdot|_0\le|\cdot|_1$, we have $\|B_1B_2\|_{0\to1}\le\|B_1\|_{0\to1}\|B_2\|_{0\to1}$, and Gronwall's inequality for
+\[
+\tfrac d{dt}(D\Phi^t-I)=DX_{F_l}(\Phi^t)\,\bigl(I+(D\Phi^t-I)\bigr),\qquad\Phi^t=\Phi^t_{F_l},
+\]
+gives $\|D\Phi_l(\zeta)-I\|_{0\to1}\le e^{f_l}-1\le2f_l$.
+
+Let $\zeta\in\cT_{\rho_{l+1}}$. By Lemma~\ref{lem:flow}, $|\Phi_{l'}(\zeta')-\zeta'|_1\le\rho_{l'}f_{l'}$, so for each $l'\le l$
+\[
+\Phi_{l'+1}\circ\dots\circ\Phi_l(\zeta)\in\cT_{\varrho},\qquad\varrho\le\rho_{l+1}+\sum_{l''=l'+1}^l\rho_{l''}f_{l''}\le\rho_{l'}/8 .
+\]
+By the chain rule $\|D\Psi_l(\zeta)-I\|_{0\to1}\le\prod_{l'\le l}(1+2f_{l'})-1\le4\sum_{l'}f_{l'}\le2^{-36H_0}$.
+\end{proof}
+
+\head{The torus.} By Lemma~\ref{lem:derivative},
+\[
+|\Psi_{l+1}(z_0(\theta))-\Psi_l(z_0(\theta))|_1=|\Psi_l(\Phi_{l+1}(z_0(\theta)))-\Psi_l(z_0(\theta))|_1\le2|\Phi_{l+1}(z_0(\theta))-z_0(\theta)|_1\le2\rho_{l+1}f_{l+1}
+\]
+(the segment between the two points lies in $\cT_{\rho_{l+1}}$). Hence the limit
+\begin{equation}\label{eq:u}
+u:=\lim_{l\to\infty}\Psi_l\circ z_0=:z_0+h:\ \T^N\to\Cx^{\fL}
+\end{equation}
+exists uniformly; it is continuous and takes values in the real phase space. By Lemma~\ref{lem:compose} (and Fatou)
+\begin{equation}\label{eq:hk}
+\sum_{k\in\Z^N}w_\infty(k)\,|h_k|_1^s\le1 .
+\end{equation}
+$\partial_{\theta_j}z_0(\theta)$ has only the two components $(j,\pm)$, of modulus $A_j$. Therefore $\partial_{\theta_j}(\Psi_l\circ z_0-z_0)=(D\Psi_l(z_0)-I)\,\partial_{\theta_j}z_0$ has $|\cdot|_1$-norm at most $2\eta A_j$. In the limit $l\to\infty$ we obtain
+\begin{equation}\label{eq:hLip}
+|h(\theta)-h(\theta')|_1\le2\eta\sum_{j\le N}A_j|\theta_j-\theta'_j|\quad(\theta,\theta'\in\R^N),\qquad|h_k|_1\le\frac{2\eta A_j}{|k_j|}\ \text{ if }k_j\ne0 .
+\end{equation}
+These bounds are relative to $A_j$; so they are uniform in $j$, no matter how small $A_j$ is.
+
+\begin{proposition}\label{prop:torus}
+Let $v\in G_N$ and $u$ as above. For all $\theta\in\T^N$ the function $t\mapsto u(\theta+t\omega^\infty)$, $t\in\R$, is a solution of the Hamiltonian system of $H$ $($that is, of \eqref{eq:galerkin}$)$, and $\int_0^{2\pi}\sum_{l\le N}p_l\,\partial_{\theta_j}y_l\,d\theta_j=2\pi\mu I_j$ on $u(\T^N)$ for all $j\le N$ and all values of the other angles.
+\end{proposition}
+
+\begin{proof}
+Put $u_l(t)=\Psi_l(z_0(\theta+t\omega^\infty))$. We have $\frac d{dt}z_0(\theta+t\omega^\infty)=X_{\langle\omega^\infty,J\rangle}(z_0(\theta+t\omega^\infty))$. The map $\Psi_l$ is symplectic, that is, $X_H\circ\Psi_l=D\Psi_l\,X_{H\circ\Psi_l}$, and $X_{Q_{[l+1]}}=0$ on $T$ ($J$-degree $\ge2$). So
+\[
+\dot u_l-X_H(u_l)=D\Psi_l\Bigl(X_{\langle\omega^\infty-\omega_{[l+1]},J\rangle}-X_{E_{[l+1]}}\Bigr)(z_0(\theta+t\omega^\infty)) .
+\]
+By \eqref{eq:Psi}, Lemma~\ref{lem:qn}(d) and Lemma~\ref{lem:derivative} the right side has $|\cdot|_1$-norm at most
+\[
+2\Bigl(\sum_j2j\,|\omega_j^\infty-(\omega_{[l+1]})_j|\,A_j+\rho_{l+1}\Bigr)\to0\qquad(l\to\infty),
+\]
+uniformly in $t$. $X_H$ is a polynomial vector field, and $u_l\to u(\theta+t\omega^\infty)$ uniformly. So $u(\theta+t\omega^\infty)$ satisfies the integrated equation.
+
+The time-one map of a real Hamiltonian flow preserves $\oint\sum_lp_l\,dy_l$ over closed curves, since $\frac d{dt}\oint\sum_lp_l\,dy_l=-\oint dF=0$. So the integral over the curve $\theta_j\mapsto\Psi_l(z_0(\theta))$ is $2\pi\mu I_j$ by \eqref{eq:action0}. For $l\to\infty$, $p\circ\Psi_l\circ z_0$ converges uniformly, and $\partial_{\theta_j}(y\circ\Psi_l\circ z_0)$ is bounded and converges as a distribution, hence weakly-$*$ in $L^\infty(d\theta_j)$. So the integral passes to the limit.
+\end{proof}
+
+\head{Rational independence.} Let $\Zf$ be the set of all $k\in\Z^{\N}$ with finitely many $k_j\ne0$; $\Z^N\subset\Zf$.
+
+\begin{lemma}\label{lem:independent}
+There are numbers $\gamma_k>0$, $k\in\Zf\setminus\{0\}$, which do not depend on $N$, such that
+\[
+G'_N:=\{v\in G_N:\ |k\cdot\omega^\infty(v)|\ge\gamma_k\ \text{ for all }k\in\Z^N\setminus\{0\}\}
+\]
+satisfies $\PP(\cB_N\setminus G'_N)\le3\cdot2^{-H_0/8}$.
+\end{lemma}
+
+\begin{proof}
+Let $k\in\Zf\setminus\{0\}$, $j_k=\max\supp k$, $N\ge j_k$. Let $\cC$ be a selected cell of level $n$ and $d=\sgn k$. By Lemma~\ref{lem:freq}(b), $D(k\cdot\omega^{(n)})[d]\ge\frac7{16}\sum_j|k_j|/\lambda_j\ge\frac1{3(j_k+1)}$ on $\cC$. By Lemma~\ref{lem:slicing} with $u=2|k|_12^{-19H_n}$,
+\[
+\PP\bigl(|k\cdot\omega^{(n)}|\le u\,\big|\,\cC\bigr)\le\sum_{i\in\supp k}\frac{3(j_k+1)\,u}{\kappa_i2^{-m_{n-1}}}=C_k\,2^{m_{n-1}-19H_n}\le C_k2^{-18H_n}
+\]
+with $C_k:=6|k|_1(j_k+1)\sum_{i\in\supp k}\kappa_i^{-1}$. Here all $i\in\supp k$ are used, also those which are high at the level $n$. The number $C_k$ may be very large, but it is finite and does not depend on $N$. Choose numbers $\varsigma_k>0$ with $\sum_k\varsigma_k\le1$, then $n=n(k)$ such that $C_k2^{-18H_{n(k)}}\le2^{-H_0/8}\varsigma_k$, and put $\gamma_k:=|k|_12^{-19H_{n(k)}}$. All this is independent of $N$. If $v\in G_N$ and $|k\cdot\omega^{(n)}(v)|>u$ for $n=n(k)$, then $|k\cdot\omega^\infty(v)|\ge u-|k|_12^{-19H_n}=\gamma_k$ by \eqref{eq:omegainf}. So the exceptional set for $k$ has probability at most $2^{-H_0/8}\varsigma_k$. Sum over $k$ and use \eqref{eq:GN}. (All sets are Borel sets, because on $G_N$ the $\omega_j^\infty$ are pointwise limits of the $\omega_j^{(n)}$, which are analytic on each selected cell.)
+\end{proof}
+
+\section{The limit \texorpdfstring{$N\to\infty$}{N to infinity}; proof of Theorem~\ref{thm:main}}\label{sec:limit}
+
+Let $H_0$ be so large that all previous results hold. The finitely many lower bounds for $H_0$ depend on $c_0$ only, so by \eqref{eq:H0} this fixes $\mu_0(c_0)$. Let $\cB=\prod_{i\ge1}[-\kappa_i,\kappa_i)$ with the product probability measure $\PP$; the sequences with $v_i=\kappa_i$ for some $i$ form a null set and are left out. For $v\in\cB$ let $v^N:=(v_1,\dots,v_N,0,0,\dots)$, which we also regard as an element of $\cB_N$. Define
+\[
+G:=\{v\in\cB:\ v^N\in G'_N\text{ for infinitely many }N\} ,
+\]
+a Borel set, as a limes superior of Borel sets. By Fatou's lemma for the indicator functions of the complements and by Lemma~\ref{lem:independent}, and since $2^{-H_0/8}=\mu^{1/5120}$,
+\[
+\PP(G)\ge\limsup_{N\to\infty}\PP(v^N\in G'_N)\ge1-3\cdot2^{-H_0/8}\ge1-\mu^{1/6000}
+\]
+for $\mu$ smaller than an absolute constant.
+
+Fix $v\in G$ and write $V=V_v$, $\lambda_j=\lambda_j(v)$, $\psi_j=\psi_j(v)$; $\lambda_j^N=\lambda_j(v^N)$, $\psi_j^N=\psi_j(v^N)$, $V^N=V_{v^N}$. For the infinitely many $N$ with $v^N\in G'_N$ let $\omega^N=\omega^\infty(v^N)\in\R^N$ and $u^N=z_0^N+h^N$ be the objects of Section~\ref{sec:toriN}. All components with index $>N$ are put equal to $0$, and functions of $(\theta_1,\dots,\theta_N)$ are regarded as functions on $\T^{\N}$. On sequences $\zeta=(\zeta_\fa)$, $\fa\in\N\times\{\pm\}$, we use $|\zeta|_1=\sum_\fa[\fa]\,|\zeta_\fa|$ and the energy norm
+\[
+\|\zeta\|_e:=\Bigl(\sum_\fa[\fa]\,|\zeta_\fa|^2\Bigr)^{1/2}\le|\zeta|_1 .
+\]
+
+\subsection{Compactness}\label{ssec:compact}
+The set $\{|\zeta|_1\le1\}$ is compact for $\|\cdot\|_e$: it is closed under coordinatewise convergence, and $\sum_{[\fa]>j_0}[\fa]\,|\zeta_\fa|^2\le j_0^{-1}|\zeta|_1^2$. By \eqref{eq:hk}, $|h^N_k|_1\le1$ for all $k\in\Zf$ and, for $\Lambda\ge1$,
+\begin{equation}\label{eq:tail}
+\sum_{k:\,w_\infty(k)>\Lambda}|h_k^N|_1\le\Bigl(\sum_{k:\,w_\infty(k)>\Lambda}|h_k^N|_1^s\Bigr)^{1/s}\le\Lambda^{-1/s} ,
+\end{equation}
+where $w_\infty(k)=\prod_j(\xi_j^\infty)^{-s|k_j|}$ does not depend on $N$. By Lemma~\ref{lem:weights}(a), $\xi_j^\infty\le2\mu^{1/4}j^{-M/4}$ is $\le\frac12$ and tends to $0$. So the set $\{k\in\Zf:w_\infty(k)\le\Lambda\}$ is finite for every $\Lambda$. By a diagonal argument there is a sequence $\cN$ of values of $N\to\infty$ such that, along $\cN$,
+\[
+h_k^N\to h_k\ \text{ in }\|\cdot\|_e\ \text{ for all }k\in\Zf,\qquad\omega_j^N\to\omega_j\ \text{ for all }j .
+\]
+(The $\omega_j^N$ are bounded for fixed $j$ by \eqref{eq:omegainf} and \eqref{eq:lambda}.) As $|\cdot|_1$ is lower semicontinuous for coordinatewise convergence, Fatou's lemma gives \eqref{eq:hk}, and hence \eqref{eq:tail}, also for the limits $h_k$. So $h:=\sum_kh_ke^{-ik\cdot\theta}$ converges absolutely, and
+\[
+\sup_\theta\|h^N-h\|_e\le\sum_{k:\,w_\infty(k)\le\Lambda}\|h_k^N-h_k\|_e+2\Lambda^{-1/s}
+\]
+for every $\Lambda$, where the sum is finite. Hence $h^N\to h$ in $\|\cdot\|_e$, uniformly on $\T^{\N}$. Since $\sum_jj^{1/2}A_j<\infty$ by \eqref{eq:Aj}, $z_0^N\to z_0$ uniformly, where $z_0(\theta)_{(j,\pm)}=A_je^{\mp i\theta_j}$, $j\ge1$. So $u^N\to u:=z_0+h$ uniformly on $\T^{\N}$ in $\|\cdot\|_e$, and $u$ is continuous on $\T^{\N}$ (product topology) as a uniform limit of continuous functions of finitely many angles. By coordinatewise convergence, \eqref{eq:hLip} holds for $h$:
+\begin{equation}\label{eq:hLipinf}
+\begin{gathered}
+|h(\theta)-h(\theta')|_1\le2\eta\sum_{j\ge1}A_j|\theta_j-\theta'_j|,\qquad|h_k|_1\le2\eta A_j/|k_j|\ \text{ if }k_j\ne0,\\
+\eta=2^{-36H_0}=\mu^{9/160} .
+\end{gathered}
+\end{equation}
+Since $|v^N-v|_\infty\to0$, Lemma~\ref{lem:eigen}(b) gives $\lambda_j^N\to\lambda_j$ for all $j$, and \eqref{eq:omegainf} gives
+\[
+|\omega_j-\lambda_j|\le2^{-19H_0}/j=\mu^{19/640}/j\le\mu^{1/40}/j .
+\]
+For $k\in\Zf\setminus\{0\}$, $|k\cdot\omega|=\lim|k\cdot\omega^N|\ge\gamma_k>0$. So the $\omega_j$ are rationally independent. This is (0) of Theorem~\ref{thm:main}.
+
+\subsection{The maps \texorpdfstring{$Y$ and $Z$}{Y and Z}}\label{ssec:YZ}
+According to \eqref{eq:z} define for sequences with $\|\zeta\|_e<\infty$
+\[
+\cS\zeta:=\Bigl(\sum_j\frac{\zeta_{(j,+)}+\zeta_{(j,-)}}{(2\lambda_j)^{1/2}}\,\psi_j,\ \ \sum_j\frac1i\Bigl(\frac{\lambda_j}2\Bigr)^{1/2}(\zeta_{(j,+)}-\zeta_{(j,-)})\,\psi_j\Bigr) ,
+\]
+and $\cS^N$ in the same way with $\lambda_j^N,\psi_j^N$. For $f=\sum_jc_j\psi_j$ with $\sum_jj^2|c_j|^2<\infty$ we have $\int_0^\pi(|f'|^2+V|f|^2)\,dx=\sum_j\lambda_j^2|c_j|^2$, and $|V|\le1$. Hence $\cS$ and all $\cS^N$ are bounded from $\|\cdot\|_e$ to $H^1_0\times L^2$ with an absolute bound, and $\cS$ is injective. Moreover $\cS^N\zeta\to\cS\zeta$ for each fixed $\zeta$: by Lemma~\ref{lem:eigen}, $\eta_{jl}(v^N)\to\eta_{jl}(v)$ with the majorant $|j^2-l^2|^{-1}$ ($l\ne j$), so $\psi_j^N\to\psi_j$ in $H^1_0$ for each $j$, and finite sequences are dense. As $u(\T^{\N})$ is compact in $\|\cdot\|_e$, $\cS^Nu\to\cS u$ uniformly on $\T^{\N}$, and then also $\cS^Nu^N\to\cS u$ uniformly. Put
+\[
+(Y^N,Z^N):=\cS^Nu^N,\qquad(Y_1,Z_1):=\cS u,\qquad(Y,Z):=\mu^{-1/2}(Y_1,Z_1) .
+\]
+$(Y,Z):\T^{\N}\to H^1_0\times L^2$ is continuous and real.
+
+\emph{Injectivity.} For $\theta,\theta'\in\T^{\N}$ choose representatives with $|\theta_j-\theta'_j|\le\pi$. Then
+\[
+|z_0(\theta)-z_0(\theta')|_0=2\sum_jA_j|e^{-i\theta_j}-e^{-i\theta'_j}|\ge\frac4\pi\sum_jA_j|\theta_j-\theta'_j| .
+\]
+By \eqref{eq:hLipinf}, $|h(\theta)-h(\theta')|_0\le2\eta\sum_jA_j|\theta_j-\theta'_j|$. As $\eta<\frac2\pi$ and $A_j>0$ for all $j$, $u(\theta)=u(\theta')$ implies $\theta=\theta'$. So $u$ and $(Y,Z)$ are injective.
+
+\subsection{The equation}\label{ssec:equation}
+Fix $\theta$ and let $y^N(t)=Y^N(\theta+t\omega^N)$, $y(t)=Y_1(\theta+t\omega)$ and $z(t)=Z_1(\theta+t\omega)$. By Proposition~\ref{prop:torus}, $y^N=\sum_{j\le N}y^N_j\psi^N_j$ solves \eqref{eq:galerkin} and $y^N_t=Z^N(\theta+t\omega^N)$. We have $\theta+t\omega^N\to\theta+t\omega$ in $\T^{\N}$, locally uniformly in $t$ for each component. Since $\T^{\N}$ is compact and $Y_1,Z_1$ are (uniformly) continuous, along $\cN$
+\[
+y^N\to y\ \text{ in }C([-t_0,t_0];H^1_0),\qquad y^N_t\to z\ \text{ in }C([-t_0,t_0];L^2)\qquad\text{for all }t_0>0 .
+\]
+So $y\in C^1(\R;L^2)$ and $y_t=z$. Let $\Pi^N$ be the orthogonal projection of $L^2$ onto the span of $\psi^N_1,\dots,\psi^N_N$. \eqref{eq:galerkin} means $y^N_{tt}-y^N_{xx}+V^Ny^N+\Pi^N\bigl((y^N)^3\bigr)=0$ in the sense of distributions. For $\chi\in C_c^\infty(\R\times(0,\pi))$,
+\[
+\iint\bigl(y^N\chi_{tt}+y^N_x\chi_x+V^Ny^N\chi\bigr)\,dx\,dt+\iint(y^N)^3\,\Pi^N\chi\,dx\,dt=0 .
+\]
+$V^N\to V$ uniformly, $(y^N)^3\to y^3$ in $C([-t_0,t_0];L^2)$ because $H^1_0\subset L^\infty$, and
+\[
+\|\chi-\Pi^N\chi\|_{L^2}\le(\lambda^N_{N+1})^{-2}\,\|(-\partial_x^2+V^N)\chi\|_{L^2}\to0 ,
+\]
+uniformly in $t$. In the limit, $y$ is a solution of \eqref{eq:scaled} in the sense of distributions, $y\in C(\R;H^1_0)\cap C^1(\R;L^2)$. (Since $y^3\in C(\R;H^1_0)$, it is also the unique mild solution with its initial data.) So $\mu^{-1/2}y(t)=Y(\theta+t\omega)$ solves \eqref{eq:main} with the time derivative $Z(\theta+t\omega)$. This is (i).
+
+\subsection{Actions and Fourier coefficients}\label{ssec:actions}
+By \eqref{eq:hLip} and the boundedness of $\cS^N$, the functions $\theta_j\mapsto Y^N(\theta)\in H^1_0$ are Lipschitz, uniformly in $N$ and in the other angles, and so is $Y_1$. By Proposition~\ref{prop:torus} and the orthonormality of the $\psi^N_l$,
+\[
+\int_0^{2\pi}\int_0^\pi Z^N\,\partial_{\theta_j}Y^N\,dx\,d\theta_j=\int_0^{2\pi}\sum_{l\le N}p_l\,\partial_{\theta_j}y_l\,d\theta_j=2\pi\mu I_j\qquad(N\ge j) .
+\]
+$Z^N\to Z_1$ uniformly in $L^2(0,\pi)$; $\partial_{\theta_j}Y^N$ is bounded in $L^\infty(d\theta_j;H^1_0)$ and converges to $\partial_{\theta_j}Y_1$ as a distribution, hence weakly-$*$ in $L^\infty(d\theta_j;L^2)$. So $\int_0^{2\pi}\int_0^\pi Z_1\,\partial_{\theta_j}Y_1\,dx\,d\theta_j=2\pi\mu I_j$. Dividing by $\mu$ (scaling of $Y$ and $Z$) we get (ii), with equality.
+
+For (iii), $\langle\psi_j,Y_1(\theta)\rangle_{L^2}=(2\lambda_j)^{-1/2}(u_{(j,+)}+u_{(j,-)})$. The coefficient of $e^{-i\theta_j}=e^{-ie_j\cdot\theta}$ is $(2\lambda_j)^{-1/2}\bigl(A_j+(h_{e_j})_{(j,+)}+(h_{e_j})_{(j,-)}\bigr)$, and by \eqref{eq:hLipinf} with $k=e_j$ the last two terms are together at most $2\eta A_j$. After multiplication with $\mu^{-1/2}$, the coefficient for $\langle\psi_j,Y\rangle_{L^2}$ is $(2\lambda_j)^{-1/2}I_j^{1/2}(1+\vartheta_j)=\frac{a_j}2(1+\vartheta_j)$ with $|\vartheta_j|\le2\eta\le\mu^{1/40}$.
+
+For (iv) we first note that $\cP$ is even, that is, invariant under $\zeta\mapsto-\zeta$. Since $(U_kJ^m)(-\zeta)=(-1)^{|k|_1}(U_kJ^m)(\zeta)$, all series in the construction contain only indices with $|k|_1$ even, the maps $\Phi_l$ commute with $\zeta\mapsto-\zeta$, and $u^N(\theta+\pi(1,1,\dots))=-u^N(\theta)$. So $h_0=0$. From \eqref{eq:hLipinf} and $\int h=0$ we get $\sup_\theta|h(\theta)|_1\le2\pi\eta\sum_jA_j$. Hence
+\[
+\|(Y,Z)(\theta)-\mu^{-1/2}\cS z_0(\theta)\|_{H^1_0\times L^2}\le C\eta\sum_jI_j^{1/2} ,
+\]
+and $\mu^{-1/2}\cS z_0(\theta)=(Y_0,Z_0)(\theta)$ by \eqref{eq:aj}. Finally $\|z_0(\theta)-z_0(\theta')\|_e\le\sum_j(2j)^{1/2}A_j|\theta_j-\theta'_j|$; with \eqref{eq:hLipinf} and the boundedness of $\cS$ this gives the Lipschitz bound in (iv). This completes the proof of Theorem~\ref{thm:main}. \qed
+
+\begin{remark}\label{rem:angles}
+By \eqref{eq:hk}, for the limits $h_k$, we have $\sum_k\prod_j(\xi_j^\infty)^{-|k_j|}\,|h_k|_1\le\bigl(\sum_kw_\infty(k)|h_k|_1^s\bigr)^{1/s}\le1$. So the Fourier series of $h$ converges absolutely also for complex angles with $|\operatorname{Im}\theta_j|\le\log(1/\xi_j^\infty)$ for all $j$, and
+\[
+\log\frac1{\xi_j^\infty}\ge\frac M4\log j+\frac r6\,U(j)+\frac14\log\frac1\mu-\log2 .
+\]
+\end{remark}
+
+\section{Proofs of the corollaries}\label{sec:cor}
+
+\begin{proof}[Proof of Corollary~\ref{cor:poly}]
+Apply Theorem~\ref{thm:main} with $U(i)=K\log i$. This function is nonnegative and nondecreasing, $e^{-U(i)}=i^{-K}$, and \eqref{eq:Ij} reads $0<I_j\le j^{-M}j^{-2rK}$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:analytic}]
+Apply Theorem~\ref{thm:main} with $U(i)=ai$. If $M'\ge M$ and $r'\ge r$, then $j^{-M'}e^{-2r'aj}\le j^{-M}e^{-2raj}$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:nolower}]
+Put $c_0=1$ and $U(j):=\log\bigl(1/\min_{i\le j}\kappa_i\bigr)$. Since $0<\kappa_i\le r_*<1$, $U$ is nonnegative. It is nondecreasing, and $\kappa_i\ge\min_{i'\le i}\kappa_{i'}=e^{-U(i)}$. Moreover $e^{-2rU(j)}=(\min_{i\le j}\kappa_i)^{2r}$. So Theorem~\ref{thm:main} applies, with $\bar\mu_0=\mu_0(1)$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:ae}]
+Let $\mu_n:=n^{-12000}$, and for large $n$ let $G_n$ be the event of Theorem~\ref{thm:main} for $\mu_n$ and the given sequence $(I_j)$. The complements have probabilities $\le\mu_n^{1/6000}=n^{-2}$. By the Borel--Cantelli lemma almost every $v$ belongs to $G_n$ for all $n\ge n(v)$. Fix such a $v$, let $n\ge n(v)$ be large, $\mu_{n+1}<\mu\le\mu_n$, and put
+\[
+c=c(\mu):=\frac{\mu_n}\mu\in\Bigl[1,\bigl(1+\tfrac1n\bigr)^{12000}\Bigr] .
+\]
+Then $c\le1+\frac Cn=1+C\mu_n^{1/12000}\le1+2C\mu^{1/12000}\le1+\mu^{1/13000}$ and $\mu_n^{1/40}\le2\mu^{1/40}$ for $n$ large. If $y$ solves \eqref{eq:main} with $\mu_n$ in place of $\mu$, then $c^{1/2}y$ solves \eqref{eq:main}, because $\mu(c^{1/2}y)^3=c^{1/2}\mu_ny^3$. Hence, with $(Y,Z)$ and $\omega$ from Theorem~\ref{thm:main} for $\mu_n$, the map $c^{1/2}(Y,Z)$ and the same $\omega$ have the properties (0), (i) and (iv) for \eqref{eq:main}. The $j$-th action is $cI_j$, and the coefficient in (iii) is $c^{1/2}\frac{a_j}2(1+\vartheta_j)$, where $c^{1/2}a_j=(2cI_j/\lambda_j)^{1/2}$.
+\end{proof}
+
+\begin{remark}\label{rem:C1}
+The constant $1$ in \eqref{eq:Ij} is not important. Let $C_1\ge1$ and $0<I_j\le C_1j^{-M}e^{-2rU(j)}$. Apply Theorem~\ref{thm:main} to the sequence $I_j/C_1$ with $C_1\mu$ in place of $\mu$, and multiply the solutions by $C_1^{1/2}$. This gives tori of \eqref{eq:main} with the actions $I_j$ if $C_1\mu\le\mu_0(c_0)$; the bounds then contain $C_1\mu$ in place of $\mu$.
+\end{remark}
+
+\section{What is not proved}\label{sec:open}
+
+\begin{itemize}[leftmargin=1.6em]
+\item \emph{The size of $M$ and $r$.} The numbers $M=2\cdot10^6$ and $r=10^8$ are artefacts of the proof, in particular of the tiny exponent $s$. Nothing is said about the optimal decay, nor about a threshold below which such tori do not exist. For $\kappa_i\sim e^{-ai}$ our proof needs a rate proportional to $a$, because a mode $j$ can be treated only from the scale $H\sim aj$ on.
+\item \emph{Analytic potentials with slowly decaying actions.} It is not proved that random real analytic potentials admit invariant tori of full dimension with polynomially, or subexponentially, decaying actions; nor is it disproved.
+\item \emph{Regularity in $x$ and decay of the full coefficients.} The torus lies in $H^1_0\times L^2$. It is not shown that $Y(\theta)$ is real analytic in $x$ if $V$ is. Statement (iii) concerns only the Fourier coefficient at the basic frequency $e^{-i\theta_j}$. For the full function $\langle\psi_j,Y(\theta)\rangle_{L^2}$ the bound $\sup_\theta|h(\theta)|_1\le2\pi\eta\sum_iA_i$ of Section~\ref{ssec:actions} gives
+\[
+|\langle\psi_j,Y(\theta)\rangle_{L^2}-a_j\cos\theta_j|\le C\mu^{1/40}j^{-3/2}\sum_iI_i^{1/2} ,
+\]
+without an exponential factor in $j$. No exponential decay of $\langle\psi_j,Y(\theta)\rangle_{L^2}$ is claimed. In this respect the result is weaker than that of Bourgain: the Fourier coefficients of the $j$-th component of his solutions, except those at the $j$-th basic frequency, are summable with a factor $e^{j^c}$, $c>0$ \cite[(6.8)]{Bo}.
+\item \emph{Large potentials.} The condition $\sum_i\kappa_i\le r_*$ is needed in Section~\ref{sec:linear} (perturbation theory of the Dirichlet spectrum, uniform in the mode). It is also used in \eqref{eq:lowmodes} and in the proof of Lemma~\ref{lem:freq}(c), but there any other bound for the sum would do as well, after a change of the constants.
+\item \emph{One potential for all tori.} For given $U$ and $(\kappa_i)$ the event $G$ depends on $\mu$ and on the sequence $(I_j)$, and the set of full measure in Corollary~\ref{cor:ae} depends on $(I_j)$. It is not proved that for almost every fixed $v$ the tori exist for all sequences $(I_j)$ at the same time, nor that for fixed $v$ the actions can be prescribed exactly for all small $\mu$.
+\item \emph{A given potential.} No explicit arithmetic condition on $V$ or on $(\lambda_j(V))$ is shown to be sufficient; the potentials are only shown to be typical. No Diophantine property of $\omega$ is claimed.
+\item \emph{Other equations.} Periodic boundary conditions, higher dimension, other nonlinearities and derivative nonlinearities are not treated. For periodic boundary conditions the frequencies come in close pairs, and the analogue of Lemma~\ref{lem:oneindex}(a) is false.
+\item \emph{Dynamics near the torus.} Stability, uniqueness and the size of the union of these tori are not discussed.
+\item \emph{The size of $\mu_0$.} The number $\mu_0(c_0)$ which the proof gives is extremely small. In the proof as it is written, \eqref{eq:sigma} alone requires $H_0>5\cdot10^6$, that is, $\mu_0<2^{-3\cdot10^9}$. The number $c_0$ enters only through \eqref{eq:H0basic} and the last condition in the proof of Proposition~\ref{prop:prob}, so $\mu_0(c_0)$ can be taken as the minimum of an absolute constant, $(1+r_*/c_0)^{-256000}$ and $(c_0/1392)^{32000}$.
+\end{itemize}
+
+\section{What is new and what is due to others}\label{sec:credits}
+
+No result from the literature is used in the proofs apart from textbook facts: the contraction principle, Cauchy's estimates, the min--max principle, Gronwall's inequality, Picard iteration, Fatou's lemma, Markov's inequality and the Borel--Cantelli lemma. In particular nothing rests on an unrefereed text. For papers which we have read as preprints the list of references gives the version. Two other AI agents audited the whole paper and found no gap; their corrections are carried out. No human has checked it.
+
+\head{The problem.} The result of Bourgain \cite{Bo} and his remarks on the decay of the amplitudes are quoted in Section~\ref{ssec:question}. The introduction of \cite{CGP1} describes these solutions as ``at least super-exponentially decaying''. Kuksin \cite[Problem 7.1]{Ku} asks what happens under perturbations to infinite-dimensional tori of a linear Hamiltonian equation if the actions $I_j>0$ decay like $j^{-M}$ for some $M>0$; he calls this the main open problem of the theory in one space dimension. Bourgain \cite[Section 3]{Bo2} remarks, for lattice systems with interactions of short range, that the problem seems to be open under the assumption of polynomial decay. Yuan \cite[Problem 1]{Yu} asks, in a survey of Hamiltonian systems with interactions of short range, whether there are infinite-dimensional KAM tori with $I_j\approx|j|^{-M}$ for some large $M$, and attributes the question to Kuksin and Bourgain.
+
+\head{Known results.} Most of the results known to us on tori with infinitely many frequencies concern equations in which the potential is replaced by a Fourier multiplier (convolution potential) that supplies the parameters. Besides \cite{Bo}, an exception is a paper of P\"oschel \cite{Po}, which we know only from its abstract and from the descriptions in \cite{BMP1} and \cite{BP}: for a Schr\"odinger equation on a finite interval with a potential $V(x)$ and a smoothing nonlinearity it gives, for ``almost all'' $V$, uncountably many almost periodic solutions; their Fourier coefficients decay super-exponentially. For the Schr\"odinger equation on the circle, Biasco, Massetti and Procesi \cite{BMP1} proved the persistence of finite- and infinite-dimensional tori by a counterterm theorem, directly in the original elliptic variables without action-angle variables, and constructed in \cite{BMP2} almost periodic solutions which have only Sobolev regularity and are mainly supported on sparse sets of Fourier modes. Corsi, Gentile and Procesi \cite{CGP1} proved, for the quintic equation and for most convolution potentials with polynomially decreasing Fourier coefficients, the existence of almost periodic solutions in the Gevrey class; Biasco, Corsi, Gentile and Procesi \cite{BCGP} constructed, for smooth convolution potentials and Gevrey data, an asymptotically full measure set of small almost periodic solutions. Maximal tori of a system of infinitely many weakly interacting rotators are constructed in \cite{CGP2}. Tong and Li \cite{TL} (unrefereed) prove for the quintic Schr\"odinger equation on the circle with a random Fourier multiplier that for $M>4$, almost every multiplier and all small $\mu$ there is a full-dimensional torus with actions $\sim\langle j\rangle^{-M}$; they also show that there are multipliers with a Diophantine property of Bourgain's type for which no forward trajectory stays near such a torus. Bernier and Procesi \cite[Theorem 2.4 and Corollary 2.5]{BP} (unrefereed) construct full-dimensional tori of nonlinear Schr\"odinger equations on the circle without external parameters; the sequence of actions is found in the proof, it is not prescribed, and it decays super-exponentially.
+
+For wave equations, Cong and Yuan \cite[Theorem 1.4]{CY} treat $u_{tt}=u_{xx}-V*u-u^3$ on $[0,\pi]$ with Dirichlet conditions; for a given nonresonant frequency they find a multiplier $V*$ such that a full-dimensional torus with $I_n\sim\epsilon^2e^{-2rn^\theta}$, $0<\theta<1$, exists. Cong, Li and Wu \cite[Theorem 1.4]{CLW} treat the cubic Klein--Gordon equation on the circle, again with a multiplier which is chosen according to the frequency, and obtain $I_n\sim\lfloor n\rfloor^{-2p}e^{-2r\ln^\sigma\lfloor n\rfloor}$ with $p\ge4$, $2<\sigma\le3$, $r>1$; this decay is slower than exponential, but faster than every power of $n$. In both papers $V*$ is a convolution, not the multiplication by a function. Dong, Jian and Yuan \cite{DJY} (unrefereed) consider the wave equation with a white-noise potential and tori of \emph{finite} dimension. Apart from the note described at the end of this section, we have found in a short search (30 December 2026) no text with an explicit decay of the actions, polynomial or exponential, for full-dimensional tori of a wave equation with a true (multiplicative) potential. One preprint, S.~Li, P.~Wang and X.~Wu, \emph{The existence of full-dimensional KAM tori for 1-dimensional nonlinear wave equation} (SSRN 5554672, 2025), is known to us by its title only; we could not open the text.
+
+\head{Ideas taken from the literature.} The complex coordinates $z_j$ together with the quantities $J_j=|z_j|^2-I_j$, for tori with infinitely many small actions, are used by Cong and Yuan \cite{CY} and by Tong and Li \cite{TL}; according to \cite{TL} the use of these coordinates goes back to a paper of Bourgain of 2005, which we have not consulted. The following ideas are taken from \cite{TL}.
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.4em]
+\item Terms with small divisors are not excluded by a Diophantine condition. They are kept until a later scale, and the probabilities of these events are summed against the size of the terms.
+\item The Hamiltonian is graded by the degree in $J$, and only $P_{\le1}$ has to be removed. The identity $P_{\le1}\{Q,F\}=P_1\{Q,F^0\}$ (Lemma~\ref{lem:triangular}) is the algebra of their triangular step.
+\item The probability of a small divisor is estimated by slicing a product measure along the signs of the integer vector (Lemma~\ref{lem:slicing}), conditionally on what was used before.
+\item The passage from a sequence $\mu_n$ with $\mu_n/\mu_{n+1}\to1$ to all small $\mu$ uses the homogeneity of the nonlinearity (Corollary~\ref{cor:ae}).
+\end{enumerate}
+
+\head{What is new here} in comparison with the papers quoted above, to our knowledge (some of these points are also in an earlier note, see ``Another proof'' below):
+\begin{itemize}[leftmargin=1.6em]
+\item The equation is a wave equation with a true potential. There is no conservation of momentum. The frequencies satisfy $\omega_b-\omega_j\approx b-j$ for large $b,j$, so that one low combination $k\cdot\omega$ is close to infinitely many differences $\omega_b-\omega_j$ at the same time; Step 2b in the proof of Proposition~\ref{prop:prob} replaces all pairs with $b-j=c$ by one event.
+\item The parameters $v_i$ have ranges $\kappa_i$ which decay, at an arbitrary rate. The two cut-offs $L_n$ and $\cJ_n$ are separated, and by Lemma~\ref{lem:oneindex} every combination with at most two high letters is controlled by the parameters of its low part alone. This gives Theorem~\ref{thm:main} for every nondecreasing function $U$, with constants $M$ and $r$ that do not depend on $U$, and Corollary~\ref{cor:nolower}.
+\item The $\ell^s$ quasi-norm \eqref{eq:qn} of the derivatives of the Hamiltonian on the torus, with an absolute constant $s$, and its bracket inequality with a constant independent of $N$. All losses from small divisors and from shrinking domains are then powers $2^{CsH}$, whereas the gain $2^{-H/4}$ from the probability of a small divisor is not raised to the power $s$. This replaces the expansions into trees and the accounting of single divisors in \cite{TL}.
+\item Majorants on the parent cell (Step 1 in the proof of Proposition~\ref{prop:iteration}). The random set of removed indices enters the bounds only through the indicator functions $\ind[\cC'\in\cD(k)]$, so that one application of Markov's inequality for each level is enough.
+\item The weights $w_{n,i}$, which are used up scale by scale (Lemma~\ref{lem:weights}). The total loss of the mode $j$ is at most twice a fixed power of $e^{U(j)}$.
+\item The frequencies are not prescribed and no counterterm is needed. Since all transformations are symplectic and the torus is the image of $\{J=0\}$, the actions are exactly the prescribed ones.
+\end{itemize}
+
+\head{Another proof.} Results of the type of Corollaries~\ref{cor:poly} and \ref{cor:analytic} are also proved in the note \emph{Full-dimensional tori with polynomially decaying actions for the nonlinear wave equation with a random potential $V(x)$ and Dirichlet conditions} (file \texttt{NOTE-WAVE-RANDOM-POTENTIAL.md} in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of the repository \url{https://github.com/paatai/bourgain-problems}). The note was written first. The proof in this paper was found without access to it; only the statement of its main result for the cubic equation was given, and later the statement of Corollary~\ref{cor:analytic} for random real analytic potentials. The note was also written by an AI agent and audited by other AI agents; it is not refereed, and no human has checked it. Its proof, too, works with $\ell^s$-quasi-norms with an absolute exponent $s$ and with weights that change with the level, and it postpones terms with small divisors and controls them by a conditional expectation. It treats the high modes in a different way: it removes the terms with a large momentum by a normal form, and decides for whole classes of Fourier indices whether they are removed or postponed. It treats odd polynomial nonlinearities and potentials with an additional deterministic part, for polynomially decaying coefficients and under additional assumptions also potentials that are not small, and the exponent $2\cdot10^6(K+1)$ of the actions is smaller than the one in Corollary~\ref{cor:poly}. The note also contains results for coefficients which decay faster than every power and, with exponentially decaying actions, for small random real analytic potentials. Theorem~\ref{thm:main} for general $U$, with constants that do not depend on $U$, and Corollary~\ref{cor:nolower} are proved only here.
+
+\begin{thebibliography}{BMP2}
+
+\bibitem[BCGP]{BCGP} L. Biasco, L. Corsi, G. Gentile, M. Procesi, \emph{Asymptotically full measure sets of almost-periodic solutions for the NLS equation}, arXiv:2412.02648v2 (25 January 2025).
+
+\bibitem[BMP1]{BMP1} L. Biasco, J. E. Massetti, M. Procesi, \emph{Almost periodic invariant tori for the NLS on the circle}, Ann. Inst. H. Poincar\'e C Anal. Non Lin\'eaire \textbf{38} (2021), no. 3, 711--758; read as arXiv:1903.07576v2 (8 January 2020).
+
+\bibitem[BMP2]{BMP2} L. Biasco, J. E. Massetti, M. Procesi, \emph{Small amplitude weak almost periodic solutions for the 1d NLS}, Duke Math. J. \textbf{172} (2023), no. 14, 2643--2714; read as arXiv:2106.00499v3 (9 December 2022).
+
+\bibitem[Bo1]{Bo} J. Bourgain, \emph{Construction of approximative and almost periodic solutions of perturbed linear Schr\"odinger and wave equations}, Geom. Funct. Anal. \textbf{6} (1996), no. 2, 201--230.
+
+\bibitem[Bo2]{Bo2} J. Bourgain, \emph{Recent progress on quasi-periodic lattice Schr\"odinger operators and Hamiltonian PDEs}, Russian Math. Surveys \textbf{59} (2004), no. 2, 231--246; read in the Russian original, Uspekhi Mat. Nauk \textbf{59} (2004), no. 2, 37--52.
+
+\bibitem[BP]{BP} J. Bernier, M. Procesi, \emph{Lagrangian invariant tori for completely resonant nonlinear Schr\"odinger equations}, arXiv:2610.26044v1 (19 October 2026).
+
+\bibitem[CGP1]{CGP1} L. Corsi, G. Gentile, M. Procesi, \emph{Almost-periodic solutions to the NLS equation with smooth convolution potentials}, arXiv:2309.14276v1 (25 September 2023).
+
+\bibitem[CGP2]{CGP2} L. Corsi, G. Gentile, M. Procesi, \emph{Maximal tori in infinite-dimensional Hamiltonian systems: a Renormalisation Group approach}, Regul. Chaotic Dyn. \textbf{29} (2024), no. 4, 677--715; read as arXiv:2404.09025v1 (13 April 2024).
+
+\bibitem[CLW]{CLW} H. Cong, S. Li, X. Wu, \emph{The existence of full-dimensional KAM tori for one-dimensional nonlinear Klein--Gordon equation}, arXiv:2505.06526v2 (22 August 2026); the text of this version has a different title.
+
+\bibitem[CY]{CY} H. Cong, X. Yuan, \emph{The existence of full dimensional invariant tori for 1-dimensional nonlinear wave equation}, Ann. Inst. H. Poincar\'e C Anal. Non Lin\'eaire \textbf{38} (2021), no. 3, 759--786; read as arXiv:1905.08398v1 (21 May 2019).
+
+\bibitem[DJY]{DJY} Y. Dong, W. Jian, X. Yuan, \emph{Almost-sure quenched KAM tori for nonlinear wave equations with a spatial white-noise potential}, arXiv:2611.26634v1 (12 October 2026).
+
+\bibitem[Ku]{Ku} S. B. Kuksin, \emph{Fifteen years of KAM for PDE}, in: Geometry, Topology, and Mathematical Physics, Amer. Math. Soc. Transl. Ser. 2, vol. 212, Amer. Math. Soc., Providence, RI, 2004, 237--258; read as the preprint of 2002, doi:10.3929/ethz-a-004447062.
+
+\bibitem[Po]{Po} J. P\"oschel, \emph{On the construction of almost periodic solutions for a nonlinear Schr\"odinger equation}, Ergodic Theory Dynam. Systems \textbf{22} (2002), no. 5, 1537--1549; only the abstract was read.
+
+\bibitem[TL]{TL} Z. Tong, Y. Li, \emph{What is the fate of full-dimensional tori with polynomial decay in nonlinear Schr\"odinger equations?}, arXiv:2610.22072v4 (20 December 2026).
+
+\bibitem[Yu]{Yu} X. Yuan, \emph{KAM theorems and open problems for infinite-dimensional Hamiltonian with short range}, Sci. China Math. \textbf{57} (2014), no. 7, 1479--1486; read as arXiv:1212.4559v1 (19 December 2012).
+
+\end{thebibliography}
+
+\end{document}
