@@ -1,0 +1,23 @@
+0.5 skew g 100 progression solved 111 N^-2: {3: 110, 4: 1} N^-3: {3: 111}
+0.5 skew g 400 progression solved 107 N^-2: {3: 106, 4: 1} N^-3: {3: 107}
+0.5 skew s2 100 random solved 112 N^-2: {3: 110, 4: 2} N^-3: {3: 112}
+0.5 skew s2 100 progression solved 112 N^-2: {3: 110, 4: 2} N^-3: {3: 112}
+0.5 rot g,s2 100 random solved 90 N^-2: {3: 89, 4: 1} N^-3: {3: 90}
+0.5 rot g,s2 100 progression solved 40 N^-2: {3: 38, 4: 2} N^-3: {3: 40}
+0.5 skew tau=-3 100 close solved 91 N^-2: {3: 89, 4: 2} N^-3: {3: 91}
+0.5 skew tau=-3 100 progression solved 111 N^-2: {3: 109, 4: 2} N^-3: {3: 111}
+1.0 skew g 100 random solved 81 N^-2: {3: 80, 4: 1} N^-3: {3: 81}
+1.0 skew g 100 close solved 50 N^-2: {3: 49, 4: 1} N^-3: {3: 50}
+1.0 skew s2 100 random solved 77 N^-2: {3: 76, 4: 1} N^-3: {3: 77}
+1.0 rot g,s2 100 random solved 125 N^-2: {3: 124, 4: 1} N^-3: {3: 125}
+1.0 rot g,s2 400 progression solved 73 N^-2: {3: 71, 4: 2} N^-3: {3: 73}
+1.0 skew tau=-3 100 progression solved 72 N^-2: {3: 71, 4: 1} N^-3: {3: 72}
+2.0 skew g 100 close solved 20 N^-2: {3: 19, 4: 1} N^-3: {3: 20}
+2.0 skew g 100 progression solved 42 N^-2: {3: 41, 4: 1} N^-3: {3: 42}
+2.0 rot g,s2 400 close solved 54 N^-2: {3: 53, 4: 1} N^-3: {3: 54}
+2.0 rot g,s2 1600 progression solved 47 N^-2: {3: 46, 4: 1} N^-3: {3: 47}
+solved cases: 6033
+
+real	0m4.096s
+user	0m4.871s
+sys	0m0.008s

@@ -1,0 +1,5 @@
+cos+0.5cos                   levels [-1.500,1.500]  max number of zeros 2, min |v-e|/min(1,dist^4) = 32.1
+(cos+0.5cos)^2               levels [0.000,2.250]  max number of zeros 4, min |v-e|/min(1,dist^4) = 182
+sin*sin                      levels [-1.000,1.000]  max number of zeros 2, min |v-e|/min(1,dist^4) = 0.0475
+cos+cos+cos(x+y)             levels [-1.499,3.000]  max number of zeros 2, min |v-e|/min(1,dist^4) = 0.0517
+(2-cos-0.5cos-.5)^2 deg.min  levels [0.000,9.000]  max number of zeros 4, min |v-e|/min(1,dist^4) = 64.8

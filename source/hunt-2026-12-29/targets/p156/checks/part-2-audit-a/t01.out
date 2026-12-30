@@ -1,0 +1,6 @@
+(0.2) k=0..11: True
+Step 6: X' = X + Y*k*tau
+example, sign 1 : 0
+example, sign -1 : 0
+Harnack: 22/9 <=3
+Lemma1 D>=4: True  D=3: True D=2: False

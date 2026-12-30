@@ -1,0 +1,17 @@
+orbit and integer points: [True, True, True, True, True, True]
+tau -2 d1 1 max deg_u 2 max deg B2 2 bound 4 d1^2 = 4
+tau -2 d1 2 max deg_u 4 max deg B2 8 bound 4 d1^2 = 16
+tau -2 d1 3 max deg_u 6 max deg B2 0 bound 4 d1^2 = 36
+tau 0 d1 1 max deg_u 1 max deg B2 1 bound 4 d1^2 = 4
+tau 0 d1 2 max deg_u 2 max deg B2 4 bound 4 d1^2 = 16
+tau 0 d1 3 max deg_u 3 max deg B2 0 bound 4 d1^2 = 36
+tau 1 d1 1 max deg_u 2 max deg B2 2 bound 4 d1^2 = 4
+tau 1 d1 2 max deg_u 4 max deg B2 8 bound 4 d1^2 = 16
+tau 1 d1 3 max deg_u 6 max deg B2 0 bound 4 d1^2 = 36
+tau 3 d1 1 max deg_u 2 max deg B2 2 bound 4 d1^2 = 4
+tau 3 d1 2 max deg_u 4 max deg B2 8 bound 4 d1^2 = 16
+tau 3 d1 3 max deg_u 6 max deg B2 0 bound 4 d1^2 = 36
+
+real	0m2.406s
+user	0m2.358s
+sys	0m0.048s

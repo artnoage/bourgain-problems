@@ -67,7 +67,7 @@ Bourgain's problem on quantitative Green's function estimates for lattice quasi-
 The catalog's one-line summary of the same question is: Bourgain's problem on quantitative Green's function estimates for lattice quasi-periodic operators.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED}; evidence corrected on 22~December 2026 and updated on 29~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{PARTIALLY SOLVED}; evidence corrected on 22~December 2026 and updated on 29 and 30~December 2026.
 
 Pointer in the status table: Cao-Shi-Zhang arXiv:2209.03808; Goldstein-Schlag GAFA 18 (2008); Hadj Amor, C. R. Math. 343 (2006); Ge-You-Zhao, Comm. Math. Phys. 392 (2022).
 
@@ -83,12 +83,30 @@ Small potentials on \(\T^d\): S.~Hadj Amor, "Sur la densit\'e d'\'etat de l'op\'
 
 Large potentials of one angle, with \(d\) frequencies in the hopping: L.~Ge, J.~You, X.~Zhao, "H\"older regularity of the integrated density of states for quasi-periodic long-range operators on \(\ell^2(\mathbb Z^d)\)", Comm. Math. Phys. 392 (2022), 347--376 (= arXiv:2009.08004), Theorem 1.1: exponent \(\frac1{2m_0}-\varepsilon\), if the trigonometric polynomial \(W\) takes no value more than \(2m_0\) times. For the cosine this is \(\frac12-\varepsilon\). For all non-constant analytic potentials of one angle: X.~Li, Z.~Wang, J.~You, Q.~Zhou, arXiv:2606.29154 (June 2026, unrefereed), Theorem 1.5: exponent \(\frac1{2\nu(E)}-\varepsilon\) at each \(E\), where \(2\nu(E)\) is the number of vanishing Lyapunov exponents of the dual centre dynamics.
 \item\sloppy (3), added on 29~December 2026, claimed: non-perturbative localization with several frequencies. Y.~Shi, "Nonperturbative localization for the multifrequency quasiperiodic Schr\"odinger operators", Hexagon preprint 2612.05306v3 (December 2026, unrefereed, no formal proof; written by an AI system, and the author says that his own verification "is still in progress"), Theorem~1.1. Let \(d\ge2\), \(v\) nonconstant and analytic on \(\T^d\) and \(\omega\) any fixed Diophantine vector. On the set of energies with positive Lyapunov exponent the density of states is absolutely continuous, and for almost every phase the operator has a complete set of localized eigenfunctions there. The theorem gives no H\"older exponent.
+\item\sloppy (3), added on 30~December 2026: explicit moduli of continuity for potentials that depend on several angles, at large coupling. M.~Goldstein, W.~Schlag, "H\"older continuity of the integrated density of states for quasi-periodic Schr\"odinger equations and averages of shifts of subharmonic functions", Ann. of Math. 154 (2001), 155--203 (read as preprint ESI~845, Proposition~10.2): with two frequencies, for almost every frequency vector and every analytic potential on \(\T^2\), the modulus \(\exp(-c(\log\frac1h)^s)\) for every \(s<\frac13\), wherever the Lyapunov exponent is positive. W.~Liu, Anal. PDE 15 (2022), 2061--2108, Corollary~3.10: \(s=\frac18-\varepsilon\) with other assumptions. This is weaker than H\"older continuity.
 \end{itemize}
 \paragraph{What remains}
 (revised on 22~December 2026) sharp exponents with several frequencies: at large coupling for potentials that depend on several angles, and in every non-perturbative setting. For general large potentials the exponent to expect is not \(\frac12\) but \(1/(2k)\) as in (2).
 
 \section{Our progress}
-No progress yet.
+\textbf{Label: partial progress on comment (3), 30~December 2026 (passed hostile audits; two auditors divided the proof, and one read the supplement).}
+
+For two frequencies and large coupling the integrated density of states is almost H\"older continuous for many potentials that depend on both angles.
+
+\emph{Setting.} Let \(v\) be a real trigonometric polynomial on \(\T^2\), \(\omega=(\omega_1,\omega_2)\) a Diophantine vector, \(\lambda>0\), and
+\[(H\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda\,v(x+k\omega_1,\,y+k\omega_2)\,\psi(k)\qquad\text{on }\ell^2(\Z).\]
+
+\emph{Theorem.} Let \(v\) be not constant on any segment, or \(v=\cos2\pi x+a\cos2\pi y\) with any \(a\ne0\). For every \(\varepsilon>0\) there is \(\lambda_0(v,\omega,\varepsilon)\) such that for all \(\lambda\ge\lambda_0\) the integrated density of states satisfies
+\[|k(E)-k(E')|\le C\exp\Big(-\Big(\log\frac1{|E-E'|}\Big)^{1-\varepsilon}\Big),\qquad 0<|E-E'|\le\tfrac12.\]
+For all other trigonometric polynomials that depend on both angles (not of the form \(u(ax+by)\) with integers \(a,b\)) this holds away from finitely many energies \(\lambda e_i\), where the \(e_i\) depend on \(v\) only.
+
+So the exponent \(1-\varepsilon\) replaces every exponent below \(\frac13\) (Goldstein and Schlag), for every Diophantine vector, but only for \(\lambda\) large depending on \(\omega\) and \(\varepsilon\). H\"older continuity would be the exponent~\(1\).
+
+\emph{Method.} The number of bad blocks on an orbit is bounded with the determinant method of Bombieri and Pila. More than \(N^\varepsilon\) of them on an orbit of length \(N\) would force a piece of a level curve of \(v\) to be close to an algebraic curve of bounded degree, which is excluded if \(v\) is not constant on a segment. For \(\cos2\pi x\pm\cos2\pi y\) the second order of perturbation theory decides.
+
+\paragraph{What stays open} H\"older continuity at large coupling for potentials that depend on several angles; more than two frequencies; every non-perturbative setting (comment (2) with several frequencies).
+
+{\sloppy The proof was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof (\texttt{RESULT-2.md} with the supplement \texttt{RESULT-2S.md}; it treats the skew-shift too, see P156) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

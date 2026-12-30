@@ -1,0 +1,8 @@
+a= 0.5 d= 1 generic order 2 inf for l=0.02,0.005,0.00125: ['2.31e-5', '1.41e-6', '8.77e-8'] exponents of the inf ['2.018', '2.001'] largest local exponent 3.735 ('nearcrit', '0.5', '5.2736e-5', '-0.5')
+a= 0.5 d= 2 generic order 5 inf for l=0.02,0.005,0.00125: ['1.53e-11', '1.42e-14', '1.38e-17'] exponents of the inf ['5.039', '5.003'] largest local exponent 6.225 ('nearcrit', '0.49506', '0.5', '-1.49952')
+a= 0.5 d= 3 generic order 9 inf for l=0.02,0.005,0.00125: ['2.03e-19', '3.98e-25', '1.41e-30'] exponents of the inf ['9.481', '9.055'] largest local exponent 11.46 ('complex', '0.5', '0.51825', '-1.49772')
+a= 0.9 d= 1 generic order 2 inf for l=0.02,0.005,0.00125: ['1.55e-5', '9.63e-7', '6.02e-8'] exponents of the inf ['2.004', '2.0'] largest local exponent 2.486 ('regular', '0.46916', '0.6343', '-1.57943')
+a= 0.9 d= 2 generic order 5 inf for l=0.02,0.005,0.00125: ['1.71e-11', '1.62e-14', '1.58e-17'] exponents of the inf ['5.018', '5.001'] largest local exponent 6.88 ('nearcrit', '-0.0040899', '1.0226e-7', '1.89967')
+a= 0.9 d= 3 generic order 9 inf for l=0.02,0.005,0.00125: ['3.38e-20', '1.52e-25', '5.84e-31'] exponents of the inf ['8.883', '8.994'] largest local exponent 10.29 ('nearcrit', '0.50871', '0.5', '-1.8985')
+done
+exit 0

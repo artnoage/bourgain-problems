@@ -1,0 +1,5 @@
+degenerate minimum (1-cos u)^2+(1-cos w)^2 at 0 (degree, rank, monomials): [(1, 3, 3), (2, 6, 6), (3, 10, 10), (4, 15, 15), (5, 21, 21)]
+product cos u cos w (= sin sin shifted) at the maximum 1 (degree, rank, monomials): [(1, 3, 3), (2, 6, 6), (3, 10, 10), (4, 15, 15), (5, 21, 21)]
+product (2+cos u)(2+cos w) at the maximum 9 (degree, rank, monomials): [(1, 3, 3), (2, 6, 6), (3, 10, 10), (4, 15, 15), (5, 21, 21)]
+nondegenerate minimum 2-cos u-cos w at 0 (degree, rank, monomials): [(1, 3, 3), (2, 6, 6), (3, 10, 10), (4, 15, 15), (5, 21, 21)]
+control: line u=w (degree, rank, monomials): [(1, 2, 3), (2, 3, 6), (3, 4, 10), (4, 5, 15), (5, 6, 21)]
