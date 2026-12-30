@@ -1,0 +1,2009 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Mass concentrated at blow-up by the L2-critical nonlinear Schroedinger equation},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[1]
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\Sch}{\mathcal{S}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\vth}{\vartheta}
+\newcommand{\wt}{\widetilde}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert#1\Bigr\rVert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\weak}{\rightharpoonup}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\Var}{Var}
+
+\begin{document}
+
+\title[Concentrated mass at blow-up]{The mass concentrated at blow-up by the $L^2$-critical nonlinear Schr\"odinger equation is not always an integer multiple of the ground state mass}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 35Q55, 35B44; Secondary 35B40, 35J61, 35C08}
+
+\keywords{Nonlinear Schr\"odinger equation, blow-up, mass concentration, mass quantization, excited states, vortex solitons, Lyapunov--Schmidt reduction}
+
+\begin{abstract}
+We consider the focusing $L^2$-critical nonlinear Schr\"odinger equation $i\partial_tu+\Delta u+|u|^{4/d}u=0$ on $\R^d$ with ground state $Q$. Two recent papers attribute to Bourgain the question whether the mass that a blow-up solution concentrates at a point always has the form $k\norm{Q}_{L^2}^2$ with an integer $k$. In this form the question has a negative answer in every dimension $d\ge2$, already for Schwartz data, one blow-up point and no residual mass. (We know this form of the question only from the two papers; of Bourgain's article of 2000, to which they refer, we have seen only the first two pages.) For all large integers $m$ there is a bound state $W_m=e^{im\theta}R_m$ with $R_m>0$ away from the axis, whose mass is $c_dm+c_d'/m+o(1/m)$ with $c_d'>0$. The numbers of such a sequence lie in a given lattice $q\Z$ only for a set of $m$ of density zero, and the classical pseudo-conformal solution built on $W_m$ concentrates the mass of $W_m$ at one point. For $d=2$ there are such states for every $m\ge1$ with $8\sqrt3\,\pi m<\norm{W_m}_{L^2}^2\le8\sqrt3\,\pi m\,(1-\frac1{3m^2})^{-1}$.
+For $d\ge4$ a second family of bound states, with two angular momenta, shows that the concentrated masses are dense modulo every $q>0$. For $d=2$ the mass of every bound state is also concentrated by solutions with a non-trivial regular residual.
+All these blow-up solutions are special, and they must be expected to be unstable; we say nothing about stable or generic blow-up. They do not contradict the conjecture of Merle and Rapha\"el, in which every blow-up point carries at least the mass $\norm{Q}_{L^2}^2$. It has long been known that excited states give concentrated masses larger than $\norm Q_{L^2}^2$, and approximate values that are not close to integer multiples have been in print since 2005. New, as far as we know, is the proof that infinitely many of these masses are not integer multiples. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $d\ge1$ and $p=1+\frac4d$. We consider the focusing $L^2$-critical nonlinear Schr\"odinger equation
+\begin{equation}\label{eq:nls}
+i\partial_tu+\Delta u+|u|^{p-1}u=0,\qquad x\in\R^d.
+\end{equation}
+We write $\norm\cdot$ for the norm of $L^2(\R^d)$. For $u_0\in H^1(\R^d)$ there is a unique maximal solution $u\in C([0,T);H^1(\R^d))$ with $u(0)=u_0$. The mass $\norm{u(t)}^2$ and the energy
+\begin{equation}\label{eq:energy}
+E(u)=\frac12\norm{\nabla u}^2-\frac1{p+1}\int_{\R^d}|u|^{p+1}\,dx
+\end{equation}
+do not depend on $t$, and if $T<\infty$, then $\norm{\nabla u(t)}\to\infty$ as $t\uparrow T$, see \cite[Theorem~4.4.6]{Caz}. The map $u(t,x)\mapsto\lambda^{d/2}u(\lambda^2t,\lambda x)$, $\lambda>0$, sends solutions to solutions and preserves the mass. So a solution that blows up can concentrate a fixed positive amount of mass at a single point. Which amounts are possible?
+
+Let $Q$ be the ground state, that is, the positive radial solution of $-\Delta Q+Q=Q^p$ in $H^1(\R^d)$; it is unique, see \cite[Theorems~8.1.4--8.1.6 and Remark~8.1.15]{Caz}. Barbu, R\"ockner and Zhang write \cite[p.~3]{BRZ}:
+\begin{quote}
+``In [10], Bourgain raised an open problem on the quantization property of blow-up solutions, namely, whether the concentration of mass is of the form $k\|Q\|_{L^2}^2$, $k\in\Z_+$. See also [11].''
+\end{quote}
+Here [10] is Bourgain's article \cite{Bo00}, and [11] is the paper \cite{BW} of Bourgain and Wang. R\"ockner, Su and Zhang \cite[pp.~519--520]{RSZ} have the same two sentences. In this paper we take the question in this form: is every concentrated mass an integer multiple of $\norm Q^2$?
+
+\emph{How the question is documented.} We know the form $k\norm Q^2$ only from \cite{BRZ} and \cite{RSZ}, which have two authors in common. Both papers continue with the statement that Merle and Rapha\"el ``formulated precisely the mass quantization conjecture''. In that form every bubble carries a mass of no less than $\norm Q^2$, and there is no integer (see Section~\ref{subsec:notsay}). The first arXiv version of \cite{RSZ} says that the mass ``is quantized at each singularity'' and gives no formula \cite[p.~4]{RSZ1}. Cao, Su and Zhang \cite[p.~2]{CSZ} attribute to Bourgain and to Merle and Rapha\"el only the prediction that each bubble ``concentrates a mass of no less than $\|Q\|_{L^2}^2$''. Of the article \cite{Bo00} we have seen only the first two pages, which do not contain the question. So we cannot say whether it contains the formula $k\norm Q^2$, or a restriction on the dimension or on the class of data. Bourgain and Wang \cite[p.~198]{BW} mention the belief ``that the $L^2$-mass going into the blowup is quantized and the blowup solution looks like a superposition of finitely many solutions blowing up at single points and outside which it remains smooth'', without a formula. Merle and Rapha\"el \cite[p.~5]{MR} write: ``It was conjectured -at least in the stable regime- that this focused mass is quantized.''
+
+\subsection{Notation and results}\label{subsec:results}
+A \emph{bound state} is a solution $W\ne0$ of
+\begin{equation}\label{eq:bs}
+-\Delta W+W=|W|^{p-1}W,\qquad W\in H^1(\R^d;\C),
+\end{equation}
+and $M(W)=\norm W^2$ is its mass. The ground state $Q$ is a bound state. Let $\Sigma=\{f\in H^1(\R^d;\C):|x|f\in L^2\}$ with the norm $\norm f_{H^1}+\norm{|x|f}$, and let $\Sch=\Sch(\R^d)$ be the Schwartz space. For a finite measure $\mathfrak m$ on $\R^d$ we write $|u(t)|^2dx\weak\mathfrak m$ if $\int\vphi|u(t)|^2dx\to\int\vphi\,d\mathfrak m$ for every bounded continuous function $\vphi$.
+
+Let $u$ be a solution of \eqref{eq:nls} that blows up at the time $T<\infty$. We say that $u$ \emph{concentrates the mass $M>0$ at $x_0$} if $|u(t)|^2dx\weak\mathfrak m$ as $t\uparrow T$ with a finite measure $\mathfrak m$ such that $\mathfrak m(\{x_0\})=M$. If $\mathfrak m=M\delta_{x_0}$, then we say that this happens \emph{without residual mass}; in this case $M=\norm{u(t)}^2$. Let $\cM_d$ be the set of all $M>0$ for which there is a solution $u\in C([0,T);H^1(\R^d))$ with $u(t)\in\Sch$ for all $t\in[0,T)$ that blows up at the time $T<\infty$ and concentrates the mass $M$ at one point without residual mass.
+
+For $d\ge2$ we write $x=(\rho e^{i\theta},z)\in\R^2\times\R^{d-2}$ with $\R^2=\C$; there is no $z$ if $d=2$.
+
+\begin{theorem}\label{thm:main}
+Let $d\ge2$. Let $U$ be the positive radial solution of $-\Delta U+\frac32U=U^p$ in $H^1(\R^{d-1})$, and let $c_d=2\sqrt2\,\pi\int_{\R^{d-1}}U^2\,dx$. There are $m_d\in\N$ and a constant $c_d'\ge c_d/12$ such that for every integer $m\ge m_d$ the equation \eqref{eq:bs} has a solution
+\[
+W_m(x)=e^{im\theta}R_m(\rho,|z|),\qquad R_m\text{ real},\quad R_m>0\text{ for }\rho>0,
+\]
+and
+\[
+M(W_m)=c_d\,m+\frac{c_d'}m+o\Bigl(\frac1m\Bigr)\qquad(m\to\infty).
+\]
+If $2m/d$ is an integer, then $W_m\in\Sch(\R^d)$.
+\end{theorem}
+
+In particular $c_d'>0$, and this will be essential. A formula for $c_d'$ is given in Section~\ref{subsec:positivity}; for $d=2$ we have $c_2=8\sqrt3\,\pi$ and $c_2'=\frac{4\sqrt3\,\pi}{27}(\pi^2-3)$. For $d=2$ there is a more precise and more elementary result, which holds for every $m$.
+
+\begin{theorem}\label{thm:two}
+Let $d=2$. For every integer $m\ge1$ the equation \eqref{eq:bs} has a solution $W_m=e^{im\theta}R_m(\rho)$ in $\Sch(\R^2)$ with $R_m>0$ on $(0,\infty)$ and
+\[
+8\sqrt3\,\pi\,m\;<\;M(W_m)\;\le\;\frac{8\sqrt3\,\pi\,m}{1-\frac1{3m^2}}.
+\]
+\end{theorem}
+
+In both theorems the masses are $Cm+\eps_m$ with a constant $C$, where $\eps_m\to0$ and $\eps_m>0$ for all large $m$. Such a sequence cannot stay in a lattice (Lemma~\ref{lem:arith}). This gives the answer to the question. For $d=2$ let $W_m$ always be the state of Theorem~\ref{thm:two}, and put $m_2=1$; only in Section~\ref{sec:main} the same letter is used for the state that is constructed there.
+
+\begin{corollary}\label{cor:answer}
+Let $d\ge2$, and let $M_m=M(W_m)$ for $m\ge m_d$.
+\begin{enumerate}
+\item[(a)] For every integer $m\ge m_d$ there is a solution $u\in C([0,1);\Sigma)$ of \eqref{eq:nls} that blows up at the time $1$ and concentrates the mass $M_m$ at one point without residual mass. If $2m/d$ is an integer, then $M_m\in\cM_d$.
+\item[(b)] Let $q>0$, and let $A\subset\R$ be finite. The set of all integers $m\ge m_d$ with $M_m\in A+q\Z$ has density zero, that is, the number of its elements in $[1,n]$ is $o(n)$ as $n\to\infty$.
+\end{enumerate}
+In particular, for all $m$ with $2m/d\in\Z$ outside a set of density zero, $M_m$ belongs to $\cM_d$ and is not an integer multiple of $\norm Q^2$. The set $\cM_d$ is not contained in a finite union of arithmetic progressions $a+q\Z$ with $a\in\R$ and $q>0$.
+\end{corollary}
+
+The integers $m$ with $2m/d\in\Z$ are the multiples of $d/\gcd(d,2)$; for $d=2$ these are all integers. So in every dimension $d\ge2$ the answer to the question in the form above is ``no'', and it stays ``no'' if $\norm Q^2$ is replaced by another unit $q$ or by finitely many arithmetic progressions. No numerical value of $\norm Q^2$ is needed.
+
+By a construction of Merle \cite{Mer} one can distribute mass over several blow-up points. For the total mass we get the following statement.
+
+\begin{corollary}\label{cor:total}
+Let $d\ge2$ and $\eta>0$. There is $X<\infty$ such that every interval of length $\eta$ in $[X,\infty)$ contains a number $M^1+\dots+M^k$, $k\ge1$, with $M^i\in\{\norm Q^2\}\cup\{M_m:m\ge m_d\}$, for which there are a solution $u$ of \eqref{eq:nls} with data in $H^1(\R^d)$ and points $x_1,\dots,x_k\in\R^d$ such that $u$ blows up at a finite time $T$ and $|u(t)|^2dx\weak\sum_{i=1}^kM^i\delta_{x_i}$ as $t\uparrow T$.
+\end{corollary}
+
+There are three further results. For $d=2$ there is a set of data of the form $e^{im\theta}f(\rho)$, open within this class, for which the solution blows up and every limit value of the mass in a small ball around~$0$ lies strictly between two consecutive integer multiples of $\norm Q^2$ (Proposition~\ref{prop:open}); this follows from a theorem of Fibich and Gavish. In dimension one every bound state is a translate of $Q$ up to a constant phase, so our method gives nothing new (Section~\ref{sec:refined}). For $d=2$ the set of the masses of all bound states is countable (Proposition~\ref{prop:countable}).
+
+The following two theorems and the corollary are proved in the appendices. For $d\ge4$ we write $x=(\rho_1e^{i\theta_1},\rho_2e^{i\theta_2},z)\in\R^2\times\R^2\times\R^{d-4}$.
+
+\begin{theorem}\label{thm:twomom}
+Let $d\ge4$. Let $\bar U$ be the positive radial solution of $-\Delta\bar U+2\bar U=\bar U^p$ in $H^1(\R^{d-2})$, and let $\bar c_d=8\pi^2\int_{\R^{d-2}}\bar U^2\,dx$. There is a constant $\bar c_d'\ge\frac3{32}\bar c_d$, which depends only on $d$, with the following property. Let $a_1,a_2\in\N$. For all sufficiently large integers $j$ (depending on $d,a_1,a_2$) and $m_1=ja_1$, $m_2=ja_2$ the equation \eqref{eq:bs} has a solution
+\[
+W_{m_1,m_2}(x)=e^{i(m_1\theta_1+m_2\theta_2)}R(\rho_1,\rho_2,|z|),\qquad R\text{ real},\quad R>0\text{ for }\rho_1\rho_2>0,
+\]
+and
+\[
+M(W_{m_1,m_2})=\bar c_d\,m_1m_2+\bar c_d'\Bigl(\frac{m_1}{m_2}+\frac{m_2}{m_1}\Bigr)+o(1)\qquad(j\to\infty).
+\]
+If $2m_1/d$ and $2m_2/d$ are integers, then $W_{m_1,m_2}\in\Sch(\R^d)$.
+\end{theorem}
+
+\begin{corollary}\label{cor:dense}
+Let $d\ge4$ and $q>0$. The set $\cM_d$ is dense modulo $q$: for all $a\in\R$ and $\eta>0$ there are $M\in\cM_d$ and $k\in\Z$ with $|M-a-kq|<\eta$.
+\end{corollary}
+
+This holds in particular for $q=\norm Q^2$. It is a statement modulo $q$; we do not claim that $\cM_d$ is dense in an interval. The last theorem concerns solutions with a residual for $d=2$.
+
+\begin{theorem}\label{thm:residual}
+Let $d=2$, and let $W$ be a bound state. There is an infinite-dimensional real vector space $\cG_W\subset C_c^\infty(\R^2;\C)$ of functions that vanish in a neighbourhood of $0$, such that for every $z^*\in\cG_W$ there are $t_0<0$ and a solution $u\in C([t_0,0);\Sigma)$ of \eqref{eq:nls} that blows up at the time $0$ with
+\[
+|u(t)|^2dx\weak M(W)\delta_0+|z^*|^2dx\qquad(t\uparrow0).
+\]
+\end{theorem}
+
+For the ground state such solutions were constructed by Bourgain and Wang \cite{BW}, for a larger class of functions $z^*$.
+
+\subsection{What the results do not say}\label{subsec:notsay}
+\emph{Stability.} The solutions in Corollary~\ref{cor:answer} are explicit pseudo-conformal transforms of excited states. These are special solutions, and they must be expected to be unstable. ``All excited states are conjectured to be unstable, regardless of any assumption on the nonlinearity'' \cite[p.~2]{CLC}. For $d=2$ there are proofs: if $u$ is the explicit solution built on the state $W_m$ of Theorem~\ref{thm:two}, then for $0<\eps<1$ the data $(1-\eps)u(t_0)$ lead to global solutions \cite[Corollary~22]{FG2}, and for large $m$ the standing wave $e^{it}W_m$ is linearly unstable \cite[Theorem~2]{Miz}. We say nothing about the masses that are concentrated by stable or generic blow-up. The sentence of Merle and Rapha\"el quoted above restricts the conjecture to the stable regime, and our results say nothing against this restricted form.
+
+\emph{The theorem and the conjecture of Merle and Rapha\"el.} There is a constant $\alpha^*>0$ such that for data with $\norm Q^2<\norm{u_0}^2<\norm Q^2+\alpha^*$ every solution that blows up in finite time concentrates exactly the mass $\norm Q^2$ at one point \cite[Theorem~2]{MR}. For $d\ge2$ this theorem assumes a so-called Spectral Property, for which there are computer-assisted proofs for $d=2,3,4$ \cite[Theorem~2]{FMR} and numerically assisted proofs for $5\le d\le10$ \cite[Theorem~1.1]{YRZ}. For larger data Merle and Rapha\"el conjecture that a solution that blows up in finite time concentrates masses $m_i\in[\norm Q^2,\infty)$ at finitely many points and converges strongly in $L^2$ outside neighbourhoods of these points \cite[p.~7]{MR}. There is no integer in this conjecture. Our examples are of the conjectured type and contradict neither the theorem nor the conjecture. (Two recent preprints concern this conjecture. For radial solutions and $d\ge2$ it follows from the theorems of Kwak and Kwon \cite[Theorems~1.1 and~1.2]{KwKw}, as is remarked in \cite[p.~4]{Zh}, and a proof of the general case is claimed in \cite{Zh}. We have not checked these proofs. The second preprint says itself that its mass condition ``is only the lower bound $m_j\ge M_Q$ for each atom; it is not an integer-multiple quantization statement'' \cite[p.~3]{Zh}.)
+
+\emph{Dimension one.} We have no new result for $d=1$. There the question is open, as far as we know.
+
+\emph{Other bound states and other $m$.} We do not claim that $M_m\notin\norm Q^2\Z$ for every $m$, nor that the mass of every excited state is different from the integer multiples of $\norm Q^2$. In fact, by a theorem of Musso, Pacard and Wei \cite[Theorem~1.2]{MPW} there are real bound states, which are not radial, whose masses come arbitrarily close to integer multiples of $\norm Q^2$.
+
+\subsection{What was known}\label{subsec:known}
+\emph{Explicit blow-up solutions.} It is classical that the pseudo-conformal transformation turns every bound state $W$ into an explicit solution that blows up at one point and concentrates there its whole mass $M(W)$. This is in Cazenave's book \cite[Remark~6.7.3]{Caz} with a reference to Weinstein; the remark also says that the loss of $L^2$ norm at the blow-up time is $\norm Q$ for a ground state, ``but it is larger if $\psi$ is an excited state''. Merle \cite[pp.~224--225]{Mer} recalls these solutions and calls them ``the only explicitly known blow-up solutions''. His own theorem gives, for arbitrary points $x_1,\dots,x_k$ and radial bound states $Q_1,\dots,Q_k$, a solution that blows up exactly at these points with $|u(t)|^2dx\weak\sum_i\norm{Q_i}^2\delta_{x_i}$ \cite[Theorem, p.~225, and Corollary~3, p.~227]{Mer}. Merle and Rapha\"el \cite[p.~7]{MR} state that the set of admissible concentrated masses ``for $N\ge2$ is known to contain the unbounded set of the $L^2$ masses of excited bound states''. So it was known that concentrated masses larger than $\norm Q^2$ exist, and which numbers one has to look at.
+
+\emph{Numerical values.} For $d=2$ we have $\norm Q^2\approx11.7$ \cite[p.~194]{FGW}. Approximate masses of excited states that are visibly not integer multiples of this number have been in print since 2005: $6.6\norm Q^2$ for the first radial excited state, stated as the mass of the explicit blow-up solution and used there to bound the constant $\alpha^*$ of Merle and Rapha\"el from above \cite[Section~5.3]{FGW}; the masses $77.17$ and $195.84$ of the first two radial excited states \cite[Figure~1]{AMP}; and the multiples $4.12$, $7.65$, $11.3$, $15.0$, $18.7$, $22.4$ of $\norm Q^2$ for the states with angular momentum $m=1,\dots,6$ \cite[Table~I]{FG}, of which the fourth is close to an integer; a table for $m=1,\dots,10$ is in \cite[Table~1]{FG2}. These values come without error bounds. We found no text that connects them with the question above, and no proof that the mass of some bound state is not an integer multiple of $\norm Q^2$.
+
+\emph{States with angular momentum in the plane.} The ansatz $e^{im\theta}R(\rho)$ is due to P.-L.~Lions, see \cite[p.~1]{IW} and \cite[p.~31]{CGNT}. We have not seen his paper, and the two reports do not agree on whether his existence theorem covers the equation \eqref{eq:bs}. For $d=2$ Iaia and Warchall \cite{IW} proved the existence of such bound states for every $m$ and every prescribed number of zeros. Pego and Warchall \cite[Appendix~A]{PW} found by a formal computation that the positive state is concentrated near the circle $\rho=\sqrt2\,m$ and looks there like a one-dimensional soliton. Mizumachi \cite[Theorem~1]{Miz} proved this with error bounds; for the position of the peak he also refers to earlier work of Benci and D'Aprile \cite[p.~2]{Miz}, which was not accessible to us (J.~Differential Equations \textbf{184} (2002), 109--138). His bounds give $M_m=8\sqrt3\,\pi m+O(1)$ directly, and $O(1/m)$ in place of $O(1)$ if one uses in addition that a bound state is a critical point of the action. This would suffice for our purpose if $8\sqrt3\,\pi/\norm Q^2$ were known to be irrational. Otherwise one needs, for the statement on density zero, that $M_m\ne8\sqrt3\,\pi m$ for large $m$; the strict inequality in Theorem~\ref{thm:two} gives this, and so does $c_2'>0$ in Theorem~\ref{thm:main}. Fibich and Gavish studied the states of Theorem~\ref{thm:two} as minimisers of a Gagliardo--Nirenberg quotient \cite[Lemmas~12 and~13]{FG2}. They proved that $M_m$ is the smallest mass for which data $e^{im\theta}f(\rho)$ can blow up, that $M_m$ increases with $m$, and that every blow-up solution with such data concentrates at least the mass $M_m$ at the origin \cite[Theorem~10, Corollary~16 and Theorem~24]{FG2}, and they found the approximation $M_m\approx8\sqrt3\,\pi m$ by a formal computation \cite[p.~2707]{FG2}. The explicit blow-up solutions built on these states are formula (22) of \cite{FG2}; see also \cite[p.~5]{SZ}. Simpson and Zwiers \cite[Theorem~1.1]{SZ} proved, assuming a spectral property, that blow-up with the profile $W_m$ at the log--log rate occurs for an open set of data of the form $e^{im\theta}f(\rho)$; for $m=1$ they have a numerically assisted proof of this property, and for $m=2,3$ it is false as stated \cite[p.~6]{SZ}. In the abstract they say that their result ``suggests that the $L^2$ mass that may be concentrated at a point during generic collapse may be unbounded''.
+
+\emph{Higher dimensions.} For $d=3$ the existence of bound states $e^{im\theta}u(\rho,z)$, $u\ge0$, for every $m$ was proved by Benci and Visciglia \cite[Theorem~2]{BV} and is contained in a theorem of Clapp and Szulkin \cite[Theorem~1.1]{CS}. The closest precedents of Theorem~\ref{thm:main} that we know are the following. For $d=3$ and potentials $V(\rho,z)$ D'Aprile \cite[Theorem~5.1]{DA} proves that semiclassical states with large angular momentum concentrate on a circle. Her hypotheses exclude the equation \eqref{eq:bs}, because her potentials are not constant in $z$ and the powers $|v|^{q-2}v$ are restricted to $2<q<1+\sqrt5$, while the critical power is $q=\frac{10}3$. Mahmoudi, Malchiodi and Montenegro \cite[Theorem~1.1]{MMM} construct in all dimensions, and without symmetry, semiclassical states with a rapidly oscillating phase that concentrate along closed curves, for small values of the momentum constant and for a sequence of values of the semiclassical parameter. They assume that the limit curve is non-degenerate. This excludes \eqref{eq:bs} as well, because for a constant potential on $\R^d$ the translates of a stationary curve are stationary. The function $v(x)=R_m(mx)$ solves $-\eps^2\Delta v+(1+\rho^{-2})v=v^p$ with $\eps=1/m$. For equations $-\eps^2\Delta v+V(\rho,|z|)v=v^p$ with potentials that are continuous outside the origin Bonheure, Di~Cosmo and Van~Schaftingen \cite[Theorem~3]{BDV} construct positive solutions that concentrate on circles, and Bonheure, Cingolani and Nys \cite[Theorem~1.1 and Section~7]{BCN} do this for $d=3$ with a magnetic potential of class $C^1$. For the critical power the auxiliary function of \cite{BDV} is $\rho V^{3/2}$; for $V=1+\rho^{-2}$ this is the reduced function $\tau(1+\tau^{-2})^{3/2}$ which determines the radius in Section~\ref{sec:main}. For $d=2$ the theorem of \cite{BDV} covers $V=1+\rho^{-2}$; for $d\ge3$ this potential is singular on the whole axis and is not covered by the hypotheses as they are stated. We found the second term of the mass in none of these papers. The reduction in Section~\ref{sec:main} follows the method of Ambrosetti, Malchiodi and Ni \cite{AMN}.
+For states with several angular momenta see Remark~\ref{rem:REMA9}.
+
+\emph{Several bubbles.} For $d=2$ and every $K\ge2$ Martel and Rapha\"el \cite{MaR} constructed solutions that concentrate the mass $K\norm Q^2$ at a single point; they say that similar results hold in every dimension \cite[p.~5]{MaR}.
+
+\emph{What seems to be new.} As far as we know, the following is new: the proof that the masses of infinitely many bound states are not integer multiples of $\norm Q^2$; the asymptotic formula of Theorem~\ref{thm:main} with its second term, and for $d\ge3$ the concentration of $W_m$ on a circle for the equation \eqref{eq:bs} itself; and the two-sided bound of Theorem~\ref{thm:two}. The tools are standard. Our search of the literature was limited to freely accessible sources.
+
+\emph{The word ``quantized''} is used with different meanings. Martel and Rapha\"el speak of ``universal quanta of mass'' and give no formula for them \cite[p.~3]{MaR}. In Rapha\"el's lecture notes the mass of an excited state is called ``quantized but arbitrarily large'' \cite[p.~12]{Ra}. In the notes of a talk Colliander has the following item in a list of conjectures and open questions: ``Concentrated mass amounts are quantized: The explicit blowups constructed by pseudoconformally transforming time periodic solutions with ground and excited state profiles are the only asymptotic profiles'' \cite[p.~5]{Col}. This is close to the refined question that we discuss in Section~\ref{sec:refined}.
+
+\subsection{Idea of the proofs}\label{subsec:idea}
+(1)~\emph{The leading term.} For large $m$ the state $W_m$ is concentrated near a circle $\rho=\tau m$, $z=0$. Near this circle the term $m^2/\rho^2$ is close to $\tau^{-2}$, and $R_m$ looks like the positive radial solution of $-\Delta U_\tau+(1+\tau^{-2})U_\tau=U_\tau^p$ in the $d-1$ variables $(\rho-\tau m,z)$. Because the equation is $L^2$-critical in $\R^d$, the action of such a function is proportional to $m\,\tau(1+\tau^{-2})^{3/2}$. This has its minimum at $\tau=\sqrt2$, where the frequency $1+\tau^{-2}$ is $\frac32$. The mass is then close to $2\pi\cdot\sqrt2\,m\int U^2=c_dm$.
+
+(2)~\emph{The second term.} A Lyapunov--Schmidt reduction gives the state $W_m$ and its action up to an error $o(1/m^2)$ relative to the leading term. The correction of order $1/m^2$ can be computed, because the linearised equation can be solved explicitly. It is a combination of three moments of $U$ and turns out to be positive by the inequalities of Heisenberg and Hardy.
+
+(3)~\emph{The case $d=2$.} Here $M(W_m)=4\pi\Lambda(m^2)$, where $\Lambda(m^2)$ is the minimum of a Gagliardo--Nirenberg quotient. The lower bound follows from the sharp Gagliardo--Nirenberg inequality on the line by a change of variables, and the upper bound from a trial function.
+
+(4)~\emph{The arithmetic.} Let $M_m=Cm+\eps_m$ with $0<\eps_m\to0$, and let $q>0$. If $C/q$ is irrational, then $M_m$ is equidistributed modulo $q$ by Weyl's theorem. If $C/q$ is rational, then $Cm$ takes only finitely many values modulo $q$, and a small \emph{positive} perturbation is not in $q\Z$. So we do not need to know anything about the number $c_d/\norm Q^2$, but we need the sign of $\eps_m$, or at least $\eps_m\ne0$.
+
+\subsection{Open questions}\label{subsec:open}
+\begingroup\makeatletter\@beginparpenalty=10000 \makeatother
+\begin{enumerate}
+\item[(1)] Is every concentrated mass an integer multiple of $\norm Q^2$ if $d=1$?
+\item[(2)] Is every concentrated mass a finite sum of masses of bound states? See Section~\ref{sec:refined}. For $d\ge2$ this seems to be the natural form of the question. Our results are consistent with a positive answer.
+\item[(3)] Are masses that are not integer multiples of $\norm Q^2$ concentrated for an open set of data in $H^1(\R^d)$, without symmetry?
+\item[(4)] Let $d\ge2$. Can a mass between $\norm Q^2$ and the infimum of the masses of all excited states be concentrated at one point?
+\item[(5)] Is the set of all concentrated masses uncountable in some dimension? Does it contain an interval?
+\item[(6)] Can a sum such as $M_m+M_{m'}$ be concentrated at a single point?
+\item[(7)] Is $c_d/\norm Q^2$ irrational for $d=2$ or $d=3$? If it is, then the numbers $M_m$ are equidistributed modulo $\norm Q^2$; if not, then only finitely many of them are integer multiples of $\norm Q^2$ (Lemma~\ref{lem:arith} and Remark~\ref{rem:equi}). For $d=2,3$ we do not know whether $\cM_d$ is dense modulo $\norm Q^2$.
+\end{enumerate}
+\endgroup
+
+How the proofs were found and what was checked is described at the end of the paper.
+
+\section{Bound states and explicit blow-up solutions}\label{sec:prelim}
+
+This section is well known. We give the short proofs, because the formulas are used later.
+
+\subsection{Decay and two identities}\label{subsec:bs}
+For $W\in H^1(\R^d;\C)$ let
+\begin{equation}\label{eq:action}
+\cJ(W)=E(W)+\frac12\norm W^2=\frac12\norm{\nabla W}^2+\frac12\norm W^2-\frac1{p+1}\int_{\R^d}|W|^{p+1}\,dx .
+\end{equation}
+The functional $\cJ$ is of class $C^2$ on the real Hilbert space $H^1(\R^d;\C)$, and its critical points are $0$ and the bound states.
+
+\begin{lemma}\label{lem:bs}
+Let $W$ be a bound state in $\R^d$, $d\ge1$.
+\begin{enumerate}
+\item[(a)] $W\in W^{3,r}(\R^d)$ for $2\le r<\infty$; in particular $W\in C^2(\R^d)$. There are constants $C,c>0$ with $|W(x)|+|\nabla W(x)|\le Ce^{-c|x|}$ for all $x$. Hence $W\in\Sigma$.
+\item[(b)] $\norm{\nabla W}^2+\norm W^2=\int|W|^{p+1}$ and $\norm{\nabla W}^2=\frac2{p+1}\int|W|^{p+1}$. Hence $E(W)=0$ and $M(W)=2\cJ(W)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Part (a) is \cite[Theorem~8.1.1]{Caz}. If one multiplies \eqref{eq:bs} by $\overline W$ and by $x\cdot\nabla\overline W$, integrates and takes real parts, one gets
+\[
+\norm{\nabla W}^2+\norm W^2=\int|W|^{p+1},\qquad \frac{d-2}2\norm{\nabla W}^2+\frac d2\norm W^2=\frac d{p+1}\int|W|^{p+1},
+\]
+see \cite[Lemma~8.1.2]{Caz}. We subtract the second identity from $\frac d2$ times the first one and obtain $\norm{\nabla W}^2=\frac{d(p-1)}{2(p+1)}\int|W|^{p+1}$, and $d(p-1)=4$. The rest follows from the definitions.
+\end{proof}
+
+\subsection{The pseudo-conformal transformation}\label{subsec:pc}
+
+\begin{lemma}\label{lem:pc}
+Let $I\subset(0,\infty)$ be an interval, not necessarily open, and $J=\{t<0:1/|t|\in I\}$. The formula
+\begin{equation}\label{eq:pc}
+u(t,x)=|t|^{-d/2}\,v\Bigl(\frac1{|t|},\frac x{|t|}\Bigr)e^{-i|x|^2/(4|t|)}
+\end{equation}
+defines a bijection $v\mapsto u$ from the set of all solutions $v\in C(I;\Sigma)$ of \eqref{eq:nls} to the set of all solutions $u\in C(J;\Sigma)$ of \eqref{eq:nls}. The measure $|u(t)|^2dx$ is the image of $|v(s)|^2dy$ with $s=1/|t|$ under the map $y\mapsto y/s$; in particular $\norm{u(t)}=\norm{v(s)}$. Moreover, $u(t)\in\Sch$ if and only if $v(s)\in\Sch$.
+\end{lemma}
+
+\begin{proof}
+Let $\lambda=|t|$, $s=1/\lambda$, $y=x/\lambda$ and $\Theta=-|x|^2/(4\lambda)$, so that $u=\lambda^{-d/2}v(s,y)e^{i\Theta}$. As $\partial_t\lambda=-1$, we have $\partial_ts=\lambda^{-2}$, $\partial_ty=\lambda^{-1}y$ and $\partial_t\Theta=-\frac14|y|^2$. Moreover $\nabla\Theta=-\frac12y$ and $\Delta\Theta=-\frac d{2\lambda}$. Hence
+\begin{align*}
+i\partial_tu&=e^{i\Theta}\lambda^{-d/2}\Bigl[\frac{id}{2\lambda}v+\frac i{\lambda^2}\partial_sv+\frac i\lambda y\cdot\nabla v+\frac{|y|^2}4v\Bigr](s,y),\\
+\Delta u&=e^{i\Theta}\lambda^{-d/2}\Bigl[\frac1{\lambda^2}\Delta v-\frac i\lambda y\cdot\nabla v-\frac{id}{2\lambda}v-\frac{|y|^2}4v\Bigr](s,y).
+\end{align*}
+Since $\frac{dp}2=\frac d2+2$, we get
+\begin{equation}\label{eq:pc2}
+i\partial_tu+\Delta u+|u|^{p-1}u=e^{i\Theta}\lambda^{-\frac d2-2}\bigl[i\partial_sv+\Delta v+|v|^{p-1}v\bigr](s,y).
+\end{equation}
+This computation is valid for distributions $v$ for which the nonlinear term is defined, in particular for $v\in C(I;\Sigma)$ in the interior of $I$. If an end point belongs to $I$, nothing has to be checked there, because $v$ and $u$ are continuous in time. The map $(\lambda,c,f)\mapsto\lambda^{-d/2}f(\cdot/\lambda)e^{ic|x|^2}$ is continuous from $(0,\infty)\times\R\times\Sigma$ to $\Sigma$, and for fixed $\lambda,c$ it maps $\Sch$ onto $\Sch$. So $u\in C(J;\Sigma)$. The inverse map is $v(s,y)=s^{-d/2}u(-\frac1s,\frac ys)e^{i|y|^2/(4s)}$, which is of the same kind. The statement on the measures is a change of variables.
+\end{proof}
+
+\subsection{The explicit solutions}\label{subsec:explicit}
+
+\begin{proposition}\label{prop:explicit}
+Let $d\ge1$, and let $W$ be a bound state. For $t<0$ put
+\begin{equation}\label{eq:uW}
+u_W(t,x)=|t|^{-d/2}\,W\Bigl(\frac x{|t|}\Bigr)\exp\Bigl(-\frac{i|x|^2}{4|t|}+\frac i{|t|}\Bigr).
+\end{equation}
+Then $u_W\in C((-\infty,0);\Sigma)$ is a solution of \eqref{eq:nls} with $\norm{u_W(t)}^2=M(W)$, and
+\[
+\norm{\nabla u_W(t)}\to\infty,\qquad |u_W(t)|^2dx\weak M(W)\delta_0\qquad(t\uparrow0).
+\]
+If $W\in\Sch$, then $u_W(t)\in\Sch$ for all $t<0$, and so $M(W)\in\cM_d$.
+\end{proposition}
+
+\begin{proof}
+The function $v(s,y)=e^{is}W(y)$ is a solution of \eqref{eq:nls} in $C((0,\infty);\Sigma)$, and $u_W$ is its image under \eqref{eq:pc}. So by Lemma~\ref{lem:pc} $u_W$ is a solution in $C((-\infty,0);\Sigma)$ with $\norm{u_W(t)}^2=M(W)$. With $\lambda=|t|$ and $y=x/\lambda$,
+\begin{equation}\label{eq:graduW}
+\nabla u_W(t,x)=\lambda^{-d/2}\Bigl(\frac1\lambda\nabla W-\frac i2yW\Bigr)(y)\,\exp\Bigl(-\frac{i|x|^2}{4\lambda}+\frac i\lambda\Bigr),
+\end{equation}
+so $\norm{\nabla u_W(t)}\ge\lambda^{-1}\norm{\nabla W}-\frac12\norm{|y|W}\to\infty$. For a bounded continuous function $\vphi$ we have $\int\vphi|u_W(t)|^2dx=\int\vphi(\lambda y)|W(y)|^2dy\to\vphi(0)M(W)$ by dominated convergence. If $W\in\Sch$, then $u(t)=u_W(t-1)$, $0\le t<1$, is a solution as in the definition of $\cM_d$.
+\end{proof}
+
+By uniqueness for the Cauchy problem in $H^1$ \cite[Theorem~4.4.6]{Caz}, $u(t)=u_W(t-1)$ is \emph{the} maximal solution of \eqref{eq:nls} with the data $u_W(-1)$, and its blow-up time is $1$.
+
+\section{The arithmetic lemma and the answer}\label{sec:arith}
+
+\begin{lemma}\label{lem:arith}
+Let $C\in\R$ and $M_j=Cj+\eps_j$ for all integers $j\ge j_0$, with $\eps_j>0$ and $\eps_j\to0$ as $j\to\infty$. Let $q>0$, and let $A\subset\R$ be finite. Then the set $J=\{j\ge j_0:M_j\in A+q\Z\}$ has density zero, that is, $\#(J\cap[1,n])/n\to0$ as $n\to\infty$. If $C/q$ is rational, then $J$ is finite.
+\end{lemma}
+
+\begin{proof}
+A finite union of sets of density zero has density zero, so we may assume $A=\{a\}$. Let $\theta=C/q$, $\delta_j=\eps_j/q$ and $\phi=a/q$. Then $j\in J$ if and only if $\delta_j\in\phi-j\theta+\Z$.
+
+Suppose that $\theta$ is rational. Then there are only finitely many different classes among the classes $\phi-j\theta+\Z$. Each class has a unique representative in $(0,1]$. Let $\kappa>0$ be the smallest of these representatives. Then every \emph{positive} number that lies in one of the classes is at least $\kappa$. So $j\in J$ implies $\delta_j\ge\kappa$, and this holds only for finitely many $j$.
+
+Suppose that $\theta$ is irrational, and let $0<\eta<\frac12$. For all large $j$ we have $0<\delta_j<\eta$. For such $j$ the relation $j\in J$ implies that the distance of $j\theta-\phi$ to $\Z$ is less than $\eta$. By Weyl's theorem the sequence $(j\theta)$ is uniformly distributed modulo $1$, and so the set of all $j$ with this property has density $2\eta$. Since $\eta$ is arbitrary, $J$ has density zero.
+\end{proof}
+
+The condition $\eps_j>0$ (or at least $\eps_j\ne0$) cannot be omitted: for $\eps_j=0$ and $C\in q\Z$, $a=0$ every $j$ belongs to $J$. This is why the second term in Theorem~\ref{thm:main} and the strict inequality in Theorem~\ref{thm:two} matter. We have no proof that $c_d/\norm Q^2$ is not an integer. For $d=2$ the approximate value $\norm Q^2\approx11.7$ quoted in the introduction gives $c_2/\norm Q^2\approx3.72$; we do not use this.
+
+\begin{proof}[Proof of Corollary~\ref{cor:answer} from Theorems~\ref{thm:main} and~\ref{thm:two}]
+(a) By Lemma~\ref{lem:bs}(a) and Proposition~\ref{prop:explicit} the solution $u(t)=u_{W_m}(t-1)$, $0\le t<1$, has the first property. If $2m/d$ is an integer, then $W_m\in\Sch$, by Theorem~\ref{thm:main} or, for $d=2$, by Theorem~\ref{thm:two}. So $M_m\in\cM_d$ by Proposition~\ref{prop:explicit}.
+
+(b) Let $\eps_m=M_m-c_dm$. For $d\ge3$ Theorem~\ref{thm:main} gives $\eps_m=c_d'/m+o(1/m)$, which is positive for large $m$ and tends to $0$. For $d=2$ we have $c_2=8\sqrt3\,\pi$, and Theorem~\ref{thm:two} gives
+\[
+0<\eps_m\le8\sqrt3\,\pi m\Bigl(\frac1{1-\frac1{3m^2}}-1\Bigr)=\frac{8\sqrt3\,\pi m}{3m^2-1}\to0 .
+\]
+So Lemma~\ref{lem:arith} applies to $M_m$ with $C=c_d$, if $j_0$ is large.
+
+The set of all $m$ with $2m/d\in\Z$ has the positive density $\gcd(d,2)/d$. So the last two statements follow from (a) and (b): for the first one take $q=\norm Q^2$ and $A=\{0\}$. For the second one apply (b) to each of the finitely many progressions $a_i+q_i\Z$. If $\cM_d$ were contained in their union, then almost all $m$ with $2m/d\in\Z$ would belong to a finite union of sets of density zero, a contradiction.
+\end{proof}
+
+We still need $c_2=8\sqrt3\,\pi$. For $d=2$ the function $U$ in Theorem~\ref{thm:main} is $U(x)=\sqrt3\,\sech(\sqrt{3/2}\,x)$ on $\R$, because $\sqrt{2\omega}\,\sech(\sqrt\omega\,x)$ solves $-U''+\omega U=U^3$. Hence $\int U^2=3\sqrt{2/3}\cdot2=2\sqrt6$ and $c_2=2\sqrt2\,\pi\cdot2\sqrt6=8\sqrt3\,\pi$.
+
+\begin{remark}\label{rem:equi}
+If $c_d/q$ is irrational, then the numbers $M_m=c_dm+o(1)$ with $2m/d\in\Z$ are uniformly distributed modulo $q$ by Weyl's theorem, and so $\cM_d$ is dense modulo $q$: for every $a\in\R$ and $\eps>0$ there are $M\in\cM_d$ and $k\in\Z$ with $|M-a-kq|<\eps$. This is the case for all $q>0$ outside the countable set $c_d\,\Q$.
+For $d\ge4$ Corollary~\ref{cor:dense} gives this for every $q>0$.
+\end{remark}
+
+\section{Dimension two}\label{sec:two}
+
+In this section $d=2$ and $p=3$, and $\rho=|x|$. We prove Theorem~\ref{thm:two}, and in Section~\ref{subsec:sym} we discuss data with the symmetry of $W_m$. For $W=e^{im\theta}R(\rho)$ with real $R$ the equation \eqref{eq:bs} becomes, with $\mu=m^2$,
+\begin{equation}\label{eq:ode}
+R''+\frac{R'}\rho-\Bigl(1+\frac\mu{\rho^2}\Bigr)R+R^3=0,\qquad\rho>0 .
+\end{equation}
+We treat $\mu>0$ as a real parameter.
+
+\subsection{The variational problem}\label{subsec:var}
+Let $\cX$ be the space of all real functions $f\in H^1_{\mathrm{loc}}((0,\infty))$ for which
+\[
+D(f)=\int_0^\infty f'^2\rho\,d\rho,\qquad H(f)=\int_0^\infty f^2\,\frac{d\rho}\rho,\qquad N(f)=\int_0^\infty f^2\rho\,d\rho
+\]
+are finite, and let
+\[
+F(f)=\int_0^\infty f^4\rho\,d\rho,\qquad \Lambda(\mu)=\inf_{0\ne f\in\cX}\frac{(D(f)+\mu H(f))\,N(f)}{F(f)} .
+\]
+
+\emph{Pointwise bounds.} Let $f\in\cX$. We have $\int_0^\infty|ff'|\,d\rho\le(DH)^{1/2}<\infty$ by the Cauchy--Schwarz inequality, so $f^2$ has limits as $\rho\to0$ and as $\rho\to\infty$. These limits are $0$, because $H$ and $N$ are finite. So $f(\rho)^2=2\int_0^\rho ff'=-2\int_\rho^\infty ff'$, and
+\begin{equation}\label{eq:pw}
+\text{(i)}\quad f(\rho)^2\le\int_0^\infty|ff'|\,d\sigma\le(DH)^{1/2},\qquad\quad
+\text{(ii)}\quad f(\rho)^2\le\frac2\rho\int_\rho^\infty|ff'|\,\sigma\,d\sigma\le\frac2\rho(DN)^{1/2}.
+\end{equation}
+By (i), $F\le(DH)^{1/2}N$, and so the quotient in the definition of $\Lambda(\mu)$ is at least $(D+\mu H)(DH)^{-1/2}\ge2\sqrt\mu$. Hence $0<2\sqrt\mu\le\Lambda(\mu)<\infty$.
+
+\subsection{Minimisers}\label{subsec:min}
+For $\mu=m^2$ the following lemma and the formula \eqref{eq:mass2} are due to Fibich and Gavish \cite[Lemmas~12 and~13]{FG2}, who follow Weinstein's argument for $m=0$.
+
+\begin{lemma}\label{lem:min}
+Let $\mu>0$. The infimum $\Lambda(\mu)$ is attained. There is a minimiser $R\in\cX\cap C^\infty((0,\infty))$ with $R>0$ that solves \eqref{eq:ode} and satisfies
+\begin{equation}\label{eq:minid}
+D(R)+\mu H(R)=N(R)=\tfrac12F(R)=2\Lambda(\mu).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The quotient does not change if $f(\rho)$ is replaced by $\alpha f(\beta\rho)$ with $\alpha,\beta>0$. So there is a minimising sequence with $D(f_j)+\mu H(f_j)=1=N(f_j)$ and $F(f_j)\to1/\Lambda(\mu)$. It is bounded in $\cX$, which is a Hilbert space with the squared norm $D+\mu H+N$. We pass to a subsequence that converges weakly in $\cX$ to some $f$. By \eqref{eq:pw}(i) the functions $f_j$ are uniformly bounded, and
+\[
+|f_j(\rho)-f_j(\rho')|\le\Bigl|\int_{\rho'}^\rho|f_j'|\,d\sigma\Bigr|\le D(f_j)^{1/2}\Bigl|\log\frac\rho{\rho'}\Bigr|^{1/2}\le\Bigl|\log\frac\rho{\rho'}\Bigr|^{1/2}.
+\]
+So we may assume that $f_j\to f$ locally uniformly on $(0,\infty)$. As $D(f_j)+\mu H(f_j)=1$, we have $D(f_j)H(f_j)\le\frac1{4\mu}$. Hence \eqref{eq:pw} gives, for $\delta>0$ and $a>0$,
+\[
+\int_0^\delta f_j^4\rho\,d\rho\le\frac1{4\mu}\cdot\frac{\delta^2}2=\frac{\delta^2}{8\mu},\qquad
+\int_a^\infty f_j^4\rho\,d\rho\le\frac2a\bigl(D(f_j)N(f_j)\bigr)^{1/2}N(f_j)\le\frac2a .
+\]
+Both bounds are uniform in $j$, so $F(f)=\lim F(f_j)=1/\Lambda(\mu)>0$. Moreover $D(f)+\mu H(f)\le1$ and $N(f)\le1$ by weak lower semicontinuity. Hence $f$ is a minimiser, and equality holds in both inequalities. The function $|f|$ is also a minimiser with the same integrals, so we may assume $f\ge0$.
+
+We differentiate the quotient at $f$ in the direction $\vphi\in C_c^\infty((0,\infty))$. As $D+\mu H=N=1$ and $F=1/\Lambda$, where $\Lambda=\Lambda(\mu)$, this gives
+\[
+\int_0^\infty\Bigl(f'\vphi'\rho+\mu\frac{f\vphi}\rho+f\vphi\rho\Bigr)d\rho=2\Lambda\int_0^\infty f^3\vphi\rho\,d\rho .
+\]
+So $f$ is a weak solution of $-\frac1\rho(\rho f')'+\frac\mu{\rho^2}f+f=2\Lambda f^3$ on $(0,\infty)$. Since $f$ is continuous, $\rho f'$ is of class $C^1$, and by induction $f\in C^\infty((0,\infty))$. If $f(\rho_0)=0$ for some $\rho_0>0$, then $f'(\rho_0)=0$ because $f\ge0$, and so $f\equiv0$ by uniqueness for the initial value problem. This is impossible, so $f>0$. The function $R=\sqrt{2\Lambda}\,f$ solves \eqref{eq:ode}, and
+\[
+D(R)+\mu H(R)=2\Lambda,\qquad N(R)=2\Lambda,\qquad F(R)=4\Lambda^2F(f)=4\Lambda.\qedhere
+\]
+\end{proof}
+
+Let $m\ge1$ be an integer, let $R_m$ be a minimiser as in Lemma~\ref{lem:min} for $\mu=m^2$, and let $W_m=e^{im\theta}R_m$. Then
+\begin{equation}\label{eq:mass2}
+M(W_m)=2\pi N(R_m)=4\pi\Lambda(m^2).
+\end{equation}
+
+\subsection{Decay and smoothness}\label{subsec:smooth}
+Let $R$ be as in Lemma~\ref{lem:min}. By \eqref{eq:pw}(ii), $R^2\le C/\rho$. The function $w=\sqrt\rho\,R$ is bounded, and by \eqref{eq:ode}
+\[
+w''=\Bigl(1+\frac{\mu-\frac14}{\rho^2}-R^2\Bigr)w\ge\frac14w\qquad\text{for }\rho\ge\rho_0,
+\]
+if $\rho_0$ is large. For $\eta>0$ let $h(\rho)=w(\rho_0)e^{-(\rho-\rho_0)/2}+\eta e^{(\rho-\rho_0)/2}$, so $h''=\frac14h$. The function $w-h$ is negative at $\rho_0$ and tends to $-\infty$ as $\rho\to\infty$. At a positive maximum in $(\rho_0,\infty)$ we would have $0\ge(w-h)''\ge\frac14(w-h)>0$. So $w\le h$ on $[\rho_0,\infty)$, and $\eta\to0$ gives $w(\rho)\le w(\rho_0)e^{-(\rho-\rho_0)/2}$. On $[\rho_0,\infty)$ the function $w$ is convex, positive and tends to $0$. So $w'\le0$, $|w'|$ is decreasing, and $|w'(\rho)|\le w(\rho-1)$ for $\rho\ge\rho_0+1$. Hence $R$ and $R'$ are $O(e^{-\rho/2})$ as $\rho\to\infty$, and by \eqref{eq:ode} and induction the same holds for all derivatives of $R$.
+
+Let now $\mu=m^2$ with an integer $m\ge1$, and $W=e^{im\theta}R$. By \eqref{eq:pw}(i) $W$ is bounded. It is smooth in $\R^2\setminus\{0\}$, solves \eqref{eq:bs} there, and
+\[
+\int_{\R^2\setminus\{0\}}|\nabla W|^2dx=2\pi\bigl(D(R)+m^2H(R)\bigr)<\infty .
+\]
+Let $\eta\in C^\infty(\R^2)$ with $\eta=0$ near $0$ and $\eta(x)=1$ for $|x|\ge1$, and let $\eta_\delta(x)=\eta(x/\delta)$, $0<\delta\le1$. Then $\norm{\nabla\eta_\delta}_{L^1}\le C\delta$, and $\norm{\nabla\eta_\delta}$ does not depend on $\delta$. Let $\vphi\in C_c^\infty(\R^2)$. In the identities
+\begin{align*}
+\int\eta_\delta\vphi\,\partial_jW&=-\int W\eta_\delta\,\partial_j\vphi-\int W\vphi\,\partial_j\eta_\delta\qquad(j=1,2),\\
+\int\eta_\delta\nabla W\cdot\nabla\vphi+\int\vphi\nabla W\cdot\nabla\eta_\delta&=\int\bigl(-W+|W|^2W\bigr)\eta_\delta\vphi
+\end{align*}
+the terms with derivatives of $\eta_\delta$ tend to $0$ as $\delta\to0$, because
+\[
+\Bigl|\int W\vphi\,\partial_j\eta_\delta\Bigr|\le C\norm{W\vphi}_{L^\infty}\delta,\qquad
+\Bigl|\int\vphi\nabla W\cdot\nabla\eta_\delta\Bigr|\le\norm\vphi_{L^\infty}\norm{\nabla W}_{L^2(|x|\le\delta)}\norm{\nabla\eta_\delta}.
+\]
+So the pointwise gradient $\nabla W$ is the weak gradient of $W$ on $\R^2$, $W\in H^1(\R^2)$, and $W$ is a weak solution of \eqref{eq:bs} in $\R^2$. As $W$ is bounded and $|W|^2W=W^2\overline W$ is a polynomial in $W$ and $\overline W$, elliptic regularity gives $W\in C^\infty(\R^2)$. Together with the decay of $R$ and its derivatives we get $W\in\Sch(\R^2)$.
+
+\subsection{The sharp inequality on the line}\label{subsec:line}
+The following inequality is well known. We need the statement about equality, and so we include the short proof.
+
+\begin{lemma}\label{lem:line}
+For every real function $g\in H^1(\R)$ we have
+\begin{equation}\label{eq:line}
+\int_\R g^4\,dy\le\frac1{\sqrt3}\Bigl(\int_\R g'^2dy\Bigr)^{1/2}\Bigl(\int_\R g^2dy\Bigr)^{3/2}.
+\end{equation}
+If equality holds and $g\ne0$, then $g$ has no zero.
+\end{lemma}
+
+\begin{proof}
+Let $g\ne0$, $b=\int g^2$ and $k(y)=\int_{-\infty}^yg^2-\frac b2$. Then $k'=g^2$, and $k(\pm\infty)=\pm\frac b2$. For $\kappa>0$,
+\[
+0\le\int(g'+\kappa kg)^2=\int g'^2+\kappa\int k\,(g^2)'+\kappa^2\int k^2k'=\int g'^2-\kappa\int g^4+\frac{\kappa^2b^3}{12},
+\]
+because $\int k(g^2)'=-\int k'g^2$ and $\int k^2k'=\frac13\cdot2\bigl(\frac b2\bigr)^3$. So $\int g^4\le\kappa^{-1}\int g'^2+\frac1{12}\kappa b^3$, and the choice $\kappa=(12\int g'^2/b^3)^{1/2}$ gives \eqref{eq:line}. If equality holds in \eqref{eq:line}, then $g'=-\kappa kg$ for this $\kappa$. This is a linear differential equation with a continuous coefficient, and so a solution with a zero vanishes identically.
+\end{proof}
+
+\subsection{The lower bound}\label{subsec:lower}
+
+\begin{proposition}\label{prop:key}
+For every $f\in\cX$, $f\ne0$,
+\begin{equation}\label{eq:key}
+3F(f)^2<D(f)\,H(f)\,N(f)^2 .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+We write $D,H,N,F$ for the four integrals of $f$; they are positive.
+
+\emph{Step 1: a change of variables.} Let $t=\frac32\rho^{2/3}$, let $h(t)=\rho^{1/3}f(\rho)$ for $t>0$, and let $h(t)=0$ for $t\le0$. We have $dt=\rho^{-1/3}d\rho$ and $h'(t)=\rho^{1/3}\frac d{d\rho}(\rho^{1/3}f)=\rho^{2/3}\bigl(f'+\frac f{3\rho}\bigr)$ for $t>0$. Hence
+\begin{gather*}
+\int_\R h^4dt=\int_0^\infty\rho^{4/3}f^4\rho^{-1/3}d\rho=F,\qquad
+\int_\R h^2dt=\int_0^\infty f^2\rho^{1/3}d\rho=:K,\\
+\int_0^\infty h'^2dt=\int_0^\infty\Bigl(f'+\frac f{3\rho}\Bigr)^2\rho\,d\rho=D+\frac23\int_0^\infty ff'\,d\rho+\frac19H=D+\frac19H,
+\end{gather*}
+since $f^2\to0$ at $0$ and at $\infty$. By H\"older's inequality $K\le H^{1/3}N^{2/3}<\infty$. As $f$ is bounded, $h(t)\to0$ for $t\downarrow0$. So $h\in H^1(\R)$. Lemma~\ref{lem:line} gives
+\begin{equation}\label{eq:step1}
+3F^2<\Bigl(D+\frac19H\Bigr)K^3 .
+\end{equation}
+The inequality is strict, because $h\ne0$ vanishes on a half-line.
+
+\emph{Step 2: a bound for $K$.} Let $\EE$ be the expectation with respect to the probability measure $H^{-1}f^2\frac{d\rho}\rho$ on $(0,\infty)$, let $Y=\rho^{2/3}$ and $\xi=D/H$. Then
+\[
+\EE Y^2=\frac KH,\qquad\EE Y^3=\frac NH .
+\]
+We use the variable $s=\log\rho$. Then $D=\int_\R f_s^2ds$, $H=\int_\R f^2ds$ and $Y_s=\frac23Y$. By \eqref{eq:pw}, $f^2(Y-\EE Y)\to0$ as $s\to\pm\infty$. So integration by parts and the Cauchy--Schwarz inequality give
+\[
+\frac23H\,\EE Y=\int_\R f^2Y_s\,ds=-2\int_\R ff_s\,(Y-\EE Y)\,ds\le2D^{1/2}(H\Var Y)^{1/2},
+\]
+that is, $(\EE Y)^2\le9\xi\Var Y=9\xi\bigl(\EE Y^2-(\EE Y)^2\bigr)$, and hence
+\[
+(\EE Y)^2\le\frac{9\xi}{1+9\xi}\,\EE Y^2 .
+\]
+Moreover $(\EE Y^2)^2\le\EE Y\,\EE Y^3$ by the Cauchy--Schwarz inequality. We square this and insert the bound for $(\EE Y)^2$. After division by $\EE Y^2$ we get
+\begin{equation}\label{eq:step2}
+(\EE Y^2)^3\le\frac{9\xi}{1+9\xi}(\EE Y^3)^2,\qquad\text{that is,}\qquad K^3\le\frac{9\xi}{1+9\xi}\,HN^2 .
+\end{equation}
+
+\emph{Step 3.} We insert \eqref{eq:step2} into \eqref{eq:step1}. As $D+\frac19H=\frac{1+9\xi}9H$,
+\[
+3F^2<\frac{1+9\xi}9H\cdot\frac{9\xi}{1+9\xi}HN^2=\xi H^2N^2=DHN^2.\qedhere
+\]
+\end{proof}
+
+For every $\mu>0$ and every $f\in\cX$, $f\ne0$, we have $D+\mu H\ge2\sqrt\mu(DH)^{1/2}$, and so by \eqref{eq:key}
+\begin{equation}\label{eq:lower}
+\bigl(D(f)+\mu H(f)\bigr)N(f)>2\sqrt3\,\sqrt\mu\,F(f).
+\end{equation}
+We apply this to a minimiser and get $\Lambda(\mu)>2\sqrt3\,\sqrt\mu$. With \eqref{eq:mass2} this is the lower bound in Theorem~\ref{thm:two}: $M(W_m)=4\pi\Lambda(m^2)>8\sqrt3\,\pi m$.
+
+\subsection{The upper bound and the end of the proof}\label{subsec:upper}
+Let $\mu\ge1$, $y=\sqrt\mu\log\rho$ and $\eps=2/\sqrt\mu\le2$, so that $\rho^2=e^{\eps y}$. For $f\in\cX$, considered as a function of $y$, we have
+\[
+D+\mu H=\sqrt\mu\int_\R(f_y^2+f^2)\,dy,\qquad N=\frac1{\sqrt\mu}\int_\R f^2e^{\eps y}dy,\qquad F=\frac1{\sqrt\mu}\int_\R f^4e^{\eps y}dy .
+\]
+We take $f(y)=\sech(\sqrt3\,y)$; this function belongs to $\cX$, because $\eps<2\sqrt3$. Then $\int f^2dy=\int f_y^2dy=\frac2{\sqrt3}$. We integrate the identity $(\sech^2x)''=4\sech^2x-6\sech^4x$ against $e^{\alpha x}$ with $|\alpha|<2$ and get
+\[
+\int_\R\sech^4x\;e^{\alpha x}dx=\frac{4-\alpha^2}6\int_\R\sech^2x\;e^{\alpha x}dx .
+\]
+With $x=\sqrt3\,y$ and $\alpha=\eps/\sqrt3<2$ this gives
+\[
+\Lambda(\mu)\le\frac{(D+\mu H)N}F=\sqrt\mu\cdot\frac4{\sqrt3}\cdot\frac6{4-\frac{\eps^2}3}=\frac{2\sqrt3\,\sqrt\mu}{1-\frac{\eps^2}{12}}=\frac{2\sqrt3\,\sqrt\mu}{1-\frac1{3\mu}} .
+\]
+For $\mu=m^2$ and with \eqref{eq:mass2} this is the upper bound in Theorem~\ref{thm:two}. The other statements of the theorem were proved in Sections~\ref{subsec:min} and~\ref{subsec:smooth}. This completes the proof of Theorem~\ref{thm:two}. \qed
+
+The estimate also shows that the constant $3$ in \eqref{eq:key} is optimal: with a larger constant we would get $\liminf_{\mu\to\infty}\Lambda(\mu)/\sqrt\mu>2\sqrt3$.
+
+\subsection{Data with the symmetry of the examples}\label{subsec:sym}
+Let $m\ge1$ be an integer, let $\cV_m$ be the closed subspace of all $v\in H^1(\R^2;\C)$ of the form $v=e^{im\theta}f(\rho)$, where $f$ may be complex-valued, and let $M_m=M(W_m)$. The next proposition collects results of Fibich and Gavish \cite[Lemma~13, Theorem~10, Corollary~22 and Theorem~24]{FG2}. We give the short proofs.
+
+\begin{proposition}[Fibich--Gavish]\label{prop:FG}
+Let $m\ge1$.
+\begin{enumerate}
+\item[(a)] For every $v\in\cV_m$,
+\[
+\int_{\R^2}|v|^4dx\le\frac2{M_m}\norm{\nabla v}^2\norm v^2,\qquad E(v)\ge\frac12\norm{\nabla v}^2\Bigl(1-\frac{\norm v^2}{M_m}\Bigr).
+\]
+\item[(b)] Every bound state $V\in\cV_m$ has mass $M(V)\ge M_m$.
+\item[(c)] If $u_0\in\cV_m$ and $\norm{u_0}^2<M_m$, then the solution of \eqref{eq:nls} with the data $u_0$ is global. In particular, this holds for the data $(1-\eps)u_{W_m}(t_0)$ with $0<\eps<1$ and $t_0<0$.
+\item[(d)] If $u_0\in\cV_m$ and the solution $u$ with the data $u_0$ blows up at the time $T<\infty$, then
+\[
+\liminf_{t\uparrow T}\int_{|x|<r_0}|u(t,x)|^2dx\ge M_m\qquad\text{for every }r_0>0.
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Let $v=e^{im\theta}f(\rho)\in\cV_m$, $v\ne0$. Then $f\in H^1_{\mathrm{loc}}((0,\infty);\C)$, and
+\[
+\norm{\nabla v}^2=2\pi\int_0^\infty\Bigl(|f'|^2+\frac{m^2}{\rho^2}|f|^2\Bigr)\rho\,d\rho .
+\]
+So $|f|\in\cX$ and $2\pi(D(|f|)+m^2H(|f|))\le\norm{\nabla v}^2$. By the definition of $\Lambda(m^2)$ and by \eqref{eq:mass2}
+\[
+\int_{\R^2}|v|^4dx=2\pi F(|f|)\le\frac{2\pi}{\Lambda(m^2)}\cdot\frac{\norm{\nabla v}^2}{2\pi}\cdot\frac{\norm v^2}{2\pi}=\frac2{M_m}\norm{\nabla v}^2\norm v^2 .
+\]
+The bound for $E(v)=\frac12\norm{\nabla v}^2-\frac14\int|v|^4$ follows.
+
+(b) By Lemma~\ref{lem:bs}(b) with $p=3$ we have $\int|V|^4=2\norm{\nabla V}^2$. We insert this into (a) and divide by $\norm{\nabla V}^2>0$.
+
+(c) For $\alpha\in\R$ the function $e^{-im\alpha}u(t,e^{i\alpha}x)$ is a solution of \eqref{eq:nls} with the same data as $u$. By uniqueness it is equal to $u$, so $u(t)\in\cV_m$ for all $t$. By (a) and the conservation laws
+\[
+E(u_0)=E(u(t))\ge\frac12\norm{\nabla u(t)}^2\Bigl(1-\frac{\norm{u_0}^2}{M_m}\Bigr).
+\]
+So $\norm{\nabla u(t)}$ is bounded, and $u$ is global by the blow-up alternative \cite[Theorem~4.4.6]{Caz}. The function $(1-\eps)u_{W_m}(t_0)$ belongs to $\cV_m$ and has mass $(1-\eps)^2M_m<M_m$.
+
+(d) As in (c), $u(t)\in\cV_m$ for all $t$. Choose $t_j\uparrow T$ such that $\int_{|x|<r_0}|u(t_j)|^2dx$ tends to the lower limit. Let $\lambda_j=\norm{\nabla u(t_j)}^{-1}$, so $\lambda_j\to0$, and $v_j(x)=\lambda_ju(t_j,\lambda_jx)$. Then
+\[
+\norm{\nabla v_j}=1,\qquad\norm{v_j}=\norm{u_0},\qquad E(v_j)=\lambda_j^2E(u_0)\to0,\qquad\text{hence}\quad\int|v_j|^4dx\to2 .
+\]
+The functions $f_j=e^{-im\theta}v_j$ are radial and, by \eqref{eq:pw}(i) for $|f_j|$, bounded, and $2\pi\int_0^\infty(|f_j'|^2+|f_j|^2)\rho\,d\rho\le1+\norm{u_0}^2$. By the argument with the cut-offs $\eta_\delta$ in Section~\ref{subsec:smooth} they belong to $H^1(\R^2)$, and their norms are bounded. Bounded sequences of radial functions in $H^1(\R^2)$ are relatively compact in $L^4(\R^2)$ \cite[Proposition~1.7.1]{Caz}. So we may assume that $v_j\to V$ strongly in $L^4$ and weakly in $H^1$, with some $V\in\cV_m$. Then $\int|V|^4=2$, so $V\ne0$, and $E(V)\le\liminf E(v_j)=0$. By (a), $\norm V^2\ge M_m$. For every $a>0$
+\[
+\int_{|x|<a}|V|^2dx=\lim_{j\to\infty}\int_{|x|<a}|v_j|^2dx=\lim_{j\to\infty}\int_{|x|<\lambda_ja}|u(t_j)|^2dx\le\lim_{j\to\infty}\int_{|x|<r_0}|u(t_j)|^2dx .
+\]
+Now let $a\to\infty$.
+\end{proof}
+
+\begin{proposition}\label{prop:open}
+Let $m\ge1$ be such that $M_m$ is not an integer multiple of $\norm Q^2$, and let $k\ge0$ be the integer with $k\norm Q^2<M_m<(k+1)\norm Q^2$. The set
+\[
+\bigl\{u_0\in\Sigma\cap\cV_m:\ E(u_0)<0,\ \norm{u_0}^2<(k+1)\norm Q^2\bigr\}
+\]
+is open in $\Sigma\cap\cV_m$ and contains $(1+\eps)W_m$ for all sufficiently small $\eps>0$. Every solution of \eqref{eq:nls} with data in this set blows up in finite time $T$, and for every $r_0>0$ all limit values of $\int_{|x|<r_0}|u(t)|^2dx$ as $t\uparrow T$ lie strictly between $k\norm Q^2$ and $(k+1)\norm Q^2$. The hypothesis holds for all $m$ outside a set of density zero.
+\end{proposition}
+
+\begin{proof}
+The set is open, because $E$ and the mass are continuous on $H^1(\R^2)$. Since $E(W_m)=0$, we have $\int|W_m|^4=2\norm{\nabla W_m}^2$, and hence
+\[
+E((1+\eps)W_m)=\frac12\norm{\nabla W_m}^2\bigl((1+\eps)^2-(1+\eps)^4\bigr)<0,\qquad\norm{(1+\eps)W_m}^2=(1+\eps)^2M_m .
+\]
+So $(1+\eps)W_m$ belongs to the set if $\eps>0$ is small. A solution with data in $\Sigma$ and negative energy blows up in finite time by the virial identity \cite[Theorem~6.5.4]{Caz}. By Proposition~\ref{prop:FG}(d) and the conservation of the mass, all limit values lie in $[M_m,\norm{u_0}^2]$. The last statement is Corollary~\ref{cor:answer}(b) with $A=\{0\}$ and $q=\norm Q^2$.
+\end{proof}
+
+If $|u(t_j)|^2dx\weak\mathfrak m$ along a sequence $t_j\uparrow T$ in this situation, then $\mathfrak m(\{0\})$ also lies strictly between $k\norm Q^2$ and $(k+1)\norm Q^2$, because $\mathfrak m(\{|x|\le r_0\})\ge M_m$ for every $r_0>0$ and $\mathfrak m(\R^2)=\norm{u_0}^2$. The symmetry is essential for these lower bounds: there are data $e^{im\theta}A(x)$ with a real function $A$ that is not radial and with mass arbitrarily close to $\norm Q^2$ that lead to blow-up \cite[Lemma~17]{FG2}. So Proposition~\ref{prop:open} says nothing about stability in $H^1(\R^2)$.
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:main}
+
+Throughout this section $d\ge2$, $p=1+\frac4d$, $n=d-1$, $m\in\N$ and $\eps=1/m$. Points of $\R^n$ are written as $x=(x_1,z)$ with $x_1\in\R$ and $z\in\R^{d-2}$ (no $z$ if $d=2$). We call a function \emph{symmetric} if it is real and depends on $z$ only through $|z|$; for $d=2$ this only means that it is real. Let $I=[\frac9{10},\frac{21}{10}]$. The letters $C,c>0$ denote constants that depend only on $d$ and may change from line to line. All $O(\cdot)$ and $o(\cdot)$ are uniform in $\tau\in I$, for $m\to\infty$; we always assume $m\ge m_1$, where $m_1$ depends only on $d$ and may be increased finitely many times.
+
+\subsection{Ground states in \texorpdfstring{$\R^{d-1}$}{R\textasciicircum(d-1)}}\label{subsec:gs}
+We use the following known facts. Note that $1<p<1+\frac4{n-2}$ if $n\ge3$.
+
+(G1) The equation $-\Delta G+G=G^p$ has exactly one positive radial solution $G_1\in H^1(\R^n)$. It is smooth, and it decays exponentially \cite[Section~1]{CGNT}. Since $t\mapsto t^{p-1}$ is locally H\"older continuous on $[0,\infty)$, interior Schauder estimates show that the derivatives of $G_1$ up to order three decay exponentially, too. For $\omega>0$ the function $G_\omega(x)=\omega^{d/4}G_1(\sqrt\omega\,x)$ is the positive radial solution of $-\Delta G+\omega G=G^p$ in $H^1(\R^n)$.
+
+(G2) The kernel of $-\Delta+\omega-pG_\omega^{p-1}$ in $H^1(\R^n)$ is spanned by $\partial_1G_\omega,\dots,\partial_nG_\omega$ \cite[Lemma~2.1]{CGNT}. So a \emph{symmetric} function in this kernel is a multiple of $\partial_1G_\omega$.
+
+(G3) We have the identities
+\[
+\int|\nabla G_\omega|^2+\omega\int G_\omega^2=\int G_\omega^{p+1},\qquad\frac{n-2}2\int|\nabla G_\omega|^2+\frac n2\,\omega\int G_\omega^2=\frac n{p+1}\int G_\omega^{p+1}.
+\]
+Since $p+1=\frac{2(d+2)}d$ and $n=d-1$, they give $\int|\nabla G_\omega|^2=\frac n3\,\omega\int G_\omega^2$ and $\int G_\omega^{p+1}=\frac{d+2}3\,\omega\int G_\omega^2$. Hence
+\begin{equation}\label{eq:G3}
+\int(\partial_1G_\omega)^2=\frac\omega3\int G_\omega^2,\qquad
+S(\omega):=\int\Bigl[\frac12|\nabla G_\omega|^2+\frac\omega2G_\omega^2-\frac{G_\omega^{p+1}}{p+1}\Bigr]=\frac\omega3\int G_\omega^2=\frac{b_1}3\,\omega^{3/2},
+\end{equation}
+where $b_1=\int G_1^2$; note that $\int G_\omega^2=\omega^{1/2}b_1$.
+
+The function $U$ in Theorem~\ref{thm:main} is $G_{3/2}$.
+
+\subsection{The functional}\label{subsec:functional}
+Let $\HH=(0,\infty)\times\R^{d-2}\ni(\rho,z)$, and let $\cH_m$ be the Hilbert space of all symmetric functions $f\in H^1_{\mathrm{loc}}(\HH)$ with
+\[
+\norm f_m^2=\frac1m\int_\HH\Bigl(|\nabla f|^2+\Bigl(1+\frac{m^2}{\rho^2}\Bigr)f^2\Bigr)\rho\,d\rho\,dz<\infty .
+\]
+Its scalar product is $\ang{\cdot,\cdot}_m$. On $\cH_m$ let
+\[
+J_m(f)=\frac12\norm f_m^2-\frac1{(p+1)m}\int_\HH|f|^{p+1}\rho\,d\rho\,dz .
+\]
+
+\begin{lemma}\label{lem:crit}
+Let $f$ be symmetric.
+\begin{enumerate}
+\item[(a)] $f\in\cH_m$ if and only if $e^{im\theta}f(\rho,z)\in H^1(\R^d;\C)$, and in this case $\norm{e^{im\theta}f}_{H^1}^2=2\pi m\norm f_m^2$.
+\item[(b)] If $0\ne f\in\cH_m$ and $DJ_m(f)=0$, then $W=e^{im\theta}f$ is a bound state and
+\begin{equation}\label{eq:MJ}
+M(W)=4\pi m\,J_m(f).
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) For $\rho>0$ we have $|\nabla(e^{im\theta}f)|^2=|\nabla f|^2+m^2f^2/\rho^2$. This gives the formula for the norms if the integrals are taken over $\R^d\setminus\{\rho=0\}$. Let $f\in\cH_m$. We have to show that $W=e^{im\theta}f$ has weak derivatives in $L^2$ on the whole of $\R^d$. Let $\eta\in C^\infty(\R)$ with $\eta=0$ near $0$ and $\eta(r)=1$ for $r\ge1$, and let $\eta_\delta=\eta(\rho/\delta)$. For $\vphi\in C_c^\infty(\R^d)$ we have
+\[
+\Bigl|\int_{\R^d}W\vphi\,\nabla\eta_\delta\,dx\Bigr|\le C\int_{\{\rho<\delta\}}\frac{|W|}\rho|\vphi|\,dx\to0\qquad(\delta\to0),
+\]
+because $W/\rho\in L^2(\R^d)$. So we may pass to the limit $\delta\to0$ in $\int\eta_\delta\vphi\nabla W=-\int W\eta_\delta\nabla\vphi-\int W\vphi\nabla\eta_\delta$. The converse is clear.
+
+(b) The functional $\cJ$ of \eqref{eq:action} satisfies $\cJ(e^{im\theta}f)=2\pi m\,J_m(f)$. We consider the following maps of the real Hilbert space $H^1(\R^d;\C)$:
+\[
+(T_\alpha\Phi)(\rho e^{i\theta},z)=e^{-im\alpha}\Phi(\rho e^{i(\theta+\alpha)},z),\qquad
+(\cC\Phi)(\rho e^{i\theta},z)=\overline{\Phi(\rho e^{-i\theta},z)},\qquad
+\Phi\mapsto\Phi(\rho e^{i\theta},Oz)
+\]
+with $\alpha\in\R$ and $O\in O(d-2)$. We have $\cC^2=1$ and $\cC T_\alpha\cC=T_{-\alpha}$, and both $T_\alpha$ and $\cC$ commute with the maps given by $O(d-2)$. So we have a strongly continuous representation of the compact group $\mathbb G=O(2)\times O(d-2)$ (of $\mathbb G=O(2)$ if $d=2$) by real-linear isometries that leave $\cJ$ invariant. Invariance under all $T_\alpha$ means $\Phi=e^{im\theta}g(\rho,z)$ with a complex function $g$. Invariance under $O(d-2)$ means that $g$ depends on $z$ only through $|z|$. Invariance under $\cC$ means that $g$ is real. So by (a) the space of the fixed points of $\mathbb G$ is $\{e^{im\theta}g:g\in\cH_m\}$.
+
+The function $W$ is a fixed point. Hence $D\cJ(W)\Phi=D\cJ(W)(k\Phi)$ for all $\Phi\in H^1(\R^d;\C)$ and $k\in\mathbb G$. We average with respect to the Haar probability measure of $\mathbb G$ and get $D\cJ(W)\Phi=D\cJ(W)\bar\Phi$ with $\bar\Phi=\int_{\mathbb G}k\Phi\,dk$. This $\bar\Phi$ is a fixed point, so $\bar\Phi=e^{im\theta}g_0$ with $g_0\in\cH_m$, and $D\cJ(W)\bar\Phi=2\pi m\,DJ_m(f)g_0=0$. So $D\cJ(W)=0$, that is, $W$ is a bound state. By Lemma~\ref{lem:bs}(b), $M(W)=2\cJ(W)=4\pi mJ_m(f)$.
+\end{proof}
+
+\subsection{A Sobolev inequality that is uniform in \texorpdfstring{$m$}{m}}\label{subsec:sobolev}
+
+\begin{lemma}\label{lem:sob}
+There is a constant $C_0=C_0(d)$ such that for all $m\ge1$ and $f\in\cH_m$
+\begin{equation}\label{eq:sob}
+\frac1m\int_\HH|f|^{p+1}\rho\,d\rho\,dz\le C_0\norm f_m^{p+1}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $k=0,1,2,\dots$ let $\Omega_k=(k,k+1)\times\R^{d-2}$, and let $a_k$ be the part of $\norm f_m^2$ that comes from the integral over $\Omega_k$. So $\sum_ka_k=\norm f_m^2$.
+
+\emph{The case $k\ge1$.} Let $X=k/m$. On $\Omega_k$ we have $k\le\rho\le2k$, so $\rho/m\ge X$ and
+\[
+\frac\rho m\Bigl(1+\frac{m^2}{\rho^2}\Bigr)=\frac\rho m+\frac m\rho\ge X+\frac1{2X}\ge\frac12\bigl(X+X^{-1}\bigr).
+\]
+Hence
+\[
+\int_{\Omega_k}(|\nabla f|^2+f^2)\,d\rho\,dz\le\frac{a_k}X,\qquad\int_{\Omega_k}f^2\,d\rho\,dz\le\frac{2a_k}{X+X^{-1}}\le2\min(X,X^{-1})\,a_k .
+\]
+The Gagliardo--Nirenberg inequality on the slab $(0,1)\times\R^{n-1}$ of dimension $n=d-1$ is
+\[
+\int|g|^{p+1}\le C\Bigl(\int|\nabla g|^2+g^2\Bigr)^{\frac{d-1}d}\Bigl(\int g^2\Bigr)^{\frac3d};
+\]
+the exponents are $\frac{n(p-1)}4=\frac{d-1}d$ and $\frac{p+1}2-\frac{d-1}d=\frac3d$. As $\rho/m\le2X$ on $\Omega_k$, we get
+\[
+\frac1m\int_{\Omega_k}|f|^{p+1}\rho\,d\rho\,dz\le CX\cdot X^{-\frac{d-1}d}\min(X,X^{-1})^{\frac3d}\,a_k^{\frac{p+1}2}=CX^{\frac1d}\min(X,X^{-1})^{\frac3d}\,a_k^{\frac{p+1}2}\le Ca_k^{\frac{p+1}2}.
+\]
+
+\emph{The case $k=0$.} We apply the $d$-dimensional inequality
+\[
+\int|\Phi|^{p+1}\le C\Bigl(\int|\nabla\Phi|^2+\Phi^2\Bigr)\Bigl(\int\Phi^2\Bigr)^{\frac2d}
+\]
+on $\{\xi\in\R^2:|\xi|<1\}\times\R^{d-2}$ to the function $\Phi(\xi,z)=f(|\xi|,z)$; it belongs to $H^1$ by the argument in the proof of Lemma~\ref{lem:crit}(a), because $\Phi/|\xi|\in L^2$. We have
+\[
+\int_{\Omega_0}(|\nabla f|^2+f^2)\rho\,d\rho\,dz\le ma_0,\qquad\int_{\Omega_0}f^2\rho\,d\rho\,dz\le\int_{\Omega_0}\frac{f^2}{\rho^2}\,\rho\,d\rho\,dz\le\frac{a_0}m,
+\]
+and so $\frac1m\int_{\Omega_0}|f|^{p+1}\rho\,d\rho\,dz\le\frac Cm\cdot ma_0\cdot(a_0/m)^{2/d}\le Ca_0^{(p+1)/2}$.
+
+We sum over $k$ and use $\sum_ka_k^{(p+1)/2}\le\bigl(\sum_ka_k\bigr)^{(p+1)/2}$.
+\end{proof}
+
+By \eqref{eq:sob} and H\"older's inequality $J_m$ is of class $C^2$ on $\cH_m$, with
+\[
+D^2J_m(f)[g,h]=\ang{g,h}_m-\frac pm\int_\HH|f|^{p-1}gh\,\rho\,d\rho\,dz .
+\]
+Let $\nu=\min(1,p-1)=\min(1,\frac4d)$. For $\norm{f_1}_m,\norm{f_2}_m\le K$ we have
+\begin{equation}\label{eq:hoelder}
+\bigl|D^2J_m(f_1)[g,h]-D^2J_m(f_2)[g,h]\bigr|\le C(K)\norm{f_1-f_2}_m^\nu\norm g_m\norm h_m ,
+\end{equation}
+with a constant that does not depend on $m$. This follows from \eqref{eq:sob}, H\"older's inequality, and the inequalities $\bigl||a|^{p-1}-|b|^{p-1}\bigr|\le|a-b|^{p-1}$ for $p\le2$ and $\bigl||a|^{p-1}-|b|^{p-1}\bigr|\le(p-1)(|a|+|b|)^{p-2}|a-b|$ for $p>2$.
+
+\subsection{Approximate solutions}\label{subsec:approx}
+Let $\chi\in C_c^\infty((\frac12,3))$ with $0\le\chi\le1$ and $\chi=1$ on $[\frac34,\frac{11}4]$. For a function $g$ on $\R^n$ and for $\tau\in I$ let
+\[
+(\cT_\tau g)(\rho,z)=\chi(\rho/m)\,g(\rho-\tau m,z).
+\]
+For $\frac12\le\rho/m\le3$ we have $1\le1+\frac{m^2}{\rho^2}\le5$. So for functions $f$ with support in this region $\norm f_m^2$ is equivalent to $\int(|\nabla f|^2+f^2)\,d\rho\,dz$, uniformly in $m$, and
+\begin{equation}\label{eq:L2loc}
+\int_{\{m/2<\rho<3m\}}g^2\,d\rho\,dz\le C\norm g_m^2\qquad\text{for all }g\in\cH_m .
+\end{equation}
+In the variables $x=(\rho-\tau m,z)$ we have $\frac\rho m=\tau+\eps x_1$ and $\frac{m^2}{\rho^2}=(\tau+\eps x_1)^{-2}$. If $|x_1|\le\frac m8$ and $\tau\in I$, then $\frac34\le\frac\rho m\le\frac{11}4$, and so $\chi(\rho/m)=1$. For $\tau\in I$ let
+\[
+\omega(\tau)=1+\tau^{-2},\qquad U_\tau=G_{\omega(\tau)},\qquad L_\tau=-\Delta+\omega(\tau)-pU_\tau^{p-1},
+\]
+\[
+Z_\tau=\cT_\tau U_\tau,\qquad\zeta_\tau=\cT_\tau\partial_1U_\tau,\qquad h_\tau=-\partial_1U_\tau-2\tau^{-2}x_1U_\tau .
+\]
+
+\begin{lemma}\label{lem:approx}
+Let $s_0(\tau)=\tau S(\omega(\tau))$. Let $g\in\cH_m$, and let $\Phi\in C^2(\R^n)$ be a symmetric function with $|\partial^\alpha\Phi(x)|\le Ke^{-c|x|}$ for $|\alpha|\le2$. Then for $\tau\in I$
+\begin{align}
+J_m(Z_\tau)&=s_0(\tau)+\frac{\eps^2}{2\tau^3}\int_{\R^n}x_1^2U_\tau^2\,dx+O(\eps^3),\label{eq:J0}\\
+DJ_m(Z_\tau)g&=\eps\int_\HH h_\tau(\rho-\tau m,z)\,\chi(\rho/m)\,g\,d\rho\,dz+O(\eps^2)\norm g_m,\label{eq:J1}\\
+D^2J_m(Z_\tau)[\cT_\tau\Phi,g]&=\tau\int_\HH(L_\tau\Phi)(\rho-\tau m,z)\,\chi(\rho/m)\,g\,d\rho\,dz+O(\eps)\norm g_m,\label{eq:J2}
+\end{align}
+where the constant in the last error term depends also on $K$ and $c$. In particular, since $L_\tau\partial_1U_\tau=0$,
+\begin{equation}\label{eq:J2zeta}
+D^2J_m(Z_\tau)[\zeta_\tau,g]=O(\eps)\norm g_m .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The functions $U_\tau$, their derivatives up to order three, and $\Phi$ with its derivatives decay exponentially, uniformly in $\tau\in I$. So by \eqref{eq:L2loc} the region $|x_1|>\frac m8$, where $\chi(\rho/m)$ may be different from $1$, contributes only $O(e^{-cm})$, or $O(e^{-cm})\norm g_m$, to all the integrals. In the region $|x_1|\le\frac m8$ we have $|\eps x_1|\le\frac18$, and we may expand the powers of $\tau+\eps x_1$.
+
+\emph{Proof of \eqref{eq:J0}.} We have
+\[
+(\tau+\eps x_1)\bigl(1+(\tau+\eps x_1)^{-2}\bigr)=\tau+\frac1\tau+\eps x_1(1-\tau^{-2})+\frac{\eps^2x_1^2}{\tau^3}+O(\eps^3|x_1|^3),
+\]
+and $\tau+\frac1\tau=\tau\omega(\tau)$. So the integrand of $J_m(Z_\tau)$ is
+\[
+(\tau+\eps x_1)\Bigl[\frac12|\nabla U_\tau|^2-\frac{U_\tau^{p+1}}{p+1}\Bigr]+\frac12U_\tau^2\Bigl[\tau\omega(\tau)+\eps x_1(1-\tau^{-2})+\frac{\eps^2x_1^2}{\tau^3}+O(\eps^3|x_1|^3)\Bigr].
+\]
+The terms that are odd in $x_1$ integrate to $0$, and the terms without $\eps$ give $\tau S(\omega(\tau))$.
+
+\emph{Proof of \eqref{eq:J1}.} Let $\Delta=\partial_\rho^2+\Delta_z$ be the Laplacian in the $d-1$ variables $(\rho,z)$. Integration by parts gives
+\[
+DJ_m(Z_\tau)g=\int_\HH\Bigl[-\Delta Z_\tau-\frac1\rho\partial_\rho Z_\tau+\Bigl(1+\frac{m^2}{\rho^2}\Bigr)Z_\tau-Z_\tau^p\Bigr]g\,\frac\rho m\,d\rho\,dz .
+\]
+Where $\chi=1$, the bracket is equal to $-\frac1\rho\partial_1U_\tau+\bigl(\frac{m^2}{\rho^2}-\tau^{-2}\bigr)U_\tau$, because $-\Delta U_\tau-U_\tau^p=-(1+\tau^{-2})U_\tau$. We multiply by $\frac\rho m=\tau+\eps x_1$ and get
+\[
+-\eps\,\partial_1U_\tau+\bigl[(\tau+\eps x_1)^{-1}-\tau^{-2}(\tau+\eps x_1)\bigr]U_\tau=\eps h_\tau+O(\eps^2x_1^2U_\tau).
+\]
+
+\emph{Proof of \eqref{eq:J2}.} In the same way, where $\chi=1$, the factor of $g\,d\rho\,dz$ in $D^2J_m(Z_\tau)[\cT_\tau\Phi,g]$ is
+\[
+(\tau+\eps x_1)\bigl(-\Delta\Phi+\Phi-pU_\tau^{p-1}\Phi\bigr)+(\tau+\eps x_1)^{-1}\Phi-\eps\,\partial_1\Phi=\tau L_\tau\Phi+O\bigl(\eps(1+|x_1|)(|\Delta\Phi|+|\nabla\Phi|+|\Phi|)\bigr).
+\]
+The error terms are bounded in $L^2(\R^n)$ by the stated powers of $\eps$, and \eqref{eq:L2loc} applies.
+\end{proof}
+
+\emph{The function $s_0$.} By \eqref{eq:G3}
+\[
+s_0(\tau)=\frac{b_1}3\,\tau\,(1+\tau^{-2})^{3/2}=\frac{b_1}3\bigl(\tau^{2/3}+\tau^{-4/3}\bigr)^{3/2}.
+\]
+The derivative of $\tau^{2/3}+\tau^{-4/3}$ is $\frac23\tau^{-7/3}(\tau^2-2)$. So $s_0$ has exactly one minimum point on $[1,2]$, namely $\tau=\sqrt2$. There $\omega(\sqrt2)=\frac32$ and $U_{\sqrt2}=G_{3/2}=U$. With $b=\int_{\R^n}U^2dx$ we get from \eqref{eq:G3}
+\begin{equation}\label{eq:s0min}
+s_0(\sqrt2)=\sqrt2\,S(\tfrac32)=\frac b{\sqrt2}.
+\end{equation}
+
+\subsection{Uniform invertibility}\label{subsec:inv}
+Let $\zeta_\tau^\perp=\{f\in\cH_m:\ang{f,\zeta_\tau}_m=0\}$, let $\Pi_\tau$ be the orthogonal projection of $\cH_m$ onto $\zeta_\tau^\perp$, and let $\cL_\tau:\cH_m\to\cH_m$ be the bounded self-adjoint operator with $\ang{\cL_\tau f,g}_m=D^2J_m(Z_\tau)[f,g]$. The norms of $Z_\tau$ and of $\cL_\tau$ are bounded by $C$, and $c\le\norm{\zeta_\tau}_m\le C$, because
+\[
+\norm{\zeta_\tau}_m^2=\tau\int_{\R^n}\bigl(|\nabla\partial_1U_\tau|^2+\omega(\tau)(\partial_1U_\tau)^2\bigr)dx+O(\eps).
+\]
+
+\begin{lemma}\label{lem:inv}
+There are $m_1$ and $\kappa>0$ such that for all $m\ge m_1$ and $\tau\in I$ the operator $\cA_\tau=\Pi_\tau\cL_\tau|_{\zeta_\tau^\perp}$ is an isomorphism of $\zeta_\tau^\perp$ with $\norm{\cA_\tau^{-1}}\le1/\kappa$.
+\end{lemma}
+
+\begin{proof}
+The operator $\cA_\tau$ is self-adjoint, so it suffices to prove $\norm{\cA_\tau f}_m\ge\kappa\norm f_m$ for all $f\in\zeta_\tau^\perp$. Suppose that there is no such $\kappa$ for any $m_1$. Then there are $m_j\to\infty$, $\tau_j\in I$ and $f_j\in\zeta_{\tau_j}^\perp\subset\cH_{m_j}$ with $\norm{f_j}_{m_j}=1$ and $\norm{\cA_{\tau_j}f_j}_{m_j}\to0$. We may assume $\tau_j\to\tau_*\in I$. Every $g\in\cH_{m_j}$ can be written as $g=\Pi_{\tau_j}g+\beta\zeta_{\tau_j}$ with $|\beta|\le C\norm g_{m_j}$, and so by \eqref{eq:J2zeta}
+\begin{equation}\label{eq:almost}
+\bigl|D^2J_{m_j}(Z_{\tau_j})[f_j,g]\bigr|\le\bigl|\ang{\cA_{\tau_j}f_j,\Pi_{\tau_j}g}_{m_j}\bigr|+|\beta|\,\bigl|D^2J_{m_j}(Z_{\tau_j})[\zeta_{\tau_j},f_j]\bigr|\le o(1)\norm g_{m_j}
+\end{equation}
+uniformly in $g\in\cH_{m_j}$.
+
+Let $v_j(x)=f_j(\tau_jm_j+x_1,z)$ for $|x_1|\le m_j/8$. By the equivalence of norms in Section~\ref{subsec:approx} the functions $v_j$ are bounded in $H^1(\{|x_1|<m_j/8\})$. We pass to a subsequence such that $v_j\to v$ weakly in $H^1_{\mathrm{loc}}(\R^n)$ and strongly in $L^2_{\mathrm{loc}}(\R^n)$, where $v\in H^1(\R^n)$ is symmetric. For a symmetric $\vphi\in C_c^\infty(\R^n)$ we take $g(\rho,z)=\vphi(\rho-\tau_jm_j,z)$ in \eqref{eq:almost}. On the support of $g$ we have $\rho/m_j\to\tau_*$, and $Z_{\tau_j}(\tau_jm_j+x_1,z)\to U_{\tau_*}(x)$ uniformly. So in the limit
+\[
+\tau_*\int_{\R^n}\bigl[\nabla v\cdot\nabla\vphi+\omega(\tau_*)v\vphi-pU_{\tau_*}^{p-1}v\vphi\bigr]dx=0 .
+\]
+Since $v$ is symmetric, we may replace a general $\vphi\in C_c^\infty(\R^n)$ by its average over the rotations of $z$; so the identity holds for all $\vphi\in C_c^\infty(\R^n)$. Hence $L_{\tau_*}v=0$, and by (G2) $v=\beta_*\,\partial_1U_{\tau_*}$ with $\beta_*\in\R$. The functions $\zeta_{\tau_j}$ are exponentially localised near $\rho=\tau_jm_j$, $z=0$, uniformly in $j$. So we may pass to the limit in $0=\ang{f_j,\zeta_{\tau_j}}_{m_j}$ and get
+\[
+0=\tau_*\beta_*\int_{\R^n}\bigl(|\nabla\partial_1U_{\tau_*}|^2+\omega(\tau_*)(\partial_1U_{\tau_*})^2\bigr)dx .
+\]
+So $\beta_*=0$ and $v=0$.
+
+Now we take $g=f_j$ in \eqref{eq:almost}. By \eqref{eq:L2loc} and the exponential decay of $U_{\tau_j}$
+\[
+1=\norm{f_j}_{m_j}^2=\frac p{m_j}\int_\HH Z_{\tau_j}^{p-1}f_j^2\,\rho\,d\rho\,dz+o(1)\le C\int_{\{|x_1|\le m_j/8\}}U_{\tau_j}^{p-1}v_j^2\,dx+o(1).
+\]
+The functions $U_{\tau_j}^{p-1}$ are small outside a large ball, uniformly in $j$, the $v_j$ are bounded in $L^2$, and $v_j\to0$ in $L^2_{\mathrm{loc}}$. So the right-hand side tends to $0$. This is a contradiction.
+\end{proof}
+
+\subsection{Reduction to one parameter, and a critical point}\label{subsec:reduction}
+Let $\nabla J_m$ denote the gradient with respect to $\ang{\cdot,\cdot}_m$.
+
+\begin{lemma}\label{lem:reduction}
+There are $r_0\in(0,1)$, $C_2$ and $m_1$ such that for all $m\ge m_1$ and $\tau\in I$ there is exactly one $\vphi_\tau\in\zeta_\tau^\perp$ with $\norm{\vphi_\tau}_m\le r_0$ and
+\begin{equation}\label{eq:red}
+\nabla J_m(Z_\tau+\vphi_\tau)=\lambda_\tau\zeta_\tau\qquad\text{for some }\lambda_\tau\in\R .
+\end{equation}
+Moreover $\norm{\vphi_\tau}_m\le C_2\eps$, and $\tau\mapsto(\vphi_\tau,\lambda_\tau)$ is of class $C^1$ in the interior of $I$.
+\end{lemma}
+
+\begin{proof}
+We write $\nabla J_m(Z_\tau+\vphi)=\nabla J_m(Z_\tau)+\cL_\tau\vphi+\cN_\tau(\vphi)$. Then $\cN_\tau(0)=0$, and by \eqref{eq:hoelder}
+\begin{equation}\label{eq:N}
+\norm{\cN_\tau(\vphi)-\cN_\tau(\psi)}_m\le C\bigl(\norm\vphi_m+\norm\psi_m\bigr)^\nu\norm{\vphi-\psi}_m\qquad\text{if }\norm\vphi_m,\norm\psi_m\le1 .
+\end{equation}
+By \eqref{eq:J1} and \eqref{eq:L2loc}, $\norm{\nabla J_m(Z_\tau)}_m\le C\eps$. For $\vphi\in\zeta_\tau^\perp$ the equation \eqref{eq:red} is equivalent to $\Pi_\tau\nabla J_m(Z_\tau+\vphi)=0$, that is, to the fixed point equation
+\[
+\vphi=-\cA_\tau^{-1}\Pi_\tau\bigl(\nabla J_m(Z_\tau)+\cN_\tau(\vphi)\bigr).
+\]
+If $r_0$ is small, and then $m$ is large, the right-hand side is a contraction with constant $\frac12$ of the ball $\{\vphi\in\zeta_\tau^\perp:\norm\vphi_m\le r_0\}$ into itself. Its fixed point satisfies $\norm{\vphi_\tau}_m\le\kappa^{-1}C\eps+\frac12\norm{\vphi_\tau}_m$, so $\norm{\vphi_\tau}_m\le2\kappa^{-1}C\eps$.
+
+For fixed $m$ the maps $\tau\mapsto Z_\tau$ and $\tau\mapsto\zeta_\tau$ are of class $C^1$ from $I$ to $\cH_m$, because $Z_\tau(\rho,z)=\chi(\rho/m)\,G_{\omega(\tau)}(\rho-\tau m,z)$ and similarly for $\zeta_\tau$. So
+\[
+\cF(\tau,\vphi,\lambda)=\bigl(\nabla J_m(Z_\tau+\vphi)-\lambda\zeta_\tau,\ \ang{\vphi,\zeta_\tau}_m\bigr)
+\]
+is a $C^1$ map into $\cH_m\times\R$. Its derivative with respect to $(\vphi,\lambda)$ at $(\tau,\vphi_\tau,\lambda_\tau)$ is
+\[
+(\psi,\ell)\mapsto\bigl(D^2J_m(Z_\tau+\vphi_\tau)\psi-\ell\zeta_\tau,\ \ang{\psi,\zeta_\tau}_m\bigr),
+\]
+where $D^2J_m$ is read as an operator on $\cH_m$. If we replace $D^2J_m(Z_\tau+\vphi_\tau)$ by $\cL_\tau$, then this map is invertible, and its inverse is bounded uniformly in $m$ and $\tau$. Indeed, the equation $(\cL_\tau\psi-\ell\zeta_\tau,\ang{\psi,\zeta_\tau}_m)=(g,a)$ determines first the component $a\norm{\zeta_\tau}_m^{-2}\zeta_\tau$ of $\psi$, then by Lemma~\ref{lem:inv} the component of $\psi$ in $\zeta_\tau^\perp$, and finally $\ell$. The difference of the two maps is $O(\eps^\nu)$ by \eqref{eq:hoelder}. So the derivative is invertible for large $m$. The implicit function theorem gives a $C^1$ branch of zeros of $\cF$ through $(\tau_0,\vphi_{\tau_0},\lambda_{\tau_0})$ for every $\tau_0$ in the interior of $I$. By the uniqueness of $\vphi_\tau$ in the ball of radius $r_0$ this branch is $(\vphi_\tau,\lambda_\tau)$.
+\end{proof}
+
+For $\tau\in I$ let $s(\tau)=J_m(Z_\tau+\vphi_\tau)$. By Taylor's formula and \eqref{eq:hoelder}
+\[
+s(\tau)=J_m(Z_\tau)+DJ_m(Z_\tau)\vphi_\tau+\frac12\ang{\cL_\tau\vphi_\tau,\vphi_\tau}_m+O(\eps^{2+\nu}).
+\]
+The scalar product of \eqref{eq:red} with $\vphi_\tau$ gives $\ang{\cL_\tau\vphi_\tau,\vphi_\tau}_m=-DJ_m(Z_\tau)\vphi_\tau+O(\eps^{2+\nu})$. Hence, by \eqref{eq:J0} and \eqref{eq:J1},
+\begin{equation}\label{eq:s}
+s(\tau)=J_m(Z_\tau)+\frac12DJ_m(Z_\tau)\vphi_\tau+O(\eps^{2+\nu})=s_0(\tau)+O(\eps^2).
+\end{equation}
+
+\begin{lemma}\label{lem:critpt}
+For $m\ge m_1$ let $\tau_m$ be a minimum point of $s$ on $[1,2]$. Then $\tau_m\to\sqrt2$ as $m\to\infty$, and for all large $m$ the function $R_m=Z_{\tau_m}+\vphi_{\tau_m}$ satisfies $DJ_m(R_m)=0$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:reduction} $s$ is of class $C^1$ in the interior of $I$, which contains $[1,2]$. By \eqref{eq:s}, $s\to s_0$ uniformly on $[1,2]$ as $m\to\infty$, and $\sqrt2$ is the only minimum point of $s_0$ on $[1,2]$. So $\tau_m\to\sqrt2$, and for large $m$ we have $\tau_m\in(1,2)$ and $s'(\tau_m)=0$. By \eqref{eq:red}, and by differentiation of $\ang{\zeta_\tau,\vphi_\tau}_m=0$,
+\[
+s'(\tau)=\lambda_\tau\ang{\zeta_\tau,\partial_\tau Z_\tau+\partial_\tau\vphi_\tau}_m=\lambda_\tau\bigl(\ang{\zeta_\tau,\partial_\tau Z_\tau}_m-\ang{\partial_\tau\zeta_\tau,\vphi_\tau}_m\bigr).
+\]
+Here $\partial_\tau Z_\tau=-m\zeta_\tau+\cT_\tau(\partial_\tau U_\tau)$ and $\partial_\tau\zeta_\tau=-m\,\cT_\tau(\partial_1^2U_\tau)+\cT_\tau(\partial_\tau\partial_1U_\tau)$. So the expression in brackets is
+\[
+-m\norm{\zeta_\tau}_m^2+O(1)+O(m)\,O(\eps)=-m\norm{\zeta_\tau}_m^2+O(1),
+\]
+and this is not $0$ for large $m$. Hence $\lambda_{\tau_m}=0$, and \eqref{eq:red} is the claim.
+\end{proof}
+
+\subsection{The action up to order \texorpdfstring{$m^{-2}$}{m\textasciicircum(-2)}}\label{subsec:second}
+Let $L=L_{\sqrt2}=-\Delta+\frac32-pU^{p-1}$ and $h=h_{\sqrt2}=-\partial_1U-x_1U$.
+
+\begin{lemma}\label{lem:Psi}
+The function $\Psi=\frac{x_1}6\bigl(dU+x\cdot\nabla U\bigr)$ satisfies $L\Psi=h$.
+\end{lemma}
+
+\begin{proof}
+We write $\omega$ for $\frac32$. We have $LU=-(p-1)U^p$. As $\Delta(x\cdot\nabla U)=x\cdot\nabla\Delta U+2\Delta U$ and $x\cdot\nabla(-\Delta U+\omega U-U^p)=0$, we have $L(x\cdot\nabla U)=-2\Delta U=2U^p-2\omega U$. Let $V=\frac16(dU+x\cdot\nabla U)$. Since $d(p-1)=4$,
+\[
+LV=\frac16\bigl(-4U^p+2U^p-2\omega U\bigr)=-\frac13\bigl(U^p+\omega U\bigr).
+\]
+The function $U$ is radial. With $r=|x|$ we have $\partial_1(x\cdot\nabla U)=\frac{x_1}r(rU')'=\frac{x_1}r(U'+rU'')$ and $rU''=r(\omega U-U^p)-(n-1)U'$. So $\partial_1(x\cdot\nabla U)=(2-n)\partial_1U+x_1(\omega U-U^p)$, and because of $n=d-1$
+\[
+\partial_1V=\frac16\bigl[(d+2-n)\partial_1U+x_1(\omega U-U^p)\bigr]=\frac12\partial_1U+\frac16x_1(\omega U-U^p).
+\]
+Hence
+\[
+L(x_1V)=x_1LV-2\partial_1V=-\frac13x_1(U^p+\omega U)-\partial_1U-\frac13x_1(\omega U-U^p)=-\partial_1U-\frac{2\omega}3x_1U .
+\]
+For $\omega=\frac32$ this is $h$.
+\end{proof}
+
+\begin{lemma}\label{lem:second}
+Let $\tau=\tau_m$ or $\tau=\sqrt2$. Then
+\begin{equation}\label{eq:second}
+s(\tau)=s_0(\tau)+\frac{\eps^2}{\sqrt2}\,\sigma_d+o(\eps^2),\qquad\sigma_d=\frac14\int_{\R^n}x_1^2U^2dx-\frac12\int_{\R^n}h\Psi\,dx .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In both cases $\tau\to\sqrt2$ as $m\to\infty$. So $U_\tau\to U$, $h_\tau\to h$ and $L_\tau\Psi\to L\Psi=h$ in $L^2(\R^n)$. By \eqref{eq:J1} and \eqref{eq:J2} we have for $g\in\cH_m$
+\[
+DJ_m(Z_\tau)g=\eps\int_\HH h\chi g+o(\eps)\norm g_m,\qquad D^2J_m(Z_\tau)[\cT_\tau\Psi,g]=\tau\int_\HH h\chi g+o(1)\norm g_m ,
+\]
+where $h$ is taken at $(\rho-\tau m,z)$ and $\chi$ at $\rho/m$, and the integrals are with respect to $d\rho\,dz$. Let $\vphi^*=-\frac\eps\tau\cT_\tau\Psi$. Then $\norm{\vphi^*}_m=O(\eps)$ and
+\[
+\norm{\cL_\tau\vphi^*+\nabla J_m(Z_\tau)}_m=o(\eps).
+\]
+Let $\vphi^*=\Pi_\tau\vphi^*+\beta\zeta_\tau$; then $\beta=O(\eps)$. By \eqref{eq:J2zeta}, $\norm{\cL_\tau(\beta\zeta_\tau)}_m=O(\eps^2)$. By \eqref{eq:red} and \eqref{eq:N}, $\cA_\tau\vphi_\tau=-\Pi_\tau\nabla J_m(Z_\tau)+O(\eps^{1+\nu})$. So $\cA_\tau(\vphi_\tau-\Pi_\tau\vphi^*)=o(\eps)$, and Lemma~\ref{lem:inv} gives
+\[
+\vphi_\tau=\vphi^*-\beta\zeta_\tau+o(\eps)\qquad\text{in }\cH_m .
+\]
+Next, $DJ_m(Z_\tau)\zeta_\tau=\eps\int h\,\partial_1U\,dx+o(\eps)=o(\eps)$, because $\int h\,\partial_1U=\int(L\Psi)\,\partial_1U=\int\Psi\,L\partial_1U=0$. Therefore
+\[
+DJ_m(Z_\tau)\vphi_\tau=DJ_m(Z_\tau)\vphi^*+o(\eps^2)=-\frac{\eps^2}{\sqrt2}\int_{\R^n}h\Psi\,dx+o(\eps^2).
+\]
+We insert this and \eqref{eq:J0}, where $\frac1{2\tau^3}\to\frac1{4\sqrt2}$, into \eqref{eq:s}.
+\end{proof}
+
+By the minimality of $\tau_m$ and by \eqref{eq:second} with $\tau=\sqrt2$ we have $s(\tau_m)\le s(\sqrt2)=s_0(\sqrt2)+\frac{\eps^2}{\sqrt2}\sigma_d+o(\eps^2)$. On the other hand, by \eqref{eq:second} with $\tau=\tau_m$, $s(\tau_m)=s_0(\tau_m)+\frac{\eps^2}{\sqrt2}\sigma_d+o(\eps^2)\ge s_0(\sqrt2)+\frac{\eps^2}{\sqrt2}\sigma_d+o(\eps^2)$. With \eqref{eq:s0min} we get
+\begin{equation}\label{eq:Jfinal}
+J_m(R_m)=s(\tau_m)=\frac1{\sqrt2}\Bigl(b+\frac{\sigma_d}{m^2}\Bigr)+o\Bigl(\frac1{m^2}\Bigr).
+\end{equation}
+
+\subsection{The number \texorpdfstring{$\sigma_d$}{sigma\_d} is positive}\label{subsec:positivity}
+Let
+\[
+a=\int_{\R^n}x_1^2U^2dx,\qquad b=\int_{\R^n}U^2dx,\qquad e=\int_{\R^n}x_1^2|\nabla U|^2dx=\frac1n\int_{\R^n}|x|^2|\nabla U|^2dx .
+\]
+The four terms of $\int h\Psi=\frac16\int(-\partial_1U-x_1U)\,x_1\,(dU+x\cdot\nabla U)$ are
+\begin{align*}
+-\frac d6\int x_1U\partial_1U&=\frac d{12}b,&-\frac16\int x_1\,\partial_1U\,(x\cdot\nabla U)&=-\frac e6,\\
+-\frac d6\int x_1^2U^2&=-\frac d6a,&-\frac16\int x_1^2U\,x\cdot\nabla U=-\frac1{12}\int x_1^2\,x\cdot\nabla(U^2)&=\frac{n+2}{12}a=\frac{d+1}{12}a ;
+\end{align*}
+in the second one we used that $\partial_1U\,(x\cdot\nabla U)=x_1|\nabla U|^2$ for the radial function $U$. So $\int h\Psi=\frac d{12}b-\frac{d-1}{12}a-\frac e6$ and
+\begin{equation}\label{eq:sigma}
+\sigma_d=\frac{d+5}{24}\,a-\frac d{24}\,b+\frac1{12}\,e .
+\end{equation}
+
+We need two elementary inequalities. First (Heisenberg), $b=-2\int x_1U\partial_1U\le2a^{1/2}\bigl(\int(\partial_1U)^2\bigr)^{1/2}$, and $\int(\partial_1U)^2=\frac b2$ by \eqref{eq:G3} with $\omega=\frac32$. Hence $a\ge\frac b2$. Second (Hardy), $nb=-2\int U\,x\cdot\nabla U\le2b^{1/2}(ne)^{1/2}$, and hence $e\ge\frac n4b=\frac{d-1}4b$. Therefore
+\begin{equation}\label{eq:sigmapos}
+\sigma_d\ge\Bigl(\frac{d+5}{48}-\frac{2d}{48}+\frac{d-1}{48}\Bigr)b=\frac b{12}>0 .
+\end{equation}
+
+\subsection{The mass, and the positivity of \texorpdfstring{$R_m$}{R\_m}}\label{subsec:mass}
+By Lemma~\ref{lem:critpt} we have $DJ_m(R_m)=0$ for all large $m$, and $R_m\ne0$, because $\norm{Z_\tau}_m\ge c$ and $\norm{\vphi_\tau}_m\le C_2\eps$. So by Lemma~\ref{lem:crit}(b) $W_m=e^{im\theta}R_m$ is a bound state, and \eqref{eq:Jfinal} gives
+\[
+M(W_m)=4\pi m\,J_m(R_m)=2\sqrt2\,\pi\,b\,m+\frac{2\sqrt2\,\pi\,\sigma_d}m+o\Bigl(\frac1m\Bigr).
+\]
+This is the formula of Theorem~\ref{thm:main} with $c_d=2\sqrt2\,\pi b$ and $c_d'=2\sqrt2\,\pi\sigma_d$, and $c_d'\ge c_d/12$ by \eqref{eq:sigmapos}.
+
+\emph{Positivity.} Let $R^-=\max(-R_m,0)\in\cH_m$. As $Z_\tau\ge0$, we have $0\le R^-\le|\vphi_{\tau_m}|$. The identity $DJ_m(R_m)R^-=0$ gives
+\[
+\norm{R^-}_m^2=\frac1m\int_\HH(R^-)^{p+1}\rho\,d\rho\,dz .
+\]
+By \eqref{eq:sob} the right-hand side is at most $C_0\norm{R^-}_m^{p+1}$. So $R^-=0$ or $\norm{R^-}_m\ge C_0^{-1/(p-1)}$. But the right-hand side is also at most $\frac1m\int|\vphi_{\tau_m}|^{p+1}\rho\,d\rho\,dz\le C_0(C_2\eps)^{p+1}\to0$. So $R^-=0$ for all large $m$. Hence $R_m\ge0$ and $R_m\ne0$. By Lemma~\ref{lem:bs}(a) $R_m$ is of class $C^2$ in $\HH$, and by \eqref{eq:bs}
+\[
+-\Delta R_m-\frac1\rho\partial_\rho R_m+\Bigl(1+\frac{m^2}{\rho^2}\Bigr)R_m=R_m^p\ge0\qquad\text{in }\HH .
+\]
+So $R_m>0$ in $\HH$ by the strong maximum principle.
+
+\subsection{Smoothness if \texorpdfstring{$2m/d$}{2m/d} is an integer}\label{subsec:schwartz}
+In this subsection $m$ is fixed, the constants may depend on $m$, and $\ell=2m/d$ is an integer. We write $R=R_m$ and $W=W_m$. By Lemma~\ref{lem:bs}(a) $|W|+|\nabla W|\le Ce^{-c|x|}$. We have to show that $W$ is smooth and that all its derivatives decay rapidly. Because of the power $|W|^{p-1}W$ this is not obvious near the set $\{\rho=0\}$, where $W$ vanishes. We remove the zero by a change of the dimension. Let
+\[
+v(Y,z)=|Y|^{-m}R(|Y|,z),\qquad(Y,z)\in\R^{2m+2}\times\R^{d-2},\quad Y\ne0 .
+\]
+
+\emph{The equation for $v$.} With $R=\rho^mv$ we have $R_{\rho\rho}+\frac1\rho R_\rho-\frac{m^2}{\rho^2}R=\rho^m\bigl(v_{\rho\rho}+\frac{2m+1}\rho v_\rho\bigr)$, and $R^p=\rho^m\rho^{m(p-1)}v^p$ with $m(p-1)=\frac{4m}d=2\ell$. So for $Y\ne0$
+\begin{equation}\label{eq:lift}
+-\Delta v+v=|Y|^{2\ell}v^p=R(|Y|,z)^{p-1}\,v,
+\end{equation}
+where $\Delta$ is now the Laplacian of $\R^{2m+2}\times\R^{d-2}$, and $|Y|^{2\ell}$ is a polynomial in $Y$. The potential $R(|Y|,z)^{p-1}=|Y|^{2\ell}v^{p-1}$ is bounded. We have $\int v^2\rho^{2m+1}d\rho\,dz=\int R^2\rho\,d\rho\,dz<\infty$ and $|\nabla v|^2\rho^{2m+1}\le2\bigl(|\nabla R|^2+\frac{m^2}{\rho^2}R^2\bigr)\rho$, so $v$ and $\nabla v$ are square integrable on $\{Y\ne0\}$. The set $\{Y=0\}$ has codimension $2m+2\ge4$, and so the cut-offs $\eta(|Y|/\delta)$ with $\eta$ as in the proof of Lemma~\ref{lem:crit} satisfy $\norm{\nabla[\eta(|Y|/\delta)]}_{L^2(K)}\to0$ as $\delta\to0$ for every compact set $K$. As in Section~\ref{subsec:smooth} (there $W$ is bounded; here one uses $\bigl|\int v\,\varphi\,\partial_j[\eta(|Y|/\delta)]\bigr|\le\norm\varphi_\infty\norm v_{L^2}\norm{\nabla[\eta(|Y|/\delta)]}_{L^2(\operatorname{supp}\varphi)}\to0$ for test functions $\varphi$) it follows that $v\in H^1(\R^{2m+2}\times\R^{d-2})$ and that \eqref{eq:lift} holds weakly in the whole space.
+
+\emph{Smoothness.} As this potential is bounded, $v$ is locally bounded, $v\in W^{2,r}_{\mathrm{loc}}$ for all $r<\infty$, and so $v\in C^{1,\alpha}_{\mathrm{loc}}$ for all $\alpha<1$. Since $v\ge0$ and $v\ne0$, Harnack's inequality gives $v>0$ everywhere. Then $v^p$ is as smooth as $v$, and by Schauder estimates and induction $v\in C^\infty(\R^{2m+2}\times\R^{d-2})$. The function $v$ depends on $Y$ only through $|Y|$. So
+\begin{equation}\label{eq:Wv}
+W(x_1,x_2,z)=(x_1+ix_2)^m\,v\bigl((x_1,x_2,0,\dots,0),z\bigr),
+\end{equation}
+and hence $W\in C^\infty(\R^d)$.
+
+\emph{Decay.} Let $\xi_0=(Y_0,z_0)$, and let $B_1(\xi_0)$ be the ball with radius $1$ and centre $\xi_0$. Let $\wt v=v/v(\xi_0)$. By \eqref{eq:lift} with the bounded potential and by Harnack's inequality $C^{-1}\le\wt v\le C$ in $B_1(\xi_0)$, with $C$ independent of $\xi_0$. In this ball
+\[
+-\Delta\wt v+\wt v=a_0(Y)\,\wt v^p,\qquad a_0(Y)=|Y|^{2\ell}v(\xi_0)^{p-1}.
+\]
+All derivatives of $a_0$ are bounded in $B_1(\xi_0)$ uniformly in $\xi_0$. Indeed, if $|Y_0|\ge2$, then $|Y|\ge1$ in the ball, so $|\partial^\alpha|Y|^{2\ell}|\le C_\alpha|Y|^{2\ell}$, and $|Y|^{2\ell}v(\xi_0)^{p-1}\le C|Y|^{2\ell}v(\xi)^{p-1}=CR(|Y|,z)^{p-1}\le C$ for $\xi=(Y,z)$ in the ball. If $|Y_0|\le2$, then we use $v(\xi_0)\le C\norm v_{L^2(B_1(\xi_0))}\le C$. So interior elliptic estimates give $|\partial^\alpha\wt v(\xi_0)|\le C_\alpha$, that is, $|\partial^\alpha v|\le C_\alpha v$ in the whole space. Finally, $v$ decays exponentially: for $|Y|\ge1$ we have $v(Y,z)\le R(|Y|,z)$, and for $|Y|\le1$ Harnack's inequality gives $v(Y,z)\le Cv(Y',z)$ for every $Y'$ with $|Y'|=1$. So all derivatives of $v$ and, by \eqref{eq:Wv}, all derivatives of $W$ decay exponentially, and $W\in\Sch(\R^d)$. This completes the proof of Theorem~\ref{thm:main}. \qed
+
+\begin{remark}\label{rem:cdprime}
+The number $e$ can be expressed by $a$ and $b$. If we test the equation $-\Delta U+\frac32U=U^p$ with $x_1^2U$ and with $x_1^2\,x\cdot\nabla U$ and eliminate $\int x_1^2U^{p+1}$, we get $(2d+5)e=\frac32(d+1)a+\frac12d(d+1)b$, and hence
+\[
+\sigma_d=\frac{2(d+2)(d+7)\,a-d(d+4)\,b}{24(2d+5)} .
+\]
+For $d=2$ we have $U(x)=\sqrt3\,\sech(kx)$ with $k=\sqrt{3/2}$. So $b=\frac6k=2\sqrt6$ and $a=\frac{\pi^2}{2k^3}$, hence $\sigma_2=\frac{6a-b}{18}=\frac{\sqrt6}{27}(\pi^2-3)$. This gives the value $c_2'=\frac{4\sqrt3\,\pi}{27}(\pi^2-3)\approx5.54$ stated in the introduction.
+\end{remark}
+
+\begin{remark}\label{rem:compare}
+For $d=2$ and every $m$ there is only one function $R>0$ on $(0,\infty)$ such that $e^{im\theta}R$ is a bound state. This is a theorem of Mizumachi; we know it only from \cite[p.~2]{Miz} and \cite[p.~2700]{FG2}, and we do not use it. By this theorem the states of Theorems~\ref{thm:main} and~\ref{thm:two} coincide for all large $m$. Without it Proposition~\ref{prop:FG}(b) shows that the state of Theorem~\ref{thm:two} has at most the mass of the state of Theorem~\ref{thm:main}. In both ways the mass $M_m$ in Theorem~\ref{thm:two} satisfies $M_m\le8\sqrt3\,\pi m+\frac{c_2'}m+o(\frac1m)$ as $m\to\infty$. This is better than the explicit upper bound in Theorem~\ref{thm:two}, which is $8\sqrt3\,\pi m+\frac{c''}m+o(\frac1m)$ with $c''=\frac{8\sqrt3\,\pi}3\approx14.51$.
+\end{remark}
+
+\section{Several blow-up points: proof of Corollary~\ref{cor:total}}\label{sec:multi}
+
+Merle \cite{Mer} proved the following: for distinct points $x_1,\dots,x_k\in\R^d$ and \emph{radial} bound states $Q_1,\dots,Q_k$ there is a solution of \eqref{eq:nls} in $H^1$ that blows up exactly at these points and concentrates there the masses $\norm{Q_i}^2$, without residual mass. The states $W_m$ are complex-valued and not radial. For such profiles we found only remarks without a proof: ``We only need that the functions $Q_i$ are solutions of Eq.~(5) and decrease exponentially at infinity'' \cite[Remark~2, p.~225]{Mer}; see also \cite[pp.~11--12]{Ra}. We therefore give a proof for arbitrary bound states. It uses a fixed point argument from the blow-up time in place of the compactness argument of \cite{Mer}. (C\^ote and Le~Coz \cite[Theorem~1]{CLC} constructed multi-solitons built on arbitrary bound states. For the critical power the pseudo-conformal transformation turns their theorem into a version of Lemma~\ref{lem:multi} with $L^2$ in place of $H^1$.)
+
+\begin{lemma}\label{lem:multi}
+Let $d\ge1$, and let $W_1,\dots,W_k$ be bound states. There is $\delta_0<\infty$ such that for all points $x_1,\dots,x_k\in\R^d$ with $|x_i-x_j|\ge\delta_0$ for $i\ne j$ there is a solution $u\in C([-1,0);H^1(\R^d))$ of \eqref{eq:nls} with
+\begin{equation}\label{eq:multi}
+\Bnorm{u(t)-\sum_{i=1}^ku_{W_i}(t,\cdot-x_i)}_{H^1}\to0\qquad(t\uparrow0),
+\end{equation}
+where $u_{W_i}$ is the explicit solution \eqref{eq:uW}. Moreover, $\norm{\nabla u(t)}\to\infty$ and $|u(t)|^2dx\weak\sum_iM(W_i)\delta_{x_i}$ as $t\uparrow0$, and $\norm{u(t)}^2=\sum_iM(W_i)$ for all $t$.
+\end{lemma}
+
+For arbitrary distinct points $x_i$ one can apply the lemma to the points $\lambda x_i$ with a large $\lambda$ and pass to the solution $\lambda^{d/2}u(\lambda^2t,\lambda x)$; the masses do not change.
+
+\begin{proof}
+For $k=1$ let $u=u_{W_1}(t,\cdot-x_1)$ and use Proposition~\ref{prop:explicit}. Let $k\ge2$.
+
+\emph{Notation.} Let $\nu=\min(1,p-1)$, $\vth=\frac d{d+2}\in(0,1)$ and $g(z)=|z|^{p-1}z$ for $z\in\C$. We have $d\bigl(\frac12-\frac1{p+1}\bigr)=\vth$ and $p\vth=2-\vth$. The dispersive estimate \cite[Proposition~2.2.3]{Caz} gives
+\begin{equation}\label{eq:disp}
+\norm{e^{it\Delta}f}_{L^{p+1}}\le|t|^{-\vth}\norm f_{L^{(p+1)/p}}.
+\end{equation}
+As a map of $\R^2$ the function $g$ is of class $C^1$, and $Dg$ is homogeneous of degree $p-1$ and smooth outside $0$. So
+\begin{equation}\label{eq:Dg}
+|Dg(z)|\le C|z|^{p-1},\qquad|Dg(z)-Dg(\tilde z)|\le C|z-\tilde z|^\nu\bigl(|z|+|\tilde z|\bigr)^{p-1-\nu}.
+\end{equation}
+By Lemma~\ref{lem:bs}(a) there are $A_0,c_0>0$ with $|W_i(y)|+|\nabla W_i(y)|+|y||W_i(y)|\le A_0e^{-c_0|y|}$ for all $i$ and $y$. Let
+\[
+V_i(t,x)=u_{W_i}(t,x-x_i),\quad V=\sum_{i=1}^kV_i,\quad\delta=\min_{i\ne j}|x_i-x_j|,\quad\gamma=\frac{c_0\delta}4,\quad\gamma'=\nu\gamma ,
+\]
+and assume $\gamma'\ge1$, so that also $\gamma\ge1$. Always $-1\le t<0$. In this proof $C$ denotes constants that depend only on $d,k,A_0,c_0$, and not on the points $x_i$. The $V_i$ are solutions of \eqref{eq:nls}, and by \eqref{eq:uW} and \eqref{eq:graduW}
+\begin{equation}\label{eq:Vi}
+\begin{gathered}
+|V_i(t,x)|\le A_0|t|^{-\frac d2}e^{-c_0|x-x_i|/|t|},\qquad|\nabla V_i(t,x)|\le A_0|t|^{-\frac d2-1}e^{-c_0|x-x_i|/|t|},\\
+\norm{V_i(t)}_{L^{p+1}}\le C|t|^{-\vth},\qquad\norm{\nabla V_i(t)}_{L^{p+1}}\le C|t|^{-1-\vth}.
+\end{gathered}
+\end{equation}
+
+\emph{The error of $V$.} Let $\Gamma=g(V)-\sum_ig(V_i)$. We claim that
+\begin{equation}\label{eq:Gamma}
+\norm{\Gamma(t)}_{L^{(p+1)/p}}\le C|t|^{-2+\vth}e^{-\gamma/|t|},\qquad\norm{\nabla\Gamma(t)}_{L^{(p+1)/p}}\le C|t|^{-3+\vth}e^{-\gamma'/|t|}.
+\end{equation}
+For the first estimate fix $x$, and let $x_i$ be one of the points nearest to $x$. For $j\ne i$ we have $|x-x_j|\ge\frac\delta2$, and so $|V_j(t,x)|\le A_0|t|^{-\frac d2}e^{-\gamma/|t|}e^{-c_0|x-x_j|/(2|t|)}$. By \eqref{eq:Dg} and because of $\frac d2(p-1)=2$,
+\[
+|\Gamma|\le|g(V)-g(V_i)|+\sum_{j\ne i}|g(V_j)|\le C\Bigl(\sum_l|V_l|\Bigr)^{p-1}\sum_{j\ne i}|V_j|\le C|t|^{-2-\frac d2}e^{-\gamma/|t|}\sum_{j=1}^ke^{-c_0|x-x_j|/(2|t|)} .
+\]
+This gives the first estimate, since $-2-\frac d2+\frac{dp}{p+1}=-2+\vth$. For the second one we write $\nabla\Gamma=\sum_i\bigl(Dg(V)-Dg(V_i)\bigr)\nabla V_i$. By \eqref{eq:Dg}
+\[
+|\nabla\Gamma|\le C\sum_{i\ne j}|V_j|^\nu\Bigl(\sum_l|V_l|\Bigr)^{p-1-\nu}|\nabla V_i| .
+\]
+As $\nu\le1$ and $|x-x_i|+|x-x_j|\ge\delta$, we have
+\[
+|V_j|^\nu|\nabla V_i|\le C|t|^{-\frac{d\nu}2-\frac d2-1}e^{-\nu c_0(|x-x_i|+|x-x_j|)/|t|}\le C|t|^{-\frac{d\nu}2-\frac d2-1}e^{-2\gamma'/|t|}e^{-\nu c_0|x-x_i|/(2|t|)} .
+\]
+Hence $|\nabla\Gamma|\le C|t|^{-3-\frac d2}e^{-2\gamma'/|t|}\sum_ie^{-\nu c_0|x-x_i|/(2|t|)}$, and this gives the second estimate.
+
+\emph{An integral.} For $t<t'<0$ let $y=\frac1{|t'|}-\frac1{|t|}$. Then $|t-t'|=|t||t'|y$ and $|dt'|=|t'|^2dy$. So for $\gamma>0$
+\begin{equation}\label{eq:integral}
+\int_t^0|t-t'|^{-\vth}|t'|^{-2+\vth}e^{-\gamma/|t'|}dt'=|t|^{-\vth}e^{-\gamma/|t|}\int_0^\infty y^{-\vth}e^{-\gamma y}dy=C\gamma^{\vth-1}|t|^{-\vth}e^{-\gamma/|t|}.
+\end{equation}
+If $|t'|^{-2+\vth}$ is replaced by $|t'|^{-3+\vth}$, then there is one more factor $\frac1{|t'|}=y+\frac1{|t|}$, and for $\gamma\ge1$ and $|t|\le1$ the integral is at most $C\gamma^{\vth-1}|t|^{-1-\vth}e^{-\gamma/|t|}$.
+
+\emph{The fixed point equation.} We have $i\partial_tV+\Delta V=-\sum_ig(V_i)=\Gamma-g(V)$. So $u=V+w$ is a solution of \eqref{eq:nls} if and only if
+\[
+i\partial_tw+\Delta w+h(w)=0,\qquad h(w)=g(V+w)-g(V)+\Gamma .
+\]
+We solve the equation
+\begin{equation}\label{eq:fix}
+w(t)=\cK(w)(t):=-i\int_t^0e^{i(t-t')\Delta}h(w)(t')\,dt',\qquad-1\le t<0 .
+\end{equation}
+Let $\cB$ be the set of all $w\in C([-1,0);L^{p+1})$ with
+\[
+\norm{w(t)}_{L^{p+1}}\le|t|^{-\vth}e^{-\gamma/|t|},\qquad\norm{\nabla w(t)}_{L^{p+1}}\le|t|^{-1-\vth}e^{-\gamma'/|t|}\qquad(-1\le t<0),
+\]
+with the distance
+\[
+\dist(w,\wt w)=\sup_{-1\le t<0}|t|^\vth e^{\gamma/|t|}\norm{w(t)-\wt w(t)}_{L^{p+1}} .
+\]
+The metric space $\cB$ is complete, because the bound for $\nabla w$ is preserved under limits in $L^{p+1}$, a reflexive space. Let $w,\wt w\in\cB$. By \eqref{eq:Dg}, \eqref{eq:Vi}, H\"older's inequality and $p\vth=2-\vth$ we have
+\begin{equation}\label{eq:hdiff}
+\begin{aligned}
+\norm{h(w)-h(\wt w)}_{L^{(p+1)/p}}&\le C\bigl(\norm V_{L^{p+1}}+\norm w_{L^{p+1}}+\norm{\wt w}_{L^{p+1}}\bigr)^{p-1}\norm{w-\wt w}_{L^{p+1}}\\
+&\le C|t|^{-2+\vth}e^{-\gamma/|t|}\dist(w,\wt w).
+\end{aligned}
+\end{equation}
+Moreover $\nabla(h(w)-\Gamma)=Dg(V+w)\nabla w+\bigl(Dg(V+w)-Dg(V)\bigr)\nabla V$, and by the same inequalities
+\begin{align*}
+\norm{Dg(V+w)\nabla w}_{L^{(p+1)/p}}&\le C|t|^{-(p-1)\vth}\,|t|^{-1-\vth}e^{-\gamma'/|t|}=C|t|^{-3+\vth}e^{-\gamma'/|t|},\\
+\bnorm{\bigl(Dg(V+w)-Dg(V)\bigr)\nabla V}_{L^{(p+1)/p}}&\le C\bigl(|t|^{-\vth}e^{-\gamma/|t|}\bigr)^\nu|t|^{-(p-1-\nu)\vth}\,|t|^{-1-\vth}=C|t|^{-3+\vth}e^{-\gamma'/|t|}.
+\end{align*}
+Since $h(0)=\Gamma$, these estimates and \eqref{eq:Gamma} give
+\begin{equation}\label{eq:hbounds}
+\norm{h(w)(t)}_{L^{(p+1)/p}}\le C|t|^{-2+\vth}e^{-\gamma/|t|},\qquad\norm{\nabla h(w)(t)}_{L^{(p+1)/p}}\le C|t|^{-3+\vth}e^{-\gamma'/|t|}.
+\end{equation}
+Now \eqref{eq:disp} and \eqref{eq:integral}, with $\gamma$ and with $\gamma'$, give
+\begin{gather*}
+\norm{\cK(w)(t)}_{L^{p+1}}\le C\gamma^{\vth-1}|t|^{-\vth}e^{-\gamma/|t|},\qquad\norm{\nabla\cK(w)(t)}_{L^{p+1}}\le C\gamma'^{\,\vth-1}|t|^{-1-\vth}e^{-\gamma'/|t|},\\
+\dist(\cK(w),\cK(\wt w))\le C\gamma^{\vth-1}\dist(w,\wt w).
+\end{gather*}
+The function $\cK(w)$ is continuous on $[-1,0)$ with values in $L^{p+1}$. Indeed, $h(w)$ is continuous on $[-1,0)$ with values in $L^{(p+1)/p}$ and bounded by \eqref{eq:hbounds}, and
+\[
+\cK(w)(t)=-i\int_0^{|t|}e^{-is\Delta}h(w)(t+s)\,ds ,
+\]
+where the integrand has the integrable majorant $Cs^{-\vth}$ in $L^{p+1}$; so dominated convergence applies. As $\vth<1$, $\cK$ is a contraction of $\cB$ into itself if $\delta\ge\delta_0$ with a sufficiently large $\delta_0$. Let $w$ be its fixed point and $u=V+w$.
+
+\emph{Conclusion.} The pair $(p+1,p+1)$ is admissible, since $\frac2{p+1}=\frac d{d+2}=d\bigl(\frac12-\frac1{p+1}\bigr)$. By Strichartz' inequality \cite[Theorem~2.3.3]{Caz} $w\in C([-1,0);H^1(\R^d))$ and
+\[
+\norm{w(t)}_{H^1}\le C\Bigl(\int_t^0\norm{h(w)(t')}_{W^{1,(p+1)/p}}^{(p+1)/p}dt'\Bigr)^{p/(p+1)}\to0\qquad(t\uparrow0)
+\]
+because of \eqref{eq:hbounds}. This is \eqref{eq:multi}, and $u\in C([-1,0);H^1(\R^d))$ is a solution of \eqref{eq:nls}. For $i\ne j$ the products $V_i\overline{V_j}$ and $\nabla V_i\cdot\nabla\overline{V_j}$ tend to $0$ in $L^1(\R^d)$ by \eqref{eq:Vi}, because $|x-x_i|+|x-x_j|\ge\delta$. So Proposition~\ref{prop:explicit} gives $|V(t)|^2dx\weak\sum_iM(W_i)\delta_{x_i}$ and $\norm{\nabla V(t)}\to\infty$, and by \eqref{eq:multi} the same holds for $u$. The mass of $u$ is constant, and so it is equal to $\sum_iM(W_i)$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:total}]
+Let $\mathfrak S$ be the set of all sums of finitely many (at least one) elements of $\{\norm Q^2\}\cup\{M_m:m\ge m_d\}$, where elements may be repeated. By Lemma~\ref{lem:multi}, applied to bound states $W_i\in\{Q\}\cup\{W_m:m\ge m_d\}$, points with large mutual distances and $u(t-1)$, $0\le t<1$, every element of $\mathfrak S$ is the mass of a solution as in the corollary. It remains to show that $\mathfrak S$ meets every interval of length $\eta$ in some half-line.
+
+Let $\eps_m=M_m-c_dm$. As in the proof of Corollary~\ref{cor:answer}, $\eps_m\to0$, and $\eps_m>0$ for all large $m$. The numbers
+\[
+\Delta_m=M_{m+2}+M_m-2M_{m+1}=\eps_{m+2}+\eps_m-2\eps_{m+1}
+\]
+tend to $0$. They do not vanish for all large $m$, since otherwise $\eps_m$ would be an affine function of $m$ for large $m$ that tends to $0$, and so $\eps_m=0$ for large $m$, in contradiction to $\eps_m>0$. Hence there is $m$ with $0<|\Delta_m|<\eta$. So there are $\alpha,\beta\in\mathfrak S$, namely $M_{m+2}+M_m$ and $2M_{m+1}$ in the suitable order, with $0<\alpha-\beta<\eta$. For every integer $k\ge1$ the numbers $(k-i)\beta+i\alpha$, $0\le i\le k$, belong to $\mathfrak S$. They run from $k\beta$ to $k\alpha$ with steps $\alpha-\beta<\eta$. If $k\ge\beta/(\alpha-\beta)$, then $k\alpha\ge(k+1)\beta$. So with $k_0=\max(1,\lceil\beta/(\alpha-\beta)\rceil)$ and $X=k_0\beta$ the set $\mathfrak S\cap[X,\infty)$ contains $X$ and has no gap that is longer than $\alpha-\beta<\eta$. So it meets every interval of length $\eta$ in $[X,\infty)$.
+\end{proof}
+
+\section{Dimension one and the refined question}\label{sec:refined}
+
+\subsection{Dimension one}\label{subsec:one}
+
+\begin{proposition}\label{prop:one}
+Every bound state in dimension $d=1$ is of the form $e^{i\gamma}Q(\cdot-x_0)$ with $\gamma,x_0\in\R$.
+\end{proposition}
+
+This is well known \cite[Theorem~8.1.6]{Caz}, \cite[Section~1]{CGNT}. We recall the proof.
+
+\begin{proof}
+Let $W$ be a bound state for $d=1$, so $p=5$. By Lemma~\ref{lem:bs}(a) $W\in C^2(\R)$, and $W,W'\to0$ at $\pm\infty$. We have $(\im W'\overline W)'=\im W''\overline W=0$, so $\im W'\overline W=0$. In the same way $|W'|^2-|W|^2+\frac13|W|^6$ is constant, and so it is $0$. If $W$ had a zero, then $W'$ would vanish at the same point, and $W\equiv0$ by uniqueness for the initial value problem. So $W=e^{i\gamma(y)}f$ with $f>0$ and $\gamma\in C^2$, and $\im W'\overline W=f^2\gamma'=0$. Hence $\gamma$ is constant, and $f$ is a positive solution of $-f''+f=f^5$ in $H^1(\R)$, that is, $f=Q(\cdot-x_0)$.
+\end{proof}
+
+So for $d=1$ the explicit solutions \eqref{eq:uW} concentrate only the mass $\norm Q^2$ at one point, and with several points one gets $\norm Q^2$ at each of them. This does not contradict the question of Section~\ref{subsec:question}. In the other direction, if $d=1$, $\norm Q^2<\norm{u_0}^2<\norm Q^2+\alpha^*$ and the solution blows up in finite time, then the concentrated mass is exactly $\norm Q^2$ \cite[Theorem~2]{MR}. For larger masses we found neither a proof nor a disproof. The next proposition shows what a counterexample needs.
+
+\subsection{Global solutions and soliton resolution}\label{subsec:resolution}
+By Lemma~\ref{lem:pc} the formula \eqref{eq:pc} gives a one-to-one correspondence between solutions $u\in C([-1,0);\Sigma)$ and solutions $v\in C([1,\infty);\Sigma)$ of \eqref{eq:nls}, and $|u(t)|^2dx$ is the image of $|v(s)|^2dy$, $s=1/|t|$, under $y\mapsto y/s$. So for data in $\Sigma$ the question about the concentrated masses is a question about \emph{global} solutions: which masses do they keep in regions $|y-x_0s|=o(s)$ as $s\to\infty$?
+
+\begin{proposition}\label{prop:resolution}
+Let $d\ge1$, let $v\in C([1,\infty);\Sigma)$ be a solution of \eqref{eq:nls}, and let $u$ be given by \eqref{eq:pc}. Assume that there are bound states $W_1,\dots,W_J$ $(J\ge0)$, functions $\lambda_j(s)>0$ and $y_j(s)\in\R^d$, real measurable functions $\Theta_j(s,\cdot)$, and $v_+\in L^2(\R^d)$ such that with
+\[
+g_j(s,y)=e^{i\Theta_j(s,y)}\lambda_j(s)^{-d/2}\,W_j\Bigl(\frac{y-y_j(s)}{\lambda_j(s)}\Bigr)
+\]
+we have, as $s\to\infty$,
+\[
+\Bnorm{v(s)-\sum_{j=1}^Jg_j(s)-e^{is\Delta}v_+}\to0,\qquad\int_{\R^d}|g_j(s)||g_k(s)|\,dy\to0\quad(j\ne k),
+\]
+$\lambda_j(s)/s\to0$ and $y_j(s)/s\to x_j\in\R^d$. Then there is $u^*\in L^2(\R^d)$ with
+\[
+|u(t)|^2dx\weak\sum_{j=1}^JM(W_j)\delta_{x_j}+|u^*|^2dx\qquad(t\uparrow0).
+\]
+In particular, every concentrated mass of $u$ is a finite sum of masses of bound states, and for $d=1$ it is an integer multiple of $\norm Q^2$.
+\end{proposition}
+
+\begin{proof}
+For $s\ge1$ let $P_s$ be the unitary map $(P_sg)(x)=s^{d/2}g(sx)e^{-is|x|^2/4}$ of $L^2(\R^d)$. So $u(t)=P_sv(s)$ with $s=1/|t|$. From
+\[
+e^{is\Delta}v_+(y)=(4\pi is)^{-d/2}e^{i|y|^2/(4s)}\int_{\R^d}e^{-iy\cdot y'/(2s)}e^{i|y'|^2/(4s)}v_+(y')\,dy'
+\]
+we get
+\[
+P_se^{is\Delta}v_+(x)=(4\pi i)^{-d/2}\int_{\R^d}e^{-ix\cdot y'/2}e^{i|y'|^2/(4s)}v_+(y')\,dy' .
+\]
+By Plancherel's theorem this converges in $L^2(\R^d)$ to some function $u^*$ as $s\to\infty$. Hence
+\[
+\Bnorm{u(t)-\sum_{j=1}^JP_sg_j(s)-u^*}\to0 .
+\]
+The measure $|P_sg_j(s)|^2dx$ is the image of $|g_j(s)|^2dy$ under $y\mapsto y/s$, that is, the image of $|W_j|^2dy$ under $y\mapsto\frac{y_j(s)}s+\frac{\lambda_j(s)}sy$. So it converges to $M(W_j)\delta_{x_j}$. The mixed terms tend to $0$ in $L^1$: for $j\ne k$ we have $\int|P_sg_j||P_sg_k|dx=\int|g_j||g_k|dy\to0$, and for every $\delta>0$
+\[
+\int|P_sg_j||u^*|\,dx\le M(W_j)^{1/2}\norm{u^*}_{L^2(B(x_j,\delta))}+\norm{P_sg_j}_{L^2(\R^d\setminus B(x_j,\delta))}\norm{u^*},
+\]
+where the last term tends to $0$ as $s\to\infty$ and the first one is small if $\delta$ is small. This proves the formula. The last statement follows, because for $d=1$ all bound states have the mass $\norm Q^2$ by Proposition~\ref{prop:one}.
+\end{proof}
+
+The hypothesis is a weak form of what is called soliton resolution: $v$ is asymptotically the sum of finitely many modulated bound states and a free wave. The convergence of $\lambda_j(s)/s$ and $y_j(s)/s$ is not essential. Without it one can pass to subsequences. Then every atom of every weak limit point of $|u(t)|^2dx$ as $t\uparrow0$ is still a finite sum of masses $M(W_j)$, because a bubble for which $\lambda_j(s)/s$ does not tend to $0$ along the subsequence gives no atom.
+
+So for $d=1$ and data in $\Sigma$ a positive answer to the question of Section~\ref{subsec:question} would follow from soliton resolution. A counterexample would need a global solution of the quintic equation with a part that does not disperse and is not a sum of modulated copies of $Q$, for example a breather, that is, a localised solution that is periodic in time up to symmetries but is not a standing wave. We can neither exclude nor construct such a solution.
+
+\subsection{The refined question}\label{subsec:refined}
+For $d\ge2$ Corollary~\ref{cor:answer} suggests to replace the multiples of $\norm Q^2$ by the masses of bound states: \emph{is every concentrated mass a finite sum of masses of bound states?} This question is not ours; it is close to the item in Colliander's list \cite[p.~5]{Col} that was quoted at the end of Section~\ref{subsec:known}. For data in $\Sigma$ a positive answer would follow from soliton resolution in the form of Proposition~\ref{prop:resolution}. Our results are consistent with a positive answer and do not decide the question. The next proposition shows that a positive answer would be a real restriction, at least for $d=2$.
+
+\begin{proposition}\label{prop:countable}
+For $d=2$ the set of the masses of all bound states is countable.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:bs}(b) we have $M(W)=2\cJ(W)$ for every bound state $W$. So it suffices to show that $\cJ$ takes only countably many values on the set $\mathcal Z$ of its critical points in the real Hilbert space $H^1(\R^2;\C)$. For $d=2$ the functional $\cJ(W)=\frac12\norm W_{H^1}^2-\frac14\int|W|^4$ is a continuous polynomial, and so it is real-analytic. Its gradient is $\nabla\cJ(W)=W-(1-\Delta)^{-1}(|W|^2W)$.
+
+Let $W_0\in\mathcal Z$. The derivative of $\nabla\cJ$ at $W_0$ is the self-adjoint operator $1-K$ with
+\[
+Kh=(1-\Delta)^{-1}\bigl(2|W_0|^2h+W_0^2\bar h\bigr).
+\]
+The operator $K$ is compact. Indeed, $W_0$ is bounded and tends to $0$ at infinity by Lemma~\ref{lem:bs}(a). So if $h_j\weak0$ weakly in $H^1$, then $2|W_0|^2h_j+W_0^2\bar h_j\to0$ in $L^2$. Hence $X_0=\ker(1-K)$ has finite dimension, and $1-K$ is an isomorphism of $X_0^\perp$. Let $P$ be the orthogonal projection onto $X_0$. By the implicit function theorem for real-analytic maps there is a real-analytic map $\eta$ from a neighbourhood of $0$ in $X_0$ to $X_0^\perp$ with $\eta(0)=0$ such that near $(0,0)$ the solutions $(\xi,\zeta)\in X_0\times X_0^\perp$ of
+\[
+(1-P)\nabla\cJ(W_0+\xi+\zeta)=0
+\]
+are exactly the pairs $(\xi,\eta(\xi))$. Let $g(\xi)=\cJ(W_0+\xi+\eta(\xi))$. This is a real-analytic function of finitely many real variables, and
+\[
+\nabla g(\xi)=P\nabla\cJ(W_0+\xi+\eta(\xi)),
+\]
+because $\nabla\cJ(W_0+\xi+\eta(\xi))\in X_0$ and the derivative of $\eta$ has its values in $X_0^\perp$. Let now $W=W_0+\xi+\zeta\in\mathcal Z$ be close to $W_0$. Then $\zeta=\eta(\xi)$, $\nabla g(\xi)=0$ and $\cJ(W)=g(\xi)$. By the \L ojasiewicz gradient inequality there are $c>0$ and $r\in(0,1)$ with
+\[
+|\nabla g(\xi)|\ge c\,|g(\xi)-g(0)|^r
+\]
+for all $\xi$ near $0$ \cite[Proposition~6.8]{BM}. So $g(\xi)=g(0)$, that is, $\cJ(W)=\cJ(W_0)$. Hence every $W_0\in\mathcal Z$ has a neighbourhood in which $\cJ$ is constant on $\mathcal Z$.
+
+As a subset of a separable metric space, $\mathcal Z$ is covered by countably many of these neighbourhoods. So $\cJ$ takes only countably many values on $\mathcal Z$.
+\end{proof}
+
+So for $d=2$ the explicit solutions \eqref{eq:uW} and the solutions of Lemma~\ref{lem:multi} concentrate at single points only countably many different masses. We do not know any solution that concentrates at one point a mass that is not a finite sum of masses of bound states, and we do not know whether $\cM_d$ contains an interval for some $d$.
+
+\appendix
+
+\section{Two angular momenta: proof of Theorem~\ref{thm:twomom} and Corollary~\ref{cor:dense}}\label{app:two}
+
+\subsection{Proof of Corollary~\ref{cor:dense} from Theorem~\ref{thm:twomom}}
+Let $k_0=d/\gcd(d,2)$. If $m_1,m_2\in k_0\N$, then $2m_1/d$ and $2m_2/d$ are integers. So $W_{m_1,m_2}\in\Sch$, and $M(W_{m_1,m_2})\in\cM_d$ by Proposition~\ref{prop:explicit}. Let $q>0$, $a\in\R$ and $\eta>0$, and write $c=\bar c_d$, $c'=\bar c_d'$.
+
+\emph{Suppose that $c/q$ is irrational.} Take $a_1=a_2=k_0$. Then $M(W_{m_1,m_2})=ck_0^2j^2+2c'+o(1)$. The number $ck_0^2/q$ is irrational, so by Weyl's theorem the sequence $ck_0^2j^2/q$ is uniformly distributed modulo~1. Hence there are infinitely many $j$ for which the distance of $ck_0^2j^2+2c'$ from $a+q\Z$ is less than $\frac\eta2$. If such a $j$ is large enough, then the distance of $M(W_{m_1,m_2})$ from $a+q\Z$ is less than $\eta$.
+
+\emph{Suppose that $c/q=r/s$ with $r,s\in\N$.} Let $a_1,a_2\in k_0\N$, and consider only $j\in s\N$. Then $cm_1m_2=ca_1a_2j^2\in q\Z$. So modulo $q$ the masses converge to $c'(t+\frac1t)$ with $t=a_1/a_2$. Every positive rational number $t$ occurs, and so the numbers $c'(t+\frac1t)$ are dense in $[2c',\infty)$. Choose first $k_1\in\N$ with $a+k_1q>2c'$, then $t$ with $|c'(t+\frac1t)-a-k_1q|<\frac\eta2$, and then a large $j\in s\N$.\qed
+
+\medskip
+The rest of this appendix is the proof of Theorem~\ref{thm:twomom}. The state $W_{m_1,m_2}$ is concentrated near the torus $\rho_1=\tau_1m_1$, $\rho_2=\tau_2m_2$, $z=0$. There it looks like a ground state in the $d-2$ variables $(\rho_1-\tau_1m_1,\rho_2-\tau_2m_2,z)$ with the frequency $1+\tau_1^{-2}+\tau_2^{-2}$. The proof follows Section~\ref{sec:main}, and we use the same letters for the corresponding objects.
+
+\emph{Conventions.} We fix $d\ge4$ and $a_1,a_2\in\N$. So $p=1+\frac4d\in(1,2]$, and we put $\nu=p-1\in(0,1]$. In this appendix $n=d-2\ge2$. Let $m_i=ja_i$, $\eps=\frac1j$, $\eps_i=\frac1{m_i}=\frac\eps{a_i}$ and $m=(m_1,m_2)$. The letters $C,c>0$ and all $O(\cdot)$ and $o(\cdot)$ may depend on $d,a_1,a_2$, but not on $j$ and not on the parameter $\tau$. Points of $\R^n$ are written as $x=(x_1,x_2,z)$ with $x_1,x_2\in\R$ and $z\in\R^{d-4}$ (no $z$ if $d=4$). A function of $x$ or of $(\rho_1,\rho_2,z)$ is called \emph{symmetric} if it is real and depends on $z$ only through $|z|$; for $d=4$ this only means that it is real.
+
+\subsection{Ground states in \texorpdfstring{$\R^{d-2}$}{R\textasciicircum(d-2)}}\label{app:gs}
+We have $1<p<1+\frac4{n-2}$ if $n\ge3$. So the facts (G1) and (G2) of Section~\ref{subsec:gs} hold for the present $n$, too, with the same references. Let $G_\omega(x)=\omega^{d/4}G_1(\sqrt\omega\,x)$ be the positive radial solution of $-\Delta G+\omega G=G^p$ in $H^1(\R^n)$. A symmetric function in the kernel of $-\Delta+\omega-pG_\omega^{p-1}$ is a linear combination of $\partial_1G_\omega$ and $\partial_2G_\omega$.
+
+As in (G3), $\int|\nabla G_\omega|^2+\omega\int G_\omega^2=\int G_\omega^{p+1}$ and $\frac{n-2}2\int|\nabla G_\omega|^2+\frac n2\omega\int G_\omega^2=\frac n{p+1}\int G_\omega^{p+1}$. With $p+1=\frac{2(d+2)}d$ and $n=d-2$ this gives $\int|\nabla G_\omega|^2=\frac n4\omega\int G_\omega^2$ and $\int G_\omega^{p+1}=\frac{d+2}4\omega\int G_\omega^2$. Moreover $\int G_\omega^2=\omega^{\frac d2-\frac n2}b_1=\omega b_1$ with $b_1=\int G_1^2$. Hence
+\begin{equation}\label{eq:A3}
+\int(\partial_1G_\omega)^2=\frac\omega4\int G_\omega^2,\qquad
+S(\omega):=\int\Bigl[\frac12|\nabla G_\omega|^2+\frac\omega2G_\omega^2-\frac{G_\omega^{p+1}}{p+1}\Bigr]=\frac\omega4\int G_\omega^2=\frac{b_1}4\,\omega^2 .
+\end{equation}
+The function $\bar U$ in Theorem~\ref{thm:twomom} is $G_2$.
+
+\subsection{The functional}\label{app:functional}
+Let $\HH_2=(0,\infty)^2\times\R^{d-4}\ni(\rho_1,\rho_2,z)$ and $d\mu=\frac{\rho_1\rho_2}{m_1m_2}\,d\rho_1d\rho_2dz$. Let $\cH_m$ be the Hilbert space of all symmetric $f\in H^1_{\rm loc}(\HH_2)$ with
+\[
+\norm f_m^2=\int_{\HH_2}\Bigl(|\nabla f|^2+\Bigl(1+\frac{m_1^2}{\rho_1^2}+\frac{m_2^2}{\rho_2^2}\Bigr)f^2\Bigr)d\mu<\infty,
+\]
+with the scalar product $\ang{\cdot,\cdot}_m$. On $\cH_m$ let $J_m(f)=\frac12\norm f_m^2-\frac1{p+1}\int_{\HH_2}|f|^{p+1}d\mu$; this is finite by Lemma~\ref{lem:Asob} below.
+
+\begin{lemma}\label{lem:Acrit}
+Let $f$ be symmetric and $W=e^{i(m_1\theta_1+m_2\theta_2)}f(\rho_1,\rho_2,z)$.
+\begin{enumerate}
+\item[(a)] $f\in\cH_m$ if and only if $W\in H^1(\R^d;\C)$, and in this case $\norm W_{H^1}^2=4\pi^2m_1m_2\norm f_m^2$.
+\item[(b)] If $0\ne f\in\cH_m$ and $DJ_m(f)=0$, then $W$ is a bound state and
+\end{enumerate}
+\begin{equation}\label{eq:AMJ}
+M(W)=8\pi^2m_1m_2\,J_m(f).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+(a) For $\rho_1\rho_2>0$ we have $|\nabla W|^2=|\nabla f|^2+\bigl(\frac{m_1^2}{\rho_1^2}+\frac{m_2^2}{\rho_2^2}\bigr)f^2$, and the volume element is $\rho_1\rho_2\,d\rho_1d\rho_2d\theta_1d\theta_2dz$. This gives the formula for the norms, if the integrals are taken over $\R^d\setminus\{\rho_1\rho_2=0\}$. Let $f\in\cH_m$. We have to show that $W$ has weak derivatives in $L^2$ on the whole of $\R^d$. Let $\eta\in C^\infty(\R)$ with $\eta=0$ near $0$ and $\eta(r)=1$ for $r\ge1$, and let $\eta_\delta=\eta(\rho_1/\delta)\eta(\rho_2/\delta)$. Then $|\nabla\eta_\delta|\le C\bigl(\rho_1^{-1}1_{\{\rho_1<\delta\}}+\rho_2^{-1}1_{\{\rho_2<\delta\}}\bigr)$. For $\vphi\in C_c^\infty(\R^d)$ the integral $\int|W\vphi\nabla\eta_\delta|$ tends to $0$ as $\delta\to0$, because $W/\rho_1$ and $W/\rho_2$ are in $L^2(\R^d)$. So we may pass to the limit in $\int\eta_\delta\vphi\nabla W=-\int W\eta_\delta\nabla\vphi-\int W\vphi\nabla\eta_\delta$. The converse is clear.
+
+(b) The functional $\cJ$ of \eqref{eq:action} satisfies $\cJ(e^{i(m_1\theta_1+m_2\theta_2)}g)=4\pi^2m_1m_2J_m(g)$ for $g\in\cH_m$. We consider the following maps of the real Hilbert space $H^1(\R^d;\C)$:
+\begin{gather*}
+(T_{\alpha,\beta}\Phi)(\rho_1e^{i\theta_1},\rho_2e^{i\theta_2},z)=e^{-i(m_1\alpha+m_2\beta)}\Phi(\rho_1e^{i(\theta_1+\alpha)},\rho_2e^{i(\theta_2+\beta)},z),\\
+(\cC\Phi)(\rho_1e^{i\theta_1},\rho_2e^{i\theta_2},z)=\overline{\Phi(\rho_1e^{-i\theta_1},\rho_2e^{-i\theta_2},z)},\qquad
+\Phi\mapsto\Phi(\rho_1e^{i\theta_1},\rho_2e^{i\theta_2},Oz)
+\end{gather*}
+with $\alpha,\beta\in\R/2\pi\Z$ and $O\in O(d-4)$. We have $\cC^2=1$ and $\cC T_{\alpha,\beta}\cC=T_{-\alpha,-\beta}$, and the maps given by $O(d-4)$ commute with $T_{\alpha,\beta}$ and $\cC$. So we have a strongly continuous representation of a compact group $\mathbb G$ by real-linear isometries that leave $\cJ$ invariant. Invariance under all $T_{\alpha,\beta}$ means $\Phi=e^{i(m_1\theta_1+m_2\theta_2)}g(\rho_1,\rho_2,z)$ with a complex function $g$. Invariance under $O(d-4)$ means that $g$ depends on $z$ only through $|z|$. Invariance under $\cC$ means that $g$ is real. So by (a) the space of the fixed points of $\mathbb G$ is $\{e^{i(m_1\theta_1+m_2\theta_2)}g:g\in\cH_m\}$.
+
+The function $W$ is a fixed point. Hence $D\cJ(W)\Phi=D\cJ(W)(k\Phi)$ for all $\Phi\in H^1(\R^d;\C)$ and $k\in\mathbb G$. We average with respect to the Haar probability measure of $\mathbb G$ and get $D\cJ(W)\Phi=D\cJ(W)\bar\Phi$ with $\bar\Phi=\int_{\mathbb G}k\Phi\,dk$. This $\bar\Phi$ is a fixed point, so $\bar\Phi=e^{i(m_1\theta_1+m_2\theta_2)}g_0$ with $g_0\in\cH_m$, and $D\cJ(W)\bar\Phi=4\pi^2m_1m_2\,DJ_m(f)g_0=0$. So $D\cJ(W)=0$, that is, $W$ is a bound state. By Lemma~\ref{lem:bs}(b), $M(W)=2\cJ(W)=8\pi^2m_1m_2J_m(f)$.
+\end{proof}
+
+\subsection{A Sobolev inequality that is uniform in \texorpdfstring{$m_1,m_2$}{m1, m2}}\label{app:sobolev}
+
+\begin{lemma}\label{lem:Asob}
+There is a constant $C_0=C_0(d)$ such that for all $m_1,m_2\in\N$ and all $f\in\cH_m$
+\begin{equation}\label{eq:A5}
+\int_{\HH_2}|f|^{p+1}d\mu\le C_0\norm f_m^{p+1}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In this proof $C$ depends only on $d$. For $k=(k_1,k_2)\in\{0,1,2,\dots\}^2$ let
+\[
+\Omega_k=(k_1,k_1+1)\times(k_2,k_2+1)\times\R^{d-4},\qquad X_i=k_i/m_i,
+\]
+and let $A_k$ be the part of $\norm f_m^2$ that comes from the integral over $\Omega_k$. We show that
+\begin{equation}\label{eq:Acell}
+\int_{\Omega_k}|f|^{p+1}d\mu\le CA_k^{(p+1)/2}.
+\end{equation}
+The lemma follows by summation, because $\sum_kA_k=\norm f_m^2$ and $\sum_kA_k^{(p+1)/2}\le\bigl(\sum_kA_k\bigr)^{(p+1)/2}$.
+
+Let $\mathbb D$ be the unit disc in $\R^2$. We use the Gagliardo--Nirenberg inequality
+\begin{equation}\label{eq:A6}
+\int_\Omega|g|^{p+1}\le C\Bigl(\int_\Omega|\nabla g|^2+g^2\Bigr)^{\frac Dd}\Bigl(\int_\Omega g^2\Bigr)^{\frac{d+2-D}d}
+\end{equation}
+on the domains $\Omega=(0,1)^2\times\R^{d-4}$, $\mathbb D\times(0,1)\times\R^{d-4}$ and $\mathbb D\times\mathbb D\times\R^{d-4}$, whose dimensions are $D=d-2$, $d-1$ and $d$. The exponents are $\frac{D(p-1)}4$ and $\frac{p+1}2-\frac{D(p-1)}4$, their sum is $\frac{d+2}d=\frac{p+1}2$, and $p+1<\frac{2D}{D-2}$ if $D>2$.
+
+\emph{The case $k_1,k_2\ge1$; $D=d-2$.} On $\Omega_k$ we have $k_i\le\rho_i\le2k_i$. So the density $\frac{\rho_1\rho_2}{m_1m_2}$ lies between $X_1X_2$ and $4X_1X_2$, and
+\[
+1+\frac{m_1^2}{\rho_1^2}+\frac{m_2^2}{\rho_2^2}\ge\frac14w\qquad\text{with}\quad w=1+X_1^{-2}+X_2^{-2}.
+\]
+Hence $\int_{\Omega_k}(|\nabla f|^2+f^2)\,d\rho_1d\rho_2dz\le\frac{A_k}{X_1X_2}$ and $\int_{\Omega_k}f^2\,d\rho_1d\rho_2dz\le\frac{4A_k}{X_1X_2w}$. By \eqref{eq:A6}
+\[
+\int_{\Omega_k}|f|^{p+1}d\mu\le CX_1X_2\Bigl(\frac{A_k}{X_1X_2}\Bigr)^{\frac{d-2}d}\Bigl(\frac{A_k}{X_1X_2w}\Bigr)^{\frac4d}=C\bigl(X_1X_2w^2\bigr)^{-\frac2d}A_k^{\frac{p+1}2}.
+\]
+Here $X_1X_2w^2\ge1$. This is clear if $X_1X_2\ge1$. If $X_1X_2<1$, then $w\ge X_1^{-2}+X_2^{-2}\ge2(X_1X_2)^{-1}$, and so $X_1X_2w^2\ge4(X_1X_2)^{-1}>1$.
+
+\emph{The case $k_1=0$, $k_2\ge1$; $D=d-1$.} Let $\Phi(Y,\rho_2,z)=f(|Y|,\rho_2,z)$ for $Y\in\mathbb D$. This function belongs to $H^1$ by the argument in the proof of Lemma~\ref{lem:Acrit}(a), because $\Phi/|Y|\in L^2$. On $\Omega_k$ the number $\frac{\rho_2}{m_1m_2}$ lies between $\frac{X_2}{m_1}$ and $\frac{2X_2}{m_1}$, and because of $\rho_1<1$
+\[
+1+\frac{m_1^2}{\rho_1^2}+\frac{m_2^2}{\rho_2^2}\ge\frac14w\qquad\text{with}\quad w=1+m_1^2+X_2^{-2}.
+\]
+So $\int(|\nabla\Phi|^2+\Phi^2)\le C\frac{m_1}{X_2}A_k$ and $\int\Phi^2\le C\frac{m_1}{X_2w}A_k$. By \eqref{eq:A6}
+\[
+\int_{\Omega_k}|f|^{p+1}d\mu\le C\frac{X_2}{m_1}\Bigl(\frac{m_1A_k}{X_2}\Bigr)^{\frac{d-1}d}\Bigl(\frac{m_1A_k}{X_2w}\Bigr)^{\frac3d}=C\Bigl(\frac{X_2^2w^3}{m_1^2}\Bigr)^{-\frac1d}A_k^{\frac{p+1}2},
+\]
+and $\frac{X_2^2w^3}{m_1^2}\ge\frac{X_2^2}{m_1^2}\cdot(m_1^2)^2\cdot X_2^{-2}=m_1^2\ge1$. The case $k_2=0$, $k_1\ge1$ is the same.
+
+\emph{The case $k=(0,0)$; $D=d$.} Let $\Phi(Y_1,Y_2,z)=f(|Y_1|,|Y_2|,z)$ on $\mathbb D\times\mathbb D\times\R^{d-4}$; again $\Phi\in H^1$. Then $\int(|\nabla\Phi|^2+\Phi^2)\le Cm_1m_2A_k$. Since $\rho_1,\rho_2<1$, we also have $\int\Phi^2\le C\frac{m_1m_2}{m_1^2+m_2^2}A_k\le CA_k$. So by \eqref{eq:A6}
+\[
+\int_{\Omega_k}|f|^{p+1}d\mu\le\frac C{m_1m_2}\cdot m_1m_2A_k\cdot A_k^{2/d}=CA_k^{(p+1)/2}.\qedhere
+\]
+\end{proof}
+
+By \eqref{eq:A5} and H\"older's inequality $J_m$ is of class $C^2$ on $\cH_m$, with
+\[
+D^2J_m(f)[g,h]=\ang{g,h}_m-p\int_{\HH_2}|f|^{p-1}gh\,d\mu .
+\]
+Since $p\le2$, we have $\bigl||a|^{p-1}-|b|^{p-1}\bigr|\le|a-b|^{p-1}$ for $a,b\in\R$. Hence for all $f_1,f_2,g,h\in\cH_m$
+\begin{equation}\label{eq:A7}
+\bigl|D^2J_m(f_1)[g,h]-D^2J_m(f_2)[g,h]\bigr|\le C\norm{f_1-f_2}_m^\nu\norm g_m\norm h_m .
+\end{equation}
+
+\subsection{Approximate solutions}\label{app:approx}
+Let $I=[\frac9{10},\frac{21}{10}]$ and $\tau=(\tau_1,\tau_2)\in I^2$. All statements are uniform in $\tau\in I^2$; at the end we minimise over $[1,2]^2$. Let $\chi$ be as in Section~\ref{subsec:approx}, so $\chi\in C_c^\infty((\frac12,3))$, $0\le\chi\le1$ and $\chi=1$ on $[\frac34,\frac{11}4]$. Put $\boldsymbol\chi(\rho_1,\rho_2)=\chi(\rho_1/m_1)\chi(\rho_2/m_2)$. For a function $g$ on $\R^n$ let
+\[
+(\cT_\tau g)(\rho_1,\rho_2,z)=\boldsymbol\chi(\rho_1,\rho_2)\,g(\rho_1-\tau_1m_1,\rho_2-\tau_2m_2,z).
+\]
+Moreover let
+\begin{gather*}
+\omega(\tau)=1+\tau_1^{-2}+\tau_2^{-2},\qquad U_\tau=G_{\omega(\tau)},\qquad L_\tau=-\Delta+\omega(\tau)-pU_\tau^{p-1},\\
+Z_\tau=\cT_\tau U_\tau,\qquad\zeta_{i,\tau}=\cT_\tau\partial_iU_\tau,\qquad h_{i,\tau}=-\partial_iU_\tau-2\tau_i^{-2}x_iU_\tau\qquad(i=1,2).
+\end{gather*}
+We use the variables $x=(\rho_1-\tau_1m_1,\rho_2-\tau_2m_2,z)$ and write $t_i=\frac{\rho_i}{m_i}=\tau_i+\eps_ix_i$. Then $d\mu=t_1t_2\,dx$ and $\frac{m_i^2}{\rho_i^2}=t_i^{-2}$. On the support of $\boldsymbol\chi$ we have $\frac12\le t_i\le3$. So for functions $f$ with support in this region $\norm f_m^2$ is equivalent to $\int(|\nabla f|^2+f^2)\,dx$, uniformly in $j$, and
+\begin{equation}\label{eq:AL2}
+\int_{\supp\boldsymbol\chi}g^2\,dx\le C\norm g_m^2\qquad\text{for all }g\in\cH_m .
+\end{equation}
+We call the set of all points with $|x_1|\le\frac{m_1}8$ and $|x_2|\le\frac{m_2}8$ the \emph{inner region}. There $|\eps_ix_i|\le\frac18$ and $\frac34\le t_i\le\frac{11}4$, so that $\boldsymbol\chi=1$. The functions $U_\tau$, their derivatives with respect to $x$ up to order three, and the derivatives of $U_\tau$ and $\partial_iU_\tau$ with respect to $\tau$ decay exponentially, uniformly in $\tau\in I^2$.
+
+\begin{lemma}\label{lem:Aapprox}
+Let $s_0(\tau)=\tau_1\tau_2S(\omega(\tau))$. Let $g\in\cH_m$, and let $\Phi\in C^2(\R^n)$ be a symmetric function with $|\partial^\alpha\Phi(x)|\le Ke^{-c|x|}$ for $|\alpha|\le2$. Then for $\tau\in I^2$
+\begin{gather}
+J_m(Z_\tau)=s_0(\tau)+\frac12\Bigl(\eps_1^2\frac{\tau_2}{\tau_1^3}+\eps_2^2\frac{\tau_1}{\tau_2^3}\Bigr)\int_{\R^n}x_1^2U_\tau^2\,dx+O(\eps^3),\label{eq:A8}\\
+DJ_m(Z_\tau)g=\int\bigl(\eps_1\tau_2h_{1,\tau}+\eps_2\tau_1h_{2,\tau}\bigr)\boldsymbol\chi g\,dx+O(\eps^2)\norm g_m,\label{eq:A9}\\
+D^2J_m(Z_\tau)[\cT_\tau\Phi,g]=\tau_1\tau_2\int(L_\tau\Phi)\,\boldsymbol\chi g\,dx+O(\eps)\norm g_m,\label{eq:A10}
+\end{gather}
+where the constant in the last error term depends also on $K$ and $c$. In particular, since $L_\tau\partial_iU_\tau=0$,
+\begin{equation}\label{eq:A11}
+D^2J_m(Z_\tau)[\zeta_{i,\tau},g]=O(\eps)\norm g_m\qquad(i=1,2).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Because of the exponential decay and \eqref{eq:AL2} the complement of the inner region contributes only $O(e^{-cj})$, or $O(e^{-cj})\norm g_m$, to all the integrals. So we compute in the inner region.
+
+\emph{Proof of \eqref{eq:A8}.} The integrand of $J_m(Z_\tau)$ with respect to $dx$ is
+\[
+t_1t_2\Bigl[\frac12|\nabla U_\tau|^2-\frac{U_\tau^{p+1}}{p+1}\Bigr]+\frac12U_\tau^2\Bigl[t_1t_2+\frac{t_2}{t_1}+\frac{t_1}{t_2}\Bigr].
+\]
+Here $t_1t_2=\tau_1\tau_2+\eps_1x_1\tau_2+\eps_2x_2\tau_1+\eps_1\eps_2x_1x_2$ and
+\[
+\frac{t_2}{t_1}=\frac{\tau_2}{\tau_1}-\eps_1x_1\frac{\tau_2}{\tau_1^2}+\eps_2x_2\frac1{\tau_1}-\eps_1\eps_2\frac{x_1x_2}{\tau_1^2}+\eps_1^2x_1^2\frac{\tau_2}{\tau_1^3}+O\bigl(\eps^3(1+|x|)^3\bigr),
+\]
+and $\frac{t_1}{t_2}$ is obtained by exchanging the indices. All terms that are odd in $x_1$ or odd in $x_2$ integrate to $0$. As $\tau_1\tau_2+\frac{\tau_2}{\tau_1}+\frac{\tau_1}{\tau_2}=\tau_1\tau_2\,\omega(\tau)$, the terms of order $0$ give $\tau_1\tau_2S(\omega(\tau))$. The two remaining terms of order two give the stated expression, because $\int x_2^2U_\tau^2=\int x_1^2U_\tau^2$.
+
+\emph{Proof of \eqref{eq:A9}.} We have $DJ_m(Z_\tau)g=\int t_1t_2\bigl[\nabla Z_\tau\cdot\nabla g+(1+t_1^{-2}+t_2^{-2})Z_\tau g-Z_\tau^pg\bigr]dx$. We integrate by parts, with $\partial_{x_i}t_i=\eps_i$. Because of $-\Delta U_\tau+U_\tau-U_\tau^p=-(\tau_1^{-2}+\tau_2^{-2})U_\tau$ the factor of $g$ becomes
+\begin{align*}
+&t_1t_2\sum_{i=1}^2\bigl(t_i^{-2}-\tau_i^{-2}\bigr)U_\tau-\eps_1t_2\partial_1U_\tau-\eps_2t_1\partial_2U_\tau\\
+&\qquad=\tau_1\tau_2\sum_{i=1}^2\eps_i\Bigl[-\frac{\partial_iU_\tau}{\tau_i}-\frac{2x_iU_\tau}{\tau_i^3}\Bigr]+O\bigl(\eps^2(1+|x|)^4(|\nabla U_\tau|+U_\tau)\bigr),
+\end{align*}
+and the main term is $\eps_1\tau_2h_{1,\tau}+\eps_2\tau_1h_{2,\tau}$. The error term is $O(\eps^2)$ in $L^2(\R^n)$, and \eqref{eq:AL2} applies.
+
+\emph{Proof of \eqref{eq:A10}.} In the same way the factor of $g$ is
+\begin{align*}
+&t_1t_2\bigl(-\Delta\Phi+(1+t_1^{-2}+t_2^{-2})\Phi-pU_\tau^{p-1}\Phi\bigr)-\eps_1t_2\partial_1\Phi-\eps_2t_1\partial_2\Phi\\
+&\qquad=\tau_1\tau_2L_\tau\Phi+O\bigl(\eps(1+|x|)^4(|\Delta\Phi|+|\nabla\Phi|+|\Phi|)\bigr).\qedhere
+\end{align*}
+\end{proof}
+
+\emph{The function $s_0$.} By \eqref{eq:A3} $s_0(\tau)=\frac{b_1}4\tau_1\tau_2(1+\tau_1^{-2}+\tau_2^{-2})^2$. The inequality between the arithmetic and the geometric mean for the four numbers $\frac12,\frac12,\tau_1^{-2},\tau_2^{-2}$ gives
+\[
+\bigl(1+\tau_1^{-2}+\tau_2^{-2}\bigr)^2\ge16\Bigl(\frac1{4\tau_1^2\tau_2^2}\Bigr)^{1/2}=\frac8{\tau_1\tau_2},
+\]
+with equality only for $\tau_1=\tau_2=\sqrt2$. So $\tau_*:=(\sqrt2,\sqrt2)$ is the only minimum point of $s_0$ on $[1,2]^2$, and it is an interior point. There $\omega=2$. We write $U=G_2$ and $b=\int_{\R^n}U^2dx=2b_1$. Then
+\begin{equation}\label{eq:A12}
+s_0(\tau)\ge s_0(\tau_*)=2b_1=b\qquad(\tau\in[1,2]^2).
+\end{equation}
+
+\subsection{Uniform invertibility}\label{app:inv}
+Let $K_\tau=\spn\{\zeta_{1,\tau},\zeta_{2,\tau}\}$, let $\Pi_\tau$ be the orthogonal projection of $\cH_m$ onto $K_\tau^\perp$, and let $\cL_\tau$ be the bounded self-adjoint operator on $\cH_m$ with $\ang{\cL_\tau f,g}_m=D^2J_m(Z_\tau)[f,g]$. The functions $\partial_1U_\tau\,\partial_2U_\tau$ and $\nabla\partial_1U_\tau\cdot\nabla\partial_2U_\tau$ are odd in $x_1$. So
+\begin{equation}\label{eq:A13}
+\ang{\zeta_{i,\tau},\zeta_{l,\tau}}_m=\delta_{il}\,\tau_1\tau_2\int_{\R^n}\bigl(|\nabla\partial_1U_\tau|^2+\omega(\tau)(\partial_1U_\tau)^2\bigr)dx+O(\eps).
+\end{equation}
+Hence for large $j$ the Gram matrix of $\zeta_{1,\tau},\zeta_{2,\tau}$ and its inverse are bounded, uniformly in $j$ and $\tau$.
+
+\begin{lemma}\label{lem:Ainv}
+There are $j_1$ and $\kappa>0$ such that for all $j\ge j_1$ and $\tau\in I^2$ the operator $\cA_\tau=\Pi_\tau\cL_\tau|_{K_\tau^\perp}$ is an isomorphism of $K_\tau^\perp$ with $\norm{\cA_\tau^{-1}}\le1/\kappa$.
+\end{lemma}
+
+\begin{proof}
+The operator $\cA_\tau$ is self-adjoint, so it suffices to prove $\norm{\cA_\tau f}_m\ge\kappa\norm f_m$ for all $f\in K_\tau^\perp$. Suppose that this is false. Then there are a sequence of integers $j\to\infty$ and, for each $j$ in this sequence, $\tau=\tau(j)\in I^2$ and $f_j\in K_\tau^\perp\subset\cH_m$ with $\norm{f_j}_m=1$ and $\norm{\cA_\tau f_j}_m\to0$. We may assume $\tau(j)\to\bar\tau\in I^2$. Every $g\in\cH_m$ can be written as $g=\Pi_\tau g+\beta_1\zeta_{1,\tau}+\beta_2\zeta_{2,\tau}$ with $|\beta_i|\le C\norm g_m$. So by \eqref{eq:A11}
+\begin{equation}\label{eq:A14}
+\bigl|D^2J_m(Z_\tau)[f_j,g]\bigr|\le\bigl|\ang{\cA_\tau f_j,\Pi_\tau g}_m\bigr|+\sum_i|\beta_i|\,\bigl|D^2J_m(Z_\tau)[\zeta_{i,\tau},f_j]\bigr|\le o(1)\norm g_m
+\end{equation}
+uniformly in $g\in\cH_m$.
+
+Let $v_j(x)=f_j(\tau_1m_1+x_1,\tau_2m_2+x_2,z)$ in the inner region. These functions are bounded in $H^1$ of the inner region. We pass to a subsequence such that $v_j\to v$ weakly in $H^1_{\rm loc}(\R^n)$ and strongly in $L^2_{\rm loc}(\R^n)$, where $v\in H^1(\R^n)$ is symmetric. For a symmetric $\vphi\in C_c^\infty(\R^n)$ we take $g(\rho_1,\rho_2,z)=\vphi(\rho_1-\tau_1m_1,\rho_2-\tau_2m_2,z)$ in \eqref{eq:A14}. On the support of $g$ we have $t_i\to\bar\tau_i$ and $Z_\tau\to U_{\bar\tau}$ uniformly. So in the limit
+\[
+\bar\tau_1\bar\tau_2\int_{\R^n}\bigl[\nabla v\cdot\nabla\vphi+\omega(\bar\tau)v\vphi-pU_{\bar\tau}^{p-1}v\vphi\bigr]dx=0.
+\]
+Since $v$ is symmetric, we may replace a general $\vphi\in C_c^\infty(\R^n)$ by its average over the maps $z\mapsto Oz$, $O\in O(d-4)$; so the identity holds for all real $\vphi\in C_c^\infty(\R^n)$. Hence $L_{\bar\tau}v=0$, and by Section~\ref{app:gs} $v=\beta_1\partial_1U_{\bar\tau}+\beta_2\partial_2U_{\bar\tau}$ with new constants $\beta_1,\beta_2\in\R$. The functions $\zeta_{i,\tau}$ are exponentially localised, uniformly in $j$. So we may pass to the limit in $0=\ang{f_j,\zeta_{i,\tau}}_m$ and get
+\[
+0=\beta_i\,\bar\tau_1\bar\tau_2\int_{\R^n}\bigl(|\nabla\partial_1U_{\bar\tau}|^2+\omega(\bar\tau)(\partial_1U_{\bar\tau})^2\bigr)dx\qquad(i=1,2).
+\]
+Hence $\beta_1=\beta_2=0$ and $v=0$.
+
+Now we take $g=f_j$ in \eqref{eq:A14}. By \eqref{eq:AL2} and since $Z_\tau^{p-1}=O(e^{-cj})$ outside of the inner region,
+\[
+1=\norm{f_j}_m^2=p\int_{\HH_2}Z_\tau^{p-1}f_j^2\,d\mu+o(1)\le C\int U_\tau^{p-1}v_j^2\,dx+o(1),
+\]
+where the last integral is taken over the inner region. The functions $U_\tau^{p-1}$ are small outside a large ball, uniformly in $\tau$, the $v_j$ are bounded in $L^2$, and $v_j\to0$ in $L^2_{\rm loc}$. So the right-hand side tends to $0$. This is a contradiction.
+\end{proof}
+
+\subsection{Reduction to two parameters, and a critical point}\label{app:reduction}
+Let $\nabla J_m$ denote the gradient with respect to $\ang{\cdot,\cdot}_m$.
+
+\begin{lemma}\label{lem:Areduction}
+There are $r_0>0$, $C_2$ and $j_1$ such that for all $j\ge j_1$ and $\tau\in I^2$ there is exactly one $\vphi_\tau\in K_\tau^\perp$ with $\norm{\vphi_\tau}_m\le r_0$ and
+\begin{equation}\label{eq:A15}
+\nabla J_m(Z_\tau+\vphi_\tau)=\lambda_{1,\tau}\zeta_{1,\tau}+\lambda_{2,\tau}\zeta_{2,\tau}\qquad\text{for some }\lambda_{1,\tau},\lambda_{2,\tau}\in\R .
+\end{equation}
+Moreover $\norm{\vphi_\tau}_m\le C_2\eps$, and $\tau\mapsto(\vphi_\tau,\lambda_{1,\tau},\lambda_{2,\tau})\in\cH_m\times\R^2$ is of class $C^1$ in the interior of $I^2$.
+\end{lemma}
+
+\begin{proof}
+We write $\nabla J_m(Z_\tau+\vphi)=\nabla J_m(Z_\tau)+\cL_\tau\vphi+\cN_\tau(\vphi)$. Then $\cN_\tau(0)=0$, and by \eqref{eq:A7}
+\begin{equation}\label{eq:AN}
+\norm{\cN_\tau(\vphi)-\cN_\tau(\psi)}_m\le C\bigl(\norm\vphi_m+\norm\psi_m\bigr)^\nu\norm{\vphi-\psi}_m .
+\end{equation}
+By \eqref{eq:A9} and \eqref{eq:AL2}, $\norm{\nabla J_m(Z_\tau)}_m\le C\eps$. For $\vphi\in K_\tau^\perp$ the equation \eqref{eq:A15} is equivalent to the fixed point equation
+\[
+\vphi=-\cA_\tau^{-1}\Pi_\tau\bigl(\nabla J_m(Z_\tau)+\cN_\tau(\vphi)\bigr).
+\]
+If $r_0$ is small, and then $j$ is large, the right-hand side is a contraction with constant $\frac12$ of the ball $\{\vphi\in K_\tau^\perp:\norm\vphi_m\le r_0\}$ into itself. Its fixed point satisfies $\norm{\vphi_\tau}_m\le2\kappa^{-1}\norm{\nabla J_m(Z_\tau)}_m\le C_2\eps$.
+
+For fixed $j$ the maps $\tau\mapsto Z_\tau$ and $\tau\mapsto\zeta_{i,\tau}$ are of class $C^1$ from $I^2$ to $\cH_m$, because $Z_\tau=\boldsymbol\chi\,G_{\omega(\tau)}(\rho_1-\tau_1m_1,\rho_2-\tau_2m_2,z)$ and similarly for $\zeta_{i,\tau}$. So
+\[
+\cF(\tau,\vphi,\lambda)=\Bigl(\nabla J_m(Z_\tau+\vphi)-\sum_i\lambda_i\zeta_{i,\tau},\ \bigl(\ang{\vphi,\zeta_{i,\tau}}_m\bigr)_{i=1,2}\Bigr)
+\]
+is a $C^1$ map into $\cH_m\times\R^2$. Its derivative with respect to $(\vphi,\lambda)$ at $(\tau,\vphi_\tau,\lambda_\tau)$ is
+\[
+(\psi,\ell)\mapsto\Bigl(D^2J_m(Z_\tau+\vphi_\tau)\psi-\sum_i\ell_i\zeta_{i,\tau},\ \bigl(\ang{\psi,\zeta_{i,\tau}}_m\bigr)_{i=1,2}\Bigr),
+\]
+where $D^2J_m$ is read as an operator on $\cH_m$. If we replace $D^2J_m(Z_\tau+\vphi_\tau)$ by $\cL_\tau$, then this map is invertible, and its inverse is bounded uniformly in $j$ and $\tau$. Indeed, the last two components of the right-hand side determine the component of $\psi$ in $K_\tau$, then Lemma~\ref{lem:Ainv} gives the component of $\psi$ in $K_\tau^\perp$, and finally one gets $\ell$. The difference of the two maps is $O(\norm{\vphi_\tau}_m^\nu)=O(\eps^\nu)$ by \eqref{eq:A7}. So the derivative is invertible for large $j$. The implicit function theorem gives a $C^1$ branch of zeros of $\cF$ through $(\tau_0,\vphi_{\tau_0},\lambda_{\tau_0})$ for every $\tau_0$ in the interior of $I^2$. As $\norm{\vphi_{\tau_0}}_m\le C_2\eps<r_0$, the uniqueness in the ball of radius $r_0$ shows that this branch is $(\vphi_\tau,\lambda_\tau)$.
+\end{proof}
+
+For $\tau\in I^2$ let $s(\tau)=J_m(Z_\tau+\vphi_\tau)$. By Taylor's formula and \eqref{eq:A7}
+\[
+s(\tau)=J_m(Z_\tau)+DJ_m(Z_\tau)\vphi_\tau+\frac12\ang{\cL_\tau\vphi_\tau,\vphi_\tau}_m+O(\eps^{2+\nu}).
+\]
+The scalar product of \eqref{eq:A15} with $\vphi_\tau\in K_\tau^\perp$ gives $\ang{\cL_\tau\vphi_\tau,\vphi_\tau}_m=-DJ_m(Z_\tau)\vphi_\tau+O(\eps^{2+\nu})$. Hence, by \eqref{eq:A8} and \eqref{eq:A9}, uniformly in $\tau\in I^2$
+\begin{equation}\label{eq:A16}
+s(\tau)=J_m(Z_\tau)+\frac12DJ_m(Z_\tau)\vphi_\tau+O(\eps^{2+\nu})=s_0(\tau)+O(\eps^2).
+\end{equation}
+
+\begin{lemma}\label{lem:Acritpt}
+Let $\tau_m$ be a minimum point of $s$ on $[1,2]^2$. Then $\tau_m\to\tau_*$ as $j\to\infty$, and for all large $j$ the function $R=Z_{\tau_m}+\vphi_{\tau_m}$ satisfies $DJ_m(R)=0$ and $R\ne0$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:Areduction} $s$ is of class $C^1$ in the interior of $I^2$, which contains $[1,2]^2$; so $\tau_m$ exists. By \eqref{eq:A16} $s\to s_0$ uniformly on $[1,2]^2$, and $\tau_*$ is the only minimum point of $s_0$ there. So $\tau_m\to\tau_*$, and for large $j$ the point $\tau_m$ lies in the interior of $[1,2]^2$, so that $\partial_{\tau_1}s(\tau_m)=\partial_{\tau_2}s(\tau_m)=0$. For $l=1,2$ we have
+\[
+\partial_{\tau_l}Z_\tau=-m_l\zeta_{l,\tau}+\cT_\tau(\partial_{\tau_l}U_\tau),\qquad
+\partial_{\tau_l}\zeta_{i,\tau}=-m_l\cT_\tau(\partial_l\partial_iU_\tau)+\cT_\tau(\partial_{\tau_l}\partial_iU_\tau),
+\]
+and $\ang{\zeta_{i,\tau},\partial_{\tau_l}\vphi_\tau}_m=-\ang{\partial_{\tau_l}\zeta_{i,\tau},\vphi_\tau}_m$ by differentiation of $\ang{\zeta_{i,\tau},\vphi_\tau}_m=0$. Hence by \eqref{eq:A15} and $\norm{\vphi_\tau}_m=O(\eps)$
+\begin{align*}
+\partial_{\tau_l}s(\tau)&=\sum_i\lambda_{i,\tau}\bigl(\ang{\zeta_{i,\tau},\partial_{\tau_l}Z_\tau}_m-\ang{\partial_{\tau_l}\zeta_{i,\tau},\vphi_\tau}_m\bigr)\\
+&=-m_l\sum_i\lambda_{i,\tau}\bigl(\ang{\zeta_{i,\tau},\zeta_{l,\tau}}_m+O(\eps)\bigr),
+\end{align*}
+because the terms without the factor $m_l$ are bounded, that is, $m_l\,O(\eps)$. By \eqref{eq:A13} the matrix with the entries $\ang{\zeta_{i,\tau},\zeta_{l,\tau}}_m+O(\eps)$ is invertible for large $j$. So $\lambda_{1,\tau_m}=\lambda_{2,\tau_m}=0$, and $DJ_m(R)=0$ by \eqref{eq:A15}. Moreover $R\ne0$, since $\norm{Z_\tau}_m\ge c$ and $\norm{\vphi_\tau}_m\le C_2\eps$.
+\end{proof}
+
+\subsection{The action up to order \texorpdfstring{$\eps^2$}{epsilon\textasciicircum2}}\label{app:second}
+Let $L=L_{\tau_*}=-\Delta+2-pU^{p-1}$ and $h_i=h_{i,\tau_*}=-\partial_iU-x_iU$ for $i=1,2$.
+
+\begin{lemma}\label{lem:APsi}
+The functions $\Psi_i=\frac{x_i}8\bigl(dU+x\cdot\nabla U\bigr)$ satisfy $L\Psi_i=h_i$ for $i=1,2$.
+\end{lemma}
+
+\begin{proof}
+We write $\omega$ for $2$. We have $LU=-(p-1)U^p$. As $\Delta(x\cdot\nabla U)=x\cdot\nabla\Delta U+2\Delta U$ and $x\cdot\nabla(-\Delta U+\omega U-U^p)=0$, we have $L(x\cdot\nabla U)=-2\Delta U=2U^p-2\omega U$. Let $V=\frac18(dU+x\cdot\nabla U)$. Since $d(p-1)=4$,
+\[
+LV=\frac18\bigl(-4U^p+2U^p-2\omega U\bigr)=-\frac14\bigl(U^p+\omega U\bigr).
+\]
+The function $U$ is radial. With $r=|x|$ we have $\partial_i(x\cdot\nabla U)=\frac{x_i}r(rU')'=\frac{x_i}r(U'+rU'')$ and $rU''=r(\omega U-U^p)-(n-1)U'$. So $\partial_i(x\cdot\nabla U)=(2-n)\partial_iU+x_i(\omega U-U^p)$, and because of $n=d-2$
+\[
+\partial_iV=\frac18\bigl[(d+2-n)\partial_iU+x_i(\omega U-U^p)\bigr]=\frac12\partial_iU+\frac{x_i}8(\omega U-U^p).
+\]
+Hence
+\[
+L(x_iV)=x_iLV-2\partial_iV=-\frac14x_i(U^p+\omega U)-\partial_iU-\frac14x_i(\omega U-U^p)=-\partial_iU-\frac\omega2x_iU.
+\]
+For $\omega=2$ this is $h_i$.
+\end{proof}
+
+\begin{lemma}\label{lem:Asecond}
+Let $\tau=\tau_m$ or $\tau=\tau_*$. Then
+\begin{equation}\label{eq:A17}
+s(\tau)=s_0(\tau)+(\eps_1^2+\eps_2^2)\,\bar\sigma_d+o(\eps^2),\qquad\bar\sigma_d=\frac14\int_{\R^n}x_1^2U^2dx-\frac12\int_{\R^n}h_1\Psi_1\,dx .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In both cases $\tau\to\tau_*$ as $j\to\infty$. So $h_{i,\tau}\to h_i$ and $L_\tau\Psi_i\to L\Psi_i=h_i$ in $L^2(\R^n)$. The functions $\Psi_1,\Psi_2$ are symmetric, and they decay exponentially with their derivatives up to order two. Put
+\[
+\vphi^*=-\frac1{\tau_1\tau_2}\,\cT_\tau\bigl(\eps_1\tau_2\Psi_1+\eps_2\tau_1\Psi_2\bigr),\qquad\text{so that}\quad\norm{\vphi^*}_m=O(\eps).
+\]
+By \eqref{eq:A10} and \eqref{eq:A9}, $\norm{\cL_\tau\vphi^*+\nabla J_m(Z_\tau)}_m=o(\eps)$. Write $\vphi^*=\Pi_\tau\vphi^*+\beta_1\zeta_{1,\tau}+\beta_2\zeta_{2,\tau}$; then $\beta_i=O(\eps)$. By \eqref{eq:A11}, $\norm{\cL_\tau(\beta_i\zeta_{i,\tau})}_m=O(\eps^2)$. So $\cA_\tau\Pi_\tau\vphi^*=-\Pi_\tau\nabla J_m(Z_\tau)+o(\eps)$. By \eqref{eq:A15} and \eqref{eq:AN}, $\cA_\tau\vphi_\tau=-\Pi_\tau\nabla J_m(Z_\tau)+O(\eps^{1+\nu})$. With Lemma~\ref{lem:Ainv} we get
+\[
+\vphi_\tau=\vphi^*-\beta_1\zeta_{1,\tau}-\beta_2\zeta_{2,\tau}+o(\eps)\qquad\text{in }\cH_m .
+\]
+Next, $DJ_m(Z_\tau)\zeta_{i,\tau}=o(\eps)$ by \eqref{eq:A9}, because $\int h_l\,\partial_iU\,dx=\int(L\Psi_l)\,\partial_iU\,dx=\int\Psi_l\,L\partial_iU\,dx=0$ for $i,l\in\{1,2\}$. As $\norm{\nabla J_m(Z_\tau)}_m=O(\eps)$, it follows with \eqref{eq:A9} that
+\begin{align*}
+DJ_m(Z_\tau)\vphi_\tau&=DJ_m(Z_\tau)\vphi^*+o(\eps^2)\\
+&=-\frac1{\tau_1\tau_2}\int_{\R^n}\bigl(\eps_1\tau_2h_1+\eps_2\tau_1h_2\bigr)\bigl(\eps_1\tau_2\Psi_1+\eps_2\tau_1\Psi_2\bigr)dx+o(\eps^2).
+\end{align*}
+Here $\int h_1\Psi_2=\int h_2\Psi_1=0$ by parity and $\int h_1\Psi_1=\int h_2\Psi_2$ by symmetry, and $\tau_1^2,\tau_2^2,\tau_1\tau_2\to2$. So
+\[
+DJ_m(Z_\tau)\vphi_\tau=-(\eps_1^2+\eps_2^2)\int_{\R^n}h_1\Psi_1\,dx+o(\eps^2).
+\]
+In \eqref{eq:A8} we have $\tau_2\tau_1^{-3}\to\frac12$ and $\tau_1\tau_2^{-3}\to\frac12$. We insert all this into \eqref{eq:A16}.
+\end{proof}
+
+\emph{The mass.} Let $R$ be as in Lemma~\ref{lem:Acritpt} and $W_{m_1,m_2}=e^{i(m_1\theta_1+m_2\theta_2)}R$. By the minimality of $\tau_m$, \eqref{eq:A17} with $\tau=\tau_*$ and \eqref{eq:A12} we have $s(\tau_m)\le s(\tau_*)=b+(\eps_1^2+\eps_2^2)\bar\sigma_d+o(\eps^2)$. On the other hand, by \eqref{eq:A17} with $\tau=\tau_m$ and \eqref{eq:A12}, $s(\tau_m)=s_0(\tau_m)+(\eps_1^2+\eps_2^2)\bar\sigma_d+o(\eps^2)\ge b+(\eps_1^2+\eps_2^2)\bar\sigma_d+o(\eps^2)$. So
+\[
+J_m(R)=s(\tau_m)=b+\Bigl(\frac1{m_1^2}+\frac1{m_2^2}\Bigr)\bar\sigma_d+o(j^{-2}),
+\]
+and by \eqref{eq:AMJ}
+\[
+M(W_{m_1,m_2})=8\pi^2b\,m_1m_2+8\pi^2\bar\sigma_d\Bigl(\frac{m_2}{m_1}+\frac{m_1}{m_2}\Bigr)+o(1).
+\]
+This is the formula of Theorem~\ref{thm:twomom} with $\bar c_d=8\pi^2b$ and $\bar c_d'=8\pi^2\bar\sigma_d$.
+
+\subsection{The number \texorpdfstring{$\bar\sigma_d$}{sigma} is positive}\label{app:sign}
+Let
+\[
+a=\int_{\R^n}x_1^2U^2dx,\qquad e=\int_{\R^n}x_1^2|\nabla U|^2dx=\frac1n\int_{\R^n}|x|^2|\nabla U|^2dx .
+\]
+The four terms of $\int h_1\Psi_1=\frac18\int(-\partial_1U-x_1U)\,x_1(dU+x\cdot\nabla U)$ are
+\begin{align*}
+-\frac d8\int x_1U\partial_1U&=\frac d{16}b,&\qquad-\frac18\int x_1\,\partial_1U\,(x\cdot\nabla U)&=-\frac e8,\\
+-\frac d8\int x_1^2U^2&=-\frac d8a,&\qquad-\frac18\int x_1^2U\,x\cdot\nabla U&=\frac{n+2}{16}a=\frac d{16}a;
+\end{align*}
+in the second one we used that $\partial_1U\,(x\cdot\nabla U)=x_1|\nabla U|^2$ for the radial function $U$. So $\int h_1\Psi_1=\frac d{16}b-\frac e8-\frac d{16}a$ and
+\begin{equation}\label{eq:A18}
+\bar\sigma_d=\frac{(d+8)\,a-d\,b+2e}{32},\qquad\bar c_d'=\frac{\pi^2}4\bigl((d+8)\,a-d\,b+2e\bigr).
+\end{equation}
+By \eqref{eq:A3} with $\omega=2$ we have $\int(\partial_1U)^2=\frac b2$. So $b=-2\int x_1U\partial_1U\le2a^{1/2}(\frac b2)^{1/2}$, and hence $a\ge\frac b2$. Moreover $nb=-2\int U\,x\cdot\nabla U\le2b^{1/2}(ne)^{1/2}$, and hence $e\ge\frac n4b=\frac{d-2}4b$. Therefore
+\[
+\bar\sigma_d\ge\frac b{32}\Bigl(\frac{d+8}2-d+\frac{d-2}2\Bigr)=\frac{3b}{32},\qquad\bar c_d'\ge\frac3{32}\bar c_d>0.
+\]
+
+\subsection{Positivity of \texorpdfstring{$R$}{R}}\label{app:positivity}
+Let $R^-=\max(-R,0)\in\cH_m$. As $Z_\tau\ge0$, we have $0\le R^-\le|\vphi_{\tau_m}|$. The identity $DJ_m(R)R^-=0$ gives $\norm{R^-}_m^2=\int(R^-)^{p+1}d\mu$. By \eqref{eq:A5} the right-hand side is at most $C_0\norm{R^-}_m^{p+1}$. So $R^-=0$ or $\norm{R^-}_m\ge C_0^{-1/(p-1)}$. But the right-hand side is also at most $\int|\vphi_{\tau_m}|^{p+1}d\mu\le C_0(C_2\eps)^{p+1}\to0$. So $R^-=0$ for all large $j$. Hence $R\ge0$ and $R\ne0$. By Lemma~\ref{lem:bs}(a) $R$ is of class $C^2$ in $\HH_2$, and by \eqref{eq:bs}
+\[
+-\Delta R-\frac1{\rho_1}\partial_{\rho_1}R-\frac1{\rho_2}\partial_{\rho_2}R+\Bigl(1+\frac{m_1^2}{\rho_1^2}+\frac{m_2^2}{\rho_2^2}\Bigr)R=R^p\ge0\qquad\text{in }\HH_2,
+\]
+where $\Delta$ is the Laplacian in the variables $(\rho_1,\rho_2,z)$. So $R>0$ in $\HH_2$ by the strong maximum principle.
+
+\subsection{Smoothness if \texorpdfstring{$2m_1/d$ and $2m_2/d$}{2m1/d and 2m2/d} are integers}\label{app:schwartz}
+In this subsection $m_1,m_2$ are fixed, the constants may depend on them, and $\ell_i=2m_i/d$ are integers. We write $W=W_{m_1,m_2}$. By Lemma~\ref{lem:bs}(a), $R(\rho_1,\rho_2,z)\le Ce^{-c(\rho_1+\rho_2+|z|)}$. For $Y_i\in\R^{2m_i+2}\setminus\{0\}$ let
+\[
+v(Y_1,Y_2,z)=|Y_1|^{-m_1}|Y_2|^{-m_2}R(|Y_1|,|Y_2|,z).
+\]
+
+\emph{The equation for $v$.} With $R=\rho_1^{m_1}\rho_2^{m_2}v$ we have
+\[
+R_{\rho_i\rho_i}+\frac1{\rho_i}R_{\rho_i}-\frac{m_i^2}{\rho_i^2}R=\rho_1^{m_1}\rho_2^{m_2}\Bigl(v_{\rho_i\rho_i}+\frac{2m_i+1}{\rho_i}v_{\rho_i}\Bigr)
+\]
+and $R^p=\rho_1^{m_1}\rho_2^{m_2}\,\rho_1^{2\ell_1}\rho_2^{2\ell_2}\,v^p$, because $m_i(p-1)=\frac{4m_i}d=2\ell_i$. So for $Y_1\ne0$ and $Y_2\ne0$
+\begin{equation}\label{eq:A19}
+-\Delta v+v=|Y_1|^{2\ell_1}|Y_2|^{2\ell_2}v^p=R(|Y_1|,|Y_2|,z)^{p-1}\,v,
+\end{equation}
+where $\Delta$ is now the Laplacian of $\R^N=\R^{2m_1+2}\times\R^{2m_2+2}\times\R^{d-4}$, and $|Y_1|^{2\ell_1}|Y_2|^{2\ell_2}$ is a polynomial. The potential $R^{p-1}$ is bounded. We have $v^2\rho_1^{2m_1+1}\rho_2^{2m_2+1}=R^2\rho_1\rho_2$ and
+\[
+|\nabla v|^2\rho_1^{2m_1+1}\rho_2^{2m_2+1}\le3\Bigl(|\nabla R|^2+\frac{m_1^2}{\rho_1^2}R^2+\frac{m_2^2}{\rho_2^2}R^2\Bigr)\rho_1\rho_2 .
+\]
+So $v$ and $\nabla v$ are square integrable on $\{Y_1\ne0,Y_2\ne0\}$. The sets $\{Y_i=0\}$ have codimension $2m_i+2\ge4$, and so the cut-offs $\eta(|Y_i|/\delta)$ with $\eta$ as in the proof of Lemma~\ref{lem:Acrit} satisfy $\norm{\nabla[\eta(|Y_i|/\delta)]}_{L^2(B)}\to0$ as $\delta\to0$ for every ball $B$. As in Section~\ref{subsec:smooth}, and with the same estimate for $v\in L^2$ as in the proof for one angular momentum, it follows that $v\in H^1(\R^N)$ and that \eqref{eq:A19} holds weakly in $\R^N$.
+
+\emph{Smoothness.} As the potential is bounded, $v$ is locally bounded, $v\in W^{2,r}_{\rm loc}$ for all $r<\infty$, and so $v\in C^{1,\alpha}_{\rm loc}$ for all $\alpha<1$. Since $v\ge0$ and $v\ne0$, Harnack's inequality gives $v>0$ everywhere. Then $v^p$ is as smooth as $v$, and by Schauder estimates and induction $v\in C^\infty(\R^N)$. The function $v$ depends on $Y_i$ only through $|Y_i|$. So
+\begin{equation}\label{eq:A20}
+W=(\rho_1e^{i\theta_1})^{m_1}(\rho_2e^{i\theta_2})^{m_2}\,v\bigl((\rho_1e^{i\theta_1},0),(\rho_2e^{i\theta_2},0),z\bigr),
+\end{equation}
+where $\rho_ie^{i\theta_i}$ is read as a point of $\R^2$ and $(\rho_ie^{i\theta_i},0)\in\R^2\times\R^{2m_i}$. Hence $W\in C^\infty(\R^d)$.
+
+\emph{Decay.} Let $\xi_0=(Y_{1,0},Y_{2,0},z_0)\in\R^N$. Let $\xi'=(Y_1',Y_2',z_0)$ be the point that we get from $\xi_0$ if we replace each $Y_{i,0}$ with $|Y_{i,0}|<2$ by a vector of length $2$. As $|\xi_0-\xi'|\le8$, Harnack's inequality for \eqref{eq:A19} gives $C^{-1}v(\xi')\le v(\xi_0)\le Cv(\xi')$, and $C^{-1}\le\wt v\le C$ in the ball $B_1(\xi_0)$ for $\wt v=v/v(\xi_0)$; here $C$ does not depend on $\xi_0$. In this ball
+\[
+-\Delta\wt v+\wt v=a_0\,\wt v^p,\qquad a_0(Y_1,Y_2)=|Y_1|^{2\ell_1}|Y_2|^{2\ell_2}v(\xi_0)^{p-1}.
+\]
+In $B_1(\xi_0)$ every derivative of $|Y_i|^{2\ell_i}$ is bounded by $C|Y_i'|^{2\ell_i}$; to see this, consider the cases $|Y_{i,0}|\ge2$ and $|Y_{i,0}|<2$. So every derivative of $a_0$ is bounded in $B_1(\xi_0)$ by
+\[
+C|Y_1'|^{2\ell_1}|Y_2'|^{2\ell_2}v(\xi')^{p-1}=C\,R(|Y_1'|,|Y_2'|,z_0)^{p-1}\le C,
+\]
+uniformly in $\xi_0$. Interior elliptic estimates give $|\partial^\alpha\wt v(\xi_0)|\le C_\alpha$, that is, $|\partial^\alpha v|\le C_\alpha v$ in $\R^N$. Finally
+\[
+v(\xi_0)\le Cv(\xi')\le C\,R(|Y_1'|,|Y_2'|,z_0)\le Ce^{-c|\xi_0|},
+\]
+because $|Y_i'|\ge2$ and $|Y_i'|\ge|Y_{i,0}|$. So all derivatives of $v$ and, by \eqref{eq:A20}, all derivatives of $W$ decay exponentially, and $W\in\Sch(\R^d)$. This completes the proof of Theorem~\ref{thm:twomom}.\qed
+
+\begin{remark}\label{rem:REMA9}
+For one angular momentum the concentration near a circle is known in many cases, see Section~\ref{subsec:known}. Bound states with several angular momenta are known as well. Feng and Stanislavova \cite[Theorem~1.2]{FS} construct such states with $\lfloor d/2\rfloor$ angular momenta by minimisation for the subcritical powers $1<p<1+\frac4d$; the critical power in \eqref{eq:bs} is not covered by their theorem. Earlier such states were considered by P.-L.~Lions. According to \cite[p.~31]{CGNT} he ``proves the existence of energy minimizing solutions in each such class''. We have not seen his paper (see also the remark in Section~\ref{subsec:known}), and we do not claim that the existence of states of this form is new. Concentration near a product of two spheres, for instance near a torus in $\R^4$, is also known for a different problem: Santra and Wei \cite[Theorems~1.1 and~1.2]{SW} prove it with a finite-dimensional reduction for positive solutions of $-\eps^2\Delta u+u=u^p$ in an annulus. We found neither the formula of Theorem~\ref{thm:twomom} nor Corollary~\ref{cor:dense} in the literature. For $d=2,3$ we have no result like Corollary~\ref{cor:dense}. The corollary is a statement modulo $q$; it does not say that $\cM_d$ is dense in an interval.
+\end{remark}
+\section{Solutions with a residual for \texorpdfstring{$d=2$}{d=2}: proof of Theorem~\ref{thm:residual}}\label{app:residual}
+
+In this appendix $d=2$, so \eqref{eq:nls} is the cubic equation $i\partial_tu+\Delta u+|u|^2u=0$ in $\R^2$. The explicit solutions \eqref{eq:uW} leave no mass outside the blow-up point. We show that for every bound state $W$ the mass $M(W)$ is also concentrated by solutions with a non-trivial regular part, like the solutions of Bourgain and Wang \cite{BW} for $W=Q$.
+
+For $\beta>1$ let $\cG^\beta$ be the set of all $f\in C_c^\infty(\R^2\setminus\{0\};\C)$ for which there is a constant $C$ with $|\partial^\alpha f(x)|\le C^{|\alpha|+1}(\alpha!)^\beta$ for all $\alpha$ and $x$. So the functions in $\cG^\beta$ vanish near $0$. The set $\cG^\beta$ is a vector space, and it grows with $\beta$.
+
+\emph{The space $\cG^\beta$ has infinite dimension.} This is well known. Let $h(r)=\exp(-r^{-1/(\beta-1)})$ for $r>0$ and $h(r)=0$ for $r\le0$. For $r>0$ the function $h$ is holomorphic in a disc with centre $r$ and radius $c_\beta r$, and it is bounded there by $\exp(-c_\beta r^{-1/(\beta-1)})$, if $c_\beta>0$ is small. So Cauchy's estimate gives
+\[
+|h^{(k)}(r)|\le k!\,(c_\beta r)^{-k}\exp(-c_\beta r^{-1/(\beta-1)})\le C^{k+1}k!\,k^{(\beta-1)k}\le C^{k+1}(k!)^\beta .
+\]
+By Leibniz' rule the functions $\chi_\epsilon(x_1-p_1)\chi_\epsilon(x_2-p_2)$ with $\chi_\epsilon(r)=h(\epsilon+r)h(\epsilon-r)$ and $|p|>2\epsilon>0$ belong to $\cG^\beta$. Infinitely many of them have disjoint supports.
+
+\begin{proposition}\label{prop:residual}
+Let $d=2$, and let $W$ be a bound state. There is a number $\beta_W>1$ with the following property. For every $\beta\in(1,\beta_W)$ and $z^*\in\cG^\beta$ there are $s_0>0$ and a solution $u\in C([-\frac1{s_0},0);\Sigma)$ of \eqref{eq:nls} with
+\begin{equation}\label{eq:Bmain}
+u(t)-u_W(t)\to z^*\quad\text{in }H^1(\R^2)\qquad(t\uparrow0),
+\end{equation}
+where $u_W$ is the explicit solution \eqref{eq:uW}. In particular $\norm{\nabla u(t)}\to\infty$ and $|u(t)|^2dx\weak M(W)\delta_0+|z^*|^2dx$.
+\end{proposition}
+
+Theorem~\ref{thm:residual} follows with $\cG_W=\bigcup_{1<\beta<\beta_W}\cG^\beta$. For a general bound state we have no information about the eigenvalues of the linearised operator on the imaginary axis (embedded eigenvalues, multiplicities, signature). We use only that the linearised flow grows at most polynomially on the centre space. This growth is compensated by the strong flatness of the regular part $z(t)$ near $x=0$ as $t\to0$.
+
+\emph{Conventions.} $W$, $\beta$ and $z^*$ are fixed. The constants $C,c>0$ may change from line to line; they do not depend on $t$, $s$ and on the numbers of derivatives $j,J$. As in Section~\ref{sec:prelim}, $s=1/|t|$ and $y=x/|t|=sx$. Function spaces consist of complex functions, but they are regarded as real vector spaces when real-linear operators act on them. For multi-indices we write $\alpha$.
+
+\subsection{The regular part}\label{app:regular}
+Let $z^*=0$ for $|x|<2r_0$, where $0<r_0\le1$. For $a\ge0$ let $A_a$ be the Banach space of all $f$ with
+\[
+|f|_a=(2\pi)^{-2}\int_{\R^2}e^{a|\xi|^{1/\beta}}|\hat f(\xi)|\,d\xi<\infty,\qquad\hat f(\xi)=\int_{\R^2}f(x)e^{-ix\cdot\xi}\,dx .
+\]
+Since $|\xi+\eta|^{1/\beta}\le|\xi|^{1/\beta}+|\eta|^{1/\beta}$, we have $|fg|_a\le|f|_a|g|_a$. Moreover $|\bar f|_a=|f|_a$ and $\norm f_{L^\infty}\le|f|_a$, and $e^{it\Delta}$ is a strongly continuous group of isometries of $A_a$. From the definition of $\cG^\beta$ we get $|\xi|^k|\hat z^*(\xi)|\le C^{k+1}(k!)^\beta$ for all $k$. Hence $|\hat z^*(\xi)|\le Ce^{-2a|\xi|^{1/\beta}}$ for some $a>0$, and so $z^*\in A_a$. We fix this $a$. By the contraction principle there are $\delta_0\in(0,1]$ and a solution $z\in C([-\delta_0,0];A_a)$ of the integral equation of \eqref{eq:nls} with $z(0)=z^*$ and $|z(t)|_a\le\Lambda_1:=2|z^*|_a$.
+
+\emph{We have $z\in C([-\delta_0,0];\Sch)$.} For $k\ge2$ let $X^k=H^k(\R^2)\cap L^2(|x|^{2k}dx)$. The space $X^k$ is an algebra, $e^{it\Delta}$ is a $C^0$ group on $X^k$, because $e^{-it\Delta}x_le^{it\Delta}=x_l-2it\partial_l$, and $\norm{|f|^2f}_{X^k}\le C_k\norm f_{L^\infty}^2\norm f_{X^k}$. So the integral equation has a local solution in $X^k$ with the data $z^*$, and by Gronwall's lemma it exists as long as its $L^\infty$ norm stays bounded. The spaces $X^k$ and $A_a$ are contained in the algebra $A_0$ of functions with integrable Fourier transform, in which the solution of the integral equation is unique. So the solution in $X^k$ is $z$. Its $L^\infty$ norm is at most $\Lambda_1$, and hence it exists on $[-\delta_0,0]$. This holds for all $k$. In particular, for all $k$ and $\alpha$
+\begin{equation}\label{eq:B1}
+\sup_{-\delta_0\le t\le0}\ \sup_{x}\,|x|^k|\partial_x^\alpha z(t,x)|<\infty .
+\end{equation}
+
+\begin{lemma}\label{lem:flat}
+Let $\gamma=\frac1{2\beta-1}\in(0,1)$. There are $c_1>0$ and $C$ with
+\begin{equation}\label{eq:B2}
+|\partial_x^\alpha z(t,x)|\le C\exp(-2c_1|t|^{-\gamma})\qquad(|x|\le r_0,\ -\delta_0\le t<0,\ |\alpha|\le3).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Step 0: time derivatives.} Let $0<b'<a'\le a$. With $r=|\xi|^{1/\beta}$ we have $|\xi|^2=r^{2\beta}$. So $\Delta:A_{a'}\to A_{a'-b'}$ is bounded with
+\begin{equation}\label{eq:Blap}
+|\Delta f|_{a'-b'}\le\sup_{r>0}r^{2\beta}e^{-b'r}\,|f|_{a'}=\Bigl(\frac{2\beta}{eb'}\Bigr)^{2\beta}|f|_{a'} .
+\end{equation}
+Hence the integral equation gives $z\in C^1([-\delta_0,0];A_{a'})$ for every $a'<a$, and $\partial_tz=i\Delta z+iz^2\bar z$. If $z\in C^j([-\delta_0,0];A_{a'})$ for all $a'<a$, then the right-hand side of this equation has the same property, and so $z\in C^{j+1}([-\delta_0,0];A_{a'})$ for all $a'<a$. Thus all time derivatives of $z$ exist in all $A_{a'}$ with $a'<a$.
+
+\emph{Step 1: Gevrey bounds in time.} We claim that there is a constant $\Lambda_0$ such that for all $j\ge0$, $0<b<a$ and $t\in[-\delta_0,0]$
+\begin{equation}\label{eq:B3}
+|\partial_t^jz(t)|_{a-b}\le B_j\,b^{-2\beta j},\qquad B_j=\Lambda_1\Lambda_0^j(j!)^{2\beta}(j+1)^{-2}.
+\end{equation}
+For $j=0$ this is true, also with $b=0$ (we read $0^0=1$). Let \eqref{eq:B3} hold for $0,\dots,j$. We have $\partial_t^{j+1}z=i\Delta\partial_t^jz+i\partial_t^j(z^2\bar z)$. In the first term we use \eqref{eq:Blap} with $a'=a-\frac{jb}{j+1}$ and $b'=\frac b{j+1}$, and $\bigl(\frac{j+1}j\bigr)^{2\beta j}\le e^{2\beta}$ for $j\ge1$:
+\begin{align*}
+|\Delta\partial_t^jz|_{a-b}&\le\Bigl(\frac{2\beta(j+1)}{eb}\Bigr)^{2\beta}B_j\Bigl(\frac{jb}{j+1}\Bigr)^{-2\beta j}\le(2\beta)^{2\beta}(j+1)^{2\beta}B_j\,b^{-2\beta(j+1)}\\
+&\le\frac{4(2\beta)^{2\beta}}{\Lambda_0}\,B_{j+1}\,b^{-2\beta(j+1)} .
+\end{align*}
+For the second term we use Leibniz' rule, $j_1!j_2!j_3!\le j!$ and $\sum_{j_1+j_2+j_3=j}\prod_i(j_i+1)^{-2}\le C_3(j+1)^{-2}$:
+\begin{align*}
+|\partial_t^j(z^2\bar z)|_{a-b}&\le\sum_{j_1+j_2+j_3=j}\frac{j!}{j_1!j_2!j_3!}\,B_{j_1}B_{j_2}B_{j_3}\,b^{-2\beta j}\\
+&\le C_3\Lambda_1^3\Lambda_0^j(j!)^{2\beta}(j+1)^{-2}\,b^{-2\beta j}\le\frac{4C_3\Lambda_1^2a^{2\beta}}{\Lambda_0}\,B_{j+1}\,b^{-2\beta(j+1)} .
+\end{align*}
+So \eqref{eq:B3} holds for $j+1$ if $\Lambda_0=4(2\beta)^{2\beta}+4C_3\Lambda_1^2a^{2\beta}$.
+
+\emph{Step 2: Taylor's formula.} For $|\alpha|\le3$ we have $\norm{\partial_x^\alpha f}_{L^\infty}\le C|f|_{a/2}$. So \eqref{eq:B3} with $b=\frac a2$ gives $\sup_{t,x}|\partial_t^j\partial_x^\alpha z|\le C^{j+1}(j!)^{2\beta}$. By \eqref{eq:nls}, $\partial_t^jz(0,x)$ is a polynomial without constant term in the derivatives of $z^*$ and $\overline{z^*}$ at the point $x$. So $\partial_t^j\partial_x^\alpha z(0,x)=0$ for $|x|<2r_0$. Taylor's formula in $t$ gives for $|x|\le r_0$ and every $J\ge1$
+\[
+|\partial_x^\alpha z(t,x)|\le\frac{|t|^J}{J!}\,C^{J+1}(J!)^{2\beta}\le C_4\bigl(C_4|t|J^{2\beta-1}\bigr)^J .
+\]
+Let $J$ be the integer part of $(2C_4|t|)^{-\gamma}$, if this number is at least $1$. Then $C_4|t|J^{2\beta-1}\le\frac12$, and the right-hand side is at most $C_42^{-J}\le2C_4\exp\bigl(-(\log2)(2C_4|t|)^{-\gamma}\bigr)$. For the other $t$ the number $|t|$ is bounded below, and \eqref{eq:B2} is trivial.
+\end{proof}
+
+\subsection{The equation in the variables \texorpdfstring{$(s,y)$}{(s,y)}}\label{app:equation}
+Let $u$ and $v$ be related by \eqref{eq:pc}, that is, $u(t,x)=s\,v(s,sx)\,e^{-is|x|^2/4}$ with $s=1/|t|$. By \eqref{eq:pc2} $u$ solves \eqref{eq:nls} for $t<0$ if and only if $i\partial_sv+\Delta v+|v|^2v=0$ for $s>0$. The solution $u_W$ corresponds to $e^{is}W$. Let $e^{is}q$ correspond to the regular part $z$, that is,
+\begin{equation}\label{eq:Bq}
+q(s,y)=e^{-is}\,s^{-1}\,z\Bigl(-\frac1s,\frac ys\Bigr)e^{i|y|^2/(4s)},\qquad s\ge\frac1{\delta_0} .
+\end{equation}
+Then $q\in C([1/\delta_0,\infty);\Sch)$. For a function $g$ on $\R^2$ we have
+\[
+\partial_{y_l}\bigl[g(\tfrac ys)e^{i|y|^2/(4s)}\bigr]=\bigl[\bigl(\tfrac1s\partial_{x_l}+\tfrac i2x_l\bigr)g\bigr](\tfrac ys)\,e^{i|y|^2/(4s)} .
+\]
+So \eqref{eq:B1} and \eqref{eq:B2} give for $|\alpha|\le3$
+\begin{equation}\label{eq:B5}
+\norm{\partial_y^\alpha q(s)}_{L^\infty}\le\frac Cs,\qquad|\partial_y^\alpha q(s,y)|\le C\exp(-2c_1s^\gamma)\quad\text{for }|y|\le r_0s .
+\end{equation}
+We look for a solution $v=e^{is}(W+w+q)$. Let $g(f)=|f|^2f$ and
+\[
+\cL_Ww=-\Delta w+w-2|W|^2w-W^2\bar w ,\qquad\mathsf A=-i\cL_W .
+\]
+These operators are real-linear. The equations for $v$, $W$ and $q$ give
+\begin{equation}\label{eq:B6}
+\partial_sw=\mathsf Aw+iF(s,w),\qquad F(s,w)=g(W+q+w)-g(W)-g(q)-2|W|^2w-W^2\bar w .
+\end{equation}
+
+\emph{Estimate of $F$.} Let $\mathcal Y=\{f\in H^3(\R^2;\C):|y|f\in L^2\}$ with the norm $\norm f_{\mathcal Y}=\norm f_{H^3}+\norm{|y|f}$. As $d=2$ and the nonlinearity is a polynomial in $W,\overline W$, Lemma~\ref{lem:bs}(a) and elliptic regularity give $W\in C^\infty$ and $|\partial^\alpha W(y)|\le C_\alpha e^{-c_2|y|}$. The part of $F$ that does not contain $w$ is
+\[
+F(s,0)=2|W|^2q+W^2\bar q+2W|q|^2+\overline Wq^2 .
+\]
+Every term contains a factor $W$ or $\overline W$ and a factor $q$ or $\bar q$. We use \eqref{eq:B5} for $|y|\le r_0s$ and the decay of $W$ for $|y|\ge r_0s$. Since $\gamma<1$, the norm of $F(s,0)$ in $\mathcal Y$ is at most $Ce^{-2c_3s^\gamma}$ for some $c_3>0$. The terms of $F$ that are linear in $(w,\bar w)$ have the coefficients $2W\bar q+2\overline Wq+2|q|^2$ and $2Wq+q^2$. By the same argument their norms in $W^{3,\infty}$ are at most $Cs^{-2}$. The spaces $H^3(\R^2)$ and $\mathcal Y$ are algebras, and $\norm{fg}_{\mathcal Y}\le C\norm f_{W^{3,\infty}}\norm g_{\mathcal Y}$. So for $s\ge1/\delta_0$ and $\norm w_{\mathcal Y},\norm{w'}_{\mathcal Y}\le1$
+\begin{equation}\label{eq:B7}
+\norm{F(s,0)}_{\mathcal Y}\le Ce^{-2c_3s^\gamma},\qquad\norm{F(s,w)-F(s,w')}_{\mathcal Y}\le C\bigl(s^{-2}+\norm w_{\mathcal Y}+\norm{w'}_{\mathcal Y}\bigr)\norm{w-w'}_{\mathcal Y}.
+\end{equation}
+If $w\in C(I;\mathcal Y)$ on an interval $I\subset[1/\delta_0,\infty)$, then $F(\cdot,w(\cdot))\in C(I;\mathcal Y)$, because $q\in C(I;\Sch)$.
+
+\subsection{The linearised flow}\label{app:flow}
+Let $X=H^1(\R^2;\C)$, a real Hilbert space with the scalar product $(f,g)_X=\re\int(\nabla f\cdot\nabla\bar g+f\bar g)$, and let
+\[
+B(f,g)=\re\int_{\R^2}\bigl(\nabla f\cdot\nabla\bar g+f\bar g-2|W|^2f\bar g-W^2\bar f\bar g\bigr)\,dy\qquad(f,g\in X).
+\]
+This is a bounded symmetric bilinear form, and $B(f,g)=\re\int(\cL_Wf)\bar g$ for $f\in H^2$. We have
+\[
+\mathsf A=-i(1-\Delta)+\mathsf V,\qquad\mathsf Vw=i(2|W|^2w+W^2\bar w).
+\]
+The operator $-i(1-\Delta)$ generates a unitary group on $X$ and a $C^0$ group on $\mathcal Y$, because $y_le^{i\sigma\Delta}f=e^{i\sigma\Delta}(y_lf-2i\sigma\partial_lf)$. The operator $\mathsf V$ is bounded on $X$ and on $\mathcal Y$. So $\mathsf A$ with the domain $H^3(\R^2;\C)$ generates a $C^0$ group $e^{\sigma\mathsf A}$ on $X$, and the restriction of this group to $\mathcal Y$ is a $C^0$ group on $\mathcal Y$. The graph norm of $\mathsf A$ in $X$ is equivalent to the norm of $H^3$.
+
+\begin{proposition}[Exponential trichotomy]\label{prop:tri}
+There are a decomposition $X=E^{\rm s}\oplus E^{\rm c}\oplus E^{\rm u}$ into closed subspaces that are invariant under $e^{\sigma\mathsf A}$, with $\dim E^{\rm s}=\dim E^{\rm u}<\infty$ and $E^{\rm s}\oplus E^{\rm u}\subset H^3$, and numbers $\lambda>0$, $k_0\in\N$ and $C$ such that in the norm of $X$
+\begin{align*}
+\norm{e^{\sigma\mathsf A}f}&\le Ce^{-\lambda\sigma}\norm f&&(f\in E^{\rm s},\ \sigma\ge0),\\
+\norm{e^{\sigma\mathsf A}f}&\le Ce^{\lambda\sigma}\norm f&&(f\in E^{\rm u},\ \sigma\le0),\\
+\norm{e^{\sigma\mathsf A}f}&\le C(1+|\sigma|)^{k_0}\norm f&&(f\in E^{\rm c},\ \sigma\in\R),
+\end{align*}
+and the same estimates hold for $f\in H^3$ in the norm of $H^3$.
+\end{proposition}
+
+This is a special case of a theorem of Lin and Zeng \cite[Theorem~2.2]{LZ}. So that the paper does not depend on this general theorem, we give a direct proof for the operator at hand.
+
+\begin{proof}
+The statement about $H^3$ follows from the statement about $X$, because the subspaces are invariant, $\mathsf A$ commutes with $e^{\sigma\mathsf A}$, and the graph norm is equivalent to the $H^3$ norm. So $\norm\cdot$ denotes the norm of $X$ in this proof.
+
+\emph{(1) The form $B$.} By the Riesz representation $B(f,g)=((1-K)f,g)_X$ with $Kf=(1-\Delta)^{-1}(2|W|^2f+W^2\bar f)$. As $W$ is bounded and tends to $0$ at infinity, $K$ is a compact self-adjoint operator in $X$; see the proof of Proposition~\ref{prop:countable}. So the spectral decomposition of $1-K$ gives $X=X_-\oplus X_0\oplus X_+$, where $n_-:=\dim X_-$ and $\dim X_0$ are finite,
+\[
+X_0=\{f\in X:B(f,X)=0\}=\ker\cL_W ,
+\]
+$B$ is uniformly positive on $X_+$, and $B$ is negative on $X_-\setminus\{0\}$. Consequently,
+\begin{equation}\label{eq:B8}
+\text{a subspace }Z\subset X\text{ with }B(f,f)\le0\text{ on }Z\text{ and }Z\cap X_0=\{0\}\text{ has }\dim Z\le n_-,
+\end{equation}
+because the projection onto $X_-$ along $X_0\oplus X_+$ is injective on $Z$. For $f,g\in H^3$ we have
+\[
+B(\mathsf Af,g)=\re\int(\cL_Wg)\,\overline{(-i\cL_Wf)}=\re\,i\int(\cL_Wg)\,\overline{\cL_Wf},
+\]
+and this is antisymmetric in $(f,g)$. So
+\begin{equation}\label{eq:B9}
+B(\mathsf Af,g)=-B(f,\mathsf Ag)\quad(f,g\in H^3),\qquad B(e^{\sigma\mathsf A}f,e^{\sigma\mathsf A}g)=B(f,g)\quad(f,g\in X,\ \sigma\in\R).
+\end{equation}
+By elliptic regularity $X_0\subset H^3$, and $e^{\sigma\mathsf A}f=f$ for $f\in X_0$.
+
+\emph{(2) The spectrum outside $i\R$.} We complexify. The map $w\mapsto(w,\bar w)$ identifies the complexification $X_\C$ of $X$ with $H^1\times H^1$. Then $\mathsf A=\mathsf D+\mathsf V$ with $\mathsf D=\operatorname{diag}(-i(1-\Delta),i(1-\Delta))$, and $\mathsf V$ is the multiplication by a matrix whose entries are smooth and decay exponentially together with their derivatives. The operator $\mathsf D$ is skew-adjoint. So $\norm{(\mathsf D-\mu)^{-1}}\le|\re\mu|^{-1}$ for $\mu\notin i\R$, and $\mathsf V(\mathsf D-\mu)^{-1}$ is compact. Moreover
+\[
+\mathsf A-\mu=\bigl(1+\mathsf V(\mathsf D-\mu)^{-1}\bigr)(\mathsf D-\mu)
+\]
+is invertible if $|\re\mu|>\norm{\mathsf V}$. So by the analytic Fredholm theorem, applied in each of the two half-planes, the spectrum of $\mathsf A$ in $\C\setminus i\R$ consists of isolated eigenvalues of finite algebraic multiplicity. Let $E_\mu\subset H^3\times H^3$ be the generalised eigenspace of such an eigenvalue $\mu$. We extend $B$ to a sesquilinear form on $X_\C$ that is linear in the first argument. If $f\in E_\mu$ and $g\in E_{\mu'}$, then by \eqref{eq:B9}
+\[
+B(f,g)=B(e^{\sigma\mathsf A}f,e^{\sigma\mathsf A}g)=e^{(\mu+\bar\mu')\sigma}\cdot(\text{a polynomial in }\sigma)\qquad\text{for all }\sigma\in\R .
+\]
+Hence
+\begin{equation}\label{eq:B10}
+B(E_\mu,E_{\mu'})=0\qquad\text{if }\mu+\bar\mu'\ne0 .
+\end{equation}
+So $B=0$ on the span of all $E_\mu$ with $\re\mu>0$. This span has trivial intersection with $(X_0)_\C$, on which $\mathsf A=0$. By the complex version of \eqref{eq:B8} its dimension is at most $n_-$. The same holds for $\re\mu<0$. Hence there are only finitely many eigenvalues outside $i\R$. The set of these eigenvalues is invariant under complex conjugation, because $\mathsf A$ is real. So $\bigoplus_{\re\mu>0}E_\mu$ and $\bigoplus_{\re\mu<0}E_\mu$ are the complexifications of real subspaces $E^{\rm u}$ and $E^{\rm s}$ of $X$, and $E^{\rm s},E^{\rm u}\subset H^3$.
+
+\emph{(3) The space $E^{\rm c}$.} Let $P_{\rm h}$ be the Riesz projection of $\mathsf A$ that belongs to all eigenvalues outside $i\R$. It is real, and its range is $(E^{\rm s}\oplus E^{\rm u})_\C$. Let $E^{\rm c}=\{f\in X:P_{\rm h}f=0\}$. This space is closed and invariant, $X=E^{\rm s}\oplus E^{\rm c}\oplus E^{\rm u}$, and $X_0\subset E^{\rm c}$. If $\mu$ and $-\bar\mu$ are in the resolvent set, then $B((\mu-\mathsf A)^{-1}f,g)=B(f,(\bar\mu+\mathsf A)^{-1}g)$ by \eqref{eq:B9}. We integrate this over a contour that encloses all eigenvalues outside $i\R$ and no other point of the spectrum, and that is symmetric with respect to the reflection $\mu\mapsto-\bar\mu$. Such a contour exists: take small circles around the finitely many eigenvalues outside $i\R$ and around their mirror images. We get $B(P_{\rm h}f,g)=B(f,P_{\rm h}g)$. Therefore
+\begin{equation}\label{eq:Bhc}
+B(E^{\rm s}\oplus E^{\rm u},E^{\rm c})=0 .
+\end{equation}
+If $f\in E^{\rm s}\oplus E^{\rm u}$ and $B(f,E^{\rm s}\oplus E^{\rm u})=0$, then $B(f,X)=0$, and so $f\in X_0\cap(E^{\rm s}\oplus E^{\rm u})=\{0\}$. So $B$ is non-degenerate on $E^{\rm s}\oplus E^{\rm u}$. As $B=0$ on $E^{\rm s}$ and on $E^{\rm u}$ by \eqref{eq:B10}, we have $\dim E^{\rm s}=\dim E^{\rm u}$. On these finite-dimensional spaces the first two estimates of the proposition hold for every positive $\lambda<\min|\re\mu|$, where the minimum is taken over the eigenvalues outside $i\R$ (for every $\lambda>0$ if there are none).
+
+\emph{(4) Growth on $E^{\rm c}$: an invariant subspace.} Let $X_{\rm c}$ be the orthogonal complement of $X_0$ in $E^{\rm c}$, let $\pi:E^{\rm c}\to X_{\rm c}$ be the orthogonal projection, and let $\mathsf U(\sigma)=\pi e^{\sigma\mathsf A}|_{X_{\rm c}}$. Since $e^{\sigma\mathsf A}=1$ on $X_0$ and $B(X_0,\cdot)=0$, $\mathsf U$ is a $C^0$ group on $X_{\rm c}$, and it leaves $B$ invariant. On $X_{\rm c}$ the form $B$ is given by the identity minus a compact operator. It is non-degenerate: if $f\in X_{\rm c}$ and $B(f,X_{\rm c})=0$, then $B(f,E^{\rm c})=0$, and $B(f,X)=0$ by \eqref{eq:Bhc}, so that $f\in X_0\cap X_{\rm c}=\{0\}$. So $X_{\rm c}=X_{\rm c}^-\oplus X_{\rm c}^+$ with $n_{\rm c}:=\dim X_{\rm c}^-\le n_-$ and
+\[
+B(f,f)=|f_+|^2-|f_-|^2\qquad(f=f_-+f_+,\ f_\pm\in X_{\rm c}^\pm),
+\]
+where $|\cdot|$ is an equivalent norm. We call a subspace of $X_{\rm c}$ non-positive if $B(f,f)\le0$ on it. The projection to $X_{\rm c}^-$ along $X_{\rm c}^+$ is injective on a non-positive subspace; so its dimension is at most $n_{\rm c}$.
+
+\emph{Claim} (Pontryagin). \emph{There is a non-positive subspace $\mathsf M\subset X_{\rm c}$ with $\dim\mathsf M=n_{\rm c}$ and $\mathsf U(\sigma)\mathsf M=\mathsf M$ for all $\sigma\in\R$.} The non-positive subspaces of dimension $n_{\rm c}$ are the graphs $G_{\mathsf k}=\{f+\mathsf kf:f\in X_{\rm c}^-\}$, where $\mathsf k$ belongs to the closed unit ball $\mathfrak B$ of the space of all linear maps $X_{\rm c}^-\to X_{\rm c}^+$, with the operator norm with respect to $|\cdot|$. With the weak operator topology $\mathfrak B$ is a compact convex subset of a locally convex space. As $\mathsf U(\sigma)$ is invertible and preserves $B$, we have $\mathsf U(\sigma)G_{\mathsf k}=G_{\Phi_\sigma(\mathsf k)}$ with
+\[
+\Phi_\sigma(\mathsf k)=P_+\mathsf U(\sigma)(1+\mathsf k)\,\bigl[P_-\mathsf U(\sigma)(1+\mathsf k)\bigr]^{-1}\in\mathfrak B ,
+\]
+where $P_\pm$ are the projections to $X_{\rm c}^\pm$. The map $\Phi_\sigma$ is continuous: if $\mathsf k_\alpha\to\mathsf k$ in the weak operator topology, then the operators $P_-\mathsf U(\sigma)(1+\mathsf k_\alpha)$ in the finite-dimensional space $X_{\rm c}^-$ converge in norm, and so their inverses converge, too. By the fixed point theorem of Schauder and Tychonoff the sets $\mathfrak F_l=\{\mathsf k\in\mathfrak B:\Phi_{2^{-l}}(\mathsf k)=\mathsf k\}$, $l\in\N$, are not empty. They are closed, and $\mathfrak F_{l+1}\subset\mathfrak F_l$, since $\Phi_{2^{-l}}=\Phi_{2^{-l-1}}\circ\Phi_{2^{-l-1}}$. So there is a $\mathsf k\in\bigcap_l\mathfrak F_l$. The space $\mathsf M=G_{\mathsf k}$ is invariant under $\mathsf U(i2^{-l})$ for all $i\in\Z$ and $l\in\N$, and hence under all $\mathsf U(\sigma)$ by strong continuity.
+
+\emph{(5) Growth on $E^{\rm c}$: triangular form.} In this step $\perp$ denotes orthogonality with respect to $B$ in $X_{\rm c}$. Let $\mathsf M_0=\mathsf M\cap\mathsf M^\perp$ and $n_0=\dim\mathsf M_0\le n_{\rm c}$. The space $\mathsf M^\perp$ is closed and invariant. We have $B\ge0$ on $\mathsf M^\perp$: if $f\in\mathsf M^\perp$ and $B(f,f)<0$, then $f\notin\mathsf M$, and $\mathsf M+\R f$ would be a non-positive subspace of dimension $n_{\rm c}+1$. Moreover $\mathsf M+\mathsf M^\perp=\mathsf M_0^\perp$, since the first space is contained in the second one and both have codimension $n_0$; here we use that $B$ is non-degenerate, so that $\mathsf M^\perp$ has codimension $n_{\rm c}$. We choose closed complements,
+\[
+\mathsf M=\mathsf M_0\oplus Z_1,\qquad\mathsf M^\perp=\mathsf M_0\oplus Z_2,\qquad X_{\rm c}=\mathsf M_0\oplus Z\oplus Z_3\quad\text{with }Z=Z_1\oplus Z_2 .
+\]
+So $\mathsf M_0^\perp=\mathsf M_0\oplus Z$ and $\dim Z_3=n_0$. By the Cauchy--Schwarz inequality for semidefinite forms and $\mathsf M^{\perp\perp}=\mathsf M$ we have $B<0$ on $Z_1\setminus\{0\}$ and $B>0$ on $Z_2\setminus\{0\}$. On $Z_2$ the form $B$ is even uniformly positive, because it is given there by the identity minus a compact operator. The spaces $\mathsf M_0\subset\mathsf M_0^\perp\subset X_{\rm c}$ are invariant. So with respect to $X_{\rm c}=\mathsf M_0\oplus Z\oplus Z_3$
+\[
+\mathsf U(\sigma)=\begin{pmatrix}\mathsf a&\mathsf b&\mathsf c\\0&\mathsf d&\mathsf e\\0&0&\mathsf f\end{pmatrix}(\sigma),
+\]
+where $\mathsf a,\mathsf d,\mathsf f$ are $C^0$ groups. Here $\mathsf d(\sigma)$ is the action of $\mathsf U(\sigma)$ on $\mathsf M_0^\perp/\mathsf M_0\cong Z_1\oplus Z_2$. It leaves both summands, which are the images of $\mathsf M$ and $\mathsf M^\perp$, and the form $B$ invariant, and $B$ is definite on each of them. So $\sup_\sigma\norm{\mathsf d(\sigma)}<\infty$. The form $B$ gives a non-degenerate pairing of $\mathsf M_0$ with $X_{\rm c}/\mathsf M_0^\perp\cong Z_3$. So $\mathsf f(\sigma)$ is the inverse of the transpose of $\mathsf a(\sigma)$.
+
+We have $\mathsf a(\sigma)=e^{\sigma\mathsf a'}$ with an $n_0\times n_0$ matrix $\mathsf a'$. \emph{All eigenvalues of $\mathsf a'$ are in $i\R$.} Let $\mathsf U(\sigma)f=e^{\mu\sigma}f$ with $0\ne f\in(\mathsf M_0)_\C$ and $\mu\ne0$. Then $e^{\sigma\mathsf A}f=e^{\mu\sigma}f+g(\sigma)$ with $g(\sigma)\in(X_0)_\C$, and the group law gives $g(\sigma+\sigma')=e^{\mu\sigma'}g(\sigma)+g(\sigma')$. We exchange $\sigma$ and $\sigma'$ and get $g(\sigma)=(e^{\mu\sigma}-1)g_0$ with some $g_0\in(X_0)_\C$. So $e^{\sigma\mathsf A}(f+g_0)=e^{\mu\sigma}(f+g_0)$ with $0\ne f+g_0\in(E^{\rm c})_\C$, and $\mu\in i\R$ by the definition of $E^{\rm c}$.
+
+Hence $\norm{\mathsf a(\sigma)}+\norm{\mathsf f(\sigma)}\le C(1+|\sigma|)^{n_0-1}$ if $n_0\ge1$. For $l\in\N$ we get from $\mathsf U(l+1)=\mathsf U(1)\mathsf U(l)$ by induction
+\begin{align*}
+\mathsf e(l)&=\sum_{i<l}\mathsf d(1)^{l-1-i}\mathsf e(1)\mathsf f(1)^i=O(l^{n_0}),\qquad
+\mathsf b(l)=\sum_{i<l}\mathsf a(1)^{l-1-i}\mathsf b(1)\mathsf d(1)^i=O(l^{n_0}),\\
+\mathsf c(l)&=\sum_{i<l}\mathsf a(1)^{l-1-i}\bigl(\mathsf b(1)\mathsf e(i)+\mathsf c(1)\mathsf f(i)\bigr)=O(l^{2n_0}),
+\end{align*}
+and in the same way for $\mathsf U(-1)$. So $\norm{\mathsf U(\sigma)}\le C(1+|\sigma|)^{2n_0}$ for $\sigma\in\R$, also if $n_0=0$. Finally, for $f\in X_{\rm c}$ and $l\in\N$ we have
+\[
+e^{l\mathsf A}f=\mathsf U(l)f+\sum_{i<l}(1-\pi)e^{\mathsf A}\mathsf U(i)f ,
+\]
+because $e^{\mathsf A}=1$ on $X_0$, and similarly for negative times. So the third estimate of the proposition holds with $k_0=2n_0+1\le2n_-+1$.
+\end{proof}
+
+Let $P^{\rm s}$ be the projection of $X$ onto $E^{\rm s}$ along $E^{\rm c}\oplus E^{\rm u}$, and let $P=1-P^{\rm s}$.
+
+\begin{lemma}\label{lem:weight}
+For $f\in\mathcal Y$ we have
+\begin{equation}\label{eq:B11}
+\norm{e^{\sigma\mathsf A}P^{\rm s}f}_{\mathcal Y}\le Ce^{-\lambda\sigma}\norm f_{\mathcal Y}\quad(\sigma\ge0),\qquad
+\norm{e^{\sigma\mathsf A}Pf}_{\mathcal Y}\le C(1+|\sigma|)^{k_0+1}\norm f_{\mathcal Y}\quad(\sigma\le0).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{The elements of $E^{\rm s}$ decay exponentially.} The space $(E^{\rm s})_\C$ is spanned by finitely many chains $\phi_1,\dots,\phi_k\in H^3\times H^3$ with $(\mathsf A-\mu)\phi_l=\phi_{l-1}$, $\phi_0=0$ and $\re\mu<0$, where $\mu$ and $k$ depend on the chain. So $\phi_l=(\mathsf D-\mu)^{-1}(\phi_{l-1}-\mathsf V\phi_l)$. The components of $\mathsf D-\mu$ are $\mp i(-\Delta+\kappa_\pm^2)$ with $\kappa_\pm^2=1\mp i\mu$. As $\im\kappa_\pm^2=\mp\re\mu\ne0$, we can take $\re\kappa_\pm>0$, and $(-\Delta+\kappa_\pm^2)^{-1}$ is the convolution with $\frac1{2\pi}K_0(\kappa_\pm|y|)$. This kernel is integrable against $e^{c|y|}$ for small $c>0$. By induction on $l$ we get $e^{c|y|}\phi_l\in L^2$ for some $c>0$.
+
+So $E^{\rm s}\subset\mathcal Y$, the map $P^{\rm s}:X\to\mathcal Y$ is bounded, and all norms on the finite-dimensional space $E^{\rm s}$ are equivalent. This gives the first estimate.
+
+For the second estimate let $g=Pf=f-P^{\rm s}f\in\mathcal Y$ and $\sigma_1\le0$, and put $\mathsf w(\sigma)=e^{\sigma\mathsf A}g$ and $\mathsf q=\sup_{\sigma_1\le\sigma\le0}\norm{\mathsf w(\sigma)}_{H^3}$. By Proposition~\ref{prop:tri}, $\mathsf q\le C(1+|\sigma_1|)^{k_0}\norm f_{\mathcal Y}$. We have $\mathsf w\in C(\R;H^3)\cap C^1(\R;H^1)$. For $R\ge1$ the function $\phi_R(y)=|y|(1+|y|^2/R^2)^{-1/2}$ is bounded, $|\nabla\phi_R|\le1$ and $\phi_R\le|y|$. From
+\[
+\partial_\sigma\mathsf w=i\bigl(\Delta\mathsf w-\mathsf w+2|W|^2\mathsf w+W^2\bar{\mathsf w}\bigr)
+\]
+we get for $\sigma_1\le\sigma\le0$, with the $L^2$ norm $\norm\cdot$ and with $C$ independent of $R$,
+\begin{align*}
+\Bigl|\frac d{d\sigma}\int\phi_R^2|\mathsf w|^2\Bigr|&=\Bigl|2\re\,i\int\phi_R^2\,\bar{\mathsf w}\bigl(\Delta\mathsf w+W^2\bar{\mathsf w}\bigr)\Bigr|\\
+&\le4\norm{\phi_R\mathsf w}\,\norm{\nabla\mathsf w}+C\norm{\mathsf w}^2\le C\mathsf q\bigl(\norm{\phi_R\mathsf w}+\mathsf q\bigr).
+\end{align*}
+So the derivative of $(\norm{\phi_R\mathsf w}^2+\mathsf q^2)^{1/2}$ is bounded by $C\mathsf q$, and hence $\norm{\phi_R\mathsf w(\sigma_1)}\le\norm{|y|g}+C(1+|\sigma_1|)\mathsf q$. The limit $R\to\infty$ gives the claim.
+\end{proof}
+
+\subsection{The fixed point}\label{app:fixed}
+Let $\beta_W=1+\frac1{2(k_0+2)}$ with $k_0$ from Proposition~\ref{prop:tri}, and let $1<\beta<\beta_W$. Then $1-\gamma=\frac{2\beta-2}{2\beta-1}\le2(\beta-1)$, and so
+\begin{equation}\label{eq:Bgamma}
+(1-\gamma)(k_0+2)<1 .
+\end{equation}
+
+\begin{lemma}\label{lem:Bint}
+There are $s_1\ge1$ and $C$ such that for $s\ge s_0\ge s_1$
+\begin{align*}
+\int_{s_0}^se^{-\lambda(s-\sigma)}\sigma^{-2}e^{-c_3\sigma^\gamma}d\sigma&\le\frac C{s^2}e^{-c_3s^\gamma},\\
+\int_s^\infty(1+\sigma-s)^{k_0+1}\sigma^{-2}e^{-c_3\sigma^\gamma}d\sigma&\le\frac Cs\,e^{-c_3s^\gamma}.
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+The function $\sigma\mapsto e^{\lambda\sigma/2}\sigma^{-2}e^{-c_3\sigma^\gamma}$ is increasing on $[s_1,\infty)$ if $s_1$ is large, because $\gamma<1$. This gives the first estimate. For the second one we split the integral at $2s$. On $[s,2s]$ we have $\sigma^\gamma-s^\gamma\ge\gamma(2s)^{\gamma-1}(\sigma-s)$. So this part is at most
+\[
+s^{-2}e^{-c_3s^\gamma}\int_0^\infty(1+r)^{k_0+1}e^{-cs^{\gamma-1}r}\,dr\le Cs^{-2+(1-\gamma)(k_0+2)}e^{-c_3s^\gamma}\le Cs^{-1}e^{-c_3s^\gamma}
+\]
+by \eqref{eq:Bgamma}. On $[2s,\infty)$ we have $\sigma^\gamma-s^\gamma\ge(1-2^{-\gamma})\sigma^\gamma$ and $\sigma-s\le\sigma$. So this part is at most $Ce^{-c_3s^\gamma}e^{-cs^\gamma}$.
+\end{proof}
+
+Let $s_0\ge\max(1/\delta_0,s_1)$. Let $\mathcal W$ be the set of all $w\in C([s_0,\infty);\mathcal Y)$ with
+\[
+[w]:=\sup_{s\ge s_0}e^{c_3s^\gamma}\norm{w(s)}_{\mathcal Y}\le1 ;
+\]
+this is a complete metric space with the distance $[w-w']$. For $w\in\mathcal W$ let
+\[
+\cK(w)(s)=\int_{s_0}^se^{(s-\sigma)\mathsf A}P^{\rm s}\,iF(\sigma,w(\sigma))\,d\sigma-\int_s^\infty e^{(s-\sigma)\mathsf A}P\,iF(\sigma,w(\sigma))\,d\sigma .
+\]
+By \eqref{eq:B7} we have for $w,w'\in\mathcal W$
+\[
+\norm{F(\sigma,w)}_{\mathcal Y}\le C\sigma^{-2}e^{-c_3\sigma^\gamma},\qquad\norm{F(\sigma,w)-F(\sigma,w')}_{\mathcal Y}\le C\sigma^{-2}e^{-c_3\sigma^\gamma}[w-w'] .
+\]
+With \eqref{eq:B11} and Lemma~\ref{lem:Bint} the integrals converge in $\mathcal Y$, and
+\[
+[\cK(w)]\le\frac C{s_0},\qquad[\cK(w)-\cK(w')]\le\frac C{s_0}[w-w'],
+\]
+where $C$ does not depend on $s_0$.
+
+\emph{The function $\cK(w)$ is continuous with values in $\mathcal Y$.} We write the two integrals as
+\[
+\int_0^{s-s_0}e^{r\mathsf A}P^{\rm s}\,iF(s-r,w(s-r))\,dr\qquad\text{and}\qquad\int_0^\infty e^{-r\mathsf A}P\,iF(s+r,w(s+r))\,dr .
+\]
+The function $\sigma\mapsto F(\sigma,w(\sigma))\in\mathcal Y$ is continuous, $e^{\sigma\mathsf A}$ is a $C^0$ group on $\mathcal Y$, and by \eqref{eq:B11} the norm of the second integrand is at most $C(1+r)^{k_0+1}e^{-c_3r^\gamma}$. So dominated convergence applies.
+
+Hence for large $s_0$ the map $\cK$ is a contraction of $\mathcal W$, and it has a fixed point $w$.
+
+\emph{The fixed point solves \eqref{eq:B6}.} Let $s_0\le s'\le s$. We apply $e^{(s-s')\mathsf A}$ to $w(s')=\cK(w)(s')$ and subtract. Since $P^{\rm s}+P=1$, we get
+\[
+w(s)=e^{(s-s')\mathsf A}w(s')+\int_{s'}^se^{(s-\sigma)\mathsf A}\,iF(\sigma,w(\sigma))\,d\sigma .
+\]
+As $w(s_0)\in H^3$, which is the domain of $\mathsf A$, and $F(\cdot,w(\cdot))\in C([s_0,\infty);H^3)$, the function $w\in C^1([s_0,\infty);H^1)\cap C([s_0,\infty);H^3)$ satisfies \eqref{eq:B6} in $H^1$. So $v=e^{is}(W+w+q)$ belongs to $C([s_0,\infty);\mathcal Y)$ and solves \eqref{eq:nls}. Since $\mathcal Y\subset\Sigma$, Lemma~\ref{lem:pc} shows that the function $u$ given by \eqref{eq:pc} is a solution of \eqref{eq:nls} in $C([-\frac1{s_0},0);\Sigma)$.
+
+\subsection{End of the proof}\label{app:end}
+The difference $r=u-u_W-z$ is $r(t,x)=s\,e^{is}w(s,sx)\,e^{-is|x|^2/4}$ with $s=1/|t|$. So $\norm{r(t)}=\norm{w(s)}\to0$ and
+\[
+\norm{\nabla r(t)}\le s\norm{\nabla w(s)}+\frac12\norm{|y|w(s)}\le C\,s\,e^{-c_3s^\gamma}\to0\qquad(t\uparrow0).
+\]
+Since $z(t)\to z^*$ in $H^1$, we get \eqref{eq:Bmain}. By Proposition~\ref{prop:explicit} $\norm{\nabla u_W(t)}\to\infty$, and hence $\norm{\nabla u(t)}\to\infty$.
+
+Let $\vphi$ be bounded and continuous. Then $\int\vphi|u_W|^2dx\to\vphi(0)M(W)$ by Proposition~\ref{prop:explicit}, and $\int\vphi|z|^2dx\to\int\vphi|z^*|^2dx$. The mixed term tends to $0$, since
+\[
+\int|u_W||z|\,dx\le\norm{u_W(t)}\,\norm{z(t)}_{L^2(|x|<r_0)}+\norm{u_W(t)}_{L^2(|x|>r_0)}\norm{z(t)}\to0 .
+\]
+Here we used that $z(t)\to z^*$ in $L^2$, that $z^*=0$ for $|x|<r_0$, and that $\norm{u_W(t)}_{L^2(|x|>r_0)}=\norm W_{L^2(|y|>r_0s)}$. The terms that contain $r$ are at most $C\norm{r(t)}$ and tend to $0$. So $\int\vphi|u(t)|^2dx\to\vphi(0)M(W)+\int\vphi|z^*|^2dx$. This completes the proof of Proposition~\ref{prop:residual} and of Theorem~\ref{thm:residual}.\qed
+
+\begin{remark}
+(i) Different functions $z^*$ give different solutions $u$, because $z^*$ is the limit of $u-u_W$. So the family of solutions is infinite-dimensional. We do not claim that $u$ is determined by $z^*$, and we say nothing about other data near $u(-\frac1{s_0})$.
+
+(ii) By Theorem~\ref{thm:two} and Corollary~\ref{cor:answer} there are bound states $W$ in $\R^2$ with $M(W)\notin\norm Q^2\Z$. So such masses are concentrated also by solutions with a non-trivial residual.
+
+(iii) We used that the nonlinearity is a polynomial in $u$ and $\bar u$. This is true only for $d=1,2$. For $d=1$ every bound state is of the form $e^{i\gamma}Q(\cdot-x_0)$ (Proposition~\ref{prop:one}), and \cite{BW} covers this case.
+\end{remark}
+
+\begin{remark}
+For arbitrary bound states blow-up \emph{without} a residual, also at several points, is due to Merle \cite[Theorem and Remark~2, p.~225]{Mer}; see Section~\ref{sec:multi}. For $W=Q$ Proposition~\ref{prop:residual} is weaker than the theorem of Bourgain and Wang \cite[Theorem~1]{BW}, which allows all smooth functions $z^*$ with fast decay at infinity that vanish at $0$ of sufficiently high order; for $d=1$ see also \cite[Theorem~1.3]{KrS}. For several blow-up points and a residual see \cite[Theorem~1.4]{RSZ1}, again for the ground state. For the vortex state $W=e^{i\theta}R_1(\rho)$ Simpson and Zwiers \cite[Theorem~1.1]{SZ} construct solutions that blow up at the log--log rate and converge in $L^2$ to a residual after subtraction of the profile; they use a numerically assisted proof of a spectral property. For the self-dual Chern--Simons--Schr\"odinger equation Kim and Kwon \cite[Theorem~1.1]{KK1} construct solutions of Bourgain--Wang type with a vortex profile. Tsai and Yau \cite[Theorem~1.1]{TY} construct solutions of a cubic equation with a potential in $\R^3$ that converge to a small excited state plus a prescribed radiation, also if the linearised flow is exponentially unstable. H.~Zhang \cite[Lemma~10.9]{HZ} applies the theorem of Lin and Zeng to nodal standing waves. We did not find in the literature solutions of \eqref{eq:nls} that blow up at the rate $1/|t|$ around an excited state with a non-zero residual.
+\end{remark}
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent found the results and wrote the first proofs in a research note. Another AI agent audited a fixed version of this note. It derived every line of the proofs of Theorems~\ref{thm:main} and~\ref{thm:two} again, checked the other proofs, computed the coefficient $c_d'$ also in a second way, and found no error and no gap. It asked for corrections of wording and credit, which are made here, and it found the short proof of the lower bound in Theorem~\ref{thm:two} in Sections~\ref{subsec:line} and~\ref{subsec:lower}, which replaces a longer one. Several parts were added or written out in more detail by AI agents later and are not covered by that audit: Lemma~\ref{lem:pc} for general solutions, Lemma~\ref{lem:multi} (where the audited version refers to a remark of Merle), the averaging argument in Lemma~\ref{lem:crit}, the details in the proof of Proposition~\ref{prop:countable}, and Section~\ref{subsec:sym}.
+A third AI agent audited a fixed version of the two appendices. It derived every statement and every displayed formula again, the coefficient $\bar c_d'$ and the growth estimate in Proposition~\ref{prop:tri} also in a second way, and found no error and no gap in the proofs. It asked for additional credits, which are given here. The proof that $\cG^\beta$ has infinite dimension was added after this audit.
+The AI agent that wrote this paper checked every step again. Another AI agent then audited a fixed version of the paper. It derived every numbered statement again, including the parts named above and the proof that $\cG^\beta$ has infinite dimension, and found no error and no gap in the proofs. It asked for small changes of wording and credit, which are made here. The quotations were compared with the sources in the versions named in the references; if an arXiv version is named, page and theorem numbers refer to it. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[AMN02]{AMN} A.~Ambrosetti, A.~Malchiodi, and W.-M.~Ni, \emph{Solutions, concentrating on spheres, to symmetric singularly perturbed problems}, C.~R. Math. Acad. Sci. Paris \textbf{335} (2002), 145--150.
+
+\bibitem[AMP07]{AMP} A.~Alexandrescu, G.~D.~Montesinos, and V.~M.~P\'erez-Garc\'{\i}a, \emph{Stabilization of high-order solutions of the cubic nonlinear Schr\"odinger equation}, Phys. Rev.~E \textbf{75} (2007), 046609; arXiv:nlin/0701009v1.
+
+\bibitem[BCN16]{BCN} D.~Bonheure, S.~Cingolani, and M.~Nys, \emph{Nonlinear Schr\"odinger equation: concentration on circles driven by an external magnetic field}, Calc. Var. Partial Differential Equations \textbf{55} (2016), Art.~82; arXiv:1509.07464v1.
+
+\bibitem[BDV12]{BDV} D.~Bonheure, J.~Di~Cosmo, and J.~Van~Schaftingen, \emph{Nonlinear Schr\"odinger equation with unbounded or vanishing potentials: solutions concentrating on lower dimensional spheres}, J.~Differential Equations \textbf{252} (2012), 941--968; arXiv:1009.2600v1.
+
+\bibitem[BM88]{BM} E.~Bierstone and P.~D.~Milman, \emph{Semianalytic and subanalytic sets}, Inst. Hautes \'Etudes Sci. Publ. Math. \textbf{67} (1988), 5--42.
+
+\bibitem[Bo00]{Bo00} J.~Bourgain, \emph{Problems in Hamiltonian PDE's}, Geom. Funct. Anal. 2000, Special Volume, Part~I, 32--56. We have seen only the first two pages.
+
+\bibitem[BRZ24]{BRZ} V.~Barbu, M.~R\"ockner, and D.~Zhang, \emph{Recent progress on multi-bubble blow-ups and multi-solitons to (stochastic) focusing nonlinear Schr\"odinger equations}, Vietnam J. Math. \textbf{52} (2024), 567--596; arXiv:2210.17010v1.
+
+\bibitem[BV03]{BV} V.~Benci and N.~Visciglia, \emph{Solitary waves with non-vanishing angular momentum}, Adv. Nonlinear Stud. \textbf{3} (2003), 151--160.
+
+\bibitem[BW97]{BW} J.~Bourgain and W.~Wang, \emph{Construction of blowup solutions for the nonlinear Schr\"odinger equation with critical nonlinearity}, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4) \textbf{25} (1997), 197--215.
+
+\bibitem[Caz03]{Caz} T.~Cazenave, \emph{Semilinear Schr\"odinger equations}, Courant Lecture Notes in Mathematics~10, Amer. Math. Soc., Providence, RI, 2003. We use the numbering of the author's electronic version of 28~December 2024.
+
+\bibitem[CGNT08]{CGNT} S.-M.~Chang, S.~Gustafson, K.~Nakanishi, and T.-P.~Tsai, \emph{Spectra of linearized operators for NLS solitary waves}, SIAM J. Math. Anal. \textbf{39} (2007/08), 1070--1111; arXiv:math/0611483v1.
+
+\bibitem[CLC11]{CLC} R.~C\^ote and S.~Le~Coz, \emph{High-speed excited multi-solitons in nonlinear Schr\"odinger equations}, J.~Math. Pures Appl. (9) \textbf{96} (2011), 135--166; arXiv:1007.3034v2.
+
+\bibitem[Col05]{Col} J.~Colliander, \emph{On blowup solutions of NLS with low regularity initial data}, notes of a talk, Prairie Analysis Seminar, 14~October 2005; a printed version, which we have not seen, is in Contemp. Math. \textbf{428} (2007), 43--50.
+
+\bibitem[CS10]{CS} M.~Clapp and A.~Szulkin, \emph{Multiple solutions to a nonlinear Schr\"odinger equation with Aharonov--Bohm magnetic potential}, NoDEA Nonlinear Differential Equations Appl. \textbf{17} (2010), 229--248.
+
+\bibitem[CSZ24]{CSZ} D.~Cao, Y.~Su, and D.~Zhang, \emph{Construction of multi-bubble blow-up solutions to the $L^2$-critical half-wave equation}, J.~London Math. Soc. (2) \textbf{110} (2024), no.~3, e12974; arXiv:2207.13437v2.
+
+\bibitem[DA03]{DA} T.~D'Aprile, \emph{On a class of solutions with non-vanishing angular momentum for nonlinear Schr\"odinger equations}, Differential Integral Equations \textbf{16} (2003), no.~3, 349--384.
+
+\bibitem[FG08a]{FG} G.~Fibich and N.~Gavish, \emph{Critical power of collapsing vortices}, Phys. Rev.~A \textbf{77} (2008), 045803; arXiv:0803.2933v1.
+
+\bibitem[FG08b]{FG2} G.~Fibich and N.~Gavish, \emph{Theory of singular vortex solutions of the nonlinear Schr\"odinger equation}, Phys.~D \textbf{237} (2008), 2696--2730.
+
+\bibitem[FGW05]{FGW} G.~Fibich, N.~Gavish, and X.-P.~Wang, \emph{New singular solutions of the nonlinear Schr\"odinger equation}, Phys.~D \textbf{211} (2005), 193--220.
+
+\bibitem[FMR06]{FMR} G.~Fibich, F.~Merle, and P.~Rapha\"el, \emph{Proof of a spectral property related to the singularity formation for the $L^2$ critical nonlinear Schr\"odinger equation}, Phys.~D \textbf{220} (2006), 1--13.
+
+\bibitem[FS18]{FS} W.~Feng and M.~Stanislavova, \emph{On the vortices for the nonlinear Schr\"odinger equation in higher dimensions}, Philos. Trans. Roy. Soc.~A \textbf{376} (2018), no.~2117, 20170189.
+
+\bibitem[HZ26]{HZ} H.~Zhang, \emph{Least energy normalized nodal standing waves and orbital instability for fractional Schr\"odinger systems with critical Hartree interactions}, preprint, not refereed, arXiv:2612.06055v2.
+
+\bibitem[IW95]{IW} J.~Iaia and H.~Warchall, \emph{Nonradial solutions of a semilinear elliptic equation in two dimensions}, J.~Differential Equations \textbf{119} (1995), 533--558; arXiv:patt-sol/9309001v1.
+
+\bibitem[KK19]{KK1} K.~Kim and S.~Kwon, \emph{On pseudoconformal blow-up solutions to the self-dual Chern--Simons--Schr\"odinger equation: existence, uniqueness, and instability}, Mem. Amer. Math. Soc. \textbf{284} (2023), no.~1409; arXiv:1909.01055v4.
+
+\bibitem[KrS09]{KrS} J.~Krieger and W.~Schlag, \emph{Non-generic blow-up solutions for the critical focusing NLS in 1-D}, J.~Eur. Math. Soc. \textbf{11} (2009), 1--125; arXiv:math/0508576v1.
+
+\bibitem[KwKw26]{KwKw} B.~Kwak and S.~Kwon, \emph{A universal bound on the blow-up rate for the focusing mass-critical nonlinear Schr\"odinger equation}, preprint, arXiv:2602.21968v2, 29~May 2026. We have not checked the proofs.
+
+\bibitem[LZ22]{LZ} Z.~Lin and C.~Zeng, \emph{Instability, index theorem, and exponential trichotomy for linear Hamiltonian PDEs}, Mem. Amer. Math. Soc. \textbf{275} (2022), no.~1347; arXiv:1703.04016v4.
+
+\bibitem[MaR18]{MaR} Y.~Martel and P.~Rapha\"el, \emph{Strongly interacting blow up bubbles for the mass critical nonlinear Schr\"odinger equation}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{51} (2018), 701--737; arXiv:1512.00900v1.
+
+\bibitem[Me90]{Mer} F.~Merle, \emph{Construction of solutions with exactly $k$ blow-up points for the Schr\"odinger equation with critical nonlinearity}, Comm. Math. Phys. \textbf{129} (1990), 223--240.
+
+\bibitem[Mi07]{Miz} T.~Mizumachi, \emph{Instability of vortex solitons for 2D focusing NLS}, Adv. Differential Equations \textbf{12} (2007), 241--264; arXiv:math/0605032v1.
+
+\bibitem[MMM09]{MMM} F.~Mahmoudi, A.~Malchiodi, and M.~Montenegro, \emph{Solutions to the nonlinear Schr\"odinger equation carrying momentum along a curve}, Comm. Pure Appl. Math. \textbf{62} (2009), 1155--1264; arXiv:0708.0125v1 and arXiv:0708.0104v1.
+
+\bibitem[MPW12]{MPW} M.~Musso, F.~Pacard, and J.~Wei, \emph{Finite-energy sign-changing solutions with dihedral symmetry for the stationary nonlinear Schr\"odinger equation}, J.~Eur. Math. Soc. \textbf{14} (2012), 1923--1953.
+
+\bibitem[MR05]{MR} F.~Merle and P.~Rapha\"el, \emph{Profiles and quantization of the blow up mass for critical nonlinear Schr\"odinger equation}, Comm. Math. Phys. \textbf{253} (2005), 675--704. Page and theorem numbers refer to the authors' preprint.
+
+\bibitem[PW02]{PW} R.~L.~Pego and H.~A.~Warchall, \emph{Spectrally stable encapsulated vortices for nonlinear Schr\"odinger equations}, J.~Nonlinear Sci. \textbf{12} (2002), 347--394; arXiv:nlin/0108009v2.
+
+\bibitem[Ra04]{Ra} P.~Rapha\"el, \emph{On the blow up phenomenon for the $L^2$ critical nonlinear Schr\"odinger equation}, lecture notes, 50~pp., June 2004.
+
+\bibitem[RSZ21]{RSZ1} M.~R\"ockner, Y.~Su, and D.~Zhang, \emph{Multi-bubble Bourgain--Wang solutions to nonlinear Schr\"odinger equation}, arXiv:2110.04107v1, 8~October 2021 (first version of \cite{RSZ}).
+
+\bibitem[RSZ24]{RSZ} M.~R\"ockner, Y.~Su, and D.~Zhang, \emph{Multi-bubble Bourgain--Wang solutions to nonlinear Schr\"odinger equations}, Trans. Amer. Math. Soc. \textbf{377} (2024), no.~1, 517--588.
+
+\bibitem[SW16]{SW} S.~Santra and J.~Wei, \emph{On a singular perturbed problem in an annulus}, Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) \textbf{15} (2016), 837--857.
+
+\bibitem[SZ11]{SZ} G.~Simpson and I.~Zwiers, \emph{Vortex collapse for the $L^2$-critical nonlinear Schr\"odinger equation}, J.~Math. Phys. \textbf{52} (2011), 083503; arXiv:1010.5864v1.
+
+\bibitem[TY02]{TY} T.-P.~Tsai and H.-T.~Yau, \emph{Stable directions for excited states of nonlinear Schr\"odinger equations}, Comm. Partial Differential Equations \textbf{27} (2002), 2363--2402; arXiv:math-ph/0110037v2.
+
+\bibitem[YRZ18]{YRZ} K.~Yang, S.~Roudenko, and Y.~Zhao, \emph{Blow-up dynamics and spectral property in the $L^2$-critical nonlinear Schr\"odinger equation in high dimensions}, Nonlinearity \textbf{31} (2018), 4354--4392; arXiv:1712.07647v2.
+
+\bibitem[Zh26]{Zh} L.~Zhang, \emph{Mass decomposition at finite-time blow-up for the focusing mass-critical nonlinear Schr\"odinger equation}, preprint, not refereed, arXiv:2612.14629v2, 11~December 2026. We have not checked the proof.
+
+\end{thebibliography}
+
+\end{document}
