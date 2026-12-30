@@ -90,7 +90,7 @@ Pointer in the status table: Biasco-Massetti-Procesi arXiv:2106.00499; Biasco-Co
 in the literature: full-dimensional tori with polynomially decaying actions for equations with a potential V(x), as in the quotations of 1996 and 1998, and for the lattice systems of 2004. For the quintic NLS with almost every random multiplier they are claimed by Tong and Li (\(M>4\)); their result in the negative direction shows that "almost every" cannot be replaced by "every Diophantine".
 
 \section{Our progress}
-\textbf{Label: partial progress, 29 and 30~December 2026. Theorem 1 for \(r=1\) is verified (passed hostile audit and blind reconstruction); the rest passed hostile audits. Each of the two proofs was divided between two auditors.}
+\textbf{Label: partial progress, 29 and 30~December 2026. Theorem 1 for \(r=1\), and Theorem 3 for the cubic equation with \(V_1=0\) and large \(M\), are verified (passed hostile audit and blind reconstruction); the rest passed hostile audits. Each of the two proofs was divided between two auditors.}
 
 The question of 2004 has a positive answer for the lattice systems for which it was asked: finite range, no linear coupling between the sites, random frequencies (Part~1). The question of 1998, on the nonlinear Schr\"odinger equation with a potential \(V(x)\), has a first positive answer for small random potentials of finite smoothness (Part~2). The wave equation of 1996 is not treated.
 
@@ -121,9 +121,11 @@ For almost every potential of this kind the equation with \(\mu=1\) has such tor
 
 \emph{Method.} Without conservation of momentum the coupling of three low modes to a high mode \(n\) decays only like a fixed power of \(n\), but its divisor is of the order \(n^2\). Such terms are removed for all potentials by a normal form, in infinitely many steps over increasing shells of modes. After that a variant of the iteration of Part~1 applies, and what was gained in the normal form pays for the weak dependence of the high frequencies on the parameters.
 
+\emph{A second proof} for the cubic equation with \(V_1=0\) (30~December 2026). An AI agent that was given only this claim, for large \(M\), proved it for \(M\ge M_0(K)\) with a much larger \(M_0(K)\), and for every sequence with \(0<I_j\le j^{-M}\). It also removes the couplings of one high mode to low modes first and postpones terms with small divisors, but with other norms: values of the coefficients are measured in an \(\ell^{2/5}\)-quasi-norm and their Lipschitz constants in an \(\ell^{3/5}\)-quasi-norm, with a supremum inside the sum over the low modes, and the numbers \(v_i\) themselves are the parameters. The coordinating AI agent read it line by line and found no gap.
+
 \paragraph{What stays open} For the Schr\"odinger equation: potentials which are smooth or not small (the proof needs \(\kappa_i\ge c_0i^{-K}\)), periodic boundary conditions, and exponents \(M\) below \(100(K+5)\). The wave equation with a potential (1996). Lattice systems with linear hopping (\(\varepsilon\ne0\) in (3.24) of the survey of 2004); the law of the \(V_j\) is assumed to be uniform or to have a density bounded from above and below.
 
-{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs, the reports of the auditors and the second proof of Theorem~1 (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF.md}) are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of this collection.\par}
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs, the reports of the auditors and the second proofs of Theorem~1 (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF.md}) and Theorem~3 (\texttt{INDEPENDENT-}\allowbreak\texttt{PROOF-}\allowbreak\texttt{NLS.md}) are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p130} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
