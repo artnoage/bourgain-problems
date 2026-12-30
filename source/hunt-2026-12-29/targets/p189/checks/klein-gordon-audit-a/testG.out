@@ -1,0 +1,21 @@
+D=1, R=16, n=33; modes with |x_i|<=R/2; min over all 0<|k|_1<=m
+m= 4 unif     boxes=200  min/10%/median: 2.7e-08 1.0e-05 1.0e-04 | surrogate (independent): 1.7e-06 2.1e-05 1.2e-04 | |sum k_i| of the minimiser: {0: 197, 1: 3}  (6s)
+m= 4 cantor   boxes=200  min/10%/median: 6.1e-07 2.0e-05 1.2e-04 | surrogate (independent): 3.3e-07 1.5e-05 1.2e-04 | |sum k_i| of the minimiser: {0: 187, 1: 13}  (7s)
+m= 4 two      boxes=200  min/10%/median: 1.7e-07 2.1e-05 1.1e-04 | surrogate (independent): 3.0e-06 2.5e-05 1.2e-04 | |sum k_i| of the minimiser: {0: 191, 1: 9}  (7s)
+m= 4 two_far  boxes=200  min/10%/median: 7.0e-09 4.6e-06 6.7e-05 | surrogate (independent): 1.1e-06 1.5e-05 1.2e-04 | |sum k_i| of the minimiser: {0: 183, 1: 6, 2: 11}  (8s)
+m= 6 unif     boxes=200  min/10%/median: 8.0e-08 6.5e-07 3.4e-06 | surrogate (independent): 1.9e-08 5.0e-07 3.6e-06 | |sum k_i| of the minimiser: {0: 182, 1: 16, 2: 2}  (6s)
+m= 6 cantor   boxes=200  min/10%/median: 4.0e-09 6.8e-07 4.3e-06 | surrogate (independent): 2.2e-09 5.8e-07 3.8e-06 | |sum k_i| of the minimiser: {0: 171, 1: 25, 2: 4}  (5s)
+m= 6 two      boxes=200  min/10%/median: 7.9e-09 5.3e-07 3.1e-06 | surrogate (independent): 3.1e-08 5.0e-07 3.8e-06 | |sum k_i| of the minimiser: {0: 168, 1: 25, 2: 7}  (5s)
+m= 6 two_far  boxes=200  min/10%/median: 7.4e-10 3.1e-07 4.2e-06 | surrogate (independent): 3.0e-09 8.2e-07 4.0e-06 | |sum k_i| of the minimiser: {0: 138, 1: 17, 2: 45}  (6s)
+m= 8 unif     boxes=100  min/10%/median: 5.1e-09 4.4e-08 2.2e-07 | surrogate (independent): 3.4e-11 2.6e-08 1.8e-07 | |sum k_i| of the minimiser: {0: 86, 1: 10, 2: 4}  (5s)
+m= 8 cantor   boxes=100  min/10%/median: 3.4e-10 2.0e-08 2.6e-07 | surrogate (independent): 4.2e-09 3.0e-08 2.1e-07 | |sum k_i| of the minimiser: {0: 80, 1: 16, 2: 4}  (6s)
+m= 8 two      boxes=100  min/10%/median: 5.2e-09 3.6e-08 2.1e-07 | surrogate (independent): 1.0e-09 1.6e-08 1.9e-07 | |sum k_i| of the minimiser: {0: 67, 1: 20, 2: 13}  (5s)
+m= 8 two_far  boxes=100  min/10%/median: 5.0e-09 1.7e-08 2.4e-07 | surrogate (independent): 1.7e-09 3.1e-08 1.8e-07 | |sum k_i| of the minimiser: {0: 56, 1: 18, 2: 24, 3: 2}  (5s)
+m=10 unif     boxes= 24  min/10%/median: 5.2e-10 2.6e-09 1.4e-08 | surrogate (independent): 9.3e-11 9.5e-10 1.5e-08 | |sum k_i| of the minimiser: {0: 18, 1: 2, 2: 4}  (6s)
+m=10 cantor   boxes= 24  min/10%/median: 2.7e-10 2.5e-09 2.8e-08 | surrogate (independent): 7.7e-10 2.7e-09 1.3e-08 | |sum k_i| of the minimiser: {0: 11, 1: 8, 2: 5}  (5s)
+m=10 two      boxes= 24  min/10%/median: 4.3e-10 1.7e-09 1.4e-08 | surrogate (independent): 9.0e-11 5.2e-10 1.5e-08 | |sum k_i| of the minimiser: {0: 9, 1: 10, 2: 5}  (5s)
+m=10 two_far  boxes= 24  min/10%/median: 1.4e-09 2.1e-09 1.9e-08 | surrogate (independent): 6.1e-10 1.1e-09 8.7e-09 | |sum k_i| of the minimiser: {0: 11, 1: 3, 2: 10}  (6s)
+
+real	1m35.292s
+user	1m35.172s
+sys	0m0.548s

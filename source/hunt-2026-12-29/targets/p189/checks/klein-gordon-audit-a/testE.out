@@ -1,0 +1,14 @@
+a=2.393447  E1=4.629515 4*E2=4.629515
+  ell= 4  |2w2-w1|=8.982e-03   e^{-2*0.4812*ell}=2.129e-02
+  ell= 8  |2w2-w1|=1.803e-04   e^{-2*0.4812*ell}=4.531e-04
+  ell=12  |2w2-w1|=3.829e-06   e^{-2*0.4812*ell}=9.645e-06
+  ell=16  |2w2-w1|=8.150e-08   e^{-2*0.4812*ell}=2.053e-07
+  ell=20  |2w2-w1|=1.735e-09   e^{-2*0.4812*ell}=4.370e-09
+resonant      N=  101 median min|2w_i-w_l| = 1.89e-04 (N^1.5*median=0.192, N^2*median=1.93) smallest 3.78e-07
+resonant      N=  401 median min|2w_i-w_l| = 1.35e-05 (N^1.5*median=0.108, N^2*median=2.16) smallest 1.48e-08
+resonant      N= 1601 median min|2w_i-w_l| = 7.43e-07 (N^1.5*median=0.0476, N^2*median=1.9) smallest 1.81e-08
+resonant      N= 6401 median min|2w_i-w_l| = 6.39e-08 (N^1.5*median=0.0327, N^2*median=2.62) smallest 5.71e-09
+not resonant  N=  101 median min|2w_i-w_l| = 2.16e-04 (N^1.5*median=0.219, N^2*median=2.2) smallest 1.84e-06
+not resonant  N=  401 median min|2w_i-w_l| = 1.44e-05 (N^1.5*median=0.116, N^2*median=2.31) smallest 9.33e-08
+not resonant  N= 1601 median min|2w_i-w_l| = 9.46e-07 (N^1.5*median=0.0606, N^2*median=2.43) smallest 9.10e-10
+not resonant  N= 6401 median min|2w_i-w_l| = 6.16e-08 (N^1.5*median=0.0315, N^2*median=2.52) smallest 1.28e-08

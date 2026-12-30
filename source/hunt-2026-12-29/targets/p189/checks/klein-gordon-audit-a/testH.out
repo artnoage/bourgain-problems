@@ -1,0 +1,5 @@
+R=5 margin >= 0.08101 ; largest |e_j| for gamma=N^-5, sigma_1=1/2: 6.426e-13
+R=20 margin >= 0.005868 ; largest |e_j| for gamma=N^-5, sigma_1=1/2: 1.242e-18
+R=100 margin >= 0.0002443 ; largest |e_j| for gamma=N^-5, sigma_1=1/2: 1.548e-25
+R=1000 margin >= 2.465e-6 ; largest |e_j| for gamma=N^-5, sigma_1=1/2: 1.619e-35
+abstract Lemma 2, largest |e_j|/(lambda_0-c_0) found in 4000 random examples (leaves [c_0,B_1] iff >1): ['0.024859', 5, 4, '7.5', '0.95497', '0.0039997', '0.35839', '1.2298', '0.44895']

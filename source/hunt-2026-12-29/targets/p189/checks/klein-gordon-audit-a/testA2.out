@@ -1,0 +1,23 @@
+c0=0.05  g=0.1  onsite3  W=zigzag  min ratio=0.02628  c_2/2=0.00625 ok=True
+c0=0.05  g=0.1  mixed    W=zigzag  min ratio=0.02628  c_2/2=0.00625 ok=True
+c0=0.05  g=0.1  nbr      W=zigzag  min ratio=0.02628  c_2/2=0.00625 ok=True
+c0=0.05  g=5    onsite3  W=zigzag  min ratio=0.02628  c_2/2=0.00625 ok=True
+c0=0.05  g=5    mixed    W=zigzag  min ratio=0.02628  c_2/2=0.00625 ok=True
+c0=0.05  g=5    nbr      W=zigzag  min ratio=0.02625  c_2/2=0.00625 ok=True
+c0=1     g=0.1  onsite3  W=zigzag  min ratio=0.49996  c_2/2=0.12500 ok=True
+c0=1     g=0.1  mixed    W=zigzag  min ratio=0.50001  c_2/2=0.12500 ok=True
+c0=1     g=0.1  nbr      W=zigzag  min ratio=0.49934  c_2/2=0.12500 ok=True
+c0=1     g=5    onsite3  W=zigzag  min ratio=0.49468  c_2/2=0.12500 ok=True
+c0=1     g=5    mixed    W=zigzag  min ratio=0.49825  c_2/2=0.12500 ok=True
+c0=1     g=5    nbr      W=zigzag  min ratio=0.48872  c_2/2=0.12500 ok=True
+c0=10    g=0.1  onsite3  W=zigzag  min ratio=4.98053  c_2/2=0.12500 ok=True
+c0=10    g=0.1  mixed    W=zigzag  min ratio=4.98415  c_2/2=0.12500 ok=True
+c0=10    g=0.1  nbr      W=zigzag  min ratio=4.95950  c_2/2=0.12500 ok=True
+c0=10    g=5    onsite3  W=zigzag  min ratio=4.69448  c_2/2=0.12500 ok=True
+c0=10    g=5    mixed    W=zigzag  min ratio=4.89440  c_2/2=0.12500 ok=True
+c0=10    g=5    nbr      W=zigzag  min ratio=4.49592  c_2/2=0.12500 ok=True
+all ok: True
+
+real	4m22.197s
+user	34m3.078s
+sys	0m0.394s

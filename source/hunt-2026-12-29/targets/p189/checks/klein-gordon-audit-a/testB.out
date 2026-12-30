@@ -1,0 +1,19 @@
+D=1 n=28 unif   |J|=2 k=[1, -1] gamma=0.00329 c_*=5.85e-12 | ratios (must be <=1): |e|:0.750  err e:2.41e-06  err sqrt:8.10e-07  err F:8.39e-08 | secular eq.:1.1e-46 | max|a0'+r|/(c^/(2s1)) at v+-: 1.8434e+10 (must be >=1)
+D=1 n=28 unif   |J|=5 k=[-1, 1, -1, -1, -1] gamma=0.0143 c_*=2.37e-10 | ratios (must be <=1): |e|:0.750  err e:9.44e-02  err sqrt:3.31e-03  err F:6.10e-07 | secular eq.:1.1e-33 | max|a0'+r|/(c^/(2s1)) at v+-: 5.2692e+9 (must be >=1)
+D=1 n=28 cantor |J|=2 k=[-1, 1] gamma=0.00823 c_*=1.71e-11 | ratios (must be <=1): |e|:0.750  err e:1.98e-05  err sqrt:2.06e-06  err F:3.20e-07 | secular eq.:1.2e-46 | max|a0'+r|/(c^/(2s1)) at v+-: 3.7254e+9 (must be >=1)
+D=1 n=28 cantor |J|=5 k=[-1, -1, -1, -1, -1] gamma=0.00791 c_*=4.65e-13 | ratios (must be <=1): |e|:0.750  err e:6.73e-04  err sqrt:1.43e-04  err F:4.59e-06 | secular eq.:7.7e-38 | max|a0'+r|/(c^/(2s1)) at v+-: 1.4637e+12 (must be >=1)
+D=1 n=28 unif   |J|=1 k=[-2] gamma=0.0092 c_*=3.09e-11 | ratios (must be <=1): |e|:0.750  err e:2.06e-05  err sqrt:9.83e-06  err F:9.83e-06 | secular eq.:1.2e-50 | max|a0'+r|/(c^/(2s1)) at v+-: 3.9819e+9 (must be >=1)
+D=1 n=28 unif   |J|=1 k=[-1] gamma=0.00721 c_*=3.37e-12 | ratios (must be <=1): |e|:0.750  err e:1.41e-05  err sqrt:6.91e-06  err F:1.38e-06 | secular eq.:1.2e-49 | max|a0'+r|/(c^/(2s1)) at v+-: 1.7369e+10 (must be >=1)
+D=1 n=28 cantor |J|=2 k=[1, -1] gamma=0.00819 c_*=1.6e-13 | ratios (must be <=1): |e|:0.750  err e:3.82e-05  err sqrt:8.69e-06  err F:4.34e-06 | secular eq.:2.5e-46 | max|a0'+r|/(c^/(2s1)) at v+-: 2.7712e+10 (must be >=1)
+D=2 n=48 unif   |J|=2 k=[-1, 1] gamma=0.0143 c_*=6.4e-9 | ratios (must be <=1): |e|:0.750  err e:1.26e-05  err sqrt:1.71e-06  err F:8.53e-07 | secular eq.:1.1e-50 | max|a0'+r|/(c^/(2s1)) at v+-: 3.707e+8 (must be >=1)
+D=2 n=48 unif   |J|=5 k=[-1, -1, -1, -1, -1] gamma=0.0397 c_*=2.88e-8 | ratios (must be <=1): |e|:0.750  err e:7.93e-04  err sqrt:7.21e-05  err F:2.92e-06 | secular eq.:2.1e-45 | max|a0'+r|/(c^/(2s1)) at v+-: 9.9605e+8 (must be >=1)
+D=2 n=48 cantor |J|=2 k=[1, 1] gamma=0.0334 c_*=7.35e-9 | ratios (must be <=1): |e|:0.750  err e:3.08e-04  err sqrt:2.61e-05  err F:1.30e-05 | secular eq.:2.6e-49 | max|a0'+r|/(c^/(2s1)) at v+-: 3.7843e+9 (must be >=1)
+D=2 n=48 cantor |J|=5 k=[-1, 1, -1, 1, -1] gamma=0.0153 c_*=4.59e-10 | ratios (must be <=1): |e|:0.750  err e:6.00e-03  err sqrt:4.15e-05  err F:1.44e-06 | secular eq.:8.9e-48 | max|a0'+r|/(c^/(2s1)) at v+-: 4.4174e+10 (must be >=1)
+D=2 n=48 unif   |J|=2 k=[-1, -1] gamma=0.0191 c_*=6.66e-9 | ratios (must be <=1): |e|:0.750  err e:2.14e-05  err sqrt:3.85e-06  err F:1.93e-06 | secular eq.:1.7e-49 | max|a0'+r|/(c^/(2s1)) at v+-: 1.5624e+9 (must be >=1)
+D=2 n=48 unif   |J|=1 k=[5] gamma=0.00215 c_*=1.53e-10 | ratios (must be <=1): |e|:0.750  err e:2.76e-07  err sqrt:3.60e-08  err F:3.60e-08 | secular eq.:2.0e-49 | max|a0'+r|/(c^/(2s1)) at v+-: 3.1848e+11 (must be >=1)
+D=2 n=48 cantor |J|=2 k=[-1, 2] gamma=0.00463 c_*=4.22e-10 | ratios (must be <=1): |e|:0.750  err e:4.11e-06  err sqrt:5.19e-07  err F:6.94e-08 | secular eq.:3.4e-49 | max|a0'+r|/(c^/(2s1)) at v+-: 1.9692e+10 (must be >=1)
+cases: 57 violations: 0
+
+real	1m21.022s
+user	1m20.815s
+sys	0m0.012s

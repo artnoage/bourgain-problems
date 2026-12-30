@@ -1,0 +1,57 @@
+D=1 R=20 law=unif [2.5,12] boxes=200 mean number of modes with centre in the half box: 21.0
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 1.31e-04, 5% quantile 6.81e-04, median 5.75e-03 ; median*n^m=2.53 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 1.39e-05, 5% quantile 2.34e-04, median 3.86e-03 ; median*n^m=35.7 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 3.91e-07, 5% quantile 6.67e-06, median 5.86e-05 ; median*n^m=11.4 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 1.40e-03, 5% quantile 2.02e-01, median 9.76e-01 ; median*n^m=1.89e+05 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 1.24e-07, 5% quantile 1.23e-06, median 1.38e-05 ; median*n^m=56.1 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 1.45e-09, 5% quantile 1.23e-07, median 1.39e-06 ; median*n^m=119 ; fraction below 1e-12: 0.000
+D=1 R=40 law=unif [2.5,12] boxes=200 mean number of modes with centre in the half box: 41.0
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 2.11e-05, 5% quantile 1.45e-04, median 1.12e-03 ; median*n^m=1.87 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 1.87e-06, 5% quantile 3.02e-05, median 5.04e-04 ; median*n^m=34.7 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 4.81e-09, 5% quantile 1.96e-07, median 3.05e-06 ; median*n^m=8.6 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 9.94e-04, 5% quantile 3.10e-02, median 6.90e-01 ; median*n^m=1.94e+06 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 5.90e-09, 5% quantile 5.17e-08, median 8.00e-07 ; median*n^m=92.5 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 6.88e-11, 5% quantile 2.23e-09, median 2.06e-08 ; median*n^m=97.7 ; fraction below 1e-12: 0.000
+D=1 R=40 law=cantor [2.5,12] boxes=200 mean number of modes with centre in the half box: 41.0
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 2.17e-06, 5% quantile 7.87e-05, median 1.01e-03 ; median*n^m=1.69 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 3.64e-06, 5% quantile 2.18e-05, median 2.08e-04 ; median*n^m=14.3 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 2.37e-09, 5% quantile 6.57e-07, median 3.89e-06 ; median*n^m=11 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 2.82e-04, 5% quantile 1.08e-03, median 1.81e-01 ; median*n^m=5.09e+05 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 1.56e-09, 5% quantile 4.07e-08, median 4.57e-07 ; median*n^m=52.8 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 4.00e-12, 5% quantile 1.16e-09, median 2.96e-08 ; median*n^m=140 ; fraction below 1e-12: 0.000
+D=1 R=20 law=two [2.5,6] boxes=200 mean number of modes with centre in the half box: 21.0
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 3.53e-05, 5% quantile 2.85e-04, median 2.49e-03 ; median*n^m=1.09 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 1.84e-06, 5% quantile 1.01e-04, median 1.10e-03 ; median*n^m=10.1 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 3.79e-07, 5% quantile 3.27e-06, median 4.57e-05 ; median*n^m=8.83 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 3.74e-04, 5% quantile 1.58e-03, median 2.62e-02 ; median*n^m=5.07e+03 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 6.23e-08, 5% quantile 9.50e-07, median 9.47e-06 ; median*n^m=38.4 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 1.04e-09, 5% quantile 7.61e-08, median 1.42e-06 ; median*n^m=121 ; fraction below 1e-12: 0.000
+D=1 R=40 law=two [2.5,6] boxes=200 mean number of modes with centre in the half box: 41.2
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 7.85e-07, 5% quantile 1.32e-05, median 3.53e-04 ; median*n^m=0.6 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 3.23e-06, 5% quantile 1.31e-05, median 1.27e-04 ; median*n^m=8.88 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 3.88e-08, 5% quantile 1.92e-07, median 2.96e-06 ; median*n^m=8.54 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 1.01e-06, 5% quantile 1.15e-04, median 3.51e-03 ; median*n^m=1.01e+04 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 3.78e-09, 5% quantile 1.96e-08, median 3.32e-07 ; median*n^m=39.5 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 2.49e-10, 5% quantile 1.53e-09, median 2.30e-08 ; median*n^m=113 ; fraction below 1e-12: 0.000
+D=1 R=80 law=two [2.5,6] boxes=60 mean number of modes with centre in the half box: 81.0
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 4.07e-07, 5% quantile 2.66e-06, median 2.99e-05 ; median*n^m=0.197 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 1.51e-08, 5% quantile 8.61e-07, median 1.83e-05 ; median*n^m=9.72 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 2.86e-09, 5% quantile 1.38e-08, median 2.43e-07 ; median*n^m=10.5 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 6.97e-07, 5% quantile 2.62e-06, median 1.61e-04 ; median*n^m=6.96e+03 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 1.12e-10, 5% quantile 5.89e-10, median 7.97e-09 ; median*n^m=27.8 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 4.98e-11, 5% quantile 7.34e-11, median 3.68e-10 ; median*n^m=104 ; fraction below 1e-12: 0.000
+D=2 R=3 law=unif [4.5,40] boxes=200 mean number of modes with centre in the half box: 9.1
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 3.00e-03, 5% quantile 1.17e-02, median 5.96e-02 ; median*n^m=4.89 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 3.03e-04, 5% quantile 3.42e-03, median 4.53e-02 ; median*n^m=33.5 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 2.06e-05, 5% quantile 2.23e-04, median 3.39e-03 ; median*n^m=22.7 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 4.16e-03, 5% quantile 4.92e-02, median 1.66e+00 ; median*n^m=1.11e+04 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 5.28e-06, 5% quantile 1.41e-04, median 1.78e-03 ; median*n^m=108 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 3.19e-07, 5% quantile 2.89e-05, median 4.53e-04 ; median*n^m=249 ; fraction below 1e-12: 0.000
+D=2 R=4 law=unif [4.5,60] boxes=100 mean number of modes with centre in the half box: 24.9
+   (|k+|,|k-|)=(1, 1) sum k=0: min over boxes 4.58e-05, 5% quantile 8.59e-04, median 7.84e-03 ; median*n^m=4.87 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 1) sum k=1: min over boxes 9.26e-06, 5% quantile 1.43e-04, median 2.38e-03 ; median*n^m=36.8 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(2, 2) sum k=0: min over boxes 4.34e-07, 5% quantile 4.94e-06, median 6.58e-05 ; median*n^m=25.4 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 1) sum k=2: min over boxes 7.02e-05, 5% quantile 6.95e-04, median 3.31e-02 ; median*n^m=1.28e+04 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 2) sum k=1: min over boxes 5.90e-08, 5% quantile 6.12e-07, median 1.46e-05 ; median*n^m=140 ; fraction below 1e-12: 0.000
+   (|k+|,|k-|)=(3, 3) sum k=0: min over boxes 3.17e-09, 5% quantile 4.79e-08, median 1.31e-06 ; median*n^m=314 ; fraction below 1e-12: 0.000
+time 5.5

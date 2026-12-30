@@ -1,0 +1,5 @@
+Lemma 1 with B: trials 4000  min (rhs-lhs)/lhs = 4.714322357844895
+D=1: (5.1) holds: True;  S(t)-S(0)=-1.321631614641e-04, integral of the right-hand side=-1.321631614637e-04, diff -4.7e-16; share of negative e_x: 0.185, min e_x=-3.40e-04, max e_x=1.70e-03
+D=2: (5.1) holds: True;  S(t)-S(0)=2.304239025909e-04, integral of the right-hand side=2.304239026063e-04, diff -1.5e-14; share of negative e_x: 0.069, min e_x=-5.20e-04, max e_x=4.16e-03
+energy nu bound: sup of |x|^2+|p|^2 at the end 7.655
+finite speed: h(0)=3.13e-13 h(6)=1.21e-12, max of h'/h = 3.75; |difference at x0|^2=0.00e+00; packet at x0: 1.81e-02, restricted packet: 1.81e-02
