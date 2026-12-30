@@ -1,0 +1,24 @@
+delta=0.63 rho=1.0 h=1/27: N1=1.1001 N2=0.15452  N2/(h^-1/2 r N1)=0.7299  sizes 200,1376
+delta=0.63 rho=1.0 h=1/81: N1=1.0826 N2=0.08696  N2/(h^-1/2 r N1)=0.7230  sizes 400,2720  local exponents: N1 0.015, N2 0.523, difference 0.509 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.63 rho=1.0 h=1/243: N1=1.0523 N2=0.04947  N2/(h^-1/2 r N1)=0.7329  sizes 800,5504  local exponents: N1 0.026, N2 0.513, difference 0.488 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.63 rho=1.0 h=1/729: N1=0.9424 N2=0.02522  N2/(h^-1/2 r N1)=0.7226  sizes 1600,11008  local exponents: N1 0.100, N2 0.613, difference 0.513 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.63 rho=0.75 h=1/27: N1=1.3380 N2=0.44351  N2/(h^-1/2 r N1)=0.7556  sizes 272,1856
+delta=0.63 rho=0.75 h=1/81: N1=1.3518 N2=0.34675  N2/(h^-1/2 r N1)=0.7695  sizes 600,4096  local exponents: N1 -0.009, N2 0.224, difference 0.233 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+delta=0.63 rho=0.75 h=1/243: N1=1.3534 N2=0.26479  N2/(h^-1/2 r N1)=0.7724  sizes 1344,9024  local exponents: N1 -0.001, N2 0.245, difference 0.247 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+delta=0.63 rho=0.75 h=1/729: N1=1.3427 N2=0.19823  N2/(h^-1/2 r N1)=0.7671  sizes 2976,20416  local exponents: N1 0.007, N2 0.264, difference 0.256 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+delta=0.5 rho=1.0 h=1/27: N1=0.8347 N2=0.11358  N2/(h^-1/2 r N1)=0.7071  sizes 144,952
+delta=0.5 rho=1.0 h=1/81: N1=0.8457 N2=0.06441  N2/(h^-1/2 r N1)=0.6854  sizes 264,1664  local exponents: N1 -0.012, N2 0.516, difference 0.528 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.5 rho=1.0 h=1/243: N1=0.6950 N2=0.03162  N2/(h^-1/2 r N1)=0.7092  sizes 460,2968  local exponents: N1 0.179, N2 0.648, difference 0.469 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.5 rho=1.0 h=1/729: N1=0.3955 N2=0.01054  N2/(h^-1/2 r N1)=0.7194  sizes 772,5040  local exponents: N1 0.513, N2 1.000, difference 0.487 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+delta=0.5 rho=0.75 h=1/27: N1=1.2094 N2=0.38047  N2/(h^-1/2 r N1)=0.7171  sizes 228,1456
+delta=0.5 rho=0.75 h=1/81: N1=1.1758 N2=0.29034  N2/(h^-1/2 r N1)=0.7408  sizes 444,2880  local exponents: N1 0.026, N2 0.246, difference 0.220 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+delta=0.5 rho=0.75 h=1/243: N1=1.0952 N2=0.20229  N2/(h^-1/2 r N1)=0.7293  sizes 920,5832  local exponents: N1 0.065, N2 0.329, difference 0.264 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+delta=0.5 rho=0.75 h=1/729: N1=0.8293 N2=0.11258  N2/(h^-1/2 r N1)=0.7054  sizes 1740,11360  local exponents: N1 0.253, N2 0.533, difference 0.280 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+arc, delta=1 rho=1.0 h=1/27: N1=1.3985 N2=0.21469  N2/(h^-1/2 r N1)=0.7977  sizes 288,2272
+arc, delta=1 rho=1.0 h=1/81: N1=1.4126 N2=0.12477  N2/(h^-1/2 r N1)=0.7950  sizes 828,6584  local exponents: N1 -0.009, N2 0.494, difference 0.503 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+arc, delta=1 rho=1.0 h=1/243: N1=1.4105 N2=0.07227  N2/(h^-1/2 r N1)=0.7987  sizes 2448,19552  local exponents: N1 0.001, N2 0.497, difference 0.496 (Theorem: 1/2-(1-rho)=0.50 at this rho)
+arc, delta=1 rho=1.0 h=1/729: skipped (needs more memory than available)
+arc, delta=1 rho=0.75 h=1/27: N1=1.4016 N2=0.49021  N2/(h^-1/2 r N1)=0.7972  sizes 316,2408
+arc, delta=1 rho=0.75 h=1/81: N1=1.4128 N2=0.37512  N2/(h^-1/2 r N1)=0.7966  sizes 868,6808  local exponents: N1 -0.007, N2 0.244, difference 0.251 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+arc, delta=1 rho=0.75 h=1/243: N1=1.4107 N2=0.28546  N2/(h^-1/2 r N1)=0.7989  sizes 2508,19864  local exponents: N1 0.001, N2 0.249, difference 0.247 (Theorem: 1/2-(1-rho)=0.25 at this rho)
+arc, delta=1 rho=0.75 h=1/729: skipped (needs more memory than available)

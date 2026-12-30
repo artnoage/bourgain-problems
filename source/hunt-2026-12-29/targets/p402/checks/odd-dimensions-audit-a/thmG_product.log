@@ -1,0 +1,6 @@
+delta=0.63 rho= 1.0 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 0.99977, h=1/81: 0.99916, h=1/243: 0.99917
+delta=0.63 rho= 0.75 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 0.99993, h=1/81: 0.99989, h=1/243: 0.99989
+delta=0.63 rho= 0.6 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 0.99714, h=1/81: 0.99784, h=1/243: 0.99818
+delta=0.5 rho= 1.0 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 1.00025, h=1/81: 0.99988, h=1/243: 0.99976
+delta=0.5 rho= 0.75 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 1.00013, h=1/81: 0.99969, h=1/243: 0.99992
+delta=0.5 rho= 0.6 ; ratio (predicted 1+O(h^(2rho-1))): h=1/27: 0.99724, h=1/81: 0.99790, h=1/243: 0.99843
