@@ -1,0 +1,10 @@
+eta=1e-03: X empty: max|G(y,x)| on Y x f_c = 5.25e-03
+           X = one site of f_c: largest value over the site = 1.00e-02
+           after the cut (5 random v): min of max|G| = 2.828 (X empty), 2.209 (X = one site of f+)
+eta=1e-06: X empty: max|G(y,x)| on Y x f_c = 6.58e-06
+           X = one site of f_c: largest value over the site = 1.23e-05
+           after the cut (5 random v): min of max|G| = 1.794 (X empty), 1.498 (X = one site of f+)
+d0=14, extra infinite directions=0: dimension of the nearly closed part at level K+1 (cos>1-1e-6): 0  (needed for closed: >= 15);  largest cosines: [0.915  0.8834 0.8004 0.7569]
+d0=14, extra infinite directions=7: dimension of the nearly closed part at level K+1 (cos>1-1e-6): 0  (needed for closed: >= 15);  largest cosines: [0.9202 0.8377 0.807  0.7099]
+d0=20, extra infinite directions=1: dimension of the nearly closed part at level K+1 (cos>1-1e-6): 0  (needed for closed: >= 15);  largest cosines: [0.5283 0.4365 0.     0.    ]
+d0=14, extra infinite directions=12: dimension of the nearly closed part at level K+1 (cos>1-1e-6): 0  (needed for closed: >= 15);  largest cosines: [0.9114 0.8299 0.7536 0.667 ]

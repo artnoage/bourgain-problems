@@ -1,0 +1,40 @@
+A  unitarity of S                                                        3.248e-15   ok
+A  Q_{S(t)}-Q_S = -(M-V)-2Re(wR)                                         8.511e-15   ok
+A  |R|-V_a (must be <= 0)                                                -2.089e-11   ok
+B  sup|h|/pi (must be < 1)                                               1.000e+00   ok
+B  h_Phi = h                                                             9.695e-16   ok
+B  formula (1.8) for mu                                                  6.821e-16   ok
+B  sup|mu| N/(2 H_0) (must be <= 1)                                      1.094e-01   ok
+C/D identity (2.3a)                                                      1.471e-15   ok
+C/D identity (2.3b)                                                      6.814e-14   ok
+C/D identity (2.4a)                                                      1.164e-14   ok
+C/D identity (2.4b)                                                      1.171e-14   ok
+C/D identity (t)                                                         9.918e-14   ok
+C/D identity (4.4)                                                       7.925e-13   ok
+C/D identity (4.6a)                                                      8.029e-14   ok
+C/D identity (4.6b)                                                      5.640e-13   ok
+C/D identity (4.6c)                                                      1.031e-11   ok
+C/D identity (4.7g)                                                      2.838e-13   ok
+C/D identity (4.7X)                                                      2.838e-13   ok
+C/D identity (4.7t)                                                      1.817e-13   ok
+C/D identity (z)                                                         6.661e-13   ok
+C/D identity (pz)                                                        1.705e-13   ok
+C/D identity (1.4 for N_v)                                               7.252e-14   ok
+C/D identity (2.3)                                                       3.513e-13   ok
+C/D identity (5.1w)                                                      2.329e-13   ok
+C/D identity (5.1)                                                       4.515e-13   ok
+C/D identity (6.6b: u=u0*phi-Ao^-1 B^T u_Z)                              8.234e-14   ok
+C/D identity (6.6b: |u0|=|g|/eps)                                        2.124e-16   ok
+C/D inequality L2.1a: ratio (<=1) or excess (<=0)                        5.077e-02   ok
+C/D inequality L2.1b: ratio (<=1) or excess (<=0)                        1.515e-01   ok
+C/D inequality 2.5: ratio (<=1) or excess (<=0)                          3.087e-01   ok
+C/D inequality K1: ratio (<=1) or excess (<=0)                           -2.305e-04   ok
+E  (7.4): b_j = a (j != 0), b_0 = G_q(a)                                 4.441e-16   ok
+E  (P1): f_j+f_{j+1} = s_j                                               0.000e+00   ok
+E  (7.1) Dirichlet form                                                  1.096e-15   ok
+E  (7.2) derivative of the eigenvalues                                   6.651e-07   ok
+F  sup|xi_s-c_s|/eps^1.5  (L=16, eps=6.8e-05)                            2.329e+00
+F  |d xi_s/ds-(c0-E)| (finite difference 1e-4)                           2.596e-06
+G  gluing formula (9.4)                                                  3.141e-15   ok
+G  a^{-1} = -G(1,n)                                                      1.029e-15   ok
+G  (9.2)                                                                 1.190e-15   ok

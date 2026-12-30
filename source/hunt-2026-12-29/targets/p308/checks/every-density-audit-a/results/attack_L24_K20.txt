@@ -1,0 +1,3 @@
+grad check -5.779684900453219 -5.779684906011324 n 612 nz 112
+  it 100 max|G_v(Y,f)| 1.37e-02  max|G_v2(Yp,fp)| 4.22e-02  time 164
+  it 200 max|G_v(Y,f)| 4.98e-03  max|G_v2(Yp,fp)| 4.04e-02  time 373

@@ -1,0 +1,21 @@
+boxes l=1 W=7: max #(u,u')=12 (bound 12), max #(v,v')=20 (bound 20), rel.err 2.4e-14
+boxes l=1 W=8: max #(u,u')=12 (bound 12), max #(v,v')=20 (bound 20), rel.err 1.6e-13
+boxes l=1 W=11: max #(u,u')=12 (bound 12), max #(v,v')=20 (bound 20), rel.err 1.3e-13
+boxes l=2 W=9: max #(u,u')=20 (bound 20), max #(v,v')=28 (bound 28), rel.err 2.7e-14
+boxes l=2 W=10: max #(u,u')=20 (bound 20), max #(v,v')=28 (bound 28), rel.err 9e-14
+boxes l=2 W=13: max #(u,u')=20 (bound 20), max #(v,v')=28 (bound 28), rel.err 2.7e-13
+boxes l=3 W=11: max #(u,u')=28 (bound 28), max #(v,v')=36 (bound 36), rel.err 5.8e-14
+boxes l=3 W=12: max #(u,u')=28 (bound 28), max #(v,v')=36 (bound 36), rel.err 2.1e-13
+boxes l=3 W=15: max #(u,u')=28 (bound 28), max #(v,v')=36 (bound 36), rel.err 3.3e-13
+l=1: smallest admissible W = 6, W_2 = 2l+5 = 7
+l=2: smallest admissible W = 8, W_2 = 2l+5 = 9
+l=3: smallest admissible W = 10, W_2 = 2l+5 = 11
+one site, W=3: max |N(x)|=4, max #(v,v')=10 (bound 12), rel.err 7.5e-13
+one site, W=4: max |N(x)|=4, max #(v,v')=12 (bound 12), rel.err 1.2e-13
+one site, W=5: max |N(x)|=4, max #(v,v')=12 (bound 12), rel.err 1.7e-13
+one site, W=7: max |N(x)|=4, max #(v,v')=12 (bound 12), rel.err 5.8e-13
+slabs l=1 W=3: #(u,u')=6 (bound 6), #(v,v')=6 (bound 6), rel.err 5.1e-14
+slabs l=2 W=3: #(u,u')=6 (bound 6), #(v,v')=6 (bound 6), rel.err 2.1e-12
+slabs l=2 W=4: #(u,u')=8 (bound 8), #(v,v')=8 (bound 8), rel.err 7.9e-13
+slabs l=3 W=5: #(u,u')=10 (bound 10), #(v,v')=10 (bound 10), rel.err 3.6e-13
+exit times of the lazy walk (start at the end points), m=1..8: [(2, 2), (4, 4), (6, 6), (8, 8), (10, 10), (12, 12), (14, 14), (16, 16)]

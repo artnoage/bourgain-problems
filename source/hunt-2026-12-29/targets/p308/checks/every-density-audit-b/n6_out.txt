@@ -1,0 +1,10 @@
+(A) wrap-around violations 0 of 400; max number of b-indices per site 7 (text: 8); max number of b with cyclic distance <= 8: 17 (text: 17)
+(A) candidate roots within l^1-distance m, divided by m^2/(8 l_T^2): minimum 9.00 (text: >= 1)
+(A) cost to slice N >= number of good points of the cheapest coarse path: violations 0 of 90; (8.2) violated: 0; min a_* = 12
+(B) l=3 m=1 random   density of O 0.66: dim ker 12, norm of the kernel on B_l 7.8e-15, kap(z) ~ 1.67
+(B) l=4 m=2 random   density of O 0.40: dim ker 10, norm of the kernel on B_l 9.1e-15, kap(z) ~ 2.73
+(B) l=5 m=2 random   density of O 0.36: dim ker 17, norm of the kernel on B_l 1.1e-14, kap(z) ~ 3.55
+(B) l=6 m=2 random   density of O 0.38: dim ker 18, norm of the kernel on B_l 9.4e-15, kap(z) ~ 3.27
+(B) l=6 m=3 random   density of O 0.22: dim ker 18, norm of the kernel on B_l 1.3e-14, kap(z) ~ 5.82
+(B) l=4 m=1 checker  density of O 0.50: dim ker 55, norm of the kernel on B_l 7.6e-01, kap(z) ~ 5.34
+(C) sum of M_a = 2Q: error 8.9e-16;  max of E Q(S(t)) - Q - 2|mu|M_a = -1.15e-03 (must be <= 0), largest quotient (E Q(S(t))-Q)/(2|mu|M_a) = 0.940

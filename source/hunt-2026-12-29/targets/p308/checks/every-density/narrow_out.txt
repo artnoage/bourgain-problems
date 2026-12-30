@@ -1,0 +1,8 @@
+narrow L=3: 400 exteriors, not narrow 137, narrow with a non-empty test set 19; max ratio in (I3) 0.187 (claim <=1); max |K'_eta(z1,z1)|/Y 9.53e-04 (claim <= 0.25)
+narrow L=5: 150 exteriors, not narrow 59, narrow with a non-empty test set 8; max ratio in (I3) 0.249 (claim <=1); max |K'_eta(z1,z1)|/Y 6.58e-04 (claim <= 0.25)
+cell L=3: 200 exteriors; max |t|/(sqrt(rho)|u_Z+|) = 0.700; max sqrt(rho)/|y_Z+| = 0.796; max |g| = 0.9822 (claim <= 1)
+cell L=5: 60 exteriors; max |t|/(sqrt(rho)|u_Z+|) = 0.493; max sqrt(rho)/|y_Z+| = 0.618; max |g| = 0.9014 (claim <= 1)
+
+real	2m10.144s
+user	1m56.515s
+sys	0m0.549s

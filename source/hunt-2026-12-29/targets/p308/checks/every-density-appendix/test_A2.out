@@ -1,0 +1,46 @@
+check 6.1: h(z) = int Phi/(y-z), 0<=Phi<=1, |h|<pi
+0 |F|=2.0000 Phi in [0,1] max|h*|/pi=1.000000 Im h* off F: 0 rel.err of the representation 13
+2 |F|=1.1900 Phi in [0,1] max|h*|/pi=1.000000 Im h* off F: 0 rel.err of the representation 1.7e-13
+4 |F|=1.0595 Phi in [0,1] max|h*|/pi=1.000000 Im h* off F: 0 rel.err of the representation 1.4e-14
+check (A.2): ||h_d*-h*||_2 <= pi^2 alpha^{1/2}; also ||G_d*-G*||_2 <= pi alpha^{1/2} (true value pi*sqrt(alpha/2))
+stage 0 d=     0.5 alpha=0.50000 ||dh||/(pi^2 sqrt(alpha))=0.3269  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=     0.1 alpha=0.10000 ||dh||/(pi^2 sqrt(alpha))=0.1914  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=    0.03 alpha=0.03000 ||dh||/(pi^2 sqrt(alpha))=0.1206  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=    0.01 alpha=0.01000 ||dh||/(pi^2 sqrt(alpha))=0.0771  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=   -0.01 alpha=0.01000 ||dh||/(pi^2 sqrt(alpha))=0.0771  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=   0.003 alpha=0.00300 ||dh||/(pi^2 sqrt(alpha))=0.0463  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=   0.001 alpha=0.00100 ||dh||/(pi^2 sqrt(alpha))=0.0287  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 0 d=  0.0001 alpha=0.00010 ||dh||/(pi^2 sqrt(alpha))=0.0103  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=     0.5 alpha=1.00000 ||dh||/(pi^2 sqrt(alpha))=0.3947  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=     0.1 alpha=0.20000 ||dh||/(pi^2 sqrt(alpha))=0.2915  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=    0.03 alpha=0.06000 ||dh||/(pi^2 sqrt(alpha))=0.1988  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=    0.01 alpha=0.02000 ||dh||/(pi^2 sqrt(alpha))=0.1326  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=   -0.01 alpha=0.02000 ||dh||/(pi^2 sqrt(alpha))=0.1326  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=   0.003 alpha=0.00600 ||dh||/(pi^2 sqrt(alpha))=0.0821  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=   0.001 alpha=0.00200 ||dh||/(pi^2 sqrt(alpha))=0.0519  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 1 d=  0.0001 alpha=0.00020 ||dh||/(pi^2 sqrt(alpha))=0.0191  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=     0.5 alpha=0.79000 ||dh||/(pi^2 sqrt(alpha))=0.3813  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=     0.1 alpha=0.48925 ||dh||/(pi^2 sqrt(alpha))=0.3787  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=    0.03 alpha=0.20925 ||dh||/(pi^2 sqrt(alpha))=0.3621  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=    0.01 alpha=0.08000 ||dh||/(pi^2 sqrt(alpha))=0.2977  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=   -0.01 alpha=0.08000 ||dh||/(pi^2 sqrt(alpha))=0.2977  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=   0.003 alpha=0.02400 ||dh||/(pi^2 sqrt(alpha))=0.2226  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=   0.001 alpha=0.00800 ||dh||/(pi^2 sqrt(alpha))=0.1575  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 3 d=  0.0001 alpha=0.00080 ||dh||/(pi^2 sqrt(alpha))=0.0655  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=     0.5 alpha=0.76439 ||dh||/(pi^2 sqrt(alpha))=0.3814  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=     0.1 alpha=0.49918 ||dh||/(pi^2 sqrt(alpha))=0.3802  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=    0.03 alpha=0.27039 ||dh||/(pi^2 sqrt(alpha))=0.3751  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=    0.01 alpha=0.14114 ||dh||/(pi^2 sqrt(alpha))=0.3640  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=   -0.01 alpha=0.14114 ||dh||/(pi^2 sqrt(alpha))=0.3640  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=   0.003 alpha=0.06787 ||dh||/(pi^2 sqrt(alpha))=0.3448  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=   0.001 alpha=0.03200 ||dh||/(pi^2 sqrt(alpha))=0.3145  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 5 d=  0.0001 alpha=0.00320 ||dh||/(pi^2 sqrt(alpha))=0.1944  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=     0.5 alpha=0.75650 ||dh||/(pi^2 sqrt(alpha))=0.3812  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=     0.1 alpha=0.49858 ||dh||/(pi^2 sqrt(alpha))=0.3804  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=    0.03 alpha=0.27768 ||dh||/(pi^2 sqrt(alpha))=0.3767  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=    0.01 alpha=0.15330 ||dh||/(pi^2 sqrt(alpha))=0.3689  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=   -0.01 alpha=0.15330 ||dh||/(pi^2 sqrt(alpha))=0.3689  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=   0.003 alpha=0.08244 ||dh||/(pi^2 sqrt(alpha))=0.3603  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=   0.001 alpha=0.04657 ||dh||/(pi^2 sqrt(alpha))=0.3525  ||dG||/(pi sqrt(alpha/2))=1.000000
+stage 7 d=  0.0001 alpha=0.01123 ||dh||/(pi^2 sqrt(alpha))=0.3350  ||dG||/(pi sqrt(alpha/2))=1.000000
+largest ratio in (A.2): 0.3946785536529433

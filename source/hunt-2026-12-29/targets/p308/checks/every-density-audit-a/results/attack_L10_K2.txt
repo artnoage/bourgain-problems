@@ -1,0 +1,21 @@
+grad check -11.849975075639563 -11.849975090212148 n 348 nz 72
+  it 100 max|G_v(Y,f)| 3.59e-03  max|G_v2(Yp,fp)| 3.06e-02  time 21
+  it 200 max|G_v(Y,f)| 2.32e-03  max|G_v2(Yp,fp)| 2.41e-02  time 48
+  it 300 max|G_v(Y,f)| 1.68e-03  max|G_v2(Yp,fp)| 2.30e-02  time 69
+  it 400 max|G_v(Y,f)| 1.28e-03  max|G_v2(Yp,fp)| 2.23e-02  time 82
+  it 500 max|G_v(Y,f)| 1.65e-03  max|G_v2(Yp,fp)| 2.18e-02  time 102
+  it 600 max|G_v(Y,f)| 1.63e-03  max|G_v2(Yp,fp)| 2.19e-02  time 129
+  it 700 max|G_v(Y,f)| 1.59e-03  max|G_v2(Yp,fp)| 2.18e-02  time 161
+  it 800 max|G_v(Y,f)| 1.51e-03  max|G_v2(Yp,fp)| 2.18e-02  time 181
+  it 900 max|G_v(Y,f)| 1.39e-03  max|G_v2(Yp,fp)| 2.16e-02  time 203
+  it 1000 max|G_v(Y,f)| 1.12e-03  max|G_v2(Yp,fp)| 2.13e-02  time 232
+  it 1100 max|G_v(Y,f)| 1.03e-03  max|G_v2(Yp,fp)| 2.13e-02  time 265
+  it 1200 max|G_v(Y,f)| 1.01e-03  max|G_v2(Yp,fp)| 2.13e-02  time 302
+  it 1300 max|G_v(Y,f)| 8.94e-04  max|G_v2(Yp,fp)| 2.13e-02  time 324
+  it 1400 max|G_v(Y,f)| 6.99e-04  max|G_v2(Yp,fp)| 2.12e-02  time 345
+  it 1500 max|G_v(Y,f)| 6.70e-04  max|G_v2(Yp,fp)| 2.11e-02  time 368
+  it 1600 max|G_v(Y,f)| 6.66e-04  max|G_v2(Yp,fp)| 2.11e-02  time 393
+  it 1700 max|G_v(Y,f)| 6.43e-04  max|G_v2(Yp,fp)| 2.11e-02  time 408
+  it 1800 max|G_v(Y,f)| 6.13e-04  max|G_v2(Yp,fp)| 2.12e-02  time 432
+  it 1900 max|G_v(Y,f)| 6.01e-04  max|G_v2(Yp,fp)| 2.12e-02  time 456
+  it 2000 max|G_v(Y,f)| 5.89e-04  max|G_v2(Yp,fp)| 2.12e-02  time 469

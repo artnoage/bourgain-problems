@@ -1,0 +1,14 @@
+E 0.00 a 1.30 q 3: G_q(a) = 2.4242
+two-valued q=3             L=9 n=264: (7.1) dev 2.7e-16, (7.2) rel dev 7.1e-11, min E-form 0.0245 (c5 L^-3 = 1.2e-07), max slope near 0: -0.0325, #neg monotone True (11..152), |bad u|(delta=1e-3) = 0.277
+same, nu=0                 L=9 n=264: (7.1) dev 2.8e-16, (7.2) rel dev 7.4e-11, min E-form 0.0424 (c5 L^-3 = 1.2e-07), max slope near 0: -0.0223, #neg monotone True (11..151), |bad u|(delta=1e-3) = 0.350
+E 0.00 a -2.20 q 5: G_q(a) = 0.4494
+two-valued q=5             L=9 n=264: (7.1) dev 5.8e-16, (7.2) rel dev 6.7e-11, min E-form 0.0131 (c5 L^-3 = 6.2e-11), max slope near 0: -0.00614, #neg monotone True (114..209), |bad u|(delta=1e-3) = 0.567
+same, nu=0                 L=9 n=264: (7.1) dev 4.4e-16, (7.2) rel dev 6.8e-11, min E-form 0.00801 (c5 L^-3 = 6.2e-11), max slope near 0: -0.01, #neg monotone True (115..211), |bad u|(delta=1e-3) = 0.529
+E 1.70 a 0.40 q 7: G_q(a) = -9.2629
+two-valued q=7             L=9 n=264: (7.1) dev 4.2e-16, (7.2) rel dev 4.7e-10, min E-form 0.00284 (c5 L^-3 = 9.3e-12), max slope near 0: 0.00202, #neg monotone True (138..255), |bad u|(delta=1e-3) = 0.564
+same, nu=0                 L=9 n=264: (7.1) dev 3.3e-16, (7.2) rel dev 4.3e-10, min E-form 0.00464 (c5 L^-3 = 9.3e-12), max slope near 0: -0.00102, #neg monotone True (138..255), |bad u|(delta=1e-3) = 0.619
+E 0.00 a 0.90 q 9: G_q(a) = 17.1178
+two-valued q=9             L=9 n=264: (7.1) dev 2.8e-16, (7.2) rel dev 7.5e-10, min E-form 0.000242 (c5 L^-3 = 9.8e-14), max slope near 0: 0.000669, #neg monotone True (13..144), |bad u|(delta=1e-3) = 0.806
+same, nu=0                 L=9 n=264: (7.1) dev 1.2e-16, (7.2) rel dev 1.1e-09, min E-form 0.000283 (c5 L^-3 = 9.8e-14), max slope near 0: 0.000759, #neg monotone True (13..144), |bad u|(delta=1e-3) = 0.836
+flat band b_1=E, nu=0      L=9 n=264: (7.1) dev 6.4e-16, (7.2) rel dev 7.5e-11, min E-form 0.0858 (c5 L^-3 = 2e-07), max slope near 0: -0.0813, #neg monotone True (17..160), |bad u|(delta=1e-3) = 0.280
+flat band b_1=E, nu=.5     L=9 n=264: (7.1) dev 4.1e-16, (7.2) rel dev 7.1e-11, min E-form 0.236 (c5 L^-3 = 2e-07), max slope near 0: -0.305, #neg monotone True (18..162), |bad u|(delta=1e-3) = 0.215

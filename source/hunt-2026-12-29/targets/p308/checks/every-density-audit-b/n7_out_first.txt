@@ -1,0 +1,15 @@
+L= 5 nu=1.00 eps=6.7e-03 normal  |G_ZZ|_max=2.6e+00 |X0|=2.91e+01 : identities (I1) 4e-116 (I2) 6e-116 (I3) 6e-113 ; Lemma 6.2, left/right: 3.2e-02  2.4e+00  8.2e-05
+L= 5 nu=1.00 eps=6.7e-03 big     |G_ZZ|_max=1.3e-08 |X0|=8.10e+01 : identities (I1) 8e-110 (I2) 1e-109 (I3) 1e-106 ; Lemma 6.2, left/right: 9.0e-02  6.7e+00  7.5e-05
+L= 5 nu=1.00 eps=6.7e-03 corner  |G_ZZ|_max=1.9e+00 |X0|=6.82e+01 : identities (I1) 2e-104 (I2) 4e-104 (I3) 1e-95 ; Lemma 6.2, left/right: 7.5e-02  5.6e+00  1.3e-04
+L= 7 nu=1.00 eps=9.1e-04 normal  |G_ZZ|_max=1.4e+00 |X0|=1.51e+01 : identities (I1) 4e-116 (I2) 6e-116 (I3) 2e-112 ; Lemma 6.2, left/right: 8.3e-04  4.5e-01  2.9e-05
+L= 7 nu=1.00 eps=9.1e-04 big     |G_ZZ|_max=1.7e-08 |X0|=1.56e+01 : identities (I1) 8e-109 (I2) 1e-108 (I3) 2e-104 ; Lemma 6.2, left/right: 8.4e-04  4.7e-01  2.7e-05
+L= 7 nu=1.00 eps=9.1e-04 corner  |G_ZZ|_max=1.7e+00 |X0|=4.46e+01 : identities (I1) 9e-105 (I2) 1e-104 (I3) 8e-96 ; Lemma 6.2, left/right: 2.5e-03  1.3e+00  2.2e-05
+L= 9 nu=1.00 eps=1.2e-04 normal  |G_ZZ|_max=1.5e+00 |X0|=3.12e+01 : identities (I1) 6e-116 (I2) 9e-116 (I3) 2e-111 ; Lemma 6.2, left/right: 8.6e-05  3.5e-01  1.1e-06
+L= 9 nu=1.00 eps=1.2e-04 big     |G_ZZ|_max=1.2e-08 |X0|=2.66e+01 : identities (I1) 3e-109 (I2) 5e-109 (I3) 5e-104 ; Lemma 6.2, left/right: 7.3e-05  3.0e-01  1.8e-06
+L= 9 nu=1.00 eps=1.2e-04 corner  |G_ZZ|_max=2.1e+00 |X0|=3.33e+01 : identities (I1) 3e-103 (I2) 5e-103 (I3) 6e-92 ; Lemma 6.2, left/right: 9.1e-05  3.7e-01  1.2e-06
+L= 7 nu=1.60 eps=1.4e-05 normal  |G_ZZ|_max=1.8e+00 |X0|=1.52e+02 : identities (I1) 5e-117 (I2) 4e-117 (I3) 4e-112 ; Lemma 6.2, left/right: 1.5e-05  5.6e-01  2.9e-08
+L= 7 nu=1.60 eps=1.4e-05 big     |G_ZZ|_max=1.3e-08 |X0|=1.90e-01 : identities (I1) 4e-110 (I2) 3e-110 (I3) 4e-105 ; Lemma 6.2, left/right: 1.9e-08  7.0e-04  6.6e-06
+L= 7 nu=1.60 eps=1.4e-05 corner  |G_ZZ|_max=1.4e+00 |X0|=3.04e+02 : identities (I1) 6e-105 (I2) 5e-105 (I3) 9e-95 ; Lemma 6.2, left/right: 3.1e-05  1.1e+00  3.4e-08
+L= 9 nu=1.60 eps=5.6e-07 normal  |G_ZZ|_max=1.6e+00 |X0|=1.82e+02 : identities (I1) 5e-117 (I2) 4e-117 (I3) 9e-111 ; Lemma 6.2, left/right: 1.5e-07  1.4e-01  6.8e-10
+L= 9 nu=1.60 eps=5.6e-07 big     |G_ZZ|_max=1.1e-08 |X0|=2.11e+03 : identities (I1) 8e-110 (I2) 6e-110 (I3) 4e-103 ; Lemma 6.2, left/right: 1.8e-06  1.6e+00  1.8e-10
+L= 9 nu=1.60 eps=5.6e-07 corner  |G_ZZ|_max=1.9e+00 |X0|=9.04e+01 : identities (I1) 3e-111 (I2) 3e-111 (I3) 2e-98 ; Lemma 6.2, left/right: 7.5e-08  6.7e-02  8.7e-10

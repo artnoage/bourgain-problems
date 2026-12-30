@@ -1,0 +1,20 @@
+L=3 |Z|=20 |B|=24  counts {'bad': 129, 'test': 81, 'narrow': 3}
+  I1a max abs. error of the rank one formula  1.21e-15
+  I1b min of max_z Im K_eta(z,z) * 4|Z|eta     6.894  (claim >= 1)
+  I2  min (Im zeta - |d|^2)/Im zeta            -2.71e-84 (claim >= 0)
+  I3  max |u-zeta^eta|/(16|Z|eta|d_z1|^2)      0.033  (claim <= 1)
+L=4 |Z|=28 |B|=32  counts {'bad': 65, 'test': 46, 'narrow': 5}
+  I1a max abs. error of the rank one formula  9.30e-19
+  I1b min of max_z Im K_eta(z,z) * 4|Z|eta     13.534  (claim >= 1)
+  I2  min (Im zeta - |d|^2)/Im zeta            -5.15e-83 (claim >= 0)
+  I3  max |u-zeta^eta|/(16|Z|eta|d_z1|^2)      0.082  (claim <= 1)
+  I5 interval   eta=1e-03  random max 3.79e-02 (real:2.1e-02 weak:3.8e-02 absorb:0.0e+00 force:1.8e-04 force+abs:0.0e+00)  after climbing 7.34e-02  compare |Z|eta=1.2e-02 eta^(1/5)=2.5e-01
+  I5 interval   eta=1e-05  random max 4.77e-04 (real:2.2e-04 weak:4.8e-04 absorb:0.0e+00 force:1.0e-04 force+abs:0.0e+00)  after climbing 7.94e-04  compare |Z|eta=1.2e-04 eta^(1/5)=1.0e-01
+  I5 interval   eta=1e-07  random max 3.12e-06 (real:3.1e-06 weak:2.1e-06 absorb:0.0e+00 force:1.6e-08 force+abs:0.0e+00)  after climbing 6.31e-06  compare |Z|eta=1.2e-06 eta^(1/5)=4.0e-02
+  I5 Cantor(4)  eta=1e-03  random max 3.56e-02 (real:3.1e-02 weak:3.6e-02 absorb:0.0e+00 force:6.0e-04 force+abs:1.3e-05)  after climbing 6.21e-02  compare |Z|eta=1.2e-02 eta^(1/5)=2.5e-01
+  I5 Cantor(4)  eta=1e-05  random max 4.99e-04 (real:2.3e-04 weak:5.0e-04 absorb:0.0e+00 force:3.1e-06 force+abs:0.0e+00)  after climbing 1.05e-03  compare |Z|eta=1.2e-04 eta^(1/5)=1.0e-01
+  I5 Cantor(4)  eta=1e-07  random max 5.85e-07 (real:0.0e+00 weak:5.8e-07 absorb:0.0e+00 force:0.0e+00 force+abs:0.0e+00)  after climbing 1.66e-05  compare |Z|eta=1.2e-06 eta^(1/5)=4.0e-02
+
+real	0m49.138s
+user	0m42.190s
+sys	0m0.212s

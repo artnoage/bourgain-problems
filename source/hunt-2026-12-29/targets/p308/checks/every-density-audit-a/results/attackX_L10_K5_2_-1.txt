@@ -1,0 +1,8 @@
+grad check 2.7392078851828927 2.739207868887475 n 300 nz 60
+  it 100 max|G_v(Y,f)| 3.90e-03  max|G_v2(Yp,fp)| 3.79e-02  time 12
+  it 200 max|G_v(Y,f)| 2.48e-03  max|G_v2(Yp,fp)| 3.85e-02  time 23
+  it 300 max|G_v(Y,f)| 2.96e-03  max|G_v2(Yp,fp)| 3.86e-02  time 33
+  it 400 max|G_v(Y,f)| 3.73e-03  max|G_v2(Yp,fp)| 3.84e-02  time 44
+  it 500 max|G_v(Y,f)| 4.36e-03  max|G_v2(Yp,fp)| 3.83e-02  time 54
+  it 600 max|G_v(Y,f)| 4.78e-03  max|G_v2(Yp,fp)| 3.84e-02  time 65
+X=2 X'=-1 L 10 K 5 seed 1: max|G_v(Y,f)| = 4.782e-03, max|G_v''(Y',f')| = 3.841e-02, J = 8.952e-03, ||Theta|| = 6.76e+04, it 600

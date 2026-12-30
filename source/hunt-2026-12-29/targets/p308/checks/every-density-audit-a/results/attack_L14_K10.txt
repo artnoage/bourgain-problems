@@ -1,0 +1,9 @@
+grad check -4.978008040446014 -4.978008039188437 n 372 nz 72
+  it 100 max|G_v(Y,f)| 2.01e-02  max|G_v2(Yp,fp)| 3.69e-02  time 71
+  it 200 max|G_v(Y,f)| 2.04e-02  max|G_v2(Yp,fp)| 3.72e-02  time 112
+  it 300 max|G_v(Y,f)| 1.81e-02  max|G_v2(Yp,fp)| 3.72e-02  time 159
+  it 400 max|G_v(Y,f)| 1.60e-02  max|G_v2(Yp,fp)| 3.71e-02  time 209
+  it 500 max|G_v(Y,f)| 1.35e-02  max|G_v2(Yp,fp)| 3.71e-02  time 293
+  it 600 max|G_v(Y,f)| 9.35e-03  max|G_v2(Yp,fp)| 3.71e-02  time 373
+  it 700 max|G_v(Y,f)| 7.04e-03  max|G_v2(Yp,fp)| 3.71e-02  time 426
+  it 800 max|G_v(Y,f)| 7.09e-03  max|G_v2(Yp,fp)| 3.72e-02  time 505

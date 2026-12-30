@@ -1,0 +1,39 @@
+no gaps   h*(0)/pi ~ 0.0000+1.0000i
+   eps=2^-8  s_0/sigma=2e+01  share N ok 1.000   sup_X 0.0017 at X=-1.6e+02+1.6e+02i   adversarial 0.0017
+   eps=2^-14  s_0/sigma=1e+02  share N ok 1.000   sup_X 0.0000 at X=-1.3e+03+1.3e+03i   adversarial 0.0000
+   eps=2^-20  s_0/sigma=1e+03  share N ok 1.000   sup_X 0.0000 at X=1.0e+04+1.0e+04i   adversarial 0.0000
+   eps=2^-26  s_0/sigma=8e+03  share N ok 1.000   sup_X 0.0000 at X=-8.2e+04+8.2e+04i   adversarial 0.0000
+   eps=2^-32  s_0/sigma=7e+04  share N ok 1.000   sup_X 0.0000 at X=-6.6e+05+6.6e+05i   adversarial 0.0000
+   eps=2^-40  s_0/sigma=1e+06  share N ok 1.000   sup_X 0.0000 at X=-1.0e+07+1.0e-06i   adversarial 0.0000
+g_n = 1/(n+2)   h*(0)/pi ~ 0.0199+0.9788i
+   eps=2^-8  s_0/sigma=2e+01  share N ok 1.000   sup_X 0.3513 at X=-1.6e+02+1.0e-06i   adversarial 0.3513
+   eps=2^-14  s_0/sigma=1e+02  share N ok 1.000   sup_X 0.2057 at X=-5.8e+02+1.0e-06i   adversarial 0.2170
+   eps=2^-20  s_0/sigma=1e+03  share N ok 0.979   sup_X 0.2277 at X=-1.0e+04+1.0e-06i   adversarial 0.2347
+   eps=2^-26  s_0/sigma=8e+03  share N ok 0.973   sup_X 0.1833 at X=-8.2e+04+1.0e-06i   adversarial 0.1912
+   eps=2^-32  s_0/sigma=7e+04  share N ok 0.981   sup_X 0.1595 at X=6.6e+05+1.0e-06i   adversarial 0.1666
+   eps=2^-40  s_0/sigma=1e+06  share N ok 0.985   sup_X 0.1356 at X=-1.0e+07+1.0e-06i   adversarial 0.1398
+g_n = 1/sqrt(n+2)   h*(0)/pi ~ -0.0629+0.8369i
+   eps=2^-8  s_0/sigma=2e+01  share N ok 1.000   sup_X 0.6139 at X=8.4e+01+1.0e-06i   adversarial 0.6139
+   eps=2^-14  s_0/sigma=1e+02  share N ok 0.864   sup_X 0.5137 at X=-5.8e+02+1.0e-06i   adversarial 0.5606
+   eps=2^-20  s_0/sigma=1e+03  share N ok 0.829   sup_X 0.5509 at X=-1.0e+04+1.0e-06i   adversarial 0.5615
+   eps=2^-26  s_0/sigma=8e+03  share N ok 0.830   sup_X 0.5524 at X=-8.2e+04+1.0e-06i   adversarial 0.5761
+   eps=2^-32  s_0/sigma=7e+04  share N ok 0.859   sup_X 0.4168 at X=6.6e+05+1.0e-06i   adversarial 0.4456
+   eps=2^-40  s_0/sigma=1e+06  share N ok 0.879   sup_X 0.4751 at X=-1.0e+07+1.0e-06i   adversarial 0.4908
+g_n = 2^(-n/8)   h*(0)/pi ~ 0.0252+0.9951i
+   eps=2^-8  s_0/sigma=2e+01  share N ok 1.000   sup_X 0.7064 at X=-8.4e+01+1.0e-06i   adversarial 0.7064
+   eps=2^-14  s_0/sigma=1e+02  share N ok 0.913   sup_X 0.4779 at X=-5.8e+02+1.0e-06i   adversarial 0.5139
+   eps=2^-20  s_0/sigma=1e+03  share N ok 0.945   sup_X 0.4174 at X=-1.0e+04+1.0e-06i   adversarial 0.4289
+   eps=2^-26  s_0/sigma=8e+03  share N ok 0.969   sup_X 0.2585 at X=-8.2e+04+1.0e-06i   adversarial 0.2680
+   eps=2^-32  s_0/sigma=7e+04  share N ok 0.989   sup_X 0.1521 at X=6.6e+05+1.0e-06i   adversarial 0.1576
+   eps=2^-40  s_0/sigma=1e+06  share N ok 0.997   sup_X 0.0719 at X=-1.0e+07+1.0e-06i   adversarial 0.0732
+g_n = 0.3 (0 is NOT a density point)   h*(0)/pi ~ -0.1246+0.6325i
+   eps=2^-8  s_0/sigma=2e+01  share N ok 1.000   sup_X 0.6522 at X=-8.4e+01+1.0e-06i   adversarial 0.6536
+   eps=2^-14  s_0/sigma=1e+02  share N ok 0.808   sup_X 0.6799 at X=-2.5e+01+1.0e-06i   adversarial 0.7014
+   eps=2^-20  s_0/sigma=1e+03  share N ok 0.701   sup_X 0.6094 at X=-1.0e+04+1.0e-06i   adversarial 0.6299
+   eps=2^-26  s_0/sigma=8e+03  share N ok 0.685   sup_X 0.6212 at X=4.8e+04+1.0e-06i   adversarial 0.6575
+   eps=2^-32  s_0/sigma=7e+04  share N ok 0.696   sup_X 0.5807 at X=3.6e+05+1.0e-06i   adversarial 0.6107
+   eps=2^-40  s_0/sigma=1e+06  share N ok 0.700   sup_X 0.6524 at X=-1.0e+07+1.0e-06i   adversarial 0.6718
+
+real	10m30.961s
+user	10m31.085s
+sys	0m0.012s

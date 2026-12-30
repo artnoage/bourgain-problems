@@ -1,0 +1,11 @@
+L= 8 nu=0.8 eps=1.7e-03 sigma=2.8e-06 normal |V*|=264 : |X_0| = 1.245e+02 (radius of the ball 4e-113)   relative difference, max over s=0,s0,-s0:  X 1.1e-16   t 4.2e-15
+L= 8 nu=0.8 eps=1.7e-03 sigma=2.8e-06 corner |V*|=264 : |X_0| = 4.415e+01 (radius of the ball 5e-113)   relative difference, max over s=0,s0,-s0:  X 1.9e-13   t 1.8e-12
+L=10 nu=1.0 eps=4.5e-05 sigma=2.1e-09 normal |V*|=416 : |X_0| = 9.697e+01 (radius of the ball 3e-110)   relative difference, max over s=0,s0,-s0:  X 1.1e-15   t 1.2e-15
+L=10 nu=1.0 eps=4.5e-05 sigma=2.1e-09 corner |V*|=416 : |X_0| = 2.032e+02 (radius of the ball 3e-110)   relative difference, max over s=0,s0,-s0:  X 3.1e-15   t 1.9e-13
+L=12 nu=0.8 eps=6.8e-05 sigma=4.6e-09 normal |V*|=600 : |X_0| = 2.541e+02 (radius of the ball 3e-110)   relative difference, max over s=0,s0,-s0:  X 1.1e-15   t 5.7e-16
+L=12 nu=0.8 eps=6.8e-05 sigma=4.6e-09 corner |V*|=600 : |X_0| = 2.862e+02 (radius of the ball 3e-110)   relative difference, max over s=0,s0,-s0:  X 1.1e-15   t 9.9e-14
+L=10 nu=2.0 eps=2.1e-09 sigma=4.2e-18 normal |V*|=416 : |X_0| = 3.077e+02 (radius of the ball 3e-102)   relative difference, max over s=0,s0,-s0:  X 6.0e-15   t 6.4e-15
+L=10 nu=2.0 eps=2.1e-09 sigma=4.2e-18 corner |V*|=416 : |X_0| = 1.597e+03 (radius of the ball 3e-102)   relative difference, max over s=0,s0,-s0:  X 2.1e-15   t 1.2e-13
+L=12 nu=1.6 eps=4.6e-09 sigma=2.1e-17 normal |V*|=600 : |X_0| = 2.104e+02 (radius of the ball 1e-102)   relative difference, max over s=0,s0,-s0:  X 2.4e-15   t 2.4e-15
+L=12 nu=1.6 eps=4.6e-09 sigma=2.1e-17 corner |V*|=600 : |X_0| = 6.872e+02 (radius of the ball 1e-102)   relative difference, max over s=0,s0,-s0:  X 3.7e-15   t 2.5e-13
+finished

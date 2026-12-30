@@ -1,0 +1,10 @@
+(9.4), a^{-1}=-G(1,n), (9.2): max errors [np.float64(4.416138377885688e-09), np.float64(1.5654240959871644e-11), np.float64(1.9444004710779586e-11)]
+Lemma 9.2: d=0.05  max over x,y,t of P*t/(8D0) = 0.204 (must be <=1)
+Lemma 9.2: d=0.50  max over x,y,t of P*t/(8D0) = 0.263 (must be <=1)
+Lemma 9.2: d=3.00  max over x,y,t of P*t/(8D0) = 0.230 (must be <=1)
+Theorem 10.1, E=0
+  uniform [4,5]      log(1/zeta) = 0.11365   gamma_W, W=3,4,6,8: [1.15218 0.67865 0.67797 0.67779]
+  uniform [4,4.1]    log(1/zeta) = 0.01237   gamma_W, W=3,4,6,8: [0.98442 0.2228  0.22209 0.22246]
+  uniform [4,4.01]   log(1/zeta) = 0.00125   gamma_W, W=3,4,6,8: [0.96453 0.0708  0.07072 0.07093]
+  uniform +-[4,4.1]  log(1/zeta) = 0.01237   gamma_W, W=3,4,6,8: [1.35711 1.34924 1.34127 1.33767]
+  uniform [4,8]      log(1/zeta) = 0.36651   gamma_W, W=3,4,6,8: [1.52081 1.25156 1.2488  1.24415]

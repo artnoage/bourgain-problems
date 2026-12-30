@@ -1,0 +1,4 @@
+L 26 K 5 nu 0.80 eps 9.3e-10 sigma 8.6e-19 ||A0^-1|| 6.5 c_Phi 0.915 pools 1500 3000 (112 s)
+  rand1    start theta 0.1053(+-0.0022) | after 200 steps: train 0.1772, TEST 0.1738(+-0.0034), med|mu| 8.4e-02, med|X| 2.9e+03, E t^2 8.0e-09 med t^2 8.0e-09, ||Theta|| 6.9e+02, 165 s
+  zero     start theta 0.0574(+-0.0025) | after 200 steps: train 0.1877, TEST 0.1839(+-0.0032), med|mu| 1.1e-01, med|X| 4.0e+03, E t^2 1.6e-08 med t^2 1.6e-08, ||Theta|| 2.9e+02, 152 s
+  closed   start theta 0.1772(+-0.0034) | after 200 steps: train 0.1796, TEST 0.1773(+-0.0034), med|mu| 8.6e-02, med|X| 2.9e+03, E t^2 3.4e-11 med t^2 3.4e-11, ||Theta|| 3.7e+02, 147 s

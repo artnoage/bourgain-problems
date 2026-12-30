@@ -1,0 +1,28 @@
+(A.4): max of the conditional 1/2-moments 2.559 <= C_9 = 5.657
+zeta(E_*) = 0.8926
+l=1 keep=1.00: max_u E|G_B(0,u)| = 8.348e-02 <= series 3.823e+01 <= kappa_l 1.381e+02
+l=1 keep=0.85: max_u E|G_B(0,u)| = 8.319e-02 <= series 3.823e+01 <= kappa_l 1.381e+02
+l=2 keep=1.00: max_u E|G_B(0,u)| = 3.282e-02 <= series 3.743e+01 <= kappa_l 1.849e+02
+l=2 keep=0.85: max_u E|G_B(0,u)| = 3.091e-02 <= series 3.743e+01 <= kappa_l 1.849e+02
+l=3 keep=1.00: max_u E|G_B(0,u)| = 1.383e-02 <= series 3.636e+01 <= kappa_l 2.200e+02
+l=3 keep=0.85: max_u E|G_B(0,u)| = 1.256e-02 <= series 3.636e+01 <= kappa_l 2.200e+02
+l=5 keep=1.00: max_u E|G_B(0,u)| = 2.753e-03 <= series 3.368e+01 <= kappa_l 2.629e+02
+l=5 keep=0.85: max_u E|G_B(0,u)| = 1.721e-03 <= series 3.368e+01 <= kappa_l 2.629e+02
+l=8 keep=1.00: max_u E|G_B(0,u)| = 2.917e-04 <= series 2.897e+01 <= kappa_l 2.804e+02
+l=8 keep=0.85: max_u E|G_B(0,u)| = 9.756e-05 <= series 2.897e+01 <= kappa_l 2.804e+02
+Cauchy density, E=0: e(E)=1.414, best value of the bound in A.4: 2.273, q(E)=217
+Cauchy density, E=10: e(E)=0.3308, best value of the bound in A.4: 0.897, q(E)=50.7
+Cauchy density, E=100: e(E)=0.1005, best value of the bound in A.4: 0.2837, q(E)=15.4
+Cauchy density, E=1000: e(E)=0.03164, best value of the bound in A.4: 0.08991, q(E)=4.85
+Cauchy density, E=10000: e(E)=0.01, best value of the bound in A.4: 0.02824, q(E)=1.53
+rho uniform on [4,5]: gamma_W(E) (E=-0.5: dist 4.5; 0: dist 4; 0.5,1: dist < 4)
+W= 3  E=-0.5: 1.3131; E= 0.0: 1.1514; E= 0.2: 1.0570; E= 0.5: 0.9514; E= 1.0: 0.6712;
+W= 6  E=-0.5: 0.9544; E= 0.0: 0.6789; E= 0.2: 0.4692; E= 0.5: 0.0460; E= 1.0: 0.0044;
+W=12  E=-0.5: 0.9535; E= 0.0: 0.6777; E= 0.2: 0.4658; E= 0.5: 0.0260; E= 1.0: 0.0051;
+W=18  E=-0.5: 0.9526; E= 0.0: 0.6747; E= 0.2: 0.4657; E= 0.5: 0.0176; E= 1.0: 0.0049;
+log(1/zeta(0)) = 0.1136
+rho uniform on [0,1], large |E|: gamma_W(E) and log(1/q(E))
+E=10 W=3: 1.996; W=8: 1.996;  log(1/q)=-4.479
+E=100 W=3: 4.580; W=8: 4.580;  log(1/q)=-3.304
+E=10000 W=3: 9.210; W=8: 9.210;  log(1/q)=-0.999
+E=1e+06 W=3: 13.816; W=8: 13.816;  log(1/q)=1.304

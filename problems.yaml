@@ -3744,7 +3744,7 @@ problems:
   paper: Bourgain, arXiv:1305.0176 (2013)
   status: OPEN
   status_label: OPEN
-  our_progress: 'partial (passed three hostile audits, paper of 30 December 2026): gamma_W(E) >= c W^{-C} for the smallest non-negative Lyapunov exponent on the periodic strip of width W, if the site density is bounded, has a finite moment of some positive order and is bounded below on an interval of a fixed length around the energy; this covers every Gaussian law, at every disorder strength and every real energy; and inf_W gamma_W(E) > 0 if the planar model satisfies the fractional moment criterion in one box, which holds at large disorder, large energy and near and beyond the outer edges of the spectrum; general bounded densities at weak or moderate disorder, Bernoulli laws and the conjectured lower bound c/W stay open'
+  our_progress: 'partial (passed hostile audits; the independent reconstruction is not finished): gamma_W(E) >= c W^{-150} for the smallest non-negative Lyapunov exponent on the periodic strip of width W, for every bounded site density with a finite moment of some positive order, every W >= 3 and every real energy E, with c independent of E; this answers the question for such densities; and inf_W gamma_W(E) > 0 if the planar model satisfies the fractional moment criterion in one box, which holds at large disorder, large energy and the outer edges of the spectrum; singular laws such as Bernoulli, densities without such a moment and the expected order 1/W stay open'
   slug: polynomial-w-lower-bound-strip-lyapunov-exponent
   pdf: problems/p308-polynomial-w-lower-bound-strip-lyapunov-exponent/problem.pdf
   solution: ''

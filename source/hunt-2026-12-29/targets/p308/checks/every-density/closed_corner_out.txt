@@ -1,0 +1,11 @@
+geometry K-cell ok: True  |V| = 1969  |Z| = 128
+geometry after one cut ok: True  removed = front: True  new front contains a_i: True
+eta=1e-02: max|G(y,x)| on Y x f_c = 1.71e+00; deviation of G_ff from alternating rank one 5.82e-02 (gamma=0.80); sides 8.25e-01; |y_w|<= 5.56e-01|w|, |Theta y_w+q_w| <= 4.73e-01|w|
+     other corners, max|G(y,x)|: ['5.25', '4.99', '3.85']
+     after the cut: min over 6 random v of max|G(y,x)| on Y+ x f+ = 2.917
+eta=1e-04: max|G(y,x)| on Y x f_c = 5.21e-01; deviation of G_ff from alternating rank one 1.72e-04 (gamma=0.14); sides 4.46e-01; |y_w|<= 4.52e-03|w|, |Theta y_w+q_w| <= 3.33e-03|w|
+     other corners, max|G(y,x)|: ['3.63', '4.43', '3.14']
+     after the cut: min over 6 random v of max|G(y,x)| on Y+ x f+ = 2.327
+eta=1e-06: max|G(y,x)| on Y x f_c = 3.13e-01; deviation of G_ff from alternating rank one 1.82e-06 (gamma=0.12); sides 1.06e-01; |y_w|<= 3.72e-05|w|, |Theta y_w+q_w| <= 4.46e-05|w|
+     other corners, max|G(y,x)|: ['3.93', '4.22', '3.38']
+     after the cut: min over 6 random v of max|G(y,x)| on Y+ x f+ = 2.319
