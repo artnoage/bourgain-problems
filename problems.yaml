@@ -4832,11 +4832,11 @@ problems:
   year: 2017
   paper: Bourgain, J. Stat. Phys. 172 (2018)
   status: SOLVED
-  status_label: 'SOLVED (claimed; unrefereed): negative as stated, positive for finite-range Gaussian media'
+  status_label: 'SOLVED (claimed; unrefereed): negative as stated, positive for finite range of dependence'
   our_progress: ''
   slug: ''
   pdf: ''
-  solution: 'Answered (claimed): false as stated, and true for Gaussian media of finite range. For every d ≥ 2 there are smooth Gaussian media with integrable correlations, arbitrarily close to the identity, for which no choice of constant tensors gives the error ε^(2d−η) for every η > 0: Y. Hu, hexagon:2612.05313v1, Theorem 1.1. For symmetric Gaussian media of finite range, at every ellipticity contrast, the error is at most Cε^(2d) log^(2d+1)(2/ε): Y. Hu, hexagon:2612.05308v1, Theorem 1.1. Both 21 December 2026, unrefereed, proofs checked by this project (our check). Not settled: Bourgain''s own lattice model (i.i.d. coefficients on Z^d) at general contrast'
+  solution: 'Answered (claimed): false as stated, and true for media with finite range of dependence. For every d ≥ 2 there are smooth Gaussian media with integrable correlations, arbitrarily close to the identity, for which no choice of constant tensors gives the error ε^(2d−η) for every η > 0: Y. Hu, hexagon:2612.05313v1, Theorem 1.1. For symmetric Gaussian media of finite range, at every ellipticity contrast, the error is at most Cε^(2d) log^(2d+1)(2/ε): Y. Hu, hexagon:2612.05308v1, Theorem 1.1. Both 21 December 2026, unrefereed, proofs checked by this project (our check). Bourgain''s own lattice model: for all symmetric fields with finite range of dependence on Z^d and on R^d, independent coefficients on Z^d included, this project proved the error Cε^(2d) log(2/ε) at every ellipticity contrast, and that on Z^d the logarithm is necessary in general (our paper, 30 December 2026, unrefereed, AI-generated, four AI audits). Open: the exact mixing condition'
 - id: P404
   title: Dimension-free r-variational bounds for general convex bodies outside 3/2 < p < 4
   area: Convex and metric geometry

@@ -1,0 +1,1622 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The Bourgain-Spencer expansion for random elliptic operators with finite range of dependence},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\X}{\mathbb X}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cY}{\mathcal Y}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\vf}{\varphi}
+\newcommand{\sq}{\square}
+\newcommand{\dbar}{\,\bar dp}
+\newcommand{\jb}[1]{\langle #1\rangle}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\Lm}[2]{\|#1\|_{L^{#2}}}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Ran}{Ran}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+
+\begin{document}
+
+\title[Random elliptic operators with finite range of dependence]{The Bourgain--Spencer expansion for random\\ elliptic operators with finite range of dependence}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 35B27; Secondary 35R60, 60K37}
+
+\keywords{Stochastic homogenization, random coefficients, averaged Green's function, higher-order homogenized equations, finite range of dependence, Bourgain--Spencer conjecture}
+
+\begin{abstract}
+Let $a$ be a stationary random field of symmetric matrices on $\Z^d$, $d\ge2$, with $\lambda\le a\le1$ and with finite range of dependence. Nothing else is assumed about its law. The averages of the solutions of $\nabla^*(a\nabla u)=\nabla^*f$ satisfy $\nabla^*\cB\nabla\,\E u=\nabla^*f$ with a translation invariant operator $\cB$. A conjecture of Bourgain and Spencer, in the form given by Duerinckx, Gloria and Lemm, says that under suitable mixing conditions the symbol $\cB(p)$ has an expansion at $p=0$ with an error $O(|p|^{2d-\eta})$ for every $\eta>0$. We prove this for every $\lambda>0$ with the error $O(|p|^{2d}\log(2+1/|p|))$, and we deduce homogenized equations for $\E u$ with the corresponding error. The same holds on $\R^d$. For $a=1-\delta\beta$ with independent identically distributed, bounded, non-constant $\beta(x)$ and small $\delta>0$ the logarithm cannot be removed. On $\Z^d$, if $a$ is a finite-range function of independent identically distributed variables, then the kernel of $\cB$ is $O(|x|^{-3d})$ up to a power of $\log|x|$. At small ellipticity contrast expansions of this type were first proved by Bourgain, and up to the order $2d$ by Kim and Lemm, Duerinckx, Lemm and Pagano, and Bhagwati and Lemm. For Gaussian media on $\R^d$ with finite range of dependence they were obtained at every contrast in two recent manuscripts, not yet peer reviewed, by Hu and by Jin. Our proof follows the scheme of Hu. Its main new part is a bound for the fluctuations of localized operators that uses only the independence at a distance: an exact formula for the change of scale, and a recursion over the scales which is started by monotonicity. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{ss:question}
+Let $a=(a(x))_{x\in\Z^d}$, $d\ge2$, be a random field of real symmetric $d\times d$ matrices with $\lambda\le a(x)\le1$ for a constant $\lambda\in(0,1)$, and suppose that its law is invariant under translations. Let $\nabla_ju(x)=u(x+e_j)-u(x)$, and let $\xi_j(p)=e^{ip_j}-1$, $p\in\T=(-\pi,\pi]^d$, be the symbol of $\nabla_j$. For $f\in\ell^2(\Z^d;\C^d)$ the equation
+\begin{equation}\label{eq:intro}
+\nabla^*(a\nabla u)=\nabla^*f\qquad\text{in }\Z^d
+\end{equation}
+has a solution with $\nabla u\in\ell^2$, which is unique up to constants. The averaged solution satisfies an elliptic equation as well, with a deterministic and translation invariant, but nonlocal operator. There is a Fourier multiplier $\cB$ with a matrix valued symbol $\cB(p)$, $\lambda\le\cB(p)\le1$, such that for all~$f$
+\begin{equation}\label{eq:averaged}
+\E[a\nabla u]=\cB\,\E[\nabla u],\qquad\text{hence}\qquad\nabla^*\cB\nabla\,\E u=\nabla^*f .
+\end{equation}
+Here $\nabla\E u$ stands for $\E[\nabla u]$, because $u$ is determined only up to a constant.
+This identity alone determines only the vectors $\cB(p)\xi(p)$. In this paper $\cB$ is always the operator defined in \eqref{defB}. The behaviour of $\cB(p)$ as $p\to0$ describes the averaged solution on large scales.
+
+Bourgain \cite{Bo} considered $a=1+\delta\sigma$, where the $\sigma(x)$ are independent, identically distributed and bounded, with mean $0$. He proved: for given $\eta>0$ and small $|\delta|$ the averaged operator has the form $\nabla^*(1+K_1)\nabla$, and the symbol of $K_1$ is $O(\delta|p|^{d-\eta})$. This has to be read modulo a Taylor polynomial at $p=0$; his proof gives the bound $O(|x|^{-2d+\eta})$ for the kernel of $K_1$. Kim and Lemm \cite{KL} improved this exponent to $-3d+\eta$ for $d\ge3$. Duerinckx, Gloria and Lemm \cite{DGL} call Bourgain's result surprising, because ``it goes beyond the expected accuracy suggested by recent results in quantitative stochastic homogenization''. They ask for the same regularity without the assumption of small contrast and for more general laws. Their formulation \cite[Conjecture~1.3]{DGL} is for random fields on $\R^d$:
+
+\begin{quote}
+\textbf{Conjecture} (Bourgain \& Spencer). ``Under suitable mixing conditions on the random coefficient field $a$, the operator $B$ defined in Lemma~1.1 can be written as $B=-\nabla\cdot B_0\nabla$ for some convolution operator $B_0$ on $L^2(\R^d)^d$ such that the Fourier symbol $\hat B_0$ is of H\"older class $C^{2d-\eta}$ at the origin for all $\eta>0$.''
+\end{quote}
+
+\noindent
+In our notation $B=\nabla^*\cB\nabla$ and $B_0=\cB$. The last property means that $\cB(p)$ is equal to a polynomial of degree less than $2d$ up to an error $O(|p|^{2d-\eta})$, see \cite[footnote to Proposition~2.1]{DGL}. By \cite[Proposition~2.1]{DGL} it is equivalent to the validity of a hierarchy of $2d$ homogenized equations for $\E\nabla u_\ve$, where $u_\ve$ is the solution for the field $a(\cdot/\ve)$, with an error $O(\ve^{2d-\eta})$.
+
+In this paper we prove the expansion at every ellipticity contrast for all symmetric fields with finite range of dependence, on $\Z^d$ and on $\R^d$. Instead of the factor $|p|^{-\eta}$ we lose only one logarithm, and we show that on $\Z^d$ this logarithm is necessary in general.
+
+\subsection{Results}\label{ss:results}
+Let $\X$ be $\Z^d$ or $\R^d$, $d\ge2$. We consider random fields $a=(a(x))_{x\in\X}$ of real symmetric $d\times d$ matrices with $\lambda\le a(x)\le1$, where $0<\lambda<1$, which for some $\rho\ge0$ have the following properties.
+\begin{itemize}
+\item[(S)] The law of $a$ is invariant under the translations by all $y\in\X$.
+\item[(F)] $(a(x))_{x\in E}$ and $(a(x))_{x\in F}$ are independent if the distance of the sets $E,F\subset\X$ is larger than~$\rho$.
+\end{itemize}
+If $\X=\R^d$, then $a$ is also assumed to be measurable in $(x,\omega)$. Nothing else is assumed about the law. A field with values between $\lambda'$ and $\Lambda'$ is reduced to this normalization by dividing it by $\Lambda'$.
+
+On $\Z^d$ independent identically distributed matrices $a(x)$ satisfy (F) with $\rho=0$. This contains Bourgain's $1+\delta\sigma$ whenever $|\delta|\|\sigma\|_\infty<1$, with $\lambda=\frac{1-|\delta|\|\sigma\|_\infty}{1+|\delta|\|\sigma\|_\infty}$ after normalization, and, with diagonal matrices, the random conductance model with independent identically distributed conductances on the edges of $\Z^d$. More generally, finite-range functions of independent identically distributed variables, as in Theorem~\ref{thm:C} below, satisfy (S) and (F). There are also other fields: Holroyd and Liggett \cite[Corollary~5]{HL} constructed stationary colourings of $\Z^d$ with finitely many colours and with finite range of dependence. An injective function of such a colouring is not a finite-range function of independent identically distributed variables, because on a line it would be a block factor, and no block factor is a colouring \cite[Proposition~2]{HL}.
+
+Let $\xi^\alpha=\prod_j\xi_j^{\alpha_j}$ and $|\alpha|=\sum_j\alpha_j$ for multi-indices $\alpha$.
+
+\begin{theorem}\label{thm:A}
+Let $a$ be a random field on $\Z^d$, $d\ge2$, with $\lambda\le a\le1$ and the properties {\rm(S)} and {\rm(F)}. There are real $d\times d$ matrices $B_\alpha$, $|\alpha|<2d$, such that for almost all $p\in\T$
+\begin{equation}\label{thmA}
+\Big|\cB(p)-\sum_{|\alpha|<2d}B_\alpha\,\xi(p)^\alpha\Big|\le C\,|p|^{2d}\log\Big(2+\frac1{|p|}\Big),\qquad C=C(d,\lambda,\rho) .
+\end{equation}
+The $B_\alpha$ are uniquely determined by the law of $a$, $|B_\alpha|\le C$, and $B_0$ is symmetric with $\lambda\le B_0\le1$. The symbol $m(p)=\xi(p)^*\cB(p)\xi(p)$ of the scalar operator $\nabla^*\cB\nabla$ is real and even, and there are real homogeneous polynomials $m_{2j}$ of degree $2j$, $1\le j\le d$, with $m_2(p)=p\cdot B_0p$ and
+\begin{equation}\label{thmA-m}
+\Big|m(p)-\sum_{j=1}^dm_{2j}(p)\Big|\le C\,|p|^{2d+2}\log\Big(2+\frac1{|p|}\Big)\qquad\text{for almost all }p\in\T .
+\end{equation}
+\end{theorem}
+
+For $0<\ve\le1$ and functions $h$ on $\ve\Z^d$ let $\nabla_{\ve,j}h(x)=\ve^{-1}(h(x+\ve e_j)-h(x))$, $\Delta_\ve=-\nabla_\ve^*\nabla_\ve$ and $\|h\|_\ve^2=\ve^d\sum_{x\in\ve\Z^d}|h(x)|^2$. For $f\in\ell^2(\ve\Z^d;\C^d)$ let $u_\ve$ be the solution with $\nabla_\ve u_\ve\in\ell^2$ of
+\begin{equation}\label{eq:ueps}
+\nabla_\ve^*\big(a(\tfrac\cdot\ve)\nabla_\ve u_\ve\big)=\nabla_\ve^*f\qquad\text{in }\ve\Z^d .
+\end{equation}
+With the matrices $B_\alpha$ of Theorem~\ref{thm:A} let $v_0,\dots,v_{2d-1}$, $\nabla_\ve v_m\in\ell^2$, be the solutions of the following equations with constant coefficients.
+\begin{equation}\label{hierarchy}
+\nabla_\ve^*B_0\nabla_\ve v_0=\nabla_\ve^*f,\qquad\nabla_\ve^*B_0\nabla_\ve v_m=-\nabla_\ve^*\sum_{1\le|\alpha|\le m}B_\alpha\nabla_\ve^\alpha\nabla_\ve v_{m-|\alpha|}\quad(1\le m<2d) .
+\end{equation}
+
+\begin{theorem}\label{thm:hom}
+Let $a$ be as in Theorem~\ref{thm:A}. For all $0<\ve\le1$ and $f\in\ell^2(\ve\Z^d;\C^d)$
+\begin{equation}\label{thmhom}
+\Big\|\E\nabla_\ve u_\ve-\sum_{m=0}^{2d-1}\ve^m\nabla_\ve v_m\Big\|_\ve\le C\,\ve^{2d}\log\Big(2+\frac1\ve\Big)\,\big\|(1-\Delta_\ve)^df\big\|_\ve,\qquad C=C(d,\lambda,\rho) .
+\end{equation}
+\end{theorem}
+
+The hierarchy \eqref{hierarchy} is the lattice version of \cite[(2.2)--(2.3)]{DGL}. On $\R^d$ the single equation of higher order with the operator $\nabla^*\big(\sum_{\alpha}\ve^{|\alpha|}B_\alpha\nabla^\alpha\big)\nabla$ is ill-posed in general, see \cite[Remark~2.2]{DGL}.
+
+\begin{theorem}\label{thm:B}
+Let $\beta(x)$, $x\in\Z^d$, $d\ge2$, be independent identically distributed real random variables with values in $[0,1]$ and variance $v>0$. There is $\delta_0=\delta_0(d,v)\in(0,1)$ such that for $0<\delta\le\delta_0$ the following holds for the field $a(x)=1-\delta\beta(x)$ and the matrices $B_\alpha$ of Theorem~\ref{thm:A}.
+\begin{itemize}
+\item[(a)] There are $c,r>0$, which depend only on $d,v,\delta$, with
+\begin{equation}\label{B1}
+\Big|\cB(p)-\sum_{|\alpha|<2d}B_\alpha\,\xi(p)^\alpha\Big|\ge c\,|p|^{2d}\log\frac1{|p|}\qquad\text{for almost all }|p|\le r .
+\end{equation}
+\item[(b)] Let $f\in C_c^\infty(\R^d;\R^d)$ with $\operatorname{div}f\not\equiv0$, and use the restrictions of $f$ to $\ve\Z^d$ in \eqref{eq:ueps} and \eqref{hierarchy}. There are $c_f,\ve_f>0$, which depend only on $d,v,\delta,f$, with
+\begin{equation}\label{B2}
+\Big\|\E\nabla_\ve u_\ve-\sum_{m=0}^{2d-1}\ve^m\nabla_\ve v_m\Big\|_\ve\ge c_f\,\ve^{2d}\log\frac1\ve\qquad\text{for }0<\ve\le\ve_f .
+\end{equation}
+\end{itemize}
+\end{theorem}
+
+As $1-\delta\le a\le1$, there are such fields for every given $\lambda<1$. So for no $\lambda<1$ can the logarithm be removed from Theorem~\ref{thm:A} or from Theorem~\ref{thm:hom}.
+
+The next theorem is about the whole torus, not only about the point $p=0$. Here we need a stronger assumption on the law. Let $|j|_\infty=\max_i|j_i|$.
+
+\begin{theorem}\label{thm:C}
+Let $(\omega_j)_{j\in\Z^d}$, $d\ge2$, be independent identically distributed random elements of a measurable space, let $\rho_0\in\{0,1,2,\dots\}$, and let $a(x)=\Phi\big((\omega_{x+j})_{|j|_\infty\le\rho_0}\big)$ with a measurable function $\Phi$ whose values are real symmetric matrices, $\lambda\le\Phi\le1$. Then $\cB=1-\cA$, where $\cA$ is the convolution with a kernel that satisfies
+\begin{equation}\label{thmC}
+|\cA(x)|\le C(1+|x|)^{-3d}\log^{4d+11}(2+|x|)\qquad(x\in\Z^d),\qquad C=C(d,\lambda,\rho_0) .
+\end{equation}
+Consequently the symbol $\cB(p)$ is of class $C^{2d-1,1-\eta}$ on the torus $\R^d/2\pi\Z^d$ for every $\eta\in(0,1)$.
+\end{theorem}
+
+In this class of fields the exponent $-3d$ is optimal. Indeed, if $\sum_x|x|^{2d}|\cA(x)|$ were finite for a field as in Theorem~\ref{thm:B}, then $\cB$ would be $2d$ times continuously differentiable, and the left side of \eqref{B1} would be $O(|p|^{2d})$. We did not try to find the best power of the logarithm in \eqref{thmC}.
+
+\begin{theorem}\label{thm:D}
+Let $a$ be a random field on $\R^d$, $d\ge2$, which is measurable in $(x,\omega)$, with $\lambda\le a\le1$ and the properties {\rm(S)} and {\rm(F)}. Let $\nabla_j=\partial_j$ and $\xi(p)=ip$, and let $\cB$ be defined by \eqref{defB}. There are real matrices $B_\alpha$, $|\alpha|<2d$, such that for almost all $p\in\R^d$
+\begin{equation}\label{thmD}
+\Big|\cB(p)-\sum_{|\alpha|<2d}B_\alpha(ip)^\alpha\Big|\le C\,|p|^{2d}\log\Big(2+\frac1{|p|}\Big),\qquad C=C(d,\lambda,\rho) .
+\end{equation}
+The $B_\alpha$ are uniquely determined by the law of $a$, $|B_\alpha|\le C$, $\lambda\le B_0\le1$ and $B_\alpha^T=(-1)^{|\alpha|}B_\alpha$; so $p\cdot B_\alpha p=0$ if $|\alpha|$ is odd.
+
+Let $0<\ve\le1$, $f\in H^{2d}(\R^d;\C^d)$, and let $u_\ve$ and $v_0,\dots,v_{2d-1}$ be the solutions of \eqref{eq:ueps} and \eqref{hierarchy} in $\R^d$ with $\nabla$ in place of $\nabla_\ve$. Then $\nabla v_m=0$ for odd $m$, and
+\begin{equation}\label{thmDhom}
+\Big\|\E\nabla u_\ve-\sum_{m=0}^{2d-1}\ve^m\nabla v_m\Big\|_{L^2(\R^d)}\le C\,\ve^{2d}\log\Big(2+\frac1\ve\Big)\,\|(1-\Delta)^df\|_{L^2(\R^d)} .
+\end{equation}
+\end{theorem}
+
+So the conjecture holds for all symmetric fields on $\R^d$ with finite range of dependence. Examples are the Gaussian media $a=a_0(C_0*W)$ of \cite{Hu1}, where $W$ is white noise, $C_0$ is smooth with compact support and $a_0$ need only be measurable here, and media that are built from a Poisson process by a rule of finite range. Theorem~\ref{thm:D} does not cover the random checkerboard: with a fixed grid its law is invariant only under $\Z^d$, and with a randomly shifted grid it does not have finite range of dependence.
+
+\subsection{What was known}\label{ss:known}
+The exact equation \eqref{eq:averaged} for the averaged solution goes back to Conlon and Naddaf and to an unpublished note of Sigal; see \cite[Section~2.2]{DLP}, \cite[Section~1]{BL} and the remarks in \cite{Bo}. Published papers are cited with the numbering of the arXiv versions that are given in the references.
+
+\emph{Small contrast.} Besides the results of \cite{Bo,KL} quoted above there are the following. Keller and Lemm \cite{KeL} derive from them the asymptotic expansion of the averaged Green's function and of its derivatives at large distances, for $d\ge3$. Kim and Lemm attribute to T.~Spencer the conjecture that $-3d$ is the optimal exponent, and they support it by the term of the perturbation series that leads for $x\ne y$ \cite[Remark~1.2(ii)]{KL}. It belongs to the path $(x,y,x,y)$; see also \cite[Remark~3.3]{DLP}. If a massive term $\mu>0$ is added to the operator, they have the same bound for all $d\ge2$, uniformly in $\mu$ \cite[Theorem~1.3]{KL}; the case $d=2$ follows as $\mu\to0$, see \cite[footnote~2]{DLP}. Bhagwati and Lemm \cite{BL}, who use the name Bourgain--Spencer conjecture for the bound $O(|x|^{-3d+\eta})$ at small contrast, removed the loss $\eta$. For $d\ge3$ and $a=1+\delta\sigma$ with independent identically distributed scalar $\sigma(x)$, $|\sigma|\le1$, and $0<\delta<c_d$ they bound the kernel by $C_d\delta^4|x|^{-3d}$, $x\ne0$ \cite[Theorem~1.1]{BL}, and they obtain the homogenized equations with the error $O(\ve^{2d}\log(2/\ve))$ \cite[Corollary~1.2]{BL}. For $0<\delta<c_dv^2$ and $|x|\ge R_d$ they also prove the lower bound $c_dv^2\delta^4|x|^{-3d}$ for the norm of the kernel, where $v=\Var(\sigma(0))$ \cite[Proposition A.1]{BL}. So at small contrast and for $d\ge3$ the order of the error in Theorem~\ref{thm:hom} was known, and the term that produces the logarithm in Theorem~\ref{thm:B} is this leading term, which they also use for their lower bound. Duerinckx, Lemm and Pagano \cite[Theorems~3.1 and 3.2, Corollary~3.6]{DLP} treat fields on $\R^d$ which are $\alpha$-mixing with a stretched exponential rate, or functions of Gaussian fields with algebraic correlations. In the first case, which contains finite range of dependence, they show that $\cB$ is of class $C^{s}$ for all $s<2d-K\delta$, if $a$ is at distance $\delta\le1/K$ from a constant matrix.
+
+\emph{Every contrast, lower order.} Gu \cite[Theorems~1.4 and 1.6]{Gu} considers independent identically distributed conductances on $\Z^d$ whose law satisfies a logarithmic Sobolev inequality, with a massive term, and proves two-scale expansions with the error $o(\ve^n)$ for $d\ge2n+1$; taking averages one gets expansions of $\E u_\ve$ up to the order $n\le\frac{d-1}2$. Duerinckx \cite[Theorem~2]{Du} proves for Gaussian media on $\R^d$ with integrable correlations, in the words of the abstract, ``half of the conjectured optimal accuracy'': $d$ tensors, with an error $O(\ve^{d-\eta})$ in a norm which is $L^2$ on small balls and $L^p$ with large $p$ globally. By \cite[Section~2.1]{Du} the analysis can be repeated in the i.i.d.\ discrete setting. In 2024 Duerinckx, Lemm and Pagano wrote: ``Any further improvement in the non-perturbative setting, or any argument in favor of optimality, remains an open question'' \cite[Section~2.3]{DLP}. Conlon and Spencer \cite[Theorem~1.1]{CS} and Conlon and Dabkowski \cite[Theorem~1.1]{CD} compare, for independent symmetric matrices on $\Z^d$, the averaged Green's function and its derivatives with those of the homogenized equation; they gain a small power of $|x|$. By \cite[Lemma~4.3 and Section~5]{CD} the kernel of the averaged operator is $O(|x|^{-d-\gamma})$ with some $\gamma>0$.
+
+\emph{Every contrast, order $2d$.} In December 2026 Hu \cite[Theorem~1.1]{Hu1} proved the homogenized equations with the error $O(\ve^{2d}\log^{2d+1}(2/\ve))$ for Gaussian media $a=a_0(C_0*W)$ on $\R^d$, where $C_0$ is smooth with compact support and $a_0\in C_b^1$. The manuscript of Jin \cite[Theorem~1]{Jin}, which appeared about three weeks earlier, contains for the same class of media the error $O(\ve^{2d-\eta})$ for every $\eta>0$. Its method is different, and it includes the bound $O(|i-j|^{-3d+\eta})$ for the kernels of certain coarse-grained operators \cite[Section~4.1]{Jin}. Hu \cite[Theorem~1.1]{Hu2} also showed that the expansion of order $2d$ fails for certain Gaussian media with integrable correlations of order $|x|^{-\gamma}$, $d<\gamma<2d$. So for ``suitable mixing conditions'' integrable correlations are not enough. As far as we know, the manuscripts \cite{BL,CD,Hu1,Hu2,Jin} have not been peer reviewed.
+
+We do not know of an earlier result of order $2d$ at general contrast for independent coefficients on $\Z^d$, or for non-Gaussian media on $\R^d$.
+
+\subsection{What we take from Hu's paper and what is new}\label{ss:hu}
+The scheme of the proof is that of \cite{Hu1}. We take from there: the definition of $\cB$ and the splitting of the projection onto gradients at a length $L$; the exact formula for $\cB$ in terms of the localized operators $D_L$ (Lemma~\ref{lem:algebra}, which is \cite[Lemma~2.3]{Hu1}); the bounds for $D_L$ and their locality (Lemma~\ref{lem:order} and \eqref{resolvent-local}, compare \cite[Lemmas~2.2 and 3.1]{Hu1}); the observation that the terms with two and with three fluctuation factors are local by independence (Lemma~\ref{lem:twothree}, \cite[Lemma~3.2]{Hu1}); the bound $CL^{-2d}$ for the remaining terms on $|p|\le1/L$ and its use at the scale $L\sim1/|p|$ (Proposition~\ref{prop:remainder}; for Gaussian media this bound is \cite[Proposition~4.5]{Hu1}); and the passage from the dyadic scales to the expansion \cite[Section~5]{Hu1}. For Gaussian media the symmetry $B_\alpha^T=(-1)^{|\alpha|}B_\alpha$ on $\R^d$ and the vanishing of $\nabla v_m$ for odd $m$ in Theorem~\ref{thm:D} are also contained in \cite[Theorem~1.1 and Section~5]{Hu1}; the proof is the same.
+
+The bound for the fluctuations of $D_L$ in \cite[Section~4]{Hu1} rests on the Efron--Stein inequality for white noise and on an annealed Calder\'on--Zygmund estimate of Josien and Otto \cite{JO} for Gaussian media. Under our assumptions there are in general no independent variables that could be resampled. The following is new, as far as we know.
+\begin{itemize}
+\item The bound for the fluctuations of $D_L$, which uses only (S) and (F) (Sections~\ref{sec:DL}--\ref{sec:sharp}).
+\item An exact comparison of the approximations at the scales $L$ and $2L$ (Section~\ref{sec:compare}). In \cite[Lemma~5.1]{Hu1} the derivatives of their difference are estimated by means of analyticity and Bernstein's inequality, and this costs further logarithms.
+\item The necessity of the logarithm for the symbol, also for $d=2$ (Section~\ref{sec:log}). This part of the proof is perturbative, but it uses the expansion of Theorem~\ref{thm:A} for complex contrast instead of bounds for the terms of the perturbation series.
+\item The bound for the kernel of $\cB$ at every contrast (Section~\ref{sec:kernel}).
+\end{itemize}
+
+Single steps of the fluctuation bound have counterparts in the quantitative theory of homogenization under finite range of dependence. Armstrong and Smart \cite{AS} start from the fact that the expectation of a superadditive energy is monotone in the size of the cube, and use the pigeonhole principle (\cite[Section~3.3]{AS}, proof of Theorem~3.1). Armstrong, Kuusi and Mourrat \cite[Theorem~2]{AKM} show that certain energies of solutions on the scale $L$ have fluctuations of the order $L^{-d/2}$, by a bootstrap over the scales in which the error of additivity is the square of the fluctuations \cite[Section~8]{AKM}. Gloria and Otto \cite{GO} obtain the same order for averages of the gradient and of the flux of the corrector; they decompose the scales by means of the parabolic semigroup. We work with other objects, the operators $D_L$, for which the change of scale is an exact algebraic identity. We do not know whether our bounds can be deduced from these results.
+
+\subsection{What stays open}\label{ss:open}
+We do not treat coefficients that are not symmetric, and we do not know whether the logarithm is present for every non-constant field with independent identically distributed values, or at large contrast. If the range of dependence is infinite, the conjecture needs a restriction on the correlations by \cite{Hu2}; the class of fields for which it is true is not known. We prove the bound \eqref{thmC} only for functions of independent variables. We do not know it for all fields with finite range of dependence on $\Z^d$, and we do not discuss its analogue on $\R^d$. The best power of the logarithm in \eqref{thmC} is open. Our constants are not explicit; in particular we say nothing about their dependence on $\lambda$.
+
+\subsection{Idea of the proof}\label{ss:idea}
+Let $b=1-a$, and let $K$ be the orthogonal projection onto the gradient fields.
+
+(1) \emph{The scheme.} For $L\ge1$ let $S_L=e^{L^2\Delta}$ and $K=T_L+KS_L^2$. The operator $T_L$ has the range $L$, up to exponentially small tails, and the same is true for $D_L=b(1-T_Lb)^{-1}$. Let $W_L=D_L-\E D_L$. The operator $\cB$ can be computed exactly from $D_L$. This gives $1-\cB$ as an explicit function of $\E D_L$ and of expectations of products of factors $W_L$ which are linked by a deterministic operator $H_L$. The terms with two and with three factors $W_L$ are local on the scale $L$, because in a product of at most three centred factors that are located in two distant regions one factor is independent of the others. So these terms have smooth symbols. The remainder $\cE_L$ is a quadratic form with four factors. If $W_L$, smoothed on the scale $L$, has the size $L^{-d/2}$ of an average over a cube of side $L$, then $\cE_L=O(L^{-2d})$ on the frequencies $|p|\le1/L$. Hence $\cB(p)$ is known for $|p|\le1/L$ up to $O(L^{-2d})$.
+
+(2) \emph{The fluctuations.} Let $Z_L=S_{L/2}W_LS_{L/2}$. If $L$ is replaced by $L'\ge2L$, then $W_{L'}$ is given exactly by a term linear in $W_L$ and a term quadratic in $W_L$ (Lemma~\ref{lem:change}). The linear term is averaged over the scale $L'$; by (F) this gives the factor $(L/L')^{d/2}$. The quadratic term is of the order of the square of the size of $Z_L$. So as soon as this size is below a certain threshold at one scale, it decreases like $L^{-d/2+\eta}$ on all larger scales (Proposition~\ref{prop:size}). That it is small at some scale follows by a soft argument: $\E D_L$ is increasing in $L$ and bounded, so it is almost constant between two consecutive scales of a long sequence, and its increment controls the variance of the fluctuations (Proposition~\ref{prop:start}). The factor $L^\eta$ is removed by using the formula for all dyadic scales simultaneously (Section~\ref{sec:sharp}).
+
+(3) \emph{One logarithm.} The approximations of $\cB$ at the scales $L$ and $2L$ differ by $O(L^{-2d})$ for $|p|\le1/(2L)$. In Section~\ref{sec:compare} their difference is computed exactly; it contains only products of at least four fluctuation factors, which again are controlled by independence, and so its derivatives of order $\alpha$ are $O(L^{-2d+|\alpha|})$. Summing over the dyadic scales $L\le1/|p|$, the terms of degree $2d$ in $p$ contribute $|p|^{2d}$ for each scale. This is the logarithm.
+
+(4) \emph{Its necessity.} For $a=1-\delta\beta$ the coefficient of $\delta^4$ in the kernel of $\cB$ is $-v^2K(x)K(-x)K(x)$, $x\ne0$. It is of the size $|x|^{-3d}$, and its Fourier series contains a term of the order $|p|^{2d}\log(1/|p|)$. The coefficients of the higher powers of $\delta$ are controlled by Cauchy's estimates, since the expansion of Theorem~\ref{thm:A} is also true for small complex $\delta$.
+
+(5) \emph{The kernel.} If $a$ is a function of independent variables, then $\cE_L=O(L^{-2d})$, up to logarithms, on all frequencies. For this we use a bound for $(1-T_Lb)^{-1}$ at single points, which follows from (2) by a deterministic iteration over the scales. For $|x|$ much larger than $L$ the remainder $\cE_L$ is expanded further, up to terms with six fluctuation factors, which are of the order $L^{-3d}$. In the terms with four and with five factors independence leaves only a few arrangements of the factors, and these are of the order $L^{-3d}$ up to logarithms.
+
+\smallskip
+Sections~\ref{sec:setting}--\ref{sec:main} contain the proof of Theorems~\ref{thm:A}, \ref{thm:hom} and~\ref{thm:D}. Theorem~\ref{thm:B} is proved in Section~\ref{sec:log} and Theorem~\ref{thm:C} in Section~\ref{sec:kernel}.
+
+\section{Setting and tools}\label{sec:setting}
+
+\subsection{Notation}
+Throughout $d\ge2$, $\rho\ge0$, $0<\lambda<1$ and $q:=1-\lambda$. The letter $\X$ stands for $\Z^d$ with the counting measure or for $\R^d$ with Lebesgue measure; both measures are written $dx$. The two cases are treated together, and where they differ we say so. $C,c>0$ are constants that depend only on $d,\lambda,\rho$ and on parameters shown as indices; they may change from line to line and never depend on the length scales $L,L',\dots\ge1$.
+
+Let $\cH=L^2(\X;\C^d)$, with scalar product linear in the second entry. $\|\cdot\|$ is the norm of $\cH$ and the operator norm, $|\cdot|$ the Euclidean norm of vectors and the operator norm of matrices. We put $\hat g(p)=\int_\X e^{-ip\cdot x}g(x)\,dx$ for $p\in\X^*$, where $\X^*=\T=(-\pi,\pi]^d$ if $\X=\Z^d$ and $\X^*=\R^d$ if $\X=\R^d$, and $\bar dp=(2\pi)^{-d}dp$; so $\|g\|^2=\int_{\X^*}|\hat g(p)|^2\dbar$. A bounded operator $R$ on $\cH$ that commutes with the translations by all $y\in\X$ is called a \emph{multiplier}. It acts by $\widehat{Rg}(p)=R(p)\hat g(p)$ with a bounded measurable matrix function, its \emph{symbol}, which is denoted by the same letter; $\|R\|=\operatorname{ess\,sup}_p|R(p)|$. If $\X=\Z^d$, symbols are regarded as $2\pi$-periodic functions on $\R^d$, and smoothness is meant in this sense. Inequalities between operators are inequalities between self-adjoint operators.
+
+Let $\nabla_ju(x)=u(x+e_j)-u(x)$ if $\X=\Z^d$ and $\nabla_j=\partial_j$ if $\X=\R^d$. The symbol of $\nabla_j$ is
+\[
+\xi_j(p)=e^{ip_j}-1\quad(\X=\Z^d),\qquad \xi_j(p)=ip_j\quad(\X=\R^d).
+\]
+$\Delta:=-\nabla^*\nabla$ has the symbol $-|\xi(p)|^2$, which is $-\sum_j(2-2\cos p_j)$ or $-|p|^2$. In both cases
+\begin{equation}\label{xi-p}
+\tfrac2\pi|p|\le|\xi(p)|\le|p| ,\qquad p\in\X^* .
+\end{equation}
+Let $K$ be the orthogonal projection of $\cH$ onto the closure of the set of gradients in $\cH$. It is the multiplier with the symbol $K(p)=n(p)n(p)^*$, $n:=\xi/|\xi|$, $p\neq0$. A field $F\in\cH$ is in $\Ran K$ if and only if $\xi_i\hat F_j=\xi_j\hat F_i$ for all $i,j$, that is, if and only if $F=\nabla u$ for some function $u$ on $\X$.
+
+\smallskip\noindent\emph{Cells and blocks.} For $x\in\Z^d$ let $\sq_x=\{x\}$ if $\X=\Z^d$ and $\sq_x=x+[0,1)^d$ if $\X=\R^d$. These cells have measure $1$ and form a partition of $\X$. For an operator $R$ on $\cH$ and $x,y\in\Z^d$ we call $R(x,y):=1_{\sq_x}R\,1_{\sq_y}$ a \emph{block} of $R$, and $|R(x,y)|$ denotes its Hilbert--Schmidt norm. If $\X=\Z^d$, the block $R(x,y)$ is the $d\times d$ matrix which is the value of the kernel of $R$ at $(x,y)$. The blocks of a product satisfy $|(RR')(x,y)|\le\sum_z|R(x,z)||R'(z,y)|$, and $\|R1_{\sq_y}\|_{\rm HS}^2=\sum_x|R(x,y)|^2$. If $R$ is a multiplier, then
+\begin{equation}\label{hs-mult}
+\|R1_{\sq_y}\|_{\rm HS}^2=\int_{\X^*}|R(p)|_{\rm HS}^2\dbar\in[0,\infty],\qquad
+\tr(1_{\sq_y}R1_{\sq_y})=\int_{\X^*}\tr R(p)\dbar\quad\text{if }R\ge0 .
+\end{equation}
+Indeed, if $(\psi_m)$ is an orthonormal basis of $L^2(\sq_y)$, then $\sum_m|\hat\psi_m(p)|^2=\|e^{ip\,\cdot}\|^2_{L^2(\sq_y)}=1$, and the first formula follows by summing $\|R\psi_me_k\|^2=\int|R(p)e_k|^2|\hat\psi_m(p)|^2\dbar$ over $m$ and $k$; the second one is the first one for $R^{1/2}$.
+
+For $x\in\Z^d$ and $R\ge0$ let $B(x,R)=\{u\in\X:\dist(u,\sq_x)\le R\}$; $\dist$ is the Euclidean distance. Clearly $B(z,R)\subset B(x,R+|x-z|)$.
+
+\smallskip\noindent\emph{Weights.} For $L\ge1$ and $x\in\R^d$ let $\jb x_L:=1+|x|/L$. Then $\jb{x+y}_L\le\jb x_L\jb y_L$, and for $n\ge d+1$
+\begin{equation}\label{weights}
+\sum_{x\in\Z^d}\jb x_L^{-n}\le C_nL^d,\qquad \sum_{z\in\Z^d}\jb{x-z}_L^{-n}\jb{z-y}_L^{-n}\le C_nL^d\jb{x-y}_L^{-n},
+\end{equation}
+because one of $|x-z|$, $|z-y|$ is at least $|x-y|/2$.
+
+\subsection{The random field and the averaged operator}\label{ss:field}
+Let $\Omega$ be the set of measurable maps $b$ from $\X$ to the real symmetric $d\times d$ matrices with $0\le b(x)\le q$ for almost all $x$, modulo equality almost everywhere. With the topology of $L^1_{\rm loc}$ it is a Polish space. The random field is $a=1-b$, where the law $\PP$ of $b$ is a Borel probability measure on $\Omega$ with the following two properties.
+\begin{itemize}
+\item[(S)] $\PP$ is invariant under the maps $b\mapsto b(\cdot-y)$, $y\in\X$.
+\item[(F)] The $\sigma$-algebras $\cF_E$ and $\cF_F$ are independent if $\dist(E,F)>\rho$. Here $\cF_V$, for measurable $V\subset\X$, is the $\sigma$-algebra generated by the map $b\mapsto1_Vb$.
+\end{itemize}
+So $\lambda\le a(x)\le1$. By induction $\cF_{E_1},\dots,\cF_{E_n}$ are independent if the mutual distances of the sets are larger than $\rho$. If $a(x,\omega)$ is a jointly measurable field of symmetric matrices on a probability space, $\lambda\le a\le1$, with translation invariant finite dimensional distributions, and if $(a(x))_{x\in E}$ and $(a(x))_{x\in F}$ are independent for $\dist(E,F)>\rho$, then by Fubini's theorem its law on $\Omega$ has the properties (S) and (F).
+
+For a random variable $X$ with values in a separable Hilbert space let $\Lm Xm=(\E|X|^m)^{1/m}$; this will be used for numbers and for blocks $R(x,y)$ of random operators.
+
+\smallskip\noindent\emph{Random operators.} All random operators below are obtained from multiplications by $b$ or by $1_Vb$ and from bounded deterministic operators by products and by series that converge in norm uniformly in $b\in\Omega$. If $b_i\to b$ in $\Omega$, then multiplication by $1_Vb_i$ converges strongly to multiplication by $1_Vb$; so all these operators are strongly continuous functions of $b$. Their matrix elements and blocks are therefore measurable, and they are $\cF_V$-measurable if only $1_Vb$ occurs. Expectations of random operators are defined weakly. On $\cG:=L^2(\Omega;\cH)$ random operators act pointwise in $b$. The deterministic fields form the subspace $\cH\subset\cG$; $P=\E$ is the orthogonal projection onto it, and $Q:=1-P$. Deterministic operators commute with $P$ and $Q$, and $PRP=(\E R)P$ for a random operator $R$.
+
+\smallskip\noindent\emph{The averaged operator.} Let $f\in\cH$. The equation $\nabla^*(a\nabla u)=\nabla^*f$ with $F:=\nabla u\in\cH$ means that $F\in\Ran K$ and $K(aF-f)=0$. Since $KaF=F-KbF$, it has the unique solution
+\begin{equation}\label{solution}
+F=\nabla u=(1-Kb)^{-1}Kf .
+\end{equation}
+On $\cG$ the operator $KQ$ is an orthogonal projection, so $\|KQb\|\le q<1$ and we can define
+\begin{equation}\label{defB}
+\cB:=1-\cA,\qquad \cA:=P\,b\,(1-KQb)^{-1}P=\sum_{j\ge0}\E\big[b(KQb)^j\big]\qquad\text{on }\cH .
+\end{equation}
+
+\begin{lemma}\label{lem:averaged}
+$\cB$ is a multiplier, $\lambda\le\cB\le1$, $\cB(-p)=\overline{\cB(p)}$, and $\E[a\nabla u]=\cB\,\E[\nabla u]$ for the solutions \eqref{solution}, for all $f\in\cH$.
+\end{lemma}
+
+\begin{proof}
+For $y\in\X$ let $\tau_yg=g(\cdot-y)$ and $(U_yh)(b)=\tau_y\big[h(b(\cdot+y))\big]$, $h\in\cG$. By (S) $U_y$ is unitary. It commutes with $b$, with $P$ and with all multipliers, and it equals $\tau_y$ on $\cH$. So every operator $P(\cdots)P$ that is formed from $b$, $P$ and multipliers by sums, products, inverses and limits is a multiplier; this will be used without comment. Since $KQ$ is a projection,
+\[
+b(1-KQb)^{-1}=b^{1/2}(1-b^{1/2}KQb^{1/2})^{-1}b^{1/2}\ge0 ,
+\]
+hence $\cA=\cA^*\ge0$. For $g\in\cH$ let $w=(1-KQb)^{-1}g-g$. Then $w=KQb(g+w)$, so $Pw=0$, $KQw=w$ and $KQa(g+w)=w-KQb(g+w)=0$. Therefore
+\[
+\ip g{\cB g}=\ip g{a(g+w)}=\ip{g+w}{a(g+w)}\ge\lambda(\|g\|^2+\|w\|^2)\ge\lambda\|g\|^2 .
+\]
+$K$, $b$ and $P$ preserve real fields, so $\cB(-p)=\overline{\cB(p)}$. Finally let $F$ be as in \eqref{solution}, $g=PF$, $w=QF$. Applying $Q$ to $F-KbF=Kf$ we get $w=KQb(g+w)$. So $g+w=(1-KQb)^{-1}g$ and $\E[aF]=g-Pb(g+w)=\cB g$.
+\end{proof}
+
+\subsection{The heat semigroup}
+For $r\ge0$ let $S_r:=e^{r^2\Delta}$, acting on each component. Then $S_r(p)=e^{-r^2|\xi(p)|^2}$ and $S_rS_{r'}=S_{\sqrt{r^2+r'^2}}$. $S_r$ is the convolution with a nonnegative kernel $S_r(x)$ of integral $1$. (If $\X=\Z^d$, note that $\Delta+2d$ has a nonnegative kernel.)
+
+\begin{lemma}\label{lem:heat}
+Let $t>0$, and let $\tau=\max(1,\sqrt t)$ if $\X=\Z^d$, $\tau=\sqrt t$ if $\X=\R^d$. With $C=C(d)$
+\[
+\text{\rm(a)}\ \int_\X e^{2|x|/\tau}S_{\sqrt t}(x)^2dx\le C\tau^{-d},\qquad
+\text{\rm(b)}\ \int_\X e^{|x|/(2\tau)}S_{\sqrt t}(x)\,dx\le C,
+\]
+\[
+\text{\rm(c)}\ \int_\X|x|e^{|x|/(2\tau)}\big|(\nabla_i\nabla_j^*S_{\sqrt t})(x)\big|dx\le C/\tau .
+\]
+\end{lemma}
+
+\begin{proof}
+If $\X=\R^d$, the kernel is $(4\pi t)^{-d/2}e^{-|x|^2/(4t)}$, and the claims follow by scaling from $t=1$. Let $\X=\Z^d$. Let $k$ be the kernel of $S_{\sqrt t}$ (then put $\mu=0$) or of $\nabla_i\nabla_j^*S_{\sqrt t}$ (then $\mu=2$). Its symbol $\hat k$ is a trigonometric polynomial times $\exp(-t\sum_m(2-2\cos p_m))$, an entire function which is $2\pi$-periodic in each variable. So $k$ decays faster than every exponential, and $e^{\alpha\cdot x}k(x)$ has the Fourier transform $\hat k(p+i\alpha)$, $\alpha\in\R^d$. Take $\alpha\in\{-1/\tau,1/\tau\}^d$. Since $\cosh s-1\le s^2$ for $|s|\le1$,
+\[
+\re\big(2-2\cos(p_m+i\alpha_m)\big)=2-2\cos p_m\cosh\alpha_m\ge2-2\cos p_m-2\alpha_m^2 ,
+\]
+so the exponential is at most $e^{2td/\tau^2}e^{-t|\xi(p)|^2}\le e^{2d}e^{-4t|p|^2/\pi^2}$ in absolute value. Also $|e^{\pm i(p_m+i\alpha_m)}-1|\le e(|\xi_m(p)|+1/\tau)$. By Parseval's formula
+\[
+\sum_xe^{2\alpha\cdot x}|k(x)|^2\le C\int_\T(|p|+1/\tau)^{2\mu}e^{-8t|p|^2/\pi^2}dp\le C\tau^{-2\mu-d},
+\]
+by scaling if $t\ge1$ and trivially if $t\le1$. Summing over the $2^d$ vectors $\alpha$ we get $\sum_xe^{2|x|/\tau}|k(x)|^2\le C\tau^{-2\mu-d}$. This contains (a). Since $\sum_x|x|^{2i}e^{-|x|/\tau}\le C\tau^{2i+d}$ for $i=0,1$, (b) and (c) follow with the Cauchy--Schwarz inequality.
+\end{proof}
+
+In particular, for $L\ge1$ and $\frac L4\le r\le L$,
+\begin{equation}\label{heat1}
+\int_\X e^{2|x|/L}S_r(x)^2dx\le CL^{-d},\qquad\int_\X e^{|x|/(2L)}S_r(x)\,dx\le C .
+\end{equation}
+Moreover, for such $r$ and for every multi-index $\alpha$,
+\begin{equation}\label{heat2}
+|\partial^\alpha S_r(p)|\le C_\alpha L^{|\alpha|}e^{-cL^2|p|^2},\qquad p\in\X^* .
+\end{equation}
+Indeed, let $h=|\xi|^2$. Then $|\partial_ih|\le2h^{1/2}$, and all derivatives of $h$ of order $\ge2$ are bounded by $2$. So $r^2|\partial^\beta h|\le2L^{|\beta|}(1+r^2h)$ for $|\beta|\ge1$, hence $|\partial^\alpha e^{-r^2h}|\le C_\alpha L^{|\alpha|}(1+r^2h)^{|\alpha|}e^{-r^2h}\le C_\alpha L^{|\alpha|}e^{-r^2h/2}$, and $r^2h\ge cL^2|p|^2$ by \eqref{xi-p}.
+
+If the symbol of a multiplier $R$ satisfies $|\partial^\alpha R(p)|\le C_\alpha L^{|\alpha|}e^{-cL^2|p|^2}$ for all $\alpha$, then
+\begin{equation}\label{gauss-kernel}
+|R(x,y)|\le C_n'L^{-d}\jb{x-y}_L^{-n}\qquad(x,y\in\Z^d,\ n\ge0)
+\end{equation}
+with constants that depend only on $d,n,c$ and the $C_\alpha$. Indeed, integrating by parts we see that its convolution kernel $k$ satisfies $|u^\alpha k(u)|\le\int|\partial^\alpha R(p)|\dbar\le CL^{|\alpha|-d}$, and $\big||u-v|-|x-y|\big|\le2\sqrt d$ for $u\in\sq_x$, $v\in\sq_y$. In particular \eqref{gauss-kernel} holds for $S_r$, $\frac L4\le r\le L$.
+
+For $L\ge1$ put
+\begin{equation}\label{defT}
+T_L:=K(1-S_L^2),\qquad T_L(p)=\xi(p)\xi(p)^*\int_0^{2L^2}e^{-t|\xi(p)|^2}dt ,
+\end{equation}
+so that $K=T_L+KS_L^2$. The symbol $T_L(p)$ is smooth, $T_L(0)=0$, $0\le T_L\le K$, and $T_L\le T_{L'}$ for $L\le L'$.
+
+\subsection{Local operators}
+The operators $T_L$ have the range $L$, up to exponentially small tails. We express this by conjugation with exponential weights.
+
+\begin{lemma}\label{lem:weightT}
+There is $C_1=C_1(d)$ with $\|e^\vf T_Le^{-\vf}-T_L\|\le C_1\kappa$ for all $L\ge1$, all $0\le\kappa\le\frac14$ and all bounded $\vf:\X\to\R$ with $|\vf(x)-\vf(y)|\le\kappa|x-y|/L$.
+\end{lemma}
+
+\begin{proof}
+For $0<\delta<2L^2$ let $T^{(\delta)}=\int_\delta^{2L^2}\nabla\nabla^*S_{\sqrt t}\,dt$; it converges strongly to $T_L$ as $\delta\to0$. The operator $e^\vf T^{(\delta)}e^{-\vf}-T^{(\delta)}$ has the kernel $(e^{\vf(x)-\vf(y)}-1)T^{(\delta)}(x-y)$, and $|e^{\vf(x)-\vf(y)}-1|\le\frac\kappa L|x-y|e^{\kappa|x-y|/L}$. For $t\le2L^2$ we have $\tau\le\sqrt2L$, so $\kappa/L\le1/(2\tau)$. By Schur's test and Lemma~\ref{lem:heat}(c) the norm of this operator is at most $C\frac\kappa L\int_0^{2L^2}\tau^{-1}dt\le C_1\kappa$. Let $\delta\to0$.
+\end{proof}
+
+Fix $c_1:=\min\{\frac14,\lambda/(2C_1)\}$. A bounded measurable function $\vf:\X\to\R$ is called \emph{$L$-admissible} if $|\vf(x)-\vf(y)|\le c_1|x-y|/L$ for all $x,y$. A bounded, deterministic or random, operator $R$ on $\cH$ is called \emph{$L$-local with constant $C_0$} if $\|e^\vf Re^{-\vf}\|\le C_0$ for all $L$-admissible $\vf$ (and, if $R$ is random, for every $b\in\Omega$). Sums, products, adjoints (use $-\vf$) and expectations of $L$-local operators are $L$-local. If $L'\ge L$, then $L$-local operators are $L'$-local with the same constant. Multiplication by a bounded matrix function is $L$-local, and so is $S_r$ for $\frac L4\le r\le L$, by \eqref{heat1}. $T_L$ is $L$-local with constant $1+C_1c_1\le2$. If $e$ is a measurable field of symmetric matrices with $0\le e(x)\le q$, then $\|e^\vf T_Lee^{-\vf}\|\le q(1+C_1c_1)\le(1-\lambda)(1+\frac\lambda2)\le1-\frac\lambda2$, and therefore
+\begin{equation}\label{resolvent-local}
+(1-T_Le)^{-1}\ \text{and}\ (1-eT_L)^{-1}\ \text{are $L$-local with constant }2/\lambda .
+\end{equation}
+
+\begin{lemma}\label{lem:local}
+Let $L\ge1$, $\frac L4\le r,r'\le L$, let $R,R'$ be $L$-local with constant $C_0$, and let $x,y\in\Z^d$.
+\begin{itemize}
+\item[(i)] $\|1_ER1_F\|\le C_0e^{-c_1\dist(E,F)/L}$ for measurable $E,F\subset\X$.
+\item[(ii)] $|(S_rRS_{r'})(x,y)|\le CC_0L^{-d}e^{-c_1|x-y|/L}$.
+\item[(iii)] If $B(x,R_0)\subset V\subset\X$, then $|(S_rR\,1_{V^c}R'S_{r'})(x,y)|\le CC_0^2L^{-d}e^{-c_1(R_0+|x-y|)/(2L)}$.
+\item[(iv)] Let $M$ be a multiplier with $\|1_{Q_k}M1_{Q_l}\|\le C_0e^{-c_0|k-l|}$ for the cubes $Q_k=L(k+[0,1)^d)\cap\X$, $k\in\Z^d$. Then its symbol is smooth, and $|\partial^\alpha M(p)|\le C'(C''L)^{|\alpha|}\alpha!$ for all $\alpha$ and $p$, where $C',C''$ depend only on $d,C_0,c_0$. By {\rm(i)} this applies to $L$-local multipliers.
+\item[(v)] If $M$ is a multiplier and $\sum_{x\in\Z^d}(1+|x|)^n|M(x,0)|<\infty$ for all $n$, then its symbol is smooth, and $|\partial^\alpha M(p)|\le C_\alpha\sum_{x\in\Z^d}(1+|x|)^{|\alpha|}|M(x,0)|$ for all $\alpha$ and $p$.
+\end{itemize}
+\end{lemma}
+
+(In (iv) and (v), and everywhere below, a symbol which is almost everywhere equal to a continuous function is identified with this function.)
+
+\begin{proof}
+(i) Let $\vf=c_1\min(\dist(\cdot,E),\bar R)/L$. Then $1_ER1_F=1_E(e^{-\vf}Re^\vf)e^{-\vf}1_F$. Let $\bar R\to\infty$.
+
+(ii) Let $\vf=c_1\min(\dist(\cdot,\sq_x),\bar R)/L$ with $\bar R\ge|x-y|$. For $u\in\sq_x$, $\vf(z)\le c_1|z-u|/L$; so by \eqref{heat1} and because $\sq_x$ has measure $1$, $\|e^\vf S_r1_{\sq_x}\|_{\rm HS}^2\le d\int_\X e^{2c_1|z|/L}S_r(z)^2dz\le CL^{-d}$. For $u\in\sq_y$, $\dist(z,\sq_x)\ge|x-y|-2\sqrt d-|z-u|$, so $\|e^{-\vf}S_{r'}1_{\sq_y}\|_{\rm HS}\le CL^{-d/2}e^{-c_1|x-y|/L}$. As
+\[
+1_{\sq_x}S_rRS_{r'}1_{\sq_y}=(1_{\sq_x}S_re^\vf)(e^{-\vf}Re^\vf)(e^{-\vf}S_{r'}1_{\sq_y}),
+\]
+the claim follows.
+
+(iii) With the same $\vf$, $\bar R\ge\max(R_0,|x-y|)$, the block is the product of the operators $1_{\sq_x}S_re^\vf$, $e^{-\vf}Re^\vf$, $1_{V^c}e^{-\vf/2}$, $e^{-\vf/2}R'e^{\vf/2}$ and $e^{-\vf/2}S_{r'}1_{\sq_y}$. On $V^c$ we have $\vf\ge c_1R_0/L$, so the norm of the third one is at most $e^{-c_1R_0/(2L)}$. The Hilbert--Schmidt norms of the first and the last one are at most $CL^{-d/2}$ and $CL^{-d/2}e^{-c_1|x-y|/(2L)}$ as in (ii).
+
+(iv) Let $v\in\C^d$, $|v|\le c_0/(2L)$. For $g,h\in\cH$ with bounded support consider the finite sum $\mathfrak m_v(g,h)=\sum_{k,l}\ip{1_{Q_k}e^{i\bar v\cdot x}g}{M1_{Q_l}e^{iv\cdot x}h}$, which is holomorphic in $v$. Writing $x=Lk+x'$ on $Q_k$ and $x=Ll+x''$ on $Q_l$ we see that the $(k,l)$-term is at most
+\[
+e^{2\sqrt dL|v|}e^{L|v||k-l|}C_0e^{-c_0|k-l|}\|1_{Q_k}g\|\|1_{Q_l}h\|\le C_0e^{\sqrt dc_0}e^{-c_0|k-l|/2}\|1_{Q_k}g\|\|1_{Q_l}h\| .
+\]
+By Schur's test $|\mathfrak m_v(g,h)|\le C'\|g\|\|h\|$. So $\mathfrak m_v(g,h)=\ip g{M_vh}$ with bounded operators $M_v$, $\|M_v\|\le C'$, and $v\mapsto\ip g{M_vh}$ is holomorphic for all $g,h\in\cH$. For real $v$ we have $M_v=e^{-iv\cdot x}Me^{iv\cdot x}$, which is the multiplier with the symbol $M(\cdot+v)$. By Cauchy's estimates $M_v=\sum_\alpha\frac{v^\alpha}{\alpha!}M^{(\alpha)}$ in norm for small $v$, with $\|M^{(\alpha)}\|\le C'(C''L)^{|\alpha|}\alpha!$, and the $M^{(\alpha)}$ are multipliers, because they are derivatives of $M_v$ along real $v$. Therefore the distributional derivatives $\partial^\alpha M(p)$ are the bounded functions $M^{(\alpha)}(p)$. So $M(p)$ is smooth and the bound holds. If $R$ is $L$-local with constant $C_0$, then (i) and $\dist(Q_k,Q_l)\ge L(|k-l|/\sqrt d-1)$ show that $\|1_{Q_k}R1_{Q_l}\|\le C_0e^{c_1}e^{-c_1|k-l|/\sqrt d}$.
+
+(v) By \eqref{hs-mult} the symbol of $M$ is square integrable, so $M$ is the convolution with a square integrable kernel $k$. If $\X=\Z^d$, the claim is clear from $M(p)=\sum_xk(x)e^{-ip\cdot x}$. Let $\X=\R^d$. Then
+\[
+|M(x,0)|^2=\int_{\sq_0}\int_{\sq_x}|k(u-v)|_{\rm HS}^2\,du\,dv=\int_{\R^d}|k(w)|_{\rm HS}^2\prod_{j}(1-|w_j-x_j|)_+\,dw .
+\]
+For $w=x+s$, $s\in[0,1)^d$, we have $\sum_{e\in\{0,1\}^d}\prod_j(1-|s_j-e_j|)=\prod_j(1-s_j+s_j)=1$. So $\int_{\sq_x}|k|_{\rm HS}^2\le\sum_{e\in\{0,1\}^d}|M(x+e,0)|^2$, and $\int|w|^i|k(w)|\,dw\le C_i\sum_x(1+|x|)^i|M(x,0)|$ for $i\ge0$ by the Cauchy--Schwarz inequality in each cell. Now differentiate $M(p)=\int k(w)e^{-ip\cdot w}dw$.
+\end{proof}
+
+\section{The operators \texorpdfstring{$D_L$}{D\_L} and a moment inequality}\label{sec:DL}
+
+For $L\ge1$ and measurable $V\subset\X$ let
+\begin{equation}\label{defD}
+\begin{gathered}
+D_L:=b(1-T_Lb)^{-1}=(1-bT_L)^{-1}b,\qquad D_{L,V}:=1_Vb(1-T_L1_Vb)^{-1},\\
+M_L:=\E D_L,\qquad W_L:=D_L-M_L .
+\end{gathered}
+\end{equation}
+These operators are self-adjoint and, by \eqref{resolvent-local}, $L$-local with constant $4/\lambda$. $D_{L,V}$ is $\cF_V$-measurable, $M_L$ is a multiplier with a smooth symbol (Lemma~\ref{lem:local}(iv)), $\E W_L=0$, and multiplying out one checks
+\begin{equation}\label{locD}
+D_L-D_{L,V}=(1-bT_L)^{-1}\,1_{V^c}b\,(1-T_L1_Vb)^{-1} .
+\end{equation}
+
+\begin{lemma}\label{lem:order}
+For every $b\in\Omega$ we have $0\le D_L\le q/\lambda$, $0\le D_{L,V}\le q/\lambda$ and $0\le S_LKD_LKS_L\le qK$. The first and the third bound also hold for $M_L$; in particular $0\le S_L(p)^2\,n(p)^*M_L(p)n(p)\le q$ for $p\ne0$.
+\end{lemma}
+
+\begin{proof}
+For measurable fields $e$ of symmetric matrices, $0\le e(x)\le q$, let $D(e)=e(1-T_Le)^{-1}=e^{1/2}(1-e^{1/2}T_Le^{1/2})^{-1}e^{1/2}\ge0$. If $e\le e'$ and $e_s=e+s(e'-e)$, then
+\[
+\tfrac{d}{ds}D(e_s)=(1-e_sT_L)^{-1}(e'-e)(1-T_Le_s)^{-1}\ge0 ,
+\]
+since the outer factors are adjoint to each other. So $0\le D(e)\le D(q)=q(1-qT_L)^{-1}$, which is the multiplier with the symbol $q(1-K)+\frac{q}{1-q+qS_L^2}K\le\frac q\lambda$. Moreover $S_LKD(q)KS_L=\frac{qS_L^2}{1-q+qS_L^2}K\le qK$, because $1-q+qS_L^2-S_L^2=(1-q)(1-S_L^2)\ge0$.
+\end{proof}
+
+\noindent\emph{The operators $Z_L$.} Let
+\[
+Z_L:=S_{L/2}W_LS_{L/2},\qquad Z_{L,V}:=S_{L/2}(D_{L,V}-M_L)S_{L/2} .
+\]
+The blocks of $Z_{L,V}$ are $\cF_V$-measurable. $W_L$ itself is not small; we shall see that $Z_L$ is.
+
+\begin{lemma}\label{lem:Zloc}
+Let $c_2:=c_1/2$. There is $C_2\ge1$ such that for all $L\ge1$, $x,y\in\Z^d$, $V\subset\X$ and every $b\in\Omega$
+\[
+|Z_L(x,y)|,\ |Z_{L,V}(x,y)|\le C_2L^{-d}e^{-c_2|x-y|/L},
+\]
+\[
+|Z_L(x,y)-Z_{L,V}(x,y)|\le C_2L^{-d}e^{-c_2(R+|x-y|)/L}\quad\text{if }B(x,R)\subset V .
+\]
+\end{lemma}
+
+\begin{proof}
+This is Lemma~\ref{lem:local}(ii), (iii) with $r=r'=L/2$, together with \eqref{locD}.
+\end{proof}
+
+\begin{lemma}[change of scale]\label{lem:change}
+Let $1\le L<L'$, $\sigma:=S_L^2-S_{L'}^2\in[0,1]$ and $\Pi:=T_{L'}-T_L=\sigma K\ge0$. Write $D,M,W$ for $D_L,M_L,W_L$ and $D'$ for $D_{L'}$. Then
+\begin{equation}\label{change1}
+D'=D+D\Pi D'=D+D'\Pi D,\qquad D'\ge D+D\Pi D .
+\end{equation}
+The multiplier $A:=(1-M\Pi)^{-1}$ exists, $\|A\|\le\lambda^{-2}$, $|A(p)-1|\le\lambda^{-2}\sigma(p)$, and with $\Gamma:=\Pi+\Pi D'\Pi$
+\begin{equation}\label{change2}
+D'=AM+AWA^*+AW\,\Gamma\,WA^*,\qquad 0\le\Gamma\le\lambda^{-1}\Pi\le\lambda^{-1}S_L^2,
+\end{equation}
+\begin{equation}\label{change3}
+W_{L'}=AWA^*+AW\Gamma WA^*-\E[AW\Gamma WA^*] .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We have $(1-bT_L)(D'-D)(1-T_{L'}b)=(1-bT_L)b-b(1-T_{L'}b)=b\Pi b$. So $D'-D=D\Pi D'$, and $D'-D=D'\Pi D$ by taking adjoints. Inserting the second formula into the first one, $D'=D+D\Pi D+D\Pi D'\Pi D\ge D+D\Pi D$. Let $\mu:=n^*Mn$. By Lemma~\ref{lem:order} $0\le\sigma\mu\le S_L^2\mu\le q$. Since $\Pi(p)=\sigma nn^*$, we have $(M\Pi)^2=\sigma\mu\,M\Pi$. Hence $A=1+(1-\sigma\mu)^{-1}M\Pi$ exists, $|A-1|\le\lambda^{-1}\frac q\lambda\sigma$ and $\|A\|\le1+q\lambda^{-2}\le\lambda^{-2}$. Insert $D=M+W$ into $D'=D(1+\Pi D')$: $(1-M\Pi)D'=M+W(1+\Pi D')$, that is,
+\[
+D'=AM+AW(1+\Pi D'),\qquad\text{and, by adjoints,}\quad D'=MA^*+(1+D'\Pi)WA^* .
+\]
+Using the second formula in $1+\Pi D'$ we get $1+\Pi D'=(1+\Pi MA^*)+(\Pi+\Pi D'\Pi)WA^*=A^*+\Gamma WA^*$, because $(1-\Pi M)A^*=1$. This proves the formula in \eqref{change2}. As $0\le D'\le q/\lambda$ and $\|\Pi\|\le1$, we have $0\le\Gamma=\Pi^{1/2}(1+\Pi^{1/2}D'\Pi^{1/2})\Pi^{1/2}\le(1+\frac q\lambda)\Pi=\lambda^{-1}\Pi$. Finally subtract the expectation of \eqref{change2} and use $\E[AWA^*]=0$.
+\end{proof}
+
+\begin{lemma}\label{lem:Psi}
+Let $1\le L<L'$, let $A$ be as in Lemma~\ref{lem:change}, $\frac{\sqrt3}4L'\le r\le L'$ and $\Psi:=A^*S_r$. Then $|\partial^\alpha A(p)|\le C_\alpha L'^{|\alpha|}$, $|\Psi(p)|\le Ce^{-cL'^2|p|^2}$, and $|\Psi(x,y)|\le C_nL'^{-d}\jb{x-y}_{L'}^{-n}$ for all $\alpha$ and $n$. The constants do not depend on $L$, $L'$ and $r$.
+\end{lemma}
+
+\begin{proof}
+$M_L$, $T_L$, $T_{L'}$ are $L'$-local, so by Lemma~\ref{lem:local}(iv) the derivatives of order $\alpha$ of their symbols are bounded by $C_\alpha L'^{|\alpha|}$. The same is true for $\Pi=T_{L'}-T_L$ and for $\sigma\mu=\tr(\Pi M_L)\in[0,q]$, and also for $A^*=1+(1-\sigma\mu)^{-1}\Pi M_L$, because $1-\sigma\mu\ge\lambda$. With \eqref{heat2} at the scale $L'$ we get $|\partial^\alpha\Psi(p)|\le C_\alpha L'^{|\alpha|}e^{-cL'^2|p|^2}$. Use \eqref{gauss-kernel}.
+\end{proof}
+
+\begin{lemma}[moments of sums]\label{lem:moments}
+Let $2\le m<\infty$, $L\ge1$, $0\le\phi\le1$, $0<\theta<1$, $C_0\ge1$. Let $(X_z)_{z\in\Z^d}$ be random variables with values in a separable Hilbert space and let $\alpha_z\ge0$ be numbers with $\sum_z\alpha_z<\infty$ such that
+\begin{itemize}
+\item[(1)] $\E X_z=0$ and $\Lm{X_z}m\le\phi\,\alpha_z$;
+\item[(2)] for every $R\ge0$ there is an $\cF_{B(z,R)}$-measurable $X_{z,R}$ with $\Lm{X_z-X_{z,R}}m\le C_0\alpha_z\jb{R}_L^{-d/\theta}$.
+\end{itemize}
+Then
+\[
+\Big\|\sum_zX_z\Big\|_{L^m}\le C\,\phi^{1-\theta}L^{d/2}\Big(\sum_z\alpha_z^2\Big)^{1/2},\qquad C=C(d,\rho,m,\theta,C_0).
+\]
+\end{lemma}
+
+Here $\jb R_L=1+R/L$ for numbers $R\ge0$. If the bound in (2) is $\alpha_ze^{-c_0R/L}$ with $c_0>0$, then (2) holds with a constant $C_0=C_0(d,\theta,c_0)$.
+
+\begin{proof}
+Since $\sum_z\Lm{X_z}m<\infty$, we may assume that only finitely many $X_z$ are nonzero. If $U_1,\dots,U_k$ are independent, centred and in $L^m$, then
+\begin{equation}\label{khinchine}
+\Big\|\sum_iU_i\Big\|_{L^m}\le C_m\Big(\sum_i\Lm{U_i}m^2\Big)^{1/2} .
+\end{equation}
+Indeed, let $(U_i')$ be an independent copy of $(U_i)$ and $\epsilon_i$ independent signs. Then
+\[
+\E\Big|\sum U_i\Big|^m\le\E\Big|\sum(U_i-U_i')\Big|^m=\E\Big|\sum\epsilon_i(U_i-U_i')\Big|^m\le2^m\E\Big|\sum\epsilon_iU_i\Big|^m .
+\]
+For fixed vectors $u_i$ and an orthonormal basis $(e_k)$, the triangle inequality in $L^{m/2}$ and Khinchine's inequality give
+\[
+\Big\|\sum_i\epsilon_iu_i\Big\|_{L^m}^2\le\sum_k\Big\|\sum_i\epsilon_i\ip{e_k}{u_i}\Big\|_{L^m}^2\le C_m\sum_i|u_i|^2 .
+\]
+So $\E|\sum U_i|^m\le C_m\E(\sum|U_i|^2)^{m/2}$, and $\|\sum|U_i|^2\|_{L^{m/2}}\le\sum\Lm{U_i}m^2$.
+
+Let $R_k=2^kL$ and $\E^z_k=\E[\,\cdot\,|\cF_{B(z,R_k)}]$, $Y_{z,0}=\E_0^zX_z$, $Y_{z,k}=\E_k^zX_z-\E_{k-1}^zX_z$ for $k\ge1$. By (2) $\Lm{X_z-\E_k^zX_z}m\le2\Lm{X_z-X_{z,R_k}}m\le2C_0\alpha_z2^{-kd/\theta}$. So $X_z=\sum_{k\ge0}Y_{z,k}$ in $L^m$, $\Lm{Y_{z,0}}m\le\phi\alpha_z$, and $\Lm{Y_{z,k}}m\le\min(2\phi\alpha_z,4C_0\alpha_z2^{-(k-1)d/\theta})$ for $k\ge1$. As $\min(s,t)\le s^{1-\theta}t^\theta$, we get $\Lm{Y_{z,k}}m\le C\phi^{1-\theta}\alpha_z2^{-kd}$ for $k\ge0$.
+
+Fix $k$. Divide $\Z^d$ into the sets $R_k(i+[0,1)^d)\cap\Z^d$, $i\in\Z^d$, which have at most $(2R_k)^d$ points, and divide the indices $i$ into the classes modulo $k_0:=\lceil\rho+2\sqrt d\,\rceil+4$. Different sets of one class have distance at least $(k_0-1)R_k$, so the unions of the balls $B(z,R_k)$ over the points $z$ of these sets have mutual distances at least $(k_0-3)R_k-2\sqrt d>\rho$. Hence for $i$ in one class the sums $U_i$ of $Y_{z,k}$ over the $i$-th set are independent and centred. By \eqref{khinchine} and by the Cauchy--Schwarz inequality inside the sets, and summing over the $k_0^d$ classes,
+\[
+\Big\|\sum_zY_{z,k}\Big\|_{L^m}\le C(2^kL)^{d/2}\Big(\sum_z\Lm{Y_{z,k}}m^2\Big)^{1/2}\le C2^{-kd/2}\phi^{1-\theta}L^{d/2}\Big(\sum_z\alpha_z^2\Big)^{1/2} .
+\]
+Sum over $k$.
+\end{proof}
+
+\section{The size of the fluctuations of \texorpdfstring{$D_L$}{D\_L}}\label{sec:fluct}
+
+For $2\le m<\infty$ and $L\ge1$ let
+\[
+f_m(L):=C_2^{-1}L^d\sup_{x,y\in\Z^d}\Lm{Z_L(x,y)}m\in[0,1] .
+\]
+Since $\Lm Xm\le\Lm Xm^{1-\theta}\Lm X\infty^\theta$, Lemma~\ref{lem:Zloc} gives
+\begin{equation}\label{interp}
+\Lm{Z_L(x,y)}m\le C_2L^{-d}f_m(L)^{1-\theta}e^{-c_2\theta|x-y|/L}\qquad(0\le\theta\le1).
+\end{equation}
+
+\subsection{One step \texorpdfstring{$L\to L'$, $L'\ge2L$}{L to L'}}\label{ss:step}
+Let $r:=\frac12\sqrt{L'^2-L^2}\in[\frac{\sqrt3}4L',\frac12L']$, so that $S_{L'/2}=S_{L/2}S_r$. Let $A,\Pi,\Gamma$ be as in Lemma~\ref{lem:change} and $\Psi=A^*S_r$ as in Lemma~\ref{lem:Psi}, so $A^*S_{L'/2}=S_{L/2}\Psi$. By \eqref{change3}
+\begin{equation}\label{step1}
+Z_{L'}=\Psi^*Z_L\Psi+\Theta-\E\Theta,\qquad\Theta:=\Psi^*S_{L/2}W_L\,\Gamma\,W_LS_{L/2}\Psi .
+\end{equation}
+For $y\in\Z^d$ let
+\[
+G^y:=W_LS_{L/2}\Psi1_{\sq_y},\qquad\zeta^y:=S_{L/2}G^y=Z_L\Psi1_{\sq_y},\qquad\zeta^y_z:=1_{\sq_z}\zeta^y=\sum_{z'\in\Z^d}Z_L(z,z')\Psi(z',y) .
+\]
+Then $(\Psi^*Z_L\Psi)(x,y)=\sum_z\Psi^*(x,z)\zeta^y_z$ and $\Theta(x,y)=(G^x)^*\Gamma G^y$. By \eqref{change2} $\Gamma\le\lambda^{-1}\Pi$, and $\Pi\le S_L^2=S_{L/2}S_{\sqrt3L/2}^2S_{L/2}$; so
+\begin{equation}\label{step2}
+|\Theta(x,y)|\le\tfrac1{2\lambda}(\bar\Theta^x+\bar\Theta^y),\qquad\bar\Theta^y:=\tr\big[(G^y)^*\Pi G^y\big]\le\|S_{\sqrt3L/2}\zeta^y\|_{\rm HS}^2\le\sum_z|\zeta^y_z|^2 .
+\end{equation}
+Let $\zeta^y_{z,R}:=\sum_{z'}Z_{L,B(z,R)}(z,z')\Psi(z',y)$, which is $\cF_{B(z,R)}$-measurable. Then $\E\zeta^y_z=0$, and for every $n$ and $0<\theta\le1$
+\begin{equation}\label{step3}
+\begin{aligned}
+|\zeta^y_z|,|\zeta^y_{z,R}|&\le C_nL'^{-d}\jb{z-y}_{L'}^{-n},\qquad|\zeta^y_z-\zeta^y_{z,R}|\le C_nL'^{-d}\jb{z-y}_{L'}^{-n}e^{-c_2R/L},\\
+\Lm{\zeta^y_z}m&\le C_{n,\theta}L'^{-d}\jb{z-y}_{L'}^{-n}f_m(L)^{1-\theta} .
+\end{aligned}
+\end{equation}
+Indeed, by Lemma~\ref{lem:Psi}
+\[
+|\Psi(z',y)|\le C_nL'^{-d}\jb{z'-y}_{L'}^{-n}\le C_nL'^{-d}\jb{z-y}_{L'}^{-n}\jb{z-z'}_L^n ,
+\]
+and $\sum_{z'}L^{-d}e^{-\kappa|z-z'|/L}\jb{z-z'}_L^n\le C_{\kappa,n}$ for $\kappa>0$. Now use Lemma~\ref{lem:Zloc} and \eqref{interp}.
+
+\begin{proposition}\label{prop:step}
+For $2\le m<\infty$ and $\theta\in(0,1)$ there is $C_*=C_*(d,\lambda,\rho,m,\theta)\ge1$ such that for all $L\ge1$ and $L'\ge2L$
+\[
+f_m(L')\le C_*\Big((L/L')^{d/2}f_m(L)^{1-\theta}+f_m(L)^{2-\theta}\Big) .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $\theta'=\theta/2$ and $\phi=f_m(L)^{1-\theta'}$. As $f_m\le1$ and $(1-\theta')^2\ge1-\theta$, we have $\phi^{1-\theta'}\le f_m(L)^{1-\theta}$. Fix $x,y$ and put $n=d+1$.
+
+\emph{Linear term.} By \eqref{step3} with $\theta'$ in place of $\theta$ and by Lemma~\ref{lem:Psi}, the variables $X_z=\Psi^*(x,z)\zeta^y_z$ satisfy the hypotheses of Lemma~\ref{lem:moments} with this $\phi$, with $\alpha_z=C_\theta L'^{-2d}\jb{x-z}_{L'}^{-n}\jb{z-y}_{L'}^{-n}$, $X_{z,R}=\Psi^*(x,z)\zeta^y_{z,R}$, and with $\theta'$ in place of $\theta$. So
+\[
+\Lm{(\Psi^*Z_L\Psi)(x,y)}m\le C_\theta\phi^{1-\theta'}L^{d/2}\big(L'^{-4d}L'^d\big)^{1/2}\le C_\theta f_m(L)^{1-\theta}(L/L')^{d/2}L'^{-d} .
+\]
+\emph{Quadratic term.} By \eqref{step2} $\Lm{\Theta(x,y)-\E\Theta(x,y)}m\le2\Lm{\Theta(x,y)}m\le\frac2\lambda\sup_y\big\|\sum_z|\zeta_z^y|^2\big\|_{L^m}$. First, by \eqref{step3}, $\sum_z\E|\zeta^y_z|^2\le C_\theta\phi^2L'^{-2d}\sum_z\jb{z-y}_{L'}^{-2n}\le C_\theta f_m(L)^{2-\theta}L'^{-d}$. Second, $X_z:=|\zeta^y_z|^2-\E|\zeta_z^y|^2$ is centred, $\Lm{X_z}m\le2\Lm{\zeta_z^y}\infty\Lm{\zeta_z^y}m\le\phi\alpha_z$ with $\alpha_z=C_\theta L'^{-2d}\jb{z-y}_{L'}^{-2n}$, and $X_{z,R}:=|\zeta^y_{z,R}|^2-\E|\zeta^y_z|^2$ satisfies $|X_z-X_{z,R}|\le C\alpha_ze^{-c_2R/L}$. So by Lemma~\ref{lem:moments}
+\[
+\Big\|\sum_zX_z\Big\|_{L^m}\le C_\theta\phi^{1-\theta'}L^{d/2}\big(L'^{-4d}L'^d\big)^{1/2}\le C_\theta f_m(L)^{1-\theta}(L/L')^{d/2}L'^{-d} .
+\]
+Insert these bounds into \eqref{step1}.
+\end{proof}
+
+The estimate is useful only if $f_m(L)$ is already small at one scale $L$. Such a scale is found with the monotonicity \eqref{change1}.
+
+\begin{proposition}\label{prop:start}
+For every $\delta\in(0,\frac12]$ there is $\ell_*\in[1,C_\delta]$ with $f_m(\ell_*)\le C_m\delta^{1/m}$ for all $2\le m<\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $\Lambda=1/\delta\ge2$, $J=\lceil1/\delta\rceil$ and $\ell_j=\Lambda^j$. For $0\le j<J$ let $\Pi_j=T_{\ell_{j+1}}-T_{\ell_j}$, and let $\cK_j\ge0$ be the symbol of the multiplier $\E[W_{\ell_j}\Pi_jW_{\ell_j}]$. By \eqref{change1}
+\[
+M_{\ell_{j+1}}-M_{\ell_j}\ge\E[D_{\ell_j}\Pi_jD_{\ell_j}]=M_{\ell_j}\Pi_jM_{\ell_j}+\E[W_{\ell_j}\Pi_jW_{\ell_j}] .
+\]
+All these multipliers are $\ell_{j+1}$-local, so their symbols are continuous and the inequality holds at $p=0$, where $\Pi_j(0)=0$. Summing the traces and using Lemma~\ref{lem:order} we get $\sum_{j<J}\tr\cK_j(0)\le\tr M_{\ell_J}(0)\le dq/\lambda$. So there is $j<J$ with $\tr\cK_j(0)\le dq/(\lambda J)\le C\delta$. Let
+\[
+L=\ell_j,\qquad L'=\Lambda L=\ell_{j+1},\qquad L''=\Lambda^2L\le\Lambda^{J+1}=:C_\delta .
+\]
+Since $W_L\Pi_jW_L$ is $L'$-local with a constant $C$, Lemma~\ref{lem:local}(iv) gives $|\partial_p\cK_j|\le CL'$, hence
+\begin{equation}\label{start1}
+|\cK_j(p)|\le C\delta+CL'|p| .
+\end{equation}
+Now consider the step $L\to L''$: in Section~\ref{ss:step} replace $L'$ by $L''$; $\Psi$, $G^y$, $\zeta^y$ and $\Pi=T_{L''}-T_L$ refer to this step. We estimate \eqref{step1} in $L^1(\Omega)$. By Lemma~\ref{lem:moments} with $m=2$, $\phi=1$, $\theta=\frac12$ the linear term is, as in the last proof, at most $C(L/L'')^{d/2}L''^{-d}\le C\delta L''^{-d}$ in $L^2(\Omega)$. For the quadratic term we need $\E\bar\Theta^y$. Since $\Pi=\Pi_j+(S_{L'}^2-S_{L''}^2)K\le\Pi_j+S_{L'}^2$, we have
+\[
+\E\bar\Theta^y\le\E\tr\big[(G^y)^*\Pi_jG^y\big]+\E\|S_{L'}G^y\|_{\rm HS}^2 .
+\]
+As $G^y=W_LS_{L/2}\Psi1_{\sq_y}$, by \eqref{hs-mult}, \eqref{start1} and Lemma~\ref{lem:Psi} the first term is equal to
+\[
+\int_{\X^*}S_{L/2}(p)^2\tr\big[\Psi(p)^*\cK_j(p)\Psi(p)\big]\dbar\le C\int(\delta+L'|p|)e^{-cL''^2|p|^2}dp\le C\Big(\delta+\frac{L'}{L''}\Big)L''^{-d}\le C\delta L''^{-d} .
+\]
+In the second term $S_{L'}G^y=S_{r'}\zeta^y$ with $r'^2=L'^2-\frac{L^2}4\ge\frac{15}{16}L'^2$. By \eqref{step3} and Lemma~\ref{lem:moments} with $m=2$, $\phi=1$, $\theta=\frac12$,
+\[
+\E|1_{\sq_x}S_{r'}\zeta^y|^2\le CL^d\sum_z|S_{r'}(x,z)|^2L''^{-2d}\jb{z-y}_{L''}^{-2(d+1)} .
+\]
+We sum over $x$ and use $\sum_x|S_{r'}(x,z)|^2=\|S_{r'}1_{\sq_z}\|_{\rm HS}^2\le CL'^{-d}$, see \eqref{heat1}. This gives $\E\|S_{L'}G^y\|_{\rm HS}^2\le CL^dL'^{-d}L''^{-d}\le C\delta L''^{-d}$. Altogether $\E|Z_{L''}(x,y)|\le C\delta L''^{-d}$. As $|Z_{L''}(x,y)|\le C_2L''^{-d}$, it follows that $\Lm{Z_{L''}(x,y)}m\le C\delta^{1/m}L''^{-d}$. So $\ell_*:=L''$ has the required property.
+\end{proof}
+
+\begin{proposition}\label{prop:size}
+For $2\le m<\infty$ and $\eta>0$ there is $C=C(d,\lambda,\rho,m,\eta)$ with $f_m(L)\le CL^{-d/2+\eta}$ for all $L\ge1$.
+\end{proposition}
+
+\begin{proof}
+Let $\theta\in(0,\frac18]$, $\frac{3d}2\theta\le\eta$, $C_*$ as in Proposition~\ref{prop:step} and $\delta_0:=\min\{2^{-d/2},(2C_*)^{-1/\theta}\}$. By Proposition~\ref{prop:start} there is $\ell_0\in[1,C]$ with $f_m(\ell_0)\le\delta_0$. Put $\phi_0=\delta_0$ and, for $k\ge0$,
+\[
+\phi_{k+1}=2C_*\phi_k^{2-\theta},\qquad \ell_{k+1}=\phi_k^{-2/d}\ell_k .
+\]
+By induction $2C_*\phi_k^\theta\le1$, so $\phi_{k+1}\le\phi_k^{2-2\theta}\le\phi_k\le\delta_0$ and $\ell_{k+1}\ge2\ell_k$. Moreover $f_m(\ell_k)\le\phi_k$: since $(\ell_k/\ell_{k+1})^{d/2}=\phi_k$, Proposition~\ref{prop:step} gives $f_m(\ell_{k+1})\le C_*(\phi_k\phi_k^{1-\theta}+\phi_k^{2-\theta})=\phi_{k+1}$. For $\psi_k=\log(1/\phi_k)$ we have $\psi_{k+1}\ge(2-2\theta)\psi_k$, hence
+\[
+\log\frac{\ell_k}{\ell_0}=\frac2d\sum_{i<k}\psi_i\le\frac2d\psi_k\sum_{i\ge1}(2-2\theta)^{-i}=\frac{2\psi_k}{d(1-2\theta)},\qquad\text{that is,}\quad\phi_k\le(\ell_k/\ell_0)^{-\frac d2(1-2\theta)} .
+\]
+Let $L\ge2\ell_0$ and choose $k$ with $2\ell_k\le L<2\ell_{k+1}$. Then $\phi_k=(\ell_k/\ell_{k+1})^{d/2}\le(2\ell_k/L)^{d/2}$, and Proposition~\ref{prop:step} gives
+\[
+f_m(L)\le C_*\big((\ell_k/L)^{d/2}+\phi_k\big)\phi_k^{1-\theta}\le C(\ell_k/L)^{d/2}(\ell_k/\ell_0)^{-\frac d2(1-2\theta)(1-\theta)}\le C(L/\ell_0)^{-\frac d2(1-3\theta)} .
+\]
+For $1\le L<2\ell_0$ use $f_m\le1$.
+\end{proof}
+
+\section{Fluctuations without loss}\label{sec:sharp}
+
+Proposition~\ref{prop:size} loses a factor $L^\eta$. To remove it we use the change of scale formula for all dyadic scales simultaneously. Let $L_j=2^j$, $j\ge0$. Sans serif letters with an integer index denote the operators at the scale $L_j$:
+\[
+\mathsf S_j=S_{L_j},\quad\mathsf T_j=T_{L_j},\quad\mathsf D_j=D_{L_j},\quad\mathsf M_j=M_{L_j},\quad\mathsf W_j=W_{L_j} .
+\]
+Let $\Pi_j=\mathsf T_{j+1}-\mathsf T_j$, $A_j=(1-\mathsf M_j\Pi_j)^{-1}$, $\Gamma_j=\Pi_j+\Pi_j\mathsf D_{j+1}\Pi_j$, $N_j=\mathsf W_j\Gamma_j\mathsf W_j$ and $\mathbb A_{J,j}=A_{J-1}A_{J-2}\cdots A_j$ for $0\le j<J$. By \eqref{change3} and induction on $J\ge1$
+\begin{equation}\label{telescope}
+\mathsf W_J=\mathbb A_{J,0}\mathsf W_0\mathbb A_{J,0}^*+\sum_{j=0}^{J-1}\mathbb A_{J,j}\,(N_j-\E N_j)\,\mathbb A_{J,j}^* .
+\end{equation}
+
+\begin{lemma}\label{lem:Psi2}
+Let $0\le j<J$, $\frac{\sqrt3}4L_J\le r\le L_J$ and $\Psi=\mathbb A_{J,j}^*S_r$. Then $|\Psi(p)|\le Ce^{-cL_J^2|p|^2}$ and $|\Psi(x,y)|\le C_nL_J^{-d}\jb{x-y}_{L_J}^{-n}$ for every $n$, with constants independent of $j$ and $J$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:change} $|A_i(p)-1|\le\lambda^{-2}(\mathsf S_i(p)^2-\mathsf S_{i+1}(p)^2)$. So $\sum_{i\ge0}|A_i(p)-1|\le\lambda^{-2}$, and $\prod_{i\in I}|A_i(p)|\le e^{\lambda^{-2}}$ for every finite set $I$ of indices. By Lemma~\ref{lem:Psi} $|\partial^\alpha A_i|\le C_\alpha L_i^{|\alpha|}$. Let $|\alpha|\ge1$ and distribute the derivatives in $\partial^\alpha(A_{J-1}\cdots A_j)$ by the Leibniz rule. At most $|\alpha|$ factors are differentiated, and the product of the norms of the others is at most $e^{\lambda^{-2}}$. The sums over the indices of the differentiated factors are controlled by $\sum_{i<J}L_i^k\le L_J^k$, $k\ge1$. So $|\partial^\alpha\mathbb A_{J,j}|\le C_\alpha L_J^{|\alpha|}$. Conclude with \eqref{heat2} and \eqref{gauss-kernel} as in Lemma~\ref{lem:Psi}.
+\end{proof}
+
+For $j\ge0$ let $Y_j:=S_{L_j/2}(N_j-\E N_j)S_{L_j/2}$. To treat the first term of \eqref{telescope} in the same way put $L_{-1}:=1$, $\mathbb A_{J,-1}:=\mathbb A_{J,0}$ and $Y_{-1}:=Z_1=S_{1/2}\mathsf W_0S_{1/2}$. Let $\theta=\frac1{16}$, $\phi_{-1}:=1$ and $\phi_j:=L_j^{-(d-\theta)(1-\theta)}$ for $j\ge0$.
+
+\begin{lemma}\label{lem:Yj}
+For $j\ge-1$, $2\le m<\infty$ and all $x,y\in\Z^d$:
+\begin{itemize}
+\item[(a)] $|Y_j(x,y)|\le CL_j^{-d}e^{-c|x-y|/L_j}$;
+\item[(b)] $\Lm{Y_j(x,y)}m\le C_m\phi_jL_j^{-d}e^{-c|x-y|/L_j}$;
+\item[(c)] if $B(x,R)\subset V$, there is an $\cF_V$-measurable $Y_{j,V}(x,y)$ with
+\[
+|Y_j(x,y)-Y_{j,V}(x,y)|\le CL_j^{-d}e^{-c(R+|x-y|)/L_j} .
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+For $j=-1$ this is Lemma~\ref{lem:Zloc}. Let $j\ge0$. $\mathsf W_j$, $\Pi_j$ and $\mathsf D_{j+1}$ are $L_{j+1}$-local, hence so are $N_j$ and $\E N_j$, and (a) is Lemma~\ref{lem:local}(ii) with $L_{j+1}$ in place of $L$ and $r=r'=L_j/2=L_{j+1}/4$.
+
+(c) Let $W_{j,V}=D_{L_j,V}-\mathsf M_j$, $\Gamma_{j,V}=\Pi_j+\Pi_jD_{L_{j+1},V}\Pi_j$, $N_{j,V}=W_{j,V}\Gamma_{j,V}W_{j,V}$ and $Y_{j,V}=S_{L_j/2}(N_{j,V}-\E N_j)S_{L_j/2}$. Exchanging one factor after the other we write $N_j-N_{j,V}$ as a sum of three products, each of which contains exactly one factor $D_{L_j}-D_{L_j,V}$ or $D_{L_{j+1}}-D_{L_{j+1},V}$. By \eqref{locD} each product has the form $R\,1_{V^c}R'$ with $L_{j+1}$-local $R,R'$, and Lemma~\ref{lem:local}(iii) applies.
+
+(b) By $0\le\Gamma_j\le\lambda^{-1}\mathsf S_j^2$, $\mathsf S_j=S_{\sqrt3L_j/2}S_{L_j/2}$ and the Cauchy--Schwarz inequality for Hilbert--Schmidt operators
+\[
+|(S_{L_j/2}N_jS_{L_j/2})(x,y)|\le\lambda^{-1}\Big(\sum_z|Z_{L_j}(z,x)|^2\Big)^{1/2}\Big(\sum_z|Z_{L_j}(z,y)|^2\Big)^{1/2} .
+\]
+By \eqref{interp} with $2m$ in place of $m$ and $\theta'=\frac1{32d}$ in place of $\theta$, and by Proposition~\ref{prop:size} with $\eta=\frac1{64}$,
+\[
+\Big\|\sum_z|Z_{L_j}(z,x)|^2\Big\|_{L^m}\le\sum_z\Lm{Z_{L_j}(z,x)}{2m}^2\le C_mL_j^{-d}f_{2m}(L_j)^{2-2\theta'}\le C_mL_j^{-d}L_j^{-d+\theta} .
+\]
+So $\Lm{Y_j(x,y)}m\le C_mL_j^{-d}L_j^{-d+\theta}$. Now interpolate: take this bound to the power $1-\theta$ and the bound (a) to the power $\theta$.
+\end{proof}
+
+Since $(d-\theta)(1-\theta)^3>\frac d2$ for $d\ge2$,
+\begin{equation}\label{summable}
+\sum_{j\ge-1}\phi_j^{(1-\theta)^2}L_j^{d/2}\le1+\sum_{j\ge0}2^{-j[(d-\theta)(1-\theta)^3-d/2]}\le C .
+\end{equation}
+
+\subsection{Kernels of order \texorpdfstring{$\kappa$}{kappa}}
+A \emph{random kernel} is a family $Z=(Z(x,y))_{x,y\in\Z^d}$ of random Hilbert--Schmidt operators $Z(x,y)$ from $L^2(\sq_y;\C^d)$ to $L^2(\sq_x;\C^d)$. Let $\kappa\ge0$ and $L\ge1$. We say that $Z$ has \emph{order $\kappa$ at the scale $L$} if for all $2\le m<\infty$, $n\in\mathbb N$, $x,y\in\Z^d$ and $R\ge0$
+\begin{equation}\label{order}
+\begin{aligned}
+\Lm{Z(x,y)}m&\le C_{m,n}L^{-d-\kappa d/2}\jb{x-y}_L^{-n},\\
+\big\|Z(x,y)-\E[Z(x,y)|\cF_{B(x,R)}]\big\|_{L^m}&\le C_{m,n}L^{-d-\kappa d/2}\jb{x-y}_L^{-n}\jb R_L^{-n} .
+\end{aligned}
+\end{equation}
+A random operator has order $\kappa$ if its blocks have. The numbers $C_{m,n}$ are called the constants of $Z$. For the second line it suffices to find $\cF_{B(x,R)}$-measurable $Z_R(x,y)$ such that $\Lm{Z(x,y)-Z_R(x,y)}m$ has this bound, because then the left side is at most $2\Lm{Z(x,y)-Z_R(x,y)}m$. In all statements about orders the constants of the new kernels depend only on $d,\lambda,\rho,\kappa,m,n$ and on the constants of the given kernels, never on $L$. For deterministic kernels only the first line matters.
+
+\begin{lemma}\label{lem:calculus}
+Orders refer to a fixed scale $L\ge1$.
+
+{\rm(a)} Let $Z,\widetilde Z$ have orders $\kappa,\tilde\kappa$. Then $Z$ has every order in $[0,\kappa]$; $Z-\E Z$ and $Z^*(x,y):=Z(y,x)^*$ have order $\kappa$; $Z+\widetilde Z$ has order $\min(\kappa,\tilde\kappa)$; and $(Z\widetilde Z)(x,y):=\sum_zZ(x,z)\widetilde Z(z,y)$ has order $\kappa+\tilde\kappa$.
+
+{\rm(b)} For $R\ge0$ let $Z^{[R]}(x,y):=\E[Z(x,y)|\cF_{B(x,R/2)}]$ if $|x-y|\le\frac R2$, and $Z^{[R]}(x,y):=0$ if $|x-y|>\frac R2$. Then $Z^{[R]}(x,y)$ is $\cF_{B(x,R/2)}$-measurable and also $\cF_{B(y,R)}$-measurable. If $Z$ has order $\kappa$, then so have $Z^{[R]}$ and, for every $n_0\in\mathbb N$, $\jb R_L^{n_0}(Z-Z^{[R]})$, with constants independent of $R$.
+\end{lemma}
+
+\begin{proof}
+(a) The claims on smaller orders, on $Z-\E Z$ and on $Z+\widetilde Z$ are clear. \emph{Adjoint.} If $|x-y|\le\frac R2$, then $B(y,\frac R2)\subset B(x,R)$, and $\E[Z(y,x)|\cF_{B(y,R/2)}]^*$ is an approximation as required. If $|x-y|>\frac R2$, approximate by $0$ and use $\jb{x-y}_L^{-2n}\le\jb{x-y}_L^{-n}\jb{R/2}_L^{-n}$. \emph{Composition.} By H\"older's inequality the $L^m$ norm of $Z(x,z)\widetilde Z(z,y)$ is at most the product of the $L^{2m}$ norms, and \eqref{weights} gives the first line of \eqref{order}. For the second line approximate by $\sum_{|z-x|\le R/2}\E[Z(x,z)|\cF_{B(x,R)}]\,\E[\widetilde Z(z,y)|\cF_{B(z,R/2)}]$; use \eqref{order} for the terms with $|z-x|\le\frac R2$ and $\jb{x-z}_L^{-2n}\le\jb{x-z}_L^{-n}\jb{R/2}_L^{-n}$ for the other terms.
+
+(b) If $|x-y|\le\frac R2$, then $B(x,\frac R2)\subset B(y,R)$; so the measurability is clear. If $|x-y|>\frac R2$, then $Z-Z^{[R]}=Z$ at $(x,y)$, and the claims follow from $\jb{x-y}_L^{-n-n_0}\le\jb{x-y}_L^{-n}\jb{R/2}_L^{-n_0}$. Let $|x-y|\le\frac R2$, $\E_\varrho=\E[\,\cdot\,|\cF_{B(x,\varrho)}]$ and write $Z$ for $Z(x,y)$, so $Z^{[R]}=\E_{R/2}Z$. If $\varrho\ge\frac R2$, then $\E_\varrho Z^{[R]}=Z^{[R]}$; if $\varrho<\frac R2$, then $\Lm{Z^{[R]}-\E_\varrho Z^{[R]}}m=\Lm{\E_{R/2}(Z-\E_\varrho Z)}m\le\Lm{Z-\E_\varrho Z}m$. So $Z^{[R]}$ has order $\kappa$. Let $Z''=Z-\E_{R/2}Z$. Then $Z''-\E_\varrho Z''=Z-\E_{\max(\varrho,R/2)}Z$ for all $\varrho\ge0$. So \eqref{order} for $Z$ with $n+n_0$ in place of $n$ gives both lines of \eqref{order} for $\jb R_L^{n_0}Z''$, since $\jb{\max(\varrho,R/2)}_L^{-n-n_0}\le\jb\varrho_L^{-n}\jb{R/2}_L^{-n_0}$.
+\end{proof}
+
+\begin{proposition}\label{prop:order1}
+For $L=2^J$, $J\ge0$, the operator $Z_L=S_{L/2}W_LS_{L/2}$ has order $1$ at the scale $L$, with constants that depend only on $d,\lambda,\rho,m,n$.
+\end{proposition}
+
+\begin{proof}
+For $J=0$ this is Lemma~\ref{lem:Zloc}. Let $J\ge1$, so $L_j\le L/2$ for $-1\le j<J$. It suffices to consider $n\ge d+1$. Write $S_{L/2}=S_{L_j/2}S_{r_j}$ with $r_j=\frac12\sqrt{L^2-L_j^2}\ge\frac{\sqrt3}4L$, and $\Psi_j=\mathbb A_{J,j}^*S_{r_j}$. By \eqref{telescope}
+\begin{equation}\label{ZLsum}
+\begin{gathered}
+Z_L=\sum_{j=-1}^{J-1}\Psi_j^*Y_j\Psi_j,\\
+(\Psi_j^*Y_j\Psi_j)(x,y)=\sum_zX_z,\qquad X_z=X_z^{(j)}:=\sum_{z'}\Psi_j^*(x,z)Y_j(z,z')\Psi_j(z',y) .
+\end{gathered}
+\end{equation}
+Fix $j$, $x$, $y$. By Lemma~\ref{lem:Psi2} and Lemma~\ref{lem:Yj} we have, as in \eqref{step3}, $\E X_z=0$ and $\Lm{X_z}m\le\phi_j\alpha_z$, and the $\cF_{B(z,R)}$-measurable variables $X_{z,R}:=\sum_{z'}\Psi_j^*(x,z)Y_{j,B(z,R)}(z,z')\Psi_j(z',y)$ satisfy $|X_z-X_{z,R}|\le\alpha_ze^{-cR/L_j}$, where
+\[
+\alpha_z=CL^{-2d}\jb{x-z}_L^{-3n}\jb{z-y}_L^{-2n},\qquad C=C(d,\lambda,\rho,m,n) .
+\]
+We use Lemma~\ref{lem:moments} at the scale $L_j$. By \eqref{weights} $\sum_z\alpha_z^2\le CL^{-3d}\jb{x-y}_L^{-4n}$, so
+\begin{equation}\label{jterm}
+\Big\|\sum_zX_z\Big\|_{L^m}\le C\phi_j^{1-\theta}L_j^{d/2}L^{-3d/2}\jb{x-y}_L^{-2n} .
+\end{equation}
+With \eqref{summable} this gives the first line of \eqref{order} for $\kappa=1$. For the second line let $R\ge0$. We approximate the $j$-th term of \eqref{ZLsum} by $\sum_{|z-x|\le R/2}\E[X_z|\cF_{B(z,R/2)}]$, which is $\cF_{B(x,R)}$-measurable. The error is the sum of
+\[
+\sum_{|z-x|>R/2}X_z\qquad\text{and}\qquad\sum_{|z-x|\le R/2}X_z'',\quad X_z'':=X_z-\E[X_z|\cF_{B(z,R/2)}] .
+\]
+For $|z-x|>R/2$ we have $\alpha_z\le C\jb R_L^{-n}L^{-2d}\jb{x-z}_L^{-2n}\jb{z-y}_L^{-2n}$, so the first sum is at most $C\jb R_L^{-n}$ times the right side of \eqref{jterm}. For the second sum we have $\Lm{X_z''}m\le2\min(\phi_j\alpha_z,\alpha_ze^{-cR/(2L_j)})\le2\phi_j^{1-\theta}\alpha_ze^{-c\theta R/(2L_j)}$. As approximations of $X_z''$ take $\E[X_z|\cF_{B(z,\varrho)}]-\E[X_z|\cF_{B(z,R/2)}]$ if $\varrho\ge R/2$, and $0$ if $\varrho<R/2$. They are $\cF_{B(z,\varrho)}$-measurable, with an error of at most $2\alpha_ze^{-c\max(\varrho,R/2)/L_j}\le2\alpha_ze^{-cR/(4L_j)}e^{-c\varrho/(2L_j)}$. So the $X_z''$ satisfy the hypotheses of Lemma~\ref{lem:moments} at the scale $L_j$ with $\phi_j^{1-\theta}$ in place of $\phi$ and $2\alpha_ze^{-c\theta R/(4L_j)}$ in place of $\alpha_z$, and the second sum is at most
+\[
+C\phi_j^{(1-\theta)^2}L_j^{d/2}e^{-c\theta R/(4L_j)}L^{-3d/2}\jb{x-y}_L^{-2n},\qquad e^{-c\theta R/(4L_j)}\le e^{-c\theta R/(4L)}\le C_n\jb R_L^{-n} .
+\]
+Sum over $j$ with \eqref{summable}.
+\end{proof}
+
+\section{The expansion with four fluctuation factors}\label{sec:hu}
+
+The algebra of this section, Lemma~\ref{lem:algebra}, is due to Hu \cite[Section~2]{Hu1}. Fix $L\ge1$ and write $S,T,D,M,W$ for $S_L,T_L,D_L,M_L,W_L$. On $\cG=L^2(\Omega;\cH)$ let $X:=KSQ=X^*$. Since $K=T+KS^2$ and $X^2=KS^2Q$,
+\begin{equation}\label{KQ}
+KQ=T-TP+X^2 .
+\end{equation}
+By Lemma~\ref{lem:order} $0\le XDX\le q$ and $0\le XMX\le q$. Let $\cR=(1-XDX)^{-1}$ and $\cR_0=(1-XMX)^{-1}$; so $1\le\cR\le\lambda^{-1}$. Define the multipliers
+\begin{equation}\label{defH}
+U_L(p)=\frac{K(p)}{1-S(p)^2\,n(p)^*M(p)n(p)},\qquad H_L=SU_LS,\qquad0\le U_L\le\lambda^{-1},
+\end{equation}
+write $U=U_L$, $H=H_L$, and let on $\cH$
+\begin{equation}\label{defC}
+\cC_L:=P(D+DX\cR XD)P,\qquad\widetilde\cC_L:=M+\E[WHW]+\E[WHWHW],\qquad\cE_L:=\cC_L-\widetilde\cC_L .
+\end{equation}
+These are self-adjoint multipliers, bounded by a constant that does not depend on $L$.
+
+\begin{lemma}\label{lem:algebra}
+{\rm(a)} $\cA=\cC_L(1-T_L\cA)$. {\rm(b)} $\cE_L=\cY^*\cR\cY$ on $\cH$ with $\cY:=XWQHWP$. In particular $\cE_L\ge0$.
+\end{lemma}
+
+\begin{proof}
+(a) Let $g\in\cH$ and $h=b(1-KQb)^{-1}g$. Then $Ph=\cA g$ and $h=b(g+KQh)$. By \eqref{KQ} $(1-bT)h=b(g-T\cA g+X^2h)$, so $h=D(g-T\cA g)+DX^2h$. Applying $X$, $Xh=XD(g-T\cA g)+XDX\,Xh$, so $Xh=\cR XD(g-T\cA g)$. Insert this into the formula for $h$ and apply $P$; note that $g-T\cA g\in\cH$.
+
+(b) Let $\mu=n^*Mn$. Since $KMK=\mu K$, we have $XMX=S^2\mu KQ$, $\cR_0=1+\frac{S^2\mu}{1-S^2\mu}KQ$ and $X\cR_0X=\frac{S^2}{1-S^2\mu}KQ=HQ$. As $PX=XP=0$ and $M$ commutes with $P$, $PDX=PWX$ and $XDP=XWP$; so $\cC_L=M+PWX\cR XWP$. Let $\mathcal V=XWX=\cR_0^{-1}-\cR^{-1}$. Then $\cR=\cR_0+\cR_0\mathcal V\cR$ and $\cR=\cR_0+\cR\mathcal V\cR_0$, so
+\[
+\cR=\cR_0+\cR_0\mathcal V\cR_0+\cR_0\mathcal V\cR\mathcal V\cR_0 .
+\]
+Since $PWP=0$, we have $PWQ=PW$ and $QHWP=HQWP=HWP$. So the first two terms contribute $PWQHWP=\E[WHW]$ and $PWQHWQHWP=\E[WHWHW]$. In the third term $\mathcal V\cR_0XWP=XW(X\cR_0X)WP=XWQHWP=\cY$, and the term is $\cY^*\cR\cY$.
+\end{proof}
+
+The terms with two and with three factors $W$ are local on the scale $L$, although nothing is known about the decay of the kernel of $H$; the reason is independence. This is \cite[Lemma~3.2]{Hu1} in our setting.
+
+\begin{lemma}\label{lem:twothree}
+Let $H'$ be a bounded deterministic operator on $\cH$. For $L\ge1$ and measurable $E,F\subset\X$
+\[
+\|1_E\,\E[W_LH'W_L]\,1_F\|+\|1_E\,\E[W_LH'W_LH'W_L]\,1_F\|\le C(1+\|H'\|)^2e^{-c\dist(E,F)/L} .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\ell=\dist(E,F)$. If $\ell\le4\rho$, the bound is trivial, as $L\ge1$ and $\|W_L\|\le2q/\lambda$. Let $\ell>4\rho$, $t=\ell/8$, $V_t=\{x\in\X:\dist(x,V)\le t\}$ and $W_V=D_{L,V}-\E D_{L,V}$ for $V\subset\X$; $W_V$ is $\cF_V$-measurable, centred, self-adjoint, and $\|W_V\|\le2q/\lambda$. By \eqref{locD}, \eqref{resolvent-local} and Lemma~\ref{lem:local}(i) $\|1_V(D_L-D_{L,V_t})\|\le Ce^{-c_1t/L}$, hence
+\begin{equation}\label{replace}
+\|1_V(W_L-W_{V_t})\|+\|(W_L-W_{V_t})1_V\|\le Ce^{-c_1t/L} .
+\end{equation}
+(This holds for all measurable $V\subset\X$ and all $t\ge0$.)
+
+\emph{Two factors.} Up to an error $C\|H'\|e^{-c_1t/L}$ we may replace $1_EW_LH'W_L1_F$ by $1_EW_{E_t}H'W_{F_t}1_F$. For $g,h\in\cH$ the $\cH$-valued variables $W_{E_t}1_Eg$ and $W_{F_t}1_Fh$ are centred, and they are independent because $\dist(E_t,F_t)\ge\frac34\ell>\rho$. So $\E\ip{W_{E_t}1_Eg}{H'W_{F_t}1_Fh}=0$.
+
+\emph{Three factors.} Let $d_E=\dist(\cdot,E)$ and $G=\{d_E\le\ell/2\}$. Up to an error $C\|H'\|^2e^{-c_1t/L}$ we may replace the outer factors as before and the middle factor $1_GW_L+1_{G^c}W_L$ by $1_GW_{G_t}+1_{G^c}W_{(G^c)_t}$. On $E_t\cup G_t$ we have $d_E\le\ell/2+t$, and on $F_t$ $d_E\ge\ell-t$; on $E_t$ $d_E\le t$, and on $F_t\cup(G^c)_t$ $d_E\ge\ell/2-t$. So
+\[
+\dist(E_t\cup G_t,F_t)\ge\ell/4>\rho,\qquad\dist(E_t,F_t\cup(G^c)_t)\ge\ell/4>\rho .
+\]
+In
+\[
+\E\ip{W_{E_t}1_Eg}{H'1_GW_{G_t}H'W_{F_t}1_Fh}=\E\ip{W_{G_t}1_GH'^*W_{E_t}1_Eg}{H'W_{F_t}1_Fh}
+\]
+the left vector is $\cF_{E_t\cup G_t}$-measurable, and $W_{F_t}1_Fh$ is centred and independent of it; so the expectation is $0$. In
+\[
+\E\ip{W_{E_t}1_Eg}{H'1_{G^c}W_{(G^c)_t}H'W_{F_t}1_Fh}
+\]
+the right vector is $\cF_{F_t\cup(G^c)_t}$-measurable, and $W_{E_t}1_Eg$ is centred and independent of it; this expectation is $0$ as well.
+\end{proof}
+
+$M_L$ and $T_L$ are $L$-local and $\|H_L\|\le\lambda^{-1}$. So Lemma~\ref{lem:twothree} and Lemma~\ref{lem:local}(i), (iv) show that the symbols of $\widetilde\cC_L$ and $T_L$ are smooth, and for all $\alpha$
+\begin{equation}\label{Ctilde-smooth}
+\sup_p|\partial^\alpha\widetilde\cC_L(p)|+\sup_p|\partial^\alpha T_L(p)|\le C_\alpha L^{|\alpha|} .
+\end{equation}
+
+\begin{proposition}\label{prop:remainder}
+For $L=2^J$, $J\ge0$: $0\le\cE_L(p)\le CL^{-2d}$ for almost all $|p|\le1/L$.
+\end{proposition}
+
+\begin{proof}
+Let $g\in\cH$ with $\hat g$ supported in $\{|p|\le1/L\}$. There $S(p)\ge e^{-1}$, so $g=Sh$ with $\|h\|\le e\|g\|$. By Lemma~\ref{lem:algebra}(b) $0\le\ip g{\cE_Lg}\le\lambda^{-1}\|\cY g\|_\cG^2$. As $\cE_L$ is a multiplier, it suffices to show $\|\cY g\|_\cG\le CL^{-d}\|h\|$. Put $v:=SWSh$. Then $\E v=0$, $QHWg=SUQv=SUv$ and $\cY g=KQ(SWS)Uv$, so
+\begin{equation}\label{Yg}
+\|\cY g\|_\cG\le\|(SWS)Uv\|_\cG .
+\end{equation}
+For a field $h'$ and $y\in\Z^d$ let $h'_y=1_{\sq_y}h'$.
+
+\emph{Step~1.} By Proposition~\ref{prop:order1}, \eqref{gauss-kernel} and Lemma~\ref{lem:calculus}(a) the operator $SWS=S_{\sqrt3L/2}Z_LS_{\sqrt3L/2}$ has order $1$. So for every random field $h'$, whether or not it depends on $W$, H\"older's inequality in $\Omega$ and Young's inequality on $\Z^d$ give
+\begin{equation}\label{step-one}
+\|(SWS)h'\|_\cG\le\bigg(\sum_x\Big(\sum_y\Lm{(SWS)(x,y)}4\Lm{h'_y}4\Big)^2\bigg)^{1/2}\le CL^{-d/2}\Big(\sum_y\Lm{h'_y}4^2\Big)^{1/2} .
+\end{equation}
+\emph{Step~2.} We have $v=S_{\sqrt3L/2}\tilde v$ with $\tilde v=Z_L\tilde h$, $\tilde h=S_{\sqrt3L/2}h$. So $Uv=\widetilde U\tilde v$ with $\widetilde U:=US_{\sqrt3L/2}$, and by \eqref{hs-mult}
+\begin{equation}\label{UL}
+\sum_y|\widetilde U(y,z)|^2=\int_{\X^*}|U(p)|_{\rm HS}^2S_{\sqrt3L/2}(p)^2\dbar\le CL^{-d} .
+\end{equation}
+By Proposition~\ref{prop:order1} with $n=2d$ the variables $\tilde v_z=\sum_{z'}Z_L(z,z')\tilde h_{z'}$ are centred, and
+\[
+\Lm{\tilde v_z}4\le\alpha_z,\quad\big\|\tilde v_z-\E[\tilde v_z|\cF_{B(z,R)}]\big\|_{L^4}\le\alpha_z\jb R_L^{-2d}\quad\text{with}\quad\alpha_z=C\sum_{z'}L^{-3d/2}\jb{z-z'}_L^{-2d}\|\tilde h_{z'}\| .
+\]
+By Lemma~\ref{lem:moments} with $m=4$, $\phi=1$, $\theta=\frac12$, applied to $(Uv)_y=\sum_z\widetilde U(y,z)\tilde v_z$, and by \eqref{UL} and \eqref{weights}
+\[
+\Big(\sum_y\Lm{(Uv)_y}4^2\Big)^{1/2}\le CL^{d/2}\Big(\sum_{y,z}|\widetilde U(y,z)|^2\alpha_z^2\Big)^{1/2}\le C\Big(\sum_z\alpha_z^2\Big)^{1/2}\le CL^{-d/2}\|h\| .
+\]
+Now \eqref{Yg} and \eqref{step-one} with $h'=Uv$ give $\|\cY g\|_\cG\le CL^{-d}\|h\|$.
+\end{proof}
+
+\section{Comparison of the scales \texorpdfstring{$L$ and $2L$}{L and 2L}}\label{sec:compare}
+
+For a random operator $R$ let $R^\natural:=S_{L/2}RS_{L/2}$ and $R^\circ:=R-\E R$. So $W_L^\natural=Z_L$. Orders refer to the scale $L$.
+
+\begin{lemma}\label{lem:threefactors}
+Let $L\ge1$, let $R_1,R_2,R_3$ be bounded random operators with $\E R_i=0$ such that $R_i^\natural$ has order $\kappa_i$, and let $H_1,H_2$ be multipliers with $|H_i(p)|\le\nu_iS_L(p)^2$. Then for all $n\in\mathbb N$ and $x,y\in\Z^d$
+\[
+\begin{aligned}
+\big|\E[R_1H_1R_2]^\natural(x,y)\big|&\le C_n\nu_1\,L^{-d-(\kappa_1+\kappa_2)d/2}\jb{x-y}_L^{-n},\\
+\big|\E[R_1H_1R_2H_2R_3]^\natural(x,y)\big|&\le C_n\nu_1\nu_2\,L^{-d-(\kappa_1+\kappa_2+\kappa_3)d/2}\jb{x-y}_L^{-n},
+\end{aligned}
+\]
+where $C_n$ depends only on $d,\rho,n$ and on the constants of the $R_i^\natural$.
+\end{lemma}
+
+\begin{proof}
+As in Lemma~\ref{lem:twothree}, no decay of the kernels of the $H_i$ is assumed. We have $H_i=S_{L/2}\widetilde H_iS_{L/2}$ with $|\widetilde H_i(p)|\le\nu_ie^{-\frac32L^2|\xi(p)|^2}$. So $\|\widetilde H_i\|\le\nu_i$, and by \eqref{hs-mult} $\sum_u|\widetilde H_i(u,z)|^2$ and $\sum_u|\widetilde H_i(z,u)|^2$ are at most $C\nu_i^2L^{-d}$. For random kernels $Z_i$ of order $\kappa_i$ with $\E Z_i=0$ let
+\[
+\mathcal T_2=\E\big[(Z_1^*1_{\sq_x})^*\widetilde H_1Z_21_{\sq_y}\big],\qquad\mathcal T_3=\E\big[(Z_1^*1_{\sq_x})^*\widetilde H_1Z_2\widetilde H_2Z_31_{\sq_y}\big] ,
+\]
+where $Z1_{\sq_y}$ denotes the column $(Z(u,y))_{u\in\Z^d}$, a Hilbert--Schmidt operator from $L^2(\sq_y;\C^d)$ to $\cH$. For $Z_i=R_i^\natural$ these are the blocks to be estimated.
+
+\emph{Size.} By the first line of \eqref{order} $\E\|Z_1^*1_{\sq_x}\|_{\rm HS}^2\le CL^{-(1+\kappa_1)d}$ and $\E\|Z_21_{\sq_y}\|_{\rm HS}^2\le CL^{-(1+\kappa_2)d}$. So $|\mathcal T_2|\le C\nu_1L^{-d-(\kappa_1+\kappa_2)d/2}$. Let $h'=\widetilde H_2Z_31_{\sq_y}$ and $h'_u=\sum_w\widetilde H_2(u,w)Z_3(w,y)$. By the triangle inequality
+\[
+\Big(\sum_u\Lm{h'_u}4^2\Big)^{1/2}\le\sum_w\Big(\sum_u|\widetilde H_2(u,w)|^2\Big)^{1/2}\Lm{Z_3(w,y)}4\le C\nu_2L^{-d/2}L^{-\kappa_3d/2} .
+\]
+As in \eqref{step-one}, $(\E\|Z_2h'\|_{\rm HS}^2)^{1/2}\le CL^{-\kappa_2d/2}(\sum_u\Lm{h'_u}4^2)^{1/2}$. So $|\mathcal T_3|\le C\nu_1\nu_2L^{-d-(\kappa_1+\kappa_2+\kappa_3)d/2}$. These bounds are linear in the constants of each $Z_i$.
+
+\emph{Decay.} Let $\ell=|x-y|$. If $\ell\le16(\rho+\sqrt d)$, then $\jb{x-y}_L^{-n}\ge c_n$, and the bound on the size suffices. Let $\ell>16(\rho+\sqrt d)$ and $R=\ell/8$. Replace the $Z_i$ one after the other by $Z_i^{[R]}$, which are also centred. By Lemma~\ref{lem:calculus}(b) with $n_0=n$ and the bound on the size, each replacement changes $\mathcal T_2$, $\mathcal T_3$ by at most $C_n\jb R_L^{-n}\le C_n'\jb{x-y}_L^{-n}$ times the bound on the size. After the replacements both expectations vanish, as we show now. Note that every point of $B(x,r)$ has distance at most $r+\sqrt d$ from $x$.
+
+$\mathcal T_2$ is the finite sum of the terms $\E[Z_1^{[R]}(x,u)\widetilde H_1(u,u')Z_2^{[R]}(u',y)]$. The first factor is $\cF_{B(x,R/2)}$-measurable, the last one is $\cF_{B(y,R)}$-measurable, both are centred, and they are independent since $\ell-\frac32R-2\sqrt d>\rho$. So each term is $0$.
+
+$\mathcal T_3$ is the sum of the terms
+\[
+\E\big[Z_1^{[R]}(x,u)\widetilde H_1(u,u')Z_2^{[R]}(u',w)\widetilde H_2(w,w')Z_3^{[R]}(w',y)\big]
+\]
+over $u,u',w,w'$ with $|x-u|,|u'-w|,|w'-y|\le R/2$. It converges absolutely, because $\widetilde H_1(u,\cdot)$ and $\widetilde H_2(\cdot,w')$ are square summable. $Z_1^{[R]}(x,u)$ is $\cF_{B(x,R/2)}$-measurable, $Z_2^{[R]}(u',w)$ is $\cF_{B(u',R/2)}$-measurable and $Z_3^{[R]}(w',y)$ is $\cF_{B(y,R)}$-measurable. If $|u'-x|\le\frac\ell2$, then the last ball has distance at least $\frac\ell2-\frac32R-2\sqrt d=\frac5{16}\ell-2\sqrt d>\rho$ from the other two; so $Z_3^{[R]}(w',y)$ is centred and independent of the other two factors, and the term is $0$. If $|u'-x|>\frac\ell2$, then the first ball has distance at least $\frac\ell2-R-2\sqrt d=\frac38\ell-2\sqrt d>\rho$ from the other two, and the term is $0$ because $Z_1^{[R]}(x,u)$ is centred and independent of the other factors.
+\end{proof}
+
+\noindent\emph{Notation.} Let $L\ge1$ and $L'=2L$. We write $S,T,D,M,W,H,\widetilde\cC$ for the objects of Section~\ref{sec:hu} at the scale $L$ and $S',T',D',M',W',H',\widetilde\cC'$ for those at the scale $L'$. $\sigma=S^2-S'^2$, $\Pi=T'-T=\sigma K$, $A$ and $\Gamma$ are as in Lemma~\ref{lem:change}. Let
+\[
+\begin{gathered}
+N:=W\Gamma W,\qquad\widehat W:=W+N^\circ,\qquad\widehat\Pi:=\Pi A,\qquad H'':=A^*H'A,\qquad\widehat H:=\widehat\Pi+H'',\\
+\Sigma:=\widetilde\cC-M=\E[WHW]+\E[WHWHW],\qquad\widehat\Sigma:=\E[N]+\E[\widehat WH''\widehat W]+\E[\widehat WH''\widehat WH''\widehat W],\\
+\cD_L:=\widetilde\cC'-\widetilde\cC-\widetilde\cC'\,\Pi\,\widetilde\cC .
+\end{gathered}
+\]
+(If $\widetilde\cC,\widetilde\cC'$ are replaced by the exact $\cC_L,\cC_{L'}$, then $\cD_L$ becomes $0$: by Lemma~\ref{lem:algebra}(a) $\cC_L=\cA(1-T_L\cA)^{-1}$, where $\|T_L\cA\|\le\|\cA\|\le q$.)
+
+\begin{lemma}\label{lem:compare}
+{\rm(a)} $N=W\widehat\Pi W+N_{(3)}$ and $N_{(3)}=W\widehat\Pi W\widehat\Pi W+N_{(4)}$, where $N_{(3)}:=W\widehat\Pi(W+N)\widehat\Pi W$ and $N_{(4)}:=W\widehat\Pi N\widehat\Pi W$.
+
+{\rm(b)} $\cD_L=A\,(\widehat\Sigma-\Sigma-\widehat\Sigma\,\widehat\Pi\,\Sigma)$.
+
+{\rm(c)} With $E_*:=\E[\widehat WH''\widehat WH''\widehat W]-\E[WH''WH''W]$,
+\[
+\begin{aligned}
+\widehat\Sigma-\Sigma={}&\E[W(\widehat H-H)W]+\E[W(\widehat H-H)W\widehat HW]+\E[WHW(\widehat H-H)W]\\
+&+\E[N_{(4)}]+\E[N_{(3)}^\circ H''W]+\E[WH''N_{(3)}^\circ]+\E[N^\circ H''N^\circ]+E_* .
+\end{aligned}
+\]
+
+{\rm(d)} $\widehat H-H=gK$ with $0\le g(p)\le\lambda^{-6}S'(p)^4\,|(\E N)(p)|$.
+\end{lemma}
+
+\begin{proof}
+(a) We have $\widehat\Pi=\Pi(1-M\Pi)^{-1}=(1-\Pi M)^{-1}\Pi=A^*\Pi$, $AM=MA^*$ and $AM\Pi=A-1$. By \eqref{change2} $D'=AM+A(W+N)A^*$. So $\Pi D'\Pi=\Pi(A-1)+\widehat\Pi(W+N)\widehat\Pi$, that is, $\Gamma=\widehat\Pi+\widehat\Pi(W+N)\widehat\Pi$. Insert this into $N=W\Gamma W$.
+
+(b) By \eqref{change2} and \eqref{change3} $M'=AM+A\,\E[N]A^*$ and $W'=A\widehat WA^*$, so $\widetilde\cC'=AM+A\widehat\Sigma A^*$. Hence $\widetilde\cC'(1-\Pi M)=MA^*(1-\Pi M)+A\widehat\Sigma=M+A\widehat\Sigma$ and $\widetilde\cC'\Pi=A-1+A\widehat\Sigma\widehat\Pi$, so
+\[
+\begin{aligned}
+\cD_L&=\widetilde\cC'(1-\Pi M)-\widetilde\cC'\Pi\Sigma-M-\Sigma\\
+&=A\widehat\Sigma-(A-1)\Sigma-A\widehat\Sigma\widehat\Pi\Sigma-\Sigma=A(\widehat\Sigma-\Sigma-\widehat\Sigma\widehat\Pi\Sigma) .
+\end{aligned}
+\]
+(c) By (a) $N^\circ=(W\widehat\Pi W)^\circ+N_{(3)}^\circ$. Since $\E W=0$, $\E[(W\widehat\Pi W)^\circ H''W]=\E[W\widehat\Pi WH''W]$, and similarly in the other order. So
+\[
+\begin{aligned}
+\E[\widehat WH''\widehat W]={}&\E[WH''W]+\E[W\widehat\Pi WH''W]+\E[WH''W\widehat\Pi W]\\
+&+\E[N_{(3)}^\circ H''W]+\E[WH''N_{(3)}^\circ]+\E[N^\circ H''N^\circ] .
+\end{aligned}
+\]
+Add $\E[N]=\E[W\widehat\Pi W]+\E[W\widehat\Pi W\widehat\Pi W]+\E[N_{(4)}]$ and $\E[\widehat WH''\widehat WH''\widehat W]=\E[WH''WH''W]+E_*$. The terms with two and with three factors $W$ add up to $\E[W\widehat HW]+\E[W\widehat HW\widehat HW]$. Subtract $\Sigma$.
+
+(d) Let $p\ne0$, $\mu=n^*Mn$ and $\mu'=n^*M'n$. By the proof of Lemma~\ref{lem:change} $A=1+(1-\sigma\mu)^{-1}\sigma Mnn^*$. Hence $n^*A=(1-\sigma\mu)^{-1}n^*$, $\widehat\Pi=\sigma(1-\sigma\mu)^{-1}K$ and $H''=S'^2(1-\sigma\mu)^{-2}(1-S'^2\mu')^{-1}K$. With $\mu_+:=n^*AMn=\mu/(1-\sigma\mu)$ we have $\mu'=\mu_++(1-\sigma\mu)^{-2}n^*(\E N)n\ge\mu_+$, as $N\ge0$. Since $\sigma+S'^2=S^2$, $1-S'^2\mu_+=(1-S^2\mu)/(1-\sigma\mu)$ and
+\[
+\widehat\Pi+\frac{S'^2}{(1-\sigma\mu)^2(1-S'^2\mu_+)}K=\frac{\sigma(1-S^2\mu)+S'^2}{(1-\sigma\mu)(1-S^2\mu)}K=\frac{S^2}{1-S^2\mu}K=H .
+\]
+So $\widehat H-H=gK$ with
+\begin{equation}\label{gformula}
+g=\frac{S'^4(\mu'-\mu_+)}{(1-\sigma\mu)^2(1-S'^2\mu')(1-S'^2\mu_+)}=\frac{S'^4\,n^*(\E N)n}{(1-\sigma\mu)^4(1-S'^2\mu')(1-S'^2\mu_+)} .
+\end{equation}
+By Lemma~\ref{lem:order} $S^2\mu\le q$ and $S'^2\mu_+\le S'^2\mu'\le q$; so $1-\sigma\mu$, $1-S'^2\mu'$ and $1-S'^2\mu_+$ are at least $\lambda$.
+\end{proof}
+
+\begin{proposition}\label{prop:compare}
+For $L=2^j$, $j\ge0$, and all $\alpha$: $|\partial^\alpha\cD_L(p)|\le C_\alpha L^{-2d+|\alpha|}$ for $|p|\le1/L$.
+\end{proposition}
+
+\begin{proof}
+\emph{Orders.} $W^\natural=Z_L$ has order $1$ by Proposition~\ref{prop:order1}. As $\Pi=(S_L^2-S_{2L}^2)K=S_L^2T_{\sqrt3L}$, the multipliers $\Pi_\bullet:=S_{L/2}^{-2}\Pi=S_{\sqrt{3/2}L}T_{\sqrt3L}$ and $\widehat\Pi_\bullet:=S_{L/2}^{-2}\widehat\Pi=(1-\sigma\mu)^{-1}\Pi_\bullet$, $\sigma\mu=\tr(\Pi M)$, are smooth, and as in the proof of Lemma~\ref{lem:Psi} their derivatives of order $\alpha$ are at most $C_\alpha L^{|\alpha|}e^{-cL^2|p|^2}$. So by \eqref{gauss-kernel} they have order $0$. $S_{L/2}D'S_{L/2}$ has order $0$ by Lemma~\ref{lem:local}(ii), (iii) and \eqref{locD}, with $2L$ in place of $L$ and $r=r'=\frac L2$. So $\Gamma_\bullet:=\Pi_\bullet+\Pi_\bullet(S_{L/2}D'S_{L/2})\Pi_\bullet$ has order $0$, and $\Gamma=S_{L/2}\Gamma_\bullet S_{L/2}$. By Lemma~\ref{lem:calculus}(a)
+\[
+N^\natural=Z_L\Gamma_\bullet Z_L,\qquad N_{(3)}^\natural=Z_L\widehat\Pi_\bullet(Z_L+N^\natural)\widehat\Pi_\bullet Z_L,\qquad N_{(4)}^\natural=Z_L\widehat\Pi_\bullet N^\natural\widehat\Pi_\bullet Z_L
+\]
+have the orders $2$, $3$, $4$. The same holds for $(N^\circ)^\natural$ and $(N_{(3)}^\circ)^\natural$.
+
+\emph{Multipliers.} The symbols of $H$, $\widehat\Pi$, $H''$ and $\widehat H$ are bounded by $CS_L^2$. The blocks of $S_{L/2}^2\,\E N=\E[N^\natural]$ are bounded by $C_nL^{-2d}\jb{x-y}_L^{-n}$; so $S_{L/2}^2|\E N|\le CL^{-d}$ by Lemma~\ref{lem:local}(v). Since $S'^4\le S_L^2S_{L/2}^2$, Lemma~\ref{lem:compare}(d) gives $|\widehat H-H|\le CL^{-d}S_L^2$.
+
+\emph{Conclusion.} Consider the terms of Lemma~\ref{lem:compare}(c), smoothed by $S_{L/2}$ on both sides. By Lemma~\ref{lem:threefactors} the blocks of the first three are bounded by $C_n\jb{x-y}_L^{-n}$ times $L^{-d}L^{-d-d}$, $L^{-d}L^{-d-3d/2}$ and $L^{-d}L^{-d-3d/2}$. Those of $\E[N_{(4)}^\natural]$ are bounded by $C_nL^{-d-2d}\jb{x-y}_L^{-n}$. In each of the other terms the sum of the orders of the centred factors is at least $4$; $E_*$ is a sum of seven terms $\E[R_1H''R_2H''R_3]$ with $R_i\in\{W,N^\circ\}$ and at least one $R_i=N^\circ$. So
+\[
+|(\widehat\Sigma-\Sigma)^\natural(x,y)|\le C_nL^{-3d}\jb{x-y}_L^{-n} .
+\]
+By Lemma~\ref{lem:threefactors} also $|\Sigma^\natural(x,y)|\le C_nL^{-2d}\jb{x-y}_L^{-n}$, hence $|\widehat\Sigma^\natural(x,y)|\le C_nL^{-2d}\jb{x-y}_L^{-n}$, and the blocks of $(\widehat\Sigma\widehat\Pi\Sigma)^\natural=\widehat\Sigma^\natural\,\widehat\Pi_\bullet\,\Sigma^\natural$ are bounded by $C_nL^{-3d}\jb{x-y}_L^{-n}$. By Lemma~\ref{lem:compare}(b) the blocks of the multiplier $S_{L/2}^2A^{-1}\cD_L$ are bounded by $C_nL^{-3d}\jb{x-y}_L^{-n}$ for every $n$, and so by Lemma~\ref{lem:local}(v) the derivatives of order $\alpha$ of its symbol are bounded by $C_\alpha L^{-2d+|\alpha|}$. For $|p|\le1/L$ the derivatives of $S_{L/2}(p)^{-2}=e^{L^2|\xi(p)|^2/2}$ and of $A(p)$ are bounded by $C_\alpha L^{|\alpha|}$.
+\end{proof}
+
+\section{The expansion at \texorpdfstring{$p=0$}{p=0}: proof of Theorems~\ref{thm:A}, \ref{thm:hom} and~\ref{thm:D}}\label{sec:main}
+
+\subsection{The expansion}
+Since $T_L(0)=0$, \eqref{Ctilde-smooth} gives $|T_L(p)|\le CL|p|$. So there is $\gamma_0\in(0,\frac12]$, depending only on $d,\lambda,\rho$, with
+\begin{equation}\label{gamma0}
+|\widetilde\cC_L(p)T_L(p)|\le\tfrac12\qquad\text{for }|p|\le2\gamma_0/L,\ L\ge1 .
+\end{equation}
+For $L=L_j=2^j$ let
+\[
+\widetilde\cA_j:=(1+\widetilde\cC_LT_L)^{-1}\widetilde\cC_L=\widetilde\cC_L(1+T_L\widetilde\cC_L)^{-1}\qquad\text{on }\{|p|\le2\gamma_0/L_j\} .
+\]
+By Lemma~\ref{lem:algebra}(a) $(1+\widetilde\cC_LT_L)(\cA-\widetilde\cA_j)=\cC_L-\cC_LT_L\cA+\widetilde\cC_LT_L\cA-\widetilde\cC_L=\cE_L(1-T_L\cA)$, that is,
+\begin{equation}\label{A-Atilde}
+\cA-\widetilde\cA_j=(1+\widetilde\cC_LT_L)^{-1}\,\cE_L\,(1-T_L\cA) .
+\end{equation}
+As $\|T_L\cA\|\le1$, Proposition~\ref{prop:remainder} gives
+\begin{equation}\label{approx}
+|\cA(p)-\widetilde\cA_j(p)|\le CL_j^{-2d}\qquad\text{for almost all }|p|\le2\gamma_0/L_j .
+\end{equation}
+Next, multiplying out one checks that on $\{|p|\le\gamma_0/L_j\}$, where both functions are defined,
+\begin{equation}\label{Phi}
+\Phi_j:=\widetilde\cA_{j+1}-\widetilde\cA_j=(1+\widetilde\cC_{2L}T_{2L})^{-1}\,\cD_L\,(1+T_L\widetilde\cC_L)^{-1},\qquad L=L_j .
+\end{equation}
+Indeed, $\widetilde\cC_{2L}(1+T_L\widetilde\cC_L)-(1+\widetilde\cC_{2L}T_{2L})\widetilde\cC_L=\widetilde\cC_{2L}-\widetilde\cC_L-\widetilde\cC_{2L}(T_{2L}-T_L)\widetilde\cC_L=\cD_L$. By \eqref{Ctilde-smooth} and \eqref{gamma0} the derivatives of order $\alpha$ of the two inverse matrices are bounded by $C_\alpha L^{|\alpha|}$. So by Proposition~\ref{prop:compare}
+\begin{equation}\label{Phi-bound}
+|\partial^\alpha\Phi_j(p)|\le C_\alpha L_j^{-2d+|\alpha|}\qquad(|p|\le\gamma_02^{-j},\ j\ge0) .
+\end{equation}
+
+\begin{proposition}\label{prop:poly}
+There is a matrix polynomial $\mathcal P(p)$ of degree less than $2d$, with coefficients bounded by $C$, such that
+\[
+|\cB(p)-\mathcal P(p)|\le C|p|^{2d}\log(2+1/|p|)\qquad\text{for almost all }p\in\X^* .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $[F]_l$ be the homogeneous part of degree $l$ of the Taylor series of $F$ at $p=0$. By \eqref{Phi-bound} $|[\Phi_j]_l(p)|\le C_lL_j^{l-2d}|p|^l$. For $l<2d$ this is summable over $j$. So the limits
+\[
+\mathcal P_l:=\lim_{J\to\infty}[\widetilde\cA_J]_l=[\widetilde\cA_0]_l+\sum_{j\ge0}[\Phi_j]_l\qquad(0\le l<2d)
+\]
+exist and are homogeneous polynomials with coefficients bounded by $C$. Let $p$ be outside the null sets in \eqref{approx}, $0<|p|\le\gamma_0$, and let $J\ge0$ be such that $\gamma_02^{-J-1}<|p|\le\gamma_02^{-J}$. Then $|\cA(p)-\widetilde\cA_J(p)|\le CL_J^{-2d}\le C|p|^{2d}$ by \eqref{approx}. For $\widetilde\cA_J=\widetilde\cA_0+\sum_{j<J}\Phi_j$, Taylor's formula on the segment $[0,p]$ and \eqref{Phi-bound} with $|\alpha|=2d$ give
+\[
+\Big|\widetilde\cA_J(p)-\sum_{l<2d}[\widetilde\cA_J]_l(p)\Big|\le C|p|^{2d}\Big(1+\sum_{j<J}1\Big)=C(1+J)|p|^{2d},
+\]
+and finally $\sum_{l<2d}|[\widetilde\cA_J]_l(p)-\mathcal P_l(p)|\le C\sum_{l<2d}|p|^l\sum_{j\ge J}L_j^{l-2d}\le C|p|^{2d}$. Since $1+J\le C\log(2+1/|p|)$, the claim holds for $|p|\le\gamma_0$ with $\mathcal P=1-\sum_{l<2d}\mathcal P_l$. For $|p|>\gamma_0$ the left side is at most $C(1+|p|^{2d-1})\le C|p|^{2d}$.
+\end{proof}
+
+\begin{remark}\label{rem:log}
+The logarithm can only come from the terms of degree $2d$. Indeed, Taylor's formula with one more term and \eqref{Phi-bound} with $|\alpha|=2d+1$ give, for almost all $p$ with $\gamma_02^{-J-1}<|p|\le\gamma_02^{-J}$, $|\cB(p)-\mathcal P(p)+[\widetilde\cA_J]_{2d}(p)|\le C|p|^{2d}$, where $[\widetilde\cA_J]_{2d}$ is a homogeneous polynomial of degree $2d$ with coefficients bounded by $C(1+J)$.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A} and of the expansion in Theorem~\ref{thm:D}]
+If $\X=\R^d$, let $B_\alpha$ be defined by $\mathcal P(p)=\sum_{|\alpha|<2d}B_\alpha(ip)^\alpha$. Let $\X=\Z^d$. For $|p|\le\frac12$ we have $p_j=-i\log(1+\xi_j(p))$ with the principal branch and $|\xi(p)|\le\frac12$. So $\mathcal P(p)$ is a function of $\xi=\xi(p)$ which is holomorphic for $|\xi_j|<1$. Let $\sum_{|\alpha|<2d}B_\alpha\xi^\alpha$ be its Taylor polynomial of degree less than $2d$. Then $|\mathcal P(p)-\sum_{|\alpha|<2d}B_\alpha\xi(p)^\alpha|\le C|p|^{2d}$ for $|p|\le\frac12$, and for $|p|\ge\frac12$ all terms are bounded. So in both cases
+\begin{equation}\label{main-both}
+\Big|\cB(p)-\sum_{|\alpha|<2d}B_\alpha\,\xi(p)^\alpha\Big|\le C|p|^{2d}\log(2+1/|p|)\qquad\text{for almost all }p\in\X^*,
+\end{equation}
+and $|B_\alpha|\le C$.
+
+\emph{Uniqueness.} Let $\sum_{|\alpha|<2d}R_\alpha\xi(p)^\alpha=o(|p|^{2d-1})$ as $p\to0$ in a set of full measure. If not all $R_\alpha$ vanish, let $k\le2d-1$ be the least $|\alpha|$ with $R_\alpha\ne0$. As $\xi(p)^\alpha=(ip)^\alpha+O(|p|^{|\alpha|+1})$, the homogeneous polynomial $\sum_{|\alpha|=k}R_\alpha(ip)^\alpha$ is $o(|p|^k)$ in a set of full measure. So it vanishes, a contradiction. Hence the $B_\alpha$ are determined by $\cB$, i.e.\ by the law of $a$.
+
+\emph{Symmetries.} Since $\cB(-p)=\overline{\cB(p)}$ and $\xi(-p)=\overline{\xi(p)}$, the matrices $\overline{B_\alpha}$ also satisfy \eqref{main-both}. By uniqueness $\overline{B_\alpha}=B_\alpha$. By \eqref{main-both} $B_0$ is the limit of $\cB(p)$ as $p\to0$ in a set of full measure; so $B_0$ is symmetric and $\lambda\le B_0\le1$. If $\X=\R^d$, then $\cB(p)=\cB(p)^*$ and uniqueness give $B_\alpha^T=(-1)^{|\alpha|}B_\alpha$, so $p\cdot B_\alpha p=0$ if $|\alpha|$ is odd.
+
+\emph{The scalar symbol.} Let $m(p)=\xi(p)^*\cB(p)\xi(p)$. It is real, because $\cB(p)=\cB(p)^*$, and it is even, because $m(-p)=\overline{m(p)}$. By \eqref{main-both} and by the Taylor expansion of the analytic function $\sum_{|\alpha|<2d}\xi^*B_\alpha\xi\,\xi^\alpha$, there are homogeneous polynomials $m_l$ of degree $l$ with $|m(p)-\sum_{l=2}^{2d+1}m_l(p)|\le C|p|^{2d+2}\log(2+1/|p|)$ for almost all $|p|\le1$, and $m_2(p)=p\cdot B_0p$. The $m_l$ are unique. So they are real, because $m$ is real, and $m_l=0$ for odd $l$, because $m$ is even. For $|p|\ge1$ the estimate is trivial, as $|m(p)|\le|p|^2$.
+\end{proof}
+
+\subsection{The homogenized equations}
+It remains to prove Theorem~\ref{thm:hom} and the corresponding part of Theorem~\ref{thm:D}. We follow Step~1 of the proof of \cite[Proposition~2.1]{DGL}.
+
+\begin{proof}[Proof of \eqref{thmhom} and \eqref{thmDhom}]
+If $\X=\R^d$, let $\nabla_\ve=\nabla$, let $\|\cdot\|_\ve$ be the norm of $L^2(\R^d)$, and let $f\in H^{2d}(\R^d;\C^d)$. For a function $h$ on $\ve\X$ let $(\cU h)(x)=h(\ve x)$, $x\in\X$. Then $\ve\,\cU\nabla_\ve=\nabla\,\cU$ and $\|h\|_\ve=\ve^{d/2}\|\cU h\|$. Let $f_1=\cU f$, $F=\cU\nabla_\ve u_\ve$ and $G_m=\ve^m\cU\nabla_\ve v_m$; all these fields except $f_1$ are in $\Ran K$. Then $K(aF-f_1)=0$, so by Lemma~\ref{lem:averaged} $K(\cB\,\E F-f_1)=0$. The equations \eqref{hierarchy}, multiplied by $\ve^m$, read
+\begin{equation}\label{Gm}
+KB_0G_0=Kf_1,\qquad\sum_{|\alpha|\le m}KB_\alpha\nabla^\alpha G_{m-|\alpha|}=0\quad(1\le m<2d) .
+\end{equation}
+On $\Ran K(p)$ the matrix $K(p)B_0$ acts as the number $n^*B_0n\ge\lambda$. So the $G_m$ exist, are unique, and by induction
+\begin{equation}\label{Gm-bound}
+|\hat G_m(p)|\le C|\xi(p)|^m|\hat f_1(p)| .
+\end{equation}
+(If $\X=\R^d$, then $G_m\in\cH$ because $f\in H^{2d}$. In this case, moreover, $G_m=0$ for odd $m$, by induction: in \eqref{Gm} the terms with even $|\alpha|\ge2$ contain $G_{m-|\alpha|}=0$, and for odd $|\alpha|$ the matrix $KB_\alpha K$ vanishes, because $p\cdot B_\alpha p=0$.) For $0\le m<2d$ let $\mathsf r_m(p):=\cB(p)-\sum_{|\alpha|<2d-m}B_\alpha\xi(p)^\alpha$. By \eqref{main-both}, \eqref{xi-p} and the boundedness of the $B_\alpha$, and by $|\cB(p)|\le1$ in the region $|\xi(p)|\ge1$,
+\[
+|\mathsf r_m(p)|\le C|\xi(p)|^{2d-m}\log(2+1/|\xi(p)|)\qquad\text{for almost all }p\in\X^* .
+\]
+Summing the equations \eqref{Gm} we get
+\[
+K\cB\sum_{m<2d}G_m=\sum_{m<2d}\ \sum_{|\alpha|<2d-m}KB_\alpha\nabla^\alpha G_m+K\sum_{m<2d}\mathsf r_mG_m=Kf_1+K\sum_{m<2d}\mathsf r_mG_m .
+\]
+Hence $K\cB\big(\sum_mG_m-\E F\big)=K\sum_m\mathsf r_mG_m$, and since $n^*\cB(p)n\ge\lambda$,
+\begin{equation}\label{hom-fourier}
+\Big|\sum_{m<2d}\hat G_m(p)-\widehat{\E F}(p)\Big|\le C|\xi(p)|^{2d}\log\big(2+1/|\xi(p)|\big)|\hat f_1(p)| .
+\end{equation}
+Let $s=|\xi(p)|/\ve$. As $\log(2+\frac1{\ve s})\le\log(2+\frac1\ve)+\log(2+\frac1s)$, the right side is at most
+\[
+C\ve^{2d}s^{2d}\Big(\log\big(2+\tfrac1\ve\big)+\log\big(2+\tfrac1s\big)\Big)|\hat f_1(p)|\le C\ve^{2d}\log\big(2+\tfrac1\ve\big)(1+s^2)^d|\hat f_1(p)| ,
+\]
+and $1+\ve^{-2}|\xi|^2$ is the symbol of $\cU(1-\Delta_\ve)\cU^{-1}$. Plancherel's theorem gives the claim.
+\end{proof}
+
+\section{The logarithm cannot be removed: proof of Theorem~\ref{thm:B}}\label{sec:log}
+
+In this section $\X=\Z^d$, and $\beta(x)$, $x\in\Z^d$, are independent identically distributed real random variables with $0\le\beta(x)\le1$ and variance $v>0$. The idea is this. At small contrast the term of order four of the series \eqref{defB} is explicit and contains the logarithm. The higher orders are controlled by the expansion of Theorem~\ref{thm:A} for small \emph{complex} contrast and by Cauchy's estimates; no pointwise bounds for the kernel of $\cB$ are needed.
+
+For $\mathfrak z\in\C$, $|\mathfrak z|<1$, let
+\[
+\cA_{\mathfrak z}:=P\,\mathfrak z\beta\,(1-KQ\,\mathfrak z\beta)^{-1}P=\sum_{k\ge1}\mathfrak z^k\cA^{(k)},\qquad\cA^{(k)}:=\E\big[\beta(KQ\beta)^{k-1}\big],\qquad\cB_{\mathfrak z}:=1-\cA_{\mathfrak z} .
+\]
+For $\mathfrak z=\delta\in(0,1)$, $\cB_\delta$ is the operator \eqref{defB} of the field $a=1-\delta\beta$. Since $\|\cA^{(k)}\|\le1$, $\cB_{\mathfrak z}(p)$ is analytic in $|\mathfrak z|<1$ for all $p$ outside a null set.
+
+\subsection{The expansion for small complex contrast}
+The proof of Theorem~\ref{thm:A} also gives the expansion of $\cB_{\mathfrak z}$ for small complex $\mathfrak z$.
+
+\begin{lemma}\label{lem:complex}
+There are $\mathfrak z_0\in(0,\frac18]$ and $C$, which depend only on $d$ and not on the law of $\beta$, and matrix functions $B_\alpha(\mathfrak z)$, $|\alpha|<2d$, which are analytic in $|\mathfrak z|<\mathfrak z_0$ and bounded by $C$, such that for almost all $p\in\T$ and all $|\mathfrak z|<\mathfrak z_0$
+\[
+\Big|\cB_{\mathfrak z}(p)-\sum_{|\alpha|<2d}B_\alpha(\mathfrak z)\,\xi(p)^\alpha\Big|\le C|p|^{2d}\log(2+1/|p|) .
+\]
+\end{lemma}
+
+\begin{proof}
+We go through Sections~\ref{sec:setting}--\ref{sec:main} with $b:=\mathfrak z\beta$, $|\mathfrak z|\le\frac18$, $\rho=0$, with the same definitions, and with $\lambda=\frac12$ in the definition of $c_1$, so that $C_1c_1\le\frac14$. Constants now depend only on $d$ and the indicated parameters. Let
+\[
+R^\sharp(\mathfrak z):=R(\bar{\mathfrak z})^*\qquad\text{for an operator }R=R(\mathfrak z) .
+\]
+Then $(RR')^\sharp=R'^\sharp R^\sharp$ and $b^\sharp=b$, and $D_L,D_{L,V},M_L,W_L,Z_L,\Gamma,N,H_L,\cC_L,\widetilde\cC_L$ are invariant under $\sharp$. All identities in Sections~\ref{sec:DL}--\ref{sec:main} were obtained by multiplying out and by taking adjoints. So they remain true if adjoints are replaced by $\sharp$ everywhere, in particular if $A^*$ and $\mathbb A_{J,j}^*$ are replaced by $A^\sharp=(1-\Pi M)^{-1}$ and $\mathbb A_{J,j}^\sharp$. This concerns \eqref{locD}, the equalities in \eqref{change1}--\eqref{change3}, \eqref{step1}, \eqref{telescope}, \eqref{ZLsum}, Lemma~\ref{lem:algebra}, Lemma~\ref{lem:compare}(a)--(c) and the formulas in the proof of Lemma~\ref{lem:compare}(d), \eqref{A-Atilde} and \eqref{Phi}. Positivity was used at the places discussed in (i)--(v); it is replaced by smallness.
+
+\smallskip
+(i) \emph{Locality, Lemmas~\ref{lem:order}--\ref{lem:Psi}.} For $L$-admissible $\vf$ we have $\|e^\vf T_Lbe^{-\vf}\|\le\frac54|\mathfrak z|\le\frac14$. So in \eqref{resolvent-local} the constant $2/\lambda$ can be replaced by $\frac43$, $D_L,D_{L,V},M_L$ are $L$-local with constant $2|\mathfrak z|\le\frac14$, and $W_L$ with constant $4|\mathfrak z|$. The bounds of Lemma~\ref{lem:Zloc} hold with an additional factor $|\mathfrak z|$. The numbers $S_L^2n^*M_Ln$ and $\sigma\mu=\tr(\Pi M)$ have modulus at most $\frac14$. The formula $A=1+(1-\sigma\mu)^{-1}M\Pi$ gives $\|A\|\le\frac43$ and $|A(p)-1|\le\sigma(p)$, and the same for $A^\sharp$. Instead of $0\le\Gamma\le\lambda^{-1}S_L^2$ we have
+\[
+|\ip g{\Gamma h}|\le2\|S_Lg\|\,\|S_Lh\|,\qquad\text{because}\quad\Gamma=\Pi^{1/2}(1+\Pi^{1/2}D'\Pi^{1/2})\Pi^{1/2} .
+\]
+Lemma~\ref{lem:Psi} holds for $A^\sharp S_r$ and $AS_r$, because $|1-\sigma\mu|\ge\frac34$, and Lemma~\ref{lem:Psi2} holds for $\mathbb A_{J,j}^\sharp S_r$, because $|A_i(p)-1|\le\mathsf S_i(p)^2-\mathsf S_{i+1}(p)^2$.
+
+\smallskip
+(ii) \emph{Left factors.} In \eqref{step1}, in Lemma~\ref{lem:twothree} and in the proofs of Lemma~\ref{lem:Yj}(b) and Proposition~\ref{prop:order1} the factors on the left are now of the form $1_{\sq_x}R^\sharp(\mathfrak z)=(R(\bar{\mathfrak z})1_{\sq_x})^*$, i.e.\ they are adjoints of factors on the right at $\bar{\mathfrak z}$, and satisfy the same bounds. For instance $\Theta(x,y)=(G^x(\bar{\mathfrak z}))^*\,\Gamma\,G^y(\mathfrak z)$, so \eqref{step2} becomes $|\Theta(x,y)|\le\sum_z|\zeta^x_z(\bar{\mathfrak z})|^2+\sum_z|\zeta^y_z(\mathfrak z)|^2$. Since $Z_L(x,y)(\bar{\mathfrak z})=\big(Z_L(y,x)(\mathfrak z)\big)^*$, the numbers $f_m(L)$ are the same for $\mathfrak z$ and $\bar{\mathfrak z}$. So Proposition~\ref{prop:step} holds, with $C_*=C_*(d,m,\theta)$ uniform in $|\mathfrak z|\le\frac18$.
+
+\smallskip
+(iii) \emph{Start of the iteration.} For $m=2$ and $\theta=\frac18$ the number $\delta_0$ in the proof of Proposition~\ref{prop:size} depends only on $d$. Let $\mathfrak z_0:=\min\{\delta_0,\frac18\}$, and from now on $|\mathfrak z|\le\mathfrak z_0$. By (i) $f_2(1)\le|\mathfrak z|\le\delta_0$. This replaces Proposition~\ref{prop:start}: the proof of Proposition~\ref{prop:size} with $m=2$, $\theta=\frac18$ works with $\ell_0=1$ and shows $f_2(L)\le CL^{-5d/16}$. Since $f_m\le f_2^{2/m}$ for $m\ge2$, for all $m$ and $\delta>0$ there is $\ell_*\le C_{m,\delta}$ with $f_m(\ell_*)\le\delta$, and Proposition~\ref{prop:size} follows for all $m$ and $\eta$. Then Section~\ref{sec:sharp} applies and gives Proposition~\ref{prop:order1}.
+
+\smallskip
+(iv) \emph{Section~\ref{sec:hu}.} $\|XDX\|,\|XMX\|\le\frac14$, so $\|\cR\|,\|\cR_0\|,|U_L|\le\frac43$. Lemma~\ref{lem:algebra}(b) becomes $\ip{g'}{\cE_Lg}=\ip{\cY(\bar{\mathfrak z})g'}{\cR\,\cY(\mathfrak z)g}_\cG$ for $g,g'\in\cH$, and the proof of Proposition~\ref{prop:remainder} gives $|\cE_L(p)|\le CL^{-2d}$ for almost all $|p|\le1/L$.
+
+\smallskip
+(v) \emph{Sections~\ref{sec:compare} and~\ref{sec:main}.} In Lemma~\ref{lem:compare}(d) we have $\widehat H-H=gK$ with $g$ as in \eqref{gformula}, by the same computation. Here $|1-\sigma\mu|,|1-S'^2\mu'|\ge\frac34$ and $|1-S'^2\mu_+|=|1-S^2\mu|/|1-\sigma\mu|\ge\frac35$, so $|g|\le CS'^4|\E N|$. In \eqref{A-Atilde} $|1-T_L\cA_{\mathfrak z}|\le2$ holds because $\|\cA_{\mathfrak z}\|\le|\mathfrak z|/(1-|\mathfrak z|)\le1$.
+
+\smallskip
+Nothing else changes. So we get \eqref{main-both} for each $\mathfrak z$ with $|\mathfrak z|\le\mathfrak z_0$ and almost all $p$, with coefficients $B_\alpha(\mathfrak z)$ bounded by $C$, which are universal linear combinations of the coefficients of the polynomials $\mathcal P_l=\lim_J[\widetilde\cA_J]_l$, $l<2d$, in the proof of Proposition~\ref{prop:poly}, and of $1$.
+
+\emph{Analyticity.} $D_L=\sum_{k\ge0}\mathfrak z^{k+1}\beta(T_L\beta)^k$ converges in norm uniformly in $\beta$. So $M_L$, $H_L$ and $\widetilde\cC_L$ are analytic functions of $\mathfrak z$ with values in the bounded multipliers. The symbol of $\widetilde\cC_L$ is continuous in $p$, so $\widetilde\cC_L(p)$ is analytic in $\mathfrak z$ for every $p$. By \eqref{Ctilde-smooth}, which is uniform in $\mathfrak z$, the difference quotients in $p$ converge uniformly in $\mathfrak z$; so all derivatives of $\widetilde\cC_L$ at $p=0$ are analytic in $\mathfrak z$. Hence the coefficients of $[\widetilde\cA_J]_l$ are analytic in $\mathfrak z$. By \eqref{Phi-bound} they converge uniformly in $\mathfrak z$ as $J\to\infty$, and the $B_\alpha(\mathfrak z)$ are analytic. Finally, for $p$ outside a null set both sides of the estimate are continuous in $\mathfrak z$; so it suffices to use it for a countable dense set of $\mathfrak z$, and the exceptional set of $p$ does not depend on $\mathfrak z$.
+\end{proof}
+
+\subsection{The term of order four}
+
+We need the asymptotics of the kernel of $K$ on $\Z^d$. Let $c_d=|S^{d-1}|^{-1}$ and $\vartheta=x/|x|$. For $x\in\Z^d\setminus\{0\}$
+\begin{equation}\label{Kasym}
+K(x)=K_0(x)+O(|x|^{-d-1}),\qquad K_0(x)=c_d|x|^{-d}(1-d\,\vartheta\vartheta^T) .
+\end{equation}
+Indeed, let $\chi\in C_c^\infty((-\pi,\pi)^d)$, $\chi=1$ near $0$. The function $K(p)-\chi(p)pp^T/|p|^2$ is smooth on $\T\setminus\{0\}$, and its derivatives of order $\alpha$ are bounded by $C_\alpha|p|^{1-|\alpha|}$, because $\xi\xi^*-pp^T$ and $|\xi|^2-|p|^2$ are analytic and $O(|p|^3)$, $O(|p|^4)$ at $p=0$. A dyadic decomposition in $|p|$ shows that its kernel is $O(|x|^{-d-1})$. The function $(1-\chi)pp^T/|p|^2$ is smooth on $\R^d$, with derivatives of order $\alpha$ bounded by $C_\alpha(1+|p|)^{-|\alpha|}$, so its inverse Fourier transform is $O(|x|^{-d-1})$ for $|x|\ge1$. The inverse Fourier transform of $pp^T/|p|^2$ is, away from $x=0$, minus the Hessian of the fundamental solution of $-\Delta$ on $\R^d$, which is $K_0$.
+
+\begin{lemma}\label{lem:fourth}
+{\rm(a)} $\cA^{(1)},\cA^{(2)},\cA^{(3)}$ are constant matrices, and the kernel of $\cA^{(4)}$ at $x\ne0$ is $v^2\mathsf G(x)$ with $\mathsf G(x):=K(x)K(-x)K(x)$.
+
+{\rm(b)} $|\mathsf G(x)|\le C|x|^{-3d}$. Let $\widehat{\mathsf G}(p):=\sum_{x\ne0}\mathsf G(x)e^{-ip\cdot x}$, $\tau(p):=\sum_{x\ne0}\mathsf G(x)\sum_{k<2d}\frac{(-ip\cdot x)^k}{k!}$ (a polynomial in $p$) and $e:=p/|p|$. There is $\varkappa=\varkappa(d)>0$ such that for $0<|p|\le\frac12$
+\[
+|\widehat{\mathsf G}(p)-\tau(p)|\le C|p|^{2d}\log(1/|p|),\qquad\big|e^T(\widehat{\mathsf G}(p)-\tau(p))e\big|\ge\varkappa|p|^{2d}\log(1/|p|)-C|p|^{2d} .
+\]
+\end{lemma}
+
+\begin{proof}
+(a) $\cA^{(1)}=\E\beta(0)$. For $k\ge2$ the kernel of $\cA^{(k)}$ at $(x,y)$ is the sum over $u_1,\dots,u_{k-2}\in\Z^d$ of
+\[
+K(x-u_1)K(u_1-u_2)\cdots K(u_{k-2}-y)\;\Xi,\qquad\Xi:=\E\big[\beta(x)\,Q\big(\beta(u_1)\,Q(\cdots Q(\beta(u_{k-2})\,Q\beta(y))\cdots)\big)\big] .
+\]
+By \eqref{Kasym} $|K(x)|\le C(1+|x|)^{-d}$, so the sums converge absolutely. Let $x\ne y$ and $\tilde\beta=Q\beta=\beta-\E\beta$. If $y\notin\{u_i\}$, then $\tilde\beta(y)$ is centred and independent of all other factors; so every other $Q$ acts as the identity, and $\Xi=0$. If $x\notin\{u_i\}$, then $\Xi=\E[\tilde\beta(x)\beta(u_1)Q(\cdots)]=0$, since $\tilde\beta(x)$ is centred and independent of the rest. So $\Xi=0$ for $k\le3$, and for $k=4$ only $(u_1,u_2)=(x,y)$ and $(u_1,u_2)=(y,x)$ remain. In the first case $Y:=Q(\beta(y)\tilde\beta(y))$ is centred and independent of $\beta(x)$, and $\Xi=\E[\beta(x)^2]\,\E[Y]=0$. In the second case $Q(\beta(x)\tilde\beta(y))=\beta(x)\tilde\beta(y)$, and $\Xi=\E[\tilde\beta(x)\beta(y)\beta(x)\tilde\beta(y)]=v^2$.
+
+(b) $K_0$ is even and symmetric, and $1-d\,\vartheta\vartheta^T$ has the eigenvalues $1-d$ and $1$; so by \eqref{Kasym}
+\begin{equation}\label{G0}
+\mathsf G(x)=K_0(x)^3+O(|x|^{-3d-1}),\qquad K_0(x)^3=c_d^3|x|^{-3d}\big(1-(1+(d-1)^3)\vartheta\vartheta^T\big) .
+\end{equation}
+Let $R=1/|p|\ge2$. We use $|e^{-it}-\sum_{k<2d}\frac{(-it)^k}{k!}|\le2|t|^{2d-1}$ for $t=p\cdot x$, $|x|>R$, and $|e^{-it}-\sum_{k\le2d}\frac{(-it)^k}{k!}|\le|t|^{2d+1}$ for $|x|\le R$. This gives
+\[
+\widehat{\mathsf G}(p)-\tau(p)=\frac{(-1)^d}{(2d)!}\sum_{0<|x|\le R}\mathsf G(x)(p\cdot x)^{2d}+O(|p|^{2d}) ,
+\]
+since $\sum_{|x|>R}|x|^{-3d}(|p||x|)^{2d-1}+\sum_{0<|x|\le R}|x|^{-3d}(|p||x|)^{2d+1}\le C|p|^{2d}$. This implies the first bound in (b). The function $\mathsf g(x)=(e\cdot x)^{2d}\,e^TK_0(x)^3e$ is homogeneous of degree $-d$, and $|\nabla\mathsf g|\le C|x|^{-d-1}$. So, with errors that are bounded uniformly in $e$ and $R$,
+\[
+|p|^{-2d}\sum_{0<|x|\le R}e^T\mathsf G(x)e\,(p\cdot x)^{2d}=\sum_{0<|x|\le R}\mathsf g(x)+O(1)=\int_{1\le|x|\le R}\mathsf g\,dx+O(1)=c_d^3\kappa_d\log R+O(1),
+\]
+\[
+\kappa_d=\int_{S^{d-1}}\big[(e\cdot\vartheta)^{2d}-(1+(d-1)^3)(e\cdot\vartheta)^{2d+2}\big]d\vartheta=\Big[1-\big(1+(d-1)^3\big)\frac{2d+1}{3d}\Big]\int_{S^{d-1}}(e\cdot\vartheta)^{2d}\,d\vartheta .
+\]
+$\kappa_d$ does not depend on $e$, and $\kappa_d<0$, because $2(2d+1)>3d$. So the second bound holds with $\varkappa=c_d^3|\kappa_d|/(2d)!$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:B}}
+For $p$ outside a null set let
+\[
+R_{\mathfrak z}(p):=\cB_{\mathfrak z}(p)-\sum_{|\alpha|<2d}B_\alpha(\mathfrak z)\xi(p)^\alpha=\sum_{k\ge0}\mathfrak z^kR^{(k)}(p),\qquad|\mathfrak z|<\mathfrak z_0 .
+\]
+By Lemma~\ref{lem:complex} and Cauchy's estimates $|R^{(k)}(p)|\le C\mathfrak z_0^{-k}|p|^{2d}\log(2+1/|p|)$. On the other hand $R^{(k)}$ is, for $k\ge1$, the sum of $-\cA^{(k)}(p)$ and a polynomial in $\xi(p)$ of degree less than $2d$, and $R^{(0)}$ is such a polynomial. By Lemma~\ref{lem:fourth}(a) $R^{(k)}$ is such a polynomial for all $k\le3$; so $R^{(0)}=\dots=R^{(3)}=0$ by the uniqueness proved in Section~\ref{sec:main}. Moreover $R^{(4)}+v^2(\widehat{\mathsf G}-\tau)$ is a polynomial in $p$ and $\xi(p)$. Its coefficients are bounded in terms of $d$, by Lemma~\ref{lem:complex} and Cauchy's estimates for $B_\alpha(\mathfrak z)$, by Lemma~\ref{lem:fourth}(b) for $\tau$, and by $\|\cA^{(4)}\|\le1$. By the two upper bounds it is $O(|p|^{2d}\log(1/|p|))$. So its Taylor coefficients of order less than $2d$ at $p=0$ vanish, and it is bounded by $C|p|^{2d}$ for $|p|\le\frac12$. With $e=p/|p|$ we get from Lemma~\ref{lem:fourth}(b), for $0<\mathfrak z\le\mathfrak z_0/2$ and almost all $|p|\le\frac12$,
+\[
+|e^TR_{\mathfrak z}(p)e|\ge\mathfrak z^4\big(\varkappa v^2|p|^{2d}\log(1/|p|)-C'|p|^{2d}\big)-C''\mathfrak z^5|p|^{2d}\big(1+\log(1/|p|)\big) ,
+\]
+where $C'$ and $C''$ depend only on $d$. Let $\delta_0:=\min\{\frac12\mathfrak z_0,\varkappa v^2/(2C'')\}$, $0<\delta\le\delta_0$, $\mathfrak z=\delta$ and $a=1-\delta\beta$. By uniqueness the coefficients $B_\alpha$ of this field are the numbers $B_\alpha(\delta)$. So there are $c,r>0$, depending only on $d,v,\delta$, with
+\begin{equation}\label{lower}
+|e^T\mathsf r_0(p)e|\ge c|p|^{2d}\log(1/|p|)\quad\text{for almost all }|p|\le r,\qquad\mathsf r_0:=\cB-\sum_{|\alpha|<2d}B_\alpha\xi^\alpha .
+\end{equation}
+This proves \eqref{B1}.
+
+For \eqref{B2} we use the notation of the proof of Theorem~\ref{thm:hom}. We have seen there that
+\[
+n^*\cB\Big(\sum_m\hat G_m-\widehat{\E F}\Big)=n^*\sum_m\mathsf r_m\hat G_m ,
+\]
+and $\sum_m\hat G_m-\widehat{\E F}$ is a multiple of $n(p)$. We have $0<n^*\cB n\le1$; $\hat G_0=(n^*B_0n)^{-1}(n^*\hat f_1)n$ with $n^*B_0n\le1$; $|\hat G_m|\le C|p|^m|\hat f_1|$; $\mathsf r_m-\mathsf r_0=O(|p|^{2d-m})$; and $n(p)=ie+O(|p|)$. So by \eqref{lower} and Theorem~\ref{thm:A}, for almost all small $p$,
+\[
+\Big|\sum_{m<2d}\hat G_m(p)-\widehat{\E F}(p)\Big|\ge|n^*\mathsf r_0\hat G_0|-C|p|^{2d}|\hat f_1|\ge c|p|^{2d}\log(1/|p|)\,|e\cdot\hat f_1(p)|-C|p|^{2d}|\hat f_1(p)| .
+\]
+Let $p=\ve\mathsf p$ with $1\le|\mathsf p|\le2$. As $\ve\to0$, $\ve^d\hat f_1(\ve\mathsf p)=\ve^d\sum_{x\in\ve\Z^d}f(x)e^{-i\mathsf p\cdot x}$ converges uniformly to the Fourier transform $\hat f(\mathsf p)$ of $f$ on $\R^d$. So by Plancherel's theorem the square of the left side of \eqref{B2}, divided by $(\ve^{2d}\log(1/\ve))^2$, is for small $\ve$ at least
+\[
+c\int_{1\le|\mathsf p|\le2}|\mathsf p|^{4d-2}\,|\mathsf p\cdot\hat f(\mathsf p)|^2\,d\mathsf p-o(1) .
+\]
+The integral is positive, since $\mathsf p\cdot\hat f(\mathsf p)$ is analytic and not identically $0$. \qed
+
+\section{The kernel of \texorpdfstring{$\cB$}{B}: proof of Theorem~\ref{thm:C}}\label{sec:kernel}
+
+In this section $\X=\Z^d$, $(\omega_j)_{j\in\Z^d}$ are independent identically distributed random elements of a measurable space, and $a(x)=\Phi\big((\omega_{x+j})_{|j|_\infty\le\rho_0}\big)$ as in Theorem~\ref{thm:C}. Then (S) and (F) hold with $\rho=2\sqrt d\rho_0$, and all results of Sections~\ref{sec:setting}--\ref{sec:main} apply. $C$ and $c$ depend only on $d,\lambda,\rho_0$ and the indicated parameters. All operators below have real kernels. $L$ is always one of the numbers $L_k=2^k$, $k\ge0$, and we use the sans serif letters $\mathsf S_k,\mathsf T_k,\mathsf D_k,\mathsf M_k,\mathsf W_k$ and $\Pi_k=\mathsf T_{k+1}-\mathsf T_k$ of Section~\ref{sec:sharp}. For matrix valued random variables, moments and covariances refer to the entries.
+
+The proof goes as follows. The remainder $\cE_L$ has size $L^{-2d}$, up to logarithms, not only near $p=0$ but on all frequencies (Proposition~\ref{prop:allp}). For this we need bounds for $(1-T_Lb)^{-1}$ at single points, which follow from the fluctuation bounds of Section~\ref{sec:fluct} by a deterministic iteration over the scales (Proposition~\ref{prop:quenched}). Then $\cE_L$ is expanded further, to terms with six fluctuation factors. The terms with four and five factors are treated by independence: at distance $|x|$ much larger than $L$ only few of them survive, and those have the size $L^{-3d}$ up to logarithms.
+
+\subsection{Resampling}
+For a function $Y$ of the variables $(\omega_j)$ let $Y^{(j)}$ be its value after $\omega_j$ has been replaced by an independent copy. The next lemma is the Efron--Stein inequality with a standard extension to higher moments.
+
+\begin{lemma}\label{lem:es}
+Let $Y,Y'$ be bounded real measurable functions of $(\omega_j)_{j\in\Z^d}$.
+
+{\rm(a)} $|\Cov(Y,Y')|\le\sum_j\Lm{Y-Y^{(j)}}2\Lm{Y'-Y'^{(j)}}2$.
+
+{\rm(b)} If $m=2^r$, $r\ge1$, then $\Lm{Y-\E Y}m^2\le C_m\sum_j\Lm{Y-Y^{(j)}}m^2$.
+\end{lemma}
+
+\begin{proof}
+(a) Enumerate the sites, let $\E_n$ be the conditional expectation given the first $n$ variables, and $\delta_nY=\E_nY-\E_{n-1}Y$. Then $\Cov(Y,Y')=\sum_n\E[\delta_nY\,\delta_nY']$. Let $\bar Y$ be the integral of $Y$ over the $n$-th variable alone. Then $\E_n\bar Y=\E_{n-1}Y$, so $\delta_nY=\E_n[Y-\bar Y]$ and $\Lm{\delta_nY}2^2\le\Lm{Y-\bar Y}2^2=\frac12\Lm{Y-Y^{(j)}}2^2$, where $j$ is the $n$-th site.
+
+(b) For $m=2$ this is contained in (a). Let $m=2h$, $h=2^{r-1}\ge2$, and suppose the claim for $h$. Let $Y_0=Y-\E Y$ and $v=\sum_j\Lm{Y-Y^{(j)}}m^2$, which we may assume to be finite. We apply (a) with $Y=Y'$ to the function $Y_0^h$. Since $|s^h-t^h|^2\le h^2|s-t|^2(s^{2h-2}+t^{2h-2})$ and since $\omega_j$ and its copy can be exchanged,
+\[
+\E Y_0^{2h}=(\E Y_0^h)^2+\Var(Y_0^h)\le\Lm{Y_0}h^{2h}+2h^2\sum_j\E\big[|Y-Y^{(j)}|^2Y_0^{2h-2}\big]\le(C_hv)^h+2h^2v\Lm{Y_0}{2h}^{2h-2}
+\]
+by the hypothesis for $h$ and H\"older's inequality. Hence $\Lm{Y_0}{2h}^2\le C_mv$.
+\end{proof}
+
+Let $b^{(j)}$ be the field $b$ after $\omega_j$ has been replaced by a copy. It differs from $b$ only in $U_j:=\{w\in\Z^d:|w-j|_\infty\le\rho_0\}$. Let
+\[
+\mathsf R_k:=(1-\mathsf T_kb)^{-1}=1+\mathsf T_k\mathsf D_k,\qquad\text{so}\quad\mathsf D_k=b\,\mathsf R_k=\mathsf R_k^*b ,
+\]
+and let $\mathsf R_k^{(j)},\mathsf D_k^{(j)}$ be the same operators for $b^{(j)}$. Multiplying out we get
+\begin{equation}\label{resample}
+\mathsf D_k-\mathsf D_k^{(j)}=\mathsf R_k^*\,(b-b^{(j)})\,\mathsf R_k^{(j)},\qquad\ip h{(\mathsf D_k-\mathsf D_k^{(j)})g}=\sum_{w\in U_j}(\mathsf R_kh)(w)\cdot(b-b^{(j)})(w)(\mathsf R_k^{(j)}g)(w)
+\end{equation}
+for real $g,h\in\cH$.
+
+\subsection{Weighted norms}
+We need bounds for inverse operators in norms with exponential weights.
+
+\begin{lemma}\label{lem:inverse}
+Let $B$ be an operator which is $L$-local with constant $C_0\ge1$ and has an inverse with $\|B^{-1}\|\le C_0'$, $C_0'\ge1$. Then $\|e^{t\vf}B^{-1}e^{-t\vf}\|\le2C_0'$ for all $L$-admissible $\vf$ and $0\le t\le(4C_0C_0')^{-1}$.
+\end{lemma}
+
+\begin{proof}
+$F(t)=e^{t\vf}Be^{-t\vf}$ is an entire function of $t\in\C$. If $|t|\le1$, then $\|F(t)\|\le C_0$, because $\re(t)\vf$ is $L$-admissible and $e^{i\im(t)\vf}$ is unitary. By the Schwarz lemma $\|F(t)-B\|\le2C_0|t|$ for $|t|\le1$. So for $0\le t\le(4C_0C_0')^{-1}$ we have $\|B^{-1}(F(t)-B)\|\le\frac12$, and $F(t)=B(1+B^{-1}(F(t)-B))$ has an inverse of norm at most $2C_0'$.
+\end{proof}
+
+The symbol of $1+T_LM_L$ is $1+\tau nn^*M_L$ with $\tau=1-S_L^2\in[0,1]$, and $n^*M_Ln\ge0$. So
+\[
+(1+T_LM_L)^{-1}=1-\frac{\tau\,nn^*M_L}{1+\tau\,n^*M_Ln},\qquad\|(1+T_LM_L)^{-1}\|\le1+\frac q\lambda=\frac1\lambda ,
+\]
+and $1+T_LM_L$ is $L$-local with constant $1+2\cdot\frac4\lambda\le\frac9\lambda$. Put $c_3:=\lambda^2c_1/36$. By Lemma~\ref{lem:inverse} $(1+T_LM_L)^{-1}$ is bounded by $2/\lambda$ under conjugation with $e^\vf$ if $|\vf(x)-\vf(y)|\le c_3|x-y|/L$. For $k\ge0$, $z\in\Z^d$ and $g\in\cH$ let
+\[
+|g|_{k,z}:=L_k^{-d/2}\big\|e^{-c_3|\cdot-z|/L_k}g\big\| .
+\]
+
+\begin{lemma}\label{lem:wnorm}
+{\rm(a)} $|g(z)|\le L_k^{d/2}|g|_{k,z}$, and $|Bg|_{k,z}\le C|g|_{k,z}$ if $B$ is one of the operators $(1+\mathsf T_k\mathsf M_k)^{-1}$, $S_r$ with $0\le r\le2L_k$, or if $B$ is $2L_k$-local with a constant $C$.
+
+{\rm(b)} $|S_rg|_{i,z}\le C|g|_{j,z}$ for $0\le i<j$ and $\frac12L_j\le r\le L_j$.
+
+{\rm(c)} $S_r(x)\le CL^{-d}e^{-|x|/L}$ for $\frac L2\le r\le L$, and $|T_L(x)|\le C(1+|x|)^{-d}e^{-c|x|/L}$.
+\end{lemma}
+
+\begin{proof}
+(a) The first claim is clear. For the second one take $\vf=-c_3\min(|\cdot-z|,\bar R)/L_k$ and let $\bar R\to\infty$. As $c_3\le\frac12c_1$, $\vf$ is $2L_k$-admissible. For $S_r$ use Schur's test and Lemma~\ref{lem:heat}(b) with $\tau=\max(1,r)\le2L_k$; note that $c_3\le\frac14$.
+
+(c) Let $\tau=\max(1,r/\sqrt2)$, so $\frac L{2\sqrt2}\le\tau\le L$. Since $S_r=S_{r/\sqrt2}^2$, Lemma~\ref{lem:heat}(a) gives
+\[
+S_r(x)\le e^{-|x|/\tau}\sum_ye^{|x-y|/\tau}S_{r/\sqrt2}(x-y)\,e^{|y|/\tau}S_{r/\sqrt2}(y)\le C\tau^{-d}e^{-|x|/\tau}\le CL^{-d}e^{-|x|/L} .
+\]
+We have $\mathsf T_k=T_1+\sum_{i<k}\Pi_i$ and $\Pi_i=\mathsf S_i^2T_{\sqrt3L_i}=\mathsf S_iT_{\sqrt3L_i}\mathsf S_i$. By Lemma~\ref{lem:local}(i), (ii) $|T_1(x)|\le Ce^{-c_1|x|}$ and $|\Pi_i(x)|\le CL_i^{-d}e^{-c|x|/L_i}$. Now use the following bound with $\frac c2$ in place of $c$, after splitting off $e^{-c|x|/(2L_k)}$: for $c>0$
+\begin{equation}\label{dyadic-sum}
+\sum_{i\ge0}L_i^{-d}e^{-c|x|/L_i}\le C_c(1+|x|)^{-d},\qquad x\in\Z^d .
+\end{equation}
+(b) By the Cauchy--Schwarz inequality and $\sum_yS_r(y)=1$ we have $|S_rg(x)|^2\le\sum_yS_r(x-y)|g(y)|^2$. As $2c_3\le1$ and $L_j\ge2L_i$, (c) gives $S_r(x-y)\le CL_j^{-d}e^{-2c_3|x-y|/L_j}\le CL_j^{-d}e^{-2c_3|y-z|/L_j}e^{c_3|x-z|/L_i}$. So
+\[
+|S_rg|_{i,z}^2\le L_i^{-d}\sum_xe^{-2c_3|x-z|/L_i}e^{c_3|x-z|/L_i}\cdot CL_j^{-d}\sum_ye^{-2c_3|y-z|/L_j}|g(y)|^2\le C|g|_{j,z}^2 .\qedhere
+\]
+\end{proof}
+
+\subsection{A bound at single points}
+The next bound contains a random factor, all of whose moments are finite.
+
+\begin{proposition}\label{prop:quenched}
+There are random variables $r_*(z)\ge1$, $z\in\Z^d$, with $\sup_z\E[r_*(z)^m]\le C_m$ for all $m<\infty$, such that almost surely, for all $k\ge0$, $z\in\Z^d$ and $g\in\cH$,
+\begin{equation}\label{quenched}
+|(\mathsf R_k\,S_{L_k/2}\,g)(z)|\le C\,r_*(z)^{d/2}\,|g|_{k,z} .
+\end{equation}
+\end{proposition}
+
+The field $g$ may depend on $(\omega_j)$, because the exceptional event does not depend on $g$.
+
+\begin{proof}
+\emph{Step~1 (the fluctuations).} For $l\ge0$ write $Z_{(l)}:=Z_{L_{l+1}}=\mathsf S_l\mathsf W_{l+1}\mathsf S_l$. By \eqref{interp} with $\theta=\frac12$ and Proposition~\ref{prop:size} with $\eta=\frac d4$, and since $4c_3\le\frac{c_1}8=\frac{c_2}4$,
+\begin{equation}\label{Zl}
+\Lm{Z_{(l)}(x,y)}m\le C_mL_l^{-9d/8}e^{-4c_3|x-y|/L_l}\qquad(2\le m<\infty) .
+\end{equation}
+Let
+\[
+\cX_l(z):=\sup_{x,y\in\Z^d}L_l^{17d/16}\,|Z_{(l)}(x,y)|\,e^{2c_3|x-y|/L_l}e^{-c_3|x-z|/(2L_l)} .
+\]
+For every $m\ge2$ the probability of $\cX_l(z)>1$ is at most the sum over $x,y$ of the $m$-th moments of the terms, so by \eqref{Zl} $\PP(\cX_l(z)>1)\le C_mL_l^{-dm/16}L_l^{2d}$. As $m$ is arbitrary,
+\begin{equation}\label{Xl}
+\PP(\cX_l(z)>1)\le C_mL_l^{-m}\qquad\text{for all }m<\infty .
+\end{equation}
+Suppose that $\cX_l(z)\le1$. Then for $g\in\cH$, by the Cauchy--Schwarz inequality,
+\[
+|(Z_{(l)}g)(x)|^2\le CL_l^{-17d/8}\,e^{c_3|x-z|/L_l}\,L_l^d\sum_ye^{-2c_3|x-y|/L_l}|g(y)|^2 .
+\]
+Multiply by $L_l^{-d}e^{-2c_3|x-z|/L_l}$, sum over $x$, and use $e^{-c_3|x-z|/L_l}e^{-2c_3|x-y|/L_l}\le e^{-c_3|y-z|/L_l}e^{-c_3|x-y|/L_l}$ and $c_3/L_l=2c_3/L_{l+1}$. This gives
+\begin{equation}\label{Zq}
+|Z_{(l)}g|_{l,z}\le CL_l^{-d/16}|g|_{l+1,z}\qquad\text{if }\cX_l(z)\le1 .
+\end{equation}
+Next let $\Xi_l:=\E[\mathsf W_l\Pi_l\mathsf W_{l+1}]$, a deterministic operator. Since $\Pi_l=T_{\sqrt3L_l}\mathsf S_l^2$, we have $\Xi_l\mathsf S_l=\E[\mathsf W_lT_{\sqrt3L_l}\mathsf S_lZ_{(l)}]$. For deterministic $g$ Lemma~\ref{lem:wnorm}(a) and \eqref{Zl} give
+\[
+|\Xi_l\mathsf S_lg|_{l,z}\le C\,\E|Z_{(l)}g|_{l,z}\le C(\E|Z_{(l)}g|_{l,z}^2)^{1/2},\qquad\Lm{(Z_{(l)}g)(x)}2\le CL_l^{-9d/8}\sum_ye^{-4c_3|x-y|/L_l}|g(y)| .
+\] With $e^{-c_3|x-z|/L_l}\le e^{-c_3|y-z|/L_l}e^{c_3|x-y|/L_l}$ and Young's inequality we get
+\begin{equation}\label{Xil}
+|\Xi_l\mathsf S_lg|_{l,z}\le CL_l^{-d/8}|g|_{l,z}\qquad\text{for all }g\in\cH .
+\end{equation}
+
+\emph{Step~2 (identities).} From $(1-\mathsf T_ib)\mathsf R_{i+1}=1+\Pi_ib\,\mathsf R_{i+1}$ we get
+\begin{equation}\label{Rstep}
+\mathsf R_{i+1}=\mathsf R_i(1+\Pi_i\mathsf D_{i+1}) .
+\end{equation}
+Taking expectations in $\mathsf D_{i+1}=\mathsf D_i+\mathsf D_i\Pi_i\mathsf D_{i+1}$, see \eqref{change1}, we get $\mathsf M_{i+1}=\mathsf M_i+\mathsf M_i\Pi_i\mathsf M_{i+1}+\Xi_i$. Fix $k$ and $g$, let $h_k:=\mathsf S_kg$, and $h_i:=(1+\Pi_i\mathsf D_{i+1})h_{i+1}$ for $i<k$. By \eqref{Rstep} $\mathsf R_ih_i=\mathsf R_k\mathsf S_kg$ for all $i\le k$. Let $f_i:=(1+\mathsf T_i\mathsf M_i)h_i$. Then
+\begin{equation}\label{fi}
+f_i-f_{i+1}=(1+\mathsf T_i\mathsf M_i)\,\Pi_i\,\mathsf W_{i+1}h_{i+1}-\mathsf T_i\,\Xi_i\,h_{i+1} .
+\end{equation}
+Indeed, inserting $\mathsf D_{i+1}=\mathsf M_{i+1}+\mathsf W_{i+1}$ we see that the left side is equal to $(1+\mathsf T_i\mathsf M_i)\Pi_i\mathsf W_{i+1}h_{i+1}$ plus
+\[
+\big[\mathsf T_i\mathsf M_i+\Pi_i\mathsf M_{i+1}+\mathsf T_i\mathsf M_i\Pi_i\mathsf M_{i+1}-\mathsf T_{i+1}\mathsf M_{i+1}\big]h_{i+1},
+\]
+and the bracket is $\mathsf T_i(\mathsf M_{i+1}-\Xi_i)+\Pi_i\mathsf M_{i+1}-\mathsf T_{i+1}\mathsf M_{i+1}=-\mathsf T_i\Xi_i$.
+
+Since $|\xi(p)|^2\le4d$ on $\Z^d$, the operators $\mathsf S_i^{-1}$ are bounded; their norms will not be used. They commute with all multipliers. Let
+\[
+g_i:=\mathsf S_i^{-1}h_i,\qquad\bar g_i:=\mathsf S_i^{-1}f_i=(1+\mathsf T_i\mathsf M_i)g_i,\qquad\nu_i:=|\bar g_i|_{i,z} ;
+\]
+so $g_k=g$, and $C^{-1}|g_i|_{i,z}\le\nu_i\le C|g_i|_{i,z}$ by Lemma~\ref{lem:wnorm}(a).
+
+\emph{Step~3 (iteration).} Let $0\le l<k$. We have $h_{l+1}=\mathsf S_{l+1}g_{l+1}$, $\mathsf S_{l+1}=\mathsf S_lS_{\sqrt3L_l}$, $\mathsf S_l^{-1}\Pi_l=T_{\sqrt3L_l}\mathsf S_l$ and $S_{\sqrt3L_l}=\mathsf S_lS_{\sqrt2L_l}$. So by \eqref{fi}
+\[
+\mathsf S_l^{-1}(f_l-f_{l+1})=(1+\mathsf T_l\mathsf M_l)\,T_{\sqrt3L_l}\,Z_{(l)}\,S_{\sqrt3L_l}\,g_{l+1}-\mathsf T_l\,\Xi_l\mathsf S_l\,S_{\sqrt2L_l}\,g_{l+1} .
+\]
+If $\cX_l(z)\le1$, then Lemma~\ref{lem:wnorm}, \eqref{Zq} and \eqref{Xil} give
+\[
+\big|\mathsf S_l^{-1}(f_l-f_{l+1})\big|_{l,z}\le CL_l^{-d/16}|g_{l+1}|_{l+1,z}\le CL_l^{-d/16}\nu_{l+1} .
+\]
+For $l>i$ we have $\mathsf S_i^{-1}\mathsf S_l=S_r$ with $r=\sqrt{L_l^2-L_i^2}\in[\frac12L_l,L_l]$. We apply Lemma~\ref{lem:wnorm}(b) to the terms with $l>i$ of the identity
+\[
+\bar g_i=\mathsf S_i^{-1}\mathsf S_k\,\bar g_k+\sum_{l=i}^{k-1}\mathsf S_i^{-1}\mathsf S_l\,\big[\mathsf S_l^{-1}(f_l-f_{l+1})\big] .
+\]
+So there is $C_3=C_3(d,\lambda,\rho_0)\ge1$ such that for $0\le i\le k$, if $\cX_l(z)\le1$ for $i\le l<k$,
+\begin{equation}\label{nu}
+\nu_i\le C_3\,\nu_k+C_3\sum_{l=i}^{k-1}L_l^{-d/16}\,\nu_{l+1} .
+\end{equation}
+Fix $i_*$ with $C_3\sum_{l\ge i_*}L_l^{-d/16}\le\frac12$, and let $i_0(z)$ be the least $i\ge i_*$ with $\cX_l(z)\le1$ for all $l\ge i$. By \eqref{Xl} $\PP(i_0(z)>i)\le C_mL_i^{-m}$ for $i\ge i_*$ and all $m$. So $i_0(z)<\infty$ almost surely, and $r_*(z):=2^{i_0(z)}$ has the required moments.
+
+Let $i_0=i_0(z)<\infty$. If $k\ge i_0$, then \eqref{nu} implies $\max_{i_0\le i\le k}\nu_i\le C_3\nu_k+\frac12\max_{i_0\le i\le k}\nu_i$. All $\nu_i$ are finite, so $\nu_{i_0}\le2C_3\nu_k\le C|g|_{k,z}$ and, with Lemma~\ref{lem:wnorm}(a),
+\[
+|(\mathsf R_k\mathsf S_kg)(z)|=|(\mathsf R_{i_0}\mathsf S_{i_0}g_{i_0})(z)|\le L_{i_0}^{d/2}\,|\mathsf R_{i_0}\mathsf S_{i_0}g_{i_0}|_{i_0,z}\le CL_{i_0}^{d/2}\nu_{i_0}\le C\,r_*(z)^{d/2}|g|_{k,z} .
+\]
+If $k<i_0$, then $|(\mathsf R_k\mathsf S_kg)(z)|\le L_k^{d/2}|\mathsf R_k\mathsf S_kg|_{k,z}\le Cr_*(z)^{d/2}|g|_{k,z}$. This is \eqref{quenched} with $\mathsf S_k$ instead of $S_{L_k/2}$.
+
+\emph{Step~4 (conclusion).} For $k=0$ we have $|(\mathsf R_0S_{1/2}g)(z)|\le|\mathsf R_0S_{1/2}g|_{0,z}\le C|g|_{0,z}$. Let $k\ge1$; so $S_{L_k/2}=\mathsf S_{k-1}$. By \eqref{Rstep}
+\[
+\mathsf R_k\mathsf S_{k-1}g=\mathsf R_{k-1}\mathsf S_{k-1}\tilde g,\qquad\tilde g:=g+\mathsf S_{k-1}T_{\sqrt3L_{k-1}}\mathsf D_k\mathsf S_{k-1}g .
+\]
+Clearly $|g|_{k-1,z}\le2^{d/2}|g|_{k,z}$, and Lemma~\ref{lem:wnorm}(b) with $r=L_{k-1}=\frac12L_k$ and (a) bound the second term. So $|\tilde g|_{k-1,z}\le C|g|_{k,z}$, and the bound already shown at the scale $L_{k-1}$ gives \eqref{quenched}.
+\end{proof}
+
+\subsection{Moments of kernels}
+For $L\ge1$ let $\varpi_L(x):=(1+|x|)^{-d}e^{-c_3|x|/(4L)}$. Then $\sum_x\varpi_L(x)\le C\log(2L)$.
+
+\begin{lemma}\label{lem:annealed}
+Let $L=L_k$, $k\ge0$. For $2\le m<\infty$ and $x,z,j\in\Z^d$
+\[
+\Lm{\mathsf R_k(z,x)}m+\Lm{\mathsf D_k(z,x)}m+\Lm{\mathsf W_k(z,x)}m\le C_m\varpi_L(z-x),
+\]
+\[
+\Lm{(\mathsf D_k-\mathsf D_k^{(j)})(z,x)}m\le C_m\,\varpi_L(z-j)\,\varpi_L(x-j) .
+\]
+\end{lemma}
+
+\begin{proof}
+We show that almost surely
+\begin{equation}\label{Rkernel}
+|\mathsf R_k(z,x)|\le C\,r_*(z)^{d/2}r_*(x)^{d/2}\,\varpi_L(z-x) .
+\end{equation}
+With H\"older's inequality this gives the first bound for $\mathsf R_k$, hence for $\mathsf D_k=b\mathsf R_k$ and $\mathsf W_k=\mathsf D_k-\E\mathsf D_k$. By \eqref{Rstep} $\mathsf R_k=\mathsf R_0+\sum_{i<k}\mathsf R_i\Pi_i\mathsf D_{i+1}$, and $|\mathsf R_0(z,x)|\le Ce^{-c_1|z-x|}$ by \eqref{resolvent-local} and Lemma~\ref{lem:local}(i). Let $i<k$ and $n_i:=S_{\sqrt3L_i/2}T_{\sqrt3L_i}$. Then
+\[
+\Pi_i=\mathsf S_i^2T_{\sqrt3L_i}=S_{L_i/2}\,n_i\,\mathsf S_i,\qquad|n_i(x)|\le CL_i^{-d}e^{-c_1|x|/(2L_i)} ,
+\]
+the latter by Lemma~\ref{lem:local}(ii) at the scale $\sqrt3L_i$ with $r=r'=\sqrt{3/8}\,L_i$. Let $e,e'$ be real unit vectors and $\mathsf g:=n_i\mathsf S_i\mathsf D_{i+1}\delta_xe$. The operators $n_i,\mathsf S_i,\mathsf D_{i+1}$ are self-adjoint with real kernels, $|(\mathsf D_{i+1}h)(x)|\le|(\mathsf R_{i+1}h)(x)|$, and $\mathsf S_i=S_{L_{i+1}/2}$. So by \eqref{quenched} at the scale $L_{i+1}$
+\[
+|e'\cdot\mathsf g(y)|=|e\cdot(\mathsf D_{i+1}\mathsf S_in_i\delta_ye')(x)|\le C\,r_*(x)^{d/2}\,|n_i\delta_ye'|_{i+1,x}\le C\,r_*(x)^{d/2}\,L_i^{-d}\,e^{-c_3|x-y|/(2L_i)} .
+\]
+In the last step we used $2c_3/L_{i+1}=c_3/L_i$ and $c_1/L_i\ge2c_3/L_i$. By \eqref{quenched} at the scale $L_i$
+\[
+|(\mathsf R_i\Pi_i\mathsf D_{i+1}\delta_xe)(z)|=|(\mathsf R_iS_{L_i/2}\,\mathsf g)(z)|\le C\,r_*(z)^{d/2}|\mathsf g|_{i,z}\le C\,r_*(z)^{d/2}r_*(x)^{d/2}\,L_i^{-d}\,e^{-c_3|x-z|/(2L_i)} .
+\]
+Summing over $i<k$ with \eqref{dyadic-sum} we get \eqref{Rkernel}.
+
+By \eqref{resample} $(\mathsf D_k-\mathsf D_k^{(j)})(z,x)=\sum_{w\in U_j}\mathsf R_k(w,z)^T(b-b^{(j)})(w)\mathsf R_k^{(j)}(w,x)$. Since $\mathsf R_k^{(j)}$ has the same law as $\mathsf R_k$, and $\varpi_L(w-z)\le C\varpi_L(j-z)$ for $w\in U_j$, the second bound follows from the first one by H\"older's inequality.
+\end{proof}
+
+\subsection{The remainder on all frequencies}
+We write $H=S_{L/2}H'S_{L/2}$, where by \eqref{defH} $H=H_L$ and $H'=H'_L:=S_{\sqrt{3/2}L}U_L$.
+
+\begin{lemma}\label{lem:Hkernel}
+$|H(x)|+|H'(x)|\le CL^{-d}\jb x_L^{-d}$ for $x\in\Z^d$.
+\end{lemma}
+
+\begin{proof}
+We have $|\partial^\alpha K(p)|\le C_\alpha|p|^{-|\alpha|}$ for $p\in\T\setminus\{0\}$, and by \eqref{heat2} and Lemma~\ref{lem:local}(iv) the derivatives of $s:=S_L^2\,n^*M_Ln=S_L^2\tr(KM_L)\in[0,q]$ are bounded by $C_\alpha(L+|p|^{-1})^{|\alpha|}$. The same bounds hold for $U_L=(1-s)^{-1}K$. So by \eqref{heat2}
+\[
+|\partial^\alpha H'(p)|\le C_\alpha(L+|p|^{-1})^{|\alpha|}e^{-cL^2|p|^2}\le C_\alpha'|p|^{-|\alpha|}e^{-c'L^2|p|^2},\qquad p\in\T\setminus\{0\} .
+\]
+Hence $|H'(x)|\le\int|H'(p)|\dbar\le CL^{-d}$. Let $|x|\ge L$, and let $\chi(p)$ be a smooth function which is $1$ for $|p|\le1/|x|$, $0$ for $|p|\ge2/|x|$, with derivatives bounded by $C_\alpha|x|^{|\alpha|}$. The part $\chi H'$ of the symbol contributes at most $C|x|^{-d}$ to $H'(x)$. For the part $(1-\chi)H'$ we integrate by parts $d+1$ times in a coordinate $p_j$ with $|x_j|\ge|x|/\sqrt d$; its contribution is at most $C|x|^{-d-1}\int_{|p|\ge1/|x|}|p|^{-d-1}dp\le C|x|^{-d}$. So $|H'(x)|\le C\min(L^{-d},|x|^{-d})$. The same proof applies to $H=S_{\sqrt2L}U_L$.
+\end{proof}
+
+For $g\in\cH$ let $\mathsf v:=H'S_{L/2}W_Lg$; so $\E\mathsf v=0$. By Lemma~\ref{lem:algebra}(b) and $S_L=S_{\sqrt3L/2}S_{L/2}$
+\begin{equation}\label{Y-v}
+\cY g=KS_LQ\,W_L\,HW_Lg=KQ\,S_{\sqrt3L/2}\,Z_L\mathsf v,\qquad\text{so}\quad\|\cY g\|_\cG\le\|Z_L\mathsf v\|_\cG .
+\end{equation}
+Put $\cY_3:=XW_LQHW_LQHW_LP$ with $X=KS_LQ$. In the same way
+\begin{equation}\label{Y3-v}
+\cY_3g=KQ\,S_{\sqrt3L/2}\,Z_L\,\mathsf v',\qquad\mathsf v':=H'QZ_L\mathsf v .
+\end{equation}
+
+\begin{proposition}\label{prop:allp}
+Let $L=2^k$, $k\ge0$.
+\begin{itemize}
+\item[(a)] If $m=2^r$, $r\ge1$, then $\Lm{\mathsf v(w)}m^2\le C_mL^{-2d}\sum_z\jb{z-w}_L^{-2d}\,\Lm{(\mathsf R_kg)(z)}{2m}^2$ for $g\in\cH$, $w\in\Z^d$.
+\item[(b)] $0\le\cE_L\le CL^{-2d}\log^2(2L)$ on $\cH$.
+\item[(c)] $\|\cY_3\delta_xe\|_\cG\le CL^{-3d/2}$ for $x\in\Z^d$ and unit vectors $e$.
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(a) We may assume that $g$ is real. For a real unit vector $e$ let $G_w:=H'\delta_we$. Then $e\cdot\mathsf v(w)=Y-\E Y$ with $Y:=\ip{S_{L/2}G_w}{\mathsf D_kg}$. By Lemma~\ref{lem:Hkernel} and $\jb{y-w}_L^{-d}\le\jb{z-w}_L^{-d}\jb{y-z}_L^d$ we have $|G_w|_{k,z}\le CL^{-d}\jb{z-w}_L^{-d}$, so \eqref{quenched} gives $\Lm{(\mathsf R_kS_{L/2}G_w)(z)}{2m}\le C_mL^{-d}\jb{z-w}_L^{-d}$. By \eqref{resample} and H\"older's inequality, and since $(\mathsf R_k^{(j)}g)(z)$ has the law of $(\mathsf R_kg)(z)$,
+\[
+\Lm{Y-Y^{(j)}}m\le C_m\sum_{z\in U_j}L^{-d}\jb{z-w}_L^{-d}\,\Lm{(\mathsf R_kg)(z)}{2m} .
+\]
+Now use Lemma~\ref{lem:es}(b); $U_j$ has $(2\rho_0+1)^d$ points.
+
+(b) $\cE_L\ge0$ by Lemma~\ref{lem:algebra}(b), and $\ip g{\cE_Lg}\le\lambda^{-1}\|\cY g\|_\cG^2\le\lambda^{-1}\|Z_L\mathsf v\|_\cG^2$. Since $Z_L$ has order $1$ by Proposition~\ref{prop:order1}, we get as in \eqref{step-one}, and then from (a),
+\[
+\ip g{\cE_Lg}\le CL^{-d}\sum_w\Lm{\mathsf v(w)}4^2\le CL^{-2d}\sum_z\Lm{(\mathsf R_kg)(z)}8^2 .
+\]
+By Lemma~\ref{lem:annealed} $\Lm{(\mathsf R_kg)(z)}8\le C\sum_x\varpi_L(z-x)|g(x)|$. By Young's inequality the last sum is at most $C\log^2(2L)\|g\|^2$.
+
+(c) Let $g=\delta_xe$. By (a), Lemma~\ref{lem:annealed}, $\jb{w-x}_L\le\jb{z-w}_L\jb{z-x}_L$ and $\sum_z(1+|z-x|)^{-2d}\le C$,
+\[
+\Lm{\mathsf v(w)}m\le C_mL^{-d}\jb{w-x}_L^{-d}\qquad(2\le m<\infty) .
+\]
+$Z_L$ has order $1$, so by H\"older's inequality, \eqref{weights} and $\jb{w-x}_L^{-d}\le\jb{y-x}_L^{-d}\jb{y-w}_L^d$
+\[
+\Lm{(QZ_L\mathsf v)(y)}m\le2\sum_w\Lm{Z_L(y,w)}{2m}\Lm{\mathsf v(w)}{2m}\le C_mL^{-3d/2}\jb{y-x}_L^{-d} .
+\]
+By Lemma~\ref{lem:Hkernel} and $\sum_y\jb{w-y}_L^{-d}\jb{y-x}_L^{-d}\le CL^d\jb{w-x}_L^{-d}\log(2+|w-x|/L)$ we get $\Lm{\mathsf v'(w)}m\le C_mL^{-3d/2}\jb{w-x}_L^{-d}\log(2+|w-x|/L)$. Finally, as before,
+\[
+\Lm{(Z_L\mathsf v')(y)}2\le CL^{-2d}\jb{y-x}_L^{-d}\log(2+|y-x|/L) .
+\]
+The $\ell^2$-norm of the right side with respect to $y$ is at most $CL^{-2d}L^{d/2}$, and $\|\cY_3g\|_\cG\le\|Z_L\mathsf v'\|_\cG$ by \eqref{Y3-v}.
+\end{proof}
+
+\subsection{Six fluctuation factors}
+In this subsection we expand $\cE_L$ further.
+
+\begin{lemma}\label{lem:six}
+With $W=W_L$ and $H=H_L$ we have $\cE_L=\cE^{(4)}+\cE^{(5)}+\cY_3^*\cR\cY_3$, where
+\[
+\begin{aligned}
+\cE^{(4)}&=\E[WHWHWHW]-\E[WHW]\,H\,\E[WHW],\\
+\cE^{(5)}&=\E[WHWHWHWHW]-\E[WHW]\,H\,\E[WHWHW]-\E[WHWHW]\,H\,\E[WHW] .
+\end{aligned}
+\]
+\end{lemma}
+
+\begin{proof}
+We use the notation of the proof of Lemma~\ref{lem:algebra}(b). Since $\cR-\cR_0=\cR_0\mathcal V\cR=\cR\mathcal V\cR_0$,
+\[
+\cR=\sum_{i=0}^3\cR_0(\mathcal V\cR_0)^i+(\cR_0\mathcal V)^2\,\cR\,(\mathcal V\cR_0)^2 .
+\]
+Insert this into $\cC_L=M+PWX\cR XWP$ and use $X\cR_0X=HQ=QH$. The terms with $i=0,1$ and $M$ give $\widetilde\cC_L$, as we saw there. The last term gives $\cY_3^*\cR\cY_3$, because $(\mathcal V\cR_0)^2XWP=XW(QH)W(QH)WP=\cY_3$. The terms with $i=2,3$ are
+\[
+PW\,H\,WQH\,W\,H\,WP\qquad\text{and}\qquad PW\,H\,WQH\,WQH\,W\,H\,WP ;
+\]
+here the first and the last $Q$ were omitted, because $PWP=0$. Write $Q=1-P$ in the remaining places. Since $PHWPH=H(PWP)H=0$, the term with two projections $P$ vanishes, and we get $\cE^{(4)}$ and $\cE^{(5)}$.
+\end{proof}
+
+\subsection{Approximation on all frequencies}
+By Proposition~\ref{prop:allp}(b) there is $L_*\le C$ such that $\|\cE_L\|\le\frac12$ for all $L=2^k\ge L_*$. For these $L$ we have $n^*\widetilde\cC_Ln\ge n^*\cC_Ln-\frac12\ge-\frac12$. So $(1+\widetilde\cC_LT_L)^{-1}=1-\tau\widetilde\cC_Lnn^*/(1+\tau n^*\widetilde\cC_Ln)$, $\tau=1-S_L^2$, exists for all $p$ and is bounded by a constant $C$. As in Section~\ref{sec:main}, but now on all of $\T$, let
+\[
+\widetilde\cA_L:=(1+\widetilde\cC_LT_L)^{-1}\widetilde\cC_L=\widetilde\cC_L(1+T_L\widetilde\cC_L)^{-1}=\widetilde\cA_L^* .
+\]
+By \eqref{A-Atilde} and $(1+\widetilde\cC_LT_L)^{-1}=1-\widetilde\cA_LT_L$
+\begin{equation}\label{A-allp}
+\cA-\widetilde\cA_L=(1-\widetilde\cA_LT_L)\,\cE_L\,(1-T_L\cA),\qquad\|\cA-\widetilde\cA_L\|\le CL^{-2d}\log^2(2L) .
+\end{equation}
+
+\begin{lemma}\label{lem:apriori}
+There is $c_4>0$, depending on $d,\lambda,\rho_0$, with $|\widetilde\cA_L(x)|\le Ce^{-c_4|x|/L}$ for $L\ge L_*$, $x\in\Z^d$. Moreover, for all $x\in\Z^d$, $|\cA(x)|\le C(1+|x|)^{-2d}\log^{2d+2}(2+|x|)$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:twothree} and Lemma~\ref{lem:local}(i) we have $\|1_E\widetilde\cC_L1_F\|\le Ce^{-c\dist(E,F)/L}$. Let $Q_i=L(i+[0,1)^d)\cap\Z^d$, $i\in\Z^d$. If $|\vf(x)-\vf(y)|\le t|x-y|/L$ with $0<t\le1$, then
+\[
+\|1_{Q_i}e^\vf\widetilde\cC_Le^{-\vf}1_{Q_j}\|\le Ce^{t(|i-j|+2\sqrt d)}e^{-c|i-j|/\sqrt d}
+\]
+with a new $C$. If $t\le t_1:=\min(1,c/(2\sqrt d))$, then by Schur's test for the blocks $\|e^\vf\widetilde\cC_Le^{-\vf}\|\le C$. So $\widetilde\cC_L$ and $1+\widetilde\cC_LT_L$ are bounded under conjugation with $e^\vf$ if $\vf$ has the Lipschitz constant $\min(t_1,c_1)/L$. The proof of Lemma~\ref{lem:inverse} shows that then $(1+\widetilde\cC_LT_L)^{-1}$, and hence $\widetilde\cA_L$, are bounded under conjugation with $e^\vf$ if $\vf$ has the Lipschitz constant $c_4/L$, with some $c_4>0$. This gives the first claim, as in Lemma~\ref{lem:local}(i).
+
+With \eqref{A-allp} it follows that $|\cA(x)|\le Ce^{-c_4|x|/L}+CL^{-2d}\log^2(2L)$ for all $L=2^k\ge L_*$. For large $|x|$ choose $L$ between $\frac{c_4|x|}{4d\log|x|}$ and $\frac{c_4|x|}{2d\log|x|}$. For bounded $|x|$ use $\|\cA\|\le1$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:C}}
+
+\noindent\emph{Step~1 (choice of the scale and localization).} Let $\ell:=A_1L\log(2L)$ with a constant $A_1=A_1(d,\lambda,\rho_0)$ which is chosen so large that
+\begin{equation}\label{A1}
+\begin{gathered}
+e^{-40c_4\ell/L}\le L^{-3d},\qquad e^{-c_1\ell/(2L)}\le L^{-20d},\qquad e^{-c\ell/L}\le L^{-2d},\\
+\ell\ge\sqrt d\,L,\qquad\ell\ge2\sqrt d\,\rho_0
+\end{gathered}
+\end{equation}
+for all $L\ge1$; here $c$ is the constant in \eqref{chi0} below. We may assume that $|x|$ is large. Let $L=2^k$ be the largest dyadic number with $40\ell\le|x|$. Then $L\ge c|x|/\log|x|$ and $L\ge L_*$. It suffices to show, for real unit vectors $e,e'$,
+\begin{equation}\label{goal}
+|\ip{\delta_0e}{\cA\,\delta_xe'}|\le CL^{-3d}\log^{d+11}(2L) ,
+\end{equation}
+because the right side is at most $C|x|^{-3d}\log^{4d+11}|x|$, and $x$ is arbitrary. Let
+\[
+\chi_0:=(1-T_L\cA)\delta_0e,\qquad\chi_x:=(1-T_L\cA)\delta_xe' .
+\]
+By \eqref{A-allp} $\cA-\widetilde\cA_L=(1-\cA T_L)\cE_L(1-T_L\cA)+(\cA-\widetilde\cA_L)T_L\cE_L(1-T_L\cA)$, so
+\[
+\ip{\delta_0e}{\cA\,\delta_xe'}=\ip{\delta_0e}{\widetilde\cA_L\,\delta_xe'}+\ip{\chi_0}{\cE_L\,\chi_x}+\ip{T_L(\cA-\widetilde\cA_L)\delta_0e}{\cE_L\,\chi_x} .
+\]
+By Lemma~\ref{lem:apriori} and \eqref{A1} the first term is at most $Ce^{-40c_4\ell/L}\le CL^{-3d}$. By \eqref{A-allp} and Proposition~\ref{prop:allp}(b) the last one is at most $CL^{-4d}\log^4(2L)$.
+
+We estimate $(T_L\cA)(y)=\sum_zT_L(y-z)\cA(z)$ with Lemma~\ref{lem:wnorm}(c) and Lemma~\ref{lem:apriori}. For $|z|\le|y|/2$ use $\sum_z|\cA(z)|\le C$. For $|z|>|y|/2$ use the Cauchy--Schwarz inequality and $\sum_z|T_L(z)|^2\le C$. We get
+\begin{equation}\label{chi0}
+|\chi_0(y)|\le1_{\{y=0\}}+C(1+|y|)^{-d}e^{-c|y|/L}+C(1+|y|)^{-3d/2}\log^{2d+2}(2+|y|)\le C(1+|y|)^{-d} ,
+\end{equation}
+hence by \eqref{A1} $\|1_{\{|y|>\ell\}}\chi_0\|\le CL^{-2d}+C\ell^{-d}\log^{2d+2}(2\ell)\le CL^{-d}\log^{d+2}(2L)$. The same bounds hold for $\chi_x(x+\cdot)$. Let $\alpha:=1_{\{|y|\le\ell\}}\chi_0$ and $\beta:=1_{\{|y-x|\le\ell\}}\chi_x$. As $\|\cE_L\|\le CL^{-2d}\log^2(2L)$, replacing $\ip{\chi_0}{\cE_L\chi_x}$ by $\ip\alpha{\cE_L\beta}$ costs at most $CL^{-3d}\log^{d+4}(2L)$. So it remains to bound $\ip\alpha{\cE_L\beta}$, where
+\begin{equation}\label{alphabeta}
+\|\alpha\|,\|\beta\|\le C,\qquad\|\alpha\|_{\ell^1},\|\beta\|_{\ell^1}\le C\log(2L) .
+\end{equation}
+
+\noindent\emph{Step~2 (six factors).} We use Lemma~\ref{lem:six}. By \eqref{alphabeta} and Proposition~\ref{prop:allp}(c)
+\[
+|\ip{\cY_3\alpha}{\cR\,\cY_3\beta}_\cG|\le C\,\|\alpha\|_{\ell^1}\|\beta\|_{\ell^1}\max_{y,e}\|\cY_3\delta_ye\|_\cG^2\le CL^{-3d}\log^2(2L) .
+\]
+
+\noindent\emph{Step~3 (four and five factors: reduction to clusters).} Let $Q_i=L(i+[0,1)^d)\cap\Z^d$ and $V_i=\{y\in\Z^d:\dist(y,Q_i)\le\ell\}$ for $i\in\Z^d$, let $W_V=D_{L,V}-\E D_{L,V}$ as in the proof of Lemma~\ref{lem:twothree}, and let $\widetilde W:=\sum_i1_{Q_i}W_{V_i}$. The operators $W_V$ are $L$-local and $W_V=1_VW_V1_V$. By \eqref{replace} and Lemma~\ref{lem:local}(i)
+\[
+\|1_{Q_i}(W_L-W_{V_i})1_{Q_j}\|\le C\min\big(e^{-c_1\ell/L},e^{-c_1\dist(Q_i,Q_j)/L}\big)\le Ce^{-c_1\ell/(2L)}e^{-c_1\dist(Q_i,Q_j)/(2L)} ,
+\]
+so by Schur's test for the blocks and \eqref{A1} $\|W_L-\widetilde W\|\le Ce^{-c_1\ell/(2L)}\le CL^{-20d}$. Hence, if we replace all factors $W_L$ in $\cE^{(4)}$ and $\cE^{(5)}$ by $\widetilde W$, then $\ip\alpha{\cE^{(n)}\beta}$ changes by at most $CL^{-20d}$. We expand the new expressions. For $i_1,\dots,i_n\in\Z^d$ and $\mathfrak w_m:=1_{Q_{i_m}}W_{V_{i_m}}$ the summands are $\ip\alpha{\,\cdot\,\beta}$ of
+\[
+\begin{aligned}
+n=4:\quad&\E[\mathfrak w_1H\mathfrak w_2H\mathfrak w_3H\mathfrak w_4]-\E[\mathfrak w_1H\mathfrak w_2]\,H\,\E[\mathfrak w_3H\mathfrak w_4],\\
+n=5:\quad&\E[\mathfrak w_1H\cdots H\mathfrak w_5]-\E[\mathfrak w_1H\mathfrak w_2]\,H\,\E[\mathfrak w_3H\mathfrak w_4H\mathfrak w_5]-\E[\mathfrak w_1H\mathfrak w_2H\mathfrak w_3]\,H\,\E[\mathfrak w_4H\mathfrak w_5] .
+\end{aligned}
+\]
+The sums over $|i_1|,\dots,|i_n|\le \bar R$ converge to the full expressions as $\bar R\to\infty$, because $\sum_{|i|\le \bar R}1_{Q_i}\to1$ strongly; we shall see that only finitely many summands are different from $0$. A summand vanishes unless $Q_{i_1}$ contains a point $y$ with $|y|\le\ell$ and $V_{i_n}$ contains a point $y$ with $|y-x|\le\ell$.
+
+We call $m,m'\in\{1,\dots,n\}$ \emph{linked} if $\dist(Q_{i_m},Q_{i_{m'}})\le4\ell$. If no element of $I$ is linked to an element of $J$, then the sets $V_{i_m}$, $m\in I$, have distances larger than $2\ell\ge\rho$ from the sets $V_{i_m}$, $m\in J$, and so the families $(\mathfrak w_m)_{m\in I}$ and $(\mathfrak w_m)_{m\in J}$ are independent. Let $\pi$ be the partition of $\{1,\dots,n\}$ into the connected components of the graph of links.
+\begin{itemize}
+\item \emph{A component with one element.} If $\{m\}\in\pi$, then the summand is $0$: in the full expectation, and in one of the two expectations of each subtracted product, the centred factor $\mathfrak w_m$ is independent of all other factors.
+\item \emph{$1$ and $n$ are in different components.} Otherwise there would be a chain of at most $4$ links and $5$ cubes between $Q_{i_1}$ and $Q_{i_n}$, and $|x|\le\ell+5\sqrt dL+16\ell+2\ell\le24\ell$, a contradiction.
+\item \emph{$n=4$.} It remains to consider $\pi=12|34$ and $\pi=13|24$. If $\pi=12|34$, then the full expectation is equal to $\E[\mathfrak w_1H\mathfrak w_2]H\,\E[\mathfrak w_3H\mathfrak w_4]$, and the summand is $0$. If $\pi=13|24$, then $\E[\mathfrak w_1H\mathfrak w_2]=0$, and the subtracted product is $0$.
+\item \emph{$n=5$.} The remaining partitions are $12|345$, $123|45$, $13|245$, $14|235$, $25|134$ and $35|124$. If $\pi=12|345$, then the full expectation is equal to the first subtracted product, and the second one is $0$, because $\mathfrak w_3$ is independent of $\mathfrak w_1,\mathfrak w_2$. If $\pi=123|45$, then the full expectation is equal to the second subtracted product, and the first one is $0$, because $\mathfrak w_3$ is independent of $\mathfrak w_4,\mathfrak w_5$. In both cases the summand is $0$. For the last four partitions both subtracted products are $0$. The first one contains $\E[\mathfrak w_1H\mathfrak w_2]=0$ for $13|245$, $14|235$, $25|134$, and for $35|124$ the factor $\mathfrak w_4$ is independent of $\mathfrak w_3,\mathfrak w_5$. The second one contains $\E[\mathfrak w_4H\mathfrak w_5]=0$ for $14|235$, $25|134$, $35|124$, and for $13|245$ the factor $\mathfrak w_2$ is independent of $\mathfrak w_1,\mathfrak w_3$.
+\end{itemize}
+So only the full expectations with
+\begin{equation}\label{survivors}
+\pi=13|24\quad(n=4),\qquad\pi=13|245,\ 14|235,\ 25|134,\ 35|124\quad(n=5)
+\end{equation}
+are left. They split into two expectations, one for each component.
+
+\smallskip
+\noindent\emph{Step~4 (the surviving terms).} Each component in \eqref{survivors} has at most $3$ elements, i.e.\ at most $2$ links. So the sets $V_{i_m}$ of the component of $1$ lie in $\{|y|\le15\ell\}$, those of the component of $n$ in $\{|y-x|\le15\ell\}$. In terms of kernels, the full expectation of a surviving summand is the sum of the expectations of the products (we omit the indices of the matrices)
+\[
+\alpha(y_1)\,\mathfrak w_1(y_1,y_1')\,H(y_1'-y_2)\,\mathfrak w_2(y_2,y_2')\,H(y_2'-y_3)\cdots\mathfrak w_n(y_n,y_n')\,\beta(y_n')
+\]
+over $y_m\in Q_{i_m}$ and $y_m'\in V_{i_m}$. Here $i_m$ is determined by $y_m$. The expectation is the product of $\alpha(y_1)$, $\beta(y_n')$, the factors $H$ and two expectations, one for each component. In each of these two expectations we replace $\mathfrak w_m(y_m,y_m')$ by $W_L(y_m,y_m')$. By \eqref{replace} and \eqref{A1} the error is at most $CL^{-20d}$ for each choice of the points, and there are at most $(C\ell)^{2nd}\le(C\ell)^{10d}$ choices, so the total error is at most $CL^{-4d}$. By Lemma~\ref{lem:Hkernel} $|H(y)|\le CL^{-d}$. So the sum of all summands with the partition $\pi=I|J$, $1\in I$, $n\in J$, is at most
+\[
+(CL^{-d})^{n-1}\,\mathsf B_I\,\mathsf B_J+CL^{-4d},\qquad\mathsf B_I:=\sum|\alpha(y_1)|\,\Big|\E\Big[\prod_{m\in I}W_L(y_m,y_m')\Big]\Big| ,
+\]
+where the sum is over all points $y_m,y_m'$, $m\in I$, in $\{|y|\le15\ell\}$ and over the matrix indices, and $\mathsf B_J$ is defined in the same way with $|\beta(y_n')|$ and $\{|y-x|\le15\ell\}$.
+
+Let $\varpi=\varpi_L$. For $|I|=2$ we have by Lemma~\ref{lem:es}(a) and Lemma~\ref{lem:annealed}
+\[
+|\E[W_L(y_1,y_1')W_L(y_2,y_2')]|\le C\sum_{j\in\Z^d}\varpi(y_1-j)\,\varpi(y_1'-j)\,\varpi(y_2-j)\,\varpi(y_2'-j) .
+\]
+For three factors we take the covariance of the first one with the product of the other two. By Lemma~\ref{lem:annealed} with $m=4$ and H\"older's inequality
+\[
+\begin{aligned}
+|\E[W_L(y_1,y_1')W_L(y_2,y_2')W_L(y_3,y_3')]|\le C\sum_{j\in\Z^d}\varpi(y_1-j)\,&\varpi(y_1'-j)\,\big[\varpi(y_2-j)\,\varpi(y_2'-j)\,\varpi(y_3-y_3')\\
+&+\varpi(y_2-y_2')\,\varpi(y_3-j)\,\varpi(y_3'-j)\big] .
+\end{aligned}
+\]
+The same bounds hold for the elements of $J$ and for every choice of the first factor. Since $\sum_y\varpi(y)\le C\log(2L)$, we get with \eqref{alphabeta}, summing first over all points except $y_1$ (or $y_n'$) and $j$,
+\[
+\mathsf B_I\le C\log^5(2L)\quad(|I|=2),\qquad\mathsf B_I\le C\,\ell^d\log^6(2L)\le CL^d\log^{d+6}(2L)\quad(|I|=3) ;
+\]
+for $|I|=3$ one of the points is summed over the ball. The same holds for $\mathsf B_J$. Therefore
+\[
+\begin{aligned}
+|\ip\alpha{\cE^{(4)}\beta}|&\le CL^{-3d}\log^{10}(2L),\\
+|\ip\alpha{\cE^{(5)}\beta}|&\le CL^{-4d}\cdot\log^5(2L)\cdot L^d\log^{d+6}(2L)=CL^{-3d}\log^{d+11}(2L) .
+\end{aligned}
+\]
+Together with Steps~1 and 2 this proves \eqref{goal}, hence the bound of Theorem~\ref{thm:C}. It implies $\sum_x|x|^{2d-\eta}|\cA(x)|<\infty$ for every $\eta\in(0,1)$, and so $\cB=1-\cA$ is of class $C^{2d-1,1-\eta}$ on the torus $\R^d/2\pi\Z^d$. \qed
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent first proved the expansion for independent coefficients and then for all fields with finite range of dependence, on $\Z^d$ and on $\R^d$, with the error $O(|p|^{2d}\log^{2d+1}(2+1/|p|))$, the homogenized equations, and the kernel bound of Theorem~\ref{thm:C}. Two other AI agents divided this proof between them and checked it line by line. They found no gap; the corrections that they asked for concern the wording and the literature, and they are made here. A fourth AI agent was given only the statement of the expansion on $\Z^d$, not the first proof. It found its own proof with the error $O(|p|^{2d}\log(2+1/|p|))$ and proved Theorem~\ref{thm:B}. Both proofs follow the scheme of \cite{Hu1}, and both contain the change of scale of Lemma~\ref{lem:change}; the bounds for the fluctuations are obtained from it in different ways. A fifth AI agent checked the second proof line by line and found no error; it also found second derivations of the comparison of the scales $L$ and $2L$ and of Theorem~\ref{thm:B}, which are not included here. The paper follows the second proof. For the paper $\Z^d$ and $\R^d$ are treated together, which gives a single logarithm also on $\R^d$, and the proof of Theorem~\ref{thm:C} was rewritten in the notation of the second proof. A sixth AI agent checked the whole paper line by line, these two changes included. It found no gap; its remarks concern credit, wording and the literature, and they are taken into account here.
+
+The paper has not been peer reviewed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[AKM17]{AKM} S.~Armstrong, T.~Kuusi and J.-C.~Mourrat, \emph{The additive structure of elliptic homogenization}, Invent. Math. \textbf{208} (2017), no.~3, 999--1154; arXiv:1602.00512v3.
+
+\bibitem[AS16]{AS} S.~N.~Armstrong and C.~K.~Smart, \emph{Quantitative stochastic homogenization of convex integral functionals}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{49} (2016), no.~2, 423--481; arXiv:1406.0996v3.
+
+\bibitem[BL26]{BL} M.~Bhagwati and M.~Lemm, \emph{On the Bourgain--Spencer conjecture for annealed Green's functions}, arXiv:2612.20372v1, 13 December 2026. Preprint, not refereed.
+
+\bibitem[Bo18]{Bo} J.~Bourgain, \emph{On a homogenization problem}, J. Stat. Phys. \textbf{172} (2018), no.~2, 314--320; arXiv:1705.06174v1.
+
+\bibitem[CD26]{CD} J.~G.~Conlon and M.~Dabkowski, \emph{On regularity of averaged Green's functions in homogenization of elliptic PDE}, arXiv:2610.01656v1, 1 October 2026. Preprint, not refereed.
+
+\bibitem[CS14]{CS} J.~G.~Conlon and T.~Spencer, \emph{Strong convergence to the homogenized limit of elliptic equations with random coefficients}, Trans. Amer. Math. Soc. \textbf{366} (2014), no.~3, 1257--1288; arXiv:1101.4914v1.
+
+\bibitem[DGL19]{DGL} M.~Duerinckx, A.~Gloria and M.~Lemm, \emph{A remark on a surprising result by Bourgain in homogenization}, Comm. Partial Differential Equations \textbf{44} (2019), no.~12, 1345--1357; arXiv:1903.05247v1.
+
+\bibitem[DLP25]{DLP} M.~Duerinckx, M.~Lemm and F.~Pagano, \emph{On Bourgain's approach to stochastic homogenization}, Arch. Ration. Mech. Anal. \textbf{249} (2025), no.~6, Paper No.~81; arXiv:2406.09909v1.
+
+\bibitem[Du23]{Du} M.~Duerinckx, \emph{Non-perturbative approach to the Bourgain--Spencer conjecture in stochastic homogenization}, J. Math. Pures Appl. \textbf{176} (2023), 183--225; arXiv:2102.06319v2.
+
+\bibitem[GO15]{GO} A.~Gloria and F.~Otto, \emph{The corrector in stochastic homogenization: optimal rates, stochastic integrability, and fluctuations}, arXiv:1510.08290v3, 2016. Preprint.
+
+\bibitem[Gu17]{Gu} Y.~Gu, \emph{High order correctors and two-scale expansions in stochastic homogenization}, Probab. Theory Related Fields \textbf{169} (2017), no.~3--4, 1221--1259; arXiv:1601.07958v3.
+
+\bibitem[HL16]{HL} A.~E.~Holroyd and T.~M.~Liggett, \emph{Finitely dependent coloring}, Forum Math. Pi \textbf{4} (2016), e9; arXiv:1403.2448v4.
+
+\bibitem[Hu26a]{Hu1} Y.~Hu, \emph{The Bourgain--Spencer expansion for elliptic equations in finite-range Gaussian media}, \href{https://hexagonmath.org/abs/2612.05308v1}{hexagon:2612.05308v1}, 20 December 2026. Preprint, not refereed.
+
+\bibitem[Hu26b]{Hu2} Y.~Hu, \emph{The Bourgain--Spencer expansion in Gaussian media with algebraically decaying correlations}, \href{https://hexagonmath.org/abs/2612.05313v1}{hexagon:2612.05313v1}, 20 December 2026. Preprint, not refereed.
+
+\bibitem[Jin26]{Jin} K.~Jin, \emph{Bourgain--Spencer accuracy at finite ellipticity contrast}, manuscript, 27 November 2026, \href{https://github.com/MColbrook/AIM/pull/204}{github.com/MColbrook/AIM/pull/204}. Not refereed.
+
+\bibitem[JO22]{JO} M.~Josien and F.~Otto, \emph{The annealed Calder\'on--Zygmund estimate as convenient tool in quantitative stochastic homogenization}, J. Funct. Anal. \textbf{283} (2022), no.~7, 109594; arXiv:2005.08811v1. (Mentioned, not used.)
+
+\bibitem[KeL25]{KeL} M.~Keller and M.~Lemm, \emph{Asymptotic expansion of the annealed Green's function and its derivatives}, Math. Res. Lett. \textbf{32} (2025), no.~1, 269--291; arXiv:2107.11583v1.
+
+\bibitem[KL19]{KL} J.~Kim and M.~Lemm, \emph{On the averaged Green's function of an elliptic equation with random coefficients}, Arch. Ration. Mech. Anal. \textbf{234} (2019), no.~3, 1121--1166; arXiv:1804.10260v1.
+
+\end{thebibliography}
+
+\end{document}
