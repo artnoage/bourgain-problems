@@ -1,0 +1,21 @@
+grid3x3 step1    seed 0: DF=  -0.1320 formula=  -0.1320 |U-W|^2=  0.200<=   72.236 lower=  -145.70 F= 1.212<=  18.06 V=   1.06 const(A.2)=0.440 ok=True
+grid3x3 step1    seed 1: DF=  -0.2615 formula=  -0.2615 |U-W|^2=  0.748<=   86.585 lower=  -175.76 F= 1.149<=  21.65 V=   1.60 const(A.2)=0.635 ok=True
+grid3x3 step1    seed 2: DF=  -0.2487 formula=  -0.2487 |U-W|^2=  0.450<=   50.725 lower=  -102.85 F= 1.372<=  12.68 V=   1.40 const(A.2)=0.651 ok=True
+grid3x3 step1    seed 3: DF=  -0.2505 formula=  -0.2505 |U-W|^2=  0.277<=   49.368 lower=  -100.35 F= 1.391<=  12.34 V=   1.28 const(A.2)=0.516 ok=True
+grid3x3 step3    seed 0: DF=  -0.9160 formula=  -0.9160 |U-W|^2=  0.407<=    9.508 lower=   -28.56 F= 1.243<=   2.38 V=   9.52 const(A.2)=0.532 ok=True
+grid3x3 step3    seed 1: DF=  -1.1860 formula=  -1.1860 |U-W|^2=  0.647<=    9.473 lower=   -33.21 F= 1.351<=   2.37 V=  14.41 const(A.2)=0.762 ok=True
+grid3x3 step3    seed 2: DF=  -1.5167 formula=  -1.5167 |U-W|^2=  0.470<=    7.931 lower=   -28.09 F= 1.262<=   1.98 V=  12.62 const(A.2)=0.759 ok=True
+grid3x3 step3    seed 3: DF=  -1.1682 formula=  -1.1682 |U-W|^2=  0.457<=    8.668 lower=   -29.72 F= 1.305<=   2.17 V=  11.54 const(A.2)=0.658 ok=True
+rectangle long   seed 0: DF=  -2.9309 formula=  -2.9309 |U-W|^2=  0.500<=    9.707 lower=   -61.28 F= 1.259<=   2.43 V=  35.27 const(A.2)=0.649 ok=True
+rectangle long   seed 1: DF=  -5.1930 formula=  -5.1930 |U-W|^2=  0.528<=    9.016 lower=   -69.10 F= 1.414<=   2.25 V=  35.14 const(A.2)=0.915 ok=True
+rectangle long   seed 2: DF=  -6.6266 formula=  -6.6266 |U-W|^2=  0.513<=   11.282 lower=   -84.01 F= 1.264<=   2.82 V=  40.30 const(A.2)=0.717 ok=True
+rectangle long   seed 3: DF=  -7.1054 formula=  -7.1054 |U-W|^2=  0.781<=    7.567 lower=   -74.95 F= 1.406<=   1.89 V=  38.37 const(A.2)=0.795 ok=True
+tilted           seed 0: DF=  -3.3992 formula=  -3.3992 |U-W|^2=  0.521<=    7.966 lower=   -52.83 F= 1.258<=   1.99 V=  29.16 const(A.2)=0.652 ok=True
+tilted           seed 1: DF=  -4.2556 formula=  -4.2556 |U-W|^2=  0.498<=    7.331 lower=   -46.85 F= 1.510<=   1.83 V=  25.41 const(A.2)=0.720 ok=True
+tilted           seed 2: DF=  -2.2531 formula=  -2.2531 |U-W|^2=  0.384<=    7.215 lower=   -46.04 F= 1.227<=   1.80 V=  29.83 const(A.2)=0.571 ok=True
+tilted           seed 3: DF=  -2.3459 formula=  -2.3459 |U-W|^2=  0.578<=    7.290 lower=   -38.75 F= 1.350<=   1.82 V=  21.59 const(A.2)=0.714 ok=True
+line             seed 0: DF=  -0.7501 formula=  -0.7501 |U-W|^2=  0.434<=   28.900 lower=   -67.70 F= 1.498<=   7.22 V=   5.64 const(A.2)=0.572 ok=True
+line             seed 1: DF=   0.1249 formula=   0.1249 |U-W|^2=  0.470<=   31.110 lower=   -73.41 F= 1.263<=   7.78 V=   5.57 const(A.2)=0.833 ok=True
+line             seed 2: DF=  -0.5631 formula=  -0.5631 |U-W|^2=  0.506<=   18.770 lower=   -46.96 F= 1.277<=   4.69 V=   4.81 const(A.2)=0.760 ok=True
+line             seed 3: DF=  -0.4169 formula=  -0.4169 |U-W|^2=  0.526<=   14.013 lower=   -33.18 F= 1.420<=   3.50 V=   3.27 const(A.2)=0.700 ok=True
+number of failures 0

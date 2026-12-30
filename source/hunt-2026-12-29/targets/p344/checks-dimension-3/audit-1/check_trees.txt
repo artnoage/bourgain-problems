@@ -1,0 +1,6 @@
+random   max over trees: sum m(A-)/m = 0.688 (<=1)  sum e(A-)/e = 1.000 (<=1)  sum x e(A+)/e = 0.503 (<=1.193)  Bellman sum*(eta/2) = 0.184 (<=1)
+spine    max over trees: sum m(A-)/m = 0.500 (<=1)  sum e(A-)/e = 0.458 (<=1)  sum x e(A+)/e = 0.369 (<=1.193)  Bellman sum*(eta/2) = 0.068 (<=1)
+anti     max over trees: sum m(A-)/m = 0.738 (<=1)  sum e(A-)/e = 1.000 (<=1)  sum x e(A+)/e = 0.184 (<=1.193)  Bellman sum*(eta/2) = 0.275 (<=1)
+uniform  max over trees: sum m(A-)/m = 0.500 (<=1)  sum e(A-)/e = 0.500 (<=1)  sum x e(A+)/e = 0.250 (<=1.193)  Bellman sum*(eta/2) = 0.318 (<=1)
+one-step inequality: max lhs/rhs = 0.9394986297288292 (must be <= 1)
+grid claim: min distance / scale = 0.19999999999999996

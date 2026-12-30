@@ -78,22 +78,22 @@ until December 2026 the best results replaced $\delta{}${}$^{-\varepsilon{}}$ by
 I.~Oliveira, J.~Ramos, arXiv:2612.38022v1 (22~December 2026), Conjecture~1.1: for the paraboloid in every dimension \(n\ge2\) they state the bound without loss for \(2\le p<2(n+1)/(n-1)\) as a conjecture. They do not mention Du's result for \(n=2\).
 
 \section{Our progress}
-\textbf{Label: partial progress (29~December 2026; passed a hostile audit; the auditor also read the final paper).}
+\textbf{Label: partial progress. Dimension \(3\), the whole range: 29~December 2026, passed a hostile audit, for which the proof was divided between three auditors. A part of the range in every dimension: 29~December 2026, passed a hostile audit; the auditor also read the final paper.}
 
-Put \(p_*=\frac{2n}{n-1}\) and \(p_c=\frac{2(n+1)}{n-1}\). For the paraboloid in \(\R^n\) the answer is yes in a part of the subcritical range, in every dimension.
+Put \(p_*=\frac{2n}{n-1}\) and \(p_c=\frac{2(n+1)}{n-1}\). For the paraboloid in \(\R^3\) the answer is yes in the whole subcritical range. In higher dimensions it is yes in a part of the range.
 \begin{enumerate}
-\item For \(n\ge2\) and \(2\le p<p_*\) there is a constant \(C=C(n,p)\) such that for all \(0<\delta\le1\)
+\item \emph{Dimension 3.} For \(n=3\) and every \(2\le p<4=p_c\) there is a constant \(C=C(p)\) such that for all \(0<\delta\le1\)
 \[\|f\|_{L^p(\R^n)}\le C\Big(\sum_\theta\|f_\theta\|_{L^p(\R^n)}^2\Big)^{1/2}\]
-for all \(f\in L^2(\R^n)\) whose Fourier transform vanishes outside the union of the regions \(\theta\) of Bourgain and Demeter. The same holds for sums of functions with Fourier support in caps of radius \(L\delta^{1/2}\) and thickness \(A_0\delta\) with \(\delta^{1/2}\)-separated centres; then \(C\) depends on \(L\) and \(A_0\) too.
-\item For every \(n\ge3\) there is \(\varepsilon_n>0\), not explicit, such that this holds for \(2\le p<p_*+\varepsilon_n\).
+for all \(f\in L^2(\R^n)\) whose Fourier transform vanishes outside the union of the regions \(\theta\) of Bourgain and Demeter. The same holds for sums of functions with Fourier support in caps of radius \(L\delta^{1/2}\) and thickness \(A_0\delta\) with \(\delta^{1/2}\)-separated centres; then \(C\) depends on \(L\) and \(A_0\) too. At \(p=4\) no constant is possible, by the theorem of Lai and Xu quoted above.
+\item \emph{Every dimension.} For \(n\ge2\) the same holds for \(2\le p<p_*\), with \(C=C(n,p)\). For every \(n\ge3\) there is \(\varepsilon_n>0\), not explicit, such that it holds for \(2\le p<p_*+\varepsilon_n\).
 \end{enumerate}
-For \(n=2\) the first statement is contained in Du's theorem quoted above. For \(n\ge3\) we know of no earlier exponent \(p>2\) with a constant. For \(n=3\) the range is \(2\le p<3+\varepsilon_3\), and \(p_c=4\).
+For \(n=2\) the second statement is contained in Du's theorem quoted above. For \(n\ge3\) we know of no earlier exponent \(p>2\) with a constant for arbitrary functions. For periodic exponential sums (lattice points and constant amplitudes) the first statement is due to Kailong Yang, arXiv:2612.31158v1 (unrefereed), Theorem~1.5.
 
-{\sloppy\emph{Method.} Heat flow and induction on the rank, introduced by Kailong Yang (arXiv:2612.31158v1) for periodic Strichartz estimates, in the version with a quadratic error of Ziming Wang (hexagon:2612.09439v2). Both preprints treat exponential sums. The new point is the passage to arbitrary functions with Fourier support in caps: the sum of the squared coefficients is replaced by two quantities, a mass of sup-norm type and an \(L^2\) energy, and both are controlled through the whole induction.\par}
+{\sloppy\emph{Method.} Heat flow and induction on the rank, introduced by Kailong Yang for periodic Strichartz estimates, in the version with a quadratic error of Ziming Wang (hexagon:2612.09439v2). Both preprints treat exponential sums. The passage to arbitrary functions with Fourier support in caps replaces the sum of the squared coefficients by two quantities, a mass of sup-norm type and an \(L^2\) energy, which are controlled through the whole induction. The induction leads to one inequality for \(n\) transversal waves. For \(n=3\) this inequality is proved for all \(p<4\): the heat flow gives a gain of a power for waves with little mass in every slab of one direction and for pairs of waves whose frequencies are concentrated in small cubes; what remains lives at one scale and is estimated with the \(L^4\) theorem of Lai and Xu, whose proof is included.\par}
 
-\paragraph{What remains open} The range \(p_*+\varepsilon_n\le p<p_c\) for \(n\ge3\), and other hypersurfaces. For \(n=3\) the proof reduces the whole range \(p<4\) to one inequality for three transversal waves.
+\paragraph{What remains open} The range \(p_*+\varepsilon_n\le p<p_c\) for \(n\ge4\), and other hypersurfaces. For \(n\ge4\) the induction on the rank cannot reach \(p_c\): its last step needs \(p<\frac{2(n-1)}{n-2}\), and this number is smaller than \(p_c\).
 
-{\sloppy The proof is written up in the paper ``Lossless \(\ell^2\) decoupling for the paraboloid in a part of the subcritical range'' (29 pages, 2026, \texttt{papers/}\allowbreak\texttt{p344-}\allowbreak\texttt{lossless-}\allowbreak\texttt{subcritical-}\allowbreak\texttt{decoupling-}\allowbreak\texttt{paraboloid.pdf}). It was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The two reports of the auditor are in the folder \texttt{source/hunt-2026-12-29/targets/p344} of this collection.\par}
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proof in dimension 3 and the reports of the three auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p344} of this collection (\texttt{NOTE-DIMENSION-3.md}). The second statement is written up in the paper ``Lossless \(\ell^2\) decoupling for the paraboloid in a part of the subcritical range'' (29 pages, 2026, \texttt{papers/}\allowbreak\texttt{p344-}\allowbreak\texttt{lossless-}\allowbreak\texttt{subcritical-}\allowbreak\texttt{decoupling-}\allowbreak\texttt{paraboloid.pdf}); the two reports of its auditor are in the same folder.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

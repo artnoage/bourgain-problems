@@ -1,0 +1,5 @@
+q=1.1: eta=1.6e-03 mu1=8.1e-05 C1=222: min eigenvalue of [LHS + C1 X_j^2 (or Y_j^2) + C2 mu1^2 s^2] = 2.890e-06
+q=1.5: eta=5.0e-04 mu1=2.5e-05 C1=400: min eigenvalue of [LHS + C1 X_j^2 (or Y_j^2) + C2 mu1^2 s^2] = 4.933e-07
+q=1.9: eta=2.0e-05 mu1=1.0e-06 C1=2000: min eigenvalue of [LHS + C1 X_j^2 (or Y_j^2) + C2 mu1^2 s^2] = 3.925e-09
+control, C1=0, a=b large: min eigenvalue -0.37501250031231254 (negative as expected: q/2+q/2>1)
+finite difference check of the formula for (d_t-Lap)Psi, max rel. error: 0.0005320989834349845
