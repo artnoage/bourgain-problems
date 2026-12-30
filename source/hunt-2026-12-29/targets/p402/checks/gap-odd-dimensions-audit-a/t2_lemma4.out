@@ -1,0 +1,36 @@
+random tests: 54000  worst dist*g/eps (claim <=2): 1.0000   worst min(a,b)/(g+eps) (claim <=1/sqrt2=.7071): 0.707106
+climb d=2 l=1 eps0=0.1: worst ratio 0.7071 at g=1 eps=1
+climb d=2 l=1 eps0=0.01: worst ratio 0.5598 at g=1 eps=0.803
+climb d=2 l=1 eps0=0.0001: worst ratio 0.5000 at g=1 eps=0.00736
+climb d=2 l=1 eps0=1e-06: worst ratio 0.5000 at g=1 eps=4.46e-06
+climb d=3 l=1 eps0=0.1: worst ratio 1.0000 at g=0.2338 eps=0.234
+climb d=3 l=1 eps0=0.01: worst ratio 1.0000 at g=0.04463 eps=0.0446
+climb d=3 l=1 eps0=0.0001: worst ratio 1.0000 at g=0.0004437 eps=0.000132
+climb d=3 l=1 eps0=1e-06: worst ratio 1.0000 at g=0.0003397 eps=1.79e-06
+climb d=3 l=2 eps0=0.1: worst ratio 1.0000 at g=0.2915 eps=0.292
+climb d=3 l=2 eps0=0.01: worst ratio 1.0000 at g=0.02931 eps=0.0293
+climb d=3 l=2 eps0=0.0001: worst ratio 1.0000 at g=0.001801 eps=0.000455
+climb d=3 l=2 eps0=1e-06: worst ratio 1.0000 at g=0.00341 eps=2.9e-06
+climb d=4 l=2 eps0=0.1: worst ratio 0.9997 at g=0.5213 eps=0.252
+climb d=4 l=2 eps0=0.01: worst ratio 0.9998 at g=0.1523 eps=0.0286
+climb d=4 l=2 eps0=0.0001: worst ratio 0.9998 at g=0.3152 eps=0.000341
+climb d=4 l=2 eps0=1e-06: worst ratio 0.9997 at g=0.9991 eps=2.35e-06
+climb d=5 l=2 eps0=0.1: worst ratio 1.0000 at g=0.5256 eps=0.526
+climb d=5 l=2 eps0=0.01: worst ratio 0.9994 at g=0.343 eps=0.0252
+climb d=5 l=2 eps0=0.0001: worst ratio 0.9988 at g=0.5603 eps=0.000333
+climb d=5 l=2 eps0=1e-06: worst ratio 0.9988 at g=0.8635 eps=2.81e-06
+climb d=5 l=3 eps0=0.1: worst ratio 1.0000 at g=0.4597 eps=0.46
+climb d=5 l=3 eps0=0.01: worst ratio 1.0000 at g=0.04263 eps=0.0426
+climb d=5 l=3 eps0=0.0001: worst ratio 0.9999 at g=0.1194 eps=0.000334
+climb d=5 l=3 eps0=1e-06: worst ratio 0.9999 at g=0.1848 eps=4.09e-06
+climb d=7 l=3 eps0=0.1: worst ratio 1.0000 at g=0.7953 eps=0.795
+climb d=7 l=3 eps0=0.01: worst ratio 0.9973 at g=0.553 eps=0.0442
+climb d=7 l=3 eps0=0.0001: worst ratio 0.9980 at g=0.8774 eps=0.000552
+climb d=7 l=3 eps0=1e-06: worst ratio 0.9982 at g=0.7288 eps=5.42e-06
+climb d=7 l=4 eps0=0.1: worst ratio 1.0000 at g=0.6774 eps=0.677
+climb d=7 l=4 eps0=0.01: worst ratio 0.9984 at g=0.9306 eps=0.0586
+climb d=7 l=4 eps0=0.0001: worst ratio 0.9995 at g=0.09623 eps=0.000439
+climb d=7 l=4 eps0=1e-06: worst ratio 0.9990 at g=0.4978 eps=4.25e-06
+max over climbs: 1.0000
+eps=0: max dist(e,lines)*g = 3.62e-14 (double precision)
+multiplicity >=2: min eps/g found = 1.0000 (theory: >=1)

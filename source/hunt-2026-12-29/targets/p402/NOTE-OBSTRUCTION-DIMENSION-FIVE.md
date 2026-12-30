@@ -2,7 +2,7 @@
 
 # An obstruction to the method in dimension d ≥ 5: three mutually linked spheres
 
-30 December 2026. This note belongs to [D3] = `NOTE-GAP-DIMENSION-THREE.md` in this folder, where a gap that depends only on δ is proved for d=3. It explains why the proof there, and every argument that bounds the iterated sum (8.2) of [D3] by estimating classes of words separately, cannot give for d ≥ 5 and small δ (0<δ ≤ 1; more generally 0<δ ≤ ⌊(d−2)/3⌋, see 4.5) a gap that depends only on δ, unless one proves a new kind of estimate: uniform cancellation in *short* sums over Fuchsian groups (elements g with λ_g:=1/cosh d(o,go)≈T^{-θ}, ½<θ<1−c(δ) with some c(δ)>0, see 4.1). We say nothing about proofs of another kind. **It is not a counterexample:** we do not show that the gap degenerates for some family of groups.
+30 December 2026. This note belongs to [D3] = `NOTE-GAP-DIMENSION-THREE.md` in this folder, where a gap that depends only on δ is proved for d=3. It explains why the proof there, and every argument that bounds the iterated sum (8.2) of [D3] by estimating classes of words separately, cannot give for d ≥ 5 and small δ (0<δ ≤ 1; more generally 0<δ ≤ ⌊(d−2)/3⌋, see 4.5) a gap that depends only on δ, unless one proves a new kind of estimate: uniform cancellation in *short* sums over Fuchsian groups (elements g with λ_g:=1/cosh d(o,go)≈T^{-θ}, ½<θ<1−c(δ) with some c(δ)>0, see 4.1); for δ>1 the short sums are over the groups of 4.5 that act on the three spheres. We say nothing about proofs of another kind. **It is not a counterexample:** we do not show that the gap degenerates for some family of groups.
 
 ## 1. Notation
 

@@ -1,0 +1,25 @@
+derivative (1.2)                         max error 8.92e-37
+inverse                                  max error 1.19e-60
+composition (1.5) map                    max error 3.26e-61
+composition (1.5) derivative             max error 2.29e-60
+(1.5) p,q                                max error 2.33e-61
+tilde: G v(x) = |g'|^-1 v(gx)            max error 1.21e-59
+tilde preserves form                     max error 5.2e-59
+B(v,v) = |x-y|^2                         max error 6.22e-61
+(1.6)(iii)                               max error 2.67e-60
+(1.6)(iv)                                max error 1.03e-60
+(1.6)(i)                                 max error 3.06e-60
+(1.6)(ii)                                max error 7.82e-61
+L3a: dir(L,y)=U                          max error 6.6e-61
+L3a: dir(L,x)=R_{x-y}U                   max error 6.24e-61
+L3a: dir(gL,gx)=O R dir(L,x)             max error 8.26e-59
+Lemma 1 (w=0)                            max error 1.65e-60
+Lemma 1: J(X-q)=z                        max error 8.45e-61
+(4.9)                                    max error 9.33e-61
+(4.8) identity                           max error 1.47e-60
+L3d identity                             max error 1.32e-60
+[C](2.5)                                 max error 1.65e-61
+tilde of inverse = inverse of tilde      max error 1.06e-57
+[C] B(v(z),w_{i+1,j})                    max error 4.75e-62
+[C] |p_h-q_g|^2 = lam lam/lam            max error 6.22e-61
+all below 1e-40 (derivative: 1e-18): True
