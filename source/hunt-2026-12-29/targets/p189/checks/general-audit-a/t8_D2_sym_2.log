@@ -1,0 +1,8 @@
+KIND sym
+D=2 N=3721 R=30 d=3 B=60.0 seed=2 m=4: S=[454, 455, 1069] centres=[(-11, 3), (11, -3), (11, 14)] z=(20, -5) steps=9
+   gamma=7.277e-07 sigma=5.295e-13 sigma1=1.324e-13 eta(4.9)=5.365e-08 Q5(double)=1.33e-02  N^.5*eta=3.27e-06  sigma1^2 gamma^4=4.91e-51  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=454: E-lam=-5.526812e-83  c/(v_j-V_z)=-5.526812e-83  |diff|/bound=3.24e-14  c_j=3.165e-81  v_j=-44.652967  Phi(lam~)=-44.652967 resid=6.7e-200,4.6e-201,3.2e-203
+   i=455: E-lam=-4.655239e-25  c/(v_j-V_z)=-4.655239e-25  |diff|/bound=3.24e-14  c_j=2.666e-23  v_j=-44.648911  Phi(lam~)=-44.648911 resid=1.0e-198,7.8e-200,5.8e-198
+   i=1069: E-lam=-2.370036e-61  c/(v_j-V_z)=-2.370036e-61  |diff|/bound=2.99e-14  c_j=8.989e-60  v_j=-25.312558  Phi(lam~)=-25.312558 resid=2.6e-197,3.2e-204,6.0e-200
+   ALL OK  time 39s

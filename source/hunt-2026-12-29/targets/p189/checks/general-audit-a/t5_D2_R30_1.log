@@ -1,0 +1,6 @@
+D=2 N=3721 R=30 d=3 B=40.0 seed=1 m=4: S=[195, 2338] centres=[(3, -5), (8, 1)] z=(17, -2) steps=9
+   gamma=3.217e-06 sigma=1.035e-11 sigma1=2.588e-12 eta(4.9)=1.779e-05 Q5(double)=3.83e-02  N^.5*eta=1.09e-03  sigma1^2 gamma^4=7.18e-46  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=195: E-lam=-3.224396e-37  c/(v_j-V_z)=-3.224396e-37  |diff|/bound=5.76e-13  c_j=1.957e-35  v_j=-36.382555  Phi(lam~)=-36.382555 resid=1.0e-202,1.0e-202,1.2e-199
+   i=2338: E-lam=-8.667143e-18  c/(v_j-V_z)=-8.667143e-18  |diff|/bound=3.54e-12  c_j=9.817e-17  v_j=12.975354  Phi(lam~)=12.975360 resid=4.0e-201,6.7e-202,2.8e-203
+   ALL OK  time 40s

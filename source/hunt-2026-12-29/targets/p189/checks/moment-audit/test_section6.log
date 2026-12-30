@@ -1,0 +1,11 @@
+A: max residual of P-equation and (6.2): 2.220446049250313e-16 ; max(|Re R|-bound (6.3)) = -6.604910477831595e-05
+B: (6.4) holds: True  largest ratio lhs/rhs: 0.7245813353836162
+C1: eps=0.2, b=10.0, Delta=20.0: X_2(t)/t = 0.06869;  sqrt2*eps*J1(b/Delta) = 0.06852
+C1: eps=0.2, b=20.0, Delta=20.0: X_2(t)/t = 0.12448;  sqrt2*eps*J1(b/Delta) = 0.12447
+C1: eps=0.1, b=4.0, Delta=20.0: X_2(t)/t = 0.01413;  sqrt2*eps*J1(b/Delta) = 0.01407
+C2: Phi=0, eps=1.0: X_2(t)/t = 0.13957;  2*sqrt2*eps^2/Delta = 0.14142
+C2: Phi=0, eps=0.5: X_2(t)/t = 0.03515;  2*sqrt2*eps^2/Delta = 0.03536
+D: Cauchy, a=1: min over dyadic (A,n) of T_A(n)/(claimed size) = 1.203
+D: a=1/2: min over dyadic (A,n) of T_A(n)/(claimed size) = 2.493
+D: a=1/4: min over dyadic (A,n) of T_A(n)/(claimed size) = 1.726
+exit 0

@@ -1,0 +1,11 @@
+(b) |E_i-e_i|/(2 zeta)                                  worst ratio 0.1872   OK
+(c) identity phi(z+J+1)=M' phi(z+J)                     worst ratio 3.329e-82   OK
+(c) |M'| gamma/2 (if zeta<=gamma/8)                     worst ratio 0.0   OK
+(c) |M-M'| / (4 zeta gamma^-2) (if zeta<=gamma/8)       worst ratio 0.0   OK
+(d) identity                                            worst ratio 6.41e-82   OK
+(3.4) identity                                          worst ratio 7.068e-88   OK
+(3.5) bound/|c'|                                        worst ratio 2.456e-21   OK
+
+real	0m44.405s
+user	0m44.378s
+sys	0m0.020s

@@ -1,0 +1,115 @@
+--- D=1 p=1 K=1 r=2 R=32 box s=36 n=73 W=60 |I|=5 |bd I|=2 theta=5.23e-03 kappa=9.97e-02 #mon J: [1296, 133452]
+    max |diag coeff| J_1: 0.0
+    antisym defect J_1: 0.0
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 1.67e-08
+    J_{j+1} polynomial = formula (6.9): 1.50e-15
+    (6.4) relative defect: 4.54e-09
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 1.20e-12
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 1.8e-16, '|E0| / [2 sqrt(2D) n nu theta]': 2.3e-49, '(6.3) |e_i|': 2.6e-47, '|U_1| / (||U|| a^2q)': 1e-05, '|F_1| bound': 2.2e-16, '|G_1| bound': 1.3e-53}
+    ALL BOUNDS OK
+--- D=1 p=1 K=2 r=1 R=24 box s=30 n=61 W=20 |I|=6 |bd I|=2 theta=1.89e-01 kappa=8.58e-01 #mon J: [52, 932, 13106]
+    max |diag coeff| J_1: 0.0
+    antisym defect J_1: 0.0
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    max |diag coeff| J_2: 1.734723475976807e-18
+    antisym defect J_2: 2.0816681711721685e-17
+    J_2 consists of 2-local monomials: True
+    bidegree J_2 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 1.32e-09
+    J_{j+1} polynomial = formula (6.9): 1.73e-14
+    (6.4) relative defect: 1.33e-09
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 3.31e-13
+    d/dt U_2 = -J_2 + J_3 + F_2 + G_2, relative defect: 1.50e-12
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 3.3e-14, '|E0| / [2 sqrt(2D) n nu theta]': 4.9e-28, '(6.3) |e_i|': 1.5e-21, '|U_1| / (||U|| a^2q)': 3.7e-06, '|F_1| bound': 1.7e-15, '|G_1| bound': 1.2e-28, '|U_2| / (||U|| a^2q)': 6.9e-09, '|F_2| bound': 9.9e-18, '|G_2| bound': 3.6e-31}
+    ALL BOUNDS OK
+--- D=1 p=1 K=3 r=1 R=32 box s=38 n=77 W=60 |I|=6 |bd I|=2 theta=6.61e-02 kappa=1.12e-02 #mon J: [52, 932, 13106, 165762]
+    max |diag coeff| J_1: 0.0
+    antisym defect J_1: 0.0
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    max |diag coeff| J_2: 1.6940658945086007e-21
+    antisym defect J_2: 5.421010862427522e-20
+    J_2 consists of 2-local monomials: True
+    bidegree J_2 = (pj+1,pj+1): True
+    max |diag coeff| J_3: 1.7205356741102976e-22
+    antisym defect J_3: 1.6517142471458857e-20
+    J_3 consists of 3-local monomials: True
+    bidegree J_3 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 5.37e-08
+    J_{j+1} polynomial = formula (6.9): 1.56e-13
+    (6.4) relative defect: 4.08e-08
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 2.74e-14
+    d/dt U_2 = -J_2 + J_3 + F_2 + G_2, relative defect: 4.17e-13
+    d/dt U_3 = -J_3 + J_4 + F_3 + G_3, relative defect: 4.45e-12
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 7.3e-15, '|E0| / [2 sqrt(2D) n nu theta]': 4.2e-55, '(6.3) |e_i|': 3.5e-40, '|U_1| / (||U|| a^2q)': 3.5e-06, '|F_1| bound': 4e-16, '|G_1| bound': 1e-61, '|U_2| / (||U|| a^2q)': 3.2e-09, '|F_2| bound': 1.7e-19, '|G_2| bound': 8.8e-64, '|U_3| / (||U|| a^2q)': 2.4e-11, '|F_3| bound': 1.3e-21, '|G_3| bound': 1.5e-68}
+    ALL BOUNDS OK
+--- D=1 p=2 K=1 r=1 R=16 box s=20 n=41 W=60 |I|=3 |bd I|=2 theta=6.55e-02 kappa=1.33e+01 #mon J: [166, 7794]
+    max |diag coeff| J_1: 5.293955920339377e-22
+    antisym defect J_1: 2.0328790734103208e-20
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 8.34e-08
+    J_{j+1} polynomial = formula (6.9): 2.83e-15
+    (6.4) relative defect: 4.36e-08
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 1.66e-13
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 8.7e-18, '|E0| / [2 sqrt(2D) n nu theta]': 5.3e-29, '(6.3) |e_i|': 1.8e-23, '|U_1| / (||U|| a^2q)': 1.8e-06, '|F_1| bound': 5.4e-19, '|G_1| bound': 1.6e-31}
+    ALL BOUNDS OK
+--- D=1 p=2 K=2 r=1 R=24 box s=28 n=57 W=60 |I|=3 |bd I|=2 theta=6.37e-02 kappa=4.70e-01 #mon J: [166, 7794, 274580]
+    max |diag coeff| J_1: 2.168404344971009e-19
+    antisym defect J_1: 4.336808689942018e-19
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    max |diag coeff| J_2: 2.501436058188485e-19
+    antisym defect J_2: 4.9873299934333204e-18
+    J_2 consists of 2-local monomials: True
+    bidegree J_2 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 2.30e-06
+    J_{j+1} polynomial = formula (6.9): 3.15e-14
+    (6.4) relative defect: 1.79e-06
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 1.65e-12
+    d/dt U_2 = -J_2 + J_3 + F_2 + G_2, relative defect: 1.35e-12
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 1.3e-18, '|E0| / [2 sqrt(2D) n nu theta]': 7.6e-38, '(6.3) |e_i|': 2.2e-29, '|U_1| / (||U|| a^2q)': 1.3e-07, '|F_1| bound': 2.9e-21, '|G_1| bound': 6e-44, '|U_2| / (||U|| a^2q)': 1.1e-11, '|F_2| bound': 1.8e-25, '|G_2| bound': 3.7e-48}
+    ALL BOUNDS OK
+--- D=1 p=3 K=1 r=1 R=16 box s=20 n=41 W=60 |I|=1 |bd I|=2 theta=6.44e-02 kappa=1.36e+01 #mon J: [398, 35692]
+    max |diag coeff| J_1: 2.168404344971009e-19
+    antisym defect J_1: 4.336808689942018e-19
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 6.65e-05
+    J_{j+1} polynomial = formula (6.9): 9.68e-14
+    (6.4) relative defect: 3.67e-05
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 2.23e-13
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 7.2e-21, '|E0| / [2 sqrt(2D) n nu theta]': 3.4e-29, '(6.3) |e_i|': 4.1e-26, '|U_1| / (||U|| a^2q)': 9e-09, '|F_1| bound': 7.1e-24, '|G_1| bound': 5.5e-35}
+    ALL BOUNDS OK
+TOTAL: True
+
+real	7m16.410s
+user	5m58.274s
+sys	0m45.955s

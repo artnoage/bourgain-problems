@@ -1,0 +1,7 @@
+KIND twolevel
+D=1 N=661 R=330 d=40 B=8.0 seed=1 m=3: S=[28, 314] centres=[(-52,), (-118,)] z=(68,) steps=106
+   gamma=6.971e-06 sigma=4.860e-11 sigma1=1.403e-11 eta(4.9)=5.227e-34 Q5(double)=6.08e-11  N^.5*eta=1.34e-32  sigma1^2 gamma^4=4.65e-43  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=28: E-lam=-1.957996e-114  c/(v_j-V_z)=-1.957996e-114  |diff|/bound=5.52e-12  c_j=1.806e-113  v_j=-5.308658  Phi(lam~)=-5.308658 resid=0.0e+00,0.0e+00,0.0e+00
+   i=314: E-lam=-5.722383e-169  c/(v_j-V_z)=-5.722383e-169  |diff|/bound=5.68e-12  c_j=3.427e-168  v_j=-2.072368  Phi(lam~)=-2.072368 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 134s

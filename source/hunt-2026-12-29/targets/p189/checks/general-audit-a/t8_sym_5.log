@@ -1,0 +1,7 @@
+KIND sym
+D=1 N=661 R=330 d=40 B=8.0 seed=5 m=4: S=[376, 375] centres=[(100,), (-100,)] z=(220,) steps=106
+   gamma=1.268e-05 sigma=1.607e-10 sigma1=4.017e-11 eta(4.9)=1.174e-33 Q5(double)=1.65e-17  N^.5*eta=3.02e-32  sigma1^2 gamma^4=4.17e-41  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=376: E-lam=1.294689e-104  c/(v_j-V_z)=1.294689e-104  |diff|/bound=2.40e-11  c_j=1.117e-103  v_j=1.155902  Phi(lam~)=1.155902 resid=0.0e+00,0.0e+00,0.0e+00
+   i=375: E-lam=1.584333e-282  c/(v_j-V_z)=1.584333e-282  |diff|/bound=2.41e-11  c_j=1.366e-281  v_j=1.149065  Phi(lam~)=1.149065 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 5s

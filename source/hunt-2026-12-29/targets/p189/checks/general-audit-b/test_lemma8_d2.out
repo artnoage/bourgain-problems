@@ -1,0 +1,37 @@
+    (J_2 not expanded: about 5.8e+07 terms; it is evaluated by formula (6.9) only)
+--- D=2 p=1 K=1 r=1 R=16 box s=20 n=1681 W=400 |I|=9 |bd I|=23 theta=6.53e-02 kappa=2.29e-01 #mon J: [20158]
+    max |diag coeff| J_1: 0.0
+    antisym defect J_1: 0.0
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 2.81e-07
+    J_{j+1} polynomial = formula (6.9): 0.00e+00
+    (6.4) relative defect: 3.22e-07
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 1.47e-13
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 1.2e-25, '|E0| / [2 sqrt(2D) n nu theta]': 3e-20, '(6.3) |e_i|': 7.2e-17, '|U_1| / (||U|| a^2q)': 8e-10, '|F_1| bound': 3.5e-26, '|G_1| bound': 1.3e-26}
+    ALL BOUNDS OK
+    (J_2 not expanded: about 4.1e+07 terms; it is evaluated by formula (6.9) only)
+--- D=2 p=1 K=1 r=1 R=16 box s=20 n=1681 W=100 |I|=5 |bd I|=19 theta=1.64e-01 kappa=8.15e-04 #mon J: [14126]
+    max |diag coeff| J_1: 0.0
+    antisym defect J_1: 0.0
+    J_1 consists of 1-local monomials: True
+    bidegree J_1 = (pj+1,pj+1): True
+    norms: ||J_1|| <= 2 lam n^{p+2}: True
+    norms: ||U_j|| <= 2/kappa ||J_j||: True
+    norms: ||J_{j+1}|| <= Gamma ||J_j||: True
+    norms: ||J_{j+1}|| <= 2 q_j lam n^{p+1} ||U_j||: True
+    (6.11) relative defect: 1.49e-08
+    J_{j+1} polynomial = formula (6.9): 0.00e+00
+    (6.4) relative defect: 9.80e-09
+    d/dt U_1 = -J_1 + J_2 + F_1 + G_1, relative defect: 2.87e-13
+    ratios value/bound (must be <= 1): {'|J-J_1| / [4(p+1) lam n^{p+3} theta a^{2p+2}]': 2e-24, '|E0| / [2 sqrt(2D) n nu theta]': 4.8e-20, '(6.3) |e_i|': 9.1e-16, '|U_1| / (||U|| a^2q)': 8.9e-09, '|F_1| bound': 3.6e-24, '|G_1| bound': 9.1e-25}
+    ALL BOUNDS OK
+TOTAL: True
+
+real	6m18.694s
+user	13m22.685s
+sys	0m15.289s

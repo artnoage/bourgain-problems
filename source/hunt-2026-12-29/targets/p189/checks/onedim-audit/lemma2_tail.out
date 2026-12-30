@@ -1,0 +1,14 @@
+== lower tail, q=2, J=8, energies +-0.5, M=+-0.4, V uniform on [-B,B] ==
+ B=0.2  samples 4000000  min s = 1.917e-02
+   quantiles: ['P=1e-06: 0.0289', 'P=1e-05: 0.0408', 'P=1e-04: 0.0615', 'P=1e-03: 0.0937', 'P=1e-02: 0.146', 'P=1e-01: 0.236']
+   local tail exponents d log P / d log s: [6.69, 5.62, 5.47, 5.22, 4.79]
+ B=1.0  samples 4000000  min s = 8.531e-02
+   quantiles: ['P=1e-06: 0.146', 'P=1e-05: 0.217', 'P=1e-04: 0.318', 'P=1e-03: 0.457', 'P=1e-02: 0.607', 'P=1e-01: 0.892']
+   local tail exponents d log P / d log s: [5.84, 6.05, 6.35, 8.07, 5.98]
+== minimisation of s over v in [-1,1]^(J-1), Nelder-Mead/L-BFGS from random starts ==
+ q=2 J=8 generic  log10 of the minima found: [-7.69, -7.57, -7.43, -0.86, -0.57, -0.56]
+ q=2 J=8 +-pairs  log10 of the minima found: [-10.44, -7.79, -7.69, -7.66, -7.66, -7.66]
+ q=3 J=12 generic  log10 of the minima found: [-6.5, -1.55, -1.55, -1.55, -1.53, -1.51]
+ q=3 J=12 +-pairs  log10 of the minima found: [-9.87, -7.64, -7.33, -7.29, -7.14, -6.93]
+ q=4 J=24 generic  log10 of the minima found: [-1.32, -1.22, -1.17, -1.14, -1.11, -1.07]
+ q=4 J=24 +-pairs  log10 of the minima found: [-9.24, -1.54, -1.09, -1.04, -0.9, -0.86]

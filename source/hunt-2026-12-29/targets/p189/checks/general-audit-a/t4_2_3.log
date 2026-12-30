@@ -1,0 +1,10 @@
+D=2 N=121 d=1 B=9.0 seed=3: S=[50, 95, 82, 98], centres=[(-4, -3), (-2, -5), (-4, -2), (-2, -2)], z=(1, -5), steps=2, |phi_i1(z)|=0.22736
+   gamma (actual) = 0.0035406  eta_loc = 0.22736
+Traceback (most recent call last):
+  File "t4_lemma5.py", line 84, in <module>
+    c = [sum(Q1[id1[w], l] for w in Y) ** 2 for l in range(N - 1)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "t4_lemma5.py", line 84, in <genexpr>
+    c = [sum(Q1[id1[w], l] for w in Y) ** 2 for l in range(N - 1)]
+                ~~~^^^
+KeyError: (1, -6)

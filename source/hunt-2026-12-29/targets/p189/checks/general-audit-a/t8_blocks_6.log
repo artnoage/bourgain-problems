@@ -1,0 +1,7 @@
+KIND blocks
+D=1 N=661 R=330 d=40 B=8.0 seed=6 m=4: S=[504, 102] centres=[(-79,), (95,)] z=(215,) steps=96
+   gamma=5.962e-07 sigma=3.554e-13 sigma1=8.885e-14 eta(4.9)=5.280e-29 Q5(double)=1.73e-05  N^.5*eta=1.36e-27  sigma1^2 gamma^4=9.97e-52  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=504: E-lam=-6.002463e-189  c/(v_j-V_z)=-6.002463e-189  |diff|/bound=5.50e-14  c_j=1.190e-190  v_j=3.645857  Phi(lam~)=3.645857 resid=0.0e+00,0.0e+00,0.0e+00
+   i=102: E-lam=-8.387718e-85  c/(v_j-V_z)=-8.387718e-85  |diff|/bound=2.15e-12  c_j=1.115e-84  v_j=2.336129  Phi(lam~)=2.336129 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 5s

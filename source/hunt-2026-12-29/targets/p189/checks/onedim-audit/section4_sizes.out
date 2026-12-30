@@ -1,0 +1,123 @@
+p=1 C_*=1.0 g=0.05
+   L=1e4   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e5   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=1 C_*=1.0 g=1.0
+   L=1e4   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e5   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=1 C_*=20.0 g=0.05
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 35/38 ok fails: K>=9; 7.2 T>=mu^{-2}; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=1 C_*=20.0 g=1.0
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 35/38 ok fails: K>=9; 7.2 T>=mu^{-2}; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=2 C_*=1.0 g=0.05
+   L=1e4   [G]: 32/38 ok fails: K>=9; L10 T*2 lam n^{p+3} mu varpi^K; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e5   [G]: 35/38 ok fails: K>=9; 7.2 T>=mu^{-2}; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=2 C_*=1.0 g=1.0
+   L=1e4   [G]: 32/38 ok fails: K>=9; L10 T*2 lam n^{p+3} mu varpi^K; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 10/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; (4.3) p0<=R^{-3/2}; L2 (6R+3)p0<=p_D
+   L=1e5   [G]: 35/38 ok fails: K>=9; 7.2 T>=mu^{-2}; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=2 C_*=20.0 g=0.05
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=2 C_*=20.0 g=1.0
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=5 C_*=1.0 g=0.05
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=5 C_*=1.0 g=1.0
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]: 33/38 ok fails: K>=9; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e6   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=5 C_*=20.0 g=0.05
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 32/38 ok fails: K>=9; L10 T*2 lam n^{p+3} mu varpi^K; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+p=5 C_*=20.0 g=1.0
+   L=1e4   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e5   [G]:  0/ 1 ok fails: K>=1 | [M]:  0/ 1 ok fails: K>=1
+   L=1e6   [G]: 32/38 ok fails: K>=9; L10 T*2 lam n^{p+3} mu varpi^K; 7.2 T_{j+1}>=2T_j; 7.2 T>=mu^{-2}; 7.2 (7.3) q=1; 7.3 20 nu/T<mu^2 | [M]: 11/14 ok fails: K>=3; (4.3) 16K^2L/g<=R<=40K^2L/g<=L^3; L2 (6R+3)p0<=p_D
+   L=1e8   [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e10  [G]: 38/38 ok  | [M]: 13/14 ok fails: L2 (6R+3)p0<=p_D
+   L=1e14  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e20  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e30  [G]: 38/38 ok  | [M]: 14/14 ok 
+   L=1e60  [G]: 38/38 ok  | [M]: 14/14 ok 
+negative control: K = c_0 L/log L (one power of log L too large)
+   L=1e14 ['(4.2) C_* m log m log R<=L/4'] ['(4.3) R>=L/4>=C_* m log m log R']
+   L=1e30 ['(4.2) C_* m log m log R<=L/4'] ['(4.3) R>=L/4>=C_* m log m log R']

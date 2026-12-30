@@ -1,0 +1,8 @@
+D=1 N=661 R=330 d=40 B=6.0 seed=3 m=4: S=[561, 562, 548, 409] centres=[(-60,), (87,), (72,), (-112,)] z=(207,) steps=105
+   gamma=7.137e-05 sigma=5.094e-09 sigma1=1.274e-09 eta(4.9)=1.369e-38 Q5(double)=8.60e-12  N^.5*eta=3.52e-37  sigma1^2 gamma^4=4.21e-35  R>=8d+6: True
+   hypothesis (4.7) with C_1=1000 for the measured numbers: False
+   i=561: E-lam=4.245912e-241  c/(v_j-V_z)=4.245912e-241  |diff|/bound=5.83e-10  c_j=1.561e-240  v_j=4.030881  Phi(lam~)=4.030881 resid=0.0e+00,0.0e+00,0.0e+00
+   i=562: E-lam=2.076462e-112  c/(v_j-V_z)=2.076462e-112  |diff|/bound=5.83e-10  c_j=7.643e-112  v_j=4.035473  Phi(lam~)=4.035473 resid=0.0e+00,0.0e+00,0.0e+00
+   i=548: E-lam=3.443808e-119  c/(v_j-V_z)=3.443808e-119  |diff|/bound=5.85e-10  c_j=1.166e-118  v_j=3.740994  Phi(lam~)=3.740994 resid=0.0e+00,0.0e+00,0.0e+00
+   i=409: E-lam=6.075224e-234  c/(v_j-V_z)=6.075224e-234  |diff|/bound=7.03e-10  c_j=4.168e-234  v_j=1.040626  Phi(lam~)=1.040626 resid=0.0e+00,0.0e+00,0.0e+00
+   ALL OK  time 18s

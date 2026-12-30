@@ -1,0 +1,18 @@
+Lemma 6: D=1 box s=40 R=26 r=2 2Kr=12: trials 40, hypothesis 12Dn theta<=gamma_0 true in 40; max |E_i-E_j|/(3D n^1/2 theta)=3.34e-07, max |r_i|/delta_0=2.38e-09, max |x_j-x_i|/r=0 (<1), injective=True
+Lemma 6: D=1 box s=60 R=36 r=3 2Kr=18: trials 40, hypothesis 12Dn theta<=gamma_0 true in 38; max |E_i-E_j|/(3D n^1/2 theta)=8.68e-07, max |r_i|/delta_0=7.4e-08, max |x_j-x_i|/r=0 (<1), injective=True
+Lemma 6: D=2 box s=12 R=8 r=1 2Kr=4: trials 6, hypothesis 12Dn theta<=gamma_0 true in 5; max |E_i-E_j|/(3D n^1/2 theta)=1.4e-07, max |r_i|/delta_0=7.58e-09, max |x_j-x_i|/r=0 (<1), injective=True
+Lemma 6: D=2 box s=14 R=10 r=2 2Kr=4: trials 6, hypothesis 12Dn theta<=gamma_0 true in 2; max |E_i-E_j|/(3D n^1/2 theta)=3.91e-08, max |r_i|/delta_0=3.96e-09, max |x_j-x_i|/r=0 (<1), injective=True
+Lemma 6: D=3 box s=6 R=4 r=1 2Kr=2: trials 3, hypothesis 12Dn theta<=gamma_0 true in 3; max |E_i-E_j|/(3D n^1/2 theta)=0.000322, max |r_i|/delta_0=4.46e-06, max |x_j-x_i|/r=0 (<1), injective=True
+(6.8): D=1 p=1 n=41 r=1 theta=6.40e-02: sum|J-J_1 terms|/bound=1.22e-08, max_i sum|h_i-h_i^o terms|/bound=1.16e-06
+(6.8): D=1 p=1 n=41 r=2 theta=2.71e-03: sum|J-J_1 terms|/bound=1.8e-09, max_i sum|h_i-h_i^o terms|/bound=5.65e-07
+(6.8): D=1 p=1 n=61 r=3 theta=8.77e-02: sum|J-J_1 terms|/bound=6.08e-13, max_i sum|h_i-h_i^o terms|/bound=1.05e-07
+5.3: D=1 p0=0.3: 300 inner sets, all outer *-boundaries good; skipped (cluster reaches the edge) 0; with holes 300; max excess radius 4
+5.3: D=2 p0=0.1: 300 inner sets, all outer *-boundaries good; skipped (cluster reaches the edge) 0; with holes 1; max excess radius 5
+5.3: D=2 p0=0.25: 299 inner sets, all outer *-boundaries good; skipped (cluster reaches the edge) 1; with holes 3; max excess radius 20
+5.3: D=3 p0=0.05: 55 inner sets, all outer *-boundaries good; skipped (cluster reaches the edge) 5; with holes 0; max excess radius 6
+(8.3): D=1 n=61 theta=5.24e-03: max of (left - N)/(3 n delta_0) = 1.02e-05, (N - right)/(3 n delta_0) = 4.76e-05  (must be <= 1)
+(8.3): D=2 n=529 theta=3.69e-01: max of (left - N)/(3 n delta_0) = 9.17e-08, (N - right)/(3 n delta_0) = 1.44e-07  (must be <= 1)
+
+real	16m19.876s
+user	47m57.137s
+sys	0m5.760s
