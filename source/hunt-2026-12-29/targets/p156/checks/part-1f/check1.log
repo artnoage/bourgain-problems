@@ -1,0 +1,20 @@
+  V1 iota=(1, 1): singular values of (Psi_0..Psi_3), normalised: [1.5657 0.9594 0.5841 0.5356]
+  V1 iota=(1, 0): singular values of (Psi_0..Psi_3), normalised: [1.4316 1.0963 0.6302 0.593 ]
+  V1 iota=(0, 1): singular values of (Psi_0..Psi_3), normalised: [1.4316 1.0963 0.6302 0.593 ]
+V1: v^(j)(x_*), j=0..3: ['-1.336e-51', '-6.126', '92.45', '502.3'] 
+   errors: 1/f+1/g-c 1.54e-46 | psi1 3.08e-26 psi2 8.93e-28 psi3 2.58e-25 | u=g/f 8.02e-50 | Psi_i=Psi_0 psi_i 7.64e-50
+  V2 iota=(1, 1): singular values of (Psi_0..Psi_3), normalised: [1.5482 0.8806 0.8007 0.4318]
+  V2 iota=(1, 0): singular values of (Psi_0..Psi_3), normalised: [1.3498 1.0921 0.7879 0.6037]
+  V2 iota=(0, 1): singular values of (Psi_0..Psi_3), normalised: [1.3498 1.0921 0.7879 0.6037]
+V2: v^(j)(x_*), j=0..3: ['0.0', '-9.749e-51', '66.17', '882.0'] 
+   errors: 1/f+1/g-c 0.0 | psi1 1.89e-25 psi2 2.12e-25 psi3 5.86e-21 | u=g/f 0 | Psi_i=Psi_0 psi_i 2.15e-51
+  V3 iota=(1, 1): singular values of (Psi_0..Psi_3), normalised: [1.5452 0.9026 0.6777 0.5817]
+  V3 iota=(1, 0): singular values of (Psi_0..Psi_3), normalised: [1.4076 1.0462 0.836  0.4746]
+  V3 iota=(0, 1): singular values of (Psi_0..Psi_3), normalised: [1.4076 1.0462 0.836  0.4746]
+V3: v^(j)(x_*), j=0..3: ['0.0', '-9.749e-51', '66.17', '882.0'] 
+   errors: 1/f+1/g-c 2.74e-48 | psi1 6.13e-25 psi2 1.16e-25 psi3 2.34e-20 | u=g/f 5.35e-51 | Psi_i=Psi_0 psi_i 4.06e-51
+  V4 iota=(1, 1): singular values of (Psi_0..Psi_3), normalised: [1.6604 0.8562 0.6128 0.3668]
+  V4 iota=(1, 0): singular values of (Psi_0..Psi_3), normalised: [1.3506 1.1568 0.7319 0.5497]
+  V4 iota=(0, 1): singular values of (Psi_0..Psi_3), normalised: [1.3506 1.1568 0.7319 0.5497]
+V4: v^(j)(x_*), j=0..3: ['0.0', '-1.276e-101', '1.732e-49', '-1176.0'] 
+   errors: 1/f+1/g-c 0.0 | psi1 5.29e-25 psi2 7.55e-25 psi3 2.09e-21 | u=g/f 0 | Psi_i=Psi_0 psi_i 1.7e-51

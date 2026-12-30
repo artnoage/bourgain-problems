@@ -1,0 +1,48 @@
+24860 parameter sets; violated: none
+   7.3 circle: 4c0>3c0                                            min slack 1.369e-31
+   7.3 |x-x0|+b|y-y0|<lam^-2c0: 3c0>2c0,5Mc0>2c0                  min slack 1.369e-31
+   7.3 lam^{-4Mc0} beats lam^{-5Mc0}                              min slack 1.643e-30
+   7.3 5Mc0<=1/4                                                  min slack 2.500e-01
+   7.3 |I0|: 5Mc0+c0<7Mc0                                         min slack 3.149e-30
+   7.3 M_R/n>=m (n<=2M^2)                                         min slack 0.000e+00
+   7.4 |X|: c2/M>7Mc0                                             min slack 2.136e-29
+   7.4 (3C_R/lam)^{1/M} << lam^{-c2/M}                            min slack 1.000e+00
+   7.5 Neumann: 1-c2>0                                            min slack 1.000e+00
+   (7.5): 2-c2>1                                                  min slack 1.000e+00
+   7.5 replace X by zeta: 1/M-2c2 >= 1/(2M) (needs c2<=1/(4M))    min slack 4.167e-02
+   7.5 1/M>c2                                                     min slack 8.333e-02
+   (7.7): |I0|/(4M^2) >= lam^{-8Mc0}                              min slack 1.643e-30
+   S1 Taylor remainder <= lam^{-1}                                min slack 1.278e+03
+   S1 dim count                                                   min slack 1.024e+04
+   S1 identity: m-1-2d3 >= 1                                      min slack 1.025e+04
+   S1 replacement: c2 d3 <= 1/(4M)                                min slack 2.083e-02
+   S1 end: 8Mc0 < 1/(4Mr0)                                        min slack 2.778e-05
+   S2 W: 2-2c2>0                                                  min slack 2.000e+00
+   S2 1/2 lam^{-c2}>lam^{-2+c2}                                   min slack 2.000e+00
+   S2 error 2-5c2>0                                               min slack 2.000e+00
+   S2 (F.12)                                                      min slack 1.643e-30
+   S3 distance: (c9-4c2)/Ms > c9/(2M)                             min slack 1.256e-10
+   S3 (F.14)                                                      min slack 1.643e-30
+   S3 W: c9/(2M) > 4c2                                            min slack 1.256e-10
+   S3 (F.15) error -2+5c2 <= 8c2-c9/(2M)                          min slack 1.996e+00
+   S3 remainder: (J+1)c9/(2M)-4>=1                                min slack 1.256e-10
+   S3 remainder<= main error                                      min slack 9.961e-01
+   S3 identity: m-4d3-1>=2                                        min slack 0.000e+00
+   S3 replacement: (4d3+8)c2 <= c9/(4M)                           min slack 5.275e-11
+   S3 2 >= c9/(4M)                                                min slack 1.998e+00
+   S3 end: 10Mc0 < c9/(4Mr1)                                      min slack 1.266e-13
+   S4 (F.16)                                                      min slack 9.843e-02
+   S4 (F.17) 4c2<2c9, c9<2c9                                      min slack 3.014e-09
+   S4 (F.18) error A lam^{c9}                                     min slack 4.102e-02
+   S4 (F.18) error A lam^{4c2}                                    min slack 4.167e-02
+   S4 (F.18) error lam^{-2+5c2}                                   min slack 1.750e+00
+   S4 (F.19)                                                      min slack 8.193e+04
+   S4 delta>=lam^{-1}                                             min slack 7.500e-01
+   S4 case1: c12-L(c11+2c9)>=c12/2                                min slack 9.115e-03
+   S4 case1: rho1: c10<=c11                                       min slack 1.729e-04
+   S4 case2: c11-L(c10+2c9)>=c11/2                                min slack 4.304e-05
+   S4 case2: c11<=c12                                             min slack 3.125e-02
+   S4 case3: c10-2Lc9>=c10/2                                      min slack 0.000e+00
+   S4 case3: c10<=c12                                             min slack 3.906e-02
+   S4 case4: c9<=c10                                              min slack 7.204e-07
+   S4 end: 9Mc0 < c9/(2r2)                                        min slack 3.120e-12

@@ -1,0 +1,15 @@
+V1 M_*=1 A=mu iota (1, 1) lam=1e2: (A)*lam^4 150052.0, (B)/A 467.182, roots 12 | lam=1e3: (A)*lam^4 139657.0, (B)/A 556.719, roots 12 | lam=1e4: (A)*lam^4 139546.0, (B)/A 557.693, roots 12
+V1 M_*=1 A=mu iota (1, 0) lam=1e2: (A)*lam^4 1.22849e+6, (B)/A 689.345, roots 12 | lam=1e3: (A)*lam^4 1.03498e+6, (B)/A 1113.69, roots 12 | lam=1e4: (A)*lam^4 1.03268e+6, (B)/A 1119.01, roots 12
+V1 M_*=1 A=mu iota (0, 1) lam=1e2: (A)*lam^4 5876.74, (B)/A 43.6511, roots 12 | lam=1e3: (A)*lam^4 5941.39, (B)/A 43.4717, roots 12 | lam=1e4: (A)*lam^4 5942.04, (B)/A 43.4699, roots 12
+V2 M_*=2 A=mu iota (1, 1) lam=1e2: (A)*lam^4 419277.0, (B)/A 67.676, roots 9 | lam=1e3: (A)*lam^4 435839.0, (B)/A 70.8468, roots 9 | lam=1e4: (A)*lam^4 436010.0, (B)/A 70.8799, roots 9
+V2 M_*=2 A=mu iota (1, 0) lam=1e2: (A)*lam^4 13746.9, (B)/A 530.826, roots 9 | lam=1e3: (A)*lam^4 14599.4, (B)/A 552.297, roots 9 | lam=1e4: (A)*lam^4 14608.0, (B)/A 552.508, roots 9
+V2 M_*=2 A=mu iota (0, 1) lam=1e2: (A)*lam^4 29789.1, (B)/A 53.4806, roots 9 | lam=1e3: (A)*lam^4 31796.8, (B)/A 53.1256, roots 9 | lam=1e4: (A)*lam^4 31818.4, (B)/A 53.1221, roots 9
+V3 M_*=2 A=mu iota (1, 1) lam=1e2: (A)*lam^4 1.71352e+6, (B)/A 67.6018, roots 11 | lam=1e3: (A)*lam^4 1.8241e+6, (B)/A 67.2464, roots 11 | lam=1e4: (A)*lam^4 1.82526e+6, (B)/A 67.2426, roots 11
+V3 M_*=2 A=mu iota (1, 0) lam=1e2: (A)*lam^4 3511.78, (B)/A 63.8997, roots 9 | lam=1e3: (A)*lam^4 3535.48, (B)/A 64.4947, roots 9 | lam=1e4: (A)*lam^4 3535.73, (B)/A 64.5007, roots 9
+V3 M_*=2 A=mu iota (0, 1) lam=1e2: (A)*lam^4 86528.9, (B)/A 95.4297, roots 10 | lam=1e3: (A)*lam^4 86128.1, (B)/A 94.1254, roots 10 | lam=1e4: (A)*lam^4 86124.2, (B)/A 94.1126, roots 10
+V4 M_*=3 A=mu iota (1, 1) lam=1e2: (A)*lam^4 4352.3, (B)/A 71.1797, roots 5 | lam=1e3: (A)*lam^4 4473.96, (B)/A 76.9273, roots 5 | lam=1e4: (A)*lam^4 4475.21, (B)/A 77.0017, roots 5
+V4 M_*=3 A=mu iota (1, 0) lam=1e2: (A)*lam^4 7972.05, (B)/A 60.9887, roots 9 | lam=1e3: (A)*lam^4 8061.02, (B)/A 56.0577, roots 9 | lam=1e4: (A)*lam^4 8061.91, (B)/A 56.0122, roots 9
+V4 M_*=3 A=mu iota (0, 1) lam=1e2: (A)*lam^4 5884.76, (B)/A 20.415, roots 8 | lam=1e3: (A)*lam^4 5881.64, (B)/A 20.4835, roots 8 | lam=1e4: (A)*lam^4 5881.61, (B)/A 20.4842, roots 8
+V4 M_*=3 A=invlam iota (1, 1) lam=1e2: (A)*lam^4 796424.0, (B)/A 0.0116009, roots 12 | lam=1e3: (A)*lam^4 961262.0, (B)/A 0.000158505, roots 12 | lam=1e4: (A)*lam^4 963043.0, (B)/A 2.55348e-5, roots 12
+V4 M_*=3 A=invlam iota (1, 0) lam=1e2: (A)*lam^4 10645.8, (B)/A 0.0472672, roots 12 | lam=1e3: (A)*lam^4 10190.0, (B)/A 0.00460312, roots 12 | lam=1e4: (A)*lam^4 10187.1, (B)/A 0.003287, roots 12
+V4 M_*=3 A=invlam iota (0, 1) lam=1e2: (A)*lam^4 1.1929e+8, (B)/A 0.118174, roots 12 | lam=1e3: (A)*lam^4 9.6629e+7, (B)/A 0.00242127, roots 12 | lam=1e4: (A)*lam^4 9.66101e+7, (B)/A 0.000321997, roots 12

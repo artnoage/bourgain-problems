@@ -1,0 +1,11 @@
+Lemma 9: identities ok (20000 triples)
+8.3: weights ok, min of kappa*e_2/(sum w+1) at the smallest kappa = 2.309
+8.5: ok
+Lemma 14: recursion and degrees ok for r <= 5
+Propositions A, B, C: exponents ok
+(6.1): ok for the tested D
+8.5, last lines: exponents 21, 22, 23, 31 ok
+
+real	0m54.209s
+user	0m50.106s
+sys	0m0.187s

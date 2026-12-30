@@ -76,25 +76,25 @@ Pointer in the status table: Cao-Shi-Zhang arXiv:2303.01071, 2603.07180; W. Liu 
 for analytic potentials: Holder IDS for the skew-shift; nonperturbative Holder IDS on Z$^{2}$.
 
 \section{Our progress}
-\textbf{Label: partial progress, 29 and 30~December 2026 (passed hostile audits; two auditors divided the proof of each of the three parts, and one read the supplement to Part~2).}
+\textbf{Label: partial progress, 29 and 30~December 2026 (passed hostile audits; two auditors divided the proof of each of the three parts, and one read each of the supplements to Parts~1 and~2).}
 
-At large coupling the integrated density of states is almost H\"older continuous in the following sense: for the skew-shift with a potential on the circle (Part~1), for the skew-shift and for quasi-periodic operators with two frequencies with many potentials on the torus \(\T^2\) (Part~2), and for the \(\mathbb Z^2\) model of Bourgain, Goldstein and Schlag with such potentials (Part~3).
+At large coupling the integrated density of states is almost H\"older continuous for the skew-shift with a potential on the circle (Part~1), for the skew-shift and two-frequency operators with many potentials on \(\T^2\) (Part~2), and for the \(\mathbb Z^2\) model with such potentials (Part~3).
 
 \paragraph{Part 1. Potentials of one variable}
 
 \emph{Setting.} Let \(v:\T\to\mathbb R\) be real analytic and not constant, \(\lambda>0\), and
 \[(H\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda\,v\Big(x+ky+\frac{k(k-1)}2\omega\Big)\psi(k)\qquad\text{on }\ell^2(\Z).\]
-Let \(\omega\) be Diophantine: \(\|n\omega\|\ge c|n|^{-A}\) for all \(n\ne0\), with some \(c>0\) and \(A\ge1\). There is a finite set \(F_v\subset\T\), which depends on \(v\) only, of exceptional frequencies; for \(v=\cos2\pi x\) it is \(\{0\}\), so that no Diophantine \(\omega\) is excluded.
+Let \(\omega\) be Diophantine: \(\|n\omega\|\ge c|n|^{-A}\) for all \(n\ne0\), with some \(c>0\) and \(A\ge1\).
 
-\emph{Theorem 1.} Let \(\omega\notin F_v\) be Diophantine. For every \(\varepsilon>0\) there is \(\lambda_0(v,\omega,\varepsilon)\) such that for all \(\lambda\ge\lambda_0\) the integrated density of states satisfies
+\emph{Theorem 1.} For all such \(v\), \(\omega\) and every \(\varepsilon>0\) there is \(\lambda_0(v,\omega,\varepsilon)\) such that for all \(\lambda\ge\lambda_0\) the integrated density of states satisfies
 \[|k(E)-k(E')|\le C\exp\Big(-\Big(\log\frac1{|E-E'|}\Big)^{1-\varepsilon}\Big),\qquad 0<|E-E'|\le\tfrac12,\]
 with \(C=C(v,\omega,\varepsilon,\lambda)\). The proof also gives a large deviation estimate for the Green's functions of blocks of length \(N\) with exceptional sets of measure at most \(\lambda^{-N^{1-\varepsilon}}\), and it shows that every orbit of length \(N\) meets at most \(N^{\varepsilon}\) bad blocks of length \(O((\log N)^6)\).
 
-For this model the exponent \(1-\varepsilon\) replaces \(1/4\) (Liu, Theorem~3.19 in arXiv:2007.00578v1; \(1/3\) by a remark there), and \(1-\varepsilon=1\) would be H\"older continuity. In Liu's theorem the threshold for \(\lambda\) depends on \(v\) only; here it depends also on \(\omega\) and \(\varepsilon\). For shifts with a one-dimensional phase Liu has the same modulus of continuity by the same scheme (Theorem~3.12 there), since there the number of bad blocks is easy to bound.
+For this model the exponent \(1-\varepsilon\) replaces \(1/4\) (Liu, Theorem~3.19 in arXiv:2007.00578v1; \(1/3\) by a remark there), and \(1-\varepsilon=1\) would be H\"older continuity. In Liu's theorem the threshold for \(\lambda\) depends on \(v\) only; here it depends also on \(\omega\) and \(\varepsilon\).
 
-\emph{Method.} The number of bad blocks on an orbit is bounded with the determinant method of Bombieri and Pila. If there were more than \(N^\varepsilon\) of them, a piece of the curve of bad points would be extremely close to an algebraic curve of bounded degree. This property would pass on to much longer pieces at smaller scales, down to a scale where the curve is known explicitly and is not algebraic.
+\emph{Method.} The number of bad blocks on an orbit is bounded with the determinant method of Bombieri and Pila. If there were more than \(N^\varepsilon\) of them, a piece of the curve of bad points would be extremely close to an algebraic curve of bounded degree. This property would pass on to much longer pieces at smaller scales, down to a scale where the curve is known explicitly and is not algebraic: this follows from the second order of perturbation theory, and from the fourth order for a finite set of frequencies that depends on \(v\).
 
-{\sloppy Part~1 is written up in the paper ``The integrated density of states of the skew-shift Schr\"odinger operator at large coupling'' (36 pages, 30~December 2026, \texttt{papers/}\allowbreak\texttt{p156-skew-shift-}\allowbreak\texttt{integrated-density-}\allowbreak\texttt{of-states.pdf}). Another AI agent audited the paper line by line and found no error in the mathematics.\par}
+{\sloppy Part~1, except for that finite set of frequencies (supplement \texttt{RESULT-1F.md}), is written up in the paper ``The integrated density of states of the skew-shift Schr\"odinger operator at large coupling'' (36 pages, 30~December 2026, \texttt{papers/}\allowbreak\texttt{p156-skew-shift-}\allowbreak\texttt{integrated-density-}\allowbreak\texttt{of-states.pdf}). Another AI agent audited the paper line by line and found no error in the mathematics.\par}
 
 \paragraph{Part 2. Potentials on \(\T^2\), and two frequencies} \emph{Setting.} Let \(v:\T^2\to\mathbb R\) be real analytic and not constant, and
 \[(H\psi)(k)=\psi(k+1)+\psi(k-1)+\lambda\,v(T^kz)\,\psi(k)\qquad\text{on }\ell^2(\Z),\ z\in\T^2,\]
@@ -117,7 +117,7 @@ The exponent \(1-\varepsilon\) replaces \(1/16\) (Liu, Corollary~3.22 in arXiv:2
 
 \paragraph{What stays open} H\"older continuity for the skew-shift with analytic potentials, and on \(\mathbb Z^2\) for potentials that depend on both phases and do not separate; analytic potentials with algebraic level curves; a threshold that does not depend on \(\varepsilon\).
 
-{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. The proofs (\texttt{RESULT.md} for Part~1, \texttt{RESULT-2.md} with the supplement \texttt{RESULT-2S.md} for Part~2, \texttt{RESULT-3.md} for Part~3) and the reports of the auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
+{\sloppy The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them. They are in the files \texttt{RESULT*.md}, with the reports of the auditors, in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p156} of this collection.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}

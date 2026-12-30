@@ -12,6 +12,7 @@
 8. *Section 11.4.* The program `visits.py` uses the linearised curve with λ = 8, e = 0.3, and cuts the poles of R off smoothly. Its result only suggests that the counting statement is far from sharp.
 9. *Lemma 6.* Let η₀ = min(½, c′/(4C′)); the step μ ≤ 2η ≤ 1 uses η₀ ≤ ½.
 10. *Small points.* Section 0.1: H_Λ is used for arbitrary finite sets Λ. Section 3.1: Φ(q) is defined for q > 1. Section 3.3: for large λ the statement P(q) is false for all q with q^{8/3} < (d²+3d)/2, so q_D has to grow with d. Lemma 10: the lower bound for b depends on v and ε only. Theorem 2 for ε > ½ follows from the case ε = ½. Section 8.4: if Lemma 14 gives no pairs for P^{(2)}, the bound for 𝔑₄ is trivial. The letter κ has two meanings (3.1 and 9.2).
+11. *The exceptional set F_v.* The supplement `RESULT-1F.md` proves Theorems 1 and 2 also for ω ∈ F_v, that is, for every nonconstant real analytic v and every Diophantine ω. So item 3 of the list in Section 11.1 is settled, and the hypothesis ω ∉ F_v is needed only inside Section 7 (Lemma 13).
 
 ---
 
