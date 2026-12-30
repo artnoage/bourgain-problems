@@ -1,0 +1,50 @@
+model A, K=5, P=16384, |E|=0.857, trivial bound sqrt|E|=0.926, atom floor sqrt(max atom)=0.164, top=3125
+  N=     1  best character 0.713 (lam=3, mu=-1)   alternating max 0.786  all starts [0.786 0.715 0.786]
+  N=     4  best character 0.784 (lam=8, mu=-1)   alternating max 0.804  all starts [0.784 0.786 0.804]
+  N=    16  best character 0.780 (lam=35, mu=-2)   alternating max 0.804  all starts [0.78  0.804 0.804]
+  N=    64  best character 0.794 (lam=168, mu=-3)   alternating max 0.804  all starts [0.794 0.804 0.804]
+  N=   256  best character 0.736 (lam=876, mu=-8)   alternating max 0.804  all starts [0.736 0.804 0.804]
+  N=  1024  best character 0.708 (lam=2249, mu=8)   alternating max 0.804  all starts [0.708 0.804 0.804]
+  time 152s
+model B, K=5, P=32768, |E|=0.856, trivial bound sqrt|E|=0.925, atom floor sqrt(max atom)=0.164, top=5033
+  N=     1  best character 0.716 (lam=1, mu=-0)   alternating max 0.722  all starts [0.716 0.722 0.717]
+  N=     4  best character 0.804 (lam=8, mu=-1)   alternating max 0.804  all starts [0.804 0.71  0.71 ]
+  N=    16  best character 0.809 (lam=44, mu=-2)   alternating max 0.809  all starts [0.809 0.687 0.688]
+  N=    64  best character 0.805 (lam=234, mu=-3)   alternating max 0.805  all starts [0.805 0.687 0.687]
+  N=   256  best character 0.763 (lam=278, mu=-5)   alternating max 0.763  all starts [0.763 0.692 0.692]
+  N=  1024  best character 0.755 (lam=1089, mu=-4)   alternating max 0.755  all starts [0.755 0.74  0.739]
+  N=  4096  best character 0.797 (lam=4416, mu=4)   alternating max 0.797  all starts [0.797 0.735 0.738]
+  time 289s
+model D, K=5, P=16384, |E|=0.857, trivial bound sqrt|E|=0.926, atom floor sqrt(max atom)=0.164, top=3125
+  N=     1  best character 0.842 (lam=1, mu=-0)   alternating max 0.842  all starts [0.842 0.842 0.842]
+  N=     4  best character 0.627 (lam=4, mu=-0)   alternating max 0.731  all starts [0.726 0.731 0.725]
+  N=    16  best character 0.640 (lam=37, mu=-0)   alternating max 0.749  all starts [0.749 0.749 0.749]
+  N=    64  best character 0.661 (lam=179, mu=-1)   alternating max 0.725  all starts [0.72  0.725 0.725]
+  N=   256  best character 0.575 (lam=256, mu=-1)   alternating max 0.699  all starts [0.575 0.699 0.698]
+  N=  1024  best character 0.533 (lam=1054, mu=2)   alternating max 0.606  all starts [0.606 0.585 0.585]
+  time 183s
+model A, K=6, P=65536, |E|=0.836, trivial bound sqrt|E|=0.914, atom floor sqrt(max atom)=0.114, top=15625
+  N=     1  best character 0.695 (lam=3, mu=-1)   alternating max 0.759  all starts [0.695 0.759 0.678]
+  N=     4  best character 0.765 (lam=8, mu=-1)   alternating max 0.765  all starts [0.765 0.765 0.674]
+  N=    16  best character 0.761 (lam=35, mu=-2)   alternating max 0.761  all starts [0.761 0.674 0.708]
+  N=    64  best character 0.777 (lam=168, mu=-3)   alternating max 0.777  all starts [0.777 0.671 0.671]
+  N=   256  best character 0.750 (lam=876, mu=-8)   alternating max 0.750  all starts [0.75 0.67 0.67]
+  N=  1024  best character 0.725 (lam=1044, mu=-11)   alternating max 0.725  all starts [0.725 0.669 0.669]
+  N=  4096  best character 0.735 (lam=4176, mu=-12)   alternating max 0.754  all starts [0.735 0.754 0.754]
+  time 822s
+model B, K=6, P=131072, |E|=0.836, trivial bound sqrt|E|=0.914, atom floor sqrt(max atom)=0.114, top=27681
+  N=     1  best character 0.699 (lam=1, mu=-0)   alternating max 0.705  all starts [0.699 0.705 0.7  ]
+  N=     4  best character 0.784 (lam=8, mu=-1)   alternating max 0.784  all starts [0.784 0.693 0.693]
+  N=    16  best character 0.789 (lam=44, mu=-2)   alternating max 0.789  all starts [0.789 0.672 0.671]
+  N=    64  best character 0.788 (lam=234, mu=-3)   alternating max 0.788  all starts [0.788 0.671 0.671]
+  N=   256  best character 0.749 (lam=278, mu=-5)   alternating max 0.749  all starts [0.749 0.67  0.67 ]
+  N=  1024  best character 0.745 (lam=1089, mu=-4)   alternating max 0.745  all starts [0.745 0.738 0.738]
+model D, K=6, P=65536, |E|=0.836, trivial bound sqrt|E|=0.914, atom floor sqrt(max atom)=0.114, top=15625
+  N=     1  best character 0.821 (lam=1, mu=-0)   alternating max 0.821  all starts [0.821 0.821 0.821]
+  N=     4  best character 0.611 (lam=4, mu=-0)   alternating max 0.724  all starts [0.707 0.724 0.723]
+  N=    16  best character 0.623 (lam=37, mu=-0)   alternating max 0.730  all starts [0.73 0.73 0.73]
+  N=    64  best character 0.643 (lam=179, mu=-1)   alternating max 0.707  all starts [0.643 0.707 0.707]
+  N=   256  best character 0.563 (lam=256, mu=-1)   alternating max 0.682  all starts [0.563 0.682 0.682]
+  N=  1024  best character 0.500 (lam=1054, mu=2)   alternating max 0.575  all starts [0.575 0.552 0.54 ]
+  N=  4096  best character 0.325 (lam=8016, mu=2)   alternating max 0.448  all starts [0.325 0.448 0.444]
+  time 875s

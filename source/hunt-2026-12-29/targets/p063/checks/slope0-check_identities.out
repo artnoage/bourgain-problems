@@ -1,0 +1,21 @@
+PASS symbol bound sin^2x/x^2 <= 2/(1+x^2)
+PASS FT kappa at 0.0  2.000000
+PASS FT kappa at 0.3  1.783162
+PASS FT kappa at 1.7  0.407762
+PASS FT kappa at 5.0  0.057506
+PASS (3.1) both forms
+PASS (3.6) interchange of s and sigma  1.054e+06-4.97025e-12j vs 1.054e+06
+PASS Step 1 of Rule 2 (square, v = x+y)
+PASS Lemma 3.2 constant <= 2+4 pi^2  worst ratio seen 2.131
+PASS Step 1: |Y_z| >= 0.05 l
+PASS Step 1: (2d+2eta)/0.05 <= 0.05
+PASS Step 1: 0.22+0.05 <= 0.3
+PASS (7.5): |E'|-2(0.4+0.05) >= 1
+PASS Step 2: (4+16pi^2)*6 <= 1000
+PASS Step 2: 80 d + 250 d^2 <= 100 d
+PASS Step 3: 800+12 <= 900
+PASS Step 3: 3600 sqrt d + 3d <= eta
+PASS Lemma 7.2: 6 delta_2 < 1/2 for delta_2 <= 1/20
+PASS Lemma 6.1: sqrt(1-8 eps) > 0.95 for eps = 1/100
+PASS reduction: 2 delta + 1/16 delta + eta <= 2 eta
+ALL PASS
