@@ -1,0 +1,16 @@
+p=0: |diag A| = 2.2e-16, |H A| = 1.3e-15, |A| = 1.000
+p=0 L=14: box 29, number of pairs {a,p-a}: 14, eigenvalues of H below 1e-13: 25, singular values of (u_j(n)^2) below 1e-13: 14
+p=1: |diag A| = 9.1e-17, |H A| = 1.1e-15, |A| = 1.000
+p=1 L=14: box 28, number of pairs {a,p-a}: 14, eigenvalues of H below 1e-13: 24, singular values of (u_j(n)^2) below 1e-13: 14
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-3: log10 sigma_min = -3.599, sigma_min/s^2 = 251.7
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-4: log10 sigma_min = -5.598, sigma_min/s^2 = 252.4
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-5: log10 sigma_min = -7.598, sigma_min/s^2 = 252.4
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-6: log10 sigma_min = -9.598, sigma_min/s^2 = 252.4
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-7: log10 sigma_min = -11.598, sigma_min/s^2 = 252.4
+p=1, eta=0, f=3 delta_0, E=0, L=20, s=1e-8: log10 sigma_min = -13.598, sigma_min/s^2 = 252.4
+p=1, pair {1,0}: |g_a| = 5.8561, splitting delta_a = 1.9875e-01, predicted coefficient g_a^2 (u/lam)/delta_a^2 = 260.4, crossover to the linear law at |s| ~ 2.2e-02
+p=0, pair {1,-1}: |g_a| = 4.2442, splitting delta_a = 1.1198e-02, predicted coefficient g_a^2 (u/lam)/delta_a^2 = 4.309e+04, crossover to the linear law at |s| ~ 9.8e-05
+p=1, pair {2,-1}: |g_a| = 2.7801, splitting delta_a = 1.2312e-03, predicted coefficient g_a^2 (u/lam)/delta_a^2 = 1.53e+06, crossover to the linear law at |s| ~ 1.8e-06
+p=0, eta=0, f=3 delta_0, E=0, L=20, s=1e-6: log10 sigma_min = -7.415, sigma_min/s^2 = 3.848e+04
+p=0, eta=0, f=3 delta_0, E=0, L=20, s=1e-7: log10 sigma_min = -9.415, sigma_min/s^2 = 3.848e+04
+p=0, eta=0, f=3 delta_0, E=0, L=20, s=1e-8: log10 sigma_min = -11.415, sigma_min/s^2 = 3.848e+04

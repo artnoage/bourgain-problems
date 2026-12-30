@@ -1,0 +1,9 @@
+a2=0.8 a3=0.0 lam=20.0 phi=0.37 p=0 branch=0: (21.2) err 0.0e+00; spec(h(phi+t*))=-spec(h(t*)) err 3.3e-15; max|D_ii-s g_i|/s^3 = 43.94; min|g_i|=3.38e-02
+a2=0.8 a3=0.0 lam=20.0 phi=0.37 p=0 branch=0.5: (21.2) err 2.2e-14; spec(h(phi+t*))=-spec(h(t*)) err 2.2e-14; max|D_ii-s g_i|/s^3 = 44.00; min|g_i|=5.24e-02
+a2=0.8 a3=0.3 lam=8.0 phi=0.11 p=3 branch=0: (21.2) err 5.5e-14; spec(h(phi+t*))=-spec(h(t*)) err 3.9e-14; max|D_ii-s g_i|/s^3 = 69.15; min|g_i|=1.65e-01
+a2=0.8 a3=0.3 lam=8.0 phi=0.11 p=3 branch=0.5: (21.2) err 3.0e-14; spec(h(phi+t*))=-spec(h(t*)) err 2.2e-14; max|D_ii-s g_i|/s^3 = 68.21; min|g_i|=6.41e-03
+a2=0.0 a3=0.0 lam=20.0 phi=0.5 p=0 branch=0: (21.2) err 0.0e+00; spec(h(phi+t*))=-spec(h(t*)) err 1.8e-15; max|D_ii-s g_i|/s^3 = 10.12; min|g_i|=3.92e-16
+a2=0.0 a3=0.0 lam=20.0 phi=0.5 p=0 branch=0.5: (21.2) err 7.4e-15; spec(h(phi+t*))=-spec(h(t*)) err 8.4e-15; max|D_ii-s g_i|/s^3 = 10.12; min|g_i|=4.04e-16
+a2=0.0 a3=0.4 lam=12.0 phi=0.21 p=-5 branch=0: (21.2) err 5.1e-14; spec(h(phi+t*))=-spec(h(t*)) err 5.0e-14; max|D_ii-s g_i|/s^3 = 121.83; min|g_i|=3.03e-01
+a2=0.0 a3=0.4 lam=12.0 phi=0.21 p=-5 branch=0.5: (21.2) err 5.5e-14; spec(h(phi+t*))=-spec(h(t*)) err 4.7e-14; max|D_ii-s g_i|/s^3 = 121.83; min|g_i|=3.03e-01
+exit 0

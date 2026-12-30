@@ -1,0 +1,18 @@
+delta=1e-03: mean fraction 0.2035, max fraction 1.000, #sets with fraction>0.2: 819
+delta=1e-04: mean fraction 0.0226, max fraction 0.896, #sets with fraction>0.2: 36
+delta=1e-05: mean fraction 0.0024, max fraction 0.458, #sets with fraction>0.2: 1
+delta=1e-06: mean fraction 0.0003, max fraction 0.062, #sets with fraction>0.2: 0
+delta=1e-07: mean fraction 0.0000, max fraction 0.021, #sets with fraction>0.2: 0
+worst 12 parameter sets by median sigma_min:
+(1855, np.float64(20.0), np.float64(-0.001), {0: np.float64(0.1218)}, 1, np.float64(0.5), np.float64(0.0), 8) median 1.33e-05  min 7.93e-07
+(1631, np.float64(6.0), np.float64(0.001), {0: np.float64(0.1176)}, 1, np.float64(0.5), np.float64(9.076109226556382e-05), 8) median 7.91e-05  min 1.45e-05
+(686, np.float64(20.0), np.float64(0.001), {0: np.float64(-0.1029)}, 1, np.float64(0.0), np.float64(0.0), 6) median 9.73e-05  min 1.29e-06
+(707, np.float64(6.0), np.float64(0.01), {0: np.float64(0.2594)}, 0, np.float64(0.5), np.float64(0.0), 8) median 1.44e-04  min 8.52e-06
+(1239, np.float64(20.0), np.float64(0.001), {0: np.float64(0.1354)}, 1, np.float64(0.5), np.float64(-7.391266363975782e-06), 6) median 1.49e-04  min 5.50e-06
+(428, np.float64(6.0), np.float64(-0.01), {0: np.float64(0.4971)}, 1, np.float64(0.5), np.float64(7.716686528833892e-05), 8) median 1.53e-04  min 1.26e-05
+(2118, np.float64(6.0), np.float64(-0.0001), {0: np.float64(0.3098)}, 1, np.float64(0.0), np.float64(8.918637517103127e-05), 8) median 1.55e-04  min 1.34e-05
+(1579, np.float64(6.0), np.float64(-0.0), {0: np.float64(-0.1136)}, 1, np.float64(0.5), np.float64(-3.705452592170362e-05), 6) median 1.79e-04  min 1.74e-04
+(1876, np.float64(6.0), np.float64(-0.01), {0: np.float64(-0.2621)}, 1, np.float64(0.0), np.float64(4.329310003779685e-05), 8) median 1.81e-04  min 1.33e-05
+(1237, np.float64(20.0), np.float64(0.001), {0: np.float64(-0.1076)}, 0, np.float64(0.0), np.float64(0.001057653362107263), 8) median 1.87e-04  min 8.52e-05
+(2337, np.float64(6.0), np.float64(-0.01), {0: np.float64(-0.3082)}, 1, np.float64(0.0), np.float64(0.0), 8) median 2.37e-04  min 6.49e-05
+(1110, np.float64(20.0), np.float64(0.001), {0: np.float64(-0.0932)}, 1, np.float64(0.0), np.float64(-6.778602701067833e-05), 8) median 2.53e-04  min 1.68e-05

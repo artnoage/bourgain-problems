@@ -1,0 +1,10 @@
+d=2: Q = resultant: True
+d=2: coefficients of z^0, z^1: 0 0
+d=2: R(t,0) = (dh D')^2-4D(dh s'+Eh)^2: True
+d=2: equals (17.2): True
+d=3: P1 polynomial in z, degree in e: 2 ; denominator free of z: True
+d=3 (rational coefficients, x and z free): Q = z^3 * Res(P,P1) up to sign: True
+d=1: Q = +z^d Res(P,P1): True
+d=2: Q = +z^d Res(P,P1): True
+d=3: Q = +z^d Res(P,P1): True
+d=4: Q = +z^d Res(P,P1): True

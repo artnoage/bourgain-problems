@@ -1,0 +1,15 @@
+ok   A: Cartan loss for R(t,0): K+2d+zeta/2 < zeta1
+ok   A: good points, (T2) gives e^{-2 Mt^zeta}; 10m <= Mt^zeta
+ok   A: (T1) at Mt with zeta1 is not weaker than used: zeta1 <= zeta
+ok   A: total measure: m < K, sigma0 < K
+ok   A: e^{10md} below the Cartan range: eta+d < 2d+zeta/2
+ok   A: C^{d^2} harmless: 2d < zeta1
+ok   B: z <= e^{-3M^zeta1}: z/delta <= e^{-2.5 M^zeta1} < delta
+ok   B: error 2e^{-M^zeta'} small against z*delta >= e^{-M^beta}...: beta, zeta1 < zeta'
+ok   B: conclusion z e^{-M^zeta1/2}/2 >= o e^{-M^zeta}: zeta1 < zeta
+ok   C: Cartan loss for Q: K+d+zeta1 < zeta
+ok   C: Cartan loss for Q, second term: K+2d+zeta/2 < zeta
+ok   C: e^{-M^zeta/3} >> e^{-M^zeta'}
+ok   one exponent only: C needs log(1/z) below M^x, x = zeta-K-d = 0.386 < zeta
+ok   Case 1 unchanged: K+2d+beta/2 < zeta
+largest exponents: A 0.22  C 0.314

@@ -1,0 +1,28 @@
+phi=+0.3700 M=  50 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 4.5e-08 8.1e-07 3.8e-05; min 8.5e-09
+phi=+0.3700 M=  50 c0=0.003: share of omega kept 0.971; gap quantiles 1%,5%,50%: 5.0e-08 8.7e-07 3.9e-05; min 8.5e-09
+phi=+0.3700 M=  50 c0=0.010: share of omega kept 0.904; gap quantiles 1%,5%,50%: 4.7e-08 8.5e-07 4.0e-05; min 8.5e-09
+phi=+0.3700 M=  50 c0=0.030: share of omega kept 0.759; gap quantiles 1%,5%,50%: 5.2e-07 2.2e-06 4.3e-05; min 6.9e-08
+phi=+0.3700 M= 100 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 5.1e-12 2.0e-07 7.8e-06; min 5.6e-17
+phi=+0.3700 M= 100 c0=0.003: share of omega kept 0.973; gap quantiles 1%,5%,50%: 4.6e-12 2.1e-07 7.8e-06; min 5.6e-17
+phi=+0.3700 M= 100 c0=0.010: share of omega kept 0.916; gap quantiles 1%,5%,50%: 2.8e-09 2.4e-07 7.9e-06; min 7.0e-13
+phi=+0.3700 M= 100 c0=0.030: share of omega kept 0.755; gap quantiles 1%,5%,50%: 5.8e-08 6.1e-07 9.3e-06; min 5.7e-09
+phi=+0.3700 M= 200 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 4.3e-15 1.1e-08 1.8e-06; min 0.0e+00
+phi=+0.3700 M= 200 c0=0.003: share of omega kept 0.970; gap quantiles 1%,5%,50%: 3.9e-15 1.0e-08 1.8e-06; min 0.0e+00
+phi=+0.3700 M= 200 c0=0.010: share of omega kept 0.904; gap quantiles 1%,5%,50%: 9.5e-13 2.2e-08 1.9e-06; min 4.3e-15
+phi=+0.3700 M= 200 c0=0.030: share of omega kept 0.738; gap quantiles 1%,5%,50%: 3.5e-08 1.1e-07 2.1e-06; min 5.6e-10
+phi=-0.3077 M=  50 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 4.1e-09 1.9e-07 6.1e-06; min 5.0e-11
+phi=-0.3077 M=  50 c0=0.003: share of omega kept 0.980; gap quantiles 1%,5%,50%: 9.1e-09 2.4e-07 6.2e-06; min 5.0e-11
+phi=-0.3077 M=  50 c0=0.010: share of omega kept 0.946; gap quantiles 1%,5%,50%: 7.5e-09 3.0e-07 6.2e-06; min 5.0e-11
+phi=-0.3077 M=  50 c0=0.030: share of omega kept 0.805; gap quantiles 1%,5%,50%: 2.2e-07 5.9e-07 6.7e-06; min 6.3e-08
+phi=-0.3077 M= 100 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 1.0e-11 3.1e-08 1.9e-06; min 5.6e-17
+phi=-0.3077 M= 100 c0=0.003: share of omega kept 0.975; gap quantiles 1%,5%,50%: 9.1e-12 3.8e-08 1.9e-06; min 5.6e-17
+phi=-0.3077 M= 100 c0=0.010: share of omega kept 0.919; gap quantiles 1%,5%,50%: 1.5e-10 5.2e-08 2.0e-06; min 1.6e-14
+phi=-0.3077 M= 100 c0=0.030: share of omega kept 0.770; gap quantiles 1%,5%,50%: 2.9e-08 1.2e-07 2.3e-06; min 7.0e-09
+phi=-0.3077 M= 200 c0=0.000: share of omega kept 1.000; gap quantiles 1%,5%,50%: 2.2e-16 5.3e-09 6.6e-07; min 0.0e+00
+phi=-0.3077 M= 200 c0=0.003: share of omega kept 0.980; gap quantiles 1%,5%,50%: 2.2e-16 5.5e-09 6.7e-07; min 0.0e+00
+phi=-0.3077 M= 200 c0=0.010: share of omega kept 0.925; gap quantiles 1%,5%,50%: 5.2e-11 2.2e-08 7.1e-07; min 5.0e-16
+phi=-0.3077 M= 200 c0=0.030: share of omega kept 0.755; gap quantiles 1%,5%,50%: 9.5e-09 5.1e-08 8.6e-07; min 7.8e-10
+sin, phi=1/2, M=  50: max over 800 omega of min gap 4.6e-07, of min|slope| 1.2e-14
+sin, phi=1/2, M= 100: max over 800 omega of min gap 2.2e-16, of min|slope| 8.0e-15
+sin, phi=1/2, M= 200: max over 800 omega of min gap 0.0e+00, of min|slope| 1.8e-13
+exit 0

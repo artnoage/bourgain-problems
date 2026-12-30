@@ -1,0 +1,24 @@
+phi=0.5 p=0 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 15.26/2.45 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.077;  (c) identity error 9.2e-16, |z|/s1 = 0.20
+phi=0.5 p=0 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 10.61/4.82 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.077;  (c) identity error 4.9e-16, |z|/s1 = 0.26
+phi=0.5 p=0 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 102.73/4.84 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.077;  (c) identity error 7.8e-16, |z|/s1 = 0.28
+phi=0.5 p=0 s1=7e-06: (a) max/median |psi(s1)-psi(s0)|/s1 = 1014.06/4.96 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.077;  (c) identity error 7.8e-16, |z|/s1 = 0.55
+phi=0.5 p=1 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 4.49/1.61 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.413;  (c) identity error 5.8e-16, |z|/s1 = 0.24
+phi=0.5 p=1 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 3.22/1.68 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.414;  (c) identity error 3.9e-16, |z|/s1 = 0.19
+phi=0.5 p=1 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 16.06/1.68 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.414;  (c) identity error 3.7e-16, |z|/s1 = 0.17
+phi=0.5 p=1 s1=7e-06: (a) max/median |psi(s1)-psi(s0)|/s1 = 158.04/2.83 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.414;  (c) identity error 5.1e-16, |z|/s1 = 0.22
+phi=0.5001 p=0 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 15.58/2.46 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.075;  (c) identity error 6.4e-16, |z|/s1 = 0.17
+phi=0.5001 p=0 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 10.64/2.43 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.075;  (c) identity error 1.1e-15, |z|/s1 = 0.22
+phi=0.5001 p=0 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 10.54/2.43 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.075;  (c) identity error 4.7e-16, |z|/s1 = 0.20
+phi=0.5001 p=0 s1=1e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 7653.60/6449.52 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.076;  (c) identity error 6.1e-16, |z|/s1 = 0.26  [s1 = eta: NOT regular]
+phi=0.5001 p=1 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 4.54/1.61 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.412;  (c) identity error 4.4e-16, |z|/s1 = 0.19
+phi=0.5001 p=1 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 3.25/1.58 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.412;  (c) identity error 3.9e-16, |z|/s1 = 0.24
+phi=0.5001 p=1 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 3.16/1.57 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.412;  (c) identity error 5.8e-16, |z|/s1 = 0.22
+phi=0.5001 p=1 s1=1e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 7653.67/7653.67 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.412;  (c) identity error 3.6e-16, |z|/s1 = 0.16  [s1 = eta: NOT regular]
+phi=0.501 p=0 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 19.06/2.50 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.058;  (c) identity error 5.1e-16, |z|/s1 = 0.28
+phi=0.501 p=0 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 10.89/2.48 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.058;  (c) identity error 3.9e-16, |z|/s1 = 0.33
+phi=0.501 p=0 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 10.79/2.47 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.058;  (c) identity error 6.9e-16, |z|/s1 = 0.19
+phi=0.501 p=0 s1=1e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 765.38/644.95 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 1.058;  (c) identity error 7.1e-16, |z|/s1 = 0.17  [s1 = eta: NOT regular]
+phi=0.501 p=1 s1=7e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 5.02/1.62 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.394;  (c) identity error 5.3e-16, |z|/s1 = 0.15
+phi=0.501 p=1 s1=7e-04: (a) max/median |psi(s1)-psi(s0)|/s1 = 3.52/1.62 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.394;  (c) identity error 7.1e-16, |z|/s1 = 0.19
+phi=0.501 p=1 s1=7e-05: (a) max/median |psi(s1)-psi(s0)|/s1 = 3.41/1.58 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.394;  (c) identity error 7.2e-16, |z|/s1 = 0.15
+phi=0.501 p=1 s1=1e-03: (a) max/median |psi(s1)-psi(s0)|/s1 = 765.37/765.37 (k^3=4096);  (b) min |e_flat(s1)|/s1 = 0.394;  (c) identity error 6.4e-16, |z|/s1 = 0.17  [s1 = eta: NOT regular]

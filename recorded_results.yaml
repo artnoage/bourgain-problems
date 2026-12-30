@@ -227,10 +227,6 @@ P371:
   date: '2026-12-22 00:33'
   title: Partitions of unit vectors with large Rademacher averages into sets with a lower bound for plain sums (Bourgain-Lewko Problem 10.5)
   keywords: [Banach spaces, Rademacher averages, Rademacher-Sidon systems, l_1 sequences, finite cotype, tree construction, Lean formalization]
-P413:
-  date: '2026-12-22 01:09'
-  title: Dynamical delocalization at an excluded energy for two interacting quasi-periodic particles (Bourgain-Kachkovskiy)
-  keywords: [Anderson localization, two interacting particles, excluded energies, quasi-periodic Schrodinger operators, almost Mathieu operator, quantum transport]
 P014:
   date: '2026-12-22 01:20'
   title: 'A negative answer to a question of Bourgain (1981) on the Dunford-Pettis property: it does not pass from an l^infinity-sum of finite dimensional spaces to the l^infinity-sum of the duals'
@@ -443,3 +439,7 @@ P206:
   date: '2026-12-30 10:43'
   title: 'Continuous circle maps with hat g = +- hat f at every frequency and different winding numbers: the answer to the question of Bourgain and Kozma is yes'
   keywords: [winding number, Fourier coefficients, signs of Fourier coefficients, phase retrieval, Pauli problem, circle maps, disjoint Fourier spectra, Rudin-Shapiro polynomials, Lean formalization]
+P413:
+  date: '2026-12-30 10:44'
+  title: 'Two interacting quasi-periodic particles are localized also at the excluded energies, for typical phases'
+  keywords: [Anderson localization, two interacting particles, excluded energies, quasi-periodic Schrodinger operators, almost Mathieu operator, large deviation estimates, multiscale analysis, dynamical localization, quantum transport]

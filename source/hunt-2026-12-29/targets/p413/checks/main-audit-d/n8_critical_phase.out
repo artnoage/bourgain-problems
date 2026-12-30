@@ -1,0 +1,27 @@
+a2=0.4 lam=30.0 b=2: xc=0.1738 x_*=0.937720 phi=0.124559  slope of mode b: -9.3e-15; |phi-1/2|=0.375
+  s=3e-02 W=0 :   71 eigenvectors inside, rms spread median 0.07, max 0.57; on the resonant antidiagonal (|E|<20s):   5, max spread 0.39, min|E|/s 1.1e-02
+  s=3e-02 W   :   72 eigenvectors inside, rms spread median 0.08, max 0.57; on the resonant antidiagonal (|E|<20s):   6, max spread 0.47, min|E|/s 1.1e-02
+  s=3e-03 W=0 :   82 eigenvectors inside, rms spread median 0.08, max 0.37; on the resonant antidiagonal (|E|<20s):  45, max spread 0.37, min|E|/s 1.1e-04
+  s=3e-03 W   :   82 eigenvectors inside, rms spread median 0.08, max 0.39; on the resonant antidiagonal (|E|<20s):  44, max spread 0.37, min|E|/s 7.0e-05
+  s=3e-04 W=0 :   79 eigenvectors inside, rms spread median 0.08, max 0.37; on the resonant antidiagonal (|E|<20s):  45, max spread 0.37, min|E|/s 1.1e-06
+  s=3e-04 W   :   78 eigenvectors inside, rms spread median 0.07, max 0.43; on the resonant antidiagonal (|E|<20s):  44, max spread 0.37, min|E|/s 6.7e-06
+  s=3e-05 W=0 :   79 eigenvectors inside, rms spread median 0.08, max 0.37; on the resonant antidiagonal (|E|<20s):  45, max spread 0.37, min|E|/s 1.1e-08
+  s=3e-05 W   :   78 eigenvectors inside, rms spread median 0.07, max 0.43; on the resonant antidiagonal (|E|<20s):  43, max spread 0.37, min|E|/s 5.8e-05
+a2=0.8 lam=30.0 b=1: xc=0.1539 x_*=0.535846 phi=0.928308  slope of mode b: -1.6e-15; |phi-1/2|=0.428
+  s=3e-02 W=0 :  100 eigenvectors inside, rms spread median 0.15, max 0.64; on the resonant antidiagonal (|E|<20s):   6, max spread 0.52, min|E|/s 1.0e-02
+  s=3e-02 W   :   91 eigenvectors inside, rms spread median 0.16, max 0.64; on the resonant antidiagonal (|E|<20s):   6, max spread 0.52, min|E|/s 4.1e-02
+  s=3e-03 W=0 :  121 eigenvectors inside, rms spread median 0.16, max 0.81; on the resonant antidiagonal (|E|<20s):  45, max spread 0.76, min|E|/s 1.0e-04
+  s=3e-03 W   :  114 eigenvectors inside, rms spread median 0.16, max 0.81; on the resonant antidiagonal (|E|<20s):  44, max spread 0.76, min|E|/s 1.8e-01
+  s=3e-04 W=0 :  117 eigenvectors inside, rms spread median 0.15, max 0.70; on the resonant antidiagonal (|E|<20s):  45, max spread 0.70, min|E|/s 1.0e-06
+  s=3e-04 W   :  109 eigenvectors inside, rms spread median 0.15, max 0.70; on the resonant antidiagonal (|E|<20s):  44, max spread 0.70, min|E|/s 1.8e-01
+  s=3e-05 W=0 :  119 eigenvectors inside, rms spread median 0.15, max 0.70; on the resonant antidiagonal (|E|<20s):  45, max spread 0.70, min|E|/s 1.0e-08
+  s=3e-05 W   :  111 eigenvectors inside, rms spread median 0.15, max 0.78; on the resonant antidiagonal (|E|<20s):  42, max spread 0.70, min|E|/s 1.8e-01
+a2=0.8 lam=30.0 b=-3: xc=0.1539 x_*=0.007982 phi=0.984036  slope of mode b: -1.1e-14; |phi-1/2|=0.484
+  s=3e-02 W=0 :  104 eigenvectors inside, rms spread median 0.18, max 0.64; on the resonant antidiagonal (|E|<20s):   7, max spread 0.56, min|E|/s 1.0e-02
+  s=3e-02 W   :  101 eigenvectors inside, rms spread median 0.17, max 0.64; on the resonant antidiagonal (|E|<20s):   6, max spread 0.56, min|E|/s 1.0e-02
+  s=3e-03 W=0 :  122 eigenvectors inside, rms spread median 0.20, max 0.81; on the resonant antidiagonal (|E|<20s):  45, max spread 0.76, min|E|/s 1.0e-04
+  s=3e-03 W   :  123 eigenvectors inside, rms spread median 0.18, max 0.81; on the resonant antidiagonal (|E|<20s):  44, max spread 0.76, min|E|/s 1.0e-04
+  s=3e-04 W=0 :  120 eigenvectors inside, rms spread median 0.17, max 0.70; on the resonant antidiagonal (|E|<20s):  45, max spread 0.70, min|E|/s 1.0e-06
+  s=3e-04 W   :  121 eigenvectors inside, rms spread median 0.16, max 0.57; on the resonant antidiagonal (|E|<20s):  43, max spread 0.43, min|E|/s 1.0e-06
+  s=3e-05 W=0 :  121 eigenvectors inside, rms spread median 0.17, max 0.70; on the resonant antidiagonal (|E|<20s):  45, max spread 0.70, min|E|/s 1.0e-08
+  s=3e-05 W   :  123 eigenvectors inside, rms spread median 0.16, max 0.57; on the resonant antidiagonal (|E|<20s):  42, max spread 0.43, min|E|/s 9.9e-09

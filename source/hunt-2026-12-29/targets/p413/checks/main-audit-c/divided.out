@@ -1,0 +1,33 @@
+=== v1, lambda = 20, Lambda = [-9,9] ===
+  crossing phase 0.25  site value -0.968173  nearest eigenvalues ['-0.9703080213', '-0.9737774672', '-0.8983282629', '-0.8983282629']
+  disc: center -0.9720427442  radius 0.03
+  d=2 cluster, dhat = 0.7-0.3t, Ehat = 1 and Ehat = 0.2
+   t=                     0.00013 d=2  relative size of coefficients below z^d: ['5.0e-54', '3.68e-56']  R(t,0)=(-1.0179252722e-5 - 3.71085367602e-69j)  (17.2)=-1.0179252722e-5  Res=-1.0179252722e-5
+   t=                     -0.0004 d=2  relative size of coefficients below z^d: ['4.16e-54', '9.89e-56']  R(t,0)=(9.58899886882e-6 - 1.34940133673e-69j)  (17.2)=9.58899886882e-6  Res=9.58899886882e-6
+   t=          (0.0002 + 0.0003j) d=2  relative size of coefficients below z^d: ['2.23e-54', '7.1e-56']  R(t,0)=(-1.85158842154e-5 + 1.45729595975e-5j)  Res=(-1.85158842154e-5 + 1.45729595975e-5j)
+   t=                     0.00013 d=2  relative size of coefficients below z^d: ['6.96e-54', '8.24e-57']  R(t,0)=(2.20342686221e-6 + 1.34940133673e-69j)  (17.2)=2.20342686221e-6  Res=2.20342686221e-6
+   t=                     -0.0004 d=2  relative size of coefficients below z^d: ['5.4e-55', '4.65e-56']  R(t,0)=(2.57464416452e-5 - 2.69880267347e-69j)  (17.2)=2.57464416452e-5  Res=2.57464416452e-5
+   t=          (0.0002 + 0.0003j) d=2  relative size of coefficients below z^d: ['7.13e-55', '3.01e-56']  R(t,0)=(-8.61301244963e-6 + 1.93465833388e-5j)  Res=(-8.61301244963e-6 + 1.93465833388e-5j)
+  complex branch point t_b = (4.57245343195372e-61 + 0.000573620126324592j)   |e1-e2| there: 1.19e-31
+   t= (4.57245e-61 + 0.00057362j) d=2  relative size of coefficients below z^d: ['2.66e-55', '3.76e-56']  R(t,0)=(-5.39510239544e-5 + 2.65263386112e-8j)  Res=(-5.39510239544e-5 + 2.65263386112e-8j)
+  d=1 cluster at 0.46826134
+   t=                     0.00013 d=1  relative size of coefficients below z^d: ['4.94e-56']  R(t,0)=(-0.211700600719 - 2.71670372365e-66j)  (17.2)=-0.211700600719  Res=-0.211700600719
+   t=          (0.0002 + 0.0003j) d=1  relative size of coefficients below z^d: ['1.45e-55']  R(t,0)=(-0.218004168809 - 0.0269982367057j)  Res=(-0.218004168809 - 0.0269982367057j)
+=== v2, lambda = 20, Lambda = [-9,9] ===
+  crossing phase 0.323423825374  site value -0.53511293  nearest eigenvalues ['-0.5381506749', '-0.5442200423', '-0.2623951171', '-0.8241098338']
+  disc: center -0.5411853586  radius 0.03
+  d=2 cluster, dhat = 0.7-0.3t, Ehat = 1 and Ehat = 0.2
+   t=                     0.00013 d=2  relative size of coefficients below z^d: ['2.65e-52', '3.39e-56']  R(t,0)=(-8.30220621279e-5 - 2.69880267347e-68j)  (17.2)=-8.30220621279e-5  Res=-8.30220621279e-5
+   t=                     -0.0004 d=2  relative size of coefficients below z^d: ['1.66e-53', '1.86e-58']  R(t,0)=(0.00112099297904 + 8.63616855509e-68j)  (17.2)=0.00112099297904  Res=0.00112099297904
+   t=          (0.0002 + 0.0003j) d=2  relative size of coefficients below z^d: ['5.6e-53', '1.11e-56']  R(t,0)=(-0.000401509387348 - 2.14465265518e-5j)  Res=(-0.000401509387348 - 2.14465265518e-5j)
+   t=                     0.00013 d=2  relative size of coefficients below z^d: ['3.05e-51', '3.77e-55']  R(t,0)=(-1.09157864592e-5 + 5.39760534693e-69j)  (17.2)=-1.09157864592e-5  Res=-1.09157864592e-5
+   t=                     -0.0004 d=2  relative size of coefficients below z^d: ['2.1e-53', '5.79e-57']  R(t,0)=(0.00134924315575 + 3.02265899428e-67j)  (17.2)=0.00134924315575  Res=0.00134924315575
+   t=          (0.0002 + 0.0003j) d=2  relative size of coefficients below z^d: ['9.15e-53', '3.34e-57']  R(t,0)=(-0.0003708902199 - 2.40335496218e-5j)  Res=(-0.0003708902199 - 2.40335496218e-5j)
+  complex branch point t_b = (0.000210479788471691 + 0.000401061074561264j)   |e1-e2| there: 4.45e-32
+   t= (0.00021048 + 0.000401061j) d=2  relative size of coefficients below z^d: ['5.36e-53', '1.29e-56']  R(t,0)=(-0.000636198903895 - 1.69071391185e-6j)  Res=(-0.000636198903895 - 1.69071391185e-6j)
+  d=1 cluster at 0.16195171
+   t=                     0.00013 d=1  relative size of coefficients below z^d: ['2.23e-52']  R(t,0)=(1.42607779657 - 4.52783953941e-66j)  (17.2)=1.42607779657  Res=1.42607779657
+   t=          (0.0002 + 0.0003j) d=1  relative size of coefficients below z^d: ['2.39e-52']  R(t,0)=(1.41913176755 - 0.0324297884139j)  Res=(1.41913176755 - 0.0324297884139j)
+  d=3 cluster, radius 0.28086
+   t=                     0.00013 d=3  relative size of coefficients below z^d: ['6.6e-47', '7.71e-51', '8.11e-55']  R(t,0)=(-1.79929743564e-7 - 1.28688939737e-70j)  (17.2)=-1.79929743564e-7  Res=-1.79929743564e-7
+   t=          (0.0002 + 0.0003j) d=3  relative size of coefficients below z^d: ['1.9e-48', '2.21e-52', '2.44e-56']  R(t,0)=(-6.09200999059e-6 - 2.66201038122e-7j)  Res=(-6.09200999059e-6 - 2.66201038122e-7j)

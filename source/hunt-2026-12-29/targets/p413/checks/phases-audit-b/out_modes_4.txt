@@ -1,0 +1,10 @@
+u=3 p=1 zeta=0.0: sigma_min = 2.517e-04, next 4.135e-04; ||1_C v||^2 = 0.000, second vector 0.000
+u=3 p=1 zeta=0.9: sigma_min = 3.854e-05, next 2.517e-04; ||1_C v||^2 = 0.577, second vector 0.000
+u=3 p=1 zeta=-0.9: sigma_min = 2.664e-05, next 2.517e-04; ||1_C v||^2 = 0.578, second vector 0.000
+u=3 p=1 zeta=1j: sigma_min = 2.517e-04, next 4.135e-04; ||1_C v||^2 = 0.000, second vector 0.000
+   scan of 161 values zeta in [-2,2]: median sigma_min 2.517e-04, min 2.664e-05 at zeta = -0.900; fraction of zeta with sigma_min < median/2: 0.019
+u=.5 p=1 zeta=0.0: sigma_min = 4.203e-05, next 4.135e-04; ||1_C v||^2 = 0.000, second vector 0.000
+u=.5 p=1 zeta=0.9: sigma_min = 3.450e-05, next 4.203e-05; ||1_C v||^2 = 0.578, second vector 0.000
+u=.5 p=1 zeta=-0.9: sigma_min = 3.264e-05, next 4.203e-05; ||1_C v||^2 = 0.578, second vector 0.000
+u=.5 p=1 zeta=1j: sigma_min = 4.203e-05, next 4.135e-04; ||1_C v||^2 = 0.000, second vector 0.000
+   scan of 161 values zeta in [-2,2]: median sigma_min 4.203e-05, min 3.264e-05 at zeta = -0.900; fraction of zeta with sigma_min < median/2: 0.000

@@ -1,0 +1,6 @@
+lam 20 f {0: 30.0} phi 0.2137: eigenvectors 2166; min decay rate 1.324 (log lam = 3.00); near E=0 (|E|<0.02): 51 vectors, min rate 1.540, max participation 3.1; near f(0)/lam: 10 vec, min rate 1.67
+lam 20 f {0: 30.0, 1: 14, -1: -9} phi 0.0: eigenvectors 2166; min decay rate 0.001 (log lam = 3.00); near E=0 (|E|<0.02): 48 vectors, min rate 0.003, max participation 3.1; near f(0)/lam: 14 vec, min rate 0.00; near f(1)/lam: 23 vec, min rate 0.03; near f(-1)/lam: 30 vec, min rate 0.09
+lam 40 f {0: 60.0, 2: 20} phi 0.377: eigenvectors 2166; min decay rate 1.352 (log lam = 3.69); near E=0 (|E|<0.02): 41 vectors, min rate 1.520, max participation 1.2; near f(0)/lam: 18 vec, min rate 1.67; near f(2)/lam: 19 vec, min rate 1.74
+resonant theta_1, p=1, f={0: 30.0}: ||H psi||_inf for the antidiagonal function = 3.92e-15 (0 iff Remark 3 applies)
+resonant theta_1, p=0, f={0: 30.0}: ||H psi||_inf for the antidiagonal function = 1.50e+00 (0 iff Remark 3 applies)
+resonant theta_1, p=0, f={1: 14.0, -1: -9.0}: ||H psi||_inf for the antidiagonal function = 3.64e-15 (0 iff Remark 3 applies)

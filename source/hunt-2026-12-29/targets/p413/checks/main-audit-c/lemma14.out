@@ -1,0 +1,26 @@
+=== v1 ===
+  symmetry check (1, 0.0, 1) max|v(Tx)-chi v(x)| = 0.0
+  symmetry check (1, 0.5, -1) max|v(Tx)-chi v(x)| = 3.552713678800501e-15
+  symmetry check (-1, 0.0, -1) max|v(Tx)-chi v(x)| = 0.0
+  symmetry check (-1, 0.5, 1) max|v(Tx)-chi v(x)| = 1.5126788710517758e-15
+  s=+1: exact resonances found [(1, np.float64(0.5)), (-1, np.float64(0.0))]; expected from G_s: [(1, 0.5), (-1, 0.0)]; smallest max|f| for |slope| != 1: 1.599
+  s=-1: exact resonances found [(1, np.float64(0.0)), (-1, np.float64(0.5))]; expected from G_s: [(1, 0.0), (-1, 0.5)]; smallest max|f| for |slope| != 1: 1.599
+  s=+1: max|f|/d(kappa): near resonance in [1.004,29.814]; random kappa in [1.009,13.595]
+  s=-1: max|f|/d(kappa): near resonance in [1.003,29.720]; random kappa in [0.974,22.958]
+  C: measure of {|f| < delta*o_s}, line y = -x + d(t), E = Ehat*z, s=+1
+    z=1e-02   delta=1: 7.69e-02  delta=0.1: 7.68e-03  delta=0.01: 7.75e-04  delta=0.001: 7.75e-05
+    z=1e-04   delta=1: 8.31e-02  delta=0.1: 8.28e-03  delta=0.01: 8.30e-04  delta=0.001: 7.75e-05
+    z=1e-06   delta=1: 8.31e-02  delta=0.1: 8.27e-03  delta=0.01: 8.35e-04  delta=0.001: 8.00e-05
+    z=1e-08   delta=1: 8.31e-02  delta=0.1: 8.28e-03  delta=0.01: 8.32e-04  delta=0.001: 7.25e-05
+=== v2 ===
+  symmetry check (1, 0.0, 1) max|v(Tx)-chi v(x)| = 0.0
+  symmetry check (-1, 0.0, -1) max|v(Tx)-chi v(x)| = 0.0
+  s=+1: exact resonances found [(-1, np.float64(0.0))]; expected from G_s: [(-1, 0.0)]; smallest max|f| for |slope| != 1: 1.057
+  s=-1: exact resonances found [(1, np.float64(0.0))]; expected from G_s: [(1, 0.0)]; smallest max|f| for |slope| != 1: 1.057
+  s=+1: max|f|/d(kappa): near resonance in [0.649,19.569]; random kappa in [0.695,12.354]
+  s=-1: max|f|/d(kappa): near resonance in [0.869,19.931]; random kappa in [0.472,8.899]
+  C: measure of {|f| < delta*o_s}, line y = -x + d(t), E = Ehat*z, s=+1
+    z=1e-02   delta=1: 1.21e-01  delta=0.1: 5.76e-03  delta=0.01: 5.75e-04  delta=0.001: 5.75e-05
+    z=1e-04   delta=1: 1.21e-01  delta=0.1: 5.75e-03  delta=0.01: 5.72e-04  delta=0.001: 5.75e-05
+    z=1e-06   delta=1: 1.21e-01  delta=0.1: 5.75e-03  delta=0.01: 5.75e-04  delta=0.001: 5.75e-05
+    z=1e-08   delta=1: 1.21e-01  delta=0.1: 5.75e-03  delta=0.01: 5.75e-04  delta=0.001: 5.75e-05

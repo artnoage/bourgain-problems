@@ -4952,11 +4952,7 @@ problems:
   paper: Bourgain–Kachkovskiy, GAFA 29 (2019)
   status: OPEN
   status_label: OPEN
-  our_progress: 'verified (passed hostile audit and blind reconstruction): for the special phases
-    theta_2 = theta_1 + 1/2 and potentials with v(theta + 1/2) = -v(theta), dynamical localization
-    fails at the excluded energy f(0), also inside the non-interacting spectrum, for all values f(0)
-    outside a countable set; the type of the spectrum there and almost every pair of phases remain
-    open'
+  our_progress: 'partial: for interactions f(n_1−n_2) of finite range with abs(f) ≤ mλ, λ ≥ λ_0, ω outside a set of small measure and almost every θ_1 there is localization at all energies (pure point spectrum, exponentially decaying eigenfunctions, moments bounded in time), also at the energies excluded by Bourgain and Kachkovskiy: for every θ_2−θ_1 if v does not have the symmetry v(x+1/2) = −v(x), and for every θ_2−θ_1 at a distance of at least λ^(−2+α) from 1/2 mod 1 if it has, for instance for the cosine; for θ_2−θ_1 closer to 1/2 there is localization at all energies at a distance of at least λ^(−1+α) from f(0) (30 December 2026, passed hostile audits by eight auditors, who divided the proofs; blind reconstruction in progress). Older result, verified (passed hostile audit and blind reconstruction): for θ_2 = θ_1+1/2 and v(x+1/2) = −v(x) dynamical localization fails at the excluded energy f(0), also inside the spectrum of the operator without interaction, for all values f(0) outside a countable set. Open: the type of the spectrum near f(0) for θ_2−θ_1 close to 1/2, if f(0) lies inside the spectrum of the operator without interaction. AI-generated proofs, not refereed, not checked by a human'
   slug: localization-excluded-energies-inside-non-intera
   pdf: problems/p413-localization-excluded-energies-inside-non-intera/problem.pdf
   solution: ''

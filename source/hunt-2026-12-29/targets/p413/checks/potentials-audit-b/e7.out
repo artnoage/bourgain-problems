@@ -1,0 +1,41 @@
+eps = 1/1000000000000 ; exponents: m0 1.0e-12, M0 6.0e-12, Mt 1.20e-06, K 3.0e-05, r <= 6.0e-05, final 1.50e-04
+   OK  m0^8 <= K
+   OK  Mt^20 <= K
+   OK  K >= m0^2
+   OK  Mt^sigma >= m0^2
+   OK  Mt^sigma0 >= m0^2
+   OK  Mt > m0 (delta_2 << rho^2)
+   OK  M0^8 <= l0^(4/5)/2
+   OK  Mt <= N^(c3/25)
+   OK  M1^sigma0 >= N^(3 sigma)
+   OK  N^0.03 <= l0^0.9
+   OK  m0*M1 <= N^(4/5)
+   OK  K^5 (large scales, r+1<=K^2, Xi1+K<=K) <= N^0.03
+   OK  K^4 (small scales) <= N^0.03
+   OK  K/6 >= N^(2 sigma)
+   OK  c3/25 > sigma (sum over squares)
+   OK  L^(1/25+4/5+1/25) < L^0.9
+   OK  core conditions K0^2 <= K^2
+   OK  6*eps*C4 = sigma/4 (24.2)
+   OK  sigma*C4 > 4
+eps = 1/100000000000000 ; exponents: m0 1.0e-14, M0 6.0e-14, Mt 1.20e-08, K 3.0e-05, r <= 6.0e-05, final 1.50e-04
+   OK  m0^8 <= K
+   OK  Mt^20 <= K
+   OK  K >= m0^2
+   OK  Mt^sigma >= m0^2
+   OK  Mt^sigma0 >= m0^2
+   OK  Mt > m0 (delta_2 << rho^2)
+   OK  M0^8 <= l0^(4/5)/2
+   OK  Mt <= N^(c3/25)
+   OK  M1^sigma0 >= N^(3 sigma)
+   OK  N^0.03 <= l0^0.9
+   OK  m0*M1 <= N^(4/5)
+   OK  K^5 (large scales, r+1<=K^2, Xi1+K<=K) <= N^0.03
+   OK  K^4 (small scales) <= N^0.03
+   OK  K/6 >= N^(2 sigma)
+   OK  c3/25 > sigma (sum over squares)
+   OK  L^(1/25+4/5+1/25) < L^0.9
+   OK  core conditions K0^2 <= K^2
+   OK  6*eps*C4 = sigma/4 (24.2)
+   OK  sigma*C4 > 4
+zeta<beta<zeta_prime<0.675: True

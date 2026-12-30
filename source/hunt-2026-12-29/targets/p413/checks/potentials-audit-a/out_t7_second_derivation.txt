@@ -1,0 +1,86 @@
+p=0 eta=0.0
+   r=4.0  2-tr(A_+ + A_-)=0.0002377  small eigenvalues 6.311e-7 6.311e-7   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.287  |<chi_+,chi_->|/eps=1.599e-9
+   r=5.0  2-tr(A_+ + A_-)=1.724e-6  small eigenvalues 6.645e-9 6.645e-9   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.09424  |<chi_+,chi_->|/eps=5.695e-12
+   r=6.0  2-tr(A_+ + A_-)=1.154e-6  small eigenvalues 2.042e-8 2.042e-8   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2251  |<chi_+,chi_->|/eps=1.231e-11
+   r=7.0  2-tr(A_+ + A_-)=3.641e-7  small eigenvalues 8.649e-10 8.649e-10   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.4323  |<chi_+,chi_->|/eps=4.785e-14
+   r=8.0  2-tr(A_+ + A_-)=8.702e-8  small eigenvalues 5.145e-13 5.145e-13   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1078  |<chi_+,chi_->|/eps=2.842e-15
+   r=9.0  2-tr(A_+ + A_-)=6.418e-8  small eigenvalues 1.112e-14 1.112e-14   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.5586  |<chi_+,chi_->|/eps=1.028e-15
+   r=10.0  2-tr(A_+ + A_-)=2.277e-7  small eigenvalues 3.808e-16 3.808e-16   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1139  |<chi_+,chi_->|/eps=5.966e-17
+   r=11.0  2-tr(A_+ + A_-)=6.333e-8  small eigenvalues 2.528e-16 2.528e-16   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2062  |<chi_+,chi_->|/eps=3.044e-16
+   r=12.0  2-tr(A_+ + A_-)=7.214e-8  small eigenvalues 5.873e-23 5.873e-23   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9288  |<chi_+,chi_->|/eps=6.447e-22
+   r=13.0  2-tr(A_+ + A_-)=3.964e-7  small eigenvalues 9.4e-22 9.4e-22   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1274  |<chi_+,chi_->|/eps=3.136e-20
+   r=14.0  2-tr(A_+ + A_-)=1.471e-6  small eigenvalues 1.388e-24 1.388e-24   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.6925  |<chi_+,chi_->|/eps=2.128e-22
+   r=15.0  2-tr(A_+ + A_-)=7.163e-7  small eigenvalues 1.221e-23 1.221e-23   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2441  |<chi_+,chi_->|/eps=2.676e-22
+   r=16.0  2-tr(A_+ + A_-)=1.457e-11  small eigenvalues 2.147e-34 2.147e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.08812  |<chi_+,chi_->|/eps=7.545e-32
+   r=17.0  2-tr(A_+ + A_-)=1.645e-8  small eigenvalues 4.8e-28 4.8e-28   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2524  |<chi_+,chi_->|/eps=7.638e-26
+   r=18.0  2-tr(A_+ + A_-)=7.88e-9  small eigenvalues 4.331e-34 4.331e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.0977  |<chi_+,chi_->|/eps=6.79e-29
+   r=19.0  2-tr(A_+ + A_-)=6.386e-7  small eigenvalues 3.443e-30 3.443e-30   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.3138  |<chi_+,chi_->|/eps=4.397e-26
+   r=20.0  2-tr(A_+ + A_-)=9.75e-8  small eigenvalues 1.322e-35 1.322e-35   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9027  |<chi_+,chi_->|/eps=7.152e-32
+   r=21.0  2-tr(A_+ + A_-)=1.276e-8  small eigenvalues 1.632e-35 1.632e-35   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1424  |<chi_+,chi_->|/eps=3.346e-31
+   r=22.0  2-tr(A_+ + A_-)=2.882e-9  small eigenvalues 2.42e-43 2.42e-43   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9955  |<chi_+,chi_->|/eps=8.385e-37
+   max ratios: ['1.0', '0.9955', '1.5994e-9']
+p=5 eta=0.0
+   r=4.5  2-tr(A_+ + A_-)=0.0006242  small eigenvalues 1.493e-7 1.493e-7   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.68e-8
+   r=5.5  2-tr(A_+ + A_-)=2.173e-6  small eigenvalues 1.501e-11 1.501e-11   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=4.033e-13
+   r=6.5  2-tr(A_+ + A_-)=8.735e-7  small eigenvalues 1.884e-9 1.884e-9   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.646e-11
+   r=7.5  2-tr(A_+ + A_-)=1.436e-8  small eigenvalues 6.103e-12 6.103e-12   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=7.417e-14
+   r=8.5  2-tr(A_+ + A_-)=3.04e-7  small eigenvalues 5.363e-12 5.363e-12   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.736e-13
+   r=9.5  2-tr(A_+ + A_-)=7.991e-9  small eigenvalues 8.458e-17 8.458e-17   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.207e-19
+   r=10.5  2-tr(A_+ + A_-)=2.855e-8  small eigenvalues 1.401e-15 1.401e-15   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.94e-17
+   r=11.5  2-tr(A_+ + A_-)=1.592e-9  small eigenvalues 2.029e-22 2.029e-22   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.603e-21
+   r=12.5  2-tr(A_+ + A_-)=3.604e-7  small eigenvalues 5.477e-19 5.477e-19   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.773e-18
+   r=13.5  2-tr(A_+ + A_-)=0.005122  small eigenvalues 2.215e-24 2.215e-24   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.67e-24
+   r=14.5  2-tr(A_+ + A_-)=1.967e-6  small eigenvalues 1.613e-25 1.613e-25   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.934e-24
+   r=15.5  2-tr(A_+ + A_-)=8.305e-9  small eigenvalues 2.674e-28 2.674e-28   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.669e-25
+   r=16.5  2-tr(A_+ + A_-)=1.557e-8  small eigenvalues 1.025e-26 1.025e-26   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=7.75e-25
+   r=17.5  2-tr(A_+ + A_-)=2.05e-7  small eigenvalues 1.204e-30 1.204e-30   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.641e-28
+   r=18.5  2-tr(A_+ + A_-)=0.0001166  small eigenvalues 3.847e-29 3.847e-29   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.062e-25
+   r=19.5  2-tr(A_+ + A_-)=5.751e-7  small eigenvalues 1.619e-34 1.619e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.539e-29
+   r=20.5  2-tr(A_+ + A_-)=9.764e-7  small eigenvalues 7.671e-37 7.671e-37   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=4.489e-31
+   r=21.5  2-tr(A_+ + A_-)=4.007e-8  small eigenvalues 2.374e-34 2.374e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.653e-29
+   max ratios: ['1.0', '1.0', '2.6795e-8']
+p=0 eta=1.0e-16
+   r=4.0  2-tr(A_+ + A_-)=0.0002377  small eigenvalues 6.311e-7 6.311e-7   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.287  |<chi_+,chi_->|/eps=1.599e-9
+   r=5.0  2-tr(A_+ + A_-)=1.724e-6  small eigenvalues 6.645e-9 6.645e-9   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.09424  |<chi_+,chi_->|/eps=5.695e-12
+   r=6.0  2-tr(A_+ + A_-)=1.154e-6  small eigenvalues 2.042e-8 2.042e-8   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2251  |<chi_+,chi_->|/eps=1.231e-11
+   r=7.0  2-tr(A_+ + A_-)=3.641e-7  small eigenvalues 8.649e-10 8.649e-10   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.4323  |<chi_+,chi_->|/eps=4.785e-14
+   r=8.0  2-tr(A_+ + A_-)=8.702e-8  small eigenvalues 5.145e-13 5.145e-13   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1078  |<chi_+,chi_->|/eps=2.842e-15
+   r=9.0  2-tr(A_+ + A_-)=6.418e-8  small eigenvalues 1.112e-14 1.112e-14   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.5586  |<chi_+,chi_->|/eps=1.028e-15
+   r=10.0  2-tr(A_+ + A_-)=2.277e-7  small eigenvalues 3.808e-16 3.808e-16   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1139  |<chi_+,chi_->|/eps=5.966e-17
+   r=11.0  2-tr(A_+ + A_-)=6.333e-8  small eigenvalues 2.528e-16 2.528e-16   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2062  |<chi_+,chi_->|/eps=3.044e-16
+   r=12.0  2-tr(A_+ + A_-)=7.214e-8  small eigenvalues 5.873e-23 5.873e-23   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9288  |<chi_+,chi_->|/eps=6.447e-22
+   r=13.0  2-tr(A_+ + A_-)=3.964e-7  small eigenvalues 9.4e-22 9.4e-22   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1274  |<chi_+,chi_->|/eps=3.136e-20
+   r=14.0  2-tr(A_+ + A_-)=1.471e-6  small eigenvalues 1.388e-24 1.388e-24   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.6925  |<chi_+,chi_->|/eps=2.128e-22
+   r=15.0  2-tr(A_+ + A_-)=7.163e-7  small eigenvalues 1.221e-23 1.221e-23   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2441  |<chi_+,chi_->|/eps=2.676e-22
+   r=16.0  2-tr(A_+ + A_-)=1.457e-11  small eigenvalues 2.147e-34 2.147e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.08812  |<chi_+,chi_->|/eps=7.545e-32
+   r=17.0  2-tr(A_+ + A_-)=1.645e-8  small eigenvalues 4.8e-28 4.8e-28   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.2524  |<chi_+,chi_->|/eps=7.638e-26
+   r=18.0  2-tr(A_+ + A_-)=7.88e-9  small eigenvalues 4.331e-34 4.331e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.0977  |<chi_+,chi_->|/eps=6.79e-29
+   r=19.0  2-tr(A_+ + A_-)=6.386e-7  small eigenvalues 3.443e-30 3.443e-30   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.3138  |<chi_+,chi_->|/eps=4.397e-26
+   r=20.0  2-tr(A_+ + A_-)=9.75e-8  small eigenvalues 1.322e-35 1.322e-35   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9027  |<chi_+,chi_->|/eps=7.152e-32
+   r=21.0  2-tr(A_+ + A_-)=1.276e-8  small eigenvalues 1.632e-35 1.632e-35   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.1424  |<chi_+,chi_->|/eps=3.346e-31
+   r=22.0  2-tr(A_+ + A_-)=2.882e-9  small eigenvalues 2.42e-43 2.42e-43   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=0.9955  |<chi_+,chi_->|/eps=8.385e-37
+   max ratios: ['1.0', '0.9955', '1.5994e-9']
+p=5 eta=1.0e-12
+   r=4.5  2-tr(A_+ + A_-)=0.0006242  small eigenvalues 1.493e-7 1.493e-7   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.68e-8
+   r=5.5  2-tr(A_+ + A_-)=2.173e-6  small eigenvalues 1.501e-11 1.501e-11   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=4.033e-13
+   r=6.5  2-tr(A_+ + A_-)=8.735e-7  small eigenvalues 1.884e-9 1.884e-9   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.646e-11
+   r=7.5  2-tr(A_+ + A_-)=1.436e-8  small eigenvalues 6.103e-12 6.103e-12   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=7.417e-14
+   r=8.5  2-tr(A_+ + A_-)=3.04e-7  small eigenvalues 5.363e-12 5.363e-12   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.736e-13
+   r=9.5  2-tr(A_+ + A_-)=7.991e-9  small eigenvalues 8.458e-17 8.458e-17   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.207e-19
+   r=10.5  2-tr(A_+ + A_-)=2.855e-8  small eigenvalues 1.401e-15 1.401e-15   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.94e-17
+   r=11.5  2-tr(A_+ + A_-)=1.592e-9  small eigenvalues 2.029e-22 2.029e-22   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.603e-21
+   r=12.5  2-tr(A_+ + A_-)=3.604e-7  small eigenvalues 5.477e-19 5.477e-19   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.773e-18
+   r=13.5  2-tr(A_+ + A_-)=0.005122  small eigenvalues 2.215e-24 2.215e-24   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.67e-24
+   r=14.5  2-tr(A_+ + A_-)=1.967e-6  small eigenvalues 1.613e-25 1.613e-25   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.934e-24
+   r=15.5  2-tr(A_+ + A_-)=8.305e-9  small eigenvalues 2.674e-28 2.674e-28   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.669e-25
+   r=16.5  2-tr(A_+ + A_-)=1.557e-8  small eigenvalues 1.025e-26 1.025e-26   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=7.75e-25
+   r=17.5  2-tr(A_+ + A_-)=2.05e-7  small eigenvalues 1.204e-30 1.204e-30   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.641e-28
+   r=18.5  2-tr(A_+ + A_-)=0.0001166  small eigenvalues 3.847e-29 3.847e-29   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=1.062e-25
+   r=19.5  2-tr(A_+ + A_-)=5.751e-7  small eigenvalues 1.619e-34 1.619e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=3.539e-29
+   r=20.5  2-tr(A_+ + A_-)=9.764e-7  small eigenvalues 7.671e-37 7.671e-37   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=4.489e-31
+   r=21.5  2-tr(A_+ + A_-)=4.007e-8  small eigenvalues 2.374e-34 2.374e-34   ||(1-J)chi_+||/eps=1.0  ||J chi_-||/eps=1.0  |<chi_+,chi_->|/eps=2.653e-29
+   max ratios: ['1.0', '1.0', '2.6795e-8']
+
+real	0m7.006s
+user	0m6.997s
+sys	0m0.008s

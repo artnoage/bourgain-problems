@@ -1,0 +1,20 @@
+min_s max_x |v(s+x)+v(s-x)| = 0.5612189480440223  ; max |v(x+1/2)+v(x)| = 2.4424906541753444e-15
+k=1: phi=1/2+k*om: ||(H-f(k))psi||/||psi|| = 6.1e-03
+    delta=0: eigenvectors with |E-f(k)|<0.02: 103, rms spread median 0.75, max 24.18
+    delta=0.0001: eigenvectors with |E-f(k)|<0.02: 100, rms spread median 0.82, max 5.82
+    delta=0.001: eigenvectors with |E-f(k)|<0.02: 96, rms spread median 0.32, max 1.25
+    delta=0.01: eigenvectors with |E-f(k)|<0.02: 63, rms spread median 0.15, max 1.00
+    delta=0.05: eigenvectors with |E-f(k)|<0.02: 52, rms spread median 0.12, max 0.96
+k=2: phi=1/2+k*om: ||(H-f(k))psi||/||psi|| = 6.1e-03
+    delta=0: eigenvectors with |E-f(k)|<0.02: 99, rms spread median 0.91, max 25.13
+    delta=0.0001: eigenvectors with |E-f(k)|<0.02: 100, rms spread median 0.94, max 13.29
+    delta=0.001: eigenvectors with |E-f(k)|<0.02: 95, rms spread median 0.62, max 6.12
+    delta=0.01: eigenvectors with |E-f(k)|<0.02: 69, rms spread median 0.16, max 1.01
+    delta=0.05: eigenvectors with |E-f(k)|<0.02: 49, rms spread median 0.14, max 0.59
+k=0: phi=1/2+k*om: ||(H-f(k))psi||/||psi|| = 4.1e-15
+    delta=0: eigenvectors with |E-f(k)|<0.02: 112, rms spread median 0.75, max 30.25
+    delta=0.0001: eigenvectors with |E-f(k)|<0.02: 113, rms spread median 0.72, max 13.66
+    delta=0.001: eigenvectors with |E-f(k)|<0.02: 108, rms spread median 0.43, max 2.05
+    delta=0.01: eigenvectors with |E-f(k)|<0.02: 85, rms spread median 0.13, max 0.74
+    delta=0.05: eigenvectors with |E-f(k)|<0.02: 75, rms spread median 0.10, max 0.48
+exit 0
