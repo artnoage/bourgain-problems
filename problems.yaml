@@ -462,7 +462,10 @@ problems:
     by the closed span of any set of Haar functions), and another proof of the theorem of Bourgain for
     the disc (d = 1); nothing for d >= 2; AI-generated, audited; the theorems on the two families of
     examples were proved again by another AI agent that was given the statements and the main ideas,
-    not refereed'
+    not refereed. A second note (two hostile audits, no second proof) gives the property, with all duals,
+    for bounded functions on trees with a bounded number of children and arbitrary linear constraints
+    on the increments, hence for Lipschitz functions on Sierpinski gaskets, and bounds for possible
+    counterexamples for d >= 2'
   slug: dpp-biduals-weak-completeness-duals-ball-polydis
   pdf: problems/p035-dpp-biduals-weak-completeness-duals-ball-polydis/problem.pdf
   solution: ''
