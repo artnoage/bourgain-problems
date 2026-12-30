@@ -1,0 +1,1479 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Anderson localization for two weakly interacting particles in the almost Mathieu potential},pdfauthor={Curated by Paata Ivanisvili}}
+\raggedbottom
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tn}[1]{\|#1\|_{\T}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\bB}{\mathbf B}
+\newcommand{\fb}{\mathfrak b}
+\newcommand{\fd}{\mathfrak d}
+\newcommand{\fe}{\mathfrak e}
+\newcommand{\fh}{\mathfrak h}
+\newcommand{\fm}{\mathfrak m}
+\newcommand{\fn}{\mathfrak n}
+\newcommand{\sE}{\mathsf E}
+\newcommand{\sH}{\mathsf H}
+\newcommand{\sM}{\mathsf M}
+\newcommand{\sN}{\mathsf N}
+\newcommand{\sS}{\mathsf S}
+\newcommand{\sm}{\mathsf m}
+\newcommand{\sq}{\mathsf q}
+\newcommand{\vr}{\varrho}
+\newcommand{\vs}{\varsigma}
+\newcommand{\Emax}{E_{\max}}
+\newcommand{\Cint}{C_{\mathrm{int}}}
+\newcommand{\Nh}{\widehat N}
+\newcommand{\Lp}{L^{+}}
+\newcommand{\fr}{\mathrm{fr}}
+\DeclareMathOperator{\DC}{DC}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\RE}{Re}
+\DeclareMathOperator{\IM}{Im}
+
+\makeatletter\@secpenalty=0 \makeatother
+
+\title[Two weakly interacting quasi-periodic particles]{Anderson localization for two weakly interacting particles in the almost Mathieu potential}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 47B39, 81Q10; Secondary 47B36, 82B44}
+\keywords{Anderson localization, interacting particles, almost Mathieu operator, quasi-periodic potential, integrated density of states, multi-scale analysis}
+
+\begin{document}
+
+\begin{abstract}
+Two quantum particles on $\Z$ move in the almost Mathieu potentials $2\lambda_1\cos2\pi(\theta_1+n_1\omega)$ and $2\lambda_2\cos2\pi(\theta_2+n_2\omega)$ and interact by a small potential $U(n_1,n_2)$ of finite range or, more generally, of low complexity. We consider all couplings $\lambda_1,\lambda_2>1$, that is, the whole regime in which single particles are localized, and every pair of phases. We prove that for almost every frequency $\omega$ with $\sup|U|\le\eps_0(\omega,\delta)$ the two-particle operator has pure point spectrum with exponentially decaying eigenfunctions, at all energies if $\lambda_1\ne\lambda_2$, and at all energies $|E|\ge\delta$ if $\lambda_1=\lambda_2$. The number $\eps_0(\omega,\delta)>0$ depends also on the couplings and on the complexity of $U$, but not on the phases. This is a partial answer to a question of Bourgain and Kachkovskiy, who proved localization of two particles in general analytic potentials at large coupling. For equal couplings and special phases there are bounded solutions without decay at energies near $0$, so a statement about all polynomially bounded solutions has to exclude a neighbourhood of $0$. The main new step concerns the particles without interaction. The pairs of one-particle energies with sum $E$ form a curve, and we show, with a quantitative bound, that outside the excluded energies this curve does not follow a straight segment in the coordinates which are given by the two integrated densities of states. The proof uses the reflection principle and a logarithmic barrier. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{sub:question}
+For $\lambda>0$, $\omega\in\R$ and $x\in\R$ let $h_\lambda(x)=h_{\lambda,\omega}(x)$ be the almost Mathieu operator on $\ell^2(\Z)$,
+\begin{equation}\label{e:am}
+(h_\lambda(x)\varphi)(n)=\varphi(n+1)+\varphi(n-1)+2\lambda\cos\big(2\pi(x+n\omega)\big)\varphi(n).
+\end{equation}
+Jitomirskaya~\cite[Theorem~1]{Jit99}\footnote{If the bibliography names an arXiv version of a paper, then we cite its theorems and sections in the numbering of that version.} proved that for almost all $\omega$ and $x$ this operator has pure point spectrum with exponentially decaying eigenfunctions if $\lambda>1$, and purely absolutely continuous spectrum if $\lambda<1$. For $\lambda=1$ and almost all $\omega$ and $x$ the spectrum is purely singular continuous; this is an earlier result of Gordon, Jitomirskaya, Last and Simon, see the remark after~\cite[Theorem~1]{Jit99}. So $\lambda>1$ is the regime in which one particle is localized.
+
+We consider two particles. Let $\lambda_1,\lambda_2>1$, let $\theta=(\theta_1,\theta_2)\in\R^2$, and let $U:\Z^2\to\R$ be a bounded function, the \emph{interaction}. We study the operator
+\[
+H_{\omega,\theta,U}=h_{\lambda_1}(\theta_1)\otimes1+1\otimes h_{\lambda_2}(\theta_2)+U
+\]
+on $\ell^2(\Z^2)$, that is,
+\[
+(H_{\omega,\theta,U}\psi)(n)=(\Delta\psi)(n)+\big(2\lambda_1\cos2\pi(\theta_1+n_1\omega)+2\lambda_2\cos2\pi(\theta_2+n_2\omega)+U(n)\big)\psi(n),
+\]
+where $n=(n_1,n_2)$ and $(\Delta\psi)(n)$ is the sum of $\psi$ over the four neighbours of $n$. A typical interaction is $U(n)=u(n_1-n_2)$, where $u$ is a function on $\Z$ with finite support. If $U=0$, then the particles are independent, and localization of the two particles follows from localization of each of them. Does it survive if $U$ is not zero, but small?
+
+For random potentials the answer is positive. Aizenman and Warzel~\cite[Theorem~1.1]{AW09} proved that a system of $n$ particles with an interaction of finite range is localized at every strength of the disorder at which one particle is completely localized, if the interaction is weak enough. Bourgain and Kachkovskiy raised the analogous question for quasi-periodic potentials. In the second paragraph of the introduction of~\cite{BK19} they recall the localization results for interacting particles in random potentials at large disorder, and continue:
+\begin{quote}\small
+Another phenomenon is the following decoupling result: suppose the single particle is localized for some $\lambda$. Then, for sufficiently small finite range interaction $U$, where the smallness depends on $\lambda$, the multi-particle system will also be localized. Unfortunately, despite some progress obtained in the present paper, a similar question in the quasiperiodic case remains largely open, and our current results are obtained using 2D methods.
+\end{quote}
+We treat this question for two particles in almost Mathieu potentials.
+
+\subsection{Results}\label{sub:results}
+Let $\tn{x}$ be the distance of $x\in\R$ to the nearest integer. We work with the set of frequencies
+\[
+\DC_*=\bigcup_{c>0}\big\{\omega\in\R:\ \tn{k\omega}\ge c|k|^{-1.01}\ \text{for all }k\in\Z\setminus\{0\}\big\},
+\]
+which has full measure in $\R$. The interactions are taken from the following class. It was introduced, up to an inessential change, by Bourgain and Kachkovskiy~\cite[Definition~2.1]{BK19}.
+
+\begin{definition}\label{def:U}
+Let $\Cint\ge1$. The class $\cU(\Cint)$ consists of all bounded functions $U:\Z^2\to\R$ with the following property: for every integer $M\ge1$ there are at most $(2M+1)^{\Cint}$ different functions among the restrictions of the translates $U(n+\cdot)$, $n\in\Z^2$, to the square $\{-M,\dots,M\}^2$.
+\end{definition}
+
+If $U(n)=u(n_1-n_2)$ and $u$ has finite support, then there are at most $4M+C(u)$ such restrictions, so $U\in\cU(\Cint)$ for some $\Cint$ that depends on $u$. Functions $U$ with finite support, periodic functions and finite sums of functions of these three types also belong to $\cU(\Cint)$ for suitable $\Cint$.
+
+Let $\Emax=2\lambda_1+2\lambda_2+5$. If $\sup|U|\le1$, then the spectrum of $H_{\omega,\theta,U}$ lies in $[-\Emax,\Emax]$. For $0<\delta\le1$ let
+\begin{align*}
+\cW_\delta&=\{E\in\R:\ \delta\le|E|\le\Emax\},&\fd(\delta)&=1+\log\tfrac1\delta,&&\text{if }\lambda_1=\lambda_2,\\
+\cW_\delta&=[-\Emax,\Emax],&\fd(\delta)&=1,&&\text{if }\lambda_1\ne\lambda_2.
+\end{align*}
+So for different couplings nothing depends on $\delta$. On $\Z^2$ we use $|n|=\max(|n_1|,|n_2|)$.
+
+\begin{theorem}\label{thm:main}
+Let $\lambda_1,\lambda_2>1$ and $\Cint\ge1$. There are a number $C_6\ge1$, which depends only on $\Cint$, and a $1$-periodic Borel function $\sm:\DC_*\to\{1,2,3,\dots\}$, which depends only on $\lambda_1$, $\lambda_2$ and $\Cint$, with the following property. Let $\theta\in\R^2$ and $U\in\cU(\Cint)$. Then for almost every $\omega\in\DC_*$ the operator $H=H_{\omega,\theta,U}$ satisfies \textup{(a)} and \textup{(b)} for every $\delta\in(0,1]$ with
+\begin{equation}\label{e:small}
+\sup|U|\le\exp\big(-\sm(\omega)\,\fd(\delta)^{C_6}\big).
+\end{equation}
+\begin{enumerate}
+\item[(a)] The spectrum of $H$ in $\cW_\delta$ is pure point: the range of the spectral projection $\chi_{\cW_\delta}(H)$ is spanned by eigenvectors of $H$.
+\item[(b)] Let $E\in\cW_\delta$, and let $\psi:\Z^2\to\C$ be a function with $H\psi=E\psi$ and $\sup_n(1+|n|)^{-2}|\psi(n)|<\infty$. Then there is a constant $C_\psi$ such that
+\[
+|\psi(n)|\le C_\psi e^{-c|n|}\quad(n\in\Z^2),\qquad c=\frac{\log\min(\lambda_1,\lambda_2)}{4000}.
+\]
+\end{enumerate}
+\end{theorem}
+
+In particular every eigenfunction with an energy in $\cW_\delta$ decays exponentially. The order of the quantifiers is important. First the phases and the interaction are chosen. Then the statement holds for all $\omega$ outside a set of measure zero, which may depend on $\theta$ and on $U$, but not on $\delta$. The smallness condition~\eqref{e:small} depends on $\lambda_1,\lambda_2,\Cint$, on $\delta$, and on $\omega$ through the number $\sm(\omega)$. It does not depend on the phases.
+
+If $\lambda_1\ne\lambda_2$, then~\eqref{e:small} is the condition $\sup|U|\le e^{-\sm(\omega)}$, and (a) and (b) hold for the whole spectrum. If $\lambda_1=\lambda_2$ and $0<\sup|U|\le e^{-\sm(\omega)}$, then the smallest number $\delta$ with~\eqref{e:small} is
+\[
+\delta=\exp\bigg(1-\Big(\frac{\log(1/\sup|U|)}{\sm(\omega)}\Big)^{1/C_6}\bigg).
+\]
+For fixed $\omega$ it tends to $0$ if $\sup|U|\to0$. So for a weaker interaction a smaller neighbourhood of the energy $0$ is excluded.
+
+By Fubini's theorem the roles of $\omega$ and $\theta$ can be exchanged, and one can choose one bound for $\sup|U|$ for most frequencies.
+
+\begin{corollary}\label{cor:main}
+Let $\lambda_1,\lambda_2>1$ and $\Cint\ge1$.
+\begin{enumerate}
+\item[(i)] Let $U\in\cU(\Cint)$. For almost every $\omega\in\DC_*$ the following is true for almost every $\theta\in\R^2$: the operator $H_{\omega,\theta,U}$ satisfies \textup{(a)} and \textup{(b)} for every $\delta\in(0,1]$ with~\eqref{e:small}.
+\item[(ii)] For every $\eta\in(0,1)$ there is a compact set $F_\eta\subset\DC_*\cap[0,1]$ with $|F_\eta|\ge1-\eta$, which depends only on $\eta,\lambda_1,\lambda_2,\Cint$, and for every $\delta\in(0,1]$ there is a number $\eps_\eta(\delta)>0$, which depends only on $\eta,\delta,\lambda_1,\lambda_2,\Cint$, such that the following holds for every $U\in\cU(\Cint)$ with $\sup|U|\le\eps_\eta(\delta)$. For every $\theta\in\R^2$ and almost every $\omega\in F_\eta$, and also for almost every $\omega\in F_\eta$ and almost every $\theta\in\R^2$, the operator $H_{\omega,\theta,U}$ satisfies \textup{(a)} and \textup{(b)}.
+\end{enumerate}
+\end{corollary}
+
+Some comments on the statements:
+
+\smallskip
+(1) \emph{The threshold.} We do not give an explicit bound for $\sm(\omega)$. We also do not claim that $\sm(\omega)$ can be bounded in terms of the constant $c$ in the definition of $\DC_*$. By Corollary~\ref{cor:main}(ii) one threshold can be used for almost every $\omega$ in a set of nearly full measure.
+
+\smallskip
+(2) \emph{The exceptional frequencies.} The null set of $\omega$ in Theorem~\ref{thm:main} has to depend on $\theta$, even for $U=0$. Indeed, for every irrational $\omega$ there is a dense $G_\delta$ set of phases $\theta_1$ for which $h_{\lambda_1}(\theta_1)$ has no eigenvalues, by a theorem of Jitomirskaya and Simon~\cite[Theorem~1J]{JS94}. For such $\theta_1$ and all $\theta_2$ the spectral measures of product vectors with respect to $H_{\omega,\theta,0}$ are convolutions with a continuous measure, so $H_{\omega,\theta,0}$ has no eigenvalues either. The interaction is chosen before the frequency; an interaction like $U(n)=u\,\mathrm{sgn}\cos(2\pi n_1\omega)$, which depends on $\omega$, is not covered. There are only countably many translates $U(n+\cdot)$ of a given $U$, and all of them belong to the same class and have the same supremum. So for almost every $\omega$ the theorem holds for all translates of $U$ simultaneously.
+
+\smallskip
+(3) \emph{Signs of the couplings.} The change from $\lambda_i$ to $-\lambda_i$ is the same as the change from $\theta_i$ to $\theta_i+\frac12$. So the results hold for all real couplings with $|\lambda_1|,|\lambda_2|>1$, if the cases $\lambda_1=\lambda_2$ and $\lambda_1\ne\lambda_2$ are replaced by $|\lambda_1|=|\lambda_2|$ and $|\lambda_1|\ne|\lambda_2|$.
+
+\smallskip
+(4) \emph{Equal phases.} Theorem~\ref{thm:main} covers the case that $\theta_1=\theta_2$, where both particles move in the same potential if $\lambda_1=\lambda_2$. If moreover $U(n_1,n_2)=U(n_2,n_1)$, then $H$ commutes with the exchange of the particles, and (a) and (b) also hold for the restrictions of $H$ to the symmetric and to the antisymmetric functions, that is, for two bosons and for two fermions.
+
+\subsection{Energies near zero for equal couplings}\label{sub:zero}
+Let $\lambda_1=\lambda_2=\lambda$, $\theta_2=\theta_1+\frac12$ and $U(n)=u\,\one_{n_1=n_2}$ with $u\in\R$. Since $\cos2\pi(\theta_1+\frac12+n\omega)=-\cos2\pi(\theta_1+n\omega)$, the two almost Mathieu potentials cancel each other on the diagonal $\{n_1=n_2\}$. Let
+\[
+\psi(n)=(-1)^{n_1}\ \text{ if }n_1=n_2,\qquad\psi(n)=0\ \text{ otherwise}.
+\]
+Every site of $\Z^2$ has either no neighbours on the diagonal or exactly two of them, and in the second case $\psi$ has opposite signs on these two. So $\Delta\psi=0$, and
+\[
+H_{\omega,\theta,U}\psi=u\,\psi .
+\]
+This holds for all $\omega$, $\theta_1$ and $u$. The function $\psi$ is bounded and does not decay. So the statement (b) is false for the energy $E=u$. This is no contradiction to Theorem~\ref{thm:main}, because~\eqref{e:small} implies $|u|\le e^{-\fd(\delta)}=\delta/e<\delta$, so that $u\notin\cW_\delta$. But it shows the following. If, for equal couplings, a theorem contains the statement (b) for all phases and for all interactions in $\cU(2)$ with $\sup|U|\le\eps$, then it has to exclude the energies $E$ with $|E|\le\eps$. (These functions $U$ belong to $\cU(2)$, because there are at most $4M+2\le(2M+1)^2$ different restrictions in Definition~\ref{def:U}.) For $U=0$ the example is due to Bourgain and Kachkovskiy; cf.~\cite[Remark~2.4(5)]{BK19} (the phases printed there seem to be a misprint). Remark~\ref{rem:exception} explains how the energy $0$ is distinguished in our proof.
+
+\subsection{What was known}\label{sub:known}
+\emph{Two particles in quasi-periodic potentials.} The operators which are studied in~\cite{BK19} by Bourgain and Kachkovskiy are
+\[
+\Delta+\lambda\big(v(n_1\omega+\theta_1)+v(n_2\omega+\theta_2)\big)+U(n_1,n_2)
+\]
+with a real analytic $1$-periodic function $v$ and an interaction $U$ of low complexity with $|U|\le m_{\mathrm{int}}|\lambda|$. If $v$ has no symmetry of cosine type, then for every $\eps>0$, all $\lambda\ge\lambda_0(v,\eps,m_{\mathrm{int}},\Cint)$ and all phases there is complete Anderson localization for all $\omega$ outside a set of measure less than~$\eps$ \cite[Theorem~2.2]{BK19}. If $v$ has such a symmetry and a bounded analytic extension to the strip $|\IM z|\le20$, for example $v(x)=\cos2\pi x$, then they get the same result at all energies $E$ that satisfy $|E-U_j|\ge\lambda e^{-(\log\lambda)^\mu}$ for all values $U_j$ of $U$, with some $\mu>0$~\cite[Theorem~2.3]{BK19}. The theorems of~\cite{BK19} and our results do not contain each other. In~\cite{BK19} the potential is much more general, and the interaction may be as large as the potential, but $\lambda$ has to be large. Here the potential is the cosine and the interaction is small, but all couplings $\lambda_1,\lambda_2>1$ are admitted. We take over from~\cite{BK19} the class of interactions and the general plan: a large deviation estimate on lines in the space of phases, a count of bad sites that holds for every phase, an induction on scales, and an elimination of the energy.
+
+In the introduction of~\cite{BK19} the authors also describe results of a paper of Bourgain, Jitomirskaya and Kachkovskiy in preparation, on the almost Mathieu potential with the interaction $u\,\one_{n_1=n_2}$ for $u\gg\lambda$: at energies near $u$ there is pure point spectrum for large $\lambda$ and almost every $\omega$, if $\theta_1-\theta_2$ is fixed, but there is some absolutely continuous spectrum for fixed $u\gg\lambda$ and suitable $\theta_1-\theta_2$. We know of no published proof. A result of the second kind is proved in~\cite[Theorem~1]{P412}. This is a different regime. The interaction is large there, and the energies lie outside the spectrum of the system without interaction.
+
+The introduction of~\cite{BK19} also mentions numerical work on two particles in the almost Mathieu potential, which led to the conjecture that in some regimes the interaction creates delocalized states. By Theorem~\ref{thm:main} this does not happen, for almost every $\omega$, if the interaction satisfies~\eqref{e:small} and if, for equal couplings, one considers only energies with $|E|\ge\delta$.
+
+We know of no other localization result for two interacting particles in a quasi-periodic potential that covers couplings which are not large. Liu~\cite[Theorems~2.4 and~3.24]{Liu22} has a general form of the induction on scales which admits terms of low complexity; the applications to operators with such terms in that paper are for large couplings.
+
+\emph{Other models.} For random potentials see~\cite{AW09} and the references there. Chulaevsky~\cite{Chu14,Chu24} proved localization for interacting fermions in certain deterministic potentials. In~\cite[Theorem~2.1]{Chu24} two fermions on $\Z$ interact by a potential of finite range which does not have to be small. The external potential is strong. It is generated by a dynamical system on the circle, for example by a rotation with a Diophantine frequency, and by a special discontinuous function with infinitely many parameters; the result holds for most values of these parameters. Mastropietro~\cite{Mas15,Mas17,Mas22} studied many interacting fermions in the almost Mathieu potential and in similar potentials on $\Z^d$. He proved the exponential decay of the correlations in the ground state, if the hopping and the interaction are small compared with the potential.
+
+\emph{One particle.} For the almost Mathieu operator with $\lambda>1$ localization holds for every Diophantine $\omega$ and for all phases outside an explicit null set~\cite[Theorem~2]{Jit99}. For general analytic potentials in the regime of positive Lyapunov exponents, localization for every Diophantine frequency and almost every phase was announced very recently in the preprints of Ge and Jitomirskaya~\cite{GJ26} and of Cao, Shi and Zhang~\cite{CSZ26}; see also Shi~\cite{Shi26} for several frequencies and Shi, Wen and Wang~\cite{SWW26} for operators on~$\R$. We need more precise information on the almost Mathieu operator than localization. It is quoted in Section~\ref{sub:quoted} from papers of Avila and Jitomirskaya, of Leguil, You, Zhao and Zhou, and of Ge, You and Zhou.
+
+\subsection{Idea of the proof}\label{sub:idea}
+The proof has the same structure as the one in~\cite{BK19}. A site $n\in\Z^2$ is called good on the scale $M$ for the operator $H$ and the energy $E$ if the equation $(H-E)g=\one_n$ has an approximate solution $g$ which lives on the square of radius $M$ about $n$ and is not too large; the error has to be at most $e^{-\vr M}$ with a rate $\vr>0$ (Section~\ref{sub:good}). A solution of $H\psi=E\psi$ is small at good sites. One has to show: on every line $\{\theta+te\}$ in the space of phases a given site is bad only for a set of $t\in[0,1]$ of measure at most $e^{-M^\sigma}$. We call this a large deviation estimate.
+
+\smallskip
+\emph{The first scales.} In~\cite{BK19} the large deviation estimate on the first scale is read off from the potential. If $\lambda$ is large, then the hopping is a small perturbation. So a site can be bad only if $\lambda(v(\theta_1+m_1\omega)+v(\theta_2+m_2\omega))$ is close to $E-U_j$ for some nearby site $m$ and some value $U_j$ of $U$, and one needs that the level sets of $v(x)+v(y)$ are not close to segments; see~\cite[Theorems~3.9 and~3.10]{BK19}. If $\lambda$ is only slightly larger than $1$, this is of no use. Instead we start from the particles without interaction, and use that each of them is localized. For most phases $x$ the operator $h_{\lambda_i}(x)$ has an orthonormal basis of exponentially localized eigenfunctions, one for each site $a\in\Z$, with the eigenvalues $\cE_i(x+a\omega)$, where $\cE_i$ is an even $1$-periodic function, defined almost everywhere, which is decreasing on $(0,\frac12)$. If the site $0$ is bad for $H_{\omega,\theta,0}$ and $E$, then, after a tiny change of the phases, $E$ differs by less than $e^{-M^{0.95}/2}$ from a sum $\cE_1(\theta_1+a\omega)+\cE_2(\theta_2+c\omega)$ with $|a|,|c|\le M/4$. The functions $\cE_i$ are very irregular, since their values lie in Cantor sets~\cite{AJ09}. But their inverse functions are known. If $\cN_i$ is the integrated density of states, then
+\[
+\cN_i(\cE_i(x))=1-2\tn{x}
+\]
+(Lemma~\ref{lem:labels}). So the phases become linear if the energies are measured by $\cN_1$ and $\cN_2$. If the site $0$ is bad for many points of a line in the space of phases, then the curve
+\begin{equation}\label{e:introcurve}
+s\mapsto\big(\cN_1(s),\,\cN_2(E-s)\big),
+\end{equation}
+which describes the pairs of one-particle energies with sum $E$, is close to a straight segment for a set of $s$ whose measure with respect to $d\cN_1$ is not very small. Proposition~\ref{prop:curve} excludes this, with a quantitative bound that depends on $|E|$ if the couplings are equal. For equal couplings and $E=0$ the curve is a segment, because $\cN_2(-s)=1-\cN_1(s)$.
+
+\smallskip
+\emph{The curve is not flat.} The function $w_i(z)=\int\log(z-s)\,d\cN_i(s)$ is holomorphic in the upper half-plane. On the real axis its imaginary part is $\pi(1-\cN_i)$ and its real part is the Lyapunov exponent, which for the almost Mathieu operator is constant on the spectrum. If the curve~\eqref{e:introcurve} is $\eps$-close to a segment on a set $X$, then a certain combination $F$ of $w_1$, $w_2$ and constants is as small as $C\eps^{1/2}$ on $X$. If one uses this information only on the boundary of the half-plane, then one can expect at best a weak bound for $\eps$, which is not sufficient for the induction. But $F$ is purely imaginary on the relevant part of the spectrum, so it can be continued to the lower half-plane by \emph{reflection}, and then $X$ lies in the interior of a domain. The gaps of the spectrum are an obstacle, because they are dense and $F$ is not imaginary on them. We treat them according to their labels. A short interval meets at most one gap with a small label of each of the two spectra; we get rid of these gaps by passing from $F$ to the product $\Pi$ of four similar functions. The gaps with large labels are extremely short. There the jumps of $\Pi$ are tiny, and we \emph{remove} them with Cauchy integrals. The finitely many gaps in between are covered by small discs, whose influence is controlled by a \emph{logarithmic barrier}; this works because only few labels occur. In this way $\Pi$, and then one of its four factors, turns out to be very small in a part of the upper half-plane. The expansion at infinity shows that this can happen only if $\lambda_1=\lambda_2$ and $E$ is extremely close to $0$. A soft argument, which gives no bound, is described in Remark~\ref{rem:qualitative}.
+
+\smallskip
+\emph{Interaction.} On a given scale $M$ the estimate survives if $\sup|U|\le e^{-cM}$ with a suitable $c>0$. We use this for a finite range of scales, which depends on $\omega$ and $\delta$; this is the origin of~\eqref{e:small}. For larger scales we use induction, following~\cite{BK19}. One needs an upper bound for the number of bad sites in a large square, for every phase. The set of bad phases contains no long segments by the large deviation estimate, and Bourgain and Kachkovskiy~\cite[Theorem~5.1]{BK19} proved that semialgebraic sets of this kind contain few of the points $(\theta_1+n_1\omega,\theta_2+n_2\omega)$. Our definition of good sites leads to sets that are given by one polynomial inequality. For such sets we give a complete proof of the count, see Lemma~\ref{lem:lattice}, so that the paper does not depend on the general theorem.
+
+\smallskip
+\emph{Elimination of the energy.} So far $E$ was fixed. For localization one needs, for typical $\omega$, that the sites at distance about $\Nh=N^{100}$ from the origin are good, on a scale $M$ which is a power of $\log\Nh$, for all eigenvalues $E$ of $H$ on squares of radius about $N$. In this part~\cite[Section~8]{BK19} assumes that the decay rate satisfies $\gamma>10$, which again requires a large coupling. We replace this part by one more induction step in the variable $s$, where $\omega=\omega_0+s/\Nh$. If $s$ varies, then the phases at a site $x$ with $|x|\approx\Nh$ move along a line with the direction $x/\Nh$, the phases at the sites near $x$ move in almost the same way, and for all $\omega_0$ outside a small set the eigenvalues of $H$ on the square of radius $N$ about the origin are holomorphic functions of $s$. So the induction step can be applied to this family directly, and it works for every positive decay rate; see Section~\ref{sec:elim}. The last section contains the usual conclusion with generalized eigenfunctions.
+
+\subsection{What stays open}\label{sub:open}
+\begin{enumerate}
+\item \emph{Energies near zero for equal couplings.} For $\lambda_1=\lambda_2$ the theorem says nothing about $|E|<\delta$. The example in Section~\ref{sub:zero} concerns the property (b) and special phases. We do not know whether the spectrum near $0$ is pure point, for all or for almost all phases. In~\cite[Section~1]{BK19} the question of localization or delocalization at excluded energies that belong to the spectrum of the system without interaction is called largely open. The difficulty is not restricted to $\theta_2=\theta_1+\frac12$. For irrational $\omega$ and arbitrary phases there are integers $j$ for which $\theta_1-\theta_2-j\omega$ is as close to $\frac12$ modulo $1$ as one likes, and then the two almost Mathieu potentials nearly cancel each other on the whole diagonal $\{n_2-n_1=j\}$. In the same way they nearly cancel on antidiagonals $\{n_1+n_2=j\}$ for which $\theta_1+\theta_2+j\omega$ is close to $\frac12$ modulo~$1$.
+\item \emph{General analytic potentials} in the regime of positive Lyapunov exponents. This case of the question of Bourgain and Kachkovskiy is open in this paper. (After this paper had been written, an extension to all analytic potentials for which Avila's acceleration is one on the spectrum was written down and audited by AI agents; see the file \nolinkurl{NOTE-GENERAL-POTENTIALS.md} in the folder \nolinkurl{source/hunt-2026-12-29/targets/p411} of the repository \url{https://github.com/paatai/bourgain-problems}. The case of larger acceleration is open there too.) Our proof uses that the Lyapunov exponent is constant on the spectrum, which makes the reflection possible. It also uses that an energy belongs to only one pair of phases $\pm x$ modulo $\omega\Z+\Z$; for general potentials the number of these phases can be larger, see the abstract of~\cite{GJ26}.
+\item \emph{The frequencies and the constants.} We get no result for a given Diophantine $\omega$, we have no description of the exceptional null set, and no explicit bound for the interaction in terms of~$\omega$. We do not know whether one null set of frequencies can serve for all interactions in $\cU(\Cint)$ at once, and we do not study how the bound for the interaction behaves if a coupling tends to~$1$.
+\item \emph{Dynamics.} Our results concern the spectrum and the eigenfunctions, not the time evolution. For the operators of Section~\ref{sub:zero}, for $u$ outside a countable set that depends on $\lambda$ and $\omega$, and for almost every $\theta_1$, the time averages of the moments of order $p>1$ of a wave packet that starts at a site of the diagonal are unbounded, even if it is first localized in energy near $u$; this is \cite[Theorem~2(b)]{P412}. As $u$ lies in the excluded window, there is no contradiction to Theorem~\ref{thm:main}. But it follows that the window cannot be omitted in a dynamical statement that is to hold for all phases.
+\item \emph{Other systems}: more than two particles; two different frequencies for the two particles; interactions which are not small, for couplings which are not large.
+\end{enumerate}
+
+\subsection{Provenance}\label{sub:provenance}
+The proofs were generated using Grok Bot using Grok Build. They were first written by an AI agent as a research note. Then two other AI agents examined complementary parts of the note line by line in hostile audits, one of them the material of Sections~\ref{sec:notation}--\ref{sec:good}, the other one the material of Sections~\ref{sub:good} and~\ref{sec:tools}--\ref{sec:loc}. They found all statements and proofs of their parts valid. They asked for a number of small additions and changes of wording, and the second audit contained the self-contained proof of the count in Section~\ref{sub:count}. All of this has been carried out. The present text was then written by another AI agent from the note and the audits, with all steps in full. The present text was then examined line by line by a further AI agent who had not taken part in the earlier work. This audit found all statements and proofs valid and asked only for changes of wording, which have been made. Remark~\ref{rem:qualitative} is taken from the first audit of the note. The paper is unrefereed, and no human has checked the proofs.
+
+\section{Notation and quoted results}\label{sec:notation}
+
+\subsection{Notation}\label{sub:notation}
+For $x\in\R$ let $\tn{x}$ be the distance of $x$ to $\Z$ and $\{x\}\in[0,1)$ the fractional part of $x$. The norm of $\ell^2(\Z)$ and of $\ell^2(\Z^2)$ and the operator norm are written $\|\cdot\|$. On $\Z^2$ we use $|n|=\max(|n_1|,|n_2|)$; distances in $\Z^2$ refer to this norm. For $x\in\Z^2$ and an integer $M\ge0$ let
+\[
+Q_M(x)=\{y\in\Z^2:\ |y-x|\le M\},
+\]
+the square of radius $M$ about $x$; it has $(2M+1)^2$ points. $\one_A$ is the indicator function of a set $A$, and $\one_x=\one_{\{x\}}$ is the unit vector at the site $x$. For real functions $g,\psi$ on $\Z$ or $\Z^2$, one of which has finite support, $\langle g,\psi\rangle=\sum_ng(n)\psi(n)$. An operator with a real matrix of finite range is applied to every function on $\Z^2$, not only to those in $\ell^2$. $\Delta$ is the sum over the four neighbours on $\Z^2$, so $\|\Delta\|=4$. $D(z,r)$ is the open disc in $\C$ with centre $z$ and radius $r$. $|A|$ is the Lebesgue measure of $A$, or the outer measure if $A$ is not known to be measurable; $\log$ is the natural logarithm.
+
+The couplings $\lambda_1,\lambda_2>1$ and the number $\Cint\ge1$ are fixed in the whole paper. For $\omega\in\R$ put $\tau=1.01$ and, for $c>0$,
+\[
+\DC(c)=\{\omega\in\R:\ \tn{k\omega}\ge c|k|^{-\tau}\ \text{for all }k\in\Z\setminus\{0\}\},\qquad \DC_*=\bigcup_{c>0}\DC(c).
+\]
+The set $\DC_*$ has full measure. We write
+\begin{gather*}
+\lambda_{\min}=\min(\lambda_1,\lambda_2),\qquad \Emax=2\lambda_1+2\lambda_2+5,\\
+\gamma_1=\tfrac14\log\lambda_{\min},\qquad\gamma_2=\tfrac12\log\lambda_{\min},\qquad\gamma_3=\tfrac1{100}\gamma_2 .
+\end{gather*}
+
+\emph{Constants.} $C,c,C_1,C_2,\dots$ are positive constants which depend only on $\lambda_1,\lambda_2$ and $\omega\in\DC_*$, and from Section~\ref{sec:count} on also on $\Cint$. They may change from line to line if they carry no index. They never depend on the energy $E$, the phases, the interaction $U$, the number $\delta$ in Theorem~\ref{thm:main}, or on scales. ``$M$ large'' means $M\ge C$. In Sections~\ref{sec:elim} and~\ref{sec:loc} the convention is changed; this is said there.
+
+\subsection{Quoted results}\label{sub:quoted}
+For $\lambda>0$ and $x\in\R$ let $h_\lambda(x)$ be the almost Mathieu operator~\eqref{e:am}. Let
+\begin{equation}\label{e:ids}
+\cN(E)=\cN_\lambda(E)=\int_0^1\big\langle\one_0,\chi_{(-\infty,E]}(h_\lambda(x))\one_0\big\rangle\,dx
+\end{equation}
+be the integrated density of states and $L=L_\lambda$ the Lyapunov exponent. We use four facts from the literature on one particle.
+
+\begin{itemize}
+\item[(Q1)] (Avila and Jitomirskaya~\cite[Section~2.2]{AJ09}.) Let $\omega$ be irrational. Then $\cN$ is continuous and nondecreasing. The spectrum $\Sigma=\Sigma_\lambda$ of $h_\lambda(x)$ does not depend on $x$, it is the set of points in no neighbourhood of which $\cN$ is constant, and $\Sigma\subset[-2-2\lambda,2+2\lambda]$. The Thouless formula $L(E)=\int\log|E-s|\,d\cN(s)$ holds. If $E\in\Sigma$, then $L(E)=\max\{0,\log\lambda\}$. This last fact is a theorem of Bourgain and Jitomirskaya~\cite[Corollary~2]{BJ02}, where the coupling $\lambda$ is twice our $\lambda$; see also~\cite[Theorem~2.1]{AJ09}.
+\item[(Q2)] (Avila and Jitomirskaya~\cite[Theorem~1.2]{AJ10}.) If $\omega$ is Diophantine and $\lambda>0$, $\lambda\ne1$, then $\cN$ is $1/2$-H\"older continuous.
+\item[(Q3)] (Leguil, You, Zhao and Zhou~\cite[Section~1 and Theorem~1.1]{LYZZ24}.) On each bounded component of $\R\setminus\Sigma$ (a \emph{gap}) one has $\cN\equiv k\omega$ modulo $1$ for a unique $k\in\Z$, the \emph{label} of the gap (gap labelling). If $\omega$ is Diophantine, $\lambda>1$ and $0<\xi<1$, then a gap with label $k$ has length at most $C(\lambda,\omega,\xi)\lambda^{-\xi|k|}$.
+\item[(Q4)] (Ge, You and Zhou~\cite[Definition~1.1, Proposition~6.2 and proof of Theorem~7.1]{GYZ23}.) Let $\omega\in\DC_*$ and $\lambda>1$. For $E\in\R$ let $\rho(E)\in[0,\frac12]$ be the rotation number at the energy $E$ of the dual cocycle, that is, of the almost Mathieu cocycle with coupling $\lambda^{-1}$. The function $\rho$ is nonincreasing. Let $0<\kappa\le\frac12$ and let $x\in[0,\frac12]$ be such that $\tn{2x-m\omega}\ge\kappa(1+|m|)^{-\tau}$ for all $m\in\Z$. Then there is exactly one $E=E(x)$ with $\rho(E)=x$, and $\lambda E(x)$ is an eigenvalue of $h_\lambda(x)$. Moreover, let $\eps>0$ be such that $h_1:=(2\pi)^{-1}\log\lambda-\eps>0$, and put $\gamma=2\pi(h_1-\eps/96)$. There is a constant $C_5=C_5(\lambda,\omega,\eps)$, which does not depend on $x$ and $\kappa$, such that this eigenvalue has a normalized eigenfunction $\varphi$ with
+\begin{equation}\label{e:q4}
+|\varphi(n)|\le C_5|\log\kappa|^{4\tau}\kappa^{-\eps/(10h_1)}\Big(e^{-\gamma|n|}+\min\Big\{1,\frac{C_5|\ell|^{\tau}e^{-\gamma|\ell|}}{\kappa}\Big\}e^{-\gamma|n+\ell|}\Big)\qquad(n\in\Z)
+\end{equation}
+for some integer $\ell$ with $|\ell|\le C_5|\log\kappa|^4$.
+\end{itemize}
+
+Everything else that we need is proved below. The classical facts that we use without a reference are the theorem of Plemelj and Privalov on Cauchy integrals, Jensen's formula, Harnack's inequality, the maximum principle and the mean value inequality for sub- and superharmonic functions, and elementary facts about resultants and discriminants.
+
+\section{One particle}\label{sec:one}
+
+In this section $\omega\in\DC_*$ and $\lambda\in\{\lambda_1,\lambda_2\}$ are fixed, $h=h_\lambda$, and $\cN$, $\Sigma$, $L$ belong to $h$. We collect what we need about one particle.
+
+\subsection{Density of states and gaps}\label{sub:gaps}
+By (Q2), $|\cN(E)-\cN(E')|\le C|E-E'|^{1/2}$ for all $E,E'\in\R$. In particular the measure $d\cN$ has no atoms. By (Q1), $\cN(E_1)<\cN(E_2)$ whenever the open interval $(E_1,E_2)$ contains a point of $\Sigma$. So $0<\cN<1$ on every gap, its label $k$ is not $0$, the value of $\cN$ on it is $\{k\omega\}$, and two different gaps have different labels. For $k\ne0$ let $G_k$ be the gap with label $k$, if there is one. By (Q3) with $\xi=\frac12$, and as $2\gamma_1\le\frac12\log\lambda$,
+\begin{equation}\label{e:gaplength}
+|G_k|\le Ce^{-2\gamma_1|k|}.
+\end{equation}
+We say that $G_k$ has \emph{order} $|k|$. The two unbounded components of $\R\setminus\Sigma$, on which $\cN=0$ and $\cN=1$, are called gaps of order $0$.
+
+\emph{Let $k_0\ge1$. The values of $\cN$ on two different gaps of order at most $k_0$ differ by at least}
+\begin{equation}\label{e:gapsep}
+ck_0^{-\tau}.
+\end{equation}
+Indeed, for two labels $k\ne k'$ the difference is congruent to $(k-k')\omega$ modulo~$1$, and $0<|k-k'|\le2k_0$; for a label $k\neq0$ and an unbounded component it is congruent to $\pm k\omega$; for the two unbounded components it is~$1$.
+
+With the unitary operator $(W\varphi)(n)=(-1)^n\varphi(n)$ one has $Wh(x)W=-h(x+\frac12)$. So $d\cN$ is symmetric about $0$, and
+\begin{equation}\label{e:moments}
+\int d\cN=1,\qquad\int s\,d\cN(s)=0,\qquad\int s^2\,d\cN(s)=\int_0^1\|h(x)\one_0\|^2dx=2+2\lambda^2 .
+\end{equation}
+
+\subsection{The function \texorpdfstring{$w$}{w}}\label{sub:w}
+For $\IM z>0$ let
+\[
+w(z)=\int\log(z-s)\,d\cN(s),\qquad 0<\arg(z-s)<\pi .
+\]
+Then $w$ is holomorphic in the upper half-plane and $w'(z)=\int(z-s)^{-1}d\cN(s)$.
+
+\emph{There is $C$ such that $|w(z)-w(z')|\le C|z-z'|^{1/2}$ if $\IM z,\IM z'>0$ and $|z-z'|\le\frac12$. So $w$ extends continuously to $\{\IM z\ge0\}$, and the extension satisfies the same estimate.} To see this, let $a=|z-z'|>0$. If $|s-z|>2a$, then $|\log(z-s)-\log(z'-s)|\le a/(|s-z|-a)\le2a/|s-z|$, by integration along the segment from $z'$ to $z$. As $\{s\in\R:|s-z|\le r\}$ is empty or an interval of length at most $2r$,
+\[
+\int_{|s-z|>2a}\frac{2a}{|s-z|}\,d\cN(s)\le\sum_{j\ge1}\frac{2a}{2^ja}\,d\cN\big\{s:|s-z|\le2^{j+1}a\big\}\le\sum_{j\ge1}2^{1-j}C(2^{j+2}a)^{1/2}\le Ca^{1/2}.
+\]
+If $|s-z|\le2a$, then $|s-z'|\le3a$, and
+\[
+|\log(z-s)-\log(z'-s)|\le\pi+\log\frac{4a}{|z-s|}+\log\frac{4a}{|z'-s|} .
+\]
+The set of these $s$ has $d\cN$-measure at most $Ca^{1/2}$, and
+\begin{align*}
+\int_{|s-z|\le2a}\log\frac{4a}{|z-s|}\,d\cN(s)&\le\sum_{j\ge1}(j+1)\log2\cdot d\cN\{s:|s-z|\le2^{1-j}\cdot2a\}\\
+&\le\sum_{j\ge1}(j+1)C(2^{-j}a)^{1/2}\le Ca^{1/2}.
+\end{align*}
+The integral with $z'$ is estimated in the same way. This proves the claim.
+
+For real $x$ let $y\downarrow0$ in $w(x+iy)$. The functions $\log|x+iy-s|$ decrease to $\log|x-s|$, and $\arg(x+iy-s)$ tends to $0$ if $s<x$ and to $\pi$ if $s>x$. By the Thouless formula, and since $d\cN$ has no atoms,
+\begin{equation}\label{e:wreal}
+w(x)=L(x)+i\pi(1-\cN(x))\qquad(x\in\R).
+\end{equation}
+In particular $L$ is locally $1/2$-H\"older. Put $\Lp(x)=L(x)-\log\lambda$. By (Q1), $\Lp=0$ on $\Sigma$. Therefore
+\begin{equation}\label{e:Lplus}
+|\Lp(x)|\le C\dist(x,\Sigma)^{1/2}\ \text{ if }\dist(x,\Sigma)\le1,\qquad |\Lp|\le C|G_k|^{1/2}\ \text{ on }G_k\quad(k\ne0).
+\end{equation}
+
+\subsection{Eigenfunctions}\label{sub:eig}
+For $0<\kappa\le\frac12$ let
+\[
+\cP_\kappa=\{x\in\R:\ \tn{2x-m\omega}\ge\kappa(1+|m|)^{-\tau}\ \text{for all }m\in\Z\}.
+\]
+This is a closed set, it is invariant under $x\mapsto x+1$ and $x\mapsto-x$, and
+\begin{equation}\label{e:phases}
+x\in\cP_\kappa\ \Longrightarrow\ x+a\omega\in\cP_{\kappa(1+2|a|)^{-\tau}}\quad(a\in\Z),\qquad\big|[0,1]\setminus\cP_\kappa\big|\le C\kappa .
+\end{equation}
+Indeed $\tn{2(x+a\omega)-m\omega}\ge\kappa(1+|m-2a|)^{-\tau}$ and $1+|m-2a|\le(1+|m|)(1+2|a|)$; and the measure is at most $\sum_{m\in\Z}2\kappa(1+|m|)^{-\tau}$.
+
+\begin{lemma}\label{lem:eig}
+Let $\cD=\bigcup_{0<\kappa\le1/2}\cP_\kappa$. There is an even, $1$-periodic function $\cE:\cD\to\Sigma$ that is strictly decreasing on $\cD\cap[0,\frac12]$, and for every $x\in\cD$ there is a real normalized $\Psi_x\in\ell^2(\Z)$ with $h(x)\Psi_x=\cE(x)\Psi_x$ such that
+\begin{equation}\label{e:Psi}
+|\Psi_x(n)|\le C_1\kappa^{-2}e^{-\gamma_2|n|}\qquad\text{for all }n\in\Z,\ \text{ if }x\in\cP_\kappa .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $x\in\cP_\kappa$ and $\bar x=\tn{x}\in[0,\frac12]$, so $x\equiv\pm\bar x$ modulo~$1$ and $\bar x\in\cP_\kappa$. Note that $\bar x\ne0,\frac12$, by the condition with $m=0$. We apply (Q4) at $\bar x$ and put $\cE(x)=\lambda E(\bar x)$. This is an eigenvalue of $h(\bar x)$, hence a point of $\Sigma$. If $x<x'$ are two points of $\cD\cap[0,\frac12]$, then $\rho(E(x))=x<x'=\rho(E(x'))$; as $\rho$ is nonincreasing, $E(x)>E(x')$. So $\cE$ is strictly decreasing on $\cD\cap[0,\frac12]$.
+
+Take $\eps=(\log\lambda)/100$. Then $h_1=(\frac1{2\pi}-\frac1{100})\log\lambda$, $\gamma=2\pi(h_1-\eps/96)>0.9\log\lambda\ge\gamma_2$ and $\eps/(10h_1)<\frac1{10}$. In~\eqref{e:q4} we have $e^{-\gamma|\ell|}e^{-\gamma|n+\ell|}\le e^{-\gamma|n|}$ and $|\ell|^\tau\le C|\log\kappa|^{4\tau}$. Hence the eigenfunction in (Q4) satisfies
+\[
+|\varphi(n)|\le C|\log\kappa|^{4\tau}\kappa^{-1/10}\big(1+C|\log\kappa|^{4\tau}\kappa^{-1}\big)e^{-\gamma|n|}\le C_1\kappa^{-2}e^{-\gamma_2|n|}.
+\]
+Eigenvalues of $h(\bar x)$ are simple, because the Wronskian of two solutions is constant and vanishes for two solutions in $\ell^2(\Z)$. As $h(\bar x)$ is real, $\varphi$ is a multiple of a real function; so we may take $\varphi$ real, and we put $\Psi_{\bar x}=\varphi$. If $x\equiv\bar x$, then $h(x)=h(\bar x)$ and we put $\Psi_x=\Psi_{\bar x}$. If $x\equiv-\bar x$, then $h(x)$ is the image of $h(\bar x)$ under the reflection $n\mapsto-n$, and we put $\Psi_x(n)=\Psi_{\bar x}(-n)$.
+\end{proof}
+
+The function $\Psi_x$ is determined up to its sign, because the eigenvalue $\cE(x)$ is simple. So $x\mapsto|\Psi_x(n)|^2$ is a $1$-periodic function on $\cD$. It is a Borel function: $\cD$ is a countable union of closed sets, $\cE$ is monotone on $\cD\cap[0,\frac12]$, and by the spectral theorem
+\[
+|\Psi_x(n)|^2=\lim_{T\to\infty}\frac1T\int_0^T\big\langle\one_n,e^{-it(h(x)-\cE(x))}\one_n\big\rangle\,dt .
+\]
+
+\begin{lemma}\label{lem:basis}
+For $x\in\cD$ and $a\in\Z$ put $\psi_a^x(n)=\Psi_{x+a\omega}(n-a)$. Then $h(x)\psi_a^x=\cE(x+a\omega)\psi_a^x$. There is a Borel set $\cD'\subset\cD$ of full measure in $\R$ such that
+\begin{equation}\label{e:basis}
+(\psi_a^x)_{a\in\Z}\ \text{ is an orthonormal basis of }\ell^2(\Z)\text{ for every }x\in\cD'.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By~\eqref{e:phases} $\cD$ is invariant under $x\mapsto x+\omega$ and has full measure. The equation for $\psi_a^x$ follows from the definition of $h$. Let $a\ne b$. If $\cE(x+a\omega)=\cE(x+b\omega)$, then $x+a\omega\equiv\pm(x+b\omega)$ modulo~$1$, by the monotonicity of $\cE$. The sign $+$ would give $(a-b)\omega\equiv0$, which is impossible since $\omega$ is irrational; the sign $-$ would give $2x\equiv-(a+b)\omega$, which is excluded for $x\in\cD$. So the $\psi^x_a$ are normalized eigenfunctions with different eigenvalues, and $(\psi_a^x)_a$ is orthonormal. By Bessel's inequality $\sum_a|\psi_a^x(p)|^2\le1$ for every $p\in\Z$, whereas
+\[
+\int_0^1\sum_a|\psi_a^x(p)|^2dx=\sum_a\int_0^1|\Psi_{x+a\omega}(p-a)|^2dx=\int_0^1\sum_a|\Psi_x(p-a)|^2dx=1 .
+\]
+So for almost every $x$ we have $\sum_a|\langle\one_p,\psi_a^x\rangle|^2=1=\|\one_p\|^2$ for all $p\in\Z$, and then all $\one_p$ belong to the closed span of the $\psi_a^x$.
+\end{proof}
+
+\subsection{Labels}\label{sub:labels}
+The next formula is the reason why the integrated density of states is the right coordinate for our problem.
+
+\begin{lemma}\label{lem:labels}
+For all $x\in\cD$
+\begin{equation}\label{e:labels}
+\cN(\cE(x))=1-2\tn{x}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By~\eqref{e:ids} and~\eqref{e:basis}, for every $e\in\R$,
+\begin{align*}
+\cN(e)&=\int_0^1\sum_a|\psi_a^x(0)|^2\,\one[\cE(x+a\omega)\le e]\,dx=\sum_a\int_0^1|\Psi_x(-a)|^2\,\one[\cE(x)\le e]\,dx\\
+&=\big|\{x\in[0,1)\cap\cD:\ \cE(x)\le e\}\big| .
+\end{align*}
+Here $\one[\,\cdot\,]$ is $1$ if the condition in the bracket holds and $0$ otherwise. In the second step we substituted $x-a\omega$ for $x$, and in the last step we used $\sum_a|\Psi_x(-a)|^2=1$.
+Take $e=\cE(x_0)$ with $x_0\in\cD$. Since $\cE$ is even, $1$-periodic and strictly decreasing on $\cD\cap[0,\frac12]$, the set on the right is $\{x\in[0,1)\cap\cD:\tn{x}\ge\tn{x_0}\}$, which has measure $1-2\tn{x_0}$.
+\end{proof}
+
+\subsection{A count}\label{sub:smallcount}
+
+\begin{lemma}\label{lem:smallcount}
+For every real $k_0\ge1$ and every interval $J\subset[0,1]$
+\begin{equation}\label{e:smallcount}
+\#\{k\in\Z:\ k_0<|k|\le2k_0,\ \{k\omega\}\in J\}\le C\big(k_0|J|+k_0^{1/101}\big).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $q\le k_0<q^+$ be consecutive denominators of convergents of $\omega$. Then $cq^{-\tau}\le\tn{q\omega}<1/q^+<1/k_0$, so $q\ge(ck_0)^{1/\tau}$. If $p/q$ is the convergent, then $|\omega-p/q|<q^{-2}$. So for $q$ consecutive integers $k$ the points $k\omega$ lie, modulo~$1$, within $1/q$ of $q$ different points of a translate of $q^{-1}\Z/\Z$, and at most $q(|J|+2/q)+1=q|J|+3$ of them have $\{k\omega\}\in J$. The set $\{k:k_0<|k|\le2k_0\}$ is covered by at most $2k_0/q+4$ blocks of $q$ consecutive integers, and
+\[
+\Big(\frac{2k_0}q+4\Big)(q|J|+3)\le6k_0|J|+\frac{6k_0}q+12,\qquad\frac{k_0}q\le Ck_0^{1-1/\tau}=Ck_0^{1/101}.\qedhere
+\]
+\end{proof}
+
+\section{The energy curve is not flat}\label{sec:curve}
+
+Let $(\cN,\Sigma,\lambda,L,\Lp,w)$ belong to one of the two particles and $(\tilde\cN,\tilde\Sigma,\tilde\lambda,\tilde L,\tilde L^{+},\tilde w)$ to the other one, in either order. Put
+\[
+\fe(E)=\min(1,|E|)\ \text{ if }\lambda_1=\lambda_2,\qquad \fe(E)=1\ \text{ if }\lambda_1\ne\lambda_2 .
+\]
+For a given energy $E$ consider the pairs $(x,E-x)$ of one-particle energies with sum $E$. The following proposition says that this set, seen in the coordinates $(\cN(x),\tilde\cN(E-x))$, is not close to a straight segment on a set of not too small measure.
+
+\begin{proposition}\label{prop:curve}
+Let $|E|\le\Emax$, $\fe(E)>0$, $\mu\in[-1,1]$, $\beta\in\R$, $0<p\le\frac12$, $0<\eps\le\frac12$, and
+\[
+X=\big\{x\in\Sigma:\ \dist(E-x,\tilde\Sigma)\le\eps,\ |\tilde\cN(E-x)-\beta-\mu\cN(x)|\le\eps\big\}.
+\]
+If $d\cN(X)\ge p$, then
+\begin{equation}\label{e:curve}
+\log\frac1\eps\le C\Big(1+\log\frac1{\fe(E)}\Big)^2\Big(\log\frac1p\Big)^{36}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Put $A=\log(1/\eps)$. We may assume $A\ge e$, because otherwise~\eqref{e:curve} is trivial, as $\log(1/p)\ge\log2$. Let
+\[
+\cL=\log\frac1p+\log A\ \ (\ge1),\qquad k_1=\lceil C_2\cL^2\rceil,\qquad R=C_2^{-3}\cL^{-5},\qquad n=\Big\lceil\frac{A}{2\gamma_1}\Big\rceil,
+\]
+where $C_2\ge1$ is a large constant that is fixed in Step~6. Until then the constants $C,c$ do not depend on $C_2$, unless this is said. We shall prove that
+\begin{equation}\label{e:curve1}
+A\le C(C_2)\Big(1+\log\frac1{\fe(E)}\Big)\cL^{36}.
+\end{equation}
+This implies the proposition. Indeed, if $\log A\le\log(1/p)$, then $\cL\le2\log(1/p)$ and~\eqref{e:curve} follows. Otherwise $\cL\le2\log A$, so $A\le C(1+\log(1/\fe(E)))(2\log A)^{36}\le C(1+\log(1/\fe(E)))A^{1/2}$, hence $A\le C(1+\log(1/\fe(E)))^2$, and $\log(1/p)\ge\log2$.
+
+We may assume that $A\ge C_3\cL^2$, where $C_3$ is large depending on $C_2$, because otherwise~\eqref{e:curve1} holds. In particular $n\ge4k_1$. The set $X$ is compact and not empty.
+
+\medskip
+\emph{Step 1 (a holomorphic function that is small on $X$).} As $X\neq\emptyset$, we have $|\beta|\le1+1+\frac12$. For $\IM z>0$ put
+\[
+w_2(z)=\overline{\tilde w(E-\bar z)} .
+\]
+This is a holomorphic function in the upper half-plane, and like $w$ it is locally $1/2$-H\"older up to $\R$. By~\eqref{e:wreal}, for real $x$,
+\[
+w(x)=L(x)+i\pi(1-\cN(x)),\qquad w_2(x)=\tilde L(E-x)-i\pi(1-\tilde\cN(E-x)).
+\]
+Let
+\[
+F=w_2+\mu w-\big[\log\tilde\lambda+\mu\log\lambda-i\pi(1-\beta)+i\pi\mu\big].
+\]
+Then on $\R$
+\begin{equation}\label{e:F}
+\RE F(x)=\tilde L^{+}(E-x)+\mu\Lp(x),\qquad\IM F(x)=\pi\big(\tilde\cN(E-x)-\beta-\mu\cN(x)\big).
+\end{equation}
+Let $x\in X$. Then $\Lp(x)=0$ by (Q1), $|\tilde L^{+}(E-x)|\le C\eps^{1/2}$ by~\eqref{e:Lplus}, and $|\IM F(x)|\le\pi\eps$. So
+\begin{equation}\label{e:FonX}
+|F(x)|\le C\eps^{1/2}=Ce^{-A/2}\qquad(x\in X).
+\end{equation}
+
+\medskip
+\emph{Step 2 (localization).} Let $\nu=d\cN$. Note that $R\le1$. We cover $[-2-2\lambda,2+2\lambda]$ by at most $C/R$ closed intervals of length $R/8$ with centres in $[-2-2\lambda,2+2\lambda]$. For one of them, $[x_0-\frac R{16},x_0+\frac R{16}]$, the compact set
+\[
+X_0=X\cap\big[x_0-\tfrac R{16},x_0+\tfrac R{16}\big]\quad\text{satisfies}\quad\nu(X_0)\ge cRp .
+\]
+Let $I_0=(x_0-2R,x_0+2R)$. There are two families of gaps: the gaps $G_k$ of $\Sigma$, and the sets $E-\tilde G_k$, where the $\tilde G_k$ are the gaps of $\tilde\Sigma$. In both families we include the two unbounded gaps of order $0$.
+
+\emph{At most one gap of order at most $4k_1$ of each family meets $I_0$.} Indeed, $\cN$ and $x\mapsto\tilde\cN(E-x)$ vary by at most $CR^{1/2}$ on $I_0$, whereas by~\eqref{e:gapsep} the values on two different gaps of order at most $4k_1$ differ by at least $ck_1^{-\tau}\ge c(C_2\cL^2)^{-1.01}$. As $R^{1/2}=C_2^{-3/2}\cL^{-5/2}$, the quotient of the two numbers is at most $CC_2^{-0.49}\cL^{-0.48}$, which is less than $1$ if $C_2$ is large.
+
+Let $G'$ be this gap of the first family and $\fn'$ the value of $\cN$ on it; let $E-\tilde G''$ be this gap of the second family and $\fn''$ the value of $\tilde\cN$ on $\tilde G''$. If there is no such gap, put $\fn'=\frac12$, $G'=\emptyset$, resp.\ $\fn''=\frac12$, $\tilde G''=\emptyset$.
+
+\medskip
+\emph{Step 3 (reflection).} On $\{\IM z\ge0\}$ let
+\[
+v=w-\log\lambda-i\pi(1-\fn'),\qquad v_2=w_2-\log\tilde\lambda+i\pi(1-\fn''),
+\]
+so that on $\R$
+\begin{equation}\label{e:vreal}
+v(x)=\Lp(x)+i\pi(\fn'-\cN(x)),\qquad v_2(x)=\tilde L^{+}(E-x)+i\pi(\tilde\cN(E-x)-\fn'').
+\end{equation}
+For $\IM z<0$ put $v(z)=-\overline{v(\bar z)}$ and $v_2(z)=-\overline{v_2(\bar z)}$. These functions are holomorphic off $\R$ and have continuous boundary values from above and from below. If we write $v$, $v_2$ or a function of them at a point of $\R$, we mean the boundary value from above; the boundary value of $v$ from below is $-\overline{v(x)}$.
+
+On $\Sigma$ the function $v$ is purely imaginary, so its two boundary values agree there. On $G'$ it is real, so $v$ changes its sign there and the boundary values of $v^2$ agree. On another gap $G_k$ of the first family the boundary values of $v$ are $\pm\Lp+i\pi(\fn'-\cN)$, so there
+\begin{equation}\label{e:jump}
+v^2(x+i0)-v^2(x-i0)=4\pi i(\fn'-\cN(x))\Lp(x).
+\end{equation}
+In the same way the boundary values of $v_2^2$ from above and from below agree on $\R$ except on the sets $E-\tilde G_k$ with $\tilde G_k\ne\tilde G''$, where the difference is $4\pi i(\tilde\cN(E-x)-\fn'')\tilde L^{+}(E-x)$.
+
+A computation gives
+\[
+F=v_2+\mu v+c',\qquad c'=i\pi(\fn''-\beta-\mu\fn'),\qquad|c'|\le5\pi .
+\]
+Let
+\begin{equation}\label{e:Pi}
+\Pi=\prod_{\vs,\vs'=\pm1}(\vs v_2+\vs'\mu v+c')=c'^4-2c'^2(v_2^2+\mu^2v^2)+(v_2^2-\mu^2v^2)^2 .
+\end{equation}
+[The two factors with $\vs=\vs'$ have the product $c'^2-(v_2+\mu v)^2$, the other two have the product $c'^2-(v_2-\mu v)^2$.] So $\Pi$ is a polynomial in $v^2$ and $v_2^2$. As $F$ is one of the four factors and the others are bounded on bounded sets, \eqref{e:FonX} gives $|\Pi(x)|\le Ce^{-A/2}$ for $x\in X$.
+
+\medskip
+\emph{Step 4 (removal of the short gaps).} Let $|k|>n$ and suppose that $G_k$ exists. As $n\ge4k_1$, $G_k\ne G'$. Let $j_k$ be the function~\eqref{e:jump} on $G_k$, extended by $0$ to $\R$. On $G_k$ the factor $\fn'-\cN$ is constant, $\Lp$ is $1/2$-H\"older and vanishes at both ends of $G_k$. So $j_k$ is $1/2$-H\"older on $\R$ with a uniform constant, and $|j_k|\le C|G_k|^{1/2}$. By the theorem of Plemelj and Privalov the function
+\[
+g_k(z)=\frac1{2\pi i}\int_{\R}\frac{j_k(s)}{s-z}\,ds\qquad(z\in\C\setminus\R)
+\]
+extends continuously to $\R$ from above and from below, and the difference of the two boundary values is $j_k$. Moreover
+\begin{equation}\label{e:gk}
+|g_k|\le C|G_k|^{1/2}\quad\text{on }\C\setminus\R .
+\end{equation}
+To see this, let $r=|G_k|$ and $x=\RE z$. If $\dist(x,G_k)\ge r$, then \eqref{e:gk} is clear. Otherwise $G_k\subset\{s:|s-x|\le3r\}$ and
+\[
+2\pi i\,g_k(z)=\int_{|s-x|\le3r}\frac{j_k(s)-j_k(x)}{s-z}\,ds+j_k(x)\int_{|s-x|\le3r}\frac{ds}{s-z}.
+\]
+The first integral is at most $\int_{|s-x|\le3r}C|s-x|^{-1/2}ds\le Cr^{1/2}$, and the last one is $i$ times a number in $[-\pi,\pi]$.
+
+By~\eqref{e:gk} and~\eqref{e:gaplength}, $\sum_{|k|>n}|g_k|\le C\sum_{|k|>n}e^{-\gamma_1|k|}\le Ce^{-\gamma_1n}\le Ce^{-A/2}$, and the sum converges uniformly. Let
+\[
+\cV=v^2-\sum_{|k|>n}g_k ,
+\]
+let $\cV_2$ be $v_2^2$ minus the analogous sum for the gaps $E-\tilde G_k$ with $|k|>n$, and put
+\[
+\Pi_n=c'^4-2c'^2(\cV_2+\mu^2\cV)+(\cV_2-\mu^2\cV)^2 .
+\]
+The functions $\cV,\cV_2$ are holomorphic in $D(x_0,R)\setminus\R$. We claim that their boundary values from above and from below agree at all points $x\in I_0$ that lie in no gap of order in $(4k_1,n]$ of the two families. For $\cV$ this is seen as follows. If $x\in\Sigma$, then all $j_k$ vanish at $x$ and $v^2$ has equal boundary values at $x$. If $x$ lies in a gap of order at most $4k_1$, then this gap is $G'$, by Step~2, and the same holds. If $x\in G_k$ with $|k|>n$, then the jump of $v^2$ at $x$ is $j_k(x)$, which is the jump of $g_k$, and the other $j_{k'}$ vanish at $x$. For $\cV_2$ the argument is the same. So by Morera's theorem $\cV$, $\cV_2$ and $\Pi_n$ extend to holomorphic functions on $D(x_0,R)$ minus the closures of the finitely many gaps of order in $(4k_1,n]$ that meet $I_0$. Moreover there is a constant $B\ge1$ such that
+\begin{equation}\label{e:PiB}
+|\Pi|\le B,\qquad|\Pi_n|\le B,\qquad|\Pi-\Pi_n|\le Be^{-A/2}\qquad\text{on }D(x_0,R)\setminus\R,
+\end{equation}
+\begin{equation}\label{e:PiX}
+|\Pi_n(x)|\le Be^{-A/2}\qquad\text{at the points }x\in X_0\text{ that lie in none of these closures.}
+\end{equation}
+
+\medskip
+\emph{Step 5 (a barrier).} Let the index $s$ number the gaps of order $k_s\in(4k_1,n]$ of both families that meet $I_0$. Let $y_s$ be the midpoint of this gap and $\eta_s=e^{-\gamma_1k_s}$. By~\eqref{e:gaplength}, and since $k_s>4k_1\ge4C_2$ is large, the closure of the gap lies in the open disc $D(y_s,\eta_s)$. Moreover $\eta_s\le e^{-4\gamma_1k_1}\le R/100$ if $C_2$ is large, because $\log(1/R)=3\log C_2+5\log\cL$ and $k_1\ge C_2\cL^2$. Let
+\[
+\Omega=D(x_0,R)\setminus\Big(X_0\cup\bigcup_s\overline{D(y_s,\eta_s)}\Big).
+\]
+Then $u=\log(|\Pi_n|/B)\le0$ is subharmonic (or identically $-\infty$) in every component of $\Omega$. Let $\nu_0=\nu(X_0)^{-1}\nu|_{X_0}$ and
+\[
+P(z)=\int\log\frac1{|z-t|}\,d\nu_0(t).
+\]
+For every $z\in\C$ and $r>0$ we have $\nu_0(\{t:|z-t|\le r\})\le Cr^{1/2}/\nu(X_0)$. So $P$ is continuous on $\C$, and
+\[
+P(z)\le\int_0^\infty\nu_0\big(\{t:|z-t|<e^{-a}\}\big)\,da\le\int_0^\infty\min\Big(1,\frac{Ce^{-a/2}}{\nu(X_0)}\Big)da\le\Lambda:=2\log\frac1{\nu(X_0)}+C,\qquad\Lambda\ge1 .
+\]
+Put
+\[
+p_s(z)=\frac{\log(8R/|z-y_s|)}{\log(8R/\eta_s)},\qquad\Phi=P-\log\frac{16}{15R}-\Lambda\sum_sp_s .
+\]
+$\Phi$ is harmonic in $\Omega$ and continuous on $\overline\Omega$. On $\overline{D(x_0,R)}$ all $p_s$ are positive, because $|z-y_s|\le R+2R+R/100<8R$ there. The boundary of $\Omega$ consists of points of the following three kinds.
+\begin{itemize}
+\item $|z-x_0|=R$. Then $|z-t|\ge\frac{15}{16}R$ for $t\in X_0$. So $P(z)\le\log\frac{16}{15R}$ and $\Phi(z)\le0$.
+\item $z$ lies in the closure of some $D(y_s,\eta_s)$. Then $p_s(z)\ge1$, and $\Phi(z)\le P(z)-\Lambda\le0$; here we use that $\log\frac{16}{15R}\ge0$, as $R\le1$.
+\item $z$ is another point of $X_0$. Then $\Phi(z)\le\Lambda$; moreover $\Pi_n$ is holomorphic near $z$, and $u(z)\le-A/2$ by~\eqref{e:PiX}.
+\end{itemize}
+In the first two cases $u\le0$. So the upper limit of the function $u+\frac{A}{2\Lambda}\Phi$, which is subharmonic and bounded above in $\Omega$, is at most $0$ at every boundary point. By the maximum principle
+\begin{equation}\label{e:barrier}
+\log\frac{|\Pi_n|}B\le-\frac{A}{2\Lambda}\Phi\qquad\text{in }\Omega .
+\end{equation}
+
+\medskip
+\emph{Step 6 ($\Pi$ is small above $X_0$).} Let $D_1=D(x_0+\frac{iR}8,\frac R{64})$. For $z\in D_1$ and $t\in X_0$ we have $|z-t|\le(1+8+4)\frac R{64}=\frac{13R}{64}$, so
+\[
+P(z)-\log\frac{16}{15R}\ge\log\frac{64\cdot15}{13\cdot16}=\log\frac{60}{13}>1.5 .
+\]
+Next, $|z-y_s|\ge\IM z\ge\frac{7R}{64}$ and $\log(8R/\eta_s)\ge\gamma_1k_s-\log(1/R)\ge\frac12\gamma_1k_s$, for $C_2$ large as in Step~5. So $p_s(z)\le\frac{2}{\gamma_1k_s}\log\frac{512}7\le\frac{10}{\gamma_1k_s}$. If the gap with label $k$ of the first family meets $I_0$, then $\{k\omega\}\in\cN(I_0)$; for the second family $\{k\omega\}\in\tilde\cN(E-I_0)$. Both sets are intervals of length at most $CR^{1/2}$. We apply Lemma~\ref{lem:smallcount} with $k_0=4k_1,8k_1,16k_1,\dots$ up to $n$, and get
+\[
+\sum_s\frac1{k_s}\le C\sum_{k_0}\frac1{k_0}\big(k_0R^{1/2}+k_0^{1/101}\big)\le C\big(R^{1/2}\log n+k_1^{-100/101}\big).
+\]
+Here $\log n\le C\cL$, because $n\le CA$, and $\Lambda\le2\log\frac1{cRp}+C\le C(1+\log C_2)\cL$. So on $D_1$
+\begin{align*}
+\Lambda\sum_sp_s&\le C(1+\log C_2)\cL\Big(C_2^{-3/2}\cL^{-3/2}+C_2^{-100/101}\cL^{-200/101}\Big)\\
+&\le C(1+\log C_2)\Big(C_2^{-3/2}+C_2^{-100/101}\Big)\le\frac12,
+\end{align*}
+if $C_2$ is large enough. \emph{Now $C_2$ is fixed, and from here on constants may depend on it.} We have shown $\Phi\ge1$ on $D_1$. The disc $D_1$ lies in $\Omega$, because $\frac{7R}{64}>\eta_s$. By~\eqref{e:barrier} and~\eqref{e:PiB}
+\begin{equation}\label{e:PiD1}
+|\Pi|\le Be^{-A/(2\Lambda)}+Be^{-A/2}\le Ce^{-cA/\cL}\qquad\text{on }D_1 .
+\end{equation}
+
+\medskip
+\emph{Step 7 (one factor is small high above the axis).} By~\eqref{e:PiD1}, at each point of $D_1$ one of the four factors of $\Pi$ is at most $Ce^{-cA/\cL}$ in modulus. So for one choice of the signs the function
+\[
+\Gamma=\vs v_2+\vs'\mu v+c'
+\]
+satisfies $|\Gamma|\le Ce^{-cA/\cL}$ on a subset of $D_1$ of area at least $\frac14|D_1|$. We consider $\Gamma$ only in the upper half-plane, where it is holomorphic. There is a constant $B_1$ with $|\Gamma|\le B_1$ in the half-disc $\{|z-x_0|<4,\ \IM z>0\}$. The function $\Gamma$ does not vanish identically; this follows from~\eqref{e:Gammaprime} below. So
+\[
+\fh=\log\frac{B_1}{|\Gamma|}\ge0
+\]
+is superharmonic in this half-disc. If $z\in D_1$, then the disc $D(z,\frac R{32})$ contains $D_1$ and lies in the half-disc. The mean of $\fh$ over $D_1$ is at least $\frac14(cA/\cL-C)$. Hence
+\[
+\fh(z)\ge\frac{|D_1|}{|D(z,R/32)|}\cdot\frac1{|D_1|}\int_{D_1}\fh\ge\frac1{16}\Big(\frac{cA}{\cL}-C\Big)\ge\frac{cA}{\cL}\qquad(z\in D_1),
+\]
+since $A/\cL\ge C_3\cL\ge C_3$ is large.
+
+Let $D^{(j)}=D(x_0+i2^j\frac R8,2^j\frac R{64})$, so $D^{(0)}=D_1$, and let $J$ be the integer for which
+\[
+Y:=2^J\tfrac R8\in[1,2).
+\]
+Let $0\le j<J$, $r=2^j\frac R{64}$ and $z\in D^{(j+1)}=D(x_0+16ir,2r)$. The disc $D(z,11r)$ contains $D^{(j)}=D(x_0+8ir,r)$. It lies in the upper half-plane, because $\IM z>14r$, and in $D(x_0,29r)\subset D(x_0,4)$, because $16r\le Y<2$. So $\fh(z)\ge\frac1{121}\inf_{D^{(j)}}\fh$. By induction
+\[
+\inf_{D^{(J)}}\fh\ge121^{-J}\frac{cA}{\cL}\ge cR^7\frac A{\cL},
+\]
+since $2^J<16/R$ and $\log_2121<7$. As $D^{(J)}=D(x_0+iY,Y/8)$, we get
+\begin{equation}\label{e:Gammasmall}
+|\Gamma|\le B_1\exp\Big(-cR^7\frac A{\cL}\Big)\quad\text{on }D(x_0+iY,\tfrac18),\qquad1\le Y<2 .
+\end{equation}
+
+\medskip
+\emph{Step 8 ($\Gamma$ is not small there).} For $z\notin\Sigma$ let $m(z)=\int(z-s)^{-1}d\cN(s)$, and let $\tilde m$ be the same function for $\tilde\cN$. Then $w'=m$. Since $d\tilde\cN$ is symmetric about $0$,
+\[
+w_2'(z)=\int\frac{d\tilde\cN(s)}{z-E+s}=\tilde m(z-E).
+\]
+So $\Gamma'(z)=\vs\,\tilde m(z-E)+\vs'\mu\,m(z)$. We claim that
+\begin{equation}\label{e:Gammaprime}
+\sup\{|\Gamma'(z)|:\ |z-x_0-iY|<\tfrac1{16}\}\ge c\,\fe(E).
+\end{equation}
+This implies~\eqref{e:curve1}. Indeed, by Cauchy's estimate the supremum of $|\Gamma|$ over $D(x_0+iY,\frac18)$ is then at least $c\,\fe(E)/16$. So~\eqref{e:Gammasmall} gives $R^7A/\cL\le C(1+\log(1/\fe(E)))$, and $R^{-7}\cL=C_2^{21}\cL^{36}$.
+
+It remains to prove~\eqref{e:Gammaprime}. By~\eqref{e:moments} and since the odd moments of $d\cN$ vanish, we have for $z\to\infty$
+\begin{align*}
+m(z)&=z^{-1}+(2+2\lambda^2)z^{-3}+O(|z|^{-5}),\\
+\tilde m(z-E)&=z^{-1}+Ez^{-2}+(E^2+2+2\tilde\lambda^2)z^{-3}+O(|z|^{-4}).
+\end{align*}
+
+\emph{The case $\lambda_1\ne\lambda_2$.} Suppose that $\Gamma'$ vanishes on a nonempty open subset of the upper half-plane. The function $\vs\tilde m(z-E)+\vs'\mu m(z)$ is holomorphic outside a compact subset of $\R$, so it vanishes there identically. The coefficient of $z^{-1}$ gives $\vs+\vs'\mu=0$; then the coefficient of $z^{-2}$ gives $E=0$; then the coefficient of $z^{-3}$ gives $2+2\tilde\lambda^2=2+2\lambda^2$. This contradicts $\lambda_1\ne\lambda_2$. So the supremum in~\eqref{e:Gammaprime} is positive for all values of the parameters $(E,\mu,\vs,\vs',x_0,Y)$ in the compact set given by $|E|\le\Emax$, $|\mu|\le1$, $\vs,\vs'=\pm1$, $|x_0|\le2+2\lambda$, $1\le Y\le2$. It is a continuous function of these parameters. Hence it is at least $c>0$.
+
+\emph{The case $\lambda_1=\lambda_2$.} Then $\tilde m=m$. Put $\mu'=\vs\vs'\mu$ and
+\[
+m_E(z)=\frac{m(z-E)-m(z)}E\quad(E\ne0),\qquad m_0=-m' .
+\]
+Then $\vs\Gamma'=m(z-E)+\mu'm(z)=(1+\mu')m+E\,m_E$. For real $(\alpha_1,\alpha_2)\ne(0,0)$ the function $\alpha_1m+\alpha_2m_E$ does not vanish identically, because its expansion at $\infty$ begins with $\alpha_1z^{-1}+\alpha_2z^{-2}$. It is continuous in $(\alpha_1,\alpha_2,E,z)$, since $m_E(z)=-\int_0^1m'(z-tE)dt$. By compactness and homogeneity
+\begin{equation}\label{e:twodim}
+\sup\{|\alpha_1m(z)+\alpha_2m_E(z)|:\ |z-x_0-iY|<\tfrac1{16}\}\ge c\max(|\alpha_1|,|\alpha_2|)
+\end{equation}
+for all $|E|\le\Emax$, $|x_0|\le2+2\lambda$, $1\le Y\le2$. With $\alpha_1=1+\mu'$ and $\alpha_2=E$ we see that the supremum in~\eqref{e:Gammaprime} is at least $c|E|\ge c\,\fe(E)$.
+\end{proof}
+
+\begin{remark}\label{rem:exception}
+The proof shows where the energy $0$ comes in. If $\lambda_1=\lambda_2$ and $E=0$, then $\tilde\cN(E-x)=\cN(-x)=1-\cN(x)$. So for $\mu=-1$, $\beta=1$ the curve is a straight segment, $X=\Sigma$ for every $\eps$, and the function $\Gamma'$ in Step~8 vanishes identically for a suitable choice of the signs. For small $E\neq0$ a dependence on $|E|$ is therefore necessary in~\eqref{e:curve}.
+\end{remark}
+
+\begin{remark}\label{rem:qualitative}
+There is a short proof of a weaker statement: \emph{for all $p,\eta>0$ there is $\eps>0$ such that $d\cN(X)<p$ for all $\mu\in[-1,1]$, $\beta\in\R$ and all $|E|\le\Emax$ with $\fe(E)\ge\eta$.} Suppose not. Then there are $\eps_j\to0$ and convergent sequences of parameters $E_j\to E$, $\mu_j\to\mu$, $\beta_j\to\beta$ for which the sets $X_j$ satisfy $d\cN(X_j)\ge p$. The set $X_\infty=\limsup X_j$ has $d\cN(X_\infty)\ge p$, and the function $F$ of Step~1 for the limit parameters vanishes on $X_\infty$, by~\eqref{e:F}. By a theorem of Avila and Damanik~\cite{AD08} the measure $d\cN$ is absolutely continuous for $\lambda\ne1$. So $X_\infty$ has positive length. A function that is holomorphic in the upper half-plane, continuous up to $\R$ and zero on a set of positive length vanishes identically (Privalov). So $F'=\tilde m(\cdot-E)+\mu m\equiv0$, which contradicts~\eqref{e:Gammaprime}.
+
+This argument gives no rate. In Section~\ref{sec:good} we need~\eqref{e:curve} for $p$ slightly smaller than $e^{-M^{\sigma_0}}$, and there a bound by a power of $\log(1/p)$ is essential; a power of $1/p$ would be useless. From the two-constants theorem in the upper half-plane one would expect only a bound by a power of $1/p$. The reflection in Step~3 moves the set $X_0$ into the interior of the domain. Then its logarithmic capacity counts and not its length.
+\end{remark}
+
+\section{Good sites, and large deviations without interaction}\label{sec:good}
+
+\subsection{Good sites}\label{sub:good}
+Let
+\[
+b=0.95,\qquad\varpi=\tfrac1{960},\qquad\vr_M=\tfrac12\gamma_3(1+M^{-\varpi})\in(\tfrac12\gamma_3,\gamma_3]\qquad(M\ge1).
+\]
+Let $H=\Delta+V$ be a real operator on $\ell^2(\Z^2)$, where $V$ is a bounded potential, and let $E\in\R$ and $x\in\Z^2$. For an integer $M\ge1$ and $\vr>0$ put
+\begin{equation}\label{e:J}
+\cJ_{M,\vr}(x;H,E)=\min\big\{\|(H-E)g-\one_x\|^2+e^{-2\vr M-2M^b}\|g\|^2:\ g\text{ real},\ \supp g\subset Q_M(x)\big\}.
+\end{equation}
+So $\cJ$ is small if there is a function $g$ on $Q_M(x)$ of moderate size which is nearly a column of a Green's function. The second term makes the minimum a rational function of the potential; see~\eqref{e:det}. For the pair $(H,E)$ the site $x$ is called
+\begin{itemize}
+\item \emph{$M$-good} if $\cJ_{M,\vr_M}(x;H,E)\le e^{-2\vr_MM}$, and \emph{fairly $M$-good} if $\cJ_{M,\vr_M}(x;H,E)\le2e^{-2\vr_MM}$;
+\item \emph{weakly $M$-good} if there is a real $g$ with $\supp g\subset Q_M(x)$, $\|(H-E)g-\one_x\|\le2e^{-\vr_MM}$ and $\|g\|\le2e^{M^b}$.
+\end{itemize}
+Only the values of $V$ on $Q_M(x)$ matter. We need four simple facts.
+
+\smallskip
+\emph{Stability.} Every $M$-good site is fairly $M$-good. \emph{If $x$ is fairly $M$-good for $(H,E)$ and}
+\begin{equation}\label{e:stab}
+\sup_{Q_M(x)}|V-V'|+|E-E'|\le\tfrac14e^{-\vr_MM-M^b},
+\end{equation}
+\emph{then $x$ is weakly $M$-good for $(\Delta+V',E')$.} Indeed, the minimizer $g$ in~\eqref{e:J} satisfies $\|(H-E)g-\one_x\|\le\sqrt2e^{-\vr_MM}$ and $\|g\|\le\sqrt2e^{M^b}$. So $\|(\Delta+V'-E')g-\one_x\|\le\sqrt2(1+\frac14)e^{-\vr_MM}\le2e^{-\vr_MM}$. In particular a fairly $M$-good site is weakly $M$-good.
+
+\smallskip
+\emph{Decay of solutions.} \emph{Let $x$ be weakly $M$-good for $(H,E)$, and let $\psi$ be a real function on $Q_{M+1}(x)$ with $(H-E)\psi=0$ on $Q_M(x)$. Then}
+\begin{equation}\label{e:onestep}
+|\psi(x)|\le2(2M+3)e^{-\vr_MM}\max_{Q_{M+1}(x)}|\psi| .
+\end{equation}
+Indeed, $\psi(x)=\langle\one_x-(H-E)g,\psi\rangle+\langle g,(H-E)\psi\rangle$, the last term is $0$, and $\one_x-(H-E)g$ is supported in $Q_{M+1}(x)$, which has $(2M+3)^2$ points.
+
+\smallskip
+\emph{Translation.} For $H=H_{\omega,\theta,U}$ and $n\in\Z^2$ write $\theta+n\omega=(\theta_1+n_1\omega,\theta_2+n_2\omega)$. Then
+\begin{equation}\label{e:trans}
+\cJ_{M,\vr}(n;H_{\omega,\theta,U},E)=\cJ_{M,\vr}(0;H_{\omega,\theta+n\omega,U(n+\cdot)},E).
+\end{equation}
+
+\smallskip
+\emph{Determinants.} Let $T$ be the restriction of $H-E$ to the functions supported in $Q_M(x)$ and $\kappa_0^2=e^{-2\vr M-2M^b}$. The minimum in~\eqref{e:J} equals $1-\one_x^\top T(T^\top T+\kappa_0^2)^{-1}T^\top\one_x$. So, by the formula for Schur complements,
+\begin{equation}\label{e:det}
+\cJ_{M,\vr}(x;H,E)=\det\begin{pmatrix}1&\one_x^\top T\\T^\top\one_x&T^\top T+\kappa_0^2\end{pmatrix}\Big/\det\big(T^\top T+\kappa_0^2\big).
+\end{equation}
+The numerator and the denominator are polynomials of degree at most $2(2M+1)^2$ in the numbers $V(y)-E$, $y\in Q_M(x)$, and the denominator is positive. In particular $\cJ_{M,\vr}(x;H,E)$ depends continuously on $V|_{Q_M(x)}$ and $E$.
+
+\subsection{Energy windows}\label{sub:windows}
+For $0<\delta\le1$ let, as in the introduction,
+\begin{equation}\label{e:window}
+\begin{aligned}
+\cW_\delta&=\{E:\ \delta\le|E|\le\Emax\},&\fd(\delta)&=1+\log\tfrac1\delta&&\text{if }\lambda_1=\lambda_2,\\
+\cW_\delta&=[-\Emax,\Emax],&\fd(\delta)&=1&&\text{if }\lambda_1\ne\lambda_2 .
+\end{aligned}
+\end{equation}
+
+\subsection{Large deviations for \texorpdfstring{$U=0$}{U=0}}\label{sub:ldt}
+
+\begin{proposition}\label{prop:ldt}
+Let $\sigma_0=b/72$. There is a constant $M_*$ such that for all $\delta\in(0,1]$, all integers $M\ge M_*\fd(\delta)^5$, all $E\in\cW_{\delta/2}$, $\theta\in\R^2$ and all $e\in\R^2$ with $\frac14\le\max(|e_1|,|e_2|)\le4$
+\[
+\Big|\Big\{t\in[0,1]:\ \cJ_{M,\gamma_3}(0;H_{\omega,\theta+te,0},E)>\tfrac14e^{-2\gamma_3M}\Big\}\Big|\le e^{-M^{\sigma_0}} .
+\]
+\end{proposition}
+
+\begin{proof}
+Suppose that the set $T_{\rm bad}$ of these $t$ has measure larger than $p_0=e^{-M^{\sigma_0}}$. The statement is symmetric in the two particles; so let $|e_1|\ge|e_2|$, hence $\frac14\le|e_1|\le4$. Let $\kappa=e^{-6\gamma_3M}$, and let $\cE_i$, $\Psi^{(i)}$, $\cD_i'$ be the objects of Section~\ref{sub:eig} for $\lambda_i$. By~\eqref{e:phases} the set
+\[
+T'=\{t\in T_{\rm bad}:\ x:=\theta_1+te_1\in\cP_\kappa\cap\cD_1'\}
+\]
+has measure at least $p_0-C\kappa\ge p_0/2$, if $M$ is large. For $t\in T'$ we choose a point $y'=y'(t)\in\cP_\kappa\cap\cD_2'$ with $|y'-(\theta_2+te_2)|\le C\kappa$; this is possible by~\eqref{e:phases}. Let
+\[
+\psi_a,\quad\cE_a=\cE_1(x+a\omega)\qquad\text{and}\qquad\varphi_c,\quad\cE_c'=\cE_2(y'+c\omega)
+\]
+be the eigenfunctions~\eqref{e:basis} and the eigenvalues of $h_{\lambda_1}(x)$ and of $h_{\lambda_2}(y')$. By~\eqref{e:phases} and~\eqref{e:Psi}
+\begin{equation}\label{e:psidecay}
+|\psi_a(n)|+|\varphi_a(n)|\le C\kappa^{-2}(1+|a|)^{2\tau}e^{-\gamma_2|n-a|}\qquad(a,n\in\Z).
+\end{equation}
+
+\medskip
+\emph{Claim. For every $t\in T'$ there are $a,c\in\Z$ with $|a|,|c|\le M/4$ and $|\cE_a+\cE'_c-E|<e^{-M^b/2}$.}
+
+Suppose that this is false for some $t\in T'$. Let $\chi=\one_{[-M,M]}$ on $\Z$, $H'=h_{\lambda_1}(x)\otimes1+1\otimes h_{\lambda_2}(y')$ and
+\[
+g=\sum_{|a|,|c|\le M/4}\frac{\psi_a(0)\varphi_c(0)}{\cE_a+\cE_c'-E}\,(\chi\psi_a)\otimes(\chi\varphi_c),\qquad\supp g\subset Q_M(0).
+\]
+Since the functions $\psi_a\otimes\varphi_c$ are orthonormal and $\sum_a|\psi_a(0)|^2=\sum_c|\varphi_c(0)|^2=1$, we have $\|g\|\le e^{M^b/2}$.
+
+Let $|a|\le M/4$. The functions $(1-\chi)\psi_a$ and $[h_{\lambda_1}(x),\chi]\psi_a$ involve only the values $\psi_a(n)$ with $|n|\ge M$, and then $|n-a|\ge\frac34M$. As $\gamma_2=100\gamma_3$ and $\kappa^{-2}=e^{12\gamma_3M}$, \eqref{e:psidecay} shows that the norms of these two functions are at most $CM^{2\tau}e^{(12-75)\gamma_3M}\le e^{-60\gamma_3M}$. The same holds for $\varphi_c$, $|c|\le M/4$. Now $h_{\lambda_1}(x)\chi\psi_a=\cE_a\chi\psi_a+[h_{\lambda_1}(x),\chi]\psi_a$, and similarly for $\varphi_c$. Therefore
+\[
+(H'-E)g=\sum_{|a|,|c|\le M/4}\psi_a(0)\varphi_c(0)\,\psi_a\otimes\varphi_c+O\big(M^2e^{M^b/2-60\gamma_3M}\big)
+\]
+in $\ell^2(\Z^2)$. Since $x\in\cD'_1$ and $y'\in\cD'_2$, the family $(\psi_a\otimes\varphi_c)_{a,c}$ is an orthonormal basis of $\ell^2(\Z^2)$, and the coefficients of $\one_0$ in this basis are $\psi_a(0)\varphi_c(0)$. So the sum differs from $\one_0$ by a vector whose squared norm is at most
+\[
+\sum_{|a|>M/4}\big(|\psi_a(0)|^2+|\varphi_a(0)|^2\big)\le C\kappa^{-4}\sum_{|a|>M/4}(1+|a|)^{4\tau}e^{-2\gamma_2|a|}\le e^{-25\gamma_3M},
+\]
+because $\kappa^{-4}=e^{24\gamma_3M}$ and $2\gamma_2\cdot\frac M4=50\gamma_3M$. Finally the potentials of $H_{\omega,\theta+te,0}$ and $H'$ differ by at most $C\kappa$, so $\|(H_{\omega,\theta+te,0}-H')g\|\le C\kappa\|g\|\le Ce^{-6\gamma_3M+M^b/2}$. Altogether, for $M$ large,
+\[
+\|(H_{\omega,\theta+te,0}-E)g-\one_0\|\le e^{-5\gamma_3M},
+\]
+\[
+\cJ_{M,\gamma_3}(0;H_{\omega,\theta+te,0},E)\le e^{-10\gamma_3M}+e^{-2\gamma_3M-2M^b}e^{M^b}\le\tfrac14e^{-2\gamma_3M} .
+\]
+This contradicts $t\in T_{\rm bad}$, and the claim is proved.
+
+\medskip
+\emph{Passage to the energy curve.} For $M\geq2$ there are at most $M^2$ pairs $(a,c)$ as in the claim. For given $a,c$ and $t$ we write
+\[
+\tn{\theta_1+te_1+a\omega}=\vs_1(\theta_1+te_1+a\omega-m_1),\qquad\tn{\theta_2+te_2+c\omega}=\vs_2(\theta_2+te_2+c\omega-m_2)
+\]
+with signs $\vs_1,\vs_2$ and integers $m_1,m_2$; for fixed $a,c$ these take at most $C$ values if $t$ runs through $[0,1]$. So there is a set $T''\subset T'$ of outer measure at least $cp_0M^{-2}$ on which $a,c,\vs_1,\vs_2,m_1,m_2$ can be chosen independent of $t$. For $t\in T''$ let
+\[
+s=\cE_1(x+a\omega)\in\Sigma_1,\qquad r=\cE_2(y'+c\omega)\in\Sigma_2 .
+\]
+By Lemma~\ref{lem:labels}
+\begin{equation}\label{e:affine}
+\begin{aligned}
+\cN_1(s)&=1-2\vs_1(\theta_1+a\omega-m_1)-2\vs_1e_1t,\\
+\cN_2(r)&=1-2\vs_2(\theta_2+c\omega-m_2)-2\vs_2e_2t+O(\kappa).
+\end{aligned}
+\end{equation}
+We eliminate $t$ and get $\cN_2(r)=\beta+\mu\cN_1(s)+O(\kappa)$ with $\mu=\vs_1\vs_2e_2/e_1\in[-1,1]$ and with $\beta\in\R$ independent of $t$. Moreover $|r-(E-s)|<e^{-M^b/2}$ by the claim. So $\dist(E-s,\Sigma_2)\le e^{-M^b/2}$ and, by (Q2), $|\cN_2(E-s)-\cN_2(r)|\le Ce^{-M^b/4}$. For $M$ large it follows that $s$ belongs to the set $X=X(E,\mu,\beta,\eps)$ of Proposition~\ref{prop:curve}, with $\cN=\cN_1$, $\tilde\cN=\cN_2$ and
+\[
+\eps=e^{-M^b/5} .
+\]
+By~\eqref{e:affine} the compact set $\cN_1(X)$ contains the image of $T''$ under an affine map with factor $2|e_1|\ge\frac12$. So $|\cN_1(X)|\ge\frac12|T''|$. The image of the measure $d\cN_1$ under the continuous nondecreasing function $\cN_1$ is the Lebesgue measure on $[0,1]$. If $\cN_1(y)=\cN_1(s)$ with $s\in X$ and $y\notin X$, then $\cN_1$ is constant between $s$ and $y$, so $y$ lies in the closure of a component of $\R\setminus\Sigma_1$. There are countably many components, and their closures are $d\cN_1$-null sets. Hence
+\[
+d\cN_1(X)=d\cN_1\big(\cN_1^{-1}(\cN_1(X))\big)=|\cN_1(X)|\ge p:=cp_0M^{-2},\qquad\log\frac1p\le2M^{\sigma_0}
+\]
+for $M$ large. If $\lambda_1=\lambda_2$, then $|E|\ge\delta/2$ and $1+\log(1/\fe(E))\le1+\log(2/\delta)\le2\fd(\delta)$; if $\lambda_1\ne\lambda_2$, then $\fe(E)=1$. So Proposition~\ref{prop:curve} gives, as $36\sigma_0=b/2$,
+\[
+\tfrac15M^b\le C\fd(\delta)^2\big(2M^{\sigma_0}\big)^{36}\le C\fd(\delta)^2M^{b/2}.
+\]
+Hence $M\le C\fd(\delta)^{4/b}$. Since $4/b<5$ and $\fd(\delta)\geq1$, this is a contradiction if $M_*$ is large.
+\end{proof}
+
+\begin{lemma}\label{lem:smallU}
+Let $M\ge C$, $\sup|U|\le e^{-2\gamma_3M}$ and $\cJ_{M,\gamma_3}(0;H_{\omega,\theta,0},E)\le\frac14e^{-2\gamma_3M}$. Then the site $0$ is $M$-good for $(H_{\omega,\theta,U},E)$.
+\end{lemma}
+
+\begin{proof}
+The minimizer $g$ satisfies $\|(H_{\omega,\theta,0}-E)g-\one_0\|\le\frac12e^{-\gamma_3M}$ and $\|g\|\le\frac12e^{M^b}$. So
+\[
+\|(H_{\omega,\theta,U}-E)g-\one_0\|\le\tfrac12e^{-\gamma_3M}+\tfrac12e^{-2\gamma_3M+M^b}\le\tfrac34e^{-\gamma_3M},
+\]
+and, since $\vr_M\le\gamma_3$, $\cJ_{M,\vr_M}(0;H_{\omega,\theta,U},E)\le\frac9{16}e^{-2\gamma_3M}+\frac14e^{-2\vr_MM}\le e^{-2\vr_MM}$.
+\end{proof}
+
+\begin{remark}\label{rem:U}
+Apart from the bound $\sup|U|\le1$, the smallness of $U$ is used in this paper only in Lemma~\ref{lem:smallU}. The lemma is applied in Section~\ref{sec:induction} for a finite range of scales $M$, which depends on $\omega$ and $\delta$. This is where the bound for $\sup|U|$ in Theorem~\ref{thm:main} comes from.
+\end{remark}
+
+\section{Three tools}\label{sec:tools}
+
+The lemmas of this section do not use the special form of the potential. The ideas are well known. Lemma~\ref{lem:wegner} is a version of Bourgain's Cartan type estimate for matrices, see~\cite[Proposition~10.1]{BK19}, and Lemma~\ref{lem:decay} is a least-squares version of a covering lemma of Bourgain, Goldstein and Schlag, see~\cite[Proposition~4.2]{BK19}. We give complete proofs, because we need versions that work for every positive decay rate and with the notions of Section~\ref{sub:good}.
+
+\begin{lemma}[Cartan type estimate]\label{lem:cartan}
+Let $f$ be holomorphic in $D(0,1)$ with $|f|\le e^\Xi$ there, where $\Xi\ge1$, and let $|f(z_1)|\ge e^{-\Xi}$ for some $z_1\in[-\frac18,\frac18]$. Then for all $K\ge1$
+\[
+\big|\{s\in[-\tfrac18,\tfrac18]:\ |f(s)|<e^{-30K\Xi}\}\big|\le2e^{-K}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\zeta_1,\dots,\zeta_m$ be the zeros of $f$ in $D(z_1,\frac34)$, with multiplicities. Jensen's formula in the discs $D(z_1,r)$, $r\uparrow\frac78$, gives $m\log\frac76\le2\Xi$, so $m\le13\,\Xi$. Let $r_0=\frac34$ and
+\[
+\mathcal B(z)=\prod_{j=1}^m\frac{r_0(z-\zeta_j)}{r_0^2-(z-z_1)\overline{(\zeta_j-z_1)}} ,
+\]
+the Blaschke product of the disc $D(z_1,r_0)$ with these zeros. Then $f/\mathcal B$ has no zeros in $D(z_1,r_0)$, $|f/\mathcal B|\le e^\Xi$ there by the maximum principle, and $|(f/\mathcal B)(z_1)|\ge|f(z_1)|\ge e^{-\Xi}$. The function $\Xi-\log|f/\mathcal B|$ is harmonic and nonnegative in $D(z_1,r_0)$ and at most $2\Xi$ at $z_1$. By Harnack's inequality it is at most $\frac{r_0+1/4}{r_0-1/4}\cdot2\Xi=4\Xi$ at distance at most $\frac14$ from $z_1$. So $\log|f/\mathcal B|\ge-3\Xi$ on $[-\frac18,\frac18]$. For $s$ in this interval $|r_0^2-(s-z_1)\overline{(\zeta_j-z_1)}|\le r_0(r_0+\frac14)=r_0$, hence $|\mathcal B(s)|\ge|\mathcal Q(s)|$ with $\mathcal Q(s)=\prod_j(s-\zeta_j)$. By H\"older's inequality, if $m\ge1$,
+\[
+\int_{-1/8}^{1/8}|\mathcal Q(s)|^{-1/(2m)}ds\le\sup_{\zeta\in\C}\int_{-1/8}^{1/8}|s-\zeta|^{-1/2}ds\le2 .
+\]
+So $|\mathcal Q|\ge e^{-2mK}$ outside a set of measure at most $2e^{-K}$. Outside this set $|f|\ge e^{-3\Xi-26K\Xi}\ge e^{-30K\Xi}$. If $m=0$, then $|f|\ge e^{-3\Xi}$ on the whole interval.
+\end{proof}
+
+\begin{lemma}[Wegner type estimate]\label{lem:wegner}
+Let $I\subset\R$ be an interval with $1\le|I|\le2$, let $S=Q_L(y)$ with $L\ge1$, and for $s\in I$ let $H(s)=\Delta+V(\cdot,s)$ be a real operator on $\ell^2(\Z^2)$ and $\sE(s)\in\R$. Suppose that for all $s_0\in I$ and $n\in S$ the function $V(n,\cdot)-\sE(\cdot)$ extends to a holomorphic function on $D(s_0,1)$ with modulus at most $C_V$. There is a constant $C_7$, which depends only on $C_V$ and $\gamma_3$, with the following property. Let $\tilde M\ge M_0\ge C_7\log(2L+3)$ and $\fm\ge1$ be such that
+\begin{itemize}
+\item[(W1)] for every $s\in I$ at most $\fm$ sites of $S$ are not weakly $M_0$-good for $(H(s),\sE(s))$;
+\item[(W2)] every interval $I'\subset I$ with $|I'|\ge e^{-4\gamma_3M_0}$ contains a point $s_1$ such that all sites of $S$ are weakly $\tilde M$-good for $(H(s_1),\sE(s_1))$.
+\end{itemize}
+Then for every $K\ge1$ there is a set of $s\in I$ of measure at most $40e^{-K}$ outside which
+\[
+\|(H(s)-\sE(s))u\|\ge\exp(-C_7K\fm\tilde M)\,\|u\|\qquad\text{for all }u\text{ supported in }S .
+\]
+\end{lemma}
+
+\begin{proof}
+In this proof $C$ depends only on $C_V$ and $\gamma_3$. If $n$ is weakly $M$-good for $(H,E)$ and $u$ is supported in $S$, then with the function $g$ from the definition $u(n)=\langle g,(H-E)u\rangle-\langle(H-E)g-\one_n,u\rangle$, so
+\begin{equation}\label{e:pointwise}
+|u(n)|\le2e^{M^b}\|(H-E)u\|+2e^{-\vr_MM}\|u\| .
+\end{equation}
+Let $T(s)$ be the restriction of $H(s)-\sE(s)$ to the functions supported in $S$; its matrix has finitely many nonzero entries. The entries are constant or of the form $V(n,s)-\sE(s)$ with $n\in S$. So $T(\cdot)$, and with it the $S\times S$ matrix
+\[
+A(s)=T(s)^\top T(s),
+\]
+extends holomorphically to $D(s_0,1)$, for every $s_0\in I$. (The transposition is without complex conjugation.) For $s\in I$ and real $u$ supported in $S$ we have $\langle u,A(s)u\rangle=\|(H(s)-\sE(s))u\|^2$. On $D(s_0,1)$ we have $\|A\|\le C$. By Cauchy's estimate there is a constant $C_A\ge1$ such that $\|A(s)-A(s_0)\|\le C_A|s-s_0|$ for $|s-s_0|\le\frac12$.
+
+\smallskip
+\emph{A small block.} Fix $s_0\in I$. Let
+\[
+\eta=e^{-\gamma_3M_0},\qquad r=\frac{\eta^2}{4C_A}\ (\le\tfrac14),
+\]
+let $\sH_0$ be the spectral subspace of the symmetric matrix $A(s_0)$ for the interval $[0,\eta^2]$, $\sH_1$ its orthogonal complement and $d=\dim\sH_0$. For $u\in\sH_0$ we have $\|(H(s_0)-\sE(s_0))u\|\le\eta\|u\|$. We take the squares in~\eqref{e:pointwise} with $M=M_0$ and sum over the sites of $S$ that are weakly $M_0$-good. The restriction of $u$ to these sites has a norm of at most
+\[
+(2L+1)\big(2e^{M_0^b-\gamma_3M_0}+2e^{-\gamma_3M_0/2}\big)\|u\|\le\tfrac12\|u\|,
+\]
+because $M_0\ge C_7\log(2L+3)$ with $C_7$ large. So a function in $\sH_0$ that vanishes on the other sites is $0$, and by (W1)
+\[
+d\le\fm .
+\]
+
+\smallskip
+\emph{The Schur complement.} We write $A(s)$ in blocks $A_{ij}(s)$ with respect to $\sH_0\oplus\sH_1$. Then $A_{11}(s_0)\ge\eta^2$ and $A_{01}(s_0)=0$, $A_{10}(s_0)=0$. For $|s-s_0|<r$ we have $\|A(s)-A(s_0)\|\le\eta^2/4$, so
+\[
+\|A_{11}(s)^{-1}\|\le2\eta^{-2},\qquad\|A_{01}(s)\|,\ \|A_{10}(s)\|\le\tfrac14\eta^2 .
+\]
+The $d\times d$ matrix $\sS(s)=A_{00}-A_{01}A_{11}^{-1}A_{10}$ is holomorphic in $D(s_0,r)$ and $\|\sS(s)\|\le C$. So $f=\det\sS$ satisfies $|f|\le C^{\fm}$ on $D(s_0,r)$. (If $d=0$, then $\|A(s)^{-1}\|\le2\eta^{-2}$ on $D(s_0,r)$ and nothing has to be excluded in this disc.)
+
+The interval $I\cap[s_0-\frac r8,s_0+\frac r8]$ has length at least $\frac r8\ge e^{-4\gamma_3M_0}$, so it contains a point $s_1$ as in (W2). We take the squares in~\eqref{e:pointwise} with $M=\tilde M$ and $s=s_1$ and sum over $S$. For all $u$ supported in $S$ this gives
+\[
+\|u\|\le4(2L+1)e^{\tilde M^b}\|(H(s_1)-\sE(s_1))u\|\le e^{\tilde M}\|(H(s_1)-\sE(s_1))u\| ,
+\]
+that is, $\|A(s_1)^{-1}\|\le e^{2\tilde M}$. As $\sS(s_1)^{-1}$ is a block of $A(s_1)^{-1}$, all eigenvalues of the symmetric matrix $\sS(s_1)$ are at least $e^{-2\tilde M}$, and $|f(s_1)|\ge e^{-2\tilde M\fm}$.
+
+\smallskip
+\emph{Conclusion.} We apply Lemma~\ref{lem:cartan} to the function $z\mapsto f(s_0+rz)$ with $\Xi=C\fm\tilde M$. We get $|f(s)|\ge e^{-CK\fm\tilde M}$ for all $s\in[s_0-\frac r8,s_0+\frac r8]$ outside a set of measure at most $2re^{-K}$. For such $s\in I$ we have $\|\sS(s)^{-1}\|\le\|\sS(s)\|^{d-1}/|f(s)|\le e^{CK\fm\tilde M}$. In the formula
+\[
+A^{-1}=\begin{pmatrix}\sS^{-1}&-\sS^{-1}A_{01}A_{11}^{-1}\\-A_{11}^{-1}A_{10}\sS^{-1}&A_{11}^{-1}+A_{11}^{-1}A_{10}\sS^{-1}A_{01}A_{11}^{-1}\end{pmatrix}
+\]
+the norms of $A_{01}A_{11}^{-1}$ and $A_{11}^{-1}A_{10}$ are at most $\frac12$. So $\|A(s)^{-1}\|\le4\|\sS(s)^{-1}\|+4\eta^{-2}\le e^{CK\fm\tilde M}$, and therefore $\|(H(s)-\sE(s))u\|^2=\langle u,A(s)u\rangle\ge e^{-CK\fm\tilde M}\|u\|^2$ for all $u$ supported in $S$. At most $4|I|/r+1$ intervals $[s_0-\frac r8,s_0+\frac r8]$ with $s_0\in I$ cover $I$. The exceptional sets have total measure at most $(4|I|/r+1)\,2re^{-K}\le40e^{-K}$.
+\end{proof}
+
+In the next two lemmas the scales are powers of $N$ with exponents in the geometric progression with ratio $21/20$. Let
+\begin{equation}\label{e:c3}
+c_3=\Big(\frac{20}{21}\Big)^{48}=0.0961\ldots,\qquad l_j=\big\lceil N^{c_3(21/20)^j}\big\rceil\quad(0\le j\le48),\qquad\text{so }l_{48}=N .
+\end{equation}
+
+\begin{lemma}[Decay]\label{lem:decay}
+Let $0<\eps_1<c_3/2$, let $N$ be an integer, $N\ge C(\eps_1,\gamma_3)$, and $M_0=\lceil N^{\eps_1}\rceil$. Let $H=\Delta+V$ be real, $E\in\R$, $x_0\in\Z^2$, and suppose that
+\begin{itemize}
+\item[(D1)] at most $N^{4/5}$ sites of $Q_N(x_0)$ are not weakly $M_0$-good for $(H,E)$;
+\item[(D2)] for every square $S=Q_L(y)\subset Q_N(x_0)$ with $l_0\le L\le N$
+\[
+\|(H-E)u\|\ge e^{-L^{0.9}}\|u\|\qquad\text{for all }u\text{ supported in }S .
+\]
+\end{itemize}
+Then every real function $f$ on $Q_{N+1}(x_0)$ with $(H-E)f=0$ on $Q_N(x_0)$ satisfies
+\[
+|f(x_0)|\le e^{-\vr'N}\max_{Q_{N+1}(x_0)}|f|,\qquad\vr'=\vr_{M_0}\big(1-C(\eps_1,\gamma_3)N^{-\varpi_1}\big),\quad\varpi_1=\min(\eps_1/2,\varpi).
+\]
+\end{lemma}
+
+\begin{proof}
+In this proof $C$ depends only on $\eps_1$ and $\gamma_3$, and ``$N$ large'' refers to such a constant. We use rates $\beta_0\ge\beta_1\ge\dots\ge\beta_{48}\ge\frac14\gamma_3$, which are defined below. A point $y$ with $Q_{l_j}(y)\subset Q_N(x_0)$ is called \emph{$j$-regular} if
+\[
+|f(y)|\le e^{-\beta_jl_j}\max_{Q_{l_j+1}(y)}|f|
+\]
+for all real functions $f$ on $Q_{l_j+1}(y)$ with $(H-E)f=0$ on $Q_{l_j}(y)$. Let $\fb_j$ be the largest number of points $y$ with mutual distances larger than $10l_j$, with $Q_{l_j}(y)\subset Q_N(x_0)$, which are not $j$-regular.
+
+\medskip
+\emph{The case $j=0$.} Suppose that all sites of $Q_{l_0}(y)\subset Q_N(x_0)$ are weakly $M_0$-good. We iterate~\eqref{e:onestep}. The $i$-th application takes place at a site at distance at most $(i-1)(M_0+1)$ from $y$. So we can apply it $k=\lfloor(l_0+1)/(M_0+1)\rfloor$ times and get
+\[
+|f(y)|\le\big(2(2M_0+3)e^{-\vr_{M_0}M_0}\big)^k\max_{Q_{l_0+1}(y)}|f| .
+\]
+Since $M_0/l_0\le2N^{\eps_1-c_3}\le2N^{-\eps_1}$ and $\log M_0\le CM_0^{1/2}$, the point $y$ is $0$-regular with
+\[
+\beta_0=\vr_{M_0}(1-CN^{-\eps_1/2}).
+\]
+If points $y$ that are not $0$-regular have mutual distances larger than $10l_0$, then their squares $Q_{l_0}(y)$ are disjoint, and each of them contains a site that is not weakly $M_0$-good. By (D1), $\fb_0\le N^{4/5}$.
+
+\medskip
+\emph{The step from $j$ to $j+1$.} Let $Q_{l_{j+1}}(y)\subset Q_N(x_0)$. Among the points $z$ that are not $j$-regular and satisfy $Q_{l_j}(z)\subset Q_{l_{j+1}}(y)$ choose a maximal set $z_1,\dots,z_p$ with mutual distances larger than $10l_j$.
+
+\smallskip
+\emph{Claim. If $p\le N^{-\varpi}l_{j+1}/l_j$, then $y$ is $(j+1)$-regular with}
+\begin{equation}\label{e:betastep}
+\beta_{j+1}=\beta_j\big(1-l_j^{-1}-l_jl_{j+1}^{-1}-36N^{-\varpi}\big).
+\end{equation}
+
+(o) \emph{Squares.} We start with the squares $Q_{10l_j}(z_i)$, $1\le i\le p$. As long as there are two squares in the collection whose distance is at most $10l_j$, we replace them by one square that contains both; its radius can be chosen at most $5l_j+1$ larger than the sum of the two radii. We end with at most $p$ squares $S_i=Q_{r_i}(\zeta_i)$ which have mutual distances larger than $10l_j$, with $r_i\ge10l_j$ and
+\[
+\sum_ir_i\le10pl_j+(p-1)(5l_j+1)\le16pl_j .
+\]
+By the maximality of $\{z_i\}$, every point $z$ that is not $j$-regular and satisfies $Q_{l_j}(z)\subset Q_{l_{j+1}}(y)$ lies in one of the $S_i$. Let $S_i^+=Q_{r_i+4l_j}(\zeta_i)$. Let $f$ be a real function on $Q_{l_{j+1}+1}(y)$ with $(H-E)f=0$ on $Q_{l_{j+1}}(y)$, and let $m(r)=\max_{Q_r(y)}|f|$.
+
+(i) \emph{If $S_i^+\subset Q_{l_{j+1}}(y)$, then $\max_{S_i}|f|\le\frac12\max_{S_i^+}|f|$.} Let $L=r_i+2l_j$ and $u=f\cdot\one_{Q_L(\zeta_i)}$. Then $(H-E)u$ is supported on the at most $CL$ points $n$ with $|n-\zeta_i|\in\{L,L+1\}$, and there it is at most $2\max|f(n')|$, where $n'$ runs through the points with $|n'-\zeta_i|\in\{L,L+1\}$. By (D2), which can be applied because $l_0\le L\le N$ and $Q_L(\zeta_i)\subset Q_N(x_0)$,
+\[
+\max_{S_i}|f|\le\|u\|\le CL^{1/2}e^{L^{0.9}}\max_{n'}|f(n')| .
+\]
+The points $n'$ have distance $2l_j$ or $2l_j+1$ from $S_i$, so they lie in no $S_{i'}$. Moreover $Q_{l_j+1}(n')\subset S_i^+\subset Q_{l_{j+1}}(y)$. So the points $n'$ are $j$-regular, and $|f(n')|\le e^{-\beta_jl_j}\max_{S_i^+}|f|$. Since $L\le l_{j+1}\le2l_j^{21/20}$, we have $L^{0.9}\le2l_j^{0.945}$, and $CL^{1/2}\exp(L^{0.9}-\beta_jl_j)\le\frac12$ for $N$ large.
+
+(ii) Call $r\in\{0,1,\dots,l_{j+1}-l_j\}$ \emph{good} if for every $i$ either $S_i\cap Q_r(y)=\emptyset$ or $S_i^+\subset Q_r(y)$. \emph{For good $r$ we have $m(r)\le e^{-\beta_jl_j}m(r+l_j+1)$.} We may assume $m(r)>0$. Let $m(r)=|f(z)|$ with $z\in Q_r(y)$. If $z\in S_i$ for some $i$, then $S_i^+\subset Q_r(y)$, and (i) gives $m(r)\le\frac12m(r)$, which is impossible. So $z$ lies in no $S_i$. As $Q_{l_j}(z)\subset Q_{l_{j+1}}(y)$, the point $z$ is $j$-regular, and this gives the inequality.
+
+(iii) If $r$ is not good because of $S_i$, then $|\zeta_i-y|-r_i\le r<|\zeta_i-y|+r_i+4l_j$. So at most $\sum_i(2r_i+4l_j)\le36pl_j$ values of $r$ are not good.
+
+(iv) Let $r_1$ be the smallest good $r$, and let $r_{i+1}$ be the smallest good $r\ge r_i+l_j+1$, up to the last such value $r_k\le l_{j+1}-l_j$. The intervals $[r_i,r_i+l_j]$ and the values that are not good cover $\{0,1,\dots,l_{j+1}-l_j\}$. So
+\[
+k(l_j+1)\ge l_{j+1}-l_j-36pl_j\ge l_{j+1}\big(1-l_jl_{j+1}^{-1}-36N^{-\varpi}\big),
+\]
+in particular $k\ge1$ for $N$ large. By (ii) and since $m$ is nondecreasing, $|f(y)|=m(0)\le m(r_1)\le e^{-k\beta_jl_j}m(l_{j+1}+1)$. As $l_j/(l_j+1)\ge1-l_j^{-1}$, we have $kl_j\ge l_{j+1}(1-l_j^{-1}-l_jl_{j+1}^{-1}-36N^{-\varpi})$. This proves the claim.
+
+\medskip
+\emph{End of the proof.} Let $y_1,\dots,y_P$ be points with mutual distances larger than $10l_{j+1}$ which are not $(j+1)$-regular, $P=\fb_{j+1}$. By the claim each square $Q_{l_{j+1}}(y_i)$ contains more than $N^{-\varpi}l_{j+1}/l_j$ points with mutual distances larger than $10l_j$ which are not $j$-regular. Points in different squares have a distance larger than $8l_{j+1}\ge10l_j$, for $N$ large. So $\fb_{j+1}\le\fb_jN^{\varpi}l_j/l_{j+1}$. We multiply these inequalities for $0\le j<48$ and get, as $48\varpi=0.05$ and $c_3<0.0962$,
+\[
+\fb_{48}\le N^{4/5+48\varpi}\,\frac{l_0}N\le2N^{0.8+0.05+0.0962-1}=2N^{-0.0538}<1
+\]
+for $N$ large. So $x_0$ is $48$-regular. Finally $l_j/l_{j+1}\le2N^{-c_3/20}\le2N^{-\varpi}$ and $l_j^{-1}\le N^{-c_3}\le N^{-\varpi}$. By~\eqref{e:betastep} all $\beta_j$ are at least $\frac14\gamma_3$ for $N$ large, and
+\[
+\beta_{48}\ge\beta_0(1-CN^{-\varpi})\ge\vr_{M_0}(1-CN^{-\varpi_1}).\qedhere
+\]
+\end{proof}
+
+\begin{lemma}[From decay to goodness]\label{lem:goodness}
+Under the assumptions of Lemma~\ref{lem:decay}, with a possibly larger constant $C(\eps_1,\gamma_3)$ in $N\ge C(\eps_1,\gamma_3)$, the site $x_0$ is $N$-good for $(H,E)$.
+\end{lemma}
+
+\begin{proof}
+Let $g$ minimize $\|(H-E)g-\one_{x_0}\|$ among the real functions supported in $Q_N(x_0)$, and let $f=\one_{x_0}-(H-E)g$. Then $f$ is supported in $Q_{N+1}(x_0)$ and is orthogonal to $(H-E)g'$ for all $g'$ supported in $Q_N(x_0)$. So $(H-E)f=0$ on $Q_N(x_0)$, and $\|f\|^2=\langle f,\one_{x_0}\rangle=f(x_0)$. By Lemma~\ref{lem:decay}, $\|f\|^2\le e^{-\vr'N}\|f\|$, hence $\|f\|\le e^{-\vr'N}$. By (D2) with $S=Q_N(x_0)$,
+\[
+\|g\|\le e^{N^{0.9}}\|(H-E)g\|=e^{N^{0.9}}\|\one_{x_0}-f\|\le2e^{N^{0.9}} .
+\]
+Therefore
+\[
+\cJ_{N,\vr_N}(x_0;H,E)\le e^{-2\vr'N}+4e^{-2\vr_NN-2N^b+2N^{0.9}} .
+\]
+The second term is at most $\frac12e^{-2\vr_NN}$ for $N$ large, as $b=0.95$. For the first term we compare the rates. Since $M_0\le2N^{\eps_1}$ and $\eps_1<1$,
+\[
+\vr_{M_0}-\vr_N=\tfrac12\gamma_3\big(M_0^{-\varpi}-N^{-\varpi}\big)\ge cN^{-\eps_1\varpi},\qquad\vr_{M_0}-\vr'\le CN^{-\varpi_1},
+\]
+and $\eps_1\varpi<\varpi_1=\min(\eps_1/2,\varpi)$. So $(\vr'-\vr_N)N\ge cN^{1-\eps_1\varpi}\ge cN^{1/2}$ for $N$ large, and the first term is at most $\frac12e^{-2\vr_NN}$, too.
+\end{proof}
+
+\section{A count that holds at every phase}\label{sec:count}
+
+\subsection{Lattice points in a set without long segments}\label{sub:count}
+The following lemma is modelled on a theorem of Bourgain and Kachkovskiy~\cite[Theorem~5.1]{BK19}, which treats general semialgebraic sets. We need only sets that are given by one polynomial inequality. For these we give a complete elementary proof. The idea to count difference vectors is theirs; the parallelogram argument in Step~3 is a detailed version of step~(4) of their proof, which is only sketched there.
+
+\begin{lemma}\label{lem:lattice}
+Let $0<c\le1$ and $\omega\in\DC(c)$. Let $L\ge1$ be an integer, $x\in\Z^2$, $\theta\in\R^2$, and
+\[
+p(n)=\big(\{\theta_1+n_1\omega\},\{\theta_2+n_2\omega\}\big)\in[0,1)^2\qquad(n\in\Z^2).
+\]
+Let $f$ be a real polynomial in two variables of degree at most $D$, $D\ge1$, and $\cA=\{\vartheta\in[0,1]^2:f(\vartheta)\ge0\}$. Suppose that every segment contained in $\cA$ is shorter than
+\[
+\eta:=\min_{1\le|k|\le2L}\tn{k\omega}.
+\]
+Then
+\begin{equation}\label{e:lattice}
+\#\{n\in Q_L(x):\ p(n)\in\cA\}\le C_*D^3c^{-3}L^{0.78}
+\end{equation}
+with an absolute constant $C_*$.
+\end{lemma}
+
+\begin{proof}
+In this proof $C$ denotes absolute constants. The points $p(n)$, $n\in Q_L(x)$, are called \emph{lattice points}. For $L\le6$ there are at most $169$ of them, and~\eqref{e:lattice} is trivial. Let $L\ge7$.
+
+\medskip
+\emph{Step 0 (separation).} Let $n,n'\in Q_L(x)$. If $n_1\ne n_1'$, then the first coordinates of $p(n)$ and $p(n')$ differ by at least $\tn{(n_1-n_1')\omega}\ge\eta$. The same holds for the second coordinates. So different $n\in Q_L(x)$ give different points $p(n)$, and two different lattice points have distance at least $\eta$. By Dirichlet's theorem $\eta\le1/(2L+1)$.
+
+\medskip
+\emph{Step 1 (pieces).} For no $\vartheta_1\in[0,1]$ is the polynomial $f(\vartheta_1,\cdot)$ identically zero, because otherwise $\cA$ would contain a vertical segment of length $1>\eta$. So every vertical section $\{\vartheta_2\in[0,1]:f(\vartheta_1,\vartheta_2)\ge0\}$ of $\cA$ is a union of at most $D+1$ disjoint closed intervals or points. Each of them is shorter than $\eta$, so it contains at most one lattice point. Hence
+\begin{equation}\label{e:vertical}
+\text{every vertical line contains at most }D+1\text{ lattice points of }\cA .
+\end{equation}
+
+Let $q_1,\dots,q_I$ be the different irreducible factors of $f$ in $\R[\vartheta_1,\vartheta_2]$ (up to constant factors) that depend on $\vartheta_2$, and $q=q_1\cdots q_I$. The other factors depend only on $\vartheta_1$ and have no zeros in $[0,1]$. So in $[0,1]^2$ the zeros of $f$ are the zeros of $q$. If $I=0$, then $f$ has no zeros in $[0,1]^2$, and $\cA$ is empty or equal to $[0,1]^2$; the latter is impossible, and in the former case there is nothing to prove. Let $I\ge1$.
+
+We call a number $\vartheta_1\in[0,1]$ \emph{exceptional} if it is $0$ or $1$ or a zero of one of the following polynomials in $\vartheta_1$:
+\begin{itemize}
+\item[(E1)] the leading coefficient and the discriminant of $q$ with respect to $\vartheta_2$;
+\item[(E2)] $\tilde q(\cdot,0)$ and $\tilde q(\cdot,1)$, where $\tilde q$ is $q$ without the factors $\vartheta_2$ and $\vartheta_2-1$ (if they occur in $q$);
+\item[(E3)] for every $i$ such that $q_i$ has degree at least $2$ and has a real zero $(\vartheta_1,\vartheta_2)$ for some $\vartheta_1\in(0,1)$ which is not a zero of the polynomials in (E1): the resultant with respect to $\vartheta_2$ of $q_i$ and
+\[
+R_i=\partial_2^2q_i\,(\partial_1q_i)^2-2\,\partial_1\partial_2q_i\,\partial_1q_i\,\partial_2q_i+\partial_1^2q_i\,(\partial_2q_i)^2 .
+\]
+\end{itemize}
+
+\emph{None of these polynomials is identically zero.} For the leading coefficient this is clear. By Gauss's lemma $q$ has no multiple factors as a polynomial in $\vartheta_2$ over the field $\R(\vartheta_1)$, so its discriminant is not zero. If $\tilde q(\cdot,0)\equiv0$, then $\vartheta_2$ would divide $\tilde q$; similarly for $\tilde q(\cdot,1)$. Now consider (E3). Near the zero mentioned there the zero set of $q_i$ is the graph of a real analytic function $g$ on an interval, because at such a $\vartheta_1$ all zeros of $q(\vartheta_1,\cdot)$ are simple. We differentiate $q_i(\vartheta_1,g(\vartheta_1))=0$ twice and get
+\begin{equation}\label{e:gsecond}
+g'=-\frac{\partial_1q_i}{\partial_2q_i},\qquad g''=-\frac{R_i}{(\partial_2q_i)^3}\qquad\text{at }(\vartheta_1,g(\vartheta_1)).
+\end{equation}
+If the resultant were identically zero, then $q_i$ and $R_i$ would have a common factor which depends on $\vartheta_2$, so the irreducible polynomial $q_i$ would divide $R_i$. Then $g''\equiv0$ by~\eqref{e:gsecond}, $g(\vartheta_1)=\alpha\vartheta_1+\beta$, and $\vartheta_2-\alpha\vartheta_1-\beta$ would divide $q_i$. This is impossible, since $q_i$ is irreducible of degree at least $2$.
+
+\emph{There are at most $CD^2$ exceptional numbers.} The polynomials in (E1) and (E2) have degrees at most $CD^2$. For two polynomials of degrees $d,d'$ in two variables the resultant with respect to one variable has degree at most $dd'$ in the other one. If $q_i$ has degree $d_i$, then $R_i$ has degree at most $3d_i$. So the resultants in (E3) have degrees at most $3d_i^2$, and $\sum_id_i\le D$.
+
+By~\eqref{e:vertical} there are at most $CD^3$ lattice points of $\cA$ whose first coordinate is exceptional. Let $J$ be one of the at most $CD^2$ open intervals between two neighbouring exceptional numbers. Over $J$ the leading coefficient and the discriminant of $q$ do not vanish. So the real zeros of $q(\vartheta_1,\cdot)$ are given by real analytic functions $g_1<g_2<\dots$ on $J$, whose number does not depend on $\vartheta_1$, and each $g_j$ belongs to one factor $q_i$. By (E2) each $g_j$ is identically $0$, or identically $1$, or never takes the values $0$ and $1$ on $J$. If $q_i$ has degree $1$, then $g_j$ is affine. Let $q_i$ have degree at least $2$. For $\vartheta_1\in J$ the leading coefficient of $q_i(\vartheta_1,\cdot)$ and the resultant in (E3) are not zero, so $q_i(\vartheta_1,\cdot)$ and $R_i(\vartheta_1,\cdot)$ have no common zero. By~\eqref{e:gsecond} $g_j''$ has no zero on $J$, and $g_j$ is strictly convex or strictly concave on $J$. Between neighbouring graphs in $J\times[0,1]$ the sign of $f$ is constant. Hence $\cA\cap(J\times[0,1])$ is the disjoint union of at most $D+1$ sets of the form
+\begin{equation}\label{e:piece}
+\mathcal P=\{(\vartheta_1,\vartheta_2):\ \vartheta_1\in J,\ \Theta_-(\vartheta_1)\le\vartheta_2\le\Theta_+(\vartheta_1)\},
+\end{equation}
+where each of the functions $\Theta_-\le\Theta_+$ is affine, strictly convex or strictly concave on $J$ and has values in $[0,1]$. Altogether there are at most $CD^3$ such pieces. In every piece $\Theta_+-\Theta_-<\eta$. So
+\begin{equation}\label{e:onepervertical}
+\text{every vertical line contains at most one lattice point of a given piece }\mathcal P .
+\end{equation}
+
+\medskip
+\emph{Step 2 (easy pieces).} Suppose that $\Theta_+$ is concave and $\Theta_-$ is convex, where affine functions count as both. Then $\mathcal P$ is convex. A segment between two different lattice points of $\mathcal P$ would lie in $\cA$ and have length at least $\eta$. So $\mathcal P$ contains at most one lattice point.
+
+Suppose that $\Theta_+$ is convex and $\Theta_-$ is concave. The sets $\{\vartheta_1\in J,\vartheta_2>\Theta_+\}$ and $\{\vartheta_1\in J,\vartheta_2<\Theta_-\}$ are convex, open and disjoint. A line that separates them is not vertical. So there is an affine function whose graph over $J$ lies in $\mathcal P\subset\cA$, and therefore $|J|\le\eta$. If $\mathcal P$ contained two different lattice points, then by~\eqref{e:onepervertical} their first coordinates would be different, hence at distance at least $\eta$ in the open interval $J$; this is impossible. So $\mathcal P$ contains at most one lattice point.
+
+In the remaining cases $\Theta_-,\Theta_+$ are both convex or both concave. The second case is reduced to the first one by the reflection $\vartheta_2\mapsto1-\vartheta_2$. It changes the sign of the second component of the difference vectors of lattice points. The following steps use about the lattice points only Step~0, \eqref{e:onepervertical} and the fact that the components of the difference vectors are congruent to $\pm k_i\omega$ modulo~$1$, and all this is preserved. So let $\Theta_-,\Theta_+$ be convex.
+
+\medskip
+\emph{Step 3 (no parallelograms).} \emph{The piece $\mathcal P$ does not contain four different lattice points $p_1,p_2,p_3,p_4$ with $p_2-p_1=p_4-p_3$.} Suppose that it does. The four points are the vertices of a parallelogram, which may be degenerate, with the sides $p_1p_2$, $p_2p_4$, $p_4p_3$, $p_3p_1$. Each side joins two different lattice points, so its length is at least $\eta$, and it is not contained in $\cA$. By~\eqref{e:onepervertical} no side is vertical. So there is a unique leftmost vertex $a$ and a unique rightmost vertex $d$, and they are opposite to each other. The other two vertices have the same midpoint as $a$ and $d$. Let $\mathsf b$ be one of them that is not below the line through $a$ and $d$.
+
+All four vertices lie in the convex set $\{\vartheta_1\in J,\vartheta_2\ge\Theta_-(\vartheta_1)\}$, and so do the sides $a\mathsf b$ and $\mathsf bd$. As these sides are not contained in $\mathcal P$, each of them contains a point of the set
+\[
+\cO=\{(\vartheta_1,\vartheta_2):\ \vartheta_1\in J,\ \vartheta_2>\Theta_+(\vartheta_1)\},
+\]
+say $z_1\in a\mathsf b$ and $z_2\in\mathsf bd$. Here $z_1,z_2\ne\mathsf b$, because $\mathsf b\in\mathcal P$. The set $\cO$ is convex, since $\Theta_+$ is convex. So the segment $z_1z_2$ lies in $\cO$. It crosses the vertical line through $\mathsf b$. The path from $a$ over $\mathsf b$ to $d$ is the graph of a concave function, since $\mathsf b$ is not below $ad$; so the chord $z_1z_2$ of this graph passes through $\mathsf b$ or below $\mathsf b$. With every point $\cO$ contains all points above it. Hence $\mathsf b\in\cO$, which contradicts $\mathsf b\in\mathcal P$.
+
+\emph{Consequence: for every vector $\mathsf v\ne0$ there are at most two lattice points $p\in\mathcal P$ such that $p+\mathsf v$ is a lattice point in $\mathcal P$.} Indeed, let $p,p'$ be two different such points. By what we have shown the points $p,p+\mathsf v,p',p'+\mathsf v$ are not all different, so $p'=p\pm\mathsf v$. Three different points cannot have pairwise differences in $\{\mathsf v,-\mathsf v\}$.
+
+\medskip
+\emph{Step 4 (covering).} Let $r=L^{-3/4}$. The graph of the convex function $\Theta_-:J\to[0,1]$ is a curve of length at most $3$. Take a maximal subset of it whose points have mutual distances at least $r/2$. It has at most $6/r+1$ points. By Step~0, $\eta\le1/(2L+1)\le r/2$. A lattice point of $\mathcal P$ lies less than $\eta$ above the graph. So the closed discs of radius $r$ about the chosen points cover all lattice points of $\mathcal P$. A given point lies in at most $25$ of these discs, because the discs of radius $r/4$ about the chosen points have disjoint interiors.
+
+\medskip
+\emph{Step 5 (count).} Let two different lattice points $p(n),p(n')$ of $\mathcal P$ lie in the same disc, and let $\mathsf v=p(n)-p(n')$, $k=n-n'$. Then $k\in Q_{2L}(0)$, and $\mathsf v_i\equiv k_i\omega$ modulo~$1$ with $|\mathsf v_i|\le2r<\frac12$, because $L\ge7$. So $\mathsf v$ is determined by $k$, and $\tn{k_i\omega}\le2r$. If $k_i\ne k_i'$ are two integers with $\tn{k_i\omega},\tn{k_i'\omega}\le2r$, then $c|k_i-k_i'|^{-1.01}\le4r$. So the number of possible values of $k_i$ in $[-2L,2L]$ is at most
+\[
+1+4L\Big(\frac{4r}c\Big)^{1/1.01}\le Cc^{-1}L^{1-0.75/1.01}\le Cc^{-1}L^{0.26} .
+\]
+Hence there are at most $Cc^{-2}L^{0.52}$ possible vectors $\mathsf v$. By Step~3 there are at most $2Cc^{-2}L^{0.52}$ pairs of lattice points of $\mathcal P$ which lie in a common disc, and by Step~4 at most $25$ times as many discs contain two or more lattice points of $\mathcal P$. By~\eqref{e:onepervertical} and Step~0 the first coordinates of different lattice points of $\mathcal P$ differ by at least $\eta\ge c(2L)^{-1.01}$. So each disc contains at most
+\[
+\frac{2r}\eta+1\le Cc^{-1}L^{0.26}
+\]
+lattice points of $\mathcal P$. All other discs contain at most one lattice point of $\mathcal P$. Together $\mathcal P$ contains at most
+\[
+Cc^{-2}L^{0.52}\cdot Cc^{-1}L^{0.26}+\frac6r+1\le Cc^{-3}L^{0.78}
+\]
+lattice points. We sum over the at most $CD^3$ pieces, and add the at most $CD^3$ lattice points of $\cA$ with an exceptional first coordinate.
+\end{proof}
+
+\subsection{The two statements of the induction}\label{sub:statements}
+Put $\sigma=c_3/30=0.0032\ldots$, with $c_3$ from~\eqref{e:c3}; note that $\sigma<\sigma_0=b/72$. Let $\omega\in\DC_*$, $\delta\in(0,1]$, and let $U$ be an interaction from the class $\cU(\Cint)$ of Definition~\ref{def:U} with $\sup|U|\le1$. For $M\ge1$ we consider two statements about $(\omega,\delta,U)$.
+
+\smallskip
+$\mathbf{(LD)}_M$ \emph{For all $E\in\cW_{\delta/2}$, $\theta\in\R^2$, $n\in\Z^2$ and all $e\in\R^2$ with $\frac14\le\max(|e_1|,|e_2|)\le4$}
+\[
+\big|\{t\in[0,1]:\ n\text{ is not }M\text{-good for }(H_{\omega,\theta+te,U},E)\}\big|\le e^{-M^\sigma}.
+\]
+
+$\mathbf{(CT)}_M$ \emph{For all $E\in\cW_{\delta/2}$, $\theta\in\R^2$, $x\in\Z^2$ and all integers $L$ with $M^{1/\eps_a}\le L\le\exp(M^\sigma/4)$}
+\[
+\#\{n\in Q_L(x):\ n\text{ is not fairly }M\text{-good for }(H_{\omega,\theta,U},E)\}\le L^{4/5},
+\]
+\emph{where}
+\begin{equation}\label{e:epsa}
+\eps_a=\frac1{50(13+\Cint)} .
+\end{equation}
+
+\begin{lemma}\label{lem:count}
+For $M\ge C$: $\mathbf{(LD)}_M$ implies $\mathbf{(CT)}_M$.
+\end{lemma}
+
+\begin{proof}
+Let $E\in\cW_{\delta/2}$. For $W:Q_M(0)\to[-1,1]$ let $J_W(\theta)=\cJ_{M,\vr_M}(0;H_{\omega,\theta,W},E)$, where $W$ is extended by $0$ to $\Z^2$. This function is $1$-periodic in $\theta_1$ and in $\theta_2$. By~\eqref{e:trans} the site $n$ is not fairly $M$-good for $(H_{\omega,\theta,U},E)$ if and only if $J_W(\theta+n\omega)>2e^{-2\vr_MM}$ for the pattern $W=U(n+\cdot)|_{Q_M(0)}$. By Definition~\ref{def:U} at most $(2M+1)^{\Cint}$ patterns $W$ occur. We fix one of them.
+
+\smallskip
+\emph{A polynomial inequality.} In the potential $2\lambda_1\cos2\pi(\theta_1+m_1\omega)+2\lambda_2\cos2\pi(\theta_2+m_2\omega)+W(m)$, $m\in Q_M(0)$, we use the addition theorem and replace $\cos2\pi\theta_i$ and $\sin2\pi\theta_i$ by their Taylor polynomials at $0$ of degree $M^2$. For $\theta\in[0,1]^2$ and $M$ large this changes the potential by at most $Ce^{-M^2}$. Let $J_W^{\rm pol}$ be the function that we get in this way instead of $J_W$. We have $\cJ_{M,\vr}\le1$ (take $g=0$). So the minimizers $g$ in~\eqref{e:J} satisfy $\|g\|\le e^{\vr_MM+M^b}$ and $\|(H-E)g-\one_x\|\le1$. If we insert the minimizer for one of the two potentials into~\eqref{e:J} for the other one, we get, for $M$ large,
+\[
+|J_W^{\rm pol}-J_W|\le Ce^{-M^2}e^{\vr_MM+M^b}+\big(Ce^{-M^2}e^{\vr_MM+M^b}\big)^2\le e^{-M^2/2}\qquad\text{on }[0,1]^2 .
+\]
+By~\eqref{e:det}, $J_W^{\rm pol}$ is the quotient of two polynomials in $\theta$ of degree at most $2(2M+1)^2M^2$, and the denominator is positive on $\R^2$. So there is a polynomial $f$ of degree at most $CM^4$ such that
+\[
+\cA_W:=\{\theta\in[0,1]^2:\ J_W^{\rm pol}(\theta)\ge\tfrac32e^{-2\vr_MM}\}=\{\theta\in[0,1]^2:\ f(\theta)\ge0\},
+\]
+and for $M$ large
+\begin{equation}\label{e:sandwich}
+\{\theta\in[0,1]^2:\ J_W(\theta)>2e^{-2\vr_MM}\}\subset\cA_W\subset\{\theta\in[0,1]^2:\ J_W(\theta)>e^{-2\vr_MM}\}.
+\end{equation}
+
+\smallskip
+\emph{Segments.} Let $\cA_W$ contain a segment of length $\ell>0$. We write it as $\{\theta+te:0\le t\le t_0\}$ with $\max(|e_1|,|e_2|)=1$; then $\ell/\sqrt2\le t_0\le1$. Let $n$ be a site with the pattern $W$. By~\eqref{e:sandwich} and~\eqref{e:trans} the site $n$ is not $M$-good for $(H_{\omega,\theta-n\omega+te,U},E)$, for all $t\in[0,t_0]$. So $\mathbf{(LD)}_M$ gives $t_0\le e^{-M^\sigma}$. Let now $M^{1/\eps_a}\le L\le\exp(M^\sigma/4)$. As $\omega\in\DC(c)$ for some $c=c(\omega)\in(0,1]$,
+\[
+\ell\le\sqrt2e^{-M^\sigma}<c(2L)^{-1.01}\le\min_{1\le|k|\le2L}\tn{k\omega}
+\]
+for $M$ large. So every segment in $\cA_W$ is shorter than the number $\eta$ in Lemma~\ref{lem:lattice}.
+
+\smallskip
+\emph{The count.} Let $n\in Q_L(x)$ be a site with the pattern $W$ that is not fairly $M$-good for $(H_{\omega,\theta,U},E)$. Then $J_W(p(n))=J_W(\theta+n\omega)>2e^{-2\vr_MM}$, so $p(n)\in\cA_W$ with $p(n)$ as in Lemma~\ref{lem:lattice}. By that lemma, with $D\le CM^4$, there are at most $CM^{12}L^{0.78}$ such $n$. We sum over the patterns $W$. The total number is at most
+\[
+C(2M+1)^{\Cint}M^{12}L^{0.78}\le M^{13+\Cint}L^{0.78}\le L^{0.02}L^{0.78}=L^{4/5},
+\]
+since $L\ge M^{1/\eps_a}=M^{50(13+\Cint)}$ and $M$ is large.
+\end{proof}
+
+\section{Induction on scales with interaction}\label{sec:induction}
+
+Put
+\begin{equation}\label{e:eps1}
+\eps_1=\min\Big(\frac{c_3\eps_a}2,\frac{\sigma^2}{12}\Big),\qquad C_6=\frac5{\eps_1}.
+\end{equation}
+By~\eqref{e:c3} and~\eqref{e:epsa} these numbers depend only on $\Cint$. Note that $\eps_1<c_3/2$, as Lemma~\ref{lem:decay} requires.
+
+\begin{proposition}\label{prop:induction}
+There is a constant $C_8$, which depends on $\lambda_1,\lambda_2,\omega,\Cint$, with the following property. Let $\delta\in(0,1]$, $M_2=C_8\fd(\delta)^5$ and $U\in\cU(\Cint)$ with
+\begin{equation}\label{e:Usmall}
+\sup|U|\le\exp\big(-2\gamma_3(M_2^{1/\eps_1}+1)\big).
+\end{equation}
+Then $\mathbf{(LD)}_M$ and $\mathbf{(CT)}_M$ hold for $(\omega,\delta,U)$ and all integers $M\ge M_2$.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:count} it is enough to prove $\mathbf{(LD)}_M$. The conditions ``$M$ large'' and ``$N$ large'' below do not depend on $\delta$, and $C_8$ is chosen so large that they hold for $M,N\ge C_8$.
+
+\medskip
+\emph{Small scales, $M_2\le M\le M_2^{1/\eps_1}+1$.} By~\eqref{e:trans} the site $n$ at the phase $\theta+te$ corresponds to the site $0$ at the phase $(\theta+n\omega)+te$ with the interaction $U(n+\cdot)$. By Proposition~\ref{prop:ldt} we have $\cJ_{M,\gamma_3}(0;H_{\omega,\theta+n\omega+te,0},E)\le\frac14e^{-2\gamma_3M}$ for all $t\in[0,1]$ outside a set of measure at most $e^{-M^{\sigma_0}}\le e^{-M^\sigma}$. By~\eqref{e:Usmall}, $\sup|U|\le e^{-2\gamma_3M}$. So by Lemma~\ref{lem:smallU} the site $n$ is $M$-good for $(H_{\omega,\theta+te,U},E)$ for these $t$. This is $\mathbf{(LD)}_M$.
+
+\medskip
+\emph{Induction.} Let $N>M_2^{1/\eps_1}$ be an integer, and suppose that $\mathbf{(LD)}_M$, and hence also $\mathbf{(CT)}_M$, holds for $M_2\le M<N$. Put
+\[
+M_0=\lceil N^{\eps_1}\rceil\ (\ge M_2),\qquad\tilde M=\lceil M_0^{2/\sigma}\rceil,\qquad l_0=\lceil N^{c_3}\rceil .
+\]
+For $N$ large we have
+\begin{equation}\label{e:scales}
+M_0^{1/\eps_a}\le l_0,\qquad M_0\le\tilde M\le N^{c_3/25}<N,\qquad N\le\exp(M_0^\sigma/4).
+\end{equation}
+Indeed $M_0^{1/\eps_a}\le CN^{\eps_1/\eps_a}\le CN^{c_3/2}$; $\tilde M\le CN^{2\eps_1/\sigma}\le CN^{\sigma/6}=CN^{c_3/180}$; and $M_0^\sigma\ge N^{\eps_1\sigma}$.
+
+Fix $E\in\cW_{\delta/2}$, $\theta$, $e$ and a site $x_0\in\Z^2$; we have to prove the estimate in $\mathbf{(LD)}_N$ for $n=x_0$. Let
+\[
+H(s)=H_{\omega,\theta+se,U},\qquad\sE(s)=E,\qquad s\in I=[0,1].
+\]
+Let $S=Q_L(y)\subset Q_N(x_0)$ be a square with $l_0\le L\le N$. We check the assumptions of Lemma~\ref{lem:wegner}.
+\begin{itemize}
+\item The potential of $H(s)$ is an entire function of $s$ at every site. For $|\IM s|\le1$ it is bounded by a constant, because $|e_1|,|e_2|\le4$. As $|E|\le\Emax$, the constant $C_V$ depends only on $\lambda_1$ and $\lambda_2$. The condition $M_0\ge C_7\log(2L+3)$ holds for $N$ large, because $M_0\ge N^{\eps_1}$ and $L\le N$.
+\item (W1) holds with $\fm=L^{4/5}$, by $\mathbf{(CT)}_{M_0}$ and since fairly $M_0$-good sites are weakly $M_0$-good. The condition on $L$ in $\mathbf{(CT)}_{M_0}$ is satisfied by~\eqref{e:scales}.
+\item (W2): By $\mathbf{(LD)}_{\tilde M}$ the set of $s\in I$ for which some site $n\in Q_N(x_0)$ is not $\tilde M$-good for $(H(s),E)$ has measure at most
+\[
+(2N+1)^2e^{-\tilde M^\sigma}\le(2N+1)^2e^{-M_0^2}<e^{-4\gamma_3M_0}.
+\]
+So every interval $I'\subset I$ of length at least $e^{-4\gamma_3M_0}$ contains a point $s_1$ for which all sites of $S$ are $\tilde M$-good.
+\end{itemize}
+Lemma~\ref{lem:wegner} with $K=L^{1/25}$ gives: for all $s\in I$ outside a set of measure at most $40e^{-L^{1/25}}$
+\[
+\|(H(s)-E)u\|\ge\exp\big(-C_7L^{1/25}L^{4/5}\tilde M\big)\|u\|\ge e^{-L^{0.9}}\|u\|\qquad\text{for all }u\text{ supported in }S,
+\]
+because $\tilde M\le N^{c_3/25}\le L^{1/25}$ and $0.04+0.8+0.04<0.9$. There are at most $9N^3$ such squares $S$. So for all $s\in I$ outside a set of measure at most
+\[
+360N^3e^{-N^{c_3/25}}\le e^{-N^\sigma}
+\]
+condition (D2) of Lemma~\ref{lem:decay} holds for $(H(s),E)$; recall that $\sigma=c_3/30$. Condition (D1) holds for every $s\in I$, by $\mathbf{(CT)}_{M_0}$ with $L=N$. By Lemma~\ref{lem:goodness} the site $x_0$ is $N$-good for $(H(s),E)$ for all these $s$. This is $\mathbf{(LD)}_N$.
+\end{proof}
+
+\subsection*{The function \texorpdfstring{$\mathsf m(\omega)$}{m(omega)}}
+We say that an integer $\sq\ge1$ is \emph{admissible} for $\omega\in\DC_*$ if $\omega\in\DC(1/\sq)$ and if $\mathbf{(LD)}_M$ and $\mathbf{(CT)}_M$ hold for $(\omega,\delta,U)$
+\begin{equation}\label{e:adm}
+\begin{gathered}
+\text{for all }\delta\in(0,1],\quad\text{all }U\in\cU(\Cint)\text{ with }\sup|U|\le\exp(-\sq\,\fd(\delta)^{C_6})\\
+\text{and all integers }M\ge\sq\,\fd(\delta)^5 .
+\end{gathered}
+\end{equation}
+If $\sq$ is admissible, then every larger integer is admissible. Admissible integers exist: it is enough that $\omega\in\DC(1/\sq)$, $\sq\ge C_8$ and $\sq\ge2\gamma_3(C_8^{1/\eps_1}+1)$, because in Proposition~\ref{prop:induction}
+\[
+2\gamma_3(M_2^{1/\eps_1}+1)\le2\gamma_3(C_8^{1/\eps_1}+1)\,\fd(\delta)^{5/\eps_1}\le\sq\,\fd(\delta)^{C_6}.
+\]
+Let $\sm(\omega)$ be the smallest admissible integer. The function $\sm:\DC_*\to\{1,2,3,\dots\}$ depends only on $\lambda_1,\lambda_2$ and $\Cint$. We have $\sm(\omega)\le\sq$ if and only if $\sq$ is admissible for $\omega$. Since $n_1,n_2$ are integers, $H_{\omega,\theta,U}$, $\DC_*$ and $\sm$ are $1$-periodic in $\omega$. For $\sq\ge1$ let
+\begin{equation}\label{e:Fq}
+\cF_\sq=\{\omega\in\DC_*\cap[0,1]:\ \sm(\omega)\le\sq\} .
+\end{equation}
+
+\begin{lemma}\label{lem:compact}
+The sets $\cF_\sq$ are compact. So $\sm$ is a Borel function, and $|[0,1]\setminus\cF_\sq|\to0$ as $\sq\to\infty$.
+\end{lemma}
+
+\begin{proof}
+The set $\DC(1/\sq)$ is closed. Fix numbers $\delta$, $M$ and a function $U$ as in~\eqref{e:adm}. We show that every single inequality in $\mathbf{(LD)}_M$ and $\mathbf{(CT)}_M$ holds on a closed set of $\omega$.
+
+Fix $E\in\cW_{\delta/2}$, $\theta$, $n$, $e$ as in $\mathbf{(LD)}_M$, and put $a=e^{-2\vr_MM}$. By~\eqref{e:det} the function $(t,\omega)\mapsto\cJ_{M,\vr_M}(n;H_{\omega,\theta+te,U},E)$ is continuous. Let $\omega_j\to\omega$. If $\cJ_{M,\vr_M}(n;H_{\omega,\theta+te,U},E)>a$ for some $t$, then the same inequality holds for $\omega_j$ instead of $\omega$ if $j$ is large. By Fatou's lemma
+\[
+\big|\{t\in[0,1]:\cJ_{M,\vr_M}(n;H_{\omega,\theta+te,U},E)>a\}\big|\le\liminf_{j\to\infty}\big|\{t\in[0,1]:\cJ_{M,\vr_M}(n;H_{\omega_j,\theta+te,U},E)>a\}\big| .
+\]
+So if the inequality in $\mathbf{(LD)}_M$ holds for all $\omega_j$, then it holds for $\omega$. In the same way, for fixed $E$, $\theta$, $x$, $L$, the number in $\mathbf{(CT)}_M$ is a lower semicontinuous function of $\omega$, because it counts the sites $n$ of a finite set for which a continuous function of $\omega$ is larger than a constant.
+
+The set of the parameters $(\delta,U,M,E,\theta,n,e)$ and $(\delta,U,M,E,\theta,x,L)$ in question does not depend on $\omega$. So $\cF_\sq$ is an intersection of closed subsets of $[0,1]$. The sets $\cF_\sq$ increase with $\sq$, and their union $\DC_*\cap[0,1]$ has measure $1$.
+\end{proof}
+
+\section{Elimination of the energy}\label{sec:elim}
+
+In this section we fix an integer $\sq\ge1$, a number $\delta\in(0,1]$, phases $\theta\in\R^2$ and an interaction $U\in\cU(\Cint)$ with
+\[
+\sup|U|\le\exp(-\sq\,\fd(\delta)^{C_6})\ (<1).
+\]
+From now on the constants $C,c$ and the thresholds in ``$N$ large'' may depend on $\sq,\delta,\lambda_1,\lambda_2,\Cint$. They do not depend on $\omega\in\cF_\sq$, on $\theta$ and on $U$. For an integer $N\ge2$ put
+\[
+\Nh=N^{100},\qquad C_4=\frac{\sigma}{4\eps_1},\qquad M=\big\lceil(\log\Nh)^{C_4}\big\rceil,\qquad M_0=\lceil M^{\eps_1}\rceil,\qquad\tilde M=\lceil M_0^{2/\sigma}\rceil .
+\]
+By~\eqref{e:eps1}, $\sigma C_4=\sigma^2/(4\eps_1)\ge3$, so
+\begin{equation}\label{e:Msigma}
+M^\sigma\ge(\log\Nh)^3 .
+\end{equation}
+Moreover $M_0\le C(\log\Nh)^{\sigma/4}$ and $\tilde M\le C(\log\Nh)^{1/2}$. Since $C_4\ge3/\sigma>\frac12$, we have $M_0\le\tilde M\le M$ for $N$ large, and
+\begin{equation}\label{e:freeze}
+\Nh^{-1/2}\le\tfrac14\exp\big(-\vr_{M'}M'-M'^b\big)\qquad\text{for }M'\in\{M_0,\tilde M\}.
+\end{equation}
+
+Let $H^{(N')}_\omega$ be the restriction of $H_{\omega,\theta,U}$ to $\ell^2(Q_{N'}(0))$ with Dirichlet boundary condition; it is a real symmetric matrix. All its eigenvalues $E$ satisfy $|E|\le2\lambda_1+2\lambda_2+4+\sup|U|\le\Emax$. Let $\bB_N(\theta)$ be the set of all $\omega\in[0,1]$ for which there are
+\begin{equation}\label{e:BN}
+\begin{gathered}
+\text{an integer }N'\in[N/2,N],\qquad\text{an eigenvalue }E\in\cW_{3\delta/4}\text{ of }H_\omega^{(N')},\\
+\text{and a site }x\in\Z^2\text{ with }\Nh/4\le|x|\le4\Nh\text{ that is not }M\text{-good for }(H_{\omega,\theta,U},E).
+\end{gathered}
+\end{equation}
+For given $N'$ and $x$ the set of the pairs $(\omega,E)\in[0,1]\times\cW_{3\delta/4}$ with $\det(E-H_\omega^{(N')})=0$ and $\cJ_{M,\vr_M}(x;H_{\omega,\theta,U},E)>e^{-2\vr_MM}$ is the intersection of a compact set and an open set. So $\bB_N(\theta)$ is a countable union of compact sets, in particular a Borel set.
+
+\begin{proposition}\label{prop:elim}
+For $N$ large, $|\bB_N(\theta)\cap\cF_\sq|\le N^{-2}$.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1 (branches of eigenvalues).} Let $N'\in[N/2,N]$ be an integer. The polynomial $\det(E-H_\omega^{(N')})$ in $E$ is monic, and its coefficients are Laurent polynomials in $z=e^{2\pi i\omega}$. The ring $\C[z,z^{-1}][E]$ is factorial. Let $P$ be the product of the different monic irreducible factors of this polynomial, $d_0\le(2N+1)^2$ its degree in $E$, and $\disc(z)$ its discriminant with respect to $E$. This is a Laurent polynomial in $z$ that does not vanish identically. For $z\ne0$ the matrix $H_\omega^{(N')}$ has $d_0$ different eigenvalues if $\disc(z)\ne0$, and fewer than $d_0$ if $\disc(z)=0$. For $|z|\ge1$ all eigenvalues are at most $C|z|^{N'}$ in modulus, and for $|z|\le1$ at most $C|z|^{-N'}$. As $\disc$ is a product of $d_0(d_0-1)$ differences of eigenvalues, only the powers $z^j$ with $|j|\le N(2N+1)^4$ occur in $\disc$, and $\disc$ has at most $2N(2N+1)^4$ zeros in $\C\setminus\{0\}$.
+
+Let $\cZ_N$ be the set of all $\omega_0\in[0,1]$ such that for some integer $N'\in[N/2,N]$ this discriminant has a zero $e^{2\pi i\omega}$ with $\omega\in\C$, $|\omega-\omega_0|\le8/\Nh$. This set is contained in a union of at most $CN^6$ intervals of length $16/\Nh$, so
+\[
+|\cZ_N|\le CN^6\,\Nh^{-1}=CN^{-94}.
+\]
+
+Let $\omega_0\in[0,1]\setminus\cZ_N$. By the implicit function theorem and the monodromy theorem the different eigenvalues of $H_\omega^{(N')}$, $\omega\in D(\omega_0,8/\Nh)$, are the values of $d_0$ holomorphic functions $E(\omega)$ on this disc, which we call \emph{branches}. At no point $\omega$ do two of them have the same value. As $|\IM(n_i\omega)|\le8N/\Nh\leq 1$ for $n\in Q_N(0)$, they are bounded by a constant $C$. The multiplicity of the eigenvalue $E(\omega)$, that is, its multiplicity as a zero of the characteristic polynomial, does not depend on $\omega$, because every branch consists of zeros of one of the irreducible factors. For real $\omega$ the branches are real, and their order does not change. So for real $\omega$ each branch is the $j$-th eigenvalue, counted with multiplicities, with a fixed $j$, and Weyl's inequality gives
+\begin{equation}\label{e:weyl}
+|E(\omega)-E(\omega')|\le\|H_\omega^{(N')}-H_{\omega'}^{(N')}\|\le CN|\omega-\omega'|\qquad\text{for real }\omega,\omega'\in D(\omega_0,8/\Nh).
+\end{equation}
+
+\medskip
+\emph{Step 2 (one site and one branch).} Let $\omega_0\in\cF_\sq\setminus\cZ_N$, let $E(\cdot)$ be one of these branches for an integer $N'\in[N/2,N]$ with $E(\omega_0)\in\cW_{5\delta/8}$, and let $x\in\Z^2$ with $\Nh/4\le|x|\le4\Nh$. Put
+\[
+H(s)=H_{\omega_0+s/\Nh,\theta,U},\qquad\sE(s)=E(\omega_0+s/\Nh),\qquad s\in I=[-1,1].
+\]
+We claim that for $N$ large
+\begin{equation}\label{e:onebranch}
+\big|\{s\in I:\ x\text{ is not }M\text{-good for }(H(s),\sE(s))\}\big|\le e^{-M^\sigma}.
+\end{equation}
+
+\emph{The frozen operator.} Let $e=x/\Nh$, so $\frac14\le\max(|e_1|,|e_2|)\le4$. For $n\in\Z^2$ the phases in $H(s)$ are
+\[
+\theta_i+n_i\Big(\omega_0+\frac s{\Nh}\Big)=(\theta_i+se_i)+n_i\omega_0+\frac{(n_i-x_i)s}{\Nh}\qquad(i=1,2).
+\]
+Let $H^{\fr}(s)=H_{\omega_0,\theta+se,U}$. For $s\in I$ the potentials of $H(s)$ and $H^\fr(s)$ differ on $Q_{2M}(x)$ by at most $CM/\Nh$, and $|\sE(s)-E(\omega_0)|\le CN/\Nh$ by~\eqref{e:weyl}. The sum of the two numbers is at most $\Nh^{-1/2}$ for $N$ large. If $n\in Q_M(x)$ and $M'\in\{M_0,\tilde M\}$, then $Q_{M'}(n)\subset Q_{2M}(x)$. So \eqref{e:stab} and~\eqref{e:freeze} give:
+\begin{equation}\label{e:transfer}
+\begin{gathered}
+\textit{if }n\in Q_M(x)\textit{ is fairly }M'\textit{-good for }(H^\fr(s),E(\omega_0)),\ M'\in\{M_0,\tilde M\},\\
+\textit{then }n\textit{ is weakly }M'\textit{-good for }(H(s),\sE(s)).
+\end{gathered}
+\end{equation}
+
+Since $\omega_0\in\cF_\sq$, the integer $\sq$ is admissible for $\omega_0$. Moreover $E(\omega_0)\in\cW_{5\delta/8}\subset\cW_{\delta/2}$, and $M_0,\tilde M\ge\sq\,\fd(\delta)^5$ for $N$ large. So the statements $\mathbf{(CT)}_{M_0}$ and $\mathbf{(LD)}_{\tilde M}$ hold for $(\omega_0,\delta,U)$. They can be applied to $(H^\fr(s),E(\omega_0))$, because they hold for every phase and along all lines with direction~$e$.
+
+\smallskip
+\emph{The induction step.} We repeat the induction step in the proof of Proposition~\ref{prop:induction} with $M$ in place of $N$, with $x$ in place of $x_0$ and with the present $I$, $H(s)$, $\sE(s)$. Let $l_0=\lceil M^{c_3}\rceil$. For $N$ large, $M$ is large, and as in~\eqref{e:scales}
+\[
+M_0^{1/\eps_a}\le l_0,\qquad\tilde M\le M^{c_3/25},\qquad M\le\exp(M_0^\sigma/4),\qquad M_0\ge C_7\log(2M+3).
+\]
+Let $S=Q_L(y)\subset Q_M(x)$ with $l_0\le L\le M$. We check the assumptions of Lemma~\ref{lem:wegner}.
+\begin{itemize}
+\item \emph{Holomorphy.} Let $s_0\in I$, $s\in D(s_0,1)$ and $n\in S$. Then $|s|<2<8$, so $\sE$ is holomorphic on $D(s_0,1)$ and bounded by a constant. Moreover $|\IM(n_is/\Nh)|\le(4\Nh+M)/\Nh\le5$. So the potential at $n$ is a bounded holomorphic function of $s$, too, and the constant $C_V$ depends only on $\lambda_1,\lambda_2$.
+\item (W1) holds with $\fm=L^{4/5}$, by $\mathbf{(CT)}_{M_0}$ for $H^\fr(s)$ and~\eqref{e:transfer}.
+\item (W2): By $\mathbf{(LD)}_{\tilde M}$ on the lines $\theta+te$ and $(\theta-e)+te$, $0\le t\le1$, the set of $s\in I$ for which some site $n\in Q_M(x)$ is not $\tilde M$-good for $(H^\fr(s),E(\omega_0))$ has measure at most $2(2M+1)^2e^{-\tilde M^\sigma}\le2(2M+1)^2e^{-M_0^2}<e^{-4\gamma_3M_0}$. So by~\eqref{e:transfer} every interval $I'\subset I$ of length at least $e^{-4\gamma_3M_0}$ contains a point $s_1$ for which all sites of $S$ are weakly $\tilde M$-good for $(H(s_1),\sE(s_1))$.
+\end{itemize}
+Lemma~\ref{lem:wegner} with $K=L^{1/25}$ gives, as in the proof of Proposition~\ref{prop:induction}: for all $s\in I$ outside a set of measure at most $40e^{-L^{1/25}}$ we have $\|(H(s)-\sE(s))u\|\ge e^{-L^{0.9}}\|u\|$ for all $u$ supported in $S$. There are at most $9M^3$ squares $S$. So (D2) of Lemma~\ref{lem:decay}, for the square $Q_M(x)$ and for $(H(s),\sE(s))$, holds for all $s\in I$ outside a set of measure at most
+\[
+360M^3e^{-M^{c_3/25}}\le e^{-M^\sigma}.
+\]
+Condition (D1) holds for all $s\in I$ by $\mathbf{(CT)}_{M_0}$ with $L=M$ and~\eqref{e:transfer}. By Lemma~\ref{lem:goodness} the site $x$ is $M$-good for $(H(s),\sE(s))$ for these $s$. This proves~\eqref{e:onebranch}.
+
+\medskip
+\emph{Step 3 (summation).} For $0\le l<\Nh$ let $I_l=[l/\Nh,(l+1)/\Nh)$. Suppose that $I_l$ contains a point $\omega_0\in\cF_\sq\setminus\cZ_N$. Let $\omega\in\bB_N(\theta)\cap I_l$, and let $N',E,x$ be as in~\eqref{e:BN}. Then $\omega=\omega_0+s/\Nh$ with $|s|\le1$, and $E=E(\omega)$ for one of the branches of Step~1. By~\eqref{e:weyl}, $|E(\omega_0)-E|\le CN/\Nh<\delta/8$ for $N$ large. As $E\in\cW_{3\delta/4}$ and as $|E(\omega_0)|\le\Emax$, it follows that $E(\omega_0)\in\cW_{5\delta/8}$. So $s$ belongs to the set in~\eqref{e:onebranch} for this branch and this site $x$. There are at most $N$ numbers $N'$, at most $(2N+1)^2$ branches for each of them, and at most $(8\Nh+1)^2$ sites $x$. Hence, by~\eqref{e:onebranch} and~\eqref{e:Msigma},
+\begin{equation}\label{e:oneinterval}
+|\bB_N(\theta)\cap I_l|\le CN^3\Nh^2\cdot\Nh^{-1}e^{-(\log\Nh)^3}\le\Nh^{-1}e^{-(\log\Nh)^2}
+\end{equation}
+for $N$ large. We sum over the at most $\Nh$ intervals $I_l$ of this kind and get
+\[
+|\bB_N(\theta)\cap\cF_\sq|\le|\cZ_N|+e^{-(\log\Nh)^2}\le N^{-2}.\qedhere
+\]
+\end{proof}
+
+By the Borel--Cantelli lemma the Borel set
+\begin{equation}\label{e:nullset}
+\sN_\sq(\theta,U,\delta)=\{\omega\in\cF_\sq:\ \omega\in\bB_N(\theta)\text{ for infinitely many }N\}
+\end{equation}
+has measure $0$.
+
+\begin{remark}\label{rem:freezing}
+The error $\Nh^{-1/2}$ of the comparison with the frozen operator is much larger than $e^{-\vr_MM}$. So goodness on the scale $M$ could not be transferred from $H^\fr(s)$ to $H(s)$ by~\eqref{e:stab}. This is not needed. The frozen operator is used only on the scales $M_0$ and $\tilde M\le C(\log\Nh)^{1/2}$, where~\eqref{e:freeze} holds. On the scale $M$ we work with the family $(H(s),\sE(s))$ itself, which is possible because the induction step needs only a real family that is holomorphic in one parameter. For this reason the argument works for every positive decay rate.
+\end{remark}
+
+\section{Localization}\label{sec:loc}
+
+\subsection{Decay of generalized eigenfunctions}\label{sub:decay}
+We keep the notation and the convention on constants of Section~\ref{sec:elim}.
+
+\begin{lemma}\label{lem:loc}
+Let $\sq\ge1$, $\delta\in(0,1]$, $\theta\in\R^2$, and let $U\in\cU(\Cint)$ with $\sup|U|\le\exp(-\sq\,\fd(\delta)^{C_6})$. Let $\omega\in\cF_\sq\setminus\sN_\sq(\theta,U,\delta)$, $H=H_{\omega,\theta,U}$ and $E\in\cW_\delta$. Let $\psi:\Z^2\to\C$ be a function with $H\psi=E\psi$ and $|\psi(n)|\le C_\psi(1+|n|)^2$ for all $n$. Then there is a constant $C_\psi'$ with
+\[
+|\psi(x)|\le C'_\psi e^{-\gamma_3|x|/20}\qquad(x\in\Z^2).
+\]
+\end{lemma}
+
+\begin{proof}
+As $H$ is real, we may consider the real and the imaginary part of $\psi$ separately. So let $\psi$ be real and not identically zero. In this proof ``$N$ large'' may also depend on $\omega$ and $\psi$. Let
+\[
+M_4=\lceil N^{\eps_1}\rceil .
+\]
+
+\emph{An annulus of good sites.} For $N$ large we have $M_4\ge\sq\,\fd(\delta)^5$ and $M_4^{1/\eps_a}\le N\le\exp(M_4^\sigma/4)$. Since $\sq$ is admissible for $\omega$ and $E\in\cW_\delta\subset\cW_{\delta/2}$, $\mathbf{(CT)}_{M_4}$ with $L=N$ shows that at most $N^{4/5}$ sites of $Q_N(0)$ are not fairly $M_4$-good for $(H,E)$. For $N$ large there are more than $N^{1-\eps_1}/50>N^{4/5}$ disjoint annuli
+\[
+\{n\in\Z^2:\ \big||n|-N'\big|\le5M_4\}\subset Q_N(0)\qquad\text{with integers }N',\quad\tfrac N2+5M_4\le N'\le N-5M_4 .
+\]
+So there is such an $N'$ for which all sites of the annulus are fairly $M_4$-good, and hence weakly $M_4$-good. Let $|n|\in\{N',N'+1\}$. We apply~\eqref{e:onestep} four times, first at $n$ and then at sites whose distance from $n$ is at most $3(M_4+1)$. All these sites lie in the annulus, because $3(M_4+1)+1\le5M_4$. As $\vr_{M_4}>\frac12\gamma_3$, we get for $N$ large
+\[
+|\psi(n)|\le\big(2(2M_4+3)e^{-\vr_{M_4}M_4}\big)^4C_\psi(1+2N)^2\le e^{-1.5\gamma_3M_4}\qquad(|n|\in\{N',N'+1\}).
+\]
+
+\emph{An eigenvalue near $E$.} Let $u=\psi\cdot\one_{Q_{N'}(0)}$. In $Q_{N'}(0)$ the function $(H^{(N')}_\omega-E)u$ vanishes except at sites $n$ with $|n|=N'$, and there it is at most $2\max_{|n'|=N'+1}|\psi(n')|$ in modulus. So $\|(H_\omega^{(N')}-E)u\|\le CN^{1/2}e^{-1.5\gamma_3M_4}$. On the other hand $\|u\|\ge c_\psi>0$ for $N$ large. So $H^{(N')}_\omega$ has an eigenvalue $E'$ with
+\[
+|E'-E|\le e^{-\gamma_3M_4}
+\]
+for $N$ large. Since $E\in\cW_\delta$ and $|E'|\le\Emax$, we have $E'\in\cW_{3\delta/4}$.
+
+\emph{Good sites far away.} By assumption $\omega\in\cF_\sq$ belongs to only finitely many of the sets $\bB_N(\theta)$. So for $N$ large all sites $x$ with $\Nh/4\le|x|\le4\Nh$ are $M$-good for $(H,E')$, where $\Nh$ and $M$ are the numbers of Section~\ref{sec:elim}. Since $M\le C(\log N)^{C_4}$ and $M_4\ge N^{\eps_1}$, we have $e^{-\gamma_3M_4}\le\frac14e^{-\vr_MM-M^b}$. By~\eqref{e:stab} all these sites are weakly $M$-good for $(H,E)$.
+
+\emph{Decay.} Let $\Nh/2\le|x|\le2\Nh$. We apply~\eqref{e:onestep} $k=\lfloor\Nh/(4(M+1))\rfloor$ times, starting at $x$. The sites that occur have a distance of at most $\Nh/4$ from $x$, so they lie in $\{\Nh/4\le|n|\le4\Nh\}$. Therefore
+\[
+|\psi(x)|\le\big(2(2M+3)e^{-\vr_MM}\big)^kC_\psi(1+4\Nh)^2\le e^{-\gamma_3\Nh/10}\le e^{-\gamma_3|x|/20}
+\]
+for $N$ large, because $k\vr_MM\ge\frac12\gamma_3kM$, where $kM/\Nh\to\frac14$, and $k\log(4M+6)/\Nh\to0$ as $N\to\infty$. For $N\ge72$ we have $\frac12(N+1)^{100}\le2N^{100}$. So the annuli $\{\Nh/2\le|x|\le2\Nh\}$, for all large integers $N$, cover all $x$ with $|x|$ large.
+\end{proof}
+
+\subsection{Generalized eigenfunctions}\label{sub:schnol}
+The following fact goes back to Berezanskii and Schnol. We give the short proof.
+
+\begin{lemma}\label{lem:schnol}
+Let $H$ be a bounded self-adjoint operator on $\ell^2(\Z^2)$ with a real matrix of finite range. There is a finite Borel measure $\nu$ on $\R$ such that, for Borel sets $B$, $\nu(B)=0$ if and only if $\chi_B(H)=0$, and such that for $\nu$-almost every $E$ there is a real function $\psi\not\equiv0$ on $\Z^2$ with $H\psi=E\psi$ and $|\psi(n)|\le(1+|n|)^{3/2}$ for all $n$.
+\end{lemma}
+
+\begin{proof}
+Let $a_n=(1+|n|)^{-3/2}$, so $\sum_na_n^2<\infty$. For Borel sets $B$ let
+\[
+\sM_{nm}(B)=a_na_m\langle\one_n,\chi_B(H)\one_m\rangle\quad(n,m\in\Z^2),\qquad\nu(B)=\sum_n\sM_{nn}(B).
+\]
+Then $\nu$ is a finite measure, and $\nu(B)=0$ if and only if $\chi_B(H)=0$. By the Cauchy--Schwarz inequality $|\sM_{nm}(B)|\le\nu(B)$. So $d\sM_{nm}=\rho_{nm}\,d\nu$ with real Borel functions $|\rho_{nm}|\le1$, and $\sum_n\rho_{nn}=1$ $\nu$-almost everywhere. For all $n,m$ and $B$, the identity $H\chi_B(H)=\int_BE\,d\chi_{(-\infty,E]}(H)$ gives
+\[
+\sum_{n'}H_{nn'}\int_B\frac{\rho_{n'm}(E)}{a_{n'}a_m}\,d\nu(E)=\int_BE\,\frac{\rho_{nm}(E)}{a_na_m}\,d\nu(E),
+\]
+where the sum is finite. So for $\nu$-almost every $E$ and all $m$ the function $\psi(n)=\rho_{nm}(E)/a_n$ satisfies $H\psi=E\psi$, and $|\psi(n)|\le(1+|n|)^{3/2}$. As $\sum_n\rho_{nn}(E)=1$, we have $\rho_{mm}(E)\ne0$ for some $m$, and for this $m$ the function $\psi$ is not identically zero.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:main}}\label{sub:proof}
+Let $\sm$ be the function defined in Section~\ref{sec:induction}, and $C_6$ the number in~\eqref{e:eps1}. Let $\theta\in\R^2$ and $U\in\cU(\Cint)$. For an integer $\sq\ge1$ let
+\[
+T_\sq=\{\delta\in(0,1]:\ \sup|U|\le\exp(-\sq\,\fd(\delta)^{C_6})\}.
+\]
+We choose a countable set $T_\sq'\subset T_\sq$ such that for every $\delta\in T_\sq$ there is a $\delta'\in T'_\sq$ with $\cW_\delta\subset\cW_{\delta'}$. This is possible: If $\lambda_1\ne\lambda_2$, then $\cW_\delta$ and $\fd(\delta)$ do not depend on $\delta$, and one element is enough. If $\lambda_1=\lambda_2$ and $U\ne0$, then $T_\sq$ is empty or an interval $[\delta_\sq,1]$ with $\delta_\sq>0$, and we take $T'_\sq=\{\delta_\sq\}$. If $\lambda_1=\lambda_2$ and $U=0$, then $T_\sq=(0,1]$, and we take $T'_\sq=\{1,\frac12,\frac13,\dots\}$. The set
+\begin{equation}\label{e:null}
+\sN(\theta,U)=\bigcup_{\sq\ge1}\ \bigcup_{\delta'\in T_\sq'}\sN_\sq(\theta,U,\delta')
+\end{equation}
+has measure $0$.
+
+Let $\omega\in\DC_*\cap[0,1]$, $\omega\notin\sN(\theta,U)$, and let $\delta\in(0,1]$ satisfy~\eqref{e:small}. Let $\sq=\sm(\omega)$. Then $\omega\in\cF_\sq$ and $\delta\in T_\sq$. We choose $\delta'\in T'_\sq$ with $\cW_\delta\subset\cW_{\delta'}$. Since $\omega\notin\sN_\sq(\theta,U,\delta')$, Lemma~\ref{lem:loc} with $\delta'$ instead of $\delta$ gives the assertion (b), with the rate
+\[
+\frac{\gamma_3}{20}=\frac{\gamma_2}{2000}=\frac{\log\lambda_{\min}}{4000} .
+\]
+Let $\nu$ be the measure of Lemma~\ref{lem:schnol} for $H=H_{\omega,\theta,U}$. For $\nu$-almost every $E\in\cW_\delta$ there is a function $\psi$ as in Lemma~\ref{lem:schnol}. By (b) it belongs to $\ell^2(\Z^2)$, so $E$ is an eigenvalue of $H$. The set $\mathcal K$ of the eigenvalues of $H$ is countable, because $\ell^2(\Z^2)$ is separable. Hence $\nu(\cW_\delta\setminus\mathcal K)=0$, that is,
+\[
+\chi_{\cW_\delta}(H)=\chi_{\cW_\delta\cap\mathcal K}(H)=\sum_{E\in\cW_\delta\cap\mathcal K}\chi_{\{E\}}(H),
+\]
+and the range of this projection is spanned by eigenvectors of $H$. This is (a). Since $H_{\omega,\theta,U}$, $\DC_*$ and $\sm$ are $1$-periodic in $\omega$, the theorem holds for all $\omega\in\DC_*$ outside the null set $\sN(\theta,U)+\Z$.\qed
+
+\subsection{Proof of Corollary~\ref{cor:main}}\label{sub:proofcor}
+The operator $H_{\omega,\theta,U}$ is $1$-periodic in $\theta_1$, $\theta_2$ and $\omega$, and $\DC_*$ and $\sm$ are $1$-periodic, too. So it is enough to consider $\theta\in[0,1]^2$ and $\omega\in[0,1]$. Fix $U$, $\sq$ and $\delta'\in T'_\sq$, and let
+\[
+\bB_N=\{(\omega,\theta)\in[0,1]\times[0,1]^2:\ \omega\in\bB_N(\theta)\},
+\]
+where $\bB_N(\theta)$ is defined with $\delta'$. As in Section~\ref{sec:elim} this is a countable union of compact sets, because the determinant and the function $\cJ$ which occur there are continuous functions of $(\omega,\theta,E)$. So
+\[
+\{(\omega,\theta)\in\cF_\sq\times[0,1]^2:\ (\omega,\theta)\in\bB_N\text{ for infinitely many }N\}
+\]
+is a Borel set. For every $\theta$ its section is the null set $\sN_\sq(\theta,U,\delta')$. We take the union over all $\sq$ and all $\delta'\in T'_\sq$ and see that $\{(\omega,\theta):\omega\in\sN(\theta,U)\}$ is a Borel set of measure $0$. By Fubini's theorem, for almost every $\omega\in[0,1]$ we have $\omega\notin\sN(\theta,U)$ for almost every $\theta\in[0,1]^2$. For all these $\omega\in\DC_*$ and $\theta$ the proof of Theorem~\ref{thm:main} gives (a) and (b) for every $\delta$ with~\eqref{e:small}. This proves (i).
+
+For (ii) we use Lemma~\ref{lem:compact}. Let $\sq$ be the smallest integer with $|\cF_\sq|\ge1-\eta$, and put $F_\eta=\cF_\sq$, $\eps_\eta(\delta)=\exp(-\sq\,\fd(\delta)^{C_6})$. If $\sup|U|\le\eps_\eta(\delta)$, then~\eqref{e:small} holds for all $\omega\in F_\eta$, because $\sm(\omega)\le\sq$. So (ii) follows from Theorem~\ref{thm:main} and from (i).\qed
+
+
+\begin{thebibliography}{99}
+
+\bibitem[AW09]{AW09} M.~Aizenman and S.~Warzel, \emph{Localization bounds for multiparticle systems}, Comm. Math. Phys. \textbf{290} (2009), no.~3, 903--934; arXiv:0809.3436v3, 25~December 2008.
+
+\bibitem[AD08]{AD08} A.~Avila and D.~Damanik, \emph{Absolute continuity of the integrated density of states for the almost Mathieu operator with non-critical coupling}, Invent. Math. \textbf{172} (2008), no.~2, 439--453; arXiv:0711.4291v1, 27~November 2007.
+
+\bibitem[AJ09]{AJ09} A.~Avila and S.~Jitomirskaya, \emph{The Ten Martini Problem}, Ann. of Math. (2) \textbf{170} (2009), no.~1, 303--342; arXiv:math/0503363v1, 17~March 2005.
+
+\bibitem[AJ10]{AJ10} A.~Avila and S.~Jitomirskaya, \emph{Almost localization and almost reducibility}, J. Eur. Math. Soc. \textbf{12} (2010), no.~1, 93--131; arXiv:0805.1761v1, 12~May 2008.
+
+\bibitem[BJ02]{BJ02} J.~Bourgain and S.~Jitomirskaya, \emph{Continuity of the Lyapunov exponent for quasiperiodic operators with analytic potential}, J. Statist. Phys. \textbf{108} (2002), no.~5--6, 1203--1218; arXiv:math-ph/0110040v1, 31~October 2001.
+
+\bibitem[BK19]{BK19} J.~Bourgain and I.~Kachkovskiy, \emph{Anderson localization for two interacting quasiperiodic particles}, Geom. Funct. Anal. \textbf{29} (2019), no.~1, 3--43; arXiv:1811.09692v2, 24~December 2018.
+
+\bibitem[CSZ26]{CSZ26} H.~Cao, Y.~Shi and Z.~Zhang, \emph{Nonperturbative localization for analytic quasiperiodic Schr\"odinger operators}, \href{https://hexagonmath.org/abs/2612.02384v1}{hexagon:2612.02384v1}, 15~December 2026. Not refereed; partly AI-generated. We have read only the abstract.
+
+\bibitem[Chu14]{Chu14} V.~Chulaevsky, \emph{Uniform $N$-particle Anderson localization and unimodal eigenstates in deterministic disordered media without induction on the number of particles}, arXiv:1402.6869v1, 27~February 2014.
+
+\bibitem[Chu24]{Chu24} V.~Chulaevsky, \emph{Uniform decay of unimodal states and non-local Minami estimates for a class of Fermionic Anderson models with deterministic potentials}, J. Spectr. Theory \textbf{14} (2024), no.~3, 891--931.
+
+\bibitem[GJ26]{GJ26} L.~Ge and S.~Jitomirskaya, \emph{Supercritical Anderson localization for Diophantine frequencies}, preprint, arXiv:2612.25132v1, 15~December 2026. Not refereed. We have read only the abstract and the introduction.
+
+\bibitem[GYZ23]{GYZ23} L.~Ge, J.~You and Q.~Zhou, \emph{Exponential dynamical localization: criterion and applications}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{56} (2023), no.~1, 91--126; arXiv:1901.04258v2, 14~June 2019.
+
+\bibitem[Jit99]{Jit99} S.~Jitomirskaya, \emph{Metal-insulator transition for the almost Mathieu operator}, Ann. of Math. (2) \textbf{150} (1999), no.~3, 1159--1175; arXiv:math/9911265v1, 1~November 1999.
+
+\bibitem[JS94]{JS94} S.~Jitomirskaya and B.~Simon, \emph{Operators with singular continuous spectrum: III. Almost periodic Schr\"odinger operators}, Comm. Math. Phys. \textbf{165} (1994), no.~1, 201--205.
+
+\bibitem[LYZZ24]{LYZZ24} M.~Leguil, J.~You, Z.~Zhao and Q.~Zhou, \emph{Asymptotics of spectral gaps of quasi-periodic Schr\"odinger operators}, Camb. J. Math. \textbf{12} (2024), no.~4, 753--830; arXiv:1712.04700v1, 13~December 2017.
+
+\bibitem[Liu22]{Liu22} W.~Liu, \emph{Quantitative inductive estimates for Green's functions of non-self-adjoint matrices}, Anal. PDE \textbf{15} (2022), no.~8, 2061--2108; arXiv:2007.00578v1, 1~July 2020.
+
+\bibitem[Mas15]{Mas15} V.~Mastropietro, \emph{Localization of interacting fermions in the Aubry--Andr\'e model}, Phys. Rev. Lett. \textbf{115} (2015), 180401; arXiv:1509.03246v1, 10~September 2015.
+
+\bibitem[Mas17]{Mas17} V.~Mastropietro, \emph{Localization in interacting fermionic chains with quasi-random disorder}, Comm. Math. Phys. \textbf{351} (2017), no.~1, 283--309; arXiv:1604.08264v1, 27~April 2016.
+
+\bibitem[Mas22]{Mas22} V.~Mastropietro, \emph{Vanishing of Drude weight in interacting fermions on $\Z^d$ with quasi-periodic disorder}, J. Stat. Phys. \textbf{186} (2022), no.~3, Paper No.~36; arXiv:2102.07822v1, 15~February 2021.
+
+\bibitem[P412]{P412} \emph{Interaction-induced delocalization for two quasi-periodic particles in almost opposite potentials}, curated by P.~Ivanisvili, 22~December 2026; file \nolinkurl{papers/p412-two-interacting-quasiperiodic-particles.pdf} in the repository \url{https://github.com/paatai/bourgain-problems}. Not refereed; AI-generated.
+
+\bibitem[Shi26]{Shi26} Y.~Shi, \emph{Nonperturbative localization for the multifrequency quasiperiodic Schr\"odinger operators}, preprint, \href{https://hexagonmath.org/abs/2612.05306v3}{hexagon:2612.05306v3}, 21~December 2026. Not refereed; partly AI-generated. We have read only the abstract.
+
+\bibitem[SWW26]{SWW26} Y.~Shi, L.~Wen and P.~Wang, \emph{Nonperturbative localization for quasiperiodic Schr\"odinger operators on $\R$}, \href{https://hexagonmath.org/abs/2612.07105v2}{hexagon:2612.07105v2}, 24~December 2026. Not refereed; partly AI-generated. We have read only the abstract.
+
+\end{thebibliography}
+
+\end{document}

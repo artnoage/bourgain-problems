@@ -1,0 +1,15 @@
+=== labels.py
+lam 1.3 # 84 max |N(E)-(1-2||x+a om||)| best a: 0.00021283837278857076 median 4.029440313211424e-05  |a-centre| max 0.0
+lam 1.5 # 84 max |N(E)-(1-2||x+a om||)| best a: 0.00021283837278857076 median 3.453139381499187e-05  |a-centre| max 0.0
+lam 2.5 # 84 max |N(E)-(1-2||x+a om||)| best a: 0.00021283837278857076 median 3.0648734718280446e-05  |a-centre| max 0.0
+
+real	0m8.327s
+=== curve.py
+1.5 1.5 0.0 [(0.1, np.float64(0.9998), np.float64(-1.0)), (0.05, np.float64(0.9997), np.float64(-1.0)), (0.02, np.float64(0.9995), np.float64(-1.0)), (0.01, np.float64(0.9995), np.float64(-1.0)), (0.005, np.float64(0.9994), np.float64(-1.0)), (0.0025, np.float64(0.9994), np.float64(-1.0))]
+1.5 1.5 0.05 [(0.1, np.float64(0.9998), np.float64(-1.0)), (0.05, np.float64(0.9994), np.float64(-1.0)), (0.02, np.float64(0.7836), np.float64(-1.0)), (0.01, np.float64(0.6362), np.float64(-0.995)), (0.005, np.float64(0.4318), np.float64(-1.0)), (0.0025, np.float64(0.2718), np.float64(-1.0))]
+1.5 1.5 0.3 [(0.1, np.float64(0.7438), np.float64(-1.0)), (0.05, np.float64(0.5571), np.float64(-0.975)), (0.02, np.float64(0.3228), np.float64(-0.96)), (0.01, np.float64(0.2003), np.float64(-0.93)), (0.005, np.float64(0.1471), np.float64(-0.93)), (0.0025, np.float64(0.1049), np.float64(-0.93))]
+1.5 1.5 1.7 [(0.1, 0.0, nan), (0.05, 0.0, nan), (0.02, 0.0, nan), (0.01, 0.0, nan), (0.005, 0.0, nan), (0.0025, 0.0, nan)]
+1.5 1.2 0.0 [(0.1, np.float64(0.3515), np.float64(-1.0)), (0.05, np.float64(0.1926), np.float64(-1.0)), (0.02, np.float64(0.0732), np.float64(-1.0)), (0.01, np.float64(0.04), np.float64(-1.0)), (0.005, np.float64(0.0293), np.float64(-1.0)), (0.0025, np.float64(0.0224), np.float64(-0.993))]
+1.5 1.2 0.4 [(0.1, np.float64(0.5254), np.float64(-1.0)), (0.05, np.float64(0.2898), np.float64(-1.0)), (0.02, np.float64(0.1238), np.float64(-1.0)), (0.01, np.float64(0.062), np.float64(-0.995)), (0.005, np.float64(0.0382), np.float64(-0.935)), (0.0025, np.float64(0.0298), np.float64(-0.576))]
+
+real	0m8.671s

@@ -1,0 +1,54 @@
+=== sym.py
+F-(v2+mu v+c')= 0
+Re F-(..)= 0
+Pi check: 0
+jump: 0
+g'' check: 0
+m(z-E) in u=1/z: u*(E*u + u**2*(E**2 + 2*lam**2 + 2) + 1)
+c3 0.0961421089870494 sigma 0.00320473696623498 sigma0 0.013194444444444444 0.8+48/960+c3-1 -0.0538578910129505
+log(60/13) 1.52939520476056 2*log(512/7) 8.58482895196839 log2 121 6.91886323727459
+13/log.. 12.9743183892618 int 1.4142135623731
+N>= 71.6359072860491
+2r at L=7: 0.464736160485082 1-.75/1.01 0.25742574257425743
+gamma/loglam: 0.936513648458706 eps/(10h1) 0.00670443754173064
+4/b 4.2105263157894735
+
+real	0m0.793s
+=== misc.py
+J: 0.0616566777180856 0.061656677718085674
+J: 0.1681542550563042 0.1681542550563072
+J: 0.07436435295048248 0.07436435295048394
+H psi = u psi, max error 3.58046925441613e-14
+patterns 1 6 6 9
+patterns 2 10 10 25
+patterns 3 14 14 49
+patterns 5 22 22 121
+disc: numerator degree 24 denominator 50983170062500000000*z**12  bound |j|<=N' d(d-1)= 12
+Lemma 3.4: omega 0.61803 max ratio 2.0820789541594835
+Lemma 3.4: omega 0.41421 max ratio 2.0027733421964253
+Lemma 3.4: omega 0.14159 max ratio 8.209440382761047
+
+real	0m0.575s
+=== para.py
+parallelograms 55432 violations 0
+
+real	0m14.874s
+=== strips.py
+strips with >=3 points: 3 max points 3 violations of 'at most two points per difference vector': 0
+
+real	0m2.069s
+=== chain.py
+strips 400 chains with >=3 points 399 largest 60 mean 18.07769423558897
+violations: slopes 0  equal differences 0
+
+real	0m56.930s
+=== barrier.py
+min G on D_1 x X_0: 1.8630490831629154  bound log((1-9/1024)*64/13) = 1.5851058117745698
+max of G-log(1/|z-t|): 0.059831026920085593  bound log(17/16) = 0.06062462181643484
+log(256/7)*2 = 7.198534590848499
+R=1  max g on dD_1 = 2.8310 (log17=2.8332)  formula error 3.6e-16  min g/R over D(iY,1/8) = 0.0846  |g| on the boundary 4.4e-16
+R=0.3  max g on dD_1 = 2.8330 (log17=2.8332)  formula error 4.3e-16  min g/R over D(iY,1/8) = 0.0845  |g| on the boundary 5.6e-16
+R=0.05  max g on dD_1 = 2.8332 (log17=2.8332)  formula error 5.1e-16  min g/R over D(iY,1/8) = 0.0844  |g| on the boundary 4.4e-16
+R=0.001  max g on dD_1 = 2.8332 (log17=2.8332)  formula error 3.9e-16  min g/R over D(iY,1/8) = 0.0844  |g| on the boundary 4.4e-16
+
+real	0m0.272s

@@ -62,23 +62,23 @@ Quasiperiodic analogue of the multi-particle "decoupling" localization result
 The catalog's one-line summary of the same question is: Quasiperiodic analogue of the multi-particle "decoupling" localization result.
 
 \section{Previous results}
-Literature verdict recorded on 5~December 2026: \textbf{OPEN}; evidence updated on 22~December 2026.
+Literature verdict recorded on 5~December 2026: \textbf{OPEN}; evidence updated on 22 and 30~December 2026.
 
 Pointer in the status table: source.
 
 \paragraph{Evidence}
 \begin{itemize}
 \item Source (Bourgain-Kachkovskiy, two interacting quasiperiodic particles): "a similar question in the quasiperiodic case remains largely open".
-\item No later paper proves localization for small interaction U throughout the single-particle localization regime for analytic quasiperiodic potentials (for the almost Mathieu potential see ``Our progress'').
-\item Added on 22~December 2026: a theorem for specially built potentials (refereed). V.~Chulaevsky, "Uniform decay of unimodal states and non-local Minami estimates for a class of Fermionic Anderson models with deterministic potentials", J. Spectr. Theory 14 (2024), 891--931, doi:10.4171/jst/491, Theorem~2.1. The model is $-\varepsilon\Delta+U+V$ for two fermions on Z with a finite-range interaction $U$ that need not be small. The potential is $v(T^x\omega;\vartheta)$ over a Diophantine rotation $T$, where $v$ is a series of step functions on dyadic intervals with infinitely many free parameters $\vartheta$. For $\varepsilon<\varepsilon_*$ and all $\vartheta$ outside a set of measure $O(\varepsilon^{1/4})$ the spectrum is simple and pure point, with uniformly localized eigenfunctions, for every phase $\omega$. This is the regime of strong disorder. The function $v$ is not continuous, so the analytic potentials of the source are not covered, and neither is the whole single-particle localization regime.
+\item No later paper proves localization for small interaction U throughout the single-particle localization regime for analytic quasiperiodic potentials (for the almost Mathieu potential and a class of analytic potentials see ``Our progress''). Searched again on 30~December 2026.
+\item Added on 22~December 2026: a theorem for specially built potentials (refereed). V.~Chulaevsky, "Uniform decay of unimodal states and non-local Minami estimates for a class of Fermionic Anderson models with deterministic potentials", J. Spectr. Theory 14 (2024), 891--931, doi:10.4171/jst/491, Theorem~2.1. The model is $-\varepsilon\Delta+U+V$ for two fermions on Z with a finite-range interaction $U$ that need not be small. The potential is $v(T^x\omega;\vartheta)$ over a dynamical system $T$ on the circle, for example a Diophantine rotation, where $v$ is a series of step functions on dyadic intervals with infinitely many free parameters $\vartheta$. For $\varepsilon<\varepsilon_*$ and all $\vartheta$ outside a set of measure $O(\varepsilon^{1/4})$ the spectrum is simple and pure point, with uniformly localized eigenfunctions, for every phase $\omega$. This is the regime of strong disorder. The function $v$ is not continuous, so the analytic potentials of the source are not covered, and neither is the whole single-particle localization regime.
 \end{itemize}
 \paragraph{Most recent source confirming openness}
 none newer than the source found.
 
 \section{Our progress}
-\textbf{Label: partial progress. Theorem 1 (localization): 29~December 2026, passed a hostile audit, for which the proof was divided between two auditors. Theorem 2 (special phases): verified (passed hostile audit and blind reconstruction).}
+\textbf{Label: partial progress. Theorem 1 (localization, almost Mathieu potential): 29~December 2026, passed a hostile audit, for which the proof was divided between two auditors; the paper with the complete proof was audited again. Theorem 2 (special phases): verified (passed hostile audit and blind reconstruction). Theorem 3 (localization, analytic potentials): 30~December 2026, passed a hostile audit, divided between two auditors.}
 
-For the almost Mathieu potential the answer is yes in the whole regime in which one particle is localized. For general analytic potentials the question stays open.
+For the almost Mathieu potential the answer is yes in the whole regime in which one particle is localized (Theorem~1). For other analytic potentials with positive Lyapunov exponents it is yes, up to finitely many energies, if the acceleration of Avila is \(1\) on the spectrum (Theorem~3). For larger acceleration the question stays open.
 
 \emph{Setting.} For \(\lambda>0\) let \(h_\lambda(\theta)\) be the almost Mathieu operator on \(\ell^2(\Z)\),
 \[(h_\lambda(\theta)\varphi)(n)=\varphi(n+1)+\varphi(n-1)+2\lambda\cos2\pi(\theta+n\omega)\,\varphi(n).\]
@@ -101,9 +101,19 @@ In (a) a statement on every pair of phases has to exclude energies near \(0\): i
 
 So at these phases, which have measure zero, a small interaction does destroy localization if localization is understood dynamically. Theorem 1 is about localization in the spectral sense, and it excludes the energies near \(u\). For the idea of the proof and the sources see the sheet of problem P412. Such examples exist for opposite random potentials as well; the theorem to which the question refers is about particles in the same potential.
 
-\emph{What stays open.} General analytic potentials; energies near \(0\) for equal couplings and almost every pair of phases; dynamical localization; every Diophantine frequency; more than two particles.
+\emph{Theorem 3 (analytic potentials).} Let \(v_1,v_2\) be real analytic and \(1\)-periodic, and let
+\[(H\psi)(n)=(\Delta\psi)(n)+\bigl(v_1(\theta_1+n_1\omega)+v_2(\theta_2+n_2\omega)+U(n)\bigr)\psi(n)\qquad\text{on }\ell^2(\Z^2),\]
+with \(U\) as in Theorem~1. Let \(\mathfrak A\) be the set of all irrational \(\omega\) such that, for both one-particle operators and at every energy of their spectrum, the Lyapunov exponent is positive and its acceleration is \(1\). This is the smallest possible value; for \(v=2\lambda\cos2\pi x\) with \(\lambda>1\) every irrational \(\omega\) has this property. For almost every \(\omega\in\mathfrak A\) there are a finite set \(\mathbb E(\omega)\) of energies, which is determined by the Lyapunov exponents of the two one-particle operators, and numbers \(\varepsilon_0(\omega,\delta)>0\) with the following property. For every pair of phases, every such \(U\), every \(\delta>0\) and almost every \(\omega\in\mathfrak A\) with \(\sup|U|\le\varepsilon_0(\omega,\delta)\), the spectrum of \(H\) in \(\{E:\operatorname{dist}(E,\mathbb E(\omega))>\delta\}\) is pure point, and all eigenfunctions with these energies decay exponentially.
 
-{\sloppy The proof of Theorem 1 was generated using Grok Bot using Grok Build. It is not refereed, and no human has checked it. The proof and the reports of the two auditors are in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p411} of this collection.\par}
+\emph{Two classes of examples.} (i) \(v_i=2\lambda_i\cos2\pi x+f_i\) with \(\lambda_i>1\), where \(f_i\) is analytic and small on a strip whose width depends only on \(\lambda_1,\lambda_2\). (ii) \(v_i\) is a large multiple of a potential \(v_0^{(i)}\) such that \(v_0^{(i)}-E\) has at most two zeros in a period, counted with multiplicity, for every real \(E\). In both classes \(\mathfrak A\) consists of all irrational numbers, and for almost every \(\omega\) there is no exceptional energy, unless
+\[v_2(x)=c_0-v_1(\pm x+c)\qquad\text{with constants }c_0,c\text{ and one choice of the sign.}\]
+In this last case \(\mathbb E(\omega)=\{c_0\}\), and every theorem on all phases has to exclude the energy \(c_0\), because for special phases there is a bounded solution without decay on a diagonal. The almost Mathieu potential with equal couplings is of this kind, with \(c_0=0\). For \(v_1=v_2=2\lambda(\cos2\pi x+\varepsilon\cos4\pi x)\) with \(\lambda>1\) and small \(\varepsilon\ne0\) all energies are localized.
+
+\emph{Method of Theorem 3.} The two-particle part shows that a large deviation estimate for the particles without interaction implies localization with a small interaction. The rest concerns one particle. At acceleration \(1\) a block of transfer matrices is small near at most two phases. Their real parts are explicit functions of the energy, up to very small errors, and are given by the integrated density of states and a conjugate function of the Lyapunov exponent. Then one shows as in Theorem~1 that the curve of the pairs of energies with sum \(E\) is not close to a straight segment in these coordinates, unless \(E\) is close to \(\mathbb E(\omega)\).
+
+\emph{What stays open.} Analytic potentials with acceleration at least \(2\) on a part of the spectrum; energies near the exceptional ones, for almost every pair of phases; dynamical localization; every Diophantine frequency; more than two particles.
+
+{\sloppy Complete proof of Theorem~1: \texttt{papers/}\allowbreak\texttt{p411-two-weakly-}\allowbreak\texttt{interacting-}\allowbreak\texttt{quasiperiodic-}\allowbreak\texttt{particles.pdf}. Theorem~3: \texttt{NOTE-}\allowbreak\texttt{GENERAL-}\allowbreak\texttt{POTENTIALS.md} in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/p411} of this collection, which also has the reports of the auditors. The proofs were generated using Grok Bot using Grok Build. They are not refereed, and no human has checked them.\par}
 
 \bigskip\noindent\footnotesize Prepared with Grok Bot and Cursor agents.
 \end{document}
