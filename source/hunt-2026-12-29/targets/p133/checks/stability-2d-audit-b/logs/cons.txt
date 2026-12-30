@@ -1,0 +1,10 @@
+runs/C1.npz tau1 40 L 12 ||g_1||^2 = 1.000000000000  ||grad g_1||^2 = 2.050000000000  ||W g_1||^2 = 1.3137262461  H(Q) = -9.40e-11
+  eps 0.300  mass excess / ||g||^2: full datum 0.9999999995   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84840
+  eps 0.150  mass excess / ||g||^2: full datum 0.9999999995   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84797
+  eps 0.075  mass excess / ||g||^2: full datum 0.9999999995   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84754
+  (Q, Re Psi_2): computed -0.15406447, predicted (||g||^2 - ||W g||^2)/2 = -0.15686312
+runs/C2.npz tau1 70 L 20 ||g_1||^2 = 1.000000000000  ||grad g_1||^2 = 2.050000000000  ||W g_1||^2 = 1.3137263897  H(Q) = -8.28e-10
+  eps 0.300  mass excess / ||g||^2: full datum 0.9999999955   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84840
+  eps 0.150  mass excess / ||g||^2: full datum 0.9999999954   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84797
+  eps 0.075  mass excess / ||g||^2: full datum 0.9999999953   linear datum Q+f 1.313726   |  energy / (1/2 ||grad g||^2): full datum 1.00000000   linear datum 0.84754
+  (Q, Re Psi_2): computed -0.15406454, predicted (||g||^2 - ||W g||^2)/2 = -0.15686319

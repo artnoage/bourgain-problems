@@ -1,0 +1,11 @@
+1. tables: violations 0  largest |error|/bound 0.48645
+   A' int_0^24 r^m g chi by quadrature: -0.42662293478
+   B' int_0^24 r^m g chi by quadrature: -176.517289457
+   C' int_0^24 r^m g chi by quadrature: -2.42394232729
+2. supersolutions: violations 0 of 3120  max of (y''+(m/r)y'-Vt y)/y = -3.4694e-18  largest jump in C^1 matching 9.82e-91
+3. defects: violations 0  largest |defect|/bound 0.3887
+4. A' max of e^{r-R}(y''+(m/r)y'-Vt y)/y on r>=24: -1.8589e-12 min y ok
+4. B' max of e^{r-R}(y''+(m/r)y'-Vt y)/y on r>=24: -1.8589e-12 min y ok
+4. C' max of e^{r-R}(y''+(m/r)y'-Vt y)/y on r>=24: -1.5574e-12 min y ok
+4. D' max of e^{r-R}(y''+(m/r)y'-Vt y)/y on r>=24: -1.5906e-12 min y ok
+4. E' max of e^{r-R}(y''+(m/r)y'-Vt y)/y on r>=24: -1.1845e-12 min y ok

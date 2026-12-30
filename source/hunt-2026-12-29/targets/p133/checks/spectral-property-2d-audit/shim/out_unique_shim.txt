@@ -1,0 +1,5 @@
+verify_unique.py -- certificate for Section 8 of SPECTRAL-PROPERTY-2D.md (uniqueness of the ground state; ball arithmetic).
+   [ok] (a) w(4) < 0 for all lam in [0,1/20]   (8 intervals, smallest margin [209e-4 +/- 102e-7])
+   [ok] (b) w(4)^2 < lam/3, z(4) > 0, z'(4) > 0 for all lam in [1/20,1/4]   (220 intervals, smallest margin [836e-6 +/- 730e-10])
+   [ok] (c) h(4) < 0 for all lam in [1/4,1/2]   (40 intervals, smallest margin [171e-5 +/- 253e-8])
+PASS: 3 checks, 0 failed

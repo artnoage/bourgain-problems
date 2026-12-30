@@ -1,4 +1,4 @@
-*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). This is version 2 of the text, sha256 676a0c3d9853909ce20df310e79b96672137eb5640179032a0679523056740c5; only this heading was added. An independent AI agent audited Sections 1 to 5, 7 and 8 and the statements about the literature (`AUDIT.md`): every theorem there is correct. The proofs are unrefereed and have not been checked by a human.*
+*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). This is version 2 of the text (sha256 676a0c3d9853909ce20df310e79b96672137eb5640179032a0679523056740c5) with this heading; later on the same day the corrections C40 and C41 (the second half of the question: Sections 0 and 10 and the references) were inserted, and nothing else was changed. An independent AI agent audited Sections 1 to 5, 7 and 8 and the statements about the literature (`AUDIT.md`): every theorem there is correct. The proofs are unrefereed and have not been checked by a human.*
 
 **Not audited:** Section 6 (Theorem 3, computer-assisted; its programs, data and detailed texts are in the folder `cert/`, which was added later), Corollary 4(c), and Appendices A and B (Theorem 9, Corollary 10, Theorem 11). A revised text of the appendices was audited later: `NOTE-TWO-FURTHER-THEOREMS.md`, `AUDIT-TWO-FURTHER-THEOREMS.md`. The result recorded in this collection does not use any of these parts.
 
@@ -21,7 +21,7 @@ Version of 30 December 2026. Status of the proofs: checked by agents of the auth
 
 ## 0. Summary
 
-**Verdict: PARTIAL-CLAIM.** The first half of the question ("is the concentrated mass of the form \(k\|Q\|_2^2\), \(k\in\mathbb Z_+\)?") is answered in the **negative for every dimension \(d\ge 2\)**, with data in the Schwartz class. Dimension one, the refined question (is every concentrated mass a sum of masses of bound states?) and the second half (stability of the Bourgain–Wang solutions) remain open.
+**Verdict: PARTIAL-CLAIM.** The first half of the question ("is the concentrated mass of the form \(k\|Q\|_2^2\), \(k\in\mathbb Z_+\)?") is answered in the **negative for every dimension \(d\ge 2\)**, with data in the Schwartz class. Dimension one (for this first half) and the refined question (is every concentrated mass a sum of masses of bound states?) remain open. The second half (stability of the Bourgain–Wang solutions for data in sets of finite codimension) is not treated in this text. Two separate notes prove statements of this kind for \(d=1\) and \(d=2\), the two dimensions of [BW]; for \(d=2\) the proof is computer-assisted at one point. See Section 10.4.
 
 * **Theorem 1** (every \(d\ge2\), no computer). For all large integers \(m\) there are bound states \(W_m=e^{im\theta}R_m\), \(R_m>0\), with \(\|W_m\|_2^2=c_d\,m+c_d'/m+o(1/m)\) and \(c'_d>0\). They are Schwartz functions if \(2m/d\) is an integer.
 * **Theorem 2** (\(d=2\), no computer, elementary). For every integer \(m\ge1\) there is a vortex state \(W_m=e^{im\theta}R_m(r)\) with \(8\sqrt3\,\pi m<\|W_m\|_2^2\le 8\sqrt3\,\pi m/(1-\frac1{3m^2})\).
@@ -687,7 +687,7 @@ So for \(d=2\) explicit solutions of the form (2.1), and Merle's solutions built
 
 ## 10. The second half of the question: stability of the Bourgain–Wang solutions
 
-This section is a summary of the literature. We prove nothing new here.
+Sections 10.1 to 10.3 are a summary of the literature; we prove nothing new here. Section 10.4 quotes theorems which are proved in two separate notes.
 
 ### 10.1 What is asked
 
@@ -703,7 +703,7 @@ We read the sentence of Bourgain and Wang as (I).
 | Result | \(d\) | Content |
 |---|---|---|
 | Bourgain–Wang [BW], Theorem 1′ (1997) | 1, 2 | (F) for \(\phi\) in \(P_{A_1}=\{\phi\in H^{A_1}:\langle x\rangle^{A_1}\phi\in L^2,\ D^\alpha\phi(0)=0\ \text{for}\ |\alpha|<A_1-[d/2]\}\), with an error \(O(|t|^A)\) in \(X_A\), \(A<A_1\). The dependence on \(\phi\) is Lipschitz from \(X_{A_1}\) to \(X_A\) ((3.47), p. 209). Because of the loss \(A_1>A\) this does not give a manifold in one fixed space of initial data |
-| Krieger–Schlag [KS], Theorem 1.3 (2009) | 1 | The only result of type (I) that we know. Given radiation \(U(0)\), small in the norm \(\sup_{k\le N}\|\langle x\rangle^{100}\partial_x^kU\|_{L^1\cap L^2}\) and orthogonal to six directions, and given five parameters of symmetries, *there exist* six corrections \(\tilde\lambda_i=O(|||U(0)|||^2)\) along the generalised kernel such that the corrected datum blows up like \(\widetilde R\). The count of parameters gives codimension one. All spectral facts used are proved. The corrections come from the Schauder–Tikhonov theorem: neither uniqueness nor continuous dependence is known, and the authors say (remark after the theorem) that Perelman's conjecture, a manifold of codimension one, does not follow. The words "in the measurable category" occur only in the abstract |
+| Krieger–Schlag [KS], Theorem 1.3 (2009) | 1 | The only result of type (I) that we found in the literature. Given radiation \(U(0)\), small in the norm \(\sup_{k\le N}\|\langle x\rangle^{100}\partial_x^kU\|_{L^1\cap L^2}\) and orthogonal to six directions, and given five parameters of symmetries, *there exist* six corrections \(\tilde\lambda_i=O(|||U(0)|||^2)\) along the generalised kernel such that the corrected datum blows up like \(\widetilde R\). The count of parameters gives codimension one. All spectral facts used are proved. The corrections come from the Schauder–Tikhonov theorem: neither uniqueness nor continuous dependence is known, and the authors say (remark after the theorem) that Perelman's conjecture, a manifold of codimension one, does not follow. The words "in the measurable category" occur only in the abstract |
 | Merle–Raphaël–Szeftel [MRS], Theorem 1.2 (2013) | 2 | *Instability.* For small radial profiles \(z^*\), flat at \(0\), there is a continuous curve \(\Gamma:[-1,1]\to\Sigma\) of data through the Bourgain–Wang solution, such that the solutions on one side are global and scatter in both time directions, and those on the other side blow up in the log–log regime. (The log–log side uses results which need the Merle–Raphaël spectral property, see [MMRS], Section 2.) No upper bound for the codimension is proved; codimension one is called a conjecture |
 | Röckner–Su–Zhang [RSZ1], Theorem 1.4 | 1, 2 | (F) at \(K\) points, with fewer conditions, and uniqueness in a class of solutions with a rate of convergence |
 | Martel–Naumkin [MN], Theorem 1 (2022) | 1 | A solution with \(u(t)-S(t)\to r^*\) and \(r^*(x)=|x|+i\kappa x^2\) near \(0\). So the residue need not be flat |
@@ -713,10 +713,22 @@ For comparison: for the critical generalised KdV equation there is a \(C^1\) man
 ### 10.3 What is open, as far as we could find (30 December 2026)
 
 1. \(d=1\): whether the corrections of Krieger and Schlag are unique or can be chosen continuously, i.e. Perelman's conjecture (Conjecture 1.2 in [KS]). The survey [MMRS] (2014) asks in Section 2.7: "Does the set of initial data corresponding to Bourgain-Wang solutions form a codimension 1 manifold?" We found no later answer.
-2. \(d=2\): every statement of type (I).
+2. \(d=2\): every statement of type (I) (but see Section 10.4).
 3. \(d\ge3\): already the construction (F) with \(\phi\neq0\) for the local nonlinearity \(|u|^{4/d}u\). ([BW] has only a remark on \(d=3\); [MRS] write that the analysis for \(d=3\) "remains to be done".) The obstacle named by all authors is the low regularity of the nonlinearity.
 
-So the second half of the question is settled in the sense (F) for \(d=1,2\), partly in the sense (I) for \(d=1\), and it is open otherwise.
+So in the literature the second half of the question is settled in the sense (F) for \(d=1,2\), partly in the sense (I) for \(d=1\), and it is open otherwise.
+
+### 10.4 Two separate notes on the sense (I)
+
+Let \(S\) be the solution (2.1) with \(W=Q\), let \(N\ge8\) be even, and let \(X_k=\{f\in H^k(\mathbb R^d):\langle x\rangle^kf\in L^2\}\) for integers \(k\ge1\).
+
+**\(d=1\)** (proved in [St1], without a computer). *There is a real-analytic submanifold \(\mathcal M\) of \(X_N\) of real codimension exactly \(2N+6\) which contains \(S(-1)\), such that every solution \(u\) with \(u(-1)\in\mathcal M\) exists on \([-1,0)\) and blows up at \(t=0\) like \(S\): \(\|u(t)-S(t)\|_{X_{N/2}}\le C\|u(-1)-S(-1)\|_{X_N}\), \(u(t)-S(t)\to z^*\) in \(X_{N/2}\), and \(|u(t)|^2dx\rightharpoonup\|Q\|^2\delta_0+|z^*|^2dx\). The map \(u(-1)\mapsto z^*\) is one-to-one from \(\mathcal M\) onto a neighbourhood of \(0\) in \(\{z\in X_N:z^{(j)}(0)=0\ \text{for}\ j<N\}\).*
+
+**\(d=2\)** (proved in [St2], computer-assisted at one point). *The same holds for the cubic equation in the plane, without any assumption of symmetry, with the codimension \(N(N-1)+8\), with \(X_{N/2-1}\) in place of \(X_{N/2}\), and with the space \(\{z\in X_N:\partial^\alpha z(0)=0\ \text{for}\ |\alpha|\le N-2\}\).* The proof uses the Spectral Property for \(d=2\), a refereed computer-assisted result ([FMR], Theorem 2); the numerical errors are not bounded rigorously in [FMR]. A complete proof of it in which all computations have rigorous error bounds is given in the separate document [St3]. Everything else is proved in [St2].
+
+So for \(d=1,2\) the second half of the question has a positive answer in the sense (I), with a manifold in one fixed space of initial data. In these theorems the blow-up time, the blow-up point, the scaling, the velocity and the phase are those of \(S\), and the regular part \(z^*\) vanishes to high order at the blow-up point. It is not claimed that the codimension is optimal. The theorem of Krieger and Schlag for \(d=1\) (Section 10.2) does not need this flatness and, apart from the symmetries, it loses only one condition; in this respect it is stronger. Open remain codimension one (Perelman's conjecture), a manifold of data whose regular parts need not be flat at the blow-up point, and every \(d\ge3\).
+
+[St1], [St2] and [St3] were written by AI agents and audited by other AI agents, who found no mathematical error. They are not refereed, and no human has checked them.
 
 ---
 
@@ -1012,6 +1024,7 @@ The difference \(r=u-u_W-z\) is \(r(t,x)=\tau e^{i\tau}w(\tau,\tau x)e^{-i\tau|x
 * [CSZ] D. Cao, Y. Su, D. Zhang, *Construction of multi-bubble blow-up solutions to the L²-critical half-wave equation*, arXiv:2207.13437v2 (19 Sept 2023); J. London Math. Soc. 110 (2024), no. 3. Introduction read (arXiv version).
 * [FG] G. Fibich, N. Gavish, *Critical power of collapsing vortices*, arXiv:0803.2933v1 (20 Mar 2008); Phys. Rev. A 77 (2008), 045803. Read.
 * [FG2] G. Fibich, N. Gavish, *Theory of singular vortex solutions of the nonlinear Schrödinger equation*, Physica D 237 (2008), 2696–2730. Author's copy; the quoted statements read.
+* [FMR] G. Fibich, F. Merle, P. Raphaël, *Proof of a spectral property related to the singularity formation for the \(L^2\) critical nonlinear Schrödinger equation*, Physica D 220 (2006), 1–13. Read.
 * [IW] J. Iaia, H. Warchall, *Nonradial solutions of a semilinear elliptic equation in two dimensions*, arXiv:patt-sol/9309001v1 (13 Sep 1993); J. Differential Equations 119 (1995), 533–558. Read (arXiv version).
 * [KK] K. Kim, S. Kwon, *Construction of blow-up manifolds to the equivariant self-dual Chern–Simons–Schrödinger equation*, arXiv:2009.02943v2 (30 Jul 2023); Ann. PDE 9 (2023), art. 6. Statements read in the arXiv version.
 * [KS] J. Krieger, W. Schlag, *Non-generic blow-up solutions for the critical focusing NLS in 1-D*, J. Eur. Math. Soc. 11 (2009), 1–125; arXiv:math/0508576v1 (29 Aug 2005). Introduction, Section 2 and the definitions read.
@@ -1028,6 +1041,9 @@ The difference \(r=u-u_W-z\) is \(r(t,x)=\tau e^{i\tau}w(\tau,\tau x)e^{-i\tau|x
 * [PW] R. L. Pego, H. A. Warchall, *Spectrally stable encapsulated vortices for nonlinear Schrödinger equations*, arXiv:nlin/0108009v2 (19 Jan 2002); J. Nonlinear Sci. 12 (2002), 347–394. Appendix A read.
 * [Ra] P. Raphaël, *On the blow up phenomenon for the L² critical nonlinear Schrödinger equation*, lecture notes, 50 pp., PDF of 23 June 2004. Quoted pages read.
 * [RSZ] M. Röckner, Y. Su, D. Zhang, *Multi-bubble Bourgain–Wang solutions to nonlinear Schrödinger equations*, Trans. Amer. Math. Soc. 377 (2024), 517–588. Read: introduction (author's offprint). [RSZ1]: arXiv version, arXiv:2110.04107v1 (8 Oct 2021).
+* [St1] *Stability of the pseudo-conformal blow-up solution on a finite-codimensional manifold of initial data (quintic NLS on the line)*, separate note, corrected version of 30 December 2026 (`NOTE-STABILITY-DIMENSION-1.md`).
+* [St2] *Stability of the pseudo-conformal blow-up solution on a finite-codimensional manifold of initial data: the cubic NLS in the plane*, separate note, corrected version of 30 December 2026 (`NOTE-STABILITY-DIMENSION-2.md`).
+* [St3] *The spectral property of Fibich–Merle–Raphaël in dimension 2*, computer-assisted proof with three programs, separate document, corrected version of 30 December 2026 (folder `spectral-property-2d`).
 * [SZ] G. Simpson, I. Zwiers, *Vortex collapse for the L²-critical nonlinear Schrödinger equation*, arXiv:1010.5864v1 (28 Oct 2010); J. Math. Phys. 52 (2011), 083503. Introduction read (arXiv version).
 * [Zh] L. Zhang, *Mass decomposition at finite-time blow-up for the focusing mass-critical nonlinear Schrödinger equation*, arXiv:2612.14629v2 (11 Dec 2026). Introduction read; the proof was not checked.
 

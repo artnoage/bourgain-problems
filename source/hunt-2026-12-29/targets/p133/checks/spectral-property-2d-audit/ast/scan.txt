@@ -1,0 +1,30 @@
+verify_sp2.py float constants: [] | names: [] | imports: ['import sys', 'import time', 'from flint import arb, fmpq, ctx'] | asserts: [] | except: [] | time: [(339, 'time.time'), (352, 'time.process_time'), (352, 'time.time')]
+verify_sp2_second.py float constants: [] | names: [] | imports: ['import sys', 'import time', 'from fractions import Fraction as Fr'] | asserts: [] | except: [] | time: [(335, 'time.time'), (344, 'time.process_time'), (344, 'time.time')]
+verify_unique.py float constants: [] | names: [] | imports: ['import sys', 'import time', 'from flint import arb, fmpq, ctx', 'from verify_sp2 import CHECKS, FAILED, Step, check, conv, disc_bounds_Q'] | asserts: [] | except: [(63, '(ArithmeticError, ValueError)')] | time: [(81, 'time.time'), (107, 'time.process_time'), (107, 'time.time')]
+verify_sp2_second.py -- second program for SPECTRAL-PROPERTY-2D.md (pure Python integers and fractions).
+M0 = 220620086465074607478363406457894019661027452060219;  R = 24;  delta = 261/5120 = 1/20 + 1/1024;  unit 2^-320
+(Q') u_beta solves u''+u'/r-u+u^3 = 0, u(0) = beta, u'(0) = 0;  H = u'^2/2-u^2/2+u^4/4
+   [ok] beta_- = M0/10^50:      u > 0 on [0,459/8] and H < 0 at r = 459/8
+   [ok] beta_+ = (M0+1)/10^50:  u < 0 at r = 475/8
+   [ok] Q > 0 on [0,24], Q(24) <= 2.697202e-11, Q'(24) < 0, 24 Q(24)^2 <= 1/2   (all beta in [M0,M0+1]/10^50)
+   [ok] (A') y_1 > 0 on [0,5/4], y_1''+(1/r)y_1' <= Vt y_1;   y_1(5/4) = 1.542863e-2, min >= 1.205334e-2
+   [ok] (A') y_2 > 0 on [5/4,24] and on [24,oo), supersolution;   y(24) = 9.627237e-1, y'(24) = 4.833830e-3 >= theta y(24), theta = 4.055608e-12
+   [ok] (A') (phi,f) in [-4.26622936e-1, -4.26622932e-1],  (phi,f+e) <= -4.26622932e-1 < 0   [chi(0) = -1.68922036e+0]
+   [ok] (A') int e^2 e^r r dr <= 7.752100e-10 <= kap/1024 = 4.166239e-4
+   [ok] (B') y_1 > 0 on [0,17/8], y_1''+(1/r)y_1' <= Vt y_1;   y_1(17/8) = 5.888358e-2, min >= 5.516307e-2
+   [ok] (B') y_2 > 0 on [17/8,24] and on [24,oo), supersolution;   y(24) = 4.871873e+0, y'(24) = 8.243565e-2 >= theta y(24), theta = 4.055608e-12
+   [ok] (B') (phi,f) in [-1.76517340e+2, -1.76517238e+2],  (phi,f+e) <= -1.76517238e+2 < 0   [chi(0) = 3.28391018e+1]
+   [ok] (B') int e^2 e^r r dr <= 1.573775e-2 <= kap/1024 = 1.723801e-1
+   [ok] (C') y_1 > 0 on [0,2], y_1''+(3/r)y_1' <= Vt y_1;   y_1(2) = 2.314544e-2, min >= 2.135815e-2
+   [ok] (C') y_2 > 0 on [2,24] and on [24,oo), supersolution;   y(24) = 8.435107e-1, inf over r >= 24 is >= 8.435107e-1
+   [ok] (C') (phi,f) in [-2.42394232e+0, -2.42394232e+0],  (phi,f+e) <= -2.42394232e+0 < 0   [chi(0) = -2.55303522e+0]
+   [ok] (C') int e^2 e^r r dr <= 4.263923e-7 <= kap/1024 = 2.367131e-3
+   [ok] (D') y > 0 on [0,24] and on [24,oo), supersolution;   y(24) = 2.535040e-1, inf over r >= 24 is >= 2.510542e-1
+   [ok] (E') y > 0 on [0,24] and on [24,oo), supersolution;   y(24) = 1.382792e-1, inf over r >= 24 is >= 1.382645e-1
+python 3.12.3, CPU 17.2 s, wall 20.1 s
+PASS: 17 checks, 0 failed
+exit 0 divisions 31
+
+real	0m20.525s
+user	0m17.157s
+sys	0m0.047s

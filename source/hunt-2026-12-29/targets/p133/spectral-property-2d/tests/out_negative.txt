@@ -1,0 +1,19 @@
+as expected:  1: unchanged (delta = 1/20)                  -> PASS
+as expected:  1: M0+1                                      -> does not pass;  beta_- = M0/10^50:      u > 0 on [0,7947/128] and H(7947/128) < 0:  H = [-1.2675e-54 +/- 1.14e-59]
+as expected:  1: M0-1                                      -> does not pass;  beta_+ = (M0+1)/10^50:  u(None) < 0:  u = [6.3062e-22 +/- 3.06e-27]
+as expected:  1: delta = 1/10                              -> does not pass;  (A) (phi,f) = [0.6725799 +/- 4.23e-8] < 0      [phi = r^0(X + cW), c = [-5.4527155 +/- 2.99e-8]]
+as expected:  1: delta = 3/20                              -> does not pass;  (A) no zero in [24,oo): W(24) = [-0.630247145522 +/- 2.16e-13], 24 W'(24) = [0.107906279340 +/- 9.53e-14], |ch
+as expected:  1: f = Q_1 instead of Q_1+(7/20)Q_2 in (B)   -> does not pass;  (B) (phi,f) = [1.331401 +/- 5.45e-7] < 0      [phi = r^0(X + cW), c = [2.6473708 +/- 2.69e-8]]
+as expected:  1: V_1 instead of V_2 in (D)                 -> does not pass;  (D) W has exactly 0 zero(s) in (0,24], r0 in (33/16, 67/32)
+as expected:  2: unchanged                                 -> PASS
+as expected:  2: M0+1                                      -> does not pass;  beta_- = M0/10^50:      u > 0 on [0,72] and H < 0 at r = 72
+as expected:  2: M0-1                                      -> does not pass;  beta_+ = (M0+1)/10^50:  u < 0 at r = 72
+as expected:  2: r0 = 21/16 in (A')                        -> does not pass;  (A') y_1 > 0 on [0,21/16], y_1''+(1/r)y_1' <= Vt y_1;   y_1(21/16) = -6.166559e-2, min >= -6.562276e-2
+as expected:  2: r0 = 1 in (A')                            -> does not pass;  (A') y_2 > 0 on [1,24] and on [24,oo), supersolution;   y(24) = -1.739394e-1, y'(24) = -1.266804e-2 >= theta y
+as expected:  2: r0 = 9/4 in (B')                          -> does not pass;  (B') y_1 > 0 on [0,9/4], y_1''+(1/r)y_1' <= Vt y_1;   y_1(9/4) = -3.379842e-3, min >= -6.957220e-3
+as expected:  2: V_1 instead of V_2 in (D')                -> does not pass;  (D') y > 0 on [0,24] and on [24,oo), supersolution;   y(24) = -2.308026e-1, inf over r >= 24 is >= -2.322063e-
+as expected:  unique: (a) for lam in [1/20,1/10]           -> does not pass;  (a) w(4) < 0 for all lam in [1/20,1/10]   (12 intervals, smallest margin [7.01e-7 +/- 4.62e-11])
+as expected:  unique: (b) for lam in [0,1/50]              -> does not pass;  (b) w(4)^2 < lam/3, z(4) > 0, z'(4) > 0 for all lam in [0,1/50]   (0 intervals, smallest margin None)
+as expected:  unique: (b) for lam in [3/10,2/5]            -> does not pass;  (b) w(4)^2 < lam/3, z(4) > 0, z'(4) > 0 for all lam in [3/10,2/5]   (21 intervals, smallest margin [1.44e-8 +/
+as expected:  unique: (c) for lam in [1/5,1/4]             -> does not pass;  (c) h(4) < 0 for all lam in [1/5,1/4]   (0 intervals, smallest margin None)
+18 controls, 0 unexpected

@@ -1,0 +1,96 @@
+### prec=300 h=vr/8 (first vr/2) N=56,170 R=24; ground state prec=400 N=100 h=vr/8: status 0, 11.5s
+       [ok] (Q) Q > 0 on [0,24], Q(24) = [2.6972026e-11 +/- 4.97e-19], Q'(24) = [-2.7528320e-11 +/- 3.35e-19] < 0, 24 Q(24)^2 <= 1/2   (539 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,24], r0 in (5/4, 81/64)
+       [ok] (A) lim r W' = [-0.211928362 +/- 2.50e-10] is not 0
+       [ok] (A) (phi,f) = [-0.43330058 +/- 8.54e-9] < 0      [phi = r^0(X + cW), c = [-1.66966865 +/- 5.18e-9]]
+       [ok] (B) W has exactly 1 zero(s) in (0,24], r0 in (71/32, 9/4)
+       [ok] (B) lim r W' = [-1.031410282 +/- 2.88e-10] is not 0
+       [ok] (B) (phi,f) = [-0.44353 +/- 6.49e-6] < 0      [phi = r^0(X + cW), c = [1.642527 +/- 5.65e-7]]
+       [ok] (C) W has exactly 1 zero(s) in (0,24], r0 in (33/16, 67/32)
+       [ok] (C) W(oo) = [-0.23206991416 +/- 5.97e-12] is not 0
+       [ok] (C) (phi,f) = [-2.43574 +/- 2.03e-6] < 0      [phi = r^1(X + cW), c = [-2.55647924 +/- 5.68e-9]]
+       [ok] (D) W has exactly 0 zero(s) in (0,24]
+       [ok] (D) W(oo) = [0.25189986967 +/- 7.07e-12] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,24]
+       [ok] (E) W(oo) = [0.13876320233 +/- 2.29e-12] > 0
+    PASS: 21 checks, 0 failed
+### prec=500 h=vr/16 (first vr/4) N=60,120 R=24; ground state prec=700 N=120 h=vr/16: status 0, 37.1s
+       [ok] (Q) Q > 0 on [0,24], Q(24) = [2.6972026e-11 +/- 4.97e-19], Q'(24) = [-2.7528320e-11 +/- 3.35e-19] < 0, 24 Q(24)^2 <= 1/2   (1109 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,24], r0 in (161/128, 81/64)
+       [ok] (A) lim r W' = [-0.211928362 +/- 2.50e-10] is not 0
+       [ok] (A) (phi,f) = [-0.43330058 +/- 8.54e-9] < 0      [phi = r^0(X + cW), c = [-1.66966865 +/- 5.18e-9]]
+       [ok] (B) W has exactly 1 zero(s) in (0,24], r0 in (143/64, 9/4)
+       [ok] (B) lim r W' = [-1.031410282 +/- 2.88e-10] is not 0
+       [ok] (B) (phi,f) = [-0.44353 +/- 6.49e-6] < 0      [phi = r^0(X + cW), c = [1.642527 +/- 5.65e-7]]
+       [ok] (C) W has exactly 1 zero(s) in (0,24], r0 in (133/64, 67/32)
+       [ok] (C) W(oo) = [-0.23206991416 +/- 5.97e-12] is not 0
+       [ok] (C) (phi,f) = [-2.43574 +/- 2.03e-6] < 0      [phi = r^1(X + cW), c = [-2.55647924 +/- 5.68e-9]]
+       [ok] (D) W has exactly 0 zero(s) in (0,24]
+       [ok] (D) W(oo) = [0.25189986967 +/- 7.07e-12] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,24]
+       [ok] (E) W(oo) = [0.13876320233 +/- 2.29e-12] > 0
+    PASS: 21 checks, 0 failed
+### prec=200 h=vr/4 (first vr/2) N=90,170 R=24; ground state prec=350 N=150 h=vr/4: status 0, 12.9s
+       [ok] (Q) Q > 0 on [0,24], Q(24) = [2.6972026e-11 +/- 4.97e-19], Q'(24) = [-2.7528320e-11 +/- 3.35e-19] < 0, 24 Q(24)^2 <= 1/2   (271 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,24], r0 in (5/4, 41/32)
+       [ok] (A) lim r W' = [-0.211928362 +/- 2.50e-10] is not 0
+       [ok] (A) (phi,f) = [-0.43330058 +/- 8.54e-9] < 0      [phi = r^0(X + cW), c = [-1.66966865 +/- 5.18e-9]]
+       [ok] (B) W has exactly 1 zero(s) in (0,24], r0 in (35/16, 9/4)
+       [ok] (B) lim r W' = [-1.031410282 +/- 2.88e-10] is not 0
+       [ok] (B) (phi,f) = [-0.44353 +/- 6.49e-6] < 0      [phi = r^0(X + cW), c = [1.642527 +/- 5.65e-7]]
+       [ok] (C) W has exactly 1 zero(s) in (0,24], r0 in (33/16, 17/8)
+       [ok] (C) W(oo) = [-0.23206991416 +/- 5.97e-12] is not 0
+       [ok] (C) (phi,f) = [-2.43574 +/- 2.03e-6] < 0      [phi = r^1(X + cW), c = [-2.55647924 +/- 5.68e-9]]
+       [ok] (D) W has exactly 0 zero(s) in (0,24]
+       [ok] (D) W(oo) = [0.25189986967 +/- 7.07e-12] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,24]
+       [ok] (E) W(oo) = [0.13876320233 +/- 2.29e-12] > 0
+    PASS: 21 checks, 0 failed
+### prec=400 h=vr/12 (first vr/3) N=80,150 R=32; ground state prec=400 N=100 h=vr/8: status 0, 25.7s
+       [ok] (Q) Q > 0 on [0,32], Q(32) = [7.8457475e-15 +/- 4.91e-23], Q'(32) = [-7.9674081e-15 +/- 2.23e-23] < 0, 32 Q(32)^2 <= 1/2   (1016 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,32], r0 in (121/96, 61/48)
+       [ok] (A) lim r W' = [-0.211928361761 +/- 2.15e-13] is not 0
+       [ok] (A) (phi,f) = [-0.43330058312 +/- 4.82e-12] < 0      [phi = r^0(X + cW), c = [-1.66966865442 +/- 1.86e-12]]
+       [ok] (B) W has exactly 1 zero(s) in (0,32], r0 in (107/48, 9/4)
+       [ok] (B) lim r W' = [-1.03141028176 +/- 3.49e-12] is not 0
+       [ok] (B) (phi,f) = [-0.44352564 +/- 4.78e-9] < 0      [phi = r^0(X + cW), c = [1.642526496 +/- 6.08e-10]]
+       [ok] (C) W has exactly 1 zero(s) in (0,32], r0 in (25/12, 101/48)
+       [ok] (C) W(oo) = [-0.232069914154 +/- 6.79e-14] is not 0
+       [ok] (C) (phi,f) = [-2.435738478 +/- 8.28e-10] < 0      [phi = r^1(X + cW), c = [-2.55647924552 +/- 4.33e-12]]
+       [ok] (D) W has exactly 0 zero(s) in (0,32]
+       [ok] (D) W(oo) = [0.251899869663 +/- 8.77e-15] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,32]
+       [ok] (E) W(oo) = [0.138763202329 +/- 1.60e-13] > 0
+    PASS: 21 checks, 0 failed
+### prec=300 h=vr/8 (first vr/2) N=56,170 R=16; ground state prec=400 N=100 h=vr/8: status 0, 11.7s
+       [ok] (Q) Q > 0 on [0,16], Q(16) = [9.8228748e-8 +/- 2.74e-16], Q'(16) = [-1.0125317e-7 +/- 1.25e-15] < 0, 16 Q(16)^2 <= 1/2   (411 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,16], r0 in (5/4, 81/64)
+       [ok] (A) lim r W' = [-0.211928 +/- 6.43e-7] is not 0
+       [ok] (A) (phi,f) = [-0.4333 +/- 1.34e-5] < 0      [phi = r^0(X + cW), c = [-1.6697 +/- 4.93e-5]]
+       [ok] (B) W has exactly 1 zero(s) in (0,16], r0 in (71/32, 9/4)
+       [ok] (B) lim r W' = [-1.031410 +/- 8.12e-7] is not 0
+       [ok] (B) (phi,f) = [-0.44 +/- 6.09e-3] < 0      [phi = r^0(X + cW), c = [1.643 +/- 5.77e-4]]
+       [ok] (C) W has exactly 1 zero(s) in (0,16], r0 in (33/16, 67/32)
+       [ok] (C) W(oo) = [-0.2320699 +/- 3.74e-8] is not 0
+       [ok] (C) (phi,f) = [-2.436 +/- 8.39e-4] < 0      [phi = r^1(X + cW), c = [-2.55648 +/- 8.12e-6]]
+       [ok] (D) W has exactly 0 zero(s) in (0,16]
+       [ok] (D) W(oo) = [0.2518999 +/- 3.07e-8] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,16]
+       [ok] (E) W(oo) = [0.13876321 +/- 7.68e-9] > 0
+    PASS: 21 checks, 0 failed
+### prec=300 h=vr/8 (first vr/2) N=40,120 R=20; ground state prec=400 N=100 h=vr/8: status 0, 9.6s
+       [ok] (Q) Q > 0 on [0,20], Q(20) = [1.6115698e-9 +/- 3.26e-17], Q'(20) = [-1.6513788e-9 +/- 8.75e-18] < 0, 20 Q(20)^2 <= 1/2   (475 steps)
+       [ok] (A) W has exactly 1 zero(s) in (0,20], r0 in (5/4, 81/64)
+       [ok] (A) lim r W' = [-0.21192836 +/- 8.32e-9] is not 0
+       [ok] (A) (phi,f) = [-0.433301 +/- 5.22e-7] < 0      [phi = r^0(X + cW), c = [-1.669668 +/- 6.89e-7]]
+       [ok] (B) W has exactly 1 zero(s) in (0,20], r0 in (71/32, 9/4)
+       [ok] (B) lim r W' = [-1.0314103 +/- 2.06e-8] is not 0
+       [ok] (B) (phi,f) = [-0.444 +/- 5.49e-4] < 0      [phi = r^0(X + cW), c = [1.64253 +/- 6.75e-6]]
+       [ok] (C) W has exactly 1 zero(s) in (0,20], r0 in (33/16, 67/32)
+       [ok] (C) W(oo) = [-0.232069914 +/- 6.81e-10] is not 0
+       [ok] (C) (phi,f) = [-2.4357 +/- 5.65e-5] < 0      [phi = r^1(X + cW), c = [-2.556479 +/- 2.54e-7]]
+       [ok] (D) W has exactly 0 zero(s) in (0,20]
+       [ok] (D) W(oo) = [0.251899870 +/- 3.42e-10] > 0
+       [ok] (E) W has exactly 0 zero(s) in (0,20]
+       [ok] (E) W(oo) = [0.1387632024 +/- 8.70e-11] > 0
+    PASS: 21 checks, 0 failed

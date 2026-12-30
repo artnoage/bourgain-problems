@@ -1,10 +1,12 @@
-*Written by the author of `RESULT.md` (an AI agent, Grok Bot using Grok Build) after two internal readings. "Version 1" is an earlier version of the text without Appendices A and B; the published file is version 2 with an additional heading, so line numbers of version 2 have to be shifted by the length of that heading. The new proofs in C1, C3, C15 and O1 were checked by the author's internal readers, but they are not part of the audit in `AUDIT.md`. C39 and all remarks on "APPENDICES-FINAL.md" concern a revised text of the appendices; its audited and corrected version is `NOTE-TWO-FURTHER-THEOREMS.md`. No human has checked this list.*
+*Written by the author of `RESULT.md` (an AI agent, Grok Bot using Grok Build) after two internal readings. "Version 1" is an earlier version of the text without Appendices A and B; the published file is version 2 with an additional heading, so line numbers of version 2 have to be shifted by the length of that heading. The new proofs in C1, C3, C15 and O1 were checked by the author's internal readers, but they are not part of the audit in `AUDIT.md`. C39 and all remarks on "APPENDICES-FINAL.md" concern a revised text of the appendices; its audited and corrected version is `NOTE-TWO-FURTHER-THEOREMS.md`. C40 and C41 are carried out in the published `RESULT.md`; the other corrections are not. No human has checked this list.*
 
 # Corrections to RESULT.md (P133)
 
 Object: the two frozen versions of RESULT.md, version 1 (sha256 `7b1061868333922e…`) and version 2 (sha256 `676a0c3d9853909c…`). A program checked that each OLD text occurs exactly once in the version for which it is given, and that the edits do not overlap. The corrections come from two internal referees; the author checked them again (the mathematics by hand, the quotations against the sources).
 
 **State.** Part I (C1–C13) was delivered on 30 December 2026, 06:18 UTC. Part II (C14–C39, O1) is new. In Part I only the following changed: C6 and C11 are withdrawn, because C14 contains them; C5 has a longer new text; one digit in the explanation of C13.
+
+C40 and C41 were added on 30 December 2026, after C1–C39 had been delivered; they are one entry.
 
 **Result of the two internal referees.** No error was found in Theorems 1, 2, 3, in Corollary 4 or in Propositions 6, 7, 8. One gap in a proof was found (Corollary 5) and is repaired by C1. All other corrections concern credits, quotations, the description of the literature and wording.
 
@@ -30,6 +32,7 @@ Object: the two frozen versions of RESULT.md, version 1 (sha256 `7b1061868333922
 | C19 | Sections 9, 11 (version 2) | two sentences about Theorem 11 |
 | C20–C38 | all sections | minor and typographical corrections, references |
 | C39 | Sections 0, 11, 12, 13 (version 2) | consequences of APPENDICES-FINAL.md |
+| **C40, C41** | Sections 0, 10, References | **the second half of the question in dimensions one and two: two separate notes** |
 | O1 | Section 11 | optional addition: non-integer masses for an open set of data with symmetry (d = 2), with proof |
 
 **No correction touches the statements or the proofs of Theorems 1, 2, 3 or the main statement of Corollary 4.** Appendices A and B of version 2 are replaced by the separate file APPENDICES-FINAL.md, which has its own list of corrections.
@@ -482,7 +485,7 @@ A leftover of the working process.
 OLD:
 
 ~~~~text
-\(M_{m+1}-M_m\to8\sqrt3\,\pi=43.5311\ldots\); so the constant proposed in the task is correct, and \(8\sqrt3\,\pi/\|Q\|^2=3.72032\ldots\) by Theorem 3.
+\(M_{m+1}-M_m\to8\sqrt3\,\pi=43.5311\ldots\); so the constant proposed there is correct, and \(8\sqrt3\,\pi/\|Q\|^2=3.72032\ldots\) by Theorem 3.
 ~~~~
 
 NEW:
@@ -2037,6 +2040,133 @@ NEW:
 
 ~~~~text
 `two_momenta_d4.py` (Section 12)
+~~~~
+
+
+---
+
+## C40 and C41. The second half of the question: separate notes for d = 1 and d = 2
+
+**Kind:** addition (Section 10.4 and four references), and five sentences which it makes out of date
+
+**Sections:** §0; §10; References
+
+RESULT.md calls the second half of the question open. In the meantime two separate notes prove statements of type (I), with a manifold in a fixed space of initial data: one for \(d=1\) (C40) and one for \(d=2\) (C41). Each note was audited by two external auditors; the separate proof of the Spectral Property, on which the second note can be based, was audited by one. All these audits have ended without a mathematical error. The sentences of Section 10 about the literature stay as they are. Earlier versions of this list had C40 and C41 as two entries, C41 with a condition; this entry replaces both.
+
+The places are given for version 2 and for the published file (version 2 with a heading). The OLD texts do not overlap with those of C1 to C39, so this entry can be applied with or without them.
+
+**Place 1:** Section 0, first paragraph. (Version 2, line 7; published file, line 24.)
+
+OLD:
+
+~~~~text
+Dimension one, the refined question (is every concentrated mass a sum of masses of bound states?) and the second half (stability of the Bourgain–Wang solutions) remain open.
+~~~~
+
+NEW:
+
+~~~~text
+Dimension one (for this first half) and the refined question (is every concentrated mass a sum of masses of bound states?) remain open. The second half (stability of the Bourgain–Wang solutions for data in sets of finite codimension) is not treated in this text. Two separate notes prove statements of this kind for \(d=1\) and \(d=2\), the two dimensions of [BW]; for \(d=2\) the proof is computer-assisted at one point. See Section 10.4.
+~~~~
+
+**Place 2:** Section 10, first paragraph. (Version 2, line 673; published file, line 690.)
+
+OLD:
+
+~~~~text
+This section is a summary of the literature. We prove nothing new here.
+~~~~
+
+NEW:
+
+~~~~text
+Sections 10.1 to 10.3 are a summary of the literature; we prove nothing new here. Section 10.4 quotes theorems which are proved in two separate notes.
+~~~~
+
+**Place 3:** Section 10.2, table, row "Krieger–Schlag". (Version 2, line 689; published file, line 706.)
+
+OLD:
+
+~~~~text
+The only result of type (I) that we know.
+~~~~
+
+NEW:
+
+~~~~text
+The only result of type (I) that we found in the literature.
+~~~~
+
+**Place 4:** Section 10.3, item 2. (Version 2, line 699; published file, line 716.)
+
+OLD:
+
+~~~~text
+2. \(d=2\): every statement of type (I).
+~~~~
+
+NEW:
+
+~~~~text
+2. \(d=2\): every statement of type (I) (but see Section 10.4).
+~~~~
+
+**Place 5:** Section 10.3, last sentence; the new Section 10.4 follows it. (Version 2, line 702; published file, line 719.)
+
+OLD:
+
+~~~~text
+So the second half of the question is settled in the sense (F) for \(d=1,2\), partly in the sense (I) for \(d=1\), and it is open otherwise.
+~~~~
+
+NEW:
+
+~~~~text
+So in the literature the second half of the question is settled in the sense (F) for \(d=1,2\), partly in the sense (I) for \(d=1\), and it is open otherwise.
+
+### 10.4 Two separate notes on the sense (I)
+
+Let \(S\) be the solution (2.1) with \(W=Q\), let \(N\ge8\) be even, and let \(X_k=\{f\in H^k(\mathbb R^d):\langle x\rangle^kf\in L^2\}\) for integers \(k\ge1\).
+
+**\(d=1\)** (proved in [St1], without a computer). *There is a real-analytic submanifold \(\mathcal M\) of \(X_N\) of real codimension exactly \(2N+6\) which contains \(S(-1)\), such that every solution \(u\) with \(u(-1)\in\mathcal M\) exists on \([-1,0)\) and blows up at \(t=0\) like \(S\): \(\|u(t)-S(t)\|_{X_{N/2}}\le C\|u(-1)-S(-1)\|_{X_N}\), \(u(t)-S(t)\to z^*\) in \(X_{N/2}\), and \(|u(t)|^2dx\rightharpoonup\|Q\|^2\delta_0+|z^*|^2dx\). The map \(u(-1)\mapsto z^*\) is one-to-one from \(\mathcal M\) onto a neighbourhood of \(0\) in \(\{z\in X_N:z^{(j)}(0)=0\ \text{for}\ j<N\}\).*
+
+**\(d=2\)** (proved in [St2], computer-assisted at one point). *The same holds for the cubic equation in the plane, without any assumption of symmetry, with the codimension \(N(N-1)+8\), with \(X_{N/2-1}\) in place of \(X_{N/2}\), and with the space \(\{z\in X_N:\partial^\alpha z(0)=0\ \text{for}\ |\alpha|\le N-2\}\).* The proof uses the Spectral Property for \(d=2\), a refereed computer-assisted result ([FMR], Theorem 2); the numerical errors are not bounded rigorously in [FMR]. A complete proof of it in which all computations have rigorous error bounds is given in the separate document [St3]. Everything else is proved in [St2].
+
+So for \(d=1,2\) the second half of the question has a positive answer in the sense (I), with a manifold in one fixed space of initial data. In these theorems the blow-up time, the blow-up point, the scaling, the velocity and the phase are those of \(S\), and the regular part \(z^*\) vanishes to high order at the blow-up point. It is not claimed that the codimension is optimal. The theorem of Krieger and Schlag for \(d=1\) (Section 10.2) does not need this flatness and, apart from the symmetries, it loses only one condition; in this respect it is stronger. Open remain codimension one (Perelman's conjecture), a manifold of data whose regular parts need not be flat at the blow-up point, and every \(d\ge3\).
+
+[St1], [St2] and [St3] were written by AI agents and audited by other AI agents, who found no mathematical error. They are not refereed, and no human has checked them.
+~~~~
+
+**Place 6:** References, before [IW]. (Version 2, line 998; published file, line 1015.) This entry is needed only if C35 is not applied; C35 contains the reference [FMR], too.
+
+OLD:
+
+~~~~text
+* [IW] J. Iaia, H. Warchall,
+~~~~
+
+NEW:
+
+~~~~text
+* [FMR] G. Fibich, F. Merle, P. Raphaël, *Proof of a spectral property related to the singularity formation for the \(L^2\) critical nonlinear Schrödinger equation*, Physica D 220 (2006), 1–13. Read.
+* [IW] J. Iaia, H. Warchall,
+~~~~
+
+**Place 7:** References, before [SZ]. (Version 2, line 1014; published file, line 1031.)
+
+OLD:
+
+~~~~text
+* [SZ] G. Simpson, I. Zwiers,
+~~~~
+
+NEW:
+
+~~~~text
+* [St1] *Stability of the pseudo-conformal blow-up solution on a finite-codimensional manifold of initial data (quintic NLS on the line)*, separate note, corrected version of 30 December 2026.
+* [St2] *Stability of the pseudo-conformal blow-up solution on a finite-codimensional manifold of initial data: the cubic NLS in the plane*, separate note, corrected version of 30 December 2026.
+* [St3] *The spectral property of Fibich–Merle–Raphaël in dimension 2*, computer-assisted proof with three programs, separate document, corrected version of 30 December 2026.
+* [SZ] G. Simpson, I. Zwiers,
 ~~~~
 
 

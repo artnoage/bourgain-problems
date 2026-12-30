@@ -1,0 +1,10 @@
+### {'prec': 200, 'N': 40, 'hdiv': 8, 'start': 320, 'send': 4} status 0 190.2s
+       [ok] (a) w(4) < 0 for all lam in [0,1/20]   (16 intervals, smallest margin [0.0235 +/- 3.27e-5])
+       [ok] (b) w(4)^2 < lam/3, z(4) > 0, z'(4) > 0 for all lam in [1/20,1/4]   (256 intervals, smallest margin [0.0161 +/- 3.92e-5])
+       [ok] (c) h(4) < 0 for all lam in [1/4,1/2]   (80 intervals, smallest margin [0.00310 +/- 4.81e-7])
+    PASS: 3 checks, 0 failed
+### {'prec': 64, 'N': 20, 'hdiv': 4, 'start': 200, 'send': 4} status 0 25.5s
+       [ok] (a) w(4) < 0 for all lam in [0,1/20]   (10 intervals, smallest margin [0.0217 +/- 3.28e-5])
+       [ok] (b) w(4)^2 < lam/3, z(4) > 0, z'(4) > 0 for all lam in [1/20,1/4]   (224 intervals, smallest margin [0.000397 +/- 6.32e-8])
+       [ok] (c) h(4) < 0 for all lam in [1/4,1/2]   (53 intervals, smallest margin [0.00106 +/- 2.54e-6])
+    PASS: 3 checks, 0 failed
