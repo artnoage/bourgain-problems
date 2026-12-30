@@ -1,0 +1,14 @@
+N=3 x=1 n=3 factors (total degree, degree in lambda, multiplicity): [(3, 3, 1, "deg R=4<=6, real (branch,v) with g'=th: 0")]
+N=3 x=2 n=3 factors (total degree, degree in lambda, multiplicity): [(3, 3, 1, "deg R=6<=6, real (branch,v) with g'=th: 4")]
+N=3 x=3 n=3 factors (total degree, degree in lambda, multiplicity): [(3, 3, 1, "deg R=4<=6, real (branch,v) with g'=th: 2")]
+N=4 x=1 n=6 factors (total degree, degree in lambda, multiplicity): [(6, 6, 1, "deg R=18<=30, real (branch,v) with g'=th: 0")]
+N=4 x=2 n=6 factors (total degree, degree in lambda, multiplicity): [(6, 6, 1, "deg R=22<=30, real (branch,v) with g'=th: 8")]
+N=4 x=3 n=6 factors (total degree, degree in lambda, multiplicity): [(6, 6, 1, "deg R=22<=30, real (branch,v) with g'=th: 18")]
+N=4 x=4 n=6 factors (total degree, degree in lambda, multiplicity): [(6, 6, 1, "deg R=18<=30, real (branch,v) with g'=th: 16")]
+N=2 Fock pencil size 16: max|spec-(E_S-E_S')|=2.7e-16, second difference in V_1: 6.9e-17
+N=3 Fock pencil size 64: max|spec-(E_S-E_S')|=6.2e-15, second difference in V_1: 2.2e-16
+N=4 Fock pencil size 256: max|spec-(E_S-E_S')|=1.1e-14, second difference in V_1: 4.4e-16
+
+real	0m26.107s
+user	0m29.040s
+sys	0m0.329s

@@ -1,0 +1,34 @@
+N=2 k=(1, -1) signs=False x=1 |O|=2 ok=True degs=[0, 0, 2]
+N=2 k=(1, -1) signs=False x=2 |O|=2 ok=True degs=[0, 0, 2]
+N=2 k=(1, -1) signs=True x=1 |O|=4 ok=True degs=[0, 0, 1, 1, 2]
+N=2 k=(1, -1) signs=True x=2 |O|=4 ok=True degs=[0, 0, 1, 1, 2]
+N=2 k=(3, -2) signs=False x=1 |O|=2 ok=True degs=[0, 1, 2]
+N=2 k=(3, -2) signs=False x=2 |O|=2 ok=True degs=[0, 1, 2]
+N=2 k=(3, -2) signs=True x=1 |O|=8 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4]
+N=2 k=(3, -2) signs=True x=2 |O|=8 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4]
+N=3 k=(2, -1, 0) signs=False x=1 |O|=6 ok=True degs=[0, 1, 2, 3, 4, 4, 4]
+N=3 k=(2, -1, 0) signs=False x=2 |O|=6 ok=True degs=[0, 1, 2, 3, 4, 4, 4]
+N=3 k=(2, -1, 0) signs=False x=3 |O|=6 ok=True degs=[0, 1, 2, 3, 4, 4, 4]
+N=3 k=(2, -1, 0) signs=True x=1 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(2, -1, 0) signs=True x=2 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(2, -1, 0) signs=True x=3 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(1, 1, -2) signs=False x=1 |O|=3 ok=True degs=[0, 0, 2, 3]
+N=3 k=(1, 1, -2) signs=False x=2 |O|=3 ok=True degs=[0, 0, 2, 3]
+N=3 k=(1, 1, -2) signs=False x=3 |O|=3 ok=True degs=[0, 0, 2, 3]
+N=3 k=(1, 1, -2) signs=True x=1 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(1, 1, -2) signs=True x=2 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(1, 1, -2) signs=True x=3 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=3 k=(1, 1, 1) signs=False x=1 |O|=1 ok=True degs=[0, 1]
+N=3 k=(1, 1, 1) signs=False x=2 |O|=1 ok=True degs=[0, 1]
+N=3 k=(1, 1, 1) signs=False x=3 |O|=1 ok=True degs=[0, 1]
+N=3 k=(1, 1, 1) signs=True x=1 |O|=8 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4]
+N=3 k=(1, 1, 1) signs=True x=2 |O|=8 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4]
+N=3 k=(1, 1, 1) signs=True x=3 |O|=8 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4]
+N=4 k=(1, -1, 0, 0) signs=False x=1 |O|=12 ok=True degs=[0, 0, 2, 2, 4, 4, 6, 6, 6, 6, 6, 6, 6]
+N=4 k=(1, -1, 0, 0) signs=False x=2 |O|=12 ok=True degs=[0, 0, 2, 2, 4, 4, 6, 6, 6, 6, 6, 6, 6]
+N=4 k=(1, -1, 0, 0) signs=False x=3 |O|=12 ok=True degs=[0, 0, 2, 2, 4, 4, 6, 6, 6, 6, 6, 6, 6]
+N=4 k=(1, -1, 0, 0) signs=False x=4 |O|=12 ok=True degs=[0, 0, 2, 2, 4, 4, 6, 6, 6, 6, 6, 6, 6]
+N=4 k=(1, -1, 0, 0) signs=True x=1 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=4 k=(1, -1, 0, 0) signs=True x=2 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=4 k=(1, -1, 0, 0) signs=True x=3 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...
+N=4 k=(1, -1, 0, 0) signs=True x=4 |O|=24 ok=True degs=[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]...

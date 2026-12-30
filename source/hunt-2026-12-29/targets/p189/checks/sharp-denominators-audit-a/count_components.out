@@ -1,0 +1,8 @@
+random symmetric pencils: max number of components for one j, and in total over j; bounds 1+2n+2n(n-1) and 5n^3
+n=2  one j: 2 (<=9)   all j: 4 (<=40)
+n=3  one j: 5 (<=19)   all j: 9 (<=135)
+n=4  one j: 5 (<=33)   all j: 13 (<=320)
+n=5  one j: 7 (<=51)   all j: 17 (<=625)
+n=6  one j: 6 (<=73)   all j: 23 (<=1080)
+n=8  one j: 8 (<=129)   all j: 33 (<=2560)
+the operator L(v), one V_x varied

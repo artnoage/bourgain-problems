@@ -1,0 +1,7 @@
+unbounded example N=2: min |sum k_iE_i| over 0<|k|_1<=N : ['8.78715', '8.4974', '8.03618']
+unbounded example N=3: min |sum k_iE_i| over 0<|k|_1<=N : ['12.4009', '12.9916', '12.4274']
+unbounded example N=4: min |sum k_iE_i| over 0<|k|_1<=N : ['16.8401', '16.0566', '16.0601']
+unbounded example N=5: min |sum k_iE_i| over 0<|k|_1<=N : ['20.8928', '20.5007', '20.3138']
+unbounded example N=6: min |sum k_iE_i| over 0<|k|_1<=N : ['24.2337', '24.0127', '24.3976']
+violations of the counting inequalities (N<80, m<200): 0
+formula for N(N,m) checked by enumeration for N<=4, m<=6
