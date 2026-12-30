@@ -1,0 +1,12 @@
+n=4 W=400 A=3e-05 M=6 seed=3 twin=0 T=20000
+  site 33 a=4.69e-07  om-E=2.79179496e-06  pred-E=2.82516152e-06  diff/a^{9/8}=4.401e-01  rel.var.act.=3.39e-02
+  max |om-pred|/a^{9/8} = 4.401e-01;  max rel.var.act./a^{1/5} = 6.258e-01;  max sup_t|q_x|^2/a_x^{0.99} = 4.291
+n=4 W=400 A=0.001 M=6 seed=3 twin=0 T=20000
+  site 33 a=1.56e-05  om-E=6.40690915e-05  pred-E=9.41720538e-05  diff/a^{9/8}=7.684e+00  rel.var.act.=7.46e-01
+  max |om-pred|/a^{9/8} = 7.684e+00;  max rel.var.act./a^{1/5} = 6.824e+00;  max sup_t|q_x|^2/a_x^{0.99} = 2.788
+n=4 W=400 A=0.0003 M=6 seed=3 twin=0 T=20000
+  site 33 a=4.69e-06  om-E=2.51105408e-05  pred-E=2.82516162e-05  diff/a^{9/8}=3.106e+00  rel.var.act.=3.03e-01
+  max |om-pred|/a^{9/8} = 3.106e+00;  max rel.var.act./a^{1/5} = 3.523e+00;  max sup_t|q_x|^2/a_x^{0.99} = 3.845
+n=4 W=400 A=0.0001 M=6 seed=3 twin=0 T=20000
+  site 33 a=1.56e-06  om-E=9.05792547e-06  pred-E=9.41720535e-06  diff/a^{9/8}=1.223e+00  rel.var.act.=1.10e-01
+  max |om-pred|/a^{9/8} = 1.223e+00;  max rel.var.act./a^{1/5} = 1.592e+00;  max sup_t|q_x|^2/a_x^{0.99} = 4.194

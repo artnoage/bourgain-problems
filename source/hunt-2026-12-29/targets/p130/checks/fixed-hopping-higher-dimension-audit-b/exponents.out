@@ -1,0 +1,153 @@
+ok   (4.2) I^2 = nu I a^{2k}
+ok   (4.2) a^{2n*} = nu I a^{4k}
+--- d = 1
+ok   M_0 >= 400(56d+41) = 38800
+ok   sums sum_j a_j^x, x >= 1/128 converge with M_0 = 200 d only
+ok   rho_0/gamma_0 <= 10^-5
+ok   (4.4): 100 rho_0 <= gamma/10 for gamma = gamma_0/100
+ok   Lemma 8: gamma_0 C_0/2 >= 20
+ok   6.5 (1): distance of j to a maximum <= rho_j
+ok   6.5 (2): |tilde q - q| << a^{1/2}
+ok   6.5 (2): 8 sum a^{1/4}
+ok   6.5 (3): exponent 7/32 -> 1/8
+ok   6.5 (3): volume, exponent 1/64
+ok   7.1: weight exponent s I + 2 tau <= 2.1 n*
+ok   7.1: 2.1 n*(1+beta) + loss <= 3 n*
+ok   11(b): rate 7 rho_0 < gamma_0/40
+ok   11(b): exponent of a_k >= 23+2d
+ok   11(b) second derivation: exponent of a_x = 56.862 >= 56
+ok   11(b) second derivation: rate
+ok   11(b) second derivation without 2d in C_0: exponent >= 50 > 20
+ok   K_1 = 292: (5.7)
+ok   K_2 = 4659: (8.1)
+ok   (7.11): K_1 + 2 - I >= 3 + loss
+ok   (9.10): exponent gamma_0 C_0/8 - 4 beta >= 2
+ok   10.3: 8 rho_0/gamma_0 <= 10^-4
+ok   10.3: l^2 convergence, exponent 1-6 beta
+ok   10.3: lower bound 2 - 2 beta > 7/4
+ok   10.4: gamma_0 C_0/16 - 2 beta >= 2
+ok   10.4: gamma_0 C_0/2 - 4 beta >= 10
+ok   10.3: 2 (4/9)^d < 1
+ok   1.4: second moment: (99/100) not needed; M_0 - d > 2
+ok   1.4: second moment for every profile: 0.99*200 d - 2 > d
+--- d = 2
+ok   M_0 >= 400(56d+41) = 61200
+ok   sums sum_j a_j^x, x >= 1/128 converge with M_0 = 200 d only
+ok   rho_0/gamma_0 <= 10^-5
+ok   (4.4): 100 rho_0 <= gamma/10 for gamma = gamma_0/100
+ok   Lemma 8: gamma_0 C_0/2 >= 20
+ok   6.5 (1): distance of j to a maximum <= rho_j
+ok   6.5 (2): |tilde q - q| << a^{1/2}
+ok   6.5 (2): 8 sum a^{1/4}
+ok   6.5 (3): exponent 7/32 -> 1/8
+ok   6.5 (3): volume, exponent 1/64
+ok   7.1: weight exponent s I + 2 tau <= 2.1 n*
+ok   7.1: 2.1 n*(1+beta) + loss <= 3 n*
+ok   11(b): rate 7 rho_0 < gamma_0/40
+ok   11(b): exponent of a_k >= 23+2d
+ok   11(b) second derivation: exponent of a_x = 60.823 >= 56
+ok   11(b) second derivation: rate
+ok   11(b) second derivation without 2d in C_0: exponent >= 50 > 20
+ok   K_1 = 312: (5.7)
+ok   K_2 = 4979: (8.1)
+ok   (7.11): K_1 + 2 - I >= 3 + loss
+ok   (9.10): exponent gamma_0 C_0/8 - 4 beta >= 2
+ok   10.3: 8 rho_0/gamma_0 <= 10^-4
+ok   10.3: l^2 convergence, exponent 1-6 beta
+ok   10.3: lower bound 2 - 2 beta > 7/4
+ok   10.4: gamma_0 C_0/16 - 2 beta >= 2
+ok   10.4: gamma_0 C_0/2 - 4 beta >= 10
+ok   10.3: 2 (4/9)^d < 1
+ok   1.4: second moment: (99/100) not needed; M_0 - d > 2
+ok   1.4: second moment for every profile: 0.99*200 d - 2 > d
+--- d = 3
+ok   M_0 >= 400(56d+41) = 83600
+ok   sums sum_j a_j^x, x >= 1/128 converge with M_0 = 200 d only
+ok   rho_0/gamma_0 <= 10^-5
+ok   (4.4): 100 rho_0 <= gamma/10 for gamma = gamma_0/100
+ok   Lemma 8: gamma_0 C_0/2 >= 20
+ok   6.5 (1): distance of j to a maximum <= rho_j
+ok   6.5 (2): |tilde q - q| << a^{1/2}
+ok   6.5 (2): 8 sum a^{1/4}
+ok   6.5 (3): exponent 7/32 -> 1/8
+ok   6.5 (3): volume, exponent 1/64
+ok   7.1: weight exponent s I + 2 tau <= 2.1 n*
+ok   7.1: 2.1 n*(1+beta) + loss <= 3 n*
+ok   11(b): rate 7 rho_0 < gamma_0/40
+ok   11(b): exponent of a_k >= 23+2d
+ok   11(b) second derivation: exponent of a_x = 64.783 >= 56
+ok   11(b) second derivation: rate
+ok   11(b) second derivation without 2d in C_0: exponent >= 50 > 20
+ok   K_1 = 332: (5.7)
+ok   K_2 = 5299: (8.1)
+ok   (7.11): K_1 + 2 - I >= 3 + loss
+ok   (9.10): exponent gamma_0 C_0/8 - 4 beta >= 2
+ok   10.3: 8 rho_0/gamma_0 <= 10^-4
+ok   10.3: l^2 convergence, exponent 1-6 beta
+ok   10.3: lower bound 2 - 2 beta > 7/4
+ok   10.4: gamma_0 C_0/16 - 2 beta >= 2
+ok   10.4: gamma_0 C_0/2 - 4 beta >= 10
+ok   10.3: 2 (4/9)^d < 1
+ok   1.4: second moment: (99/100) not needed; M_0 - d > 2
+ok   1.4: second moment for every profile: 0.99*200 d - 2 > d
+--- d = 4
+ok   M_0 >= 400(56d+41) = 106000
+ok   sums sum_j a_j^x, x >= 1/128 converge with M_0 = 200 d only
+ok   rho_0/gamma_0 <= 10^-5
+ok   (4.4): 100 rho_0 <= gamma/10 for gamma = gamma_0/100
+ok   Lemma 8: gamma_0 C_0/2 >= 20
+ok   6.5 (1): distance of j to a maximum <= rho_j
+ok   6.5 (2): |tilde q - q| << a^{1/2}
+ok   6.5 (2): 8 sum a^{1/4}
+ok   6.5 (3): exponent 7/32 -> 1/8
+ok   6.5 (3): volume, exponent 1/64
+ok   7.1: weight exponent s I + 2 tau <= 2.1 n*
+ok   7.1: 2.1 n*(1+beta) + loss <= 3 n*
+ok   11(b): rate 7 rho_0 < gamma_0/40
+ok   11(b): exponent of a_k >= 23+2d
+ok   11(b) second derivation: exponent of a_x = 68.744 >= 56
+ok   11(b) second derivation: rate
+ok   11(b) second derivation without 2d in C_0: exponent >= 50 > 20
+ok   K_1 = 352: (5.7)
+ok   K_2 = 5619: (8.1)
+ok   (7.11): K_1 + 2 - I >= 3 + loss
+ok   (9.10): exponent gamma_0 C_0/8 - 4 beta >= 2
+ok   10.3: 8 rho_0/gamma_0 <= 10^-4
+ok   10.3: l^2 convergence, exponent 1-6 beta
+ok   10.3: lower bound 2 - 2 beta > 7/4
+ok   10.4: gamma_0 C_0/16 - 2 beta >= 2
+ok   10.4: gamma_0 C_0/2 - 4 beta >= 10
+ok   10.3: 2 (4/9)^d < 1
+ok   1.4: second moment: (99/100) not needed; M_0 - d > 2
+ok   1.4: second moment for every profile: 0.99*200 d - 2 > d
+--- d = 10
+ok   M_0 >= 400(56d+41) = 240400
+ok   sums sum_j a_j^x, x >= 1/128 converge with M_0 = 200 d only
+ok   rho_0/gamma_0 <= 10^-5
+ok   (4.4): 100 rho_0 <= gamma/10 for gamma = gamma_0/100
+ok   Lemma 8: gamma_0 C_0/2 >= 20
+ok   6.5 (1): distance of j to a maximum <= rho_j
+ok   6.5 (2): |tilde q - q| << a^{1/2}
+ok   6.5 (2): 8 sum a^{1/4}
+ok   6.5 (3): exponent 7/32 -> 1/8
+ok   6.5 (3): volume, exponent 1/64
+ok   7.1: weight exponent s I + 2 tau <= 2.1 n*
+ok   7.1: 2.1 n*(1+beta) + loss <= 3 n*
+ok   11(b): rate 7 rho_0 < gamma_0/40
+ok   11(b): exponent of a_k >= 23+2d
+ok   11(b) second derivation: exponent of a_x = 92.506 >= 56
+ok   11(b) second derivation: rate
+ok   11(b) second derivation without 2d in C_0: exponent >= 50 > 20
+ok   K_1 = 472: (5.7)
+ok   K_2 = 7539: (8.1)
+ok   (7.11): K_1 + 2 - I >= 3 + loss
+ok   (9.10): exponent gamma_0 C_0/8 - 4 beta >= 2
+ok   10.3: 8 rho_0/gamma_0 <= 10^-4
+ok   10.3: l^2 convergence, exponent 1-6 beta
+ok   10.3: lower bound 2 - 2 beta > 7/4
+ok   10.4: gamma_0 C_0/16 - 2 beta >= 2
+ok   10.4: gamma_0 C_0/2 - 4 beta >= 10
+ok   10.3: 2 (4/9)^d < 1
+ok   1.4: second moment: (99/100) not needed; M_0 - d > 2
+ok   1.4: second moment for every profile: 0.99*200 d - 2 > d
+ALL OK

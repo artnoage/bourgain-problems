@@ -1,0 +1,6 @@
+Lemma 14 Step 2: max of [Z]/((2k)^{k/2} max principal minor) by k: {1: 0.707, 2: 0.25, 3: 0.068, 4: np.float64(0.016), 5: np.float64(0.003)}
+Lemma 18: (n,m): (largest number of crossings found, bound m n^{m-1}): {(4, 2): (6, 8), (5, 2): (8, 10), (4, 3): (18, 48), (5, 3): (36, 75), (5, 4): (96, 500)}
+
+real	0m3.270s
+user	0m4.038s
+sys	0m0.012s

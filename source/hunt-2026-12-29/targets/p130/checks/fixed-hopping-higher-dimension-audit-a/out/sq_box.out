@@ -1,0 +1,31 @@
+box 5x5
+  W=   10  accepted 81/4000  median|f|=1.781e-01 (x W: 1.781, x W^2: 17.81)  median max|grad f|=3.176e-01 (x W^2: 31.76, xW^3: 317.6)  10%-quantile grad 1.55e-01, max grad 7.34e-01
+  W=   20  accepted 400/1092  median|f|=1.493e-01 (x W: 2.986, x W^2: 59.72)  median max|grad f|=5.450e-01 (x W^2: 218.02, xW^3: 4360.3)  10%-quantile grad 2.02e-01, max grad 9.55e-01
+  W=   40  accepted 400/549  median|f|=1.191e-01 (x W: 4.764, x W^2: 190.57)  median max|grad f|=6.545e-01 (x W^2: 1047.18, xW^3: 41887.0)  10%-quantile grad 2.20e-01, max grad 9.88e-01
+  W=   80  accepted 400/461  median|f|=7.226e-02 (x W: 5.780, x W^2: 462.44)  median max|grad f|=7.297e-01 (x W^2: 4670.18, xW^3: 373614.7)  10%-quantile grad 1.53e-01, max grad 9.99e-01
+  W=  150  accepted 400/421  median|f|=4.376e-02 (x W: 6.565, x W^2: 984.70)  median max|grad f|=7.472e-01 (x W^2: 16811.11, xW^3: 2521666.1)  10%-quantile grad 1.54e-01, max grad 9.98e-01
+  W=  300  accepted 400/410  median|f|=2.568e-02 (x W: 7.705, x W^2: 2311.50)  median max|grad f|=8.469e-01 (x W^2: 76221.60, xW^3: 22866478.9)  10%-quantile grad 2.14e-01, max grad 9.99e-01
+  W=  600  accepted 400/405  median|f|=1.517e-02 (x W: 9.102, x W^2: 5460.95)  median max|grad f|=8.446e-01 (x W^2: 304039.21, xW^3: 182423524.8)  10%-quantile grad 2.31e-01, max grad 1.00e+00
+  W= 1200  accepted 400/401  median|f|=8.597e-03 (x W: 10.316, x W^2: 12379.07)  median max|grad f|=8.612e-01 (x W^2: 1240065.08, xW^3: 1488078098.8)  10%-quantile grad 2.09e-01, max grad 1.00e+00
+box 7x7
+  W=   10  accepted 12/4000  median|f|=1.370e-01 (x W: 1.370, x W^2: 13.70)  median max|grad f|=2.217e-01 (x W^2: 22.17, xW^3: 221.7)  10%-quantile grad 1.76e-01, max grad 6.62e-01
+  W=   20  accepted 400/1767  median|f|=1.452e-01 (x W: 2.903, x W^2: 58.06)  median max|grad f|=4.986e-01 (x W^2: 199.42, xW^3: 3988.4)  10%-quantile grad 1.76e-01, max grad 9.65e-01
+  W=   40  accepted 400/561  median|f|=1.127e-01 (x W: 4.509, x W^2: 180.34)  median max|grad f|=6.677e-01 (x W^2: 1068.32, xW^3: 42732.8)  10%-quantile grad 2.26e-01, max grad 9.86e-01
+  W=   80  accepted 400/444  median|f|=6.948e-02 (x W: 5.559, x W^2: 444.70)  median max|grad f|=7.244e-01 (x W^2: 4636.43, xW^3: 370914.1)  10%-quantile grad 1.65e-01, max grad 9.97e-01
+  W=  150  accepted 400/423  median|f|=4.644e-02 (x W: 6.966, x W^2: 1044.90)  median max|grad f|=7.851e-01 (x W^2: 17663.66, xW^3: 2649549.1)  10%-quantile grad 1.52e-01, max grad 9.98e-01
+  W=  300  accepted 400/406  median|f|=2.822e-02 (x W: 8.467, x W^2: 2540.11)  median max|grad f|=8.377e-01 (x W^2: 75392.47, xW^3: 22617739.8)  10%-quantile grad 1.85e-01, max grad 1.00e+00
+  W=  600  accepted 400/401  median|f|=1.407e-02 (x W: 8.440, x W^2: 5063.94)  median max|grad f|=8.277e-01 (x W^2: 297983.53, xW^3: 178790116.0)  10%-quantile grad 1.81e-01, max grad 1.00e+00
+  W= 1200  accepted 400/404  median|f|=7.172e-03 (x W: 8.606, x W^2: 10327.14)  median max|grad f|=8.132e-01 (x W^2: 1171018.38, xW^3: 1405222059.9)  10%-quantile grad 1.47e-01, max grad 1.00e+00
+box 9x9
+  W=   10  accepted 5/4000  median|f|=2.060e-01 (x W: 2.060, x W^2: 20.60)  median max|grad f|=1.402e-01 (x W^2: 14.02, xW^3: 140.2)  10%-quantile grad 1.10e-01, max grad 4.10e-01
+  W=   20  accepted 400/2018  median|f|=1.298e-01 (x W: 2.597, x W^2: 51.94)  median max|grad f|=4.897e-01 (x W^2: 195.88, xW^3: 3917.6)  10%-quantile grad 1.76e-01, max grad 9.73e-01
+  W=   40  accepted 400/608  median|f|=9.843e-02 (x W: 3.937, x W^2: 157.50)  median max|grad f|=6.743e-01 (x W^2: 1078.90, xW^3: 43156.1)  10%-quantile grad 1.68e-01, max grad 9.88e-01
+  W=   80  accepted 400/454  median|f|=7.996e-02 (x W: 6.397, x W^2: 511.76)  median max|grad f|=7.429e-01 (x W^2: 4754.51, xW^3: 380360.5)  10%-quantile grad 1.67e-01, max grad 9.98e-01
+  W=  150  accepted 400/426  median|f|=6.362e-02 (x W: 9.543, x W^2: 1431.50)  median max|grad f|=8.056e-01 (x W^2: 18125.97, xW^3: 2718895.3)  10%-quantile grad 2.17e-01, max grad 9.99e-01
+  W=  300  accepted 400/408  median|f|=2.795e-02 (x W: 8.384, x W^2: 2515.27)  median max|grad f|=8.487e-01 (x W^2: 76379.63, xW^3: 22913888.0)  10%-quantile grad 1.86e-01, max grad 1.00e+00
+  W=  600  accepted 400/406  median|f|=1.283e-02 (x W: 7.695, x W^2: 4617.21)  median max|grad f|=8.072e-01 (x W^2: 290609.94, xW^3: 174365962.3)  10%-quantile grad 1.39e-01, max grad 1.00e+00
+  W= 1200  accepted 400/401  median|f|=8.434e-03 (x W: 10.120, x W^2: 12144.58)  median max|grad f|=8.785e-01 (x W^2: 1264973.92, xW^3: 1517968707.7)  10%-quantile grad 1.90e-01, max grad 1.00e+00
+
+real	0m8.927s
+user	1m7.292s
+sys	0m0.008s

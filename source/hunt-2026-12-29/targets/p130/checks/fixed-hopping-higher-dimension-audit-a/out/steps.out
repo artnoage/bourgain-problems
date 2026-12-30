@@ -1,0 +1,46 @@
+d=2 N=5 W=150 mu=0.079
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.33e-01', '4.57e-02', '8.09e-03', '1.54e-03', '8.71e-04', '3.98e-05', '4.81e-06', '1.14e-06']
+  labels: smallest radius rho with a perfect matching: max 1, mean 0.14; max number of eigenvectors with the same maximum point: 2; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.0), np.float64(0.9325), np.float64(0.995), np.float64(1.0)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 1598 cases, hypothesis eps<=gap/100 in 853, conclusions true in 853 of these; second derivation: injective choice within 10 eps in 1552 of 1552; median eps 4.0e-04
+  transfer, margin 2: 1522 cases, hypothesis eps<=gap/100 in 1281, conclusions true in 1281 of these; second derivation: injective choice within 10 eps in 1519 of 1519; median eps 9.2e-06
+  transfer, margin 3: 1377 cases, hypothesis eps<=gap/100 in 1326, conclusions true in 1326 of these; second derivation: injective choice within 10 eps in 1377 of 1377; median eps 2.4e-07
+d=2 N=5 W=945 mu=1.000
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.33e-01', '3.39e-02', '6.43e-03', '7.59e-04', '2.58e-03', '1.29e-04', '1.13e-06', '3.49e-08']
+  labels: smallest radius rho with a perfect matching: max 1, mean 0.00; max number of eigenvectors with the same maximum point: 2; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.645), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 1599 cases, hypothesis eps<=gap/100 in 1568, conclusions true in 1568 of these; second derivation: injective choice within 10 eps in 1598 of 1598; median eps 3.9e-06
+  transfer, margin 2: 1520 cases, hypothesis eps<=gap/100 in 1518, conclusions true in 1518 of these; second derivation: injective choice within 10 eps in 1520 of 1520; median eps 8.7e-09
+  transfer, margin 3: 1376 cases, hypothesis eps<=gap/100 in 1376, conclusions true in 1376 of these; second derivation: injective choice within 10 eps in 1376 of 1376; median eps 1.6e-11
+d=2 N=5 W=6989 mu=2.000
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.33e-01', '2.78e-02', '2.45e-03', '1.07e-04', '3.40e-06', '5.75e-08', '4.39e-09', '9.64e-09']
+  labels: smallest radius rho with a perfect matching: max 0, mean 0.00; max number of eigenvectors with the same maximum point: 1; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.99), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 1599 cases, hypothesis eps<=gap/100 in 1599, conclusions true in 1599 of these; second derivation: injective choice within 10 eps in 1599 of 1599; median eps 4.8e-08
+  transfer, margin 2: 1520 cases, hypothesis eps<=gap/100 in 1520, conclusions true in 1520 of these; second derivation: injective choice within 10 eps in 1520 of 1520; median eps 8.3e-12
+  transfer, margin 3: 1376 cases, hypothesis eps<=gap/100 in 1376, conclusions true in 1376 of these; second derivation: injective choice within 10 eps in 1376 of 1376; median eps 5.1e-12
+d=2 N=8 W=945 mu=1.000
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.20e-01', '6.16e-02', '2.57e-02', '9.84e-03', '5.55e-04', '6.42e-05', '9.92e-07', '2.90e-08']
+  labels: smallest radius rho with a perfect matching: max 1, mean 0.01; max number of eigenvectors with the same maximum point: 2; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.0625), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 384 cases, hypothesis eps<=gap/100 in 372, conclusions true in 372 of these; second derivation: injective choice within 10 eps in 383 of 383; median eps 4.9e-06
+  transfer, margin 2: 384 cases, hypothesis eps<=gap/100 in 382, conclusions true in 382 of these; second derivation: injective choice within 10 eps in 384 of 384; median eps 1.6e-08
+  transfer, margin 3: 384 cases, hypothesis eps<=gap/100 in 384, conclusions true in 384 of these; second derivation: injective choice within 10 eps in 384 of 384; median eps 3.1e-11
+d=1 N=40 W=40 mu=0.112
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.33e-01', '1.09e-01', '3.85e-02', '1.38e-02', '5.52e-03', '2.84e-03', '1.66e-03', '8.93e-04']
+  labels: smallest radius rho with a perfect matching: max 1, mean 0.27; max number of eigenvectors with the same maximum point: 2; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.0), np.float64(0.4325), np.float64(0.975), np.float64(0.9975)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 1553 cases, hypothesis eps<=gap/100 in 661, conclusions true in 661 of these; second derivation: injective choice within 10 eps in 1398 of 1398; median eps 5.9e-03
+  transfer, margin 2: 1553 cases, hypothesis eps<=gap/100 in 1058, conclusions true in 1058 of these; second derivation: injective choice within 10 eps in 1512 of 1512; median eps 6.5e-04
+  transfer, margin 3: 1553 cases, hypothesis eps<=gap/100 in 1287, conclusions true in 1287 of these; second derivation: injective choice within 10 eps in 1547 of 1547; median eps 8.1e-05
+d=1 N=40 W=240 mu=1.007
+  (11): max over |x-y|=r of E sum/ (3 exp(-mu r)): ['3.33e-01', '8.00e-02', '2.96e-02', '2.10e-02', '3.00e-03', '2.31e-04', '1.11e-03', '2.02e-04']
+  labels: smallest radius rho with a perfect matching: max 1, mean 0.01; max number of eigenvectors with the same maximum point: 2; fraction of samples with defect sum<1 for rho=0..3: [np.float64(0.43), np.float64(0.995), np.float64(1.0), np.float64(1.0)]
+  violations of 'defect sum<1 => labels exist': 0
+  transfer, margin 1: 1553 cases, hypothesis eps<=gap/100 in 1523, conclusions true in 1523 of these; second derivation: injective choice within 10 eps in 1548 of 1548; median eps 5.7e-05
+  transfer, margin 2: 1553 cases, hypothesis eps<=gap/100 in 1548, conclusions true in 1548 of these; second derivation: injective choice within 10 eps in 1553 of 1553; median eps 7.6e-07
+  transfer, margin 3: 1553 cases, hypothesis eps<=gap/100 in 1553, conclusions true in 1553 of these; second derivation: injective choice within 10 eps in 1553 of 1553; median eps 1.4e-08
+
+real	0m2.819s
+user	0m17.010s
+sys	0m0.309s
