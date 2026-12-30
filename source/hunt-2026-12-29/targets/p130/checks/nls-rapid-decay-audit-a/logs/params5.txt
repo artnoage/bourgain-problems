@@ -1,0 +1,16 @@
+moderate: sup|lambda_j-j^2| = 2.33, max row sum of (E,E') = 1.62, the same for j>8, 32, 128: [0.637 0.151 0.037]
+   J_*=   2: residual at the centre 0.6997, in the box 0.6974, max(|e_i|,|e_i'|) = 1.23
+   J_*=   4: residual at the centre 0.5823, in the box 0.5855, max(|e_i|,|e_i'|) = 1.56
+   J_*=   8: residual at the centre 0.2663, in the box 0.2640, max(|e_i|,|e_i'|) = 1.42
+   J_*=  16: residual at the centre 0.1271, in the box 0.1261, max(|e_i|,|e_i'|) = 1.41
+   J_*=  32: residual at the centre 0.0616, in the box 0.0609, max(|e_i|,|e_i'|) = 1.44
+   J_*=  64: residual at the centre 0.0306, in the box 0.0303, max(|e_i|,|e_i'|) = 1.39
+   J_*= 128: residual at the centre 0.0152, in the box 0.0224, max(|e_i|,|e_i'|) = 1.38
+large: sup|lambda_j-j^2| = 6.94, max row sum of (E,E') = 3.84, the same for j>8, 32, 128: [2.882 0.647 0.154]
+   J_*=   2: residual at the centre 2.1044, in the box 2.1247, max(|e_i|,|e_i'|) = 2.00
+   J_*=   4: residual at the centre 2.6307, in the box 2.6581, max(|e_i|,|e_i'|) = 2.23
+   J_*=   8: residual at the centre 1.3298, in the box 1.3327, max(|e_i|,|e_i'|) = 1.82
+   J_*=  16: residual at the centre 0.5015, in the box 0.5033, max(|e_i|,|e_i'|) = 1.64
+   J_*=  32: residual at the centre 0.2017, in the box 0.2024, max(|e_i|,|e_i'|) = 1.72
+   J_*=  64: residual at the centre 0.0941, in the box 0.0944, max(|e_i|,|e_i'|) = 1.72
+   J_*= 128: residual at the centre 0.0435, in the box 0.0436, max(|e_i|,|e_i'|) = 1.76

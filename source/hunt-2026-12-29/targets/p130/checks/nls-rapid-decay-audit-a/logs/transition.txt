@@ -1,0 +1,21 @@
+G theta=1.5 b_n=1.09e+05
+   a=0: max log(ratio of the norms) -344.419 <= log(bound) 2.565: True;   Lemma 4.8: max log(ratio) -447.4894 <= 0: True
+   a=1: max log(ratio of the norms) -2539.907 <= log(bound) 2.565: True;   Lemma 4.8: max log(ratio) -3301.6204 <= 0: True
+   a=2: max log(ratio of the norms) -2164.774 <= log(bound) 2.565: True;   Lemma 4.8: max log(ratio) -2814.2061 <= 0: True
+   a=3: max log(ratio of the norms) -26646.353 <= log(bound) -127.879: True;   Lemma 4.8: max log(ratio) -34638.3106 <= 0: True
+   a=4: max log(ratio of the norms) -25435.307 <= log(bound) -262.925: True;   Lemma 4.8: max log(ratio) -33065.9014 <= 0: True
+   a=5: max log(ratio of the norms) -22933.744 <= log(bound) -397.971: True;   Lemma 4.8: max log(ratio) -29813.8656 <= 0: True
+G theta=1.9 b_n=1.9e+05
+   a=0: max log(ratio of the norms) -813.981 <= log(bound) 2.708: True;   Lemma 4.8: max log(ratio) -1058.1744 <= 0: True
+   a=1: max log(ratio of the norms) -0.003 <= log(bound) 2.708: True;   Lemma 4.8: max log(ratio) -1.0804 <= 0: True
+   a=2: max log(ratio of the norms) -24653.211 <= log(bound) 2.708: True;   Lemma 4.8: max log(ratio) -32049.1733 <= 0: True
+   a=3: max log(ratio of the norms) -164640.950 <= log(bound) -127.416: True;   Lemma 4.8: max log(ratio) -214032.4454 <= 0: True
+   a=4: max log(ratio of the norms) -143684.757 <= log(bound) -262.308: True;   Lemma 4.8: max log(ratio) -186790.1861 <= 0: True
+   a=5: max log(ratio of the norms) -168256.635 <= log(bound) -397.200: True;   Lemma 4.8: max log(ratio) -218733.6271 <= 0: True
+L sigma=1.5 b_n=4.32e+04
+   a=0: max log(ratio of the norms) -178.590 <= log(bound) 2.773: True;   Lemma 4.8: max log(ratio) -232.1665 <= 0: True
+   a=1: max log(ratio of the norms) -0.002 <= log(bound) 2.773: True;   Lemma 4.8: max log(ratio) -2.1977 <= 0: True
+   a=2: max log(ratio of the norms) -609.386 <= log(bound) 2.773: True;   Lemma 4.8: max log(ratio) -792.1890 <= 0: True
+   a=3: max log(ratio of the norms) -887.939 <= log(bound) -127.209: True;   Lemma 4.8: max log(ratio) -1153.1439 <= 0: True
+   a=4: max log(ratio of the norms) -725.878 <= log(bound) -262.032: True;   Lemma 4.8: max log(ratio) -943.6389 <= 0: True
+   a=5: max log(ratio of the norms) -901.607 <= log(bound) -396.855: True;   Lemma 4.8: max log(ratio) -1172.0876 <= 0: True

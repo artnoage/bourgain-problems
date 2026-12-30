@@ -1,0 +1,24 @@
+V_1 = 0, small
+   N=  8: sup over k: value part 4.976, derivative part 15.175   (maximum of the sum at k=7)
+   N= 12: sup over k: value part 6.222, derivative part 19.165   (maximum of the sum at k=9)
+   N= 20: sup over k: value part 7.602, derivative part 23.411   (maximum of the sum at k=14)
+   N= 30: sup over k: value part 8.534, derivative part 25.566   (maximum of the sum at k=19)
+   N= 40: sup over k: value part 9.113, derivative part 26.568   (maximum of the sum at k=24)
+moderate
+   N=  8: sup over k: value part 7.380, derivative part 19.419   (maximum of the sum at k=8)
+   N= 12: sup over k: value part 9.262, derivative part 24.847   (maximum of the sum at k=9)
+   N= 20: sup over k: value part 10.925, derivative part 30.286   (maximum of the sum at k=13)
+   N= 30: sup over k: value part 11.946, derivative part 32.669   (maximum of the sum at k=18)
+   N= 40: sup over k: value part 12.621, derivative part 33.645   (maximum of the sum at k=22)
+large
+   N=  8: sup over k: value part 9.277, derivative part 21.587   (maximum of the sum at k=8)
+   N= 12: sup over k: value part 11.744, derivative part 28.937   (maximum of the sum at k=10)
+   N= 20: sup over k: value part 14.071, derivative part 35.520   (maximum of the sum at k=12)
+   N= 30: sup over k: value part 15.084, derivative part 38.319   (maximum of the sum at k=16)
+   N= 40: sup over k: value part 15.808, derivative part 39.114   (maximum of the sum at k=19)
+V=0, exact coefficients, value part:
+   N=40: sup_k (upper bound) 8.910 at k=28
+   N=100: sup_k (upper bound) 10.345 at k=67
+   N=400: sup_k (upper bound) 11.655 at k=269
+   N=1600: sup_k (upper bound) 12.336 at k=1077
+   N=3200: sup_k (upper bound) 12.539 at k=2154

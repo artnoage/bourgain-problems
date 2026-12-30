@@ -1,0 +1,29 @@
+G 0.5 0.3: eta=0.8108; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = -4.441e-16;  Lemma 2 (208927 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.2359
+      (19) L=2.0: C_L (first) = 2.55, attained at finite y: 16; C_L (second) = 0.5
+      (19) L=10.0: C_L (first) = 40.9, attained at finite y: 399; C_L (second) = 1.02
+G 1.0 0.7: eta=0.5858; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = -3.140e-16;  Lemma 2 (208252 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3571
+      (19) L=2.0: C_L (first) = 0.386, attained at finite y: 1.99; C_L (second) = 0.5
+      (19) L=10.0: C_L (first) = 14, attained at finite y: 9.97; C_L (second) = 2.5
+G 1.5 1.0: eta=0.3182; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = -9.377e-16;  Lemma 2 (208762 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3117
+      (19) L=2.0: C_L (first) = 0.0502, attained at finite y: 1.21; C_L (second) = 0.844
+      (19) L=10.0: C_L (first) = 6.98, attained at finite y: 3.53; C_L (second) = 105
+G 1.9 1.0: eta=0.0681; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = -1.224e-15;  Lemma 2 (208525 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3764
+      (19) L=2.0: C_L (first) = 0.00134, attained at finite y: 1.03; C_L (second) = 9.89e+03
+      (19) L=10.0: C_L (first) = 4.48, attained at finite y: 2.39; C_L (second) = 1.89e+17
+G 1.99 1.98: eta=0.0069; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = -1.296e-15;  Lemma 2 (208157 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3859
+      (19) L=2.0: C_L (first) = 0, attained at finite y: 1; C_L (second) = 2.75e+25
+      (19) L=10.0: C_L (first) = 4.09, attained at finite y: 2.25; C_L (second) = 7.32e+25
+L 1.05 1.0: eta=0.7500; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = 1.684e-01;  Lemma 2 (208279 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3386
+      (19) L=2.0: C_L (first) = 48.7, attained at finite y: 1.14e+26; C_L (second) = 1.81
+      (19) L=10.0: C_L (first) = 529, attained at finite y: 1.14e+26; C_L (second) = 2.21
+L 1.5 1.0: eta=0.7500; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = 1.554e-01;  Lemma 2 (207847 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3247
+      (19) L=2.0: C_L (first) = 4.41, attained at finite y: 38.9; C_L (second) = 4.82
+      (19) L=10.0: C_L (first) = 153, attained at finite y: 2e+19; C_L (second) = 5.22
+L 3.0 1.5: eta=0.7500; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = 1.307e-01;  Lemma 2 (207767 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3286
+      (19) L=2.0: C_L (first) = 2.3, attained at finite y: 7.54; C_L (second) = 216
+      (19) L=10.0: C_L (first) = 26.8, attained at finite y: 39.6; C_L (second) = 216
+L 6.0 5.5: eta=0.7500; min of [(H(x)+(1-eta)H(y)-H(x+y))/H(y)] = 1.391e-01;  Lemma 2 (208365 tests): min Delta/h(k) = 0.000e+00, min Delta/(eta(a-2)h(J)) = 1.3333
+      (19) L=2.0: C_L (first) = 0, attained at finite y: 1; C_L (second) = 2.99e+06
+      (19) L=10.0: C_L (first) = 0.0361, attained at finite y: 1.09; C_L (second) = 2.99e+06
+theta = 2.2: k=5, l = e_5 - e_3 - e_4 (5^2=3^2+4^2): Delta/h(5) = -0.06289743761329998   (negative: Lemma 2 fails)
+theta = 2  : Delta = 0  so no gain eta > 0 is possible, e.g. l = e_5-e_3-e_4 with J_n=2, a_n=3

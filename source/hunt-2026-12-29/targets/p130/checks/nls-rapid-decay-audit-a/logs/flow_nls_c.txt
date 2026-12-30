@@ -1,0 +1,11 @@
+N=4 rmax=8 C0=1.693 A=9.385 monomials=1725 triples=121960 fast=342 mu=6.829e-20 eps=0.1250 max|e|=60
+time 26.5s; sup_k Y_k(t): t=0 0.12500  t=.25 0.00002  t=.5 0.00000 t=1 1.946e-16;  every Y_k(t) nonincreasing: True
+(8) lhs/(2 eps) = 7.7853683012996405e-16    (14): sup_t, r0=e^-A rho; with P-tilde sup inside: 0.5000000000000763
+(9) lhs/rhs for k=1..N: [8.45775393e-27 1.37834234e-26 5.88254785e-26 2.15098487e-25]  with the sharper right side 2 eps r0 k^-3/2: [1.00749492e-22 1.64189325e-22 7.00734155e-22 2.56227166e-21]
+reality of P(t): 2.1074179727686992e-18
+conjugacy (mu=0.1):  E1=|(N+P)(Xi q) - (N+P(1))(q)|,  E0=|(N+P)(q)-(N+P(1))(q)|
+   amp 0.8: E1=2.252e-03  E0=1.893e-01 
+   amp 0.4: E1=2.021e-06  E0=6.586e-03  order of E1 ~ 10.12 (expected 10)
+   amp 0.2: E1=1.952e-09  E0=3.296e-04  order of E1 ~ 10.02 (expected 10)
+symplectic defect |J^T Om J - Om| = 5.2024964336538915e-09   |J-1| = 0.000469537927982877
+fast quartic coefficients: |P(1)|/|P(0)| 8.669629210884935e-07  e^{-|D|}: 8.669617883349915e-07

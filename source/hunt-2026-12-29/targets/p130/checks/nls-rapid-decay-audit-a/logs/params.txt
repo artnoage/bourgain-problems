@@ -1,0 +1,10 @@
+sup|lambda_j-j^2| = 10.39, sup_j sum_i sup(|d lambda_j/dv_i|+|d lambda_j/dv_i'|) = 8.24  (sampled)
+row sums |B-1|+|B'| at the first sample, j=1..12: [3.711 4.744 5.291 4.054 3.716 3.829 3.317 2.685 2.355 2.085 1.883 1.708]
+||E|| = 4.051702754170726  (so 1+E is not a small perturbation of 1)
+  J_*=2: max_j |sum(e d+e' d')lambda_j - eps_j| = 2.7919 (needs <= 1/8, 1/16 at the centre), max|e| = 1.19
+  J_*=4: max_j |sum(e d+e' d')lambda_j - eps_j| = 2.2574 (needs <= 1/8, 1/16 at the centre), max|e| = 1.32
+  J_*=8: max_j |sum(e d+e' d')lambda_j - eps_j| = 1.4128 (needs <= 1/8, 1/16 at the centre), max|e| = 1.70
+  J_*=12: max_j |sum(e d+e' d')lambda_j - eps_j| = 0.8690 (needs <= 1/8, 1/16 at the centre), max|e| = 1.87
+  J_*=16: max_j |sum(e d+e' d')lambda_j - eps_j| = 0.6350 (needs <= 1/8, 1/16 at the centre), max|e| = 1.92
+Lemma 3(b): C0=24.0; J_n=5; ratio  P(|l.omega|<=chi | B)/(16 C0^2 2^m chi), chi = 2^-m/20, linearised frequencies, resonant centre
+   max over 400 vectors l of P/(2^m chi) = 1.224;  bound 16 C0^2 = 9216

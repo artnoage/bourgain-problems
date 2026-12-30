@@ -786,7 +786,7 @@ If two of these tori have a common point \(u_0\), they are equal: bounded soluti
 
 2. *The coefficients \(\langle\psi_j,u(t)\rangle\).* See Section 1.3: the estimate \(\frac12I_j^{1/2}\le|\langle\psi_j,u(t)\rangle|\le2I_j^{1/2}\) for all \(t\) is not claimed for large \(j\). It holds in the coordinates \(q'\) of (vi).
 
-3. *Smooth and analytic potentials.* The proof needs the lower bound \(\kappa_i\ge c_0i^{-K}\) for some \(K\), so that a typical \(V_v\) has only finitely many derivatives. \(K\) is arbitrary, but \(M\) has to be large compared with \(K\). If \(\kappa_i\) decays faster than every power, the proof gives nothing for polynomially decaying actions.
+3. *Smooth and analytic potentials.* The proof needs the lower bound \(\kappa_i\ge c_0i^{-K}\) for some \(K\), so that a typical \(V_v\) has only finitely many derivatives. \(K\) is arbitrary, but \(M\) has to be large compared with \(K\). If \(\kappa_i\) decays faster than every power, the proof gives nothing for polynomially decaying actions. *Added later on 30 December 2026:* for such potentials, among them random real analytic ones, tori whose actions decrease at an explicit faster rate are constructed in `ADDENDUM-NLS-RAPID-DECAY.md`.
 
 4. *Large potentials.* \(\|V_v\|_\infty\) is smaller than an absolute constant. (This is used for (H1) and for the large divisors.) *Added later on 30 December 2026:* this condition is removed in `ADDENDUM-NLS-RANDOM-POTENTIAL.md`.
 

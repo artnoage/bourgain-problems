@@ -1,0 +1,14 @@
+J=3 N=60: |L_n(c)| - (|e_1|+1) max = 0; largest |L_n(c)| = 5 at (q1,e1)=(0, 1920); class (0,0) contains [()]
+    a<=2: max number of classes of level n+1 in a class of level n: 3 <= J'+1 = 11
+J=5 N=80: |L_n(c)| - (|e_1|+1) max = 0; largest |L_n(c)| = 7 at (q1,e1)=(0, 1440); class (0,0) contains [()]
+    a<=2: max number of classes of level n+1 in a class of level n: 4 <= J'+1 = 21
+J=4 N=40: |L_n(c)| - (|e_1|+1) max = 0; largest |L_n(c)| = 4 at (q1,e1)=(2, 1625); class (0,0) contains [()]
+    a<=2: max number of classes of level n+1 in a class of level n: 4 <= J'+1 = 31
+J=2, J'=5, N=14, a=3: max number of classes 6 <= (3J')^3 = 3375
+J=3, J'=6, N=12, a=3: max number of classes 3 <= (3J')^3 = 5832
+weights, (G) theta=1.5, J=11:
+   quotient: deviation from the formula 6.0e-16; max log(quotient) = -7.324e-07 (<=0); a>=3: max log(quotient*2^((a-2)m/5)) = -2.246e+01 (<=0)
+weights, (G) theta=1.9, J=7:
+   quotient: deviation from the formula 5.4e-16; max log(quotient) = -3.662e-07 (<=0); a>=3: max log(quotient*2^((a-2)m/5)) = -4.526e+02 (<=0)
+weights, (L) sigma=1.5, J=20:
+   quotient: deviation from the formula 4.3e-16; max log(quotient) = -7.324e-07 (<=0); a>=3: max log(quotient*2^((a-2)m/5)) = -5.835e+01 (<=0)

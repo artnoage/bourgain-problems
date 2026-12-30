@@ -1,0 +1,26 @@
+monomials 2919 triples 325248 fast 940 C0 1.5 A 9.0
+dense      eps=0.125: max_t Y/eps = 1.000000, largest increment -1.68e-11
+dense      eps=0.5: max_t Y/eps = 1.000000, largest increment -3.15e-11
+dense      eps=1.0: max_t Y/eps = 1.000000, largest increment -4.12e-11
+dense      eps=1.5: max_t Y/eps = 1.000000, largest increment -4.16e-10
+fast only  eps=0.125: max_t Y/eps = 1.000000, largest increment -6.86e-17
+fast only  eps=0.5: max_t Y/eps = 1.000000, largest increment -3.12e-16
+fast only  eps=1.0: max_t Y/eps = 1.000000, largest increment -2.77e-16
+fast only  eps=1.5: max_t Y/eps = 1.000000, largest increment -1.86e-15
+few        eps=0.125: max_t Y/eps = 1.000000, largest increment -1.43e-15
+few        eps=0.5: max_t Y/eps = 1.000000, largest increment -1.36e-13
+few        eps=1.0: max_t Y/eps = 1.000000, largest increment -4.25e-14
+few        eps=1.5: max_t Y/eps = 1.000000, largest increment -1.82e-11
+low modes  eps=0.125: max_t Y/eps = 1.000000, largest increment -1.61e-11
+low modes  eps=0.5: max_t Y/eps = 1.000000, largest increment -1.15e-10
+low modes  eps=1.0: max_t Y/eps = 1.000000, largest increment -6.68e-10
+low modes  eps=1.5: max_t Y/eps = 1.000000, largest increment -1.69e-10
+smaller A (monotonicity must fail at some point if the inequality has content):
+  A=9.0: max Y/eps = 1.0000
+  A=6: max Y/eps = 1.0000
+  A=4: max Y/eps = 1.0000
+  A=3: max Y/eps = 1.0000
+  A=2: max Y/eps = 1.0000
+  A=1: max Y/eps = 1.0000
+  A=0.5: max Y/eps = 1.1325
+  A=0: max Y/eps = 14.5195

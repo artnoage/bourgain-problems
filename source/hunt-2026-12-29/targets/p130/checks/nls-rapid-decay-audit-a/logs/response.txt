@@ -1,0 +1,7 @@
+C0 = 1.461  monomials 3577  fast 2210  triples 178380
+n=3: forcing/(n^2 I_n) before: 6.591e-03   after: 6.591e-03   (fast part after: 0.000e+00; slow monomials among them: 12)
+n=4: forcing/(n^2 I_n) before: 4.255e-02   after: 1.329e-03   (fast part after: 1.129e-07; slow monomials among them: 16)
+n=5: forcing/(n^2 I_n) before: 3.181e-01   after: 8.722e-04   (fast part after: 6.831e-09; slow monomials among them: 24)
+n=6: forcing/(n^2 I_n) before: 2.339e+00   after: 6.300e-04   (fast part after: 3.344e-09; slow monomials among them: 32)
+e^{|e|/4}|P_g(1)| / max|P(0)| for |g|=4, 6: [6.279483371890079, 0.03643660046235733]
+the same with e^{|e|/2}: [76.49976825438877, 1.9893709787415186]
