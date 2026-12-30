@@ -1,0 +1,13 @@
+(a),(b): (D,N,density,s0,reps) -> boundary points tested, bad ones among them (must be 0), samples skipped (cluster too large)
+(2, 61, 0.05, 4, 60) (2745, 0, 0)
+(2, 61, 0.2, 4, 60) (4783, 0, 0)
+(2, 81, 0.3, 5, 40) (8160, 0, 2)
+(3, 25, 0.03, 2, 30) (9291, 0, 0)
+(3, 31, 0.06, 2, 20) (11473, 0, 1)
+control with nearest-neighbour clusters (bad boundary points must occur): (4372, 326, 0)
+(c),(d),(e): (D,N,density,N0,reps) -> max over x of |x| - 2*5^D T(x)
+(2, 41, 0.1, 7, 5) 1
+(2, 41, 0.3, 5, 5) 3
+(3, 15, 0.05, 4, 4) 2
+(3, 15, 0.3, 3, 3) 7
+ALL CHECKS PASSED

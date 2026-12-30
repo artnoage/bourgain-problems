@@ -319,7 +319,7 @@ So for \(m\le R^{1/2}\) the number \(\log\frac1\kappa\) in Proposition 1 has to 
 *Not settled:*
 
 - whether the maximum stays away from 0, and whether \(\mathcal D(t)=\nu^{1/2}X_2(t)\) is \(o(t)\) for all data; see the discussions in [G, 9.2] and [M, Section 7];
-- dimension \(D\ge2\): the proof of Proposition 1 uses the transfer matrices of the one-dimensional equation. For \(D\ge2\) the results of [G] and [M] are not changed by this note;
+- dimension \(D\ge2\): the proof of Proposition 1 uses the transfer matrices of the one-dimensional equation. For \(D\ge2\) the results of [G] and [M] are not changed by this note (better exponents are now in `NOTE-HIGHER-DIMENSIONS.md`);
 - potentials without a bounded density, or with unbounded support;
 - the factor \(\log m\) in Proposition 1, if \(\log R\) is smaller than \(m\) (see Sections 3.4 and 5.1). (For this point, and for the previous one if the distribution is Hölder continuous, see now `NOTE-SHARP-DENOMINATORS.md`.)
 
