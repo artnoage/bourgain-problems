@@ -1,0 +1,6 @@
+===== lemma75_lattice.py
+subspaces tested: 406435  minimal slack: 0  (claim: >=0; equality cases: 8122)
+(exit code 0)
+===== box_examples.py
+worst slacks (must be >= -o(1)): {'7.3a': 0.0088, '7.4': np.float64(-0.0172), '7.6': np.float64(0.0009), '7.12': np.float64(-0.0062), '7.10': np.float64(0.0043)}  violations beyond tol: 0
+(exit code 0)

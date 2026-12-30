@@ -1,0 +1,126 @@
+identities (2.2), 3.5, 5.4: failures 0 of 4000 (exact rational arithmetic)
+Lemma 2.5(a): max of C_i|x_i|-sum|x_j| = 6.661338147750939e-16 (must be <= 0)
+Lemma 2.5(b): max |z-z'|/(|w-w'|+|g-g'|/(C_i b)) = 2.1035564618322757 (must be bounded)
+Lemma 2.5(c): min of D.BD'/(b/4) = 1.6983367779761225 (must be >= 1)
+---- test2
+q=1.2 kappa_0=0.0 w=0.600 eta=0.006 c1'=0.08333333333333334: (4.1) residual 3.0e-17, max|H|/u 0.536 (<=2), finite-difference error 3.6e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.1803 (must be >0), inside B -0.120 (may be <0), share of B 0.39
+q=1.5 kappa_0=0.0 w=0.750 eta=0.0046875 c1'=0.041666666666666664: (4.1) residual 2.2e-17, max|H|/u 0.407 (<=2), finite-difference error 9.4e-06
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.1407 (must be >0), inside B -0.375 (may be <0), share of B 0.46
+q=1.8 kappa_0=0.0 w=0.900 eta=0.0022499999999999994 c1'=0.013888888888888885: (4.1) residual 3.0e-18, max|H|/u 0.681 (<=2), finite-difference error 6.7e-06
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0676 (must be >0), inside B -0.720 (may be <0), share of B 0.54
+q=1.9 kappa_0=0.0 w=0.950 eta=0.001187500000000001 c1'=0.006578947368421059: (4.1) residual 8.9e-19, max|H|/u 0.634 (<=2), finite-difference error 4.8e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0357 (must be >0), inside B -0.855 (may be <0), share of B 0.58
+q=1.96 kappa_0=0.0 w=0.980 eta=0.0004900000000000004 c1'=0.0025510204081632677: (4.1) residual 1.4e-19, max|H|/u 0.667 (<=2), finite-difference error 3.4e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0147 (must be >0), inside B -0.941 (may be <0), share of B 0.60
+q=1.5 kappa_0=0.2 w=0.938 eta=0.00146484375 c1'=0.008333333333333333: (4.1) residual 2.4e-18, max|H|/u 0.473 (<=2), finite-difference error 5.5e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0445 (must be >0), inside B -0.819 (may be <0), share of B 0.55
+q=1.2 kappa_0=0.35 w=0.923 eta=0.0017751479289940843 c1'=0.010416666666666675: (4.1) residual 2.5e-18, max|H|/u 0.653 (<=2), finite-difference error 4.1e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0535 (must be >0), inside B -0.781 (may be <0), share of B 0.56
+q=1.05 kappa_0=0.45 w=0.955 eta=0.0010847107438016544 c1'=0.0059523809523809625: (4.1) residual 4.2e-19, max|H|/u 0.387 (<=2), finite-difference error 1.6e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0327 (must be >0), inside B -0.867 (may be <0), share of B 0.58
+---- test2b
+q=1.2 kappa_0=0.0 w=0.600 eta=0.006 c1'=0.08333333333333334: (4.1) residual 3.0e-17, max|H|/u 0.536 (<=2), finite-difference error 3.6e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.1803 (must be >0), inside B -0.120 (may be <0), share of B 0.39
+q=1.5 kappa_0=0.0 w=0.750 eta=0.0046875 c1'=0.041666666666666664: (4.1) residual 2.2e-17, max|H|/u 0.407 (<=2), finite-difference error 9.4e-06
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.1407 (must be >0), inside B -0.375 (may be <0), share of B 0.46
+q=1.8 kappa_0=0.0 w=0.900 eta=0.0022499999999999994 c1'=0.013888888888888885: (4.1) residual 3.0e-18, max|H|/u 0.681 (<=2), finite-difference error 6.7e-06
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0676 (must be >0), inside B -0.720 (may be <0), share of B 0.54
+q=1.9 kappa_0=0.0 w=0.950 eta=0.001187500000000001 c1'=0.006578947368421059: (4.1) residual 8.9e-19, max|H|/u 0.634 (<=2), finite-difference error 4.8e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0357 (must be >0), inside B -0.855 (may be <0), share of B 0.58
+q=1.96 kappa_0=0.0 w=0.980 eta=0.0004900000000000004 c1'=0.0025510204081632677: (4.1) residual 1.4e-19, max|H|/u 0.667 (<=2), finite-difference error 3.4e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0147 (must be >0), inside B -0.941 (may be <0), share of B 0.60
+q=1.5 kappa_0=0.2 w=0.938 eta=0.00146484375 c1'=0.008333333333333333: (4.1) residual 2.4e-18, max|H|/u 0.473 (<=2), finite-difference error 5.5e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0445 (must be >0), inside B -0.819 (may be <0), share of B 0.55
+q=1.2 kappa_0=0.35 w=0.923 eta=0.0017751479289940843 c1'=0.010416666666666675: (4.1) residual 2.5e-18, max|H|/u 0.653 (<=2), finite-difference error 4.1e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0535 (must be >0), inside B -0.781 (may be <0), share of B 0.56
+q=1.05 kappa_0=0.45 w=0.955 eta=0.0010847107438016544 c1'=0.0059523809523809625: (4.1) residual 4.2e-19, max|H|/u 0.387 (<=2), finite-difference error 1.6e-05
+     min of (d_t-Lap)Psi/(Phi D^2/t): outside B 0.0327 (must be >0), inside B -0.867 (may be <0), share of B 0.58
+max relative error of the formula for (d_t-Lap)Psi0: 3.9977646392129967e-16
+---- test2c
+q=1.2 k0=0.0 w=0.600: residual of (4.1) with J: 4.2e-16; max|J|/u=2.524 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.118 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 3.03
+q=1.5 k0=0.0 w=0.750: residual of (4.1) with J: 3.7e-16; max|J|/u=2.718 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.370 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 15.01
+q=1.8 k0=0.0 w=0.900: residual of (4.1) with J: 3.9e-16; max|J|/u=2.476 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.715 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 60.06
+q=1.9 k0=0.0 w=0.950: residual of (4.1) with J: 2.9e-16; max|J|/u=2.378 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.827 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 88.95
+q=1.5 k0=0.2 w=0.938: residual of (4.1) with J: 2.3e-16; max|J|/u=2.648 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.791 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 46.94
+q=1.2 k0=0.35 w=0.923: residual of (4.1) with J: 2.2e-16; max|J|/u=2.429 (<= pi C_i); min E/(Phi D^2/t) outside B = -0.513 (may be <0 now); C_3 needed for c_2=w(1-w)/4: 11.39
+---- test3
+dim=2 ratio=4 depth= 4: visits of A_- per layer 1 (<=1), max sum x_A 0.9649 (<= 1.1931), slab mass/omega 1.000, layers used 11
+dim=2 ratio=4 depth= 8: visits of A_- per layer 1 (<=1), max sum x_A 1.0707 (<= 1.1931), slab mass/omega 1.544, layers used 23
+dim=2 ratio=4 depth=16: visits of A_- per layer 1 (<=1), max sum x_A 1.0767 (<= 1.1931), slab mass/omega 1.852, layers used 35
+dim=2 ratio=4 depth=32: visits of A_- per layer 1 (<=1), max sum x_A 1.0814 (<= 1.1931), slab mass/omega 1.644, layers used 37
+dim=2 ratio=8 depth= 4: visits of A_- per layer 1 (<=1), max sum x_A 0.9933 (<= 1.1931), slab mass/omega 1.000, layers used 9
+dim=2 ratio=8 depth= 8: visits of A_- per layer 1 (<=1), max sum x_A 1.0235 (<= 1.1931), slab mass/omega 1.706, layers used 27
+dim=2 ratio=8 depth=16: visits of A_- per layer 1 (<=1), max sum x_A 1.1151 (<= 1.1931), slab mass/omega 1.068, layers used 31
+dim=2 ratio=8 depth=32: visits of A_- per layer 1 (<=1), max sum x_A 1.1034 (<= 1.1931), slab mass/omega 1.561, layers used 36
+dim=3 ratio=4 depth= 4: visits of A_- per layer 1 (<=1), max sum x_A 1.0259 (<= 1.1931), slab mass/omega 1.279, layers used 10
+dim=3 ratio=4 depth= 8: visits of A_- per layer 1 (<=1), max sum x_A 1.0101 (<= 1.1931), slab mass/omega 1.797, layers used 26
+dim=3 ratio=4 depth=16: visits of A_- per layer 1 (<=1), max sum x_A 1.0708 (<= 1.1931), slab mass/omega 1.889, layers used 31
+dim=3 ratio=4 depth=32: visits of A_- per layer 1 (<=1), max sum x_A 1.0934 (<= 1.1931), slab mass/omega 1.880, layers used 37
+---- test4
+D: min ratio (|X|>=2) to (P1+P2)/2: 1.0969 (>=1);  min ratio to P1 min(1,X^2): 0.2926 (>0)
+B: Loomis-Whitney type data (E_j=e_j^perp, p_j=w), plus spanning vectors in general position
+   n=3 w=0.45: lambda_min(A)=1.000, lowest eigenvalue of A^-1-sum p'Q (scaled) 5.0e-02 (>=0 up to rounding), form (ii) >= 0.0450 (>0)
+   n=3 w=0.45: lambda_min(A)=0.058, lowest eigenvalue of A^-1-sum p'Q (scaled) -1.4e-08 (>=0 up to rounding), form (ii) >= 0.0018 (>0)
+   n=3 w=0.49: lambda_min(A)=1.000, lowest eigenvalue of A^-1-sum p'Q (scaled) 1.0e-02 (>=0 up to rounding), form (ii) >= 0.0098 (>0)
+   n=3 w=0.49: lambda_min(A)=0.175, lowest eigenvalue of A^-1-sum p'Q (scaled) -3.8e-09 (>=0 up to rounding), form (ii) >= 0.0011 (>0)
+   n=4 w=0.3: lambda_min(A)=1.000, lowest eigenvalue of A^-1-sum p'Q (scaled) 5.0e-02 (>=0 up to rounding), form (ii) >= 0.0300 (>0)
+   n=4 w=0.3: lambda_min(A)=0.156, lowest eigenvalue of A^-1-sum p'Q (scaled) 4.7e-05 (>=0 up to rounding), form (ii) >= 0.0028 (>0)
+   n=4 w=0.33: lambda_min(A)=1.000, lowest eigenvalue of A^-1-sum p'Q (scaled) 5.0e-03 (>=0 up to rounding), form (ii) >= 0.0033 (>0)
+   n=4 w=0.33: lambda_min(A)=0.000, lowest eigenvalue of A^-1-sum p'Q (scaled) 1.5e-08 (>=0 up to rounding), form (ii) >= 0.0000 (>0)
+C: Lemma 4.6(b), random non-negative polynomials on R^d, P(0)=1, |grad P(0)|>=a
+   d=1 a=0.5 R=40: smallest observed share 0.00 (must be >=3/4 for R>=R(d_0,a))
+   d=1 a=0.5 R=400: smallest observed share 0.20 (must be >=3/4 for R>=R(d_0,a))
+   d=1 a=0.5 R=4000: smallest observed share 0.74 (must be >=3/4 for R>=R(d_0,a))
+   d=1 a=0.1 R=1000: smallest observed share 0.00 (must be >=3/4 for R>=R(d_0,a))
+   d=1 a=0.1 R=10000: smallest observed share 0.26 (must be >=3/4 for R>=R(d_0,a))
+   d=1 a=0.1 R=100000: smallest observed share 0.74 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.5 R=40: smallest observed share 0.00 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.5 R=400: smallest observed share 0.17 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.5 R=4000: smallest observed share 0.70 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.1 R=1000: smallest observed share 0.00 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.1 R=10000: smallest observed share 0.33 (must be >=3/4 for R>=R(d_0,a))
+   d=2 a=0.1 R=100000: smallest observed share 0.71 (must be >=3/4 for R>=R(d_0,a))
+
+---- test5
+(output of the run at 20:25-20:31 UTC)
+C_i=    1 alpha=0: best constant with v:     53.912   without v: 66.447
+C_i=    1 alpha=1: best constant with v:    20878.0   without v: 7.4798e+8
+C_i=    1 alpha=4: best constant with v:    56982.0   without v: 4.9261e+11
+C_i= 1e-2 alpha=0: best constant with v:     55.128   without v: 66.31
+C_i= 1e-2 alpha=1: best constant with v:    12549.0   without v: 2.5557e+10
+C_i= 1e-2 alpha=4: best constant with v:    11109.0   without v: 3.7677e+11
+C_i= 1e-4 alpha=0: best constant with v:     53.552   without v: 66.199
+C_i= 1e-4 alpha=1: best constant with v:    11321.0   without v: 2.3032e+14
+C_i= 1e-4 alpha=4: best constant with v:    78648.0   without v: 7.6516e+14
+C_i= 1e-6 alpha=0: best constant with v:      53.39   without v: 66.578
+C_i= 1e-6 alpha=1: best constant with v:    11848.0   without v: 9.3972e+8
+C_i= 1e-6 alpha=4: best constant with v:    93896.0   without v: 5.4973e+16
+C_i= 1e-8 alpha=0: best constant with v:     53.843   without v: 66.599
+C_i= 1e-8 alpha=1: best constant with v:     3814.1   without v: 4.0719e+14
+C_i= 1e-8 alpha=4: best constant with v:    42732.0   without v: 2.0829e+13
+
+---- test6 aligned
+aligned family, w=0.4: prediction without averaging T^0.100, with averaging bounded
+   T=1e+00: max ratio with k_T:   0.9793     without averaging:      1.003   T^((Nw-1)/2)=1.00
+   T=1e+02: max ratio with k_T:   0.8237     without averaging:      1.501   T^((Nw-1)/2)=1.58
+   T=1e+04: max ratio with k_T:   0.5427     without averaging:      2.075   T^((Nw-1)/2)=2.51
+   T=1e+06: max ratio with k_T:   0.3037     without averaging:      2.665   T^((Nw-1)/2)=3.98
+   T=1e+08: max ratio with k_T:   0.0855     without averaging:      1.782   T^((Nw-1)/2)=6.31
+aligned family, w=0.45: prediction without averaging T^0.175, with averaging bounded
+   T=1e+00: max ratio with k_T:   1.0391     without averaging:      1.306   T^((Nw-1)/2)=1.00
+   T=1e+02: max ratio with k_T:   1.1028     without averaging:      2.231   T^((Nw-1)/2)=2.24
+   T=1e+04: max ratio with k_T:   0.7855     without averaging:      4.261   T^((Nw-1)/2)=5.01
+   T=1e+06: max ratio with k_T:   0.5620     without averaging:      7.850   T^((Nw-1)/2)=11.22
+   T=1e+08: max ratio with k_T:   0.1171     without averaging:      4.649   T^((Nw-1)/2)=25.12
+---- test6 random family (first version of the script, 60 random triples per T)
+w=0.4 : T=1e-2 .. 1e8 : max ratio with k_T 0.987 0.501 0.055 0.041 0.001 0.000
+w=0.45: T=1e-2 .. 1e8 : max ratio with k_T 0.924 0.565 0.299 0.031 0.061 0.011
+
+---- test7 integrated energy inequality (4.5), exponentials times mixtures of Gaussians, n=3, r=N=2, 20 random systems per line
+q=1.2 kappa_0=0.0 w=0.60 waves (4.1): max ratio    1.295, median  1.171; max ratio0      3.56; max E/int Phi(t1)    2.51; log10(t2/t1) from 3.8 to 8.1
+q=1.5 kappa_0=0.0 w=0.75 waves (4.1): max ratio    1.382, median  1.247; max ratio0      4.12; max E/int Phi(t1)    1.95; log10(t2/t1) from 3.6 to 9.3
+q=1.8 kappa_0=0.0 w=0.90 waves (4.1): max ratio    1.568, median  1.346; max ratio0      5.27; max E/int Phi(t1)    1.50; log10(t2/t1) from 3.7 to 9.2
+q=1.5 kappa_0=0.2 w=0.94 waves (4.1): max ratio    1.491, median  1.323; max ratio0      5.56; max E/int Phi(t1)    1.54; log10(t2/t1) from 3.8 to 8.5
+q=1.5 kappa_0=0.0 w=0.75 CONTROL, no (4.1): max ratio    2.831, median  1.476; max ratio0      7.32; max E/int Phi(t1)    3.82; log10(t2/t1) from 3.8 to 9.4
+q=1.8 kappa_0=0.0 w=0.90 CONTROL, no (4.1): max ratio    9.062, median  1.706; max ratio0     24.47; max E/int Phi(t1)    9.38; log10(t2/t1) from 3.5 to 8.4

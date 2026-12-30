@@ -1,0 +1,355 @@
+===== sec65_symbolic.py
+n=3 r=1 i=1 symbolic=True seed=0 time=0.2s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    B_new e_3 = e_3 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    quadratic part of w_new : True
+   ALL OK
+n=3 r=2 i=1 symbolic=True seed=0 time=3.2s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=3 r=2 i=2 symbolic=True seed=0 time=3.2s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=2 i=1 symbolic=False seed=0 time=1.8s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    B_new e_4 = e_4 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=3 i=1 symbolic=False seed=0 time=9.6s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    gradient index 4 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    linear part of w_new, index 4 : True
+    (S3) gamma_new.v_new=0, index 4 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=2 i=2 symbolic=False seed=1 time=3.1s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    B_new e_4 = e_4 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=3 i=2 symbolic=False seed=1 time=9.5s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    gradient index 4 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    linear part of w_new, index 4 : True
+    (S3) gamma_new.v_new=0, index 4 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=2 i=1 symbolic=False seed=2 time=3.3s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    B_new e_4 = e_4 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=3 i=3 symbolic=False seed=2 time=10.2s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    gradient index 4 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    linear part of w_new, index 4 : True
+    (S3) gamma_new.v_new=0, index 4 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=2 i=2 symbolic=False seed=3 time=3.3s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    B_new e_4 = e_4 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    quadratic part of w_new : True
+   ALL OK
+n=4 r=3 i=1 symbolic=False seed=3 time=9.8s
+    P v_new = R^2 v : True
+    B_new v_new = 0 : True
+    gradient index 1 : True
+    gradient index 2 : True
+    gradient index 3 : True
+    gradient index 4 : True
+    linear part of w_new, index 1 : True
+    (S3) gamma_new.v_new=0, index 1 : True
+    linear part of w_new, index 2 : True
+    (S3) gamma_new.v_new=0, index 2 : True
+    linear part of w_new, index 3 : True
+    (S3) gamma_new.v_new=0, index 3 : True
+    linear part of w_new, index 4 : True
+    (S3) gamma_new.v_new=0, index 4 : True
+    quadratic part of w_new : True
+   ALL OK
+OVERALL True
+(exit code 0)
+===== sec65_chain.py
+n= 3  rank: (smallest nonzero eigenvalue of B, largest eigenvalue) over 120 random chains: {2: (0.5, 1.0), 3: (0.13875, 0.92)}
+n= 4  rank: (smallest nonzero eigenvalue of B, largest eigenvalue) over 120 random chains: {2: (0.5, 1.0), 3: (0.16398, 1.0), 4: (0.10717, 1.2)}
+n= 5  rank: (smallest nonzero eigenvalue of B, largest eigenvalue) over 120 random chains: {2: (0.5, 1.0), 3: (0.16037, 1.0), 4: (0.1089, 1.32), 5: (0.10674, 2.28)}
+n= 6  rank: (smallest nonzero eigenvalue of B, largest eigenvalue) over 120 random chains: {2: (0.5, 1.0), 3: (0.14899, 1.0), 4: (0.09469, 1.15), 5: (0.08964, 1.98), 6: (0.08266, 7.12)}
+[(2, ['1.0', '1.0'], '0.0', '0.5', '1.0', '1.144', '2.288'), (3, ['0.000299', '1.0', '1.0'], '-1.22e-62', '0.25788', '1.0', '1.144', '2.288'), (4, ['3.81e-9', '1.0', '1.27e-5', '1.0'], '-4.36e-62', '0.15324', '0.8168', '1.248', '2.474')]
+(exit code 0)
+===== chain_points.py
+|d0|                                     1.367
+|d0_V| min                               0.3049
+|H_V| min                                0.6098
+identity g_new                           0
+identity w_new                           4.615e-239
+|w_new|/(eps s'^2)                       0.9999
+|g_new|/delta                            2.377
+|Z-Z0|/(delta+eps)                       0.4459
+|n.dz|/(delta+eps)                       0.3268
+|g_new.v_new|                            0
+|dz|/(R|dZ|) (W3)                        2.461
+|B_new v_new|                            0
+lowest non-zero eigenvalue n=3           0.2033
+largest eigenvalue n=3                   4.687
+B e=e                                    0
+final number of C=1                      2
+lowest non-zero eigenvalue n=4           0.1689
+largest eigenvalue n=4                   6.448
+lowest non-zero eigenvalue n=5           0.147
+largest eigenvalue n=5                   14.71
+(exit code 0)
+===== sec65_second.py
+max error of the identities: 1.04e-101
+min of lambda_min^+(B_new)/(explicit bound): 1.326   (must be >=1);  max eigenvalue of B_new: 144.2
+max of |P|/R (step 5 of the second derivation; |(d0)_V|>0.2): 11.92
+(exit code 0)
+===== lp78.py
+3 1.25 w= 0.6625 (n-2)w= 0.6625 q1= 1.325  max failure margin t = -0.0
+3 1.25 w= 0.8125 (n-2)w= 0.8125 q1= 1.625  max failure margin t = -0.0
+3 1.25 w= 0.9625 (n-2)w= 0.9625 q1= 1.925  max failure margin t = -0.0
+3 1.5 w= 0.775 (n-2)w= 0.775 q1= 1.55  max failure margin t = -0.0
+3 1.5 w= 0.875 (n-2)w= 0.875 q1= 1.75  max failure margin t = -0.0
+3 1.5 w= 0.975 (n-2)w= 0.975 q1= 1.95  max failure margin t = -0.0
+3 1.9 w= 0.955 (n-2)w= 0.955 q1= 1.91  max failure margin t = -0.0
+3 1.9 w= 0.975 (n-2)w= 0.975 q1= 1.95  max failure margin t = -0.0
+3 1.9 w= 0.995 (n-2)w= 0.995 q1= 1.99  max failure margin t = -0.0
+3 1.99 w= 0.9955 (n-2)w= 0.9955 q1= 1.991  max failure margin t = -0.0
+3 1.99 w= 0.9975 (n-2)w= 0.9975 q1= 1.995  max failure margin t = -0.0
+3 1.99 w= 0.9995 (n-2)w= 0.9995 q1= 1.999  max failure margin t = -0.0
+4 1.125 w= 0.3875 (n-2)w= 0.775 q1= 1.1625  max failure margin t = -0.0
+4 1.125 w= 0.4375 (n-2)w= 0.875 q1= 1.3125  max failure margin t = -0.0
+4 1.125 w= 0.4875 (n-2)w= 0.975 q1= 1.4625  max failure margin t = -0.0
+4 1.25 w= 0.425 (n-2)w= 0.85 q1= 1.275  max failure margin t = -0.0
+4 1.25 w= 0.4583 (n-2)w= 0.9167 q1= 1.375  max failure margin t = 0.0
+4 1.25 w= 0.4917 (n-2)w= 0.9833 q1= 1.475  max failure margin t = 0.0
+4 1.45 w= 0.485 (n-2)w= 0.97 q1= 1.455  max failure margin t = -0.0
+4 1.45 w= 0.4917 (n-2)w= 0.9833 q1= 1.475  max failure margin t = -0.0
+4 1.45 w= 0.4983 (n-2)w= 0.9967 q1= 1.495  max failure margin t = -0.0
+4 1.495 w= 0.4985 (n-2)w= 0.997 q1= 1.4955  max failure margin t = -0.0
+4 1.495 w= 0.4992 (n-2)w= 0.9983 q1= 1.4975  max failure margin t = -0.0
+4 1.495 w= 0.4998 (n-2)w= 0.9997 q1= 1.4995  max failure margin t = 0.0
+5 1.0833333333333333 w= 0.2771 (n-2)w= 0.8313 q1= 1.1083  max failure margin t = 0.0
+5 1.0833333333333333 w= 0.3021 (n-2)w= 0.9062 q1= 1.2083  max failure margin t = -0.0
+5 1.0833333333333333 w= 0.3271 (n-2)w= 0.9812 q1= 1.3083  max failure margin t = -0.0
+5 1.1666666666666667 w= 0.2958 (n-2)w= 0.8875 q1= 1.1833  max failure margin t = -0.0
+5 1.1666666666666667 w= 0.3125 (n-2)w= 0.9375 q1= 1.25  max failure margin t = -0.0
+5 1.1666666666666667 w= 0.3292 (n-2)w= 0.9875 q1= 1.3167  max failure margin t = -0.0
+5 1.3 w= 0.3258 (n-2)w= 0.9775 q1= 1.3033  max failure margin t = 0.0
+5 1.3 w= 0.3292 (n-2)w= 0.9875 q1= 1.3167  max failure margin t = 0.0
+5 1.3 w= 0.3325 (n-2)w= 0.9975 q1= 1.33  max failure margin t = -0.0
+5 1.33 w= 0.3326 (n-2)w= 0.9978 q1= 1.3303  max failure margin t = 0.0
+5 1.33 w= 0.3329 (n-2)w= 0.9988 q1= 1.3317  max failure margin t = -0.0
+5 1.33 w= 0.3332 (n-2)w= 0.9998 q1= 1.333  max failure margin t = -0.0
+6 1.0625 w= 0.2162 (n-2)w= 0.865 q1= 1.0813  max failure margin t = -0.0
+6 1.0625 w= 0.2313 (n-2)w= 0.925 q1= 1.1562  max failure margin t = 0.0
+6 1.0625 w= 0.2462 (n-2)w= 0.985 q1= 1.2312  max failure margin t = -0.0
+6 1.125 w= 0.2275 (n-2)w= 0.91 q1= 1.1375  max failure margin t = -0.0
+6 1.125 w= 0.2375 (n-2)w= 0.95 q1= 1.1875  max failure margin t = -0.0
+6 1.125 w= 0.2475 (n-2)w= 0.99 q1= 1.2375  max failure margin t = -0.0
+6 1.225 w= 0.2455 (n-2)w= 0.982 q1= 1.2275  max failure margin t = -0.0
+6 1.225 w= 0.2475 (n-2)w= 0.99 q1= 1.2375  max failure margin t = -0.0
+6 1.225 w= 0.2495 (n-2)w= 0.998 q1= 1.2475  max failure margin t = 0.0
+6 1.2475 w= 0.2495 (n-2)w= 0.9982 q1= 1.2477  max failure margin t = -0.0
+6 1.2475 w= 0.2497 (n-2)w= 0.999 q1= 1.2488  max failure margin t = -0.0
+6 1.2475 w= 0.25 (n-2)w= 0.9998 q1= 1.2497  max failure margin t = -0.0
+(exit code 0)
+===== lp710.py
+n= 3 critical q= 2
+   q=1.2500  brackets: 0.7500,2.7500   min error t* = 0.294118  far=() i=0
+   q=1.9000  brackets: 0.1000,2.1000   min error t* = 0.023661  far=() i=0
+   q=1.9900  brackets: 0.0100,2.0100   min error t* = 0.002236  far=() i=0
+   q=1.9990  brackets: 0.0010,2.0010   min error t* = 0.000222  far=() i=0
+   q=2.0000  brackets: 0.0000,2.0000   min error t* = 0.000000  far=() i=0
+   q=2.0010  brackets: -0.0010,1.9990   min error t* = 0.000000  far=() i=0
+        solution c,x: [ 0.9998  0.9993  0.9997 -0.    ]  M: [0.000e+00 9.993e-01 7.000e-04 9.990e-01 0.000e+00 0.000e+00]
+   q=2.0100  brackets: -0.0100,1.9900   min error t* = 0.000000  far=() i=0
+   q=2.1000  brackets: -0.1000,1.9000   min error t* = 0.000000  far=() i=0
+n= 4 critical q= 3/2
+   q=1.1250  brackets: 0.7500,3.7500   min error t* = 0.329268  far=() i=0
+   q=1.4000  brackets: 0.2000,3.2000   min error t* = 0.066038  far=() i=0
+   q=1.4900  brackets: 0.0200,3.0200   min error t* = 0.006056  far=() i=0
+   q=1.4990  brackets: 0.0020,3.0020   min error t* = 0.000601  far=() i=0
+   q=1.5000  brackets: 0.0000,3.0000   min error t* = 0.000000  far=() i=0
+   q=1.5010  brackets: -0.0020,2.9980   min error t* = 0.000000  far=() i=0
+        solution c,x: [0.9987 1.     1.     0.996  0.    ]  M: [0.    0.012 0.988 0.    0.    1.    0.    0.    0.996 0.    0.    0.   ]
+   q=1.5100  brackets: -0.0200,2.9800   min error t* = 0.000000  far=() i=0
+   q=1.6000  brackets: -0.2000,2.8000   min error t* = 0.000000  far=() i=0
+n= 5 critical q= 4/3
+   q=1.0833  brackets: 0.7500,4.7500   min error t* = 0.343109  far=() i=0
+   q=1.2333  brackets: 0.3000,4.3000   min error t* = 0.115425  far=() i=0
+   q=1.3233  brackets: 0.0300,4.0300   min error t* = 0.010403  far=() i=0
+   q=1.3323  brackets: 0.0030,4.0030   min error t* = 0.001030  far=() i=0
+   q=1.3333  brackets: 0.0000,4.0000   min error t* = 0.000000  far=() i=0
+   q=1.3343  brackets: -0.0030,3.9970   min error t* = 0.000000  far=() i=0
+        solution c,x: [0.9978 1.     0.6142 0.8371 1.     0.5397]  M: [0.     0.     0.     1.     0.     0.6142 0.     0.     0.     0.
+ 0.     0.8371 0.     1.     0.     0.     0.     0.5397 0.     0.    ]
+   q=1.3433  brackets: -0.0300,3.9700   min error t* = 0.000000  far=() i=0
+   q=1.4333  brackets: -0.3000,3.7000   min error t* = 0.000000  far=() i=0
+n= 6 critical q= 5/4
+   q=1.0625  brackets: 0.7500,5.7500   min error t* = 0.350515  far=() i=0
+   q=1.1500  brackets: 0.4000,5.4000   min error t* = 0.168190  far=() i=0
+   q=1.2400  brackets: 0.0400,5.0400   min error t* = 0.015005  far=() i=0
+   q=1.2490  brackets: 0.0040,5.0040   min error t* = 0.001483  far=() i=0
+   q=1.2500  brackets: 0.0000,5.0000   min error t* = 0.000000  far=() i=0
+   q=1.2510  brackets: -0.0040,4.9960   min error t* = 0.000000  far=() i=0
+        solution c,x: [0.9968 0.9967 0.9967 0.854  0.9967 0.7114 0.4254]  M: [0.     0.     0.     0.     0.9967 0.     0.     0.     0.     0.9967
+ 0.     0.     0.     0.     0.854  0.     0.     0.     0.9967 0.
+ 0.     0.     0.7114 0.     0.     0.     0.     0.     0.     0.4254]
+   q=1.2600  brackets: -0.0400,4.9600   min error t* = 0.000000  far=() i=0
+   q=1.3500  brackets: -0.4000,4.6000   min error t* = 0.000000  far=() i=0
+(exit code 0)
+===== lemma75_sdp.py
+n=3 eta0=0.05 C_k=0.0: worst eps*=3.29e-04  (min eig A there 2.77e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[0. 1. 1.]
+n=3 eta0=0.05 C_k=0.01: worst eps*=3.29e-04  (min eig A there 2.77e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[0.01 1.   1.  ]
+n=3 eta0=0.05 C_k=0.05: worst eps*=3.28e-04  (min eig A there 2.76e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[0.05 1.   1.  ]
+n=3 eta0=0.05 C_k=0.2: worst eps*=3.29e-04  (min eig A there 2.75e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[0.2 1.  1. ]
+n=3 eta0=0.05 C_k=0.5: worst eps*=3.50e-04  (min eig A there 2.74e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[0.5 1.  1. ]
+n=3 eta0=0.05 C_k=1.0: worst eps*=1.20e-03  (min eig A there 2.60e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(2), np.int64(2)] v=[1. 1. 1.]
+n=4 eta0=0.05 C_k=0.0: worst eps*=1.46e-04  (min eig A there 2.01e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[0. 0. 1. 1.]
+n=4 eta0=0.05 C_k=0.01: worst eps*=9.28e-05  (min eig A there 1.28e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[0.01 1.   1.   0.  ]
+n=4 eta0=0.05 C_k=0.05: worst eps*=1.70e-04  (min eig A there 1.58e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[0.05 1.   0.   1.  ]
+n=4 eta0=0.05 C_k=0.2: worst eps*=7.67e-05  (min eig A there 9.39e-03) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[0.2 1.  0.  1. ]
+n=4 eta0=0.05 C_k=0.5: worst eps*=3.84e-04  (min eig A there 3.70e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[0.5 1.  1.  1. ]
+n=4 eta0=0.05 C_k=1.0: worst eps*=1.03e-03  (min eig A there 1.05e-01) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(3), np.int64(2)] v=[1. 1. 1. 1.]
+n=5 eta0=0.05 C_k=0.0: worst eps*=2.66e-04  (min eig A there 4.91e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[0. 1. 0. 1. 1.]
+n=5 eta0=0.05 C_k=0.01: worst eps*=1.86e-04  (min eig A there 3.51e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[0.01 1.   0.   1.   0.  ]
+n=5 eta0=0.05 C_k=0.05: worst eps*=1.96e-04  (min eig A there 3.39e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[0.05 0.   0.   1.   1.  ]
+n=5 eta0=0.05 C_k=0.2: worst eps*=2.36e-04  (min eig A there 3.95e-02) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[0.2  1.   0.06 1.   0.69]
+n=5 eta0=0.05 C_k=0.5: worst eps*=5.77e-04  (min eig A there 1.07e-01) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[0.5  1.   0.97 1.   0.  ]
+n=5 eta0=0.05 C_k=1.0: worst eps*=6.77e-04  (min eig A there 1.08e-01) dims of N_j [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(2)] v=[1.   1.   0.19 1.   1.  ]
+(exit code 0)
+===== params_explicit.py
+n=3 q=1.1000 (critical 2.0000): eta = 2^-6 works
+n=3 q=1.5000 (critical 2.0000): eta = 2^-7 works
+n=3 q=1.9000 (critical 2.0000): eta = 2^-10 works
+n=3 q=1.9900 (critical 2.0000): eta = 2^-13 works
+n=4 q=1.0500 (critical 1.5000): eta = 2^-8 works
+n=4 q=1.2500 (critical 1.5000): eta = 2^-9 works
+n=4 q=1.4500 (critical 1.5000): eta = 2^-11 works
+n=4 q=1.4950 (critical 1.5000): eta = 2^-15 works
+n=5 q=1.0333 (critical 1.3333): eta = 2^-9 works
+n=5 q=1.1667 (critical 1.3333): eta = 2^-10 works
+n=5 q=1.3000 (critical 1.3333): eta = 2^-12 works
+n=5 q=1.3300 (critical 1.3333): eta = 2^-16 works
+n=6 q=1.0250 (critical 1.2500): eta = 2^-10 works
+n=6 q=1.1250 (critical 1.2500): eta = 2^-11 works
+n=6 q=1.2250 (critical 1.2500): eta = 2^-13 works
+n=6 q=1.2475 (critical 1.2500): eta = 2^-17 works
+(exit code 0)
+===== example_sec8.py
+all inequalities of Section 7 true for the example: True
+(exit code 0)
+===== example_far.py
+n 3 C_k 0.0  min |(B D) orthogonal to e_k| = 0.261
+n 3 C_k 0.001  min |(B D) orthogonal to e_k| = 0.2606
+n 3 C_k 0.01  min |(B D) orthogonal to e_k| = 0.2608
+n 4 C_k 0.0  min |(B D) orthogonal to e_k| = 0.2721
+n 4 C_k 0.001  min |(B D) orthogonal to e_k| = 0.2653
+n 4 C_k 0.01  min |(B D) orthogonal to e_k| = 0.2714
+n 5 C_k 0.0  min |(B D) orthogonal to e_k| = 0.2779
+n 5 C_k 0.001  min |(B D) orthogonal to e_k| = 0.2888
+n 5 C_k 0.01  min |(B D) orthogonal to e_k| = 0.2838
+n 6 C_k 0.0  min |(B D) orthogonal to e_k| = 0.3112
+n 6 C_k 0.001  min |(B D) orthogonal to e_k| = 0.2857
+n 6 C_k 0.01  min |(B D) orthogonal to e_k| = 0.326
+(exit code 0)
