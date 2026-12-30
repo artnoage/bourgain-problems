@@ -88,7 +88,7 @@
 
 \author{Curated by Paata Ivanisvili}
 
-\date{29 December 2026}
+\date{30 December 2026}
 
 \subjclass[2020]{Primary 42B15; Secondary 42B10, 35K05}
 
@@ -111,7 +111,7 @@ where $\theta$ runs through $\frac12\delta^{1/2}\Z^{n-1}\cap[-\frac12,\frac12]^{
 \begin{equation}\label{eq:BD3}
 \norm f_{L^p(\R^n)}\le C_\eps\,\delta^{-\eps}\Bigl(\sum_\theta\norm{f_\theta}_{L^p(\R^n)}^2\Bigr)^{1/2},\qquad2\le p<\frac{2(n+1)}{n-1},
 \end{equation}
-for all $\eps>0$ and all $f$ with Fourier support in the neighbourhood. (Taken literally, the regions \eqref{eq:regions} do not cover the whole neighbourhood: near points of the paraboloid with $|\xi|^2\ge\frac34$, which exist for $n\ge4$, it contains points with $|\eta|>2\delta$, and for some $\delta$ a thin layer at the sides of the cube is missing. Therefore we consider in Corollary~\ref{cor:C} functions whose Fourier transform vanishes outside the union of the regions.) For $p=\frac{2n}{n-1}$ it was proved before by Bourgain, as they say there. After Theorem~1.1 they write: ``It is reasonable to hope that in the subcritical regime (3) one may be able to replace $\delta^{-\epsilon}$ by a constant $C_{p,n}$ independent of $\delta$. This is indeed known when $n=2$ and $p\le4$, but seems to be in general an extremely difficult question. To the authors' knowledge, no other examples of $2<p<\frac{2(n+1)}{n-1}$ are known for when this holds.''
+for all $\eps>0$ and all $f$ with Fourier support in the neighbourhood. (Taken literally, the regions \eqref{eq:regions} do not cover the whole neighbourhood: near points of the paraboloid with $|\xi|^2\ge\frac34$, which exist for $n\ge4$, it contains points with $|\eta|>2\delta$, and for some $\delta$ a thin layer at the sides of the cube is missing. Therefore we consider in Corollary~\ref{cor:C} functions whose Fourier transform vanishes outside the union of the regions.) For $p=\frac{2n}{n-1}$ it was proved before by Bourgain \cite[Proposition~1]{Bou13}, as they say there. After Theorem~1.1 they write: ``It is reasonable to hope that in the subcritical regime (3) one may be able to replace $\delta^{-\epsilon}$ by a constant $C_{p,n}$ independent of $\delta$. This is indeed known when $n=2$ and $p\le4$, but seems to be in general an extremely difficult question. To the authors' knowledge, no other examples of $2<p<\frac{2(n+1)}{n-1}$ are known for when this holds.''
 
 We answer this question positively for a part of the range, in all dimensions.
 
@@ -144,7 +144,7 @@ Let $n\ge2$ and $2\le p<\frac{2n}{n-1}$, or $n\ge3$ and $2\le p<\frac{2n}{n-1}+\
 So for these exponents, and for $f$ as in Corollary~\ref{cor:C}, the factor $\delta^{-\eps}$ in \eqref{eq:BD3} can be replaced by a constant. For $n\ge3$ Theorem~\ref{thm:B} contains Theorem~\ref{thm:A}. We state both, because the proof of Theorem~\ref{thm:A} is shorter: it does not need Section~\ref{sec:beyond}. Theorem~\ref{thm:B} includes the exponent $p_*$ itself. For $n=3$, for instance, it gives $2\le p<3+\eps_3$, while $p_c=4$. The number $\eps_n$ is not explicit, because the proof contains a compactness argument (Lemma~\ref{lem:detect}).
 
 \subsection{What was known}\label{subsec:known}
-\emph{Dimension two.} For $n=2$ and $p\le4$ a constant was known before, see the quotation above. Du \cite[Theorem~1.1]{Du26a} proved \eqref{eq:main}, with the same caps, for $n=2$ and all $2\le p<6=p_c$. This contains the case $n=2$ of Theorem~\ref{thm:A}. At the critical exponent $p=6$ Guth, Maldague and Wang \cite{GMW24} replaced the factor $\delta^{-\eps}$ by a power of $\log(1/\delta)$, and Du \cite[Theorem~1.1]{Du26b} obtained the sharp power $(\log(1/\delta))^{1/6}$.
+\emph{Dimension two.} For $n=2$ and $p\le4$ a constant was known before, see the quotation above. Du \cite[Theorem~1.1]{Du26a} proved \eqref{eq:main}, with the same caps, for $n=2$ and all $2\le p<6=p_c$. This contains the case $n=2$ of Theorem~\ref{thm:A}. At the critical exponent $p=6$ Guth, Maldague and Wang \cite[Theorem~1.1]{GMW24} replaced the factor $\delta^{-\eps}$ by a power of $\log(1/\delta)$, and Du \cite[Theorem~1.1]{Du26b} obtained the sharp power $(\log(1/\delta))^{1/6}$.
 
 \emph{Dimension three.} Lai and Xu \cite[Theorem~1.1]{LX26} found the order $(1+\log(1/\delta))^{1/4}$ of the best constant at the critical exponent $p=4$, for caps that are centred at the points of a grid; the upper bound holds for all separated centres \cite[Theorem~1.2]{LX26}. The upper bound was also proved by Oliveira and Ramos \cite[Corollary~1.4]{OR26}. Interpolation with $p=2$ leaves a factor $(\log(1/\delta))^{(p-2)/(2p)}$ for $2<p<4$.
 
@@ -161,7 +161,7 @@ From \emph{Yang} \cite[Sections~6 and~7]{Yan26} we take the plan of the proof an
 
 From \emph{Wang} \cite[Sections~2 to~6]{Wan26}, who carries Yang's argument over to frequencies that satisfy the quadratic relation only up to an error, we take the error term $w$ in \eqref{eq:defect} and the parameter $s$ for the separation; the continuous modulation variable that controls the error, also under long translations; the stopping time $t_*=\vartheta s^{-2}$; the form of the proof of the detection lemma \cite[Lemma~3.1]{Wan26}; and the treatment of the separation and of the error when the rank is raised \cite[Section~5]{Wan26}. (Both authors refer to Bennett, Carbery and Tao \cite{BCT06} for the use of heat flow for transverse products.)
 
-The restricted inequality \eqref{eq:K}, with a sum of squared sup norms and a sum of squared $L^2$ norms on the right, is the form in which the case $n=2$, $p=6$ is treated by Guth, Maldague and Wang \cite{GMW24} and, as a weak type inequality, by Du \cite[Theorem~1.2]{Du26a}. The passage from it to \eqref{eq:main} by interpolation with weights, our Proposition~\ref{prop:red}, follows Du \cite[Section~5]{Du26a}.
+The restricted inequality \eqref{eq:K}, with a sum of squared sup norms and a sum of squared $L^2$ norms on the right, is the form in which the case $n=2$, $p=6$ is treated by Guth, Maldague and Wang \cite[Theorem~1.2]{GMW24} and, as a weak type inequality, by Du \cite[Theorem~1.2]{Du26a}. The passage from it to \eqref{eq:main} by interpolation with weights, our Proposition~\ref{prop:red}, follows Du \cite[Section~5]{Du26a}.
 
 New, as far as we know, is that this method is carried over from exponential sums to arbitrary functions with Fourier support in caps. (For $n=2$ such functions are treated by other methods in \cite{GMW24} and \cite{Du26a}.) In \cite{Yan26} and \cite{Wan26} the size of a wave is measured by one number, the sum of the squared coefficients. For functions $F=\sum f_\theta$ this number has to be replaced by two, which can be very different: a \emph{mass} $\sum_\theta\nst{f_\theta}^2$ with a norm of sup type that also controls modulations, and an \emph{energy} $\sum_\theta\norm{f_\theta}_2^2$. The new points in the proof are the following.
 \begin{itemize}
@@ -843,7 +843,7 @@ For $f\ge0$ and every $N_0$ we have
 \[
 |K_A|*f(x)\le C\iint(1+|\alpha|)^{-N_0}(1+|y|)^{-N_0}f\Bigl(x-\frac yR-\frac{\alpha\,\bn_A}{\beta_iR^2}\Bigr)\dd y\dd\alpha .
 \]
-For given $\omega$, $\sa$ and $h$ let $z_0$ be a reference frequency of $U_{h,\sa}^\omega$, with the label $g_0$ and with $w_0=w^\omega(z_0)$. It does not depend on the word and on $v$. For a frequency $z=z_0+R\zeta$ of this component \eqref{eq:defect} gives
+For given $\omega$, $\sa$ and $h$ let $z_0$ be a reference frequency of $U_{h,\sa}^\omega$, with the label $g_0$ and with $w_0=w^\omega(z_0)$; in this proof $g_0$ and $w_0$ do not have the meaning of \eqref{eq:gw}. The frequency $z_0$ does not depend on the word and on $v$. For a frequency $z=z_0+R\zeta$ of this component \eqref{eq:defect} gives
 \begin{equation}\label{eq:phase}
 \frac{\bn_A\cdot(z-z_0)}{\beta_iR^2}=-2\,\frac{g_0-g_A}R\cdot\zeta-\zeta^TB\zeta+\frac{w-w_0}{R^2} .
 \end{equation}
@@ -1266,6 +1266,8 @@ The proofs were generated using Grok Bot using Grok Build. An AI agent wrote a f
 \bibitem[BCT06]{BCT06} J.~Bennett, A.~Carbery and T.~Tao, \emph{On the multilinear restriction and Kakeya conjectures}, Acta Math. \textbf{196} (2006), no.~2, 261--302; arXiv:math/0509262v1.
 
 \bibitem[BD15]{BD15} J.~Bourgain and C.~Demeter, \emph{The proof of the $l^2$ decoupling conjecture}, Ann. of Math. (2) \textbf{182} (2015), no.~1, 351--389; arXiv:1403.5335v3. We use the numbering of the arXiv version.
+
+\bibitem[Bou13]{Bou13} J.~Bourgain, \emph{Moment inequalities for trigonometric polynomials with spectrum in curved hypersurfaces}, Israel J. Math. \textbf{193} (2013), no.~1, 441--458; arXiv:1107.1129v1. We use the numbering of the arXiv version.
 
 \bibitem[DFGGL26]{DFGGL26} Y.~Deng, C.~Fan, S.~Guo, Z.~Guo and Y.~Luo, \emph{Sharp Strichartz estimates on the one-dimensional torus}, arXiv:2609.18670v2, 28 October 2026. Preprint, not refereed.
 

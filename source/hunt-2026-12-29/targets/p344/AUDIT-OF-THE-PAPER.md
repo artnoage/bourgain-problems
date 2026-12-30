@@ -7,6 +7,8 @@ TeX sha256 `fbed252276163c73467c66fef0ad075f9363f9bfb0922fbedceeb131fb5c9b99`, P
 
 This report was written by an AI agent, the one that audited the note. I read Sections 4 to 10 five times and the rest four times, and I derived every step again. Five other agents of the same kind each read one part. No human and no proof assistant has checked the result.
 
+Second version, 29 December 2026, 23:15 UTC. New against the first version (sha256 `d52e127a…`): R13a is shorter, and R23 to R25 are added. The verdict and the needed corrections F1 to F13 are the same.
+
 ## 1. Verdict
 
 **VALID WITH MINOR FIXES.** I found no gap and no false step in the proofs. All corrections concern the text. None of them changes a theorem, an exponent or a constant. With the replacements of Section 2 I have no further objection.
@@ -243,7 +245,7 @@ no false step and asked for a number of small corrections, which have been made.
 
 ## 3. Recommended changes
 
-These are 29 replacements in 22 points. The proofs are right without them, but the reader has to guess or to search.
+These are 34 replacements in 25 points. The proofs are right without them, but the reader has to guess or to search.
 
 **R1. Separated sets.** The word is used in Theorem A without a definition.
 
@@ -374,8 +376,7 @@ by
 
 ```tex
 Let $C$, $c_1$ and $c_2$ be the constants of Lemma~\ref{lem:energy}. By \eqref{eq:Dfinite} we can
-apply Lemma~\ref{lem:detect} for $j=r+1,\dots,n$ with this $c_1$ and with $\eps_0=c_2/(2nC)$; in
-\eqref{eq:growth} we take the largest of the constants for these $j$.
+apply Lemma~\ref{lem:detect} for $j=r+1,\dots,n$ with this $c_1$ and with $\eps_0=c_2/(2nC)$.
 ```
 
 R13b: *Section 5.5, p. 15, after (5.14).* Replace `On the remaining part of $\cB_j$ we have $x\in\cX_t$, and \eqref{eq:det} gives` by `On the remaining part of $\cB_j$, where we may assume $G>0$, we have $x\in\cX_t$, and \eqref{eq:det} gives`
@@ -457,6 +458,39 @@ where $\alpha_*$ depends on $n$ only. So
 
 *Section 10.2, p. 27, before (10.8).* Replace `we get, with $\partial_\ell=\partial/\partial y_\ell$,` by `we get, with $\partial_\ell=\partial/\partial y_\ell$ and with the constant $C_n$ of the words in the first term,`
 
+**R23. Two meanings of \(g_0\) and \(w_0\).** In (3.2) \(g_0^\omega\) and \(w_0^\omega\) are the constants of the wave. In this proof \(g_0\) and \(w_0\) belong to the reference frequency \(z_0\).
+
+*Section 7.1, p. 19, proof of Lemma 12.* Replace
+
+```tex
+with the label $g_0$ and with $w_0=w^\omega(z_0)$. It does not depend on the word and on $v$.
+```
+
+by
+
+```tex
+with the label $g_0$ and with $w_0=w^\omega(z_0)$; in this proof $g_0$ and $w_0$ do not have the
+meaning of \eqref{eq:gw}. The frequency $z_0$ does not depend on the word and on $v$.
+```
+
+**R24. Reference for Bourgain.** The paper names Bourgain without a reference. His paper is reference [11] of [BD15]. I read the arXiv version: Proposition 1 (p. 13) is the estimate for \(p=\frac{2n}{n-1}\), written for extension operators and with the factor \(\delta^{-\varepsilon}\). It contains no decoupling inequality with a constant, so the claim of novelty is not touched. The journal data are those of Crossref.
+
+R24a: *Section 1.1, p. 1, after (1.2).* Replace `it was proved before by Bourgain, as they say there.` by `it was proved before by Bourgain \cite[Proposition~1]{Bou13}, as they say there.`
+
+R24b: *References, new entry before [DFGGL26].* Before `\bibitem[DFGGL26]{DFGGL26}` insert
+
+```tex
+\bibitem[Bou13]{Bou13} J.~Bourgain, \emph{Moment inequalities for trigonometric polynomials with
+spectrum in curved hypersurfaces}, Israel J. Math. \textbf{193} (2013), no.~1, 441--458;
+arXiv:1107.1129v1. We use the numbering of the arXiv version.
+```
+
+**R25. Places in [GMW24].** Theorem 1.1 is the bound with a power of the logarithm, Theorem 1.2 the restricted form.
+
+R25a: *Section 1.3, p. 2, "Dimension two".* Replace `Guth, Maldague and Wang \cite{GMW24} replaced the factor` by `Guth, Maldague and Wang \cite[Theorem~1.1]{GMW24} replaced the factor`
+
+R25b: *Section 1.4, p. 3, paragraph on the restricted inequality.* Replace `is treated by Guth, Maldague and Wang \cite{GMW24} and,` by `is treated by Guth, Maldague and Wang \cite[Theorem~1.2]{GMW24} and,`
+
 ## 4. Constants and the order of the choices
 
 **No constant depends on the thickness \(\delta=\rho^2\) or on the number of caps.**
@@ -509,7 +543,7 @@ I compared each statement with the quoted paper. Everything not listed as a corr
 
 | Statement of the paper | Source | Result |
 |---|---|---|
-| Question and quotation; (1.2); the case \(p=\frac{2n}{n-1}\) due to Bourgain | [BD15] p. 1 and 2 | right, word for word; regions: F1 |
+| Question and quotation; (1.2); the case \(p=\frac{2n}{n-1}\) due to Bourgain | [BD15] p. 1 and 2 | right, word for word; regions: F1; reference: R24 |
 | \(n=2\), \(2\le p<6\), same caps; weak type form; interpolation | [Du26a] Theorems 1.1 and 1.2, Section 5 | right |
 | \(n=2\), \(p=6\): power of the logarithm; sharp power \(\frac16\) | [GMW24] Theorem 1.1, [Du26b] Theorem 1.1 | right |
 | \(n=3\), \(p=4\): power \(\frac14\); \(\frac{p-2}{2p}\) for \(2<p<4\) | [LX26] Theorems 1.1 and 1.2, [OR26] Corollary 1.4 | right |
@@ -521,7 +555,6 @@ I compared each statement with the quoted paper. Everything not listed as a corr
 - **The name.** The author of [Du26a] and [Du26b] is Jiahan Du. "J. Du" in the paper is right; "B. Du" in the request is a slip.
 - **\(n=2\).** Theorem A gives \(2\le p<4\). This is contained in Du's theorem, as the paper says. The paper claims nothing new for \(n=2\).
 - **\(n\ge3\).** A search of about 20 minutes on 29 December 2026 (arXiv, Hexagon, Zenodo, OpenAlex) found no earlier estimate with a constant for any \(p>2\). So the sentence "we know of no earlier result" can stay. The closest earlier bound that the paper does not mention is Temur's, see R2.
-- **Optional.** [GMW24] can be quoted more precisely: Theorem 1.1 for the power of the logarithm, Theorem 1.2 for the form of (2.1).
 
 ## 7. Computations
 
@@ -553,4 +586,4 @@ I compared each statement with the quoted paper. Everything not listed as a corr
 
 ## 9. Files
 
-In this folder: this report. In `checks/`: `recheck_fixes.py` (all replacements, applied to copies); `recheck_exact.py`, `recheck_exact.out`; `recheck_flow.py`, `recheck_flow.out`; `obs_lemmas.py`, `obs_lemmas.out`.
+Files of the audit (those that are public are in `checks/`): this report; `recheck_fixes.py` (all replacements, applied to copies); `recheck_exact.py`, `recheck_exact.out`; `recheck_flow.py`, `recheck_flow.out`; `obs_lemmas.py`, `obs_lemmas.out`.
