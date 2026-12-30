@@ -1,0 +1,14 @@
+L=15 n=400 even smallest |E|: [-6.06957e-10+2.9659e-05j -6.06957e-10-2.9659e-05j
+  1.03706e+00+0.0000e+00j  1.34732e+00+0.0000e+00j
+  2.04040e+00+0.0000e+00j  3.25587e+00+0.0000e+00j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.03706  (1+(pi/L)^2..: 1.08965)
+L=15 n=400 odd smallest |E|: [-2.77082e-11+0.j  1.11697e+00+0.j  1.49936e+00+0.j  2.23954e+00+0.j
+  3.48634e+00+0.j  5.44092e+00+0.j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.11697  (1+(pi/L)^2..: 1.08965)
+L=20 n=600 even smallest |E|: [1.68304e-10-2.42447e-05j 1.68304e-10+2.42447e-05j
+ 1.01803e+00+0.00000e+00j 1.16630e+00+0.00000e+00j
+ 1.48411e+00+0.00000e+00j 2.01292e+00+0.00000e+00j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.01803  (1+(pi/L)^2..: 1.04996)
+L=20 n=600 odd smallest |E|: [-2.83194e-11+0.j  1.06076e+00+0.j  1.25233e+00+0.j  1.60225e+00+0.j
+  2.15566e+00+0.j  2.97441e+00+0.j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.06076  (1+(pi/L)^2..: 1.04996)
+L=30 n=900 even smallest |E|: [ 2.05613e-05+0.j -2.05614e-05+0.j  1.00700e+00+0.j  1.06371e+00+0.j
+  1.18092e+00+0.j  1.36611e+00+0.j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.00700  (1+(pi/L)^2..: 1.02205)
+L=30 n=900 odd smallest |E|: [7.08877e-11+0.j 1.02507e+00+0.j 1.10197e+00+0.j 1.23579e+00+0.j
+ 1.43494e+00+0.j 1.71110e+00+0.j]  max|Im E| of the others: 0.0e+00  min Re E of the others: 1.02507  (1+(pi/L)^2..: 1.02205)

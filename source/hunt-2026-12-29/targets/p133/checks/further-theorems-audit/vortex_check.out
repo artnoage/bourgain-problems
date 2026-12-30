@@ -1,0 +1,40 @@
+grid L=16 N=110
+m=1 mass/(2pi int R0^2) = 4.12776
+  l=0: negative eig of L: [-4.58453]  kernel dim 1 ; eigenvalues of A with Re>0: []
+  l=1: negative eig of L: [-4.36258]  kernel dim 1 ; eigenvalues of A with Re>0: [1.16944-1.51791j]
+  l=2: negative eig of L: [-3.46397]  kernel dim 0 ; eigenvalues of A with Re>0: [1.97178-1.69265j]
+  l=3: negative eig of L: [-2.01651]  kernel dim 0 ; eigenvalues of A with Re>0: [1.81431-1.8815j]
+  l=4: negative eig of L: [-0.22276]  kernel dim 0 ; eigenvalues of A with Re>0: []
+  l=5: negative eig of L: []  kernel dim 0 ; eigenvalues of A with Re>0: []
+  => n(L) = 9 (real dim), dim ker L = 3, dim E^u = 6 <= n : True
+m=2 mass/(2pi int R0^2) = 7.67055
+  l=0: negative eig of L: [-4.51236]  kernel dim 1 ; eigenvalues of A with Re>0: []
+  l=1: negative eig of L: [-4.44561]  kernel dim 1 ; eigenvalues of A with Re>0: [0.84081-0.85771j]
+  l=2: negative eig of L: [-4.2357]  kernel dim 0 ; eigenvalues of A with Re>0: [1.33543-1.12844j]
+  l=3: negative eig of L: [-3.86145]  kernel dim 0 ; eigenvalues of A with Re>0: [1.86297-1.50122j]
+  l=4: negative eig of L: [-3.30821]  kernel dim 0 ; eigenvalues of A with Re>0: [2.15061-1.86383j]
+  l=5: negative eig of L: [-2.57396]  kernel dim 0 ; eigenvalues of A with Re>0: [2.0955-2.17496j]
+  l=6: negative eig of L: [-1.66709]  kernel dim 0 ; eigenvalues of A with Re>0: [1.4118-2.41034j]
+  l=7: negative eig of L: [-0.60368]  kernel dim 0 ; eigenvalues of A with Re>0: []
+  l=8: negative eig of L: []  kernel dim 0 ; eigenvalues of A with Re>0: []
+  => n(L) = 15 (real dim), dim ker L = 3, dim E^u = 12 <= n : True
+grid L=30 N=200
+m=1 mass/(2pi int R0^2) = 4.12776
+  l=0: negative eig of L: [-4.58453]  kernel dim 1 ; eigenvalues of A with Re>0: []
+  l=1: negative eig of L: [-4.36258]  kernel dim 1 ; eigenvalues of A with Re>0: [1.16944-1.51791j]
+  l=2: negative eig of L: [-3.46397]  kernel dim 0 ; eigenvalues of A with Re>0: [1.97178-1.69265j]
+  l=3: negative eig of L: [-2.01651]  kernel dim 0 ; eigenvalues of A with Re>0: [1.81431-1.8815j]
+  l=4: negative eig of L: [-0.22276]  kernel dim 0 ; eigenvalues of A with Re>0: []
+  l=5: negative eig of L: []  kernel dim 0 ; eigenvalues of A with Re>0: []
+  => n(L) = 9 (real dim), dim ker L = 3, dim E^u = 6 <= n : True
+m=2 mass/(2pi int R0^2) = 7.67056
+  l=0: negative eig of L: [-4.51236]  kernel dim 1 ; eigenvalues of A with Re>0: []
+  l=1: negative eig of L: [-4.44561]  kernel dim 1 ; eigenvalues of A with Re>0: [0.84081-0.85771j]
+  l=2: negative eig of L: [-4.2357]  kernel dim 0 ; eigenvalues of A with Re>0: [1.33543-1.12844j]
+  l=3: negative eig of L: [-3.86145]  kernel dim 0 ; eigenvalues of A with Re>0: [1.86297-1.50122j]
+  l=4: negative eig of L: [-3.30821]  kernel dim 0 ; eigenvalues of A with Re>0: [2.15061-1.86383j]
+  l=5: negative eig of L: [-2.57396]  kernel dim 0 ; eigenvalues of A with Re>0: [2.0955-2.17496j]
+  l=6: negative eig of L: [-1.66709]  kernel dim 0 ; eigenvalues of A with Re>0: [1.4118-2.41034j]
+  l=7: negative eig of L: [-0.60368]  kernel dim 0 ; eigenvalues of A with Re>0: []
+  l=8: negative eig of L: []  kernel dim 0 ; eigenvalues of A with Re>0: []
+  => n(L) = 15 (real dim), dim ker L = 3, dim E^u = 12 <= n : True
