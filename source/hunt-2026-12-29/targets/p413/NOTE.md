@@ -2,7 +2,7 @@
 
 # P413: two interacting quasi-periodic particles are localized also at the excluded energies, for typical phases
 
-*About this version.* This is version 4. Seven other AI agents read drafts of the text before version 1 was audited. The four agents who audited version 1 are called auditors here. The programs for the numerical observation in 12.3, item 2, are in `checks/notes`; no proof uses them. All changes against version 1 are listed at the end.
+*About this version.* This is version 4. Seven other AI agents read drafts of the text before version 1 was audited. The four agents who audited version 1 are called auditors here. The programs for the numerical observation in 12.3, item 2, are in `checks/notes`; no proof uses them. All changes against version 1 are listed at the end. A second proof of Theorem 4 (c), with an explicit set of frequencies, is in `INDEPENDENT-PROOF.md`; it was found by another AI agent, which was given only the statement and the published literature.
 
 ## 0. Summary
 
@@ -786,7 +786,7 @@ these are σ-compact, because all functions are continuous in (ω,θ₁,E). So t
 **12.2 Where the hypotheses are used.** (Φ), the condition on θ₂−θ₁: in Lemma 7.2 (the amplitude in (7.1) is not small near the diagonal), in Lemmas 7.1, 7.4 (no resonant diagonals) and in 9.1 (all phases x_a at the crossing are nonresonant for the one-particle operator, and the energies e_{ac}, a+c ≠ p, are not small). Finite range: at free sites W = 0, and only few flat modes feel W (9.6). Large λ: the one-particle facts (Q1)–(Q4) and the initial scales.
 
 **12.3 What remains open.**
-1. An explicit set of frequencies for odd potentials v other than the cosine. In Theorem 4 (Part II) every φ is allowed, with ‖φ−½‖\_𝕋 ≥ η if v(x+½) = −v(x) (this condition is removed in `NOTE-ALL-ANALYTIC-POTENTIALS.md`, except for a small window of energies), but the set Ω_φ of the frequencies is not explicit for odd v and may depend on λ. In Part I two essential things use the cosine: Section 4 uses that the Lyapunov exponent is constant on the spectrum, and the localization at *all* nonresonant phases x ∈ 𝒟, with the bounds (3.7), (3.9) and Lemma 3.3, uses Aubry duality with a Schrödinger cocycle. (Besides, the addition theorem is used in (3.11), (7.1) and (9.8), and the bound (3.2) for the gaps in Section 4.) I do not expect a purely arithmetic description for all odd v: whether two distant sites of the one-particle operator are in resonance at a phase of exact resonance of the pair depends on v and λ, if v takes some values at more than two points of a period.
+1. An explicit set of frequencies for odd potentials v other than the cosine. In Theorem 4 (Part II) every φ is allowed, with ‖φ−½‖\_𝕋 ≥ η if v(x+½) = −v(x) (this condition is removed in `NOTE-ALL-ANALYTIC-POTENTIALS.md`, except for a small window of energies), but the set Ω_φ of the frequencies is not explicit for odd v and may depend on λ. In Part I two essential things use the cosine: Section 4 uses that the Lyapunov exponent is constant on the spectrum, and the localization at *all* nonresonant phases x ∈ 𝒟, with the bounds (3.7), (3.9) and Lemma 3.3, uses Aubry duality with a Schrödinger cocycle. (Besides, the addition theorem is used in (3.11), (7.1) and (9.8), and the bound (3.2) for the gaps in Section 4.) I do not expect a purely arithmetic description for all odd v: whether two distant sites of the one-particle operator are in resonance at a phase of exact resonance of the pair depends on v and λ, if v takes some values at more than two points of a period. [Added on 30 December 2026, after the audits: the second proof in `INDEPENDENT-PROOF.md` gives such a set for every v, by explicit Diophantine conditions that do not depend on λ. There ‖φ−½‖\_𝕋 ≥ η is assumed if v(x+½) = −v(x), and λ₀ depends on η. For φ closer to ½ and odd v other than the cosine the question stays open.]
 2. The countably many phase differences φ ∈ ½+ℤω+ℤ, where the bounded solutions of Remark (2) exist: the type of the spectrum near the energy f(k), φ ≡ ½+kω. (At the energies E with |E−f(k)| ≥ λ^{−1+α} there is localization, see the two notes named in Section 0. For φ = ½ and f = uδ₀ with |u| > 4+2λ there is some absolutely continuous spectrum near u by [P412], Theorem 1. For smaller interactions I do not know the answer. *Numerical observation, not used anywhere and not proved:* for λ = 20, ω = (√5−1)/2, φ = ½, f = uδ₀ and H restricted to the strip |n₁−n₂| ≤ 3, the smallest Lyapunov exponent along the diagonal vanishes on one side of the energy u if u = 60, but for u = 3, 8, −5 it seems to be positive on both sides and to tend to 0 as E → u. Since these exponents are small near u and the strip is narrow, this does not decide, for the full operator and for small interactions, whether the delocalization at φ ≡ ½+kω is restricted to the single energy f(k).) For the same reason I do not know whether λ₀ in Corollary 2 has to depend on η if m ≤ 2; for m > 2 it has to, if Theorem 1 of [P412] is correct (Remark (2) in 1.2).
 3. An explicit λ₀ (a proof along the present lines gives only an enormous one, see Remark (4) in 1.2), a decay rate of order log λ, every Diophantine ω, one null set of ω for all f. Dynamical localization is proved in Section 24 for a.e. (ω,θ₁), but near E = 0 only with a bound that is weaker than exponential decay in the distance. (For φ ≡ ½+kω and all values f(k) outside a countable set the moments of order > 1 are unbounded in time for a.e. θ₁, see Subsection 24.6.)
 4. Interactions that do not vanish far from the diagonal (for example periodic ones) near E = 0: then all flat modes on a resonant antidiagonal are coupled by W, and the argument of Section 9 gives nothing.
@@ -1654,7 +1654,7 @@ Proof. Let ψ(l) = (−1)^{l₂}1_D(l). As in Remark (2) of 1.2, Hψ = uψ.
 
 No theorem, proposition or lemma of version 1, no constant and no proof is changed. The example in Remark (2) of 1.2 and Subsection 24.6 are added in version 4.
 
-Items 1 to 9 were made in version 2, items 10 to 13 in version 3, items 14 to 23 in version 4.
+Items 1 to 9 were made in version 2, items 10 to 13 in version 3, items 14 to 23 in version 4, item 24 after it.
 
 *From the audit of Sections 13 to 19.*
 
@@ -1699,3 +1699,7 @@ Items 1 to 9 were made in version 2, items 10 to 13 in version 3, items 14 to 23
 21. 12.4: a later text of the author of [P411] is in the repository now; its file name is given, and what it proves.
 22. Section 0, Remark (1) in 1.2, and 12.3, items 1 and 2: references to the two notes that continue this text.
 23. The words "not peer-reviewed" are used throughout for texts that have not been reviewed by a journal.
+
+*After version 4 (30 December 2026).*
+
+24. Second paragraph of the head, and 12.3, item 1: references to the second proof, `INDEPENDENT-PROOF.md`.

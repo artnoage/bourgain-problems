@@ -460,7 +460,7 @@ Let ℓ be the integer part of c_uT^{1/2}(log T)^{−2}, where c_u > 0 is so sma
 
 *Dependencies.* Sections 14–17 and Proposition 23.1 (one particle) → Lemma 26.2, Proposition 26.3 → Lemma 26.5. Definition 26.4 and Section 15 (as in the proof of Proposition 19.3) → Lemmas 26.6, 26.7. At the scale N: Lemmas 26.6, 26.7, 26.1, 25.5, 6.1, 14.1(ii), 20.1, the conditions (Φ′), (t3°), (t4), (26.2), and (L̃)\_{m₀}, (L̃)\_{M̃}, (F)\_{M̃} → Proposition 26.8. Proposition 26.8, the condition (t2′), Lemmas 6.3, 18.1, 20.1, 20.4, 20.5, 26.1, and (L̃)\_M for M = m₀, M₀, M̃, (F)\_M for M = M₀, M̃, M₁ → (L̃)\_N in 26.7. All scales in these lists are smaller than N, and (F)\_M (Proposition 18.2) does not depend on the induction. Lemma 26.5, Sections 11, 22, 24, and (F)\_M, (L̃)\_M for all M ≥ M₄ → Theorem 9 (proof in 26.8) → Corollary 10. Proposition 11 is independent of all this. The constants are chosen in the order c₀(ε₀); the constants of Section 15; M₂, λ₂; M₅, λ₅; M₆, λ₆; M₃; M₄; λ₃, λ₀ (these two depend on α).
 
-*Not decided.* The type of the spectrum in the window |E−f(k)| < λ^{−1+α} for ‖φ−½−kω‖\_𝕋 < λ^{−2+α}, in particular for φ ≡ ½+kω, as in 25.9 (Proposition 11 concerns only the dynamics); whether λ^α can be replaced by a constant in both thresholds; an explicit description of Ω_φ for odd v other than the cosine.
+*Not decided.* The type of the spectrum in the window |E−f(k)| < λ^{−1+α} for ‖φ−½−kω‖\_𝕋 < λ^{−2+α}, in particular for φ ≡ ½+kω, as in 25.9 (Proposition 11 concerns only the dynamics); whether λ^α can be replaced by a constant in both thresholds; an explicit description of Ω_φ for odd v other than the cosine (for ‖φ−½‖\_𝕋 ≥ η and λ ≥ λ₀(η) the second proof in `INDEPENDENT-PROOF.md` gives an explicit set).
 
 ---
 
@@ -490,3 +490,4 @@ No theorem, proposition, corollary or lemma is changed, and no step of a proof.
 *Other changes.*
 
 14. Head and introduction: state of the text, file names, wording "not peer-reviewed". First paragraph of 26.9: a reference to Proposition 24.4, which is new in version 4 of the main text.
+15. 26.10, "Not decided": a reference to the second proof, `INDEPENDENT-PROOF.md` (added after the audits).
