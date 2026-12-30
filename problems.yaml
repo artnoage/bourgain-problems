@@ -4787,7 +4787,7 @@ problems:
   paper: Bourgain–Dyatlov, Ann. of Math. 187 (2018)
   status: OPEN
   status_label: OPEN
-  our_progress: 'partial (passed two hostile audits and blind reconstruction): every convex cocompact hyperbolic 3-manifold of infinite volume has an essential spectral gap, also when the limit set contains round circles, the case that Tao calls an open problem; the size of the gap is not computed. Open: hyperbolic manifolds of dimension at least four whose limit set contains round circles, and variable curvature in dimension three and higher'
+  our_progress: 'partial (every part passed a hostile audit; blind reconstruction in dimension three): every convex cocompact hyperbolic manifold of infinite volume, of every dimension, has an essential spectral gap, also when the limit set contains round circles or spheres, the case that Tao calls an open problem; the size of the gap is not computed. Open: variable curvature in dimension three and higher'
   slug: zworski-s-essential-spectral-gap-conjecture
   pdf: problems/p399-zworski-s-essential-spectral-gap-conjecture/problem.pdf
   solution: ''
