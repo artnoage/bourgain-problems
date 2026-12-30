@@ -1,4 +1,4 @@
-*Written on 30 December 2026 by the AI agent (Grok Bot using Grok Build) that had written `INDEPENDENT-PROOF-WAVE.md`. It was given only the statement of the claim and the open literature. It did not see `NOTE-WAVE-RANDOM-POTENTIAL.md` or the reports on it. The claim is Theorem 5 of that note for the cubic equation and V_1 = 0, with large r and M and with the actions prescribed up to a factor 1+o(1). The coordinating AI agent read this text line by line, recomputed its exponents and constants, and found no gap. It is unrefereed, and no human has checked it. sha256 of the original file: 6ddf9490b780841edfecf1a66c7b3246425cb79871db7bfa7e462588fc7d15fc; only four phrases about the order that the agent was given and about names of files are changed here.*
+*Written on 30 December 2026 by the AI agent (Grok Bot using Grok Build) that had written `INDEPENDENT-PROOF-WAVE.md`. It was given only the statement of the claim and the open literature. It did not see `NOTE-WAVE-RANDOM-POTENTIAL.md` or the reports on it. The claim is Theorem 5 of that note for the cubic equation and V_1 = 0, with large r and M and with the actions prescribed up to a factor 1+o(1). The coordinating AI agent read this text line by line, recomputed its exponents and constants, and found no gap. It is unrefereed, and no human has checked it. sha256 of the original file: 6ddf9490b780841edfecf1a66c7b3246425cb79871db7bfa7e462588fc7d15fc; changed here are four phrases about the order that the agent was given and about names of files, and fifteen places that two further AI agents, helpers of the author, had marked after a complete reading (two inexact sentences in Sections 2, 9 and 12, the rest additions). Neither of them found a gap or a false step in the proof.*
 
 # Full-dimensional invariant tori for the 1D cubic wave equation with a random real analytic potential and exponentially decaying actions
 
@@ -25,9 +25,9 @@ $$ M_2:=2\cdot10^6,\qquad r_2:=10^8 .$$
 > * (i) for every $\theta\in\mathbb T^{\mathbb N}$, $y(t)=Y(\theta+t\omega)$, $t\in\mathbb R$, is a solution of (1.1) in $C(\mathbb R;H^1_0)\cap C^1(\mathbb R;L^2)$ and $y_t(t)=Z(\theta+t\omega)$;
 > * (ii) the $j$-th action $\frac1{2\pi}\int_0^{2\pi}\langle Z,\partial_{\theta_j}Y\rangle_{L^2}d\theta_j$ of the torus (the other angles are fixed and arbitrary) is **equal** to $I_j$, for every $j$;
 > * (iii) the Fourier coefficient of $\theta\mapsto\langle\psi_j,Y(\theta)\rangle$ at $e^{-i\theta_j}$ is $\frac{a_j}2(1+\vartheta_j)$ with $|\vartheta_j|\le\mu^{1/40}$, for every $j$;
-> * (iv) with an absolute constant $C$, $\|(Y,Z)(\theta)-(Y,Z)(\theta')\|_{H^1_0\times L^2}\le C\sum_j(jI_j)^{1/2}|\theta_j-\theta_j'|$, and the difference between $(Y,Z)$ and the torus of the linear equation with the same actions is at most $C\mu^{1/40}\sum_jI_j^{1/2}$ in $H^1_0\times L^2$, uniformly on $\mathbb T^{\mathbb N}$.
+> * (iv) with an absolute constant $C$, $\|(Y,Z)(\theta)-(Y,Z)(\theta')\|_{H^1_0\times L^2}\le C\sum_j(jI_j)^{1/2}|\theta_j-\theta_j'|$ for all $\theta,\theta'\in\mathbb R^{\mathbb N}$, and the difference between $(Y,Z)$ and the torus of the linear equation with the same actions is at most $C\mu^{1/40}\sum_jI_j^{1/2}$ in $H^1_0\times L^2$, uniformly on $\mathbb T^{\mathbb N}$.
 
-$\mu_0$ depends on $c_0$ only; it does not depend on $U$, on $(\kappa_i)$ or on $(I_j)$. This contains the general form of Claim 2, with $r=r_2$ and $M=M_2$ for all $U$; neither concavity of $U$ nor $U(0)=0$ is needed.
+$\mu_0$ depends on $c_0$ only; it does not depend on $U$, on $(\kappa_i)$ or on $(I_j)$. One can take for $\mu_0(c_0)$ the minimum of an absolute constant, $(1+r_*/c_0)^{-256000}$ and $(c_0/1392)^{32000}$; the last two numbers are the conditions $q_0\ge1+r_*/c_0$ and $2^{H_0/50}\ge1392/c_0$, written with $\mu=2^{-640H_0}$. The hypotheses can be satisfied only if $c_0\sum_ie^{-U(i)}\le r_*$; in particular $U(i)\to\infty$, and for $U(i)=ai$ this means $c_0\le r_*(e^a-1)$. In (ii) the derivative $\partial_{\theta_j}Y$ exists for almost every $\theta_j$, because the curves are Lipschitz by (iv). This contains the general form of Claim 2, with $r=r_2$ and $M=M_2$ for all $U$; neither concavity of $U$ nor $U(0)=0$ is needed.
 
 > **Corollary 4 (Claim 2).** Let $a>0$, $c_0>0$, $\kappa_i\ge c_0e^{-ai}$ and $\sum_i\kappa_i\le r_*$. Then Claim 2 holds with the absolute constants $r=10^8$ and $M=2\cdot10^6$, and also with all larger $r$ and $M$: for $0<\mu\le\mu_0(c_0)$ and every sequence with $\frac12j^{-M}e^{-2raj}\le I_j\le j^{-M}e^{-2raj}$ there is, with probability at least $1-\mu^{1/6000}$, an invariant torus of full dimension with the properties (0)–(iv); its actions are exactly the $I_j$.
 
@@ -35,7 +35,7 @@ $\mu_0$ depends on $c_0$ only; it does not depend on $U$, on $(\kappa_i)$ or on 
 
 > **Corollary 5 (no lower bound for the $\kappa_i$).** There is an absolute constant $\mu_0>0$ such that the conclusions of Theorem 3 hold for **every** sequence $\kappa_i>0$ with $\sum_i\kappa_i\le r_*$, every $0<\mu\le\mu_0$ and every sequence with $0<I_j\le j^{-M_2}\big(\min_{i\le j}\kappa_i\big)^{2r_2}$.
 
-> **Corollary 6 (almost every potential, all small $\mu$).** Let $c_0,U,(\kappa_i)$ be as in Theorem 3 and fix a sequence $(I_j)$ with (1.4′). For almost every $v\in\prod_i[-\kappa_i,\kappa_i]$ there is $\mu_1(v)>0$ such that for every $0<\mu\le\mu_1(v)$ the statements (0)–(iv) hold with $c(\mu)I_j$ in place of $I_j$ (also in $a_j$) and with $2\mu^{1/40}$ in place of $\mu^{1/40}$, where $c(\mu)$ depends on $\mu$ only and $1\le c(\mu)\le1+\mu^{1/13000}$.
+> **Corollary 6 (almost every potential, all small $\mu$).** Let $c_0,U,(\kappa_i)$ be as in Theorem 3 and fix a sequence $(I_j)$ with (1.4′). For almost every $v\in\prod_i[-\kappa_i,\kappa_i]$ (for the product of the uniform distributions; the null set depends on $(I_j)$) there is $\mu_1(v)>0$ such that for every $0<\mu\le\mu_1(v)$ the statements (0)–(iv) hold with $c(\mu)I_j$ in place of $I_j$ (also in $a_j$) and with $2\mu^{1/40}$ in place of $\mu^{1/40}$, where $c(\mu)$ depends on $\mu$ only and $1\le c(\mu)\le1+\mu^{1/13000}$.
 
 For $\kappa_i\ge c_0i^{-K}$ one can take $U(i)=K\log i$. So Theorem 3 contains Theorem 1, with the weaker condition $I_j\le j^{-2\cdot10^6-2\cdot10^8K}$ on the actions. (This remark is not used.)
 
@@ -45,13 +45,15 @@ For $\kappa_i\ge c_0i^{-K}$ one can take $U(i)=K\log i$. So Theorem 3 contains T
 
 In [R] one number $L_n=2^{\nu H_n}$ plays two roles at the level $n$: it bounds the length $|k|_1$ of the Fourier indices which are treated individually, and it separates low modes from high modes. If $\kappa_i$ is as small as $e^{-ai}$, this is impossible: a parameter $v_i$ with $i\sim2^{\nu H_n}$ has a range of size $e^{-ai}$, which is far smaller than the divisors $\sim2^{-H_n}$ in question. So the two roles are separated.
 
+(In this text $r=10^8$ and the function $U(j)$ are not related to the radii $r_i=4^{-i}\rho_{n,0}$ and the monomials $U_k$ of [R], Section 8.)
+
 * **Length.** $L_n:=2^{H_n/200}$.
 * **Low modes.** $\mathcal J_n:=\{j:\ e^{U(j)}<2^{H_n/400}\}$. For $U(j)=aj$ these are the modes $j<\frac{\ln2}{400\,a}H_n$. The parameters of the low modes have ranges $\kappa_i>c_02^{-H_n/400}$.
 
 This has two consequences.
 
 1. *Probabilities.* The indices $k'$ which can be postponed have an arbitrary part in the low modes and at most two letters in high modes. The probability that $k'\cdot\omega$ is small is estimated by moving **only the parameters of the low modes that occur in $k'$** (Lemma 7.3′). The at most two high letters disturb the derivative by less than a third of the contribution of the low part. If $k'$ has no low part, then $k'\cdot\omega$ is a combination of at most two frequencies and is never small.
-2. *Weights.* The weight of the mode $j$ is used up at all levels at which $j$ is high, that is as long as $H_n\le400\,U(j)/\ln2$. The total loss is a factor $\le e^{3.27\cdot10^7U(j)}$. This is why the actions must decay like $e^{-2rU(j)}$ with a large absolute constant $r$.
+2. *Weights.* The weight of the mode $j$ is used up at all levels at which $j$ is high, that is as long as $H_n\le400\,U(j)/\ln2$. The total loss is a factor of at most $2e^{3.27\cdot10^7U(j)}$. This is why the actions must decay like $e^{-2rU(j)}$ with a large absolute constant $r$.
 
 Everything else in [R] is unchanged. Section 3 lists what is taken over; Sections 4–7 contain the complete text of all parts that change.
 
@@ -85,7 +87,7 @@ The constants and weights which change are these:
 | parameters moved for the index $k'$ | all $v_i$, $i\in\operatorname{supp}k'$, if $\operatorname{supp}k'\subset\{i<8L_n^2\}$ (Step 1); otherwise $i\in\operatorname{supp}k$ (Step 2) | always only $v_i$, $i\in\operatorname{supp}k'\cap\mathcal J_n$ |
 | conditions on $H_0$ | depend on $K,c_0$ | depend on $c_0$ |
 
-The following is replaced: $\nu$ and $M_1$ in (6.1), $L_n$ and $\tau_n$ in (6.3), (6.4), Lemma 6.1, the last estimate in the proof of Lemma 6.3 (all in Section 4 below); (7.2), the definition of "low", Proposition 7.2 (Section 5); some lines of Section 8 (Section 6). In Sections 9 and 10 of [R] only references change (Section 7).
+The following is replaced: $\nu$ and $M_1$ in (6.1), $L_n$ and $\tau_n$ in (6.3), the standing assumption after (6.3), (6.4), Lemma 6.1, the last estimate in the proof of Lemma 6.3 (all in Section 4 below); (7.2), the definition of "low", Proposition 7.2 (Section 5); some lines of Section 8 (Section 6). In Sections 9 and 10 of [R] only references change (Section 7).
 
 ---
 
@@ -97,7 +99,7 @@ because $\alpha<55.52$ and $8/s=32000\,\alpha<1.78\cdot10^6$. $H_0=\frac1{640}\l
 $$ q_n:=2^{H_n/400},\qquad L_n:=q_n^2=2^{H_n/200},\qquad \mathcal J_n:=\{j\ge1:\ e^{U(j)}<q_n\},\qquad \tau_n:=\frac{80\,\alpha H_n}{L_n-2}. \tag{6.3′}$$
 The modes $j\in\mathcal J_n$ are called *low at level $n$*, all other modes are called *high at level $n$*.
 
-Since $U$ is nondecreasing, $\mathcal J_n$ is an initial segment $\{1,2,\dots,\#\mathcal J_n\}$ of $\mathbb N$ (possibly empty). So **every high mode is larger than every low mode**. For $j\in\mathcal J_n$ we have $\kappa_j\ge c_0e^{-U(j)}>c_0/q_n$, and
+Since $U$ is nondecreasing, $\mathcal J_n$ is an initial segment $\{1,2,\dots,\#\mathcal J_n\}$ of $\mathbb N$ (possibly empty; it is finite, as the next display shows). So **every high mode is larger than every low mode**. For $j\in\mathcal J_n$ we have $\kappa_j\ge c_0e^{-U(j)}>c_0/q_n$, and
 $$ r_*\ \ge\ \sum_{i\le j}\kappa_i\ \ge\ c_0\,j\,e^{-U(j)}\ >\ c_0\,j/q_n ,\qquad\text{i.e. } j<\frac{r_*}{c_0}\,q_n .$$
 We always assume that $H_0$ is so large that $H_0\ge10$, $L_0\ge10$ and $q_0\ge1+r_*/c_0$. Then $\frac{r_*}{c_0}q_n\le(q_n-1)q_n\le L_n-1$, and therefore, for all $n\ge0$,
 $$ j\in\mathcal J_n\ \Longrightarrow\ j\le L_n-1\ \text{ and }\ \kappa_j>c_0/q_n;\qquad\#\mathcal J_n\le L_n . \tag{6.8′}$$
@@ -184,7 +186,7 @@ A cell $\mathcal C$ of level $n$ with a Hamiltonian $H^{(n)}=\langle\omega^{(n)}
 
 > **Proposition 8.1′.** There is $H_{**}(c_0)$, independent of $N,n,U,(\kappa_i),(I_j)$, such that for $H_0\ge H_{**}(c_0)$ the statement of Proposition 8.1 holds with the definitions (6.3′), (6.4′), (7.2′) and with the new meaning of "low". That is: let $\mathcal C$, $H^{(n)}$ be admissible of level $n$. Then for all sub-cells $\mathcal C'$ of $\mathcal C$, except for a proportion $\le2^{-H_n/8}$, there are series $F_{n,i}$ $(0\le i<18)$ with analytic coefficients on $\mathcal C'_*$, with (4.6) and $[[F_{n,i}]]_{w_{n,i},\rho_{n,i}/2;\,\mathcal C'_*}\le2^{-37sH_{n,i}}$, such that $H^{(n)}\circ\Phi^1_{F_{n,0}}\circ\dots\circ\Phi^1_{F_{n,17}}=H^{(n+1)}$ on $\mathcal T_{\rho_{n,17}/4}\supset\mathcal T_{\rho_{n+1,0}}$ modulo a constant, and $\mathcal C',H^{(n+1)}$ is admissible of level $n+1$ with $\omega^{(n+1)}=\omega^{(n)}+\sigma^{(n)}$, $|\sigma^{(n)}_j|\le2^{-20H_n}/j$ on $\mathcal C'_*$.
 
-*Proof.* The proof in Sections 8.1–8.5 of [R] is valid with the changes given here. These are all the places in Section 8 where $L_n$, $\mathcal K_n$, "low", $\kappa_i$, Lemma 6.1 or Proposition 7.2 are used.
+*Proof.* The proof in Sections 8.1–8.5 of [R] is valid with the changes given here. These are all the places in Section 8 where $L_n$, $\mathcal K_n$, "low", $\kappa_i$, Lemma 6.1 or Proposition 7.2 are used; in addition Section 8.5 uses $w_{n+1}\le w_n$, which is Lemma 6.1′(a).
 
 *8.1 (majorants on the parent cell).* $\mathcal K_n$ occurs in (5.4) only as the range of a summation; no property of $\mathcal K_n$ is used. Of $w_n$ it is used only that it is a weight. The constants in (8.3), (8.4) are absolute. No change.
 
@@ -216,7 +218,7 @@ The *selected* cells and the set $G_N$ are defined as in [R], and (8.9) holds: $
 * Lemmas 9.1–9.3, (9.6)–(9.8) and Proposition 9.4 contain neither $\kappa_i$ nor any lower bound for $A_j$. In (9.8), $|h_k|_1\le2\eta A_j/|k_j|$ for $k_j\ne0$ with $\eta=2^{-36H_0}$, the bound is *relative to $A_j$*. It comes from $\partial_{\theta_j}(\Psi_l\circ z_0-z_0)=(D\Psi_l(z_0)-I)\partial_{\theta_j}z_0$ and $|\partial_{\theta_j}z_0|_0=2A_j$, so it is uniform in $j$, no matter how small $A_j$ is.
 * In Lemma 9.5 a fixed index $k\ne0$ is considered, and the slicing uses all $i\in\operatorname{supp}k$, also those which are high at the level in question. The number $C_k=6|k|_1(j_k+1)\sum_{i\in\operatorname{supp}k}\kappa_i^{-1}$ may be gigantic, but it is finite and does not depend on $N$, and the level $n(k)$ is chosen after it. So $n(k)$ and $\gamma_k$ depend on $k$, $(\kappa_i)$ and $H_0$, but not on $N$, and $P(\mathcal B_N\setminus G'_N)\le3\cdot2^{-H_0/8}$ as before.
 
-**Section 10 of [R]** is valid word for word, with $\mu_0(c_0)$ in place of $\mu_0(K,c_0)$ in its first line. The decay of the actions and of the weights enters only as follows.
+**Section 10 of [R]** is valid word for word, with $\mu_0(c_0)$ in place of $\mu_0(K,c_0)$ in its first line and with Theorem 3 in place of Theorem 1. The decay of the actions and of the weights enters only as follows.
 
 * In 10.1 the finiteness of $\{k\in\mathbb Z^{(\infty)}:\ w_\infty(k)\le\Lambda\}$ needs $\xi_j^\infty\le\frac12$ for all $j$ and $\xi_j^\infty\to0$ for $j\to\infty$. By Lemma 6.1′(a), $\xi_j^\infty\le2\mu^{1/4}j^{-M/4}$, so both are true for $\mu\le2^{-8}$.
 * In 10.1–10.4 the sums $\sum_jA_j$ and $\sum_j(jI_j)^{1/2}$ must converge; this follows from (1.4′).
@@ -235,7 +237,7 @@ The result of Section 10 is: $P(G)\ge1-3\cdot2^{-H_0/8}\ge1-\mu^{1/6000}$, and f
 
 ## 9. The three points on which a referee will look first
 
-**1. Only the parameters $v_i$ with $i\lesssim H/a$ can be used at the scale $H$. Are the probabilities still right, also for combinations with high modes?** At the level $n$ only the parameters $v_i$, $i\in\mathcal J_n$, are used (for $U(i)=ai$: $i<\frac{\ln2}{400a}H_n$). The combinations $k'\cdot\omega$ with high modes fall into three classes.
+**1. Only the parameters $v_i$ with $i\lesssim H/a$ can be used at the scale $H$. Are the probabilities still right, also for combinations with high modes?** In the iteration only the parameters $v_i$, $i\in\mathcal J_n$, are used at the level $n$ (for $U(i)=ai$: $i<\frac{\ln2}{400a}H_n$). The only other place is Lemma 9.5; there $k$ is fixed, and all $i\in\operatorname{supp}k$ are used, also high ones. The combinations $k'\cdot\omega$ with high modes fall into three classes.
 
 * *$|k'|_1\le L_n$, and $k'$ has at most two high letters and a low part.* Lemma 7.3′(b): moving the parameters of the low part along the signs of $k'^\flat$, the low part changes with speed at least $\frac7{16}\lambda_{i_0}^{-1}$, the high part with speed at most $\frac2{16}\max_b\lambda_b^{-1}<\frac2{16}\lambda_{i_0}^{-1}$, the maximum being over the high modes $b$ of $k'$. The reason is Lemma 7.1(b): if $d_b=0$, then $\omega_b$ moves only by the off-diagonal effects, $|2\lambda_bD\omega_b[d]|\le\frac18$.
 * *$k'\ne0$ has at most two letters, all high.* Then $|k'\cdot\omega|\ge0.98$, Lemma 7.3′(a).
@@ -243,7 +245,7 @@ The result of Section 10 is: $P(G)\ge1-3\cdot2^{-H_0/8}\ge1-\mu^{1/6000}$, and f
 
 The infinitely many pairs of high modes with $\omega_b-\omega_j$ close to the same integer are dealt with as in [R]: one event for each integer, Step 2b.
 
-**2. Uniformity.** In the mode: Lemmas 2.1, 2.2, 7.1 are uniform in $j$; (iii) is relative to $A_j$; the loss of weight of the mode $j$ is at most a factor $2e^{rU(j)/3}$, for all $j$ (Lemma 6.1′). In the number $N$ of modes: $N$ occurs in no constant; the unions in Proposition 7.2′ are over $\delta$ with indices $<4L_n^2$, over pairs with $j\le2^{H_n/3}$, and over $\le4q_n^4$ integers. In the step: all conditions have the form $C2^{-cH_n}\le1$ or $C2^{-cH_n}\le2^{-n-2}$ with $H_n=\alpha^nH_0$, and $q_n\ge q_0$. In $U$, $(\kappa_i)$ and $(I_j)$: only $c_0$ enters, through $q_0\ge1+r_*/c_0$ and $2^{H_0/50}\ge1392/c_0$.
+**2. Uniformity.** In the mode: Lemmas 2.1, 2.2, 7.1 are uniform in $j$; (iii) is relative to $A_j$; the loss of weight of the mode $j$ is at most a factor $2e^{rU(j)/3}$, for all $j$ (Lemma 6.1′). In the number $N$ of modes: $N$ occurs in no constant; the unions in Proposition 7.2′ are over $\delta$ with indices $<4L_n^2$, over pairs with $j\le2^{H_n/3}$, and over $\le4q_n^4$ integers. In the step: all conditions have the form $C2^{-cH_n}\le1$ or $C2^{-cH_n}\le2^{-n-2}$ with $H_n=\alpha^nH_0$, and $q_n\ge q_0$, except the conditions $18\sum\tau_n\le1$, $L_0\ge10$ and $q_0\ge1+r_*/c_0$, which concern $H_0$ and $c_0$ only. In $U$, $(\kappa_i)$ and $(I_j)$: only $c_0$ enters, through $q_0\ge1+r_*/c_0$ and $2^{H_0/50}\ge1392/c_0$.
 
 **3. What decays exponentially.** Only the Fourier coefficient of $\langle\psi_j,Y(\theta)\rangle$ at the basic frequency $e^{-i\theta_j}$ is claimed to be $\frac{a_j}2(1+o(1))$, with $a_j\le Cj^{-(M+1)/2}e^{-raj}$ in the analytic case. For the full function the bound $\sup_\theta|h(\theta)|_1\le2\pi\eta\sum_iA_i$ of Section 10.4 gives only $|\langle\psi_j,Y(\theta)\rangle-a_j\cos\theta_j|\le C\mu^{1/40}j^{-3/2}\sum_iI_i^{1/2}$, without an exponential factor in $j$. No exponential decay of the full function is claimed.
 
@@ -254,7 +256,7 @@ The infinitely many pairs of high modes with $\omega_b-\omega_j$ close to the sa
 **It settles** Claim 2 in full, with the absolute constants $r=10^8$, $M=2\cdot10^6$, for all $a>0$, $c_0>0$ and $\sum\kappa_i\le r_*=1/2560$. More precisely:
 
 * The same is proved for every nondecreasing $U\ge0$ (in particular for the concave functions mentioned in the claim), and by Corollary 5 for every sequence $\kappa_i>0$ with $\sum\kappa_i\le r_*$, for instance for random entire potentials.
-* Only the upper bound in (1.4′) is used. The actions of the torus are exactly the prescribed ones. For actions between $c$ and $C$ times $j^{-M}e^{-2raj}$ replace $I_j$ by $I_j/C$ and $\mu$ by $C\mu$.
+* Only the upper bound in (1.4′) is used. The actions of the torus are exactly the prescribed ones. For actions between $c$ and $C$ times $j^{-M}e^{-2raj}$ replace $I_j$ by $I_j/C$ and $\mu$ by $C\mu$; this needs $C\mu\le\mu_0(c_0)$, and the bounds then contain $C\mu$ in place of $\mu$.
 * $\mu_0$ depends on $c_0$ only, the exceptional probability is at most $\mu^{1/6000}$, uniformly in $U,(\kappa_i),(I_j)$.
 * For real analytic random potentials this gives an explicit exponential rate $e^{-raj}$ for the amplitudes at the basic frequencies.
 
@@ -283,9 +285,9 @@ No result from the literature is used in the proof, apart from textbook facts, a
 
 1. *Lemma 7.3′(b).* It needs: the high letters are at most two; every high mode is larger than every low mode (this is where "nondecreasing" is used); $\omega_b$ moves by at most $\frac1{16\lambda_b}$ if only other parameters are moved (Lemma 7.1(b), which rests on Lemma 2.1(c) and on the sup-norm neighbourhoods $\mathcal C_*$).
 2. *Proposition 7.2′, Step 2.* A shift $\delta=\pm(e_b-e_j)$ with large $b$ leaves the low part $k$ of $k'$ unchanged, and $k\ne0$. All pairs with $j>2^{H_n/3}$ are covered by $\le4q_n^4$ events.
-3. *Lemma 6.1′(a).* The total loss of weight of the mode $j$ is $e^{587520\alpha U(j)}$, a fixed power of $e^{U(j)}$; this determines $r$.
+3. *Lemma 6.1′(a).* The total loss of weight of the mode $j$ is at most $2e^{587520\alpha U(j)}$, twice a fixed power of $e^{U(j)}$; this determines $r$.
 4. *Parts (3) and (4) of 8.4 with two cut-offs.* "Not low" must be exactly the hypothesis of Lemma 6.1′(b), and a low $k$ changed by at most two letters must lie in $\mathcal K_n\cup\{0\}$.
 5. *(6.8′).* The number of low modes is at most $L_n$; this follows from $\sum\kappa_i\le r_*$ and holds for every nondecreasing $U$, with a condition on $H_0$ that depends on $c_0$ only.
 6. The delicate steps of [R] (Section 13 there), which are used unchanged.
 
-**Checks.** The constants and exponents of Sections 4–6 were recomputed with 60-digit arithmetic for the levels $n\le6$, for $U(i)=ai$ with $a$ between $10^{-3}$ and $50$, $U(i)=K\ln i$, $\sqrt i$, $i^2$, $e^i$, and for $c_0$ between $10^{-3}$ and $10^{-300}$. Lemma 7.3′(b) was tested on truncated matrices with random and extremal $v$ (smallest observed value of $\ell\cdot D(k'\cdot\omega)[d]$, where $\ell$ is the number of low modes plus one: $0.505$; proved: $\ge\frac5{16}$), the case distinction of Step 2 by enumeration for $L=10$, and the statements about "low" and "not low" in 8.4 (3), (4) and in Section 9 by enumeration of all $k,k'$ for small $L$ and $\mathcal J_n$. After writing, every formula of this text was recomputed by hand, and all occurrences of $K$, $\nu$, $L_n$, $\mathcal K_n$, "low", $\kappa_i$, Lemma 6.1 and Proposition 7.2 in Sections 6–10 of [R] were looked up one by one, in order to make sure that the lists in Sections 3, 6 and 7 are complete. These tests are not part of the proof.
+**Checks.** The constants and exponents of Sections 4–6 were recomputed with 60-digit arithmetic for the levels $n\le6$, for $U(i)=ai$ with $a$ between $10^{-3}$ and $50$, $U(i)=K\ln i$, $\sqrt i$, $i^2$, $e^i$, and for $c_0$ between $10^{-3}$ and $10^{-300}$. (Six of these pairs with $c_0=10^{-3}$ do not satisfy $\sum\kappa_i\le r_*$ and say nothing about the theorem. The test was repeated for the other pairs and, for each $U$, with the largest $c_0$ which the hypotheses allow.) Lemma 7.3′(b) was tested on truncated matrices with random and extremal $v$ (smallest observed value of $\ell\cdot D(k'\cdot\omega)[d]$, where $\ell$ is the number of low modes plus one: $0.505$; proved: $\ge\frac5{16}$), the case distinction of Step 2 by enumeration for $L=10$, and the statements about "low" and "not low" in 8.4 (3), (4) and in Section 9 by enumeration of all $k,k'$ for small $L$ and $\mathcal J_n$. After writing, every formula of this text was recomputed by hand, and all occurrences of $K$, $\nu$, $L_n$, $\mathcal K_n$, "low", $\kappa_i$, Lemma 6.1 and Proposition 7.2 in Sections 6–10 of [R] were looked up one by one, in order to make sure that the lists in Sections 3, 6 and 7 are complete. These tests are not part of the proof.
