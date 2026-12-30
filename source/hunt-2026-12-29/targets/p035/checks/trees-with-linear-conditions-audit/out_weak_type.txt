@@ -1,0 +1,6 @@
+sqrt(d) = 1/2         t*P(|pi f| >= t) = 0.5854   lower bound 3/(40 sqrt d) = 0.15
+sqrt(d) = 1/4         t*P(|pi f| >= t) = 1.556   lower bound 3/(40 sqrt d) = 0.3
+sqrt(d) = 1/10        t*P(|pi f| >= t) = 4.524   lower bound 3/(40 sqrt d) = 0.75
+sqrt(d) = 1/100       t*P(|pi f| >= t) = 49.5   lower bound 3/(40 sqrt d) = 7.5
+sqrt(d) = 1/1000      t*P(|pi f| >= t) = 499.5   lower bound 3/(40 sqrt d) = 75
+sqrt(d) = 1/1000000   t*P(|pi f| >= t) = 5e+05   lower bound 3/(40 sqrt d) = 7.5e+04

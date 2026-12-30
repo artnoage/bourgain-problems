@@ -1,0 +1,30 @@
+seed 2
+  1.2: |Pi-Pi0|                      4.649e-08
+  1.2: norm leaves = norm all        8.882e-16
+  2.1 sum|v|-Pi                      5.008e-08
+  2.1 f.v=|v|                        4.651e-09
+  mu: |sum|mu|-norm|                 3.618e-12
+  ratio Pi/M                         1.247e+00
+  ratio Pi/(M sqrt n)                8.553e-01
+  L1: N(root)                        2.386e-12
+  L1: additivity                     3.553e-15
+  L1: (2.2)                          2.589e-12
+  2.3 -min beta                      5.421e-20
+  2.3 sum beta/(3 Pi)                4.613e-01
+  2.4a                               -2.913e-04
+  4.1 rank-dimW                      0.000e+00
+  2.4b energy/(20 Pi)                3.924e-02
+  E|n|                               9.999e-01
+  L4                                 -1.391e+01
+  F=nu phi(n)                        8.882e-16
+  3.4 identity                       6.253e-13
+  L5b pointwise1                     5.091e-14
+  L5b pointwise2                     2.081e-24
+  3.5                                5.068e-17
+  4.5 cancellation                   1.941e-12
+  L5a explicit                       -4.137e-18
+  L5b explicit                       -8.275e-18
+  L5c B_H explicit                   -1.218e-17
+  L5c phi^2/(2C1^2 or 8 B_H)         -9.992e-30
+  4.2 I1-I2+I3+I4                    2.248e-13
+  4.2 Pi identity                    1.839e-13
