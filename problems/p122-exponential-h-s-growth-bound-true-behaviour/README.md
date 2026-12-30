@@ -1,0 +1,5 @@
+# P122: exponential bound for the growth of H^s norms, true behaviour or crude estimate
+
+This problem is now recorded as solved in the literature (refereed papers; for the equations of Bourgain's text). The solution, its author and its status are in the table of solved problems in the [main README](../../README.md), and our check of the proof is [here](../../source/hunt-2026-12-29/lit-checks/P122.md).
+
+The former sheet has the history of the question, the examples with true exponential growth for some non-dispersive equations, and a remark of this project on growth for small data on the circle, from the paper [papers/p151-growth-sobolev-norms-nls-circle.pdf](../../papers/p151-growth-sobolev-norms-nls-circle.pdf). The sheet as it was before the solution: [PDF](https://github.com/paatai/bourgain-problems/blob/53e7ddd4796170d3f59d5c96f20e680d65003147/problems/p122-exponential-h-s-growth-bound-true-behaviour/problem.pdf), [TeX](https://github.com/paatai/bourgain-problems/blob/53e7ddd4796170d3f59d5c96f20e680d65003147/problems/p122-exponential-h-s-growth-bound-true-behaviour/problem.tex).
