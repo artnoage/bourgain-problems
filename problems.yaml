@@ -3216,7 +3216,7 @@ problems:
     frequencies, so the question stays open; with l independent of lambda the cut-off K(lambda) would
     have to grow faster than every power of 1/lambda; the integrated density of states and the
     Lyapunov exponent are, up to exp(-lambda^(-1/12)), functions with C^k norm at most lambda^(-C).
-    Smaller scales (even a Lipschitz bound) and higher frequencies stay open'
+    The Lipschitz bound at all scales is now proved by another method in P183; C^k bounds for k at least 2 at smaller scales and the contraction at higher frequencies stay open'
   slug: uniform-high-frequency-contraction-b-cocycle-mea
   pdf: problems/p263-uniform-high-frequency-contraction-b-cocycle-mea/problem.pdf
   solution: ''
