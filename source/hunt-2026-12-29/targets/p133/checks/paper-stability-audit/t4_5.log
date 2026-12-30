@@ -1,0 +1,18 @@
+order 5 eps 0.1 ||v_+|| 0.1083214855742837  predicted 0.10832148557428369
+  linear, tau=  2.0  ||e^{i tau}eta_lin - e^{i tau d^2}v_+|| / ||v_+|| = 1.484e-01
+  linear, tau=  4.0  ||e^{i tau}eta_lin - e^{i tau d^2}v_+|| / ||v_+|| = 2.532e-02
+  linear, tau=  8.0  ||e^{i tau}eta_lin - e^{i tau d^2}v_+|| / ||v_+|| = 2.179e-03
+  linear, tau= 16.0  ||e^{i tau}eta_lin - e^{i tau d^2}v_+|| / ||v_+|| = 4.308e-04
+  linear, tau= 30.0  ||e^{i tau}eta_lin - e^{i tau d^2}v_+|| / ||v_+|| = 4.662e-05
+  nonlinear tau= 20.0 |t|=0.0476  ||u-S-z||=1.3530e-05  ||eta||=1.0832e-01  local ||eta||_{|y|<3}=1.2090e-05  splitting error of S 1.1e-05
+  nonlinear tau= 15.0 |t|=0.0625  ||u-S-z||=4.8991e-05  ||eta||=1.0832e-01  local ||eta||_{|y|<3}=3.8547e-05  splitting error of S 3.8e-05
+  nonlinear tau= 10.0 |t|=0.0909  ||u-S-z||=2.0376e-04  ||eta||=1.0832e-01  local ||eta||_{|y|<3}=2.1969e-04  splitting error of S 8.9e-05
+  nonlinear tau=  8.0 |t|=0.1111  ||u-S-z||=2.3641e-04  ||eta||=1.0832e-01  local ||eta||_{|y|<3}=2.5124e-04  splitting error of S 1.2e-04
+  nonlinear tau=  6.0 |t|=0.1429  ||u-S-z||=5.4426e-04  ||eta||=1.0832e-01  local ||eta||_{|y|<3}=5.6321e-04  splitting error of S 1.5e-04
+  nonlinear tau=  5.0 |t|=0.1667  ||u-S-z||=1.2702e-03  ||eta||=1.0833e-01  local ||eta||_{|y|<3}=1.3946e-03  splitting error of S 1.7e-04
+  nonlinear tau=  4.0 |t|=0.2000  ||u-S-z||=2.7346e-03  ||eta||=1.0836e-01  local ||eta||_{|y|<3}=3.1714e-03  splitting error of S 1.9e-04
+  nonlinear tau=  3.0 |t|=0.2500  ||u-S-z||=3.2193e-03  ||eta||=1.0834e-01  local ||eta||_{|y|<3}=4.2656e-03  splitting error of S 2.2e-04
+  nonlinear tau=  2.0 |t|=0.3333  ||u-S-z||=1.6423e-02  ||eta||=1.0949e-01  local ||eta||_{|y|<3}=2.0364e-02  splitting error of S 2.4e-04
+  nonlinear tau=  1.0 |t|=0.5000  ||u-S-z||=4.4859e-02  ||eta||=1.1271e-01  local ||eta||_{|y|<3}=6.0124e-02  splitting error of S 2.7e-04
+  nonlinear tau=  0.5 |t|=0.6667  ||u-S-z||=8.5399e-02  ||eta||=1.2473e-01  local ||eta||_{|y|<3}=1.0493e-01  splitting error of S 2.8e-04
+  nonlinear tau=  0.0 |t|=1.0000  ||u-S-z||=1.7755e-01  ||eta||=1.4193e-01  local ||eta||_{|y|<3}=1.3559e-01  splitting error of S 3.0e-04

@@ -1,0 +1,1636 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.875in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Finite-codimensional stability of pseudo-conformal blow-up for the quintic nonlinear Schroedinger equation on the line},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[1]
+\raggedbottom
+\makeatletter\@secpenalty=0 \@endparpenalty=0 \@beginparpenalty=0 \@itempenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\sD}{\mathsf{D}}
+\newcommand{\sL}{\mathsf{L}}
+\newcommand{\sP}{\mathsf{P}}
+\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sR}{\mathsf{R}}
+\newcommand{\sV}{\mathsf{V}}
+\newcommand{\sK}{\mathsf{K}}
+\newcommand{\sW}{\mathsf{W}}
+\newcommand{\sph}{\mathsf{s}}
+\newcommand{\tth}{\mathsf{t}}
+\newcommand{\sn}{\mathfrak{s}}
+\newcommand{\fz}{\mathfrak{z}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vphi}{\varphi}
+\newcommand{\vth}{\vartheta}
+\newcommand{\vsg}{\varsigma}
+\newcommand{\wt}{\widetilde}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert#1\Bigr\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\weak}{\rightharpoonup}
+\newcommand{\ind}{\mathbf{1}}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\sech}{sech}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\Ran}{Ran}
+\DeclareMathOperator{\codim}{codim}
+
+\begin{document}
+
+\title[Finite-codimensional stability of pseudo-conformal blow-up]{Finite-codimensional stability of pseudo-conformal\\ blow-up for the quintic nonlinear Schr\"odinger\\ equation on the line}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{30 December 2026}
+
+\subjclass[2020]{Primary 35Q55, 35B44; Secondary 35B35, 35P25, 37K45}
+
+\keywords{Nonlinear Schr\"odinger equation, critical nonlinearity, pseudo-conformal blow-up, stable manifold, Bourgain--Wang solutions, distorted Fourier transform}
+
+\begin{abstract}
+We consider the focusing quintic nonlinear Schr\"odinger equation $iu_t+u_{xx}+|u|^4u=0$ on the line and its explicit pseudo-conformal blow-up solution $S$. In the weighted Sobolev space $X_N$ that Bourgain and Wang used in 1997, with even $N\ge8$, we construct a real-analytic submanifold $\cM$ of real codimension exactly $2N+6$ that contains $S(-1)$. For every datum $u(-1)\in\cM$ the solution blows up at time $0$ at the origin with the profile and the rate of $S$. The difference $u(t)-S(t)$ stays small in a weighted Sobolev space up to the blow-up time, and it converges to a regular part $z^*$ that vanishes to order $N$ at the origin. The manifold is parametrised analytically and one-to-one by $z^*$, and for $N\ge10$ it is characterised by the form of the solutions at the blow-up time. In dimension one this is a precise form of the stability for data in ``finite codimensional spaces'' that Bourgain and Wang expected. The proof combines the distorted Fourier transform for the linearised operator, which goes back to Buslaev and Perelman, with an integral equation that is solved from infinity in the pseudo-conformal variables; no modulation parameters are used. The spectral facts that are needed are known, and we include short proofs. We do not claim that the codimension is optimal. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+We consider the focusing quintic nonlinear Schr\"odinger equation on the line,
+\begin{equation}\label{eq:nls}
+iu_t+u_{xx}+|u|^4u=0,\qquad u=u(t,x)\in\C,\quad x\in\R .
+\end{equation}
+It is critical in $L^2$. Its ground state is
+\begin{equation}\label{eq:Q}
+Q(x)=3^{1/4}(\cosh2x)^{-1/2},\qquad Q''-Q+Q^5=0,
+\end{equation}
+and the pseudo-conformal transformation maps the soliton $e^{it}Q(x)$ to the explicit solution
+\begin{equation}\label{eq:S}
+S(t,x)=\frac1{|t|^{1/2}}\,Q\Bigl(\frac x{|t|}\Bigr)\exp\Bigl(-\frac{ix^2}{4|t|}+\frac i{|t|}\Bigr),\qquad t<0 .
+\end{equation}
+It blows up at time $0$ at the point $x=0$. The norm $\norm{\partial_xS(t)}_{L^2}$ is of size $|t|^{-1}$, and the whole mass $\norm Q_{L^2}^2$ concentrates at this point.
+
+In 1997 Bourgain and Wang \cite{BW} constructed further solutions that blow up like $S$. They consider the equation $iu_t+\Delta u+|u|^{4/d}u=0$ in $\R^d$ for $d\in\{1,2\}$; this is equation (1.1) of their paper. They write $\tilde R$ for its explicit pseudo-conformal blow-up solution, which for $d=1$ is $S$ up to a constant phase factor (see Section~\ref{subsec:compare}), and $z_\phi$ for the solution with $z_\phi(0)=\phi$. Let $X_A$ be the space of all $\phi\in H^A(\R^d)$ with $(1+|x|)^A\phi\in L^2(\R^d)$. They prove \cite[Theorem~1$'$]{BW}: given $A$ there is $A_1$ such that for every $\phi\in X_{A_1}$ that vanishes at $x=0$ to a high order there is a solution
+\[
+u=\tilde R+z_\phi+w\quad\text{on }[-\delta,0),\qquad w\in C([-\delta,0];X_A),\quad\norm{w(t)}_{X_A}\le|t|^A\ \text{ for }|t|\to0 .
+\]
+So $u$ is the sum of the singular part $\tilde R$ and a part that is regular up to the blow-up time, where it is equal to $\phi$. At the end of their introduction Bourgain and Wang write \cite[p.~201]{BW}:
+\begin{quote}
+There is no doubt that elaborating the techniques presented here and an appropriate scattering theory should also lead to general stability of solutions of (1.1) nearby $\tilde R$, provided we restrict data to appropriate finite codimensional spaces.
+\end{quote}
+In this paper we prove such a statement in dimension one. We prescribe the data at time $-1$, and we show that the solution stays close to $S$ up to the blow-up time if the datum lies on a certain submanifold $\cM\ni S(-1)$ of finite codimension in the space $X_N$. Some restriction of the data is necessary: for $0<\varepsilon<1$ the datum $(1-\varepsilon)S(-1)$ has a mass smaller than $\norm Q_{L^2}^2$, and by a theorem of Weinstein the solution with this datum is global, see \cite[p.~1]{MN}.
+
+\subsection{Results}\label{subsec:results}
+\emph{Throughout the paper $N\ge8$ is a fixed even integer.} Let
+\begin{equation}\label{eq:XN}
+X_N=\bigl\{f\in H^N(\R;\C):\ \ang x^Nf\in L^2(\R)\bigr\},\qquad\norm f_{X_N}=\sum_{a+b\le N}\norm{x^a\partial_x^bf}_{L^2},
+\end{equation}
+where $\ang x=(1+x^2)^{1/2}$. This is the space $X_A$ of \cite{BW} with $A=N$ and $d=1$, with an equivalent norm, see Lemma~\ref{lem:X}. For other exponents we use the same definition. Since the linearised equation is only real-linear, \emph{we regard $X_N$ as a real Banach space}, and codimensions are real codimensions. We also use the closed subspaces
+\begin{equation}\label{eq:PN}
+\begin{aligned}
+\cP_N&=\bigl\{g\in X_N:\ \partial_x^jg(0)=0,\ 0\le j\le N-1\bigr\},\\
+X_N^\flat&=\Bigl\{g\in X_N:\ \int_\R y^jg(y)\,dy=0,\ 0\le j\le N-1\Bigr\}.
+\end{aligned}
+\end{equation}
+The space $\cP_N$ is used in \cite[(1.19)]{BW}. The Fourier transform maps $X_N^\flat$ onto $\cP_N$.
+
+\emph{Submanifolds.} A map $g$ from an open subset of a real Banach space $\cX$ to a real Banach space $\cX'$ is called \emph{real-analytic} if for every point $x_0$ of its domain there are $\varrho>0$ and bounded symmetric $j$-linear maps $P_j:\cX^j\to\cX'$, $j\ge0$, such that $\sum_j\norm{P_j}\varrho^j<\infty$ and $g(x_0+h)=\sum_jP_j(h,\dots,h)$ for $\norm h<\varrho$. Such a map is of class $C^\infty$. A subset $\cM$ of $\cX$ is called a \emph{real-analytic submanifold of codimension $m$} if every $p\in\cM$ has an open neighbourhood $V$ in $\cX$ such that
+\begin{equation}\label{eq:submfd}
+\cM\cap V=\{p+f+G(f):\ f\in U\}
+\end{equation}
+for some decomposition $\cX=Y\oplus Z$ into closed subspaces with $\dim_{\R}Z=m$, some open set $U\subset Y$ with $0\in U$, and some real-analytic map $G:U\to Z$ with $G(0)=0$. The tangent space of $\cM$ at $p$ is $T_p\cM=\{f+DG(0)f:f\in Y\}$. It consists of the derivatives $\gamma'(0)$ of the $C^1$ curves $\gamma$ in $\cM$ with $\gamma(0)=p$, because near $s=0$ these curves are $\gamma(s)=p+f(s)+G(f(s))$ with $C^1$ curves $f(s)$ in $Y$. So it does not depend on the choices in \eqref{eq:submfd}, and neither does $m=\codim T_p\cM$.
+
+\begin{theorem}\label{thm:main}
+Let $N\ge8$ be even. There are a constant $C$ and a real-analytic submanifold $\cM$ of $X_N$ of codimension exactly $2N+6$ with $S(-1)\in\cM$ such that the following holds. For every $u_0\in\cM$ the solution $u$ of \eqref{eq:nls} with $u(-1)=u_0$ exists on $[-1,0)$, $u\in C([-1,0);X_N)$, and it blows up at time $0$ in the following sense.
+\begin{enumerate}
+\item[(a)] \emph{(Stability up to the blow-up time.)} For $-1\le t<0$
+\begin{equation}\label{eq:stab}
+\norm{u(t)-S(t)}_{X_{N/2}}\le C\norm{u_0-S(-1)}_{X_N},
+\end{equation}
+and there is $z^*\in\cP_N$ such that $u(t)-S(t)\to z^*$ in $X_{N/2}$ as $t\to0^-$.
+\item[(b)] \emph{(Rate.)} $\bigl|\,|t|\,\norm{\partial_xu(t)}_{L^2}-\norm{Q'}_{L^2}\bigr|\le C|t|$ for $-1\le t<0$.
+\item[(c)] \emph{(Concentration of mass.)} As $t\to0^-$ we have $|u(t,x)|^2\,dx\weak\norm Q_{L^2}^2\,\delta_0+|z^*(x)|^2\,dx$ weakly as measures, tested with bounded continuous functions.
+\item[(d)] \emph{(Parametrisation.)} The map $u_0\mapsto z^*$ is a bijection from $\cM$ onto an open neighbourhood of $0$ in $\cP_N$. The inverse map $z^*\mapsto u_0$ is real-analytic as a map into $X_N$, and $u_0\mapsto z^*$ is the restriction to $\cM$ of a real-analytic map that is defined in a neighbourhood of $\cM$ in $X_N$. We have $z^*=0$ only for $u_0=S(-1)$.
+\end{enumerate}
+\end{theorem}
+
+In particular the blow-up point is $x=0$, and the mass that concentrates there is $\norm Q_{L^2}^2$.
+
+The proof uses the variables $\tau=|t|^{-1}-1$ and $y=x/|t|$. There $S$ becomes the soliton $e^{i\tau}Q$, blow-up at time $0$ becomes the behaviour as $\tau\to\infty$, and at time $t=-1$ the transformation is the multiplication operator
+\begin{equation}\label{eq:C}
+(\cC g)(x):=e^{i-ix^2/4}g(x),\qquad\cC Q=S(-1),
+\end{equation}
+see Lemma~\ref{lem:pc}. In these variables we have the following more detailed result. The norm $|z(\tau)|_\tau$ in part (d) is a norm of the solution at time $\tau$ that is adapted to the linearised flow. It is defined in \eqref{eq:profile} and \eqref{eq:zdef}.
+
+\begin{theorem}\label{thm:sol}
+Let $N\ge8$ be even. There are a closed real subspace $Y_0\subset X_N$ of codimension exactly $2N+6$, numbers $r,C>0$ and a real-analytic map
+\[
+\Psi:\ B_r:=\{f\in Y_0:\norm f_{X_N}<r\}\to X_N,\qquad\norm{\Psi(f)}_{X_N}\le C\norm f_{X_N}^2,
+\]
+with the following properties.
+\begin{enumerate}
+\item[(a)] \emph{(Solutions.)} For $f\in B_r$ the solution $v$ of \eqref{eq:nls} with $v(0)=Q+f+\Psi(f)$ exists for all $\tau\ge0$, $v\in C([0,\infty);X_N)$, and $v(\tau)=e^{i\tau}(Q+\eta(\tau))$ with
+\begin{equation}\label{eq:thm-est}
+\begin{gathered}
+\norm{\eta(\tau)}_{H^N}\le C\norm f_{X_N},\qquad\norm{\eta(\tau)}_{L^\infty}\le C\ang\tau^{-1/2}\norm f_{X_N},\\
+\norm{e^{-c\ang y}\eta(\tau)}_{H^N}\le C_c\ang\tau^{-\frac N2-\frac34}\norm f_{X_N}\qquad(c>0).
+\end{gathered}
+\end{equation}
+\item[(b)] \emph{(Scattering.)} There is $v_+\in X_N^\flat$ with
+\begin{equation}\label{eq:thm-scat}
+\bnorm{v(\tau)-e^{i\tau}Q-e^{i\tau\partial_y^2}v_+}_{H^N}\to0\qquad(\tau\to\infty).
+\end{equation}
+The map $f\mapsto v_+$ is the restriction to $B_r$ of a real-linear isomorphism from $Y_0$ onto $X_N^\flat$.
+\item[(c)] \emph{(Manifold.)} The set $\cM_0:=\{Q+f+\Psi(f):f\in B_r\}$ is a real-analytic submanifold of $X_N$ of codimension exactly $2N+6$ with tangent space $Y_0$ at $Q$. More precisely, let $Z_0$ be any complement of $Y_0$ in $X_N$. If we replace $r$ by a sufficiently small number, which depends on $Z_0$, then $\cM_0=\{Q+f+G(f):f\in U\}$ with an open neighbourhood $U$ of $0$ in $Y_0$ and a real-analytic map $G:U\to Z_0$ that satisfies $G(0)=0$ and $DG(0)=0$.
+\item[(d)] \emph{(Uniqueness.)} There is $\varepsilon_1>0$ with the following property. If $v\in C([0,\infty);X_N)$ is a solution of \eqref{eq:nls} and the profile $z(\tau)$ of $\eta=e^{-i\tau}v-Q$ satisfies $\sup_{\tau\ge0}|z(\tau)|_\tau<\varepsilon_1$, then $v(0)\in\cM_0$. Conversely, the solutions of part \textup{(a)} satisfy $\sup_\tau|z(\tau)|_\tau\le C\norm f_{X_N}$.
+\end{enumerate}
+\end{theorem}
+
+The manifold of Theorem~\ref{thm:main} is
+\begin{equation}\label{eq:MM0}
+\cM=\cC\cM_0,\qquad T_{S(-1)}\cM=\cC Y_0,\qquad z^*(x)=(4\pi)^{-1/2}\,e^{i-i\pi/4}\,e^{ix^2/4}\,\widehat{v_+}\Bigl(\frac x2\Bigr).
+\end{equation}
+The space $Y_0$ is described by $2N+6$ real linear conditions in Lemma~\ref{lem:codim}.
+
+\emph{Data in a space of finite codimension.} Part (c) of Theorem~\ref{thm:sol} says how we understand the restriction to ``finite codimensional spaces''. One can prescribe every small $f$ in the closed subspace $Y_0$ of finite codimension. Then there is exactly one correction $g=G(f)$ in the fixed finite-dimensional space $Z_0$ such that $Q+f+g\in\cM_0$. It depends analytically on $f$, and it is of size $O(\norm f_{X_N}^2)$. We do not claim that no other correction in $Z_0$ leads to blow-up like $S$. Within $\cM_0$ the correction cannot be avoided: in Proposition~\ref{prop:linear} we show that $\cM_0$ does not contain all small data $Q+f$ with $f$ in a closed linear subspace of finite codimension, whatever this subspace is.
+
+\emph{The codimension.} The number $2N+6\ge22$ is exact for the manifold $\cM$. Six conditions come from the generalised kernel of the linearised operator, and $2N$ conditions say that $z^*$ vanishes at the blow-up point to order $N$. They are not all necessary for blow-up with the profile and the rate of $S$, and $\cM$ does not contain all data near $S(-1)$ that lead to such a blow-up, see Sections~\ref{subsec:open}, \ref{subsec:sym} and~\ref{subsec:conditions}. For example the data $e^{i\theta}u_0$, $u_0\in\cM$, with small real $\theta$ form a manifold of codimension $2N+5$ (Proposition~\ref{prop:phase}).
+
+\emph{Relation to the solutions of Bourgain and Wang.} The solutions of Theorem~\ref{thm:main} have the form $u=S+z+w$, where $z$ is the solution of \eqref{eq:nls} with $z(0)=z^*$ and $\norm{w(t)}_{L^2}\le C|t|^{\frac N2-\frac14}$. For $N\ge10$ this form characterises the manifold: $\cM$ is the set of all data in $X_N$ whose solutions are $S+z+w$, where $z$ is a solution of \eqref{eq:nls} with $z(0)$ in a certain neighbourhood of $0$ in $\cP_N$, and $\norm{w(t)}_{L^2}=O(|t|^B)$ for some $B>4$ (Corollary~\ref{cor:char}). So the codimension $2N+6$ belongs to this form of the solutions and not to the method of the proof. In particular, for $N\ge10$ the manifold $\cM$ contains the data $u(-1)$ of the solutions of \cite{BW} with the singular part $S$ and with a regular part $\phi$ that is small in $X_N$ and belongs to $\cP_{A_1}$ with a sufficiently large $A_1=A_1(N)$, and these data are dense in $\cM$. This is shown in Section~\ref{subsec:compare}.
+
+\subsection{What was known}\label{subsec:known}
+
+\emph{Bourgain and Wang.} The construction in \cite{BW} starts at the blow-up time: the regular part $\phi$ is prescribed at $t=0$. The remainder $w=w_\phi$ has a Lipschitz dependence on $\phi$, namely
+\[
+\norm{w_\phi(t)-w_\psi(t)}_{X_A}\le C|t|^A\norm{\phi-\psi}_{X_{A_1}},
+\]
+where $A_1$ is sufficiently large depending on $A$ \cite[(3.47)]{BW}. So one gets a family of solutions with parameters $\phi$ in a space of finite codimension. But the parameter is measured in a stronger norm than the solution, and nothing is said about the set of the data $u(t_0)$ at a fixed time $t_0<0$. In \cite{BW} the statement on data is the expectation that is expressed in the sentence quoted above. For given $\phi$ and given phase the solution is unique in a class of functions that are close to $S+z_\phi$: see \cite[Theorem~1.1]{MRS}, where the case $d=2$ is stated, and \cite[Theorem~1.4]{RSZ} for solutions with several blow-up points in dimensions one and two.
+
+Later papers describe the result of \cite{BW} informally as stability of $S$ on a set of finite codimension, for instance \cite[p.~14]{Ra}, \cite[p.~296]{Ra13}, \cite[p.~4]{KLR} and \cite[p.~6]{NS}. In the same sense Krieger, Lenzmann and Rapha\"el prove a ``finite codimensional stability'' for a Hartree equation in $\R^4$ \cite[Theorem~2]{KLR}: there, too, a small regular part is prescribed at the blow-up time. For equation \eqref{eq:nls} we have not found in the literature a theorem which says that data at a fixed time before the blow-up fill a submanifold of finite codimension.
+
+\emph{Krieger and Schlag.} The closest result is due to Krieger and Schlag \cite{KrS2}. They consider equation \eqref{eq:nls}, and they do prescribe data at a fixed time. Fix five real parameters for the symmetries, and let $W$ be the corresponding modulated ground state. Let $U$ be a function that is small in a suitable norm $|||\cdot|||$ and orthogonal to the six root functions of the adjoint linearised operator. Then there are six real numbers $\tilde\lambda_i$ of size $O(|||U|||^2)$ and a modulation $\cT_\infty$ with five parameters, all depending on $U$, such that the solution with the datum $W+\cT_\infty^{-1}\bigl[U+\sum_i\tilde\lambda_i\eta_i\bigr]$ blows up with the rate $1/(T-t)$ of $S$ \cite[Theorem~1.3]{KrS2}. Here $\eta_1,\dots,\eta_6$ are the root functions of the linearised operator. Five of them are due to symmetries. So, apart from the symmetries, only one condition is lost, and $U$ need not satisfy any condition that corresponds to our $2N$ conditions. In this respect their theorem is much stronger than ours. On the other hand, the correction is found with a fixed point theorem of Schauder--Tikhonov type, and it is not shown to be a continuous function of $U$. According to the abstract the authors prove ``a version of a conjecture of Perelman, establishing the existence of a codimension one stable blow-up manifold in the measurable category''. The conjecture says: ``There exists a codimension $1$ manifold of initial data resulting in the non-generic blow-up behavior'' \cite[Conjecture~1.2]{KrS2}. According to \cite[p.~4]{KrS2} it is also implicitly mentioned, in a less precise form, in Bourgain's book on nonlinear Schr\"odinger equations of 1999. Perelman had expressed it in the introduction of \cite{Per01}, where she constructed solutions that blow up with the log-log rate $\bigl(\log|\log(T-t)|/(T-t)\bigr)^{1/2}$. About the data near the ground state whose solutions blow up with a different rate she wrote, with a reference to \cite{BW}: ``it may be reasonable to expect the exceptional set of initial data to be a one-codimensional manifold and the corresponding solutions to behave (up to the invariances of the equation) like the explicit ones''. After their theorem Krieger and Schlag write \cite[p.~5]{KrS2}:
+\begin{quote}
+We observe that this result would imply Conjecture 1.2 if we could show Lipschitz continuous dependence of the $\tilde\lambda_i$, $a_\infty$ etc.\ on $U(0,x)$, along the lines of [KriSch1]. However, we cannot establish this. Indeed, even demonstrating the possibility or impossibility of choosing these parameters in continuous fashion appears extremely difficult.
+\end{quote}
+(Here $a_\infty$ is one of the five parameters of $\cT_\infty$, and [KriSch1] is \cite{KrS1}.) So the set of data that they find is not shown to be a manifold in the sense of Section~\ref{subsec:results}.
+
+\emph{Instability.} The blow-up of $S$ is unstable. In dimension two Merle, Rapha\"el and Szeftel \cite[Theorem~1.2]{MRS} proved for the solutions $u$ of \cite{BW} with small radial regular part that there is a continuous curve of data with parameter $\epsilon\in[-1,1]$, equal to $u(-1)$ at $\epsilon=0$, such that for $\epsilon>0$ the solutions are global and scatter, and for $\epsilon<0$ they blow up with the log-log rate; they add that the extension to dimension one and to non-radial data is straightforward \cite[p.~6]{MRS}. They also write that solutions with the pseudo-conformal blow-up speed ``have been conjectured to be unstable and to live on a codimension one manifold'' \cite[p.~3]{MRS}. That the data form a manifold of codimension one is stated as an open problem by Martel, Merle, Rapha\"el and Szeftel \cite[Section~2.7, (1)]{MMRS}: ``Does the set of initial data corresponding to Bourgain--Wang solutions form a codimension $1$ manifold?'' For two other equations theorems of this type are known. For the critical generalised Korteweg--de Vries equation Martel, Merle, Nakanishi and Rapha\"el \cite[Theorem~1.5]{MMNR} constructed a $C^1$ threshold manifold of codimension one near the soliton; about the critical nonlinear Schr\"odinger equation they say that ``no construction of a threshold manifold has been achieved in that case'' \cite[p.~4]{MMNR}. For the self-dual Chern--Simons--Schr\"odinger equation in equivariance classes $m\ge3$ Kim and Kwon \cite[Theorem~1.3]{KK} constructed a locally Lipschitz manifold of codimension one of data that lead to pseudo-conformal blow-up.
+
+\emph{Spectral and scattering theory.} The distorted Fourier transform for linearised Schr\"odinger operators on the line is due to Buslaev and Perelman \cite{BP93}, and the spectral facts that we need were proved by Perelman \cite{Per01}. Details and further references are given at the beginning of Section~\ref{sec:linear} and in Section~\ref{subsec:S}. Collot and Germain \cite{CG} use this transform to prove asymptotic stability of solitary waves for a class of equations in dimension one; they mention equation \eqref{eq:nls} as an interesting open problem for their method \cite[Section~1.8]{CG}.
+
+\subsection{What is new, and what stays open}\label{subsec:open}
+
+\emph{New.} As far as we know the following is new.
+\begin{itemize}
+\item The set $\cM$ of data is a submanifold of one fixed Banach space, it is real-analytic, and its codimension is finite and known exactly.
+\item The solutions with data in $\cM$ stay close to $S$ up to the blow-up time, with the bound \eqref{eq:stab} that is linear in the distance of the data.
+\item The regular part $z^*$ is a coordinate on $\cM$. It ranges over a full neighbourhood of $0$ in the space $\cP_N$, with the same $N$ as for the data. There is no loss of derivatives or of weights between $z^*$ and $u(-1)$.
+\item For $N\ge10$ the manifold is characterised by the form of the solutions at the blow-up time (Corollary~\ref{cor:char}).
+\end{itemize}
+In the proof, the estimates with the norms $\cB_T$ of Section~\ref{sec:norms} seem to be new, and also some parts of the proofs of the spectral facts, see the end of Section~\ref{subsec:S}.
+
+\emph{Smaller codimension.} The problem of codimension one \cite[Section~2.7, (1)]{MMRS} stays open. Our $2N$ conditions on $z^*$ are used in the proof, but they are not necessary for blow-up with the profile and the rate of $S$. Martel and Naumkin \cite[Theorem~1]{MN} constructed solutions with $|t|\,\norm{\partial_xu(t)}_{L^2}\to\norm{Q'}_{L^2}$ and $u(t)-S(t)\to r^*$ in $L^2$ such that $r^*(x)=|x|+i\kappa_*x^2$ near $x=0$ with a universal constant $\kappa_*$. So the regular part need not vanish to high order at the blow-up point. We explain in Section~\ref{subsec:conditions} where these conditions enter and why such regular parts are to be expected. The determination of all possible regular parts is an open problem \cite[p.~4]{MN}.
+
+\emph{Dimension two and higher.} The results of \cite{BW} hold for $d\in\{1,2\}$. We consider only $d=1$. For the cubic equation in dimension two the analogues of Theorems~\ref{thm:main} and~\ref{thm:sol} are proved in the companion note \cite{Stwo}, without a symmetry assumption and for every even $N\ge8$; the codimension there is $N(N-1)+8$. The proof uses one computer-assisted theorem, the spectral property of G.~Fibich, F.~Merle and P.~Rapha\"el for $d=2$ (Physica~D \textbf{220} (2006), 1--13); a proof of it in which all computations have rigorous error bounds is given in \cite{SP}. As far as we know, the question is open in higher dimensions, where in addition the nonlinearity $|u|^{4/d}u$ is not smooth.
+
+\emph{More general solutions than $S$.} We consider data near $S(-1)$, so the regular part $z^*$ is small. The same question can be asked near the solutions of \cite{BW} with a large regular part, near solutions with several blow-up points as in \cite{RSZ}, and near solutions with successive blow-up times as in \cite[Theorem~2]{BW}. In the literature these questions are open, as far as we know. (A further companion note, on regular parts of any size that vanish to a sufficiently high order at the blow-up point, is being audited.) For a large regular part the linearised equation has coefficients that depend on time, and the transform that we use here is not available.
+
+\subsection{Idea of the proof}\label{subsec:idea}
+Let $v=e^{i\tau}(Q+\eta)$. Then $\partial_\tau\eta=A\eta+iF(\eta)$, where $A$ is the linearised operator and $F$ is at least quadratic.
+
+\emph{The ``appropriate scattering theory''.} We diagonalise $A$ by a distorted Fourier transform $\cF$ with inverse $\cG$ and write
+\[
+\eta(\tau)=\cG\bigl[e^{-i\tau(1+k^2)}h(\tau)\bigr]+n(\tau),\qquad n(\tau)\in\cK,
+\]
+where $\cK$ is the generalised kernel of $A$, which has dimension six. We call $h(\tau)$ the profile. We determine $h$ and $n$ from an integral equation that is solved from $\tau=\infty$: we prescribe $h(\infty)=h_\infty$ and $n(\infty)=0$. No modulation parameters are introduced. The manifold $\cM_0$ is the set of the data $Q+\eta(0)$ that one obtains if $h_\infty$ runs through a small ball in the space of profiles that vanish at $k=0$ to order $N$. The map from $h_\infty$ to the regular part $z^*$ is linear and explicit.
+
+\emph{Why the integral equation is a contraction.} There are two reasons.
+\begin{itemize}
+\item The edges of the continuous spectrum are not resonances. Therefore the distorted waves vanish at $k=0$. If $h_\infty$ vanishes at $k=0$ to order $N$, then $\eta$ decays like $\tau^{-N/2-3/4}$ on compact sets. The terms of degree $2$, $3$ and $4$ in $F(\eta)$ contain a power of $Q$, so they are localised and decay like $\tau^{-N-3/2}$. To control the profile in $X_N$ we differentiate $e^{i\tau k^2}$ up to $N$ times with respect to $k$, and this costs only $\tau^N$.
+\item The quintic term is not localised. For this term we use the factorisation \eqref{eq:zeta-fact} of the free Schr\"odinger group. It shows that on the side of the profile the quintic term is a product of five regular functions with a factor $\tau^{-2}$. In the variables $(t,x)$ this corresponds to the fact that $|u|^4u$ is harmless for a regular solution.
+\end{itemize}
+Both effects are measured by the norms $\norm h_{\cB_T}$ of Section~\ref{sec:norms} with $T=\ang\tau$. They describe the vanishing of $h$ at $k=0$ on the scale $|k|\sim T^{-1/2}$. They are bounded for $T\to\infty$ exactly if $h$ vanishes at $k=0$ to order $N$, and this is why the final profile $h_\infty$ is in the right space.
+
+\emph{Organisation.} Section~\ref{sec:prelim} contains preliminaries. In Section~\ref{sec:spec} we prove the spectral facts, in Section~\ref{sec:linear} we construct the distorted Fourier transform, and in Section~\ref{sec:norms} we prove linear estimates. The nonlinear estimates are in Section~\ref{sec:nonlin}. Theorem~\ref{thm:sol} is proved in Section~\ref{sec:mfd} and Theorem~\ref{thm:main} in Section~\ref{sec:blowup}. Section~\ref{sec:remarks} contains complements. The proofs of Theorems~\ref{thm:main} and~\ref{thm:sol} are self-contained: apart from standard facts on Sobolev spaces, Fourier transform, ordinary differential equations and compact operators, everything is proved. (For the consequences in Section~\ref{subsec:compare} we also use \cite[Theorem~1$'$]{BW}.)
+
+\subsection{Notation}\label{subsec:notation}
+We write $\ang x=(1+x^2)^{1/2}$ and $\ang{f,g}=\int_\R f\,\overline g\,dy$. The Fourier transform is $\hat g(k)=\int_\R e^{-iky}g(y)\,dy$. So
+\[
+g(y)=\frac1{2\pi}\int_\R e^{iky}\hat g(k)\,dk,\qquad\norm g_{L^2}^2=\frac1{2\pi}\norm{\hat g}_{L^2}^2,\qquad e^{is\partial_y^2}g(y)=\frac1{2\pi}\int_\R e^{iky-isk^2}\hat g(k)\,dk .
+\]
+Functions are complex-valued if nothing else is said. We write $\norm f_{H^m}=\sum_{b\le m}\norm{\partial^bf}_{L^2}$ for integers $m\ge0$, also on half-lines. The letters $C,C_a,C_{ab},\dots$ denote constants that may change from line to line. They depend only on $N$, on the indices and on fixed cut-off functions, and never on the variables $y,k,t,\tau,T$. If a statement concerns functions of the frequency $k$, we sometimes write $X_N(\R_k)$. A prime denotes the derivative of a function of one variable, and for functions of $(y,k)$ it denotes $\partial_y$.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Solutions}\label{subsec:sol}
+Let $I\subset\R$ be an interval. A \emph{solution} of \eqref{eq:nls} on $I$ is a function $u\in C(I;H^1(\R))$ that satisfies \eqref{eq:nls} in the sense of distributions in the interior of $I$. Then $u\in C^1(I;H^{-1}(\R))$. \emph{Two solutions on $I$ that agree at one time $t_0\in I$ are equal.} To see this let $u_1,u_2$ be such solutions and $\varphi=u_1-u_2$. The function $\norm{\varphi(t)}_{L^2}^2$ is of class $C^1$, and since $\ang{\varphi_{xx},\varphi}=-\norm{\varphi_x}_{L^2}^2$ is real,
+\[
+\frac d{dt}\norm\varphi_{L^2}^2=2\re\ang{\varphi_t,\varphi}=-2\im\int\bigl(|u_1|^4u_1-|u_2|^4u_2\bigr)\overline\varphi\,dx .
+\]
+On compact subintervals of $I$ the functions $u_1,u_2$ are bounded, because $H^1(\R)\subset L^\infty(\R)$. So the modulus of the right-hand side is at most $C\norm\varphi_{L^2}^2$, and $\varphi=0$ by Gronwall's inequality. The same computation with $\varphi$ replaced by a solution $u$ shows that $\norm{u(t)}_{L^2}$ is constant.
+
+If $u\in C(I;X_N)$ is a solution, then $u_t=i(u_{xx}+|u|^4u)\in C(I;H^{N-2}(\R))$, so $u\in C^1(I;H^{N-2}(\R))$, and \eqref{eq:nls} holds in the classical sense.
+
+\subsection{The spaces \texorpdfstring{$X_M$}{XM}}\label{subsec:X}
+For an integer $M\ge1$ let $X_M$ be defined by \eqref{eq:XN} with $M$ in place of $N$. We fix an even function $\chi_1\in C_c^\infty(\R;[0,1])$ with $\chi_1=1$ on $[-1,1]$ and $\chi_1=0$ outside $[-2,2]$.
+
+\begin{lemma}\label{lem:X}
+Let $M\ge1$ be an integer.
+\begin{enumerate}
+\item[(a)] For $f\in X_M$
+\[
+\sum_{b=0}^M\norm{\ang x^{M-b}\partial_x^bf}_{L^2}\le C\bigl(\norm f_{H^M}+\norm{\ang x^Mf}_{L^2}\bigr).
+\]
+So both sides are norms on $X_M$ that are equivalent to $\norm f_{X_M}$. The space $C_c^\infty(\R)$ is dense in $X_M$. The Fourier transform is an isomorphism of $X_M$ onto itself. If $g\in C^\infty(\R)$ is bounded together with all its derivatives, then $\norm{gf}_{X_M}\le C_g\norm f_{X_M}$.
+\item[(b)] $\norm{fg}_{X_M}\le C\norm f_{X_M}\norm g_{X_M}$ for $f,g\in X_M$.
+\item[(c)] The operators $e^{isx^2}$ and $e^{is\partial_x^2}$ with $|s|\le1$, and $f\mapsto f(\lambda\,\cdot\,)$ with $\lambda$ in a compact subset of $(0,\infty)$, are bounded in $X_M$ uniformly in the parameter, and they are strongly continuous in the parameter.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let $f\in C_c^\infty(\R)$ and $A_b:=\norm{\ang x^{M-b}\partial^bf}_{L^2}$. For $1\le b\le M-1$ one integration by parts gives
+\[
+A_b^2=-\int\ang x^{2M-2b}\,\partial^{b-1}f\,\overline{\partial^{b+1}f}\,dx-\int\bigl(\ang x^{2M-2b}\bigr)'\,\partial^{b-1}f\,\overline{\partial^bf}\,dx\le A_{b-1}A_{b+1}+CA_{b-1}A_b .
+\]
+Hence for every $\epsilon>0$ we have $A_b\le\epsilon A_{b+1}+C_\epsilon A_{b-1}$. By induction on $b=1,\dots,M-1$ this implies that $A_b\le\epsilon A_{b+1}+C'_\epsilon A_0$ for every $\epsilon>0$: insert $A_{b-1}\le\epsilon'A_b+C'_{\epsilon'}A_0$ with a small $\epsilon'$ and absorb the term with $A_b$. So $A_{M-1}\le A_M+CA_0$, then $A_{M-2}\le A_{M-1}+CA_0$, and so on. We get $\sum_bA_b\le C(A_0+A_M)$, which is the inequality for $f\in C_c^\infty(\R)$.
+
+Let $f\in X_M$. The functions $\chi_1(\cdot/R)f$ converge to $f$ as $R\to\infty$ in the norm $\norm f_{H^M}+\norm{\ang x^Mf}_{L^2}$, and each of them can be approximated in this norm by mollification, because the supports stay in a compact set. So $C_c^\infty(\R)$ is dense in $X_M$ for this norm. Consequently the inequality holds in $X_M$, and the three norms are equivalent. The Fourier transform exchanges $\norm f_{H^M}$ and $\norm{\ang x^Mf}_{L^2}$ up to constants. The last statement follows from Leibniz' rule.
+
+(b) $H^M(\R)$ is an algebra that is contained in $L^\infty(\R)$, and $\norm{\ang x^Mfg}_{L^2}\le\norm f_{L^\infty}\norm{\ang x^Mg}_{L^2}$.
+
+(c) We have $\partial^b(e^{isx^2}f)=e^{isx^2}(\partial+2isx)^bf=e^{isx^2}\sum_{i\le b}P_{b,i}(s,x)\,\partial^{b-i}f$ with polynomials $P_{b,i}$ whose degree in $x$ is at most $i$. By (a) this gives the uniform bound for $e^{isx^2}$. For $f\in C_c^\infty(\R)$ the function $e^{isx^2}f$ depends continuously on $s$ as an element of $X_M$; by density and by the uniform bound the same holds for $f\in X_M$. The operator $e^{is\partial_x^2}$ is conjugate to the multiplication by $e^{-isk^2}$ under the Fourier transform. The statement on dilations is proved in the same way.
+\end{proof}
+
+By the group property the operators $e^{isx^2}$ and $e^{is\partial_x^2}$ are bounded in $X_M$ for all $s\in\R$, with norms that are locally bounded in $s$, and they are strongly continuous in $s\in\R$. We often use the following remark: if the operators $U_s$ are uniformly bounded and strongly continuous in $s$, and $f_s\to f$ as $s\to s_0$, then $U_sf_s\to U_{s_0}f$.
+
+\subsection{The pseudo-conformal transformation}\label{subsec:pc}
+We relate $t\in[-1,0)$ and $\tau\in[0,\infty)$ by
+\begin{equation}\label{eq:tau}
+\lambda:=|t|,\qquad\tau=\frac1\lambda-1,\qquad\lambda=\frac1{1+\tau} .
+\end{equation}
+
+\begin{lemma}\label{lem:pc}
+The formula
+\begin{equation}\label{eq:pc}
+u(t,x)=e^i\,\lambda^{-1/2}\,v\Bigl(\tau,\frac x\lambda\Bigr)e^{-ix^2/(4\lambda)}
+\end{equation}
+defines a bijection $v\mapsto u$ from the set of the solutions $v\in C([0,\infty);X_N)$ of \eqref{eq:nls} onto the set of the solutions $u\in C([-1,0);X_N)$ of \eqref{eq:nls}. It maps $e^{i\tau}Q$ to $S$. At $t=-1$ it is the multiplication operator \eqref{eq:C}:
+\[
+u(-1)=\cC\,v(0),\qquad S(-1)=\cC Q .
+\]
+The operator $\cC$ is an isomorphism of $X_N$ onto itself.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:X}(c) the operators $f\mapsto\lambda^{-1/2}f(\cdot/\lambda)$ and $e^{-ix^2/(4\lambda)}$ are bounded and invertible in $X_N$, and they and their inverses are strongly continuous in $\lambda\in(0,\infty)$. So $v\mapsto u$ is a bijection from $C([0,\infty);X_N)$ onto $C([-1,0);X_N)$, and $\cC$ is an isomorphism of $X_N$.
+
+Let $v$ or $u$ be a solution. All derivatives below are classical, see Section~\ref{subsec:sol}. Put $y=x/\lambda$ and $E=e^i\lambda^{-1/2}e^{-ix^2/(4\lambda)}$. Since $\partial_t\lambda=-1$, we have $\partial_t\tau=\lambda^{-2}$, $\partial_ty=y/\lambda$, and
+\[
+iu_t=E\Bigl[\frac i{2\lambda}v+\frac{y^2}4v+\frac i{\lambda^2}v_\tau+\frac{iy}\lambda v_y\Bigr],\qquad
+u_{xx}=E\Bigl[\frac1{\lambda^2}v_{yy}-\frac{iy}\lambda v_y-\frac i{2\lambda}v-\frac{y^2}4v\Bigr],
+\]
+where $v$ and its derivatives are taken at $(\tau,y)$. As $|E|^4=\lambda^{-2}$, we get
+\[
+iu_t+u_{xx}+|u|^4u=E\lambda^{-2}\bigl(iv_\tau+v_{yy}+|v|^4v\bigr).
+\]
+So $u$ is a solution if and only if $v$ is a solution. If $v=e^{i\tau}Q$, then $e^ie^{i\tau}=e^{i/\lambda}$, and \eqref{eq:pc} is \eqref{eq:S}. The rest is the case $\lambda=1$, $\tau=0$.
+\end{proof}
+
+\subsection{Real-analytic maps}\label{subsec:analytic}
+Real-analytic maps between real Banach spaces were defined in Section~\ref{subsec:results}. We use the following facts, which are well known.
+
+\begin{lemma}\label{lem:analytic}
+Let $\cX,\cX',\cX''$ be real Banach spaces.
+\begin{enumerate}
+\item[(a)] Let $P_j:\cX^j\to\cX'$ be bounded symmetric $j$-linear maps, $j\ge0$, with $\sum_j\norm{P_j}\varrho^j<\infty$ for some $\varrho>0$. Then $g(x)=\sum_jP_j(x,\dots,x)$ is real-analytic in the ball $\{\norm x<\varrho\}$. In particular, bounded linear maps and continuous polynomials are real-analytic.
+\item[(b)] Compositions of real-analytic maps are real-analytic.
+\item[(c)] Let $g$ be a real-analytic map from a neighbourhood of $0$ in $\cX$ to $\cX$ with $g(0)=0$ and $Dg(0)=I$. Then there is $r_1>0$ such that for $0<r\le r_1$ the map $g$ is a bijection from the ball $\{\norm x<r\}$ onto an open neighbourhood of $0$ and the inverse map is real-analytic. Moreover $\norm{g(x)}\ge\frac12\norm x$ for $\norm x<r_1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let $\norm{x_0}<\varrho$ and $\varrho'=\varrho-\norm{x_0}$. Write $P_j(x_0^{j-i},h^i)$ if $j-i$ arguments are $x_0$ and $i$ arguments are $h$. For $\norm h<\varrho'$
+\[
+g(x_0+h)=\sum_{j\ge0}\sum_{i=0}^j\binom jiP_j(x_0^{j-i},h^i),\qquad\sum_{j\ge0}\sum_{i=0}^j\binom ji\norm{P_j}\norm{x_0}^{j-i}\varrho'^{\,i}=\sum_{j\ge0}\norm{P_j}\varrho^j<\infty .
+\]
+So we may arrange the double series by powers of $h$, and we obtain an expansion as required at $x_0$.
+
+(b) Let $f(x_0+h)=f(x_0)+\sum_{j\ge1}P_j(h^j)$ and $g(f(x_0)+l)=\sum_mR_m(l^m)$ with $\sum_m\norm{R_m}\varrho^m<\infty$. If $\varrho'>0$ is small, then $q:=\sum_{j\ge1}\norm{P_j}\varrho'^{\,j}<\varrho$. For $\norm h<\varrho'$ we get
+\[
+g(f(x_0+h))=\sum_{m\ge0}\ \sum_{j_1,\dots,j_m\ge1}R_m\bigl(P_{j_1}(h^{j_1}),\dots,P_{j_m}(h^{j_m})\bigr),
+\]
+and the sum of the norms is at most $\sum_m\norm{R_m}q^m<\infty$. We collect the terms with the same $j_1+\dots+j_m$ and symmetrise.
+
+(c) Near $0$ we have $g(x)=x-\Gamma(x)$, $\Gamma(x)=\sum_{m\ge2}R_m(x^m)$, $\sum_m\norm{R_m}\varrho^m<\infty$ for some $\varrho>0$. Let $r_1\in(0,\varrho)$ be so small that $\sum_{m\ge2}m\norm{R_m}r_1^{m-1}\le\frac12$. Then $\norm{\Gamma(x)-\Gamma(x')}\le\frac12\norm{x-x'}$ for $\norm x,\norm{x'}\le r_1$. Hence $\norm{g(x)-g(x')}\ge\frac12\norm{x-x'}$, so $g$ is injective on the ball $\{\norm x\le r_1\}$ and the inverse map is continuous. If $\norm\zeta\le\frac12r_1$, then $x\mapsto\zeta+\Gamma(x)$ is a contraction of this ball into itself, so $\zeta$ is in the image.
+
+We show that the inverse map is given by a power series near $0$. Let $P_1:=I$, and for $j\ge2$ let $P_j$ be the symmetric $j$-linear map with
+\[
+P_j(\zeta^j)=\sum_{m=2}^j\ \sum_{j_1+\dots+j_m=j}R_m\bigl(P_{j_1}(\zeta^{j_1}),\dots,P_{j_m}(\zeta^{j_m})\bigr).
+\]
+Here $j_1,\dots,j_m\ge1$, and $P_j$ is the symmetrisation of the $j$-linear map that belongs to the right-hand side. Symmetrisation does not increase the norm. So by induction $\norm{P_j}\le p_j$, where the numbers $p_j$ are defined by $p_1=1$ and $p_j=\sum_{m=2}^j\sum_{j_1+\dots+j_m=j}\norm{R_m}p_{j_1}\cdots p_{j_m}$. The scalar function $s\mapsto s-\sum_{m\ge2}\norm{R_m}s^m$ is analytic near $0$ with derivative $1$ at $0$. So it has an analytic inverse $p(t)$ near $0$, and its Taylor coefficients satisfy the recursion for $p_j$. Therefore $\sum_jp_jt^j$ has a positive radius of convergence. For small $\zeta$ the series $x(\zeta)=\sum_jP_j(\zeta^j)$ converges absolutely, $\norm{x(\zeta)}\le p(\norm\zeta)\le r_1$, and $x(\zeta)=\zeta+\Gamma(x(\zeta))$. So it is the inverse map near $0$.
+
+Let $\norm{x_0}<r_1$. Then $Dg(x_0)=I-D\Gamma(x_0)$ with $\norm{D\Gamma(x_0)}\le\frac12$, so $Dg(x_0)$ is invertible. The map $h\mapsto Dg(x_0)^{-1}(g(x_0+h)-g(x_0))$ is real-analytic by (a) and (b), it vanishes at $h=0$, and its derivative there is $I$. By what we have proved it maps a neighbourhood of $0$ bijectively onto a neighbourhood of $0$ and has a real-analytic inverse. Since the inverse of $g$ is continuous, it follows that $g(x_0)$ is an interior point of the image of every ball $\{\norm x<r\}$ with $\norm{x_0}<r\le r_1$ and that the inverse map is real-analytic near $g(x_0)$.
+\end{proof}
+
+\subsection{Linearisation at the soliton}\label{subsec:lin}
+Put
+\[
+\vth:=\frac{Q'}Q=-\tanh2y,\qquad w:=\sech^2(2y).
+\]
+Then
+\begin{equation}\label{eq:thw}
+\vth'=-2w=2(\vth^2-1),\qquad\vth^2=1-w,\qquad w'=4\vth w,\qquad Q^4=3w .
+\end{equation}
+The operators
+\[
+L_+=-\partial_y^2+1-5Q^4=-\partial_y^2+1-15w,\qquad L_-=-\partial_y^2+1-Q^4=-\partial_y^2+1-3w
+\]
+are self-adjoint in $L^2(\R)$ with domain $H^2(\R)$. If $v=e^{i\tau}(Q+\eta)$, then, since $Q''-Q+Q^5=0$, equation \eqref{eq:nls} for $v$ is equivalent to
+\begin{equation}\label{eq:eta}
+\partial_\tau\eta=A\eta+iF(\eta),\qquad A\eta:=i(\eta''-\eta+9w\eta+6w\overline\eta),
+\end{equation}
+\begin{equation}\label{eq:F}
+F(\eta):=|Q+\eta|^4(Q+\eta)-Q^5-3Q^4\eta-2Q^4\overline\eta=\sum_{2\le i+j\le5}\binom3i\binom2jQ^{5-i-j}\eta^i\,\overline\eta^{\,j}.
+\end{equation}
+(Expand $(Q+\eta)^3(Q+\overline\eta)^2$.) The operator $A$ is only real-linear. For real functions $a,b$
+\begin{equation}\label{eq:Aab}
+A(a+ib)=L_-b-iL_+a .
+\end{equation}
+We use the real bilinear form
+\[
+\Omega(f,g):=\im\int_\R f\,\overline g\,dy .
+\]
+For real $a,b,c,d$ we have $\Omega(a+ib,c+id)=\int(bc-ad)\,dy$. As $L_\pm$ are symmetric, \eqref{eq:Aab} gives
+\begin{equation}\label{eq:symp}
+\Omega(Af,g)=-\Omega(f,Ag),\qquad f,g\in H^2(\R).
+\end{equation}
+
+\emph{Waves.} For $k\in\R$ let $\mu=\mu(k)=(k^2+2)^{1/2}\ge\sqrt2$. We say that a pair $(p,q)$ of functions of $y$ solves \eqref{eq:Ek} if
+\begin{equation}\label{eq:Ek}\tag{$E_k$}
+p''+k^2p=-(9w\,p+6w\,q),\qquad q''-\mu^2q=-(6w\,p+9w\,q).
+\end{equation}
+If $(p,q)$ is real and solves \eqref{eq:Ek}, then for every $c\in\C$
+\begin{equation}\label{eq:Acp}
+A(cp+\overline cq)=-i(1+k^2)\,cp+i(1+k^2)\,\overline cq .
+\end{equation}
+Indeed the terms with $c$ are $ic(p''-p+9wp+6wq)=-i(1+k^2)cp$, and the terms with $\overline c$ are $i\overline c(q''-q+9wq+6wp)=i(\mu^2-1)\overline cq$. Moreover, adding and subtracting the two equations we see that $(p,q)$ solves \eqref{eq:Ek} if and only if $a=p+q$ and $b=p-q$ satisfy
+\begin{equation}\label{eq:LL}
+L_-b=(1+k^2)\,a,\qquad L_+a=(1+k^2)\,b .
+\end{equation}
+
+\section{Spectral facts}\label{sec:spec}
+
+\subsection{Statements and references}\label{subsec:S}
+We use the following four facts about the operators $L_\pm$ and $A$.
+\begin{enumerate}
+\item[(S1)] In $H^2(\R)$ we have $\ker L_-=\C Q$ and $\ker L_+=\C Q'$.
+\item[(S2)] Let $\ker A^j=\{f\in H^{2j}(\R;\C):A^jf=0\}$. The generalised kernel $\cK:=\bigcup_{j\ge1}\ker A^j$ has real dimension $6$ and $A^4=0$ on $\cK$. A basis of $\cK$ is given in Lemma~\ref{lem:kernel}.
+\item[(S3)] The operator $A$ has no eigenvalue except $0$: if $\nu\in\C\setminus\{0\}$ and $a,b\in H^2(\R;\C)$ satisfy $L_-b=\nu a$ and $-L_+a=\nu b$, then $a=b=0$.
+\item[(S4)] The edges of the continuous spectrum are not resonances: the system $(E_0)$ has no bounded solution $(p,q)\ne0$ on $\R$.
+\end{enumerate}
+In (S3) the operator $A$ is complexified: $a+ib$ is identified with the pair $(a,b)$, and then $a,b$ may be complex, see \eqref{eq:Aab}. The essential spectrum of the complexified operator consists of the $\nu=\pm i(1+k^2)$, $k\ge0$. So (S3) contains three statements: there is no eigenvalue outside $i\R$, there is no eigenvalue $\nu\ne0$ in the gap $i(-1,1)$, and there is no eigenvalue embedded in the essential spectrum.
+
+These facts are known. We include complete proofs, because they are short and because we want the paper to be self-contained. They do not use a computer.
+\begin{itemize}
+\item For the operator considered here (S2), (S3) and (S4) were proved by Perelman \cite[Section~2.1]{Per01}, partly with reference to \cite{BP93}. She excludes non-zero eigenvalues outside the essential spectrum and at its edges, and also resonances at the edges, by a variational argument \cite[Propositions~2.1.2 and~2.1.4]{Per01}. For the embedded eigenvalues she uses that the eigenvalue equation has only regular singular points if it is written in the variable $\tanh2y$. Krieger and Schlag \cite[Proposition~9.2]{KrS1} adapted her arguments and determined the spectrum for all nonlinearities $|\psi|^{2\sigma}\psi$ with $\sigma\ge2$ in dimension one. The description of the generalised kernel goes back to Weinstein, see \cite[p.~3]{KrS2}.
+\item Chang, Gustafson, Nakanishi and Tsai \cite{CGNT} give the factorisation $L_-=\sD^*\sD$ with $\sD=Q\,\partial_y\,Q^{-1}$ \cite[Lemma~3.3]{CGNT} and a ``mirror conjugate identity'' \cite[(3.24)]{CGNT}; our identity \eqref{eq:conj1} is a special case.
+\item Z.~Li \cite[Theorem~1.1]{Li} states for the $L^2$-critical equation in dimensions $1\le d\le10$ that $0$ is the only eigenvalue outside the essential spectrum, that there are no embedded eigenvalues, and that the edges are not resonances. One estimate used there ``is proven with numerical help'' \cite[p.~7]{Li}.
+\item Collot, Germain and Pacherie \cite[Theorem~1.1]{CGP} exclude eigenvalues in the essential spectrum, edges included, for a class of nonlinearities in dimension one that contains the quintic one. T.~Kim \cite[Theorem~1.1]{TK} excludes the eigenvalues $i\omega$ with $|\omega|>1$ for all energy-subcritical powers in all dimensions.
+\item The strategy that we use for (S3) is known for other nonlinearities: first a conjugation identity, then a virial identity. Martel \cite[Lemma~2]{Mar} derived from \cite{CGNT} the identity $\sD^2L_+L_-=M_+M_-\sD^2$ with two Schr\"odinger operators $M_\pm$; here $\sD=Q\,\partial_y\,Q^{-1}$ with the soliton $Q$ of the equation under consideration. In our case $M_+M_-=\sD\sD^*L_-$, and one more factor $\sD$ gives \eqref{eq:conj2}. Rialland \cite[Theorem~1, Corollary~2]{Ria} used this identity and a virial argument to exclude non-zero eigenvalues and resonances for small solitary waves of equations that are close to the cubic one. Marzuola and Simpson \cite[p.~4]{MaSi} attribute to Perelman the observation that positivity of a virial form excludes embedded eigenvalues. For the operator considered here their numerical test of positivity was ``inconclusive'' \cite[Section~6.2.3]{MaSi}.
+\end{itemize}
+Our proofs of (S3) and (S4) are different from those in \cite{Per01}. We have not found the lower bound \eqref{eq:Tpos}, the virial identity \eqref{eq:virial} and the proof of (S4) given below in the literature.
+
+\subsection{The generalised kernel}\label{subsec:kernel}
+Let $\Lambda Q:=\frac12Q+yQ'$. We have
+\begin{equation}\label{eq:chain}
+L_-Q=0,\quad L_+Q'=0,\quad L_+\Lambda Q=-2Q,\quad L_-(yQ)=-2Q',\quad L_-(y^2Q)=-4\Lambda Q .
+\end{equation}
+The first identity is the equation $Q''-Q+Q^5=0$, and the second one is its derivative. For the third one differentiate $-Q_\lambda''+\lambda^2Q_\lambda-Q_\lambda^5=0$, $Q_\lambda(y)=\lambda^{1/2}Q(\lambda y)$, with respect to $\lambda$ at $\lambda=1$. The last two follow from $L_-Q=0$. Integration by parts gives
+\begin{equation}\label{eq:products}
+\ang{\Lambda Q,Q}=0,\qquad\ang{yQ,Q'}=-\tfrac12\norm Q_{L^2}^2,\qquad\ang{y^2Q,\Lambda Q}=-\norm{yQ}_{L^2}^2 .
+\end{equation}
+
+\begin{lemma}\label{lem:kernel}
+\textup{(S1)} and \textup{(S2)} hold. The functions
+\[
+iQ,\quad Q',\quad\Lambda Q,\quad iyQ,\quad iy^2Q,\quad\rho
+\]
+are a basis of $\cK$, where $\rho\in H^2(\R)$ is the unique even real solution of
+\begin{equation}\label{eq:rho}
+L_+\rho=y^2Q .
+\end{equation}
+All elements of $\cK$ are smooth, and together with all their derivatives they are $O(e^{-3|y|/4})$. There is a constant $C$ with $\norm{e^{sA}|_\cK}\le C\ang s^3$ for $s\in\R$.
+\end{lemma}
+
+\begin{proof}
+Let
+\begin{equation}\label{eq:D}
+\sD:=\partial_y-\vth=Q\,\partial_y\,Q^{-1},\qquad\sD^*=-\partial_y-\vth=-Q^{-1}\,\partial_y\,Q .
+\end{equation}
+By \eqref{eq:thw}
+\begin{equation}\label{eq:DD}
+\sD^*\sD=-\partial_y^2+\vth'+\vth^2=L_-,\qquad\sD\sD^*=-\partial_y^2-\vth'+\vth^2=-\partial_y^2+1+w .
+\end{equation}
+If $b\in H^2(\R)$ and $L_-b=0$, then $\norm{\sD b}_{L^2}^2=0$, so $(b/Q)'=0$ and $b\in\C Q$. If $a\in H^2(\R)$ and $L_+a=0$, then the Wronskian $aQ''-a'Q'$ is constant and tends to $0$ at infinity, so it is $0$ and $a\in\C Q'$. This is (S1).
+
+Equation \eqref{eq:rho} is solvable: we have $L_+=(1-\partial_y^2)\bigl(1-(1-\partial_y^2)^{-1}15w\bigr)$, the operator $(1-\partial_y^2)^{-1}15w$ is a Hilbert--Schmidt operator on the space of even $L^2$ functions, and $L_+$ is injective on even functions by (S1), because $Q'$ is odd. So $L_+$ maps the even functions in $H^2(\R)$ bijectively onto the even functions in $L^2(\R)$. From \eqref{eq:chain}, \eqref{eq:products} and the symmetry of $L_+$
+\begin{equation}\label{eq:rhoQ}
+\ang{\rho,Q}=-\tfrac12\ang{\rho,L_+\Lambda Q}=-\tfrac12\ang{y^2Q,\Lambda Q}=\tfrac12\norm{yQ}_{L^2}^2\ne0 .
+\end{equation}
+
+The operator $A$ preserves parity, so $\ker A^j$ is the direct sum of its odd and its even part. By \eqref{eq:Aab}, $A(a+ib)=\alpha+i\beta$ with real $a,b,\alpha,\beta$ means $L_-b=\alpha$ and $-L_+a=\beta$. We use that $L_\pm f=g$ implies $g\perp\ker L_\pm$.
+
+\emph{Odd functions.} We have $\ker A=\R Q'$. If $A(a+ib)=\alpha Q'$, then $L_+a=0$ and $L_-b=\alpha Q'$, so $a\in\R Q'$ and $b=-\frac\alpha2yQ$. Hence $\ker A^2=\spn(Q',iyQ)$. If $A(a+ib)=\alpha Q'+\beta iyQ$, then $-L_+a=\beta yQ$. The scalar product with $Q'$ gives $\beta=0$ by \eqref{eq:products}. So $\ker A^3=\ker A^2$.
+
+\emph{Even functions.} We have $\ker A=\R\,iQ$. If $A(a+ib)=\alpha iQ$, then $a=\frac\alpha2\Lambda Q$ and $b\in\R Q$, so $\ker A^2=\spn(iQ,\Lambda Q)$. If $A(a+ib)=\alpha iQ+\beta\Lambda Q$, then $a=\frac\alpha2\Lambda Q$ and $b\in-\frac\beta4y^2Q+\R Q$, so $\ker A^3=\spn(iQ,\Lambda Q,iy^2Q)$. If $A(a+ib)=\alpha iQ+\beta\Lambda Q+\gamma iy^2Q$, then $a=\frac\alpha2\Lambda Q-\gamma\rho$ and $b\in-\frac\beta4y^2Q+\R Q$, so $\ker A^4=\spn(iQ,\Lambda Q,iy^2Q,\rho)$. If $A(a+ib)=\alpha iQ+\beta\Lambda Q+\gamma iy^2Q+\delta\rho$, then $L_-b=\beta\Lambda Q+\delta\rho$. The scalar product with $Q$ gives $\delta\ang{\rho,Q}=0$, so $\delta=0$ by \eqref{eq:rhoQ}. So $\ker A^5=\ker A^4$.
+
+This proves (S2) and the statement on the basis. As $e^{sA}|_\cK=\sum_{j\le3}s^jA^j/j!$, the last statement follows. The decay is clear for all functions of the basis except $\rho$. Since $\rho-\rho''=15w\rho+y^2Q$ and $\rho$ is bounded, $\rho=\frac12e^{-|\cdot|}*(15w\rho+y^2Q)=O(\ang y^3e^{-|y|})$, and the same bound holds for $\rho'$. For the higher derivatives use the differential equation. This also shows that $\rho$ is smooth.
+\end{proof}
+
+\subsection{A conjugated operator}\label{subsec:conj}
+
+\begin{lemma}\label{lem:conj}
+Let $\cT:=\sD^2(\sD^*)^2$. As differential operators
+\begin{gather}
+\sD L_+\sD^*=\sD^*L_-\sD,\label{eq:conj1}\\
+\sD^3L_+L_-=\cT\,\sD^3,\label{eq:conj2}\\
+\cT=\partial_y^4-\partial_y(2+6w)\partial_y+1-26w+45w^2 .\label{eq:T}
+\end{gather}
+For $g\in H^4(\R;\C)$
+\begin{equation}\label{eq:Tpos}
+\ang{\cT g,g}=\norm{(\sD^*)^2g}_{L^2}^2\ge\norm g_{L^2}^2+\int_\R w|g|^2\,dy .
+\end{equation}
+Finally, with $c(y):=\cosh2y$ and $G:=Qg$ we have $\cT g=Eg$ if and only if $(c\,G'')''=E\,c\,G$.
+\end{lemma}
+
+\begin{proof}
+We write $\partial=\partial_y$. For a smooth function $V$, regarded as a multiplication operator,
+\begin{align*}
+\sD V\sD^*&=-\partial V\partial+V\vth^2-(V\vth)',&\sD^*V\sD&=-\partial V\partial+V\vth^2+(V\vth)',\\
+\sD(-\partial^2)\sD^*&=\partial^4+[\partial^3,\vth]-\vth\partial^2\vth,&\sD^*(-\partial^2)\sD&=\partial^4-[\partial^3,\vth]-\vth\partial^2\vth,
+\end{align*}
+and $[\partial^3,\vth]=3\partial\vth'\partial+\vth'''$. Let $V_+=1-15w$ and $V_-=1-3w$. By \eqref{eq:thw} $V_+-V_-=-12w=6\vth'$ and $V_++V_-=2-18w=2+9\vth'$. Therefore
+\begin{align*}
+\sD L_+\sD^*-\sD^*L_-\sD&=6\partial\vth'\partial+2\vth'''-\partial(6\vth')\partial+6\vth'\vth^2-\bigl((2+9\vth')\vth\bigr)'\\
+&=2\vth'''+6\vth^2\vth'-2\vth'-9\vth'^2-9\vth\vth'' .
+\end{align*}
+From $\vth'=2(\vth^2-1)$ we get $\vth''=4\vth\vth'$ and $\vth'''=4\vth'^2+16\vth^2\vth'$. So the last expression is $-\vth'^2+2\vth^2\vth'-2\vth'=\vth'\bigl(2(\vth^2-1)-\vth'\bigr)=0$. This is \eqref{eq:conj1}. By \eqref{eq:DD} and \eqref{eq:conj1}
+\[
+\sD^3L_+L_-=\sD^2(\sD L_+\sD^*)\sD=\sD^2(\sD^*L_-\sD)\sD=\sD^2\sD^*\sD^*\sD\,\sD^2=\cT\,\sD^3 .
+\]
+For \eqref{eq:T} we use $\cT=\sD(\sD\sD^*)\sD^*=\sD(-\partial^2+1+w)\sD^*$, the formulas above and $\vth\partial^2\vth=\partial\vth^2\partial+\vth\vth''$:
+\[
+\cT=\partial^4-\partial\bigl(\vth^2+1+w-3\vth'\bigr)\partial+\vth'''-\vth\vth''+(1+w)\vth^2-\bigl((1+w)\vth\bigr)' .
+\]
+By \eqref{eq:thw} $\vth^2+1+w-3\vth'=2+6w$ and
+\[
+\vth'''=48w^2-32w,\quad\vth\vth''=-8w+8w^2,\quad(1+w)\vth^2=1-w^2,\quad\bigl((1+w)\vth\bigr)'=2w-6w^2 .
+\]
+This gives \eqref{eq:T}.
+
+By \eqref{eq:DD}, $\norm{\sD^*f}_{L^2}^2=\ang{\sD\sD^*f,f}=\norm{f'}_{L^2}^2+\int(1+w)|f|^2dy\ge\norm f_{L^2}^2+\int w|f|^2dy$ for $f\in H^2(\R)$, and $\norm{\sD^*f}_{L^2}\ge\norm f_{L^2}$ also for $f\in H^1(\R)$. We apply this first to $f=\sD^*g$ and then to $f=g$ and get \eqref{eq:Tpos}. Finally $\sD^2=Q\,\partial^2Q^{-1}$ and $(\sD^*)^2=Q^{-1}\partial^2Q$, so $\cT=Q\,\partial^2Q^{-2}\partial^2Q$, and $Q^{-2}=c/\sqrt3$.
+\end{proof}
+
+\subsection{No eigenvalue except zero}\label{subsec:S3}
+
+\begin{lemma}\label{lem:S3}
+\textup{(S3)} holds.
+\end{lemma}
+
+\begin{proof}
+Let $\nu\ne0$, $a,b\in H^2(\R;\C)$, $L_-b=\nu a$, $L_+a=-\nu b$ and $(a,b)\ne0$. By the equations $a$ and $b$ belong to $H^m(\R)$ for all $m$. We have $b\ne0$, since otherwise $a=0$. Moreover $L_+L_-b=Eb$ with $E:=-\nu^2\ne0$.
+
+\emph{Step 1: $g:=\sD^3b\ne0$.} As $\sD^3=Q\,\partial^3Q^{-1}$, the equation $g=0$ means $b=(c_0+c_1y+c_2y^2)Q$ with constants $c_j$. By \eqref{eq:chain}
+\begin{equation}\label{eq:poly}
+L_+L_-\bigl((c_0+c_1y+c_2y^2)Q\bigr)=L_+(-2c_1Q'-4c_2\Lambda Q)=8c_2Q .
+\end{equation}
+So $Eb=8c_2Q$. Hence $c_1=c_2=0$, and then $Eb=0$, a contradiction.
+
+\emph{Step 2: $E$ is real and $E>1$.} By \eqref{eq:conj2} $\cT g=\sD^3L_+L_-b=Eg$, and \eqref{eq:Tpos} gives $E\norm g_{L^2}^2\ge\norm g_{L^2}^2+\int w|g|^2dy>\norm g_{L^2}^2$.
+
+So $E=\lambda^2$ with $\lambda=1+k^2$ and $k>0$, and $\nu=\pm i\lambda$. We replace $b$ by $\mp ib$ and get $L_-b=\lambda a$ and $L_+a=\lambda b$. This system has real coefficients, so we may take real or imaginary parts and assume that $a,b$ are real and $(a,b)\ne0$. As before $b\ne0$ and $L_+L_-b=\lambda^2b$, so $g:=\sD^3b\ne0$ by Step~1 and $\cT g=\lambda^2g$. By \eqref{eq:LL} the pair $p=\frac12(a+b)$, $q=\frac12(a-b)$ solves \eqref{eq:Ek}, and $p,q\in H^2(\R)$.
+
+\emph{Step 3: decay.} The functions $n_1:=9wp+6wq$ and $n_2:=6wp+9wq$ are $O(e^{-4|y|})$. For $y\ge0$ let $P(y)=\int_y^\infty\frac{\sin k(s-y)}kn_1(s)\,ds$. Then $P$ and $P'$ are $O(e^{-4y})$ and $P''+k^2P=n_1$. So $p+P$ solves $\varphi''+k^2\varphi=0$ on $[0,\infty)$ and tends to $0$ at infinity. Hence $p+P=0$, and $p,p'=O(e^{-4y})$ for $y\ge0$. The same holds for $y\le0$. The function $q-\frac1{2\mu}e^{-\mu|\cdot|}*n_2$ is a bounded solution of $\varphi''=\mu^2\varphi$ on $\R$, so it vanishes. As $\mu\ge\sqrt2$, we get $q,q'=O(e^{-\sqrt2|y|})$. By \eqref{eq:Ek} all derivatives of $p$ and $q$ are $O(e^{-\sqrt2|y|})$, and so are all derivatives of $b$ and of $g$.
+
+\emph{Step 4: a virial identity.} Let $G:=Qg$, $Z:=\lambda^{-1}c\,G''$ and $X:=c\,G$ with $c=\cosh2y$. By Lemma~\ref{lem:conj}
+\begin{equation}\label{eq:GZ}
+G''=\lambda\,\frac Zc,\qquad Z''=\lambda\,c\,G .
+\end{equation}
+Let $\varphi$ be a smooth function and $\tth:=\tanh2y$, so $c'=2\tth c$. From \eqref{eq:GZ} we compute
+\begin{align*}
+(2\varphi G'Z')'&=2\varphi'G'Z'+2\lambda\varphi\bigl(ZZ'/c+cGG'\bigr),\\
+\bigl(\lambda\varphi(Z^2/c+cG^2)\bigr)'&=\lambda(\varphi/c)'Z^2+\lambda(\varphi c)'G^2+2\lambda\varphi\bigl(ZZ'/c+cGG'\bigr),\\
+\bigl(\varphi'(GZ)'\bigr)'&=\varphi''(GZ)'+2\varphi'G'Z'+\lambda\varphi'(Z^2/c+cG^2),\\
+(\varphi''GZ)'&=\varphi'''GZ+\varphi''(GZ)' .
+\end{align*}
+Therefore
+\begin{equation}\label{eq:virial}
+\begin{aligned}
+&\frac d{dy}\Bigl\{2\varphi G'Z'-\lambda\varphi\Bigl(\frac{Z^2}c+cG^2\Bigr)-\varphi'(GZ)'+\varphi''GZ\Bigr\}\\
+&\qquad=\frac1c\Bigl\{\varphi'''XZ-\lambda(2\varphi'-2\tth\varphi)Z^2-\lambda(2\varphi'+2\tth\varphi)X^2\Bigr\},
+\end{aligned}
+\end{equation}
+because $\varphi'/c+(\varphi/c)'=(2\varphi'-2\tth\varphi)/c$ and $\varphi'c+(\varphi c)'=c(2\varphi'+2\tth\varphi)$.
+
+Choose $\varphi(y)=\sinh(\sqrt2\,y)$. By Step~3, with all derivatives, $G=O(e^{-(1+\sqrt2)|y|})$ and $Z=O(e^{(1-\sqrt2)|y|})$, and $\varphi=O(e^{\sqrt2|y|})$. So every term in the braces on the left-hand side of \eqref{eq:virial} is $O(e^{-\sqrt2|y|})$, the right-hand side is integrable, and its integral over $\R$ is $0$. Now $\varphi'''=2\varphi'$, $\varphi'=\sqrt2\cosh(\sqrt2\,y)\ge\sqrt2|\varphi|$ and $|\tth|\le1$. Hence $\alpha_\pm:=2\varphi'\pm2\tth\varphi>0$ and $\alpha_+\alpha_-=4\varphi'^2-4\tth^2\varphi^2\ge2\varphi'^2$. As $\lambda\ge1$,
+\[
+\lambda\alpha_-Z^2+\lambda\alpha_+X^2-2\varphi'XZ\ge\alpha_-Z^2+\alpha_+X^2-\sqrt2\,\sqrt{\alpha_+\alpha_-}\,|XZ|\ge\Bigl(1-\frac1{\sqrt2}\Bigr)(\alpha_-Z^2+\alpha_+X^2)\ge0 .
+\]
+The integral of the left-hand side, divided by $c$, is $0$. So $X=Z=0$ identically, and $g=0$. This contradicts $g\ne0$.
+\end{proof}
+
+\subsection{No resonance at the edges}\label{subsec:S4}
+
+\begin{lemma}\label{lem:S4}
+\textup{(S4)} holds.
+\end{lemma}
+
+\begin{proof}
+Let $(p,q)$ be a bounded solution of $(E_0)$ on $\R$. We may assume that it is real. As in Step~3 above, $q=\frac1{2\sqrt2}e^{-\sqrt2|\cdot|}*(6wp+9wq)$, so $q,q'=O(e^{-\sqrt2|y|})$. Next, $p''=-(9wp+6wq)=O(e^{-4|y|})$, so $p'$ has limits at $\pm\infty$. They are $0$, because $p$ is bounded, and therefore $p'=O(e^{-4|y|})$. By $(E_0)$ all derivatives of $q$ and all derivatives of $p$ of order at least $1$ are $O(e^{-\sqrt2|y|})$.
+
+Let $a=p+q$, $b=p-q$ and $g:=\sD^3b$. By \eqref{eq:LL} with $k=0$ we have $L_-b=a$ and $L_+a=b$. So $L_+L_-b=b$, and $\cT g=g$ by \eqref{eq:conj2}. The function $\vth$ is bounded, and its derivatives are $O(e^{-4|y|})$. Hence $g$ is bounded and $g^{(j)}=O(e^{-\sqrt2|y|})$ for $j\ge1$.
+
+Let $\chi_R(y)=\chi_1(y/R)$, $R\ge1$. By \eqref{eq:T}
+\[
+[\cT,\chi_R]g=4\chi_R'g'''+6\chi_R''g''+4\chi_R'''g'+\chi_R''''g-(2+6w)(2\chi_R'g'+\chi_R''g)-6w'\chi_R'g .
+\]
+Every term that contains $g$ without a derivative has a factor $\chi_R''$, $\chi_R''''$ or $w'$. So $|[\cT,\chi_R]g|\le CR^{-2}$, and this function vanishes outside $R\le|y|\le2R$. Therefore
+\[
+\ang{\cT(\chi_Rg),\chi_Rg}=\int\chi_R^2\,g\,\cT g\,dy+\int\chi_Rg\,[\cT,\chi_R]g\,dy=\norm{\chi_Rg}_{L^2}^2+O(R^{-1}).
+\]
+With \eqref{eq:Tpos} for $\chi_Rg$ we get $\int w\chi_R^2g^2dy\le CR^{-1}$, and $R\to\infty$ gives $g=0$. So $b=(c_0+c_1y+c_2y^2)Q$, and \eqref{eq:poly} gives $b=L_+L_-b=8c_2Q$. Hence $c_1=c_2=0$, then $b=0$, and $a=L_-b=0$.
+\end{proof}
+
+\section{The distorted Fourier transform}\label{sec:linear}
+
+In this section we diagonalise the operator $A$ of \eqref{eq:eta} on the complement of the generalised kernel $\cK$. The scattering theory for linearised Schr\"odinger operators on the line and the distorted Fourier transform are due to Buslaev and Perelman \cite[Sections~2.1 and~2.2]{BP93}; see also \cite{BP92}. They note that the generalised eigenfunctions vanish at zero frequency if the edges of the essential spectrum are neither eigenvalues nor resonances \cite[(2.2.4)]{BP93}, and they deduce from this that the linearised flow has the local decay $t^{-3/2}$ \cite[Section~2.3.1]{BP93}. Detailed presentations of the theory are given by Krieger and Schlag \cite[Sections~5 and~6]{KrS1} and by Collot and Germain \cite[Sections~4 and~5]{CG}. We give a self-contained proof in a real form, because below we need the exact image of the space $X_N$.
+
+For $j\in\Z$ let $\cO_j$ be the class of all smooth functions $g$ of $k\in\R$, with values in $\C$ or $\C^2$, such that $|g^{(a)}(k)|\le C_a\ang k^j$ for all $a\ge0$. Then $\cO_i\cO_j\subset\cO_{i+j}$, the functions $k$ and $\mu(k)=(k^2+2)^{1/2}$ belong to $\cO_1$, and if $g\in\cO_j$ satisfies $|g|\ge c\ang k^j$ with some $c>0$, then $1/g\in\cO_{-j}$. Let $e_1=(1,0)$ and $e_2=(0,1)$. Upper indices $1,2$ denote the two components of a solution $(p,q)$ of \eqref{eq:Ek}.
+
+\subsection{Jost solutions}\label{subsec:jost}
+
+\begin{lemma}\label{lem:jost}
+For every $k\in\R$ the system \eqref{eq:Ek} has on $[0,\infty)$ a complex solution $f_1(\cdot,k)$ and a real solution $f_3(\cdot,k)\ne0$ with the following properties. Both are smooth functions of $(y,k)\in[0,\infty)\times\R$, and
+\begin{gather}
+f_1(y,-k)=\overline{f_1(y,k)},\qquad f_3(y,-k)=f_3(y,k),\label{eq:J1}\\
+|\partial_k^a\partial_y^b(f_1-e^{iky}e_1)|\le C_{ab}\ang k^{b-1}e^{-y/2},\qquad|\partial_k^a\partial_y^bf_3|\le C_{ab}\ang k^be^{-y/2}\qquad(a,b\ge0),\label{eq:J2}\\
+\begin{aligned}
+f_1(0,\cdot)&\in e_1+\cO_{-1},&\partial_yf_1(0,\cdot)&\in ik\,e_1+\cO_0,\\
+f_3(0,\cdot)&\in e_2+\cO_{-1},&\partial_yf_3(0,\cdot)&\in-\mu\,e_2+\cO_0 .
+\end{aligned}\label{eq:J3}
+\end{gather}
+\end{lemma}
+
+\begin{proof}
+\emph{Kernels.} For $z\ge0$ the functions $\frac{\sin kz}k=\int_0^z\cos(kt)\,dt$ and $\frac{e^{2ikz}-1}{2ik}=\int_0^ze^{2ikt}\,dt$ are smooth in $k\in\R$, and
+\begin{equation}\label{eq:kernels}
+\Bigl|\partial_k^a\frac{\sin kz}k\Bigr|+\Bigl|\partial_k^a\frac{e^{2ikz}-1}{2ik}\Bigr|\le C_a\ang k^{-1}\ang z^{a+1}.
+\end{equation}
+For $|k|\le1$ this follows from the integrals and for $|k|\ge1$ from the quotients. Since $\partial_k^a\mu$ is bounded for $a\ge1$ and $\mu\ge\sqrt2$, we also have $|\partial_k^ae^{-\mu z}|\le C_a\ang z^ae^{-\sqrt2z}$. Moreover $1/\mu\in\cO_{-1}$ and $w(s)\le4e^{-4|s|}$. We use that, for a bounded function $R$ with sufficient decay at infinity,
+\begin{align*}
+u&=\int_y^\infty\frac{\sin k(s-y)}kR(s)\,ds&&\text{solves}\quad u''+k^2u=R,\\
+u&=\int_y^\infty\frac{\sinh\mu(s-y)}\mu R(s)\,ds&&\text{solves}\quad u''-\mu^2u=R .
+\end{align*}
+
+\emph{The solution $f_3$.} We look for $f_3=e^{-\mu y}n$ with a bounded function $n$ such that
+\begin{align*}
+n^1(y)&=-\int_y^\infty e^{-\mu(s-y)}\frac{\sin k(s-y)}k\,(9wn^1+6wn^2)(s)\,ds,\\
+n^2(y)&=1-\int_y^\infty\frac{1-e^{-2\mu(s-y)}}{2\mu}\,(6wn^1+9wn^2)(s)\,ds .
+\end{align*}
+Then $f_3$ solves \eqref{eq:Ek}. We write the equations as $n=e_2-\sV_kn$ in the space $C_b([0,\infty);\C^2)$ of bounded continuous functions. By \eqref{eq:kernels}, and since $\ang z^{a+1}e^{-\sqrt2z}$ is bounded, the kernels of $\partial_k^a\sV_k$ are bounded by $C_a\ang k^{-1}w(s)$. This has three consequences. First, $\norm{\sV_k^j}\le C^j/j!$, because $\sV_k$ is a Volterra operator; so $(1+\sV_k)^{-1}$ exists and is bounded uniformly in $k$. Secondly, by Taylor's formula $k\mapsto\sV_k$ is smooth in the operator norm, and its derivatives are the operators with the differentiated kernels. Thirdly,
+\[
+|(\partial_k^a\sV_k)n(y)|\le C_a\ang k^{-1}e^{-4y}\norm n_\infty .
+\]
+Hence $n=(1+\sV_k)^{-1}e_2$ is a smooth function of $k$, and for $a\ge1$
+\[
+(1+\sV_k)\,\partial_k^an=-\sum_{i=1}^a\binom ai(\partial_k^i\sV_k)\,\partial_k^{a-i}n .
+\]
+By induction on $a$ we get $\norm{\partial_k^an}_\infty\le C_a$, and then $|\partial_k^a(n-e_2)|\le C_a\ang k^{-1}e^{-4y}$ from $n-e_2=-\sV_kn$. The kernels vanish at $s=y$, and their first derivatives with respect to $y$ are
+\[
+e^{-\mu z}\Bigl(\mu\frac{\sin kz}k-\cos kz\Bigr)\quad\text{and}\quad-e^{-2\mu z},\qquad z=s-y .
+\]
+Their derivatives of order $a$ with respect to $k$ are bounded by $C_a$. So $|\partial_k^a\partial_yn|\le C_ae^{-4y}$. This proves the statements on $f_3$ in \eqref{eq:J2} for $b\le1$ and in \eqref{eq:J3}. The function $n$ is real, it depends only on $k^2$, and $n\to e_2$ as $y\to\infty$; so $f_3\ne0$. For $b\ge2$ we use induction on $b$ and \eqref{eq:Ek}, that is,
+\[
+\partial_y^2f_3=\bigl(-k^2f_3^1-w(9f_3^1+6f_3^2),\ \mu^2f_3^2-w(6f_3^1+9f_3^2)\bigr).
+\]
+
+\emph{The solution $f_1$.} Let $y_0\ge0$. In $C_b([y_0,\infty);\C^2)$ we consider the equation $m=e_1+\sK_km$ with
+\begin{equation}\label{eq:Kk}
+\begin{aligned}
+(\sK_km)^1(y)&=-\int_y^\infty\frac{e^{2ik(s-y)}-1}{2ik}\,(9wm^1+6wm^2)(s)\,ds,\\
+(\sK_km)^2(y)&=\frac1{2\mu}\int_{y_0}^\infty e^{-\mu|y-s|+ik(s-y)}\,(6wm^1+9wm^2)(s)\,ds .
+\end{aligned}
+\end{equation}
+If $m$ is a solution, then $(p,q)=e^{iky}m$ satisfies
+\[
+p=e^{iky}-\int_y^\infty\frac{\sin k(s-y)}k(9wp+6wq)\,ds,\qquad q=\frac1{2\mu}\int_{y_0}^\infty e^{-\mu|y-s|}(6wp+9wq)\,ds,
+\]
+so it solves \eqref{eq:Ek} on $[y_0,\infty)$. By \eqref{eq:kernels} $\norm{\sK_k}\le C\ang k^{-1}\int_{y_0}^\infty\ang sw(s)\,ds$. Hence there are $Y_1>0$ and $k_1\ge1$ such that $\norm{\sK_k}\le\frac12$ in the following two cases:
+\begin{enumerate}
+\item[(I)] $y_0=Y_1$ and $k\in\R$ is arbitrary,
+\item[(II)] $y_0=0$ and $|k|\ge k_1$.
+\end{enumerate}
+In both cases there is a unique solution $m$, and $\norm m_\infty\le2$. As before, $k\mapsto\sK_k$ is smooth in the operator norm, and
+\[
+|(\partial_k^a\sK_k)m(y)|\le C_a\ang k^{-1}e^{-y}\norm m_\infty ;
+\]
+note that $\int_0^\infty\ang{y-s}^ae^{-\sqrt2|y-s|}e^{-4s}\,ds\le C_a\int_0^\infty e^{-(y-s)}e^{-4s}\,ds\le C_ae^{-y}$. As for $n$ we get
+\begin{equation}\label{eq:mest}
+|\partial_k^a(m-e_1)|\le C_a\ang k^{-1}e^{-y},\qquad|\partial_k^a\partial_ym|\le C_ae^{-y}.
+\end{equation}
+For the second bound note that $\partial_y\frac{e^{2ik(s-y)}-1}{2ik}=-e^{2ik(s-y)}$, that the second kernel in \eqref{eq:Kk} is continuous at $s=y$, and that $\frac{\pm\mu-ik}{2\mu}\in\cO_0$. By uniqueness $m(\cdot,-k)=\overline{m(\cdot,k)}$.
+
+In case (I) let $f_1^{\mathrm I}=e^{iky}m$ on $[Y_1,\infty)$, and extend this function to $[0,\infty)$ as a solution of the linear system \eqref{eq:Ek}. In case (II) let $f_1^{\mathrm{II}}=e^{iky}m$ on $[0,\infty)$. Define
+\[
+f_1(\cdot,k):=\chi_1\Bigl(\frac k{2k_1}\Bigr)f_1^{\mathrm I}(\cdot,k)+\Bigl(1-\chi_1\Bigl(\frac k{2k_1}\Bigr)\Bigr)f_1^{\mathrm{II}}(\cdot,k).
+\]
+The second term vanishes for $|k|\le2k_1$. For fixed $k$ this is a linear combination of solutions of \eqref{eq:Ek}, so it is a solution. (Solutions that behave like $e^{iky}e_1$ at infinity are unique only up to multiples of $f_3$. This is irrelevant in the sequel.) For $|k|\le4k_1$ and $0\le y\le Y_1$ all derivatives of $f_1^{\mathrm I}$ with respect to $(y,k)$ are bounded, because solutions of linear ordinary differential equations depend smoothly on parameters. So \eqref{eq:mest} gives \eqref{eq:J2} for $\phi:=f_1-e^{iky}e_1$ and $b\le1$; the powers of $y$ that come from $\partial_k^ae^{iky}$ are absorbed by $e^{-y/2}$. It also gives \eqref{eq:J3}. For $b\ge2$ we use induction on $b$ and
+\[
+\partial_y^2\phi=\bigl(-k^2\phi^1-w(9f_1^1+6f_1^2),\ \mu^2\phi^2-w(6f_1^1+9f_1^2)\bigr). \qedhere
+\]
+\end{proof}
+
+\subsection{Real distorted waves}\label{subsec:waves}
+
+\begin{lemma}\label{lem:waves}
+There are functions $\theta_\sigma=(p_\sigma,q_\sigma)\in C^\infty(\R_y\times\R_k;\R^2)$ and $\delta_\sigma\in C^\infty(\R;\R)$, $\sigma\in\{+,-\}$, with the following properties.
+\begin{enumerate}
+\item[(a)] $\theta_\sigma(\cdot,k)$ solves \eqref{eq:Ek} on $\R$. It is even in $y$ if $\sigma=+$ and odd in $y$ if $\sigma=-$.
+\item[(b)] $\theta_\sigma(y,-k)=-\theta_\sigma(y,k)$ and $\delta_\sigma(-k)=-\delta_\sigma(k)$. In particular $\theta_\sigma(\cdot,0)=0$ and $\delta_\sigma(0)=0$.
+\item[(c)] For $y\ge0$
+\begin{equation}\label{eq:wave}
+p_\sigma(y,k)=\sin(ky+\delta_\sigma(k))+r_\sigma(y,k),\qquad|\partial_k^a\partial_y^br_\sigma|+|\partial_k^a\partial_y^bq_\sigma|\le C_{ab}\ang k^{b-1}e^{-y/2},
+\end{equation}
+and $r_\sigma(y,0)=q_\sigma(y,0)=0$.
+\item[(d)] $e^{\pm i\delta_\sigma}\in\cO_0$, and $e^{2i\delta_\sigma}-\varepsilon_\sigma\in\cO_{-1}$ with $\varepsilon_+=-1$ and $\varepsilon_-=1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For a solution $f$ of \eqref{eq:Ek} on $[0,\infty)$ let $\ell_+[f]:=f'(0)$ and $\ell_-[f]:=f(0)$, two vectors in $\C^2$. Since $w$ is even, a solution $f$ with $\ell_\sigma[f]=0$ extends to a solution on $\R$ that is even for $\sigma=+$ and odd for $\sigma=-$. Let
+\[
+\Delta_\sigma(k):=\det\bigl(\ell_\sigma[f_1(\cdot,k)],\ \ell_\sigma[f_3(\cdot,k)]\bigr).
+\]
+
+\emph{Step 1: $\Delta_\sigma(k)\ne0$ for all $k\in\R$.} Suppose that $\Delta_\sigma(k)=0$. Then there is $(\alpha,\beta)\in\C^2\setminus\{0\}$ such that $f=\alpha f_1+\beta f_3$ satisfies $\ell_\sigma[f]=0$. We extend $f=(p,q)$ by parity to a solution on $\R$.
+
+Let $k\ne0$. The coefficient matrix of \eqref{eq:Ek} is real and symmetric, so $p\overline p'-p'\overline p+q\overline q'-q'\overline q$ does not depend on $y$. This function is $0$ at $y=0$, and by \eqref{eq:J2} it tends to $-2ik|\alpha|^2$ as $y\to\infty$. So $\alpha=0$. Then $\beta\ne0$, and $f_3$, extended by parity, is a non-zero real solution of \eqref{eq:Ek} in $H^2(\R)$. By \eqref{eq:LL} the functions $a=p+q$ and $b=p-q$, where $(p,q)=f_3$, satisfy $L_-b=(1+k^2)a$ and $L_+a=(1+k^2)b$. Hence $L_-(ib)=\nu a$ and $-L_+a=\nu(ib)$ with $\nu=i(1+k^2)$. This contradicts (S3).
+
+Let $k=0$. Then $f$ is a bounded solution of $(E_0)$ on $\R$, and $f=0$ by (S4). Since $f_1^1\to1$ and $f_3\to0$ as $y\to\infty$, we get $\alpha=0$, and then $\beta=0$ because $f_3\ne0$. This is a contradiction.
+
+\emph{Step 2: the size of $\Delta_\sigma$.} By \eqref{eq:J3} $\Delta_+\in-ik\mu+\cO_1$ and $\Delta_-\in1+\cO_{-1}$. Together with Step~1 and continuity this gives $|\Delta_+|\ge c\ang k^2$ and $|\Delta_-|\ge c>0$ on $\R$. Hence $1/\Delta_+\in\cO_{-2}$ and $1/\Delta_-\in\cO_0$. By \eqref{eq:J1} $\Delta_\sigma(-k)=\overline{\Delta_\sigma(k)}$.
+
+\emph{Step 3: the phases.} The function $\sph_\sigma:=\overline{\Delta_\sigma}/\Delta_\sigma\in\cO_0$ satisfies $|\sph_\sigma|=1$ and $\sph_\sigma(-k)=\overline{\sph_\sigma(k)}$, and $\sph_\sigma(0)=1$ because $\Delta_\sigma(0)$ is real. So there is a unique smooth real function $\delta_\sigma$ with $\sph_\sigma=e^{2i\delta_\sigma}$ and $\delta_\sigma(0)=0$, and $\delta_\sigma$ is odd. As $\delta_\sigma'=\sph_\sigma'/(2i\sph_\sigma)\in\cO_0$, we get $e^{\pm i\delta_\sigma}\in\cO_0$. Write $\Delta_+=-ik\mu+\varrho$ with $\varrho\in\cO_1$. Then
+\[
+\sph_++1=\frac{\overline{\Delta_+}+\Delta_+}{\Delta_+}=\frac{2\re\varrho}{\Delta_+}\in\cO_{-1},\qquad
+\sph_--1=\frac{\overline{\Delta_-}-\Delta_-}{\Delta_-}\in\cO_{-1}.
+\]
+
+\emph{Step 4: the waves.} On $[0,\infty)$ let
+\[
+\theta_\sigma:=\im\bigl(e^{i\delta_\sigma}f_1\bigr)+c_\sigma f_3,\qquad c_\sigma:=\frac{e^{-i\delta_\sigma}\det\bigl(\ell_\sigma[f_1],\overline{\ell_\sigma[f_1]}\bigr)}{2i\,\Delta_\sigma},
+\]
+where $\im$ is taken in each component. Put $a_1=\ell_\sigma[f_1]\in\C^2$, $a_3=\ell_\sigma[f_3]\in\R^2$ and
+\[
+x=\ell_\sigma[\theta_\sigma]=\frac1{2i}\bigl(e^{i\delta_\sigma}a_1-e^{-i\delta_\sigma}\overline{a_1}\bigr)+c_\sigma a_3 .
+\]
+Then
+\begin{align*}
+\det(x,a_3)&=\frac1{2i}\bigl(e^{i\delta_\sigma}\Delta_\sigma-e^{-i\delta_\sigma}\overline{\Delta_\sigma}\bigr)=0,\\
+\det(a_1,x)&=-\frac1{2i}e^{-i\delta_\sigma}\det(a_1,\overline{a_1})+c_\sigma\Delta_\sigma=0 .
+\end{align*}
+By Step~1 $a_1$ and $a_3$ are linearly independent, so $x=0$. Hence $\im(e^{i\delta_\sigma}a_1)=-c_\sigma a_3$ with $a_3\in\R^2\setminus\{0\}$. This shows that $c_\sigma$ is real. If we replace $k$ by $-k$, the left-hand side changes its sign and $a_3$ does not change; so $c_\sigma$ is odd. By \eqref{eq:J3} $\det(a_1,\overline{a_1})$ is in $\cO_1$ for $\sigma=+$ and in $\cO_{-1}$ for $\sigma=-$. With Step~2 we get $c_\sigma\in\cO_{-1}$ in both cases.
+
+We extend $\theta_\sigma$ to $\R_y$ by parity. It is smooth in $(y,k)$, because it solves \eqref{eq:Ek} with data at $y=0$ that are smooth in $k$. By \eqref{eq:J1}, and since $\delta_\sigma$ and $c_\sigma$ are odd, $\theta_\sigma$ is odd in $k$. Finally $\im(e^{i\delta_\sigma}e^{iky})=\sin(ky+\delta_\sigma)$. So
+\[
+(r_\sigma,q_\sigma)=\im\bigl(e^{i\delta_\sigma}(f_1-e^{iky}e_1)\bigr)+c_\sigma f_3,
+\]
+and \eqref{eq:wave} follows from \eqref{eq:J2}. We have $q_\sigma(y,0)=0$ and $r_\sigma(y,0)=p_\sigma(y,0)-\sin\delta_\sigma(0)=0$.
+\end{proof}
+
+\subsection{The transform and its inverse}\label{subsec:FG}
+Let $L^2_{\mathrm{odd}}$ be the space of all odd functions in $L^2(\R_k;\C)$. For $f\in C_c^\infty(\R;\C)$ and for $h=(h_+,h_-)$ with odd functions $h_\pm\in C_c^\infty(\R;\C)$ we define
+\begin{align}
+\cF_\sigma[f](k)&:=\int_\R\bigl(f(y)\,p_\sigma(y,k)-\overline{f(y)}\,q_\sigma(y,k)\bigr)dy,\qquad\cF:=(\cF_+,\cF_-),\label{eq:F-def}\\
+\cG[h](y)&:=\frac1{2\pi}\sum_{\sigma=\pm}\int_\R\bigl(p_\sigma(y,k)\,h_\sigma(k)+q_\sigma(y,k)\,\overline{h_\sigma(k)}\bigr)dk .\label{eq:G-def}
+\end{align}
+Both maps are real-linear, and $\cF_\sigma[f]$ is odd in $k$.
+
+\begin{proposition}\label{prop:FG}
+\begin{enumerate}
+\item[(a)] $\cF$ and $\cG$ extend to bounded operators from $L^2(\R)$ to $(L^2_{\mathrm{odd}})^2$ and from $(L^2_{\mathrm{odd}})^2$ to $L^2(\R)$. The formulas \eqref{eq:F-def} and \eqref{eq:G-def} remain valid for $f\in L^1\cap L^2$ and $h_\pm\in L^1\cap L^2$.
+\item[(b)] $\cF[Af]=-i(1+k^2)\cF[f]$ for $f\in H^2(\R)$. If $\ang k^2h\in L^2$, then $\cG[h]\in H^2(\R)$ and $A\,\cG[h]=\cG[-i(1+k^2)h]$.
+\item[(c)] $\cF\cG=I$ on $(L^2_{\mathrm{odd}})^2$.
+\item[(d)] $P_0:=I-\cG\cF$ is a projection in $L^2(\R)$ with range $\cK$ and kernel $\Ran\cG$. If $(n_j)_{j\le6}$ is a basis of $\cK$, then there is a unique basis $(m_j)_{j\le6}$ of $\cK$ with $\Omega(n_i,m_j)=\delta_{ij}$, and
+\begin{equation}\label{eq:P0}
+P_0f=\sum_{j=1}^6\Omega(f,m_j)\,n_j .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Let $f\in C_c^\infty(\R)$ and let $f_+$, $f_-$ be its even and its odd part. By parity $\cF_\sigma[f]=\cF_\sigma[f_\sigma]$, and by \eqref{eq:wave}
+\begin{equation}\label{eq:F-split}
+\cF_\sigma[f](k)=2\int_0^\infty f_\sigma(y)\sin(ky+\delta_\sigma(k))\,dy+2\int_0^\infty\bigl(f_\sigma r_\sigma-\overline{f_\sigma}q_\sigma\bigr)dy .
+\end{equation}
+If $g$ denotes the function $f_\sigma$ on $(0,\infty)$, extended by $0$, then the first term is
+\begin{equation}\label{eq:F-lead}
+-i\bigl(e^{i\delta_\sigma(k)}\,\hat g(-k)-e^{-i\delta_\sigma(k)}\,\hat g(k)\bigr).
+\end{equation}
+By Plancherel's theorem its $L^2$ norm is at most $C\norm f_{L^2}$. The second term is an integral operator in $f_\sigma$ and $\overline{f_\sigma}$ with kernels that are bounded by $C\ang k^{-1}e^{-y/2}$. These kernels are square integrable in $(y,k)$. So this is a Hilbert--Schmidt operator between the real Hilbert spaces $L^2((0,\infty);\C)$ and $L^2(\R;\C)$. For $\cG$ we use the following identity for odd $h_\sigma\in C_c^\infty(\R)$ and $y>0$; it follows from $\sin\alpha=\frac1{2i}(e^{i\alpha}-e^{-i\alpha})$ and the substitution $k\mapsto-k$ in the second term:
+\begin{equation}\label{eq:G-lead}
+\int_\R\sin(ky+\delta_\sigma)\,h_\sigma\,dk=\frac1i\int_\R e^{iky}\,e^{i\delta_\sigma}h_\sigma\,dk .
+\end{equation}
+Again Plancherel's theorem applies, and the terms with $r_\sigma$ and $q_\sigma$ give a Hilbert--Schmidt operator. By (a) of Lemma~\ref{lem:waves} the parts of $\cG[h]$ with $\sigma=+$ and $\sigma=-$ are even and odd, so it is enough to consider $y>0$. The last statement holds because $p_\sigma$ and $q_\sigma$ are bounded.
+
+(b) Let $f\in C_c^\infty(\R)$. We integrate by parts and use \eqref{eq:Ek}:
+\begin{align*}
+\int\bigl(Af\,p_\sigma-\overline{Af}\,q_\sigma\bigr)dy&=i\int f\,(p_\sigma''-p_\sigma+9wp_\sigma+6wq_\sigma)\,dy+i\int\overline f\,(q_\sigma''-q_\sigma+9wq_\sigma+6wp_\sigma)\,dy\\
+&=-i(1+k^2)\int(fp_\sigma-\overline fq_\sigma)\,dy .
+\end{align*}
+By density and (a) this holds for $f\in H^2(\R)$. Let $h_\pm\in C_c^\infty(\R)$ be odd. By \eqref{eq:G-lead} and \eqref{eq:wave}, on $y>0$ the function $\cG[h]$ is the sum of the restriction of a Schwartz function and of a function that is $O(e^{-y/2})$ with all derivatives; the same holds on $y<0$. Since $\theta_\sigma$ is smooth on $\R_y\times\R_k$, the function $\cG[h]$ is smooth on $\R$. So
+\begin{equation}\label{eq:G-rapid}
+\cG[h]\in H^m(\R)\ \text{ for all }m,\qquad\cG[h]\text{ decreases rapidly at }\pm\infty .
+\end{equation}
+Now \eqref{eq:Acp} under the integral gives $A\cG[h]=\cG[-i(1+k^2)h]$. For general $h$ with $\ang k^2h\in L^2$ we approximate $h$ by odd functions in $C_c^\infty(\R)$ in the norm $\norm{\ang k^2h}_{L^2}$ and use that $\norm{f''}_{L^2}\le\norm{Af}_{L^2}+C\norm f_{L^2}$.
+
+(c) By parity $\cF_{\sigma'}\cG[h]$ does not contain $h_\sigma$ if $\sigma\ne\sigma'$. We fix $\sigma$ and drop it from the notation. Let $h\in C_c^\infty((0,\infty))$, extended to an odd function; such functions are dense in $L^2_{\mathrm{odd}}$. Then $\cG[h]=\frac1\pi\int_0^\infty(p\,h+q\,\overline h)\,dk$. Let $\tilde k>0$, $\tilde p=p(y,\tilde k)$ and $\tilde q=q(y,\tilde k)$. By \eqref{eq:G-rapid} and Fubini's theorem
+\begin{gather*}
+\cF\cG[h](\tilde k)=\lim_{X\to\infty}\frac1\pi\int_0^\infty\bigl[h(k)\,J_X(k,\tilde k)+\overline{h(k)}\,J'_X(k,\tilde k)\bigr]dk,\\
+J_X=\int_{-X}^X(p\tilde p-q\tilde q)\,dy,\qquad J'_X=\int_{-X}^X(q\tilde p-p\tilde q)\,dy .
+\end{gather*}
+From \eqref{eq:Ek} for $k$ and for $\tilde k$ we get
+\begin{align*}
+\partial_y\bigl[p\tilde p'-p'\tilde p+q\tilde q'-q'\tilde q\bigr]&=(k^2-\tilde k^2)(p\tilde p-q\tilde q),\\
+\partial_y\bigl[p'\tilde q-p\tilde q'+q'\tilde p-q\tilde p'\bigr]&=(k^2+\tilde k^2+2)(q\tilde p-p\tilde q).
+\end{align*}
+The brackets are odd in $y$. So $(k^2+\tilde k^2+2)J'_X=2[p'\tilde q-p\tilde q'+q'\tilde p-q\tilde p'](X)=O(e^{-X/2})$ uniformly for $k,\tilde k$ in compact sets, and this part does not contribute to the limit. Next, $(k^2-\tilde k^2)J_X=2B$ with $B(k,\tilde k)=[p\tilde p'-p'\tilde p+q\tilde q'-q'\tilde q](X)$. Let $B_0$ be the same expression with $p(y,k)$ and $p(y,\tilde k)$ replaced by $\sin(ky+\delta(k))$ and $\sin(\tilde ky+\delta(\tilde k))$ and with $q$, $\tilde q$ replaced by $0$. Let $k,\tilde k$ be in a compact interval in $(0,\infty)$. The function $B-B_0$ vanishes for $k=\tilde k$, and $\partial_k(B-B_0)=O(Xe^{-X/2})$ by \eqref{eq:wave}. So $(B-B_0)/(k-\tilde k)=O(Xe^{-X/2})$ uniformly, by the mean value theorem. With $\alpha=kX+\delta(k)$ and $\tilde\alpha=\tilde kX+\delta(\tilde k)$ we have
+\begin{gather*}
+B_0=\tilde k\sin\alpha\cos\tilde\alpha-k\cos\alpha\sin\tilde\alpha=\tfrac12(\tilde k-k)\sin(\alpha+\tilde\alpha)+\tfrac12(k+\tilde k)\sin(\alpha-\tilde\alpha),\\
+J_X(k,\tilde k)=\frac{\sin(\alpha-\tilde\alpha)}{k-\tilde k}-\frac{\sin(\alpha+\tilde\alpha)}{k+\tilde k}+O(Xe^{-X/2}).
+\end{gather*}
+The second term gives $0$ in the limit by the Riemann--Lebesgue lemma. In the first term we write $\delta(k)-\delta(\tilde k)=(k-\tilde k)\,d(k,\tilde k)$ with a smooth function $d$. Then
+\[
+\frac{\sin(\alpha-\tilde\alpha)}{k-\tilde k}=\frac{\sin((k-\tilde k)X)}{k-\tilde k}\cos((k-\tilde k)d)+\cos((k-\tilde k)X)\,\frac{\sin((k-\tilde k)d)}{k-\tilde k}.
+\]
+The last term gives $0$ in the limit, again by the Riemann--Lebesgue lemma. The first term is the Dirichlet kernel times a smooth function that equals $1$ at $k=\tilde k$, and its contribution to the limit is $\frac1\pi\cdot\pi h(\tilde k)$. So $\cF\cG[h]=h$ on $(0,\infty)$, and on $\R$ because both sides are odd. By density and (a) $\cF\cG=I$.
+
+(d) By (c) $P_0^2=P_0$ and $\ker P_0=\Ran\cG$.
+
+\emph{Step 1: $P_0$ is a Hilbert--Schmidt operator on the real Hilbert space $L^2(\R;\C)$.} It is enough to consider functions of parity $\sigma$. We identify them with their restrictions to $(0,\infty)$, and we also identify odd functions of $k$ with their restrictions to $(0,\infty)$. Then $\cF_\sigma=\sS+\sR$, and the part of $\cG$ that acts on $h_\sigma$ is $\sS'+\sR'$, where
+\[
+\sS f(k)=2\int_0^\infty f(y)\sin(ky+\delta_\sigma(k))\,dy,\qquad\sS'h(y)=\frac1\pi\int_0^\infty\sin(ky+\delta_\sigma(k))\,h(k)\,dk
+\]
+are bounded operators and $\sR$, $\sR'$ are Hilbert--Schmidt operators, by the proof of (a). So $\cG\cF-\sS'\sS$ is a Hilbert--Schmidt operator. Let $f\in C_c^\infty((0,\infty))$ and $x>0$. Then $\sS f$ decreases rapidly, and since $\delta_\sigma$ is odd,
+\begin{align*}
+\sS'\sS f(x)&=\frac1\pi\int_0^\infty dk\int_0^\infty f(y)\bigl[\cos k(x-y)-\cos(k(x+y)+2\delta_\sigma(k))\bigr]dy\\
+&=\frac1{2\pi}\int_\R dk\int_0^\infty f(y)\bigl[e^{ik(x-y)}-\sph_\sigma(k)e^{ik(x+y)}\bigr]dy,\qquad\sph_\sigma=e^{2i\delta_\sigma} .
+\end{align*}
+The first term is $f(x)$. In the second term we write $\sph_\sigma=\varepsilon_\sigma+(\sph_\sigma-\varepsilon_\sigma)$. The constant $\varepsilon_\sigma$ contributes $\varepsilon_\sigma f(-x)=0$. So
+\[
+\sS'\sS f(x)=f(x)-\int_0^\infty\mathfrak h_\sigma(x+y)f(y)\,dy,\qquad\mathfrak h_\sigma(z)=\frac1{2\pi}\int_\R e^{ikz}(\sph_\sigma(k)-\varepsilon_\sigma)\,dk .
+\]
+By (d) of Lemma~\ref{lem:waves} $\sph_\sigma-\varepsilon_\sigma\in\cO_{-1}\subset H^1(\R)$. So $\mathfrak h_\sigma$ and $z\mathfrak h_\sigma$ are in $L^2(\R)$, and
+\[
+\int_0^\infty\!\!\int_0^\infty|\mathfrak h_\sigma(x+y)|^2\,dx\,dy=\int_0^\infty z\,|\mathfrak h_\sigma(z)|^2\,dz<\infty .
+\]
+Hence $I-\sS'\sS$ is a Hilbert--Schmidt operator, and so is $P_0=I-\cG\cF$.
+
+\emph{Step 2: $\Ran P_0\subset\cK$.} A compact projection has a finite-dimensional range. If $f\in H^2(\R)$, then $(1+k^2)\cF[f]=i\cF[Af]\in L^2$. So by (b) $P_0f\in H^2(\R)$ and $AP_0f=P_0Af$. The space $P_0(H^2(\R))$ is dense in the finite-dimensional space $\Ran P_0$, so it is equal to it. Hence $\Ran P_0\subset H^2(\R)$, and $A$ maps $\Ran P_0$ into itself. Since $f''=-iAf+f-9wf-6w\overline f$, it follows by induction that $\Ran P_0\subset H^{2j}(\R)$ for all $j$. Let $\nu\in\C$ be an eigenvalue of the complexification of the real-linear map $A|_{\Ran P_0}$. We identify $a+ib$ with the pair $(a,b)$ for real $a,b$. Then the complexification consists of pairs of complex functions, and by \eqref{eq:Aab} an eigenvector is a pair $(a,b)\ne0$ in $H^2(\R;\C)^2$ with $L_-b=\nu a$ and $-L_+a=\nu b$. By (S3) $\nu=0$. So $A|_{\Ran P_0}$ is nilpotent, and $\Ran P_0\subset\bigcup_j\ker A^j=\cK$.
+
+\emph{Step 3: $\cK\subset\Ran P_0$.} For $n\in\cK$ we have $(-i(1+k^2))^4\cF[n]=\cF[A^4n]=0$. So $\cF[n]=0$ and $P_0n=n$.
+
+\emph{Step 4: formula \eqref{eq:P0}.} Let $n\in\cK$, let $h_\pm\in C_c^\infty(\R)$ be odd and $h'=(1+k^2)^{-4}h$. Since $(-i)^4=1$, we have $\cG[h]=A^4\cG[h']$, and \eqref{eq:symp} gives $\Omega(\cG[h],n)=\Omega(\cG[h'],A^4n)=0$. By density
+\begin{equation}\label{eq:orth}
+\Omega(g,n)=0\qquad\text{for }g\in\Ran\cG,\ n\in\cK .
+\end{equation}
+We have $L^2(\R)=\cK\oplus\Ran\cG$, and the form $\Omega$ is non-degenerate on $L^2(\R)$. So it is non-degenerate on $\cK$, and the basis $(m_j)$ exists and is unique. Formula \eqref{eq:P0} holds for $f\in\cK$, and it holds for $f\in\Ran\cG$ because then both sides are $0$.
+\end{proof}
+
+\subsection{The transform on \texorpdfstring{$X_N$}{XN}}\label{subsec:FX}
+Let $\HH$ be the real Banach space of all pairs $h=(h_+,h_-)$ of \emph{odd} functions $h_\pm\in X_N(\R_k)$ with the norm $\norm h_{X_N}:=\norm{h_+}_{X_N}+\norm{h_-}_{X_N}$. For other norms of pairs we use the same convention.
+
+\begin{lemma}\label{lem:FX}
+\begin{enumerate}
+\item[(a)] For even $m$ with $0\le m\le N$
+\[
+\norm{\ang k^m\cF[f]}_{L^2}\le C\norm f_{H^m},\qquad\norm{\cG[h]}_{H^m}\le C\norm{\ang k^mh}_{L^2}.
+\]
+\item[(b)] For $0\le b\le N$
+\[
+\norm{\partial_k^b\cF[f]}_{L^2}\le C\norm{\ang y^bf}_{L^2},\qquad\norm{\ang y^b\cG[h]}_{L^2}\le C\norm h_{H^b}.
+\]
+\item[(c)] The operators $\cF:X_N\to\HH$, $\cG:\HH\to X_N$ and $P_0:X_N\to\cK$ are bounded. We have $\cF\cG=I$ on $\HH$ and $\cG\cF=I-P_0$ on $X_N$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) By Proposition~\ref{prop:FG}(b) $(-i(1+k^2))^{m/2}\cF[f]=\cF[A^{m/2}f]$ for $f\in H^m(\R)$, and $\norm{A^{m/2}f}_{L^2}\le C\norm f_{H^m}$. For $\cG$ we use induction on $m$. The case $m=0$ is Proposition~\ref{prop:FG}(a). Suppose that $m\ge2$ and that the statement holds for $m-2$. If $\ang k^mh\in L^2$, then $g:=\cG[h]$ and $Ag=\cG[-i(1+k^2)h]$ are in $H^{m-2}(\R)$, and their norms are at most $C\norm{\ang k^mh}_{L^2}$. The same is true for $g''=-iAg+g-9wg-6w\overline g$.
+
+(b) By density we may assume that $f\in C_c^\infty(\R)$. We use \eqref{eq:F-split} and \eqref{eq:F-lead}. There $e^{\pm i\delta_\sigma}\in\cO_0$, and $\partial_k^j\hat g$ is the Fourier transform of $(-iy)^jg$. The kernels $\partial_k^br_\sigma$ and $\partial_k^bq_\sigma$ are $O(\ang k^{-1}e^{-y/2})$ and hence square integrable. This gives the first inequality. For the second one let $h_\pm\in C_c^\infty(\R)$ be odd and $y>0$. By \eqref{eq:G-lead}
+\[
+y^b\int_\R\sin(ky+\delta_\sigma)\,h_\sigma\,dk=i^{b-1}\int_\R e^{iky}\,\partial_k^b\bigl(e^{i\delta_\sigma}h_\sigma\bigr)dk,\qquad
+\Bigl|\int_\R(r_\sigma h_\sigma+q_\sigma\overline{h_\sigma})\,dk\Bigr|\le Ce^{-y/2}\norm{h_\sigma}_{L^2},
+\]
+and Plancherel's theorem gives the claim. For $y<0$ use parity.
+
+(c) By Lemma~\ref{lem:X}(a) the norm of $X_N$ is equivalent to $\norm f_{H^N}+\norm{\ang x^Nf}_{L^2}$ and to $\norm{\partial^Nf}_{L^2}+\norm{\ang x^Nf}_{L^2}$. So the statements on $\cF$ and $\cG$ follow from (a) with $m=N$ and (b) with $b=0$ and $b=N$. Here we use that $N$ is even. The operator $P_0$ is bounded from $L^2(\R)$ to the finite-dimensional space $\cK\subset X_N$. The identities are contained in Proposition~\ref{prop:FG}.
+\end{proof}
+
+\section{Weighted norms and local decay}\label{sec:norms}
+
+\subsection{The norms \texorpdfstring{$\cB_T$}{BT}}\label{subsec:BT}
+For $T\ge1$ let
+\begin{equation}\label{eq:BT}
+\omega_T(k):=\frac{(k^2+T^{-1})^{1/2}}{1+k^2},\qquad\norm h_{\cB_T}:=\sum_{b=0}^N\bnorm{\omega_T^{-(N-b)}\,\partial_k^bh}_{L^2(\R)},
+\end{equation}
+and $\norm h_{\cB_T}=\norm{h_+}_{\cB_T}+\norm{h_-}_{\cB_T}$ for pairs. For $|k|\ge T^{-1/2}$, $|k|\le1$ the weight $\omega_T(k)$ is comparable to $|k|$, and for $|k|\le T^{-1/2}$ it is comparable to $T^{-1/2}$. So a bound for $\norm h_{\cB_T}$ says that $h$ almost vanishes to order $N$ at $k=0$, where the frequencies $|k|\le T^{-1/2}$ are not resolved. We have
+\begin{equation}\label{eq:omega}
+\ang k\le\omega_T^{-1}\le\min\bigl(T^{1/2},|k|^{-1}\bigr)+|k|,\qquad|\omega_T'|\le1,\qquad|(\omega_T^{-1})'|\le2T .
+\end{equation}
+The first statement is clear. For the other two let $\epsilon=1/T\le1$. Then
+\[
+\omega_T'=\frac{k\,(1-k^2-2\epsilon)}{(k^2+\epsilon)^{1/2}(1+k^2)^2},\qquad(\omega_T^{-1})'=\frac{k\,(k^2+2\epsilon-1)}{(k^2+\epsilon)^{3/2}},
+\]
+and $|1-k^2-2\epsilon|\le1+k^2$ as well as $-\epsilon^{-1}(k^2+\epsilon)\le k^2+2\epsilon-1\le2(k^2+\epsilon)$. By \eqref{eq:omega} and Lemma~\ref{lem:X}(a), for $h\in X_N$
+\begin{equation}\label{eq:BX}
+C^{-1}\norm h_{X_N}\le\norm h_{\cB_T}\le C\,T^{N/2}\norm h_{X_N} .
+\end{equation}
+
+\begin{lemma}\label{lem:B}
+The constants below do not depend on $T\ge1$. The letters $h$ and $u_1,\dots,u_5$ denote arbitrary functions in $X_N$.
+\begin{enumerate}
+\item[(B1)] $\norm h_{\cB_T}$ is a non-decreasing function of $T$.
+\item[(B2)] We have $\sup_{T\ge1}\norm h_{\cB_T}<\infty$ if and only if $\partial_k^jh(0)=0$ for $0\le j\le N-1$. In this case $\sup_T\norm h_{\cB_T}\le C\norm h_{X_N}$.
+\item[(B3)] $|\partial_k^bh(k)|\le C\,\omega_T(k)^{N-b-1/2}\,\norm h_{\cB_T}$ for $0\le b\le N-1$ and $k\in\R$.
+\item[(B4)] If $g\in\cO_0$, then $\norm{gh}_{\cB_T}\le C_g\norm h_{\cB_T}$. The reflection $h\mapsto h(-\,\cdot\,)$ and the complex conjugation are isometries for $\norm\cdot_{\cB_T}$.
+\item[(B5)] $\norm{e^{is\partial_k^2}h}_{\cB_T}\le C\norm h_{\cB_T}$ for $|s|\le1/T$.
+\item[(B6)] Let $a\in C^\infty(\R;[0,1])$ be a fixed function with $a=0$ on $(-\infty,1]$ and $a=1$ on $[2,\infty)$. Let $\tau\ge1$, $T=\ang\tau$ and $\tilde a(k):=a(2\tau k)$. Then $\norm{\tilde a\,u_1u_2u_3u_4u_5}_{\cB_T}\le C\prod_{j=1}^5\norm{u_j}_{\cB_T}$.
+\item[(B7)] $\norm{e^{isk^2}h}_{\cB_T}\le C\,T^N\norm h_{X_N}$ for $|s|\le T$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(B1) holds because $\omega_T$ is decreasing in $T$.
+
+(B2) We use Hardy's inequality: if $m\ge1$, $g$ is locally absolutely continuous and $g(0)=0$, then
+\begin{equation}\label{eq:hardy}
+\bnorm{|k|^{-m}g}_{L^2}\le\frac2{2m-1}\bnorm{|k|^{-m+1}g'}_{L^2}.
+\end{equation}
+To prove it write $k^{-m}g(k)=\int_0^1s^{m-1}G(sk)\,ds$ with $G(k)=k^{1-m}g'(k)$ and use Minkowski's inequality and $\norm{G(s\,\cdot\,)}_{L^2}=s^{-1/2}\norm G_{L^2}$. Let $\partial^jh(0)=0$ for $j<N$. We apply \eqref{eq:hardy} $N-b$ times and get $\norm{|k|^{-(N-b)}\partial^bh}_{L^2}\le C\norm{\partial^Nh}_{L^2}$. By \eqref{eq:omega} $\omega_T^{-(N-b)}\le C(|k|^{-(N-b)}+|k|^{N-b})$, so $\norm h_{\cB_T}\le C\norm h_{X_N}$. Conversely, let $\sup_T\norm h_{\cB_T}<\infty$ and $j\le N-1$. As $\omega_T^{-1}$ increases to $(1+k^2)/|k|$ for $T\to\infty$, monotone convergence gives $|k|^{-(N-j)}\partial^jh\in L^2(\R)$. Since $\partial^jh$ is continuous and $N-j\ge1$, we get $\partial^jh(0)=0$.
+
+(B3) Let $k_0\in\R$, $\omega:=\omega_T(k_0)$ and $I=[k_0-\frac\omega2,k_0+\frac\omega2]$. By \eqref{eq:omega} $\frac\omega2\le\omega_T\le\frac{3\omega}2$ on $I$. We have $\sup_I|g|\le|I|^{-1/2}\norm g_{L^2(I)}+|I|^{1/2}\norm{g'}_{L^2(I)}$. With $g=\partial^bh$
+\[
+|\partial^bh(k_0)|\le C\bigl(\omega^{-1/2}\,\omega^{N-b}+\omega^{1/2}\,\omega^{N-b-1}\bigr)\norm h_{\cB_T}.
+\]
+
+(B4) follows from Leibniz' rule, because $\omega_T\le1$, and from the fact that $\omega_T$ is even.
+
+(B5) By \eqref{eq:BX}, Lemma~\ref{lem:X} and density we may assume that $h$ is a Schwartz function. Let $n\ge1$, let $g\ne0$ be a Schwartz function and $u(s)=e^{is\partial^2}g$. Then
+\[
+\frac d{ds}\norm{\omega_T^{-n}u}_{L^2}^2=2\re\int\omega_T^{-2n}\,iu''\,\overline u\,dk=2\im\int(\omega_T^{-2n})'\,u'\,\overline u\,dk,\qquad|(\omega_T^{-2n})'|\le4nT\,\omega_T^{-2n+1},
+\]
+so $\bigl|\frac d{ds}\norm{\omega_T^{-n}u}_{L^2}\bigr|\le4nT\,\norm{\omega_T^{-(n-1)}u'}_{L^2}$. For $n=N-b$ and $g=\partial^bh$ this gives
+\[
+\sup_{|s|\le1/T}\bnorm{\omega_T^{-(N-b)}e^{is\partial^2}\partial^bh}_{L^2}\le\bnorm{\omega_T^{-(N-b)}\partial^bh}_{L^2}+4N\sup_{|s|\le1/T}\bnorm{\omega_T^{-(N-b-1)}e^{is\partial^2}\partial^{b+1}h}_{L^2}.
+\]
+We start with $b=N$, where $e^{is\partial^2}$ is an isometry, and go down to $b=0$.
+
+(B6) For $0\le b\le N$ the function $\partial^b(\tilde a\prod_ju_j)$ is a linear combination of terms $\tilde a^{(i)}\prod_j\partial^{b_j}u_j$ with $i+\sum_jb_j=b$.
+
+\emph{Terms with $i=0$.} We may assume that $b_5$ is the largest of the $b_j$. Then $b_j\le\frac N2\le N-1$ for $j\le4$, and by (B3)
+\[
+\omega_T^{-(N-b)}\,|\partial^{b_5}u_5|\prod_{j\le4}|\partial^{b_j}u_j|\le C\,\omega_T^E\,\omega_T^{-(N-b_5)}|\partial^{b_5}u_5|\prod_{j\le4}\norm{u_j}_{\cB_T}
+\]
+with $E=-(N-b)+\sum_{j\le4}(N-b_j-\frac12)+(N-b_5)=4N-2\ge0$. As $\omega_T\le1$, the $L^2$ norm is at most $C\prod_j\norm{u_j}_{\cB_T}$.
+
+\emph{Terms with $i\ge1$.} The function $\tilde a^{(i)}$ is supported in $\frac1{2\tau}\le k\le\frac1\tau$ and it is $O(\tau^i)$. On this interval $cT^{-1/2}\le\omega_T\le CT^{-1/2}$. All $b_j$ are at most $b-i\le N-1$. So by (B3) the $L^2$ norm of $\omega_T^{-(N-b)}\tilde a^{(i)}\prod_j\partial^{b_j}u_j$ is at most
+\[
+C\,T^i\,T^{(N-b)/2}\,T^{-\frac12(5N-(b-i)-\frac52)}\,\tau^{-1/2}\prod_j\norm{u_j}_{\cB_T}\le C\,T^{\frac12(i-4N+\frac32)}\prod_j\norm{u_j}_{\cB_T}\le C\prod_j\norm{u_j}_{\cB_T}.
+\]
+
+(B7) We have $\partial^b(e^{isk^2}h)=e^{isk^2}\sum_{i\le b}P_i\,\partial^{b-i}h$ with polynomials $P_i$ in $(s,k)$ that satisfy $|P_i|\le CT^i\ang k^i$ for $|s|\le T$. Since $\omega_T^{-(N-b)}\le C(T^{(N-b)/2}+|k|^{N-b})$, the norm is at most
+\[
+C\sum_{i\le b\le N}T^{i+(N-b)/2}\,\bnorm{\ang k^{i+N-b}\,\partial^{b-i}h}_{L^2}\le C\,T^N\norm h_{X_N},
+\]
+because $(i+N-b)+(b-i)=N$.
+\end{proof}
+
+\subsection{Profiles}\label{subsec:profiles}
+Let
+\begin{equation}\label{eq:kappa}
+\kappa:=\frac N2+\frac34 .
+\end{equation}
+We fix a norm $|\cdot|$ on the finite-dimensional space $\cK$. For $z=(h,n)\in\HH\times\cK$ and $\tau\ge0$, $T:=\ang\tau$, we put
+\begin{equation}\label{eq:profile}
+\eta_\tau[z]:=\cG\bigl[e^{-i\tau(1+k^2)}h\bigr]+n,\qquad|z|_\tau:=\norm h_{\cB_T}+T^\kappa|n| .
+\end{equation}
+By Proposition~\ref{prop:FG}(b) the function $\cG[e^{-i\tau(1+k^2)}h]$ solves the linear equation $\partial_\tau\eta=A\eta$. We call $h$ the profile of $\eta_\tau[z]$. The functions $h_\pm\in X_N$ are integrable, so \eqref{eq:G-def} is an absolutely convergent integral.
+
+For a function $f$ on $\R$ and $\vsg\in\{+,-\}$ let $f^\vsg(y):=f(\vsg y)$, $y>0$. So $f$ is described by the two functions $f^+$ and $f^-$ on $(0,\infty)$. Let $\varepsilon_{+\vsg}:=1$ and $\varepsilon_{-\vsg}:=\vsg1$. Then $p_\sigma(\vsg y,k)=\varepsilon_{\sigma\vsg}\,p_\sigma(y,k)$, and the same holds for $q_\sigma$.
+
+\begin{lemma}\label{lem:profile}
+Let $\tau>0$, $z=(h,n)\in\HH\times\cK$ and $\eta=\eta_\tau[z]$. For $y>0$ and $\vsg=\pm$ we have $\eta^\vsg=e^{-i\tau}\zeta^\vsg+\xi^\vsg$ with
+\begin{gather}
+\zeta^\vsg(y)=\frac1{2\pi i}\int_\R e^{iky-i\tau k^2}H^\vsg(k)\,dk,\qquad H^\vsg:=e^{i\delta_+}h_++\vsg\,e^{i\delta_-}h_-\in X_N,\label{eq:zeta}\\
+\xi^\vsg=\frac1{2\pi}\sum_{\sigma=\pm}\varepsilon_{\sigma\vsg}\int_\R\Bigl(r_\sigma e^{-i\tau(1+k^2)}h_\sigma+q_\sigma e^{i\tau(1+k^2)}\overline{h_\sigma}\Bigr)dk+n^\vsg .\label{eq:xi}
+\end{gather}
+The formula in \eqref{eq:zeta} defines $\zeta^\vsg$ on all of $\R$, and
+\begin{equation}\label{eq:zeta-fact}
+\zeta^\vsg(y)=(4\pi\tau)^{-1/2}\,e^{-3\pi i/4}\,e^{iy^2/(4\tau)}\,\Bigl(e^{-\frac i{4\tau}\partial_k^2}H^\vsg\Bigr)\Bigl(\frac y{2\tau}\Bigr),\qquad y\in\R .
+\end{equation}
+If $G(y)=e^{iy^2/(4\tau)}\,b(y/2\tau)$ with $b\in X_1$, then
+\begin{equation}\label{eq:Ghat}
+e^{i\tau k^2}\,\hat G(k)=2(\pi\tau)^{1/2}\,e^{i\pi/4}\,\Bigl(e^{\frac i{4\tau}\partial_k^2}b\Bigr)(k).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We insert \eqref{eq:wave} into \eqref{eq:G-def} and use \eqref{eq:G-lead} with the odd function $e^{-i\tau(1+k^2)}h_\sigma$ in place of $h_\sigma$. This gives \eqref{eq:zeta} and \eqref{eq:xi}. For the other two formulas recall that
+\begin{equation}\label{eq:free}
+\bigl(e^{is\partial_k^2}g\bigr)(k)=(4\pi|s|)^{-1/2}\,e^{\mp i\pi/4}\int_\R e^{i(k-l)^2/(4s)}g(l)\,dl\qquad\text{for }\pm s>0,\ g\in L^1\cap L^2 .
+\end{equation}
+Since $iky-i\tau k^2=\frac{iy^2}{4\tau}-i\tau\bigl(k-\frac y{2\tau}\bigr)^2$, the choice $s=-\frac1{4\tau}$ gives
+\[
+\int_\R e^{iky-i\tau k^2}H^\vsg(k)\,dk=\Bigl(\frac\pi\tau\Bigr)^{1/2}e^{-i\pi/4}\,e^{iy^2/(4\tau)}\Bigl(e^{-\frac i{4\tau}\partial_k^2}H^\vsg\Bigr)\Bigl(\frac y{2\tau}\Bigr),
+\]
+which is \eqref{eq:zeta-fact}. With $y=2\tau l$ we have $\tau k^2-ky+\frac{y^2}{4\tau}=\tau(l-k)^2$. So $e^{i\tau k^2}\hat G(k)=2\tau\int_\R e^{i\tau(l-k)^2}b(l)\,dl$, and the choice $s=\frac1{4\tau}$ gives \eqref{eq:Ghat}.
+\end{proof}
+
+We note a consequence of \eqref{eq:zeta-fact}. For $g\in L^2(\R)$ (take $H^\vsg=i\hat g$ and use density)
+\begin{equation}\label{eq:halfline}
+\begin{gathered}
+e^{i\tau\partial_y^2}g(y)=(4\pi\tau)^{-1/2}\,e^{-i\pi/4}\,e^{iy^2/(4\tau)}\Bigl(e^{-\frac i{4\tau}\partial_k^2}\hat g\Bigr)\Bigl(\frac y{2\tau}\Bigr),\\
+\lim_{\tau\to\infty}\norm{e^{i\tau\partial_y^2}g}_{L^2(0,\infty)}=(2\pi)^{-1/2}\norm{\hat g}_{L^2(0,\infty)} .
+\end{gathered}
+\end{equation}
+
+\subsection{Local decay}\label{subsec:decay}
+
+\begin{lemma}\label{lem:decay}
+Let $K:[0,\infty)\times\R\to\C$ be smooth with $|K|\le C_K$, and let $c_0>0$. Suppose that for $0\le a,\ell\le N$ the following holds.
+\begin{enumerate}
+\item[(K1)] $K(y,0)=0$ for all $y\ge0$, and $|\partial_k^a\partial_y^\ell K(y,k)|\le C_Ke^{-c_0y}$ for $y\ge0$ and $|k|\le2$.
+\item[(K2)] If $m$ is a measurable function with $|m(k)|\le|k|^{-N}\ind_{\{|k|\ge1\}}$ and $g\in L^2(\R)$ has compact support, then
+\[
+\Bnorm{\int_\R m(k)\,\partial_k^a\partial_y^\ell K(\cdot,k)\,g(k)\,dk}_{L^2(0,\infty)}\le C_K\norm g_{L^2}.
+\]
+\end{enumerate}
+Then for $\tau\ge1$, $T=\ang\tau$, $g\in X_N$ and for both signs
+\begin{equation}\label{eq:decay}
+\Bnorm{\int_\R K(\cdot,k)\,e^{\mp i\tau k^2}g(k)\,dk}_{H^N(0,\infty)}\le C(N,c_0)\,C_K\,T^{-\kappa}\,\norm g_{\cB_T}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Suppose that \eqref{eq:decay} holds for all functions in $C_c^\infty(\R)$, and let $g\in X_N$. By Lemma~\ref{lem:X}(a) there are $g_j\in C_c^\infty(\R)$ with $g_j\to g$ in $X_N$. Then $g_j\to g$ in $L^1(\R)$, so the integrals converge uniformly in $y$. By \eqref{eq:decay} for $g_j-g_l$ and by \eqref{eq:BX} they form a Cauchy sequence in $H^N(0,\infty)$. So \eqref{eq:decay} follows for $g$.
+
+Let $g\in C_c^\infty(\R)$. Then we may differentiate under the integral. Let $\ell\le N$. We split $1=\varphi_{\mathrm I}+\varphi_{\mathrm{II}}+\varphi_{\mathrm{III}}$ with
+\[
+\varphi_{\mathrm I}=\chi_1(T^{1/2}k),\qquad\varphi_{\mathrm{II}}=\chi_1(k)-\chi_1(T^{1/2}k),\qquad\varphi_{\mathrm{III}}=1-\chi_1(k).
+\]
+The supports are contained in $|k|\le2T^{-1/2}$, in $T^{-1/2}\le|k|\le2$ and in $|k|\ge1$, respectively.
+
+\emph{Region I.} By (K1) $\partial_y^\ell K(y,0)=0$ and $|\partial_y^\ell K(y,k)|\le C_K|k|e^{-c_0y}$ for $|k|\le2$. On the support of $\varphi_{\mathrm I}$ we have $\omega_T\le(5/T)^{1/2}$. So
+\begin{align*}
+\Bigl|\int\partial_y^\ell K\,\varphi_{\mathrm I}\,e^{\mp i\tau k^2}g\,dk\Bigr|&\le C_Ke^{-c_0y}\Bigl(\int_{|k|\le2T^{-1/2}}k^2\,\omega_T^{2N}\,dk\Bigr)^{1/2}\norm{\omega_T^{-N}g}_{L^2}\\
+&\le CC_Ke^{-c_0y}\,T^{-\frac34-\frac N2}\,\norm g_{\cB_T}.
+\end{align*}
+
+\emph{Integration by parts.} If $\Phi\in C_c^\infty(\R\setminus\{0\})$, then
+\[
+\int e^{\mp i\tau k^2}\Phi\,dk=\int e^{\mp i\tau k^2}\sL^N\Phi\,dk,\qquad\sL\Phi=\pm\frac1{2i\tau}\,\partial_k\Bigl(\frac\Phi k\Bigr),
+\]
+and by induction $\sL^N\Phi=\tau^{-N}\sum_{j=0}^Nc_j\,k^{-2N+j}\,\partial_k^j\Phi$ with constants $c_j$.
+
+\emph{Region II.} Let $\Phi=\partial_y^\ell K\,\varphi_{\mathrm{II}}\,g$. On the support of $\varphi_{\mathrm{II}}$ we have $|\partial_k^j\varphi_{\mathrm{II}}|\le C|k|^{-j}$ and $|\partial_k^j\partial_y^\ell K|\le CC_Ke^{-c_0y}|k|^{1-j}$ for $0\le j\le N$: for $j=0$ this was shown above, and for $j\ge1$ it holds because $|k|\le2$. So the coefficient of $\partial_k^bg$ in $\sL^N\Phi$ is bounded by
+\[
+CC_K\,\tau^{-N}e^{-c_0y}\sum_{j=b}^N|k|^{-2N+j}\,|k|^{1-(j-b)}\le CC_K\,\tau^{-N}e^{-c_0y}\,|k|^{1-2N+b}.
+\]
+Since $\omega_T\le\sqrt2|k|$ for $|k|\ge T^{-1/2}$, the Cauchy--Schwarz inequality gives
+\begin{align*}
+\Bigl|\int e^{\mp i\tau k^2}\Phi\,dk\Bigr|&\le CC_K\,\tau^{-N}e^{-c_0y}\sum_{b\le N}\Bigl(\int_{T^{-1/2}\le|k|\le2}|k|^{2-4N+2b}\,\omega_T^{2(N-b)}\,dk\Bigr)^{1/2}\norm{\omega_T^{-(N-b)}\partial_k^bg}_{L^2}\\
+&\le CC_K\,T^{-N}e^{-c_0y}\Bigl(\int_{T^{-1/2}}^2k^{2-2N}\,dk\Bigr)^{1/2}\norm g_{\cB_T}\\
+&\le CC_K\,e^{-c_0y}\,T^{-N+\frac{2N-3}4}\,\norm g_{\cB_T}=CC_K\,e^{-c_0y}\,T^{-\kappa}\,\norm g_{\cB_T}.
+\end{align*}
+
+\emph{Region III.} Let $\Phi=\partial_y^\ell K\,\varphi_{\mathrm{III}}\,g$. Then $\sL^N\Phi=\tau^{-N}\sum_{a+b\le N}m_{ab}(k)\,\partial_k^a\partial_y^\ell K\,\partial_k^bg$ with $|m_{ab}|\le C|k|^{-N}\ind_{\{|k|\ge1\}}$. By (K2) the norm of the integral in $L^2(0,\infty)$ is at most $CC_K\tau^{-N}\norm g_{H^N}$. This is at most $CC_KT^{-\kappa}\norm g_{\cB_T}$, because $N\ge\kappa$.
+
+We add the three regions and sum over $\ell\le N$.
+\end{proof}
+
+\begin{proposition}\label{prop:decay}
+Let $z=(h,n)\in\HH\times\cK$, $\tau\ge0$, $T=\ang\tau$ and $\eta=\eta_\tau[z]$. Let $\zeta^\vsg$ and $\xi^\vsg$ be as in Lemma~\ref{lem:profile}.
+\begin{enumerate}
+\item[(a)] For $\tau\ge1$, $c>0$ and $\vsg=\pm$: $\ \norm{e^{-cy}\eta^\vsg}_{H^N(0,\infty)}+\norm{e^{-cy}\zeta^\vsg}_{H^N(0,\infty)}\le C_c\,T^{-\kappa}|z|_\tau$.
+\item[(b)] For $\tau\ge1$ and $\vsg=\pm$: $\ \norm{e^{y/4}\xi^\vsg}_{H^N(0,\infty)}\le C\,T^{-\kappa}|z|_\tau$.
+\item[(c)] $\norm\eta_{H^N(\R)}\le C|z|_\tau$ for all $\tau\ge0$, and $\norm{\zeta^\vsg}_{H^N(\R)}\le C|z|_\tau$ for $\tau>0$.
+\item[(d)] $\norm\eta_{L^\infty(\R)}\le C\,T^{-1/2}|z|_\tau$ for all $\tau\ge0$, and $\norm\eta_{X_N}\le C|z|_\tau$ for $0\le\tau\le1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(b) We apply Lemma~\ref{lem:decay} to $K=e^{y/4}r_\sigma$ with $g=h_\sigma$ and to $K=e^{y/4}q_\sigma$ with $g=\overline{h_\sigma}$. By \eqref{eq:wave}, and since $r_\sigma(y,0)=q_\sigma(y,0)=0$, (K1) holds with $c_0=\frac14$. For (K2) we use that by \eqref{eq:wave}
+\[
+|m\,\partial_k^a\partial_y^\ell K|\le C|k|^{-N}\ang k^{\ell-1}e^{-y/4}\,\ind_{\{|k|\ge1\}}\le C\ang k^{-1}e^{-y/4}\qquad(\ell\le N),
+\]
+so the integral operator is a Hilbert--Schmidt operator. Finally $\norm{e^{y/4}n^\vsg}_{H^N(0,\infty)}\le C|n|\le CT^{-\kappa}|z|_\tau$ by Lemma~\ref{lem:kernel}.
+
+(a) For $\eta^\vsg$ we apply Lemma~\ref{lem:decay} to $K=e^{-cy}p_\sigma$ with $g=h_\sigma$ and to $K=e^{-cy}q_\sigma$ with $g=\overline{h_\sigma}$. (K1) holds with $c_0=\frac c2$, because $p_\sigma(y,0)=0$ and $|\partial_k^a\partial_y^\ell\sin(ky+\delta_\sigma)|\le C\ang y^a$ for $|k|\le2$. In (K2) the contributions of $r_\sigma$ and $q_\sigma$ are Hilbert--Schmidt operators as in (b). The function $\partial_k^a\partial_y^\ell\bigl(e^{-cy}\sin(ky+\delta_\sigma(k))\bigr)$ is a finite sum of terms $e^{-cy}y^{a'}k^{\ell'}\gamma(k)\,e^{\pm iky}$ with $a'\le a$, $\ell'\le\ell\le N$ and $\gamma\in\cO_0$. Here $e^{-cy}y^{a'}$ and $m(k)k^{\ell'}\gamma(k)$ are bounded, and $g\mapsto\int e^{\pm iky}g\,dk$ is bounded in $L^2$. So (K2) holds. The term $n^\vsg$ is treated as in (b). The bound for $\zeta^\vsg=e^{i\tau}(\eta^\vsg-\xi^\vsg)$ follows from the one for $\eta^\vsg$ and from (b).
+
+(c) By Lemma~\ref{lem:FX}(a) $\norm{\cG[e^{-i\tau(1+k^2)}h]}_{H^N}\le C\norm{\ang k^Nh}_{L^2}$. By \eqref{eq:zeta} and Plancherel's theorem $\norm{\zeta^\vsg}_{H^N}\le C\norm{\ang k^NH^\vsg}_{L^2}$. Now use \eqref{eq:BX}.
+
+(d) Let $\tau\ge1$. By \eqref{eq:zeta-fact}
+\[
+\norm{\zeta^\vsg}_{L^\infty}\le C\tau^{-1/2}\bnorm{e^{-\frac i{4\tau}\partial_k^2}H^\vsg}_{L^\infty}\le C\tau^{-1/2}\norm{H^\vsg}_{H^1}\le C\,T^{-1/2}\norm h_{X_N},
+\]
+and by (b) $\norm{\xi^\vsg}_{L^\infty(0,\infty)}\le C\norm{\xi^\vsg}_{H^1(0,\infty)}\le CT^{-\kappa}|z|_\tau$. For $\tau\le1$ use Lemma~\ref{lem:X}(c), Lemma~\ref{lem:FX}(c), \eqref{eq:BX} and $X_N\subset L^\infty(\R)$.
+\end{proof}
+
+\section{Nonlinear estimates}\label{sec:nonlin}
+
+Write $F=\sum_{m=2}^5F^{(m)}$, where $F^{(m)}(\eta)=Q^{5-m}\sum_{i+j=m}\binom3i\binom2j\eta^i\,\overline\eta^{\,j}$ is the part of \eqref{eq:F} that is homogeneous of degree $m$. We use the same letter for the symmetric real-$m$-linear form with $F^{(m)}(\eta,\dots,\eta)=F^{(m)}(\eta)$. So $F^{(m)}(\eta_1,\dots,\eta_m)$ is $Q^{5-m}$ times a linear combination of products in which for each $j$ exactly one of the factors is $\eta_j$ or $\overline{\eta_j}$. In $F^{(5)}(\eta_1,\dots,\eta_5)$, the polarisation of $\eta^3\overline\eta^2$, every product has three factors without and two factors with complex conjugation. Hence for $\alpha\in\R$
+\begin{equation}\label{eq:gauge}
+F^{(5)}(e^{i\alpha}\eta_1,\dots,e^{i\alpha}\eta_5)=e^{i\alpha}F^{(5)}(\eta_1,\dots,\eta_5).
+\end{equation}
+
+\subsection{The non-sinusoidal part of the transform}\label{subsec:E}
+For a function $g$ on $(0,\infty)$ let $E_\sigma[g](k):=\int_0^\infty\bigl(g\,r_\sigma-\overline g\,q_\sigma\bigr)dy$.
+
+\begin{lemma}\label{lem:E}
+If $g=0$ on $(0,1)$ and $e^{-y/4}g\in H^N(0,\infty)$, then $E_\sigma[g]$ is odd in $k$ and $\norm{E_\sigma[g]}_{X_N(\R_k)}\le C\norm{e^{-y/4}g}_{H^N(0,\infty)}$.
+\end{lemma}
+
+\begin{proof}
+Let $\Xi_m$ be the space of all functions $g$ on $(0,\infty)$ with $g=0$ on $(0,1)$ and $\norm g_{(m)}:=\norm{e^{-y/4}g}_{H^m(0,\infty)}<\infty$. For $g,\tilde g\in\Xi_0$ we put $E[g,\tilde g](k)=\int_0^\infty(g\,r_\sigma-\tilde g\,q_\sigma)\,dy$.
+
+\emph{Derivatives in $k$.} By \eqref{eq:wave}, for $0\le b\le N$,
+\[
+|\partial_k^bE[g,\tilde g]|\le C\ang k^{-1}\int_0^\infty e^{-y/2}(|g|+|\tilde g|)\,dy\le C\ang k^{-1}\bigl(\norm g_{(0)}+\norm{\tilde g}_{(0)}\bigr).
+\]
+So $\norm{E[g,\tilde g]}_{H^N(\R_k)}\le C(\norm g_{(0)}+\norm{\tilde g}_{(0)})$.
+
+\emph{Powers of $k$.} Let $\sn=\sin(ky+\delta_\sigma)$. Then $p_\sigma=\sn+r_\sigma$ and $\sn''=-k^2\sn$ on $(0,\infty)$, and \eqref{eq:Ek} gives
+\[
+k^2r_\sigma=-r_\sigma''-9w(r_\sigma+\sn)-6wq_\sigma,\qquad k^2q_\sigma=q_\sigma''-2q_\sigma+6w(\sn+r_\sigma)+9wq_\sigma .
+\]
+Let $g,\tilde g\in\Xi_2$. We integrate by parts twice. There are no boundary terms, because $g=\tilde g=0$ near $y=0$, and at infinity $g,g',\tilde g,\tilde g'$ are $O(e^{y/4})$ and $r_\sigma,r_\sigma',q_\sigma,q_\sigma'$ are $O(e^{-y/2})$. We get
+\begin{gather*}
+k^2E[g,\tilde g]=E[g_1,\tilde g_1]-\int_0^\infty w\,(9g+6\tilde g)\,\sn\,dy,\\
+g_1=-g''-9wg-6w\tilde g,\qquad\tilde g_1=\tilde g''-2\tilde g+9w\tilde g+6wg,
+\end{gather*}
+and $\norm{g_1}_{(m-2)}+\norm{\tilde g_1}_{(m-2)}\le C(\norm g_{(m)}+\norm{\tilde g}_{(m)})$ for $m\ge2$. Let $g,\tilde g\in\Xi_N$ and $(g_0,\tilde g_0)=(g,\tilde g)$. We iterate this $\frac N2$ times and obtain
+\[
+k^NE[g,\tilde g]=E[g_{N/2},\tilde g_{N/2}]-\sum_{j=0}^{N/2-1}k^{N-2-2j}\int_0^\infty w\,(9g_j+6\tilde g_j)\,\sn\,dy .
+\]
+The norm of the first term in $L^2(\R_k)$ is at most $C(\norm g_{(N)}+\norm{\tilde g}_{(N)})$. In the $j$-th term of the sum we write $k^{N-2-2j}\sn=\pm\partial_y^{N-2-2j}\sn$, which is possible because the exponent is even, and we integrate by parts $N-2-2j$ times. Again there are no boundary terms. The function $\sn$ is a linear combination of $e^{iky}e^{i\delta_\sigma(k)}$ and $e^{-iky}e^{-i\delta_\sigma(k)}$. So by Plancherel's theorem the norm of the $j$-th term in $L^2(\R_k)$ is at most
+\[
+C\bnorm{\partial_y^{N-2-2j}\bigl(w(9g_j+6\tilde g_j)\bigr)}_{L^2(0,\infty)}\le C\bigl(\norm{g_j}_{(N-2-2j)}+\norm{\tilde g_j}_{(N-2-2j)}\bigr)\le C\bigl(\norm g_{(N)}+\norm{\tilde g}_{(N)}\bigr).
+\]
+Hence $\norm{k^NE[g,\tilde g]}_{L^2}\le C(\norm g_{(N)}+\norm{\tilde g}_{(N)})$. We take $\tilde g=\overline g$ and use Lemma~\ref{lem:X}(a). The function $E_\sigma[g]$ is odd because $r_\sigma$ and $q_\sigma$ are odd in $k$.
+\end{proof}
+
+\subsection{The main estimate}\label{subsec:main}
+
+\begin{proposition}\label{prop:main}
+Let $2\le m\le5$, $z_1,\dots,z_m\in\HH\times\cK$, $\tau\ge0$, $T=\ang\tau$ and $\eta_j=\eta_\tau[z_j]$. Then
+\begin{gather}
+\Bnorm{e^{i\tau(1+k^2)}\,\cF\bigl[iF^{(m)}(\eta_1,\dots,\eta_m)\bigr]}_{\cB_T}\le C\,T^{-3/2}\prod_{j=1}^m|z_j|_\tau,\label{eq:main1}\\
+\Bigl|P_0\bigl[iF^{(m)}(\eta_1,\dots,\eta_m)\bigr]\Bigr|\le C\,T^{-2\kappa}\prod_{j=1}^m|z_j|_\tau .\label{eq:main2}
+\end{gather}
+\end{proposition}
+
+\begin{proof}
+Write $\Pi:=\prod_j|z_j|_\tau$.
+
+\emph{The case $\tau\le1$.} By Proposition~\ref{prop:decay}(d) $\norm{\eta_j}_{X_N}\le C|z_j|_\tau$. The space $X_N$ is an algebra, so by (a) and (b) of Lemma~\ref{lem:X} the norm of $F^{(m)}(\eta_1,\dots,\eta_m)$ in $X_N$ is at most $C\Pi$. Both estimates follow from Lemma~\ref{lem:FX}(c), Lemma~\ref{lem:X}(c) and \eqref{eq:BX}, since $T\le\sqrt2$.
+
+Let $\tau\ge1$ from now on.
+
+\emph{Proof of \eqref{eq:main2}.} By \eqref{eq:P0} and Lemma~\ref{lem:kernel} the left-hand side is at most
+\[
+C\int_\R e^{-3|y|/4}\,|F^{(m)}(\eta_1,\dots,\eta_m)|\,dy\le C\bnorm{e^{-3|y|/8}\eta_1}_{L^2}\bnorm{e^{-3|y|/8}\eta_2}_{L^2}\prod_{j\ge3}\norm{\eta_j}_{L^\infty}\le C\,T^{-2\kappa}\,\Pi,
+\]
+by (a) and (d) of Proposition~\ref{prop:decay}.
+
+\emph{Decomposition for \eqref{eq:main1}.} Let $a$ be the function of (B6). We put $F_{\mathrm{main}}:=0$ if $m\le4$. If $m=5$, let
+\[
+F_{\mathrm{main}}(\vsg y):=ie^{-i\tau}G^\vsg(y),\qquad G^\vsg(y):=a(y)\,F^{(5)}(\zeta_1^\vsg,\dots,\zeta_5^\vsg)(y),\qquad y>0,\ \vsg=\pm,
+\]
+where $\zeta_j^\vsg$ and $\xi_j^\vsg$ belong to $z_j$ by Lemma~\ref{lem:profile}. Let
+\[
+F_{\mathrm{loc}}:=iF^{(m)}(\eta_1,\dots,\eta_m)-F_{\mathrm{main}} .
+\]
+Since $F_{\mathrm{main}}=0$ for $|y|\le1$, both functions are in $H^N(\R)$, and we can compute their norms on the two half-lines.
+
+\emph{Step 1: $\norm{F_{\mathrm{loc}}}_{X_N}\le C\,T^{-2\kappa}\,\Pi$.} By Lemma~\ref{lem:X}(a) it is enough to estimate $\ang y^NF_{\mathrm{loc}}^\vsg$ in $H^N(0,\infty)$, which is an algebra. Let $m\le4$. Then $\ang y^NF_{\mathrm{loc}}^\vsg$ is a linear combination of products
+\[
+\bigl[\ang y^Ne^{y/2}Q^{5-m}\bigr]\cdot\bigl[e^{-y/4}\eta_1^\vsg\bigr]\cdot\bigl[e^{-y/4}\eta_2^\vsg\bigr]\cdot\eta_3^\vsg\cdots\eta_m^\vsg ,
+\]
+where some factors may be conjugated. The first factor is bounded with all its derivatives on $[0,\infty)$, since $Q^{5-m}=O(e^{-y})$ with all derivatives. The claim follows from (a) and (c) of Proposition~\ref{prop:decay}. Let $m=5$. By \eqref{eq:gauge}
+\[
+F_{\mathrm{loc}}^\vsg=i(1-a)\,F^{(5)}(\eta_1^\vsg,\dots,\eta_5^\vsg)+ia\Bigl[F^{(5)}(\eta_1^\vsg,\dots,\eta_5^\vsg)-F^{(5)}(e^{-i\tau}\zeta_1^\vsg,\dots,e^{-i\tau}\zeta_5^\vsg)\Bigr].
+\]
+The first term is supported in $y\le2$. We write it as $i(1-a)e^{5y}F^{(5)}(e^{-y}\eta_1^\vsg,\dots,e^{-y}\eta_5^\vsg)$ and obtain the bound $CT^{-5\kappa}\Pi$. Since $\eta_j^\vsg=e^{-i\tau}\zeta_j^\vsg+\xi_j^\vsg$, the bracket is a linear combination of products of five factors, up to conjugation each of the form $e^{-i\tau}\zeta_j^\vsg$ or $\xi_j^\vsg$, and at least one of them is some $\xi_{j_0}^\vsg$. We write $\ang y^N$ times such a product as
+\[
+\bigl[\ang y^Ne^{-y/8}\bigr]\cdot\bigl[e^{y/4}\xi_{j_0}^\vsg\bigr]\cdot\prod_{j\ne j_0}\bigl[e^{-y/32}e^{-i\tau}\zeta_j^\vsg\ \text{ or }\ e^{-y/32}\xi_j^\vsg\bigr].
+\]
+By (a) and (b) of Proposition~\ref{prop:decay} its norm is at most $CT^{-5\kappa}\Pi\le CT^{-2\kappa}\Pi$.
+
+\emph{Step 2: the contribution of $F_{\mathrm{loc}}$.} By (B7), Lemma~\ref{lem:FX}(c), Step~1 and $2\kappa=N+\frac32$
+\[
+\bnorm{e^{i\tau(1+k^2)}\cF[F_{\mathrm{loc}}]}_{\cB_T}\le C\,T^N\norm{\cF[F_{\mathrm{loc}}]}_{X_N}\le C\,T^N\norm{F_{\mathrm{loc}}}_{X_N}\le C\,T^{N-2\kappa}\,\Pi=C\,T^{-3/2}\,\Pi .
+\]
+This finishes the proof for $m\le4$.
+
+\emph{Step 3: the contribution of $F_{\mathrm{main}}$ for $m=5$.} By \eqref{eq:F-def}, by the parity of $p_\sigma$ and $q_\sigma$, and by \eqref{eq:wave}
+\begin{equation}\label{eq:Fmain}
+\cF_\sigma[F_{\mathrm{main}}](k)=\sum_{\vsg=\pm}\varepsilon_{\sigma\vsg}\Bigl\{\int_0^\infty ie^{-i\tau}G^\vsg\sin(ky+\delta_\sigma)\,dy+E_\sigma\bigl[ie^{-i\tau}G^\vsg\bigr](k)\Bigr\}.
+\end{equation}
+
+\emph{The sine part.} We extend $G^\vsg$ by $0$ to $y\le0$ and put $g^\vsg(k):=e^{i\tau k^2}\,\widehat{G^\vsg}(k)$. Then
+\begin{equation}\label{eq:sine}
+e^{i\tau(1+k^2)}\int_0^\infty ie^{-i\tau}G^\vsg\sin(ky+\delta_\sigma)\,dy=\tfrac12\Bigl(e^{i\delta_\sigma(k)}\,g^\vsg(-k)-e^{-i\delta_\sigma(k)}\,g^\vsg(k)\Bigr).
+\end{equation}
+Let $H_j^\vsg$ belong to $z_j$ by \eqref{eq:zeta}, and put $u_j:=e^{-\frac i{4\tau}\partial_k^2}H_j^\vsg$, where $\vsg$ is fixed. By \eqref{eq:zeta-fact} and \eqref{eq:gauge}
+\[
+G^\vsg(y)=e^{iy^2/(4\tau)}\,b\Bigl(\frac y{2\tau}\Bigr),\qquad b=(4\pi\tau)^{-5/2}\,e^{-3\pi i/4}\,\tilde a\,F^{(5)}(u_1,\dots,u_5),\qquad\tilde a(k)=a(2\tau k).
+\]
+Here $b\in X_N$. So by \eqref{eq:Ghat} $g^\vsg=c\,\tau^{-2}\,e^{\frac i{4\tau}\partial_k^2}\bigl[\tilde a\,F^{(5)}(u_1,\dots,u_5)\bigr]$ with an absolute constant $c$. Because $\frac1{4\tau}\le\frac1T$, we can use (B5), then (B6) and (B4), then (B5) again, and finally (B4):
+\begin{equation}\label{eq:sinebound}
+\norm{g^\vsg}_{\cB_T}\le C\tau^{-2}\bnorm{\tilde a\,F^{(5)}(u_1,\dots,u_5)}_{\cB_T}\le C\,T^{-2}\prod_j\norm{u_j}_{\cB_T}\le C\,T^{-2}\prod_j\norm{H_j^\vsg}_{\cB_T}\le C\,T^{-2}\,\Pi .
+\end{equation}
+By (B4) the norm of \eqref{eq:sine} in $\cB_T$ is at most $CT^{-2}\Pi$.
+
+\emph{The part with $E_\sigma$.} We have $G^\vsg=0$ on $(0,1)$. By (B7), Lemma~\ref{lem:E} and Proposition~\ref{prop:decay}(a)
+\begin{align*}
+\bnorm{e^{i\tau(1+k^2)}E_\sigma[ie^{-i\tau}G^\vsg]}_{\cB_T}&\le C\,T^N\bnorm{e^{-y/4}G^\vsg}_{H^N(0,\infty)}\\
+&\le C\,T^N\prod_{j=1}^5\bnorm{e^{-y/20}\zeta_j^\vsg}_{H^N(0,\infty)}\le C\,T^{N-5\kappa}\,\Pi,
+\end{align*}
+and $N-5\kappa\le N-2\kappa=-\frac32$. This proves \eqref{eq:main1}.
+\end{proof}
+
+The proof shows where the powers of $T$ come from. The terms of degree $m\le4$ contain a factor $Q^{5-m}$ and are localised near $y=0$, where the profiles are of size $T^{-\kappa}$. The norm $\cB_T$ of their transform costs a factor $T^N$, and $\kappa$ is large enough to pay for it. The term of degree $5$ is not localised. Its main part behaves as for the equation without a soliton, and the factor $\tau^{-2}$ is the usual decay of $|u|^4$ in dimension one.
+
+\section{The manifold: proof of Theorem~\ref{thm:sol}}\label{sec:mfd}
+
+\subsection{The integral equation}\label{subsec:inteq}
+Let $\cZ$ be the space of all continuous functions $z=(h,n):[0,\infty)\to\HH\times\cK$ with
+\[
+\norm z_{\cZ}:=\sup_{\tau\ge0}|z(\tau)|_\tau<\infty .
+\]
+By \eqref{eq:BX} the norm $|\cdot|_\tau$ is equivalent to the norm of $\HH\times\cK$ for each $\tau$, and it dominates this norm uniformly in $\tau$. So Cauchy sequences in $\cZ$ converge uniformly, and $\cZ$ is a real Banach space. For $2\le m\le5$ and $z_1,\dots,z_m\in\cZ$ let $\eta_j(\tau):=\eta_\tau[z_j(\tau)]$, and define $\cN_m(z_1,\dots,z_m)=(h,n)$ by
+\begin{equation}\label{eq:Nm}
+\begin{aligned}
+h(\tau)&=-\int_\tau^\infty e^{i\tau'(1+k^2)}\,\cF\bigl[iF^{(m)}(\eta_1,\dots,\eta_m)(\tau')\bigr]\,d\tau',\\
+n(\tau)&=-\int_\tau^\infty e^{(\tau-\tau')A}\,P_0\bigl[iF^{(m)}(\eta_1,\dots,\eta_m)(\tau')\bigr]\,d\tau' .
+\end{aligned}
+\end{equation}
+
+\begin{lemma}\label{lem:Nm}
+$\cN_m:\cZ^m\to\cZ$ is a bounded symmetric real-$m$-linear map. More precisely,
+\[
+|\cN_m(z_1,\dots,z_m)(\tau)|_\tau\le C\ang\tau^{-1/2}\prod_{j=1}^m\norm{z_j}_{\cZ}\qquad(\tau\ge0).
+\]
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:X}(c) the operators $e^{\pm i\tau(1+k^2)}$ are strongly continuous in $\tau$ and locally bounded on $X_N(\R_k)$. By Lemma~\ref{lem:FX}(c) and Lemma~\ref{lem:X}(b) the functions $\eta_j:[0,\infty)\to X_N$ and the integrands in \eqref{eq:Nm} are continuous with values in $X_N$, $\HH$ and $\cK$, respectively. Let $T=\ang\tau$ and $\Pi=\prod_j\norm{z_j}_{\cZ}$. By (B1) and \eqref{eq:main1}
+\[
+\norm{h(\tau)}_{\cB_T}\le\int_\tau^\infty\bnorm{e^{i\tau'(1+k^2)}\cF[iF^{(m)}(\eta_1,\dots,\eta_m)(\tau')]}_{\cB_{\ang{\tau'}}}d\tau'\le C\,\Pi\int_\tau^\infty\ang{\tau'}^{-3/2}\,d\tau'\le C\ang\tau^{-1/2}\,\Pi .
+\]
+In particular the integral converges in $\HH$ by \eqref{eq:BX}. By \eqref{eq:main2} and Lemma~\ref{lem:kernel}, and since $\ang{\tau'-\tau}\le\ang{\tau'}$ for $0\le\tau\le\tau'$,
+\[
+|n(\tau)|\le C\,\Pi\int_\tau^\infty\ang{\tau'-\tau}^3\,\ang{\tau'}^{-2\kappa}\,d\tau'\le C\ang\tau^{4-2\kappa}\,\Pi .
+\]
+We have $\ang\tau^\kappa\ang\tau^{4-2\kappa}=\ang\tau^{4-\kappa}\le\ang\tau^{-1/2}$, because $\kappa=\frac N2+\frac34\ge\frac{19}4$. This is the place where we use $N\ge8$. Both $h$ and $n(\tau)=-e^{\tau A}\int_\tau^\infty e^{-\tau'A}P_0[\dots]\,d\tau'$ are continuous in $\tau$.
+\end{proof}
+
+Let
+\begin{equation}\label{eq:H0}
+\HH_0:=\bigl\{h\in\HH:\ \partial_k^jh_\pm(0)=0,\ 0\le j\le N-1\bigr\}.
+\end{equation}
+This is a closed subspace of $\HH$. For $h_\infty\in\HH_0$ let $\iota(h_\infty)\in\cZ$ be the constant function $\tau\mapsto(h_\infty,0)$. By (B2) $\iota:\HH_0\to\cZ$ is a bounded linear map. We consider the equation
+\begin{equation}\label{eq:fix}
+z=\iota(h_\infty)+\cN(z),\qquad\cN(z):=\sum_{m=2}^5\cN_m(z,\dots,z).
+\end{equation}
+
+\begin{lemma}\label{lem:fix}
+There are $\varepsilon_0\in(0,1]$, $r_0>0$ and $C$ such that for $h_\infty\in\HH_0$ with $\norm{h_\infty}_{X_N}<r_0$ equation \eqref{eq:fix} has exactly one solution $z=\fz(h_\infty)\in\cZ$ with $\norm z_{\cZ}<\varepsilon_0$. The map $\fz$ is real-analytic, and
+\begin{equation}\label{eq:quad}
+\norm{\fz(h_\infty)}_{\cZ}\le C\norm{h_\infty}_{X_N},\qquad\norm{\fz(h_\infty)-\iota(h_\infty)}_{\cZ}\le C\norm{h_\infty}_{X_N}^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:Nm} $\Phi(z):=z-\cN(z)$ is a continuous polynomial on $\cZ$ with $\Phi(0)=0$ and $D\Phi(0)=I$. By Lemma~\ref{lem:analytic}(c) there is $\varepsilon_0\in(0,1]$ such that $\Phi$ is a bijection of the ball $\{\norm z_{\cZ}<\varepsilon_0\}$ onto an open neighbourhood of $0$ with a real-analytic inverse, and $\norm{\Phi(z)}_{\cZ}\ge\frac12\norm z_{\cZ}$ in this ball. Since $\iota$ is bounded, we can put $\fz=\Phi^{-1}\circ\iota$ on a small ball in $\HH_0$. The first estimate in \eqref{eq:quad} is $\frac12\norm{\fz(h_\infty)}_{\cZ}\le\norm{\iota(h_\infty)}_{\cZ}$, and the second one follows from $\fz(h_\infty)-\iota(h_\infty)=\cN(\fz(h_\infty))$.
+\end{proof}
+
+\begin{lemma}\label{lem:equiv}
+\begin{enumerate}
+\item[(a)] Let $z\in\cZ$ solve \eqref{eq:fix} for some $h_\infty\in\HH_0$. Then $\eta(\tau):=\eta_\tau[z(\tau)]$ belongs to $C([0,\infty);X_N)\cap C^1([0,\infty);H^{N-2}(\R))$ and satisfies $\partial_\tau\eta=A\eta+iF(\eta)$.
+\item[(b)] Conversely, let $\eta\in C([0,\infty);X_N)$ solve $\partial_\tau\eta=A\eta+iF(\eta)$ in the sense of distributions, and put
+\begin{equation}\label{eq:zdef}
+h(\tau):=e^{i\tau(1+k^2)}\,\cF[\eta(\tau)],\qquad n(\tau):=P_0\,\eta(\tau),\qquad z(\tau):=(h(\tau),n(\tau)).
+\end{equation}
+Then $\eta(\tau)=\eta_\tau[z(\tau)]$. If $\sup_\tau|z(\tau)|_\tau<\infty$, then $z\in\cZ$, there is $h_\infty\in\HH_0$ with $h(\tau)\to h_\infty$ in $X_N$ as $\tau\to\infty$, and $z$ solves \eqref{eq:fix}. Moreover $\norm{h_\infty}_{X_N}\le C\norm z_{\cZ}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As in the proof of Lemma~\ref{lem:Nm} $\eta\in C([0,\infty);X_N)$. By \eqref{eq:Nm} and \eqref{eq:fix} $h\in C^1([0,\infty);\HH)$, $n\in C^1([0,\infty);\cK)$ and
+\begin{equation}\label{eq:hn}
+h'(\tau)=e^{i\tau(1+k^2)}\,\cF[iF(\eta(\tau))],\qquad n'(\tau)=An(\tau)+P_0[iF(\eta(\tau))].
+\end{equation}
+The function $\tau\mapsto e^{-i\tau(1+k^2)}h(\tau)$ is of class $C^1$ in the space of all pairs $g$ with $\ang k^{N-2}g\in L^2$. So by Lemma~\ref{lem:FX}(a) and Proposition~\ref{prop:FG}(b) $\cG[e^{-i\tau(1+k^2)}h(\tau)]$ is of class $C^1$ in $H^{N-2}(\R)$ with derivative $A\,\cG[e^{-i\tau(1+k^2)}h]+\cG\cF[iF(\eta)]$. We add $n'$ and use $\cG\cF+P_0=I$.
+
+(b) We have $\eta_\tau[z(\tau)]=\cG\cF[\eta]+P_0\eta=\eta$. By the equation $\eta\in C^1([0,\infty);H^{N-2}(\R))$, and Proposition~\ref{prop:FG}(b) and Lemma~\ref{lem:FX}(a) show that $h$ is of class $C^1$ in $L^2$ and satisfies the first equation in \eqref{eq:hn}. Since $P_0$ commutes with $A$ on $H^2(\R)$ (see Step~2 in the proof of Proposition~\ref{prop:FG}(d)), $n$ satisfies the second one. As $h$ and the right-hand side of its equation are continuous with values in $\HH$, the integrated form of the equation holds in $\HH$. So $z$ is continuous, and $z\in\cZ$. By \eqref{eq:main1}, summed over $m$, and \eqref{eq:BX} $\int_0^\infty\norm{h'(\tau)}_{X_N}d\tau<\infty$. Hence $h(\tau)$ converges in $\HH$ to some $h_\infty$, and
+\[
+h(\tau)=h_\infty-\int_\tau^\infty e^{i\tau'(1+k^2)}\,\cF[iF(\eta(\tau'))]\,d\tau' .
+\]
+For each fixed $T_0\ge1$ we get from \eqref{eq:BX} and (B1)
+\[
+\norm{h_\infty}_{\cB_{T_0}}=\lim_{\tau\to\infty}\norm{h(\tau)}_{\cB_{T_0}}\le\limsup_{\tau\to\infty}\norm{h(\tau)}_{\cB_{\ang\tau}}\le\norm z_{\cZ}.
+\]
+So $h_\infty\in\HH_0$ by (B2), and with $T_0=1$ we get $\norm{h_\infty}_{X_N}\le C\norm z_{\cZ}$. Finally, for $\tau<\tau_1$
+\[
+n(\tau)=e^{(\tau-\tau_1)A}n(\tau_1)-\int_\tau^{\tau_1}e^{(\tau-\tau')A}P_0[iF(\eta(\tau'))]\,d\tau',\qquad|e^{(\tau-\tau_1)A}n(\tau_1)|\le C\ang{\tau_1-\tau}^3\ang{\tau_1}^{-\kappa}\norm z_{\cZ}.
+\]
+As $\kappa>3$, the first term tends to $0$ for $\tau_1\to\infty$, and the integral converges by the proof of Lemma~\ref{lem:Nm}. So $z$ solves \eqref{eq:fix}.
+\end{proof}
+
+\subsection{The space \texorpdfstring{$Y_0$}{Y0} and the map \texorpdfstring{$\Psi$}{Psi}}\label{subsec:Y0}
+By Lemma~\ref{lem:FX}(c) the map
+\begin{equation}\label{eq:iso}
+X_N\to\cK\times\HH,\qquad f\mapsto(P_0f,\cF[f])
+\end{equation}
+is an isomorphism with inverse $(n,h)\mapsto n+\cG[h]$; note that $P_0\cG=\cG-\cG\cF\cG=0$ and that $\cF[n]=0$ for $n\in\cK$. We define
+\begin{equation}\label{eq:Y0}
+Y_0:=\cG(\HH_0)=\bigl\{f\in X_N:\ P_0f=0,\ \partial_k^j\cF_\pm[f](0)=0,\ 0\le j\le N-1\bigr\}.
+\end{equation}
+This is a closed subspace of $X_N$, and $\cF:Y_0\to\HH_0$ is an isomorphism with inverse $\cG$.
+
+\begin{lemma}\label{lem:codim}
+The space $Y_0$ has real codimension $2N+6$ in $X_N$. It is the set of all $f\in X_N$ that satisfy the $6$ real conditions $\im\int f\,\overline{n_j}\,dy=0$, $j=1,\dots,6$, where $(n_j)$ is a basis of $\cK$, and the $2N$ real conditions $\partial_k^j\cF_\pm[f](0)=0$, $j=1,3,\dots,N-1$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:P0} $P_0f=0$ is equivalent to $\Omega(f,n)=0$ for all $n\in\cK$. Since $\cF_\pm[f]$ is odd, the conditions $\partial_k^j\cF_\pm[f](0)=0$ with even $j$ hold for all $f$. For $j\in\{1,3,\dots,N-1\}$ the functionals $h\mapsto\re\partial_k^jh_\pm(0)$ and $h\mapsto\im\partial_k^jh_\pm(0)$ on $\HH$ are continuous. There are $4\cdot\frac N2=2N$ of them, and they are linearly independent over $\R$, as one sees with the functions $k^j\chi_1(k)$ and $ik^j\chi_1(k)$. So $\HH_0$ has codimension $2N$ in $\HH$. By \eqref{eq:iso} and $\dim_{\R}\cK=6$ the codimension of $Y_0$ is $2N+6$.
+\end{proof}
+
+For $f\in Y_0$ with $\norm f_{X_N}<r$ and small $r$ let $h_\infty:=\cF[f]$, $z:=\fz(h_\infty)=(h,n)$ and
+\begin{equation}\label{eq:Psi}
+\Psi(f):=\eta_0[z(0)]-f=\cG[h(0)]+n(0)-f=\cG[h(0)-h_\infty]+n(0).
+\end{equation}
+The evaluation $z\mapsto z(0)$ is a bounded linear map from $\cZ$ to $\HH\times\cK$. So $\Psi:B_r\to X_N$ is real-analytic by Lemma~\ref{lem:analytic}, and $\norm{\Psi(f)}_{X_N}\le C\norm f_{X_N}^2$ by \eqref{eq:quad}.
+
+\subsection{Proof of Theorem~\ref{thm:sol}}\label{subsec:proof2}
+
+\emph{Part \textup{(a)}: solutions.} Let $f\in B_r$, $z=\fz(\cF[f])$ and $\eta(\tau)=\eta_\tau[z(\tau)]$. By Lemma~\ref{lem:equiv}(a) and \eqref{eq:eta} the function $v:=e^{i\tau}(Q+\eta)\in C([0,\infty);X_N)$ solves \eqref{eq:nls}, and $v(0)=Q+f+\Psi(f)$. By Section~\ref{subsec:sol} it is the only solution with these data. We have $\norm z_{\cZ}\le C\norm f_{X_N}$ by \eqref{eq:quad}. The first two estimates in \eqref{eq:thm-est} are (c) and (d) of Proposition~\ref{prop:decay}. For $\tau\ge1$ the third one is (a) of the same proposition, applied on both half-lines; the function $e^{c(y-\ang y)}$ is bounded with all its derivatives on $[0,\infty)$. For $\tau\le1$ it follows from (c).
+
+\emph{Part \textup{(b)}: scattering.} Let $h_\infty=\cF[f]\in\HH_0$ and $H_\infty^\pm:=e^{i\delta_+}h_{\infty,+}\pm e^{i\delta_-}h_{\infty,-}$. We define $v_+$ by
+\begin{equation}\label{eq:vplus}
+\widehat{v_+}(k):=-iH_\infty^+(k)\quad(k>0),\qquad\widehat{v_+}(k):=-iH_\infty^-(-k)\quad(k<0).
+\end{equation}
+Since $\partial_k^jH_\infty^\pm(0)=0$ for $j\le N-1$, the two pieces fit together to a function $\widehat{v_+}\in X_N$ with $\partial_k^j\widehat{v_+}(0)=0$ for $j\le N-1$. So $v_+\in X_N$, and $\int y^jv_+\,dy=i^j\,\partial_k^j\widehat{v_+}(0)=0$ for $j\le N-1$, that is, $v_+\in X_N^\flat$.
+
+To prove \eqref{eq:thm-scat} we have to show that $e^{i\tau}\eta-e^{i\tau\partial_y^2}v_+\to0$ in $H^N(\R)$, and we can do this on the two half-lines $\vsg y>0$. By Lemma~\ref{lem:profile} $e^{i\tau}\eta^\vsg=\zeta^\vsg+e^{i\tau}\xi^\vsg$, and $\norm{\xi^\vsg}_{H^N(0,\infty)}\to0$ by Proposition~\ref{prop:decay}(b). By \eqref{eq:zeta} $\zeta^\vsg=e^{i\tau\partial_y^2}g_\tau^\vsg$ with $\widehat{g_\tau^\vsg}=-i\bigl(e^{i\delta_+}h_+(\tau)+\vsg e^{i\delta_-}h_-(\tau)\bigr)$. Let $\widehat{g_\infty^\vsg}:=-iH_\infty^\vsg$. By \eqref{eq:Nm} and \eqref{eq:fix} $h(\tau)\to h_\infty$ in $X_N$, so $\norm{e^{i\tau\partial_y^2}(g_\tau^\vsg-g_\infty^\vsg)}_{H^N(\R)}\le C\norm{\ang k^N(h(\tau)-h_\infty)}_{L^2}\to0$. Finally,
+\[
+\bigl(e^{i\tau\partial_y^2}v_+\bigr)^\vsg-e^{i\tau\partial_y^2}g_\infty^\vsg=e^{i\tau\partial_y^2}g^\vsg\ \text{ on }(0,\infty),\qquad\widehat{g^\vsg}(k)=\widehat{v_+}(\vsg k)+iH_\infty^\vsg(k),
+\]
+and $\widehat{g^\vsg}(k)=0$ for $k>0$ by \eqref{eq:vplus}. We apply \eqref{eq:halfline} to $\partial_y^\ell g^\vsg$, $\ell\le N$, and get $\norm{e^{i\tau\partial_y^2}g^\vsg}_{H^N(0,\infty)}\to0$. This proves \eqref{eq:thm-scat}.
+
+The map $f\mapsto h_\infty=\cF[f]$ is an isomorphism from $Y_0$ onto $\HH_0$. The map $h_\infty\mapsto\widehat{v_+}$ given by \eqref{eq:vplus} is an isomorphism from $\HH_0$ onto $\{g\in X_N(\R_k):\partial_k^jg(0)=0,\ 0\le j\le N-1\}$. Its inverse is
+\[
+h_{\infty,\pm}(k)=\tfrac i2\,e^{-i\delta_\pm(k)}\bigl(\widehat{v_+}(k)\pm\widehat{v_+}(-k)\bigr)\qquad(k>0),
+\]
+extended to odd functions; these are in $X_N$ because $\widehat{v_+}$ vanishes at $0$ to order $N$. Hence $f\mapsto v_+$ is the restriction to $B_r$ of a real-linear isomorphism from $Y_0$ onto $X_N^\flat$.
+
+\emph{Part \textup{(c)}: manifold.} We fix a decomposition $X_N=Y_0\oplus Z_0$ and choose $r$ so small that the following holds. (For another complement one may have to decrease $r$ again.) Let $\sP$ be the projection onto $Y_0$ along $Z_0$. It is bounded because $Y_0$ is closed and $\dim Z_0<\infty$. The map $\beta(f):=f+\sP\Psi(f)$ from $B_r$ to $Y_0$ is real-analytic with $\beta(0)=0$ and $D\beta(0)=I$. By Lemma~\ref{lem:analytic}(c), if $r$ is small, $\beta$ is a bijection of $B_r$ onto an open neighbourhood $U$ of $0$ in $Y_0$ with a real-analytic inverse. Let $G:=(I-\sP)\Psi\circ\beta^{-1}:U\to Z_0$. Then
+\[
+\cM_0=\{Q+f+\Psi(f):f\in B_r\}=\{Q+\beta(f)+(I-\sP)\Psi(f):f\in B_r\}=\{Q+f'+G(f'):f'\in U\},
+\]
+and $G(0)=0$, $DG(0)=0$. The set $V=\{Q+f'+g:f'\in U,\ g\in Z_0\}$ is open in $X_N$, it contains $\cM_0$, and in $V$ the set $\cM_0$ is the graph of $G$. So the condition in the definition of a submanifold is satisfied at the point $Q$ with this set $V$. At another point $p=Q+f_0+G(f_0)$ of $\cM_0$ it is satisfied with the same $V$ and with the map $f'\mapsto G(f_0+f')-G(f_0)$. The tangent space at $Q$ is $Y_0$, and the codimension is $\dim Z_0=2N+6$ by Lemma~\ref{lem:codim}.
+
+\emph{Part \textup{(d)}: uniqueness.} Let $v\in C([0,\infty);X_N)$ solve \eqref{eq:nls}, let $\eta=e^{-i\tau}v-Q$, let $z(\tau)$ be its profile \eqref{eq:zdef}, and suppose that $\sup_\tau|z(\tau)|_\tau<\varepsilon_1$. By Lemma~\ref{lem:equiv}(b) $z\in\cZ$ solves \eqref{eq:fix} for some $h_\infty\in\HH_0$ with $\norm{h_\infty}_{X_N}\le C\varepsilon_1$. If $\varepsilon_1$ is small, then $\varepsilon_1\le\varepsilon_0$, $\norm{h_\infty}_{X_N}<r_0$, and $f:=\cG[h_\infty]\in B_r$. By the uniqueness in Lemma~\ref{lem:fix} $z=\fz(h_\infty)$. So $v(0)=Q+\eta_0[z(0)]=Q+f+\Psi(f)\in\cM_0$. Conversely, for the solutions of part (a) the function $z=\fz(\cF[f])$ is the profile \eqref{eq:zdef} of $\eta$, because $\cF\cG=I$, $P_0\cG=0$ and $\cF[n]=0$ for $n\in\cK$; and $\norm z_{\cZ}\le C\norm f_{X_N}$. \qed
+
+\section{The blow-up solutions: proof of Theorem~\ref{thm:main}}\label{sec:blowup}
+
+\emph{The manifold.} By Lemma~\ref{lem:pc} $\cC$ is an isomorphism of the real Banach space $X_N$ and $\cC Q=S(-1)$. So by Theorem~\ref{thm:sol}(c) $\cM=\cC\cM_0$ is a real-analytic submanifold of codimension $2N+6$, it contains $S(-1)$, and its tangent space at this point is $\cC Y_0$.
+
+\emph{The solution.} Let $u_0=\cC(Q+f+\Psi(f))$ with $f\in B_r$, let $v=e^{i\tau}(Q+\eta)$ be the solution of Theorem~\ref{thm:sol}(a), and let $u$ be given by \eqref{eq:pc}. By Lemma~\ref{lem:pc} $u\in C([-1,0);X_N)$ is a solution and $u(-1)=u_0$. By Section~\ref{subsec:sol} it is the only solution on $[-1,0)$ with these data.
+
+In the following $\lambda=|t|$, $\tau=\lambda^{-1}-1$ and $T=\ang\tau$ as in \eqref{eq:tau}. So $\lambda\tau=1-\lambda$, and $T^{-1}\le2\lambda$, because $1+\tau\le\sqrt2\,\ang\tau$. Let $z(\tau)=(h(\tau),n(\tau))$ be the profile of $\eta(\tau)$ and $h_\infty=\cF[f]$, as in Section~\ref{subsec:proof2}. We have $|z(\tau)|_\tau\le C\norm f_{X_N}$. We may assume that $r\le1$. By \eqref{eq:pc}, and since $S$ corresponds to $e^{i\tau}Q$,
+\begin{equation}\label{eq:uS}
+u(t,x)-S(t,x)=e^i\,\lambda^{-1/2}\,e^{-ix^2/(4\lambda)}\,e^{i\tau}\,\eta\Bigl(\tau,\frac x\lambda\Bigr).
+\end{equation}
+
+\subsection{The two parts of \texorpdfstring{$u-S$}{u-S}}\label{subsec:parts}
+Let $0<\lambda\le\frac12$, so that $\tau\ge1$. By \eqref{eq:uS} and Lemma~\ref{lem:profile} we have for $\vsg x>0$, $\vsg=\pm$,
+\[
+u(t,x)-S(t,x)=W_\lambda^\vsg(|x|)+R_\lambda^\vsg(|x|)
+\]
+with
+\begin{align*}
+W_\lambda^\vsg(x)&:=e^i\,\lambda^{-1/2}\,e^{-ix^2/(4\lambda)}\,\zeta^\vsg\Bigl(\frac x\lambda\Bigr)&&(x\in\R),\\
+R_\lambda^\vsg(x)&:=e^i\,\lambda^{-1/2}\,e^{-ix^2/(4\lambda)}\,e^{i\tau}\,\xi^\vsg\Bigl(\frac x\lambda\Bigr)&&(x>0).
+\end{align*}
+
+\emph{The part $W$.} Let $H_\tau^\vsg:=e^{i\delta_+}h_+(\tau)+\vsg e^{i\delta_-}h_-(\tau)$ and $U_\lambda^\vsg:=e^{-\frac i{4\tau}\partial_k^2}H_\tau^\vsg$. By \eqref{eq:zeta-fact}
+\[
+W_\lambda^\vsg(x)=\frac{e^{i-3\pi i/4}}{(4\pi\lambda\tau)^{1/2}}\exp\Bigl(-\frac{ix^2}{4\lambda}+\frac{ix^2}{4\lambda^2\tau}\Bigr)\,U_\lambda^\vsg\Bigl(\frac x{2\lambda\tau}\Bigr).
+\]
+Because $\lambda\tau=1-\lambda$, the exponent is $\frac{ix^2}{4\lambda}\bigl(\frac1{1-\lambda}-1\bigr)=\frac{ix^2}{4(1-\lambda)}$. So the singular factors cancel, and
+\begin{equation}\label{eq:W}
+W_\lambda^\vsg(x)=\frac{e^{i-3\pi i/4}}{(4\pi(1-\lambda))^{1/2}}\,e^{ix^2/(4(1-\lambda))}\,U_\lambda^\vsg\Bigl(\frac x{2(1-\lambda)}\Bigr),\qquad x\in\R .
+\end{equation}
+Here $\frac1{4\tau}\le1$, $\frac1{4(1-\lambda)}\le1$ and $\frac12\le\frac1{2(1-\lambda)}\le1$. By (a) and (c) of Lemma~\ref{lem:X} and by \eqref{eq:BX}
+\begin{equation}\label{eq:Wbound}
+\norm{W_\lambda^\vsg}_{X_N}\le C\norm{H_\tau^\vsg}_{X_N}\le C\norm{h(\tau)}_{X_N}\le C|z(\tau)|_\tau\le C\norm f_{X_N}.
+\end{equation}
+Let $t\to0^-$. Then $\tau\to\infty$ and $h(\tau)\to h_\infty$ in $X_N$, so $H_\tau^\vsg\to H_\infty^\vsg$ in $X_N$, where $H_\infty^\vsg$ is defined before \eqref{eq:vplus}. By the uniform boundedness and the strong continuity in Lemma~\ref{lem:X}(c) $U_\lambda^\vsg\to H_\infty^\vsg$ and
+\begin{equation}\label{eq:W0}
+W_\lambda^\vsg\to W_0^\vsg\ \text{ in }X_N,\qquad W_0^\vsg(x):=(4\pi)^{-1/2}\,e^{i-3\pi i/4}\,e^{ix^2/4}\,H_\infty^\vsg(x/2).
+\end{equation}
+
+\emph{The part $R$.} Let $a+b\le N$ and $y=x/\lambda$. By Proposition~\ref{prop:decay}(b) and $T^{-1}\le2\lambda$
+\begin{equation}\label{eq:R}
+\begin{aligned}
+\norm{x^a\partial_x^bR_\lambda^\vsg}_{L^2(0,\infty)}&=\lambda^{a-b}\bnorm{y^a\partial_y^b\bigl(e^{-i\lambda y^2/4}\xi^\vsg\bigr)}_{L^2(0,\infty)}\\
+&\le C\lambda^{a-b}\norm{e^{y/4}\xi^\vsg}_{H^N(0,\infty)}\le C\lambda^{a-b+\kappa}\norm f_{X_N}.
+\end{aligned}
+\end{equation}
+If $a+b\le\frac N2$, then $a-b+\kappa\ge\kappa-\frac N2=\frac34$.
+
+\subsection{Proof of Theorem~\ref{thm:main}}\label{subsec:proof1}
+
+\emph{Part \textup{(a)}: stability up to the blow-up time.} For $t<0$ the function $u(t)-S(t)$ is in $X_N$. So for $a+b\le\frac N2$ we can compute the $L^2$ norm of $x^a\partial_x^b(u(t)-S(t))$ on the two half-lines. For $0<\lambda\le\frac12$ \eqref{eq:Wbound} and \eqref{eq:R} give $\norm{u(t)-S(t)}_{X_{N/2}}\le C\norm f_{X_N}$. For $\frac12\le\lambda\le1$ we have $\tau\le1$, and the same bound follows from \eqref{eq:uS}, Proposition~\ref{prop:decay}(d) and Lemma~\ref{lem:X}(c). Finally $\cC^{-1}(u_0-S(-1))=f+\Psi(f)$, and $\norm{\Psi(f)}_{X_N}\le C\norm f_{X_N}^2\le\frac12\norm f_{X_N}$ if $r$ is small. So $\norm f_{X_N}\le C\norm{u_0-S(-1)}_{X_N}$. This proves the first assertion.
+
+Let $z^*(x):=W_0^\vsg(|x|)$ for $\vsg x>0$. By \eqref{eq:vplus} $H_\infty^\vsg(|x|/2)=i\,\widehat{v_+}(x/2)$ for $\vsg x>0$. So
+\begin{equation}\label{eq:zstar}
+z^*(x)=(4\pi)^{-1/2}\,e^{i-i\pi/4}\,e^{ix^2/4}\,\widehat{v_+}(x/2),\qquad x\in\R .
+\end{equation}
+Since $v_+\in X_N^\flat$, the function $\widehat{v_+}\in X_N$ vanishes at $0$ together with its derivatives of order at most $N-1$. By Lemma~\ref{lem:X}(c) and Leibniz' rule $z^*$ has the same properties, that is, $z^*\in\cP_N$. By \eqref{eq:W0} and \eqref{eq:R} $x^a\partial_x^b(u(t)-S(t)-z^*)\to0$ in $L^2$ of both half-lines for $a+b\le\frac N2$. So $u(t)-S(t)\to z^*$ in $X_{N/2}$. (The same argument applies to all $a+b\le N$ with $b\le a+\frac N2$, because then the exponent $a-b+\kappa$ in \eqref{eq:R} is at least $\frac34$.)
+
+\emph{Part \textup{(b)}: rate.} By \eqref{eq:S} $|\partial_xS(t,x)|=\lambda^{-3/2}\bigl|Q'(y)-\frac{i\lambda}2yQ(y)\bigr|$ with $y=x/\lambda$. As $Q$ is real,
+\[
+\lambda^2\norm{\partial_xS(t)}_{L^2}^2=\norm{Q'}_{L^2}^2+\tfrac{\lambda^2}4\norm{yQ}_{L^2}^2,\qquad\text{so}\quad\bigl|\lambda\norm{\partial_xS(t)}_{L^2}-\norm{Q'}_{L^2}\bigr|\le C\lambda^2 .
+\]
+By part (a) $\bigl|\lambda\norm{\partial_xu(t)}_{L^2}-\lambda\norm{\partial_xS(t)}_{L^2}\bigr|\le\lambda\norm{\partial_x(u-S)(t)}_{L^2}\le C\lambda$. This is part (b). In particular $\norm{\partial_xu(t)}_{L^2}\to\infty$ as $t\to0^-$.
+
+\emph{Part \textup{(c)}: concentration of mass.} Let $\varphi$ be a bounded continuous function on $\R$. By part (a) $u=S+z^*+o(1)$ in $L^2(\R)$, and $\norm{S(t)}_{L^2}=\norm Q_{L^2}$. So $|u|^2-|S+z^*|^2\to0$ in $L^1(\R)$. We have $\int|S(t)|^2\varphi\,dx=\int Q(y)^2\varphi(\lambda y)\,dy\to\norm Q_{L^2}^2\varphi(0)$, and for the mixed term
+\[
+\Bigl|\int S\,\overline{z^*}\varphi\,dx\Bigr|\le\norm\varphi_{L^\infty}\Bigl(\norm Q_{L^2}\,\norm{z^*}_{L^2(|x|<\lambda^{1/2})}+\norm Q_{L^2(|y|>\lambda^{-1/2})}\,\norm{z^*}_{L^2}\Bigr)\to0 .
+\]
+Hence $\int|u(t)|^2\varphi\,dx\to\norm Q_{L^2}^2\varphi(0)+\int|z^*|^2\varphi\,dx$.
+
+\emph{Part \textup{(d)}: parametrisation.} By Theorem~\ref{thm:sol}(b) $f\mapsto v_+$ is the restriction of an isomorphism from $Y_0$ onto $X_N^\flat$. The map $v_+\mapsto\widehat{v_+}$ is an isomorphism from $X_N^\flat$ onto $\cP_N$, as a space of functions of $k$, and the map $\widehat{v_+}\mapsto z^*$ in \eqref{eq:zstar} is an isomorphism of $\cP_N$. So $z^*=\sW f$ with an isomorphism $\sW$ from $Y_0$ onto $\cP_N$. By the proof of Theorem~\ref{thm:sol}(c) the real-analytic map $f\mapsto\cC(Q+f+\Psi(f))$ is injective on $B_r$, and its image is $\cM$. Hence $u_0\mapsto z^*$ is a bijection from $\cM$ onto the open set $\sW(B_r)\subset\cP_N$, and its inverse $z^*\mapsto\cC(Q+f+\Psi(f))$, $f=\sW^{-1}z^*$, is real-analytic. With the notation of the proof of Theorem~\ref{thm:sol}(c) we have $f=\beta^{-1}\bigl(\sP(\cC^{-1}u_0-Q)\bigr)$. This expression is defined and real-analytic for all $u_0$ in the open set $\{u_0\in X_N:\sP(\cC^{-1}u_0-Q)\in U\}$, which contains $\cM$. So $u_0\mapsto z^*=\sW f$ extends to a real-analytic map on this set. Finally, $z^*=0$ implies $f=0$ and $u_0=\cC Q=S(-1)$. \qed
+
+\section{Complements}\label{sec:remarks}
+
+In this section we compare the solutions of Theorem~\ref{thm:main} with those of \cite{BW}, we discuss phase rotations and linear spaces of data, and we explain the role of the conditions on $N$ and on $z^*$. We assume that the number $r$ in Theorem~\ref{thm:sol} is sufficiently small.
+
+\subsection{Comparison with the solutions of Bourgain and Wang}\label{subsec:compare}
+In \cite{BW} the solution has the form $u=S+z+w$, where $z$ is the solution of \eqref{eq:nls} that is equal to the regular part at time $0$, and $w(t)\to0$ like a power of $|t|$. We show that the solutions of Theorem~\ref{thm:main} have this form. For $N\ge10$ we also show the converse: every datum whose solution has this form, with a small regular part in $\cP_N$ and with a suitable rate for $w$, belongs to $\cM$. In particular, for $N\ge10$ the manifold $\cM$ contains the data of the solutions of \cite{BW} with a small and sufficiently regular part $\phi$. In this subsection $z$ and $w$ always have this meaning; they are not the profile $z(\tau)$ of Section~\ref{sec:mfd} and not the potential $w$ of Section~\ref{subsec:lin}.
+
+\begin{proposition}\label{prop:BW}
+Let $u_0\in\cM$ and let $u$, $z^*$ be as in Theorem~\ref{thm:main}. The solution $z$ of \eqref{eq:nls} with $z(0)=z^*$ exists on $[-1,0]$, $z\in C([-1,0];X_N)$, and the following holds.
+\begin{enumerate}
+\item[(a)] $\norm{u(t)-S(t)-z(t)}_{L^2}\le C\,|t|^{\frac N2-\frac14}\,\norm{z^*}_{X_N}$ for $-1\le t<0$.
+\item[(b)] Let $N\ge10$ and $0<t_0\le1$. Let $\tilde u\in C([-t_0,0);X_N)$ be a solution of \eqref{eq:nls} such that $\norm{\tilde u(t)-S(t)-z(t)}_{L^2}=O(|t|^B)$ as $t\to0^-$ with some $B>4$. Then $\tilde u=u$ on $[-t_0,0)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We use the notation of Section~\ref{sec:blowup}: $\lambda=|t|$, $\tau=\lambda^{-1}-1$, $T=\ang\tau$, and $u_0=\cC(Q+f+\Psi(f))$ with $f\in B_r$. By the proof of Theorem~\ref{thm:main}(d) $\norm f_{X_N}$ and $\norm{z^*}_{X_N}$ are comparable. By (b) and (c) of Lemma~\ref{lem:X} the map
+\[
+z\mapsto e^{it\partial_x^2}z^*+i\int_0^te^{i(t-s)\partial_x^2}\bigl(|z|^4z\bigr)(s)\,ds
+\]
+is a contraction of the ball of radius $C_0\norm{z^*}_{X_N}$ in $C([-1,0];X_N)$, if $C_0$ is large and $r$ is small. Its fixed point is the solution $z$, and $\norm{z(t)}_{X_N}\le C\norm{z^*}_{X_N}$.
+
+(a) Let $q:=u-S$ and $g:=q-z\in C([-1,0);X_N)$. Since $u$, $S$ and $z$ solve \eqref{eq:nls},
+\[
+ig_t+g_{xx}+N_1+N_2=0,\qquad N_1:=|S+q|^4(S+q)-|S|^4S-|q|^4q,\quad N_2:=|q|^4q-|z|^4z .
+\]
+By \eqref{eq:uS}, \eqref{eq:thm-est} and $T^{-1}\le2\lambda$ we have $\norm{q(t)}_{L^\infty}=\lambda^{-1/2}\norm{\eta(\tau)}_{L^\infty}\le C\norm f_{X_N}$. So $|N_2|\le C|g|$. Moreover $|N_1|\le C(|S|^4|q|+|S|\,|q|^4)$, and with $y=x/\lambda$, $|S|=\lambda^{-1/2}Q(y)$ and $|q|=\lambda^{-1/2}|\eta(\tau,y)|$ we get from the last estimate in \eqref{eq:thm-est}
+\[
+\norm{N_1(t)}_{L^2}\le C\lambda^{-2}\bnorm{Q^4|\eta(\tau)|+Q|\eta(\tau)|^4}_{L^2}\le C\lambda^{-2}\norm{Q\,\eta(\tau)}_{L^2}\le C\lambda^{\kappa-2}\norm f_{X_N}.
+\]
+As $\frac d{dt}\norm g_{L^2}^2=-2\im\ang{N_1+N_2,g}$ and $g(t)\to0$ in $L^2(\R)$ for $t\to0^-$, we obtain
+\[
+\norm{g(t)}_{L^2}\le C\int_t^0\bigl(\norm{g(s)}_{L^2}+|s|^{\kappa-2}\norm f_{X_N}\bigr)ds .
+\]
+Gronwall's inequality gives $\norm{g(t)}_{L^2}\le C|t|^{\kappa-1}\norm f_{X_N}$, and $\kappa-1=\frac N2-\frac14$.
+
+(b) In this proof the constants may depend on $\tilde u$ and $u$. Let $B':=\min(B,\kappa-1)$. As $\kappa-1\ge\frac{19}4$ for $N\ge10$, we have $B'>4$. Let $g:=\tilde u-u$ on $[-t_0,0)$. By (a) $\norm{g(t)}_{L^2}\le C|t|^{B'}$. We define $\tilde\eta$ by \eqref{eq:uS} with $\tilde u$ and $\tilde\eta$ in place of $u$ and $\eta$. By the proof of Lemma~\ref{lem:pc} and by \eqref{eq:eta} the function $\gamma:=\tilde\eta-\eta$ is continuous with values in $X_N$ and solves
+\[
+\partial_\tau\gamma=A\gamma+iD,\qquad D:=F(\eta+\gamma)-F(\eta),\qquad\tau\ge\tau_0:=t_0^{-1}-1 .
+\]
+As $\lambda\le T^{-1}$, we have $\norm{\gamma(\tau)}_{L^2}=\norm{g(t)}_{L^2}\le CT^{-B'}$.
+
+We need a bound for $\gamma$ in $L^\infty$, and we get it from the conservation of energy. The function $\tilde v:=e^{i\tau}(Q+\eta+\gamma)$ solves \eqref{eq:nls} in the variables $(\tau,y)$, and by Section~\ref{subsec:sol} it is of class $C^1$ in $\tau$ with values in $H^{N-2}(\R)$. So
+\[
+\frac d{d\tau}\Bigl(\frac12\norm{\tilde v_y}_{L^2}^2-\frac16\norm{\tilde v}_{L^6}^6\Bigr)=-\re\ang{\tilde v_{yy}+|\tilde v|^4\tilde v,\tilde v_\tau}=\re\ang{i\tilde v_\tau,\tilde v_\tau}=0 .
+\]
+Hence $\norm{\tilde v_y}_{L^2}^2\le C+\frac13\norm{\tilde v}_{L^6}^6$. By \eqref{eq:thm-est} $Q+\eta(\tau)$ is bounded in $H^1(\R)$. The inequality $\norm\varphi_{L^\infty}^2\le\norm\varphi_{L^2}\norm{\varphi'}_{L^2}$ implies $\norm\gamma_{L^6}^6\le\norm\gamma_{L^\infty}^4\norm\gamma_{L^2}^2\le\norm\gamma_{L^2}^4\norm{\gamma_y}_{L^2}^2$. Therefore
+\[
+\norm{\gamma_y}_{L^2}^2\le2\norm{\tilde v_y}_{L^2}^2+C\le C+C\norm\gamma_{L^6}^6\le C+C\norm\gamma_{L^2}^4\norm{\gamma_y}_{L^2}^2 .
+\]
+Since $\norm{\gamma(\tau)}_{L^2}\to0$ as $\tau\to\infty$, the norm $\norm{\gamma_y(\tau)}_{L^2}$ is bounded for large $\tau$, and by continuity it is bounded for $\tau\ge\tau_0$. So $\norm{\gamma(\tau)}_{L^\infty}\le C\norm{\gamma(\tau)}_{L^2}^{1/2}\le CT^{-B'/2}\le CT^{-2}$.
+
+For $\tau_1\ge\tau_0$ let
+\[
+M(\tau_1):=\sup_{\tau\ge\tau_1}\ang\tau^{B'}\norm{\gamma(\tau)}_{L^2}<\infty .
+\]
+Let $\tau\ge\tau_1$. The functions $\eta$ and $\gamma$ are bounded, so \eqref{eq:F} gives $|D|\le C\bigl(Q|\eta|+|\eta|^4+|\gamma|\bigr)|\gamma|$. With \eqref{eq:thm-est}, \eqref{eq:P0} and Lemma~\ref{lem:kernel} we get
+\begin{align*}
+\norm{D(\tau)}_{L^2}&\le C\,T^{-2}\norm{\gamma(\tau)}_{L^2}\le C\,T^{-2-B'}M(\tau_1),\\
+|P_0[iD(\tau)]|&\le C\int_\R e^{-3|y|/4}\bigl(|\eta|+|\gamma|\bigr)|\gamma|\,dy\le C\bigl(T^{-\kappa}+T^{-B'}\bigr)\norm{\gamma(\tau)}_{L^2}\le C\,T^{-2B'}M(\tau_1).
+\end{align*}
+Let $h_\gamma:=e^{i\tau(1+k^2)}\cF[\gamma]$ and $n_\gamma:=P_0\gamma$. As in the proof of Lemma~\ref{lem:equiv}(b) we have $h_\gamma'=e^{i\tau(1+k^2)}\cF[iD]$ and $n_\gamma'=An_\gamma+P_0[iD]$. For $\tau'\to\infty$ both $\norm{h_\gamma(\tau')}_{L^2}$ and $|e^{(\tau-\tau')A}n_\gamma(\tau')|\le C\ang{\tau'}^{3-B'}$ tend to $0$. Therefore
+\begin{align*}
+\norm{h_\gamma(\tau)}_{L^2}&\le C\int_\tau^\infty\norm{D(\tau')}_{L^2}d\tau'\le C\ang\tau^{-1-B'}M(\tau_1),\\
+|n_\gamma(\tau)|&\le C\int_\tau^\infty\ang{\tau'-\tau}^3|P_0[iD(\tau')]|\,d\tau'\le C\ang\tau^{4-2B'}M(\tau_1).
+\end{align*}
+Since $\gamma=\cG[e^{-i\tau(1+k^2)}h_\gamma]+n_\gamma$, it follows that $M(\tau_1)\le C\bigl(\ang{\tau_1}^{-1}+\ang{\tau_1}^{4-B'}\bigr)M(\tau_1)$. If $\tau_1$ is large, this implies $M(\tau_1)=0$. So $\tilde u=u$ near $t=0$, and then on $[-t_0,0)$ by Section~\ref{subsec:sol}.
+\end{proof}
+
+\begin{corollary}\label{cor:char}
+Let $N\ge10$, and let $\cV\subset\cP_N$ be the image of $\cM$ under the map $u_0\mapsto z^*$ of Theorem~\ref{thm:main}\textup{(d)}. For $\phi\in\cV$ let $z_\phi$ be the solution of \eqref{eq:nls} on $[-1,0]$ with $z_\phi(0)=\phi$. Then $\cM$ is the set of all $u_0\in X_N$ with the following property: there is a solution $u\in C([-1,0);X_N)$ of \eqref{eq:nls} with $u(-1)=u_0$, and there are $\phi\in\cV$ and $B>4$ such that
+\[
+\norm{u(t)-S(t)-z_\phi(t)}_{L^2}=O(|t|^B)\qquad(t\to0^-).
+\]
+\end{corollary}
+
+\begin{proof}
+If $u_0\in\cM$, then the property holds with $\phi=z^*$ and $B=\frac N2-\frac14\ge\frac{19}4$ by Proposition~\ref{prop:BW}(a). Conversely, let $u_0$ have the property. Since $\phi\in\cV$, there is a solution $u'$ as in Theorem~\ref{thm:main} with $u'(-1)\in\cM$ and with the regular part $\phi$. We apply Proposition~\ref{prop:BW}(b) with $u'$, $z_\phi$, $u$ and $1$ in place of $u$, $z$, $\tilde u$ and $t_0$. So $u=u'$ and $u_0=u'(-1)\in\cM$.
+\end{proof}
+
+By Theorem~\ref{thm:main}(d) $\cV$ is an open neighbourhood of $0$ in $\cP_N$. So for $N\ge10$ the manifold is determined by the behaviour of the solutions at the blow-up time and not by the method of construction. In $X_N$ the codimension $2N+6$ belongs to this behaviour: the singular part is exactly $S$, the regular part is small and vanishes to order $N$ at the blow-up point, and the remainder is $O(|t|^B)$ with some $B>4$. The choice of $\cV$ is not important: if $\cV'\subset\cV$ is a smaller open neighbourhood of $0$ in $\cP_N$, then by Theorem~\ref{thm:main}(d) the data that have the property in Corollary~\ref{cor:char} with some $\phi\in\cV'$ form an open subset of $\cM$, and this is again a real-analytic submanifold of codimension $2N+6$.
+
+\emph{The solutions of Bourgain and Wang.} Let $N\ge10$. We apply \cite[Theorem~1$'$]{BW} with $d=1$ and $A=N$, and we may assume that $A_1\ge N$. Let $\phi\in\cP_{A_1}$ be so small in the norm of $X_N$ that $\phi\in\cV$, and let $\tilde u$ be the solution of \cite{BW} with the singular part $S$ and the regular part $\phi$. (In \cite[(1.8)]{BW} the phase of $\tilde R$ is printed as $e^{(|x|^2-4)/(4it)}$. For equation \eqref{eq:nls} it has to be $e^{i(|x|^2-4)/(4t)}$, and then $\tilde R=cS$ for $d=1$ with a constant $c$, $|c|=1$, that comes from the factor $t^{-1/2}$. We apply the theorem to $c\phi\in\cP_{A_1}$ and multiply the solution by $c^{-1}$.) So $\tilde u=S+z_\phi+w$ with $\norm{w(t)}_{X_N}\le|t|^N$ near $t=0$. By Proposition~\ref{prop:BW}(b) $\tilde u$ is the solution $u$ of Theorem~\ref{thm:main} with $z^*=\phi$. In particular $\tilde u$ extends to $[-1,0)$, and $\tilde u(-1)\in\cM$.
+
+The data $\tilde u(-1)$ that we get in this way are dense in $\cM$. By Theorem~\ref{thm:main}(d) the map $z^*\mapsto u_0$ from $\cV$ onto $\cM$ is continuous. So it is enough to show that the space $C_c^\infty(\R\setminus\{0\})$, which is contained in every $\cP_{A_1}$, is dense in $\cP_N$. Let $g\in\cP_N$. For $1\le i\le b\le N$ the derivatives of $g$ of the orders $b-i,\dots,b-1$ vanish at $0$, and \eqref{eq:hardy} gives $|x|^{-i}\partial^{b-i}g\in L^2(\R)$. So $\chi_1(\cdot/\varepsilon)g\to0$ in $X_N$ as $\varepsilon\to0$ by Leibniz' rule. Therefore $g$ is a limit of functions in $X_N$ that vanish near $0$, and these are approximated by functions in $C_c^\infty(\R\setminus\{0\})$ as in the proof of Lemma~\ref{lem:X}(a).
+
+A uniqueness statement like Proposition~\ref{prop:BW}(b), also with a rate slightly better than $|t|^4$, is contained in \cite[Theorem~1.4]{RSZ} for small regular parts that are sufficiently smooth and flat. There the class of solutions is defined with an additional condition on the gradient. We do not prove uniqueness in a larger class, for example in the class of all solutions $\tilde u$ with $\tilde u(t)-S(t)\to z^*$ in $L^2(\R)$.
+
+\subsection{Phase rotations and other symmetries}\label{subsec:sym}
+The manifold $\cM$ does not contain all data near $S(-1)$ that lead to blow-up like $S$. An example is $e^{i\theta}S(-1)$ with a small real $\theta\ne0$. The solution is $e^{i\theta}S$, and $e^{i\theta}S(t)-S(t)$ does not converge in $L^2(\R)$ as $t\to0^-$, because it converges weakly to $0$ and its norm is a positive constant. So $e^{i\theta}S(-1)\notin\cM$ by Theorem~\ref{thm:main}(a). For phase rotations we can enlarge the manifold.
+
+\begin{proposition}\label{prop:phase}
+If $\theta_0>0$ and $r$ are small enough, then $\{e^{i\theta}u_0:\ |\theta|<\theta_0,\ u_0\in\cM\}$ is a real-analytic submanifold of $X_N$ of codimension $2N+5$. For the solution $e^{i\theta}u$ with the datum $e^{i\theta}u_0$ the parts \textup{(a)}, \textup{(b)} and \textup{(c)} of Theorem~\ref{thm:main} hold with $e^{i\theta}S$, $e^{i\theta}S(-1)$, $e^{i\theta}z^*$ in place of $S$, $S(-1)$, $z^*$ and with the datum $e^{i\theta}u_0$ in place of $u_0$.
+\end{proposition}
+
+\begin{proof}
+The second statement is clear. The map $\Theta(\theta,f):=e^{i\theta}(Q+f+\Psi(f))-Q$ from $(-\theta_0,\theta_0)\times B_r$ to $X_N$ is real-analytic with $\Theta(0,0)=0$ and $D\Theta(0,0)(\alpha,f)=\alpha\,iQ+f$. We have $iQ\in\cK$, so $P_0(iQ)=iQ\ne0$, while $P_0=0$ on $Y_0$. Hence $Y_1:=\R\,iQ\oplus Y_0$ is a closed subspace of codimension $2N+5$, and $D\Theta(0,0)$ is an isomorphism from $\R\times Y_0$ onto $Y_1$. Let $\sP_1$ be a projection of $X_N$ onto $Y_1$ with finite-dimensional kernel $Z_1$. We apply Lemma~\ref{lem:analytic}(c) to $\sP_1\Theta\circ D\Theta(0,0)^{-1}$ in $Y_1$. If $\theta_0$ and $r$ are small, then $\sP_1\Theta$ is injective, its image $U_1$ is an open neighbourhood of $0$ in $Y_1$, and the inverse map is real-analytic. As in the proof of Theorem~\ref{thm:sol}(c) the set of all $Q+\Theta(\theta,f)$ is the graph of the real-analytic map $(I-\sP_1)\Theta\circ(\sP_1\Theta)^{-1}:U_1\to Z_1$, shifted by $Q$, and so it is a real-analytic submanifold of codimension $2N+5$. Finally we apply the operator $\cC$, which commutes with $e^{i\theta}$.
+\end{proof}
+
+Equation \eqref{eq:nls} is also invariant under translations in $x$ and in $t$, scaling and Galilei transformations. They map the solutions of Theorem~\ref{thm:main} to solutions that blow up like $S$ after the same transformation. The derivatives at time $-1$ of the corresponding families of solutions through $S$ span, together with $iS(-1)$, the space
+\[
+\cC\bigl(\spn(iQ,\ Q',\ iyQ,\ \Lambda Q,\ iy^2Q)\bigr).
+\]
+For example $\partial_tS(-1)=\cC\bigl(\Lambda Q+iQ-\tfrac i4y^2Q\bigr)$ and $\partial_xS(-1)=\cC\bigl(Q'-\tfrac i2yQ\bigr)$. This space has codimension one in $\cC\cK$; the direction that is missing is given by $\rho$. So one expects that five of the six conditions that come from $\cK$ disappear if one admits all solutions that blow up like some transformed $S$. This is how the codimension one in the conjecture of Perelman arises, compare \cite[p.~3]{KrS2}. But translations, scaling and Galilei transformations do not act differentiably on $X_N$, because the derivatives $\partial_xf$, $x\partial_xf$, $xf$ and $\partial_x^2f$ need not belong to $X_N$ for $f\in X_N$. Therefore we do not claim that one obtains a manifold of smaller codimension in $X_N$ in this way.
+
+Finally, all constructions commute with the reflection $y\mapsto-y$: if $f\in B_r$ is even, then so are $\Psi(f)$ and the solution, by the uniqueness in Lemma~\ref{lem:fix}. So for even data one gets in the same way a real-analytic submanifold of the space of even functions in $X_N$. Its codimension in this space is $N+4$, because the functions $Q'$ and $iyQ$ and the transform $\cF_-$ do not contribute.
+
+\subsection{Linear spaces of data}\label{subsec:linear}
+The following proposition shows that the correction $\Psi$ in the description of $\cM_0$ is necessary, even if one admits more linear conditions. It says nothing about data outside $\cM_0$.
+
+\begin{proposition}\label{prop:linear}
+Let $Y$ be a closed real subspace of $X_N$ of finite codimension, and let $\varrho>0$. Then the set $\{Q+f:\ f\in Y,\ \norm f_{X_N}<\varrho\}$ is not contained in $\cM_0$.
+\end{proposition}
+
+\begin{proof}
+Suppose that it is contained in $\cM_0$.
+
+\emph{Step 1: $Y\subset Y_0$.} Let $f\in Y$. For small $s>0$ there is $f_s\in B_r$ with $sf=f_s+\Psi(f_s)$. With the notation of the proof of Theorem~\ref{thm:sol}(c) this implies $\beta(f_s)=s\,\sP f$, so $f_s=\beta^{-1}(s\,\sP f)=O(s)$ and $\Psi(f_s)=O(s^2)$ in $X_N$. Hence $f_s=sf+O(s^2)$. As $Y_0$ is closed, $f=\lim_{s\to0}f_s/s\in Y_0$.
+
+\emph{Step 2: conservation of mass.} Let $\sL:Y_0\to X_N^\flat$ be the isomorphism of Theorem~\ref{thm:sol}(b), and let $v$ be the solution with $v(0)=Q+sf=Q+f_s+\Psi(f_s)$. The norm $\norm{v(\tau)}_{L^2}$ is constant. By \eqref{eq:thm-scat} with $v_+=\sL f_s$, and since $\ang{e^{i\tau\partial_y^2}v_+,Q}\to0$ as $\tau\to\infty$ by the Riemann--Lebesgue lemma, we get
+\[
+\norm Q_{L^2}^2+2s\re\int_\R Q\overline f\,dy+s^2\norm f_{L^2}^2=\norm{Q+sf}_{L^2}^2=\norm Q_{L^2}^2+\norm{\sL f_s}_{L^2}^2=\norm Q_{L^2}^2+s^2\norm{\sL f}_{L^2}^2+O(s^3).
+\]
+So $\norm f_{L^2}=\norm{\sL f}_{L^2}$ for all $f\in Y$. By \eqref{eq:vplus} with $h_\infty=\cF[f]=(h_+,h_-)$, and since $|a+b|^2+|a-b|^2=2|a|^2+2|b|^2$ and $h_\pm$ are odd,
+\[
+\norm{\sL f}_{L^2}^2=\frac1{2\pi}\int_0^\infty\bigl(|H_\infty^+|^2+|H_\infty^-|^2\bigr)dk=\frac1\pi\int_0^\infty\bigl(|h_+|^2+|h_-|^2\bigr)dk=\frac1{2\pi}\norm{\cF[f]}_{L^2}^2 ,
+\]
+where $\norm h_{L^2}^2:=\norm{h_+}_{L^2(\R)}^2+\norm{h_-}_{L^2(\R)}^2$. By polarisation
+\begin{equation}\label{eq:isom}
+\re\ang{f_1,f_2}=\frac1{2\pi}\sum_{\sigma=\pm}\re\ang{\cF_\sigma[f_1],\cF_\sigma[f_2]}\qquad(f_1,f_2\in Y).
+\end{equation}
+
+\emph{Step 3: contradiction.} For $\varphi\in C_c^\infty(\R;\R)$ the functions $e^{i\pi/4}\varphi$ and $A(e^{i\pi/4}\varphi)$ are in $X_N$. The two conditions $e^{i\pi/4}\varphi\in Y$ and $A(e^{i\pi/4}\varphi)\in Y$ mean that $\varphi$ is in the kernel of a linear map from $C_c^\infty(\R;\R)$ to the finite-dimensional space $(X_N/Y)^2$. So there is $\varphi\ne0$ that satisfies them. Let $f=e^{i\pi/4}\varphi$. By \eqref{eq:isom} and Proposition~\ref{prop:FG}(b)
+\[
+\re\ang{Af,f}=\frac1{2\pi}\sum_{\sigma=\pm}\re\int_\R-i(1+k^2)\,|\cF_\sigma[f]|^2\,dk=0 .
+\]
+On the other hand \eqref{eq:eta} gives
+\[
+\re\ang{Af,f}=\re\,i\int_\R\bigl(f''\overline f-|f|^2+9w|f|^2+6w\overline f^{\,2}\bigr)dy=6\im\int_\R wf^2\,dy=6\int_\R w\varphi^2\,dy>0 .
+\]
+This is a contradiction.
+\end{proof}
+
+\subsection{The conditions on \texorpdfstring{$N$}{N} and on \texorpdfstring{$z^*$}{z*}}\label{subsec:conditions}
+\emph{The number $N$.} That $N$ is even is used in Lemma~\ref{lem:FX} and Lemma~\ref{lem:E}, because $A$ is an operator of order two, and in the count in Lemma~\ref{lem:codim}. For odd $N$ the odd integers $j\le N-1$ are $1,3,\dots,N-2$, and the same count would give the codimension $2N+4$. The condition $N\ge8$ is used in Lemma~\ref{lem:Nm}; it is needed there because $e^{\tau A}$ grows like $\tau^3$ on $\cK$. We have not tried to find the smallest $N$ or the largest space for which the method works. The manifolds for different $N$ are nested: if $N'>N$ is even, then the norm $|\cdot|_\tau$ for $N$ is bounded by the one for $N'$, because $\omega_T\le1$. So by Theorem~\ref{thm:sol}(d) the manifold for $N'$ is contained in the manifold for $N$, if the radius $r$ for $N'$ is small enough.
+
+\emph{The $2N$ conditions on $z^*$.} They say that the final profile $h_\infty$ vanishes at $k=0$ to order $N$. Since $h_\infty$ is odd, it always vanishes to first order. Suppose that $h_\infty\in\HH$ is arbitrary with $\partial_kh_{\infty,+}(0)\ne0$. Then the solution $\cG[e^{-i\tau(1+k^2)}h_\infty]$ of the linearised equation decays only like $\tau^{-3/2}$ near $y=0$. The quadratic terms of $F(\eta)$ are of size $\tau^{-3}$ there, and our estimate of $n(\tau)$ in \eqref{eq:Nm} fails, because $e^{sA}$ grows like $s^3$ on $\cK$. For such profiles it seems necessary to let the parameters of the soliton depend on time, as in \cite{KrS2} and \cite{MN}. This leads to difficulties that do not occur here, see \cite[p.~10]{KrS2}.
+
+Such profiles are natural. For every $h_\infty\in\HH$ we have $\norm{h_\infty}_{\cB_T}\le CT^{N/2}\norm{h_\infty}_{X_N}$ by \eqref{eq:BX}, so $\xi^\vsg\to0$ by Proposition~\ref{prop:decay}(b), and the proof of \eqref{eq:thm-scat} shows that
+\[
+\bnorm{e^{i\tau}\cG[e^{-i\tau(1+k^2)}h_\infty]-e^{i\tau\partial_y^2}v_+}_{L^2}\to0\qquad(\tau\to\infty)
+\]
+with $v_+$ defined by \eqref{eq:vplus}. Let $h_{\infty,-}=0$ and $h_{\infty,+}(k)=k+O(|k|^3)$ near $k=0$. Then $\widehat{v_+}(k)=-ie^{i\delta_+(|k|)}h_{\infty,+}(|k|)$, and the function \eqref{eq:zstar} is near $x=0$ a constant multiple of
+\[
+|x|+\tfrac i2\,\delta_+'(0)\,x^2+O(|x|^3).
+\]
+The regular part $|x|+i\kappa_*x^2$ of the solution of Martel and Naumkin \cite[Theorem~1]{MN} has this form with $\kappa_*=\frac12\delta_+'(0)$. (The number $c_1$ in \cite[Lemma~2.2]{MN} is $\delta_+'(0)$. In the arXiv version formula \cite[(2.8)]{MN} reads $\kappa_*=-\frac12c_1$. But in the proof of \cite[Lemma~2.3]{MN} the function $-\Lambda_3\psi_1$ tends to $-c_1$ at infinity and not to $c_1$, and this changes the sign. Their theorem only states that a constant $\kappa_*$ exists, so it is not affected.) So the $2N$ conditions are used in our proof, but they are not necessary for blow-up with the profile and the rate of $S$.
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent found the results and wrote the first proofs in a research note. Two other AI agents audited a fixed version of this note, one of them the spectral and linear part and the other one the nonlinear part and the proofs of the two theorems. They derived the proofs in their parts again, and they found no mathematical error and no gap. They asked for corrections of details, wording and credit, which are made here. The following was added or written out later by AI agents and is not covered by these audits: the proofs of standard facts for which the note refers to textbooks, in particular of Lemma~\ref{lem:analytic}; in Theorem~\ref{thm:main}(d) the statement that $u_0\mapsto z^*$ is the restriction of a real-analytic map; Proposition~\ref{prop:BW}, Corollary~\ref{cor:char} and the consequences for the solutions of \cite{BW}; Proposition~\ref{prop:linear}, which was found by one of the auditors and has a shorter proof here; the remark on even data at the end of Section~\ref{subsec:sym}; and Section~\ref{subsec:conditions}. Two more AI agents read these parts and found no error. The AI agent that wrote the paper derived every step again. Finally one more AI agent audited the paper as a whole; it derived every step again, it found no mathematical error and no gap, and its corrections of wording are made here. The quotations were compared with the sources in the versions named in the references; if an arXiv version is named, page and theorem numbers refer to it. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[BP92]{BP92} V.~S.~Buslaev and G.~S.~Perelman, \emph{On nonlinear scattering of states which are close to a soliton}, M\'ethodes semi-classiques, Vol.~2, Ast\'erisque \textbf{210} (1992), 49--63.
+
+\bibitem[BP93]{BP93} V.~S.~Buslaev and G.~S.~Perelman, \emph{Scattering for the nonlinear Schr\"odinger equation: states that are close to a soliton}, Algebra i Analiz \textbf{4} (1992), no.~6, 63--102 (Russian); English translation in St.~Petersburg Math.~J. \textbf{4} (1993), no.~6, 1111--1142. We cite the Russian text.
+
+\bibitem[BW97]{BW} J.~Bourgain and W.~Wang, \emph{Construction of blowup solutions for the nonlinear Schr\"odinger equation with critical nonlinearity}, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4) \textbf{25} (1997), 197--215.
+
+\bibitem[CG25]{CG} C.~Collot and P.~Germain, \emph{Asymptotic stability of solitary waves for one-dimensional nonlinear Schr\"odinger equations}, J.~Eur. Math. Soc., published online 22~April 2025; arXiv:2306.03668v1.
+
+\bibitem[CGNT08]{CGNT} S.-M.~Chang, S.~Gustafson, K.~Nakanishi, and T.-P.~Tsai, \emph{Spectra of linearized operators for NLS solitary waves}, SIAM J. Math. Anal. \textbf{39} (2007/08), 1070--1111; arXiv:math/0611483v1.
+
+\bibitem[CGP26]{CGP} C.~Collot, P.~Germain, and E.~Pacherie, \emph{Absence of embedded spectrum for nonlinear Schr\"odinger equations linearized around one-dimensional ground states}, Proc. Amer. Math. Soc. \textbf{154} (2026), 3295--3301; arXiv:2503.02957v2.
+
+\bibitem[Kim26]{TK} T.~Kim, \emph{Absence of non-threshold embedded eigenvalues for nonlinear Schr\"odinger equations}, preprint, arXiv:2610.26111v1, 19~October 2026.
+
+\bibitem[KK23]{KK} K.~Kim and S.~Kwon, \emph{Construction of blow-up manifolds to the equivariant self-dual Chern--Simons--Schr\"odinger equation}, Ann. PDE \textbf{9} (2023), no.~1, Paper No.~6; arXiv:2009.02943v2.
+
+\bibitem[KLR09]{KLR} J.~Krieger, E.~Lenzmann, and P.~Rapha\"el, \emph{On stability of pseudo-conformal blowup for $L^2$-critical Hartree NLS}, Ann. Henri Poincar\'e \textbf{10} (2009), 1159--1205; arXiv:0808.2324v1.
+
+\bibitem[KrS06]{KrS1} J.~Krieger and W.~Schlag, \emph{Stable manifolds for all monic supercritical focusing nonlinear Schr\"odinger equations in one dimension}, J.~Amer. Math. Soc. \textbf{19} (2006), 815--920; arXiv:math/0501126v1.
+
+\bibitem[KrS09]{KrS2} J.~Krieger and W.~Schlag, \emph{Non-generic blow-up solutions for the critical focusing NLS in 1-D}, J.~Eur. Math. Soc. \textbf{11} (2009), 1--125. Quoted from the journal version.
+
+\bibitem[Li25]{Li} Z.~Li, \emph{Mode stability for self-similar blowup of slightly supercritical NLS: II.~High-energy spectrum}, preprint, arXiv:2507.11259v1, 15~July 2025.
+
+\bibitem[Mar22]{Mar} Y.~Martel, \emph{Asymptotic stability of solitary waves for the 1D cubic-quintic Schr\"odinger equation with no internal mode}, Probab. Math. Phys. \textbf{3} (2022), 839--867; arXiv:2110.01492v1.
+
+\bibitem[MMNR16]{MMNR} Y.~Martel, F.~Merle, K.~Nakanishi, and P.~Rapha\"el, \emph{Codimension one threshold manifold for the critical gKdV equation}, Comm. Math. Phys. \textbf{342} (2016), 1075--1106; arXiv:1502.04594v1.
+
+\bibitem[MMRS14]{MMRS} Y.~Martel, F.~Merle, P.~Rapha\"el, and J.~Szeftel, \emph{Near soliton dynamics and singularity formation for $L^2$ critical problems}, Russian Math. Surveys \textbf{69} (2014), 261--290; arXiv:1412.2375v1.
+
+\bibitem[MN23]{MN} Y.~Martel and I.~Naumkin, \emph{Nonflat conformal blow-up profiles for the 1-dimensional critical nonlinear Schr\"odinger equation}, Tunis. J. Math. \textbf{5} (2023), 505--572; arXiv:2212.00064v1.
+
+\bibitem[MRS13]{MRS} F.~Merle, P.~Rapha\"el, and J.~Szeftel, \emph{The instability of Bourgain--Wang solutions for the $L^2$ critical NLS}, Amer. J. Math. \textbf{135} (2013), 967--1017; arXiv:1010.5168v1.
+
+\bibitem[MS11]{MaSi} J.~L.~Marzuola and G.~Simpson, \emph{Spectral analysis for matrix Hamiltonian operators}, Nonlinearity \textbf{24} (2011), 389--429; arXiv:1003.2474v2.
+
+\bibitem[NS12]{NS} K.~Nakanishi and W.~Schlag, \emph{Global dynamics above the ground state energy for the cubic NLS equation in 3D}, Calc. Var. Partial Differential Equations \textbf{44} (2012), 1--45; arXiv:1007.4025v2.
+
+\bibitem[Per01]{Per01} G.~Perelman, \emph{On the formation of singularities in solutions of the critical nonlinear Schr\"odinger equation}, Ann. Henri Poincar\'e \textbf{2} (2001), 605--673.
+
+\bibitem[Ra04]{Ra} P.~Rapha\"el, \emph{On the blow up phenomenon for the $L^2$ critical nonlinear Schr\"odinger equation}, lecture notes, 50~pp., June 2004.
+
+\bibitem[Ra13]{Ra13} P.~Rapha\"el, \emph{On the singularity formation for the nonlinear Schr\"odinger equation}, in: Evolution equations, Clay Math. Proc. \textbf{17}, Amer. Math. Soc., Providence, RI, 2013, pp.~269--323.
+
+\bibitem[Ria24]{Ria} G.~Rialland, \emph{Asymptotic stability of solitary waves for the 1D near-cubic non-linear Schr\"odinger equation in the absence of internal modes}, Nonlinear Anal. \textbf{241} (2024), 113474; arXiv:2310.01019v4.
+
+\bibitem[RSZ24]{RSZ} M.~R\"ockner, Y.~Su, and D.~Zhang, \emph{Multi-bubble Bourgain--Wang solutions to nonlinear Schr\"odinger equations}, Trans. Amer. Math. Soc. \textbf{377} (2024), no.~1, 517--588. Quoted from the journal version.
+
+\bibitem[S2]{Stwo} \emph{Stability of the pseudo-conformal blow-up solution on a finite-codimensional manifold of initial data: the cubic NLS in the plane}, companion note, 30~December 2026, in the public collection \url{https://github.com/paatai/bourgain-problems}, folder \texttt{source/\allowbreak{}hunt-2026-12-29/\allowbreak{}targets/\allowbreak{}p133}, file \texttt{NOTE-\allowbreak{}STABILITY-\allowbreak{}DIMENSION-\allowbreak{}2.md}.
+
+\bibitem[SP]{SP} \emph{The spectral property of Fibich--Merle--Rapha\"el in dimension~2}, computer-assisted proof with programs, 30~December 2026, in the same folder, \texttt{spectral-property-2d}.
+
+\end{thebibliography}
+
+\end{document}

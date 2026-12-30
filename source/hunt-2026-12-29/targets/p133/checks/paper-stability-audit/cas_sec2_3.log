@@ -1,0 +1,28 @@
+--- (2.x) basic
+theta=Q'/Q OK
+soliton eq OK
+theta'=-2w OK
+w'=4 theta w OK
+Q^4=3w OK
+--- chain
+L-Q OK
+L+Q' OK
+L+ LambdaQ=-2Q OK
+L-(yQ)=-2Q' OK
+L-(y^2Q)=-4LambdaQ OK
+--- factorisation / conjugation
+D*D=L- OK
+DD*=-d2+1+w OK
+(conj1) OK
+(conj2) OK
+(T) OK
+T g=Eg <=> (cG'')''=E c G OK
+--- virial identity (3.13)
+virial OK
+--- commutator [T,chi]
+[T,chi] OK
+--- symmetries, sec 9.2 (times e^{i-iy^2/4})
+dt S(-1) OK
+dx S(-1) OK
+scaling derivative = -LambdaQ-2iQ OK
+galilei derivative = Q' OK
