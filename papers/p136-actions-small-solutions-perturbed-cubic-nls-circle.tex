@@ -1,0 +1,1674 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Long time stability and instability of the actions of small solutions of perturbed cubic Schroedinger equations on the circle},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{lemma}{Lemma}[section]
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\binoppenalty=10000
+\relpenalty=10000
+\emergencystretch=1em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\la}{\lambda}
+\newcommand{\La}{\Lambda}
+\newcommand{\Om}{\Omega}
+\newcommand{\om}{\omega}
+\newcommand{\ka}{\kappa}
+\newcommand{\si}{\sigma}
+\newcommand{\Up}{\Upsilon}
+\newcommand{\rad}{\varrho}
+\newcommand{\vpi}{\varpi}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\fF}{\mathfrak{F}}
+\newcommand{\fX}{\mathfrak{X}}
+\newcommand{\fT}{\mathfrak{T}}
+\newcommand{\fd}{\mathfrak{d}}
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\sH}{\mathsf{H}}
+\newcommand{\sW}{\mathsf{W}}
+\newcommand{\sK}{\mathsf{K}}
+\newcommand{\sA}{\mathsf{A}}
+\newcommand{\sT}{\mathsf{T}}
+\newcommand{\sD}{\mathsf{D}}
+\newcommand{\sm}{\mathsf{m}}
+\newcommand{\sff}{\mathsf{f}}
+\newcommand{\sa}{\mathsf{a}}
+\newcommand{\sd}{\mathsf{d}}
+\newcommand{\sars}{\mathsf{s}}
+\newcommand{\Gram}{\mathsf{G}}
+\newcommand{\bH}{\mathbb{H}}
+\newcommand{\unit}[1]{\mathbf{e}_{#1}}
+\newcommand{\nst}{n_*}
+\newcommand{\ch}[1]{#1^{\sharp}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\wt}{\widetilde}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\pa}{\partial}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\ad}{ad}
+
+\begin{document}
+
+\title[Actions of small solutions of perturbed cubic NLS]{Long time stability and instability of the actions of small solutions of perturbed cubic Schr\"odinger equations on the circle}
+\author{Curated by Paata Ivanisvili}
+\date{30 December 2026}
+\subjclass[2020]{Primary 35Q55, 37K45, 37K55; Secondary 37J40, 70H08, 70H09}
+\keywords{nonlinear Schr\"odinger equation, Nekhoroshev theorem, convexity, actions, resonant normal form, Arnold diffusion, Jacobi metric}
+
+\begin{abstract}
+We consider the cubic Schr\"odinger equation $iu_t=-u_{xx}+\lambda|u|^2u$, $\lambda\ne0$, on the circle with a Hamiltonian perturbation $F$ of order six. $F$ is analytic and invariant under gauge rotations and translations, but it need not be local. There are no external parameters. We study how long the actions $I_n=|u_n|^2$ of all small solutions with data in a given class stay close to their initial values. (1) If the data have the size $\varepsilon$ in $H^1$ and lie in a bounded set of entire functions, then all actions change by at most $C\varepsilon^{2+\delta}$, $\delta<1$, up to the time $\varepsilon^{-M}$, for every $M$. For data of the size $\varepsilon e^{-a|n|}$ with large $a$ the same holds with some $\delta>0$ for exponents $M$ up to $c\,e^a$. (2) For all data of size $\varepsilon$ in $H^1$ the actions change by $o(\varepsilon^2)$ up to the time $S\varepsilon^{-4}$, for every $S$. (3) There is one non-local perturbation $F$ such that for every $a>0$ there are $M=M(a)$ and $C=C(a)$ and, for every small $\varepsilon$, data with $\sum|u_n(0)|e^{a|n|}\le C\varepsilon$ for which $|u_4|^2$ changes by at least $\varepsilon^2/20$ within the time $\varepsilon^{-M}$. So stability for all power times, uniformly in the data, holds on bounded sets of entire functions for all perturbations of this kind, and for some of them it fails for data which are analytic in a fixed strip. The question goes back to Bourgain and P\"oschel. For local nonlinearities and data in a fixed strip it remains open. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+The theorem of Nekhoroshev says that in a nearly integrable Hamiltonian system with finitely many degrees of freedom, and with a convex (more generally steep) integrable part, all actions stay close to their initial values for a time which is exponentially long in a power of the inverse size of the perturbation. In 1995 Bourgain discussed ``to what extend such result may be formulated for Hamiltonian PDE's'' and wrote \cite[p.~20 of the preprint]{Bo97}:
+\begin{quote}
+``Presently, there do not seem to be satisfactory PDE counterparts of the Nekhoroshev theorem under convexity assumption of the Hamiltonian, even endowing the phase space with the weak topology.''
+\end{quote}
+A few years later Bambusi \cite{Bam} proved such a theorem for the nonlinear Schr\"odinger equation on an interval with Dirichlet conditions, for data which are close to a subspace spanned by finitely many modes, and P\"oschel \cite{P} gave a simpler proof. In \cite[Theorem~1.1]{P} the closeness is expressed by condition~(4), $\norm{u^o}_1\le\delta$ and $\norm{u^o-\pi_Ku^o}_0\le\delta^{3/2}$, where $\pi_K$ is the projection to a finite set $K$ of modes, and $\delta$ is small depending on $K$. P\"oschel writes in \cite[Remark~3, p.~1588]{P}:
+\begin{quote}
+``Condition~(4) is satisfied for certain classes of entire functions, as explained by Bambusi~[1]. It is an open question, however, whether the result extends to general analytic initial data~$u^o$.''
+\end{quote}
+
+We study this question for the cubic Schr\"odinger equation on the circle with a perturbation of order six, for \emph{all} small data of a given class and \emph{without external parameters}. We consider times which are powers of the inverse size $1/\eps$ of the data, and analytic perturbations which may be non-local. In short, we prove the following.
+\begin{itemize}
+\item For every such perturbation the actions are stable for all power times, uniformly on bounded sets of entire functions, and up to the time $\eps^{-M}$ with $M$ of the order $e^a$ for data which are analytic in a strip of a large width $a$ (Theorem~\ref{thm:stab}).
+\item There is one such perturbation for which stability for all power times, uniformly on the class, fails for data which are analytic in a strip of a fixed width, however large the width is (Theorem~\ref{thm:instab}).
+\end{itemize}
+The perturbation in the second statement is not local. For local nonlinearities and data in a fixed strip, which is the case in P\"oschel's remark, the question remains open; see Sections~\ref{subsec:notsaid} and~\ref{subsec:open}.
+
+\subsection{The equation and the class of perturbations}\label{subsec:setting}
+Let $u(x)=\sum_{n\in\Z}u_ne^{inx}$, $\ang n^2=1+n^2$, and let
+\[
+\norm u_1^2=\sum_n\ang n^2\abs{u_n}^2
+\]
+be the norm of $H^1(\T)$. The Hamiltonian is $H=H_\la+F$, and the equations of motion are $i\dot u_n=\pa H/\pa\bar u_n$. Here
+\begin{equation}\label{eq:H}
+H_\la=\La+\frac\la2\sum_{n_1+n_2=m_1+m_2}u_{n_1}u_{n_2}\bar u_{m_1}\bar u_{m_2},\qquad\La=\sum_nn^2\abs{u_n}^2,\qquad\la\in\R\setminus\{0\}.
+\end{equation}
+For $F=0$ this is the equation $iu_t=-u_{xx}+\la\abs u^2u$. The assumption $\la\ne0$ is the assumption of convexity.
+
+\emph{The class $\cP(C_0)$.} The perturbation $F=\sum_{j\ge3}F_{2j}$ is a real valued function with
+\begin{equation}\label{eq:class}
+F_{2j}(u)=\sum_{\substack{n,m\in\Z^j\\\sum n_i=\sum m_i}}f_{n,m}\,u_{n_1}\cdots u_{n_j}\bar u_{m_1}\cdots\bar u_{m_j},\qquad\abs{f_{n,m}}\le C_0^{\,j}.
+\end{equation}
+These are the analytic perturbations of order at least six which are invariant under gauge rotations $u\mapsto e^{is}u$ and under translations, and whose coefficients are bounded in this sense. The series converge on a ball of $H^1(\T)$, see Section~\ref{subsec:poly}. The class contains all local equations
+\begin{equation}\label{eq:local}
+iu_t=-u_{xx}+\la\abs u^2u+\mathsf g(\abs u^2)u,\qquad\mathsf g(z)=\sum_{k\ge2}\mathsf g_kz^k\ \text{ real analytic near }0,
+\end{equation}
+with the coefficients $f_{n,m}=\mathsf g_{j-1}/j$. We say that $F$ is \emph{even} if it is invariant under the reflection $(u_n)\mapsto(u_{-n})$. If $F$ is even, then the odd functions form an invariant space, and we get the equation with Dirichlet conditions on $[0,\pi]$.
+
+The numbers $I_n=\abs{u_n}^2$ are the \emph{actions}. Let $\norm{u(0)}_1\le\eps$; then $\sum_n\ang n^2I_n(0)\le\eps^2$. We ask for which times the change of the actions is small compared with $\eps^2$.
+
+\emph{What is trivial.} The numbers $n^2$ are integers, so that the first steps of the normal form with respect to $\La$ have no small divisors. After one step the actions move with the speed $O(\eps^6)$. So for all data in $H^1$ they change by $o(\eps^2)$ for $\abs t\ll\eps^{-4}$, and convexity plays no role. For $F=0$ and $\la>0$ the sum $\sum_n\ang n^2\abs{I_n(t)-I_n(0)}$ is at most $C\eps^4$ for all times, by the integrability of the equation; this follows from the estimates of the Birkhoff map in \cite[Theorems~1.1 and~1.2, Corollary~1.3]{Mas}; compare the remarks in \cite[p.~3]{GT} for both signs of $\la$. The question is what happens for $F\ne0$ and $\abs t\gtrsim\eps^{-4}$.
+
+\emph{The role of $\la\ne0$.} Without convexity the stability can fail already at the time scale $\eps^{-4}$. For the quintic equation $iu_t=-u_{xx}\pm\abs u^4u$, that is for $\la=0$ and a perturbation of order six, Gr\'ebert and Thomann \cite[Theorem~1.3]{GT} constructed solutions which, after a scaling, have the size $\eps$, and for which the actions of four modes change by a fixed fraction of $\eps^2$ within a time of the order $\eps^{-4}$. Giuliani \cite{Gi} uses the lack of convexity of the first resonant Hamiltonian of other equations on the circle, with suitable linear potentials, to construct solutions in which energy moves between the modes along fast diffusion channels.
+
+\subsection{Results: stability}\label{subsec:resultsstab}
+In the first theorem the data are arbitrary. Their decay enters only through the two numbers $\sT_L$ and $\sT'_L$, which measure the part of the data outside the modes $\abs n\le L$.
+
+\begin{theorem}\label{thm:stab}
+Let $N\ge1$ be an integer, $A=6\sqrt5\,N$, $F\in\cP(C_0)$ and $H=H_\la+F$. There are $\eps_0,c>0$ and $C\ge1$, which depend only on $N$, $\la$ and $C_0$, with the following property. Let $\norm{u(0)}_1\le\eps\le\eps_0$, let $L\ge1$ be an integer, and put
+\[
+\sT_L=\eps^{-2}\Big(\sum_{\abs n>L}I_n(0)^2\Big)^{1/2},\qquad\sT'_L=\eps^{-2}\sum_{\abs n>L}\ang n^2I_n(0).
+\]
+Let $\rho_0$ be any number with
+\[
+\rho_0\ge\max(\sT_L,\,C\eps)\qquad\text{and}\qquad A^{2L+1}\rho_0\le c .
+\]
+Then for all $\abs t\le c\,\rho_0^{2N+1}\,\eps^{-2N-4}$
+\begin{equation}\label{eq:stab}
+\sum_n\ang n^2\,\abs{I_n(t)-I_n(0)}\le C\eps^2\big(L^{5/2}A^{2L+1}\rho_0+\sT_L'\big).
+\end{equation}
+\end{theorem}
+
+\begin{corollary}[data in a strip]\label{cor:strip}
+Let $N\ge1$, $a>\log(6\sqrt5\,N)$, $\Gamma\ge1$ and $M<2N+4$. There are $\delta>0$, $C$ and $\eps_0>0$, which depend only on $M,N,a,\Gamma,\la,C_0$, such that for $0<\eps\le\eps_0$ and all data with $\abs{u_n(0)}\le\Gamma\,\eps\,e^{-a\abs n}$, $n\in\Z$,
+\[
+\sum_n\ang n^2\,\abs{I_n(t)-I_n(0)}\le C\eps^{2+\delta}\qquad\text{for }\abs t\le\eps^{-M}.
+\]
+\end{corollary}
+
+\begin{corollary}[entire data, all powers]\label{cor:entire}
+Let $(\Gamma_a)_{a>0}$ be any family of numbers. For every $M$ and every $\delta\in(0,1)$ there are $C$ and $\eps_0>0$, which depend only on $M,\delta,(\Gamma_a)_{a>0},\la,C_0$, such that for $0<\eps\le\eps_0$ and all data with
+\[
+\norm{u(0)}_1\le\eps\qquad\text{and}\qquad\abs{u_n(0)}\le\Gamma_a\,e^{-a\abs n}\quad\text{for all }a>0\text{ and }n\in\Z
+\]
+we have
+\[
+\sum_n\ang n^2\,\abs{I_n(t)-I_n(0)}\le C\eps^{2+\delta}\qquad\text{for }\abs t\le\eps^{-M}.
+\]
+\end{corollary}
+
+The second condition in Corollary~\ref{cor:entire} contains no factor $\eps$. It describes the bounded subsets of the space of $2\pi$-periodic entire functions. An example is the condition $\abs{u_n(0)}\le e^{-\abs n g(\abs n)}$ with a function $g$ which tends to infinity arbitrarily slowly. For $M>3$ no exponent $\delta>1$ is possible in general (Remark~\ref{rem:exponent}).
+
+\begin{corollary}[odd data, Dirichlet conditions]\label{cor:odd}
+Let $F$ be even and $u(0)$ odd. Then Theorem~\ref{thm:stab} holds with $A^{2L+1}$ replaced by $A^L$ at both places, and Corollary~\ref{cor:strip} holds under the weaker condition $a>\frac12\log(6\sqrt5\,N)$.
+\end{corollary}
+
+The next theorem needs no decay beyond $H^1$, but it reaches only the first non-trivial time scale.
+
+\begin{theorem}\label{thm:first}
+Let $F\in\cP(C_0)$, $H=H_\la+F$ and $S<\infty$. Then
+\[
+\sup_{\norm{u(0)}_1\le\eps}\ \sup_{\abs t\le S\eps^{-4}}\ \eps^{-2}\sum_n\ang n^2\,\abs{I_n(t)-I_n(0)}\ \longrightarrow\ 0\qquad(\eps\to0).
+\]
+Consequently there is a function $S(\eps)$ with $S(\eps)\to\infty$ as $\eps\to0$, such that this holds with $S(\eps)$ in place of $S$.
+\end{theorem}
+
+\subsection{Results: instability}\label{subsec:resultsinstab}
+The next theorem shows that Corollary~\ref{cor:entire}, which holds for every perturbation in the class, cannot be extended in this generality to data which are analytic in a fixed strip.
+
+\begin{theorem}\label{thm:instab}
+Let $\la\ne0$. There are a number $C_0$ and one perturbation $F\in\cP(C_0)$, which depend only on $\la$, with the following property. For every $a>0$ there are $M$, $C$ and $\eps_0>0$ such that for every $0<\eps\le\eps_0$ there is a solution $u(t)$ of the system with the Hamiltonian $H_\la+F$ with
+\begin{equation}\label{eq:instab}
+\sum_n\abs{u_n(0)}\,e^{a\abs n}\le C\eps\qquad\text{and}\qquad\babs{\abs{u_4(T)}^2-\abs{u_4(0)}^2}\ge\tfrac1{20}\,\eps^2\quad\text{for some }0<T\le\eps^{-M}.
+\end{equation}
+One can take $M\le C_1e^{20a}$ with an absolute constant $C_1$.
+\end{theorem}
+
+The change concerns the single action of one fixed low mode. So stability fails here even in the weak sense in which every action is considered separately. This corresponds to the weak topology in the quotation from \cite{Bo97}.
+
+The perturbation is explicit. We have $H_\la+F=(\La+Z_4+P)\circ\Phi^{-1}$, where $\Phi$ is the first normal form transformation of the cubic Schr\"odinger equation, $Z_4=\la(\sum_nI_n)^2-\frac\la2\sum_nI_n^2$, and $P$ is a series of resonant monomials of degree at least $18$, which is written down in~\eqref{eq:vectors}--\eqref{eq:P}.
+
+\begin{corollary}[Dirichlet conditions]\label{cor:dirichlet}
+Let $\la\ne0$. There is also an even perturbation $F\in\cP(C_0)$, $C_0=C_0(\la)$, with the property stated in Theorem~\ref{thm:instab}, for which the solutions $u(t)$ are odd.
+\end{corollary}
+
+In Section~\ref{subsec:poschel} we translate Theorem~\ref{thm:instab} into the abstract framework in which P\"oschel proves his theorem (Corollary~\ref{cor:framework}).
+
+Theorems~\ref{thm:stab} and~\ref{thm:instab} concern the same class of perturbations and the same class of data. We put them together. Let $\la\ne0$ be fixed. For $a>0$ let $M_c(a)$ be the supremum of all $M>0$ with the following property: for every $C_0$ and every $F\in\cP(C_0)$
+\[
+\sup\Big\{\eps^{-2}\sum_n\ang n^2\abs{I_n(t)-I_n(0)}:\ \sum_n\abs{u_n(0)}e^{a\abs n}\le\eps,\ \abs t\le\eps^{-M}\Big\}\ \longrightarrow\ 0\qquad(\eps\to0).
+\]
+The limit is uniform over the data, but for each $F$ separately. Then
+\begin{equation}\label{eq:Mc}
+\frac{e^a}{3\sqrt5}\ \le\ M_c(a)\ \le\ C_1e^{20a}\qquad\text{for all }a>0 ,
+\end{equation}
+with the constant $C_1$ of Theorem~\ref{thm:instab}. The proof is in Section~\ref{subsec:exponent}.
+
+\subsection{What the theorems do not say}\label{subsec:notsaid}
+\begin{itemize}
+\item The positive results concern times which are powers of $1/\eps$. They say nothing about exponentially long times, and nothing about norms stronger than $\sum_n\ang n^2\abs{I_n(t)-I_n(0)}$.
+\item The perturbation in Theorem~\ref{thm:instab} is not local (see the end of Section~\ref{subsec:perturbation}). It contains the term $-R_6\circ\Phi^{-1}$, which cancels all higher order normal form terms of the cubic equation, so that $H_\la+F$ is conjugate to the resonant model $\La+Z_4+P$. Nothing follows for the local equations~\eqref{eq:local}. In particular the equations of Bambusi and P\"oschel with data in a fixed strip stay open.
+\item The data in Theorem~\ref{thm:instab} depend on $\eps$. They stay in $\eps$ times a bounded set of the analytic class, but the number of the excited modes grows like $\log(1/\eps)$, and the phases come from a minimization (Remark~\ref{rem:profile}). So Theorem~\ref{thm:instab} refutes stability \emph{uniformly on the class} $\{\sum_n\abs{u_n(0)}e^{a\abs n}\le C\eps\}$. We claim nothing for data $\eps v_0$ with one fixed analytic profile $v_0$ and $\eps\to0$.
+\item The solutions in Theorem~\ref{thm:instab} are special. The theorem says nothing about typical data.
+\item We consider only one space dimension.
+\item Kuksin \cite[p.~22]{K} asks to ``Prove or disprove'' a Nekhoroshev theorem for the perturbed KdV equation (Problem~7.5); he adds that it might be easier for data which are analytic in ``a fixed complex strip''. He also asks for diffusion for this equation (Problem~7.6). We do not treat the KdV equation, and these problems are not touched.
+\end{itemize}
+
+\subsection{Ideas of the proofs}\label{subsec:ideas}
+
+\emph{Stability.} After the normal form with respect to $\La$ and a scaling, the actions $J_n\approx\eps^{-2}I_n$ evolve by a resonant Hamiltonian $\eta(h_0+\eta h_1+\dots)$ with $\eta=\eps^2$. Up to a function of the conserved mass, $h_0=-\frac\la2\sum_nJ_n^2$. Three facts are used.
+\begin{itemize}
+\item \emph{Convexity.} The conservation of the energy shows that $\abs J^2=\sum_nJ_n^2$ is almost constant. So $J(t)$ stays close to a point $J^*$ if one linear form, $\cI=J^*\cdot J$, is almost constant, since $\abs{J-J^*}^2=\abs J^2-2J^*\cdot J+\abs{J^*}^2$.
+\item \emph{One approximate integral.} Let $k$ be the integer vector of a harmonic in the perturbation. The harmonic commutes with $\cI$ if $k\cdot J^*=0$, and it can be removed near $J^*$ with the divisor $k\cdot J$ if $k\cdot J^*\ne0$. So if at $J^*$ every divisor of a certain order is either zero or not small, then a correction of $\cI$ is conserved to a high order in $\eta$. The correction is a rational function of the solution; such functions were used in \cite{BFG}.
+\item \emph{Gram determinants of integer vectors.} A point $J^*$ with this property is found near every initial value $J(0)$ by successive projections (Lemma~\ref{lem:geom}). Each projection removes one small divisor. The total loss is bounded by $A^{2L+1}$, where $2L+1$ is the number of the modes which matter. The reason is that the loss contains the inverse of the square root of the Gram determinant of linearly independent integer vectors, and this determinant is at least $1$.
+\end{itemize}
+For data of the size $\eps e^{-a\abs n}$ one needs about $\log(1/\eps)/(2a)$ modes on each side. The loss $A^{2L+1}$ is then a power of $1/\eps$, which is harmless if $a>\log A$. This is the origin of the exponent $c\,e^a$. For entire data $a$ is arbitrary.
+
+Theorem~\ref{thm:first} is proved by compactness. On the time scale $\eps^{-4}$ the actions converge along sequences to a Lipschitz curve. In the limit a harmonic $k$ can only act at times at which $k\cdot J=0$, and it moves $J$ in the direction $k$. This implies that the derivative of the limit curve is orthogonal to itself, so the curve is constant.
+
+\emph{Instability.} We consider the resonant model $\La+Z_4+P$. On suitable invariant subspaces it becomes, in a slow time and with rescaled actions, a Hamiltonian system
+\[
+\sH=\tfrac12\abs J^2-\sW
+\]
+with about $5m$ degrees of freedom, where $m\sim\log(1/\eps)$. The potential $\sW\ge0$ has three parts:
+\begin{itemize}
+\item a \emph{pendulum} $\mu\sin^2q$, where the small number $\mu$ lies between two powers of $\eps$;
+\item many \emph{resonant locks} $\mu_i\sin^2(k_i\cdot x)$, which confine all but two of the remaining directions;
+\item a very small \emph{coupling}, which changes the strength of the pendulum by a relative amount $\nu$ depending on two phases.
+\end{itemize}
+The point of the construction is the choice of the resonant vectors. Apart from five further modes, the excited modes form a chain of $m+1$ blocks of five modes, and the two free directions $U$ are spread over the whole chain with \emph{geometrically decreasing amplitudes} $B^{-j}$, $0\le j\le m$, in the same way as the size of analytic data. In these two directions the actions can move along a circle of fixed size. This changes the actions of the low modes by a fixed fraction. The coupling, however, acts only on the \emph{slow end of the chain}, that is, on the last block, where the amplitudes are $\ka=B^{-m}$; this number, too, lies between two powers of $\eps$. There the phases of the coupling move with the frequency $\ka$, which is much smaller than the frequency $\sqrt\mu$ of the pendulum. Therefore the dependence of a passage through the pendulum on the phases is of the size $\nu\sqrt\mu$. This is not smaller than a power of $\eps$; in particular it is not exponentially small. An orbit which turns slowly along a half circle, by a small angle at each of $N_0$ passages, is found by \emph{minimization of the Jacobi length} between gates. The cost of the two halves of a passage is measured by the barrier functions $\cB_e^\pm$ of Section~\ref{subsec:upper}. We bound them from below by explicit subsolutions of the Hamilton--Jacobi equation and from above by test curves. All constants in these estimates are independent of the number of degrees of freedom.
+
+\subsection{What was known}\label{subsec:known}
+We mention the papers which are closest to our results. We cite only what we have read, and say so where we could read only an abstract or a review.
+
+\emph{The question.} It was raised by Bourgain \cite{Bo97}, and for general analytic data by P\"oschel \cite{P}. Kuksin \cite[p.~20]{K} wrote in 2002: ``No analogy of the Nekhoroshev theorem for PDEs is known yet, but a number of \emph{ad hoc} quasi-Nekhoroshev theorems for PDEs were proved, mostly by Bourgain and Bambusi''.
+
+\emph{Data close to finitely many modes, and spaces of entire functions.} The theorem on exponentially long stability for data close to finite dimensional subspaces is due to Bambusi \cite[Theorem~1.1]{Bam}. P\"oschel \cite{P} gave a simpler proof, which follows Niederman and uses the method of Lochak. Bambusi also treats \emph{all} small data in some spaces of entire functions. In \cite[Corollary~1.4]{Bam} the data satisfy $\sum_ke^{\beta\abs k^\alpha}\abs{u_k}^2<2K^2$ with $\alpha>1$, $\beta>0$, and $\eps$ is the size in $H^1$. The actions change by at most $C\eps^2\eta(\eps)$ up to the time $C\exp(c/\eta(\eps))$, where $\eta(\eps)=\exp(-C\abs{\log\eps}^{(\alpha-1)/\alpha})$. These times are longer than every power of $1/\eps$, whereas $\eta(\eps)$ tends to $0$ more slowly than every power of $\eps$. According to \cite[Remark~1.5]{Bam} the union of these spaces is the space of the odd $2\pi$-periodic entire functions of finite order. In \cite[Remark~1.8]{Bam} an analog for weights $e^{kg(k)}$ with $g(k)/\log k\to\infty$ is announced without proof. Corollary~\ref{cor:entire} applies to all these data and to all other bounded sets of entire functions, also for non-local perturbations, and it gives the better bound $C\eps^{2+\delta}$; but it reaches only power times, and for Bambusi's data his times are longer.
+
+\emph{Convexity near special solutions.} Bambusi and G\'erard \cite[Theorem~2.2]{BG} prove a Nekhoroshev type theorem for perturbations of the Benjamin--Ono equation, for data near finite gap states, also with Lochak's method. For perturbations of size $\eps$ of the Korteweg--de Vries equation Huang \cite[Theorem~2.2]{Hu} bounds the change of the actions up to a fixed multiple of the time $1/\eps$, for data near finite gap tori, also near resonant ones, provided that the solution has a uniform bound in a higher Sobolev norm on this time interval; he also reports on earlier work of Kuksin and Kappeler \cite[Section~1.3]{Hu}. In his proof, too, the actions move, up to small errors, only in nearly resonant directions, and convexity limits this motion. The time $1/\eps$ corresponds to $\eps^{-4}$ in Theorem~\ref{thm:first}, which treats all small data in $H^1$, but gives no rate.
+
+\emph{External parameters.} With a typical convolution potential the actions of all small data which are analytic in a strip are stable for times longer than every power of $1/\eps$; this is due to Faou and Gr\'ebert \cite[Theorem~1.1]{FG}, on tori of any dimension. For the Schr\"odinger equation on an interval with Dirichlet conditions and a typical small potential Bernier and Gr\'ebert \cite[Theorem~1.10]{BeG} proved that the actions of the low modes of \emph{all} small solutions in the energy space change little up to times which are arbitrary powers of $1/\eps$; \cite[Theorem~1.17]{BeG} is a weaker version on the circle. Theorem~\ref{thm:first} is a statement of this kind without parameters, but it reaches only the first non-trivial time scale. Theorem~\ref{thm:instab} shows that the corresponding statements for the completely resonant linear part $\La$ and all perturbations in our class are false. Yu and Li \cite[Theorem~1.1]{YL2} prove stability for all small data in certain spaces under arithmetic conditions on the linear frequencies; the frequencies $n^2$ violate these conditions.
+
+\emph{Typical data without external parameters.} For most small data in a Sobolev space, in the sense of a probability measure, stability for all power times was first proved by Bourgain \cite{Bo00}. We could read only a review of this paper; compare \cite[p.~3]{BFG}, \cite[p.~4]{BC} and \cite[p.~2]{LX}. Bernier, Faou and Gr\'ebert \cite{BFG} proved such a result with rational normal forms, and Bernier and Camps \cite{BC} treated flat tori of any dimension which satisfy a Diophantine condition. For typical data in Gevrey and similar spaces longer times were obtained by Liu and Xiang \cite[Theorem~2.1]{LX}, for the Schr\"odinger--Poisson equation by Bernier, Camps, Gr\'ebert and Wang \cite{BCGW}, and for other non-local equations by Yu and Li \cite{YL1}. The rational functions in Section~\ref{subsec:rational} are of the same type as in these papers. Here they are used near an arbitrary, possibly completely resonant, action, and only for the construction of one approximate integral.
+
+\emph{Failure for all data was expected.} According to the review of \cite{Bo00}, that paper ends with an example of diffusion for a Hamiltonian in a space of large finite dimension. Bourgain and Kaloshin \cite{BK} construct examples of instability for perturbations of quasi-convex systems ``already when the dimension $2d$ of phase space becomes as large as $\log\frac1\eps$'', where $\eps$ is the size of the perturbation; we could read only the abstract. Bounemoura \cite[Theorem~2.1]{Bm} gives examples with $n$ degrees of freedom and smaller perturbations, of a size $\eps_n$ with $\log(1/\eps_n)\sim2n\log n$, in which the actions drift within a time $C(c/\eps_n)^{\gamma n}$; so there the exponent grows with $n$. Bernier and Camps \cite[p.~3]{BC} write about the preservation of all actions for all small data: ``we expect (1.2) and (1.3) to be false after some polynomial time scales''. Camps \cite[p.~III--9]{C} writes that the work \cite{BK} ``strongly suggests that the restriction to typical initial data in the PDE setting is necessary''. The authors of \cite[p.~4]{BCGW} would like to have a result ``valid for any small initial condition'' by means of convexity, and they call \cite{BK} ``not very optimistic'' about it. Theorem~\ref{thm:instab} confirms these expectations for one non-local perturbation of the cubic Schr\"odinger equation. Together with Theorem~\ref{thm:stab} it shows how, for the class $\cP(C_0)$, the answer depends on the decay of the data. Yu and Li \cite[Theorem~1.1]{YL2} also construct unstable solutions, for two special non-local Hamiltonian equations on the circle, in which a weighted norm grows by a fixed factor; there the linear frequencies are different from ours.
+
+\emph{Methods.} That the conservation of the energy and of a linear form confines the actions is the classical mechanism in the convex case of Nekhoroshev's theorem; see \cite[p.~197]{P93}, where the idea is attributed to Gallavotti. Lemma~\ref{lem:geom} is a pointwise variant of the geometric lemma of P\"oschel \cite[p.~201]{P93}. There, too, the width of a resonance zone is a number which grows by a factor of the order $K$ with each dimension of the resonance lattice, divided by the volume of the lattice, i.e.\ by the square root of a Gram determinant. The variational approach to Arnold diffusion goes back to Bessi and Mather. Kaloshin, Levi and Saprykina \cite[p.~4]{KLS}, whom we follow in this attribution, construct diffusing orbits of a lattice of pendulums ``as geodesics in a Jacobi metric'', and ``by concatenating geodesic segments which follow a prescribed itinerary''. Giuliani and Guardia \cite{GG} treat infinite lattices with a different method. The use of a small coupling which depends on slowly moving phases, and whose effect on a separatrix is therefore not exponentially small, is a known idea in finite dimension. Berti and Bolle \cite[Section~1]{BB} consider a pendulum whose strength depends weakly on a fast phase and on slow phases, and obtain by a variational method a drift within a time which is polynomial in the inverse of the small parameter. Bolotin and Treschev \cite[Section~1]{BT} explain why the diffusion in a system of Mather is not exponentially slow: there is a hyperbolic invariant torus, and ``the time dependence is slow''. Our proof is self-contained, up to the standard facts which are listed in Section~\ref{subsec:organization}.
+
+\emph{What seems to be new.} To our knowledge the following is new: Theorem~\ref{thm:stab} with its corollaries, in particular stability on all bounded sets of entire functions for all power times, without the assumption that the data are close to a subspace of a fixed dimension, and the relation between the width of the strip and the exponent; Theorem~\ref{thm:first}; Theorem~\ref{thm:instab} and its corollaries; and~\eqref{eq:Mc}. In December 2026 we searched arXiv and the web, and found no paper which decides the question for all analytic data. Since we could read \cite{Bo00} only in a review, and \cite{Bo04} and \cite{BK} only in the abstracts, we cannot exclude that these papers contain related remarks or examples. According to its abstract, \cite{Bo04} is a partial survey with an emphasis on Nekhoroshev stability and on the growth of higher Sobolev norms, and contains some new results. According to \cite[p.~4]{BCGW} it suggests an optimal stability time in an analytic context, which is longer than every power of $1/\eps$; in \cite[Section~1.1]{YL2} this time is described as the result of a normal form analysis for exponentially decaying data and independently variable frequencies.
+
+\subsection{What stays open}\label{subsec:open}
+\begin{enumerate}
+\item \emph{Local nonlinearities.} For the equations~\eqref{eq:local} Theorems~\ref{thm:stab} and~\ref{thm:first} apply. We do not know whether every power of $1/\eps$ is admissible for data in a fixed strip. Theorem~\ref{thm:instab} shows that a positive answer cannot be based only on the properties which define the class $\cP(C_0)$, together with the convexity of $h_0$.
+\item \emph{A fixed profile.} We do not know whether the actions of the solutions with the data $\eps v_0$ are stable for all power times, if $v_0$ is one fixed function which is analytic in a strip and the threshold for $\eps$ may depend on $v_0$. This is open also for the perturbation in Theorem~\ref{thm:instab}.
+\item \emph{Narrow strips and Sobolev data.} For $a\le\log(6\sqrt5)$, and for data in Sobolev spaces, we have only Theorem~\ref{thm:first}. (If $F$ is even and the data are odd, the first condition is $a\le\frac12\log(6\sqrt5)$.) We do not know whether some exponent $M>4$ is admissible for all $a>0$. By~\eqref{eq:Mc} no exponent $M>C_1$ is admissible for all $a>0$. (One of the independent proofs which are mentioned in the section on the provenance contains two further statements, which another AI agent audited and which we do not use here: a rate in Theorem~\ref{thm:first}, of the form $C\eps^2(1+\eps^4\abs t)/\log(1/\eps)$ for $\sum_n\abs{I_n(t)-I_n(0)}$, and for every $a>0$ stability up to the time $\eps^{-4}\exp(c(\log\frac1\eps)^{1/2})$.)
+\item \emph{The exponent.} There is a large gap between the two bounds in~\eqref{eq:Mc}. The constants have not been optimized.
+\item \emph{Longer times.} Let $(\Gamma_a)_{a>0}$ and $\delta\in(0,1)$ be given. By Corollary~\ref{cor:entire} and the diagonal argument at the end of the proof of Theorem~\ref{thm:first} there is a time $T(\eps)$ with $\eps^MT(\eps)\to\infty$ for every $M$, such that for small $\eps$ and all data in Corollary~\ref{cor:entire} the sum $\sum_n\ang n^2\abs{I_n(t)-I_n(0)}$ is at most $\eps^{2+\delta}$ for $\abs t\le T(\eps)$. For the perturbation in Theorem~\ref{thm:instab} no such function $T$ serves for all families $(\Gamma_a)_{a>0}$. Indeed, by that theorem with $a=j$ there are for $j=1,2,\dots$ and a sufficiently small $\eps_j$ data with $\sum_n\abs{u_n(0)}e^{j\abs n}\le\eps_j$ for which $\abs{u_4}^2$ changes by at least $\eps_j^{2+1/j}$ within the time $T(\eps_j)$, and we may cut off their very high modes; then the profiles $u(0)/\eps_j$ are bounded in the space of entire functions. We have no explicit bound for $T$ in terms of the numbers $\Gamma_a$, and we do not know for which families the actions are stable for exponentially long times.
+\end{enumerate}
+
+\subsection{Organization}\label{subsec:organization}
+Section~\ref{sec:prelim} contains the normal form and the scaling. Theorem~\ref{thm:stab} and its corollaries are proved in Section~\ref{sec:stab}, Theorem~\ref{thm:first} in Section~\ref{sec:first}, Theorem~\ref{thm:instab} in Sections~\ref{sec:perturbation}--\ref{sec:end}, and the consequences in Section~\ref{sec:consequences}. The proofs use the following standard facts: $H^1(\T)$ is an algebra; local existence, uniqueness and continuous dependence for semilinear equations; the theorem of Arzel\`a and Ascoli; weak-$*$ compactness of bounded sets in $L^\infty$; differentiability almost everywhere of Lipschitz functions; the implicit function theorem; the lemma of du Bois-Reymond. No theorem of the papers in the list of references is used in the proofs.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Notation}\label{subsec:notation}
+We write $\ang{n}^2=1+n^2$ and $\norm{u}_1^2=\sum_n\ang{n}^2\abs{u_n}^2$, the norm of $H^1(\T)$. We often identify $u$ with the sequence $(u_n)$ of its Fourier coefficients. For a complex valued $C^1$ function $G$ on an open subset of $H^1$ let $\pa_{u_n}G$ and $\pa_{\bar u_n}G$ be the Wirtinger derivatives, and
+\[
+\norm{X_G}_1=\bnorm{(\pa_{\bar u_n}G)_n}_1+\bnorm{(\pa_{u_n}G)_n}_1 .
+\]
+The Poisson bracket is
+\[
+\{G,G'\}=-i\sum_n\big(\pa_{u_n}G\,\pa_{\bar u_n}G'-\pa_{\bar u_n}G\,\pa_{u_n}G'\big),
+\]
+so that $\dot G=\{G,H\}$ along the solutions of $i\dot u_n=\pa H/\pa\bar u_n$, and $\abs{\{G,G'\}}\le\norm{X_G}_1\norm{X_{G'}}_1$. With $u_n=\sqrt{I_n}\,e^{-i\theta_n}$ the equations of motion are
+\begin{equation}\label{eq:actang}
+\dot\theta_n=\frac{\pa H}{\pa I_n},\qquad\dot I_n=-\frac{\pa H}{\pa\theta_n}.
+\end{equation}
+The mass is $\cM=\sum_n\abs{u_n}^2$, and $\La=\sum_nn^2\abs{u_n}^2$.
+
+For real sequences, $k\cdot J=\sum_nk_nJ_n$, and $\abs{\,\cdot\,}$ is the Euclidean norm. $\unit n$ denotes the $n$-th coordinate vector. For integer vectors $k=(k_n)_{n\in\Z}$ with finite support let $\abs{k}_1=\sum_n\abs{k_n}$, and let
+\begin{equation}\label{eq:resmod}
+\cR=\Big\{k:\ \sum_nk_n=\sum_nnk_n=\sum_nn^2k_n=0\Big\},\qquad\cR_K=\{k\in\cR:\ \abs{k}_1\le K\}.
+\end{equation}
+
+\subsection{Polynomials with bounded coefficients}\label{subsec:poly}
+For $d\ge1$ let $\cP_d$ be the space of all
+\[
+P(u)=\sum c(n,m)\,u_{n_1}\cdots u_{n_d}\bar u_{m_1}\cdots\bar u_{m_d},\qquad\abs{P}:=\sup\abs{c(n,m)}<\infty,
+\]
+where the sum is over $(n,m)\in\Z^d\times\Z^d$ with $\sum n_i=\sum m_i$. Symmetrizing $c$ in $n$ and in $m$ does not increase $\abs{P}$. In this notation the class $\cP(C_0)$ of~\eqref{eq:class} consists of the real functions $F=\sum_{j\ge3}F_{2j}$ with $F_{2j}\in\cP_j$ and $\abs{F_{2j}}\le C_0^j$.
+
+\emph{Size.} Let $\tilde u=\sum\abs{u_n}e^{inx}$. Then
+\[
+\abs{P(u)}\le\abs{P}\,\frac1{2\pi}\int_0^{2\pi}\abs{\tilde u}^{2d}\,dx,
+\]
+and $\abs{\pa_{\bar u_l}P}$ is at most $d\abs{P}$ times the $l$-th Fourier coefficient of $\tilde u^d\bar{\tilde u}^{\,d-1}$; the same bound holds for $\pa_{u_l}P$. Since $H^1(\T)$ is an algebra, there is an absolute constant $C$ with
+\begin{equation}\label{eq:polysize}
+\abs{P(u)}\le C^d\abs{P}\,\norm{u}_1^{2d},\qquad\norm{X_P(u)}_1\le C^d\abs{P}\,\norm{u}_1^{2d-1}\qquad(P\in\cP_d).
+\end{equation}
+For $a\ge0$ let $\abs{w}_a=\sum_n\abs{w_n}e^{a\abs n}$. In a non-zero term of $\pa_{\bar u_l}P$ the index $\abs l$ is at most the sum of the moduli of the other indices, by the momentum condition. So we get in the same way
+\begin{equation}\label{eq:expsize}
+\sum_l\babs{\pa_{\bar u_l}P(w)}\,e^{a\abs l}\le d\,\abs{P}\,\abs{w}_a^{2d-1}\qquad(P\in\cP_d).
+\end{equation}
+By~\eqref{eq:polysize}, if $P_{2j}\in\cP_j$ and $\abs{P_{2j}}\le C^j$ for all $j$, then the series $\sum_jP_{2j}$ and the series of the vector fields converge absolutely and uniformly on a ball of $H^1$. So $\sum_jP_{2j}$ is real analytic there, and its vector field is real analytic from this ball to $H^1$. This applies to $F\in\cP(C_0)$, and $\norm{X_F(u)}_1=O(\norm{u}_1^5)$.
+
+\emph{Brackets.} If $P\in\cP_d$ and $P'\in\cP_{d'}$, then
+\begin{equation}\label{eq:polybracket}
+\{P,P'\}\in\cP_{d+d'-1},\qquad\abs{\{P,P'\}}\le2dd'\,\abs{P}\,\abs{P'} .
+\end{equation}
+Indeed, in $\sum_l\pa_{u_l}P\,\pa_{\bar u_l}P'$ there are $dd'$ choices for the two factors which are removed, and the contracted index $l$ is determined by the other indices of its monomial (momentum). The second sum in the bracket is treated in the same way.
+
+\emph{Resonance and harmonics.} For a monomial
+\begin{equation}\label{eq:monLa}
+\{u_{n_1}\cdots u_{n_d}\bar u_{m_1}\cdots\bar u_{m_d},\La\}=-i\Big(\sum n_i^2-\sum m_i^2\Big)u_{n_1}\cdots\bar u_{m_d}.
+\end{equation}
+A monomial is \emph{resonant} if $\sum n_i^2=\sum m_i^2$. With $u_n=\sqrt{I_n}\,e^{-i\theta_n}$ a monomial equals $\prod_i\sqrt{I_{n_i}I_{m_i}}\;e^{ik\cdot\theta}$ with the \emph{harmonic}
+\[
+k=k(n,m)=\sum_i(\unit{m_i}-\unit{n_i}),\qquad\abs{k}_1\le2d .
+\]
+For a resonant monomial with $\sum n_i=\sum m_i$ we have $k\in\cR$. We say that a function $f$ has harmonic $k$ if $f=f_0(I)e^{ik\cdot\theta}$. If $f$ has harmonic $k$ and $G=G(I)$ depends only on the actions, then
+\begin{equation}\label{eq:harmonic}
+\{f,G\}=i\,(k\cdot\pa_IG)\,f .
+\end{equation}
+
+\subsection{Normal form with respect to the linear flow}\label{subsec:nf}
+The linear frequencies are the integers $n^2$. So the normal form can be computed up to any order. That its part $Z_4$ of order four depends only on the actions was observed by Kuksin and P\"oschel \cite{KP}; compare \cite[Lemma~2.2]{P} and \cite[p.~3]{BC}.
+
+\begin{lemma}\label{lem:nf}
+Let $n_0\ge2$ be an integer and $H=H_\la+F$ with $F\in\cP(C_0)$. There is a real analytic symplectic map $\Phi$ from a ball of $H^1$ into $H^1$ which commutes with the gauge rotations and with the translations, satisfies $\norm{\Phi^{\pm1}(w)-w}_1\le C\norm{w}_1^3$, and for which
+\[
+H\circ\Phi=\La+Z_4+Z_6+\dots+Z_{2n_0}+R,\qquad Z_4=\la\cM^2-\frac\la2\sum_n\abs{w_n}^4 .
+\]
+Here $Z_{2j}\in\cP_j$ is real and contains only resonant monomials, and
+\[
+\abs{R(w)}\le C\norm{w}_1^{2n_0+2},\qquad\norm{X_R(w)}_1\le C\norm{w}_1^{2n_0+1}.
+\]
+The radius of the ball and $C$ depend only on $n_0,\la,C_0$.
+\end{lemma}
+
+\begin{proof}
+This is the classical procedure; the divisors in~\eqref{eq:monLa} are integers, so there are no small divisors. We construct $\Phi=\Phi_2\circ\dots\circ\Phi_{n_0}$. Let $H^{(2)}=H$, and suppose that $2\le j\le n_0$ and that $H^{(j)}=H\circ\Phi_2\circ\dots\circ\Phi_{j-1}$ is defined on a ball of $H^1$, that $H^{(j)}-\La$ is real analytic there with a real analytic vector field with values in $H^1$, and that its Taylor series is
+\[
+Z_4+\dots+Z_{2j-2}+P_{2j}+P_{2j+2}+\dots,\qquad P_{2l}\in\cP_l,
+\]
+with resonant $Z_4,\dots,Z_{2j-2}$. For $j=2$ this is the assumption on $H$, with $P_4$ the quartic part of $H_\la$. All functions are invariant under gauge rotations and translations.
+
+Let $P_{2j}$ have the symmetrized coefficients $c(n,m)$, and let $\chi_j\in\cP_j$ have the coefficients
+\[
+\frac{i\,c(n,m)}{\sum n_i^2-\sum m_i^2}\ \text{ on the non-resonant monomials, and $0$ on the resonant ones.}
+\]
+As $P_{2j}$ is real, $c(m,n)=\overline{c(n,m)}$, and the divisor changes its sign when $n$ and $m$ are exchanged; so $\chi_j$ is real. Clearly $\abs{\chi_j}\le\abs{P_{2j}}$. By~\eqref{eq:monLa}
+\begin{equation}\label{eq:homLa}
+\{\La,\chi_j\}=Z_{2j}-P_{2j},
+\end{equation}
+where $Z_{2j}$ is the resonant part of $P_{2j}$. Let $\Phi_j^\tau$ be the flow of $X_{\chi_j}$ and $\Phi_j=\Phi_j^1$. By~\eqref{eq:polysize} $\Phi_j$ is real analytic on a small ball of $H^1$, and $\norm{\Phi_j^{\pm1}(w)-w}_1\le C\norm{w}_1^{2j-1}$. Put $H^{(j+1)}=H^{(j)}\circ\Phi_j$. Since $\La$ is $C^1$ on $H^1$ and $X_{\chi_j}$ has values in $H^1$, \eqref{eq:homLa} gives
+\[
+\La\circ\Phi_j-\La=\int_0^1(Z_{2j}-P_{2j})\circ\Phi_j^\tau\,d\tau .
+\]
+Moreover $X_{G\circ\Phi_j}=(D\Phi_j)^{-1}X_G\circ\Phi_j$ for symplectic $\Phi_j$, and the same holds for $\Phi_j^\tau$. So
+\[
+H^{(j+1)}-\La=\int_0^1(Z_{2j}-P_{2j})\circ\Phi_j^\tau\,d\tau+(H^{(j)}-\La)\circ\Phi_j
+\]
+has a vector field which is analytic from a ball of $H^1$ to $H^1$. Its Taylor series is given by the Lie series $G\circ\Phi_j=\sum_r\frac1{r!}\ad_{\chi_j}^rG$, $\ad_{\chi_j}G=\{G,\chi_j\}$, whose terms are in the classes $\cP_l$ by~\eqref{eq:polybracket}. A bracket with $\chi_j$ raises the degree by $2j-2\ge2$. So the terms of degree less than $2j$ are not changed, and the term of degree $2j$ is $P_{2j}+(Z_{2j}-P_{2j})=Z_{2j}$.
+
+After the steps $j=2,\dots,n_0$ the function $R=H\circ\Phi-\La-Z_4-\dots-Z_{2n_0}$ has a vector field which is analytic and bounded on a ball of $H^1$, and the Taylor series of this vector field starts with degree $2n_0+1$. The Schwarz lemma gives the bound for $X_R$, and integration along the segment from $0$ to $w$ gives the bound for $R$. The maps $\Phi_j$ commute with gauge rotations and translations, because $\chi_j$ is invariant.
+
+It remains to compute $Z_4$. If $n_1+n_2=m_1+m_2$ and $n_1^2+n_2^2=m_1^2+m_2^2$, then $n_1n_2=m_1m_2$ and hence $\{n_1,n_2\}=\{m_1,m_2\}$. So the resonant part of $\frac\la2\sum u_{n_1}u_{n_2}\bar u_{m_1}\bar u_{m_2}$ is $\frac\la2\big(2\cM^2-\sum_n\abs{u_n}^4\big)$.
+\end{proof}
+
+\subsection{Small solutions and scaling}\label{subsec:scaling}
+Let $\norm{u(0)}_1\le\eps$ with a small $\eps$. The equation is semilinear with a nonlinearity that is locally Lipschitz on a ball of $H^1$, so there is a unique local solution $u\in C(H^1)$, and $\cM$ and $H$ are conserved. By~\eqref{eq:polysize} $\abs{H-\La}\le C\norm{u}_1^4$ near $0$. Since $\norm{u}_1^2=\cM+\La$, we get
+\[
+\norm{u(t)}_1^2\le\eps^2+C\big(\eps^4+\norm{u(t)}_1^4\big)
+\]
+as long as $\norm{u(t)}_1$ is small, and by continuity $\norm{u(t)}_1\le2\eps$ for all $t$. In particular the solution is global.
+
+Fix an integer $N\ge0$ and apply Lemma~\ref{lem:nf} with $n_0=N+3$. Put
+\[
+u=\Phi(\eps v),\qquad\eta=\eps^2,\qquad J_n=\abs{v_n}^2 .
+\]
+Then $\norm{v(t)}_1\le\eps^{-1}(2\eps+C\eps^3)\le3$ for all $t$, and $v$ satisfies the Hamiltonian equations $i\dot v_n=\pa_{\bar v_n}(\,\cdot\,)$ with the Hamiltonian
+\begin{equation}\label{eq:scaled}
+\begin{aligned}
+\eps^{-2}(H\circ\Phi)(\eps v)&=\La(v)+\eta\,h(v)+\eta^{N+3}R_\eps(v),\\
+h&=h_0+\sum_{j=1}^{N+1}\eta^jh_j,\qquad h_0=\la\cM^2-\frac\la2\sum_nJ_n^2 ,
+\end{aligned}
+\end{equation}
+where $h_j=Z_{2j+4}\in\cP_{j+2}$ is real and resonant, and $\abs{R_\eps}+\norm{X_{R_\eps}}_1\le C$ on $\{\norm v_1\le4\}$. Moreover, at every time
+\begin{equation}\label{eq:compare}
+\sum_n\ang{n}^2\,\babs{\eps^{-2}\abs{u_n}^2-\abs{v_n}^2}\le\eps^{-2}\norm{u-\eps v}_1\big(\norm{u}_1+\norm{\eps v}_1\big)\le C\eps^2 .
+\end{equation}
+
+\emph{Differentiation along solutions.} Let $u(0)\in H^3$ first. The nonlinearity satisfies the tame bound $\norm{X_{H-\La}(u)}_{H^3}\le C\norm{u}_{H^3}$ on a small ball of $H^1$. So $u\in C(\R;H^3)\cap C^1(\R;H^1)$, hence $v=\eps^{-1}\Phi^{-1}(u)\in C^1(\R;H^1)$, and $v$ satisfies the Hamiltonian equations of~\eqref{eq:scaled}. Therefore $z_n(t)=e^{in^2t}v_n(t)$ satisfies
+\[
+z_n(t)=z_n(0)-i\int_0^te^{in^2\tau}\,\pa_{\bar v_n}\big(\eta h+\eta^{N+3}R_\eps\big)(v(\tau))\,d\tau .
+\]
+On bounded time intervals both sides depend continuously in $H^1$ on the data in $H^1$. As $H^3$ is dense, the formula holds for all data with $\norm{u(0)}_1\le\eps$, and so $z\in C^1(\R;H^1)$. Now let $G$ be a $C^1$ function on an open subset of $H^1$ which is invariant under $v\mapsto(e^{-in^2\tau}v_n)_n$ for all real $\tau$. Then $G(v(t))=G(z(t))$, and the chain rule and the invariance of $DG$ give
+\begin{equation}\label{eq:chain}
+\frac d{dt}G(v(t))=\big\{G,\ \eta h+\eta^{N+3}R_\eps\big\}(v(t)).
+\end{equation}
+This applies to $G=\La$. Since $h$ is resonant, $\{\La,h\}=0$; and $\abs{\{\La,R_\eps\}}\le\norm v_1\norm{X_{R_\eps}}_1\le C$, because the factor $n^2$ can be divided between $v_n$ and the derivative of $R_\eps$. So we get
+\begin{equation}\label{eq:Laconst}
+\babs{\La(v(t))-\La(v(0))}\le C\abs t\,\eta^{N+3}.
+\end{equation}
+The function~\eqref{eq:scaled} is conserved. With~\eqref{eq:Laconst} this gives $\abs{h(v(t))-h(v(0))}\le C(1+\abs t)\eta^{N+2}$. The mass $\cM(v)$ is conserved exactly, since $H\circ\Phi$ is invariant under gauge rotations, and $\abs{h_j}\le C$. So with $\abs J^2=\sum_nJ_n^2$
+\begin{equation}\label{eq:convex}
+\babs{\abs{J(t)}^2-\abs{J(0)}^2}\le C\big(\eta+\abs t\,\eta^{N+2}\big).
+\end{equation}
+In this estimate the convexity enters: up to a function of the conserved mass, $h_0$ is a definite quadratic form in the actions, for both signs of $\la$. The same fact is used in~\eqref{eq:adh0}, where the frequencies of $h_0$ are $-\la J_n$ up to a common constant, and in Step~4 of the proof of Theorem~\ref{thm:first}.
+
+\section{Stability: proof of Theorem~\ref{thm:stab} and its corollaries}\label{sec:stab}
+
+In this section $N\ge1$ is fixed,
+\[
+K=6N,\qquad A=\sqrt5\,K=6\sqrt5\,N ,
+\]
+and $C\ge1$, $c>0$ denote constants which depend only on $N,\la,C_0$ and may change from line to line. The set $\cR_K$ is infinite, but only the restrictions of its elements to $[-L,L]$ will matter.
+
+\subsection{A lemma on integer vectors}\label{subsec:geom}
+We formulate the lemma for a general index set, because we use it for $\Z$ and, in the case of odd data, for $\{1,2,\dots\}$.
+
+\begin{lemma}\label{lem:geom}
+Let $K\ge1$ and $A=\sqrt5\,K$. Let $\cJ$ be a countable set, $\cJ_0\subset\cJ$ a finite subset with $\#\cJ_0$ elements, and $\cK$ a set of integer vectors on $\cJ$ with finite support and Euclidean norm at most $K$. Let $J\in\ell^2(\cJ)$ be real and let $\rho_0>0$ with $\rho_0^2\ge\sum_{n\in\cJ\setminus\cJ_0}J_n^2$. Then there are $J^*\in\R^\cJ$ supported in $\cJ_0$ and $\rho\in[\rho_0,A^{\#\cJ_0}\rho_0]$ such that $\abs{J-J^*}\le\rho$, $\abs{J^*}\le\abs J$, and for every $k\in\cK$
+\begin{equation}\label{eq:altern}
+\text{either}\quad k\cdot J^*=0\quad\text{or}\quad\abs{k\cdot J^*}>2K\rho .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We construct vectors $J^{(i)}$ supported in $\cJ_0$, numbers $\rho_i$ and subspaces $\cV_i\subset\R^{\cJ_0}$ with
+\[
+\dim\cV_i=i,\qquad J^{(i)}\perp\cV_i,\qquad\abs{J-J^{(i)}}\le\rho_i .
+\]
+We start with the restriction $J^{(0)}$ of $J$ to $\cJ_0$, with $\cV_0=0$ and with the given $\rho_0$. After step $i$ we stop if the alternative~\eqref{eq:altern} holds for $(J^{(i)},\rho_i)$ in place of $(J^*,\rho)$. Otherwise there is $k\in\cK$ with $0<\abs{k\cdot J^{(i)}}\le2K\rho_i$. Let $k'$ be the restriction of $k$ to $\cJ_0$. Since $J^{(i)}$ is supported in $\cJ_0$, we have $k'\cdot J^{(i)}=k\cdot J^{(i)}\ne0$; hence $k'\notin\cV_i$, as $J^{(i)}\perp\cV_i$. Let $k''\ne0$ be the component of $k'$ orthogonal to $\cV_i$, let $d_{i+1}=\abs{k''}\le\abs k\le K$, and
+\[
+\cV_{i+1}=\cV_i\oplus\R k'',\qquad J^{(i+1)}=J^{(i)}-\frac{k''\cdot J^{(i)}}{\abs{k''}^2}\,k'' .
+\]
+Then $J^{(i+1)}\perp\cV_{i+1}$. As $k''\cdot J^{(i)}=k'\cdot J^{(i)}$, we get $\abs{J^{(i+1)}-J^{(i)}}\le2K\rho_i/d_{i+1}$. The vectors $J-J^{(0)}$, $J^{(1)}-J^{(0)}$, $J^{(2)}-J^{(1)},\dots$ are pairwise orthogonal. So $\abs{J-J^{(i+1)}}\le\rho_{i+1}$ holds with
+\[
+\rho_{i+1}^2:=\rho_i^2\Big(1+\frac{4K^2}{d_{i+1}^2}\Big)\le\frac{5K^2}{d_{i+1}^2}\,\rho_i^2 .
+\]
+Consequently
+\[
+\rho_0\le\rho_i\le\frac{(\sqrt5\,K)^i}{d_1\cdots d_i}\,\rho_0 .
+\]
+The product $d_1\cdots d_i$ is the square root of the Gram determinant of the $i$ linearly independent integer vectors $k'$ which were chosen in the first $i$ steps. This determinant is a positive integer, so $d_1\cdots d_i\ge1$ and $\rho_i\le A^i\rho_0$. The construction stops after at most $\#\cJ_0$ steps: if $\cV_i=\R^{\cJ_0}$, then $J^{(i)}=0$ and the alternative is trivially true. When it stops after step $i$, we put $J^*=J^{(i)}$, $\rho=\rho_i$. Finally $J^*$ is an orthogonal projection of $J^{(0)}$, so $\abs{J^*}\le\abs J$.
+\end{proof}
+
+\subsection{The point \texorpdfstring{$J^*$}{J*} and the domain \texorpdfstring{$\Om$}{Omega}}\label{subsec:domain}
+We use the coordinates $v$ of Section~\ref{subsec:scaling}. Let $u(0)$, $L$ and $\rho_0$ be as in Theorem~\ref{thm:stab}, and let $J(0)=(\abs{v_n(0)}^2)_n$. By~\eqref{eq:compare} and since $\rho_0\ge C\eps$,
+\begin{equation}\label{eq:tailJ}
+\Big(\sum_{\abs n>L}J_n(0)^2\Big)^{1/2}\le\sT_L+C\eps^2\le2\rho_0 .
+\end{equation}
+We treat Theorem~\ref{thm:stab} and Corollary~\ref{cor:odd} together.
+
+\emph{General case.} We apply Lemma~\ref{lem:geom} to $J=J(0)$ with $\cJ=\Z$, $\cJ_0=[-L,L]\cap\Z$, $\cK=\cR_K$ and with $2\rho_0$ in place of $\rho_0$. Put $A_L=A^{2L+1}$. We obtain $J^*$ and $\rho$ with
+\begin{equation}\label{eq:rhorange}
+2\rho_0\le\rho\le2A_L\rho_0,\qquad\abs{J(0)-J^*}\le\sqrt2\,\rho,\qquad\abs{J^*}\le\abs{J(0)}\le C ,
+\end{equation}
+and~\eqref{eq:altern} holds for all $k\in\cR_K$. (Here even $\abs{J(0)-J^*}\le\rho$.)
+
+\emph{Odd case.} Let $F$ be even and $u(0)$ odd. Let $u^-=(u_{-n})_n$ be the reflection of $u$. Then $H(u^-)=H(u)$. So all functions $\chi_j$ in the proof of Lemma~\ref{lem:nf} are invariant under the reflection, and $\Phi$ commutes with it; $\Phi$ also commutes with $w\mapsto-w$, which is a gauge rotation. Hence $v=\eps^{-1}\Phi^{-1}(u)$ is odd at all times, i.e.\ $v_{-n}=-v_n$, and $J_{-n}=J_n$, $J_0=0$. For $k\in\cR_K$ let $k^{\rm s}_n=k_n+k_{-n}$, $n\ge1$. This is an integer vector on $\N=\{1,2,\dots\}$ with $\abs{k^{\rm s}}\le\abs{k^{\rm s}}_1\le\abs k_1\le K$, and $k\cdot J'=\sum_{n\ge1}k^{\rm s}_nJ'_n$ for every $J'$ with $J'_{-n}=J'_n$, $J'_0=0$. We apply Lemma~\ref{lem:geom} to $(J_n(0))_{n\ge1}$ with $\cJ=\N$, $\cJ_0=\{1,\dots,L\}$, $\cK=\{k^{\rm s}:k\in\cR_K\}$ and with $2\rho_0$ in place of $\rho_0$, and extend $J^*$ to $\Z$ by $J^*_{-n}=J^*_n$, $J^*_0=0$. Put $A_L=A^L$. Then again~\eqref{eq:rhorange} holds with the norms of $\ell^2(\Z)$, because $\abs{J'}_{\ell^2(\Z)}=\sqrt2\,\abs{J'}_{\ell^2(\N)}$ for symmetric $J'$ with $J'_0=0$, and~\eqref{eq:altern} holds for all $k\in\cR_K$.
+
+From now on both cases are treated in the same way. In Theorem~\ref{thm:stab} we assume $A_L\rho_0\le c$ with a small $c$; so $\rho\le1$. Let
+\[
+\cR^*=\{k\in\cR_K:\ k\cdot J^*\ne0\},\qquad\Om=\big\{v\in H^1:\ \norm v_1<4,\ \abs{J(v)-J^*}<\tfrac32\rho\big\} .
+\]
+$\Om$ is an open subset of $H^1$ and is invariant under the flow of $\La$. We have $v(0)\in\Om$, since $\sqrt2<\frac32$. For $v\in\Om$ and $k\in\cR^*$ we have $\abs{k\cdot(J(v)-J^*)}\le\abs k\cdot\frac32\rho\le\frac32K\rho<\frac34\abs{k\cdot J^*}$ by~\eqref{eq:altern}, and therefore
+\begin{equation}\label{eq:denom}
+\abs{k\cdot J(v)}\ge\tfrac12K\rho,\qquad\abs{\om_k(v)}\le4,\qquad\text{where}\quad\om_k(v):=\frac{k\cdot J^*}{k\cdot J(v)} .
+\end{equation}
+Vectors $k\in\cR_K$ which are supported outside $[-L,L]$ satisfy $k\cdot J^*=0$, so they do not belong to $\cR^*$ and never give a divisor. For the other vectors the part outside $[-L,L]$ is controlled in~\eqref{eq:denom} by the norm of $J(v)-J^*$ in $\ell^2(\Z)$.
+
+\subsection{A class of rational functions}\label{subsec:rational}
+For integers $d\ge1$, $q\ge0$ let $\cF(d,q)$ be the space of all finite sums of functions on $\Om$ of the form
+\begin{equation}\label{eq:Fdq}
+G(v)=\sum_{(n,m)}c(n,m)\,v_{n_1}\cdots v_{n_d}\bar v_{m_1}\cdots\bar v_{m_d}\ \prod_{i=1}^{q}\frac1{k^{(i)}(n,m)\cdot J(v)}\ \prod_{i=1}^{q_1}\om_{l^{(i)}(n,m)}(v) .
+\end{equation}
+Here the sum is over all $(n,m)\in\Z^d\times\Z^d$ with $\sum n_i=\sum m_i$ and $\sum n_i^2=\sum m_i^2$; $\sup\abs{c(n,m)}<\infty$; the $k^{(i)}$ and $l^{(i)}$ are functions of $(n,m)$ with values in $\cR^*$; and $q_1\ge0$ is any integer. We call the factors $1/(k\cdot J)$ \emph{denominators} and the factors $\om_k$ \emph{ratios}. All constructions below use a number of operations which depends only on $N$. We say that a function in $\cF(d,q)$ is \emph{bounded} if the number of its summands~\eqref{eq:Fdq}, the numbers $q_1$ and the coefficients are bounded by constants $C$.
+
+\emph{Regularity.} The maps $J\mapsto(k\cdot J)_{k\in\cR^*}$ and $J\mapsto(k\cdot J/k\cdot J^*)_{k\in\cR^*}$ are linear and bounded from $\ell^2(\Z)$ to $\ell^\infty(\cR^*)$. By~\eqref{eq:denom} the maps $v\mapsto(1/(k\cdot J(v)))_k$ and $v\mapsto(\om_k(v))_k$ are real analytic from $\Om$ to $\ell^\infty(\cR^*)$. By the estimates of Section~\ref{subsec:poly} the functions in $\cF(d,q)$ and their vector fields are compositions of these maps with bounded multilinear maps on $(H^1)^{2d}\times\ell^\infty(\cR^*)^{q+q_1}$ and $(H^1)^{2d+1}\times\ell^\infty(\cR^*)^{q+q_1+1}$ (in the latter case plus terms without a new denominator). So they are real analytic on $\Om$ with values in $\C$ and in $H^1$, respectively. In particular, brackets of such functions are defined and the Jacobi identity holds. All these functions are invariant under the flow of $\La$.
+
+\emph{Derivatives of the factors.} Since $\pa_{\bar v_l}J_l=v_l$,
+\begin{equation}\label{eq:derivfactor}
+\pa_{\bar v_l}\frac1{k\cdot J}=-\frac{k_lv_l}{k\cdot J}\cdot\frac1{k\cdot J},\qquad\pa_{\bar v_l}\om_k=-\frac{k_lv_l}{k\cdot J}\cdot\om_k ,
+\end{equation}
+and the same holds for $\pa_{v_l}$ with $\bar v_l$ in place of $v_l$. So a derivative that falls on a denominator or on a ratio costs one additional denominator and reproduces the factor.
+
+\emph{Size.} For bounded $G\in\cF(d,q)$ we have on $\Om$
+\begin{equation}\label{eq:Fsize}
+\abs G\le C\rho^{-q},\qquad\norm{X_G}_1\le C\rho^{-q-1},
+\end{equation}
+and $\norm{X_G}_1\le C$ if $G$ contains neither denominators nor ratios. For the terms in which the derivative falls on the monomial we use~\eqref{eq:polysize} and~\eqref{eq:denom}. For the other terms we use~\eqref{eq:derivfactor} and $\big(\sum_l\ang l^2\abs{k_lv_l}^2\big)^{1/2}\le K\norm v_1$, so that the sum over $(n,m)$ converges absolutely in $H^1$; recall $\rho\le1$.
+
+\emph{Brackets.} We claim
+\begin{equation}\label{eq:Fbracket}
+\{\cF(d,q),\cF(d',q')\}\subset\cF(d+d'-1,q+q')+\cF(d+d',q+q'+1),
+\end{equation}
+and that the second space is not needed if neither of the two functions contains denominators or ratios. Bounded functions have bounded brackets. Indeed, let $G$ and $G'$ be of the form~\eqref{eq:Fdq}.
+\begin{itemize}
+\item If both derivatives fall on the monomials, we argue as in~\eqref{eq:polybracket}. The contracted index is determined by the momentum condition. So the coefficients and the vectors $k^{(i)}$, $l^{(i)}$ of $G$ and $G'$ become functions of the new multi-index, and the relation $\sum n_i^2=\sum m_i^2$ is preserved.
+\item If one derivative falls on a factor $1/(k\cdot J)$ or $\om_k$ of $G$ and the other one on the monomial of $G'$, we get by~\eqref{eq:derivfactor} the product of the two terms, divided by $k\cdot J$, times ${\pm i\sum_lk_l\big(\#\{i:n'_i=l\}-\#\{i:m'_i=l\}\big)}$, a number of modulus at most $2Kd'$. The new multi-index is the pair of the old ones. The same holds with $G$ and $G'$ exchanged.
+\item The terms in which both derivatives fall on denominators or ratios cancel, since functions of $J$ commute.
+\end{itemize}
+
+\emph{Harmonics.} Let $f$ be a term of~\eqref{eq:Fdq} with harmonic $k=k(n,m)\in\cR$; the denominators and ratios depend only on $J$. By~\eqref{eq:harmonic} and $\sum_nk_n=0$
+\begin{equation}\label{eq:adh0}
+\{f,h_0\}=-i\la\,(k\cdot J)\,f,\qquad\{f,\cI\}=i\,(k\cdot J^*)\,f,\qquad\text{where}\quad\cI(v):=J^*\cdot J(v)=\sum_nJ^*_nJ_n .
+\end{equation}
+
+\emph{Two filtrations.} For $j\ge1$ let $\fF_j$ be the sum of the spaces $\cF(d,q)$ with $d\le3j$, $q\le2(j-1)$, and let $\fX_j$ be the sum of those with $d\le3j$, $q\le2j-1$. From~\eqref{eq:Fbracket} we get
+\begin{equation}\label{eq:filtr}
+\{\fF_j,\fX_i\}\subset\fF_{i+j},\qquad\{\fX_j,\fX_i\}\subset\fX_{i+j},
+\end{equation}
+because $2(j-1)+(2i-1)+1=2(i+j-1)$ and $(2j-1)+(2i-1)+1=2(i+j)-1$. Moreover $h_j\in\cF(j+2,0)\subset\fF_j$ for $j\ge1$.
+
+\subsection{An approximate integral}\label{subsec:integral}
+We correct the linear form $\cI=J^*\cdot J$ such that it becomes an approximate integral of $h$.
+
+\begin{lemma}\label{lem:integral}
+There are bounded functions $\cI_j\in\fF_j$, $1\le j\le N$, such that $\wt\cI=\cI+\sum_{j=1}^N\eta^j\cI_j$ satisfies on $\Om$, if $\eta\le\rho^2$,
+\[
+\abs{\wt\cI-\cI}\le C\eta,\qquad\abs{\{\wt\cI,h\}}\le C\eta^{N+1}\rho^{-(2N-1)},\qquad\abs{\{\wt\cI,R_\eps\}}\le C .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: normalization.} We work with formal power series in $\eta$ whose coefficients are functions on $\Om$, and write $\ad_\chi G=\{G,\chi\}$. We construct bounded $\chi_j\in\fX_j$, $j=1,\dots,N$, with
+\begin{equation}\label{eq:normalized}
+e^{\eta^N\ad_{\chi_N}}\cdots e^{\eta\ad_{\chi_1}}h=h_0+\sum_{j=1}^N\eta^jh^*_j+O(\eta^{N+1}),\qquad h_j^*\in\fF_j,\quad\{h_j^*,\cI\}=0 .
+\end{equation}
+Suppose that $1\le j\le N$ and that after the steps $1,\dots,j-1$ the series is
+\[
+h_0+\sum_{i<j}\eta^ih_i^*+\sum_{i\ge j}\eta^iG_i,\qquad h_i^*,G_i\in\fF_i .
+\]
+For $j=1$ this holds with $G_i=h_i$ ($G_i=0$ for $i>N+1$). The terms of $G_j$ have harmonics $k\in\cR$ with $\abs k_1\le2\cdot3j\le6N=K$, so $k\in\cR_K$. Let $h_j^*$ consist of the terms of $G_j$ with $k\cdot J^*=0$; then $\{h_j^*,\cI\}=0$ by~\eqref{eq:adh0}. The other terms $G_{j,k}$ have harmonics $k\in\cR^*$, and we put
+\begin{equation}\label{eq:chij}
+\chi_j=\sum_{k\in\cR^*}\frac{i}{\la\,k\cdot J}\,G_{j,k}\in\fX_j .
+\end{equation}
+Here one denominator is added to each term. By~\eqref{eq:adh0}
+\[
+\{h_0,\chi_j\}=i\la\sum_{k\in\cR^*}(k\cdot J)\,\frac{i}{\la\,k\cdot J}\,G_{j,k}=h_j^*-G_j\in\fF_j .
+\]
+So in $e^{\eta^j\ad_{\chi_j}}$, applied to the series, the terms of order lower than $j$ are not changed, the coefficient of $\eta^j$ becomes $G_j+(h_j^*-G_j)=h_j^*$, and by~\eqref{eq:filtr} all new terms of order $\eta^i$, $i>j$, are in $\fF_i$; for the terms $\frac1{r!}\eta^{jr}\ad_{\chi_j}^rh_0$ with $r\ge2$ we use $\ad_{\chi_j}h_0\in\fF_j$. This proves~\eqref{eq:normalized}.
+
+\emph{Step 2: the integral.} Let $\fT$ be the product of the exponentials in~\eqref{eq:normalized}. It is an automorphism of the Poisson algebra of formal power series. As $\{\cI,h_0\}=0$, we have $\{\cI,\fT h\}=O(\eta^{N+1})$, and so $\{\fT^{-1}\cI,h\}=O(\eta^{N+1})$ as formal series. By~\eqref{eq:adh0} and~\eqref{eq:chij}
+\begin{equation}\label{eq:Ichi}
+\{\cI,\chi_j\}=-i\sum_{k\in\cR^*}(k\cdot J^*)\,\frac{i}{\la\,k\cdot J}\,G_{j,k}=\frac1\la\sum_{k\in\cR^*}\om_k\,G_{j,k}\in\fF_j :
+\end{equation}
+the denominator of $\chi_j$ is compensated by the factor $k\cdot J^*$, and the terms of $G_j$ only get one more ratio. Since $\fT^{-1}=e^{-\eta\ad_{\chi_1}}\cdots e^{-\eta^N\ad_{\chi_N}}$, \eqref{eq:Ichi} and~\eqref{eq:filtr} give $\fT^{-1}\cI=\cI+\sum_{j\ge1}\eta^j\cI_j$ with bounded $\cI_j\in\fF_j$. Let $\wt\cI$ be the truncation of this series at order $N$.
+
+\emph{Step 3: estimates.} We have $\abs{\eta^j\cI_j}\le C\eta^j\rho^{-2(j-1)}\le C\eta$ by~\eqref{eq:Fsize} and $\eta\le\rho^2$. Next, with $\cI_0=\cI$, the coefficients of $\eta^i$, $i\le N$, in $\{\wt\cI,h\}$ are the same as in $\{\fT^{-1}\cI,h\}$, so they vanish. The remaining terms are $\eta^i\{\cI_j,h_{i-j}\}$ with $N+1\le i\le2N+1$, $0\le j\le N$ and $i-j\ge1$. Since $h_{i-j}$ contains neither denominators nor ratios, \eqref{eq:Fbracket} shows that $\{\cI_j,h_{i-j}\}$ has at most $2(j-1)+1\le2N-1$ denominators if $j\ge1$. For $j=0$ it is bounded by a constant, because by~\eqref{eq:adh0} the coefficients of $h_i$ are multiplied by $-i\,k\cdot J^*$, and $\abs{k\cdot J^*}\le C$ for the harmonics $k$ of $h_i$. As $\rho\le1$ and $\eta\le1$, all these terms are at most $C\eta^{N+1}\rho^{-(2N-1)}$. Finally $\norm{X_\cI}_1\le2\sup_n\abs{J_n^*}\,\norm v_1\le C$, and $\norm{X_{\eta^j\cI_j}}_1\le C\eta^j\rho^{-2(j-1)-1}\le C\eta/\rho\le C$. This gives the last claim.
+\end{proof}
+
+\subsection{Confinement}\label{subsec:confine}
+Let $t_*\in(0,\infty]$ be the supremum of all $\tau$ such that $v(t)\in\Om$ for $\abs t<\tau$. We assume $\eta\le\rho^2$. For $\abs t<t_*$ we get from~\eqref{eq:chain} and Lemma~\ref{lem:integral}
+\[
+\abs{\cI(v(t))-\cI(v(0))}\le2C\eta+C\abs t\big(\eta\cdot\eta^{N+1}\rho^{-(2N-1)}+\eta^{N+3}\big)\le C\big(\eta+\abs t\,\eta^{N+2}\rho^{-(2N-1)}\big).
+\]
+With~\eqref{eq:convex} we obtain, with a constant $C'=C'(N,\la,C_0)$,
+\begin{equation}\label{eq:confine}
+\begin{aligned}
+\abs{J(t)-J^*}^2&=\abs{J(t)}^2-2\,\cI(v(t))+\abs{J^*}^2\\
+&\le\abs{J(0)-J^*}^2+C'\big(\eta+\abs t\,\eta^{N+2}\rho^{-(2N-1)}\big).
+\end{aligned}
+\end{equation}
+By~\eqref{eq:rhorange} $\abs{J(0)-J^*}^2\le2\rho^2$. Since $\rho\ge2\rho_0\ge2C\eps=2C\eta^{1/2}$, we have $\eta\le\rho^2$ and $C'\eta\le\frac1{16}\rho^2$, if the constant $C$ in the hypothesis $\rho_0\ge C\eps$ is chosen large enough. If moreover
+\[
+\abs t\le c\,\rho_0^{2N+1}\eta^{-N-2}=c\,\rho_0^{2N+1}\eps^{-2N-4}
+\]
+with $c\le1/(16C')$, then $C'\abs t\,\eta^{N+2}\rho^{-(2N-1)}\le C'c\,\rho_0^{2N+1}\rho^{-(2N-1)}\le\frac1{16}\rho^2$. So for these $t$, as long as $\abs t<t_*$,
+\[
+\abs{J(t)-J^*}^2\le\tfrac{17}8\rho^2<\tfrac94\rho^2 .
+\]
+As $\norm{v(t)}_1\le3<4$ for all times and $J(t)$ is continuous in $\ell^2$, the solution can leave $\Om$ only through $\abs{J-J^*}=\frac32\rho$. Hence $t_*>c\,\rho_0^{2N+1}\eps^{-2N-4}$.
+
+\subsection{The weighted sum}\label{subsec:weighted}
+Let $\abs t\le c\,\rho_0^{2N+1}\eps^{-2N-4}$. Then $\abs{J(t)-J(0)}\le\frac32\rho+\sqrt2\,\rho\le3\rho$, and by the Cauchy--Schwarz inequality
+\[
+\sum_{\abs n\le L}\ang n^2\abs{J_n(t)-J_n(0)}\le CL^{5/2}\rho .
+\]
+By~\eqref{eq:Laconst} $\abs{\La(v(t))-\La(v(0))}\le C\abs t\,\eta^{N+3}\le C\eta$, and $\cM(v)$ is conserved. As $\sum_n\ang n^2J_n=\cM+\La$, this gives
+\[
+\sum_{\abs n>L}\ang n^2J_n(t)\le\sum_{\abs n>L}\ang n^2J_n(0)+C\eta+CL^{5/2}\rho ,
+\]
+and therefore
+\[
+\sum_n\ang n^2\abs{J_n(t)-J_n(0)}\le2\sum_{\abs n>L}\ang n^2J_n(0)+C\eta+CL^{5/2}\rho .
+\]
+We use~\eqref{eq:compare} at the times $0$ and $t$, $\rho\le2A_L\rho_0$ and $\eta\le\eps\le\rho_0$, and get
+\[
+\sum_n\ang n^2\abs{I_n(t)-I_n(0)}\le C\eps^2\big(L^{5/2}A_L\rho_0+\sT'_L\big).
+\]
+With $A_L=A^{2L+1}$ this is Theorem~\ref{thm:stab}. With $A_L=A^L$ it is the first claim of Corollary~\ref{cor:odd}.\qed
+
+\subsection{The corollaries}\label{subsec:corollaries}
+The corollaries follow from Theorem~\ref{thm:stab} by a suitable choice of the parameters $N$, $L$ and $\rho_0$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:strip}, and of the second claim of Corollary~\ref{cor:odd}]
+Let $\abs{u_n(0)}\le\Gamma\eps e^{-a\abs n}$. There is $\Gamma_1\ge1$, depending on $\Gamma$ and $a$, with $\norm{u(0)}_1\le\eps_1:=\Gamma_1\eps$. We apply Theorem~\ref{thm:stab} with $\eps_1$ in place of $\eps$. In this proof $C$ may also depend on $M,a,\Gamma$. Since $M<2N+4$, we can choose $\vartheta\in(0,1)$ with
+\begin{equation}\label{eq:choiceth}
+2N+4-(2N+1)\vartheta>M .
+\end{equation}
+Let $L=\lceil\vartheta\log(1/\eps)/(2a)\rceil$, so that $e^{-2aL}\le\eps^\vartheta$. Then
+\[
+\sT_L\le C\Big(\sum_{\abs n>L}e^{-4a\abs n}\Big)^{1/2}\le Ce^{-2aL}\le C\eps^\vartheta,\qquad\sT_L'\le C\sum_{\abs n>L}\ang n^2e^{-2a\abs n}\le CL^2e^{-2aL}\le C\eps^\vartheta\log^2\tfrac1\eps .
+\]
+We take $\rho_0=C\eps^\vartheta$ with a large constant $C$. As $\vartheta<1$, the condition $\rho_0\ge\max(\sT_L,C\eps_1)$ is satisfied. By the choice of $L$ we have $2L+1\le3+\vartheta\log(1/\eps)/a$, and we get
+\[
+A^{2L+1}\rho_0\le C\eps^{\vartheta(1-\log A/a)} .
+\]
+The exponent is positive because $a>\log A$. So $A^{2L+1}\rho_0\le c$ for small $\eps$. The time in Theorem~\ref{thm:stab} is $c\,\rho_0^{2N+1}\eps_1^{-2N-4}\ge c\,\eps^{(2N+1)\vartheta-2N-4}\ge\eps^{-M}$ for small $\eps$ by~\eqref{eq:choiceth}, and the bound is
+\[
+C\eps^2\big(L^{5/2}\eps^{\vartheta(1-\log A/a)}+\eps^\vartheta\log^2\tfrac1\eps\big)\le C\eps^{2+\delta}
+\]
+for every positive $\delta<\vartheta(1-\log A/a)$. This proves Corollary~\ref{cor:strip}.
+
+In the odd case $A^{2L+1}$ is replaced by $A^L\le A\cdot\eps^{-\vartheta\log A/(2a)}$. So the exponent $\vartheta(1-\log A/a)$ is replaced by $\vartheta(1-\frac{\log A}{2a})$, which is positive if $a>\frac12\log A$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:entire}]
+Let $M$ and $\delta\in(0,1)$ be given. We choose $\vartheta\in(\delta,1)$, then $N\ge1$ so large that
+\[
+2N+4-(2N+1)\vartheta=(2N+1)(1-\vartheta)+3>M ,
+\]
+and then, with $A=6\sqrt5\,N$, a number $a>0$ so large that
+\begin{equation}\label{eq:choicea}
+\vartheta-(2+\vartheta)\frac{\log A}a>\delta .
+\end{equation}
+In this proof $C$ may depend on $\delta$, $M$ and $(\Gamma_{a'})_{a'>0}$. We use only the hypothesis $\abs{u_n(0)}\le\Gamma_ae^{-a\abs n}$ for this $a$, and $\norm{u(0)}_1\le\eps$. Let $L=\lceil(2+\vartheta)\log(1/\eps)/(2a)\rceil$, so that $e^{-2aL}\le\eps^{2+\vartheta}$. Then
+\[
+\sT_L\le C\eps^{-2}\Big(\sum_{\abs n>L}e^{-4a\abs n}\Big)^{1/2}\le C\eps^{-2}e^{-2aL}\le C\eps^\vartheta,\qquad\sT'_L\le C\eps^{-2}L^2e^{-2aL}\le C\eps^\vartheta\log^2\tfrac1\eps .
+\]
+We take $\rho_0=C\eps^\vartheta$ with a large constant $C$. As $\vartheta<1$, the condition $\rho_0\ge\max(\sT_L,C\eps)$ is satisfied. By the choice of $L$ we have $2L+1\le3+(2+\vartheta)\log(1/\eps)/a$, and we get
+\[
+A^{2L+1}\rho_0\le C\eps^{\vartheta-(2+\vartheta)\log A/a} ,
+\]
+and the exponent is larger than $\delta$ by~\eqref{eq:choicea}. So for small $\eps$ Theorem~\ref{thm:stab} applies. The time is at least $c\,\eps^{(2N+1)\vartheta-2N-4}\ge\eps^{-M}$, and the bound is at most
+\[
+C\eps^2\big(L^{5/2}\eps^{\vartheta-(2+\vartheta)\log A/a}+\eps^\vartheta\log^2\tfrac1\eps\big)\le C\eps^{2+\delta},
+\]
+because both exponents are larger than $\delta$.
+\end{proof}
+
+\begin{remark}\label{rem:exponent}
+In Corollary~\ref{cor:entire} no exponent $\delta>1$ is possible in general, if $M>3$. We give the proof, since it is short. Let
+\[
+k=\unit1+\unit2+\unit6-\unit0-\unit4-\unit5 .
+\]
+Since $0+4+5=1+2+6$ and $0+16+25=1+4+36$, we have $k\in\cR$. Let $\Phi$ be the map constructed in the proof of Lemma~\ref{lem:nf} for $F=0$ and $n_0=2$, let $H_\la\circ\Phi=\La+Z_4+R_6$, and put
+\[
+P(w)=\la\re\big(w_0w_4w_5\bar w_1\bar w_2\bar w_6\big),\qquad F=(P-R_6)\circ\Phi^{-1} .
+\]
+By the argument after~\eqref{eq:F} $F\in\cP(C_0)$ for some $C_0$, and $H_\la+F=(\La+Z_4+P)\circ\Phi^{-1}$.
+
+Let $\mathcal N=\{0,1,2,4,5,6\}$ and let $u(0)$ be the trigonometric polynomial with the coefficients $u_n(0)=\eps e^{-i\theta_n}$ for $n\in\mathcal N$ and $u_n(0)=0$ otherwise, where $k\cdot\theta=-\frac\pi2$. Then $\norm{u(0)}_1\le10\,\eps$ and $\abs{u_n(0)}\le e^{6a}\eps e^{-a\abs n}$ for all $a>0$. Let $w=\Phi^{-1}(u)$; it solves the equations with the Hamiltonian $\La+Z_4+P$. For $n\notin\mathcal N$ the action $\abs{w_n}^2$ is constant. For $n\in\mathcal N$ we write $w_n=\eps\sqrt{J_n}\,e^{-i\theta_n}$, $\psi=k\cdot\theta$ and $\mathsf j=(\prod_{n\in\mathcal N}J_n)^{1/2}$. Then $P=\la\eps^6\,\mathsf j\cos\psi$ and $\pa_{I_n}(\La+Z_4)=n^2+2\la\cM-\la I_n$. So \eqref{eq:actang}, $k\in\cR$ and $\abs k^2=6$ give, with the time $\si=-\la\eps^2t$, that $J=J(0)+pk$ with a real function $p$, and
+\[
+\frac{dp}{d\si}=-\eps^2\,\mathsf j\sin\psi,\qquad\frac{d\psi}{d\si}=k\cdot J(0)+6p-\eps^2\cos\psi\;k\cdot\pa_J\mathsf j .
+\]
+As $w(0)-u(0)=O(\eps^3)$, we have $J_n(0)=1+O(\eps^2)$, hence $k\cdot J(0)=O(\eps^2)$, and $\psi(0)=-\frac\pi2+O(\eps^2)$. Let $0\le\si\le\frac1{30\,\eps}$ and let $\eps$ be small. As long as $\abs p\le2\eps$, we have $\mathsf j=1+O(\eps)$, so that $\abs p\le\frac1{20}\eps$ and $\abs{\psi-\psi(0)}\le\si(\frac6{20}\eps+O(\eps^2))\le\frac12$; by continuity this holds on the whole interval. So $\sin\psi\le-\frac12$ and $\frac{dp}{d\si}\ge\frac14\eps^2$, and $p\ge\frac1{120}\eps$ at $\si=\frac1{30\,\eps}$. Since $\abs{u_n}^2-\abs{w_n}^2=O(\eps^4)$ at all times, $\abs{u_1}^2$ changes by at least $\frac1{200}\eps^3$ within the time $1/(30\abs\la\eps^3)$. For $\la>0$ the time $t$ is negative here; this is allowed in Corollary~\ref{cor:entire}.
+\end{remark}
+
+\section{All data in \texorpdfstring{$H^1$}{H1}: proof of Theorem~\ref{thm:first}}\label{sec:first}
+
+We use the setting of Section~\ref{subsec:scaling} with $N=0$. So $h=h_0+\eta h_1$ with a real resonant $h_1=Z_6\in\cP_3$, and the remainder in~\eqref{eq:scaled} is $\eta^3R_\eps$. $C$ denotes constants which depend only on $\la$ and $C_0$. By~\eqref{eq:harmonic} $\{J_n,f\}=-ik_nf$ if $f$ has harmonic $k$. In particular $\{J_n,h_0\}=0$, and~\eqref{eq:chain} gives
+\begin{equation}\label{eq:Jdot}
+\frac{dJ_n}{dt}=\eta^2\{J_n,h_1\}(v)+\eta^3\{J_n,R_\eps\}(v),\qquad\sum_n\ang n^2\abs{\{J_n,R_\eps\}}\le\norm v_1\,\norm{X_{R_\eps}}_1\le C .
+\end{equation}
+
+\subsection{High modes}\label{subsec:high}
+A resonant sextuple is a pair $(n,m)\in\Z^3\times\Z^3$ with $\sum n_i=\sum m_i$ and $\sum n_i^2=\sum m_i^2$. We count its six indices with multiplicity.
+
+\begin{lemma}\label{lem:sextuple}
+Let $L\ge15$ and $L_1=\sqrt{L+1}-1$. Let $(n,m)$ be a resonant sextuple whose harmonic $k=k(n,m)$ satisfies $k_l\ne0$ for some $l$ with $\abs l>L$. Then at least three of the six indices have modulus larger than $L_1$.
+\end{lemma}
+
+\begin{proof}
+We have $L_1\ge3$ and $L=L_1^2+2L_1\ge5L_1$. As $k_l\ne0$, $l$ is one of the six indices. Suppose that at most two of the indices have modulus larger than $L_1$; $l$ is one of them.
+
+If $l$ is the only one, then $\abs l\le5L_1\le L$ by the momentum condition, a contradiction. So there is exactly one other such index $q$.
+
+If $l$ and $q$ are on the same side (both among the $n_i$ or both among the $m_i$), then $l^2+q^2$ is at most the sum of the squares on the other side, $l^2+q^2\le3L_1^2$, and $\abs l\le\sqrt3L_1<L$, a contradiction.
+
+Let $l$ and $q$ be on opposite sides. The other four indices, two on each side, have modulus at most $L_1$. So $l-q=x$ and $l^2-q^2=y$ with $\abs x\le4L_1$ and $\abs y\le2L_1^2$. If $x=0$, then the contributions of $l$ and $q$ to $k$ cancel, and no other index is equal to $l$; so $k_l=0$, a contradiction. If $x\ne0$, then $l+q=y/x$ and
+\[
+\abs l\le\frac12\Big(\abs x+\frac{\abs y}{\abs x}\Big)\le\frac12\max_{1\le z\le4L_1}\Big(z+\frac{2L_1^2}z\Big)=\max\big(\tfrac12+L_1^2,\ \tfrac94L_1\big)\le L ,
+\]
+because the function in the maximum is convex. This is again a contradiction.
+\end{proof}
+
+\begin{lemma}\label{lem:high}
+For $L\ge15$ and $\norm v_1\le3$
+\[
+\sum_{\abs n>L}\ang n^2\,\abs{\{J_n,h_1\}(v)}\le CL^{-1/4}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $c(n,m)$ be the coefficients of $h_1$. The left side is at most
+\[
+\sum_{(n,m)}\abs{c(n,m)}\Big(\sum_{\abs l>L}\ang l^2\abs{k_l(n,m)}\Big)\prod_{i=1}^3\abs{v_{n_i}}\abs{v_{m_i}}
+\]
+with the sum over all resonant sextuples. Only those contribute for which $k_l\ne0$ for some $\abs l>L$. For such a sextuple let $l_1,l_2,l_3$ be three of its indices, such that $l_1$ has the largest modulus, $l_2$ the second largest and $l_3$ the third largest. By Lemma~\ref{lem:sextuple} $\abs{l_3}>L_1$. By the momentum condition $\abs{l_1}\le5\abs{l_2}$, so
+\[
+\sum_l\ang l^2\abs{k_l}\le6\ang{l_1}^2\le30\,\ang{l_1}\ang{l_2}.
+\]
+We sum over the finitely many possibilities for the positions of $l_1,l_2,l_3$ in $(n,m)$. For fixed values of the four indices other than $l_1,l_2$ the momentum condition determines $l_1$ from $l_2$, and the Cauchy--Schwarz inequality gives the factor $\norm v_1^2$ for the sum over $l_2$. So the left side is at most
+\[
+C\norm v_1^2\ \Big(\sum_{\abs l>L_1}\abs{v_l}\Big)\Big(\sum_l\abs{v_l}\Big)^3\le C\norm v_1^6\Big(\sum_{\abs l>L_1}\ang l^{-2}\Big)^{1/2}\le CL_1^{-1/2}\le CL^{-1/4}.\qedhere
+\]
+\end{proof}
+
+By~\eqref{eq:Jdot} and Lemma~\ref{lem:high}, for every solution with $\norm{u(0)}_1\le\eps$ and for $\abs t\le S\eta^{-2}$, $L\ge15$,
+\begin{equation}\label{eq:hightail}
+\sum_{\abs n>L}\ang n^2\abs{J_n(t)-J_n(0)}\le CS\big(L^{-1/4}+\eta\big).
+\end{equation}
+
+\subsection{Compactness}\label{subsec:compact}
+Suppose that the first claim of Theorem~\ref{thm:first} is false. Then there are $\delta>0$, a sequence $\eps_j\to0$, solutions $u^j$ with $\norm{u^j(0)}_1\le\eps_j$ and times $\abs{t_j}\le S\eps_j^{-4}$ with
+\[
+\sum_n\ang n^2\babs{\abs{u^j_n(t_j)}^2-\abs{u^j_n(0)}^2}\ge\delta\eps_j^2 .
+\]
+Let $v^j$ be the corresponding solutions in the coordinates of Section~\ref{subsec:scaling}, $\eta_j=\eps_j^2$, and
+\[
+J^j(s)=J(v^j(t)),\qquad s=\eta_j^2t\in[-S,S],\qquad s_j=\eta_j^2t_j .
+\]
+By~\eqref{eq:compare} $\sum_n\ang n^2\abs{J^j_n(s_j)-J^j_n(0)}\ge\frac\delta2$ for large $j$. By~\eqref{eq:hightail} we can fix $L$ such that for large $j$ the part of this sum with $\abs n>L$ is at most $\frac\delta4$. So for large $j$
+\begin{equation}\label{eq:lowmodes}
+\sum_{\abs n\le L}\ang n^2\abs{J^j_n(s_j)-J^j_n(0)}\ge\frac\delta4 .
+\end{equation}
+We show that a subsequence of $J^j$ converges uniformly on $[-S,S]$ in $\ell^1(\Z)$ to a constant. This contradicts~\eqref{eq:lowmodes}.
+
+\emph{Step 1: compactness.} We decompose $h_1=\sum_kh_1^k$, where $h_1^k$ is the sum of all terms of $h_1$ with harmonic $k$; here $k\in\cR$ and $\abs k_1\le6$. For $\norm v_1\le3$
+\begin{equation}\label{eq:sumharm}
+\sum_k\Big(\sum_n\ang n\abs{k_n}\Big)\abs{h_1^k(v)}\le C .
+\end{equation}
+Indeed, the left side is at most $C$ times the sum of $(\sum_i\ang{n_i}+\sum_i\ang{m_i})\prod_i\abs{v_{n_i}}\abs{v_{m_i}}$ over all $(n,m)$ with $\sum n_i=\sum m_i$, and this is bounded by $C\norm v_1\,(\sum_l\abs{v_l}^2)^{1/2}(\sum_l\abs{v_l})^4$. By~\eqref{eq:Jdot}
+\begin{equation}\label{eq:Jslow}
+\frac{dJ^j}{ds}=\sum_kc_k^j(s)\,k+\eta_j\{J,R_{\eps_j}\}(v^j),\qquad c_k^j(s)=-i\,h_1^k(v^j) .
+\end{equation}
+By~\eqref{eq:sumharm} and~\eqref{eq:Jdot} the functions $J^j:[-S,S]\to\ell^1$ are Lipschitz continuous with a common constant, and $\sum_n\ang n^2J^j_n(s)\le9$. The set $\{x\in\ell^1:\sum_n\ang n^2\abs{x_n}\le9\}$ is compact in $\ell^1$. By the theorem of Arzel\`a and Ascoli a subsequence, which we denote again by $J^j$, converges uniformly on $[-S,S]$ in $\ell^1$ to a Lipschitz function $J^\infty$.
+
+\emph{Step 2: the limit equation.} Only countably many $k$ occur, and $\abs{c^j_k}\le C$. After passing to a subsequence, $c_k^j\to c_k^\infty$ weakly-$*$ in $L^\infty(-S,S)$ for every $k$. By~\eqref{eq:sumharm} the sum of $\abs k_1\abs{c_k^j}$ over all $k$ is at most $C$, and the sum over those $k$ whose support is not contained in $[-l,l]$ is at most $C/l$. These bounds define closed convex conditions for every finite set of indices $k$, so they hold for the limits $c_k^\infty(s)$ for almost every $s$. For given $l$ there are only finitely many $k\in\cR$ with $\abs k_1\le6$ and support in $[-l,l]$. So we can pass to the limit in the integrated form of~\eqref{eq:Jslow} and get
+\[
+J^\infty(s_2)-J^\infty(s_1)=\int_{s_1}^{s_2}\sum_kc_k^\infty(s)\,k\,ds\qquad(-S\le s_1\le s_2\le S),
+\]
+where $\sum_k\abs k_1\abs{c_k^\infty(s)}\le C$ for almost every $s$. Hence
+\begin{equation}\label{eq:limiteq}
+\frac{dJ^\infty}{ds}(s)=\sum_kc_k^\infty(s)\,k\qquad\text{for almost every }s\in(-S,S).
+\end{equation}
+
+\emph{Step 3: non-resonant harmonics average out.} Each $h_1^k$ is in $\cP_3$ with $\abs{h_1^k}\le\abs{h_1}\le C$ and is invariant under the flow of $\La$. By~\eqref{eq:chain} and~\eqref{eq:adh0} we have along $v^j$
+\[
+\frac d{ds}h_1^k=\eta_j^{-2}\big\{h_1^k,\ \eta_jh_0+\eta_j^2h_1+\eta_j^3R_{\eps_j}\big\}=-\frac{i\la}{\eta_j}\,(k\cdot J^j)\,h_1^k+O(1).
+\]
+We multiply by $\eta_j\zeta$ with $\zeta\in C^1_c(-S,S)$, integrate over $s$, and integrate by parts on the left. This gives $\int\zeta\,(k\cdot J^j)\,h_1^k(v^j)\,ds=O(\eta_j)$. As $k\cdot J^j\to k\cdot J^\infty$ uniformly, we obtain $\int\zeta\,(k\cdot J^\infty)\,c_k^\infty\,ds=0$ for all $\zeta$. Hence
+\begin{equation}\label{eq:offres}
+c_k^\infty(s)=0\qquad\text{for almost every $s$ with }k\cdot J^\infty(s)\ne0 .
+\end{equation}
+
+\emph{Step 4: convexity.} The function $k\cdot J^\infty$ is Lipschitz continuous. So its derivative $k\cdot\frac{dJ^\infty}{ds}$ vanishes at almost every point of the set $\{k\cdot J^\infty=0\}$. There are only countably many $k$. So by~\eqref{eq:offres} for almost every $s$ the following holds for all $k$ simultaneously: $c_k^\infty(s)=0$ or $k\cdot\frac{dJ^\infty}{ds}(s)=0$. By~\eqref{eq:limiteq}
+\[
+\Big|\frac{dJ^\infty}{ds}(s)\Big|^2=\sum_kc_k^\infty(s)\ k\cdot\frac{dJ^\infty}{ds}(s)=0\qquad\text{for almost every }s ,
+\]
+and $J^\infty$ is constant. So $J^j(s_j)-J^j(0)\to0$ in $\ell^1$, which contradicts~\eqref{eq:lowmodes}. This proves the first claim of Theorem~\ref{thm:first}.
+
+For the second claim let $\mathsf w(S,\eps)$ be the double supremum in the first claim. There are numbers $\eps_1>\eps_2>\dots$ with $\eps_p\to0$ and $\mathsf w(p,\eps)\le1/p$ for $0<\eps\le\eps_p$. We put $S(\eps)=p$ for $\eps_{p+1}<\eps\le\eps_p$.\qed
+
+\begin{remark}
+The convexity is used in Step~4 through the fact that the frequencies of $h_0$ are $-\la J_n$ up to a common constant: the harmonic $k$ is resonant exactly if $k\cdot J=0$, and the motion caused by $k$ has the direction $k$.
+\end{remark}
+
+\section{Instability: the perturbation and the slow system}\label{sec:perturbation}
+
+Sections~\ref{sec:perturbation}--\ref{sec:end} contain the proof of Theorem~\ref{thm:instab}. The strategy is described in Section~\ref{subsec:ideas}. In these sections $C$ and $c$ are positive \emph{absolute} constants, $C_B$ denotes constants which depend only on $B$, and $C_\la$ constants which depend only on $\la$; they may change from line to line.
+
+\subsection{The perturbation}\label{subsec:perturbation}
+
+\emph{Modes.} Let $B\ge2$ and $m\ge4$ be integers. The \emph{chain} consists of the frequencies $2i+2$ with $0\le i\le5m+4$. We call $i$ the position in the chain and write $i=5j+r$ with $0\le j\le m$, $0\le r\le4$; $j$ is the number of the block. The \emph{pendulum frequencies} are $1,3,5,7$. For a polynomial $\fp(z)=\sum\fp_iz^i$ of degree at most $5m+4$ let $[\fp]$ be the integer or real vector with the entry $\fp_i$ at the chain frequency $2i+2$ and with all other entries $0$. We define
+\begin{equation}\label{eq:vectors}
+\begin{aligned}
+k_P&=-\unit1+3\,\unit3-3\,\unit5+\unit7,\\
+k_i&=[z^i(z-1)^3(Bz^5-1)],\quad0\le i\le5m-4&&\text{(\emph{locks})},\\
+Y_\iota&=[z^{5m+\iota-1}(z-1)^3],\quad\iota=1,2&&\text{(\emph{couplings}, in the last block $j=m$)}.
+\end{aligned}
+\end{equation}
+All these vectors are in $\cR$: if a polynomial $\fp$ is divisible by $(z-1)^3$, then $\sum_i\fp_ii^s=0$ for $s=0,1,2$, and the frequencies are affine functions of $i$. The four and four non-zero coefficients of $-(z-1)^3$ and $Bz^5(z-1)^3$ are at different places, so
+\begin{equation}\label{eq:sizesk}
+\abs{k_P}_1=\abs{Y_\iota}_1=8,\qquad\abs{k_P}^2=\abs{Y_\iota}^2=20,\qquad\abs{k_i}_1=8(B+1).
+\end{equation}
+
+\emph{Monomials.} For $k\in\cR$ let
+\[
+w^{[k]}=\prod_{k_n>0}\bar w_n^{\,k_n}\prod_{k_n<0}w_n^{-k_n},\qquad I^{[k]}=\prod_nI_n^{\abs{k_n}},\qquad\text{so that}\quad w^{[k]}=\big(I^{[k]}\big)^{1/2}e^{ik\cdot\theta}
+\]
+for $w_n=\sqrt{I_n}e^{-i\theta_n}$. Put
+\begin{equation}\label{eq:Wm}
+\cW_{B,m}=\big(\im w^{[k_P]}\big)^2\Big(1+B^{-50Bm}\sum_{\iota=1,2}\re\big((w^{[Y_\iota]})^2\big)\Big)+\sum_{i=0}^{5m-4}\big(\im w^{[k_i]}\big)^2
+\end{equation}
+and
+\begin{equation}\label{eq:P}
+P(w)=\la\sum_{B\ge2}\ \sum_{m\in\{2^B,2^{B+1},2^{B+2},\dots\}}\abs{w_{n_{B,m}}}^2\,\cW_{B,m}(w),\qquad n_{B,m}=m+2B+1 .
+\end{equation}
+
+The \emph{switch frequencies} $n_{B,m}$ are odd and at least $9$. They are pairwise different: suppose that $2^s+2B=2^{s'}+2B'$ with $s\ge B$, $s'\ge B'$. If $s=s'$, then $B=B'$. If $s<s'$, then $2B=2^{s'}-2^s+2B'\ge2^s+4>2s$, which contradicts $B\le s$. So a monomial of $P$ determines $(B,m)$, because $n_{B,m}$ is its only odd frequency larger than $7$, and then its other frequencies determine the term of~\eqref{eq:Wm} from which it comes. Since $(\im\zeta)^2=\frac14(2\abs\zeta^2-\zeta^2-\bar\zeta^2)$ and $\re(\zeta^2)=\frac12(\zeta^2+\bar\zeta^2)$, all coefficients of $P$ are bounded by $\abs\la$. The function $P$ is real, contains only resonant monomials with zero momentum, and starts with the degree $18$. By Section~\ref{subsec:poly} $P$ is real analytic on a ball of $H^1$, and $X_P$ is real analytic from this ball to $H^1$.
+
+\emph{Definition of $F$.} Let $\Phi$ be the map constructed in the proof of Lemma~\ref{lem:nf} for $F=0$ and $n_0=2$. It is the time one map of the flow of $X_\chi$ for one real $\chi\in\cP_2$ with $\abs\chi\le\frac12\abs\la$, and $H_\la\circ\Phi=\La+Z_4+R_6$. We put
+\begin{equation}\label{eq:F}
+F=(P-R_6)\circ\Phi^{-1},\qquad\text{so that}\quad H_\la+F=(\La+Z_4+P)\circ\Phi^{-1}.
+\end{equation}
+Then $F\in\cP(C_0)$ for some $C_0=C_0(\la)$. Indeed, if $G\in\cP_j$, then the part of degree $2(j+s)$ of $G\circ\Phi^{\pm1}$ is $\frac{(\pm1)^s}{s!}\ad_\chi^sG$, and by~\eqref{eq:polybracket} its coefficients are at most
+\[
+\frac1{s!}\prod_{i=0}^{s-1}4(j+i)\abs\chi\cdot\abs G=\binom{j+s-1}s(4\abs\chi)^s\abs G\le2^j(8\abs\chi)^s\abs G .
+\]
+We apply this to the quartic part of $H_\la$ and to $\{\La,\chi\}\in\cP_2$; as $\La\circ\Phi-\La=\sum_{s\ge1}\frac1{s!}\ad_\chi^{s-1}\{\La,\chi\}$, the part of $R_6$ of degree $2l$ has coefficients at most $C_\la^l$. Then we apply it with $\Phi^{-1}$ to the parts of $P-R_6$. So the part of $F$ of degree $2l$ is in $\cP_l$ with coefficients at most $C_0^l$. $F$ is real, because $\chi$, $P$ and $R_6$ are real, and its series starts with degree $6$. The argument uses of $P$ only that it is real and that its part of degree $2l$ is in $\cP_l$ with coefficients at most $C_\la^l$ for $l\ge3$ and vanishes for $l\le2$.
+
+If $w(t)$ is a solution of the system with the Hamiltonian $\La+Z_4+P$ which is small in $H^1$, then $u=\Phi(w)$ is a solution of the system with the Hamiltonian $H_\la+F$.
+
+\emph{$F$ is not local.} As $P$ starts with the degree $18$, the part of degree $6$ of $F$ is that of $-R_6$, and this is $-\frac12\{P_4+Z_4,\chi\}$ with the quartic part $P_4$ of $H_\la$. For $n\ne0$ the monomial $\abs{w_0}^4\abs{w_n}^2$ arises in this bracket only from the monomials $w_0^2\bar w_n\bar w_{-n}$ and $\bar w_0^2w_nw_{-n}$, by the contraction of the index $-n$. They have the coefficient $\la$ in $P_4$ and the coefficients $-\frac{i\la}{2n^2}$ and $\frac{i\la}{2n^2}$ in $\chi$. So the coefficient of $\abs{w_0}^4\abs{w_n}^2$ in $F$ is $\frac{\la^2}{2n^2}$. For an equation of the form~\eqref{eq:local} it does not depend on $n$.
+
+\subsection{The slow system}\label{subsec:slow}
+Let $a>0$ be given. \emph{From now on $B$ is fixed,}
+\begin{equation}\label{eq:B}
+B=\lfloor e^{20a}\rfloor+2,\qquad a'=\tfrac1{20}\log B>a ,
+\end{equation}
+while $m\in\{2^B,2^{B+1},\dots\}$ is a large parameter, and
+\[
+\ka=B^{-m}.
+\]
+We write ``$m\ge m_0$'' for: $m$ is sufficiently large depending on $B$. Let $\nst=n_{B,m}$ and
+\[
+\cA=\{1,3,5,7\}\cup\{2,4,\dots,10m+10\}\cup\{\nst\}.
+\]
+The space $\{w:w_n=0\text{ for all }n\notin\cA\}$ is invariant under the flow of $\La+Z_4+P$, because the other switch frequencies are not in $\cA$, so that all other terms of~\eqref{eq:P} vanish there to second order. On this space $P=\la\abs{w_{\nst}}^2\cW_{B,m}(w)$, and $I_{\nst}$ is constant. For $n\in\cA$ we put
+\begin{equation}\label{eq:slowvar}
+I_n=\eps^2J_n,\qquad\si=-\la\eps^2t,\qquad\varphi_n=\theta_n+\frac{n^2+2\la\cM}{\la\eps^2}\,\si,\qquad\sW=\frac P{\la\eps^4}.
+\end{equation}
+Since $\pa_{I_n}(\La+Z_4)=n^2+2\la\cM-\la I_n$, and $\cM$ is constant along the solutions, the equations~\eqref{eq:actang} become
+\begin{equation}\label{eq:slow}
+\frac{d\varphi_n}{d\si}=\frac{\pa\sH}{\pa J_n},\qquad\frac{dJ_n}{d\si}=-\frac{\pa\sH}{\pa\varphi_n},\qquad\sH=\tfrac12\abs J^2-\sW(J,\varphi).
+\end{equation}
+Here we used that $\sW$ depends on the angles only through $k\cdot\theta$ with $k\in\cR$, and $k\cdot\varphi=k\cdot\theta$ for $k\in\cR$. With $b=B^{-50Bm}=\ka^{50B}$ and with~\eqref{eq:sizesk} we have
+\begin{equation}\label{eq:W}
+\begin{aligned}
+\sW={}&J_{\nst}\eps^{14}J^{[k_P]}\sin^2(k_P\cdot\varphi)\Big[1+b\,\eps^{16}\sum_{\iota=1,2}J^{[Y_\iota]}\cos(2Y_\iota\cdot\varphi)\Big]\\
+&+J_{\nst}\eps^{16B+14}\sum_{i=0}^{5m-4}J^{[k_i]}\sin^2(k_i\cdot\varphi).
+\end{aligned}
+\end{equation}
+The coupling constant $\la$ does not occur in~\eqref{eq:slow}. For $\la>0$ the slow time $\si$ runs backwards; this will not matter. From now on $J$ and $\varphi$ denote the components with frequencies in $\cA\setminus\{\nst\}$, and the constant $J_{\nst}$ is a parameter.
+
+\section{Linear algebra of the chain, parameters, reduction}\label{sec:reduction}
+
+\subsection{Linear algebra}\label{subsec:chain}
+We write vectors on the chain as functions $x(i)$ of the position $0\le i\le5m+4$, i.e.\ as elements of $\R^{5m+5}$. For $y=(y_0,\dots,y_4)\in\R^5$ let $\ch y$ be the chain vector
+\[
+\ch y(5j+r)=B^{-j}y_r .
+\]
+Let $\cQ$ be the space of the chain vectors which are given by a polynomial in $i$ of degree at most $2$, and
+\[
+\begin{gathered}
+y^{(1)}=(-1,3,-3,1,0),\qquad y^{(2)}=(0,-1,3,-3,1),\qquad\cT=\spn\{(1)_r,(r)_r,(r^2)_r\}\subset\R^5,\\
+V=\spn\{k_i:0\le i\le5m-4\},\qquad U=\{\ch y:\ y\in\spn(y^{(1)},y^{(2)})\}.
+\end{gathered}
+\]
+Note that $\spn(y^{(1)},y^{(2)})$ is the orthogonal complement of $\cT$ in $\R^5$.
+
+\begin{lemma}\label{lem:chain}
+\emph{(a)} The vectors $k_i$ are linearly independent, $V\perp U$, and $V\oplus U$ is the orthogonal complement of $\cQ\oplus\{\ch y:y\in\cT\}$ in $\R^{5m+5}$. In particular $Y_1,Y_2\in V\oplus U$, and $\ch{(1,1,1,1,1)}\perp V\oplus U$.
+
+\emph{(b)} $\ka^{46}\abs Q^2\le\sum_i(k_i\cdot Q)^2\le64(B+1)^2\abs Q^2$ for $Q\in V$.
+
+\emph{(c)} For $X=\ch y\in U$ we have $\abs X=\Sigma_m\abs y$ with $1\le\Sigma_m^2:=\sum_{j=0}^mB^{-2j}\le\frac43$, and $Y_\iota\cdot X=\ka\,y^{(\iota)}\cdot y$. The map $X\mapsto(Y_1\cdot X,Y_2\cdot X)$ from $U$ to $\R^2$ is bijective, and its inverse has norm at most $C/\ka$.
+\end{lemma}
+
+\begin{proof}
+(a) Let $(\sD x)(i)=x(i+1)$ be the shift. Then $[z^i\fp(z)]\cdot x=(\fp(\sD)x)(i)$ for every polynomial $\fp$ for which both sides are defined. So $x\perp V$ if and only if $(\sD-1)^3(B\sD^5-1)x=0$ at the positions $0,\dots,5m-4$. This is a linear recurrence of order $8$ for $5m+5$ numbers, and its space of solutions has dimension $8$. It contains $\cQ$, since $(\sD-1)^3$ annihilates $\cQ$, and it contains all $\ch y$, $y\in\R^5$, since $B\sD^5\ch y=\ch y$. If a polynomial $f$ of degree at most $2$ satisfies $B\,f(i+5)=f(i)$ for $0\le i\le5m-1$, then it does so for all $i$, and comparing the leading coefficients we get $f=0$, as $B\ne1$. So the sum of $\cQ$ and $\{\ch y:y\in\R^5\}$ is direct and has dimension $3+5=8$. Hence
+\[
+V^\perp=\cQ\oplus\{\ch y:y\in\R^5\},\qquad\dim V=5m-3,
+\]
+and the $5m-3$ vectors $k_i$ are linearly independent. In particular $U\subset V^\perp$. For $y\perp\cT$ we have $\ch y\cdot\ch{(y')}=\Sigma_m^2\,y\cdot y'=0$ for $y'\in\cT$, and $\ch y\cdot(f(i))_i=\sum_jB^{-j}\sum_ry_rf(5j+r)=0$ for every polynomial $f$ of degree at most $2$. So $V\oplus U$ is orthogonal to $\cQ\oplus\{\ch y:y\in\cT\}$, and the dimensions add up: $(5m-3)+2+3+3=5m+5$. Finally $Y_\iota\perp\cQ$, since $Y_\iota$ belongs to a multiple of $(z-1)^3$, and $Y_\iota\cdot\ch{(y')}=\ka\,y^{(\iota)}\cdot y'=0$ for $y'\in\cT$, since $Y_\iota$ has the entries $y^{(\iota)}$ in the block $j=m$.
+
+(b) The Gram matrix $\Gram=(k_i\cdot k_{i'})$ is a positive definite integer matrix, so $\det\Gram\ge1$. In the matrix with the rows $k_i$ the sums of the absolute values of the entries of every row and of every column are at most $8(B+1)$. So the eigenvalues of $\Gram$ are at most $64(B+1)^2$, and the smallest one is at least
+\[
+(8(B+1))^{-2(5m-4)}\ge(8(B+1))^{-10m}\ge\ka^{46},
+\]
+because $\log(8(B+1))/\log B$ is decreasing in $B$ and smaller than $4.6$ for $B=2$. For $Q=\sum_ic_ik_i$ and $c=(c_i)$ we have $\sum_i(k_i\cdot Q)^2=\abs{\Gram c}^2$ and $\abs Q^2=c\cdot\Gram c$. This gives the claim.
+
+(c) The first claims are immediate. The Gram matrix of $y^{(1)},y^{(2)}$ is $\begin{pmatrix}20&-15\\-15&20\end{pmatrix}$ with the eigenvalues $5$ and $35$. So $\sum_\iota(y^{(\iota)}\cdot y)^2\ge5\abs y^2$ for $y\in\spn(y^{(1)},y^{(2)})$, and
+\[
+\abs X=\Sigma_m\abs y\le\Sigma_m\,5^{-1/2}\,\ka^{-1}\Big(\sum_{\iota=1,2}(Y_\iota\cdot X)^2\Big)^{1/2}.\qedhere
+\]
+\end{proof}
+
+\subsection{Parameters}\label{subsec:parameters}
+We collect the parameters in the order in which they are chosen. The numerical values are not important; what matters are the inequalities~\eqref{eq:parineq} and those stated later at the places where they are used.
+\begin{itemize}
+\item $B$ is given by~\eqref{eq:B}. The following exponents depend only on $B$:
+\[
+M_*=20B,\qquad\beta=50B,\qquad M_0=2M_*+1=40B+1,\qquad M_1=300B .
+\]
+The number $\beta$ is the exponent in $b=\ka^\beta$. So the factor $50$ in~\eqref{eq:Wm} is an absolute constant, chosen before $a$ and $\eps$, and $F$ is one fixed function.
+\item $\rad=\frac1{16}$ and $E=\frac12\rad^2$.
+\item $c_1,c_2>0$ and $C_2$ are absolute constants which are fixed in Lemma~\ref{lem:splitting}, in Section~\ref{subsec:step1} and in~\eqref{eq:C2}. Then $m_0=m_0(B)$ is fixed.
+\item Given a small $\eps>0$, we choose $m\in\{2^B,2^{B+1},\dots\}$ with
+\begin{equation}\label{eq:epskappa}
+m\,\frac{\log B}{80}\le\log\frac1\eps\le m\,\frac{\log B}{40},\qquad\text{i.e.}\quad\ka^{1/40}\le\eps\le\ka^{1/80}.
+\end{equation}
+This is possible because the quotient of the two bounds for $m$ is $2$, and $m\to\infty$ as $\eps\to0$.
+\item $J_{\nst}=B^{-\nst/10}=\ka^{1/10}B^{-(2B+1)/10}$ and $\mu=J_{\nst}\eps^{14}$. So $\ka^{1/2}\le\mu\le\ka^{1/4}$ for $m\ge m_0$.
+\item $\nu=b\,\eps^{16}\ka^8$. So $\ka^{\beta+9}\le\nu\le\ka^{\beta+8}$.
+\item $\rho_1=\pi/(16(B+1))$, $c_*=\ka^{M_*}$ and $\rho_Q=(24\,\nu\sqrt\mu/c_*)^{1/2}$.
+\item $\ell=\ka^{-M_1}$ and $N_0=\lceil(c_2\,\ka\,\nu\sqrt\mu)^{-1}\rceil$.
+\end{itemize}
+For $m\ge m_0$ these choices imply
+\begin{equation}\label{eq:parineq}
+\nu\le\ka^{20},\qquad\rho_Q^2\le\ka^{20}c_*,\qquad\nu\sqrt\mu\le\rho_Q^2,\qquad c_*^2\le\mu,\qquad\nu\sqrt\mu\ge\ka^{\beta+10}.
+\end{equation}
+For the second inequality note that $\rho_Q^2/c_*=24\,\nu\sqrt\mu\,\ka^{-2M_*}\le24\,\ka^{\beta+8-40B}=24\,\ka^{10B+8}$.
+
+The meaning of the main parameters is the following: $\sqrt\mu$ is the frequency of the pendulum, $\ka$ is the frequency of the phases in the coupling, $\nu$ is the relative size of the coupling, $\rho_Q$ is the precision with which the locks confine, $\ell$ is the distance in $U$ between two crossings, and $N_0$ is the number of crossings.
+
+\subsection{Reduction and truncation}\label{subsec:truncation}
+Let $J^0$ be the vector which is $1$ at the pendulum frequencies and equal to $\ch{(1,1,1,1,1)}$ on the chain; so $J^0_n=B^{-j}\in[\ka,1]$ at the position $5j+r$. Let
+\[
+\bH=V\oplus U\oplus\R k_P .
+\]
+By Lemma~\ref{lem:chain} $J^0\perp V\oplus U$, and $J^0\cdot k_P=-1+3-3+1=0$; so $J^0\perp\bH$. In~\eqref{eq:W} the angles enter only through $k\cdot\varphi$ with $k\in\{k_P,Y_1,Y_2,k_0,\dots,k_{5m-4}\}\subset\bH$. So $\frac{dJ}{d\si}\in\bH$, and the affine space $J^0+\bH$ is invariant. We write $J=J^0+p$ with $p\in\bH$, and let $x$ be the orthogonal projection of $\varphi$ to $\bH$. Then $\frac12\abs J^2=\frac12\abs{J^0}^2+\frac12\abs p^2$, and
+\begin{equation}\label{eq:reduced}
+\frac{dx}{d\si}=\pa_p\sH,\qquad\frac{dp}{d\si}=-\pa_x\sH,\qquad\sH(p,x)=\tfrac12\abs p^2-\sW(J^0+p,x)\qquad\text{on }\bH\times\bH .
+\end{equation}
+We use the coordinates
+\[
+x=Q+X+\frac q{20}\,k_P,\qquad p=p_V+p_U+\vpi k_P,\qquad Q,p_V\in V,\quad X,p_U\in U,\quad q,\vpi\in\R .
+\]
+So $q=k_P\cdot x$, and for $v=\dot Q+\dot X+\frac{\dot q}{20}k_P$
+\[
+p\cdot v=p_V\cdot\dot Q+p_U\cdot\dot X+\vpi\dot q,\qquad\abs p^2=\abs{p_V}^2+\abs{p_U}^2+20\,\vpi^2,\qquad\abs v^2=\abs{\dot Q}^2+\abs{\dot X}^2+\tfrac1{20}\dot q^2 .
+\]
+We write $x=(Q,X,q)$ and $v=(\dot Q,\dot X,\dot q)$. At the pendulum frequencies $1,3,5,7$ the vector $J$ is $(1-\vpi,1+3\vpi,1-3\vpi,1+\vpi)$. Hence $J^{[k_P]}=(1-\vpi^2)(1-9\vpi^2)^3$.
+
+\emph{Truncation.} Let $\Up\in C^\infty(\R,[\frac14,4])$ have bounded derivatives, with $\Up(r)=r$ on $[\frac12,2]$. In~\eqref{eq:W} we replace $J_n$ by $J^0_n\Up(J_n/J^0_n)$ and keep the names $\sW$ and $\sH$. We shall see in Section~\ref{subsec:orbitbounds} that the orbit which we construct stays in the region where the truncation has no effect. We write $\sW=\sW_P+\sW_L$,
+\begin{equation}\label{eq:WPWL}
+\begin{aligned}
+\sW_P&=\mu\,\sm(\vpi)\Big(1+\nu\sum_{\iota=1,2}\sA_\iota(p)\cos2\psi_\iota(x)\Big)\sin^2q,\\
+\sW_L&=\sum_{i=0}^{5m-4}\mu_i(p)\sin^2(k_i\cdot Q),\qquad\psi_\iota(x)=Y_\iota\cdot(Q+X).
+\end{aligned}
+\end{equation}
+Here $\sm=J^{[k_P]}$, $\sA_\iota=\ka^{-8}J^{[Y_\iota]}$ and $\mu_i=J_{\nst}\eps^{16B+14}J^{[k_i]}$, all with the truncation. $\sm$ depends only on $\vpi$, and $\sA_\iota$ and $\mu_i$ depend only on $p_V+p_U$. We used $k_i\in V$ and $Y_\iota\in V\oplus U$.
+
+\begin{lemma}\label{lem:Wbounds}
+For $m\ge m_0$ and all $p,x\in\bH$ the following holds.
+\begin{itemize}
+\item[(W1)] $4^{-8}\le\sm,\sA_\iota\le4^8$, $\abs{\pa_p\sA_\iota}\le C\ka^{-1}$, $\abs{\pa_p^2\sA_\iota}\le C\ka^{-2}$ and
+\[
+\tfrac124^{-8}\mu\sin^2q\le\sW_P\le2\cdot4^8\mu\sin^2q ;\qquad\text{in particular }\sW\ge0 .
+\]
+\item[(W2)] $\sum_i(\mu_i+\abs{\pa_p\mu_i}+\abs{\pa_p^2\mu_i})\le\ka^{1/100}\mu$, and $\sW_L\le\mu\abs Q^2$.
+\item[(W3)] $\sW,\abs{\pa_p\sW},\abs{\pa_p^2\sW}\le C\mu$ and $\abs{\pa_x\sW}\le1$. As quadratic forms $\frac12\le\pa_p^2\sH(\cdot,x)\le\frac32$. The same bounds hold for the Hessians in $p$ of $\frac12\abs p^2-\sW_P$ and of $\frac12\abs p^2-\sW_L$.
+\item[(W4)] If $\abs Q\le\rho_1$, then $\sW_L\ge c_*^2\abs Q^2$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(W1) With the truncation $\sm$ and $\sA_\iota$ are products of $8$ factors $\Up(\cdot)\in[\frac14,4]$, since $J^0_n=\ka$ in the last block. A derivative with respect to $J_n$ in the last block costs at most $C/J^0_n=C/\ka$. As $2\cdot4^8\nu\le\frac12$, the bracket in $\sW_P$ is in $[\frac12,\frac32]$.
+
+(W2) On the support of $k_i$, which contains the positions $i,\dots,i+8$ at most, the numbers $J^0_n$ differ at most by a factor $B^2$, and they are at most $1$. A derivative with respect to $J_n$ costs at most $C_B/J_n^0$. As $\abs{k_i}_1\ge24$, the function $J^{[k_i]}$ and its derivatives of order at most $2$ are bounded by $C_B$. So the sum is at most $5m\,C_B\,J_{\nst}\eps^{16B+14}\le5m\,C_B\,\mu\,\eps^{32}\le5m\,C_B\,\ka^{32/80}\mu\le\ka^{1/100}\mu$. By Lemma~\ref{lem:chain}(b) $\sW_L\le\max_i\mu_i\sum_i(k_i\cdot Q)^2\le\ka^{1/100}\mu\cdot64(B+1)^2\abs Q^2\le\mu\abs Q^2$.
+
+(W3) follows from (W1), (W2) and $\nu\ka^{-2}\le1$. For the derivative with respect to $x$ note that $\abs{k_P},\abs{Y_\iota}\le C$ and $\abs{k_i}\le8(B+1)$.
+
+(W4) We have $\mu_i\ge J_{\nst}\eps^{16B+14}(\ka/4)^{8(B+1)}$, and by~\eqref{eq:epskappa} this is at least $\ka^{8.4B+8.5}$ for $m\ge m_0$. For $\abs Q\le\rho_1$ we have $\abs{k_i\cdot Q}\le8(B+1)\rho_1=\frac\pi2$, hence $\sin^2(k_i\cdot Q)\ge\frac4{\pi^2}(k_i\cdot Q)^2$. With Lemma~\ref{lem:chain}(b) we get $\sW_L\ge\frac4{\pi^2}\ka^{8.4B+54.5}\abs Q^2\ge\ka^{40B}\abs Q^2=c_*^2\abs Q^2$, because $40B>8.4B+54.5$ for $B\ge2$.
+\end{proof}
+
+\emph{The values of $\sA_\iota$ on the circle.} Let $e\in U$ be a unit vector and $\rad e=\ch y$. By Lemma~\ref{lem:chain}(c) $\abs y\le\rad=\frac1{16}$. So $J^0+\rad e$ has the chain components $J_n^0(1+y_r)$ with $\abs{y_r}\le\frac1{16}$, and
+\begin{equation}\label{eq:Acircle}
+\sA_\iota(\rad e)=\prod_{r=0}^4(1+y_r)^{\abs{y^{(\iota)}_r}}\in[0.59,\,1.63],\qquad\abs{\sA_\iota(\rad e+p')-\sA_\iota(\rad e)}\le C\ka^{-1}\abs{p'}\quad(p'\in\bH).
+\end{equation}
+Let
+\begin{equation}\label{eq:fe}
+\sff_e=-\sum_{\iota=1,2}\sA_\iota(\rad e)\in[-3.26,\,-1.18].
+\end{equation}
+
+\section{The Jacobi metric}\label{sec:jacobi}
+
+In this section and in the next two we study the truncated system~\eqref{eq:reduced} on the energy level $E=\frac12\rad^2$. We always assume $m\ge m_0$.
+
+\subsection{Definition and minimal curves}\label{subsec:finsler}
+For $x,v\in\bH$ let
+\[
+D_x=\{p\in\bH:\ \sH(p,x)\le E\},\qquad\cL(x,v)=\max_{p\in D_x}p\cdot v .
+\]
+By (W3) $\sH(\cdot,x)$ is uniformly convex, so $D_x$ is compact and strictly convex; it contains $0$ in its interior, since $\sH(0,x)=-\sW\le0<E$. As $0\le\sW\le C\mu$,
+\begin{equation}\label{eq:Dx}
+\Big\{\abs p^2\le\rad^2+2\inf_{p'}\sW(p',x)\Big\}\subset D_x\subset\{\abs p\le2\rad\},\qquad\rad\abs v\le\cL(x,v)\le2\rad\abs v .
+\end{equation}
+Here and below $\sW(p,x)$ stands for $\sW(J^0+p,x)$. A \emph{curve} is always a Lipschitz map $\gamma:[t_1,t_2]\to\bH$. Its length is
+\[
+\cL(\gamma)=\int_{t_1}^{t_2}\cL(\gamma,\dot\gamma)\,dt .
+\]
+It does not depend on the parametrization, as long as the orientation is preserved. In general $\cL(x,v)\ne\cL(x,-v)$. The Euclidean length of $\gamma$ is at most $\cL(\gamma)/\rad$. Let $d(x,x')$ be the infimum of $\cL(\gamma)$ over all curves from $x$ to $x'$. By the triangle inequality and~\eqref{eq:Dx} $d$ is continuous.
+
+A curve is \emph{minimal} if its length is $d(x,x')$ for its end points $x,x'$. A curve which is not constant on any interval is \emph{locally minimizing} if every interior point has a neighbouring arc around it which is minimal. The following lemma is the principle of Maupertuis and Jacobi. We give an elementary proof.
+
+\begin{lemma}\label{lem:maupertuis}
+\emph{(i)} For all $x,x'\in\bH$ there is a minimal curve from $x$ to $x'$.
+
+\emph{(ii)} Every locally minimizing curve has a parametrization $x(\si)$ for which it is smooth and is the $x$-component of a solution $(p(\si),x(\si))$ of~\eqref{eq:reduced} with $\sH=E$. Moreover $p\cdot\frac{dx}{d\si}=\cL(x,\frac{dx}{d\si})$.
+\end{lemma}
+
+\begin{proof}
+\emph{Smoothness of $\cL$.} Let $p\in\pa D_x$, i.e.\ $\sH(p,x)=E$. By the convexity of $\sH(\cdot,x)$
+\begin{equation}\label{eq:radial}
+p\cdot\pa_p\sH(p,x)\ge\sH(p,x)-\sH(0,x)=E+\sW(0,x)\ge E>0 .
+\end{equation}
+So $\pa_p\sH\ne0$ on $\pa D_x$. Let $v\ne0$. We claim that $p\in D_x$ is a maximizer in the definition of $\cL(x,v)$ if and only if there is a number $\mathsf r$ with
+\begin{equation}\label{eq:maximizer}
+\sH(p,x)=E,\qquad v=\mathsf r\,\pa_p\sH(p,x),\qquad\mathsf r>0,
+\end{equation}
+and that the maximizer is unique. A maximizer lies on $\pa D_x$ and satisfies~\eqref{eq:maximizer} by the rule of Lagrange. Conversely, if~\eqref{eq:maximizer} holds and $p'\in D_x$, then by (W3)
+\[
+E\ge\sH(p',x)\ge E+\pa_p\sH(p,x)\cdot(p'-p)+\tfrac14\abs{p'-p}^2,\qquad\text{so}\quad v\cdot(p'-p)\le-\tfrac{\mathsf r}4\abs{p'-p}^2 .
+\]
+Let $p(x,v)$ be the maximizer and $\mathsf r(x,v)$ the corresponding number. By uniqueness and compactness they are continuous for $v\ne0$. The derivative of the map $(p,\mathsf r)\mapsto(\mathsf r\,\pa_p\sH(p,x),\sH(p,x))$ in the direction $(\delta p,\delta\mathsf r)$ is
+\[
+\big(\mathsf r\,\pa_p^2\sH\,\delta p+\delta\mathsf r\,\pa_p\sH,\ \pa_p\sH\cdot\delta p\big).
+\]
+If it vanishes, we multiply the first component by $\delta p$ and get $\mathsf r\,\delta p\cdot\pa_p^2\sH\,\delta p=0$, so $\delta p=0$ and then $\delta\mathsf r=0$. By the implicit function theorem $p(x,v)$ and $\mathsf r(x,v)$ are smooth for $v\ne0$. Hence $\cL(x,v)=p(x,v)\cdot v$ is smooth for $v\ne0$, and differentiation of $\sH(p(x,v),x)=E$ gives
+\begin{equation}\label{eq:dL}
+\pa_v\cL(x,v)=p(x,v),\qquad\pa_x\cL(x,v)=-\mathsf r(x,v)\,\pa_x\sH(p(x,v),x).
+\end{equation}
+By~\eqref{eq:Dx} $\cL$ is continuous on $\bH\times\bH$; it is convex and positively homogeneous of degree one in $v$.
+
+\emph{(i)} Let $x\ne x'$, and let $\gamma_j:[0,1]\to\bH$ be curves from $x$ to $x'$ with $\cL(\gamma_j)\to d(x,x')$, parametrized proportionally to the Euclidean arc length. Their Euclidean lengths are bounded, so they have a common Lipschitz constant, and a subsequence converges uniformly to a curve $\gamma$ from $x$ to $x'$. Let $0=\tau_0<\dots<\tau_n=1$ be a partition with a small mesh. Since $\cL$ is uniformly continuous on compact sets, and by Jensen's inequality and the homogeneity,
+\[
+\cL(\gamma_j)\ge\sum_{i=1}^n\int_{\tau_{i-1}}^{\tau_i}\cL(\gamma(\tau_{i-1}),\dot\gamma_j)\,dt-\delta'\ge\sum_{i=1}^n\cL\big(\gamma(\tau_{i-1}),\gamma_j(\tau_i)-\gamma_j(\tau_{i-1})\big)-\delta' ,
+\]
+where $\delta'$ is arbitrarily small if the mesh is small and $j$ is large. We let $j\to\infty$ and then refine the partition. The sum over $i$ converges to $\cL(\gamma)$, because the difference quotients of $\gamma$ on the intervals of the partition are bounded and converge to $\dot\gamma$ almost everywhere. So $d(x,x')\ge\cL(\gamma)$, and $\gamma$ is minimal.
+
+\emph{(ii)} Let $\gamma$ be a locally minimizing curve. We use the Euclidean arc length as parameter; so $\abs{\dot\gamma}=1$ almost everywhere. Let $I$ be a neighbourhood of an interior point such that $\gamma|_I$ is minimal, and let $\zeta\in C_c^\infty(I;\bH)$. The function $z\mapsto\cL(\gamma+z\zeta)$, $z\in\R$, is differentiable at $z=0$ and has a minimum there. By~\eqref{eq:dL}
+\[
+\int_I\big(p\cdot\dot\zeta-\mathsf r\,\pa_x\sH(p,\gamma)\cdot\zeta\big)\,dt=0,\qquad p(t)=p(\gamma,\dot\gamma),\quad\mathsf r(t)=\mathsf r(\gamma,\dot\gamma).
+\]
+By the lemma of du Bois-Reymond $p$ coincides almost everywhere with a Lipschitz function, and $\dot p=-\mathsf r\,\pa_x\sH(p,\gamma)$. By~\eqref{eq:maximizer} and $\abs{\dot\gamma}=1$ we have $\dot\gamma=\mathsf r\,\pa_p\sH(p,\gamma)$ with $\mathsf r=1/\abs{\pa_p\sH(p,\gamma)}$. So $\mathsf r$ and $\dot\gamma$ are Lipschitz functions of $t$, hence $p$ and $\gamma$ are $C^1$, and by induction they are smooth. With the new parameter $\si$, $d\si=\mathsf r\,dt$, we get $\frac{dx}{d\si}=\pa_p\sH$, $\frac{dp}{d\si}=-\pa_x\sH$ and $\sH=E$. Since $p$ is the maximizer for $\dot\gamma$, it is also the maximizer for $\frac{dx}{d\si}$, which gives the last claim.
+\end{proof}
+
+\subsection{The excess}\label{subsec:excess}
+Let $e\in U$ be a unit vector. Since $\abs{\rad e}=\rad$ and $\sW\ge0$, we have $\rad e\in D_x$ for all $x$, and so $\cL(x,v)\ge\rad e\cdot v$. For a curve $\gamma$ from $x$ to $x'$ let
+\begin{equation}\label{eq:excess}
+\cE_e(\gamma)=\cL(\gamma)-\rad\,e\cdot(X(x')-X(x))\ \ge\ 0 .
+\end{equation}
+We call $\cE_e(\gamma)$ the \emph{excess} of $\gamma$ in the direction $e$. It is additive under concatenation. Let
+\[
+\Pi_l=\{x\in\bH:\ Q=0,\ q=\pi l\},\qquad l\in\Z .
+\]
+For $x\in\Pi_l$ we have $\sW(\cdot,x)=0$ and $\cL(x,v)=\rad\abs v$. On $\Pi_l$ a curve costs nothing beyond its displacement in the direction $e$, if it is a straight segment in the direction $e$.
+
+For $Q\in V$ and $v^\circ\in V\oplus U$ let
+\[
+\sK_Q(p_\perp)=\tfrac12\abs{p_\perp}^2-\sW_L(p_\perp,Q)\quad(p_\perp\in V\oplus U),\qquad\cL^\circ(Q,v^\circ)=\max\{p_\perp\cdot v^\circ:\ \sK_Q(p_\perp)\le E\}.
+\]
+Since $\sW_L$ does not depend on $\vpi$, this is $\cL(x^\circ,v^\circ)$ for all points $x^\circ=(Q,X,\pi l)$. It is the length in the absence of the pendulum.
+
+\begin{lemma}\label{lem:excess}
+Let $x=(Q,X,q)$ and $v=(v^\circ,\dot q)$ with $v^\circ=(\dot Q,\dot X)$, and let $e\in U$ be a unit vector.
+
+\emph{(a)} $\cL(x,v)-\rad e\cdot v\ge c\,\mu\sin^2q\,\abs v$, and if $\abs Q\le\rho_1$, then $\cL(x,v)-\rad e\cdot v\ge c\,c_*^2(\abs Q^2+\sin^2q)\abs v$.
+
+\emph{(b)} If $\abs Q+\abs{q-\pi l}\le\delta\le2$ with $l\in\Z$, then there are a curve from $x$ to $\Pi_l$ and a curve from $\Pi_l$ to $x$ with excess $\cE_e\le C\delta^2$ and with the displacement $e$ of the component $X$.
+
+\emph{(c)} $\cL(x,v)\ge\cL^\circ(Q,v^\circ)+c\,\mu\sin^2q\,\abs{v^\circ}$.
+
+\emph{(d)} If $v^\circ\ne0$, then $\cL(x,v)\le\cL^\circ(Q,v^\circ)+C\big(\mu\sin^2q\,\abs{v^\circ}+\dot q^2/\abs{v^\circ}\big)$.
+\end{lemma}
+
+\begin{proof}
+(a) By~\eqref{eq:Dx} $\cL(x,v)\ge(\rad^2+2\inf_p\sW(p,x))^{1/2}\abs v\ge(\rad+c\inf_p\sW(p,x))\abs v$. We use (W1), (W4) and $c_*^2\le\mu$.
+
+(b) Take the straight path from $x$ to $(0,X+e,\pi l)$, parametrized on $[0,1]$. On it $\sW(p,\cdot)\le C\mu\delta^2$ for all $p$ by (W1) and (W2), and $\abs v^2\le1+2\delta^2$. By~\eqref{eq:Dx} with $\sup_p\sW$ in place of $\inf_p\sW$ we get $\cL(\cdot,v)\le(\rad^2+C\mu\delta^2)^{1/2}\abs v\le\rad+C\delta^2$, while $\rad e\cdot v=\rad$. The other curve is the straight path from $(0,X-e,\pi l)$ to $x$.
+
+(c) For $v^\circ=0$ the claim is trivial, since $\cL\ge0=\cL^\circ$. Let $v^\circ\ne0$ and let $p^\circ$ be the maximizer for $\cL^\circ(Q,v^\circ)$; so $\sK_Q(p^\circ)=E$ and $\abs{p^\circ}\le2\rad$. Let $\tau=c'\mu\sin^2q$ and $p=(1+\tau)p^\circ$. Then
+\[
+\sH(p,x)=\sK_Q(p)-\sW_P(p,x)\le E+C\tau-\tfrac124^{-8}\mu\sin^2q\le E
+\]
+for a small absolute constant $c'$. So $\cL(x,v)\ge p\cdot v=(1+\tau)\cL^\circ(Q,v^\circ)$, and $\cL^\circ(Q,v^\circ)\ge\rad\abs{v^\circ}$.
+
+(d) Let $p=p_\perp+\vpi k_P\in D_x$. Then $\sK_Q(p_\perp)+10\,\vpi^2=\sH(p,x)+\sW_P(p,x)\le E+C\mu\sin^2q$. By (W3) $\sK_Q$ is convex, and at the maximizer $p^\circ$ of (c) the gradient $\nabla\sK_Q(p^\circ)$ is a positive multiple of $v^\circ$. We have $\abs{\nabla\sK_Q(p^\circ)}\le\abs{p^\circ}+C\mu\le3\rad$. It is also at least $\frac\rad4$, because $E\le\sK_Q(p^\circ)-\sK_Q(0)\le\nabla\sK_Q(p^\circ)\cdot p^\circ$ and $\abs{p^\circ}\le2\rad$. So
+\[
+v^\circ\cdot(p_\perp-p^\circ)\le\frac{\abs{v^\circ}}{\abs{\nabla\sK_Q(p^\circ)}}\big(\sK_Q(p_\perp)-E\big)\le C\mu\sin^2q\,\abs{v^\circ}-c\,\vpi^2\abs{v^\circ},
+\]
+and
+\[
+p\cdot v=p_\perp\cdot v^\circ+\vpi\dot q\le\cL^\circ(Q,v^\circ)+C\mu\sin^2q\,\abs{v^\circ}-c\,\vpi^2\abs{v^\circ}+\vpi\dot q .
+\]
+The sum of the last two terms is at most $C\dot q^2/\abs{v^\circ}$, which gives (d).
+\end{proof}
+
+\section{Lower and upper bounds for the excess}\label{sec:bounds}
+
+\subsection{Lower bounds by subsolutions}\label{subsec:lower}
+
+\emph{The pendulum functions.} For $\abs\sff\le4$ let $\vpi_\sff(q)$ be the solution of
+\begin{equation}\label{eq:pendulum}
+10\,\vpi^2=\mu\,\sm(\vpi)(1+\nu\sff)\sin^2q,\qquad0\le\vpi\le\tfrac16 .
+\end{equation}
+For $0\le\vpi\le\frac16$ the truncation has no effect on $\sm(\vpi)=(1-\vpi^2)(1-9\vpi^2)^3$, and this function is decreasing there. So the solution exists and is unique for $m\ge m_0$. Let $\Xi(z)=z/\sqrt{10}+O(z^3)$ be the smooth inverse function of $\vpi\mapsto\sqrt{10}\,\vpi\,\sm(\vpi)^{-1/2}$ near $0$. Then
+\[
+\vpi_\sff(q)=\Xi\big(\sqrt{(1+\nu\sff)\mu}\,\abs{\sin q}\big).
+\]
+We put
+\[
+\cS_\sff(q)=\int_0^q\vpi_\sff(q')\,dq',\qquad\cS(\sff)=\int_0^\pi\vpi_\sff(q)\,dq=2\int_{\pi/2}^\pi\vpi_\sff(q)\,dq .
+\]
+$\cS_\sff$ is $C^1$ and increasing, $\cS_\sff(q+\pi)=\cS_\sff(q)+\cS(\sff)$, and
+\begin{equation}\label{eq:Sbounds}
+\begin{gathered}
+c\sqrt\mu\,\abs{\sin q}\le\vpi_\sff(q)\le C\sqrt\mu\,\abs{\sin q},\\
+0.3\,\nu\sqrt\mu\,(\sff'-\sff)\le\cS(\sff')-\cS(\sff)\le0.35\,\nu\sqrt\mu\,(\sff'-\sff)\qquad(-4\le\sff\le\sff'\le4),
+\end{gathered}
+\end{equation}
+because
+\[
+\frac{d\cS}{d\sff}=\int_0^\pi\Xi'(\cdot)\,\frac{\nu\sqrt\mu\,\sin q}{2\sqrt{1+\nu\sff}}\,dq=\frac{\nu\sqrt\mu}{\sqrt{10}}\,\big(1+O(\mu+\nu)\big).
+\]
+
+\emph{The lock function} is $\cC(Q)=\frac12c_*\min(\abs Q,\rho_1)^2$. It is Lipschitz continuous, and
+\begin{equation}\label{eq:lockfun}
+\abs{\nabla\cC(Q)}=c_*\abs Q\,\one_{\abs Q<\rho_1}\le\ka^2\qquad\text{for }\abs Q\ne\rho_1 .
+\end{equation}
+
+\begin{lemma}\label{lem:lower}
+Let $e\in U$ be a unit vector and let $\gamma:[t_1,t_2]\to\bH$ be a curve, $\gamma(t)=(Q(t),X(t),q(t))$. Let $\sff\in[-4,4]$ be such that either $\sff=-4$ or
+\[
+\sum_{\iota=1,2}\sA_\iota(\rad e)\cos2\psi_\iota\ge\sff+10^{-3}\quad\text{along }\gamma .
+\]
+Then
+\[
+\cE_e(\gamma)\ge\babs{\cS_\sff(q(t_2))-\cS_\sff(q(t_1))}+\babs{\cC(Q(t_2))-\cC(Q(t_1))}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\varsigma,\varsigma'\in\{1,-1\}$ be the signs of the two differences. At a point $x$ of $\gamma$ with $\abs Q\ne\rho_1$ let
+\[
+p=\rad e+\varsigma\,\vpi_\sff(q)\,k_P+\varsigma'\,\nabla\cC(Q).
+\]
+The three terms are orthogonal. By~\eqref{eq:Acircle} and~\eqref{eq:lockfun} $\abs{\sA_\iota(p)-\sA_\iota(\rad e)}\le C\ka^{-1}\ka^2$. So for $m\ge m_0$ we have $\sum_\iota\sA_\iota(p)\cos2\psi_\iota\ge\sff$ on $\gamma$; if $\sff=-4$, this holds because $\sA_\iota(\rad e)\le1.63$. The function $\sm$ is even. By~\eqref{eq:pendulum} and (W4)
+\[
+\sW(p,x)\ge\mu\,\sm(\vpi_\sff)(1+\nu\sff)\sin^2q+c_*^2\abs Q^2\,\one_{\abs Q<\rho_1}\ge10\,\vpi_\sff^2+\tfrac12\abs{\nabla\cC(Q)}^2 .
+\]
+So $\sH(p,x)\le\frac12\rad^2=E$, i.e.\ $p\in D_x$. Therefore at almost all such times
+\[
+\cL(\gamma,\dot\gamma)\ge p\cdot\dot\gamma=\rad e\cdot\dot X+\varsigma\,\frac d{dt}\cS_\sff(q)+\varsigma'\,\frac d{dt}\cC(Q).
+\]
+At almost all times with $\abs Q=\rho_1$ we have $\frac d{dt}\abs Q^2=0$ and $\frac d{dt}\cC(Q)=0$, and the same inequality follows with $p=\rad e+\varsigma\,\vpi_\sff k_P$. Integration over $[t_1,t_2]$ gives the claim.
+\end{proof}
+
+\subsection{Upper bounds by test curves}\label{subsec:upper}
+For a point $g=(Q_0,X_0,\pi(l+\frac12))$, $l\in\Z$, and a unit vector $e\in U$ we define the \emph{barrier functions}
+\[
+\cB_e^+(g)=\inf\{\cE_e(\gamma):\ \gamma\text{ from $g$ to }\Pi_{l+1}\},\qquad\cB_e^-(g)=\inf\{\cE_e(\gamma):\ \gamma\text{ from $\Pi_l$ to }g\}.
+\]
+These are the costs of the two halves of a passage from $\Pi_l$ to $\Pi_{l+1}$ through $g$.
+
+\begin{lemma}\label{lem:upper}
+Let $\abs{Q_0}\le\rho_Q$, and let $\sff^*\in[-4,4]$ and $\tau_*\ge\rad$ be such that
+\begin{equation}\label{eq:upperhyp}
+\sum_{\iota=1,2}\sA_\iota(\rad e)\cos2\psi_\iota\le\sff^*-10^{-3}\quad\text{at all points with }\abs Q\le\abs{Q_0},\ X=X_0+\tau e,\ 0\le\tau\le\tau_* .
+\end{equation}
+Then
+\[
+\cB_e^+(g)\le\tfrac12\cS(\sff^*)+C\abs{Q_0}^2+C\exp(-c\sqrt\mu\,\tau_*).
+\]
+The same holds for $\cB_e^-(g)$ if~\eqref{eq:upperhyp} holds for $-\tau_*\le\tau\le0$. In particular
+\begin{equation}\label{eq:Bplus4}
+\cB_e^\pm(g)\le\tfrac12\cS(4)+C\abs{Q_0}^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $q(\si)$, $\si\ge0$, be the solution of
+\[
+q'=20\,\vpi-\mu\,\sm'(\vpi)(1+\nu\sff^*)\sin^2q,\qquad\vpi=\vpi_{\sff^*}(q),\qquad q(0)=\pi(l+\tfrac12).
+\]
+As $\sm'\le0$ on $[0,\frac16]$, we have $q'\ge20\,\vpi_{\sff^*}(q)\ge c\sqrt\mu\,\abs{\sin q}$, and $q'\le C\sqrt\mu\,\abs{\sin q}$. So $q$ increases to $\pi(l+1)$, and $0<\pi(l+1)-q(\si)\le2\exp(-c\sqrt\mu\,\si)$. We consider the curve
+\[
+x(\si)=\big((1-\si)_+Q_0,\ X_0+\rad\si e,\ q(\si)\big),\qquad0\le\si\le\tau_*/\rad .
+\]
+Let
+\[
+p^*=\rad e+\vpi_{\sff^*}(q)\,k_P,\qquad v_0=(0,\rad e,q').
+\]
+Then $v_0$ is the gradient at $p^*$ of the function $\sH_*(p)=\frac12\abs p^2-\mu\,\sm(\vpi)(1+\nu\sff^*)\sin^2q$, and $\sH_*(p^*)=E$ by~\eqref{eq:pendulum}. We claim that
+\begin{equation}\label{eq:testclaim}
+\cL(x,x')\le p^*\cdot v_0+3\abs{Q_0}^2\,\one_{\si\le1}.
+\end{equation}
+To prove this let $p\in D_x$ and $\sH_1(p)=\frac12\abs p^2-\sW_P(p,x)$. By (W2)
+\[
+\sH_1(p)=\sH(p,x)+\sW_L(p,x)\le E+\mu\abs Q^2 .
+\]
+Moreover
+\[
+\sH_1(p)-\sH_*(p)=\mu\,\sm(\vpi)\,\nu\Big[\sff^*-\sum_\iota\sA_\iota(p)\cos2\psi_\iota(x)\Big]\sin^2q .
+\]
+So~\eqref{eq:upperhyp} gives
+\[
+\sH_1(p^*)=E+\Delta,\quad\Delta\ge c\,\mu\nu\sin^2q,\qquad\pa_p\sH_1(p^*)=v_0+\xi,\quad\abs\xi\le C\ka^{-1}\mu\nu\sin^2q .
+\]
+The Hessian of $\sH_1$ is at least $\frac12$ by (W3). Hence
+\begin{align*}
+v_0\cdot(p-p^*)&\le\sH_1(p)-\sH_1(p^*)-\tfrac14\abs{p-p^*}^2+\abs\xi\abs{p-p^*}\\
+&\le\mu\abs Q^2-\Delta-\tfrac14\abs{p-p^*}^2+\abs\xi\abs{p-p^*}.
+\end{align*}
+We have $x'=v_0+Q'$, and $p\cdot Q'=(p-p^*)\cdot Q'\le\abs{Q'}\abs{p-p^*}$ since $p^*\perp V$. We add the two inequalities and use $(\abs\xi+\abs{Q'})y-\frac14y^2\le2\abs\xi^2+2\abs{Q'}^2$. This gives
+\[
+p\cdot x'\le p^*\cdot v_0+\mu\abs Q^2-\Delta+2\abs\xi^2+2\abs{Q'}^2 .
+\]
+Here $2\abs\xi^2\le C\ka^{-2}\mu\nu\cdot\mu\nu\sin^2q\le\Delta$ by~\eqref{eq:parineq}, and $\abs Q,\abs{Q'}\le\abs{Q_0}\one_{\si\le1}$. This proves~\eqref{eq:testclaim}.
+
+Since $p^*\cdot v_0=\rad^2+\vpi_{\sff^*}(q)\,q'$ and $X'=\rad e$, \eqref{eq:testclaim} shows that the excess of the curve is at most
+\[
+\int\vpi_{\sff^*}(q)\,q'\,d\si+3\abs{Q_0}^2\le\tfrac12\cS(\sff^*)+3\abs{Q_0}^2 .
+\]
+As $\tau_*/\rad\ge1$, its end point has $Q=0$, and its distance from $\Pi_{l+1}$ is at most $2\exp(-c\sqrt\mu\,\tau_*/\rad)$. We continue the curve to $\Pi_{l+1}$ by Lemma~\ref{lem:excess}(b). This proves the claim for $\cB_e^+$.
+
+For $\cB_e^-(g)$ we use the curve $\big((1+\si)_+Q_0,\ X_0+\rad\si e,\ q(\si)\big)$, $-\tau_*/\rad\le\si\le0$, with the same differential equation for $q$; now $q(\si)\to\pi l$ as $\si\to-\infty$, and the estimates are the same. Finally, \eqref{eq:upperhyp} holds for $\sff^*=4$ and for all $\tau_*$, because $2\cdot1.63\le4-10^{-3}$. This gives~\eqref{eq:Bplus4}.
+\end{proof}
+
+From now on let $C$ in~\eqref{eq:Bplus4} be a fixed absolute constant, and put
+\begin{equation}\label{eq:C2}
+C_2=2C+1\qquad\text{with the constant $C$ of~\eqref{eq:Bplus4}}.
+\end{equation}
+
+\subsection{Confinement and properties of the barrier functions}\label{subsec:barrier}
+Curves whose excess is not much larger than the cost of a passage stay close to $Q=0$ and make no detours in $q$.
+
+\begin{lemma}\label{lem:confine}
+Let $\gamma$ be a curve from $x_1$ to $x_2$ such that one of the following holds for some $l\in\Z$ and some unit vector $e\in U$:
+\begin{itemize}
+\item[(A)] $q(x_1)=\pi(l+\frac12)$, $\abs{Q(x_1)}\le\rho_Q$, $x_2\in\Pi_{l+1}$ and $\cE_e(\gamma)\le\frac12\cS(4)+C_2\rho_Q^2$;
+\item[(A$'$)] $x_1\in\Pi_l$, $q(x_2)=\pi(l+\frac12)$, $\abs{Q(x_2)}\le\rho_Q$ and $\cE_e(\gamma)\le\frac12\cS(4)+C_2\rho_Q^2$;
+\item[(B)] $q(x_1)=\pi(l+\frac12)$, $q(x_2)=\pi(l+\frac32)$, $\abs{Q(x_1)},\abs{Q(x_2)}\le\rho_Q$ and $\cE_e(\gamma)\le\cS(4)+C_2\rho_Q^2$.
+\end{itemize}
+Then along $\gamma$ we have $\abs Q\le\ka^9$, and $q$ stays in the interval between $q(x_1)$ and $q(x_2)$, enlarged by $0.1$ on both sides.
+\end{lemma}
+
+\begin{proof}
+Let $x$ be a point of $\gamma$. We apply Lemma~\ref{lem:lower} with $\sff=-4$ to the two arcs of $\gamma$ before and after $x$. Let $\sa=\cS_{-4}(q(x))$ and $\sa_i=\cS_{-4}(q(x_i))$. Then $\sa_2-\sa_1$ is $\frac12\cS(-4)$ in the cases (A) and (A$'$), and $\cS(-4)$ in the case (B). We have
+\[
+\abs{\sa-\sa_1}+\abs{\sa_2-\sa}=\sa_2-\sa_1+2\dist(\sa,[\sa_1,\sa_2]),
+\]
+and $\cC(Q(x_i))\le\frac12c_*\rho_Q^2$. By~\eqref{eq:Sbounds} and~\eqref{eq:parineq} $\cS(4)-\cS(-4)\le2.8\,\nu\sqrt\mu\le2.8\,\rho_Q^2$. So
+\[
+2\dist(\sa,[\sa_1,\sa_2])+2\,\cC(Q(x))\le C\rho_Q^2 .
+\]
+By~\eqref{eq:parineq} $\min(\abs{Q(x)},\rho_1)^2\le C\rho_Q^2/c_*\le C\ka^{20}$, hence $\abs{Q(x)}\le\ka^9$. If the distance of $q(x)$ from the interval were larger than $0.1$, then $\dist(\sa,[\sa_1,\sa_2])\ge c\sqrt\mu\ge c\,\ka^{1/4}$ by~\eqref{eq:Sbounds}, which contradicts $\rho_Q^2\le\ka^{20}$.
+\end{proof}
+
+In particular, in the cases (A) and (B) a point $x$ of $\gamma$ with $\abs{\sin q}\le\frac12$ satisfies $\abs{q-\pi(l+1)}\le2\abs{\sin q}$, and in the case (A$'$) it satisfies $\abs{q-\pi l}\le2\abs{\sin q}$. Note also that $\ka^9\le\rho_1$.
+
+\begin{lemma}\label{lem:barrier}
+Let $g,g'$ be points with $q(g)=\pi(l+\frac12)$, $q(g')=\pi(l+\frac32)$, $\abs{Q(g)},\abs{Q(g')}\le\rho_Q$, and let $e,e'\in U$ be unit vectors.
+
+\emph{(a)} For every $\ell_0\ge\ka^{-M_0}$ there is a curve from $g$ to $\Pi_{l+1}$ with $\cE_e\le\cB^+_e(g)+\ka^{-M_0}/\ell_0$ and with displacement of $X$ at most $\ell_0$. The same holds for $\cB_e^-(g)$ and curves from $\Pi_l$ to $g$.
+
+\emph{(b)} If $\abs{e-e'}\le\ka^{2M_0}$, then $\abs{\cB^\pm_e(g)-\cB^\pm_{e'}(g)}\le2\,\ka^{-M_0}\abs{e-e'}^{1/2}$.
+
+\emph{(c)} Let $X(g')-X(g)=\ell'e$ with $\frac12\ell\le\ell'\le2\ell$. Then
+\[
+\babs{d(g,g')-\rad\ell'-\cB_e^+(g)-\cB_e^-(g')}\le\ka^{-M_0-1}\ell^{-1/3},
+\]
+and every minimal curve $\gamma$ from $g$ to $g'$ satisfies $\cE_e(\gamma)\le\cS(4)+C_2\rho_Q^2$.
+\end{lemma}
+
+\begin{proof}
+(a) Let $0<\delta'\le\rho_Q^2$ and let $\gamma$ be a curve from $g$ to $\Pi_{l+1}$ with $\cE_e(\gamma)\le\cB_e^+(g)+\delta'$. By~\eqref{eq:Bplus4} and~\eqref{eq:C2} it is of the type (A) in Lemma~\ref{lem:confine}. Let $0<\delta_1\le\frac12$, and let $x$ be the first point on $\gamma$ with $\abs Q^2+\sin^2q\le\delta_1^2$. By Lemma~\ref{lem:excess}(a) the arc before $x$ has the Euclidean length at most $\cE_e(\gamma)/(c\,c_*^2\delta_1^2)\le c_*^{-2}\delta_1^{-2}$, since $\cE_e(\gamma)\le C\sqrt\mu$. At $x$ we have $\abs Q+\abs{q-\pi(l+1)}\le3\delta_1$. We replace the rest of $\gamma$ by the curve of Lemma~\ref{lem:excess}(b). The new curve has excess at most $\cB_e^+(g)+\delta'+C\delta_1^2$ and displacement of $X$ at most $c_*^{-2}\delta_1^{-2}+1$. We take $\delta_1^2=2c_*^{-2}/\ell_0$. Then $\delta_1^2\le2\,\ka^{M_0-2M_*}=2\ka\le\frac14$, for $m\ge m_0$ the displacement is at most $\frac12\ell_0+1\le\ell_0$, and $\delta'+C\delta_1^2\le\ka^{-M_0}/\ell_0$ if $\delta'$ is small, because $c_*^{-2}=\ka\cdot\ka^{-M_0}$. For $\cB_e^-(g)$ we take a curve $\gamma$ from $\Pi_l$ to $g$, which is of the type (A$'$), the last point $x$ on it with $\abs Q^2+\sin^2q\le\delta_1^2$, and replace the part before $x$.
+
+(b) Let $e\ne e'$. For the curve $\gamma$ of (a) we have
+\[
+\cB^+_{e'}(g)\le\cE_{e'}(\gamma)\le\cE_e(\gamma)+\rad\abs{e-e'}\ell_0\le\cB_e^+(g)+\ka^{-M_0}/\ell_0+\abs{e-e'}\ell_0 .
+\]
+We take $\ell_0=\abs{e-e'}^{-1/2}\ge\ka^{-M_0}$, and exchange $e$ and $e'$. The proof for $\cB^-$ is the same.
+
+(c) By the choice of $M_1$ in Section~\ref{subsec:parameters} we have, for $m\ge m_0$,
+\begin{equation}\label{eq:M1first}
+\ell^{1/3}=\ka^{-100B}\ge\ka^{-M_0},\qquad\ka^{-M_0-1}\ell^{-1/3}=\ka^{60B-2}\le\rho_Q^2 ,
+\end{equation}
+since $\rho_Q^2\ge\nu\sqrt\mu/c_*\ge\ka^{\beta+10-20B}=\ka^{30B+10}$.
+
+\emph{Upper bound.} Let $\ell_0=\ell^{1/3}$. We take the curves of (a) for $\cB_e^+(g)$ and for $\cB_e^-(g')$. The first one ends at $(0,X(g)+\Delta_1,\pi(l+1))$, and the second one starts at $(0,X(g')+\Delta_2,\pi(l+1))$, with $\abs{\Delta_1},\abs{\Delta_2}\le\ell_0$. We join these two points by a straight segment in $\Pi_{l+1}$, where the length is $\rad$ times the Euclidean length. With $\Delta=\Delta_2-\Delta_1$ the excess of the segment is
+\[
+\rad\big(\abs{\ell'e+\Delta}-e\cdot(\ell'e+\Delta)\big)\le\rad\,\frac{\abs\Delta^2}{\ell'}\le\frac{\ell_0^2}\ell .
+\]
+In total the excess is at most
+\[
+\cB_e^+(g)+\cB_e^-(g')+2\,\ka^{-M_0}/\ell_0+\ell_0^2/\ell\le\cB_e^+(g)+\cB_e^-(g')+\ka^{-M_0-1}\ell^{-1/3}.
+\]
+This is the upper bound for $d(g,g')-\rad\ell'$. For a minimal curve $\gamma$ from $g$ to $g'$ we have $\cE_e(\gamma)=d(g,g')-\rad\ell'$. By~\eqref{eq:Bplus4} and~\eqref{eq:M1first} this is at most $\cS(4)+2C\rho_Q^2+\rho_Q^2=\cS(4)+C_2\rho_Q^2$.
+
+\emph{Lower bound.} Let $\gamma$ be a minimal curve from $g$ to $g'$. By what we have just proved it is of the type (B) in Lemma~\ref{lem:confine}. Its Euclidean length is at least $\ell'\ge\frac12\ell$, and $\cE_e(\gamma)\le1$. By Lemma~\ref{lem:excess}(a) there is a point $x$ on $\gamma$ with $\abs Q^2+\sin^2q\le\delta_2^2:=\ka^{-M_0}/\ell$; otherwise the excess would be at least $c\,c_*^2\ka^{-M_0}/2=c\,\ka^{-1}/2>1$. At this point $\abs Q+\abs{q-\pi(l+1)}\le3\delta_2$. By Lemma~\ref{lem:excess}(b) we can go from $x$ to $\Pi_{l+1}$ and from $\Pi_{l+1}$ to $x$ with an excess at most $C\delta_2^2$. So
+\[
+\cB_e^+(g)+\cB_e^-(g')\le\cE_e(\gamma)+2C\ka^{-M_0}/\ell\le d(g,g')-\rad\ell'+\ka^{-M_0-1}\ell^{-1/3}.\qedhere
+\]
+\end{proof}
+
+\subsection{The splitting}\label{subsec:splitting}
+The next lemma is the heart of the matter. The cost of a passage from $\Pi_l$ to $\Pi_{l+1}$ depends, through the coupling, on the place $X$ of the passage, with an amplitude of the order $\nu\sqrt\mu$, although $X$ is not confined. Let
+\[
+\Theta(X)=\sum_{\iota=1,2}\big(1+\cos2\psi_\iota(0,X)\big)\quad(X\in U),\qquad\cX=\{X\in U:\ \Theta(X)=0\},
+\]
+where $\psi_\iota(0,X)=Y_\iota\cdot X$. So $X\in\cX$ if and only if $2Y_\iota\cdot X\in\pi+2\pi\Z$ for $\iota=1,2$.
+
+\begin{lemma}\label{lem:splitting}
+There is an absolute constant $c_1>0$ with the following property. Let $X^\circ\in\cX$, $g^\circ=(0,X^\circ,\pi(l+\frac12))$, and $g=(Q_0,X_0,\pi(l+\frac12))$ with $\abs{Q_0}\le\rho_Q$ and
+\begin{equation}\label{eq:off}
+\abs{Q_0}\ge\tfrac12\rho_Q\qquad\text{or}\qquad\Theta(X_0)\ge0.1 .
+\end{equation}
+Then $\cB_e^\pm(g)\ge\cB_e^\pm(g^\circ)+c_1\,\nu\sqrt\mu$ for every unit vector $e\in U$.
+\end{lemma}
+
+\begin{proof}
+We treat $\cB_e^+$ first.
+
+\emph{Upper bound for $g^\circ$.} By Lemma~\ref{lem:chain}(c) $\abs{Y_\iota\cdot e}\le\sqrt{20}\,\ka$. On the ray $X=X^\circ+\tau e$, $Q=0$, the angles $2\psi_\iota$ differ from their values at $\tau=0$ by at most $2\sqrt{20}\,\ka\tau$. So for $0\le\tau\le\tau_*:=1/(500\,\ka)$ we have $1+\cos2\psi_\iota\le2\cdot10^{-4}$, and by~\eqref{eq:fe}
+\[
+\sum_\iota\sA_\iota(\rad e)\cos2\psi_\iota=\sff_e+\sum_\iota\sA_\iota(\rad e)(1+\cos2\psi_\iota)\le\sff_e+10^{-3}.
+\]
+Lemma~\ref{lem:upper} with $\sff^*=\sff_e+0.01$ gives
+\begin{equation}\label{eq:gcirc}
+\cB_e^+(g^\circ)\le\tfrac12\cS(\sff_e+0.01)+C\exp(-c\sqrt\mu/\ka).
+\end{equation}
+
+\emph{Case 1: $\abs{Q_0}\ge\frac12\rho_Q$.} Lemma~\ref{lem:lower} with $\sff=-4$ gives
+\[
+\cB_e^+(g)\ge\tfrac12\cS(-4)+\cC(Q_0)\ge\tfrac12\cS(-4)+\tfrac18c_*\rho_Q^2=\tfrac12\cS(-4)+3\,\nu\sqrt\mu .
+\]
+By~\eqref{eq:Bplus4} and~\eqref{eq:Sbounds} $\cB_e^+(g^\circ)\le\frac12\cS(4)\le\frac12\cS(-4)+1.4\,\nu\sqrt\mu$.
+
+\emph{Case 2: $\Theta(X_0)\ge0.1$.} Let $0<\delta'\le\rho_Q^2$, and let $\gamma:[0,1]\to\bH$ be a curve from $g$ to $\Pi_{l+1}$ with $\cE_e(\gamma)\le\cB_e^+(g)+\delta'$. By~\eqref{eq:Bplus4} and~\eqref{eq:C2} it is of the type (A) in Lemma~\ref{lem:confine}. We write $\gamma=(y,q)$ with $y=(Q,X)$, and put
+\[
+\sars(t)=\int_0^t\abs{\dot y}\,dt',\qquad\sd(t)=\abs{q(t)-\pi(l+1)}\le\tfrac\pi2+0.1 ;\qquad\text{so}\quad\abs{\sin q}\ge\tfrac12\sd\ \text{ along }\gamma .
+\]
+
+\emph{Claim.} Let $t_1$ be a time with $\sd(t_1)^2\ge\delta'$, and let $t_2>t_1$ be the first time with $\sd(t_2)=\frac12\sd(t_1)$. Then $\sars(t_2)-\sars(t_1)\le C_3/\mu$ with an absolute constant $C_3$.
+
+Suppose that this is false, and let $\delta=\sd(t_1)$. We define a curve $\tilde\gamma=(y,\tilde q)$ with the same component $y(t)$. It agrees with $\gamma$ up to the time $t_1$. After $t_1$ the function $\tilde q$ is affine in $\sars$ and goes from $q(t_1)$ to $\pi(l+1)$ while $\sars$ increases by $1$, and then $\tilde q=\pi(l+1)$. This is possible, because $\sars$ increases by more than $C_3/\mu>1$ after $t_1$. So $\tilde\gamma$ is a curve from $g$ to $\Pi_{l+1}$ with the same end point as $\gamma$. By Lemma~\ref{lem:excess}(d)
+\[
+\int_{t_1}^1\cL(\tilde\gamma,\dot{\tilde\gamma})\,dt\le\int_{t_1}^1\cL^\circ(Q,\dot y)\,dt+C\delta^2 ;
+\]
+here we used $\sin^2\tilde q\le\delta^2$ and $\abs{\dot{\tilde q}}\le\delta\abs{\dot y}$ on the piece on which $\sars$ increases by $1$, and $\tilde q={\pi(l+1)}$ afterwards. (At times with $\dot y=0$ also $\dot{\tilde q}=0$.) On the other hand $\sd\ge\frac12\delta$ on $[t_1,t_2]$, and Lemma~\ref{lem:excess}(c) gives
+\[
+\int_{t_1}^1\cL(\gamma,\dot\gamma)\,dt\ge\int_{t_1}^1\cL^\circ(Q,\dot y)\,dt+c\,\mu\,\frac{\delta^2}{16}\,\frac{C_3}\mu .
+\]
+The displacements of $X$ along $\gamma$ and along $\tilde\gamma$ are equal. So, if $C_3$ is large,
+\[
+\cE_e(\tilde\gamma)\le\cE_e(\gamma)-\Big(\frac c{16}\,C_3-C\Big)\delta^2\le\cE_e(\gamma)-2\delta^2 .
+\]
+On the other hand
+\[
+\cE_e(\tilde\gamma)\ge\cB_e^+(g)\ge\cE_e(\gamma)-\delta'\ge\cE_e(\gamma)-\delta^2 .
+\]
+This is a contradiction, and the claim is proved.
+
+Let $N_1=\lfloor c_3\mu/\ka\rfloor$ with a small absolute constant $c_3$. We start at $t=0$, where $\sd=\frac\pi2$, and apply the claim again and again, until $\sd^2<\delta'$ or until the claim has been applied $N_1$ times. So we find a time $t^*$ with
+\[
+\sars(t^*)\le N_1C_3/\mu\le c_3C_3/\ka,\qquad\sd(t^*)\le\max\big(2^{1-N_1},\sqrt{\delta'}\big).
+\]
+For $t\le t^*$ we have $\abs{2Y_\iota\cdot(X(t)-X_0)}\le2\sqrt{20}\,\ka\,\sars(t^*)\le2\sqrt{20}\,c_3C_3\le0.005$, if $c_3$ is small, and $\abs{2Y_\iota\cdot Q(t)}\le C\ka^9\le0.001$ by Lemma~\ref{lem:confine}. So $\sum_\iota(1+\cos2\psi_\iota)\ge0.1-0.012$ and
+\[
+\sum_\iota\sA_\iota(\rad e)\cos2\psi_\iota=\sff_e+\sum_\iota\sA_\iota(\rad e)(1+\cos2\psi_\iota)\ge\sff_e+0.59\cdot0.088\ge\sff_e+0.041+10^{-3}\qquad(t\le t^*).
+\]
+We apply Lemma~\ref{lem:lower} on $[0,t^*]$ with $\sff=\sff_e+0.04$, and use $\cE_e\ge0$ on the rest. With~\eqref{eq:Sbounds} we get
+\[
+\cE_e(\gamma)\ge\cS_\sff(q(t^*))-\cS_\sff(\pi(l+\tfrac12))\ge\tfrac12\cS(\sff)-C\sqrt\mu\,\sd(t^*)^2 .
+\]
+Now let $\delta'\to0$. This gives $\cB_e^+(g)\ge\frac12\cS(\sff_e+0.04)-C\sqrt\mu\,4^{-N_1}$. With~\eqref{eq:gcirc} and~\eqref{eq:Sbounds}
+\[
+\cB_e^+(g)-\cB_e^+(g^\circ)\ge\tfrac12\cdot0.3\cdot0.03\,\nu\sqrt\mu-C\sqrt\mu\,4^{-N_1}-C\exp(-c\sqrt\mu/\ka)\ge0.004\,\nu\sqrt\mu .
+\]
+The last step holds for $m\ge m_0$, because $\mu/\ka\ge\ka^{-1/2}$ and $\sqrt\mu/\ka\ge\ka^{-3/4}$, whereas $\nu\sqrt\mu\ge\ka^{\beta+10}$. Here we use that the pendulum is much faster than the phases $\psi_\iota$. So the claim of the lemma holds for $\cB_e^+$ with $c_1=0.004$.
+
+\emph{The case of $\cB_e^-$.} The upper bound for $\cB_e^-(g^\circ)$ and Case~1 are the same; in~\eqref{eq:upperhyp} we use the ray with $-\tau_*\le\tau\le0$. In Case~2 let $\gamma=(y,q):[0,1]\to\bH$ be a curve from $\Pi_l$ to $g$ with $\cE_e(\gamma)\le\cB_e^-(g)+\delta'$; it is of the type (A$'$). Let $\sd(t)=\abs{q(t)-\pi l}$ and $\sars(t)=\int_t^1\abs{\dot y}\,dt'$. Let $t_1$ be a time with $\sd(t_1)^2\ge\delta'$, and let $t_2<t_1$ be the last time before $t_1$ with $\sd(t_2)=\frac12\sd(t_1)$. If $\sars(t_2)-\sars(t_1)>C_3/\mu$, then we replace $q$ on $[0,t_1]$ by the function $\tilde q$ which is equal to $\pi l$ as long as $\sars\ge\sars(t_1)+1$ and is affine in $\sars$ from there on, with $\tilde q(t_1)=q(t_1)$. Parts (c) and (d) of Lemma~\ref{lem:excess} are statements for each single $v$, and they do not use any symmetry under $v\mapsto-v$. So the same estimates give a contradiction. We go backwards from $t=1$, apply this claim at most $N_1$ times, and find $t^*$ with $\sars(t^*)\le c_3C_3/\ka$ and $\sd(t^*)\le\max(2^{1-N_1},\sqrt{\delta'})$. The rest of the proof is the same, with Lemma~\ref{lem:lower} applied on $[t^*,1]$.
+\end{proof}
+
+\section{A chain of crossings}\label{sec:chainofcrossings}
+
+\subsection{Directions and gates}\label{subsec:gates}
+Let $\bar e\in U$ be a unit vector, which is fixed in Section~\ref{subsec:change}, let $\bar e^\perp\in U$ be a unit vector orthogonal to $\bar e$, and
+\[
+e(\alpha)=\cos\alpha\ \bar e+\sin\alpha\ \bar e^\perp,\qquad\alpha_l=\frac{l\pi}{N_0}\quad(0\le l\le N_0),\qquad\alpha_{N_0}=\pi .
+\]
+By Lemma~\ref{lem:chain}(c) $\cX$ is a translate of a lattice in $U$, and every point of $U$ has a distance at most $C/\ka$ from $\cX$. We choose $X_0^\circ\in\cX$ and put
+\[
+\hat X_0=X_0^\circ,\qquad\hat X_{l+1}=\hat X_l+\ell\,e(\alpha_l) .
+\]
+For $1\le l\le N_0$ let $X_l^\circ\in\cX$ be a point with $\abs{X_l^\circ-\hat X_l}\le C/\ka$. For $0\le l\le N_0$ let $g_l^\circ=(0,X_l^\circ,\pi(l+\frac12))$. We define the \emph{gates}
+\[
+\cG_l=\big\{(Q,X,\pi(l+\tfrac12)):\ \abs Q\le\rho_Q,\ \abs{2Y_\iota\cdot(X-X_l^\circ)}\le1\ \ (\iota=1,2)\big\},\qquad1\le l\le N_0-1,
+\]
+and $\cG_0=\{g_0^\circ\}$, $\cG_{N_0}=\{g_{N_0}^\circ\}$. These sets are compact. By Lemma~\ref{lem:chain}(c) $\abs{X(g_l)-X_l^\circ}\le C/\ka$ for $g_l\in\cG_l$. Since $\ka\ell=\ka^{1-M_1}$ is large, we have for $g_l\in\cG_l$, $g_{l+1}\in\cG_{l+1}$
+\begin{equation}\label{eq:directions}
+X(g_{l+1})-X(g_l)=\ell_l\,e_l,\qquad\ell_l\in[\tfrac12\ell,2\ell],\qquad\abs{e_l}=1,\qquad\abs{e_l-e(\alpha_l)}\le\frac C{\ka\ell} .
+\end{equation}
+
+The function
+\[
+\cD(g_1,\dots,g_{N_0-1})=\sum_{l=0}^{N_0-1}d(g_l,g_{l+1}),\qquad g_0=g_0^\circ,\quad g_{N_0}=g_{N_0}^\circ,
+\]
+is continuous on the compact set $\prod_{l=1}^{N_0-1}\cG_l$. Let $(g_l)$ be a minimum of $\cD$, and let $\gamma_l$ be a minimal curve from $g_l$ to $g_{l+1}$, parametrized by the Euclidean arc length. We show in three steps that the concatenation of the $\gamma_l$ is the projection of an orbit.
+
+\subsection{Step 1: the minimum is attained in the interior}\label{subsec:step1}
+\emph{For $1\le l\le N_0-1$ we have $\abs{Q(g_l)}<\frac12\rho_Q$ and $\Theta(X(g_l))<0.1$. In particular $\abs{2Y_\iota\cdot(X(g_l)-X_l^\circ)}<\frac12$ for $\iota=1,2$.}
+
+Suppose that one of the first two inequalities fails for some $l$. We replace $g_l$ by $g_l^\circ$ and keep the other points. This changes the two summands $d(g_{l-1},g_l)$ and $d(g_l,g_{l+1})$ of $\cD$. By Lemma~\ref{lem:barrier}(c), applied four times, and by Lemma~\ref{lem:barrier}(b) for the change of the directions $e_{l-1}$ and $e_l$, which by~\eqref{eq:directions} is at most $C/(\ka\ell)\le\ka^{2M_0}$, the value of $\cD$ decreases at least by
+\begin{equation}\label{eq:decrease}
+\big[\cB_{e_{l-1}}^-(g_l)-\cB_{e_{l-1}}^-(g_l^\circ)\big]+\big[\cB_{e_l}^+(g_l)-\cB_{e_l}^+(g_l^\circ)\big]-\rad\,\abs{\Delta\fd}-C\ka^{-M_0-1}\ell^{-1/3}-C\ka^{-M_0}(\ka\ell)^{-1/2}.
+\end{equation}
+Here $\Delta\fd$ is the difference of the values of the function
+\[
+\fd(X)=\abs{X-X(g_{l-1})}+\abs{X(g_{l+1})-X}
+\]
+at the points $X(g_l)$ and $X_l^\circ$. The gradient of $\fd$ at a point $X$ of the segment between these two points is the difference of the unit vectors in the directions $X-X(g_{l-1})$ and $X(g_{l+1})-X$. As in~\eqref{eq:directions} these unit vectors differ from $e(\alpha_{l-1})$ and $e(\alpha_l)$ by at most $C/(\ka\ell)$. So
+\[
+\abs{\Delta\fd}\le\Big(\frac\pi{N_0}+\frac C{\ka\ell}\Big)\frac C\ka\le C'c_2\,\nu\sqrt\mu+\frac{C'}{\ka^2\ell}
+\]
+with an absolute constant $C'$, since $1/N_0\le c_2\,\ka\,\nu\sqrt\mu$. By Lemma~\ref{lem:splitting} each of the two brackets in~\eqref{eq:decrease} is at least $c_1\nu\sqrt\mu$. We now fix the absolute constant $c_2$ such that $\rad C'c_2\le\frac12c_1$. The terms with negative powers of $\ell$ are
+\[
+\ka^{-M_0-1}\ell^{-1/3}=\ka^{60B-2},\qquad\ka^{-M_0}(\ka\ell)^{-1/2}=\ka^{110B-3/2},\qquad\frac1{\ka^2\ell}=\ka^{300B-2},
+\]
+while $\nu\sqrt\mu\ge\ka^{50B+10}$ by~\eqref{eq:parineq}. As $60B-2>50B+10$ for $B\ge2$, these terms together are at most $\frac12c_1\nu\sqrt\mu$ for $m\ge m_0$. So $\cD$ decreases at least by $c_1\nu\sqrt\mu>0$. This contradicts the choice of $(g_l)$.
+
+For the last claim let $z=2Y_\iota\cdot(X(g_l)-X_l^\circ)\in[-1,1]$. Since $X_l^\circ\in\cX$, we have
+\[
+1-\cos z=1+\cos2\psi_\iota(0,X(g_l))\le\Theta(X(g_l))<0.1,\qquad\text{and so}\quad\abs z<\tfrac12 .
+\]
+
+\subsection{Step 2: the crossing points}\label{subsec:step2}
+\emph{Let $1\le l\le N_0-1$. All points of $\gamma_{l-1}$ and of $\gamma_l$ with $q=\pi(l+\frac12)$ are in the relative interior of $\cG_l$, that is, they satisfy the inequalities in the definition of $\cG_l$ strictly.}
+
+Let $g'$ be such a point on $\gamma_l$, and let $\gamma'$ be the arc of $\gamma_l$ from $g_l$ to $g'$. By Lemma~\ref{lem:barrier}(c) $\cE_{e_l}(\gamma_l)\le\cS(4)+C_2\rho_Q^2$. By Lemma~\ref{lem:lower} with $\sff=-4$ the excess of the arc from $g'$ to $g_{l+1}$ is at least $\cS(-4)$. So
+\[
+\cE_{e_l}(\gamma')\le\cS(4)-\cS(-4)+C_2\rho_Q^2\le C\rho_Q^2 .
+\]
+We apply Lemma~\ref{lem:lower} with $\sff=-4$ to the initial arcs of $\gamma'$ and get $\abs{\cS_{-4}(q)-\cS_{-4}(\pi(l+\frac12))}\le C\rho_Q^2$ along $\gamma'$. By~\eqref{eq:Sbounds} and $\rho_Q^2\le\ka^{20}$ this implies $\abs{q-\pi(l+\frac12)}\le0.1$ along $\gamma'$, so that $\sin^2q\ge\frac12$. Now Lemma~\ref{lem:excess}(a) shows that the Euclidean length of $\gamma'$ is at most $C\rho_Q^2/\mu\le\frac14\rho_Q$, since $\rho_Q\le\ka^{10}$ and $\mu\ge\ka^{1/2}$. With Step~1 we get $\abs{Q(g')}<\rho_Q$ and $\abs{2Y_\iota\cdot(X(g')-X_l^\circ)}<\frac12+C\ka<1$. For a point $g'$ on $\gamma_{l-1}$ the argument is the same, with the arc from $g'$ to $g_l$ in place of $\gamma'$.
+
+\subsection{Step 3: the concatenation is an orbit}\label{subsec:step3}
+Let $1\le l\le N_0-1$, and let $\hat\gamma$ be the concatenation of $\gamma_{l-1}$ and $\gamma_l$. Let $\gamma'$ be a curve from $g_{l-1}$ to $g_{l+1}$ which is uniformly close to $\hat\gamma$. As $q(g_{l-1})<\pi(l+\frac12)<q(g_{l+1})$, there is a point $g''$ on $\gamma'$ with $q(g'')=\pi(l+\frac12)$. The set of the points of $\hat\gamma$ with $q=\pi(l+\frac12)$ is compact, and by Step~2 it is contained in the relative interior of $\cG_l$. So $g''\in\cG_l$ if $\gamma'$ is close enough to $\hat\gamma$. Hence
+\[
+\cL(\gamma')\ge d(g_{l-1},g'')+d(g'',g_{l+1})\ge d(g_{l-1},g_l)+d(g_l,g_{l+1})=\cL(\hat\gamma),
+\]
+because $(g_l)$ is a minimum of $\cD$. So $\hat\gamma$ is minimal among all curves with the same end points which are uniformly close to it. It follows that $\hat\gamma$ is minimal between any two of its points which are close to each other along $\hat\gamma$: a curve between two such points which is not longer than the arc of $\hat\gamma$ between them has a Euclidean length of at most $1/\rad$ times the length of this arc; so it stays close to these points, and if we insert it into $\hat\gamma$, the resulting curve is uniformly close to $\hat\gamma$.
+
+Therefore the concatenation $\bar\gamma$ of $\gamma_0,\dots,\gamma_{N_0-1}$ is locally minimizing. By Lemma~\ref{lem:maupertuis} $\bar\gamma$ is, with a suitable parametrization, the $x$-component of a solution
+\[
+(p(\si),x(\si)),\qquad0\le\si\le\si_1,
+\]
+of the truncated system~\eqref{eq:reduced} with $\sH=E$.
+
+\section{End of the proof of Theorem~\ref{thm:instab}}\label{sec:end}
+
+\subsection{Bounds along the orbit}\label{subsec:orbitbounds}
+Let $0\le l\le N_0-1$. We consider the arc $\gamma_l$ of $\bar\gamma$ and put $\hat p=\rad e_l+\vpi_{-4}(q)\,k_P$. By the proof of Lemma~\ref{lem:lower} $\hat p\in D_x$, i.e.\ $\sH(\hat p,x)\le E=\sH(p,x)$. Since $x'=\pa_p\sH(p,x)$ and the Hessian of $\sH(\cdot,x)$ is at least $\frac12$, we get $(p-\hat p)\cdot x'\ge\frac14\abs{p-\hat p}^2$. As $p\cdot x'=\cL(x,x')$, integration over $\gamma_l$ gives with Lemma~\ref{lem:barrier}(c)
+\begin{align*}
+\frac14\int_{\gamma_l}\abs{p-\hat p}^2\,d\si&\le\cL(\gamma_l)-\rad e_l\cdot\big(X(g_{l+1})-X(g_l)\big)-\int_{\gamma_l}\vpi_{-4}(q)\,q'\,d\si\\
+&=\cE_{e_l}(\gamma_l)-\cS(-4)\le C\rho_Q^2\le C\ka^{20}.
+\end{align*}
+The function $\mathsf h=(\abs{p_V}^2+\abs{p_U-\rad e_l}^2)^{1/2}\le\abs{p-\hat p}$ is at most $1$, and it is Lipschitz continuous in $\si$ with the constant $1$, because $\abs{\pa_x\sW}\le1$. The $\si$-length of $\gamma_l$ is at least $1$, since $\abs{x'}\le1$ and the Euclidean length of $\gamma_l$ is at least $\frac12\ell$. Hence $(\max\mathsf h)^3\le8\int\mathsf h^2\,d\si\le C\ka^{20}$, and so
+\begin{equation}\label{eq:pbounds}
+\abs{p_V}\le\ka^6,\qquad\abs{p_U-\rad e_l}\le\ka^6\qquad\text{on }\gamma_l .
+\end{equation}
+From $\sH=E$ we get
+\[
+10\,\vpi^2=\tfrac12\rad^2-\tfrac12\abs{p_U}^2-\tfrac12\abs{p_V}^2+\sW\le C\ka^6+C\mu ,
+\]
+so that $\abs\vpi\le C\sqrt\mu\le0.05$.
+
+\emph{The truncation has no effect.} On $\gamma_l$ the chain components of $J=J^0+p$ are $J_n^0(1+y_r)+O(\ka^6)$ with $\abs{y_r}\le\frac1{16}$ and $J^0_n\ge\ka$, and the pendulum components are in $[0.8,1.2]$. So $J_n/J_n^0\in[\frac12,2]$ along the whole orbit, and $(p,x)$ is a solution of~\eqref{eq:reduced} without truncation. The right side of the equation for $\varphi$ in~\eqref{eq:slow} depends on $\varphi$ only through the projection $x$. So we obtain a solution of~\eqref{eq:slow} with $J=J^0+p$, if we determine the component of $\varphi$ orthogonal to $\bH$ by an integration. The angle of the mode $\nst$ is found in the same way. This gives a solution $w$ of the system with the Hamiltonian $\La+Z_4+P$ with $\abs{w_n}^2=\eps^2J_n$ for $n\in\cA$ and $w_n=0$ for $n\notin\cA$.
+
+\subsection{The change of the action of the mode \texorpdfstring{$4$}{4}}\label{subsec:change}
+The frequency $4=2i+2$ belongs to $i=1$, i.e.\ $j=0$, $r=1$. Let $y^*$ be the orthogonal projection of $(0,1,0,0,0)$ to $\spn(y^{(1)},y^{(2)})=\cT^\perp$. The functions
+\[
+\frac1{\sqrt5},\qquad\frac{r-2}{\sqrt{10}},\qquad\frac{(r-2)^2-2}{\sqrt{14}}\qquad(0\le r\le4)
+\]
+are an orthonormal basis of $\cT$. So $\abs{y^*}^2=1-\frac15-\frac1{10}-\frac1{14}=\frac{22}{35}$, and $y^*_1=\abs{y^*}^2$. We choose
+\[
+\bar e=\ch y,\qquad y=\frac{y^*}{\Sigma_m\abs{y^*}} .
+\]
+This is a unit vector, and $y_1=\abs{y^*}/\Sigma_m\ge(\frac{22}{35}\cdot\frac34)^{1/2}\ge0.68$. By~\eqref{eq:pbounds} and~\eqref{eq:directions}
+\[
+p_U(0)=\rad\,\bar e+O\Big(\ka^6+\frac1{\ka\ell}\Big),\qquad p_U(\si_1)=\rad\,e(\alpha_{N_0-1})+O\Big(\ka^6+\frac1{\ka\ell}\Big)=-\rad\,\bar e+O(\ka) .
+\]
+Since $J_4=1+p_4$, we get for $m\ge m_0$
+\begin{equation}\label{eq:J4}
+J_4(0)-J_4(\si_1)\ge2\rad\cdot0.68-O(\ka)\ge0.08 .
+\end{equation}
+
+\subsection{The time}\label{subsec:time}
+By~\eqref{eq:radial} $E\le p\cdot\pa_p\sH(p,x)=p\cdot x'$, and $\abs p\le2\rad$; so $\abs{x'}\ge\frac\rad4$. The Euclidean length of $\gamma_l$ is at most $\cL(\gamma_l)/\rad\le(\rad\ell_l+1)/\rad\le3\ell$. Hence $\si_1\le12N_0\ell/\rad$. As $N_0\le2(c_2\ka\nu\sqrt\mu)^{-1}\le\ka^{-\beta-12}$, we get $\si_1\le\ka^{-(\beta+M_1+13)}$. By~\eqref{eq:epskappa} $\ka^{-1}\le\eps^{-80}$. So the corresponding time is
+\begin{equation}\label{eq:time}
+T=\frac{\si_1}{\abs\la\eps^2}\le\eps^{-M},\qquad M=80(\beta+M_1+13)+3=28000\,B+1043,
+\end{equation}
+if $\eps\le\abs\la$. Since $B\le e^{20a}+2$, we have $M\le C_1e^{20a}$ with an absolute constant $C_1$.
+
+\subsection{The data}\label{subsec:data}
+Let $w(0)$ be the state of the orbit at $\si=0$ if $\la<0$, and at $\si=\si_1$ if $\la>0$; recall that $\si=-\la\eps^2t+\mathrm{const}$. In both cases $J_n\le2J_n^0$. For the chain frequencies $n=2i+2=10j+2r+2\le10j+10$ we have $J_n^0=B^{-j}\le B\cdot B^{-n/10}$; for $n\in\{1,3,5,7\}$ we have $J_n^0=1\le B\cdot B^{-n/10}$; and $J_{\nst}=B^{-\nst/10}$. Since $B^{-n/20}=e^{-a'n}$ by~\eqref{eq:B},
+\[
+\abs{w_n}\le2\sqrt B\,\eps\,e^{-a'n}\qquad(n\in\cA)
+\]
+at the time $0$ and at all times $0\le t\le T$. Here and below $C(a)$ denotes constants which depend only on $a$ and $\la$. As $a<a'$, we get $\abs{w(0)}_a=\sum_n\abs{w_n(0)}e^{a\abs n}\le C(a)\eps$ and $\norm{w(t)}_1\le C(a)\eps$ for $0\le t\le T$. So for small $\eps$ the function $u=\Phi(w)$ is a solution for the Hamiltonian $H_\la+F$ on $[0,T]$. The map $\Phi$ is the time one map of the flow of $X_\chi$ with $\chi\in\cP_2$, and by~\eqref{eq:expsize} $\abs{X_\chi(w)}_a\le C_\la\abs w_a^3$ with $\abs{X_\chi(w)}_a=\sum_l\abs{\pa_{\bar w_l}\chi}e^{a\abs l}$. So $\abs{u(0)}_a\le2C(a)\eps$ for small $\eps$. Finally $\babs{\abs{u_4}^2-\abs{w_4}^2}\le C(a)\eps^4$ at the times $0$ and $T$, and $\babs{\abs{w_4(T)}^2-\abs{w_4(0)}^2}\ge0.08\,\eps^2$ by~\eqref{eq:J4}. This gives~\eqref{eq:instab} for all $\eps\le\eps_0(a)$. Theorem~\ref{thm:instab} is proved.\qed
+
+\begin{remark}\label{rem:profile}
+In the proof $5m+10$ modes are excited, and $m$ is of the order $\log(1/\eps)$. The initial phases come from the minimization of $\cD$, and the switch frequency $\nst$ changes with $\eps$. So the profile $u(0)/\eps$ depends on $\eps$.
+\end{remark}
+
+\section{Consequences}\label{sec:consequences}
+
+\subsection{The largest exponent for a given width}\label{subsec:exponent}
+We prove the two bounds in~\eqref{eq:Mc}.
+
+\begin{proof}[Proof of~\eqref{eq:Mc}]
+\emph{Lower bound.} Data with $\sum_n\abs{u_n(0)}e^{a\abs n}\le\eps$ satisfy $\abs{u_n(0)}\le\eps e^{-a\abs n}$. Let $N\ge0$ be the largest integer with $6\sqrt5\,N<e^a$; so $e^a\le6\sqrt5\,(N+1)$. If $N\ge1$, then Corollary~\ref{cor:strip} shows that every $M<2N+4$ is admissible, and so $M_c(a)\ge2N+4\ge2(N+1)\ge e^a/(3\sqrt5)$. If $N=0$, then $e^a\le6\sqrt5$. In this case we use $\norm{u(0)}_1\le C(a)\eps$ and Theorem~\ref{thm:first} and get $M_c(a)\ge4>2\ge e^a/(3\sqrt5)$.
+
+\emph{Upper bound.} We apply Theorem~\ref{thm:instab} with $\eps/C$ in place of $\eps$, where $C=C(a)\ge1$ is the constant in~\eqref{eq:instab}. For all small $\eps$ we get data with $\sum_n\abs{u_n(0)}e^{a\abs n}\le\eps$ for which $\abs{u_4}^2$ changes by at least $\eps^2/(20C^2)$ within a time $T\le(C/\eps)^M$, where $M\le C_1e^{20a}$. For every $\delta>0$ this time is at most $\eps^{-M-\delta}$ if $\eps$ is small. So no exponent larger than $M$ is admissible, and $M_c(a)\le M\le C_1e^{20a}$.
+\end{proof}
+
+\subsection{Dirichlet conditions}\label{subsec:dirichlet}
+We use the construction of Sections~\ref{sec:perturbation}--\ref{sec:end} on the positive and on the negative frequencies at the same time.
+
+\begin{proof}[Proof of Corollary~\ref{cor:dirichlet}]
+Let $w^-=(w_{-n})_n$ be the reflection of $w$, let $P$ be the function~\eqref{eq:P}, and let $P^-(w)=P(w^-)$. The monomials of $P$ contain only positive frequencies, and those of $P^-$ only negative ones. We put
+\[
+F=(P+P^--R_6)\circ\Phi^{-1},\qquad\text{so that}\quad H_\la+F=(\La+Z_4+P+P^-)\circ\Phi^{-1} .
+\]
+All coefficients of $P+P^-$ are bounded by $\abs\la$. So $F\in\cP(C_0)$ by the argument after~\eqref{eq:F}. The function $H_\la$ is invariant under the reflection. Hence $\chi$ and $R_6$ are invariant, $\Phi$ commutes with the reflection, and $F$ is even.
+
+The function $\La+Z_4+P+P^-$ is invariant under the reflection and under gauge rotations. So the odd sequences, $w_{-n}=-w_n$, form an invariant space for its flow. On this space $w_0=0$, and the equations for $n\ge1$ are
+\[
+i\dot w_n=\big(n^2+2\la\cM-\la\abs{w_n}^2\big)w_n+\pa_{\bar w_n}P(w),\qquad\cM=2\sum_{n\ge1}\abs{w_n}^2 ,
+\]
+since $P^-$ does not contain $\bar w_n$ for $n\ge1$. Here $P$ and $\pa_{\bar w_n}P$ depend only on the $w_{n'}$ with $n'\ge1$. So these are the equations of Section~\ref{subsec:slow} for the modes $n\ge1$, with another value of the constant $\cM$. This constant occurs only in the definition of the angles $\varphi_n$ in~\eqref{eq:slowvar}. So the slow system~\eqref{eq:slow} is the same. The orbit constructed in Sections~\ref{sec:chainofcrossings} and~\ref{sec:end} therefore gives an odd solution $w$. The map $\Phi$ commutes with the reflection and with $w\mapsto-w$, so $u=\Phi(w)$ is odd. The estimates of Section~\ref{subsec:data} remain true with another constant $C(a)$.
+\end{proof}
+
+\subsection{The abstract framework of P\"oschel}\label{subsec:poschel}
+P\"oschel derives his theorem from a statement about Hamiltonians
+\begin{equation}\label{eq:Poschel}
+\mathbf H=\frac1\eta\ang{\alpha,I}+\frac12\ang{\mathbf AI,I}+\eta\,\mathbf F(z,\eta)+\mathbf S(z,\eta),\qquad I_k=\tfrac12(x_k^2+y_k^2)=\tfrac12\abs{z_k}^2\quad(k\ge1),
+\end{equation}
+with a small parameter $\eta>0$; see \cite[(6)]{P}, where $\eta$ is called $\eps$. The phase space consists of the sequences $z=(x,y)$ for which $\norm z_p^2=\sum_{k\ge1}k^{2p}\abs{z_k}^2$ is finite, and the equations are $\dot x_k=\pa\mathbf H/\pa y_k$, $\dot y_k=-\pa\mathbf H/\pa x_k$. In this section $\norm z_1$ is this norm with $p=1$. His Assumptions~A and~B are in essence the following:
+\begin{itemize}
+\item $\ang{\alpha,I}$ is comparable to $\norm z_p^2$, and $T_0\alpha\in2\pi\Z^\infty$ for some $T_0>0$;
+\item $\mathbf A$ is diagonal, and $\ang{\mathbf AI,I}$ is comparable to $\sum_kk^{2q}I_k^2$ for some $0\le q\le p$;
+\item the vector field of $\mathbf F$ is real analytic and bounded on a certain ball in the complexified space, uniformly for all small $\eta$;
+\item $\mathbf S$ is an integral of $\mathbf H$ which commutes with each of the other three terms.
+\end{itemize}
+Under these assumptions his Lemma~3.4 gives exponentially long stability of the actions for all data with $\norm{z(0)}_p\le1$ whose distance from a fixed finite dimensional coordinate subspace, in the norm with the index $q$, is at most $\eta^{1/4}$. The following corollary shows that in this framework one cannot replace the last condition by analyticity in a fixed strip.
+
+\begin{corollary}\label{cor:framework}
+Let $\la<0$, $p=1$, $q=0$, $\alpha_k=k^2$, $\mathbf A=-\la\,\mathrm{Id}$, $\mathbf S=\la(\sum_kI_k)^2$ and $\eta\,\mathbf F(z,\eta)=\eta^{-2}P(\sqrt\eta\,\hat w)$ with the function $P$ of~\eqref{eq:P}, where $\hat w_k=2^{-1/2}(x_k+iy_k)$ for $k\ge1$ and $\hat w_k=0$ for $k\le0$. Then Assumptions~A and~B hold, and the vector field of $\mathbf F$ is $O(\eta^6)$ on every ball. For every $a>0$ there are $M$ and $c(a)>0$ such that for all small $\eta$ there is a solution with
+\[
+\norm{z(0)}_1\le1,\qquad\abs{z_k(0)}\le e^{-ak}\quad(k\ge1),\qquad\abs{I_4(T)-I_4(0)}\ge c(a)\quad\text{for some }0<T\le\eta^{-M}.
+\]
+\end{corollary}
+
+\begin{proof}
+We have $\ang{\alpha,I}=\frac12\norm z_1^2$, $T_0=2\pi$ and $\ang{\mathbf AI,I}=\abs\la\sum_kI_k^2$. The function $\mathbf S$ commutes with all functions of the actions, and with $P$, since $P$ is invariant under gauge rotations. As $P$ starts with the degree $18$ and is analytic near $0$, the function $\mathbf F=\eta^{-3}P(\sqrt\eta\,\hat w)$ and its vector field are, for small $\eta$, analytic on a given ball and of the size $O(\eta^6)$ there. So the assumptions hold.
+
+The variables $\hat w_k$ satisfy $\abs{\hat w_k}^2=I_k$, and the equations for them are $i\frac{d\hat w_k}{ds}=\pa\mathbf H/\pa\bar{\hat w}_k$, where $s$ denotes the time in this framework. Let $w$ be a solution of the system with the Hamiltonian $\La+Z_4+P$ with $w_n=0$ for $n\le0$. Then $\hat w(s)=\eta^{-1/2}w(t)$, $s=\eta t$, is a solution of the system with the Hamiltonian
+\[
+\eta^{-2}(\La+Z_4+P)(\sqrt\eta\,\hat w)=\frac1\eta\sum_kk^2I_k+\la\Big(\sum_kI_k\Big)^2-\frac\la2\sum_kI_k^2+\eta^{-2}P(\sqrt\eta\,\hat w),
+\]
+and this is~\eqref{eq:Poschel} with our choices. Let $K_a\ge1$ be a large constant which depends on $a$. For small $\eta$ we put $\eps=\sqrt\eta/K_a$ and take the solution $w$ from the proof of Theorem~\ref{thm:instab} for this $\eps$. By Section~\ref{subsec:data} $\abs{w_n(0)}\le2\sqrt B\,\eps\,e^{-a'n}$ with $a'>a$. So
+\[
+\abs{z_k(0)}=\sqrt2\,\eta^{-1/2}\abs{w_k(0)}\le\frac{2\sqrt{2B}}{K_a}\,e^{-a'k},
+\]
+and if $K_a$ is large enough, then $\abs{z_k(0)}\le e^{-ak}$ and $\norm{z(0)}_1\le1$. By~\eqref{eq:J4} $\eps^{-2}\abs{w_4}^2$ changes by at least $0.08$. So $I_4=\eta^{-1}\abs{w_4}^2=K_a^{-2}\eps^{-2}\abs{w_4}^2$ changes by at least $c(a):=0.08/K_a^2$. If the change takes place within the time $T'\le\eps^{-M}=(K_a/\sqrt\eta)^M$ in the variable $t$, then in the variable $s$ it takes the time $\eta T'$, and this is at most $\eta^{-M}$ for small $\eta$.
+\end{proof}
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent first found the theorems and wrote complete proofs. Two other AI agents, working independently of each other, made hostile audits of this first version. One of them examined the whole text, and the other one the proof of Theorem~\ref{thm:instab}. They went through every line, rederived the estimates, and judged the proofs valid with minor corrections. All their corrections are carried out here. A further AI agent wrote the present version. Some statements are stronger here than in the version which was audited: Theorem~\ref{thm:stab} allows a larger range of $\rho_0$, Corollary~\ref{cor:entire} contains no factor $\eps$ in the second condition on the data and allows every $\delta<1$, and Theorem~\ref{thm:first} has the weight $\ang n^2$, uniformly over all data. The bound~\eqref{eq:Mc} for small $a$, Remark~\ref{rem:exponent}, the proof of Corollary~\ref{cor:dirichlet} (which was suggested in one of the audits), the computation at the end of Section~\ref{subsec:perturbation}, the explicit parameters in Section~\ref{subsec:parameters} and the elementary proof of Lemma~\ref{lem:maupertuis} were also added after the audits. Afterwards a further AI agent audited the whole present version line by line, including these parts, and judged it valid with minor corrections, which are carried out here. The remarks in the list of references on what we read in \cite{BeG}, \cite{Hu}, \cite{KP} and \cite{P93} refer to this auditor. Two more AI agents, who knew only the statements, found their own proofs, one of them for Corollaries~\ref{cor:strip} and~\ref{cor:entire} and Theorem~\ref{thm:first}, and the other one for Theorem~\ref{thm:instab}. No human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bam99]{Bam} D.~Bambusi, \emph{Nekhoroshev theorem for small amplitude solutions in nonlinear Schr\"odinger equations}, Math. Z. \textbf{230} (1999), no.~2, 345--387. We read the preprint mp\_arc 98-153 (March 1998) and use its numbering.
+
+\bibitem[BB02]{BB} M.~Berti and P.~Bolle, \emph{Fast Arnold diffusion in systems with three time scales}, Discrete Contin. Dyn. Syst. \textbf{8} (2002), no.~3, 795--811; arXiv:math/0103065v1, 10 March 2001. We read the introduction of the arXiv version.
+
+\bibitem[BC25]{BC} J.~Bernier and N.~Camps, \emph{Long time stability for cubic nonlinear Schr\"odinger equations on non-rectangular flat tori}, J. \'Ec. polytech. Math. \textbf{12} (2025), 713--800; arXiv:2402.04122v2, 24 June 2025. We use the page numbers of the arXiv version.
+
+\bibitem[BCGW24]{BCGW} J.~Bernier, N.~Camps, B.~Gr\'ebert and Z.~Wang, \emph{Exponential stability of solutions to the Schr\"odinger--Poisson equation}, Discrete Contin. Dyn. Syst. \textbf{44} (2024), no.~11, 3398--3442; arXiv:2310.16476v2, 9 November 2023. We use the page numbers of the arXiv version.
+
+\bibitem[BeG22]{BeG} J.~Bernier and B.~Gr\'ebert, \emph{Birkhoff normal forms for Hamiltonian PDEs in their energy space}, J. \'Ec. polytech. Math. \textbf{9} (2022), 681--745; arXiv:2102.09852v2, 23 June 2021. We read the introduction of the arXiv version and use its numbering.
+
+\bibitem[BFG20]{BFG} J.~Bernier, E.~Faou and B.~Gr\'ebert, \emph{Rational normal forms and stability of small solutions to nonlinear Schr\"odinger equations}, Ann. PDE \textbf{6} (2020), no.~2, Paper No.~14; arXiv:1812.11414v1, 29 December 2018. We use the page numbers of the arXiv version.
+
+\bibitem[BG24]{BG} D.~Bambusi and P.~G\'erard, \emph{A Nekhoroshev theorem for some perturbations of the Benjamin--Ono equation with initial data close to finite gap tori}, Math. Z. \textbf{307} (2024), no.~3, Paper No.~54; arXiv:2312.02833v1, 5 December 2023. We use the numbering of the arXiv version.
+
+\bibitem[BK05]{BK} J.~Bourgain and V.~Kaloshin, \emph{On diffusion in high-dimensional Hamiltonian systems}, J. Funct. Anal. \textbf{229} (2005), no.~1, 1--61. We could read only the abstract.
+
+\bibitem[Bo97]{Bo97} J.~Bourgain, \emph{Quasi-periodic solutions of Hamiltonian evolution equations}, in: Stochastic Processes and Functional Analysis, Lecture Notes in Pure and Appl. Math. \textbf{186}, Dekker, New York, 1997, 17--38. We read the preprint IHES/M/95/79 (August 1995) and use its page numbers.
+
+\bibitem[Bo00]{Bo00} J.~Bourgain, \emph{On diffusion in high-dimensional Hamiltonian systems and PDE}, J. Anal. Math. \textbf{80} (2000), 1--35. We could read only the review Zbl~0964.35143 by B.~Kruglikov.
+
+\bibitem[Bo04]{Bo04} J.~Bourgain, \emph{Remarks on stability and diffusion in high-dimensional Hamiltonian systems and partial differential equations}, Ergodic Theory Dynam. Systems \textbf{24} (2004), no.~5, 1331--1357. We could read only the abstract.
+
+\bibitem[Bou12]{Bm} A.~Bounemoura, \emph{An example of instability in high-dimensional Hamiltonian systems}, Int. Math. Res. Not. IMRN \textbf{2012}, no.~3, 685--716; arXiv:1006.2296v2, 8 November 2010.
+
+\bibitem[BT99]{BT} S.~Bolotin and D.~Treschev, \emph{Unbounded growth of energy in nonautonomous Hamiltonian systems}, Nonlinearity \textbf{12} (1999), no.~2, 365--388. We read the introduction.
+
+\bibitem[Ca24]{C} N.~Camps, \emph{Stability results for the nonlinear Schr\"odinger equation on Diophantine tori}, Journ\'ees \'equations aux d\'eriv\'ees partielles (2024), Expos\'e no.~III, 15~pp.
+
+\bibitem[FG13]{FG} E.~Faou and B.~Gr\'ebert, \emph{A Nekhoroshev-type theorem for the nonlinear Schr\"odinger equation on the torus}, Anal. PDE \textbf{6} (2013), no.~6, 1243--1262; arXiv:1003.4845v1, 25 March 2010. We use the numbering of the arXiv version.
+
+\bibitem[GG24]{GG} F.~Giuliani and M.~Guardia, \emph{Arnold diffusion in Hamiltonian systems on infinite lattices}, Comm. Pure Appl. Math. \textbf{77} (2024), no.~8, 3333--3426; arXiv:2204.10602v1, 22 April 2022.
+
+\bibitem[Gi21]{Gi} F.~Giuliani, \emph{Transfers of energy through fast diffusion channels in some resonant PDEs on the circle}, Discrete Contin. Dyn. Syst. \textbf{41} (2021), no.~11, 5057--5085; arXiv:2009.04228v2, 12 March 2021. We read the introduction and the statements of the theorems in the arXiv version.
+
+\bibitem[GT12]{GT} B.~Gr\'ebert and L.~Thomann, \emph{Resonant dynamics for the quintic nonlinear Schr\"odinger equation}, Ann. Inst. H. Poincar\'e Anal. Non Lin\'eaire \textbf{29} (2012), no.~3, 455--477; arXiv:1111.6827v1, 29 November 2011. We use the numbering of the arXiv version.
+
+\bibitem[Hu26]{Hu} G.~Huang, \emph{Long-time stability of KdV actions near finite-gap tori under Hamiltonian perturbations}, preprint, not refereed, arXiv:2610.34601v3, 17 December 2026. We read Section~1 and the statement of Theorem~2.2.
+
+\bibitem[KLS14]{KLS} V.~Kaloshin, M.~Levi and M.~Saprykina, \emph{Arnold diffusion in a pendulum lattice}, Comm. Pure Appl. Math. \textbf{67} (2014), no.~5, 748--775; arXiv:1104.0580v1, 4 April 2011. We use the page numbers of the arXiv version.
+
+\bibitem[KP96]{KP} S.~Kuksin and J.~P\"oschel, \emph{Invariant Cantor manifolds of quasi-periodic oscillations for a nonlinear Schr\"odinger equation}, Ann. of Math. (2) \textbf{143} (1996), no.~1, 149--179. We know this paper only through \cite{P} and \cite{BC}.
+
+\bibitem[Ku04]{K} S.~B.~Kuksin, \emph{Fifteen years of KAM for PDE}, in: Geometry, Topology, and Mathematical Physics, Amer. Math. Soc. Transl. Ser.~2 \textbf{212}, Amer. Math. Soc., Providence, RI, 2004, 237--258. We read the preprint of ETH Z\"urich (2002) and use its page numbers.
+
+\bibitem[LX24]{LX} J.~Liu and D.~Xiang, \emph{Exact global control of small divisors in rational normal form}, Nonlinearity \textbf{37} (2024), no.~7, Paper No.~075020; arXiv:2307.12652v1, 24 July 2023. We use the numbering of the arXiv version.
+
+\bibitem[Ma18]{Mas} A.~Maspero, \emph{Tame majorant analyticity for the Birkhoff map of the defocusing nonlinear Schr\"odinger equation on the circle}, Nonlinearity \textbf{31} (2018), no.~5, 1981--2030; arXiv:1707.01668v2, 1 May 2018. We use the numbering of the arXiv version.
+
+\bibitem[P\"o93]{P93} J.~P\"oschel, \emph{Nekhoroshev estimates for quasi-convex hamiltonian systems}, Math. Z. \textbf{213} (1993), no.~2, 187--216. We read Sections~3 and~4.
+
+\bibitem[P\"o99]{P} J.~P\"oschel, \emph{On Nekhoroshev estimates for a nonlinear Schr\"odinger equation and a theorem by Bambusi}, Nonlinearity \textbf{12} (1999), no.~6, 1587--1600.
+
+\bibitem[YL25]{YL1} B.~Yu and Y.~Li, \emph{Nekhoroshev type stability for non-local semilinear Schr\"odinger equations}, preprint, not refereed, arXiv:2512.16299v3, 8 July 2026.
+
+\bibitem[YL26]{YL2} B.~Yu and Y.~Li, \emph{Effective stability and sharp logarithmic time scales for Hamiltonian PDEs on the circle}, preprint, not refereed, arXiv:2610.29307v1, 21 October 2026.
+
+\end{thebibliography}
+
+\end{document}

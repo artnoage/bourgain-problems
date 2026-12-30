@@ -1,0 +1,27 @@
+mu>=k^1/2              smallest margin    0.0500 at (B,theta)=2,1/40
+mu<=k^1/4              smallest margin    0.0250 at (B,theta)=2,1/80
+nu<=k^(b+8)            smallest margin    0.2000 at (B,theta)=2,1/80
+nu>=k^(b+9)            smallest margin    0.6000 at (B,theta)=2,1/40
+nu<=k^20               smallest margin   88.2000 at (B,theta)=2,1/80
+rQ2<=k^20 c*           smallest margin    8.3375 at (B,theta)=2,1/80
+nu sqrt mu<=rQ2        smallest margin   40.0000 at (B,theta)=2,1/80
+c*^2<=mu               smallest margin   79.5500 at (B,theta)=2,1/40
+nu sqrtmu>=k^(b+10)    smallest margin    1.3750 at (B,theta)=2,1/40
+W2                     smallest margin    0.3900 at (B,theta)=2,1/80
+W4                     smallest margin    8.7500 at (B,theta)=2,1/40
+8.3: Q<=k^9            smallest margin    5.1688 at (B,theta)=2,1/80
+8.3: q                 smallest margin   68.2000 at (B,theta)=2,1/80
+8.4b dir               smallest margin  437.0000 at (B,theta)=2,1/80
+(8.8)a                 smallest margin  119.0000 at (B,theta)=2,1/80
+(8.8)b                 smallest margin   49.3750 at (B,theta)=2,1/40
+8.4c lower             smallest margin    1.0000 at (B,theta)=2,1/80
+9.2 t1                 smallest margin    9.3750 at (B,theta)=2,1/40
+9.2 t2                 smallest margin  109.8750 at (B,theta)=2,1/40
+9.2 t3                 smallest margin  489.3750 at (B,theta)=2,1/40
+8.5: mu/k              smallest margin    0.5500 at (B,theta)=2,1/40
+8.5: sqrtmu/k          smallest margin    0.7750 at (B,theta)=2,1/40
+step2: rQ2/mu<=rQ      smallest margin   33.8625 at (B,theta)=2,1/40
+8.2 xi^2<=Delta        smallest margin  106.4750 at (B,theta)=2,1/80
+10.1: k^20/3           smallest margin   16.7792 at (B,theta)=2,1/80
+N0                     smallest margin  109.3375 at (B,theta)=2,1/80
+time                   smallest margin    3.3750 at (B,theta)=2,1/40

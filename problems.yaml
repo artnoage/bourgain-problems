@@ -1656,7 +1656,7 @@ problems:
   paper: Bourgain, Lect. Notes Pure Appl. Math. 186 (1997)
   status: PARTIALLY SOLVED
   status_label: PARTIALLY SOLVED
-  our_progress: 'partial, verified (passed hostile audit and blind reconstruction): cubic NLS on the circle with any analytic gauge and translation invariant perturbation of order six: the actions of all small entire data are stable for every power of 1/ε, and those of data in a strip of width a for powers up to c·exp(a) (audited: in every strip up to the time ε^{-4}·exp(c·sqrt(log(1/ε))), and a rate for all H^1 data at the time ε^{-4}); for one non-local perturbation this fails in every fixed strip, already for one action. Open: local equations with data in a fixed strip, exponentially long times for all entire data, dimension at least two'
+  our_progress: 'partial, verified (passed hostile audit and blind reconstruction): cubic NLS on the circle with any analytic gauge and translation invariant perturbation of order six: the actions of all small entire data are stable for every power of 1/ε, and those of data in a strip of width a for powers up to c·exp(a) (audited: in every strip up to the time ε^{-4}·exp(c·sqrt(log(1/ε))), and a rate for all H^1 data at the time ε^{-4}); for one non-local perturbation this fails in every fixed strip, already for one action. Paper in papers/. AI-generated proof, not refereed, not checked by a human. Open: local equations with data in a fixed strip, exponentially long times for all entire data, dimension at least two'
   slug: nekhoroshev-type-stability-hamiltonian-pde-conve
   pdf: problems/p136-nekhoroshev-type-stability-hamiltonian-pde-conve/problem.pdf
   solution: ''

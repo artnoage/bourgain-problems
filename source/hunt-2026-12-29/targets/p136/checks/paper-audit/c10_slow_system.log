@@ -1,0 +1,5 @@
+B=2 m=4 eps=0.7 lam=1.0: |dJ/dsigma - dW/dphi|/eps^14 = 1.23e-49, |dphi/dsigma - (J - dW/dJ)|/eps^14 = 1.16e-49, component of dJ/dsigma outside H: 2.22e-54
+B=2 m=4 eps=0.8 lam=-2.0: |dJ/dsigma - dW/dphi|/eps^14 = 3.89e-50, |dphi/dsigma - (J - dW/dJ)|/eps^14 = 2.83e-50, component of dJ/dsigma outside H: 3.81e-56
+B=3 m=4 eps=0.9 lam=0.5: |dJ/dsigma - dW/dphi|/eps^14 = 1.11e-49, |dphi/dsigma - (J - dW/dJ)|/eps^14 = 3.94e-50, component of dJ/dsigma outside H: 5.73e-55
+B=2 m=8 eps=1.1 lam=-1.0: |dJ/dsigma - dW/dphi|/eps^14 = 2.27e-50, |dphi/dsigma - (J - dW/dJ)|/eps^14 = 4.4e-50, component of dJ/dsigma outside H: 5.15e-51
+finished
