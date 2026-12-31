@@ -1,0 +1,13 @@
+general v, eta=.4/lam^2  lam=  40  (28.5): 2.2e-16  lam*max|G_nn-1|=0.002  lam^2*max offdiag G (centre)=0.029  lam*max|d/ds d_n - 1|=0.016 lam*max|d/ds b_n|=0.009
+general v, eta=.4/lam^2  lam=  80  (28.5): 2.2e-16  lam*max|G_nn-1|=0.001  lam^2*max offdiag G (centre)=0.029  lam*max|d/ds d_n - 1|=0.008 lam*max|d/ds b_n|=0.004
+general v, eta=.4/lam^2  lam= 160  (28.5): 2.2e-16  lam*max|G_nn-1|=0.000  lam^2*max offdiag G (centre)=0.029  lam*max|d/ds d_n - 1|=0.004 lam*max|d/ds b_n|=0.002
+general v, p>0           lam=  40  (28.5): 4.4e-16  lam*max|G_nn-1|=0.007  lam^2*max offdiag G (centre)=0.152  lam*max|d/ds d_n - 1|=0.025 lam*max|d/ds b_n|=0.001
+general v, p>0           lam=  80  (28.5): 4.4e-16  lam*max|G_nn-1|=0.004  lam^2*max offdiag G (centre)=0.152  lam*max|d/ds d_n - 1|=0.012 lam*max|d/ds b_n|=0.001
+general v, p>0           lam= 160  (28.5): 2.2e-16  lam*max|G_nn-1|=0.002  lam^2*max offdiag G (centre)=0.152  lam*max|d/ds d_n - 1|=0.006 lam*max|d/ds b_n|=0.000
+cos u=2.5                lam=  40  (28.5): 2.2e-16  lam*max|G_nn-1|=0.012  lam^2*max offdiag G (centre)=0.357  lam*max|d/ds d_n - 1|=0.088 lam*max|d/ds b_n|=0.051
+cos u=2.5                lam=  80  (28.5): 2.2e-16  lam*max|G_nn-1|=0.006  lam^2*max offdiag G (centre)=0.357  lam*max|d/ds d_n - 1|=0.044 lam*max|d/ds b_n|=0.025
+cos u=2.5                lam= 160  (28.5): 2.2e-16  lam*max|G_nn-1|=0.003  lam^2*max offdiag G (centre)=0.357  lam*max|d/ds d_n - 1|=0.022 lam*max|d/ds b_n|=0.013
+counting: negative eigenvalues of J_s on [1,N] (differences) / eigenvalues of H' in a box / 2N(rho(s0)-rho(s))
+general v, eta=.4/lam^2  252 / 252 / 251.99  505 / 506 / 505.28  801 / 801 / 800.61   sign changes of a: [np.int64(57), np.int64(309), np.int64(562), np.int64(858)]  |2N rho|: ['57.4', '309.4', '562.7', '858.0']
+general v, p>0           295 / 295 / 294.01  549 / 549 / 549.08  800 / 800 / 800.45   sign changes of a: [np.int64(857), np.int64(562), np.int64(308), np.int64(57)]  |2N rho|: ['856.6', '562.6', '307.5', '56.2']
+cos u=2.5                343 / 343 / 342.66  628 / 628 / 626.62  1000 / 1000 / 999.70   sign changes of a: [np.int64(0), np.int64(343), np.int64(628), np.int64(1000)]  |2N rho|: ['0.5', '343.2', '627.1', '1000.2']

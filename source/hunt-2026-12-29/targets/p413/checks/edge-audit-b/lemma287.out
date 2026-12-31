@@ -1,0 +1,32 @@
+4+sqrt6 = 6.449490
+--- w = golden (sqrt5-1)/2 = 0.618033989, sin^2 = 0.868684
+  m=1.0  max Sigma_m = 2.84022384   2+(2+maxS)/m = 6.84022384   from K_x: 6.84022384   sufficient (iii): 6.84022384
+  m=1.1  max Sigma_m = 2.98617858   2+(2+maxS)/m = 6.53288962   from K_x: 6.53288967   sufficient (iii): 6.40020349
+  m=1.5  max Sigma_m = 3.62593995   2+(2+maxS)/m = 5.75062664   from K_x: 5.75062678   sufficient (iii): 5.22681589
+  m=3.0  max Sigma_m = 6.34836872   2+(2+maxS)/m = 4.78278957   from K_x: 4.78278980   sufficient (iii): 3.61340795
+--- w = sqrt2-1 = 0.414213562, sin^2 = 0.929108
+  m=1.0  max Sigma_m = 3.07218982   2+(2+maxS)/m = 7.07218982   from K_x: 7.07218982   sufficient (iii): 7.07218982
+  m=1.1  max Sigma_m = 3.22766236   2+(2+maxS)/m = 6.75242033   from K_x: 6.75242035   sufficient (iii): 6.61108166
+  m=1.5  max Sigma_m = 3.87949356   2+(2+maxS)/m = 5.91966237   from K_x: 5.91966249   sufficient (iii): 5.38145988
+  m=3.0  max Sigma_m = 6.55356027   2+(2+maxS)/m = 4.85118676   from K_x: 4.85118705   sufficient (iii): 3.69072994
+--- w = 0.47421 = 0.474210000, sin^2 = 0.993450
+  m=1.0  max Sigma_m = 3.68888053   2+(2+maxS)/m = 7.68888053   from K_x: 7.68888053   sufficient (iii): 7.68888053
+  m=1.1  max Sigma_m = 3.87371225   2+(2+maxS)/m = 7.33973841   from K_x: 7.33973841   sufficient (iii): 7.17170957
+  m=1.5  max Sigma_m = 4.61932121   2+(2+maxS)/m = 6.41288080   from K_x: 6.41288080   sufficient (iii): 5.79258702
+  m=3.0  max Sigma_m = 7.46501385   2+(2+maxS)/m = 5.15500462   from K_x: 5.15500462   sufficient (iii): 3.89629351
+--- w = 1/2 - 1/(100 pi) = 0.496816901, sin^2 = 0.999900
+  m=1.0  max Sigma_m = 3.96019967   2+(2+maxS)/m = 7.96019967   from K_x: 7.96019967   sufficient (iii): 7.96019967
+  m=1.1  max Sigma_m = 4.15825730   2+(2+maxS)/m = 7.59841573   from K_x: 7.59841573   sufficient (iii): 7.41836334
+  m=1.5  max Sigma_m = 4.95125985   2+(2+maxS)/m = 6.63417324   from K_x: 6.63417324   sufficient (iii): 5.97346645
+  m=3.0  max Sigma_m = 7.93111798   2+(2+maxS)/m = 5.31037266   from K_x: 5.31037266   sufficient (iii): 3.98673322
+--- w = pi-3 = 0.141592654, sin^2 = 0.185159
+  m=1.0  max Sigma_m = 2.72454457   2+(2+maxS)/m = 6.72454457   from K_x: 6.72454458   sufficient (iii): 6.72454457
+  m=1.1  max Sigma_m = 2.86610245   2+(2+maxS)/m = 6.42372950   from K_x: 6.42372950   sufficient (iii): 6.29504052
+  m=1.5  max Sigma_m = 3.50808073   2+(2+maxS)/m = 5.67205382   from K_x: 5.67205382   sufficient (iii): 5.14969638
+  m=3.0  max Sigma_m = 6.26942954   2+(2+maxS)/m = 4.75647651   from K_x: 4.75647651   sufficient (iii): 3.57484819
+kappa_c(w) on a grid of w (L=1500):
+  min 6.59118 at w=0.29319, max 7.99801 at w=0.49984
+  w=0.490002  kappa_c >= 7.876321
+  w=0.499002  kappa_c >= 7.987475
+  w=0.499902  kappa_c >= 7.998765
+  w=0.499992  kappa_c >= 7.999691

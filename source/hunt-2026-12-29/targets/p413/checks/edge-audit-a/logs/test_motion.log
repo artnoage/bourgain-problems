@@ -1,0 +1,13 @@
+--- 28.11 item 8
+kappa_c = 7.6888805263708
+u^2/sin^2=7.339 u=2.70017: number 300, max|E-f(0)|/r_om = 1.1002
+u^2/sin^2=8.039 u=2.82601: number 300, max|E-f(0)|/r_om = 0.9166
+--- (28.16): lam^2 * sup_t (mass off the diagonal), start on the diagonal; and (28.15)
+cos,u=3    lam=   15  lam^2*sup off-diagonal mass = 2.312 ; time average of mass in |n-n0|<2.5, T=375: 0.590
+cos,u=3    lam=   30  lam^2*sup off-diagonal mass = 2.366 ; time average of mass in |n-n0|<2.5, T=750: 0.599
+cos,u=3    lam=   60  lam^2*sup off-diagonal mass = 2.379 ; time average of mass in |n-n0|<2.5, T=1500: 0.602
+cos,u=3    lam=  120  lam^2*sup off-diagonal mass = 2.383 ; time average of mass in |n-n0|<2.5, T=3000: 0.602
+general v  lam=   15  lam^2*sup off-diagonal mass = 1.978 ; time average of mass in |n-n0|<2.5, T=375: 0.640
+general v  lam=   30  lam^2*sup off-diagonal mass = 1.994 ; time average of mass in |n-n0|<2.5, T=750: 0.607
+general v  lam=   60  lam^2*sup off-diagonal mass = 2.055 ; time average of mass in |n-n0|<2.5, T=1500: 0.598
+general v  lam=  120  lam^2*sup off-diagonal mass = 2.028 ; time average of mass in |n-n0|<2.5, T=3000: 0.596

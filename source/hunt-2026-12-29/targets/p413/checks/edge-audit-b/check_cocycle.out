@@ -1,0 +1,12 @@
+lam=   50 u=3.0 w=0.61803 s/(lam r)=0.3: iter.res 1.3e-15  |u-p| 3.67e-04 |w| 8.52e-05  |A-B| 7.52e-04 (x lam: 0.04)  mean log(1+w) -8.1e-19  (27.31) err 1.1e-15
+lam=   50 u=3.0 w=0.61803 s/(lam r)=0.9: iter.res 2.2e-16  |u-p| 1.33e-03 |w| 2.55e-04  |A-B| 8.18e-03 (x lam: 0.41)  mean log(1+w) -1.2e-17  (27.31) err 3.6e-15
+lam=   50 u=2.5 w=0.47141 s/(lam r)=0.3: iter.res 2.2e-16  |u-p| 2.69e-04 |w| 1.46e-05  |A-B| 4.07e-04 (x lam: 0.02)  mean log(1+w) 1.2e-18  (27.31) err 1.2e-15
+lam=   50 u=2.5 w=0.47141 s/(lam r)=0.9: iter.res 1.7e-14  |u-p| 1.22e-03 |w| 4.38e-05  |A-B| 5.52e-03 (x lam: 0.28)  mean log(1+w) -6.7e-18  (27.31) err 3.8e-15
+lam=  200 u=3.0 w=0.61803 s/(lam r)=0.3: iter.res 1.6e-15  |u-p| 2.30e-05 |w| 5.33e-06  |A-B| 4.70e-05 (x lam: 0.01)  mean log(1+w) -1.0e-17  (27.31) err 1.1e-15
+lam=  200 u=3.0 w=0.61803 s/(lam r)=0.9: iter.res 7.8e-14  |u-p| 8.30e-05 |w| 1.60e-05  |A-B| 5.12e-04 (x lam: 0.10)  mean log(1+w) 1.8e-18  (27.31) err 3.6e-15
+lam=  200 u=2.5 w=0.47141 s/(lam r)=0.3: iter.res 2.2e-16  |u-p| 1.68e-05 |w| 9.14e-07  |A-B| 2.54e-05 (x lam: 0.01)  mean log(1+w) -8.3e-18  (27.31) err 1.2e-15
+lam=  200 u=2.5 w=0.47141 s/(lam r)=0.9: iter.res 1.1e-14  |u-p| 7.60e-05 |w| 2.74e-06  |A-B| 3.45e-04 (x lam: 0.07)  mean log(1+w) -5.4e-18  (27.31) err 3.8e-15
+lam=  800 u=3.0 w=0.61803 s/(lam r)=0.3: iter.res 2.2e-19  |u-p| 1.43e-06 |w| 3.33e-07  |A-B| 2.94e-06 (x lam: 0.00)  mean log(1+w) 7.5e-18  (27.31) err 1.1e-15
+lam=  800 u=3.0 w=0.61803 s/(lam r)=0.9: iter.res 2.2e-16  |u-p| 5.19e-06 |w| 9.99e-07  |A-B| 3.20e-05 (x lam: 0.03)  mean log(1+w) -3.0e-19  (27.31) err 3.6e-15
+lam=  800 u=2.5 w=0.47141 s/(lam r)=0.3: iter.res 5.7e-14  |u-p| 1.05e-06 |w| 5.71e-08  |A-B| 1.59e-06 (x lam: 0.00)  mean log(1+w) 9.9e-18  (27.31) err 1.2e-15
+lam=  800 u=2.5 w=0.47141 s/(lam r)=0.9: iter.res 2.6e-19  |u-p| 4.75e-06 |w| 1.71e-07  |A-B| 2.16e-05 (x lam: 0.02)  mean log(1+w) 2.7e-18  (27.31) err 3.8e-15
