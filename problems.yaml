@@ -1,4 +1,4 @@
-description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P070, P122, P151, P152, P223, P262, P301, P317, P344, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column) and P199 (30 December: open again, because the authors withdrew its only source, arXiv:2008.10171). Sheets exist for every problem that is not solved and not excluded.'
+description: 'Index of problems stated in Jean Bourgain''s papers. Status is the literature verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project''s audit), P272, P389 (9 December: Bourgain''s conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P064, P068, P070, P122, P151, P152, P223, P262, P301, P317, P344, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column) and P199 (30 December: open again, because the authors withdrew its only source, arXiv:2008.10171). Sheets exist for every problem that is not solved and not excluded.'
 areas:
 - Harmonic analysis
 - Geometric measure theory
@@ -789,12 +789,12 @@ problems:
   area: Ergodic theory
   year: 1988
   paper: Bourgain, LNM 1317 (1988)
-  status: PARTIALLY SOLVED
-  status_label: PARTIALLY SOLVED (claimed for primes; squares open)
-  our_progress: No progress yet.
-  slug: wiener-wintner-theorem-arithmetic-sets-squares
-  pdf: problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf
-  solution: ''
+  status: SOLVED
+  status_label: 'SOLVED (claimed; unrefereed, AI-assisted; assembled from two sources)'
+  our_progress: ''
+  slug: ''
+  pdf: ''
+  solution: 'Yes (claimed): for every f ∈ L^p, p > 1, there is one null set outside which the means (1/N) Σ_{n≤N} z^{P(n)} f(T^{P(n)}x) converge for all abs(z) = 1, for the squares and for every integer-valued polynomial P (P(n) ≥ 0 if T is not invertible): Z. Wang, hexagon:2612.12324v1, 30 December 2026, Theorem 1.1 (unrefereed, AI-assisted; proof checked by this project, our check). For the primes: J. Fornal, A. Fragkos, B. Krause, M. Lacey, H. Mousavi, Y.-C. Sun, arXiv:2601.10459v3, 9 July 2026, abstract and Theorem 1.2 (unrefereed; not checked by this project). Not covered: other arithmetic sets, such as the integer parts of a real polynomial. For p = 1 the statement is false for the squares'
 - id: P065
   title: 'random rotations: dropping the log(1/eps) factor'
   area: Convex and metric geometry

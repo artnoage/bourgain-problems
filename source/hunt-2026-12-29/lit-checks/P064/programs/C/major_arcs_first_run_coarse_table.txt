@@ -1,0 +1,19 @@
+# First run, with a table of Phi that was too coarse (spacing 1/8): no decay. With spacing 1/64 and interpolation the decay appears, see major_arcs.txt.
+16 {'U=1': 0.64002, 'U=N^(1/4)': 0.64002, 'U=sqrt N': 0.4558} sqrtN*err=1.823 | derivative/L {'U=1': 6.64088, 'U=N^(1/4)': 6.64088, 'U=sqrt N': 12.64825} sqrtN*err=50.593
+32 {'U=1': 0.64006, 'U=N^(1/4)': 0.64006, 'U=sqrt N': 0.45286} sqrtN*err=2.562 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 6.64141, 'U=sqrt N': 4.69994} sqrtN*err=26.587
+64 {'U=1': 0.64006, 'U=N^(1/4)': 0.64006, 'U=sqrt N': 0.32025} sqrtN*err=2.562 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 6.64141, 'U=sqrt N': 3.32378} sqrtN*err=26.590
+128 {'U=1': 0.64006, 'U=N^(1/4)': 0.64006, 'U=sqrt N': 0.32005} sqrtN*err=3.621 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 6.64141, 'U=sqrt N': 3.32095} sqrtN*err=37.572
+256 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.22631} sqrtN*err=3.621 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} sqrtN*err=46.728
+512 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.22629} sqrtN*err=5.120 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} sqrtN*err=66.084
+
+real	0m6.496s
+user	0m6.343s
+sys	0m0.931s
+256 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.22631} N^(1/4)*err=0.905 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} N^(1/4)*err=11.682
+512 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.22629} N^(1/4)*err=1.076 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} N^(1/4)*err=13.892
+1024 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.20605} N^(1/4)*err=1.166 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} N^(1/4)*err=16.521
+2048 {'U=1': 0.64006, 'U=N^(1/4)': 0.45259, 'U=sqrt N': 0.20605} N^(1/4)*err=1.386 | derivative/L {'U=1': 6.64141, 'U=N^(1/4)': 4.69618, 'U=sqrt N': 2.92051} N^(1/4)*err=19.647
+
+real	0m34.407s
+user	0m26.408s
+sys	0m8.758s

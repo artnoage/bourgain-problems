@@ -1,0 +1,7 @@
+cubic R= 30 tests 20 (zero: 5 ) max |difference| = 1.1e-16 structures used 30 min B1*h/(B0*E) = 0.579 (>1/2 needed)
+   mismatch: order of lambda = 24 {2: 3, 3: 1} direct=0
+   mismatch: order of lambda = 12 {2: 2, 3: 1} direct=0
+cubic R= 30 tests 60 (zero: 9 ) max |difference| = 5.7e-16 structures used 94 min B1*h/(B0*E) = 0.508 (>1/2 needed)
+cubic R= 21 tests 60 (zero: 10 ) max |difference| = 4.4e-16 structures used 89 min B1*h/(B0*E) = 0.561 (>1/2 needed)
+squares R= 18 tests 40 (zero: 3 ) max |difference| = 1.1e-15 structures used 78 min B1*h/(B0*E) = 0.543 (>1/2 needed)
+exit 0 after 3 s

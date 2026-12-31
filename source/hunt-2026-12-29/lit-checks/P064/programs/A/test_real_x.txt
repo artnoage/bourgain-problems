@@ -1,0 +1,12 @@
+A=t^2+theta t, theta=-2x, x=1/3: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.3333  ||24 theta||=0.0000
+A=t^2+theta t, theta=-2x, x=355/113: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.2832  ||24 theta||=0.2035
+A=t^2+theta t, theta=-2x, x=12345/10007: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.4673  ||24 theta||=0.2145
+A=t^2+theta t, theta=-2x, x=5: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.0000  ||24 theta||=0.0000
+A=t^2/2+theta t, theta=1/2-x, x=1/3: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.1667  ||24 theta||=0.0000
+A=t^2/2+theta t, theta=1/2-x, x=355/113: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.3584  ||24 theta||=0.3982
+A=t^2/2+theta t, theta=1/2-x, x=12345/10007: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.2664  ||24 theta||=0.3927
+A=t^2/2+theta t, theta=1/2-x, x=5: ||binomial coefficients j=1..5|| = ['0', '0', '0', '0', '0']  ||theta||=0.5000  ||24 theta||=0.0000
+A=t^2/2+theta t, theta=-x, x=1/3: ||binomial coefficients j=1..5|| = ['1/2', '0', '0', '0', '0']  ||theta||=0.3333  ||24 theta||=0.0000
+A=t^2/2+theta t, theta=-x, x=355/113: ||binomial coefficients j=1..5|| = ['1/2', '0', '0', '0', '0']  ||theta||=0.1416  ||24 theta||=0.3982
+A=t^2/2+theta t, theta=-x, x=12345/10007: ||binomial coefficients j=1..5|| = ['1/2', '0', '0', '0', '0']  ||theta||=0.2336  ||24 theta||=0.3927
+A=t^2/2+theta t, theta=-x, x=5: ||binomial coefficients j=1..5|| = ['1/2', '0', '0', '0', '0']  ||theta||=0.0000  ||24 theta||=0.0000

@@ -1,0 +1,45 @@
+kernel check N=128 R=1: L*max|difference|=1.39e-06 (L*max kernel=0.44)
+kernel check N=128 R=2: L*max|difference|=2.73e-06 (L*max kernel=0.44)
+kernel check N=256 R=1: L*max|difference|=3.43e-16 (L*max kernel=0.44)
+kernel check N=256 R=2: L*max|difference|=2.31e-11 (L*max kernel=0.44)
+kernel check N=512 R=1: L*max|difference|=3.55e-16 (L*max kernel=0.44)
+kernel check N=512 R=2: L*max|difference|=3.54e-16 (L*max kernel=0.44)
+N=  16 one              mean sup|T|=0.9051  mean sup|E_{sqrt N}|=0.4553  ratio to L^{-1/2}||f||: 0.2036
+N=  16 random +-1       mean sup|T|=0.5569  mean sup|E_{sqrt N}|=0.5275  ratio to L^{-1/2}||f||: 0.2359
+N=  16 e(g x^2)         mean sup|T|=0.5678  mean sup|E_{sqrt N}|=0.5585  ratio to L^{-1/2}||f||: 0.2498
+N=  16 e(x^2/7)         mean sup|T|=0.7083  mean sup|E_{sqrt N}|=0.5684  ratio to L^{-1/2}||f||: 0.2542
+N=  16 e(x^2/L^{1.5})   mean sup|T|=0.5726  mean sup|E_{sqrt N}|=0.5659  ratio to L^{-1/2}||f||: 0.2531
+N=  16 x mod 5 =0       mean sup|T|=0.1810  mean sup|E_{sqrt N}|=0.1951  ratio to L^{-1/2}||f||: 0.1951
+N=  16 1_squares        mean sup|T|=0.0223  mean sup|E_{sqrt N}|=0.0436  ratio to L^{-1/2}||f||: 0.1162
+N=  32 one              mean sup|T|=0.9052  mean sup|E_{sqrt N}|=0.4529  ratio to L^{-1/2}||f||: 0.2025
+N=  32 random +-1       mean sup|T|=0.4355  mean sup|E_{sqrt N}|=0.4246  ratio to L^{-1/2}||f||: 0.1899
+N=  32 e(g x^2)         mean sup|T|=0.4557  mean sup|E_{sqrt N}|=0.4572  ratio to L^{-1/2}||f||: 0.2045
+N=  32 e(x^2/7)         mean sup|T|=0.7097  mean sup|E_{sqrt N}|=0.4796  ratio to L^{-1/2}||f||: 0.2145
+N=  32 e(x^2/L^{1.5})   mean sup|T|=0.4709  mean sup|E_{sqrt N}|=0.4730  ratio to L^{-1/2}||f||: 0.2115
+N=  32 x mod 5 =0       mean sup|T|=0.1768  mean sup|E_{sqrt N}|=0.1721  ratio to L^{-1/2}||f||: 0.1721
+N=  32 1_squares        mean sup|T|=0.0089  mean sup|E_{sqrt N}|=0.0193  ratio to L^{-1/2}||f||: 0.0727
+N=  64 one              mean sup|T|=0.9052  mean sup|E_{sqrt N}|=0.3202  ratio to L^{-1/2}||f||: 0.1432
+N=  64 random +-1       mean sup|T|=0.3333  mean sup|E_{sqrt N}|=0.3250  ratio to L^{-1/2}||f||: 0.1453
+N=  64 e(g x^2)         mean sup|T|=0.3643  mean sup|E_{sqrt N}|=0.3402  ratio to L^{-1/2}||f||: 0.1521
+N=  64 e(x^2/7)         mean sup|T|=0.7098  mean sup|E_{sqrt N}|=0.3478  ratio to L^{-1/2}||f||: 0.1556
+N=  64 e(x^2/L^{1.5})   mean sup|T|=0.3731  mean sup|E_{sqrt N}|=0.3590  ratio to L^{-1/2}||f||: 0.1606
+N=  64 x mod 5 =0       mean sup|T|=0.1901  mean sup|E_{sqrt N}|=0.1579  ratio to L^{-1/2}||f||: 0.1579
+N=  64 1_squares        mean sup|T|=0.0055  mean sup|E_{sqrt N}|=0.0114  ratio to L^{-1/2}||f||: 0.0607
+N= 128 one              mean sup|T|=0.9052  mean sup|E_{sqrt N}|=0.3200  ratio to L^{-1/2}||f||: 0.1431
+N= 128 random +-1       mean sup|T|=0.2532  mean sup|E_{sqrt N}|=0.2477  ratio to L^{-1/2}||f||: 0.1108
+N= 128 e(g x^2)         mean sup|T|=0.3061  mean sup|E_{sqrt N}|=0.3174  ratio to L^{-1/2}||f||: 0.1420
+N= 128 e(x^2/7)         mean sup|T|=0.7098  mean sup|E_{sqrt N}|=0.3475  ratio to L^{-1/2}||f||: 0.1554
+N= 128 e(x^2/L^{1.5})   mean sup|T|=0.2566  mean sup|E_{sqrt N}|=0.2641  ratio to L^{-1/2}||f||: 0.1181
+N= 128 x mod 5 =0       mean sup|T|=0.1720  mean sup|E_{sqrt N}|=0.1459  ratio to L^{-1/2}||f||: 0.1459
+N= 128 1_squares        mean sup|T|=0.0029  mean sup|E_{sqrt N}|=0.0056  ratio to L^{-1/2}||f||: 0.0423
+N= 256 one              mean sup|T|=0.9052  mean sup|E_{sqrt N}|=0.2263  ratio to L^{-1/2}||f||: 0.1012
+N= 256 random +-1       mean sup|T|=0.1923  mean sup|E_{sqrt N}|=0.1905  ratio to L^{-1/2}||f||: 0.0852
+N= 256 e(g x^2)         mean sup|T|=0.2024  mean sup|E_{sqrt N}|=0.1996  ratio to L^{-1/2}||f||: 0.0893
+N= 256 e(x^2/7)         mean sup|T|=0.7097  mean sup|E_{sqrt N}|=0.2459  ratio to L^{-1/2}||f||: 0.1100
+N= 256 e(x^2/L^{1.5})   mean sup|T|=0.1883  mean sup|E_{sqrt N}|=0.1867  ratio to L^{-1/2}||f||: 0.0835
+N= 256 x mod 5 =0       mean sup|T|=0.1810  mean sup|E_{sqrt N}|=0.1010  ratio to L^{-1/2}||f||: 0.1010
+N= 256 1_squares        mean sup|T|=0.0015  mean sup|E_{sqrt N}|=0.0028  ratio to L^{-1/2}||f||: 0.0295
+
+real	0m32.301s
+user	0m26.184s
+sys	0m6.284s

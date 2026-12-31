@@ -1,0 +1,43 @@
+A. cubes in a cyclic group of order Lam with all corners in [M0]
+   d=1 k=2 M0=9 Lam= 27  cubes=   489  cubes that wrap=0  nonzero alternating sums=0
+   d=1 k=2 M0=9 Lam= 36  cubes=   489  cubes that wrap=0  nonzero alternating sums=0
+   d=1 k=2 M0=9 Lam= 25  cubes=   489  cubes that wrap=0  nonzero alternating sums=0
+   d=1 k=2 M0=9 Lam= 24  cubes=   489  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=5 Lam= 20  cubes=   225  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=5 Lam= 25  cubes=   225  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=5 Lam= 17  cubes=   225  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=5 Lam= 16  cubes=   225  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=6 Lam= 24  cubes=   456  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=6 Lam= 30  cubes=   456  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=6 Lam= 21  cubes=   456  cubes that wrap=0  nonzero alternating sums=0
+   d=2 k=3 M0=6 Lam= 20  cubes=   456  cubes that wrap=0  nonzero alternating sums=0
+   d=3 k=4 M0=3 Lam= 15  cubes=    51  cubes that wrap=0  nonzero alternating sums=0
+   d=3 k=4 M0=3 Lam= 18  cubes=    51  cubes that wrap=0  nonzero alternating sums=0
+   d=3 k=4 M0=3 Lam= 11  cubes=    51  cubes that wrap=0  nonzero alternating sums=0
+   d=3 k=4 M0=3 Lam= 10  cubes=    51  cubes that wrap=0  nonzero alternating sums=0
+B. slopes m_omega for h_j = 2^(j-1) n + b_j
+   for k=1..7 the slopes are exactly 1,...,2^k: OK
+   k=3, M0=7: 833 cubes, 833 vectors b, each fibre is an interval: OK
+C. the van der Corput operation on the family Q_i (KKL Section 4)
+   random lower coefficients of size up to 10^12; property (iv) is tested at EVERY stage
+   d=2, leading coefficients 1,4: finished after 3 operations, family sizes [2, 3, 4, 7], leading coefficients tested: 20
+   d=2, leading coefficients 4,1: finished after 3 operations, family sizes [2, 3, 4, 7], leading coefficients tested: 20
+   d=2, leading coefficients 4,1,9: finished after 11 operations, family sizes [3, 5, 8, 15, 22, 37, 68, 131, 258, 513, 1024, 2047], leading coefficients tested: 20526
+   d=2, all 8 polynomials (m n + c)^2, Q_1 <-> m=1: stopped after 8 operations, family sizes [8, 15, 28, 55, 102, 197, 388, 771, 1538], leading coefficients tested: 4385
+   d=2, all 8 polynomials (m n + c)^2, Q_1 <-> m=4: stopped after 8 operations, family sizes [8, 15, 28, 55, 102, 197, 388, 771, 1538], leading coefficients tested: 4385
+   d=2, all 8 polynomials (m n + c)^2, Q_1 <-> m=8: stopped after 8 operations, family sizes [8, 15, 28, 55, 102, 197, 388, 771, 1538], leading coefficients tested: 4385
+   d=3, leading coefficients 8,1: stopped after 11 operations, family sizes [2, 3, 5, 8, 15, 29, 56, 111, 214, 421, 836, 1667], leading coefficients tested: 8228
+   d=3, leading coefficients 1,8,27: stopped after 10 operations, family sizes [3, 5, 9, 16, 31, 61, 120, 239, 470, 933, 1860], leading coefficients tested: 10925
+   d=4, leading coefficients 16,1: stopped after 11 operations, family sizes [2, 3, 5, 9, 16, 31, 61, 121, 240, 479, 957, 1912], leading coefficients tested: 10281
+   control d=2, z^2+7z and z^2+5z (equal leading coefficients), one operation: [{(1, (1,)): 2, (1, (0,)): 2}, {(1, (1,)): 2}, {(1, (0,)): 2}]
+D. removing the progressions
+   b=3 H=4 Q=101: density at 0 = 101/9 = Q/(2H+1), sum of Fourier coefficients 11.222222
+   b=5 H=6 Q=211: density at 0 = 211/13 = Q/(2H+1), sum of Fourier coefficients 16.230769
+   b=-2 H=10 Q=97: density at 0 = 97/21 = Q/(2H+1), sum of Fourier coefficients 4.619048
+   t=2 V=3 H=2 L'=20 Q=89: positions that wrap: 0
+   t=3 V=2 H=2 L'=15 Q=79: positions that wrap: 0
+   box/Q divided by (Q/(2H+1))^t ||f||^(2^t), largest ratio in 40 trials: 0.3333  (must be <= 1)
+
+real	0m1.586s
+user	0m2.249s
+sys	0m0.120s

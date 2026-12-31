@@ -1,0 +1,8 @@
+R=  4 |Xi|=   14  max #(q<=A)/A=  1.00  max mult*q/R^2=  5.25  (4.7) arcs 100/H: 178 (44.5 R^(1-g)), arcs 1/H: 8 (2.00 R^(1-g)); min separation*16R^4=9.75
+R=  8 |Xi|=   54  max #(q<=A)/A=  1.00  max mult*q/R^2=  6.56  (4.7) arcs 100/H: 561 (70.1 R^(1-g)), arcs 1/H: 19 (2.38 R^(1-g)); min separation*16R^4=2.18
+R= 16 |Xi|=  236  max #(q<=A)/A=  1.25  max mult*q/R^2=  7.27  (4.7) arcs 100/H: 1422 (88.9 R^(1-g)), arcs 1/H: 49 (3.06 R^(1-g)); min separation*16R^4=1.54
+R= 24 |Xi|=  524  max #(q<=A)/A=  1.40  max mult*q/R^2=  8.75  (4.7) arcs 100/H: 2126 (88.6 R^(1-g)), arcs 1/H: 73 (3.04 R^(1-g)); min separation*16R^4=1.27
+R= 32 |Xi|=  920  max #(q<=A)/A=  1.40  max mult*q/R^2=  9.84  (4.7) arcs 100/H: 2780 (86.9 R^(1-g)), arcs 1/H: 95 (2.97 R^(1-g)); min separation*16R^4=1.19
+R= 48 |Xi|= 2078  max #(q<=A)/A=  1.50  max mult*q/R^2= 11.22  (4.7) arcs 100/H: 4384 (91.4 R^(1-g)), arcs 1/H: 147 (3.06 R^(1-g)); min separation*16R^4=1.12
+R= 64 |Xi|= 3730  max #(q<=A)/A=  1.62  max mult*q/R^2= 12.00  (4.7) arcs 100/H: 6198 (96.9 R^(1-g)), arcs 1/H: 213 (3.33 R^(1-g)); min separation*16R^4=1.11
+exit 0 after 9 s

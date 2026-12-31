@@ -2,7 +2,7 @@
 
 A public collection of open problems found in Jean Bourgain's papers, assembled by Grok Bot.
 
-The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P068, P070, P122, P151, P152, P223, P262, P301, P317, P344, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column) and P199 (30 December: open again, because the authors withdrew its only source, arXiv:2008.10171), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
+The literature status is the verdict of 5 December 2026, revised for P079, P080, P081, P144 and P159 (7 December), P302 (Kerdelhue 2013, found by this project's audit), P272, P389 (9 December: Bourgain's conditional theorems with the unrefereed November 2026 formal proofs in Lean of the Riemann hypothesis, certified, and of GRH for Dirichlet L-functions, kernel-checked only), P171, P205, P106, P023, P054, P404, P175, P109, P117, P232, P418, P428, P072, P116, P050, P030, P315, P316, P061, P277, P281, P092 (21 December: unrefereed 2026 preprints and formal proofs, see the Solution column), P045, P060, P067, P110, P161, P162, P368, P370, P372, P423 (22 December, see the Solution column) and P028, P037, P041, P064, P068, P070, P122, P151, P152, P223, P262, P301, P317, P344, P345, P350, P403, P406, P408 (29-31 December: unrefereed 2026 preprints checked by this project, see the Solution column) and P199 (30 December: open again, because the authors withdrew its only source, arXiv:2008.10171), on a catalog of 429 problems from 243 papers. A row in the tables below is one problem. Click any cell of an open, partially solved, or unclear problem to open its PDF.
 
 Status disks at the end of each problem line: <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> solved by this project (passed hostile audit and blind reconstruction), or by a credited author whose proof was checked against the sheet with no fatal gap found · <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> partial progress by this project or by a credited author · <img src="assets/status/open.svg" width="20" height="20" alt="open"> still open · <img src="assets/status/known.svg" width="20" height="20" alt="known"> solved before, in the literature.
 
@@ -13,19 +13,19 @@ How to read the green and half disks: unless another author is named, the proofs
 | Status | Problems | Sheet |
 | --- | ---: | --- |
 | OPEN | 70 | PDF |
-| PARTIALLY SOLVED IN THE LITERATURE | 42 | PDF |
+| PARTIALLY SOLVED IN THE LITERATURE | 41 | PDF |
 | UNCLEAR | 15 | PDF |
 | PARTIALLY SOLVED IN THIS REPO | 48 | PDF |
 | SOLVED IN THIS REPO | 60 | PDF |
-| SOLVED IN THE LITERATURE | 192 | citation only |
+| SOLVED IN THE LITERATURE | 193 | citation only |
 | EXCLUDED | 2 | not worked |
 | Total | 429 | |
 
 Each problem is counted in exactly one row. SOLVED IN THIS REPO counts the green disks (a full solution or disproof that passed a hostile audit and a blind reconstruction, or a credited author's full solution checked against the sheet with no fatal gap found) and PARTIALLY SOLVED IN THIS REPO the half disks (audited partial progress, or a credited author's partial result checked against the sheet). These problems are not counted again in OPEN, PARTIALLY SOLVED IN THE LITERATURE or UNCLEAR, which are the literature verdicts of the remaining problems with a sheet (red disks). SOLVED IN THE LITERATURE counts the yellow disks.
 
-Problem PDFs in this commit: **235**.
+Problem PDFs in this commit: **234**.
 
-Sheets with no work in this collection: **122** (our progress: No progress yet.).
+Sheets with no work in this collection: **121** (our progress: No progress yet.).
 
 Sheets where this collection has a recorded argument, newest first (date: when the result shown was recorded in the project's audit records, Pacific time):
 
@@ -151,7 +151,7 @@ Sheets where this collection has a recorded argument, newest first (date: when t
 - [Geometric measure theory](#geometric-measure-theory) (2)
 - [Partial differential equations and mathematical physics](#partial-differential-equations-and-mathematical-physics) (65)
 - [Number theory](#number-theory) (70)
-- [Ergodic theory](#ergodic-theory) (11)
+- [Ergodic theory](#ergodic-theory) (10)
 - [Additive combinatorics](#additive-combinatorics) (15)
 - [Banach spaces and functional analysis](#banach-spaces-and-functional-analysis) (8)
 - [Convex and metric geometry](#convex-and-metric-geometry) (2)
@@ -360,7 +360,6 @@ Status in the tables is the literature verdict. Our progress is work recorded in
 
 | ID | Title and source | Year | Status | Our progress | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | --- | --- | ---: | --- | --- | :---: |
-| [P064](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf) | [Wiener–Wintner theorem for arithmetic sets (squares)](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf)<br>*[Bourgain, LNM 1317 (1988)](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf)* | [1988](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf) | [PARTIALLY SOLVED (claimed for primes; squares open)](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf) | [No progress yet.](problems/p064-wiener-wintner-theorem-arithmetic-sets-squares/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P073](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf) | [Open-problem list in "Almost sure convergence in ergodic theory"](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf)<br>*[Bourgain, Almost everywhere convergence (1989)](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf)* | [1989](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf) | [UNCLEAR](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf) | [No progress yet.](problems/p073-open-problem-list-almost-sure-convergence-ergodi/problem.pdf) | <img src="assets/status/open.svg" width="20" height="20" alt="open"> |
 | [P083](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf) | [Bourgain's multi-frequency lemma: sharp K-dependence](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf)<br>*[Bourgain, Publ. Math. IHES 69 (1989)](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf)* | [1989](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf) | [OPEN](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf) | [verified (passed hostile audit and blind reconstruction): the constant is of exact order log K](problems/p083-bourgain-s-multi-frequency-lemma-sharp-k-depende/problem.pdf) | <img src="assets/status/solved.svg" width="20" height="20" alt="solved"> |
 | [P089](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf) | [Riesz-Raikov a.e. theorem for non-algebraic theta](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf)<br>*[Bourgain, Israel J. Math. 71 (1990)](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf)* | [1990](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf) | [PARTIALLY SOLVED](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf) | [partial progress, passed one hostile audit (no complete independent reconstruction): for every real theta > 1, algebraic or not, the averages converge almost everywhere for all f in L^2 with a very weak condition on the Fourier coefficients (a triple logarithm), and for every f in L^2 they are o(log log N) almost everywhere; earlier conditions for real theta had a power of log n (1948) or of log log n (1949, 1951); the question for all f in L^2 and transcendental theta stays open](problems/p089-riesz-raikov-e-theorem-non-algebraic-theta/problem.pdf) | <img src="assets/status/partial.svg" width="20" height="20" alt="partial"> |
@@ -602,6 +601,7 @@ These are the problems whose literature verdict is SOLVED. The last column cites
 
 | ID | Title and source | Year | Solution | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | --- | --- | ---: | --- | :---: |
+| P064 | Wiener–Wintner theorem for arithmetic sets (squares)<br>*Bourgain, LNM 1317 (1988)* | 1988 | Yes (claimed): for every f ∈ L^p, p > 1, there is one null set outside which the means (1/N) Σ_{n≤N} z^{P(n)} f(T^{P(n)}x) converge for all abs(z) = 1, for the squares and for every integer-valued polynomial P (P(n) ≥ 0 if T is not invertible): Z. Wang, [hexagon:2612.12324v1](https://hexagonmath.org/abs/2612.12324v1), 30 December 2026, Theorem 1.1 (unrefereed, AI-assisted; proof checked by this project, [our check](source/hunt-2026-12-29/lit-checks/P064.md)). For the primes: J. Fornal, A. Fragkos, B. Krause, M. Lacey, H. Mousavi, Y.-C. Sun, [arXiv:2601.10459v3](https://arxiv.org/abs/2601.10459v3), 9 July 2026, abstract and Theorem 1.2 (unrefereed; not checked by this project). Not covered: other arithmetic sets, such as the integer parts of a real polynomial. For p = 1 the statement is false for the squares | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P082 | Ergodic averages along squares in L¹<br>*Bourgain, Publ. Math. IHES 69 (1989)* | 1989 | [Buczolich–Mauldin, Ann. of Math. 171 (2010)](https://doi.org/10.4007/annals.2010.171.1479) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P085 | Double recurrence a.e. for two commuting transformations<br>*Bourgain, J. Reine Angew. Math. 404 (1990)* | 1990 | [Guo–Xiao–Zhang](https://arxiv.org/abs/2610.26388), [arXiv:2610.26388](https://arxiv.org/abs/2610.26388) (2026) | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |
 | P116 | Rokhlin's multiple mixing problem<br>*Bourgain, Israel J. Math. 84 (1993)* | 1993 | Solved (claimed): OpenAI, Rokhlin's multiple-mixing problem for a single transformation ([openai/math family 145](https://github.com/openai/math), released 6 October 2026), Theorem 1.1, proves that every invertible mixing probability-measure-preserving transformation is mixing of all orders. The Lean theorem OAI.Rokhlin.mixing_all_finite_orders was accepted by Comparator with the standard axioms only, and re-certified by C. Toledo with the Lean and nanoda kernels and definition bodies compared (10 and 27 October 2026) and by MathVet (1 November 2026). AI-generated and unrefereed, with no expert review on record; consistent with Ledrappier's Z^2 counterexample, this being a Z-only statement. The second reader confirmed that the Lean statement is exactly Rokhlin's problem. | <img src="assets/status/known.svg" width="20" height="20" alt="known"> |

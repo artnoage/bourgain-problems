@@ -1,0 +1,11 @@
+(i)   largest ratio |sum w|^8 / ((M+H)^7 * weighted cube sum) in 60 trials: 0.1094 (must be <= 1)
+(ii)  trial 0: lhs 4.6108329582-0.0000000000j  rhs 4.6108329582+0.0000000000j  difference 4.7e-14
+(ii)  trial 1: lhs 4.7277705994-0.0000000000j  rhs 4.7277705994-0.0000000000j  difference 5.7e-14
+(ii)  trial 2: lhs 7.6370641872+0.0000000000j  rhs 7.6370641872+0.0000000000j  difference 1.9e-14
+(iii) linear lemma (120 trials, equal slopes allowed): largest T^(2^l)/bound = 0.0476 (must be <= 1); largest correlation T/(R M') = 0.874
+(iv)  interval lengths: True
+(v)   descent for squares: 1018 coefficients tested exactly, violations: 0
+
+real	0m2.143s
+user	0m2.905s
+sys	0m0.021s

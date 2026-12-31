@@ -1,0 +1,33 @@
+D1 n^2       max |Gamma| q^c = 0.841 at q=4 ;  max |Gamma| q^(1/d) = 1.414 at q=628
+D1 n^3       max |Gamma| q^c = 0.968 at q=9 ;  max |Gamma| q^(1/d) = 2.275 at q=504
+D1 n^3+n     max |Gamma| q^c = 1.044 at q=2 ;  max |Gamma| q^(1/d) = 1.815 at q=160
+D1 2n^4-n^2  max |Gamma| q^c = 1.037 at q=9 ;  max |Gamma| q^(1/d) = 2.184 at q=225
+D1 6n^2+3n   max |Gamma| q^c = 1.147 at q=3 ;  max |Gamma| q^(1/d) = 1.732 at q=579
+D1 n^5+5n    max |Gamma| q^c = 1.058 at q=6 ;  max |Gamma| q^(1/d) = 1.939 at q=525
+D2 coefficients tested 61336 non-integral 0
+D3 R=1 centres 1 min gap*R^2=1.000, support diameter*R^2=0.02
+D3 R=2 centres 3 min gap*R^2=0.667, support diameter*R^2=0.02
+D3 R=4 centres 14 min gap*R^2=0.381, support diameter*R^2=0.02
+D3 R=8 centres 54 min gap*R^2=0.305, support diameter*R^2=0.02
+D3 R=16 centres 236 min gap*R^2=0.275, support diameter*R^2=0.02
+D3 R=32 centres 920 min gap*R^2=0.262, support diameter*R^2=0.02
+D3 disjoint supports: True
+D4 L=256 R=1  int W_D * L/R^2=0.999   sup_xi sum_D W_D /R^2=1.400
+D4 L=256 R=2  int W_D * L/R^2=0.750   sup_xi sum_D W_D /R^2=0.789
+D4 L=256 R=4  int W_D * L/R^2=0.875   sup_xi sum_D W_D /R^2=0.890
+D4 L=256 R=8  int W_D * L/R^2=0.844   sup_xi sum_D W_D /R^2=0.847
+D4 L=1024 R=1  int W_D * L/R^2=0.999   sup_xi sum_D W_D /R^2=1.390
+D4 L=1024 R=2  int W_D * L/R^2=0.750   sup_xi sum_D W_D /R^2=0.790
+D4 L=1024 R=4  int W_D * L/R^2=0.875   sup_xi sum_D W_D /R^2=0.891
+D4 L=1024 R=8  int W_D * L/R^2=0.844   sup_xi sum_D W_D /R^2=0.848
+D4 L=4096 R=1  int W_D * L/R^2=0.999   sup_xi sum_D W_D /R^2=1.399
+D4 L=4096 R=2  int W_D * L/R^2=0.750   sup_xi sum_D W_D /R^2=0.789
+D4 L=4096 R=4  int W_D * L/R^2=0.875   sup_xi sum_D W_D /R^2=0.889
+D4 L=4096 R=8  int W_D * L/R^2=0.844   sup_xi sum_D W_D /R^2=0.848
+D5 X=100  N=13  distinct positive values=8  difference=5
+D5 X=10000  N=103  distinct positive values=98  difference=5
+D5 X=1000000  N=1003  distinct positive values=998  difference=5
+
+real	0m1.874s
+user	0m2.089s
+sys	0m0.033s

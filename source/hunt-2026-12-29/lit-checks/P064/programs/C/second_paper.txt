@@ -1,0 +1,21 @@
+C1 adjoint identity, relative error 1.6970717097683896e-16
+C2 ||F||_4^4 / ||P f||_4^4 - 1 = 2.3092638912203256e-14
+C2 control with W=8 (hypothesis violated): -0.0006636943242507298
+C3 k=4 relative error of (5.2): 3.08e-15
+C3 k=5 relative error of (5.2): 5.58e-15
+C4 p=  5  norm (lower bound) 0.6068   times p^(1/4): 0.907   times p^(1/2): 1.357
+C4 p=  7  norm (lower bound) 0.6188   times p^(1/4): 1.006   times p^(1/2): 1.637
+C4 p= 11  norm (lower bound) 0.5757   times p^(1/4): 1.048   times p^(1/2): 1.909
+C4 p= 13  norm (lower bound) 0.5543   times p^(1/4): 1.053   times p^(1/2): 1.999
+C4 p= 17  norm (lower bound) 0.5287   times p^(1/4): 1.074   times p^(1/2): 2.180
+C4 p= 23  norm (lower bound) 0.4731   times p^(1/4): 1.036   times p^(1/2): 2.269
+C4 p= 31  norm (lower bound) 0.4367   times p^(1/4): 1.030   times p^(1/2): 2.431
+C4 p= 41  norm (lower bound) 0.3937   times p^(1/4): 0.996   times p^(1/2): 2.521
+C4 p= 53  norm (lower bound) 0.3543   times p^(1/4): 0.956   times p^(1/2): 2.580
+C4 p= 67  norm (lower bound) 0.3212   times p^(1/4): 0.919   times p^(1/2): 2.629
+C4 p= 83  norm (lower bound) 0.2923   times p^(1/4): 0.882   times p^(1/2): 2.663
+C4 p=101  norm (lower bound) 0.2686   times p^(1/4): 0.852   times p^(1/2): 2.699
+
+real	0m2.746s
+user	0m3.500s
+sys	0m0.029s

@@ -1,0 +1,18 @@
+E1 minimal |T| that occurs, by |S|: {0: [0], 1: [0], 2: [0], 3: [0], 4: [0, 1], 5: [1], 6: [2], 7: [3], 8: [4]}
+E1 violations of the lemma: []
+E2 p=2: number of solutions 16 (p^4=16); max count/bound by |S|: {4: 1.0, 8: 1.0}
+E2 p=3: number of solutions 81 (p^4=81); max count/bound by |S|: {4: 1.0, 5: 1.0, 6: 0.5, 8: 0.5}
+E2 p=5: number of solutions 625 (p^4=625); max count/bound by |S|: {4: 1.0, 5: 1.0, 6: 0.75, 7: 0.25, 8: 0.5}
+E2 p=7: number of solutions 2401 (p^4=2401); max count/bound by |S|: {4: 1.0, 5: 1.0, 6: 0.833, 7: 0.444, 8: 0.574}
+E3 period P_Q = lcm of the squarefree q in (Q/2,Q] (paper: 2^Q <= P_Q <= 3^Q)
+  Q=2: log2(P_Q)/Q=0.500, log3(P_Q)/Q=0.315 (all q: 0.500, 0.315); P_Q<=3^Q: True
+  Q=4: log2(P_Q)/Q=0.396, log3(P_Q)/Q=0.250 (all q: 0.896, 0.565); P_Q<=3^Q: True
+  Q=8: log2(P_Q)/Q=0.964, log3(P_Q)/Q=0.608 (all q: 1.214, 0.766); P_Q<=3^Q: True
+  Q=16: log2(P_Q)/Q=0.930, log3(P_Q)/Q=0.587 (all q: 1.216, 0.767); P_Q<=3^Q: True
+  Q=32: log2(P_Q)/Q=1.173, log3(P_Q)/Q=0.740 (all q: 1.470, 0.927); P_Q<=3^Q: True
+  Q=64: log2(P_Q)/Q=1.197, log3(P_Q)/Q=0.755 (all q: 1.405, 0.887); P_Q<=3^Q: True
+  Q=128: log2(P_Q)/Q=1.261, log3(P_Q)/Q=0.796 (all q: 1.431, 0.903); P_Q<=3^Q: True
+  Q=256: log2(P_Q)/Q=1.308, log3(P_Q)/Q=0.825 (all q: 1.417, 0.894); P_Q<=3^Q: True
+  Q=512: log2(P_Q)/Q=1.372, log3(P_Q)/Q=0.866 (all q: 1.451, 0.915); P_Q<=3^Q: True
+  Q=1024: log2(P_Q)/Q=1.386, log3(P_Q)/Q=0.875 (all q: 1.444, 0.911); P_Q<=3^Q: True
+  Q=2048: log2(P_Q)/Q=1.399, log3(P_Q)/Q=0.882 (all q: 1.438, 0.907); P_Q<=3^Q: True

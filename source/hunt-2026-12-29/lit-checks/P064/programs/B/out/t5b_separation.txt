@@ -1,0 +1,4 @@
+squares orders<= 72 R= 24 pairs 2500 nonzero 1310 max err 1.5e-33 {(3, 'j=0'): 286, (2, ''): 456, (3, 'j<e'): 722, (1, ''): 459, (3, 'j=e'): 360}
+squares orders<= 100 R= 30 pairs 1500 nonzero 342 max err 3.1e-33 {(3, 'j=e'): 691, (3, 'j<e'): 319, (1, ''): 74, (2, ''): 76, (3, 'j=0'): 114}
+cubic orders<= 110 R= 30 pairs 2500 nonzero 964 max err 6.4e-33 {(3, 'j=0'): 1079, (3, 'j=e'): 1630}
+exit 0

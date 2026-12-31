@@ -1,0 +1,14 @@
+1. |N(t) - sum c_j e(...)| at 200 random t: max 3.27e-07
+   |c_j| for j=0,1,2: ['0.5678', '0.0245', '0.0000']
+2. N=4096: |mean of N(x+n^2) e(theta n^2)| at theta = -lambda-(j+1/2)alpha+a/q  (prediction |c_j||S(q,a)|/q)
+   j= 0 a/q=0/1: prediction 0.5678, observed over 5 x and 3 intervals: min 0.5615 max 0.5795
+   j=-1 a/q=0/1: prediction 0.5678, observed over 5 x and 3 intervals: min 0.5615 max 0.5795
+   j= 0 a/q=1/3: prediction 0.3278, observed over 5 x and 3 intervals: min 0.3191 max 0.3367
+   j= 0 a/q=1/4: prediction 0.4015, observed over 5 x and 3 intervals: min 0.3939 max 0.4113
+   j= 0 a/q=2/5: prediction 0.2539, observed over 5 x and 3 intervals: min 0.2418 max 0.2676
+   j=-1 a/q=3/8: prediction 0.2839, observed over 5 x and 3 intervals: min 0.2741 max 0.2941
+   j= 1 a/q=0/1: prediction 0.0245, observed over 5 x and 3 intervals: min 0.0165 max 0.0445
+
+real	0m1.277s
+user	0m2.823s
+sys	0m0.020s

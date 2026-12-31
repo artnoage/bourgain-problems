@@ -1,0 +1,36 @@
+E1  generic: a=alpha t, b=beta t, c=gamma t + kappa t^2
+   N=  512: max S = 0.216;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 3724, single 281
+   N= 1024: max S = 0.157;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 2, single 1
+   N= 2048: max S = 0.110;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 0, single 0
+E2  a=b=alpha t, c=alpha^2 t^2/2+lambda t (H = kernel of a-b)
+   N=  512: max S = 0.601;  tau=0.4: union 22, single 22;  tau=0.25: union 193, single 163;  tau=0.15: union 2197, single 1299
+   N= 1024: max S = 0.595;  tau=0.4: union 21, single 19;  tau=0.25: union 161, single 137;  tau=0.15: union 1527, single 1052
+   N= 2048: max S = 0.583;  tau=0.4: union 18, single 18;  tau=0.25: union 126, single 112;  tau=0.15: union 1170, single 867
+E3  g=eps g_1 with g_1 as in E2, eps=(0, 0.7 t/L, 0.6 (t/L)^2)
+   N=  512: max S = 0.836;  tau=0.4: union 77, single 36;  tau=0.25: union 534, single 227;  tau=0.15: union 5020, single 1855
+   N= 1024: max S = 0.838;  tau=0.4: union 81, single 36;  tau=0.25: union 549, single 225;  tau=0.15: union 4487, single 1779
+   N= 2048: max S = 0.835;  tau=0.4: union 80, single 37;  tau=0.25: union 490, single 211;  tau=0.15: union 4004, single 1718
+E3' horizontal part of E3, central coefficient alpha*beta/2 (then the step 1 quotient has a bad t^2 term)
+   N=  512: max S = 0.212;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 3149, single 309
+   N= 1024: max S = 0.162;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 15, single 10
+   N= 2048: max S = 0.124;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 0, single 0
+E4  g=g_1 gamma, H = ker(2a-3b), gamma=(t/5,t/3,t^2/2)
+   N=  512: max S = 0.281;  tau=0.4: union 0, single 0;  tau=0.25: union 38, single 5;  tau=0.15: union 5871, single 591
+   N= 1024: max S = 0.264;  tau=0.4: union 0, single 0;  tau=0.25: union 5, single 2;  tau=0.15: union 1350, single 195
+   N= 2048: max S = 0.245;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 989, single 145
+E5  alpha, beta independent, c=alpha beta t^2/2+lambda t
+   N=  512: max S = 0.208;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 3750, single 248
+   N= 1024: max S = 0.157;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 10, single 3
+   N= 2048: max S = 0.125;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 0, single 0
+E6  abelian: e(kappa t^2+lambda t), kappa=1/7+0.9/L^2
+   N=  512: max S = 0.853;  tau=0.4: union 348, single 73;  tau=0.25: union 2011, single 440;  tau=0.15: union 29397, single 3525
+   N= 1024: max S = 0.852;  tau=0.4: union 309, single 70;  tau=0.25: union 1771, single 443;  tau=0.15: union 15216, single 3454
+   N= 2048: max S = 0.852;  tau=0.4: union 295, single 74;  tau=0.25: union 1681, single 444;  tau=0.15: union 13214, single 3444
+E7  abelian: kappa irrational
+   N=  512: max S = 0.311;  tau=0.4: union 0, single 0;  tau=0.25: union 392, single 41;  tau=0.15: union 72597, single 4426
+   N= 1024: max S = 0.190;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 4083, single 272
+   N= 2048: max S = 0.137;  tau=0.4: union 0, single 0;  tau=0.25: union 0, single 0;  tau=0.15: union 0, single 0
+
+real	1m22.361s
+user	2m1.456s
+sys	3m19.631s

@@ -1,0 +1,10 @@
+n^2            max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=1.0000  mult.err=9.8e-18  sup omega b^c=2.61 at b=216; s^c*sum_(s|b<=Z) omega: 98.0 88.4 96.4 43.9 63.5 19.0 28.0 24.8
+n^3            max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=0.5000  mult.err=2.8e-17  sup omega b^c=3.05 at b=864; s^c*sum_(s|b<=Z) omega: 181.9 143.2 149.5 91.1 125.8 41.6 75.4 41.4
+n^3+n          max |K|_1/(2rho)=0.9767  max rho/bound(5.9)=1.0000  mult.err=2.3e-18  sup omega b^c=1.24 at b=32; s^c*sum_(s|b<=Z) omega: 22.9 17.7 18.5 9.2 0.0 0.0 0.0 0.0
+2n^3+3n^2      max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=1.0000  mult.err=2.9e-17  sup omega b^c=6.60 at b=108000; s^c*sum_(s|b<=Z) omega: 515.5 451.3 471.3 261.9 395.8 89.1 217.6 161.0
+6n^2+4n+1      max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=1.0000  mult.err=1.1e-17  sup omega b^c=3.08 at b=32; s^c*sum_(s|b<=Z) omega: 64.5 61.6 67.2 45.1 0.0 20.5 0.0 0.0
+n^4            max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=0.3333  mult.err=1.4e-17  sup omega b^c=2.31 at b=32; s^c*sum_(s|b<=Z) omega: 206.0 182.2 187.6 113.2 115.6 54.2 67.7 30.8
+n^4-2n^2       max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=1.0000  mult.err=4.5e-17  sup omega b^c=7.87 at b=144000; s^c*sum_(s|b<=Z) omega: 812.3 709.3 730.1 449.0 526.5 239.7 319.7 220.8
+12n^3+18n^2+5  max |K|_1/(2rho)=0.9831  max rho/bound(5.9)=1.0000  mult.err=1.5e-17  sup omega b^c=7.64 at b=31104; s^c*sum_(s|b<=Z) omega: 669.7 597.1 623.5 387.7 544.0 198.9 333.1 206.5
+n^5+5n         max |K|_1/(2rho)=0.9756  max rho/bound(5.9)=1.0000  mult.err=4.5e-18  sup omega b^c=2.48 at b=1000; s^c*sum_(s|b<=Z) omega: 27.0 16.7 17.1 0.0 0.0 0.0 0.0 0.0
+exit 0 after 3 s
