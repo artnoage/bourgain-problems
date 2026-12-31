@@ -1,0 +1,58 @@
+
+== A. constants (exact)
+k c1^2/(2 beta^2) - k d^2/16 = 0
+2 beta (d/6) / c1 = 2*sqrt(2)/3 = 0.94280904 < 1
+5 sqrt2 c1 - exp(-2)/2 = 0
+1/((d/2)(1/8))^2 - 256/d^2 = 0
+d/dk [k log(e(1+4s/k))] - (1/(1+u) + log(1+u)) = 0
+2 pi/26 <= 1/4: True   log 26 < 4: True   2 pi < 7: True
+1/576 - c1^2/4 > 0: True   c1 in [0.00956964965104109239607879652046786902626929117, 0.00956964965104109239607879652046786902626982927]
+|A|/C - 1 - 2|A|/(3C) at |A| = 3C + a: s/(3*C) >= 0
+2|A|/(3C) - 3|A|/(4D) with D = 3C/2: A/(6*C) > 0
+
+== B. Step 1 of Lemma 2 (duality) on F_2^n, both sides by linear programming
+40 random cases (n = 5): largest difference of the two values: 3.3e-16; cases with max(Re p - Re g) < 0: 0
+
+== C. inequality (3.7): vol K(g_0..g_3) <= vol K_0, exact polytopes, G = Z_N
+|A| = 1, N = 24, 400 cases (17 empty): largest vol K / vol K_0 = 0.986584
+|A| = 2, N = 15, 150 cases (11 empty): largest vol K / vol K_0 = 0.998904
+|A| = 3, N = 8, 40 cases (5 empty): largest vol K / vol K_0 = 0.989351
+
+== D. Lemma 3, upper bound: E sup Y / (2 t |A|)^(1/2) <= 1;  E. packing: log N (eta rho)^2 / t
+number of cases: 20; largest ratio in D: 0.777 (interval)
+largest value in E: 0.0279
+
+== F. Step 2 of Proposition 4 (change of the level), G = Z_N, all x in U enumerated
+300 cases: largest mean of |lambda(x)-1|^2 on U: 0.2436 (bound 0.25); smallest fraction of L with |V'^| >= 1/2: 1.000 (bound 0.75); violations: 0
+
+== G. growth for an independent set in F_2^n: V = normalised indicator of {r_1+..+r_n >= s} (exact integers)
+n =    40: t = 6.803, n/t = 5.8800
+n =   100: t = 15.082, n/t = 6.6304
+n =   400: t = 55.003, n/t = 7.2724
+n =  1000: t = 133.945, n/t = 7.4658
+n =  3000: t = 396.117, n/t = 7.5735
+limit 1/(log 2 - H(1/4)) = 7.6446; by superadditivity of the relative entropy no density does better for this set
+Corollary 5 (b) for the same set: 1/n log(1/|{rho_A <= 1/2}|) -> log 2 - H(1/16) = 0.4594 >= 3/(4 D) = 0.0981 for D = 7.645
+
+== H. Section 6: choice of the levels, sum over the levels, choice of r
+3000 random cases: largest (sum of c)/(4D 2^-l0 + (1+r) sum b_j n_j) = 0.6066 <= 1; n_i <= r^-(j-i) n_j always
+D = 1, theta = 0.1: the condition on r holds for r >= 21.6
+D = 8, theta = 0.01: the condition on r holds for r >= 214.2
+D = 100, theta = 0.001: the condition on r holds for r >= 3278.4
+
+== I. Remark 5: number of subsets with at most tau n elements, exact integers
+alpha = 1/50: tau = 0.000392, inequality for all n < 900: True
+alpha = 1/10: tau = 0.002475, inequality for all n < 900: True
+alpha = 1/2: tau = 0.017129, inequality for all n < 900: True
+alpha = 2: tau = 0.110028, inequality for all n < 900: True
+
+== J. Remark 2, second paragraph, in a small group: W = F_2^m, A = W\{0}, condition (2) of the LIMIT note holds for m >= 7
+m = 7: bounds 2^m/192 = 0.67 and (1/576 - d^2/4) 2^m - 1 = -0.78; random half, +: min sup V = 57.72, characters != 0 with |V^| > 0.004: 127; random half, random signs: no such density; coset of index 2, +: min sup V = 64.00, characters != 0 with |V^| > 0.004: 95
+m = 8: bounds 2^m/192 = 1.33 and (1/576 - d^2/4) 2^m - 1 = -0.56; random half, +: min sup V = 119.76, characters != 0 with |V^| > 0.004: 255; random half, random signs: no such density; coset of index 2, +: min sup V = 128.00, characters != 0 with |V^| > 0.004: 191
+
+== K. Step 3 of Proposition 4: largest solution of z_i <= C2 log(e(1+4P(4/3 a z_{i+1}+F+1))), z_i <= C4 a^i t0 (z_i = F(a^i t0)/(a^i t0))
+C2 = 10, a = 6: values at i = 0 from i = 200: ['89.6319', '89.6319', '89.6319']; fixed point with a: 89.6319; D of (4.3): 129.099
+C2 = 1000, a = 10000: values at i = 0 from i = 200: ['23912.4', '23912.4', '23912.4']; fixed point with a: 23912.4; D of (4.3): 42918
+C2 = 1e+06, a = 1e+07: values at i = 0 from i = 200: ['4.09245e+07', '4.09245e+07', '4.09245e+07']; fixed point with a: 4.09245e+07; D of (4.3): 7.37496e+07
+
+time: 29 s

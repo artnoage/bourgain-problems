@@ -1,0 +1,7 @@
+Part 1: 382 sequences (288 with repetitions): count of subset sums, identity for the pairs and lower bound hold; equality in the count: 94
+Part 2: {-1,0,1}^4: quasi-independent subset with 8 elements: [(-1, 1, -1, 1), (1, 1, 1, 1), (1, 1, 1, 0), (1, -1, 0, -1), (-1, 0, 0, -1), (1, -1, -1, 1), (1, 1, -1, 1), (1, 1, -1, -1)]
+   m=11 a=7.149  a/8=0.894;  (B.1) holds for M<=1024 (|MT_0|=(2M+1)^4);  log|q T_0|/q at q=8: 1.417
+   m=12 a=7.264  a/8=0.908;  (B.1) holds for M<=1024 (|MT_0|=(2M+1)^4);  log|q T_0|/q at q=8: 1.417
+   Z/1024, all elements: |T|=1023, 9<=q<=10, m=10, a=6.520, a/q<=0.724, min over all pairs of (left-right) in (B.2): 0.0e+00
+   Z/1024, odd elements: |T|=512, 9<=q<=10, m=10, a=6.484, a/q<=0.720, min over all pairs of (left-right) in (B.2): 0.0e+00
+   Z/1024, 2^i+-2^j: |T|=119, 10<=q<=10, m=10, a=6.540, a/q<=0.654, min over all pairs of (left-right) in (B.2): 0.0e+00

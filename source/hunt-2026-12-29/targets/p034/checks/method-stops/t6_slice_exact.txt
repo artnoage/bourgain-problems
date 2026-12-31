@@ -1,0 +1,14 @@
+delta = 1/4, exact rational arithmetic
+   n   largest other coefficient   < 1/4 ?   c     sum |c|^2
+  12   0.166667                    True     2/5   1.92
+  20   0.100000                    True     2/5   3.20
+  28   0.071429                    True     2/5   4.48
+  36   0.055556                    True     2/5   5.76
+  44   0.045455                    True     2/5   7.04
+  52   0.046003                    True     2/5   8.32
+  60   0.048023                    True     2/5   9.60
+ 156   0.056658                    True     2/5   24.96
+ 204   0.058003                    True     2/5   32.64
+ 300   0.059420                    True     2/5   48.00
+ 404   0.060204                    True     2/5   64.64
+holds for all tested n >= 12

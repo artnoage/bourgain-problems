@@ -1,0 +1,14 @@
+G=(11,), |A|=10, kappa^2 d=1.0, delta=0.3: mean |Act|=3.67 (max 10), |Act|/(2 kappa^2 d)=1.83, max left/right in (1.2)=0.497, max q/(8 delta^-4 D)=0.0097, max l1 coeff sum=1.48, max l2=0.74
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.03: min 0.9982
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.01: min 0.9997
+G=(11,), |A|=5, kappa^2 d=3.0, delta=0.3: mean |Act|=4.67 (max 8), |Act|/(2 kappa^2 d)=0.78, max left/right in (1.2)=0.499, max q/(8 delta^-4 D)=0.0104, max l1 coeff sum=1.63, max l2=0.72
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.03: min 1.0390
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.01: min 1.0378
+G=(31,), |A|=12, kappa^2 d=2.0, delta=0.2: mean |Act|=12.33 (max 16), |Act|/(2 kappa^2 d)=3.08, max left/right in (1.2)=0.465, max q/(8 delta^-4 D)=0.0034, max l1 coeff sum=1.90, max l2=0.71
+G=(31,), |A|=30, kappa^2 d=4.0, delta=0.2: mean |Act|=15.80 (max 22), |Act|/(2 kappa^2 d)=1.98, max left/right in (1.2)=0.442, max q/(8 delta^-4 D)=0.0022, max l1 coeff sum=3.92, max l2=0.96
+G=(5, 5), |A|=12, kappa^2 d=3.0, delta=0.25: mean |Act|=11.20 (max 14), |Act|/(2 kappa^2 d)=1.87, max left/right in (1.2)=0.452, max q/(8 delta^-4 D)=0.0047, max l1 coeff sum=3.24, max l2=0.89
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.03: min 1.0136
+   second order quotient [V(M+xi)-V(M)-int H_xi]/(half norm of (1-Pi)H_xi squared) at size 0.01: min 1.0142
+G=(2, 2, 2, 2), |A|=9, kappa^2 d=3.0, delta=0.25: mean |Act|=5.30 (max 7), |Act|/(2 kappa^2 d)=0.88, max left/right in (1.2)=0.423, max q/(8 delta^-4 D)=0.0131, max l1 coeff sum=1.99, max l2=1.00
+G=(101,), |A|=40, kappa^2 d=4.0, delta=0.15: mean |Act|=35.00 (max 42), |Act|/(2 kappa^2 d)=4.38, max left/right in (1.2)=0.409, max q/(8 delta^-4 D)=nan, max l1 coeff sum=3.44, max l2=0.71
+time 1.6 s

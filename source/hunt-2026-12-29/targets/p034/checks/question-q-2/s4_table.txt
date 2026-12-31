@@ -1,0 +1,33 @@
+T_1: |T|=1, q=1, |qT_0|=3, log|qT_0|/q=1.099
+T_2: |T|=4, q=3, |qT_0|=49, log|qT_0|/q=1.297
+T_3: |T|=13, q=5, |qT_0|=1331, log|qT_0|/q=1.439
+A_2: |T|=3, q=2, |qT_0|=19, log|qT_0|/q=1.472
+A_3: |T|=6, q=3, |qT_0|=147, log|qT_0|/q=1.663
+A_4: |T|=10, q=4, |qT_0|=1251, log|qT_0|/q=1.783
+A_5: |T|=15, q=5, |qT_0|=11253, log|qT_0|/q=1.866
+D_3: |T|=6, q=3, |qT_0|=147, log|qT_0|/q=1.663
+D_4: |T|=12, q=5, |qT_0|=3721, log|qT_0|/q=1.644
+B_3 = D_3 and unit vectors: |T|=9, q=4, |qT_0|=569, log|qT_0|/q=1.586
+Hadamard 2: |T|=4, q=3, |qT_0|=49, log|qT_0|/q=1.297
+Hadamard 4: |T|=8, q=7, |qT_0|=21785, log|qT_0|/q=1.427
+dyadic 5: |T|=5, q=5, |qT_0|=135, log|qT_0|/q=0.981
+dyadic 10: |T|=10, q=10, |qT_0|=7737, log|qT_0|/q=0.895
+{1,3,9,27,81}: |T|=5, q=5, |qT_0|=459, log|qT_0|/q=1.226
+[1,30]: |T|=30, q=6, |qT_0|=361, log|qT_0|/q=0.981
+unit vectors n=5: |T|=5, q=5, |qT_0|=1683, log|qT_0|/q=1.486
+{0,1}^4: |T|=15, q=5, |qT_0|=4651, log|qT_0|/q=1.689
+T_4: q >= 6 (= q(T_3)+1); |mT_0| = (2m+1)^4; log|qT_0|/q <= 1.710 if q >= 6
+A_3: |nT_0|=147, log/n = 1.6635
+A_4: |nT_0|=1251, log/n = 1.7829
+A_5: |nT_0|=11253, log/n = 1.8657
+A_10: |nT_0|=970336269, log/n = 2.0693
+A_50: |nT_0|=124476049059968021046495152377545456899064983461269, log/n = 2.3070
+A_200: |nT_0|=..., log/n = 2.3744
+A_800: |nT_0|=..., log/n = 2.3964
+limit 2.4060591252980172
+Hadamard 4: m=2: |mT_0|=145, lattice points in m conv(T_0): 345, m^4 vol = 171
+Hadamard 4: m=4: |mT_0|=2177, lattice points in m conv(T_0): 3921, m^4 vol = 2731
+Hadamard 4: m=7: |mT_0|=21785, lattice points in m conv(T_0): 31585, m^4 vol = 25611
+local search n=2: largest log|qT_0|/q = 1.472 with q=2, |T|=3
+local search n=3: largest log|qT_0|/q = 1.663 with q=3, |T|=6
+local search n=4: largest log|qT_0|/q = 1.766 with q=4, |T|=9

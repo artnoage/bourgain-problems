@@ -1,0 +1,19 @@
+T_1 in Z/64: |G|=64, m0=1, a=0.756; I_m(2)=0.565 (m=1, log|mT_0|=1.10), 0.941 (m=2, log|mT_0|=1.61), 1.433 (m=4, log|mT_0|=2.20), 2.008 (m=8, log|mT_0|=2.83); smallest right-left: B9:3.81e-06, H=L+n:-5.55e-17, H<=2a:0.612, L(1)=a:0, I_1<=a+log2:0.384, R1:5.71, R2:0.0255, C1:0; ok=True [0s]
+interval [1,5] in Z/160: |G|=160, m0=4, a=2.538; I_m(2)=0.416 (m=1, log|mT_0|=2.40), 0.744 (m=2, log|mT_0|=3.04), 1.185 (m=4, log|mT_0|=3.71), 1.721 (m=8, log|mT_0|=4.39); smallest right-left: B9:0.0856, H=L+n:-2.22e-16, H<=2a:2.23, L(1)=a:0, I_1<=a+log2:2.16, R1:6.91, R2:0.45, C1:0.824; ok=True [0s]
+all of F_2^6: |G|=64, m0=6, a=3.827; I_m(2)=0.039 (m=1, log|mT_0|=4.16), 0.039 (m=2, log|mT_0|=4.16); smallest right-left: B9:0.0193, H=L+n:-9.99e-16, H<=2a:3.53, L(1)=a:0, I_1<=a+log2:3.96, R1:7.64, R2:1.15, C1:0; ok=True [0s]
+T_2 in (Z/20)^2: |G|=400, m0=4, a=2.575; I_m(2)=0.640 (m=1, log|mT_0|=2.20), 1.269 (m=2, log|mT_0|=3.22), 2.076 (m=4, log|mT_0|=4.39), 3.040 (m=8, log|mT_0|=5.67); smallest right-left: B9:0.0275, H=L+n:-2.22e-16, H<=2a:2.24, L(1)=a:0, I_1<=a+log2:1.86, R1:6.53, R2:0.405, C1:2.46; ok=True [1s]
+basis of F_2^8: |G|=256, m0=8, a=5.103; I_m(2)=0.023 (m=1, log|mT_0|=2.20), 0.039 (m=2, log|mT_0|=3.61), 0.052 (m=4, log|mT_0|=5.09), 0.052 (m=8, log|mT_0|=5.55); smallest right-left: B9:0.0257, H=L+n:-1.78e-15, H<=2a:4.71, L(1)=a:0, I_1<=a+log2:5.46, R1:7.93, R2:1.54, C1:0; ok=True [0s]
+all of Z/101: |G|=101, m0=6, a=4.173; I_m(2)=0.029 (m=1, log|mT_0|=4.62), 0.029 (m=2, log|mT_0|=4.62); smallest right-left: B9:0.0151, H=L+n:-1.78e-15, H<=2a:3.76, L(1)=a:0, I_1<=a+log2:4.07, R1:8.53, R2:0.795, C1:0; ok=True [0s]
+all of F_3^4: |G|=81, m0=6, a=4.031; I_m(2)=0.019 (m=1, log|mT_0|=4.39), 0.019 (m=2, log|mT_0|=4.39); smallest right-left: B9:0.00996, H=L+n:-1.33e-15, H<=2a:3.69, L(1)=a:0, I_1<=a+log2:4.24, R1:8.11, R2:1.08, C1:0; ok=True [0s]
+basis of F_3^5: |G|=243, m0=5, a=3.759; I_m(2)=0.410 (m=1, log|mT_0|=2.40), 0.676 (m=2, log|mT_0|=3.93), 0.822 (m=4, log|mT_0|=5.35), 0.822 (m=8, log|mT_0|=5.49); smallest right-left: B9:0.000186, H=L+n:-4.44e-16, H<=2a:2.85, L(1)=a:0, I_1<=a+log2:2.24, R1:7.52, R2:0.00309, C1:0; ok=True [0s]
+T_3 in (Z/8)^3: |G|=512, m0=7, a=4.789; I_m(2)=0.383 (m=1, log|mT_0|=3.30), 0.724 (m=2, log|mT_0|=4.83), 0.739 (m=4, log|mT_0|=6.24); smallest right-left: B9:0.0665, H=L+n:-8.88e-16, H<=2a:4.08, L(1)=a:0, I_1<=a+log2:3.89, R1:8.34, R2:0.336, C1:4.51; ok=True [1s]
+squares mod 101: |G|=101, m0=6, a=4.195; I_m(2)=0.017 (m=1, log|mT_0|=3.93), 0.017 (m=2, log|mT_0|=4.62); smallest right-left: B9:0.00886, H=L+n:-1.33e-15, H<=2a:3.79, L(1)=a:0, I_1<=a+log2:4.31, R1:8.53, R2:0.617, C1:0; ok=True [0s]
+Hadamard 4 in (Z/5)^4: |G|=625, m0=8, a=5.560; I_m(2)=0.073 (m=1, log|mT_0|=2.83), 0.107 (m=2, log|mT_0|=4.98), 0.108 (m=4, log|mT_0|=6.44); smallest right-left: B9:0.0198, H=L+n:-1.78e-15, H<=2a:4.79, L(1)=a:0, I_1<=a+log2:4.88, R1:9.78, R2:0.153, C1:0; ok=True [1s]
+{1,3,9,27,81} in Z/500: |G|=500, m0=5, a=3.770; I_m(2)=0.665 (m=1, log|mT_0|=2.40), 1.195 (m=2, log|mT_0|=3.97), 1.517 (m=4, log|mT_0|=5.69), 1.529 (m=8, log|mT_0|=6.21); smallest right-left: B9:5.84e-05, H=L+n:-8.88e-16, H<=2a:2.85, L(1)=a:0, I_1<=a+log2:2.17, R1:6.95, R2:0.00118, C1:0; ok=True [1s]
+roots A_3 in (Z/9)^3: |G|=729, m0=6, a=3.643; I_m(2)=0.568 (m=1, log|mT_0|=2.56), 1.493 (m=2, log|mT_0|=4.01), 2.345 (m=4, log|mT_0|=5.73), 2.480 (m=8, log|mT_0|=6.59); smallest right-left: B9:0.0191, H=L+n:-6.66e-16, H<=2a:3.18, L(1)=a:0, I_1<=a+log2:2.72, R1:6.92, R2:0.124, C1:0; ok=True [1s]
+dyadic n=6 in Z/512: |G|=512, m0=6, a=4.099; I_m(2)=0.509 (m=1, log|mT_0|=2.56), 0.864 (m=2, log|mT_0|=4.04), 1.334 (m=4, log|mT_0|=5.22), 1.740 (m=8, log|mT_0|=6.09); smallest right-left: B9:0.205, H=L+n:-8.88e-16, H<=2a:3.7, L(1)=a:0, I_1<=a+log2:3.7, R1:7.46, R2:1.16, C1:1.06; ok=True [2s]
+all tests ok: True number of examples: 14
+
+real	0m2.135s
+user	0m8.149s
+sys	0m0.407s

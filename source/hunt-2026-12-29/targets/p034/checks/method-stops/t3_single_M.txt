@@ -1,0 +1,25 @@
+(A) Z/7: |Act|=6, D=0.0948, delta*log p=0.3892, |g-target|=3.4e-12
+(A) Z/31: |Act|=30, D=0.2666, delta*log p=0.6868, |g-target|=4.4e-15
+(A) Z/101: |Act|=100, D=0.4563, delta*log p=0.9230, |g-target|=8.9e-14
+(B1) (Z/5)^2, A = all: min density 0.800, |Act|=24, contains T: True, D=0.2364, |g-dens|=2.2e-16
+(B2) (Z/5)^2, M=0.05*1_T: |Act|=0, contains T: False, D=0.01101, min density 0.858 (viol 0e+00, gap 2e-18)
+(B2) (Z/5)^2, M=0.2*1_T: |Act|=8, contains T: True, D=0.13786, min density 0.526 (viol 1e-16, gap 3e-17)
+(B2) (Z/5)^2, M=1.0*1_T: |Act|=8, contains T: True, D=0.13786, min density 0.526 (viol 8e-13, gap 2e-12)
+(B2) (Z/5)^2, M=5.0*1_T: |Act|=8, contains T: True, D=0.13786, min density 0.526 (viol 4e-11, gap 3e-10)
+(B1) (Z/9)^2, A = all: min density 0.800, |Act|=80, contains T: True, D=0.4183, |g-dens|=7.1e-15
+(B2) (Z/9)^2, M=0.05*1_T: |Act|=0, contains T: False, D=0.01101, min density 0.825 (viol 0e+00, gap 4e-17)
+(B2) (Z/9)^2, M=0.2*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.459 (viol 0e+00, gap 6e-17)
+(B2) (Z/9)^2, M=1.0*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.459 (viol 3e-14, gap 3e-14)
+(B2) (Z/9)^2, M=5.0*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.459 (viol 2e-10, gap 2e-09)
+(B1) (Z/25)^2, A = all: min density 0.767, |Act|=8, contains T: True, D=0.3946, |g-dens|=1.6e-14
+(B2) (Z/25)^2, M=0.05*1_T: |Act|=0, contains T: False, D=0.01101, min density 0.812 (viol 0e+00, gap 3e-18)
+(B2) (Z/25)^2, M=0.2*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.435 (viol 0e+00, gap 3e-17)
+(B2) (Z/25)^2, M=1.0*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.435 (viol 2e-14, gap 2e-14)
+(B2) (Z/25)^2, M=5.0*1_T: |Act|=8, contains T: True, D=0.13813, min density 0.435 (viol 6e-13, gap 5e-12)
+(C) n=4, rho=0.223: spectrum of log-density inside A_0: True, characters with |coefficient|>=delta: 4, |Act|=4, |g-dens|=8.9e-16, sum |c|=0.8420, formula 0.8420, sum |c|^2=0.1772
+(C) n=9, rho=0.223: spectrum of log-density inside A_0: True, characters with |coefficient|>=delta: 9, |Act|=9, |g-dens|=4.3e-14, sum |c|=1.5345, formula 1.5345, sum |c|^2=0.2616
+(C) n=14, rho=0.223: spectrum of log-density inside A_0: True, characters with |coefficient|>=delta: 14, |Act|=14, |g-dens|=1.4e-13, sum |c|=2.0057, formula 2.0057, sum |c|^2=0.2874
+    formula for n=100, rho=n^(-1/2): sum |c| = 5.26, sqrt(n)/2 = 5.00
+    formula for n=10000, rho=n^(-1/2): sum |c| = 52.36, sqrt(n)/2 = 50.00
+    formula for n=1000000, rho=n^(-1/2): sum |c| = 523.56, sqrt(n)/2 = 500.00
+time 22.1 s

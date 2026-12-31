@@ -1,0 +1,43 @@
+A = [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6)] delta 0.3 kappa 1.0  d = 5.63  K = 1.066  beta = 2.347
+   duality gap <= 3.8e-11   max |nu^| - delta = 3.6e-11
+   t=0.00 u=0.0000 y=0.0000  slope 2.6024 >= 2.5481 (1-omega bound)   E#Act 0.0  omega 0.000   E D 0.000 <= y d 0.000   E log sum4 0.000 <= 26.424   E2 7.791 <= 13.212
+   t=0.10 u=0.2602 y=0.0038  slope 2.1273 >= 1.9605 (1-omega bound)   E#Act 1.6  omega 0.190   E D 0.005 <= y d 0.021   E log sum4 0.047 <= 26.509   E2 8.219 <= 13.254
+   t=0.20 u=0.4730 y=0.0160  slope 1.9155 >= 1.4371 (1-omega bound)   E#Act 3.9  omega 0.417   E D 0.045 <= y d 0.090   E log sum4 0.175 <= 26.784   E2 8.537 <= 13.392
+   t=0.30 u=0.6645 y=0.0320  slope 1.6122 >= 1.1286 (1-omega bound)   E#Act 5.4  omega 0.562   E D 0.104 <= y d 0.180   E log sum4 0.313 <= 27.144   E2 8.766 <= 13.572
+   t=0.40 u=0.8258 y=0.0533  slope 1.3901 >= 0.9528 (1-omega bound)   E#Act 6.2  omega 0.637   E D 0.187 <= y d 0.300   E log sum4 0.465 <= 27.625   E2 8.954 <= 13.813
+   t=0.50 u=0.9648 y=0.0786  slope 1.2894 >= 0.8391 (1-omega bound)   E#Act 6.8  omega 0.686   E D 0.278 <= y d 0.443   E log sum4 0.617 <= 28.195   E2 9.107 <= 14.098
+   t=0.60 u=1.0937 y=0.1057  slope 1.2947 >= 0.7405 (1-omega bound)   E#Act 7.1  omega 0.717   E D 0.356 <= y d 0.595   E log sum4 0.738 <= 28.805   E2 9.222 <= 14.403
+   t=0.70 u=1.2232 y=0.1328  slope 1.2970 >= 0.6565 (1-omega bound)   E#Act 7.6  omega 0.756   E D 0.449 <= y d 0.747   E log sum4 0.848 <= 29.414   E2 9.324 <= 14.707
+   t=0.80 u=1.3529 y=0.1597  slope 1.1602 >= 0.5877 (1-omega bound)   E#Act 7.8  omega 0.777   E D 0.548 <= y d 0.899   E log sum4 0.941 <= 30.021   E2 9.411 <= 15.010
+   t=0.90 u=1.4689 y=0.1891  slope 1.0575 >= 0.5331 (1-omega bound)   E#Act 8.2  omega 0.805   E D 0.637 <= y d 1.065   E log sum4 1.039 <= 30.683   E2 9.504 <= 15.341
+   Lemma 2.1: eps = 0.05  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = -0.0025
+   Lemma 2.1: eps = 0.02  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = -0.0017
+A = [np.int64(1), np.int64(2), np.int64(3), np.int64(5), np.int64(8), np.int64(13)] delta 0.15 kappa 1.0  d = 6.695  K = 0.896  beta = 2.359
+   duality gap <= 4.4e-11   max |nu^| - delta = 5.2e-12
+   t=0.00 u=0.0000 y=0.0000  slope 2.3535 >= 2.2799 (1-omega bound)   E#Act 0.0  omega 0.000   E D 0.000 <= y d 0.000   E log sum4 0.000 <= 31.584   E2 9.298 <= 15.792
+   t=0.10 u=0.2354 y=0.0148  slope 1.4378 >= 0.9309 (1-omega bound)   E#Act 7.4  omega 0.638   E D 0.069 <= y d 0.099   E log sum4 0.057 <= 31.982   E2 9.800 <= 15.991
+   t=0.20 u=0.3791 y=0.0434  slope 1.2241 >= 0.5481 (1-omega bound)   E#Act 9.5  omega 0.806   E D 0.208 <= y d 0.290   E log sum4 0.185 <= 32.745   E2 10.143 <= 16.373
+   t=0.30 u=0.5015 y=0.0751  slope 1.0586 >= 0.3900 (1-omega bound)   E#Act 10.2  omega 0.866   E D 0.380 <= y d 0.503   E log sum4 0.350 <= 33.595   E2 10.427 <= 16.797
+   t=0.40 u=0.6074 y=0.1093  slope 0.9184 >= 0.3003 (1-omega bound)   E#Act 10.7  omega 0.900   E D 0.570 <= y d 0.732   E log sum4 0.531 <= 34.510   E2 10.654 <= 17.255
+   t=0.50 u=0.6992 y=0.1456  slope 0.8469 >= 0.2432 (1-omega bound)   E#Act 10.9  omega 0.920   E D 0.746 <= y d 0.974   E log sum4 0.676 <= 35.482   E2 10.825 <= 17.741
+   t=0.60 u=0.7839 y=0.1829  slope 0.7590 >= 0.2113 (1-omega bound)   E#Act 11.1  omega 0.935   E D 0.929 <= y d 1.225   E log sum4 0.819 <= 36.482   E2 10.955 <= 18.241
+   t=0.70 u=0.8598 y=0.2216  slope 0.6369 >= 0.1894 (1-omega bound)   E#Act 11.2  omega 0.939   E D 1.080 <= y d 1.483   E log sum4 0.913 <= 37.518   E2 11.059 <= 18.759
+   t=0.80 u=0.9235 y=0.2621  slope 0.6399 >= 0.1712 (1-omega bound)   E#Act 11.3  omega 0.948   E D 1.235 <= y d 1.754   E log sum4 1.005 <= 38.602   E2 11.143 <= 19.301
+   t=0.90 u=0.9875 y=0.3025  slope 0.6945 >= 0.1606 (1-omega bound)   E#Act 11.3  omega 0.950   E D 1.409 <= y d 2.025   E log sum4 1.126 <= 39.685   E2 11.252 <= 19.842
+   Lemma 2.1: eps = 0.05  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = 0.0004
+   Lemma 2.1: eps = 0.02  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = 0.0006
+A = [np.int64(1), np.int64(4), np.int64(5), np.int64(7), np.int64(11), np.int64(12), np.int64(16), np.int64(18)] delta 0.1 kappa 0.8  d = 7.451  K = 1.074  beta = 1.317
+   duality gap <= 1.9e-11   max |nu^| - delta = 4.6e-12
+   t=0.00 u=0.0000 y=0.0000  slope 1.7142 >= 1.5264 (1-omega bound)   E#Act 0.0  omega 0.000   E D 0.000 <= y d 0.000   E log sum4 0.000 <= 19.628   E2 5.199 <= 9.814
+   t=0.10 u=0.1714 y=0.0090  slope 0.9617 >= 0.5230 (1-omega bound)   E#Act 11.3  omega 0.720   E D 0.071 <= y d 0.067   E log sum4 0.030 <= 19.896   E2 5.617 <= 9.948
+   t=0.20 u=0.2676 y=0.0281  slope 0.7841 >= 0.3191 (1-omega bound)   E#Act 13.3  omega 0.842   E D 0.196 <= y d 0.209   E log sum4 0.099 <= 20.465   E2 5.915 <= 10.233
+   t=0.30 u=0.3460 y=0.0496  slope 0.6623 >= 0.2252 (1-omega bound)   E#Act 14.2  omega 0.891   E D 0.339 <= y d 0.369   E log sum4 0.203 <= 21.105   E2 6.183 <= 10.553
+   t=0.40 u=0.4122 y=0.0727  slope 0.6101 >= 0.1661 (1-omega bound)   E#Act 14.7  omega 0.920   E D 0.497 <= y d 0.542   E log sum4 0.330 <= 21.794   E2 6.413 <= 10.897
+   t=0.50 u=0.4732 y=0.0965  slope 0.5019 >= 0.1442 (1-omega bound)   E#Act 15.0  omega 0.940   E D 0.648 <= y d 0.719   E log sum4 0.448 <= 22.504   E2 6.600 <= 11.252
+   t=0.60 u=0.5234 y=0.1218  slope 0.5079 >= 0.1252 (1-omega bound)   E#Act 15.0  omega 0.939   E D 0.797 <= y d 0.907   E log sum4 0.576 <= 23.257   E2 6.766 <= 11.628
+   t=0.70 u=0.5742 y=0.1469  slope 0.3979 >= 0.1029 (1-omega bound)   E#Act 15.3  omega 0.956   E D 0.955 <= y d 1.095   E log sum4 0.707 <= 24.008   E2 6.908 <= 12.004
+   t=0.80 u=0.6140 y=0.1736  slope 0.4202 >= 0.0940 (1-omega bound)   E#Act 15.3  omega 0.957   E D 1.104 <= y d 1.294   E log sum4 0.827 <= 24.802   E2 7.022 <= 12.401
+   t=0.90 u=0.6560 y=0.2000  slope 0.4343 >= 0.0847 (1-omega bound)   E#Act 15.4  omega 0.964   E D 1.268 <= y d 1.490   E log sum4 0.962 <= 25.588   E2 7.156 <= 12.794
+   Lemma 2.1: eps = 0.05  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = 0.0007
+   Lemma 2.1: eps = 0.02  min over samples of (V(M+eps xi)-V(M)-eps lin)/eps^2 - |f|^2/2 = 0.0007
+seconds 7.1

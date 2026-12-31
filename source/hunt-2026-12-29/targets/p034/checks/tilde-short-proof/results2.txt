@@ -1,0 +1,3 @@
+cases: 53
+best of 200 samples of sup_x Re((g_S' - g')*V)(x), worst case over the examples (must be <= 2 for c_1 = 1): {'note': np.float64(0.193), 'entropy': np.float64(0.465)}
+log E int exp(lambda u) divided by lambda^2 beta^2/(2k), largest value (must be <= 1 up to sampling error): 0.512

@@ -1,0 +1,13 @@
+Lemma 1: 4000 random families, no violation; largest quotient 1.000, equality 1160 times
+Prop. 3 T_2 in Z^2: eta=1.0, q=3, steps J=5 (bound 133), |S|=16, log|S|/(q log(2/eta))=1.33, all intersections >= 1-eta^2/2: True
+Prop. 3 T_2 in Z^2: eta=0.7, q=3, steps J=11 (bound 411), |S|=64, log|S|/(q log(2/eta))=1.32, all intersections >= 1-eta^2/2: True
+Prop. 3 T_2 in Z^2: eta=0.5, q=3, steps J=21 (bound 1065), |S|=206, log|S|/(q log(2/eta))=1.28, all intersections >= 1-eta^2/2: True
+Prop. 3 T_3 in Z^3: eta=1.0, q=5, steps J=11 (bound 222), |S|=298, log|S|/(q log(2/eta))=1.64, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,2,3,5,8} in Z: eta=1.0, q=3, steps J=6 (bound 133), |S|=21, log|S|/(q log(2/eta))=1.46, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,10,100} in Z/1009: eta=1.0, q=3, steps J=6 (bound 133), |S|=27, log|S|/(q log(2/eta))=1.58, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,2,3,5,8} in Z: eta=0.5, q=3, steps J=21 (bound 1065), |S|=65, log|S|/(q log(2/eta))=1.00, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,10,100} in Z/1009: eta=0.5, q=3, steps J=24 (bound 1065), |S|=729, log|S|/(q log(2/eta))=1.58, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,2,3,5,8} in Z: eta=0.25, q=3, steps J=84 (bound 6388), |S|=259, log|S|/(q log(2/eta))=0.89, all intersections >= 1-eta^2/2: True
+Prop. 3 {1,10,100} in Z/1009: eta=0.25, q=3, steps J=68 (bound 6388), |S|=1009, log|S|/(q log(2/eta))=1.11, all intersections >= 1-eta^2/2: True
+Prop. 3 4 elements of Z x Z/7: eta=0.5, q=3, steps J=18 (bound 1065), |S|=119, log|S|/(q log(2/eta))=1.15, all intersections >= 1-eta^2/2: True
+time 3.6 s

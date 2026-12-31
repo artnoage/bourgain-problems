@@ -1,0 +1,11 @@
+== bent function example, Section 5 of the report
+m = 2: int p dnu / (c1 |p|_inf) = 1.5000 > 1; k >= 5.763e+05 > m 2^m = 8 > |A| = 3
+m = 4: int p dnu / (c1 |p|_inf) = 2.2500 > 1; k >= 2.951e+06 > m 2^m = 64 > |A| = 15
+m = 6: int p dnu / (c1 |p|_inf) = 2.6250 > 1; k >= 1.439e+07 > m 2^m = 384 > |A| = 63
+m = 8: int p dnu / (c1 |p|_inf) = 2.8125 > 1; k >= 6.789e+07 > m 2^m = 2048 > |A| = 255
+== constant 73 in 4.4: log N <= log 2 + m0 (log(9e) + t), m0 = ceil(16/s^2), s = eta rho <= 1, t >= 1
+largest value of the bound times s^2/t: 72.01 <= 73
+supremum for s <= 1 (at s^2 -> 16/j from below, t = 1): 72.046 <= 73
+Chebyshev: 8m0/(7m0)^2 <= 8/49 = 0.16326530612244897 < 1/4; n <= 8 e^t m0 + 1 <= 9 e^t m0
+== 4.4: probability that the mean of m0 accepted points is within eta rho/2 of w_i (one example in Z_N)
+eta = 0.0104, m0 = 589598, share of good samples = 0.905 (bound 0.75)

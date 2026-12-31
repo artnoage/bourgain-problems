@@ -1,0 +1,18 @@
+group (16,) done; smallest differences so far: {'R1': 6.0, 'R1p': 6.8, 'R1s': 2.07, 'R2': 6.31e-07, 'B9': 0.0148, 'final': 53.8}
+group (64,) done; smallest differences so far: {'R1': 5.72, 'R1p': 6.8, 'R1s': 2.07, 'R2': 5.58e-07, 'B9': 0.01, 'final': 53.7}
+group (128,) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.8, 'R1s': 1.97, 'R2': 5.58e-07, 'B9': 0.01, 'final': 52.0}
+group (2, 2, 2, 2, 2) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00643, 'final': 52.0}
+group (2, 2, 2, 2, 2, 2, 2) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00643, 'final': 52.0}
+group (3, 9) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00643, 'final': 52.0}
+group (2, 4, 8) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00643, 'final': 52.0}
+group (4, 4, 4) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00643, 'final': 52.0}
+group (5, 5) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00502, 'final': 52.0}
+group (101,) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00502, 'final': 52.0}
+group (11, 11) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00502, 'final': 52.0}
+group (5, 5, 5) done; smallest differences so far: {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00502, 'final': 52.0}
+cases with mT_0 = Gamma_1, where the difference in (R2) is n(b1) up to 1e-6: 284
+cases: 432  smallest (right side - left side): {'R1': 5.71, 'R1p': 6.32, 'R1s': 1.14, 'R2': 5.58e-07, 'B9': 0.00502, 'final': 52.0}
+
+real	0m3.561s
+user	0m4.332s
+sys	0m0.012s

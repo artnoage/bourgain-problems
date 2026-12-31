@@ -1,0 +1,23 @@
+(D) n=41, delta=0.2927: max |E eps_S| for |S|>=2: 0.0659; max |E eps_0 eps_S|: 0.0488; both < delta: True; coefficients of Pi eps_0: 2/5 each, sum of squares 6.6
+(D) n=101, delta=0.2970: max |E eps_S| for |S|>=2: 0.0796; max |E eps_0 eps_S|: 0.0198; both < delta: True; coefficients of Pi eps_0: 2/5 each, sum of squares 16.2
+(D) n=201, delta=0.2985: max |E eps_S| for |S|>=2: 0.0847; max |E eps_0 eps_S|: 0.0100; both < delta: True; coefficients of Pi eps_0: 2/5 each, sum of squares 32.2
+(D) n=401, delta=0.2993: max |E eps_S| for |S|>=2: 0.0873; max |E eps_0 eps_S|: 0.0050; both < delta: True; coefficients of Pi eps_0: 2/5 each, sum of squares 64.2
+Example 2: eta=1.0, n=632, eps=0.03977: min of mean cosine 0.959283 >= 1-eta^2/8=0.875000; entropy per cell: max seen 60.41, extreme case s=pi: 60.41, times eta^2: 60.41
+Example 2: eta=0.5, n=2527, eps=0.00994: min of mean cosine 0.989649 >= 1-eta^2/8=0.968750; entropy per cell: max seen 205.09, extreme case s=pi: 241.73, times eta^2: 60.43
+Example 2: eta=0.2, n=15792, eps=0.00159: min of mean cosine 0.998342 >= 1-eta^2/8=0.995000; entropy per cell: max seen 1507.85, extreme case s=pi: 1509.41, times eta^2: 60.38
+Example 3: min 2 sin(5 eta/2)/eta = 1.1969 at eta=1.0; with eta/20: min 2 sin(5 eta/4)/eta = 1.8980
+Question 1 (4): p_l <= min(1/2, l^(-1/2)) for even l <= 4000: True
+   n=1000, c=0.1: log of the two expected numbers <= -461, -968
+   n=10000, c=0.1: log of the two expected numbers <= -5945, -12907
+   n=100000, c=0.1: log of the two expected numbers <= -65405, -161340
+   n=1000000, c=0.1: log of the two expected numbers <= -678308, -1936088
+Question 1 (5): n=1024, eta=1.0: log lower bound of the set -4259, log upper bound of one component -2562, log number of components >= -1696; (n/2) log n = 3549
+Question 1 (5): n=1024, eta=0.1: log lower bound of the set -8974, log upper bound of one component -4920, log number of components >= -4054; (n/2) log n = 3549
+Question 1 (5): n=16384, eta=1.0: log lower bound of the set -68139, log upper bound of one component -63652, log number of components >= -4487; (n/2) log n = 79496
+Question 1 (5): n=16384, eta=0.1: log lower bound of the set -143590, log upper bound of one component -101377, log number of components >= -42213; (n/2) log n = 79496
+Section 3 (d): m=1, r=1, p=17: injective on the box: True; product of the transforms on A'': {Fraction(1, 1)}; norm 4.000 <= 2e
+Section 3 (d): m=2, r=1, p=67: injective on the box: True; product of the transforms on A'': {Fraction(1, 1)}; norm 4.000 <= 2e
+Section 3 (d): m=1, r=2, p=521: injective on the box: True; product of the transforms on A'': {Fraction(1, 1)}; norm 4.500 <= 2e
+Section 3 (d): m=2, r=2, p=4099: injective on the box: True; product of the transforms on A'': {Fraction(1, 1)}; norm 4.500 <= 2e
+Section 3 (d): m=3, r=1, p=257: injective on the box: True; product of the transforms on A'': {Fraction(1, 1)}; norm 4.000 <= 2e
+time 2.4 s
