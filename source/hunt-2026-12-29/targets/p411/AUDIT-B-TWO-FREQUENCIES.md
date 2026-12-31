@@ -158,7 +158,7 @@ I went through Sections 4–9 six times (one reader). These are the points where
 
 ### 3.1 Section 4
 
-- **(i).** P(ω+l) has the coefficients a₀, a₁+a₀l₂, a₂+a₀l₁, a₃+a₁l₁+a₂l₂+a₀l₁l₂. They are integers and not all 0, because the map is triangular with 1 on the diagonal. Their moduli are ≤ (1+|l|)²𝗁, which is better than the bound in the text. So 𝖣_*+l = 𝖣_*. The operator does not change under ω → ω+l, so (LD₂) keeps its constants (γ,M_*).
+- **(i).** P(ω+l) has the coefficients a₀, a₁+a₀l₂, a₂+a₀l₁, a₃+a₁l₁+a₂l₂+a₀l₁l₂. They are integers and not all 0, because the map is triangular with 1 on the diagonal. Their moduli are ≤ (1+|l|)²𝗁, which is better than the bound in the text. So 𝖣_\*+l = 𝖣_\*. The operator does not change under ω → ω+l, so (LD₂) keeps its constants (γ,M_\*).
 - **ε₀ on the parts.** Every ω lies in exactly one cell l+[0,1)², so ε₀ is well defined. No measurability of ε₀ is needed.
 - **(ii).** The exceptional set is contained in a countable union of null sets. The delicate point is the exponent of (DL). It is ε₁/200 with ε₁ = min(c₃ε_a/2,σ²/12) and σ = c₃/30, and it does not depend on γ₃ = 1/i. So "an exponent that depends only on C_int" is correct. In [V2] this is different, because there the parts also have σ₀ = 1/i. The rate γ₃/20 of the decay depends on i, hence on ω; the definition of localization allows this.
 - **Measurability.** Ω₀, Ω₀^{(i)} and Ω_𝗊 may be non-measurable. The proof never uses a measure of these sets. The exceptional ω lie in the section F(θ) of a Borel set, and F is defined without Ω₀, 𝓔(·) and 𝗊.
@@ -199,7 +199,7 @@ Complex energies do not occur in Part I. Only s (Lemma 6.2) and ζ (Section 8) a
 - **Lemma 7.1, hypothesis of Proposition 10.4.** By (7.1)_M for i = 1 and i = 2, all horizontal and all vertical segments in 𝒜_P have length ≤ e^{−M^σ} ≤ L^{−20} ≤ c₁L^{−12}. The last step uses L ≥ M⁴ and M ≥ C(ω). The four rectangles are closed and may degenerate; Proposition 10.4 allows this.
 - **Lemma 7.1, exponents.** L^{0.7} times the power of M is ≤ L^{0.8} for ε_a = min(1/4,1/(10(C_int+14))).
 - **Proposition 7.2.**
-  - There is no circle: M₂ ≤ M₀ ≤ M̃ < N, and (7.2)_{M₀} follows from (7.1)_{M₀} alone.
+  - There is no circle: M₂ ≤ M₀ ≤ M̃ < N, and (7.2)\_{M₀} follows from (7.1)_{M₀} alone.
   - (7.4): ε₁/ε_a ≤ c₃/2 and 2ε₁/σ ≤ c₃/180 < c₃/25.
   - 0.04+0.8+0.04 = 0.88 < 0.9, and 360N³exp(−N^{c₃/25}) ≤ exp(−N^{c₃/30}).
 - **Dependence of constants.** M₂(ω) depends on ω only through c(ω) in (A1), (A2) and M_*(ω). It does not depend on θ, n, E ∈ 𝓔(ω), U, W.

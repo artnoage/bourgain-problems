@@ -9,7 +9,7 @@
 5. *Section 1.* H_{ω,θ,U}, DC_* and 𝗆(ω) are 1-periodic in ω, because n₁ and n₂ are integers. So it is enough to consider ω ∈ [0,1].
 6. *(Q4)* is used only for κ ≤ 1/2. *(Q5):* BK define the degree as the number of polynomials times the maximal degree. With their definition only the absolute exponent C′ changes. `AUDIT-2.md`, Section 5, contains a proof of the count in Lemma 7.1 that does not use (Q5).
 7. *Section 4.* Step 2: choose the covering intervals with centres in [−2−2λ,2+2λ]; R ≤ 1. Step 7: all discs stay in the half-disc |z−x₀| < 4, Im z > 0.
-8. *Section 8.* Step 2 uses only (7.2)_{M₀} and (7.1)_{M̃}. In Section 9.4 take the intervals I_l half-open.
+8. *Section 8.* Step 2 uses only (7.2)\_{M₀} and (7.1)_{M̃}. In Section 9.4 take the intervals I_l half-open.
 9. *Section 11, item 1,* is too optimistic for a general analytic v: there the label formula (3.9) also changes, because several pairs of phases can belong to one energy. *Item 2:* whole diagonals of bad sites occur as well, not only antidiagonals.
 10. *Credit.* Lemma 6.3 is a least-squares version of BK, Proposition 4.2 (which goes back to Bourgain, Goldstein and Schlag), and Lemma 6.2 is a version of BK, Proposition 10.1 (Bourgain's Cartan lemma for matrices). The paper of Chulaevsky named in Section 12 has been read since: it treats strong disorder, and there is no overlap.
 
@@ -37,7 +37,7 @@ that is (Hψ)(n) = Σ_{|m₁−n₁|+|m₂−n₂|=1} ψ(m) + [2λ₁cos2π(θ�
 
 **Interactions.** U ∈ 𝒰(C_int) means: for every M ≥ 1 there are at most (2M+1)^{C_int} different functions among the restrictions of U(n+·), n ∈ Z², to Q_M(0) (BK, Definition 2.1). This contains all U(n) = u(n₁−n₂) with u of finite support, all U of finite support, all periodic U.
 
-**Frequencies.** DC(c) = {ω : ‖kω‖_𝕋 ≥ c|k|^{−1.01} for all k ≠ 0}, DC_* = ∪_{c>0} DC(c); DC_* has full measure.
+**Frequencies.** DC(c) = {ω : ‖kω‖\_𝕋 ≥ c|k|^{−1.01} for all k ≠ 0}, DC_\* = ∪_{c>0} DC(c); DC_\* has full measure.
 
 **Energies.** E_max = 2λ₁+2λ₂+5, so ‖H‖ ≤ E_max if sup|U| ≤ 1. For 0 < δ ≤ 1:
 - if λ₁ = λ₂: 𝓔_δ = {E : δ ≤ |E| ≤ E_max} and 𝔡(δ) = 1+log(1/δ);
@@ -73,7 +73,7 @@ I read each of these in the arXiv version named here. For h_λ and irrational ω
   |φ(n)| ≤ C₅|log κ|^{4τ}κ^{−ε/(10h₁)}(e^{−γ|n|}+min{1,C₅|ℓ|^τe^{−γ|ℓ|}/κ}e^{−γ|n+ℓ|}) for all n.
 
   In the proof of their Theorem 7.1: ρ is nonincreasing, and for every such x ∈ [0,1/2] there is exactly one E = E(x) with ρ(E) = x.
-- **(Q5)** J. Bourgain, I. Kachkovskiy (BK), *Anderson localization for two interacting quasiperiodic particles*, arXiv:1811.09692v2 (24 Dec 2018), Theorem 5.1 and Remark 5.2. Let ‖kω‖_𝕋 ≥ c|k|^{−1−δ₀} for 1 ≤ |k| ≤ L, and let 𝒜 ⊂ [0,1]² be closed and semialgebraic such that every segment contained in 𝒜 is shorter than min_{1≤|k|≤2L}‖kω‖_𝕋. Then
+- **(Q5)** J. Bourgain, I. Kachkovskiy (BK), *Anderson localization for two interacting quasiperiodic particles*, arXiv:1811.09692v2 (24 Dec 2018), Theorem 5.1 and Remark 5.2. Let ‖kω‖\_𝕋 ≥ c|k|^{−1−δ₀} for 1 ≤ |k| ≤ L, and let 𝒜 ⊂ [0,1]² be closed and semialgebraic such that every segment contained in 𝒜 is shorter than min_{1≤|k|≤2L}‖kω‖_𝕋. Then
 
   #{(k₁,k₂) ∈ Z² : |k_i| ≤ L, ({k₁ω},{k₂ω}) ∈ 𝒜} ≤ (deg 𝒜)^{C′}C(1+c^{−10})L^{3/4+3δ₀},
 
@@ -115,7 +115,7 @@ Let x ∈ DC_ω(κ), and let x̄ = ‖x‖_𝕋 ∈ [0,1/2], x ≡ ±x̄. Apply 
 
 ℰ is even and 1-periodic, and strictly decreasing on its domain in [0,1/2]: if x < x′ there, then ρ(E(x)) < ρ(E(x′)), so E(x) > E(x′).
 
-Let 𝒟 = ∪_{κ>0}DC_ω(κ); it is invariant under x → x+ω and has full measure. For x ∈ 𝒟, a ∈ Z put ψ_a^x(n) = Ψ_{x+aω}(n−a). Then h(x)ψ_a^x = ℰ(x+aω)ψ_a^x. For a ≠ b we have ℰ(x+aω) ≠ ℰ(x+bω), since otherwise x+aω ≡ ±(x+bω) mod 1, i.e. (a−b)ω ≡ 0 or 2x ≡ −(a+b)ω, which is excluded. So {ψ_a^x}_a is orthonormal. By Bessel Σ_a|ψ_a^x(p)|² ≤ 1 for each p ∈ Z, while ∫₀¹Σ_a|ψ_a^x(p)|²dx = Σ_a∫₀¹|Ψ_{x+aω}(p−a)|²dx = ∫₀¹Σ_a|Ψ_x(p−a)|²dx = 1. Hence there is a set 𝒟′ ⊂ 𝒟 of full measure with
+Let 𝒟 = ∪_{κ>0}DC_ω(κ); it is invariant under x → x+ω and has full measure. For x ∈ 𝒟, a ∈ Z put ψ_a^x(n) = Ψ_{x+aω}(n−a). Then h(x)ψ_a^x = ℰ(x+aω)ψ_a^x. For a ≠ b we have ℰ(x+aω) ≠ ℰ(x+bω), since otherwise x+aω ≡ ±(x+bω) mod 1, i.e. (a−b)ω ≡ 0 or 2x ≡ −(a+b)ω, which is excluded. So {ψ_a^x}\_a is orthonormal. By Bessel Σ_a|ψ_a^x(p)|² ≤ 1 for each p ∈ Z, while ∫₀¹Σ_a|ψ_a^x(p)|²dx = Σ_a∫₀¹|Ψ_{x+aω}(p−a)|²dx = ∫₀¹Σ_a|Ψ_x(p−a)|²dx = 1. Hence there is a set 𝒟′ ⊂ 𝒟 of full measure with
 
   {ψ_a^x}_{a∈Z} is an orthonormal basis of ℓ²(Z) for x ∈ 𝒟′.  (3.8)
 
@@ -249,7 +249,7 @@ Only V on Q_M(x) matters. The following facts are immediate.
 
   |{t ∈ [0,1] : 𝒥_{M,γ₃}(0;H_{ω,θ+te,0},E) > ¼e^{−2γ₃M}}| ≤ e^{−M^{σ₀}}.
 
-**Proof.** Suppose that this set T_bad has measure > p₀ = e^{−M^{σ₀}}. The statement is symmetric in the two particles, so let |e₁| ≥ |e₂|, hence ¼ ≤ |e₁| ≤ 4. Let κ = e^{−6γ₃M}, and let ℰ_i, Ψ^{(i)}, 𝒟_i′ be the objects of 3.3 for λ_i. By (3.6) the set T′ of all t ∈ T_bad with x := θ₁+te₁ ∈ DC_ω(κ)∩𝒟₁′ has measure ≥ p₀/2. For t ∈ T′ choose y′ = y′(t) ∈ DC_ω(κ)∩𝒟₂′ with |y′−(θ₂+te₂)| ≤ Cκ (possible by (3.6)). Let ψ_a, ℰ_a = ℰ₁(x+aω) be the eigenfunctions and eigenvalues (3.8) of h_{λ₁}(x), and φ_c, ℰ′_c = ℰ₂(y′+cω) those of h_{λ₂}(y′). By (3.6), (3.7)
+**Proof.** Suppose that this set T_bad has measure > p₀ = e^{−M^{σ₀}}. The statement is symmetric in the two particles, so let |e₁| ≥ |e₂|, hence ¼ ≤ |e₁| ≤ 4. Let κ = e^{−6γ₃M}, and let ℰ_i, Ψ^{(i)}, 𝒟_i′ be the objects of 3.3 for λ_i. By (3.6) the set T′ of all t ∈ T_bad with x := θ₁+te₁ ∈ DC_ω(κ)∩𝒟₁′ has measure ≥ p₀/2. For t ∈ T′ choose y′ = y′(t) ∈ DC_ω(κ)∩𝒟₂′ with |y′−(θ₂+te₂)| ≤ Cκ (possible by (3.6)). Let ψ_a, ℰ_a = ℰ₁(x+aω) be the eigenfunctions and eigenvalues (3.8) of h_{λ₁}(x), and φ_c, ℰ′\_c = ℰ₂(y′+cω) those of h_{λ₂}(y′). By (3.6), (3.7)
 
   |ψ_a(n)|+|φ_a(n)| ≤ Cκ^{−2}(1+|a|)^{2τ}e^{−γ₂|n−a|}.  (5.5)
 
@@ -352,7 +352,7 @@ In the potential 2λ₁cos2π(θ₁+n₁ω)+2λ₂cos2π(θ₂+n₂ω) expand by
 
   {θ ∈ [0,1]² : J_W > 2e^{−2γ_MM}} ⊂ 𝒜_W ⊂ {J_W > e^{−2γ_MM}}.
 
-Let 𝒜_W contain a segment of length ℓ > 0. It can be written {θ+te : 0 ≤ t ≤ t₀} with max|e_i| = 1, ℓ/√2 ≤ t₀ ≤ 1. By (7.1)_M (for a site n with pattern W and the phase θ−nω) t₀ ≤ e^{−M^σ}. So ℓ ≤ √2e^{−M^σ} < c(2L)^{−1.01} ≤ min_{1≤|k|≤2L}‖kω‖_𝕋, as L ≤ exp(M^σ/4).
+Let 𝒜_W contain a segment of length ℓ > 0. It can be written {θ+te : 0 ≤ t ≤ t₀} with max|e_i| = 1, ℓ/√2 ≤ t₀ ≤ 1. By (7.1)\_M (for a site n with pattern W and the phase θ−nω) t₀ ≤ e^{−M^σ}. So ℓ ≤ √2e^{−M^σ} < c(2L)^{−1.01} ≤ min_{1≤|k|≤2L}‖kω‖_𝕋, as L ≤ exp(M^σ/4).
 
 For n = x+k, |k| ≤ L, we have {θ_i+n_iω} = {k_iω}+{θ_i+x_iω}−j_i with j_i ∈ {0,1}. Apply (Q5) with δ₀ = 0.01 to the four sets (𝒜_W−({θ₁+x₁ω},{θ₂+x₂ω})+j)∩[0,1]², j ∈ {0,1}². The number of n ∈ Q_L(x) with pattern W and θ+nω ∈ 𝒜_W+Z² is ≤ CM^{C}L^{0.78}, where the exponent C is absolute. Summing over W we get ≤ C(2M+1)^{C_int}M^{C}L^{0.78} ≤ L^{4/5} if L ≥ M^{1/ε_a} with ε_a small enough (depending only on C_int) and M ≥ C. ∎
 
@@ -374,7 +374,7 @@ they depend only on C_int.
 
 By the choice of ε₁, for N large: M₀^{1/ε_a} ≤ l₀, M₀ ≤ M̃ ≤ N^{c₃/25}, N ≤ exp(M₀^σ/4).  (7.3)
 
-Fix E, θ, e and a site x₀ (the n of (7.1)_N). Let H(s) = H_{ω,θ+se,U}, 𝖤(s) = E, s ∈ I = [0,1]. Let S = Q_L(y) ⊂ Q_N(x₀), l₀ ≤ L ≤ N. We check the assumptions of Lemma 6.2. The potential is holomorphic in s and bounded by C on D(s₀,1). (W1) holds with 𝔪 = L^{4/5} by (7.2)_{M₀}. (W2): by (7.1)_{M̃} the set of s ∈ I for which some site n ∈ Q_N(x₀) is not M̃-good for (H(s),E) has measure ≤ (2N+1)²e^{−M̃^σ} ≤ (2N+1)²e^{−M₀²} < e^{−4γ₃M₀}. So Lemma 6.2 with K = L^{1/25} gives: outside a set of measure ≤ 40e^{−L^{1/25}}
+Fix E, θ, e and a site x₀ (the n of (7.1)\_N). Let H(s) = H_{ω,θ+se,U}, 𝖤(s) = E, s ∈ I = [0,1]. Let S = Q_L(y) ⊂ Q_N(x₀), l₀ ≤ L ≤ N. We check the assumptions of Lemma 6.2. The potential is holomorphic in s and bounded by C on D(s₀,1). (W1) holds with 𝔪 = L^{4/5} by (7.2)\_{M₀}. (W2): by (7.1)_{M̃} the set of s ∈ I for which some site n ∈ Q_N(x₀) is not M̃-good for (H(s),E) has measure ≤ (2N+1)²e^{−M̃^σ} ≤ (2N+1)²e^{−M₀²} < e^{−4γ₃M₀}. So Lemma 6.2 with K = L^{1/25} gives: outside a set of measure ≤ 40e^{−L^{1/25}}
 
   ‖(H(s)−E)u‖ ≥ exp(−C₇L^{1/25}L^{4/5}M̃)‖u‖ ≥ e^{−L^{0.9}}‖u‖ for all u supported in S,
 
@@ -392,9 +392,9 @@ By the choice of ε₁, σC₄ ≥ 3, so M^σ ≥ (log 𝖶)³. Further M̃ ≤ 
 
   𝖶^{−1/2} ≤ ¼exp(−γ_{M′}M′−M′^b) for M′ ∈ {M₀,M̃}.  (8.1)
 
-Let H^{(N′)}_ω be the restriction (Dirichlet) of H_{ω,θ,U} to ℓ²(Q_{N′}(0)), and
+Let H^{(N′)}\_ω be the restriction (Dirichlet) of H_{ω,θ,U} to ℓ²(Q_{N′}(0)), and
 
-  𝐁_N = {ω ∈ [0,1] : there are an integer N′ ∈ [N/2,N], an eigenvalue E ∈ 𝓔_{3δ/4} of H^{(N′)}_ω, and x ∈ Z² with 𝖶/4 ≤ |x| ≤ 4𝖶, such that x is not M-good for (H_{ω,θ,U},E)}.
+  𝐁_N = {ω ∈ [0,1] : there are an integer N′ ∈ [N/2,N], an eigenvalue E ∈ 𝓔_{3δ/4} of H^{(N′)}\_ω, and x ∈ Z² with 𝖶/4 ≤ |x| ≤ 4𝖶, such that x is not M-good for (H_{ω,θ,U},E)}.
 
 **Proposition 8.1.** |𝐁_N∩Ω_𝗊| ≤ N^{−2} for N large (outer measure).
 
@@ -412,7 +412,7 @@ Put H(s) = H_{ω₀+s/𝖶,θ,U}, 𝖤(s) = E(ω₀+s/𝖶), and e = x/𝖶, so 
 
 So on Q_{2M}(x) the potential of H(s) differs from that of the frozen operator H^{fr}(s) = H_{ω₀,θ+se,U} by at most CM/𝖶, and |𝖤(s)−E(ω₀)| ≤ CN/𝖶. The sum is ≤ 𝖶^{−1/2}. By (5.1) and (8.1): *if n ∈ Q_M(x) is fairly M′-good for (H^{fr}(s),E(ω₀)), M′ ∈ {M₀,M̃}, then n is weakly M′-good for (H(s),𝖤(s)).*
 
-Since ω₀ ∈ Ω_𝗊 and E(ω₀) ∈ 𝓔_{δ/2}, the statements (7.1)_{M₀}, (7.2)_{M₀}, (7.1)_{M̃} hold for ω₀ if N is large. They concern exactly the operators H^{fr}(s), at every phase and on lines with direction e. We repeat the induction step of Proposition 7.2 with M in place of N, x in place of x₀, I = [−1,1], and with (H(s),𝖤(s)); let l₀ = ⌈M^{c₃}⌉, S = Q_L(y) ⊂ Q_M(x), l₀ ≤ L ≤ M.
+Since ω₀ ∈ Ω_𝗊 and E(ω₀) ∈ 𝓔_{δ/2}, the statements (7.1)\_{M₀}, (7.2)\_{M₀}, (7.1)_{M̃} hold for ω₀ if N is large. They concern exactly the operators H^{fr}(s), at every phase and on lines with direction e. We repeat the induction step of Proposition 7.2 with M in place of N, x in place of x₀, I = [−1,1], and with (H(s),𝖤(s)); let l₀ = ⌈M^{c₃}⌉, S = Q_L(y) ⊂ Q_M(x), l₀ ≤ L ≤ M.
 - Holomorphy: for s ∈ D(s₀,1), s₀ ∈ I, n ∈ Q_{2M}(x) we have |Im(n_is/𝖶)| ≤ 5 and |s| ≤ 2 < 8, so V(n,·) and 𝖤(·) are holomorphic and bounded by C.
 - (W1) with 𝔪 = L^{4/5}, and (D1): by (7.2)_{M₀} for H^{fr}(s) and the statement in italics.
 - (W2): by (7.1)_{M̃} on the lines θ+te and θ−e+te, 0 ≤ t ≤ 1, the set of s ∈ I for which some n ∈ Q_M(x) is not M̃-good for (H^{fr}(s),E(ω₀)) has measure ≤ 2(2M+1)²e^{−M̃^σ} < e^{−4γ₃M₀}.
@@ -435,7 +435,7 @@ Proof. Let N be large (depending also on ψ and ω), M₄ = ⌈N^{ε₁}⌉. By 
 
   |ψ(n)| ≤ (2(2M₄+3)e^{−γ_{M₄}M₄})⁴C_ψ(2+2N)² ≤ e^{−1.5γ₃M₄}.
 
-Let u = ψ·1_{Q_{N′}(0)}. Then ‖(H^{(N′)}_ω−E)u‖ ≤ CN^{1/2}e^{−1.5γ₃M₄} and ‖u‖ ≥ c_ψ > 0. So H^{(N′)}_ω has an eigenvalue E′ with |E′−E| ≤ e^{−γ₃M₄}, and E′ ∈ 𝓔_{3δ/4}. As ω ∉ 𝐁_N for N large, all x with 𝖶/4 ≤ |x| ≤ 4𝖶 are M-good for (H,E′). Since M ≤ C(log N)^{C₄}, we have e^{−γ₃M₄} ≤ ¼e^{−γ_MM−M^b}, and by (5.1) these x are weakly M-good for (H,E). For 𝖶/2 ≤ |x| ≤ 2𝖶 apply (5.2) k = ⌊𝖶/(4(M+1))⌋ times:
+Let u = ψ·1_{Q_{N′}(0)}. Then ‖(H^{(N′)}\_ω−E)u‖ ≤ CN^{1/2}e^{−1.5γ₃M₄} and ‖u‖ ≥ c_ψ > 0. So H^{(N′)}\_ω has an eigenvalue E′ with |E′−E| ≤ e^{−γ₃M₄}, and E′ ∈ 𝓔_{3δ/4}. As ω ∉ 𝐁_N for N large, all x with 𝖶/4 ≤ |x| ≤ 4𝖶 are M-good for (H,E′). Since M ≤ C(log N)^{C₄}, we have e^{−γ₃M₄} ≤ ¼e^{−γ_MM−M^b}, and by (5.1) these x are weakly M-good for (H,E). For 𝖶/2 ≤ |x| ≤ 2𝖶 apply (5.2) k = ⌊𝖶/(4(M+1))⌋ times:
 
   |ψ(x)| ≤ (2(2M+3)e^{−γ_MM})^kC_ψ(1+4𝖶)² ≤ e^{−γ₃𝖶/10} ≤ e^{−γ₃|x|/20}.
 
@@ -445,7 +445,7 @@ As 𝖶 = N^{100} and N runs through all large integers, the annuli 𝖶/2 ≤ |
 
 **9.3 Proof of Theorem 1.** Let θ, U, δ be given. Let 𝖭 be the union of the null sets 𝖭_𝗊(θ,U,δ) over all 𝗊 with sup|U| ≤ exp(−𝗊𝔡(δ)^{C₆}), and let ω ∈ DC_*∩[0,1] satisfy (1.1), ω ∉ 𝖭. Then ω ∈ Ω_𝗊∖𝖭_𝗊 for 𝗊 = 𝗆(ω), and 9.1 gives (b). By 9.2 for ν-a.e. E ∈ 𝓔_δ there is a ψ as in 9.1; it is in ℓ², so E is an eigenvalue. As H has at most countably many eigenvalues, ν restricted to 𝓔_δ is carried by a countable set of eigenvalues, i.e. χ_{𝓔_δ}(H) is the sum of the corresponding eigenprojections. This is (a). ∎
 
-**9.4 Proof of Corollary 2.** Fix 𝗊, U, δ as in Section 8 and let θ vary in [0,1]². We regard 𝐁_N and 𝒵_N as subsets of [0,1]×[0,1]² ∋ (ω,θ), with sections 𝐁_N(θ), 𝒵_N(θ). They are Borel sets: 𝐁_N is a finite union of projections along the compact E-range of sets {det(E−H^{(N′)}_{ω,θ}) = 0, E ∈ 𝓔_{3δ/4}, 𝒥_{M,γ_M}(x;H_{ω,θ,U},E) > e^{−2γ_MM}}, which are σ-compact as 𝒥 is continuous; for 𝒵_N use that the number of different eigenvalues is a lower semicontinuous function of (ω,θ), ω ∈ C, so that the projections of its sub- and superlevel sets are again σ-compact. Let
+**9.4 Proof of Corollary 2.** Fix 𝗊, U, δ as in Section 8 and let θ vary in [0,1]². We regard 𝐁_N and 𝒵_N as subsets of [0,1]×[0,1]² ∋ (ω,θ), with sections 𝐁_N(θ), 𝒵_N(θ). They are Borel sets: 𝐁_N is a finite union of projections along the compact E-range of sets {det(E−H^{(N′)}\_{ω,θ}) = 0, E ∈ 𝓔_{3δ/4}, 𝒥_{M,γ_M}(x;H_{ω,θ,U},E) > e^{−2γ_MM}}, which are σ-compact as 𝒥 is continuous; for 𝒵_N use that the number of different eigenvalues is a lower semicontinuous function of (ω,θ), ω ∈ C, so that the projections of its sub- and superlevel sets are again σ-compact. Let
 
   𝐁_N^♭ = {(ω,θ) ∈ 𝐁_N : |𝐁_N(θ)∩I_l| ≤ 𝖶^{−1}e^{−(log 𝖶)²} for the interval I_l ∋ ω}.
 

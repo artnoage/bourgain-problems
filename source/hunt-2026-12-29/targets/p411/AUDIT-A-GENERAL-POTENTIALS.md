@@ -107,7 +107,7 @@ Exceptional sets that are used later: the phases Exc with two far bad windows (|
 
 ## 6. Interface and order of choices
 
-Part II delivers (LD) in Prop. 17.1, for ω ∈ 𝔄(v₁)∩𝔄(v₂)∩DC_♯ ⊂ DC_*, with γ_LD = c₆/2, σ₀ = c_A/(8B₀), M_* = M_*(ω,δ), for the compact set 𝓔(ω) = {|E| ≤ E_max, dist(E,𝔼(ω)) ≥ δ/2}, uniformly in E, θ and e. This is what Theorem R needs. Energies |E| ≥ E_max are treated at the end of Section 10.
+Part II delivers (LD) in Prop. 17.1, for ω ∈ 𝔄(v₁)∩𝔄(v₂)∩DC_♯ ⊂ DC_\*, with γ_LD = c₆/2, σ₀ = c_A/(8B₀), M_\* = M_\*(ω,δ), for the compact set 𝓔(ω) = {|E| ≤ E_max, dist(E,𝔼(ω)) ≥ δ/2}, uniformly in E, θ and e. This is what Theorem R needs. Energies |E| ≥ E_max are treated at the end of Section 10.
 
 Order of choices: (1) v_i, ω; radii, y_a, y_b; (2) γ, C₀, A₀, c_A, α, c₂, C₉, C₁₀; (3) δ, then C_F, B₀; (4) κ = c_A/(4B₀) ≤ c_A/4, then C₁₃, C₁₆, "m large"; (5) M_*(ω,δ); (6) the class i of Section 4, then σ, ε_a, ε₁, M₂(ω), 𝗆(ω), ε₀(ω,δ); (7) U, W, θ; (8) N large and the null set of ω. No later choice influences an earlier one.
 

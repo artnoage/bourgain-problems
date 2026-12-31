@@ -20,7 +20,7 @@ For interactions that decay away from the diagonal, and for nonresonant phase di
 
   H_{ω,θ,U} = h(θ₁)⊗1+1⊗h(θ₂)+U on ℓ²(Z²),
 
-i.e. (Hψ)(n) = Σ_{|m₁−n₁|+|m₂−n₂|=1}ψ(m)+[2λcos2π(θ₁+n₁ω)+2λcos2π(θ₂+n₂ω)+U(n)]ψ(n). Let τ = 1.01, DC(c) = {ω : ‖kω‖_𝕋 ≥ c|k|^{−τ} for all k ≠ 0}, DC_* = ∪_{c>0}DC(c), E_max = 4λ+5.
+i.e. (Hψ)(n) = Σ_{|m₁−n₁|+|m₂−n₂|=1}ψ(m)+[2λcos2π(θ₁+n₁ω)+2λcos2π(θ₂+n₂ω)+U(n)]ψ(n). Let τ = 1.01, DC(c) = {ω : ‖kω‖\_𝕋 ≥ c|k|^{−τ} for all k ≠ 0}, DC_\* = ∪_{c>0}DC(c), E_max = 4λ+5.
 
 **Interactions.** For U: Z² → R and R ∈ {0,1,2,…}∪{∞} let U_R(n) = U(n) if |n₁−n₂| ≤ R and U_R(n) = 0 if |n₁−n₂| > R. Let C_int ≥ 3 be an integer. We write U ∈ 𝒱(C_int) if
 
@@ -60,8 +60,8 @@ where the supremum is over all Borel functions f: R → C with |f| ≤ 1. In par
 
 where c₁₈ > 0 depends only on C_int.
 
-**Corollary 2.** Let λ > 1, C_int ≥ 3. For every η ∈ (0,½] there is ε_η = ε_η(λ,C_int) > 0 with the following property. Let U ∈ 𝒱(C_int), sup|U| ≤ ε_η, and let φ ∈ R with ‖φ−½‖_𝕋 ≥ η. Then for all (ω,t) ∈ [0,1]² outside a set of measure ≤ η the operator H_{ω,θ,U}, θ = (t,φ+t), has pure point spectrum, all its polynomially bounded generalized eigenfunctions, at all energies, decay exponentially, and (1.4) holds for all n and q. In particular:
-(i) for φ = 0 this is a statement about two particles in the same potential 2λcos2π(t+nω). Here the condition on φ is automatic: 𝗆(ω,0) < ∞ for every ω ∈ DC_*∩[0,1], since ‖½+jω‖_𝕋 ≥ ½‖2jω‖_𝕋. So by Theorem 1 the conclusion holds for a.e. (ω,t) with sup|U| ≤ exp(−𝗆(ω,0));
+**Corollary 2.** Let λ > 1, C_int ≥ 3. For every η ∈ (0,½] there is ε_η = ε_η(λ,C_int) > 0 with the following property. Let U ∈ 𝒱(C_int), sup|U| ≤ ε_η, and let φ ∈ R with ‖φ−½‖\_𝕋 ≥ η. Then for all (ω,t) ∈ [0,1]² outside a set of measure ≤ η the operator H_{ω,θ,U}, θ = (t,φ+t), has pure point spectrum, all its polynomially bounded generalized eigenfunctions, at all energies, decay exponentially, and (1.4) holds for all n and q. In particular:
+(i) for φ = 0 this is a statement about two particles in the same potential 2λcos2π(t+nω). Here the condition on φ is automatic: 𝗆(ω,0) < ∞ for every ω ∈ DC_\*∩[0,1], since ‖½+jω‖_𝕋 ≥ ½‖2jω‖_𝕋. So by Theorem 1 the conclusion holds for a.e. (ω,t) with sup|U| ≤ exp(−𝗆(ω,0));
 (ii) the same conclusion holds for all (ω,θ) ∈ [0,1]³ outside a set of measure ≤ 3η.
 
 **Remarks.** (0) In BK, Section 1, it is recalled that in the random case localization of one particle implies localization of the many-particle system for sufficiently small interactions of finite range, where the smallness depends on λ, and it is said that "a similar question in the quasiperiodic case remains largely open". For two particles in almost Mathieu potentials with equal couplings and for interactions U ∈ 𝒱(C_int), Corollary 2 gives a positive answer for most phases and frequencies, in the whole region λ > 1 of one-particle localization and at all energies. It is weaker than the almost sure statement for random potentials: for a fixed bound of sup|U| a set of phases and frequencies of small measure is left out. A statement for a.e. (ω,θ) is Theorem 1 (c), (d), but there the bound for sup|U| depends on (ω,θ₂−θ₁). (For unequal couplings and for other potentials see V1 and `NOTE-GENERAL-POTENTIALS-2.md` in the same folder.)
@@ -193,7 +193,7 @@ From Wh(x)W = −h(x+½), (Wφ)(n) = (−1)^nφ(n), the number −ℰ(x) is an e
 
 **Lemma 3.1.** There is c₅ ∈ (0,1/2], depending only on ω, such that |[x−r,x+r]∖DC_ω(c₅κ)| ≤ r/10 for all 0 < κ ≤ 1/2, x ∈ DC_ω(κ), 0 < r ≤ 1.
 
-Proof. Let 𝓜 be the set of all m for which A_m = {x′ : |x′−x| ≤ r, ‖2x′−mω‖_𝕋 < c₅κ(1+|m|)^{−τ}} is not empty. If m ∈ 𝓜, then κ(1+|m|)^{−τ} ≤ ‖2x−mω‖_𝕋 ≤ 2r+c₅κ(1+|m|)^{−τ}, so (1+|m|)^{−τ} ≤ 4r/κ and ‖2x−mω‖_𝕋 ≤ 4r. For m ≠ m′ in 𝓜 we get ‖(m−m′)ω‖_𝕋 ≤ 8r, hence |m−m′| ≥ D := cr^{−1/τ}. With m₀ = min_{𝓜}|m| therefore
+Proof. Let 𝓜 be the set of all m for which A_m = {x′ : |x′−x| ≤ r, ‖2x′−mω‖\_𝕋 < c₅κ(1+|m|)^{−τ}} is not empty. If m ∈ 𝓜, then κ(1+|m|)^{−τ} ≤ ‖2x−mω‖\_𝕋 ≤ 2r+c₅κ(1+|m|)^{−τ}, so (1+|m|)^{−τ} ≤ 4r/κ and ‖2x−mω‖\_𝕋 ≤ 4r. For m ≠ m′ in 𝓜 we get ‖(m−m′)ω‖\_𝕋 ≤ 8r, hence |m−m′| ≥ D := cr^{−1/τ}. With m₀ = min_{𝓜}|m| therefore
 
   Σ_{m∈𝓜}(1+|m|)^{−τ} ≤ 2Σ_{j≥0}(1+m₀+jD)^{−τ} ≤ 2(1+m₀)^{−τ}+CD^{−1}(1+m₀)^{1−τ} ≤ 8r/κ+Cr^{1/τ}(4r/κ)^{(τ−1)/τ} ≤ C′r/κ.
 
@@ -205,7 +205,7 @@ Proof. By [V1, 3.3] they are orthonormal, and they form a basis for x ∈ 𝒟�
 
   |Ψ_{x_j+aω}(n)| ≤ C(c₅κ)^{−2}(1+2|a|)^{2τ}e^{−γ₂|n|},  (3.4)
 
-so every subsequence of (Ψ_{x_j+aω})_j has a subsequence that converges in ℓ²(Z) to a normalized Ψ_*, while the eigenvalues ℰ(x_j+aω) converge to some E_* ∈ Σ; then h(x+aω)Ψ_* = E_*Ψ_*. As 𝒩 is continuous, 𝒩(E_*) = lim(1−2‖x_j+aω‖_𝕋) = 𝒩(ℰ(x+aω)), so E_* = ℰ(x+aω) by (3.2), and Ψ_* = ±Ψ_{x+aω} because eigenvalues of h are simple. Hence |ψ_a^{x_j}(p)|² → |ψ_a^x(p)|² for all a, p. By (3.4) and dominated convergence Σ_a|ψ_a^x(p)|² = lim_jΣ_a|ψ_a^{x_j}(p)|² = 1 for every p. For an orthonormal system this is completeness. ∎
+so every subsequence of (Ψ_{x_j+aω})\_j has a subsequence that converges in ℓ²(Z) to a normalized Ψ_\*, while the eigenvalues ℰ(x_j+aω) converge to some E_\* ∈ Σ; then h(x+aω)Ψ_\* = E_\*Ψ_\*. As 𝒩 is continuous, 𝒩(E_\*) = lim(1−2‖x_j+aω‖\_𝕋) = 𝒩(ℰ(x+aω)), so E_\* = ℰ(x+aω) by (3.2), and Ψ_\* = ±Ψ_{x+aω} because eigenvalues of h are simple. Hence |ψ_a^{x_j}(p)|² → |ψ_a^x(p)|² for all a, p. By (3.4) and dominated convergence Σ_a|ψ_a^x(p)|² = lim_jΣ_a|ψ_a^{x_j}(p)|² = 1 for every p. For an orthonormal system this is completeness. ∎
 
 **The derivative of ℰ.** For x ∈ 𝒟 let ℎ′(x) be the multiplication by −4πλsin2π(x+nω) and
 
@@ -287,7 +287,7 @@ Proof. Write n = (n₁,n₁+d), |d| ≤ ΥM. By [V1, (5.3)] 𝒥_{M,γ_M}(n;H_t^
 
   J_{d,w}(t) = 𝒥_{M,γ_M}(0;h(t)⊗1+1⊗h(φ+dω+t)+w,E), w = W(n+·)|_{Q_M(0)}.
 
-We have W = U^{[α,β]}_{R″} with some α, β, R″. On Q_M(n) we have |m₁−m₂| ≤ R := (Υ+2)M. So with R′ = min(R″,R) the function w is determined by the restriction of U_{R′}(n+·) to Q_M(0) and by the position of the two levels α, β relative to n₁+n₂+[−2M,2M]; by (1.2) at most (2M+2R+1)^{C_int}(4M+3)² functions w occur. Fix d and w. By [V1, (5.4)] J_{d,w} is a quotient of two real trigonometric polynomials in t of degree ≤ 2(2M+1)², and the denominator is positive. So the set 𝒪 = {t ∈ R/Z : J_{d,w}(t) > 2e^{−2γ_MM}} is a union of at most 4(2M+1)² open arcs. By (L)_M, applied to a site with these d and w, |𝒪| ≤ e^{−M^σ}. Let two different sites n, n′ of the lemma with the same d and w be not fairly M-good for (H_t^W,E). Then t+n₁ω and t+n₁′ω are in 𝒪 (mod 1). If they lie in the same arc, then ‖(n₁−n₁′)ω‖_𝕋 ≤ e^{−M^σ}; but 0 < |n₁−n₁′| ≤ exp(M^σ/4), so ‖(n₁−n₁′)ω‖_𝕋 ≥ c·exp(−1.01M^σ/4), a contradiction. So each arc is visited at most once, and the number of the sites in question is ≤ (2ΥM+1)(2M+2R+1)^{C_int}(4M+3)²·4(2M+1)² ≤ M^{C₉} for M ≥ C. ∎
+We have W = U^{[α,β]}\_{R″} with some α, β, R″. On Q_M(n) we have |m₁−m₂| ≤ R := (Υ+2)M. So with R′ = min(R″,R) the function w is determined by the restriction of U_{R′}(n+·) to Q_M(0) and by the position of the two levels α, β relative to n₁+n₂+[−2M,2M]; by (1.2) at most (2M+2R+1)^{C_int}(4M+3)² functions w occur. Fix d and w. By [V1, (5.4)] J_{d,w} is a quotient of two real trigonometric polynomials in t of degree ≤ 2(2M+1)², and the denominator is positive. So the set 𝒪 = {t ∈ R/Z : J_{d,w}(t) > 2e^{−2γ_MM}} is a union of at most 4(2M+1)² open arcs. By (L)_M, applied to a site with these d and w, |𝒪| ≤ e^{−M^σ}. Let two different sites n, n′ of the lemma with the same d and w be not fairly M-good for (H_t^W,E). Then t+n₁ω and t+n₁′ω are in 𝒪 (mod 1). If they lie in the same arc, then ‖(n₁−n₁′)ω‖_𝕋 ≤ e^{−M^σ}; but 0 < |n₁−n₁′| ≤ exp(M^σ/4), so ‖(n₁−n₁′)ω‖_𝕋 ≥ c·exp(−1.01M^σ/4), a contradiction. So each arc is visited at most once, and the number of the sites in question is ≤ (2ΥM+1)(2M+2R+1)^{C_int}(4M+3)²·4(2M+1)² ≤ M^{C₉} for M ≥ C. ∎
 
 **Lemma 4.4 (free sites at given phase).** There is an absolute constant ε_a ∈ (0,1/4] with the following property. Let |E| ≤ E_max, 2e^{−M^{1/5}} ≤ 𝔬 ≤ 1, x ∈ Z², M^{1/ε_a} ≤ L ≤ exp(M^{σ₀}/4).
 (i) Let M ≥ C. If |E| ≥ 𝔬, then for every θ ∈ R² at most ½L^{4/5} sites n ∈ Q_L(x) satisfy 𝒥_{M,γ_M}(n;H_{ω,θ,0},E) > (7/4)e^{−2γ_MM}. By (4.1) with W′ = 0 these include all sites n ∈ Q_L(x) that are not fairly M-good for (H_{ω,θ,W},E), if W is a function with |W| ≤ e^{−20(1+γ₃)M} on Q_M(n).
@@ -297,7 +297,7 @@ We have W = U^{[α,β]}_{R″} with some α, β, R″. On Q_M(n) we have |m₁�
 
 Then for every W ∈ 𝒲 at most ½L^{4/5} free sites n ∈ Q_L(x) (free at scale M) are not fairly M-good for (H_t^W,E).
 
-Proof. (ii) If (4.2) holds for some 𝔬, then it holds for every smaller number in place of 𝔬 (both alternatives become weaker), and the conclusion does not contain 𝔬. So we may assume 𝔬 = 2e^{−M^{1/5}}. (This is why no upper bound for 𝔬 is needed in (ii). The number 𝔬 has to be small only because ‖θ₁(n)−θ₂(n)+jω−½‖_𝕋 ≥ 𝔬 is used below.) We modify the proof of [V1, Lemma 7.1]. Let J(θ) = 𝒥_{M,γ_M}(0;H_{ω,θ,0},E), θ ∈ R², and let J^{pol} be the function that is obtained from J if cos2πθ_i, sin2πθ_i are replaced by their Taylor polynomials of degree M²; as in V1, |J^{pol}−J| ≤ e^{−M²/2} on [0,1]², and an inequality J^{pol} ≥ a is a polynomial inequality of degree ≤ CM⁴. Let 𝒜 be the closed set of all θ ∈ [0,1]² with
+Proof. (ii) If (4.2) holds for some 𝔬, then it holds for every smaller number in place of 𝔬 (both alternatives become weaker), and the conclusion does not contain 𝔬. So we may assume 𝔬 = 2e^{−M^{1/5}}. (This is why no upper bound for 𝔬 is needed in (ii). The number 𝔬 has to be small only because ‖θ₁(n)−θ₂(n)+jω−½‖\_𝕋 ≥ 𝔬 is used below.) We modify the proof of [V1, Lemma 7.1]. Let J(θ) = 𝒥_{M,γ_M}(0;H_{ω,θ,0},E), θ ∈ R², and let J^{pol} be the function that is obtained from J if cos2πθ_i, sin2πθ_i are replaced by their Taylor polynomials of degree M²; as in V1, |J^{pol}−J| ≤ e^{−M²/2} on [0,1]², and an inequality J^{pol} ≥ a is a polynomial inequality of degree ≤ CM⁴. Let 𝒜 be the closed set of all θ ∈ [0,1]² with
 
   J^{pol}(θ) ≥ (3/2)e^{−2γ_MM}, and, in case |E| < 𝔬: ‖θ₁±θ₂+jω−½‖_𝕋 ≥ 𝔬 for both signs and all |j| ≤ M.
 
@@ -317,9 +317,9 @@ The number of zeros in a set is always counted with multiplicity.
 
 Proof. This is [V1, Lemma 6.1], where z₁ is real. The proof there uses only D(z₁,7/8) ⊂ D(0,1) and |s−z₁| ≤ 1/4 for s ∈ [−1/8,1/8], which is true for complex z₁ too. ∎
 
-**Lemma 5.2.** Let ρ > 0, 0 < u_* ≤ ρ/64, and let f, g be holomorphic in D(0,ρ), f ≢ 0, g ≢ 0. Suppose that all zeros of g in D(0,ρ) lie in the real interval [−u_*,u_*], and that for some integer 𝗇 ≥ 1
+**Lemma 5.2.** Let ρ > 0, 0 < u_\* ≤ ρ/64, and let f, g be holomorphic in D(0,ρ), f ≢ 0, g ≢ 0. Suppose that all zeros of g in D(0,ρ) lie in the real interval [−u_\*,u_\*], and that for some integer 𝗇 ≥ 1
 
-  #{zeros of f in J} ≥ #{zeros of g in J}−𝗇 for every compact interval J ⊂ [−u_*,u_*] (one point is allowed).  (5.1)
+  #{zeros of f in J} ≥ #{zeros of g in J}−𝗇 for every compact interval J ⊂ [−u_\*,u_\*] (one point is allowed).  (5.1)
 
 Let F = f/g, Ξ ≥ 1, |F| ≤ e^Ξ on the circle |u| = ρ/2, and |F(u₁)| ≥ e^{−Ξ} for some u₁ ∈ C with ρ/32 ≤ |u₁| ≤ ρ/16. Then for every K ≥ 1 there is a set of u ∈ [−ρ/16,ρ/16] of measure ≤ (𝗇+2)ρe^{−K} outside which |F(u)| ≥ exp(−200K(Ξ+𝗇+1)).
 
@@ -331,13 +331,13 @@ Proof. Let π₁ ≤ … ≤ π_P be the zeros of g (the set is finite, being co
 
   1/Q_j(u) = 1+Σ_{i∈𝓘_j}c_i/(u−ζ_i), c_i = (ζ_i−π_i)∏_{i′≠i}(ζ_i−π_{i′})/(ζ_i−ζ_{i′}) > 0, Σc_i = Σ(ζ_i−π_i) ≤ 2u_*  (5.2)
 
-(for i′ < i both factors of the quotient are positive, for i′ > i both are negative; the sum of the c_i is the coefficient of 1/u at ∞, and the intervals [π_i,ζ_i], i ∈ 𝓘_j, have disjoint interiors). In the same way Q_j(u) = 1−Σc′_i/(u−π_i) with c′_i > 0, Σc′_i = Σ(ζ_i−π_i) ≤ 2u_*.
+(for i′ < i both factors of the quotient are positive, for i′ > i both are negative; the sum of the c_i is the coefficient of 1/u at ∞, and the intervals [π_i,ζ_i], i ∈ 𝓘_j, have disjoint interiors). In the same way Q_j(u) = 1−Σc′\_i/(u−π_i) with c′\_i > 0, Σc′\_i = Σ(ζ_i−π_i) ≤ 2u_\*.
 
 *Boole's identity:* |{u ∈ R : |Σc_i/(u−ζ_i)| > Λ}| = 2Σc_i/Λ for Λ > 0. Indeed Σc_i/(u−ζ_i) decreases from +∞ to −∞ between two consecutive ζ_i and from +∞ to 0 to the right of the last one. So {Σc_i/(u−ζ_i) > Λ} is the union of intervals (ζ_i,r_i), where the r_i are all the roots of Λ∏(u−ζ_i)−Σ_ic_i∏_{i′≠i}(u−ζ_{i′}) = 0. By Vieta Σr_i = Σζ_i+Σc_i/Λ, so the measure is Σc_i/Λ. The set {Σc_i/(u−ζ_i) < −Λ} is treated in the same way.
 
 Hence |{u : 1/|Q_j(u)| > 1+Λ}| ≤ 4u_*/Λ. If some of the inequalities π_i ≤ ζ_i ≤ π_{i+n′} are not strict, Q_j is, outside a finite set, the pointwise limit of quotients with strict inequalities and points in slightly larger intervals. By Fatou's lemma the last bound stays true, and so do the bounds
 
-  |1/Q_j(u)| ≤ 1+2u_*/(|u|−u_*), |Q_j(u)| ≤ 1+2u_*/(|u|−u_*) for |u| > u_*.  (5.3)
+  |1/Q_j(u)| ≤ 1+2u_\*/(|u|−u_\*), |Q_j(u)| ≤ 1+2u_\*/(|u|−u_\*) for |u| > u_\*.  (5.3)
 
 With Λ = e^K we get: outside a set of measure ≤ 4n′u_*e^{−K} we have |Q_j(u)| ≥ (1+e^K)^{−1} ≥ e^{−2K} for all j.
 
@@ -369,27 +369,27 @@ We use only the following consequences of (7.1), valid for N ≥ C𝔡^{2/ε}:
 
 So powers of k and of 1/c₀ are ≤ e^{Cm₀^{1/2}}; they are negligible against e^{±m₀^b}, η₀, ρ, e^{±K}. In this section k₊ := k/c₀.
 
-**Proposition 6.1.** Let N ≥ C𝔡^{2/ε}, and let (L)_{m₀} and (L)_{M̃} hold. Let W ∈ 𝒲, |E| ≤ ρ², p ∈ Z, and let t_* ∈ R satisfy 2t_*+φ+pω ≡ ½ mod 1. Then for all real s with |s| ≤ ρ/20 outside a set of measure ≤ e^{−N^{2σ}} we have
+**Proposition 6.1.** Let N ≥ C𝔡^{2/ε}, and let (L)\_{m₀} and (L)\_{M̃} hold. Let W ∈ 𝒲, |E| ≤ ρ², p ∈ Z, and let t_\* ∈ R satisfy 2t_\*+φ+pω ≡ ½ mod 1. Then for all real s with |s| ≤ ρ/20 outside a set of measure ≤ e^{−N^{2σ}} we have
 
   ‖(H^W_{t_*+s/2}−E)v‖ ≥ exp(−N^{0.03})‖v‖
 
 for all v ∈ ℓ²(Z²) that are supported in {n : |n₁−p/2| ≤ ΥN, |n₂−p/2| ≤ ΥN}.
 
-**6.1 Modes at the crossing.** Let x_a = t_*+aω, y_c = φ+t_*+cω. Then y_{p−a} ≡ ½−x_a mod 1. By (Φ)
+**6.1 Modes at the crossing.** Let x_a = t_\*+aω, y_c = φ+t_\*+cω. Then y_{p−a} ≡ ½−x_a mod 1. By (Φ)
 
   ‖2x_a−mω‖_𝕋 = ‖φ−½+(p−2a+m)ω‖_𝕋 ≥ c₀(1+|p−2a|)^{−τ}(1+|m|)^{−τ},
 
-so x_a ∈ DC_ω(κ_a) with κ_a = c₀(1+|p−2a|)^{−τ}, and y_c ≡ ½−x_{p−c} is in DC_ω(κ_{p−c}). Let ψ_a = ψ_a^{t_*}, φ_c = ψ_c^{φ+t_*} be the eigenfunctions of h(t_*), h(φ+t_*); by (3.3) their eigenvalues are ℰ(x_a) and ℰ(y_c) = ℰ(½−x_{p−c}) = −ℰ(x_{p−c}). By [V1, (3.7)]
+so x_a ∈ DC_ω(κ_a) with κ_a = c₀(1+|p−2a|)^{−τ}, and y_c ≡ ½−x_{p−c} is in DC_ω(κ_{p−c}). Let ψ_a = ψ_a^{t_\*}, φ_c = ψ_c^{φ+t_\*} be the eigenfunctions of h(t_\*), h(φ+t_\*); by (3.3) their eigenvalues are ℰ(x_a) and ℰ(y_c) = ℰ(½−x_{p−c}) = −ℰ(x_{p−c}). By [V1, (3.7)]
 
   |ψ_a(n)| ≤ Cc₀^{−2}(1+|a−p/2|)^{2.1}e^{−γ₂|n−a|}, |φ_c(n)| ≤ Cc₀^{−2}(1+|c−p/2|)^{2.1}e^{−γ₂|n−c|}.  (6.2)
 
-*Reflection.* Let (𝖱ψ)(n) = (−1)^nψ(p−n). As cos2π(φ+t_*+s/2+nω) = cos2π(½−t_*+s/2−(p−n)ω) = −cos2π(t_*−s/2+(p−n)ω),
+*Reflection.* Let (𝖱ψ)(n) = (−1)^nψ(p−n). As cos2π(φ+t_\*+s/2+nω) = cos2π(½−t_\*+s/2−(p−n)ω) = −cos2π(t_\*−s/2+(p−n)ω),
 
   h(φ+t_*+s/2)𝖱 = −𝖱h(t_*−s/2) for all s ∈ C.  (6.3)
 
 For s = 0 this gives φ_{p−a} = ±𝖱ψ_a, since the eigenvalues are simple.
 
-*Two particles.* The functions Ψ_{ac} = ψ_a⊗φ_c, a, c ∈ Z, form an orthonormal basis of ℓ²(Z²) (Lemma 3.2). They are eigenfunctions of H₀ := H_{t_*}^0 with the eigenvalues e_{ac} = ℰ(x_a)−ℰ(x_{p−c}). So e_{a,p−a} = 0 for all a; we call Φ_a := Ψ_{a,p−a} the *flat modes*. For a+c ≠ p we have |‖x_a‖_𝕋−‖x_{p−c}‖_𝕋| ≥ min(‖(a+c−p)ω‖_𝕋,‖2t_*+(a+p−c)ω‖_𝕋), and 2t_*+(a+p−c)ω ≡ ½−φ+(a−c)ω; so by (3.1), (Φ)
+*Two particles.* The functions Ψ_{ac} = ψ_a⊗φ_c, a, c ∈ Z, form an orthonormal basis of ℓ²(Z²) (Lemma 3.2). They are eigenfunctions of H₀ := H_{t_\*}^0 with the eigenvalues e_{ac} = ℰ(x_a)−ℰ(x_{p−c}). So e_{a,p−a} = 0 for all a; we call Φ_a := Ψ_{a,p−a} the *flat modes*. For a+c ≠ p we have |‖x_a‖\_𝕋−‖x_{p−c}‖\_𝕋| ≥ min(‖(a+c−p)ω‖\_𝕋,‖2t_\*+(a+p−c)ω‖\_𝕋), and 2t_\*+(a+p−c)ω ≡ ½−φ+(a−c)ω; so by (3.1), (Φ)
 
   |e_{ac}| ≥ cc₀²(1+|a−p/2|+|c−p/2|)^{−2.02} for a+c ≠ p.  (6.4)
 
@@ -403,9 +403,9 @@ For s = 0 this gives φ_{p−a} = ±𝖱ψ_a, since the eigenvalues are simple.
 
 *The interaction.* Let W_k(n) = W(n) if |n₁+n₂−p| ≤ k/4 and |n₁−n₂| ≤ k/4, and W_k(n) = 0 otherwise; so W_k ∈ 𝒲. For n ∈ supp W_k we have |n_i−p/2| ≤ k/4. If |n_i−p/2| ≤ ΥN for i = 1, 2, then |n₁+n₂−p| ≤ 2ΥN ≤ k/4, |n₁−n₂| ≤ 2ΥN ≤ k/4 and W_k(n) = W(n). By (4.0) we have |W_k(n)| ≤ e^{−20(1+γ₃)M} at all free sites n at scale M, for M ∈ {m₀,M̃}; and supp W_k contains at most Ck² sites.
 
-For s ∈ C let H(s) = H_{t_*+s/2}^{W_k} = H₀+W_k+𝖵(s). Here 𝖵(s) = 𝖵¹(s)⊗1+1⊗𝖵²(s) with 𝖵¹(s) = h(t_*+s/2)−h(t_*), 𝖵²(s) = h(φ+t_*+s/2)−h(φ+t_*), and ‖𝖵(s)‖ ≤ C|s| for |s| ≤ 1. Let T(s) be the matrix of P(H(s)−E)P in the basis Ψ_{ac} of 𝖥. It is an entire function of s, complex symmetric, and real for real s.
+For s ∈ C let H(s) = H_{t_\*+s/2}^{W_k} = H₀+W_k+𝖵(s). Here 𝖵(s) = 𝖵¹(s)⊗1+1⊗𝖵²(s) with 𝖵¹(s) = h(t_\*+s/2)−h(t_\*), 𝖵²(s) = h(φ+t_\*+s/2)−h(φ+t_\*), and ‖𝖵(s)‖ ≤ C|s| for |s| ≤ 1. Let T(s) be the matrix of P(H(s)−E)P in the basis Ψ_{ac} of 𝖥. It is an entire function of s, complex symmetric, and real for real s.
 
-**6.2 Reduction.** *If s is real, ‖T(s)^{−1}‖ ≤ Λ ≤ e^{γ₂k/20}, then ‖(H^W_{t_*+s/2}−E)v‖ ≥ (2Λ)^{−1}‖v‖ for all v as in the proposition.* Indeed H^W_{t_*+s/2}v = H(s)v, and ‖(H(s)−E)v‖ ≥ ‖P(H(s)−E)v‖ ≥ ‖T(s)Pv‖−C‖(1−P)v‖ ≥ (Λ^{−1}(1−e^{−γ₂k/12})−Ce^{−γ₂k/12})‖v‖. So we have to bound T(s)^{−1}.
+**6.2 Reduction.** *If s is real, ‖T(s)^{−1}‖ ≤ Λ ≤ e^{γ₂k/20}, then ‖(H^W_{t_\*+s/2}−E)v‖ ≥ (2Λ)^{−1}‖v‖ for all v as in the proposition.* Indeed H^W_{t_\*+s/2}v = H(s)v, and ‖(H(s)−E)v‖ ≥ ‖P(H(s)−E)v‖ ≥ ‖T(s)Pv‖−C‖(1−P)v‖ ≥ (Λ^{−1}(1−e^{−γ₂k/12})−Ce^{−γ₂k/12})‖v‖. So we have to bound T(s)^{−1}.
 
 **6.3 The far flat modes and the core.** Let K₀ = ⌈C₁₁K⌉ with a large constant C₁₁, 𝖥_f = span{Φ_a : K₀ < |a−p/2| ≤ k}, 𝖥_c = 𝖥⊖𝖥_f, and P_f, P_c the projections. We have |n₁−a|+|n₂−(p−a)|+|n₁−n₂| ≥ |2a−p| = 2|a−p/2|; so (6.2) and (1.1) give ‖W_kΦ_a‖ ≤ Ck₊^{C}e^{−c₄|a−p/2|} for |a−p/2| ≤ k, with c₄ = min(γ₂,1/C_int), and
 
@@ -415,7 +415,7 @@ if C₁₁ is large. Let A_c = P_cH(0)P_c = P_c(H₀+W_k)P_c on 𝖥_c, let 𝖥
 
 *Claim:* 𝗋 ≤ m₀^{C₉}+2K₀+1.  (6.7)
 
-Proof. By Lemma 4.3 for (L)_{m₀}, with W_k, E = 0, t = t_*, j = p, at most m₀^{C₉} strip sites (at scale m₀) of supp W_k are not fairly m₀-good for (H(0),0). Let u ∈ 𝖥₁ vanish at these sites and be orthogonal to Φ_a for |a−p/2| ≤ K₀. These are at most m₀^{C₉}+2K₀+1 linear conditions, so it is enough to show u = 0. Since H₀u ∈ 𝖥_c,
+Proof. By Lemma 4.3 for (L)\_{m₀}, with W_k, E = 0, t = t_\*, j = p, at most m₀^{C₉} strip sites (at scale m₀) of supp W_k are not fairly m₀-good for (H(0),0). Let u ∈ 𝖥₁ vanish at these sites and be orthogonal to Φ_a for |a−p/2| ≤ K₀. These are at most m₀^{C₉}+2K₀+1 linear conditions, so it is enough to show u = 0. Since H₀u ∈ 𝖥_c,
 
   H(0)u = A_cu+P_fW_ku+(1−P)W_ku, ‖A_cu‖ ≤ η₀‖u‖, ‖P_fW_ku‖ ≤ q‖u‖,
 
@@ -435,7 +435,7 @@ because H₀ vanishes on 𝖥_f. We have ‖X(s)‖ ≤ q+C|s|, ‖B(s)−B(0)�
 
   D(s) = u(s)·diag(g_a), u(s) = sin(πs)/π.  (6.8)
 
-Indeed, for a ≠ a′ both factors of Φ_a = ψ_a⊗φ_{p−a} and Φ_{a′} are orthogonal to each other, so ⟨Φ_a,𝖵(s)Φ_{a′}⟩ = 0. By (6.3) ⟨φ_{p−a},𝖵²(s)φ_{p−a}⟩ = −⟨ψ_a,(h(t_*−s/2)−h(t_*))ψ_a⟩; hence ⟨Φ_a,𝖵(s)Φ_a⟩ = ⟨ψ_a,(h(t_*+s/2)−h(t_*−s/2))ψ_a⟩ = (sin(πs)/π)g_a by (3.5).
+Indeed, for a ≠ a′ both factors of Φ_a = ψ_a⊗φ_{p−a} and Φ_{a′} are orthogonal to each other, so ⟨Φ_a,𝖵(s)Φ_{a′}⟩ = 0. By (6.3) ⟨φ_{p−a},𝖵²(s)φ_{p−a}⟩ = −⟨ψ_a,(h(t_\*−s/2)−h(t_\*))ψ_a⟩; hence ⟨Φ_a,𝖵(s)Φ_a⟩ = ⟨ψ_a,(h(t_\*+s/2)−h(t_\*−s/2))ψ_a⟩ = (sin(πs)/π)g_a by (3.5).
 
 The map s ↦ u(s) is conformal near 0, real on R, with inverse s(u) = arcsin(πu)/π; for |u| ≤ 1/10 we have |u|/2 ≤ |s(u)| ≤ 2|u|, and 1 ≤ ds/du ≤ 2 for real u. From now on we use u as variable and write T(u), T̂(u), … for T(s(u)), …; all these functions are holomorphic for |u| < 2ρ. For |u| ≤ 3ρ/2 we have ‖(B(u)−E)^{−1}‖ ≤ 2/η₀, because ρ/η₀ is small. The Schur complement of B−E in T̂ is
 
@@ -451,11 +451,11 @@ The map s ↦ u(s) is conformal near 0, real on R, with inverse s(u) = arcsin(π
 
 [|ug_a−E| ≥ ¾|u|g_min, and ‖ℛ(u)‖ ≤ |u|g_min/8+(C₁₃/η₀)ρ|u| ≤ |u|g_min/4, because (C₁₃/η₀)ρ ≤ g_min/8 for N ≥ C𝔡^{2/ε}.]
 
-*(b) Monotonicity.* Let |E| ≥ e^{−K}, ς = sgn E, and u_* = (η₀|E|/C₁₄)^{1/2}, C₁₄ = 52C₁₃. As |E| ≤ ρ², we have u_* ≤ ρ/64 and |E|/u_* = (C₁₄|E|/η₀)^{1/2} ≤ g_min/4; and q = e^{−100K} is small compared with η₀u_*g_min and with η₀|E|. So (a) applies with u₀ = u_*. *For real u with 0 < |u| ≤ u_* the real symmetric matrix 𝖬(u) := u^{−1}𝖲̂(u) satisfies*
+*(b) Monotonicity.* Let |E| ≥ e^{−K}, ς = sgn E, and u_\* = (η₀|E|/C₁₄)^{1/2}, C₁₄ = 52C₁₃. As |E| ≤ ρ², we have u_\* ≤ ρ/64 and |E|/u_\* = (C₁₄|E|/η₀)^{1/2} ≤ g_min/4; and q = e^{−100K} is small compared with η₀u_\*g_min and with η₀|E|. So (a) applies with u₀ = u_\*. *For real u with 0 < |u| ≤ u_\* the real symmetric matrix 𝖬(u) := u^{−1}𝖲̂(u) satisfies*
 
   ς𝖬′(u) ≥ |E|/(2u²),  (6.12)
 
-*and 𝖲̂(u) is invertible for u = 0 and for all non-real u with |u| ≤ u_*.*
+*and 𝖲̂(u) is invertible for u = 0 and for all non-real u with |u| ≤ u_\*.*
 
 Proof. 𝖬(u) = G−E/u+ℛ(u)/u. For complex u with 0 < |u| ≤ u_* Cauchy's estimate on the circle |z−u| = |u|/2 gives
 
@@ -463,13 +463,13 @@ Proof. 𝖬(u) = G−E/u+ℛ(u)/u. For complex u with 0 < |u| ≤ u_* Cauchy's e
 
 For real u this gives (6.12). Let u = x+iy, y ≠ 0. For a unit vector f, Im⟨f,𝖬(u)f⟩ = ⟨f,(2i)^{−1}(𝖬(u)−𝖬(ū))f⟩. The term −E/u contributes Ey/|u|². The points ū and u are joined by an arc of the circle |z| = |u| of length ≤ π|y|; so by (6.13) the term ℛ(u)/u contributes at most ½π|y||E|/(4|u|²) < ½|E||y|/|u|². Hence Im⟨f,𝖬(u)f⟩ ≠ 0 and 𝖬(u) is invertible. Finally 𝖲̂(0) = −E+ℛ(0) with ‖ℛ(0)‖ ≤ C₁₃q/η₀ ≤ |E|/2. ∎
 
-So for |E| ≥ e^{−K} all zeros of det T̂ in D(0,ρ) are real and lie in (−u_*,u_*)∖{0}.
+So for |E| ≥ e^{−K} all zeros of det T̂ in D(0,ρ) are real and lie in (−u_\*,u_\*)∖{0}.
 
 **6.5 A reference point.** *There is u₁ ∈ [ρ/32,ρ/16] with ‖T(u₁)^{−1}‖ ≤ e^{3M̃}.*
 
 Proof. By (L)_{M̃} all strip sites (at scale M̃) in supp W_k are M̃-good for (H_t^{W_k},E) for t outside a set of measure ≤ Ck²e^{−M̃^σ} ≤ Ck²e^{−m₀²} < ρ/1000. So there is s₁ ∈ [ρ/25,ρ/20] such that they are M̃-good for (H(s₁),E); let u₁ = u(s₁). Let v ∈ 𝖥, ‖v‖ = 1, and suppose δ₁ := ‖T(s₁)v‖ < e^{−3M̃}. As (H₀−E)v ∈ 𝖥, we have (H(s₁)−E)v = T(s₁)v+(1−P)(W_k+𝖵(s₁))v, and by (6.5) the last term is ≤ Ce^{−γ₂k/5} at the points m with |m_i−p/2| ≤ k/2. So [V1, (6.1)] with M = M̃ gives for the strip sites n ∈ supp W_k
 
-  |v(n)| ≤ 2e^{M̃^b}(δ₁+CM̃e^{−γ₂k/5})+2e^{−γ_{M̃}M̃} ≤ e^{−c_*M̃}, c_* = min(1,γ₃/3),
+  |v(n)| ≤ 2e^{M̃^b}(δ₁+CM̃e^{−γ₂k/5})+2e^{−γ_{M̃}M̃} ≤ e^{−c_\*M̃}, c_\* = min(1,γ₃/3),
 
 and |W_k| ≤ e^{−20M̃} at the free sites. Hence ‖P(H₀+𝖵(s₁)−E)v‖ = ‖T(s₁)v−PW_kv‖ ≤ Cke^{−c_*M̃}. On the other hand write P(H₀+𝖵(s₁)−E)P in blocks with respect to the span of all flat modes Φ_a, |a−p/2| ≤ k, and the span of the other Ψ_{ac}, (a,c) ∈ 𝓘. The first diagonal block is u₁diag(g_a)−E by the proof of (6.8), and |u₁g_a−E| ≥ ρg_min/32−ρ² ≥ ρg_min/40. The second one is diag(e_{ac})−E+O(ρ), with inverse bounded by Ck₊^{2.02}, by (6.4). The off-diagonal blocks are O(ρ). So the Schur complement of the second block is u₁diag(g_a)−E+O(ρ²k₊^{2.02}), and P(H₀+𝖵(s₁)−E)P has an inverse on 𝖥 of norm ≤ k₊^C/ρ. We get 1 = ‖v‖ ≤ (k₊^C/ρ)Cke^{−c_*M̃} < 1, a contradiction. ∎
 
@@ -489,13 +489,13 @@ For these u we have |F(u)| ≤ e^{C𝗋K}. At the point u₁ of 6.5 the operator
 
   n_T̂(u) ≤ n_T(u) ≤ n_T̂(u)+𝗋 (Cauchy's interlacing theorem).  (6.17)
 
-n_T̂ is constant on intervals without zeros of g. By Haynsworth's formula n_T̂(u) is the number of negative eigenvalues of B(u)−E, which is constant on (−ρ,ρ), plus that of 𝖲̂(u) = u𝖬(u). By (6.12) the eigenvalues of ς𝖬(u) (real analytic branches) have positive derivatives on (0,u_*] and on [−u_*,0). So the order of a zero of g at u₀ ≠ 0 is dim ker 𝖬(u₀), and when u increases through u₀, n_T̂ changes by this number; the sign of the change is the same for all u₀ ∈ (0,u_*), and the same for all u₀ ∈ (−u_*,0). Let J be a compact interval in (0,u_*] and let J′ = [α,β] ⊂ (0,ρ) be a slightly larger interval that contains no other zeros of f and g, f, g ≠ 0 at α, β. Then the number of zeros of g in J is |n_T̂(β)−n_T̂(α)|. The number of zeros of f in J is ≥ |n_T(β)−n_T(α)|, because f is the product of the real analytic eigenvalue branches of T(u). By (6.17), and since 0 ≤ n_T−n_T̂ ≤ 𝗋 at both points,
+n_T̂ is constant on intervals without zeros of g. By Haynsworth's formula n_T̂(u) is the number of negative eigenvalues of B(u)−E, which is constant on (−ρ,ρ), plus that of 𝖲̂(u) = u𝖬(u). By (6.12) the eigenvalues of ς𝖬(u) (real analytic branches) have positive derivatives on (0,u_\*] and on [−u_\*,0). So the order of a zero of g at u₀ ≠ 0 is dim ker 𝖬(u₀), and when u increases through u₀, n_T̂ changes by this number; the sign of the change is the same for all u₀ ∈ (0,u_\*), and the same for all u₀ ∈ (−u_\*,0). Let J be a compact interval in (0,u_\*] and let J′ = [α,β] ⊂ (0,ρ) be a slightly larger interval that contains no other zeros of f and g, f, g ≠ 0 at α, β. Then the number of zeros of g in J is |n_T̂(β)−n_T̂(α)|. The number of zeros of f in J is ≥ |n_T(β)−n_T(α)|, because f is the product of the real analytic eigenvalue branches of T(u). By (6.17), and since 0 ≤ n_T−n_T̂ ≤ 𝗋 at both points,
 
   #{zeros of f in J} ≥ #{zeros of g in J}−𝗋.
 
-The same holds for J ⊂ [−u_*,0). As g ≠ 0 in a neighbourhood of 0, a compact interval J ⊂ [−u_*,u_*] that contains 0 is split into two such intervals and a rest without zeros of g; so (5.1) holds with 𝗇 = 2𝗋.
+The same holds for J ⊂ [−u_\*,0). As g ≠ 0 in a neighbourhood of 0, a compact interval J ⊂ [−u_\*,u_\*] that contains 0 is split into two such intervals and a rest without zeros of g; so (5.1) holds with 𝗇 = 2𝗋.
 
-**6.7 End of the proof of Proposition 6.1.** *Case |E| ≥ e^{−K}.* By (6.16) and 6.6, Lemma 5.2 applies: |F(u)| ≥ e^{−CKΞ} for u ∈ [−ρ/16,ρ/16] outside a set of measure ≤ (2𝗋+2)ρe^{−K}. We also need T̂(u)^{−1} for real u. If u_* ≤ |u| ≤ ρ, then ‖𝖲̂(u)^{−1}‖ ≤ 2/(u_*g_min) ≤ e^{2K}. If |u| ≤ |E|/(16πλ), |u| ≤ u_*, then |ug_a| ≤ |E|/4, ‖ℛ(u)‖ ≤ |E|/4 and ‖𝖲̂(u)^{−1}‖ ≤ 2/|E| ≤ 2e^K. Let |E|/(16πλ) ≤ |u| ≤ u_*. By (6.12) each of the at most 2k+1 ordered eigenvalues of ς𝖬(u) increases on (0,u_*] and on [−u_*,0) at least at the rate |E|/(2u_*²) = C₁₄/(2η₀) ≥ 1. So outside a set of measure ≤ 4(2k+1)e^{−K} all of them are ≥ e^{−K} in modulus, and then ‖𝖲̂(u)^{−1}‖ ≤ |u|^{−1}e^K ≤ Ce^{2K}. By (6.10) ‖T̂(u)^{−1}‖ ≤ e^{3K} for real |u| ≤ ρ outside a set of measure ≤ Cke^{−K}.
+**6.7 End of the proof of Proposition 6.1.** *Case |E| ≥ e^{−K}.* By (6.16) and 6.6, Lemma 5.2 applies: |F(u)| ≥ e^{−CKΞ} for u ∈ [−ρ/16,ρ/16] outside a set of measure ≤ (2𝗋+2)ρe^{−K}. We also need T̂(u)^{−1} for real u. If u_\* ≤ |u| ≤ ρ, then ‖𝖲̂(u)^{−1}‖ ≤ 2/(u_\*g_min) ≤ e^{2K}. If |u| ≤ |E|/(16πλ), |u| ≤ u_\*, then |ug_a| ≤ |E|/4, ‖ℛ(u)‖ ≤ |E|/4 and ‖𝖲̂(u)^{−1}‖ ≤ 2/|E| ≤ 2e^K. Let |E|/(16πλ) ≤ |u| ≤ u_\*. By (6.12) each of the at most 2k+1 ordered eigenvalues of ς𝖬(u) increases on (0,u_\*] and on [−u_\*,0) at least at the rate |E|/(2u_\*²) = C₁₄/(2η₀) ≥ 1. So outside a set of measure ≤ 4(2k+1)e^{−K} all of them are ≥ e^{−K} in modulus, and then ‖𝖲̂(u)^{−1}‖ ≤ |u|^{−1}e^K ≤ Ce^{2K}. By (6.10) ‖T̂(u)^{−1}‖ ≤ e^{3K} for real |u| ≤ ρ outside a set of measure ≤ Cke^{−K}.
 
 *Case |E| < e^{−K}.* By (6.16) Lemma 5.3 applies with u_m = e^{−K/4}, log(ρ/u_m) ≤ K: |F(u)| ≥ e^{−C₀K²Ξ} for u_m ≤ |u| ≤ ρ/16 outside a set of measure ≤ C₀ρe^{−K}, and ‖T̂(u)^{−1}‖ ≤ e^{CK} there by (6.15). The set |u| < u_m has measure 2e^{−K/4}.
 
@@ -534,7 +534,7 @@ In the proof of [V1, Lemma 6.4] this is used with γ′−γ_N = ½γ₃(½M₁^
 
 **Proposition 7.2.** There is a constant C₁₆ (depending on λ, ω, C_int) with the following property. Let M₂ = C₁₆𝔡^{2/ε}. If sup|U| ≤ exp(−2γ₃M₂^{2/ε}), then (L)_M holds for all integers M ≥ M₂.
 
-**Proof.** All conditions of Section 4 have the form M ≥ C or M ≥ C𝔡⁶, and 6 ≤ 2/ε; those of Sections 6 and 7 have the form N ≥ C𝔡^{2/ε}. So we can choose C₁₆ such that all these conditions hold for M, N ≥ M₂. Let sup|U| ≤ exp(−2γ₃M₂^{2/ε}). Then (L)_M holds for M₂ ≤ M ≤ M₂^{2/ε} by Lemma 4.2. Let N > M₂^{2/ε} be an integer such that (L)_M holds for all M with M₂ ≤ M < N. Then M₂ ≤ m₀ ≤ M₀ ≤ M̃ < N and (L)_{m₀}, (L)_{M₀}, (L)_{M̃} hold. We show (L)_N.
+**Proof.** All conditions of Section 4 have the form M ≥ C or M ≥ C𝔡⁶, and 6 ≤ 2/ε; those of Sections 6 and 7 have the form N ≥ C𝔡^{2/ε}. So we can choose C₁₆ such that all these conditions hold for M, N ≥ M₂. Let sup|U| ≤ exp(−2γ₃M₂^{2/ε}). Then (L)\_M holds for M₂ ≤ M ≤ M₂^{2/ε} by Lemma 4.2. Let N > M₂^{2/ε} be an integer such that (L)\_M holds for all M with M₂ ≤ M < N. Then M₂ ≤ m₀ ≤ M₀ ≤ M̃ < N and (L)\_{m₀}, (L)\_{M₀}, (L)_{M̃} hold. We show (L)_N.
 
 Fix W ∈ 𝒲, |E| ≤ E_max and a strip site x₀ at scale N, i.e. |x₀,₁−x₀,₂| ≤ ΥN. Let j₀ = x₀,₁+x₀,₂ and 𝔬 = ρ² = e^{−2Γm₀}. If |E| ≥ 𝔬 let 𝒯 = R/Z. If |E| < 𝔬 let
 
@@ -552,7 +552,7 @@ By (L)_{M̃} for the strip sites and Lemma 4.1 for the free sites (at scale M̃)
 
 There are ≤ 9N³ squares S. So for t ∈ 𝒯 outside a set of measure ≤ CN⁴e^{−N^{c₃/25}} condition (D2) of [V1, Lemma 6.3] holds, (D1) holds by (7.4) with L = N, and by [V1, Lemma 6.4] (with 6ε in place of ε₁) x₀ is N-good for (H_t^W,E). As c₃/25 > 2σ, the exceptional set has measure ≤ ½e^{−N^σ}. If |E| ≥ 𝔬 this proves (L)_N.
 
-*Step 2 (t ∉ 𝒯).* Let |E| < 𝔬 = ρ² and t ∉ 𝒯. Then there are p ∈ Z with |p−j₀| ≤ 5N, t_* with 2t_*+φ+pω ≡ ½ mod 1 and a real s, |s| < ρ², with t ≡ t_*+s/2. For given N, j₀ there are ≤ 22N pairs (p,t_*) with t_* ∈ [0,1). Fix one of them. We show that x₀ is N-good for all these s outside a set of measure ≤ exp(−½N^{2σ}); then the total measure of the exceptional t ∉ 𝒯 is ≤ 22N·exp(−½N^{2σ}) ≤ ½e^{−N^σ}, and (L)_N is proved.
+*Step 2 (t ∉ 𝒯).* Let |E| < 𝔬 = ρ² and t ∉ 𝒯. Then there are p ∈ Z with |p−j₀| ≤ 5N, t_\* with 2t_\*+φ+pω ≡ ½ mod 1 and a real s, |s| < ρ², with t ≡ t_\*+s/2. For given N, j₀ there are ≤ 22N pairs (p,t_\*) with t_\* ∈ [0,1). Fix one of them. We show that x₀ is N-good for all these s outside a set of measure ≤ exp(−½N^{2σ}); then the total measure of the exceptional t ∉ 𝒯 is ≤ 22N·exp(−½N^{2σ}) ≤ ½e^{−N^σ}, and (L)_N is proved.
 
 *(D2).* For n ∈ Q_N(x₀) we have |n₁+n₂−p| ≤ 7N, |n₁−n₂| ≤ (Υ+2)N, hence |n_i−p/2| ≤ (Υ+9)N/2 ≤ ΥN. So Proposition 6.1 applies to all v supported in Q_N(x₀). Outside a set of s of measure ≤ e^{−N^{2σ}} we get ‖(H_t^W−E)v‖ ≥ exp(−N^{0.03})‖v‖ for these v. This implies (D2), because N^{0.03} ≤ l₀^{0.9}.
 
@@ -573,7 +573,7 @@ Let 𝗆(ω,φ) ∈ {2,3,…}∪{∞} be the smallest 𝗊 with (ω,φ) ∈ 𝒦
 
 **Lemma 7.3.** (1) 𝒦_𝗊 is closed, 1-periodic in φ, and 𝒦_𝗊 ⊂ 𝒦_{𝗊+1}. (2) The statement (0) of Theorem 1 is true with C₁₇ = 4/ε². (3) For ω ∈ DC_* and 0 < c ≤ ½ the set of all φ ∈ [0,1] with inf_j(1+|j|)^τ‖φ−½−jω‖_𝕋 < c has measure ≤ C(τ)c.
 
-Proof. (1) Periodicity and monotonicity are clear. DC(1/𝗊) and (Φ) are closed conditions. For given M, W (built from a given U), n, E the set {(ω,φ,t) : 𝒥_{M,γ_M}(n;H_t^W,E) > e^{−2γ_MM}} is open, because 𝒥 is continuous ([V1, (5.4)]). So the measure of its t-section is a lower semicontinuous function of (ω,φ), and the condition that it is ≤ e^{−M^σ} is closed. (L)_M is an intersection of such conditions. The same holds for (F)_M, since 𝔉_M(𝔬) is defined by non-strict inequalities. (2), (3) Let ω ∈ DC_*, and let c₀ > 0 be as in (1.3), so (Φ) holds. If 𝗊 ≥ C(ω)𝔡^{4/ε²} with a large constant C(ω), then ω ∈ DC(1/𝗊), e^{−𝗊} ≤ c₀, (F)_M holds for M ≥ 𝗊 by Proposition 2.3, and 𝗊 ≥ max(M₂,2γ₃M₂^{2/ε}), so (L)_M holds for M ≥ 𝗊 and all U in question by Proposition 7.2. Hence 𝗆(ω,φ) ≤ C(ω)𝔡^{4/ε²}+1. Conversely, if 𝗆(ω,φ) = 𝗊 < ∞, then ω ∈ DC(1/𝗊), and (Φ) holds with e^{−𝗊}, so c₀ ≥ e^{−𝗊} > 0; this is the last statement on 𝗆 in (0). For j ≠ 0 and fixed φ, and also for all j and fixed ω, the set where ‖φ−½−jω‖_𝕋 < c(1+|j|)^{−τ} has measure ≤ 2c(1+|j|)^{−τ}; the sum over j is ≤ C(τ)c. This is (3), and with c → 0 we see that c₀ > 0 for a.e. (ω,φ) and, for fixed φ ∉ ½+Z, for a.e. ω (for j = 0 use ‖φ−½‖_𝕋 > 0). ∎
+Proof. (1) Periodicity and monotonicity are clear. DC(1/𝗊) and (Φ) are closed conditions. For given M, W (built from a given U), n, E the set {(ω,φ,t) : 𝒥_{M,γ_M}(n;H_t^W,E) > e^{−2γ_MM}} is open, because 𝒥 is continuous ([V1, (5.4)]). So the measure of its t-section is a lower semicontinuous function of (ω,φ), and the condition that it is ≤ e^{−M^σ} is closed. (L)\_M is an intersection of such conditions. The same holds for (F)\_M, since 𝔉_M(𝔬) is defined by non-strict inequalities. (2), (3) Let ω ∈ DC_\*, and let c₀ > 0 be as in (1.3), so (Φ) holds. If 𝗊 ≥ C(ω)𝔡^{4/ε²} with a large constant C(ω), then ω ∈ DC(1/𝗊), e^{−𝗊} ≤ c₀, (F)_M holds for M ≥ 𝗊 by Proposition 2.3, and 𝗊 ≥ max(M₂,2γ₃M₂^{2/ε}), so (L)_M holds for M ≥ 𝗊 and all U in question by Proposition 7.2. Hence 𝗆(ω,φ) ≤ C(ω)𝔡^{4/ε²}+1. Conversely, if 𝗆(ω,φ) = 𝗊 < ∞, then ω ∈ DC(1/𝗊), and (Φ) holds with e^{−𝗊}, so c₀ ≥ e^{−𝗊} > 0; this is the last statement on 𝗆 in (0). For j ≠ 0 and fixed φ, and also for all j and fixed ω, the set where ‖φ−½−jω‖_𝕋 < c(1+|j|)^{−τ} has measure ≤ 2c(1+|j|)^{−τ}; the sum over j is ≤ C(τ)c. This is (3), and with c → 0 we see that c₀ > 0 for a.e. (ω,φ) and, for fixed φ ∉ ½+Z, for a.e. ω (for j = 0 use ‖φ−½‖_𝕋 > 0). ∎
 
 ## 8. Localization
 
@@ -596,7 +596,7 @@ In case (II) M₀ ≥ (log 𝖶)^{6εC₄} = (log 𝖶)^{σ/4} ≥ (log N)^{25/�
 
   δ′_N ≤ 4exp(−(log N)^{5/σ}).  (8.2)
 
-Fix θ ∈ R², put φ = θ₂−θ₁, Ω = {ω ∈ [0,1] : (ω,φ) ∈ 𝒦_𝗊}. For y ∈ Z² let H^{(N′,y)}_ω be the restriction (Dirichlet) of H_{ω,θ,U} to ℓ²(Q_{N′}(y)). Let 𝐁_N(θ) be the set of all ω ∈ [0,1] for which there are y ∈ Q_N(0), an integer N′ ∈ [N/2,N], an eigenvalue E of H^{(N′,y)}_ω with 3δ′_N/4 ≤ |E| ≤ E_max, and x ∈ Z² with 𝖶/4 ≤ |x| ≤ 4𝖶, such that x is not M-good for (H_{ω,θ,U},E).
+Fix θ ∈ R², put φ = θ₂−θ₁, Ω = {ω ∈ [0,1] : (ω,φ) ∈ 𝒦_𝗊}. For y ∈ Z² let H^{(N′,y)}\_ω be the restriction (Dirichlet) of H_{ω,θ,U} to ℓ²(Q_{N′}(y)). Let 𝐁_N(θ) be the set of all ω ∈ [0,1] for which there are y ∈ Q_N(0), an integer N′ ∈ [N/2,N], an eigenvalue E of H^{(N′,y)}\_ω with 3δ′\_N/4 ≤ |E| ≤ E_max, and x ∈ Z² with 𝖶/4 ≤ |x| ≤ 4𝖶, such that x is not M-good for (H_{ω,θ,U},E).
 
 **Proposition 8.1.** |𝐁_N(θ)∩Ω| ≤ N^{−2} for N large (for both choices).
 
@@ -618,7 +618,7 @@ In both cases the potentials of H(s) and H^{fr}(s) differ on Q_{M+M̃}(x) by at 
 We verify the assumptions of [V1, Lemma 6.2] for the pair (H(s),𝖤(s)), I = [−1,1], with M₀, M̃, and for S = Q_L(z) ⊂ Q_M(x), l₀ ≤ L ≤ M.
 - Holomorphy: for s ∈ D(s₀,1), s₀ ∈ I, n ∈ Q_{2M}(x) we have |Im(n_is/𝖶)| ≤ 5 and |s| ≤ 2 < 8, so the potential and 𝖤(·) are holomorphic and bounded by C.
 - (W1) with 𝔪 = L^{4/5}: for every s ∈ I at most L^{4/5} sites of S are not fairly M₀-good for (H^{fr}(s),E₀). In Case A, at most M₀^{C₉} ≤ ½L^{4/5} strip sites (at scale M₀) of S are not fairly M₀-good by Lemma 4.3 with j = z₁+z₂. For the free sites in Case A the interaction is ≤ e^{−20(1+γ₃)M₀} on the windows Q_{M₀}(n) by (4.0), and in Case B it is 0; by Lemma 4.4 (i) with 𝔬 = 2e^{−M₀^{1/5}} ≤ δ′/2 ≤ |E₀| at most ½L^{4/5} of them are not fairly M₀-good.
-- (W2): the set of all s ∈ I for which some n ∈ Q_M(x) is not M̃-good for (H^{fr}(s),E₀) has measure ≤ CM²e^{−M̃^σ} ≤ CM²e^{−M₀²} < e^{−4γ₃M₀}. For the strip sites (at scale M̃) in Case A this is (L)_{M̃}; the map s ↦ θ₁+se₁ has derivative of modulus ≥ 1/5 and covers R/Z at most 12 times. For the free sites in Case A and all sites in Case B we use (F)_{M̃} on the lines s ↦ (θ₁+se₁,θ₂+se₁)+(n₁ω₀,n₂ω₀) and s ↦ θ+se+(n₁ω₀,n₂ω₀), with 𝔬 = δ′/2 ≥ e^{−M̃^{1/5}}, |E₀| ≥ 𝔬, and [V1, (5.3), Lemma 5.2], where in Case A the interaction on Q_{M̃}(n) is estimated by (4.0). (In Case A the vector (e₁,e₁) has entries of modulus between 1/5 and 5; we divide the interval I into parts and rescale s, so that (F)_{M̃} applies.)
+- (W2): the set of all s ∈ I for which some n ∈ Q_M(x) is not M̃-good for (H^{fr}(s),E₀) has measure ≤ CM²e^{−M̃^σ} ≤ CM²e^{−M₀²} < e^{−4γ₃M₀}. For the strip sites (at scale M̃) in Case A this is (L)\_{M̃}; the map s ↦ θ₁+se₁ has derivative of modulus ≥ 1/5 and covers R/Z at most 12 times. For the free sites in Case A and all sites in Case B we use (F)\_{M̃} on the lines s ↦ (θ₁+se₁,θ₂+se₁)+(n₁ω₀,n₂ω₀) and s ↦ θ+se+(n₁ω₀,n₂ω₀), with 𝔬 = δ′/2 ≥ e^{−M̃^{1/5}}, |E₀| ≥ 𝔬, and [V1, (5.3), Lemma 5.2], where in Case A the interaction on Q_{M̃}(n) is estimated by (4.0). (In Case A the vector (e₁,e₁) has entries of modulus between 1/5 and 5; we divide the interval I into parts and rescale s, so that (F)_{M̃} applies.)
 
 So by [V1, Lemma 6.2] with L^{1/25} in place of the K there, applied to the ≤ 9M³ squares S (note M₀ ≥ C₇log(2L+3) for N large): for s ∈ I outside a set of measure ≤ CM³e^{−M^{c₃/25}} ≤ e^{−M^σ} condition (D2) of [V1, Lemma 6.3] holds for (H(s),𝖤(s)) on Q_M(x). (D1) holds for all s ∈ I by (W1) with L = M. By [V1, Lemma 6.4] (with M in place of N and ε₁ = 6ε) x is M-good for (H(s),𝖤(s)) for these s. This is (8.3).
 
@@ -642,13 +642,13 @@ Let u = ψ·1_{Q_{N′}(y)}. Then ‖(H^{(N′,y)}_ω−E)u‖ ≤ CN^{1/2}e^{�
 
 **8.3 Small energies.** For an integer N let M′ = ⌈(log N)^{2/σ}⌉, and let T_N = T_N(ω,φ) be the set of all t ∈ [0,1] for which some x ∈ Q_{4N}(0) is not M′-good for (H_t^U,0). *Let (ω,φ) ∈ 𝒦_𝗊 and N large. Then |T_N| ≤ CN²e^{−(log N)²}. If t ∈ [0,1]∖T_N, H = H_t^U = H_{ω,(t,φ+t),U}, Hψ = Eψ, |ψ(n)| ≤ (1+|n|)^p for all n, and |E| ≤ δ′_N with the number δ′_N of case (II), then |ψ(y)| ≤ e^{−γ₃N/10} for all y ∈ Q_N(0).*
 
-Proof. For |x| ≤ 4N we have |x₁−x₂| ≤ 8N ≤ exp(M′^{1/6}); so (L)_{M′} for the strip sites and Lemma 4.1 for the free sites give |T_N| ≤ (8N+1)²·2e^{−M′^σ}. By (8.2) δ′_N ≤ ¼e^{−γ_{M′}M′−M′^b}, because 2/σ < 5/σ. So for t ∉ T_N all x ∈ Q_{4N}(0) are weakly M′-good for (H,E) by [V1, (5.1)]. For y ∈ Q_N(0) apply [V1, (5.2)] k = ⌊N/(M′+1)⌋ times, starting at y: |ψ(y)| ≤ (2(2M′+3)e^{−γ_{M′}M′})^k(2+2N)^p ≤ e^{−γ₃N/10}. ∎
+Proof. For |x| ≤ 4N we have |x₁−x₂| ≤ 8N ≤ exp(M′^{1/6}); so (L)\_{M′} for the strip sites and Lemma 4.1 for the free sites give |T_N| ≤ (8N+1)²·2e^{−M′^σ}. By (8.2) δ′\_N ≤ ¼e^{−γ_{M′}M′−M′^b}, because 2/σ < 5/σ. So for t ∉ T_N all x ∈ Q_{4N}(0) are weakly M′-good for (H,E) by [V1, (5.1)]. For y ∈ Q_N(0) apply [V1, (5.2)] k = ⌊N/(M′+1)⌋ times, starting at y: |ψ(y)| ≤ (2(2M′+3)e^{−γ_{M′}M′})^k(2+2N)^p ≤ e^{−γ₃N/10}. ∎
 
 **8.4 A uniform statement for a.e. phase.** *Let φ ∈ R. For a.e. (ω,t) ∈ [0,1]² with (ω,φ) ∈ 𝒦_𝗊 there is for every p ≥ 2 a number N₀ such that the following holds for all integers N ≥ N₀, with 𝖶_N of case (II). Let H = H_{ω,θ,U}, θ = (t,φ+t), E ∈ R, Hψ = Eψ, |ψ(n)| ≤ (1+|n|)^p for all n, and |y| ≤ N. Then*
 
   |ψ(y)| ≤ exp(−γ₃N^{6ε}/4), or |ψ(x)| ≤ e^{−γ₃|x|/20} for all x with |x| ≥ 𝖶_N/2.  (8.4)
 
-Proof. We use case (II) of 8.1. Let F_𝗊 be the set of all (ω,φ,t) ∈ [0,1]×R×[0,1] with (ω,φ) ∈ 𝒦_𝗊 for which, with θ = (t,φ+t), ω ∈ 𝐁_N(θ) for infinitely many N, or t ∈ T_N(ω,φ) for infinitely many N. It is a Borel set: 𝒦_𝗊 is closed, {(ω,φ,t) : ω ∈ 𝐁_N(θ)} is a finite union of projections along the compact E-range of sets {det(E−H^{(N′,y)}_{ω,θ}) = 0, 3δ′_N/4 ≤ |E| ≤ E_max, 𝒥_{M,γ_M}(x;H_{ω,θ,U},E) > e^{−2γ_MM}}, which are σ-compact because 𝒥 is continuous, and {(ω,φ,t) : t ∈ T_N(ω,φ)} is relatively open. Fix φ. For fixed t the set of all ω ∈ [0,1] with (ω,φ) ∈ 𝒦_𝗊 that belong to infinitely many 𝐁_N((t,φ+t)) is a null set by Proposition 8.1 and the Borel–Cantelli lemma. For fixed ω with (ω,φ) ∈ 𝒦_𝗊 the set of all t ∈ [0,1] that belong to infinitely many T_N(ω,φ) is a null set by 8.3. So by Fubini's theorem {(ω,t) : (ω,φ,t) ∈ F_𝗊} is a null set for every φ.
+Proof. We use case (II) of 8.1. Let F_𝗊 be the set of all (ω,φ,t) ∈ [0,1]×R×[0,1] with (ω,φ) ∈ 𝒦_𝗊 for which, with θ = (t,φ+t), ω ∈ 𝐁_N(θ) for infinitely many N, or t ∈ T_N(ω,φ) for infinitely many N. It is a Borel set: 𝒦_𝗊 is closed, {(ω,φ,t) : ω ∈ 𝐁_N(θ)} is a finite union of projections along the compact E-range of sets {det(E−H^{(N′,y)}\_{ω,θ}) = 0, 3δ′\_N/4 ≤ |E| ≤ E_max, 𝒥_{M,γ_M}(x;H_{ω,θ,U},E) > e^{−2γ_MM}}, which are σ-compact because 𝒥 is continuous, and {(ω,φ,t) : t ∈ T_N(ω,φ)} is relatively open. Fix φ. For fixed t the set of all ω ∈ [0,1] with (ω,φ) ∈ 𝒦_𝗊 that belong to infinitely many 𝐁_N((t,φ+t)) is a null set by Proposition 8.1 and the Borel–Cantelli lemma. For fixed ω with (ω,φ) ∈ 𝒦_𝗊 the set of all t ∈ [0,1] that belong to infinitely many T_N(ω,φ) is a null set by 8.3. So by Fubini's theorem {(ω,t) : (ω,φ,t) ∈ F_𝗊} is a null set for every φ.
 
 Let (ω,φ) ∈ 𝒦_𝗊, (ω,φ,t) ∉ F_𝗊, and let N₀ be so large that ω ∉ 𝐁_i(θ), t ∉ T_i(ω,φ), 𝖶_{i+1} ≤ 4𝖶_i, exp(−γ₃i^{6ε}/4) > e^{−γ₃i/10} for all i ≥ N₀, and that 8.2, 8.3 apply for these i. Let N ≥ N₀, |y| ≤ N, |ψ(y)| > exp(−γ₃N^{6ε}/4), and let i ≥ N. Then |ψ(y)| > exp(−γ₃i^{6ε}/4) > e^{−γ₃i/10}, so |E| > δ′_i by 8.3, and 8.2 gives |ψ(x)| ≤ e^{−γ₃|x|/20} for 𝖶_i/2 ≤ |x| ≤ 2𝖶_i. The union of these annuli over i ≥ N is {|x| ≥ 𝖶_N/2}. ∎
 
@@ -679,9 +679,9 @@ because log 𝖶_{i+1} is at most a power of log i. In case (II) |m| ≤ 2𝖶_N
 
 The second statement of (d) is proved in the same way with case (I). Let θ and ω be as in the proof of (a); it is enough to consider δ = 1/i₀, i₀ ∈ N. As ω ∉ 𝖭_{𝗊,i₀}, 8.2 gives (8.4) with 𝖶_N = N^{100} for all N ≥ N₀ and all eigenvectors ψ_j with |E_j| ≥ δ. If only the j with |E_j| ≥ δ are admitted in the definition of 𝖩_N and in the sums, then (8.5) and (8.6) hold, and now N ≥ (|m|/2)^{1/100}. So |⟨δ_m,(f·1_{|E|≥δ})(H)δ_n⟩| ≤ exp(−(γ₃/8)(|m|/2)^{6ε/100}) for |m| large, and (1.5) follows with c₁₈ = ε/20. ∎
 
-**8.7 Proof of Corollary 2.** For ω ∈ [0,1], φ ∈ R let 𝖽(ω,φ) = inf_{j∈Z}(1+|j|)^τ‖φ−½−jω‖_𝕋. For c ∈ (0,½] and 𝗊 ≥ 2 let A_{𝗊,c} be the set of all ω ∈ [0,1] such that (ω,φ′) ∈ 𝒦_𝗊 for all φ′ ∈ R with 𝖽(ω,φ′) ≥ c. By periodicity it is enough to consider φ′ ∈ [0,1]; so [0,1]∖A_{𝗊,c} is the projection of the set of all (ω,φ′) ∈ [0,1]²∖𝒦_𝗊 with 𝖽(ω,φ′) ≥ c. This set is σ-compact (𝒦_𝗊 is closed and 𝖽 ≥ c is a closed condition), so A_{𝗊,c} is a Borel set. It increases with 𝗊, and by (0) every ω ∈ DC_*∩[0,1] belongs to A_{𝗊,c} for 𝗊 large. Hence |A_{𝗊,c}| → 1 for 𝗊 → ∞.
+**8.7 Proof of Corollary 2.** For ω ∈ [0,1], φ ∈ R let 𝖽(ω,φ) = inf_{j∈Z}(1+|j|)^τ‖φ−½−jω‖\_𝕋. For c ∈ (0,½] and 𝗊 ≥ 2 let A_{𝗊,c} be the set of all ω ∈ [0,1] such that (ω,φ′) ∈ 𝒦_𝗊 for all φ′ ∈ R with 𝖽(ω,φ′) ≥ c. By periodicity it is enough to consider φ′ ∈ [0,1]; so [0,1]∖A_{𝗊,c} is the projection of the set of all (ω,φ′) ∈ [0,1]²∖𝒦_𝗊 with 𝖽(ω,φ′) ≥ c. This set is σ-compact (𝒦_𝗊 is closed and 𝖽 ≥ c is a closed condition), so A_{𝗊,c} is a Borel set. It increases with 𝗊, and by (0) every ω ∈ DC_\*∩[0,1] belongs to A_{𝗊,c} for 𝗊 large. Hence |A_{𝗊,c}| → 1 for 𝗊 → ∞.
 
-Let η ∈ (0,½] be given. For φ with ‖φ−½‖_𝕋 ≥ η and c ≤ η the set of all ω ∈ [0,1] with 𝖽(ω,φ) < c is contained in the union over j ≠ 0 of the sets {‖φ−½−jω‖_𝕋 < c(1+|j|)^{−τ}} and has measure ≤ Σ_{j≠0}2c(1+|j|)^{−τ} ≤ C(τ)c. Choose c ≤ η with C(τ)c ≤ η/2, then 𝗊 with |[0,1]∖A_{𝗊,c}| ≤ η/2, and put ε_η = e^{−𝗊}. Let sup|U| ≤ ε_η, ω ∈ A_{𝗊,c}, 𝖽(ω,φ) ≥ c, t ∈ [0,1] and (ω,φ,t) ∉ F_𝗊. Then (ω,φ) ∈ 𝒦_𝗊, and (∗∗) in 8.5 and the proof in 8.6 give the claim for (ω,φ,t). The set of all other (ω,φ,t) ∈ [0,1]³ is a Borel set (the set {𝖽 < c} is open), and by 8.4 its section at φ has measure ≤ η if ‖φ−½‖_𝕋 ≥ η. This is the first claim. As (ω,θ₁,θ₂) ↦ (ω,θ₂−θ₁ mod 1,θ₁) preserves the measure on [0,1]³ and {φ ∈ [0,1] : ‖φ−½‖_𝕋 < η} has measure ≤ 2η, (ii) follows from Fubini's theorem. In (i), let ω ∈ DC(c′)∩[0,1]. For j ≠ 0 we have ‖½+jω‖_𝕋 ≥ ½‖2jω‖_𝕋 ≥ c′2^{−1−τ}|j|^{−τ}, so 𝖽(ω,0) > 0, and 𝗆(ω,0) < ∞ by (0). ∎
+Let η ∈ (0,½] be given. For φ with ‖φ−½‖\_𝕋 ≥ η and c ≤ η the set of all ω ∈ [0,1] with 𝖽(ω,φ) < c is contained in the union over j ≠ 0 of the sets {‖φ−½−jω‖\_𝕋 < c(1+|j|)^{−τ}} and has measure ≤ Σ_{j≠0}2c(1+|j|)^{−τ} ≤ C(τ)c. Choose c ≤ η with C(τ)c ≤ η/2, then 𝗊 with |[0,1]∖A_{𝗊,c}| ≤ η/2, and put ε_η = e^{−𝗊}. Let sup|U| ≤ ε_η, ω ∈ A_{𝗊,c}, 𝖽(ω,φ) ≥ c, t ∈ [0,1] and (ω,φ,t) ∉ F_𝗊. Then (ω,φ) ∈ 𝒦_𝗊, and (∗∗) in 8.5 and the proof in 8.6 give the claim for (ω,φ,t). The set of all other (ω,φ,t) ∈ [0,1]³ is a Borel set (the set {𝖽 < c} is open), and by 8.4 its section at φ has measure ≤ η if ‖φ−½‖_𝕋 ≥ η. This is the first claim. As (ω,θ₁,θ₂) ↦ (ω,θ₂−θ₁ mod 1,θ₁) preserves the measure on [0,1]³ and {φ ∈ [0,1] : ‖φ−½‖_𝕋 < η} has measure ≤ 2η, (ii) follows from Fubini's theorem. In (i), let ω ∈ DC(c′)∩[0,1]. For j ≠ 0 we have ‖½+jω‖_𝕋 ≥ ½‖2jω‖_𝕋 ≥ c′2^{−1−τ}|j|^{−τ}, so 𝖽(ω,0) > 0, and 𝗆(ω,0) < ∞ by (0). ∎
 
 ## 9. Resonant phase differences: arbitrarily weak interactions can destroy dynamical localization
 
@@ -765,7 +765,7 @@ because the sets 𝒞(ω,θ₁) are countable. This is a contradiction. So 𝒞*
 
 **Consequences.** (1) Let ε ∉ 𝒞. If the spectrum of H_ε is pure point, then the eigenfunctions are not semi-uniformly localized: there is no orthonormal basis (φ_j) of eigenfunctions with centres n_j ∈ Z² and a number c > 0 such that |φ_j(m)| ≤ C_δe^{δ|n_j|−c|m−n_j|} for all δ > 0, all j and m. [Suppose there is one, and fix δ < c/8. There is K such that Σ_{|m|>K(L+1)}|φ_j(m)|² ≤ ½ for all L ≥ 0 and all j with |n_j| ≤ L. As Σ_j|φ_j(m)|² = 1 for each m, the number of these j is ≤ 2(2K(L+1)+1)². With |n_j| ≤ |n|+|n−n_j| we get Σ_j|φ_j(m)φ_j(n)| ≤ C_δ²e^{2δ|n|}Σ_je^{2δ|n−n_j|−c|m−n_j|−c|n−n_j|} ≤ C_δ²e^{2δ|n|−c|m−n|/2}Σ_je^{−(c/2−2δ)|n−n_j|}, and the last sum is finite. So the sums in (9.1) would be bounded in t.] We do not know the type of the spectrum near E_ε, except for strong contact interaction (w = 1_{{k}}, v = 2λcos2πx, |ε| > 4+4λ, Diophantine ω): then there is some absolutely continuous spectrum in [ε−4−4λ,ε+4+4λ] by P412, Theorem 1 (for k ≠ 0 after a translation of the second particle).
 
-(2) *The obstruction sits at the energy E_ε.* Let ε ∉ 𝒞 and let f ∈ C_c^∞(R) be real with f(E_ε) = 1. Then (9.1) is true with f(H_ε)δ_n in place of δ_n. [Let I be a compact interval that contains E_ε and the spectrum of H = H_ε. For every N there is a polynomial p_N of degree ≤ N with |f−p_N| ≤ C_iN^{−i} on I for all i, and ⟨δ_m,p_N(H)δ_n⟩ = 0 if |m₁−n₁|+|m₂−n₂| > N. So |⟨δ_m,f(H)δ_n⟩| ≤ C′_i(1+|m−n|)^{−i} for all i, and with N → ∞ we get f(H)ψ = f(E_ε)ψ = ψ. So (9.2) holds with e^{−itH}f(H) in place of e^{−itH}, and in Step 2 the projection χ_{{E}}(H) is replaced by χ_{{E}}(H)f(H) = χ_{{E}}(H).] So dynamical localization fails in every energy window around E_ε.
+(2) *The obstruction sits at the energy E_ε.* Let ε ∉ 𝒞 and let f ∈ C_c^∞(R) be real with f(E_ε) = 1. Then (9.1) is true with f(H_ε)δ_n in place of δ_n. [Let I be a compact interval that contains E_ε and the spectrum of H = H_ε. For every N there is a polynomial p_N of degree ≤ N with |f−p_N| ≤ C_iN^{−i} on I for all i, and ⟨δ_m,p_N(H)δ_n⟩ = 0 if |m₁−n₁|+|m₂−n₂| > N. So |⟨δ_m,f(H)δ_n⟩| ≤ C′\_i(1+|m−n|)^{−i} for all i, and with N → ∞ we get f(H)ψ = f(E_ε)ψ = ψ. So (9.2) holds with e^{−itH}f(H) in place of e^{−itH}, and in Step 2 the projection χ_{{E}}(H) is replaced by χ_{{E}}(H)f(H) = χ_{{E}}(H).] So dynamical localization fails in every energy window around E_ε.
 
 (3) Let v be continuous, θ₁⁰ ∈ R, ε ∉ 𝒞(ω,θ₁⁰), n ∈ 𝓁_k, q > 1. For every fixed t the sum in (9.1) is a continuous function of the phases (θ₁,θ₂) ∈ R², because |⟨δ_m,e^{−itH_ε}δ_n⟩| ≤ C_te^{−|m−n|} with C_t independent of the phases. So the supremum over t is a lower semicontinuous function of (θ₁,θ₂), and it tends to ∞ when (θ₁,θ₂) → (θ₁⁰,θ₁⁰+½+kω). For ε = 0, v = 2λcos2πx, λ > 1, ω ∈ DC_* it stays bounded as long as θ₁, θ₂ ∈ DC_ω(κ) for a fixed κ > 0. So near these points a bound for dynamical localization, if there is one, must be much worse than without interaction. (This is also noted in P412.)
 
@@ -779,7 +779,7 @@ The symmetry cos2π(x+½) = −cos2πx creates resonances of two kinds. If θ₁
 - (Φ), the condition on θ₂−θ₁, is used in Lemmas 4.1 and 4.4 (no resonant diagonals), and in 6.1 (all phases x_a at the crossing are nonresonant for the one-particle operator, the energies e_{ac} with a+c ≠ p are not small).
 - (1.1), the decay of U away from the diagonal, is used for the free sites in Sections 4, 7 and 8, and in Section 6 (only few flat modes feel W). (1.2) is used in Lemma 4.3.
 
-**Interactions without decay.** The class 𝒰(C_int) of BK contains also functions that do not decay away from the diagonal, for instance periodic ones. For them V1 proves localization for |E| ≥ δ, and our method gives nothing at E ≈ 0. The reason does not seem to be technical. (The following is heuristic, not a theorem.) For a.e. (ω,θ) there are infinitely many p for which s_p = ‖θ₁+θ₂+pω−½‖_𝕋 is much smaller than sup|U|. For such p the flat modes Φ_a, a ∈ Z, on the antidiagonal n₁+n₂ = p are coupled by U to first order, while their own energies are only of the order s_p. In the units sup|U| this leads to one-dimensional operators with the matrix (⟨Φ_a,UΦ_{a′}⟩)_{a,a′} (quasi-periodic, if U is periodic), in which no small parameter is left, apart from special cases like a constant U. The same happens on the infinitely many diagonals n₁−n₂ = k with ‖θ₂−θ₁−½−kω‖_𝕋 ≪ sup|U|, and these two families of lines cross each other. So near E = 0 one has to study an effective operator on a network of lines at intermediate disorder. With the decay (1.1) only the crossing of the antidiagonals with the diagonals |n₁−n₂| ≤ ΥM matters at scale M, and by (Φ) these diagonals are not resonant.
+**Interactions without decay.** The class 𝒰(C_int) of BK contains also functions that do not decay away from the diagonal, for instance periodic ones. For them V1 proves localization for |E| ≥ δ, and our method gives nothing at E ≈ 0. The reason does not seem to be technical. (The following is heuristic, not a theorem.) For a.e. (ω,θ) there are infinitely many p for which s_p = ‖θ₁+θ₂+pω−½‖\_𝕋 is much smaller than sup|U|. For such p the flat modes Φ_a, a ∈ Z, on the antidiagonal n₁+n₂ = p are coupled by U to first order, while their own energies are only of the order s_p. In the units sup|U| this leads to one-dimensional operators with the matrix (⟨Φ_a,UΦ_{a′}⟩)_{a,a′} (quasi-periodic, if U is periodic), in which no small parameter is left, apart from special cases like a constant U. The same happens on the infinitely many diagonals n₁−n₂ = k with ‖θ₂−θ₁−½−kω‖_𝕋 ≪ sup|U|, and these two families of lines cross each other. So near E = 0 one has to study an effective operator on a network of lines at intermediate disorder. With the decay (1.1) only the crossing of the antidiagonals with the diagonals |n₁−n₂| ≤ ΥM matters at scale M, and by (Φ) these diagonals are not resonant.
 
 **Not settled:**
 1. General U ∈ 𝒰(C_int) without decay near E = 0, see above.

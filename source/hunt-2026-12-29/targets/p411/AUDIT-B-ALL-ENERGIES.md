@@ -136,11 +136,11 @@ The author compared with the version of 30 December, 09:06 UTC (sha256 94bda65d�
 
 So for |E| ≥ e^{−K} all zeros of det T̂ in D(0,ρ) are real. Uniformity: only |E| ≥ e^{−K} and |E| ≤ ρ² are used, and nothing depends on θ, on the sign of E, or on c₀ except through k₊.
 
-**6.5.** (L)_{M̃} gives s₁ ∈ [ρ/25,ρ/20], since Ck²e^{−M̃^σ} < ρ/1000. The upper bound for ‖P(H₀+𝖵(s₁)−E)v‖ is e^{−c_*M̃} up to powers of k, the lower bound is ρ/k₊^C. The contradiction needs M̃ ≫ m₀, which holds since M̃ ≥ M₀^{2/σ}. W is not assumed small here.
+**6.5.** (L)\_{M̃} gives s₁ ∈ [ρ/25,ρ/20], since Ck²e^{−M̃^σ} < ρ/1000. The upper bound for ‖P(H₀+𝖵(s₁)−E)v‖ is e^{−c_\*M̃} up to powers of k, the lower bound is ρ/k₊^C. The contradiction needs M̃ ≫ m₀, which holds since M̃ ≥ M₀^{2/σ}. W is not assumed small here.
 
-**6.6.** (6.14)–(6.16) are correct. (6.17) is Cauchy's interlacing theorem for a compression to codimension 𝗋. The number n_T̂ changes at a zero of g by dim ker 𝖬, always in the same direction on (0,u_*] and always in the same direction on [−u_*,0). An interval on one side of 0 loses at most 𝗋 zeros, so (5.1) holds with 𝗇 = 2𝗋. **The number of flat modes (up to 2k+1) does not enter this defect.** In 6.7 it enters only the exceptional measure, as a factor 4(2k+1) in front of e^{−K}.
+**6.6.** (6.14)–(6.16) are correct. (6.17) is Cauchy's interlacing theorem for a compression to codimension 𝗋. The number n_T̂ changes at a zero of g by dim ker 𝖬, always in the same direction on (0,u_\*] and always in the same direction on [−u_\*,0). An interval on one side of 0 loses at most 𝗋 zeros, so (5.1) holds with 𝗇 = 2𝗋. **The number of flat modes (up to 2k+1) does not enter this defect.** In 6.7 it enters only the exceptional measure, as a factor 4(2k+1) in front of e^{−K}.
 
-**6.7.** The three ranges of |u| for T̂^{−1} (u_* ≤ |u| ≤ ρ; |u| ≤ min(u_*,|E|/(16πλ)); the rest of |u| ≤ u_*) cover |u| ≤ ρ. In the second one ‖ℛ‖ ≤ |E|/26, better than the |E|/4 that is needed. The final exponent is 6σ+0.02 = 0.0206 < 0.025. The exceptional measure is ≤ 2e^{−K/5} ≤ e^{−N^{2σ}} in the variable s; |u(s)| ≤ |s|, 1 ≤ ds/du ≤ 2.
+**6.7.** The three ranges of |u| for T̂^{−1} (u_\* ≤ |u| ≤ ρ; |u| ≤ min(u_\*,|E|/(16πλ)); the rest of |u| ≤ u_\*) cover |u| ≤ ρ. In the second one ‖ℛ‖ ≤ |E|/26, better than the |E|/4 that is needed. The final exponent is 6σ+0.02 = 0.0206 < 0.025. The exceptional measure is ≤ 2e^{−K/5} ≤ e^{−N^{2σ}} in the variable s; |u(s)| ≤ |s|, 1 ≤ ds/du ≤ 2.
 
 **Lemmas 5.1–5.3.** Correct. Constants recomputed: 1+2/31 ≤ 2, 3·64 = 192, log 192 = 5.26 ≤ 6, 30·6+2 = 182 ≤ 200. In 5.3 the chain of discs stays in r/2 < |u| < 3r/2, and q ≤ 52 because 16π = 50.3.
 
@@ -148,19 +148,19 @@ So for |E| ≥ e^{−K} all zeros of det T̂ in D(0,ρ) are real. Uniformity: on
 
 ### 4.0 The identity (6.8) as a commutator
 
-Identify f = Σf_{ac}ψ_a⊗𝖱ψ_{c} with the operator X = Σf_{ac}|ψ_a⟩⟨ψ_c| on ℓ²(Z). By (6.3) H^0_{t_*+s/2} becomes X ↦ h(t_*+s/2)X−Xh(t_*−s/2), and the flat modes are, up to sign, the rank one projections Π_a = |ψ_a⟩⟨ψ_a|. So the matrix element is tr(Π_a[h(t_*+s/2)Π_{a′}−Π_{a′}h(t_*−s/2)]). This is 0 for a ≠ a′, because each of the two terms contains Π_aΠ_{a′} = 0 (cyclicity of the trace), and ⟨ψ_a,(h(t_*+s/2)−h(t_*−s/2))ψ_a⟩ for a = a′. ∎
+Identify f = Σf_{ac}ψ_a⊗𝖱ψ_{c} with the operator X = Σf_{ac}|ψ_a⟩⟨ψ_c| on ℓ²(Z). By (6.3) H^0_{t_\*+s/2} becomes X ↦ h(t_\*+s/2)X−Xh(t_\*−s/2), and the flat modes are, up to sign, the rank one projections Π_a = |ψ_a⟩⟨ψ_a|. So the matrix element is tr(Π_a[h(t_\*+s/2)Π_{a′}−Π_{a′}h(t_\*−s/2)]). This is 0 for a ≠ a′, because each of the two terms contains Π_aΠ_{a′} = 0 (cyclicity of the trace), and ⟨ψ_a,(h(t_\*+s/2)−h(t_\*−s/2))ψ_a⟩ for a = a′. ∎
 
 ### 4.1 (A) Lemma 5.2 by an index function, without Hall's theorem and without the Q_j
 
 Assumptions and notation of Lemma 5.2. *Claim:* |F(u)| ≥ exp(−30KΞ−211K𝗇) on [−ρ/16,ρ/16] outside a set of measure ≤ (𝗇+1)ρe^{−K}.
 
-*Step 1.* For real v let S_g(v) = #{i : π_i ≤ v}, let S_f(v) be the number of zeros of f in [−u_*,v] (0 for v < −u_*), v ≤ u_*, and d = S_f−S_g. By (5.1) d(v′)−d(v) ≥ −𝗇 for v < v′. Let D(v) = sup_{v″≤v}d(v″). It is nondecreasing and ≥ 0, and d ≤ D ≤ d+𝗇. Its jump at x is ≤ max(0,d(x)−d(x−)) ≤ the multiplicity of x as a zero of f. So we can remove these jumps from the zeros of f. Let ζ_1,…,ζ_Q be the remaining zeros in [−u_*,u_*]; their counting function is S_f−D. Then
+*Step 1.* For real v let S_g(v) = #{i : π_i ≤ v}, let S_f(v) be the number of zeros of f in [−u_\*,v] (0 for v < −u_\*), v ≤ u_\*, and d = S_f−S_g. By (5.1) d(v′)−d(v) ≥ −𝗇 for v < v′. Let D(v) = sup_{v″≤v}d(v″). It is nondecreasing and ≥ 0, and d ≤ D ≤ d+𝗇. Its jump at x is ≤ max(0,d(x)−d(x−)) ≤ the multiplicity of x as a zero of f. So we can remove these jumps from the zeros of f. Let ζ_1,…,ζ_Q be the remaining zeros in [−u_\*,u_\*]; their counting function is S_f−D. Then
 
   S := S_g−(S_f−D) = D−d takes only the values 0,1,…,𝗇, and S(u_*) = P−Q ∈ [0,𝗇].
 
 *Step 2.* Put G(u) = ρ^{−(P−Q)}∏_i(u−π_i)/∏_j(u−ζ_j). Then Φ = FG is holomorphic in D(0,ρ). Integration by parts in ∫log|u−v|dS(v) gives
 
-  log|G(u)| = (P−Q)log(|u−u_*|/ρ)−∫_{−u_*}^{u_*}S(v)Re(1/(v−u))dv (principal value for real u).
+  log|G(u)| = (P−Q)log(|u−u_\*|/ρ)−∫_{−u_\*}^{u_\*}S(v)Re(1/(v−u))dv (principal value for real u).
 
 On |u| = ρ/2 the modulus is ≤ 𝗇(log(64/31)+2/31) ≤ 𝗇, and at u₁ it is ≤ 𝗇(log 64+2) ≤ 7𝗇. So |Φ| ≤ e^{Ξ+𝗇} in D(0,ρ/2) and |Φ(u₁)| ≥ e^{−Ξ−7𝗇}. By Lemma 5.1 |Φ| ≥ e^{−30K(Ξ+7𝗇)} on [−ρ/16,ρ/16] outside a set of measure ≤ ρe^{−K}.
 
@@ -170,7 +170,7 @@ On |u| = ρ/2 the modulus is ≤ 𝗇(log(64/31)+2/31) ≤ 𝗇, and at u₁ it 
 
 Proof. exp(∫_E dv/(v−u)) = |R(u)| with R = ∏(u−b_i)/(u−a_i) = 1−Σc_i/(u−a_i), c_i > 0, Σc_i = |E|. R increases between its poles. So {R > e^Λ} is a union of intervals (r_i,a_i), where the r_i are all the roots of R = e^Λ, and Vieta gives the measure |E|/(e^Λ−1). In the same way |{R < −e^Λ}| = |E|/(e^Λ+1). The sum is |E|/sinh Λ, and 1/R gives the same. ∎
 
-*Step 4.* For real |u| ≤ ρ/16 the first term of log|G| is ≤ 0, and the second is −Σ_{j=1}^{𝗇}p.v.∫_{E_j}dv/(v−u) with E_j = {v ∈ [−u_*,u_*] : S(v) ≥ j}. By Step 3 with Λ = K it is ≤ 𝗇K outside a set of measure ≤ 4𝗇u_*/sinh K ≤ 𝗇ρe^{−K}. So |F| = |Φ|/|G| ≥ exp(−30K(Ξ+7𝗇)−𝗇K). ∎
+*Step 4.* For real |u| ≤ ρ/16 the first term of log|G| is ≤ 0, and the second is −Σ_{j=1}^{𝗇}p.v.∫_{E_j}dv/(v−u) with E_j = {v ∈ [−u_\*,u_\*] : S(v) ≥ j}. By Step 3 with Λ = K it is ≤ 𝗇K outside a set of measure ≤ 4𝗇u_\*/sinh K ≤ 𝗇ρe^{−K}. So |F| = |Φ|/|G| ≥ exp(−30K(Ξ+7𝗇)−𝗇K). ∎
 
 The loss depends on Ξ and 𝗇 only. The number P of zeros of g does not appear.
 
@@ -178,9 +178,9 @@ The loss depends on Ξ and 𝗇 only. The number P of zeros of g does not appear
 
 Let |E| ≥ e^{−K}, ς = sgn E, 𝗐 = dim 𝖥_f.
 
-*Number of zeros in the disc.* The proof of (6.11) works for uG−E+τℛ(u), 0 ≤ τ ≤ 1, on |u| = u_*. So det 𝖲̂ has as many zeros in D(0,u_*) as ∏(ug_a−E). These are 𝗐, since |E/g_a| ≤ u_*/4.
+*Number of zeros in the disc.* The proof of (6.11) works for uG−E+τℛ(u), 0 ≤ τ ≤ 1, on |u| = u_\*. So det 𝖲̂ has as many zeros in D(0,u_\*) as ∏(ug_a−E). These are 𝗐, since |E/g_a| ≤ u_\*/4.
 
-*Number of real zeros.* Consider ς𝖬(u) = ςG−|E|/u+ςℛ(u)/u. Since ‖ℛ(0)‖ ≤ |E|/4, all its eigenvalues tend to −∞ for u → 0⁺. At u = u_* the same homotopy shows that n₊(ςG) of them are positive. So det 𝖬 has at least n₊(ςG) zeros in (0,u_*). In the same way all eigenvalues tend to +∞ for u → 0⁻, and n₋(ςG) are negative at −u_*; so there are at least n₋(ςG) zeros in (−u_*,0). The sum is 𝗐. **So all zeros in the disc are real, and there is equality everywhere.**
+*Number of real zeros.* Consider ς𝖬(u) = ςG−|E|/u+ςℛ(u)/u. Since ‖ℛ(0)‖ ≤ |E|/4, all its eigenvalues tend to −∞ for u → 0⁺. At u = u_\* the same homotopy shows that n₊(ςG) of them are positive. So det 𝖬 has at least n₊(ςG) zeros in (0,u_\*). In the same way all eigenvalues tend to +∞ for u → 0⁻, and n₋(ςG) are negative at −u_\*; so there are at least n₋(ςG) zeros in (−u_\*,0). The sum is 𝗐. **So all zeros in the disc are real, and there is equality everywhere.**
 
 *Counting.* For 0 < v < u_* with det 𝖬(v) ≠ 0 there are at least n₊(ς𝖬(v)) zeros in (0,v] and at least n₊(ςG)−n₊(ς𝖬(v)) in (v,u_*); so there is equality again. Hence the number of zeros of g in (v,v′] is n₊(ς𝖬(v′))−n₊(ς𝖬(v)) = |n_T̂(v′)−n_T̂(v)|, by Haynsworth's formula. With (6.17) this gives (5.1) with 𝗇 = 2𝗋. ∎
 
@@ -209,12 +209,12 @@ because uu′ ≤ u_*² = η₀|E|/(52C₁₃). This is at least the rate C₁�
 - *Which scales have a crossing.* For |E| ≥ ρ² none. For |E| < ρ² a crossing occurs only for t in ≤ 22N arcs of length ρ². For such t exactly one antidiagonal with |p−j₀| ≤ 5N is resonant: two of them would give ‖(p−p′)ω‖_𝕋 < 2ρ², but ‖jω‖_𝕋 ≥ cN^{−1.01} for 0 < |j| ≤ 10N. No diagonal is resonant, by (Φ). The text does not need the uniqueness separately; it is contained in (6.4), which is used in item 2 of (D1′).
 - *Step 1.* Q_L(y) ⊂ Q_N(x₀) gives |j−j₀| ≤ 2(N−L)+2L+M₀ ≤ 5N, so Lemma 4.4 (ii) applies. The gaps between the arcs are ≥ cN^{−1.01}. [V1, Lemma 6.2] uses the length of I only through |I| ≥ r/8, r = e^{−2γ₃M₀}/(4C_A), and |I| ≤ 2 in the covering; both hold. The exponent is 0.04+0.80+0.04 = 0.88 < 0.9.
 - *Step 2, (D2).* |n_i−p/2| ≤ (Υ+9)N/2 ≤ ΥN, since Υ ≥ 9. Proposition 6.1 applies because |s| < ρ² ≤ ρ/20 and |E| < ρ²; and N^{0.03} ≤ l₀^{0.9} = N^{0.086…}.
-- *Step 2, (D1′).* The four cases are exhaustive. Case 2 is Lemma 2.2 at the phase t_*, moved to t by |t−t_*| ≤ ρ² ≤ ½e^{−5γ₃m₀}; it needs κ ≥ cc₀N^{−1.01} ≥ e^{−6γ₃m₀} and |n₁+a+n₂+c−p| ≥ 1, both true. In Case 3 Lemma 4.1 at scale M₁ has exceptional measure e^{−N^{3σ}}, which beats e^{−N^{2σ}}. Cases 1 and 4 have ≤ m₀^{C₉}+Cm₀M₁ ≤ N^{4/5} sites.
+- *Step 2, (D1′).* The four cases are exhaustive. Case 2 is Lemma 2.2 at the phase t_\*, moved to t by |t−t_\*| ≤ ρ² ≤ ½e^{−5γ₃m₀}; it needs κ ≥ cc₀N^{−1.01} ≥ e^{−6γ₃m₀} and |n₁+a+n₂+c−p| ≥ 1, both true. In Case 3 Lemma 4.1 at scale M₁ has exceptional measure e^{−N^{3σ}}, which beats e^{−N^{2σ}}. Cases 1 and 4 have ≤ m₀^{C₉}+Cm₀M₁ ≤ N^{4/5} sites.
 - *Bookkeeping.* Step 1 excludes ≤ CN⁴e^{−N^{c₃/25}} ≤ ½e^{−N^σ}, as c₃/25 > 2σ. Step 2 excludes ≤ 22N·exp(−½N^{2σ}) ≤ ½e^{−N^σ}. The sum is the bound in (L)_N, **with the same σ and without a new constant**.
 - *Role of (1.1).* It makes W negligible at free sites, (4.0), at every scale, and it gives (6.6). Without it the arguments for case 2 of (D1′) and for (6.6) are not available.
 - *Start.* Lemma 4.2 covers M₂ ≤ M ≤ M₂^{2/ε}, and N > M₂^{2/ε} gives m₀ ≥ M₂². So all smaller scales that are used are covered.
 
-**Lemma 7.3.** For fixed U, n, E, M the exceptional set is open in (ω,φ,t), so the measure of its t-section is lower semicontinuous, and 𝒦_𝗊 is an intersection of closed sets (also over all U and E). 𝔉_M(𝔬) is closed in (ω,θ), so the same works for (F)_M. (2): 𝗊 ≥ max(M₂,2γ₃M₂^{2/ε}) with M₂ = C₁₆𝔡^{2/ε} gives the power 4/ε². The converse (𝗆 < ∞ ⇒ c₀ > 0, ω ∈ DC_*) and (3) are correct.
+**Lemma 7.3.** For fixed U, n, E, M the exceptional set is open in (ω,φ,t), so the measure of its t-section is lower semicontinuous, and 𝒦_𝗊 is an intersection of closed sets (also over all U and E). 𝔉_M(𝔬) is closed in (ω,θ), so the same works for (F)\_M. (2): 𝗊 ≥ max(M₂,2γ₃M₂^{2/ε}) with M₂ = C₁₆𝔡^{2/ε} gives the power 4/ε². The converse (𝗆 < ∞ ⇒ c₀ > 0, ω ∈ DC_\*) and (3) are correct.
 
 ## 6. Section 8 (special care (c))
 
@@ -223,14 +223,14 @@ because uu′ ≤ u_*² = η₀|E|/(52C₁₃). This is at least the rate C₁�
 **Proposition 8.1.**
 - (8.1), (8.2): M̃ ≈ (log 𝖶)^{1/2}, M₀ ≥ (log 𝖶)^{σ/4} ≥ (log N)^{25/σ}, σC₄ ≥ 100/24 > 4.
 - Step 1: the discriminant has ≤ 4N(2N+1)⁴ zeros because |n_i| ≤ 2N; with ≤ CN³ pairs (N′,y) this gives CN⁸/𝖶. See Finding 1.
-- Step 2, Case A: the frozen operator has the same phase difference φ, so it is H_t^U at t = θ₁+se₁ with |e₁| ∈ [1/5,5]. Case B: U is ≤ 1/𝖶 on the window and is dropped. (W1): Lemma 4.3 and Lemma 4.4 (i) with 𝔬 = 2e^{−M₀^{1/5}} ≤ δ′/2 ≤ |E₀|. (W2): (L)_{M̃} on ≤ 12 periods for strip sites; (F)_{M̃} with 𝔬 = δ′/2 for the others. The conditions on 𝔬 hold in both cases (I) and (II).
+- Step 2, Case A: the frozen operator has the same phase difference φ, so it is H_t^U at t = θ₁+se₁ with |e₁| ∈ [1/5,5]. Case B: U is ≤ 1/𝖶 on the window and is dropped. (W1): Lemma 4.3 and Lemma 4.4 (i) with 𝔬 = 2e^{−M₀^{1/5}} ≤ δ′/2 ≤ |E₀|. (W2): (L)\_{M̃} on ≤ 12 periods for strip sites; (F)_{M̃} with 𝔬 = δ′/2 for the others. The conditions on 𝔬 hold in both cases (I) and (II).
 - Step 3: E(ω₀) stays in |E| ≥ 5δ′/8. The sum CN³·N²·𝖶²·𝖶^{−1}e^{−(log 𝖶)³} is what is claimed.
 
 **8.2.** At most N^{4/5} bad sites against > N^{1−6ε}/50 disjoint annuli. Four applications of [V1, (5.2)] move by ≤ 4(M₄+1)+1 ≤ 5M₄. The distance to the eigenvalue E′ is ≤ CN^{1/2}e^{−1.25γ₃M₄} ≤ δ′_N/4. In the last step the exponent γ₃𝖶/8, up to lower order terms, beats γ₃𝖶/10.
 
 **8.3.** Energies |E| ≤ δ′_N need **no elimination of the energy**: they are compared with the single energy E = 0, since δ′_N ≤ 4exp(−(log N)^{5/σ}) is far below e^{−γM′−M′^b}, M′ ≈ (log N)^{2/σ}. So for small energies t is the random parameter with ω and φ fixed; for |E| ≥ δ′_N it is ω with θ fixed.
 
-**8.4.** For N ≥ N₀ and each i ≥ N: if the first alternative fails at N, then |ψ(y)| > exp(−γ₃i^{6ε}/4), so |E| > δ′_i by 8.3, and 8.2 gives the decay on 𝖶_i/2 ≤ |x| ≤ 2𝖶_i. These annuli overlap because 𝖶_{i+1} ≤ 4𝖶_i. N₀ depends on (ω,t,p), not on ψ or E. F_𝗊 is a Borel set: the projections are along the compact E-range of σ-compact sets. For every φ its section is a null set by Fubini, since the first part is null in ω for each t, the second in t for each ω.
+**8.4.** For N ≥ N₀ and each i ≥ N: if the first alternative fails at N, then |ψ(y)| > exp(−γ₃i^{6ε}/4), so |E| > δ′\_i by 8.3, and 8.2 gives the decay on 𝖶_i/2 ≤ |x| ≤ 2𝖶_i. These annuli overlap because 𝖶_{i+1} ≤ 4𝖶_i. N₀ depends on (ω,t,p), not on ψ or E. F_𝗊 is a Borel set: the projections are along the compact E-range of σ-compact sets. For every φ its section is a null set by Fubini, since the first part is null in ω for each t, the second in t for each ω.
 
 **8.5.**
 - (a) uses only the sets 𝐁_N(θ), which are controlled for each θ separately: hence "every θ, a.e. ω", for E ≠ 0. (c) uses also T_N, which is controlled for each ω separately: hence "a.e. (ω,t)". The different quantifiers are therefore right, and so is the exclusion of E = 0 in (a) (Remark (3)).
@@ -323,8 +323,8 @@ The text above was frozen at 12:36 UTC on 30 December 2026 (sha256 3b262bf4…3d
 1. The author's present file is identical with the audited one. The list of corrections has one item, and it is Finding 1.
 2. The internal reports on earlier drafts found no gap in Sections 6–8. I compared their lists of problems with the audited text: their points for these sections are repaired there.
 3. The internal reports on the text for general potentials go through the same arguments and also found no gap. One of their remarks applies here too. It is not from me:
-   *6.6 (optional).* The formula |F(u₁)| = |det 𝖲₁(u₁)| uses that T̂(u₁) is invertible. For |E| ≥ e^{−K} this is not said. It is true by (a) of 6.4, because u₁ ≥ ρ/32 > ρ/64 ≥ u_*.
-   *Text to add:* "T̂(u₁) is invertible by (6.10), (6.11), because u₁ ≥ ρ/32 is larger than u_* and u_m."
+   *6.6 (optional).* The formula |F(u₁)| = |det 𝖲₁(u₁)| uses that T̂(u₁) is invertible. For |E| ≥ e^{−K} this is not said. It is true by (a) of 6.4, because u₁ ≥ ρ/32 > ρ/64 ≥ u_\*.
+   *Text to add:* "T̂(u₁) is invertible by (6.10), (6.11), because u₁ ≥ ρ/32 is larger than u_\* and u_m."
 4. I did not find Findings 2–5 in these reports. (Three of them criticized other quantifiers in the same passages; those were changed.)
 5. P413 was changed again at 12:34 UTC (sha256 994fec4a…f707). Theorems 4 and 5 and the reference to 8.1–8.6 are as described in Finding 5; only date and hash have to be replaced.
 6. The author has a later text, `RESULT-ALL-ENERGIES-GENERAL-V.md` (11:44 UTC, not part of this audit; I read only its summary and its main theorem). It claims the result for more general potentials at fixed coupling. If the audited text is revised, item 4 of "Not settled" should mention it.

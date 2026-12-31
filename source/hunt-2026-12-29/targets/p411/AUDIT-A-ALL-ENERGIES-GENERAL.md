@@ -60,7 +60,7 @@ One finding lies outside Sections 1 to 4. In the Summary (Section 0 of the text)
 - *Case (A2), a not constant.* Then no relation between ϑ_ς and ϑ_{−ς} exists, and the offset 1 is right. *Case a constant:* then v is reflection symmetric by (A2), and the offset measures the distance to ϑ_{−ς} = −ϑ_ς+2a₀.
 
 **(c) Section 3.**
-- *Are the constants linked?* Yes, for any two centres with |e₀−e₀′| ≤ 3r_*. For the same type, c_ς−c′_ς ∈ jω+Z with |j| ≤ 14m, up to ε_m. In the symmetric case c_ς+c′_{−ς}+2a₀−c_r ∈ jω+Z, up to ε_m. The proof is a mass count at one common complex energy e₁; there y₊−y₋ ≥ 16η_m, while two unrelated zeros of the same type would force y₊−y₋ < 8η_m.
+- *Are the constants linked?* Yes, for any two centres with |e₀−e₀′| ≤ 3r_\*. For the same type, c_ς−c′\_ς ∈ jω+Z with |j| ≤ 14m, up to ε_m. In the symmetric case c_ς+c′_{−ς}+2a₀−c_r ∈ jω+Z, up to ε_m. The proof is a mass count at one common complex energy e₁; there y₊−y₋ ≥ 16η_m, while two unrelated zeros of the same type would force y₊−y₋ < 8η_m.
 - *For which phases does Prop. 3.4 hold?* On every line (x+se₁,y+se₂) with ¼ ≤ max|e_i| ≤ 4 the estimate holds for all s ∈ [0,1] for which |d| ≥ 𝔬 or the phase is outside 𝔉_M(𝔬), except for a set of measure ≤ exp(−M^{σ₀}). Here exp(−M^{ϱ₀}) ≤ 𝔬 ≤ 1 and |d| ≤ D_max. There is no condition on (x,y).
 - *With which constants?* M_* depends on v, ω and i only. The exponents close because (2+B₁)ϱ₁ = c_A/8 < c_A/4.
 
@@ -156,7 +156,7 @@ Let ξ be the solution of (h(θ)−e)ξ = 0 with (ξ(1),ξ(0)) = (−ψ̃(0),ψ�
 
 So |F| = |α₁β₂−α₂β₁| ≤ 2e^{|l₁−l₂|L+2C′m}. By (D1)
 
-  F_z+gF_e = −Σ_{n∈Λ}(v′(θ+nω)−g)[α₁α₂ψ̃²+(α₁β₂+α₂β₁)ψ̃ξ+β₁β₂ξ²](n).
+  F_z+gF_e = −Σ_{n∈Λ}(v′(θ+nω)−g)\[α₁α₂ψ̃²+(α₁β₂+α₂β₁)ψ̃ξ+β₁β₂ξ²](n).
 
 - *First term.* By the definition of g and ‖ψ̃‖ = 1 we have Σ_{n∈Z}(v′(θ+nω)−g)ψ̃(n)² = 0. So the sum over Λ equals minus the sum over n ∉ Λ, where |n| > 4m₂. By (D2) for |n| ≤ 8m₂ and by |ψ̃(n)| ≤ e^{−γ|n|/2} for |n| > 8m₂ it is ≤ Cm₂e^{−8γm₂+2C′m}. The term is ≤ e^{(l₁+l₂)L−8γm₂+5C′m}.
 - *Second and third term.* Since |ψ̃ξ| ≤ e^{2C′m} and Σ_Λξ² ≤ |Λ|e^{2max(l₁,l₂)L+2C′m}, both are ≤ e^{|l₁−l₂|L+5C′m}.
@@ -237,7 +237,7 @@ Theorem 1 (0) claims exactly what this delivers: boundedness of 𝗆(ω,·) for 
 7. *Discriminant on Σ* ((3.3), Lemma 4.1 (ii)). ζ₁−ζ₂ = ±(𝒩(e_a)−1+c₊−c₋) mod Z+ωZ up to 1.3e-6 (error of the count of eigenvalues), and ζ₁+ζ₂ = 2a(e_a)+c₊+c₋ mod Z+ωZ up to 4.3e-13.
 8. *Free two-particle operator* (Prop. 3.4), d = 0, 160 values of s, M ≤ 60. Off resonance the median residual decays to about 1e-8 and the share of bad s goes to 0. On x−y = 3ω with e = (1,1) the residual stays at about 0.06 for all s once M ≥ 40. On x+y = c_r+3ω with e = (1,−1) this happens only for the symmetric potential A′, not for B and C (which have no c_r; I took c_r = 0 there). So 𝔉_M(𝔬) has the right form.
 9. *Estimate (D3) above* (110 digits, six eigenpairs, four blocks each). Relative to e^{|Λ|L}, |F| is e^{−2min(l₁,l₂)L} up to a factor e^{±2.1}; |F_z+gF_e| is larger than e^{−2min(l₁,l₂)L} by a factor between e^{3} and e^{9}; |F_e| is between e² and e^{10}.
-10. *Products of eigenfunctions* (Finding 1). Pairs of eigenfunctions of h(x) and h(x+η) with the same maximum point, |n_a| ≤ 2800, for v = 4cos2πx and for B, two phases x each. The share of pairs with |e_a−e_b| > 0.1 is about one half for η = 10⁻², 0.8 percent for 10⁻³, and 0.1 to 0.4 percent for 10⁻⁴. So for small η most pairs have nearly equal energies. But the largest |e_a−e_b| is 1.92 to 1.98 for each of the three η. For v = 4cos2πx, A′ and B there is a phase x* such that for η = 10⁻², 10⁻⁴, 10⁻⁶, 10⁻⁸ eigenfunctions of h(x*−η/2) and h(x*+η/2) with maximum point 0 have energies that differ by 1.90 to 1.94. The corrected text of Finding 1 is confirmed: for every eigenfunction of h(x) with |n_a| ≤ 1000 there is one of h(x+η), η = 10⁻³, 10⁻⁴, 10⁻⁵, whose centre has distance ≤ 9 from n_a and whose energy differs from e_a by at most 19η (v = 4cos2πx and B, one phase x each).
+10. *Products of eigenfunctions* (Finding 1). Pairs of eigenfunctions of h(x) and h(x+η) with the same maximum point, |n_a| ≤ 2800, for v = 4cos2πx and for B, two phases x each. The share of pairs with |e_a−e_b| > 0.1 is about one half for η = 10⁻², 0.8 percent for 10⁻³, and 0.1 to 0.4 percent for 10⁻⁴. So for small η most pairs have nearly equal energies. But the largest |e_a−e_b| is 1.92 to 1.98 for each of the three η. For v = 4cos2πx, A′ and B there is a phase x\* such that for η = 10⁻², 10⁻⁴, 10⁻⁶, 10⁻⁸ eigenfunctions of h(x\*−η/2) and h(x\*+η/2) with maximum point 0 have energies that differ by 1.90 to 1.94. The corrected text of Finding 1 is confirmed: for every eigenfunction of h(x) with |n_a| ≤ 1000 there is one of h(x+η), η = 10⁻³, 10⁻⁴, 10⁻⁵, whose centre has distance ≤ 9 from n_a and whose energy differs from e_a by at most 19η (v = 4cos2πx and B, one phase x each).
 
 ## 9. Limits of this audit
 

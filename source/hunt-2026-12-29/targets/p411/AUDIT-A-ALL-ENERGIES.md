@@ -158,7 +158,7 @@ BK Theorem 5.1: I also went through its proof. Step (4) there needs the comment 
 
 - **6.1.** y_{p−a} ≡ ½−x_a, κ_a, (6.2)–(6.4) and the slopes g_a = ℰ′(x_a) follow from Sections 3 and 4 as stated. Lemma 3.2 is needed at the special phase t_*, where "a.e. x" would not be enough; this is why it is proved for every x ∈ 𝒟.
 - **(6.7)** uses Lemma 4.3 with W_k ∈ 𝒲, E = 0, j = p, |n₁+n₂−p| ≤ k/4 ≤ exp(m₀^σ/4). This is inside its hypotheses. It is also the reason why (L)_M must be formulated for all truncations.
-- **6.4–6.6** deliver exactly the hypotheses of Lemma 5.2: zeros of g real and in [−u_*,u_*]; u_* ≤ ρ/64; 𝗇 = 2𝗋; |F| ≤ e^Ξ on |u| = ρ/2; u₁ ∈ [ρ/32,ρ/16]. They also deliver those of Lemma 5.3 (u_m = e^{−K/4} ≤ ρ/64, F holomorphic for u_m/2 < |u| < ρ).
+- **6.4–6.6** deliver exactly the hypotheses of Lemma 5.2: zeros of g real and in [−u_\*,u_\*]; u_\* ≤ ρ/64; 𝗇 = 2𝗋; |F| ≤ e^Ξ on |u| = ρ/2; u₁ ∈ [ρ/32,ρ/16]. They also deliver those of Lemma 5.3 (u_m = e^{−K/4} ≤ ρ/64, F holomorphic for u_m/2 < |u| < ρ).
 - **Section 7.** Lemma 4.4 (ii) is used at M = M₀, L ≥ l₀ ≥ M₀^{1/ε_a}, with |j−j₀| ≤ 5N. Lemma 2.2 is used at scale m₀ with κ ≥ cc₀N^{−1.01} ≥ e^{−6γ₃m₀}. Lemma 4.1 is used at scale M₁. All conditions follow from (6.1), (7.2).
 - **Section 8** uses from my part only DC(1/𝗊), (Φ) with e^{−𝗊}, (F)_M and (L)_M for M ≥ 𝗊. By the remark at the end of Section 4 its constants are uniform on 𝒦_𝗊. The offset 𝔬 = δ′/2, resp. 2exp(−M₀^{1/5}), is admissible in both cases (I) and (II).
 - The author's correction of wording in 8.1, Step 1 ("for real ω, ω′ in this disc") was reported to me during the audit. It is right, lies outside my part and does not touch the interface.

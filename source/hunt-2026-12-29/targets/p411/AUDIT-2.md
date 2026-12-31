@@ -35,7 +35,7 @@ Then "outer measure" can be replaced by "Lebesgue measure" in Corollary 2, Propo
 
 **3. (Q5), line 63. Editorial.** BK (sa1) define deg 𝒜 as the smallest value of s·d (s inequalities of degree ≤ d) and read (deg 𝒜)^C as (2+deg 𝒜)^C. The object uses the sum of the degrees. Only the constant C′ changes.
 
-**4. Proposition 8.1, Step 2, line 398. Editorial.** (7.1)_{M₀} is listed but never used; only (7.2)_{M₀} and (7.1)_{M̃} are needed.
+**4. Proposition 8.1, Step 2, line 398. Editorial.** (7.1)\_{M₀} is listed but never used; only (7.2)\_{M₀} and (7.1)_{M̃} are needed.
 
 **5. Section 9.4, line 433. Editorial.** "The interval I_l ∋ ω" is not unique for ω = l/𝖶. Use half-open intervals here, or put these countably many ω into the null set.
 
@@ -135,7 +135,7 @@ So (Q5) is proved by BK together with the appendix.
 
 This replaces (Q5) by an elementary argument for sets given by one polynomial inequality.
 
-**Proposition.** Let 0 < c ≤ 1, 0 ≤ δ₀ ≤ 1 and ‖kω‖_𝕋 ≥ c|k|^{−1−δ₀} for all k ≠ 0. Let L ≥ 1 be an integer, x ∈ Z², θ ∈ R², and p(n) = ({θ₁+n₁ω},{θ₂+n₂ω}). Let Q be a real polynomial of degree ≤ D, D ≥ 1, and 𝒜 = {p ∈ [0,1]² : Q(p) ≥ 0}. If every segment in 𝒜 is shorter than η := min_{1≤|k|≤2L}‖kω‖_𝕋, then
+**Proposition.** Let 0 < c ≤ 1, 0 ≤ δ₀ ≤ 1 and ‖kω‖\_𝕋 ≥ c|k|^{−1−δ₀} for all k ≠ 0. Let L ≥ 1 be an integer, x ∈ Z², θ ∈ R², and p(n) = ({θ₁+n₁ω},{θ₂+n₂ω}). Let Q be a real polynomial of degree ≤ D, D ≥ 1, and 𝒜 = {p ∈ [0,1]² : Q(p) ≥ 0}. If every segment in 𝒜 is shorter than η := min_{1≤|k|≤2L}‖kω‖_𝕋, then
 
   #{n ∈ Q_L(x) : p(n) ∈ 𝒜} ≤ C D³c^{−3}L^{3/4+3δ₀}, C absolute.
 
@@ -174,7 +174,7 @@ This is the same conclusion, with no spectral subspace and no count of its dimen
 
 **B. (D2) from a published lemma.** BK Proposition 10.1 (quoted there from Bourgain's work) can be applied to A = T^⊤T on S = Q_L(y) with δ₁ = 2, δ₂ = 1, D₀ = L^{4/5}+1, B₁ = C, B₂ = 2e^{2γ₃M₀}, B₃ = e^{2M̃}, ϰ = e^{−2L^{0.9}}.
 
-- Its condition (2) follows from (7.2)_{M₀} and item A1, its condition (3) from (7.1)_{M̃} on the four unit intervals of [−2,2].
+- Its condition (2) follows from (7.2)\_{M₀} and item A1, its condition (3) from (7.1)_{M̃} on the four unit intervals of [−2,2].
 - It gives ‖(H(s)−𝖤(s))u‖ ≥ e^{−L^{0.9}}‖u‖ outside a set of measure ≤ exp(−cL^{0.1}/M̃) ≤ exp(−cL^{0.06}).
 - Summed over 9N³ squares this is ≤ e^{−N^σ}, because 0.06c₃ = 0.0058 > σ = 0.0032.
 

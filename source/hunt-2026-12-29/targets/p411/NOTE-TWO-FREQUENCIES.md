@@ -59,7 +59,7 @@ where the supremum is over all Borel functions f: R → C with |f| ≤ 1. With f
 
 [|⟨δ_m,e^{−itH}χ_K(H)δ_n⟩| ≤ 1, so its square is not larger than the number itself, and ‖(1+|m|)^{q/2}e^{−itH}χ_K(H)φ‖ ≤ Σ_n|φ(n)|‖(1+|m|)^{q/2}e^{−itH}χ_K(H)δ_n‖ ≤ Σ_n|φ(n)|(C_qC_*exp(2|n|^{100c}))^{1/2}.] If K = R, all moments of a wave packet that starts in φ are bounded in time.
 
-**Lyapunov exponent.** Let v have a bounded holomorphic extension to |Im z| < h_*. For e ∈ C and |Im z| < h_* let A_e(z) = [[e−v(z),−1],[1,0]] and, for α ∈ R, M_n(z,e) = A_e(z+(n−1)α)⋯A_e(z). For α irrational put
+**Lyapunov exponent.** Let v have a bounded holomorphic extension to |Im z| < h_\*. For e ∈ C and |Im z| < h_\* let A_e(z) = [[e−v(z),−1],[1,0]] and, for α ∈ R, M_n(z,e) = A_e(z+(n−1)α)⋯A_e(z). For α irrational put
 
   L_n(e,y) = n^{−1}∫₀¹log‖M_n(x+iy,e)‖dx, L(e,y) = lim_nL_n(e,y) = inf_nL_n(e,y), L(e) = L(e,0).
 
@@ -73,7 +73,7 @@ The complement of 𝓔₊(ω) is the image of {(e₁,e₂) ∈ Σ₁×Σ₂ : L�
 
 ## 2. Results
 
-**Theorem 1.** Let v₁, v₂ be real analytic and 1-periodic, h₀ as in Section 1, C_int ≥ 1. There are numbers ε₀(ω,δ) ∈ (0,1), ω ∈ 𝖣, δ ∈ (0,1], with the following property. Let θ ∈ R², U ∈ 𝒰_∞(C_int), W ∈ 𝒜(h₀), δ ∈ (0,1]. Then for a.e. ω ∈ 𝖣 with sup|U|+‖W‖_{h₀} ≤ ε₀(ω,δ) the operator H_{ω,θ,U,W} is localized in
+**Theorem 1.** Let v₁, v₂ be real analytic and 1-periodic, h₀ as in Section 1, C_int ≥ 1. There are numbers ε₀(ω,δ) ∈ (0,1), ω ∈ 𝖣, δ ∈ (0,1], with the following property. Let θ ∈ R², U ∈ 𝒰_∞(C_int), W ∈ 𝒜(h₀), δ ∈ (0,1]. Then for a.e. ω ∈ 𝖣 with sup|U|+‖W‖\_{h₀} ≤ ε₀(ω,δ) the operator H_{ω,θ,U,W} is localized in
 
   𝓘_δ(ω) = {E ∈ R : dist(E,R∖𝓔₊(ω)) ≥ δ}  (𝓘_δ(ω) = R if 𝓔₊(ω) = R),
 
@@ -93,11 +93,11 @@ In particular, if L₁ > 0 on Σ₁(ω) and L₂ > 0 on Σ₂(ω), then *all ene
 
 Theorem 1 follows from two theorems. The first one contains the two-particle part. It says that a large deviation estimate on lines parallel to the axes for the operator *without* interaction implies localization *with* small interaction. The second one says that this estimate is true.
 
-**Hypothesis (LD₂).** Let ω ∈ R², let 𝓔 ⊂ [−E_max,E_max] be compact, γ > 0, M_* ≥ 1. (LD₂) holds for (ω,𝓔) with the constants (γ,M_*) if for all integers M ≥ M_*, all E ∈ 𝓔, θ ∈ R² and i ∈ {1,2} the following is true: for all t ∈ [0,1] outside a set of measure ≤ e^{−M^{1/2}} there is a real function g on Z² with
+**Hypothesis (LD₂).** Let ω ∈ R², let 𝓔 ⊂ [−E_max,E_max] be compact, γ > 0, M_\* ≥ 1. (LD₂) holds for (ω,𝓔) with the constants (γ,M_\*) if for all integers M ≥ M_\*, all E ∈ 𝓔, θ ∈ R² and i ∈ {1,2} the following is true: for all t ∈ [0,1] outside a set of measure ≤ e^{−M^{1/2}} there is a real function g on Z² with
 
   supp g ⊂ Q_M(0), ‖(H_{ω,θ+t𝐞_i,0,0}−E)g−δ₀‖ ≤ e^{−γM}, ‖g‖ ≤ ¼e^{M^{0.95}}.
 
-**Theorem 5 (reduction).** Let v₁,v₂,h₀,C_int be as above, let Ω₀ ⊂ 𝖣_* be any set, and for every ω ∈ Ω₀ let 𝓔(ω) ⊂ [−E_max,E_max] be a compact set such that (LD₂) holds for (ω,𝓔(ω)) with some constants, which may depend on ω. Then there is a function ε₀: Ω₀ → (0,1) such that for all θ ∈ R², U ∈ 𝒰_∞(C_int), W ∈ 𝒜(h₀) and for a.e. ω ∈ Ω₀ with sup|U|+‖W‖_{h₀} ≤ ε₀(ω) the operator H_{ω,θ,U,W} is localized in the interior of 𝓔(ω), and (DL) holds in every compact subset K of the interior of 𝓔(ω) with an exponent that depends only on C_int. For given U, W and a.e. such ω this holds also for a.e. θ. The exceptional null set of ω depends on θ, U, W, but not on K.
+**Theorem 5 (reduction).** Let v₁,v₂,h₀,C_int be as above, let Ω₀ ⊂ 𝖣_\* be any set, and for every ω ∈ Ω₀ let 𝓔(ω) ⊂ [−E_max,E_max] be a compact set such that (LD₂) holds for (ω,𝓔(ω)) with some constants, which may depend on ω. Then there is a function ε₀: Ω₀ → (0,1) such that for all θ ∈ R², U ∈ 𝒰_∞(C_int), W ∈ 𝒜(h₀) and for a.e. ω ∈ Ω₀ with sup|U|+‖W‖\_{h₀} ≤ ε₀(ω) the operator H_{ω,θ,U,W} is localized in the interior of 𝓔(ω), and (DL) holds in every compact subset K of the interior of 𝓔(ω) with an exponent that depends only on C_int. For given U, W and a.e. such ω this holds also for a.e. θ. The exceptional null set of ω depends on θ, U, W, but not on K.
 
 **Theorem 6.** Let ω₁, ω₂ ∈ DC_♯ and let 𝓔 ⊂ 𝓔₊(ω)∩[−E_max,E_max] be compact. Then (LD₂) holds for (ω,𝓔) with some constants (γ,M_*).
 
@@ -108,11 +108,11 @@ Theorem 5 is proved in Part I (Sections 4–9) and Section 10, Theorem 6 in Sect
 I read each of these in the version named here.
 
 - **(Q6)** A. Avila, *Global theory of one-frequency Schrödinger operators I*, arXiv:0905.3902v1 (25 May 2009), Section 1.3. Let α be irrational. The Lyapunov exponent is a continuous function of the analytic cocycle (quoted there from Bourgain–Jitomirskaya and Jitomirskaya–Koslover–Schulteis). y ↦ L(e,y) is convex, and for real e it is even (Remark 3).
-- **(Q7)** M. Goldstein, W. Schlag, *Fine properties of the integrated density of states and a quantitative separation property of the Dirichlet eigenvalues*, arXiv:math-ph/0501005v2 (27 Sep 2005), formulas (3.2), (3.8), (4.1), (4.4), Proposition 4.3, Corollaries 3.6, 4.4. Let α ∈ DC_♯, and let 𝖪 ⊂ C×(−h_*,h_*) be compact with L(e,y) > 0 on 𝖪. There are C₀ ≥ 1, A₀ ≥ 1 such that with K_n = C₀(log(n+2))^{A₀} for all n ≥ 1 and (e,y) ∈ 𝖪:
+- **(Q7)** M. Goldstein, W. Schlag, *Fine properties of the integrated density of states and a quantitative separation property of the Dirichlet eigenvalues*, arXiv:math-ph/0501005v2 (27 Sep 2005), formulas (3.2), (3.8), (4.1), (4.4), Proposition 4.3, Corollaries 3.6, 4.4. Let α ∈ DC_♯, and let 𝖪 ⊂ C×(−h_\*,h_\*) be compact with L(e,y) > 0 on 𝖪. There are C₀ ≥ 1, A₀ ≥ 1 such that with K_n = C₀(log(n+2))^{A₀} for all n ≥ 1 and (e,y) ∈ 𝖪:
 
   (F1) log‖M_n(x+iy,e)‖ ≤ nL(e,y)+K_n for all x ∈ R, and L(e,y) ≤ L_n(e,y) ≤ L(e,y)+K_n/n;
   (F2) |{x ∈ [0,1] : log‖M_n(x+iy,e)‖ < nL(e,y)−H}| ≤ C₀e^{−H/C₀} for all H ≥ K_n;
-  (F3) if e is real and (e,0) ∈ 𝖪, then |{x ∈ [0,1] : log|det(h_{v,α}(x)|_{[1,n]}−e)| < nL(e)−H}| ≤ C₀exp(−H/K_n) for all H ≥ K_n. Here h|_{[1,n]} is the restriction to ℓ²({1,…,n}) with Dirichlet boundary conditions.
+  (F3) if e is real and (e,0) ∈ 𝖪, then |{x ∈ [0,1] : log|det(h_{v,α}(x)|\_{[1,n]}−e)| < nL(e)−H}| ≤ C₀exp(−H/K_n) for all H ≥ K_n. Here h|_{[1,n]} is the restriction to ℓ²({1,…,n}) with Dirichlet boundary conditions.
 
   [*Conventions.* Their operator is −φ(n+1)−φ(n−1)+V(x+nα)φ(n). We apply their results with V = −v and the energy −e; then the transfer matrices are the same, and the determinants agree up to the sign. For small n the estimates (F1), (F2) are trivial if C₀ is large. For (F3) and n ≤ n₀: D_n(x,e) = det(e−h_{v,α}(x)|_{[1,n]}) is continuous in (x,e) and, for fixed e with L(e) > 0, real analytic and not identically 0 in x (see below). By compactness there are k ≥ 1 and τ > 0 such that for all e with (e,0) ∈ 𝖪, all x ∈ [0,1] and n ≤ n₀ one of the numbers |∂_x^jD_n(x,e)|, 0 ≤ j ≤ k, is ≥ τ. So |{x ∈ [0,1] : |D_n(x,e)| < s}| ≤ Cs^{1/k} for 0 < s ≤ 1, uniformly in e, and (F3) holds for n ≤ n₀ if C₀ is large. (F2) is their (4.1). It is also Theorem 7.1 in M. Goldstein, W. Schlag, *Hölder continuity of the integrated density of states for quasiperiodic Schrödinger equations and averages of shifts of subharmonic functions*, Preprint ESI 845, Vienna (23 February 2000), where the estimate for sums of shifts, (3.31) in arXiv:math-ph/0501005v2, is Theorem 3.8, and L_n−L ≤ C/n on compact intervals on which L is bounded below is Theorem 5.1. (A paper with this title appeared in Ann. of Math. 154 (2001); I read the preprint.) A short derivation of (F2) with uniform constants is given below.
 
@@ -120,13 +120,13 @@ I read each of these in the version named here.
 
   *(F2) with uniform constants.* Let 𝖪 be as above, γ = min_𝖪L > 0. There are d > 0, B ≥ 1 with log‖A_e(z)‖ ≤ B for (e,y) ∈ 𝖪, |Im z−y| ≤ d. The functions u_n = n^{−1}log‖M_n(·+iy,e)‖ are subharmonic with 0 ≤ u_n ≤ B in |Im z| < d, so their formula (3.31) (deviations of sums Σ_{j≤k}u_n(x+jα)) holds for all of them with the same constants. As |u_n(x+α)−u_n(x)| ≤ 2B/n, an average over ⌊δn/(4B)⌋ shifts gives |{x ∈ [0,1] : |u_n(x)−∫u_n| > δ}| ≤ exp(−c(δ)n) for n ≥ n(δ), uniformly on 𝖪. By Dini's theorem L_n ≤ L+γ/100 on 𝖪 for n = 2^k large, and by subadditivity L_n ≤ L+γ/50 for all large n. Let first C(log N)^A ≤ H ≤ cN and ℓ = ⌈c₀H⌉ with a small constant c₀. The avalanche principle (their Proposition 3.3) applies to blocks of length ℓ outside a set of measure ≤ 4Ne^{−cℓ}; there log‖M_N‖ is, up to O(ℓ), a difference of two sums of shifts of ℓ^{−1}log‖M_{2ℓ}‖ and ℓ^{−1}log‖M_ℓ‖ (as in their (4.3)). The mean of this difference is N(2L_{2ℓ}−L_ℓ). If we integrate the identity over x (on the exceptional set all terms are ≤ CN), we get N(2L_{2ℓ}−L_ℓ) ≥ NL_N−Cℓ ≥ NL−Cℓ. So (3.31) for the two sums gives (F2) for these H. For cN < H ≤ NL we use H = cN and change the constant; for H > NL the set in (F2) is empty, because log‖M_N‖ ≥ 0.
 
-  *(F1) with uniform constants.* By (Q6) there is d₀ ∈ (0,d] such that 𝖪′ = {(e,y+y′) : (e,y) ∈ 𝖪, |y′| ≤ d₀} is a compact subset of C×(−h_*,h_*) with L > 0 on 𝖪′. We use the identity of the avalanche principle for 𝖪′ in place of 𝖪, with ℓ ≍ (log N)^A such that the exceptional set has measure ≤ N^{−10}. Integration over x gives |L_N−(2L_{2ℓ}−L_ℓ)| ≤ Cℓ/N. If ℓ is chosen for N², the same is true with this ℓ for all N′ ∈ [N,N²]. So |L_N−L_{N′}| ≤ C(log N)^A/N, and summation over N, N², N⁴, … gives 0 ≤ L_N−L ≤ C(log N)^A/N on 𝖪′. This is the second half of (F1). By the identity and (3.31), log‖M_N(x+iy,e)‖ ≤ NL(e,y)+C(log N)^A for every (e,y) ∈ 𝖪′ and all x ∈ [0,1] outside a set of measure ≤ 2N^{−10}. Now let (e,y) ∈ 𝖪, x ∈ R, N ≥ 2/d₀, and let 𝔇 be the disc with centre x+iy and radius 1/N. As log‖M_N(·,e)‖ is subharmonic and ≤ BN,
+  *(F1) with uniform constants.* By (Q6) there is d₀ ∈ (0,d] such that 𝖪′ = {(e,y+y′) : (e,y) ∈ 𝖪, |y′| ≤ d₀} is a compact subset of C×(−h_\*,h_\*) with L > 0 on 𝖪′. We use the identity of the avalanche principle for 𝖪′ in place of 𝖪, with ℓ ≍ (log N)^A such that the exceptional set has measure ≤ N^{−10}. Integration over x gives |L_N−(2L_{2ℓ}−L_ℓ)| ≤ Cℓ/N. If ℓ is chosen for N², the same is true with this ℓ for all N′ ∈ [N,N²]. So |L_N−L_{N′}| ≤ C(log N)^A/N, and summation over N, N², N⁴, … gives 0 ≤ L_N−L ≤ C(log N)^A/N on 𝖪′. This is the second half of (F1). By the identity and (3.31), log‖M_N(x+iy,e)‖ ≤ NL(e,y)+C(log N)^A for every (e,y) ∈ 𝖪′ and all x ∈ [0,1] outside a set of measure ≤ 2N^{−10}. Now let (e,y) ∈ 𝖪, x ∈ R, N ≥ 2/d₀, and let 𝔇 be the disc with centre x+iy and radius 1/N. As log‖M_N(·,e)‖ is subharmonic and ≤ BN,
 
     log‖M_N(x+iy,e)‖ ≤ (N²/π)∬_𝔇log‖M_N(x′+iy′,e)‖dx′dy′ ≤ sup_{|y′−y|≤1/N}N·L(e,y′)+C(log N)^A+(N²/π)(2/N)(2N^{−10})BN.
 
   L(e,·) is convex with values in [0,B] for |y′−y| ≤ d₀. So |L(e,y′)−L(e,y)| ≤ (2B/d₀)|y′−y| for |y′−y| ≤ d₀/2, and the right side is ≤ NL(e,y)+C(log N)^A. This is the first half of (F1).
 
-  *The determinants do not vanish identically.* Let D_n(x) = det(e−h_{v,α}(x)|_{[1,n]}), D₀ = 1. If D_n ≡ 0 for some n ≥ 1, then det M_n = 1 gives D_{n−1}(x)D_{n−1}(x+α) = 1 for all x (up to a translation of x), so D_{n−1} has the periods 1 and 2α, and D_{n−1} ≡ ±1. Then M_{n+1} maps (1,0)^⊤ to ±(1,0)^⊤ for all x, all M_{k(n+1)} are triangular with diagonal entries of modulus 1, and L(e) = 0.]
+  *The determinants do not vanish identically.* Let D_n(x) = det(e−h_{v,α}(x)|\_{[1,n]}), D₀ = 1. If D_n ≡ 0 for some n ≥ 1, then det M_n = 1 gives D_{n−1}(x)D_{n−1}(x+α) = 1 for all x (up to a translation of x), so D_{n−1} has the periods 1 and 2α, and D_{n−1} ≡ ±1. Then M_{n+1} maps (1,0)^⊤ to ±(1,0)^⊤ for all x, all M_{k(n+1)} are triangular with diagonal entries of modulus 1, and L(e) = 0.]
 
 *Other texts that are mentioned.* [BK] is J. Bourgain, I. Kachkovskiy, *Anderson localization for two interacting quasiperiodic particles*, arXiv:1811.09692v2 (24 Dec 2018), which I read. [GP2] is `NOTE-GENERAL-POTENTIALS-2.md`, see above. [BGS] and [JLS] are described in Section 14.
 
@@ -138,11 +138,11 @@ In Part I, C, c denote positive constants that depend only on v₁, v₂, h₀, 
 
 ## 4. Proof of Theorem 5: first reductions
 
-(i) H_{ω,θ,U,W} is 1-periodic in ω₁ and in ω₂. Also 𝖣_*+l = 𝖣_* for l ∈ Z². [(A1) is invariant. If P(ω) = a₀ω₁ω₂+a₁ω₁+a₂ω₂+a₃, then P(ω+l) = a₀ω₁ω₂+(a₁+a₀l₂)ω₁+(a₂+a₀l₁)ω₂+(a₃+a₁l₁+a₂l₂+a₀l₁l₂). The four coefficients are integers; they are not all 0 if (a₀,a₁,a₂,a₃) ≠ 0, and their moduli are ≤ 4(1+|l|)²𝗁. So (A2) holds for ω+l with a smaller constant.] So we may treat the parts Ω₀∩(l+[0,1)²), l ∈ Z², separately, and after a translation (with 𝓔(ω+l) in place of 𝓔(ω)) Ω₀ ⊂ [0,1)²; the function ε₀ is then defined on each part, and the countably many exceptional null sets are united.
+(i) H_{ω,θ,U,W} is 1-periodic in ω₁ and in ω₂. Also 𝖣_\*+l = 𝖣_\* for l ∈ Z². [(A1) is invariant. If P(ω) = a₀ω₁ω₂+a₁ω₁+a₂ω₂+a₃, then P(ω+l) = a₀ω₁ω₂+(a₁+a₀l₂)ω₁+(a₂+a₀l₁)ω₂+(a₃+a₁l₁+a₂l₂+a₀l₁l₂). The four coefficients are integers; they are not all 0 if (a₀,a₁,a₂,a₃) ≠ 0, and their moduli are ≤ 4(1+|l|)²𝗁. So (A2) holds for ω+l with a smaller constant.] So we may treat the parts Ω₀∩(l+[0,1)²), l ∈ Z², separately, and after a translation (with 𝓔(ω+l) in place of 𝓔(ω)) Ω₀ ⊂ [0,1)²; the function ε₀ is then defined on each part, and the countably many exceptional null sets are united.
 
-(ii) If (LD₂) holds with the constants (γ,M_*), then it holds with (γ′,M_*′) if γ′ ≤ γ, M_*′ ≥ M_*. So Ω₀ = ∪_{i≥2}Ω₀^{(i)}, where Ω₀^{(i)} is the set of all ω ∈ Ω₀ for which (LD₂) holds for (ω,𝓔(ω)) with γ = 2/i and some M_* = M_*(ω). Suppose that Theorem 5 holds for every Ω₀^{(i)} with a function ε₀^{(i)}. Put ε₀(ω) = ε₀^{(i)}(ω) for the smallest i with ω ∈ Ω₀^{(i)}. For given θ, U, W the exceptional ω lie in the union of the exceptional null sets for the Ω₀^{(i)}. So Theorem 5 holds for Ω₀.
+(ii) If (LD₂) holds with the constants (γ,M_\*), then it holds with (γ′,M_\*′) if γ′ ≤ γ, M_\*′ ≥ M_\*. So Ω₀ = ∪_{i≥2}Ω₀^{(i)}, where Ω₀^{(i)} is the set of all ω ∈ Ω₀ for which (LD₂) holds for (ω,𝓔(ω)) with γ = 2/i and some M_\* = M_\*(ω). Suppose that Theorem 5 holds for every Ω₀^{(i)} with a function ε₀^{(i)}. Put ε₀(ω) = ε₀^{(i)}(ω) for the smallest i with ω ∈ Ω₀^{(i)}. For given θ, U, W the exceptional ω lie in the union of the exceptional null sets for the Ω₀^{(i)}. So Theorem 5 holds for Ω₀.
 
-**From now on Ω₀ ⊂ 𝖣_*∩[0,1)², and (LD₂) holds for all ω ∈ Ω₀ with constants (2γ₃,M_*(ω)), where γ₃ ∈ (0,1) is fixed.**
+**From now on Ω₀ ⊂ 𝖣_\*∩[0,1)², and (LD₂) holds for all ω ∈ Ω₀ with constants (2γ₃,M_\*(ω)), where γ₃ ∈ (0,1) is fixed.**
 
 ## 5. Good sites
 
@@ -267,7 +267,7 @@ Now put ε₁ = min(c₃ε_a/2, σ²/12). It depends only on C_int.
 
 **Proposition 7.2.** For every ω ∈ Ω₀ there is an integer M₂(ω), independent of U and W, such that: if sup|U|+‖W‖_{h₀} ≤ exp(−2γ₃(M₂(ω)^{1/ε₁}+1)), then (7.1)_M and (7.2)_M hold for all M ≥ M₂(ω).
 
-**Proof.** By Lemma 7.1 it is enough to prove (7.1)_M. Let M₂ = M₂(ω) ≥ M_*(ω) be so large that all conditions "M large", "N large" below, which may depend on ω, hold for M, N ≥ M₂.
+**Proof.** By Lemma 7.1 it is enough to prove (7.1)\_M. Let M₂ = M₂(ω) ≥ M_\*(ω) be so large that all conditions "M large", "N large" below, which may depend on ω, hold for M, N ≥ M₂.
 
 *Small scales M₂ ≤ M ≤ M₂^{1/ε₁}+1.* By (5.3) the site n at the phase θ+t𝐞_i corresponds to the site 0 at the phase (θ+n∘ω)+t𝐞_i with the interaction U(n+·). By (5.5), 𝒥_{M,γ₃}(0;H_{ω,θ+n∘ω+t𝐞_i,0,0},E) ≤ ¼e^{−2γ₃M} for t ∈ [0,1] outside a set of measure ≤ e^{−M^{1/2}} ≤ e^{−M^σ}. As sup|U|+sup|W| ≤ e^{−2γ₃M}, Lemma 5.2 shows that n is M-good for these t.
 
@@ -277,7 +277,7 @@ Now put ε₁ = min(c₃ε_a/2, σ²/12). It depends only on C_int.
 
 By the choice of ε₁, for N large: M₀^{1/ε_a} ≤ l₀, M₀ ≤ M̃ ≤ N^{c₃/25}, N ≤ exp(M₀^σ/20).  (7.4)
 
-[ε₁/ε_a ≤ c₃/2; 2ε₁/σ ≤ σ/6 = c₃/180.] Since σ < 1, the last inequality in (7.4) gives M₀ ≥ C₇log(2N+3) for N large, as Lemma 6.2 requires; and ε₁ ≤ c₃ε_a/2 < c₃/2, as Lemma 6.3 requires. Fix E, θ, i and a site x₀ (the n of (7.1)_N). Let H(s) = H_{ω,θ+s𝐞_i,U,W}, 𝖤(s) = E, s ∈ I = [0,1], and ρ₀ = h₀/8. Let S = Q_L(y) ⊂ Q_N(x₀), l₀ ≤ L ≤ N. We check the assumptions of Lemma 6.2. For s ∈ D(s₀,ρ₀), s₀ ∈ I, we have |Im s| < h₀, so the potential is holomorphic in s and bounded by C on D(s₀,ρ₀). (W1) holds with 𝔪 = L^{4/5} by (7.2)_{M₀} and (5.1) with V′ = V. (W2): by (7.1)_{M̃} the set of s ∈ I for which some site n ∈ Q_N(x₀) is not M̃-good for (H(s),E) has measure ≤ (2N+1)²e^{−M̃^σ} ≤ (2N+1)²e^{−M₀²} < e^{−4γ₃M₀}. So Lemma 6.2 with K = L^{1/25} gives: outside a set of measure ≤ 40e^{−L^{1/25}}
+[ε₁/ε_a ≤ c₃/2; 2ε₁/σ ≤ σ/6 = c₃/180.] Since σ < 1, the last inequality in (7.4) gives M₀ ≥ C₇log(2N+3) for N large, as Lemma 6.2 requires; and ε₁ ≤ c₃ε_a/2 < c₃/2, as Lemma 6.3 requires. Fix E, θ, i and a site x₀ (the n of (7.1)\_N). Let H(s) = H_{ω,θ+s𝐞_i,U,W}, 𝖤(s) = E, s ∈ I = [0,1], and ρ₀ = h₀/8. Let S = Q_L(y) ⊂ Q_N(x₀), l₀ ≤ L ≤ N. We check the assumptions of Lemma 6.2. For s ∈ D(s₀,ρ₀), s₀ ∈ I, we have |Im s| < h₀, so the potential is holomorphic in s and bounded by C on D(s₀,ρ₀). (W1) holds with 𝔪 = L^{4/5} by (7.2)\_{M₀} and (5.1) with V′ = V. (W2): by (7.1)_{M̃} the set of s ∈ I for which some site n ∈ Q_N(x₀) is not M̃-good for (H(s),E) has measure ≤ (2N+1)²e^{−M̃^σ} ≤ (2N+1)²e^{−M₀²} < e^{−4γ₃M₀}. So Lemma 6.2 with K = L^{1/25} gives: outside a set of measure ≤ 40e^{−L^{1/25}}
 
   ‖(H(s)−E)u‖ ≥ exp(−C₇L^{1/25}L^{4/5}M̃)‖u‖ ≥ e^{−L^{0.9}}‖u‖ for all u supported in S,
 
@@ -295,7 +295,7 @@ By the choice of ε₁, σC₄ ≥ 3, so M^σ ≥ (log 𝖶)³. Further M̃ ≤ 
 
   𝖶^{−1/2} ≤ ¼exp(−γ_{M′}M′−M′^b) for M′ ∈ {M₀,M̃}.  (8.1)
 
-**Truncated boxes.** Let ṽ_i, W̃ be the Fourier partial sums of v_i, W with frequencies |k_i| ≤ N². They are real, and |v_i−ṽ_i|+|W−W̃| ≤ Ce^{−cN²} on R, R². For N′ ∈ [N/2,N] let H̃^{(N′)}_{ω,θ} be the restriction (Dirichlet) of the operator with ṽ_i, W̃ in place of v_i, W, and with the given U, to ℓ²(Q_{N′}(0)). Let E_j^{N′}(ω,θ), 1 ≤ j ≤ (2N′+1)², be its eigenvalues in nondecreasing order, with multiplicity. They are continuous functions of (ω,θ) ∈ R²×R², and |E_j^{N′}| ≤ C.
+**Truncated boxes.** Let ṽ_i, W̃ be the Fourier partial sums of v_i, W with frequencies |k_i| ≤ N². They are real, and |v_i−ṽ_i|+|W−W̃| ≤ Ce^{−cN²} on R, R². For N′ ∈ [N/2,N] let H̃^{(N′)}\_{ω,θ} be the restriction (Dirichlet) of the operator with ṽ_i, W̃ in place of v_i, W, and with the given U, to ℓ²(Q_{N′}(0)). Let E_j^{N′}(ω,θ), 1 ≤ j ≤ (2N′+1)², be its eigenvalues in nondecreasing order, with multiplicity. They are continuous functions of (ω,θ) ∈ R²×R², and |E_j^{N′}| ≤ C.
 
 **The frequency that is varied.** For x ∈ Z² let i(x) = 1 if |x₁| = |x|, and i(x) = 2 otherwise; so |x_{i(x)}| = |x|. For ω ∈ R², i ∈ {1,2} and s ∈ R let ω[i,s] be the point ω with the i-th coordinate replaced by s.
 
@@ -311,9 +311,9 @@ and F_N = 𝒵_N∪∪_{N′,j,x}𝐁^♭[N′,j,x]. For a set F ⊂ [0,1)²×[0
 (i) F_N is a Borel set, and |F_N(θ)| ≤ N^{−2} for every θ ∈ [0,1]².
 (ii) Let ω⁰ ∈ Ω_𝗊, (ω⁰,θ) ∉ F_N, and E_j^{N′}(ω⁰,θ) ∈ 𝓔(ω⁰) for some N′ ∈ [N/2,N] and some j. Then every x with 𝖶/4 ≤ |x| ≤ 4𝖶 is M-good for (H_{ω⁰,θ,U,W},E_j^{N′}(ω⁰,θ)).
 
-**Proof of (i).** The sets 𝐁[N′,j,x] are relatively open, because 𝒥 is a continuous function by (5.4). So 𝐁^♭[N′,j,x] is Borel. Fix θ and the coordinate of ω different from ω_i, i = i(x). The set of all ω_i ∈ [0,1) with (ω,θ) ∈ 𝐁^♭[N′,j,x] has measure ≤ 𝖶·𝖶^{−1}e^{−(log 𝖶)³}. By Fubini |𝐁^♭[N′,j,x](θ)| ≤ e^{−(log 𝖶)³}. There are ≤ CN·N²·𝖶² triples (N′,j,x), so the union of the sets 𝐁^♭[N′,j,x](θ) has measure ≤ e^{−(log 𝖶)²}.
+**Proof of (i).** The sets 𝐁[N′,j,x] are relatively open, because 𝒥 is a continuous function by (5.4). So 𝐁^♭[N′,j,x] is Borel. Fix θ and the coordinate of ω different from ω_i, i = i(x). The set of all ω_i ∈ \[0,1) with (ω,θ) ∈ 𝐁^♭[N′,j,x] has measure ≤ 𝖶·𝖶^{−1}e^{−(log 𝖶)³}. By Fubini |𝐁^♭\[N′,j,x](θ)| ≤ e^{−(log 𝖶)³}. There are ≤ CN·N²·𝖶² triples (N′,j,x), so the union of the sets 𝐁^♭\[N′,j,x](θ) has measure ≤ e^{−(log 𝖶)²}.
 
-*𝒵_N has small sections.* Fix θ, N′, i and the coordinate of ω different from ω_i. The entries of H̃^{(N′)}_{ω,θ} are Laurent polynomials in z = e^{2πiω_i} with exponents in [−N³,N³]. So the polynomial det(E−H̃^{(N′)}_{ω,θ}) in E has coefficients in C[z,z^{−1}]. Let P be the product of its different monic irreducible factors in C[z,z^{−1}][E], d₀ ≤ (2N+1)² its degree in E, and disc(z) the discriminant of P with respect to E; it is a Laurent polynomial in z and ≢ 0, because different monic irreducible factors are coprime and separable over C(z). The number of different eigenvalues is d₀ if disc(z) ≠ 0 and < d₀ if disc(z) = 0. All eigenvalues have modulus ≤ C_N|z|^{N³} for |z| ≥ 1 and ≤ C_N|z|^{−N³} for |z| ≤ 1. So |disc(z)| ≤ C_N max(|z|,|z|^{−1})^{N³(2N+1)⁴}, and disc has at most 2N³(2N+1)⁴ ≤ CN⁷ zeros in C∖{0}. If (ω⁰,θ) ∈ 𝒵_N because of N′ and i, then D(ω⁰_i,9/𝖶) contains a point ζ with disc(e^{2πiζ}) = 0. So for fixed θ, i and fixed other coordinate the set of all these ω⁰_i lies in a union of ≤ CN⁸ intervals of length ≤ 18/𝖶. By Fubini |𝒵_N(θ)| ≤ CN^{−92}.
+*𝒵_N has small sections.* Fix θ, N′, i and the coordinate of ω different from ω_i. The entries of H̃^{(N′)}\_{ω,θ} are Laurent polynomials in z = e^{2πiω_i} with exponents in [−N³,N³]. So the polynomial det(E−H̃^{(N′)}_{ω,θ}) in E has coefficients in C[z,z^{−1}]. Let P be the product of its different monic irreducible factors in C[z,z^{−1}][E], d₀ ≤ (2N+1)² its degree in E, and disc(z) the discriminant of P with respect to E; it is a Laurent polynomial in z and ≢ 0, because different monic irreducible factors are coprime and separable over C(z). The number of different eigenvalues is d₀ if disc(z) ≠ 0 and < d₀ if disc(z) = 0. All eigenvalues have modulus ≤ C_N|z|^{N³} for |z| ≥ 1 and ≤ C_N|z|^{−N³} for |z| ≤ 1. So |disc(z)| ≤ C_N max(|z|,|z|^{−1})^{N³(2N+1)⁴}, and disc has at most 2N³(2N+1)⁴ ≤ CN⁷ zeros in C∖{0}. If (ω⁰,θ) ∈ 𝒵_N because of N′ and i, then D(ω⁰_i,9/𝖶) contains a point ζ with disc(e^{2πiζ}) = 0. So for fixed θ, i and fixed other coordinate the set of all these ω⁰_i lies in a union of ≤ CN⁸ intervals of length ≤ 18/𝖶. By Fubini |𝒵_N(θ)| ≤ CN^{−92}.
 
 *𝒵_N is Borel.* For fixed i and N′ the number 𝗇(ω,θ) of different eigenvalues of H̃^{(N′)}_{ω,θ} is a lower semicontinuous function of (ω,θ), ω ∈ C². The number is not constant on the disc |ζ| ≤ 8/𝖶 iff for some k there are ζ, ζ′ in the disc with 𝗇(ω⁰+ζ𝐞_i,θ) ≥ k+1 and 𝗇(ω⁰+ζ′𝐞_i,θ) ≤ k. The sets of (ω⁰,θ) for which such ζ, resp. ζ′, exists are projections of σ-compact sets, hence σ-compact. ∎
 
@@ -329,7 +329,7 @@ and F_N = 𝒵_N∪∪_{N′,j,x}𝐁^♭[N′,j,x]. For a set F ⊂ [0,1)²×[0
 
 and the other phase does not depend on s. So on Q_{2M}(x) the potential of H(s) differs from that of the frozen operator H^{fr}(s) = H_{ω⁰,θ+sτ𝐞_i,U,W} by at most CM/𝖶, and |𝖤(s)−𝖤(0)| ≤ CN/𝖶. The sum is ≤ 𝖶^{−1/2}. By (5.1) and (8.1), and since M̃ ≤ M: *if n ∈ Q_M(x) is fairly M′-good for (H^{fr}(s),𝖤(0)), M′ ∈ {M₀,M̃}, then n is weakly M′-good for (H(s),𝖤(s)).*
 
-Since ω⁰ ∈ Ω_𝗊 and 𝖤(0) = E_j^{N′}(ω⁰,θ) ∈ 𝓔(ω⁰), the statements (7.1)_{M₀}, (7.2)_{M₀}, (7.1)_{M̃} hold for ω⁰ and the energy 𝖤(0) if N is large (M₀ ≥ 𝗊). They concern exactly the operators H^{fr}(s), at every phase and on lines with direction 𝐞_i. We repeat the induction step of Proposition 7.2 with M in place of N, x in place of x₀, I = [−1,1], and with (H(s),𝖤(s)). The relations (7.4) hold with M in place of N. Let l₀ = ⌈M^{c₃}⌉, S = Q_L(y) ⊂ Q_M(x), l₀ ≤ L ≤ M.
+Since ω⁰ ∈ Ω_𝗊 and 𝖤(0) = E_j^{N′}(ω⁰,θ) ∈ 𝓔(ω⁰), the statements (7.1)\_{M₀}, (7.2)\_{M₀}, (7.1)_{M̃} hold for ω⁰ and the energy 𝖤(0) if N is large (M₀ ≥ 𝗊). They concern exactly the operators H^{fr}(s), at every phase and on lines with direction 𝐞_i. We repeat the induction step of Proposition 7.2 with M in place of N, x in place of x₀, I = [−1,1], and with (H(s),𝖤(s)). The relations (7.4) hold with M in place of N. Let l₀ = ⌈M^{c₃}⌉, S = Q_L(y) ⊂ Q_M(x), l₀ ≤ L ≤ M.
 - Holomorphy: for s ∈ D(s₀,ρ₀), s₀ ∈ I, n ∈ Q_{2M}(x) we have |Im(n_is/𝖶)| ≤ 5ρ₀ < h₀ and |s| ≤ 2 < 8, so V(n,·) and 𝖤(·) are holomorphic and bounded by C.
 - (W1) with 𝔪 = L^{4/5}, and (D1) of Lemma 6.3: by (7.2)_{M₀} for H^{fr}(s) and the statement in italics.
 - (W2): the numbers sτ, s ∈ I, lie in [−4,4]. By (7.1)_{M̃} on eight lines θ+(k+t)𝐞_i, 0 ≤ t ≤ 1, −4 ≤ k < 4, the set of s ∈ I for which some n ∈ Q_M(x) is not M̃-good for (H^{fr}(s),𝖤(0)) has measure ≤ 4·8·(2M+1)²e^{−M̃^σ} < e^{−4γ₃M₀}.
@@ -468,9 +468,9 @@ If R is a segment or a point, then 𝒜 is a union of at most B+1 segments paral
 
 and as in (iii) ν(𝗐) ≤ C(c)L^{0.51}.
 
-(vi) *Lengths.* Let |x|_∞ = max(|x₁|,|x₂|) for x ∈ R². Then Σ_{i=1}^r|v(𝗐_i)|_∞ ≤ 4. [Σ_i(t_i−t_{i−1}) ≤ 1. The function f is convex and its values are in an interval of length 1, so its total variation is ≤ 2, and Σ_i|s_i−s_{i−1}| ≤ 2+rη ≤ 3, because r ≤ (2L+1)² and η ≤ c₁L^{−12}.]
+(vi) *Lengths.* Let |x|\_∞ = max(|x₁|,|x₂|) for x ∈ R². Then Σ_{i=1}^r|v(𝗐_i)|\_∞ ≤ 4. [Σ_i(t_i−t_{i−1}) ≤ 1. The function f is convex and its values are in an interval of length 1, so its total variation is ≤ 2, and Σ_i|s_i−s_{i−1}| ≤ 2+rη ≤ 3, because r ≤ (2L+1)² and η ≤ c₁L^{−12}.]
 
-(vii) *Classes.* Call 𝗐 horizontal if m₂ = l₂ = 0. By (v) ν(𝗐) ≤ 2 for horizontal 𝗐. For integers a, b ≥ 0 let 𝖢_{a,b} be the set of all 𝗐 with ν(𝗐) ≥ 1, 2^{−b−1} < |v(𝗐)|_∞ ≤ 2^{−b}, and with 2^a ≤ ν(𝗐) < 2^{a+1} if 𝗐 is not horizontal, a = 0 if 𝗐 is horizontal. Every 𝗐_i is in exactly one of these sets, and the number of all i with 𝗐_i ∈ 𝖢_{a,b} is ≤ 2^{a+1}#𝖢_{a,b}. By (vi)
+(vii) *Classes.* Call 𝗐 horizontal if m₂ = l₂ = 0. By (v) ν(𝗐) ≤ 2 for horizontal 𝗐. For integers a, b ≥ 0 let 𝖢_{a,b} be the set of all 𝗐 with ν(𝗐) ≥ 1, 2^{−b−1} < |v(𝗐)|\_∞ ≤ 2^{−b}, and with 2^a ≤ ν(𝗐) < 2^{a+1} if 𝗐 is not horizontal, a = 0 if 𝗐 is horizontal. Every 𝗐_i is in exactly one of these sets, and the number of all i with 𝗐_i ∈ 𝖢_{a,b} is ≤ 2^{a+1}#𝖢_{a,b}. By (vi)
 
   2^a·#𝖢_{a,b} ≤ 8·2^b.  (10.4)
 
@@ -487,9 +487,9 @@ If X ≤ 1 and 𝖢_{a,b} ≠ ∅, then 2^{a+1}#𝖢_{a,b} ≤ C(c)2^a ≤ C(c)L
 
 ## 11. One particle
 
-In this section v is real analytic and 1-periodic with a bounded holomorphic extension to |Im z| < h_*, α ∈ DC_♯, h(x) = h_{v,α}(x), Σ is its spectrum, and 𝖤 ⊂ C is a compact set with L(e) > 0 for all e ∈ 𝖤. The letters C, c denote positive constants that depend on v, h_*, α, 𝖤, but not on x ∈ R, e ∈ 𝖤 and not on scales. "M large" means M ≥ C.
+In this section v is real analytic and 1-periodic with a bounded holomorphic extension to |Im z| < h_\*, α ∈ DC_♯, h(x) = h_{v,α}(x), Σ is its spectrum, and 𝖤 ⊂ C is a compact set with L(e) > 0 for all e ∈ 𝖤. The letters C, c denote positive constants that depend on v, h_\*, α, 𝖤, but not on x ∈ R, e ∈ 𝖤 and not on scales. "M large" means M ≥ C.
 
-By (Q6) the function L(e,y) is continuous on C×(−h_*,h_*) (the cocycle A_e(·+iy) depends continuously on (e,y)). So there are y_b ∈ (0,1/4), γ ∈ (0,1] and an integer J ≥ 1 with 3y_b < h_* and
+By (Q6) the function L(e,y) is continuous on C×(−h_\*,h_\*) (the cocycle A_e(·+iy) depends continuously on (e,y)). So there are y_b ∈ (0,1/4), γ ∈ (0,1] and an integer J ≥ 1 with 3y_b < h_\* and
 
   L(e,y) ≥ γ, |L(e,y)−L(e,y′)| ≤ 2πJ|y−y′| for e ∈ 𝖤 and |y|, |y′| ≤ 2y_b.  (11.1)
 
@@ -659,13 +659,13 @@ The four P are, up to signs, the entries of M_{[−M,M]}(θ₂+t,e′). By (F2) 
 
 (the whole interval if 𝓔₊(ω) = R). This is a compact subset of 𝓔₊(ω). By Theorem 6 (LD₂) holds for (ω,𝓔_δ(ω)). So Theorem 5 with Ω₀ = 𝖣 gives a function ε₀(·,δ): 𝖣 → (0,1); we may assume ε₀ ≤ ½. For other δ ∈ (0,1] put ε₀(ω,δ) = ε₀(ω,1/k) with the smallest integer k ≥ 1/δ. As 𝓘_δ(ω) ⊂ 𝓘_{1/k}(ω), it is enough to prove Theorem 1 for δ = 1/k, and the union over k of the exceptional null sets is a null set that does not depend on δ.
 
-Let sup|U|+‖W‖_{h₀} ≤ ε₀(ω,δ) ≤ ½ and H = H_{ω,θ,U,W}. Then ‖H‖ ≤ E_max−1+½. So for |E| > E_max−½ there is no spectrum, and there is no ψ as in (b), because a polynomially bounded solution ψ ≢ 0 of Hψ = Eψ implies E ∈ spec(H). Let K′ = 𝓘_δ(ω)∩[−E_max+½,E_max−½]. This is a compact subset of the interior of 𝓔_δ(ω). So for a.e. ω as in Theorem 1 (for fixed θ; or for a.e. θ) (b) holds in K′ and hence in 𝓘_δ(ω). As 1_{𝓘_δ(ω)}(H) = 1_{K′}(H), (a) and (DL) in K′ imply (a) and (DL) in 𝓘_δ(ω). The exponent in (DL) depends only on C_int by Theorem 5. ∎
+Let sup|U|+‖W‖\_{h₀} ≤ ε₀(ω,δ) ≤ ½ and H = H_{ω,θ,U,W}. Then ‖H‖ ≤ E_max−1+½. So for |E| > E_max−½ there is no spectrum, and there is no ψ as in (b), because a polynomially bounded solution ψ ≢ 0 of Hψ = Eψ implies E ∈ spec(H). Let K′ = 𝓘_δ(ω)∩[−E_max+½,E_max−½]. This is a compact subset of the interior of 𝓔_δ(ω). So for a.e. ω as in Theorem 1 (for fixed θ; or for a.e. θ) (b) holds in K′ and hence in 𝓘_δ(ω). As 1_{𝓘_δ(ω)}(H) = 1_{K′}(H), (a) and (DL) in K′ imply (a) and (DL) in 𝓘_δ(ω). The exponent in (DL) depends only on C_int by Theorem 5. ∎
 
 **13.2 Corollary 2.** For v = 2λcos2πx, λ > 1, irrational α and all e ∈ C one has L(e) ≥ log λ (M. Herman). [Let 𝗐 = e^{2πiz}. Then 𝗐A_e(z) = [[e𝗐−λ𝗐²−λ,−𝗐],[𝗐,0]]. So 𝖥(𝗐) = ∏_{j=n−1}^{0}(𝗐e^{2πijα})A_e(z+jα) is a holomorphic function of 𝗐 ∈ C, and 𝖥(0) = [[−λ,0],[0,0]]^n. As log‖𝖥‖ is subharmonic and ‖𝖥‖ = ‖M_n(z,e)‖ for |𝗐| = 1, L_n(e) ≥ n^{−1}log‖𝖥(0)‖ = log λ.] So L_i > 0 on R and 𝓔₊(ω) = R. ∎
 
 **13.3 Corollary 3.** Let v₀ be non-constant, holomorphic and bounded by C_v ≥ 1 in |Im z| < h_*, and let α be irrational. We show: *there are c_v ∈ (0,1) and λ₀, depending only on v₀, such that L(e) ≥ log(λc_v²/(16C_v)) > 0 for v = λv₀, λ ≥ λ₀ and all e ∈ R.*
 
-*A good height.* For every E′ ∈ [−2C_v,2C_v] the function v₀−E′ has finitely many zeros in [0,1]×[h_*/8,h_*/4]. So there is y ∈ [h_*/8,h_*/4] with min_x|v₀(x+iy)−E′| > 0. The same y is good, with half of this minimum, for all energies in a neighbourhood of E′. By compactness there is c_v ∈ (0,1) such that for every E′ ∈ [−2C_v,2C_v] there is y₁ ∈ [h_*/8,h_*/4] with |v₀(x+iy₁)−E′| ≥ c_v for all x ∈ R.
+*A good height.* For every E′ ∈ [−2C_v,2C_v] the function v₀−E′ has finitely many zeros in [0,1]×[h_\*/8,h_\*/4]. So there is y ∈ [h_\*/8,h_\*/4] with min_x|v₀(x+iy)−E′| > 0. The same y is good, with half of this minimum, for all energies in a neighbourhood of E′. By compactness there is c_v ∈ (0,1) such that for every E′ ∈ [−2C_v,2C_v] there is y₁ ∈ [h_\*/8,h_\*/4] with |v₀(x+iy₁)−E′| ≥ c_v for all x ∈ R.
 
 *Energies |e| ≤ 2λC_v.* Let y₁ belong to E′ = e/λ, and λc_v ≥ 2. Then |e−λv₀(x+iy₁)| ≥ λc_v for all x. If |φ₁| ≥ |φ₂|, then |(e−λv₀)φ₁−φ₂| ≥ (λc_v−1)|φ₁| ≥ |φ₁|. So ‖M_n(x+iy₁,e)‖ ≥ (λc_v−1)^n and L(e,y₁) ≥ log(λc_v−1) ≥ log(λc_v/2). Let y₂ = h_*/2. As ‖A_e(z)‖ ≤ |e−λv₀(z)|+1, we have L(e,y₂) ≤ log(3λC_v+1) ≤ log(4λC_v). The function L(e,·) is convex and even, so it is non-decreasing on [0,y₂], and since y₁ ≤ y₂−y₁,
 
@@ -683,7 +683,7 @@ So the statement holds with λ₀ = 17C_v/c_v² (which is ≥ 2/c_v). With λ₀
 
 (1) 𝖣 is a Borel set, because 𝖣(c) is closed for every c, and so is, for every c > 0 and a > 1, the set of all α that satisfy the condition in the definition of DC_♯ with these c and a; it is enough to take c = 1/m and integers a.
 
-(2) *The sets Ω₀^{(i)} of 4 (ii) are Borel sets.* For fixed M, i′ ∈ {1,2} and γ the set of all (ω,θ,E,t), E ∈ 𝓔, t ∈ [0,1], for which a function g as in (LD₂) (with the direction 𝐞_{i′}) exists is closed, because g varies in a compact subset of a space of finite dimension. So for fixed θ, E the measure of the set of all t for which there is no such g is a lower semicontinuous function of ω, and the condition that it is ≤ e^{−M^{1/2}} is closed in ω. Hence for fixed γ and M_* the set of all ω ∈ 𝖣 for which (LD₂) holds for (ω,𝓔) with the constants (γ,M_*) is relatively closed in 𝖣. Ω₀^{(i)} is the union of these sets over M_* ∈ {1,2,…}, with γ = 2/i.
+(2) *The sets Ω₀^{(i)} of 4 (ii) are Borel sets.* For fixed M, i′ ∈ {1,2} and γ the set of all (ω,θ,E,t), E ∈ 𝓔, t ∈ [0,1], for which a function g as in (LD₂) (with the direction 𝐞_{i′}) exists is closed, because g varies in a compact subset of a space of finite dimension. So for fixed θ, E the measure of the set of all t for which there is no such g is a lower semicontinuous function of ω, and the condition that it is ≤ e^{−M^{1/2}} is closed in ω. Hence for fixed γ and M_\* the set of all ω ∈ 𝖣 for which (LD₂) holds for (ω,𝓔) with the constants (γ,M_\*) is relatively closed in 𝖣. Ω₀^{(i)} is the union of these sets over M_\* ∈ {1,2,…}, with γ = 2/i.
 
 (3) *𝗆 is a Borel function on Ω₀^{(i)}.* For fixed U, W, E, θ, n, i′, M the number 𝒥_{M,γ_M}(n;H_{ω,θ+t𝐞_{i′},U,W},E) is continuous in (ω,t) by (5.4). So "n is not M-good" and "n is not fairly M-good" are open conditions, the measure in (7.1)_M and the number in (7.2)_M are lower semicontinuous functions of ω, and (7.1)_M and (7.2)_M are closed conditions on ω. Hence {ω ∈ Ω₀^{(i)} : 𝗆(ω) ≤ 𝗊} is relatively closed in Ω₀^{(i)} for every 𝗊.
 

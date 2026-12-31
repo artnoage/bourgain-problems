@@ -115,7 +115,7 @@ The number of centres (at most two) comes from 13.1. All constants are uniform i
 
 ### Section 15
 
-**15.1.** tanh(π(z−x_j)/(4h_*)) maps the strip onto the unit disc; at x* it is ≤ tanh(π/(8h_*)).
+**15.1.** tanh(π(z−x_j)/(4h_\*)) maps the strip onto the unit disc; at x\* it is ≤ tanh(π/(8h_\*)).
 
 **15.2.**
 
@@ -240,7 +240,7 @@ This is what Theorem 3(b) and S1 predict; in the exceptional cases the computed 
 
 ## 7. Second derivations
 
-**A. Phase formula (critical input for 17.1).** Let f_N be the Dirichlet determinant. By the argument principle with weight z between the heights 0 and y, the zeros ζ_j satisfy Σ_jζ_j′(e) = N(𝓦′−w′)/(2πi)+O(1). If the zeros in the bulk are ζ*−jω up to small errors, as Section 13 shows, then ζ*′ = (i/2π)(w′−𝓦′) = ϑ₊′. This reproduces (11.5) up to a constant by a count that uses neither the heights of the zeros nor the integration in the proof of Lemma 13.5.
+**A. Phase formula (critical input for 17.1).** Let f_N be the Dirichlet determinant. By the argument principle with weight z between the heights 0 and y, the zeros ζ_j satisfy Σ_jζ_j′(e) = N(𝓦′−w′)/(2πi)+O(1). If the zeros in the bulk are ζ\*−jω up to small errors, as Section 13 shows, then ζ\*′ = (i/2π)(w′−𝓦′) = ϑ₊′. This reproduces (11.5) up to a constant by a count that uses neither the heights of the zeros nor the integration in the proof of Lemma 13.5.
 
 **B. Number of centres, almost Mathieu.** f_N is a Laurent polynomial of degree N in e^{2πiz}, so it has exactly 2N zeros in a period. Three bad blocks at one height would need ≥ (11/12)·3N > 2N zeros. Two at one height y* ≠ 0 would need, by the evenness of f_N, about 4N > 2N. So there are at most two centres, and at complex energies their types are opposite. This is Lemma 13.1/13.6 in the model case.
 
@@ -282,7 +282,7 @@ Hence v and ṽ have the same range, and off finitely many values s the sums ove
 
 **Proof of (i).** Let 𝖣 = diag(1,−1).
 
-- For τ = 1, A^{(2)}_e(z) = −𝖣A^{(1)}_{c₀−e}(z+c)𝖣^{−1}, so L₂(e,y) = L₁(c₀−e,y).
+- For τ = 1, A^{(2)}\_e(z) = −𝖣A^{(1)}_{c₀−e}(z+c)𝖣^{−1}, so L₂(e,y) = L₁(c₀−e,y).
 - For τ = −1 the reflection n → −n and M^⊤ = 𝖣M^{refl}𝖣 give L₂(e,y) = L₁(c₀−e,−y) = L₁(c₀−ē,y).
 
 In both cases 𝔄(v₂) = 𝔄(v₁), Σ₂ = c₀−Σ₁, ν₂ is the reflected measure, and conj w₂(c₀−z̄) = w₁(z)−iπ for Im z > 0. Up to imaginary constants, 𝓦₂(c₀−z) is 𝓦₁(z) for τ = 1 and 𝓦₁^♯(z) for τ = −1. So ℓ̂₂(c₀−z) = ℓ̂₁(z) and a₂(c₀−z) = τa₁(z)+const. With ς̃ = −τς this gives conj ϑ^{(2)}_ς̃(c₀−z̄) = τϑ^{(1)}_ς(z)+const, which is (16.1) with E = c₀, μ = τ. ∎
