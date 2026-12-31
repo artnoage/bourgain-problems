@@ -1,0 +1,10 @@
+random exact checks passed: {1: 400, 2: 400, 3: 400, 4: 400}  skipped (some D=0): 379
+integer solutions in [-3,3]^2: nontrivial pairs 808 failures 0
+[a*(a - b)*(2*A*a**2 + A*a*b - A*b**2 - B*a**2 + 7*B*a*b - B*b**2 - C*a**2 + C*a*b + 2*C*b**2)/(a**2 - a*b + b**2)**2, -b*(a - b)*(2*A*a**2 - 5*A*a*b + 2*A*b**2 + 5*B*a**2 - 5*B*a*b - B*b**2 + 2*C*a**2 + C*a*b - C*b**2)/(a**2 - a*b + b**2)**2, -a*b*(A*a**2 - A*a*b - 2*A*b**2 + B*a**2 + 5*B*a*b - 5*B*b**2 - 2*C*a**2 + 5*C*a*b - 2*C*b**2)/(a**2 - a*b + b**2)**2]
+[a*b*(2*A*a**2 - 5*A*a*b + 2*A*b**2 + 5*B*a**2 - 5*B*a*b - B*b**2 + 2*C*a**2 + C*a*b - C*b**2)/(a**2 - a*b + b**2)**2, -a*(a - b)*(A*a**2 - A*a*b - 2*A*b**2 + B*a**2 + 5*B*a*b - 5*B*b**2 - 2*C*a**2 + 5*C*a*b - 2*C*b**2)/(a**2 - a*b + b**2)**2, -b*(a - b)*(2*A*a**2 + A*a*b - A*b**2 - B*a**2 + 7*B*a*b - B*b**2 - C*a**2 + C*a*b + 2*C*b**2)/(a**2 - a*b + b**2)**2]
+[b*(a - b)*(A*a**2 - A*a*b - 2*A*b**2 + B*a**2 + 5*B*a*b - 5*B*b**2 - 2*C*a**2 + 5*C*a*b - 2*C*b**2)/(a**2 - a*b + b**2)**2, a*b*(2*A*a**2 + A*a*b - A*b**2 - B*a**2 + 7*B*a*b - B*b**2 - C*a**2 + C*a*b + 2*C*b**2)/(a**2 - a*b + b**2)**2, a*(a - b)*(2*A*a**2 - 5*A*a*b + 2*A*b**2 + 5*B*a**2 - 5*B*a*b - B*b**2 + 2*C*a**2 + C*a*b - C*b**2)/(a**2 - a*b + b**2)**2]
+symbolic sum: 0
+
+real	0m1.899s
+user	0m1.854s
+sys	0m0.044s

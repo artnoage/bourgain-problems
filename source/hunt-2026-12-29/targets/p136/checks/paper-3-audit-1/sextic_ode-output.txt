@@ -1,0 +1,24 @@
+lambda 1.0 eps 0.1
+  torus (1.3), sextic of Remark 8.3    : measured   5.3672  predicted   6.0000
+  torus with (DC), hexagon, full       : measured   0.2784  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.0037  predicted  -2.0916
+lambda 1.0 eps 0.07
+  torus (1.3), sextic of Remark 8.3    : measured   5.7028  predicted   6.0000
+  torus with (DC), hexagon, full       : measured   0.0615  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.0882  predicted  -2.0916
+lambda 1.0 eps 0.05
+  torus (1.3), sextic of Remark 8.3    : measured   5.8447  predicted   6.0000
+  torus with (DC), hexagon, full       : measured   0.0179  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.1022  predicted  -2.0916
+lambda -1.0 eps 0.1
+  torus (1.3), sextic of Remark 8.3    : measured   6.8257  predicted   6.0000
+  torus with (DC), hexagon, full       : measured  -0.2236  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.2663  predicted  -2.0916
+lambda -1.0 eps 0.07
+  torus (1.3), sextic of Remark 8.3    : measured   6.3405  predicted   6.0000
+  torus with (DC), hexagon, full       : measured  -0.0640  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.1113  predicted  -2.0916
+lambda -1.0 eps 0.05
+  torus (1.3), sextic of Remark 8.3    : measured   6.1683  predicted   6.0000
+  torus with (DC), hexagon, full       : measured  -0.0163  predicted  -0.0000
+  the same, truncated to the 7 modes   : measured  -2.0858  predicted  -2.0916

@@ -1,0 +1,1255 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,needspace}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Stability beyond the trivial time for all small solutions of the cubic Schroedinger equation on flat tori},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+\binoppenalty=10000
+\relpenalty=10000
+\emergencystretch=1em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\bE}{\mathbb{E}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\la}{\lambda}
+\newcommand{\La}{\Lambda}
+\newcommand{\Om}{\Omega}
+\newcommand{\om}{\omega}
+\newcommand{\ka}{\kappa}
+\newcommand{\si}{\sigma}
+\newcommand{\vpi}{\varpi}
+\newcommand{\rad}{\varrho}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\sG}{\mathsf{G}}
+\newcommand{\sN}{\mathsf{N}}
+\newcommand{\sM}{\mathsf{M}}
+\newcommand{\sO}{\mathsf{O}}
+\newcommand{\bO}{O^{*}}
+\newcommand{\unit}[1]{\mathbf{e}_{#1}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\wt}{\widetilde}
+\newcommand{\wh}{\widehat}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert#1\bigr\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\Babs}[1]{\Bigl\lvert#1\Bigr\rvert}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\pa}{\partial}
+\newcommand{\oo}[1]{\lvert#1\rvert_{1}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\ad}{ad}
+
+\begin{document}
+
+\title[All small solutions of the cubic NLS on flat tori]{Stability beyond the trivial time for all small solutions of the cubic Schr\"odinger equation on flat tori}
+\author{Curated by Paata Ivanisvili}
+\date{31 December 2026}
+\subjclass[2020]{Primary 35Q55, 37K55; Secondary 37J40, 70H08, 70K45}
+\keywords{nonlinear Schr\"odinger equation, irrational tori, stability of actions, Sobolev norms, Birkhoff normal form, convexity, small divisors}
+
+\begin{abstract}
+We consider the cubic Schr\"odinger equation $iu_t=-\Delta u+\lambda|u|^2u$, $\lambda\ne0$, on a flat torus of dimension $d$, also with an additional Hamiltonian term $F$ of order at least six which is analytic, with bounded coefficients, and invariant under gauge rotations and translations. There are no external parameters. We assume that no two nonzero frequencies are orthogonal, together with a Diophantine condition on the geometry of the torus. Almost every flat torus has these properties. For such tori it was known that most small data in $H^s$ lead to solutions which are stable for times longer than every given power of $\frac1\varepsilon$, where $\varepsilon$ is the size of the data. We consider \emph{all} small data. On almost every flat torus the normal form of the cubic equation contains no nontrivial resonances of degree six: all their coefficients vanish, by an algebraic identity. So for the cubic equation itself, and for every $F$ without terms of degree six, the trivial time, before which the norm in $H^s$ stays bounded by $C\varepsilon$ and the actions $|u_n|^2$ change by $o(\varepsilon^2)$, is $\varepsilon^{-6}$; for general $F$ it is $\varepsilon^{-4}$. We show that all small solutions are stable for longer than this trivial time $\varepsilon^{-2\nu}$, $\nu\in\{2,3\}$. On almost every flat torus this is true for data of size $\varepsilon$ in $H^s$ with large $s$ up to the time $c\,\varepsilon^{-2\nu}(\log\frac1\varepsilon)^{(s-s_1)/d}$, where $s_1$ does not depend on $s$; for data with $|u_n(0)|\le K\varepsilon e^{-a|n|^\beta}$, $0<\beta\le d$, up to the time $\varepsilon^{-2\nu}\exp(c(\log\frac1\varepsilon)^{\beta/(2d)})$; and for data which decay faster than $e^{-a|n|^d}$ for every $a$ up to the time $\varepsilon^{-2\nu-\delta}$, where $\delta>0$ depends only on $d$. The proof uses that for fixed mass the quartic part of the normal form is a convex or a concave function of the actions, as in the theorem of Nekhoroshev. On tori with two orthogonal frequencies, for instance on the square torus, the trivial time is $\varepsilon^{-2}$, and for the actions nothing better is true for all small data. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+For small solutions the cubic Schr\"odinger equation on a flat torus is a perturbation of the linear equation, whose \emph{actions} $\abs{u_n}^2$, the squares of the moduli of the Fourier coefficients, are constants of the motion. For which times do the actions of all small solutions stay close to their initial values? For which times do all small solutions stay small in $H^s$? The equation contains no external parameters.
+
+On a torus without orthogonal frequencies the interaction of four waves is trivial. This was observed by Kuksin and P\"oschel \cite{KP} for the circle, and by Bernier and Camps \cite[Section~1.1]{BC} in every dimension. Under a Diophantine condition on such a torus Bernier and Camps \cite[Theorem~1.3]{BC} proved that \emph{most} data of size $\eps$ in $H^s$ lead to solutions which stay small in $H^s$ up to the time $\eps^{-r}$, for every $r$, if $s$ is large. For all data they expect the stability of the actions, and also the stability of the zero solution, ``to be false after some polynomial time scales'' \cite[p.~3]{BC}. The theorem of Nekhoroshev for convex systems of finite dimension holds for all data; but according to \cite[p.~4]{BC} the work \cite{BK} of Bourgain and Kaloshin ``strongly suggests that such a result should not extend to the infinite dimensional setting''.
+
+We ask how long \emph{all} small data are stable. There is a trivial time, which follows from the normal form without any use of convexity. The message of this paper is that \emph{on almost every flat torus all small solutions are stable for longer than the trivial time, and that for the cubic equation itself the trivial time is $\eps^{-6}$, and not only $\eps^{-4}$}. The first statement rests on the convexity of the quartic part of the normal form for fixed mass, as in the theorem of Nekhoroshev. (This function of the actions is convex for $\la<0$ and concave for $\la>0$; the sign plays no role.) It continues \cite{P136a,P136b}, where the circle was considered. The second one rests on an algebraic identity, by which all nontrivial resonances of degree six disappear from the normal form of the cubic equation.
+
+\subsection{The equation and the torus}\label{subsec:setting}
+Let $d\ge1$, and let $\sG=(g_{ij})$ be a real symmetric positive definite $d\times d$ matrix. We put $\om_n=\ang{\sG n,n}$ for $n\in\Z^d$. The Hamiltonian is $H=H_\la+F$, and the equations of motion are $i\dot u_n=\pa H/\pa\bar u_n$, $n\in\Z^d$. Here
+\begin{equation}\label{eq:H}
+H_\la=\La+\frac\la2\sum_{n_1+n_2=m_1+m_2}u_{n_1}u_{n_2}\bar u_{m_1}\bar u_{m_2},\qquad\La=\sum_{n\in\Z^d}\om_n\abs{u_n}^2,\qquad\la\in\R\setminus\{0\}.
+\end{equation}
+For $F=0$ this is the equation $iu_t=-\Delta u+\la\abs u^2u$ on a flat torus. Indeed, the functions on the torus $\R^d/2\pi M\Z^d$, with an invertible real matrix $M$, have Fourier series $\sum_nu_ne^{i\ang{M^{-T}n,x}}$, and $\abs{M^{-T}n}^2=\om_n$ for $\sG=(M^TM)^{-1}$. We call the vectors $M^{-T}n$, $n\in\Z^d$, the \emph{frequencies} of the torus; $\ang{\sG p,q}$ is the scalar product of the frequencies which belong to $p$ and $q$. Every positive definite $\sG$ occurs, and $\sG=\mathrm{Id}$ is the square torus. Since the map $M\mapsto(M^TM)^{-1}$ is a submersion, a property which holds for almost every $\sG$ holds for almost every flat torus.
+
+\emph{The class $\cP(C_0)$.} The function $F=\sum_{j\ge3}F_{2j}$ is real valued, with
+\begin{equation}\label{eq:class}
+F_{2j}(u)=\sum_{\substack{n,m\in(\Z^d)^j\\\sum n_i=\sum m_i}}f_{n,m}\,u_{n_1}\cdots u_{n_j}\bar u_{m_1}\cdots\bar u_{m_j},\qquad\abs{f_{n,m}}\le C_0^{\,j}.
+\end{equation}
+$F=0$ is allowed. The class contains the local equations $iu_t=-\Delta u+\la\abs u^2u+\sum_{k\ge2}\varphi_k\abs u^{2k}u$ with real numbers $\varphi_k$ and a convergent series $\sum\varphi_kz^k$; here $f_{n,m}=\varphi_{j-1}/j$, so that $F_6=0$ if and only if there is no quintic term. We write $\ang n^2=1+\abs n^2$, $\norm u_s^2=\sum_n\ang n^{2s}\abs{u_n}^2$, and always $\ell=\log\frac1\eps$.
+
+\emph{Conditions on the torus.} We consider three conditions; $\abs S$ is the Euclidean norm of the matrix $S$.
+\begin{enumerate}
+\item[(DC)] There are $\gamma>0$ and $\tau\ge1$ with $\abs{\tr(\sG S)}\ge\gamma\abs S^{-\tau}$ for all symmetric integer matrices $S\ne0$.
+\item[(A1)] $\ang{\sG p,q}\ne0$ for all $p,q\in\Z^d\setminus\{0\}$.
+\item[(A2)] There are $\gamma>0$ and $\tau\ge1$ such that for every symmetric integer matrix $S$ either $\tr(\sG S)=0$ or $\abs{\tr(\sG S)}\ge\gamma\abs S^{-\tau}$.
+\end{enumerate}
+(A1) says that no two nonzero frequencies are orthogonal. As $2\ang{\sG p,q}=\tr(\sG S)$ with $S=p\otimes q+q\otimes p$, (DC) implies (A1) and (A2). The conditions do not change if $\sG$ is multiplied by a positive number.
+\begin{itemize}
+\item \emph{\textup{(DC)} holds for almost every $\sG$,} for every $\tau\ge1$ with $\tau>\frac{d(d+1)}2-1$. For
+\[
+\tr(\sG S)=\sum_ig_{ii}S_{ii}+2\sum_{i<j}g_{ij}S_{ij}
+\]
+is a linear form in the $\frac{d(d+1)}2$ numbers $g_{ij}$, $i\le j$, and its vector of coefficients has at least the length $\abs S$. So the set of all $\sG$ in a ball with $\abs{\tr(\sG S)}<\gamma\abs S^{-\tau}$ has a measure of at most $C\gamma\abs S^{-\tau-1}$, and the sum of these numbers over all $S\ne0$ is at most $C\gamma$. An explicit example for $d=2$ is $\om_n=n_1^2+\theta n_1n_2+\theta^2n_2^2$ with $\theta=2^{1/3}$, where $\tau=2$: for integers $(k_1,k_2,k_3)\ne0$ the norm of the algebraic integer $k_1+k_2\theta+k_3\theta^2$ is a nonzero integer, and it is the product of this number and of the square of the modulus of a conjugate, which is at most $C\abs k^2$. For $d=1$ (DC) is trivial.
+\item \emph{\textup{(A2)} holds if all $g_{ij}$ are algebraic numbers.} Let $d_0$ be the degree of the field which they generate, and let $m_0\geq 1$ be an integer such that all $m_0g_{ij}$ are algebraic integers. If $\tr(\sG S)\ne0$, then the product of the moduli of $m_0\tr(\sG S)$ and of its other $d_0-1$ conjugates is at least $1$, and each of these conjugates is at most $C\abs S$. So we can take $\tau=\max(1,d_0-1)$.
+\item \emph{An example with \textup{(A1)} and \textup{(A2)}, but without \textup{(DC)},} is the example (1.12) of \cite{BC},
+\begin{equation}\label{eq:sqrt2}
+\sG=\begin{pmatrix}1&\sqrt2\\\sqrt2&3\end{pmatrix},\qquad\ang{\sG p,q}=(p_1q_1+3p_2q_2)+\sqrt2\,(p_1q_2+p_2q_1).
+\end{equation}
+If $q\ne0$ and both brackets vanish, then $p=t(q_1,-q_2)$ and $t(q_1^2-3q_2^2)=0$, so $p=0$. And (DC) is violated by $S=\operatorname{diag}(3,-1)$.
+\item If (A1) and (A2) hold, then $\abs{\ang{\sG p,q}}\ge c(\abs p\,\abs q)^{-\tau}$ for all nonzero $p,q\in\Z^d$. This is the condition of an admissible torus in \cite[Definition~1.1]{BC}. (DC) is, with a fixed exponent, the condition of an admissible metric in \cite[Definition~5.1]{BFM}, and it is mentioned in \cite[Remark~1.2]{BC} as a sufficient condition.
+\end{itemize}
+
+\emph{What is trivial.} Let
+\begin{equation}\label{eq:nu}
+\nu=3\ \text{ if \textup{(DC)} holds and }F_6=0,\qquad\nu=2\ \text{ otherwise.}
+\end{equation}
+If (A1) holds, then all resonant monomials of degree four are products of two actions (Lemma~\ref{lem:divisors}), and the quartic part of the normal form is
+\begin{equation}\label{eq:h0intro}
+\la\Big(\sum_n\abs{u_n}^2\Big)^2-\frac\la2\sum_n\abs{u_n}^4 .
+\end{equation}
+So the resonances which can change the actions begin with the degree $6$. If (DC) holds and $F_6=0$, they even begin with the degree $8$, by the identity in Lemma~\ref{lem:vanish}. In both cases this is the degree $2\nu+2$. Hence the actions move with the speed $O(\eps^{2\nu+2})$ as long as the norm of the solution is of the order $\eps$, and they change by $o(\eps^2)$ for $\abs t\ll\eps^{-2\nu}$. We call $\eps^{-2\nu}$ the \emph{trivial time}. Proposition~\ref{prop:trivial} makes this precise: for data of size $\eps$ in $H^s$, $s$ large, and $\abs t\le c\,\eps^{-2\nu}$ the norm in $H^s$ is at most $C\eps$, and
+\[
+\sum_n\ang n^s\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le C\eps^2\big(\eps^{3/2}+\eps^{2\nu}\abs t\big).
+\]
+Convexity plays no role here. For $\la=0$ and $\nu=2$ the trivial time cannot be improved in any dimension: for functions of $x_1$ and a local term of degree six this follows from a theorem of Gr\'ebert and Thomann \cite[Theorem~1.3]{GT}, see \cite[Section~1.2]{P136b}.
+
+\subsection{Results}\label{subsec:results}
+Let
+\begin{equation}\label{eq:mu}
+\begin{aligned}
+&\mu_1=2,&&\mu_2=1&&\text{if \textup{(DC)} holds,}\\
+&\mu_1=d+1,\quad&&\mu_2=\max\big(\tfrac{d+1}2,\,d-1\big)\quad&&\text{if only \textup{(A1)} and \textup{(A2)} hold.}
+\end{aligned}
+\end{equation}
+
+\begin{theorem}\label{thm:main}
+Let $d\ge1$, let $\sG$ be positive definite with \textup{(A1)} and \textup{(A2)}, $\la\ne0$, and let $F\in\cP(C_0)$, for instance $F=0$. Let $\nu$ be the number~\eqref{eq:nu}, $K_0>0$ and $\ell=\log\frac1\eps$.
+
+\emph{(a) (Gevrey and analytic data.)} Let $a>0$ and $0<\beta\le d$. There is $c>0$, and for every $s\ge0$ there are $C_s,\eps_s>0$ such that for $0<\eps\le\eps_s$ and all data with
+\begin{equation}\label{eq:data}
+\abs{u_n(0)}\le K_0\,\eps\,e^{-a\abs n^\beta}\qquad(n\in\Z^d)
+\end{equation}
+the solution exists for $\abs t\le\eps^{-2\nu}\exp\big(c\,\ell^{\beta/(\mu_1d)}\big)$, and for these times
+\begin{equation}\label{eq:resa}
+\sum_n\ang n^{2s}\,\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le C_s\,\eps^2\exp\big(-c\,\ell^{\beta/d}\big).
+\end{equation}
+
+\emph{(b) (Sobolev data.)} There are numbers $s_0>s_1>0$, which depend only on $d$ and $\tau$, with the following property. Let $s\ge s_0$. There are $C,c,\eps_0>0$ such that for $0<\eps\le\eps_0$ and all data with $\norm{u(0)}_s\le K_0\,\eps$ the solution exists for $\abs t\le c\,\eps^{-2\nu}\,\ell^{(s-s_1)/(\mu_2d)}$, and for these times $\norm{u(t)}_s\le C\eps$ and
+\begin{equation}\label{eq:resb}
+\sum_n\ang n^{2s'}\,\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le C\eps^2\,\ell^{-2(s-s')/d}\qquad(0\le s'\le s).
+\end{equation}
+
+\emph{(c) (Rapidly decaying data.)} There is $\delta>0$, which depends only on $d$, with the following property. Let either $\beta>d$ and $a>0$, or $\beta=d$ and $a>3^d\log\big((2\nu+2)\sqrt5\big)$. For every $s\ge0$ there are $C_s,\eps_s>0$ such that for $0<\eps\le\eps_s$ and all data with~\eqref{eq:data} the solution exists for $\abs t\le\eps^{-2\nu-\delta}$, and for these times
+\begin{equation}\label{eq:resc}
+\sum_n\ang n^{2s}\,\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le C_s\,\eps^{2+\delta}.
+\end{equation}
+
+The constants $c,C,C_s,\eps_0,\eps_s$ depend on $d,\sG,\la,C_0,K_0$ and on the parameters $a,\beta,s$ which occur; the number $c$ in \textup{(a)} does not depend on $s$.
+\end{theorem}
+
+In (a) and (c) the solution exists in $H^{s'}$ for every $s'$, in (b) in $H^s$. In high dimension the existence for these times is a part of the claim. Table~\ref{tab:times} shows the times. The first row contains the cubic equation itself on almost every flat torus.
+
+\begin{table}[ht]
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{l|l|l|l|l}
+torus, $F$ & trivial & data in $H^s$ & $\abs{u_n(0)}\le\eps e^{-a\abs n}$ & decay as in (c)\\\hline
+(DC), $F_6=0$ & $\eps^{-6}$ & $c\,\eps^{-6}\,\ell^{(s-s_1)/d}$ & $\eps^{-6}\exp\big(c\,\ell^{1/(2d)}\big)$ & $\eps^{-6-\delta}$\\
+(DC), every $F$ & $\eps^{-4}$ & $c\,\eps^{-4}\,\ell^{(s-s_1)/d}$ & $\eps^{-4}\exp\big(c\,\ell^{1/(2d)}\big)$ & $\eps^{-4-\delta}$\\
+(A1), (A2), every $F$ & $\eps^{-4}$ & $c\,\eps^{-4}\,\ell^{(s-s_1)/(\mu_2d)}$ & $\eps^{-4}\exp\big(c\,\ell^{1/(d(d+1))}\big)$ & $\eps^{-4-\delta}$\\
+\end{tabular}
+\medskip
+\caption{The times of stability in Theorem~\ref{thm:main}}\label{tab:times}
+\end{table}
+
+\begin{itemize}
+\item \emph{All} data of the class in question are allowed, also resonant ones. No condition on the data involves $\eps$ or the arithmetic of the actions.
+\item For $\beta=1$ the data are analytic in a strip, and the strip may have any width. The data in (c) include all trigonometric polynomials of a fixed degree: if $\abs{u_n(0)}\le K_0\,\eps$ for $\abs n\le R_0$ and $u_n(0)=0$ for $\abs n>R_0$, then~\eqref{eq:data} holds for every $\beta$ and $a$, with another $K_0$. For $\beta=d$ the right side of~\eqref{eq:resa} is $C_s\,\eps^{2+c}$.
+\item In (a) and (c) all actions are controlled, with every weight $\ang n^{2s}$. In (b) the sum is $o(\eps^2)$ for $s'<s$, but for $s'=s$ we know only that it is at most $C\eps^2$. For $d\ge2$ it is an open problem whether the change of all actions is small in the norm of $H^s$ for data in $H^s$, even for equations with external parameters, see \cite[p.~5]{BC}.
+\item For $d=1$ and $\nu=2$ the theorem is essentially known: (a) with $s\le1$ is contained in \cite[Corollary~1.1]{P136b}, and (b) and (c) hold with better exponents, but only with the weight $\ang n^2$, by \cite{P136a,P136b}. For $d=1$ the cubic equation is integrable and has Birkhoff coordinates near zero, see \cite[Section~1]{BSt} and the references there. So for $d=1$ the theorem contains nothing new if $F=0$, and if $F_6=0$, then the trivial time $\eps^{-6}$ is elementary, and only the longer times are of interest.
+\end{itemize}
+
+The condition (A1) is necessary for a trivial time longer than $\eps^{-2}$.
+
+\begin{corollary}[an alternative]\label{cor:alternative}
+Let $d\ge2$, let all $g_{ij}$ be algebraic numbers, $\la\ne0$ and $F\in\cP(C_0)$, for instance $F=0$.
+\begin{enumerate}
+\item[(i)] If $\ang{\sG p,q}=0$ for some $p,q\in\Z^d\setminus\{0\}$, for instance on the square torus, there is $c>0$ such that for all small $\eps>0$ there is a solution whose data have exactly four Fourier coefficients different from zero, all of modulus $\eps$ and with indices which do not depend on $\eps$, and one of whose actions changes by at least $c\,\eps^2$ within the time $\eps^{-2}$.
+\item[(ii)] Otherwise Theorem~\ref{thm:main} holds: for data with $\abs{u_n(0)}\le K_0\,\eps\,e^{-a\abs n}$, $a>0$, the sum in~\eqref{eq:resa} is $o(\eps^2)$ for every $s$ and $\abs t\le\eps^{-4}\exp\big(c\,\ell^{1/(d(d+1))}\big)$.
+\end{enumerate}
+\end{corollary}
+
+The first part is elementary (Proposition~\ref{prop:orthogonal}). For the square torus much more is known, see Section~\ref{subsec:known}.
+
+\emph{Upper bounds.} For the cubic equation, and more generally for local $F$, on the tori of Theorem~\ref{thm:main} with $d\ge2$ we do not know any upper bound for the time of stability of all small data. In the class $\cP(C_0)$ with a large $C_0$, however, the powers $4$ and $6$ cannot be improved for all $F$. In every dimension there is one non-local $F$ of degree six and higher such that for every $s\ge1$ there are data of size $\eps$ in $H^s$ for which one action changes by $\frac1{13}\eps^2$ within the time $\eps^{-4}\,\ell^{\,806(1+s)}$ (Proposition~\ref{prop:upper}, which is taken from \cite{P136b}). An example of the same kind with $F_6=0$, where the time is at most $\eps^{-6}\,\ell^{\,805(1+s)}$ and the action changes by $c\,\eps^2$, is constructed in \cite[Proposition~30.4]{N5}; we do not prove this here, and we do not use it. So for data in $H^s$ and for the stability of the actions a gain by a power of $\log\frac1\eps$, with an exponent which grows linearly in $s$, has the right form for these two classes.
+
+\subsection{What the theorem does not say}\label{subsec:notsaid}
+\begin{itemize}
+\item \emph{Typical data.} For most data in $H^s$ much longer times are known on the tori of Theorem~\ref{thm:main}, namely all powers of $\frac1\eps$ \cite[Theorem~1.3]{BC}. Here the point is that no data are excluded. The times in Theorem~\ref{thm:main} are longer than the trivial time only by a factor which is $\eps^{-o(1)}$ in (a) and (b), and a small power of $\frac1\eps$ in (c).
+\item \emph{Longer times.} We do not know what happens after these times. In particular the theorem is compatible with the expectation in \cite[p.~3]{BC} which is quoted above.
+\item \emph{Constants.} We make no effort to optimize the exponents. The number $s_1=4\tau\mu_1+\frac{(\mu_2+1)d}2+1$ is explicit, but $s_0$ is large, and $\eps_0$ is not computed.
+\item \emph{Other equations.} The invariance under gauge rotations and translations is used. Equations with a potential, or with nonlinear terms which depend on $x$, are not considered.
+\end{itemize}
+
+\subsection{Ideas of the proof}\label{subsec:ideas}
+We put $u=\eps v$ and $\eta=\eps^2$. In the coordinates of the normal form the equation for the low modes is
+\[
+\La+\eta h_0+\eta^\nu g+\dots,\qquad h_0=\la\Big(\sum_n\abs{z_n}^2\Big)^2-\frac\la2\abs J^2,\qquad J=(\abs{z_n}^2)_n,
+\]
+where $g$ contains only resonant monomials of degree at most $2\nu+2$. The \emph{harmonic} of a monomial $z_{n_1}\cdots z_{n_j}\bar z_{m_1}\cdots\bar z_{m_j}$ is the vector $\ka=\sum_i(\unit{m_i}-\unit{n_i})$. It moves $J$ in the direction $\ka$, and in the slow time $\eta t$ it oscillates with the frequency $-\la\,\ka\cdot J$, which depends on the solution and may be small.
+
+\emph{(1) The resonances of degree six.} The coefficient of a resonant monomial of degree six in the normal form of the cubic equation is, if no $n_j$ is equal to some $m_l$, a multiple of
+\[
+\sum_{j,l=1}^3\frac1{\ang{\sG(n_{j'}-m_l),n_{j''}-m_l}},\qquad\{j,j',j''\}=\{1,2,3\}.
+\]
+Under (DC) the resonance means that $\sum_jn_j=\sum_lm_l$ and $\sum_jn_j\otimes n_j=\sum_lm_l\otimes m_l$. Then the points $n_1,n_2,n_3$ and $m_1,m_2,m_3$ are the images of the vertices of two equilateral triangles, which are inscribed in the same circle, under one affine map from the plane to $\R^d$. In these coordinates each denominator is a product of a function of $j-l$ and of a function of $j+l$ modulo $3$. So the sum is a product of two sums over $\Z/3\Z$, and one of them is zero (Lemma~\ref{lem:vanish}). For $d=1$ this is known, see Section~\ref{subsec:known}.
+
+\emph{(2) Arithmetic of the resonances.} Let $\abs{q_1}\ge\abs{q_2}\ge\dots$ be the indices of a nontrivial resonant monomial of degree six or eight, after common indices have been cancelled. Two of them can be large. But the other ones cannot all be small: we have $\abs{q_3}\ge c\abs{q_1}^{1/\mu_1}$ and $\abs{q_3}\,\abs{q_4}\ge c\abs{q_1}^{1/\mu_2}$ (Lemma~\ref{lem:product}). So every resonance with a high mode contains two high modes, and the product $\abs{q_3}\,\abs{q_4}$ of the moduli of the next two indices is large as well.
+
+\emph{(3) High modes.} Because of the small divisors the normal form is possible only for the modes $\abs n\le N$, where $N$ is a small power of $\frac1\eps$. The modes $\abs n\ge N^{1/4}$ are controlled in the way of Bernier and Camps \cite{BC}, by means of the clusters of Bourgain and of Berti and Maspero \cite{BM}: we use weights which are constant on clusters, and remove only monomials with $\abs\Om\ge1$, so that no small divisors occur. The monomials which remain and which change the weighted norm have a third index which is larger than a power of $N$, and their effect is negligible (Proposition~\ref{prop:high}).
+
+\emph{(4) Confinement.} This is the method of \cite{P136a,P136b}. Let $L$ be a small multiple of $(\log\frac1\eps)^{1/d}$, so that the number of the modes $\abs n\le L$ is a small multiple of $\log\frac1\eps$. Near every time $t_0$ there are a point $J^*$ and a small radius $r$ with $\abs{J(t_0)-J^*}\le r$ such that for all harmonics $\ka$ of these modes either $\ka\cdot J^*=0$ or $\abs{\ka\cdot J^*}>2kr$, $k=2\nu+2$. We consider $\abs{J-J^*}^2$. The harmonics with $\ka\cdot J^*=0$ do not change it, up to a derivative of a small function; this is where the convexity is used. Those with $\abs{\ka\cdot J^*}>2kr$ are removed by a correction which is a rational function. The other ones contain a mode $\abs n>L$. So $J$ moves by at most a constant times the integral of $\eta^\nu\theta_L$, where $\theta_L$ is the strength of the resonances with $\abs{q_1}>L$ (Proposition~\ref{prop:iteration}).
+
+\emph{(5) The two bootstraps.} By (2) $\theta_L\le CL^{-2}\,\cT_L\,\cS_L$, where $\cT_L=\sum_{\abs n\ge L/7}\abs n^2J_n$ is the energy of the high modes, and $\cS_L$ is small because it contains the third and the fourth index. The resonant dynamics preserves $\La=\sum_n\om_nJ_n$. So the energy $\cT_L$ is bounded by its initial value and by the change of the \emph{low} actions, and this change is bounded by the integral of $\theta_L$. This closes for all data as long as $\eta^\nu t\,\cS_L\,L^{d/2}$ is small; the factor $1/\cS_L$ is the gain over the trivial time. The norm in $H^s$ is controlled by the same quantities, where for the modes between $L$ and $N^{1/4}$ the resonances are estimated directly (Proposition~\ref{prop:middle}). For data in $H^s$ both steps use the bound for the product $\abs{q_3}\,\abs{q_4}$ in (2), and this bound determines the exponent in part~(b) of the theorem.
+
+\subsection{What was known}\label{subsec:known}
+We cite only what we have read, and say in the list of references where we could read only an abstract, a review or a quotation. If an arXiv number is given there, we read this version, and we use its numbering and its page numbers.
+
+\emph{The torus, clusters and high modes.} That a torus with (A1) has only trivial resonances of degree four is stated in \cite[Section~1.1]{BC}, as an extension of the observation of Kuksin and P\"oschel. The decomposition of $\Z^d$ into clusters goes back to Bourgain for the square torus and was proved for all flat tori by Berti and Maspero \cite[Theorem~2.1]{BM}, who used it for linear equations with a potential which depends on time \cite[Theorem~1.1]{BM}. Bambusi, Feola and Montalto \cite{BFM} were the first to use it for the long time control of the norm in $H^s$ of small solutions of nonlinear equations on irrational tori. Bernier and Camps \cite[Propositions~2.14 and~2.18]{BC} control in this way the high modes of all solutions of the present equation which satisfy a bootstrap hypothesis. Section~\ref{sec:high} is a variant of their argument. In \cite{N5} the high modes are controlled by a modified energy instead. Modified energies were used before for the long time existence of small solutions on irrational tori, in combination with a normal form, by Bernier, Feola, Gr\'ebert and Iandoli for the beam equation \cite[Sections~1.2 and~4]{BFGI} and by Feola, Iandoli and Murgante for the quantum hydrodynamical system \cite[Theorem~1.1 and Section~4]{FIM}. Together with one step of the normal form for the low modes, \cite[Proposition~2.14]{BC} seems to give the stability of all small data in $H^s$ for times $\eps^{-4+\delta'}$ with any $\delta'>0$, if $s$ is large; this is not stated there, but such times may be regarded as known.
+
+\emph{All small data, without external parameters.} For the cubic equation on the circle, with perturbations of order six, see \cite{P136a,P136b} and the papers which are quoted there. For quasi-linear perturbations of this equation Feola, Gr\'ebert and Iandoli \cite[Theorem~2]{FGI} proved the stability of the norm of all small data up to the time $c\,\eps^{-4}$. In dimension $d\ge2$ there are results on equations whose linear frequencies are non-resonant for almost every metric. For the beam equation and for the quantum hydrodynamical system all small data are stable up to the time $\eps^{-r}$ for every $r$ on almost every flat torus, by Bambusi, Feola and Montalto \cite[Theorems~5.7 and~5.13, Corollaries~5.8 and~5.14]{BFM}; earlier results on rectangular tori, for shorter times, are due to Bernier, Feola, Gr\'ebert and Iandoli \cite[Theorem~1]{BFGI} and to Feola, Iandoli and Murgante \cite[Theorem~1.1]{FIM}. The numbers $\ang{\sG n,n}$, however, are resonant for every metric. For nonlinear Schr\"odinger equations there are results for all data near a plane wave: Faou, Gauckler and Lubich \cite[Theorem~1.1]{FGL} for the square torus, for almost every value of the $L^2$ norm and under the condition of linear stability, and \cite[Theorem~5.22, Corollary~5.23]{BFM} for almost every metric, under a condition on the nonlinear term at the plane wave. On $\R\times\T^d$, with an admissible torus $\T^d$, Camps and Staffilani \cite[Theorem~1.3]{CS} prove global bounds for all data which are small in a norm which contains additional derivatives and a decay in the direction $\R$. For the square torus Feola and Massetti \cite[Theorem~1.2]{FM} consider data with $\norm{u(0)}_s\le\eps$ and $(2M)^s\norm{u(0)}_0\le\eps$, where $M$ is an absolute constant, and obtain a time which is longer than $\eps^{-2}$ by a factor which grows exponentially with $s$. With a random convolution potential there are results for all small data in \cite[Theorem~1.1]{FG} (analytic data on the square torus) and \cite[Theorem~5.3]{BFM} (data in $H^s$ on every flat torus); there the parameters exclude the resonances. For certain quadratic nonlinearities with one derivative Feola and Montalto \cite[Theorem~1.1]{FMo} prove the stability of all small data up to the time $c\,\eps^{-2}$ on every flat torus, for almost every value of a mass.
+
+\emph{Resonances of degree six.} In his survey \cite[p.~III--10]{C} of \cite{BC} Camps writes after the first normal form step that ``it is a priori not possible to gain another order due to potential resonances of degree~6''. For $d=1$ and the cubic equation Bernier, Faou and Gr\'ebert note \cite[p.~38, footnote]{BFG} that ``a long but straightforward computation'' shows that up to order six the normal form ``depends only on the actions'', and they call this a ``sort of reminiscence of the complete integrability''; the proof is not given there. Jin and Ma \cite[Theorem~2]{JM} prove for the cubic equation on the circle that the coefficients of the normal form of every order vanish on the resonance surface outside of a subvariety of lower dimension; for the degree six they write down the identity, with three terms \cite[Remark~5]{JM}. Sutherland and Yim \cite[Theorem~5.1]{SY} compute the sum over the nine channels for a family of equations in one dimension, and find when it vanishes. Before these papers, the vanishing for the cubic equation and $d=1$ was stated as the result of a computation by Laurie, Bortolozzo, Nazarenko and Residori \cite[Appendix~D]{LBNR} and by Dyachenko, Kachulin and Zakharov \cite[end of Section~2]{DKZ}; compare also Laurie, L'vov, Nazarenko and Rudenko \cite[Appendix~B.1]{LLNR} for the local induction approximation of a vortex line. Lemma~\ref{lem:vanish} shows that the cancellation takes place in every dimension under (DC). The identity for $d\ge2$ can be reduced to the one for $d=1$, see ``Reduction to dimension one'' after the proof of the lemma. The equation itself, however, is not integrable for $d\ge2$ in the sense in which it is for $d=1$: by \cite[Corollary~26.3]{N5} it has no real analytic Birkhoff coordinates near zero which are tangent to the identity, on any flat torus with $d\ge2$. (This says nothing about the origin of the identity. About the equation on $\R^d$, $d\ge2$, Zakharov and Schulman \cite[Section~4]{ZS} say that it ``cannot possess any additional integral of motion with quadratic main part''.) Under (A1) and (A2) alone the cancellation is false in general, and for $d\ge2$ it does not extend to the degree eight (Section~\ref{subsec:remarks}). On irrational rectangular tori of dimension two, where (A1) and (DC) fail, Staffilani and Wilson \cite[Remark~8]{SW} say that the term of order six of the normal form is ``similar to the order six term for the Hamiltonian for the quintic NLSE''. This does not contradict Lemma~\ref{lem:vanish}: on these tori there are resonances of degree six which do not satisfy its second hypothesis.
+
+\emph{Typical data.} Besides \cite{BC} we mention the results for $d=1$. For the nonlinear Schr\"odinger equation, for a fixed small $\eps$ and with a probability close to one, see Bourgain \cite{Bo00}, Bernier, Faou and Gr\'ebert \cite[Theorem~2.3]{BFG} and Liu and Xiang \cite[Theorem~2.1]{LX}, where the last authors obtain times longer than all powers of $\frac1\eps$ for Gevrey data. Faou \cite[p.~V-6]{F} states in his survey of \cite{BFG} that for almost every profile $v_0$ of a class of Sobolev type the data $\eps v_0$ are stable for all $\eps<\eps_0(v_0)$; for the Schr\"odinger--Poisson equation this follows from \cite[Theorem~2.4]{BFG}, see also \cite[Theorem~1.1 and Corollary~1.6]{BCGW}, while for the nonlinear Schr\"odinger equation we found no proof. A result of the same type for periodic water waves in infinite depth is due to He, Xiao and Cao \cite[Corollary~8.3]{HXC}. We do not consider such questions here.
+
+\emph{Growth and exchange of energy.} For the square torus Colliander, Keel, Staffilani, Takaoka and Tao \cite{CKSTT} construct solutions whose Sobolev norm grows by any factor; by \cite[p.~3]{BC} this implies that the norm in $H^s$ is not stable for all small data after the time $\eps^{-2}\log\frac1\eps$. Carles and Faou \cite[Theorem~1.1]{CF} describe for an explicit trigonometric polynomial on the square torus how the modes are excited one after the other. Chen \cite[Theorem~1]{Ch} announces a solution with smooth data on the square torus whose norm in $H^s$ tends to infinity for every $s>1$. On rectangular tori of dimension two Giuliani and Guardia construct solutions whose norm in $H^s$ grows by any factor, for almost all ratios of the sides with data which are small in $L^2$ \cite[Theorem~2.1]{GG2}, and for a set of very well approximable ratios with data which are small in $H^s$ \cite[Theorem~2.2]{GG2}. For irrational ratios Staffilani and Wilson \cite[Theorem~1]{SW} show that the modes outside of a fixed box remain small up to the time $\eps^{-2}$, if the data are smooth and have all their modes in this box. On all these tori there are orthogonal frequencies. We did not find any theorem on instability for tori with (A1).
+
+\emph{Convexity.} That the conservation of the energy and of a linear form confines the actions is the classical mechanism in the convex case of Nekhoroshev's theorem. For its use for partial differential equations, for data near finitely many modes, see Bambusi \cite{Bam} and P\"oschel \cite{P}. The history of the method, and of the points $J^*$ with many exact resonances, is discussed in \cite[Section~1.8]{P136b}. Bourgain and Kaloshin \cite{BK} construct instability for perturbations of quasi-convex systems ``already when the dimension $2d$ of phase space becomes as large as $\log\frac1\eps$''.
+
+\emph{What seems to be new.} We found no earlier theorem which gives, for the nonlinear Schr\"odinger equation on a torus of dimension $d\ge2$ without external parameters, the stability of all small data near zero for longer times than $\eps^{-4}$. This statement is based on about $240$ queries to arXiv by two AI agents and on the introductions of the papers above; such a search can miss papers. New are, to our knowledge, Theorem~\ref{thm:main} for $d\ge2$, the trivial time $\eps^{-6}$ for the cubic equation on almost every flat torus with $d\ge2$, and Lemma~\ref{lem:vanish} for $d\ge2$, which can be reduced to the known case $d=1$; see also the section on the provenance. The convexity mechanism, the clusters and the treatment of the high modes are not new.
+
+\subsection{What stays open}\label{subsec:open}
+\begin{enumerate}
+\item \emph{More powers.} For the cubic equation on the tori of Theorem~\ref{thm:main} with $d\ge2$ we do not know whether every power of $\frac1\eps$ is possible for all trigonometric polynomials of a fixed degree. For $d=1$ and all bounded sets of entire functions this is true, for every $F\in\cP(C_0)$ \cite[Corollary~1.2]{P136a}. In that proof the high modes stay small because their energy is controlled together with the low actions for all these times. For $d\ge2$ the difficulty is the norm in $H^s$: a resonance with $\ka\cdot J^*=0$ which contains modes near $L$ and near $L^{\mu_1}$ can move energy to the higher modes, and there is no reason why this should stop.
+\item \emph{Upper bounds.} Is there an unstable solution of the cubic equation on a torus with (A1) and $d\ge2$? We do not know any upper bound for the time of stability of all small data for this equation, nor for local equations. We also do not know any upper bound for the time up to which the norm in $H^s$ remains of the size $\eps$, for any $F\in\cP(C_0)$ on these tori.
+\item \emph{The exact gain.} For data in $H^s$ the exponents of $\log\frac1\eps$ in Theorem~\ref{thm:main}(b) and in the upper bounds of Section~\ref{subsec:results} are far apart.
+\item \emph{Other tori.} We do not treat tori with (A1) which do not satisfy (A2).
+\end{enumerate}
+
+\subsection{Organization}\label{subsec:organization}
+Section~\ref{sec:prelim} contains the scaling and a normal form lemma, which is used twice. Section~\ref{sec:res} contains the arithmetic of the resonances and the identity for the degree six. The high modes are treated in Section~\ref{sec:high}, the low modes in Section~\ref{sec:low}, the confinement of the actions in Section~\ref{sec:conf}. Theorem~\ref{thm:main} is proved in Section~\ref{sec:proof}. Section~\ref{sec:compl} contains the complements on tori with orthogonal frequencies and on upper bounds, and some remarks. The paper can be read without \cite{P136a,P136b}, except for Proposition~\ref{prop:upper}, whose proof quotes a theorem of \cite{P136b}. The proofs use only standard facts: local existence and continuous dependence for semilinear equations in $H^s$, $s>\frac d2$, and elementary properties of analytic maps between Banach spaces. No proof depends on a computation by a machine, except that the proof of the quoted theorem contains a finite exact computation.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Notation}\label{subsec:notation}
+We write $\abs{\,\cdot\,}$ for the Euclidean norm of vectors in $\R^d$, of $d\times d$ matrices and of real sequences, and $\ang{\xi,\xi'}$ for the scalar product of $\R^d$. We fix $0<g_-\le g_+$ with
+\begin{equation}\label{eq:gpm}
+g_-\abs\xi^2\le\ang{\sG\xi,\xi}\le g_+\abs\xi^2\qquad(\xi\in\R^d).
+\end{equation}
+For complex sequences $z=(z_n)_{n\in\Z^d}$ let $\oo z=\sum_n\abs{z_n}$ and $\norm z_s^2=\sum_n\ang n^{2s}\abs{z_n}^2$. If $s>\frac d2$, then $\oo z\le C_s\norm z_s$. We often identify a function with the sequence of its Fourier coefficients. The vector $J=J(z)=(\abs{z_n}^2)_n$ is the vector of the actions of $z$.
+
+\emph{Constants.} $C\ge1$ and $c>0$ denote constants which depend only on $d$, $\sG$ (with the numbers $\gamma$ and $\tau$ in the conditions), $\la$ and $C_0$. If they depend also on other parameters, we write $C_s$, $C(s,K)$ and so on, or say it. They may change from line to line; constants with a number are fixed. ``For small $\eps$'' means for $0<\eps\le\eps_0$, where $\eps_0>0$ depends on the same parameters as the constants in the statement.
+
+\emph{Brackets.} For complex valued functions $G,G'$ of $z$ let
+\[
+\{G,G'\}=-i\sum_n\big(\pa_{z_n}G\,\pa_{\bar z_n}G'-\pa_{\bar z_n}G\,\pa_{z_n}G'\big),
+\]
+so that $\dot G=\{G,H\}$ along the solutions of $i\dot z_n=\pa H/\pa\bar z_n$. We put
+\[
+\oo{X_G}=\sum_n\big(\abs{\pa_{z_n}G}+\abs{\pa_{\bar z_n}G}\big),\qquad\norm{X_G}_s=\bnorm{(\pa_{z_n}G)_n}_s+\bnorm{(\pa_{\bar z_n}G)_n}_s .
+\]
+As $\{\abs{z_n}^2,G\}=i\big(z_n\pa_{z_n}G-\bar z_n\pa_{\bar z_n}G\big)$, the Cauchy--Schwarz inequality gives
+\begin{equation}\label{eq:sumbracket}
+\sum_n\ang n^{2s}\,\babs{\{\abs{z_n}^2,G\}(z)}\le\norm z_s\,\norm{X_G(z)}_s .
+\end{equation}
+
+\emph{Monomials.} A monomial of degree $2j$ is a product $\mathbf z=z_{n_1}\cdots z_{n_j}\bar z_{m_1}\cdots\bar z_{m_j}$, where we always assume that $\sum_in_i=\sum_im_i$. The $n_i$ are its indices with the sign $+$, and the $m_i$ its indices with the sign $-$. To a monomial belong the integer matrix $S$, the \emph{divisor} $\Om$ and the \emph{harmonic} $\ka$,
+\begin{equation}\label{eq:SOmega}
+S=\sum_in_i\otimes n_i-\sum_im_i\otimes m_i,\qquad\Om=\sum_i\om_{n_i}-\sum_i\om_{m_i}=\tr(\sG S),\qquad\ka=\sum_i(\unit{m_i}-\unit{n_i}),
+\end{equation}
+where $\unit n$ is the $n$-th coordinate vector. With $\ka\cdot w=\sum_n\ka_nw_n$ we have for real numbers $w_n$ and for functions $G=G(J)$ which depend only on the actions
+\begin{equation}\label{eq:monbr}
+\{\mathbf z,\La\}=-i\,\Om\,\mathbf z,\qquad\Big\{\sum_nw_n\abs{z_n}^2,\mathbf z\Big\}=-i\,(\ka\cdot w)\,\mathbf z,\qquad\{\mathbf z,G\}=i\,(\ka\cdot\pa_JG)\,\mathbf z .
+\end{equation}
+A monomial is \emph{resonant} if $\Om=0$, and \emph{trivial} if $\ka=0$. In the second case the $m_i$ are a permutation of the $n_i$, and $\mathbf z$ is a product of actions.
+
+\subsection{Polynomials with bounded coefficients}\label{subsec:poly}
+For a set $B\subset\Z^d$ and $j\ge1$ let $\cP_j(B)$ be the space of all
+\[
+P(z)=\sum c(n,m)\,z_{n_1}\cdots z_{n_j}\bar z_{m_1}\cdots\bar z_{m_j},\qquad\abs P:=\sup\abs{c(n,m)}<\infty,
+\]
+where the sum is over all $n,m\in B^j$ with $\sum n_i=\sum m_i$. We may assume that $c$ is symmetric in $n$ and in $m$. $P$ is real if and only if $c(m,n)=\overline{c(n,m)}$. So $F\in\cP(C_0)$ means that $F=\sum_{j\ge3}F_{2j}$ with real $F_{2j}\in\cP_j(\Z^d)$ and $\abs{F_{2j}}\le C_0^{\,j}$. For $P\in\cP_j(B)$, $P'\in\cP_{j'}(B)$ and $s\ge0$
+\begin{gather}
+\abs{P(z)}\le\abs P\,\oo z^{2j},\qquad\oo{X_P(z)}\le2j\,\abs P\,\oo z^{2j-1},\qquad\norm{X_P(z)}_s\le(2j)^{s+2}\,\abs P\,\oo z^{2j-2}\,\norm z_s,\label{eq:polysize}\\
+\{P,P'\}\in\cP_{j+j'-1}(B),\qquad\abs{\{P,P'\}}\le2jj'\,\abs P\,\abs{P'}.\label{eq:polybracket}
+\end{gather}
+Indeed, because of $\sum n_i=\sum m_i$ one index of a monomial is determined by the others. This gives the first two estimates. If $l=\pm q_1\pm\dots\pm q_{2j-1}$, then $\ang l^s\le(2j-1)^s\max_i\ang{q_i}^s$; so each of the two parts of $\norm{X_P(z)}_s$ is at most $j\abs P(2j-1)^{s+1}$ times the norm in $\ell^2$ of the convolution of one sequence $(\ang n^s\abs{z_n})$ and $2j-2$ sequences $(\abs{z_n})$, and Young's inequality gives the third estimate. In each of the two sums in $\{P,P'\}$ there are $jj'$ choices for the two factors which are removed, and the index of these factors is determined by the other indices.
+
+\subsection{Scaling, existence of solutions}\label{subsec:scaling}
+We put
+\[
+u=\eps v,\qquad\eta=\eps^2 .
+\]
+Then $v$ satisfies the equations $i\dot v_n=\pa H_\eps/\pa\bar v_n$ with
+\begin{equation}\label{eq:Heps}
+H_\eps(v)=\eps^{-2}H(\eps v)=\La(v)+\eta H_4(v)+\sum_{j\ge3}\eta^{j-1}F_{2j}(v),\qquad H_4=\frac\la2\sum_{n_1+n_2=m_1+m_2}v_{n_1}v_{n_2}\bar v_{m_1}\bar v_{m_2} .
+\end{equation}
+The theorems are statements on $\eps^{-2}I_n=\abs{v_n}^2$.
+
+Let $s\ge1$ and $s>\frac d2$. By~\eqref{eq:polysize} the vector field of $H-\La$ is real analytic from the set of all $u\in H^s$ with small $\oo u$ to $H^s$, and $\norm{X_{H-\La}(u)}_{s'}\le C_{s'}\oo u^2\norm u_{s'}$ for all $s'\ge0$ there. The bound for $\oo u$ depends only on $C_0$. So for data in $H^s$ with small $\oo{u(0)}$ there is a unique local solution in $C([0,t];H^s)$, which depends continuously on the data; the time of existence is bounded from below by a number which depends only on a bound for the norm in $H^s$; the solution can be continued as long as its norm in $H^s$ is bounded and $\oo{u}$ is small; and if $u(0)\in H^{s'}$ with $s'>s$, then the solution is in $H^{s'}$ as long as it exists in $H^s$. We call a solution \emph{smooth} if its data are in $H^{s'}$ for all $s'$. A smooth solution $v$ of~\eqref{eq:Heps} is $C^1$ in time with values in every $H^{s'}$.
+
+It suffices to consider times $t\ge0$. For if $u(t)$ is a solution of the system with the Hamiltonian $H(u)$, then $(\overline{u_n(-t)})_n$ is a solution of the system with the Hamiltonian $H((\bar u_n)_n)$, and this is of the form $H_\la+\wt F$ with $\wt F\in\cP(C_0)$, where $\wt F_6=0$ if $F_6=0$.
+
+\subsection{A normal form lemma}\label{subsec:nf}
+We shall use normal forms twice: for all modes, where only monomials with $\abs\Om\ge1$ are removed (Section~\ref{sec:high}), and for finitely many modes, where all non-resonant monomials up to a certain degree are removed (Section~\ref{sec:low}). The following lemma contains both cases.
+
+For $B\subset\Z^d$ let $H_B$ be the restriction of $H_\eps$ to the space of all $z$ with $z_n=0$ for $n\notin B$; so all monomials with an index outside of $B$ are omitted. For $r>0$ let
+\[
+\cD_r=\{z\in H^s:\ z_n=0\text{ for }n\notin B,\ \oo z<r\}.
+\]
+
+\begin{lemma}\label{lem:nf}
+Let $\nu\in\{2,3\}$, $s\ge1$, $s>\frac d2$, $R\ge1$, $D\ge1$ and $B\subset\Z^d$. Let $\cG$ be a set of monomials with indices in $B$ and with $\abs\Om\ge1/D$, which with a monomial also contains its complex conjugate. There are $C$, which depends only on $\la$ and $C_0$, and $\eta_0>0$ and $C_{s,R}$, which depend on $\la,C_0,s,R$, such that for $\eta D^\nu\le\eta_0$ there is a real analytic symplectic map $\Phi$ from $\cD_{2R}$ into $\cD_{3R}$, whose image contains $\cD_R$ and which commutes with $z\mapsto e^{i\alpha}z$, $\alpha\in\R$, with the following properties.
+\begin{enumerate}
+\item[(i)] $\oo{\Phi(z)-z}\le C_{s,R}\,\eta D^\nu$ and $\norm{\Phi(z)-z}_s\le C_{s,R}\,\eta D^\nu\norm z_s$ on $\cD_{2R}$, and the same holds for $\Phi^{-1}$ on $\cD_R$. The derivatives of these maps have norm at most $2$ in $\ell^1$.
+\item[(ii)] $\displaystyle H_B\circ\Phi=\La+\sum_{j=2}^{\nu+1}\eta^{j-1}G_j+\eta^{\nu+1}Q$, where $G_j\in\cP_j(B)$ is real, contains no monomial of $\cG$, and satisfies $\abs{G_j}\le(CD^\nu)^{j-1}$.
+\item[(iii)] $\oo{X_Q(z)}\le C_{s,R}\,D^{\nu(\nu+1)}$ and $\norm{X_Q(z)}_s\le C_{s,R}\,D^{\nu(\nu+1)}\norm z_s$ on $\cD_{2R}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We write $G\prec A$ for a series $G=\sum_{j\ge2}\eta^{j-1}G_j$ with real $G_j\in\cP_j(B)$ and $\abs{G_j}\le A^{j-1}$. So $H_B-\La\prec\max(1,\abs\la,C_0^2)$.
+
+\emph{One step.} Let $2\le j\le\nu+1$ and $A\ge1$, let $\La+G$ with $G\prec A$ be the present Hamiltonian, and suppose that $G_i$ contains no monomial of $\cG$ for $i<j$. Let $\chi\in\cP_j(B)$ have the coefficient $ic/\Om$ on every monomial of degree $2j$ in $\cG$, where $c$ is its coefficient in $G_j$, and the coefficient $0$ on all other monomials. As $G_j$ is real and $\Om$ changes its sign if $n$ and $m$ are exchanged, $\chi$ is real. Moreover $\abs\chi\le DA^{j-1}$, and by~\eqref{eq:monbr} $\{\La,\chi\}=-G_j^{\cG}$, where $G_j^\cG$ is the part of $G_j$ which consists of the monomials in $\cG$. Let $\Phi_j^t$ be the flow of the Hamiltonian $\eta^{j-1}\chi$. As $\La$ is $C^1$ on $H^s$ and $X_\chi$ has values in $H^s$,
+\[
+(\La+G)\circ\Phi_j^1=\La-\eta^{j-1}\int_0^1G_j^\cG\circ\Phi_j^t\,dt+G\circ\Phi_j^1 .
+\]
+We expand the right side with $P\circ\Phi_j^t=\sum_{k\ge0}\frac1{k!}(t\eta^{j-1})^k\ad_\chi^kP$, $\ad_\chi P=\{P,\chi\}$. For $P\in\cP_i(B)$ we have $\ad^k_\chi P\in\cP_{i+k(j-1)}(B)$ and by~\eqref{eq:polybracket}
+\[
+\frac1{k!}\babs{\ad_\chi^kP}\le\frac{\abs\chi^k\abs P}{k!}\prod_{l<k}2j\big(i+l(j-1)\big)\le C^{i+k}\abs\chi^k\abs P .
+\]
+With $\abs P\le A^{i-1}$ and $q=i+k(j-1)$ this is at most $C^{i+k}D^kA^{q-1}$, and it belongs to the power $\eta^{q-1}$. For given $q$ there are at most $q$ such pairs $(i,k)$, and $k\le q-1$, $i\le q\le2(q-1)$. Hence $(\La+G)\circ\Phi_j^1=\La+G'$ with $G'\prec CDA$, $G'_i=G_i$ for $i<j$, and $G'_j=G_j-G_j^\cG$.
+
+\emph{All steps.} After the steps $j=2,\dots,\nu+1$ we have $H_B\circ\Phi=\La+G$ with $\Phi=\Phi_2^1\circ\dots\circ\Phi_{\nu+1}^1$ and $G\prec CD^\nu$, and $G_2,\dots,G_{\nu+1}$ contain no monomial of $\cG$. This is (ii) with $Q=\sum_{j\ge\nu+2}\eta^{j-\nu-2}G_j$. Before the step $j$ we have $A\le CD^{j-2}$, so $\eta^{j-1}\abs\chi\le C\eta^{j-1}D^{1+(j-2)(j-1)}\le C(\eta D^\nu)^{j-1}$. By~\eqref{eq:polysize} the vector field of $\eta^{j-1}\chi$ is at most $C_{s,R}\,\eta D^\nu$ in $\ell^1$ and at most $C_{s,R}\,\eta D^\nu\norm z_s$ in $H^s$ for $\oo z\le4R$. If $\eta D^\nu$ is small, the flows with complex times $\abs t\le2$ exist on $\cD_{3R}$ and are close to the identity, so the series above converge; the series $\sum\eta^{j-1}G_j$ and the series of the vector fields converge for $\oo z\le4R$ as well. This proves (i), and (iii) follows from~\eqref{eq:polysize} and $\abs{G_j}\le(CD^\nu)^{j-1}$. Finally $\Phi$ commutes with $z\mapsto e^{i\alpha}z$, because all $\chi$ are invariant.
+\end{proof}
+
+For a smooth solution $v$ with values in $\cD_R$, where $B=\Z^d$, the function $\wh v=\Phi^{-1}(v)$ is $C^1$ in time with values in $H^s$ and satisfies the Hamiltonian equations with the Hamiltonian $H_\eps\circ\Phi$. Let $w_n$ be real numbers with $\abs{w_n}\le C\ang n^{2s}$, and $W=\sum_nw_n\abs{z_n}^2$. Since $\{\abs{z_n}^2,\La\}=0$, we get, first for finite sums and then by~\eqref{eq:sumbracket} and dominated convergence for the whole sum,
+\begin{equation}\label{eq:chainW}
+W(\wh v(t))-W(\wh v(0))=\int_0^t\big\{W,H_\eps\circ\Phi-\La\big\}(\wh v(t'))\,dt' .
+\end{equation}
+
+\section{Resonances}\label{sec:res}
+
+In this section $\sG$ satisfies \textup{(A1)} and \textup{(A2)}.
+
+\begin{lemma}\label{lem:divisors}
+\textup{(i)} A monomial of degree four is resonant if and only if it is trivial.
+\textup{(ii)} Let $x\ge1$. For every monomial of degree at most eight whose indices have modulus at most $x$, either $\Om=0$ or $\abs\Om\ge c\,x^{-2\tau}$.
+\end{lemma}
+
+\begin{proof}
+(i) Let $n_1+n_2=m_1+m_2$, $p=n_1-m_1=m_2-n_2$ and $q=n_1-m_2=m_1-n_2$. For every $\xi$, with $a_i=\ang{n_i,\xi}$ and $b_i=\ang{m_i,\xi}$,
+\[
+\ang{S\xi,\xi}=(a_1-b_1)(a_1+b_1)-(b_2-a_2)(b_2+a_2)=\ang{p,\xi}(a_1+b_1-a_2-b_2)=2\ang{p,\xi}\ang{q,\xi}.
+\]
+So $S=p\otimes q+q\otimes p$ and
+\begin{equation}\label{eq:quartdiv}
+\Om=2\ang{\sG p,q},\qquad p=n_1-m_1,\quad q=n_1-m_2 .
+\end{equation}
+By (A1), $\Om=0$ only if $p=0$ or $q=0$, that is, if the monomial is trivial. (ii) If $\Om\ne0$, then $S\ne0$ and $\abs S\le8x^2$, and (A2) gives $\abs\Om\ge\gamma(8x^2)^{-\tau}$.
+\end{proof}
+
+\subsection{High harmonics}\label{subsec:high}
+Let $\mathbf z$ be a monomial of degree six or eight which is resonant and not trivial. If some $n_i$ is equal to some $m_l$, we cancel this pair and repeat this until no such pair is left. The harmonic $\ka$ does not change, and the remaining monomial is still resonant, because $S$ does not change. It has $j\in\{3,4\}$ indices of each sign: for $j=1$ the relation $\sum n_i=\sum m_i$ would give a further pair, and for $j=2$ it would be trivial by Lemma~\ref{lem:divisors}(i), so that there would be a further pair as well. We write
+\begin{equation}\label{eq:order}
+q_1,\dots,q_{2j}\quad\text{with}\quad\abs{q_1}\ge\abs{q_2}\ge\dots\ge\abs{q_{2j}}
+\end{equation}
+for the remaining indices, and call them the indices of $\ka$. So $\abs\ka_1:=\sum_n\abs{\ka_n}=2j$, and $q_1,\dots,q_{2j}$ are determined by $\ka$ up to their order. Since no index occurs with both signs, $\abs{q_1}\ge1$.
+
+\begin{lemma}\label{lem:product}
+Let $\mu_1,\mu_2$ be the numbers \eqref{eq:mu}. There is $c_1\in(0,1]$ such that for all resonant, non-trivial monomials of degree six or eight, with $x=\abs{q_1}$,
+\[
+\abs{q_2}\ge\tfrac x7,\qquad\abs{q_4}\ge1,\qquad\abs{q_3}\ge c_1x^{1/\mu_1},\qquad\abs{q_3}\,\abs{q_4}\ge c_1x^{1/\mu_2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\si_i=1$ if $q_i$ is one of the $n$, and $\si_i=-1$ if it is one of the $m$. So
+\[
+\sum_i\si_i=0,\qquad\sum_i\si_iq_i=0,\qquad\sum_i\si_i\,\om_{q_i}=0,
+\]
+and $q_i\ne q_l$ if $\si_i\ne\si_l$. The second relation gives $\abs{q_1}\le7\abs{q_2}$. Suppose that $q_4=0$. Then $q_4=\dots=q_{2j}=0$, and these $2j-3$ indices have the same sign. As there are only $j$ indices of each sign, $2j-3\le j$. So $j=3$, the indices $q_1,q_2,q_3$ have the other sign, and $\om_{q_1}+\om_{q_2}+\om_{q_3}=0$. This contradicts $\abs{q_1}\ge1$. So $\abs{q_4}\ge1$. Let
+\[
+b=\abs{q_3},\qquad y=\abs{q_4},\qquad b\ge y\ge1 .
+\]
+
+\emph{$\si_1=\si_2$.} Then $g_-x^2\le\om_{q_1}+\om_{q_2}\le\sum_{i\ge3}\om_{q_i}\le6g_+b^2$. So $b\ge cx$, and as $x,y,\mu_1,\mu_2\ge1$, both lower bounds follow. From now on let $\si_1\ne\si_2$; after an exchange of all signs, $\si_1=1$ and $\si_2=-1$. Put
+\[
+\alpha=q_1-q_2=-\sum_{i\ge3}\si_iq_i .
+\]
+Then $\alpha\in\Z^d$, $\alpha\ne0$ and $\abs\alpha\le6b$.
+
+\emph{The case \textup{(DC)}.} Here $\Om=0$ implies $S=0$. Since $q_2=q_1-\alpha$, this means
+\[
+q_1\otimes\alpha+\alpha\otimes q_1-\alpha\otimes\alpha=-\sum_{i\ge3}\si_i\,q_i\otimes q_i .
+\]
+The right side has norm at most $6b^2$, and $\abs{q_1\otimes\alpha+\alpha\otimes q_1}^2=2\abs{q_1}^2\abs\alpha^2+2\ang{q_1,\alpha}^2$. Hence $\sqrt2\,x\abs\alpha\le6b^2+\abs\alpha^2$. If $b\ge\frac x{16}$, then $by\ge\frac x{16}$. If $b<\frac x{16}$, then $\abs\alpha^2\le6b\abs\alpha\le\frac38x\abs\alpha$, so
+\[
+1\le\abs\alpha\le\frac{6b^2}{(\sqrt2-\frac38)x}\le\frac{5.8\,b^2}x<\frac38\,b .
+\]
+Now $5y\ge\babs{\sum_{i\ge4}\si_iq_i}\ge b-\abs\alpha\ge\frac58b$, thus $y\ge\frac b8$ and $x\le5.8\,b^2\le47\,by$. So always $by\ge\frac x{47}$, and $b^2\ge by$. This proves the claim for $\mu_1=2$, $\mu_2=1$.
+
+\emph{The general case.} Let $g_1,\dots,g_r$ be a basis of the vector space over $\Q$ which is generated by the entries of $\sG$, such that $\sG=\sum_{l=1}^rg_l\sG_l$ with symmetric \emph{integer} matrices $\sG_l$. If $S$ is a symmetric integer matrix and $\tr(\sG S)=0$, then $\tr(\sG_lS)=0$ for all $l$. So with $Q_l(\xi)=\ang{\sG_l\xi,\xi}$ we have $\sum_i\si_iQ_l(q_i)=0$ for all $l$. Moreover, \emph{the vectors $\sG_1\alpha,\dots,\sG_r\alpha$ span $\R^d$}. For otherwise, as they are integer vectors, there is $q\in\Z^d\setminus\{0\}$ which is orthogonal to all of them, and then $\ang{\sG\alpha,q}=0$, in contradiction to (A1).
+
+Let $\alpha'=\sum_{i\ge4}\si_iq_i$; so $\abs{\alpha'}\le5y$ and $\alpha=-\si_3q_3-\alpha'$. We have $Q_l(q_1)-Q_l(q_2)=2\ang{\sG_l\alpha,q_1}-Q_l(\alpha)$ and $\abs{\sum_{i\ge4}\si_iQ_l(q_i)}\le Cy^2$. If $\si_3=1$, then $Q_l(q_3)=Q_l(\alpha+\alpha')$, and the relation $\sum_i\si_iQ_l(q_i)=0$ gives
+\[
+\babs{2\ang{\sG_l\alpha,q_1}+2\ang{\sG_l\alpha,\alpha'}}\le Cy^2 .
+\]
+If $\si_3=-1$, then $-Q_l(q_3)=-Q_l(\alpha+\alpha')$, and it gives
+\[
+\babs{2\ang{\sG_l\alpha,q_1}-2Q_l(\alpha)-2\ang{\sG_l\alpha,\alpha'}}\le Cy^2 .
+\]
+So in both cases $\abs{\ang{\sG_l\alpha,\xi}}\le Cy^2$ for all $l$, with $\xi=q_1+\alpha'$ or $\xi=q_1-\alpha-\alpha'$. Choose $d$ of the vectors $\sG_l\alpha$ which form a basis of $\R^d$. The matrix with these rows is an integer matrix, so the modulus of its determinant is at least $1$, and its entries are at most $C\abs\alpha\le Cb$. By Cramer's rule $\abs\xi\le Cb^{d-1}y^2$. Hence
+\begin{equation}\label{eq:xby}
+x\le\abs\xi+\abs\alpha+\abs{\alpha'}\le C\big(b^{d-1}y^2+b\big).
+\end{equation}
+As $y\le b$, this gives $x\le Cb^{d+1}$. Next, $b\le by\le(by)^{\mu_2}$. If $d\le3$, then $b^{d-1}y^2\le(by)^{(d+1)/2}$, because the quotient of the two sides is $(y/b)^{(3-d)/2}\le1$; and if $d\ge3$, then $b^{d-1}y^2\le(by)^{d-1}$, because the quotient is $y^{3-d}\le1$. So $x\le C(by)^{\mu_2}$ with $\mu_2=\max(\frac{d+1}2,d-1)$.
+\end{proof}
+
+\begin{remark}\label{rem:onedim}
+For $d=1$ the two pairs in~\eqref{eq:mu} are the same, $\mu_1=2$ and $\mu_2=1$. If (DC) holds, the exponents in Lemma~\ref{lem:product} cannot be improved, in any dimension: for integers $b\ge2$ and $e=(1,0,\dots,0)\in\Z^d$ let
+\[
+n_1=(b^2-b+1)e,\quad n_2=n_3=0,\qquad m_1=(b^2-b)e,\quad m_2=be,\quad m_3=(1-b)e .
+\]
+Then $\sum n_i=\sum m_i$ and $S=0$, so this monomial is resonant for every $\sG$, and $\abs{q_1}\sim b^2$, $\abs{q_3}\sim\abs{q_4}\sim b$.
+\end{remark}
+
+\subsection{Resonant monomials of degree six}\label{subsec:vanish}
+If (DC) holds, a resonant monomial of degree six satisfies $S=0$. The following identity shows that the cubic term does not produce such monomials in the normal form. It holds for every real symmetric matrix $\sG$.
+
+\begin{lemma}\label{lem:vanish}
+Let $n_1,n_2,n_3,m_1,m_2,m_3\in\R^d$ satisfy $\sum_jn_j=\sum_lm_l$ and $\sum_jn_j\otimes n_j=\sum_lm_l\otimes m_l$. For $1\le j,l\le3$ and $\{j,j',j''\}=\{1,2,3\}$ let
+\[
+D_{jl}=\ang{\sG(n_{j'}-m_l),n_{j''}-m_l} .
+\]
+If the nine numbers $D_{jl}$ are different from $0$, then $\displaystyle\sum_{j,l=1}^3\frac1{D_{jl}}=0$.
+\end{lemma}
+
+\begin{proof}
+The assumptions and the numbers $D_{jl}$ do not change if the same vector is subtracted from all $n_j$ and $m_l$. So we may assume that $\sum_jn_j=\sum_lm_l=0$. Let $Q(\xi)=\ang{\sG\xi,\xi}$ and $E=\sum_jQ(n_j)=\sum_lQ(m_l)$. From $n_{j'}+n_{j''}=-n_j$ we obtain
+\[
+2\ang{\sG n_{j'},n_{j''}}=Q(n_j)-Q(n_{j'})-Q(n_{j''})=2Q(n_j)-E,
+\]
+and therefore
+\begin{equation}\label{eq:Dij}
+D_{jl}=\ang{\sG n_{j'},n_{j''}}-\ang{\sG(n_{j'}+n_{j''}),m_l}+Q(m_l)=Q(n_j)+Q(m_l)+\ang{\sG n_j,m_l}-\tfrac12E .
+\end{equation}
+
+\emph{Coordinates.} Let $\sN$ and $\sM$ be the $d\times3$ matrices with the columns $n_j$ and $m_l$, and let $\bE$ be the plane of all $\xi\in\R^3$ with $\xi_1+\xi_2+\xi_3=0$. The ranges of $\sN^T$ and $\sM^T$ are contained in $\bE$. As $\sN\sN^T=\sM\sM^T$, we have $\abs{\sN^T\xi}=\abs{\sM^T\xi}$ for all $\xi\in\R^d$. So there is an orthogonal map $\sO$ of the plane $\bE$ with $\sN^T=\sO\,\sM^T$, and therefore $\sM w=\sN\sO w$ for $w\in\bE$. Let $f_j\in\bE$ be the orthogonal projection of the $j$-th unit vector of $\R^3$. Since $\sN$ and $\sM$ vanish on the vector $(1,1,1)$, we have $n_j=\sN f_j$ and $m_l=\sM f_l=\sN\sO f_l$. The vectors $f_1,f_2,f_3$ have the same length $\rad$, $\rad^2=\frac23$, and the angle between any two of them is $\frac{2\pi}3$. So we can identify $\bE$ isometrically with $\C$ such that
+\[
+f_j=\rad e^{i\alpha_j},\qquad\alpha_j=\tfrac{2\pi}3j .
+\]
+Then $\sO$ is a rotation $w\mapsto e^{i\varphi}w$ or a reflection $w\mapsto e^{i\varphi}\bar w$. In the second case $\sO f_l=\rad e^{i(\varphi-\alpha_l)}$, and these three points are the points $\rad e^{i(\varphi+\alpha_l)}$ in another order. So after a permutation of $m_1,m_2,m_3$, which only permutes the terms of the sum, we have in both cases
+\[
+n_j=\sN\big(\rad e^{i\alpha_j}\big),\qquad m_l=\sN\big(\rad e^{i\gamma_l}\big),\qquad\alpha_j=\tfrac{2\pi}3j,\quad\gamma_l=\varphi+\tfrac{2\pi}3l .
+\]
+
+\emph{Factorization.} There are $a\in\R$ and $b\in\C$ with $\ang{\sG\sN w,\sN w'}=a\re(w\bar w')+\re(b\,ww')$ for all $w,w'\in\C$. As $\sum_je^{2i\alpha_j}=0$, we get $E=3a\rad^2$. We insert this in~\eqref{eq:Dij} and use
+\[
+e^{2i\alpha}+e^{2i\gamma}+e^{i(\alpha+\gamma)}=\big(1+2\cos(\alpha-\gamma)\big)e^{i(\alpha+\gamma)} .
+\]
+The result is
+\begin{equation}\label{eq:factor}
+\rad^{-2}D_{jl}=\Big(\frac12+\cos(\alpha_j-\gamma_l)\Big)\Big(a+2\re\big(b\,e^{i(\alpha_j+\gamma_l)}\big)\Big).
+\end{equation}
+Here $\alpha_j-\gamma_l=\frac{2\pi}3(j-l)-\varphi$ and $\alpha_j+\gamma_l=\frac{2\pi}3(j+l)+\varphi$, and $(j,l)\mapsto(j-l,j+l)$ is a bijection of $(\Z/3\Z)^2$. Therefore
+\[
+\sum_{j,l}\frac{\rad^2}{D_{jl}}=\bigg(\sum_{k=0}^2\frac1{\frac12+\cos(\frac{2\pi}3k-\varphi)}\bigg)\bigg(\sum_{k=0}^2\frac1{a+2\re\big(b\,e^{i(2\pi k/3+\varphi)}\big)}\bigg).
+\]
+All these denominators are different from $0$, because each of them is a factor of some $D_{jl}$. The numbers $\cos(\frac{2\pi}3k-\varphi)$, $k=0,1,2$, are the zeros of $P(\xi)=4\xi^3-3\xi-\cos3\varphi$, counted with multiplicity. So the first factor on the right side is $-P'(-\frac12)/P(-\frac12)$, and $P'(-\frac12)=12\cdot\frac14-3=0$.
+\end{proof}
+
+\emph{Reduction to dimension one.} Let $R(\varphi)$ be the first factor in the last formula. It depends neither on $\sG$ nor on $\sN$. The numbers $n_j=\rad\cos\alpha_j$ and $m_l=\rad\cos\gamma_l$ satisfy the assumptions of the lemma for $d=1$; no new denominator vanishes. For them and for $\sG=1$ we have $a=b=\frac12$ and $\sum_{j,l}\rad^2/D_{jl}=R(\varphi)^2$. So the identity in dimension one gives $R(\varphi)=0$, and with it the lemma for every $d$. (This was noted in the report \nolinkurl{AUDIT-PART-5-C.md} on~\cite{N5}.) In dimension one, with $\sG=1$, the identity is known (Section~\ref{subsec:known}), and it has a short proof, see \cite[Section~5.2]{SY}: the polynomials $\prod_j(\xi-n_j)$ and $\prod_l(\xi-m_l)$ differ only by a constant $c$, so $(m_l-n_j)D_{jl}=c\ne0$ for all $j,l$, and $c\sum_{j,l}1/D_{jl}=\sum_{j,l}(m_l-n_j)=0$.
+
+Let $B\subset\Z^d$, let $H_4^B$ be the part of $H_4$ with all indices in $B$, and
+\begin{equation}\label{eq:chi2}
+\chi_2=\frac\la2\sum\frac{i}{\Om}\,z_{n_1}z_{n_2}\bar z_{m_1}\bar z_{m_2},
+\end{equation}
+where the sum is over all non-trivial $(n,m)\in B^2\times B^2$ with $n_1+n_2=m_1+m_2$; here $\Om\ne0$ by Lemma~\ref{lem:divisors}.
+
+\begin{lemma}\label{lem:sextic}
+Let $n,m\in B^3$ be the indices of a resonant monomial of degree six, and $n_j\ne m_l$ for all $j,l$. Its coefficient in $\frac12\{H_4^B,\chi_2\}$, symmetric in $n$ and in $m$, is
+\begin{equation}\label{eq:sexticcoeff}
+-\frac{\la^2}{18}\sum\frac1{D_{jl}},
+\end{equation}
+with the numbers $D_{jl}\neq0$ of Lemma~\ref{lem:vanish}, where the sum is over all $(j,l)$ with $n_{j'}+n_{j''}-m_l\in B$. In particular, if \textup{(DC)} holds and all nine numbers $n_{j'}+n_{j''}-m_l$ are in $B$, then the coefficient is $0$.
+\end{lemma}
+
+\begin{proof}
+For the derivatives with respect to $z_p$ and $\bar z_p$ we have
+\begin{gather*}
+\pa_{z_p}H_4^B=\la\sum_{p+a=b+c}z_a\bar z_b\bar z_c,\qquad\pa_{\bar z_p}H_4^B=\la\sum_{a+b=p+c}z_az_b\bar z_c,\\
+\pa_{\bar z_p}\chi_2=\la\sum_{a+b=p+c}\frac{i\,z_az_b\bar z_c}{\om_a+\om_b-\om_p-\om_c},\qquad\pa_{z_p}\chi_2=\la\sum_{p+a=b+c}\frac{i\,z_a\bar z_b\bar z_c}{\om_p+\om_a-\om_b-\om_c},
+\end{gather*}
+where all indices are in $B$ and the last two sums are over non-trivial quadruples. Hence
+\[
+\{H_4^B,\chi_2\}=\la^2\sum_{p\in B}\bigg(\sum\frac{z_a\bar z_b\bar z_c\;z_{a'}z_{b'}\bar z_{c'}}{\om_{a'}+\om_{b'}-\om_p-\om_{c'}}-\sum\frac{z_az_b\bar z_c\;z_{a'}\bar z_{b'}\bar z_{c'}}{\om_p+\om_{a'}-\om_{b'}-\om_{c'}}\bigg),
+\]
+where $p=b+c-a=a'+b'-c'$ in the first sum and $p=a+b-c=b'+c'-a'$ in the second one. In the first sum our monomial occurs with $a=n_j$, $\{a',b'\}=\{n_{j'},n_{j''}\}$ and $c'=m_l$, for the pairs $(j,l)$ in the lemma. The quadruple $(a',b';p,c')$ is not trivial, because $n_{j'},n_{j''}\ne m_l$, and by~\eqref{eq:quartdiv} its divisor is $-2D_{jl}$; so $D_{jl}\ne0$. The symmetric coefficient is the mean value over the $36$ permutations of $n$ and of $m$, and each pair $(j,l)$ occurs four times. So the first sum contributes $-\frac{\la^2}{18}\sum1/D_{jl}$ to the coefficient of $\{H_4^B,\chi_2\}$. In the second sum the monomial occurs with $\{a,b\}=\{n_{j'},n_{j''}\}$, $c=m_l$ and $a'=n_j$, with the same $p$. As the monomial is resonant, the divisor is now $2D_{jl}$; the quadruple is not trivial. So the second sum contributes the same as the first one. This gives~\eqref{eq:sexticcoeff}. The last claim follows from Lemma~\ref{lem:vanish}, because $\Om=0$ implies $S=0$ if (DC) holds.
+\end{proof}
+
+\section{The high modes}\label{sec:high}
+
+In this section we estimate the part of the norm which comes from the modes $\abs n\ge M$. We remove only monomials with $\abs\Om\ge1$, so that there are no small divisors. The result is Proposition~\ref{prop:high}. It is a variant of a result of Bernier and Camps \cite[Propositions~2.14 and~2.18]{BC}, and it holds for every flat torus.
+
+\subsection{Clusters}\label{subsec:clusters}
+The following decomposition of $\Z^d$ is due to Bourgain for the square torus, and to Berti and Maspero \cite[Theorem~2.1]{BM} for all flat tori. We need the form of Lemma~\ref{lem:clusters}, and we include a proof.
+
+\begin{lemma}\label{lem:chains}
+There are $C_2$ and an integer $p_d\ge1$, which depends only on $d$, such that the following holds for all $\Gamma\ge1$. Let $n_0,\dots,n_k\in\Z^d$ be pairwise different, $\abs{n_{i+1}-n_i}\le\Gamma$ and $\abs{\om_{n_{i+1}}-\om_{n_i}}\le\Gamma$ for $0\le i<k$. Then $k\le C_2\Gamma^{p_d}$.
+\end{lemma}
+
+\begin{proof}
+Let $k\ge1$. For $0\le i\le k$ and integers $m\ge1$ let $\cV(i,m)$ be the span of all $n_j-n_i$ with $0\le j\le k$ and $\abs{j-i}\le m$.
+
+\emph{Step 1. If $\Pi$ is the projection onto $\cV(i,m)$ which is orthogonal with respect to $\ang{\sG\cdot,\cdot}$, then $\abs{\Pi n_i}\le C(m\Gamma)^{2d+1}$.} For $f=n_j-n_i$ with $\abs{j-i}\le m$ we have $\abs f\le m\Gamma$ and
+\[
+2\abs{\ang{\sG n_i,f}}=\abs{\om_{n_j}-\om_{n_i}-\om_f}\le C(m\Gamma)^2 .
+\]
+Let $f_1,\dots,f_r$ be a basis of $\cV(i,m)$ which consists of such vectors, and $\cA=(\ang{\sG f_a,f_b})_{a,b}$. As $\cA\ge g_-(\ang{f_a,f_b})_{a,b}$ in the sense of quadratic forms, $\det\cA\ge g_-^r\det(\ang{f_a,f_b})\ge g_-^r$, because the last determinant is a positive integer. The entries of $\cA$ are at most $C(m\Gamma)^2$. By Cramer's rule the entries of $\cA^{-1}$ are at most $C(m\Gamma)^{2(r-1)}$. Now $\Pi n_i=\sum_ax_af_a$ with $\cA x=(\ang{\sG n_i,f_b})_b$. Hence $\abs x\le C(m\Gamma)^{2r}$ and $\abs{\Pi n_i}\le C(m\Gamma)^{2r+1}$.
+
+\emph{Step 2. Let $I\subset\{0,\dots,k\}$ be an interval such that $\cV(i,m)$ is the same space $\cV$ for all $i\in I$. Then $\#I\le C_3(m\Gamma)^{d(2d+1)}$.} If $i,i+1\in I$, then $n_{i+1}-n_i\in\cV$. So all differences $n_i-n_{i'}$ with $i,i'\in I$ are in $\cV$, and by Step~1 their modulus $\abs{\Pi n_i-\Pi n_{i'}}$ is at most $C(m\Gamma)^{2d+1}$. The points $n_i$ are pairwise different.
+
+\emph{Step 3.} Let $b(m)$ be the smallest integer larger than $C_3(m\Gamma)^{d(2d+1)}$. Let $m_0=1$ and $m_{e+1}=m_e+b(m_e)$. Suppose that $k+1\ge b(m_{d-1})$. Let $r_e$ be the minimum of the dimensions of $\cV(i,m_e)$, $0\le i\le k$; so $r_0\ge1$. Let $0\le e\le d-1$ and $0\le i^*\le k$, and let $I\ni i^*$ be an interval in $\{0,\dots,k\}$ with $b(m_e)$ elements. By Step~2 the spaces $\cV(i,m_e)$, $i\in I$, are not all equal. They are contained in $\cV(i^*,m_{e+1})$, because $n_j-n_i=(n_j-n_{i^*})-(n_i-n_{i^*})$. Two different spaces of dimension at least $r_e$ span a space of dimension at least $r_e+1$. So $r_{e+1}\ge r_e+1$ for $0\le e\le d-1$, and $r_d\ge d+1$, which is impossible. Therefore $k+1<b(m_{d-1})$, and this is at most a constant times a power of $\Gamma$ whose exponent depends only on $d$.
+\end{proof}
+
+\begin{lemma}\label{lem:clusters}
+Let $\rho=\frac1{4(p_d+1)}$. There are $R_0\ge4$, which depends only on $d$ and $\sG$, and a partition of $\Z^d$ into finite sets, the \emph{clusters}, with the following properties; $[n]$ denotes the cluster which contains $n$.
+\begin{enumerate}
+\item[(i)] If $\abs n\ge R_0$ and $n'\in[n]$, then $\abs{n'-n}\le\abs n^{1/2}$ and $\om_{n'}\le4\om_n$. If $\abs n<R_0$ and $n'\in[n]$, then $\abs{n'}\le2R_0$.
+\item[(ii)] If $[n]\ne[n']$, then $\abs{n-n'}+\abs{\om_n-\om_{n'}}>(\abs n+\abs{n'})^\rho$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Join $n$ and $n'$ by an edge if $\abs{n-n'}+\abs{\om_n-\om_{n'}}\le(\abs n+\abs{n'})^\rho$, and let the clusters be the connected components of this graph. Then (ii) is clear. Let $\abs n\ge R_0$ and $n'\in[n]$, and suppose that $\abs{n'-n}>\abs n^{1/2}$. Take a path $n=n_0,n_1,\dots$ of pairwise different points from $n$ to $n'$, and let $l$ be the first index with $\abs{n_l-n}>\abs n^{1/2}$. Then $\abs{n_i}\le2\abs n$ for $i<l$. As $\rho\le\frac18$, the inequality $\abs{n_l}\le2\abs n+(2\abs n+\abs{n_l})^\rho$ implies $\abs{n_l}\le3\abs n$, if $R_0$ is large. So $n_0,\dots,n_l$ satisfy the hypothesis of Lemma~\ref{lem:chains} with $\Gamma=(6\abs n)^\rho$, and
+\[
+\abs{n_l-n}\le l\,\Gamma\le C_2\Gamma^{p_d+1}=C_2(6\abs n)^{1/4}<\abs n^{1/2},
+\]
+if $R_0$ is large. This is a contradiction. If $R_0\ge g_+/g_-$, then
+\[
+\om_{n'}^{1/2}\le\om_n^{1/2}+(g_+\abs n)^{1/2}\le2\om_n^{1/2},
+\]
+and this is the bound for $\om_{n'}$. Finally let $\abs n<R_0$, $n'\in[n]$ and $\abs{n'}\ge R_0$. Then the first part, applied to $n'$, gives $\abs{n'}\le R_0+\abs{n'}^{1/2}$, so $\abs{n'}\le2R_0$. In particular all clusters are finite.
+\end{proof}
+
+\subsection{Weights}\label{subsec:weights}
+Let $s\ge1$, and let $M\ge M_0$ be a parameter, where $M_0$ is a large constant which depends only on $d$ and $\sG$. Let $\om_n^*=\max\{\om_{n'}:n'\in[n]\}$ and
+\[
+w_n=(\om_n^*)^s\quad\text{if }\om_n^*\ge g_-M^2,\qquad w_n=0\quad\text{otherwise},\qquad W(z)=\sum_nw_n\abs{z_n}^2 .
+\]
+The numbers $w_n$ are constant on clusters. If $M_0$ is large, then $\om_n^*\le4g_+R_0^2<g_-M^2$ for $\abs n<R_0$. So Lemma~\ref{lem:clusters}(i) and $\om_n\geq g_-\abs n^2$ give
+\begin{equation}\label{eq:weights}
+0\le w_n\le C_s\abs n^{2s},\qquad w_n\ge c_s\ang n^{2s}\ \text{ if }\abs n\ge M,\qquad w_n=0\ \text{ if }\abs n<c_3M,\qquad c_3=\Big(\frac{g_-}{4g_+}\Big)^{1/2}.
+\end{equation}
+
+\begin{lemma}\label{lem:threehigh}
+There is $c_2\in(0,1]$, which depends only on $d$ and $\sG$, such that the following holds for $s\geq 1$ and $M\ge M_0$. Consider a monomial of degree at most eight with $\abs\Om<1$ and $\ka\cdot w\ne0$, and order its indices, $\abs{p_1}\ge\abs{p_2}\ge\abs{p_3}\ge\dots$. Then
+\[
+\abs{\ka\cdot w}\le C_s\abs{p_1}^s\abs{p_2}^s\qquad\text{and}\qquad\abs{p_3}\ge c_2M^{\rho/2}.
+\]
+\end{lemma}
+
+\begin{proof}
+As $\ka\cdot w\ne0$, the monomial has at least four indices, and $x:=\abs{p_1}\ge c_3M$ by~\eqref{eq:weights}. From $\sum n_i=\sum m_i$ we get $\abs{p_2}\ge\frac x7$. Since $\abs{\ka\cdot w}\le C_sx^{2s}$, the first claim follows. Suppose that $y:=\abs{p_3}<c_2M^{\rho/2}\le c_2(x/c_3)^{\rho/2}$. If $c_2$ is small, then
+\[
+6y+6g_+y^2\le\tfrac14x^\rho .
+\]
+In particular the at most six indices $p_i$ with $i\ge3$ contribute at most $\frac14x^\rho$ to $\Om$. If $p_1$ and $p_2$ have the same sign in the monomial, then $\abs\Om\ge g_-x^2-\frac14x^\rho\ge1$, if $M_0$ is large. This is a contradiction. So $p_1$ and $p_2$ have opposite signs, and $\abs{p_1-p_2}\le6y\le\frac14x^\rho$. If $[p_1]\ne[p_2]$, then Lemma~\ref{lem:clusters}(ii) gives $\abs{\om_{p_1}-\om_{p_2}}\ge\frac34x^\rho$ and $\abs\Om\ge\frac12x^\rho\ge1$, if $M_0$ is large, which is again a contradiction. If $[p_1]=[p_2]$, then $w_{p_1}=w_{p_2}$, and these two weights cancel in $\ka\cdot w$. As $\ka\cdot w\ne0$, one of the indices $p_i$, $i\ge3$, has a modulus at least $c_3M$. So $y\ge c_3M\ge c_2M^{\rho/2}$, if $c_2\le c_3$. This is a contradiction, too.
+\end{proof}
+
+\subsection{The estimate}\label{subsec:highest}
+
+\begin{proposition}\label{prop:high}
+Let $\sG$ be positive definite, $\la\in\R$, $F\in\cP(C_0)$, $\nu\in\{2,3\}$, $s\ge1$, $s>\frac d2$ and $K\ge1$. There are $C_s$, which does not depend on $K$, and $C(s,K)$, $\eta_0(s,K)>0$ such that for all $\eta\le\eta_0(s,K)$, all $M\ge M_0$, and every smooth solution $v$ of~\eqref{eq:Heps} with $\norm{v(t)}_s\le K$ for $0\le t\le t_1$
+\begin{equation}\label{eq:high}
+\sum_{\abs n\ge M}\ang n^{2s}\abs{v_n(t)}^2\le C_s\sum_{\abs n\ge c_3M}\ang n^{2s}\abs{v_n(0)}^2+C(s,K)\Big(\eta+\eta\,t\,M^{-\frac\rho2(s-\frac d2)}+\eta^{\nu+1}t\Big)\qquad(0\le t\le t_1).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+We apply Lemma~\ref{lem:nf} with $B=\Z^d$, with the set $\cG$ of all monomials with $\abs\Om\ge1$, $D=1$, and with $R=R(s,K)$ so large that $\oo z<R$ for $\norm z_s\le K$. Let $\wh v=\Phi^{-1}(v)$. By part (i) of the lemma $\norm{\wh v-v}_s\le C(s,K)\eta$, and therefore $\abs{W(\wh v)-W(v)}\le C(s,K)\eta$. By~\eqref{eq:chainW}
+\[
+W(\wh v(t))-W(\wh v(0))=\int_0^t\Big(\sum_{j=2}^{\nu+1}\eta^{j-1}\{W,G_j\}(\wh v)+\eta^{\nu+1}\{W,Q\}(\wh v)\Big)\,dt' .
+\]
+By~\eqref{eq:sumbracket} and part (iii) of the lemma $\abs{\{W,Q\}(\wh v)}\le C(s,K)$. The monomials of $G_j$ have $\abs\Om<1$, their degree is $2j\le8$, and their coefficients are at most $C$. By~\eqref{eq:monbr} the bracket of $W$ with a monomial is $-i(\ka\cdot w)$ times the monomial. So only the monomials of Lemma~\ref{lem:threehigh} contribute, and
+\[
+\abs{\{W,G_j\}(\wh v)}\le C_s\sum\,\abs{p_1}^s\abs{\wh v_{p_1}}\;\abs{p_2}^s\abs{\wh v_{p_2}}\;\abs{\wh v_{p_3}}\prod_{i\ge4}\abs{\wh v_{p_i}},
+\]
+where the sum is over monomials of degree $2j$ with $\abs{p_3}\ge c_2M^{\rho/2}$. Here $p_1$ is determined by the other indices and their signs. We sum first over $p_2$, with the Cauchy--Schwarz inequality, and then over the other indices. As
+\[
+\sum_{\abs n\ge X}\abs{\wh v_n}\le C_sX^{-(s-\frac d2)}\norm{\wh v}_s\qquad(X>0),
+\]
+the result is $\abs{\{W,G_j\}(\wh v)}\le C(s,K)M^{-\frac\rho2(s-\frac d2)}$. Hence $W(v(t))\le W(v(0))+C(s,K)(\dots)$ with the bracket of~\eqref{eq:high}, and~\eqref{eq:weights} gives the claim.
+\end{proof}
+
+The number $\rho$ in~\eqref{eq:high} depends only on $d$. If $M$ is a power of $\frac1\eta$ and $s$ is large, then the second term in the bracket is small for all times which we consider, and the third one is small for $t\ll\eta^{-\nu-1}$.
+
+\section{The low modes}\label{sec:low}
+
+From now on $\sG$ satisfies (A1) and (A2), $\la\ne0$, $F\in\cP(C_0)$, and $\nu\in\{2,3\}$; $\nu=3$ is allowed only if (DC) holds and $F_6=0$. The exponents $\mu_1,\mu_2$ are those of~\eqref{eq:mu}. We put $k=2\nu+2$ and
+\begin{equation}\label{eq:s12}
+\si=4\tau\mu_1,\qquad s_2=\si+\tfrac d2+1,\qquad s_1=s_2+\tfrac12\mu_2d .
+\end{equation}
+In this and in the next section we fix $s\ge s_0$ and $K\ge1$, where $s_0$ is a large number which depends only on $d$ and $\tau$, and we consider a smooth solution $v$ of~\eqref{eq:Heps} with
+\begin{equation}\label{eq:boot}
+\norm{v(t)}_s\le K\qquad(0\le t\le t_1),\qquad t_1\le\eta^{-\nu-\frac12}.
+\end{equation}
+With the number $\rho=\rho(d)$ of Lemma~\ref{lem:clusters} let
+\begin{equation}\label{eq:N}
+N=\eta^{-64/(\rho s)},\qquad N_1=N^{1/4}=\eta^{-16/(\rho s)},\qquad B_x=\{n\in\Z^d:\abs n\le x\}.
+\end{equation}
+So $N^s$ is a fixed large power of $\frac1\eta$, while $N$ itself is a small power of $\frac1\eta$, if $s$ is large. We write $\bO(1)$ for quantities which are at most $C(s,K)N^{c_0}$, where $c_0$ depends only on $d$ and $\tau$. There will be finitely many of them. We choose $s_0$ so large that $s_0\ge2s_1$ and $s_0\ge128\,d/\rho$, and that all quantities $\bO(1)$ are at most $\eta^{-1/50}$ for small $\eta$. Small $\eta$ means: $\eta\le\eta_0(s,K)$.
+
+By Proposition~\ref{prop:high} with $M=N_1$ the high modes are under control: as $N_1^{-\frac\rho2(s-\frac d2)}\le\eta^4$, we have for small $\eta$ and $0\le t\le t_1$
+\begin{equation}\label{eq:highN}
+\sum_{\abs n\ge N_1}\ang n^{2s}\abs{v_n(t)}^2\le C_s\sum_{\abs n\ge c_3N_1}\ang n^{2s}\abs{v_n(0)}^2+C(s,K)\,\eta^{1/2}.
+\end{equation}
+
+\subsection{The normal form of the truncated system}\label{subsec:lownf}
+Let $H_N$ be the restriction of $H_\eps$ to the space of all $z$ which are supported in $B_N$. We apply Lemma~\ref{lem:nf} with $B=B_N$, where $\cG$ is the set of \emph{all} non-resonant monomials with indices in $B_N$ and of degree at most $2\nu+2$. By Lemma~\ref{lem:divisors} we can take $D=CN^{2\tau}$. For every $R\geq1$ the condition $\eta D^\nu\le\eta_0$ is satisfied for small $\eta$, if $s_0$ is large.
+
+\begin{lemma}\label{lem:lownf}
+In this situation
+\[
+H_N\circ\Phi=\La+\eta\,h_0+\eta^2(h_1^0+h_1')+\eta^\nu g+\eta^{\nu+1}Q,\qquad h_0=\la\cM^2-\frac\la2\sum_n\abs{z_n}^4,\qquad\cM=\sum_n\abs{z_n}^2,
+\]
+where $h_1^0=h_1'=0$ if $\nu=2$, and where the following holds.
+\begin{enumerate}
+\item[(i)] $g\in\cP_{\nu+1}(B_N)$ is real and contains only resonant monomials. If all indices of such a monomial have modulus at most $x$, $x\ge1$, then its coefficient is at most $C\,x^{4\tau}$, with a constant $C$ which depends neither on $N$ nor on $s$ and $R$.
+\item[(ii)] If $\nu=3$, then $h_1^0,h_1'\in\cP_3(B_N)$ are real and have coefficients $\bO(1)$. The function $h_1^0$ depends only on the actions, and the monomials of $h_1'$ are not trivial and have at least two indices of modulus at least $N/21$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We follow the steps in the proof of Lemma~\ref{lem:nf}. The generating function of the first step is $\chi_2$ in~\eqref{eq:chi2} with $B=B_N$. The resonant part of $H_4$ is the sum of the trivial monomials, and this is $h_0$. Let $H_4^B,F_6^B,F_8^B$ be the parts with all indices in $B_N$. As $\{\La,\chi_2\}=-(H_4^B-h_0)$, after the first step the terms of degree six and eight are
+\begin{align*}
+\eta^2&\Big(F_6^B+\tfrac12\{H_4^B,\chi_2\}+\tfrac12\{h_0,\chi_2\}\Big),\\
+\eta^3&\Big(F_8^B+\{F_6^B,\chi_2\}+\tfrac13\{\{H_4^B,\chi_2\},\chi_2\}+\tfrac16\{\{h_0,\chi_2\},\chi_2\}\Big).
+\end{align*}
+The second step changes the term of degree six only by removing its non-resonant monomials, and it adds $\{h_0,\chi_3\}$ to the term of degree eight, where $\chi_3$ contains only non-resonant monomials. By~\eqref{eq:monbr} the bracket of $h_0$ with a monomial $\mathbf z$ is $\mathbf z$ times a function of the actions. So $\{h_0,\chi_2\}$ and $\{h_0,\chi_3\}$ contain no resonant monomials. The third step, for $\nu=3$, only removes the non-resonant monomials of degree eight. We obtain, with $[\,\cdot\,]_{\rm res}$ for the resonant part,
+\[
+g=\big[F_6^B+\tfrac12\{H_4^B,\chi_2\}\big]_{\rm res}\quad\text{if }\nu=2,
+\]
+and for $\nu=3$, where $F_6=0$,
+\[
+h_1^0+h_1'=\tfrac12\big[\{H_4^B,\chi_2\}\big]_{\rm res},\qquad g=\big[F_8^B+\tfrac13\{\{H_4^B,\chi_2\},\chi_2\}+\tfrac16\{\{h_0,\chi_2\},\chi_2\}\big]_{\rm res}.
+\]
+
+(i) In the double brackets three quartic monomials are connected by two contractions. In such a chain each contraction index belongs to a monomial whose other three indices are indices of the result; the same is true for the simple bracket. So all contraction indices have modulus at most $3x$, the coefficients of $\chi_2$ which occur are at most $Cx^{2\tau}$ by Lemma~\ref{lem:divisors}, and there are at most two of them. The number of the possibilities for a given monomial is bounded.
+
+(ii) The coefficients are bounded by $(CD^\nu)^2$. Let $h_1^0$ consist of the trivial monomials, and $h_1'$ of the others. By the discussion before Lemma~\ref{lem:product}, a resonant monomial of degree six which is not trivial has no index with both signs. If all its indices have modulus at most $\frac N3$, then all contraction indices $n_{j'}+n_{j''}-m_l$ are in $B_N$, and by Lemma~\ref{lem:sextic} its coefficient is $0$. So the monomials of $h_1'$ have $\abs{q_1}>\frac N3$, and $\abs{q_2}\ge\frac17\abs{q_1}$ by Lemma~\ref{lem:product}.
+\end{proof}
+
+\subsection{The equation for the transformed solution}\label{subsec:eqz}
+Let $R=R(s,K)$ be so large that $\oo z<R$ for all $z$ with $\norm z_s\le K$. For $0\le t\le t_1$ let $z(t)=\Phi^{-1}(\Pi_Nv(t))$, where $\Pi_Nv$ is the restriction of $v$ to $B_N$. Then for small $\eta$
+\begin{equation}\label{eq:zsize}
+\oo z\le2R,\qquad\norm z_s\le2K,\qquad\norm{z-\Pi_Nv}_s\le\eta^{0.9},\qquad\sum_{\abs n\le N}\ang n^{2s}\babs{\abs{z_n}^2-\abs{v_n}^2}\le\eta^{0.8} .
+\end{equation}
+
+\begin{lemma}\label{lem:eqz}
+Let $X_{\wh H}$ be the Hamiltonian vector field of $\wh H=\La+\eta h_0+\eta^2h_1^0+\eta^\nu g+\eta^{\nu+1}Q$. For small $\eta$ and $0\le t\le t_1$
+\[
+\dot z=X_{\wh H}(z)+\zeta\qquad\text{with}\quad\oo\zeta\le\eta^{\frac{64}\rho-1} .
+\]
+\end{lemma}
+
+\begin{proof}
+For $\abs n\le N$ we have $i\dot v_n=\pa H_N/\pa\bar z_n(\Pi_Nv)+r_n$, where $r_n$ is the sum of those terms which contain at least one factor $v_m$ or $\bar v_m$ with $\abs m>N$. So
+\[
+\oo r\le C(s,K)\,\eta\sum_{\abs m>N}\abs{v_m}\le C(s,K)\,\eta\,N^{-(s-\frac d2)} .
+\]
+As $\Phi$ is symplectic and the derivative of $\Phi^{-1}$ has norm at most $2$ in $\ell^1$, the function $z$ satisfies the equations with the Hamiltonian $H_N\circ\Phi$ up to an error which is at most $2\oo r$. By Lemma~\ref{lem:lownf}(ii) every term in the vector field of $h_1'$ contains a factor $z_n$ or $\bar z_n$ with $\abs n\ge\frac N{21}$, so $\oo{X_{h_1'}(z)}\le\bO(1)N^{-(s-\frac d2)}$. As $s\ge s_0\ge64\,d/\rho$, we have
+\[
+N^{-(s-\frac d2)}=\eta^{\frac{64}\rho(1-\frac d{2s})}\le\eta^{\frac{64}\rho-\frac12} .
+\]
+Both contributions to $\zeta$ contain a further factor $\eta$. So $\oo\zeta\le\eta\,\bO(1)\,\eta^{\frac{64}\rho-\frac12}$, and the claim follows for small $\eta$.
+\end{proof}
+
+We write $J_n=\abs{z_n}^2$, $J(t)=J(z(t))$. The functions $\La,h_0,h_1^0$ commute with $J_n$. Hence
+\begin{equation}\label{eq:Jdot}
+\dot J_n=\eta^\nu\{J_n,g\}(z)+\eta^{\nu+1}\{J_n,Q\}(z)+2\re(\bar z_n\zeta_n).
+\end{equation}
+By Lemma~\ref{lem:nf}(iii) and~\eqref{eq:sumbracket} we have $\sum_n\ang n^{2s}\abs{\{J_n,Q\}(z)}\le\bO(1)$. In particular, as $\La=\sum_n\om_nJ_n$ commutes with $g$, and as $\zeta$ is very small,
+\begin{equation}\label{eq:Lamb}
+\abs{\La(z(t))-\La(z(t'))}\le\eta^{\nu+0.9}\abs{t-t'}\qquad(0\le t',t\le t_1).
+\end{equation}
+
+\subsection{The strength of the resonances}\label{subsec:strength}
+For $\ka\ne0$ let $g^\ka$ be the sum of all terms of $g$ with the harmonic $\ka$, and let $g^0$ be the sum of the trivial terms. So
+\[
+g=g^0(J)+\sum_\ka g^\ka,\qquad\{J_n,g\}=-i\sum_\ka\ka_n\,g^\ka .
+\]
+Here $\abs\ka_1\in\{6,8\}$ and $\abs\ka_1\le k$. Let $q_1,q_2,\dots$ be the indices of $\ka$ as in~\eqref{eq:order}. If $\abs\ka_1=k$, then $g^\ka$ is one monomial; if $\nu=3$ and $\abs\ka_1=6$, then it is the product of $z_{n_1}z_{n_2}z_{n_3}\bar z_{m_1}\bar z_{m_2}\bar z_{m_3}$ and of a sum $\sum_lc_l\abs{z_l}^2$ with $\abs{c_l}\le C\max(\abs{q_1},\abs l)^{4\tau}$. By Lemma~\ref{lem:product} $\abs{q_1}\le C\abs{q_3}^{\mu_1}$. So in all cases, with $\sum_l\ang l^{4\tau}\abs{z_l}^2\le C(s,K)$,
+\begin{equation}\label{eq:gkappa}
+\abs{g^\ka(z)}\le C(s,K)\,\abs{q_3}^\si\prod_i\abs{z_{q_i}} .
+\end{equation}
+Since $\sum_q\ang q^\si\abs{z_q}\le C(s,K)$, and by Lemma~\ref{lem:lownf}(i) for the trivial part, this implies
+\begin{equation}\label{eq:gsum}
+\abs{g^0}+\sum_\ka\abs{g^\ka(z)}\le C(s,K) .
+\end{equation}
+For $x\ge1$ and $L\geq1$ let
+\begin{gather}
+\cS_x(z)=\sum\,\abs q^\si\,\abs{z_q}\,\abs{z_{q'}},\label{eq:Sx}\\
+\cT_L(z)=\sum_{L/7\le\abs n\le N}\abs n^2\abs{z_n}^2,\qquad\theta_L(z)=\sum_{\ka:\,\abs{q_1}>L}\abs{g^\ka(z)},\notag
+\end{gather}
+where the sum in~\eqref{eq:Sx} is over all $q,q'\in B_N$ with $\abs q\ge\abs{q'}\ge1$, $\abs q\ge c_1x^{1/\mu_1}$ and $\abs q\abs{q'}\ge c_1x^{1/\mu_2}$.
+
+\begin{lemma}\label{lem:sums}
+Let $z$ be supported in $B_N$ and $\norm z_s\le2K$.
+\begin{enumerate}
+\item[(i)] $\displaystyle\sum_{\abs n\ge x}\ang n^{2s}\babs{\{J_n,g\}(z)}\le C(s,K)\,\cS_x(z)$ for $x\ge1$, and $\displaystyle\sum_n\ang n^{2s}\babs{\{J_n,g\}(z)}\le C(s,K)$.
+\item[(ii)] $\theta_L(z)\le C(s,K)\,L^{-2}\,\cT_L(z)\,\cS_L(z)$ for $L\ge1$.
+\item[(iii)] $\cS_x(z)\le C(s,K)\,x^{-(s-s_2)/\mu_2}$ for $x\ge1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) If $\ka_n\ne0$ and $\abs n\ge x$, then $\abs{q_1}\ge x$. By Lemma~\ref{lem:product} $\sum_n\ang n^{2s}\abs{\ka_n}\le C_s\abs{q_1}^{2s}\le C_s\abs{q_1}^s\abs{q_2}^s$. With~\eqref{eq:gkappa} the first sum is at most
+\[
+C(s,K)\sum_{\ka:\,\abs{q_1}\ge x}\abs{q_1}^s\abs{z_{q_1}}\;\abs{q_2}^s\abs{z_{q_2}}\;\abs{q_3}^\si\abs{z_{q_3}}\,\abs{z_{q_4}}\prod_{i\ge5}\abs{z_{q_i}} .
+\]
+Here $q_1$ is determined by the other indices and their signs. We sum over $q_2$ with the Cauchy--Schwarz inequality, over $q_i$ with $i\ge5$ with the norm of $\ell^1$, and over $(q_3,q_4)$; by Lemma~\ref{lem:product} the pair $(q,q')=(q_3,q_4)$ occurs in $\cS_x$. This proves the first claim. The second one follows in the same way with $x=1$, because $\abs{q_1}\ge1$ for all $\ka$, and $\cS_1(z)\le C(s,K)$.
+
+(ii) If $\abs{q_1}>L$, then $\abs{q_2}\ge\frac L7$, so $1\le7L^{-2}\abs{q_1}\abs{q_2}$. We insert this in~\eqref{eq:gkappa} and sum as before; the sum over $q_2$ is now $\sum\abs{q_1}\abs{z_{q_1}}\abs{q_2}\abs{z_{q_2}}\le\cT_L(z)$.
+
+(iii) Let $m=s-s_2>0$. As $\abs q\abs{q'}\ge c_1x^{1/\mu_2}$ in the sum,
+\[
+\cS_x(z)\le\big(c_1x^{1/\mu_2}\big)^{-m}\sum_{q\ne0}\abs q^{\si+m}\abs{z_q}\sum_{q'\ne0}\abs{q'}^m\abs{z_{q'}}\le C(s,K)\,x^{-m/\mu_2},
+\]
+because $\si+m=s-\frac d2-1$.
+\end{proof}
+
+The next proposition shows how the resonances move the norm in $H^s$.
+
+\begin{proposition}\label{prop:middle}
+For small $\eta$, $0\le t\le t_1$ and $1\le x\le N_1$
+\[
+\sum_{x\le\abs n\le N_1}\ang n^{2s}\babs{\abs{v_n(t)}^2-\abs{v_n(0)}^2}\le C(s,K)\,\eta^\nu\int_0^t\cS_x(z(t'))\,dt'+3\eta^{0.8}+\eta^{\nu+0.9}t .
+\]
+If the sum is over all $\abs n\le N_1$, then this holds with $1$ in place of $\cS_x(z(t'))$.
+\end{proposition}
+
+\begin{proof}
+We integrate~\eqref{eq:Jdot} and use Lemma~\ref{lem:sums}(i) for the first term and $\bO(1)$ for the second one. For the third term we have $\sum_{\abs n\le N_1}\ang n^{2s}\abs{z_n\zeta_n}\le C(s,K)N_1^{2s}\oo\zeta\le C(s,K)\,\eta^{(32/\rho)-1}$, because $N_1^{2s}=\eta^{-32/\rho}$, and $32/\rho\ge256$. So
+\[
+\sum_{x\le\abs n\le N_1}\ang n^{2s}\abs{J_n(t)-J_n(0)}\le C(s,K)\,\eta^\nu\int_0^t\cS_x(z(t'))\,dt'+\eta^{\nu+0.9}t .
+\]
+Finally we replace $J_n$ by $\abs{v_n}^2$ with~\eqref{eq:zsize}, for the times $t$ and $0$.
+\end{proof}
+
+We can now justify the word trivial for the time $\eps^{-2\nu}$.
+
+\begin{proposition}[the trivial time]\label{prop:trivial}
+Let $s\ge s_0$ and $K_0\ge1$. There are $C,c,\eps_0>0$, which depend on $s$ and $K_0$, such that for $0<\eps\le\eps_0$ and all data with $\norm{u(0)}_s\le K_0\eps$ the solution exists in $H^s$ for $\abs t\le c\,\eps^{-2\nu}$, and
+\[
+\norm{u(t)}_s\le C\eps,\qquad\sum_n\ang n^s\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le C\eps^2\big(\eps^{3/2}+\eps^{2\nu}\abs t\big).
+\]
+\end{proposition}
+
+\begin{proof}
+Let first the data be smooth. Let $K\ge2K_0$, $c\in(0,1]$, and let $t_1\le c\,\eta^{-\nu}$ be the largest number such that~\eqref{eq:boot} holds. By Proposition~\ref{prop:middle} and~\eqref{eq:highN} we have for $t\le t_1$
+\[
+\norm{v(t)}_s^2\le C_sK_0^2+C(s,K)\big(\eta^\nu t+\eta^{1/2}\big)\le C_sK_0^2+C(s,K)(c+\eta^{1/2}).
+\]
+We choose first $K$ with $K^2\ge2C_sK_0^2+2$, then $c$ and then $\eta$ small. Then the right side is smaller than $K^2$, and so $t_1=c\,\eta^{-\nu}$. The sum with the weight $\ang n^s$ over $\abs n\ge N_1$ is at most $CN_1^{-s}\leq C\eta^{16/\rho}$, and the sum over $\abs n<N_1$ is at most $C(\eta^\nu t+\eta^{0.8})$ by Proposition~\ref{prop:middle}. For general data in $H^s$ we approximate them by trigonometric polynomials. The solutions depend continuously on the data in $H^s$, so the bounds, and with them the existence, pass to the limit.
+\end{proof}
+
+\section{Confinement of the actions}\label{sec:conf}
+
+We keep the assumptions and the notation of Section~\ref{sec:low}. Now we use the convexity, that is, $\la\ne0$. By Lemma~\ref{lem:lownf} the quartic part of the normal form is $h_0=\la\cM^2-\frac\la2\abs J^2$. On the sets on which $\cM$ is constant it is a convex function of $J$ for $\la<0$ and a concave one for $\la>0$. The sign plays no role in what follows, and we speak of convexity in both cases. As $\sum_n\ka_n=0$ for every harmonic $\ka$, \eqref{eq:monbr} gives
+\begin{equation}\label{eq:h0kappa}
+\{g^\ka,h_0\}=-i\la\,(\ka\cdot J)\,g^\ka .
+\end{equation}
+So the frequency of the harmonic $\ka$ in the slow time $\eta t$ is, up to the factor $-\la$, the number $\ka\cdot J$. It depends on the actions, and it can be small. The method is that of \cite{P136a,P136b}: near every time we choose a point $J^*$ with $\abs{J-J^*}\le r$, for which the numbers $\ka\cdot J^*$ of the low harmonics are either $0$ or large compared with $r$.
+
+\subsection{A point with many exact resonances}\label{subsec:geom}
+Let $A=k\sqrt5$.
+
+\begin{lemma}\label{lem:geom}
+Let $J\in\R^{B_N}$, $1\le L\le N$ and $r_0>0$. There are $J^*\in\R^{B_N}$ and $r\in[r_0,A^{\#B_L}r_0]$ with $\abs{J^*}\le\abs J$, $\abs{J-J^*}\le r$, and $J^*_n=J_n$ for $\abs n>L$, such that for all $\ka\in\Z^{B_N}$ with support in $B_L$ and $\abs\ka_1\le k$
+\begin{equation}\label{eq:altern}
+\text{either}\quad\ka\cdot J^*=0\quad\text{or}\quad\abs{\ka\cdot J^*}>2kr .
+\end{equation}
+If $\big(\sum_{\abs n>L}J_n^2\big)^{1/2}\le r_0$, then there are $J^*$ and $r\in[r_0,A^{\#B_L}r_0]$ with $\abs{J^*}\le\abs J$, $\abs{J-J^*}\le r$, and $J^*_n=0$ for $\abs n>L$, such that~\eqref{eq:altern} holds for all $\ka\in\Z^{B_N}$ with $\abs\ka_1\le k$.
+\end{lemma}
+
+\begin{proof}
+This is \cite[Lemma~3.1]{P136a} and \cite[Lemma~3.3]{P136b}. We regard $\R^{B_L}$ as a subspace of $\R^{B_N}$. In the first case let $J^{(0)}=J$, in the second case let $J^{(0)}$ be the restriction of $J$ to $B_L$. In both cases $\abs{J-J^{(0)}}\le r_0$. We construct $J^{(i)}$, $r^{(i)}$ and subspaces $\cV_i\subset\R^{B_L}$ with
+\[
+\dim\cV_i=i,\qquad J^{(i)}\perp\cV_i,\qquad\abs{J-J^{(i)}}\le r^{(i)},
+\]
+starting with $\cV_0=0$ and $r^{(0)}=r_0$. After step $i$ we stop if~\eqref{eq:altern} holds with $J^{(i)}$, $r^{(i)}$ for all $\ka$ with support in $B_L$. Otherwise there is such a $\ka$ with $0<\abs{\ka\cdot J^{(i)}}\le2kr^{(i)}$. As $J^{(i)}\perp\cV_i$, we have $\ka\notin\cV_i$. Let $\ka'\ne0$ be the component of $\ka$ orthogonal to $\cV_i$, let $d_{i+1}=\abs{\ka'}\le\abs\ka\le k$, and
+\[
+\cV_{i+1}=\cV_i\oplus\R\ka',\qquad J^{(i+1)}=J^{(i)}-\frac{\ka'\cdot J^{(i)}}{\abs{\ka'}^2}\,\ka' .
+\]
+Then $J^{(i+1)}\perp\cV_{i+1}$ and $\ka'\cdot J^{(i)}=\ka\cdot J^{(i)}$, so $\abs{J^{(i+1)}-J^{(i)}}\le2kr^{(i)}/d_{i+1}$. The vectors $J-J^{(0)}$, $J^{(1)}-J^{(0)}$, $J^{(2)}-J^{(1)},\dots$ are pairwise orthogonal. So $\abs{J-J^{(i+1)}}\le r^{(i+1)}$ with
+\[
+\big(r^{(i+1)}\big)^2:=\big(r^{(i)}\big)^2\Big(1+\frac{4k^2}{d_{i+1}^2}\Big)\le\frac{5k^2}{d_{i+1}^2}\big(r^{(i)}\big)^2 .
+\]
+Hence $r_0\le r^{(i)}\le A^ir_0/(d_1\cdots d_i)$. The product $d_1\cdots d_i$ is the square root of the Gram determinant of the $i$ linearly independent integer vectors $\ka$ which were chosen; this is a positive integer. So $r^{(i)}\le A^ir_0$. The construction stops after at most $\#B_L$ steps, because $J^{(i)}$ vanishes on $B_L$ if $\cV_i=\R^{B_L}$. Then we put $J^*=J^{(i)}$ and $r=r^{(i)}$. As $J^{(i)}$ is the orthogonal projection of $J^{(0)}$ to $\cV_i^\perp$, $\abs{J^*}\le\abs J$, and $J^*$ and $J^{(0)}$ coincide outside of $B_L$. In the second case $\ka\cdot J^*$ depends only on the restriction $\ka^L$ of $\ka$ to $B_L$, $\abs{\ka^L}_1\le k$, and we have the alternative for $\ka^L$.
+\end{proof}
+
+\subsection{One step}\label{subsec:onestep}
+The next proposition is a variant of the main step in \cite{P136a,P136b}. In place of the conservation of the energy we use directly the identity~\eqref{eq:h0kappa}.
+
+\begin{proposition}\label{prop:onestep}
+Let $\eta$ be small, $1\le L\le N$, $0\le t_0\le t_2\le t_1$ and $\eta^{1/4}\le r\le1$. Suppose that $J^*\in\R^{B_N}$ satisfies~\eqref{eq:altern} for all $\ka$ with support in $B_L$ and $\abs\ka_1\le k$, and that $\abs{J(t)-J^*}\le\frac32r$ for $t_0\le t\le t_2$. Then for these $t$
+\begin{equation}\label{eq:onestep}
+\abs{J(t)-J^*}^2\le\abs{J(t_0)-J^*}^2+\eta^{0.9}+\eta^{\nu+0.9}\,\frac{t-t_0}r+4k\,r\,\eta^\nu\int_{t_0}^t\theta_L(z(t'))\,dt' .
+\end{equation}
+If~\eqref{eq:altern} holds for all $\ka\in\Z^{B_N}$ with $\abs\ka_1\le k$, then the last term can be omitted.
+\end{proposition}
+
+\begin{proof}
+All functions are evaluated at $z(t)$, $t_0\le t\le t_2$. By~\eqref{eq:Jdot} and as $\abs{J-J^*}\le2$,
+\begin{equation}\label{eq:ydot}
+\frac d{dt}\abs{J-J^*}^2=-2i\eta^\nu\sum_\ka(\ka\cdot J)\,g^\ka+2i\eta^\nu\sum_\ka(\ka\cdot J^*)\,g^\ka+E_1,\qquad\abs{E_1}\le\eta^{\nu+1}\bO(1).
+\end{equation}
+
+\emph{The first sum.} By~\eqref{eq:h0kappa} the first term on the right side is $\frac{2\eta^\nu}\la\{g,h_0\}$. On the other hand, since $g$ commutes with $\La$ and with itself,
+\[
+\frac d{dt}g(z(t))=\eta\{g,h_0\}+\eta^2\{g,h_1^0\}+\eta^{\nu+1}\{g,Q\}+dg(z)\zeta ,
+\]
+where $h_1^0=0$ if $\nu=2$. The last three terms are at most $\eta^2\bO(1)$. So the first term in~\eqref{eq:ydot} is
+\begin{equation}\label{eq:first}
+\frac{2\eta^{\nu-1}}\la\,\frac d{dt}g(z(t))+E_2,\qquad\abs{E_2}\le\eta^{\nu+1}\bO(1).
+\end{equation}
+
+\emph{The second sum.} Let $\cN^*$ be the set of all $\ka$ with $\abs{\ka\cdot J^*}>2kr$. For $\ka\in\cN^*$
+\[
+\abs{\ka\cdot J-\ka\cdot J^*}\le k\cdot\tfrac32r<\tfrac34\abs{\ka\cdot J^*} .
+\]
+So $\psi_\ka:=\ka\cdot J^*/\ka\cdot J$ is in $[\frac47,4]$, and $\abs{\ka\cdot J}\geq\frac14\abs{\ka\cdot J^*}\ge\frac12kr$. Let
+\[
+G=\sum_{\ka\in\cN^*}\psi_\ka\,g^\ka .
+\]
+This function is defined in a neighbourhood of the points $z(t)$. By~\eqref{eq:h0kappa}, $2i(\ka\cdot J^*)g^\ka=-\frac2\la\{\psi_\ka g^\ka,h_0\}$. Moreover $G$ commutes with $\La$. So
+\begin{equation}\label{eq:second}
+2i\eta^\nu\sum_{\ka\in\cN^*}(\ka\cdot J^*)\,g^\ka=-\frac{2\eta^\nu}\la\{G,h_0\}=-\frac{2\eta^{\nu-1}}\la\,\frac d{dt}G(z(t))+E_3,
+\end{equation}
+where
+\[
+E_3=\frac{2\eta^{\nu-1}}\la\Big(\eta^2\{G,h_1^0\}+\eta^\nu\{G,g\}+\eta^{\nu+1}\{G,Q\}+dG(z)\zeta\Big).
+\]
+Since $\psi_\ka$ depends only on the actions, $\{G,h_1^0\}=\sum_{\cN^*}\psi_\ka\{g^\ka,h_1^0\}=\bO(1)$. The derivatives of $\psi_\ka$ with respect to $J_n$ are at most $\abs{\psi_\ka}\,\abs{\ka_n}/\abs{\ka\cdot J}\le8/r$ in modulus. So $\oo{X_G}\le\bO(1)/r$, and as $\nu\ge2$, we get $\abs{E_3}\le\eta^{\nu+1}\bO(1)/r$.
+
+\emph{The remaining harmonics.} If $\ka\notin\cN^*$ and $\ka\cdot J^*\ne0$, then by~\eqref{eq:altern} the support of $\ka$ is not contained in $B_L$. So $\abs{q_1}>L$, and $\abs{2i\eta^\nu(\ka\cdot J^*)g^\ka}\le4k\,r\,\eta^\nu\abs{g^\ka}$. The sum of these terms is at most $4kr\,\eta^\nu\theta_L$. If~\eqref{eq:altern} holds for all $\ka$, then there are no such terms.
+
+We insert~\eqref{eq:first} and~\eqref{eq:second} in~\eqref{eq:ydot} and integrate. As $\abs g+\abs G\le C(s,K)$ by~\eqref{eq:gsum}, the terms with the derivatives of $g$ and $G$ contribute at most $C(s,K)\,\eta^{\nu-1}\le\eta^{0.9}$, and $E_1,E_2,E_3$ contribute at most $\eta^{\nu+1}\bO(1)(t-t_0)/r\le\eta^{\nu+0.9}(t-t_0)/r$. This proves~\eqref{eq:onestep}.
+\end{proof}
+
+\subsection{Iteration}\label{subsec:iter}
+Let
+\begin{equation}\label{eq:L}
+L=\Big\lfloor c_4\big(\log\tfrac1\eta\big)^{1/d}\Big\rfloor,\qquad(3c_4)^d\log A=\tfrac18 .
+\end{equation}
+As $\#B_L\le(3L)^d$, we have $A^{\#B_L}\le\eta^{-1/8}$. So Lemma~\ref{lem:geom} with $r_0=\eta^{1/4}$ gives a radius $r\in[\eta^{1/4},\eta^{1/8}]$. For small $\eta$ we have $7\le L\le N_1$.
+
+\begin{proposition}\label{prop:iteration}
+For small $\eta$ and $0\le t\le t_1$
+\[
+\abs{J(t)-J(0)}\le20k\,\eta^\nu\int_0^t\theta_L(z(t'))\,dt'+5\eta^{\nu+0.4}\,t+3\eta^{1/8} .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $\vpi(t)=4k\eta^\nu\theta_L(z(t))+\eta^{\nu+0.4}$. Let $t_0\in[0,t_1)$, and let $J^*,r$ be given by the first part of Lemma~\ref{lem:geom} for $J=J(t_0)$ and $r_0=\eta^{1/4}$. Let $t_0'\in(t_0,t_1]$ be the number with $\int_{t_0}^{t_0'}\vpi=\frac r2$, or $t_0'=t_1$ if there is no such number. We claim that $\abs{J(t)-J^*}<\frac32r$ for $t_0\le t\le t_0'$. As long as $\abs{J-J^*}\le\frac32r$, \eqref{eq:onestep} can be applied. Because of $r^2\ge\eta^{1/2}$ we have $\eta^{\nu+0.9}/r\le r\,\eta^{\nu+0.4}$ and $\eta^{0.9}\le\eta^{0.4}r^2$. So
+\[
+\abs{J(t)-J^*}^2\le r^2+\eta^{0.9}+r\int_{t_0}^t\vpi\le r^2\big(1+\eta^{0.4}+\tfrac12\big)<\tfrac94r^2,
+\]
+and the claim follows by continuity. Therefore $\abs{J(t)-J(t_0)}\le\frac52r$ for $t_0\le t\le t_0'$.
+
+We begin with $t_0=0$ and repeat this with $t_0'$ in place of $t_0$. In every step except the last one $\frac52r=5\int_{t_0}^{t_0'}\vpi$. In particular $\int\vpi\ge\frac12\eta^{1/4}$ in these steps, and there are only finitely many. In the last step $\frac52r\le\frac52\eta^{1/8}$. The sum over the steps up to the time $t$ gives the claim.
+\end{proof}
+
+\subsection{The energy of the high modes and the general step}\label{subsec:tails}
+For $0\le t\le t_1$ let
+\[
+\Delta(t)=\sup_{0\le t'\le t}\abs{J(t')-J(0)} .
+\]
+
+\begin{lemma}\label{lem:tails}
+There is $C$, which depends only on $d$ and $\sG$, such that for small $\eta$ and $0\le t\le t_1$
+\[
+\cT_L(z(t))\le C\big(\cT_L(z(0))+L^{2+\frac d2}\Delta(t)+\eta^{\nu+0.9}t\big).
+\]
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:Lamb}
+\[
+\sum_{\abs n\ge L/7}\om_nJ_n(t)\le\sum_{\abs n\ge L/7}\om_nJ_n(0)+\eta^{\nu+0.9}t+\sum_{\abs n<L/7}\om_n\abs{J_n(t)-J_n(0)} .
+\]
+In the last sum $\om_n\le g_+L^2$, and by the Cauchy--Schwarz inequality it is at most $CL^{2+\frac d2}\Delta(t)$.
+\end{proof}
+
+The next proposition contains the bootstrap argument for the actions. The number $S$ is a bound for the strength of the resonances which is known \emph{a priori}, or which follows from the smallness of $\Delta$.
+
+\begin{proposition}\label{prop:general}
+There are $C_6$, which depends on $s$ and $K$, and $C_7$, which depends only on $d$ and $\sG$, such that the following holds for small $\eta$. Let $t_1\le\eta^{-\nu-0.1}$, $\eta^{1/100}\le P\le1$, $\cT_L(z(0))\le P$ and $S\ge0$. Suppose that $\cS_L(z(t))\le S$ for all $t\in[0,t_1]$ with $\Delta(t)\le L^{-2-\frac d2}P$, and that
+\[
+C_6\,\eta^\nu t_1\,L^{d/2}\,S\le\tfrac14 .
+\]
+Then $\Delta(t_1)\le\frac12L^{-2-\frac d2}P$, and $\cT_L(z(t))\le C_7P$ for $0\le t\le t_1$.
+\end{proposition}
+
+\begin{proof}
+Let $t_2\in[0,t_1]$ be the largest number with $\Delta(t_2)\le L^{-2-\frac d2}P$. For $t\le t_2$ Lemma~\ref{lem:tails} gives $\cT_L(z(t))\le C(2P+\eta^{0.8})\le C_7P$, and Lemma~\ref{lem:sums}(ii) gives $\theta_L(z(t))\le C(s,K)L^{-2}PS$. So by Proposition~\ref{prop:iteration}
+\[
+\Delta(t_2)\le C_6\,\eta^\nu t_1L^{-2}PS+5\eta^{0.3}+3\eta^{1/8}\le\tfrac14L^{-2-\frac d2}P+4\eta^{1/8}\le\tfrac12L^{-2-\frac d2}P,
+\]
+because $P\ge\eta^{1/100}$ and $L$ is at most a power of $\log\frac1\eta$. As $\Delta$ is continuous, $t_2=t_1$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+By Section~\ref{subsec:scaling} it suffices to consider $t\ge0$ and the scaled solution $v=\eps^{-1}u$, $\eta=\eps^2$. We may assume that $K_0\ge1$. All solutions in this section are smooth, except in the last step of the proof of (b).
+
+\subsection{The scheme}\label{subsec:scheme}
+Let $s\ge s_0$, $K\ge1$ and $T\le\eta^{-\nu-0.1}$, and suppose that $\norm{v(0)}_s<K$. Let $t_1\in(0,T]$ be the largest number such that the solution exists and satisfies $\norm{v(t)}_s\le K$ for $0\le t\le t_1$. We apply the results of Sections~\ref{sec:low} and~\ref{sec:conf} on $[0,t_1]$, and we show that $\norm{v(t)}_s<K$ for $0\le t\le t_1$. Then $t_1=T$, because otherwise the solution could be continued.
+
+Let $\delta_n(t)=\babs{\abs{v_n(t)}^2-\abs{v_n(0)}^2}$. We divide the modes into four parts, with a number $Y\in[\frac L7,N_1]$. For $0\le t\le t_1$ and small $\eta$ the following estimates hold. Here $C_s$ does not depend on $K$.
+\begin{itemize}
+\item[(I)] For $0\le s'\le s$ we have $\displaystyle\sum_{\abs n<L/7}\ang n^{2s'}\delta_n(t)\le C_s\,L^{2s'+\frac d2}\,\Delta(t)+2\eta^{0.8}$. This follows from the Cauchy--Schwarz inequality and~\eqref{eq:zsize}.
+\item[(II)] $\displaystyle\sum_{L/7\le\abs n<Y}\ang n^{2s}\delta_n(t)\le C_s\,Y^{2s-2}\big(\cT_L(z(t))+\cT_L(z(0))\big)+2\eta^{0.8}$, again by~\eqref{eq:zsize}.
+\item[(III)] $\displaystyle\sum_{Y\le\abs n\le N_1}\ang n^{2s}\delta_n(t)\le C(s,K)\,\eta^\nu T\sup_{0\le t'\le t}\cS_Y(z(t'))+4\eta^{0.8}$, by Proposition~\ref{prop:middle}.
+\item[(IV)] $\displaystyle\sum_{\abs n>N_1}\ang n^{2s}\big(\abs{v_n(t)}^2+\abs{v_n(0)}^2\big)\le C_s\sum_{\abs n\ge c_3N_1}\ang n^{2s}\abs{v_n(0)}^2+C(s,K)\,\eta^{1/2}$, by~\eqref{eq:highN}.
+\end{itemize}
+
+\subsection{Data in \texorpdfstring{$H^s$}{Hs}: proof of (b)}\label{subsec:proofb}
+The number $s_1=4\tau\mu_1+\frac{(\mu_2+1)d}2+1$ is defined in~\eqref{eq:s12}, and $s_0\ge2s_1$. Let $\norm{v(0)}_s\le K_0$ and
+\[
+T=c_7\,\eta^{-\nu}L^{(s-s_1)/\mu_2}\qquad\text{with }c_7\in(0,1].
+\]
+As $L$ is at most a power of $\log\frac1\eta$, we have $T\le\eta^{-\nu-0.1}$ for small $\eta$. We choose $K>K_0$ and $c_7$ below.
+
+\emph{Actions.} By~\eqref{eq:zsize} $\norm{z(0)}_s\le2K_0$, and therefore
+\[
+\cT_L(z(0))\le\Big(\frac L7\Big)^{-2(s-1)}\norm{z(0)}_s^2\le P:=C_sK_0^2\,L^{-2(s-1)} .
+\]
+For small $\eta$ this number is in $[\eta^{1/100},1]$. By Lemma~\ref{lem:sums}(iii) $\cS_L(z(t))\le S:=C(s,K)L^{-(s-s_2)/\mu_2}$ for all $t\in[0,t_1]$. So
+\[
+C_6\,\eta^\nu t_1L^{d/2}S\le C_6\,C(s,K)\,c_7\,L^{\frac{s_2-s_1}{\mu_2}+\frac d2}=C_6\,C(s,K)\,c_7 ,
+\]
+and this is at most $\frac14$ if $c_7$ is small, depending on $s$ and $K$. Proposition~\ref{prop:general} gives $\Delta(t_1)\le L^{-2-\frac d2}P$.
+
+\emph{Norm.} We take $Y=\frac L7$, so that part (II) is empty. By (I) with $s'=s$ the first part is at most
+\[
+C_sL^{2(s-1)}P+2\eta^{0.8}\le C_sK_0^2 .
+\]
+By Lemma~\ref{lem:sums}(iii) and since $s_2<s_1$, part (III) is at most
+\[
+C(s,K)\,c_7\,L^{\frac{s-s_1}{\mu_2}-\frac{s-s_2}{\mu_2}}+4\eta^{0.8}\le C(s,K)\big(c_7+\eta^{0.8}\big) .
+\]
+Part (IV) is at most $C_sK_0^2+C(s,K)\eta^{1/2}$. Altogether
+\[
+\norm{v(t)}_s^2\le C_8K_0^2+C_9\big(c_7+\eta^{1/2}\big)\qquad(0\le t\le t_1),
+\]
+where $C_8\ge1$ depends on $s$, but not on $K$ and $c_7$, and $C_9$ depends on $s$ and $K$. We choose first $K$ with $K^2=2C_8K_0^2+2$, then $c_7$ with $C_9c_7\le\frac12$ and such that the condition above is satisfied, and then $\eta$ small. Then $\norm{v(t)}_s^2\le C_8K_0^2+1<K^2$, and so $t_1=T$.
+
+\emph{Change of the actions.} Let $0\le s'\le s$ and $t\le T$. By (I)
+\[
+\sum_{\abs n<L/7}\ang n^{2s'}\delta_n(t)\le C_sL^{2s'-2}P+2\eta^{0.8}\le C\,L^{-2(s-s')} .
+\]
+The corresponding sum over $\abs n\ge\frac L7$ is at most
+\[
+C_sL^{-2(s-s')}\big(\norm{v(t)}_s^2+\norm{v(0)}_s^2\big)\le C\,L^{-2(s-s')} .
+\]
+As $L\ge c(\log\frac1\eps)^{1/d}$ and $T\ge c\,\eps^{-2\nu}(\log\frac1\eps)^{(s-s_1)/(\mu_2d)}$, this proves (b) for smooth data.
+
+\emph{General data.} Let $v(0)\in H^s$ with $\norm{v(0)}_s\le K_0$. The solutions with the data $\Pi_Mv(0)$, $M\to\infty$, are smooth, they exist on $[0,T]$, and they satisfy the estimates with constants which do not depend on $M$. By the continuous dependence on the data in $H^s$ they converge to $v$ in $H^s$ as long as $v$ exists. So the estimates hold for $v$, and $v$ exists on $[0,T]$.
+
+\subsection{Gevrey and analytic data: proof of (a)}\label{subsec:proofa}
+Let $a>0$, $0<\beta\le d$ and $\abs{v_n(0)}\le K_0e^{-a\abs n^\beta}$. The sum in (a) increases with $s$. So we may assume that $s\ge s_0$; in particular $s\ge2s_2$. The solution is smooth. Let $K_s\geq 1$ be a bound for the norms $\norm{v(0)}_s$ of all these data, and $K=2K_s$. In this and in the next subsection the constants, and the meaning of ``small $\eta$'', may depend also on $a$, $\beta$ and $K_0$.
+
+\emph{Parameters.} Let $a_1,a_2>0$ be so small that
+\[
+a_1<7^{-\beta}a,\qquad a_1c_4^\beta\le\tfrac1{100},\qquad4a_2<c_1^\beta a .
+\]
+They do not depend on $s$. Let
+\[
+P=e^{-a_1L^\beta},\qquad T=\eta^{-\nu}\exp\big(a_2L^{\beta/\mu_1}\big).
+\]
+By~\eqref{eq:L} $a_1L^\beta\le\frac1{100}\log\frac1\eta$, so $\eta^{1/100}\le P\le1$. As $\beta\le d$ and $\mu_1\ge2$, we have $L^{\beta/\mu_1}=o(\log\frac1\eta)$ and $L^{\beta/\mu_1}=o(L^\beta)$ for $\eta\to0$. In particular $T\le\eta^{-\nu-0.1}$ for small $\eta$. By~\eqref{eq:zsize}
+\[
+\cT_L(z(0))\le2\sum_{\abs n\ge L/7}\abs n^2\abs{v_n(0)}^2+2\eta^{1.8}\le P\qquad\text{for small }\eta .
+\]
+
+\emph{The strength of the resonances.} Let $t\le t_1$ and $\Delta(t)\le L^{-2-\frac d2}P$. By Lemma~\ref{lem:tails} $\cT_L(z(t))\le CP$. With $X=c_1L^{1/\mu_1}$ we have $\cS_L(z(t))\le2R\sum_{\abs q\ge X}\abs q^\si\abs{z_q(t)}$.
+\begin{itemize}
+\item For $\abs q\ge\frac L7$ H\"older's inequality with the exponents $4,4,2$ gives
+\[
+\sum_{\abs q\ge L/7}\abs q^\si\abs{z_q}=\sum_{\abs q\ge L/7}\big(\abs q^2\abs{z_q}^2\big)^{\frac14}\big(\abs q^{2s}\abs{z_q}^2\big)^{\frac14}\abs q^{\si-\frac{s+1}2}\le C(s)\,\cT_L(z)^{\frac14}\norm z_s^{\frac12}\le C(s,K)P^{\frac14},
+\]
+because $s+1-2\si>d$; indeed $s\ge2s_2=2\si+d+2$.
+\item For $\abs q<\frac L7$ we have $\babs{\abs{z_q(t)}-\abs{z_q(0)}}\le\abs{J_q(t)-J_q(0)}^{1/2}\le P^{1/2}$. So
+\[
+\sum_{X\le\abs q<L/7}\abs q^\si\abs{z_q(t)}\le\sum_{\abs q\ge X}\abs q^\si\abs{z_q(0)}+CL^{\si+d}P^{\frac12} .
+\]
+\item By~\eqref{eq:zsize} $\sum_{\abs q\ge X}\abs q^\si\abs{z_q(0)}\le\sum_{\abs q\ge X}\abs q^\si K_0e^{-a\abs q^\beta}+C(s)\,\eta^{0.9}\le C(s)\big(e^{-\frac a2X^\beta}+\eta^{0.9}\big)$.
+\end{itemize}
+Here $\frac a2X^\beta=\frac a2c_1^\beta L^{\beta/\mu_1}>2a_2L^{\beta/\mu_1}$. So for small $\eta$ all contributions are at most $C(s,K)e^{-2a_2L^{\beta/\mu_1}}$, and the hypothesis of Proposition~\ref{prop:general} holds with $S=C(s,K)e^{-2a_2L^{\beta/\mu_1}}$: indeed
+\[
+C_6\,\eta^\nu t_1L^{d/2}S\le C(s,K)\,L^{d/2}\,e^{-a_2L^{\beta/\mu_1}}\le\tfrac14\qquad\text{for small }\eta .
+\]
+Hence $\Delta(t_1)\le P$, and $\cT_L(z(t))\le C_7P$ for $0\le t\le t_1$.
+
+\emph{Norm and actions.} Let $Y=P^{-1/(4s)}$. As $P\ge\eta^{1/100}$, we have $\frac L7\le Y\le N_1$ for small $\eta$. In the four parts we get for $0\le t\le t_1$:
+\begin{itemize}
+\item[(I)] at most $C_sL^{2s+\frac d2}P+2\eta^{0.8}$;
+\item[(II)] at most $C_sY^{2s}P+2\eta^{0.8}=C_sP^{1/2}+2\eta^{0.8}$;
+\item[(III)] by Lemma~\ref{lem:sums}(iii) and $s\ge2s_2$ we have $\cS_Y(z)\le C(s,K)Y^{-s/(2\mu_2)}=C(s,K)P^{1/(8\mu_2)}$, so this part is at most $C(s,K)\exp\big(a_2L^{\beta/\mu_1}-\frac{a_1}{8\mu_2}L^\beta\big)+4\eta^{0.8}$;
+\item[(IV)] at most $C(s,K)\eta^{1/2}$ for small $\eta$, because $N_1$ is a power of $\frac1\eta$.
+\end{itemize}
+Since $\eta^{1/2}\le P^{50}$, we obtain for small $\eta$
+\[
+\sum_n\ang n^{2s}\,\delta_n(t)\le\exp\Big(-\frac{a_1}{16\mu_2}L^\beta\Big)\le1\qquad(0\le t\le t_1).
+\]
+So $\norm{v(t)}_s^2\le K_s^2+1<K^2$, and $t_1=T$. As $L\ge\frac12c_4(\log\frac1\eta)^{1/d}$ for small $\eta$, this proves (a), with a number $c$ which does not depend on $s$.
+
+\subsection{Rapidly decaying data: proof of (c)}\label{subsec:proofc}
+Now $k\sqrt5=A$ and $(3c_4)^d\log A=\frac18$ are used once more. In both cases of (c) there are $a'>3^d\log A$ and $K_0'$ with $\abs{v_n(0)}\le K_0'\,e^{-a'\abs n^d}$. So
+\begin{equation}\label{eq:aprime}
+2a'c_4^d>\tfrac14 .
+\end{equation}
+Again we may assume that $s\ge s_0$, and so $s\ge2s_2$. Let $K=2K_s$ with a bound $K_s\ge1$ for $\norm{v(0)}_s$. We put
+\[
+c_8=\frac{7^{-d}}{20},\qquad\delta_1=\frac{c_8}{16(d+1)},\qquad T=\eta^{-\nu-\delta_1},\qquad Y=\eta^{-c_8/(2s)} .
+\]
+
+\emph{Actions.} By~\eqref{eq:L} $L^d=\big(c_4^d+o(1)\big)\log\frac1\eta$ for $\eta\to0$. So by~\eqref{eq:zsize} and the strict inequality~\eqref{eq:aprime} we have for small $\eta$
+\[
+\Big(\sum_{\abs n>L}J_n(0)^2\Big)^{1/2}\le\sum_{\abs n>L}J_n(0)\le2\sum_{\abs n>L}\abs{v_n(0)}^2+2\eta^{1.8}\le\eta^{1/4} .
+\]
+So the second part of Lemma~\ref{lem:geom}, with $J=J(0)$ and $r_0=\eta^{1/4}$, gives a point $J^*$ and a radius $r\in[\eta^{1/4},\eta^{1/8}]$ such that~\eqref{eq:altern} holds for \emph{all} $\ka$ with $\abs\ka_1\le k$. As long as $\abs{J-J^*}\le\frac32r$, Proposition~\ref{prop:onestep} with $t_0=0$ and without the last term gives
+\[
+\abs{J(t)-J^*}^2\le r^2+\eta^{0.9}+\eta^{0.9-\delta_1}r^{-1}\le r^2+2\eta^{0.6}<\tfrac94r^2 .
+\]
+By continuity this holds for $0\le t\le t_1$. So $\Delta(t_1)\le\frac52r\le3\eta^{1/8}$; no iteration is necessary.
+
+\emph{The energy of the high modes.} By~\eqref{eq:aprime} $2a'(\frac L7)^d\ge4c_8\log\frac1\eta$ for small $\eta$, so $\cT_L(z(0))\le\eta^{3c_8}$. Lemma~\ref{lem:tails} gives
+\[
+\cT_L(z(t))\le C\big(\eta^{3c_8}+3L^{2+\frac d2}\eta^{1/8}+\eta^{0.8}\big)\le\eta^{2c_8}\qquad(0\le t\le t_1).
+\]
+
+\emph{Norm and actions.} For small $\eta$ we have $\frac L7\le Y\le N_1$. The parts (I) to (IV) are at most
+\[
+C_sL^{2s+\frac d2}\eta^{1/8}+2\eta^{0.8},\qquad C_s\eta^{-c_8}\eta^{2c_8}+2\eta^{0.8},\qquad C(s,K)\,\eta^{-\delta_1}\,Y^{-s/(2\mu_2)}+4\eta^{0.8},\qquad C(s,K)\,\eta^{1/2},
+\]
+respectively. As $\mu_2\le d+1$, we have $Y^{-s/(2\mu_2)}=\eta^{c_8/(4\mu_2)}\le\eta^{4\delta_1}$. So for small $\eta$ the sum of the four parts is at most $\eta^{2\delta_1}$. Hence $\norm{v(t)}_s^2\le K_s^2+1<K^2$ and $t_1=T$. This is (c) with $\delta=2\delta_1$.\qed
+
+\section{Complements}\label{sec:compl}
+
+\subsection{Tori with two orthogonal frequencies}\label{subsec:orthogonal}
+In this subsection (A1) is violated. Then there are resonances of degree four which are not trivial, and the trivial time is $\eps^{-2}$.
+
+\begin{proposition}\label{prop:orthogonal}
+Let $d\ge2$, let $\sG$ be positive definite, and let $\ang{\sG p,q}=0$ for some $p,q\in\Z^d\setminus\{0\}$. Let $\la\ne0$ and $F\in\cP(C_0)$. There are $c,\eps_0>0$ such that for $0<\eps\le\eps_0$ the solution with
+\[
+u_0(0)=u_p(0)=u_{p+q}(0)=\eps,\qquad u_q(0)=i\eps,\qquad u_n(0)=0\ \text{ for all other }n
+\]
+satisfies $\babs{\abs{u_0(T)}^2-\abs{u_0(0)}^2}\ge c\,\eps^2$ for some $0<T\le\eps^{-2}$.
+\end{proposition}
+
+\begin{proof}
+As $\sG$ is positive definite, $p$ and $q$ are linearly independent. So the four indices in $\sM=\{0,p,q,p+q\}$ are different, and $\om_0+\om_{p+q}-\om_p-\om_q=2\ang{\sG p,q}=0$. By~\eqref{eq:polysize} the derivatives of $H-\La$ are bounded in $\ell^1$ by $C\oo u^3$. As $\oo{u(0)}=4\eps$, the solution exists for $0\le t\le c\,\eps^{-2}$ with $\oo{u(t)}\le8\eps$. In this time
+\begin{equation}\label{eq:others}
+\sum_{n\notin\sM}\abs{u_n(t)}\le C\eps^3t,
+\end{equation}
+because $\abs{u_n}$ changes only by the nonlinear terms. We have $\frac d{dt}\abs{u_0}^2=2\im(\bar u_0\,\pa_{\bar u_0}H)$. The function $F$ contributes $O(\eps^6)$, and the quartic term contributes
+\[
+2\la\,\im\sum_{n_1+n_2=m}\bar u_0\,\bar u_m\,u_{n_1}u_{n_2} .
+\]
+Let $Y=\bar u_0\,\bar u_{p+q}\,u_p\,u_q$. In the set $\sM$ the only relations of the form $n_1+n_2=m$ are $0+m=m+0=m$ and $p+q=q+p=p+q$. In the first case the product is real, and in the second case it is $Y$, twice. By~\eqref{eq:others} the products with an index outside of $\sM$ contribute at most $C\eps^3\cdot\eps^3t$. The linear part of the equation does not change $Y$, because the divisor is zero; so $\abs{\dot Y}\le C\eps^6$. Since $Y(0)=i\eps^4$, we get
+\[
+\abs{u_0(t)}^2-\abs{u_0(0)}^2=4\la\,\eps^4t+O\big(\eps^6t+\eps^6t^2\big)\qquad(0\le t\le c\,\eps^{-2}).
+\]
+The proposition follows with $T=c'\eps^{-2}$ and a small number $c'>0$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:alternative}]
+The first part is Proposition~\ref{prop:orthogonal}. If $\ang{\sG p,q}\ne0$ for all $p,q\in\Z^d\setminus\{0\}$, then (A1) holds, and (A2) holds because the $g_{ij}$ are algebraic (Section~\ref{subsec:setting}). So the second part follows from Theorem~\ref{thm:main}(a) with $\beta=1$, because $\nu\ge2$ and $\mu_1\le d+1$.
+\end{proof}
+
+\subsection{An upper bound for the class \texorpdfstring{$\cP$}{P}}\label{subsec:upper}
+
+\begin{proposition}\label{prop:upper}
+Let $d\ge1$, let $\sG$ be positive definite and $\la\ne0$. There are $C_0$ and one function $F\in\cP(C_0)$ in dimension $d$, which depend only on $d,\sG,\la$, with the following property. In each of the following cases there are for every sufficiently small $\eps>0$ a number $T>0$ and a solution $u(t)$, $0\le t\le T$, of the system with the Hamiltonian $H_\la+F$, such that $\abs{u_{\mathsf m}(T)}^2-\abs{u_{\mathsf m}(0)}^2\ge\frac1{13}\,\eps^2$ for $\mathsf m=(38,0,\dots,0)$, and
+\begin{enumerate}
+\item[(1)] $\sum_n\ang n^s\abs{u_n(0)}\le C\eps$ and $T\le\eps^{-4}\,\ell^{\,806(1+s)}$, where $s\ge1$;
+\item[(2)] $\sum_n\abs{u_n(0)}\,e^{a\abs n^\beta}\le C\eps$ and $T\le\eps^{-4}\exp(C'\ell^\beta)$, where $a>0$ and $0<\beta<1$;
+\item[(3)] $\sum_n\abs{u_n(0)}\,e^{a\abs n}\le C\eps$ and $T\le\eps^{-4-72000\,a}$, where $0<a\le10^{-6}$.
+\end{enumerate}
+Here $C$ and $C'$ depend only on the parameters $s$, $(a,\beta)$ and $a$, respectively, and on $\sG$.
+\end{proposition}
+
+\begin{proof}
+Let $g=g_{11}>0$, and let $F^{(1)}$, with the coefficients $f^{(1)}_{n,m}$, be the function of \cite[Theorem~2]{P136b} for the circle and for $\la/g$ in place of $\la$. For $n,m\in(\Z^d)^j$ let $f_{n,m}=g\,f^{(1)}_{n',m'}$ if $n_i=(n'_i,0,\dots,0)$ and $m_i=(m_i',0,\dots,0)$ for all $i$, and $f_{n,m}=0$ otherwise. These are the coefficients of a function $F$ in $\cP(C_0)$ for some $C_0$. The space of all $u$ with $u_n=0$ for $n\notin\Z\times\{0\}^{d-1}$ is invariant for the system with the Hamiltonian $H_\la+F$: if three of the indices in a relation $n_1+n_2=m_1+m_2$ are in $\Z\times\{0\}^{d-1}$, then the fourth one is, too. On this space, with $u_{(k,0,\dots,0)}=u^{(1)}_k$ and $\om_{(k,0,\dots,0)}=g\,k^2$,
+\[
+H_\la+F=g\,\Big(\sum_kk^2\,\babs{u^{(1)}_k}^2+\frac{\la}{2g}\sum u^{(1)}u^{(1)}\bar u^{(1)}\bar u^{(1)}+F^{(1)}(u^{(1)})\Big).
+\]
+So if $u^{(1)}(t)$ is a solution of the system for the circle, then $u^{(1)}(gt)$ gives a solution in dimension $d$. The claims follow from \cite[Corollary~2.1]{P136b}, where the times are bounded by $\eps^{-4}\ell^{\,805(1+s)}$, $\eps^{-4}\exp(C'\ell^\beta)$ and $\eps^{-4-71000\,a}$. The factor $g^{-1}$ is absorbed for small $\eps$, in~(2) by a larger $C'$.
+\end{proof}
+
+The function $F$ is not local, it contains a term of degree six, and it is the same function for all $s$, $a$ and $\beta$. Let us compare the proposition with Theorem~\ref{thm:main} for $\nu=2$, under the condition that all $F\in\cP(C_0)$ with a large $C_0$ are allowed. In~(b) the exponent of $\ell$ cannot be replaced by a number larger than $806(1+s)$. In~(a) with $\beta<1$ no factor $\exp(\ell^{\beta'})$ with $\beta'>\beta$ is possible, and with $\beta=1$ no time $\eps^{-4-\delta'}$ with one $\delta'>0$ for all $a>0$.
+
+\subsection{Remarks on the resonances of degree six and eight}\label{subsec:remarks}
+
+\begin{remark}[without (DC) the identity fails]\label{rem:noDC}
+For the torus~\eqref{eq:sqrt2}, which satisfies (A1) and (A2), let
+\[
+n_1=(-2,0),\quad n_2=n_3=(1,0),\qquad m_1=(0,-1),\quad m_2=(0,0),\quad m_3=(0,1).
+\]
+Then $\sum n_j=\sum m_l=0$ and $S=\operatorname{diag}(6,-2)$, so $\Om=\tr(\sG S)=0$, but $S\ne0$. The numbers of Lemma~\ref{lem:vanish} are
+\[
+(D_{jl})=\begin{pmatrix}4+2\sqrt2&1&4-2\sqrt2\\1-\sqrt2&-2&1+\sqrt2\\1-\sqrt2&-2&1+\sqrt2\end{pmatrix},\qquad\sum_{j,l}\frac1{D_{jl}}=2-\frac52-\frac52=-3 .
+\]
+By~\eqref{eq:sexticcoeff} the symmetric coefficient of this resonant monomial in the normal form of the cubic equation is $\frac{\la^2}6\ne0$, if $B$ contains all indices which occur; the sum over the $18$ different orders of the indices is $3\la^2$ (compare \cite[Proposition~26.1(ii)]{N5}). So for this torus our argument gives only the trivial time $\eps^{-4}$ for $F=0$. We do not know whether it can be improved there by a power of $\frac1\eps$.
+\end{remark}
+
+\begin{remark}[a slightly larger class]\label{rem:larger}
+Let (DC) hold. Theorem~\ref{thm:main} with $\nu=3$, and Proposition~\ref{prop:trivial} with $\nu=3$, are true not only for $F_6=0$, but for all $F\in\cP(C_0)$ such that every resonant monomial of $F_6$ is trivial (compare \cite[Proposition~30.3]{N5}). Only the formulas for $\nu=3$ in the proof of Lemma~\ref{lem:lownf} change. The resonant part of $F_6^B$ is now a function of the actions with bounded coefficients, and it is added to $h_1^0$. The function $g$ contains the additional term $[\{F_6^B,\chi_2\}]_{\rm res}$, and what is said in~(i) on the contraction indices and on the coefficients applies to it, too. Nothing else changes. For local equations with a quintic term the hypothesis is not satisfied, because all resonant monomials of degree six occur in $F_6$, and some of them are not trivial, see Remark~\ref{rem:onedim}.
+\end{remark}
+
+\begin{remark}[degree eight]\label{rem:octic}
+For $d\ge2$ the coefficients of the resonant monomials of degree eight in the normal form of the cubic equation do not all vanish. Let $p,q\in\Z^d$ be linearly independent. The monomial with the indices
+\[
+n=(0,\,2q,\,p+q,\,p+q),\qquad m=(q,\,q,\,p,\,p+2q)
+\]
+satisfies $\sum n_i=\sum m_i$ and $S=0$, so it is resonant for every $\sG$. By \cite[Lemma~31.2]{N5} its coefficient (the sum over the $144$ different orders of the indices) is, under the condition (A1),
+\[
+8\la^3\,\frac{(A_1A_3-A_2^2)^2\,(A_1A_3+A_2^2)}{A_1\,A_2^2\,A_3\,(A_1^2-4A_2^2)\,(A_2^2-4A_3^2)}\ne0,\qquad A_1=\ang{\sG p,p},\quad A_2=\ang{\sG p,q},\quad A_3=\ang{\sG q,q} .
+\]
+We do not use this here. A program of our own in exact arithmetic gave the same numbers in twelve random examples with $d=2$. Therefore the trivial time $\eps^{-6}$ is the natural end of this argument for $d\ge2$. (For $d=1$ the cubic equation is integrable.)
+\end{remark}
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build. An AI agent found Theorem~\ref{thm:main} in a first version and wrote complete proofs in two notes. They are published in the folder \nolinkurl{source/hunt-2026-12-29/targets/p136} of the repository \url{https://github.com/paatai/bourgain-problems}. The first note, Part~4 (the files \nolinkurl{NOTE-PART-4.md} and \nolinkurl{NOTE-PART-4-2.md}), contains the case $\nu=2$, with a small power of $\ell$ in~(b) (Theorems~8 and~8$'$ there; Proposition~\ref{prop:orthogonal}, Corollary~\ref{cor:alternative} and Proposition~\ref{prop:upper} are Proposition~19.1, Corollary~19.2 and Proposition~19.3). The second one, Part~5 \cite{N5}, contains the case $\nu=3$ (Theorem~11 there), with the identity of Lemma~\ref{lem:vanish} (Lemma~27.1 there), and the further statements which are quoted above. Further AI agents examined both notes; their reports are in the same folder, and their corrections are carried out here as far as they concern the present text.
+
+Another AI agent wrote the present version. It started from Part~4, where the cancellation of the resonances of degree six and its consequence for the trivial time are stated without proof. The proofs for $\nu=3$ which are given here were written before their author saw Part~5. The proof of Lemma~\ref{lem:vanish} is nevertheless almost the same as there. (For other proofs of the lemma see \nolinkurl{AUDIT-PART-4-A.md}, Section~5.3, \nolinkurl{AUDIT-PART-5-A.md}, Section~4, and \nolinkurl{AUDIT-PART-5-C.md}, Section~3, in the same folder.) The present version differs from the notes in the following points.
+\begin{itemize}
+\item There is one proof for both conditions on the torus and for both values of $\nu$.
+\item The bound for the product $\abs{q_3}\abs{q_4}$ in Lemma~\ref{lem:product} is new. It gives the exponent $(s-s_1)/(\mu_2d)$ in~(b); in Part~5 the exponents are $\frac s{4d}$ under (DC) and $\frac s{2d(d+1)}$ under (A1) and (A2) (Theorem~11(b) and Proposition~30.5 there). The direct estimate of the modes of intermediate size (Proposition~\ref{prop:middle}), on which these exponents rest, was found twice, here and by one of the AI agents who checked Part~5 for its author.
+\item The high modes are treated by a normal form in $H^s$ (Section~\ref{sec:high}), in place of a modified energy. In this way the resonances of degree six and eight need no special discussion for the high modes. The number $\delta$ in~(c) depends only on $d$.
+\item The confinement (Section~\ref{sec:conf}) does not use the conservation of the energy. This follows a second derivation in the report \nolinkurl{AUDIT-PART-4-B.md}, Section~4.
+\end{itemize}
+Two further AI agents examined this version; their reports are the files \nolinkurl{PAPER-3-AUDIT-1.md} and \nolinkurl{PAPER-3-AUDIT-2.md} in the same folder. The first one was responsible for the abstract, Sections~\ref{sec:intro}--\ref{sec:high} and~\ref{sec:compl}, the credits and the references, the second one for Sections~\ref{subsec:poly}--\ref{subsec:nf}, Lemma~\ref{lem:product} and Sections~\ref{sec:low}--\ref{sec:proof}; each of them derived also the proofs in the part of the other one. They found no gap and no error in a proof. Their corrections are carried out. They concern the wording, the credits and the abstract; in the proofs of (a) and (c) a sentence was added, and a superfluous hypothesis of Proposition~\ref{prop:onestep} was deleted. The first agent also repeated the search for earlier results, with about $100$ queries to arXiv, and found nothing which contradicts Section~\ref{subsec:known}. Both reports contain second derivations of Lemma~\ref{lem:product} under (DC) and of the cancellation of the resonances of degree six, and the second report contains one of Proposition~\ref{prop:onestep}. Programs which test some of the statements are in the folders \nolinkurl{checks/paper-3}, \nolinkurl{checks/paper-3-audit-1} and \nolinkurl{checks/paper-3-audit-2} there; no proof uses them. There is no independent second proof of Theorem~\ref{thm:main}. No human has checked the proofs.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bam99]{Bam} D.~Bambusi, \emph{Nekhoroshev theorem for small amplitude solutions in nonlinear Schr\"odinger equations}, Math. Z. \textbf{230} (1999), no.~2, 345--387. We read the preprint mp\_arc 98-153 (March 1998).
+
+\bibitem[BC25]{BC} J.~Bernier and N.~Camps, \emph{Long time stability for cubic nonlinear Schr\"odinger equations on non-rectangular flat tori}, J. \'Ec. polytech. Math. \textbf{12} (2025), 713--800; arXiv:2402.04122v2, 24 June 2025. We read Sections~1 and~2 up to Proposition~2.18.
+
+\bibitem[BCGW24]{BCGW} J.~Bernier, N.~Camps, B.~Gr\'ebert and Z.~Wang, \emph{Exponential stability of solutions to the Schr\"odinger--Poisson equation}, Discrete Contin. Dyn. Syst. \textbf{44} (2024), no.~11, 3398--3442; arXiv:2310.16476v2, 9 November 2023. We read Section~1.
+
+\bibitem[BFG20]{BFG} J.~Bernier, E.~Faou and B.~Gr\'ebert, \emph{Rational normal forms and stability of small solutions to nonlinear Schr\"odinger equations}, Ann. PDE \textbf{6} (2020), no.~2, Paper No.~14; arXiv:1812.11414v1, 29 December 2018.
+
+\bibitem[BFGI21]{BFGI} J.~Bernier, R.~Feola, B.~Gr\'ebert and F.~Iandoli, \emph{Long-time existence for semi-linear beam equations on irrational tori}, J. Dynam. Differential Equations \textbf{33} (2021), no.~3, 1363--1398; arXiv:2011.02345v1, 4 November 2020. We read Section~1 and the beginning of Section~4.
+
+\bibitem[BFM24]{BFM} D.~Bambusi, R.~Feola and R.~Montalto, \emph{Almost global existence for some Hamiltonian PDEs with small Cauchy data on general tori}, Comm. Math. Phys. \textbf{405} (2024), no.~1, Paper No.~15; arXiv:2208.00413v1, 31 July 2022. We read Section~1 and the statements in Sections~2 and~5.
+
+\bibitem[BK05]{BK} J.~Bourgain and V.~Kaloshin, \emph{On diffusion in high-dimensional Hamiltonian systems}, J. Funct. Anal. \textbf{229} (2005), no.~1, 1--61. We could read only the abstract.
+
+\bibitem[BM19]{BM} M.~Berti and A.~Maspero, \emph{Long time dynamics of Schr\"odinger and wave equations on flat tori}, J. Differential Equations \textbf{267} (2019), no.~2, 1167--1200; arXiv:1811.06714v2, 9 December 2018. We read Sections~1 and~2.
+
+\bibitem[Bo00]{Bo00} J.~Bourgain, \emph{On diffusion in high-dimensional Hamiltonian systems and PDE}, J. Anal. Math. \textbf{80} (2000), 1--35. We could read only the review Zbl~0964.35143 by B.~Kruglikov.
+
+\bibitem[BSt20]{BSt} D.~Bambusi and L.~Stolovitch, \emph{Convergence to normal forms of integrable PDEs}, Comm. Math. Phys. \textbf{376} (2020), no.~2, 1441--1470; arXiv:1903.11375v1, 27 March 2019. We read the introduction.
+
+\bibitem[Ca24]{C} N.~Camps, \emph{Stability results for the nonlinear Schr\"odinger equation on Diophantine tori}, Journ\'ees \'equations aux d\'eriv\'ees partielles (2024), Expos\'e no.~III, 15~pp., doi:10.5802/jedp.684.
+
+\bibitem[CF12]{CF} R.~Carles and E.~Faou, \emph{Energy cascades for NLS on the torus}, Discrete Contin. Dyn. Syst. \textbf{32} (2012), no.~6, 2063--2077; arXiv:1010.5173v1, 25 October 2010. We read Section~1.
+
+\bibitem[Ch26]{Ch} X.~Chen, \emph{A note on the sharp growth of Sobolev norms for the defocusing cubic NLS on the square torus}, preprint, not refereed, arXiv:2612.24938v2, 16 December 2026. We read Section~1; the full proofs are in a second preprint of the author, which we did not read.
+
+\bibitem[CKSTT10]{CKSTT} J.~Colliander, M.~Keel, G.~Staffilani, H.~Takaoka and T.~Tao, \emph{Transfer of energy to high frequencies in the cubic defocusing nonlinear Schr\"odinger equation}, Invent. Math. \textbf{181} (2010), no.~1, 39--113; arXiv:0808.1742v2, 18 August 2008. We read the introduction.
+
+\bibitem[CS26]{CS} N.~Camps and G.~Staffilani, \emph{Modified scattering for the cubic Schr\"odinger equation on Diophantine waveguides}, Ann. PDE \textbf{12} (2026), no.~1, Paper No.~12; arXiv:2404.16817v3, 31 July 2026. We read Section~1.
+
+\bibitem[DKZ12]{DKZ} A.~I.~Dyachenko, D.~I.~Kachulin and V.~E.~Zakharov, \emph{Six-waves scattering matrix for water wave equation}, preprint, 12 November 2012, \url{https://www.fieldsinstitute.ca/programs/scientific/12-13/mathofoceans/wavedynamics/Zakharov2.pdf}. We read Section~2.
+
+\bibitem[Fa20]{F} E.~Faou, \emph{Resonances and genericity in Birkhoff normal forms}, S\'eminaire Laurent Schwartz --- EDP et applications (2019--2020), Expos\'e no.~V, 10~pp., doi:10.5802/slsedp.145.
+
+\bibitem[FG13]{FG} E.~Faou and B.~Gr\'ebert, \emph{A Nekhoroshev-type theorem for the nonlinear Schr\"odinger equation on the torus}, Anal. PDE \textbf{6} (2013), no.~6, 1243--1262; arXiv:1003.4845v1, 25 March 2010. We read Section~1.
+
+\bibitem[FGI23]{FGI} R.~Feola, B.~Gr\'ebert and F.~Iandoli, \emph{Long time solutions for quasilinear Hamiltonian perturbations of Schr\"odinger and Klein--Gordon equations on tori}, Anal. PDE \textbf{16} (2023), no.~5, 1133--1203; arXiv:2009.07553v3, 14 February 2022. We read Section~1.
+
+\bibitem[FGL13]{FGL} E.~Faou, L.~Gauckler and C.~Lubich, \emph{Sobolev stability of plane wave solutions to the cubic nonlinear Schr\"odinger equation on a torus}, Comm. Partial Differential Equations \textbf{38} (2013), no.~7, 1123--1140; arXiv:1109.2407v2, 11 October 2012. We read Section~1.
+
+\bibitem[FIM22]{FIM} R.~Feola, F.~Iandoli and F.~Murgante, \emph{Long-time stability of the quantum hydrodynamic system on irrational tori}, Math. Eng. \textbf{4} (2022), no.~3, 1--24; arXiv:2105.07243v1, 15 May 2021. We read Section~1 and the beginning of Section~4.
+
+\bibitem[FM22]{FMo} R.~Feola and R.~Montalto, \emph{Quadratic lifespan and growth of Sobolev norms for derivative Schr\"odinger equations on generic tori}, J. Differential Equations \textbf{312} (2022), 276--316; arXiv:2103.10162v1, 18 March 2021. We read Section~1.
+
+\bibitem[FM24]{FM} R.~Feola and J.~E.~Massetti, \emph{On the lifespan of solutions and control of high Sobolev norms for the completely resonant NLS on tori}, J. Funct. Anal. \textbf{287} (2024), no.~12, Paper No.~110648; arXiv:2303.07459v1, 13 March 2023. We read Section~1.
+
+\bibitem[GG22]{GG2} F.~Giuliani and M.~Guardia, \emph{Sobolev norms explosion for the cubic NLS on irrational tori}, Nonlinear Anal. \textbf{220} (2022), Paper No.~112865; arXiv:2110.15845v2, 1 March 2022. We read Sections~1 and~2.
+
+\bibitem[GT12]{GT} B.~Gr\'ebert and L.~Thomann, \emph{Resonant dynamics for the quintic nonlinear Schr\"odinger equation}, Ann. Inst. H. Poincar\'e Anal. Non Lin\'eaire \textbf{29} (2012), no.~3, 455--477; arXiv:1111.6827v1, 29 November 2011.
+
+\bibitem[HXC26]{HXC} B.~He, H.~Xiao and J.~Cao, \emph{Quartic frequency shifts and polynomial lifespans for periodic deep-water gravity waves}, preprint, not refereed, arXiv:2612.43530v1, 27 December 2026. We read the introduction and Corollary~8.3.
+
+\bibitem[Iv26a]{P136a} \emph{Long time stability and instability of the actions of small solutions of perturbed cubic Schr\"odinger equations on the circle}, curated by P.~Ivanisvili, preprint, not refereed, 30 December 2026; the file \nolinkurl{papers/p136-actions-small-solutions-perturbed-cubic-nls-circle.pdf} in the repository \url{https://github.com/paatai/bourgain-problems}.
+
+\bibitem[Iv26b]{P136b} \emph{Almost optimal stability times for the actions of small solutions of perturbed cubic Schr\"odinger equations on the circle}, curated by P.~Ivanisvili, preprint, not refereed, 30 December 2026; the file \nolinkurl{papers/p136-almost-optimal-stability-times-perturbed-cubic-nls-circle.pdf} in the same repository.
+
+\bibitem[Iv26c]{N5} \emph{The cubic Schr\"odinger equation on almost every flat torus: the resonances of order six cancel, and all small solutions are stable beyond the time $\eps^{-6}$}, Part~5 of a note, curated by P.~Ivanisvili, not refereed, 31 December 2026; the files \nolinkurl{NOTE-PART-5.md}, \nolinkurl{NOTE-PART-5-2.md} and \nolinkurl{NOTE-PART-5-3.md} in the folder \nolinkurl{source/hunt-2026-12-29/targets/p136} of the same repository.
+
+\bibitem[JM21]{JM} K.~Jin and X.~Ma, \emph{Cancellations of resonances and long time dynamics of cubic Schr\"odinger equation on $\mathbb T$}, Comm. Math. Phys. \textbf{381} (2021), no.~3, 1309--1368; arXiv:1910.06875v1, 15 October 2019. We read parts of the introduction and Theorem~2 with its remarks.
+
+\bibitem[KP96]{KP} S.~Kuksin and J.~P\"oschel, \emph{Invariant Cantor manifolds of quasi-periodic oscillations for a nonlinear Schr\"odinger equation}, Ann. of Math. (2) \textbf{143} (1996), no.~1, 149--179. We know this paper only through \cite{P} and \cite{BC}.
+
+\bibitem[LBNR12]{LBNR} J.~Laurie, U.~Bortolozzo, S.~Nazarenko and S.~Residori, \emph{One-dimensional optical wave turbulence: experiment and theory}, Phys. Rep. \textbf{514} (2012), no.~4, 121--175; arXiv:1110.4644v2, 23 October 2012. We read Appendix~D.
+
+\bibitem[LLNR10]{LLNR} J.~Laurie, V.~S.~L'vov, S.~Nazarenko and O.~Rudenko, \emph{Interaction of Kelvin waves and nonlocality of energy transfer in superfluids}, Phys. Rev. B \textbf{81} (2010), 104526; arXiv:0911.1733v2, 14 February 2010. We read Appendix~B.1.
+
+\bibitem[LX24]{LX} J.~Liu and D.~Xiang, \emph{Exact global control of small divisors in rational normal form}, Nonlinearity \textbf{37} (2024), no.~7, Paper No.~075020; arXiv:2307.12652v1, 24 July 2023.
+
+\bibitem[P\"o99]{P} J.~P\"oschel, \emph{On Nekhoroshev estimates for a nonlinear Schr\"odinger equation and a theorem by Bambusi}, Nonlinearity \textbf{12} (1999), no.~6, 1587--1600.
+
+\bibitem[SW20]{SW} G.~Staffilani and B.~Wilson, \emph{Stability of the cubic nonlinear Schr\"odinger equation on an irrational torus}, SIAM J. Math. Anal. \textbf{52} (2020), no.~2, 1318--1342; arXiv:1806.01635v2, 17 January 2020. We read Section~1 and Remark~8.
+
+\bibitem[SY26]{SY} A.~J.~Sutherland and S.~C.~Yim, \emph{Six-wave resonances in Hamiltonian Dysthe equations: integrability obstruction and narrowband Euler matching}, preprint, not refereed, arXiv:2609.23175v2, 29 December 2026. We read parts of Section~1, Section~5.2 and Theorem~5.1.
+
+\bibitem[ZS88]{ZS} V.~E.~Zakharov and E.~I.~Schulman, \emph{On additional motion invariants of classical Hamiltonian wave systems}, Phys. D \textbf{29} (1988), no.~3, 283--320. We read Section~4 up to~(4.3), and Theorems~3.1 and~3.4.
+
+\end{thebibliography}
+
+\end{document}

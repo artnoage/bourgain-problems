@@ -1,0 +1,11 @@
+d=1 box 9: nontrivial S=0 sextic pairs: 180 (with repeated indices: 64); tested 180: full coefficient 0, truncated = formula (3.7)
+d=2 box 3: nontrivial S=0 sextic pairs: 808 (with repeated indices: 60); tested 600: full coefficient 0, truncated = formula (3.7)
+d=3 box 1: nontrivial S=0 sextic pairs: 34 (with repeated indices: 0); tested 34: full coefficient 0, truncated = formula (3.7)
+torus (1.3): Omega = 0+0*sqrt2  monomial coefficient/orderings = 1/6+0*sqrt2 (expected lambda^2/6)
+D matrix: [[4+2*sqrt2, 1+0*sqrt2, 4+-2*sqrt2], [1+-1*sqrt2, -2+0*sqrt2, 1+1*sqrt2], [1+-1*sqrt2, -2+0*sqrt2, 1+1*sqrt2]]
+Remark 8.5, d=2: formula confirmed exactly in 10 random examples
+Remark 8.5, d=3: formula confirmed exactly in 11 random examples
+
+real	0m3.511s
+user	0m3.507s
+sys	0m0.004s
