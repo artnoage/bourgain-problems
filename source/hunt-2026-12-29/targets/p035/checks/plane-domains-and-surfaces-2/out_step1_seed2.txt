@@ -1,0 +1,6 @@
+spaces tested: 1498 (random kinds: {0: 51, 1: 57, 2: 51, 3: 52, 4: 63, 5: 62, 6: 64} ; all {1,2}-metrics with 2..5 points: 1098 )
+largest graph: 8169 vertices
+min ||alpha|| = 17/21 ~ 0.8095238095238095
+max ||beta||  = 3105/1634 ~ 1.9002447980416157 (claimed <= 2)
+chains tested (Step 2): 25 , worst ||beta|| there ~ 1.7841409691629957
+ALL ASSERTIONS HELD

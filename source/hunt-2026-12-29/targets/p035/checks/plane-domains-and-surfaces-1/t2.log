@@ -1,0 +1,12 @@
+Lemma 1: s>=1, terms<12 rho, E|_N=id, convex combinations ok; max number of terms 47 ; Lip(Ef)/Lip(f) <= 8.758
+Lemma 2: min sum psi=1.000 (>=1), max number with |x-x_a|<rho_a/2: 23 (<=1089), constant in (3): 5.6, |BAh-h|<=2.2e-16, ||A||~10.61, ||B||~32.01
+3.4: cylinder eps=0.3: P=6 (<=169), E|_N=id, sup-norm of E 1.12 (<=3), Lip(Eg)/Lip(g)<=2.83
+3.4: cylinder eps=1.5: P=6 (<=169), E|_N=id, sup-norm of E 1.09 (<=3), Lip(Eg)/Lip(g)<=2.20
+3.4: cylinder eps=4.0: P=16 (<=169), E|_N=id, sup-norm of E 1.08 (<=3), Lip(Eg)/Lip(g)<=2.44
+3.4: cylinder eps=9.0: P=21 (<=169), E|_N=id, sup-norm of E 1.09 (<=3), Lip(Eg)/Lip(g)<=2.45
+Section 4, slit plane: (4.1) ok; 700 test points; Lip(Eg)/Lip(g)<=1.61; h=f-E(f|bd): Lip for d_Omega 2.34, Euclidean 2.34 (f itself: Euclidean 441.1)
+Section 6: |grad(theta_m h)| <= 3.00 (<=6) for ||h||<=1
+
+real	0m7.655s
+user	0m6.758s
+sys	0m0.752s

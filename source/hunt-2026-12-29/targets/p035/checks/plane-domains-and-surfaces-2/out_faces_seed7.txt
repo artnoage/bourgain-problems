@@ -1,0 +1,9 @@
+gamma = 1: 298 domains; minimal number of faces covering the y_i -> how often: {1: 298}
+gamma = 2: 306 domains; minimal number of faces covering the y_i -> how often: {1: 185, 2: 121}
+gamma = 3: 296 domains; minimal number of faces covering the y_i -> how often: {1: 158, 2: 115, 3: 23}
+gamma = 4: 300 domains; minimal number of faces covering the y_i -> how often: {1: 138, 2: 111, 3: 49, 4: 2}
+largest graph (V, E, F): (91, 176, 87)
+cases with p_i = p_j for some i != j: 10
+quadruples tested for the crossing inequality (one face): 9438
+control y_i := x_i: count exceeds gamma in 183 cases
+ALL ASSERTIONS HELD
