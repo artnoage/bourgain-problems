@@ -1,0 +1,10 @@
+Lemma 2(b): S \ (b+NC) = C cap R' in 400 random cases
+4.3, s = 2: two integer edges, classes are quadrants in 400 random cases
+4.6: (max,min) of the numbers of positive and negative gamma_i, edges : cases {(2, 2, 4): 644, (3, 1, 3): 765, (1, 0, 3): 1326, (2, 1, 3): 206, (1, 1, 3): 59}
+Lemma 5: partition of unity, R_i into S, R_i f_i = f_i: {'g3>0': 150, 'g3=0': 150, 'g3<0': 150}
+(5.2): SJ = id and the norm bounds 3, 4, 7+7 for all n checked
+5.6: N^3 cap D = quadrant in 400 random cases; plane sections, classes: 1145 {'quadrant': 931, 'quadrant minus a finite set': 184, 'smaller quadrant': 30}
+
+real	0m39.599s
+user	0m39.576s
+sys	0m0.012s

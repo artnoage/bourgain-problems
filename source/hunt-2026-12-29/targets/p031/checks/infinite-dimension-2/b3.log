@@ -1,0 +1,4 @@
+named examples: 28 all assertions hold; {'rest': 28}
+all gamma in [-3,3]^3, |N| <= 6: 4446 cases, all assertions hold; {'rest': 1620, 'simple0': 126, 'empty': 756, 'cone': 1944}
+norm of the measure with transform rho (quadrature on |y|<60): about 1.98
+norm of the multiplier with transform tri(x-1): 1 (tri is positive definite); check: 0.989

@@ -1,0 +1,9 @@
+c = (1, 1) values of c.v mod 30: min count 30, max count 30 (equal only if gcd(c) is prime to N)
+c = (2, 3) values of c.v mod 30: min count 30, max count 30 (equal only if gcd(c) is prime to N)
+c = (2, 2) values of c.v mod 30: min count 0, max count 60 (equal only if gcd(c) is prime to N)
+c = (3, 6) values of c.v mod 30: min count 0, max count 90 (equal only if gcd(c) is prime to N)
+n_j = [1280, 5120]  N_j = [2561, 10241]
+t = (0.106, 1.004): |S_1 J f - f_1|(N_1 t) = 0.00180, (L4) = 0.04068 <= 1/2
+t = (6.261, 2.888): |S_1 J f - f_1|(N_1 t) = 0.00597, (L4) = 0.04069 <= 1/2
+t = (4.342, 0.343): |S_1 J f - f_1|(N_1 t) = 0.01049, (L4) = 0.04067 <= 1/2
+t = (0.214, 5.315): |S_1 J f - f_1|(N_1 t) = 0.00273, (L4) = 0.04068 <= 1/2

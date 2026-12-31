@@ -87,7 +87,7 @@ t_n = span{1, z, …, z^{n−1}} ⊂ A(𝔻)  (n ≥ 1).
 
 **Theorem C.** For every M ≥ 1 there is λ = λ(M) < ∞ such that every n-dimensional rotation invariant M-complemented subspace of A(𝔻²) or of H^∞(𝔻²) is λ-isomorphic to t_n (n = 1,2,3,…).
 
-Conversely, for every n the homogeneous polynomials of degree n−1 on ℂ² form a rotation invariant 1-complemented subspace of A(𝔻²) which is isometric to t_n. So for the bidisc and for fixed M there is, for every dimension, exactly one space of this kind up to isomorphisms with a constant that depends only on M.
+Conversely, for every n the homogeneous polynomials of degree n−1 on ℂ² form a rotation invariant 1-complemented subspace of A(𝔻²) which is isometric to t_n. So for the bidisc and for fixed M there is, for every dimension, exactly one space of this kind up to isomorphisms with a constant that depends only on M. (Added on 31 December 2026: for the subspaces of infinite dimension see the fourth text on this problem, [`NOTE-INVARIANT-SUBSPACES-OF-INFINITE-DIMENSION.md`](NOTE-INVARIANT-SUBSPACES-OF-INFINITE-DIMENSION.md), Corollary 1.)
 
 **Corollary D.** Let E be an n-dimensional rotation invariant M-complemented subspace of A(𝔻²) or H^∞(𝔻²).  
 (a) For every ϑ < 1 the space E has a λ-complemented subspace which is λ-isomorphic to ℓ_∞^k with k ≥ ϑn, where λ depends only on M and ϑ.  

@@ -1,0 +1,21 @@
+(5.2): SJ = id, supports and the bounds 3, 7, 7 hold for 8 <= n < 400; for n = 5: 2a = 4 > 3n/4 (so n >= 8, or at least n >= 6, is needed)
+(C): the weights of the Fejer mean at j and n-1-j add to 1 for 2 <= n < 400
+
+5.8: m = n+1; Leb = norm of the interpolation; |g_1|_1|g_2|_1/(log n)^2 >= pi^-2 = 0.1013
+n =     2: Leb 1.667, Leb/log n 2.404; |g_1|_1 = 1.434, |g_2|_1 = 1.407, Hardy bound 0.584; product/(log n)^2 = 4.1994; log(dim Q)/log n = 3.58
+n =     3: Leb 1.848, Leb/log n 1.682; |g_1|_1 = 1.550, |g_2|_1 = 1.508, Hardy bound 0.663; product/(log n)^2 = 1.9370; log(dim Q)/log n = 2.89
+n =     5: Leb 2.104, Leb/log n 1.308; |g_1|_1 = 1.713, |g_2|_1 = 1.650, Hardy bound 0.780; product/(log n)^2 = 1.0913; log(dim Q)/log n = 2.54
+n =     9: Leb 2.429, Leb/log n 1.105; |g_1|_1 = 1.920, |g_2|_1 = 1.823, Hardy bound 0.932; product/(log n)^2 = 0.7250; log(dim Q)/log n = 2.36
+n =    17: Leb 2.803, Leb/log n 0.989; |g_1|_1 = 2.157, |g_2|_1 = 2.018, Hardy bound 1.113; product/(log n)^2 = 0.5423; log(dim Q)/log n = 2.26
+n =    65: Leb 3.630, Leb/log n 0.870; |g_1|_1 = 2.682, |g_2|_1 = 2.439, Hardy bound 1.520; product/(log n)^2 = 0.3753; log(dim Q)/log n = 2.17
+n =   257: Leb 4.498, Leb/log n 0.811; |g_1|_1 = 3.233, |g_2|_1 = 2.875, Hardy bound 1.952; product/(log n)^2 = 0.3018; log(dim Q)/log n = 2.13
+n =  1025: Leb 5.376, Leb/log n 0.776; |g_1|_1 = 3.790, |g_2|_1 = 3.315, Hardy bound 2.391; product/(log n)^2 = 0.2614; log(dim Q)/log n = 2.10
+n =  4097: Leb 6.258, Leb/log n 0.752; |g_1|_1 = 4.350, |g_2|_1 = 3.756, Hardy bound 2.832; product/(log n)^2 = 0.2361; log(dim Q)/log n = 2.08
+
+third way: |P f|_p/|f|_p for f = conj. sign of the Dirichlet kernel, p = log n (a lower bound for the norm of the projection)
+n =      8, p = 2.08: 0.758, divided by log n: 0.364; sup norm of P f 1.878
+n =     32, p = 3.47: 0.859, divided by log n: 0.248; sup norm of P f 2.405
+n =    128, p = 4.85: 1.002, divided by log n: 0.207; sup norm of P f 2.956
+n =   1024, p = 6.93: 1.272, divided by log n: 0.184; sup norm of P f 3.796
+n =   8192, p = 9.01: 1.562, divided by log n: 0.173; sup norm of P f 4.638
+n =  65536, p = 11.09: 1.859, divided by log n: 0.168; sup norm of P f 5.480
