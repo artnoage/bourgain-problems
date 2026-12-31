@@ -1,0 +1,11 @@
+(1) Q/R at infinity (t = 1/z): 0 (should be 0)
+(2) Stokes: omega(I) = -21*J**3/(2*k**6) + 9*J**2/(2*k**3) - 6*J + k**3 + O(I^4)
+   n=1 I=0.01: 8 e_n=247.99021525637699015  4 pi n sum(lambda)=247.99021525636632391  diff 1.1e-11 ; 1/(n period)-1 = -2.1e-14, mean of cnoidal wave = 0.0e+00 ; Stokes cubic polynomial - exact = -2.68e-13 (I^4/k^9 = 6.6e-16)
+   n=1 I=0.1: 8 e_n=247.45039468683987805  4 pi n sum(lambda)=247.45039468683987805  diff 1.1e-20 ; 1/(n period)-1 = -2.1e-23, mean of cnoidal wave = 8.6e-50 ; Stokes cubic polynomial - exact = -2.12e-10 (I^4/k^9 = 6.6e-12)
+   n=1 I=0.3: 8 e_n=246.25184158583222751  4 pi n sum(lambda)=246.25184158583222751  diff 1.9e-27 ; 1/(n period)-1 = -3.4e-30, mean of cnoidal wave = 0.0e+00 ; Stokes cubic polynomial - exact = -1.71e-08 (I^4/k^9 = 5.3e-10)
+   n=2 I=1.5: 8 e_n=1975.4068008544208846  4 pi n sum(lambda)=1975.4068008544208846  diff 2.1e-23 ; 1/(n period)-1 = -4.9e-27, mean of cnoidal wave = -1.7e-49 ; Stokes cubic polynomial - exact = -2.09e-08 (I^4/k^9 = 6.5e-10)
+   n=3 I=0.7: 8 e_n=6693.1560920989081993  4 pi n sum(lambda)=6693.1560920989079461  diff 2.5e-13 ; 1/(n period)-1 = -1.8e-17, mean of cnoidal wave = -6.8e-49 ; Stokes cubic polynomial - exact = -2.59e-11 (I^4/k^9 = 8.0e-13)
+
+real	0m1.978s
+user	0m1.903s
+sys	0m0.076s

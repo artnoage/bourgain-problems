@@ -1,0 +1,72 @@
+A. comparison of the two methods, p=2 chain
+  m=1 kappa=0.01 max    max|a-b|/max|a| = 1.5e-14   max over S of |S.a-S.b|/max|S.a| = 1.9e-14
+  m=1 kappa=0.01 random max|a-b|/max|a| = 1.1e-14   max over S of |S.a-S.b|/max|S.a| = 2.1e-14
+  m=1 kappa=0.01 corr+  max|a-b|/max|a| = 5.7e-15   max over S of |S.a-S.b|/max|S.a| = 5.0e-15
+  m=1 kappa=0.1 max    max|a-b|/max|a| = 4.1e-14   max over S of |S.a-S.b|/max|S.a| = 3.6e-14
+  m=1 kappa=0.1 random max|a-b|/max|a| = 2.8e-15   max over S of |S.a-S.b|/max|S.a| = 2.2e-14
+  m=1 kappa=0.1 corr+  max|a-b|/max|a| = 3.9e-14   max over S of |S.a-S.b|/max|S.a| = 3.1e-14
+  m=3 kappa=0.01 max    max|a-b|/max|a| = 1.2e-14   max over S of |S.a-S.b|/max|S.a| = 9.4e-15
+  m=3 kappa=0.01 random max|a-b|/max|a| = 1.3e-14   max over S of |S.a-S.b|/max|S.a| = 1.9e-13
+  m=3 kappa=0.01 corr+  max|a-b|/max|a| = 8.4e-15   max over S of |S.a-S.b|/max|S.a| = 1.1e-14
+  m=3 kappa=0.1 max    max|a-b|/max|a| = 4.3e-14   max over S of |S.a-S.b|/max|S.a| = 3.1e-14
+  m=3 kappa=0.1 random max|a-b|/max|a| = 7.7e-15   max over S of |S.a-S.b|/max|S.a| = 6.4e-15
+  m=3 kappa=0.1 corr+  max|a-b|/max|a| = 3.7e-14   max over S of |S.a-S.b|/max|S.a| = 3.8e-14
+  m=8 kappa=0.01 max    max|a-b|/max|a| = 1.9e-14   max over S of |S.a-S.b|/max|S.a| = 2.3e-14
+  m=8 kappa=0.01 random max|a-b|/max|a| = 2.0e-14   max over S of |S.a-S.b|/max|S.a| = 2.9e-14
+  m=8 kappa=0.01 corr+  max|a-b|/max|a| = 1.7e-14   max over S of |S.a-S.b|/max|S.a| = 4.6e-14
+  m=8 kappa=0.1 max    max|a-b|/max|a| = 3.5e-14   max over S of |S.a-S.b|/max|S.a| = 1.8e-14
+  m=8 kappa=0.1 random max|a-b|/max|a| = 9.6e-15   max over S of |S.a-S.b|/max|S.a| = 1.2e-14
+  m=8 kappa=0.1 corr+  max|a-b|/max|a| = 6.2e-14   max over S of |S.a-S.b|/max|S.a| = 9.5e-14
+B. sup over all S of |S.dV3|(j+1)/(kappa^2 rho_j) and |S.dV3|/(kappa^1.5 rho_j) with the second method (Q=4)
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 3.399e+00   /(kappa^1.5 rho_j): 1.075e-01   j>=1 only: 5.440e-03  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 3.727e-01   /(kappa^1.5 rho_j): 1.179e-02   j>=1 only: 3.981e-02  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.524e+00   /(kappa^1.5 rho_j): 7.981e-02   j>=1 only: 1.712e-01  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 3.419e+00   /(kappa^1.5 rho_j): 1.081e-01   j>=1 only: 1.648e-02  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 3.394e+00   /(kappa^1.5 rho_j): 5.879e-01   j>=1 only: 5.440e-03  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 2.420e+00   /(kappa^1.5 rho_j): 4.192e-01   j>=1 only: 2.329e-02  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.516e+00   /(kappa^1.5 rho_j): 4.357e-01   j>=1 only: 1.712e-01  [0.0s]
+  r=5 nu=0 m= 1 |E|=  321 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 3.414e+00   /(kappa^1.5 rho_j): 5.914e-01   j>=1 only: 1.648e-02  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 3.399e+00   /(kappa^1.5 rho_j): 1.075e-01   j>=1 only: 4.566e-03  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 9.028e-01   /(kappa^1.5 rho_j): 2.855e-02   j>=1 only: 1.333e-02  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.524e+00   /(kappa^1.5 rho_j): 7.981e-02   j>=1 only: 1.714e-01  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 3.419e+00   /(kappa^1.5 rho_j): 1.081e-01   j>=1 only: 1.648e-02  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 3.394e+00   /(kappa^1.5 rho_j): 5.879e-01   j>=1 only: 4.566e-03  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 1.840e+00   /(kappa^1.5 rho_j): 3.187e-01   j>=1 only: 6.297e-03  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.516e+00   /(kappa^1.5 rho_j): 4.357e-01   j>=1 only: 1.714e-01  [0.0s]
+  r=5 nu=0 m= 4 |E|=  705 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 3.414e+00   /(kappa^1.5 rho_j): 5.914e-01   j>=1 only: 1.648e-02  [0.0s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 3.399e+00   /(kappa^1.5 rho_j): 1.075e-01   j>=1 only: 4.566e-03  [0.4s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 1.692e-02   /(kappa^1.5 rho_j): 5.351e-04   j>=1 only: 1.575e-02  [0.4s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.524e+00   /(kappa^1.5 rho_j): 7.981e-02   j>=1 only: 1.714e-01  [0.4s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 3.419e+00   /(kappa^1.5 rho_j): 1.081e-01   j>=1 only: 1.648e-02  [0.4s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 3.394e+00   /(kappa^1.5 rho_j): 5.879e-01   j>=1 only: 4.566e-03  [0.5s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 1.333e+00   /(kappa^1.5 rho_j): 2.309e-01   j>=1 only: 8.600e-03  [0.5s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.516e+00   /(kappa^1.5 rho_j): 4.357e-01   j>=1 only: 1.714e-01  [0.5s]
+  r=5 nu=0 m=16 |E|= 2241 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 3.414e+00   /(kappa^1.5 rho_j): 5.914e-01   j>=1 only: 1.648e-02  [0.5s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 3.399e+00   /(kappa^1.5 rho_j): 1.075e-01   j>=1 only: 4.566e-03  [2.1s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 8.612e-01   /(kappa^1.5 rho_j): 2.723e-02   j>=1 only: 9.863e-03  [2.1s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.524e+00   /(kappa^1.5 rho_j): 7.981e-02   j>=1 only: 1.714e-01  [2.1s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 3.419e+00   /(kappa^1.5 rho_j): 1.081e-01   j>=1 only: 1.648e-02  [2.1s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 3.394e+00   /(kappa^1.5 rho_j): 5.879e-01   j>=1 only: 4.566e-03  [2.3s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 4.258e-01   /(kappa^1.5 rho_j): 7.375e-02   j>=1 only: 1.305e-02  [2.3s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.516e+00   /(kappa^1.5 rho_j): 4.357e-01   j>=1 only: 1.714e-01  [2.3s]
+  r=5 nu=0 m=38 |E|= 5057 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 3.414e+00   /(kappa^1.5 rho_j): 5.914e-01   j>=1 only: 1.648e-02  [2.4s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 4.249e-01   /(kappa^1.5 rho_j): 1.344e-02   j>=1 only: 1.707e-04  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 1.530e-01   /(kappa^1.5 rho_j): 4.838e-03   j>=1 only: 8.791e-04  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.443e-01   /(kappa^1.5 rho_j): 7.725e-03   j>=1 only: 2.137e-02  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 4.255e-01   /(kappa^1.5 rho_j): 1.345e-02   j>=1 only: 5.173e-04  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 4.248e-01   /(kappa^1.5 rho_j): 7.358e-02   j>=1 only: 1.707e-04  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 2.177e-01   /(kappa^1.5 rho_j): 3.770e-02   j>=1 only: 9.243e-04  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.441e-01   /(kappa^1.5 rho_j): 4.229e-02   j>=1 only: 2.137e-02  [0.1s]
+  r=7 nu=1 m= 1 |E|= 1281 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 4.254e-01   /(kappa^1.5 rho_j): 7.368e-02   j>=1 only: 5.173e-04  [0.1s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.001 max   : (j+1)/(kappa^2 rho_j): 4.249e-01   /(kappa^1.5 rho_j): 1.344e-02   j>=1 only: 1.445e-04  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.001 random: (j+1)/(kappa^2 rho_j): 2.820e-01   /(kappa^1.5 rho_j): 8.917e-03   j>=1 only: 1.305e-03  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.001 corr+ : (j+1)/(kappa^2 rho_j): 2.443e-01   /(kappa^1.5 rho_j): 7.725e-03   j>=1 only: 2.137e-02  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.001 blockD: (j+1)/(kappa^2 rho_j): 4.255e-01   /(kappa^1.5 rho_j): 1.345e-02   j>=1 only: 5.173e-04  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.03 max   : (j+1)/(kappa^2 rho_j): 4.248e-01   /(kappa^1.5 rho_j): 7.358e-02   j>=1 only: 1.445e-04  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.03 random: (j+1)/(kappa^2 rho_j): 3.139e-01   /(kappa^1.5 rho_j): 5.436e-02   j>=1 only: 7.563e-04  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.03 corr+ : (j+1)/(kappa^2 rho_j): 2.441e-01   /(kappa^1.5 rho_j): 4.229e-02   j>=1 only: 2.137e-02  [0.4s]
+  r=7 nu=1 m= 3 |E|= 2305 kappa=0.03 blockD: (j+1)/(kappa^2 rho_j): 4.254e-01   /(kappa^1.5 rho_j): 7.368e-02   j>=1 only: 5.173e-04  [0.4s]
+
+real	0m34.459s
+user	4m30.694s
+sys	0m0.128s

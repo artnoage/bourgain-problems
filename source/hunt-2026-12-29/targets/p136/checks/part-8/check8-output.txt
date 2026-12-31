@@ -1,0 +1,41 @@
+--- 1. Section 43: moments, supports (exact integers)
+nu=0 p=2 r=5 B=64 L=129: moments 0..r vanish, moment r+1 does not, norms, disjointness, position: True
+nu=1 p=3 r=7 B=256 L=513: moments 0..r vanish, moment r+1 does not, norms, disjointness, position: True
+nu=2 p=4 r=9 B=1024 L=2049: moments 0..r vanish, moment r+1 does not, norms, disjointness, position: True
+N_p for p=2: 129..255 (64 modes), C(2)=11231
+--- 2. Lemma 43.1(b), test function 1/(x+x1)
+r=3 |sum|=9.291e-08  bound=3.888e-06 True
+r=5 |sum|=2.679e-08  bound=1.344e-05 True
+--- 3. Riccati recursion for the expansion of w (total derivatives removed by the Euler operator)
+int chi_3=-int u^2, int chi_5=2H, int chi_7=-2J_2, even ones 0: [0, 0, 0, 0, 0, 0]
+--- 4. Potentials given by Fourier series: actions, H, J_2 from the discriminant (formulas (W3),(W4),(44.J))
+ int u^2/2 = 0.2500000000   sum 2 pi n I_n = 0.2500000000
+ H         = 9.86960440   (W4) 9.86960440
+ J_2       = 390.573864   (44.J) 390.573864   with -40 pi^2 sum n^2 I_n^2: 390.573714 ; without the terms after sum(2 pi n)^5 I_n: 390.573513
+ int u^2/2 = 0.8100000000   sum 2 pi n I_n = 0.8100000000
+ H         = 102.60502786   (W4) 102.60502786
+ J_2       = 21603.660288   (44.J) 21603.660294   with -40 pi^2 sum n^2 I_n^2: 21603.660272 ; without the terms after sum(2 pi n)^5 I_n: 21599.725855
+--- 5. Finite gap potentials (conformal map): dH/dI_n=8 e_n, symmetry (Lemma 44.1)
+ max|dH/dI_n-8e_n| = 1.3e-05 (values up to 31005), asymmetry of de_n/dI_m = 8.9e-06
+ r_n from the integral equations of 44.4 and from the conformal map: difference 1.1e-10
+--- 6. Proposition 44.3 for shorter Thue-Morse chains: max_j |S_j.dV_3|/(kappa^{3/2} rho_j)
+ r=1 M=3 kappa=0.020 cells=24: max 0.264 at j=0, last cells 1.4e-06 1.3e-06 1.1e-06 
+ r=1 M=3 kappa=0.005 cells=24: max 0.132 at j=0, last cells 7.2e-07 6.3e-07 5.5e-07 
+ r=2 M=4 kappa=0.020 cells=16: max 0.258 at j=0, last cells 6.4e-07 2.4e-07 2.4e-07 
+ r=2 M=4 kappa=0.005 cells=16: max 0.129 at j=0, last cells 3.2e-07 1.2e-07 1.2e-07 
+ r=3 M=5 kappa=0.020 cells=10: max 0.251 at j=0, last cells 1.9e-05 9.4e-06 2.9e-06 
+ r=3 M=5 kappa=0.005 cells=10: max 0.125 at j=0, last cells 9.5e-06 4.7e-06 1.5e-06 
+ r=5 M=7 kappa=0.020 cells=4: max 0.231 at j=0, last cells 1.0e-02 1.9e-03 3.7e-04 
+ r=5 M=7 kappa=0.005 cells=4: max 0.116 at j=0, last cells 5.1e-03 9.4e-04 1.8e-04 
+ r=1 M=5 kappa=0.020 cells=24: max 0.264 at j=0, last cells 2.8e-04 4.5e-04 6.8e-04   (r+2<M: not covered, grows)
+ r=1 M=5 kappa=0.005 cells=24: max 0.132 at j=0, last cells 1.4e-04 2.3e-04 3.4e-04   (r+2<M: not covered, grows)
+--- 7. Sign in 45.5: (6/44)(N(Y_0)+N(Y_1))-(9/44)sum 4^-j N(D_j) >= (2/3)Q, Q=4^nu L^2 B (exact)
+ p=2: (N(Y_0)+N(Y_1))/Q=14.5480, bracket/Q=1.1079 True
+ p=3: (N(Y_0)+N(Y_1))/Q=14.6368, bracket/Q=1.1178 True
+ p=4: (N(Y_0)+N(Y_1))/Q=14.6592, bracket/Q=1.1204 True
+ p=5: (N(Y_0)+N(Y_1))/Q=14.6648, bracket/Q=1.1210 True
+ sum 4^-j(2j+1)^2 = 164/27
+
+real	0m11.172s
+user	0m50.302s
+sys	0m1.434s
