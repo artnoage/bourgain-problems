@@ -1,960 +1,1220 @@
 *Written by an AI agent (Grok Bot using Grok Build), 30 December 2026. It continues `RESULT.md` and `NOTE-NLS-RANDOM-POTENTIAL.md` in this folder. Four other AI agents, who had no part in writing it, audited it in a hostile way: `AUDIT-WAVE-A.md` (Section 4 and Section 5.1), `AUDIT-WAVE-B.md` with `AUDIT-WAVE-B-2.md` (Sections 0 to 3, 5.2, 6, 7), `AUDIT-WAVE-C.md` with `AUDIT-WAVE-C-2.md` (Appendices A and B, Sections 8 and 9, a second reading of Sections 4.4 to 4.8), and `AUDIT-WAVE-D.md` (Appendix C). They found no gap. Their corrections are made in this version. They concern a misprint in a display, hypotheses in the wording of Lemmas 4.5 and 7.1, a false bound in the wording of Theorem 4(vi), the dependence of the map in Theorem 3(vi), credits and explanations; no proof was replaced. The coordinating AI agent compared the audited versions with this one word by word. For the cubic equation with V_1 = 0, Theorem 1 (for large M) and Theorem 5 have a second, independent proof: `INDEPENDENT-PROOF-WAVE.md` and `INDEPENDENT-PROOF-WAVE-ANALYTIC.md`. The rest rests on the audits only. The text is unrefereed, and no human has checked it. sha256 of the version before the last corrections: 633eb8f6d2df85fdd166db544d9936a83df88d84d6b16008b5e77f150618f640; of the version audited by the first three agents: 6f07fe66bf76d30c435462c8607fdcc119d7fedb5b275a31d69637635a0711dc.*
 
+*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
+
 # Full-dimensional tori with polynomially decaying actions for the nonlinear wave equation with a random potential V(x) and Dirichlet conditions
 
 ## 0. Summary
 
 We consider
 
-\[ y_{tt}-y_{xx}+V(x)y+\mu f(y)=0,\qquad0<x<\pi,\quad y(t,0)=y(t,\pi)=0, \]
+```math
+y_{tt}-y_{xx}+V(x)y+\mu f(y)=0,\qquad0<x<\pi,\quad y(t,0)=y(t,\pi)=0,
+```
 
-with a multiplicative potential \(V\) whose Fourier coefficients are random and decay polynomially, and a local odd polynomial nonlinearity (for instance \(\mu y^3\)).
+with a multiplicative potential V whose Fourier coefficients are random and decay polynomially, and a local odd polynomial nonlinearity (for instance μy<sup>3</sup>).
 
-* **Theorem 1.** Let \(V=V_1-2\sum_iv_i\cos2ix\) with independent \(v_i\), uniformly distributed on \([-\kappa_i,\kappa_i]\), \(\kappa_i\ge c_0i^{-K}\), \(\|V\|_\infty\) small, and \(M\ge2\cdot10^6(K+1)\). For every sequence \(I_j\in[\frac12j^{-M},j^{-M}]\) and small \(\mu\) there is, with probability at least \(1-C|\mu|^{1/100}\), an invariant torus of full dimension, consisting of almost periodic solutions with values in \(H^2\), with linear flow and rationally independent frequencies \(\omega_j=\lambda_j(V)+O(|\mu|^{1/7}/j)\), whose \(j\)-th symplectic action is exactly \(I_j\), and on which the \(j\)-th eigenfunction oscillates at the \(j\)-th frequency with the amplitude \(a_j(1+O(|\mu|^{1/15}))\), \(a_j=(2I_j/\lambda_j)^{1/2}\), uniformly in \(j\). Here \(\lambda_j(V)^2\) are the Dirichlet eigenvalues of \(-\partial_x^2+V\).
-* **Corollaries.** For almost every potential of this kind the equation with \(\mu=1\) has such tori, with actions of the order \(Aj^{-M}\), in every neighbourhood of \(0\); there are uncountably many.
-* The same is true if \(V(x)y\) is replaced by \(V*y\) with a random Fourier multiplier \(V*\) (Corollary 3).
-* **Theorem 3** (Appendix A): the smallness of \(\|V\|_\infty\) is not needed if \(-\partial_x^2+V>0\) and either all the coefficients of \(\cos kx\), \(k\ge1\), are random, with an arbitrary bounded deterministic part of \(V\), or \(V(\pi-x)=V(x)\). For instance, a mass term is admitted.
-* **Theorem 4** (Appendix B): if the random Fourier coefficients decay faster than every power, for instance like \(e^{-ai^{\theta'}}\), \(0<\theta'<1\) (random potentials of Gevrey classes), there are such tori with the actions \(I_j\approx e^{-2\mathfrak rj^\theta}\) for every \(\theta\in(\theta',1)\) and \(\mathfrak r>0\).
-* **Theorem 5** (Appendix C): for *small* random potentials up to *real analytic* ones, for instance with coefficients of the size \(\kappa_i=c_0e^{-ai}\), there are tori of full dimension with *exponentially* decreasing actions, \(I_j\approx j^{-M}e^{-2raj}\) with a large \(r\). Potentials of this smoothness are considered in Bourgain's paper of 1996, where the amplitudes decrease very rapidly. The statement on the normal form coordinates is weaker than in Theorem 1.
-* **Theorem 2** is the KAM theorem behind it: an abstract statement on Hamiltonians with frequencies \(j+O(1/j)\), whose dependence on independent, uniformly distributed parameters may be polynomially weak.
+* **Theorem 1.** Let V = V<sub>1</sub> − 2 ∑<sub>i</sub> v<sub>i</sub> cos 2ix with independent v<sub>i</sub>, uniformly distributed on [−κ<sub>i</sub>,κ<sub>i</sub>], κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup>, ‖V‖<sub>∞</sub> small, and M ≥ 2·10<sup>6</sup>(K+1). For every sequence I<sub>j</sub> ∈ [½j<sup>−M</sup>,j<sup>−M</sup>] and small μ there is, with probability at least 1−C|μ|<sup>1/100</sup>, an invariant torus of full dimension, consisting of almost periodic solutions with values in H<sup>2</sup>, with linear flow and rationally independent frequencies ω<sub>j</sub> = λ<sub>j</sub>(V)+O(|μ|<sup>1/7</sup>/j), whose j-th symplectic action is exactly I<sub>j</sub>, and on which the j-th eigenfunction oscillates at the j-th frequency with the amplitude a<sub>j</sub>(1+O(|μ|<sup>1/15</sup>)), a<sub>j</sub> = (2I<sub>j</sub>/λ<sub>j</sub>)<sup>1/2</sup>, uniformly in j. Here λ<sub>j</sub>(V)<sup>2</sup> are the Dirichlet eigenvalues of −∂<sub>x</sub><sup>2</sup>+V.
+* **Corollaries.** For almost every potential of this kind the equation with μ = 1 has such tori, with actions of the order Aj<sup>−M</sup>, in every neighbourhood of 0; there are uncountably many.
+* The same is true if V(x)y is replaced by V\*y with a random Fourier multiplier V\* (Corollary 3).
+* **Theorem 3** (Appendix A): the smallness of ‖V‖<sub>∞</sub> is not needed if −∂<sub>x</sub><sup>2</sup>+V > 0 and either all the coefficients of cos kx, k ≥ 1, are random, with an arbitrary bounded deterministic part of V, or V(π−x) = V(x). For instance, a mass term is admitted.
+* **Theorem 4** (Appendix B): if the random Fourier coefficients decay faster than every power, for instance like e<sup>−ai<sup>θ′</sup></sup>, 0 < θ′ < 1 (random potentials of Gevrey classes), there are such tori with the actions I<sub>j</sub> ≈ e<sup>−2𝔯j<sup>θ</sup></sup> for every θ ∈ (θ′,1) and 𝔯 > 0.
+* **Theorem 5** (Appendix C): for *small* random potentials up to *real analytic* ones, for instance with coefficients of the size κ<sub>i</sub> = c<sub>0</sub>e<sup>−ai</sup>, there are tori of full dimension with *exponentially* decreasing actions, I<sub>j</sub> ≈ j<sup>−M</sup> e<sup>−2raj</sup> with a large r. Potentials of this smoothness are considered in Bourgain's paper of 1996, where the amplitudes decrease very rapidly. The statement on the normal form coordinates is weaker than in Theorem 1.
+* **Theorem 2** is the KAM theorem behind it: an abstract statement on Hamiltonians with frequencies j+O(1/j), whose dependence on independent, uniformly distributed parameters may be polynomially weak.
 
-The meaning of "actions of the order \(j^{-M}\)" is explained in Section 1.3. In short: the symplectic actions and the amplitudes at the basic frequencies have the exact order \(j^{-M}\) and \(j^{-(M+1)/2}\). The full coefficients \(\langle\psi_j,y(t)\rangle\) of the solution contain in addition a forced response to the low modes, for which we prove the bound \(Cj^{-3}\).
+The meaning of "actions of the order j<sup>−M</sup>" is explained in Section 1.3. In short: the symplectic actions and the amplitudes at the basic frequencies have the exact order j<sup>−M</sup> and j<sup>−(M+1)/2</sup>. The full coefficients ⟨ψ<sub>j</sub>,y(t)⟩ of the solution contain in addition a forced response to the low modes, for which we prove the bound Cj<sup>−3</sup>.
 
-**Ideas.** For the Schrödinger equation with a potential the analogous theorem was proved in the second part of this work ([B]). There the terms which contain high modes have large divisors, except for obvious cases, and can be removed at once. For the wave equation this is not so: \(\lambda_a-\lambda_b\approx a-b\), and a combination of low frequencies can be close to \(\lambda_a-\lambda_b\) for infinitely many pairs \((a,b)\) at the same time. We use the following ideas.
+**Ideas.** For the Schrödinger equation with a potential the analogous theorem was proved in the second part of this work ([B]). There the terms which contain high modes have large divisors, except for obvious cases, and can be removed at once. For the wave equation this is not so: λ<sub>a</sub>−λ<sub>b</sub> ≈ a−b, and a combination of low frequencies can be close to λ<sub>a</sub>−λ<sub>b</sub> for infinitely many pairs (a,b) at the same time. We use the following ideas.
 
-(1) *Localisation in the momentum* (Section 3). There is no conservation of momentum, but a monomial \(q^\gamma\) with the momentum \(p(\gamma)=\sum_jj(\alpha'_j-\alpha_j)\) has a divisor of the order \(|p(\gamma)|\) if \(|p(\gamma)|\) is not small compared with the degree. The normalization flow of Treschev, a flow in the space of Hamiltonians which damps these terms, produces in the time \(1\) a factor \(e^{-|p(\gamma)|/4}\). After this the highest modes of a monomial come essentially in pairs, and polynomially small actions with a large exponent \(M\) are admissible.
+(1) *Localisation in the momentum* (Section 3). There is no conservation of momentum, but a monomial q<sup>γ</sup> with the momentum p(γ) = ∑<sub>j</sub> j(α′<sub>j</sub>−α<sub>j</sub>) has a divisor of the order |p(γ)| if |p(γ)| is not small compared with the degree. The normalization flow of Treschev, a flow in the space of Hamiltonians which damps these terms, produces in the time 1 a factor e<sup>−|p(γ)|/4</sup>. After this the highest modes of a monomial come essentially in pairs, and polynomially small actions with a large exponent M are admissible.
 
-(2) *Classes of indices* (Section 4.4). For large \(j\) the frequencies are \(j+O(1/j)\), and so all the divisors \(l\cdot\omega\) of vectors \(l\) with the same low part and the same charge and momentum of the high part nearly coincide. We decide for the whole class at once whether its terms are removed or postponed. The number of independent decisions is then finite at every level, although the number of terms is not, and the probability that a class is bad is small (Lemma 4.6(c)).
+(2) *Classes of indices* (Section 4.4). For large j the frequencies are j+O(1/j), and so all the divisors l·ω of vectors l with the same low part and the same charge and momentum of the high part nearly coincide. We decide for the whole class at once whether its terms are removed or postponed. The number of independent decisions is then finite at every level, although the number of terms is not, and the probability that a class is bad is small (Lemma 4.6(c)).
 
-(3) *A KAM iteration in \(\ell^s\)-quasi-norms*, \(s=\frac1{1000}\), in which the terms of bad classes are not removed but postponed, and are controlled by a conditional expectation, as in [A] and [B]. To make this compatible with (2), all bounds are bounds for class functions, and the bad classes are fixed for \(200\) consecutive transformations, so that majorants are available which do not depend on them (Sections 4.6, 4.8).
+(3) *A KAM iteration in ℓ<sup>s</sup>-quasi-norms*, s = 1/1000, in which the terms of bad classes are not removed but postponed, and are controlled by a conditional expectation, as in [A] and [B]. To make this compatible with (2), all bounds are bounds for class functions, and the bad classes are fixed for 200 consecutive transformations, so that majorants are available which do not depend on them (Sections 4.6, 4.8).
 
-(4) *Weights which change with the level* (Section 4.7). At the transition to the next level a class splits into many classes. Terms with at least three factors in the high modes would then lose more than they gain. The weights \(\beta_{n,j}=\max(1,j/J_{n-1})^D\) give a large factor for such terms, and the weight \(g_n\) in the momentum makes them harmless for the other terms.
+(4) *Weights which change with the level* (Section 4.7). At the transition to the next level a class splits into many classes. Terms with at least three factors in the high modes would then lose more than they gain. The weights β<sub>n,j</sub> = max(1,j/J<sub>n−1</sub>)<sup>D</sup> give a large factor for such terms, and the weight g<sub>n</sub> in the momentum makes them harmless for the other terms.
 
-(5) *Weights with losses* (Appendix C). For analytic potentials the weights \(\beta_{n,j}\) have to grow so fast that the other terms become larger at the transition. This is admissible: the loss is compensated by the small probability of the bad classes.
+(5) *Weights with losses* (Appendix C). For analytic potentials the weights β<sub>n,j</sub> have to grow so fast that the other terms become larger at the transition. This is admissible: the loss is compensated by the small probability of the bad classes.
 
-**Conventions.** [A] and [B] denote the first and the second part of this work, the notes "Full-dimensional tori with polynomially decaying actions for lattice Hamiltonians with random frequencies" (file `RESULT.md` in this folder) and "Full-dimensional tori with polynomially decaying actions for the nonlinear Schrödinger equation with a random potential V(x) and Dirichlet conditions" (file `NOTE-NLS-RANDOM-POTENTIAL.md` in this folder), both of 30 December 2026. The present text is self-contained, except for Remark 3 at the end of A.4, which uses a result of the addendum to [B] (file `ADDENDUM-NLS-RANDOM-POTENTIAL.md` in this folder; two auditors have checked this result, see `AUDIT-WAVE-C.md` and `AUDIT-NLS-ADDENDUM.md`); otherwise [A] and [B] are quoted only for comparison. Section 1 contains the results, Section 2 the linear part, Section 3 the localisation in the momentum, Section 4 the abstract KAM theorem, Sections 5–7 the proofs of Theorem 1 and the corollaries, Section 8 says what this does and does not settle, Section 9 what is due to others. The appendices contain three extensions; Theorem 1 does not depend on them. Some letters have two meanings: \(\mu\) is the coupling constant, but in Section 4 a pair \((l,m)\), and so is \(\lambda\) in Lemma 4.1 and in the proof of Lemma 5.1; \(s=\frac1{1000}\) is an exponent, but in Sections 3 and 6.4 also a time; \(\gamma\) is a multi-index, but \(\gamma_i\) in (5.7) are numbers; \(n_1,n_2,\dots\) are the modes of a monomial, but the \(n_i\) before (5.7) are levels; in Section 4.6 the index \(n\) is omitted, so that \(m\) stands there for \(m_n\) and also for the second component of \(\mu=(l,m)\), and \(K\) for \(K_n\); \(\sigma,\sigma',\sigma''\) are widths in Section 4, but \(\sigma,\sigma'\) are exponents in the case (L) of Appendix B.
+**Conventions.** [A] and [B] denote the first and the second part of this work, the notes "Full-dimensional tori with polynomially decaying actions for lattice Hamiltonians with random frequencies" (file `RESULT.md` in this folder) and "Full-dimensional tori with polynomially decaying actions for the nonlinear Schrödinger equation with a random potential V(x) and Dirichlet conditions" (file `NOTE-NLS-RANDOM-POTENTIAL.md` in this folder), both of 30 December 2026. The present text is self-contained, except for Remark 3 at the end of A.4, which uses a result of the addendum to [B] (file `ADDENDUM-NLS-RANDOM-POTENTIAL.md` in this folder; two auditors have checked this result, see `AUDIT-WAVE-C.md` and `AUDIT-NLS-ADDENDUM.md`); otherwise [A] and [B] are quoted only for comparison. Section 1 contains the results, Section 2 the linear part, Section 3 the localisation in the momentum, Section 4 the abstract KAM theorem, Sections 5–7 the proofs of Theorem 1 and the corollaries, Section 8 says what this does and does not settle, Section 9 what is due to others. The appendices contain three extensions; Theorem 1 does not depend on them. Some letters have two meanings: μ is the coupling constant, but in Section 4 a pair (l,m), and so is λ in Lemma 4.1 and in the proof of Lemma 5.1; s = 1/1000 is an exponent, but in Sections 3 and 6.4 also a time; γ is a multi-index, but γ<sub>i</sub> in (5.7) are numbers; n<sub>1</sub>, n<sub>2</sub>, … are the modes of a monomial, but the n<sub>i</sub> before (5.7) are levels; in Section 4.6 the index n is omitted, so that m stands there for m<sub>n</sub> and also for the second component of μ = (l,m), and K for K<sub>n</sub>; σ, σ′, σ″ are widths in Section 4, but σ, σ′ are exponents in the case (L) of Appendix B.
 
 ## 1. Setting and results
 
 ### 1.1 The equation
 
-Let \(V_1\in L^\infty(0,\pi)\) be real valued, let \(\kappa_i>0\) \((i\ge1)\), and let \(v=(v_i)_{i\ge1}\) be independent random variables, \(v_i\) uniformly distributed on \([-\kappa_i,\kappa_i]\). \(\mathbb P\) is the law of \(v\) on \(\mathcal V=\prod_i[-\kappa_i,\kappa_i]\). We consider the potentials
+Let V<sub>1</sub> ∈ L<sup>∞</sup>(0,π) be real valued, let κ<sub>i</sub> > 0 (i ≥ 1), and let v = (v<sub>i</sub>)<sub>i≥1</sub> be independent random variables, v<sub>i</sub> uniformly distributed on [−κ<sub>i</sub>,κ<sub>i</sub>]. ℙ is the law of v on 𝒱 = ∏<sub>i</sub> [−κ<sub>i</sub>,κ<sub>i</sub>]. We consider the potentials
 
-\[ V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0<x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*, \tag{1.1}\]
+```math
+V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0<x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*,\qquad(1.1)
+```
 
-where \(K>1\), \(c_0>0\), and \(\tau_*\in(0,\frac18]\) is an absolute constant, chosen so small that Lemma 2.1 holds; \(\tau_*=\frac1{150}\) is possible, see the proof of that lemma. For example \(\kappa_i=c_0i^{-K}\) with small \(c_0\): *a random potential with polynomially decaying Fourier coefficients.* \(K\) may be as large as we like. (Other lower bounds, up to \(\kappa_i\ge c_0e^{-ai}\), are treated in Appendices B and C. Only the lower bound \(\kappa_i\ge c_0i^{-K}\) and the summability are used. Further random Fourier coefficients which are independent of \(v\), for instance those of \(\cos(2i-1)x\), can be included in \(V_1\); the results then hold conditionally on \(V_1\), with constants which do not depend on \(V_1\).) The last condition in (1.1), the smallness of the potential, is replaced in Appendix A by the positivity of \(-\partial_x^2+V_v\), if all the coefficients of \(\cos kx\), \(k\ge1\), are random, and also for symmetric potentials.
+where K > 1, c<sub>0</sub> > 0, and τ<sub>\*</sub> ∈ (0,⅛] is an absolute constant, chosen so small that Lemma 2.1 holds; τ<sub>\*</sub> = 1/150 is possible, see the proof of that lemma. For example κ<sub>i</sub> = c<sub>0</sub>i<sup>−K</sup> with small c<sub>0</sub>: *a random potential with polynomially decaying Fourier coefficients.* K may be as large as we like. (Other lower bounds, up to κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−ai</sup>, are treated in Appendices B and C. Only the lower bound κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup> and the summability are used. Further random Fourier coefficients which are independent of v, for instance those of cos(2i−1)x, can be included in V<sub>1</sub>; the results then hold conditionally on V<sub>1</sub>, with constants which do not depend on V<sub>1</sub>.) The last condition in (1.1), the smallness of the potential, is replaced in Appendix A by the positivity of −∂<sub>x</sub><sup>2</sup>+V<sub>v</sub>, if all the coefficients of cos kx, k ≥ 1, are random, and also for symmetric potentials.
 
 The equation is
 
-\[ y_{tt}-y_{xx}+V_v(x)y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0, \tag{1.2}\]
+```math
+y_{tt}-y_{xx}+V_v(x)y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0,\qquad(1.2)
+```
 
-for a real valued function \(y(t,x)\), with \(\mu\in\mathbb R\) and \(f=G'\), \(G(y)=\sum_{p=2}^{p_{\max}}g_py^{2p}\), \(|g_p|\le1\); \(G=\frac14y^4\) is the cubic equation. The nonlinearity is local, and \(V_v\) acts by multiplication and does not depend on time.
+for a real valued function y(t,x), with μ ∈ ℝ and f = G′, G(y) = ∑<sub>p=2</sub><sup>p<sub>max</sub></sup> g<sub>p</sub> y<sup>2p</sup>, |g<sub>p</sub>| ≤ 1; G = ¼y<sup>4</sup> is the cubic equation. The nonlinearity is local, and V<sub>v</sub> acts by multiplication and does not depend on time.
 
-\(0<\lambda_1(V)<\lambda_2(V)<\dots\) and \(\psi_1,\psi_2,\dots\) are the square roots of the Dirichlet eigenvalues and the real normalised eigenfunctions of \(-\partial_x^2+V\) on \((0,\pi)\), i.e. \(-\psi_j''+V\psi_j=\lambda_j^2\psi_j\); the sign of \(\psi_j\) is fixed by \(\psi_j'(0)>0\). \(\langle f,h\rangle=\int_0^\pi\bar fh\,dx\). For a pair \((y,z)\), \(z=y_t\), we use the complex coordinates
+0 < λ<sub>1</sub>(V) < λ<sub>2</sub>(V) < … and ψ<sub>1</sub>, ψ<sub>2</sub>, … are the square roots of the Dirichlet eigenvalues and the real normalised eigenfunctions of −∂<sub>x</sub><sup>2</sup>+V on (0,π), i.e. −ψ<sub>j</sub>″+Vψ<sub>j</sub> = λ<sub>j</sub><sup>2</sup>ψ<sub>j</sub>; the sign of ψ<sub>j</sub> is fixed by ψ<sub>j</sub>′(0) > 0. ⟨f,h⟩ = ∫<sub>0</sub><sup>π</sup> f̄h dx. For a pair (y,z), z = y<sub>t</sub>, we use the complex coordinates
 
-\[ q_j=\Bigl(\frac{\lambda_j}2\Bigr)^{1/2}\langle\psi_j,y\rangle+\mathrm i\,(2\lambda_j)^{-1/2}\langle\psi_j,z\rangle,\qquad y=\sum_j(2\lambda_j)^{-1/2}(q_j+\bar q_j)\psi_j . \tag{1.3}\]
+```math
+q_j=\Bigl(\frac{\lambda_j}2\Bigr)^{1/2}\langle\psi_j,y\rangle+\mathrm i\,(2\lambda_j)^{-1/2}\langle\psi_j,z\rangle,\qquad y=\sum_j(2\lambda_j)^{-1/2}(q_j+\bar q_j)\psi_j .\qquad(1.3)
+```
 
-For \(\mu=0\) the general solution is \(y=\sum_ja_j\cos(\lambda_jt+\phi_j)\psi_j\), so \(q_j=I_j^{1/2}e^{-\mathrm i(\lambda_jt+\phi_j)}\), with the actions \(I_j=|q_j|^2=\frac12\lambda_ja_j^2\).
+For μ = 0 the general solution is y = ∑<sub>j</sub> a<sub>j</sub> cos(λ<sub>j</sub> t + ϕ<sub>j</sub>)ψ<sub>j</sub>, so $`q_j=I_j^{1/2}e^{-\mathrm i(\lambda_jt+\phi_j)}`$, with the actions I<sub>j</sub> = |q<sub>j</sub>|<sup>2</sup> = ½λ<sub>j</sub> a<sub>j</sub><sup>2</sup>.
 
-\(\mathbb T=\mathbb R/2\pi\mathbb Z\), and \(\mathbb T^{\mathbb N}\), \(\mathbb N=\{1,2,\dots\}\), carries the product topology. \(\mathbf e_j\in\mathbb Z^{\mathbb N}\) is the \(j\)-th unit vector.
+𝕋 = ℝ/2πℤ, and 𝕋<sup>ℕ</sup>, ℕ = {1,2,…}, carries the product topology. 𝐞<sub>j</sub> ∈ ℤ<sup>ℕ</sup> is the j-th unit vector.
 
 ### 1.2 The main theorem
 
-**Theorem 1.** *Let \(K>1\), \(c_0>0\), \(p_{\max}\ge2\) and \(M\ge2\cdot10^6(K+1)\). There are \(C\ge1\) and \(\mu_0>0\), which depend only on \(K,c_0,p_{\max},M\), with the following property. Let \(V_1\), \((\kappa_i)\), \(G\) be as above, \(0<|\mu|\le\mu_0\), and let \((I_j)_{j\ge1}\) be any sequence with*
+**Theorem 1.** *Let K > 1, c<sub>0</sub> > 0, p<sub>max</sub> ≥ 2 and M ≥ 2·10<sup>6</sup>(K+1). There are C ≥ 1 and μ<sub>0</sub> > 0, which depend only on K, c<sub>0</sub>, p<sub>max</sub>, M, with the following property. Let V<sub>1</sub>, (κ<sub>i</sub>), G be as above, 0 < |μ| ≤ μ<sub>0</sub>, and let (I<sub>j</sub>)<sub>j≥1</sub> be any sequence with*
 
-\[ \tfrac12j^{-M}\le I_j\le j^{-M}\qquad(j\ge1). \tag{1.4}\]
+```math
+\tfrac12j^{-M}\le I_j\le j^{-M}\qquad(j\ge1).\qquad(1.4)
+```
 
-*Then there is a Borel set \(\mathcal G\subset\mathcal V\) with \(\mathbb P(\mathcal G)\ge1-C|\mu|^{1/100}\), such that for every \(v\in\mathcal G\) there are \(\omega\in\mathbb R^{\mathbb N}\) and a continuous injective map*
+*Then there is a Borel set 𝒢 ⊂ 𝒱 with ℙ(𝒢) ≥ 1−C|μ|<sup>1/100</sup>, such that for every v ∈ 𝒢 there are ω ∈ ℝ<sup>ℕ</sup> and a continuous injective map*
 
-\[ \mathcal K=(\mathcal Y,\mathcal Z):\ \mathbb T^{\mathbb N}\to\bigl(H^2(0,\pi)\cap H_0^1(0,\pi)\bigr)\times H_0^1(0,\pi) \]
+```math
+𝒦=(𝒴,𝒵):\ 𝕋^{ℕ}\to\bigl(H^2(0,\pi)\cap H_0^1(0,\pi)\bigr)\times H_0^1(0,\pi)
+```
 
-*with the following properties. Let \(\psi_j,\lambda_j\) belong to \(V=V_v\), and let \(\mathbf q_j(\theta)\) be the coordinates (1.3) of \(\mathcal K(\theta)\).*
+*with the following properties. Let ψ<sub>j</sub>, λ<sub>j</sub> belong to V = V<sub>v</sub>, and let 𝐪<sub>j</sub>(θ) be the coordinates (1.3) of 𝒦(θ).*
 
-*(i) For every \(\theta\in\mathbb T^{\mathbb N}\) the function \(y(t)=\mathcal Y(\theta+t\omega)\) is a solution of (1.2) with \(y_t(t)=\mathcal Z(\theta+t\omega)\), and \(y\in C(\mathbb R;H^2\cap H_0^1)\cap C^1(\mathbb R;H_0^1)\cap C^2(\mathbb R;L^2)\).*
+*(i) For every θ ∈ 𝕋<sup>ℕ</sup> the function y(t) = 𝒴(θ+tω) is a solution of (1.2) with y<sub>t</sub>(t) = 𝒵(θ+tω), and y ∈ C(ℝ; H<sup>2</sup>∩H<sub>0</sub><sup>1</sup>)∩C<sup>1</sup>(ℝ; H<sub>0</sub><sup>1</sup>)∩C<sup>2</sup>(ℝ; L<sup>2</sup>).*
 
-*(ii) \(|\omega_j-\lambda_j|\le C|\mu|^{1/7}/j\) for all \(j\), and \(\sum_jl_j\omega_j\ne0\) for all finitely supported \(l\in\mathbb Z^{\mathbb N}\setminus\{0\}\).*
+*(ii) |ω<sub>j</sub>−λ<sub>j</sub>| ≤ C|μ|<sup>1/7</sup>/j for all j, and ∑<sub>j</sub> l<sub>j</sub> ω<sub>j</sub> ≠ 0 for all finitely supported l ∈ ℤ<sup>ℕ</sup>∖{0}.*
 
-*(iii) (Actions.) \(\mathcal K\) is continuously differentiable with respect to each \(\theta_j\) as a map into \(H_0^1\times L^2\), and*
+*(iii) (Actions.) 𝒦 is continuously differentiable with respect to each θ<sub>j</sub> as a map into H<sub>0</sub><sup>1</sup>×L<sup>2</sup>, and*
 
-\[ \frac1{2\pi}\int_0^{2\pi}\langle\mathcal Z,\partial_{\theta_j}\mathcal Y\rangle\,d\theta_j=I_j\qquad\text{for all }j\ge1\text{ and all values of the other angles.} \]
+```math
+\frac1{2\pi}\int_0^{2\pi}\langle𝒵,\partial_{\theta_j}𝒴\rangle\,d\theta_j=I_j\qquad\text{for all }j\ge1\text{ and all values of the other angles.}
+```
 
-*(iv) (Amplitudes.) Let \(a_j=(2I_j/\lambda_j)^{1/2}\). For all \(j\ge1\) the Fourier coefficient of the function \(\theta\mapsto\langle\psi_j,\mathcal Y(\theta)\rangle\) at \(e^{-\mathrm i\theta_j}\) is \(\frac12a_j(1+\epsilon_j)\) with \(|\epsilon_j|\le C|\mu|^{1/15}\); moreover*
+*(iv) (Amplitudes.) Let a<sub>j</sub> = (2I<sub>j</sub>/λ<sub>j</sub>)<sup>1/2</sup>. For all j ≥ 1 the Fourier coefficient of the function θ ↦ ⟨ψ<sub>j</sub>,𝒴(θ)⟩ at $`e^{-\mathrm i\theta_j}`$ is ½a<sub>j</sub>(1+ϵ<sub>j</sub>) with |ϵ<sub>j</sub>| ≤ C|μ|<sup>1/15</sup>; moreover*
 
-\[ \sup_\theta\Bigl\|\mathcal Y(\theta)-\sum_ja_j\cos\theta_j\,\psi_j\Bigr\|_{L^\infty}\le C|\mu|^{1/15}. \]
+```math
+\sup_\theta\Bigl\|𝒴(\theta)-\sum_ja_j\cos\theta_j\,\psi_j\Bigr\|_{L^\infty}\le C|\mu|^{1/15}.
+```
 
-*(v) \(\frac14a_j\le\sup_\theta|\langle\psi_j,\mathcal Y(\theta)\rangle|\le Cj^{-3}\) for all \(j\ge1\).*
+*(v) ¼a<sub>j</sub> ≤ sup<sub>θ</sub> |⟨ψ<sub>j</sub>,𝒴(θ)⟩| ≤ Cj<sup>−3</sup> for all j ≥ 1.*
 
-*(vi) (Normal form coordinates.) There is a map \(\Xi=\mathrm{id}+\xi:\{q\in\mathbb C^{\mathbb N}:|q_j|\le4j^{-3/2}\}\to\mathbb C^{\mathbb N}\), depending on \(V,\mu,G\) but not on \((I_j)\), which is injective and satisfies \(|\xi_j|\le C|\mu|j^{-5/2}\), and whose coefficients are the limits of the coefficients of symplectic maps (Lemma 6.1), and there are continuous functions \(\mathbf q_j':\mathbb T^{\mathbb N}\to\mathbb C\), \(|\mathbf q_j'|\le4j^{-3/2}\), such that*
+*(vi) (Normal form coordinates.) There is a map Ξ = id+ξ: {q ∈ ℂ<sup>ℕ</sup>: |q<sub>j</sub>| ≤ 4j<sup>−3/2</sup>} → ℂ<sup>ℕ</sup>, depending on V, μ, G but not on (I<sub>j</sub>), which is injective and satisfies |ξ<sub>j</sub>| ≤ C|μ|j<sup>−5/2</sup>, and whose coefficients are the limits of the coefficients of symplectic maps (Lemma 6.1), and there are continuous functions 𝐪<sub>j</sub>′: 𝕋<sup>ℕ</sup> → ℂ, |𝐪<sub>j</sub>′| ≤ 4j<sup>−3/2</sup>, such that*
 
-\[ \mathbf q(\theta)=\Xi(\mathbf q'(\theta)),\qquad\bigl||\mathbf q'_j(\theta)|^2/I_j-1\bigr|\le C|\mu|^{1/15}\quad\text{for all }j\ge1,\ \theta\in\mathbb T^{\mathbb N}. \]
+```math
+𝐪(\theta)=\Xi(𝐪'(\theta)),\qquad\bigl||𝐪'_j(\theta)|^2/I_j-1\bigr|\le C|\mu|^{1/15}\quad\text{for all }j\ge1,\ \theta\in𝕋^{ℕ}.
+```
 
-By (ii) and the continuity of \(\mathcal K\), \(t\mapsto(y(t),y_t(t))\) is almost periodic with values in \(H^2\times H^1\), every orbit on the torus \(\mathcal K(\mathbb T^{\mathbb N})\) is dense in it, and there is one basic frequency \(\omega_j\) for each mode \(j\). This is what we mean by a "torus of full dimension". \(\mathcal K\) is a homeomorphism of \(\mathbb T^{\mathbb N}\) onto its image. The torus is an invariant set, because bounded solutions of (1.2) are determined by their initial values (energy estimate and Gronwall's lemma in \(H_0^1\times L^2\)).
+By (ii) and the continuity of 𝒦, t ↦ (y(t),y<sub>t</sub>(t)) is almost periodic with values in H<sup>2</sup>×H<sup>1</sup>, every orbit on the torus 𝒦(𝕋<sup>ℕ</sup>) is dense in it, and there is one basic frequency ω<sub>j</sub> for each mode j. This is what we mean by a "torus of full dimension". 𝒦 is a homeomorphism of 𝕋<sup>ℕ</sup> onto its image. The torus is an invariant set, because bounded solutions of (1.2) are determined by their initial values (energy estimate and Gronwall's lemma in H<sub>0</sub><sup>1</sup>×L<sup>2</sup>).
 
-### 1.3 In which sense the actions decay like \(j^{-M}\)
+### 1.3 In which sense the actions decay like j<sup>−M</sup>
 
-1. *Symplectic actions.* The number in (iii) is the integral of the canonical one-form \(\int_0^\pi z\,dy\,dx\) over the \(j\)-th basic cycle of the torus, divided by \(2\pi\), i.e. the \(j\)-th action integral of the torus. Such integrals over closed curves do not change under exact symplectic changes of coordinates; the one here equals \(I_j\) *exactly*. For \(\mu=0\) it is \(|q_j|^2\). The integrals depend on the choice of the basis of the cycles. We take the basis given by the angles \(\theta_j\) of \(\mathcal K\): the \(j\)-th angle belongs to the frequency \(\omega_j=\lambda_j+O(|\mu|^{1/7}/j)\), and the coefficient of \(\psi_j\) at this frequency is \(\frac12a_j(1+O(|\mu|^{1/15}))\). This basis is distinguished by a property of the torus: among the Fourier coefficients of \(\mathbf q_j\) which belong to vectors \(l\) with \(l_i\ne0\) for some \(i\ge j\), the one at \(-\mathbf e_j\) has a modulus which is larger than the sum of the moduli of all the others, by (6.3); and among the parametrisations of the torus with a linear flow there is, up to a translation of the angles, only one with this property (Lemma 7.1(a)). (With another basis the same torus has other action integrals; for instance the angles \(\theta_1+\theta_2,\theta_2,\theta_3,\dots\) in place of \(\theta_1,\theta_2,\theta_3,\dots\) replace \(I_2\) by \(I_2-I_1\).)
+1. *Symplectic actions.* The number in (iii) is the integral of the canonical one-form ∫<sub>0</sub><sup>π</sup> z dy dx over the j-th basic cycle of the torus, divided by 2π, i.e. the j-th action integral of the torus. Such integrals over closed curves do not change under exact symplectic changes of coordinates; the one here equals I<sub>j</sub> *exactly*. For μ = 0 it is |q<sub>j</sub>|<sup>2</sup>. The integrals depend on the choice of the basis of the cycles. We take the basis given by the angles θ<sub>j</sub> of 𝒦: the j-th angle belongs to the frequency ω<sub>j</sub> = λ<sub>j</sub>+O(|μ|<sup>1/7</sup>/j), and the coefficient of ψ<sub>j</sub> at this frequency is ½a<sub>j</sub>(1+O(|μ|<sup>1/15</sup>)). This basis is distinguished by a property of the torus: among the Fourier coefficients of 𝐪<sub>j</sub> which belong to vectors l with l<sub>i</sub> ≠ 0 for some i ≥ j, the one at −𝐞<sub>j</sub> has a modulus which is larger than the sum of the moduli of all the others, by (6.3); and among the parametrisations of the torus with a linear flow there is, up to a translation of the angles, only one with this property (Lemma 7.1(a)). (With another basis the same torus has other action integrals; for instance the angles θ<sub>1</sub>+θ<sub>2</sub>, θ<sub>2</sub>, θ<sub>3</sub>, … in place of θ<sub>1</sub>, θ<sub>2</sub>, θ<sub>3</sub>, … replace I<sub>2</sub> by I<sub>2</sub>−I<sub>1</sub>.)
 
-2. *Amplitudes in the sense of Bourgain (1996).* He starts from the solution \(\sum_ja_j\psi_j\cos\lambda_jt\) of the linear equation, and the perturbed solution has the same coefficient \(a_j\) at the \(j\)-th eigenfunction and the \(j\)-th basic frequency, while all other coefficients are small ((6.3)–(6.8) there). By (iv), here the coefficient of \(\psi_j\cos\omega_jt\) in the solution \(\mathcal Y(t\omega)\) is \(a_j(1+O(|\mu|^{1/15}))\), uniformly in \(j\): *the amplitudes are of the exact order \(j^{-(M+1)/2}\)*, and all the rest is small in the maximum norm.
+2. *Amplitudes in the sense of Bourgain (1996).* He starts from the solution ∑<sub>j</sub> a<sub>j</sub> ψ<sub>j</sub> cos λ<sub>j</sub> t of the linear equation, and the perturbed solution has the same coefficient a<sub>j</sub> at the j-th eigenfunction and the j-th basic frequency, while all other coefficients are small ((6.3)–(6.8) there). By (iv), here the coefficient of ψ<sub>j</sub> cos ω<sub>j</sub> t in the solution 𝒴(tω) is a<sub>j</sub>(1+O(|μ|<sup>1/15</sup>)), uniformly in j: *the amplitudes are of the exact order j<sup>−(M+1)/2</sup>*, and all the rest is small in the maximum norm.
 
-3. *Fourier coefficients of the solution.* For the full coefficients \(\langle\psi_j,y(t)\rangle\) we have the two-sided estimate (v). We do not claim \(|\mathbf q_j|^2\approx I_j\) for large \(j\), and there is no reason for it: the low modes, which have amplitudes of order one, force in the mode \(j\) an oscillation with combinations of the low frequencies, whose size is limited only by the regularity of \(V\). For typical \(v\) and large \(j\) it is much larger than \(a_j\). To first order in \(\mu\) the response of the mode \(j\) to the first mode alone is, for the cubic equation, \(-\mu a_1^3\langle\psi_j,\psi_1^3\rangle\bigl(\frac34\cos\theta_1/(\lambda_j^2-\lambda_1^2)+\frac14\cos3\theta_1/(\lambda_j^2-9\lambda_1^2)\bigr)\). For \(V_1=0\), odd \(j\ge5\) and to first order in \(v\) one has \(\langle\psi_j,\psi_1^3\rangle=(\pi j^2)^{-1}(v_{(j+3)/2}-3v_{(j+1)/2}+3v_{(j-1)/2}-v_{(j-3)/2})+O(j^{-3}\max|v_i|)\), the maximum over the four indices \(i\) which occur here. So for \(\kappa_i=c_0i^{-K}\) this response is typically of the order \(|\mu|j^{-K-4}\), whereas \(a_j\le2j^{-(M+1)/2}\) and \(M\ge2\cdot10^6(K+1)\). (This is a computation to first order, not a proof.) The exact order \(j^{-M}\) is therefore a statement on the symplectic actions, on the components of the solution with the frequencies \(\omega_j\) and on the coordinates \(q'\) of (vi). It is not a statement on the size of the full coefficients or on the smoothness of \(y\), which is limited by the smoothness of \(V\), for every decay of the actions. This forced response is no free oscillation: it is a function of the other angles. The map \(\Xi\) in (vi) removes it. In the coordinates \(q'\) *every point* of the torus satisfies \(|q_j'|^2=I_j(1+O(|\mu|^{1/15}))\) for all \(j\).
+3. *Fourier coefficients of the solution.* For the full coefficients ⟨ψ<sub>j</sub>,y(t)⟩ we have the two-sided estimate (v). We do not claim |𝐪<sub>j</sub>|<sup>2</sup> ≈ I<sub>j</sub> for large j, and there is no reason for it: the low modes, which have amplitudes of order one, force in the mode j an oscillation with combinations of the low frequencies, whose size is limited only by the regularity of V. For typical v and large j it is much larger than a<sub>j</sub>. To first order in μ the response of the mode j to the first mode alone is, for the cubic equation, $`-\mu a_1^3\langle\psi_j,\psi_1^3\rangle\bigl(\frac34\cos\theta_1/(\lambda_j^2-\lambda_1^2)+\frac14\cos3\theta_1/(\lambda_j^2-9\lambda_1^2)\bigr)`$. For V<sub>1</sub> = 0, odd j ≥ 5 and to first order in v one has $`\langle\psi_j,\psi_1^3\rangle=(\pi j^2)^{-1}(v_{(j+3)/2}-3v_{(j+1)/2}+3v_{(j-1)/2}-v_{(j-3)/2})+O(j^{-3}\max|v_i|)`$, the maximum over the four indices i which occur here. So for κ<sub>i</sub> = c<sub>0</sub>i<sup>−K</sup> this response is typically of the order |μ|j<sup>−K−4</sup>, whereas a<sub>j</sub> ≤ 2j<sup>−(M+1)/2</sup> and M ≥ 2·10<sup>6</sup>(K+1). (This is a computation to first order, not a proof.) The exact order j<sup>−M</sup> is therefore a statement on the symplectic actions, on the components of the solution with the frequencies ω<sub>j</sub> and on the coordinates q′ of (vi). It is not a statement on the size of the full coefficients or on the smoothness of y, which is limited by the smoothness of V, for every decay of the actions. This forced response is no free oscillation: it is a function of the other angles. The map Ξ in (vi) removes it. In the coordinates q′ *every point* of the torus satisfies |q<sub>j</sub>′|<sup>2</sup> = I<sub>j</sub>(1+O(|μ|<sup>1/15</sup>)) for all j.
 
-In any case the coefficients of the solutions do not decrease rapidly: \(\sup_t|\langle\psi_j,y(t)\rangle|\ge\frac14a_j\ge\frac18j^{-(M+1)/2}\) for all \(j\). By item 3 this lower bound is, for large \(j\), far below the typical size.
+In any case the coefficients of the solutions do not decrease rapidly: sup<sub>t</sub> |⟨ψ<sub>j</sub>,y(t)⟩| ≥ ¼a<sub>j</sub> ≥ ⅛j<sup>−(M+1)/2</sup> for all j. By item 3 this lower bound is, for large j, far below the typical size.
 
 ### 1.4 Small solutions of a fixed equation
 
-**Corollary 1.** *Let \(K,c_0,p_{\max},M,V_1,(\kappa_i),G,(I_j)\) be as in Theorem 1, and \(A_i=i^{-200}\). For almost every \(v\in\mathcal V\) there is \(i_0(v)\) such that for every \(i\ge i_0(v)\) the equation (1.2) with \(\mu=1\) has an invariant torus of full dimension with the properties (i)–(vi) of Theorem 1 up to scaling: the actions are \(A_iI_j\), \(|\mu|\) is replaced by \(A_i\) in all error terms, and the bounds for \(\mathcal K\), \(\mathbf q_j\), \(\mathbf q'_j\), \(\xi_j\) and the radii in the domain of \(\Xi\) are multiplied by \(A_i^{1/2}\). The tori tend to \(0\) in \(H^2\times H^1\) for \(i\to\infty\).*
+**Corollary 1.** *Let K, c<sub>0</sub>, p<sub>max</sub>, M, V<sub>1</sub>, (κ<sub>i</sub>), G, (I<sub>j</sub>) be as in Theorem 1, and A<sub>i</sub> = i<sup>−200</sup>. For almost every v ∈ 𝒱 there is i<sub>0</sub>(v) such that for every i ≥ i<sub>0</sub>(v) the equation (1.2) with μ = 1 has an invariant torus of full dimension with the properties (i)–(vi) of Theorem 1 up to scaling: the actions are A<sub>i</sub> I<sub>j</sub>, |μ| is replaced by A<sub>i</sub> in all error terms, and the bounds for 𝒦, 𝐪<sub>j</sub>, 𝐪′<sub>j</sub>, ξ<sub>j</sub> and the radii in the domain of Ξ are multiplied by A<sub>i</sub><sup>1/2</sup>. The tori tend to 0 in H<sup>2</sup>×H<sup>1</sup> for i → ∞.*
 
-**Corollary 2.** *Let in addition \(\mathfrak a=(\mathfrak a_j)_{j\ge1}\) be uniformly distributed on \([\frac12,1]^{\mathbb N}\), independent of \(v\), and \(I_j=I_j^{\mathfrak a}=\mathfrak a_jj^{-M}\).*
+**Corollary 2.** *Let in addition 𝔞 = (𝔞<sub>j</sub>)<sub>j≥1</sub> be uniformly distributed on [½,1]<sup>ℕ</sup>, independent of v, and I<sub>j</sub> = I<sub>j</sub><sup>𝔞</sup> = 𝔞<sub>j</sub> j<sup>−M</sup>.*
 
-*(a) For \(0<|\mu|\le\mu_0\) there is a set of \(v\) of probability at least \(1-C|\mu|^{1/200}\) such that for every \(v\) in it the torus of Theorem 1 with \(I=I^{\mathfrak a}\) exists for all \(\mathfrak a\) outside a set of measure at most \(|\mu|^{1/200}\).*
+*(a) For 0 < |μ| ≤ μ<sub>0</sub> there is a set of v of probability at least 1−C|μ|<sup>1/200</sup> such that for every v in it the torus of Theorem 1 with I = I<sup>𝔞</sup> exists for all 𝔞 outside a set of measure at most |μ|<sup>1/200</sup>.*
 
-*(b) For almost every \(v\) the following holds: every neighbourhood of \(0\) in \((H^2\cap H_0^1)\times H_0^1\) contains uncountably many pairwise disjoint invariant tori of full dimension of the equation (1.2) with \(\mu=1\), on each of which the flow is linear with rationally independent frequencies and the actions in the sense of (iii) lie between \(\frac12Aj^{-M}\) and \(Aj^{-M}\) for all \(j\), with some \(A>0\) depending on the torus.*
+*(b) For almost every v the following holds: every neighbourhood of 0 in (H<sup>2</sup>∩H<sub>0</sub><sup>1</sup>)×H<sub>0</sub><sup>1</sup> contains uncountably many pairwise disjoint invariant tori of full dimension of the equation (1.2) with μ = 1, on each of which the flow is linear with rationally independent frequencies and the actions in the sense of (iii) lie between ½Aj<sup>−M</sup> and Aj<sup>−M</sup> for all j, with some A > 0 depending on the torus.*
 
-In fact, for fixed \(v\) and \(\mu\) *all* the tori of Theorem 1 which belong to different sequences \((I_j)\) are disjoint: if \(|\mu|\) is small and \(v\) belongs to the sets \(\mathcal G\) of two such sequences, then the two tori have no common point (Lemma 7.1(b)).
+In fact, for fixed v and μ *all* the tori of Theorem 1 which belong to different sequences (I<sub>j</sub>) are disjoint: if |μ| is small and v belongs to the sets 𝒢 of two such sequences, then the two tori have no common point (Lemma 7.1(b)).
 
 ### 1.5 Fourier multipliers
 
 The proof also applies, with simplifications, to the equation in which the potential is replaced by a Fourier multiplier. This is the setting of most papers on tori of full dimension.
 
-**Corollary 3.** *Let \(0<\tau\le\frac1{20}\), let \(V_j\) \((j\ge1)\) be independent and uniformly distributed on \([-\tau,\tau]\), and let \(V*\) be the operator with \(V*\sin jx=V_j\sin jx\). Theorem 1 and Corollaries 1 and 2 hold for the equation*
+**Corollary 3.** *Let 0 < τ ≤ 1/20, let V<sub>j</sub> (j ≥ 1) be independent and uniformly distributed on [−τ,τ], and let V\* be the operator with V\*sin jx = V<sub>j</sub> sin jx. Theorem 1 and Corollaries 1 and 2 hold for the equation*
 
-\[ y_{tt}-y_{xx}+V*y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0, \]
+```math
+y_{tt}-y_{xx}+V*y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0,
+```
 
-*with \(\lambda_j=(j^2+V_j)^{1/2}\), \(\psi_j=(2/\pi)^{1/2}\sin jx\), for every \(M\ge2\cdot10^6\) and with constants which depend on \(\tau,p_{\max},M\) only.*
+*with λ<sub>j</sub> = (j<sup>2</sup>+V<sub>j</sub>)<sup>1/2</sup>, ψ<sub>j</sub> = (2/π)<sup>1/2</sup> sin jx, for every M ≥ 2·10<sup>6</sup> and with constants which depend on τ, p<sub>max</sub>, M only.*
 
 ### 1.6 Remark on the quantifiers
 
-For given \(\mu\) (or \(A\)), \(G\), \(V_1\) and given \((I_j)\) the exceptional set of \(v\) depends on \((I_j)\). Theorem 1 is a statement of the type "for most potentials, one torus for each prescribed sequence of actions". Corollary 2 turns it by Fubini's theorem into a statement on most sequences for a fixed typical potential. We do not prove that the union of the tori has positive measure for some natural measure on the phase space.
+For given μ (or A), G, V<sub>1</sub> and given (I<sub>j</sub>) the exceptional set of v depends on (I<sub>j</sub>). Theorem 1 is a statement of the type "for most potentials, one torus for each prescribed sequence of actions". Corollary 2 turns it by Fubini's theorem into a statement on most sequences for a fixed typical potential. We do not prove that the union of the tori has positive measure for some natural measure on the phase space.
 
 ## 2. The linear part and the nonlinearity in the coordinates of the eigenfunctions
 
 ### 2.1 Eigenvalues and eigenfunctions
 
-For \(N\ge1\) let \(V^{(N)}=V_1-2\sum_{i=1}^Nv_i\cos2ix\), \(v\in\mathcal V_N=\prod_{i=1}^N[-\kappa_i,\kappa_i]\). Then \(\|V^{(N)}\|_\infty\le\tau_*\). Let \(\psi^{(N)}_j\) \((j\ge1)\) be the real normalised Dirichlet eigenfunctions of \(-\partial_x^2+V^{(N)}\) on \((0,\pi)\) and \((\lambda_j^{(N)})^2\), \(\lambda_j^{(N)}>0\), the eigenvalues, in increasing order. \(\varphi_a=\sqrt{2/\pi}\sin ax\), \(\langle f,h\rangle=\int_0^\pi\bar fh\,dx\), \(U_{aj}=\langle\varphi_a,\psi_j^{(N)}\rangle\). The upper index \((N)\) is omitted in this section. The parameters which are adapted to the frequencies \(\lambda_j\) are
+For N ≥ 1 let V<sup>(N)</sup> = V<sub>1</sub> − 2 ∑<sub>i=1</sub><sup>N</sup> v<sub>i</sub> cos 2ix, v ∈ 𝒱<sub>N</sub> = ∏<sub>i=1</sub><sup>N</sup> [−κ<sub>i</sub>,κ<sub>i</sub>]. Then ‖V<sup>(N)</sup>‖<sub>∞</sub> ≤ τ<sub>\*</sub>. Let ψ<sup>(N)</sup><sub>j</sub> (j ≥ 1) be the real normalised Dirichlet eigenfunctions of −∂<sub>x</sub><sup>2</sup>+V<sup>(N)</sup> on (0,π) and (λ<sub>j</sub><sup>(N)</sup>)<sup>2</sup>, λ<sub>j</sub><sup>(N)</sup> > 0, the eigenvalues, in increasing order. $`\varphi_a=\sqrt{2/\pi}\sin ax`$, ⟨f,h⟩ = ∫<sub>0</sub><sup>π</sup> f̄h dx, U<sub>aj</sub> = ⟨φ<sub>a</sub>,ψ<sub>j</sub><sup>(N)</sup>⟩. The upper index (N) is omitted in this section. The parameters which are adapted to the frequencies λ<sub>j</sub> are
 
-\[ \tilde v_i=\frac{v_i}{2i},\qquad\text{uniformly distributed in }[-\tilde\kappa_i,\tilde\kappa_i],\quad\tilde\kappa_i=\frac{\kappa_i}{2i}\ge\tfrac12c_0i^{-K-1}, \tag{2.1}\]
+```math
+\tilde v_i=\frac{v_i}{2i},\qquad\text{uniformly distributed in }[-\tilde\kappa_i,\tilde\kappa_i],\quad\tilde\kappa_i=\frac{\kappa_i}{2i}\ge\tfrac12c_0i^{-K-1},\qquad(2.1)
+```
 
-because \(\partial_{v_j}\lambda_j^2\approx1\) and \(\lambda_j\approx j\). For functions of \(v\in\mathcal V_N\) let
+because ∂<sub>v<sub>j</sub></sub> λ<sub>j</sub><sup>2</sup> ≈ 1 and λ<sub>j</sub> ≈ j. For functions of v ∈ 𝒱<sub>N</sub> let
 
-\[ \|f\|_{(0)}=\sup|f|,\qquad\|f\|_{(1)}=\sup|f|+\sum_{i\le N}\sup|\partial_{\tilde v_i}f|=\sup|f|+\sum_{i\le N}2i\,\sup|\partial_{v_i}f| . \]
+```math
+\|f\|_{(0)}=\sup|f|,\qquad\|f\|_{(1)}=\sup|f|+\sum_{i\le N}\sup|\partial_{\tilde v_i}f|=\sup|f|+\sum_{i\le N}2i\,\sup|\partial_{v_i}f| .
+```
 
 Both norms are submultiplicative, and by the product rule
 
-\[ \Bigl\|\prod_lf_l\Bigr\|_{(1)}\le\sum_l\|f_l\|_{(1)}\prod_{l'\ne l}\|f_{l'}\|_{(0)}. \tag{2.2}\]
+```math
+\Bigl\|\prod_lf_l\Bigr\|_{(1)}\le\sum_l\|f_l\|_{(1)}\prod_{l'\ne l}\|f_{l'}\|_{(0)}.\qquad(2.2)
+```
 
-**Lemma 2.1.** *There are absolute constants \(\tau_0>0\) and \(C\) such that for \(\tau_*\le\tau_0\), all \(N\) and all \(j,a\ge1\) (with the sign of \(\psi_j\) such that \(U_{jj}>0\)) the following holds. \(\lambda_j\) and \(U_{aj}\) are \(C^1\) on \(\mathcal V_N\), and*
+**Lemma 2.1.** *There are absolute constants τ<sub>0</sub> > 0 and C such that for τ<sub>\*</sub> ≤ τ<sub>0</sub>, all N and all j, a ≥ 1 (with the sign of ψ<sub>j</sub> such that U<sub>jj</sub> > 0) the following holds. λ<sub>j</sub> and U<sub>aj</sub> are C<sup>1</sup> on 𝒱<sub>N</sub>, and*
 
-*(a) \(|\lambda_j-j|\le\frac1{10j}\), and \(\sum_{i\le N}\sup|\partial_{\tilde v_i}(\lambda_j-\tilde v_j)|\le\frac1{16}\) for \(j\le N\);*
+*(a) $`|\lambda_j-j|\le\frac1{10j}`$, and ∑<sub>i≤N</sub> sup|∂<sub>ṽ<sub>i</sub></sub>(λ<sub>j</sub>−ṽ<sub>j</sub>)| ≤ 1/16 for j ≤ N;*
 
-*(b) \(\|U_{aj}\|_{(0)}\le C|a^2-j^2|^{-1}\) and \(\|U_{aj}\|_{(1)}\le C|a-j|^{-1}\) for \(a\ne j\), \(\|U_{jj}\|_{(1)}\le C\);*
+*(b) ‖U<sub>aj</sub>‖<sub>(0)</sub> ≤ C|a<sup>2</sup>−j<sup>2</sup>|<sup>−1</sup> and ‖U<sub>aj</sub>‖<sub>(1)</sub> ≤ C|a−j|<sup>−1</sup> for a ≠ j, ‖U<sub>jj</sub>‖<sub>(1)</sub> ≤ C;*
 
-*(c) \(\|(2\lambda_j)^{-1/2}\|_{(1)}\le Cj^{-1/2}\) for \(j\le N\).*
+*(c) ‖(2λ<sub>j</sub>)<sup>−1/2</sup>‖<sub>(1)</sub> ≤ Cj<sup>−1/2</sup> for j ≤ N.*
 
-*Proof.* The min–max principle gives \(|\lambda_j^2-j^2|\le\tau_*\), so \(|\lambda_j-j|\le\tau_*/j\). The eigenvalues are simple, \(|\lambda_j^2-a^2|,|\lambda_j^2-\lambda_a^2|\ge\frac12|j^2-a^2|\) for \(a\ne j\), and \(\lambda_j,\psi_j\) are real analytic in \(v\) in a neighbourhood of \(\mathcal V_N\).
+*Proof.* The min–max principle gives |λ<sub>j</sub><sup>2</sup>−j<sup>2</sup>| ≤ τ<sub>\*</sub>, so |λ<sub>j</sub>−j| ≤ τ<sub>\*</sub> / j. The eigenvalues are simple, |λ<sub>j</sub><sup>2</sup>−a<sup>2</sup>|, |λ<sub>j</sub><sup>2</sup>−λ<sub>a</sub><sup>2</sup>| ≥ ½|j<sup>2</sup>−a<sup>2</sup>| for a ≠ j, and λ<sub>j</sub>, ψ<sub>j</sub> are real analytic in v in a neighbourhood of 𝒱<sub>N</sub>.
 
-*An \(\ell^2\) bound.* From \((\lambda_j^2-a^2)U_{aj}=\langle\varphi_a,V^{(N)}\psi_j\rangle\) we get \(|U_{aj}|\le\bar u_{aj}:=2\tau_*/|a^2-j^2|\) for \(a\ne j\); let \(\bar u_{jj}=1\). As \(\sum_{a\ne j}|a^2-j^2|^{-1}\le\frac{41}{48}\), \(\sum_a\bar u_{aj}\le1+2\tau_*\) and \(0\le1-U_{jj}^2=\sum_{a\ne j}U_{aj}^2\le4\tau_*^2\). The matrix \(W_{ab}=\langle\varphi_a,V^{(N)}\varphi_b\rangle\) satisfies
+*An ℓ<sup>2</sup> bound.* From (λ<sub>j</sub><sup>2</sup>−a<sup>2</sup>)U<sub>aj</sub> = ⟨φ<sub>a</sub>,V<sup>(N)</sup> ψ<sub>j</sub>⟩ we get |U<sub>aj</sub>| ≤ ū<sub>aj</sub> := 2τ<sub>\*</sub> / |a<sup>2</sup>−j<sup>2</sup>| for a ≠ j; let ū<sub>jj</sub> = 1. As ∑<sub>a≠j</sub> |a<sup>2</sup>−j<sup>2</sup>|<sup>−1</sup> ≤ 41/48, ∑<sub>a</sub> ū<sub>aj</sub> ≤ 1+2τ<sub>\*</sub> and 0 ≤ 1−U<sub>jj</sub><sup>2</sup> = ∑<sub>a≠j</sub> U<sub>aj</sub><sup>2</sup> ≤ 4τ<sub>\*</sub><sup>2</sup>. The matrix W<sub>ab</sub> = ⟨φ<sub>a</sub>,V<sup>(N)</sup> φ<sub>b</sub>⟩ satisfies
 
-\[ \partial_{v_i}W_{ab}=\mathbf 1_{\{a+b=2i\}}-\mathbf 1_{\{|a-b|=2i\}},\qquad\sum_ii\,|\partial_{v_i}W_{ab}|\le\tfrac{a+b}2+\tfrac{|a-b|}2=\max(a,b), \tag{2.3}\]
+```math
+\partial_{v_i}W_{ab}=𝟏_{\{a+b=2i\}}-𝟏_{\{|a-b|=2i\}},\qquad\sum_ii\,|\partial_{v_i}W_{ab}|\le\tfrac{a+b}2+\tfrac{|a-b|}2=\max(a,b),\qquad(2.3)
+```
 
-since \(2\sin ax\sin bx=\cos(a-b)x-\cos(a+b)x\) and \(\int_0^\pi\cos2ix\cos mx\,dx=\frac\pi2\mathbf 1_{\{|m|=2i\}}\) for \(m\in\mathbb Z\), \(i\ge1\). Let \(W^1_{ab}=\langle\varphi_a,V_1\varphi_b\rangle\), \(W^\kappa_{ab}=\sum_{i\le N}\kappa_i|\partial_{v_i}W_{ab}|\), and
+since 2 sin ax sin bx = cos(a−b)x−cos(a+b)x and $`\int_0^\pi\cos2ix\cos mx\,dx=\frac\pi2𝟏_{\{|m|=2i\}}`$ for m ∈ ℤ, i ≥ 1. Let W<sup>1</sup><sub>ab</sub> = ⟨φ<sub>a</sub>,V<sub>1</sub>φ<sub>b</sub>⟩, W<sup>κ</sup><sub>ab</sub> = ∑<sub>i≤N</sub> κ<sub>i</sub>|∂<sub>v<sub>i</sub></sub> W<sub>ab</sub>|, and
 
-\[ s_{aj}=\sum_b\bar u_{bj}\bigl(|W^1_{ab}|+W^\kappa_{ab}\bigr). \]
+```math
+s_{aj}=\sum_b\bar u_{bj}\bigl(|W^1_{ab}|+W^\kappa_{ab}\bigr).
+```
 
-Then \(|\langle\varphi_a,V^{(N)}\psi_j\rangle|\le s_{aj}\) for all \(v\). The \(\ell^2\)-norm of \(a\mapsto|W^1_{ab}|\) is \(\|V_1\varphi_b\|_{L^2}\le\|V_1\|_\infty\), and the \(\ell^1\)-norm of \(a\mapsto W^\kappa_{ab}\) is at most \(2\sum_i\kappa_i\) (for given \(b,i\) there are at most two \(a\)). Hence \(\|s_{\cdot j}\|_{\ell^2}\le\tau_*(1+2\tau_*)\). It follows that
+Then |⟨φ<sub>a</sub>,V<sup>(N)</sup> ψ<sub>j</sub>⟩| ≤ s<sub>aj</sub> for all v. The ℓ<sup>2</sup>-norm of a ↦ |W<sup>1</sup><sub>ab</sub>| is ‖V<sub>1</sub>φ<sub>b</sub>‖<sub>L<sup>2</sup></sub> ≤ ‖V<sub>1</sub>‖<sub>∞</sub>, and the ℓ<sup>1</sup>-norm of a ↦ W<sup>κ</sup><sub>ab</sub> is at most 2 ∑<sub>i</sub> κ<sub>i</sub> (for given b, i there are at most two a). Hence ‖s<sub>·j</sub>‖<sub>ℓ<sup>2</sup></sub> ≤ τ<sub>\*</sub>(1+2τ<sub>\*</sub>). It follows that
 
-\[ |U_{aj}|\le\tilde u_{aj}:=\frac{2s_{aj}}{|a^2-j^2|}\ (a\ne j),\quad\tilde u_{jj}:=1;\qquad\sum_{a\ne j}\max(a,j)\,\tilde u_{aj}\le2\sum_{a\ne j}\frac{s_{aj}}{|a-j|}\le C\tau_* . \tag{2.4}\]
+```math
+|U_{aj}|\le\tilde u_{aj}:=\frac{2s_{aj}}{|a^2-j^2|}\ (a\ne j),\quad\tilde u_{jj}:=1;\qquad\sum_{a\ne j}\max(a,j)\,\tilde u_{aj}\le2\sum_{a\ne j}\frac{s_{aj}}{|a-j|}\le C\tau_* .\qquad(2.4)
+```
 
-(a) By first order perturbation theory \(\partial_{v_i}(\lambda_j^2-v_j)=\sum_{a,b}(U_{aj}U_{bj}-\delta_{aj}\delta_{bj})\partial_{v_i}W_{ab}\) for \(j\le N\), because \(\partial_{v_i}W_{jj}=\delta_{ij}\) by (2.3) with \(i\ge1\). Since \(\partial_{v_i}W_{ab}\) does not depend on \(v\), (2.3) and (2.4) give
+(a) By first order perturbation theory $`\partial_{v_i}(\lambda_j^2-v_j)=\sum_{a,b}(U_{aj}U_{bj}-\delta_{aj}\delta_{bj})\partial_{v_i}W_{ab}`$ for j ≤ N, because ∂<sub>v<sub>i</sub></sub> W<sub>jj</sub> = δ<sub>ij</sub> by (2.3) with i ≥ 1. Since ∂<sub>v<sub>i</sub></sub> W<sub>ab</sub> does not depend on v, (2.3) and (2.4) give
 
-\[ \sum_ii\sup|\partial_{v_i}(\lambda_j^2-v_j)|\le j\sum_{a\ne j}\tilde u_{aj}^2+2\sum_{a\ne j}\max(a,j)\tilde u_{aj}+\sum_{a,b\ne j}\max(a,b)\tilde u_{aj}\tilde u_{bj}\le C\tau_* . \]
+```math
+\sum_ii\sup|\partial_{v_i}(\lambda_j^2-v_j)|\le j\sum_{a\ne j}\tilde u_{aj}^2+2\sum_{a\ne j}\max(a,j)\tilde u_{aj}+\sum_{a,b\ne j}\max(a,b)\tilde u_{aj}\tilde u_{bj}\le C\tau_* .
+```
 
-As \(\partial_{\tilde v_i}(\lambda_j-\tilde v_j)=\frac i{\lambda_j}\partial_{v_i}(\lambda_j^2-v_j)+\delta_{ij}\bigl(\frac j{\lambda_j}-1\bigr)\), (a) follows if \(\tau_*\) is small. (By (2.4) with \(\sum_{a\neq j}|a-j|^{-2}\le\frac{\pi^2}3\) one sees that \(\tau_0=\frac1{150}\) is possible.)
+As $`\partial_{\tilde v_i}(\lambda_j-\tilde v_j)=\frac i{\lambda_j}\partial_{v_i}(\lambda_j^2-v_j)+\delta_{ij}\bigl(\frac j{\lambda_j}-1\bigr)`$, (a) follows if τ<sub>\*</sub> is small. (By (2.4) with ∑<sub>a≠j</sub> |a−j|<sup>−2</sup> ≤ π<sup>2</sup>/3 one sees that τ<sub>0</sub> = 1/150 is possible.)
 
-(b) The first bound is clear. From \(\partial_{v_i}\psi_j=\sum_{b\ne j}\psi_b\langle\psi_b,(\partial_{v_i}V^{(N)})\psi_j\rangle(\lambda_j^2-\lambda_b^2)^{-1}\) and (2.3)
+(b) The first bound is clear. From $`\partial_{v_i}\psi_j=\sum_{b\ne j}\psi_b\langle\psi_b,(\partial_{v_i}V^{(N)})\psi_j\rangle(\lambda_j^2-\lambda_b^2)^{-1}`$ and (2.3)
 
-\[ \sum_i2i\sup|\partial_{v_i}U_{aj}|\le\sum_{b\ne j}\tilde u_{ab}\frac{2}{|j^2-b^2|}\sum_{c,d}\tilde u_{cb}\tilde u_{dj}\,2\max(c,d). \]
+```math
+\sum_i2i\sup|\partial_{v_i}U_{aj}|\le\sum_{b\ne j}\tilde u_{ab}\frac{2}{|j^2-b^2|}\sum_{c,d}\tilde u_{cb}\tilde u_{dj}\,2\max(c,d).
+```
 
-As \(\max(c,d)\le\max(c,b)+\max(d,j)\), the sum over \(c,d\) is at most \(C(b+j)\) by (2.4). So the right hand side is at most \(C\sum_{b\ne j}\tilde u_{ab}|j-b|^{-1}\). For \(a=j\) this is \(\le C\). For \(a\ne j\) the term \(b=a\) is \(|j-a|^{-1}\). For the others we use \(\tilde u_{ab}\le C|a-b|^{-1}(a+b)^{-1}\) and \(\frac1{|a-b||b-j|}\le\frac1{|a-j|}\bigl(\frac1{|a-b|}+\frac1{|b-j|}\bigr)\), and get at most \(\frac C{|a-j|}\sum_b\frac1b\bigl(\frac1{|a-b|}+\frac1{|b-j|}\bigr)\le\frac C{|a-j|}\).
+As max(c,d) ≤ max(c,b)+max(d,j), the sum over c, d is at most C(b+j) by (2.4). So the right hand side is at most C ∑<sub>b≠j</sub> ũ<sub>ab</sub>|j−b|<sup>−1</sup>. For a = j this is ≤ C. For a ≠ j the term b = a is |j−a|<sup>−1</sup>. For the others we use ũ<sub>ab</sub> ≤ C|a−b|<sup>−1</sup>(a+b)<sup>−1</sup> and $`\frac1{|a-b||b-j|}\le\frac1{|a-j|}\bigl(\frac1{|a-b|}+\frac1{|b-j|}\bigr)`$, and get at most $`\frac C{|a-j|}\sum_b\frac1b\bigl(\frac1{|a-b|}+\frac1{|b-j|}\bigr)\le\frac C{|a-j|}`$.
 
-(c) \(\partial_{\tilde v_i}(2\lambda_j)^{-1/2}=-\frac12(2\lambda_j)^{-1/2}\lambda_j^{-1}\partial_{\tilde v_i}\lambda_j\), and \(\sum_i\sup|\partial_{\tilde v_i}\lambda_j|\le2\) by (a). ∎
+(c) $`\partial_{\tilde v_i}(2\lambda_j)^{-1/2}=-\frac12(2\lambda_j)^{-1/2}\lambda_j^{-1}\partial_{\tilde v_i}\lambda_j`$, and ∑<sub>i</sub> sup|∂<sub>ṽ<sub>i</sub></sub> λ<sub>j</sub>| ≤ 2 by (a). ∎
 
-The condition \(U_{jj}>0\) is equivalent to \(\psi_j'(0)>0\): for the potentials \(\tau V^{(N)}\), \(0\le\tau\le1\), both numbers are different from \(0\) and depend continuously on \(\tau\), and for \(\tau=0\) they have the same sign.
+The condition U<sub>jj</sub> > 0 is equivalent to ψ<sub>j</sub>′(0) > 0: for the potentials τV<sup>(N)</sup>, 0 ≤ τ ≤ 1, both numbers are different from 0 and depend continuously on τ, and for τ = 0 they have the same sign.
 
 ### 2.2 The nonlinearity
 
-Let \(q\in\mathbb C^N\), and let \(\bar q\) be treated as an independent variable. Put
+Let q ∈ ℂ<sup>N</sup>, and let q̄ be treated as an independent variable. Put
 
-\[ y=\sum_{j\le N}(2\lambda_j)^{-1/2}(q_j+\bar q_j)\psi_j,\qquad P^{(N)}(q,\bar q)=\mu\int_0^\pi G(y)\,dx,\qquad G(y)=\sum_{p=2}^{p_{\max}}g_py^{2p}. \]
+```math
+y=\sum_{j\le N}(2\lambda_j)^{-1/2}(q_j+\bar q_j)\psi_j,\qquad P^{(N)}(q,\bar q)=\mu\int_0^\pi G(y)\,dx,\qquad G(y)=\sum_{p=2}^{p_{\max}}g_py^{2p}.
+```
 
-For multi-indices \(\gamma=(\alpha,\alpha')\in\mathbb N_0^N\times\mathbb N_0^N\) let \(q^\gamma=\prod_jq_j^{\alpha_j}\bar q_j^{\alpha'_j}\), \(d_j(\gamma)=\alpha_j+\alpha_j'\), \(|\gamma|=\sum_jd_j(\gamma)\), \(\Pi(\gamma)=\prod_jj^{d_j(\gamma)}\). \(P^{(N)}=\sum_\gamma P_\gamma q^\gamma\) is a polynomial with \(|\gamma|\in\{4,6,\dots,2p_{\max}\}\), and it is real, i.e. \(P_{(\alpha',\alpha)}=\overline{P_{(\alpha,\alpha')}}\).
+For multi-indices γ = (α,α′) ∈ ℕ<sub>0</sub><sup>N</sup>×ℕ<sub>0</sub><sup>N</sup> let q<sup>γ</sup> = ∏<sub>j</sub> q<sub>j</sub><sup>α<sub>j</sub></sup> q̄<sub>j</sub><sup>α′<sub>j</sub></sup>, d<sub>j</sub>(γ) = α<sub>j</sub>+α<sub>j</sub>′, |γ| = ∑<sub>j</sub> d<sub>j</sub>(γ), Π(γ) = ∏<sub>j</sub> j<sup>d<sub>j</sub>(γ)</sup>. P<sup>(N)</sup> = ∑<sub>γ</sub> P<sub>γ</sub> q<sup>γ</sup> is a polynomial with |γ| ∈ {4,6,…,2p<sub>max</sub>}, and it is real, i.e. $`P_{(\alpha',\alpha)}=\overline{P_{(\alpha,\alpha')}}`$.
 
-**Lemma 2.2.** *For \(\rho\ge1\) there is a constant \(C(\rho,p_{\max})\) such that for all \(N\), \(k\le N\) and \(i=0,1\)*
+**Lemma 2.2.** *For ρ ≥ 1 there is a constant C(ρ,p<sub>max</sub>) such that for all N, k ≤ N and i = 0, 1*
 
-\[ k^{4-i}\sum_\gamma d_k(\gamma)\,\|P_\gamma\|_{(i)}\,\rho^{|\gamma|-2}\,\Pi(\gamma)^{-3/2}\le C(\rho,p_{\max})\,|\mu| . \]
+```math
+k^{4-i}\sum_\gamma d_k(\gamma)\,\|P_\gamma\|_{(i)}\,\rho^{|\gamma|-2}\,\Pi(\gamma)^{-3/2}\le C(\rho,p_{\max})\,|\mu| .
+```
 
-*Proof.* \(P^{(N)}\) is the sum over \(p\) and \(j_1,\dots,j_{2p}\) of \(\mu g_p\prod_l(2\lambda_{j_l})^{-1/2}(q_{j_l}+\bar q_{j_l})\int\psi_{j_1}\cdots\psi_{j_{2p}}dx\). By (2.2) and Lemma 2.1(c) it suffices to show, with \(C\) depending on \(p\), that for \(i=0,1\)
+*Proof.* P<sup>(N)</sup> is the sum over p and j<sub>1</sub>, …, j<sub>2p</sub> of $`\mu g_p\prod_l(2\lambda_{j_l})^{-1/2}(q_{j_l}+\bar q_{j_l})\int\psi_{j_1}\cdots\psi_{j_{2p}}dx`$. By (2.2) and Lemma 2.1(c) it suffices to show, with C depending on p, that for i = 0, 1
 
-\[ S_i(k)=\sum_{j_2,\dots,j_{2p}}\Bigl\|\int\psi_k\psi_{j_2}\cdots\psi_{j_{2p}}dx\Bigr\|_{(i)}\prod_{l\ge2}j_l^{-2}\le Ck^{-2+i}: \]
+```math
+S_i(k)=\sum_{j_2,\dots,j_{2p}}\Bigl\|\int\psi_k\psi_{j_2}\cdots\psi_{j_{2p}}dx\Bigr\|_{(i)}\prod_{l\ge2}j_l^{-2}\le Ck^{-2+i}:
+```
 
-the factor \(k^{-3/2}k^{-1/2}\) comes from \(\Pi(\gamma)^{-3/2}\) and \((2\lambda_k)^{-1/2}\), and \(4-i-2-2+i=0\).
+the factor k<sup>−3/2</sup> k<sup>−1/2</sup> comes from Π(γ)<sup>−3/2</sup> and (2λ<sub>k</sub>)<sup>−1/2</sup>, and 4−i−2−2+i = 0.
 
-We need the following sums. By Lemma 2.1(b), for all \(a\), and in the same way with \(a\) and \(j\) interchanged,
+We need the following sums. By Lemma 2.1(b), for all a, and in the same way with a and j interchanged,
 
-\[ \sum_j\|U_{aj}\|_{(0)}j^{-2}\le Ca^{-2},\qquad\sum_j\|U_{aj}\|_{(1)}j^{-2}\le Ca^{-1},\qquad\sum_j\|U_{aj}\|_{(0)}j^{-1}\le Ca^{-1}: \tag{2.5}\]
+```math
+\sum_j\|U_{aj}\|_{(0)}j^{-2}\le Ca^{-2},\qquad\sum_j\|U_{aj}\|_{(1)}j^{-2}\le Ca^{-1},\qquad\sum_j\|U_{aj}\|_{(0)}j^{-1}\le Ca^{-1}:\qquad(2.5)
+```
 
-consider separately \(j<\frac a2\), \(\frac a2\le j\le2a\) and \(j>2a\). (In the second sum the three parts are \(\le Ca^{-1}\), \(Ca^{-2}\log(2a)\), \(Ca^{-2}\).)
+consider separately j < a/2, a/2 ≤ j ≤ 2a and j > 2a. (In the second sum the three parts are ≤ Ca<sup>−1</sup>, Ca<sup>−2</sup> log(2a), Ca<sup>−2</sup>.)
 
-We insert \(\psi_j=\sum_aU_{aj}\varphi_a\). Let \(s(a)=\int_0^\pi\varphi_{a_1}\cdots\varphi_{a_{2p}}dx\); \(|s(a)|\le\pi\), and \(s(a)=0\) unless \(\pm a_1\pm\dots\pm a_{2p}=0\) for some choice of the signs, since a product of an even number of sines is a combination of the functions \(\cos(\pm a_1\pm\dots\pm a_{2p})x\). So, if \(s(a)\ne0\), each \(a_l\) is determined by the others up to \(2^{2p-1}\) possibilities, and \(a_l\ge a_1/(2p-1)\) for some \(l\ge2\).
+We insert ψ<sub>j</sub> = ∑<sub>a</sub> U<sub>aj</sub> φ<sub>a</sub>. Let s(a) = ∫<sub>0</sub><sup>π</sup> φ<sub>a<sub>1</sub></sub> ⋯φ<sub>a<sub>2p</sub></sub> dx; |s(a)| ≤ π, and s(a) = 0 unless ±a<sub>1</sub>±…±a<sub>2p</sub> = 0 for some choice of the signs, since a product of an even number of sines is a combination of the functions cos(±a<sub>1</sub>±…±a<sub>2p</sub>)x. So, if s(a) ≠ 0, each a<sub>l</sub> is determined by the others up to 2<sup>2p−1</sup> possibilities, and a<sub>l</sub> ≥ a<sub>1</sub>/(2p−1) for some l ≥ 2.
 
-\(i=0\): By (2.5) \(S_0(k)\le C\sum_{a_1}\|U_{a_1k}\|_{(0)}\sum_{a_2,\dots,a_{2p}}|s(a)|\prod_{l\ge2}a_l^{-2}\). The inner sum is at most \(Ca_1^{-2}\), and by (2.5) \(S_0(k)\le Ck^{-2}\).
+i = 0: By (2.5) $`S_0(k)\le C\sum_{a_1}\|U_{a_1k}\|_{(0)}\sum_{a_2,\dots,a_{2p}}|s(a)|\prod_{l\ge2}a_l^{-2}`$. The inner sum is at most Ca<sub>1</sub><sup>−2</sup>, and by (2.5) S<sub>0</sub>(k) ≤ Ck<sup>−2</sup>.
 
-\(i=1\): By (2.2) one factor is measured in \(\|\cdot\|_{(1)}\) and the others in \(\|\cdot\|_{(0)}\). (The derivatives \(\partial_{v_i}\psi_j\) belong to \(L^2(0,\pi)\) and the other factors are bounded functions, so the expansion of the differentiated factor in the \(\varphi_a\) may be inserted.) If this factor is \(\psi_k\), we get \(C\sum_{a_1}\|U_{a_1k}\|_{(1)}a_1^{-2}\le Ck^{-1}\). If it is \(\psi_{j_2}\), say, we get \(C\sum_{a_1}\|U_{a_1k}\|_{(0)}\,t(a_1)\) with \(t(a_1)=\sum_{a_2,\dots,a_{2p}}|s(a)|\,a_2^{-1}\prod_{l\ge3}a_l^{-2}\). In the terms with \(a_2\ge a_1/(2p-1)\) we sum over \(a_3,\dots,a_{2p}\), and in those with \(a_l\ge a_1/(2p-1)\), \(l\ge3\), we use \(a_2^{-1}\le1\) and \(\sum_{a\ge a_1/(2p-1)}a^{-2}\le Ca_1^{-1}\); in both cases \(a_2\) is determined by the others up to a bounded number of possibilities. So \(t(a_1)\le Ca_1^{-1}\), and by (2.5) the sum over \(a_1\) is at most \(Ck^{-1}\). ∎
+i = 1: By (2.2) one factor is measured in ‖·‖<sub>(1)</sub> and the others in ‖·‖<sub>(0)</sub>. (The derivatives ∂<sub>v<sub>i</sub></sub> ψ<sub>j</sub> belong to L<sup>2</sup>(0,π) and the other factors are bounded functions, so the expansion of the differentiated factor in the φ<sub>a</sub> may be inserted.) If this factor is ψ<sub>k</sub>, we get C ∑<sub>a<sub>1</sub></sub> ‖U<sub>a<sub>1</sub>k</sub>‖<sub>(1)</sub> a<sub>1</sub><sup>−2</sup> ≤ Ck<sup>−1</sup>. If it is ψ<sub>j<sub>2</sub></sub>, say, we get C ∑<sub>a<sub>1</sub></sub> ‖U<sub>a<sub>1</sub>k</sub>‖<sub>(0)</sub> t(a<sub>1</sub>) with $`t(a_1)=\sum_{a_2,\dots,a_{2p}}|s(a)|\,a_2^{-1}\prod_{l\ge3}a_l^{-2}`$. In the terms with a<sub>2</sub> ≥ a<sub>1</sub>/(2p−1) we sum over a<sub>3</sub>, …, a<sub>2p</sub>, and in those with a<sub>l</sub> ≥ a<sub>1</sub>/(2p−1), l ≥ 3, we use a<sub>2</sub><sup>−1</sup> ≤ 1 and ∑<sub>a≥a<sub>1</sub>/(2p−1)</sub> a<sup>−2</sup> ≤ Ca<sub>1</sub><sup>−1</sup>; in both cases a<sub>2</sub> is determined by the others up to a bounded number of possibilities. So t(a<sub>1</sub>) ≤ Ca<sub>1</sub><sup>−1</sup>, and by (2.5) the sum over a<sub>1</sub> is at most Ck<sup>−1</sup>. ∎
 
-In Lemma 2.2 the gain of the factor \(k^{-1}\) (for \(i=0\)) in comparison with the Schrödinger equation expresses that the nonlinearity of the wave equation is smoothing of order one in the variables \(q_j\).
+In Lemma 2.2 the gain of the factor k<sup>−1</sup> (for i = 0) in comparison with the Schrödinger equation expresses that the nonlinearity of the wave equation is smoothing of order one in the variables q<sub>j</sub>.
 
 ## 3. A normal form without small divisors
 
 ### 3.1 The statement
 
-\(N\) is fixed in this section, all constants are independent of \(N\). We use the notation of Section 2.2. The equations of a Hamiltonian \(H(q,\bar q)\) are \(\mathrm i\dot q_j=\partial_{\bar q_j}H\), \(-\mathrm i\dot{\bar q}_j=\partial_{q_j}H\), i.e. \(\dot x=\{x,H\}\) with
+N is fixed in this section, all constants are independent of N. We use the notation of Section 2.2. The equations of a Hamiltonian H(q,q̄) are $`\mathrm i\dot q_j=\partial_{\bar q_j}H`$, $`-\mathrm i\dot{\bar q}_j=\partial_{q_j}H`$, i.e. ẋ = {x,H} with
 
-\[ \{A,B\}=-\mathrm i\sum_j\bigl(\partial_{q_j}A\,\partial_{\bar q_j}B-\partial_{\bar q_j}A\,\partial_{q_j}B\bigr). \]
+```math
+\{A,B\}=-\mathrm i\sum_j\bigl(\partial_{q_j}A\,\partial_{\bar q_j}B-\partial_{\bar q_j}A\,\partial_{q_j}B\bigr).
+```
 
-For \(\gamma=(\alpha,\alpha')\) let
+For γ = (α,α′) let
 
-\[ p(\gamma)=\sum_jj(\alpha_j'-\alpha_j),\qquad D_\gamma=\sum_j(\alpha'_j-\alpha_j)\lambda_j,\qquad\{\mathcal N,q^\gamma\}=-\mathrm iD_\gamma q^\gamma\ \text{ for }\mathcal N=\sum_j\lambda_jq_j\bar q_j . \]
+```math
+p(\gamma)=\sum_jj(\alpha_j'-\alpha_j),\qquad D_\gamma=\sum_j(\alpha'_j-\alpha_j)\lambda_j,\qquad\{𝒩,q^\gamma\}=-\mathrm iD_\gamma q^\gamma\ \text{ for }𝒩=\sum_j\lambda_jq_j\bar q_j .
+```
 
-\(\gamma\) is called *fast* if \(|p(\gamma)|\ge\frac14|\gamma|\). By Lemma 2.1(a) \(|D_\gamma-p(\gamma)|\le\frac1{10}|\gamma|\). So for fast \(\gamma\)
+γ is called *fast* if |p(γ)| ≥ ¼|γ|. By Lemma 2.1(a) |D<sub>γ</sub>−p(γ)| ≤ ⅒|γ|. So for fast γ
 
-\[ \operatorname{sgn}D_\gamma=\operatorname{sgn}p(\gamma),\qquad|D_\gamma|\ge\tfrac12|p(\gamma)|\qquad\text{on }\mathcal V_N . \tag{3.1}\]
+```math
+\mathrm{sgn}\,D_\gamma=\mathrm{sgn}\,p(\gamma),\qquad|D_\gamma|\ge\tfrac12|p(\gamma)|\qquad\text{on }𝒱_N .\qquad(3.1)
+```
 
-We do not remove the fast monomials. The *normalization flow* of Treschev (see Section 9), which is a flow in the space of Hamiltonians, makes them small for large \(|p(\gamma)|\) already after the time \(1\), and this is all we need: *after the transformation the coefficients contain the factor \(e^{-|p(\gamma)|/4}\).*
+We do not remove the fast monomials. The *normalization flow* of Treschev (see Section 9), which is a flow in the space of Hamiltonians, makes them small for large |p(γ)| already after the time 1, and this is all we need: *after the transformation the coefficients contain the factor e<sup>−|p(γ)|/4</sup>.*
 
-**Proposition 3.1.** *There is an absolute constant \(\varepsilon_1>0\) such that the following holds for every \(\rho\ge1\). Let \(P=\sum_{|\gamma|\ge4}P_\gamma q^\gamma\) be a real series with coefficients in \(C^1(\mathcal V_N)\) and*
+**Proposition 3.1.** *There is an absolute constant ε<sub>1</sub> > 0 such that the following holds for every ρ ≥ 1. Let P = ∑<sub>|γ|≥4</sub> P<sub>γ</sub> q<sup>γ</sup> be a real series with coefficients in C<sup>1</sup>(𝒱<sub>N</sub>) and*
 
-\[ \max_{i=0,1}\ \sup_kk^{4-i}\sum_\gamma d_k(\gamma)\|P_\gamma\|_{(i)}\,\rho^{|\gamma|-2}\Pi(\gamma)^{-3/2}\le\varepsilon\le\varepsilon_1 . \tag{3.2}\]
+```math
+\max_{i=0,1}\ \sup_kk^{4-i}\sum_\gamma d_k(\gamma)\|P_\gamma\|_{(i)}\,\rho^{|\gamma|-2}\Pi(\gamma)^{-3/2}\le\varepsilon\le\varepsilon_1 .\qquad(3.2)
+```
 
-*Then there is for every \(v\in\mathcal V_N\) a real analytic symplectic map \(\Xi=\mathrm{id}+\xi\), defined on \(\{|q_j|,|\bar q_j|\le e^{-7}\rho j^{-3/2}\}\), such that \((\mathcal N+P)\circ\Xi=\mathcal N+P'\) with a real series \(P'=\sum_{|\gamma|\ge4}P'_\gamma q^\gamma\), and for \(i=0,1\), \(k\le N\)*
+*Then there is for every v ∈ 𝒱<sub>N</sub> a real analytic symplectic map Ξ = id+ξ, defined on {|q<sub>j</sub>|,|q̄<sub>j</sub>| ≤ e<sup>−7</sup>ρj<sup>−3/2</sup>}, such that (𝒩+P)∘Ξ = 𝒩+P′ with a real series P′ = ∑<sub>|γ|≥4</sub> P′<sub>γ</sub> q<sup>γ</sup>, and for i = 0, 1, k ≤ N*
 
-\[ k^{4-i}\sum_\gamma d_k(\gamma)\,\|P'_\gamma\|_{(i)}\,(e^{-6}\rho)^{|\gamma|-2}\,e^{|p(\gamma)|/4}\,\Pi(\gamma)^{-3/2}\le2\varepsilon , \tag{3.3}\]
+```math
+k^{4-i}\sum_\gamma d_k(\gamma)\,\|P'_\gamma\|_{(i)}\,(e^{-6}\rho)^{|\gamma|-2}\,e^{|p(\gamma)|/4}\,\Pi(\gamma)^{-3/2}\le2\varepsilon ,\qquad(3.3)
+```
 
-\[ \sum_\gamma\|\xi_{k,\gamma}\|_{(0)}\,(e^{-7}\rho)^{|\gamma|}\,\Pi(\gamma)^{-3/2}\le\rho\,\varepsilon\,k^{-5/2}, \tag{3.4}\]
+```math
+\sum_\gamma\|\xi_{k,\gamma}\|_{(0)}\,(e^{-7}\rho)^{|\gamma|}\,\Pi(\gamma)^{-3/2}\le\rho\,\varepsilon\,k^{-5/2},\qquad(3.4)
+```
 
-*where \(\xi_k=\sum_\gamma\xi_{k,\gamma}q^\gamma\) is the \(q_k\)-component of \(\xi\); the \(\bar q_k\)-component is obtained by complex conjugation.*
+*where ξ<sub>k</sub> = ∑<sub>γ</sub> ξ<sub>k,γ</sub> q<sup>γ</sup> is the q<sub>k</sub>-component of ξ; the q̄<sub>k</sub>-component is obtained by complex conjugation.*
 
 ### 3.2 The flow in the space of Hamiltonians
 
-*Proof of Proposition 3.1.* We look for a family \(P(t)=\sum_\gamma P_\gamma(t)q^\gamma\), \(0\le t\le1\), with \(P(0)=P\) and
+*Proof of Proposition 3.1.* We look for a family P(t) = ∑<sub>γ</sub> P<sub>γ</sub>(t)q<sup>γ</sup>, 0 ≤ t ≤ 1, with P(0) = P and
 
-\[ \frac d{dt}(\mathcal N+P(t))=\{\mathcal N+P(t),F(t)\},\qquad F(t)=-\mathrm i\sum_{\gamma\text{ fast}}\operatorname{sgn}(D_\gamma)P_\gamma(t)q^\gamma. \tag{3.5}\]
+```math
+\frac d{dt}(𝒩+P(t))=\{𝒩+P(t),F(t)\},\qquad F(t)=-\mathrm i\sum_{\gamma\text{ fast}}\,\mathrm{sgn}(D_\gamma)P_\gamma(t)q^\gamma.\qquad(3.5)
+```
 
-\(F(t)\) is real if \(P(t)\) is, since \(D_{(\alpha',\alpha)}=-D_{(\alpha,\alpha')}\). By (3.1) the signs do not depend on \(v\). As \(\{\mathcal N,F\}=-\sum_{\rm fast}|D_\gamma|P_\gamma q^\gamma\), (3.5) means
+F(t) is real if P(t) is, since D<sub>(α′,α)</sub> = −D<sub>(α,α′)</sub>. By (3.1) the signs do not depend on v. As {𝒩,F} = −∑<sub>fast</sub> |D<sub>γ</sub>|P<sub>γ</sub> q<sup>γ</sup>, (3.5) means
 
-\[ \frac d{dt}P_\gamma=-\mathbf 1_{\{\gamma\text{ fast}\}}|D_\gamma|P_\gamma+\{P,F\}_\gamma . \tag{3.6}\]
+```math
+\frac d{dt}P_\gamma=-𝟏_{\{\gamma\text{ fast}\}}|D_\gamma|P_\gamma+\{P,F\}_\gamma .\qquad(3.6)
+```
 
-All \(\gamma\) have \(|\gamma|\ge4\), and a bracket of monomials of degrees \(r_1,r_2\ge4\) has the degree \(r_1+r_2-2>\max(r_1,r_2)\). So for \(|\gamma|=r\) the bracket in (3.6) contains only finitely many coefficients, of degrees \(<r\), and (3.6) can be solved degree by degree: it is a linear equation for \(P_\gamma\) with a known inhomogeneity. The solutions are \(C^1\) functions of \(v\).
+All γ have |γ| ≥ 4, and a bracket of monomials of degrees r<sub>1</sub>, r<sub>2</sub> ≥ 4 has the degree r<sub>1</sub>+r<sub>2</sub>−2 > max(r<sub>1</sub>,r<sub>2</sub>). So for |γ| = r the bracket in (3.6) contains only finitely many coefficients, of degrees < r, and (3.6) can be solved degree by degree: it is a linear equation for P<sub>γ</sub> with a known inhomogeneity. The solutions are C<sup>1</sup> functions of v.
 
-*Estimate.* Let \(i\in\{0,1\}\), \(w_\gamma(t)=(e^{-6t}\rho)^{|\gamma|-2}e^{t|p(\gamma)|/4}\) and
+*Estimate.* Let i ∈ {0,1}, w<sub>γ</sub>(t) = (e<sup>−6t</sup> ρ)<sup>|γ|−2</sup> e<sup>t|p(γ)|/4</sup> and
 
-\[ \tilde P_\gamma=\sup_{0\le t\le1}w_\gamma(t)\|P_\gamma(t)\|_{(i)},\qquad\mathbf n_k(a)=k^{4-i}\sum_\gamma d_k(\gamma)\,a_\gamma\,\Pi(\gamma)^{-3/2},\quad\mathbf n(a)=\sup_k\mathbf n_k(a)\quad(a_\gamma\ge0). \]
+```math
+\tilde P_\gamma=\sup_{0\le t\le1}w_\gamma(t)\|P_\gamma(t)\|_{(i)},\qquad𝐧_k(a)=k^{4-i}\sum_\gamma d_k(\gamma)\,a_\gamma\,\Pi(\gamma)^{-3/2},\quad𝐧(a)=\sup_k𝐧_k(a)\quad(a_\gamma\ge0).
+```
 
-*Duhamel's formula.* For \(0\le s\le t\le1\) we have
+*Duhamel's formula.* For 0 ≤ s ≤ t ≤ 1 we have
 
-\[ w_\gamma(t)\,\bigl\|e^{-(t-s)|D_\gamma|\mathbf 1_{\rm fast}}\bigr\|_{(i)}\le e^{-(t-s)|\gamma|}\,w_\gamma(s). \tag{3.7}\]
+```math
+w_\gamma(t)\,\bigl\|e^{-(t-s)|D_\gamma|𝟏_{\rm fast}}\bigr\|_{(i)}\le e^{-(t-s)|\gamma|}\,w_\gamma(s).\qquad(3.7)
+```
 
-Indeed, let \(\tau=t-s\); note \(|\gamma|-2\ge\frac12|\gamma|\). If \(\gamma\) is not fast, then \(w_\gamma(t)/w_\gamma(s)\le e^{-3\tau|\gamma|+\tau|\gamma|/16}\). If \(\gamma\) is fast, then by (3.1) and \(\sum_i\sup|\partial_{\tilde v_i}D_\gamma|\le\frac{17}{16}|\gamma|\) (Lemma 2.1(a)) the norm of the exponential is at most \(e^{-\tau|p(\gamma)|/2}(1+2\tau|\gamma|)\), and the left side divided by \(w_\gamma(s)\) is at most \(e^{-3\tau|\gamma|+\tau|p|/4-\tau|p|/2}(1+2\tau|\gamma|)\le e^{-3\tau|\gamma|+2\tau|\gamma|}\).
+Indeed, let τ = t−s; note |γ|−2 ≥ ½|γ|. If γ is not fast, then w<sub>γ</sub>(t)/w<sub>γ</sub>(s) ≤ e<sup>−3τ|γ|+τ|γ|/16</sup>. If γ is fast, then by (3.1) and $`\sum_i\sup|\partial_{\tilde v_i}D_\gamma|\le\frac{17}{16}|\gamma|`$ (Lemma 2.1(a)) the norm of the exponential is at most e<sup>−τ|p(γ)|/2</sup>(1+2τ|γ|), and the left side divided by w<sub>γ</sub>(s) is at most e<sup>−3τ|γ|+τ|p|/4−τ|p|/2</sup>(1+2τ|γ|) ≤ e<sup>−3τ|γ|+2τ|γ|</sup>.
 
-If \(q^{\gamma'}\) contains \(q_l\) and \(q^{\gamma''}\) contains \(\bar q_l\) (or conversely) and \(q^\gamma=q^{\gamma'}q^{\gamma''}/(q_l\bar q_l)\), then \(|\gamma|-2=(|\gamma'|-2)+(|\gamma''|-2)\), \(p(\gamma)=p(\gamma')+p(\gamma'')\), so \(w_\gamma(s)\le w_{\gamma'}(s)w_{\gamma''}(s)\). The coefficient of \(q^\gamma\) in \(\{q^{\gamma'},q^{\gamma''}\}\) which comes from the index \(l\) in the bracket is at most \(d_l(\gamma')d_l(\gamma'')\) in absolute value. As \(\|F_\gamma\|_{(i)}\le\|P_\gamma\|_{(i)}\), (3.6), (3.7) and \(\int_0^te^{-(t-s)|\gamma|}ds\le|\gamma|^{-1}\) imply
+If q<sup>γ′</sup> contains q<sub>l</sub> and q<sup>γ″</sup> contains q̄<sub>l</sub> (or conversely) and q<sup>γ</sup> = q<sup>γ′</sup> q<sup>γ″</sup>/(q<sub>l</sub> q̄<sub>l</sub>), then |γ|−2 = (|γ′|−2)+(|γ″|−2), p(γ) = p(γ′)+p(γ″), so w<sub>γ</sub>(s) ≤ w<sub>γ′</sub>(s)w<sub>γ″</sub>(s). The coefficient of q<sup>γ</sup> in {q<sup>γ′</sup>,q<sup>γ″</sup>} which comes from the index l in the bracket is at most d<sub>l</sub>(γ′)d<sub>l</sub>(γ″) in absolute value. As ‖F<sub>γ</sub>‖<sub>(i)</sub> ≤ ‖P<sub>γ</sub>‖<sub>(i)</sub>, (3.6), (3.7) and ∫<sub>0</sub><sup>t</sup> e<sup>−(t−s)|γ|</sup> ds ≤ |γ|<sup>−1</sup> imply
 
-\[ \tilde P_\gamma\le\rho^{|\gamma|-2}\|P_\gamma\|_{(i)}+\frac1{|\gamma|}\sum_l\ \sum_{\gamma',\gamma''}d_l(\gamma')d_l(\gamma'')\,\tilde P_{\gamma'}\tilde P_{\gamma''}, \tag{3.8}\]
+```math
+\tilde P_\gamma\le\rho^{|\gamma|-2}\|P_\gamma\|_{(i)}+\frac1{|\gamma|}\sum_l\ \sum_{\gamma',\gamma''}d_l(\gamma')d_l(\gamma'')\,\tilde P_{\gamma'}\tilde P_{\gamma''},\qquad(3.8)
+```
 
-where the inner sum is over the pairs which produce \(\gamma\) by removing \(q_l\bar q_l\).
+where the inner sum is over the pairs which produce γ by removing q<sub>l</sub> q̄<sub>l</sub>.
 
-*Summation.* For \(r\ge2\) let \(u_r=\mathbf n(\tilde P\mathbf 1_{\{|\gamma|\le r\}})\), so \(u_2=0\). We insert (3.8) into the definition of \(\mathbf n_k\). In (3.8) we have \(\Pi(\gamma)^{-3/2}=\Pi(\gamma')^{-3/2}\Pi(\gamma'')^{-3/2}l^3\), \(d_k(\gamma)\le d_k(\gamma')+d_k(\gamma'')\) and \(|\gamma|=|\gamma'|+|\gamma''|-2\), so \(|\gamma'|,|\gamma''|\le|\gamma|-2\). In the terms with \(d_k(\gamma')\) we sum first over \(\gamma''\): since \(4-i\ge3\),
+*Summation.* For r ≥ 2 let u<sub>r</sub> = 𝐧(P̃𝟏<sub>{|γ|≤r}</sub>), so u<sub>2</sub> = 0. We insert (3.8) into the definition of 𝐧<sub>k</sub>. In (3.8) we have Π(γ)<sup>−3/2</sup> = Π(γ′)<sup>−3/2</sup> Π(γ″)<sup>−3/2</sup> l<sup>3</sup>, d<sub>k</sub>(γ) ≤ d<sub>k</sub>(γ′)+d<sub>k</sub>(γ″) and |γ| = |γ′|+|γ″|−2, so |γ′|, |γ″| ≤ |γ|−2. In the terms with d<sub>k</sub>(γ′) we sum first over γ″: since 4−i ≥ 3,
 
-\[ \sum_{|\gamma''|\le r-2}l^3d_l(\gamma'')\tilde P_{\gamma''}\Pi(\gamma'')^{-3/2}\le l^{3-(4-i)}\,u_{r-2}\le u_{r-2}, \]
+```math
+\sum_{|\gamma''|\le r-2}l^3d_l(\gamma'')\tilde P_{\gamma''}\Pi(\gamma'')^{-3/2}\le l^{3-(4-i)}\,u_{r-2}\le u_{r-2},
+```
 
-then over \(l\), using \(\sum_ld_l(\gamma')=|\gamma'|\le|\gamma|\), and then over \(\gamma'\). In the terms with \(d_k(\gamma'')\) the roles are interchanged. The result is
+then over l, using ∑<sub>l</sub> d<sub>l</sub>(γ′) = |γ′| ≤ |γ|, and then over γ′. In the terms with d<sub>k</sub>(γ″) the roles are interchanged. The result is
 
-\[ u_r\le\varepsilon+2u_{r-2}^2\qquad(r\ge4). \]
+```math
+u_r\le\varepsilon+2u_{r-2}^2\qquad(r\ge4).
+```
 
-By induction \(u_r\le2\varepsilon\) for all \(r\), if \(\varepsilon\le\frac18\). For \(r\to\infty\) and \(t=1\) this is (3.3) with \(P'=P(1)\).
+By induction u<sub>r</sub> ≤ 2ε for all r, if ε ≤ ⅛. For r → ∞ and t = 1 this is (3.3) with P′ = P(1).
 
 ### 3.3 The transformation
 
-By (3.3), which holds for all \(t\in[0,1]\) with \(w_\gamma(t)\ge(e^{-6}\rho)^{|\gamma|-2}\) in place of the weight, the series \(P(t)\) and \(F(t)\) converge for \(|q_j|,|\bar q_j|\le e^{-6}\rho j^{-3/2}\). Let \(r_0=e^{-6}\rho\) and \(R=e^{-7}\rho\). For power series \(f=\sum_\gamma f_\gamma q^\gamma\) (for fixed \(v\), or with \(\|f_\gamma\|=\|f_\gamma\|_{(0)}\)) let \(|f|_R=\sum_\gamma\|f_\gamma\|R^{|\gamma|}\Pi(\gamma)^{-3/2}\); this norm is submultiplicative, and \(|q_j|_R=Rj^{-3/2}\). Let \(X_k(t)=-\mathrm i\partial_{\bar q_k}F(t)\), \(\bar X_k(t)=\mathrm i\partial_{q_k}F(t)\). If \(\eta=(\eta_j,\bar\eta_j)\) are power series with \(|q_j+\eta_j|_R,|\bar q_j+\bar\eta_j|_R\le r_0j^{-3/2}\), then by (3.3) with \(i=0\)
+By (3.3), which holds for all t ∈ [0,1] with w<sub>γ</sub>(t) ≥ (e<sup>−6</sup>ρ)<sup>|γ|−2</sup> in place of the weight, the series P(t) and F(t) converge for |q<sub>j</sub>|, |q̄<sub>j</sub>| ≤ e<sup>−6</sup>ρj<sup>−3/2</sup>. Let r<sub>0</sub> = e<sup>−6</sup>ρ and R = e<sup>−7</sup>ρ. For power series f = ∑<sub>γ</sub> f<sub>γ</sub> q<sup>γ</sup> (for fixed v, or with ‖f<sub>γ</sub>‖ = ‖f<sub>γ</sub>‖<sub>(0)</sub>) let |f|<sub>R</sub> = ∑<sub>γ</sub> ‖f<sub>γ</sub>‖R<sup>|γ|</sup> Π(γ)<sup>−3/2</sup>; this norm is submultiplicative, and |q<sub>j</sub>|<sub>R</sub> = Rj<sup>−3/2</sup>. Let $`X_k(t)=-\mathrm i\partial_{\bar q_k}F(t)`$, $`\bar X_k(t)=\mathrm i\partial_{q_k}F(t)`$. If η = (η<sub>j</sub>,η̄<sub>j</sub>) are power series with |q<sub>j</sub>+η<sub>j</sub>|<sub>R</sub>, |q̄<sub>j</sub>+η̄<sub>j</sub>|<sub>R</sub> ≤ r<sub>0</sub>j<sup>−3/2</sup>, then by (3.3) with i = 0
 
-\[ |X_k(t)\circ(\mathrm{id}+\eta)|_R\le\sum_\gamma d_k(\gamma)\|F_\gamma(t)\|r_0^{|\gamma|-1}\Pi(\gamma)^{-3/2}k^{3/2}\le2\varepsilon r_0k^{-5/2}, \tag{3.9}\]
+```math
+|X_k(t)\circ(\mathrm{id}+\eta)|_R\le\sum_\gamma d_k(\gamma)\|F_\gamma(t)\|r_0^{|\gamma|-1}\Pi(\gamma)^{-3/2}k^{3/2}\le2\varepsilon r_0k^{-5/2},\qquad(3.9)
+```
 
-and the same for \(\bar X_k\). If \(\sup_jj^{3/2}|\eta_j|_R\le R\) and the same holds for \(\bar\eta_j\) and for a second family \(\eta'\), then, since \(2R=\frac2er_0\) and \(|\gamma|(2/e)^{|\gamma|-2}\le C\), the same estimate gives \(|X_k\circ(\mathrm{id}+\eta)-X_k\circ(\mathrm{id}+\eta')|_R\le C\varepsilon k^{-5/2}\sup_jj^{3/2}\max(|\eta_j-\eta'_j|_R,|\bar\eta_j-\bar\eta_j'|_R)\). Hence for \(\varepsilon\le\varepsilon_1\) the integral equation
+and the same for X̄<sub>k</sub>. If sup<sub>j</sub> j<sup>3/2</sup>|η<sub>j</sub>|<sub>R</sub> ≤ R and the same holds for η̄<sub>j</sub> and for a second family η′, then, since $`2R=\frac2er_0`$ and |γ|(2/e)<sup>|γ|−2</sup> ≤ C, the same estimate gives $`|X_k\circ(\mathrm{id}+\eta)-X_k\circ(\mathrm{id}+\eta')|_R\le C\varepsilon k^{-5/2}\sup_jj^{3/2}\max(|\eta_j-\eta'_j|_R,|\bar\eta_j-\bar\eta_j'|_R)`$. Hence for ε ≤ ε<sub>1</sub> the integral equation
 
-\[ x(\tau)=\mathrm{id}+\int_\tau^1X_{F(s)}(x(s))\,ds,\qquad0\le\tau\le1, \]
+```math
+x(\tau)=\mathrm{id}+\int_\tau^1X_{F(s)}(x(s))\,ds,\qquad0\le\tau\le1,
+```
 
-has a unique solution \(x(\tau)=\mathrm{id}+\eta(\tau)\) with \(|\eta_k(\tau)|_R,|\bar\eta_k(\tau)|_R\le2\varepsilon r_0k^{-5/2}\) (contraction principle; \(2\varepsilon r_0\le R\)). It solves \(\frac{dx}{d\tau}=-X_{F(\tau)}(x)\), \(x(1)=\mathrm{id}\). We put \(\Xi=x(0)\); this gives (3.4). \(\Xi\) is symplectic as the solution map of Hamiltonian equations (with a Hamiltonian which depends on time), and it is real. Finally
+has a unique solution x(τ) = id+η(τ) with |η<sub>k</sub>(τ)|<sub>R</sub>, |η̄<sub>k</sub>(τ)|<sub>R</sub> ≤ 2εr<sub>0</sub>k<sup>−5/2</sup> (contraction principle; 2εr<sub>0</sub> ≤ R). It solves $`\frac{dx}{d\tau}=-X_{F(\tau)}(x)`$, x(1) = id. We put Ξ = x(0); this gives (3.4). Ξ is symplectic as the solution map of Hamiltonian equations (with a Hamiltonian which depends on time), and it is real. Finally
 
-\[ \frac d{d\tau}\Bigl[(\mathcal N+P(\tau))(x(\tau))\Bigr]=\{\mathcal N+P(\tau),F(\tau)\}(x(\tau))-\{\mathcal N+P(\tau),F(\tau)\}(x(\tau))=0, \]
+```math
+\frac d{d\tau}\Bigl[(𝒩+P(\tau))(x(\tau))\Bigr]=\{𝒩+P(\tau),F(\tau)\}(x(\tau))-\{𝒩+P(\tau),F(\tau)\}(x(\tau))=0,
+```
 
-so \((\mathcal N+P(0))(\Xi(q))=(\mathcal N+P(1))(q)\). ∎
+so (𝒩+P(0))(Ξ(q)) = (𝒩+P(1))(q). ∎
 
-*Remark.* The equation (3.5) is the one of Treschev's normalization flow, restricted to the fast monomials: \(\frac{dH}{dt}=\{H,F\}\), where \(F\) is chosen such that the linear part of the equation damps each fast monomial by the factor \(e^{-t|D_\gamma|}\). In finite dimension the flow is considered for \(t\to\infty\), and the domain shrinks. Here a fixed time is sufficient. (A complete elimination of the fast terms by infinitely many steps would be the more usual way, but brackets of slow and fast terms reproduce fast terms with an unbounded number of factors, and we do not know whether it converges.) Terms with \(|p(\gamma)|\) of order one, which remain, are harmless for the KAM theorem of Section 4: their divisors are not small, or are treated there like the others.
+*Remark.* The equation (3.5) is the one of Treschev's normalization flow, restricted to the fast monomials: $`\frac{dH}{dt}=\{H,F\}`$, where F is chosen such that the linear part of the equation damps each fast monomial by the factor e<sup>−t|D<sub>γ</sub>|</sup>. In finite dimension the flow is considered for t → ∞, and the domain shrinks. Here a fixed time is sufficient. (A complete elimination of the fast terms by infinitely many steps would be the more usual way, but brackets of slow and fast terms reproduce fast terms with an unbounded number of factors, and we do not know whether it converges.) Terms with |p(γ)| of order one, which remain, are harmless for the KAM theorem of Section 4: their divisors are not small, or are treated there like the others.
 
 ## 4. A KAM theorem with classes of indices
 
-This section is independent of Sections 2 and 3. Throughout it \(s=\frac1{1000}\), \(\Lambda=\{1,\dots,N\}\), \(I_j>0\) for \(j\in\Lambda\). \(C\) denotes absolute constants, which may change from line to line.
+This section is independent of Sections 2 and 3. Throughout it s = 1/1000, Λ = {1,…,N}, I<sub>j</sub> > 0 for j ∈ Λ. C denotes absolute constants, which may change from line to line.
 
 ### 4.1 Monomials
 
-Let \(0<\varsigma\le1\) (the *scale*). The phase space is \(\mathbb C^{2N}\) with the independent variables \(z_j,\bar z_j\) \((j\in\Lambda)\); a point is called *real* if \(\bar z_j\) is the complex conjugate of \(z_j\) for all \(j\). We put
+Let 0 < ς ≤ 1 (the *scale*). The phase space is ℂ<sup>2N</sup> with the independent variables z<sub>j</sub>, z̄<sub>j</sub> (j ∈ Λ); a point is called *real* if z̄<sub>j</sub> is the complex conjugate of z<sub>j</sub> for all j. We put
 
-\[ y_j=\varsigma^{-1}(z_j\bar z_j-1),\qquad\{F,G\}=\sum_{k\in\Lambda}\frac{\mathrm i\varsigma}{I_k}\bigl(\partial_{z_k}F\,\partial_{\bar z_k}G-\partial_{\bar z_k}F\,\partial_{z_k}G\bigr). \tag{4.1}\]
+```math
+y_j=\varsigma^{-1}(z_j\bar z_j-1),\qquad\{F,G\}=\sum_{k\in\Lambda}\frac{\mathrm i\varsigma}{I_k}\bigl(\partial_{z_k}F\,\partial_{\bar z_k}G-\partial_{\bar z_k}F\,\partial_{z_k}G\bigr).\qquad(4.1)
+```
 
-The Hamiltonian equations of \(F\) are \(\dot x=\{x,F\}\), \(x\) any function on the phase space. In the coordinates \((\theta,y)\) given by \(z_j=(1+\varsigma y_j)^{1/2}e^{\mathrm i\theta_j}\), \(\bar z_j=(1+\varsigma y_j)^{1/2}e^{-\mathrm i\theta_j}\) we have \(\{F,G\}=\sum_kI_k^{-1}(\partial_{\theta_k}F\partial_{y_k}G-\partial_{y_k}F\partial_{\theta_k}G)\), so that these are the equations \(\dot\theta_k=I_k^{-1}\partial_{y_k}F\), \(\dot y_k=-I_k^{-1}\partial_{\theta_k}F\). We do not use the angles in the proof, because monomials in \(z,\bar z\) are better adapted to high modes.
+The Hamiltonian equations of F are ẋ = {x,F}, x any function on the phase space. In the coordinates (θ,y) given by $`z_j=(1+\varsigma y_j)^{1/2}e^{\mathrm i\theta_j}`$, $`\bar z_j=(1+\varsigma y_j)^{1/2}e^{-\mathrm i\theta_j}`$ we have $`\{F,G\}=\sum_kI_k^{-1}(\partial_{\theta_k}F\partial_{y_k}G-\partial_{y_k}F\partial_{\theta_k}G)`$, so that these are the equations θ̇<sub>k</sub> = I<sub>k</sub><sup>−1</sup>∂<sub>y<sub>k</sub></sub> F, ẏ<sub>k</sub> = −I<sub>k</sub><sup>−1</sup>∂<sub>θ<sub>k</sub></sub> F. We do not use the angles in the proof, because monomials in z, z̄ are better adapted to high modes.
 
-For \(\mu=(l,m)\in\mathbb Z^\Lambda\times\mathbb N_0^\Lambda\) let
+For μ = (l,m) ∈ ℤ<sup>Λ</sup>×ℕ<sub>0</sub><sup>Λ</sup> let
 
-\[ e_\mu=z^{(l)}y^m,\quad z^{(l)}=\prod_{l_j>0}z_j^{l_j}\prod_{l_j<0}\bar z_j^{|l_j|},\qquad d_j(\mu)=|l_j|+2m_j,\quad|\mu|=\sum_jd_j(\mu),\quad\operatorname{supp}\mu=\{j:d_j(\mu)\ge1\}. \]
+```math
+e_\mu=z^{(l)}y^m,\quad z^{(l)}=\prod_{l_j>0}z_j^{l_j}\prod_{l_j<0}\bar z_j^{|l_j|},\qquad d_j(\mu)=|l_j|+2m_j,\quad|\mu|=\sum_jd_j(\mu),\quad\mathrm{supp}\,\mu=\{j:d_j(\mu)\ge1\}.
+```
 
-\(l\) is the *charge vector* of \(e_\mu\); \(|l|=\sum_j|l_j|\), \(|m|=\sum_jm_j\). For \(a,b\in\mathbb N_0\) we have \(z_j^a\bar z_j^b=z_j^{(a-b)}(1+\varsigma y_j)^{\min(a,b)}\) (\(z^{(r)}=\bar z^{|r|}\) for \(r<0\)). Hence every polynomial in \(z,\bar z\) is a linear combination of the \(e_\mu\), and
+l is the *charge vector* of e<sub>μ</sub>; |l| = ∑<sub>j</sub> |l<sub>j</sub>|, |m| = ∑<sub>j</sub> m<sub>j</sub>. For a, b ∈ ℕ<sub>0</sub> we have z<sub>j</sub><sup>a</sup> z̄<sub>j</sub><sup>b</sup> = z<sub>j</sub><sup>(a−b)</sup>(1+ςy<sub>j</sub>)<sup>min(a,b)</sup> (z<sup>(r)</sup> = z̄<sup>|r|</sup> for r < 0). Hence every polynomial in z, z̄ is a linear combination of the e<sub>μ</sub>, and
 
-\[ e_\mu e_{\mu'}=z^{(l+l')}\,y^{m+m'}\prod_j(1+\varsigma y_j)^{c_j},\qquad c_j=\tfrac12\bigl(|l_j|+|l_j'|-|l_j+l_j'|\bigr). \tag{4.2}\]
+```math
+e_\mu e_{\mu'}=z^{(l+l')}\,y^{m+m'}\prod_j(1+\varsigma y_j)^{c_j},\qquad c_j=\tfrac12\bigl(|l_j|+|l_j'|-|l_j+l_j'|\bigr).\qquad(4.2)
+```
 
-With the unit vectors \(\mathbf e_k\) and \(l_k^\pm=\max(\pm l_k,0)\) we have
+With the unit vectors 𝐞<sub>k</sub> and l<sub>k</sub><sup>±</sup> = max(±l<sub>k</sub>,0) we have
 
-\[ \{y_k,e_\mu\}=-\frac{\mathrm i}{I_k}l_ke_\mu,\qquad\{z_k,e_\mu\}=\frac{\mathrm i}{I_k}\bigl(m_kz_k\,e_{l,m-\mathbf e_k}+\varsigma l_k^-\,e_{l+\mathbf e_k,m}\bigr),\qquad\{\bar z_k,e_\mu\}=-\frac{\mathrm i}{I_k}\bigl(m_k\bar z_k\,e_{l,m-\mathbf e_k}+\varsigma l_k^+\,e_{l-\mathbf e_k,m}\bigr). \tag{4.3}\]
+```math
+\{y_k,e_\mu\}=-\frac{\mathrm i}{I_k}l_ke_\mu,\qquad\{z_k,e_\mu\}=\frac{\mathrm i}{I_k}\bigl(m_kz_k\,e_{l,m-𝐞_k}+\varsigma l_k^-\,e_{l+𝐞_k,m}\bigr),\qquad\{\bar z_k,e_\mu\}=-\frac{\mathrm i}{I_k}\bigl(m_k\bar z_k\,e_{l,m-𝐞_k}+\varsigma l_k^+\,e_{l-𝐞_k,m}\bigr).\qquad(4.3)
+```
 
-*Series.* We consider series \(F=\sum_\mu F_\mu e_\mu\). The coefficients \(F_\mu\) are elements of a commutative Banach algebra \(\mathcal A\) of continuous functions of a parameter, whose norm satisfies \(\|f\|\ge\sup|f|\), \(\|fh\|\le\|f\|\|h\|\), \(\|1\|=1\) (numbers, or functions on a box; see Section 4.4). \(F\) is *real* if \(F_{-l,m}=\overline{F_{l,m}}\); then \(F\) is real at real points. If the series converges absolutely on a set \(\{|z_j|,|\bar z_j|\le1+\epsilon,\ |y_j|\le\epsilon\}\), then the coefficients are determined by the function \(F\): insert \(z_j=(1+\varsigma y_j)^{1/2}e^{\mathrm i\theta_j}\), \(\bar z_j=(1+\varsigma y_j)^{1/2}e^{-\mathrm i\theta_j}\); the \(l\)-th Fourier coefficient with respect to \(\theta\) is \(\prod_j(1+\varsigma y_j)^{|l_j|/2}\sum_mF_{l,m}y^m\).
+*Series.* We consider series F = ∑<sub>μ</sub> F<sub>μ</sub> e<sub>μ</sub>. The coefficients F<sub>μ</sub> are elements of a commutative Banach algebra 𝒜 of continuous functions of a parameter, whose norm satisfies ‖f‖ ≥ sup|f|, ‖fh‖ ≤ ‖f‖‖h‖, ‖1‖ = 1 (numbers, or functions on a box; see Section 4.4). F is *real* if $`F_{-l,m}=\overline{F_{l,m}}`$; then F is real at real points. If the series converges absolutely on a set {|z<sub>j</sub>|,|z̄<sub>j</sub>| ≤ 1+ϵ, |y<sub>j</sub>| ≤ ϵ}, then the coefficients are determined by the function F: insert $`z_j=(1+\varsigma y_j)^{1/2}e^{\mathrm i\theta_j}`$, $`\bar z_j=(1+\varsigma y_j)^{1/2}e^{-\mathrm i\theta_j}`$; the l-th Fourier coefficient with respect to θ is ∏<sub>j</sub> (1+ςy<sub>j</sub>)<sup>|l<sub>j</sub>|/2</sup> ∑<sub>m</sub> F<sub>l,m</sub> y<sup>m</sup>.
 
 ### 4.2 Classes, weights and norms
 
-*Classes.* Let \(\mathcal C\) be an abelian group and \(c:\mathbb Z^\Lambda\to\mathcal C\) a homomorphism; the *class* of \(\mu=(l,m)\) and of \(e_\mu\) is \(c(\mu)=c(l)\). For *class functions* \(u,u':\mathcal C\to[0,\infty]\) let \((u*u')(c)=\sum_{c'\in\mathcal C}u(c')u'(c-c')\); \(u^{*q}\) is the \(q\)-fold convolution, \(u^{*0}=\mathbf 1_{\{0\}}\). Inequalities between class functions are meant pointwise. Let \(g:\mathcal C\to[1,\infty)\) with \(g(0)=1\), \(g(c+c')\le g(c)g(c')\), and
+*Classes.* Let 𝒞 be an abelian group and c: ℤ<sup>Λ</sup> → 𝒞 a homomorphism; the *class* of μ = (l,m) and of e<sub>μ</sub> is c(μ) = c(l). For *class functions* u, u′: 𝒞 → [0,∞] let (u\*u′)(c) = ∑<sub>c′∈𝒞</sub> u(c′)u′(c−c′); u<sup>\*q</sup> is the q-fold convolution, u<sup>\*0</sup> = 𝟏<sub>{0}</sub>. Inequalities between class functions are meant pointwise. Let g: 𝒞 → [1,∞) with g(0) = 1, g(c+c′) ≤ g(c)g(c′), and
 
-\[ \|u\|_g=\sum_{c\in\mathcal C}g(c)u(c),\qquad\text{so that}\quad\|u*u'\|_g\le\|u\|_g\|u'\|_g. \]
+```math
+\|u\|_g=\sum_{c\in𝒞}g(c)u(c),\qquad\text{so that}\quad\|u*u'\|_g\le\|u\|_g\|u'\|_g.
+```
 
-*Weights.* Let \(\beta_j\ge1\) \((j\in\Lambda)\), \(\frac12\le\sigma\le1\), \(w_\sigma(\mu)=\prod_j(e^\sigma\beta_j)^{s\,d_j(\mu)}\). We always assume
+*Weights.* Let β<sub>j</sub> ≥ 1 (j ∈ Λ), ½ ≤ σ ≤ 1, w<sub>σ</sub>(μ) = ∏<sub>j</sub> (e<sup>σ</sup> β<sub>j</sub>)<sup>sd<sub>j</sub>(μ)</sup>. We always assume
 
-\[ \varsigma^s\le1-e^{-s}. \tag{4.4}\]
+```math
+\varsigma^s\le1-e^{-s}.\qquad(4.4)
+```
 
-**Lemma 4.1.** *If \(e_\mu e_{\mu'}=\sum_\lambda a_\lambda e_\lambda\), then \(a_\lambda\ge0\), \(\operatorname{supp}\lambda\subset\operatorname{supp}\mu\cup\operatorname{supp}\mu'\) and \(c(\lambda)=c(\mu)+c(\mu')\) if \(a_\lambda\ne0\), and \(\sum_\lambda a_\lambda^sw_\sigma(\lambda)\le w_\sigma(\mu)w_\sigma(\mu')\).*
+**Lemma 4.1.** *If e<sub>μ</sub> e<sub>μ′</sub> = ∑<sub>λ</sub> a<sub>λ</sub> e<sub>λ</sub>, then a<sub>λ</sub> ≥ 0, supp λ ⊂ supp μ∪supp μ′ and c(λ) = c(μ)+c(μ′) if a<sub>λ</sub> ≠ 0, and ∑<sub>λ</sub> a<sub>λ</sub><sup>s</sup> w<sub>σ</sub>(λ) ≤ w<sub>σ</sub>(μ)w<sub>σ</sub>(μ′).*
 
-*Proof.* The first assertions follow from (4.2). Let \(E_j=e^\sigma\beta_j\ge e^{1/2}\). As \(\binom cq^s\le\binom cq\), the sum is at most \(\prod_jE_j^{s(|l_j+l_j'|+2m_j+2m_j')}(1+\varsigma^sE_j^{2s})^{c_j}\). By (4.4) \(E_j^{-2s}+\varsigma^s\le e^{-s}+\varsigma^s\le1\), so \(1+\varsigma^sE_j^{2s}\le E_j^{2s}\), and \(|l_j+l_j'|+2c_j=|l_j|+|l_j'|\). ∎
+*Proof.* The first assertions follow from (4.2). Let E<sub>j</sub> = e<sup>σ</sup> β<sub>j</sub> ≥ e<sup>1/2</sup>. As $`\binom cq^s\le\binom cq`$, the sum is at most $`\prod_jE_j^{s(|l_j+l_j'|+2m_j+2m_j')}(1+\varsigma^sE_j^{2s})^{c_j}`$. By (4.4) E<sub>j</sub><sup>−2s</sup>+ς<sup>s</sup> ≤ e<sup>−s</sup>+ς<sup>s</sup> ≤ 1, so 1 + ς<sup>s</sup> E<sub>j</sub><sup>2s</sup> ≤ E<sub>j</sub><sup>2s</sup>, and |l<sub>j</sub>+l<sub>j</sub>′|+2c<sub>j</sub> = |l<sub>j</sub>|+|l<sub>j</sub>′|. ∎
 
-For \(A\subset\Lambda\) let \(W_k(A)=\max_{j\in A\cup\{k\}}(I_k/I_j)^{s/2}\ge1\), \(W_k(\mu)=W_k(\operatorname{supp}\mu)\). \(W_k(A)\) is nondecreasing in \(A\), and since \(I_k/I_j=(I_k/I_i)(I_i/I_j)\),
+For A ⊂ Λ let W<sub>k</sub>(A) = max<sub>j∈A∪{k}</sub> (I<sub>k</sub>/I<sub>j</sub>)<sup>s/2</sup> ≥ 1, W<sub>k</sub>(μ) = W<sub>k</sub>(supp μ). W<sub>k</sub>(A) is nondecreasing in A, and since I<sub>k</sub>/I<sub>j</sub> = (I<sub>k</sub>/I<sub>i</sub>)(I<sub>i</sub>/I<sub>j</sub>),
 
-\[ W_k(A\cup A')\le W_k(A)W_i(A')\qquad\text{if }i\in A\cup\{k\}. \tag{4.5}\]
+```math
+W_k(A\cup A')\le W_k(A)W_i(A')\qquad\text{if }i\in A\cup\{k\}.\qquad(4.5)
+```
 
-*Families.* Let \(\mathcal X=\{z_k,\bar z_k,y_k:k\in\Lambda\}\). To \(x\in\mathcal X\) belong the *site* \(k(x)=k\), the *degree* \(d_x=1,1,2\) and the charge vector \(l_x=\mathbf e_k,-\mathbf e_k,0\) for \(x=z_k,\bar z_k,y_k\). Every monomial \(e_\mu\) is a product of \(\sum_j(|l_j|+m_j)\le|\mu|\) factors from \(\mathcal X\). Let \(\varkappa_k\ge1\) \((k\in\Lambda)\) be given. For a family \(w=(w_x)_{x\in\mathcal X}\) of series \(w_x=\sum_\mu w_{x,\mu}e_\mu\) and for a Hamiltonian \(G=\sum_\mu G_\mu e_\mu\) we define the class functions
+*Families.* Let 𝒳 = {z<sub>k</sub>,z̄<sub>k</sub>,y<sub>k</sub>: k ∈ Λ}. To x ∈ 𝒳 belong the *site* k(x) = k, the *degree* d<sub>x</sub> = 1, 1, 2 and the charge vector l<sub>x</sub> = 𝐞<sub>k</sub>, −𝐞<sub>k</sub>, 0 for x = z<sub>k</sub>, z̄<sub>k</sub>, y<sub>k</sub>. Every monomial e<sub>μ</sub> is a product of ∑<sub>j</sub> (|l<sub>j</sub>|+m<sub>j</sub>) ≤ |μ| factors from 𝒳. Let ϰ<sub>k</sub> ≥ 1 (k ∈ Λ) be given. For a family w = (w<sub>x</sub>)<sub>x∈𝒳</sub> of series w<sub>x</sub> = ∑<sub>μ</sub> w<sub>x,μ</sub> e<sub>μ</sub> and for a Hamiltonian G = ∑<sub>μ</sub> G<sub>μ</sub> e<sub>μ</sub> we define the class functions
 
-\[ [w]_\sigma(c)=\sup_{x\in\mathcal X}\varkappa_k^s\beta_k^{-sd_x}\sum_{\mu:\,c(\mu)-c(l_x)=c}W_k(\mu)\|w_{x,\mu}\|^sw_\sigma(\mu)\quad(k=k(x)), \]
+```math
+[w]_\sigma(c)=\sup_{x\in𝒳}\varkappa_k^s\beta_k^{-sd_x}\sum_{\mu:\,c(\mu)-c(l_x)=c}W_k(\mu)\|w_{x,\mu}\|^sw_\sigma(\mu)\quad(k=k(x)),
+```
 
-\[ [\![G]\!]_\sigma(c)=\sup_{k\in\Lambda}\varkappa_k^sI_k^{-s}\beta_k^{-2s}\sum_{\mu:\,c(\mu)=c,\ k\in\operatorname{supp}\mu}W_k(\mu)\|G_\mu\|^sw_\sigma(\mu). \tag{4.6}\]
+```math
+[\![G]\!]_\sigma(c)=\sup_{k\in\Lambda}\varkappa_k^sI_k^{-s}\beta_k^{-2s}\sum_{\mu:\,c(\mu)=c,\ k\in\mathrm{supp}\,\mu}W_k(\mu)\|G_\mu\|^sw_\sigma(\mu).\qquad(4.6)
+```
 
-The constant term \(G_0\) does not contribute to \([\![G]\!]\). Both are subadditive (\((\sum a_i)^s\le\sum a_i^s\)) and nondecreasing in \(\sigma\). If the series depend on \(t\) through power series, \(w=\sum_{q\ge0}t^qw^{[q]}\), we *define* \([w]_\sigma=\sum_q[w^{[q]}]_\sigma\), and similarly \([\![\cdot]\!]\); this dominates the value at every \(|t|\le1\) and also \(\int_0^1w(t)dt\).
+The constant term G<sub>0</sub> does not contribute to [[G]]. Both are subadditive ((∑a<sub>i</sub>)<sup>s</sup> ≤ ∑a<sub>i</sub><sup>s</sup>) and nondecreasing in σ. If the series depend on t through power series, w = ∑<sub>q≥0</sub> t<sup>q</sup> w<sup>[q]</sup>, we *define* [w]<sub>σ</sub> = ∑<sub>q</sub> [w<sup>[q]</sup>]<sub>σ</sub>, and similarly [[·]]; this dominates the value at every |t| ≤ 1 and also ∫<sub>0</sub><sup>1</sup> w(t)dt.
 
-If \(\|[w]_\sigma\|_g<\infty\), then, because \(s<1\), \(\sum_\mu\|w_{x,\mu}\|\prod_j(e^\sigma\beta_j)^{d_j(\mu)}\le\beta_{k(x)}^{d_x}\|[w]_\sigma\|_g^{1/s}\), and the series converge absolutely on
+If ‖[w]<sub>σ</sub>‖<sub>g</sub> < ∞, then, because s < 1, $`\sum_\mu\|w_{x,\mu}\|\prod_j(e^\sigma\beta_j)^{d_j(\mu)}\le\beta_{k(x)}^{d_x}\|[w]_\sigma\|_g^{1/s}`$, and the series converge absolutely on
 
-\[ \mathcal D_\sigma=\{|z_j|,|\bar z_j|\le e^\sigma\beta_j,\ |y_j|\le e^{2\sigma}\beta_j^2\ \ (j\in\Lambda)\}. \]
+```math
+𝒟_\sigma=\{|z_j|,|\bar z_j|\le e^\sigma\beta_j,\ |y_j|\le e^{2\sigma}\beta_j^2\ \ (j\in\Lambda)\}.
+```
 
-This is a subset of the phase space \(\mathbb C^{2N}\), \(y_j\) being the function (4.1). Where the \(y_j\) are treated as independent variables (in the proof of Lemma 4.4 and in Section 4.9), \(\mathcal D_\sigma\) is the polydisc in \(\mathbb C^{3N}\) with the same inequalities.
+This is a subset of the phase space ℂ<sup>2N</sup>, y<sub>j</sub> being the function (4.1). Where the y<sub>j</sub> are treated as independent variables (in the proof of Lemma 4.4 and in Section 4.9), 𝒟<sub>σ</sub> is the polydisc in ℂ<sup>3N</sup> with the same inequalities.
 
-For a Hamiltonian \(F\) let \(X_F=(\{x,F\})_{x\in\mathcal X}\).
+For a Hamiltonian F let X<sub>F</sub> = ({x,F})<sub>x∈𝒳</sub>.
 
-**Lemma 4.2.** *Let \(0<\delta\le1\), \(\frac12\le\sigma\), \(\sigma+\delta\le1\). Then \([X_F]_\sigma\le\frac2\delta[\![F]\!]_{\sigma+\delta}\) and \([\![F]\!]_\sigma\le4[X_F]_\sigma\).*
+**Lemma 4.2.** *Let 0 < δ ≤ 1, ½ ≤ σ, σ+δ ≤ 1. Then $`[X_F]_\sigma\le\frac2\delta[\![F]\!]_{\sigma+\delta}`$ and [[F]]<sub>σ</sub> ≤ 4[X<sub>F</sub>]<sub>σ</sub>.*
 
-*Proof.* For \(n\in\mathbb N\) we have \(n^s\le\delta^{-1}e^{s\delta n}\), because \((\delta n)^s\le e^{s\delta n}\). For \(x=y_k\) only \(\mu\) with \(k\in\operatorname{supp}\mu\) occur in \(\{y_k,F\}\), and the estimate follows from \(|l_k|^sw_\sigma(\mu)\le\delta^{-1}w_{\sigma+\delta}(\mu)\). For \(x=z_k\), (4.3) and Lemma 4.1 show that \(\{z_k,e_\mu\}\) is a sum of two terms, whose monomials have their supports in \(\operatorname{supp}\mu\) and the class \(c(\mu)+c(\mathbf e_k)\), and whose weights are at most \(I_k^{-s}m_k^s\,w_\sigma(\mu)(e^\sigma\beta_k)^{s-2s}\) and \(I_k^{-s}\varsigma^s|l_k|^sw_\sigma(\mu)(e^\sigma\beta_k)^{-s}\). Multiplication by \(\beta_k^{-s}\) gives the first assertion; \(\bar z_k\) is similar.
+*Proof.* For n ∈ ℕ we have n<sup>s</sup> ≤ δ<sup>−1</sup>e<sup>sδn</sup>, because (δn)<sup>s</sup> ≤ e<sup>sδn</sup>. For x = y<sub>k</sub> only μ with k ∈ supp μ occur in {y<sub>k</sub>,F}, and the estimate follows from |l<sub>k</sub>|<sup>s</sup> w<sub>σ</sub>(μ) ≤ δ<sup>−1</sup>w<sub>σ+δ</sub>(μ). For x = z<sub>k</sub>, (4.3) and Lemma 4.1 show that {z<sub>k</sub>,e<sub>μ</sub>} is a sum of two terms, whose monomials have their supports in supp μ and the class c(μ)+c(𝐞<sub>k</sub>), and whose weights are at most I<sub>k</sub><sup>−s</sup> m<sub>k</sub><sup>s</sup> w<sub>σ</sub>(μ)(e<sup>σ</sup> β<sub>k</sub>)<sup>s−2s</sup> and I<sub>k</sub><sup>−s</sup> ς<sup>s</sup>|l<sub>k</sub>|<sup>s</sup> w<sub>σ</sub>(μ)(e<sup>σ</sup> β<sub>k</sub>)<sup>−s</sup>. Multiplication by β<sub>k</sub><sup>−s</sup> gives the first assertion; z̄<sub>k</sub> is similar.
 
-Let \(k\in\operatorname{supp}\mu\). If \(l_k\ne0\), then \(I_k^{-1}\|F_\mu\|\le\|\{y_k,F\}_\mu\|\). If \(l_k=0\), then \(m_k\ge1\), and by (4.3) the coefficient of \(\{z_k,F\}\) at \(\mu'=(l+\mathbf e_k,m-\mathbf e_k)\) is \(\frac{\mathrm i}{I_k}m_kF_\mu\): other monomials \(e_{\tilde\mu}\) with the same charge vector \(l\) have \(l_k^-=0\) and contribute to \((l+\mathbf e_k,\tilde m-\mathbf e_k)\) only, and different charge vectors give different charge vectors. As \(w_\sigma(\mu)=(e^\sigma\beta_k)^sw_\sigma(\mu')\), \(W_k(\mu)=W_k(\mu')\), we obtain \([\![F]\!]_\sigma\le(1+e^{s\sigma})[X_F]_\sigma\le4[X_F]_\sigma\). ∎
+Let k ∈ supp μ. If l<sub>k</sub> ≠ 0, then I<sub>k</sub><sup>−1</sup>‖F<sub>μ</sub>‖ ≤ ‖{y<sub>k</sub>,F}<sub>μ</sub>‖. If l<sub>k</sub> = 0, then m<sub>k</sub> ≥ 1, and by (4.3) the coefficient of {z<sub>k</sub>,F} at μ′ = (l+𝐞<sub>k</sub>,m−𝐞<sub>k</sub>) is $`\frac{\mathrm i}{I_k}m_kF_\mu`$: other monomials e<sub>μ̃</sub> with the same charge vector l have l<sub>k</sub><sup>−</sup> = 0 and contribute to (l+𝐞<sub>k</sub>,m̃−𝐞<sub>k</sub>) only, and different charge vectors give different charge vectors. As w<sub>σ</sub>(μ) = (e<sup>σ</sup> β<sub>k</sub>)<sup>s</sup> w<sub>σ</sub>(μ′), W<sub>k</sub>(μ) = W<sub>k</sub>(μ′), we obtain [[F]]<sub>σ</sub> ≤ (1+e<sup>sσ</sup>)[X<sub>F</sub>]<sub>σ</sub> ≤ 4[X<sub>F</sub>]<sub>σ</sub>. ∎
 
 ### 4.3 Substitutions and flows
 
-For a family \(u=(u_x)_{x\in\mathcal X}\) let \(T=\mathrm{id}+u\) be the substitution which replaces every \(x\in\mathcal X\) by \(x+u_x\); \(w\circ T\) is the family \((w_x\circ T)_x\). (At the moment \(z,\bar z,y\) are treated as \(3N\) independent variables in the target of \(T\); in the source, products of monomials are expanded by means of (4.2).)
+For a family u = (u<sub>x</sub>)<sub>x∈𝒳</sub> let T = id+u be the substitution which replaces every x ∈ 𝒳 by x+u<sub>x</sub>; w∘T is the family (w<sub>x</sub>∘T)<sub>x</sub>. (At the moment z, z̄, y are treated as 3N independent variables in the target of T; in the source, products of monomials are expanded by means of (4.2).)
 
-**Lemma 4.3.** *Let \(0<\delta\le1\), \(\frac12\le\sigma\), \(\sigma+\delta\le1\), and let \(u,w\) be families, possibly depending on \(t\). Then*
+**Lemma 4.3.** *Let 0 < δ ≤ 1, ½ ≤ σ, σ+δ ≤ 1, and let u, w be families, possibly depending on t. Then*
 
-\[ [w\circ T]_\sigma\le\sum_{q\ge0}(s\delta)^{-q}\,[u]_\sigma^{*q}*[w]_{\sigma+\delta},\qquad[w\circ T-w]_\sigma\le\sum_{q\ge1}(s\delta)^{-q}\,[u]_\sigma^{*q}*[w]_{\sigma+\delta}. \]
+```math
+[w\circ T]_\sigma\le\sum_{q\ge0}(s\delta)^{-q}\,[u]_\sigma^{*q}*[w]_{\sigma+\delta},\qquad[w\circ T-w]_\sigma\le\sum_{q\ge1}(s\delta)^{-q}\,[u]_\sigma^{*q}*[w]_{\sigma+\delta}.
+```
 
-*For the family \(u\triangleright w\), \((u\triangleright w)_x=\sum_\mu u_{x,\mu}\sum_{x'}(e_\mu/x')\,w_{x'}\), where \(x'\) runs through the factors of \(e_\mu\), one has \([u\triangleright w]_\sigma\le(s\delta)^{-1}[w]_\sigma*[u]_{\sigma+\delta}\).*
+*For the family u ▷ w, (u ▷ w)<sub>x</sub> = ∑<sub>μ</sub> u<sub>x,μ</sub> ∑<sub>x′</sub> (e<sub>μ</sub>/x′) w<sub>x′</sub>, where x′ runs through the factors of e<sub>μ</sub>, one has [u ▷ w]<sub>σ</sub> ≤ (sδ)<sup>−1</sup>[w]<sub>σ</sub>\*[u]<sub>σ+δ</sub>.*
 
-*Proof.* Consider a monomial \(e_\mu\) of \(w_x\), \(k=k(x)\). In \(e_\mu\circ T\) every factor \(x'\in\mathcal X\) of \(e_\mu\) becomes \(x'+u_{x'}\). We expand: \(e_\mu\circ T\) is the sum over all subsets \(S\) of the set of factors, where in the factors \(x_1,\dots,x_q\) belonging to \(S\) (\(q=\#S\)) the summand \(u_{x_i}\) is chosen. Expanding also the series \(u_{x_i}\) we get products
+*Proof.* Consider a monomial e<sub>μ</sub> of w<sub>x</sub>, k = k(x). In e<sub>μ</sub>∘T every factor x′ ∈ 𝒳 of e<sub>μ</sub> becomes x′+u<sub>x′</sub>. We expand: e<sub>μ</sub>∘T is the sum over all subsets S of the set of factors, where in the factors x<sub>1</sub>, …, x<sub>q</sub> belonging to S (q = #S) the summand u<sub>x<sub>i</sub></sub> is chosen. Expanding also the series u<sub>x<sub>i</sub></sub> we get products
 
-\[ (e_\mu/x_1\cdots x_q)\cdot\prod_iu_{x_i,\nu_i}e_{\nu_i}. \]
+```math
+(e_\mu/x_1\cdots x_q)\cdot\prod_iu_{x_i,\nu_i}e_{\nu_i}.
+```
 
-By Lemma 4.1 the sum of the \(s\)-th powers of the coefficients, multiplied by \(w_\sigma\), of the expansion of such a product into monomials is at most \(\|w_{x,\mu}\|^sw_\sigma(\mu)\prod_i(e^\sigma\beta_{k_i})^{-sd_{x_i}}\|u_{x_i,\nu_i}\|^sw_\sigma(\nu_i)\), \(k_i=k(x_i)\in\operatorname{supp}\mu\). The monomials which occur have the class \(c(\mu)+\sum_i(c(\nu_i)-c(l_{x_i}))\), and by (4.5) their weight \(W_k\) is at most \(W_k(\mu)\prod_iW_{k_i}(\nu_i)\). For fixed \(c_i=c(\nu_i)-c(l_{x_i})\) the sum over \(\nu_i\) of \(\beta_{k_i}^{-sd_{x_i}}W_{k_i}(\nu_i)\|u_{x_i,\nu_i}\|^sw_\sigma(\nu_i)\) is at most \([u]_\sigma(c_i)\) (here \(\varkappa\ge1\) is used). The number of the sets \(S\) with \(q\) elements is at most \(\binom{|\mu|}q\le|\mu|^q/q!\le(s\delta)^{-q}e^{s\delta|\mu|}\), and \(e^{s\delta|\mu|}w_\sigma(\mu)=w_{\sigma+\delta}(\mu)\). Summing over \(\mu\) with \(c(\mu)-c(l_x)=c_0\) and taking the supremum over \(x\) we obtain for the terms with \(\#S=q\) the bound
+By Lemma 4.1 the sum of the s-th powers of the coefficients, multiplied by w<sub>σ</sub>, of the expansion of such a product into monomials is at most $`\|w_{x,\mu}\|^sw_\sigma(\mu)\prod_i(e^\sigma\beta_{k_i})^{-sd_{x_i}}\|u_{x_i,\nu_i}\|^sw_\sigma(\nu_i)`$, k<sub>i</sub> = k(x<sub>i</sub>) ∈ supp μ. The monomials which occur have the class c(μ) + ∑<sub>i</sub> (c(ν<sub>i</sub>)−c(l<sub>x<sub>i</sub></sub>)), and by (4.5) their weight W<sub>k</sub> is at most W<sub>k</sub>(μ) ∏<sub>i</sub> W<sub>k<sub>i</sub></sub>(ν<sub>i</sub>). For fixed c<sub>i</sub> = c(ν<sub>i</sub>)−c(l<sub>x<sub>i</sub></sub>) the sum over ν<sub>i</sub> of $`\beta_{k_i}^{-sd_{x_i}}W_{k_i}(\nu_i)\|u_{x_i,\nu_i}\|^sw_\sigma(\nu_i)`$ is at most [u]<sub>σ</sub>(c<sub>i</sub>) (here ϰ ≥ 1 is used). The number of the sets S with q elements is at most $`\binom{|\mu|}q\le|\mu|^q/q!\le(s\delta)^{-q}e^{s\delta|\mu|}`$, and e<sup>sδ|μ|</sup> w<sub>σ</sub>(μ) = w<sub>σ+δ</sub>(μ). Summing over μ with c(μ)−c(l<sub>x</sub>) = c<sub>0</sub> and taking the supremum over x we obtain for the terms with #S = q the bound
 
-\[ \sum_{c_0+c_1+\dots+c_q=c}(s\delta)^{-q}\,[w]_{\sigma+\delta}(c_0)\prod_i[u]_\sigma(c_i). \]
+```math
+\sum_{c_0+c_1+\dots+c_q=c}(s\delta)^{-q}\,[w]_{\sigma+\delta}(c_0)\prod_i[u]_\sigma(c_i).
+```
 
-This proves the first two inequalities. The third one is the estimate of the terms with \(q=1\), with \(u\) in the role of \(w\) and \(w\) in the role of \(u\). If the series depend on \(t\), the powers of \(t\) are carried along as additional summation indices outside the suprema. ∎
+This proves the first two inequalities. The third one is the estimate of the terms with q = 1, with u in the role of w and w in the role of u. If the series depend on t, the powers of t are carried along as additional summation indices outside the suprema. ∎
 
-A family \(X\) is called a *vector field* if \(\varsigma X_{y_k}=\bar z_kX_{z_k}+z_kX_{\bar z_k}\) for all \(k\) at the points with \(1+\varsigma y_k=z_k\bar z_k\). Then the equations \(\dot x=X_x\), \(x\in\mathcal X\), in \(\mathbb C^{3N}\) leave the set \(\{1+\varsigma y_k=z_k\bar z_k\ \forall k\}\) invariant, i.e. they define a flow on the phase space. \(X_F\) is a vector field in this sense, because \(\{\cdot,F\}\) is a derivation.
+A family X is called a *vector field* if ςX<sub>y<sub>k</sub></sub> = z̄<sub>k</sub> X<sub>z<sub>k</sub></sub> + z<sub>k</sub> X<sub>z̄<sub>k</sub></sub> for all k at the points with 1+ςy<sub>k</sub> = z<sub>k</sub> z̄<sub>k</sub>. Then the equations ẋ = X<sub>x</sub>, x ∈ 𝒳, in ℂ<sup>3N</sup> leave the set {1+ςy<sub>k</sub> = z<sub>k</sub> z̄<sub>k</sub> ∀k} invariant, i.e. they define a flow on the phase space. X<sub>F</sub> is a vector field in this sense, because {·,F} is a derivation.
 
-For a class function \(f\) with \(\|f\|_g\le\frac14s\delta\) let
+For a class function f with ‖f‖<sub>g</sub> ≤ ¼sδ let
 
-\[ \mathcal V_\delta(f)=\sum_{n\ge1}\frac1n\binom{2n-2}{n-1}(s\delta)^{-(n-1)}f^{*n}. \]
+```math
+𝒱_\delta(f)=\sum_{n\ge1}\frac1n\binom{2n-2}{n-1}(s\delta)^{-(n-1)}f^{*n}.
+```
 
-The numbers \(\frac1n\binom{2n-2}{n-1}\) are the coefficients of \(\frac12(1-\sqrt{1-4x})=\sum_{n\ge1}\frac1n\binom{2n-2}{n-1}x^n\). Hence \(V=\mathcal V_\delta(f)\) satisfies
+The numbers $`\frac1n\binom{2n-2}{n-1}`$ are the coefficients of $`\frac12(1-\sqrt{1-4x})=\sum_{n\ge1}\frac1n\binom{2n-2}{n-1}x^n`$. Hence V = 𝒱<sub>δ</sub>(f) satisfies
 
-\[ V=\sum_{q\ge0}(s\delta)^{-q}V^{*q}*f,\qquad\|V\|_g\le2\|f\|_g, \tag{4.7}\]
+```math
+V=\sum_{q\ge0}(s\delta)^{-q}V^{*q}*f,\qquad\|V\|_g\le2\|f\|_g,\qquad(4.7)
+```
 
-for in the ring of formal power series \(X=\frac12(1-\sqrt{1-4x})\) solves \(X=x/(1-X)\), and \(\frac12(1-\sqrt{1-4x})\le2x\) for \(0\le x\le\frac14\).
+for in the ring of formal power series $`X=\frac12(1-\sqrt{1-4x})`$ solves X = x/(1−X), and $`\frac12(1-\sqrt{1-4x})\le2x`$ for 0 ≤ x ≤ ¼.
 
-**Lemma 4.4 (flows).** *Let \(0<\delta\le1\), \(\frac12\le\sigma\), \(\sigma+\delta\le1\), let \(X\) be a vector field and \([X]_{\sigma+\delta}\le f\), \(\|f\|_g\le\frac14s\delta\). For \(|t|\le1\) the flow \(\varphi^t\) of \(X\) is defined on \(\mathcal D_\sigma\) with values in \(\mathcal D_{\sigma+\delta}\), and \(\varphi^t=\mathrm{id}+u(t)\) with a power series \(u\) in \(t\) and \([u]_\sigma\le\mathcal V_\delta(f)\).*
+**Lemma 4.4 (flows).** *Let 0 < δ ≤ 1, ½ ≤ σ, σ+δ ≤ 1, let X be a vector field and [X]<sub>σ+δ</sub> ≤ f, ‖f‖<sub>g</sub> ≤ ¼sδ. For |t| ≤ 1 the flow φ<sup>t</sup> of X is defined on 𝒟<sub>σ</sub> with values in 𝒟<sub>σ+δ</sub>, and φ<sup>t</sup> = id+u(t) with a power series u in t and [u]<sub>σ</sub> ≤ 𝒱<sub>δ</sub>(f).*
 
-*Proof.* We look for \(u=\sum_{q\ge1}t^qu^{[q]}\) with \(\frac d{dt}u=X\circ(\mathrm{id}+u)\). The coefficient of \(t^q\) on the right depends on \(u^{[1]},\dots,u^{[q]}\) only; so \(u^{[q+1]}=\frac1{q+1}(X\circ(\mathrm{id}+u))^{[q]}\) determines \(u\). Let \(U_n=\sum_{q\le n}[u^{[q]}]_\sigma\), \(U_0=0\), and \(V=\mathcal V_\delta(f)\). If \(U_n\le V\), then by Lemma 4.3, applied with \(u\) truncated at \(q\le n\), and by (4.7) \(U_{n+1}\le\sum_q(s\delta)^{-q}U_n^{*q}*f\le V\). So \([u]_\sigma\le V\). On \(\mathcal D_\sigma\) and for \(|t|\le1\) we get \(|u_x|\le\beta_k^{d_x}\|V\|_g^{1/s}\le\frac12\delta\beta_k^{d_x}\), since \(\|V\|_g\le\frac12s\delta\le1\). As \(e^{d\sigma}+\frac12\delta\le e^{d(\sigma+\delta)}\) for \(d=1,2\), \(\mathrm{id}+u(t)\) maps \(\mathcal D_\sigma\) into \(\mathcal D_{\sigma+\delta}\), where the series \(X\) converge, and it solves the differential equations. ∎
+*Proof.* We look for u = ∑<sub>q≥1</sub> t<sup>q</sup> u<sup>[q]</sup> with $`\frac d{dt}u=X\circ(\mathrm{id}+u)`$. The coefficient of t<sup>q</sup> on the right depends on u<sup>[1]</sup>, …, u<sup>[q]</sup> only; so $`u^{[q+1]}=\frac1{q+1}(X\circ(\mathrm{id}+u))^{[q]}`$ determines u. Let U<sub>n</sub> = ∑<sub>q≤n</sub> [u<sup>[q]</sup>]<sub>σ</sub>, U<sub>0</sub> = 0, and V = 𝒱<sub>δ</sub>(f). If U<sub>n</sub> ≤ V, then by Lemma 4.3, applied with u truncated at q ≤ n, and by (4.7) U<sub>n+1</sub> ≤ ∑<sub>q</sub> (sδ)<sup>−q</sup> U<sub>n</sub><sup>\*q</sup>\*f ≤ V. So [u]<sub>σ</sub> ≤ V. On 𝒟<sub>σ</sub> and for |t| ≤ 1 we get |u<sub>x</sub>| ≤ β<sub>k</sub><sup>d<sub>x</sub></sup>‖V‖<sub>g</sub><sup>1/s</sup> ≤ ½δβ<sub>k</sub><sup>d<sub>x</sub></sup>, since ‖V‖<sub>g</sub> ≤ ½sδ ≤ 1. As e<sup>dσ</sup>+½δ ≤ e<sup>d(σ+δ)</sup> for d = 1, 2, id+u(t) maps 𝒟<sub>σ</sub> into 𝒟<sub>σ+δ</sub>, where the series X converge, and it solves the differential equations. ∎
 
-**Lemma 4.5.** *Let \(0<\delta\le1\), \(\frac12\le\sigma\), \(\sigma+4\delta\le1\), and let \(F\) be a Hamiltonian with \([\![F]\!]_{\sigma+4\delta}\le f\), \(\|f\|_g\le\frac18s\delta^2\). Then the flow \(\varphi^t\), \(|t|\le1\), of \(F\) is defined on \(\mathcal D_{\sigma+2\delta}\) with values in \(\mathcal D_{\sigma+3\delta}\), and for every Hamiltonian \(G\) with \(\bigl\|[\![G]\!]_{\sigma+4\delta}\bigr\|_g<\infty\)*
+**Lemma 4.5.** *Let 0 < δ ≤ 1, ½ ≤ σ, σ+4δ ≤ 1, and let F be a Hamiltonian with [[F]]<sub>σ+4δ</sub> ≤ f, ‖f‖<sub>g</sub> ≤ ⅛sδ<sup>2</sup>. Then the flow φ<sup>t</sup>, |t| ≤ 1, of F is defined on 𝒟<sub>σ+2δ</sub> with values in 𝒟<sub>σ+3δ</sub>, and for every Hamiltonian G with ‖[[G]]<sub>σ+4δ</sub>‖<sub>g</sub> < ∞*
 
-\[ [\![G\circ\varphi^t-G]\!]_\sigma\le\mathcal P_\delta(f)*[\![G]\!]_{\sigma+4\delta},\qquad\mathcal P_\delta(f):=\frac{16}\delta\sum_{q\ge1}(s\delta)^{-q}\,\mathcal V_\delta\bigl(\tfrac2\delta f\bigr)^{*q} \]
+```math
+[\![G\circ\varphi^t-G]\!]_\sigma\le𝒫_\delta(f)*[\![G]\!]_{\sigma+4\delta},\qquad𝒫_\delta(f):=\frac{16}\delta\sum_{q\ge1}(s\delta)^{-q}\,𝒱_\delta\bigl(\tfrac2\delta f\bigr)^{*q}
+```
 
-*(including the sum over the powers of \(t\)). We have \(\|\mathcal P_\delta(f)\|_g\le C\delta^{-3}\|f\|_g\), and \(\mathcal P_\delta(f)\le\mathcal P_\delta(f')\) if \(f\le f'\).*
+*(including the sum over the powers of t). We have ‖𝒫<sub>δ</sub>(f)‖<sub>g</sub> ≤ Cδ<sup>−3</sup>‖f‖<sub>g</sub>, and 𝒫<sub>δ</sub>(f) ≤ 𝒫<sub>δ</sub>(f′) if f ≤ f′.*
 
-*Proof.* By Lemma 4.2 \([X_F]_{\sigma+3\delta}\le\frac2\delta f\), and \(\|\frac2\delta f\|_g\le\frac14s\delta\). Lemma 4.4 with \(\sigma+2\delta\) in place of \(\sigma\) gives \(\varphi^t=\mathrm{id}+u(t)\) and \([u]_{\sigma+2\delta}\le V:=\mathcal V_\delta(\frac2\delta f)\), \(\|V\|_g\le\frac4\delta\|f\|_g\le\frac12s\delta\); the same holds for \(u^-(t)=u(-t)\). The maps \(\varphi^t\) preserve the bracket (4.1). Hence for \(x\in\mathcal X\)
+*Proof.* By Lemma 4.2 $`[X_F]_{\sigma+3\delta}\le\frac2\delta f`$, and $`\|\frac2\delta f\|_g\le\frac14s\delta`$. Lemma 4.4 with σ+2δ in place of σ gives φ<sup>t</sup> = id+u(t) and $`[u]_{\sigma+2\delta}\le V:=𝒱_\delta(\frac2\delta f)`$, $`\|V\|_g\le\frac4\delta\|f\|_g\le\frac12s\delta`$; the same holds for u<sup>−</sup>(t) = u(−t). The maps φ<sup>t</sup> preserve the bracket (4.1). Hence for x ∈ 𝒳
 
-\[ \{x,G\circ\varphi^t\}=\{x\circ\varphi^{-t},G\}\circ\varphi^t=\bigl(\{x,G\}+\{u_x^-,G\}\bigr)\circ\varphi^t, \]
+```math
+\{x,G\circ\varphi^t\}=\{x\circ\varphi^{-t},G\}\circ\varphi^t=\bigl(\{x,G\}+\{u_x^-,G\}\bigr)\circ\varphi^t,
+```
 
-and \(\{u^-_x,G\}=(u^-\triangleright X_G)_x\), since \(\{\cdot,G\}\) is a derivation. So \(X_{G\circ\varphi^t-G}=(X_G\circ\varphi^t-X_G)+(u^-\triangleright X_G)\circ\varphi^t\). By Lemma 4.3 (used twice for the second term, first with \(\sigma+\delta\) in place of \(\sigma\))
+and {u<sup>−</sup><sub>x</sub>,G} = (u<sup>−</sup> ▷ X<sub>G</sub>)<sub>x</sub>, since {·,G} is a derivation. So X<sub>G∘φ<sup>t</sup>−G</sub> = (X<sub>G</sub>∘φ<sup>t</sup>−X<sub>G</sub>)+(u<sup>−</sup> ▷ X<sub>G</sub>)∘φ<sup>t</sup>. By Lemma 4.3 (used twice for the second term, first with σ+δ in place of σ)
 
-\[ [X_{G\circ\varphi^t-G}]_\sigma\le\Bigl(\sum_{q\ge1}(s\delta)^{-q}V^{*q}+\sum_{q\ge0}(s\delta)^{-q-1}V^{*(q+1)}\Bigr)*[X_G]_{\sigma+\delta}=2\sum_{q\ge1}(s\delta)^{-q}V^{*q}*[X_G]_{\sigma+\delta}. \]
+```math
+[X_{G\circ\varphi^t-G}]_\sigma\le\Bigl(\sum_{q\ge1}(s\delta)^{-q}V^{*q}+\sum_{q\ge0}(s\delta)^{-q-1}V^{*(q+1)}\Bigr)*[X_G]_{\sigma+\delta}=2\sum_{q\ge1}(s\delta)^{-q}V^{*q}*[X_G]_{\sigma+\delta}.
+```
 
-With \([X_G]_{\sigma+\delta}\le\frac2\delta[\![G]\!]_{\sigma+4\delta}\) and the second inequality of Lemma 4.2 the estimate follows. (The coefficients of the functions which occur here are determined by the functions, see Section 4.1.) As \(\|V\|_g/(s\delta)\le\frac12\), \(\|\mathcal P_\delta(f)\|_g\le\frac{16}\delta\cdot\frac{2\|V\|_g}{s\delta}\le\frac{128}{s\delta^3}\|f\|_g\). ∎
+With $`[X_G]_{\sigma+\delta}\le\frac2\delta[\![G]\!]_{\sigma+4\delta}`$ and the second inequality of Lemma 4.2 the estimate follows. (The coefficients of the functions which occur here are determined by the functions, see Section 4.1.) As ‖V‖<sub>g</sub>/(sδ) ≤ ½, $`\|𝒫_\delta(f)\|_g\le\frac{16}\delta\cdot\frac{2\|V\|_g}{s\delta}\le\frac{128}{s\delta^3}\|f\|_g`$. ∎
 
-Real Hamiltonians have real flows: if \(F\) is real, then \(\varphi^t\) maps real points to real points for real \(t\), and \(G\circ\varphi^t\) is real if \(G\) is.
+Real Hamiltonians have real flows: if F is real, then φ<sup>t</sup> maps real points to real points for real t, and G∘φ<sup>t</sup> is real if G is.
 
 ### 4.4 Levels, boxes and small divisors
 
-Fix \(c'\in(0,\frac1{1000}]\) and \(m_0\in\mathbb N\). For \(n\ge0\) let
+Fix c′ ∈ (0,1/1000] and m<sub>0</sub> ∈ ℕ. For n ≥ 0 let
 
-\[ m_n=4^nm_0,\quad J_n=2^{c'm_n},\quad J_{-1}=2^{c'm_0/4},\qquad\chi_n=2^{-3.9m_n},\quad K_n=2^{m_n/20},\quad\delta_n=2^{-n-13}, \]
+```math
+m_n=4^nm_0,\quad J_n=2^{c'm_n},\quad J_{-1}=2^{c'm_0/4},\qquad\chi_n=2^{-3.9m_n},\quad K_n=2^{m_n/20},\quad\delta_n=2^{-n-13},
+```
 
-\[ \sigma_0=1,\quad\sigma_{n+1}=\sigma_n-804\,\delta_n,\qquad\rho_n^s=2^{-m_n/10},\quad\varsigma_n^s=2^{-m_n/30},\qquad D=\frac4{15sc'}. \]
+```math
+\sigma_0=1,\quad\sigma_{n+1}=\sigma_n-804\,\delta_n,\qquad\rho_n^s=2^{-m_n/10},\quad\varsigma_n^s=2^{-m_n/30},\qquad D=\frac4{15sc'}.
+```
 
-(\(J_n\) are real numbers.) Then \(J_n/J_{n-1}=2^{\frac34c'm_n}\) for all \(n\ge0\), \(\varsigma_{n+1}=\rho_n\varsigma_n\), \(\sigma_n\ge1-\frac{804}{4096}\ge\frac34\), and
+(J<sub>n</sub> are real numbers.) Then $`J_n/J_{n-1}=2^{\frac34c'm_n}`$ for all n ≥ 0, ς<sub>n+1</sub> = ρ<sub>n</sub> ς<sub>n</sub>, σ<sub>n</sub> ≥ 1−804/4096 ≥ ¾, and
 
-\[ (J_n/J_{n-1})^{sD}=2^{m_n/5}. \tag{4.8}\]
+```math
+(J_n/J_{n-1})^{sD}=2^{m_n/5}.\qquad(4.8)
+```
 
-"\(m_0\) large" means \(m_0\ge m_*\) with a number \(m_*\) which depends only on \(c'\). If \(C,C'>0\) depend only on \(c'\) and \(a>0\) is an absolute constant, then \(C2^{C'n}\le2^{am_n}\) for all \(n\ge0\), if \(m_0\) is large. This is used finitely often.
+"m<sub>0</sub> large" means m<sub>0</sub> ≥ m<sub>\*</sub> with a number m<sub>\*</sub> which depends only on c′. If C, C′ > 0 depend only on c′ and a > 0 is an absolute constant, then C2<sup>C′n</sup> ≤ 2<sup>am<sub>n</sub></sup> for all n ≥ 0, if m<sub>0</sub> is large. This is used finitely often.
 
-*Classes and weights of level \(n\).* For \(l\in\mathbb Z^\Lambda\) let \(l_{\rm low}=(l_j)_{j\le J_n}\), \(p(l)=\sum_jjl_j\), and
+*Classes and weights of level n.* For l ∈ ℤ<sup>Λ</sup> let l<sub>low</sub> = (l<sub>j</sub>)<sub>j≤J<sub>n</sub></sub>, p(l) = ∑<sub>j</sub> jl<sub>j</sub>, and
 
-\[ c_n(l)=\Bigl(l_{\rm low},\ \sum_{j>J_n}l_j,\ \sum_{j>J_n}jl_j\Bigr),\qquad g_n(l)=\Bigl(1+\frac{|p(l)|}{J_{n-1}}\Bigr)^{sD},\qquad\beta_{n,j}=\max\Bigl(1,\frac j{J_{n-1}}\Bigr)^D. \]
+```math
+c_n(l)=\Bigl(l_{\rm low},\ \sum_{j>J_n}l_j,\ \sum_{j>J_n}jl_j\Bigr),\qquad g_n(l)=\Bigl(1+\frac{|p(l)|}{J_{n-1}}\Bigr)^{sD},\qquad\beta_{n,j}=\max\Bigl(1,\frac j{J_{n-1}}\Bigr)^D.
+```
 
-\(c_n\) is a homomorphism into \(\mathcal C_n=\mathbb Z^{\{j\in\Lambda:j\le J_n\}}\times\mathbb Z^2\). \(p(l)\) is a function of the class \(c_n(l)\); so \(g_n\) is a function on \(\mathcal C_n\) (extended to elements which are no classes by the same formula with \(p(c)=\sum_{j\le J_n}jc_j+c''\), \(c''\) the last component), \(g_n(0)=1\), and \(g_n(c+c')\le g_n(c)g_n(c')\). \(c_{n+1}(l)\) determines \(c_n(l)\).
+c<sub>n</sub> is a homomorphism into 𝒞<sub>n</sub> = ℤ<sup>{j∈Λ:j≤J<sub>n</sub>}</sup>×ℤ<sup>2</sup>. p(l) is a function of the class c<sub>n</sub>(l); so g<sub>n</sub> is a function on 𝒞<sub>n</sub> (extended to elements which are no classes by the same formula with p(c) = ∑<sub>j≤J<sub>n</sub></sub> jc<sub>j</sub> + c″, c″ the last component), g<sub>n</sub>(0) = 1, and g<sub>n</sub>(c+c′) ≤ g<sub>n</sub>(c)g<sub>n</sub>(c′). c<sub>n+1</sub>(l) determines c<sub>n</sub>(l).
 
-*Boxes.* Let \(v^0\in\mathbb R^\Lambda\), \(0<\tau_j\le2^{-m_0}\), \(B_0=\prod_j[v_j^0-\tau_j,v_j^0+\tau_j]\), and let \(v\) be uniformly distributed in \(B_0\). We assume
+*Boxes.* Let v<sup>0</sup> ∈ ℝ<sup>Λ</sup>, 0 < τ<sub>j</sub> ≤ 2<sup>−m<sub>0</sub></sup>, B<sub>0</sub> = ∏<sub>j</sub> [v<sub>j</sub><sup>0</sup>−τ<sub>j</sub>,v<sub>j</sub><sup>0</sup>+τ<sub>j</sub>], and let v be uniformly distributed in B<sub>0</sub>. We assume
 
-\[ \tau_j\ge\tfrac122^{-m_n}\qquad\text{for all }j\in\Lambda\text{ and }n\ge0\text{ with }j\le J_n. \tag{4.9}\]
+```math
+\tau_j\ge\tfrac122^{-m_n}\qquad\text{for all }j\in\Lambda\text{ and }n\ge0\text{ with }j\le J_n.\qquad(4.9)
+```
 
-Let \(h_{n,j}=\tau_j2^{-i}\), \(i\ge0\) the smallest integer with \(\tau_j2^{-i}\le2^{-m_n}\). Dividing the sides of \(B_0\) into intervals of length \(2h_{n,j}\) we get the boxes of generation \(n\); those of generation \(n+1\) refine those of generation \(n\). \(B_n(v)\) is the box of generation \(n\) containing \(v\) (for almost every \(v\)), \(\mathfrak F_n\) the \(\sigma\)-algebra generated by these boxes. We have
+Let h<sub>n,j</sub> = τ<sub>j</sub> 2<sup>−i</sup>, i ≥ 0 the smallest integer with τ<sub>j</sub> 2<sup>−i</sup> ≤ 2<sup>−m<sub>n</sub></sup>. Dividing the sides of B<sub>0</sub> into intervals of length 2h<sub>n,j</sub> we get the boxes of generation n; those of generation n+1 refine those of generation n. B<sub>n</sub>(v) is the box of generation n containing v (for almost every v), 𝔉<sub>n</sub> the σ-algebra generated by these boxes. We have
 
-\[ h_{n,j}\le2^{-m_n}\ (j\in\Lambda),\qquad h_{n,j}\ge\tfrac122^{-m_n}\ (j\le J_n). \]
+```math
+h_{n,j}\le2^{-m_n}\ (j\in\Lambda),\qquad h_{n,j}\ge\tfrac122^{-m_n}\ (j\le J_n).
+```
 
-*Norms of level \(n\).* For a box \(B\) and \(\vartheta>0\) let \(\|f\|_{B,\vartheta}=\sup_B|f|+\vartheta\sum_{i\in\Lambda}\sup_B|\partial_{v_i}f|\). We use the class functions (4.6) with the classes \(c_n\), the weights \(\beta_{n,j}\), the scale \(\varsigma=\varsigma_n\), in two versions: \([\![G]\!]^{(0)}\) with \(\varkappa_k=k\) and the coefficient norm \(\sup_B|f|\), and \([\![G]\!]^{(1)}\) with \(\varkappa_k=1\) and the coefficient norm \(\|f\|_{B,\vartheta}\). Let
+*Norms of level n.* For a box B and ϑ > 0 let ‖f‖<sub>B,ϑ</sub> = sup<sub>B</sub> |f| + ϑ ∑<sub>i∈Λ</sub> sup<sub>B</sub> |∂<sub>v<sub>i</sub></sub> f|. We use the class functions (4.6) with the classes c<sub>n</sub>, the weights β<sub>n,j</sub>, the scale ς = ς<sub>n</sub>, in two versions: [[G]]<sup>(0)</sup> with ϰ<sub>k</sub> = k and the coefficient norm sup<sub>B</sub> |f|, and [[G]]<sup>(1)</sup> with ϰ<sub>k</sub> = 1 and the coefficient norm ‖f‖<sub>B,ϑ</sub>. Let
 
-\[ [\![G]\!]_{n,\sigma}=[\![G]\!]_\sigma^{(0)}+[\![G]\!]_\sigma^{(1)}\ \text{ with }B=B_n,\ \vartheta=2^{-m_n};\qquad[\![G]\!]'_{n,\sigma}\ \text{ the same with }B=B_{n+1}\subset B_n,\ \vartheta=2^{-m_{n+1}}. \]
+```math
+[\![G]\!]_{n,\sigma}=[\![G]\!]_\sigma^{(0)}+[\![G]\!]_\sigma^{(1)}\ \text{ with }B=B_n,\ \vartheta=2^{-m_n};\qquad[\![G]\!]'_{n,\sigma}\ \text{ the same with }B=B_{n+1}\subset B_n,\ \vartheta=2^{-m_{n+1}}.
+```
 
-(Classes and weights are those of level \(n\) in both cases.) Obviously \([\![G]\!]'_{n,\sigma}\le[\![G]\!]_{n,\sigma}\). (4.4) holds for \(\varsigma_n\) if \(m_0\) is large. Lemma 4.5 holds for the sums \([\![\cdot]\!]_{n,\sigma}\), \([\![\cdot]\!]_{n,\sigma}'\): if \([\![F]\!]_{\sigma+4\delta}\le f\), then \([\![F]\!]^{(i)}_{\sigma+4\delta}\le f\) for \(i=0,1\), and we add the two estimates.
+(Classes and weights are those of level n in both cases.) Obviously [[G]]′<sub>n,σ</sub> ≤ [[G]]<sub>n,σ</sub>. (4.4) holds for ς<sub>n</sub> if m<sub>0</sub> is large. Lemma 4.5 holds for the sums [[·]]<sub>n,σ</sub>, [[·]]<sub>n,σ</sub>′: if [[F]]<sub>σ+4δ</sub> ≤ f, then [[F]]<sup>(i)</sup><sub>σ+4δ</sub> ≤ f for i = 0, 1, and we add the two estimates.
 
-*Small divisors.* A vector \(l\in\mathbb Z^\Lambda\) is called *\(n\)-admissible* if \(l\ne0\) and \(\sum_{j>J_n}|l_j|\le2\). For \(c\in\mathcal C_n\) let \(\mathcal L_n(c)\) be the set of all \(n\)-admissible \(l\) with \(c_n(l)=c\). The first component of \(c\) is denoted by \(c_{\rm low}\); so \(l_{\rm low}=c_{\rm low}\) for all \(l\in\mathcal L_n(c)\). We have \(\mathcal L_n(0)=\emptyset\): \(c_n(l)=0\) implies \(l_{\rm low}=0\) and \(l=\mathbf e_a-\mathbf e_b\) with \(a-b=0\).
+*Small divisors.* A vector l ∈ ℤ<sup>Λ</sup> is called *n-admissible* if l ≠ 0 and ∑<sub>j>J<sub>n</sub></sub> |l<sub>j</sub>| ≤ 2. For c ∈ 𝒞<sub>n</sub> let ℒ<sub>n</sub>(c) be the set of all n-admissible l with c<sub>n</sub>(l) = c. The first component of c is denoted by c<sub>low</sub>; so l<sub>low</sub> = c<sub>low</sub> for all l ∈ ℒ<sub>n</sub>(c). We have ℒ<sub>n</sub>(0) = ∅: c<sub>n</sub>(l) = 0 implies l<sub>low</sub> = 0 and l = 𝐞<sub>a</sub>−𝐞<sub>b</sub> with a−b = 0.
 
-Let \(\omega:B_n\to\mathbb R^\Lambda\) be \(C^1\) and
+Let ω: B<sub>n</sub> → ℝ<sup>Λ</sup> be C<sup>1</sup> and
 
-\[ |\omega_j-j|\le\frac1{5j},\qquad\sum_{i\in\Lambda}\sup_{B_n}|\partial_{v_i}(\omega_j-v_j)|\le\tfrac18\qquad(j\in\Lambda). \tag{4.10}\]
+```math
+|\omega_j-j|\le\frac1{5j},\qquad\sum_{i\in\Lambda}\sup_{B_n}|\partial_{v_i}(\omega_j-v_j)|\le\tfrac18\qquad(j\in\Lambda).\qquad(4.10)
+```
 
-Let \(B_{n+1}\subset B_n\) be a box of generation \(n+1\) with centre \(v_*\). A class \(c\in\mathcal C_n\) is called *bad* for \(B_{n+1}\) if \(c_{\rm low}\ne0\) and
+Let B<sub>n+1</sub> ⊂ B<sub>n</sub> be a box of generation n+1 with centre v<sub>\*</sub>. A class c ∈ 𝒞<sub>n</sub> is called *bad* for B<sub>n+1</sub> if c<sub>low</sub> ≠ 0 and
 
-\[ |c_{\rm low}|>K_n,\quad\text{or}\quad|l\cdot\omega(v_*)|<\chi_n\ \text{ for some }l\in\mathcal L_n(c). \]
+```math
+|c_{\rm low}|>K_n,\quad\text{or}\quad|l\cdot\omega(v_*)|<\chi_n\ \text{ for some }l\inℒ_n(c).
+```
 
-If \(c\) is bad, so is \(-c\).
+If c is bad, so is −c.
 
-**Lemma 4.6.** *Let \(m_0\) be large and let (4.10) hold.*
+**Lemma 4.6.** *Let m<sub>0</sub> be large and let (4.10) hold.*
 
-*(a) If \(c\) is not bad for \(B_{n+1}\) and \(l\in\mathcal L_n(c)\), then \(\|(l\cdot\omega)^{-1}\|_{B_{n+1},\,2^{-m_{n+1}}}\le3\chi_n^{-1}\).*
+*(a) If c is not bad for B<sub>n+1</sub> and l ∈ ℒ<sub>n</sub>(c), then ‖(l·ω)<sup>−1</sup>‖<sub>B<sub>n+1</sub>,2<sup>−m<sub>n+1</sub></sup></sub> ≤ 3χ<sub>n</sub><sup>−1</sup>.*
 
-*(b) For \(l\in\mathcal L_n(c)\), \(c_{\rm low}\ne0\), and \(\chi>0\): \(\mathbb P(|l\cdot\omega(v)|\le\chi\mid v\in B_n)\le4\cdot2^{m_n}\chi\).*
+*(b) For l ∈ ℒ<sub>n</sub>(c), c<sub>low</sub> ≠ 0, and χ > 0: ℙ(|l·ω(v)| ≤ χ | v ∈ B<sub>n</sub>) ≤ 4·2<sup>m<sub>n</sub></sup> χ.*
 
-*(c) If \(0<|c_{\rm low}|\le K_n\), then \(\mathbb P(c\text{ is bad for }B_{n+1}(v)\mid v\in B_n)\le16\cdot2^{-0.95m_n}\).*
+*(c) If 0 < |c<sub>low</sub>| ≤ K<sub>n</sub>, then ℙ(c is bad for B<sub>n+1</sub>(v) | v ∈ B<sub>n</sub>) ≤ 16·2<sup>−0.95m<sub>n</sub></sup>.*
 
-*Proof.* Let \(l\in\mathcal L_n(c)\) and \(D_l=l\cdot\omega\). By (4.10) \(\sum_i\sup|\partial_{v_i}D_l|\le\frac98(|c_{\rm low}|+2)\).
+*Proof.* Let l ∈ ℒ<sub>n</sub>(c) and D<sub>l</sub> = l·ω. By (4.10) $`\sum_i\sup|\partial_{v_i}D_l|\le\frac98(|c_{\rm low}|+2)`$.
 
-(a) If \(c_{\rm low}=0\), then \(l=\pm\mathbf e_a\), \(l=\pm(\mathbf e_a+\mathbf e_b)\), or \(l=\mathbf e_a-\mathbf e_b\) with \(a\ne b\), and \(|D_l|\ge1-\frac25\ge\frac12\) on \(B_n\). If \(0<|c_{\rm low}|\le K_n\), then for \(v\in B_{n+1}\)
+(a) If c<sub>low</sub> = 0, then l = ±𝐞<sub>a</sub>, l = ±(𝐞<sub>a</sub>+𝐞<sub>b</sub>), or l = 𝐞<sub>a</sub>−𝐞<sub>b</sub> with a ≠ b, and |D<sub>l</sub>| ≥ 1−⅖ ≥ ½ on B<sub>n</sub>. If 0 < |c<sub>low</sub>| ≤ K<sub>n</sub>, then for v ∈ B<sub>n+1</sub>
 
-\[ |D_l(v)-D_l(v_*)|\le\tfrac98(K_n+2)2^{-m_{n+1}}\le4\cdot2^{-3.95m_n}\le\tfrac1{12}\chi_n. \tag{4.11}\]
+```math
+|D_l(v)-D_l(v_*)|\le\tfrac98(K_n+2)2^{-m_{n+1}}\le4\cdot2^{-3.95m_n}\le\tfrac1{12}\chi_n.\qquad(4.11)
+```
 
-So in both cases \(|D_l|\ge\frac{11}{12}\chi_n\) on \(B_{n+1}\), and the norm is at most \(\frac{12}{11}\chi_n^{-1}+2^{-m_{n+1}}\cdot\frac98(K_n+2)\cdot2\chi_n^{-2}\le3\chi_n^{-1}\).
+So in both cases $`|D_l|\ge\frac{11}{12}\chi_n`$ on B<sub>n+1</sub>, and the norm is at most $`\frac{12}{11}\chi_n^{-1}+2^{-m_{n+1}}\cdot\frac98(K_n+2)\cdot2\chi_n^{-2}\le3\chi_n^{-1}`$.
 
-(b) Let \(e_j=\operatorname{sgn}l_j\) for \(j\le J_n\) and \(e_j=0\) for \(j>J_n\). Along the lines \(w+te\)
+(b) Let e<sub>j</sub> = sgn l<sub>j</sub> for j ≤ J<sub>n</sub> and e<sub>j</sub> = 0 for j > J<sub>n</sub>. Along the lines w+te
 
-\[ \tfrac d{dt}D_l=\sum_jl_je_j+\sum_jl_j\sum_ie_i\partial_{v_i}(\omega_j-v_j)\ge|c_{\rm low}|-\tfrac18(|c_{\rm low}|+2)\ge\tfrac12|c_{\rm low}|. \]
+```math
+\tfrac d{dt}D_l=\sum_jl_je_j+\sum_jl_j\sum_ie_i\partial_{v_i}(\omega_j-v_j)\ge|c_{\rm low}|-\tfrac18(|c_{\rm low}|+2)\ge\tfrac12|c_{\rm low}|.
+```
 
-So on each such line the set of \(t\) with \(|D_l|\le\chi\) lies in an interval of length \(4\chi/|c_{\rm low}|\). We parametrise \(B_n\) by the points \(w\) of the part of the boundary at which the direction \(e\) enters \(B_n\), and by \(t\ge0\): \(dv=|e\cdot\nu(w)|dS(w)dt\) with the unit normal \(\nu\). This part of the boundary consists of one face orthogonal to the \(j\)-th axis for each \(j\le J_n\) with \(l_j\ne0\); there \(|e\cdot\nu|=1\), and its area is \(\operatorname{vol}(B_n)/(2h_{n,j})\le2^{m_n}\operatorname{vol}(B_n)\). The number of these faces is at most \(|c_{\rm low}|\). This gives (b).
+So on each such line the set of t with |D<sub>l</sub>| ≤ χ lies in an interval of length 4χ/|c<sub>low</sub>|. We parametrise B<sub>n</sub> by the points w of the part of the boundary at which the direction e enters B<sub>n</sub>, and by t ≥ 0: dv = |e·ν(w)|dS(w)dt with the unit normal ν. This part of the boundary consists of one face orthogonal to the j-th axis for each j ≤ J<sub>n</sub> with l<sub>j</sub> ≠ 0; there |e·ν| = 1, and its area is vol(B<sub>n</sub>)/(2h<sub>n,j</sub>) ≤ 2<sup>m<sub>n</sub></sup> vol(B<sub>n</sub>). The number of these faces is at most |c<sub>low</sub>|. This gives (b).
 
-(c) Let \(p_1\) be the last component of \(c\) and \(D_\infty=\sum_{j\le J_n}l_j\omega_j+p_1\), which is the same function for all \(l\in\mathcal L_n(c)\). The proof of (b) applies to \(D_\infty\) as well. For \(l\in\mathcal L_n(c)\) let \(\underline a(l)=\min\{j>J_n:l_j\ne0\}\), \(\min\emptyset=\infty\). By (4.10)
+(c) Let p<sub>1</sub> be the last component of c and D<sub>∞</sub> = ∑<sub>j≤J<sub>n</sub></sub> l<sub>j</sub> ω<sub>j</sub> + p<sub>1</sub>, which is the same function for all l ∈ ℒ<sub>n</sub>(c). The proof of (b) applies to D<sub>∞</sub> as well. For l ∈ ℒ<sub>n</sub>(c) let a̲(l) = min{j > J<sub>n</sub>: l<sub>j</sub> ≠ 0}, min ∅ = ∞. By (4.10)
 
-\[ |D_l-D_\infty|\le\sum_{j>J_n}\frac{|l_j|}{5j}\le\frac2{5\,\underline a(l)}. \]
+```math
+|D_l-D_\infty|\le\sum_{j>J_n}\frac{|l_j|}{5j}\le\frac2{5\,\underline a(l)}.
+```
 
-\(l\) is determined by \(c\) and \(\underline a(l)\): the sum \(q_1\) of the \(l_j\), \(j>J_n\), is \(0,\pm1,\pm2\). If \(q_1=\pm1\) then \(l\) has the one high entry \(\pm1\) at \(j=|p_1|\); if \(q_1=\pm2\) then the high part of \(l\) is \(\pm(\mathbf e_a+\mathbf e_b)\) with \(a=\underline a(l)\), \(a+b=|p_1|\) (\(a=b\) is allowed); if \(q_1=0\) it is \(0\) (then \(p_1=0\)) or \(\operatorname{sgn}(p_1)(\mathbf e_b-\mathbf e_a)\), \(a=\underline a(l)\), \(b=a+|p_1|\).
+l is determined by c and a̲(l): the sum q<sub>1</sub> of the l<sub>j</sub>, j > J<sub>n</sub>, is 0, ±1, ±2. If q<sub>1</sub> = ±1 then l has the one high entry ±1 at j = |p<sub>1</sub>|; if q<sub>1</sub> = ±2 then the high part of l is ±(𝐞<sub>a</sub>+𝐞<sub>b</sub>) with a = a̲(l), a+b = |p<sub>1</sub>| (a = b is allowed); if q<sub>1</sub> = 0 it is 0 (then p<sub>1</sub> = 0) or sgn(p<sub>1</sub>)(𝐞<sub>b</sub>−𝐞<sub>a</sub>), a = a̲(l), b = a+|p<sub>1</sub>|.
 
-Let \(\psi=\chi_n^{1/2}\). Suppose that \(c\) is bad for \(B_{n+1}(v)\). By (4.11) there is \(l\in\mathcal L_n(c)\) with \(|D_l(v)|<2\chi_n\). If \(\underline a(l)>1/\psi\), then \(|D_\infty(v)|<2\chi_n+\frac25\psi\le2\psi\). The number of the \(l\in\mathcal L_n(c)\) with \(\underline a(l)\le1/\psi\) is at most \(1/\psi\). Hence by (b) the conditional probability is at most \(4\cdot2^{m_n}(2\psi+\psi^{-1}\cdot2\chi_n)=16\cdot2^{m_n}\psi=16\cdot2^{-0.95m_n}\). ∎
+Let ψ = χ<sub>n</sub><sup>1/2</sup>. Suppose that c is bad for B<sub>n+1</sub>(v). By (4.11) there is l ∈ ℒ<sub>n</sub>(c) with |D<sub>l</sub>(v)| < 2χ<sub>n</sub>. If a̲(l) > 1/ψ, then |D<sub>∞</sub>(v)| < 2χ<sub>n</sub>+⅖ψ ≤ 2ψ. The number of the l ∈ ℒ<sub>n</sub>(c) with a̲(l) ≤ 1/ψ is at most 1/ψ. Hence by (b) the conditional probability is at most $`4\cdot2^{m_n}(2\psi+\psi^{-1}\cdot2\chi_n)=16\cdot2^{m_n}\psi=16\cdot2^{-0.95m_n}`$. ∎
 
-The point of Lemma 4.6(c) is that a class contains infinitely many (for \(N\to\infty\)) vectors \(l\), but that their divisors accumulate only at the value \(D_\infty\). This is the only place where the decay of \(\omega_j-j\) for \(j\to\infty\) is used (in (a) the bound \(|\omega_j-j|\le\frac15\) would be sufficient); it is due to the smoothing by one derivative, which the wave equation provides.
+The point of Lemma 4.6(c) is that a class contains infinitely many (for N → ∞) vectors l, but that their divisors accumulate only at the value D<sub>∞</sub>. This is the only place where the decay of ω<sub>j</sub>−j for j → ∞ is used (in (a) the bound |ω<sub>j</sub>−j| ≤ ⅕ would be sufficient); it is due to the smoothing by one derivative, which the wave equation provides.
 
 ### 4.5 The theorem
 
-Let \(\alpha=\frac1{2\mathrm i}\sum_kI_k(\bar z_kdz_k-z_kd\bar z_k)\). At real points \(\alpha=\sum_kI_k|z_k|^2d\theta_k\), \(z_k=|z_k|e^{\mathrm i\theta_k}\). For families \(A=(A_k)_{k\in\Lambda}\) of functions \(A_k(\theta)=\sum_{l\in\mathbb Z^\Lambda}A_{k,l}e^{\mathrm il\cdot\theta}\) on \(\mathbb T^\Lambda\) let
+Let $`\alpha=\frac1{2\mathrm i}\sum_kI_k(\bar z_kdz_k-z_kd\bar z_k)`$. At real points α = ∑<sub>k</sub> I<sub>k</sub>|z<sub>k</sub>|<sup>2</sup>dθ<sub>k</sub>, $`z_k=|z_k|e^{\mathrm i\theta_k}`$. For families A = (A<sub>k</sub>)<sub>k∈Λ</sub> of functions $`A_k(\theta)=\sum_{l\inℤ^\Lambda}A_{k,l}e^{\mathrm il\cdot\theta}`$ on 𝕋<sup>Λ</sup> let
 
-\[ |A|^\circ=\sup_{k\in\Lambda}\sum_lW_k(\operatorname{supp}l)\,|A_{k,l}|^s\,e^{s|l|/2}. \]
+```math
+|A|^\circ=\sup_{k\in\Lambda}\sum_lW_k(\mathrm{supp}\,l)\,|A_{k,l}|^s\,e^{s|l|/2}.
+```
 
-**Theorem 2.** *For every \(c'\in(0,\frac1{1000}]\) there is \(m_*\) with the following property. Let \(m_0\ge m_*\), let \(\Lambda=\{1,\dots,N\}\), \(I_j>0\), let \(B_0\) be a box as in Section 4.4 with (4.9), and \(v\) uniformly distributed in \(B_0\). Let*
+**Theorem 2.** *For every c′ ∈ (0,1/1000] there is m<sub>\*</sub> with the following property. Let m<sub>0</sub> ≥ m<sub>\*</sub>, let Λ = {1,…,N}, I<sub>j</sub> > 0, let B<sub>0</sub> be a box as in Section 4.4 with (4.9), and v uniformly distributed in B<sub>0</sub>. Let*
 
-\[ H_0=\sum_{j\in\Lambda}\omega^{(0)}_j(v)I_jy_j+R_0+Q_0 \]
+```math
+H_0=\sum_{j\in\Lambda}\omega^{(0)}_j(v)I_jy_j+R_0+Q_0
+```
 
-*(scale \(\varsigma_0\)) be a real series with coefficients in \(C^1(B_0)\), where \(R_0+Q_0\) has no constant term, and assume*
+*(scale ς<sub>0</sub>) be a real series with coefficients in C<sup>1</sup>(B<sub>0</sub>), where R<sub>0</sub>+Q<sub>0</sub> has no constant term, and assume*
 
-* *(H1) \(|\omega_j^{(0)}(v)-j|\le\frac1{10j}\) and \(\sum_{i\in\Lambda}\sup_{B_0}|\partial_{v_i}(\omega_j^{(0)}-v_j)|\le\frac1{16}\) for all \(j\in\Lambda\);*
-* *(H2) \(\bigl\|[\![R_0]\!]_{0,1}\bigr\|_{g_0}\le2^{-m_0/100}\) and \(\bigl\|[\![Q_0]\!]_{0,1}\bigr\|_{g_0}\le2^{-m_0/100}\).*
+* *(H1) $`|\omega_j^{(0)}(v)-j|\le\frac1{10j}`$ and $`\sum_{i\in\Lambda}\sup_{B_0}|\partial_{v_i}(\omega_j^{(0)}-v_j)|\le\frac1{16}`$ for all j ∈ Λ;*
+* *(H2) ‖[[R<sub>0</sub>]]<sub>0,1</sub>‖<sub>g<sub>0</sub></sub> ≤ 2<sup>−m<sub>0</sub>/100</sup> and ‖[[Q<sub>0</sub>]]<sub>0,1</sub>‖<sub>g<sub>0</sub></sub> ≤ 2<sup>−m<sub>0</sub>/100</sup>.*
 
-*Then there is a Borel set \(G\subset B_0\) with \(\mathbb P(G)\ge1-2^{-m_0/2}\) such that for every \(v\in G\) there are \(\omega\in\mathbb R^\Lambda\) and real analytic \(A_k:\mathbb T^\Lambda\to\mathbb C\) with the following properties. Let \(\mathbf K(\theta)\) be the real point with \(z_k=e^{\mathrm i\theta_k}(1+A_k(\theta))\).*
+*Then there is a Borel set G ⊂ B<sub>0</sub> with ℙ(G) ≥ 1−2<sup>−m<sub>0</sub>/2</sup> such that for every v ∈ G there are ω ∈ ℝ<sup>Λ</sup> and real analytic A<sub>k</sub>: 𝕋<sup>Λ</sup> → ℂ with the following properties. Let 𝐊(θ) be the real point with $`z_k=e^{\mathrm i\theta_k}(1+A_k(\theta))`$.*
 
-*(a) For every \(\theta\in\mathbb T^\Lambda\) the function \(t\mapsto\mathbf K(\theta+t\omega)\), \(t\in\mathbb R\), is a solution of the Hamiltonian equations of \(H_0\) (bracket (4.1) with \(\varsigma=\varsigma_0\)) at the parameter value \(v\).*
+*(a) For every θ ∈ 𝕋<sup>Λ</sup> the function t ↦ 𝐊(θ+tω), t ∈ ℝ, is a solution of the Hamiltonian equations of H<sub>0</sub> (bracket (4.1) with ς = ς<sub>0</sub>) at the parameter value v.*
 
-*(b) \(|A|^\circ\le2^{-m_0/300}\).*
+*(b) |A|<sup>∘</sup> ≤ 2<sup>−m<sub>0</sub>/300</sup>.*
 
-*(c) \(|\omega_j-\omega_j^{(0)}(v)|\le2^{-8m_0}/j\) for all \(j\in\Lambda\).*
+*(c) |ω<sub>j</sub>−ω<sub>j</sub><sup>(0)</sup>(v)| ≤ 2<sup>−8m<sub>0</sub></sup>/j for all j ∈ Λ.*
 
-*(d) \(\omega\) is a Borel function of \(v\in G\). If \(n\ge0\), \(l\ne0\), \(\operatorname{supp}l\subset[1,J_n]\) and \(|l|\le2^{m_n}\), then \(\mathbb P(v\in G,\ |l\cdot\omega(v)|\le2^{-2m_n})\le8\cdot2^{-m_n}\).*
+*(d) ω is a Borel function of v ∈ G. If n ≥ 0, l ≠ 0, supp l ⊂ [1,J<sub>n</sub>] and |l| ≤ 2<sup>m<sub>n</sub></sup>, then ℙ(v ∈ G, |l·ω(v)| ≤ 2<sup>−2m<sub>n</sub></sup>) ≤ 8·2<sup>−m<sub>n</sub></sup>.*
 
-*(e) \(\int_\gamma\mathbf K^*\alpha=\int_\gamma\sum_kI_kd\theta_k\) for every piecewise \(C^1\) closed curve \(\gamma\) in \(\mathbb T^\Lambda\).*
+*(e) ∫<sub>γ</sub> 𝐊<sup>\*</sup> α = ∫<sub>γ</sub> ∑<sub>k</sub> I<sub>k</sub> dθ<sub>k</sub> for every piecewise C<sup>1</sup> closed curve γ in 𝕋<sup>Λ</sup>.*
 
-The decomposition of the perturbation into \(R_0\) and \(Q_0\) is arbitrary here; it will be fixed at once. A monomial \(e_\mu\), \(\mu=(l,m)\ne(0,0)\), is called *of type \(R\) at level \(n\)* if
+The decomposition of the perturbation into R<sub>0</sub> and Q<sub>0</sub> is arbitrary here; it will be fixed at once. A monomial e<sub>μ</sub>, μ = (l,m) ≠ (0,0), is called *of type R at level n* if
 
-\[ |m|\le1\quad\text{and}\quad a_n(\mu):=\sum_{j>J_n}d_j(\mu)\le2, \]
+```math
+|m|\le1\quad\text{and}\quad a_n(\mu):=\sum_{j>J_n}d_j(\mu)\le2,
+```
 
-and *of type \(Q\) at level \(n\)* otherwise. For \(\mu\) of type \(R\), \(l=0\) or \(l\) is \(n\)-admissible. We assume, as we may (the assumption (H2) becomes \(\|\cdot\|\le2\cdot2^{-m_0/100}\), and this factor is irrelevant below), that \(R_0\) consists of the monomials of type \(R\) at level \(0\) and \(Q_0\) of the others.
+and *of type Q at level n* otherwise. For μ of type R, l = 0 or l is n-admissible. We assume, as we may (the assumption (H2) becomes ‖·‖≤ 2·2<sup>−m<sub>0</sub>/100</sup>, and this factor is irrelevant below), that R<sub>0</sub> consists of the monomials of type R at level 0 and Q<sub>0</sub> of the others.
 
 ### 4.6 Proof of Theorem 2: one level
 
-Let \(\epsilon_n=2\cdot2^{-m_n/100}\). For \(n=0,1,2,\dots\) we construct, for every box \(B_n\) of generation \(n\) contained in a certain set \(G_{n-1}\) (\(G_{-1}=B_0\)), a real Hamiltonian
+Let ϵ<sub>n</sub> = 2·2<sup>−m<sub>n</sub>/100</sup>. For n = 0, 1, 2, … we construct, for every box B<sub>n</sub> of generation n contained in a certain set G<sub>n−1</sub> (G<sub>−1</sub> = B<sub>0</sub>), a real Hamiltonian
 
-\[ H_n=\sum_j\omega_j^{(n)}(v)I_jy_j+R_n+Q_n\qquad(v\in B_n,\ \text{scale }\varsigma_n) \]
+```math
+H_n=\sum_j\omega_j^{(n)}(v)I_jy_j+R_n+Q_n\qquad(v\in B_n,\ \text{scale }\varsigma_n)
+```
 
-without constant term, where all monomials of \(R_n\) are of type \(R\) and all monomials of \(Q_n\) are of type \(Q\) at level \(n\), and where \(\omega^{(n)}\) satisfies (4.10). Let \(\hat r_n=[\![R_n]\!]_{n,\sigma_n}\), \(\hat q_n=[\![Q_n]\!]_{n,\sigma_n}\) (class functions on \(\mathcal C_n\) depending on the box \(B_n\)), \(\|\cdot\|=\|\cdot\|_{g_n}\), and
+without constant term, where all monomials of R<sub>n</sub> are of type R and all monomials of Q<sub>n</sub> are of type Q at level n, and where ω<sup>(n)</sup> satisfies (4.10). Let r̂<sub>n</sub> = [[R<sub>n</sub>]]<sub>n,σ<sub>n</sub></sub>, q̂<sub>n</sub> = [[Q<sub>n</sub>]]<sub>n,σ<sub>n</sub></sub> (class functions on 𝒞<sub>n</sub> depending on the box B<sub>n</sub>), ‖·‖= ‖·‖<sub>g<sub>n</sub></sub>, and
 
-\[ G_n=\{v\in G_{n-1}:\ \|\hat r_n\|\le\epsilon_n,\ \|\hat q_n\|\le\epsilon_n\}. \]
+```math
+G_n=\{v\in G_{n-1}:\ \|\hat r_n\|\le\epsilon_n,\ \|\hat q_n\|\le\epsilon_n\}.
+```
 
-\(G_n\) is a union of boxes of generation \(n\), and \(G_0=B_0\).
+G<sub>n</sub> is a union of boxes of generation n, and G<sub>0</sub> = B<sub>0</sub>.
 
-Let \(B_n\subset G_n\), and let \(B_{n+1}\subset B_n\) be a box of generation \(n+1\). We write \(m,\delta,\chi,K,\epsilon,\omega,\dots\) for \(m_n,\delta_n,\chi_n,K_n,\epsilon_n,\omega^{(n)},\dots\) and \(\mathcal N=\sum_j\omega_jI_jy_j\). The series below have coefficients in \(C^1(B_{n+1})\), and we use \([\![\cdot]\!]'_{\sigma}=[\![\cdot]\!]_{n,\sigma}'\). A Hamiltonian \(E\) without constant term is decomposed as follows:
+Let B<sub>n</sub> ⊂ G<sub>n</sub>, and let B<sub>n+1</sub> ⊂ B<sub>n</sub> be a box of generation n+1. We write m, δ, χ, K, ϵ, ω, … for m<sub>n</sub>, δ<sub>n</sub>, χ<sub>n</sub>, K<sub>n</sub>, ϵ<sub>n</sub>, ω<sup>(n)</sup>, … and 𝒩 = ∑<sub>j</sub> ω<sub>j</sub> I<sub>j</sub> y<sub>j</sub>. The series below have coefficients in C<sup>1</sup>(B<sub>n+1</sub>), and we use [[·]]′<sub>σ</sub> = [[·]]<sub>n,σ</sub>′. A Hamiltonian E without constant term is decomposed as follows:
 
-\[ E=E^Z+E^{\rm good}+E^{\rm bad}+E^Q, \]
+```math
+E=E^Z+E^{\rm good}+E^{\rm bad}+E^Q,
+```
 
-where \(E^Q\) consists of the monomials of type \(Q\) at level \(n\), \(E^Z\) of the monomials \(y_j\), and \(E^{\rm good}\), \(E^{\rm bad}\) of the monomials of type \(R\) with \(l\neq0\) whose class \(c_n(l)\) is not bad or bad for \(B_{n+1}\). Constant terms (functions of \(v\)) will be omitted without notice.
+where E<sup>Q</sup> consists of the monomials of type Q at level n, E<sup>Z</sup> of the monomials y<sub>j</sub>, and E<sup>good</sup>, E<sup>bad</sup> of the monomials of type R with l ≠ 0 whose class c<sub>n</sub>(l) is not bad or bad for B<sub>n+1</sub>. Constant terms (functions of v) will be omitted without notice.
 
-*Substeps.* Let \(H^{(0)}=H_n\), \(T^{(0)}=R_n+Q_n\), \(Y_0=R_n^{\rm good}\). For \(i=0,1,\dots,199\) let
+*Substeps.* Let H<sup>(0)</sup> = H<sub>n</sub>, T<sup>(0)</sup> = R<sub>n</sub>+Q<sub>n</sub>, Y<sub>0</sub> = R<sub>n</sub><sup>good</sup>. For i = 0, 1, …, 199 let
 
-\[ F_i=\sum_\mu\frac{(Y_i)_\mu}{\mathrm i\,l\cdot\omega}e_\mu\ \ (\mu=(l,m)),\qquad H^{(i+1)}=H^{(i)}\circ\varphi^1_{F_i}=\mathcal N+T^{(i+1)},\qquad Y_{i+1}=E_i^{\rm good}, \]
+```math
+F_i=\sum_\mu\frac{(Y_i)_\mu}{\mathrm i\,l\cdot\omega}e_\mu\ \ (\mu=(l,m)),\qquad H^{(i+1)}=H^{(i)}\circ\varphi^1_{F_i}=𝒩+T^{(i+1)},\qquad Y_{i+1}=E_i^{\rm good},
+```
 
-where \(E_i\) is defined as follows. By (4.3) \(\{\mathcal N,F_i\}=-Y_i\). Hence \(\mathcal N\circ\varphi_{F_i}^1=\mathcal N-\int_0^1Y_i\circ\varphi_{F_i}^tdt\), and
+where E<sub>i</sub> is defined as follows. By (4.3) {𝒩,F<sub>i</sub>} = −Y<sub>i</sub>. Hence 𝒩∘φ<sub>F<sub>i</sub></sub><sup>1</sup> = 𝒩 − ∫<sub>0</sub><sup>1</sup> Y<sub>i</sub>∘φ<sub>F<sub>i</sub></sub><sup>t</sup> dt, and
 
-\[ T^{(i+1)}=T^{(i)}-Y_i+E_i,\qquad E_i=\bigl(T^{(i)}\circ\varphi^1_{F_i}-T^{(i)}\bigr)-\int_0^1\bigl(Y_i\circ\varphi^t_{F_i}-Y_i\bigr)dt. \tag{4.12}\]
+```math
+T^{(i+1)}=T^{(i)}-Y_i+E_i,\qquad E_i=\bigl(T^{(i)}\circ\varphi^1_{F_i}-T^{(i)}\bigr)-\int_0^1\bigl(Y_i\circ\varphi^t_{F_i}-Y_i\bigr)dt.\qquad(4.12)
+```
 
-*Majorants.* Put \(\sigma^{(i)}=\sigma_n-4i\delta\). We define class functions, which depend on \(\hat r_n,\hat q_n\) only and not on the box \(B_{n+1}\), by \(\hat y_0=\hat r_n\) and
+*Majorants.* Put σ<sup>(i)</sup> = σ<sub>n</sub>−4iδ. We define class functions, which depend on r̂<sub>n</sub>, q̂<sub>n</sub> only and not on the box B<sub>n+1</sub>, by ŷ<sub>0</sub> = r̂<sub>n</sub> and
 
-\[ \hat e_i=2\,\mathcal P_\delta\bigl(3^s\chi^{-s}\hat y_i\bigr)*\Bigl(\hat r_n+\hat q_n+\sum_{i'<i}\hat e_{i'}\Bigr),\qquad\hat y_{i+1}=\hat e_i. \]
+```math
+\hat e_i=2\,𝒫_\delta\bigl(3^s\chi^{-s}\hat y_i\bigr)*\Bigl(\hat r_n+\hat q_n+\sum_{i'<i}\hat e_{i'}\Bigr),\qquad\hat y_{i+1}=\hat e_i.
+```
 
-We claim that for \(m_0\) large, for all \(i\le199\),
+We claim that for m<sub>0</sub> large, for all i ≤ 199,
 
-\[ [\![Y_i]\!]'_{\sigma^{(i)}}\le\hat y_i,\quad[\![E_i]\!]'_{\sigma^{(i+1)}}\le\hat e_i,\qquad\|\hat e_i\|\le2^{-0.006(i+1)m}\|\hat r_n\|. \tag{4.13}\]
+```math
+[\![Y_i]\!]'_{\sigma^{(i)}}\le\hat y_i,\quad[\![E_i]\!]'_{\sigma^{(i+1)}}\le\hat e_i,\qquad\|\hat e_i\|\le2^{-0.006(i+1)m}\|\hat r_n\|.\qquad(4.13)
+```
 
-First the norms. \(\|3^s\chi^{-s}\hat y_0\|\le2\cdot2^{0.0039m}\epsilon\le4\cdot2^{-0.0061m}\le\frac18s\delta^2\). By Lemma 4.5 \(\|\mathcal P_\delta(3^s\chi^{-s}\hat y_i)\|\le C\delta^{-3}2^{0.0039m}\|\hat y_i\|\) as long as \(\|\hat y_i\|\le\epsilon\), hence, if the third assertion of (4.13) holds for the smaller indices, \(\|\hat e_i\|\le C\delta^{-3}2^{0.0039m}\|\hat y_i\|\cdot3\epsilon\le2^{-0.006m}\|\hat y_i\|\). This is the third assertion.
+First the norms. $`\|3^s\chi^{-s}\hat y_0\|\le2\cdot2^{0.0039m}\epsilon\le4\cdot2^{-0.0061m}\le\frac18s\delta^2`$. By Lemma 4.5 ‖𝒫<sub>δ</sub>(3<sup>s</sup> χ<sup>−s</sup> ŷ<sub>i</sub>)‖ ≤ Cδ<sup>−3</sup> 2<sup>0.0039m</sup>‖ŷ<sub>i</sub>‖ as long as ‖ŷ<sub>i</sub>‖ ≤ ϵ, hence, if the third assertion of (4.13) holds for the smaller indices, $`\|\hat e_i\|\le C\delta^{-3}2^{0.0039m}\|\hat y_i\|\cdot3\epsilon\le2^{-0.006m}\|\hat y_i\|`$. This is the third assertion.
 
-Now the first two, by induction. The first one is clear for \(i=0\) and follows from the second one with \(i-1\) for \(i\ge1\). By (4.12) and the definition of the \(Y_{i'}\), \(T^{(i)}\) arises from \(R_n+Q_n+\sum_{i'<i}E_{i'}\) by omitting certain monomials from each summand; so \([\![T^{(i)}]\!]'_{\sigma^{(i)}}\le\hat r_n+\hat q_n+\sum_{i'<i}\hat e_{i'}\), and the same bound holds for \(Y_i\), because \(Y_i\) is a part of \(R_n\) or of \(E_{i-1}\). The coefficient of \(F_i\) at \(\mu=(l,m)\) is \((Y_i)_\mu/(\mathrm il\cdot\omega)\), where \(l\) is \(n\)-admissible and its class is not bad. By Lemma 4.6(a) \([\![F_i]\!]'_{\sigma^{(i)}}\le3^s\chi^{-s}\hat y_i\). Lemma 4.5 with \(\sigma=\sigma^{(i+1)}\) yields the second assertion. (\(F_i\) is real, since \(Y_i\) is real and the set of bad classes is symmetric. The flow \(\varphi_{F_i}^t\) maps \(\mathcal D_{\sigma^{(i+1)}}\) into \(\mathcal D_{\sigma^{(i)}}\).)
+Now the first two, by induction. The first one is clear for i = 0 and follows from the second one with i−1 for i ≥ 1. By (4.12) and the definition of the Y<sub>i′</sub>, T<sup>(i)</sup> arises from R<sub>n</sub> + Q<sub>n</sub> + ∑<sub>i′\<i</sub> E<sub>i′</sub> by omitting certain monomials from each summand; so $`[\![T^{(i)}]\!]'_{\sigma^{(i)}}\le\hat r_n+\hat q_n+\sum_{i'<i}\hat e_{i'}`$, and the same bound holds for Y<sub>i</sub>, because Y<sub>i</sub> is a part of R<sub>n</sub> or of E<sub>i−1</sub>. The coefficient of F<sub>i</sub> at μ = (l,m) is $`(Y_i)_\mu/(\mathrm il\cdot\omega)`$, where l is n-admissible and its class is not bad. By Lemma 4.6(a) [[F<sub>i</sub>]]′<sub>σ<sup>(i)</sup></sub> ≤ 3<sup>s</sup> χ<sup>−s</sup> ŷ<sub>i</sub>. Lemma 4.5 with σ = σ<sup>(i+1)</sup> yields the second assertion. (F<sub>i</sub> is real, since Y<sub>i</sub> is real and the set of bad classes is symmetric. The flow φ<sub>F<sub>i</sub></sub><sup>t</sup> maps 𝒟<sub>σ<sup>(i+1)</sup></sub> into 𝒟<sub>σ<sup>(i)</sup></sub>.)
 
-The third assertion of (4.13) and \(\|\hat r_n\|\le\epsilon\) imply, for \(m_0\) large,
+The third assertion of (4.13) and ‖r̂<sub>n</sub>‖ ≤ ϵ imply, for m<sub>0</sub> large,
 
-\[ \sum_{i\le199}\|\hat e_i\|\le\|\hat r_n\|,\qquad\|\hat e_{199}\|\le2^{-1.2m}\|\hat r_n\|. \tag{4.14}\]
+```math
+\sum_{i\le199}\|\hat e_i\|\le\|\hat r_n\|,\qquad\|\hat e_{199}\|\le2^{-1.2m}\|\hat r_n\|.\qquad(4.14)
+```
 
-*Result of the substeps.* Let \(\sigma'=\sigma^{(200)}=\sigma_n-800\delta\), and let \(\hat b=\hat r_n+\sum_{i\le199}\hat e_i\), \(\|\hat b\|\le2\|\hat r_n\|\). Then
+*Result of the substeps.* Let σ′ = σ<sup>(200)</sup> = σ<sub>n</sub>−800δ, and let b̂ = r̂<sub>n</sub> + ∑<sub>i≤199</sub> ê<sub>i</sub>, ‖b̂‖ ≤ 2‖r̂<sub>n</sub>‖. Then
 
-\[ H^{(200)}=\mathcal N+Z+B^{\rm bad}+Y_{200}+Q',\quad Z=R_n^Z+\sum_iE_i^Z,\quad B^{\rm bad}=R_n^{\rm bad}+\sum_iE_i^{\rm bad},\quad Q'=Q_n+\sum_iE_i^Q, \]
+```math
+H^{(200)}=𝒩+Z+B^{\rm bad}+Y_{200}+Q',\quad Z=R_n^Z+\sum_iE_i^Z,\quad B^{\rm bad}=R_n^{\rm bad}+\sum_iE_i^{\rm bad},\quad Q'=Q_n+\sum_iE_i^Q,
+```
 
-\[ [\![B^{\rm bad}]\!]'_{\sigma'}(c)\le\mathbf 1_{\{c\text{ bad for }B_{n+1}\}}\,\hat b(c),\qquad\bigl\|[\![Y_{200}]\!]'_{\sigma'}\bigr\|\le2^{-1.2m}\epsilon,\qquad\bigl\|[\![Q']\!]'_{\sigma'}\bigr\|\le2\epsilon,\qquad\bigl\|[\![Z]\!]_{\sigma'}'\bigr\|\le2\epsilon. \tag{4.15}\]
+```math
+[\![B^{\rm bad}]\!]'_{\sigma'}(c)\le𝟏_{\{c\text{ bad for }B_{n+1}\}}\,\hat b(c),\qquad\bigl\|[\![Y_{200}]\!]'_{\sigma'}\bigr\|\le2^{-1.2m}\epsilon,\qquad\bigl\|[\![Q']\!]'_{\sigma'}\bigr\|\le2\epsilon,\qquad\bigl\|[\![Z]\!]_{\sigma'}'\bigr\|\le2\epsilon.\qquad(4.15)
+```
 
-*Frequencies.* Let \(Z=\sum_j\eta_jI_jy_j\), and \(\omega_j^{(n+1)}=\omega_j^{(n)}+\eta_j\). In (4.6) the row \(k=j\) and the monomial \(y_j\) (class \(0\), weight \((e^{\sigma'}\beta_j)^{2s}\)) give, with the two versions of the norm, \(j\sup_{B_{n+1}}|\eta_j|\le(2\epsilon)^{1/s}\) and \(\sup|\eta_j|+2^{-m_{n+1}}\sum_i\sup|\partial_{v_i}\eta_j|\le(2\epsilon)^{1/s}\). Since \((2\epsilon)^{1/s}=4^{1000}2^{-10m}\le2^{-9m}\) for \(m_0\) large,
+*Frequencies.* Let Z = ∑<sub>j</sub> η<sub>j</sub> I<sub>j</sub> y<sub>j</sub>, and ω<sub>j</sub><sup>(n+1)</sup> = ω<sub>j</sub><sup>(n)</sup>+η<sub>j</sub>. In (4.6) the row k = j and the monomial y<sub>j</sub> (class 0, weight (e<sup>σ′</sup> β<sub>j</sub>)<sup>2s</sup>) give, with the two versions of the norm, j sup<sub>B<sub>n+1</sub></sub> |η<sub>j</sub>| ≤ (2ϵ)<sup>1/s</sup> and $`\sup|\eta_j|+2^{-m_{n+1}}\sum_i\sup|\partial_{v_i}\eta_j|\le(2\epsilon)^{1/s}`$. Since (2ϵ)<sup>1/s</sup> = 4<sup>1000</sup> 2<sup>−10m</sup> ≤ 2<sup>−9m</sup> for m<sub>0</sub> large,
 
-\[ \sup_{B_{n+1}}|\eta_j|\le2^{-9m_n}/j,\qquad\sum_i\sup_{B_{n+1}}|\partial_{v_i}\eta_j|\le2^{4m_n-9m_n}=2^{-5m_n}. \tag{4.16}\]
+```math
+\sup_{B_{n+1}}|\eta_j|\le2^{-9m_n}/j,\qquad\sum_i\sup_{B_{n+1}}|\partial_{v_i}\eta_j|\le2^{4m_n-9m_n}=2^{-5m_n}.\qquad(4.16)
+```
 
-By (H1) and (4.16) for all previous levels, (4.10) holds for \(\omega^{(n+1)}\) on \(B_{n+1}\).
+By (H1) and (4.16) for all previous levels, (4.10) holds for ω<sup>(n+1)</sup> on B<sub>n+1</sub>.
 
 ### 4.7 Transition to the next level
 
-\(H^{(200)}\) is a function on the phase space, written as a series in \(z,\bar z\) and \(y=\varsigma_n^{-1}(z\bar z-1)\). Let \(y'=\varsigma_{n+1}^{-1}(z\bar z-1)\), so \(y=\rho_ny'\), and
+H<sup>(200)</sup> is a function on the phase space, written as a series in z, z̄ and y = ς<sub>n</sub><sup>−1</sup>(zz̄−1). Let y′ = ς<sub>n+1</sub><sup>−1</sup>(zz̄−1), so y = ρ<sub>n</sub> y′, and
 
-\[ H_{n+1}=\rho_n^{-1}H^{(200)}\quad\text{(without constant term), written as a series in }z,\bar z,y'. \]
+```math
+H_{n+1}=\rho_n^{-1}H^{(200)}\quad\text{(without constant term), written as a series in }z,\bar z,y'.
+```
 
-The bracket (4.1) with \(\varsigma_{n+1}=\rho_n\varsigma_n\) is \(\rho_n\) times the bracket with \(\varsigma_n\). So \(H_{n+1}\) with \(\varsigma_{n+1}\) and \(H^{(200)}\) with \(\varsigma_n\) have the same Hamiltonian equations. The coefficient at \((l,m)\) is multiplied by \(\rho_n^{|m|-1}\). In particular the integrable part is \(\sum_j\omega_j^{(n+1)}I_jy_j'\). \(R_{n+1}\) and \(Q_{n+1}\) are the parts of \(\rho_n^{-1}(B^{\rm bad}+Y_{200}+Q')\) which are of type \(R\) and of type \(Q\) at level \(n+1\). The monomials of \(B^{\rm bad}\) and \(Y_{200}\) have \(|m|\le1\), \(a_n(\mu)\le2\), hence \(a_{n+1}(\mu)\le2\): they belong to \(R_{n+1}\).
+The bracket (4.1) with ς<sub>n+1</sub> = ρ<sub>n</sub> ς<sub>n</sub> is ρ<sub>n</sub> times the bracket with ς<sub>n</sub>. So H<sub>n+1</sub> with ς<sub>n+1</sub> and H<sup>(200)</sup> with ς<sub>n</sub> have the same Hamiltonian equations. The coefficient at (l,m) is multiplied by ρ<sub>n</sub><sup>|m|−1</sup>. In particular the integrable part is ∑<sub>j</sub> ω<sub>j</sub><sup>(n+1)</sup> I<sub>j</sub> y<sub>j</sub>′. R<sub>n+1</sub> and Q<sub>n+1</sub> are the parts of ρ<sub>n</sub><sup>−1</sup>(B<sup>bad</sup>+Y<sub>200</sub>+Q′) which are of type R and of type Q at level n+1. The monomials of B<sup>bad</sup> and Y<sub>200</sub> have |m| ≤ 1, a<sub>n</sub>(μ) ≤ 2, hence a<sub>n+1</sub>(μ) ≤ 2: they belong to R<sub>n+1</sub>.
 
-We have to compare the norms of level \(n+1\) with those of level \(n\).
+We have to compare the norms of level n+1 with those of level n.
 
-**Lemma 4.7.** *Let \(m_0\) be large, let \(E\) be a series with coefficients in \(C^1(B_{n+1})\), and let \(E_a\) be the part of \(E\) which consists of the monomials with \(a_n(\mu)=a\). Then for \(\sigma'-\delta_n\le\sigma''\le\sigma'\)*
+**Lemma 4.7.** *Let m<sub>0</sub> be large, let E be a series with coefficients in C<sup>1</sup>(B<sub>n+1</sub>), and let E<sub>a</sub> be the part of E which consists of the monomials with a<sub>n</sub>(μ) = a. Then for σ′−δ<sub>n</sub> ≤ σ″ ≤ σ′*
 
-\[ \bigl\|[\![E_a]\!]_{n+1,\sigma_{n+1}}\bigr\|_{g_{n+1}}\le\Theta_a\,\bigl\|[\![E_a]\!]'_{n,\sigma''}\bigr\|_{g_n},\qquad\Theta_a\le2^{0.005m_n}\ (a\le2),\qquad\sum_{a\ge3}\Theta_a\le2^{-0.18m_n}. \]
+```math
+\bigl\|[\![E_a]\!]_{n+1,\sigma_{n+1}}\bigr\|_{g_{n+1}}\le\Theta_a\,\bigl\|[\![E_a]\!]'_{n,\sigma''}\bigr\|_{g_n},\qquad\Theta_a\le2^{0.005m_n}\ (a\le2),\qquad\sum_{a\ge3}\Theta_a\le2^{-0.18m_n}.
+```
 
-*(Here \([\![\cdot]\!]_{n+1,\sigma}\) is formed with the classes and weights of level \(n+1\) and the coefficients at \(\mu=(l,m)\) with respect to \(y\); the factor \(\rho_n^{|m|-1}\) is not included.)*
+*(Here [[·]]<sub>n+1,σ</sub> is formed with the classes and weights of level n+1 and the coefficients at μ = (l,m) with respect to y; the factor ρ<sub>n</sub><sup>|m|−1</sup> is not included.)*
 
-*Proof.* The coefficient norms are the same on both sides (\(B=B_{n+1}\), \(\vartheta=2^{-m_{n+1}}\)). So we have to compare the weights and the classes.
+*Proof.* The coefficient norms are the same on both sides (B = B<sub>n+1</sub>, ϑ = 2<sup>−m<sub>n+1</sub></sup>). So we have to compare the weights and the classes.
 
-*Weights.* Let \(\phi(j)=\min\{\max(1,j/J_{n-1}),J_n/J_{n-1}\}\). Then \(\beta_{n,j}/\beta_{n+1,j}=\phi(j)^D\) (check the cases \(j\le J_{n-1}\), \(J_{n-1}<j\le J_n\), \(j>J_n\)). Consider the row \(k\) of (4.6) and a monomial \(\mu=(l,m)\) with \(k\in\operatorname{supp}\mu\), \(a=a_n(\mu)\). The quotient of the two weights is \(\Omega^{sD}e^{-s(\sigma''-\sigma_{n+1})|\mu|}\) with
+*Weights.* Let ϕ(j) = min{max(1,j/J<sub>n−1</sub>),J<sub>n</sub>/J<sub>n−1</sub>}. Then β<sub>n,j</sub>/β<sub>n+1,j</sub> = ϕ(j)<sup>D</sup> (check the cases j ≤ J<sub>n−1</sub>, J<sub>n−1</sub> < j ≤ J<sub>n</sub>, j > J<sub>n</sub>). Consider the row k of (4.6) and a monomial μ = (l,m) with k ∈ supp μ, a = a<sub>n</sub>(μ). The quotient of the two weights is Ω<sup>sD</sup> e<sup>−s(σ″−σ<sub>n+1</sub>)|μ|</sup> with
 
-\[ \Omega=\phi(k)^2\prod_j\phi(j)^{-d_j(\mu)}\cdot\frac{1+|p(l)|/J_n}{1+|p(l)|/J_{n-1}} . \]
+```math
+\Omega=\phi(k)^2\prod_j\phi(j)^{-d_j(\mu)}\cdot\frac{1+|p(l)|/J_n}{1+|p(l)|/J_{n-1}} .
+```
 
-*If \(a\ge3\)*, then \(\phi(k)\le J_n/J_{n-1}\), \(\prod_j\phi(j)^{d_j}\ge(J_n/J_{n-1})^a\) and the last factor is \(\le1\), so by (4.8) \(\Omega^{sD}\le(J_n/J_{n-1})^{-(a-2)sD}=2^{-(a-2)m_n/5}\).
+*If a ≥ 3*, then ϕ(k) ≤ J<sub>n</sub>/J<sub>n−1</sub>, ∏<sub>j</sub> ϕ(j)<sup>d<sub>j</sub></sup> ≥ (J<sub>n</sub>/J<sub>n−1</sub>)<sup>a</sup> and the last factor is ≤ 1, so by (4.8) Ω<sup>sD</sup> ≤ (J<sub>n</sub>/J<sub>n−1</sub>)<sup>−(a−2)sD</sup> = 2<sup>−(a−2)m<sub>n</sub>/5</sup>.
 
-*In every case* \(\Omega\le3|\mu|\). This is clear if \(d_k(\mu)\ge2\). Let \(d_k(\mu)=1\), so \(l_k=\pm1\). Let \(i\) be the largest index \(\ne k\) with \(l_i\ne0\) (\(i:=0\) if there is none). Then \(k\le|p(l)|+\sum_{j\ne k}j|l_j|\le|p(l)|+|\mu|\,i\). If \(|\mu|i\ge k/2\), then \(\phi(i)\ge\phi(k)/(2|\mu|)\), because \(\phi(j/b)\ge\phi(j)/b\) for \(b\ge1\); hence \(\Omega\le\phi(k)\phi(i)^{-1}\le2|\mu|\). Otherwise \(|p(l)|\ge k/2\). The last factor of \(\Omega\) is decreasing in \(|p(l)|\), so \(\Omega\le\phi(k)\frac{1+k/(2J_n)}{1+k/(2J_{n-1})}\). For \(k\le J_n\) this is at most \(\frac32\phi(k)/(1+\frac k{2J_{n-1}})\le3\); for \(k>J_n\) it is \(\frac{J_n+k/2}{J_{n-1}+k/2}\le3\).
+*In every case* Ω ≤ 3|μ|. This is clear if d<sub>k</sub>(μ) ≥ 2. Let d<sub>k</sub>(μ) = 1, so l<sub>k</sub> = ±1. Let i be the largest index ≠ k with l<sub>i</sub> ≠ 0 (i := 0 if there is none). Then k ≤ |p(l)| + ∑<sub>j≠k</sub> j|l<sub>j</sub>| ≤ |p(l)| + |μ| i. If |μ|i ≥ k/2, then ϕ(i) ≥ ϕ(k)/(2|μ|), because ϕ(j/b) ≥ ϕ(j)/b for b ≥ 1; hence Ω ≤ ϕ(k)ϕ(i)<sup>−1</sup> ≤ 2|μ|. Otherwise |p(l)| ≥ k/2. The last factor of Ω is decreasing in |p(l)|, so $`\Omega\le\phi(k)\frac{1+k/(2J_n)}{1+k/(2J_{n-1})}`$. For k ≤ J<sub>n</sub> this is at most $`\frac32\phi(k)/(1+\frac k{2J_{n-1}})\le3`$; for k > J<sub>n</sub> it is $`\frac{J_n+k/2}{J_{n-1}+k/2}\le3`$.
 
-Since \(\sigma''-\sigma_{n+1}\ge3\delta_n\), and \((3x)^{sD}e^{-3s\delta_nx}\le(D/\delta_n)^{sD}\) for all \(x>0\) (the maximum is at \(x=D/(3\delta_n)\)), the quotient of the weights is always at most
+Since σ″−σ<sub>n+1</sub> ≥ 3δ<sub>n</sub>, and (3x)<sup>sD</sup> e<sup>−3sδ<sub>n</sub> x</sup> ≤ (D/δ<sub>n</sub>)<sup>sD</sup> for all x > 0 (the maximum is at x = D/(3δ<sub>n</sub>)), the quotient of the weights is always at most
 
-\[ \Gamma_n:=(D/\delta_n)^{sD}=(2^{n+13}D)^{sD}\le2^{0.0005m_n}\quad(m_0\text{ large}). \]
+```math
+\Gamma_n:=(D/\delta_n)^{sD}=(2^{n+13}D)^{sD}\le2^{0.0005m_n}\quad(m_0\text{ large}).
+```
 
-*Classes.* Let \(u(k,\mu)\ge0\) be the terms of (4.6) (level \(n\)), so \([\![E]\!]'(c)=\sup_k\sum_{\mu\in c}u(k,\mu)\) (for each of the two versions). A class \(\bar c\) of level \(n+1\) is contained in exactly one class \(c\) of level \(n\), and \(\sup_k\sum_{\mu\in\bar c}u\le\sup_k\sum_{\mu\in c}u\). Therefore the left hand side of the assertion is at most \(\sum_cg_n(c)\,\nu_a(c)\,[\![E_a]\!]'(c)\) times the bound for the quotient of the weights, where \(\nu_a(c)\) is the number of classes of level \(n+1\) in \(c\) which contain monomials with \(a_n(\mu)=a\).
+*Classes.* Let u(k,μ) ≥ 0 be the terms of (4.6) (level n), so [[E]]′(c) = sup<sub>k</sub> ∑<sub>μ∈c</sub> u(k,μ) (for each of the two versions). A class c̄ of level n+1 is contained in exactly one class c of level n, and sup<sub>k</sub> ∑<sub>μ∈c̄</sub> u ≤ sup<sub>k</sub> ∑<sub>μ∈c</sub> u. Therefore the left hand side of the assertion is at most ∑<sub>c</sub> g<sub>n</sub>(c) ν<sub>a</sub>(c) [[E<sub>a</sub>]]′(c) times the bound for the quotient of the weights, where ν<sub>a</sub>(c) is the number of classes of level n+1 in c which contain monomials with a<sub>n</sub>(μ) = a.
 
-Let \(\mu=(l,m)\) be such a monomial. Its class at level \(n+1\) is determined by \(c\) and by the vector \((l_j)_{J_n<j\le J_{n+1}}\), whose \(\ell^1\)-norm is at most \(a\). So \(\nu_a(c)\le(2J_{n+1}+1)^a\le(3J_{n+1})^a\), as every such vector is a sum of \(a\) vectors from \(\{0\}\cup\{\pm\mathbf e_j:J_n<j\le J_{n+1}\}\). If \(a\le2\), then \(l=0\) or \(l\) is \(n\)-admissible, and the part \((l_j)_{j>J_n}\) is determined by \(c\) and its smallest index \(\underline a\) (proof of Lemma 4.6(c)). If \(\underline a\le J_{n+1}\) there are at most \(J_{n+1}\) possibilities; if \(\underline a>J_{n+1}\), then \((l_j)_{J_n<j\le J_{n+1}}=0\). So \(\nu_a(c)\le J_{n+1}+1\le2J_{n+1}\) for \(a\le2\).
+Let μ = (l,m) be such a monomial. Its class at level n+1 is determined by c and by the vector (l<sub>j</sub>)<sub>J<sub>n</sub>\<j≤J<sub>n+1</sub></sub>, whose ℓ<sup>1</sup>-norm is at most a. So ν<sub>a</sub>(c) ≤ (2J<sub>n+1</sub>+1)<sup>a</sup> ≤ (3J<sub>n+1</sub>)<sup>a</sup>, as every such vector is a sum of a vectors from {0}∪{±𝐞<sub>j</sub>: J<sub>n</sub> < j ≤ J<sub>n+1</sub>}. If a ≤ 2, then l = 0 or l is n-admissible, and the part (l<sub>j</sub>)<sub>j>J<sub>n</sub></sub> is determined by c and its smallest index a̲ (proof of Lemma 4.6(c)). If a̲ ≤ J<sub>n+1</sub> there are at most J<sub>n+1</sub> possibilities; if a̲ > J<sub>n+1</sub>, then (l<sub>j</sub>)<sub>J<sub>n</sub>\<j≤J<sub>n+1</sub></sub> = 0. So ν<sub>a</sub>(c) ≤ J<sub>n+1</sub>+1 ≤ 2J<sub>n+1</sub> for a ≤ 2.
 
-As \(J_{n+1}=2^{4c'm_n}\le2^{0.004m_n}\), \(\Theta_a\le2\cdot2^{0.004m_n}\Gamma_n\le2^{0.005m_n}\) for \(a\le2\), and for \(a\ge3\) \(\Theta_a\le(3\cdot2^{0.004m_n})^a2^{-(a-2)m_n/5}\). The sum over \(a\ge3\) is at most \(2\cdot27\cdot2^{(0.012-0.2)m_n}\le2^{-0.18m_n}\). ∎
+As J<sub>n+1</sub> = 2<sup>4c′m<sub>n</sub></sup> ≤ 2<sup>0.004m<sub>n</sub></sup>, Θ<sub>a</sub> ≤ 2·2<sup>0.004m<sub>n</sub></sup> Γ<sub>n</sub> ≤ 2<sup>0.005m<sub>n</sub></sup> for a ≤ 2, and for a ≥ 3 Θ<sub>a</sub> ≤ (3·2<sup>0.004m<sub>n</sub></sup>)<sup>a</sup> 2<sup>−(a−2)m<sub>n</sub>/5</sup>. The sum over a ≥ 3 is at most 2·27·2<sup>(0.012−0.2)m<sub>n</sub></sup> ≤ 2<sup>−0.18m<sub>n</sub></sup>. ∎
 
-*Estimate of \(Q_{n+1}\) and of a part of \(R_{n+1}\).* Let \(E=Q'\). By definition, a monomial of \(Q'\) has \(|m|\ge2\), or \(|m|\le1\) and \(a_n(\mu)\ge3\). The factor \((\rho_n^{|m|-1})^s\) is at most \(\rho_n^s=2^{-m_n/10}\) in the first case and at most \(\rho_n^{-s}=2^{m_n/10}\) in the second. By Lemma 4.7 and (4.15) the \([\![\cdot]\!]_{n+1,\sigma_{n+1}}\)-norm of \(\rho_n^{-1}Q'\) is at most
+*Estimate of Q<sub>n+1</sub> and of a part of R<sub>n+1</sub>.* Let E = Q′. By definition, a monomial of Q′ has |m| ≥ 2, or |m| ≤ 1 and a<sub>n</sub>(μ) ≥ 3. The factor (ρ<sub>n</sub><sup>|m|−1</sup>)<sup>s</sup> is at most ρ<sub>n</sub><sup>s</sup> = 2<sup>−m<sub>n</sub>/10</sup> in the first case and at most ρ<sub>n</sub><sup>−s</sup> = 2<sup>m<sub>n</sub>/10</sup> in the second. By Lemma 4.7 and (4.15) the [[·]]<sub>n+1,σ<sub>n+1</sub></sub>-norm of ρ<sub>n</sub><sup>−1</sup>Q′ is at most
 
-\[ \bigl(2^{-0.1m_n}\cdot4\cdot2^{0.005m_n}+2^{0.1m_n}\cdot2\cdot2^{-0.18m_n}\bigr)\cdot2\epsilon_n\le2^{-0.07m_n}\le\tfrac14\epsilon_{n+1}, \tag{4.17}\]
+```math
+\bigl(2^{-0.1m_n}\cdot4\cdot2^{0.005m_n}+2^{0.1m_n}\cdot2\cdot2^{-0.18m_n}\bigr)\cdot2\epsilon_n\le2^{-0.07m_n}\le\tfrac14\epsilon_{n+1},\qquad(4.17)
+```
 
-because \(\epsilon_{n+1}=2\cdot2^{-0.04m_n}\). (We apply Lemma 4.7 to the part of \(Q'\) with \(|m|\ge2\) and to the part with \(|m|\le1\), and use that \([\![\cdot]\!]\) of a part of a series is at most \([\![\cdot]\!]\) of the series.) So \(\|\hat q_{n+1}\|\le\frac14\epsilon_{n+1}\), and \(\rho_n^{-1}Q'\) contributes at most \(\frac14\epsilon_{n+1}\) to \(\|\hat r_{n+1}\|\).
+because ϵ<sub>n+1</sub> = 2·2<sup>−0.04m<sub>n</sub></sup>. (We apply Lemma 4.7 to the part of Q′ with |m| ≥ 2 and to the part with |m| ≤ 1, and use that [[·]] of a part of a series is at most [[·]] of the series.) So ‖q̂<sub>n+1</sub>‖ ≤ ¼ϵ<sub>n+1</sub>, and ρ<sub>n</sub><sup>−1</sup>Q′ contributes at most ¼ϵ<sub>n+1</sub> to ‖r̂<sub>n+1</sub>‖.
 
-*Estimate of the rest of \(R_{n+1}\).* By Lemma 4.7 (\(a\le2\)) the contribution of \(\rho_n^{-1}Y_{200}\) is at most \(3\cdot2^{0.1m_n+0.005m_n}2^{-1.2m_n}\epsilon_n\le\frac14\epsilon_{n+1}\). By Lemma 4.7 with \(\sigma''=\sigma'-\delta_n\) the contribution of \(\rho_n^{-1}B^{\rm bad}\) is at most
+*Estimate of the rest of R<sub>n+1</sub>.* By Lemma 4.7 (a ≤ 2) the contribution of ρ<sub>n</sub><sup>−1</sup>Y<sub>200</sub> is at most $`3\cdot2^{0.1m_n+0.005m_n}2^{-1.2m_n}\epsilon_n\le\frac14\epsilon_{n+1}`$. By Lemma 4.7 with σ″ = σ′−δ<sub>n</sub> the contribution of ρ<sub>n</sub><sup>−1</sup>B<sup>bad</sup> is at most
 
-\[ 3\cdot2^{0.105m_n}\,\bigl\|[\![B^{\rm bad}]\!]'_{\sigma'-\delta_n}\bigr\|\le3\cdot2^{0.105m_n}(S_1+S_2),\qquad S_1=\sum_{c:\,0<|c_{\rm low}|\le K_n}g_n(c)\mathbf 1_{\{c\text{ bad for }B_{n+1}(v)\}}\hat b(c), \]
+```math
+3\cdot2^{0.105m_n}\,\bigl\|[\![B^{\rm bad}]\!]'_{\sigma'-\delta_n}\bigr\|\le3\cdot2^{0.105m_n}(S_1+S_2),\qquad S_1=\sum_{c:\,0<|c_{\rm low}|\le K_n}g_n(c)𝟏_{\{c\text{ bad for }B_{n+1}(v)\}}\hat b(c),
+```
 
-where \(S_2=\sum_{|c_{\rm low}|>K_n}g_n(c)[\![B^{\rm bad}]\!]'_{\sigma'-\delta_n}(c)\) is the sum over the classes with \(|c_{\rm low}|>K_n\). As \(|\mu|\ge|l|>K_n\) for the monomials in these classes, \(S_2\le e^{-s\delta_nK_n}\|\hat b\|\le2^{-m_n}\) for \(m_0\) large.
+where $`S_2=\sum_{|c_{\rm low}|>K_n}g_n(c)[\![B^{\rm bad}]\!]'_{\sigma'-\delta_n}(c)`$ is the sum over the classes with |c<sub>low</sub>| > K<sub>n</sub>. As |μ| ≥ |l| > K<sub>n</sub> for the monomials in these classes, S<sub>2</sub> ≤ e<sup>−sδ<sub>n</sub> K<sub>n</sub></sup>‖b̂‖ ≤ 2<sup>−m<sub>n</sub></sup> for m<sub>0</sub> large.
 
 ### 4.8 The measure of the good set
 
-The class function \(\hat b\) is \(\mathfrak F_n\)-measurable, i.e. it depends on the box \(B_n(v)\) only: \(R_n,Q_n\) and \(\omega^{(n)}\) depend on \(B_n\) only, since the boxes are nested and the decisions at the levels \(<n\) were made with the centres of \(B_1,\dots,B_n\), and \(\hat b\) is a function of \(\hat r_n,\hat q_n\). This is the reason for working with majorants in Section 4.6: *in all \(200\) substeps the same classes are bad, and the bounds of all terms which are produced do not depend on the choice of the bad classes.* So Lemma 4.6(c) can be applied to every term of \(S_1\), and on \(G_n\)
+The class function b̂ is 𝔉<sub>n</sub>-measurable, i.e. it depends on the box B<sub>n</sub>(v) only: R<sub>n</sub>, Q<sub>n</sub> and ω<sup>(n)</sup> depend on B<sub>n</sub> only, since the boxes are nested and the decisions at the levels < n were made with the centres of B<sub>1</sub>, …, B<sub>n</sub>, and b̂ is a function of r̂<sub>n</sub>, q̂<sub>n</sub>. This is the reason for working with majorants in Section 4.6: *in all 200 substeps the same classes are bad, and the bounds of all terms which are produced do not depend on the choice of the bad classes.* So Lemma 4.6(c) can be applied to every term of S<sub>1</sub>, and on G<sub>n</sub>
 
-\[ \mathbb E(S_1\mid\mathfrak F_n)\le16\cdot2^{-0.95m_n}\|\hat b\|\le64\cdot2^{-0.95m_n}. \]
+```math
+𝔼(S_1\mid𝔉_n)\le16\cdot2^{-0.95m_n}\|\hat b\|\le64\cdot2^{-0.95m_n}.
+```
 
-By Markov's inequality \(3\cdot2^{0.105m_n}(S_1+S_2)\le\frac14\epsilon_{n+1}\) outside a set of conditional probability at most \(2^{-0.7m_n}\), if \(m_0\) is large. Outside this set \(\|\hat r_{n+1}\|\le\frac34\epsilon_{n+1}\). Consequently
+By Markov's inequality 3·2<sup>0.105m<sub>n</sub></sup>(S<sub>1</sub>+S<sub>2</sub>) ≤ ¼ϵ<sub>n+1</sub> outside a set of conditional probability at most 2<sup>−0.7m<sub>n</sub></sup>, if m<sub>0</sub> is large. Outside this set ‖r̂<sub>n+1</sub>‖ ≤ ¾ϵ<sub>n+1</sub>. Consequently
 
-\[ \mathbb P(G_n\setminus G_{n+1})\le2^{-0.7m_n}\qquad(n\ge0). \]
+```math
+ℙ(G_n\setminus G_{n+1})\le2^{-0.7m_n}\qquad(n\ge0).
+```
 
-Let \(G\) be the intersection of all \(G_n\), without the points on the boundaries of boxes. Then \(\mathbb P(B_0\setminus G)\le\sum_n2^{-0.7m_n}\le2^{-m_0/2}\).
+Let G be the intersection of all G<sub>n</sub>, without the points on the boundaries of boxes. Then ℙ(B<sub>0</sub>∖G) ≤ ∑<sub>n</sub> 2<sup>−0.7m<sub>n</sub></sup> ≤ 2<sup>−m<sub>0</sub>/2</sup>.
 
 ### 4.9 The torus
 
-Let \(v\in G\); we insert this value of the parameters everywhere. The classes and weights of the previous sections change with the level. To estimate the transformations we use a norm which is the same at all levels. For families \(w=(w_x)_{x\in\mathcal X}\) and Hamiltonians \(G\) with numerical coefficients let
+Let v ∈ G; we insert this value of the parameters everywhere. The classes and weights of the previous sections change with the level. To estimate the transformations we use a norm which is the same at all levels. For families w = (w<sub>x</sub>)<sub>x∈𝒳</sub> and Hamiltonians G with numerical coefficients let
 
-\[ [w]_\sigma^\circ=\sup_{x\in\mathcal X}\sum_\mu W_{k(x)}(\mu)|w_{x,\mu}|^se^{s\sigma|\mu|},\qquad[\![G]\!]_\sigma^\circ=\sup_kI_k^{-s}\sum_{\mu:\,k\in\operatorname{supp}\mu}W_k(\mu)|G_\mu|^se^{s\sigma|\mu|}. \]
+```math
+[w]_\sigma^\circ=\sup_{x\in𝒳}\sum_\mu W_{k(x)}(\mu)|w_{x,\mu}|^se^{s\sigma|\mu|},\qquad[\![G]\!]_\sigma^\circ=\sup_kI_k^{-s}\sum_{\mu:\,k\in\mathrm{supp}\,\mu}W_k(\mu)|G_\mu|^se^{s\sigma|\mu|}.
+```
 
-This is the case \(\beta_j=\varkappa_j=1\), \(\mathcal C=\{0\}\), \(g=1\) of the definitions of Section 4.2; the scale is that of the level. Lemmas 4.1–4.5 hold for it; class functions are now numbers, and the convolution is the product. The domain is \(\mathcal D_\sigma^\circ=\{|z_j|,|\bar z_j|\le e^\sigma,|y_j|\le e^{2\sigma}\}\).
+This is the case β<sub>j</sub> = ϰ<sub>j</sub> = 1, 𝒞 = {0}, g = 1 of the definitions of Section 4.2; the scale is that of the level. Lemmas 4.1–4.5 hold for it; class functions are now numbers, and the convolution is the product. The domain is 𝒟<sub>σ</sub><sup>∘</sup> = {|z<sub>j</sub>|,|z̄<sub>j</sub>| ≤ e<sup>σ</sup>,|y<sub>j</sub>| ≤ e<sup>2σ</sup>}.
 
-**Lemma 4.8.** *For \(\frac12\le\sigma\le1-\delta_n\) and every \(G\): \([\![G]\!]^\circ_\sigma\le\Gamma_n\bigl\|[\![G]\!]_{n,\sigma+\delta_n}\bigr\|_{g_n}\), and the same with \([\![\cdot]\!]'_n\).*
+**Lemma 4.8.** *For ½ ≤ σ ≤ 1−δ<sub>n</sub> and every G: [[G]]<sup>∘</sup><sub>σ</sub> ≤ Γ<sub>n</sub>‖[[G]]<sub>n,σ+δ<sub>n</sub></sub>‖<sub>g<sub>n</sub></sub>, and the same with [[·]]′<sub>n</sub>.*
 
-*Proof.* Let \(k\in\operatorname{supp}\mu\), \(\mu=(l,m)\). We claim
+*Proof.* Let k ∈ supp μ, μ = (l,m). We claim
 
-\[ \beta_{n,k}^2\le\bigl(2|\mu|\bigr)^D\Bigl(1+\frac{|p(l)|}{J_{n-1}}\Bigr)^D\prod_j\beta_{n,j}^{d_j(\mu)}. \]
+```math
+\beta_{n,k}^2\le\bigl(2|\mu|\bigr)^D\Bigl(1+\frac{|p(l)|}{J_{n-1}}\Bigr)^D\prod_j\beta_{n,j}^{d_j(\mu)}.
+```
 
-This is clear if \(d_k(\mu)\ge2\). If \(d_k(\mu)=1\), let \(i\) be as in the proof of Lemma 4.7. Either \(|\mu|i\ge k/2\); then \(\beta_{n,k}\le(2|\mu|)^D\beta_{n,i}\). Or \(|p(l)|\ge k/2\); then \(\beta_{n,k}\le\max(1,2|p(l)|/J_{n-1})^D\le2^D(1+|p(l)|/J_{n-1})^D\). In both cases the claim follows. Raising it to the power \(s\) and using \((2x)^{sD}e^{-s\delta_nx}\le(D/\delta_n)^{sD}=\Gamma_n\) for \(x=|\mu|\) we get
+This is clear if d<sub>k</sub>(μ) ≥ 2. If d<sub>k</sub>(μ) = 1, let i be as in the proof of Lemma 4.7. Either |μ|i ≥ k/2; then β<sub>n,k</sub> ≤ (2|μ|)<sup>D</sup> β<sub>n,i</sub>. Or |p(l)| ≥ k/2; then $`\beta_{n,k}\le\max(1,2|p(l)|/J_{n-1})^D\le2^D(1+|p(l)|/J_{n-1})^D`$. In both cases the claim follows. Raising it to the power s and using (2x)<sup>sD</sup> e<sup>−sδ<sub>n</sub> x</sup> ≤ (D/δ<sub>n</sub>)<sup>sD</sup> = Γ<sub>n</sub> for x = |μ| we get
 
-\[ I_k^{-s}W_k(\mu)|G_\mu|^se^{s\sigma|\mu|}\le\Gamma_n\,g_n(l)\,I_k^{-s}\beta_{n,k}^{-2s}W_k(\mu)|G_\mu|^sw_{\sigma+\delta_n}(\mu). \]
+```math
+I_k^{-s}W_k(\mu)|G_\mu|^se^{s\sigma|\mu|}\le\Gamma_n\,g_n(l)\,I_k^{-s}\beta_{n,k}^{-2s}W_k(\mu)|G_\mu|^sw_{\sigma+\delta_n}(\mu).
+```
 
-Sum over all \(\mu\) with \(k\in\operatorname{supp}\mu\), first within the classes, and take the supremum over \(k\). ∎
+Sum over all μ with k ∈ supp μ, first within the classes, and take the supremum over k. ∎
 
-*The transformations.* Let \(F_{n,i}\) \((0\le i\le199)\) be the functions of Section 4.6 for the box \(B_{n+1}(v)\), and \(\Phi_n=\varphi^1_{F_{n,0}}\circ\varphi^1_{F_{n,1}}\circ\dots\circ\varphi^1_{F_{n,199}}\), so \(H^{(200)}=H_n\circ\Phi_n\). By Lemma 4.8, the estimate \([\![F_{n,i}]\!]'\le3^s\chi_n^{-s}\hat y_i\) and Section 4.6,
+*The transformations.* Let F<sub>n,i</sub> (0 ≤ i ≤ 199) be the functions of Section 4.6 for the box B<sub>n+1</sub>(v), and $`\Phi_n=\varphi^1_{F_{n,0}}\circ\varphi^1_{F_{n,1}}\circ\dots\circ\varphi^1_{F_{n,199}}`$, so H<sup>(200)</sup> = H<sub>n</sub>∘Φ<sub>n</sub>. By Lemma 4.8, the estimate [[F<sub>n,i</sub>]]′ ≤ 3<sup>s</sup> χ<sub>n</sub><sup>−s</sup> ŷ<sub>i</sub> and Section 4.6,
 
-\[ [\![F_{n,i}]\!]^\circ_{\sigma^{(i)}-\delta_n}\le\Gamma_n\cdot4\cdot2^{-0.0061m_n}\le2^{-0.0055m_n}. \]
+```math
+[\![F_{n,i}]\!]^\circ_{\sigma^{(i)}-\delta_n}\le\Gamma_n\cdot4\cdot2^{-0.0061m_n}\le2^{-0.0055m_n}.
+```
 
-By Lemma 4.2 and Lemma 4.4 \(\varphi^t_{F_{n,i}}=\mathrm{id}+u\) with \([u]^\circ_{\sigma^{(i)}-3\delta_n}\le\frac4{\delta_n}2^{-0.0055m_n}\le2^{-0.0053m_n}\), and by Lemma 4.3 a composition \(w\mapsto w\circ\varphi^1_{F_{n,i}}\) increases the norm at most by the factor \(1+2^{-0.005m_n}\) if \(\sigma\) is diminished by \(\delta_n\). As \(\sigma^{(i)}-\sigma^{(i+1)}=4\delta_n\), it follows that for \(m_0\) large
+By Lemma 4.2 and Lemma 4.4 φ<sup>t</sup><sub>F<sub>n,i</sub></sub> = id+u with $`[u]^\circ_{\sigma^{(i)}-3\delta_n}\le\frac4{\delta_n}2^{-0.0055m_n}\le2^{-0.0053m_n}`$, and by Lemma 4.3 a composition w ↦ w∘φ<sup>1</sup><sub>F<sub>n,i</sub></sub> increases the norm at most by the factor 1+2<sup>−0.005m<sub>n</sub></sup> if σ is diminished by δ<sub>n</sub>. As σ<sup>(i)</sup>−σ<sup>(i+1)</sup> = 4δ<sub>n</sub>, it follows that for m<sub>0</sub> large
 
-\[ [\Phi_n-\mathrm{id}]^\circ_{\sigma_{n+1}+\delta_n}\le f_n:=2^{-0.005m_n}. \tag{4.18}\]
+```math
+[\Phi_n-\mathrm{id}]^\circ_{\sigma_{n+1}+\delta_n}\le f_n:=2^{-0.005m_n}.\qquad(4.18)
+```
 
-Let \(\Psi_0=\mathrm{id}\), \(\Psi_{n+1}=\Psi_n\circ\Phi_n\). These are maps of the phase space (in the variables \(z,\bar z\)); there is no rescaling of \(z,\bar z\). If \(|y_j'|\le e^{2\sigma}\), \(y'=\varsigma_{n+1}^{-1}(z\bar z-1)\), then also \(|y_j|=\rho_n|y_j'|\le e^{2\sigma}\). So \(\Psi_n\) is defined on the set \(\mathcal D_{\sigma_n}^\circ\) of the level \(n\), and by Sections 4.6, 4.7 it maps solutions of the equations of \(H_n\) (scale \(\varsigma_n\)) to solutions of the equations of \(H_0\) (scale \(\varsigma_0\)). For \(x\in\{z_k,\bar z_k\}\) write \(x\circ\Psi_n=x+A^{(n)}_x\), a series in the monomials \(e_\mu\) of level \(n\). Then
+Let Ψ<sub>0</sub> = id, Ψ<sub>n+1</sub> = Ψ<sub>n</sub>∘Φ<sub>n</sub>. These are maps of the phase space (in the variables z, z̄); there is no rescaling of z, z̄. If |y<sub>j</sub>′| ≤ e<sup>2σ</sup>, y′ = ς<sub>n+1</sub><sup>−1</sup>(zz̄−1), then also |y<sub>j</sub>| = ρ<sub>n</sub>|y<sub>j</sub>′| ≤ e<sup>2σ</sup>. So Ψ<sub>n</sub> is defined on the set 𝒟<sub>σ<sub>n</sub></sub><sup>∘</sup> of the level n, and by Sections 4.6, 4.7 it maps solutions of the equations of H<sub>n</sub> (scale ς<sub>n</sub>) to solutions of the equations of H<sub>0</sub> (scale ς<sub>0</sub>). For x ∈ {z<sub>k</sub>,z̄<sub>k</sub>} write x∘Ψ<sub>n</sub> = x+A<sup>(n)</sup><sub>x</sub>, a series in the monomials e<sub>μ</sub> of level n. Then
 
-\[ A_x^{(n+1)}=(\Phi_n-\mathrm{id})_x+A_x^{(n)}\circ\Phi_n, \]
+```math
+A_x^{(n+1)}=(\Phi_n-\mathrm{id})_x+A_x^{(n)}\circ\Phi_n,
+```
 
-rewritten in the variables of level \(n+1\), which multiplies the coefficient at \((l,m)\) by \(\rho_n^{|m|}\le1\). With Lemma 4.3 we get \([A^{(n+1)}]^\circ_{\sigma_{n+1}}\le f_n+(1+Cf_n/\delta_n)[A^{(n)}]^\circ_{\sigma_n}\) (only the components \(z_k,\bar z_k\) are considered), hence
+rewritten in the variables of level n+1, which multiplies the coefficient at (l,m) by ρ<sub>n</sub><sup>|m|</sup> ≤ 1. With Lemma 4.3 we get $`[A^{(n+1)}]^\circ_{\sigma_{n+1}}\le f_n+(1+Cf_n/\delta_n)[A^{(n)}]^\circ_{\sigma_n}`$ (only the components z<sub>k</sub>, z̄<sub>k</sub> are considered), hence
 
-\[ [A^{(n)}]_{\sigma_n}^\circ\le2\sum_{i<n}f_i\le2^{-0.004m_0}. \tag{4.19}\]
+```math
+[A^{(n)}]_{\sigma_n}^\circ\le2\sum_{i<n}f_i\le2^{-0.004m_0}.\qquad(4.19)
+```
 
-Let \(\mathbf K_n(\theta)=\Psi_n(z=e^{\mathrm i\theta},\bar z=e^{-\mathrm i\theta})\); in these points \(y=0\) at every level. The \(z_k\)-component of \(\mathbf K_n\) is \(e^{\mathrm i\theta_k}(1+A_k^{(n)}(\theta))\), \(A^{(n)}_{k,l}=\) the coefficient of \(A^{(n)}_{z_k}\) at \((l+\mathbf e_k,0)\). As \(\operatorname{supp}l\cup\{k\}=\operatorname{supp}(l+\mathbf e_k)\cup\{k\}\) and \(|l|\le|l+\mathbf e_k|+1\), (4.19) gives \(|A^{(n)}|^\circ\le e^{s/2}2^{-0.004m_0}\le2^{-m_0/300}\). By Lemma 4.3 and (4.18) the differences \(A^{(n+1)}-A^{(n)}\) at \(y=0\) are bounded in the same way by \(f_n+Cf_n/\delta_n\), which is summable. So \(\mathbf K_n\) converges uniformly on \(\{|\mathrm{Im}\,\theta_j|\le\frac12\}\) to \(\mathbf K\), \(z_k=e^{\mathrm i\theta_k}(1+A_k)\), and (b) follows. For real \(\theta\) the points \(\mathbf K_n(\theta)\), \(\mathbf K(\theta)\) are real.
+Let $`𝐊_n(\theta)=\Psi_n(z=e^{\mathrm i\theta},\bar z=e^{-\mathrm i\theta})`$; in these points y = 0 at every level. The z<sub>k</sub>-component of 𝐊<sub>n</sub> is $`e^{\mathrm i\theta_k}(1+A_k^{(n)}(\theta))`$, A<sup>(n)</sup><sub>k,l</sub> = the coefficient of A<sup>(n)</sup><sub>z<sub>k</sub></sub> at (l+𝐞<sub>k</sub>,0). As supp l∪{k} = supp(l+𝐞<sub>k</sub>)∪{k} and |l| ≤ |l+𝐞<sub>k</sub>|+1, (4.19) gives |A<sup>(n)</sup>|<sup>∘</sup> ≤ e<sup>s/2</sup> 2<sup>−0.004m<sub>0</sub></sup> ≤ 2<sup>−m<sub>0</sub>/300</sup>. By Lemma 4.3 and (4.18) the differences A<sup>(n+1)</sup>−A<sup>(n)</sup> at y = 0 are bounded in the same way by f<sub>n</sub>+Cf<sub>n</sub>/δ<sub>n</sub>, which is summable. So 𝐊<sub>n</sub> converges uniformly on {|Im θ<sub>j</sub>| ≤ ½} to 𝐊, $`z_k=e^{\mathrm i\theta_k}(1+A_k)`$, and (b) follows. For real θ the points 𝐊<sub>n</sub>(θ), 𝐊(θ) are real.
 
-*Dynamics.* By (4.16) \(\omega^{(n)}(v)\) converges to some \(\omega\), and
+*Dynamics.* By (4.16) ω<sup>(n)</sup>(v) converges to some ω, and
 
-\[ |\omega_j-\omega_j^{(n)}(v)|\le\sum_{i\ge n}2^{-9m_i}/j\le2\cdot2^{-9m_n}/j. \tag{4.20}\]
+```math
+|\omega_j-\omega_j^{(n)}(v)|\le\sum_{i\ge n}2^{-9m_i}/j\le2\cdot2^{-9m_n}/j.\qquad(4.20)
+```
 
-For \(n=0\) this is (c). Let \(T=R_n+Q_n\). By Lemma 4.8 \([\![T]\!]^\circ_{\sigma_n-\delta_n}\le2\Gamma_n\epsilon_n\le2^{-0.0094m_n}\), and by Lemma 4.2 (with \(\delta=\frac18\)) \([X_T]^\circ_{1/2}\le16\cdot2^{-0.0094m_n}\). Hence \(|\{x,T\}|\le(16\cdot2^{-0.0094m_n})^{1/s}\le2^{-9m_n}\) on \(\mathcal D^\circ_{1/2}\) (level \(n\)) for all \(x\in\mathcal X\). The equations of \(H_n\) are
+For n = 0 this is (c). Let T = R<sub>n</sub>+Q<sub>n</sub>. By Lemma 4.8 [[T]]<sup>∘</sup><sub>σ<sub>n</sub>−δ<sub>n</sub></sub> ≤ 2Γ<sub>n</sub> ϵ<sub>n</sub> ≤ 2<sup>−0.0094m<sub>n</sub></sup>, and by Lemma 4.2 (with δ = ⅛) [X<sub>T</sub>]<sup>∘</sup><sub>1/2</sub> ≤ 16·2<sup>−0.0094m<sub>n</sub></sup>. Hence |{x,T}| ≤ (16·2<sup>−0.0094m<sub>n</sub></sup>)<sup>1/s</sup> ≤ 2<sup>−9m<sub>n</sub></sup> on 𝒟<sup>∘</sup><sub>1/2</sub> (level n) for all x ∈ 𝒳. The equations of H<sub>n</sub> are
 
-\[ \dot z_k=\mathrm i\omega_k^{(n)}z_k+\{z_k,T\},\qquad\dot y_k=\{y_k,T\}. \]
+```math
+\dot z_k=\mathrm i\omega_k^{(n)}z_k+\{z_k,T\},\qquad\dot y_k=\{y_k,T\}.
+```
 
-Let \(\theta^0\in\mathbb T^\Lambda\), \(\mathsf T>0\), and consider the (real) solution with the initial value \(z=e^{\mathrm i\theta^0}\), \(\bar z=e^{-\mathrm i\theta^0}\) for \(|t|\le\mathsf T\). If \(n\) is so large that \(\mathsf T2^{-9m_n}\le1\), then \(|y_k(t)|\le\mathsf T2^{-9m_n}\le1\), so \(|z_k|^2\le1+\varsigma_n\le e\), and the solution stays in \(\mathcal D_{1/2}^\circ\); moreover \(|z_k(t)-e^{\mathrm i(\theta_k^0+\omega_k^{(n)}t)}|\le\mathsf T2^{-9m_n}\). The functions \(A_x^{(n)}\), considered as functions of the independent variables \((z,\bar z,y)\) on \(\mathcal D_{1/2}^\circ\), are Lipschitz continuous with respect to the maximum norm with a constant which does not depend on \(n\), because \(\sum_\mu|\mu|\,|A^{(n)}_{x,\mu}|e^{|\mu|/2}\le C[A^{(n)}]^{\circ\,1/s}_{\sigma_n}\) and \(\sigma_n\ge\frac34\). Therefore \(\Psi_n\) of the solution converges to \(\mathbf K(\theta^0+t\omega)\) uniformly for \(|t|\le\mathsf T\). The functions on the left are solutions of the equations of \(H_0\). Their values lie in the compact set \(\mathcal D^\circ_{\sigma_1+\delta_0}\) of level \(0\): by (4.18), which contains the components \(y_k\), \(\Phi_i\) maps the set \(\mathcal D^\circ_{\sigma_{i+1}}\) of level \(i+1\) into the set \(\mathcal D^\circ_{\sigma_{i+1}+\delta_i}\subset\mathcal D_{\sigma_i}^\circ\) of level \(i\). On that compact set the vector field of \(H_0\) is continuous by Lemma 4.8 and Lemma 4.2. So the limit is a solution, too. This proves (a).
+Let θ<sup>0</sup> ∈ 𝕋<sup>Λ</sup>, 𝖳 > 0, and consider the (real) solution with the initial value $`z=e^{\mathrm i\theta^0}`$, $`\bar z=e^{-\mathrm i\theta^0}`$ for |t| ≤ 𝖳. If n is so large that 𝖳2<sup>−9m<sub>n</sub></sup> ≤ 1, then |y<sub>k</sub>(t)| ≤ 𝖳2<sup>−9m<sub>n</sub></sup> ≤ 1, so |z<sub>k</sub>|<sup>2</sup> ≤ 1+ς<sub>n</sub> ≤ e, and the solution stays in 𝒟<sub>1/2</sub><sup>∘</sup>; moreover $`|z_k(t)-e^{\mathrm i(\theta_k^0+\omega_k^{(n)}t)}|\le𝖳2^{-9m_n}`$. The functions A<sub>x</sub><sup>(n)</sup>, considered as functions of the independent variables (z,z̄,y) on 𝒟<sub>1/2</sub><sup>∘</sup>, are Lipschitz continuous with respect to the maximum norm with a constant which does not depend on n, because $`\sum_\mu|\mu|\,|A^{(n)}_{x,\mu}|e^{|\mu|/2}\le C[A^{(n)}]^{\circ\,1/s}_{\sigma_n}`$ and σ<sub>n</sub> ≥ ¾. Therefore Ψ<sub>n</sub> of the solution converges to 𝐊(θ<sup>0</sup>+tω) uniformly for |t| ≤ 𝖳. The functions on the left are solutions of the equations of H<sub>0</sub>. Their values lie in the compact set 𝒟<sup>∘</sup><sub>σ<sub>1</sub>+δ<sub>0</sub></sub> of level 0: by (4.18), which contains the components y<sub>k</sub>, Φ<sub>i</sub> maps the set 𝒟<sup>∘</sup><sub>σ<sub>i+1</sub></sub> of level i+1 into the set 𝒟<sup>∘</sup><sub>σ<sub>i+1</sub>+δ<sub>i</sub></sub> ⊂ 𝒟<sub>σ<sub>i</sub></sub><sup>∘</sup> of level i. On that compact set the vector field of H<sub>0</sub> is continuous by Lemma 4.8 and Lemma 4.2. So the limit is a solution, too. This proves (a).
 
-*Divisors.* \(\omega\) is a Borel function on \(G\) as the limit of the \(\omega^{(n)}(v)\). Let \(l,n\) be as in (d). If \(v\in G\) and \(|l\cdot\omega(v)|\le2^{-2m_n}\), then \(|l\cdot\omega^{(n)}(v)|\le2^{-2m_n}+2|l|2^{-9m_n}\le2\cdot2^{-2m_n}\) by (4.20). Since \(\operatorname{supp}l\subset[1,J_n]\), Lemma 4.6(b) on the boxes \(B_n\subset G_{n-1}\) gives the bound \(4\cdot2^{m_n}\cdot2\cdot2^{-2m_n}\). This is (d).
+*Divisors.* ω is a Borel function on G as the limit of the ω<sup>(n)</sup>(v). Let l, n be as in (d). If v ∈ G and |l·ω(v)| ≤ 2<sup>−2m<sub>n</sub></sup>, then $`|l\cdot\omega^{(n)}(v)|\le2^{-2m_n}+2|l|2^{-9m_n}\le2\cdot2^{-2m_n}`$ by (4.20). Since supp l ⊂ [1,J<sub>n</sub>], Lemma 4.6(b) on the boxes B<sub>n</sub> ⊂ G<sub>n−1</sub> gives the bound 4·2<sup>m<sub>n</sub></sup>·2·2<sup>−2m<sub>n</sub></sup>. This is (d).
 
-*Exactness.* We have \(d\alpha=\mathrm i\sum_kI_kdz_k\wedge d\bar z_k\), and the vector field of a Hamiltonian \(F\) with respect to (4.1) satisfies \(\iota_{X_F}d\alpha=-\varsigma dF\): \(\dot z_k=\frac{\mathrm i\varsigma}{I_k}\partial_{\bar z_k}F\), \(\dot{\bar z}_k=-\frac{\mathrm i\varsigma}{I_k}\partial_{z_k}F\), so \(\mathrm i\sum_kI_k(\dot z_kd\bar z_k-\dot{\bar z}_kdz_k)=-\varsigma dF\). Hence \(\frac d{dt}(\varphi^t)^*\alpha=(\varphi^t)^*(d(\alpha(X_F))+\iota_{X_F}d\alpha)=d\bigl((\alpha(X_F)-\varsigma F)\circ\varphi^t\bigr)\), and \((\varphi_F^1)^*\alpha-\alpha\) is the differential of a function which is defined on the domain of \(\varphi^1_F\) in the phase space. By induction \(\Psi_n^*\alpha-\alpha=dS^{(n)}\) near \(\{|z_j|=1\}\) with a function \(S^{(n)}\) on the phase space. So \(\int_\gamma\mathbf K_n^*\alpha=\int_\gamma\sum_kI_kd\theta_k\) for closed curves \(\gamma\) in \(\mathbb T^\Lambda\). The maps \(\mathbf K_n\) converge uniformly on a complex neighbourhood of \(\mathbb T^\Lambda\), hence with their derivatives on \(\mathbb T^\Lambda\), and (e) follows. Theorem 2 is proved. ∎
+*Exactness.* We have $`d\alpha=\mathrm i\sum_kI_kdz_k\wedge d\bar z_k`$, and the vector field of a Hamiltonian F with respect to (4.1) satisfies ι<sub>X<sub>F</sub></sub> dα = −ςdF: $`\dot z_k=\frac{\mathrm i\varsigma}{I_k}\partial_{\bar z_k}F`$, $`\dot{\bar z}_k=-\frac{\mathrm i\varsigma}{I_k}\partial_{z_k}F`$, so $`\mathrm i\sum_kI_k(\dot z_kd\bar z_k-\dot{\bar z}_kdz_k)=-\varsigma dF`$. Hence $`\frac d{dt}(\varphi^t)^*\alpha=(\varphi^t)^*(d(\alpha(X_F))+\iota_{X_F}d\alpha)=d\bigl((\alpha(X_F)-\varsigma F)\circ\varphi^t\bigr)`$, and (φ<sub>F</sub><sup>1</sup>)<sup>\*</sup> α − α is the differential of a function which is defined on the domain of φ<sup>1</sup><sub>F</sub> in the phase space. By induction Ψ<sub>n</sub><sup>\*</sup> α − α = dS<sup>(n)</sup> near {|z<sub>j</sub>| = 1} with a function S<sup>(n)</sup> on the phase space. So ∫<sub>γ</sub> 𝐊<sub>n</sub><sup>\*</sup> α = ∫<sub>γ</sub> ∑<sub>k</sub> I<sub>k</sub> dθ<sub>k</sub> for closed curves γ in 𝕋<sup>Λ</sup>. The maps 𝐊<sub>n</sub> converge uniformly on a complex neighbourhood of 𝕋<sup>Λ</sup>, hence with their derivatives on 𝕋<sup>Λ</sup>, and (e) follows. Theorem 2 is proved. ∎
 
 ## 5. Tori of the truncated systems
 
 ### 5.1 The Hamiltonian in the coordinates of Section 4
 
-Let \(K,c_0,p_{\max},M\) be as in Theorem 1. We fix
+Let K, c<sub>0</sub>, p<sub>max</sub>, M be as in Theorem 1. We fix
 
-\[ c'=\min\Bigl\{\frac1{1000},\frac1{2(K+1)}\Bigr\},\qquad D=\frac4{15sc'}=\frac{800}{3c'},\qquad r_0=2e\cdot8^{1000},\quad\rho=e^6r_0,\quad R=e^{-1}r_0 . \]
+```math
+c'=\min\Bigl\{\frac1{1000},\frac1{2(K+1)}\Bigr\},\qquad D=\frac4{15sc'}=\frac{800}{3c'},\qquad r_0=2e\cdot8^{1000},\quad\rho=e^6r_0,\quad R=e^{-1}r_0 .
+```
 
-Then \((2e/r_0)^s=\frac18\), and since \(1/c'\le1000(K+1)\), the hypothesis \(M\ge2\cdot10^6(K+1)\) implies
+Then (2e/r<sub>0</sub>)<sup>s</sup> = ⅛, and since 1/c′ ≤ 1000(K+1), the hypothesis M ≥ 2·10<sup>6</sup>(K+1) implies
 
-\[ s\Bigl(\frac M2-3-2D\Bigr)\ge2,\qquad s\Bigl(\frac{M-3}2-D\Bigr)\ge4 . \tag{5.1}\]
+```math
+s\Bigl(\frac M2-3-2D\Bigr)\ge2,\qquad s\Bigl(\frac{M-3}2-D\Bigr)\ge4 .\qquad(5.1)
+```
 
-(\(4D\le\frac{3200}3\cdot1000(K+1)\), and \(M\ge4D+8003\) is sufficient.) Constants \(C\) depend only on \(K,c_0,p_{\max},M\) from now on.
+($`4D\le\frac{3200}3\cdot1000(K+1)`$, and M ≥ 4D+8003 is sufficient.) Constants C depend only on K, c<sub>0</sub>, p<sub>max</sub>, M from now on.
 
-Let \(N\ge1\) and
+Let N ≥ 1 and
 
-\[ H^{(N)}(q,\bar q)=\sum_{j\le N}\lambda_j^{(N)}q_j\bar q_j+P^{(N)}(q,\bar q). \tag{5.2}\]
+```math
+H^{(N)}(q,\bar q)=\sum_{j\le N}\lambda_j^{(N)}q_j\bar q_j+P^{(N)}(q,\bar q).\qquad(5.2)
+```
 
-By Lemma 2.2, for \(|\mu|\) small, Proposition 3.1 can be applied with this \(\rho\) and \(\varepsilon=C|\mu|\). We obtain \(\Xi\) and \(P'\) with (3.3), (3.4) and \(H^{(N)}\circ\Xi=\sum_j\lambda_jq_j\bar q_j+P'\).
+By Lemma 2.2, for |μ| small, Proposition 3.1 can be applied with this ρ and ε = C|μ|. We obtain Ξ and P′ with (3.3), (3.4) and H<sup>(N)</sup>∘Ξ = ∑<sub>j</sub> λ<sub>j</sub> q<sub>j</sub> q̄<sub>j</sub> + P′.
 
-Let \(I_j\in[\frac12j^{-M},j^{-M}]\), \(m_0\in\mathbb N\) (to be chosen in (5.5)), \(\varsigma_0=2^{-m_0/(30s)}\) as in Section 4.4, and
+Let I<sub>j</sub> ∈ [½j<sup>−M</sup>,j<sup>−M</sup>], m<sub>0</sub> ∈ ℕ (to be chosen in (5.5)), ς<sub>0</sub> = 2<sup>−m<sub>0</sub>/(30s)</sup> as in Section 4.4, and
 
-\[ q_j=I_j^{1/2}\bar z_j,\qquad\bar q_j=I_j^{1/2}z_j\qquad(j\le N). \tag{5.3}\]
+```math
+q_j=I_j^{1/2}\bar z_j,\qquad\bar q_j=I_j^{1/2}z_j\qquad(j\le N).\qquad(5.3)
+```
 
-The bracket of Section 3 becomes \(\{z_j,\bar z_j\}=\mathrm i/I_j\). So the equations of \(H^{(N)}\circ\Xi\) are the equations of \(\varsigma_0^{-1}H^{(N)}\circ\Xi\) with the bracket (4.1), \(\varsigma=\varsigma_0\). As \(q_j\bar q_j=I_j(1+\varsigma_0y_j)\), up to a constant term
+The bracket of Section 3 becomes $`\{z_j,\bar z_j\}=\mathrm i/I_j`$. So the equations of H<sup>(N)</sup>∘Ξ are the equations of ς<sub>0</sub><sup>−1</sup>H<sup>(N)</sup>∘Ξ with the bracket (4.1), ς = ς<sub>0</sub>. As q<sub>j</sub> q̄<sub>j</sub> = I<sub>j</sub>(1+ς<sub>0</sub>y<sub>j</sub>), up to a constant term
 
-\[ \varsigma_0^{-1}H^{(N)}\circ\Xi=H_0:=\sum_{j\le N}\lambda_jI_jy_j+\varsigma_0^{-1}P'. \]
+```math
+\varsigma_0^{-1}H^{(N)}\circ\Xi=H_0:=\sum_{j\le N}\lambda_jI_jy_j+\varsigma_0^{-1}P'.
+```
 
-(This identity is used only near the torus of Theorem 2. There \(|q_j|,|\bar q_j|<Rj^{-3/2}\) by Proposition 5.2(b) below, so these points belong to the domain of \(\Xi\). In the present section (5.3) even maps the whole domain \(\mathcal D_1\) of level \(0\) into the domain of \(\Xi\): there \(|q_j|,|\bar q_j|\le I_j^{1/2}e\,\beta_{0,j}\le e\,j^{D-M/2}\le Rj^{-3/2}\) by (5.1).)
+(This identity is used only near the torus of Theorem 2. There |q<sub>j</sub>|, |q̄<sub>j</sub>| < Rj<sup>−3/2</sup> by Proposition 5.2(b) below, so these points belong to the domain of Ξ. In the present section (5.3) even maps the whole domain 𝒟<sub>1</sub> of level 0 into the domain of Ξ: there $`|q_j|,|\bar q_j|\le I_j^{1/2}e\,\beta_{0,j}\le e\,j^{D-M/2}\le Rj^{-3/2}`$ by (5.1).)
 
-*Boxes.* We use the parameters \(\tilde v_i\), \(i\le N\), of (2.1) in the role of the parameters \(v_i\) of Section 4. If \(\tilde\kappa_i\le2^{-m_0}\), let \(\tau_i=\tilde\kappa_i\). Otherwise divide \([-\tilde\kappa_i,\tilde\kappa_i]\) into \(2^h\) equal intervals of half-length \(\tau_i\in(2^{-m_0-1},2^{-m_0}]\). This gives a partition of the parameter domain into boxes \(B_0\). For \(j\le J_n\) we have \(\tilde\kappa_j\ge\frac{c_0}2J_n^{-K-1}\ge\frac{c_0}22^{-c'(K+1)m_n}\ge\frac{c_0}22^{-m_n/2}\ge2^{-m_n}\) if \(m_0\) is large (depending on \(c_0\)). So \(\tau_j\ge\min(\tilde\kappa_j,\frac122^{-m_0})\ge\frac122^{-m_n}\), which is (4.9). By Lemma 2.1(a), \(\omega_j^{(0)}=\lambda_j\) satisfies (H1).
+*Boxes.* We use the parameters ṽ<sub>i</sub>, i ≤ N, of (2.1) in the role of the parameters v<sub>i</sub> of Section 4. If κ̃<sub>i</sub> ≤ 2<sup>−m<sub>0</sub></sup>, let τ<sub>i</sub> = κ̃<sub>i</sub>. Otherwise divide [−κ̃<sub>i</sub>,κ̃<sub>i</sub>] into 2<sup>h</sup> equal intervals of half-length τ<sub>i</sub> ∈ (2<sup>−m<sub>0</sub>−1</sup>,2<sup>−m<sub>0</sub></sup>]. This gives a partition of the parameter domain into boxes B<sub>0</sub>. For j ≤ J<sub>n</sub> we have $`\tilde\kappa_j\ge\frac{c_0}2J_n^{-K-1}\ge\frac{c_0}22^{-c'(K+1)m_n}\ge\frac{c_0}22^{-m_n/2}\ge2^{-m_n}`$ if m<sub>0</sub> is large (depending on c<sub>0</sub>). So $`\tau_j\ge\min(\tilde\kappa_j,\frac122^{-m_0})\ge\frac122^{-m_n}`$, which is (4.9). By Lemma 2.1(a), ω<sub>j</sub><sup>(0)</sup> = λ<sub>j</sub> satisfies (H1).
 
-**Lemma 5.1.** *For every integer \(m_0\ge300\) and on each of these boxes \(\bigl\|[\![\varsigma_0^{-1}P']\!]_{0,1}\bigr\|_{g_0}\le C_2\,J_0\,\varsigma_0^{-s}|\mu|^s\), where \(C_2\ge1\) depends on \(K,c_0,p_{\max},M\) only (not on \(N\), \(m_0\)).*
+**Lemma 5.1.** *For every integer m<sub>0</sub> ≥ 300 and on each of these boxes ‖[[ς<sub>0</sub><sup>−1</sup>P′]]<sub>0,1</sub>‖<sub>g<sub>0</sub></sub> ≤ C<sub>2</sub> J<sub>0</sub> ς<sub>0</sub><sup>−s</sup>|μ|<sup>s</sup>, where C<sub>2</sub> ≥ 1 depends on K, c<sub>0</sub>, p<sub>max</sub>, M only (not on N, m<sub>0</sub>).*
 
-*Proof.* For \(m_0\ge300\) the scale \(\varsigma_0\) satisfies (4.4). *Step 1: one monomial.* Let \(\gamma=(\alpha,\alpha')\), \(r=|\gamma|\). We have \(q^\gamma=\prod_jI_j^{d_j(\gamma)/2}\,\bar z_j^{\alpha_j}z_j^{\alpha_j'}\), a product of \(r\) factors \(z_j,\bar z_j\). By Lemma 4.1 it is a sum of monomials \(e_\lambda\) with \(\operatorname{supp}\lambda\subset\operatorname{supp}\gamma\), with the charge vector \(l(\gamma)=\alpha'-\alpha\), and with \(\sum_\lambda a_\lambda^sw_1(\lambda)\le\prod_j(e\beta_{0,j})^{sd_j(\gamma)}\). Note \(p(l(\gamma))=p(\gamma)\). Moreover \(\|f\|_{B_0,2^{-m_0}}\le\|f\|_{(1)}\). Therefore, for the two versions \(i=0,1\) of (4.6) and every class \(c\) of level \(0\),
+*Proof.* For m<sub>0</sub> ≥ 300 the scale ς<sub>0</sub> satisfies (4.4). *Step 1: one monomial.* Let γ = (α,α′), r = |γ|. We have $`q^\gamma=\prod_jI_j^{d_j(\gamma)/2}\,\bar z_j^{\alpha_j}z_j^{\alpha_j'}`$, a product of r factors z<sub>j</sub>, z̄<sub>j</sub>. By Lemma 4.1 it is a sum of monomials e<sub>λ</sub> with supp λ ⊂ supp γ, with the charge vector l(γ) = α′−α, and with ∑<sub>λ</sub> a<sub>λ</sub><sup>s</sup> w<sub>1</sub>(λ) ≤ ∏<sub>j</sub> (eβ<sub>0,j</sub>)<sup>sd<sub>j</sub>(γ)</sup>. Note p(l(γ)) = p(γ). Moreover ‖f‖<sub>B<sub>0</sub>,2<sup>−m<sub>0</sub></sup></sub> ≤ ‖f‖<sub>(1)</sub>. Therefore, for the two versions i = 0, 1 of (4.6) and every class c of level 0,
 
-\[ [\![\varsigma_0^{-1}P']\!]_{0,1}^{(i)}(c)\le\varsigma_0^{-s}\sup_k\sum_{\gamma:\,l(\gamma)\in c,\ k\in\operatorname{supp}\gamma}T_{k,\gamma}^s,\quad T_{k,\gamma}=\varkappa_kI_k^{-1}\beta_{0,k}^{-2}W_k(\operatorname{supp}\gamma)^{1/s}\|P'_\gamma\|_{(i)}\prod_j(I_j^{1/2}e\beta_{0,j})^{d_j(\gamma)}, \]
+```math
+[\![\varsigma_0^{-1}P']\!]_{0,1}^{(i)}(c)\le\varsigma_0^{-s}\sup_k\sum_{\gamma:\,l(\gamma)\in c,\ k\in\mathrm{supp}\,\gamma}T_{k,\gamma}^s,\quad T_{k,\gamma}=\varkappa_kI_k^{-1}\beta_{0,k}^{-2}W_k(\mathrm{supp}\,\gamma)^{1/s}\|P'_\gamma\|_{(i)}\prod_j(I_j^{1/2}e\beta_{0,j})^{d_j(\gamma)},
+```
 
-with \(\varkappa_k=k^{1-i}\). Let \(n_1\ge n_2\ge\dots\ge n_r\) be the modes of \(\gamma\) (each \(j\) occurs \(d_j(\gamma)\) times), and \(p=p(\gamma)\). By (3.3) \(\varkappa_k\|P_\gamma'\|_{(i)}\le C|\mu|\,k^{-3}r_0^{2-r}e^{-|p|/4}\prod_in_i^{3/2}\). Further \(I_k^{-1}\le2k^M\), \(W_k(\operatorname{supp}\gamma)^{1/s}\le2(n_1/k)^{M/2}\), \(\prod_jI_j^{d_j/2}\le\prod_in_i^{-M/2}\). Since \(\beta_{0,j}=\max(1,j/J_{-1})^D\), we have \(\beta_{0,k}^{-2}\beta_{0,n_1}\beta_{0,n_2}\le(\beta_{0,n_1}/\beta_{0,k})^2\le(n_1/k)^{2D}\) and \(\beta_{0,n_i}\le n_i^D\). So
+with ϰ<sub>k</sub> = k<sup>1−i</sup>. Let n<sub>1</sub> ≥ n<sub>2</sub> ≥ … ≥ n<sub>r</sub> be the modes of γ (each j occurs d<sub>j</sub>(γ) times), and p = p(γ). By (3.3) $`\varkappa_k\|P_\gamma'\|_{(i)}\le C|\mu|\,k^{-3}r_0^{2-r}e^{-|p|/4}\prod_in_i^{3/2}`$. Further I<sub>k</sub><sup>−1</sup> ≤ 2k<sup>M</sup>, W<sub>k</sub>(supp γ)<sup>1/s</sup> ≤ 2(n<sub>1</sub>/k)<sup>M/2</sup>, ∏<sub>j</sub> I<sub>j</sub><sup>d<sub>j</sub>/2</sup> ≤ ∏<sub>i</sub> n<sub>i</sub><sup>−M/2</sup>. Since β<sub>0,j</sub> = max(1,j/J<sub>−1</sub>)<sup>D</sup>, we have $`\beta_{0,k}^{-2}\beta_{0,n_1}\beta_{0,n_2}\le(\beta_{0,n_1}/\beta_{0,k})^2\le(n_1/k)^{2D}`$ and β<sub>0,n<sub>i</sub></sub> ≤ n<sub>i</sub><sup>D</sup>. So
 
-\[ T_{k,\gamma}\le C|\mu|\Bigl(\frac e{r_0}\Bigr)^re^{-|p|/4}\Bigl(\frac k{n_1}\Bigr)^{\frac M2-3-2D}\Bigl(\frac{n_1}{n_2}\Bigr)^{\frac{M-3}2}\prod_{i\ge3}n_i^{-\frac{M-3}2+D}, \]
+```math
+T_{k,\gamma}\le C|\mu|\Bigl(\frac e{r_0}\Bigr)^re^{-|p|/4}\Bigl(\frac k{n_1}\Bigr)^{\frac M2-3-2D}\Bigl(\frac{n_1}{n_2}\Bigr)^{\frac{M-3}2}\prod_{i\ge3}n_i^{-\frac{M-3}2+D},
+```
 
-because \(k^{M-3}(n_1/k)^{M/2}\prod_in_i^{-(M-3)/2}=(k/n_1)^{M/2-3}(n_1/n_2)^{(M-3)/2}\prod_{i\ge3}n_i^{-(M-3)/2}\). As \(p\) is a sum of the numbers \(\pm n_i\), \(n_1\le|p|+(r-1)n_2\le(|p|+r)n_2\), and \((|p|+r)^{(M-3)/2}\le C2^re^{|p|/8}\). With (5.1) we get
+because $`k^{M-3}(n_1/k)^{M/2}\prod_in_i^{-(M-3)/2}=(k/n_1)^{M/2-3}(n_1/n_2)^{(M-3)/2}\prod_{i\ge3}n_i^{-(M-3)/2}`$. As p is a sum of the numbers ±n<sub>i</sub>, n<sub>1</sub> ≤ |p|+(r−1)n<sub>2</sub> ≤ (|p|+r)n<sub>2</sub>, and (|p|+r)<sup>(M−3)/2</sup> ≤ C2<sup>r</sup> e<sup>|p|/8</sup>. With (5.1) we get
 
-\[ T_{k,\gamma}^s\le A_\gamma\,\Bigl(\frac k{n_1}\Bigr)^2,\qquad A_\gamma=C|\mu|^s\,8^{-r}\,e^{-s|p|/8}\prod_{i\ge3}n_i^{-4}. \tag{5.4}\]
+```math
+T_{k,\gamma}^s\le A_\gamma\,\Bigl(\frac k{n_1}\Bigr)^2,\qquad A_\gamma=C|\mu|^s\,8^{-r}\,e^{-s|p|/8}\prod_{i\ge3}n_i^{-4}.\qquad(5.4)
+```
 
-*Here the localisation in \(p(\gamma)\), i.e. Proposition 3.1, is indispensable: without it the factor \((n_1/n_2)^{(M-3)/2}\) could not be controlled.*
+*Here the localisation in p(γ), i.e. Proposition 3.1, is indispensable: without it the factor (n<sub>1</sub>/n<sub>2</sub>)<sup>(M−3)/2</sup> could not be controlled.*
 
-*Step 2: families.* Let \(\epsilon_i=1\) if the \(i\)-th mode belongs to a factor \(\bar q\) and \(\epsilon_i=-1\) if it belongs to a factor \(q\); so \(p=\sum_i\epsilon_in_i\). We combine all \(\gamma\) with the same \(\mathfrak f=(r;\epsilon_1,\dots,\epsilon_r;n_3,\dots,n_r;p)\) to a *family*. (Every \(\gamma\) belongs to at least one family.) In a family \(A_\gamma=A_{\mathfrak f}\) is constant, and \(\gamma\) is determined by \(n_1\), and also by \(n_2\), because \(\epsilon_1n_1+\epsilon_2n_2=p-\sum_{i\ge3}\epsilon_in_i\).
+*Step 2: families.* Let ϵ<sub>i</sub> = 1 if the i-th mode belongs to a factor q̄ and ϵ<sub>i</sub> = −1 if it belongs to a factor q; so p = ∑<sub>i</sub> ϵ<sub>i</sub> n<sub>i</sub>. We combine all γ with the same 𝔣 = (r; ϵ<sub>1</sub>,…,ϵ<sub>r</sub>; n<sub>3</sub>,…,n<sub>r</sub>; p) to a *family*. (Every γ belongs to at least one family.) In a family A<sub>γ</sub> = A<sub>𝔣</sub> is constant, and γ is determined by n<sub>1</sub>, and also by n<sub>2</sub>, because ϵ<sub>1</sub>n<sub>1</sub>+ϵ<sub>2</sub>n<sub>2</sub> = p − ∑<sub>i≥3</sub> ϵ<sub>i</sub> n<sub>i</sub>.
 
-*The \(\gamma\) of a family \(\mathfrak f\) belong to at most \(J_0+1\le2J_0\) classes of level \(0\).* There are at most \(J_0\) elements with \(n_2\le J_0\). For the others \(n_1,n_2>J_0\); so \(l(\gamma)_{\rm low}\) and \(\sum_{j>J_0}l_j\) are determined by \(\mathfrak f\), and so is \(\sum_{j>J_0}jl_j=p-\sum_{j\le J_0}jl_j\). They belong to one class.
+*The γ of a family 𝔣 belong to at most J<sub>0</sub>+1 ≤ 2J<sub>0</sub> classes of level 0.* There are at most J<sub>0</sub> elements with n<sub>2</sub> ≤ J<sub>0</sub>. For the others n<sub>1</sub>, n<sub>2</sub> > J<sub>0</sub>; so l(γ)<sub>low</sub> and ∑<sub>j>J<sub>0</sub></sub> l<sub>j</sub> are determined by 𝔣, and so is ∑<sub>j>J<sub>0</sub></sub> jl<sub>j</sub> = p − ∑<sub>j≤J<sub>0</sub></sub> jl<sub>j</sub>. They belong to one class.
 
-*For fixed \(k\)* we have \(\sum_{\gamma\in\mathfrak f,\,k\in\operatorname{supp}\gamma}(k/n_1)^2\le4n_3\): there is at most one \(\gamma\) with \(n_1=k\) and at most one with \(n_2=k\), and if \(k\in\{n_3,\dots,n_r\}\), then \(\sum_{n_1\ge k}(k/n_1)^2\le2k\le2n_3\).
+*For fixed k* we have ∑<sub>γ∈𝔣,k∈supp γ</sub> (k/n<sub>1</sub>)<sup>2</sup> ≤ 4n<sub>3</sub>: there is at most one γ with n<sub>1</sub> = k and at most one with n<sub>2</sub> = k, and if k ∈ {n<sub>3</sub>,…,n<sub>r</sub>}, then ∑<sub>n<sub>1</sub>≥k</sub> (k/n<sub>1</sub>)<sup>2</sup> ≤ 2k ≤ 2n<sub>3</sub>.
 
-*Step 3: summation.* On the classes of \(\mathfrak f\) we have \(g_0=(1+|p|/J_{-1})^{sD}\le(1+|p|)^{sD}\). Hence
+*Step 3: summation.* On the classes of 𝔣 we have g<sub>0</sub> = (1+|p|/J<sub>−1</sub>)<sup>sD</sup> ≤ (1+|p|)<sup>sD</sup>. Hence
 
-\[ \bigl\|[\![\varsigma_0^{-1}P']\!]^{(i)}_{0,1}\bigr\|_{g_0}\le\varsigma_0^{-s}\sum_{\mathfrak f}2J_0(1+|p|)^{sD}\,4n_3A_{\mathfrak f}\le C|\mu|^sJ_0\varsigma_0^{-s}\sum_{r\ge4}2^r8^{-r}\sum_{p\in\mathbb Z}(1+|p|)^{sD}e^{-s|p|/8}\sum_{n_3,\dots,n_r\ge1}\prod_{i\ge3}n_i^{-3}, \]
+```math
+\bigl\|[\![\varsigma_0^{-1}P']\!]^{(i)}_{0,1}\bigr\|_{g_0}\le\varsigma_0^{-s}\sum_{𝔣}2J_0(1+|p|)^{sD}\,4n_3A_{𝔣}\le C|\mu|^sJ_0\varsigma_0^{-s}\sum_{r\ge4}2^r8^{-r}\sum_{p\inℤ}(1+|p|)^{sD}e^{-s|p|/8}\sum_{n_3,\dots,n_r\ge1}\prod_{i\ge3}n_i^{-3},
+```
 
-where \(2^r\) counts the signs. The last sum is \(\zeta(3)^{r-2}\le2^{r/2}\), and \(\sum_r2^r8^{-r}2^{r/2}<\infty\). ∎
+where 2<sup>r</sup> counts the signs. The last sum is ζ(3)<sup>r−2</sup> ≤ 2<sup>r/2</sup>, and ∑<sub>r</sub> 2<sup>r</sup> 8<sup>−r</sup> 2<sup>r/2</sup> < ∞. ∎
 
-*Choice of \(m_0\).* We have \(J_0\varsigma_0^{-s}=2^{(c'+\frac1{30})m_0}\). Let \(m_0\) be the largest integer with
+*Choice of m<sub>0</sub>.* We have J<sub>0</sub>ς<sub>0</sub><sup>−s</sup> = 2<sup>(c′+1/30)m<sub>0</sub></sup>. Let m<sub>0</sub> be the largest integer with
 
-\[ C_2|\mu|^s2^{(c'+\frac1{30})m_0}\le2^{-m_0/100}. \tag{5.5}\]
+```math
+C_2|\mu|^s2^{(c'+\frac1{30})m_0}\le2^{-m_0/100}.\qquad(5.5)
+```
 
-For \(|\mu|\) small \(m_0\ge m_*\), and Theorem 2 can be applied to \(H_0\) on every box \(B_0\) (with \(R_0=\varsigma_0^{-1}P'\) without its constant term, \(Q_0=0\)). As \(c'+\frac1{30}+\frac1{100}\le\frac1{22}\) and \(m_0+1\) violates (5.5),
+For |μ| small m<sub>0</sub> ≥ m<sub>\*</sub>, and Theorem 2 can be applied to H<sub>0</sub> on every box B<sub>0</sub> (with R<sub>0</sub> = ς<sub>0</sub><sup>−1</sup>P′ without its constant term, Q<sub>0</sub> = 0). As c′+1/30+1/100 ≤ 1/22 and m<sub>0</sub>+1 violates (5.5),
 
-\[ 2^{-m_0}\le C|\mu|^{22s}\le C|\mu|^{1/50}. \tag{5.6}\]
+```math
+2^{-m_0}\le C|\mu|^{22s}\le C|\mu|^{1/50}.\qquad(5.6)
+```
 
 ### 5.2 The tori
 
-Let \(\mathcal G'_N\subset\mathcal V_N\) be the union of the sets \(G\) of Theorem 2 over all boxes \(B_0\) (translated into the variables \(v_i=2i\tilde v_i\)). By Theorem 2 and (5.6) \(\mathbb P(\mathcal V_N\setminus\mathcal G_N')\le2^{-m_0/2}\le C|\mu|^{1/100}\).
+Let 𝒢′<sub>N</sub> ⊂ 𝒱<sub>N</sub> be the union of the sets G of Theorem 2 over all boxes B<sub>0</sub> (translated into the variables v<sub>i</sub> = 2iṽ<sub>i</sub>). By Theorem 2 and (5.6) ℙ(𝒱<sub>N</sub>∖𝒢<sub>N</sub>′) ≤ 2<sup>−m<sub>0</sub>/2</sup> ≤ C|μ|<sup>1/100</sup>.
 
-*Rational independence.* Let \(l^{(1)},l^{(2)},\dots\) be an enumeration of all finitely supported \(l\in\mathbb Z^{\mathbb N}\setminus\{0\}\). For each \(i\) choose \(n_i\) with \(|l^{(i)}|\le2^{m_{n_i}}\), \(\operatorname{supp}l^{(i)}\subset[1,J_{n_i}]\) and \(8\cdot2^{-m_{n_i}}\le2^{-i}|\mu|\), and put \(\gamma_i=2^{-2m_{n_i}}>0\). These numbers do not depend on \(N\). Let \(\mathcal G_N\) be the set of all \(v\in\mathcal G'_N\) with
+*Rational independence.* Let l<sup>(1)</sup>, l<sup>(2)</sup>, … be an enumeration of all finitely supported l ∈ ℤ<sup>ℕ</sup>∖{0}. For each i choose n<sub>i</sub> with |l<sup>(i)</sup>| ≤ 2<sup>m<sub>n<sub>i</sub></sub></sup>, supp l<sup>(i)</sup> ⊂ [1,J<sub>n<sub>i</sub></sub>] and 8·2<sup>−m<sub>n<sub>i</sub></sub></sup> ≤ 2<sup>−i</sup>|μ|, and put γ<sub>i</sub> = 2<sup>−2m<sub>n<sub>i</sub></sub></sup> > 0. These numbers do not depend on N. Let 𝒢<sub>N</sub> be the set of all v ∈ 𝒢′<sub>N</sub> with
 
-\[ |l^{(i)}\cdot\omega(v)|>\gamma_i\qquad\text{for all }i\text{ with }\operatorname{supp}l^{(i)}\subset\{1,\dots,N\}. \tag{5.7}\]
+```math
+|l^{(i)}\cdot\omega(v)|>\gamma_i\qquad\text{for all }i\text{ with }\,\mathrm{supp}\,l^{(i)}\subset\{1,\dots,N\}.\qquad(5.7)
+```
 
-By Theorem 2(d) \(\mathbb P(\mathcal V_N\setminus\mathcal G_N)\le C|\mu|^{1/100}+|\mu|\le C|\mu|^{1/100}\).
+By Theorem 2(d) ℙ(𝒱<sub>N</sub>∖𝒢<sub>N</sub>) ≤ C|μ|<sup>1/100</sup>+|μ| ≤ C|μ|<sup>1/100</sup>.
 
-*The torus.* Let \(v\in\mathcal G_N\), \(\omega^{(N)}=\omega(v)\), and let \(A_j\) be as in Theorem 2. By (5.3) the torus \(\mathbf K\) has in the variables \(q\) the components \(I_j^{1/2}\bar z_j\). Let \(g_j=\overline{A_j}\) (for real \(\theta\)) and
+*The torus.* Let v ∈ 𝒢<sub>N</sub>, ω<sup>(N)</sup> = ω(v), and let A<sub>j</sub> be as in Theorem 2. By (5.3) the torus 𝐊 has in the variables q the components I<sub>j</sub><sup>1/2</sup> z̄<sub>j</sub>. Let $`g_j=\overline{A_j}`$ (for real θ) and
 
-\[ \mathbf q'_j(\theta)=I_j^{1/2}e^{-\mathrm i\theta_j}(1+g_j(\theta)),\qquad\mathbf q=\Xi(\mathbf q')\quad\text{(the }q\text{-components of }\Xi\text{ at }(\mathbf q',\overline{\mathbf q'})). \tag{5.8}\]
+```math
+𝐪'_j(\theta)=I_j^{1/2}e^{-\mathrm i\theta_j}(1+g_j(\theta)),\qquad𝐪=\Xi(𝐪')\quad\text{(the }q\text{-components of }\Xi\text{ at }(𝐪',\overline{𝐪'})).\qquad(5.8)
+```
 
-For functions \(f(\theta)=\sum_lf_le^{\mathrm il\cdot\theta}\) let
+For functions $`f(\theta)=\sum_lf_le^{\mathrm il\cdot\theta}`$ let
 
-\[ |f|_{\mathfrak w}=\sum_l\mathfrak w(l)|f_l|,\quad\mathfrak w(l)=e^{|l|/2}\max_{j\in\operatorname{supp}l}j,\ \mathfrak w(0)=1;\qquad|f|_{[j]}=\sum_{l:\,\operatorname{supp}l\not\subset\{1,\dots,j-1\}}|f_l| . \]
+```math
+|f|_{𝔴}=\sum_l𝔴(l)|f_l|,\quad𝔴(l)=e^{|l|/2}\max_{j\in\mathrm{supp}\,l}j,\ 𝔴(0)=1;\qquad|f|_{[j]}=\sum_{l:\,\mathrm{supp}\,l\not\subset\{1,\dots,j-1\}}|f_l| .
+```
 
-\(\mathfrak w\) is submultiplicative, so \(|fh|_{\mathfrak w}\le|f|_{\mathfrak w}|h|_{\mathfrak w}\).
+𝔴 is submultiplicative, so |fh|<sub>𝔴</sub> ≤ |f|<sub>𝔴</sub>|h|<sub>𝔴</sub>.
 
-**Proposition 5.2.** *For \(|\mu|\) small and \(v\in\mathcal G_N\) the following holds, with \(C\) independent of \(N\).*
+**Proposition 5.2.** *For |μ| small and v ∈ 𝒢<sub>N</sub> the following holds, with C independent of N.*
 
-*(a) For every \(\theta\in\mathbb T^N\) the function \(t\mapsto\mathbf q(\theta+t\omega^{(N)})\) is a solution of \(\mathrm i\dot q_j=\partial_{\bar q_j}H^{(N)}\), \(j\le N\). \(|\omega_j^{(N)}-\lambda_j^{(N)}|\le C|\mu|^{1/7}/j\) for all \(j\le N\), and (5.7) holds.*
+*(a) For every θ ∈ 𝕋<sup>N</sup> the function t ↦ 𝐪(θ+tω<sup>(N)</sup>) is a solution of $`\mathrm i\dot q_j=\partial_{\bar q_j}H^{(N)}`$, j ≤ N. |ω<sub>j</sub><sup>(N)</sup>−λ<sub>j</sub><sup>(N)</sup>| ≤ C|μ|<sup>1/7</sup>/j for all j ≤ N, and (5.7) holds.*
 
-*(b) \(|\mathbf q'_j|_{\mathfrak w}\le2j^{2-M/2}\), \(|\mathbf q_j-\mathbf q_j'|_{\mathfrak w}\le C|\mu|j^{-5/2}\) and \(|\mathbf q_j|_{\mathfrak w}\le Cj^{-5/2}\) for all \(j\le N\).*
+*(b) |𝐪′<sub>j</sub>|<sub>𝔴</sub> ≤ 2j<sup>2−M/2</sup>, |𝐪<sub>j</sub>−𝐪<sub>j</sub>′|<sub>𝔴</sub> ≤ C|μ|j<sup>−5/2</sup> and |𝐪<sub>j</sub>|<sub>𝔴</sub> ≤ Cj<sup>−5/2</sup> for all j ≤ N.*
 
-*(c) Let \(\mathbf q_{j,l}\) be the Fourier coefficients of \(\mathbf q_j\). For all \(j\le N\)*
+*(c) Let 𝐪<sub>j,l</sub> be the Fourier coefficients of 𝐪<sub>j</sub>. For all j ≤ N*
 
-\[ \bigl|\mathbf q_{j,-\mathbf e_j}-I_j^{1/2}\bigr|+\sum_{\substack{l\ne-\mathbf e_j\\\operatorname{supp}l\not\subset\{1,\dots,j-1\}}}|\mathbf q_{j,l}|\le C|\mu|^{1/15}I_j^{1/2}. \]
+```math
+\bigl|𝐪_{j,-𝐞_j}-I_j^{1/2}\bigr|+\sum_{\substack{l\ne-𝐞_j\\\mathrm{supp}\,l\not\subset\{1,\dots,j-1\}}}|𝐪_{j,l}|\le C|\mu|^{1/15}I_j^{1/2}.
+```
 
-*(d) \(-\frac1{2\pi}\int_0^{2\pi}\mathrm{Im}\sum_{k\le N}\overline{\mathbf q_k}\,\partial_{\theta_j}\mathbf q_k\,d\theta_j=I_j\) for all \(j\le N\) and all values of the other angles.*
+*(d) $`-\frac1{2\pi}\int_0^{2\pi}\mathrm{Im}\sum_{k\le N}\overline{𝐪_k}\,\partial_{\theta_j}𝐪_k\,d\theta_j=I_j`$ for all j ≤ N and all values of the other angles.*
 
-*Proof.* *Bounds for \(g_j\).* From \(|A|^\circ\le2^{-m_0/300}\), \(\sum_lx_l\le(\sum_lx_l^s)^{1/s}\) and (5.6) (in the form \(2^{-m_0}\le C|\mu|^{22s}\)) we get for every \(k\le N\)
+*Proof.* *Bounds for g<sub>j</sub>.* From |A|<sup>∘</sup> ≤ 2<sup>−m<sub>0</sub>/300</sup>, ∑<sub>l</sub> x<sub>l</sub> ≤ (∑<sub>l</sub> x<sub>l</sub><sup>s</sup>)<sup>1/s</sup> and (5.6) (in the form 2<sup>−m<sub>0</sub></sup> ≤ C|μ|<sup>22s</sup>) we get for every k ≤ N
 
-\[ \sum_l\ \max_{j\in\operatorname{supp}l\cup\{k\}}\Bigl(\frac{I_k}{I_j}\Bigr)^{1/2}|g_{k,l}|\,e^{|l|/2}\le2^{-m_0/(300s)}\le C|\mu|^{22/300}\le C|\mu|^{1/15}. \tag{5.9}\]
+```math
+\sum_l\ \max_{j\in\mathrm{supp}\,l\cup\{k\}}\Bigl(\frac{I_k}{I_j}\Bigr)^{1/2}|g_{k,l}|\,e^{|l|/2}\le2^{-m_0/(300s)}\le C|\mu|^{22/300}\le C|\mu|^{1/15}.\qquad(5.9)
+```
 
-If \(l\ne0\) and \(j=\max\operatorname{supp}l\), then \(j\le2k\max(1,(I_k/I_j)^{1/2})\), because for \(j>k\) \((I_k/I_j)^{1/2}\ge2^{-1/2}(j/k)^{M/2}\ge j/(2k)\). Hence (5.9) implies
+If l ≠ 0 and j = max supp l, then j ≤ 2k max(1,(I<sub>k</sub>/I<sub>j</sub>)<sup>1/2</sup>), because for j > k (I<sub>k</sub>/I<sub>j</sub>)<sup>1/2</sup> ≥ 2<sup>−1/2</sup>(j/k)<sup>M/2</sup> ≥ j/(2k). Hence (5.9) implies
 
-\[ |g_k|_{\mathfrak w}\le Ck|\mu|^{1/15}\qquad(k\le N). \tag{5.10}\]
+```math
+|g_k|_{𝔴}\le Ck|\mu|^{1/15}\qquad(k\le N).\qquad(5.10)
+```
 
-(b) Since \(|e^{-\mathrm i\theta_j}|_{\mathfrak w}=e^{1/2}j\), \(|\mathbf q'_j|_{\mathfrak w}\le j^{-M/2}e^{1/2}j(1+Cj|\mu|^{1/15})\le2j^{2-M/2}\) for \(|\mu|\) small. In particular \(|\mathbf q_j'|_{\mathfrak w}\le2j^{-3/2}\), and \(2\le R\). So (3.4) gives
+(b) Since $`|e^{-\mathrm i\theta_j}|_{𝔴}=e^{1/2}j`$, $`|𝐪'_j|_{𝔴}\le j^{-M/2}e^{1/2}j(1+Cj|\mu|^{1/15})\le2j^{2-M/2}`$ for |μ| small. In particular |𝐪<sub>j</sub>′|<sub>𝔴</sub> ≤ 2j<sup>−3/2</sup>, and 2 ≤ R. So (3.4) gives
 
-\[ |\mathbf q_j-\mathbf q'_j|_{\mathfrak w}=|\xi_j(\mathbf q',\overline{\mathbf q'})|_{\mathfrak w}\le\sum_\gamma\|\xi_{j,\gamma}\|_{(0)}\,2^{|\gamma|}\Pi(\gamma)^{-3/2}\le C|\mu|j^{-5/2}, \]
+```math
+|𝐪_j-𝐪'_j|_{𝔴}=|\xi_j(𝐪',\overline{𝐪'})|_{𝔴}\le\sum_\gamma\|\xi_{j,\gamma}\|_{(0)}\,2^{|\gamma|}\Pi(\gamma)^{-3/2}\le C|\mu|j^{-5/2},
+```
 
-and \(2-\frac M2\le-\frac52\).
+and 2−M/2 ≤ −5/2.
 
-(a) By Theorem 2(a) \(\mathbf q'(\theta+t\omega^{(N)})\) is a solution of the equations of \(H^{(N)}\circ\Xi\), and \(\Xi\) is symplectic. By Theorem 2(c) \(|\omega_j^{(N)}-\lambda_j|\le2^{-8m_0}/j\le C|\mu|^{8/50}/j\).
+(a) By Theorem 2(a) 𝐪′(θ+tω<sup>(N)</sup>) is a solution of the equations of H<sup>(N)</sup>∘Ξ, and Ξ is symplectic. By Theorem 2(c) |ω<sub>j</sub><sup>(N)</sup>−λ<sub>j</sub>| ≤ 2<sup>−8m<sub>0</sub></sup>/j ≤ C|μ|<sup>8/50</sup>/j.
 
-(c) Let \(j\) be fixed, and note that \(\mathbf q'_{k,l}=I_k^{1/2}(\delta_{l,-\mathbf e_k}+g_{k,l+\mathbf e_k})\) and \(I_i\le2I_j\) for \(i\ge j\). By (5.9) \(\sum_l|g_{k,l}|\le C|\mu|^{1/15}\) for all \(k\). For \(k=j\) this shows that the left hand side of (c), with \(\mathbf q'\) in place of \(\mathbf q\), is at most \(C|\mu|^{1/15}I_j^{1/2}\). Moreover \(|\mathbf q'_k|_{[j]}\le2\min\{I_k^{1/2},I_j^{1/2}\}\) for all \(k\): if \(k\ge j\), then \(|\mathbf q'_k|_{[j]}\le(1+C|\mu|^{1/15})I_k^{1/2}\) and \(I_k\le2I_j\). If \(k<j\), then \(-\mathbf e_k\) does not occur in the sum \(|\mathbf q'_k|_{[j]}\), and for every \(l\) in this sum \(\operatorname{supp}(l+\mathbf e_k)\) contains an \(i\ge j\); so the factors \((I_k/I_i)^{1/2}\ge(I_k/(2I_j))^{1/2}\) and \(1\) in (5.9) give \(|\mathbf q'_k|_{[j]}\le C|\mu|^{1/15}\min\{I_j^{1/2},I_k^{1/2}\}\). So it suffices to show
+(c) Let j be fixed, and note that 𝐪′<sub>k,l</sub> = I<sub>k</sub><sup>1/2</sup>(δ<sub>l,−𝐞<sub>k</sub></sub>+g<sub>k,l+𝐞<sub>k</sub></sub>) and I<sub>i</sub> ≤ 2I<sub>j</sub> for i ≥ j. By (5.9) ∑<sub>l</sub> |g<sub>k,l</sub>| ≤ C|μ|<sup>1/15</sup> for all k. For k = j this shows that the left hand side of (c), with 𝐪′ in place of 𝐪, is at most C|μ|<sup>1/15</sup> I<sub>j</sub><sup>1/2</sup>. Moreover |𝐪′<sub>k</sub>|<sub>[j]</sub> ≤ 2 min{I<sub>k</sub><sup>1/2</sup>,I<sub>j</sub><sup>1/2</sup>} for all k: if k ≥ j, then |𝐪′<sub>k</sub>|<sub>[j]</sub> ≤ (1+C|μ|<sup>1/15</sup>)I<sub>k</sub><sup>1/2</sup> and I<sub>k</sub> ≤ 2I<sub>j</sub>. If k < j, then −𝐞<sub>k</sub> does not occur in the sum |𝐪′<sub>k</sub>|<sub>[j]</sub>, and for every l in this sum supp(l+𝐞<sub>k</sub>) contains an i ≥ j; so the factors (I<sub>k</sub>/I<sub>i</sub>)<sup>1/2</sup> ≥ (I<sub>k</sub>/(2I<sub>j</sub>))<sup>1/2</sup> and 1 in (5.9) give |𝐪′<sub>k</sub>|<sub>[j]</sub> ≤ C|μ|<sup>1/15</sup> min{I<sub>j</sub><sup>1/2</sup>,I<sub>k</sub><sup>1/2</sup>}. So it suffices to show
 
-\[ |\xi_j(\mathbf q',\overline{\mathbf q'})|_{[j]}\le C|\mu|I_j^{1/2}. \tag{5.11}\]
+```math
+|\xi_j(𝐪',\overline{𝐪'})|_{[j]}\le C|\mu|I_j^{1/2}.\qquad(5.11)
+```
 
-With \(|f|_1=\sum_l|f_l|\) we have \(|fh|_{[j]}\le|f|_{[j]}|h|_1+|f|_1|h|_{[j]}\) and \(|\mathbf q'_k|_1\le2I_k^{1/2}\le2k^{-M/2}\). Therefore
+With |f|<sub>1</sub> = ∑<sub>l</sub> |f<sub>l</sub>| we have |fh|<sub>[j]</sub> ≤ |f|<sub>[j]</sub>|h|<sub>1</sub>+|f|<sub>1</sub>|h|<sub>[j]</sub> and |𝐪′<sub>k</sub>|<sub>1</sub> ≤ 2I<sub>k</sub><sup>1/2</sup> ≤ 2k<sup>−M/2</sup>. Therefore
 
-\[ |\mathbf q'^\gamma|_{[j]}\le|\gamma|2^{|\gamma|}\max_{i\in\operatorname{supp}\gamma}\min\{1,(I_j/I_i)^{1/2}\}\prod_kI_k^{d_k(\gamma)/2}. \]
+```math
+|𝐪'^\gamma|_{[j]}\le|\gamma|2^{|\gamma|}\max_{i\in\mathrm{supp}\,\gamma}\min\{1,(I_j/I_i)^{1/2}\}\prod_kI_k^{d_k(\gamma)/2}.
+```
 
-Let \(n_1(\gamma)\) be the largest element of \(\operatorname{supp}\gamma\). If \(n_1(\gamma)\ge j\), then \(\prod_kI_k^{d_k/2}\le\Pi(\gamma)^{-M/2}\le\Pi(\gamma)^{-3/2}j^{-(M-3)/2}\). If \(n_1(\gamma)<j\), then we use \((I_j/I_i)^{1/2}\), omit the factor \(I_i^{1/2}\) from the product, and get for the maximum times the product the bound \(I_j^{1/2}\,i^{3/2}\,\Pi(\gamma)^{-3/2}\le I_j^{1/2}j^{3/2}\Pi(\gamma)^{-3/2}\). As \(j^{-(M-3)/2}\le2I_j^{1/2}j^{3/2}\), in both cases \(|\mathbf q'^\gamma|_{[j]}\le2\cdot4^{|\gamma|}I_j^{1/2}j^{3/2}\Pi(\gamma)^{-3/2}\). Multiplying by \(\|\xi_{j,\gamma}\|_{(0)}\), summing over \(\gamma\) and using (3.4) (note \(4\le R\)) we get (5.11).
+Let n<sub>1</sub>(γ) be the largest element of supp γ. If n<sub>1</sub>(γ) ≥ j, then $`\prod_kI_k^{d_k/2}\le\Pi(\gamma)^{-M/2}\le\Pi(\gamma)^{-3/2}j^{-(M-3)/2}`$. If n<sub>1</sub>(γ) < j, then we use (I<sub>j</sub>/I<sub>i</sub>)<sup>1/2</sup>, omit the factor I<sub>i</sub><sup>1/2</sup> from the product, and get for the maximum times the product the bound $`I_j^{1/2}\,i^{3/2}\,\Pi(\gamma)^{-3/2}\le I_j^{1/2}j^{3/2}\Pi(\gamma)^{-3/2}`$. As j<sup>−(M−3)/2</sup> ≤ 2I<sub>j</sub><sup>1/2</sup> j<sup>3/2</sup>, in both cases |𝐪′<sup>γ</sup>|<sub>[j]</sub> ≤ 2·4<sup>|γ|</sup> I<sub>j</sub><sup>1/2</sup> j<sup>3/2</sup> Π(γ)<sup>−3/2</sup>. Multiplying by ‖ξ<sub>j,γ</sub>‖<sub>(0)</sub>, summing over γ and using (3.4) (note 4 ≤ R) we get (5.11).
 
-(d) Let \(\varpi=-\mathrm{Im}\sum_k\bar q_kdq_k\) on \(\mathbb C^N\). Then \(d\varpi=-\mathrm i\sum_kdq_k\wedge d\bar q_k\), and by (5.3) \(\varpi\) is the form \(\alpha\) of Section 4.5. Since \(\Xi\) preserves \(d\varpi\), the form \(\Xi^*\varpi-\varpi\) is closed, hence exact, on the real points of the polydisc \(\{|q_j|\le Rj^{-3/2}\}\), which form a contractible set. So for the closed curve \(\gamma_j\) in \(\mathbb T^N\), on which \(\theta_j\) runs from \(0\) to \(2\pi\) and the other angles are constant, Theorem 2(e) gives
+(d) Let ϖ = −Im ∑<sub>k</sub> q̄<sub>k</sub> dq<sub>k</sub> on ℂ<sup>N</sup>. Then $`d\varpi=-\mathrm i\sum_kdq_k\wedge d\bar q_k`$, and by (5.3) ϖ is the form α of Section 4.5. Since Ξ preserves dϖ, the form Ξ<sup>\*</sup> ϖ − ϖ is closed, hence exact, on the real points of the polydisc {|q<sub>j</sub>| ≤ Rj<sup>−3/2</sup>}, which form a contractible set. So for the closed curve γ<sub>j</sub> in 𝕋<sup>N</sup>, on which θ<sub>j</sub> runs from 0 to 2π and the other angles are constant, Theorem 2(e) gives
 
-\[ \int_{\gamma_j}\mathbf q^*\varpi=\int_{\gamma_j}\mathbf q'^*\varpi=\int_{\gamma_j}\mathbf K^*\alpha=\int_{\gamma_j}\sum_kI_kd\theta_k=2\pi I_j.\qquad∎ \]
+```math
+\int_{\gamma_j}𝐪^*\varpi=\int_{\gamma_j}𝐪'^*\varpi=\int_{\gamma_j}𝐊^*\alpha=\int_{\gamma_j}\sum_kI_kd\theta_k=2\pi I_j.\qquad∎
+```
 
 ## 6. Proof of Theorem 1
 
-### 6.1 The set of good potentials and the limit \(N\to\infty\)
+### 6.1 The set of good potentials and the limit N → ∞
 
-\((v_1,\dots,v_N)\) is uniformly distributed in \(\mathcal V_N\). Let \(\mathcal G\) be the set of all \(v=(v_i)_{i\ge1}\in\mathcal V\) with \((v_1,\dots,v_N)\in\mathcal G_N\) for infinitely many \(N\). It is a Borel set, and \(\mathbb P(\mathcal G)\ge\limsup_{N\to\infty}\mathbb P(\mathcal G_N)\ge1-C|\mu|^{1/100}\).
+(v<sub>1</sub>,…,v<sub>N</sub>) is uniformly distributed in 𝒱<sub>N</sub>. Let 𝒢 be the set of all v = (v<sub>i</sub>)<sub>i≥1</sub> ∈ 𝒱 with (v<sub>1</sub>,…,v<sub>N</sub>) ∈ 𝒢<sub>N</sub> for infinitely many N. It is a Borel set, and ℙ(𝒢) ≥ lim sup<sub>N→∞</sub> ℙ(𝒢<sub>N</sub>) ≥ 1−C|μ|<sup>1/100</sup>.
 
-Let \(v\in\mathcal G\) be fixed, \(V=V_v\), \(\lambda_j=\lambda_j(V)\), \(\psi_j=\psi_j(V)\) with \(\psi_j'(0)>0\), i.e. \(\langle\varphi_j,\psi_j\rangle>0\), \(L=-\partial_x^2+V\) with the domain \(H^2(0,\pi)\cap H_0^1(0,\pi)\); \(L\) is positive, and \(L^{1/2}\) has the domain \(H^1_0(0,\pi)\). For infinitely many \(N\) we have the maps \(\mathbf q^{(N)}\) and the frequencies \(\omega^{(N)}\) of Proposition 5.2; we extend them to \(\mathbb T^{\mathbb N}\) by \(\mathbf q^{(N)}(\theta)=\mathbf q^{(N)}(\theta_1,\dots,\theta_N)\), \(\mathbf q_j^{(N)}=0\) and \(\omega_j^{(N)}=0\) for \(j>N\). Since \(V^{(N)}\to V\) uniformly on \([0,\pi]\) and the eigenvalues are simple, \(\lambda_j^{(N)}\to\lambda_j\), and \(\psi_j^{(N)}\to\psi_j\) uniformly on \([0,\pi]\), for every \(j\). By Lemma 2.1(b) (and its proof, which holds for \(V\) as well)
+Let v ∈ 𝒢 be fixed, V = V<sub>v</sub>, λ<sub>j</sub> = λ<sub>j</sub>(V), ψ<sub>j</sub> = ψ<sub>j</sub>(V) with ψ<sub>j</sub>′(0) > 0, i.e. ⟨φ<sub>j</sub>,ψ<sub>j</sub>⟩ > 0, L = −∂<sub>x</sub><sup>2</sup>+V with the domain H<sup>2</sup>(0,π)∩H<sub>0</sub><sup>1</sup>(0,π); L is positive, and L<sup>1/2</sup> has the domain H<sup>1</sup><sub>0</sub>(0,π). For infinitely many N we have the maps 𝐪<sup>(N)</sup> and the frequencies ω<sup>(N)</sup> of Proposition 5.2; we extend them to 𝕋<sup>ℕ</sup> by 𝐪<sup>(N)</sup>(θ) = 𝐪<sup>(N)</sup>(θ<sub>1</sub>,…,θ<sub>N</sub>), 𝐪<sub>j</sub><sup>(N)</sup> = 0 and ω<sub>j</sub><sup>(N)</sup> = 0 for j > N. Since V<sup>(N)</sup> → V uniformly on [0,π] and the eigenvalues are simple, λ<sub>j</sub><sup>(N)</sup> → λ<sub>j</sub>, and ψ<sub>j</sub><sup>(N)</sup> → ψ<sub>j</sub> uniformly on [0,π], for every j. By Lemma 2.1(b) (and its proof, which holds for V as well)
 
-\[ \|\psi_j^{(N)}\|_\infty\le C,\qquad\|\psi_j\|_\infty\le C\qquad(j,N\ge1). \tag{6.1}\]
+```math
+\|\psi_j^{(N)}\|_\infty\le C,\qquad\|\psi_j\|_\infty\le C\qquad(j,N\ge1).\qquad(6.1)
+```
 
-*Convergence.* Let \(\mathfrak w\) be the weight of Section 5.2, now for finitely supported \(l\in\mathbb Z^{\mathbb N}\). For given \(X\) there are only finitely many \(l\) with \(\mathfrak w(l)\le X\), because then \(|l|\le2\log X\) and \(\operatorname{supp}l\subset[1,X]\) (if \(l\neq0\)). By Proposition 5.2(b) \(\sum_l\mathfrak w(l)|\mathbf q^{(N)}_{j,l}|\le Cj^{-5/2}\). By a diagonal argument we may pass to a subsequence of the \(N\) such that \(\mathbf q_{j,l}^{(N)}\to\mathbf q_{j,l}\) and \(\omega_j^{(N)}\to\omega_j\) for all \(j\) and \(l\). Then \(\sum_l\mathfrak w(l)|\mathbf q_{j,l}|\le Cj^{-5/2}\), and
+*Convergence.* Let 𝔴 be the weight of Section 5.2, now for finitely supported l ∈ ℤ<sup>ℕ</sup>. For given X there are only finitely many l with 𝔴(l) ≤ X, because then |l| ≤ 2 log X and supp l ⊂ [1,X] (if l ≠ 0). By Proposition 5.2(b) ∑<sub>l</sub> 𝔴(l)|𝐪<sup>(N)</sup><sub>j,l</sub>| ≤ Cj<sup>−5/2</sup>. By a diagonal argument we may pass to a subsequence of the N such that 𝐪<sub>j,l</sub><sup>(N)</sup> → 𝐪<sub>j,l</sub> and ω<sub>j</sub><sup>(N)</sup> → ω<sub>j</sub> for all j and l. Then ∑<sub>l</sub> 𝔴(l)|𝐪<sub>j,l</sub>| ≤ Cj<sup>−5/2</sup>, and
 
-\[ \sum_l(1+|l|)\,|\mathbf q_{j,l}^{(N)}-\mathbf q_{j,l}|\longrightarrow0\qquad(j\ge1). \tag{6.2}\]
+```math
+\sum_l(1+|l|)\,|𝐪_{j,l}^{(N)}-𝐪_{j,l}|\longrightarrow0\qquad(j\ge1).\qquad(6.2)
+```
 
-Indeed \(1+|l|\le2e^{|l|/4}\le2\mathfrak w(l)^{1/2}\), so the part of the sum with \(\mathfrak w(l)>X\) is at most \(CX^{-1/2}\) for all \(N\), and the other part has finitely many terms. Put \(\mathbf q_j(\theta)=\sum_l\mathbf q_{j,l}e^{\mathrm il\cdot\theta}\). This is a continuous function on \(\mathbb T^{\mathbb N}\) with the product topology, \(\mathbf q_j^{(N)}\to\mathbf q_j\) uniformly on \(\mathbb T^{\mathbb N}\), and by Proposition 5.2
+Indeed 1+|l| ≤ 2e<sup>|l|/4</sup> ≤ 2𝔴(l)<sup>1/2</sup>, so the part of the sum with 𝔴(l) > X is at most CX<sup>−1/2</sup> for all N, and the other part has finitely many terms. Put $`𝐪_j(\theta)=\sum_l𝐪_{j,l}e^{\mathrm il\cdot\theta}`$. This is a continuous function on 𝕋<sup>ℕ</sup> with the product topology, 𝐪<sub>j</sub><sup>(N)</sup> → 𝐪<sub>j</sub> uniformly on 𝕋<sup>ℕ</sup>, and by Proposition 5.2
 
-\[ |\mathbf q_j(\theta)|\le Cj^{-5/2},\qquad\bigl|\mathbf q_{j,-\mathbf e_j}-I_j^{1/2}\bigr|+\sum_{\substack{l\ne-\mathbf e_j\\\operatorname{supp}l\not\subset\{1,\dots,j-1\}}}|\mathbf q_{j,l}|\le C|\mu|^{1/15}I_j^{1/2}. \tag{6.3}\]
+```math
+|𝐪_j(\theta)|\le Cj^{-5/2},\qquad\bigl|𝐪_{j,-𝐞_j}-I_j^{1/2}\bigr|+\sum_{\substack{l\ne-𝐞_j\\\mathrm{supp}\,l\not\subset\{1,\dots,j-1\}}}|𝐪_{j,l}|\le C|\mu|^{1/15}I_j^{1/2}.\qquad(6.3)
+```
 
 We define
 
-\[ \mathcal Y(\theta)=\sum_{j\ge1}\Bigl(\frac2{\lambda_j}\Bigr)^{1/2}\mathrm{Re}\,\mathbf q_j(\theta)\,\psi_j,\qquad\mathcal Z(\theta)=\sum_{j\ge1}(2\lambda_j)^{1/2}\,\mathrm{Im}\,\mathbf q_j(\theta)\,\psi_j,\qquad\mathcal K=(\mathcal Y,\mathcal Z), \]
+```math
+𝒴(\theta)=\sum_{j\ge1}\Bigl(\frac2{\lambda_j}\Bigr)^{1/2}\mathrm{Re}\,𝐪_j(\theta)\,\psi_j,\qquad𝒵(\theta)=\sum_{j\ge1}(2\lambda_j)^{1/2}\,\mathrm{Im}\,𝐪_j(\theta)\,\psi_j,\qquad𝒦=(𝒴,𝒵),
+```
 
-and \(\mathcal Y^{(N)},\mathcal Z^{(N)}\) in the same way with \(\lambda_j^{(N)},\mathbf q_j^{(N)},\psi_j^{(N)}\), \(j\le N\). By (6.3) the coefficients of \(L\mathcal Y\) and of \(L^{1/2}\mathcal Z\) are bounded by \(Cj^{2-1/2-5/2}=Cj^{-1}\) and \(Cj^{1+1/2-5/2}=Cj^{-1}\), uniformly in \(\theta\). So \(\mathcal K\) is a continuous map from \(\mathbb T^{\mathbb N}\) into \((H^2\cap H_0^1)\times H_0^1\). By (6.1), (6.3) and Proposition 5.2(b) \(\mathcal Y^{(N)}(\theta)(x)\to\mathcal Y(\theta)(x)\) uniformly on \(\mathbb T^{\mathbb N}\times[0,\pi]\).
+and 𝒴<sup>(N)</sup>, 𝒵<sup>(N)</sup> in the same way with λ<sub>j</sub><sup>(N)</sup>, 𝐪<sub>j</sub><sup>(N)</sup>, ψ<sub>j</sub><sup>(N)</sup>, j ≤ N. By (6.3) the coefficients of L𝒴 and of L<sup>1/2</sup> 𝒵 are bounded by Cj<sup>2−1/2−5/2</sup> = Cj<sup>−1</sup> and Cj<sup>1+1/2−5/2</sup> = Cj<sup>−1</sup>, uniformly in θ. So 𝒦 is a continuous map from 𝕋<sup>ℕ</sup> into (H<sup>2</sup>∩H<sub>0</sub><sup>1</sup>)×H<sub>0</sub><sup>1</sup>. By (6.1), (6.3) and Proposition 5.2(b) 𝒴<sup>(N)</sup>(θ)(x) → 𝒴(θ)(x) uniformly on 𝕋<sup>ℕ</sup>×[0,π].
 
 ### 6.2 The solutions
 
-Let \(f=G'\). The equations \(\mathrm i\dot q_j=\lambda_jq_j+\mu(2\lambda_j)^{-1/2}\langle\psi_j,f(y)\rangle\) of (5.2) are equivalent to
+Let f = G′. The equations $`\mathrm i\dot q_j=\lambda_jq_j+\mu(2\lambda_j)^{-1/2}\langle\psi_j,f(y)\rangle`$ of (5.2) are equivalent to
 
-\[ \dot{\mathsf y}_j=\mathsf z_j,\qquad\dot{\mathsf z}_j=-\lambda_j^2\mathsf y_j-\mu\langle\psi_j,f(y)\rangle,\qquad\mathsf y_j=\Bigl(\frac2{\lambda_j}\Bigr)^{1/2}\mathrm{Re}\,q_j,\quad\mathsf z_j=(2\lambda_j)^{1/2}\,\mathrm{Im}\,q_j,\quad y=\sum_j\mathsf y_j\psi_j \tag{6.4}\]
+```math
+\dot{𝗒}_j=𝗓_j,\qquad\dot{𝗓}_j=-\lambda_j^2𝗒_j-\mu\langle\psi_j,f(y)\rangle,\qquad𝗒_j=\Bigl(\frac2{\lambda_j}\Bigr)^{1/2}\mathrm{Re}\,q_j,\quad𝗓_j=(2\lambda_j)^{1/2}\,\mathrm{Im}\,q_j,\quad y=\sum_j𝗒_j\psi_j\qquad(6.4)
+```
 
-(with the upper index \((N)\)); \(\mathsf y_j,\mathsf z_j\) are the coefficients of \(y\) and \(y_t\). By Proposition 5.2(a), for \(\theta\in\mathbb T^{\mathbb N}\) and \(t\in\mathbb R\), the functions \(\mathsf y_j^{(N)}(\theta+t\omega^{(N)})\), \(\mathsf z_j^{(N)}(\theta+t\omega^{(N)})\) solve (6.4). We write these equations in integrated form and let \(N\to\infty\). The functions of \(\theta\) which occur converge uniformly to continuous functions on \(\mathbb T^{\mathbb N}\) (for \(\langle\psi_j^{(N)},f(\mathcal Y^{(N)})\rangle\) we use the uniform convergence of \(\mathcal Y^{(N)}\)), and \(\theta+t'\omega^{(N)}\to\theta+t'\omega\) in \(\mathbb T^{\mathbb N}\). So, with \(y(t)=\mathcal Y(\theta+t\omega)\) and \(z(t)=\mathcal Z(\theta+t\omega)\),
+(with the upper index (N)); 𝗒<sub>j</sub>, 𝗓<sub>j</sub> are the coefficients of y and y<sub>t</sub>. By Proposition 5.2(a), for θ ∈ 𝕋<sup>ℕ</sup> and t ∈ ℝ, the functions 𝗒<sub>j</sub><sup>(N)</sup>(θ+tω<sup>(N)</sup>), 𝗓<sub>j</sub><sup>(N)</sup>(θ+tω<sup>(N)</sup>) solve (6.4). We write these equations in integrated form and let N → ∞. The functions of θ which occur converge uniformly to continuous functions on 𝕋<sup>ℕ</sup> (for ⟨ψ<sub>j</sub><sup>(N)</sup>,f(𝒴<sup>(N)</sup>)⟩ we use the uniform convergence of 𝒴<sup>(N)</sup>), and θ+t′ω<sup>(N)</sup> → θ+t′ω in 𝕋<sup>ℕ</sup>. So, with y(t) = 𝒴(θ+tω) and z(t) = 𝒵(θ+tω),
 
-\[ y(t)-y(0)=\int_0^tz(t')\,dt',\qquad z(t)-z(0)=-\int_0^t\bigl[Ly+\mu f(y)\bigr](t')\,dt', \]
+```math
+y(t)-y(0)=\int_0^tz(t')\,dt',\qquad z(t)-z(0)=-\int_0^t\bigl[Ly+\mu f(y)\bigr](t')\,dt',
+```
 
-first for each coefficient, and then, since \(z\) is continuous with values in \(H_0^1\) and \(Ly+\mu f(y)\) is continuous with values in \(L^2\), as identities in \(H_0^1\) and \(L^2\). Hence \(y\in C(\mathbb R;H^2\cap H_0^1)\cap C^1(\mathbb R;H_0^1)\cap C^2(\mathbb R;L^2)\) is a solution of (1.2) with \(y_t(t)=\mathcal Z(\theta+t\omega)\). This is (i).
+first for each coefficient, and then, since z is continuous with values in H<sub>0</sub><sup>1</sup> and Ly+μf(y) is continuous with values in L<sup>2</sup>, as identities in H<sub>0</sub><sup>1</sup> and L<sup>2</sup>. Hence y ∈ C(ℝ; H<sup>2</sup>∩H<sub>0</sub><sup>1</sup>)∩C<sup>1</sup>(ℝ; H<sub>0</sub><sup>1</sup>)∩C<sup>2</sup>(ℝ; L<sup>2</sup>) is a solution of (1.2) with y<sub>t</sub>(t) = 𝒵(θ+tω). This is (i).
 
-(ii) follows from Proposition 5.2(a): \(|\omega_j-\lambda_j|\le C|\mu|^{1/7}/j\), and \(|l^{(i)}\cdot\omega|\ge\gamma_i>0\) for all \(i\) by (5.7).
+(ii) follows from Proposition 5.2(a): |ω<sub>j</sub>−λ<sub>j</sub>| ≤ C|μ|<sup>1/7</sup>/j, and |l<sup>(i)</sup>·ω| ≥ γ<sub>i</sub> > 0 for all i by (5.7).
 
 ### 6.3 Actions, amplitudes, injectivity
 
-(iii) By (6.2) \(\mathbf q_k\) has a continuous partial derivative \(\partial_{\theta_j}\mathbf q_k\), \(\partial_{\theta_j}\mathbf q_k^{(N)}\to\partial_{\theta_j}\mathbf q_k\) uniformly, and \(|\partial_{\theta_j}\mathbf q_k^{(N)}|,|\partial_{\theta_j}\mathbf q_k|\le Ck^{-5/2}\). So \(\mathcal K\) is continuously differentiable with respect to \(\theta_j\) as a map into \(H_0^1\times L^2\), and
+(iii) By (6.2) 𝐪<sub>k</sub> has a continuous partial derivative ∂<sub>θ<sub>j</sub></sub> 𝐪<sub>k</sub>, ∂<sub>θ<sub>j</sub></sub> 𝐪<sub>k</sub><sup>(N)</sup> → ∂<sub>θ<sub>j</sub></sub> 𝐪<sub>k</sub> uniformly, and |∂<sub>θ<sub>j</sub></sub> 𝐪<sub>k</sub><sup>(N)</sup>|, |∂<sub>θ<sub>j</sub></sub> 𝐪<sub>k</sub>| ≤ Ck<sup>−5/2</sup>. So 𝒦 is continuously differentiable with respect to θ<sub>j</sub> as a map into H<sub>0</sub><sup>1</sup>×L<sup>2</sup>, and
 
-\[ \langle\mathcal Z,\partial_{\theta_j}\mathcal Y\rangle=\sum_k2\,\mathrm{Im}\,\mathbf q_k\,\partial_{\theta_j}\mathrm{Re}\,\mathbf q_k=-\sum_k\mathrm{Im}(\overline{\mathbf q_k}\,\partial_{\theta_j}\mathbf q_k)+\partial_{\theta_j}\sum_k\mathrm{Re}\,\mathbf q_k\,\mathrm{Im}\,\mathbf q_k . \]
+```math
+\langle𝒵,\partial_{\theta_j}𝒴\rangle=\sum_k2\,\mathrm{Im}\,𝐪_k\,\partial_{\theta_j}\mathrm{Re}\,𝐪_k=-\sum_k\mathrm{Im}(\overline{𝐪_k}\,\partial_{\theta_j}𝐪_k)+\partial_{\theta_j}\sum_k\mathrm{Re}\,𝐪_k\,\mathrm{Im}\,𝐪_k .
+```
 
-The integral of the last term over \(\theta_j\in[0,2\pi]\) vanishes. The first sum is the uniform limit of the corresponding sums for \(\mathbf q^{(N)}\), since the \(k\)-th term is bounded by \(Ck^{-5}\) for all \(N\). Proposition 5.2(d) gives (iii).
+The integral of the last term over θ<sub>j</sub> ∈ [0,2π] vanishes. The first sum is the uniform limit of the corresponding sums for 𝐪<sup>(N)</sup>, since the k-th term is bounded by Ck<sup>−5</sup> for all N. Proposition 5.2(d) gives (iii).
 
-(iv) We have \(\langle\psi_j,\mathcal Y\rangle=(2\lambda_j)^{-1/2}(\mathbf q_j+\overline{\mathbf q_j})\). Its Fourier coefficient at \(-\mathbf e_j\) is \((2\lambda_j)^{-1/2}(\mathbf q_{j,-\mathbf e_j}+\overline{\mathbf q_{j,\mathbf e_j}})\), and the first assertion follows from (6.3). By (5.8), (5.10) and Proposition 5.2(b) \(|\mathbf q_j^{(N)}-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}j^{1-M/2}+C|\mu|j^{-5/2}\le C|\mu|^{1/15}j^{-5/2}\). With (6.1) the second assertion follows. (v) follows from (6.3), since \(\sup_\theta|\langle\psi_j,\mathcal Y(\theta)\rangle|\) is not smaller than the modulus of a Fourier coefficient.
+(iv) We have $`\langle\psi_j,𝒴\rangle=(2\lambda_j)^{-1/2}(𝐪_j+\overline{𝐪_j})`$. Its Fourier coefficient at −𝐞<sub>j</sub> is $`(2\lambda_j)^{-1/2}(𝐪_{j,-𝐞_j}+\overline{𝐪_{j,𝐞_j}})`$, and the first assertion follows from (6.3). By (5.8), (5.10) and Proposition 5.2(b) $`|𝐪_j^{(N)}-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}j^{1-M/2}+C|\mu|j^{-5/2}\le C|\mu|^{1/15}j^{-5/2}`$. With (6.1) the second assertion follows. (v) follows from (6.3), since sup<sub>θ</sub> |⟨ψ<sub>j</sub>,𝒴(θ)⟩| is not smaller than the modulus of a Fourier coefficient.
 
-*Injectivity.* Let \(\mathcal K(\theta)=\mathcal K(\theta')\). The solutions \(\mathcal Y(\theta+t\omega)\) and \(\mathcal Y(\theta'+t\omega)\) of (1.2) have the same initial values \((y,y_t)\) and are bounded functions of \((t,x)\); by the energy estimate for the difference (Gronwall's lemma in \(H_0^1\times L^2\)) they coincide. As \(\omega\) is rationally independent, \(\{t\omega:t\in\mathbb R\}\) is dense in \(\mathbb T^{\mathbb N}\) (Kronecker), so \(\mathcal K(\cdot+\theta)=\mathcal K(\cdot+\theta')\) on \(\mathbb T^{\mathbb N}\) by continuity. \(\mathbf q_j\) is determined by \(\mathcal K\). Comparing the Fourier coefficients of \(\mathbf q_j\) at \(l=-\mathbf e_j\), which do not vanish by (6.3), we get \(e^{-\mathrm i\theta_j}=e^{-\mathrm i\theta_j'}\) for all \(j\), i.e. \(\theta=\theta'\). As \(\mathbb T^{\mathbb N}\) is compact, \(\mathcal K\) is a homeomorphism onto its image.
+*Injectivity.* Let 𝒦(θ) = 𝒦(θ′). The solutions 𝒴(θ+tω) and 𝒴(θ′+tω) of (1.2) have the same initial values (y,y<sub>t</sub>) and are bounded functions of (t,x); by the energy estimate for the difference (Gronwall's lemma in H<sub>0</sub><sup>1</sup>×L<sup>2</sup>) they coincide. As ω is rationally independent, {tω: t ∈ ℝ} is dense in 𝕋<sup>ℕ</sup> (Kronecker), so 𝒦(·+θ) = 𝒦(·+θ′) on 𝕋<sup>ℕ</sup> by continuity. 𝐪<sub>j</sub> is determined by 𝒦. Comparing the Fourier coefficients of 𝐪<sub>j</sub> at l = −𝐞<sub>j</sub>, which do not vanish by (6.3), we get $`e^{-\mathrm i\theta_j}=e^{-\mathrm i\theta_j'}`$ for all j, i.e. θ = θ′. As 𝕋<sup>ℕ</sup> is compact, 𝒦 is a homeomorphism onto its image.
 
 ### 6.4 The normal form coordinates in the limit
 
-In this subsection \(v\in\mathcal V\) is an arbitrary fixed point, and \(\Xi^{(N)}=\mathrm{id}+\xi^{(N)}\) is the map of Proposition 3.1 for the \(N\)-th system (5.2) at \((v_1,\dots,v_N)\), \(\xi_j^{(N)}=\sum_\gamma\xi^{(N)}_{j,\gamma}q^\gamma\); coefficients with \(\operatorname{supp}\gamma\not\subset\{1,\dots,N\}\) or \(j>N\) are defined to be \(0\). \(\Xi^{(N)}\) does not depend on the actions \(I_j\).
+In this subsection v ∈ 𝒱 is an arbitrary fixed point, and Ξ<sup>(N)</sup> = id+ξ<sup>(N)</sup> is the map of Proposition 3.1 for the N-th system (5.2) at (v<sub>1</sub>,…,v<sub>N</sub>), ξ<sub>j</sub><sup>(N)</sup> = ∑<sub>γ</sub> ξ<sup>(N)</sup><sub>j,γ</sub> q<sup>γ</sup>; coefficients with supp γ ⊄ {1,…,N} or j > N are defined to be 0. Ξ<sup>(N)</sup> does not depend on the actions I<sub>j</sub>.
 
-**Lemma 6.1.** *For all \(j\) and \(\gamma\) the limit \(\xi_{j,\gamma}=\lim_{N\to\infty}\xi_{j,\gamma}^{(N)}\) exists. Let \(\xi_j=\sum_\gamma\xi_{j,\gamma}q^\gamma\) and \(\mathfrak B_r=\{q\in\mathbb C^{\mathbb N}:|q_j|\le rj^{-3/2}\}\). Then \(\Xi=\mathrm{id}+\xi\) is defined on \(\mathfrak B_{4}\), \(|\xi_j|\le C|\mu|j^{-5/2}\) there, and for \(|\mu|\) small \(\Xi\) is injective on \(\mathfrak B_4\).*
+**Lemma 6.1.** *For all j and γ the limit ξ<sub>j,γ</sub> = lim<sub>N→∞</sub> ξ<sub>j,γ</sub><sup>(N)</sup> exists. Let ξ<sub>j</sub> = ∑<sub>γ</sub> ξ<sub>j,γ</sub> q<sup>γ</sup> and 𝔅<sub>r</sub> = {q ∈ ℂ<sup>ℕ</sup>: |q<sub>j</sub>| ≤ rj<sup>−3/2</sup>}. Then Ξ = id+ξ is defined on 𝔅<sub>4</sub>, |ξ<sub>j</sub>| ≤ C|μ|j<sup>−5/2</sup> there, and for |μ| small Ξ is injective on 𝔅<sub>4</sub>.*
 
-*Proof.* First, \(P_\gamma^{(N)}\) and \(\lambda_j^{(N)}\) converge for \(N\to\infty\), because \(\psi_j^{(N)}\to\psi_j\) uniformly. We show by induction on \(|\gamma|\) that the solutions \(P_\gamma^{(N)}(t)\) of (3.6) converge uniformly for \(t\in[0,1]\). By (3.6) it suffices that \(\{P,F\}_\gamma\) converges uniformly. It is a sum over \(l\) and over the pairs \((\gamma',\gamma'')\) which produce \(\gamma\) by removing \(q_l\bar q_l\); for given \(l\) there are finitely many pairs, of degrees \(<|\gamma|\), and their contributions converge by the induction hypothesis. By the estimate of Section 3.2 with \(i=0\), in which a factor \(l^{3-4}=l^{-1}\) was not used, the terms with \(l>J\) contribute at most \(C(\gamma)J^{-1}\), uniformly in \(N\) and \(t\). This proves the claim.
+*Proof.* First, P<sub>γ</sub><sup>(N)</sup> and λ<sub>j</sub><sup>(N)</sup> converge for N → ∞, because ψ<sub>j</sub><sup>(N)</sup> → ψ<sub>j</sub> uniformly. We show by induction on |γ| that the solutions P<sub>γ</sub><sup>(N)</sup>(t) of (3.6) converge uniformly for t ∈ [0,1]. By (3.6) it suffices that {P,F}<sub>γ</sub> converges uniformly. It is a sum over l and over the pairs (γ′,γ″) which produce γ by removing q<sub>l</sub> q̄<sub>l</sub>; for given l there are finitely many pairs, of degrees < |γ|, and their contributions converge by the induction hypothesis. By the estimate of Section 3.2 with i = 0, in which a factor l<sup>3−4</sup> = l<sup>−1</sup> was not used, the terms with l > J contribute at most C(γ)J<sup>−1</sup>, uniformly in N and t. This proves the claim.
 
-The coefficients of the solution \(x(\tau)=\mathrm{id}+\eta(\tau)\) of the integral equation in Section 3.3 are determined degree by degree: \(X_k(s)\) contains only monomials of degree \(\ge3\), so the part of degree \(r\) of \(X_k(s)\circ(\mathrm{id}+\eta(s))\) depends only on the parts of degree \(\le r-2\) of the \(\eta_j(s)\). A given coefficient of it is a sum over the monomials of \(X_k(s)\) and over the choices, for each of its factors \(q_j\) (or \(\bar q_j\)), of \(q_j\) or of a monomial of \(\eta_j\). For fixed \(J\) those terms in which only modes \(j\le J\) occur in the factors which are replaced by a monomial of \(\eta_j\) are finitely many and converge by induction. The other terms contribute at most \(C(\gamma)J^{-1}\), uniformly in \(N\) and \(s\), because \(|\eta_j(s)|_R\le2\varepsilon r_0j^{-5/2}\le J^{-1}\,2\varepsilon r_0j^{-3/2}\) for \(j>J\). So the coefficients converge.
+The coefficients of the solution x(τ) = id+η(τ) of the integral equation in Section 3.3 are determined degree by degree: X<sub>k</sub>(s) contains only monomials of degree ≥ 3, so the part of degree r of X<sub>k</sub>(s)∘(id+η(s)) depends only on the parts of degree ≤ r−2 of the η<sub>j</sub>(s). A given coefficient of it is a sum over the monomials of X<sub>k</sub>(s) and over the choices, for each of its factors q<sub>j</sub> (or q̄<sub>j</sub>), of q<sub>j</sub> or of a monomial of η<sub>j</sub>. For fixed J those terms in which only modes j ≤ J occur in the factors which are replaced by a monomial of η<sub>j</sub> are finitely many and converge by induction. The other terms contribute at most C(γ)J<sup>−1</sup>, uniformly in N and s, because |η<sub>j</sub>(s)|<sub>R</sub> ≤ 2εr<sub>0</sub>j<sup>−5/2</sup> ≤ J<sup>−1</sup> 2εr<sub>0</sub>j<sup>−3/2</sup> for j > J. So the coefficients converge.
 
-By (3.4) and Fatou's lemma \(\sum_\gamma|\xi_{j,\gamma}|R^{|\gamma|}\Pi(\gamma)^{-3/2}\le C|\mu|j^{-5/2}\). As \(R\ge8\), this gives the bound for \(\xi_j\) and also \(\sup_jj^{3/2}|\xi_j(q)-\xi_j(q')|\le C|\mu|\sup_jj^{3/2}|q_j-q_j'|\) on \(\mathfrak B_4\). For \(C|\mu|<1\) the map \(\Xi\) is injective. ∎
+By (3.4) and Fatou's lemma ∑<sub>γ</sub> |ξ<sub>j,γ</sub>|R<sup>|γ|</sup> Π(γ)<sup>−3/2</sup> ≤ C|μ|j<sup>−5/2</sup>. As R ≥ 8, this gives the bound for ξ<sub>j</sub> and also $`\sup_jj^{3/2}|\xi_j(q)-\xi_j(q')|\le C|\mu|\sup_jj^{3/2}|q_j-q_j'|`$ on 𝔅<sub>4</sub>. For C|μ| < 1 the map Ξ is injective. ∎
 
-Now let \(v\in\mathcal G\). By (5.9), (5.10) we may assume, after passing to a further subsequence, that also the functions \(\mathbf q'^{(N)}_j\) converge, uniformly on \(\mathbb T^{\mathbb N}\), to functions \(\mathbf q'_j=I_j^{1/2}e^{-\mathrm i\theta_j}(1+g_j(\theta))\) with \(|g_j|\le C|\mu|^{1/15}\); in particular \(\bigl||\mathbf q_j'(\theta)|^2/I_j-1\bigr|\le C|\mu|^{1/15}\) for all \(j\) and \(\theta\). We have \(|\mathbf q'^{(N)}_i|\le2i^{-M/2}\). Hence the terms with \(|\gamma|>J\) or \(n_1(\gamma)>J\) contribute to \(\xi^{(N)}_j(\mathbf q'^{(N)},\overline{\mathbf q'^{(N)}})\) at most \(C(2^{-J}+J^{-(M-3)/2})\), for all \(N\). The number of the other terms is finite. So we may pass to the limit in \(\mathbf q^{(N)}=\Xi^{(N)}(\mathbf q'^{(N)})\) and obtain \(\mathbf q=\Xi(\mathbf q')\). This is (vi). Theorem 1 is proved. ∎
+Now let v ∈ 𝒢. By (5.9), (5.10) we may assume, after passing to a further subsequence, that also the functions 𝐪′<sup>(N)</sup><sub>j</sub> converge, uniformly on 𝕋<sup>ℕ</sup>, to functions $`𝐪'_j=I_j^{1/2}e^{-\mathrm i\theta_j}(1+g_j(\theta))`$ with |g<sub>j</sub>| ≤ C|μ|<sup>1/15</sup>; in particular ||𝐪<sub>j</sub>′(θ)|<sup>2</sup>/I<sub>j</sub>−1| ≤ C|μ|<sup>1/15</sup> for all j and θ. We have |𝐪′<sup>(N)</sup><sub>i</sub>| ≤ 2i<sup>−M/2</sup>. Hence the terms with |γ| > J or n<sub>1</sub>(γ) > J contribute to $`\xi^{(N)}_j(𝐪'^{(N)},\overline{𝐪'^{(N)}})`$ at most C(2<sup>−J</sup>+J<sup>−(M−3)/2</sup>), for all N. The number of the other terms is finite. So we may pass to the limit in 𝐪<sup>(N)</sup> = Ξ<sup>(N)</sup>(𝐪′<sup>(N)</sup>) and obtain 𝐪 = Ξ(𝐪′). This is (vi). Theorem 1 is proved. ∎
 
 ## 7. Proofs of the corollaries
 
-**Lemma 7.1.** *Let \(|\mu|\) be small, let \((I_j)\) satisfy (1.4), let \(v\) belong to the set \(\mathcal G\) of Section 6.1, and let \(\mathcal K\) and \(\omega\) be the map and the frequencies which were constructed in Section 6; they have the properties (i)–(v) of Theorem 1 and satisfy (6.3).*
+**Lemma 7.1.** *Let |μ| be small, let (I<sub>j</sub>) satisfy (1.4), let v belong to the set 𝒢 of Section 6.1, and let 𝒦 and ω be the map and the frequencies which were constructed in Section 6; they have the properties (i)–(v) of Theorem 1 and satisfy (6.3).*
 
-*(a) Let \(\check{\mathcal K}\) be a homeomorphism of \(\mathbb T^{\mathbb N}\) onto the torus \(\mathcal K(\mathbb T^{\mathbb N})\) and \(\check\omega\in\mathbb R^{\mathbb N}\), such that \(t\mapsto\check{\mathcal K}(\theta+t\check\omega)\) is a solution \((y,y_t)\) of (1.2) for every \(\theta\). Let \(\check{\mathbf q}_{j,l}\) be the Fourier coefficients of the coordinates (1.3) of \(\check{\mathcal K}\), and assume that for every \(j\)*
+*(a) Let $`\check{𝒦}`$ be a homeomorphism of 𝕋<sup>ℕ</sup> onto the torus 𝒦(𝕋<sup>ℕ</sup>) and ω̌ ∈ ℝ<sup>ℕ</sup>, such that $`t\mapsto\check{𝒦}(\theta+t\check\omega)`$ is a solution (y,y<sub>t</sub>) of (1.2) for every θ. Let $`\check{𝐪}_{j,l}`$ be the Fourier coefficients of the coordinates (1.3) of $`\check{𝒦}`$, and assume that for every j*
 
-\[ |\check{\mathbf q}_{j,-\mathbf e_j}|>|\check{\mathbf q}_{j,l}|\qquad\text{for all }l\ne-\mathbf e_j\text{ with }\operatorname{supp}l\not\subset\{1,\dots,j-1\}. \tag{7.1}\]
+```math
+|\check{𝐪}_{j,-𝐞_j}|>|\check{𝐪}_{j,l}|\qquad\text{for all }l\ne-𝐞_j\text{ with }\,\mathrm{supp}\,l\not\subset\{1,\dots,j-1\}.\qquad(7.1)
+```
 
-*Then \(\check\omega=\omega\), and \(\check{\mathcal K}(\theta)=\mathcal K(\theta+\theta^0)\) for all \(\theta\), with some \(\theta^0\in\mathbb T^{\mathbb N}\).*
+*Then ω̌ = ω, and $`\check{𝒦}(\theta)=𝒦(\theta+\theta^0)`$ for all θ, with some θ<sup>0</sup> ∈ 𝕋<sup>ℕ</sup>.*
 
-*(b) Let \((\check I_j)\) be a second sequence with (1.4), and let \(v\) belong also to the set \(\mathcal G\) of \((\check I_j)\). If the tori of the two sequences have a common point, then they are equal, and \(\check I_j=I_j\) for all \(j\).*
+*(b) Let (Ǐ<sub>j</sub>) be a second sequence with (1.4), and let v belong also to the set 𝒢 of (Ǐ<sub>j</sub>). If the tori of the two sequences have a common point, then they are equal, and Ǐ<sub>j</sub> = I<sub>j</sub> for all j.*
 
-*Proof.* (a) By (6.3) the coordinates of \(\mathcal K\) have the property (7.1), if \(|\mu|\) is small. The map \(\mathsf w=\mathcal K^{-1}\circ\check{\mathcal K}\) is a homeomorphism of \(\mathbb T^{\mathbb N}\), and \(\mathsf w(\theta+t\check\omega)=\mathsf w(\theta)+t\omega\), because bounded solutions of (1.2) are determined by their initial values. As \(\{t\omega:t\in\mathbb R\}\) is dense in \(\mathbb T^{\mathbb N}\) (Section 6.3), \(\{t\check\omega:t\in\mathbb R\}\) is dense, too. So \(\mathsf a(\theta)=\mathsf w(\theta)-\mathsf w(0)\), which is additive on \(\{t\check\omega\}\), is a continuous automorphism of the group \(\mathbb T^{\mathbb N}\). For finitely supported \(l\in\mathbb Z^{\mathbb N}\) the function \(e^{\mathrm il\cdot\mathsf a(\theta)}\) is a character of \(\mathbb T^{\mathbb N}\); hence \(l\cdot\mathsf a(\theta)=l^*\cdot\theta\) with an automorphism \(l\mapsto l^*\) of the group of the finitely supported vectors. The coordinates (1.3) are functions of the point of the torus, so \(\check{\mathbf q}_j=\mathbf q_j\circ\mathsf w\), i.e.
+*Proof.* (a) By (6.3) the coordinates of 𝒦 have the property (7.1), if |μ| is small. The map $`𝗐=𝒦^{-1}\circ\check{𝒦}`$ is a homeomorphism of 𝕋<sup>ℕ</sup>, and 𝗐(θ+tω̌) = 𝗐(θ)+tω, because bounded solutions of (1.2) are determined by their initial values. As {tω: t ∈ ℝ} is dense in 𝕋<sup>ℕ</sup> (Section 6.3), {tω̌: t ∈ ℝ} is dense, too. So 𝖺(θ) = 𝗐(θ)−𝗐(0), which is additive on {tω̌}, is a continuous automorphism of the group 𝕋<sup>ℕ</sup>. For finitely supported l ∈ ℤ<sup>ℕ</sup> the function $`e^{\mathrm il\cdot𝖺(\theta)}`$ is a character of 𝕋<sup>ℕ</sup>; hence l·𝖺(θ) = l<sup>\*</sup> · θ with an automorphism l ↦ l<sup>\*</sup> of the group of the finitely supported vectors. The coordinates (1.3) are functions of the point of the torus, so $`\check{𝐪}_j=𝐪_j\circ𝗐`$, i.e.
 
-\[ \check{\mathbf q}_{j,l^*}=e^{\mathrm il\cdot\mathsf w(0)}\,\mathbf q_{j,l}\qquad\text{for all }j\text{ and }l. \]
+```math
+\check{𝐪}_{j,l^*}=e^{\mathrm il\cdot𝗐(0)}\,𝐪_{j,l}\qquad\text{for all }j\text{ and }l.
+```
 
-We show \(\mathbf e_j^*=\mathbf e_j\) by induction on \(j\). Let this be true for all indices smaller than \(j\). Then \(l\mapsto l^*\) is the identity on the set of the \(l\) with \(\operatorname{supp}l\subset\{1,\dots,j-1\}\), so it maps the complement of this set onto itself. By (7.1) \(-\mathbf e_j\) is the only point of the complement at which \(|\mathbf q_{j,l}|\) is maximal, and the only one at which \(|\check{\mathbf q}_{j,l}|\) is maximal. Hence \((-\mathbf e_j)^*=-\mathbf e_j\). So \(\mathsf a=\mathrm{id}\) and \(\check{\mathcal K}(\theta)=\mathcal K(\theta+\mathsf w(0))\); moreover \(t\check\omega=t\omega\) in \(\mathbb T^{\mathbb N}\) for all \(t\), so \(\check\omega=\omega\).
+We show 𝐞<sub>j</sub><sup>\*</sup> = 𝐞<sub>j</sub> by induction on j. Let this be true for all indices smaller than j. Then l ↦ l<sup>\*</sup> is the identity on the set of the l with supp l ⊂ {1,…,j−1}, so it maps the complement of this set onto itself. By (7.1) −𝐞<sub>j</sub> is the only point of the complement at which |𝐪<sub>j,l</sub>| is maximal, and the only one at which $`|\check{𝐪}_{j,l}|`$ is maximal. Hence (−𝐞<sub>j</sub>)<sup>\*</sup> = −𝐞<sub>j</sub>. So 𝖺 = id and $`\check{𝒦}(\theta)=𝒦(\theta+𝗐(0))`$; moreover tω̌ = tω in 𝕋<sup>ℕ</sup> for all t, so ω̌ = ω.
 
-(b) The tori are equal, because bounded solutions are determined by their initial values and each torus is the closure of each of its orbits (Section 6.3). By (6.3) for \((\check I_j)\) the map \(\check{\mathcal K}\) which belongs to \((\check I_j)\) satisfies the assumptions of (a). So \(\check{\mathcal K}(\theta)=\mathcal K(\theta+\theta^0)\), and (iii) gives \(\check I_j=I_j\). ∎
+(b) The tori are equal, because bounded solutions are determined by their initial values and each torus is the closure of each of its orbits (Section 6.3). By (6.3) for (Ǐ<sub>j</sub>) the map $`\check{𝒦}`$ which belongs to (Ǐ<sub>j</sub>) satisfies the assumptions of (a). So $`\check{𝒦}(\theta)=𝒦(\theta+\theta^0)`$, and (iii) gives Ǐ<sub>j</sub> = I<sub>j</sub>. ∎
 
-*Scaling.* Let \(0<A\le1\). If \(w\) is a solution of (1.2) with \(\mu=A\) and with \(\tilde G(y)=\sum_pA^{p-2}g_py^{2p}\) in place of \(G\), then \(y=A^{1/2}w\) is a solution of (1.2) with \(\mu=1\), because \(A^{-1/2}G'(A^{1/2}w)=A\,\tilde G'(w)\). The coefficients of \(\tilde G\) are bounded by \(1\). So Theorem 1 for \(\tilde G\) and \(\mu=A\) gives tori of (1.2) with \(\mu=1\) and the actions \(AI_j\).
+*Scaling.* Let 0 < A ≤ 1. If w is a solution of (1.2) with μ = A and with G̃(y) = ∑<sub>p</sub> A<sup>p−2</sup> g<sub>p</sub> y<sup>2p</sup> in place of G, then y = A<sup>1/2</sup> w is a solution of (1.2) with μ = 1, because A<sup>−1/2</sup> G′(A<sup>1/2</sup> w) = A G̃′(w). The coefficients of G̃ are bounded by 1. So Theorem 1 for G̃ and μ = A gives tori of (1.2) with μ = 1 and the actions AI<sub>j</sub>.
 
-Lemma 7.1(b) holds also for two tori of (1.2) with \(\mu=1\) which come from different small amplitudes \(A,A'\) and sequences \((I_j),(I'_j)\), where \(v\) belongs to both sets \(\mathcal G\): if they have a common point, they are equal, and \(AI_j=A'I'_j\) for all \(j\). The proof is the same, because the coordinates (1.3) are linear and (7.1) does not change if \(\check{\mathbf q}\) is multiplied by a positive number.
+Lemma 7.1(b) holds also for two tori of (1.2) with μ = 1 which come from different small amplitudes A, A′ and sequences (I<sub>j</sub>), (I′<sub>j</sub>), where v belongs to both sets 𝒢: if they have a common point, they are equal, and AI<sub>j</sub> = A′I′<sub>j</sub> for all j. The proof is the same, because the coordinates (1.3) are linear and (7.1) does not change if $`\check{𝐪}`$ is multiplied by a positive number.
 
-*Corollary 1.* Apply this with \(A=A_i\) for \(A_i\le\mu_0\). The probability of the exceptional set is at most \(CA_i^{1/100}=Ci^{-2}\). By the Borel–Cantelli lemma almost every \(v\) belongs to only finitely many exceptional sets. By (6.3) the norm of \(\mathcal K(\theta)\) in \(H^2\times H^1\) is bounded by \(C\) for the tori of Theorem 1; so it is at most \(CA_i^{1/2}\) on the \(i\)-th torus.
+*Corollary 1.* Apply this with A = A<sub>i</sub> for A<sub>i</sub> ≤ μ<sub>0</sub>. The probability of the exceptional set is at most CA<sub>i</sub><sup>1/100</sup> = Ci<sup>−2</sup>. By the Borel–Cantelli lemma almost every v belongs to only finitely many exceptional sets. By (6.3) the norm of 𝒦(θ) in H<sup>2</sup>×H<sup>1</sup> is bounded by C for the tori of Theorem 1; so it is at most CA<sub>i</sub><sup>1/2</sup> on the i-th torus.
 
-*Corollary 2.* *Measurability.* All constants in the proof of Theorem 1 are uniform for the sequences \(I^{\mathfrak a}\), \(\mathfrak a\in[\frac12,1]^{\mathbb N}\). The normal form, \(m_0\), the boxes and the numbers \(n_i,\gamma_i\) do not depend on \(\mathfrak a\). The coefficients of \(H_0\) in Section 5.1 are continuous functions of \((v_1,\dots,v_N,\mathfrak a_1,\dots,\mathfrak a_N)\) with continuous derivatives with respect to \(v\), and all objects of Section 4 (the coefficients of the Hamiltonians on the boxes, the bad classes, the majorants, the sets \(G_n\), the frequencies) are obtained from them by countably many operations which preserve measurability. In detail: for fixed \(N\) there are at the level \(n\) only finitely many boxes and only finitely many \(n\)-admissible vectors \(l\) with \(|l_{\rm low}|\le K_n\) (classes with \(|c_{\rm low}|>K_n\) are always bad), so there are finitely many patterns of decisions at the levels \(0,\dots,n\) (which classes are bad for which box, which boxes belong to \(G_n\)); by induction on \(n\), each is given by inequalities for functions which are Borel in \(\mathfrak a\). On each box and on the set of one pattern all coefficients are \(C^1\) in \(v\) and, with their derivatives with respect to \(v\), Borel in \(\mathfrak a\), hence jointly Borel; and a supremum over a box is a supremum over its rational points. Hence \(\mathcal G_N\), considered as a subset of the space of all \((v,\mathfrak a)\), is a Borel set, and so is the set \(\mathcal S(\mu)\) of all \((v,\mathfrak a)\) for which \(v\) belongs to the set \(\mathcal G\) of Section 6.1 for \(I=I^{\mathfrak a}\) (an upper limit of such sets). By Theorem 1 and Fubini's theorem the complement of \(\mathcal S(\mu)\) has probability at most \(C|\mu|^{1/100}\). Chebyshev's inequality gives (a).
+*Corollary 2.* *Measurability.* All constants in the proof of Theorem 1 are uniform for the sequences I<sup>𝔞</sup>, 𝔞 ∈ [½,1]<sup>ℕ</sup>. The normal form, m<sub>0</sub>, the boxes and the numbers n<sub>i</sub>, γ<sub>i</sub> do not depend on 𝔞. The coefficients of H<sub>0</sub> in Section 5.1 are continuous functions of (v<sub>1</sub>,…,v<sub>N</sub>,𝔞<sub>1</sub>,…,𝔞<sub>N</sub>) with continuous derivatives with respect to v, and all objects of Section 4 (the coefficients of the Hamiltonians on the boxes, the bad classes, the majorants, the sets G<sub>n</sub>, the frequencies) are obtained from them by countably many operations which preserve measurability. In detail: for fixed N there are at the level n only finitely many boxes and only finitely many n-admissible vectors l with |l<sub>low</sub>| ≤ K<sub>n</sub> (classes with |c<sub>low</sub>| > K<sub>n</sub> are always bad), so there are finitely many patterns of decisions at the levels 0, …, n (which classes are bad for which box, which boxes belong to G<sub>n</sub>); by induction on n, each is given by inequalities for functions which are Borel in 𝔞. On each box and on the set of one pattern all coefficients are C<sup>1</sup> in v and, with their derivatives with respect to v, Borel in 𝔞, hence jointly Borel; and a supremum over a box is a supremum over its rational points. Hence 𝒢<sub>N</sub>, considered as a subset of the space of all (v,𝔞), is a Borel set, and so is the set 𝒮(μ) of all (v,𝔞) for which v belongs to the set 𝒢 of Section 6.1 for I = I<sup>𝔞</sup> (an upper limit of such sets). By Theorem 1 and Fubini's theorem the complement of 𝒮(μ) has probability at most C|μ|<sup>1/100</sup>. Chebyshev's inequality gives (a).
 
-(b) Let \(\mathcal S_i\) be the set \(\mathcal S(A_i)\) for \(\tilde G\) with \(A=A_i\). By the Borel–Cantelli lemma in the product space almost every \((v,\mathfrak a)\) belongs to \(\mathcal S_i\) for all large \(i\). By Fubini's theorem, for almost every \(v\) there are arbitrarily large \(i\) such that \(S_i=\{\mathfrak a:(v,\mathfrak a)\in\mathcal S_i\}\) has positive measure. Fix such \(v\) and \(i\). For \(\mathfrak a\in S_i\) let \(\mathcal T_{\mathfrak a}\) be the torus with the actions \(A_iI_j^{\mathfrak a}\).
+(b) Let 𝒮<sub>i</sub> be the set 𝒮(A<sub>i</sub>) for G̃ with A = A<sub>i</sub>. By the Borel–Cantelli lemma in the product space almost every (v,𝔞) belongs to 𝒮<sub>i</sub> for all large i. By Fubini's theorem, for almost every v there are arbitrarily large i such that S<sub>i</sub> = {𝔞: (v,𝔞) ∈ 𝒮<sub>i</sub>} has positive measure. Fix such v and i. For 𝔞 ∈ S<sub>i</sub> let 𝒯<sub>𝔞</sub> be the torus with the actions A<sub>i</sub> I<sub>j</sub><sup>𝔞</sup>.
 
-By Lemma 7.1(b), applied to \(\tilde G\) and \(\mu=A_i\) with \(i\) large, these tori are pairwise disjoint. \(S_i\) is uncountable, since it has positive measure. All the tori lie in the ball of radius \(CA_i^{1/2}\) of \(H^2\times H^1\). ∎
+By Lemma 7.1(b), applied to G̃ and μ = A<sub>i</sub> with i large, these tori are pairwise disjoint. S<sub>i</sub> is uncountable, since it has positive measure. All the tori lie in the ball of radius CA<sub>i</sub><sup>1/2</sup> of H<sup>2</sup>×H<sup>1</sup>. ∎
 
-*Corollary 3.* We go through the proof of Theorem 1. The parameters are \(\tilde v_i=V_i/(2i)\), uniformly distributed in \([-\tilde\kappa_i,\tilde\kappa_i]\), \(\tilde\kappa_i=\tau/(2i)\); this is (2.1) with \(K=0\) and \(c_0=\tau\). (The assumption \(K>1\) was used only for the convergence of \(\sum_i\kappa_i\) in (1.1), and \(1/c'\le1000(K+1)\) holds for \(K=0\).) We have \(U_{aj}=\delta_{aj}\), \(|\lambda_j-j|\le\tau/j\le\frac1{10j}\), \(\partial_{\tilde v_i}\lambda_j=\delta_{ij}\,j/\lambda_j\) and \(|j/\lambda_j-1|\le\tau/(j\lambda_j)\le\frac1{16}\). So the assertions (a) and (c) of Lemma 2.1 hold, and (b) is trivial. In the proof of Lemma 2.2 the functions \(\psi_j=\varphi_j\) do not depend on the parameters, and \(S_1(k)\), \(S_0(k)\) are both bounded by \(\sum|s(k,j_2,\dots,j_{2p})|\prod_{l\ge2}j_l^{-2}\le Ck^{-2}\). Sections 3, 4 and 5 do not change. In Section 6 we have \(\lambda_j^{(N)}=\lambda_j\), \(\psi_j^{(N)}=\varphi_j\), \(L=-\partial_x^2+V*\), and nothing else changes. The same holds for the proofs of Lemma 7.1 (\(V*\) is bounded on \(L^2\), so bounded solutions are determined by their initial values) and of Corollaries 1 and 2. ∎
+*Corollary 3.* We go through the proof of Theorem 1. The parameters are ṽ<sub>i</sub> = V<sub>i</sub>/(2i), uniformly distributed in [−κ̃<sub>i</sub>,κ̃<sub>i</sub>], κ̃<sub>i</sub> = τ/(2i); this is (2.1) with K = 0 and c<sub>0</sub> = τ. (The assumption K > 1 was used only for the convergence of ∑<sub>i</sub> κ<sub>i</sub> in (1.1), and 1/c′ ≤ 1000(K+1) holds for K = 0.) We have U<sub>aj</sub> = δ<sub>aj</sub>, $`|\lambda_j-j|\le\tau/j\le\frac1{10j}`$, ∂<sub>ṽ<sub>i</sub></sub> λ<sub>j</sub> = δ<sub>ij</sub> j/λ<sub>j</sub> and |j/λ<sub>j</sub>−1| ≤ τ/(jλ<sub>j</sub>) ≤ 1/16. So the assertions (a) and (c) of Lemma 2.1 hold, and (b) is trivial. In the proof of Lemma 2.2 the functions ψ<sub>j</sub> = φ<sub>j</sub> do not depend on the parameters, and S<sub>1</sub>(k), S<sub>0</sub>(k) are both bounded by ∑|s(k,j<sub>2</sub>,…,j<sub>2p</sub>)| ∏<sub>l≥2</sub> j<sub>l</sub><sup>−2</sup> ≤ Ck<sup>−2</sup>. Sections 3, 4 and 5 do not change. In Section 6 we have λ<sub>j</sub><sup>(N)</sup> = λ<sub>j</sub>, ψ<sub>j</sub><sup>(N)</sup> = φ<sub>j</sub>, L = −∂<sub>x</sub><sup>2</sup>+V\*, and nothing else changes. The same holds for the proofs of Lemma 7.1 (V\* is bounded on L<sup>2</sup>, so bounded solutions are determined by their initial values) and of Corollaries 1 and 2. ∎
 
 ## 8. What this does and does not settle
 
-**What is proved.** For the nonlinear wave equation on \([0,\pi]\) with Dirichlet conditions, a local odd polynomial nonlinearity and a multiplicative random potential with polynomially decaying Fourier coefficients there are invariant tori of full dimension whose actions decay only polynomially. The amplitudes \(a_j\) in the sense of Bourgain's paper of 1996 are of the exact order \(j^{-(M+1)/2}\). The same holds with a random Fourier multiplier in place of the potential (Corollary 3), and for potentials of arbitrary size, if \(-\partial_x^2+V\) is positive and either all the coefficients of \(\cos kx\), \(k\ge1\), are random or the potential is symmetric (Theorem 3). For smoother *small* random potentials we obtain only actions which decrease faster; we do not prove that this is necessary. If \(\kappa_i\ge c_0e^{-\Upsilon(i)}\) with a concave function \(\Upsilon\), they may be of the order \(j^{-M}e^{-2r\Upsilon(j)}\) with a large \(r\), hence \(j^{-M}e^{-2raj}\) for random real analytic potentials (Theorem 5).
+**What is proved.** For the nonlinear wave equation on [0,π] with Dirichlet conditions, a local odd polynomial nonlinearity and a multiplicative random potential with polynomially decaying Fourier coefficients there are invariant tori of full dimension whose actions decay only polynomially. The amplitudes a<sub>j</sub> in the sense of Bourgain's paper of 1996 are of the exact order j<sup>−(M+1)/2</sup>. The same holds with a random Fourier multiplier in place of the potential (Corollary 3), and for potentials of arbitrary size, if −∂<sub>x</sub><sup>2</sup>+V is positive and either all the coefficients of cos kx, k ≥ 1, are random or the potential is symmetric (Theorem 3). For smoother *small* random potentials we obtain only actions which decrease faster; we do not prove that this is necessary. If κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−Υ(i)</sup> with a concave function Υ, they may be of the order j<sup>−M</sup> e<sup>−2rΥ(j)</sup> with a large r, hence j<sup>−M</sup> e<sup>−2raj</sup> for random real analytic potentials (Theorem 5).
 
 **The questions.** (The sources are given in Section 9.)
 
-* *Bourgain 1996* constructs almost periodic solutions \(\sum_ja_j\psi_j\cos\lambda_jt+\dots\) of the equation (1.2) "subject to a strong decay assumption \(|a_j|\to0\) on the initial amplitudes \(\{a_j\}\). The argument would need to be considerably refined to reach a more realistic decay" (p. 202); at the end (p. 230) he writes that it "looks worthwhile to try to reorganize it in order to get results for a less restrictive assumption". His potentials are "typical" real analytic periodic potentials (p. 201; "periodic even", p. 215), without a smallness condition; what "typical" means is indicated only by the excision of a set of frequencies of small measure (p. 229). Theorem 1 gives a partial answer in the sense of polynomial decay, *for small random potentials of finite smoothness* with independent, uniformly distributed coefficients, and with a very large exponent \(M\); for potentials of Gevrey classes Theorem 4 gives a decay which is slower than exponential. *For small random real analytic potentials* Theorem 5 gives a partial answer in the sense of exponential decay, \(a_j\approx j^{-(M+1)/2}e^{-raj}\). (On the construction of 1996 Bourgain writes in the abstract of his paper of 2005, see Section 9, that the tori were obtained "by successive small perturbations of finite-dimensional tori, resulting in very strong compactness properties and in fact a nonexplicit decay rate of the action variables". According to the paper of Corsi, Gentile and Procesi which is quoted in Section 9 the solutions decay "at least super-exponentially".) In 1996 Bourgain does not say which decay he considers realistic. In the abstract of 2005 he calls the decay conditions of that paper "explicit and realistic"; there the amplitudes are of the order \(e^{-r|n|^{1/2}}\), for a Schrödinger equation with a random Fourier multiplier. We do not claim that our exponents are realistic. Whether polynomial decay is possible for analytic potentials is not known to us, see item 3 below.
-* *Kuksin's Problem 7.1* (2002/2004) asks: "What happens under perturbations to infinite-dimensional tori (3.5) with \(n=\infty\), where the actions \(I_j>0\) decays as \(j^{-M}\) for some \(M>0\)?" The tori (3.5) there are those of a linear Hamiltonian partial differential equation in one space dimension which depends on parameters; the nonlinear string equation with a smooth potential \(V(x;a)\), which depends on a parameter \(a\), and Dirichlet conditions is his Example 3.3. For the variant of this example in which the potential has finite smoothness and depends on infinitely many parameters \(v_i\), and for the same equation with a Fourier multiplier, the answer given here is: for \(M\ge2\cdot10^6(K+1)\) the torus with the prescribed actions persists in the sense of Theorem 1, for all \(v\) outside a set of small probability. For smaller \(M\) the problem is not answered here. Nor is it answered for potentials which are smooth in \(x\), as in his Example 3.3: there we have, under lower bounds for the \(\kappa_i\), only actions which decrease faster than every power of \(j\) (Theorems 4 and 5).
+* *Bourgain 1996* constructs almost periodic solutions ∑<sub>j</sub> a<sub>j</sub> ψ<sub>j</sub> cos λ<sub>j</sub> t + … of the equation (1.2) "subject to a strong decay assumption |a<sub>j</sub>| → 0 on the initial amplitudes {a<sub>j</sub>}. The argument would need to be considerably refined to reach a more realistic decay" (p. 202); at the end (p. 230) he writes that it "looks worthwhile to try to reorganize it in order to get results for a less restrictive assumption". His potentials are "typical" real analytic periodic potentials (p. 201; "periodic even", p. 215), without a smallness condition; what "typical" means is indicated only by the excision of a set of frequencies of small measure (p. 229). Theorem 1 gives a partial answer in the sense of polynomial decay, *for small random potentials of finite smoothness* with independent, uniformly distributed coefficients, and with a very large exponent M; for potentials of Gevrey classes Theorem 4 gives a decay which is slower than exponential. *For small random real analytic potentials* Theorem 5 gives a partial answer in the sense of exponential decay, a<sub>j</sub> ≈ j<sup>−(M+1)/2</sup> e<sup>−raj</sup>. (On the construction of 1996 Bourgain writes in the abstract of his paper of 2005, see Section 9, that the tori were obtained "by successive small perturbations of finite-dimensional tori, resulting in very strong compactness properties and in fact a nonexplicit decay rate of the action variables". According to the paper of Corsi, Gentile and Procesi which is quoted in Section 9 the solutions decay "at least super-exponentially".) In 1996 Bourgain does not say which decay he considers realistic. In the abstract of 2005 he calls the decay conditions of that paper "explicit and realistic"; there the amplitudes are of the order e<sup>−r|n|<sup>1/2</sup></sup>, for a Schrödinger equation with a random Fourier multiplier. We do not claim that our exponents are realistic. Whether polynomial decay is possible for analytic potentials is not known to us, see item 3 below.
+* *Kuksin's Problem 7.1* (2002/2004) asks: "What happens under perturbations to infinite-dimensional tori (3.5) with n = ∞, where the actions I<sub>j</sub> > 0 decays as j<sup>−M</sup> for some M > 0?" The tori (3.5) there are those of a linear Hamiltonian partial differential equation in one space dimension which depends on parameters; the nonlinear string equation with a smooth potential V(x; a), which depends on a parameter a, and Dirichlet conditions is his Example 3.3. For the variant of this example in which the potential has finite smoothness and depends on infinitely many parameters v<sub>i</sub>, and for the same equation with a Fourier multiplier, the answer given here is: for M ≥ 2·10<sup>6</sup>(K+1) the torus with the prescribed actions persists in the sense of Theorem 1, for all v outside a set of small probability. For smaller M the problem is not answered here. Nor is it answered for potentials which are smooth in x, as in his Example 3.3: there we have, under lower bounds for the κ<sub>i</sub>, only actions which decrease faster than every power of j (Theorems 4 and 5).
 
-**The exact quantifiers.** \(\mu\), \(G\), \(V_1\), \((\kappa_i)\) and the sequence \((I_j)\) are given; then for all \(v\) outside a set of small probability, which depends on these data, there is at least one torus with the actions \(I_j\). Corollary 1 is the statement for almost every \(v\) and a sequence of amplitudes tending to \(0\), Corollary 2 the one for most sequences \((I_j)\).
+**The exact quantifiers.** μ, G, V<sub>1</sub>, (κ<sub>i</sub>) and the sequence (I<sub>j</sub>) are given; then for all v outside a set of small probability, which depends on these data, there is at least one torus with the actions I<sub>j</sub>. Corollary 1 is the statement for almost every v and a sequence of amplitudes tending to 0, Corollary 2 the one for most sequences (I<sub>j</sub>).
 
 **Not settled.**
 
-1. *The threshold for \(M\).* The condition \(M\ge2\cdot10^6(K+1)\) is far from optimal, and no attempt was made to improve it. The large number has two sources: the small exponent \(s=\frac1{1000}\), and the weights \(\beta_{n,j}\) with the large power \(D\), which compensate the number of classes at the transition to the next level. The condition \(r\ge10^6\) in Theorem 5 is far from optimal, too.
+1. *The threshold for M.* The condition M ≥ 2·10<sup>6</sup>(K+1) is far from optimal, and no attempt was made to improve it. The large number has two sources: the small exponent s = 1/1000, and the weights β<sub>n,j</sub> with the large power D, which compensate the number of classes at the transition to the next level. The condition r ≥ 10<sup>6</sup> in Theorem 5 is far from optimal, too.
 
-2. *The coefficients \(\langle\psi_j,y(t)\rangle\).* See Section 1.3: an estimate \(\frac12I_j\le|\mathbf q_j|^2\le2I_j\) at all points of the torus is not claimed for large \(j\), and by the computation in item 3 there it is not to be expected for typical \(v\). In Theorems 1, 3 and 4 it holds in the coordinates \(q'\) of (vi); for Theorem 5 only the weaker statement (vi′) is proved. (Bernier and Procesi, arXiv:2610.26044v1, p. 4, call an invariant torus of full dimension *maximal* if such an estimate holds for every mode at all points of the torus. In this sense the tori of Theorem 1 are maximal in the coordinates \(q'\), and presumably not in the coordinates \(q\).)
+2. *The coefficients ⟨ψ<sub>j</sub>,y(t)⟩.* See Section 1.3: an estimate ½I<sub>j</sub> ≤ |𝐪<sub>j</sub>|<sup>2</sup> ≤ 2I<sub>j</sub> at all points of the torus is not claimed for large j, and by the computation in item 3 there it is not to be expected for typical v. In Theorems 1, 3 and 4 it holds in the coordinates q′ of (vi); for Theorem 5 only the weaker statement (vi′) is proved. (Bernier and Procesi, arXiv:2610.26044v1, p. 4, call an invariant torus of full dimension *maximal* if such an estimate holds for every mode at all points of the torus. In this sense the tori of Theorem 1 are maximal in the coordinates q′, and presumably not in the coordinates q.)
 
-3. *Actions which decay more slowly than the powers of \(\kappa_j\).* In all our theorems the actions \(I_j\) are, for large \(j\), smaller than a large power of the lower bounds which are assumed for the numbers \(\kappa_j\): \(\kappa_i\ge c_0i^{-K}\) with \(M\ge2\cdot10^6(K+1)\) in Theorem 1, \(\kappa_i\ge c_0e^{-\Upsilon(i)}\) and \(I_j\approx j^{-M}e^{-2r\Upsilon(j)}\) with \(r\ge10^6\) in Theorem 5. In particular *we do not get polynomially decaying actions for random analytic potentials*. The obstacle is the following. At the level with the precision \(2^{-m}\) such a potential provides parameters only for the modes \(j\le Cm\). Consider the term \(q_aq_b\bar q_c\bar q_d\), \(a+b=c+d\), with four modes slightly larger than \(Cm\). For actions \(j^{-M}\) its size, relative to the action of any of these modes, is only a power of \(1/m\), so that it cannot be ignored at this level. Its divisor \(\lambda_a+\lambda_b-\lambda_c-\lambda_d\) is small, of the order \(1/a\) or smaller, and it is not controlled by the parameters of these modes, but by the asymptotic expansion of \(\lambda_j\) in powers of \(1/j\). Such expansions would have to be controlled for the perturbed frequencies during the iteration. We have not tried to do this.
+3. *Actions which decay more slowly than the powers of κ<sub>j</sub>.* In all our theorems the actions I<sub>j</sub> are, for large j, smaller than a large power of the lower bounds which are assumed for the numbers κ<sub>j</sub>: κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup> with M ≥ 2·10<sup>6</sup>(K+1) in Theorem 1, κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−Υ(i)</sup> and I<sub>j</sub> ≈ j<sup>−M</sup> e<sup>−2rΥ(j)</sup> with r ≥ 10<sup>6</sup> in Theorem 5. In particular *we do not get polynomially decaying actions for random analytic potentials*. The obstacle is the following. At the level with the precision 2<sup>−m</sup> such a potential provides parameters only for the modes j ≤ Cm. Consider the term q<sub>a</sub> q<sub>b</sub> q̄<sub>c</sub> q̄<sub>d</sub>, a+b = c+d, with four modes slightly larger than Cm. For actions j<sup>−M</sup> its size, relative to the action of any of these modes, is only a power of 1/m, so that it cannot be ignored at this level. Its divisor λ<sub>a</sub>+λ<sub>b</sub>−λ<sub>c</sub>−λ<sub>d</sub> is small, of the order 1/a or smaller, and it is not controlled by the parameters of these modes, but by the asymptotic expansion of λ<sub>j</sub> in powers of 1/j. Such expansions would have to be controlled for the perturbed frequencies during the iteration. We have not tried to do this.
 
-4. *Large potentials.* In Theorem 1 \(\|V_v\|_\infty\) is smaller than an absolute constant. By Theorem 3 this is not necessary if all the coefficients of \(\cos kx\), \(k\ge1\), are random, or if the potentials are symmetric with respect to \(\frac\pi2\). For large potentials without symmetry, of which only the coefficients of \(\cos2ix\) are random, we need the condition (ND) of Appendix A, which can fail; an example is \(V_1=\mathfrak m+\frac38\pi^2\cos x\) (Remark 2 at the end of A.4). But it fails only on a null set of parameters, and this is sufficient for a theorem without an explicit rate for the probability (Remark 3 there). If \(-\partial_x^2+V\) has negative eigenvalues, the problem is a different one.
+4. *Large potentials.* In Theorem 1 ‖V<sub>v</sub>‖<sub>∞</sub> is smaller than an absolute constant. By Theorem 3 this is not necessary if all the coefficients of cos kx, k ≥ 1, are random, or if the potentials are symmetric with respect to π/2. For large potentials without symmetry, of which only the coefficients of cos 2ix are random, we need the condition (ND) of Appendix A, which can fail; an example is V<sub>1</sub> = 𝔪 + ⅜π<sup>2</sup> cos x (Remark 2 at the end of A.4). But it fails only on a null set of parameters, and this is sufficient for a theorem without an explicit rate for the probability (Remark 3 there). If −∂<sub>x</sub><sup>2</sup>+V has negative eigenvalues, the problem is a different one.
 
-5. *Boundary conditions and nonlinearities.* Periodic boundary conditions are not treated: the eigenvalues come in pairs whose differences are small, and Lemma 4.6 fails. The nonlinearity is an odd polynomial in \(y\) which does not depend on \(x\) and has no linear term. Even terms, for instance \(y^2\), are excluded: the proof of Lemma 2.2 uses that the product of an even number of sines is a finite combination of cosines, and Section 3 uses \(|\gamma|\ge4\). Nonlinearities \(f(x,y)\), and analytic \(f\) which are not polynomials, are not treated. The same is true for nonlinearities which contain derivatives of \(y\): the gain of one derivative (Lemma 2.2) is used in an essential way in Lemma 4.6(c), through \(\omega_j-j=O(1/j)\).
+5. *Boundary conditions and nonlinearities.* Periodic boundary conditions are not treated: the eigenvalues come in pairs whose differences are small, and Lemma 4.6 fails. The nonlinearity is an odd polynomial in y which does not depend on x and has no linear term. Even terms, for instance y<sup>2</sup>, are excluded: the proof of Lemma 2.2 uses that the product of an even number of sines is a finite combination of cosines, and Section 3 uses |γ| ≥ 4. Nonlinearities f(x,y), and analytic f which are not polynomials, are not treated. The same is true for nonlinearities which contain derivatives of y: the gain of one derivative (Lemma 2.2) is used in an essential way in Lemma 4.6(c), through ω<sub>j</sub>−j = O(1/j).
 
-6. *Frequencies, uniqueness, stability.* The frequencies are not prescribed. For \(N\to\infty\) the torus is obtained along a subsequence. We claim neither uniqueness nor a measurable dependence of \(\omega\) and \(\mathcal K\) on \(v\), nor linear or long time stability of the tori, nor positive measure of their union.
+6. *Frequencies, uniqueness, stability.* The frequencies are not prescribed. For N → ∞ the torus is obtained along a subsequence. We claim neither uniqueness nor a measurable dependence of ω and 𝒦 on v, nor linear or long time stability of the tori, nor positive measure of their union.
 
-7. *Constants.* \(\mu_0\) is extremely small. The inequalities "for \(m_0\) large" in Section 4 form a finite list of conditions for all \(n\ge0\), which depend on \(c'\) only. If \(c'=\frac1{1000}\), they hold for \(m_0\) of the order \(2\cdot10^7\) (the decisive one is \(\Gamma_0\le2^{0.0005m_0}\) in Section 4.7), and \(|\mu|\) is of the order \(2^{-44m_0}\) or smaller.
+7. *Constants.* μ<sub>0</sub> is extremely small. The inequalities "for m<sub>0</sub> large" in Section 4 form a finite list of conditions for all n ≥ 0, which depend on c′ only. If c′ = 1/1000, they hold for m<sub>0</sub> of the order 2·10<sup>7</sup> (the decisive one is Γ<sub>0</sub> ≤ 2<sup>0.0005m<sub>0</sub></sup> in Section 4.7), and |μ| is of the order 2<sup>−44m<sub>0</sub></sup> or smaller.
 
-**Remarks on the assumptions.** Condition (1.4) can be replaced by \(c\,j^{-M}\le I_j\le j^{-M}\) with any fixed \(c\in(0,1)\); the constants then depend on \(c\). In Sections 3 to 6 the nonlinearity enters only through the following properties: \(P=\mu\int_0^\pi G(y)\,dx\), which gives the equation (1.2) in Section 6.2; \(P\) is real and contains only monomials with \(|\gamma|\ge4\); the estimate of Lemma 2.2 for one large \(\rho\); the convergence of the coefficients for \(N\to\infty\); and the local Lipschitz continuity of \(f\). That the \(v_i\) are independent and uniformly distributed is used in Lemma 4.6(b), where all parameters \(v_j\), \(j\in\operatorname{supp}l\), \(j\le J_n\), are moved at the same time.
+**Remarks on the assumptions.** Condition (1.4) can be replaced by c j<sup>−M</sup> ≤ I<sub>j</sub> ≤ j<sup>−M</sup> with any fixed c ∈ (0,1); the constants then depend on c. In Sections 3 to 6 the nonlinearity enters only through the following properties: P = μ ∫<sub>0</sub><sup>π</sup> G(y) dx, which gives the equation (1.2) in Section 6.2; P is real and contains only monomials with |γ| ≥ 4; the estimate of Lemma 2.2 for one large ρ; the convergence of the coefficients for N → ∞; and the local Lipschitz continuity of f. That the v<sub>i</sub> are independent and uniformly distributed is used in Lemma 4.6(b), where all parameters v<sub>j</sub>, j ∈ supp l, j ≤ J<sub>n</sub>, are moved at the same time.
 
 ## 9. What is new and what is due to others; sources
 
-*New (to our knowledge).* Theorem 1 and its corollaries: *polynomial decay* of the actions for tori of full dimension of the nonlinear wave equation with a non-constant, time independent, multiplicative potential and a local nonlinearity. In the proof: the classes of indices (low modes, charge and momentum of the high modes) with the estimate of Lemma 4.6(c), the weights \(\beta_{n,j}\), \(g_n\) which change with the level (Lemma 4.7), and the combination of Treschev's normalization flow, as a localisation in the momentum, with the KAM theorem (Theorem 2). Also Theorems 3, 4 and 5, whose proofs are variants of the proof of Theorem 1; in the proof of Theorem 5 the weights \(\beta_{n,j}\) are chosen such that they admit losses at the transition to the next level, which are compensated by the small probability of the bad classes.
+*New (to our knowledge).* Theorem 1 and its corollaries: *polynomial decay* of the actions for tori of full dimension of the nonlinear wave equation with a non-constant, time independent, multiplicative potential and a local nonlinearity. In the proof: the classes of indices (low modes, charge and momentum of the high modes) with the estimate of Lemma 4.6(c), the weights β<sub>n,j</sub>, g<sub>n</sub> which change with the level (Lemma 4.7), and the combination of Treschev's normalization flow, as a localisation in the momentum, with the KAM theorem (Theorem 2). Also Theorems 3, 4 and 5, whose proofs are variants of the proof of Theorem 1; in the proof of Theorem 5 the weights β<sub>n,j</sub> are chosen such that they admit losses at the transition to the next level, which are compensated by the small probability of the bad classes.
 
 *Not new* is the existence of tori of full dimension with very rapidly decreasing amplitudes for this equation: this is the result of Section 6 of Bourgain's paper of 1996.
 
@@ -968,444 +1228,548 @@ We found no earlier result with polynomial decay of the actions for tori of full
 
 *Due to others.*
 
-* Bourgain 1996: the use of the potential as a source of parameters for the frequencies \(\lambda_j\), the notion of amplitude in Section 1.3 ((6.3)–(6.8) there), and the existence result for very rapidly decreasing amplitudes.
-* Z. Tong and Y. Li, arXiv:2610.22072v4 (20 December 2026): for the quintic Schrödinger equation on the circle with a random Fourier multiplier, tori of full dimension with actions \(\langle j\rangle^{-M}\), \(M>4\), for almost every multiplier (Theorem 1.2 there). Two ideas of their proof, the deferral of terms with small divisors and the conditional estimate of their probability on dyadic boxes, are used in [A], [B] and here in a different form.
-* [A], [B]: the \(\ell^s\)-quasi-norms with \(s<1\) and the control of the postponed terms by conditional expectations; the treatment of the eigenfunctions, the choice of the parameters \(\gamma_i\) and the passage to the limit \(N\to\infty\) are those of [B] with small changes.
-* D. Treschev, *Normalization flow*, arXiv:2303.02992v2 (26 June 2023): the flow in the space of Hamiltonians which is used in Section 3. Our (3.5), (3.6) are (1.6), (2.9)–(2.12) there, restricted to the fast monomials. Treschev considers finitely many degrees of freedom near a nonresonant elliptic equilibrium; the method of *continuous averaging*, from which the flow comes, is described in his lecture in the Proceedings of the ICM 2002, Vol. III, 383–392, arXiv:math/0304459v1, (1.4)–(1.9). What we add in Proposition 3.1 are estimates for infinitely many modes, uniform in \(N\), with the factor \(e^{-|p(\gamma)|/4}\) after the time \(1\).
-* The identity (A.2) is well known in the inverse spectral theory of the Dirichlet problem. An equivalent form is Theorem 1.2.3(ii) in the dissertation of M. Al Ghafli, *An inverse eigenvalue problem for the Schrödinger equation on the unit ball of \(\mathbb R^3\)*, 2019, doi 10.13023/etd.2019.464; there the case of our operator is attributed to the book *Inverse spectral theory* of J. Pöschel and E. Trubowitz, which was not accessible to us.
-* The use of the asymptotics \(\omega_j=j+O(1/j)\) in order to treat infinitely many conditions for \(\omega_a-\omega_b\) by finitely many is standard in the KAM theory for wave equations with tori of finite dimension (see for instance the measure estimate in arXiv:2611.26634v1, Appendix A.2, (75), (76), where it is attributed to a paper of J. Pöschel of 1996); Lemma 4.6(c) is an argument of this kind. The scheme "finite dimension with uniform constants, then compactness" is standard as well.
+* Bourgain 1996: the use of the potential as a source of parameters for the frequencies λ<sub>j</sub>, the notion of amplitude in Section 1.3 ((6.3)–(6.8) there), and the existence result for very rapidly decreasing amplitudes.
+* Z. Tong and Y. Li, arXiv:2610.22072v4 (20 December 2026): for the quintic Schrödinger equation on the circle with a random Fourier multiplier, tori of full dimension with actions ⟨j⟩<sup>−M</sup>, M > 4, for almost every multiplier (Theorem 1.2 there). Two ideas of their proof, the deferral of terms with small divisors and the conditional estimate of their probability on dyadic boxes, are used in [A], [B] and here in a different form.
+* [A], [B]: the ℓ<sup>s</sup>-quasi-norms with s < 1 and the control of the postponed terms by conditional expectations; the treatment of the eigenfunctions, the choice of the parameters γ<sub>i</sub> and the passage to the limit N → ∞ are those of [B] with small changes.
+* D. Treschev, *Normalization flow*, arXiv:2303.02992v2 (26 June 2023): the flow in the space of Hamiltonians which is used in Section 3. Our (3.5), (3.6) are (1.6), (2.9)–(2.12) there, restricted to the fast monomials. Treschev considers finitely many degrees of freedom near a nonresonant elliptic equilibrium; the method of *continuous averaging*, from which the flow comes, is described in his lecture in the Proceedings of the ICM 2002, Vol. III, 383–392, arXiv:math/0304459v1, (1.4)–(1.9). What we add in Proposition 3.1 are estimates for infinitely many modes, uniform in N, with the factor e<sup>−|p(γ)|/4</sup> after the time 1.
+* The identity (A.2) is well known in the inverse spectral theory of the Dirichlet problem. An equivalent form is Theorem 1.2.3(ii) in the dissertation of M. Al Ghafli, *An inverse eigenvalue problem for the Schrödinger equation on the unit ball of ℝ<sup>3</sup>*, 2019, doi 10.13023/etd.2019.464; there the case of our operator is attributed to the book *Inverse spectral theory* of J. Pöschel and E. Trubowitz, which was not accessible to us.
+* The use of the asymptotics ω<sub>j</sub> = j+O(1/j) in order to treat infinitely many conditions for ω<sub>a</sub>−ω<sub>b</sub> by finitely many is standard in the KAM theory for wave equations with tori of finite dimension (see for instance the measure estimate in arXiv:2611.26634v1, Appendix A.2, (75), (76), where it is attributed to a paper of J. Pöschel of 1996); Lemma 4.6(c) is an argument of this kind. The scheme "finite dimension with uniform constants, then compactness" is standard as well.
 
-*Related results on wave equations with a Fourier multiplier \(V*\) in place of the potential.* H. Cong and X. Yuan, arXiv:1905.08398v1 (21 May 2019; Ann. Inst. H. Poincaré C 38 (2021), 759–786), Theorem 1.4: for \(u_{tt}=u_{xx}-V*u-u^3\) with Dirichlet conditions, tori of full dimension with prescribed frequencies and \(\frac14\epsilon^2e^{-2rn^\theta}\le I_n\le4\epsilon^2e^{-2rn^\theta}\), \(0<\theta<1\). They quote Kuksin's question for actions \(I_n\sim|n|^{-C}\) (p. 3 there); Corollary 3 answers it for this kind of equation, for large \(C\) and small multipliers. H. Cong, S. Li and X. Wu, arXiv:2505.06526v2 (22 August 2026), Theorem 1.4: a Klein–Gordon equation on the circle, actions of the order \(|n|^{-2p}e^{-2r(\ln|n|)^\sigma}\), \(2<\sigma\le3\). Both papers show linear stability of the tori, which we do not. S. Marrocco, *Dynamics of some Kirchhoff-type PDEs*, doctoral thesis, 2026, hdl.handle.net/11590/547796, Chapter 4 (the introduction and the statements were read): an equation with linear dispersion, a Fourier multiplier and a nonlocal nonlinearity of Kirchhoff type; tori with all modes excited whose actions decay faster than every power (Theorem 1.2.9), and solutions of finite regularity which are supported on sparse sets of modes (Theorem 1.2.10).
+*Related results on wave equations with a Fourier multiplier V\* in place of the potential.* H. Cong and X. Yuan, arXiv:1905.08398v1 (21 May 2019; Ann. Inst. H. Poincaré C 38 (2021), 759–786), Theorem 1.4: for u<sub>tt</sub> = u<sub>xx</sub>−V\*u−u<sup>3</sup> with Dirichlet conditions, tori of full dimension with prescribed frequencies and ¼ϵ<sup>2</sup>e<sup>−2rn<sup>θ</sup></sup> ≤ I<sub>n</sub> ≤ 4ϵ<sup>2</sup>e<sup>−2rn<sup>θ</sup></sup>, 0 < θ < 1. They quote Kuksin's question for actions I<sub>n</sub> ∼ |n|<sup>−C</sup> (p. 3 there); Corollary 3 answers it for this kind of equation, for large C and small multipliers. H. Cong, S. Li and X. Wu, arXiv:2505.06526v2 (22 August 2026), Theorem 1.4: a Klein–Gordon equation on the circle, actions of the order |n|<sup>−2p</sup> e<sup>−2r(ln|n|)<sup>σ</sup></sup>, 2 < σ ≤ 3. Both papers show linear stability of the tori, which we do not. S. Marrocco, *Dynamics of some Kirchhoff-type PDEs*, doctoral thesis, 2026, hdl.handle.net/11590/547796, Chapter 4 (the introduction and the statements were read): an equation with linear dispersion, a Fourier multiplier and a nonlocal nonlinearity of Kirchhoff type; tori with all modes excited whose actions decay faster than every power (Theorem 1.2.9), and solutions of finite regularity which are supported on sparse sets of modes (Theorem 1.2.10).
 
-*Related results on Schrödinger equations with a Fourier multiplier or a convolution potential, with explicit rates.* J. Bourgain, *On invariant tori of full dimension for 1D periodic NLS*, J. Funct. Anal. 229 (2005), 62–94: for the quintic equation on the circle and suitable multipliers, tori with \(\frac12e^{-r|n|^{1/2}}<|q_n|<2e^{-r|n|^{1/2}}\), \(r>0\) arbitrary. (Read: the abstract on the page of the publisher, which contains the theorem and a comparison with the earlier results; the paper itself was not read. The rate is also quoted in the introductions of the following papers.) H. Cong, arXiv:2103.14777v1 (27 March 2021; Math. Ann. 390 (2024), 671–719): \(I_n\sim e^{-\ln^\sigma|n|}\), \(\sigma>2\). L. Biasco, J. E. Massetti and M. Procesi, arXiv:1903.07576v2 (8 January 2020; Ann. Inst. H. Poincaré C 38 (2021), 711–758) and arXiv:2106.00499v3 (9 December 2022; Duke Math. J. 172 (2023), 2643–2714): almost periodic solutions with fewer restrictions on the actions, in the second paper also of finite regularity, "being mainly supported on sparse set of Fourier's modes". Without conservation of momentum: H. Cong, L. Mi, Y. Shi and Y. Wu, arXiv:1903.00127v1 (1 March 2019; Discrete Contin. Dyn. Syst. 39 (2019), 6599–6630), and Y. Wu, arXiv:2512.16283v1 (18 December 2025), for the nonlinearity \(f(x)|u|^4u\) with \(f\) of Gevrey class. L. Corsi, G. Gentile and M. Procesi, arXiv:2309.14276v1 (25 September 2023): convolution potentials of class \(C^p\), \(p\) arbitrary, and solutions of Gevrey class. (Read: abstracts and introductions.)
+*Related results on Schrödinger equations with a Fourier multiplier or a convolution potential, with explicit rates.* J. Bourgain, *On invariant tori of full dimension for 1D periodic NLS*, J. Funct. Anal. 229 (2005), 62–94: for the quintic equation on the circle and suitable multipliers, tori with ½e<sup>−r|n|<sup>1/2</sup></sup> < |q<sub>n</sub>| < 2e<sup>−r|n|<sup>1/2</sup></sup>, r > 0 arbitrary. (Read: the abstract on the page of the publisher, which contains the theorem and a comparison with the earlier results; the paper itself was not read. The rate is also quoted in the introductions of the following papers.) H. Cong, arXiv:2103.14777v1 (27 March 2021; Math. Ann. 390 (2024), 671–719): I<sub>n</sub> ∼ e<sup>−ln<sup>σ</sup>|n|</sup>, σ > 2. L. Biasco, J. E. Massetti and M. Procesi, arXiv:1903.07576v2 (8 January 2020; Ann. Inst. H. Poincaré C 38 (2021), 711–758) and arXiv:2106.00499v3 (9 December 2022; Duke Math. J. 172 (2023), 2643–2714): almost periodic solutions with fewer restrictions on the actions, in the second paper also of finite regularity, "being mainly supported on sparse set of Fourier's modes". Without conservation of momentum: H. Cong, L. Mi, Y. Shi and Y. Wu, arXiv:1903.00127v1 (1 March 2019; Discrete Contin. Dyn. Syst. 39 (2019), 6599–6630), and Y. Wu, arXiv:2512.16283v1 (18 December 2025), for the nonlinearity f(x)|u|<sup>4</sup>u with f of Gevrey class. L. Corsi, G. Gentile and M. Procesi, arXiv:2309.14276v1 (25 September 2023): convolution potentials of class C<sup>p</sup>, p arbitrary, and solutions of Gevrey class. (Read: abstracts and introductions.)
 
-*Related results on other problems.* Bernier and Procesi, arXiv:2610.26044v1 (19 October 2026), Corollary 2.5: tori of full dimension for the Schrödinger equation on the circle without potential and without parameters, with fast decaying actions. Y. Dong, W. Jian and X. Yuan, arXiv:2611.26634v1 (12 October 2026): the nonlinear wave equation with a white noise potential on \((0,\pi)\) and Dirichlet conditions, tori of finite dimension for almost every realisation (Theorem 1.1 there; the introduction, the theorem and Appendix A.2 were read).
+*Related results on other problems.* Bernier and Procesi, arXiv:2610.26044v1 (19 October 2026), Corollary 2.5: tori of full dimension for the Schrödinger equation on the circle without potential and without parameters, with fast decaying actions. Y. Dong, W. Jian and X. Yuan, arXiv:2611.26634v1 (12 October 2026): the nonlinear wave equation with a white noise potential on (0,π) and Dirichlet conditions, tori of finite dimension for almost every realisation (Theorem 1.1 there; the introduction, the theorem and Appendix A.2 were read).
 
 ## Appendix A. Potentials which are not small
 
 ### A.1 The result
 
-In Theorem 1 the maximum norm of the potential is small. Here we remove this assumption. For large potentials the parameters \(v_i\) in the even Fourier coefficients alone may not be sufficient to move the frequencies independently, and we admit that the other coefficients are random, too. Let \(V_1\in L^\infty(0,\pi)\) be real valued, \(K>1\), \(\kappa_i\ge c_0i^{-K}\), \(\kappa_i'\ge0\), \(\sum_i(\kappa_i+\kappa_i')<\infty\), and
+In Theorem 1 the maximum norm of the potential is small. Here we remove this assumption. For large potentials the parameters v<sub>i</sub> in the even Fourier coefficients alone may not be sufficient to move the frequencies independently, and we admit that the other coefficients are random, too. Let V<sub>1</sub> ∈ L<sup>∞</sup>(0,π) be real valued, K > 1, κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup>, κ<sub>i</sub>′ ≥ 0, ∑<sub>i</sub> (κ<sub>i</sub>+κ<sub>i</sub>′) < ∞, and
 
-\[ V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix-2\sum_{i\ge1}v_i'\cos(2i-1)x, \tag{A.1}\]
+```math
+V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix-2\sum_{i\ge1}v_i'\cos(2i-1)x,\qquad\text{(A.1)}
+```
 
-with independent random variables \(v_i,v_i'\), uniformly distributed in \([-\kappa_i,\kappa_i]\) and \([-\kappa_i',\kappa_i']\) (so \(v_i'=0\) if \(\kappa_i'=0\)). In this appendix \(v\) stands for all these parameters together, \(\mathcal V\) is the product of all the intervals, and \(\mathbb P\) is the law of \(v\) on \(\mathcal V\). We assume
+with independent random variables v<sub>i</sub>, v<sub>i</sub>′, uniformly distributed in [−κ<sub>i</sub>,κ<sub>i</sub>] and [−κ<sub>i</sub>′,κ<sub>i</sub>′] (so v<sub>i</sub>′ = 0 if κ<sub>i</sub>′ = 0). In this appendix v stands for all these parameters together, 𝒱 is the product of all the intervals, and ℙ is the law of v on 𝒱. We assume
 
-* **(P)** \(-\partial_x^2+V_v\) (with Dirichlet conditions) is positive for every \(v\in\mathcal V\);
-* **(ND)** for every \(v\in\mathcal V\): if \(\sum_jj|c_j|<\infty\), and if \(h=\sum_jc_j\,\psi_j(V_v)^2\) satisfies \(\int_0^\pi\cos(2ix)\,h\,dx=0\) for all \(i\ge1\) and \(\int_0^\pi\cos((2i-1)x)\,h\,dx=0\) for all \(i\) with \(\kappa_i'>0\), then \(c=0\).
+* **(P)** −∂<sub>x</sub><sup>2</sup>+V<sub>v</sub> (with Dirichlet conditions) is positive for every v ∈ 𝒱;
+* **(ND)** for every v ∈ 𝒱: if ∑<sub>j</sub> j|c<sub>j</sub>| < ∞, and if h = ∑<sub>j</sub> c<sub>j</sub> ψ<sub>j</sub>(V<sub>v</sub>)<sup>2</sup> satisfies ∫<sub>0</sub><sup>π</sup> cos(2ix) h dx = 0 for all i ≥ 1 and ∫<sub>0</sub><sup>π</sup> cos((2i−1)x) h dx = 0 for all i with κ<sub>i</sub>′ > 0, then c = 0.
 
-**Theorem 3.** *Let \(p_{\max}\ge2\) and \(M\ge2\cdot10^6(K+1)\). If (P) and (ND) hold, then all assertions of Theorem 1 and of the Corollaries 1 and 2 are true for the equation (1.2) with the potentials (A.1), with constants \(C\) and \(\mu_0\) which depend on \(V_1,(\kappa_i),(\kappa_i'),K,c_0,p_{\max},M\). In (vi) the map \(\Xi\) depends not only on \(V,\mu,G\), but also on the constant \(C_0\) of A.4, i.e. on \(V_1,(\kappa_i),(\kappa_i')\); it does not depend on \((I_j)\). The condition (ND) is satisfied in each of the following cases:*
+**Theorem 3.** *Let p<sub>max</sub> ≥ 2 and M ≥ 2·10<sup>6</sup>(K+1). If (P) and (ND) hold, then all assertions of Theorem 1 and of the Corollaries 1 and 2 are true for the equation (1.2) with the potentials (A.1), with constants C and μ<sub>0</sub> which depend on V<sub>1</sub>, (κ<sub>i</sub>), (κ<sub>i</sub>′), K, c<sub>0</sub>, p<sub>max</sub>, M. In (vi) the map Ξ depends not only on V, μ, G, but also on the constant C<sub>0</sub> of A.4, i.e. on V<sub>1</sub>, (κ<sub>i</sub>), (κ<sub>i</sub>′); it does not depend on (I<sub>j</sub>). The condition (ND) is satisfied in each of the following cases:*
 
-* *(F) \(\kappa_i'>0\) for all \(i\ge1\);*
-* *(S) \(V_1(\pi-x)=V_1(x)\), and \(\kappa_i'=0\) for all \(i\).*
+* *(F) κ<sub>i</sub>′ > 0 for all i ≥ 1;*
+* *(S) V<sub>1</sub>(π−x) = V<sub>1</sub>(x), and κ<sub>i</sub>′ = 0 for all i.*
 
-So if all the coefficients of \(\cos kx\), \(k\ge1\), are random, there is no condition on the bounded function \(V_1\) and no smallness condition on the random part, except for the positivity of the operator, without which \(y=0\) is not an elliptic equilibrium of the linear equation. (P) holds, for instance, if \(V_1-2\sum_i(\kappa_i+\kappa_i')>-1\) almost everywhere, since \(-\partial_x^2\ge1\). *Example.* \(V_1=\mathfrak m\) constant: then (1.2) is a nonlinear Klein–Gordon equation with the mass term \(\mathfrak my\) and a random potential; here (S) is sufficient. The numbers \(\kappa_i'\) in (F) may be as small as we like, only the constants depend on them.
+So if all the coefficients of cos kx, k ≥ 1, are random, there is no condition on the bounded function V<sub>1</sub> and no smallness condition on the random part, except for the positivity of the operator, without which y = 0 is not an elliptic equilibrium of the linear equation. (P) holds, for instance, if V<sub>1</sub> − 2 ∑<sub>i</sub> (κ<sub>i</sub>+κ<sub>i</sub>′) > −1 almost everywhere, since −∂<sub>x</sub><sup>2</sup> ≥ 1. *Example.* V<sub>1</sub> = 𝔪 constant: then (1.2) is a nonlinear Klein–Gordon equation with the mass term 𝔪y and a random potential; here (S) is sufficient. The numbers κ<sub>i</sub>′ in (F) may be as small as we like, only the constants depend on them.
 
-In this appendix \(C,C_0,\dots\) depend on the data named in the theorem. Let \(\mathcal K_0=\{V_v:v\in\mathcal V\}\). Since \(\sum_i(\kappa_i+\kappa_i')<\infty\), \(v\mapsto V_v\) is a continuous map from the compact space \(\mathcal V\) (product topology) into \(L^\infty(0,\pi)\); so \(\mathcal K_0\) is compact in \(L^\infty(0,\pi)\). For \(N\ge1\) let \(V^{(N)}\) be the potential (A.1) with \(v_i=v_i'=0\) for \(i>N\), and \(\mathcal V_N\) the corresponding product of intervals. So \(V^{(N)}\in\mathcal K_0\). As in (2.1) we use the parameters \(\tilde v_i=v_i/(2i)\), \(\tilde v_i'=v_i'/(2i)\), and in the norm \(\|\cdot\|_{(1)}\) of Section 2.1 the sum is extended over all parameters \(\tilde v_i\), and \(\tilde v_i'\) with \(\kappa'_i>0\), \(i\le N\).
+In this appendix C, C<sub>0</sub>, … depend on the data named in the theorem. Let 𝒦<sub>0</sub> = {V<sub>v</sub>: v ∈ 𝒱}. Since ∑<sub>i</sub> (κ<sub>i</sub>+κ<sub>i</sub>′) < ∞, v ↦ V<sub>v</sub> is a continuous map from the compact space 𝒱 (product topology) into L<sup>∞</sup>(0,π); so 𝒦<sub>0</sub> is compact in L<sup>∞</sup>(0,π). For N ≥ 1 let V<sup>(N)</sup> be the potential (A.1) with v<sub>i</sub> = v<sub>i</sub>′ = 0 for i > N, and 𝒱<sub>N</sub> the corresponding product of intervals. So V<sup>(N)</sup> ∈ 𝒦<sub>0</sub>. As in (2.1) we use the parameters ṽ<sub>i</sub> = v<sub>i</sub>/(2i), ṽ<sub>i</sub>′ = v<sub>i</sub>′/(2i), and in the norm ‖·‖<sub>(1)</sub> of Section 2.1 the sum is extended over all parameters ṽ<sub>i</sub>, and ṽ<sub>i</sub>′ with κ′<sub>i</sub> > 0, i ≤ N.
 
 ### A.2 Eigenvalues and eigenfunctions
 
-**Lemma A.1.** *Let \(V\in L^\infty(0,\pi)\) be real valued, with the normalised Dirichlet eigenfunctions \(\psi_j\). If \(c\in\ell^1\) and \(\sum_jc_j\psi_j^2\) is constant, then \(c=0\). In the cases (F) and (S) the condition (ND) holds.*
+**Lemma A.1.** *Let V ∈ L<sup>∞</sup>(0,π) be real valued, with the normalised Dirichlet eigenfunctions ψ<sub>j</sub>. If c ∈ ℓ<sup>1</sup> and ∑<sub>j</sub> c<sub>j</sub> ψ<sub>j</sub><sup>2</sup> is constant, then c = 0. In the cases (F) and (S) the condition (ND) holds.*
 
-*Proof.* (This is an argument from the inverse spectral theory of the Dirichlet problem, see Section 9.) Let \(\nu_j\) be the eigenvalues, \(m\ge1\), and let \(\chi\) be a solution of \(-\chi''+V\chi=\nu_m\chi\) with \(\psi_m\chi'-\psi_m'\chi=1\); \(\psi_j\) and \(\chi\) belong to \(W^{2,\infty}(0,\pi)\). We claim
+*Proof.* (This is an argument from the inverse spectral theory of the Dirichlet problem, see Section 9.) Let ν<sub>j</sub> be the eigenvalues, m ≥ 1, and let χ be a solution of −χ″+Vχ = ν<sub>m</sub> χ with ψ<sub>m</sub> χ′ − ψ<sub>m</sub>′ χ = 1; ψ<sub>j</sub> and χ belong to W<sup>2,∞</sup>(0,π). We claim
 
-\[ \int_0^\pi\psi_j^2\,(\psi_m\chi)'\,dx=\tfrac12\delta_{jm}\qquad(j\ge1). \tag{A.2}\]
+```math
+\int_0^\pi\psi_j^2\,(\psi_m\chi)'\,dx=\tfrac12\delta_{jm}\qquad(j\ge1).\qquad\text{(A.2)}
+```
 
-Let \(f=\psi_j\), \(g=\psi_m\), \([f,g]=fg'-f'g\). As \(f(0)=f(\pi)=0\),
+Let f = ψ<sub>j</sub>, g = ψ<sub>m</sub>, [f,g] = fg′−f′g. As f(0) = f(π) = 0,
 
-\[ 2\int_0^\pi f^2(g\chi)'dx=\int_0^\pi\bigl(f^2(g\chi)'-(f^2)'g\chi\bigr)dx=\int_0^\pi\bigl(f\chi\,[f,g]+fg\,[f,\chi]\bigr)dx . \]
+```math
+2\int_0^\pi f^2(g\chi)'dx=\int_0^\pi\bigl(f^2(g\chi)'-(f^2)'g\chi\bigr)dx=\int_0^\pi\bigl(f\chi\,[f,g]+fg\,[f,\chi]\bigr)dx .
+```
 
-For \(j=m\) we have \([f,g]=0\), \([f,\chi]=1\), and the right hand side is \(\int f^2=1\). For \(j\ne m\) we have \([f,g]'=(\nu_j-\nu_m)fg\) and \([f,\chi]'=(\nu_j-\nu_m)f\chi\), so the last integrand is \((\nu_j-\nu_m)^{-1}\bigl([f,g]\,[f,\chi]\bigr)'\), and \([f,g]\) vanishes at \(0\) and \(\pi\). This proves (A.2).
+For j = m we have [f,g] = 0, [f,χ] = 1, and the right hand side is ∫f<sup>2</sup> = 1. For j ≠ m we have [f,g]′ = (ν<sub>j</sub>−ν<sub>m</sub>)fg and [f,χ]′ = (ν<sub>j</sub>−ν<sub>m</sub>)fχ, so the last integrand is (ν<sub>j</sub>−ν<sub>m</sub>)<sup>−1</sup>([f,g] [f,χ])′, and [f,g] vanishes at 0 and π. This proves (A.2).
 
-Let \(h=\sum_jc_j\psi_j^2\) be constant; the series converges uniformly, because \(\sup_j\|\psi_j\|_\infty<\infty\) (see the bound \(|U_{aj}|\le\bar u_{aj}\) in the proof of the next lemma, which holds with \(b_*=\|V\|_\infty\) for every \(V\)). By (A.2) \(\frac12c_m=\int_0^\pi h\,(\psi_m\chi)'dx=h\,\bigl[\psi_m\chi\bigr]_0^\pi=0\) for all \(m\).
+Let h = ∑<sub>j</sub> c<sub>j</sub> ψ<sub>j</sub><sup>2</sup> be constant; the series converges uniformly, because sup<sub>j</sub> ‖ψ<sub>j</sub>‖<sub>∞</sub> < ∞ (see the bound |U<sub>aj</sub>| ≤ ū<sub>aj</sub> in the proof of the next lemma, which holds with b<sub>\*</sub> = ‖V‖<sub>∞</sub> for every V). By (A.2) ½c<sub>m</sub> = ∫<sub>0</sub><sup>π</sup> h (ψ<sub>m</sub> χ)′dx = h [ψ<sub>m</sub> χ]<sub>0</sub><sup>π</sup> = 0 for all m.
 
-Let \(h\) be as in (ND); \(h\) is continuous. In the case (F) \(h\) is orthogonal to \(\cos kx\) for all \(k\ge1\), hence constant, because the functions \(\cos kx\), \(k\ge0\), are complete in \(L^2(0,\pi)\). In the case (S) \(V_v\) is symmetric with respect to \(\frac\pi2\), and since the eigenvalues are simple, \(\psi_j(\pi-x)=\pm\psi_j(x)\); so the functions \(\psi_j^2\) and \(h\) are symmetric, too. The functions \(\cos2ix\), \(i\ge0\), are complete in the space of the symmetric functions in \(L^2(0,\pi)\), and again \(h\) is constant. So \(c=0\) in both cases. ∎
+Let h be as in (ND); h is continuous. In the case (F) h is orthogonal to cos kx for all k ≥ 1, hence constant, because the functions cos kx, k ≥ 0, are complete in L<sup>2</sup>(0,π). In the case (S) V<sub>v</sub> is symmetric with respect to π/2, and since the eigenvalues are simple, ψ<sub>j</sub>(π−x) = ±ψ<sub>j</sub>(x); so the functions ψ<sub>j</sub><sup>2</sup> and h are symmetric, too. The functions cos 2ix, i ≥ 0, are complete in the space of the symmetric functions in L<sup>2</sup>(0,π), and again h is constant. So c = 0 in both cases. ∎
 
-**Lemma A.2.** *Let the sign of \(\psi_j\) be fixed by \(\psi_j'(0)>0\). There is \(C\) such that for all \(N\) and \(a,j\ge1\) the functions \(\lambda_j,U_{aj}\) are \(C^1\) on \(\mathcal V_N\), (b) and (c) of Lemma 2.1 hold, \(\lambda_j\ge j/C\), and*
+**Lemma A.2.** *Let the sign of ψ<sub>j</sub> be fixed by ψ<sub>j</sub>′(0) > 0. There is C such that for all N and a, j ≥ 1 the functions λ<sub>j</sub>, U<sub>aj</sub> are C<sup>1</sup> on 𝒱<sub>N</sub>, (b) and (c) of Lemma 2.1 hold, λ<sub>j</sub> ≥ j/C, and*
 
-\[ |\lambda_j-j|\le\frac Cj\ (j\ge1),\qquad\sum_{i\le N}\bigl(\sup|\partial_{\tilde v_i}(\lambda_j-\tilde v_j)|+\sup|\partial_{\tilde v_i'}\lambda_j|\bigr)\le\frac Cj\ (j\le N). \tag{A.3}\]
+```math
+|\lambda_j-j|\le\frac Cj\ (j\ge1),\qquad\sum_{i\le N}\bigl(\sup|\partial_{\tilde v_i}(\lambda_j-\tilde v_j)|+\sup|\partial_{\tilde v_i'}\lambda_j|\bigr)\le\frac Cj\ (j\le N).\qquad\text{(A.3)}
+```
 
-*Proof.* Let \(b_*=\sup\{\|V\|_\infty:V\in\mathcal K_0\}\). Then \(|\lambda_j^2-j^2|\le b_*\). The eigenvalues are simple and depend continuously on \(V\in\mathcal K_0\). By (P) and the compactness of \(\mathcal K_0\) we get \(\lambda_j^2\ge j^2/C\) and \(|\lambda_j^2-\lambda_b^2|\ge|j^2-b^2|/C\) for \(b\ne j\), uniformly on \(\mathcal K_0\): this is clear for \(j^2\ge2b_*\) and \(|j^2-b^2|\ge4b_*\) respectively, and only finitely many cases remain. Now we follow the proof of Lemma 2.1. For the additional parameters we have, as in (2.3), \(\partial_{v_i'}W_{ab}=\mathbf 1_{\{a+b=2i-1\}}-\mathbf 1_{\{|a-b|=2i-1\}}\), so \(\partial_{v_i'}W_{jj}=0\) and
+*Proof.* Let b<sub>\*</sub> = sup{‖V‖<sub>∞</sub>: V ∈ 𝒦<sub>0</sub>}. Then |λ<sub>j</sub><sup>2</sup>−j<sup>2</sup>| ≤ b<sub>\*</sub>. The eigenvalues are simple and depend continuously on V ∈ 𝒦<sub>0</sub>. By (P) and the compactness of 𝒦<sub>0</sub> we get λ<sub>j</sub><sup>2</sup> ≥ j<sup>2</sup>/C and |λ<sub>j</sub><sup>2</sup>−λ<sub>b</sub><sup>2</sup>| ≥ |j<sup>2</sup>−b<sup>2</sup>|/C for b ≠ j, uniformly on 𝒦<sub>0</sub>: this is clear for j<sup>2</sup> ≥ 2b<sub>\*</sub> and |j<sup>2</sup>−b<sup>2</sup>| ≥ 4b<sub>\*</sub> respectively, and only finitely many cases remain. Now we follow the proof of Lemma 2.1. For the additional parameters we have, as in (2.3), ∂<sub>v<sub>i</sub>′</sub> W<sub>ab</sub> = 𝟏<sub>{a+b=2i−1}</sub>−𝟏<sub>{|a−b|=2i−1}</sub>, so ∂<sub>v<sub>i</sub>′</sub> W<sub>jj</sub> = 0 and
 
-\[ \sum_ii\bigl(|\partial_{v_i}W_{ab}|+|\partial_{v_i'}W_{ab}|\bigr)\le\tfrac{a+b+1}2+\tfrac{|a-b|+1}2\le2\max(a,b). \]
+```math
+\sum_ii\bigl(|\partial_{v_i}W_{ab}|+|\partial_{v_i'}W_{ab}|\bigr)\le\tfrac{a+b+1}2+\tfrac{|a-b|+1}2\le2\max(a,b).
+```
 
-We call the finitely many pairs \(a\ne j\) with \(|a^2-j^2|<2b_*\) exceptional. For the other pairs \(|\lambda_j^2-a^2|\ge\frac12|a^2-j^2|\). Let \(\bar u_{aj}=2b_*/|a^2-j^2|\) for \(a\neq j\) and \(\bar u_{jj}=1\); then \(|U_{aj}|\le\bar u_{aj}\) in all cases (note \(|U_{aj}|\le1\)). With these \(\bar u_{aj}\) let \(s_{aj}\) be defined as in Section 2.1 (with the additional terms \(\kappa_i'|\partial_{v_i'}W_{ab}|\) in \(W^\kappa_{ab}\)), so \(\|s_{\cdot j}\|_{\ell^2}\le C\), and let \(\tilde u_{aj}=2s_{aj}/|a^2-j^2|\) for the pairs \(a\ne j\) which are not exceptional, \(\tilde u_{aj}=1\) for \(a=j\) and for exceptional pairs. Then \(|U_{aj}|\le\tilde u_{aj}\) and \(\sum_{a\ne j}\max(a,j)\tilde u_{aj}\le C\). The rest of the proof is the same, except that the constants are no longer small. In (a) we obtain \(\sum_ii\bigl(\sup|\partial_{v_i}(\lambda_j^2-v_j)|+\sup|\partial_{v_i'}\lambda_j^2|\bigr)\le C\), and since \(\partial_{\tilde v_i}(\lambda_j-\tilde v_j)=\frac i{\lambda_j}\partial_{v_i}(\lambda_j^2-v_j)+\delta_{ij}(\frac j{\lambda_j}-1)\) and \(\partial_{\tilde v_i'}\lambda_j=\frac i{\lambda_j}\partial_{v_i'}\lambda_j^2\), (A.3) follows. ∎
+We call the finitely many pairs a ≠ j with |a<sup>2</sup>−j<sup>2</sup>| < 2b<sub>\*</sub> exceptional. For the other pairs |λ<sub>j</sub><sup>2</sup>−a<sup>2</sup>| ≥ ½|a<sup>2</sup>−j<sup>2</sup>|. Let ū<sub>aj</sub> = 2b<sub>\*</sub> / |a<sup>2</sup>−j<sup>2</sup>| for a ≠ j and ū<sub>jj</sub> = 1; then |U<sub>aj</sub>| ≤ ū<sub>aj</sub> in all cases (note |U<sub>aj</sub>| ≤ 1). With these ū<sub>aj</sub> let s<sub>aj</sub> be defined as in Section 2.1 (with the additional terms κ<sub>i</sub>′|∂<sub>v<sub>i</sub>′</sub> W<sub>ab</sub>| in W<sup>κ</sup><sub>ab</sub>), so ‖s<sub>·j</sub>‖<sub>ℓ<sup>2</sup></sub> ≤ C, and let ũ<sub>aj</sub> = 2s<sub>aj</sub>/|a<sup>2</sup>−j<sup>2</sup>| for the pairs a ≠ j which are not exceptional, ũ<sub>aj</sub> = 1 for a = j and for exceptional pairs. Then |U<sub>aj</sub>| ≤ ũ<sub>aj</sub> and ∑<sub>a≠j</sub> max(a,j)ũ<sub>aj</sub> ≤ C. The rest of the proof is the same, except that the constants are no longer small. In (a) we obtain $`\sum_ii\bigl(\sup|\partial_{v_i}(\lambda_j^2-v_j)|+\sup|\partial_{v_i'}\lambda_j^2|\bigr)\le C`$, and since $`\partial_{\tilde v_i}(\lambda_j-\tilde v_j)=\frac i{\lambda_j}\partial_{v_i}(\lambda_j^2-v_j)+\delta_{ij}(\frac j{\lambda_j}-1)`$ and $`\partial_{\tilde v_i'}\lambda_j=\frac i{\lambda_j}\partial_{v_i'}\lambda_j^2`$, (A.3) follows. ∎
 
-The proof of Lemma 2.2 uses only (b) and (c) of Lemma 2.1. So Lemma 2.2 holds, with a constant which depends also on \(\mathcal K_0\).
+The proof of Lemma 2.2 uses only (b) and (c) of Lemma 2.1. So Lemma 2.2 holds, with a constant which depends also on 𝒦<sub>0</sub>.
 
 ### A.3 The potential as a source of parameters
 
-For \(V\in\mathcal K_0\) and \(i,j\ge1\) let
+For V ∈ 𝒦<sub>0</sub> and i, j ≥ 1 let
 
-\[ B_{ji}(V)=-\frac{2i}{\lambda_j(V)}\int_0^\pi\cos(2ix)\,\psi_j(V)^2\,dx,\qquad B_{ji}'(V)=-\frac{2i}{\lambda_j(V)}\int_0^\pi\cos((2i-1)x)\,\psi_j(V)^2\,dx\ \text{ if }\kappa_i'>0, \]
+```math
+B_{ji}(V)=-\frac{2i}{\lambda_j(V)}\int_0^\pi\cos(2ix)\,\psi_j(V)^2\,dx,\qquad B_{ji}'(V)=-\frac{2i}{\lambda_j(V)}\int_0^\pi\cos((2i-1)x)\,\psi_j(V)^2\,dx\ \text{ if }\kappa_i'>0,
+```
 
-and \(B'_{ji}(V)=0\) if \(\kappa_i'=0\). For \(V=V^{(N)}\) and \(i,j\le N\) these are the derivatives \(\partial_{\tilde v_i}\lambda_j^{(N)}\) and \(\partial_{\tilde v_i'}\lambda_j^{(N)}\), by first order perturbation theory. Let \(E(V)=B(V)-1\). We consider \(E(V)\) and \(B'(V)\) as operators on \(\ell^\infty(\mathbb N)\) with the norm \(\|E\|=\sup_j\sum_i|E_{ji}|\).
+and B′<sub>ji</sub>(V) = 0 if κ<sub>i</sub>′ = 0. For V = V<sup>(N)</sup> and i, j ≤ N these are the derivatives ∂<sub>ṽ<sub>i</sub></sub> λ<sub>j</sub><sup>(N)</sup> and ∂<sub>ṽ<sub>i</sub>′</sub> λ<sub>j</sub><sup>(N)</sup>, by first order perturbation theory. Let E(V) = B(V)−1. We consider E(V) and B′(V) as operators on ℓ<sup>∞</sup>(ℕ) with the norm ‖E‖ = sup<sub>j</sub> ∑<sub>i</sub> |E<sub>ji</sub>|.
 
-**Lemma A.3.** *There are \(C_0\ge1\), \(J_*\in\mathbb N\) and \(\delta_0>0\) with the following property. Let \(N\ge J\ge J_*\), \(V\in\mathcal K_0\), and \(\varepsilon\in\{-1,0,1\}^N\) with \(\varepsilon_j=0\) for \(j>J\). There are \(e,e'\in\mathbb R^N\) with \(|e_i|,|e_i'|\le C_0\), \(e_i=0\) for \(i>J\), \(e_i'=0\) for \(i>J_*\) and for \(\kappa_i'=0\), and*
+**Lemma A.3.** *There are C<sub>0</sub> ≥ 1, J<sub>\*</sub> ∈ ℕ and δ<sub>0</sub> > 0 with the following property. Let N ≥ J ≥ J<sub>\*</sub>, V ∈ 𝒦<sub>0</sub>, and ε ∈ {−1,0,1}<sup>N</sup> with ε<sub>j</sub> = 0 for j > J. There are e, e′ ∈ ℝ<sup>N</sup> with |e<sub>i</sub>|, |e<sub>i</sub>′| ≤ C<sub>0</sub>, e<sub>i</sub> = 0 for i > J, e<sub>i</sub>′ = 0 for i > J<sub>\*</sub> and for κ<sub>i</sub>′ = 0, and*
 
-\[ \Bigl|\sum_i\bigl(e_i\,\partial_{\tilde v_i}+e_i'\,\partial_{\tilde v_i'}\bigr)\lambda_j^{(N)}(v)-\varepsilon_j\Bigr|\le\tfrac1{16}\qquad\text{for all }j\le N\text{ and all }v\in\mathcal V_N\text{ with }\|V_v^{(N)}-V\|_\infty\le\delta_0. \]
+```math
+\Bigl|\sum_i\bigl(e_i\,\partial_{\tilde v_i}+e_i'\,\partial_{\tilde v_i'}\bigr)\lambda_j^{(N)}(v)-\varepsilon_j\Bigr|\le\tfrac1{16}\qquad\text{for all }j\le N\text{ and all }v\in𝒱_N\text{ with }\|V_v^{(N)}-V\|_\infty\le\delta_0.
+```
 
-*Proof.* *Properties of \(E\) and \(B'\).* The entries \(E_{ji}(V)\), \(B'_{ji}(V)\) are continuous functions of \(V\in\mathcal K_0\). By (A.3), for \(N\to\infty\), \(\sum_i(|E_{ji}(V)|+|B'_{ji}(V)|)\le C/j\) for all \(j\) and \(V\in\mathcal K_0\). For fixed \(j\) the function \(h=\psi_j^2\) satisfies \(h'(0)=h'(\pi)=0\), so \(\int\cos(kx)h\,dx=-\frac1{k^2}\int\cos(kx)h''dx\), and by the Cauchy–Schwarz inequality \(\sum_{i>X}(|E_{ji}(V)|+|B'_{ji}(V)|)\le C(j)X^{-1/2}\) for \(X\ge j\), uniformly on \(\mathcal K_0\) (for fixed \(j\) the functions \(\psi_j,\psi_j',\psi_j''\) are bounded uniformly on \(\mathcal K_0\)). Consequently
+*Proof.* *Properties of E and B′.* The entries E<sub>ji</sub>(V), B′<sub>ji</sub>(V) are continuous functions of V ∈ 𝒦<sub>0</sub>. By (A.3), for N → ∞, ∑<sub>i</sub> (|E<sub>ji</sub>(V)|+|B′<sub>ji</sub>(V)|) ≤ C/j for all j and V ∈ 𝒦<sub>0</sub>. For fixed j the function h = ψ<sub>j</sub><sup>2</sup> satisfies h′(0) = h′(π) = 0, so $`\int\cos(kx)h\,dx=-\frac1{k^2}\int\cos(kx)h''dx`$, and by the Cauchy–Schwarz inequality ∑<sub>i>X</sub> (|E<sub>ji</sub>(V)|+|B′<sub>ji</sub>(V)|) ≤ C(j)X<sup>−1/2</sup> for X ≥ j, uniformly on 𝒦<sub>0</sub> (for fixed j the functions ψ<sub>j</sub>, ψ<sub>j</sub>′, ψ<sub>j</sub>″ are bounded uniformly on 𝒦<sub>0</sub>). Consequently
 
-\[ \eta(X)=\sup_{V\in\mathcal K_0}\sup_j\sum_{i>X}\bigl(|E_{ji}(V)|+|B'_{ji}(V)|\bigr)\to0\qquad(X\to\infty): \]
+```math
+\eta(X)=\sup_{V\in𝒦_0}\sup_j\sum_{i>X}\bigl(|E_{ji}(V)|+|B'_{ji}(V)|\bigr)\to0\qquad(X\to\infty):
+```
 
-the rows \(j>Y\) contribute at most \(C/Y\), and for the finitely many rows \(j\le Y\) the tails are uniformly small. It follows also that \(E\) and \(B'\) are continuous functions of \(V\in\mathcal K_0\) in the norm of operators.
+the rows j > Y contribute at most C/Y, and for the finitely many rows j ≤ Y the tails are uniformly small. It follows also that E and B′ are continuous functions of V ∈ 𝒦<sub>0</sub> in the norm of operators.
 
-*A lower bound for the transposed operators.* Let \((E^{\mathsf T}c)_i=\sum_jc_jE_{ji}\) and \((B'^{\mathsf T}c)_i=\sum_jc_jB'_{ji}\) for \(c\in\ell^1(\mathbb N)\). We claim that there is \(C_1\) such that
+*A lower bound for the transposed operators.* Let (E<sup>𝖳</sup> c)<sub>i</sub> = ∑<sub>j</sub> c<sub>j</sub> E<sub>ji</sub> and (B′<sup>𝖳</sup> c)<sub>i</sub> = ∑<sub>j</sub> c<sub>j</sub> B′<sub>ji</sub> for c ∈ ℓ<sup>1</sup>(ℕ). We claim that there is C<sub>1</sub> such that
 
-\[ \|c\|_{\ell^1}\le C_1\bigl(\|c+E(V)^{\mathsf T}c\|_{\ell^1}+\|B'(V)^{\mathsf T}c\|_{\ell^1}\bigr)\qquad(c\in\ell^1,\ V\in\mathcal K_0). \tag{A.4}\]
+```math
+\|c\|_{\ell^1}\le C_1\bigl(\|c+E(V)^{𝖳}c\|_{\ell^1}+\|B'(V)^{𝖳}c\|_{\ell^1}\bigr)\qquad(c\in\ell^1,\ V\in𝒦_0).\qquad\text{(A.4)}
+```
 
-Otherwise there are \(V_n\in\mathcal K_0\) and \(c^{(n)}\) with \(\|c^{(n)}\|_{\ell^1}=1\), for which the bracket tends to \(0\). We may assume \(V_n\to V\in\mathcal K_0\); by the continuity of \(E,B'\) the bracket with \(V\) in place of \(V_n\) tends to \(0\), too. The operator \(E(V)^{\mathsf T}\) on \(\ell^1\) is compact, as the limit in norm of the operators of finite rank which one gets by omitting the rows \(j>Y\) of \(E\). So for a subsequence \(E(V)^{\mathsf T}c^{(n)}\) converges, and then \(c^{(n)}\) converges to some \(c\) with \(\|c\|_{\ell^1}=1\), \(c+E(V)^{\mathsf T}c=0\), \(B'(V)^{\mathsf T}c=0\). This means \(\int_0^\pi\cos(2ix)h\,dx=0\) for all \(i\), and \(\int_0^\pi\cos((2i-1)x)h\,dx=0\) if \(\kappa_i'>0\), for \(h=\sum_jc_j\lambda_j^{-1}\psi_j^2\). As \(\lambda_j\ge j/C\), (ND) gives \(c=0\), a contradiction.
+Otherwise there are V<sub>n</sub> ∈ 𝒦<sub>0</sub> and c<sup>(n)</sup> with ‖c<sup>(n)</sup>‖<sub>ℓ<sup>1</sup></sub> = 1, for which the bracket tends to 0. We may assume V<sub>n</sub> → V ∈ 𝒦<sub>0</sub>; by the continuity of E, B′ the bracket with V in place of V<sub>n</sub> tends to 0, too. The operator E(V)<sup>𝖳</sup> on ℓ<sup>1</sup> is compact, as the limit in norm of the operators of finite rank which one gets by omitting the rows j > Y of E. So for a subsequence E(V)<sup>𝖳</sup> c<sup>(n)</sup> converges, and then c<sup>(n)</sup> converges to some c with ‖c‖<sub>ℓ<sup>1</sup></sub> = 1, c + E(V)<sup>𝖳</sup> c = 0, B′(V)<sup>𝖳</sup> c = 0. This means ∫<sub>0</sub><sup>π</sup> cos(2ix)h dx = 0 for all i, and ∫<sub>0</sub><sup>π</sup> cos((2i−1)x)h dx = 0 if κ<sub>i</sub>′ > 0, for h = ∑<sub>j</sub> c<sub>j</sub> λ<sub>j</sub><sup>−1</sup>ψ<sub>j</sub><sup>2</sup>. As λ<sub>j</sub> ≥ j/C, (ND) gives c = 0, a contradiction.
 
-*Solution of a linear equation.* Let \(V\in\mathcal K_0\) and \(r\in\ell^\infty\). By (A.4) \((c+E^{\mathsf T}c,B'^{\mathsf T}c)\mapsto\sum_jr_jc_j\) is a well defined linear functional on a subspace of \(\ell^1\oplus\ell^1\), with a norm \(\le C_1\|r\|_\infty\). We extend it to \(\ell^1\oplus\ell^1\) with the same norm (Hahn–Banach). The extension is given by a pair \((\hat e,\hat e')\) of bounded sequences with \(\|\hat e\|_\infty,\|\hat e'\|_\infty\le C_1\|r\|_\infty\). Inserting the unit vectors \(c=\mathbf e_j\) we find
+*Solution of a linear equation.* Let V ∈ 𝒦<sub>0</sub> and r ∈ ℓ<sup>∞</sup>. By (A.4) (c + E<sup>𝖳</sup> c,B′<sup>𝖳</sup> c) ↦ ∑<sub>j</sub> r<sub>j</sub> c<sub>j</sub> is a well defined linear functional on a subspace of ℓ<sup>1</sup>⊕ℓ<sup>1</sup>, with a norm ≤ C<sub>1</sub>‖r‖<sub>∞</sub>. We extend it to ℓ<sup>1</sup>⊕ℓ<sup>1</sup> with the same norm (Hahn–Banach). The extension is given by a pair (ê,ê′) of bounded sequences with ‖ê‖<sub>∞</sub>, ‖ê′‖<sub>∞</sub> ≤ C<sub>1</sub>‖r‖<sub>∞</sub>. Inserting the unit vectors c = 𝐞<sub>j</sub> we find
 
-\[ \hat e_j+(E(V)\hat e)_j+(B'(V)\hat e')_j=r_j\qquad(j\ge1). \tag{A.5}\]
+```math
+\hat e_j+(E(V)\hat e)_j+(B'(V)\hat e')_j=r_j\qquad(j\ge1).\qquad\text{(A.5)}
+```
 
-*Choice of \(e\), \(e'\).* Let \(\hat e,\hat e'\) be the solution of (A.5) for \(r=\varepsilon\). Let \(e_i=\hat e_i\) for \(i\le J\), \(e_i'=\hat e_i'\) for \(i\le J_*\) with \(\kappa_i'>0\), and \(e_i,e_i'=0\) otherwise. Put \(z_j=\sum_i(B_{ji}(V)e_i+B'_{ji}(V)e'_i)=e_j+(E(V)e)_j+(B'(V)e')_j\). For \(j\le J\) we have \(|z_j-\varepsilon_j|\le2C_1\sup_{X\ge J_*}\eta(X)\) by (A.5), and for \(j>J\) \(|z_j|\le C_1C/J\). Both are at most \(\frac1{32}\), if \(J_*\) is large. If \(V'\in\mathcal K_0\) and \(\|V'-V\|_\infty\le\delta_0\), we may replace \(V\) by \(V'\) in \(z_j\) with an error of at most \(C_1(\|E(V')-E(V)\|+\|B'(V')-B'(V)\|)\le\frac1{32}\), if \(\delta_0\) is small (uniform continuity). So the assertion holds with \(C_0=C_1\). ∎
+*Choice of e, e′.* Let ê, ê′ be the solution of (A.5) for r = ε. Let e<sub>i</sub> = ê<sub>i</sub> for i ≤ J, e<sub>i</sub>′ = ê<sub>i</sub>′ for i ≤ J<sub>\*</sub> with κ<sub>i</sub>′ > 0, and e<sub>i</sub>, e<sub>i</sub>′ = 0 otherwise. Put $`z_j=\sum_i(B_{ji}(V)e_i+B'_{ji}(V)e'_i)=e_j+(E(V)e)_j+(B'(V)e')_j`$. For j ≤ J we have |z<sub>j</sub>−ε<sub>j</sub>| ≤ 2C<sub>1</sub> sup<sub>X≥J<sub>\*</sub></sub> η(X) by (A.5), and for j > J |z<sub>j</sub>| ≤ C<sub>1</sub>C/J. Both are at most 1/32, if J<sub>\*</sub> is large. If V′ ∈ 𝒦<sub>0</sub> and ‖V′−V‖<sub>∞</sub> ≤ δ<sub>0</sub>, we may replace V by V′ in z<sub>j</sub> with an error of at most C<sub>1</sub>(‖E(V′)−E(V)‖+‖B′(V′)−B′(V)‖) ≤ 1/32, if δ<sub>0</sub> is small (uniform continuity). So the assertion holds with C<sub>0</sub> = C<sub>1</sub>. ∎
 
 ### A.4 The changes in Sections 3 to 6
 
-We enlarge \(C_0\) such that also \(|\lambda_j-j|\le C_0/j\) and \(\sum_i(\sup|\partial_{\tilde v_i}\lambda_j|+\sup|\partial_{\tilde v_i'}\lambda_j|)\le C_0\) for all \(j\le N\).
+We enlarge C<sub>0</sub> such that also |λ<sub>j</sub>−j| ≤ C<sub>0</sub>/j and ∑<sub>i</sub> (sup|∂<sub>ṽ<sub>i</sub></sub> λ<sub>j</sub>|+sup|∂<sub>ṽ<sub>i</sub>′</sub> λ<sub>j</sub>|) ≤ C<sub>0</sub> for all j ≤ N.
 
-*Section 3.* We call \(\gamma\) fast if \(|p(\gamma)|\ge2C_0|\gamma|\). Then \(|D_\gamma-p(\gamma)|\le C_0|\gamma|\le\frac12|p(\gamma)|\) for fast \(\gamma\), so (3.1) holds. Let \(A=2C_0+6\) and \(w_\gamma(t)=(e^{-At}\rho)^{|\gamma|-2}e^{t|p(\gamma)|/4}\). Then (3.7) holds: with \(\tau=t-s\) and \(|\gamma|-2\ge\frac12|\gamma|\) the exponent is at most \(-(C_0+3)\tau|\gamma|+\frac12C_0\tau|\gamma|\) if \(\gamma\) is not fast, and for fast \(\gamma\) the norm of the exponential is at most \(e^{-\tau|p(\gamma)|/2}(1+C_0\tau|\gamma|)\), so that the exponent is at most \(-(C_0+3)\tau|\gamma|-\frac14\tau|p(\gamma)|+C_0\tau|\gamma|\). The rest of Section 3 does not change. So Proposition 3.1 holds with \(e^{-A}\) and \(e^{-A-1}\) in place of \(e^{-6}\) and \(e^{-7}\).
+*Section 3.* We call γ fast if |p(γ)| ≥ 2C<sub>0</sub>|γ|. Then |D<sub>γ</sub>−p(γ)| ≤ C<sub>0</sub>|γ| ≤ ½|p(γ)| for fast γ, so (3.1) holds. Let A = 2C<sub>0</sub>+6 and w<sub>γ</sub>(t) = (e<sup>−At</sup> ρ)<sup>|γ|−2</sup> e<sup>t|p(γ)|/4</sup>. Then (3.7) holds: with τ = t−s and |γ|−2 ≥ ½|γ| the exponent is at most −(C<sub>0</sub>+3)τ|γ|+½C<sub>0</sub>τ|γ| if γ is not fast, and for fast γ the norm of the exponential is at most e<sup>−τ|p(γ)|/2</sup>(1+C<sub>0</sub>τ|γ|), so that the exponent is at most −(C<sub>0</sub>+3)τ|γ|−¼τ|p(γ)|+C<sub>0</sub>τ|γ|. The rest of Section 3 does not change. So Proposition 3.1 holds with e<sup>−A</sup> and e<sup>−A−1</sup> in place of e<sup>−6</sup> and e<sup>−7</sup>.
 
-*Section 4.* In Theorem 2 we allow that there are more parameters than modes: let \(\Lambda'\) be a finite set disjoint from \(\Lambda\), \(B_0=\prod_{i\in\Lambda\cup\Lambda'}[v_i^0-\tau_i,v_i^0+\tau_i]\), \(0<\tau_i\le2^{-m_0}\). The boxes of generation \(n\) are defined as before, the sums over the derivatives \(\partial_{v_i}\) are extended over \(i\in\Lambda\cup\Lambda'\), and (4.9) is assumed for \(j\in\Lambda\). We replace (H1) by the following condition with a constant \(C_0\ge1\).
+*Section 4.* In Theorem 2 we allow that there are more parameters than modes: let Λ′ be a finite set disjoint from Λ, B<sub>0</sub> = ∏<sub>i∈Λ∪Λ′</sub> [v<sub>i</sub><sup>0</sup>−τ<sub>i</sub>,v<sub>i</sub><sup>0</sup>+τ<sub>i</sub>], 0 < τ<sub>i</sub> ≤ 2<sup>−m<sub>0</sub></sup>. The boxes of generation n are defined as before, the sums over the derivatives ∂<sub>v<sub>i</sub></sub> are extended over i ∈ Λ∪Λ′, and (4.9) is assumed for j ∈ Λ. We replace (H1) by the following condition with a constant C<sub>0</sub> ≥ 1.
 
-* **(H1′)** For all \(j\in\Lambda\) \(|\omega_j^{(0)}(v)-j|\le C_0/j\) and \(\sum_i\sup_{B_0}|\partial_{v_i}\omega_j^{(0)}|\le C_0\). There is \(\Lambda'_*\subset\Lambda'\) with at most \(J_0\) elements and with \(\tau_i\ge\frac122^{-m_0}\) for \(i\in\Lambda_*'\), such that for every \(n\ge0\) and every \(\varepsilon\in\{-1,0,1\}^\Lambda\) with \(\varepsilon_j=0\) for \(j>J_n\) there is \(e\in\mathbb R^{\Lambda\cup\Lambda'}\) with \(|e_i|\le C_0\), \(e_i=0\) for all \(i\in\Lambda\) with \(i>J_n\) and for all \(i\in\Lambda'\setminus\Lambda_*'\), and \(|\sum_ie_i\partial_{v_i}\omega_j^{(0)}(v)-\varepsilon_j|\le\frac1{16}\) for all \(j\in\Lambda\), \(v\in B_0\).
+* **(H1′)** For all j ∈ Λ |ω<sub>j</sub><sup>(0)</sup>(v)−j| ≤ C<sub>0</sub>/j and ∑<sub>i</sub> sup<sub>B<sub>0</sub></sub> |∂<sub>v<sub>i</sub></sub> ω<sub>j</sub><sup>(0)</sup>| ≤ C<sub>0</sub>. There is Λ′<sub>\*</sub> ⊂ Λ′ with at most J<sub>0</sub> elements and with $`\tau_i\ge\frac122^{-m_0}`$ for i ∈ Λ<sub>\*</sub>′, such that for every n ≥ 0 and every ε ∈ {−1,0,1}<sup>Λ</sup> with ε<sub>j</sub> = 0 for j > J<sub>n</sub> there is e ∈ ℝ<sup>Λ∪Λ′</sup> with |e<sub>i</sub>| ≤ C<sub>0</sub>, e<sub>i</sub> = 0 for all i ∈ Λ with i > J<sub>n</sub> and for all i ∈ Λ′∖Λ<sub>\*</sub>′, and |∑<sub>i</sub> e<sub>i</sub> ∂<sub>v<sub>i</sub></sub> ω<sub>j</sub><sup>(0)</sup>(v) − ε<sub>j</sub>| ≤ 1/16 for all j ∈ Λ, v ∈ B<sub>0</sub>.
 
-*Then Theorem 2 holds with \(m_*\) depending on \(c'\) and \(C_0\), and with the bound \(2^{-0.9m_n}\) in (d).* The condition (4.10) is replaced by
+*Then Theorem 2 holds with m<sub>\*</sub> depending on c′ and C<sub>0</sub>, and with the bound 2<sup>−0.9m<sub>n</sub></sup> in (d).* The condition (4.10) is replaced by
 
-\[ |\omega_j-j|\le\frac{2C_0}j,\qquad\sum_i\sup_{B_n}\bigl|\partial_{v_i}(\omega_j-\omega_j^{(0)})\bigr|\le\frac1{16C_0}\qquad(j\in\Lambda), \tag{A.6}\]
+```math
+|\omega_j-j|\le\frac{2C_0}j,\qquad\sum_i\sup_{B_n}\bigl|\partial_{v_i}(\omega_j-\omega_j^{(0)})\bigr|\le\frac1{16C_0}\qquad(j\in\Lambda),\qquad\text{(A.6)}
+```
 
-which is preserved in the iteration by (4.16) for \(m_0\) large. (H1) and (4.10) were used only in the proof of Lemma 4.6, which changes as follows.
+which is preserved in the iteration by (4.16) for m<sub>0</sub> large. (H1) and (4.10) were used only in the proof of Lemma 4.6, which changes as follows.
 
-(a) If \(c_{\rm low}=0\), then \(|D_l|\ge1-4C_0/J_0\ge\frac12\) for \(m_0\) large (here the decay of \(\omega_j-j\) is used, too). In (4.11) and in the estimate of the norm \(\frac98(K_n+2)\) becomes \(2C_0(K_n+2)\), which is irrelevant for \(m_0\) large.
+(a) If c<sub>low</sub> = 0, then |D<sub>l</sub>| ≥ 1−4C<sub>0</sub>/J<sub>0</sub> ≥ ½ for m<sub>0</sub> large (here the decay of ω<sub>j</sub>−j is used, too). In (4.11) and in the estimate of the norm $`\frac98(K_n+2)`$ becomes 2C<sub>0</sub>(K<sub>n</sub>+2), which is irrelevant for m<sub>0</sub> large.
 
-(b) Let \(\varepsilon_j=\operatorname{sgn}l_j\) for \(j\le J_n\), \(\varepsilon_j=0\) for \(j>J_n\), and let \(e\) be the vector in (H1′). By (A.6) \(\frac d{dt}D_l(w+te)\ge|c_{\rm low}|-(\frac1{16}+\frac1{16})(|c_{\rm low}|+2)\ge\frac12|c_{\rm low}|\). The faces of \(B_n\) through which the direction \(e\) enters are orthogonal to the axes \(i\) with \(e_i\ne0\); these are at most \(2J_n\) axes, \(|e\cdot\nu|=|e_i|\le C_0\) there, and the corresponding sides of \(B_n\) have at least the length \(2^{-m_n}\). So the conditional probability is at most \(2C_0J_n2^{m_n}\cdot4\chi\) instead of \(4\cdot2^{m_n}\chi\).
+(b) Let ε<sub>j</sub> = sgn l<sub>j</sub> for j ≤ J<sub>n</sub>, ε<sub>j</sub> = 0 for j > J<sub>n</sub>, and let e be the vector in (H1′). By (A.6) $`\frac d{dt}D_l(w+te)\ge|c_{\rm low}|-(\frac1{16}+\frac1{16})(|c_{\rm low}|+2)\ge\frac12|c_{\rm low}|`$. The faces of B<sub>n</sub> through which the direction e enters are orthogonal to the axes i with e<sub>i</sub> ≠ 0; these are at most 2J<sub>n</sub> axes, |e·ν| = |e<sub>i</sub>| ≤ C<sub>0</sub> there, and the corresponding sides of B<sub>n</sub> have at least the length 2<sup>−m<sub>n</sub></sup>. So the conditional probability is at most 2C<sub>0</sub>J<sub>n</sub> 2<sup>m<sub>n</sub></sup>·4χ instead of 4·2<sup>m<sub>n</sub></sup> χ.
 
-(c) \(|D_l-D_\infty|\le4C_0/\underline a(l)\). If \(\underline a(l)>1/\psi\), then \(|D_\infty(v)|<2\chi_n+4C_0\psi\le5C_0\psi\), and the conditional probability in (c) is at most \(8C_0J_n2^{m_n}(5C_0\psi+2\psi^{-1}\chi_n)\le CJ_n2^{-0.95m_n}\le2^{-0.94m_n}\), as \(J_n\le2^{0.001m_n}\).
+(c) |D<sub>l</sub>−D<sub>∞</sub>| ≤ 4C<sub>0</sub>/a̲(l). If a̲(l) > 1/ψ, then |D<sub>∞</sub>(v)| < 2χ<sub>n</sub>+4C<sub>0</sub>ψ ≤ 5C<sub>0</sub>ψ, and the conditional probability in (c) is at most $`8C_0J_n2^{m_n}(5C_0\psi+2\psi^{-1}\chi_n)\le CJ_n2^{-0.95m_n}\le2^{-0.94m_n}`$, as J<sub>n</sub> ≤ 2<sup>0.001m<sub>n</sub></sup>.
 
-In Section 4.8 we now have \(\mathbb E(S_1\mid\mathfrak F_n)\le4\cdot2^{-0.94m_n}\), and Markov's inequality gives the same bound \(2^{-0.7m_n}\), since \(0.105-0.94+0.04<-0.7\). The probability in (d) is at most \(8C_0J_n2^{m_n}\cdot2\cdot2^{-2m_n}\le2^{-0.9m_n}\). Nothing else changes in Section 4.
+In Section 4.8 we now have 𝔼(S<sub>1</sub> | 𝔉<sub>n</sub>) ≤ 4·2<sup>−0.94m<sub>n</sub></sup>, and Markov's inequality gives the same bound 2<sup>−0.7m<sub>n</sub></sup>, since 0.105−0.94+0.04 < −0.7. The probability in (d) is at most 8C<sub>0</sub>J<sub>n</sub> 2<sup>m<sub>n</sub></sup>·2·2<sup>−2m<sub>n</sub></sup> ≤ 2<sup>−0.9m<sub>n</sub></sup>. Nothing else changes in Section 4.
 
-*Sections 5 and 6.* We take \(\rho=e^Ar_0\) and only \(N\ge J_*\). The modes are \(\Lambda=\{1,\dots,N\}\) with the parameters \(\tilde v_i\); \(\Lambda'\) is the set of the \(i\le N\) with \(\kappa_i'>0\), considered as different from the elements of \(\Lambda\), with the parameters \(\tilde v_i'\); \(\Lambda_*'\) consists of the \(i\in\Lambda'\) with \(i\le J_*\). The boxes \(B_0\) are defined as in Section 5.1, for the parameters \(\tilde v_i'\) in the same way as for the \(\tilde v_i\). If \(m_0\) is large, then \(J_0\ge J_*+1\), and \(\kappa_i'/(2i)>2^{-m_0}\) for the finitely many \(i\in\Lambda_*'\), so that \(\tau_i\ge\frac122^{-m_0}\) for these \(i\); and for two points \(v,v^*\) of \(B_0\) we have
+*Sections 5 and 6.* We take ρ = e<sup>A</sup> r<sub>0</sub> and only N ≥ J<sub>\*</sub>. The modes are Λ = {1,…,N} with the parameters ṽ<sub>i</sub>; Λ′ is the set of the i ≤ N with κ<sub>i</sub>′ > 0, considered as different from the elements of Λ, with the parameters ṽ<sub>i</sub>′; Λ<sub>\*</sub>′ consists of the i ∈ Λ′ with i ≤ J<sub>\*</sub>. The boxes B<sub>0</sub> are defined as in Section 5.1, for the parameters ṽ<sub>i</sub>′ in the same way as for the ṽ<sub>i</sub>. If m<sub>0</sub> is large, then J<sub>0</sub> ≥ J<sub>\*</sub> + 1, and κ<sub>i</sub>′/(2i) > 2<sup>−m<sub>0</sub></sup> for the finitely many i ∈ Λ<sub>\*</sub>′, so that $`\tau_i\ge\frac122^{-m_0}`$ for these i; and for two points v, v<sup>\*</sup> of B<sub>0</sub> we have
 
-\[ \|V_v-V_{v^*}\|_\infty\le2\sum_i\bigl(\min(2\kappa_i,4i2^{-m_0})+\min(2\kappa_i',4i2^{-m_0})\bigr)\le\delta_0. \]
+```math
+\|V_v-V_{v^*}\|_\infty\le2\sum_i\bigl(\min(2\kappa_i,4i2^{-m_0})+\min(2\kappa_i',4i2^{-m_0})\bigr)\le\delta_0.
+```
 
-So by (A.3) and Lemma A.3 with \(J=\min(\lfloor J_n\rfloor,N)\) the frequencies \(\omega_j^{(0)}=\lambda_j^{(N)}\) satisfy (H1′) on every box \(B_0\). In Section 5.2 the numbers \(n_i\) are chosen with \(2^{-0.9m_{n_i}}\le2^{-i}|\mu|\). In Section 6.1 the sign of \(\psi_j\) is fixed by \(\psi_j'(0)>0\); \(\psi_j^{(N)}\to\psi_j\) uniformly also in this case. The smallness of the potential was not used elsewhere, and the proofs of Lemma 7.1 and of the corollaries do not change. This proves Theorem 3. ∎
+So by (A.3) and Lemma A.3 with J = min(⌊J<sub>n</sub>⌋,N) the frequencies ω<sub>j</sub><sup>(0)</sup> = λ<sub>j</sub><sup>(N)</sup> satisfy (H1′) on every box B<sub>0</sub>. In Section 5.2 the numbers n<sub>i</sub> are chosen with 2<sup>−0.9m<sub>n<sub>i</sub></sub></sup> ≤ 2<sup>−i</sup>|μ|. In Section 6.1 the sign of ψ<sub>j</sub> is fixed by ψ<sub>j</sub>′(0) > 0; ψ<sub>j</sub><sup>(N)</sup> → ψ<sub>j</sub> uniformly also in this case. The smallness of the potential was not used elsewhere, and the proofs of Lemma 7.1 and of the corollaries do not change. This proves Theorem 3. ∎
 
-*Remarks.* 1. For small potentials and \(\kappa_i'=0\) (ND) holds without symmetry: \(\|E(V)\|\le\frac1{16}\) by Lemma 2.1(a), so \(1+E^{\mathsf T}\) is injective on \(\ell^1\), and this is (ND); so Theorem 1 is a special case of Theorem 3, except for the dependence of the constants.
+*Remarks.* 1. For small potentials and κ<sub>i</sub>′ = 0 (ND) holds without symmetry: ‖E(V)‖ ≤ 1/16 by Lemma 2.1(a), so 1+E<sup>𝖳</sup> is injective on ℓ<sup>1</sup>, and this is (ND); so Theorem 1 is a special case of Theorem 3, except for the dependence of the constants.
 
-2. *If only the even coefficients are random, (ND) can fail for large potentials which are not symmetric.* Let \(a\ne b\) be odd positive integers, \(\alpha=\frac{a\pi}2\), \(\beta=\frac{b\pi}2\), and \(V=\mathfrak m+t\cos x\) with \(\mathfrak m\in\mathbb R\), \(t=\frac12\alpha\beta\); for instance \(t=\frac38\pi^2\). *There is a function \(f\ne0\), \(f=-2\sum_{i\ge1}w_i\cos2ix\) with \(\sum_i|w_i|<\infty\), such that \(\int_0^\pi f\,\psi_j(V)^2dx=0\) for all \(j\).* So all eigenvalues of \(-\partial_x^2+V\) are stationary in the direction \(f\). For the proof let
+2. *If only the even coefficients are random, (ND) can fail for large potentials which are not symmetric.* Let a ≠ b be odd positive integers, α = aπ/2, β = bπ/2, and V = 𝔪 + t cos x with 𝔪 ∈ ℝ, t = ½αβ; for instance t = ⅜π<sup>2</sup>. *There is a function f ≠ 0, f = −2 ∑<sub>i≥1</sub> w<sub>i</sub> cos 2ix with ∑<sub>i</sub> |w<sub>i</sub>| < ∞, such that ∫<sub>0</sub><sup>π</sup> f ψ<sub>j</sub>(V)<sup>2</sup>dx = 0 for all j.* So all eigenvalues of −∂<sub>x</sub><sup>2</sup>+V are stationary in the direction f. For the proof let
 
-\[ \Phi(x,y)=\cos(\alpha\mathsf p+\beta\mathsf r)-\cos(\beta\mathsf p+\alpha\mathsf r),\qquad\mathsf p=\cos\tfrac{x+y}2,\ \mathsf r=\cos\tfrac{x-y}2 . \]
+```math
+\Phi(x,y)=\cos(\alpha𝗉+\beta𝗋)-\cos(\beta𝗉+\alpha𝗋),\qquad𝗉=\cos\tfrac{x+y}2,\ 𝗋=\cos\tfrac{x-y}2 .
+```
 
-In the variables \(\xi=\frac{x+y}2\), \(\eta=\frac{x-y}2\) we have \(\partial_x^2-\partial_y^2=\partial_\xi\partial_\eta\) and \(\Phi_{\xi\eta}=\sin\xi\sin\eta\,\Phi_{\mathsf p\mathsf r}=-\alpha\beta\sin\xi\sin\eta\,\Phi=t(\cos x-\cos y)\Phi\). So \(\Phi_{xx}-\Phi_{yy}=(V(x)-V(y))\Phi\), and \(\Phi=0\) for \(y=0\) (where \(\mathsf p=\mathsf r\)) and for \(x=\pi\) (where \(\mathsf p=-\mathsf r\)). The function \(\psi_j(x)\psi_j(y)\) has the same three properties. By Green's formula for these two functions in the triangle \(0<y<x<\pi\) only the diagonal contributes, and \(\int_0^\pi(f\psi_j^2-\Phi(x,x)(\psi_j^2)')dx=0\) with \(f(x)=\frac d{dx}\Phi(x,x)\); hence \(\int_0^\pi f\psi_j^2dx=0\). As \(\cos\alpha=\cos\beta=0\), \(\Phi(x,x)=\sin\alpha\sin(\beta\cos x)-\sin\beta\sin(\alpha\cos x)\). This function is smooth, not constant, vanishes at \(0\) and \(\pi\), and is odd with respect to \(x=\frac\pi2\). So \(f\) is smooth, \(f\ne0\), \(f\) has the mean value \(0\) and is even with respect to \(x=\frac\pi2\), and \(|w_i|\le Ci^{-2}\) after two integrations by parts. This proves the assertion. Now let \(\mathfrak m\) be so large that the operator is positive, \(V_1=V\), \(\kappa_i'=0\) for all \(i\), and consider the point \(v=0\). The bounded sequence \(\tilde w_i=w_i/(2i)\) satisfies \(\tilde w+E(V)\tilde w=0\), \(\tilde w\ne0\). As \(E(V)^{\mathsf T}\) is compact on \(\ell^1\), \(1+E(V)^{\mathsf T}\) has the index \(0\); its adjoint \(1+E(V)\) on \(\ell^\infty\) is not injective, so \(1+E(V)^{\mathsf T}\) is not surjective, and hence, because of the index \(0\), not injective. An element \(c\ne0\) of its kernel gives, with \(c_j/\lambda_j\) in place of \(c_j\), a violation of (ND). So Theorem 3 does not cover all \(V_1\), if only the even coefficients are random.
+In the variables $`\xi=\frac{x+y}2`$, $`\eta=\frac{x-y}2`$ we have ∂<sub>x</sub><sup>2</sup>−∂<sub>y</sub><sup>2</sup> = ∂<sub>ξ</sub> ∂<sub>η</sub> and Φ<sub>ξη</sub> = sin ξ sin η Φ<sub>𝗉𝗋</sub> = −αβ sin ξ sin η Φ = t(cos x − cos y)Φ. So Φ<sub>xx</sub>−Φ<sub>yy</sub> = (V(x)−V(y))Φ, and Φ = 0 for y = 0 (where 𝗉 = 𝗋) and for x = π (where 𝗉 = −𝗋). The function ψ<sub>j</sub>(x)ψ<sub>j</sub>(y) has the same three properties. By Green's formula for these two functions in the triangle 0 < y < x < π only the diagonal contributes, and ∫<sub>0</sub><sup>π</sup> (fψ<sub>j</sub><sup>2</sup>−Φ(x,x)(ψ<sub>j</sub><sup>2</sup>)′)dx = 0 with $`f(x)=\frac d{dx}\Phi(x,x)`$; hence ∫<sub>0</sub><sup>π</sup> fψ<sub>j</sub><sup>2</sup>dx = 0. As cos α = cos β = 0, Φ(x,x) = sin α sin(β cos x) − sin β sin(α cos x). This function is smooth, not constant, vanishes at 0 and π, and is odd with respect to x = π/2. So f is smooth, f ≠ 0, f has the mean value 0 and is even with respect to x = π/2, and |w<sub>i</sub>| ≤ Ci<sup>−2</sup> after two integrations by parts. This proves the assertion. Now let 𝔪 be so large that the operator is positive, V<sub>1</sub> = V, κ<sub>i</sub>′ = 0 for all i, and consider the point v = 0. The bounded sequence w̃<sub>i</sub> = w<sub>i</sub>/(2i) satisfies w̃+E(V)w̃ = 0, w̃ ≠ 0. As E(V)<sup>𝖳</sup> is compact on ℓ<sup>1</sup>, 1+E(V)<sup>𝖳</sup> has the index 0; its adjoint 1+E(V) on ℓ<sup>∞</sup> is not injective, so 1+E(V)<sup>𝖳</sup> is not surjective, and hence, because of the index 0, not injective. An element c ≠ 0 of its kernel gives, with c<sub>j</sub>/λ<sub>j</sub> in place of c<sub>j</sub>, a violation of (ND). So Theorem 3 does not cover all V<sub>1</sub>, if only the even coefficients are random.
 
-3. *Almost every potential.* In the situation of Remark 2 the exceptional points form a null set: *for every real valued \(V_1\in L^\infty(0,\pi)\) the set \(\mathcal Z\) of all \(v\in\mathcal V\), for which there is a \(c\in\ell^1\), \(c\ne0\), such that \(\sum_jc_j\psi_j(V_v)^2\) is orthogonal to \(\cos2ix\) for all \(i\ge1\), is closed, and \(\mathbb P(\mathcal Z)=0\).* This is proved in the addendum to [B] (file `ADDENDUM-NLS-RANDOM-POTENTIAL.md`, Prop. 4 there): \(\mathcal Z\) is the set of the zeros of a function which is real analytic in finitely many of the \(v_i\), and there is a (large, harmonic) symmetric function \(S\) such that this function does not vanish at \(V_1+S\). It has the following consequence. *Let (P) hold, \(p_{\max}\ge2\) and \(M\ge2\cdot10^6(K+1)\). For every \(\eta>0\) there are \(C_\eta\) and \(\mu_\eta>0\) such that for \(0<|\mu|\le\mu_\eta\) the assertions (i)–(vi) of Theorem 1 with \(C=C_\eta\) hold for the potentials (A.1), for all \(v\) in a set of probability at least \(1-\eta-C_\eta|\mu|^{1/100}\). The assertions of Corollary 1 (with \(C\) depending on \(v\)) and of Corollary 2(b) hold for almost every \(v\in\mathcal V\).* (In (vi) the map \(\Xi\) may depend also on \(\eta\), because \(C_0\) depends on \(\eta\); it does not depend on \((I_j)\). This can be avoided: Section 3 uses only the bounds for \(\lambda_j-j\) and for the derivatives of \(\lambda_j\), which hold on all of \(\mathcal K_0\) by Lemma A.2. With a separate constant for these bounds in the definition of "fast" the map \(\Xi\) does not depend on \(\eta\).) For the proof let \(\mathcal V_\eta\subset\mathcal V\setminus\mathcal Z\) be compact with \(\mathbb P(\mathcal V_\eta)\ge1-\eta\). The implication in (ND) is true at all points of \(\mathcal V_\eta\). So Lemma A.3 holds for all \(V\in\{V_v:v\in\mathcal V_\eta\}\), with constants which depend on \(\eta\), because (ND) was used only for the limit \(V\) in the proof of (A.4). In Section 5 we use only those boxes \(B_0\) which contain the first \(N\) coordinates \((v^*_i,v'^*_i)_{i\le N}\) of a point \(v^*\in\mathcal V_\eta\), and we take \(m_0\) and \(N\) so large that \(\|V^{(N)}_v-V_{v^*}\|_\infty\le\delta_0\) for all \(v\) in such a box; then (H1′) holds on it. These boxes contain the first \(N\) coordinates of all points of \(\mathcal V_\eta\), and we get \(\mathbb P(\mathcal V_\eta\setminus\mathcal G_N)\le C_\eta|\mu|^{1/100}\) for all large \(N\), if \(\mathcal G_N\) is considered as a subset of \(\mathcal V\). A point of \(\mathcal V_\eta\) which does not belong to the set \(\mathcal G\) of Section 6.1 belongs to \(\mathcal V_\eta\setminus\mathcal G_N\) for all large \(N\). So \(\mathbb P(\mathcal V_\eta\setminus\mathcal G)\le C_\eta|\mu|^{1/100}\) by Fatou's lemma. For the corollaries the Borel–Cantelli lemma is applied on \(\mathcal V_\eta\), \(\eta=\frac12,\frac13,\dots\). ∎
+3. *Almost every potential.* In the situation of Remark 2 the exceptional points form a null set: *for every real valued V<sub>1</sub> ∈ L<sup>∞</sup>(0,π) the set 𝒵 of all v ∈ 𝒱, for which there is a c ∈ ℓ<sup>1</sup>, c ≠ 0, such that ∑<sub>j</sub> c<sub>j</sub> ψ<sub>j</sub>(V<sub>v</sub>)<sup>2</sup> is orthogonal to cos 2ix for all i ≥ 1, is closed, and ℙ(𝒵) = 0.* This is proved in the addendum to [B] (file `ADDENDUM-NLS-RANDOM-POTENTIAL.md`, Prop. 4 there): 𝒵 is the set of the zeros of a function which is real analytic in finitely many of the v<sub>i</sub>, and there is a (large, harmonic) symmetric function S such that this function does not vanish at V<sub>1</sub>+S. It has the following consequence. *Let (P) hold, p<sub>max</sub> ≥ 2 and M ≥ 2·10<sup>6</sup>(K+1). For every η > 0 there are C<sub>η</sub> and μ<sub>η</sub> > 0 such that for 0 < |μ| ≤ μ<sub>η</sub> the assertions (i)–(vi) of Theorem 1 with C = C<sub>η</sub> hold for the potentials (A.1), for all v in a set of probability at least 1−η−C<sub>η</sub>|μ|<sup>1/100</sup>. The assertions of Corollary 1 (with C depending on v) and of Corollary 2(b) hold for almost every v ∈ 𝒱.* (In (vi) the map Ξ may depend also on η, because C<sub>0</sub> depends on η; it does not depend on (I<sub>j</sub>). This can be avoided: Section 3 uses only the bounds for λ<sub>j</sub>−j and for the derivatives of λ<sub>j</sub>, which hold on all of 𝒦<sub>0</sub> by Lemma A.2. With a separate constant for these bounds in the definition of "fast" the map Ξ does not depend on η.) For the proof let 𝒱<sub>η</sub> ⊂ 𝒱∖𝒵 be compact with ℙ(𝒱<sub>η</sub>) ≥ 1−η. The implication in (ND) is true at all points of 𝒱<sub>η</sub>. So Lemma A.3 holds for all V ∈ {V<sub>v</sub>: v ∈ 𝒱<sub>η</sub>}, with constants which depend on η, because (ND) was used only for the limit V in the proof of (A.4). In Section 5 we use only those boxes B<sub>0</sub> which contain the first N coordinates (v<sup>\*</sup><sub>i</sub>,v′<sup>\*</sup><sub>i</sub>)<sub>i≤N</sub> of a point v<sup>\*</sup> ∈ 𝒱<sub>η</sub>, and we take m<sub>0</sub> and N so large that ‖V<sup>(N)</sup><sub>v</sub>−V<sub>v<sup>\*</sup></sub>‖<sub>∞</sub> ≤ δ<sub>0</sub> for all v in such a box; then (H1′) holds on it. These boxes contain the first N coordinates of all points of 𝒱<sub>η</sub>, and we get ℙ(𝒱<sub>η</sub>∖𝒢<sub>N</sub>) ≤ C<sub>η</sub>|μ|<sup>1/100</sup> for all large N, if 𝒢<sub>N</sub> is considered as a subset of 𝒱. A point of 𝒱<sub>η</sub> which does not belong to the set 𝒢 of Section 6.1 belongs to 𝒱<sub>η</sub>∖𝒢<sub>N</sub> for all large N. So ℙ(𝒱<sub>η</sub>∖𝒢) ≤ C<sub>η</sub>|μ|<sup>1/100</sup> by Fatou's lemma. For the corollaries the Borel–Cantelli lemma is applied on 𝒱<sub>η</sub>, η = ½, ⅓, …. ∎
 
 ## Appendix B. Smooth random potentials
 
 ### B.1 The result
 
-If the coefficients \(\kappa_i\) decay faster than every power of \(i\), Theorem 1 gives nothing. The proof can be adapted by a change of the weights in Section 4. In this proof the actions then have to decay faster than every power, too, but only a little faster than the \(\kappa_i\). We consider two families of functions \(\mathsf h:[0,\infty)\to[0,\infty)\) with corresponding lower bounds for the \(\kappa_i\); \(a,c_0>0\) are constants.
+If the coefficients κ<sub>i</sub> decay faster than every power of i, Theorem 1 gives nothing. The proof can be adapted by a change of the weights in Section 4. In this proof the actions then have to decay faster than every power, too, but only a little faster than the κ<sub>i</sub>. We consider two families of functions 𝗁: [0,∞) → [0,∞) with corresponding lower bounds for the κ<sub>i</sub>; a, c<sub>0</sub> > 0 are constants.
 
-* **(G)** \(\mathsf h(x)=x^\theta\), \(\ \kappa_i\ge c_0\exp(-a\,i^{\theta'})\), where \(0<\theta'<\theta<1\).
-* **(L)** \(\mathsf h(x)=\bigl(\log(e^{2\sigma}+x)\bigr)^\sigma\), \(\ \kappa_i\ge c_0\exp\bigl(-a(\log i)^{\sigma'}\bigr)\), where \(1\le\sigma'<\sigma\).
+* **(G)** 𝗁(x) = x<sup>θ</sup>, κ<sub>i</sub> ≥ c<sub>0</sub> exp(−a i<sup>θ′</sup>), where 0 < θ′ < θ < 1.
+* **(L)** 𝗁(x) = (log(e<sup>2σ</sup>+x))<sup>σ</sup>, κ<sub>i</sub> ≥ c<sub>0</sub> exp(−a(log i)<sup>σ′</sup>), where 1 ≤ σ′ < σ.
 
-In the case (L) \(e^{-\mathsf h(j)}\) and \(e^{-(\log j)^\sigma}\) differ by bounded factors. The case (G) contains random potentials of every Gevrey class of order \(1/\theta'>1\), for instance \(\kappa_i=c_0e^{-ai^{\theta'}}\). In the case (L) with \(\sigma'=1\) the \(\kappa_i\) may decay like a power, and \(\sigma>1\) is arbitrary.
+In the case (L) e<sup>−𝗁(j)</sup> and e<sup>−(log j)<sup>σ</sup></sup> differ by bounded factors. The case (G) contains random potentials of every Gevrey class of order 1/θ′ > 1, for instance κ<sub>i</sub> = c<sub>0</sub>e<sup>−ai<sup>θ′</sup></sup>. In the case (L) with σ′ = 1 the κ<sub>i</sub> may decay like a power, and σ > 1 is arbitrary.
 
-**Theorem 4.** *Let \(\mathsf h\) and \(\kappa_i\) be as in (G) or (L), \(\|V_1\|_\infty+2\sum_i\kappa_i\le\tau_*\), \(\mathfrak r>0\) and \(p_{\max}\ge2\). There are \(C\ge1\), \(R_1\ge4\) and \(\mu_0>0\), which depend only on \(\mathsf h\), on \(\theta'\) or \(\sigma'\), and on \(a,c_0,\mathfrak r,p_{\max}\), such that for \(0<|\mu|\le\mu_0\) and every sequence with*
+**Theorem 4.** *Let 𝗁 and κ<sub>i</sub> be as in (G) or (L), ‖V<sub>1</sub>‖<sub>∞</sub> + 2 ∑<sub>i</sub> κ<sub>i</sub> ≤ τ<sub>\*</sub>, 𝔯 > 0 and p<sub>max</sub> ≥ 2. There are C ≥ 1, R<sub>1</sub> ≥ 4 and μ<sub>0</sub> > 0, which depend only on 𝗁, on θ′ or σ′, and on a, c<sub>0</sub>, 𝔯, p<sub>max</sub>, such that for 0 < |μ| ≤ μ<sub>0</sub> and every sequence with*
 
-\[ \tfrac12e^{-2\mathfrak r\mathsf h(j)}\le I_j\le e^{-2\mathfrak r\mathsf h(j)}\qquad(j\ge1) \tag{B.1}\]
+```math
+\tfrac12e^{-2𝔯𝗁(j)}\le I_j\le e^{-2𝔯𝗁(j)}\qquad(j\ge1)\qquad\text{(B.1)}
+```
 
-*all assertions of Theorem 1 hold for the equation (1.2), where in (vi) the domain of \(\Xi\) is \(\{|q_j|\le R_1j^{-3/2}\}\) and the bound for \(\mathbf q_j'\) is \(|\mathbf q_j'|\le R_1j^{-3/2}\). The Corollaries 1 and 2 hold as well, with \(e^{-2\mathfrak r\mathsf h(j)}\) in place of \(j^{-M}\).*
+*all assertions of Theorem 1 hold for the equation (1.2), where in (vi) the domain of Ξ is {|q<sub>j</sub>| ≤ R<sub>1</sub>j<sup>−3/2</sup>} and the bound for 𝐪<sub>j</sub>′ is |𝐪<sub>j</sub>′| ≤ R<sub>1</sub>j<sup>−3/2</sup>. The Corollaries 1 and 2 hold as well, with e<sup>−2𝔯𝗁(j)</sup> in place of j<sup>−M</sup>.*
 
-So for random potentials of a Gevrey class there are tori of full dimension with the actions \(e^{-2\mathfrak rj^\theta}\), and in the case (L) with actions which are only slightly smaller than powers, \(e^{-2\mathfrak r(\log j)^\sigma}\). There is no condition on the size of \(\mathfrak r\). For analytic potentials, i.e. \(\theta'=1\), the weights of this appendix are not suitable; they are treated in Appendix C with other weights.
+So for random potentials of a Gevrey class there are tori of full dimension with the actions e<sup>−2𝔯j<sup>θ</sup></sup>, and in the case (L) with actions which are only slightly smaller than powers, e<sup>−2𝔯(log j)<sup>σ</sup></sup>. There is no condition on the size of 𝔯. For analytic potentials, i.e. θ′ = 1, the weights of this appendix are not suitable; they are treated in Appendix C with other weights.
 
-*Properties of \(\mathsf h\).* \(\mathsf h\) is continuous and increasing, and
+*Properties of 𝗁.* 𝗁 is continuous and increasing, and
 
-\[ \mathsf h(x+y)\le\mathsf h(x)+(1-\eta)\,\mathsf h(y)\qquad(x\ge y\ge1) \tag{B.2}\]
+```math
+𝗁(x+y)\le𝗁(x)+(1-\eta)\,𝗁(y)\qquad(x\ge y\ge1)\qquad\text{(B.2)}
+```
 
-with some \(\eta\in(0,1]\). In the case (G) \(\eta=2-2^\theta\): the function \(x\mapsto(x+y)^\theta-x^\theta\) is decreasing, so it is at most \((2^\theta-1)y^\theta\) for \(x\ge y\). In the case (L) \(\eta=\frac12\): with \(u=e^{2\sigma}+x\) we have \(\mathsf h'(x)=\sigma(\log u)^{\sigma-1}/u\), which is decreasing in \(x\) since \(\log u\ge2\sigma\); so \(\mathsf h(x+y)-\mathsf h(x)\le y\mathsf h'(x)\le y\mathsf h'(y)\le\sigma\bigl(\log(e^{2\sigma}+y)\bigr)^{\sigma-1}\le\frac12\mathsf h(y)\). By induction, for \(x_1\ge x_2\ge\dots\ge x_q\ge1\),
+with some η ∈ (0,1]. In the case (G) η = 2−2<sup>θ</sup>: the function x ↦ (x+y)<sup>θ</sup>−x<sup>θ</sup> is decreasing, so it is at most (2<sup>θ</sup>−1)y<sup>θ</sup> for x ≥ y. In the case (L) η = ½: with u = e<sup>2σ</sup>+x we have 𝗁′(x) = σ(log u)<sup>σ−1</sup>/u, which is decreasing in x since log u ≥ 2σ; so $`𝗁(x+y)-𝗁(x)\le y𝗁'(x)\le y𝗁'(y)\le\sigma\bigl(\log(e^{2\sigma}+y)\bigr)^{\sigma-1}\le\frac12𝗁(y)`$. By induction, for x<sub>1</sub> ≥ x<sub>2</sub> ≥ … ≥ x<sub>q</sub> ≥ 1,
 
-\[ \mathsf h(x_1+\dots+x_q)\le\mathsf h(x_1)+(1-\eta)\sum_{i\ge2}\mathsf h(x_i). \tag{B.3}\]
+```math
+𝗁(x_1+\dots+x_q)\le𝗁(x_1)+(1-\eta)\sum_{i\ge2}𝗁(x_i).\qquad\text{(B.3)}
+```
 
-Moreover for every \(L\ge1\) there is a constant \(C_L\) with
+Moreover for every L ≥ 1 there is a constant C<sub>L</sub> with
 
-\[ \mathsf h(y)-\mathsf h(x)\ge L\log\frac yx-C_L\quad(y\ge x\ge1),\qquad\mathsf h(x)\le\frac xL+C_L\quad(x\ge0). \tag{B.4}\]
+```math
+𝗁(y)-𝗁(x)\ge L\log\frac yx-C_L\quad(y\ge x\ge1),\qquad𝗁(x)\le\frac xL+C_L\quad(x\ge0).\qquad\text{(B.4)}
+```
 
-For the first inequality note that \(x\mathsf h'(x)\to\infty\) for \(x\to\infty\), in the case (L) because of \(\sigma>1\).
+For the first inequality note that x𝗁′(x) → ∞ for x → ∞, in the case (L) because of σ > 1.
 
 ### B.2 Theorem 2 with other weights
 
-Let \(\varepsilon>0\) be defined by \(1+\varepsilon=\theta/\theta'\) or \(1+\varepsilon=\sigma/\sigma'\). With a small constant \(c_2>0\), which depends on \(a\) only, we replace the numbers \(J_n\) of Section 4.4 by
+Let ε > 0 be defined by 1+ε = θ/θ′ or 1+ε = σ/σ′. With a small constant c<sub>2</sub> > 0, which depends on a only, we replace the numbers J<sub>n</sub> of Section 4.4 by
 
-\[ J_n=(c_2m_n)^{1/\theta'}\ \text{ in the case (G)},\qquad J_n=\exp\bigl((c_2m_n)^{1/\sigma'}\bigr)\ \text{ in the case (L)}\qquad(n\ge0). \]
+```math
+J_n=(c_2m_n)^{1/\theta'}\ \text{ in the case (G)},\qquad J_n=\exp\bigl((c_2m_n)^{1/\sigma'}\bigr)\ \text{ in the case (L)}\qquad(n\ge0).
+```
 
-For \(m_0\) large we have, with \(\tilde\kappa_j=\kappa_j/(2j)\) as in (2.1),
+For m<sub>0</sub> large we have, with κ̃<sub>j</sub> = κ<sub>j</sub>/(2j) as in (2.1),
 
-\[ J_n\le2^{m_n/1000},\qquad\mathsf h(J_n)\ge(c_2m_n)^{1+\varepsilon},\qquad\tilde\kappa_j\ge2^{-m_n/2}\ \text{ for }j\le J_n . \tag{B.5}\]
+```math
+J_n\le2^{m_n/1000},\qquad𝗁(J_n)\ge(c_2m_n)^{1+\varepsilon},\qquad\tilde\kappa_j\ge2^{-m_n/2}\ \text{ for }j\le J_n .\qquad\text{(B.5)}
+```
 
-(If \(c_2\le10^{-4}\) and \(ac_2\le\frac18\), then for \(j\le J_n\) \(\kappa_j\ge c_0e^{-ac_2m_n}\ge c_02^{-m_n/4}\), and \(2j\le2^{m_n/8}\).) Let
+(If c<sub>2</sub> ≤ 10<sup>−4</sup> and ac<sub>2</sub> ≤ ⅛, then for j ≤ J<sub>n</sub> κ<sub>j</sub> ≥ c<sub>0</sub>e<sup>−ac<sub>2</sub>m<sub>n</sub></sup> ≥ c<sub>0</sub> 2<sup>−m<sub>n</sub>/4</sup>, and 2j ≤ 2<sup>m<sub>n</sub>/8</sup>.) Let
 
-\[ \mathsf d_n=\frac{\log2}{5s\eta}\cdot\frac{m_n}{\mathsf h(J_n)},\qquad\mathsf b_n=\sum_{i\ge n}\mathsf d_i,\qquad\beta_{n,j}=e^{\mathsf b_n\mathsf h(j)},\qquad g_n(l)=e^{s\,\mathsf b_n\bar{\mathsf h}(p(l))}, \]
+```math
+𝖽_n=\frac{\log2}{5s\eta}\cdot\frac{m_n}{𝗁(J_n)},\qquad𝖻_n=\sum_{i\ge n}𝖽_i,\qquad\beta_{n,j}=e^{𝖻_n𝗁(j)},\qquad g_n(l)=e^{s\,𝖻_n\bar{𝗁}(p(l))},
+```
 
-where \(\bar{\mathsf h}(p)=\mathsf h(|p|)\) for \(p\in\mathbb Z\setminus\{0\}\), \(\bar{\mathsf h}(0)=0\). By (B.5) \(\mathsf d_n\le Cm_n^{-\varepsilon}\), so \(\mathsf b_n\le Cm_n^{-\varepsilon}\le Cm_0^{-\varepsilon}\). Obviously \(\beta_{n,j}\ge1\) and \(g_n(0)=1\), and by (B.2) \(\bar{\mathsf h}(p+p')\le\bar{\mathsf h}(p)+\bar{\mathsf h}(p')\), i.e. \(g_n(c+c')\le g_n(c)g_n(c')\). The classes are defined as in Section 4.4 with the new \(J_n\).
+where $`\bar{𝗁}(p)=𝗁(|p|)`$ for p ∈ ℤ∖{0}, $`\bar{𝗁}(0)=0`$. By (B.5) 𝖽<sub>n</sub> ≤ Cm<sub>n</sub><sup>−ε</sup>, so 𝖻<sub>n</sub> ≤ Cm<sub>n</sub><sup>−ε</sup> ≤ Cm<sub>0</sub><sup>−ε</sup>. Obviously β<sub>n,j</sub> ≥ 1 and g<sub>n</sub>(0) = 1, and by (B.2) $`\bar{𝗁}(p+p')\le\bar{𝗁}(p)+\bar{𝗁}(p')`$, i.e. g<sub>n</sub>(c+c′) ≤ g<sub>n</sub>(c)g<sub>n</sub>(c′). The classes are defined as in Section 4.4 with the new J<sub>n</sub>.
 
-**Lemma B.1.** *Let \(\mu=(l,m)\), \(k\in\operatorname{supp}\mu\), \(a_n(\mu)=\sum_{j>J_n}d_j(\mu)\) and \(\Delta=\sum_jd_j(\mu)\mathsf h(j)+\bar{\mathsf h}(p(l))-2\mathsf h(k)\). Then \(\Delta\ge0\), and \(\Delta\ge\eta\,(a_n(\mu)-2)\,\mathsf h(J_n)\) if \(a_n(\mu)\ge3\).*
+**Lemma B.1.** *Let μ = (l,m), k ∈ supp μ, a<sub>n</sub>(μ) = ∑<sub>j>J<sub>n</sub></sub> d<sub>j</sub>(μ) and $`\Delta=\sum_jd_j(\mu)𝗁(j)+\bar{𝗁}(p(l))-2𝗁(k)`$. Then Δ ≥ 0, and Δ ≥ η (a<sub>n</sub>(μ)−2) 𝗁(J<sub>n</sub>) if a<sub>n</sub>(μ) ≥ 3.*
 
-*Proof.* If \(d_k(\mu)\ge2\), then \(\Delta\ge(d_k(\mu)-2)\mathsf h(k)+\sum_{j\ne k}d_j(\mu)\mathsf h(j)\); this is a sum of \(|\mu|-2\) values of \(\mathsf h\), of which at least \(a_n(\mu)-2\) belong to indices larger than \(J_n\). Let \(d_k(\mu)=1\), so \(l_k=\pm1\) and \(k\le|p(l)|+\sum_{j\ne k}|l_j|j\). Let \(x_1\ge\dots\ge x_q\) be the numbers \(j\ne k\), each repeated \(|l_j|\) times, together with \(|p(l)|\) if \(p(l)\ne0\); then \(q\ge1\). By (B.3) \(\mathsf h(k)\le\mathsf h(x_1)+(1-\eta)\sum_{i\ge2}\mathsf h(x_i)\), hence
+*Proof.* If d<sub>k</sub>(μ) ≥ 2, then Δ ≥ (d<sub>k</sub>(μ)−2)𝗁(k) + ∑<sub>j≠k</sub> d<sub>j</sub>(μ)𝗁(j); this is a sum of |μ|−2 values of 𝗁, of which at least a<sub>n</sub>(μ)−2 belong to indices larger than J<sub>n</sub>. Let d<sub>k</sub>(μ) = 1, so l<sub>k</sub> = ±1 and k ≤ |p(l)| + ∑<sub>j≠k</sub> |l<sub>j</sub>|j. Let x<sub>1</sub> ≥ … ≥ x<sub>q</sub> be the numbers j ≠ k, each repeated |l<sub>j</sub>| times, together with |p(l)| if p(l) ≠ 0; then q ≥ 1. By (B.3) 𝗁(k) ≤ 𝗁(x<sub>1</sub>) + (1−η) ∑<sub>i≥2</sub> 𝗁(x<sub>i</sub>), hence
 
-\[ \Delta=\sum_i\mathsf h(x_i)+\sum_{j\ne k}2m_j\mathsf h(j)-\mathsf h(k)\ge\eta\sum_{i\ge2}\mathsf h(x_i)+\sum_{j\ne k}2m_j\mathsf h(j)\ge0 . \]
+```math
+\Delta=\sum_i𝗁(x_i)+\sum_{j\ne k}2m_j𝗁(j)-𝗁(k)\ge\eta\sum_{i\ge2}𝗁(x_i)+\sum_{j\ne k}2m_j𝗁(j)\ge0 .
+```
 
-At least \(a_n(\mu)-1\) of the numbers \(j\ne k\), counted with the multiplicities \(d_j(\mu)=|l_j|+2m_j\), are larger than \(J_n\), and at most one of them is \(x_1\). The others contribute at least \(\eta\,\mathsf h(J_n)\) each. ∎
+At least a<sub>n</sub>(μ)−1 of the numbers j ≠ k, counted with the multiplicities d<sub>j</sub>(μ) = |l<sub>j</sub>|+2m<sub>j</sub>, are larger than J<sub>n</sub>, and at most one of them is x<sub>1</sub>. The others contribute at least η 𝗁(J<sub>n</sub>) each. ∎
 
-*Theorem 2 holds, with a constant \(m_*\) which depends on \(\mathsf h,\varepsilon,c_2\), for the numbers \(J_n\) and the weights \(\beta_{n,j}\), \(g_n\) of this section.* In the proof the numbers \(J_n\) and the weights were used only in the following places.
+*Theorem 2 holds, with a constant m<sub>\*</sub> which depends on 𝗁, ε, c<sub>2</sub>, for the numbers J<sub>n</sub> and the weights β<sub>n,j</sub>, g<sub>n</sub> of this section.* In the proof the numbers J<sub>n</sub> and the weights were used only in the following places.
 
-* *The definition of the classes and boxes, Lemma 4.6, Sections 4.6 and 4.8.* Here only \(J_n\le J_{n+1}\), \(\beta_{n,j}\ge1\), \(g_n(0)=1\), the submultiplicativity of \(g_n\) and (4.9) are used.
-* *Lemma 4.7.* The quotient of the two weights is now \(e^{-s\mathsf d_n\Delta}e^{-s(\sigma''-\sigma_{n+1})|\mu|}\), because \(\mathsf b_n-\mathsf b_{n+1}=\mathsf d_n\). By Lemma B.1 it is at most \(1\), and for \(a=a_n(\mu)\ge3\) at most \(e^{-s\mathsf d_n\eta(a-2)\mathsf h(J_n)}=2^{-(a-2)m_n/5}\). The number of classes of level \(n+1\) in a class of level \(n\) is estimated as before; there \(J_{n+1}\le2^{0.004m_n}\) was used, which follows from (B.5). So Lemma 4.7 holds with the same bounds for \(\Theta_a\).
-* *Lemma 4.8.* We need \(\beta_{n,k}^2\le e^{\mathsf b_n\bar{\mathsf h}(p(l))}\prod_j\beta_{n,j}^{d_j(\mu)}\) for \(k\in\operatorname{supp}\mu\). This is \(\Delta\ge0\). So Lemma 4.8 holds with \(\Gamma_n=1\).
+* *The definition of the classes and boxes, Lemma 4.6, Sections 4.6 and 4.8.* Here only J<sub>n</sub> ≤ J<sub>n+1</sub>, β<sub>n,j</sub> ≥ 1, g<sub>n</sub>(0) = 1, the submultiplicativity of g<sub>n</sub> and (4.9) are used.
+* *Lemma 4.7.* The quotient of the two weights is now e<sup>−s𝖽<sub>n</sub> Δ</sup> e<sup>−s(σ″−σ<sub>n+1</sub>)|μ|</sup>, because 𝖻<sub>n</sub>−𝖻<sub>n+1</sub> = 𝖽<sub>n</sub>. By Lemma B.1 it is at most 1, and for a = a<sub>n</sub>(μ) ≥ 3 at most e<sup>−s𝖽<sub>n</sub> η(a−2)𝗁(J<sub>n</sub>)</sup> = 2<sup>−(a−2)m<sub>n</sub>/5</sup>. The number of classes of level n+1 in a class of level n is estimated as before; there J<sub>n+1</sub> ≤ 2<sup>0.004m<sub>n</sub></sup> was used, which follows from (B.5). So Lemma 4.7 holds with the same bounds for Θ<sub>a</sub>.
+* *Lemma 4.8.* We need $`\beta_{n,k}^2\le e^{𝖻_n\bar{𝗁}(p(l))}\prod_j\beta_{n,j}^{d_j(\mu)}`$ for k ∈ supp μ. This is Δ ≥ 0. So Lemma 4.8 holds with Γ<sub>n</sub> = 1.
 
 ### B.3 Proof of Theorem 4
 
-Sections 2 and 3 do not change; the number \(r_0\), and with it \(\rho=e^6r_0\), \(R=e^{-1}r_0\), will be chosen later, depending on \(\mathsf h\) and \(\mathfrak r\) only. The coordinates (5.3), the scale and the boxes are those of Section 5.1; (4.9) follows from (B.5).
+Sections 2 and 3 do not change; the number r<sub>0</sub>, and with it ρ = e<sup>6</sup>r<sub>0</sub>, R = e<sup>−1</sup>r<sub>0</sub>, will be chosen later, depending on 𝗁 and 𝔯 only. The coordinates (5.3), the scale and the boxes are those of Section 5.1; (4.9) follows from (B.5).
 
-**Lemma B.2.** *Lemma 5.1 holds in the present situation for \(m_0\) large, if \(r_0\) is large enough (depending on \(\mathsf h\) and \(\mathfrak r\)).*
+**Lemma B.2.** *Lemma 5.1 holds in the present situation for m<sub>0</sub> large, if r<sub>0</sub> is large enough (depending on 𝗁 and 𝔯).*
 
-*Proof.* We use the notation of the proof of Lemma 5.1, with \(q=|\gamma|\) for the degree. Now \(I_k^{-1}\le2e^{2\mathfrak r\mathsf h(k)}\), \(W_k(\operatorname{supp}\gamma)^{1/s}\le2e^{\mathfrak r(\mathsf h(n_1)-\mathsf h(k))}\), \(\prod_jI_j^{d_j/2}\le e^{-\mathfrak r\sum_i\mathsf h(n_i)}\), so
+*Proof.* We use the notation of the proof of Lemma 5.1, with q = |γ| for the degree. Now I<sub>k</sub><sup>−1</sup> ≤ 2e<sup>2𝔯𝗁(k)</sup>, W<sub>k</sub>(supp γ)<sup>1/s</sup> ≤ 2e<sup>𝔯(𝗁(n<sub>1</sub>)−𝗁(k))</sup>, ∏<sub>j</sub> I<sub>j</sub><sup>d<sub>j</sub>/2</sup> ≤ e<sup>−𝔯∑<sub>i</sub> 𝗁(n<sub>i</sub>)</sup>, so
 
-\[ T_{k,\gamma}\le C|\mu|\,r_0^2\Bigl(\frac e{r_0}\Bigr)^qe^{-|p|/4}\,k^{-3}\prod_in_i^{3/2}\ e^{\mathsf E},\qquad\mathsf E=\mathfrak r\Bigl(\mathsf h(k)-\sum_{i\ge2}\mathsf h(n_i)\Bigr)+\mathsf b_0\Bigl(\sum_i\mathsf h(n_i)-2\mathsf h(k)\Bigr). \]
+```math
+T_{k,\gamma}\le C|\mu|\,r_0^2\Bigl(\frac e{r_0}\Bigr)^qe^{-|p|/4}\,k^{-3}\prod_in_i^{3/2}\ e^{𝖤},\qquad𝖤=𝔯\Bigl(𝗁(k)-\sum_{i\ge2}𝗁(n_i)\Bigr)+𝖻_0\Bigl(\sum_i𝗁(n_i)-2𝗁(k)\Bigr).
+```
 
-As \(n_1\le|p|+\sum_{i\ge2}n_i\), (B.3) gives \(\mathsf h(n_1)\le\mathsf h(n_2)+\bar{\mathsf h}(p)+(1-\eta)\sum_{i\ge3}\mathsf h(n_i)\). (The largest of the numbers \(n_2,\dots,n_q,|p|\) is \(n_2\) or \(|p|\).) Hence
+As n<sub>1</sub> ≤ |p| + ∑<sub>i≥2</sub> n<sub>i</sub>, (B.3) gives $`𝗁(n_1)\le𝗁(n_2)+\bar{𝗁}(p)+(1-\eta)\sum_{i\ge3}𝗁(n_i)`$. (The largest of the numbers n<sub>2</sub>, …, n<sub>q</sub>, |p| is n<sub>2</sub> or |p|.) Hence
 
-\[ \mathsf E\le-(\mathfrak r-2\mathsf b_0)\bigl(\mathsf h(n_1)-\mathsf h(k)\bigr)+\mathfrak r\bar{\mathsf h}(p)-(\mathfrak r\eta-\mathsf b_0)\sum_{i\ge3}\mathsf h(n_i). \]
+```math
+𝖤\le-(𝔯-2𝖻_0)\bigl(𝗁(n_1)-𝗁(k)\bigr)+𝔯\bar{𝗁}(p)-(𝔯\eta-𝖻_0)\sum_{i\ge3}𝗁(n_i).
+```
 
-For \(m_0\) large \(\mathsf b_0\le\frac14\mathfrak r\eta\). We have \(k^{-3}n_1^{3/2}n_2^{3/2}\le(n_1/k)^3\), and by (B.4) with suitable \(L\)
+For m<sub>0</sub> large 𝖻<sub>0</sub> ≤ ¼𝔯η. We have k<sup>−3</sup>n<sub>1</sub><sup>3/2</sup> n<sub>2</sub><sup>3/2</sup> ≤ (n<sub>1</sub>/k)<sup>3</sup>, and by (B.4) with suitable L
 
-\[ \Bigl(\frac{n_1}k\Bigr)^3e^{-\frac12\mathfrak r(\mathsf h(n_1)-\mathsf h(k))}\le C\Bigl(\frac k{n_1}\Bigr)^{2/s},\qquad n^{3/2}e^{-\frac12\mathfrak r\eta\mathsf h(n)}\le C_5n^{-4/s},\qquad\mathfrak r\bar{\mathsf h}(p)\le\tfrac18|p|+C, \]
+```math
+\Bigl(\frac{n_1}k\Bigr)^3e^{-\frac12𝔯(𝗁(n_1)-𝗁(k))}\le C\Bigl(\frac k{n_1}\Bigr)^{2/s},\qquad n^{3/2}e^{-\frac12𝔯\eta𝗁(n)}\le C_5n^{-4/s},\qquad𝔯\bar{𝗁}(p)\le\tfrac18|p|+C,
+```
 
-where \(C_5\ge1\) depends on \(\mathsf h\) and \(\mathfrak r\) only. We choose \(r_0\ge8^{1/s}eC_5\). Then (5.4) holds (with \(C\) depending on \(r_0\)). In the second step of the proof of Lemma 5.1 nothing changes. In the third step we use \(g_0(l)=e^{s\mathsf b_0\bar{\mathsf h}(p)}\le Ce^{s|p|/16}\). ∎
+where C<sub>5</sub> ≥ 1 depends on 𝗁 and 𝔯 only. We choose r<sub>0</sub> ≥ 8<sup>1/s</sup> eC<sub>5</sub>. Then (5.4) holds (with C depending on r<sub>0</sub>). In the second step of the proof of Lemma 5.1 nothing changes. In the third step we use $`g_0(l)=e^{s𝖻_0\bar{𝗁}(p)}\le Ce^{s|p|/16}`$. ∎
 
-The number \(m_0\) is chosen as in (5.5) with \(c'=\frac1{1000}\); by (B.5) \(J_0\le2^{m_0/1000}\), and (5.6) holds. The proof of Proposition 5.2 changes as follows.
+The number m<sub>0</sub> is chosen as in (5.5) with c′ = 1/1000; by (B.5) J<sub>0</sub> ≤ 2<sup>m<sub>0</sub>/1000</sup>, and (5.6) holds. The proof of Proposition 5.2 changes as follows.
 
-* (5.9) does not change. For \(j=\max\operatorname{supp}l>k\) we have \((I_k/I_j)^{1/2}\ge2^{-1/2}e^{\mathfrak r(\mathsf h(j)-\mathsf h(k))}\ge cj/k\) with some \(c>0\) by (B.4). So (5.10) holds.
-* (b) \(|\mathbf q_j'|_{\mathfrak w}\le e^{-\mathfrak r\mathsf h(j)}e^{1/2}j(1+Cj|\mu|^{1/15})\le2j^2e^{-\mathfrak r\mathsf h(j)}\le C_6j^{-5/2}\) for \(|\mu|\) small, with \(C_6\) depending on \(\mathsf h\) and \(\mathfrak r\) only. We choose \(r_0\) so large that \(R\ge2C_6\). Then (3.4) gives the estimate of \(\mathbf q_j-\mathbf q_j'\).
-* (c) By (B.1) \(I_i\le2I_j\) for \(i\ge j\), because \(\mathsf h\) is increasing; so the part of the proof before (5.11) does not change. Let \(C_7\ge1\) (depending on \(\mathsf h\) and \(\mathfrak r\) only) be such that \(2e^{-\mathfrak r\mathsf h(n)}\le C_7n^{-3/2}\) and \(n^{3/2}e^{-\mathfrak r\mathsf h(n)}\le C_7j^{3/2}e^{-\mathfrak r\mathsf h(j)}\) for \(n\ge j\ge1\), see (B.4). If \(n_1(\gamma)\ge j\), then \(2^{|\gamma|}\prod_kI_k^{d_k/2}\le2C_7^{|\gamma|}j^{3/2}e^{-\mathfrak r\mathsf h(j)}\Pi(\gamma)^{-3/2}\). If \(n_1(\gamma)<j\), then as before the maximum times the product is at most \(I_j^{1/2}\) times the product with one factor omitted, whose index is \(i<j\); together with \(2^{|\gamma|}\) this is at most \(2C_7^{|\gamma|}I_j^{1/2}j^{3/2}\Pi(\gamma)^{-3/2}\). So \(|\mathbf q'^\gamma|_{[j]}\le4(2C_7)^{|\gamma|}I_j^{1/2}j^{3/2}\Pi(\gamma)^{-3/2}\) in both cases, and if \(R\ge2C_7\), (5.11) follows from (3.4).
-* (a) and (d) do not change. The choice of the numbers \(n_i\) in Section 5.2 uses only \(J_n\to\infty\), which is clear from the definition of \(J_n\).
+* (5.9) does not change. For j = max supp l > k we have (I<sub>k</sub>/I<sub>j</sub>)<sup>1/2</sup> ≥ 2<sup>−1/2</sup> e<sup>𝔯(𝗁(j)−𝗁(k))</sup> ≥ cj/k with some c > 0 by (B.4). So (5.10) holds.
+* (b) $`|𝐪_j'|_{𝔴}\le e^{-𝔯𝗁(j)}e^{1/2}j(1+Cj|\mu|^{1/15})\le2j^2e^{-𝔯𝗁(j)}\le C_6j^{-5/2}`$ for |μ| small, with C<sub>6</sub> depending on 𝗁 and 𝔯 only. We choose r<sub>0</sub> so large that R ≥ 2C<sub>6</sub>. Then (3.4) gives the estimate of 𝐪<sub>j</sub>−𝐪<sub>j</sub>′.
+* (c) By (B.1) I<sub>i</sub> ≤ 2I<sub>j</sub> for i ≥ j, because 𝗁 is increasing; so the part of the proof before (5.11) does not change. Let C<sub>7</sub> ≥ 1 (depending on 𝗁 and 𝔯 only) be such that 2e<sup>−𝔯𝗁(n)</sup> ≤ C<sub>7</sub>n<sup>−3/2</sup> and n<sup>3/2</sup> e<sup>−𝔯𝗁(n)</sup> ≤ C<sub>7</sub>j<sup>3/2</sup> e<sup>−𝔯𝗁(j)</sup> for n ≥ j ≥ 1, see (B.4). If n<sub>1</sub>(γ) ≥ j, then $`2^{|\gamma|}\prod_kI_k^{d_k/2}\le2C_7^{|\gamma|}j^{3/2}e^{-𝔯𝗁(j)}\Pi(\gamma)^{-3/2}`$. If n<sub>1</sub>(γ) < j, then as before the maximum times the product is at most I<sub>j</sub><sup>1/2</sup> times the product with one factor omitted, whose index is i < j; together with 2<sup>|γ|</sup> this is at most 2C<sub>7</sub><sup>|γ|</sup> I<sub>j</sub><sup>1/2</sup> j<sup>3/2</sup> Π(γ)<sup>−3/2</sup>. So |𝐪′<sup>γ</sup>|<sub>[j]</sub> ≤ 4(2C<sub>7</sub>)<sup>|γ|</sup> I<sub>j</sub><sup>1/2</sup> j<sup>3/2</sup> Π(γ)<sup>−3/2</sup> in both cases, and if R ≥ 2C<sub>7</sub>, (5.11) follows from (3.4).
+* (a) and (d) do not change. The choice of the numbers n<sub>i</sub> in Section 5.2 uses only J<sub>n</sub> → ∞, which is clear from the definition of J<sub>n</sub>.
 
-In Section 6 only the bounds \(|\mathbf q_j^{(N)}|_{\mathfrak w}\le Cj^{-5/2}\), \(|\mathbf q'^{(N)}_j-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}jI_j^{1/2}\) and Proposition 5.2 are used, and in Section 6.4 the set \(\mathfrak B_4\) is replaced by \(\mathfrak B_{R_1}\), \(R_1=\frac12R\), which contains the values of \(\mathbf q'\) and \(\mathbf q'^{(N)}\), since \(R\ge2C_7\). The terms with \(|\gamma|>J\) or \(n_1(\gamma)>J\) in \(\xi_j^{(N)}(\mathbf q'^{(N)},\overline{\mathbf q'^{(N)}})\) tend to \(0\) for \(J\to\infty\), uniformly in \(N\), since \(n^{3/2}e^{-\mathfrak r\mathsf h(n)}\to0\). The proofs of Lemma 7.1 and of the corollaries do not change. This proves Theorem 4. ∎
+In Section 6 only the bounds |𝐪<sub>j</sub><sup>(N)</sup>|<sub>𝔴</sub> ≤ Cj<sup>−5/2</sup>, $`|𝐪'^{(N)}_j-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}jI_j^{1/2}`$ and Proposition 5.2 are used, and in Section 6.4 the set 𝔅<sub>4</sub> is replaced by 𝔅<sub>R<sub>1</sub></sub>, R<sub>1</sub> = ½R, which contains the values of 𝐪′ and 𝐪′<sup>(N)</sup>, since R ≥ 2C<sub>7</sub>. The terms with |γ| > J or n<sub>1</sub>(γ) > J in $`\xi_j^{(N)}(𝐪'^{(N)},\overline{𝐪'^{(N)}})`$ tend to 0 for J → ∞, uniformly in N, since n<sup>3/2</sup> e<sup>−𝔯𝗁(n)</sup> → 0. The proofs of Lemma 7.1 and of the corollaries do not change. This proves Theorem 4. ∎
 
-*Remark.* The changes in Appendix A concern Section 3 (the definition of "fast" and the number \(A\)), the additional parameters and the boxes, the condition (H1) and Lemma 4.6; those of the present appendix concern the weights, the numbers \(J_n\) and the choice of \(r_0\), which does not depend on \(C_0\). In Appendix A of the \(J_n\) only \(J_n\to\infty\), \(J_0\ge J_*+1\), \(J_0\) large and \(J_n\le2^{0.001m_n}\) are used. So the two theorems can be combined: Theorem 4 holds for the potentials (A.1) under the conditions (P), (ND) in place of the smallness of the potential, with \(\rho=e^Ar_0\) and with constants which depend also on \(V_1\), \((\kappa_i)\) and \((\kappa_i')\).
+*Remark.* The changes in Appendix A concern Section 3 (the definition of "fast" and the number A), the additional parameters and the boxes, the condition (H1) and Lemma 4.6; those of the present appendix concern the weights, the numbers J<sub>n</sub> and the choice of r<sub>0</sub>, which does not depend on C<sub>0</sub>. In Appendix A of the J<sub>n</sub> only J<sub>n</sub> → ∞, J<sub>0</sub> ≥ J<sub>\*</sub> + 1, J<sub>0</sub> large and J<sub>n</sub> ≤ 2<sup>0.001m<sub>n</sub></sup> are used. So the two theorems can be combined: Theorem 4 holds for the potentials (A.1) under the conditions (P), (ND) in place of the smallness of the potential, with ρ = e<sup>A</sup> r<sub>0</sub> and with constants which depend also on V<sub>1</sub>, (κ<sub>i</sub>) and (κ<sub>i</sub>′).
 
 ## Appendix C. Random potentials up to real analytic ones
 
 ### C.1 The result
 
-In Theorem 1 the lower bound for \(\kappa_i\) is a power of \(i\), in Theorem 4 it is, for instance, \(e^{-ai^{\theta'}}\) with \(\theta'<1\). Now we treat all random potentials whose coefficients are bounded from below by \(e^{-\Upsilon(i)}\) with a *concave* function \(\Upsilon\). This includes random real analytic potentials, \(\kappa_i=c_0e^{-ai}\). The price is a weaker statement on the normal form coordinates \(\mathbf q_j'\). Let \(\Upsilon:[0,\infty)\to[0,\infty)\) be continuous, nondecreasing and concave with \(\Upsilon(0)=0\), let \(c_0>0\) and
+In Theorem 1 the lower bound for κ<sub>i</sub> is a power of i, in Theorem 4 it is, for instance, e<sup>−ai<sup>θ′</sup></sup> with θ′ < 1. Now we treat all random potentials whose coefficients are bounded from below by e<sup>−Υ(i)</sup> with a *concave* function Υ. This includes random real analytic potentials, κ<sub>i</sub> = c<sub>0</sub>e<sup>−ai</sup>. The price is a weaker statement on the normal form coordinates 𝐪<sub>j</sub>′. Let Υ: [0,∞) → [0,∞) be continuous, nondecreasing and concave with Υ(0) = 0, let c<sub>0</sub> > 0 and
 
-\[ \kappa_i\ge c_0e^{-\Upsilon(i)}\ \ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_* . \]
+```math
+\kappa_i\ge c_0e^{-\Upsilon(i)}\ \ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_* .
+```
 
-**Theorem 5.** *Let \(r\ge10^6\), \(M\ge2\cdot10^6\) and \(p_{\max}\ge2\). There are \(C\ge1\), \(R_1\ge4\) and \(\mu_0>0\), which depend only on \(\Upsilon,c_0,r,M,p_{\max}\), such that for \(0<|\mu|\le\mu_0\), for \(V_1\), \((\kappa_i)\), \(G\) as above and for every sequence with*
+**Theorem 5.** *Let r ≥ 10<sup>6</sup>, M ≥ 2·10<sup>6</sup> and p<sub>max</sub> ≥ 2. There are C ≥ 1, R<sub>1</sub> ≥ 4 and μ<sub>0</sub> > 0, which depend only on Υ, c<sub>0</sub>, r, M, p<sub>max</sub>, such that for 0 < |μ| ≤ μ<sub>0</sub>, for V<sub>1</sub>, (κ<sub>i</sub>), G as above and for every sequence with*
 
-\[ \tfrac12j^{-M}e^{-2r\Upsilon(j)}\le I_j\le j^{-M}e^{-2r\Upsilon(j)}\qquad(j\ge1) \tag{C.1}\]
+```math
+\tfrac12j^{-M}e^{-2r\Upsilon(j)}\le I_j\le j^{-M}e^{-2r\Upsilon(j)}\qquad(j\ge1)\qquad\text{(C.1)}
+```
 
-*there is a Borel set \(\mathcal G\subset\mathcal V\) with \(\mathbb P(\mathcal G)\ge1-C|\mu|^{1/100}\) and the following property. For every \(v\in\mathcal G\) there are \(\omega\in\mathbb R^{\mathbb N}\) and a continuous injective map \(\mathcal K\) as in Theorem 1 with the properties (i)–(v) stated there and with*
+*there is a Borel set 𝒢 ⊂ 𝒱 with ℙ(𝒢) ≥ 1−C|μ|<sup>1/100</sup> and the following property. For every v ∈ 𝒢 there are ω ∈ ℝ<sup>ℕ</sup> and a continuous injective map 𝒦 as in Theorem 1 with the properties (i)–(v) stated there and with*
 
-*(vi′) There is a map \(\Xi=\mathrm{id}+\xi\), defined and injective on \(\{q\in\mathbb C^{\mathbb N}:|q_j|\le R_1j^{-3/2}\}\), with \(|\xi_j|\le C|\mu|j^{-5/2}\), which depends on \(V,\mu,G,\Upsilon(1),r,M\) but not on \((I_j)\), and there are continuous functions \(\mathbf q'_j:\mathbb T^{\mathbb N}\to\mathbb C\), \(|\mathbf q_j'|\le R_1j^{-3/2}\), with \(\mathbf q=\Xi(\mathbf q')\), such that for all \(j\ge1\)*
+*(vi′) There is a map Ξ = id+ξ, defined and injective on {q ∈ ℂ<sup>ℕ</sup>: |q<sub>j</sub>| ≤ R<sub>1</sub>j<sup>−3/2</sup>}, with |ξ<sub>j</sub>| ≤ C|μ|j<sup>−5/2</sup>, which depends on V, μ, G, Υ(1), r, M but not on (I<sub>j</sub>), and there are continuous functions 𝐪′<sub>j</sub>: 𝕋<sup>ℕ</sup> → ℂ, |𝐪<sub>j</sub>′| ≤ R<sub>1</sub>j<sup>−3/2</sup>, with 𝐪 = Ξ(𝐪′), such that for all j ≥ 1*
 
-\[ \sup_\theta\bigl|\mathbf q_j'(\theta)-I_j^{1/2}e^{-\mathrm i\theta_j}\bigr|\le C|\mu|^{1/15}j^{-M/4}e^{-\frac12r\Upsilon(j)},\qquad\sum_{\operatorname{supp}\lambda\not\subset\{1,\dots,j-1\}}\bigl|\mathbf q'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-\mathbf e_j}\bigr|\le C|\mu|^{1/15}I_j^{1/2} . \tag{C.2}\]
+```math
+\sup_\theta\bigl|𝐪_j'(\theta)-I_j^{1/2}e^{-\mathrm i\theta_j}\bigr|\le C|\mu|^{1/15}j^{-M/4}e^{-\frac12r\Upsilon(j)},\qquad\sum_{\mathrm{supp}\,\lambda\not\subset\{1,\dots,j-1\}}\bigl|𝐪'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-𝐞_j}\bigr|\le C|\mu|^{1/15}I_j^{1/2} .\qquad\text{(C.2)}
+```
 
-*(\(\mathbf q'_{j,\lambda}\), \(\lambda\in\mathbb Z^{\mathbb N}\) finitely supported, are the Fourier coefficients of \(\mathbf q'_j\).)*
+*(𝐪′<sub>j,λ</sub>, λ ∈ ℤ<sup>ℕ</sup> finitely supported, are the Fourier coefficients of 𝐪′<sub>j</sub>.)*
 
-*The Corollaries 1 and 2 hold as well, with \(j^{-M}e^{-2r\Upsilon(j)}\) in place of \(j^{-M}\) and (vi′) in place of (vi). Moreover, if \(v\) belongs to the sets \(\mathcal G\) of two different sequences (C.1), then the two tori have no common point.*
+*The Corollaries 1 and 2 hold as well, with j<sup>−M</sup> e<sup>−2rΥ(j)</sup> in place of j<sup>−M</sup> and (vi′) in place of (vi). Moreover, if v belongs to the sets 𝒢 of two different sequences (C.1), then the two tori have no common point.*
 
-*Examples.* \(\Upsilon(x)=ax\), \(a>0\): *for random real analytic potentials, for instance \(\kappa_i=c_0e^{-ai}\) and a real analytic \(V_1\), there are tori of full dimension with the exponentially decreasing actions \(j^{-M}e^{-2raj}\).* \(\Upsilon(x)=ax^\theta\), \(0<\theta<1\): for potentials of a Gevrey class the actions may have the same exponent \(\theta\) as the \(\kappa_i\), if the factor \(r\) is large. \(\Upsilon(x)=K\log(1+x)\): polynomial decay. If \(\kappa_i=c_0e^{-\Upsilon(i)}\), the actions are, up to a constant factor, \(j^{-M}\) times a fixed (large) power of \(\kappa_j\). As \(\Upsilon\) may be replaced by a larger concave function, the actions may also be \(j^{-M}e^{-2H(j)}\) with any continuous concave function \(H:[0,\infty)\to[0,\infty)\), \(H\ge r\Upsilon\), \(H(0)=0\).
+*Examples.* Υ(x) = ax, a > 0: *for random real analytic potentials, for instance κ<sub>i</sub> = c<sub>0</sub>e<sup>−ai</sup> and a real analytic V<sub>1</sub>, there are tori of full dimension with the exponentially decreasing actions j<sup>−M</sup> e<sup>−2raj</sup>.* Υ(x) = ax<sup>θ</sup>, 0 < θ < 1: for potentials of a Gevrey class the actions may have the same exponent θ as the κ<sub>i</sub>, if the factor r is large. Υ(x) = K log(1+x): polynomial decay. If κ<sub>i</sub> = c<sub>0</sub>e<sup>−Υ(i)</sup>, the actions are, up to a constant factor, j<sup>−M</sup> times a fixed (large) power of κ<sub>j</sub>. As Υ may be replaced by a larger concave function, the actions may also be j<sup>−M</sup> e<sup>−2H(j)</sup> with any continuous concave function H: [0,∞) → [0,∞), H ≥ rΥ, H(0) = 0.
 
-*The meaning of (C.2).* By (iii) and (iv) the \(j\)-th action integral is exactly \(I_j\), and the component of the solution at the eigenfunction \(\psi_j\) and the frequency \(\omega_j\) has the amplitude \(a_j(1+O(|\mu|^{1/15}))\), as in Theorem 1. By (C.2) \(\mathbf q_j'\) is the sum of a function which depends only on the angles \(\theta_1,\dots,\theta_{j-1}\) of the lower modes, and of \(I_j^{1/2}e^{-\mathrm i\theta_j}\) with a relative error \(O(|\mu|^{1/15})\). The first summand is a part of the forced response which the map \(\Xi\) does not remove. For it we have only the first estimate in (C.2), whose right hand side is larger than \(I_j^{1/2}\) for large \(j\). In Theorem 1(vi) this part is also small in comparison with \(I_j^{1/2}\).
+*The meaning of (C.2).* By (iii) and (iv) the j-th action integral is exactly I<sub>j</sub>, and the component of the solution at the eigenfunction ψ<sub>j</sub> and the frequency ω<sub>j</sub> has the amplitude a<sub>j</sub>(1+O(|μ|<sup>1/15</sup>)), as in Theorem 1. By (C.2) 𝐪<sub>j</sub>′ is the sum of a function which depends only on the angles θ<sub>1</sub>, …, θ<sub>j−1</sub> of the lower modes, and of $`I_j^{1/2}e^{-\mathrm i\theta_j}`$ with a relative error O(|μ|<sup>1/15</sup>). The first summand is a part of the forced response which the map Ξ does not remove. For it we have only the first estimate in (C.2), whose right hand side is larger than I<sub>j</sub><sup>1/2</sup> for large j. In Theorem 1(vi) this part is also small in comparison with I<sub>j</sub><sup>1/2</sup>.
 
-*Idea.* For \(\kappa_j=c_0e^{-aj}\) the parameters which are available at the level \(n\) of the iteration belong to modes \(j\le J_n\approx Cm_n\) only. There are terms with three or more factors in higher modes which are not small enough in comparison with the action of the mode \(k\) whose equation is considered. An example is \(q_{a+b+c}\bar q_a\bar q_b\bar q_c\) in the equation of the mode \(k=a+b+c\): its relative size is \((k/(abc))^{M/2}\), for modes slightly larger than \(J_n\) only a power of \(1/m_n\), whereas a factor \(2^{-cm_n}\) is needed. But such a comparison is not necessary at this level. We measure the \(k\)-th component, for \(k>J_{n-1}\), in the larger unit \(I_k^{1/2}\beta_{n,k}\), where \(\beta_{n,k}\) grows with \(k\) like a power of \(1/\kappa_k\). In this unit the term just mentioned is small. The equation of the mode \(k\) is resolved with the precision \(I_k^{1/2}\) only at the levels with \(J_{n-1}\ge k\). The disadvantage: a monomial with one factor in the mode \(k\) and all the others in low modes becomes *larger* at the transition to the next level, by a factor of up to \(2^{m_n/5}\) in the \(\ell^s\)-quasi-norm. In Section 4 and in Appendix B such losses were avoided by the choice of the weights. Here we admit them. For the terms which are removed they do not matter, because only a remainder of the relative size \(2^{-1.2m_n}\) is left. For the terms of the bad classes they are compensated by the small probability \(2^{-0.95m_n}\) of these classes.
+*Idea.* For κ<sub>j</sub> = c<sub>0</sub>e<sup>−aj</sup> the parameters which are available at the level n of the iteration belong to modes j ≤ J<sub>n</sub> ≈ Cm<sub>n</sub> only. There are terms with three or more factors in higher modes which are not small enough in comparison with the action of the mode k whose equation is considered. An example is q<sub>a+b+c</sub> q̄<sub>a</sub> q̄<sub>b</sub> q̄<sub>c</sub> in the equation of the mode k = a+b+c: its relative size is (k/(abc))<sup>M/2</sup>, for modes slightly larger than J<sub>n</sub> only a power of 1/m<sub>n</sub>, whereas a factor 2<sup>−cm<sub>n</sub></sup> is needed. But such a comparison is not necessary at this level. We measure the k-th component, for k > J<sub>n−1</sub>, in the larger unit I<sub>k</sub><sup>1/2</sup> β<sub>n,k</sub>, where β<sub>n,k</sub> grows with k like a power of 1/κ<sub>k</sub>. In this unit the term just mentioned is small. The equation of the mode k is resolved with the precision I<sub>k</sub><sup>1/2</sup> only at the levels with J<sub>n−1</sub> ≥ k. The disadvantage: a monomial with one factor in the mode k and all the others in low modes becomes *larger* at the transition to the next level, by a factor of up to 2<sup>m<sub>n</sub>/5</sup> in the ℓ<sup>s</sup>-quasi-norm. In Section 4 and in Appendix B such losses were avoided by the choice of the weights. Here we admit them. For the terms which are removed they do not matter, because only a remainder of the relative size 2<sup>−1.2m<sub>n</sub></sup> is left. For the terms of the bad classes they are compensated by the small probability 2<sup>−0.95m<sub>n</sub></sup> of these classes.
 
 ### C.2 The KAM theorem with losses
 
-*Numbers and weights.* We keep the definitions of Section 4.4 with the following exceptions. Let \(c_2=\frac1{2000}\), \(\hat\Upsilon(x)=\Upsilon(x)+\log(1+x)\), \(m_{-1}=m_0/4\), and for \(n\ge-1\) let \(J_n>0\) be defined by \(\hat\Upsilon(J_n)=c_2m_n\) (\(\hat\Upsilon\) is continuous, strictly increasing and unbounded, and \(\hat\Upsilon(0)=0\)). Let
+*Numbers and weights.* We keep the definitions of Section 4.4 with the following exceptions. Let c<sub>2</sub> = 1/2000, Υ̂(x) = Υ(x)+log(1+x), m<sub>−1</sub> = m<sub>0</sub>/4, and for n ≥ −1 let J<sub>n</sub> > 0 be defined by Υ̂(J<sub>n</sub>) = c<sub>2</sub>m<sub>n</sub> (Υ̂ is continuous, strictly increasing and unbounded, and Υ̂(0) = 0). Let
 
-\[ \ell=\frac{4\log2}{15sc_2}<4\cdot10^5,\qquad\mathsf S_n(x)=\ell\,\bigl(\hat\Upsilon(x)-\hat\Upsilon(J_{n-1})\bigr)_+,\qquad\beta_{n,j}=e^{\mathsf S_n(j)},\qquad g_n=1\qquad(n\ge0), \]
+```math
+\ell=\frac{4\log2}{15sc_2}<4\cdot10^5,\qquad𝖲_n(x)=\ell\,\bigl(\hat\Upsilon(x)-\hat\Upsilon(J_{n-1})\bigr)_+,\qquad\beta_{n,j}=e^{𝖲_n(j)},\qquad g_n=1\qquad(n\ge0),
+```
 
-\((x)_+=\max(x,0)\). Then \(\log(1+J_n)\le c_2m_n\), and with \(\tilde\kappa_j=\kappa_j/(2j)\) as in (2.1)
+(x)<sub>+</sub> = max(x,0). Then log(1+J<sub>n</sub>) ≤ c<sub>2</sub>m<sub>n</sub>, and with κ̃<sub>j</sub> = κ<sub>j</sub>/(2j) as in (2.1)
 
-\[ J_n\le2^{m_n/1000},\qquad\tilde\kappa_j\ge\tfrac12c_0e^{-\hat\Upsilon(j)}\ge\tfrac12c_02^{-m_n/1000}\ \text{ for }j\le J_n. \tag{C.3}\]
+```math
+J_n\le2^{m_n/1000},\qquad\tilde\kappa_j\ge\tfrac12c_0e^{-\hat\Upsilon(j)}\ge\tfrac12c_02^{-m_n/1000}\ \text{ for }j\le J_n.\qquad\text{(C.3)}
+```
 
-\(\beta_{n,j}\ge1\) is nondecreasing in \(j\) and nonincreasing in \(n\), and \(\beta_{n,j}=1\) for \(j\le J_{n-1}\). As \(\hat\Upsilon(J_n)-\hat\Upsilon(J_{n-1})=\frac34c_2m_n\), the numbers \(\mathsf d_n(j)=\log(\beta_{n,j}/\beta_{n+1,j})=\min\{\mathsf S_n(j),\frac34\ell c_2m_n\}\) satisfy
+β<sub>n,j</sub> ≥ 1 is nondecreasing in j and nonincreasing in n, and β<sub>n,j</sub> = 1 for j ≤ J<sub>n−1</sub>. As Υ̂(J<sub>n</sub>)−Υ̂(J<sub>n−1</sub>) = ¾c<sub>2</sub>m<sub>n</sub>, the numbers 𝖽<sub>n</sub>(j) = log(β<sub>n,j</sub>/β<sub>n+1,j</sub>) = min{𝖲<sub>n</sub>(j),¾ℓc<sub>2</sub>m<sub>n</sub>} satisfy
 
-\[ 0\le\mathsf d_n(j)\le\bar{\mathsf d}_n:=\frac{\log2}{5s}\,m_n\quad(j\ge1),\qquad\mathsf d_n(j)=\bar{\mathsf d}_n\quad(j\ge J_n). \tag{C.4}\]
+```math
+0\le𝖽_n(j)\le\bar{𝖽}_n:=\frac{\log2}{5s}\,m_n\quad(j\ge1),\qquad𝖽_n(j)=\bar{𝖽}_n\quad(j\ge J_n).\qquad\text{(C.4)}
+```
 
-The classes \(c_n(l)\), the boxes, the norms of level \(n\), the \(n\)-admissible vectors and the bad classes are defined as in Section 4.4 with the new numbers and weights.
+The classes c<sub>n</sub>(l), the boxes, the norms of level n, the n-admissible vectors and the bad classes are defined as in Section 4.4 with the new numbers and weights.
 
-*Types.* A monomial \(e_\mu\), \(\mu=(l,m)\ne(0,0)\), is now called of type \(R\) at level \(n\) if \(l\ne0\) and \(a_n(\mu)=\sum_{j>J_n}d_j(\mu)\le2\), or if \(e_\mu\) is one of the \(y_j\). Otherwise it is of type \(Q\); so then \(l\ne0\) and \(a_n(\mu)\ge3\), or \(l=0\) and \(|m|\ge2\).
+*Types.* A monomial e<sub>μ</sub>, μ = (l,m) ≠ (0,0), is now called of type R at level n if l ≠ 0 and a<sub>n</sub>(μ) = ∑<sub>j>J<sub>n</sub></sub> d<sub>j</sub>(μ) ≤ 2, or if e<sub>μ</sub> is one of the y<sub>j</sub>. Otherwise it is of type Q; so then l ≠ 0 and a<sub>n</sub>(μ) ≥ 3, or l = 0 and |m| ≥ 2.
 
-*Actions.* We assume that for all \(n\ge0\)
+*Actions.* We assume that for all n ≥ 0
 
-\[ I_j^{1/2}\beta_{n,j}\le\sqrt2\,I_i^{1/2}\beta_{n,i}\qquad(i,j\in\Lambda,\ i\le j). \tag{C.5}\]
+```math
+I_j^{1/2}\beta_{n,j}\le\sqrt2\,I_i^{1/2}\beta_{n,i}\qquad(i,j\in\Lambda,\ i\le j).\qquad\text{(C.5)}
+```
 
-**Theorem 2′.** *There is an absolute constant \(m_*\) with the following property. Let \(m_0\ge m_*\), \(\Lambda=\{1,\dots,N\}\), let \(I_j>0\) satisfy (C.5), let \(B_0\) be a box as in Section 4.4 with (4.9), and let \(H_0\) be as in Theorem 2 with (H1) and (H2) (with the present weights and \(g_0=1\)). Then there is a Borel set \(G\subset B_0\) with \(\mathbb P(G)\ge1-2^{-m_0/2}\), such that for every \(v\in G\) there are \(\omega\) and \(A_k\) as in Theorem 2 with the properties (a), (c), (d), (e) and, in place of (b),*
+**Theorem 2′.** *There is an absolute constant m<sub>\*</sub> with the following property. Let m<sub>0</sub> ≥ m<sub>\*</sub>, Λ = {1,…,N}, let I<sub>j</sub> > 0 satisfy (C.5), let B<sub>0</sub> be a box as in Section 4.4 with (4.9), and let H<sub>0</sub> be as in Theorem 2 with (H1) and (H2) (with the present weights and g<sub>0</sub> = 1). Then there is a Borel set G ⊂ B<sub>0</sub> with ℙ(G) ≥ 1−2<sup>−m<sub>0</sub>/2</sup>, such that for every v ∈ G there are ω and A<sub>k</sub> as in Theorem 2 with the properties (a), (c), (d), (e) and, in place of (b),*
 
-*(b′) \(\displaystyle\sum_{l\in\mathbb Z^\Lambda}V_k(l)^s\,|A_{k,l}|^s\,e^{s|l|/2}\le2^{-m_0/300}\) for all \(k\in\Lambda\), where \(\displaystyle V_k(l)=\max\Bigl\{\beta_{0,k}^{-1},\max_{j\in\operatorname{supp}(l+\mathbf e_k)}\Bigl(\frac{I_k}{I_j}\Bigr)^{1/2}\Bigr\}\).* (The maximum over the empty set is \(0\), so \(V_k(-\mathbf e_k)=\beta_{0,k}^{-1}\). The same convention is used for \(V_{n,k}(0)\) and \(\mathsf V_j(0)\) below.)
+*(b′) $`\displaystyle\sum_{l\inℤ^\Lambda}V_k(l)^s\,|A_{k,l}|^s\,e^{s|l|/2}\le2^{-m_0/300}`$ for all k ∈ Λ, where $`\displaystyle V_k(l)=\max\Bigl\{\beta_{0,k}^{-1},\max_{j\in\mathrm{supp}(l+𝐞_k)}\Bigl(\frac{I_k}{I_j}\Bigr)^{1/2}\Bigr\}`$.* (The maximum over the empty set is 0, so V<sub>k</sub>(−𝐞<sub>k</sub>) = β<sub>0,k</sub><sup>−1</sup>. The same convention is used for V<sub>n,k</sub>(0) and 𝖵<sub>j</sub>(0) below.)
 
-*Proof.* We go through the proof of Theorem 2. Sections 4.1–4.3 hold for arbitrary weights \(\beta_j\ge1\). In Section 4.4 the numbers \(J_n\) are used only through (4.9), \(J_n\le J_{n+1}\) and \(J_n\to\infty\); so Lemma 4.6 does not change.
+*Proof.* We go through the proof of Theorem 2. Sections 4.1–4.3 hold for arbitrary weights β<sub>j</sub> ≥ 1. In Section 4.4 the numbers J<sub>n</sub> are used only through (4.9), J<sub>n</sub> ≤ J<sub>n+1</sub> and J<sub>n</sub> → ∞; so Lemma 4.6 does not change.
 
-*Section 4.6.* We use the new types; \(E^Z\) consists of the monomials \(y_j\), \(E^{\rm good}\) and \(E^{\rm bad}\) of those with \(l\ne0\), \(a_n(\mu)\le2\), whatever \(|m|\) is, and \(E^Q\) of those of type \(Q\). If \(l\ne0\) and \(a_n(\mu)\le2\), then \(l\) is \(n\)-admissible. By (4.3) \(\{\mathcal N,e_\mu\}=-\mathrm i(l\cdot\omega)e_\mu\) for every \(\mu=(l,m)\), so \(\{\mathcal N,F_i\}=-Y_i\). That \(|m|\le1\) for the monomials of type \(R\) was not used in Section 4.6. All formulas and estimates up to (4.16) hold without change.
+*Section 4.6.* We use the new types; E<sup>Z</sup> consists of the monomials y<sub>j</sub>, E<sup>good</sup> and E<sup>bad</sup> of those with l ≠ 0, a<sub>n</sub>(μ) ≤ 2, whatever |m| is, and E<sup>Q</sup> of those of type Q. If l ≠ 0 and a<sub>n</sub>(μ) ≤ 2, then l is n-admissible. By (4.3) $`\{𝒩,e_\mu\}=-\mathrm i(l\cdot\omega)e_\mu`$ for every μ = (l,m), so {𝒩,F<sub>i</sub>} = −Y<sub>i</sub>. That |m| ≤ 1 for the monomials of type R was not used in Section 4.6. All formulas and estimates up to (4.16) hold without change.
 
-*Section 4.7.* The monomials of \(B^{\rm bad}\) and \(Y_{200}\) have \(l\ne0\) and \(a_{n+1}(\mu)\le a_n(\mu)\le2\); they belong to \(R_{n+1}\). Lemma 4.7 is replaced by the following lemma.
+*Section 4.7.* The monomials of B<sup>bad</sup> and Y<sub>200</sub> have l ≠ 0 and a<sub>n+1</sub>(μ) ≤ a<sub>n</sub>(μ) ≤ 2; they belong to R<sub>n+1</sub>. Lemma 4.7 is replaced by the following lemma.
 
-**Lemma C.1.** *Let \(m_0\) be large, let \(E\) be a series with coefficients in \(C^1(B_{n+1})\), let \(E_*\) be the part of \(E\) which consists of the monomials with \(l=0\), and \(E_a\) the part which consists of the monomials with \(l\neq0\) and \(a_n(\mu)=a\). For \(\sigma_{n+1}\le\sigma''\le1\)*
+**Lemma C.1.** *Let m<sub>0</sub> be large, let E be a series with coefficients in C<sup>1</sup>(B<sub>n+1</sub>), let E<sub>\*</sub> be the part of E which consists of the monomials with l = 0, and E<sub>a</sub> the part which consists of the monomials with l ≠ 0 and a<sub>n</sub>(μ) = a. For σ<sub>n+1</sub> ≤ σ″ ≤ 1*
 
-\[ \bigl\|[\![E_*]\!]_{n+1,\sigma_{n+1}}\bigr\|\le\bigl\|[\![E_*]\!]'_{n,\sigma''}\bigr\|,\qquad\bigl\|[\![E_a]\!]_{n+1,\sigma_{n+1}}\bigr\|\le\Theta_a\bigl\|[\![E_a]\!]'_{n,\sigma''}\bigr\|, \]
+```math
+\bigl\|[\![E_*]\!]_{n+1,\sigma_{n+1}}\bigr\|\le\bigl\|[\![E_*]\!]'_{n,\sigma''}\bigr\|,\qquad\bigl\|[\![E_a]\!]_{n+1,\sigma_{n+1}}\bigr\|\le\Theta_a\bigl\|[\![E_a]\!]'_{n,\sigma''}\bigr\|,
+```
 
-*with \(\Theta_a\le2^{0.205m_n}\) for \(a\le2\) and \(\sum_{a\ge3}\Theta_a\le2^{-0.18m_n}\). (As in Lemma 4.7 the factor \(\rho_n^{|m|-1}\) is not included.)*
+*with Θ<sub>a</sub> ≤ 2<sup>0.205m<sub>n</sub></sup> for a ≤ 2 and ∑<sub>a≥3</sub> Θ<sub>a</sub> ≤ 2<sup>−0.18m<sub>n</sub></sup>. (As in Lemma 4.7 the factor ρ<sub>n</sub><sup>|m|−1</sup> is not included.)*
 
-*Proof.* The coefficient norms are the same on both sides. In the row \(k\) of (4.6) and for a monomial \(\mu\) with \(k\in\operatorname{supp}\mu\) the quotient of the weights of the levels \(n+1\) and \(n\) is at most
+*Proof.* The coefficient norms are the same on both sides. In the row k of (4.6) and for a monomial μ with k ∈ supp μ the quotient of the weights of the levels n+1 and n is at most
 
-\[ \exp\Bigl(2s\,\mathsf d_n(k)-s\sum_jd_j(\mu)\,\mathsf d_n(j)\Bigr). \]
+```math
+\exp\Bigl(2s\,𝖽_n(k)-s\sum_jd_j(\mu)\,𝖽_n(j)\Bigr).
+```
 
-Since \(d_k(\mu)\ge1\), this is at most \(e^{s\bar{\mathsf d}_n}=2^{m_n/5}\) by (C.4). If \(l=0\), then \(d_k(\mu)=2m_k\ge2\), and it is at most \(1\). If \(a_n(\mu)=a\ge3\), then \(\sum_jd_j(\mu)\mathsf d_n(j)\ge a\bar{\mathsf d}_n\), and it is at most \(e^{-s(a-2)\bar{\mathsf d}_n}=2^{-(a-2)m_n/5}\).
+Since d<sub>k</sub>(μ) ≥ 1, this is at most $`e^{s\bar{𝖽}_n}=2^{m_n/5}`$ by (C.4). If l = 0, then d<sub>k</sub>(μ) = 2m<sub>k</sub> ≥ 2, and it is at most 1. If a<sub>n</sub>(μ) = a ≥ 3, then $`\sum_jd_j(\mu)𝖽_n(j)\ge a\bar{𝖽}_n`$, and it is at most $`e^{-s(a-2)\bar{𝖽}_n}=2^{-(a-2)m_n/5}`$.
 
-The monomials with \(l=0\) belong to the class \(0\) at both levels. For \(l\ne0\) the number \(\nu_a(c)\) of the classes of level \(n+1\) in a class \(c\) of level \(n\), which contain monomials with \(a_n(\mu)=a\), is estimated as in the proof of Lemma 4.7: \(\nu_a(c)\le J_{n+1}+1\le2\cdot2^{0.004m_n}\) for \(a\le2\), and \(\nu_a(c)\le(2J_{n+1}+1)^a\le(3\cdot2^{0.004m_n})^a\) in general. So \(\Theta_a\le2\cdot2^{0.204m_n}\) for \(a\le2\), and \(\sum_{a\ge3}\Theta_a\le\sum_{a\ge3}(3\cdot2^{0.004m_n})^a2^{-(a-2)m_n/5}\le2^{-0.18m_n}\). ∎
+The monomials with l = 0 belong to the class 0 at both levels. For l ≠ 0 the number ν<sub>a</sub>(c) of the classes of level n+1 in a class c of level n, which contain monomials with a<sub>n</sub>(μ) = a, is estimated as in the proof of Lemma 4.7: ν<sub>a</sub>(c) ≤ J<sub>n+1</sub>+1 ≤ 2·2<sup>0.004m<sub>n</sub></sup> for a ≤ 2, and ν<sub>a</sub>(c) ≤ (2J<sub>n+1</sub>+1)<sup>a</sup> ≤ (3·2<sup>0.004m<sub>n</sub></sup>)<sup>a</sup> in general. So Θ<sub>a</sub> ≤ 2·2<sup>0.204m<sub>n</sub></sup> for a ≤ 2, and $`\sum_{a\ge3}\Theta_a\le\sum_{a\ge3}(3\cdot2^{0.004m_n})^a2^{-(a-2)m_n/5}\le2^{-0.18m_n}`$. ∎
 
-\(Q'\) consists of monomials with \(l=0\), \(|m|\ge2\), for which \((\rho_n^{|m|-1})^s\le2^{-0.1m_n}\), and of monomials with \(l\ne0\), \(a_n(\mu)\ge3\), for which \((\rho_n^{|m|-1})^s\le2^{0.1m_n}\). By Lemma C.1 and (4.15) the norm of \(\rho_n^{-1}Q'\) at the level \(n+1\) is at most
+Q′ consists of monomials with l = 0, |m| ≥ 2, for which (ρ<sub>n</sub><sup>|m|−1</sup>)<sup>s</sup> ≤ 2<sup>−0.1m<sub>n</sub></sup>, and of monomials with l ≠ 0, a<sub>n</sub>(μ) ≥ 3, for which (ρ<sub>n</sub><sup>|m|−1</sup>)<sup>s</sup> ≤ 2<sup>0.1m<sub>n</sub></sup>. By Lemma C.1 and (4.15) the norm of ρ<sub>n</sub><sup>−1</sup>Q′ at the level n+1 is at most
 
-\[ \bigl(2^{-0.1m_n}+2^{0.1m_n}2^{-0.18m_n}\bigr)\cdot2\epsilon_n\le2^{-0.07m_n}\le\tfrac14\epsilon_{n+1}. \]
+```math
+\bigl(2^{-0.1m_n}+2^{0.1m_n}2^{-0.18m_n}\bigr)\cdot2\epsilon_n\le2^{-0.07m_n}\le\tfrac14\epsilon_{n+1}.
+```
 
-The contribution of \(\rho_n^{-1}Y_{200}\) is at most \(3\cdot2^{(0.1+0.205-1.2)m_n}\epsilon_n\le\frac14\epsilon_{n+1}\), and for \(\rho_n^{-1}B^{\rm bad}\) we get \(3\cdot2^{0.305m_n}(S_1+S_2)\) with \(S_1,S_2\) as in Section 4.7 and \(S_2\le2^{-m_n}\).
+The contribution of ρ<sub>n</sub><sup>−1</sup>Y<sub>200</sub> is at most 3·2<sup>(0.1+0.205−1.2)m<sub>n</sub></sup> ϵ<sub>n</sub> ≤ ¼ϵ<sub>n+1</sub>, and for ρ<sub>n</sub><sup>−1</sup>B<sup>bad</sup> we get 3·2<sup>0.305m<sub>n</sub></sup>(S<sub>1</sub>+S<sub>2</sub>) with S<sub>1</sub>, S<sub>2</sub> as in Section 4.7 and S<sub>2</sub> ≤ 2<sup>−m<sub>n</sub></sup>.
 
-*Section 4.8.* As before \(\mathbb E(S_1\mid\mathfrak F_n)\le64\cdot2^{-0.95m_n}\) on \(G_n\). By Markov's inequality \(3\cdot2^{0.305m_n}(S_1+S_2)\le\frac14\epsilon_{n+1}\) outside a set of conditional probability at most \(2^{-0.6m_n}\), because \(0.305-0.95+0.04<-0.6\). So \(\mathbb P(G_n\setminus G_{n+1})\le2^{-0.6m_n}\) and \(\mathbb P(B_0\setminus G)\le2^{-m_0/2}\).
+*Section 4.8.* As before 𝔼(S<sub>1</sub> | 𝔉<sub>n</sub>) ≤ 64·2<sup>−0.95m<sub>n</sub></sup> on G<sub>n</sub>. By Markov's inequality 3·2<sup>0.305m<sub>n</sub></sup>(S<sub>1</sub>+S<sub>2</sub>) ≤ ¼ϵ<sub>n+1</sub> outside a set of conditional probability at most 2<sup>−0.6m<sub>n</sub></sup>, because 0.305−0.95+0.04 < −0.6. So ℙ(G<sub>n</sub>∖G<sub>n+1</sub>) ≤ 2<sup>−0.6m<sub>n</sub></sup> and ℙ(B<sub>0</sub>∖G) ≤ 2<sup>−m<sub>0</sub>/2</sup>.
 
-*Section 4.9.* Let \(v\in G\) be fixed. Let \([\cdot]^\bullet_{n,\sigma}\) and \([\![\cdot]\!]^\bullet_{n,\sigma}\) be the norms of Section 4.2 for series with numerical coefficients, with the weights \(\beta_j=\beta_{n,j}\), \(\varkappa_j=1\), and with \(\mathcal C=\{0\}\), \(g=1\); the scale is \(\varsigma_n\). Lemmas 4.1–4.5 hold for these norms (they are numbers now, and the convolution is the product). The domain is \(\mathcal D_{n,\sigma}=\{|z_j|,|\bar z_j|\le e^\sigma\beta_{n,j},\,|y_j|\le e^{2\sigma}\beta_{n,j}^2\}\). Obviously \([\![G]\!]^\bullet_{n,\sigma}\le\|[\![G]\!]_{n,\sigma}\|\), and the same for \([\![\cdot]\!]'\). So Lemma 4.8 is not needed, and we get as in Section 4.9 for the map \(\Phi_n\) defined there
+*Section 4.9.* Let v ∈ G be fixed. Let [·]<sup>•</sup><sub>n,σ</sub> and [[·]]<sup>•</sup><sub>n,σ</sub> be the norms of Section 4.2 for series with numerical coefficients, with the weights β<sub>j</sub> = β<sub>n,j</sub>, ϰ<sub>j</sub> = 1, and with 𝒞 = {0}, g = 1; the scale is ς<sub>n</sub>. Lemmas 4.1–4.5 hold for these norms (they are numbers now, and the convolution is the product). The domain is $`𝒟_{n,\sigma}=\{|z_j|,|\bar z_j|\le e^\sigma\beta_{n,j},\,|y_j|\le e^{2\sigma}\beta_{n,j}^2\}`$. Obviously [[G]]<sup>•</sup><sub>n,σ</sub> ≤ ‖[[G]]<sub>n,σ</sub>‖, and the same for [[·]]′. So Lemma 4.8 is not needed, and we get as in Section 4.9 for the map Φ<sub>n</sub> defined there
 
-\[ [\Phi_n-\mathrm{id}]^\bullet_{n,\sigma_{n+1}+\delta_n}\le f_n:=2^{-0.005m_n}. \tag{C.6}\]
+```math
+[\Phi_n-\mathrm{id}]^\bullet_{n,\sigma_{n+1}+\delta_n}\le f_n:=2^{-0.005m_n}.\qquad\text{(C.6)}
+```
 
-As \(\beta_{n+1,j}\le\beta_{n,j}\) and \(\varsigma_{n+1}\le\varsigma_n\), the set \(\mathcal D_{n+1,\sigma}\) of the level \(n+1\) is contained in the set \(\mathcal D_{n,\sigma}\) of the level \(n\) (as sets of points \((z,\bar z)\)), and \(\Phi_n\) maps \(\mathcal D_{n+1,\sigma_{n+1}}\) into \(\mathcal D_{n,\sigma_{n+1}+\delta_n}\subset\mathcal D_{n,\sigma_n}\). Hence \(\Psi_n=\Phi_0\circ\dots\circ\Phi_{n-1}\) is defined on \(\mathcal D_{n,\sigma_n}\), with values in \(\mathcal D_{0,\sigma_1+\delta_0}\) (for \(n\ge1\)).
+As β<sub>n+1,j</sub> ≤ β<sub>n,j</sub> and ς<sub>n+1</sub> ≤ ς<sub>n</sub>, the set 𝒟<sub>n+1,σ</sub> of the level n+1 is contained in the set 𝒟<sub>n,σ</sub> of the level n (as sets of points (z,z̄)), and Φ<sub>n</sub> maps 𝒟<sub>n+1,σ<sub>n+1</sub></sub> into 𝒟<sub>n,σ<sub>n+1</sub>+δ<sub>n</sub></sub> ⊂ 𝒟<sub>n,σ<sub>n</sub></sub>. Hence Ψ<sub>n</sub> = Φ<sub>0</sub>∘…∘Φ<sub>n−1</sub> is defined on 𝒟<sub>n,σ<sub>n</sub></sub>, with values in 𝒟<sub>0,σ<sub>1</sub>+δ<sub>0</sub></sub> (for n ≥ 1).
 
-*A norm for \(\Psi_n\).* The components of \(\Psi_n\) belong to the level \(0\), its arguments to the level \(n\). For families \(A=(A_x)\), \(x\in\{z_k,\bar z_k:k\in\Lambda\}\), of series in the monomials of the level \(n\) let
+*A norm for Ψ<sub>n</sub>.* The components of Ψ<sub>n</sub> belong to the level 0, its arguments to the level n. For families A = (A<sub>x</sub>), x ∈ {z<sub>k</sub>,z̄<sub>k</sub>: k ∈ Λ}, of series in the monomials of the level n let
 
-\[ N_{n,\sigma}(A)=\sup_x\sum_\mu V_{n,k}(\mu)^s\,|A_{x,\mu}|^s\,w_{n,\sigma}(\mu)\ \ (k=k(x)),\qquad V_{n,k}(\mu)=\max\Bigl\{\beta_{0,k}^{-1},\max_{j\in\operatorname{supp}\mu}\frac{I_k^{1/2}}{I_j^{1/2}\beta_{n,j}}\Bigr\}, \]
+```math
+N_{n,\sigma}(A)=\sup_x\sum_\mu V_{n,k}(\mu)^s\,|A_{x,\mu}|^s\,w_{n,\sigma}(\mu)\ \ (k=k(x)),\qquad V_{n,k}(\mu)=\max\Bigl\{\beta_{0,k}^{-1},\max_{j\in\mathrm{supp}\,\mu}\frac{I_k^{1/2}}{I_j^{1/2}\beta_{n,j}}\Bigr\},
+```
 
-\(w_{n,\sigma}(\mu)=\prod_j(e^\sigma\beta_{n,j})^{s\,d_j(\mu)}\).
+w<sub>n,σ</sub>(μ) = ∏<sub>j</sub> (e<sup>σ</sup> β<sub>n,j</sub>)<sup>sd<sub>j</sub>(μ)</sup>.
 
-**Lemma C.2.** *(a) \(V_{n,k}(\mu)\le\sqrt2\,\beta_{n,k}^{-1}W_k(\mu)^{1/s}\).*
+**Lemma C.2.** *(a) V<sub>n,k</sub>(μ) ≤ √2 β<sub>n,k</sub><sup>−1</sup>W<sub>k</sub>(μ)<sup>1/s</sup>.*
 
-*(b) If \(i\in\operatorname{supp}\mu\) and \(j\in\operatorname{supp}\nu\), then \(I_k^{1/2}/(I_j^{1/2}\beta_{n,j})\le\sqrt2\,V_{n,k}(\mu)\,W_i(\nu)^{1/s}\).*
+*(b) If i ∈ supp μ and j ∈ supp ν, then $`I_k^{1/2}/(I_j^{1/2}\beta_{n,j})\le\sqrt2\,V_{n,k}(\mu)\,W_i(\nu)^{1/s}`$.*
 
-*(c) \(V_{n+1,k}(\mu)^sw_{n+1,\sigma}(\mu)\le V_{n,k}(\mu)^sw_{n,\sigma}(\mu)\).*
+*(c) V<sub>n+1,k</sub>(μ)<sup>s</sup> w<sub>n+1,σ</sub>(μ) ≤ V<sub>n,k</sub>(μ)<sup>s</sup> w<sub>n,σ</sub>(μ).*
 
-*(d) Let \(0<\delta\le1\), \(\frac12\le\sigma\), \(\sigma+\delta\le1\), and let \(u=(u_x)_{x\in\mathcal X}\) be a family with \([u]^\bullet_{n,\sigma}\le\frac14s\delta\). Then \(N_{n,\sigma}\bigl(A\circ(\mathrm{id}+u)-A\bigr)\le\frac4{s\delta}[u]_{n,\sigma}^\bullet N_{n,\sigma+\delta}(A)\).*
+*(d) Let 0 < δ ≤ 1, ½ ≤ σ, σ+δ ≤ 1, and let u = (u<sub>x</sub>)<sub>x∈𝒳</sub> be a family with [u]<sup>•</sup><sub>n,σ</sub> ≤ ¼sδ. Then $`N_{n,\sigma}\bigl(A\circ(\mathrm{id}+u)-A\bigr)\le\frac4{s\delta}[u]_{n,\sigma}^\bullet N_{n,\sigma+\delta}(A)`$.*
 
-*Proof.* For all \(i,j\in\Lambda\) we have
+*Proof.* For all i, j ∈ Λ we have
 
-\[ \frac{I_i^{1/2}\beta_{n,i}}{I_j^{1/2}\beta_{n,j}}\le\sqrt2\max\Bigl\{1,\Bigl(\frac{I_i}{I_j}\Bigr)^{1/2}\Bigr\}, \]
+```math
+\frac{I_i^{1/2}\beta_{n,i}}{I_j^{1/2}\beta_{n,j}}\le\sqrt2\max\Bigl\{1,\Bigl(\frac{I_i}{I_j}\Bigr)^{1/2}\Bigr\},
+```
 
-for \(i\le j\) because of \(\beta_{n,i}\le\beta_{n,j}\), and for \(i>j\) by (C.5). For \(i=k\), \(j\in\operatorname{supp}\mu\), together with \(\beta_{n,k}\le\beta_{0,k}\), this gives (a). For \(i\in\operatorname{supp}\mu\), \(j\in\operatorname{supp}\nu\) the left side is at most \(\sqrt2\,W_i(\nu)^{1/s}\), and \(I_k^{1/2}/(I_i^{1/2}\beta_{n,i})\le V_{n,k}(\mu)\). The product of these two inequalities is (b). (c) The numbers \(\beta_{n,j}\) do not increase with \(n\), and for \(j\in\operatorname{supp}\mu\) \(\beta_{n,j}^{-1}\prod_i\beta_{n,i}^{d_i(\mu)}\) is a product of nonnegative powers of them.
+for i ≤ j because of β<sub>n,i</sub> ≤ β<sub>n,j</sub>, and for i > j by (C.5). For i = k, j ∈ supp μ, together with β<sub>n,k</sub> ≤ β<sub>0,k</sub>, this gives (a). For i ∈ supp μ, j ∈ supp ν the left side is at most √2 W<sub>i</sub>(ν)<sup>1/s</sup>, and I<sub>k</sub><sup>1/2</sup>/(I<sub>i</sub><sup>1/2</sup> β<sub>n,i</sub>) ≤ V<sub>n,k</sub>(μ). The product of these two inequalities is (b). (c) The numbers β<sub>n,j</sub> do not increase with n, and for j ∈ supp μ β<sub>n,j</sub><sup>−1</sup> ∏<sub>i</sub> β<sub>n,i</sub><sup>d<sub>i</sub>(μ)</sup> is a product of nonnegative powers of them.
 
-(d) We repeat the proof of Lemma 4.3 for \(w=A\), with \(V_{n,k}(\mu)^s\) in place of \(\beta_k^{-sd_x}W_k(\mu)\) in the rows of \(A\). Consider a term in which the factors \(x_1,\dots,x_q\) of \(e_\mu\), at the sites \(k_1,\dots,k_q\in\operatorname{supp}\mu\), are replaced by monomials \(e_{\nu_1},\dots,e_{\nu_q}\) of \(u_{x_1},\dots,u_{x_q}\). The monomials of its expansion have their supports in \(\operatorname{supp}\mu\cup\bigcup_i\operatorname{supp}\nu_i\), so by (b) their \(V_{n,k}\) is at most \(V_{n,k}(\mu)\prod_i\sqrt2\,W_{k_i}(\nu_i)^{1/s}\). This replaces (4.5). The rest of the proof is the same and gives the bound \(\sum_{q\ge1}\bigl(2^{s/2}(s\delta)^{-1}[u]^\bullet_{n,\sigma}\bigr)^qN_{n,\sigma+\delta}(A)\), a geometric series whose quotient is at most \(\frac12\). ∎
+(d) We repeat the proof of Lemma 4.3 for w = A, with V<sub>n,k</sub>(μ)<sup>s</sup> in place of β<sub>k</sub><sup>−sd<sub>x</sub></sup> W<sub>k</sub>(μ) in the rows of A. Consider a term in which the factors x<sub>1</sub>, …, x<sub>q</sub> of e<sub>μ</sub>, at the sites k<sub>1</sub>, …, k<sub>q</sub> ∈ supp μ, are replaced by monomials e<sub>ν<sub>1</sub></sub>, …, e<sub>ν<sub>q</sub></sub> of u<sub>x<sub>1</sub></sub>, …, u<sub>x<sub>q</sub></sub>. The monomials of its expansion have their supports in supp μ∪⋃<sub>i</sub> supp ν<sub>i</sub>, so by (b) their V<sub>n,k</sub> is at most V<sub>n,k</sub>(μ) ∏<sub>i</sub> √2 W<sub>k<sub>i</sub></sub>(ν<sub>i</sub>)<sup>1/s</sup>. This replaces (4.5). The rest of the proof is the same and gives the bound ∑<sub>q≥1</sub> (2<sup>s/2</sup>(sδ)<sup>−1</sup>[u]<sup>•</sup><sub>n,σ</sub>)<sup>q</sup> N<sub>n,σ+δ</sub>(A), a geometric series whose quotient is at most ½. ∎
 
-As in Section 4.9 write \(x\circ\Psi_n=x+A_x^{(n)}\) for \(x\in\{z_k,\bar z_k\}\), so \(A^{(0)}=0\) and
+As in Section 4.9 write x∘Ψ<sub>n</sub> = x+A<sub>x</sub><sup>(n)</sup> for x ∈ {z<sub>k</sub>,z̄<sub>k</sub>}, so A<sup>(0)</sup> = 0 and
 
-\[ A^{(n+1)}=(\Phi_n-\mathrm{id})+A^{(n)}\circ\Phi_n, \]
+```math
+A^{(n+1)}=(\Phi_n-\mathrm{id})+A^{(n)}\circ\Phi_n,
+```
 
-rewritten in the variables of level \(n+1\), which multiplies the coefficients by \(\rho_n^{|m|}\le1\). By Lemma C.2(a) and (C.6) \(N_{n,\sigma_{n+1}}(\Phi_n-\mathrm{id})\le2f_n\). With Lemma C.2(c) and (d) we obtain
+rewritten in the variables of level n+1, which multiplies the coefficients by ρ<sub>n</sub><sup>|m|</sup> ≤ 1. By Lemma C.2(a) and (C.6) N<sub>n,σ<sub>n+1</sub></sub>(Φ<sub>n</sub>−id) ≤ 2f<sub>n</sub>. With Lemma C.2(c) and (d) we obtain
 
-\[ N_{n+1,\sigma_{n+1}}(A^{(n+1)})\le2f_n+\bigl(1+Cf_n/\delta_n\bigr)N_{n,\sigma_n}(A^{(n)}),\qquad\text{hence}\quad N_{n,\sigma_n}(A^{(n)})\le5\sum_{i<n}f_i\le2^{-0.004m_0}. \tag{C.7}\]
+```math
+N_{n+1,\sigma_{n+1}}(A^{(n+1)})\le2f_n+\bigl(1+Cf_n/\delta_n\bigr)N_{n,\sigma_n}(A^{(n)}),\qquad\text{hence}\quad N_{n,\sigma_n}(A^{(n)})\le5\sum_{i<n}f_i\le2^{-0.004m_0}.\qquad\text{(C.7)}
+```
 
-In the same way \(N_{n+1,\sigma_{n+1}}(A^{(n+1)}-A^{(n)})\le2f_n+Cf_n/\delta_n\), where \(A^{(n)}\) is rewritten in the variables of level \(n+1\).
+In the same way N<sub>n+1,σ<sub>n+1</sub></sub>(A<sup>(n+1)</sup>−A<sup>(n)</sup>) ≤ 2f<sub>n</sub>+Cf<sub>n</sub>/δ<sub>n</sub>, where A<sup>(n)</sup> is rewritten in the variables of level n+1.
 
-*The limit \(n\to\infty\).* \(N\) is fixed. There is \(n_N\) such that \(J_{n-1}\ge N\), i.e. \(\beta_{n,j}=1\) for all \(j\in\Lambda\), if \(n\ge n_N\). For these \(n\) the norms \([\cdot]^\bullet_{n,\sigma}\), \([\![\cdot]\!]^\bullet_{n,\sigma}\) are the norms \([\cdot]^\circ_\sigma\), \([\![\cdot]\!]^\circ_\sigma\) of Section 4.9. Let \(\mathbf K_n(\theta)=\Psi_n(z=e^{\mathrm i\theta},\bar z=e^{-\mathrm i\theta})\) and \(A_{k,l}^{(n)}\) be as there; \(A_{k,l}^{(n)}\) is the coefficient of \(A_{z_k}^{(n)}\) at \(\mu=(l+\mathbf e_k,0)\), and for \(n\ge n_N\) we have \(V_{n,k}(\mu)=V_k(l)\) for this \(\mu\). By (C.7) and \(|l|\le|l+\mathbf e_k|+1\) the left side of (b′), with \(A^{(n)}\) in place of \(A\), is at most \(e^{s/2}2^{-0.004m_0}\le2^{-m_0/300}\) for \(n\ge n_N\). The bound for the differences shows that \(\mathbf K_n\) converges uniformly on \(\{|\mathrm{Im}\,\theta_j|\le\frac12\}\) (here \(V_k(l)\ge\min_j\beta_{0,j}^{-1}>0\) is sufficient, since \(N\) is fixed), and (b′) follows. The proofs of (a), (c), (d), (e) in Section 4.9 deal with the limit \(n\to\infty\) for fixed \(N\), with Lemma 4.6(b), and with exactness. They hold here, if in the proof of (a) we consider only \(n\ge n_N\). (There the Lipschitz constant of \(A_x^{(n)}\) on \(\mathcal D^\circ_{1/2}\) is bounded independently of \(n\) by (C.7), and the values of \(\Psi_n\) lie in the compact set \(\mathcal D_{0,\sigma_1+\delta_0}\), on which the vector field of \(H_0\) is continuous by (H2) and Lemma 4.2.) ∎
+*The limit n → ∞.* N is fixed. There is n<sub>N</sub> such that J<sub>n−1</sub> ≥ N, i.e. β<sub>n,j</sub> = 1 for all j ∈ Λ, if n ≥ n<sub>N</sub>. For these n the norms [·]<sup>•</sup><sub>n,σ</sub>, [[·]]<sup>•</sup><sub>n,σ</sub> are the norms [·]<sup>∘</sup><sub>σ</sub>, [[·]]<sup>∘</sup><sub>σ</sub> of Section 4.9. Let $`𝐊_n(\theta)=\Psi_n(z=e^{\mathrm i\theta},\bar z=e^{-\mathrm i\theta})`$ and A<sub>k,l</sub><sup>(n)</sup> be as there; A<sub>k,l</sub><sup>(n)</sup> is the coefficient of A<sub>z<sub>k</sub></sub><sup>(n)</sup> at μ = (l+𝐞<sub>k</sub>,0), and for n ≥ n<sub>N</sub> we have V<sub>n,k</sub>(μ) = V<sub>k</sub>(l) for this μ. By (C.7) and |l| ≤ |l+𝐞<sub>k</sub>|+1 the left side of (b′), with A<sup>(n)</sup> in place of A, is at most e<sup>s/2</sup> 2<sup>−0.004m<sub>0</sub></sup> ≤ 2<sup>−m<sub>0</sub>/300</sup> for n ≥ n<sub>N</sub>. The bound for the differences shows that 𝐊<sub>n</sub> converges uniformly on {|Im θ<sub>j</sub>| ≤ ½} (here V<sub>k</sub>(l) ≥ min<sub>j</sub> β<sub>0,j</sub><sup>−1</sup> > 0 is sufficient, since N is fixed), and (b′) follows. The proofs of (a), (c), (d), (e) in Section 4.9 deal with the limit n → ∞ for fixed N, with Lemma 4.6(b), and with exactness. They hold here, if in the proof of (a) we consider only n ≥ n<sub>N</sub>. (There the Lipschitz constant of A<sub>x</sub><sup>(n)</sup> on 𝒟<sup>∘</sup><sub>1/2</sub> is bounded independently of n by (C.7), and the values of Ψ<sub>n</sub> lie in the compact set 𝒟<sub>0,σ<sub>1</sub>+δ<sub>0</sub></sub>, on which the vector field of H<sub>0</sub> is continuous by (H2) and Lemma 4.2.) ∎
 
 ### C.3 The normal form for a longer time
 
-**Lemma C.3.** *Let \(\mathsf T\ge1\). Proposition 3.1 remains true if \(\varepsilon_1\) is replaced by a number \(\varepsilon_1(\mathsf T)>0\), \(e^{-6}\) and \(e^{-7}\) by \(e^{-6\mathsf T}\) and \(e^{-6\mathsf T-1}\), and \(e^{|p(\gamma)|/4}\) by \(e^{\mathsf T|p(\gamma)|/4}\). Moreover, let \(R=e^{-6\mathsf T-1}\rho\), and let \(n_1(\gamma)\) be the largest element of \(\operatorname{supp}\gamma\). Then for \(k\le N\)*
+**Lemma C.3.** *Let 𝖳 ≥ 1. Proposition 3.1 remains true if ε<sub>1</sub> is replaced by a number ε<sub>1</sub>(𝖳) > 0, e<sup>−6</sup> and e<sup>−7</sup> by e<sup>−6𝖳</sup> and e<sup>−6𝖳−1</sup>, and e<sup>|p(γ)|/4</sup> by e<sup>𝖳|p(γ)|/4</sup>. Moreover, let R = e<sup>−6𝖳−1</sup> ρ, and let n<sub>1</sub>(γ) be the largest element of supp γ. Then for k ≤ N*
 
-\[ \sum_\gamma\|\xi_{k,\gamma}\|_{(0)}\max\Bigl\{1,\frac{n_1(\gamma)}k\Bigr\}^{3/2}R^{|\gamma|}\,\Pi(\gamma)^{-3/2}\le C(\mathsf T)\,\rho\,\varepsilon\,k^{-3/2}. \tag{C.8}\]
+```math
+\sum_\gamma\|\xi_{k,\gamma}\|_{(0)}\max\Bigl\{1,\frac{n_1(\gamma)}k\Bigr\}^{3/2}R^{|\gamma|}\,\Pi(\gamma)^{-3/2}\le C(𝖳)\,\rho\,\varepsilon\,k^{-3/2}.\qquad\text{(C.8)}
+```
 
-*Proof.* We consider (3.5) for \(0\le t\le\mathsf T\), with the same weights \(w_\gamma(t)=(e^{-6t}\rho)^{|\gamma|-2}e^{t|p(\gamma)|/4}\). The inequality (3.7) and its proof are correct for all \(0\le s\le t\), and \(\int_0^te^{-(t-s)|\gamma|}ds\le|\gamma|^{-1}\) for all \(t\). So the estimates of Section 3.2 hold with \(\sup_{0\le t\le\mathsf T}\), and for \(t=\mathsf T\) we get (3.3) in the new form. In Section 3.3 we put \(r_0=e^{-6\mathsf T}\rho\), \(R=e^{-1}r_0\) and solve \(x(\tau)=\mathrm{id}+\int_\tau^{\mathsf T}X_{F(t)}(x(t))dt\), \(0\le\tau\le\mathsf T\). The bounds for \(\eta\) get an additional factor \(\mathsf T\); so \(\varepsilon\) has to be small depending on \(\mathsf T\), and \(2\varepsilon\mathsf Tr_0\le\rho\varepsilon\) gives (3.4).
+*Proof.* We consider (3.5) for 0 ≤ t ≤ 𝖳, with the same weights w<sub>γ</sub>(t) = (e<sup>−6t</sup> ρ)<sup>|γ|−2</sup> e<sup>t|p(γ)|/4</sup>. The inequality (3.7) and its proof are correct for all 0 ≤ s ≤ t, and ∫<sub>0</sub><sup>t</sup> e<sup>−(t−s)|γ|</sup> ds ≤ |γ|<sup>−1</sup> for all t. So the estimates of Section 3.2 hold with sup<sub>0≤t≤𝖳</sub>, and for t = 𝖳 we get (3.3) in the new form. In Section 3.3 we put r<sub>0</sub> = e<sup>−6𝖳</sup> ρ, R = e<sup>−1</sup>r<sub>0</sub> and solve x(τ) = id + ∫<sub>τ</sub><sup>𝖳</sup> X<sub>F(t)</sub>(x(t))dt, 0 ≤ τ ≤ 𝖳. The bounds for η get an additional factor 𝖳; so ε has to be small depending on 𝖳, and 2ε𝖳r<sub>0</sub> ≤ ρε gives (3.4).
 
-For (C.8) let \(\Lambda_k(\gamma)=\max\{1,n_1(\gamma)/k\}^{3/2}\) and \(|f|_{R,k}=\sum_\gamma\|f_\gamma\|_{(0)}\Lambda_k(\gamma)R^{|\gamma|}\Pi(\gamma)^{-3/2}\). If in a monomial \(q^\gamma\) some of the factors \(q_l\), \(\bar q_l\) are replaced by monomials \(q^{\nu_l}\), then \(\Lambda_k\) of the result is at most \(\Lambda_k(\gamma)\prod_l\Lambda_l(\nu_l)\), because \(n_1(\nu_l)/k=(n_1(\nu_l)/l)\cdot(l/k)\). Let \(r_1=e^{-1/2}r_0>R\). If \(\eta\) is a family with \(|q_l+\eta_l|_{R,l},|\bar q_l+\bar\eta_l|_{R,l}\le r_1l^{-3/2}\) for all \(l\), then it follows that
+For (C.8) let Λ<sub>k</sub>(γ) = max{1,n<sub>1</sub>(γ)/k}<sup>3/2</sup> and |f|<sub>R,k</sub> = ∑<sub>γ</sub> ‖f<sub>γ</sub>‖<sub>(0)</sub> Λ<sub>k</sub>(γ)R<sup>|γ|</sup> Π(γ)<sup>−3/2</sup>. If in a monomial q<sup>γ</sup> some of the factors q<sub>l</sub>, q̄<sub>l</sub> are replaced by monomials q<sup>ν<sub>l</sub></sup>, then Λ<sub>k</sub> of the result is at most Λ<sub>k</sub>(γ) ∏<sub>l</sub> Λ<sub>l</sub>(ν<sub>l</sub>), because n<sub>1</sub>(ν<sub>l</sub>)/k = (n<sub>1</sub>(ν<sub>l</sub>)/l)·(l/k). Let r<sub>1</sub> = e<sup>−1/2</sup> r<sub>0</sub> > R. If η is a family with |q<sub>l</sub>+η<sub>l</sub>|<sub>R,l</sub>, |q̄<sub>l</sub>+η̄<sub>l</sub>|<sub>R,l</sub> ≤ r<sub>1</sub>l<sup>−3/2</sup> for all l, then it follows that
 
-\[ \bigl|X_k(t)\circ(\mathrm{id}+\eta)\bigr|_{R,k}\le\sum_\gamma d_k(\gamma)\,\|F_\gamma(t)\|_{(0)}\,\Lambda_k(\gamma)\,r_1^{|\gamma|-1}\,\Pi(\gamma)^{-3/2}k^{3/2}. \]
+```math
+\bigl|X_k(t)\circ(\mathrm{id}+\eta)\bigr|_{R,k}\le\sum_\gamma d_k(\gamma)\,\|F_\gamma(t)\|_{(0)}\,\Lambda_k(\gamma)\,r_1^{|\gamma|-1}\,\Pi(\gamma)^{-3/2}k^{3/2}.
+```
 
-Here \(\Lambda_k(\gamma)\le1+\sum_{i\in\operatorname{supp}\gamma,\,i>k}(i/k)^{3/2}\), \(d_k(\gamma)(r_1/r_0)^{|\gamma|-2}\le C\) and \(\|F_\gamma\|_{(0)}\le\|P_\gamma\|_{(0)}\). By (3.3) for the norm \(\|\cdot\|_{(0)}\) at the time \(t\), used for the row \(k\) and for all the rows \(i>k\), the right hand side is at most
+Here Λ<sub>k</sub>(γ) ≤ 1 + ∑<sub>i∈supp γ,i>k</sub> (i/k)<sup>3/2</sup>, d<sub>k</sub>(γ)(r<sub>1</sub>/r<sub>0</sub>)<sup>|γ|−2</sup> ≤ C and ‖F<sub>γ</sub>‖<sub>(0)</sub> ≤ ‖P<sub>γ</sub>‖<sub>(0)</sub>. By (3.3) for the norm ‖·‖<sub>(0)</sub> at the time t, used for the row k and for all the rows i > k, the right hand side is at most
 
-\[ C\varepsilon r_0\Bigl(k^{3/2}k^{-4}+\sum_{i>k}\Bigl(\frac ik\Bigr)^{3/2}k^{3/2}i^{-4}\Bigr)\le C\varepsilon r_0k^{-3/2}. \]
+```math
+C\varepsilon r_0\Bigl(k^{3/2}k^{-4}+\sum_{i>k}\Bigl(\frac ik\Bigr)^{3/2}k^{3/2}i^{-4}\Bigr)\le C\varepsilon r_0k^{-3/2}.
+```
 
-As \(|q_l|_{R,l}=Rl^{-3/2}\), for small \(\varepsilon\) the iterates \(\eta^{(0)}=0\), \(\eta^{(\nu+1)}(\tau)=\int_\tau^{\mathsf T}X_{F(t)}\circ(\mathrm{id}+\eta^{(\nu)}(t))dt\) satisfy \(|\eta_k^{(\nu)}|_{R,k}\le C\mathsf T\varepsilon r_0k^{-3/2}\le(r_1-R)k^{-3/2}\) for all \(\nu\). Each coefficient of \(\eta^{(\nu)}\) does not depend on \(\nu\) for large \(\nu\), since \(X_{F(t)}\) contains only monomials of degree \(\ge3\). So the limit \(\eta\), which is the solution of the integral equation, has the same bound, and \(\xi=\eta(0)\). ∎
+As |q<sub>l</sub>|<sub>R,l</sub> = Rl<sup>−3/2</sup>, for small ε the iterates η<sup>(0)</sup> = 0, η<sup>(ν+1)</sup>(τ) = ∫<sub>τ</sub><sup>𝖳</sup> X<sub>F(t)</sub>∘(id+η<sup>(ν)</sup>(t))dt satisfy |η<sub>k</sub><sup>(ν)</sup>|<sub>R,k</sub> ≤ C𝖳εr<sub>0</sub>k<sup>−3/2</sup> ≤ (r<sub>1</sub>−R)k<sup>−3/2</sup> for all ν. Each coefficient of η<sup>(ν)</sup> does not depend on ν for large ν, since X<sub>F(t)</sub> contains only monomials of degree ≥ 3. So the limit η, which is the solution of the integral equation, has the same bound, and ξ = η(0). ∎
 
 ### C.4 Proof of Theorem 5
 
-*Preparations.* Let \(\mathsf h(x)=r\Upsilon(x)+\frac M2\log x\) for \(x\ge1\) and \(\mathsf B=\frac M2-\ell\). So \(\frac12e^{-2\mathsf h(j)}\le I_j\le e^{-2\mathsf h(j)}\), and \(r\ge2\ell\), \(\frac M2-2\ell\ge2\cdot10^5\), \(\mathsf B\ge6\cdot10^5\). For \(1\le i\le j\) and \(n\ge0\)
+*Preparations.* Let $`𝗁(x)=r\Upsilon(x)+\frac M2\log x`$ for x ≥ 1 and 𝖡 = M/2−ℓ. So ½e<sup>−2𝗁(j)</sup> ≤ I<sub>j</sub> ≤ e<sup>−2𝗁(j)</sup>, and r ≥ 2ℓ, M/2−2ℓ ≥ 2·10<sup>5</sup>, 𝖡 ≥ 6·10<sup>5</sup>. For 1 ≤ i ≤ j and n ≥ 0
 
-\[ 0\le\mathsf S_n(j)-\mathsf S_n(i)\le\ell\bigl(\hat\Upsilon(j)-\hat\Upsilon(i)\bigr)\le\ell\bigl(\Upsilon(j)-\Upsilon(i)\bigr)+\ell\log\tfrac ji, \tag{C.9}\]
+```math
+0\le𝖲_n(j)-𝖲_n(i)\le\ell\bigl(\hat\Upsilon(j)-\hat\Upsilon(i)\bigr)\le\ell\bigl(\Upsilon(j)-\Upsilon(i)\bigr)+\ell\log\tfrac ji,\qquad\text{(C.9)}
+```
 
-hence \(\mathsf h-\mathsf S_n\) is nondecreasing, and \(I_j^{1/2}\beta_{n,j}\le e^{-\mathsf h(j)+\mathsf S_n(j)}\le e^{-\mathsf h(i)+\mathsf S_n(i)}\le\sqrt2\,I_i^{1/2}\beta_{n,i}\). This is (C.5). Moreover, since \(\mathsf S_0(j)\le\ell\hat\Upsilon(j)\),
+hence 𝗁−𝖲<sub>n</sub> is nondecreasing, and $`I_j^{1/2}\beta_{n,j}\le e^{-𝗁(j)+𝖲_n(j)}\le e^{-𝗁(i)+𝖲_n(i)}\le\sqrt2\,I_i^{1/2}\beta_{n,i}`$. This is (C.5). Moreover, since 𝖲<sub>0</sub>(j) ≤ ℓΥ̂(j),
 
-\[ I_j^{1/2}\beta_{0,j}\le(1+j)^\ell j^{-M/2}e^{-(r-\ell)\Upsilon(j)}\le2^\ell j^{-\mathsf B}e^{-\frac12r\Upsilon(j)}. \tag{C.10}\]
+```math
+I_j^{1/2}\beta_{0,j}\le(1+j)^\ell j^{-M/2}e^{-(r-\ell)\Upsilon(j)}\le2^\ell j^{-𝖡}e^{-\frac12r\Upsilon(j)}.\qquad\text{(C.10)}
+```
 
-We put \(\mathsf T=4(r\Upsilon(1)+M)\) and choose \(r_0\), depending on \(M\) only, so large that
+We put 𝖳 = 4(rΥ(1)+M) and choose r<sub>0</sub>, depending on M only, so large that
 
-\[ r_0\ge8^{1/s}e^{1+M/2},\qquad R=e^{-1}r_0\ge2C_6,\quad C_6:=2^{\ell+2};\qquad\rho=e^{6\mathsf T}r_0,\quad R_1=\tfrac12R . \]
+```math
+r_0\ge8^{1/s}e^{1+M/2},\qquad R=e^{-1}r_0\ge2C_6,\quad C_6:=2^{\ell+2};\qquad\rho=e^{6𝖳}r_0,\quad R_1=\tfrac12R .
+```
 
-Sections 2.1 and 2.2 do not depend on the lower bound for \(\kappa_i\). By Lemma 2.2, for \(|\mu|\) small Lemma C.3 can be applied to (5.2) with \(\varepsilon=C|\mu|\). Constants \(C\) depend on \(\Upsilon,c_0,r,M,p_{\max}\) from now on. The coordinates (5.3), the scale and the boxes are those of Section 5.1. By (C.3) \(\tau_j\ge\min(\tilde\kappa_j,\frac122^{-m_0})\ge\frac122^{-m_n}\) for \(j\le J_n\), if \(m_0\) is large depending on \(c_0\); this is (4.9).
+Sections 2.1 and 2.2 do not depend on the lower bound for κ<sub>i</sub>. By Lemma 2.2, for |μ| small Lemma C.3 can be applied to (5.2) with ε = C|μ|. Constants C depend on Υ, c<sub>0</sub>, r, M, p<sub>max</sub> from now on. The coordinates (5.3), the scale and the boxes are those of Section 5.1. By (C.3) $`\tau_j\ge\min(\tilde\kappa_j,\frac122^{-m_0})\ge\frac122^{-m_n}`$ for j ≤ J<sub>n</sub>, if m<sub>0</sub> is large depending on c<sub>0</sub>; this is (4.9).
 
-**Lemma C.4.** *For every integer \(m_0\ge300\) and on each of the boxes \(\bigl\|[\![\varsigma_0^{-1}P']\!]_{0,1}\bigr\|\le C_2\,2^{m_0/1000}\varsigma_0^{-s}|\mu|^s\), where \(C_2\) does not depend on \(N\) and \(m_0\).*
+**Lemma C.4.** *For every integer m<sub>0</sub> ≥ 300 and on each of the boxes ‖[[ς<sub>0</sub><sup>−1</sup>P′]]<sub>0,1</sub>‖ ≤ C<sub>2</sub> 2<sup>m<sub>0</sub>/1000</sup> ς<sub>0</sub><sup>−s</sup>|μ|<sup>s</sup>, where C<sub>2</sub> does not depend on N and m<sub>0</sub>.*
 
-*Proof.* We follow the proof of Lemma 5.1 and use its notation, with \(q=|\gamma|\) for the degree. We have \(I_k^{-1}\le2e^{2\mathsf h(k)}\), \(W_k(\operatorname{supp}\gamma)^{1/s}\le2e^{\mathsf h(n_1)-\mathsf h(k)}\) and \(\prod_jI_j^{d_j/2}\le e^{-\sum_i\mathsf h(n_i)}\). With (3.3) in the form of Lemma C.3
+*Proof.* We follow the proof of Lemma 5.1 and use its notation, with q = |γ| for the degree. We have I<sub>k</sub><sup>−1</sup> ≤ 2e<sup>2𝗁(k)</sup>, W<sub>k</sub>(supp γ)<sup>1/s</sup> ≤ 2e<sup>𝗁(n<sub>1</sub>)−𝗁(k)</sup> and ∏<sub>j</sub> I<sub>j</sub><sup>d<sub>j</sub>/2</sup> ≤ e<sup>−∑<sub>i</sub> 𝗁(n<sub>i</sub>)</sup>. With (3.3) in the form of Lemma C.3
 
-\[ T_{k,\gamma}\le C|\mu|\,r_0^2\Bigl(\frac e{r_0}\Bigr)^qe^{-\mathsf T|p|/4}\,k^{-3}\prod_in_i^{3/2}\,e^{\mathsf E},\qquad\mathsf E=\mathsf h(k)-\sum_{i\ge2}\mathsf h(n_i)+\sum_{i\ge1}\mathsf S_0(n_i)-2\mathsf S_0(k). \]
+```math
+T_{k,\gamma}\le C|\mu|\,r_0^2\Bigl(\frac e{r_0}\Bigr)^qe^{-𝖳|p|/4}\,k^{-3}\prod_in_i^{3/2}\,e^{𝖤},\qquad𝖤=𝗁(k)-\sum_{i\ge2}𝗁(n_i)+\sum_{i\ge1}𝖲_0(n_i)-2𝖲_0(k).
+```
 
-Let \(\mathsf u=\mathsf h-\mathsf S_0\). Then
+Let 𝗎 = 𝗁−𝖲<sub>0</sub>. Then
 
-\[ \mathsf E=-\bigl[(\mathsf h-2\mathsf S_0)(n_1)-(\mathsf h-2\mathsf S_0)(k)\bigr]+\mathsf u(n_1)-\sum_{i\ge2}\mathsf u(n_i). \]
+```math
+𝖤=-\bigl[(𝗁-2𝖲_0)(n_1)-(𝗁-2𝖲_0)(k)\bigr]+𝗎(n_1)-\sum_{i\ge2}𝗎(n_i).
+```
 
-By (C.9) and \(r\ge2\ell\) the bracket is at least \((\frac M2-2\ell)\log\frac{n_1}k\). Since \(\mathsf S_0(x)=\ell\hat\Upsilon(x)-\ell\min\{\hat\Upsilon(x),\hat\Upsilon(J_{-1})\}\), we have \(\mathsf u=\mathsf u_1+\mathsf u_2\) with
+By (C.9) and r ≥ 2ℓ the bracket is at least $`(\frac M2-2\ell)\log\frac{n_1}k`$. Since 𝖲<sub>0</sub>(x) = ℓΥ̂(x) − ℓ min{Υ̂(x),Υ̂(J<sub>−1</sub>)}, we have 𝗎 = 𝗎<sub>1</sub>+𝗎<sub>2</sub> with
 
-\[ \mathsf u_1(x)=(r-\ell)\Upsilon(x)+\ell\min\{\hat\Upsilon(x),\hat\Upsilon(J_{-1})\},\qquad\mathsf u_2(x)=\tfrac M2\log x-\ell\log(1+x). \]
+```math
+𝗎_1(x)=(r-\ell)\Upsilon(x)+\ell\min\{\hat\Upsilon(x),\hat\Upsilon(J_{-1})\},\qquad𝗎_2(x)=\tfrac M2\log x-\ell\log(1+x).
+```
 
-\(\mathsf u_1\) is concave and nondecreasing on \([0,\infty)\) with \(\mathsf u_1(0)=0\). Hence it is subadditive, and \(\mathsf u_1(x)\le x\,\mathsf u_1(1)\le(r\Upsilon(1)+\ell)x\) for \(x\ge1\). As \(n_1\le|p|+\sum_{i\ge2}n_i\), we get \(\mathsf u_1(n_1)\le\sum_{i\ge2}\mathsf u_1(n_i)+(r\Upsilon(1)+\ell)|p|\). *This is the place where the concavity of \(\Upsilon\) is used.* For \(x\ge1\) we have \(\mathsf B\log x-\ell\le\mathsf u_2(x)\le\mathsf B\log x\), and \(n_1\le(|p|+q)n_2\), \(\log(|p|+q)\le|p|+q\); so \(\mathsf u_2(n_1)-\sum_{i\ge2}\mathsf u_2(n_i)\le\mathsf B(|p|+q)+\ell q-\mathsf B\sum_{i\ge3}\log n_i\). As \(\mathsf B+\ell=\frac M2\), together
+𝗎<sub>1</sub> is concave and nondecreasing on [0,∞) with 𝗎<sub>1</sub>(0) = 0. Hence it is subadditive, and 𝗎<sub>1</sub>(x) ≤ x 𝗎<sub>1</sub>(1) ≤ (rΥ(1)+ℓ)x for x ≥ 1. As n<sub>1</sub> ≤ |p| + ∑<sub>i≥2</sub> n<sub>i</sub>, we get 𝗎<sub>1</sub>(n<sub>1</sub>) ≤ ∑<sub>i≥2</sub> 𝗎<sub>1</sub>(n<sub>i</sub>) + (rΥ(1)+ℓ)|p|. *This is the place where the concavity of Υ is used.* For x ≥ 1 we have 𝖡 log x − ℓ ≤ 𝗎<sub>2</sub>(x) ≤ 𝖡 log x, and n<sub>1</sub> ≤ (|p|+q)n<sub>2</sub>, log(|p|+q) ≤ |p|+q; so $`𝗎_2(n_1)-\sum_{i\ge2}𝗎_2(n_i)\le𝖡(|p|+q)+\ell q-𝖡\sum_{i\ge3}\log n_i`$. As 𝖡+ℓ = M/2, together
 
-\[ \mathsf E\le-\bigl(\tfrac M2-2\ell\bigr)\log\frac{n_1}k+\bigl(r\Upsilon(1)+\tfrac M2\bigr)|p|+\tfrac M2q-\mathsf B\sum_{i\ge3}\log n_i . \]
+```math
+𝖤\le-\bigl(\tfrac M2-2\ell\bigr)\log\frac{n_1}k+\bigl(r\Upsilon(1)+\tfrac M2\bigr)|p|+\tfrac M2q-𝖡\sum_{i\ge3}\log n_i .
+```
 
-With \(k^{-3}n_1^{3/2}n_2^{3/2}\le(n_1/k)^3\) and the choice of \(\mathsf T\) it follows that
+With k<sup>−3</sup>n<sub>1</sub><sup>3/2</sup> n<sub>2</sub><sup>3/2</sup> ≤ (n<sub>1</sub>/k)<sup>3</sup> and the choice of 𝖳 it follows that
 
-\[ T_{k,\gamma}\le C|\mu|\,\Bigl(\frac{e^{1+M/2}}{r_0}\Bigr)^qe^{-|p|}\Bigl(\frac k{n_1}\Bigr)^{\frac M2-2\ell-3}\prod_{i\ge3}n_i^{-\mathsf B+\frac32}, \]
+```math
+T_{k,\gamma}\le C|\mu|\,\Bigl(\frac{e^{1+M/2}}{r_0}\Bigr)^qe^{-|p|}\Bigl(\frac k{n_1}\Bigr)^{\frac M2-2\ell-3}\prod_{i\ge3}n_i^{-𝖡+\frac32},
+```
 
-and (5.4) holds by the choice of \(r_0\) and because \(s(\frac M2-2\ell-3)\ge2\), \(s(\mathsf B-\frac32)\ge4\). Steps 2 and 3 of the proof of Lemma 5.1 do not change; there \(g_0=1\) now, and the \(\gamma\) of a family belong to at most \(J_0+1\le2\cdot2^{m_0/1000}\) classes. ∎
+and (5.4) holds by the choice of r<sub>0</sub> and because s(M/2−2ℓ−3) ≥ 2, s(𝖡−3/2) ≥ 4. Steps 2 and 3 of the proof of Lemma 5.1 do not change; there g<sub>0</sub> = 1 now, and the γ of a family belong to at most J<sub>0</sub>+1 ≤ 2·2<sup>m<sub>0</sub>/1000</sup> classes. ∎
 
-\(m_0\) is chosen as in (5.5) with \(c'=\frac1{1000}\), and (5.6) holds. By (C.5), Lemma 2.1(a) and Lemma C.4 Theorem 2′ can be applied on every box \(B_0\). The sets \(\mathcal G_N'\) and \(\mathcal G_N\) are defined as in Section 5.2, with the present numbers \(J_n\).
+m<sub>0</sub> is chosen as in (5.5) with c′ = 1/1000, and (5.6) holds. By (C.5), Lemma 2.1(a) and Lemma C.4 Theorem 2′ can be applied on every box B<sub>0</sub>. The sets 𝒢<sub>N</sub>′ and 𝒢<sub>N</sub> are defined as in Section 5.2, with the present numbers J<sub>n</sub>.
 
-*The tori.* Let \(v\in\mathcal G_N\), let \(A_j\) be the functions of Theorem 2′, and let \(\mathbf q_j'=I_j^{1/2}e^{-\mathrm i\theta_j}(1+\overline{A_j})\), \(\mathbf q=\Xi(\mathbf q')\) as in (5.8). The Fourier coefficient of \(\mathbf q_j'\) at \(\lambda=-(l+\mathbf e_j)\) is \(I_j^{1/2}(\delta_{l,0}+\overline{A_{j,l}})\), and \(\operatorname{supp}\lambda=\operatorname{supp}(l+\mathbf e_j)\). So (b′), \(\sum_lx_l\le(\sum_lx_l^s)^{1/s}\) and (5.6) give, as in (5.9),
+*The tori.* Let v ∈ 𝒢<sub>N</sub>, let A<sub>j</sub> be the functions of Theorem 2′, and let $`𝐪_j'=I_j^{1/2}e^{-\mathrm i\theta_j}(1+\overline{A_j})`$, 𝐪 = Ξ(𝐪′) as in (5.8). The Fourier coefficient of 𝐪<sub>j</sub>′ at λ = −(l+𝐞<sub>j</sub>) is $`I_j^{1/2}(\delta_{l,0}+\overline{A_{j,l}})`$, and supp λ = supp(l+𝐞<sub>j</sub>). So (b′), ∑<sub>l</sub> x<sub>l</sub> ≤ (∑<sub>l</sub> x<sub>l</sub><sup>s</sup>)<sup>1/s</sup> and (5.6) give, as in (5.9),
 
-\[ \sum_\lambda\mathsf V_j(\lambda)\,\bigl|\mathbf q'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-\mathbf e_j}\bigr|\,e^{|\lambda|/2}\le C|\mu|^{1/15}I_j^{1/2},\qquad\mathsf V_j(\lambda)=\max\Bigl\{\beta_{0,j}^{-1},\max_{i\in\operatorname{supp}\lambda}\Bigl(\frac{I_j}{I_i}\Bigr)^{1/2}\Bigr\}. \tag{C.11}\]
+```math
+\sum_\lambda𝖵_j(\lambda)\,\bigl|𝐪'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-𝐞_j}\bigr|\,e^{|\lambda|/2}\le C|\mu|^{1/15}I_j^{1/2},\qquad𝖵_j(\lambda)=\max\Bigl\{\beta_{0,j}^{-1},\max_{i\in\mathrm{supp}\,\lambda}\Bigl(\frac{I_j}{I_i}\Bigr)^{1/2}\Bigr\}.\qquad\text{(C.11)}
+```
 
-*Proposition 5.2 holds for these tori, with \(|\mathbf q_j'|_{\mathfrak w}\le C_6j^{-5/2}\) in place of the first estimate in (b).* Indeed:
+*Proposition 5.2 holds for these tori, with |𝐪<sub>j</sub>′|<sub>𝔴</sub> ≤ C<sub>6</sub>j<sup>−5/2</sup> in place of the first estimate in (b).* Indeed:
 
-* (b) Let \(\lambda\ne0\) and \(i=\max\operatorname{supp}\lambda\). If \(i\le j\), then \(i\le j\beta_{0,j}\mathsf V_j(\lambda)\). If \(i>j\), then \(\mathsf V_j(\lambda)\ge(I_j/I_i)^{1/2}\ge2^{-1/2}(i/j)^{M/2}\ge i/(2j)\). So \(\mathfrak w(\lambda)\le2j\beta_{0,j}\mathsf V_j(\lambda)e^{|\lambda|/2}\) in both cases, and also for \(\lambda=0\). By (C.11) and (C.10) \(|\mathbf q'_j|_{\mathfrak w}\le I_j^{1/2}\bigl(e^{1/2}j+C|\mu|^{1/15}j\beta_{0,j}\bigr)\le2j\,I_j^{1/2}\beta_{0,j}\le2^{\ell+1}j^{1-\mathsf B}\le C_6j^{-5/2}\) for \(|\mu|\) small. As \(R\ge2C_6\), (3.4) gives \(|\mathbf q_j-\mathbf q_j'|_{\mathfrak w}\le C|\mu|j^{-5/2}\).
+* (b) Let λ ≠ 0 and i = max supp λ. If i ≤ j, then i ≤ jβ<sub>0,j</sub> 𝖵<sub>j</sub>(λ). If i > j, then 𝖵<sub>j</sub>(λ) ≥ (I<sub>j</sub>/I<sub>i</sub>)<sup>1/2</sup> ≥ 2<sup>−1/2</sup>(i/j)<sup>M/2</sup> ≥ i/(2j). So 𝔴(λ) ≤ 2jβ<sub>0,j</sub> 𝖵<sub>j</sub>(λ)e<sup>|λ|/2</sup> in both cases, and also for λ = 0. By (C.11) and (C.10) $`|𝐪'_j|_{𝔴}\le I_j^{1/2}\bigl(e^{1/2}j+C|\mu|^{1/15}j\beta_{0,j}\bigr)\le2j\,I_j^{1/2}\beta_{0,j}\le2^{\ell+1}j^{1-𝖡}\le C_6j^{-5/2}`$ for |μ| small. As R ≥ 2C<sub>6</sub>, (3.4) gives |𝐪<sub>j</sub>−𝐪<sub>j</sub>′|<sub>𝔴</sub> ≤ C|μ|j<sup>−5/2</sup>.
 * (a) does not change.
-* (c) If \(\operatorname{supp}\lambda\not\subset\{1,\dots,j-1\}\), then there is \(i\in\operatorname{supp}\lambda\) with \(i\ge j\), so \(I_i\le2I_j\) and \(\mathsf V_k(\lambda)\ge(I_k/(2I_j))^{1/2}\) for every \(k\). By (C.11) the sum of \(|\mathbf q'_{k,\lambda}-I_k^{1/2}\delta_{\lambda,-\mathbf e_k}|\) over these \(\lambda\) is at most \(C|\mu|^{1/15}I_j^{1/2}\). For \(k=j\) this shows that the left side of (c) with \(\mathbf q'\) in place of \(\mathbf q\) is at most \(C|\mu|^{1/15}I_j^{1/2}\). The vector \(-\mathbf e_k\) is among these \(\lambda\) only if \(k\ge j\), and then \(I_k\le2I_j\); so \(|\mathbf q'_k|_{[j]}\le2I_j^{1/2}\) for all \(k\). With \(|\mathbf q'_i|_1\le C_6i^{-3/2}\) it follows that
+* (c) If supp λ ⊄ {1,…,j−1}, then there is i ∈ supp λ with i ≥ j, so I<sub>i</sub> ≤ 2I<sub>j</sub> and 𝖵<sub>k</sub>(λ) ≥ (I<sub>k</sub>/(2I<sub>j</sub>))<sup>1/2</sup> for every k. By (C.11) the sum of |𝐪′<sub>k,λ</sub> − I<sub>k</sub><sup>1/2</sup> δ<sub>λ,−𝐞<sub>k</sub></sub>| over these λ is at most C|μ|<sup>1/15</sup> I<sub>j</sub><sup>1/2</sup>. For k = j this shows that the left side of (c) with 𝐪′ in place of 𝐪 is at most C|μ|<sup>1/15</sup> I<sub>j</sub><sup>1/2</sup>. The vector −𝐞<sub>k</sub> is among these λ only if k ≥ j, and then I<sub>k</sub> ≤ 2I<sub>j</sub>; so |𝐪′<sub>k</sub>|<sub>[j]</sub> ≤ 2I<sub>j</sub><sup>1/2</sup> for all k. With |𝐪′<sub>i</sub>|<sub>1</sub> ≤ C<sub>6</sub>i<sup>−3/2</sup> it follows that
 
-\[ |\mathbf q'^\gamma|_{[j]}\le|\gamma|\cdot2I_j^{1/2}\,C_6^{|\gamma|}\,\Pi(\gamma)^{-3/2}\max_{i\in\operatorname{supp}\gamma}i^{3/2}\le2I_j^{1/2}j^{3/2}\,(2C_6)^{|\gamma|}\,\Pi(\gamma)^{-3/2}\max\Bigl\{1,\frac{n_1(\gamma)}j\Bigr\}^{3/2}. \]
+```math
+|𝐪'^\gamma|_{[j]}\le|\gamma|\cdot2I_j^{1/2}\,C_6^{|\gamma|}\,\Pi(\gamma)^{-3/2}\max_{i\in\mathrm{supp}\,\gamma}i^{3/2}\le2I_j^{1/2}j^{3/2}\,(2C_6)^{|\gamma|}\,\Pi(\gamma)^{-3/2}\max\Bigl\{1,\frac{n_1(\gamma)}j\Bigr\}^{3/2}.
+```
 
-  As \(2C_6\le R\), (C.8) gives \(|\xi_j(\mathbf q',\overline{\mathbf q'})|_{[j]}\le C|\mu|I_j^{1/2}\), which is (5.11).
-* (d) does not change; the values of \(\mathbf q'\) lie in the polydisc \(\{|q_j|\le Rj^{-3/2}\}\).
+  As 2C<sub>6</sub> ≤ R, (C.8) gives $`|\xi_j(𝐪',\overline{𝐪'})|_{[j]}\le C|\mu|I_j^{1/2}`$, which is (5.11).
+* (d) does not change; the values of 𝐪′ lie in the polydisc {|q<sub>j</sub>| ≤ Rj<sup>−3/2</sup>}.
 
-*The limit \(N\to\infty\).* Sections 6.1–6.3 use only Proposition 5.2 and the estimate \(|\mathbf q_j^{(N)}-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}j^{-5/2}\), which follows from (C.11), (C.10) and (b). So (i)–(v) hold. In Section 6.4 Lemma 6.1 holds for the map of Lemma C.3, with \(\mathfrak B_{R_1}\) in place of \(\mathfrak B_4\), by the same proof (the time interval is \([0,\mathsf T]\), and \(R=2R_1\)). By (b) and the diagonal argument of Section 6.1 we may assume that also the functions \(\mathbf q'^{(N)}_j\) and all their Fourier coefficients converge, uniformly on \(\mathbb T^{\mathbb N}\), to \(\mathbf q'_j\) and its Fourier coefficients. The terms with \(|\gamma|>J\) or \(n_1(\gamma)>J\) contribute at most \(C(2^{-J}+J^{-1})\) to \(\xi_j^{(N)}(\mathbf q'^{(N)},\overline{\mathbf q'^{(N)}})\), because \(|\mathbf q_i'^{(N)}|\le C_6i^{-5/2}\). So \(\mathbf q=\Xi(\mathbf q')\). (C.11) holds also in the limit, since \(m_0\) and \(\beta_{0,j}\) do not depend on \(N\) (Fatou). The first estimate in (C.2) follows from \(\mathsf V_j(\lambda)\ge\beta_{0,j}^{-1}\) and (C.10), as \(\mathsf B\ge\frac M4\). If \(\operatorname{supp}\lambda\not\subset\{1,\dots,j-1\}\), then there is \(i\in\operatorname{supp}\lambda\) with \(i\ge j\), so \(I_i\le2I_j\) and \(\mathsf V_j(\lambda)\ge2^{-1/2}\); this gives the second estimate. So (vi′) is proved.
+*The limit N → ∞.* Sections 6.1–6.3 use only Proposition 5.2 and the estimate $`|𝐪_j^{(N)}-I_j^{1/2}e^{-\mathrm i\theta_j}|\le C|\mu|^{1/15}j^{-5/2}`$, which follows from (C.11), (C.10) and (b). So (i)–(v) hold. In Section 6.4 Lemma 6.1 holds for the map of Lemma C.3, with 𝔅<sub>R<sub>1</sub></sub> in place of 𝔅<sub>4</sub>, by the same proof (the time interval is [0,𝖳], and R = 2R<sub>1</sub>). By (b) and the diagonal argument of Section 6.1 we may assume that also the functions 𝐪′<sup>(N)</sup><sub>j</sub> and all their Fourier coefficients converge, uniformly on 𝕋<sup>ℕ</sup>, to 𝐪′<sub>j</sub> and its Fourier coefficients. The terms with |γ| > J or n<sub>1</sub>(γ) > J contribute at most C(2<sup>−J</sup>+J<sup>−1</sup>) to $`\xi_j^{(N)}(𝐪'^{(N)},\overline{𝐪'^{(N)}})`$, because |𝐪<sub>i</sub>′<sup>(N)</sup>| ≤ C<sub>6</sub>i<sup>−5/2</sup>. So 𝐪 = Ξ(𝐪′). (C.11) holds also in the limit, since m<sub>0</sub> and β<sub>0,j</sub> do not depend on N (Fatou). The first estimate in (C.2) follows from 𝖵<sub>j</sub>(λ) ≥ β<sub>0,j</sub><sup>−1</sup> and (C.10), as 𝖡 ≥ M/4. If supp λ ⊄ {1,…,j−1}, then there is i ∈ supp λ with i ≥ j, so I<sub>i</sub> ≤ 2I<sub>j</sub> and 𝖵<sub>j</sub>(λ) ≥ 2<sup>−1/2</sup>; this gives the second estimate. So (vi′) is proved.
 
-*Different sequences give disjoint tori, and the corollaries.* The proof of Lemma 7.1 uses of the special form of the actions only that (6.3) holds and that \(|\mu|\) is small. (The property (vi) is not used in the proof.) So Lemma 7.1 holds with (C.1) in place of (1.4), and the proofs of the corollaries do not change. Theorem 5 is proved. ∎
+*Different sequences give disjoint tori, and the corollaries.* The proof of Lemma 7.1 uses of the special form of the actions only that (6.3) holds and that |μ| is small. (The property (vi) is not used in the proof.) So Lemma 7.1 holds with (C.1) in place of (1.4), and the proofs of the corollaries do not change. Theorem 5 is proved. ∎
 
 ### C.5 Remarks
 
-1. *Comparison of (vi) and (vi′).* In the situation of Theorems 1, 3 and 4 the estimate (5.9), which is preserved in the limit \(N\to\infty\), gives \(\sum_\lambda|\mathbf q'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-\mathbf e_j}|\le C|\mu|^{1/15}I_j^{1/2}\), the sum over all \(\lambda\). In (C.2) the terms which contain only the angles of the modes \(1,\dots,j-1\) are excluded from this estimate; for them there is only the first, weaker estimate.
+1. *Comparison of (vi) and (vi′).* In the situation of Theorems 1, 3 and 4 the estimate (5.9), which is preserved in the limit N → ∞, gives $`\sum_\lambda|𝐪'_{j,\lambda}-I_j^{1/2}\delta_{\lambda,-𝐞_j}|\le C|\mu|^{1/15}I_j^{1/2}`$, the sum over all λ. In (C.2) the terms which contain only the angles of the modes 1, …, j−1 are excluded from this estimate; for them there is only the first, weaker estimate.
 
-2. *Comparison with Theorem 4.* If \(\kappa_i\ge c_0e^{-ai^{\theta'}}\) and \(\theta'<\theta<1\), then \(\kappa_i\ge c\,e^{-bi^\theta}\) for every \(b>0\) with some \(c>0\). So Theorem 5 gives actions \(j^{-M}e^{-2\mathfrak rj^\theta}\) with every \(\mathfrak r>0\), as Theorem 4 does up to the factor \(j^{-M}\). But the statement (vi) of Theorem 4 on the normal form coordinates is stronger than (vi′).
+2. *Comparison with Theorem 4.* If κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−ai<sup>θ′</sup></sup> and θ′ < θ < 1, then κ<sub>i</sub> ≥ c e<sup>−bi<sup>θ</sup></sup> for every b > 0 with some c > 0. So Theorem 5 gives actions j<sup>−M</sup> e<sup>−2𝔯j<sup>θ</sup></sup> with every 𝔯 > 0, as Theorem 4 does up to the factor j<sup>−M</sup>. But the statement (vi) of Theorem 4 on the normal form coordinates is stronger than (vi′).
 
-3. *Large potentials.* Theorem 5 can be combined with Theorem 3: it holds for the potentials (A.1) with \(\kappa_i\ge c_0e^{-\Upsilon(i)}\), \(\kappa_i'\ge0\), \(\sum_i(\kappa_i+\kappa_i')<\infty\), under the conditions (P) and (ND), with constants which depend also on \(V_1,(\kappa_i),(\kappa_i')\). The changes are independent of each other. (The number \(m_*\) of Theorem 2′ then depends on \(C_0\) and \(\Upsilon\), and \(m_0\) has to be large depending also on \(J_*\) and \((\kappa_i')\), because \(J_0\ge\max(J_*+1,8C_0)\) and \(\kappa_i'/(2i)>2^{-m_0}\) for \(i\in\Lambda_*'\) are needed.) In Lemma C.3 "fast" and the number \(A\) are those of A.4, so that \(\rho=e^{A\mathsf T}r_0\). In A.4 of the numbers \(J_n\) only \(J_n\to\infty\), \(J_0\ge J_*+1\), \(J_0\) large and \(J_n\le2^{0.001m_n}\) are used. In Section 4.8 the exponent becomes \(0.305-0.94+0.04<-0.55\), which is sufficient.
+3. *Large potentials.* Theorem 5 can be combined with Theorem 3: it holds for the potentials (A.1) with κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−Υ(i)</sup>, κ<sub>i</sub>′ ≥ 0, ∑<sub>i</sub> (κ<sub>i</sub>+κ<sub>i</sub>′) < ∞, under the conditions (P) and (ND), with constants which depend also on V<sub>1</sub>, (κ<sub>i</sub>), (κ<sub>i</sub>′). The changes are independent of each other. (The number m<sub>\*</sub> of Theorem 2′ then depends on C<sub>0</sub> and Υ, and m<sub>0</sub> has to be large depending also on J<sub>\*</sub> and (κ<sub>i</sub>′), because J<sub>0</sub> ≥ max(J<sub>\*</sub> + 1,8C<sub>0</sub>) and κ<sub>i</sub>′/(2i) > 2<sup>−m<sub>0</sub></sup> for i ∈ Λ<sub>\*</sub>′ are needed.) In Lemma C.3 "fast" and the number A are those of A.4, so that ρ = e<sup>A𝖳</sup> r<sub>0</sub>. In A.4 of the numbers J<sub>n</sub> only J<sub>n</sub> → ∞, J<sub>0</sub> ≥ J<sub>\*</sub> + 1, J<sub>0</sub> large and J<sub>n</sub> ≤ 2<sup>0.001m<sub>n</sub></sup> are used. In Section 4.8 the exponent becomes 0.305−0.94+0.04 < −0.55, which is sufficient.
 
-4. *Fourier multipliers.* Corollary 3 has the following version: let the \(V_j\) be independent and uniformly distributed on \([-\tau_j,\tau_j]\), \(c_0e^{-\Upsilon(j)}\le\tau_j\le\frac1{20}\). Then Theorem 5 holds for the equation with \(V*\) in place of the potential. The proof is the same as in Section 7, with \(\tilde\kappa_j=\tau_j/(2j)\).
+4. *Fourier multipliers.* Corollary 3 has the following version: let the V<sub>j</sub> be independent and uniformly distributed on [−τ<sub>j</sub>,τ<sub>j</sub>], c<sub>0</sub>e<sup>−Υ(j)</sup> ≤ τ<sub>j</sub> ≤ 1/20. Then Theorem 5 holds for the equation with V\* in place of the potential. The proof is the same as in Section 7, with κ̃<sub>j</sub> = τ<sub>j</sub>/(2j).
 
-5. *Limits of the method.* For functions \(\Upsilon\) which are not concave, for instance \(\Upsilon(x)=x^2\), the proof fails: \(\mathsf u_1\) is not subadditive, and in the equation of the mode \(k=a+b+c\) the monomial \(q_{a+b+c}\bar q_a\bar q_b\bar q_c\) is too large already at the level \(0\). For actions which decay more slowly than every power of \(\kappa_j\), for instance for polynomially decaying actions and analytic potentials, it fails for another reason: at the level \(n\) the terms with four factors in modes slightly larger than \(J_n\) are not small enough, see Section 8, item 3.
+5. *Limits of the method.* For functions Υ which are not concave, for instance Υ(x) = x<sup>2</sup>, the proof fails: 𝗎<sub>1</sub> is not subadditive, and in the equation of the mode k = a+b+c the monomial q<sub>a+b+c</sub> q̄<sub>a</sub> q̄<sub>b</sub> q̄<sub>c</sub> is too large already at the level 0. For actions which decay more slowly than every power of κ<sub>j</sub>, for instance for polynomially decaying actions and analytic potentials, it fails for another reason: at the level n the terms with four factors in modes slightly larger than J<sub>n</sub> are not small enough, see Section 8, item 3.
