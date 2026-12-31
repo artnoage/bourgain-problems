@@ -42,7 +42,7 @@ $`\{|\xi-c|\le\sqrt n\rho,\ |\eta-|\xi|^2|\le3\rho^2\}`$, c the centre of C<sub>
 
 **Conventions.** From now on n ≥ 3, $`2<p<\frac{2(n-1)}{n-2}`$, q = p/2, q′ = q/(q−1). (For p = 2 Theorem 1 is trivial, since every point lies in O<sub>L</sub>(1) caps.) So
 ```math
-1<q<\frac{n-1}{n-2}\le2,\qquad (r-1)\frac qr<1\quad(1\le r\le n-1).\qquad(1.1)
+1< q<\frac{n-1}{n-2}\le2,\qquad (r-1)\frac qr<1\quad(1\le r\le n-1).\qquad(1.1)
 ```
 Hilbert spaces are separable and of the form L<sup>2</sup>(Ω); |·| is the norm of the Hilbert space, ω the variable of Ω. "Component" means the scalar function x ↦ f(x)(ω) for fixed ω; a(D) is the Fourier multiplier with symbol a(z), and symbols may depend
 on ω. All dependence on ω is measurable. P<sub>t</sub> = e<sup>tΔ</sup> is the heat semigroup of 𝐑<sup>n</sup>, with kernel $`p_t(y)=(4\pi t)^{-n/2}e^{-|y|^2/4t}`$. e<sub>1</sub>, …, e<sub>n</sub> is the standard basis. C, c > 0 denote constants depending on n, p only, unless something else is said.
@@ -275,13 +275,13 @@ Then there are a<sub>0</sub>, c<sub>0</sub>, C<sub>0</sub> > 0, depending on �
 
 *Proof.* Condition (3.3) is stable under small increases of the 𝗉<sub>j</sub>, as only finitely many values of dimensions occur; let 𝗉<sub>j</sub>′ = (1+η)𝗉<sub>j</sub> satisfy it for one given tuple. Let ι<sub>j</sub> be a matrix whose columns are an orthonormal basis of E<sub>j</sub>, and
 ```math
-\Psi(A)=\log\det A-\sum_j𝗉_j'\log\det(\iota_j^TA\iota_j)\qquad(0<A\le1).
+\Psi(A)=\log\det A-\sum_j𝗉_j'\log\det(\iota_j^TA\iota_j)\qquad(0< A\le1).
 ```
 *Ψ(A) → −∞ if det A → 0.* Otherwise there is a sequence with bounded Ψ, whose eigenvalues λ<sub>1</sub> ≤ … ≤ λ<sub>n</sub> ≤ 1 satisfy λ<sub>1</sub> → 0 and whose orthonormal eigenvectors converge to a basis 𝗓<sub>1</sub>, …, 𝗓<sub>n</sub>. Let Z<sub>k</sub> = span(𝗓<sub>1</sub>,..,𝗓<sub>k</sub>) and $`I_j=\{k:\dim(E_j\cap Z_k)>\dim(E_j\cap Z_{k-1})\}`$. In
 the coordinates with respect to (𝗓<sub>k</sub>), E<sub>j</sub> has a basis in echelon form with the leading coordinates I<sub>j</sub>, so the corresponding minor of ι<sub>j</sub> is not 0, and by the Cauchy-Binet formula $`\det(\iota_j^TA\iota_j)\ge c\prod_{k\in I_j}\lambda_k`$. With $`a_k=1-\sum_j𝗉_j'1_{k\in I_j}`$ and
 $`S_k=\sum_{i\le k}a_i=k-\sum_j𝗉_j'\dim(E_j\cap Z_k)\ge c>0`$ we get by Abel summation
 ```math
-\Psi(A)\le\sum_ka_k\log\lambda_k+C=\sum_{k<n}S_k\log\frac{\lambda_k}{\lambda_{k+1}}+S_n\log\lambda_n+C\le c\log\lambda_1+C\to-\infty,
+\Psi(A)\le\sum_ka_k\log\lambda_k+C=\sum_{k< n}S_k\log\frac{\lambda_k}{\lambda_{k+1}}+S_n\log\lambda_n+C\le c\log\lambda_1+C\to-\infty,
 ```
 a contradiction. So Ψ has a maximum on {0 < A ≤ 1} at some A. As A−ϵY is admissible for Y ≥ 0 and small ϵ > 0, the derivative there gives $`\mathrm{tr}\big[(A^{-1}-\sum_j𝗉_j'Q_j)Y\big]\ge0`$, $`Q_j=\iota_j(\iota_j^TA\iota_j)^{-1}\iota_j^T`$. Hence $`\sum_j𝗉_j'Q_j\le A^{-1}`$. Π<sub>j</sub> := Q<sub>j</sub> A is the
 projection to E<sub>j</sub> which is orthogonal for the inner product ⟨x,y⟩<sub>A</sub> = x·Ay, and $`|\Pi_jy|_A^2=y\cdot AQ_jAy`$. So $`\sum_j𝗉_j|\Pi_jy|_A^2\le(1+\eta)^{-1}|y|_A^2`$. If ξ<sub>j</sub> ∈ E<sub>j</sub> and y = ∑<sub>j</sub> 𝗉<sub>j</sub> ξ<sub>j</sub>, then
@@ -447,7 +447,7 @@ cylinder and has measure ≥ c|Q<sub>B</sub>|, since $`|\Upsilon|\ge\frac12|B_V(
 
 *Step 3.* Cover 𝐑<sup>n</sup> by balls B of radius $`\sqrt{T_1}`$ with bounded overlap. For given T′, T″ and a given type of Q<sub>B</sub> we have $`\sum_B\frac{|B|}{|Q_B|}1_{Q_B}(y)\le C`$, because the balls B with y ∈ Q<sub>B</sub> lie in a translate of CQ<sub>B</sub>. So by (4.9), (4.10)
 ```math
-\int\Phi(t)1_{𝒵}dx\le CH_1^{-\gamma_1}\sum_{0\le a<a'\le K_1}\|𝒢(2^at)-𝒢(2^{a'}t)\|_2^2 .
+\int\Phi(t)1_{𝒵}dx\le CH_1^{-\gamma_1}\sum_{0\le a< a'\le K_1}\|𝒢(2^at)-𝒢(2^{a'}t)\|_2^2 .
 ```
 On 𝒵<sub>m</sub>, D<sup>2</sup> ≤ 𝖢. Integrate over t ≥ t<sub>1</sub> and use Lemma 4.2(b): the ΦD<sup>2</sup>-measure is at most $`C\,𝖢\,H_1^{-\gamma_1}K_1^4\,ℰ(t_1/2)\le\zeta\,ℰ(t_1/2)`$, if H<sub>1</sub> ≥ H<sub>\*</sub>(ζ,𝖢). □
 
@@ -883,7 +883,7 @@ at most β<sub>ν</sub><sup>−1</sup> slabs are used. For the caps which are ne
 
 *Blocks.* Divide 𝒮 into intervals of consecutive scales $`I=\{r_-,2r_-,\dots,r_+\}`$ such that for each m the set
 ```math
-Ch_{m,I}=\{\theta\in\Theta_{F_m}:\ r_-<r^\nu_{ml}(\theta)\le r_+\text{ for some }l\ne m,\ \nu\le N_0\}
+Ch_{m,I}=\{\theta\in\Theta_{F_m}:\ r_-< r^\nu_{ml}(\theta)\le r_+\text{ for some }l\ne m,\ \nu\le N_0\}
 ```
 has mass ≤ α<sup>−ε<sub>I</sub></sup> (it is empty if r<sub>−</sub> = r<sub>+</sub>). Choose the blocks greedily, starting at the finest scale and each as long as possible. If a block cannot be prolonged, then for some m, l, ν the mass of $`\{r_-<r_{ml}^\nu\le2r_+\}`$ is at least cα<sup>−ε<sub>I</sub></sup>; the intervals (r<sub>−</sub>,2r<sub>+</sub>] of different blocks are disjoint, and for each of the finitely many triples
 (m,l,ν) the masses of {r<sup>ν</sup><sub>ml</sub> = r}, r ∈ 𝒮, have sum ≤ 1. So there are at most Cα<sup>ε<sub>I</sub></sup> blocks. If θ ∉ Ch<sub>m,I</sub>, then ν<sub>ml</sub>(θ,r) is the same for all r ∈ I. So
@@ -1130,7 +1130,7 @@ Since 2nc<sub>10</sub> ≤ ⅛c<sub>9</sub>, this proves the proposition. □
 
 *Proof.* If not, then $`(q-1)\sum_{m\ne l}M_{ml}<qX_l-(n-1)𝖼+(n-1)c_9`$ for all l. We sum over l. As ∑<sub>l</sub> X<sub>l</sub> = (n−1)X and (n−1)𝖼 = X+𝖽, (7.12) gives
 ```math
-(q-1)\big(X-(n-2)𝖽\big)-O(\eta c_3)<q(n-1)X-n(X+𝖽)+n(n-1)c_9,
+(q-1)\big(X-(n-2)𝖽\big)-O(\eta c_3)< q(n-1)X-n(X+𝖽)+n(n-1)c_9,
 ```
 that is
 ```math

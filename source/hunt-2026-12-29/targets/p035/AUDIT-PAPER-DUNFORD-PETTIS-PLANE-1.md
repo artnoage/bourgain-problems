@@ -191,7 +191,7 @@ I read §§ 0–11 five times line by line, twice with every quoted place of App
 
 ### 5.3 Values which I computed again
 
-Φ ≤ 2𝗌+¼; Σ|∂\_mΦ| ≤ 4𝗌+¼; |∂\_mΦ| ≤ 6|z_m|; |∂\_jΥ| ≤ 2. (G.16): 𝔼°𝗇 ≤ 2·16η̄² = 32η̄². G7(i): the mean of 𝟏[𝗇≥1](1+𝗇) is ≤ 64η̄², and (2+32η̄²)·2η̄² ≤ 34·2η̄². G7(iii): |p̂_J| > A forces Σ_{m∉𝒮}|g_J^{(m)}| > (𝗌+1)C₁+1 ≥ 1, and the second event forces a sum > (𝗌+2)ᾱ ≥ ᾱ. (G.14): the upper bound follows from Lemma 11(i) of [V]. (G.18), (G.19): −κΔ_Ju/(1+Θ) = −κΔ°u + (Θ/(1+Θ))κΔ°u − (κ/(1+Θ))(Δ_J−Δ°)u. G9(i): the bracket is also ≤ 2𝗌𝗍₀+9Σ|g|². G10: 16 becomes 32 because of (a+b)² ≤ 2a²+2b². § 9: 4^{k+2}·2^{−k}Rρη_m = 16·2^kRρη_m. All these agree with the text.
+Φ ≤ 2𝗌+¼; Σ|∂\_mΦ| ≤ 4𝗌+¼; |∂\_mΦ| ≤ 6|z_m|; |∂\_jΥ| ≤ 2. (G.16): 𝔼°𝗇 ≤ 2·16η̄² = 32η̄². G7(i): the mean of 𝟏\[𝗇≥1](1+𝗇) is ≤ 64η̄², and (2+32η̄²)·2η̄² ≤ 34·2η̄². G7(iii): |p̂_J| > A forces Σ_{m∉𝒮}|g_J^{(m)}| > (𝗌+1)C₁+1 ≥ 1, and the second event forces a sum > (𝗌+2)ᾱ ≥ ᾱ. (G.14): the upper bound follows from Lemma 11(i) of [V]. (G.18), (G.19): −κΔ_Ju/(1+Θ) = −κΔ°u + (Θ/(1+Θ))κΔ°u − (κ/(1+Θ))(Δ_J−Δ°)u. G9(i): the bracket is also ≤ 2𝗌𝗍₀+9Σ|g|². G10: 16 becomes 32 because of (a+b)² ≤ 2a²+2b². § 9: 4^{k+2}·2^{−k}Rρη_m = 16·2^kRρη_m. All these agree with the text.
 
 ### 5.4 Second derivations of the two most critical steps
 

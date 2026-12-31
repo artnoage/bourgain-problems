@@ -21,7 +21,7 @@ J_inv(v,w)=(conj w, conj v) for the involution called script J in the paper.
 | no. | lines | claim (short) | verdict |
 |---|---|---|---|
 | A1 | 107-120, (1.2) | lim_L sup_t K_{>=L}(u(t)) exists and vanishes iff the positive orbit is precompact in H^1 | OK. Monotone in L. For \|k\|>=L, 1+\|k\|^2<=(1+L^{-2})\|k\|^2. Conversely the Fourier projections converge uniformly on compact sets. |
-| A2 | 146-192, Theorem 1, (1.3), (1.4) | the main theorem. The last display of (iii) follows from the first one | OK as logic: with T_n=R_n e^{n/F(n)} one has log T_n/log R_n=1+2/(F(n) log 2)->1, T_n/R_n->infinity, T_{n+1}/T_n->sqrt2 bounded, so \|\|u\|\|_{H^s} ~ R_n^{s-1} on [T_n,T_{n+1}) gives log\|\|u\|\|/log t->s-1 and o(t^{s-1}). The proof of the theorem is parts B-F. |
+| A2 | 146-192, Theorem 1, (1.3), (1.4) | the main theorem. The last display of (iii) follows from the first one | OK as logic: with T_n=R_n e^{n/F(n)} one has log T_n/log R_n=1+2/(F(n) log 2)->1, T_n/R_n->infinity, T_{n+1}/T_n->sqrt2 bounded, so \|\|u\|\|\_{H^s} ~ R_n^{s-1} on [T_n,T_{n+1}) gives log\|\|u\|\|/log t->s-1 and o(t^{s-1}). The proof of the theorem is parts B-F. |
 | A3 | 221-223 | kinetic difference of a rectangle = -2(k1-k2).(k3-k2) | OK (expansion). |
 | A4 | 394-432 | overview of one step, ratio 1-5n^{-20}, role of odd cycles | OK, proved in Section 3 (A18, A22). |
 | A5 | 434-535, 537-616 | overview of the other sections; index of notation | no statement to check here. The notation agrees with the definitions in Sections 2-3. |
@@ -38,16 +38,16 @@ J_inv(v,w)=(conj w, conj v) for the involution called script J in the paper.
 | A11 | 809-1020 | **Lemma 2.1.** For suitable incidences and a slowly growing k_0: (a) at most k_0(m) rows at indices >=m have acyclic incidence graph; (b) the projection of the offset space to at most k_0(m) classes of index >=m is given by the equations (2.2) of a forest of O(k_0(m)^2) rows only | A8, A10 | OK, details below. |
 | A12 | 1022-1112 | **Lemma 2.2.** Squares of the offsets are linearly independent; d^2=sum c_i d_i^2 and (X+x_0)d=sum c_i X_i d_i force c=0, or one c_i=1, the others 0 and x_0=0; distinct offsets do not agree identically; an offset outside a row is independent of the two parameters of the row | A11 | OK, details below. |
 | A13 | 1114-1132 | in a combination sum l_e[e] on a forest each step with a nonzero multiplier has at least two transverse classes with nonzero coefficient; for integers l_e the total coefficients on A_n and on B_n are even | A9, forest | OK. After deleting horizontal classes, rows with l_e=0 and isolated vertices different steps are disjoint (only H_n is shared). Each remaining row vertex has degree >=2, so the (at least two) leaves of a component are transverse classes and carry +-l_e. Every row containing an A_n (or B_n) class contains exactly two of them, both as donors. If the class counts are integers, the l_e on a forest are automatically integers (peel leaves), as needed at l.4455 and l.5336. |
-| A14 | 1134-1174, (2.6) | for D=\|Y_a^2-Y_b^2\| nonzero at step j: D=5*4^m or 24*4^m, m=floor(j/2)+O(1); B_D has O(j) sites, class indices j+O(1), v_2(y)=floor(j/2)+O(1), y and Y_v nonzero | distinct xi_v (Prop. 5.2(i)) | OK. Rows (ii): 5*4^{j/2} (j even), 24*4^{(j-1)/2} (j odd). Rows (iii) and (iv) into R_j: 24*4^{j/2} (j even), 5*4^{(j+1)/2} (j odd). (i), (iv) into H, (v): D=0. The 2-adic argument was redone: for l-i=r large, z=+-c mod 2^{2r-1-v_2(c)} and \|z\|=O(2^r) force z=+-c, that is D=0. For i-l large two different squares near c^2 4^{i-l} differ by more than 24. Neither 5 nor 24 is a square, so y, Y_v are nonzero. Exact enumeration for j<=60: \|index-j\|<=8, \|v_2(y)-floor(j/2)\|<=2. |
+| A14 | 1134-1174, (2.6) | for D=\|Y_a^2-Y_b^2\| nonzero at step j: D=5\*4^m or 24\*4^m, m=floor(j/2)+O(1); B_D has O(j) sites, class indices j+O(1), v_2(y)=floor(j/2)+O(1), y and Y_v nonzero | distinct xi_v (Prop. 5.2(i)) | OK. Rows (ii): 5\*4^{j/2} (j even), 24\*4^{(j-1)/2} (j odd). Rows (iii) and (iv) into R_j: 24\*4^{j/2} (j even), 5\*4^{(j+1)/2} (j odd). (i), (iv) into H, (v): D=0. The 2-adic argument was redone: for l-i=r large, z=+-c mod 2^{2r-1-v_2(c)} and \|z\|=O(2^r) force z=+-c, that is D=0. For i-l large two different squares near c^2 4^{i-l} differ by more than 24. Neither 5 nor 24 is a square, so y, Y_v are nonzero. Exact enumeration for j<=60: \|index-j\|<=8, \|v_2(y)-floor(j/2)\|<=2. |
 
 **Lemma 2.1 in detail.**
 
-1. *Matching step (l.830-877).* A cycle of length <g with k>=1 new edges is given by k old paths; an initial vertex for each path gives
+1. *Matching step (l.830-877).* A cycle of length \<g with k>=1 new edges is given by k old paths; an initial vertex for each path gives
  O_g(s^k) choices, k distinct prescribed pairs have probability prod_a (s-k_a)!/s! = O_g(s^{-k}), so the expected number of short new cycles is
  O_g(1) and at least half of the bijections have at most L(g) of them. Switching a matching edge xy on a short cycle with x'y' (same color, farther than 2g, on
  no short cycle): a new short cycle through one of the edges xy', x'y would connect the two remote places; through both it gives either the same or an
  old path from x' to y' of length <g, that is a short cycle through x'y', excluded. So the number of short cycles drops. Forward switches >=s/2,
- reverse switches O_g(s) (x and y are still joined by the rest of the destroyed cycle). Hence N_i<=2C_g sum_{l<i}N_l and N_0>=c(g)*(all). OK.
+ reverse switches O_g(s) (x and y are still joined by the rest of the destroyed cycle). Hence N_i<=2C_g sum_{l<i}N_l and N_0>=c(g)\*(all). OK.
 2. *Cut condition (2.5) (l.880-913).* A set with at most K' transitions on the first cycle is a union of at most K'/2 arcs, so
  \|r_a-r/4\|<=K'/2 for each color. For 20K'<=r<=2h_n and h_n>=10K' this gives 4K'<=r_a<=h_n-4K'. The union bound is
  [2(K'+1)(4h_n)^{K'}]^2 / binom(h_n,4K')^4 = O(h_n^{2K'-16K'}) -> 0. For r>2h_n take complements. So C=20 is possible in (2.5), and (2.5) holds together with
@@ -66,8 +66,8 @@ J_inv(v,w)=(conj w, conj v) for the involution called script J in the paper.
 
 **Lemma 2.2 in detail.** For the last row of a branch d_a=d_h+t, d_b=d_h+st with s=-x/y (h the head) or s=x/y (h a donor); s is not 0 or 1 because x,y,z are nonzero.
 t^2 and t in sum c_i d_i^2=0 give c_a+s^2c_b=c_a+sc_b=0, so c_a=c_b=0; induction. Translation by h (allowed since X_v+X_w=X_u): S^2=S, (S-1)d=0; if S=0 then d=0 and c=0; if S=1 then x_0=0.
-With A=c_a, B=c_b: A+s^2B=(A+sB)^2; if A+sB=0 then A=B=0; otherwise d\|_{t=0}=d_h, all other counts vanish and the parent has 1-A-B. The two identities give
-(y-z-(x-z)s)*B*(s(1-B)-A)=0 with first factor -2x, -2z, 2xz/y in the three cases, all nonzero; so (A,B)=(1,0) or, from s(1-s)(1-B)=0, (0,1). Isolated classes: c_i^2=c_i, c_ic_j=0.
+With A=c_a, B=c_b: A+s^2B=(A+sB)^2; if A+sB=0 then A=B=0; otherwise d\|\_{t=0}=d_h, all other counts vanish and the parent has 1-A-B. The two identities give
+(y-z-(x-z)s)\*B\*(s(1-B)-A)=0 with first factor -2x, -2z, 2xz/y in the three cases, all nonzero; so (A,B)=(1,0) or, from s(1-s)(1-B)=0, (0,1). Isolated classes: c_i^2=c_i, c_ic_j=0.
 An extra row can be added to the forest without changing the projection: the offset space satisfies it, and the union is a forest by the girth. OK.
 Independent test: Groebner bases for 13 one-row and 16 random forests with 2 or 3 rows or isolated classes, unknown real c_i and x_0: only the listed solutions.
 
@@ -75,7 +75,7 @@ Independent test: Groebner bases for 13 one-row and 16 random forests with 2 or 
 
 | no. | lines | claim (short) | uses | verdict |
 |---|---|---|---|---|
-| A15 | 1182-1249, (3.1), (3.2) | units; T_{n+1}/T_n->sqrt2; row equations with f_e=2T_nA_nk_e/sqrt(nu_a nu_b nu_c); a row preserves sum \|x_v\|^2 times squared leading lengths; input energy 104 eps^2 prod tau_j^2 | A6-A8; F=o(log n), nF'=o(1) | OK. (log T_x)'=(log 2)/2+1/F-xF'/F^2. A_{n+1}/A_n=tau_n R_n sqrt(h_n)/(R_{n+1}sqrt(h_{n+1}))=tau_n/sqrt(2 pi_n). f_e checked separately for transverse heads (one triple per site, f=TAk/sqrt2), horizontal heads (two triples at the head, f=TAk) and donors. Energy: A_n^2 h_n*8(a_n^2+b_n^2)=8*13*A_n^2h_nR_n^2. |
+| A15 | 1182-1249, (3.1), (3.2) | units; T_{n+1}/T_n->sqrt2; row equations with f_e=2T_nA_nk_e/sqrt(nu_a nu_b nu_c); a row preserves sum \|x_v\|^2 times squared leading lengths; input energy 104 eps^2 prod tau_j^2 | A6-A8; F=o(log n), nF'=o(1) | OK. (log T_x)'=(log 2)/2+1/F-xF'/F^2. A_{n+1}/A_n=tau_n R_n sqrt(h_n)/(R_{n+1}sqrt(h_{n+1}))=tau_n/sqrt(2 pi_n). f_e checked separately for transverse heads (one triple per site, f=TAk/sqrt2), horizontal heads (two triples at the head, f=TAk) and donors. Energy: A_n^2 h_n\*8(a_n^2+b_n^2)=8\*13\*A_n^2h_nR_n^2. |
 | A16 | 1251-1278, (3.3) | D'=-afJD, J'=fD^2 has D=r sech(sigma), J=(r/sqrt a)tanh(sigma), sigma'=sqrt(a) r f | - | OK |
 | A17 | 1280-1294 | the cut departure has additive error <=C(1+L_n)e^{-190L_n} in local time | A16 | OK. With D~=chi D, J~=r+chi(J-r) the defects are exactly chi_s D+f chi(1-chi)D(r-J) and chi_s(J-r)+f chi(1-chi)D^2, and chi_s=chi'(sigma/L_n)sigma'/L_n=O(1), f=O(L_n), D=O(e^{-190L_n}), r-J=O(e^{-380L_n}). |
 | A18 | 1296-1342 | items 1-7 connect H=1 to H_+=tau_n/sqrt(2 pi_n), P=sqrt(3/2)delta, Q=delta/sqrt(2 pi_n), everything else 0 | A16, A17 | OK, table below. Ratio of outgoing to incoming energy exactly 1-5 delta_n^2=1-5n^{-20}. |
@@ -114,7 +114,7 @@ Energy left in P_n: 3delta^2, in Q_n: 2delta^2 of the input, in H_{n+1}: 1-5delt
 4. *Between departures and plateau.* Row sum <=C\|f\|r and int\|f\|r = total change of sigma/sqrt a = O(log n). Gronwall gives n^C. The factor 1/delta in 3c and 6 is cancelled by r. OK.
 5. *M_n, R_n after the plateau.* No linear part; backward from zero at infinity; w(t)/w(u)<=e^{B_0}e^{-(u-t)/T_l}; bounded L^1 and L^2 kernels. OK.
 6. *H_{n+1}*: zero at T_{n+1}, backward to the plateau; *H_n* after its departure: forcing only. OK.
-7. *Private cycles.* At D=0, J=r/sqrt2: v'=-rho C_m conj v, rho=sqrt2 r f>=0, (C_mv)_j=(v_{j-1}+v_{j+1})/2, eigenvalues cos(2 pi j/m); \|4j-odd*m\|>=1 for odd m, so \|eigenvalue\|>=sin(pi/2m)>=1/m. Constant real matrix, so stable and unstable spaces do not move, also where rho=0.
+7. *Private cycles.* At D=0, J=r/sqrt2: v'=-rho C_m conj v, rho=sqrt2 r f>=0, (C_mv)\_j=(v_{j-1}+v_{j+1})/2, eigenvalues cos(2 pi j/m); \|4j-odd*m\|>=1 for odd m, so \|eigenvalue\|>=sin(pi/2m)>=1/m. Constant real matrix, so stable and unstable spaces do not move, also where rho=0.
  Weighted kernel <=n^2e^{-\|s-s'\|}: while 4J rises the weight costs CC_EL_n psi against a decay (c/n)n^8 psi; elsewhere the weight grows at rate <=C'(1+C_EF(n)); each period has int rho>=n^8, so a full period gives at most e^{-8}; a part of a period costs exp(O(1+C_EF(n)))<=n (needs n_0 large after C_E, see Section 3). Backward integration: the weight only helps. OK.
 8. *Actual matrix against limiting matrix* in item 7 of the path: O(rho e^{-sigma}) (donor-horizontal), O(rho e^{-2sigma}) (donor block); with the weight e^{4JE}, 4E<=n^8/2, the integral is <=2Ce^{-Sigma_n}. So the diagonal traces at the end of the plateau are an affine function of the private horizontal traces with linear part <=n^{-900}. OK.
 9. *Matching.* Unknown controls: 8h_n+8h_{n+1} (private rows), 4h_n (A->M), 4h_{n+1} (B->R), 4h_{n+1} (B->H_{n+1}), all complex. Conditions: the same number (A, B, M, R, H_{n+1}). M=R=0 on the plateau, so those columns do not move the donors; the column into H_{n+1} moves B, which is kept in the data.
@@ -145,7 +145,7 @@ Nothing else: Sections 2 and 3 are self-contained.
 | Lemma 2.2 | as stated, on the projected space, for real counts, after adding a specified row or an isolated class with free offset | 2657, 2710, 2888, 2914-2948 | consistent. l.2888 needs also "-[h] is not a combination of rows": the sum of signed first coordinates of a row is 0, that of -[h] is -X_h, OK. l.2932-2939 (w=(r+z,r-rho z,r)) recomputed, OK. |
 | (2.3), g_e=p_e mod 2 | identity | 1895, 2527, 2936 | consistent |
 | donor ratios up to reciprocals 1, +-3/2, +-5 | exact list | 2960 | consistent (enumerated) |
-| (2.6) | D=5*4^m or 24*4^m, m=floor(j/2)+O(1); O(j) sites; class indices j+O(1); v_2(y)=floor(j/2)+O(1); \|y\| comparable with \|xi_v\|; no site on the axis; D not a square | 2546, 5221, 5314-5329, 6005, 6179-6182, 6197-6200 | consistent; the steps with a given D are two consecutive steps |
+| (2.6) | D=5\*4^m or 24\*4^m, m=floor(j/2)+O(1); O(j) sites; class indices j+O(1); v_2(y)=floor(j/2)+O(1); \|y\| comparable with \|xi_v\|; no site on the axis; D not a square | 2546, 5221, 5314-5329, 6005, 6179-6182, 6197-6200 | consistent; the steps with a given D are two consecutive steps |
 | Section 2.5 | at least two transverse classes per step with a nonzero multiplier; parity for A_n and B_n | 4454-4460, 5335-5367 (two and three occurrences), 5663-5666 | consistent. The path argument at 5341-5352 uses that each horizontal class is the head of at most one row per step: true. |
 | donor pairs of horizontal heads have equal absolute heights | (i), (iv) into H, (v) | 5365-5367 | consistent |
 | integer forms: 2^{floor(n/2)} divides all heights of index n; offsets use parameters at neighbouring indices only | A9, A10 | 2197-2199, 2602-2606 | consistent |
@@ -212,7 +212,7 @@ Scripts and outputs are in `part-A-scripts/` (`graph.py` builds explicit classes
 1. **Geometry, `t1_geometry` (exact).** Colors for n<200. Steps 4-9 (1520 classes, 1232 rows, 287 parameters), 14-17 (2336, 1888, 447) and 30-33 (4672, 3776, 895):
  counts, incidences, perpendicular leading vectors, offset forms (largest coefficient 5), integer sites with (2.2), (2.3) and g_e=p_e mod 2, energies: all correct.
  Donor ratios that occur (larger over smaller): 1, 3/2, -3/2, 5, -5. Largest v_2(l)-floor(n/2): 3.
-2. **Blocks of equal height difference, `t2_blocks` (exact).** Steps 2-60 against all indices up to 200: D=5*4^e or 24*4^e with \|e-floor(j/2)\|<=1; \|index-j\|<=8; \|v_2(y)-floor(j/2)\|<=2.
+2. **Blocks of equal height difference, `t2_blocks` (exact).** Steps 2-60 against all indices up to 200: D=5\*4^e or 24\*4^e with \|e-floor(j/2)\|<=1; \|index-j\|<=8; \|v_2(y)-floor(j/2)\|<=2.
 3. **Lemma 2.2, `t3_rigidity` (exact, Groebner bases).** 13 one-row forests with all occurring donor ratios and 16 random forests (up to 3 rows, up to 2 isolated classes): only the solutions stated in the lemma.
 4. **Path, `t4_path`.** (exact) The table of A18 for all delta and pi_n; part of the energy that goes to H_{n+1}: 1-5 delta^2.
  (num) The complete system (3.2) on explicit graphs, n=4 (pi=1, 192 classes, 144 rows) and n=7 (pi=2, 288 classes, 224 rows), delta=0.05 and 0.001 (departures started on the exact profile at a finite sigma, no cutoffs): distance to the table <=2.1e-9;

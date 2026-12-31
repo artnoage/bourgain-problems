@@ -75,7 +75,7 @@ Let $`𝕋=ℝ/2\piℤ`$. We consider the nonlinear Schrödinger equation
 There are no parameters in the equation; $`f`$ is fixed. For $`n\inℤ`$ let $`\langle n\rangle=\max(1,|n|)`$. We write $`u(t,x)=\sum_nu_n(t)e^{\mathrm inx}`$, and $`\|u\|_{H^\sigma}^2=\sum_n\langle n\rangle^{2\sigma}|u_n|^2`$. The initial data are random,
 
 ```math
-u(0,x)=\sum_{n\inℤ}a_n^{1/2}\zeta_n\,e^{\mathrm inx},\qquad a_n=A\langle n\rangle^{-M},\quad0<A\le1, \qquad(1.2)
+u(0,x)=\sum_{n\inℤ}a_n^{1/2}\zeta_n\,e^{\mathrm inx},\qquad a_n=A\langle n\rangle^{-M},\quad0< A\le1, \qquad(1.2)
 ```
 
 where the $`\zeta_n`$ are independent and uniformly distributed, with respect to the area, on the annulus $`\{\zeta\inℂ:\frac12\le|\zeta|^2\le1\}`$. (So $`|\zeta_n|^2`$ and $`\arg\zeta_n`$ are independent and uniformly distributed on $`[\frac12,1]`$ and on the circle.) $`𝐏`$ is the distribution of $`\zeta`$. The data belong to $`H^\sigma`$ for all $`\sigma<\frac{M-1}2`$, and never to $`H^{(M-1)/2}`$. $`𝕋^{ℤ}`$ has the product topology. $`ℤ^{ℤ}_{\rm fin}`$ is the set of the $`k\inℤ^{ℤ}`$ with finite support.
@@ -323,7 +323,7 @@ So $`V_1\le V_2`$. A vertex $`v`$ of a tree with $`k(\lambda_v)\ne0`$ is called 
 *A sweep.* Let $`N_0=N_0(p)`$ be a large power of $`2`$, $`N_j=2^jN_0`$, $`\delta_j=\frac1{20}(j+1)^{-2}`$, and $`𝒮_j=\{\lambda\inℛ:N_j\le w_1(k(\lambda))<2N_j\}`$, $`j\ge0`$. Let $`P^{(0)}`$ be given. If $`P^{(j)}`$ has been defined, let $`F_j=\sum_{\lambda\in𝒮_j}\frac1{\mathrm iD(\lambda)}P_\lambda^{(j)}X^\lambda`$, and let $`P^{(j+1)}=P^{(j)}-P^{(j)}_{𝒮_j}+\Delta_j`$ be the result of (3.4). By Lemma 3.2(b) $`|D|\ge\frac12w_1(k)\ge\frac12N_j`$ on $`𝒮_j`$, so all vertices of $`F_j`$ are good. The sweep ends when $`N_j>N`$. Its result is $`P^{(\infty)}`$. For every $`\lambda`$ and $`j`$
 
 ```math
-|\widetilde P^{(j)}(\lambda)|\le|\widetilde P^{(0)}(\lambda)|+\sum_{l<j}|\widetilde\Delta_l(\lambda)|,\qquad\widetilde P^{(\infty)}(\lambda)=\sum_{l\ge j}\widetilde\Delta_l(\lambda)\ \text{ if }\lambda\in𝒮_j . \qquad(3.5)
+|\widetilde P^{(j)}(\lambda)|\le|\widetilde P^{(0)}(\lambda)|+\sum_{l< j}|\widetilde\Delta_l(\lambda)|,\qquad\widetilde P^{(\infty)}(\lambda)=\sum_{l\ge j}\widetilde\Delta_l(\lambda)\ \text{ if }\lambda\in𝒮_j . \qquad(3.5)
 ```
 
 *(1) The norms with $`𝔴=W^{p'}`$, $`0\le p'\le p`$.* Let $`|P^{(0)}|_{𝔴,\rho_0}\le a\le1`$, $`\rho_{j+1}=e^{-3\delta_j}\rho_j`$; so $`\rho_j\ge\rho_\infty\ge e^{-1/2}\rho_0`$. By Lemma 3.3 $`𝔴(\lambda(T))\le R^{2p}\prod_v𝔴(\lambda_v)`$. If $`|P^{(j)}|_{𝔴,\rho_j}\le2a`$, then $`|F_j|_{𝔴,\rho_j}\le4a/N_j`$, and Lemma 3.1 gives

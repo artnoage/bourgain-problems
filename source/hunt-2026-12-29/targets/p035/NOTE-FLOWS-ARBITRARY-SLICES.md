@@ -207,7 +207,7 @@ Let $`𝒬=\partial_n-D^2+\frac52aD`$. Then $`𝒬(fg)=f𝒬g+g𝒬f-2Df\,Dg`$, 
 ```
 *First claim.* Let $`K>4`$, $`f=Kl^2-x^2`$. As $`s\to0`$, $`x=O(s)`$ and $`l^2\ge c_0s`$ with a number $`c_0>0`$ depending on $`\lambda_0`$, so $`f>0`$ for small $`s`$. If $`f`$ has a zero, let $`(y_1,n_1)`$ be one with the smallest $`n_1`$. There $`|x|=\sqrt Kl>0`$, $`Df=0`$, $`D^2f\ge0`$, $`\partial_nf\le0`$, so $`𝒬f\le0`$. But $`2xDx=D(Kl^2)=Kal^2`$, so $`(Dx)^2=\frac K4a^2l^2`$, and by (2.4)
 ```math
-𝒬f\ge l^2\bigl[\tfrac23K-4\sqrt K|a|+\tfrac32Ka^2\bigr]\ge l^2\bigl[\tfrac23K-\tfrac83\bigr]>0,
+𝒬f\ge l^2\bigl[\tfrac23K-4\sqrt K|a|+\tfrac32Ka^2\bigr]\ge l^2\bigl[\tfrac23K-\tfrac83\bigr] >0,
 ```
 a contradiction. Let $`K\to4`$.
 
@@ -261,7 +261,7 @@ Let $`n_0<\bar n`$, $`K_0,R_0\ge0`$. Let $`𝔳,d:ℝ\times[n_0,\bar n]\to[0,\in
 ```
 where $`𝗐(n_0)`$ is an arbitrary positive finite measure on $`𝕋=ℝ/ℤ`$ and $`\psi>0`$ is smooth with $`|D\log\,\psi|\le R_0`$ at the time $`\bar n`$. So $`𝗐`$ is the law of the path $`Y`$ on $`𝕋`$ with the initial law $`𝗐(n_0)`$, killed at the rate $`d`$, and $`J(y,n)=𝔼_{(n,y)}[\exp(-\int_n^{\bar n}𝔳(Y_t,t)dt)\psi(Y_{\bar n})]`$. Let
 ```math
-\varrho=𝗐J,\qquadℋ=\sup_{n_0<n\le \bar n}\int\varrho(\cdot,n)+\int_{n_0}^{\bar n}\!\!\int\varrho\,(𝔢+d)\,dy\,dn .
+\varrho=𝗐J,\qquadℋ=\sup_{n_0< n\le \bar n}\int\varrho(\cdot,n)+\int_{n_0}^{\bar n}\!\!\int\varrho\,(𝔢+d)\,dy\,dn .
 ```
 
 **Proposition 4.** $`\displaystyle\int_{n_0}^{\bar n}\!\!\int\varrho\,\alpha\,dy\,dn\le C(K_0,R_0)\,ℋ .`$

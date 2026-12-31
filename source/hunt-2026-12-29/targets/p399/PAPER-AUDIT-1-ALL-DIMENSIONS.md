@@ -106,7 +106,7 @@ Both sums are geometric; one is dominated by the largest radius and one by the s
 
 **(C) The budget of Lemma 6.5.** Use ζ=(ξ−ξ₀)/ϱ and ρ=rϱ. Let P(ζ)=∏_S g̃_S(ζ)g̃_S(−ζ)/e_S² over the at most N_* large spheres. Then P(0)=1, P is even, |P|≤(1+5|ζ|²/κ₀²)^{2N_*}, and on the removed neighbourhoods this bound improves by the factor 16μ/κ₀. So G=Pφ̂^{N_*q} is at most 1, and at most 2^{−Θ} on these neighbourhoods, with a kernel of radius N_*q. To reach 2^{−10N} with N~c₃μρ one needs the power 10N/Θ, that is, a kernel of radius 10N_*qc₃μρ/Θ. The budget is δρ/8=c₄²μρ/8. The factor μρ cancels, and what remains is Θ=log₂(κ₀/16μ)≥80N_*qc₃/c₄², a condition on log(1/μ) only.
 
-The amplifier gains c₂N√δ~c₂c₃c₄μ^{3/2}ρ. Theorem B costs 5C₃δρ·C₂μ^{1/2}=5C₃C₂c₄²μ^{3/2}ρ. The powers of μ agree, and c₄ decides. If the holes came only at distances μ^θϱ with θ<½, one would need δ~μ^{2−2θ}; then the removal of the spheres would require Θ≥cμ^{2θ−1}, a power of 1/μ, and the proof would fail. So the exponent ½ in Lemma 5.3 is exactly what is needed.
+The amplifier gains c₂N√δ\~c₂c₃c₄μ^{3/2}ρ. Theorem B costs 5C₃δρ·C₂μ^{1/2}=5C₃C₂c₄²μ^{3/2}ρ. The powers of μ agree, and c₄ decides. If the holes came only at distances μ^θϱ with θ<½, one would need δ\~μ^{2−2θ}; then the removal of the spheres would require Θ≥cμ^{2θ−1}, a power of 1/μ, and the proof would fail. So the exponent ½ in Lemma 5.3 is exactly what is needed.
 
 **(D) Lemma 7.4 by differentiation.** Let g_τ=e^{c_\*τη²}(D)g and φ(τ)=‖g_τ‖²_{ω⁺}, 0≤τ≤1. As η is real, φ′(τ)=2c_\*Re⟨η(D)g_τ,η(D)(ω⁺g_τ)⟩. By Lemma 6.2(c) and (a) this is at most Cc_\*(‖η(D)g‖\_ω²+L^{−2}‖g‖\_ω²). Moreover φ(0)≤‖g‖\_ω²−c₈‖1_{𝒰_i}g‖_ω². With (7.7) for ‖η(D)g‖_ω² we get (7.10). The function G of the paper is not needed.
 

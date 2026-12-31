@@ -14,7 +14,7 @@ Throughout, $`\Gamma\subset PSL_2(ℂ)`$ is a non-elementary, torsion-free, conv
 
 **Theorem A.** There are β > 0 and ρ ∈ (0,1), depending only on Γ, such that for every C<sub>1</sub> ≥ 1 and $`\chi\in C_0^\infty(\{(y,y')\in𝕊^2\times𝕊^2:y\ne y'\})`$ there is C with
 ```math
-\|1_{\Lambda(C_1h^\rho)}\,B_\chi(h)\,1_{\Lambda(C_1h^\rho)}\|_{L^2(𝕊^2)\to L^2(𝕊^2)}\le C h^{\beta},\qquad 0<h<1,
+\|1_{\Lambda(C_1h^\rho)}\,B_\chi(h)\,1_{\Lambda(C_1h^\rho)}\|_{L^2(𝕊^2)\to L^2(𝕊^2)}\le C h^{\beta},\qquad 0< h<1,
 ```
 $`B_\chi(h)v(y)=(2\pi h)^{-1}\int_{𝕊^2}|y-y'|^{2i/h}\chi(y,y')v(y')\,dy'`$. In particular Λ satisfies the fractal uncertainty principle (FUP) of Dyatlov–Zahl with exponent β.
 
@@ -32,7 +32,7 @@ where C<sub>#</sub> is an absolute constant fixed in Section 1 (there: $`C_\#=28
 
 **Theorem B (FUP for a positive proportion of line-porous scales).** Let (K,ν) satisfy (0.1), α ∈ (0,1), $`r_0\in(0,\frac14]`$. There are β > 0, C ≥ 1, depending only on $`K,\nu,\alpha,r_0`$, such that the following holds for all T ≥ 0. Let A ⊂ ℝ<sup>2</sup> be measurable and such that every disk of radius e<sup>−s</sup>, 0 ≤ s ≤ T, contains a disk of radius $`r_0e^{-s}`$ disjoint from A. Let Y ⊂ ℝ<sup>2</sup> be closed and Y<sub>g</sub> ⊂ Y measurable such that for every ξ ∈ Y<sub>g</sub>
 ```math
-\#\{j\inℤ:\ 0\le j<T,\ Y\text{ is }(K,\nu)\text{-line-porous at }(\xi,e^j)\}\ \ge\ \alpha T .\qquad(0.2)
+\#\{j\inℤ:\ 0\le j< T,\ Y\text{ is }(K,\nu)\text{-line-porous at }(\xi,e^j)\}\ \ge\ \alpha T .\qquad(0.2)
 ```
 Then $`\|1_Av\|_{L^2}\le Ce^{-\beta T}\|v\|_{L^2}`$ for all $`v\in L^2(ℝ^2)`$ with v̂ = 0 a.e. outside Y<sub>g</sub>.
 
@@ -44,9 +44,8 @@ Then $`\|1_Av\|_{L^2}\le Ce^{-\beta T}\|v\|_{L^2}`$ for all $`v\in L^2(ℝ^2)`$ 
 
 * **[DZ]** S. Dyatlov, J. Zahl, *Spectral gaps, additive energy, and a fractal uncertainty principle*, arXiv:1504.06589v3 (11 May 2016; GAFA 26 (2016)). Definition 1.1: $`\Lambda_\Gamma\subset𝕊^{n-1}`$ satisfies the FUP with exponent β > 0 if for each ϵ > 0 there is ρ ∈ (0,1) such that $`\|1_{\Lambda_\Gamma(C_1h^\rho)}B_\chi(h)1_{\Lambda_\Gamma(C_1h^\rho)}\|\le Ch^{\beta-\epsilon}`$, h ∈ (0,1), for every C<sub>1</sub> and $`\chi\in C_0^\infty(𝕊^{n-1}_\Delta)`$, with C depending on C<sub>1</sub>, χ. Theorem 3: if M = Γ\\ℍ<sup>n</sup> is convex cocompact and Λ<sub>Γ</sub> satisfies the FUP with exponent β > 0, then for each ϵ > 0 the resolvent bound quoted in the Corollary holds, "in particular R(λ) has finitely many poles in $`\{\mathrm{Im}\,\lambda>-\beta+\epsilon\}`$". (Read there, pp. 2–5.)
 * **[Kov]** O. Kovrijkine, *Some results related to the Logvinenko–Sereda theorem*, arXiv:math/0012186v1 (Proc. AMS 129 (2001)), Theorem 1, case p = 2: there is an absolute constant C<sub>K</sub> ≥ 2 such that if E ⊂ ℝ is measurable with |E∩I| ≥ γℓ for every interval I of length ℓ (0 < γ ≤ 1), and q ∈ L<sup>2</sup>(ℝ) has q̂ supported in an interval of length λ, then
-  ```math
-  \|q\|_{L^2(E)}\ \ge\ (\gamma/C_K)^{C_K(\ell\lambda+1)}\,\|q\|_{L^2(ℝ)}.\qquad\text{(LS)}
-  ```
+
+  $`\displaystyle \|q\|_{L^2(E)}\ \ge\ (\gamma/C_K)^{C_K(\ell\lambda+1)}\,\|q\|_{L^2(ℝ)}.\qquad\text{(LS)}`$
 * **[BF]** V. Badalucco, L. Franchi, arXiv:2612.35433v1 (21 Dec 2026, unrefereed), a short proof of Cohen's theorem. I use two of its *ideas* (Chebyshev weight + (LS) on a thin slab; the weights $`(1+\mathrm{dist}(x,X)/t)^{-1}`$ with a fixed function). Everything that is used is proved below, so nothing rests on this text.
 * Standard facts: non-stationary phase, elementary facts on Kleinian groups and hyperbolic geometry.
 
@@ -99,7 +98,7 @@ Moreover g = u\*G, $`G(x)=\frac{\sigma D}{2\pi}e^{-\sigma D|x|^2/2}`$. If $`|x|\
 |g(x)|\le CD^{m+1}e^{-\sigma D(r_0-|x|)^2/10},\qquad |x|\le(1-\tfrac\delta{10})r_0.\qquad(1.3)
 ```
 
-*Porosity.* Let $`S=Y(1)\cap B(0,D)`$; then spec g<sub>1</sub> ⊂ S. *Every segment I ⊂ ℝ<sup>2</sup> of length ℓ contains a point η with $`\mathrm{dist}(\eta,S)\ge\nu'\ell`$* (if νℓ ≥ 2): if I ⊂ B(0,2D) use line porosity and νℓ−1 ≥ ν′ℓ; otherwise $`|\eta|\ge2D-\ell\ge\frac32D`$ for all η ∈ I, and $`\frac12D\ge\nu'\ell`$. Hence for $`\Omega:=ℝ^2\setminus S(\nu'\ell/2)`$ and every line L: $`|\Omega\cap L\cap I|\ge\frac{\nu'}2\ell`$ for every segment I ⊂ L of length ℓ.
+*Porosity.* Let $`S=Y(1)\cap B(0,D)`$; then spec g<sub>1</sub> ⊂ S. *Every segment I ⊂ ℝ<sup>2</sup> of length ℓ contains a point η with* $`\mathrm{dist}(\eta,S)\ge\nu'\ell`$ (if νℓ ≥ 2): if I ⊂ B(0,2D) use line porosity and νℓ−1 ≥ ν′ℓ; otherwise $`|\eta|\ge2D-\ell\ge\frac32D`$ for all η ∈ I, and $`\frac12D\ge\nu'\ell`$. Hence for $`\Omega:=ℝ^2\setminus S(\nu'\ell/2)`$ and every line L: $`|\Omega\cap L\cap I|\ge\frac{\nu'}2\ell`$ for every segment I ⊂ L of length ℓ.
 
 *The cap.* Fix a unit vector θ. Put $`r=(1-\frac\delta{10})r_0`$, B = B(0,r), $`z=\frac r2\theta`$, $`b=(\frac12+2\delta)r`$, $`b'=(\frac12+\delta)r`$, $`E=B(z,b)\setminus B`$, $`E'=B(z,b')\setminus B`$. If x ∈ E, then $`r^2-r\,x\cdot\theta+\frac{r^2}4\le|x-z|^2\le b^2`$, so $`(1-3\delta)r\le x\cdot\theta\le(1+2\delta)r`$: E lies in a slab of width 5δr orthogonal to θ. Let $`n=\lfloor\nu'r\ell/4\rfloor`$, w the weight for B(z,b), $`v=wg_1\in L^2`$. As $`n/b\le2n/r\le\nu'\ell/2`$, $`\mathrm{spec}\,v\subset S(\nu'\ell/2)`$, i.e. v̂ = 0 on Ω. So $`\widehat{1_Ev}=-\widehat{1_{E^c}v}`$ on Ω. On each line {τθ+ξ′} the function $`\tau\mapsto\widehat{1_Ev}(\tau\theta+\xi')`$ is the Fourier transform of a function supported in an interval of length 5δr; by (LS) on every such line, and Plancherel,
 ```math
@@ -429,7 +428,7 @@ Theorem B gives $`\|1_{\hat A}V\|\le Ce^{-\beta'T'}\|V\|`$ with $`\beta'=\beta'(
 
 Absolute constants: $`\varepsilon_2=\frac12\eta_E=\frac1{2000}`$, $`\gamma=\frac{\varepsilon_2}{100}`$, $`\varepsilon_0=\frac{\varepsilon_2}{12}`$, $`\varepsilon_3=\frac{\varepsilon_0}{50}`$, $`\eta_1=\frac{\varepsilon_3}{200}`$, $`c_*=\frac{\varepsilon_3}{50}`$.
 
-Constants depending only on Λ: an integer a<sub>0</sub> ≥ 1 with $`200e^{-a_0}\le c_\Lambda/100`$; R<sub>Λ</sub> with $`d(p_t(x),\mathrm{Hull})\le R_\Lambda`$ for x ∈ Λ, t ≥ 0; $`N_0=N(R_\Lambda+1)`$, see (3.2); N<sub>1</sub>: *for x<sub>\*</sub> ∈ ℂ, t ≥ 0, at most N<sub>1</sub> circles C ∈ 𝒞 satisfy $`d(p_t(x'),P_C)\le\varepsilon`$ for some $`x'\in\Lambda\cap B(x_*,C_\Lambda e^{-t})`$* (all these p<sub>t</sub>(x′) lie in one ball of bounded radius). Here and below C<sub>Λ</sub> ≥ 5 is a constant that depends only on c<sub>Λ</sub> and diam Λ, through the Lipschitz constants of $`G_{y_0}`$ and $`G_{y_0}^{-1}`$ for $`|x-y_0|\ge c_\Lambda/5`$; it is fixed before N<sub>1</sub>.
+Constants depending only on Λ: an integer a<sub>0</sub> ≥ 1 with $`200e^{-a_0}\le c_\Lambda/100`$; R<sub>Λ</sub> with $`d(p_t(x),\mathrm{Hull})\le R_\Lambda`$ for x ∈ Λ, t ≥ 0; $`N_0=N(R_\Lambda+1)`$, see (3.2); N<sub>1</sub>: *for x<sub>\*</sub> ∈ ℂ, t ≥ 0, at most N<sub>1</sub> circles C ∈ 𝒞 satisfy $`d(p_t(x'),P_C)\le\varepsilon`$ for some* $`x'\in\Lambda\cap B(x_*,C_\Lambda e^{-t})`$ (all these p<sub>t</sub>(x′) lie in one ball of bounded radius). Here and below C<sub>Λ</sub> ≥ 5 is a constant that depends only on c<sub>Λ</sub> and diam Λ, through the Lipschitz constants of $`G_{y_0}`$ and $`G_{y_0}^{-1}`$ for $`|x-y_0|\ge c_\Lambda/5`$; it is fixed before N<sub>1</sub>.
 
 Let α = 50η<sub>1</sub>, an absolute constant (note α ≤ γ/3). The parameter L ≥ 3, depending on Λ, is chosen at the end. As in Section 5, $`\rho_1=1-\frac\alpha{100}`$, $`W=\Lambda(C_1h^{\rho_1})`$. So $`1-\rho_1=\frac12\eta_1`$. h is small, depending on all these and on C<sub>1</sub>, χ.
 

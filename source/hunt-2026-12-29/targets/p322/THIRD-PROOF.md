@@ -245,8 +245,8 @@ $`h_v=f`$ almost everywhere. So ν is invariant under A<sub>+</sub> and A<sub>�
 (1.1)). Then all sets $`\{t\in[2|\lambda|i,2|\lambda|(i+1))\}`$, $`i\inℤ`$, have the same ν-measure, which must be 0. So ν is the
 point mass at t = ∞, a contradiction. □
 
-**Lemma 6 (uniform contraction).** *There are $`\rho\in(0,1)`$ and $`C_2\ge1`$ such that for all $`|E|\le E_*`$, all N ≥ 0 and all
-$`x,y\inℙ^1`$*
+**Lemma 6 (uniform contraction).** *There are $`\rho\in(0,1)`$ and $`C_2\ge1`$ such that for all $`|E|\le E_*`$, all N ≥ 0 and all*
+$`x,y\inℙ^1`$
 ```math
 𝐏\Big(|M_{0,N}(E)x-M_{0,N}(E)y|>\tfrac\pi2\rho^N\Big)\le C_2\rho^{N/2}.\qquad(2.3)
 ```
@@ -295,7 +295,7 @@ m_0(\eta):=\Big\lceil\frac{8\log(1/\eta)}{\log(1/\rho)}\Big\rceil\le C\log\frac1
 **Consequence of (b) and (d).** *There is C<sub>3</sub> with the following property. Let $`0<\eta\le\frac12`$, $`|E|,|E'|\le E_*`$, $`x\inℙ^1`$. For $`0\le N<m_0(\eta)`$ let Y<sub>N</sub> be a random
 direction with the law of $`M_{0,N}(E)x`$ or with the law of $`M_{0,N}(E)^{-1}x`$, and let ζ<sub>N</sub> be independent of Y<sub>N</sub>, with law $`\nu_{E'}`$ or $`\nu_{E'}^+`$. Then*
 ```math
-\sum_{0\le N<m_0(\eta)}𝐏(|Y_N-\zeta_N|\le2\eta)\le C_3\,\eta^{3/4}.\qquad(2.5)
+\sum_{0\le N< m_0(\eta)}𝐏(|Y_N-\zeta_N|\le2\eta)\le C_3\,\eta^{3/4}.\qquad(2.5)
 ```
 Indeed, by (b) with $`r=2\eta`$ the number κ of (d) for Y<sub>N</sub> is at most $`C(\eta^{3/4}+\rho^{N/2})`$, so the N-th term is at most
 $`C\eta^{3/4}(\eta^{3/16}+\rho^{N/8})`$, and $`m_0(\eta)\eta^{3/16}\le C`$, $`\sum_N\rho^{N/8}\le C`$.
@@ -320,7 +320,7 @@ $`x_j(E_2)=M_{0,j}(E_2)x_0`$, $`\xi_j\in\mathrm{arc}_j`$ implies $`|\xi_j-x_j(E_
 $`𝐏(\xi_j\in\mathrm{arc}_j)\le𝐏(|\xi_j-\zeta_j|\le2\eta)+C_2\eta^4\le(4D^2+C_2)\eta`$. □
 
 **Proposition 9 (one long arc).** *There are $`\hat C\ge1`$ and C<sub>5</sub> with the following property. Let $`I=[a,b]`$, $`h=b-a`$, $`\bar e=\frac{a+b}2`$, and
-assume that $`\hat I:=[\bar e-\hat Ch,\bar e+\hat Ch]\subset[-E_*,E_*]`$ and $`2\hat Ch\le\frac12`$. Then for all n ≥ 1 and all $`x_0\inℙ^1`$*
+assume that $`\hat I:=[\bar e-\hat Ch,\bar e+\hat Ch]\subset[-E_*,E_*]`$ and $`2\hat Ch\le\frac12`$. Then for all n ≥ 1 and all* $`x_0\inℙ^1`$
 ```math
 𝐏\Big(\max_{0\le k\le n}\ell_k(I;x_0)\ge\frac\pi2\Big)\le C_5\big(nh+h^{3/4}\big).
 ```
@@ -345,7 +345,7 @@ long arc need not have positive $`\nu_E^+`$-measure; but the arc belonging to th
 
 ## 4. The edges of the spectrum
 
-**Lemma 10.** *There is C<sub>6</sub> such that for all n ≥ 1, m ≥ 1 and $`0<\epsilon\le1`$*
+**Lemma 10.** *There is C<sub>6</sub> such that for all n ≥ 1, m ≥ 1 and* $`0<\epsilon\le1`$
 ```math
 𝐏\big(N_{[1,n]}([E_*-\epsilon,E_*])\ge m\big)\le(C_6n\epsilon^2)^m .
 ```
@@ -441,7 +441,7 @@ $`E\mapsto g_E`$, $`E\mapsto g_E^+`$ are continuous from $`[-E_*,E_*]`$ into $`L
 
 **Proposition 11.** *(a) Let $`-E_*\le E_1<E_2\le E_*`$ and $`\eta=E_2-E_1<\pi`$. Let T and T<sup>+</sup> be independent real random variables with densities
 $`g_{E_2}`$ and $`g_{E_1}^+`$. Then $`N(E_2)-N(E_1)=𝐏(T-\eta<T^+\le T)`$.*
-*(b) For $`|E|\le E_*`$*
+*(b) For* $`|E|\le E_*`$
 ```math
 N'(E)=\int_{ℝ}g_E^+(t)\,g_E(t)\,dt=\int_0^\pi f_E^+(\varphi)f_E(\varphi)\cos^2\varphi\,d\varphi .
 ```

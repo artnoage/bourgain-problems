@@ -354,7 +354,7 @@ a=\frac{p-1}{p+1},\qquad h=\frac2{p+1},\qquad a+h=1 .
 
 **Scales and cells.** Let d<sub>0</sub> be the smallest number in Λ<sup>−1/2</sup> 2<sup>ℤ</sup> with d<sub>0</sub> ≥ E<sup>15/8</sup>, let 𝗊 be the largest dyadic number ≤ Λ<sup>δ</sup>, d<sub>i</sub> = 𝗊<sup>i</sup> d<sub>0</sub>, and let I<sub>0</sub> be the smallest integer with $`d_{I_0}\ge E^{\frac{p+3}2}\Lambda^{40\delta}`$. So
 ```math
-E^{\frac{15}8}\le d_0\le2E^{\frac{15}8},\qquad\tfrac12\Lambda^\delta<d_i/d_{i-1}\le\Lambda^\delta,\qquad d_{I_0}\le E^{\frac{p+3}2}\Lambda^{41\delta}\le\Lambda^{\frac12},\qquad I_0\le C .
+E^{\frac{15}8}\le d_0\le2E^{\frac{15}8},\qquad\tfrac12\Lambda^\delta< d_i/d_{i-1}\le\Lambda^\delta,\qquad d_{I_0}\le E^{\frac{p+3}2}\Lambda^{41\delta}\le\Lambda^{\frac12},\qquad I_0\le C .
 ```
 A *cell of size* d<sub>i</sub> is an interval c = [md<sub>i</sub>,(m+1)d<sub>i</sub>), m ∈ ℤ; the grids are nested. For 0 ≤ τ ≤ 3 let c<sup>[τ]</sup> = [(m−τ)d<sub>i</sub>,(m+1+τ)d<sub>i</sub>). A cell is *relevant* if c<sup>[3]</sup> ⊂ [−2X<sub>R</sub>,2X<sub>R</sub>]. (This interval is shorter than a period of V.) The parameters
 ```math
@@ -465,7 +465,7 @@ After n<sub>1</sub> steps, $`q_0\le2C𝖠+(C\Lambda^{-10\delta})^{n_1}q_{2n_1}`$
 
 We are on Ω<sub>R</sub>(u). Let J ⊂ [0,ΛT] be a closed interval with |J| = S, and let y be a path on J in the scaled variables: a finite sequence of values y<sub>1</sub>, …, y<sub>n</sub> ∈ ℝ on consecutive subintervals of J, y(t) = y<sub>i</sub> on the i-th one. Assume
 ```math
-\sum_{i<n}\log\Big(1+\frac{|y_{i+1}-y_i|}{𝒟}\Big)\le\Lambda^{1-2\delta}\qquad(5.1)
+\sum_{i< n}\log\Big(1+\frac{|y_{i+1}-y_i|}{𝒟}\Big)\le\Lambda^{1-2\delta}\qquad(5.1)
 ```
 and put 𝗆(t) = max{|V(t,x)|: |x−y(t)| ≤ 𝒟,|x| ≤ X<sub>R</sub>} (= 0 if there is no such x).
 

@@ -32,10 +32,10 @@ program, and no wrong constant or inequality direction. The program checks what 
    *Correction:* `if not __debug__: raise SystemExit("run without -O")` at the top, or a function `check(cond)` that raises.
 
 2. **Small gap in the proof of Lemma 1 (uniqueness on [0,r_*]).** Lines 67-69. The contraction gives uniqueness only among functions with
-   |u - β| ≤ 1 on [0,r_*]; another C² solution could a priori leave this set before r_*. The uniqueness is really used (the program must follow
+   |u - β| ≤ 1 on [0,r_\*]; another C² solution could a priori leave this set before r_\*. The uniqueness is really used (the program must follow
    THE solution u_β). Also, that the map sends the set into itself is not said, and the set depends on β.
-   *Correction:* "Choose r_* so small that the right side of (2) maps the set {|u - β| ≤ 1} into {|u - β| ≤ 1/2} and is a contraction with constant
-   1/2 there. Then no solution can reach |u - β| = 1 on [0,r_*], so every solution lies in the set. For the dependence on β use v = u - β."
+   *Correction:* "Choose r_\* so small that the right side of (2) maps the set {|u - β| ≤ 1} into {|u - β| ≤ 1/2} and is a contraction with constant
+   1/2 there. Then no solution can reach |u - β| = 1 on [0,r_\*], so every solution lies in the set. For the dependence on β use v = u - β."
 
 3. **Section 5 is empty ("In preparation"), but line 4 announces a second program.** With one program only, a wrong formula for the mass stays
    unnoticed: three such mutants (h^{d-1} for h^d, weight x^{d-2}, sphere area 2π for d = 3) are accepted by the program and give wrong masses.

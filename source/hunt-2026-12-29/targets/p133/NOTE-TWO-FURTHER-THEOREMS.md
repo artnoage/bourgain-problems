@@ -624,10 +624,10 @@ $`𝖺(\sigma)=e^{\sigma𝖺'}`$ with an 𝗆×𝗆 matrix 𝖺′. *All eigenva
 Hence $`\|𝖺(\sigma)\|+\|𝖿(\sigma)\|\le C(1+|\sigma|)^{𝗆-1}`$ if 𝗆 ≥ 1. For l ∈ ℕ we get from $`\hat U(l+1)=\hat U(1)\hat U(l)=\hat U(l)\hat U(1)`$ by induction
 
 ```math
-𝖾(l)=\sum_{i<l}𝖽(1)^{l-1-i}𝖾(1)𝖿(1)^i=O(l^{𝗆}),\qquad𝖻(l)=\sum_{i<l}𝖺(1)^{l-1-i}𝖻(1)𝖽(1)^i=O(l^{𝗆}),
+𝖾(l)=\sum_{i< l}𝖽(1)^{l-1-i}𝖾(1)𝖿(1)^i=O(l^{𝗆}),\qquad𝖻(l)=\sum_{i< l}𝖺(1)^{l-1-i}𝖻(1)𝖽(1)^i=O(l^{𝗆}),
 ```
 ```math
-𝖼(l)=\sum_{i<l}𝖺(1)^{l-1-i}\big(𝖻(1)𝖾(i)+𝖼(1)𝖿(i)\big)=O(l^{2𝗆}),
+𝖼(l)=\sum_{i< l}𝖺(1)^{l-1-i}\big(𝖻(1)𝖾(i)+𝖼(1)𝖿(i)\big)=O(l^{2𝗆}),
 ```
 
 and in the same way for $`\hat U(-1)`$. So $`\|\hat U(\sigma)\|\le C(1+|\sigma|)^{2𝗆}`$ for σ ∈ ℝ (also for 𝗆 = 0). Finally, for f ∈ Y<sub>c</sub> and l ∈ ℕ, $`e^{l𝖠}f=\hat U(l)f+\sum_{i<l}(1-\pi)e^{𝖠}\hat U(i)f`$, and similarly for negative times. So the third estimate of the proposition holds with $`k_0=2𝗆+1\le2𝗇+1`$. ∎
@@ -656,7 +656,7 @@ with C independent of R. So the derivative of $`(\|\phi_R𝗐\|^2+𝗊^2)^{1/2}`
 
 Put $`s_W=1+\frac1{2(k_0+2)}`$ with k<sub>0</sub> from Proposition B.2, and let $`1<s<s_W`$. Then $`1-\gamma=\frac{2s-2}{2s-1}\le2(s-1)`$, so $`(1-\gamma)(k_0+2)<1`$.
 
-**Lemma B.4.** *There are τ<sub>1</sub> and C such that for $`\tau\ge\tau_0\ge\tau_1`$*
+**Lemma B.4.** *There are τ<sub>1</sub> and C such that for* $`\tau\ge\tau_0\ge\tau_1`$
 
 ```math
 \int_{\tau_0}^\tau e^{-\lambda(\tau-\sigma)}\sigma^{-2}e^{-c_3\sigma^\gamma}d\sigma\le\frac C{\tau^2}e^{-c_3\tau^\gamma},\qquad\int_\tau^\infty(1+\sigma-\tau)^{k_0+1}\sigma^{-2}e^{-c_3\sigma^\gamma}d\sigma\le\frac C\tau e^{-c_3\tau^\gamma}.
@@ -681,7 +681,7 @@ The difference $`r=u-u_W-z`$ is $`r(t,x)=\tau e^{i\tau}w(\tau,\tau x)e^{-i\tau|x
 Let φ be bounded and continuous. By Lemma 1.1 $`\int\varphi|u_W|^2\to\varphi(0)M(W)`$, and $`\int\varphi|z|^2\to\int\varphi|z^*|^2`$. The mixed term tends to 0:
 
 ```math
-\int|u_W||z|\,dx\le\|u_W\|\,\|z(t)\|_{L^2(|x|<r_0)}+\|u_W(t)\|_{L^2(|x|>r_0)}\|z(t)\|\to0,
+\int|u_W||z|\,dx\le\|u_W\|\,\|z(t)\|_{L^2(|x|< r_0)}+\|u_W(t)\|_{L^2(|x|>r_0)}\|z(t)\|\to0,
 ```
 
 because $`z(t)\to z^*`$ in L<sup>2</sup>, z<sup>\*</sup> = 0 for $`|x|<r_0`$, and $`\|u_W(t)\|_{L^2(|x|>r_0)}=\|W\|_{L^2(|y|>r_0\tau)}`$. The terms which contain r are bounded by $`C\|r(t)\|\to0`$. So $`\int\varphi|u(t)|^2\to\varphi(0)M(W)+\int\varphi|z^*|^2`$. This completes the proof of Theorem 11. ∎

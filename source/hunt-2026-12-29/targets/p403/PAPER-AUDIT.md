@@ -127,7 +127,7 @@ The remark that -3d is optimal in this class (line 162) is right: otherwise B wo
 
 **Lemma 2.4(iv).** Right on Z^d and R^d. The factor e^{i v̄·x} stands in the conjugate-linear entry, so m_v is holomorphic in v. On Q_k × Q_l the weights are at most e^{2√d L|v| + L|v||k-l|}, and |v| ≤ c_0/(2L) leaves e^{-c_0|k-l|/2}, which is summable. So ‖M_v‖ ≤ C'. A bounded, weakly holomorphic family is norm holomorphic, and Cauchy's estimates give ‖M^{(α)}‖ ≤ C'(C''L)^{|α|}α!. For real v, M_v is the multiplier with symbol M(·+v), so the M^{(α)} are multipliers and are the distributional derivatives of the symbol; bounded derivatives of all orders give smoothness. For L-local multipliers one needs dist(Q_k,Q_l) ≥ L(|k-l|/√d - 1), which is right.
 
-**Lemma 2.4(v).** Right. |M(x,0)|² = ∫|k(w)|² Π_j(1-|w_j-x_j|)_+ dw is the autocorrelation of the cell, and Σ_{e∈{0,1}^d} Π_j(1-|s_j-e_j|) = 1 on the cell. So the L² norm of k on a cell is controlled by 2^d neighbouring blocks, and Cauchy-Schwarz in each cell gives the weighted L¹ bound.
+**Lemma 2.4(v).** Right. |M(x,0)|² = ∫|k(w)|² Π_j(1-|w_j-x_j|)\_+ dw is the autocorrelation of the cell, and Σ_{e∈{0,1}^d} Π_j(1-|s_j-e_j|) = 1 on the cell. So the L² norm of k on a cell is controlled by 2^d neighbouring blocks, and Cauchy-Schwarz in each cell gives the weighted L¹ bound.
 
 **Lemma 3.5.** Right, with the explicit constant C_0.
 - Increments: ‖Y_{z,k}‖ ≤ 2φα_z and ≤ 4C_0α_z 2^{-(k-1)d/θ}. With min(s,t) ≤ s^{1-θ}t^θ this is C φ^{1-θ}α_z 2^{-kd}, where C contains (4C_0)^θ. For k = 0 one uses φ ≤ 1.
@@ -167,7 +167,7 @@ I replace the martingale decomposition of Lemma 3.5 by one truncation.
 
 *Sums.* If X_z is centred and F_{B(z,R)}-measurable, split Z^d into the k^d classes mod k. In each class (3.6) applies. Cauchy-Schwarz over the classes gives ‖ΣX_z‖_m ≤ C_m R^{d/2}(Σ‖X_z‖_m²)^{1/2}.
 
-*One step, L' ≥ 2L.* Let ζ_z = Σ_{z'}Z^R(z,z')Ψ(z',y). Then ‖ζ_z‖_m ≤ Cκ^P(φ+e^{-cκ})L'^{-d}⟨z-y⟩_{L'}^{-n} and |ζ_z| ≤ C L'^{-d}⟨z-y⟩_{L'}^{-n}. The linear term Σ_zΨ*(x,z)ζ_z is ≤ Cκ^P(φ+e^{-cκ})(L/L')^{d/2}L'^{-d}, and replacing Z^R by Z_L costs C e^{-cκ}L'^{-d}. For the quadratic term, |Θ| ≤ (2λ)^{-1}(Y^x+Y^y) with Y = Σ|ζ_z|² up to C L'^{-d}e^{-cκ}; here E Y ≤ Cκ^P(φ+e^{-cκ})²L'^{-d}, and ‖Y-EY‖_m ≤ C R^{d/2}(Σ(2‖ζ_z‖_∞‖ζ_z‖_m)²)^{1/2} ≤ Cκ^P(φ+e^{-cκ})(L/L')^{d/2}L'^{-d}. With κ = C log(2/φ) (φ ≤ 1), so that e^{-cκ} ≤ φ²,
+*One step, L' ≥ 2L.* Let ζ_z = Σ_{z'}Z^R(z,z')Ψ(z',y). Then ‖ζ_z‖\_m ≤ Cκ^P(φ+e^{-cκ})L'^{-d}⟨z-y⟩\_{L'}^{-n} and |ζ_z| ≤ C L'^{-d}⟨z-y⟩\_{L'}^{-n}. The linear term Σ_zΨ*(x,z)ζ_z is ≤ Cκ^P(φ+e^{-cκ})(L/L')^{d/2}L'^{-d}, and replacing Z^R by Z_L costs C e^{-cκ}L'^{-d}. For the quadratic term, |Θ| ≤ (2λ)^{-1}(Y^x+Y^y) with Y = Σ|ζ_z|² up to C L'^{-d}e^{-cκ}; here E Y ≤ Cκ^P(φ+e^{-cκ})²L'^{-d}, and ‖Y-EY‖\_m ≤ C R^{d/2}(Σ(2‖ζ_z‖\_∞‖ζ_z‖\_m)²)^{1/2} ≤ Cκ^P(φ+e^{-cκ})(L/L')^{d/2}L'^{-d}. With κ = C log(2/φ) (φ ≤ 1), so that e^{-cκ} ≤ φ²,
 
 f_m(L') ≤ C_m log^P(2/φ) [ (L/L')^{d/2} φ + φ² ],  φ = f_m(L).
 
@@ -201,7 +201,7 @@ I found (ii) independently. It is the same as Section 5 of AUDIT-3, which I open
 
 **Independence in Theorems 1, 2, 5.** It is used at exactly three places: Lemma 3.5 (line 499), Lemma 6.2 (lines 773-787), Lemma 7.1 (lines 855-861), always for finitely many sets with mutual distances > ρ. The distances are right: (k_0-3)R_k - 2√d; ℓ/4 with ℓ > 4ρ; (13/16)ℓ - 2√d, (5/16)ℓ - 2√d and (3/8)ℓ - 2√d with ℓ > 16(ρ+√d). No spectral gap, no resampling, no concentration inequality for product spaces occurs in Sections 2-8. Section 9 uses i.i.d. values only in Lemma 9.2(a). Efron-Stein (Lemma 10.1) is used only in Section 10.
 
-**Constants and their order.** C_1(d) → c_1 = min(1/4, λ/(2C_1)) → c_2, C_2 → C_*(m,θ) → δ_0(m,θ) → δ in Prop. 4.2 → ℓ_0 ≤ C(m,η) → θ = 1/16, η = 1/64, θ' = 1/(32d) in Section 5 → constants C_{m,n} of the orders → γ_0 → the constants of Theorems 1, 2, 5. All depend only on d, λ, ρ (and m, n, η, θ). The scale ℓ_0 depends on the law but is bounded by such a constant. The constants of the orders depend on m, n; only finitely many of them are used for given α. No circularity. Section 9: see Section 6. Section 10: c_3 → C_3 → i_* → r_*(z); L_*; then A_1.
+**Constants and their order.** C_1(d) → c_1 = min(1/4, λ/(2C_1)) → c_2, C_2 → C_\*(m,θ) → δ_0(m,θ) → δ in Prop. 4.2 → ℓ_0 ≤ C(m,η) → θ = 1/16, η = 1/64, θ' = 1/(32d) in Section 5 → constants C_{m,n} of the orders → γ_0 → the constants of Theorems 1, 2, 5. All depend only on d, λ, ρ (and m, n, η, θ). The scale ℓ_0 depends on the law but is bounded by such a constant. The constants of the orders depend on m, n; only finitely many of them are used for given α. No circularity. Section 9: see Section 6. Section 10: c_3 → C_3 → i_\* → r_\*(z); L_\*; then A_1.
 
 **Exceptional cases.**
 - d = 2: (5.2) needs (d-θ)(1-θ)³ > d/2; for d = 2 this is 1.596 > 1. The convolution of ⟨x⟩^{-d} with itself (Prop. 10.7(c)), the kernel of K, κ_2 = -π/2 and Lemma 9.2 are right for d = 2.

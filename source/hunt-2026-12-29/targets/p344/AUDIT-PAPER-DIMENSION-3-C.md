@@ -67,8 +67,8 @@ The earlier paper [PI26, Section 1.4] names both. Corrected text: "…the weight
 **(1) Lemma 5.2(b) with η = 1, and class (A).** Both uses are right.
 - For η = 1 the two brackets in the proof are x + 2(1−x) = 2 − x ≤ 2 and 1 + 2x ≤ 2 for 0 < x ≤ ½. So the constant is 2.
 - The proof uses only 0 < x_A ≤ ½. It does not need x_A to be computed from the measure that is summed. So it holds for 𝔢, although x_A is defined by 𝔪.
-- Retained pairs have Q_A ≥ Q_*. Hence, for one colour, Σ𝔪(A_−) ≤ Q_*^(−1)ΣQ_A𝔪(A_−) ≤ 2𝔪(ℝ³)/Q_*, and the same with 𝔢. At most C pairs belong to one parent, and there are at most C colours. This is (B.31).
-- Class (A): Q_A^(q−1) ≤ Q_*^((q−1)/2)·Q_A^((q−1)/2), and Lemma 5.2(b) with η = (q−1)/2 > 0 sums the second factor.
+- Retained pairs have Q_A ≥ Q_\*. Hence, for one colour, Σ𝔪(A_−) ≤ Q_\*^(−1)ΣQ_A𝔪(A_−) ≤ 2𝔪(ℝ³)/Q_\*, and the same with 𝔢. At most C pairs belong to one parent, and there are at most C colours. This is (B.31).
+- Class (A): Q_A^(q−1) ≤ Q_\*^((q−1)/2)·Q_A^((q−1)/2), and Lemma 5.2(b) with η = (q−1)/2 > 0 sums the second factor.
 - The classes may be treated separately, because Lemma 5.4 holds for arbitrary sets 𝒫_A of pairs.
 
 **(2) Rank two without smallness of b.** This is right. The matrix is B = b(e_1−e_2)(e_1−e_2)^T + e_3e_3^T, so ζ·Bζ ≥ ζ_3² for every b ≥ 0. The bound b ≤ ½ is needed only for uniformity.
@@ -132,7 +132,7 @@ The earlier paper [PI26, Section 1.4] names both. Corrected text: "…the weight
 | Lemma B.3 | order η, μ̃, c_1; the error s⁴t_* = ϑs² ≤ ϑ; cutoffs in the integrations by parts |
 | Section B.4 | C·2ε_0 = c_2/2 absorbs the exceptional sets; t ≤ t_* gives R ≥ s |
 | (B.33) | (m_−/m_+)E_+ ≤ (Y/α_1)E_− |
-| (B.36) | 𝒳'_t is counted with Σ𝗆_R ≤ C/Q_*, not with the number of scales |
+| (B.36) | 𝒳'\_t is counted with Σ𝗆_R ≤ C/Q_\*, not with the number of scales |
 | (B.38) | total power of S: q − 2 + 2 − 𝗉 − (r−1)𝗉/2 = 0 |
 
 ## 6. Two second derivations

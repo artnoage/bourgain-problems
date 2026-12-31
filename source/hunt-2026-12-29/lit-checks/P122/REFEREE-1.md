@@ -82,37 +82,37 @@ the structure of the proof. **There is no real problem to report.**
   exponent is 2-2+ε. The endpoint p = 3 is included and θ_i = 1 is allowed. The citation is correct.
 - (S'): TT* gives L^{3/2} → L^3 with C_η^2R^{2η} for the integral over all of I; Christ-Kiselev for L^{3/2}(I;L^{3/2}) → L^3(I;L^3) needs 3/2 < 3 only. OK.
 - Fixed-time bounds, exponents recomputed: 2/3 = 1/4+5/12; 5/12 = (1/2)(1/2)+(1/2)(1/3); 2/3 = 1/6+1/2; 1/6 = 5/12-1/4; 1/4+2·3/8 = 1; 3/8 = (1/2)(1/2)+(1/2)(1/4).
-  In time: ‖∇u‖_3^{1/2} and ‖∇u‖_3^2 are in L^{3/2}_t with norms ≤ CY^{1/2}, Y^2. OK.
-- R ≤ N_0: linear part R^η‖∇u(t_0)‖_2. R > N_0: linear part R^{η-1}N_0. The sums over R give N_0^{2η}(1+Y)^{1/2} + N_0^{2η-1}Y^2 (the text has the weaker N_0^{3η}).
+  In time: ‖∇u‖\_3^{1/2} and ‖∇u‖\_3^2 are in L^{3/2}\_t with norms ≤ CY^{1/2}, Y^2. OK.
+- R ≤ N_0: linear part R^η‖∇u(t_0)‖\_2. R > N_0: linear part R^{η-1}N_0. The sums over R give N_0^{2η}(1+Y)^{1/2} + N_0^{2η-1}Y^2 (the text has the weaker N_0^{3η}).
 - Bootstrap: at Y = N_0^{1/2} the right side is ≤ C(N_0^{1/4+3η}+N_0^{2η}) < N_0^{1/2}. So Y < N_0^{1/2}, the quadratic term is ≤ CN_0^{2η-1/2}Y ≤ Y/2, and Y ≤ CN_0^{6η}. OK.
 - Bernstein 4(1/3-1/4) = 1/3; Σ_{R≤N_0}R^{1/3+2η} and N_0Σ_{R>N_0}R^{-2/3+2η} are both ≈ N_0^{1/3+2η}; Hölder in t. Increment N_0^{1+2/3+12η} = N_0^{5/3+12η}; Z^{5/6+6η}; κ = 1/6-6η;
-  N ≤ C(1+t)^{3+ε}. The energy difference CN ≤ CN_0 is absorbed. N < 2N_0 uses ‖u‖_{H^2} ≤ ‖∇²u‖_2+C(M). OK.
+  N ≤ C(1+t)^{3+ε}. The energy difference CN ≤ CN_0 is absorbed. N < 2N_0 uses ‖u‖\_{H^2} ≤ ‖∇²u‖\_2+C(M). OK.
 - k = 3: with fixed-time norms the second and third term of (E) would give N^2, so Strichartz is really needed here, and it is used correctly. Recomputed:
-  ‖∇²u‖_{12/5} ≤ PN^{1/3}; ‖∇u‖_{9/2} ≤ PN^{1/9}; 1/6 = 1/8+1/24; W^{1,3} ⊂ L^{12}; first and second term ≤ N_0∫P(1+‖∇²u‖_3)^{3/2} ≤ PN_0^{1+9η/2}; third (u_t, ∇²u, ∇²u in L^3)
+  ‖∇²u‖\_{12/5} ≤ PN^{1/3}; ‖∇u‖\_{9/2} ≤ PN^{1/9}; 1/6 = 1/8+1/24; W^{1,3} ⊂ L^{12}; first and second term ≤ N_0∫P(1+‖∇²u‖\_3)^{3/2} ≤ PN_0^{1+9η/2}; third (u_t, ∇²u, ∇²u in L^3)
   and fourth ≤ PN_0^{9η}. |E_3-‖∇³u‖^2| ≤ PN. Fourth derivatives of F are bounded (p = 3), as needed for (∇u)^3. The conclusion "with (L2)" is right, but the
   threshold N_0 ≥ C now becomes N_0 ≥ P(T), which is not said. See R4.
-- k ≥ 4: worst product (3,1) for k = 4: L^3·L^6, H^{2/3} ⊂ L^3, ∇u ∈ H^2 ⊂ L^6. For k ≥ 5 ∇u is bounded and ‖R_k‖_2 ≤ P. Third term: L^4·L^{8/3}·L^{8/3}. E_k' ≤ PN^{5/3}, (L1) with κ = 1/6. OK.
+- k ≥ 4: worst product (3,1) for k = 4: L^3·L^6, H^{2/3} ⊂ L^3, ∇u ∈ H^2 ⊂ L^6. For k ≥ 5 ∇u is bounded and ‖R_k‖\_2 ≤ P. Third term: L^4·L^{8/3}·L^{8/3}. E_k' ≤ PN^{5/3}, (L1) with κ = 1/6. OK.
 
 ### Item 7. Section 4c (l. 146-155): true; small gaps, completed in R5
-- All estimates are right: |g_ν(u_ν)-g(u)|; Gronwall for d ≤ 3; for d = 4 Hölder with r, r' and ‖w‖_{2r'}^2 ≤ ‖w‖_2^{2-4/r}‖w‖_4^{4/r} (exponent correct); ‖u‖_r ≤ Cr‖u‖_{H^2} (even
-  r^{1/2}); with r = log(1/‖w‖_2) the factor ‖w‖_2^{-4/r} is e^4 and Osgood applies.
+- All estimates are right: |g_ν(u_ν)-g(u)|; Gronwall for d ≤ 3; for d = 4 Hölder with r, r' and ‖w‖\_{2r'}^2 ≤ ‖w‖\_2^{2-4/r}‖w‖\_4^{4/r} (exponent correct); ‖u‖\_r ≤ Cr‖u‖\_{H^2} (even
+  r^{1/2}); with r = log(1/‖w‖\_2) the factor ‖w‖\_2^{-4/r} is e^4 and Osgood applies.
 - Three points are too short: (i) F_ν satisfies the uniform bounds only for |β| ≤ 3; (ii) why u_ν stays smooth in d = 4, where H^2 is not in L^∞; (iii) the order of
-  the continuity argument, since K, the smallness of w and the bound ‖u_ν‖_{H^1} ≤ 2M depend on each other.
-- l. 155: with G = ∫_0^{|u|^2}F the third derivatives 2ūF'+|u|^2ūF'', 2uF'+u^2ūF'', u^3F'' are bounded and the second ones are O(|u|). So the hypotheses of 4c hold with p = 3. OK.
+  the continuity argument, since K, the smallness of w and the bound ‖u_ν‖\_{H^1} ≤ 2M depend on each other.
+- l. 155: with G = ∫\_0^{|u|^2}F the third derivatives 2ūF'+|u|^2ūF'', 2uF'+u^2ūF'', u^3F'' are bounded and the second ones are O(|u|). So the hypotheses of 4c hold with p = 3. OK.
 
 ### Item 8. Section 5 (l. 157-167): OK
-- N N' = -∫∇u_t·∇(f(x,u)), so N' ≤ ‖∇(f(x,u))‖_2; the same for N_k. ‖∂_xf‖_2 ≤ C: (1+|u|)^3 ∈ L^2 for d = 3 (L^6), (1+|u|)^2 ∈ L^2 for d = 4 (L^4). OK.
+- N N' = -∫∇u_t·∇(f(x,u)), so N' ≤ ‖∇(f(x,u))‖\_2; the same for N_k. ‖∂\_xf‖\_2 ≤ C: (1+|u|)^3 ∈ L^2 for d = 3 (L^6), (1+|u|)^2 ∈ L^2 for d = 4 (L^4). OK.
 - d = 1, 2: OK. From N ≤ C(1+t)(1+log(2+N))^{m/2} one gets l. 161.
-- d = 3: 1/4+3/12 = 1/2 (scaling at H^1), 1/4+2/24 ≤ 1/2 (admissible). ‖(1+|u|)^2∇u‖_2: 2/12+1/3 = 1/2. ‖∇u‖_3 ≤ C(1+N)^{1/2}. ((1+N)^{1/2})' ≤ C(1+‖u‖_12)^2, integrable over
+- d = 3: 1/4+3/12 = 1/2 (scaling at H^1), 1/4+2/24 ≤ 1/2 (admissible). ‖(1+|u|)^2∇u‖\_2: 2/12+1/3 = 1/2. ‖∇u‖\_3 ≤ C(1+N)^{1/2}. ((1+N)^{1/2})' ≤ C(1+‖u‖\_12)^2, integrable over
   unit intervals with a fixed bound. N ≤ C(1+t)^2. OK.
-- d = 4: 1/3+4/6 = 1, 1/3+3/12 ≤ 3/4. 1/6+1/3 = 1/2, ‖∇u‖_3 ≤ C(1+N)^{2/3}. N ≤ C(1+t)^3. OK.
-- Higher norms: Moser estimate OK. d = 4, k = 2: ‖f_uu|∇u|^2‖_2 ≤ C‖∇u‖_4^2 ≤ P, ‖f_u∇²u‖_2 ≤ P(1+‖u‖_∞), and ‖u‖_∞ ≤ C‖u‖_{H^2}^{1/2}‖u‖_{H^3}^{1/2} is true in d = 4 (even with a
+- d = 4: 1/3+4/6 = 1, 1/3+3/12 ≤ 3/4. 1/6+1/3 = 1/2, ‖∇u‖\_3 ≤ C(1+N)^{2/3}. N ≤ C(1+t)^3. OK.
+- Higher norms: Moser estimate OK. d = 4, k = 2: ‖f_uu|∇u|^2‖\_2 ≤ C‖∇u‖\_4^2 ≤ P, ‖f_u∇²u‖\_2 ≤ P(1+‖u‖\_∞), and ‖u‖\_∞ ≤ C‖u‖\_{H^2}^{1/2}‖u‖\_{H^3}^{1/2} is true in d = 4 (even with a
   logarithm). k ≥ 3: H^3 ⊂ L^∞. OK.
-- Wording (l. 166): the sentence "for d ≤ 3, ‖u‖_∞ ≤ P" is not enough for d = 1, where f has no growth condition; use ‖u‖_∞ ≤ C(M). See R3.
+- Wording (l. 166): the sentence "for d ≤ 3, ‖u‖\_∞ ≤ P" is not enough for d = 1, where f has no growth condition; use ‖u‖\_∞ ≤ C(M). See R3.
 
 ### Item 9. Section 6 (l. 169-191): OK
 - H is conserved if the leading 1/2 multiplies everything: H = (1/2)∫[ |u_x|^2 + (1/2)(n^2+c^2V^2) + n|u|^2 ]. Read as (1/2)∫|u_x|^2 + ∫[...] it is not conserved (checked
-  numerically). The brackets should be written. Then 2H ≥ ‖u_x‖^2 + (1/4)‖n‖^2 + (c^2/2)‖V‖^2 - C‖u‖_2^3‖u‖_{H^1}. OK for n, V real and c ≠ 0 (R2).
+  numerically). The brackets should be written. Then 2H ≥ ‖u_x‖^2 + (1/4)‖n‖^2 + (c^2/2)‖V‖^2 - C‖u‖\_2^3‖u‖\_{H^1}. OK for n, V real and c ≠ 0 (R2).
 - Level 2: d/dt‖u_t‖^2 = 2∫n_t Im(uū_t); Im(uū_t) = |u_x|^2-ρ_xx/2+nρ (pointwise); (1/2)d/dt(‖n_x‖^2+c^2‖V_x‖^2) = ∫n_tρ_xx; 2∫n n_tρ = d/dt∫n^2ρ - ∫n^2ρ_t. Line 175 is exact.
   Right side ≤ CN^{3/2}, κ = 1/4, N ≤ C(1+t)^2. OK.
 - Level m+1: l. 180-185 verified for m = 2..5 with the Euler operator (all functions at once), for m = 2..8 with random trigonometric polynomials in exact
@@ -124,10 +124,10 @@ the structure of the proof. **There is no real problem to report.**
 ### Item 10. Section 8 (l. 199-205): OK, one trivial gap
 - L = i(sin x ∂_x + (1/2)cos x) is symmetric; ρ_t = (sin x ρ)_x (the W term drops out because W*|u|^2 is real); φ_t = sin φ, φ_t = sin x φ_x; J = e^t cos²(y/2)/cos²(x/2);
   |u|^2 = J|u_0(φ_t)|^2; for t < 0 J = e^{|t|}sin²(y/2)/sin²(x/2). All verified symbolically, and against a numerical solution with W ≠ 0 up to |t| = 4.
-- Lower bound: J ≥ e^t cos²(y/2), and max|cos(y/2)u_0(y)| > 0 for continuous u_0 ≠ 0. With H^s ⊂ L^∞, s > 1/2: OK. (Not sharp: with ‖u‖_∞ ≤ C‖u‖_2^{1-1/(2s)}‖u‖_{H^s}^{1/(2s)} one gets
+- Lower bound: J ≥ e^t cos²(y/2), and max|cos(y/2)u_0(y)| > 0 for continuous u_0 ≠ 0. With H^s ⊂ L^∞, s > 1/2: OK. (Not sharp: with ‖u‖\_∞ ≤ C‖u‖\_2^{1-1/(2s)}‖u‖\_{H^s}^{1/(2s)} one gets
   ce^{s|t|}, which is also what the computation shows.)
 - Upper bound: true, but "iteration gives" hides the fact that on each L^2 time step the H^s norm grows at most by a fixed factor. This needs an H^s estimate that is
-  linear in ‖u‖_{H^s}; it holds (R7). Also ‖u(t)‖_{H^s} ≤ C^{|t|} should be C^{1+|t|}, C depending on the data.
+  linear in ‖u‖\_{H^s}; it holds (R7). Also ‖u(t)‖\_{H^s} ≤ C^{|t|} should be C^{1+|t|}, C depending on the data.
 
 ## 3. Is the statement false in some case?
 
@@ -174,29 +174,29 @@ No wrong exponent and no wrong constant was found in any formula.
 work for d = 1 as written.
 
 **R4 (l. 140-142; d = 4, k = 3).** Fix T ≥ 1 and P = P(T). Let P_1 = P_1(T) be a large polynomial, t_j = j, N_0 = max(N(t_j), P_1), and J the largest initial interval of
-[t_j, t_j+1]∩[0,T] with N ≤ 2N_0. The estimates of the text give on J: ‖∇³u(t)‖_2^2 ≤ N_0^2 + PN_0 + PN_0^{1+9η}, hence N(t) ≤ N_0 + P + PN_0^{(1+9η)/2} < 2N_0 if P_1 is large
+[t_j, t_j+1]∩[0,T] with N ≤ 2N_0. The estimates of the text give on J: ‖∇³u(t)‖\_2^2 ≤ N_0^2 + PN_0 + PN_0^{1+9η}, hence N(t) ≤ N_0 + P + PN_0^{(1+9η)/2} < 2N_0 if P_1 is large
 compared with a fixed power of P. So J is the whole interval. Let Z_j = E_3(t_j)+P_2(T), P_2 so large that Z_j ≥ 1 and N_0^2 ≤ P_2Z_j. Then Z_{j+1} ≤ Z_j + PZ_j^{(1+9η)/2}, and (L2)
 with C = P(T), κ = (1-9η)/2 gives N ≤ P(T) on [0,T].
 
 **R5 (Section 4c).** Let 0 < ν ≤ 1.
  (i) |∂^βF_ν(z)| ≤ C(1+|z|)^{max(p-|β|,0)} for |β| ≤ 3 with C independent of ν. For |β| ≥ 4 only |∂^βF_ν(z)| ≤ C_{β,ν}(1+|z|)^{max(p-3,0)}. The second bound is used only
      qualitatively, in (iii).
- (ii) The data are smooth and g_ν is smooth, so there is a maximal smooth solution u_ν on [0,T_ν), and T_ν < ∞ only if ‖u_ν‖_{H^3} is unbounded (H^3 is an algebra for d ≤ 4).
-     Let [0,τ) ⊂ [0,T]∩[0,T_ν) be the maximal interval with ‖u_ν‖_{H^1} ≤ 2M. The proofs of Sections 3 and 4b for s = 2 are local in time (cut the last step at τ) and use only
-     |β| ≤ 3, 2M and ‖u_ν(0)‖_{H^2} ≤ ‖u(0)‖_{H^2}. So ‖u_ν(t)‖_{H^2} ≤ C(1+t)^κ ≤ K on [0,τ), with C, K independent of ν, and C independent of T.
- (iii) τ < T_ν or τ = T: for d ≤ 3, ‖u_ν‖_∞ ≤ C_K and ‖u_ν‖_{H^3} grows at most exponentially (constant depending on ν); for d = 4 use the k = 3 part of 4b on [0,τ) with constants
-     depending on ν and K. In both cases ‖u_ν‖_{H^3} is bounded on [0,τ); higher norms follow from ‖u_ν‖_∞ ≤ C‖u_ν‖_{H^3}.
- (iv) w ∈ C(H^2)∩C^1(L^2), so d/dt‖w‖_2^2 = 2Im∫(g_ν(u_ν)-g(u))w̄ is legitimate. d ≤ 3: Gronwall. d = 4: put z = ‖w‖_2^2+ν and r = (1/2)log(1/z) ≥ 4; then rz^{1-2/r} = e^4rz, so
-     z' ≤ Cz log(1/z) and z(t) ≤ z(0)^{exp(-Ct)}. Since z(0) = ‖P_{≤1/ν}u(0)-u(0)‖_2^2+ν → 0, sup_{[0,τ)}‖w‖_2 ≤ ω(ν) → 0, where ω depends on K, T and u(0) only.
- (v) ‖w‖_{H^1} ≤ (‖w‖_2‖w‖_{H^2})^{1/2} ≤ (2Kω(ν))^{1/2}, so ‖u_ν‖_{H^1} ≤ M+(2Kω(ν))^{1/2} < 2M for small ν (M = 0 is trivial). By continuity and (iii), τ = T.
- (vi) u_ν(t) → u(t) in L^2 and ‖u_ν(t)‖_{H^2} ≤ C(1+t)^κ imply ‖u(t)‖_{H^2} ≤ C(1+t)^κ (Fatou on the Fourier side). T is arbitrary and C does not depend on it.
+ (ii) The data are smooth and g_ν is smooth, so there is a maximal smooth solution u_ν on [0,T_ν), and T_ν < ∞ only if ‖u_ν‖\_{H^3} is unbounded (H^3 is an algebra for d ≤ 4).
+     Let [0,τ) ⊂ [0,T]∩[0,T_ν) be the maximal interval with ‖u_ν‖\_{H^1} ≤ 2M. The proofs of Sections 3 and 4b for s = 2 are local in time (cut the last step at τ) and use only
+     |β| ≤ 3, 2M and ‖u_ν(0)‖\_{H^2} ≤ ‖u(0)‖\_{H^2}. So ‖u_ν(t)‖\_{H^2} ≤ C(1+t)^κ ≤ K on [0,τ), with C, K independent of ν, and C independent of T.
+ (iii) τ < T_ν or τ = T: for d ≤ 3, ‖u_ν‖\_∞ ≤ C_K and ‖u_ν‖\_{H^3} grows at most exponentially (constant depending on ν); for d = 4 use the k = 3 part of 4b on [0,τ) with constants
+     depending on ν and K. In both cases ‖u_ν‖\_{H^3} is bounded on [0,τ); higher norms follow from ‖u_ν‖\_∞ ≤ C‖u_ν‖\_{H^3}.
+ (iv) w ∈ C(H^2)∩C^1(L^2), so d/dt‖w‖\_2^2 = 2Im∫(g_ν(u_ν)-g(u))w̄ is legitimate. d ≤ 3: Gronwall. d = 4: put z = ‖w‖\_2^2+ν and r = (1/2)log(1/z) ≥ 4; then rz^{1-2/r} = e^4rz, so
+     z' ≤ Cz log(1/z) and z(t) ≤ z(0)^{exp(-Ct)}. Since z(0) = ‖P_{≤1/ν}u(0)-u(0)‖\_2^2+ν → 0, sup_{[0,τ)}‖w‖\_2 ≤ ω(ν) → 0, where ω depends on K, T and u(0) only.
+ (v) ‖w‖\_{H^1} ≤ (‖w‖\_2‖w‖\_{H^2})^{1/2} ≤ (2Kω(ν))^{1/2}, so ‖u_ν‖\_{H^1} ≤ M+(2Kω(ν))^{1/2} < 2M for small ν (M = 0 is trivial). By continuity and (iii), τ = T.
+ (vi) u_ν(t) → u(t) in L^2 and ‖u_ν(t)‖\_{H^2} ≤ C(1+t)^κ imply ‖u(t)‖\_{H^2} ≤ C(1+t)^κ (Fatou on the Fourier side). T is arbitrary and C does not depend on it.
 
 **R6 (l. 162, optional).** Let ũ be the periodic lift of u to R^d and χ a cut-off, χ = 1 for |x| ≤ π√d+1. By finite speed of propagation ũ equals on [t_0,t_0+1]×[-π,π]^d the
 solution of the wave equation on R^d with data χ(ũ,ũ_t)(t_0) and right side -χf(x,ũ); its data are ≤ CM in Ḣ^1×L^2 and its right side is ≤ C in L^1_tL^2_x. Apply the
 Strichartz estimate on R^d.
 
-**R7 (l. 202-203).** For integer s: Re⟨∂^s(sin x u_x+(1/2)cos x u), ∂^s u⟩ = s∫cos x|∂^s u|^2 + O(‖u‖_{H^{s-1}}‖u‖_{H^s}), and ‖(W*|u|^2)u‖_{H^s} ≤ C_s‖W‖_{C^s}‖u‖_2^2‖u‖_{H^s}. As ‖u‖_2 is constant,
-d/dt‖u‖_{H^s} ≤ C‖u‖_{H^s} and ‖u(t)‖_{H^s} ≤ e^{C|t|}‖u(0)‖_{H^s}; real s by interpolation with L^2.
+**R7 (l. 202-203).** For integer s: Re⟨∂^s(sin x u_x+(1/2)cos x u), ∂^s u⟩ = s∫cos x|∂^s u|^2 + O(‖u‖\_{H^{s-1}}‖u‖\_{H^s}), and ‖(W*|u|^2)u‖\_{H^s} ≤ C_s‖W‖\_{C^s}‖u‖\_2^2‖u‖\_{H^s}. As ‖u‖\_2 is constant,
+d/dt‖u‖\_{H^s} ≤ C‖u‖\_{H^s} and ‖u(t)‖\_{H^s} ≤ e^{C|t|}‖u(0)‖\_{H^s}; real s by interpolation with L^2.
 
 **R8 (l. 171).** Write H = (1/2)∫[ |u_x|^2 + (1/2)(n^2+c^2V^2) + n|u|^2 ].
 

@@ -105,7 +105,7 @@ For a limit measure $`\nu`$ let $`\ell_n(z)=\int\log\|M_w(z)\|d\nu_n(w)`$, $`z\i
 
 *Proof.* (b) follows from (a). For (a) we first show
 ```math
-L_\nu(E+ir)\ \ge\ \frac1n\Bigl(\ell_n(E)-5\log\frac2r\Bigr)\qquad\text{for all }E\inℝ,\ 0<r\le1,\ n\ge1. \qquad(E3)
+L_\nu(E+ir)\ \ge\ \frac1n\Bigl(\ell_n(E)-5\log\frac2r\Bigr)\qquad\text{for all }E\inℝ,\ 0< r\le1,\ n\ge1. \qquad(E3)
 ```
 Let $`z=E+ir`$. For a word $`w=(w_1,\dots,w_n)`$ let $`H_w`$ be the $`n\times n`$ Jacobi matrix with the diagonal $`w`$ and off-diagonal entries 1, and $`D_w(z)=\det(z-H_w)`$ ($`=1`$ for the empty word). Up to signs the entries of $`M_w(z)`$ are $`D_w(z)`$ and the determinants $`D_{w'}(z)`$, where $`w'`$ is $`w`$ without the first letter,
 without the last letter, or without both (the last entry is 0 if $`n=1`$). Each of these determinants is a product $`\prod_i(z-x_i)`$ with real $`x_i`$, so its modulus at $`z=E+ir`$ is not smaller than at $`E`$. With the Hilbert-Schmidt norm we get
@@ -242,7 +242,7 @@ D_N\le\frac8n+\frac{7n}N+d_{TV}(P_{N,n},\nu_n)\qquad(1\le n\le N).
 ```
 As $`\|M_N(0,E)\|\ge|\psi_E(N+1)|=|\det(E-H_{[1,N]})|`$, Lemma 3.4 gives
 ```math
-\frac1N\log\|M_N(0,E)\|\ \ge\ L_\nu(E)-D_N\log\frac Rr-\int\log^+\frac r{|E-x|}\,d\sigma_N(x)\qquad(E\in I,\ 0<r<R).
+\frac1N\log\|M_N(0,E)\|\ \ge\ L_\nu(E)-D_N\log\frac Rr-\int\log^+\frac r{|E-x|}\,d\sigma_N(x)\qquad(E\in I,\ 0< r< R).
 ```
 Let $`\varepsilon,\alpha\in(0,1]`$, $`r_N=(\log N)^{-2/\alpha}`$, $`N_k=\lceil(1+\varepsilon)^k\rceil`$. By (E5) $`D_N\log\frac R{r_N}=D_N(\log R+\frac2\alpha\log\log N)\to0`$. By Lemma 3.5 the set of $`E\in I`$ for which the last integral with $`N=N_k`$, $`r=r_{N_k}`$ is $`\ge\varepsilon`$ can be covered by intervals with $`\sum|I_i|^\alpha\le\frac{10}{\alpha\varepsilon}(\log N_k)^{-2}`$.
 The sum over $`k`$ converges. So for all $`E\in I`$ outside of a set of $`ℋ^\alpha`$-measure 0 we have $`\frac1{N_k}\log\|M_{N_k}(0,E)\|\ge L_\nu(E)-2\varepsilon`$ for all large $`k`$. For $`N_k\le n<N_{k+1}`$ we have $`n-N_k\le2\varepsilon N_k`$ ($`k`$ large) and

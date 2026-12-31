@@ -303,7 +303,7 @@ Let $`\epsilon=10^{-5}`$ and $`\bar a_n=A\langle n\rangle^{-M}`$. If $`S`$ has t
 where the $`\zeta_n`$ are independent and uniformly distributed on the annulus $`\frac12\le|\zeta|^2\le1`$ as in Theorem 1, the $`s_n>0`$ are independent and identically distributed, and the sequences $`(s_n)`$ and $`(\zeta_n)`$ are independent. For the uniform distribution in the disc the same is true with $`S=1`$. In both cases $`|\gamma_n|^2\le s_n\le2|\gamma_n|^2`$, and therefore for $`x,y>0`$
 
 ```math
-𝐏(s_n<x)\le x,\qquad𝐏(s_n>y)\le e^{1-y/2},\qquad𝐄\,s_n\le2,\qquad𝐄\,s_n^{-1/2}\le𝐄|\gamma_n|^{-1}\le2 . \qquad(13.2)
+𝐏(s_n< x)\le x,\qquad𝐏(s_n>y)\le e^{1-y/2},\qquad𝐄\,s_n\le2,\qquad𝐄\,s_n^{-1/2}\le𝐄|\gamma_n|^{-1}\le2 . \qquad(13.2)
 ```
 
 For a sequence $`s=(s_n)`$ let

@@ -126,7 +126,7 @@ and as $`ℒ(t)\le C_*(1+t)^{1+\alpha_*}`$, $`2^{\Gamma(x)}\ge\exp\bigl((x\log2/
 where the $`\zeta_j`$ are independent and uniformly distributed on the annulus $`\frac12\le|\zeta|^2\le1`$, the $`s_j>0`$ are independent and identically distributed, and the sequences $`(s_j)`$ and $`(\zeta_j)`$ are independent. (If $`S`$ has the density $`xe^{-x}`$ and $`U`$ is uniformly distributed in $`(0,1)`$ and independent of $`S`$, then $`SU`$ has the density $`e^{-t}`$ of $`|\gamma_j|^2`$; put $`s_j=2^{-i}S`$ for $`2^{-i-1}<U\le2^{-i}`$.) As $`|\gamma_j|^2\le s_j\le2|\gamma_j|^2`$, we have for $`x,y>0`$
 
 ```math
-𝐏(s_j<x)\le x,\qquad𝐏(s_j>y)\le e^{1-y/2},\qquad𝐄s_j\le2,\qquad𝐄s_j^{-1/2}\le2. \qquad(D.8)
+𝐏(s_j< x)\le x,\qquad𝐏(s_j>y)\le e^{1-y/2},\qquad𝐄s_j\le2,\qquad𝐄s_j^{-1/2}\le2. \qquad(D.8)
 ```
 
 (The letter $`s`$ with an index is always this sequence; the exponent $`s=\frac1{10}`$ of the quasi-norms occurs only in Section D.4, in (D.12), in Lemma 5.3 and in the changes of Sections 6.6 and 8.) For a sequence $`(s_j)`$ of positive numbers let

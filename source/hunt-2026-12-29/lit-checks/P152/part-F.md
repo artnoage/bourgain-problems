@@ -18,7 +18,7 @@ The special questions of the assignment:
 |---|---|
 | Convergence in absolute Fourier norms with infinitely many occupied modes? | Yes. The ordered coefficient of every monomial of degree d is at most C_0^d with C_0 independent of the labels and of their number; momentum fixes the output, so \|\|Psi_d(z)\|\|_A <= C_0^d (2\|\|z\|\|_1)^d. The ball depends on C_0 only: not on the list, not on p in A^p or H^p, not on n or n_0. No small divisor occurs: the only denominators are differences of distinct integer labels (at least 1 in modulus). |
 | Decay in the distances between indices, in the form used by Sections 6, 8, 9, 10, 11? | Yes. Two forms are used. (1) (tu:tw)/(tu:vac): each edge between different labels in the tree expansion of the gauged Hamiltonian carries at least two inverse differences. (2) Each ordered coefficient of Psi of degree 2h+1 is a sum of products of exactly 2h inverse differences of distinct input labels, total numerical weight C_0^d. The representation depends only on the coincidence pattern of the labels, so the labels may be moved or complexified (needed in Prop. ax:separation, Lemma co:gaps, (tu:interpolation)). See the table in Section 4(ii). Section 10 uses the appendix only through Prop. ca:nf, Prop. co:row and the phases. |
-| Frequency map? | Omega_a = a^2+chi_a(I), chi analytic from a small l^1 ball to l^infinity, d chi = -Id+E, \|E_ab\| <= C\|\|I\|\|_inf (1+\|a-b\|)^{-2}, also for the inverse of every principal submatrix. Independent value: chi_a = -I_a - sum_{c != a}(I_aI_c+I_c^2/2)/(a-c)^2 + O(I^3), so d chi_a/d I_b = -(I_a+I_b)/(a-b)^2+O(I^2) for b != a and d chi_a/d I_a = -1-sum_{c != a}I_c/(a-c)^2+O(I^2): the exponent 2 in (tu:tw) and (tu:vac) is attained. |
+| Frequency map? | Omega_a = a^2+chi_a(I), chi analytic from a small l^1 ball to l^infinity, d chi = -Id+E, \|E_ab\| <= C\|\|I\|\|\_inf (1+\|a-b\|)^{-2}, also for the inverse of every principal submatrix. Independent value: chi_a = -I_a - sum_{c != a}(I_aI_c+I_c^2/2)/(a-c)^2 + O(I^3), so d chi_a/d I_b = -(I_a+I_b)/(a-b)^2+O(I^2) for b != a and d chi_a/d I_a = -1-sum_{c != a}I_c/(a-c)^2+O(I^2): the exponent 2 in (tu:tw) and (tu:vac) is attained. |
 | Reality and symplectic form? | Yes. Each step is the time-one flow of a real Hamiltonian with purely imaginary coefficients; Psi has real coefficients; {W_k,W_k'} = 0, {W_k,conj W_k'} = -i delta checked exactly through degree 4 (all coincidence patterns) and on samples of degree 6. |
 | Orders 3 and 5 by computer algebra? | Done with symbolic labels by a method that does not use the paper's residue calculus (Section 3). Orders 3, 5, 7 agree with the paper's recursion in all 4+16+57 coincidence patterns. |
 
@@ -47,7 +47,7 @@ lattice each fixed coefficient is a finite sum (the contracted label is fixed by
 **F6. Angular identity (ax:primitive) (7893-7918).** p_s = s sum_a Theta_a E_a W_s and sum_l l_a int\|W_{+,l}\|^2 = I_a. **OK**, signs included: {W,C} = -i p_+ and {z_a,C} = -i Theta_a z_a give the first; the one-form
 alpha pulls back to sum I_a d phi_a + dg; on d/d phi_a and averaged in the angles this is the second.
 
-**F7. Rationality and (ax:res) (7920-7951).** **OK.** (zeta-sk)q_a = 1+(a-sk)q_a and sum l_a = s. For l = s e_a the left side vanishes, and the degree h coefficient of Theta_a is [(B-1)W_s]_mon/(zeta-a) minus terms with lower degrees of
+**F7. Rationality and (ax:res) (7920-7951).** **OK.** (zeta-sk)q_a = 1+(a-sk)q_a and sum l_a = s. For l = s e_a the left side vanishes, and the degree h coefficient of Theta_a is [(B-1)W_s]\_mon/(zeta-a) minus terms with lower degrees of
 Theta. At this degree (B-1)W_s is a polynomial in p_+, p_- of lower degree, which are proper with poles at input labels by induction; hence so is Theta_a. No circularity: the field coefficients used are already constructed formally.
 
 **F8. (ax:local) and one mode (7953-7975).** Res_{zeta=a}C = I_a; (zeta-a-C)^2 regular at a. **OK** by F9, F10. One mode: C = x-sqrt(x^2-2m), x = zeta-a.
@@ -82,7 +82,7 @@ Consistency remark: h^{[r]} has 2r-4 inverse differences on r-1 edges, so at lea
 
 **F17. (tu:vac) (8279-8284).** I_a = 0, occupied labels at distance >= D_0: in every tree of degree >= 3 with both marks at a, some edge joins a mark to an unmarked, occupied leaf; bound 4(1+D_0)^{-2}. **OK.**
 
-**F18. Field coefficients, more than one net label (8285-8360).** X_h bounds L times the numerical sum of the ordered coefficient, L = \|l\|_1. (ax:recover); (ax:maj); exactly 2h inverse differences. **OK.**
+**F18. Field coefficients, more than one net label (8285-8360).** X_h bounds L times the numerical sum of the ordered coefficient, L = \|l\|\_1. (ax:recover); (ax:maj); exactly 2h inverse differences. **OK.**
 L_+-L_- = s, both positive, so L >= 3 and L_{+-} >= L/3; averaging with weights \|l_al_b\|/(L_+L_-) gives L\|U\| <= 3 sum\|r_a\|: the angular derivative E_a costs nothing. No factor k: F_rem has no simple poles, so the residue of
 (zeta-sk)F_rem at a is the q_a^2 coefficient of F_rem. Convexity of the ordering normalization (Vandermonde) and h!/prod m_i! <= number of orders of the 2h signed letters: checked.
 Counts: Theta of action degree k' has 2k'+1 factors, F_rem 2h+1, minus 2 (double pole) plus 1; (B-1)W: 2h, minus 1 plus 1.
@@ -93,7 +93,7 @@ N(beta) = (d'/beta_{a,-})N(beta-e_{a,-}); sum over nu of N(nu)N(alpha'-nu) = N(a
 **F20. Summation (8407-8428).** Norm sup(1+h)^3t^h\|a_h\|; first delta, then t. **OK.** (ax:maj) at order h uses X_j with j <= h-1 only, and so does F19, so the induction on truncations is legitimate.
 T11: the scalar system with all constants written out has X_h/X_{h-1} increasing to a finite limit (about 1.2*10^3): geometric, not factorial.
 
-**F21. Convergence, moments, inverse (8429-8446).** **OK.** \|\|Psi_d(z)\|\|_{A^p} <= d^{p+1}C_0^d2^d\|\|z\|\|_{A^p}\|\|z\|\|_1^{d-1}, the same in H^p by l^2*l^1*...*l^1. For \|\|z\|\|_1 <= 1/(4C_0) the sum over d converges for every p.
+**F21. Convergence, moments, inverse (8429-8446).** **OK.** \|\|Psi_d(z)\|\|\_{A^p} <= d^{p+1}C_0^d2^d\|\|z\|\|\_{A^p}\|\|z\|\|\_1^{d-1}, the same in H^p by l^2\*l^1\*...\*l^1. For \|\|z\|\|\_1 <= 1/(4C_0) the sum over d converges for every p.
 Inverse: scalar majorant Y = s+sum_{d>=3}C_5^dY^d.
 
 **F22. From formal to actual identities (8448-8463).** **OK.** Smooth inputs with two extra moments; canonicity and momentum by density; for an arbitrary z in l^1 finite truncations z^N: actions converge in l^1, chi(I^N) -> chi(I) in l^inf, so the
@@ -118,7 +118,7 @@ t or t^2 and keep l. 2+sum_a b_{s_a}(l^{(a)}) >= b_s(l) with (s_1,s_2,s_3) = (s,
 differences in the middle list is an even number of sign changes. Repeated entries of one sign: distinct multiset orders, correct. For lists without old letters and without matched pairs the formula is exact (homogeneity -2h).
 T1: orders 3, 5, 7. T6: 2234 coefficients with old factors U_o, conj U_o, both signs s.
 
-**F29. kappa (ax:kappa) (8771-8805).** kappa = A-B = B-M^2 = (E-1)h = -(1/2)sum I_a^2+O(\|I\|_inf sum I_a^2) < 0. **OK.** A = 2B-M^2 because int\|U_o\|^2 = M for all angles; sum I_aOmega_a = <\|dU_o\|^2+\|U_o\|^4>-2M^2.
+**F29. kappa (ax:kappa) (8771-8805).** kappa = A-B = B-M^2 = (E-1)h = -(1/2)sum I_a^2+O(\|I\|\_inf sum I_a^2) < 0. **OK.** A = 2B-M^2 because int\|U_o\|^2 = M for all angles; sum I_aOmega_a = <\|dU_o\|^2+\|U_o\|^4>-2M^2.
 Exact next term: -sum_{a != b}I_aI_b^2/(a-b)^2 (T6), of the claimed size.
 
 ## 3. Orders 3 and 5, independent computation
@@ -160,7 +160,7 @@ Only definitions: gauge and sign (tu:axial) 3047; canonical = preserves d alpha,
 |---|---|---|
 | (ax:string) for h+1 positive, h negative distinct entries | (ar:W) 1993-2000; J in (tu:W) 3157-3163 | yes |
 | Psi real analytic, canonical, mass preserving, tangent to the identity on a fixed l^1 ball; ordered coefficients of Psi^{+-1}, chi at most C^d | 3051-3067, 3790-3819, 6524-6528, 7451-7474, 7579-7601 | yes |
-| (tu:tw) on a small complex l^1 ball of actions; hence \|chi_j(I)\| <= C/<j>^2 if I >= 0 and sum<j>^2I_j is bounded (3080-3084, rechecked) | 3069-3084, 3615-3637, 3647, 3660-3667, 6508-6510, 6575-6577, 6791, 6853-6855, 7213, 7608 | yes |
+| (tu:tw) on a small complex l^1 ball of actions; hence \|chi_j(I)\| <= C/\<j>^2 if I >= 0 and sum\<j>^2I_j is bounded (3080-3084, rechecked) | 3069-3084, 3615-3637, 3647, 3660-3667, 6508-6510, 6575-6577, 6791, 6853-6855, 7213, 7608 | yes |
 | Row sums over \|a-b\| >= D of w are O(1/D) | 3622-3637 | yes |
 | (tu:vac) at distance D from the support | 3075-3079, 3667-3670 | yes; at 3667 the tuning site is vacant at distance >= cQ_N, error O(Q_N^{-2}) |
 | Tree expansion of h: the queried vacant label is one marked leaf, each edge between unequal labels has >= 2 inverse differences | 3130-3148 (tu:interpolation) | yes; the edge at the marked leaf stays <= CQ^{-2} for complex v near the interval, all other edges join integer labels |

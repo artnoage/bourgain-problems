@@ -599,7 +599,7 @@ $`\mu(S(r))\le C\tau^\delta(r/\tau)^\kappa=C\tau^{\delta-\kappa}r^\kappa\le Cr^\
 For a real polynomial P on $`ℂ=ℝ^2`$ let ‖P‖ be the maximum of the absolute values of its coefficients. In 6.3-6.7 we fix
 $`\theta\in(0,1)`$ and a group Γ with $`\theta(\Gamma)>\theta`$. So
 ```math
-\mu(S(r))\le C\,r^\theta\qquad\text{for all circles }S\text{ and }0<r\le1.\qquad(6.1)
+\mu(S(r))\le C\,r^\theta\qquad\text{for all circles }S\text{ and }0< r\le1.\qquad(6.1)
 ```
 Since every point lies on a circle, $`C^{-1}r^\delta\le Cr^\theta`$ for $`0<r\le1`$, so θ ≤ δ.
 
@@ -690,8 +690,8 @@ Put
 (2021); quoted from arXiv:1902.01103v1, Proposition 3.1; it is Proposition 4.9 in J. Li, arXiv:1811.06852v2; a similar statement for all semisimple
 algebras is Theorem 2.1 of W. He, N. de Saxce, arXiv:2204.11453v2). *Given $`\kappa_0>0`$ there exist
 ε > 0 and k ∈ ℕ such that the following holds for η ∈ ℂ with $`|\eta|>1`$. Let $`C_0>0`$ and let
-$`\lambda_1,\dots,\lambda_k`$ be Borel measures supported on $`\{1/C_0\le|z|\le C_0\}`$ with total mass less than C<sub>0</sub>, such that for all
-$`s\in[C_0|\eta|^{-1},C_0^{-1}|\eta|^{-\varepsilon}]`$*
+$`\lambda_1,\dots,\lambda_k`$ be Borel measures supported on $`\{1/C_0\le|z|\le C_0\}`$ with total mass less than C<sub>0</sub>, such that for all*
+$`s\in[C_0|\eta|^{-1},C_0^{-1}|\eta|^{-\varepsilon}]`$
 ```math
 \sup_{t\inℝ,\vartheta\inℝ}\lambda_j\{z:|\mathrm{Re}(e^{i\vartheta}z)-t|\le s\}\le C_0s^{\kappa_0}\qquad(1\le j\le k).
 ```
@@ -830,7 +830,7 @@ Step 1, respectively Lemma 1.2.
 $`B(x_i,\tau/2)`$ are disjoint and contained in $`S(2\tau)`$, so by Lemma 1.2 their number is at most $`C\tau^{-\delta}m(2\tau)`$. The balls $`B(x_i,2\tau)`$ cover
 $`\Lambda\cap S(t)`$, and Lemma 6.1 bounds the measure of each $`B(x_i,2\tau)\cap S(t)`$ by $`C\tau^\delta m(C_6t/\tau)`$. Hence
 ```math
-m(t)\le C_{10}\,m(2\tau)\,m(C_6t/\tau)\qquad(0<t\le c_3\tau).
+m(t)\le C_{10}\,m(2\tau)\,m(C_6t/\tau)\qquad(0< t\le c_3\tau).
 ```
 By Step 2 we can fix τ with $`C_{10}m(2\tau)\le\frac12`$. Then $`m(t)\le\frac12m(Kt)`$ for $`0<t\le c_3\tau`$, where $`K=C_6/\tau`$, and we may assume K ≥ 2. By
 iteration $`m(t)\le Ct^{\log2/\log K}`$ for $`0<t\le1`$, so $`\theta(\Gamma)\ge\log2/\log K>0`$. □

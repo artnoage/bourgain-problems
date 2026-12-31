@@ -98,10 +98,10 @@ Section 3.2.3 (an interval in the support)
 | No. | Step | Result |
 |---|---|---|
 | 27 | k_J = (3·2^J+1)D. 2 beta_* > 1 is equivalent to a < 1+2/d | OK |
-| 28 | Order of choices: E and nu first, then the interval and c, then J (from alpha, beta_*, nu, C'), then r, then x, then M -> infinity with j_* = floor(rR). J does not depend on M, so C_J is a constant. k_J is above the terminal depth since x+c < 9/10 | OK |
-| 29 | Fubini: the mean of nu_y(4dr) over y in [x_*,x_*+c/2] is at most 4/(3·2^J+1). So nu_x(4dr) <= 3·2^(-J) for more than half of all x (Markov: exceptional part < 4/9). nu_x(c) >= nu((x_*+c/2,x_*+c)) and nu_x(r/2) > 0 | OK |
+| 28 | Order of choices: E and nu first, then the interval and c, then J (from alpha, beta_\*, nu, C'), then r, then x, then M -> infinity with j_\* = floor(rR). J does not depend on M, so C_J is a constant. k_J is above the terminal depth since x+c < 9/10 | OK |
+| 29 | Fubini: the mean of nu_y(4dr) over y in [x_\*,x_\*+c/2] is at most 4/(3·2^J+1). So nu_x(4dr) <= 3·2^(-J) for more than half of all x (Markov: exceptional part < 4/9). nu_x(c) >= nu((x_\*+c/2,x_\*+c)) and nu_x(r/2) > 0 | OK |
 | 30 | Depths differ from rR/2, 4drR, cR by O(1), so step 15 applies. First term -> 0; exponent of the second term <= 3C'2^(-J)-6C'2^(-J) < 0. Contradiction | OK |
-| 31 | (outside my part) Uniformity in Proposition 3.4. Narrow part: a constant from one hyperplane at width 2^(-floor(j_*/2)). Selection of caps: only powers of H, chosen once, so C' does not depend on J. The separation s = 2^(-j_*) enters through det B, which cancels with the outer Jacobian, and through norm(B^(-1)) <= 2^D, which is absorbed by k_0 = 4D and k_(i+1) = 2k_i-D. The bandwidth along the axis of a wave has no factor 2^D | OK, read once |
+| 31 | (outside my part) Uniformity in Proposition 3.4. Narrow part: a constant from one hyperplane at width 2^(-floor(j_\*/2)). Selection of caps: only powers of H, chosen once, so C' does not depend on J. The separation s = 2^(-j_\*) enters through det B, which cancels with the outer Jacobian, and through norm(B^(-1)) <= 2^D, which is absorbed by k_0 = 4D and k_(i+1) = 2k_i-D. The bandwidth along the axis of a wave has no factor 2^D | OK, read once |
 
 **Original parameters (point a).** K(m) is used for: terminal caps (steps 4, 8, 9), groups at the starting depth (step 16) and the
 localised pieces chi_B F_Q (step 22). In each case C_0, C_1 are the original ones; in 16 and 22 there are no weights (q = a).

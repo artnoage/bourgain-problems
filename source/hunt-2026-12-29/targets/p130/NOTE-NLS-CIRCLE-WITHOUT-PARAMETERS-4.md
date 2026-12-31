@@ -15,7 +15,7 @@ Let $`\kappa=\frac1{25}`$ (this number has nothing to do with the indices $`\kap
 *(The given point.)* For $`v\in B_n`$ and $`m=𝗆(v)`$ the points $`u^{(n'+1)}(v)=\Phi_{n'}^{-1}(u^{(n')}(v))`$, $`n'<n`$, are defined, where $`u^{(0)}_j=v_j^{1/2}e^{-\mathrm i\vartheta_j}`$. For all $`h\inℤ_N`$
 
 ```math
-|J_h^{(n'+1)}(v)-J_h^{(n')}(v)|\le2^{-0.7m_{n'}}\,𝔲^{\rm a}_{n',h},\qquad|\theta_h^{(n'+1)}(v)-\theta_h^{(n')}(v)|\le2^{-0.7m_{n'}}\qquad(n'<n). \qquad(6.1)
+|J_h^{(n'+1)}(v)-J_h^{(n')}(v)|\le2^{-0.7m_{n'}}\,𝔲^{\rm a}_{n',h},\qquad|\theta_h^{(n'+1)}(v)-\theta_h^{(n')}(v)|\le2^{-0.7m_{n'}}\qquad(n'< n). \qquad(6.1)
 ```
 
 *(Its derivatives.)* The derivatives with respect to $`v`$, including the dependence via $`m=𝗆(v)`$, are $`\frac{d}{dv_i}=𝐗_i+𝐗_*`$ on $`J_h^{(n)},\theta_h^{(n)}`$ (the vectors $`𝐗_i=𝐗_i^{(n)}`$, $`𝐗_*=𝐗_*^{(n)}`$ are defined recursively in Section 6.5), where for $`i\inℤ_N\cup\{*\}`$, with $`\langle*\rangle:=1`$, $`\delta_{*h}:=0`$, $`\eta_n:=\sum_{n'<n}2^{-0.7m_{n'}}`$,
@@ -27,7 +27,7 @@ Let $`\kappa=\frac1{25}`$ (this number has nothing to do with the indices $`\kap
 *(The Hamiltonian.)* $`H_n:=H_0\circ\Phi_0\circ\dots\circ\Phi_{n-1}=h_n+R_n+W_n+\sum_{l>n}V^{(l)}_{(n)}`$, where
 
 ```math
-h_n=h_0+\sum_{n'<n}e_{n'},\qquad[\![e_{n'}]\!]_{n',\sigma_{n'+1}}\le2^{-0.2448m_{n'}},\ \ e_{n'}\text{ is a series with respect to }𝔖_{n'}(B_{n'+1})\text{ with monomials of index }0; \qquad(6.3)
+h_n=h_0+\sum_{n'< n}e_{n'},\qquad[\![e_{n'}]\!]_{n',\sigma_{n'+1}}\le2^{-0.2448m_{n'}},\ \ e_{n'}\text{ is a series with respect to }𝔖_{n'}(B_{n'+1})\text{ with monomials of index }0; \qquad(6.3)
 ```
 
 $`R_n`$ and $`W_n`$ are series with respect to $`𝔖_n(B_n)`$; all monomials of $`R_n`$ are strong at $`n`$, all monomials of $`W_n`$ are weak at $`n`$, $`r_n:=[\![R_n]\!]_{n,\sigma_n}<\infty`$, and
@@ -39,7 +39,7 @@ $`R_n`$ and $`W_n`$ are series with respect to $`𝔖_n(B_n)`$; all monomials of
 $`V^{(l)}_{(n)}`$ is a series with respect to $`𝔖_{n,l}(B_n)`$, all its indices $`k`$ satisfy $`\mathrm{supp}\,k\subset\Lambda_l`$, $`\mathrm{supp}\,k\not\subset\Lambda_{l-1}`$, and
 
 ```math
-[\![V_{(n)}^{(l)}]\!]^\flat_{n,l,\sigma_n}\le2^{-0.239m_l}\prod_{n'<n}(1+2^{-0.07m_{n'}})\le2\cdot2^{-0.239m_l}. \qquad(6.5)
+[\![V_{(n)}^{(l)}]\!]^\flat_{n,l,\sigma_n}\le2^{-0.239m_l}\prod_{n'< n}(1+2^{-0.07m_{n'}})\le2\cdot2^{-0.239m_l}. \qquad(6.5)
 ```
 
 (6.1) implies (5.7): $`J_h^{(0)}=v_h`$, $`𝔲_{n',h}^{\rm a}\le\frac1{50}a_h\le\frac4{50}v_h`$, and the maps $`\Phi_{n'}`$ preserve $`\sum_h|u_h|^2`$.
@@ -339,7 +339,7 @@ and the two numbers above are at most $`2^{-1.965x+2}`$ and $`2^{1.20081x-2.9546
 Let $`(𝒮_n)`$ hold for the good box $`B_n`$, and let $`B_{n+1}\subset B_n`$. Let $`E'_{n'}=E_{n'}-e_{n'}`$ $`(0\le n'\le n)`$ and $`𝖵_{n'}=V^{(n')}_{(n')}`$ $`(1\le n'\le n+1)`$. $`E'_{n'}`$ is a series with respect to $`𝔖_{n'}(B_{n'+1})`$ with $`[\![E'_{n'}]\!]_{n',\sigma_{n'}-4\delta_{n'}}\le2^{-0.2448m_{n'}}`$ by (6.12), and $`𝖵_{n'}`$ is a series with respect to $`𝔖_{n'}(B_{n'})`$ with $`[\![𝖵_{n'}]\!]_{n',\sigma_{n'}}\le2^{-0.2385m_{n'}}`$ by (6.13). By (6.14), and since weak indices at $`n+1`$ are weak at all generations $`\le n+1`$ (at which their support is contained in the set of dynamic modes),
 
 ```math
-W_{n+1}=\Bigl[𝖯_0+\sum_{n'\le n}E'_{n'}+\sum_{1\le n'\le n+1}𝖵_{n'}\Bigr]_{\text{weak at }n+1},\qquad W_n=\Bigl[𝖯_0+\sum_{n'<n}E'_{n'}+\sum_{1\le n'\le n}𝖵_{n'}\Bigr]_{\text{weak at }n}.
+W_{n+1}=\Bigl[𝖯_0+\sum_{n'\le n}E'_{n'}+\sum_{1\le n'\le n+1}𝖵_{n'}\Bigr]_{\text{weak at }n+1},\qquad W_n=\Bigl[𝖯_0+\sum_{n'< n}E'_{n'}+\sum_{1\le n'\le n}𝖵_{n'}\Bigr]_{\text{weak at }n}.
 ```
 
 We apply Lemma 8.1 with $`n+1`$ in place of $`n`$ to $`E'_{n'}`$, $`n'\le n`$, and to $`𝖵_{n'}`$, $`1\le n'\le n`$, with $`\sigma=\sigma_{n+1}`$; here $`\sigma_{n'}-4\delta_{n'}-\sigma_{n+1}\ge28\delta_{n'}`$. For $`𝖯_0`$ we use Lemma 5.5(b). Hence the norms in $`𝔖_{n+1}`$, at $`\sigma_{n+1}`$, of $`W_{n+1}`$ and of the part $`[W_n]_{\text{strong at }n+1}`$ (whose monomials are weak at $`n`$) are at most $`2^{-0.1765m_{n+1}}+(2n+1)2^{-0.1753m_{n+1}}+2^{-0.2385m_{n+1}}\le2^{-0.1752m_{n+1}-1}`$. This proves (6.4) for $`n+1`$; for $`n=0`$ (6.4) follows from Lemma 5.5(a). *So Proposition 6.1 holds including (6.4): if $`(𝒮_n)`$ holds for a good box $`B_n`$, then $`(𝒮_{n+1})`$ holds for all boxes $`B_{n+1}\subset B_n`$.*

@@ -427,7 +427,7 @@ In this section ℒ<sub>s</sub>, ℒ̂<sub>s</sub> are untwisted, acting on $`C^
 ```
 τ<sub>0</sub> is continuous on Λ (g<sub>i</sub> ∞ ∉ Λ). Let 𝖳: Λ → Λ, 𝖳x = g<sub>i</sub><sup>−1</sup>x on Λ∩I<sub>i</sub>. If x ∈ Λ<sub>w</sub>, w ∈ 𝒲<sub>n</sub>, the chain rule and Lemma 2.1(b) give
 ```math
-\sum_{k<n}\tau_0(𝖳^kx)=-\log J_w(w^{-1}x)\ge n\log(1/\theta)-\log C_2.\qquad(7.1)
+\sum_{k< n}\tau_0(𝖳^kx)=-\log J_w(w^{-1}x)\ge n\log(1/\theta)-\log C_2.\qquad(7.1)
 ```
 As L(f∘𝖳) = f on Λ, ν is 𝖳-invariant, and (7.1) gives $`\nu(\tau_0)\ge\log(1/\theta)>0`$; so $`\kappa_\ast=\mu(h_0)\nu(\tau_0)>0`$.
 

@@ -301,9 +301,10 @@ where 𝒯<sub>j</sub>(Λ) is the set of T ∈ 𝒯<sub>j</sub> with x(v) ∈ Λ
 
 1. $`\omega\cdot\partial_\theta K_j^\Lambda=-i(\omega_j+U^\Lambda_j)K^\Lambda_j-i\zeta\sum_{x\in\Lambda^\circ}\dfrac{\partial P_x}{\partial\bar z_j}(K^\Lambda,\overline{K^\Lambda})`$ for all j ∈ Λ, as an identity of formal power series in ζ whose coefficients are trigonometric polynomials; here $`\overline{K^\Lambda}`$ is the series with complex conjugate values for real θ, ζ. U<sub>j</sub><sup>Λ</sup> has real coefficients.
 2. For every b with (1.3)
-   ```math
-   \sum_{T\in𝒯_j^z}\beta_\infty^{|T|}|c_T|\frac{\prod_{(\nu,\iota,\alpha)\in𝒟(T)}b_*(\alpha)}{\prod_{v\ne o}a_{x(v)}^2b_{x(v)}}\le C_2\,a_j,\qquad\sum_{T\in𝒯_j^u}\beta_\infty^{|T|}|c_T|\frac{\prod_{(\nu,\iota,\alpha)\in𝒟(T)}b_*(\alpha)}{\prod_{v\ne o}a_{x(v)}^2b_{x(v)}}\le\frac{C_2}{b_j}.
-   ```
+
+   $`\displaystyle \sum_{T\in𝒯_j^z}\beta_\infty^{|T|}|c_T|\frac{\prod_{(\nu,\iota,\alpha)\in𝒟(T)}b_*(\alpha)}{\prod_{v\ne o}a_{x(v)}^2b_{x(v)}}\le C_2\,a_j,`$
+
+   $`\displaystyle \sum_{T\in𝒯_j^u}\beta_\infty^{|T|}|c_T|\frac{\prod_{(\nu,\iota,\alpha)\in𝒟(T)}b_*(\alpha)}{\prod_{v\ne o}a_{x(v)}^2b_{x(v)}}\le\frac{C_2}{b_j}.`$
 3. For $`T\in𝒯_j^u`$: $`\#𝒟(T)\le|T|-1`$. For every n the number of $`T\in𝒯_j^z\cup𝒯_j^u`$ with |T| = n is finite and bounded by a constant $`C(n;d,R,D)`$.
 
 *Proof.* Let |<sub>0</sub> denote the restriction to y = 0, u = 0, and $`K_j:=(\Phi z_j)|_0`$, $`\tilde K_j:=(\Phi\bar z_j)|_0`$, $`U_j:=(\Phi u_j)|_0`$, where $`z_j,\bar z_j,u_j\in𝔅`$ are the functions in 1.3. *Identity 1.* For f ∈ 𝔅 we have $`\Phi\{f,H^{(0)}\}=\{\Phi f,\Phi H^{(0)}\}`$. By (3.5) $`\partial_{\theta_l}(\Phi H^{(0)})|_0=0`$ and $`\partial_{y_l}(\Phi H^{(0)})|_0=\omega_la_l^2`$. Hence
@@ -379,9 +380,9 @@ because the sum is at most $`N_{i_0+1}\le2N_{i_0}`$ for the largest such i<sub>0
 \lambda(\alpha)\le\vartheta m+2^{\nu/4}+C_5\,w\log\frac{C_6m}w\qquad(\text{the last term is }0\text{ if }w=0).\qquad(4.5)
 ```
 
-*Proof.* Fix i, ν, m, w. We count the vectors k<sub>α</sub> which can occur. *The part $`k_\alpha-k_\alpha^{\rm f}`$* is an integer vector on at most C2<sup>ν/8</sup> sites with $`|\cdot|_1\le D2^{\nu+1}`$; for ν<sub>\*</sub> large there are at most $`\exp(\frac142^{\nu/4})`$ such vectors.
+*Proof.* Fix i, ν, m, w. We count the vectors k<sub>α</sub> which can occur. *The part* $`k_\alpha-k_\alpha^{\rm f}`$ is an integer vector on at most C2<sup>ν/8</sup> sites with $`|\cdot|_1\le D2^{\nu+1}`$; for ν<sub>\*</sub> large there are at most $`\exp(\frac142^{\nu/4})`$ such vectors.
 
-*The part $`k_\alpha^{\rm f}`$*, w ≥ 1. Let $`Y_1,\dots,Y_c`$ be those connected components of the subgraph of α induced by its i-far nodes which contain a node with $`\langle x(v)\rangle>2\rho_i`$. By (ii) only nodes in ⋃Y<sub>l</sub> contribute to $`k^{\rm f}_\alpha`$. So $`\mathrm{supp}\,k^{\rm f}_\alpha\subset\bigcup_lS(Y_l)`$ and $`|k_\alpha^{\rm f}|_1\le Dm`$.
+*The part* $`k_\alpha^{\rm f}`$, w ≥ 1. Let $`Y_1,\dots,Y_c`$ be those connected components of the subgraph of α induced by its i-far nodes which contain a node with $`\langle x(v)\rangle>2\rho_i`$. By (ii) only nodes in ⋃Y<sub>l</sub> contribute to $`k^{\rm f}_\alpha`$. So $`\mathrm{supp}\,k^{\rm f}_\alpha\subset\bigcup_lS(Y_l)`$ and $`|k_\alpha^{\rm f}|_1\le Dm`$.
 
 *Case I: α contains an i-near node.* Since α is connected, each Y<sub>l</sub> contains a node y<sub>l</sub> adjacent to an i-near node; so $`\langle x(y_l)\rangle\le\rho_i+2R`$. As Y<sub>l</sub> also contains a node with $`\langle x(v)\rangle>2\rho_i`$, $`|Y_l|\ge(\rho_i-2R)/2R\ge\rho_i/4R`$, hence $`c\le c_{\max}:=4Rm/\rho_i`$. For each l take a walk in the tree Y<sub>l</sub> which starts at y<sub>l</sub> and visits all nodes in $`2|Y_l|-2`$ steps; write the nodes of these walks one after the other: $`v_1,\dots,v_L`$, L ≤ 2m. For $`j\in\mathrm{supp}\,k^{\rm f}_\alpha`$ let t(j) be the smallest t with $`|x(v_t)-j|\le R`$, and enumerate $`\mathrm{supp}\,k^{\rm f}_\alpha=\{j_1,\dots,j_w\}`$ such that $`t(j_1)\le\dots\le t(j_w)`$; put t(j<sub>0</sub>) = 1 and $`j_0=x(v_1)`$. The set $`\mathrm{supp}\,k_\alpha^{\rm f}`$ is determined by the following data.
 
@@ -580,7 +581,7 @@ This is a finite sum of rational functions, whose denominators do not vanish on 
 
 *Proof.* Let $`\omega,\omega'\in𝒢_N`$ and $`\eta=\max_j|\omega_j-\omega_j'|`$. Let $`T\in𝒯^u_j(\Lambda_N)`$, let $`\alpha_1,\dots,\alpha_p`$ be the sets in its marks (enumerated with multiplicity), and $`X_i=\langle k_{\alpha_i},\omega\rangle`$, $`X_i'=\langle k_{\alpha_i},\omega'\rangle`$. Then
 ```math
-\Bigl|\prod_i\frac1{X_i}-\prod_i\frac1{X'_i}\Bigr|\le\sum_{s=1}^p\prod_{i<s}\frac1{|X'_i|}\cdot\frac{|X_s-X_s'|}{|X_sX'_s|}\cdot\prod_{i>s}\frac1{|X_i|},\qquad|X_s-X'_s|\le D|T|\eta .
+\Bigl|\prod_i\frac1{X_i}-\prod_i\frac1{X'_i}\Bigr|\le\sum_{s=1}^p\prod_{i< s}\frac1{|X'_i|}\cdot\frac{|X_s-X_s'|}{|X_sX'_s|}\cdot\prod_{i>s}\frac1{|X_i|},\qquad|X_s-X'_s|\le D|T|\eta .
 ```
 We have $`|X_i|^{-1}\le b_*(\alpha_i)e^{\lambda(\alpha_i)(\omega)}`$, similarly for X′<sub>i</sub>, and only the factor b<sub>\*</sub>(α<sub>s</sub>) occurs twice. As λ ≥ 0, (G2) for ω and for ω′ and for ι = 0, 1 gives the bound $`\prod_{v\ne o}\varepsilon^{-4\kappa}\langle x(v)\rangle^{4\kappa}`$ for the product of all exponentials. Moreover $`b_*(\alpha_s)\le(1+2R|T|)^{d+1}b_j`$, because α<sub>s</sub> contains a node within distance 2R|T| of j. Since p < |T|,
 ```math

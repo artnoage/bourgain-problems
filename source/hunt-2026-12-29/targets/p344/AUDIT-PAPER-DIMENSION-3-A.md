@@ -40,7 +40,7 @@ The four points that had priority:
 | Def. 3.5 with M^♯ ≤ K (546–563); Def. 3.6; Def. 3.10 | – | VALID (small wording points) |
 | Prop. 3.7, Thm 3.8 (571–587) | b_*(p), σ(p,κ), C_τ(p,κ,ε,λ,τ), Λ_0(p,L,A_0,κ,ε,λ); κ,ε,λ(p), C_τ(p,τ) | only the statements and their use are in my part; the use is correct |
 | Section 3.5, order of the parameters | none of the conditions (3.14) on κ involves σ | VALID |
-| Lemma 3.9 (609–637) | C_S, κ_*: b_*; C in (b), c_B: b_*, σ (c_B = σ²b_*⁴/2) | VALID |
+| Lemma 3.9 (609–637) | C_S, κ_\*: b_\*; C in (b), c_B: b_\*, σ (c_B = σ²b_\*⁴/2) | VALID |
 | (H1)–(H4), (4.1), (4.2) | absolute; N_2, which depends on p only | VALID |
 | Lemma 4.1 (684–733) | q, γ | VALID |
 | Lemma 4.2 (736–770) | 3 (the proof gives 1+(4/3)^{3/2} < 2.54) | VALID |

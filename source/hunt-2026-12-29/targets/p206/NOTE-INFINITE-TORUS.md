@@ -37,7 +37,7 @@ So the sign patterns of the stages of an iteration need not be consistent with e
 ## 1. Orbits, patterns, waves, clusters (algebra)
 
 **1.1. Orbits and patterns.** Let X = Z x T^q, where Z is a finite-dimensional torus; points are p = (z,y). The group H = F_2^q (vectors a in {0,1}^q added mod 2) acts on X by
-p + a := (z, y + a/2). The action is free. Put N = |H| = 2^q and <F>(p) = N^{-1} sum_{a in H} F(p+a) (average over the orbit).
+p + a := (z, y + a/2). The action is free. Put N = |H| = 2^q and \<F>(p) = N^{-1} sum_{a in H} F(p+a) (average over the orbit).
 The characters of X are e_n, n = (m,nu), m in Z^, nu in Z^q, and e_n(p+a) = (-1)^{a.nu} e_n(p).
 An *H-pattern* is a function alpha: F_2^q -> {+1,-1}. Put
 
@@ -179,7 +179,7 @@ w(sigma u(y) + t(x)), 0 <= sigma <= 1, is a homotopy from w(t(x)) to W_0, and w(
   sum_{n != 0} |h_n(y)| <= || d_x H(.,y) ||\_{L^2(T)},  sum_{n != 0} 2 pi |n| |h_n(y)| <= || d_x^2 H(.,y) ||\_{L^2(T)} <= C eps_1^{-2},
   sum_{n != 0} |h_n(y) - h_n(y')| <= || d_x H(.,y) - d_x H(.,y') ||_{L^2(T)} <= C eps_1^{-1} |u(y) - u(y')|.     (3.1)
 
-Let S(n) = S(-n) in {+1,-1}, n >= 1, and Scal conj H' (x,y) := sum_{n != 0} S(n) h_n(y) e(nx). By (3.1) this is a continuous function (the series converges uniformly, by d_x^2 H in L^2 uniformly in y). Let <F> be the mean over the orbits of H_0 and
+Let S(n) = S(-n) in {+1,-1}, n >= 1, and Scal conj H' (x,y) := sum_{n != 0} S(n) h_n(y) e(nx). By (3.1) this is a continuous function (the series converges uniformly, by d_x^2 H in L^2 uniformly in y). Let \<F> be the mean over the orbits of H_0 and
 
   f_0 = (1 - < >) [ w(u(y)) + H' + Scal conj H' ].
 

@@ -279,7 +279,7 @@ The proof is the one of Theorem 2 of [B] (Sections 4.5–4.7 there) with one add
 Put 𝐆<sub>−1</sub> = B<sub>0</sub>. For n = 0, 1, 2, … we construct for every box B<sub>n</sub> ⊂ 𝐆<sub>n−1</sub> of generation n a C<sup>1</sup> map $`𝗑_n:B_n\toℝ^\Lambda`$ with
 
 ```math
-2^{-m_n}\sum_i\sup_{B_n}|\partial_{v_i}𝗑_{n,j}|\le\tfrac1{16}g_{n,j}+\sum_{k<n}\varkappa_k\le\tfrac18g_{n,j}\qquad(j\in\Lambda),\qquad(2.10)
+2^{-m_n}\sum_i\sup_{B_n}|\partial_{v_i}𝗑_{n,j}|\le\tfrac1{16}g_{n,j}+\sum_{k< n}\varkappa_k\le\tfrac18g_{n,j}\qquad(j\in\Lambda),\qquad(2.10)
 ```
 
 and a real Hamiltonian
@@ -291,7 +291,7 @@ H_n=N_n+R_n+Q_n,\qquad N_n=\sum_j\omega_j^{(n)}(v)I_jy_j\qquad(v\in B_n),
 with coefficients in C<sup>1</sup>(B<sub>n</sub>), R<sub>n</sub> of degree ≤ 1 in y and without constant term, Q<sub>n</sub> containing only monomials of degree ≥ 2 in y, and
 
 ```math
-\omega_j^{(n)}=\omega_j^{(0)}+\sum_{k<n}\eta_j^{(k)},\qquad\eta_j^{(k)}=I_j^{-1}(R_k)_{(0,𝐞_j)},\qquad(2.11)
+\omega_j^{(n)}=\omega_j^{(0)}+\sum_{k< n}\eta_j^{(k)},\qquad\eta_j^{(k)}=I_j^{-1}(R_k)_{(0,𝐞_j)},\qquad(2.11)
 ```
 
 where 𝐞<sub>j</sub> is the unit vector and R<sub>k</sub> belongs to the box of generation k which contains B<sub>n</sub>. Put
@@ -435,7 +435,7 @@ For n = 0 this is the definition of 𝗑<sub>0</sub>, and by (2.13) $`\Psi_{n+1}
 *Convergence.* By Lemma 2.1 the composition with 𝒟<sub>n</sub> does not increase |·|<sup>∘</sup><sub>σ</sub>, and by (2.6) $`|A^{(n)}\circ\Phi_n|^\circ_{\sigma_{n+1}}\le(1+Cf_n/\delta_n)|A^{(n)}|^\circ_{\sigma_n}`$. As $`\prod_n(1+Cf_n/\delta_n)\le2`$, we obtain
 
 ```math
-|A^{(n)}|^\circ_{\sigma_n},\ |B^{(n)}|^\circ_{\sigma_n}\le2\sum_{i<n}f_i\le2^{-0.2m_0}.\qquad(2.18)
+|A^{(n)}|^\circ_{\sigma_n},\ |B^{(n)}|^\circ_{\sigma_n}\le2\sum_{i< n}f_i\le2^{-0.2m_0}.\qquad(2.18)
 ```
 
 By (2.14) z<sub>n</sub> and 𝗑<sub>n</sub>(v) converge to limits z and 𝗑<sup>\*</sup>, and $`|z_j|,|𝗑_j^*-\theta_j^*(v)|\le\sum_n\varkappa_n\le2^{-2.6m_0}`$. Let $`𝐊_n(\theta)=\Psi_n(\theta,0)`$. The values at y = 0 satisfy

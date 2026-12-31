@@ -56,7 +56,7 @@ y_{tt}-y_{xx}+V(x)y+y^3=0,\qquad(1.2)
 for which the prescribed actions are μI<sub>j</sub>. We put
 
 ```math
-A_j:=(\mu I_j)^{1/2},\qquad 0<A_j\le \mu^{1/2}j^{-M/2}.\qquad(1.3)
+A_j:=(\mu I_j)^{1/2},\qquad 0< A_j\le \mu^{1/2}j^{-M/2}.\qquad(1.3)
 ```
 
 ---
@@ -410,7 +410,7 @@ We always assume that H<sub>0</sub> is so large that L<sub>0</sub> ≥ 10 and H<
 
 **Weights.** Put $`\xi^{(0)}_j:=\mu^{1/4}j^{-M/4}`$ and, for n ≥ 0, 0 ≤ i ≤ 18,
 ```math
-\xi^{(n,i)}_j:=\xi^{(n)}_j\cdot2^{i\tau_n}\cdot\begin{cases}2^{80\alpha iH_n}&j\ge L_n\\1&j<L_n\end{cases},\qquad \xi^{(n+1)}:=\xi^{(n,18)},\qquad w_{n,i}(k):=\prod_j\big(\xi_j^{(n,i)}\big)^{-s|k_j|},\quad w_n:=w_{n,0}.\qquad(6.4)
+\xi^{(n,i)}_j:=\xi^{(n)}_j\cdot2^{i\tau_n}\cdot\begin{cases}2^{80\alpha iH_n}&j\ge L_n\\1&j< L_n\end{cases},\qquad \xi^{(n+1)}:=\xi^{(n,18)},\qquad w_{n,i}(k):=\prod_j\big(\xi_j^{(n,i)}\big)^{-s|k_j|},\quad w_n:=w_{n,0}.\qquad(6.4)
 ```
 
 **Lemma 6.1.** Let H<sub>0</sub> be large (depending on K).
@@ -427,7 +427,7 @@ We always assume that H<sub>0</sub> is so large that L<sub>0</sub> ≥ 10 and H<
 ```
 Since m<sub>n</sub> ≥ m<sub>n−1</sub>+1, it is a disjoint union of cells 𝒞′ of level n+1, its *sub-cells*, which have equal measure. For a cell 𝒞 of level n let
 ```math
-𝒞_*:=\{v\inℂ^N:\ |v-v'|_\infty<r_*2^{-m_{n-1}}\text{ for some }v'\in𝒞\}.\qquad(6.6)
+𝒞_*:=\{v\inℂ^N:\ |v-v'|_\infty< r_*2^{-m_{n-1}}\text{ for some }v'\in𝒞\}.\qquad(6.6)
 ```
 This set is convex, open, invariant under conjugation, and 𝒞′<sub>\*</sub> ⊂ 𝒞<sub>\*</sub> for a sub-cell 𝒞′. Since $`|v'|_\infty\le\sum\kappa_i\le r_*`$ on ℬ<sub>N</sub>, $`𝒞_*\subset\{|v|_\infty<2r_*\}`$, so all results of Section 2 can be used on 𝒞<sub>\*</sub>. Note that the neighbourhood in (6.6) is taken in the sup norm of v, not of t; it is much wider than the cell in the directions with small κ<sub>i</sub>. P(·|𝒞) denotes normalised Lebesgue measure on 𝒞.
 
@@ -477,7 +477,7 @@ Let 𝒞 be a cell of level n ≥ 0 and let $`𝒞=𝒞_n\subset𝒞_{n-1}\subse
 
 (b), (c) Let u ∈ 𝒞′<sub>\*</sub> for some sub-cell 𝒞′ of 𝒞, or u ∈ 𝒞 real; let d ∈ ℂ<sup>N</sup>, |d|<sub>∞</sub> ≤ 1. In both cases u has distance $`<r_*2^{-m_n}\le\frac12r_*2^{-m_{n'}}`$ from 𝒞 ⊂ 𝒞<sub>n′+1</sub> for all n′ < n, hence $`u+\zeta d\in(𝒞_{n'+1})_*`$ for $`|\zeta|<\frac12r_*2^{-m_{n'}}`$. Cauchy's estimate and $`2^{m_{n'}}\le2^{2H_{n'}+1}`$ give
 ```math
-|D\sigma_j^{(n')}(u)[d]|\le\frac{2\cdot2^{m_{n'}}}{r_*}\cdot\frac{2^{-20H_{n'}}}{j}\le\frac{4\cdot2^{-18H_{n'}}}{r_*\,j},\qquad\sum_{n'<n}|D\sigma^{(n')}_j(u)[d]|\le\frac{8\cdot2^{-18H_0}}{r_*\,j}\le\frac1{100j}.
+|D\sigma_j^{(n')}(u)[d]|\le\frac{2\cdot2^{m_{n'}}}{r_*}\cdot\frac{2^{-20H_{n'}}}{j}\le\frac{4\cdot2^{-18H_{n'}}}{r_*\,j},\qquad\sum_{n'< n}|D\sigma^{(n')}_j(u)[d]|\le\frac{8\cdot2^{-18H_0}}{r_*\,j}\le\frac1{100j}.
 ```
 By Lemma 2.1(c), $`2\lambda_jD\lambda_j[d]=D\Lambda_j[d]=d_j+O(\frac1{16})`$, where O(1/16) is a number of modulus ≤ 1/16. With |λ<sub>j</sub>| ≤ 1.01j this gives (b). With |λ<sub>j</sub>| ≥ 0.99j it gives $`|D\omega_j^{(n)}(u)[d]|\le\frac{17/16}{1.98j}+\frac1{100j}\le\frac1j`$ for all u ∈ 𝒞′<sub>\*</sub>. In (c), $`|v-v_0|_\infty\le2\kappa_{\max}2^{-m_n}+r_*2^{-m_n}\le3r_*2^{-m_n}`$, and the segment from v<sub>0</sub> to v lies in the convex set 𝒞′<sub>\*</sub>. So the difference is at most $`3r_*2^{-m_n}\le2^{-2H_n}`$. □
 
@@ -741,7 +741,7 @@ P(G)\ge\limsup_{N\to\infty}P(v^N\in G'_N)\ge1-3\cdot2^{-H_0/8}\ge1-\mu^{1/6000}\
 
 Fix v ∈ G and write V = V<sub>v</sub>, λ<sub>j</sub> = λ<sub>j</sub>(v), ψ<sub>j</sub> = ψ<sub>j</sub>(v); λ<sub>j</sub><sup>N</sup> = λ<sub>j</sub>(v<sup>N</sup>), ψ<sub>j</sub><sup>N</sup> = ψ<sub>j</sub>(v<sup>N</sup>), V<sup>N</sup> = V<sub>v<sup>N</sup></sub>. For the infinitely many N with v<sup>N</sup> ∈ G<sub>N</sub>′ let $`\omega^N=\omega^\infty(v^N)\inℝ^N`$ and u<sup>N</sup> = z<sub>0</sub><sup>N</sup>+h<sup>N</sup> be the objects of Section 9. All components with index > N are put equal to 0, and functions of (θ<sub>1</sub>,…,θ<sub>N</sub>) are regarded as functions on 𝕋<sup>ℕ</sup>. On sequences ζ = (ζ<sub>𝔞</sub>), 𝔞 ∈ ℕ×{±}, we use $`|\zeta|_1=\sum[𝔞]|\zeta_{𝔞}|`$ and the energy norm $`\|\zeta\|_e:=(\sum[𝔞]|\zeta_{𝔞}|^2)^{1/2}\le|\zeta|_1`$.
 
-**10.1 Compactness.** The set {|ζ|<sub>1</sub> ≤ 1} is compact for ‖·‖<sub>e</sub>: it is closed under coordinatewise convergence, and $`\sum_{[𝔞]>j_0}[𝔞]|\zeta_{𝔞}|^2\le j_0^{-1}|\zeta|_1^2`$. By (9.7), |h<sub>k</sub><sup>N</sup>|<sub>1</sub> ≤ 1 for all k ∈ ℤ<sup>(∞)</sup> and
+**10.1 Compactness.** The set {|ζ|<sub>1</sub> ≤ 1} is compact for ‖·‖<sub>e</sub>: it is closed under coordinatewise convergence, and $`\sum_{[𝔞] >j_0}[𝔞]|\zeta_{𝔞}|^2\le j_0^{-1}|\zeta|_1^2`$. By (9.7), |h<sub>k</sub><sup>N</sup>|<sub>1</sub> ≤ 1 for all k ∈ ℤ<sup>(∞)</sup> and
 ```math
 \sum_{k:\,w_\infty(k)>\Lambda}|h^N_k|_1\le\Big(\sum_{k:\,w_\infty(k)>\Lambda}|h^N_k|_1^s\Big)^{1/s}\le\Lambda^{-1/s},\qquad(10.1)
 ```

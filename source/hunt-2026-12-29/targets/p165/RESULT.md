@@ -380,7 +380,7 @@ All integrals below converge absolutely because of the weight:
 *Proof.* The kernel $`\varpi(x)^{1/2}|k(x-y)|\varpi(y)^{-1/2}\le C_0^{1/2}\lambda(1+\lambda|x-y|)^{-\frac m2-2}`$ has $`\sup_x\int dy`$ and $`\sup_y\int dx`$ at most $`2C_0^{1/2}`$. □
 
 **Proposition 8.** *Let p > 1, $`0<\delta\le\frac{\gamma}{1000}`$, $`A_0\ge1`$. There are $`C_*,C_{**},R_0`$, depending only on $`p,\delta,A_0`$, such that the following holds for all dyadic $`R\ge R_0`$, all T > 0 and all pairs of solutions $`u_1,u_2`$ on $`[0,T]\timesℝ`$ with (4.1). Let
-$`\theta\in(0,1]`$, $`D_0\in[\Lambda^{C_*},R]`$, $`\Gamma_0\ge0`$ with $`C_{**}\Gamma_0\le\log D_0`$ and assume that for $`i=1,2`$*
+$`\theta\in(0,1]`$, $`D_0\in[\Lambda^{C_*},R]`$, $`\Gamma_0\ge0`$ with $`C_{**}\Gamma_0\le\log D_0`$ and assume that for* $`i=1,2`$
 ```math
 \int_J\sup_{|x-x_0|\le D_0}|u_i(t,x)|^{p-1}dt\le\Gamma_0\qquad\text{for all intervals }J\subset[0,T],|J|\le\theta,\text{ and all }|x_0|\le2R^2.\qquad(4.6)
 ```

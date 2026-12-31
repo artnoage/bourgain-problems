@@ -13,7 +13,7 @@
 Bourgain (Russian Math. Surveys 59:2 (2004), p. 243, formulas (3.24)–(3.28)) considers
 
 ```math
-H(q,\bar q)=\sum_{j\inℤ}V_j|q_j|^2+\varepsilon\sum_j(\bar q_jq_{j+1}+q_j\bar q_{j+1})+\delta\sum_{j}\prod_{k\in S_j}q_k^{n_k}\bar q_k^{n_k'},\qquad S_j\subset[j-C,j+C],\quad \sum n_k=\sum n'_k,\quad 4\le\sum(n_k+n_k')<C,
+H(q,\bar q)=\sum_{j\inℤ}V_j|q_j|^2+\varepsilon\sum_j(\bar q_jq_{j+1}+q_j\bar q_{j+1})+\delta\sum_{j}\prod_{k\in S_j}q_k^{n_k}\bar q_k^{n_k'},\qquad S_j\subset[j-C,j+C],\quad \sum n_k=\sum n'_k,\quad 4\le\sum(n_k+n_k')< C,
 ```
 
 with (V<sub>j</sub>) i.i.d. He recalls that Fröhlich–Spencer–Wayne constructed tori of full dimension for ε = 0 (no linear hopping) under the condition $`I_j<e^{-|j|^{1+\tau}}`$ on the actions, that Pöschel weakened this to $`I_j<e^{-(\log|j|)^{1+\tau}}`$, and adds: "the problem is apparently open under the assumption of polynomial decay". In 2006 (Illinois J. Math. 50, p. 184) he repeats: "the case of polynomial decay rate remains open".
@@ -318,7 +318,7 @@ Let m<sub>0</sub> ∈ ℕ, $`m_{n+1}=\lceil\frac54m_n\rceil`$ for n ≥ 0, and
 χ<sub>n</sub> will be the lower bound for the divisors, K<sub>n</sub> the cut-off for |l|, ρ<sub>n</sub> the factor by which the y-domain shrinks. We have $`\frac54m_n\le m_{n+1}\le\frac54m_n+1`$, hence
 
 ```math
-m_n-m_0\ge\tfrac n4m_0,\qquad\sum_{k<n}m_k\ge4(m_n-m_0)-4n.\qquad(3.1)
+m_n-m_0\ge\tfrac n4m_0,\qquad\sum_{k< n}m_k\ge4(m_n-m_0)-4n.\qquad(3.1)
 ```
 
 By the first inequality, for given absolute constants C, a > 0 there is m<sub>\*</sub> such that
@@ -389,7 +389,7 @@ H_n=N_n+R_n+Q_n,\qquad N_n=\sum_j\omega_j^{(n)}I_jy_j ,
 a series in θ, y and ξ<sup>(n)</sup>, where R<sub>n</sub> has degree ≤ 1 in y and contains no monomial depending on ξ<sup>(n)</sup> only, and Q<sub>n</sub> contains only monomials of degree ≥ 2 in y. The frequencies have the form
 
 ```math
-\omega_j^{(n)}=v_j+\zeta_j+\sum_{k<n}\eta_j^{(k)},\qquad\eta_j^{(k)}=\sum_\alpha\eta_{j,\alpha}^{(k)}(\xi^{(k)})^\alpha,\qquad\eta^{(k)}_{j,\alpha}=I_j^{-1}(R_k)_{(0,𝐞_j,\alpha)},\qquad(4.1)
+\omega_j^{(n)}=v_j+\zeta_j+\sum_{k< n}\eta_j^{(k)},\qquad\eta_j^{(k)}=\sum_\alpha\eta_{j,\alpha}^{(k)}(\xi^{(k)})^\alpha,\qquad\eta^{(k)}_{j,\alpha}=I_j^{-1}(R_k)_{(0,𝐞_j,\alpha)},\qquad(4.1)
 ```
 
 𝐞<sub>j</sub> the unit vector; functions of ξ<sup>(k)</sup> are regarded as functions of v, or of ξ<sup>(n)</sup> for n ≥ k by the substitution of Lemma 3. Put
@@ -522,7 +522,7 @@ By (4.6), (4.9) and $`\rho_n^{-s}=2^{(m_{n+1}-m_n)/2}\le2^{0.125m_n+0.5}`$, on G
 Multiplying with $`𝟏_{G_n}\le𝟏_{G_{n-1}}`$ and taking expectations, $`𝔼(r_{n+1}𝟏_{G_n})\le2^{-0.11m_n}𝔼(r_n𝟏_{G_{n-1}})`$ for all n ≥ 0. With (3.1) and (H2)
 
 ```math
-𝔼(r_n𝟏_{G_{n-1}})\le2^{-0.11\sum_{k<n}m_k}r_0\le2^{-0.44(m_n-m_0)+0.44n}2^{-0.5m_0}\le2^{-0.43(m_n-m_0)-0.5m_0}=2^{-0.43m_n-0.07m_0}
+𝔼(r_n𝟏_{G_{n-1}})\le2^{-0.11\sum_{k< n}m_k}r_0\le2^{-0.44(m_n-m_0)+0.44n}2^{-0.5m_0}\le2^{-0.43(m_n-m_0)-0.5m_0}=2^{-0.43m_n-0.07m_0}
 ```
 
 (for m<sub>0</sub> ≥ 176, as $`m_n-m_0\ge nm_0/4`$). By (4.7) $`G_{n-1}\setminus G_n=\{v\in G_{n-1}:r_n>2^{-0.4m_n}\}`$ for n ≥ 1, so by Markov's inequality $`ℙ(G_{n-1}\setminus G_n)\le2^{-0.03m_n-0.07m_0}`$. Let G be the intersection of all G<sub>n</sub>, without the points on the boundaries of boxes. Then $`ℙ(B_0\setminus G)\le2^{-0.07m_0}\sum_{n\ge1}2^{-0.03m_n}\le2^{-0.07m_0}`$.
@@ -546,7 +546,7 @@ A^{(n+1)}=(a^{(n)}+A^{(n)}\circ\Phi_n)\circ𝒮_n,\qquad B^{(n+1)}=(P_nb^{(n)}+B
 Composition with 𝒮<sub>n</sub> does not increase |·|<sub>k,σ</sub>, and $`|g\circ\Phi_n|_{k,\sigma_{n+1}}\le|g|_{k,\sigma_n}`$ by (2.7) ($`c_sf_n\le s\delta_n/4`$). By induction
 
 ```math
-|A_k^{(n)}|_{k,\sigma_n},\ |B_k^{(n)}|_{k,\sigma_n}\le\sum_{i<n}f_i\le2^{-0.2m_0}.\qquad(4.10)
+|A_k^{(n)}|_{k,\sigma_n},\ |B_k^{(n)}|_{k,\sigma_n}\le\sum_{i< n}f_i\le2^{-0.2m_0}.\qquad(4.10)
 ```
 
 Let $`𝐊_n(\theta)=\Psi_n(\theta,0)`$. As $`𝒮_n(\theta,0)=(\theta,0)`$, the recursion at y = 0 gives $`A^{(n+1)}(\theta,0)-A^{(n)}(\theta,0)=a^{(n)}(\theta,0)+(A^{(n)}\circ\Phi_n-A^{(n)})(\theta,0)`$, and similarly for B; by (2.8), (2.2) and (4.10) the $`|\cdot|_{k,\sigma_{n+1}}`$-quasi-norms of these differences are $`\le f_n+C\delta_n^{-2}f_n`$, which is summable. Hence $`𝐊_n\to𝐊=(\theta+A,B)`$ uniformly on $`\{|\mathrm{Im}\,\theta_j|\le\frac12\}`$, and (b) holds.

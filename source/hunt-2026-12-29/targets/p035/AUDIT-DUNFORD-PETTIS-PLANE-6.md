@@ -182,7 +182,7 @@ Which estimate is used under which probability:
 
 Notation of Section S. Fix $`(k,i)`$, $`i\ne0`$, and consider $`J`$ with $`i_k=i`$.
 
-**8.1. Lemma S1 without Bessel's inequality.** Let $`\varphi=𝟏_{𝖲_J(p)^c}`$, $`X=\#K_p(J)`$, $`m=𝔼X`$. If $`k\in K_p(J)`$, then $`𝔼[\varphi|i_k]>\nu_2`$. So
+**8.1. Lemma S1 without Bessel's inequality.** Let $`\varphi=𝟏_{𝖲_J(p)^c}`$, $`X=\#K_p(J)`$, $`m=𝔼X`$. If $`k\in K_p(J)`$, then $`𝔼[\varphi|i_k] >\nu_2`$. So
 ```math
 \nu_2m\le\sum_k𝔼[\varphi\,𝟏\{k\in K_p(J)\}]=𝔼[\varphi X]\le(𝔼\varphi)^{1/2}(𝔼X^2)^{1/2}\le\bigl(\nu_3(m+m^2)\bigr)^{1/2}.
 ```

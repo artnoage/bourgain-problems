@@ -102,7 +102,7 @@ Proposition 5.3 is right. The statement that pure point spectrum does not follow
 
 (b) For $`c\le c_1(\varepsilon)`$
 ```math
-\int_If_c\,dE\le\liminf_N\frac1{\log N}\sum_{n\le N}\frac1n|\{E\in I:\log R_E(n)<cn\}|\le\limsup_N\frac1{\log N}\Bigl(|I|\sum_{n<n_0}\frac1n+\varepsilon\sum_{n_0\le n\le N}\frac1n\Bigr)=\varepsilon .
+\int_If_c\,dE\le\liminf_N\frac1{\log N}\sum_{n\le N}\frac1n|\{E\in I:\log R_E(n)< cn\}|\le\limsup_N\frac1{\log N}\Bigl(|I|\sum_{n< n_0}\frac1n+\varepsilon\sum_{n_0\le n\le N}\frac1n\Bigr)=\varepsilon .
 ```
 $`f_c`$ is measurable and non-decreasing in $`c`$, so $`\lim_{c\to0}f_c`$ exists; its integral is $`\le\varepsilon`$ for every $`\varepsilon`$. If $`\limsup\frac1n\log R_E(n)\le0`$, then $`f_c(E)=1`$ for every $`c>0`$. Right.
 (The lower logarithmic density is at least the lower natural density, so the statement is the stronger one of the two.)

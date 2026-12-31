@@ -110,7 +110,7 @@ The difference between `copies/` and `current/` is exactly what was announced, n
 
 - *`verify_vortex_int.py`, helper `inside(low, high, claim)` with pairs (numerator, denominator).* `a*low[1] < low[0]*ka` is a/ka < low[0]/low[1], and `high[0]*kb < b*high[1]` is
   high[0]/high[1] < b/kb. Both directions are right, since all denominators are positive.
-  Mass: ends lo/(PI_DEN*ONE) and hi/(PI_DEN*ONE), right. Ratio: lower end M[m][0]/M[0][1] (lower mass by upper mass of m = 0), upper end M[m][1]/M[0][0], right; M[·][1] contains the tail.
+  Mass: ends lo/(PI_DEN\*ONE) and hi/(PI_DEN\*ONE), right. Ratio: lower end M[m][0]/M[0][1] (lower mass by upper mass of m = 0), upper end M[m][1]/M[0][0], right; M[·][1] contains the tail.
   The new check is equivalent to the old one. Test (`inside_test.py`): 200000 random and boundary cases against exact fractions without a difference; the real values are accepted; for
   each ratio, four wrong claims (shifted, or cutting the enclosure) are rejected.
 - The program was run again: same output except for the time. The mutation tests of the second program were repeated with this version: same result (30 of 30 rejected).

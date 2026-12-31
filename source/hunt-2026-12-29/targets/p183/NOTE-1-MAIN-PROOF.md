@@ -20,7 +20,7 @@ There is an absolute constant $`\lambda_0>0`$ such that the following holds for 
 
 There is no arithmetic condition on λ, and no energy is excluded (E = 0 and the band edges are included).
 
-**Plan.** ν is decomposed into frequency bands Δ<sub>N</sub> ν, $`|k|\approx e^N`$. Section 1: input, contraction, and $`\nu(I)\le\Lambda^C|I|`$ for $`|I|\ge\exp(-\Lambda^{C_3})`$, for any given C<sub>3</sub>. Section 2: Theorem A says that for $`N\ge\Lambda^{C_3}`$ the band N has L<sup>1</sup>-norm at most $`\exp(-N^{c})`$, *provided that the energy of ν is bounded at scales $`\ge\exp(-N^{1/2})`$*. A reverse Hölder inequality turns the L<sup>1</sup>-bounds for the bands into an L<sup>2</sup>-bound with a constant that does not deteriorate, so an induction over the scales closes. Sections 3–5: proof of Theorem A. The word W that acts on ν is stopped when its law has information at least $`b\approx N^{1/32}`$ between the scales $`e^{-j}`$ and $`e^{-j-D}`$ around W. Such a time exists: otherwise the *surplus* (information minus $`2\log\|W\|`$), which is at least $`c_0l_0`$ after $`l_0\approx N^{1/16}`$ letters by (I4), would survive along about $`\Lambda^{12}\log N`$ stopping times down to scales so coarse that there is no room for it. Section 6: density of states.
+**Plan.** ν is decomposed into frequency bands Δ<sub>N</sub> ν, $`|k|\approx e^N`$. Section 1: input, contraction, and $`\nu(I)\le\Lambda^C|I|`$ for $`|I|\ge\exp(-\Lambda^{C_3})`$, for any given C<sub>3</sub>. Section 2: Theorem A says that for $`N\ge\Lambda^{C_3}`$ the band N has L<sup>1</sup>-norm at most $`\exp(-N^{c})`$, *provided that the energy of ν is bounded at scales* $`\ge\exp(-N^{1/2})`$. A reverse Hölder inequality turns the L<sup>1</sup>-bounds for the bands into an L<sup>2</sup>-bound with a constant that does not deteriorate, so an induction over the scales closes. Sections 3–5: proof of Theorem A. The word W that acts on ν is stopped when its law has information at least $`b\approx N^{1/32}`$ between the scales $`e^{-j}`$ and $`e^{-j-D}`$ around W. Such a time exists: otherwise the *surplus* (information minus $`2\log\|W\|`$), which is at least $`c_0l_0`$ after $`l_0\approx N^{1/16}`$ letters by (I4), would survive along about $`\Lambda^{12}\log N`$ stopping times down to scales so coarse that there is no room for it. Section 6: density of states.
 
 ## 1. Setting, input, and first consequences
 
@@ -174,7 +174,7 @@ Since $`f_r(x)=𝔼[\nu(W_T^{-1}B(x,r))/(2r);T<\infty]`$ for x ∈ I (Step 2), w
 
 *Proof.* *Step 1.* Let $`0<r'\le1`$. If $`r'\ge e^{-N_1}`$, then $`f_{r'}\le A_0`$. Let $`r'<e^{-N_1}`$, $`n=\lfloor1/r'\rfloor`$, and let $`\Phi_n(x)=\frac1n\big(\frac{\sin nx}{\sin x}\big)^2=\sum_{|k|<n}(1-\frac{|k|}n)e^{2ikx}`$ be the Fejér kernel. It is ≥ 0, $`\int_{ℙ}\Phi_ndx=\pi`$, and $`\Phi_n\ge cn`$ on $`|x|\le r'`$. So $`f_{r'}\le C\,\Phi_n*\nu`$. Let $`N''=\lceil\log n\rceil\ge N_1`$. Since $`S_{e^{N''}}`$ acts as the identity on the frequencies of Φ<sub>n</sub>, $`\Phi_n*\nu=\Phi_n*S_{e^{N_1}}\nu+\sum_{N_1\le N<N''}\Phi_n*\Delta_N\nu`$. By the kernel bound and Proposition 1.2 $`\|S_{e^{N_1}}\nu\|_\infty\le CA_0`$. Therefore, with an absolute constant C<sub>4</sub>,
 ```math
-\int_{ℙ}(f_{r'}-C_4A_0)_+dx\le C_4\sum_{N_1\le N<N''}b_N .\qquad(2.5)
+\int_{ℙ}(f_{r'}-C_4A_0)_+dx\le C_4\sum_{N_1\le N< N''}b_N .\qquad(2.5)
 ```
 
 *Step 2: induction.* Suppose that $`\mathrm H(R)`$ holds for some integer $`R\ge N_1`$. Let $`r=e^{-R'}`$, $`R\le R'\le R^2/4`$. For $`r'\in[r^3,1]`$ the integers N < N″ in (2.5) are at most $`3R'+1\le R^2`$. So $`\mathrm H(N^{1/2})`$ holds, and Theorem A gives $`b_N\le\exp(-N^{c_5})`$. The assumptions of Proposition 2.1 hold with $`K_0=C_4A_0`$, q = 2 and
@@ -399,7 +399,7 @@ F_\kappa(w)=\max_{s\le l_{\max}}𝔼\Big[\frac{e^{-u(𝒲_s)}}{d(w,y_{𝒲_s^t})
 ```
 We claim $`F_\kappa(w)\le C(U_i+1)M^2𝖬_\kappa(w)`$. Fix s and an integer $`0\le k\le U_i`$, let $`h=𝒲_s^t`$ and let $`Y\sim\nu^t`$ be independent of h; then $`hY\sim\nu^t`$. By (2.1), $`d(Y,x_h)\ge\frac1{32M^2}`$ with conditional probability at least ½ given h, and then $`d(hY,y_h)\le32M^2e^{-u(h)}`$. So for $`\rho\ge\rho_0:=\max(\kappa,e^{-k})`$
 ```math
-P\big(d(w,y_h)\le\rho,\ k\le u(h)<k+1\big)\le2\nu^t(B(w,2\rho+51M^2e^{-k}))\le CM^2\rho\,𝖬_\kappa(w).
+P\big(d(w,y_h)\le\rho,\ k\le u(h)< k+1\big)\le2\nu^t(B(w,2\rho+51M^2e^{-k}))\le CM^2\rho\,𝖬_\kappa(w).
 ```
 On $`\{k\le u(h)<k+1\}`$ the fraction in F<sub>κ</sub> is at most $`Ce^{-k}\max(d(w,y_h),\rho_0)^{-2}`$. Summing over the ranges $`e^{m-1}\rho_0<d(w,y_h)\le e^m\rho_0`$ we get for the part $`k\le u(h)<k+1`$ of the expectation the bound $`\sum_{m\ge0}Ce^{-k}(e^m\rho_0)^{-2}M^2e^m\rho_0𝖬_\kappa(w)\le CM^2𝖬_\kappa(w)`$, since $`e^{-k}\le\rho_0`$. Summation over k proves the claim.
 
@@ -455,7 +455,7 @@ N(E')-N(E)=\tfrac12\sum_{v=\pm1}\int_{E-\lambda v}^{E-\lambda v+h}(F_{E'}*F_E)(s
 
 *Proof.* Let Z<sub>j</sub> be the matrix H<sub>ℓ</sub> minus the diagonal matrix with entries E′ at the sites 1, …, j and E at the sites $`j+1,\dots,\ell`$, and let n<sub>−</sub> denote the number of negative eigenvalues. Then $`n_\ell(E')-n_\ell(E)=\sum_{j=1}^\ell(n_-(Z_j)-n_-(Z_{j-1}))`$. Z<sub>j</sub> and $`Z_{j-1}`$ differ only in the diagonal entry at j. Without the site j, both matrices are the direct sum of $`H_{[1,j-1]}-E'`$ and $`H_{[j+1,\ell]}-E`$, which are invertible. By the additivity of inertia for Schur complements
 ```math
-n_-(Z_j)-n_-(Z_{j-1})=1[\lambda V_j-E'+a_j+a_j'<0]-1[\lambda V_j-E+a_j+a_j'<0]=1[0\le\lambda V_j-E+a_j+a'_j<h],
+n_-(Z_j)-n_-(Z_{j-1})=1[\lambda V_j-E'+a_j+a_j'<0]-1[\lambda V_j-E+a_j+a_j'<0]=1[0\le\lambda V_j-E+a_j+a'_j< h],
 ```
 ```math
 a_j=\langle\delta_{j-1},(E'-H_{[1,j-1]})^{-1}\delta_{j-1}\rangle,\qquad a_j'=\langle\delta_{j+1},(E-H_{[j+1,\ell]})^{-1}\delta_{j+1}\rangle\qquad(a_1=a'_\ell=0).

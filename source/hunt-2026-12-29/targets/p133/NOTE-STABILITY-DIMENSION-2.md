@@ -85,23 +85,22 @@ A map between real Banach spaces is *real-analytic* if near every point f<sub>0<
 **Theorem A.** *There are a closed real subspace Y<sub>0</sub> ⊂ X<sub>N</sub> of codimension exactly N(N−1)+8, numbers r, C > 0 and a real-analytic map $`\Psi:B_r:=\{f\in Y_0:\|f\|_{X_N}<r\}\to X_N`$, $`\|\Psi(f)\|_{X_N}\le C\|f\|_{X_N}^2`$, with the following properties.*
 
 1. *(Solutions.) For f ∈ B<sub>r</sub> the solution v of (0.1) with v(0) = Q+f+Ψ(f) exists for all τ ≥ 0, v ∈ C([0,∞); X<sub>N</sub>), and v(τ) = e<sup>iτ</sup>(Q+η(τ)) with*
-   ```math
-   \|\eta(\tau)\|_{H^N}\le C\|f\|_{X_N},\qquad\|\eta(\tau)\|_{L^\infty}\le C\langle\tau\rangle^{-1}\|f\|_{X_N},\qquad\|e^{-\langle y\rangle/8}\eta(\tau)\|_{H^{N-2}}\le C\langle\tau\rangle^{-\kappa}\|f\|_{X_N}.\qquad(0.7)
-   ```
+
+   $`\displaystyle \|\eta(\tau)\|_{H^N}\le C\|f\|_{X_N},\qquad\|\eta(\tau)\|_{L^\infty}\le C\langle\tau\rangle^{-1}\|f\|_{X_N},\qquad\|e^{-\langle y\rangle/8}\eta(\tau)\|_{H^{N-2}}\le C\langle\tau\rangle^{-\kappa}\|f\|_{X_N}.\qquad(0.7)`$
 2. *(Scattering.) With g := Ωf ∈ 𝔽<sub>N</sub>: $`\|v(\tau)-e^{i\tau}Q-e^{i\tau\Delta}g\|_{H^N}\to0`$ as τ → ∞. Ω is an isomorphism of Y<sub>0</sub> onto 𝔽<sub>N</sub> (it is a wave operator, see Lemma 2.4).*
 3. *(Manifold.) $`ℳ_0:=\{Q+f+\Psi(f):f\in B_r\}`$ is a real-analytic submanifold of X<sub>N</sub> of codimension exactly N(N−1)+8 with the tangent space Y<sub>0</sub> at Q. More precisely, let Z<sub>0</sub> be any complement of Y<sub>0</sub> in X<sub>N</sub>. After a further decrease of r, which depends on Z<sub>0</sub> (parts 1, 2 and 4 remain true), we have ℳ<sub>0</sub> = {Q+f+G(f): f ∈ U} with an open neighbourhood U of 0 in Y<sub>0</sub> and a real-analytic map G: U → Z<sub>0</sub>, G(0) = 0, DG(0) = 0. So for every small f ∈ Y<sub>0</sub> there is exactly one G(f) ∈ Z<sub>0</sub> with Q+f+G(f) ∈ ℳ<sub>0</sub>.*
 4. *(Uniqueness.) There is ε<sub>1</sub> > 0, which does not depend on r, such that the solutions in part 1 are exactly the solutions v ∈ C([0,∞); X<sub>N</sub>) of (0.1) of the form v = e<sup>iτ</sup>(Q+ζ+ϖ+w) with ‖w‖<sub>𝕎</sub> < ε<sub>1</sub> in the norm (6.4), where ζ, ϖ are the functions (6.1) that belong to some g ∈ Ω(B<sub>r</sub>) and to z = z[g], the solution of Lemma 5.2 with z(0) = 𝔗g (Section 6.1). Here g = Ωf.*
 
-Y<sub>0</sub> is explicit (Proposition 4.3): it is the set of all f ∈ X<sub>N</sub> that satisfy the 8 conditions Im ∫fn̄ dy = 0, n ∈ N<sub>0</sub> (the generalised kernel of the linearised operator, Lemma 1.5), and the $`\frac{N(N-1)}2`$ complex conditions h̃<sub>α</sub>(f) = 0, |α| ≤ N−2, where h̃<sub>α</sub>(f)/α! are the coefficients of the Taylor polynomial of degree N−2 at k⃗ = 0 of the function (4.2), a modified distorted Fourier transform of f.
+Y<sub>0</sub> is explicit (Proposition 4.3): it is the set of all f ∈ X<sub>N</sub> that satisfy the 8 conditions Im ∫fn̄ dy = 0, n ∈ N<sub>0</sub> (the generalised kernel of the linearised operator, Lemma 1.5), and the $`\frac{N(N-1)}2`$ complex conditions h̃<sub>α</sub>(f) = 0, |α| ≤ N−2, where h̃<sub>α</sub>(f)/α! are the coefficients of the Taylor polynomial of degree N−2 at $`\vec k=0`$ of the function (4.2), a modified distorted Fourier transform of f.
 
 ### 0.4 The theorem in the variables (t,x)
 
 **Theorem B.** *Let $`ℳ:=𝒞ℳ_0=\{e^{i-i|x|^2/4}(Q+f+\Psi(f)):f\in B_r\}`$, r small. ℳ is a real-analytic submanifold of X<sub>N</sub> of codimension exactly N(N−1)+8, it contains S(−1), and T<sub>S(−1)</sub> ℳ = 𝒞Y<sub>0</sub>. For every u<sub>0</sub> = 𝒞(Q+f+Ψ(f)) ∈ ℳ the solution u of (0.1) with u(−1) = u<sub>0</sub> exists on [−1,0), u ∈ C([−1,0); X<sub>N</sub>), and it blows up at t = 0 in the following sense.*
 
 1. *(Stability up to the blow-up time.) There is z<sup>\*</sup> ∈ 𝒫<sub>N</sub>, $`\|z^*\|_{X_N}\le C\|f\|_{X_N}`$, such that for the solution z ∈ C([−1,0]; X<sub>N</sub>) of (0.1) with z(0) = z<sup>\*</sup>*
-   ```math
-   \|u(t)-S(t)-z(t)\|_{X_{N/2-1}}\le C|t|\,\|f\|_{X_N}\qquad(-1\le t<0).\qquad(0.8)
-   ```
+
+   $`\displaystyle \|u(t)-S(t)-z(t)\|_{X_{N/2-1}}\le C|t|\,\|f\|_{X_N}\qquad(-1\le t<0).\qquad(0.8)`$
+
    *In particular u(t)−S(t) → z<sup>\*</sup> in X<sub>N/2−1</sub> as t → 0<sup>−</sup>, and $`\|u(t)-S(t)\|_{X_{N/2-1}}\le C\|u_0-S(-1)\|_{X_N}`$ for −1 ≤ t < 0.*
 2. *(Rate.) $`\big||t|\,\|\nabla u(t)\|_{L^2}-\|\nabla Q\|_{L^2}\big|\le C|t|`$ for −1 ≤ t < 0.*
 3. *(Concentration of mass.) $`|u(t,x)|^2dx\rightharpoonup\|Q\|_{L^2}^2\,\delta_0+|z^*(x)|^2dx`$ weakly as measures (tested with bounded continuous functions) as t → 0<sup>−</sup>. In particular the blow-up point is x = 0, and the mass concentrated there is ‖Q‖<sub>L<sup>2</sup></sub><sup>2</sup>.*
@@ -111,7 +110,7 @@ Y<sub>0</sub> is explicit (Proposition 4.3): it is the set of all f ∈ X<sub>N<
 
 * **The codimension** is exact for the manifold constructed here (64 for N = 8). The summand 8 comes from the generalised kernel, N(N−1) from the vanishing of z<sup>\*</sup> at the blow-up point to the order N−2. It is not claimed that this codimension is optimal for the blow-up behaviour described in Theorem B; see Section 8.
 * **Relation to the question of Bourgain and Wang.** They wrote [BW, p. 201], for d = 1, 2: "There is no doubt that elaborating the techniques presented here and an appropriate scattering theory should also lead to general stability of solutions of (1.1) nearby R̃, provided we restrict data to appropriate finite codimensional spaces." (R̃ is the pseudo-conformal blow-up solution.) We read "data" as initial data. Then Theorem B is a statement of this type for d = 2: the data are S(−1)+𝒞(f+G(f)), where f runs through a neighbourhood of 0 in the closed subspace Y<sub>0</sub> of finite codimension and G(f) is a correction in a fixed finite-dimensional space. The correction is of second order, it depends analytically on f, and it is uniquely determined by the condition that the datum lies in ℳ. The solution stays close to S in the norm of X<sub>N/2−1</sub> up to the blow-up time, see (0.8).
-* **Radial data.** The construction commutes with rotations. So for radial data the same proof gives a manifold in the space of radial functions in X<sub>N</sub>; its codimension is N+4: in (4.5) only the 4 radial elements iQ, Q<sub>1</sub>, i|y|<sup>2</sup>Q, ρ of N<sub>0</sub> and the N/2 complex conditions belonging to Δ<sup>j</sup> a<sub>f</sub>(0), 0 ≤ j ≤ N/2−1, remain. (For radial f the function h̃<sub>f</sub> in (4.2) is radial, so the Taylor polynomial of degree N−2 of a<sub>f</sub> is a polynomial in |k⃗|<sup>2</sup>. The remaining conditions are independent on radial functions: the surjective map in Step 4 of the proof of Proposition 4.3 commutes with O(2), if the family (h̃<sub>α</sub>(f))<sub>α</sub> is identified with the Taylor polynomial $`\sum_\alpha\tilde h_\alpha(f)\vec k^\alpha/\alpha!`$ of h̃<sub>f</sub>; so by averaging over O(2) it maps the radial functions onto the O(2)-invariant elements of its target.)
+* **Radial data.** The construction commutes with rotations. So for radial data the same proof gives a manifold in the space of radial functions in X<sub>N</sub>; its codimension is N+4: in (4.5) only the 4 radial elements iQ, Q<sub>1</sub>, i|y|<sup>2</sup>Q, ρ of N<sub>0</sub> and the N/2 complex conditions belonging to Δ<sup>j</sup> a<sub>f</sub>(0), 0 ≤ j ≤ N/2−1, remain. (For radial f the function h̃<sub>f</sub> in (4.2) is radial, so the Taylor polynomial of degree N−2 of a<sub>f</sub> is a polynomial in $`|\vec k|^2`$. The remaining conditions are independent on radial functions: the surjective map in Step 4 of the proof of Proposition 4.3 commutes with O(2), if the family (h̃<sub>α</sub>(f))<sub>α</sub> is identified with the Taylor polynomial $`\sum_\alpha\tilde h_\alpha(f)\vec k^\alpha/\alpha!`$ of h̃<sub>f</sub>; so by averaging over O(2) it maps the radial functions onto the O(2)-invariant elements of its target.)
 * **Notation.** C denotes constants that depend only on N and on fixed auxiliary functions. $`\hat f(\xi)=\int e^{-i\xi\cdot y}f(y)dy`$. ∇<sup>b</sup> f is the vector of all derivatives of order b.
 
 ### 0.6 Plan of the proof
@@ -322,13 +321,13 @@ P<sub>0</sub>f = 0 means in particular $`(a,Q)=(a,|y|^2Q)=(a,y_jQ)=0`$ and $`(b,
 
 ### 2.1 Vector notation, weighted spaces
 
-For f: ℝ<sup>2</sup> → ℂ let f⃗ := (f,f̄)<sup>T</sup>. By (1.3) $`\overrightarrow{Af}=-iℋ\vec f`$ with
+For f: ℝ<sup>2</sup> → ℂ let $`\vec f:=(f,\bar f)^T`$. By (1.3) $`\overrightarrow{Af}=-iℋ\vec f`$ with
 
 ```math
 ℋ=ℋ_0+V,\quad ℋ_0=\begin{pmatrix}-\Delta+1&0\\0&\Delta-1\end{pmatrix},\quad V=\begin{pmatrix}-2Q^2&-Q^2\\Q^2&2Q^2\end{pmatrix};\qquad \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\ \sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 ```
 
-We have σ<sub>1</sub>ℋσ<sub>1</sub> = −ℋ, (𝖵f) = −(Vf⃗)<sub>1</sub>, and σ<sub>3</sub>V is real and symmetric. A function Ψ = (ψ<sub>1</sub>,ψ<sub>2</sub>)<sup>T</sup> satisfies (ℋ−ν)Ψ = 0 if and only if p = ψ<sub>1</sub>, q = ψ<sub>2</sub> satisfy (1.8). So Lemma 1.4 says: *ℋ has no eigenvalue in ℂ∖{0} (with eigenfunctions in L<sup>2</sup>), and no threshold resonance at ν = 1*, that is, no solution Ψ ≠ 0 of (ℋ−1)Ψ = 0 with the behaviour at infinity described in Lemma 1.4(ii). (Solutions with ψ<sub>1</sub> ∼ c log|y|, c ≠ 0, are not excluded. They exist, for example Ψ̃<sub>0</sub> in Proposition 2.2, and they do no harm.)
+We have σ<sub>1</sub>ℋσ<sub>1</sub> = −ℋ, $`(𝖵f)=-(V\vec f)_1`$, and σ<sub>3</sub>V is real and symmetric. A function Ψ = (ψ<sub>1</sub>,ψ<sub>2</sub>)<sup>T</sup> satisfies (ℋ−ν)Ψ = 0 if and only if p = ψ<sub>1</sub>, q = ψ<sub>2</sub> satisfy (1.8). So Lemma 1.4 says: *ℋ has no eigenvalue in ℂ∖{0} (with eigenfunctions in L<sup>2</sup>), and no threshold resonance at ν = 1*, that is, no solution Ψ ≠ 0 of (ℋ−1)Ψ = 0 with the behaviour at infinity described in Lemma 1.4(ii). (Solutions with ψ<sub>1</sub> ∼ c log|y|, c ≠ 0, are not excluded. They exist, for example Ψ̃<sub>0</sub> in Proposition 2.2, and they do no harm.)
 
 Fix the weight and the spaces
 
@@ -438,11 +437,11 @@ Since |λ<sub>k</sub>| → ∞ for k → 0 and $`\partial_k\lambda_k=-\frac1{2\p
 \int_0^\infty e^{-2\epsilon\tau}\|\varrho\overrightarrow{U(\tau)f}\|_{L^2}^2d\tau=\frac1{2\pi}\int_{ℝ}\|\varrho(ℋ-\nu-i\epsilon)^{-1}\vec f\|_{L^2}^2d\nu .\qquad(2.9)
 ```
 
-(i) |ν| ≤ ¾. ℋ is a relatively compact perturbation of ℋ<sub>0</sub>, and σ(ℋ<sub>0</sub>) = (−∞,−1]∪[1,∞); so in the complement of this set the spectrum of ℋ in L<sup>2</sup>(ℝ<sup>2</sup>; ℂ<sup>2</sup>) consists of isolated eigenvalues, and by Lemma 1.4 there is none except 0. The generalised kernel of ℋ is the complex span of {n⃗: n ∈ N<sub>0</sub>} (if ℋ<sup>j</sup> F = 0 then also ℋ<sup>j</sup> σ<sub>1</sub>F̅ = 0, and F+σ<sub>1</sub>F̅, i(F−σ<sub>1</sub>F̅) are of the form n⃗). Let $`𝖪:=\{F:\int F\cdot\sigma_3\overline{\vec n}\,dy=0\ \forall n\in N_0\}`$. Since ℋ<sup>\*</sup> = σ<sub>3</sub>ℋσ<sub>3</sub>, 𝖪 is the orthogonal complement of the generalised kernel of ℋ<sup>\*</sup>, and this is the kernel of the Riesz projection of ℋ belonging to the eigenvalue 0. So 𝖪 is closed and invariant, and ℋ restricted to 𝖪 has no spectrum in {|Re z| < 1}; the resolvent on 𝖪 is analytic there, and therefore bounded for |Re z| ≤ ¾, 0 ≤ Im z ≤ 1. Finally f⃗ ∈ 𝖪, because $`\int\vec f\cdot\sigma_3\overline{\vec n}\,dy=2i\,\omega(f,n)=0`$. So the part |ν| ≤ ¾ of (2.9) is ≤ C‖f‖<sub>L<sup>2</sup></sub><sup>2</sup>.
+(i) |ν| ≤ ¾. ℋ is a relatively compact perturbation of ℋ<sub>0</sub>, and σ(ℋ<sub>0</sub>) = (−∞,−1]∪[1,∞); so in the complement of this set the spectrum of ℋ in L<sup>2</sup>(ℝ<sup>2</sup>; ℂ<sup>2</sup>) consists of isolated eigenvalues, and by Lemma 1.4 there is none except 0. The generalised kernel of ℋ is the complex span of $`\{\vec n:n\in N_0\}`$ (if ℋ<sup>j</sup> F = 0 then also ℋ<sup>j</sup> σ<sub>1</sub>F̅ = 0, and F+σ<sub>1</sub>F̅, i(F−σ<sub>1</sub>F̅) are of the form $`\vec n`$). Let $`𝖪:=\{F:\int F\cdot\sigma_3\overline{\vec n}\,dy=0\ \forall n\in N_0\}`$. Since ℋ<sup>\*</sup> = σ<sub>3</sub>ℋσ<sub>3</sub>, 𝖪 is the orthogonal complement of the generalised kernel of ℋ<sup>\*</sup>, and this is the kernel of the Riesz projection of ℋ belonging to the eigenvalue 0. So 𝖪 is closed and invariant, and ℋ restricted to 𝖪 has no spectrum in {|Re z| < 1}; the resolvent on 𝖪 is analytic there, and therefore bounded for |Re z| ≤ ¾, 0 ≤ Im z ≤ 1. Finally $`\vec f\in𝖪`$, because $`\int\vec f\cdot\sigma_3\overline{\vec n}\,dy=2i\,\omega(f,n)=0`$. So the part |ν| ≤ ¾ of (2.9) is ≤ C‖f‖<sub>L<sup>2</sup></sub><sup>2</sup>.
 
 (ii) ν ≥ ¾. For z = ν+iϵ let k ∈ ℂ, k<sup>2</sup> = z−1, Im k > 0, Re k ≥ 0 (the choice with 0 ≤ arg k ≤ π/2), 𝐑<sub>0</sub>(z) = (ℋ<sub>0</sub>−z)<sup>−1</sup>. *Claim:* 1+𝐑<sub>0</sub>(z)V is invertible in 𝔼 and M(z) = (1+𝐑<sub>0</sub>(z)V)<sup>−1</sup> is bounded in 𝔼, uniformly for Re z ≥ ¾, 0 < Im z ≤ 1. The first component of 𝐑<sub>0</sub>(z) has the kernel $`\frac i4H_0^{(1)}(k|x-y|)`$, and (2.2) and the statements after it hold for complex arguments in {0 ≤ arg z ≤ π/2}. So, as in Lemma 2.1, 𝐑<sub>0</sub>(z) has a continuous extension to the closed strip without the point z = 1, its norm tends to 0 as |z| → ∞, and (2.3) (with the branch of the logarithm which is real on (0,∞)) holds for small |k|. If z is in the closed strip, z ∉ [1,∞), and Ψ = −𝐑<sub>0</sub>(z)VΨ, Ψ ∈ 𝔼, then Ψ ∈ L<sup>2</sup>, (ℋ−z)Ψ = 0, so Ψ = 0 by Lemma 1.4; for z ∈ (1,∞) use Proposition 2.2(a). As 𝐑<sub>0</sub>(z)V is compact, 1+𝐑<sub>0</sub>(z)V is invertible. Near z = 1 the formula (2.6) and the argument after it give a uniform bound, since |λ<sub>k</sub>| → ∞ as k → 0. The claim follows by continuity and compactness.
 
-If u = (ℋ−z)<sup>−1</sup>f⃗, then $`u+𝐑_0(z)Vu=𝐑_0(z)\vec f`$, so u = M(z)𝐑<sub>0</sub>(z)f⃗ and $`\|\varrho u\|_{L^2}\le C\|\varrho𝐑_0(z)\vec f\|_{L^2}`$. By (2.9) for ℋ<sub>0</sub> and by the free estimate the part ν ≥ ¾ of (2.9) is ≤ C‖f‖<sub>L<sup>2</sup></sub><sup>2</sup>.
+If $`u=(ℋ-z)^{-1}\vec f`$, then $`u+𝐑_0(z)Vu=𝐑_0(z)\vec f`$, so $`u=M(z)𝐑_0(z)\vec f`$ and $`\|\varrho u\|_{L^2}\le C\|\varrho𝐑_0(z)\vec f\|_{L^2}`$. By (2.9) for ℋ<sub>0</sub> and by the free estimate the part ν ≥ ¾ of (2.9) is ≤ C‖f‖<sub>L<sup>2</sup></sub><sup>2</sup>.
 
 (iii) ν ≤ −¾. Since ℋ is real, σ<sub>1</sub>ℋσ<sub>1</sub> = −ℋ and $`\sigma_1\overline{\vec f}=\vec f`$, we have $`(ℋ-z)^{-1}\vec f=-\sigma_1\overline{(ℋ+\bar z)^{-1}\vec f}`$, and −z̄ = −ν+iϵ. So this part is equal to a part of case (ii). Let ϵ → 0 in (2.9).
 
@@ -466,7 +465,7 @@ If u = (ℋ−z)<sup>−1</sup>f⃗, then $`u+𝐑_0(z)Vu=𝐑_0(z)\vec f`$, so 
 
 ### 2.4 Stationary representation
 
-For k⃗ = kω, k > 0, ω ∈ S<sup>1</sup>, let $`\Psi_\pm(\cdot;\vec k):=M_\pm(k)(e^{i\vec k\cdot y}𝖾_1)\in𝔼`$. Then (ℋ−1−k<sup>2</sup>)Ψ<sub>±</sub> = 0, and since V is real and $`\overline{R_0^-(k)}=R_0^+(k)`$,
+For $`\vec k=k\omega`$, k > 0, ω ∈ S<sup>1</sup>, let $`\Psi_\pm(\cdot;\vec k):=M_\pm(k)(e^{i\vec k\cdot y}𝖾_1)\in𝔼`$. Then (ℋ−1−k<sup>2</sup>)Ψ<sub>±</sub> = 0, and since V is real and $`\overline{R_0^-(k)}=R_0^+(k)`$,
 
 ```math
 \overline{\Psi_-(y;\vec k)}=\Psi_+(y;-\vec k).\qquad(2.11)
@@ -490,13 +489,13 @@ In the following, *c.s.* means σ<sub>1</sub> times the complex conjugate of the
 \overrightarrow{U(\tau)𝒲g-U_0(\tau)g}=-\int_0^\infty e^{-i\tau(1+k^2)}𝐑_0^-(k)V\Upsilon_g(k)\,k\,dk+c.s.\qquad(2.14)
 ```
 
-*For f with ⟨y⟩<sup>2</sup>f ∈ L<sup>2</sup> and almost every k⃗*
+*For f with ⟨y⟩<sup>2</sup>f ∈ L<sup>2</sup> and almost every* $`\vec k`$
 
 ```math
 \widehat{\Omega f}(\vec k)=\int\vec f\cdot\sigma_3\Psi_+(y;-\vec k)\,dy=\hat f(\vec k)-\big[(VM_+(k)𝐑_0^+(k)\vec f\,)_1\big]^\wedge(\vec k),\qquad k=|\vec k| .\qquad(2.15)
 ```
 
-*Proof.* *Step 1: ĝ ∈ C<sub>c</sub><sup>∞</sup>(ℝ<sup>2</sup>∖0).* Let 𝐯(τ) be the integral in (2.13) and $`\vec v:=𝐯+\sigma_1\overline{𝐯}`$. Since ℋ is real and σ<sub>1</sub>ℋσ<sub>1</sub> = −ℋ, i∂<sub>τ</sub> v⃗ = ℋv⃗, and v⃗ has the form (v,v̄). By $`\Upsilon_g=\Phi_g𝖾_1-𝐑_0^-V\Upsilon_g`$ and $`\int e^{-i\tau(1+k^2)}\Phi_gk\,dk=U_0(\tau)g`$, $`\vec v-\overrightarrow{U_0(\tau)g}`$ is the right side of (2.14). F(k) := VΥ<sub>g</sub>(k) is a C<sub>c</sub><sup>∞</sup>-function of k ∈ (0,∞) with values in 𝔼′ ⊂ L<sup>2</sup>, so $`h(s):=\int e^{-is(1+k^2)}F(k)k\,dk`$ and its analogue with ℛ(k)F<sub>2</sub>(k) decay in L<sup>2</sup> faster than any power of s. Moreover
+*Proof.* *Step 1: ĝ ∈ C<sub>c</sub><sup>∞</sup>(ℝ<sup>2</sup>∖0).* Let 𝐯(τ) be the integral in (2.13) and $`\vec v:=𝐯+\sigma_1\overline{𝐯}`$. Since ℋ is real and σ<sub>1</sub>ℋσ<sub>1</sub> = −ℋ, $`i\partial_\tau\vec v=ℋ\vec v`$, and $`\vec v`$ has the form (v,v̄). By $`\Upsilon_g=\Phi_g𝖾_1-𝐑_0^-V\Upsilon_g`$ and $`\int e^{-i\tau(1+k^2)}\Phi_gk\,dk=U_0(\tau)g`$, $`\vec v-\overrightarrow{U_0(\tau)g}`$ is the right side of (2.14). F(k) := VΥ<sub>g</sub>(k) is a C<sub>c</sub><sup>∞</sup>-function of k ∈ (0,∞) with values in 𝔼′ ⊂ L<sup>2</sup>, so $`h(s):=\int e^{-is(1+k^2)}F(k)k\,dk`$ and its analogue with ℛ(k)F<sub>2</sub>(k) decay in L<sup>2</sup> faster than any power of s. Moreover
 
 ```math
 -\int_0^\infty e^{-i\tau(1+k^2)}R_0^-(k)F_1(k)k\,dk=i\int_\tau^\infty U_0(\tau-s)h_1(s)ds .
@@ -651,7 +650,7 @@ because 0 ≤ t ≤ τ+t = s.
 *Step 2: the weight |y|<sup>N</sup> on W<sub>2</sub>.* Let 𝖡 = (2−Δ)<sup>−1</sup>. From $`e^{it(2-\Delta)}=-i𝖡\,\partial_te^{it(2-\Delta)}`$ we get by N/2 integrations by parts
 
 ```math
-W_2(\tau)=\sum_{j<N/2}(i𝖡)^{j+1}\partial_s^jG_2(\tau)+(i𝖡)^{N/2}\int_0^\infty e^{it(2-\Delta)}\partial_s^{N/2}G_2(\tau+t)\,dt .\qquad(3.15)
+W_2(\tau)=\sum_{j< N/2}(i𝖡)^{j+1}\partial_s^jG_2(\tau)+(i𝖡)^{N/2}\int_0^\infty e^{it(2-\Delta)}\partial_s^{N/2}G_2(\tau+t)\,dt .\qquad(3.15)
 ```
 
 𝖡 is bounded in 𝔼′, since its kernel is $`O(e^{-|y-y'|}(1+|\log|y-y'||))`$. So the sum is bounded in 𝔼′ by (3.13). For the last term put $`G(t):=\partial_s^{N/2}G_2(\tau+t)`$ and let |α| = N. y<sup>α</sup> 𝖡<sup>N/2</sup> is a finite sum of operators 𝖡″y<sup>α′</sup>, α′ ≤ α, with Fourier multipliers 𝖡″ that are O(⟨ξ⟩<sup>−N</sup>), and $`e^{it\Delta}ye^{-it\Delta}=y+2it\nabla`$. So $`y^\alpha𝖡^{N/2}e^{it(2-\Delta)}G(t)`$ is a finite sum of terms $`𝖡'e^{it(2-\Delta)}t^cy^\beta G(t)`$ with c, |β| ≤ N and Fourier multipliers 𝖡′ that are bounded in L<sup>2</sup> and do not depend on t. Since $`e^{it(2-\Delta)}=e^{it}U_0(-t)`$, by the last statement of Lemma 2.3 with the weight ϱ<sub>1</sub> = ⟨y⟩<sup>N</sup> ϱ the contribution of the integral to ‖|y|<sup>N</sup> W<sub>2</sub>‖<sub>L<sup>2</sup></sub> is $`\le C\sum\|\varrho_1^{-1}t^cy^\beta G(t)\|_{L^2_tL^2}\le C\|(1+t)^NG(t)\|_{L^2_t𝔼'}\le C`$ by (3.13) (consider first the integral over 0 < t < t<sub>1</sub>, and let t<sub>1</sub> → ∞). This completes the proof of (3.10).
@@ -659,7 +658,7 @@ W_2(\tau)=\sum_{j<N/2}(i𝖡)^{j+1}\partial_s^jG_2(\tau)+(i𝖡)^{N/2}\int_0^\in
 *Step 3: Δ<sup>N/2</sup> ϖ for τ ≥ 1.* From $`\Delta e^{-it\Delta}=i\partial_te^{-it\Delta}`$
 
 ```math
-\Delta^{N/2}W_1(\tau)=\sum_{j<N/2}(-i)^{j+1}\Delta^{\frac N2-1-j}\partial_s^jG_1(\tau)+(-i)^{N/2}\int_0^\infty e^{-it\Delta}\partial_s^{N/2}G_1(\tau+t)\,dt .
+\Delta^{N/2}W_1(\tau)=\sum_{j< N/2}(-i)^{j+1}\Delta^{\frac N2-1-j}\partial_s^jG_1(\tau)+(-i)^{N/2}\int_0^\infty e^{-it\Delta}\partial_s^{N/2}G_1(\tau+t)\,dt .
 ```
 
 The last term is $`\le C\|\partial_s^{N/2}G_1\|_{L^2((\tau,\infty);𝔼')}\le C\tau^{-N}`$ in L<sup>2</sup>, by (2.8) and (3.13) with j = N/2. The sum is ≤ C in 𝔼′ by (3.13), so its L<sup>2</sup>-norm over |y| ≥ ½√τ is $`\le Ce^{-\sqrt\tau/16}`$. The same holds for W<sub>2</sub>: apply Δ<sup>N/2</sup> to (3.15) and use Δ𝖡 = 2𝖡−1; the sum becomes a combination of terms Δ<sup>b</sup> ∂<sub>s</sub><sup>j</sup> G<sub>2</sub>(τ), b+j ≤ N/2−1, and 𝖡<sup>a</sup> ∂<sub>s</sub><sup>j</sup> G<sub>2</sub>(τ), j ≤ N/2−1, and Δ<sup>N/2</sup> 𝖡<sup>N/2</sup> is bounded in L<sup>2</sup>. Hence
@@ -683,7 +682,7 @@ For f with ⟨y⟩<sup>N</sup> f ∈ L<sup>2</sup> and k > 0 the integral $`R_0^
 **Lemma 4.1.** *(a) If f ∈ 𝔽<sub>N</sub>, then there are functions p<sub>i</sub> ∈ 𝔼, 0 ≤ i < N/2, such that for 0 < k < 1*
 
 ```math
-R_0^+(k)f=\sum_{i<N/2}k^{2i}p_i+r(k),\qquad \sum_i\|p_i\|_{𝔼}+\sum_{l\le N}\|k^{l-N}\partial_k^lr\|_{L^2((0,1),k\,dk;𝔼)}\le C\|f\|_{X_N}.
+R_0^+(k)f=\sum_{i< N/2}k^{2i}p_i+r(k),\qquad \sum_i\|p_i\|_{𝔼}+\sum_{l\le N}\|k^{l-N}\partial_k^lr\|_{L^2((0,1),k\,dk;𝔼)}\le C\|f\|_{X_N}.
 ```
 
 *(b) If f ∈ X<sub>N</sub> and k<sub>3</sub> > 0, then $`\sum_{l\le N}\|\partial_k^lR_0^+(k)f\|_{L^2((k_3,\infty),k\,dk;𝔼)}\le C_{k_3}\|f\|_{X_N}`$.*
@@ -704,7 +703,7 @@ For z ≤ 1, $`𝗁^{(l)}(z)=O(z^{N-l}(1+|\log z|))`$ (l ≤ N), so K<sub>l</sub
 
 ### 4.2 An equation for ĝ at low frequencies
 
-There is k<sub>2</sub> ∈ (0,1) such that for k⃗ ∈ ℝ<sup>2</sup>, |k⃗| < k<sub>2</sub>, the function $`\tilde\Psi(\vec k):=\tilde D(|\vec k|^2)^{-1}(e^{i\vec k\cdot y}𝖾_1)\in𝔼`$ is defined (Proposition 2.2(b)), and it is a real-analytic function of the *vector* k⃗ with values in 𝔼. Put
+There is k<sub>2</sub> ∈ (0,1) such that for $`\vec k\inℝ^2`$, $`|\vec k|<k_2`$, the function $`\tilde\Psi(\vec k):=\tilde D(|\vec k|^2)^{-1}(e^{i\vec k\cdot y}𝖾_1)\in𝔼`$ is defined (Proposition 2.2(b)), and it is a real-analytic function of the *vector* $`\vec k`$ with values in 𝔼. Put
 
 ```math
 t(\vec k,\vec k'):=\int e^{-i\vec k\cdot y}(V\tilde\Psi(\vec k'))_1dy ,\qquad t(0,0)=\varphi(\tilde\Psi_0)=t_0\ne0 .
@@ -733,16 +732,16 @@ For f ∈ X<sub>N</sub> and 0 < k < k<sub>2</sub> let $`\Pi_f(y;k):=\frac1{2\pi}
 **Structure of h̃<sub>f</sub>.** Fix real functions φ<sub>α</sub> ∈ C<sub>c</sub><sup>∞</sup>(ℝ<sup>2</sup>), |α| ≤ N−2, with ∫y<sup>β</sup> φ<sub>α</sub> = δ<sub>αβ</sub> for |β| ≤ N−2. For f ∈ X<sub>N</sub> let $`f_0:=\sum_\alpha(\int y^\alpha f)\varphi_\alpha`$, f<sub>1</sub> := f−f<sub>0</sub> ∈ 𝔽<sub>N</sub>. For f<sub>0</sub>, $`\tilde{𝐑}_{f_0}(k)=\tilde{𝐑}(k^2)\vec f_0`$ is an analytic function of k<sup>2</sup>. For f<sub>1</sub> use Lemma 4.1(a), $`\|\Pi_{f_1}\|_{𝒦(𝔼)}\le C\|f_1\|_{X_N}`$ (Lemma 3.1(b)), and the fact that ℛ(k)f̄<sub>1</sub> is an analytic function of k<sup>2</sup> with values in L<sup>2</sup>. Let M̃(s) := VD̃(s)<sup>−1</sup>; this is an analytic function of s = k<sup>2</sup> with values in the bounded operators 𝔼 → 𝔼′. With p<sub>i</sub>, r from Lemma 4.1(a) for f<sub>1</sub> put
 
 ```math
-b_f(k):=\Big(\tilde M(k^2)\Big[\tilde{𝐑}(k^2)\vec f_0+\Big(\sum_{i<N/2}k^{2i}p_i\,,\,-ℛ(k)\bar f_1\Big)^T\Big]\Big)_1,\quad\phi_1(k):=-\big(\tilde M(k^2)(r(k)𝖾_1)\big)_1,\quad\phi_2(k):=\big(\tilde M(k^2)(\Pi_{f_1}(k)𝖾_1)\big)_1 .
+b_f(k):=\Big(\tilde M(k^2)\Big[\tilde{𝐑}(k^2)\vec f_0+\Big(\sum_{i< N/2}k^{2i}p_i\,,\,-ℛ(k)\bar f_1\Big)^T\Big]\Big)_1,\quad\phi_1(k):=-\big(\tilde M(k^2)(r(k)𝖾_1)\big)_1,\quad\phi_2(k):=\big(\tilde M(k^2)(\Pi_{f_1}(k)𝖾_1)\big)_1 .
 ```
 
-b<sub>f</sub> is an analytic function of k<sup>2</sup> with values in 𝔼′, and the Fourier transform of an element of 𝔼′ is analytic for |Im ξ| < ⅛. So $`a_f(\vec k):=\hat f_0(\vec k)-[b_f(k)]^\wedge(\vec k)`$ is analytic near 0, and (4.2) gives for |k⃗| < k<sub>2</sub> (k<sub>2</sub> small)
+b<sub>f</sub> is an analytic function of k<sup>2</sup> with values in 𝔼′, and the Fourier transform of an element of 𝔼′ is analytic for |Im ξ| < ⅛. So $`a_f(\vec k):=\hat f_0(\vec k)-[b_f(k)]^\wedge(\vec k)`$ is analytic near 0, and (4.2) gives for $`|\vec k|<k_2`$ (k<sub>2</sub> small)
 
 ```math
 \tilde h_f(\vec k)=a_f(\vec k)+\hat f_1(\vec k)+\Gamma_1(\vec k)+\lambda_k\Gamma_2(\vec k),\qquad \Gamma_\ell(\vec k)=[\phi_\ell(k)]^\wedge(\vec k),\quad \sum_{l\le N}\|k^{l-N}\partial_k^l\phi_\ell\|_{L^2((0,k_2),k\,dk;𝔼')}\le C\|f\|_{X_N},\qquad(4.4)
 ```
 
-where a<sub>f</sub> is real-analytic, with derivatives bounded by C<sub>α</sub>‖f‖<sub>X<sub>N</sub></sub> on |k⃗| < k<sub>2</sub>, and depends real-linearly on f. (4.4) implies $`\|\phi_\ell(k)\|_{𝔼'}\le Ck^{N-1}\|f\|_{X_N}`$, and $`|\hat f_1(\vec k)|\le Ck^{N-\frac32}\|f\|_{X_N}`$ by the proof of Lemma 3.1(a). So $`\tilde h_f=a_f+o(k^{N-2})`$; in particular the numbers
+where a<sub>f</sub> is real-analytic, with derivatives bounded by C<sub>α</sub>‖f‖<sub>X<sub>N</sub></sub> on $`|\vec k|<k_2`$, and depends real-linearly on f. (4.4) implies $`\|\phi_\ell(k)\|_{𝔼'}\le Ck^{N-1}\|f\|_{X_N}`$, and $`|\hat f_1(\vec k)|\le Ck^{N-\frac32}\|f\|_{X_N}`$ by the proof of Lemma 3.1(a). So $`\tilde h_f=a_f+o(k^{N-2})`$; in particular the numbers
 
 ```math
 \tilde h_\alpha(f):=\partial^\alpha a_f(0)\inℂ,\qquad|\alpha|\le N-2,
@@ -799,7 +798,7 @@ The first term is in 𝒢. The function $`e^{-i\xi\cdot y}-J_0(|\xi||y|)`$ is sm
 *Inversion of 1+𝒮<sub>k</sub>.* On L<sup>2</sup>(S<sup>1</sup>) we have $`\|\partial_k^j𝒮_k\|\le C_jk^{\frac32-j}`$. For small k<sub>3</sub> (1+𝒮<sub>k</sub>)<sup>−1</sup> exists for k < k<sub>3</sub> and its j-th derivative is O(k<sup>−j</sup>). By (G3) F, hence also $`\tilde F:=(1+𝒮_k)^{-1}F=\hat g`$, satisfies $`\sum_{l\le N}\|k^{l-N+1}\partial_k^l\tilde F\|_{L^2(k\,dk;L^2(S^1))}<\infty`$. As the kernel of 𝒮<sub>k</sub> is k<sup>2</sup>λ<sub>k</sub> times a function that is smooth in ω, with ∂<sub>k</sub><sup>j</sup> ∂<sub>ω</sub><sup>m</sup> of it O(k<sup>−j</sup>), and as k<sup>2</sup>λ<sub>k</sub> = k·kλ<sub>k</sub>, (4.6) shows 𝒮<sub>k</sub> F̃ ∈ 𝒢. So
 
 ```math
-\hat g=F-𝒮_k\hat g\in𝖠+𝒢\subset H^N(|\xi|<k_3),\qquad\partial^\alpha\hat g(0)=0\quad(|\alpha|\le N-2).
+\hat g=F-𝒮_k\hat g\in𝖠+𝒢\subset H^N(|\xi|< k_3),\qquad\partial^\alpha\hat g(0)=0\quad(|\alpha|\le N-2).
 ```
 
 *Step 3: "⊃", other frequencies.* For |ξ| ≥ k<sub>3</sub>/2, by (2.15) ĝ = f̂−[ϕ(|ξ|)]<sup>∧</sup>(ξ) with $`\phi(k)=(VM_+(k)𝐑_0^+(k)\vec f)_1`$. By Lemma 4.1(b), Proposition 2.2(c), and $`\|\partial_k^lℛ(k)\bar f\|_{L^2}\le C\langle k\rangle^{-2}`$, $`\sum_{l\le N}\|\partial_k^l\phi\|_{L^2((k_3/2,\infty),k\,dk;𝔼')}\le C`$. As in (G1) $`\hat g\in H^N(|\xi|>\frac{k_3}2)`$. Finally Ω is bounded in H<sup>N</sup> (Lemma 2.4), so ⟨ξ⟩<sup>N</sup> ĝ ∈ L<sup>2</sup>. Altogether g ∈ X<sub>N</sub>, and g ∈ 𝔽<sub>N</sub> by Step 2. All steps give bounds, $`\|g\|_{X_N}\le C\|f\|_{X_N}`$. This proves (4.5) and the last statement of the proposition; Y<sub>0</sub> is closed because the functionals in (4.5) are continuous.
@@ -818,11 +817,11 @@ For f ∈ 𝔼′∩X<sub>N</sub> the decomposition f = f<sub>0</sub>+f<sub>1</s
 
 here we used (−Δ−k<sup>2</sup>)R̃(k<sup>2</sup>) = 1 on 𝔼′, which follows from (2.3). So h̃<sub>f</sub> is analytic near 0 and $`\tilde h_\alpha(f)=\partial^\alpha\tilde h_f(0)`$.
 
-(i) Let f = n ∈ N<sub>0</sub> (N<sub>0</sub> ⊂ 𝔼′). As ℋ<sup>4</sup>n⃗ = 0 and ℋ is symmetric with respect to ∫F·σ<sub>3</sub>G, (4.9) gives $`(1+k^2)^4\tilde h_n(\vec k)=\intℋ^4\vec n\cdot\sigma_3\tilde\Psi(-\vec k)dy=0`$. So h̃<sub>α</sub> = 0 on N<sub>0</sub>, (4.8) gives ω(n,n<sub>0</sub>) = 0 for all n ∈ N<sub>0</sub>, and n<sub>0</sub> = 0 by Lemma 1.5.
+(i) Let f = n ∈ N<sub>0</sub> (N<sub>0</sub> ⊂ 𝔼′). As $`ℋ^4\vec n=0`$ and ℋ is symmetric with respect to ∫F·σ<sub>3</sub>G, (4.9) gives $`(1+k^2)^4\tilde h_n(\vec k)=\intℋ^4\vec n\cdot\sigma_3\tilde\Psi(-\vec k)dy=0`$. So h̃<sub>α</sub> = 0 on N<sub>0</sub>, (4.8) gives ω(n,n<sub>0</sub>) = 0 for all n ∈ N<sub>0</sub>, and n<sub>0</sub> = 0 by Lemma 1.5.
 
-(ii) Let $`\Theta:=\sum_\alpha c_\alpha\partial_{\vec k}^\alpha[\tilde\Psi(-\vec k)]_{\vec k=0}`$. For f ∈ C<sub>c</sub><sup>∞</sup>, (4.8) and (4.9) give $`0=\mathrm{Re}\int(f\Theta_1-\bar f\Theta_2)=\mathrm{Re}\int f(\Theta_1-\overline{\Theta_2})`$. So $`\Theta_1=\overline{\Theta_2}`$. The second component of Ψ̃(k⃗) is ℛ(k)(VΨ̃(k⃗))<sub>2</sub>, so Θ<sub>2</sub>, and therefore Θ, decays exponentially. From $`(ℋ-1)^M\tilde\Psi(-\vec k)=|\vec k|^{2M}\tilde\Psi(-\vec k)`$ we get (ℋ−1)<sup>M</sup> Θ = 0 for 2M > N−2. This equation is elliptic with smooth bounded coefficients, and Θ ∈ L<sup>2</sup>; so Θ ∈ H<sup>m</sup> for all m, and Θ<sup>(j)</sup> := (ℋ−1)<sup>j</sup> Θ ∈ L<sup>2</sup> for j ≤ M. We have Θ<sup>(M)</sup> = 0 and (ℋ−1)Θ<sup>(j)</sup> = Θ<sup>(j+1)</sup>. As ℋ has no eigenvalue 1 (Lemma 1.4(i)), we get one after the other $`\Theta^{(M-1)}=0,\dots,\Theta^{(0)}=\Theta=0`$.
+(ii) Let $`\Theta:=\sum_\alpha c_\alpha\partial_{\vec k}^\alpha[\tilde\Psi(-\vec k)]_{\vec k=0}`$. For f ∈ C<sub>c</sub><sup>∞</sup>, (4.8) and (4.9) give $`0=\mathrm{Re}\int(f\Theta_1-\bar f\Theta_2)=\mathrm{Re}\int f(\Theta_1-\overline{\Theta_2})`$. So $`\Theta_1=\overline{\Theta_2}`$. The second component of $`\tilde\Psi(\vec k)`$ is $`ℛ(k)(V\tilde\Psi(\vec k))_2`$, so Θ<sub>2</sub>, and therefore Θ, decays exponentially. From $`(ℋ-1)^M\tilde\Psi(-\vec k)=|\vec k|^{2M}\tilde\Psi(-\vec k)`$ we get (ℋ−1)<sup>M</sup> Θ = 0 for 2M > N−2. This equation is elliptic with smooth bounded coefficients, and Θ ∈ L<sup>2</sup>; so Θ ∈ H<sup>m</sup> for all m, and Θ<sup>(j)</sup> := (ℋ−1)<sup>j</sup> Θ ∈ L<sup>2</sup> for j ≤ M. We have Θ<sup>(M)</sup> = 0 and (ℋ−1)Θ<sup>(j)</sup> = Θ<sup>(j+1)</sup>. As ℋ has no eigenvalue 1 (Lemma 1.4(i)), we get one after the other $`\Theta^{(M-1)}=0,\dots,\Theta^{(0)}=\Theta=0`$.
 
-(iii) So $`𝒫(\partial_{\vec k})\tilde\Psi|_{\vec k=0}=0`$ for the polynomial 𝒫(p) = ∑<sub>α</sub> c<sub>α</sub>(−p)<sup>α</sup>. For a polynomial 𝒫 and a smooth u, $`[𝒫(\partial)(|\vec k|^{2i}u)](0)=[(\Delta^i𝒫)(\partial)u](0)`$. Therefore $`(\Delta^i𝒫)(\partial)\tilde\Psi|_0=𝒫(\partial)(|\vec k|^{2i}\tilde\Psi)|_0=(ℋ-1)^i\,𝒫(\partial)\tilde\Psi|_0=0`$ for all i ≥ 0. Apply 𝒫(∂<sub>k⃗</sub>) at k⃗ = 0 to $`\tilde D(|\vec k|^2)\tilde\Psi(\vec k)=e^{i\vec k\cdot y}𝖾_1`$, with $`\tilde D(s)=\sum_i\tilde D_is^i`$:
+(iii) So $`𝒫(\partial_{\vec k})\tilde\Psi|_{\vec k=0}=0`$ for the polynomial 𝒫(p) = ∑<sub>α</sub> c<sub>α</sub>(−p)<sup>α</sup>. For a polynomial 𝒫 and a smooth u, $`[𝒫(\partial)(|\vec k|^{2i}u)](0)=[(\Delta^i𝒫)(\partial)u](0)`$. Therefore $`(\Delta^i𝒫)(\partial)\tilde\Psi|_0=𝒫(\partial)(|\vec k|^{2i}\tilde\Psi)|_0=(ℋ-1)^i\,𝒫(\partial)\tilde\Psi|_0=0`$ for all i ≥ 0. Apply $`𝒫(\partial_{\vec k})`$ at $`\vec k=0`$ to $`\tilde D(|\vec k|^2)\tilde\Psi(\vec k)=e^{i\vec k\cdot y}𝖾_1`$, with $`\tilde D(s)=\sum_i\tilde D_is^i`$:
 
 ```math
 𝒫(iy)𝖾_1=\sum_i\tilde D_i\,\big[(\Delta^i𝒫)(\partial)\tilde\Psi\big](0)=0 .

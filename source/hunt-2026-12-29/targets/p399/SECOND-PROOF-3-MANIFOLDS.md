@@ -21,7 +21,7 @@ For $`\chi\in C_c^\infty(\{(y,y')\in S^2\times S^2:y\ne y'\})`$ and 0 < h < 1 le
 **Theorem 1 (fractal uncertainty principle).** There are β > 0 and ρ ∈ (0,1), depending only on Γ, such that
 for all C<sub>1</sub> > 0 and χ as above there is C with
 ```math
-\bigl\|𝟏_{\Lambda(C_1h^\rho)}\,ℬ_\chi(h)\,𝟏_{\Lambda(C_1h^\rho)}\bigr\|_{L^2(S^2)\to L^2(S^2)}\le C\,h^{\beta},\qquad 0<h<1 .
+\bigl\|𝟏_{\Lambda(C_1h^\rho)}\,ℬ_\chi(h)\,𝟏_{\Lambda(C_1h^\rho)}\bigr\|_{L^2(S^2)\to L^2(S^2)}\le C\,h^{\beta},\qquad 0< h<1 .
 ```
 
 **Theorem 2 (the Claim).** For every β′ < β only finitely many resonances of M lie in {Im λ > −β′}.
@@ -400,7 +400,7 @@ $`\sup_{ℝ^2}|g|\le C_r\Xi`$, and for every x<sub>0</sub> ∈ ℝ<sup>2</sup>
 ```
 First, $`\sup_{B(x_0,b_s)}|g|\le e^{-KR_s}`$: for s = J this is our assumption, and for s < J it follows from (4.4) for s+1, since $`R_{s+1}\ge4R_s`$ and $`C_r'\le e^{KR_1}`$ if R<sub>\*</sub><sup>0</sup> is large. Let v be a unit vector and
 ```math
-g_s(z)=(2\pi)^{-2}\int_{|\xi|<R_s}\hat g(\xi)e^{i(x_0+zv)\cdot\xi}d\xi\quad(z\inℂ),
+g_s(z)=(2\pi)^{-2}\int_{|\xi|< R_s}\hat g(\xi)e^{i(x_0+zv)\cdot\xi}d\xi\quad(z\inℂ),
 ```
 an entire function with $`|g_s(z)|\le C_re^{R_s|\mathrm{Im}\,z|}`$ and $`|g_s(t)-g(x_0+tv)|\le C_re^{-KR_s}`$ for real t. So $`|g_s(t)|\le2C_re^{-KR_s}`$ for |t| ≤ b<sub>s</sub>, and $`|g_s|\le C_re^{KR_s}`$ for |Im z| ≤ K. Consider the disc $`\{|z-b_s|<K\}`$ and its slit $`(b_s-K,b_s]\subset[-b_s,b_s]`$ (K ≤ r ≤ 2b<sub>s</sub>). The function
 ```math

@@ -156,7 +156,7 @@ For $`j=1`$ let $`𝒪(p):=\emptyset`$.
 
 **Proposition 5.2.** *Let $`p\in B_j`$, $`p'\in B_{j'}`$ be good for $`(J,\omega)`$, and let*
 ```math
-R\ge\max(|x(p)-x(p')|,D(p),D(p')),\qquad0<R\le\epsilon_2\min(T(p),T(p')).
+R\ge\max(|x(p)-x(p')|,D(p),D(p')),\qquad0< R\le\epsilon_2\min(T(p),T(p')).
 ```
 *Then $`|𝖴(p)-𝖴(p')|\le A_2R`$, $`A_2=12\hat A+31`$.*
 
@@ -223,7 +223,7 @@ Let $`ℰ(\zeta)`$ be the set of the *exceptional scales*, which consists of $`D
 
 *Proof.* Let $`𝒞`$ be the set of all $`p\in\bigcup B_j`$ with $`|x(p)-x_0|<2\rho`$, $`D(p)\le\rho`$, $`T(p)\ge\frac\rho{8K_0}`$; it contains the $`p`$ with (6.3), and it does not depend on $`(J,\omega)`$. If $`𝒞=\emptyset`$, let $`𝒩(x_0,\rho)`$ be the whole probability space. Let $`𝒞\ne\emptyset`$, and let $`j`$ be the largest level of its elements. (For given $`\rho`$ the set of the $`x_0`$ with $`j\ge j_1`$ is open for every $`j_1`$, so $`j`$ is a measurable function of $`x_0`$; this is the reason for the number $`2\rho`$.) By Lemma 3.1(c) for an element of $`𝒞`$ of level $`j`$
 ```math
-d_i(x_0)\ge s_i(x_0)\ge\frac\rho{8K_0\epsilon}-2\rho\ge\frac\rho{10K_0\epsilon}\ge10K_7\rho\qquad(i<j).\qquad(6.4)
+d_i(x_0)\ge s_i(x_0)\ge\frac\rho{8K_0\epsilon}-2\rho\ge\frac\rho{10K_0\epsilon}\ge10K_7\rho\qquad(i< j).\qquad(6.4)
 ```
 If $`𝒞`$ contained a point of a level $`i\le j-2`$, then $`d_{j-1}(x_0)\le2\rho`$, against (6.4). So the elements of $`𝒞`$ have the levels $`j`$ or $`j-1`$.
 

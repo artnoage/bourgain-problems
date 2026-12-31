@@ -34,7 +34,7 @@ S(t,x)=|t|^{-d/2}Q\Big(\frac x{|t|}\Big)\exp\Big(-\frac{i|x|^2}{4|t|}+\frac i{|t
 For integers n ≥ 0 let $`X_n=\{f\in H^n(ℝ^d;ℂ):\langle x\rangle^nf\in L^2\}`$ with the norm $`\sum_{a+b\le n}\||x|^a|\nabla^bf|\|_{L^2}`$, as a real Banach space. Here $`|\nabla^bf|^2=\sum_{l_1,\dots,l_b=1}^d|\partial_{l_1}\cdots\partial_{l_b}f|^2`$, so the norm is invariant under rotations and reflections. It is equivalent to $`\|f\|_{H^n}+\|\langle x\rangle^nf\|_{L^2}`$. 𝒮(ℝ<sup>d</sup>) is dense in every X<sub>n</sub>. Polynomials of degree a times derivatives of order b map $`X_{n+a+b}`$ continuously into X<sub>n</sub>. For n ≥ 2 and $`x_0\inℝ^d`$ let
 
 ```math
-𝒫_n(x_0):=\{f\in X_n:\ \partial^\alpha f(x_0)=0\ \text{ for }|\alpha|<n-\tfrac d2\},\qquad𝒫_n:=𝒫_n(0).
+𝒫_n(x_0):=\{f\in X_n:\ \partial^\alpha f(x_0)=0\ \text{ for }|\alpha|< n-\tfrac d2\},\qquad𝒫_n:=𝒫_n(0).
 ```
 
 So the derivatives of order ≤ n−1 (d = 1) or ≤ n−2 (d = 2) vanish at x<sub>0</sub>. $`𝒫_n(x_0)`$ is a closed subspace of X<sub>n</sub> of real codimension 2n (d = 1), n(n−1) (d = 2); 𝒫<sub>n</sub> is the space of [BW, (1.19)].
@@ -99,24 +99,24 @@ Some letters have more than one meaning; each meaning is given where it is used 
 
 * **(N1)** There are a closed subspace $`Y_0\subset X_M`$ of codimension c, a complement Z<sub>0</sub> of Y<sub>0</sub>, an open neighbourhood U of 0 in Y<sub>0</sub> and a real-analytic map $`G:U\to Z_0`$, G(0) = 0, DG(0) = 0, such that $`ℳ:=\{𝒞(Q+f+G(f)):f\in U\}`$ is the manifold of Theorem B. (Theorem A, part 3.)
 * **(N2)** For u<sub>0</sub> ∈ ℳ the solution u of (1) with $`u(-1)=u_0`$ exists on [−1,0), $`u\in C([-1,0);X_M)`$, and
-  ```math
-  u(t)-S(t)\to z^*\ \text{ in }X_q\ (t\to0^-),\qquad z^*=z^*(u_0)\in𝒫_M .\qquad(7)
-  ```
+
+  $`\displaystyle u(t)-S(t)\to z^*\ \text{ in }X_q\ (t\to0^-),\qquad z^*=z^*(u_0)\in𝒫_M .\qquad(7)`$
+
   The map $`u_0\mapsto z^*(u_0)`$ is a homeomorphism of ℳ onto an open neighbourhood of 0 in 𝒫<sub>M</sub>, and $`z^*(S(-1))=0`$. (Theorem A, part 3, and Theorem B, parts 1 and 4. In the notation of the notes $`u_0=𝒞(Q+f+\Psi(f))`$, f ∈ B<sub>r</sub>; z<sup>\*</sup> is the image of f under an isomorphism of Y<sub>0</sub> onto 𝒫<sub>M</sub>, and $`f=\beta^{-1}(\pi(𝒞^{-1}u_0-Q))`$ with the projection π and the diffeomorphism β in the proof of Theorem A, part 3. So u<sub>0</sub> and z<sup>\*</sup> are continuous functions of each other.)
 * **(N3)** Let u<sub>0</sub> ∈ ℳ and $`\epsilon:=\|z^*(u_0)\|_{X_M}`$. Then $`\sup_{-1\le t<0}\|u(t)-S(t)\|_{X_2}\le C\epsilon`$, and $`\eta=(u-S)^\sharp`$ satisfies
-  ```math
-  \|\eta(\tau)\|_{L^\infty}\le C\epsilon\langle\tau\rangle^{-d/2},\quad\|e^{-|y|/4}\eta(\tau)\|_{L^\infty}\le C\epsilon\langle\tau\rangle^{-\kappa},\quad\kappa=\tfrac M2+\tfrac34\ (d=1),\ \ \kappa=\tfrac M2+\tfrac12\ (d=2).
-  ```
+
+  $`\displaystyle \|\eta(\tau)\|_{L^\infty}\le C\epsilon\langle\tau\rangle^{-d/2},\quad\|e^{-|y|/4}\eta(\tau)\|_{L^\infty}\le C\epsilon\langle\tau\rangle^{-\kappa},\quad\kappa=\tfrac M2+\tfrac34\ (d=1),\ \ \kappa=\tfrac M2+\tfrac12\ (d=2).`$
+
   (Theorem A, part 1, and Theorem B, part 1. The norm of f there is at most Cϵ, because f ↦ z<sup>\*</sup> is the restriction of an isomorphism; so $`\|u_0-S(-1)\|_{X_M}=\|𝒞(f+\Psi(f))\|_{X_M}\le C\epsilon`$, too.)
 * **(N4)** $`U(\tau)=e^{\tau A}`$ is a group of real-linear operators on $`L^2(ℝ^d;ℂ)`$. Let P<sub>0</sub> be the projection onto the generalised kernel N<sub>0</sub> of A which is used in the notes, and $`P_c=1-P_0`$. Then U commutes with P<sub>0</sub>, and for τ ∈ ℝ
-  ```math
-  \|U(\tau)P_c\|_{L^2\to L^2}\le C,\qquad\|U(\tau)P_0\|_{L^2\to L^2}\le C\langle\tau\rangle^3,\qquad\|P_0g\|_{L^2}\le C\int e^{-|y|/2}|g|\,dy .
-  ```
+
+  $`\displaystyle \|U(\tau)P_c\|_{L^2\to L^2}\le C,\qquad\|U(\tau)P_0\|_{L^2\to L^2}\le C\langle\tau\rangle^3,\qquad\|P_0g\|_{L^2}\le C\int e^{-|y|/2}|g|\,dy .`$
+
   (For d = 1: [S1, Lemma 1.1, (2.10) and Proposition 2.3]. By the parts 1, 2 and 4 of this proposition $`U(\tau)P_c=𝒢e^{-i\tau(1+k^2)}ℱ`$, because for f ∈ H<sup>2</sup> the function $`g(\tau)=𝒢[e^{-i\tau(1+k^2)}ℱf]`$ satisfies g<sub>τ</sub> = Ag, $`g(0)=P_cf`$. For d = 2: [S2, Section 1.4] (Lemma 1.5, the decay of ρ stated before (1.11), and (1.12) with the lines after it) and [S2, Lemma 1.6] with m = 0.) Moreover $`Q\le Ce^{-|y|}`$.
 * **(N5)** P<sub>0</sub> = 0 on Y<sub>0</sub> ([S1, (4.8)], [S2, (4.5)]), and N<sub>0</sub> contains the 2d+3 linearly independent functions ([S1, Lemma 1.1], [S2, Lemma 1.5])
-  ```math
-  iQ,\quad iy_lQ,\quad i|y|^2Q,\quad\partial_lQ,\quad Q_1\qquad(1\le l\le d).\qquad(8)
-  ```
+
+  $`\displaystyle iQ,\quad iy_lQ,\quad i|y|^2Q,\quad\partial_lQ,\quad Q_1\qquad(1\le l\le d).\qquad(8)`$
+
   So the real span of these functions has the intersection {0} with Y<sub>0</sub>.
 
 ---
@@ -295,7 +295,7 @@ t':=-1+\frac{\mu^2s}g,\qquad p(t):=\Big(\theta-\frac{|w|^2s}g,\ \frac\mu g,\ 2ws
 
 *(i) t ↦ t′ is an increasing bijection of [−1,T] onto [−1,0], $`|t'|=(\mu^2-4\beta)(T-t)/g`$, and p(−1) = p. If u is a solution of (1) on [−1,0), then $`\tilde u(t):=𝖦_{p(t)}u(t')`$ is the solution of (1) on [−1,T) with $`\tilde u(-1)=𝖦_pu(-1)`$, and every solution on [−1,T) is obtained in this way. For n ≥ 2 we have $`\tilde u\in C([-1,T);X_n)`$ if and only if $`u\in C([-1,0);X_n)`$. The same is true for the closed intervals [−1,0] and [−1,T].*
 
-*(ii) For u = S one gets the solution $`\tilde S_p(t):=𝖦_{p(t)}S(t')`$ with the datum $`𝖦_pS(-1)`$, and with real functions $`\gamma_0(t),\gamma_2(t)`$ and $`\gamma_1(t)\inℝ^d`$*
+*(ii) For u = S one gets the solution $`\tilde S_p(t):=𝖦_{p(t)}S(t')`$ with the datum $`𝖦_pS(-1)`$, and with real functions $`\gamma_0(t),\gamma_2(t)`$ and* $`\gamma_1(t)\inℝ^d`$
 
 ```math
 \tilde S_p(t,x)=\lambda(t)^{-d/2}Q\Big(\frac{x-x(t)}{\lambda(t)}\Big)e^{i(\gamma_0(t)+\gamma_1(t)\cdot x+\gamma_2(t)|x|^2)},\quad\lambda(t)=\frac{T-t}\nu,\quad x(t)=2w(1+t)+a(1+4\beta(1+t)).\qquad(20)
@@ -412,9 +412,9 @@ where $`\tilde z\in C([-1,T];X_M)`$ is the solution of (1) with $`\tilde z(T)=\t
 **Theorem E.** *Let d ∈ {1,2}, let M ≥ 10 be even, and let j ≥ 1 and N ≥ M+2j be integers. There are ε > 0 and an open neighbourhood 𝒱 of S(−1) in X<sub>N</sub> with the following properties.*
 
 1. *The set $`ℬ:=\{u_0\in𝒱:u_0\text{ has the property }𝖡(M,\varepsilon)\}`$ is a C<sup>j</sup> submanifold of X<sub>N</sub> of codimension exactly*
-   ```math
-   2M+1\ \ (d=1),\qquad M(M-1)+1\ \ (d=2).
-   ```
+
+   $`\displaystyle 2M+1\ \ (d=1),\qquad M(M-1)+1\ \ (d=2).`$
+
    *It is the set ℳ<sup>sym</sup> of Theorem D for this 𝒱; in particular the parameters $`T,x_0,\nu,v,\theta`$ in 𝖡(M,ε) are unique and are C<sup>j</sup> functions of u<sub>0</sub> ∈ ℬ.*
 2. *ℬ is locally invariant under the flow of (1) and under the symmetries: if u<sub>0</sub> ∈ ℬ and ũ is the solution with $`\tilde u(-1)=u_0`$, there is δ > 0 such that $`\tilde u(t_1)\inℬ`$ for $`|t_1+1|<\delta`$ and $`𝖦_{p'}u_0\inℬ`$ for $`|p'-p_0|<\delta`$. If 𝒱 is an open ball in X<sub>N</sub> with the centre S(−1), then ℬ is invariant under the maps $`u_0\mapsto u_0(R^{-1}\,\cdot\,)`$, R ∈ O(d).* (*𝒱 may be replaced by every smaller open neighbourhood of S(−1), so it can be chosen as an open ball.*)
 
@@ -462,7 +462,7 @@ and for $`t_1\le t\le T`$, with $`s:=t-t_1`$ and $`g:=1+4\beta s`$, let p(t) be 
 
 **Theorem F.** *Let d ∈ {1,2}, let M ≥ 10 be even, and b = κ−1 as in Theorem C.*
 
-*(a) For every $`z^*\in𝒫_M`$ there is a solution of Bourgain–Wang type with the regular part z<sup>\*</sup>, and two such solutions agree on the intersection of their intervals. If $`\|z^*\|_{X_M}<R`$, this solution u exists on [−δ,0) with $`\delta=\delta(R)>0`$, it is in $`C([-\delta,0);X_M)`$, and with $`z=z[z^*]`$*
+*(a) For every $`z^*\in𝒫_M`$ there is a solution of Bourgain–Wang type with the regular part z<sup>\*</sup>, and two such solutions agree on the intersection of their intervals. If $`\|z^*\|_{X_M}<R`$, this solution u exists on [−δ,0) with $`\delta=\delta(R)>0`$, it is in $`C([-\delta,0);X_M)`$, and with* $`z=z[z^*]`$
 
 ```math
 \|u(t)-S(t)-z(t)\|_{L^2}\le C(R)|t|^b,\qquad\|u(t)-S(t)-z(t)\|_{X_2}\le C(R)\qquad(-\delta\le t<0).\qquad(27)
@@ -498,7 +498,7 @@ Let $`𝒫_M^R:=\{z^*\in𝒫_M:\|z^*\|_{X_M}<R\}`$. In this subsection M ≥ 8.
 
 **Proposition 6.** *For every R > 0 there are $`\delta_0=\delta_0(R)\in(0,\frac12]`$ and C(R) such that the following holds for every $`\delta\in(0,\delta_0]`$, with $`\tau_0:=\frac1\delta-1\ (\ge1)`$.*
 
-*(i) For $`z^*\in𝒫_M^R`$ there is a solution $`u=u[z^*]\in C([-\delta,0);X_M)`$ of (1) with $`u(t)-S(t)\to z^*`$ in X<sub>q</sub> for t → 0<sup>−</sup>, $`\|u(t)-S(t)\|_{X_2}\le C(R)`$ for −δ ≤ t < 0, and with $`\eta=(u-S)^\sharp`$*
+*(i) For $`z^*\in𝒫_M^R`$ there is a solution $`u=u[z^*]\in C([-\delta,0);X_M)`$ of (1) with $`u(t)-S(t)\to z^*`$ in X<sub>q</sub> for t → 0<sup>−</sup>, $`\|u(t)-S(t)\|_{X_2}\le C(R)`$ for −δ ≤ t < 0, and with* $`\eta=(u-S)^\sharp`$
 
 ```math
 \|\eta(\tau)\|_{L^\infty}\le C(R)\langle\tau\rangle^{-d/2},\qquad\|e^{-|y|/4}\eta(\tau)\|_{L^\infty}\le C(R)\langle\tau\rangle^{-\kappa}\qquad(\tau\ge\tau_0).\qquad(29)
@@ -559,9 +559,9 @@ By (31), [S1, (2.13) and Lemma 2.5(c)] the first term is $`\le C(R)\langle\tau_0
 * *Terms of 𝖲<sub>2</sub>.* They are $`Qa_1a_2`$ (with complex conjugates in some places), $`a_1\in\{w_c,n\}`$, $`a_2\in\{U𝒲g,\zeta_r,w_c,n\}`$, and belong to 𝖲<sub>a</sub>. We have $`\|𝖾a_1\|_{H^M}\le CT^{-\kappa_1}\|w\|`$, and [S2, (6.10)] for a<sub>2</sub>. So $`\|𝖾^{-1}Qa_1a_2\|_{H^M}\le C\|𝖾a_1\|_{H^M}\|𝖾a_2\|_{H^M}`$ has in $`L^2((\tau,\infty))`$ the norm $`\le C(K)\|w\|T^{-\kappa_1-\frac M2}`$, and $`\kappa_1+\frac M2=\frac{3M}2-3\ge M+1`$. Moreover $`\||y|^MQa_1a_2\|_{L^2}+|P_0(Qa_1a_2)|\le C\|𝖾a_1\|_{L^\infty}\|𝖾a_2\|_{L^\infty}\le C(K)\|w\|T^{-\kappa_1-\kappa}`$, and $`\kappa_1+\kappa=\frac{3M}2-\frac52\ge M+\frac32`$.
 * *Terms of 𝖲<sub>3</sub> with n.* They belong to 𝖲<sub>a</sub>, and as in step (3) there $`\|𝖾^{-1}nu_1u_2\|_{H^M}\le C|n|\,\|𝖾u_1\|_{H^M}\|𝖾u_2\|_{H^M}\le C(K)\|w\|T^{-\kappa_1-M}`$. Since κ<sub>1</sub> ≥ 5, all conditions hold with the additional factor $`T^{-1/2}`$.
 * *Terms of 𝖲<sub>3</sub> with w<sub>c</sub> and without n.* These are $`w_cu_1u_2`$, $`u_i\in\{\zeta,\varpi,w_c\}`$; they belong to 𝖲<sub>b</sub>, and we have to show $`\|w_cu_1u_2\|_{H^M}\le C(K)\|w\|T^{-M-2}`$. If one of the u<sub>i</sub> is ϖ or w<sub>c</sub>, then the norm is $`\le C(K)\|w_c\|_{H^M}T^{-\frac M2}\le C(K)\|w\|T^{-M-\frac12-\frac M2}`$, because H<sup>M</sup> is an algebra. For w<sub>c</sub> ζζ consider $`\nabla^{b_1}w_c\nabla^{b_2}\zeta\nabla^{b_3}\zeta`$ with $`b_1+b_2+b_3\le M`$, $`b_2\ge b_3`$. By [S2, (5.5)] $`|\nabla^b\zeta|\le C(K)\lambda`$ for b ≤ M−2. So if $`b_2\le M-2`$, the L<sup>2</sup>-norm is $`\le C(K)\lambda^2\|w_c\|_{H^M}\le C(K)\|w\|T^{-M-\frac52}`$. If $`b_2\ge M-1`$, then $`b_1,b_3\le1`$, and by (5.5) $`|\nabla^{b_2}\zeta|\le C(K)\lambda\langle\lambda y\rangle^2+R_{b_2}`$, $`\|R_{b_2}\|_{L^2}\le C(K)\lambda^{M-1}`$. The term with $`R_{b_2}`$ is $`\le C\|w_c\|_{H^M}\cdot C(K)\lambda\cdot\lambda^{M-1}`$ in L<sup>2</sup>. The other one is $`\le C(K)\lambda^2\|\langle\lambda y\rangle^2\nabla^{b_1}w_c\|_{L^2}`$. By Hölder's inequality $`\||y|^pw_c\|_{L^2}\le\|w_c\|_{L^2}^{1-p/M}\||y|^Mw_c\|_{L^2}^{p/M}\le\|w\|T^{p-M-\frac12}`$ for 0 ≤ p ≤ M, and an integration by parts gives
-  ```math
-  \||y|^2\nabla w_c\|_{L^2}^2\le2\||y|^4w_c\|_{L^2}\|\Delta w_c\|_{L^2}+16\||y|w_c\|_{L^2}^2\le C\|w\|^2T^{4-2M-1} .
-  ```
+
+  $`\displaystyle \||y|^2\nabla w_c\|_{L^2}^2\le2\||y|^4w_c\|_{L^2}\|\Delta w_c\|_{L^2}+16\||y|w_c\|_{L^2}^2\le C\|w\|^2T^{4-2M-1} .`$
+
   So $`\|\langle\lambda y\rangle^2\nabla^{b_1}w_c\|_{L^2}\le C\|w\|T^{-M-\frac12}`$, and this term is $`\le C(K)\|w\|T^{-M-\frac52}`$, too. For the weighted norm put the weight on w<sub>c</sub>: $`\||y|^Mw_cu_1u_2\|_{L^2}\le C(K)\|w\|T^{-\frac12-2}`$. Finally $`|P_0(w_cu_1u_2)|\le C\|w_c\|_{L^2}\|𝖾u_1\|_{L^\infty}\|𝖾u_2\|_{L^2}\le C(K)\|w\|T^{-M-\frac12-M}`$.
 
 *Step 4: the solution.* Let $`𝔗:𝔽_M\to𝒫_M`$ be the isomorphism [S2, (5.4)], and $`g:=𝔗^{-1}z^*`$, $`z:=z[z^*]`$ for $`z^*\in𝒫_M^R`$. By Steps 2 and 3 there is $`K_1=K_1(R)\ge1`$ with $`\|ℐ[𝖲[g,z,0]]\|_{𝕎_{\tau_0}}\le K_1`$, and for small δ the map $`w\mapstoℐ[𝖲[g,z,w]]`$ has a derivative with norm ≤ ½ in the ball $`\|w\|_{𝕎_{\tau_0}}<3K_1`$. It maps the ball $`\|w\|_{𝕎_{\tau_0}}\le2K_1`$ into itself. So it has exactly one fixed point $`w=w[z^*]`$ in this ball, and no other fixed point with $`\|w\|_{𝕎_{\tau_0}}<3K_1`$. By the implicit function theorem w[z<sup>\*</sup>] is a real-analytic function of $`z^*\in𝒫_M^R`$. With $`𝖩(g,z,w):=ℐ[𝖲[g,z,w]]`$ its derivative is $`(1-\partial_w𝖩)^{-1}\big(\partial_g𝖩\,𝔗^{-1}+\partial_z𝖩\,Dz[z^*]\big)`$, and this is ≤ C(R).

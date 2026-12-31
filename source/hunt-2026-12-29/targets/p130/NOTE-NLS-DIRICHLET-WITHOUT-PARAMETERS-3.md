@@ -151,7 +151,7 @@ and $`\dot m=0`$, $`\dot\theta_*=\partial_mF`$. So $`s_i`$ and $`u_i\bar u_{-i}`
 *(b) Let $`\Lambda\ne\emptyset`$, $`0\le\sigma\le1`$, $`Q\ge1`$, $`\#\Lambda\,(10^5/Q)^s\le\frac12`$. For every $`v\in B`$ let $`g=g(I,s,m)`$ be a holomorphic function of the numbers $`I_j`$, $`j\in\Lambda_+`$, of $`s`$ and of $`m`$ on the polydisc*
 
 ```math
-𝒫_Q(v):\quad|I_j-2J_j(v)|<2Q𝔲_j\ (j\in\Lambda_+),\quad|s_i|<p_i\ (i\in S),\quad|m-m^\circ(v)|<𝔲_*,
+𝒫_Q(v):\quad|I_j-2J_j(v)|<2Q𝔲_j\ (j\in\Lambda_+),\quad|s_i|< p_i\ (i\in S),\quad|m-m^\circ(v)|<𝔲_*,
 ```
 
 *and assume that there with a number* $`D\geq0`$

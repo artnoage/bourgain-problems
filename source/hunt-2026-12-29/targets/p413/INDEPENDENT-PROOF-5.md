@@ -44,7 +44,7 @@ because for almost all $`y`$ (Sard) the preimages in the region where $`c`$ is $
 
 *Small neighbourhoods.* We need the following fact (for sets in the plane see [BK, (sa4)]); $`B_t`$ is the open ball of radius $`t`$ around $`0`$.
 ```math
-\textit{If }Z\subset[-2,3]^3\textit{ is simple and has no interior points, then }|Z+B_t|\le Bt\ \ (0<t<1).\qquad(7.2)
+\textit{If }Z\subset[-2,3]^3\textit{ is simple and has no interior points, then }|Z+B_t|\le Bt\ \ (0< t<1).\qquad(7.2)
 ```
 *Proof.* We show by induction on $`d\le3`$ that a simple set $`Z\subset[-2,3]^d`$ without interior points meets at most $`Bt^{1-d}`$ closed cubes of the grid $`tℤ^d`$. For $`d=1`$, $`Z`$ has at most $`B`$ points. Let $`d\ge2`$. A cube which meets $`Z`$ contains one of the at most $`B`$ components of $`Z`$, or a face of it meets $`Z`$. The faces lie in $`\le C/t`$ hyperplanes $`\{x_a=tj\}`$. For each $`a`$ the set of all $`u`$ for which $`Z\cap\{x_a=u\}`$ has interior points in the hyperplane is simple, and it is a null set by Fubini; so it has at most $`B`$ points. In these hyperplanes we have $`\le Ct^{1-d}`$ faces, in each of the others $`\le Bt^{2-d}`$ faces meet $`Z`$ by the induction hypothesis. $`\square`$
 

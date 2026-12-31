@@ -18,7 +18,7 @@
 
 **Theorem C (decay of the correlations, on average).** Assume ∞ ∉ Λ and let μ be the Patterson–Sullivan measure of Γ on Λ ⊂ ℂ, i.e. the probability measure with (3.6). For every δ<sub>0</sub> ∈ (0,1) there is $`\varepsilon_0=\varepsilon_0(\delta_0)>0`$ such that for every group with δ<sub>Γ</sub> ≥ δ<sub>0</sub> and all c<sub>1</sub> ∈ (0,1], C<sub>a</sub> ≥ 1 there is $`C=C(\Gamma,\delta_0,c_1,C_a)`$ with
 ```math
-\int_\Lambda\Big|\int_\Lambda\Big|\frac{x+u-y}{x'+u-y}\Big|^{2i/h}a(x,y)\overline{a(x',y)}\,d\mu(y)\Big|^2d\mu(x')\le C\,h^{\varepsilon_0}\qquad(0<h<1,\ x\in\Lambda,\ u\inℂ,\ |u|\le1)\qquad(0.1)
+\int_\Lambda\Big|\int_\Lambda\Big|\frac{x+u-y}{x'+u-y}\Big|^{2i/h}a(x,y)\overline{a(x',y)}\,d\mu(y)\Big|^2d\mu(x')\le C\,h^{\varepsilon_0}\qquad(0< h<1,\ x\in\Lambda,\ u\inℂ,\ |u|\le1)\qquad(0.1)
 ```
 for every Borel function a on Λ×Λ with |a| ≤ C<sub>a</sub>, $`|a(x,y)-a(x,y')|\le C_a|y-y'|`$ and a(x,y) = 0 whenever $`|x+u-y|<2c_1`$.
 
@@ -365,7 +365,7 @@ For 1 ≤ j ≤ n let 𝒴<sub>j</sub> be the set of all $`Y_j=(g_j,\dots,g_n,z,
 ```
 By Lemma 3.2(a), z<sub>i</sub>, z̃<sub>i</sub> are within Cτ of x<sub>g<sub>i</sub></sub> for i ≤ n; so by (3.7) the law of z<sub>j</sub> under ℚ<sub>j</sub> gives mass $`\le Cr^{\delta_0}`$ to discs of radius r ∈ [τ,1]. By (3.1)
 ```math
-\Theta_j=\langle c_{g_j}\rangle+\Theta_{j+1}-\langle(z_{j+1}-p_{g_j})(\tilde z_{j+1}-p_{g_j})\rangle=\langle c_{g_j}\rangle+\Theta_{j+1}-2\langle z_{j+1}-p_{g_j}\rangle+O(\tau)\qquad(j<n).\qquad(4.12)
+\Theta_j=\langle c_{g_j}\rangle+\Theta_{j+1}-\langle(z_{j+1}-p_{g_j})(\tilde z_{j+1}-p_{g_j})\rangle=\langle c_{g_j}\rangle+\Theta_{j+1}-2\langle z_{j+1}-p_{g_j}\rangle+O(\tau)\qquad(j< n).\qquad(4.12)
 ```
 
 *Property (𝐏<sub>j</sub>) for 1 ≤ j ≤ n:* there are a Υ-tame M<sub>j</sub> with pole P<sub>j</sub> ∈ B(0,C), β<sub>j</sub> ∈ ℝ/πℤ with $`\|\beta_j-\frac\pi2\|\le\Upsilon\tau^{0.35}`$, and a set $`𝒴_j^\ast\subset𝒴_j`$ with $`ℚ_j(𝒴_j^\ast)\ge\Upsilon^{-1}`$ such that for all $`Y_j\in𝒴_j^\ast`$

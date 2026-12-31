@@ -215,14 +215,14 @@ I regard as most critical (i) the main nonlinear estimate (6.2), because it deci
 
 ### 6.1 The estimate (6.2), by traces at k = 0
 
-For T ≥ 1 let |||h|||_T := ‖h‖_{X_N} + Σ_{j<N} T^{(N−j)/2−1/4} |∂^jh(0)|. All constants depend on N only (in the local decay also on c₀ and C_K).
+For T ≥ 1 let |||h|||\_T := ‖h‖\_{X_N} + Σ_{j<N} T^{(N−j)/2−1/4} |∂^jh(0)|. All constants depend on N only (in the local decay also on c₀ and C_K).
 
-**(E) ‖h‖_{B_T} and |||h|||_T are equivalent, uniformly in T.**
-"‖h‖_{B_T} ≥ c|||h|||_T": ω_T^{−1} ≥ ⟨k⟩ gives the first term. On I = [0, T^{−1/2}] one has ω_T^{−1} ≥ (T/2)^{1/2}. With g = ∂^jh and |g(0)| ≤ |I|^{−1/2}‖g‖_{L²(I)} + |I|^{1/2}‖g′‖_{L²(I)} one gets |∂^jh(0)| ≤ CT^{1/4−(N−j)/2}‖h‖_{B_T}.
-"‖h‖_{B_T} ≤ C|||h|||_T": write h = Σ_{j<N} ∂^jh(0)k^jχ₁/j! + h^♭. The flat part satisfies ‖h^♭‖_{B_T} ≤ C‖h‖_{X_N} by Hardy. For b ≤ j, ∫_{|k|≤2}(k²+1/T)^{−(N−b)}k^{2(j−b)}dk ≤ CT^{N−j−1/2}; for b > j the function ∂^b(k^jχ₁) lives on 1 ≤ |k| ≤ 2 and gives O(1). So ‖k^jχ₁‖_{B_T} ≤ CT^{(N−j)/2−1/4}.
+**(E) ‖h‖\_{B_T} and |||h|||\_T are equivalent, uniformly in T.**
+"‖h‖\_{B_T} ≥ c|||h|||\_T": ω_T^{−1} ≥ ⟨k⟩ gives the first term. On I = [0, T^{−1/2}] one has ω_T^{−1} ≥ (T/2)^{1/2}. With g = ∂^jh and |g(0)| ≤ |I|^{−1/2}‖g‖\_{L²(I)} + |I|^{1/2}‖g′‖\_{L²(I)} one gets |∂^jh(0)| ≤ CT^{1/4−(N−j)/2}‖h‖\_{B_T}.
+"‖h‖\_{B_T} ≤ C|||h|||\_T": write h = Σ_{j<N} ∂^jh(0)k^jχ₁/j! + h^♭. The flat part satisfies ‖h^♭‖\_{B_T} ≤ C‖h‖\_{X_N} by Hardy. For b ≤ j, ∫\_{|k|≤2}(k²+1/T)^{−(N−b)}k^{2(j−b)}dk ≤ CT^{N−j−1/2}; for b > j the function ∂^b(k^jχ₁) lives on 1 ≤ |k| ≤ 2 and gives O(1). So ‖k^jχ₁‖\_{B_T} ≤ CT^{(N−j)/2−1/4}.
 Hence (B1) up to a constant, (B2) and (B4).
 
-**(B5).** Let |s| ≤ 1/T. The part ‖·‖_{X_N} is clear. For the traces let m = ⌈(N−j)/2⌉ and e^{−iu} = Σ_{i<m}(−iu)^i/i! + ρ_m(u), |ρ_m(u)| ≤ C|u|^m min(1, 1/|u|), and insert u = sξ² in ∂^j(e^{is∂²}h)(0) = (1/2π)∫(iξ)^je^{−isξ²}ĥ(ξ)dξ. The terms with i < m give at most CT^{−i}|∂^{j+2i}h(0)| with j + 2i ≤ N − 1, which is admissible. The remainder is at most C|s|^m∫|ξ|^{j+2m}min(1, (|s|ξ²)^{−1})|ĥ|dξ. If j + 2m = N, this is C|s|^{m−1/4}‖∂^Nh‖; if j + 2m = N + 1, it is C|s|^{m−3/4}‖∂^Nh‖. In both cases the power is |s|^{(N−j)/2−1/4} ≤ T^{−(N−j)/2+1/4}.
+**(B5).** Let |s| ≤ 1/T. The part ‖·‖\_{X_N} is clear. For the traces let m = ⌈(N−j)/2⌉ and e^{−iu} = Σ_{i<m}(−iu)^i/i! + ρ_m(u), |ρ_m(u)| ≤ C|u|^m min(1, 1/|u|), and insert u = sξ² in ∂^j(e^{is∂²}h)(0) = (1/2π)∫(iξ)^je^{−isξ²}ĥ(ξ)dξ. The terms with i < m give at most CT^{−i}|∂^{j+2i}h(0)| with j + 2i ≤ N − 1, which is admissible. The remainder is at most C|s|^m∫|ξ|^{j+2m}min(1, (|s|ξ²)^{−1})|ĥ|dξ. If j + 2m = N, this is C|s|^{m−1/4}‖∂^Nh‖; if j + 2m = N + 1, it is C|s|^{m−3/4}‖∂^Nh‖. In both cases the power is |s|^{(N−j)/2−1/4} ≤ T^{−(N−j)/2+1/4}.
 
 **(B6).** ãu₁···u₅ vanishes near 0, so by (E) only its X_N norm matters. If no derivative falls on ã, use the algebra X_N. Let i ≥ 1 derivatives fall on ã and b_j on u_j, and let b = i + b₁ + ... + b₅ ≤ N. The support is 1/(2τ) ≤ k ≤ 1/τ, ã^{(i)} = O(τ^i), and by Taylor's formula |∂^{b_j}u_j| ≤ CT^{−(N−b_j)/2+1/4}|||u_j|||_T there. The total exponent, with T^{−1/2} from the length of the interval, is (i+b)/2 − 5N/2 + 3/4 < 0.
 
@@ -247,7 +247,7 @@ This replaces the Hilbert-Schmidt argument in Proposition 4.3(d). It uses parts 
 
 *Step 3.* 𝖣𝖣\* ≥ 1, so (𝖣\*)³: H³ → L² is injective with closed range (ker 𝖣³)^⊥ = {Q, yQ, y²Q}^⊥. So a = (𝖣\*)³α with a real function α ∈ H³.
 
-*Step 4.* Let g_{σ,k} := 𝖣³b_k. It is bounded, has parity −σ and satisfies 𝒯g = (1+k²)²g by (3.8). It is not 0 for k ≠ 0: otherwise b_k = (c₀+c₁y+c₂y²)Q, then (3.11) gives b_k = 0 and a_k = 0, which is false. For real α ∈ H³ the map U_σ[α] := `F`_σ[(𝖣\*)³α] is bounded into L²(dk), it is ⟨α, g_{σ,k}⟩ for α ∈ C_c^∞, and U_σ[α] = `F`_σ[a] = 0 for our α.
+*Step 4.* Let g_{σ,k} := 𝖣³b_k. It is bounded, has parity −σ and satisfies 𝒯g = (1+k²)²g by (3.8). It is not 0 for k ≠ 0: otherwise b_k = (c₀+c₁y+c₂y²)Q, then (3.11) gives b_k = 0 and a_k = 0, which is false. For real α ∈ H³ the map U_σ[α] := `F`\_σ[(𝖣\*)³α] is bounded into L²(dk), it is ⟨α, g_{σ,k}⟩ for α ∈ C_c^∞, and U_σ[α] = `F`\_σ[a] = 0 for our α.
 
 *Step 5.* 𝒯 ≥ 1 is self-adjoint and has no eigenvalue: E ≤ 1 is excluded by (3.10), and for E = (1+k²)² > 1 eigenfunctions are O(e^{−√2|y|}) and (3.13) applies. For k > 0 the bounded solutions of 𝒯g = (1+k²)²g of one parity form a space of dimension exactly 1. It is at least 1, because boundedness is one linear condition (no e^{μy}) on a two-dimensional space. Suppose it is 2. The map to the coefficients of e^{iky}, e^{−iky} is injective, since there is no eigenfunction, so there is a solution g ~ e^{−iky} at +∞. But the form g‴h̄ − g″h̄′ + g′h̄″ − gh̄‴ − (2+6w)(g′h̄ − gh̄′) is constant in y; it is 0 at y = 0 if g and h have the same parity, and for h = g it tends to 4ik(1+k²) ≠ 0. So the bounded solutions are multiples of g_{σ,k}.
 

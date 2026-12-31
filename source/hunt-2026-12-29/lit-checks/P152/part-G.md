@@ -16,7 +16,7 @@ and checked the identities and exponents in exact arithmetic. All steps are corr
 Section 4 writes them out. No correction of the text is needed.
 
 What is proved: for every C^infinity solution of i u_t + Delta u = |u|^2 u on T^2 = (R/2 pi Z)^2 and every real s > 1,
-||u(t)||_{H^s} <= C (1+|t|)^{s-1} for all real t; and ||u(t)||_{H^s} = o(t^{s-1}) as t -> +infinity if the orbit {u(t): t >= 0} has
+||u(t)||\_{H^s} <= C (1+|t|)^{s-1} for all real t; and ||u(t)||\_{H^s} = o(t^{s-1}) as t -> +infinity if the orbit {u(t): t >= 0} has
 compact closure in H^1.
 
 Three points that a reader of the kickoff text could miss:
@@ -49,40 +49,40 @@ Three points that a reader of the kickoff text could miss:
 
 Statement, verbatim (l. 202-209, PDF p. 3):
 
-> **Theorem 1.3** (Upper bound). For every smooth solution of (1.1) and every s>1, ||u(t)||_{H^s} <= C(1+|t|)^{s-1}. (1.7)
-> If the positive orbit has compact closure in H^1, then ||u(t)||_{H^s} = o(t^{s-1}) as t -> +infinity.
+> **Theorem 1.3** (Upper bound). For every smooth solution of (1.1) and every s>1, ||u(t)||\_{H^s} <= C(1+|t|)^{s-1}. (1.7)
+> If the positive orbit has compact closure in H^1, then ||u(t)||\_{H^s} = o(t^{s-1}) as t -> +infinity.
 
 Added at the start of Appendix B (l. 15333-15335): "For s>=2 the constant in (1.7) will depend only on s and upper bounds for the
 initial H^1, H^s norms." This is also proved.
 
 ## 2. Notation
 
-<k> = (1+|k|^2)^{1/2} for k in Z^2. ||u||_{H^s}^2 = sum <k>^{2s} |u_k|^2. ||u||_A = sum |u_k|, ||u||_{A^1} = sum (1+|k|)|u_k|. Measure on
-T^2: normalized. E_s = ||u||_{H^s}^2. H = H_0 + P, H_0 = sum |k|^2|u_k|^2, P = (1/2) int |u|^4. A quadruple is k1-k2+k3-k4 = 0; R_1 >= R_2 >= R_3 >= R_4
+\<k> = (1+|k|^2)^{1/2} for k in Z^2. ||u||\_{H^s}^2 = sum \<k>^{2s} |u_k|^2. ||u||\_A = sum |u_k|, ||u||\_{A^1} = sum (1+|k|)|u_k|. Measure on
+T^2: normalized. E_s = ||u||\_{H^s}^2. H = H_0 + P, H_0 = sum |k|^2|u_k|^2, P = (1/2) int |u|^4. A quadruple is k1-k2+k3-k4 = 0; R_1 >= R_2 >= R_3 >= R_4
 are its four brackets in decreasing order, sigma_i = +1 for a factor u, -1 for a factor conj(u). beta = 1/(2(s-1)).
-H_* >= 1 is a bound for ||u(t)||_{H^1} for all t. For a quadruple, 2m = sum sigma_i |k_i|^2 (always an even integer).
+H_\* >= 1 is a bound for ||u(t)||\_{H^1} for all t. For a quadruple, 2m = sum sigma_i |k_i|^2 (always an even integer).
 
 ## 3. List of the statements
 
 Every item was checked and is OK. After each item: TeX lines; what it uses.
 
-1. Section 2.1: ||u^2 ubar||_{H^p} <= C ||u||_A^2 ||u||_{H^p} (2.2); mass and energy; ||u||_A <= C sqrt(log 2K) ||u||_{H^1} + C K^{-1} ||u||_{H^2};
+1. Section 2.1: ||u^2 ubar||\_{H^p} <= C ||u||\_A^2 ||u||\_{H^p} (2.2); mass and energy; ||u||\_A <= C sqrt(log 2K) ||u||\_{H^1} + C K^{-1} ||u||\_{H^2};
    smooth data give global smooth solutions. (l. 730-781; uses nothing.) OK.
 2. Proposition 2.1, algebra: modified energy E_s+F_s, multiplier i(Delta_s - L_s Delta_1), bound C R_1^{2s-2} R_3^2, average over the orderings
    of tied brackets. (l. 865-909; uses 1.) OK.
-3. (2.6): |F_s| + |{F_s,P}| <= C (M_0^2+M_0^4) ||u||_{H^{s-1}}^2, M_0 a bound for ||u||_A. (l. 910-923; uses 2.) OK.
+3. (2.6): |F_s| + |{F_s,P}| <= C (M_0^2+M_0^4) ||u||\_{H^{s-1}}^2, M_0 a bound for ||u||\_A. (l. 910-923; uses 2.) OK.
 4. (2.7) and Proposition 2.1: subexponential bound for orbits compact in A; C(1+t)^{s-1} for orbits bounded in A^1; o(t^{s-1}) for orbits
    compact in A^1; uniform in families. (l. 925-972; uses 1-3.) OK.
 5. Lemma B.1 (B.1): four-linear lattice sum at fixed m, R_4 in [K,2K), weight R_3/R_1: bounded by C (1+|m|)^{1/16} K^{7/8} times four l^2 norms.
    (l. 15361-15571; uses nothing.) OK.
 6. (B.4): the quartic sum with weight R_1^{2s-2} R_3^2 at fixed m; two factors in H^{s-1/2}, two in H^1, constant C_s (1+|m|)^{1/16}.
    (l. 15573-15598; uses 5.) OK.
-7. Short-time bound: ||u||_{L^4_tau L^infinity([t-delta,t+delta] x T^2)} <= 2 C H_*, delta = delta(H_*) independent of t. (l. 15622-15667; uses 1.) OK.
-8. (B.5): || |u|^2 u ||_{H^r} <= C_r ||u||_infinity^2 ||u||_{H^r}, r > 0. (l. 15669-15694; uses nothing.) OK.
-9. (B.6): ||u(t+tau)||_{H^r} is comparable to ||u(t)||_{H^r} for |tau| <= delta. (l. 15696-15704; uses 7, 8.) OK.
-10. (B.7): sum_j <j>^gamma ||v_j||_{H^r} <= C ||u(t)||_{H^r}, 0 <= gamma < 1/2, for the Fourier series in time of
+7. Short-time bound: ||u||\_{L^4_tau L^infinity([t-delta,t+delta] x T^2)} <= 2 C H_\*, delta = delta(H_\*) independent of t. (l. 15622-15667; uses 1.) OK.
+8. (B.5): || |u|^2 u ||\_{H^r} <= C_r ||u||\_infinity^2 ||u||\_{H^r}, r > 0. (l. 15669-15694; uses nothing.) OK.
+9. (B.6): ||u(t+tau)||\_{H^r} is comparable to ||u(t)||\_{H^r} for |tau| <= delta. (l. 15696-15704; uses 7, 8.) OK.
+10. (B.7): sum_j \<j>^gamma ||v_j||\_{H^r} <= C ||u(t)||\_{H^r}, 0 <= gamma < 1/2, for the Fourier series in time of
     eta(tau) e^{-i tau Delta} u(t+tau). (l. 15706-15730; uses 7-9.) OK.
-11. Averaged energy: |(G_av^beta)'| <= C(s,H_*), hence (1.7) for s >= 2. (l. 15732-15794; uses 2, 3, 6-10.) OK.
+11. Averaged energy: |(G_av^beta)'| <= C(s,H_\*), hence (1.7) for s >= 2. (l. 15732-15794; uses 2, 3, 6-10.) OK.
 12. o(t^{s-1}) for orbits compact in H^1, s >= 2. (l. 15796-15835; uses 6-11.) OK.
 13. Reduction of 1 < s < 2 to s = 2. (l. 15609-15613, 15835-15836; uses 11, 12.) OK.
 14. Theorem 1.3. (l. 202-209; uses 11-13.) OK.
@@ -91,12 +91,12 @@ Every item was checked and is OK. After each item: TeX lines; what it uses.
 
 ### 4.1 Section 2.1 (l. 730-781)
 
-1. (2.2): <k1-k2+k3>^p <= C_p (<k1>^p+<k2>^p+<k3>^p), then l^2 * l^1 * l^1 in l^2. OK.
-2. H^2 in A because sum <k>^{-4} < infinity in dimension two. Contraction in H^2 on an interval depending on the H^2 norm. OK.
-3. Conservation of mass and energy for smooth solutions: standard computation, OK. ||f||_4^2 = ||f^2||_2 <= ||f^||_{l^{4/3}}^2 (Young, 3/4+3/4 = 1+1/2)
-   and ||f^||_{l^{4/3}} <= ||f||_{H^1} ||<k>^{-1}||_{l^4} (Hoelder, 3/4 = 1/2+1/4). So H_* depends only on ||u(0)||_{H^1}. OK.
-4. Splitting at |k| = K: sum_{|k|<K} <k>^{-2} <= C log 2K and sum_{|k|>=K} <k>^{-4} <= C K^{-2}. OK.
-5. With K = 2+ceil(||u||_{H^2}): v = ||u||_{H^2} satisfies v(t) <= v(0) + C int (1+v) log(2+v). The integral of 1/((1+v) log(2+v)) diverges,
+1. (2.2): <k1-k2+k3>^p <= C_p (\<k1>^p+\<k2>^p+\<k3>^p), then l^2 * l^1 * l^1 in l^2. OK.
+2. H^2 in A because sum \<k>^{-4} < infinity in dimension two. Contraction in H^2 on an interval depending on the H^2 norm. OK.
+3. Conservation of mass and energy for smooth solutions: standard computation, OK. ||f||\_4^2 = ||f^2||\_2 <= ||f^||\_{l^{4/3}}^2 (Young, 3/4+3/4 = 1+1/2)
+   and ||f^||\_{l^{4/3}} <= ||f||\_{H^1} ||\<k>^{-1}||\_{l^4} (Hoelder, 3/4 = 1/2+1/4). So H_\* depends only on ||u(0)||\_{H^1}. OK.
+4. Splitting at |k| = K: sum_{|k|<K} \<k>^{-2} <= C log 2K and sum_{|k|>=K} \<k>^{-4} <= C K^{-2}. OK.
+5. With K = 2+ceil(||u||\_{H^2}): v = ||u||\_{H^2} satisfies v(t) <= v(0) + C int (1+v) log(2+v). The integral of 1/((1+v) log(2+v)) diverges,
    so v is finite on compact intervals, in both time directions. Higher norms: Gronwall with (2.2). OK.
 
 ### 4.2 Proposition 2.1 (l. 847-972)
@@ -116,15 +116,15 @@ Every item was checked and is OK. After each item: TeX lines; what it uses.
 10. Time derivative. {E_s,H_0} = 0. {E_s,P} has the multiplier i Delta_s on P. {F_s,H_0} has the multiplier -i L_s sum sigma_i|k_i|^2 = -i L_s Delta_1, because
    sum sigma_i = 0. So d/dt(E_s+F_s) = [quartic form with multiplier i(Delta_s - L_s Delta_1) on P] + {F_s,P}. There is no further term. I verified this identity
    exactly (Gaussian rational numbers, full NLS vector field on finite mode sets, with double and triple ties; Section 10). OK.
-11. (2.6). In a product of degree d with momentum zero, R_1 <= (d-1) R_2, since <k> is subadditive. For F_s: R_1^{2s-2} <= 3^{s-1}(R_1R_2)^{s-1}; the two largest
+11. (2.6). In a product of degree d with momentum zero, R_1 <= (d-1) R_2, since \<k> is subadditive. For F_s: R_1^{2s-2} <= 3^{s-1}(R_1R_2)^{s-1}; the two largest
    factors by Cauchy-Schwarz with s-1 derivatives each, the two others in A. For {F_s,P}: one index k is contracted. It is a signed sum of three outer
-   frequencies of the same monomial, so <k> <= 3R_1 with R_1 the largest outer bracket. The coefficient is <= C R_1^{2s-2} <= C' (R_1R_2)^{s-1}; four factors in A. OK.
+   frequencies of the same monomial, so \<k> <= 3R_1 with R_1 the largest outer bracket. The coefficient is <= C R_1^{2s-2} <= C' (R_1R_2)^{s-1}; four factors in A. OK.
 12. (2.7). gamma = 0 or 1. R_3 < K: R_3^2 <= K^2, two largest factors in H^{s-1}. R_3 >= K: R_3^2 <= R_1^{2-gamma} R_3^gamma; the third factor gives epsilon_K, the
    remaining power R_1^{2s-gamma} <= C (R_1R_2)^{s-gamma/2} goes to the first two. OK.
-13. Interpolation with H^1 (s >= 2): ||u||_{H^{s-1}}^2 <= C E_s^{1-2 beta}, ||u||_{H^{s-1/2}}^2 <= C E_s^{1-beta}. [H^{s-a} between H^1 and H^s has weight
+13. Interpolation with H^1 (s >= 2): ||u||\_{H^{s-1}}^2 <= C E_s^{1-2 beta}, ||u||\_{H^{s-1/2}}^2 <= C E_s^{1-beta}. [H^{s-a} between H^1 and H^s has weight
    theta = (s-a-1)/(s-1) = 1 - a/(s-1) = 1 - 2a beta.] For s = 2 the first exponent is 0. OK. G = E_s+F_s+const >= 1, comparable to 1+E_s.
 14. gamma = 0: |d/dt log G| <= C(eps_K + (1+K^2)G^{-2 beta}); compactness in A gives eps_K -> 0; first K, then the threshold for G. Subexponential bound. OK.
-   gamma = 1: |d/dt G^beta| <= C(eps_K + (1+K^2)G^{-beta}). Bounded eps_K gives G^beta <= C(1+t), that is ||u||_{H^s} <= C(1+t)^{s-1} because 1/(2 beta) = s-1.
+   gamma = 1: |d/dt G^beta| <= C(eps_K + (1+K^2)G^{-beta}). Bounded eps_K gives G^beta <= C(1+t), that is ||u||\_{H^s} <= C(1+t)^{s-1} because 1/(2 beta) = s-1.
    Compactness in A^1 gives G^beta(t) <= max{G^beta(0),B} + delta t. OK. All constants depend on the family only through the common bounds. OK.
 
 ### 4.3 Lemma B.1 (l. 15361-15571)
@@ -167,37 +167,37 @@ Setting: alpha+beta = c+d, (alpha-d).(beta-d) = m, R(d) = R_4 in [K,2K). Then |c
 
 ### 4.5 Proof of Theorem 1.3 for s >= 2 (l. 15608-15794)
 
-20. **Elementary L^4 estimate** (l. 15622-15639): ||e^{i tau Delta}f_N||_{L^4([-pi,pi] x T^2)} <= C N^{1/4}||f_N||_2 for f_N in the band N <= <k> < 2N. The square has space-time Fourier coefficients
+20. **Elementary L^4 estimate** (l. 15622-15639): ||e^{i tau Delta}f_N||\_{L^4([-pi,pi] x T^2)} <= C N^{1/4}||f_N||\_2 for f_N in the band N <= \<k> < 2N. The square has space-time Fourier coefficients
    sum f_N^(k)f_N^(k') over k+k' = n, |k|^2+|k'|^2 = h. The k lie on the circle |k-n/2|^2 = h/2-|n|^2/4 inside a box of size O(N): at most 2 on each of O(N) rows. Cauchy-Schwarz and Parseval
    (the free flow has period 2 pi in tau). OK.
-21. ||g||_infinity^2 <= C N ||g||_4^2 for g in the band (g^2 has O(N^2) modes). OK. So ||e^{i tau Delta}f||_{L^4_tau L^infinity} <= C sum_N N^{3/4}||f_N||_2 = C sum_N N^{-1/4}(N||f_N||_2) <= C'||f||_{H^1}. The text says
+21. ||g||\_infinity^2 <= C N ||g||\_4^2 for g in the band (g^2 has O(N^2) modes). OK. So ||e^{i tau Delta}f||\_{L^4_tau L^infinity} <= C sum_N N^{3/4}||f_N||\_2 = C sum_N N^{-1/4}(N||f_N||\_2) <= C'||f||\_{H^1}. The text says
    "sum_N N^{-1/2} is a dyadic sum"; this is the Cauchy-Schwarz sum (sum N^{-1/2})^{1/2}(sum N^2||f_N||^2)^{1/2}. OK.
-22. **Window of fixed length** (l. 15651-15667). Z = ||u(t+.)||_{L^4([-delta,delta];L^infinity)}, delta <= 1. Duhamel from t, Minkowski, step 21 on a shifted window inside [-pi,pi], || |u|^2u ||_{H^1} <= C||u||_infinity^2 H_*,
-   int ||u||_infinity^2 <= (2 delta)^{1/2}Z^2. So Z <= C H_* + C H_* delta^{1/2} Z^2 for every smaller radius as well. If 4C^2H_*^2 delta^{1/2} < 1, Z cannot reach 2C H_*. Z is continuous in the radius and tends to 0.
-   delta depends only on H_*, not on t. OK. **This is the only place where a space-time estimate is used, and it is local in time.**
-23. (B.5): telescoping of |S_Nu|^2S_Nu, three terms with one band factor, output frequency <= 6N, factors S_Nu bounded in L^infinity by C||u||_infinity, Schur test for (L/N)^r 1_{L <= CN}, r > 0. OK.
-24. (B.6): Gronwall with int_{-delta}^{delta} ||u||_infinity^2 <= C delta^{1/2}Z^2 <= C(H_*), in both directions. OK.
+22. **Window of fixed length** (l. 15651-15667). Z = ||u(t+.)||\_{L^4([-delta,delta];L^infinity)}, delta <= 1. Duhamel from t, Minkowski, step 21 on a shifted window inside [-pi,pi], || |u|^2u ||\_{H^1} <= C||u||\_infinity^2 H_\*,
+   int ||u||\_infinity^2 <= (2 delta)^{1/2}Z^2. So Z <= C H_\* + C H_\* delta^{1/2} Z^2 for every smaller radius as well. If 4C^2H_\*^2 delta^{1/2} < 1, Z cannot reach 2C H_\*. Z is continuous in the radius and tends to 0.
+   delta depends only on H_\*, not on t. OK. **This is the only place where a space-time estimate is used, and it is local in time.**
+23. (B.5): telescoping of |S_Nu|^2S_Nu, three terms with one band factor, output frequency <= 6N, factors S_Nu bounded in L^infinity by C||u||\_infinity, Schur test for (L/N)^r 1_{L <= CN}, r > 0. OK.
+24. (B.6): Gronwall with int_{-delta}^{delta} ||u||\_infinity^2 <= C delta^{1/2}Z^2 <= C(H_\*), in both directions. OK.
 25. (B.7): v(tau) = eta(tau)e^{-i tau Delta}u(t+tau), supp eta in (-delta,delta) in (-pi,pi), so v is a smooth 2 pi-periodic function. d_tau v = eta' e^{-i tau Delta}u - i eta e^{-i tau Delta}|u|^2u. In L^2_tau H^r:
-   <= C(1+Z^2)||u(t)||_{H^r} by (B.5), (B.6). Parseval: sum <j>^2||v_j||_{H^r}^2 <= C||u(t)||_{H^r}^2. Cauchy-Schwarz with sum <j>^{2 gamma-2} < infinity, i.e. gamma < 1/2. OK.
-26. **Lower order terms** (l. 15734-15757). ||u||_A <= C sqrt(log(2+E_s)) (step 4 with K = 2+ceil(E_s), s >= 2). (2.6) gives |F_s|+|{F_s,P}| <= C(1+E_s)^{1-2 beta}log^2(2+E_s). So G = E_s+F_s+C_0 is comparable to 1+E_s and
-   >= 1. G_av(t) = int zeta(tau)G(t+tau)dtau, zeta >= 0, int zeta = 1, supp zeta in (-delta/2,delta/2), is comparable to 1+E_s(t) by (B.6). The sextic term contributes o(G_av^{1-beta}). OK.
-27. **Quartic term** (l. 15759-15794). On supp zeta, eta = 1 and u(t+tau)_k = e^{-i tau|k|^2} sum_j v_j(k)e^{ij tau}. The phase of a quadruple is exp(i(sum sigma_i j_i - 2m)tau). Integration against zeta gives a factor
-   <= C <2m-j_*>^{-3}, j_* = sum sigma_i j_i. Absolute values are taken after this integration. For fixed j_1..j_4 apply (B.4) for each m and sum:
-   sum_m (1+|m|)^{1/16}<2m-j_*>^{-3} <= C<j_*>^{1/16} <= C' prod <j_i>^{1/16}. The four sums over j_i are independent; (B.7) with gamma = 1/16, r = s-1/2 and r = 1 gives
-   |quartic term| <= C||u(t)||_{H^{s-1/2}}^2||u(t)||_{H^1}^2 <= C G_av^{1-beta} (step 13). Hence |(G_av^beta)'| <= C(s,H_*), G_av^beta(t) <= G_av^beta(0)+C|t| in both time directions, and
-   ||u(t)||_{H^s} <= C(1+|t|)^{1/(2 beta)} = C(1+|t|)^{s-1}. The constant depends on s, H_* and ||u(0)||_{H^s}. OK.
+   <= C(1+Z^2)||u(t)||\_{H^r} by (B.5), (B.6). Parseval: sum \<j>^2||v_j||\_{H^r}^2 <= C||u(t)||\_{H^r}^2. Cauchy-Schwarz with sum \<j>^{2 gamma-2} < infinity, i.e. gamma < 1/2. OK.
+26. **Lower order terms** (l. 15734-15757). ||u||\_A <= C sqrt(log(2+E_s)) (step 4 with K = 2+ceil(E_s), s >= 2). (2.6) gives |F_s|+|{F_s,P}| <= C(1+E_s)^{1-2 beta}log^2(2+E_s). So G = E_s+F_s+C_0 is comparable to 1+E_s and
+   \>= 1. G_av(t) = int zeta(tau)G(t+tau)dtau, zeta >= 0, int zeta = 1, supp zeta in (-delta/2,delta/2), is comparable to 1+E_s(t) by (B.6). The sextic term contributes o(G_av^{1-beta}). OK.
+27. **Quartic term** (l. 15759-15794). On supp zeta, eta = 1 and u(t+tau)\_k = e^{-i tau|k|^2} sum_j v_j(k)e^{ij tau}. The phase of a quadruple is exp(i(sum sigma_i j_i - 2m)tau). Integration against zeta gives a factor
+   <= C <2m-j_\*>^{-3}, j_\* = sum sigma_i j_i. Absolute values are taken after this integration. For fixed j_1..j_4 apply (B.4) for each m and sum:
+   sum_m (1+|m|)^{1/16}<2m-j_\*>^{-3} <= C<j_\*>^{1/16} <= C' prod <j_i>^{1/16}. The four sums over j_i are independent; (B.7) with gamma = 1/16, r = s-1/2 and r = 1 gives
+   |quartic term| <= C||u(t)||\_{H^{s-1/2}}^2||u(t)||\_{H^1}^2 <= C G_av^{1-beta} (step 13). Hence |(G_av^beta)'| <= C(s,H_\*), G_av^beta(t) <= G_av^beta(0)+C|t| in both time directions, and
+   ||u(t)||\_{H^s} <= C(1+|t|)^{1/(2 beta)} = C(1+|t|)^{s-1}. The constant depends on s, H_\* and ||u(0)||\_{H^s}. OK.
 
 ### 4.6 Orbits that are compact in H^1 (l. 15796-15836)
 
-28. For t >= delta all times t+tau, |tau| < delta, are >= 0. Claim: sum_j <j>^{1/16}||P_{>=L}v_j||_{H^1} -> 0 as L -> infinity, uniformly in t >= delta. Large |j|: by (B.7) with gamma = 1/4 the part |j| > J is <= C J^{-3/16}. Each |j| <= J:
-   ||P_{>=L}v_j||_{H^1} <= C sup_{t'>=0}||P_{>=L}u(t')||_{H^1} -> 0 by compactness. First J, then L. OK.
+28. For t >= delta all times t+tau, |tau| < delta, are >= 0. Claim: sum_j \<j>^{1/16}||P_{>=L}v_j||\_{H^1} -> 0 as L -> infinity, uniformly in t >= delta. Large |j|: by (B.7) with gamma = 1/4 the part |j| > J is <= C J^{-3/16}. Each |j| <= J:
+   ||P_{>=L}v_j||\_{H^1} <= C sup_{t'>=0}||P_{>=L}u(t')||\_{H^1} -> 0 by compactness. First J, then L. OK.
    Quartic terms with R_3 >= L: insert P_{>=L} on the factor of rank three, which carries an H^1 norm in (B.4). This gives o_L(1)G_av^{1-beta}. OK.
    Quartic terms with R_3 < L: R_3^2 <= L^2, two largest factors in H^{s-1}, two in A: <= C_L G_av^{1-2 beta}log(2+G_av) = o(G_av^{1-beta}) for fixed L. OK.
    Given eps: choose L, then B, so that |(G_av^beta)'| <= eps for t >= delta and G_av^beta >= B. So G_av^beta(t) <= max{G_av^beta(delta),B}+eps t. OK.
 
 ### 4.7 The case 1 < s < 2 (l. 15609-15613 and 15835-15836)
 
-29. s = (2-s)*1+(s-1)*2, so ||u||_{H^s} <= ||u||_{H^1}^{2-s}||u||_{H^2}^{s-1} by Hoelder on the Fourier side. With ||u(t)||_{H^2} <= C(1+|t|) this gives C(1+|t|)^{s-1}; with ||u(t)||_{H^2} = o(t) it gives o(t^{s-1}). OK.
+29. s = (2-s)*1+(s-1)*2, so ||u||\_{H^s} <= ||u||\_{H^1}^{2-s}||u||\_{H^2}^{s-1} by Hoelder on the Fourier side. With ||u(t)||\_{H^2} <= C(1+|t|) this gives C(1+|t|)^{s-1}; with ||u(t)||\_{H^2} = o(t) it gives o(t^{s-1}). OK.
    Remark. Here the constant depends on the H^2 norm of the datum. The theorem is stated for smooth solutions, so this is no gap. For data that are only in H^s, 1 < s < 2, the theorem says nothing.
    For s >= 2 the bound extends to all H^s data by approximation, because the constant depends only on the H^1 and H^s norms and the flow is continuous in H^s.
 
@@ -205,7 +205,7 @@ Setting: alpha+beta = c+d, (alpha-d).(beta-d) = m, R(d) = R_4 in [K,2K). Then |c
 
 None is quoted in the proof. For comparison I read the estimate that the kickoff text had in mind:
 S. Herr, B. Kwak, "Strichartz estimates and global well-posedness of the cubic NLS on T^2", arXiv:2309.14275v3 (Forum Math. Pi 12 (2024), e14, refereed), Theorem 1.1: "There exists c>0, such that for all bounded sets
-S in Z^2 and all phi in L^2(T^2) we have ||e^{it Delta}P_S phi||_{L^4_{t,x}([0,2 pi]xT^2)} <= c (log #S)^{1/4}||phi||_{L^2}"; Theorem 1.2: no loss on the time interval [0,1/log #S]. The paper cites it only at l. 392-396.
+S in Z^2 and all phi in L^2(T^2) we have ||e^{it Delta}P_S phi||\_{L^4_{t,x}([0,2 pi]xT^2)} <= c (log #S)^{1/4}||phi||\_{L^2}"; Theorem 1.2: no loss on the time interval [0,1/log #S]. The paper cites it only at l. 392-396.
 Used in the usual way (increments of the energy on short intervals, then iteration) it would presumably leave a power of log t in the bound (a heuristic remark of mine, not needed here). The proof avoids every loss
 in another way: at fixed m the factor R_3/R_1 in Lemma B.1 saves K^{1/8}, and one derivative on the smallest frequency then makes the sum over its size converge.
 
@@ -214,11 +214,11 @@ in another way: at fixed m the factor R_3/R_1 in Lemma B.1 saves K^{1/8}, and on
 F. Planchon, N. Tzvetkov, N. Visciglia, "On the growth of Sobolev norms for NLS on 2- and 3-dimensional manifolds", Anal. PDE 10 (2017), no. 5, 1123-1147 (refereed; journal PDF read; also arXiv:1607.08903v1). Theorem 1.1:
 
 > "For every eps > 0, m in N with m >= 2 and for every solution u(t,x) in C_t(H^m(M^2)) to (1), where d = 2 and p = 2n+1 for n >= 1, we get
-> sup_{(0,T)} ||u(t,x)||_{H^m(M^2)} <= C (max{1,T})^{(m-1)/(1-2s_0)+eps}, (4)
-> where C = C(eps,m,||phi||_{H^m}) > 0 and s_0 in [0,1/4] is given in (3)."
+> sup_{(0,T)} ||u(t,x)||\_{H^m(M^2)} <= C (max{1,T})^{(m-1)/(1-2s_0)+eps}, (4)
+> where C = C(eps,m,||phi||\_{H^m}) > 0 and s_0 in [0,1/4] is given in (3)."
 
-(3) is ||e^{it Delta_g}phi||_{L^4((0,1)xM^2)} <= C||phi||_{H^{s_0}}; "It is well known that estimate (3) holds on T^2 for any s_0>0". So on T^2 the exponent is m-1+eps for integers m >= 2. For real s > 1 and smooth solutions, interpolation with the
-energy bound gives s-1+eps. Hence **limsup log||u(t)||_{H^s}/log t <= s-1 for every smooth solution was known before Chen's paper, in a refereed journal.**
+(3) is ||e^{it Delta_g}phi||\_{L^4((0,1)xM^2)} <= C||phi||\_{H^{s_0}}; "It is well known that estimate (3) holds on T^2 for any s_0>0". So on T^2 the exponent is m-1+eps for integers m >= 2. For real s > 1 and smooth solutions, interpolation with the
+energy bound gives s-1+eps. Hence **limsup log||u(t)||\_{H^s}/log t <= s-1 for every smooth solution was known before Chen's paper, in a refereed journal.**
 
 Point by point (PTV = Planchon-Tzvetkov-Visciglia, Theorem 1.1; C = Chen, Theorem 1.3):
 - Status. PTV: refereed (2017). C: preprint, partly AI-generated; checked here (AI).
@@ -232,13 +232,13 @@ Point by point (PTV = Planchon-Tzvetkov-Visciglia, Theorem 1.1; C = Chen, Theore
 Both proofs rest on the same kind of inequality for the energy; Chen's has no loss. The two results agree with each other.
 
 Other bounds, read at the place cited:
-- S. Zhong, J. Differential Equations 245 (2008), 359-376 (refereed), Theorem 1.3: for even integers s, ||u(t)||_{H^s} <= C|t|^{A(s-1)}, 1/A = (1-s_0)- for d = 2; the paper takes s_0 = 0+ on T^2, so again (s-1)+. Its introduction gives
+- S. Zhong, J. Differential Equations 245 (2008), 359-376 (refereed), Theorem 1.3: for even integers s, ||u(t)||\_{H^s} <= C|t|^{A(s-1)}, 1/A = (1-s_0)- for d = 2; the paper takes s_0 = 0+ on T^2, so again (s-1)+. Its introduction gives
   2(s-1)+ as Bourgain's exponent on T^2 (1996) and (s-1)+ as Staffilani's on R^2 (1997). (I read a text version with damaged formulas; the exponents are those of (1.6), (1.9), (1.10).)
   For d = 3 the exponent A in (1.10) is larger than 1; with s_0 = 1/2+ on the square T^3 I read A = 4+.
-- F. Catoire, W.-M. Wang, arXiv:0809.4633v1, Theorem 2: cubic NLS on general flat tori, ||u(t)||_{H^s} << t^{A(s-1)} for A > 3/2 (d = 2), A > 15/2 (d = 3).
-- Y. Deng, P. Germain, arXiv:1702.04978v1 (IMRN 2019, 2919-2950, refereed), Theorem 1.1: powers 3 < p < 5 on every rectangular 3-torus, ||u(t)||_{H^2} << ||u(0)||_{H^2} + (1+|t|)^{2/(5-p)+delta}.
+- F. Catoire, W.-M. Wang, arXiv:0809.4633v1, Theorem 2: cubic NLS on general flat tori, ||u(t)||\_{H^s} << t^{A(s-1)} for A > 3/2 (d = 2), A > 15/2 (d = 3).
+- Y. Deng, P. Germain, arXiv:1702.04978v1 (IMRN 2019, 2919-2950, refereed), Theorem 1.1: powers 3 < p < 5 on every rectangular 3-torus, ||u(t)||\_{H^2} << ||u(0)||\_{H^2} + (1+|t|)^{2/(5-p)+delta}.
   The cubic equation, p = 3, is not included.
-- J. Bourgain, Proc. Natl. Acad. Sci. USA 99 (2002), 15262-15268, Section 9, Theorem: defocusing iu_t+Delta u-u|u|^{p-2} = 0 on T^d, d = 1, 2 with p arbitrary, d = 3 with p < 6: global wellposedness and (9.2) ||u(t)||_{H^s} <= (1+|t|)^{C(p,s)}.
+- J. Bourgain, Proc. Natl. Acad. Sci. USA 99 (2002), 15262-15268, Section 9, Theorem: defocusing iu_t+Delta u-u|u|^{p-2} = 0 on T^d, d = 1, 2 with p arbitrary, d = 3 with p < 6: global wellposedness and (9.2) ||u(t)||\_{H^s} <= (1+|t|)^{C(p,s)}.
 - Not openly available and not read: Bourgain, IMRN 1996, no. 6, 277-304; Staffilani, Duke Math. J. 86 (1997); Bourgain, GAFA 2000 (pp. 43-44).
 
 ## 7. Interface list
@@ -246,9 +246,9 @@ Other bounds, read at the place cited:
 (i) Taken from other parts: nothing. Appendix B uses only Section 2.1 and Proposition 2.1 of the same paper. It does not use the construction (l. 608-611 say so, and it is true).
 
 (ii) Supplied, in the form verified here:
-- G1. For every C^infinity solution on T^2 and every real s > 1: ||u(t)||_{H^s} <= C(1+|t|)^{s-1}, t in R. For s >= 2, C = C(s,||u(0)||_{H^1},||u(0)||_{H^s}).
-- G2. If {u(t): t >= 0} is relatively compact in H^1: ||u(t)||_{H^s} = o(t^{s-1}), t -> +infinity, for every s > 1.
-- G3. Proposition 2.1, uniform in families of smooth solutions with data bounded in each H^m: (1) orbits relatively compact in A: ||u(t)||_{H^s} <= C_eps e^{eps t}, t >= 0; (2) orbits bounded in A^1: C(1+t)^{s-1}; orbits relatively
+- G1. For every C^infinity solution on T^2 and every real s > 1: ||u(t)||\_{H^s} <= C(1+|t|)^{s-1}, t in R. For s >= 2, C = C(s,||u(0)||\_{H^1},||u(0)||\_{H^s}).
+- G2. If {u(t): t >= 0} is relatively compact in H^1: ||u(t)||\_{H^s} = o(t^{s-1}), t -> +infinity, for every s > 1.
+- G3. Proposition 2.1, uniform in families of smooth solutions with data bounded in each H^m: (1) orbits relatively compact in A: ||u(t)||\_{H^s} <= C_eps e^{eps t}, t >= 0; (2) orbits bounded in A^1: C(1+t)^{s-1}; orbits relatively
   compact in A^1: o(t^{s-1}).
 
 How it is quoted:
@@ -274,9 +274,9 @@ How it is quoted:
 
 ## 9. Attempts to break the argument
 
-1. Uniformity of delta in t: only H_* enters (step 22). If delta depended on ||u(t)||_{H^s}, the proof would fail. It does not.
+1. Uniformity of delta in t: only H_\* enters (step 22). If delta depended on ||u(t)||\_{H^s}, the proof would fail. It does not.
 2. Hidden derivative loss in (B.4): the two smaller frequencies are in H^1, whose norm is bounded; the two larger in H^{s-1/2}, which gives exactly E^{1-beta}. No room is needed and none is used.
-3. Sum over infinitely many kinetic differences m: the growth (1+|m|)^{1/16} is absorbed by the averaged phase, at the price <j>^{1/16} on the temporal frequencies, which (B.7) allows. No l^2 gain in m is claimed.
+3. Sum over infinitely many kinetic differences m: the growth (1+|m|)^{1/16} is absorbed by the averaged phase, at the price \<j>^{1/16} on the temporal frequencies, which (B.7) allows. No l^2 gain in m is claimed.
 4. m = 0 and degenerate quadruples (alpha = c or alpha = d, that is a or b zero, or trivial pairings): included in step 15 (terms a = 0, b = 0, and the case a = b'). For m = 0 the case (iii) is empty. OK.
 5. Zero denominators and ties in L_s: step 8 and 9. Tested exactly. A fixed order without averaging would in general give a multiplier that is not symmetric; the bound would survive, but F_s would need a symmetrization. The average does this.
 6. F_s could be large compared with E_s: no, |F_s| <= C(1+E_s)^{1-2 beta}log(2+E_s).
@@ -303,8 +303,8 @@ Folder `refs/P152/G/`. They support the reading; the verdict rests on Section 4.
 
 ## 11. What this means for P122 and P151
 
-Conventions. "Upper bound" = Theorem 1.3 of hexagon:2612.00529v2 (checked here). "Theorem 1" = Theorem 1 of hexagon:2612.07792v1: for given small eta there is a C^infinity solution with ||u(0)||_{H^1} < eta and, for every real s > 1,
-||u(t)||_{H^s} comparable to R_n^{s-1} for T_n <= t < T_{n+1}, lim log||u(t)||_{H^s}/log t = s-1, ||u(t)||_{H^s} = o(t^{s-1}). It is under examination by auditors A-F. Statements that need it are marked "if Theorem 1 is confirmed".
+Conventions. "Upper bound" = Theorem 1.3 of hexagon:2612.00529v2 (checked here). "Theorem 1" = Theorem 1 of hexagon:2612.07792v1: for given small eta there is a C^infinity solution with ||u(0)||\_{H^1} < eta and, for every real s > 1,
+||u(t)||\_{H^s} comparable to R_n^{s-1} for T_n <= t < T_{n+1}, lim log||u(t)||\_{H^s}/log t = s-1, ||u(t)||\_{H^s} = o(t^{s-1}). It is under examination by auditors A-F. Statements that need it are marked "if Theorem 1 is confirmed".
 
 ### 11.1 P122
 

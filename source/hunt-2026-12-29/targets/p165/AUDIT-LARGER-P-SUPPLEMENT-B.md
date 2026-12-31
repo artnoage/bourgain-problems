@@ -49,7 +49,7 @@ No finding touches the mathematics. F1 and F2 should be corrected before the tex
 
 *What is wrong:* the direct predecessors for p = 3 are missing.
 
-* F. Cacciafesta, A.-S. de Suzzoni, arXiv:1405.5107v1 (20 May 2014), J. Funct. Anal. 269 (2015), no. 1, 271-324, Theorem 1. For i u_t + u_xx = χ|u|^2 u on the line, with χ >= 0 "integrable and smooth enough", there is a measure ρ with ρ(L^2) = 0, the equation is globally well-posed on its support, and ρ is invariant. (Page 2 requires χ and (1-Δ)^{s_0/2} χ to be O(<x>^{-α}) with α > 1, s_0 > 1/4; page 6 requires such bounds for χ^{1/3}.) So for p = 3 and, for example, ϑ = <x>^{-4} the existence of the measure, the flow and the invariance in (L1) are known.
+* F. Cacciafesta, A.-S. de Suzzoni, arXiv:1405.5107v1 (20 May 2014), J. Funct. Anal. 269 (2015), no. 1, 271-324, Theorem 1. For i u_t + u_xx = χ|u|^2 u on the line, with χ >= 0 "integrable and smooth enough", there is a measure ρ with ρ(L^2) = 0, the equation is globally well-posed on its support, and ρ is invariant. (Page 2 requires χ and (1-Δ)^{s_0/2} χ to be O(\<x>^{-α}) with α > 1, s_0 > 1/4; page 6 requires such bounds for χ^{1/3}.) So for p = 3 and, for example, ϑ = \<x>^{-4} the existence of the measure, the flow and the invariance in (L1) are known.
 * A.-S. de Suzzoni, arXiv:1403.2274v2 (1 Jul 2014), Theorem 1.1: the same for the cubic Klein-Gordon equation on the line.
 * F. Cacciafesta, A.-S. de Suzzoni, arXiv:1507.03820v2 (25 Apr 2016), Section 2.2, (7), (8), and Theorem 1. Coefficients χ_N with compact support, χ_N = 1 on [-N,N], N -> infinity; the limit is a random weak solution of the cubic equation whose law at each time is the limit measure (theorems of Prokhorov and Skorokhod). This is the scheme of the first part of (L3).
 * The same authors, arXiv:1512.02069v3 (12 Feb 2019), Commun. Contemp. Math. 22 (2020), no. 2, 1950012, (4) and Theorem 1: the same scheme for general nonlinearities. The approximating systems are periodic with a cut-off χ_L in front of the potential, as in the definition of μ_L^ϑ. The object quotes this paper, but only for Theorem F' and Corollary G' (Section 0, after Theorem F', and Section 9 (4)).
@@ -227,7 +227,7 @@ On the lattice of Lemma 13 let q_1 = q_2 on [-r,r]. By the Markov property the l
 
     d|w|/dτ <= Δ_h|w| - |w| .
 
-The function G(x) = (|z_- - z'_-| + |z_+ - z'_+|) cosh(αx)/cosh(αr), with (2cosh(αh)-2)/h^2 = 1, satisfies Δ_h G = G, and G >= |w| at x = ±r. By the maximum principle and τ -> infinity there is a coupling of Q_z and Q_{z'} with |φ_1-φ_2| <= G. Now take z, z' independent, with the laws given by q_1, q_2. As E|φ(±r)| <= C, we get for h -> 0
+The function G(x) = (|z_- - z'\_-| + |z_+ - z'\_+|) cosh(αx)/cosh(αr), with (2cosh(αh)-2)/h^2 = 1, satisfies Δ_h G = G, and G >= |w| at x = ±r. By the maximum principle and τ -> infinity there is a coupling of Q_z and Q_{z'} with |φ_1-φ_2| <= G. Now take z, z' independent, with the laws given by q_1, q_2. As E|φ(±r)| <= C, we get for h -> 0
 
     E|φ_1(x)-φ_2(x)| <= C cosh(x)/cosh(r)   for |x| <= r,
 

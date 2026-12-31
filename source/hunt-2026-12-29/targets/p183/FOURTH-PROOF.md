@@ -232,7 +232,7 @@ Let c<sub>6</sub> > 0 be a small absolute constant, fixed below.
 
 *Case I: s ≥ c<sub>6</sub>σ<sup>0.55</sup>.* If g<sub>0</sub> were not a rotation, then s ≤ λ<sup>1/2</sup>, σ = λ/s ≥ λ<sup>1/2</sup> and $`c_6\sigma^{0.55}\ge c_6\lambda^{0.275}>s`$. So g<sub>0</sub> = R<sub>κ</sub> with s ≤ κ = 2 arctan s ≤ π/2. Let x ∈ 𝕋 and y = g<sub>0</sub><sup>p</sup> x. Then W<sub>p</sub> x is the direction of M<sub>p</sub> e<sub>y</sub>, ‖n<sub>i</sub>‖ ≤ 1 and V<sub>i</sub> = V(y−(i−1)κ). Put $`d=\frac{c_6}{100}\varrho`$ and j<sub>0</sub> = ⌈3d/κ⌉. Then $`3d\le j_0\kappa\le3d+\frac\pi2\le\pi-3d`$, so for no i both y−(i−1)κ and y−(i+j<sub>0</sub>−1)κ lie in B(x<sub>\*</sub>,d). Moreover $`j_0\le1+\frac{3d}{c_6\sigma^{0.55}}=1+\frac3{100}\sigma^{-0.54}\le p/8`$. Dividing {1,…,p} into blocks of length 2j<sub>0</sub> we see that at least ½(p−2j<sub>0</sub>) ≥ p/4 indices satisfy |y−(i−1)κ−x<sub>\*</sub>| > d, i.e. $`V_i\ge\frac2{\pi^2}d^2`$. Lemma 4.3 (U = 1) gives $`|𝔼e^{2ikW_px}|\le\exp(-\sigma^{-0.09})`$ for all x. By (2.6) with τ = p
 ```math
-|\hat\nu_q(k)|\le\exp(-\sigma^{-0.09})+\sup_{j<p}|𝔼\widehat{(W_jA)_*m}(k)| .
+|\hat\nu_q(k)|\le\exp(-\sigma^{-0.09})+\sup_{j< p}|𝔼\widehat{(W_jA)_*m}(k)| .
 ```
 For j < p, ‖W<sub>j</sub> A‖ ≤ 2(1+σ)<sup>p</sup> ≤ 4, so by (1.8) the last term is $`\le(15/17)^k\le e^{-k/10}`$. This proves the claim in case I.
 
@@ -346,7 +346,7 @@ Indeed let f = Δ<sub>k</sub> ν̄, r = e<sup>−k</sup>; $`\|f'\|_2\le2e^{k+1}\
 
 Let $`F_k(x)=c(\sin(m_kx)/\sin x)^4`$, m<sub>k</sub> = ⌊e<sup>k</sup>/2⌋+1, ∫F<sub>k</sub> = 1 (Jackson's kernel). Its frequencies satisfy |j| ≤ 2(m<sub>k</sub>−1) ≤ e<sup>k</sup>, F<sub>k</sub> ≥ ce<sup>k</sup> on B(0,e<sup>−k</sup>) and $`F_k(x)\le Ce^k(1+e^k|x|)^{-4}`$. So for N<sub>0</sub> ≤ k ≤ N−1
 ```math
-\bar\nu^{(k)}(x)\le CF_k*\bar\nu(x)=C\,F_k*P_k\bar\nu(x)\le C\Big(\lambda^{-1}+\sum_{N_0<l\le k}ℳ_l(x)\Big),\qquad(6.4)
+\bar\nu^{(k)}(x)\le CF_k*\bar\nu(x)=C\,F_k*P_k\bar\nu(x)\le C\Big(\lambda^{-1}+\sum_{N_0< l\le k}ℳ_l(x)\Big),\qquad(6.4)
 ```
 because $`\|P_{N_0}\bar\nu\|_\infty\le C\lambda^{-1}`$ and $`|F_k*\Delta_l\bar\nu(x)|\leℳ_l(x)\int F_k(y)(1+e^l|y|)^2dy\le Cℳ_l(x)`$ for l ≤ k. For k ≤ N<sub>0</sub>, ν̄<sup>(k)</sup> ≤ Cλ<sup>−1</sup> by Proposition 4.1. Moreover, by the Cauchy–Schwarz inequality $`\bar\nu(B(x,e^{-k}))\le Ce^{-k}F_k*P_k\bar\nu(x)\le Ce^{-k}\|F_k\|_2\|P_k\bar\nu\|_2\le Ce^{-k/2}\lambda^{-1}`$ for N<sub>0</sub> ≤ k ≤ N−1 (by 𝐇(N) and the bound for P<sub>N<sub>0</sub></sub> ν̄); together with Proposition 4.1 for the larger scales this gives
 ```math
@@ -374,7 +374,7 @@ T_J=\inf\{m\ge0:|W_m^{-1}J|\ge e^k|J|\}.
 ```
 Then T<sub>J</sub> ≥ 1, and if T<sub>J</sub> = m < ∞, then $`e^k|J|\le|W_m^{-1}J|\le2e^k|J|\le2e^{-4}`$. By (2.6) with φ = 1<sub>J</sub>, ν<sub>q</sub>(J) ≤ a<sub>J</sub>+b<sub>J</sub>,
 ```math
-a_J=𝔼[1_{T_J<\infty}\,\nu_q(W_{T_J}^{-1}J)],\qquad b_J=𝔼\sum_{m<T_J}(1-q)q^m\rho_0(W_m^{-1}J).
+a_J=𝔼[1_{T_J<\infty}\,\nu_q(W_{T_J}^{-1}J)],\qquad b_J=𝔼\sum_{m< T_J}(1-q)q^m\rho_0(W_m^{-1}J).
 ```
 
 *The killed part b<sub>J</sub>.* We claim: if |W<sup>−1</sup>J| < e<sup>k</sup>|J|, then $`|W^{-1}J|\le Ce^k|J|\,|W^{-1}B(x_J,e^{-k})|`$. There is x ∈ J with $`(W^{-1})'(x)=|W^{-1}J|/|J|<e^k`$; let r = ½e<sup>−k</sup>, so $`B(x,r)\subset B(x_J,e^{-k})`$, and let a = ‖W‖<sup>2</sup>, α = α(W), δ = |x−α|. If δ ≥ r/2, then $`|\sin(y-\alpha)|\le C|\sin(x-\alpha)|`$ for y ∈ B(x,r), and (1.6) gives $`(W^{-1})'(y)\ge c(W^{-1})'(x)`$ there; so $`|W^{-1}B(x,r)|\ge cr(W^{-1})'(x)`$. If δ < r/2, then B(α,r/2) ⊂ B(x,r), and since (W<sup>−1</sup>)′ ≥ a/2 on B(α,1/a), $`|W^{-1}B(x,r)|\ge\min(1,ar/2)`$; now (W<sup>−1</sup>)′(x) ≤ min(a,e<sup>k</sup>) gives again $`(W^{-1})'(x)\le Ce^k|W^{-1}B(x,r)|`$. This proves the claim. The density of ρ<sub>0</sub> lies between $`\frac1{4\pi}`$ and 4/π, hence
@@ -464,7 +464,7 @@ These are functions of Y<sub>i</sub>. All random matrices here have countably ma
 
 *Proof of (d) from (a)–(c).* On the good events, adding (c) for i = 0, …, I−1,
 ```math
-V_I-\ell_I\ge V_0-\ell_0-\sum_{i<I}(V_i-V_i^+)-5tI .
+V_I-\ell_I\ge V_0-\ell_0-\sum_{i< I}(V_i-V_i^+)-5tI .
 ```
 With (a), (b), $`\ell_0\le L_0+1=\frac{c_2n}{100}+1`$ and $`3j_I\le\frac{3c_2n}{100}`$ we get $`\sum_{i<I}(V_i-V_i^+)\ge c_2n(\frac12-\frac1{100}-\frac3{100})-1-t-5tI\ge\frac14c_2n=Ir`$.
 
@@ -498,7 +498,7 @@ There are at most CN relevant values of ℓ (as P<sub>i</sub>(Q) > 0). This prov
 
 Let π(Q|Z) = ℙ(Y ∈ Q | Y′ ∈ Z) and $`\tilde\pi(Q|Z)=e^{-3t}e^{\ell(Z)-\ell(Q)}p(Q,Z)`$. For good Z, ∑<sub>Q</sub> π̃(Q|Z) ≤ 1, so
 ```math
-ℙ\big(\pi(Q_i^+(Y)|Z)<e^{-t}\tilde\pi(Q_i^+(Y)|Z)\ \big|\ Y'\in Z\big)=\sum_{Q:\pi<e^{-t}\tilde\pi}\pi(Q|Z)\le e^{-t}.
+ℙ\big(\pi(Q_i^+(Y)|Z)< e^{-t}\tilde\pi(Q_i^+(Y)|Z)\ \big|\ Y'\in Z\big)=\sum_{Q:\pi< e^{-t}\tilde\pi}\pi(Q|Z)\le e^{-t}.
 ```
 If Y ∈ Q, Y′ ∈ Z, Z is good and $`\pi(Q|Z)\ge e^{-t}\tilde\pi(Q|Z)`$, then by (7.1)
 ```math
@@ -527,7 +527,7 @@ w_0(Q,H)=\chi\big(e^t\sin(\beta(F_Q)-\alpha(H_1))\big)\prod_{l=1}^7\chi\big(e^t\
 ```
 Let μ<sub>i</sub> be the measure $`\mu_i(B)=𝔼[1_{i^*=i}1_{\ell_i\ge L_i-t_1}q^{\tau_i}1_{Y_i\in B}]`$ on SL<sub>2</sub>(ℝ), so μ<sub>i</sub> ≤ P<sub>i</sub>, and
 ```math
-𝒩_i=\sum_{Q\in𝒫_{\delta_i^+}}𝔼_H\int_Q\int w_0(Q,H)w_2(H,z)\,q^{|H|}\,\delta_{WHz}\;d\nu_q(z)\,d\mu_i(W),\qquad𝒩=\sum_{i<I}𝒩_i+𝒩_{bad}.
+𝒩_i=\sum_{Q\in𝒫_{\delta_i^+}}𝔼_H\int_Q\int w_0(Q,H)w_2(H,z)\,q^{|H|}\,\delta_{WHz}\;d\nu_q(z)\,d\mu_i(W),\qquad𝒩=\sum_{i< I}𝒩_i+𝒩_{bad}.
 ```
 Then 0 ≤ 𝒩<sub>bad</sub> ≤ ν<sub>q</sub>, and its mass is at most ℙ(i<sup>\*</sup> = ∞)+ℙ(Ω<sub>0</sub><sup>c</sup>) plus the probability that one of the 9 cut-offs is not 1. In each cut-off one of the two angles is independent of the other one and has the law of α(H<sub>l</sub>), or ν<sub>q</sub>; so by Lemma 7.1 this probability is $`\le9e^{t/100}(4e^{-t})^{3/4}`$. By Proposition 7.4(d) $`𝒩_{bad}(𝕋)\le e^{-t/4}`$. The function $`f=\int|\Psi_N(\cdot-y)|d𝒩_{bad}(y)`$ satisfies ‖f‖<sub>1</sub> ≤ Ce<sup>−t/4</sup> and, by (6.1) and 𝐑(N), ‖f‖<sub>4</sub> ≤ Cλ<sup>−1</sup>. By Hölder $`\|\Delta_N𝒩_{bad}\|_2\le\|f\|_1^{1/3}\|f\|_4^{2/3}\le e^{-t/13}`$.
 

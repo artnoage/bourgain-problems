@@ -482,7 +482,7 @@ C\log(2/\beta')\sum_\omega\eta_\omega^{-1}\min(\omega,\beta')^{q-1}KE(F)\le C\be
 
 Fix numbers depending on p only:
 ```math
-c_\nu=\frac{2-q}{100},\qquad c_b=\frac{c_\nu}{64},\qquad0<c_5\le\frac{c_\nu}{2^{8}},\qquad c'\ge\frac{28c_\nu}{q-1}.
+c_\nu=\frac{2-q}{100},\qquad c_b=\frac{c_\nu}{64},\qquad0< c_5\le\frac{c_\nu}{2^{8}},\qquad c'\ge\frac{28c_\nu}{q-1}.
 ```
 
 **Proposition 5.1.** There are α<sub>0</sub>, C such that the following holds for α ≥ α<sub>0</sub>. Let F, G be waves of the indices i ∈ {1,3} and k ≠ i of the special system, m(F), m(G) ≤ 1, and let j be the third index. Suppose that the
@@ -735,7 +735,7 @@ c_6=\frac{c_b}8,\quad\varepsilon_I=\frac{q-1}4c_6,\quad c_5=\frac{q-1}8\varepsil
 ```
 Since 0 < q−1 < 1 and 4−p < 2, each of these numbers is smaller than the preceding one. The following inequalities will be used; a′ = ½−2<sup>−12</sup> as in Section 6.
 ```math
-c_5\le c_\nu/2^8,\qquad\varepsilon_I+2c_5+2c_6<c_b,\qquad c_6(q-1)>c_5+\varepsilon_I,\qquad\varepsilon_I(q-1)>qc_5;\qquad(8.1)
+c_5\le c_\nu/2^8,\qquad\varepsilon_I+2c_5+2c_6< c_b,\qquad c_6(q-1)>c_5+\varepsilon_I,\qquad\varepsilon_I(q-1)>qc_5;\qquad(8.1)
 ```
 ```math
 c_{\rm cut}(4-p)>4c_0+2\varepsilon_B,\qquad\varepsilon_B(q-1)>pc_0,\qquad2(q-1)>\varepsilon_B+pc_0;\qquad(8.2)
@@ -769,7 +769,7 @@ slab of width ≤ r in a direction D′ with |D′−e<sub>k</sub>| ≤ κ<sub>1
 
 *Stopped caps.* For r ≤ r<sub>0</sub> the complement of Θ<sub>i</sub><sup>dh</sup>(r) is the union of
 ```math
-\Theta_i^{st,1}(r)=\{r_{ij}>r\},\qquad\Theta_i^{st,2}(r)=\{r_{ij}\le r<r_{ik}\}.
+\Theta_i^{st,1}(r)=\{r_{ij}>r\},\qquad\Theta_i^{st,2}(r)=\{r_{ij}\le r< r_{ik}\}.
 ```
 By (8.4) the first set is e<sub>j</sub>-light and the second one e<sub>k</sub>-light up to scale r. For r > r<sub>0</sub> let Θ<sub>i</sub><sup>st,τ</sup>(r) = ∅. F<sub>i</sub><sup>dh,r</sup> and F<sub>i</sub><sup>st,τ,r</sup> are the corresponding partial sums, so $`F_i=F_i^{dh,r}+F_i^{st,1,r}+F_i^{st,2,r}`$ for all r ∈ 𝒮.
 

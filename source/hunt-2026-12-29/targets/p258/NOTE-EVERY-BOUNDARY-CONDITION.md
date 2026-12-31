@@ -86,11 +86,11 @@ $`x\ge0`$, $`n\ge1`$ let $`M_n(x,E)=A_{x+n}(E)\cdots A_{x+1}(E)`$ be the transfe
 
 *(a) For every compact interval $`I\subsetℝ\setminus\{-2,2\}`$ and every $`\varepsilon>0`$ there are $`c_1>0`$ and $`n_0`$ with*
 ```math
-|\{E\in I:\ \log R_E(n)<c_1n\}|\le\varepsilon\qquad\text{for all }n\ge n_0 .
+|\{E\in I:\ \log R_E(n)< c_1n\}|\le\varepsilon\qquad\text{for all }n\ge n_0 .
 ```
 *(b) For a.e. $`E\inℝ`$: $`\limsup_{n\to\infty}\frac1n\log R_E(n)>0`$, and the lower logarithmic density*
 ```math
-\underline d_E(c):=\liminf_{N\to\infty}\frac1{\log N}\sum_{n\le N}\frac1n1\{\log R_E(n)<cn\}\qquad\text{tends to }0\text{ as }c\to0 .
+\underline d_E(c):=\liminf_{N\to\infty}\frac1{\log N}\sum_{n\le N}\frac1n1\{\log R_E(n)< cn\}\qquad\text{tends to }0\text{ as }c\to0 .
 ```
 *(c) For a.e. $`t\inℝ`$ (for which $`H_t`$ has pure point spectrum by Theorem 4) every eigenfunction $`u`$ of $`H_t`$ has the following property: for every $`\eta>0`$ there is $`c>0`$ such that*
 ```math

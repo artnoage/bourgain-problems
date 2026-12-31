@@ -9,7 +9,7 @@
 We consider
 
 ```math
-\mathrm iu_t=-u_{xx}+V(x)u+\mu\,g'(|u|^2)u,\qquad0<x<\pi,\quad u(t,0)=u(t,\pi)=0,
+\mathrm iu_t=-u_{xx}+V(x)u+\mu\,g'(|u|^2)u,\qquad0< x<\pi,\quad u(t,0)=u(t,\pi)=0,
 ```
 
 with a multiplicative potential V whose Fourier coefficients are random and decay polynomially, and a local polynomial nonlinearity (for instance μ|u|<sup>2</sup>u).
@@ -31,7 +31,7 @@ The meaning of "actions of the order j<sup>−M</sup>" is explained in Section 1
 Let V<sub>1</sub> ∈ L<sup>∞</sup>(0,π) be real valued, let κ<sub>i</sub> > 0 (i ≥ 1), and let v = (v<sub>i</sub>)<sub>i≥1</sub> be independent random variables, v<sub>i</sub> uniformly distributed on [−κ<sub>i</sub>,κ<sub>i</sub>]. ℙ is the law of v on 𝒱 = ∏<sub>i</sub> [−κ<sub>i</sub>,κ<sub>i</sub>]. We consider the potentials
 
 ```math
-V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0<x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*,\qquad(1.1)
+V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0< x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*,\qquad(1.1)
 ```
 
 where K > 1, c<sub>0</sub> > 0, and τ<sub>\*</sub> ∈ (0,⅛] is an absolute constant for which Lemma 2.1 holds; τ<sub>\*</sub> = 1/30 is possible, see the proof of that lemma. For example κ<sub>i</sub> = c<sub>0</sub>i<sup>−K</sup> with small c<sub>0</sub>: *a random potential with polynomially decaying Fourier coefficients.* K may be as large as we like. (Only the lower bound κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup> and the summability are used. Further random Fourier coefficients which are independent of v, for instance those of cos(2i−1)x, can be included in V<sub>1</sub>. The results below are then to be read conditionally on V<sub>1</sub>: they hold for every fixed V<sub>1</sub>, with constants which do not depend on V<sub>1</sub>.)
@@ -39,7 +39,7 @@ where K > 1, c<sub>0</sub> > 0, and τ<sub>\*</sub> ∈ (0,⅛] is an absolute c
 The equation is
 
 ```math
-\mathrm iu_t=-u_{xx}+V_v(x)u+\mu\,g'(|u|^2)u\quad(0<x<\pi),\qquad u(t,0)=u(t,\pi)=0,\qquad(1.2)
+\mathrm iu_t=-u_{xx}+V_v(x)u+\mu\,g'(|u|^2)u\quad(0< x<\pi),\qquad u(t,0)=u(t,\pi)=0,\qquad(1.2)
 ```
 
 with μ ∈ ℝ and a real polynomial $`g(s)=\sum_{p=2}^{p_{\max}}g_ps^p`$, |g<sub>p</sub>| ≤ 1; g = ½s<sup>2</sup> is the cubic equation. If u(t,x) is a solution of (1.2) then u(−t,x) is a solution of $`\mathrm iu_t=u_{xx}-V_vu-\mu g'(|u|^2)u`$. The nonlinearity is local: it contains no smoothing operator, and V<sub>v</sub> acts by multiplication.
@@ -303,7 +303,7 @@ Indeed, if the first inequality holds for j, then the second follows from Lemma 
 *Structure of the result.* Let ν ∈ 𝒮<sub>j</sub>, or n<sub>1</sub>(ν) < N<sub>0</sub> (then we put j = −1). Since a monomial of the shell 𝒮<sub>j</sub> is removed only in the step j,
 
 ```math
-P^{(\infty)}_\nu=𝟏_{\{\nu\notinℛ\}}\Bigl(P_\nu^{(0)}+\sum_{0\le i<j}\Delta_{i,\nu}\Bigr)+\sum_{i\ge\max(j,0)}\Delta_{i,\nu}.\qquad(3.10)
+P^{(\infty)}_\nu=𝟏_{\{\nu\notinℛ\}}\Bigl(P_\nu^{(0)}+\sum_{0\le i< j}\Delta_{i,\nu}\Bigr)+\sum_{i\ge\max(j,0)}\Delta_{i,\nu}.\qquad(3.10)
 ```
 
 In the first sum n<sub>1</sub>(ν) ≥ N<sub>i+1</sub>, in the last sum n<sub>1</sub>(ν) < N<sub>i+1</sub>.
@@ -483,7 +483,7 @@ As in [A, Section 3.1] let m<sub>0</sub> ∈ ℕ, $`m_{n+1}=\lceil\frac54m_n\rce
 Then σ<sub>n</sub>−σ<sub>n+1</sub> = 8δ<sub>n</sub>, $`\frac54m_n\le m_{n+1}\le\frac54m_n+1`$ and
 
 ```math
-m_n-m_0\ge\tfrac n4m_0,\qquad\sum_{k<n}m_k\ge4(m_n-m_0)-4n.\qquad(4.9)
+m_n-m_0\ge\tfrac n4m_0,\qquad\sum_{k< n}m_k\ge4(m_n-m_0)-4n.\qquad(4.9)
 ```
 
 For given absolute constants C, a > 0 there is m<sub>\*</sub> such that
@@ -581,7 +581,7 @@ H_n=N_n+R_n+Q_n,\qquad N_n=\sum_j\omega_j^{(n)}(v)I_jy_j\qquad(v\in B_n),
 with coefficients in C<sup>1</sup>(B<sub>n</sub>), R<sub>n</sub> of degree ≤ 1 in y and without constant term, Q<sub>n</sub> containing only monomials of degree ≥ 2 in y, and
 
 ```math
-\omega_j^{(n)}=\omega_j^{(0)}+\sum_{k<n}\eta_j^{(k)},\qquad\eta_j^{(k)}=I_j^{-1}(R_k)_{(0,𝐞_j)},\qquad(4.14)
+\omega_j^{(n)}=\omega_j^{(0)}+\sum_{k< n}\eta_j^{(k)},\qquad\eta_j^{(k)}=I_j^{-1}(R_k)_{(0,𝐞_j)},\qquad(4.14)
 ```
 
 𝐞<sub>j</sub> the unit vector (η<sub>j</sub><sup>(k)</sup> is a function on the box B<sub>k</sub> ⊃ B<sub>n</sub>). Put
@@ -693,7 +693,7 @@ A^{(n+1)}=(a^{(n)}+A^{(n)}\circ\Phi_n)\circ𝒟_n,\qquad B^{(n+1)}=(P_nb^{(n)}+B
 Composition with 𝒟<sub>n</sub> does not increase |·|<sup>∘</sup><sub>σ</sub>. By Lemma 4.1 with δ = δ<sub>n</sub>, σ = σ<sub>n+1</sub> (note c<sub>s</sub> f<sub>n</sub> ≤ ½sδ<sub>n</sub>), $`|A^{(n)}\circ\Phi_n|^\circ_{\sigma_{n+1}}\le(1+Cf_n/\delta_n)|A^{(n)}|^\circ_{\sigma_n}`$. As ∏<sub>n</sub> (1+Cf<sub>n</sub>/δ<sub>n</sub>) ≤ 2 for m<sub>0</sub> large, we obtain by induction
 
 ```math
-|A^{(n)}|^\circ_{\sigma_n},\ |B^{(n)}|^\circ_{\sigma_n}\le2\sum_{i<n}f_i\le2^{-0.2m_0}.\qquad(4.23)
+|A^{(n)}|^\circ_{\sigma_n},\ |B^{(n)}|^\circ_{\sigma_n}\le2\sum_{i< n}f_i\le2^{-0.2m_0}.\qquad(4.23)
 ```
 
 Let 𝐊<sub>n</sub>(θ) = Ψ<sub>n</sub>(θ,0). As 𝒟<sub>n</sub>(θ,0) = (θ,0), $`A^{(n+1)}(\theta,0)-A^{(n)}(\theta,0)=a^{(n)}(\theta,0)+(A^{(n)}\circ\Phi_n-A^{(n)})(\theta,0)`$, and similarly for B. By Lemma 4.1 the |·|<sup>∘</sup><sub>σ<sub>n+1</sub></sub> of these differences are at most f<sub>n</sub>+Cf<sub>n</sub>/δ<sub>n</sub>, which is summable. Hence 𝐊<sub>n</sub> → 𝐊 = (θ+A(θ),B(θ)) uniformly on {|Im θ<sub>j</sub>| ≤ ½}, the Fourier coefficients converge, and (b) follows from (4.23) and Fatou's lemma, because σ<sub>n</sub> ≥ ½.

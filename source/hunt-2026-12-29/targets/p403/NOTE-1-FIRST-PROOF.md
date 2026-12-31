@@ -116,7 +116,7 @@ Fix $`\gamma=\gamma(d,\lambda)\in(0,\frac14]`$ and decrease θ<sub>0</sub> so th
 
 Put θ<sub>2</sub> = θ<sub>0</sub>/4 and $`|g|_{k,z}=L_k^{-d/2}\|e^{-\theta_2|\cdot-z|/L_k}g\|`$. By 1.3(c), L<sub>k</sub>-regular operators are bounded on |·|<sub>k,z</sub>, uniformly in k, z. Moreover
 ```math
-|P_tg|_{j,z}\le C|g|_{j,z}\ \ (0\le t\le4L_j^2),\qquad |P_tg|_{i,z}\le C|g|_{j,z}\ \ (i<j,\ \tfrac18L_j^2\le t\le4L_j^2).\qquad(2.1)
+|P_tg|_{j,z}\le C|g|_{j,z}\ \ (0\le t\le4L_j^2),\qquad |P_tg|_{i,z}\le C|g|_{j,z}\ \ (i< j,\ \tfrac18L_j^2\le t\le4L_j^2).\qquad(2.1)
 ```
 The first bound is Lemma 1.1 and Young. For the second, $`|P_tg(x)|^2\le\sum_yp_t(x-y)|g(y)|^2`$, $`p_t(x-y)\le CL_j^{-d}e^{-2\theta_2|x-y|/L_j}\le CL_j^{-d}e^{-2\theta_2|y-z|/L_j}e^{\theta_2|x-z|/L_i}`$ (as 2/L<sub>j</sub> ≤ 1/L<sub>i</sub>), and $`\sum_xe^{-\theta_2|x-z|/L_i}\le CL_i^d`$.
 
@@ -461,7 +461,7 @@ and the same for v̌. By Minkowski's inequality $`\big\|\|1_{Q_\iota}Z_m\check u
 ```
 Hence (11.6) and (11.7) give
 ```math
-𝗓_l(p)\le C_p(l+1)^{\frac d2}\Big[\Big(\frac{L_m}{L_l}\Big)^{\frac d2}\big(𝗓_m(p)+L_m^{-d}\big)+𝗓_m(2p)^2+L_l^{-d}\Big]\qquad(0\le m<l).\qquad(11.10)
+𝗓_l(p)\le C_p(l+1)^{\frac d2}\Big[\Big(\frac{L_m}{L_l}\Big)^{\frac d2}\big(𝗓_m(p)+L_m^{-d}\big)+𝗓_m(2p)^2+L_l^{-d}\Big]\qquad(0\le m< l).\qquad(11.10)
 ```
 Suppose that for some α ∈ (0,d/2) we have $`𝗓_m(p)\le C_pL_m^{-\alpha}`$ for all m ≥ 0 and all p = 2<sup>s</sup>; by Step 1 this is true for α = γ/2. In (11.10) take m = ⌊κl⌋, $`\kappa=\frac{d/2}{d/2+\alpha}\in(\frac12,1)`$. Since $`(1-\kappa)\frac d2=\kappa\alpha`$, both $`(L_m/L_l)^{d/2}L_m^{-\alpha}`$ and L<sub>m</sub><sup>−2α</sup> are at most CL<sub>l</sub><sup>−F(α)</sup> with $`F(\alpha)=2\kappa\alpha=\frac{2\alpha}{1+2\alpha/d}<\frac d2`$; the other two terms of (11.10) are smaller, since α, F(α) < d/2 < d. So $`𝗓_l(p)\le C_p(l+1)^{d/2}L_l^{-F(\alpha)}`$ for l ≥ 1, and also for l = 0 by (11.1). Hence the hypothesis holds with every exponent smaller than F(α) (and other constants C<sub>p</sub>). F is continuous and F(α) > α on (0,d/2), so finitely many repetitions, whose number depends only on (d,λ), reach the exponent 3d/8 < d/2.
 

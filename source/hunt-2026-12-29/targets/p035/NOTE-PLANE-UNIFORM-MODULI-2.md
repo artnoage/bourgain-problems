@@ -28,7 +28,7 @@ For $`x_0\inℝ^2`$, $`\rho>0`$ let $`\mathrm{PF}(x_0,\rho)`$ ("the place is fla
 ### 5.2. The comparison
 **Proposition 5.2.** *Let $`p\in B_k`$, $`p'\in B_{k'}`$ be good for $`(J,\omega)`$, and let*
 ```math
-R\ge\max(|x(p)-x(p')|,D(p),D(p')),\qquad0<R\le\epsilon_2\min(T(p),T(p')).
+R\ge\max(|x(p)-x(p')|,D(p),D(p')),\qquad0< R\le\epsilon_2\min(T(p),T(p')).
 ```
 *If no boundary (Section 2.2) has an angle $`\le3\theta_0`$ with $`e(p)`$ or $`e(p')`$, then $`|𝖴(p)-𝖴(p')|\le(A_*-1)R`$. In any case $`|𝖴(p)-𝖴(p')|\le(A_*+n)R`$.*
 
@@ -98,7 +98,7 @@ The numbers $`K_7`$, $`K_8\ge100K_7`$, and $`\epsilon`$ in the list of parameter
 
 *Proof.* Let $`𝒞`$ be the set of all $`p\in\bigcup B_k`$ with (6.3); it does not depend on $`(J,\omega)`$. If $`𝒞=\emptyset`$, let $`𝒩(x_0,\rho)`$ be the whole probability space. Let $`𝒞\ne\emptyset`$, and let $`k`$ be the largest level of its elements. By Lemma 3.1(c) for an element of $`𝒞`$ of level $`k`$
 ```math
-d_j(x_0)\ge s_j(x_0)\ge\frac\rho{8K_0\epsilon}-\rho\ge\frac\rho{10K_0\epsilon}>10K_7\rho\qquad(j<k).\qquad(6.4)
+d_j(x_0)\ge s_j(x_0)\ge\frac\rho{8K_0\epsilon}-\rho\ge\frac\rho{10K_0\epsilon}>10K_7\rho\qquad(j< k).\qquad(6.4)
 ```
 If $`𝒞`$ contained a point of a level $`j\le k-2`$, then $`d_{k-1}(x_0)\le\rho`$, against (6.4). So the elements of $`𝒞`$ have the levels $`k`$ or $`k-1`$.
 

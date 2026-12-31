@@ -9,7 +9,7 @@
 We consider
 
 ```math
-y_{tt}-y_{xx}+V(x)y+\mu f(y)=0,\qquad0<x<\pi,\quad y(t,0)=y(t,\pi)=0,
+y_{tt}-y_{xx}+V(x)y+\mu f(y)=0,\qquad0< x<\pi,\quad y(t,0)=y(t,\pi)=0,
 ```
 
 with a multiplicative potential V whose Fourier coefficients are random and decay polynomially, and a local odd polynomial nonlinearity (for instance μy<sup>3</sup>).
@@ -45,7 +45,7 @@ The meaning of "actions of the order j<sup>−M</sup>" is explained in Section 1
 Let V<sub>1</sub> ∈ L<sup>∞</sup>(0,π) be real valued, let κ<sub>i</sub> > 0 (i ≥ 1), and let v = (v<sub>i</sub>)<sub>i≥1</sub> be independent random variables, v<sub>i</sub> uniformly distributed on [−κ<sub>i</sub>,κ<sub>i</sub>]. ℙ is the law of v on 𝒱 = ∏<sub>i</sub> [−κ<sub>i</sub>,κ<sub>i</sub>]. We consider the potentials
 
 ```math
-V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0<x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*,\qquad(1.1)
+V_v(x)=V_1(x)-2\sum_{i\ge1}v_i\cos2ix\quad(0< x<\pi),\qquad\kappa_i\ge c_0i^{-K}\ (i\ge1),\qquad\|V_1\|_\infty+2\sum_{i\ge1}\kappa_i\le\tau_*,\qquad(1.1)
 ```
 
 where K > 1, c<sub>0</sub> > 0, and τ<sub>\*</sub> ∈ (0,⅛] is an absolute constant, chosen so small that Lemma 2.1 holds; τ<sub>\*</sub> = 1/150 is possible, see the proof of that lemma. For example κ<sub>i</sub> = c<sub>0</sub>i<sup>−K</sup> with small c<sub>0</sub>: *a random potential with polynomially decaying Fourier coefficients.* K may be as large as we like. (Other lower bounds, up to κ<sub>i</sub> ≥ c<sub>0</sub>e<sup>−ai</sup>, are treated in Appendices B and C. Only the lower bound κ<sub>i</sub> ≥ c<sub>0</sub>i<sup>−K</sup> and the summability are used. Further random Fourier coefficients which are independent of v, for instance those of cos(2i−1)x, can be included in V<sub>1</sub>; the results then hold conditionally on V<sub>1</sub>, with constants which do not depend on V<sub>1</sub>.) The last condition in (1.1), the smallness of the potential, is replaced in Appendix A by the positivity of −∂<sub>x</sub><sup>2</sup>+V<sub>v</sub>, if all the coefficients of cos kx, k ≥ 1, are random, and also for symmetric potentials.
@@ -53,7 +53,7 @@ where K > 1, c<sub>0</sub> > 0, and τ<sub>\*</sub> ∈ (0,⅛] is an absolute c
 The equation is
 
 ```math
-y_{tt}-y_{xx}+V_v(x)y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0,\qquad(1.2)
+y_{tt}-y_{xx}+V_v(x)y+\mu f(y)=0\quad(0< x<\pi),\qquad y(t,0)=y(t,\pi)=0,\qquad(1.2)
 ```
 
 for a real valued function y(t,x), with μ ∈ ℝ and f = G′, G(y) = ∑<sub>p=2</sub><sup>p<sub>max</sub></sup> g<sub>p</sub> y<sup>2p</sup>, |g<sub>p</sub>| ≤ 1; G = ¼y<sup>4</sup> is the cubic equation. The nonlinearity is local, and V<sub>v</sub> acts by multiplication and does not depend on time.
@@ -139,7 +139,7 @@ The proof also applies, with simplifications, to the equation in which the poten
 **Corollary 3.** *Let 0 < τ ≤ 1/20, let V<sub>j</sub> (j ≥ 1) be independent and uniformly distributed on [−τ,τ], and let V\* be the operator with V\*sin jx = V<sub>j</sub> sin jx. Theorem 1 and Corollaries 1 and 2 hold for the equation*
 
 ```math
-y_{tt}-y_{xx}+V*y+\mu f(y)=0\quad(0<x<\pi),\qquad y(t,0)=y(t,\pi)=0,
+y_{tt}-y_{xx}+V*y+\mu f(y)=0\quad(0< x<\pi),\qquad y(t,0)=y(t,\pi)=0,
 ```
 
 *with λ<sub>j</sub> = (j<sup>2</sup>+V<sub>j</sub>)<sup>1/2</sup>, ψ<sub>j</sub> = (2/π)<sup>1/2</sup> sin jx, for every M ≥ 2·10<sup>6</sup> and with constants which depend on τ, p<sub>max</sub>, M only.*
@@ -712,7 +712,7 @@ T^{(i+1)}=T^{(i)}-Y_i+E_i,\qquad E_i=\bigl(T^{(i)}\circ\varphi^1_{F_i}-T^{(i)}\b
 *Majorants.* Put σ<sup>(i)</sup> = σ<sub>n</sub>−4iδ. We define class functions, which depend on r̂<sub>n</sub>, q̂<sub>n</sub> only and not on the box B<sub>n+1</sub>, by ŷ<sub>0</sub> = r̂<sub>n</sub> and
 
 ```math
-\hat e_i=2\,𝒫_\delta\bigl(3^s\chi^{-s}\hat y_i\bigr)*\Bigl(\hat r_n+\hat q_n+\sum_{i'<i}\hat e_{i'}\Bigr),\qquad\hat y_{i+1}=\hat e_i.
+\hat e_i=2\,𝒫_\delta\bigl(3^s\chi^{-s}\hat y_i\bigr)*\Bigl(\hat r_n+\hat q_n+\sum_{i'< i}\hat e_{i'}\Bigr),\qquad\hat y_{i+1}=\hat e_i.
 ```
 
 We claim that for m<sub>0</sub> large, for all i ≤ 199,
@@ -872,7 +872,7 @@ A_x^{(n+1)}=(\Phi_n-\mathrm{id})_x+A_x^{(n)}\circ\Phi_n,
 rewritten in the variables of level n+1, which multiplies the coefficient at (l,m) by ρ<sub>n</sub><sup>|m|</sup> ≤ 1. With Lemma 4.3 we get $`[A^{(n+1)}]^\circ_{\sigma_{n+1}}\le f_n+(1+Cf_n/\delta_n)[A^{(n)}]^\circ_{\sigma_n}`$ (only the components z<sub>k</sub>, z̄<sub>k</sub> are considered), hence
 
 ```math
-[A^{(n)}]_{\sigma_n}^\circ\le2\sum_{i<n}f_i\le2^{-0.004m_0}.\qquad(4.19)
+[A^{(n)}]_{\sigma_n}^\circ\le2\sum_{i< n}f_i\le2^{-0.004m_0}.\qquad(4.19)
 ```
 
 Let $`𝐊_n(\theta)=\Psi_n(z=e^{\mathrm i\theta},\bar z=e^{-\mathrm i\theta})`$; in these points y = 0 at every level. The z<sub>k</sub>-component of 𝐊<sub>n</sub> is $`e^{\mathrm i\theta_k}(1+A_k^{(n)}(\theta))`$, A<sup>(n)</sup><sub>k,l</sub> = the coefficient of A<sup>(n)</sup><sub>z<sub>k</sub></sub> at (l+𝐞<sub>k</sub>,0). As supp l∪{k} = supp(l+𝐞<sub>k</sub>)∪{k} and |l| ≤ |l+𝐞<sub>k</sub>|+1, (4.19) gives |A<sup>(n)</sup>|<sup>∘</sup> ≤ e<sup>s/2</sup> 2<sup>−0.004m<sub>0</sub></sup> ≤ 2<sup>−m<sub>0</sub>/300</sup>. By Lemma 4.3 and (4.18) the differences A<sup>(n+1)</sup>−A<sup>(n)</sup> at y = 0 are bounded in the same way by f<sub>n</sub>+Cf<sub>n</sub>/δ<sub>n</sub>, which is summable. So 𝐊<sub>n</sub> converges uniformly on {|Im θ<sub>j</sub>| ≤ ½} to 𝐊, $`z_k=e^{\mathrm i\theta_k}(1+A_k)`$, and (b) follows. For real θ the points 𝐊<sub>n</sub>(θ), 𝐊(θ) are real.
@@ -1650,7 +1650,7 @@ A^{(n+1)}=(\Phi_n-\mathrm{id})+A^{(n)}\circ\Phi_n,
 rewritten in the variables of level n+1, which multiplies the coefficients by ρ<sub>n</sub><sup>|m|</sup> ≤ 1. By Lemma C.2(a) and (C.6) N<sub>n,σ<sub>n+1</sub></sub>(Φ<sub>n</sub>−id) ≤ 2f<sub>n</sub>. With Lemma C.2(c) and (d) we obtain
 
 ```math
-N_{n+1,\sigma_{n+1}}(A^{(n+1)})\le2f_n+\bigl(1+Cf_n/\delta_n\bigr)N_{n,\sigma_n}(A^{(n)}),\qquad\text{hence}\quad N_{n,\sigma_n}(A^{(n)})\le5\sum_{i<n}f_i\le2^{-0.004m_0}.\qquad\text{(C.7)}
+N_{n+1,\sigma_{n+1}}(A^{(n+1)})\le2f_n+\bigl(1+Cf_n/\delta_n\bigr)N_{n,\sigma_n}(A^{(n)}),\qquad\text{hence}\quad N_{n,\sigma_n}(A^{(n)})\le5\sum_{i< n}f_i\le2^{-0.004m_0}.\qquad\text{(C.7)}
 ```
 
 In the same way N<sub>n+1,σ<sub>n+1</sub></sub>(A<sup>(n+1)</sup>−A<sup>(n)</sup>) ≤ 2f<sub>n</sub>+Cf<sub>n</sub>/δ<sub>n</sub>, where A<sup>(n)</sup> is rewritten in the variables of level n+1.

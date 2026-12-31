@@ -17,7 +17,7 @@ In [B] the random Fourier coefficients of the potential are at least of the orde
 We consider the equation of [B],
 
 ```math
-\mathrm iu_t=-u_{xx}+V(x)u+\mu\,g'(|u|^2)u,\quad0<x<\pi,\qquad u(t,0)=u(t,\pi)=0,\qquad g(s)=\sum_{p=2}^{p_{\max}}g_ps^p,\ g_p\inℝ,\ |g_p|\le1,\qquad(1)
+\mathrm iu_t=-u_{xx}+V(x)u+\mu\,g'(|u|^2)u,\quad0< x<\pi,\qquad u(t,0)=u(t,\pi)=0,\qquad g(s)=\sum_{p=2}^{p_{\max}}g_ps^p,\ g_p\inℝ,\ |g_p|\le1,\qquad(1)
 ```
 
 with the potentials

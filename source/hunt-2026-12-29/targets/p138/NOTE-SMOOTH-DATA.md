@@ -30,7 +30,7 @@ There are no parameters in the equation. For $`f(y)=by`$ this is the cubic equat
 *Spaces and the flow.* We write $`u(x)=\sum_{n\inℤ}u_ne^{\mathrm inx}`$, $`\langle n\rangle=\max(1,|n|)`$ and $`\|u\|_{H^\sigma}^2=\sum_n\langle n\rangle^{2\sigma}|u_n|^2`$. $`C^\infty(𝕋)=\bigcap_\sigma H^\sigma(𝕋)`$ is a Fréchet space with these norms. There is a number $`r_0=r_0(f)\in(0,\frac12)`$ such that for every $`\varphi`$ in the ball
 
 ```math
-ℬ=\{\varphi\in H^1(𝕋):\|\varphi\|_{H^1}<r_0\}
+ℬ=\{\varphi\in H^1(𝕋):\|\varphi\|_{H^1}< r_0\}
 ```
 
 there is exactly one solution $`u\in C(ℝ,H^1(𝕋))`$ of (1.1) with $`u(0)=\varphi`$, and $`\|u(t)\|_{H^1}\le2r_0`$ for all $`t`$ (see [P, Section 4.1]). Let $`𝒳\subset H^1(𝕋)`$ be the union of the orbits $`\{u(t):t\inℝ\}`$ of all these solutions. $`𝒳`$ is an open set, and it is contained in the ball $`\{\|\varphi\|_{H^1}\le2r_0\}`$. For $`\varphi\in𝒳`$ let $`\Phi_t\varphi`$, $`t\inℝ`$, be the solution of (1.1) with the initial value $`\varphi`$. The maps $`\Phi_t`$ are homeomorphisms of $`𝒳`$, $`\Phi_{t+t'}=\Phi_t\circ\Phi_{t'}`$, and $`\Phi_t`$ maps $`𝒳\cap H^\sigma(𝕋)`$ onto itself for every $`\sigma\ge1`$, hence also $`𝒳\cap C^\infty(𝕋)`$.

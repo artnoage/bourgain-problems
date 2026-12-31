@@ -356,7 +356,7 @@ E|(H_l-v)^{-1}_{yx}|^{1/2} <= C M^{1/4} exp{-c d(x,y)/R(v)}." Here (their (2.1))
 `I_kappa = [-4+kappa,4-kappa]`, `d` "the max distance [...] with periodic representatives", `K_v = M/h(v) <= M`. So A.4 applies with `q = 1/2`, all `l`, `A_0 = C M^{1/4}`, `a = c/R(v) >= c exp(-C_0 M)`.
 
 (B2) S. Barez, *Exponential dynamical localization for the two-dimensional Anderson model with Gaussian-smoothed disorder*, hexagon:2612.00422v1 (4 December 2026), **Proposition 6**: "Fix sigma>0, E in R, 0<s<1/16, and q=s/2. There exist
-A_E<infinity, a_E>0 and N_E such that E|(H_{T_N}-E)^{-1}_{xy}|^q <= A_E e^{-a_E dist_{T_N}(x,y)} (N>=N_E). The site variables in this estimate have their original independent law rho. The constants A_E,a_E may vary with E." `T_N` is the torus
+A_E<infinity, a_E>0 and N_E such that E|(H_{T_N}-E)^{-1}\_{xy}|^q <= A_E e^{-a_E dist_{T_N}(x,y)} (N>=N_E). The site variables in this estimate have their original independent law rho. The constants A_E,a_E may vary with E." `T_N` is the torus
 of side `3^N` with the max-norm distance. So A.4 applies with this `q` and `l = 3^N`.
 
 (B3) OpenAI, *Pure-Point Spectrum for the Two-Dimensional Anderson Model at Every Positive Disorder* (openai/math, family 261, 23 September 2026), **Theorem 10.1 (True torus Green function)**: "Fix 0 < s < 1/16. There are constants A = A(h,E,s) < infinity,

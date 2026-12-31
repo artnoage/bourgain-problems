@@ -20,11 +20,11 @@ The changes below concern one missing sentence in Lemma 1, the robustness of the
    and mine were made without `-O`, so the Theorem is not affected.
    *Correction:* first executable line `if not __debug__: raise SystemExit("run without -O")`, or a function `check(cond)` that raises.
 
-2. **Small gap in the proof of Lemma 1 (uniqueness on [0,r_*]).** CERT.md lines 63-65. The contraction gives uniqueness only among
-   functions with |u - β| ≤ 1 on [0,r_*]; a second C² solution could a priori leave this set before r_*. Uniqueness is really used
+2. **Small gap in the proof of Lemma 1 (uniqueness on [0,r_\*]).** CERT.md lines 63-65. The contraction gives uniqueness only among
+   functions with |u - β| ≤ 1 on [0,r_\*]; a second C² solution could a priori leave this set before r_\*. Uniqueness is really used
    (Lemma 3: the sum of the power series IS u_β).
-   *Correction:* one sentence, for example: "Choose r_* so small that the right side of (2) even satisfies |·- β| ≤ 1/2 on this set; then a
-   solution cannot reach |u - β| = 1 on [0,r_*], so every solution lies in the set." (For the dependence on β use v = u - β, so that the
+   *Correction:* one sentence, for example: "Choose r_\* so small that the right side of (2) even satisfies |·- β| ≤ 1/2 on this set; then a
+   solution cannot reach |u - β| = 1 on [0,r_\*], so every solution lies in the set." (For the dependence on β use v = u - β, so that the
    set does not depend on β.)
 
 3. **The ratio intervals of the Theorem do not follow from its mass intervals.** CERT.md Section 0. From the stated mass intervals one

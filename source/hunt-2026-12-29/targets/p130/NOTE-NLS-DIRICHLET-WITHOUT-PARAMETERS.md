@@ -28,7 +28,7 @@
 We study the nonlinear Schrödinger equation with Dirichlet boundary conditions
 
 ```math
-\mathrm iu_t=-u_{xx}+f(|u|^2)u,\quad0<x<\pi,\qquad u(t,0)=u(t,\pi)=0,\qquad f(y)=\sum_{p=1}^df_py^p,\quad f_p\inℝ,\quad f'(0)\ne0 .
+\mathrm iu_t=-u_{xx}+f(|u|^2)u,\quad0< x<\pi,\qquad u(t,0)=u(t,\pi)=0,\qquad f(y)=\sum_{p=1}^df_py^p,\quad f_p\inℝ,\quad f'(0)\ne0 .
 ```
 
 There is no potential and no other parameter in the equation. We write $`u=\sqrt2\sum_{j\ge1}q_j\sin jx`$.
@@ -75,7 +75,7 @@ which comes from the terms of degree $`6`$ in the normal form (on the circle the
 We consider the nonlinear Schrödinger equation
 
 ```math
-\begin{gathered}\mathrm iu_t=-u_{xx}+f(|u|^2)u,\quad0<x<\pi,\qquad u(t,0)=u(t,\pi)=0,\\ f(y)=\sum_{p=1}^df_py^p,\quad f_p\inℝ,\quad b:=f_1=f'(0)\ne0.\end{gathered} \qquad(1.1)
+\begin{gathered}\mathrm iu_t=-u_{xx}+f(|u|^2)u,\quad0< x<\pi,\qquad u(t,0)=u(t,\pi)=0,\\ f(y)=\sum_{p=1}^df_py^p,\quad f_p\inℝ,\quad b:=f_1=f'(0)\ne0.\end{gathered} \qquad(1.1)
 ```
 
 There are no parameters in the equation; $`f`$ is fixed. We write
@@ -87,7 +87,7 @@ u(t,x)=\sqrt2\sum_{j\ge1}q_j(t)\sin jx,\qquad\|u\|_{H^\sigma}^2=\sum_{j\ge1}j^{2
 (For $`\sigma\ge0`$ this is, up to a constant factor, the norm of the odd $`2\pi`$-periodic extension of $`u`$ in $`H^\sigma(ℝ/2\piℤ)`$; $`H^\sigma`$ is the space of all $`u`$ with a finite norm; for $`\sigma>\frac52`$ this includes the conditions $`\partial_x^{2k}u(0)=\partial_x^{2k}u(\pi)=0`$, $`2k<\sigma-\frac12`$.) The initial data are random,
 
 ```math
-q_j(0)=a_j^{1/2}\zeta_j,\qquad a_j=Aj^{-M},\qquad0<A\le1, \qquad(1.3)
+q_j(0)=a_j^{1/2}\zeta_j,\qquad a_j=Aj^{-M},\qquad0< A\le1, \qquad(1.3)
 ```
 
 where the $`\zeta_j`$, $`j\inℕ=\{1,2,\dots\}`$, are independent and uniformly distributed, with respect to the area, on the annulus $`\{\zeta\inℂ:\frac12\le|\zeta|^2\le1\}`$. $`𝐏`$ is the distribution of $`\zeta=(\zeta_j)`$. The data belong to $`H^\sigma`$ for all $`\sigma<\frac{M-1}2`$, and never to $`H^{(M-1)/2}`$. $`𝕋^{ℕ}`$, $`𝕋=ℝ/2\piℤ`$, has the product topology. $`ℤ^{ℕ}_{\rm fin}`$ is the set of the $`k\inℤ^{ℕ}`$ with finite support.
@@ -145,7 +145,7 @@ So the monomial $`u_1\bar u_{-1}u_au_b\bar u_c\bar u_d`$ satisfies the conservat
 By Lemma 3.12 the terms of degree $`6`$ of the normal form which are functions of the actions give in the frequency $`\omega_j`$ the term
 
 ```math
--\frac{f'(0)^2}8\sum_{l\ne j}I_l^2\Bigl(\frac1{(j-l)^2}+\frac1{(j+l)^2}\Bigr),\qquad I_l=|q_l|^2,\qquad\frac1{(j-l)^2}+\frac1{(j+l)^2}=\frac2{j^2}+\frac{6l^2}{j^4}+\dots\quad(l<j),
+-\frac{f'(0)^2}8\sum_{l\ne j}I_l^2\Bigl(\frac1{(j-l)^2}+\frac1{(j+l)^2}\Bigr),\qquad I_l=|q_l|^2,\qquad\frac1{(j-l)^2}+\frac1{(j+l)^2}=\frac2{j^2}+\frac{6l^2}{j^4}+\dots\quad(l< j),
 ```
 
 where the coefficients of the expansion are positive. For a quadruple all sums $`\sum_j\kappa_jj^{-2k}`$, $`k\ge1`$, have the same sign (Lemma 3.11). So the contributions of the low modes to $`\kappa\cdot\omega`$ cannot cancel each other, and they are at least of the size $`A^2a^{-4}`$, up to a constant which depends on $`f'(0)`$, whereas the actions of the four modes are at most $`Aa^{-M}`$. (Lower bounds of this kind, which do not contain the actions of the high modes, were used before by Bernier, Faou and Grébert on the circle, for generic data and long times; see Section 12.) The proof has to show that this is the main term of $`\kappa\cdot\omega`$. All other terms have to be compared with the number $`\kappa\cdot z=\sum_j\kappa_jj^{-2}`$, which is much smaller than $`a^{-2}`$, if $`c-a`$ is much smaller than $`a`$.

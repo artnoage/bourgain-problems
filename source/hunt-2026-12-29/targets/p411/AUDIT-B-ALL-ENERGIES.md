@@ -188,7 +188,7 @@ Let |E| ≥ e^{−K}, ς = sgn E, 𝗐 = dim 𝖥_f.
 
 Write ℛ(u)/u = ℛ(0)/u+ℛ′(0)+H(u), so H(0) = 0. On |z| = ρ, (6.9) and q ≤ ρ² give ‖H‖ ≤ 6C₁₃ρ/η₀. By Cauchy ‖H′‖ ≤ 12C₁₃/η₀ for |u| ≤ ρ/2. For 0 < u′ < u ≤ u_* (and in the same way for negative u)
 
-  ς𝖬(u)−ς𝖬(u′) ≥ [(|E|−‖ℛ(0)‖)/(uu′)−12C₁₃/η₀](u−u′) ≥ [¾·52−12](C₁₃/η₀)(u−u′) = (27C₁₃/η₀)(u−u′),
+  ς𝖬(u)−ς𝖬(u′) ≥ \[(|E|−‖ℛ(0)‖)/(uu′)−12C₁₃/η₀](u−u′) ≥ [¾·52−12](C₁₃/η₀)(u−u′) = (27C₁₃/η₀)(u−u′),
 
 because uu′ ≤ u_*² = η₀|E|/(52C₁₃). This is at least the rate C₁₄/(2η₀) = 26C₁₃/η₀ of the text. ∎
 

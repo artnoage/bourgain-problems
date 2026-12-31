@@ -25,7 +25,7 @@ Zhiqiang Wan, Kailong Yang, "Lossless subcritical decoupling for positively curv
 **Is the step which my own method could not do really done?** Yes, and I find it right. In my own work on the range p >= 2(n-1)/(n-2), as in the older proofs, a transverse tuple of caps is paid for at every scale, so the loss grows with the number of scales. The paper measures the best constant only as a function K(M) of the number M of hyperplanes which cover the velocities; the number of scales is free. It counts how many covering hyperplanes ("labels") are left below a cube. If K(M) grew like M^α with α > 0, this number would fall from M^(1-o(1)) to 1 along almost every path. Three points make the contradiction work.
 (i) All classes of paths together cost only M^o(1), for any number of scales (L 1451-1460).
 (ii) The transverse tuple is chosen once for the whole iteration. Its price is H^C', where H is the number of hyperplanes at the initial depth only. The small transversality 2^-D costs a shift D of the depth and no factor (L 1917-1945, 2050-2060).
-(iii) After J steps the gain has the exponent α β_*^J times the full fall of the labels on an interval of length c. The price has the exponent C' times the fall on an initial interval of length about c 2^-J, and for a good starting point this fall is at most 3·2^-J (L 1694-1701). So the proof closes for large J exactly if 2β_* > 1, and this is a < 1+2/d.
+(iii) After J steps the gain has the exponent α β_\*^J times the full fall of the labels on an interval of length c. The price has the exponent C' times the fall on an initial interval of length about c 2^-J, and for a good starting point this fall is at most 3·2^-J (L 1694-1701). So the proof closes for large J exactly if 2β_\* > 1, and this is a < 1+2/d.
 Section 4 then removes M^ε, because M is at most a power of K and the overlap gains a fixed power of K.
 
 ## 2. Findings
@@ -41,10 +41,10 @@ None of them is a gap in the proof of Theorems 1.1 and 1.2.
 7. **Guth (L 1969).** The paper cites Theorem 1.3 of the journal version, which I could not open. In arXiv:0811.2251v2 the statement is Theorem 2.
 
 **Objections which I examined and rejected** (other readers may meet them):
-- *The exponent C' could depend on j_* or J.* No. Every loss in Prop. 3.6 is a power of 2H with an exponent depending on a, A, d only. Slow variation on balls of radius 2^(j_*) has fixed constants because k_0 >= j_*.
+- *The exponent C' could depend on j_\* or J.* No. Every loss in Prop. 3.6 is a power of 2H with an exponent depending on a, A, d only. Slow variation on balls of radius 2^(j_\*) has fixed constants because k_0 >= j_\*.
 - *The tuple could change from ball to ball.* No. In L 1855-1868 the good caps at each ball have total mass at least a power of 1/H, so one cap is good on balls with this share of the energy.
 - *K could be used with enlarged parameters.* No, see the list after the table.
-- *C_3 could depend on C_* (L 2591-2601).* No. C_3 comes from d, Λ, C_0, C_2 and the window; C_* is chosen after it.
+- *C_3 could depend on C_\* (L 2591-2601).* No. C_3 comes from d, Λ, C_0, C_2 and the window; C_\* is chosen after it.
 - *Removing Π could cost a power of r_D/ℓ (L 2623-2633).* No. W_D is a sum of terminal weights, which vary slowly at the scale 1/ℓ.
 - *Prop. 1.4 at the exponent A could be circular.* No. It needs Prop. 1.3 only in dimensions below d, for exponents below 1+2/d.
 
@@ -59,7 +59,7 @@ None of them is a gap in the proof of Theorems 1.1 and 1.2.
 | 5 | 636-664 | Lemma 2.1: interpolation between L^u and L² gives η^((a-u)/(2-u)), which is η^((a-1)/(3-a)) for u = (1+a)/2. The cone multipliers are linear images of one multiplier that is homogeneous of degree 0. | OK |
 | 6 | 668-769 | d = 1. Overlap: ∂_rΦ >= 2λr gives abs(r-r') ≲ s. (15): fix k between i and j, use the window for V_k^-1, then duality and the sum over k. Interpolation with power 2-q. HLS in dimension one with exponent 2/q. Last step with the powers a-1 and 2-a. | OK, all 1<q<=a<2 |
 | 7 | 786-848 | One velocity hyperplane. The partial minimum ψ has the same Hessian bounds (Schur complement). The thickness stays s², since the error is quadratic in ξ_d-r(ξ'). O(1) projected centers per cube. Minkowski in L^q over the slices. | OK |
-| 8 | 858-973 | Lemma 2.2. v is parallel to L and abs(πΔ) ~ D by convexity. The supports of F_iG_j lie in rectangles O(s_*) x O(b), b = Ds_*+ℓ², with overlap b/(Ds_*). Only the (d_0-1)-plane estimate with constant B_0+1 is used. Independent translations are allowed because the bound splits into two factors. | OK |
+| 8 | 858-973 | Lemma 2.2. v is parallel to L and abs(πΔ) ~ D by convexity. The supports of F_iG_j lie in rectangles O(s_\*) x O(b), b = Ds_\*+ℓ², with overlap b/(Ds_\*). Only the (d_0-1)-plane estimate with constant B_0+1 is used. Independent translations are allowed because the bound splits into two factors. | OK |
 | 9 | 977-999 | Lemma 2.3: Lemma 2.2 at width h with q = a, masses ‖F_H‖² <= K_1^(1/a) m_H. | OK |
 | 10 | 1001-1082 | Lemma 2.4: Hölder exponents γr/a, (1-γ)/a, (a-q)/a have the sum 1. (20): r = 2, γ = q-1; the constant K is used for each translate, whose integral is the same. | OK |
 | 11 | 1084-1157 | The largest mass tends to 0, s/s_* to infinity, both families keep mass bounded below. (22): ℓ²/(Ds_*) <= 1/κ_0, interpolation weight 2(a-1)/a. | OK |

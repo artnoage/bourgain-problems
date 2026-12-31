@@ -77,19 +77,18 @@ X_N^\flat=\Big\{g\in X_N:\ \int y^jg\,dy=0,\ 0\le j\le N-1\Big\},\qquad 𝒫_N=\
 **Theorem A.** *There are a closed real subspace Y<sub>0</sub> ⊂ X<sub>N</sub> of codimension exactly 2N+6, numbers r, C > 0 and a real-analytic map*
 
 ```math
-\Psi:\ B_r:=\{f\in Y_0:\|f\|_{X_N}<r\}\ \to\ X_N,\qquad \|\Psi(f)\|_{X_N}\le C\|f\|_{X_N}^2 ,
+\Psi:\ B_r:=\{f\in Y_0:\|f\|_{X_N}< r\}\ \to\ X_N,\qquad \|\Psi(f)\|_{X_N}\le C\|f\|_{X_N}^2 ,
 ```
 
 *(hence Ψ(0) = 0, DΨ(0) = 0) with the following properties.*
 
 1. *(Solutions.) For f ∈ B<sub>r</sub> the solution v of (0.1) with v(0) = Q+f+Ψ(f) exists for all τ ≥ 0, v ∈ C([0,∞); X<sub>N</sub>), and $`v(\tau)=e^{i\tau}(Q+\eta(\tau))`$ with*
-   ```math
-   \|\eta(\tau)\|_{H^N}\le C\|f\|_{X_N},\quad \|\eta(\tau)\|_{L^\infty}\le C\langle\tau\rangle^{-1/2}\|f\|_{X_N},\quad \|e^{-c\langle y\rangle}\eta(\tau)\|_{H^N}\le C_c\langle\tau\rangle^{-N/2-3/4}\|f\|_{X_N}\ \ (c>0).\qquad(0.9)
-   ```
+
+   $`\displaystyle \|\eta(\tau)\|_{H^N}\le C\|f\|_{X_N},\quad \|\eta(\tau)\|_{L^\infty}\le C\langle\tau\rangle^{-1/2}\|f\|_{X_N},\quad \|e^{-c\langle y\rangle}\eta(\tau)\|_{H^N}\le C_c\langle\tau\rangle^{-N/2-3/4}\|f\|_{X_N}\ \ (c>0).\qquad(0.9)`$
 2. *(Scattering.) There is v<sub>+</sub> ∈ X<sub>N</sub><sup>♭</sup> with*
-   ```math
-   \big\|v(\tau)-e^{i\tau}Q-e^{i\tau\partial_y^2}v_+\big\|_{H^N}\to0\qquad(\tau\to\infty).\qquad(0.10)
-   ```
+
+   $`\displaystyle \big\|v(\tau)-e^{i\tau}Q-e^{i\tau\partial_y^2}v_+\big\|_{H^N}\to0\qquad(\tau\to\infty).\qquad(0.10)`$
+
    *The map f ↦ v<sub>+</sub> is the restriction to B<sub>r</sub> of a real-linear isomorphism of Y<sub>0</sub> onto X<sub>N</sub><sup>♭</sup>.*
 3. *(Manifold.) $`ℳ_0:=\{Q+f+\Psi(f):f\in B_r\}`$ is a real-analytic submanifold of X<sub>N</sub> of codimension exactly 2N+6, with tangent space Y<sub>0</sub> at Q. More precisely, let Z<sub>0</sub> be any complement of Y<sub>0</sub> in X<sub>N</sub> ($`\dim_{ℝ}Z_0=2N+6`$). If r is small enough (depending on Z<sub>0</sub>), then $`ℳ_0=\{Q+f+G(f):f\in U\}`$ with an open set U ∋ 0 in Y<sub>0</sub> and a real-analytic map G: U → Z<sub>0</sub>, G(0) = 0, DG(0) = 0. In words: for every small f ∈ Y<sub>0</sub> there is exactly one correction G(f) ∈ Z<sub>0</sub> with $`Q+f+G(f)\inℳ_0`$, and it depends analytically on f.*
 4. *(Uniqueness.) There is ε<sub>1</sub> > 0 such that every solution v ∈ C([0,∞); X<sub>N</sub>) of (0.1) whose perturbation $`\eta=e^{-i\tau}v-Q`$ satisfies $`\sup_{\tau\ge0}|z(\tau)|_\tau<\varepsilon_1`$ has v(0) ∈ ℳ<sub>0</sub>. Here z(τ) is the profile of η(τ) and |·|<sub>τ</sub> is the norm, defined in (4.5) and (2.15). Conversely, the solutions of part 1 satisfy $`\sup_\tau|z(\tau)|_\tau\le C\|f\|_{X_N}`$.*
@@ -425,9 +424,9 @@ For fixed k this is a linear combination of solutions of (E<sub>k</sub>), so it 
 1. *θ<sub>σ</sub>(·,k) solves (E<sub>k</sub>) on ℝ; it is even in y for σ = + and odd in y for σ = −.*
 2. *$`\theta_\sigma(y,-k)=-\theta_\sigma(y,k)`$ and $`\delta_\sigma(-k)=-\delta_\sigma(k)`$. In particular θ<sub>σ</sub>(·,0) = 0, δ<sub>σ</sub>(0) = 0.*
 3. *For y ≥ 0*
-   ```math
-   p_\sigma(y,k)=\sin(ky+\delta_\sigma(k))+r_\sigma(y,k),\qquad |\partial_k^a\partial_y^br_\sigma|+|\partial_k^a\partial_y^bq_\sigma|\le C_{ab}\langle k\rangle^{b-1}e^{-y/2},\qquad(2.7)
-   ```
+
+   $`\displaystyle p_\sigma(y,k)=\sin(ky+\delta_\sigma(k))+r_\sigma(y,k),\qquad |\partial_k^a\partial_y^br_\sigma|+|\partial_k^a\partial_y^bq_\sigma|\le C_{ab}\langle k\rangle^{b-1}e^{-y/2},\qquad(2.7)`$
+
    *and $`r_\sigma(y,0)=q_\sigma(y,0)=0`$.*
 4. *$`e^{\pm i\delta_\sigma}\in𝒪_0`$, and $`e^{2i\delta_\sigma}-\varepsilon_\sigma\in𝒪_{-1}`$ with ε<sub>+</sub> = −1, ε<sub>−</sub> = +1.*
 
@@ -476,9 +475,8 @@ Both maps are real-linear; ℱ<sub>σ</sub>[f] is odd in k.
 2. *$`ℱ[Af]=-i(1+k^2)ℱ[f]`$ for f ∈ H<sup>2</sup>. If ⟨k⟩<sup>2</sup>h ∈ L<sup>2</sup>, then 𝒢[h] ∈ H<sup>2</sup> and $`A\,𝒢[h]=𝒢[-i(1+k^2)h]`$.*
 3. *ℱ𝒢 = I on $`(L^2_{odd})^2`$.*
 4. *P<sub>0</sub> := I−𝒢ℱ is a projection in L<sup>2</sup>(ℝ; ℂ) with range N<sub>0</sub>. If (n<sub>j</sub>)<sub>j≤6</sub> is a basis of N<sub>0</sub>, there is a unique basis (m<sub>j</sub>)<sub>j≤6</sub> of N<sub>0</sub> with $`\omega(n_i,m_j)=\delta_{ij}`$, and*
-   ```math
-   P_0f=\sum_{j=1}^6\omega(f,m_j)\,n_j .\qquad(2.10)
-   ```
+
+   $`\displaystyle P_0f=\sum_{j=1}^6\omega(f,m_j)\,n_j .\qquad(2.10)`$
 
 *Proof.* **1.** The even part f<sub>+</sub> and the odd part f<sub>−</sub> of f satisfy $`ℱ_\sigma[f]=ℱ_\sigma[f_\sigma]`$, and by (2.7)
 

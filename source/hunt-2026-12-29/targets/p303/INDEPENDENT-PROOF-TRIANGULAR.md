@@ -235,7 +235,7 @@ and the first term on the right is holomorphic near $`(0,0)`$. So (5.6) holds ne
 
 *Reduction to parameters.* $`𝒩`$ is invariant under $`C\mapsto\pi C\pi^*`$ (this permutes the $`r_j`$, fixes $`\beta`$ and maps $`s`$ to $`\pm s`$) and under $`C\mapsto\bar C`$ (which fixes $`r,s`$ and maps $`\beta`$ to $`-\beta`$). As $`\bar C_*=C_*`$ and $`\pi^*E\pi`$ is diagonal, the statement for $`\Omega'`$ follows from that for $`\pi\Omega'\pi^*`$ or $`\overline{\Omega'}`$. So we may assume that $`\Omega'`$ contains a coin $`C`$ with $`0<r_0<r_1<r_2`$, $`\beta\in[0,\pi]`$. Here $`r_j<1`$, since $`r_j=1`$ implies $`s=0`$. As $`S(r,0)\ge S(r,\beta)>0`$ and the last two factors of $`S(r,0)`$ in (2.3) are positive, $`r`$ lies in
 ```math
-ℬ=\{0<r_0<r_1<r_2,\ r_1+r_2<1+r_0\}
+ℬ=\{0< r_0< r_1< r_2,\ r_1+r_2<1+r_0\}
 ```
 (on $`ℬ`$ automatically $`r_2<1`$, and $`S(r,0)>0`$). Let $`𝒟`$ be the set of $`(r,\beta)`$, $`r\in ℬ`$, $`0<\beta<\pi`$, with $`S(r,\beta)>0`$ and without (N3)–(N5). It is open in $`ℝ^4`$. $`\Omega'`$ is open and $`\Pi`$ is an open map near $`C`$; so, changing $`C`$ a little, we may assume $`(r,\beta)\in 𝒟`$. Let $`r^*=(\frac13,\frac23,\frac23)`$. I shall prove:
 
@@ -258,7 +258,7 @@ V=\frac{\tau_1^2+\tau_1\tau_2+\tau_2^2}{\tau_1+\tau_2},\quad e_1=V^2+3\ell^2,\qu
 ```
 In region II
 ```math
-V<v_M<\sqrt{e_1}.\qquad(6.3)
+V< v_M<\sqrt{e_1}.\qquad(6.3)
 ```
 First, $`e_2^2-4V^2g^2=9\ell^8+8\ell^6V^2+12\ell^4Vq>0`$. Second, with $`a_j=1/r_j`$, $`4e_1g^2-e_2^2=g^4(a_0+a_1+a_2)(-a_0+a_1+a_2)(a_0-a_1+a_2)(a_0+a_1-a_2)>0`$.
 
@@ -296,9 +296,9 @@ In region I take $`x^*=r^*`$; region I is the cone $`\{0<r_0<\frac{r_1r_2}{r_1+r
 - **E.** Base $`\{V^2+9\ell^2<1\}`$ by (b), (a): (H) with $`N=\sqrt{V^2+9\ell^2}`$.
 - **C.** Base $`\{V^2+\ell^2<1,\ e_1\neq1\}`$: if $`V^2+\ell^2\ge1`$, then $`b_1=\beta_{\max}`$; if $`e_1=1`$, then $`b_2=\beta_{\max}`$; otherwise $`r\in ℬ`$, $`b_1,b_2<\beta_{\max}`$ and $`b_1,b_2<b_3`$ by (a), (b), (c). The part $`e_1<1`$ (where $`V^2+\ell^2<1`$ automatically): (H) with $`N=\sqrt{e_1}`$. The part $`e_1>1`$: writing $`\ell^2=(1-V^2)y`$ it is $`\{V<1,\frac13<y<1\}`$; keep $`y`$ fixed and apply (H) to $`(\tau_1,\tau_2)`$ in the cone $`0<\tau_1<\tau_2`$ with $`N=V`$, $`x^*=(\frac23,\frac23)`$; then $`V\to1`$ and $`\ell\to0`$.
 - **B.** In the base $`V^2+\ell^2<1`$ and $`v_M<1`$ (otherwise $`b_1=\beta_{\max}`$ or $`b_2=0`$). For the points $`tr`$, as long as $`t^2(V^2+\ell^2)\le1`$ and $`tv_M\le1`$, $`\gamma`$ does not change and
-  ```math
-  b_2-b_1=\tfrac\pi2-\gamma-\bigl[\arcsin(tv_M)-\arcsin(tV)\bigr],\qquad(6.5)
-  ```
+
+  $`\displaystyle b_2-b_1=\tfrac\pi2-\gamma-\bigl[\arcsin(tv_M)-\arcsin(tV)\bigr],\qquad(6.5)`$
+
   which decreases in $`t`$ since $`v_M>V`$. So with $`r`$ all $`tr`$, $`0<t\le1`$, are in the base. The base contains $`\{e_1\le1\}`$: for $`e_1=1`$, $`V^2+\ell^2<1`$ and $`b_1<\beta_{\max}=b_2`$ by (a), (c); for $`e_1<1`$ scale down from $`r/\sqrt{e_1}`$. So first go from $`r`$ to $`tr`$ with $`e_1(tr)<1`$, then use (H) with $`N=\sqrt{e_1}`$ in $`\{e_1<1\}`$.
 - **D.** In the base $`e_1>1`$, as $`\{e_1\le1\}`$ belongs to the base of B. Let $`t_1=(V^2+\ell^2)^{-1/2}`$. The segment from $`r`$ to $`t_1r`$ is in the base. At its points with $`V^2+\ell^2\ge1`$ (scaling down, or the end point): they are in $`ℬ`$, because $`r_1+r_2-r_0<1`$ is kept when scaling down, resp. by (a) if $`V^2+\ell^2=1`$; $`b_1=\beta_{\max}`$; and $`e_1>1`$, so $`b_2<\beta_{\max}`$ by (c). At its points $`tr`$ with $`V^2+\ell^2<1`$ (scaling up): they are in $`ℬ`$ by (a); either $`tv_M\ge1`$ and $`b_2=0<b_1`$, or $`tv_M<1`$ and $`b_2-b_1`$ is by (6.5) smaller than at $`r`$, so negative. So we may assume $`\ell=\sqrt{1-V^2}`$, $`V<1`$. All such points are in the base, by (a), (c) and $`e_1=1+2\ell^2>1`$. Move $`(\tau_1,\tau_2)`$ by (H) with $`N=V`$ to $`(\frac23,\frac23)`$; then $`\ell\to0`$.
 

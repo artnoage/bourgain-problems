@@ -177,7 +177,7 @@ By (A) and (7.2), $`\Psi=\Phi_{F_{-1}}\circ\Phi_{F_0}\circ\cdots\circ\Phi_{F_{J-
 *Step 1. If $`\xi\in\Xi_J`$ and $`|I_n(v)-\xi_n|\le e^{-2.2\ell_J}a_n/100`$ for all $`n\in\Lambda`$, then $`|E(\Psi(v))-E(v)|\le1/10`$.* Such $`v`$ lie in $`𝒰_J(\xi)`$. Let $`v_J=v`$, $`v_i=\Phi_{F_i}(v_{i+1})`$ for $`i=J-1,\dots,-1`$. Let $`c_j(n)=e^{-2\tau_n^{(j)}-0.2\ell_j}`$ if $`n\in\mathrm{In}_j`$, $`c_j(n)=e^{-0.1\ell_j}`$ otherwise. By downward induction the whole orbit from $`v_{i+1}`$ to $`v_i`$ satisfies
 
 ```math
-|I_n-\xi_n|\le a_n(e^{-2.2\ell_J}/100+\sum_{i\le j<J}c_j(n)) .
+|I_n-\xi_n|\le a_n(e^{-2.2\ell_J}/100+\sum_{i\le j< J}c_j(n)) .
 ```
 
 If $`n\in\mathrm{In}_i`$, then $`n\in\mathrm{In}_j`$ and $`\tau_n^{(j)}\ge\tau_n^{(i)}`$ for $`j\ge i`$ by (3.2), and $`2\tau_n^{(i)}\le2.12\ell_i`$, so the bracket is $`\le\tfrac12e^{-2\tau_n^{(i)}}`$. If $`n\notin\mathrm{In}_i`$, it is $`\le\tfrac12`$. So points with this bound are $`i`$-typical (with respect to $`\xi|_{\mathrm{In}_i}`$) with room to spare, and by continuity Lemma 9.2 applies on the whole orbit and gives the bound at $`i`$. The total change of $`E`$ is $`\le\sum_{i\ge-1}e^{-0.1\ell_i}\le1/10`$.

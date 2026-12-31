@@ -248,7 +248,7 @@ By Lemma 2.4 $`|\hat G(p)|\le Ce^{-cL''^2|p|^2}`$, so by (3.5) the first term is
 ```
 By induction 2C<sub>\*</sub> ϕ<sub>k</sub><sup>θ</sup> ≤ 1, so $`\phi_{k+1}\le\phi_k^{2-2\theta}\le\phi_k\le\delta_0`$ and L<sub>k+1</sub> ≥ 2L<sub>k</sub>. Moreover f<sub>m</sub>(L<sub>k</sub>) ≤ ϕ<sub>k</sub>: since $`(L_k/L_{k+1})^{d/2}=\phi_k`$, Proposition 3.1 gives $`f_m(L_{k+1})\le C_*(\phi_k\phi_k^{1-\theta}+\phi_k^{2-\theta})=\phi_{k+1}`$. For ψ<sub>k</sub> = log(1/ϕ<sub>k</sub>) we have $`\psi_{k+1}\ge(2-2\theta)\psi_k`$, hence
 ```math
-\log\frac{L_k}{L_0}=\frac2d\sum_{i<k}\psi_i\le\frac2d\psi_k\sum_{i\ge1}(2-2\theta)^{-i}=\frac{2\psi_k}{d(1-2\theta)},\qquad\text{i.e. }\ \phi_k\le(L_k/L_0)^{-\frac d2(1-2\theta)} .
+\log\frac{L_k}{L_0}=\frac2d\sum_{i< k}\psi_i\le\frac2d\psi_k\sum_{i\ge1}(2-2\theta)^{-i}=\frac{2\psi_k}{d(1-2\theta)},\qquad\text{i.e. }\ \phi_k\le(L_k/L_0)^{-\frac d2(1-2\theta)} .
 ```
 Let L ≥ 2L<sub>0</sub> and choose k with $`2L_k\le L<2L_{k+1}`$. Then $`\phi_k=(L_k/L_{k+1})^{d/2}\le(2L_k/L)^{d/2}`$, and Proposition 3.1 gives
 ```math
@@ -345,7 +345,7 @@ Then there are homogeneous matrix polynomials 𝒫<sub>ℓ</sub> of degree ℓ, 
 ```
 Let [F]<sub>ℓ</sub> be the homogeneous part of degree ℓ of the Taylor series of F at 0. By (6.1) $`\sup_{|\nu|=1}|[\Phi_j]_\ell(\nu)|\le C(1+j)^\ell2^{(\ell-s)j}`$, which is summable over j for ℓ ≤ k−1 < s. So the limits $`𝒫_\ell:=\lim_J[F_J]_\ell=[F_0]_\ell+\sum_j[\Phi_j]_\ell`$ exist and are homogeneous polynomials; [F<sub>0</sub>]<sub>ℓ</sub> is bounded by (H2) and Cauchy's estimate. Let p = σν be outside the null sets in (H1), $`\gamma_02^{-J-2}<\sigma\le\gamma_02^{-J-1}`$, J ≥ 0. Then $`|ℬ(p)-F_J(p)|\le C_02^{-sJ}\le C|p|^s`$. For $`F_J=F_0+\sum_{j<J}\Phi_j`$, Taylor's formula on the segment [0,p], (6.1) with ℓ = k, and (H2) for F<sub>0</sub> give
 ```math
-\Big|F_J(p)-\sum_{\ell<k}[F_J]_\ell(p)\Big|\le C|p|^k\Big(1+\sum_{j<J}(1+j)^k2^{(k-s)j}\Big)\le C|p|^k(1+J)^{k+1}2^{(k-s)J}\le C|p|^s(1+J)^{k+1}.
+\Big|F_J(p)-\sum_{\ell< k}[F_J]_\ell(p)\Big|\le C|p|^k\Big(1+\sum_{j< J}(1+j)^k2^{(k-s)j}\Big)\le C|p|^k(1+J)^{k+1}2^{(k-s)J}\le C|p|^s(1+J)^{k+1}.
 ```
 Finally $`\sum_{\ell<k}|[F_J]_\ell(p)-𝒫_\ell(p)|\le C\sum_{\ell<k}|p|^\ell\sum_{j\ge J}(1+j)^\ell2^{(\ell-s)j}\le C|p|^s(1+J)^k`$. For $`\gamma_0/2\le|p|\le2\gamma_0`$ the claim is trivial. ∎
 
@@ -553,7 +553,7 @@ Since $`|\widetilde{𝒞}T|,|\widetilde{𝒞}'T'|\le\frac12`$ there, (5.2) shows
 ```
 Now we repeat the proof of Lemma 6.2 with k = s = 2d. (H1) holds by Proposition 8.3(b) as in the proof of Proposition 6.3, and (9.1) takes the place of (6.1), so that the factors (1+j)<sup>ℓ</sup> disappear. Let [F]<sub>ℓ</sub> and $`𝒫_\ell=\lim_J[F_J]_\ell`$ be as there, and $`\gamma_02^{-J-2}<|p|\le\gamma_02^{-J-1}`$, J ≥ 0. Then, outside a null set, $`|ℬ(p)-F_J(p)|\le C2^{-2dJ}\le C|p|^{2d}`$;
 ```math
-\Big|F_J(p)-\sum_{\ell<2d}[F_J]_\ell(p)\Big|\le C|p|^{2d}\Big(1+\sum_{j<J}1\Big)=C|p|^{2d}(1+J);\qquad\sum_{\ell<2d}|[F_J]_\ell(p)-𝒫_\ell(p)|\le C\sum_{\ell<2d}|p|^\ell\sum_{j\ge J}2^{(\ell-2d)j}\le C|p|^{2d}.
+\Big|F_J(p)-\sum_{\ell<2d}[F_J]_\ell(p)\Big|\le C|p|^{2d}\Big(1+\sum_{j< J}1\Big)=C|p|^{2d}(1+J);\qquad\sum_{\ell<2d}|[F_J]_\ell(p)-𝒫_\ell(p)|\le C\sum_{\ell<2d}|p|^\ell\sum_{j\ge J}2^{(\ell-2d)j}\le C|p|^{2d}.
 ```
 So $`|ℬ(p)-\sum_{\ell<2d}𝒫_\ell(p)|\le C|p|^{2d}\log(2+1/|p|)`$ for a.e. |p| ≤ ½γ<sub>0</sub>, and trivially for larger |p|. The passage from p to ξ(p) costs C|p|<sup>2d</sup> as in Section 7. By uniqueness the coefficients are the B<sub>α</sub> of Theorem 1. ∎
 

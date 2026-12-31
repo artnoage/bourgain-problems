@@ -28,7 +28,7 @@ of the periodic function sum_m H_x(v+m). Bessel's inequality and Cauchy-Schwarz 
   sum_i |Q_i g(x)|^2 <= C int (1+|v|)^{d+1} |check chi(v)|^2 |g(x-v/s)|^2 dv <= C_N int |g(x-v/s)|^2 (1+|v|)^{-d-2N} dv.
 The constant does not depend on s, alpha, the number of caps. If g = 0 outside E and s dist(x,E) >= 2^j - 1, only |v| >= 2^j - 1 contributes. So the
 right side is at most C_N 2^{-2Nj} M(|g|^2)(x), and the weak (1,1) bound of M gives the weak L^2 bound of the square root. For an exponent
-b = (2a)' < 2 and a set B' of finite measure: ||S||_{L^b(B')} <= C |B'|^{1/b-1/2} ||S||_{L^{2,infinity}}. All this is as in the paper.
+b = (2a)' < 2 and a set B' of finite measure: ||S||\_{L^b(B')} <= C |B'|^{1/b-1/2} ||S||\_{L^{2,infinity}}. All this is as in the paper.
 
 ## P3. Section 3.4 when U or V is empty (lines 2315, 2352-2355, 2385-2388)
 

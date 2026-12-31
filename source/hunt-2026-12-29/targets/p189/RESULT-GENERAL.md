@@ -221,7 +221,7 @@ Finally $`|\varphi_i(x)||\varphi_i(y)|=A_i^{2/3}(\varphi_i(y)^2)^{1/3}`$. By Hö
 *Change of variables.* Outside a null set of V ∈ ℝ<sup>n</sup> no eigenvector vanishes at any site. (If $`H_\Lambda\varphi=E\varphi`$, φ ≠ 0 and φ(z) = 0, then 1 < z < n and $`\varphi(z\pm1)\ne0`$, because two consecutive zeros, or a zero at an end point, force φ = 0. So E is a common eigenvalue of $`H_{\{1,\dots,z-1\}}`$ and $`H_{\{z+1,\dots,n\}}`$. The resultant of the two characteristic polynomials is a polynomial in V that does not vanish identically: take V = 0 on the left and V = 10 on the right.) For the i-th eigenpair (E,φ) of the potential $`V=(V_1,\dots,V_n)`$ use the coordinates E, $`\xi_z=\varphi(z+1)/\varphi(z)`$ (z < c), $`\xi_z=\varphi(z-1)/\varphi(z)`$ (z > c). The eigenvalue equation says
 
 ```math
-V_z=E-\xi_z-\xi_{z-1}^{-1}\ (z<c),\qquad V_c=E-\xi_{c-1}^{-1}-\xi_{c+1}^{-1},\qquad V_z=E-\xi_z-\xi_{z+1}^{-1}\ (z>c),\qquad(3.1)
+V_z=E-\xi_z-\xi_{z-1}^{-1}\ (z< c),\qquad V_c=E-\xi_{c-1}^{-1}-\xi_{c+1}^{-1},\qquad V_z=E-\xi_z-\xi_{z+1}^{-1}\ (z>c),\qquad(3.1)
 ```
 
 with $`\xi_0^{-1}=\xi_{n+1}^{-1}=0`$. Conversely, for given E ∈ ℝ and ξ<sub>z</sub> ≠ 0 (z ≠ c) let V be defined by (3.1); then the function with φ(c) = 1 and the given ratios is an eigenvector of H<sub>Λ</sub> for the eigenvalue E. So $`(V,i)\mapsto(E,\xi)`$ is a bijection between sets of full measure in $`ℝ^n\times\{1,\dots,n\}`$ and in ℝ<sup>n</sup>.

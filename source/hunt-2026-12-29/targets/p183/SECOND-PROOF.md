@@ -418,7 +418,7 @@ By (1.2) $`|B_i\hat z_i|^2\ge e^b\sin^2(z_i-x_{B_i})`$. If 𝐭 < −D/10, then 
 By (1.3) $`\{x:|q_w(\hat x)|\le s\}`$ is contained in two arcs of length at most C√s, for every s > 0. We have $`z=B_1z_1`$, and if $`|z_1-x_{B_1}|\ge e^{-D/20}`$, then z is within $`Ce^{-b+D/20}\leq e^{-D/20}`$ of
 Y(B<sub>1</sub>). So by Lemma 5.2
 ```math
-𝐏(|q_w(\hat z)|<e^{-D/10})\lesssim e^{-D/22}.\qquad(7.1)
+𝐏(|q_w(\hat z)|< e^{-D/10})\lesssim e^{-D/22}.\qquad(7.1)
 ```
 
 Let $`\chi_1\in C_c^\infty(𝐑)`$, 0 ≤ χ<sub>1</sub> ≤ 1, χ<sub>1</sub> = 1 on [−D/10,44], $`\mathrm{supp}\,\chi_1\subset[-D/5,50]`$, with derivatives bounded independently of D, and let $`\chi_2(x)=\chi(e^{D/10}q_w(\hat x))`$ with
@@ -555,7 +555,7 @@ $`V\in𝒢_{n,i}:=\{V:\phi_{i+1}(V)-\phi_i(V)\ge2q_n\}`$ for some i < I<sub>n</s
 Call a cell Q of depth s<sub>i</sub> *rich* if $`\mu^n(𝒢_{n,i}\cap Q)\ge e^{-q_n}\mu^n(Q)`$, let 𝒢′<sub>n,i</sub> be the union of $`𝒢_{n,i}\cap Q`$ over the rich Q, and $`p_{n,i}=\mu^n(𝒢'_{n,i})`$. As
 $`\mu^n(𝒢_{n,i}\setminus𝒢'_{n,i})\le e^{-q_n}`$,
 ```math
-\sum_{i<I_n}p_{n,i}\ge1-e^{-0.2c_0n}-I_ne^{-q_n}\ge\tfrac12.\qquad(9.1)
+\sum_{i< I_n}p_{n,i}\ge1-e^{-0.2c_0n}-I_ne^{-q_n}\ge\tfrac12.\qquad(9.1)
 ```
 For a rich Q let ω<sub>Q</sub> be the normalized restriction of μ<sup>n</sup> to $`𝒢_{n,i}\cap Q`$. If a cell Q′ of depth s<sub>i+1</sub> contains a point V of $`𝒢_{n,i}\cap Q`$, then
 $`\mu^n(Q')=e^{-\phi_{i+1}(V)}\le e^{-2q_n}\mu^n(Q)`$, hence $`\omega_Q(Q')\le e^{-2q_n}\mu^n(Q)/\mu^n(𝒢_{n,i}\cap Q)\le e^{-q_n}`$. Let s = s<sub>i</sub>, D = D<sub>i</sub> (so $`s+D=s_{i+1}`$), let V<sub>0</sub> be the centre of Q and $`V=V_0e^v`$. By (c1), and by (c2) at depth s<sub>i+1</sub>, *the law ω of v under
@@ -580,7 +580,7 @@ Let $`ℐ_k=[s^{(k)}+4.9D^{(k)},\,s^{(k)}+5.1D^{(k)}]`$. Since $`s^{(k)}\in[e^{\
 
 For n ∈ 𝒩 put $`\varepsilon_n=\log(1/\lambda)+14\sqrt\lambda\,n`$. By Lemma 1.1 u(V) ≤ ε<sub>n</sub> for *all* V ∈ S<sub>n</sub>, so $`|u(PV)-u(P)|\le\varepsilon_n`$ for all P ∈ G. As $`n\ge N^{1/6}\ge\lambda^{-c_2/6}`$,
 ```math
-\varepsilon_n\le\lambda^{c_2/12}n,\qquad\varepsilon_n\le10^{-3}D_i(n)\quad(0\le i<I_n)\qquad(9.3)
+\varepsilon_n\le\lambda^{c_2/12}n,\qquad\varepsilon_n\le10^{-3}D_i(n)\quad(0\le i< I_n)\qquad(9.3)
 ```
 for small λ, because $`D_i(n)\ge cn`$.
 
@@ -703,7 +703,7 @@ Put $`d_k=\|\kappa_k*\nu\|_{L^1(X)}`$ and $`A=\log(880\Lambda_0^3/\varepsilon^2)
 *Proof.* Suppose that N<sub>1</sub> ≥ N<sub>0</sub> is an integer and $`d_k\le k^{-P_0}`$ for $`N_0<k\le N_1`$ (for N<sub>1</sub> = N<sub>0</sub> this is no condition). We show (11.1) for M ≤ N<sub>1</sub>−A. Let $`M_1=N_1-\log(2/\varepsilon)`$ and let |ψ| ≤ 1, $`\mathrm{Lip}(\psi)\le e^{M_1}`$. Since $`K_{N_1}`$ is even and
 supported in $`[-e^{-N_1},e^{-N_1}]`$ and $`K_{N_1}=K_{N_0}+\sum_{N_0<k\le N_1}\kappa_k`$,
 ```math
-\Big|\int\psi\,d\nu-\int\psi f_0\,dx\Big|\le\int|\psi-\psi*K_{N_1}|\,d\nu+\sum_{N_0<k\le N_1}\Big|\int\psi\,(\kappa_k*\nu)\,dx\Big|\le e^{M_1-N_1}+\sum_{k>N_0}k^{-P_0}\le\frac\varepsilon2+\frac\varepsilon2 .
+\Big|\int\psi\,d\nu-\int\psi f_0\,dx\Big|\le\int|\psi-\psi*K_{N_1}|\,d\nu+\sum_{N_0< k\le N_1}\Big|\int\psi\,(\kappa_k*\nu)\,dx\Big|\le e^{M_1-N_1}+\sum_{k>N_0}k^{-P_0}\le\frac\varepsilon2+\frac\varepsilon2 .
 ```
 In the last step we used $`\sum_{k>N_0}k^{-P_0}\le N_0^{1-P_0}\le2^{P_0}\lambda^{c_2(P_0-1)}\le2^{P_0}\lambda\,\varepsilon\le\varepsilon/2`$ for λ small depending on P<sub>0</sub>. So $`|\nu-f_0dx|_{M_1}\le\varepsilon`$, and Corollary 10.2 gives (11.1) for $`M\le M_1-\log(440\Lambda_0^3/\varepsilon)=N_1-A`$, because 3sΛ<sub>0</sub> ≤ Λ.
 

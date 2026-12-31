@@ -253,7 +253,7 @@ Let $`\rho_k=r_{𝗍}`$, $`\bar\rho_k=\bar r_{𝗍}`$ for $`𝗍=\frac k{P_0}q_0
 ```
 *From $`\rho_k`$ to $`\bar\rho_{k+1}`$.* Let $`1\le k<P_0`$. By (5.5) $`𝖼(\rho_k)\le q_0`$ and $`\rho_{k+1}<\rho_k`$, so $`\bar\rho_{k+1}\le\rho_k`$. Suppose that there are no $`D\in𝔇_i`$, $`\nu\le d_0+1`$ with
 ```math
-𝖬_D(\rho_k)<K_\nu\le𝖬_D(\bar\rho_{k+1}).\qquad(5.6)
+𝖬_D(\rho_k)< K_\nu\le𝖬_D(\bar\rho_{k+1}).\qquad(5.6)
 ```
 Then Lemma 5.2 gives $`𝖼(\bar\rho_{k+1})\le𝖼(\rho_k)+C_7c_3`$. By the preceding step, $`𝖼(\rho_{k+1})\le𝖼(\bar\rho_{k+1})+C_7c_3+O(\eta)\le\frac k{P_0}q_0+4C_7c_3`$, a contradiction to (5.5) for $`k+1`$. So for each $`k<P_0`$ there are $`D,\nu`$ with (5.6). Since $`r\mapsto𝖬_D(r)`$ is monotone (4.6), a pair $`(D,\nu)`$ satisfies (5.6) for at most one $`k`$. Hence $`P_0-1\le d_0(d_0+2)`$. This contradicts $`P_0=2d_0(d_0+2)+2`$ and proves Proposition 5.1. $`\square`$
 

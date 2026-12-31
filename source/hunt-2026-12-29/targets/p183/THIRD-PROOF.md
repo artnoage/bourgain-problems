@@ -137,28 +137,27 @@ S_n=\sum_{|k|\le2^n}|\hat\nu(k)|^2,\qquad\Delta_n=\pi\|\nu*\beta_n\|_{L^2}^2,\qq
 2. $`ℰ_n(\mu)\le5\sum_{|k|\le2^n}|\hat\mu(k)|^2`$ and $`\sum_{|k|\le2^{n+1}}|\hat\mu(k)|^2\le Cℰ_n(\mu)`$.
 3. If κ is a complex measure, |κ| ≤ μ, and ϕ<sub>n</sub>(x) = 2<sup>n</sup> ϕ(2<sup>n</sup> x) with |ϕ| ≤ C𝟏<sub>[−1,1]</sub> (for instance ϕ = 𝖻 or ϕ = β), then $`\|\kappa*\phi_n\|_{L^2}^2\le Cℰ_n(\mu)`$. Conversely $`ℰ_n(\mu)\le C\|\mu*𝖻_{n}\|_{L^2}^2`$. In particular $`ℰ_n(\int\mu_\omega dP(\omega))^{1/2}\le C\intℰ_n(\mu_\omega)^{1/2}dP(\omega)`$.
 4. Let μ ≤ ν, p = μ(𝕋), and let 0 ≤ n<sub>1</sub> ≤ n be integers. Then
-   ```math
-   ℰ_n(\mu)\le C\Big(p\,F_{n_1}+\sum_{n_1\le j<n}\Delta_j\Big).
-   ```
+
+   $`\displaystyle ℰ_n(\mu)\le C\Big(p\,F_{n_1}+\sum_{n_1\le j<n}\Delta_j\Big).`$
 
 *Proof.* 1. Cover 𝕋 by ≤ 4·2<sup>n</sup> arcs I<sub>j</sub> of length ≤ 2<sup>−n</sup>, numbered cyclically, with |I<sub>j</sub>| ≥ 2<sup>−n−1</sup>. Then $`ℰ_{n'}(\mu)\le2^{n'}\sum_j\mu(I_j)\mu(\bigcup_{|i-j|\le C2^{n-n'}}I_i)\le C2^{n'}2^{n-n'}\sum_j\mu(I_j)^2\le Cℰ_n(\mu)`$. The other two statements are trivial.
 
 2. Let K = ⌊2<sup>n</sup>⌋ and let $`\Phi_n(x)=\sum_{|k|\le K}(1-\frac{|k|}{K+1})e^{2ikx}=\frac{\sin^2((K+1)x)}{(K+1)\sin^2x}\ge0`$. For |x| ≤ 2<sup>−n</sup> one has (K+1)|x| ≤ 2, so $`\Phi_n(x)\ge(K+1)(\frac{\sin2}2)^2\ge2^n/5`$. Hence
-   ```math
-   ℰ_n(\mu)\le5\iint\Phi_n(x-y)d\mu(x)d\mu(y)\le5\sum_{|k|\le2^n}|\hat\mu(k)|^2 .\qquad(1.8)
-   ```
+
+   $`\displaystyle ℰ_n(\mu)\le5\iint\Phi_n(x-y)d\mu(x)d\mu(y)\le5\sum_{|k|\le2^n}|\hat\mu(k)|^2 .\qquad(1.8)`$
+
    By (1.6) $`\sum_{|k|\le2^{n+1}}|\hat\mu(k)|^2\le4\pi\|\mu*𝖻_n\|_2^2`$, and $`\|\mu*𝖻_n\|_2^2=\iint(𝖻_n*𝖻_n)(x-y)d\mu d\mu\le Cℰ_n(\mu)`$.
 
 3. The first claim is the computation just made, with |ϕ<sub>n</sub>| in place of 𝖻<sub>n</sub>, together with part 1. For the converse, 𝖻\*𝖻 ≥ ⅛ on [−⅛,⅛], so $`\|\mu*𝖻_n\|_2^2\ge c\,ℰ_{n+3}(\mu)\geq c'ℰ_n(\mu)`$. The last claim is Minkowski's inequality.
 
 4. Let 𝗏 be the de la Vallée-Poussin kernel with $`\hat{𝗏}(k)=1`$ for |k| ≤ 2<sup>n<sub>1</sub></sup>, $`\hat{𝗏}(k)=0`$ for |k| ≥ 2<sup>n<sub>1</sub>+1</sup>, linear in between; $`|𝗏(x)|\le C\min(2^{n_1},2^{-n_1}|x|^{-2})`$. By (1.8), positivity of Φ<sub>n</sub> and μ ≤ ν,
-   ```math
-   ℰ_n(\mu)\le5\int(\nu*\Phi_n)d\mu=5\int g_0d\mu+5\int g_1d\mu,\qquad g_0=\nu*\Phi_n*𝗏,\quad g_1=\nu*\Phi_n-g_0 .
-   ```
+
+   $`\displaystyle ℰ_n(\mu)\le5\int(\nu*\Phi_n)d\mu=5\int g_0d\mu+5\int g_1d\mu,\qquad g_0=\nu*\Phi_n*𝗏,\quad g_1=\nu*\Phi_n-g_0 .`$
+
    Since ‖Φ<sub>n</sub>‖<sub>L<sup>1</sup></sub> = π, $`\|g_0\|_\infty\le C\|\nu*|𝗏|\|_\infty\le C\sum_{j\ge0}2^{n_1-2j}\sup_x\nu(B(x,2^{j-n_1}))\le CF_{n_1}`$, so $`\int g_0d\mu\le CpF_{n_1}`$. The function g<sub>1</sub> has frequencies in 2<sup>n<sub>1</sub></sup> ≤ |k| ≤ 2<sup>n</sup> only and |ĝ<sub>1</sub>(k)| ≤ C|ν̂(k)|, so by (1.6) and part 2
-   ```math
-   \Big|\int g_1d\mu\Big|\le C\Big(\sum_{2^{n_1}\le|k|\le2^n}|\hat\nu(k)|^2\Big)^{1/2}\Big(\sum_{|k|\le2^n}|\hat\mu(k)|^2\Big)^{1/2}\le C\Big(\sum_{n_1\le j<n}\Delta_j\Big)^{1/2}ℰ_n(\mu)^{1/2} .
-   ```
+
+   $`\displaystyle \Big|\int g_1d\mu\Big|\le C\Big(\sum_{2^{n_1}\le|k|\le2^n}|\hat\nu(k)|^2\Big)^{1/2}\Big(\sum_{|k|\le2^n}|\hat\mu(k)|^2\Big)^{1/2}\le C\Big(\sum_{n_1\le j<n}\Delta_j\Big)^{1/2}ℰ_n(\mu)^{1/2} .`$
+
    So $`ℰ_n(\mu)\le CpF_{n_1}+C\epsilon^{1/2}ℰ_n(\mu)^{1/2}`$ with $`\epsilon=\sum_{n_1\le j<n}\Delta_j`$, and the claim follows. □
 
 ## 2. The density of states in terms of the stationary measures
@@ -263,7 +262,7 @@ N_1:=\lceilℒ^{40}\rceil,\qquad \rho_0:=\lambda^{b+1},\qquad N\ge N_1\ \text{ i
 ```
 and we assume
 ```math
-F_{N_1}\le\lambda^{-b},\qquad\sum_{N_1\le j<N}\Delta_j\le\varepsilon_1:=\lambda^{C_7}.\qquad(4.1)
+F_{N_1}\le\lambda^{-b},\qquad\sum_{N_1\le j< N}\Delta_j\le\varepsilon_1:=\lambda^{C_7}.\qquad(4.1)
 ```
 C<sub>7</sub> is a constant which depends only on b; it is fixed in Section 8, and until then we only use that it is larger than certain constants depending on b. Finitely many times we shall assume that λ<sub>0</sub> is small enough. We write
 ```math
@@ -817,7 +816,7 @@ for small λ. Let n<sub>1</sub> = 2⌊λ<sup>−3</sup>⌋. Then 𝖫<sup>n<sub>
 
 *Proof.* We use the notation of the proof of Lemma 1.2: 𝖴, 𝖪, φ<sub>j</sub> = 𝖪<sup>j</sup> φ, N<sub>j</sub> = ‖φ<sub>j</sub>‖<sup>2</sup>, D<sub>j</sub> = 4(N<sub>j</sub>−N<sub>j+1</sub>). Since $`\|𝖴_{A_\pm}\varphi_j-\varphi_{j+1}\|=\frac12\sqrt{D_j}`$ and 𝖴 is unitary, for a word 𝗐 of length n we get inductively $`\|𝖴_{𝗐}\varphi_j-\varphi_{j+n}\|\le\frac12\sum_{i<n}\sqrt{D_{j+i}}`$. So for two words 𝗐, 𝗐′ of the same length n
 ```math
-\|𝖴_{𝗐^{-1}𝗐'}\varphi_j-\varphi_j\|\le\sum_{i<n}\sqrt{D_{j+i}}\le2\big(n(N_j-N_{j+n})\big)^{1/2} .\qquad(9.7)
+\|𝖴_{𝗐^{-1}𝗐'}\varphi_j-\varphi_j\|\le\sum_{i< n}\sqrt{D_{j+i}}\le2\big(n(N_j-N_{j+n})\big)^{1/2} .\qquad(9.7)
 ```
 Let ε = √λ, E = 2+ξλ, ξ ∈ [−1,1], σ<sub>±</sub> = ξ±1. In the coordinates (P,q) = ((p−q)/ε,q) of ℝ<sup>2</sup> ∋ (p,q) the letters are $`A_\pm=1+\varepsilon\begin{pmatrix}\varepsilon\sigma_\pm&\sigma_\pm\\1&0\end{pmatrix}`$. Hence, for n ≤ C′/ε, $`A_\pm^n=\exp(n\varepsilon X_{\sigma_\pm})+O_{C'}(\varepsilon)`$ with $`X_\sigma=\begin{pmatrix}0&\sigma\\1&0\end{pmatrix}`$, uniformly in ξ. We use the projective coordinate ζ = P/q. Let τ ∈ (0,1), n<sub>a</sub> = ⌊τ/ε⌋, n<sub>b</sub> = ⌊1/ε⌋, let k be an integer and
 ```math

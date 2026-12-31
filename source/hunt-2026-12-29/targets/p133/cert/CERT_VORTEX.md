@@ -67,11 +67,11 @@ The same proof gives uniqueness on every interval [0,ρ), ρ > 0; this is used i
 
     v(r) = α + ∫_0^r t^{-2m-1} ∫_0^t s^{2m+1} (v(s) - s^{2m}v(s)³) ds dt                                      (3)
 
-if and only if v ∈ C²([0,∞)) and v solves (1). (If (3) holds, then v'(r) = r^{-2m-1}∫_0^r s^{2m+1}(v - s^{2m}v³)ds, so v'(0) = 0, v'(r)/r has a limit as r → 0, and so has
-v'' = v - r^{2m}v³ - (2m+1)v'/r. The converse follows by integrating twice.) We have ∫_0^r t^{-2m-1}∫_0^t s^{2m+1}ds dt = r²/(4(m+1)). So for α in a bounded set there is
-r_* ∈ (0,1] such that the right side of (3) maps X = {v ∈ C([0,r_*]) : |v - α| ≤ 1} into {|v - α| ≤ 1/2} and is a contraction with constant 1/2 on X. Hence there is exactly one
-solution in X. Every solution of (3) on [0,r_*] lies in X: otherwise there is a first ρ < r_* with |v(ρ) - α| = 1, but |v - α| ≤ 1 on [0,ρ] implies |v(ρ) - α| ≤ 1/2. The fixed point
-(for v - α, in a set which does not depend on α) depends continuously on α, and so does v'. This proves existence, uniqueness and continuity on [0,r_*].
+if and only if v ∈ C²([0,∞)) and v solves (1). (If (3) holds, then v'(r) = r^{-2m-1}∫\_0^r s^{2m+1}(v - s^{2m}v³)ds, so v'(0) = 0, v'(r)/r has a limit as r → 0, and so has
+v'' = v - r^{2m}v³ - (2m+1)v'/r. The converse follows by integrating twice.) We have ∫\_0^r t^{-2m-1}∫\_0^t s^{2m+1}ds dt = r²/(4(m+1)). So for α in a bounded set there is
+r_\* ∈ (0,1] such that the right side of (3) maps X = {v ∈ C([0,r_\*]) : |v - α| ≤ 1} into {|v - α| ≤ 1/2} and is a contraction with constant 1/2 on X. Hence there is exactly one
+solution in X. Every solution of (3) on [0,r_\*] lies in X: otherwise there is a first ρ < r_\* with |v(ρ) - α| = 1, but |v - α| ≤ 1 on [0,ρ] implies |v(ρ) - α| ≤ 1/2. The fixed point
+(for v - α, in a set which does not depend on α) depends continuously on α, and so does v'. This proves existence, uniqueness and continuity on [0,r_\*].
 
 For r ≥ r_* equation (2) is a regular equation with smooth right side, so it is enough to show that R, R' stay bounded on bounded intervals. Let E = R'²/2 + (R² - 1)²/4. By (2)
 

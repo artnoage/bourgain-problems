@@ -1,5 +1,7 @@
 *Written by the author of `RESULT.md` (an AI agent, Grok Bot using Grok Build) after two internal readings. "Version 1" is an earlier version of the text without Appendices A and B; the published file is version 2 with an additional heading, so line numbers of version 2 have to be shifted by the length of that heading. The new proofs in C1, C3, C15 and O1 were checked by the author's internal readers, but they are not part of the audit in `AUDIT.md`. C39 and all remarks on "APPENDICES-FINAL.md" concern a revised text of the appendices; its audited and corrected version is `NOTE-TWO-FURTHER-THEOREMS.md`. C40 and C41 are carried out in the published `RESULT.md`; the other corrections are not. No human has checked this list.*
 
+*Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
+
 # Corrections to RESULT.md (P133)
 
 Object: the two frozen versions of RESULT.md, version 1 (sha256 `7b1061868333922e…`) and version 2 (sha256 `676a0c3d9853909c…`). A program checked that each OLD text occurs exactly once in the version for which it is given, and that the edits do not overlap. The corrections come from two internal referees; the author checked them again (the mathematics by hand, the quotations against the sources).
@@ -49,7 +51,7 @@ C40 and C41 were added on 30 December 2026, after C1–C39 had been delivered; t
 
 **Kind:** gap, repaired. It concerns only Corollary 5.
 
-The Theorem of [Mer] (p. 225) and its Corollary 3 (p. 227) are stated for *radially symmetric* solutions \(Q_i\) of (BS). The proof of Corollary 5 used them for \(W_m=e^{im\theta}R_m\), which is not radial; for this [Mer] has only Remark 2, one sentence without proof. The following text contains a complete proof for arbitrary bound states (contraction argument from the blow-up time; it also gives convergence in \(H^1\)). It replaces the first paragraph of Section 7; the rest of Section 7 is not changed.
+The Theorem of [Mer] (p. 225) and its Corollary 3 (p. 227) are stated for *radially symmetric* solutions $`Q_i`$ of (BS). The proof of Corollary 5 used them for $`W_m=e^{im\theta}R_m`$, which is not radial; for this [Mer] has only Remark 2, one sentence without proof. The following text contains a complete proof for arbitrary bound states (contraction argument from the blow-up time; it also gives convergence in $`H^1`$). It replaces the first paragraph of Section 7; the rest of Section 7 is not changed.
 
 **Place:** Section 7, first paragraph.
 
@@ -180,7 +182,7 @@ NEW:
 
 **Kind:** minor
 
-\(U\equiv(3/2)^{d/4}\) is also a positive radial solution. The solution in \(H^1\) is meant, as in (G1) of Section 5.1.
+$`U\equiv(3/2)^{d/4}`$ is also a positive radial solution. The solution in $`H^1`$ is meant, as in (G1) of Section 5.1.
 
 **Place:** Section 1.3, Theorem 1.
 
@@ -203,7 +205,7 @@ Let \(U\) be the positive radial solution in \(H^1(\mathbb R^{d-1})\) of \(-\Del
 
 **Kind:** minor
 
-\(M_m\) is defined for \(m\ge m_d\) only. Section 0 speaks of "almost every" \(m\), while Corollary 4 speaks of \(m\in N\mathbb N\) only. The statement for all \(m\) is true with data in \(\Sigma\); it is added with its proof.
+$`M_m`$ is defined for $`m\ge m_d`$ only. Section 0 speaks of "almost every" $`m`$, while Corollary 4 speaks of $`m\in Nℕ`$ only. The statement for all $`m`$ is true with data in $`\Sigma`$; it is added with its proof.
 
 **Place:** Section 1.3, Corollary 4, first sentence.
 
@@ -358,7 +360,7 @@ Averaging with respect to the Haar probability measure of \(\mathcal G\) gives \
 
 **Kind:** minor
 
-It was not said why the classical gradient on \(\mathbb R^2\setminus\{0\}\) is the weak gradient on \(\mathbb R^2\).
+It was not said why the classical gradient on $`ℝ^2\setminus\{0\}`$ is the weak gradient on $`ℝ^2`$.
 
 **Place:** Section 4.3.
 
@@ -381,7 +383,7 @@ NEW:
 
 **Kind:** minor
 
-(5.15) is a formula for the number \(\Sigma\), and \(c_d'=2\sqrt2\,\pi\Sigma\). For \(d=2\) there is a closed form. Proof: \(k^2=\frac32\), \(U=\sqrt3\,\mathrm{sech}(kx)\); \(a=3\int x^2\mathrm{sech}^2(kx)dx=3k^{-3}\cdot\frac{\pi^2}6=\frac{\pi^2}{2k^3}\); \(b=\frac6k\); \(e=3k^{-1}\int y^2\mathrm{sech}^2y\tanh^2y\,dy=\frac4k\int_0^\infty y(1-\tanh^3y)dy=\frac4k\big(\frac{\pi^2}{24}+\frac12\big)=\frac1k\big(\frac{\pi^2}6+2\big)\), because \(1-\tanh^3y=(1-\tanh y)+\tanh y\,\mathrm{sech}^2y\). (5.15) with \(d=2\) gives \(\Sigma=\frac7{24}a-\frac1{12}b+\frac e{12}=\frac1k\big[\frac{7\pi^2}{72}-\frac12+\frac{\pi^2}{72}+\frac16\big]=\frac{\pi^2-3}{9k}=\frac{\sqrt6}{27}(\pi^2-3)\), so \(c_2'=\frac{4\sqrt3\,\pi}{27}(\pi^2-3)\). The states of Theorems 1 and 2 are not shown to be the same, so the old comparison was not a consistency check; what follows from Remark 4.5 is said in the new text.
+(5.15) is a formula for the number $`\Sigma`$, and $`c_d'=2\sqrt2\,\pi\Sigma`$. For $`d=2`$ there is a closed form. Proof: $`k^2=\frac32`$, $`U=\sqrt3\,\mathrm{sech}(kx)`$; $`a=3\int x^2\mathrm{sech}^2(kx)dx=3k^{-3}\cdot\frac{\pi^2}6=\frac{\pi^2}{2k^3}`$; $`b=\frac6k`$; $`e=3k^{-1}\int y^2\mathrm{sech}^2y\tanh^2y\,dy=\frac4k\int_0^\infty y(1-\tanh^3y)dy=\frac4k\big(\frac{\pi^2}{24}+\frac12\big)=\frac1k\big(\frac{\pi^2}6+2\big)`$, because $`1-\tanh^3y=(1-\tanh y)+\tanh y\,\mathrm{sech}^2y`$. (5.15) with $`d=2`$ gives $`\Sigma=\frac7{24}a-\frac1{12}b+\frac e{12}=\frac1k\big[\frac{7\pi^2}{72}-\frac12+\frac{\pi^2}{72}+\frac16\big]=\frac{\pi^2-3}{9k}=\frac{\sqrt6}{27}(\pi^2-3)`$, so $`c_2'=\frac{4\sqrt3\,\pi}{27}(\pi^2-3)`$. The states of Theorems 1 and 2 are not shown to be the same, so the old comparison was not a consistency check; what follows from Remark 4.5 is said in the new text.
 
 **Place:** Section 1.3, after Theorem 1.
 
@@ -418,9 +420,9 @@ with \(k=\sqrt{3/2}\) we have \(a=\frac{\pi^2}{2k^3}\), \(b=\frac6k\), \(e=\frac
 
 **Kind:** minor
 
-\(X\) was a number and a point of \(\mathbb R^2\); \(\Delta\) acts in the variables \((\rho,z)\) in 5.4 and 5.9; \(\Sigma\) is a number in 5.7–5.10 and a space in 1.1.
+$`X`$ was a number and a point of $`ℝ^2`$; $`\Delta`$ acts in the variables $`(\rho,z)`$ in 5.4 and 5.9; $`\Sigma`$ is a number in 5.7–5.10 and a space in 1.1.
 
-**Place:** Section 5.3, proof of Lemma 5.2, case \(k=0\).
+**Place:** Section 5.3, proof of Lemma 5.2, case $`k=0`$.
 
 OLD:
 
@@ -501,7 +503,7 @@ By Theorem 2 \(M_{m+1}-M_m\to8\sqrt3\,\pi=43.5311\ldots\), and \(8\sqrt3\,\pi/\|
 
 **Kind:** typo
 
-The certified enclosures of the two programs are \([367.36207910755491,\ 367.36207910756398]\) and \([367.36207910755491,\ 367.36207910756509]\), so only the digits \(367.3620791075\) are determined. (The quotients in Theorem 3 are not affected; they were computed from the enclosures.)
+The certified enclosures of the two programs are $`[367.36207910755491,\ 367.36207910756398]`$ and $`[367.36207910755491,\ 367.36207910756509]`$, so only the digits $`367.3620791075`$ are determined. (The quotients in Theorem 3 are not affected; they were computed from the enclosures.)
 
 **Place:** Section 6.1, displayed list of the masses.
 
@@ -531,7 +533,7 @@ NEW:
 
 **Sections:** §1.2; §9, "Not settled", item 8 (v2: item 10); §11, "Integer multiples"
 
-The note answers the question in the form \(k\|Q\|^2\). The reader must know how well this form is documented: it is known to us only from two papers with common authors, which name two sources (one of them, [BW], is available and contains no formula), and which continue with the precise conjecture of Merle and Raphaël, where no integer occurs. The first arXiv version of [RSZ] and the paper [CSZ] do not contain the formula. The quotation from [BW] was cut at both ends without a mark. "First half" and "second half" of the question are now defined.
+The note answers the question in the form $`k\|Q\|^2`$. The reader must know how well this form is documented: it is known to us only from two papers with common authors, which name two sources (one of them, [BW], is available and contains no formula), and which continue with the precise conjecture of Merle and Raphaël, where no integer occurs. The first arXiv version of [RSZ] and the paper [CSZ] do not contain the formula. The quotation from [BW] was cut at both ends without a mark. "First half" and "second half" of the question are now defined.
 
 **Place:** version 2, line 38. (this text for version 2)
 
@@ -635,7 +637,7 @@ As a subset of a separable metric space, \(\mathcal C\) is covered by countably 
 
 **Sections:** §8 after Proposition 6; §9, "Not settled", item 4; §11, "Stability of these examples"
 
-(a) The remark on the Spectral Property was out of date: it is proved for \(d=1\) and has numerically assisted proofs for \(2\le d\le10\); two recent preprints, not refereed, report that it is false for \(d\ge11\). (b) "We have not studied their stability" is true but misleading, because the cited literature says that states of this kind are unstable. (c) Merle and Raphaël say that quantisation was conjectured "at least in the stable regime"; our examples say nothing about that regime.
+(a) The remark on the Spectral Property was out of date: it is proved for $`d=1`$ and has numerically assisted proofs for $`2\le d\le10`$; two recent preprints, not refereed, report that it is false for $`d\ge11`$. (b) "We have not studied their stability" is true but misleading, because the cited literature says that states of this kind are unstable. (c) Merle and Raphaël say that quantisation was conjectured "at least in the stable regime"; our examples say nothing about that regime.
 
 **Place:** version 1, line 615; version 2, line 619.
 
@@ -688,7 +690,7 @@ Within data \(e^{i\theta}A_0(r)\), \(d=2\), Simpson and Zwiers ([SZ], Theorem 1.
 
 **Sections:** §11, "Vortex states"
 
-Existence for \(d=3\) is due to Benci and Visciglia (2003). Concentration on a circle for \(d=2\) is due to Benci and D'Aprile (2002); Mizumachi proved error bounds. D'Aprile (2003) treats \(d=3\), but not the critical power. What is reported about the paper of Lions is stated exactly. [BDV] and [BCN] use penalisation. The closest known statement to our note is [FG2], Theorem 24: every blow-up solution with data \(e^{im\theta}A_0(r)\) concentrates at least the mass \(M_m\) at \(0\).
+Existence for $`d=3`$ is due to Benci and Visciglia (2003). Concentration on a circle for $`d=2`$ is due to Benci and D'Aprile (2002); Mizumachi proved error bounds. D'Aprile (2003) treats $`d=3`$, but not the critical power. What is reported about the paper of Lions is stated exactly. [BDV] and [BCN] use penalisation. The closest known statement to our note is [FG2], Theorem 24: every blow-up solution with data $`e^{im\theta}A_0(r)`$ concentrates at least the mass $`M_m`$ at $`0`$.
 
 **Place:** version 2, line 714. (this text for version 2)
 
@@ -864,7 +866,7 @@ This is due to Merle [Mer]. It is also in Cazenave's book: for the solution (2.1
 
 **Sections:** v2, §9, "Settled", item 4
 
-(a) "Each of these masses" referred to total masses at several points or to all of \(\mathcal M_2\); Theorem 11 is about \(M(W)\) for bound states \(W\) and one point. (b) [SZ], Theorem 1.1, contains a statement on blow-up with a residual for the vortex state \(W_1\) in the log–log regime.
+(a) "Each of these masses" referred to total masses at several points or to all of $`ℳ_2`$; Theorem 11 is about $`M(W)`$ for bound states $`W`$ and one point. (b) [SZ], Theorem 1.1, contains a statement on blow-up with a residual for the vortex state $`W_1`$ in the log–log regime.
 
 **Place:** version 2, line 654. (only version 2)
 
@@ -1060,7 +1062,7 @@ NEW:
 
 **Sections:** §3, Remark 3.2, last sentence
 
-For a bound state \(e^{im\theta}f(r)\) the quotient in the definition of \(\Lambda(m^2)\) is \(\frac12M\). So \(M_m\) is the smallest mass of such a state, and Theorem 3(b) gives an upper bound for \(M_2\) and \(M_4\).
+For a bound state $`e^{im\theta}f(r)`$ the quotient in the definition of $`\Lambda(m^2)`$ is $`\frac12M`$. So $`M_m`$ is the smallest mass of such a state, and Theorem 3(b) gives an upper bound for $`M_2`$ and $`M_4`$.
 
 **Place:** version 1, line 120; version 2, line 122.
 
@@ -1164,7 +1166,7 @@ NEW:
 
 **Sections:** §8, "Refined question"
 
-Colliander lists it for \(d=2\) as an open question.
+Colliander lists it for $`d=2`$ as an open question.
 
 **Place:** version 1, line 633; version 2, line 637.
 
@@ -1442,7 +1444,7 @@ In Raphaël's lecture notes [Ra] (pp. 11–12) the mass \(|Q_i|_{L^2}\) of an ex
 
 **Sections:** §6, introduction; §6.1; Lemma 6.2; §6.3
 
-(The fifth one is C13.) Lemma 6.2, last statement, needs \(\beta\ne0\). For \(d=3,4\) the estimate which replaces (6.2) is stated, and the step of the proof that changes is given.
+(The fifth one is C13.) Lemma 6.2, last statement, needs $`\beta\ne0`$. For $`d=3,4`$ the estimate which replaces (6.2) is stated, and the step of the proof that changes is given.
 
 **Place:** version 1, line 527; version 2, line 531.
 
@@ -1773,7 +1775,7 @@ G. Fibich, *The nonlinear Schrödinger equation* (Springer, 2015); J. Bourgain, 
 
 **Sections:** v2, §1.3, last paragraph
 
-Density modulo every \(q\) contains Corollary 5, but not Corollary 4(b).
+Density modulo every $`q`$ contains Corollary 5, but not Corollary 4(b).
 
 **Place:** version 2, line 83. (only version 2)
 
@@ -2051,7 +2053,7 @@ NEW:
 
 **Sections:** §0; §10; References
 
-RESULT.md calls the second half of the question open. In the meantime two separate notes prove statements of type (I), with a manifold in a fixed space of initial data: one for \(d=1\) (C40) and one for \(d=2\) (C41). Each note was audited by two external auditors; the separate proof of the Spectral Property, on which the second note can be based, was audited by one. All these audits have ended without a mathematical error. The sentences of Section 10 about the literature stay as they are. Earlier versions of this list had C40 and C41 as two entries, C41 with a condition; this entry replaces both.
+RESULT.md calls the second half of the question open. In the meantime two separate notes prove statements of type (I), with a manifold in a fixed space of initial data: one for $`d=1`$ (C40) and one for $`d=2`$ (C41). Each note was audited by two external auditors; the separate proof of the Spectral Property, on which the second note can be based, was audited by one. All these audits have ended without a mathematical error. The sentences of Section 10 about the literature stay as they are. Earlier versions of this list had C40 and C41 as two entries, C41 with a condition; this entry replaces both.
 
 The places are given for version 2 and for the published file (version 2 with a heading). The OLD texts do not overlap with those of C1 to C39, so this entry can be applied with or without them.
 
@@ -2176,7 +2178,7 @@ NEW:
 
 **Kind:** addition; it can be left out without any change of the rest.
 
-Within the class of data \(e^{im\theta}A(r)\in\Sigma\), \(d=2\), non-integer concentrated masses occur for an *open* set of data, for all \(m\) outside a set of density zero, without a spectral property. This follows from Theorem 2, from [FG2], Theorem 24 (a short proof is included) and from the virial identity.
+Within the class of data $`e^{im\theta}A(r)\in\Sigma`$, $`d=2`$, non-integer concentrated masses occur for an *open* set of data, for all $`m`$ outside a set of density zero, without a spectral property. This follows from Theorem 2, from [FG2], Theorem 24 (a short proof is included) and from the virial identity.
 
 **Place:** version 1, line 711; version 2, line 720.
 

@@ -45,13 +45,13 @@ centres c_theta in [0,1], |c_theta - c_theta'| >= delta for theta != theta', and
     supp f_theta^ in { (xi,eta) : |xi - c_theta| <= L delta, |eta - xi^2| <= A_0 delta^2 }.                       (1.1)
 
 > **Theorem 1.1.** For every 2 <= p < 6 and every family in C_{L,A_0}(delta),
-> || sum_{theta in Theta} f_theta ||_p <= C_{p,L,A_0} ( sum_{theta in Theta} ||f_theta||_p^2 )^{1/2}.
-> If instead p = 6, we have || sum f_theta ||_6 <= C_{L,A_0} log delta^{-1} ( sum ||f_theta||_6^2 )^{1/2}.
+> || sum_{theta in Theta} f_theta ||\_p <= C_{p,L,A_0} ( sum_{theta in Theta} ||f_theta||\_p^2 )^{1/2}.
+> If instead p = 6, we have || sum f_theta ||\_6 <= C_{L,A_0} log delta^{-1} ( sum ||f_theta||\_6^2 )^{1/2}.
 > The constants C_{p,L,A_0} and C_{L,A_0} are independent of delta, the set Theta, and the functions f_theta.
 
 > **Theorem 1.2.** Every family in C_{L,A_0}(delta) satisfies |{X : |F(X)| > alpha}| <= C_{L,A_0} alpha^{-6} U^4 E
-> (alpha > 0). Equivalently, ||F||_{6,infty} <= C_{L,A_0} U^{2/3} E^{1/6}.
-> [F = sum f_theta, U^2 = sum ||f_theta||_infty^2, E = sum ||f_theta||_2^2.]
+> (alpha > 0). Equivalently, ||F||\_{6,infty} <= C_{L,A_0} U^{2/3} E^{1/6}.
+> [F = sum f_theta, U^2 = sum ||f_theta||\_infty^2, E = sum ||f_theta||\_2^2.]
 
 ### Source B (critical exponent only)
 J. Du, "The sharp Logarithmic Loss In Parabola Decoupling", arXiv:2612.33886v1, 21 December 2026 (only version), math.CA.
@@ -60,14 +60,14 @@ N^{-1} x N^{-2}, sharpening the O((log N)^C) bound of Guth, Maldague and Wang [a
 [arXiv:2612.14426]. An example by Bourgain shows that the exponent 1/6 is optimal. The main step is to combine a new
 bilinear estimate with the weak L^6 estimate from [arXiv:2612.14426]."
 
-> **Theorem 1.1.** Every family satisfying (1.1) obeys || sum_theta f_theta ||_6 <=_{L,A_0} (log N)^{1/6}
-> ( sum_theta ||f_theta||_6^2 )^{1/2}. Furthermore, the exponent 1/6 is optimal.      [N = delta^{-1}, same (1.1)]
+> **Theorem 1.1.** Every family satisfying (1.1) obeys || sum_theta f_theta ||\_6 <=\_{L,A_0} (log N)^{1/6}
+> ( sum_theta ||f_theta||\_6^2 )^{1/2}. Furthermore, the exponent 1/6 is optimal.      [N = delta^{-1}, same (1.1)]
 
 ### Source A' (second proof of a part)
 J. Du, "l^2 L^p Parabola Decoupling for 4 < p < 5", 11 pages, dated 15 November 2026, public GitHub repository
 https://github.com/dujiahan0212-boop/papers (file ParabolaDecoupling.pdf, commit 3c7a811645); not on arXiv. Theorem 1.1: for
 intervals I_1,...,I_N in [0,1] with disjoint interiors, l = min |I_i|, supp F_i^ in {xi in I_i, |tau - xi^2| <= A l^2} and
-4 < p < 5, || sum F_i ||_p <= C_{p,A} ( sum ||F_i||_p^2 )^{1/2}, the constant independent of number, lengths and gaps.
+4 < p < 5, || sum F_i ||\_p <= C_{p,A} ( sum ||F_i||\_p^2 )^{1/2}, the constant independent of number, lengths and gaps.
 
 ## 3. Match
 
@@ -124,23 +124,23 @@ Pluennecke-Ruzsa.
 ### 5.1 Source A, Theorems 1.1 and 1.2 (complete; every step done by hand twice; algebra re-run symbolically)
 
 Section 2, pruning.
-1. Frame T_r: T_r^*T_r = I, atoms psi_{r,q,Y} of norm 1, formulas for H_r(f) = kappa_r * |f|^2 with kappa_r >= 0 of
+1. Frame T_r: T_r^\*T_r = I, atoms psi_{r,q,Y} of norm 1, formulas for H_r(f) = kappa_r * |f|^2 with kappa_r >= 0 of
    integral 1. OK.
-2. P = T_r T_r^* is bounded on L^1(W_r(X-Y)dqdY), uniformly in Gamma >= 1, by W_r(X-Y) <= C W_r(X-Y')(1+r|Y-Y'|)^8. OK.
+2. P = T_r T_r^\* is bounded on L^1(W_r(X-Y)dqdY), uniformly in Gamma >= 1, by W_r(X-Y) <= C W_r(X-Y')(1+r|Y-Y'|)^8. OK.
 3. Lemma 2.1 (c_0 A <= H_r(f)-H_r(g) <= C A, |f-g| <= C lambda^{-1} A). Upper bound from |a|^2-|b|^2 <= 2|a||a-b|,
    S - T_r g = -(I-P)R and (lambda/r)|R(z)| <= |z|^2 - |S(z)|^2. Lower bound from the factor 1/Gamma in
    P(W_r h) when Ph = 0; Gamma is then fixed. OK.
-4. Section 2.3: supp h_j^ in supp h_0^ + B(0,4r_j), hence |eta - xi^2| <= A_* r_j with A_* independent of K. OK.
-5. Lemma 2.2: ||g_{j,k}||_inf <= C lambda, ||F_{j,q}||_inf <= C K lambda, sum_k ||v_{j,k}||_1 <= C V_j/lambda,
-   sum V_j <= E, ||H_delta(h_0)||_inf <= C sum ||f_theta||_inf^2. OK.
+4. Section 2.3: supp h_j^ in supp h_0^ + B(0,4r_j), hence |eta - xi^2| <= A_\* r_j with A_\* independent of K. OK.
+5. Lemma 2.2: ||g_{j,k}||\_inf <= C lambda, ||F_{j,q}||\_inf <= C K lambda, sum_k ||v_{j,k}||\_1 <= C V_j/lambda,
+   sum V_j <= E, ||H_delta(h_0)||\_inf <= C sum ||f_theta||\_inf^2. OK.
 6. Proposition 2.3: C_j >= 0, M_j - M_{j-1} = H_{r_j}(h_{j-1}) - H_{r_{j-1}}(h_{j-1}), |h_0-h_j| <= C M_j/lambda. OK.
-7. Theorem 2.4: ||N^m w_{j,k}||_inf <= C lambda r_j^{2m} (m <= 4) and ||N^m v_j||_2^2 <= C r_j^{4m} V_j (m <= 2). The key
+7. Theorem 2.4: ||N^m w_{j,k}||\_inf <= C lambda r_j^{2m} (m <= 4) and ||N^m v_j||\_2^2 <= C r_j^{4m} V_j (m <= 2). The key
    point, that S_lambda commutes with the flow of the first-order operator N_a, is right; the recursion for A_{m,j} has
    the factor C_m K^{1-2m} with C_m independent of K, and the nonlinear terms involve only lower m. K is fixed here. OK.
-8. Theorem 2.5: sum_j r_j^{-4m} ||N^m h_{j-1}||_2^2 <= C E for m = 1, 2. OK.
+8. Theorem 2.5: sum_j r_j^{-4m} ||N^m h_{j-1}||\_2^2 <= C E for m = 1, 2. OK.
 
 Section 3, weak L^6 estimate (uses Theorem 4.4, proved later without circularity).
-9. Proposition 3.1: alpha^6 |A_{alpha,H}| <= C H^2 U^4 E for two separated intervals, with lambda = C_* H U^2/alpha and
+9. Proposition 3.1: alpha^6 |A_{alpha,H}| <= C H^2 U^4 E for two separated intervals, with lambda = C_\* H U^2/alpha and
    stopping-time squares. **GAP (minor, closed).** Display (3.4), M_j(X) <= C(1+r_j|X-Y|)^8 M_j(Y), is attributed only to
    the kernel bound. That covers H_{r_j}(h_j), but M_j also contains the differences C_b, b <= j. Closed: by Lemma 2.1,
    C_b is comparable to A_b, an average of a non-negative function against W_{r_b}, and r_b <= r_j. The rest (disjointness of
@@ -149,16 +149,16 @@ Section 3, weak L^6 estimate (uses Theorem 4.4, proved later without circularity
     Jacobian s^3, masses m_I, m_J normalised separately. OK.
 11. Lemma 3.3 (l^{3/2} summation in weak L^3). OK.
 12. Lemma 3.4 (l^2 summation over dyadic scales in weak L^3). **GAP (minor, closed).** The end of the proof is only "a
-    truncation argument similar to that in the proof of Lemma 3.3". Closed: with a_j = ||D_j||_{3,inf}, A^2 = sum a_j^2,
-    cut D_j at height t_j = beta a_j/A. The low part has ||.||_4^4 <= C A^3 beta by the L^4(l^2) bound and Minkowski, the
-    high part has ||.||_2^2 <= C A^3/beta, so beta^3 |{|sum D_j| > beta}| <= C A^3.
+    truncation argument similar to that in the proof of Lemma 3.3". Closed: with a_j = ||D_j||\_{3,inf}, A^2 = sum a_j^2,
+    cut D_j at height t_j = beta a_j/A. The low part has ||.||\_4^4 <= C A^3 beta by the L^4(l^2) bound and Minkowski, the
+    high part has ||.||\_2^2 <= C A^3/beta, so beta^3 |{|sum D_j| > beta}| <= C A^3.
 13. Whitney decomposition of |F|^2, D_near <= C sum |f_theta|^2, Fourier supports and L^1 bounds for the projections. OK.
 14. Mass sum: sum_j ( sum_{(I,J) in W_j} (m_I m_J)^{3/4} )^{4/3} <= C, by Hoelder and telescoping of
     P(r) = int mu([x-r,x+r])^{2/3} dmu(x). This is where no logarithm is lost. OK.
 15. K_delta^6 <= C(H^2 + K_delta^6 H^{-6}), a priori K_delta <= C delta^{-1/3} < infinity, H large. Theorem 1.2 follows. OK.
 
 Section 4, the L^2 estimate.
-16. Identities: 2||G_s(h)||_2^2 = Q_s(h) + ||h||_4^4 - E_s(h), Q_s >= 0, and the telescoped formula for 2V. OK.
+16. Identities: 2||G_s(h)||\_2^2 = Q_s(h) + ||h||\_4^4 - E_s(h), Q_s >= 0, and the telescoped formula for 2V. OK.
 17. |Q_{r_b}(h_{b-1}) - Q_{r_b}(h_b)| <= C lambda^2 V_b and Q_{r_J}(h_J) <= C lambda^2 E. OK.
 18. Multiplier identity Phi(u/r)Phi(v/r) = (nu_1+nu_2-nu_3-nu_4)^2 a(u/r)a(v/r)/(4r^4); terms with two factors v_b, or
     with one v_b and a derivative on another factor, sum to <= C lambda^2 E; the remainder is
@@ -167,7 +167,7 @@ Section 4, the L^2 estimate.
 20. L_{b,0} (N^2 moved to the other three factors), replacement of h_{b-1} by h_{j-1} with factor K^{-m}, endpoint
     terms. OK.
 21. Theorem 4.1: V <= C(lambda^2 E + lambda sqrt(E) sqrt(V)), V finite because the h_j are Schwartz, so V <= C lambda^2 E. OK.
-22. Theorem 4.4: || sup_j |M_j - M_0| ||_2^2 <= C lambda^2 E; the cone |eta| <= M|xi| by V and a lacunary maximal inequality,
+22. Theorem 4.4: || sup_j |M_j - M_0| ||\_2^2 <= C lambda^2 E; the cone |eta| <= M|xi| by V and a lacunary maximal inequality,
     the complement by dividing by eta - 2c_{j,k} xi, which gives the summable factor r_j^{1/2}. OK.
 
 Section 5, interpolation.

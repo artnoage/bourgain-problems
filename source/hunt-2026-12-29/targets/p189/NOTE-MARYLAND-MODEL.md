@@ -62,7 +62,7 @@ X_q(t)\le\Bigl(1+\frac1{\log(1/s)}\Bigr)X_q(0)+q\,\exp\Bigl(C\bigl(\log\tfrac1s\
 
 So for fixed hopping and small nonlinearity the moment $`X_q`$ grows at most with the speed $`q\,v(s)`$, for all times, and $`v(s)`$ is smaller than every power of s.
 
-**Corollary 1 (localization for long finite times).** *In the situation of Theorem 3 let $`u(x,0)=0`$ for $`|x|>X_0`$. Then for $`|t|\le1/v(s)`$ and all $`\rho\ge11X_0`$*
+**Corollary 1 (localization for long finite times).** *In the situation of Theorem 3 let $`u(x,0)=0`$ for $`|x|>X_0`$. Then for $`|t|\le1/v(s)`$ and all* $`\rho\ge11X_0`$
 
 ```math
 \sum_{|x|\ge\rho}|u(x,t)|^2\le3\nu\,\exp\Bigl(-\rho\,e^{-C(\log(1/s)\,\log\log(1/s))^{1/2}}\Bigr).
@@ -78,7 +78,7 @@ So for fixed hopping and small nonlinearity the moment $`X_q`$ grows at most wit
 
 *(a) For all $`\lambda\inℝ`$ and $`u(0)\ne0`$ there is $`t^*`$ with $`M(t)\ge|t|^{-1/N}`$ for $`|t|\ge t^*`$.*
 
-*(b) If $`\lambda\ne0`$, $`u(0)\ne0`$ and $`s=|\lambda|^{1/p}\nu\le s_N`$, then for every real $`q\ge1`$ with $`X_q(0)<\infty`$ and all $`t\inℝ`$*
+*(b) If $`\lambda\ne0`$, $`u(0)\ne0`$ and $`s=|\lambda|^{1/p}\nu\le s_N`$, then for every real $`q\ge1`$ with $`X_q(0)<\infty`$ and all* $`t\inℝ`$
 
 ```math
 X_q(t)\le\Bigl(1+\frac1N\Bigr)X_q(0)+q\,\bigl(\log\tfrac1s\bigr)^{C_N}+q\,s^N\,|t| .
@@ -86,7 +86,7 @@ X_q(t)\le\Bigl(1+\frac1N\Bigr)X_q(0)+q\,\bigl(\log\tfrac1s\bigr)^{C_N}+q\,s^N\,|
 
 *(c) If in the situation of (b) $`u(x,0)=0`$ for $`|x|>X_0`$, then $`\sum_{|x|\ge\rho}|u(x,t)|^2\le3\nu\exp\bigl(-\rho\,(\log\frac1s)^{-C_N}\bigr)`$ for all $`\rho\ge11X_0`$ and $`|t|\le s^{-N}`$.*
 
-*(d) Suppose even that $`\|x\cdot\omega\|\ge\exp\bigl(-C_\omega(\log(1+|x|))^a\bigr)`$ for all $`x\ne0`$, with some $`a\ge1`$ and $`C_\omega`$. Then for all $`\lambda\inℝ`$ and $`u(0)\ne0`$ there is $`t^*`$ such that for $`|t|\ge t^*`$*
+*(d) Suppose even that $`\|x\cdot\omega\|\ge\exp\bigl(-C_\omega(\log(1+|x|))^a\bigr)`$ for all $`x\ne0`$, with some $`a\ge1`$ and $`C_\omega`$. Then for all $`\lambda\inℝ`$ and $`u(0)\ne0`$ there is $`t^*`$ such that for* $`|t|\ge t^*`$
 
 ```math
 M(t)\ge\exp\Bigl(-C(\log|t|)^{\frac{1+a}{2+a}}(\log\log|t|)^{\frac a{2+a}}\Bigr),
@@ -305,7 +305,7 @@ and let "good" have the meaning (3.1). Let $`W:ℤ^D\toℝ`$ and $`\varrho:ℤ^D
 Put
 
 ```math
-𝒩_W(t)=\sum_yW(y)|a_y(t)|^2,\quad Y(t)=\sum_y\varrho(y)|a_y(t)|^2,\quad\mathrm{osc}(x)=\max\{|W(y)-W(y')|:|y-x|<r,|y'-x|<r\},
+𝒩_W(t)=\sum_yW(y)|a_y(t)|^2,\quad Y(t)=\sum_y\varrho(y)|a_y(t)|^2,\quad\mathrm{osc}(x)=\max\{|W(y)-W(y')|:|y-x|< r,|y'-x|< r\},
 ```
 ```math
 𝗆_x(t)=\max\{|a_y(t)|:|y-x|<(2K+1)r\},\qquad S(t)=\sum_x\,\mathrm{osc}(x)\,𝗆_x(t)^2 .
@@ -336,7 +336,7 @@ Put
 *Step 2: truncation.* Let
 
 ```math
-w_x=\sum_{|y-x|<r}a_y\varphi_y(x),\quad G_x^\bullet=\sum_{|y-x|<r}(W(y)-W(x))\bar a_y\varphi_y(x),\quad P_y^\bullet=\sum_{|x-y|<r}\varphi_y(x)|w_x|^{2p}w_x,\quad J=2\lambda\sum_x|w_x|^{2p}\,\mathrm{Im}(G_x^\bullet w_x),
+w_x=\sum_{|y-x|< r}a_y\varphi_y(x),\quad G_x^\bullet=\sum_{|y-x|< r}(W(y)-W(x))\bar a_y\varphi_y(x),\quad P_y^\bullet=\sum_{|x-y|< r}\varphi_y(x)|w_x|^{2p}w_x,\quad J=2\lambda\sum_x|w_x|^{2p}\,\mathrm{Im}(G_x^\bullet w_x),
 ```
 
 and $`\zeta_x=\sum_{|y-x|\ge r}|\varphi_y(x)||a_y|`$, so $`|u(x)-w_x|\le\zeta_x`$. By (W2), $`\varrho(x)^{1/2}\le\varrho(y)^{1/2}e^{g_1|x-y|/8}`$ and $`|W(y)-W(x)|\le|x-y|\,\varrho(x)^{1/2}\varrho(y)^{1/2}e^{3g_1|x-y|/8}`$. So 4.1 gives, with norms in $`\ell^2(ℤ^D)`$,
@@ -505,7 +505,7 @@ We divide by $`\nu Z_*^{q-1}`$ and use $`Z(0)\le Z_*`$:
 Z(t)\le Z_*\le Z(0)+q\,(2s^{1/2}+s^{K/2}t)\qquad(t\ge0).\qquad(6.2)
 ```
 
-**6.3 From the modes to the points.** Let $`w(x)=(|x|+qR)^{q/2}`$. *For every $`u=\sum_ya_y\varphi_y\in\ell^2(ℤ^D)`$*
+**6.3 From the modes to the points.** Let $`w(x)=(|x|+qR)^{q/2}`$. *For every* $`u=\sum_ya_y\varphi_y\in\ell^2(ℤ^D)`$
 
 ```math
 \|wa\|\le\Bigl(1+\frac{C_2}R\Bigr)\|wu\|,\qquad\|wu\|\le\Bigl(1+\frac{C_2}R\Bigr)\|wa\| ,\qquad(6.3)
@@ -650,7 +650,7 @@ What was added after the audit about [BG], [BLS], [CZ], [FP], [KPS] and [Sun] wa
 - [BG] J. Bourgain, M. Goldstein, *On nonperturbative localization with quasi-periodic potential*, Ann. of Math. 152 (2000) 835–879; arXiv:math-ph/0011053v1 (1 November 2000). Proof of Lemma 6.1.
 - [BLS] J. Bellissard, R. Lima, E. Scoppola, *Localization in ν-dimensional incommensurate structures*, Comm. Math. Phys. 88 (1983) 465–477. Theorem 1 (also in [GZ, Appendix, Theorem 4]), (III.1), Corollaries 1 and 2.
 - [BW] J. Bourgain, W.-M. Wang, *Quasi-periodic solutions of nonlinear random Schrödinger equations*, arXiv:0805.4632; J. Eur. Math. Soc. 10 (2008) 1–45. (1.4).
-- [CSW] H. Cong, Y. Shi, W.-M. Wang, *Long-time Anderson localization for the nonlinear quasi-periodic Schrödinger equation on $`ℤ^d`$*, arXiv:2309.15706v1 (27 September 2023); J. Differential Equations 422 (2025) 306–328. Theorem 1.1.
+- [CSW] H. Cong, Y. Shi, W.-M. Wang, *Long-time Anderson localization for the nonlinear quasi-periodic Schrödinger equation on* $`ℤ^d`$, arXiv:2309.15706v1 (27 September 2023); J. Differential Equations 422 (2025) 306–328. Theorem 1.1.
 - [CZ] R. Cui, Z. Zhao, *Long-time stability for nonlinear Maryland models*, arXiv:2605.16624v1 (15 May 2026); withdrawn by the authors in version 2 (19 May 2026), because the result is covered by another preprint. Theorem 1.1, Remark 4.2, (71), Lemmas 4.3 and B.1 of version 1.
 - [DGHH] W. De Roeck, L. Giacomin, A. Hannani, F. Huveneers, *Sub-power law decay of the wave packet maximum in disordered anharmonic chains*, arXiv:2502.02344v1 (4 February 2025); Nonlinearity 39 (2026) 045002. Sections 4 and 6.
 - [DHP] W. De Roeck, F. Huveneers, O. A. Prośniak, *Long persistence of localization in a disordered anharmonic chain beyond the atomic limit*, arXiv:2308.11243v2 (2 January 2025); Comm. Math. Phys. 406 (2025) 155. Sections 4.1 and 4.2.
@@ -662,7 +662,7 @@ What was added after the audit about [BG], [BLS], [CZ], [FP], [KPS] and [Sun] wa
 - [KKFA] G. Kopidakis, S. Komineas, S. Flach, S. Aubry, *Absence of wave packet diffusion in disordered nonlinear systems*, arXiv:0710.2621v1 (13 October 2007); Phys. Rev. Lett. 100 (2008) 084103.
 - [KPS] I. Kachkovskiy, L. Parnovski, R. Shterenberg, *Perturbative diagonalization and spectral gaps of quasiperiodic operators on $`\ell^2(ℤ^d)`$ with monotone potentials*, arXiv:2408.05650v2; Comm. Math. Phys. 406 (2025) 125, doi:10.1007/s00220-025-05280-y. Theorem 1.1, Corollary 1.2, Remark 1.3.
 - [LL] M. Larcher, T. V. Laptyeva, J. D. Bodyfelt, F. Dalfovo, M. Modugno, S. Flach, *Subdiffusion of nonlinear waves in quasiperiodic potentials*, arXiv:1206.0833v2 (21 September 2012); New J. Phys. 14 (2012) 103036.
-- [LSZ] S. Liu, Y. Shi, Z. Zhang, *Anderson localized states for the nonlinear Maryland model on $`ℤ^d`$*, arXiv:2502.16397v1 (23 February 2025). Theorems 1.1 and 2.4, Remark 2.4.
+- [LSZ] S. Liu, Y. Shi, Z. Zhang, *Anderson localized states for the nonlinear Maryland model on* $`ℤ^d`$, arXiv:2502.16397v1 (23 February 2025). Theorems 1.1 and 2.4, Remark 2.4.
 - [MSWZ] L. Mi, Y. Sun, P. Wang, J. Zhao, *Super power-law long time dynamical localization for nonlinear disordered Schrödinger equation*, arXiv:2612.26818v1 (16 December 2026). Section 1.1, Theorem 1.2, Lemma 4.2.
 - [Si] B. Simon, *Almost periodic Schrödinger operators IV. The Maryland model*, Ann. Physics 159 (1985) 157–183. (8), (9), (2.23), Theorem 3 and Remark 1.
 - [Sun] Y. Sun, *Slow information spreading in quasi-periodic quantum spin chains*, arXiv:2611.34827v1 (25 November 2026). Lemma 5.2.

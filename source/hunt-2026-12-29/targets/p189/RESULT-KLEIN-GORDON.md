@@ -48,7 +48,7 @@ In the following two cases there is a solution for the given data in $`\ell^2(�
 
 For other data the energy need not control the norm, and there may be solutions that do not exist for all times.
 
-**Theorem 1 (the maximum).** *Let (0.1) hold, and let (I) or (II) hold. For every $`P\ge3`$ there is $`C<\infty`$, which depends only on $`P,D,\varepsilon,\varrho`$, such that for almost every V the following is true for all polynomials G as above of degree at most P and all solutions $`(q,p)\ne0`$ of (0.2) with $`\nu<\infty`$, in particular for all solutions in the cases (A) and (B): there is $`t^*<\infty`$ such that for all $`|t|\ge t^*`$*
+**Theorem 1 (the maximum).** *Let (0.1) hold, and let (I) or (II) hold. For every $`P\ge3`$ there is $`C<\infty`$, which depends only on $`P,D,\varepsilon,\varrho`$, such that for almost every V the following is true for all polynomials G as above of degree at most P and all solutions $`(q,p)\ne0`$ of (0.2) with $`\nu<\infty`$, in particular for all solutions in the cases (A) and (B): there is $`t^*<\infty`$ such that for all* $`|t|\ge t^*`$
 
 ```math
 M(t)\ \ge\ \exp\bigl(-C\,(\log|t|)^{2/3}(\log\log|t|)^{1/3}\bigr)\ \text{ in case (I)},\qquad M(t)\ \ge\ \exp\bigl(-C\,(\log|t|)^{13/14}\bigr)\ \text{ in case (II)}.
@@ -188,7 +188,7 @@ E_i=\lambda_{j(i)}+e_{j(i)}(V_z)\qquad(i\in\mathrm{supp}\,k),\qquad(2.3)
 
 such that for $`J=j(\mathrm{supp}\,k)`$: the gaps of $`H'`$ are at least γ, $`c_j\le\vartheta^2\le\sigma_1^2\gamma^2/(40D)`$ and $`|V_z-v_j|\ge\sigma_1`$ for $`j\in J`$, $`c_*:=\max_{j\in J}c_j\ge\xi`$, and $`|v_i-v_j|\ge\sigma`$ for $`i\ne j`$ in J. Here $`\vartheta=12D\eta/\gamma`$ and $`\xi=\sigma_1^2D_0^{-6d}/(2N)`$ with a constant $`D_0`$. All this is about the eigenvalues $`E_i`$ and is used without a change. Only the last step [H, Section 3.4] has to be adapted.
 
-**Lemma 2.** *Let (I) hold, let $`\gamma,\sigma_1\in(0,1]`$, let z and $`(V_y)_{y\ne z}`$ be such that all gaps of $`H'`$ are at least γ, and let $`\sigma_1\gamma^2\le c_0`$. Let $`J\ne\emptyset`$ be a set of indices with $`c_j\le\sigma_1^2\gamma^2/(40D)`$ for $`j\in J`$, $`c_*:=\max_{j\in J}c_j>0`$, and $`|v_i-v_j|\ge\sigma=2\sqrt m\,\sigma_1`$ for $`i\ne j`$ in J, and let $`k_j`$, $`j\in J`$, be integers different from 0 with $`\sum_J|k_j|\le m`$. For $`v\in𝒟_J=\{v\in[-B,B]:|v-v_j|\ge\sigma_1\ \forall j\in J\}`$ let $`\hat F(v)=\sum_{j\in J}k_j(\lambda_j+e_j(v))^{1/2}`$. There is $`C<\infty`$, which depends only on $`D,c_0,B`$ and not on $`z,(V_y)_{y\ne z},\gamma,\sigma_1,m,J,(k_j)`$, such that for every $`\kappa>0`$*
+**Lemma 2.** *Let (I) hold, let $`\gamma,\sigma_1\in(0,1]`$, let z and $`(V_y)_{y\ne z}`$ be such that all gaps of $`H'`$ are at least γ, and let $`\sigma_1\gamma^2\le c_0`$. Let $`J\ne\emptyset`$ be a set of indices with $`c_j\le\sigma_1^2\gamma^2/(40D)`$ for $`j\in J`$, $`c_*:=\max_{j\in J}c_j>0`$, and $`|v_i-v_j|\ge\sigma=2\sqrt m\,\sigma_1`$ for $`i\ne j`$ in J, and let $`k_j`$, $`j\in J`$, be integers different from 0 with $`\sum_J|k_j|\le m`$. For $`v\in𝒟_J=\{v\in[-B,B]:|v-v_j|\ge\sigma_1\ \forall j\in J\}`$ let $`\hat F(v)=\sum_{j\in J}k_j(\lambda_j+e_j(v))^{1/2}`$. There is $`C<\infty`$, which depends only on $`D,c_0,B`$ and not on $`z,(V_y)_{y\ne z},\gamma,\sigma_1,m,J,(k_j)`$, such that for every* $`\kappa>0`$
 
 ```math
 \varrho\bigl(\{v\in𝒟_J:|\hat F(v)|\le\kappa\}\bigr)\le m\,C_\varrho\Bigl(\frac{48L_1^2}{\sigma_1}\Bigr)^\alpha\omega^{\alpha/m},\qquad\omega=C\Bigl(\frac{\sigma_1\kappa}{c_*}+\frac{m\,c_*}{\gamma^2\sigma_1^2}\Bigr),\qquad\text{if }\omega\le1 .
@@ -261,7 +261,7 @@ with $`\hat X_j=\infty`$ if a denominator is 0, and $`ℬ_j`$ is the event that 
 By (2.5) and (iii), $`|\hat F_{j+1}|\le\kappa+\frac{Cm}\gamma𝗐_{j+1}\le\kappa+\frac{Cm}\gamma N^{-2𝖺_3}𝗐_j`$. By (iv) and [E, (5.18)] $`\kappa\le N^{-𝖺_2-1}𝗐_j`$, and by (i) and [E, (5.17)] $`\frac m{\gamma^3}𝗐_j\le\frac{36m\,\eta^2}{\gamma^5}\le N^{-𝖺_2-1}`$. By the definition of $`𝖺_3`$ also $`\frac m\gamma N^{-2𝖺_3}\le N^{-𝖺_2-1}`$. Altogether
 
 ```math
-|\hat X_j|\le C\,N^{-𝖺_2-1}\,𝗐_j<N^{-𝖺_2}\,\frac{𝗐_j}{2B_1^{1/2}}\le N^{-𝖺_2}\max_{\lambda\in𝒮}|\hat\beta_\lambda|
+|\hat X_j|\le C\,N^{-𝖺_2-1}\,𝗐_j< N^{-𝖺_2}\,\frac{𝗐_j}{2B_1^{1/2}}\le N^{-𝖺_2}\max_{\lambda\in𝒮}|\hat\beta_\lambda|
 ```
 
 for large N, and this is no restriction if $`C_*`$ is large. The end of the proof is that of [E, Proposition C], without a change. □
@@ -547,7 +547,7 @@ As $`𝖳(z)=0`$ and $`W_z=1`$, $`S(t_1)\ge\frac{c_2}2Y(t_1)-ℰ\ge\frac{c_2}2\m
 *The end.* Let $`M_2\le\mu`$ be the maximum on the left-hand side of the assertion. For $`|x-z|<Z`$ we have $`|e_x(t_2)|\le C_GM_2`$. With (6.1) and (5.4)
 
 ```math
-\tfrac{c_2}3\mu-3ℰ\le\sum_{|x-z|<Z}W_x|e_x(t_2)|\le C_GM_2\sum_{x\inℤ^D}\exp\Bigl(-\frac{\eta\,(|x-z|-X_*(z))_+}{2\cdot5^D}\Bigr)\le C_GM_2\Bigl(X_*(z)+\frac1\eta\Bigr)^D .
+\tfrac{c_2}3\mu-3ℰ\le\sum_{|x-z|< Z}W_x|e_x(t_2)|\le C_GM_2\sum_{x\inℤ^D}\exp\Bigl(-\frac{\eta\,(|x-z|-X_*(z))_+}{2\cdot5^D}\Bigr)\le C_GM_2\Bigl(X_*(z)+\frac1\eta\Bigr)^D .
 ```
 
 The left-hand side is at least $`\frac{c_2}4\mu`$. □
@@ -590,7 +590,7 @@ q_x(t)^2+p_x(t)^2<\mu^2\qquad\text{if }\bigl||x|-X\bigr|\le\tfrac{L_0}2,\ 0\le t
 
 We follow [M, Sections 4 and 5], with the choice (a) in Section 5. Let first $`\varepsilon=\pm1`$. For small s we use the parameters (3.1).
 
-**7.1 One scale.** Let G, a solution with $`\nu<\infty`$, and $`t\ge0`$, $`d_0\ge0`$, $`s\le s_1^2`$ with (0.3) be given, and let $`C_{G,\nu}=C_G(1+\nu)^{P/2}`$. "For small s" means now: for $`0<s\le s_*`$, where $`s_*`$ depends on $`G,P,D,\varrho`$. If b is active and $`|y-b|\le R+2`$, then $`|y|\ge d_0`$. So by (0.3) Lemma 4 can be applied with $`\mu=s`$ on $`[0,t]`$ for every active point b, and (4.10) holds. By (0.3), Lemma 1 can be applied at all times in $`[0,t]`$ with $`𝖡=\{x:|x|<d_0+1\}`$. *On 𝖡 we have $`𝖳=0`$*, because $`|b|\ge d_0+R+2`$ for all active points b.
+**7.1 One scale.** Let G, a solution with $`\nu<\infty`$, and $`t\ge0`$, $`d_0\ge0`$, $`s\le s_1^2`$ with (0.3) be given, and let $`C_{G,\nu}=C_G(1+\nu)^{P/2}`$. "For small s" means now: for $`0<s\le s_*`$, where $`s_*`$ depends on $`G,P,D,\varrho`$. If b is active and $`|y-b|\le R+2`$, then $`|y|\ge d_0`$. So by (0.3) Lemma 4 can be applied with $`\mu=s`$ on $`[0,t]`$ for every active point b, and (4.10) holds. By (0.3), Lemma 1 can be applied at all times in $`[0,t]`$ with $`𝖡=\{x:|x|<d_0+1\}`$. *On 𝖡 we have* $`𝖳=0`$, because $`|b|\ge d_0+R+2`$ for all active points b.
 
 **7.2 Proof of (a).** Let $`a_R=2D(R+2)`$, $`N\ge a_R`$, $`W_x=\min\{𝖳(x)+a_R,N\}`$, $`S(\tau)=\sum_xW_x^2e_x(\tau)`$ and $`Y(\tau)=\bigl(\sum_xW_x^2(q_x(\tau)^2+p_x(\tau)^2)\bigr)^{1/2}`$. For $`x\sim y`$, $`|W_x^2-W_y^2|\le2W_y+1\le\frac3{a_R}W_y^2`$. So Lemma 1 can be applied to the weights $`W_x^2`$ for small s. (Here and in 7.3 the sums over 𝒫 can be exchanged with the integrals over the time, because the weights are bounded, $`|j_{x\to b}|`$ and $`|U_{x,b}|`$ are at most a constant times $`m_b`$, and $`\sum_bm_b\le n_1\nu`$.) As $`W_x=a_R`$ for $`x\in𝖡`$, it gives $`\frac{c_2}2Y^2\le S+C_{G,\nu}\,\nu a_R^2`$ and $`S\le C_{G,\nu}Y^2`$. By (5.5) and Lemma 4, for $`t'\in[0,t]`$,
 
@@ -685,7 +685,7 @@ Here $`\frac1\eta`$ is bounded by a power of $`\log\frac1s`$, for small s, and $
 - [Aub] S. Aubry, *Diffusion without spreading of a wave packet in nonlinear random models*, arXiv:2212.05771v1 (12 December 2022). Sections 3.1, 4.2.
 - [BFG] G. Benettin, J. Fröhlich, A. Giorgilli, *A Nekhoroshev-type theorem for Hamiltonian systems with infinitely many degrees of freedom*, Comm. Math. Phys. 119 (1988) 95–108 (scan at Project Euclid). Sections 1, 2, 4 and 5.
 - [BG] D. Bambusi, B. Grébert, *Birkhoff normal form for partial differential equations with tame modulus*, arXiv:math-ph/0411011v1 (3 November 2004); Duke Math. J. 135 (2006) 507–567. Theorem 3.12, Section 5.1.
-- [CSZ] H. Cong, Y. Shi, Z. Zhang, *Localization for random coupled harmonic oscillators on $`ℤ^d`$*, arXiv:2303.01077v1 (2 March 2023); Lett. Math. Phys. 116 (2026) 26. Section 1.
+- [CSZ] H. Cong, Y. Shi, Z. Zhang, *Localization for random coupled harmonic oscillators on* $`ℤ^d`$, arXiv:2303.01077v1 (2 March 2023); Lett. Math. Phys. 116 (2026) 26. Section 1.
 - [DGHH] W. De Roeck, L. Giacomin, A. Hannani, F. Huveneers, *Sub-power law decay of the wave packet maximum in disordered anharmonic chains*, arXiv:2502.02344v1 (4 February 2025); Nonlinearity 39 (2026) 045002. Sections 1 to 4 and 6.
 - [DHP] W. De Roeck, F. Huveneers, O. Prosniak, *Long persistence of localization in a disordered anharmonic chain beyond the atomic limit*, arXiv:2308.11243v2 (2 January 2025); Comm. Math. Phys. 406 (2025) 155. Sections 1, 2, 4 and 5.
 - [FKS] S. Flach, D. O. Krimer, Ch. Skokos, *Universal spreading of wave packets in disordered nonlinear systems*, arXiv:0805.4693v3 (29 April 2009); Phys. Rev. Lett. 102 (2009) 024101.
@@ -698,6 +698,6 @@ Here $`\frac1\eta`$ is bounded by a power of $`\log\frac1s`$, for small s, and $
 - [M] RESULT-SECOND-MOMENT.md, companion note (moments for the random DNLS).
 - [MSWZ] L. Mi, Y. Sun, P. Wang, J. Zhao, *Super power-law long time dynamical localization for nonlinear disordered Schrödinger equation*, arXiv:2612.26818v1 (16 December 2026). Theorem 1.1, Section 1.3.
 - [SKKF] Ch. Skokos, D. O. Krimer, S. Komineas, S. Flach, *Delocalization of wave packets in disordered nonlinear chains*, arXiv:0901.4418v3 (17 February 2014); Phys. Rev. E 79 (2009) 056211.
-- [SW] Y. Shi, W.-M. Wang, *Anderson localized states for the quasi-periodic nonlinear wave equation on $`ℤ^d`$*, arXiv:2306.00513v2 (17 April 2026); J. Math. Pures Appl. 212 (2026) 103914. Theorem 1.1, Section 1.1.
-- [WZ] W.-M. Wang, Z. Zhang, *Long-time stability for the nonlinear quasi-periodic wave equation on $`ℤ^d`$*, J. Stat. Phys. 193 (2026) 77. Abstract.
+- [SW] Y. Shi, W.-M. Wang, *Anderson localized states for the quasi-periodic nonlinear wave equation on* $`ℤ^d`$, arXiv:2306.00513v2 (17 April 2026); J. Math. Pures Appl. 212 (2026) 103914. Theorem 1.1, Section 1.1.
+- [WZ] W.-M. Wang, Z. Zhang, *Long-time stability for the nonlinear quasi-periodic wave equation on* $`ℤ^d`$, J. Stat. Phys. 193 (2026) 77. Abstract.
 - [Yua] X. Yuan, *KAM theorems and open problems for infinite dimensional Hamiltonian with short range*, arXiv:1212.4559v1 (19 December 2012). Section 1; Section 2, Corollary 1.

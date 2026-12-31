@@ -80,7 +80,7 @@ deduce pure point spectrum from it. A sufficient condition is given in Propositi
 
 **(NP)** (*no periodic pieces*) $`V:ℤ_+\toℝ`$ *has finitely many values, and for every* $`q\ge1`$
 ```math
-\lim_{h\to\infty}\ \limsup_{N\to\infty}\ \frac1N\#\{0\le x<N:\ V(x+i+q)=V(x+i)\ \text{ for }1\le i\le h\}=0 .
+\lim_{h\to\infty}\ \limsup_{N\to\infty}\ \frac1N\#\{0\le x< N:\ V(x+i+q)=V(x+i)\ \text{ for }1\le i\le h\}=0 .
 ```
 For each $`q`$ there are only finitely many sequences of period $`q`$ with values in the range of $`V`$; so (NP) is equivalent to the hypothesis (4.1) of [B, Theorem 2].
 
@@ -129,7 +129,7 @@ is small if $`c`$ is small. $`\square`$
 
 **Proposition 5.3 (a sufficient condition for pure point spectrum).** *Let $`V`$ be bounded and let $`I`$ be a compact interval. Suppose that there are $`c_i\in(0,1]`$ and integers $`N_i\to\infty`$ with*
 ```math
-N_i<N_{i+1}\le\exp(c_iN_i/100),\qquad\sum_i|\{E\in I:\ \log R_E(N_i)<c_iN_i\}|<\infty .
+N_i< N_{i+1}\le\exp(c_iN_i/100),\qquad\sum_i|\{E\in I:\ \log R_E(N_i)< c_iN_i\}|<\infty .
 ```
 *Then for a.e. $`t`$ the spectral measure $`\rho_t`$ of $`H_t`$ is pure point on $`I`$, and every eigenfunction with an eigenvalue in $`I`$ is $`O(n^{-20})`$.*
 

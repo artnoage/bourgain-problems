@@ -64,7 +64,7 @@ I found no mathematical error and no gap. F1 is the only place where a sentence 
 **(f) (3.19), (3.20), Lemma 3.11. Correct; no multiple of the mass is hidden.** My own program works directly with the Hamiltonian in the variables $`q_j`$. It uses only the integrals of products of sines, not the variables $`u_n`$ and not the conservation of momentum. The arithmetic is exact, for $`f=y,\ y^2,\ y+y^2`$ and $`-\frac32y+\frac27y^2`$. It gives $`bm^2-\frac b4\sum I_j^2`$ in degree 4 (with $`b=f_1`$, $`m=\sum I_j`$), and in degree 6
 
 ```math
-2f_2m^3-\tfrac32f_2\,m\sum_jI_j^2+\tfrac13f_2\sum_jI_j^3+𝒵(I)-3f_2\sum_{a<b}I_aI_bI_{a+b}-\tfrac34f_2\sum_aI_a^2I_{2a}
+2f_2m^3-\tfrac32f_2\,m\sum_jI_j^2+\tfrac13f_2\sum_jI_j^3+𝒵(I)-3f_2\sum_{a< b}I_aI_bI_{a+b}-\tfrac34f_2\sum_aI_a^2I_{2a}
 ```
 
 with $`𝒵`$ exactly as in (3.19), for all 295 coefficients which I compared. In the basis of monomials the coefficient of $`I_l^2I_j`$ also contains the constant $`\frac92f_2`$. It comes from the terms with $`m`$ above, and it does not depend on $`j`$. The terms with $`m`$ belong to $`e_0(m)`$ and $`-\frac14\beta(m)\sum I_j^2`$ in the text. In $`\kappa\cdot\omega`$ they drop out because $`\sum\kappa_j=0`$, or they carry a factor $`I_j`$, $`j\in\,\mathrm{supp}\,\kappa`$. For (3.20): $`G_l(t)=\sum_{k\ge0}2(2k+1)l^{2k}t^{-k-1}`$, all coefficients are positive, and all $`\sum_j\kappa_jj^{-2k}`$ are positive by Lemma 3.11(a). In Lemma 3.11(a), $`\frac{2a+1}{(a+1)^2}\ge\frac3{4a}`$ is $`(5a+3)(a-1)\ge0`$. The enumeration of all 2,478,615 quadruples with $`b\le2500`$ gives $`\min a^4\,\kappa\cdot z=0.9327`$, at $`(a,b,c,d)=(1,8,4,7)`$.

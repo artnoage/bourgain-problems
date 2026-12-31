@@ -137,7 +137,7 @@ and $`\dot m=0`$, $`\dot\theta_*=\partial_mF`$. So $`s_i=|u_i|^2`$ is constant f
 *(b) Let $`\Lambda\ne\emptyset`$, $`0\le\sigma\le1`$, $`Q\ge1`$, $`\#\Lambda\,(e^2/Q)^s\le\frac12`$. For every $`v\in B`$ let $`g=g(I,s,m)`$ be a holomorphic function of the actions on the polydisc*
 
 ```math
-𝒫_Q(v):\quad|I_j-J_j(v)|<Q𝔲_j\ (j\in\Lambda),\quad|s_i|<p_i\ (i\in S),\quad|m-m^\circ(v)|<𝔲_*,
+𝒫_Q(v):\quad|I_j-J_j(v)|< Q𝔲_j\ (j\in\Lambda),\quad|s_i|< p_i\ (i\in S),\quad|m-m^\circ(v)|<𝔲_*,
 ```
 
 *and assume that there with a number* $`D\geq0`$

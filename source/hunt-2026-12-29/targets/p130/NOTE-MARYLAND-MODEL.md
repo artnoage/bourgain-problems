@@ -15,9 +15,8 @@ We study the discrete nonlinear Schrödinger equation *with hopping*
 with a fixed potential V and random initial data of polynomial decay. The first example is the *nonlinear Maryland model* V<sub>x</sub> = tan π(ϑ+α·x) with a Diophantine vector α.
 
 * **Theorem 1.** Let M > 4d and let |ε| be small. For almost every ϑ and small A the following is true for most initial data $`q_x(0)=A^{1/2}w_x^{-M/2}z_x`$, w<sub>x</sub> = max(1,|x|), with independent z<sub>x</sub> which are uniformly distributed on the annulus ½ ≤ |z|<sup>2</sup> ≤ 1 (probability at least 1−CA<sup>c</sup>): the solution lies on an invariant torus of full dimension, it is an almost periodic function of time with values in ℓ<sup>2</sup>(ℤ<sup>d</sup>), and
-  ```math
-  \tfrac14Aw_x^{-M}\le|q_x(t)|^2\le2Aw_x^{-M}\qquad\text{for all }x\inℤ^d\text{ and all }t\inℝ.
-  ```
+
+  $`\displaystyle \tfrac14Aw_x^{-M}\le|q_x(t)|^2\le2Aw_x^{-M}\qquad\text{for all }x\inℤ^d\text{ and all }t\inℝ.`$
 * **Theorem 2.** For certain limit-periodic potentials V, in every dimension, the same is true for *every* M > 0, if for M ≤ d the space ℓ<sup>2</sup>(ℤ<sup>d</sup>) is replaced by the space c<sub>0</sub>(ℤ<sup>d</sup>) of the sequences which tend to 0. This includes data of infinite ℓ<sup>2</sup>-norm.
 * **Theorem 3** is a general theorem for lattice Hamiltonians $`\sum_j\lambda_j|u_j|^2+P(u,\bar u)`$ with fixed λ, quartic and higher terms with exponentially decaying coefficients, a quartic resonant part $`\frac12\sum B_{ij}|u_i|^2|u_j|^2`$ with a diagonally dominant matrix B, and a polynomial lower bound for the divisors l·λ with |l| ≤ p only. The condition is $`M>\frac{4d}{p-3}+\varsigma`$, where ς is the exponent of the decay of the divisors with the distance from the origin.
 
@@ -248,7 +247,7 @@ By this lemma Λ<sub>ε</sub> is a meromorphic function on {|Im ϕ| < ½}. Its p
 **Lemma 3.** *Let $`𝗐_\varepsilon(\phi)=\cos^3(\pi\phi)\,(1,\Lambda_\varepsilon(\phi),\Lambda_\varepsilon'(\phi),\Lambda_\varepsilon''(\phi))`$. For |ε| ≤ ε<sub>4</sub>, 0 < ε<sub>4</sub> ≤ ε<sub>3</sub> depending only on d, and all ϕ<sub>1</sub>, …, ϕ<sub>4</sub> ∈ ℝ*
 
 ```math
-\bigl|\det(𝗐_\varepsilon(\phi_1),\dots,𝗐_\varepsilon(\phi_4))\bigr|\ge\pi^3\prod_{i<i'}|\sin\pi(\phi_{i'}-\phi_i)|,\qquad|𝗐_\varepsilon(\phi_i)|\le C_d .
+\bigl|\det(𝗐_\varepsilon(\phi_1),\dots,𝗐_\varepsilon(\phi_4))\bigr|\ge\pi^3\prod_{i< i'}|\sin\pi(\phi_{i'}-\phi_i)|,\qquad|𝗐_\varepsilon(\phi_i)|\le C_d .
 ```
 
 *Proof.* 𝗐<sub>ε</sub> is holomorphic for |Im ϕ| < ½, because Λ<sub>ε</sub>″ has poles of order 3; and 𝗐<sub>ε</sub>(ϕ+1) = −𝗐<sub>ε</sub>(ϕ). For ε = 0
@@ -262,7 +261,7 @@ On the set of the ϕ with |Im ϕ| ≤ ¼ and distance at least ⅛ from ½+ℤ, 
 Since 𝖼 = 𝖼<sup>3</sup>+𝖼𝗌<sup>2</sup> and 𝗌 = 𝗌𝖼<sup>2</sup>+𝗌<sup>3</sup>, column operations and the formula of Vandermonde give
 
 ```math
-\Delta_0:=\det(𝗐_0(\phi_i))=2\pi^3\det(𝖼_i^3,𝖼_i^2𝗌_i,𝖼_i𝗌_i^2,𝗌_i^3)=2\pi^3\prod_{i<i'}(𝖼_i𝗌_{i'}-𝗌_i𝖼_{i'})=2\pi^3\prod_{i<i'}\sin\pi(\phi_{i'}-\phi_i).
+\Delta_0:=\det(𝗐_0(\phi_i))=2\pi^3\det(𝖼_i^3,𝖼_i^2𝗌_i,𝖼_i𝗌_i^2,𝗌_i^3)=2\pi^3\prod_{i< i'}(𝖼_i𝗌_{i'}-𝗌_i𝖼_{i'})=2\pi^3\prod_{i< i'}\sin\pi(\phi_{i'}-\phi_i).
 ```
 
 Let Δ<sub>ε</sub> = det(𝗐<sub>ε</sub>(ϕ<sub>i</sub>)) and $`\Sigma=\prod_{i<i'}\sin\pi(\phi_{i'}-\phi_i)`$. If ϕ<sub>i′</sub>−ϕ<sub>i</sub> ∈ ℤ, two rows of Δ<sub>ε</sub> are equal up to the sign. So 𝒬 = (Δ<sub>ε</sub>−Δ<sub>0</sub>)/Σ is holomorphic for |Im ϕ<sub>i</sub>| ≤ ¼, and |𝒬| has the period 1 in every variable. By the maximum principle, applied successively in the variables ϕ<sub>i</sub> in the strips |Im ϕ<sub>i</sub>| ≤ i/20, |𝒬| is for real arguments not larger than its supremum over the set |Im ϕ<sub>i</sub>| = i/20 (i = 1,…,4). There $`|\sin\pi(\phi_{i'}-\phi_i)|\ge\sinh(\pi|\mathrm{Im}(\phi_{i'}-\phi_i)|)\ge\sinh\frac\pi{20}`$, so |𝒬| ≤ C<sub>d</sub> ε<sup>2</sup>. For small |ε| it follows that $`|\Delta_\varepsilon|\ge(2\pi^3-C_d\varepsilon^2)|\Sigma|\ge\pi^3|\Sigma|`$. ∎
@@ -546,7 +545,7 @@ By (4.6) $`\mathrm{ad}_{F_n}N_\lambda=\{N_\lambda,F_n\}=Z_n-Y_n`$. If P is gauge
 *Estimates.* We claim $`Y_n,Z_n\prec a^{-\frac{n-4}2\beta}`$, $`F_n\prec a^{-\frac{n-2}2\beta}`$, and that the supports belong to ℛ<sub>ℓ</sub> with some ℓ which depends only on n. For n = 4 this is clear. Let it be true for smaller indices. By Lemma 7 a term $`\mathrm{ad}_{F_{n_1}}\cdots\mathrm{ad}_{F_{n_k}}P_m`$ is $`\prec a^{-\sum\frac{n_i-2}2\beta}`$, and $`\sum_i(n_i-2)=n-m\le n-4`$. In a term $`\mathrm{ad}_{F_{n_1}}\cdots\mathrm{ad}_{F_{n_k}}N_\lambda`$ the innermost factor is $`Z_{n_k}-Y_{n_k}\prec a^{-\frac{n_k-4}2\beta}`$; so the term is ≺ a<sup>−xβ</sup> with
 
 ```math
-x=\tfrac12(n_k-4)+\tfrac12\sum_{i<k}(n_i-2)=\tfrac12\sum_{i\le k}(n_i-2)-1=\tfrac{n-4}2 .
+x=\tfrac12(n_k-4)+\tfrac12\sum_{i< k}(n_i-2)=\tfrac12\sum_{i\le k}(n_i-2)-1=\tfrac{n-4}2 .
 ```
 
 This gives the claim for Y<sub>n</sub>, Z<sub>n</sub>, and with the estimate of the divisors for F<sub>n</sub>.

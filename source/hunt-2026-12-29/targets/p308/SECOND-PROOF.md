@@ -301,7 +301,7 @@ For arbitrary passive entries (1.1) gives $`\mathrm{Im}\,G_{00}\ge\sigma|G_{00}|
 
 *Proof. Step 0: freezing.* Let ℱ ⊂ Z and let values V<sub>ℱ</sub> ∈ ℝ<sup>ℱ</sup> be given. The *state* (ℱ,V<sub>ℱ</sub>) is the configuration of V<sub>Z</sub> with these values on ℱ and V<sub>y</sub> = z for y ∈ Z∖ℱ; its Ξ is denoted by Ξ<sub>\*</sub>. For y ∈ Z∖ℱ consider Ξ(v), ζ<sub>y</sub><sup>∘</sup>, 𝗄<sub>y</sub>, 𝖱<sub>y</sub> of Lemma 6.1(iii), the other coordinates being as in the state. All this is independent of φ. Call y *inert* (in this state) if
 ```math
-\|\Xi(v)-\Xi_*\|<S_0/N\quad\text{for a.e. }v\in𝖶\text{ with }b(v)>0,\ |v-\zeta_y^\circ|\ge s_1 .
+\|\Xi(v)-\Xi_*\|< S_0/N\quad\text{for a.e. }v\in𝖶\text{ with }b(v)>0,\ |v-\zeta_y^\circ|\ge s_1 .
 ```
 Start with ℱ = ∅. As long as there is an inert y ∈ Z∖ℱ, take the first one in a fixed order of Z and reveal V<sub>y</sub>; given the past it has the density 𝖿. If $`|V_y-\zeta_y^\circ|<s_1`$, stop ("failure"); otherwise add y to ℱ and continue. The probability of failure is at most KNs<sub>1</sub>, and as T ≤ 1 it contributes at most KNs<sub>1</sub>. Without failure the procedure ends in a state without inert y ∈ Z∖ℱ, and by Lemma 6.2
 ```math
@@ -464,7 +464,7 @@ We write ϑ<sub>0</sub> = ⅙, and G(m,m′) for the W×W block of G between the
 
 **10.2 Cutting at a column.** Let $`\Lambda=[a,b]\timesℤ_W`$, a < s < b, σ = 0 on column s; $`G_{<s},G_{>s}`$ belong to the parts left and right of column s. By the resolvent identity, for sites x left and y right of column s,
 ```math
-G_\Lambda(x,y)=G_{<s}(x,\{s-1\})\,G_\Lambda(s,s)\,G_{>s}(\{s+1\},y).\qquad(10.1)
+G_\Lambda(x,y)=G_{< s}(x,\{s-1\})\,G_\Lambda(s,s)\,G_{>s}(\{s+1\},y).\qquad(10.1)
 ```
 If the potentials on column s are i.i.d. with density ρ and independent of all the rest, then, conditionally on the rest, $`𝔼\|G_\Lambda(s,s)\|^{\vartheta_0}\le K_3W^2`$ by Lemma 10.1. We take K<sub>3</sub> ≥ 1.
 
@@ -571,7 +571,7 @@ With λ = m<sup>4/5</sup> the right side is at most $`𝗐W\log(mW)\,m^{-1/5}`$ 
 ```
 *Proof.* (The set of ports is random; the statement is conditional on the event that j, k are ports, i.e. on the marks of at most two tiles.) Let $`s_1'<\dots<s_n'`$ be the multiples of M′ in (j<sub>1</sub>,k<sub>1</sub>); $`n\ge(k_1-j_1)/M'-1`$. If n = 0 use |S<sub>jk</sub>| ≤ 1. Let n ≥ 1. The columns s<sub>i</sub>′ carry i.i.d. potentials with density ρ, independent of the rest, and between s<sub>i−1</sub>′ and s<sub>i</sub>′ we see a copy of the open system without end ports on Λ<sub>m<sub>W</sub></sub>; these copies do not contain j, k, so their law is not affected by the conditioning. By (10.1), applied successively,
 ```math
-G(j,k)=G_{<s_1'}(j,\{s_1'-1\})\,G(s_1',s_1')\prod_{i=2}^n\Big[G_{(s_{i-1}',s_i')}(s_{i-1}'+1,s_i'-1)\,G_{>s_{i-1}'}(s_i',s_i')\Big]G_{>s_n'}(\{s_n'+1\},k).
+G(j,k)=G_{< s_1'}(j,\{s_1'-1\})\,G(s_1',s_1')\prod_{i=2}^n\Big[G_{(s_{i-1}',s_i')}(s_{i-1}'+1,s_i'-1)\,G_{>s_{i-1}'}(s_i',s_i')\Big]G_{>s_n'}(\{s_n'+1\},k).
 ```
 Integrate ‖·‖<sup>ϑ<sub>0</sub></sup> first over the potentials on s<sub>1</sub>′, then on s<sub>2</sub>′, and so on: only one factor depends on each of them, and it contributes K<sub>3</sub>W<sup>2</sup> (subsection 10.2). The remaining factors are independent. By (11.5) the middle blocks contribute W<sup>−4</sup> each. For the first and the last factor use $`|G_{xy}|^2\le\sigma_x^{-1}|G_{yy}|`$ with x the port, and Lemma 10.1 for G<sub>yy</sub>; here y is in the column s<sub>1</sub>′−1 or s<sub>n</sub>′+1, which contains no site of any ℛ<sub>B</sub>, so V<sub>y</sub> has the density ρ and is independent of the rest. They contribute ≤ 𝗐W each. Since |S<sub>jk</sub>| ≤ 1 and $`|S_{jk}|^2=4\sigma_j\sigma_k|G_{jk}|^2`$, $`𝔼|S_{jk}|^2\le𝔼|S_{jk}|^{\vartheta_0}\le𝗐W^2(K_3W^2)^nW^{-4(n-1)}\le W^{5}2^{-(n-1)}`$. ∎
 

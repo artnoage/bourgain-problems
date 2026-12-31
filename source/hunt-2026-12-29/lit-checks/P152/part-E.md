@@ -19,9 +19,9 @@ Section 5 has nine remarks on wording; none changes a statement.
 | Does Theorem 1 (i)-(iii) follow? | Yes (E16-E22). In particular log\|\|u(t)\|\|_{H^s}/log t -> s-1 for **every** s>1 with the same solution, because all weights grow faster than every power. |
 
 Notation: R=R_n=2^{n/2}, g_n=e^{-n/F(n)}, T_n=R_n/g_n, b=b(t) with T_b=t, n=floor(b), T=T_n, E=C_E b F(b), E_1=E+min(t/T_{n_0},1), t_n^+=6T_n/5,
-grade l=2v_2(y) (infinity on the axis; all finite grades are >=n_0 by l.1389-1392), W_l=exp((t/T_l-B_0)_+), D(t,k) the spatial weight (we:phi) l.4822, M=e^{E_1}W_lD,
+grade l=2v_2(y) (infinity on the axis; all finite grades are >=n_0 by l.1389-1392), W_l=exp((t/T_l-B_0)\_+), D(t,k) the spatial weight (we:phi) l.4822, M=e^{E_1}W_lD,
 mu=E_1'+1_{t/T_l>B_0}/T_l, Z=e^{theta} on the blocks, *M*=ZM (script M in the paper), N=(b^inf+H+c,w^s) the nominal list, v the exterior variable, X=N+v.
-eps, eps_0, eps_* are the three fixed amplitudes. All o(1) are for n_0->infinity, uniform on the trial set.
+eps, eps_0, eps_\* are the three fixed amplitudes. All o(1) are for n_0->infinity, uniform on the trial set.
 
 ## 1. Statement by statement
 
@@ -42,7 +42,7 @@ eps, eps_0, eps_* are the three fixed amplitudes. All o(1) are for n_0->infinity
 | E5f | 6455-6488, (ex:entry) 6460 | entries on exchange pairs are <=(C/T_n)\|f_e^0x_h^0\|+o(1/T_n); B_d has row and column sums <=d with a fixed C_1 | Prop. co:row for interchanged heights 4140, (co:time) 4760, (mo:row) 1228 | OK. The sum of the kinetic energies is unchanged by the exchange, so the carrier phase is the same; bounded incidence. Both ends lie in the same block, W=D=1 there while the head is active. |
 | E5g | 6335-6342, (ex:A0) | A-A_0 and B_g are R^{-1+o(1)} | (we:ws) 5115 | OK (each term has a nominal transverse letter). |
 | E6 | 6491-6535, (ex:defect) 6503, (ex:phdefect) 6519 | the nominal axial list z solves the axial equation up to R^{-.7} in A^1; the field W=Psi(z) up to r with \|\|r\|\|_{A^1}<=R^{-.65} | (we:Hdot) 5004, (we:c) 5027, (we:moment) 4963, (tu:tw) 3069, (ax:moment) 7769 | OK. The errors are R^{-.8} (H'), R^{-2.5+.1+o(1)} (c', first moment, probe included), e^{-E}n^C (actions of X against actions of N). r=i dPsi[z'-Z_0]. |
-| E7 | 6537-6682, Lemma ex:primitive, (ex:G) 6544 to (ex:F) 6608 | a function G with \|\|G\|\|_A<=R^{.12}, \|\|G\|\|_{A^1}<=R^{.24}, (i d_t-D^2-V)G=W+O_A(R^{-.002}) | probe amplitude (B) 1898-1901, terminal private class (A, D) 1316-1319, (we:respond) 4990, (tu:tw), vacant column 8544 | OK, Section 2.4. (ex:F) also checked in exact rational arithmetic for random W. |
+| E7 | 6537-6682, Lemma ex:primitive, (ex:G) 6544 to (ex:F) 6608 | a function G with \|\|G\|\|\_A<=R^{.12}, \|\|G\|\|\_{A^1}<=R^{.24}, (i d_t-D^2-V)G=W+O_A(R^{-.002}) | probe amplitude (B) 1898-1901, terminal private class (A, D) 1316-1319, (we:respond) 4990, (tu:tw), vacant column 8544 | OK, Section 2.4. (ex:F) also checked in exact rational arithmetic for random W. |
 | E8 | 6684-6969, Prop. ex:glance, (ex:Ksize) 6700, (ex:Kres) 6704 | symmetric K on the glancing pairs, \|\|K\|\|<=R^{-.85}, \|\|*M*(iK'-AK-K conj A-B_g)*M*^{-1}\|\|<=R^{-1-.0005}, K commutes with *M* and mu, sum of the jumps o(1) | Prop. ca:nf 3845, consequence 4067-4078 with exponent .98, (ax:vac) 8544, E5, E7 | OK, Section 2.5 |
 | E8a | 6711-6764, (ex:Hphys) 6720, (ex:conjugate) 6745, (ex:intertwine) 6759 | i dS[Z_0]+S H^c=H^p S on the axis, and its version along the trial with error R^{-.7} | Prop. ca:nf | OK. Signs of H^p rechecked from i u_t=D^2u+(\|u\|^2-2M)u; identity checked exactly. |
 | E8b | 6766-6818, (ex:resug) 6784, (ex:column) 6811 | S dH^c[u]g = dH^p[u]Sg-(i d_t-H^p)(dS[u]g)+O(R^{-1.5}) | (we:wdot) 5005, (tu:tw) | OK, exact identity checked. |
@@ -63,18 +63,18 @@ eps, eps_0, eps_* are the three fixed amplitudes. All o(1) are for n_0->infinity
 | E14 | 7306-7343, (so:change) 7318 | a fixed point satisfies X'=F(t,X), and u=e^{-2iM_0t}(Psi+Id)T(UX) solves (in:nls) on [0,infinity) | (no:deriv) 5958, (we:phi0) 5081, Prop. ca:nf | OK. On the nonclass axis c'+v' gives Pi_aF(t,X); X is continuous across entries because the left trace of v is the selected value; Omega^inf_x-phi_x'=x^2+chi_x(I(X)) restores the full axial shift. |
 | E15 | 7333-7343, 7345-7386 | smooth on [0,infinity); global smooth solution for all real t | (we:moment), growth of D faster than every power, conservation laws | OK. At t=0 only the finitely many classes with n/C_*<=n_0 have entered; all others are in v(0) and pay D(0,k). |
 | E16 | 7388-7487, (so:strong) 7398, (so:tame) 7433 | kinetic energy >=eps^2 in S_n for T_n<=t<T_{n+1}, n large | (mo:units) 1206, (mo:row), (we:respond), Prop. ca:nf | OK. 104=8*13; the square root of the sum is >=sqrt(26)eps-o(eps)>4eps; tame estimate for (Psi+Id)T-Id. |
-| E17 | 7489-7590, (de:formula) 7508, (de:chart) 7519 | e^{2iM_0t}u=Psi(Z(t))+C(t)+o_{H^1}(1), \|\|C\|\|_A<=C'sqrt(n)/R_n, \|\|C\|\|^2_{H^1 dot}->K=104eps^2 prod_{j>=n_0}(1-5j^{-20}) | (ca:star), (ax:vac), dominated summation of (we:respond) | OK, Section 2.8. |
+| E17 | 7489-7590, (de:formula) 7508, (de:chart) 7519 | e^{2iM_0t}u=Psi(Z(t))+C(t)+o_{H^1}(1), \|\|C\|\|\_A<=C'sqrt(n)/R_n, \|\|C\|\|^2_{H^1 dot}->K=104eps^2 prod_{j>=n_0}(1-5j^{-20}) | (ca:star), (ax:vac), dominated summation of (we:respond) | OK, Section 2.8. |
 | E18 | 7592-7631, (de:energy) 7627 | u_ax=e^{-2iM_0t}Psi(Z(t)) solves (in:nls), is almost periodic in A^1, M(u_ax)=M(u), E(u)=E(u_ax)+K; u-u_ax->0 in H^s, 0<=s<1 | (tu:axial) 3047, (tu:tw) | OK. |
 | E19 | 7632-7654, (de:escape) 7637 | both limits in (in:defect) equal K; (in:ann) | E17, E18 | OK. |
-| E20 | 7656-7684, (de:growth) 7657 | for every fixed s>1: \|\|u(t)\|\|_{H^s} ~_s R_n^{s-1} on [T_n,T_{n+1}); logarithmic limit s-1; o(t^{s-1}) | E19, (we:moment), (we:Dtail) 4840 | OK, Section 2.9. |
+| E20 | 7656-7684, (de:growth) 7657 | for every fixed s>1: \|\|u(t)\|\|\_{H^s} ~\_s R_n^{s-1} on [T_n,T_{n+1}); logarithmic limit s-1; o(t^{s-1}) | E19, (we:moment), (we:Dtail) 4840 | OK, Section 2.9. |
 | E21 | 7686-7714 | K/E(u)>gamma and \|\|u(0)\|\|_{H^1}<eta | eps_0=eps, eps_*=eps^2, then n_0 | OK. E(u_ax)<=C eps^4+o(1), K>=26eps^2, M_0=eps^2+o(1). |
 | E22 | Theorem th:target (i)-(iii), 146-192 | main theorem | E14-E21 | OK. (i): E17, E19, E21. (ii): E18. (iii): E20. T_{n+1}/T_n->sqrt2, T_n/R_n=e^{n/F(n)}->infinity, log T_n/log R_n->1. |
 
 ## 2. The delicate steps, written out
 
 ### 2.1 The weight Z (E4)
-A positive block parameter D_0 is 5*4^m, from rows of steps 2m-1 and 2m, or 24*4^m, from rows of steps 2m and 2m+1 (from the colours: step n even gives 5*2^n and 24*2^n,
-step n odd gives 24*2^{n-1} and 5*2^{n+1}). So at most two consecutive steps feed one block. The integral of d_{D_0} is <=C_2 jF(j) by (mo:gain).
+A positive block parameter D_0 is 5\*4^m, from rows of steps 2m-1 and 2m, or 24\*4^m, from rows of steps 2m and 2m+1 (from the colours: step n even gives 5\*2^n and 24\*2^n,
+step n odd gives 24\*2^{n-1} and 5\*2^{n+1}). So at most two consecutive steps feed one block. The integral of d_{D_0} is <=C_2 jF(j) by (mo:gain).
 - Bound: Z>1 forces b(t)>=j-O(1), so theta<=8C_2 jF(j)<=(8C_2/C_E+o(1))E<=E/10.
 - Return to 1: theta(t^+)<=8C_2 jF(j), and theta falls at the rate E_1'/8, so E_1 must grow by 64C_2 jF(j). By T_{2j} it grows by C_E(2jF(2j)-jF(j))-O(C_E F(j))=C_E jF(j)(1+o(1)); the text uses the lower bound C_E jF(j)/2. Both are enough. So Z=1 after T_{2j}; hence n/2-O(1)<=j<=n+O(1) where Z>1.
 - Rate: while theta rises, d_t log(ZM)>=mu-o(1)E_1'+8d; while it falls, >=mu-(1/8+o(1))E_1'. In both cases >=mu/2+8d (in fact (7/8-o(1))mu+8d).
@@ -125,11 +125,11 @@ Images have convergent subsequences (compactness). A limit solves the limiting e
 The normalisations are not in the statement of Prop. mo:inverse but in its proof; the text says so and lists them (l.7224-7237). Part A re-derived this uniqueness as well.
 
 ### 2.8 The formula for u (E17)
-UX=(Z,0)+C+o(1) in H^1 and A: private residues of old steps <=C'eps delta_j, responses <=C'eps e^{-(j-1)^{.2}} per step, dominated summation. Then (Psi+Id)T(UX)-Psi(Z)-C: linear part (dV-Id)C has columns O(R_n^{-1/2}) at the support of C; output frequencies <=2C_1R_n cost R_n*R_n^{-1/2}\|\|C\|\|_A->0; larger outputs take the derivative from the background, \|\|Z\|\|_{A^1}\|\|C\|\|_A->0; terms with two factors C: \|\|C\|\|_A(\|\|C\|\|_{H^1}+...)->0.
+UX=(Z,0)+C+o(1) in H^1 and A: private residues of old steps <=C'eps delta_j, responses <=C'eps e^{-(j-1)^{.2}} per step, dominated summation. Then (Psi+Id)T(UX)-Psi(Z)-C: linear part (dV-Id)C has columns O(R_n^{-1/2}) at the support of C; output frequencies <=2C_1R_n cost R_n*R_n^{-1/2}\|\|C\|\|\_A->0; larger outputs take the derivative from the background, \|\|Z\|\|\_{A^1}\|\|C\|\|\_A->0; terms with two factors C: \|\|C\|\|\_A(\|\|C\|\|\_{H^1}+...)->0.
 
 ### 2.9 The growth of all Sobolev norms (E20)
-Lower bound: (in:ann) and s>1. Upper bound in H^s: classes of steps j<=n: sum_jC_sR_j^{s-1}<=C'_sR_n^{s-1}; classes of steps n<j<=C_*b(t) that have entered but not started: R_j^{s-1}e^{-nF(n)}n^C<=e^{O_s(C_*n)-nF(n)}->0, because F(n)->infinity;
-b^inf: fixed list with all moments; c: (we:moment); v: \|\|D^{-1}<k>^s\|\|e^{-E}<=e^{O_s(C_*n)-C_EnF(n)}->0. The nonlinear maps preserve the bound (moment on one letter). So \|\|u(t)\|\|_{H^s}~_sR_n^{s-1} for T_n<=t<T_{n+1}, for every s>1 with constants depending on s and on the solution.
+Lower bound: (in:ann) and s>1. Upper bound in H^s: classes of steps j<=n: sum_jC_sR_j^{s-1}<=C'\_sR_n^{s-1}; classes of steps n<j<=C_\*b(t) that have entered but not started: R_j^{s-1}e^{-nF(n)}n^C<=e^{O_s(C_\*n)-nF(n)}->0, because F(n)->infinity;
+b^inf: fixed list with all moments; c: (we:moment); v: \|\|D^{-1}\<k>^s\|\|e^{-E}<=e^{O_s(C_\*n)-C_EnF(n)}->0. The nonlinear maps preserve the bound (moment on one letter). So \|\|u(t)\|\|\_{H^s}~\_sR_n^{s-1} for T_n<=t<T_{n+1}, for every s>1 with constants depending on s and on the solution.
 log t/log R_n->1 gives the logarithmic limit; R_n/t<=e^{-n/F(n)}->0 gives o(t^{s-1}). This agrees with the general upper bound O((1+\|t\|)^{s-1}) of part G. The bound of Bourgain's conjecture (t^{delta} for every delta) is violated for every s>1 at all late times.
 
 ## 3. Interface list
@@ -148,10 +148,10 @@ log t/log R_n->1 gives the logarithmic limit; R_n/t<=e^{-n/F(n)}->0 gives o(t^{s
 (B1) Test (ii) with a replaced height (l.2543-2567), for all marks in blocks generated at steps between n/3 and 2n, used at parameter m=max(n_0,floor(n/20)).
 (B2) Test (iii) (l.2568-2589) for every class h of index m+O(1), **including horizontal h** (Y_h=0), budget 1.06m/F(m), integer errors up to exp(m/F^{1000}); with m=n for one active transverse letter and with m=j for a marked horizontal class of index j.
 Re-derived here: the identity (ar:V) l.2753, the forms Q for a row containing h, the table of nonsquares A(A+4B), B(B+4A). See also Section 7, items 7 and 8.
-(B3) (tu:tw) 3069 and \|chi_x\|<=C/<x>^2 (3080-3084). (B4) Prop. tu:fit 3494 with continuity of b^inf in every fixed A^p. (B5) Probe: k_*~R_{n_0}^{1/10}, terminal amplitude eps_*/\|k_*\| (1898-1901).
+(B3) (tu:tw) 3069 and \|chi_x\|<=C/\<x>^2 (3080-3084). (B4) Prop. tu:fit 3494 with continuity of b^inf in every fixed A^p. (B5) Probe: k_\*~R_{n_0}^{1/10}, terminal amplitude eps_\*/\|k_\*\| (1898-1901).
 
 *From part C (l.3713-4797, 8807-8980).*
-(C1) Prop. ca:nf 3845: \|Delta\|<=exp(sqrt m) on P, remainder e^{-cm^{3/2}}, axis fixed, starred norms. (C2) Consequence l.4067-4078 with theta=.98: decay <x>^{-.98} of S-Id, S^{-1}-Id and of the nonlinear part of H^c; first two axial derivatives of S, S^{-1} bounded on A.
+(C1) Prop. ca:nf 3845: \|Delta\|<=exp(sqrt m) on P, remainder e^{-cm^{3/2}}, axis fixed, starred norms. (C2) Consequence l.4067-4078 with theta=.98: decay \<x>^{-.98} of S-Id, S^{-1}-Id and of the nonlinear part of H^c; first two axial derivatives of S, S^{-1} bounded on A.
 (C3) Prop. co:row 4140 **also for exchanged donor heights**, and (co:time) 4760. (C4) (co:bounds) 4102 and the rule "omitting cost >M costs e^{-M}" (4115-4119).
 
 *From part D (l.4798-6105).*
@@ -163,7 +163,7 @@ Re-derived here: the identity (ar:V) l.2753, the forms Q for a row containing h,
 ### (ii) Supplied by part E, in the form verified
 
 (S1) To D: the concrete Z of (ex:danger) satisfies exactly the hypothesis of (D4).
-(S2) To A and D: C_E>1000(C_2+1), then C_*>100C_E (so also C_*>5); quoted correctly at l.1378-1381.
+(S2) To A and D: C_E>1000(C_2+1), then C_\*>100C_E (so also C_\*>5); quoted correctly at l.1378-1381.
 (S3) Prop. ex:inverse gives (we:v) with norm o(1), \|v'\|<=1 and evenness, i.e. part (iii) of the trial set.
 (S4) Theorem th:target (i)-(iii) in the form of l.146-192. (de:formula) is slightly stronger than the remark at l.199-202.
 No other section quotes a statement of Sections 11-12 in a stronger form than proved.
@@ -184,13 +184,13 @@ Read on 29 December 2026 between 17:00 and 17:26 UTC: part-A.md, part-B.md, part
 
 ## 4. Parameters: inequalities used and order of choice
 
-Order: geometry (incidence bounds) -> C_1 (l.6251) -> C_2 (from (mo:gain) and C_1) -> B_0 -> C_E>1000(C_2+1) -> C_*>100C_E -> eps, eps_0=eps, eps_*=eps^2 small (small amplitudes are fixed before the thresholds, l.1811-1812) -> graphs, B_N, C_N, F, U -> n_0 last (l.1853).
+Order: geometry (incidence bounds) -> C_1 (l.6251) -> C_2 (from (mo:gain) and C_1) -> B_0 -> C_E>1000(C_2+1) -> C_\*>100C_E -> eps, eps_0=eps, eps_\*=eps^2 small (small amplitudes are fixed before the thresholds, l.1811-1812) -> graphs, B_N, C_N, F, U -> n_0 last (l.1853).
 No parameter is chosen in terms of a later one. C_2 does not depend on C_E, because the path and (mo:gain) do not.
 
 | inequality | where |
 |---|---|
 | C_E>80C_2 and C_E>128C_2, up to factors 1+o(1) (text: C_E>1000(C_2+1)) | (ex:Zprop) |
-| C_*>100C_E (used: L_{j-1}>=1.4E for j>C_*b), C_*>5 | 6400-6408, E5b |
+| C_\*>100C_E (used: L_{j-1}>=1.4E for j>C_\*b), C_\*>5 | 6400-6408, E5b |
 | B_0 so large that W_l=1 for all l>=n-O(1) and t<=T_{n+1} (a little more than l.1394-1395 asks) | 6292-6296 |
 | (199/2)log 2=68.97>60; 1.06>1; F(j)->infinity | 6376-6392 |
 | exp(sqrt l)<=exp(j/F(j)^{1000}) for l<=j+O(log j) | 6393 |
@@ -204,7 +204,7 @@ The condition F(n_0)>5771 is covered by l.1853 ("The lower bounds on F(n_0) are 
 ## 5. Remarks (no effect on the statements)
 
 1. L.6200-6208: the sum over j in J_{D_0} runs over steps j>=n_0.
-2. L.4860-4861 (used at 6306): D>1 begins at <k>~R^{4C_*}, not R^{2C_*}/2. The quoted inequality is weaker and true.
+2. L.4860-4861 (used at 6306): D>1 begins at \<k>~R^{4C_\*}, not R^{2C_\*}/2. The quoted inequality is weaker and true.
 3. L.6952-6960: the sentence on conjugating with *M* is brief; the complete argument is in 2.5.
 4. L.6344-6410: two large horizontal letters (rectangles with two horizontal corners) are not mentioned. They are covered: the second letter belongs to the list (p,g) of test (iii) if its cost is <=1.06j/F(j), and otherwise it is omitted; see 6.1.
 5. L.7012-7016: f' is (1+KK)^{-1} applied to i(f_v,conj f_v); the text explains the factor i only at l.7035-7039.

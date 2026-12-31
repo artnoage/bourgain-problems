@@ -63,7 +63,7 @@ It remains to show that for every non-empty M′ ⊂ M<sub>∞</sub> there is a 
 
 (c) For y ≠ y′ let $`d_\omega(y,y')=2^{-\alpha j}`$, if j is the largest number for which y, y′ are in the same cell of 𝒬<sub>j</sub>. This is an ultrametric, and $`\rho(y,y')\le2^{-j}`$ gives ρ<sup>α</sup> ≤ d<sub>ω</sub>. Let $`2^{-j_0}\le\rho(y,y')<2^{-j_0+1}`$. Since 𝒬<sub>j+1</sub> separates y, y′ if $`d_\omega(y,y')=2^{-\alpha j}`$,
 ```math
-𝔼_\omega d_\omega(y,y')\le\sum_{j\ge j_0}2^{-\alpha j}+\sum_{0\le j<j_0}2^{-\alpha j}\,32D^3\,2^{j}\rho(y,y')\le\frac{2^{-\alpha j_0}}{1-2^{-\alpha}}+32D^3\,\frac{2^{(1-\alpha)j_0}}{2^{1-\alpha}-1}\,\rho(y,y')\le K(D,\alpha)\,\rho(y,y')^\alpha ,
+𝔼_\omega d_\omega(y,y')\le\sum_{j\ge j_0}2^{-\alpha j}+\sum_{0\le j< j_0}2^{-\alpha j}\,32D^3\,2^{j}\rho(y,y')\le\frac{2^{-\alpha j_0}}{1-2^{-\alpha}}+32D^3\,\frac{2^{(1-\alpha)j_0}}{2^{1-\alpha}-1}\,\rho(y,y')\le K(D,\alpha)\,\rho(y,y')^\alpha ,
 ```
 because $`2^{-j_0}\le\rho(y,y')`$ and $`2^{j_0}\le2/\rho(y,y')`$. (Here α < 1 is used.)
 
@@ -347,14 +347,14 @@ Let $`m_J=\sum h|\varphi_J|+\sum_t\sum_{\beta,e}hr(\beta)|D_J(t,\beta^e)|`$. The
 
 **The assumption for contradiction.** Let 0 < c<sub>0</sub> ≤ 1 and suppose from now on that
 ```math
-𝔼_J\mathrm{val}_J<c_0\delta .\qquad(4.5)
+𝔼_J\mathrm{val}_J< c_0\delta .\qquad(4.5)
 ```
 We shall derive a contradiction if $`c_0=c_0(m,R)`$ is small enough and the parameters are as in Section 9.
 
 ### 4.2. Copies of the later labels
 Let $`𝒥_<=I_1\times\dots\times I_{k-1}`$, $`𝒥_>=I_{k+1}\times\dots\times I_q`$ with the product laws π<sub><</sub>, π<sub>></sub>, so $`J=(J_<,l,J_>)`$. (For k = 1 the set 𝒥<sub><</sub> and for k = q the set 𝒥<sub>></sub> consists of one point, and the corresponding sum in (4.6) is 0.) Let ℰ be the set of all start windows and of all units of l. We say that J is *bad for* e ∈ ℰ if there is a conflict for J at the start window e, or if the unit e is not owned in J, respectively. If this is caused by a label i<sub>j</sub> with j < k (j > k), we say that J<sub><</sub> (J<sub>></sub>) is bad for e. So J is bad for e if and only if J<sub><</sub> or J<sub>></sub> is bad for e. By (the proof of) Lemma 2.2
 ```math
-\pi_<\{J_<\text{ is bad for }e\}\le\sum_{j<k}\gamma_j',\qquad\pi_>\{J_>\text{ is bad for }e\}\le\sum_{j>k}\gamma_j'=:\gamma_>.\qquad(4.6)
+\pi_<\{J_<\text{ is bad for }e\}\le\sum_{j< k}\gamma_j',\qquad\pi_>\{J_>\text{ is bad for }e\}\le\sum_{j>k}\gamma_j'=:\gamma_>.\qquad(4.6)
 ```
 Let n<sub>3</sub> = 4R+1, m<sub>2</sub> = 24n<sub>3</sub>, and
 ```math
@@ -776,7 +776,7 @@ If W is in case (N) and not loud, then W is mild, or there is no large short win
 ### 7.5. The functions 𝐅<sub>s</sub>
 For a window W = (I,b) let ℓ<sub>W</sub> be the affine function on I which is equal to P(·,b) at the end points of I, and let ℓ<sub>W</sub><sup>e</sup> (if b = β is a node which is not a strand and W is a window at β) be the affine function on I which is equal to P(·,β<sup>e</sup>) at the end points. For an atom 𝐣 ⊂ [0,1] and a strand c let $`W_0\supset W_1\supset\dots\supset W_K=(𝐣,c)`$ be the windows that contain (𝐣,c), $`W_i=(I_i,b_i)`$, W<sub>0</sub> a root. For t ∈ 𝐣 let
 ```math
-𝐅_s(t,c)=\ell_{W_0}(t)+\sum_{i<K}𝐟_i(t),\qquad𝐟_i(t)=\begin{cases}Y_s^e(t,b_i)+a_s(W_i)\bigl(\ell_{W_{i+1}}(t)-\ell^e_{W_i}(t)\bigr)&\text{if }W_i\text{ is a window at the node }b_i\text{, }c\in b_i^e,\\a_s(W_i)\bigl(\ell_{W_{i+1}}(t)-\ell_{W_i}(t)\bigr)&\text{otherwise}.\end{cases}\qquad(7.14)
+𝐅_s(t,c)=\ell_{W_0}(t)+\sum_{i< K}𝐟_i(t),\qquad𝐟_i(t)=\begin{cases}Y_s^e(t,b_i)+a_s(W_i)\bigl(\ell_{W_{i+1}}(t)-\ell^e_{W_i}(t)\bigr)&\text{if }W_i\text{ is a window at the node }b_i\text{, }c\in b_i^e,\\a_s(W_i)\bigl(\ell_{W_{i+1}}(t)-\ell_{W_i}(t)\bigr)&\text{otherwise}.\end{cases}\qquad(7.14)
 ```
 In the second case $`b_{i+1}=b_i`$. For fixed c the function 𝐅<sub>s</sub>(·,c) is continuous: Y<sub>s</sub><sup>e</sup>(·,β) is continuous; $`\ell_{W_{i+1}}-\ell_{W_i}^e`$ and (in the second case) $`\ell_{W_{i+1}}-\ell_{W_i}`$ are continuous on I<sub>i</sub> and vanish at the end points of I<sub>i</sub>; and ℓ<sub>W<sub>0</sub></sub> is continuous, too. So 𝐅<sub>s</sub> is a function on [0,1]×C<sub>N</sub> which is affine on the atoms. By (7.11) $`𝔼Y_s^e(t,\beta)=\ell_W^e(t)-\ell_W(t)`$ on I, and 𝔼a<sub>s</sub>(W) = 1. Hence
 ```math
@@ -784,11 +784,11 @@ In the second case $`b_{i+1}=b_i`$. For fixed c the function 𝐅<sub>s</sub>(·
 ```
 The slope of 𝐅<sub>s</sub> at the final window w = W<sub>K</sub> is
 ```math
-𝐅_s'(w)=x(W_0)+\sum_{i<K}a_s(W_i)(x(W_{i+1})-x(W_i))+\sum_{i:\,W_i\text{ at a node}}S_s^e(W_i)
+𝐅_s'(w)=x(W_0)+\sum_{i< K}a_s(W_i)(x(W_{i+1})-x(W_i))+\sum_{i:\,W_i\text{ at a node}}S_s^e(W_i)
 ```
 (e such that c ∈ b<sub>i</sub><sup>e</sup>): in the first case of (7.14) the slope of Y<sub>s</sub><sup>e</sup> is $`S_s^e(W_i)+a_s(W_i)(x(I_i,b_i^e)-x(W_i))`$. By partial summation, with $`a_i=a_s(W_i)`$, x<sub>i</sub> = x(W<sub>i</sub>),
 ```math
-𝐅_s'(w)=a_{K-1}f'(w)+(1-a_0)x_0-\sum_{0<i<K}(a_i-a_{i-1})x_i+\sum_iS_s^e(W_i).\qquad(7.16)
+𝐅_s'(w)=a_{K-1}f'(w)+(1-a_0)x_0-\sum_{0< i< K}(a_i-a_{i-1})x_i+\sum_iS_s^e(W_i).\qquad(7.16)
 ```
 By Lemma 4.1 for J = J(s) we have $`y_l(𝐅_s)=\mathrm I_s+\mathrm{II}_s`$, where
 ```math
@@ -849,7 +849,7 @@ and $`|𝐅_s(t,\beta^e)-𝐅_s(t,\beta)|\le C(\mu+\varepsilon_1)r(\beta)`$ if s
 ```
 For strands the value is given by (7.14). Let β<sup>e</sup> = {c} be a strand, and let $`W_i\supset W_{i+1}\supset\dots\supset W_K`$ be the windows at the strand c with 𝐣 ⊂ I<sub>i</sub>; so W<sub>i−1</sub> = W. Since $`\ell_{W_{i'+1}}-\ell_{W_{i'}}=g_{W_{i'},c}-g_{W_{i'+1},c}`$ and $`g_{W_K,c}=0`$, the terms 𝐟<sub>i′</sub>(t), i′ ≥ i, have the sum
 ```math
-a_s(W_i)g_{W_i,c}(t)+\sum_{i<i'<K}(a_s(W_{i'})-a_s(W_{i'-1}))\,g_{W_{i'},c}(t).
+a_s(W_i)g_{W_i,c}(t)+\sum_{i< i'< K}(a_s(W_{i'})-a_s(W_{i'-1}))\,g_{W_{i'},c}(t).
 ```
 Only quiet W<sub>i′</sub> contribute to the last sum, so it is at most $`4\kappa\sum_{i'>i}|I_{i'}|\le C\kappa|I_i|\le C\varepsilon_1r(\beta)`$. Hence in all cases, if $`W^e=(I^e,\beta^e)`$ is the child of W with 𝐣 ⊂ I<sup>e</sup>, and $`c'=c_{\beta^e}`$ (c′ = c if β<sup>e</sup> = {c}),
 ```math
@@ -909,15 +909,14 @@ Let F and 0 < δ ≤ 1 be given. The constants c<sub>0</sub>, c<sub>1</sub> and 
 1. $`A_2\in(0,\frac18]`$ and k<sub>0</sub> ∈ ℕ such that $`\pi_{\min}^{-1}(3A_2)^{1/2}`$ and $`R^{-k_0/2}`$ are at most $`\delta/(100C_3B_k)`$;
 2. ε<sub>1</sub> ∈ (0,1) with $`R^3\varepsilon_1\le A_2/4`$ and $`\varepsilon_1\le\delta/(100C_3B_k)`$;
 3. $`\lambda_k\ge\max(1,\lambda_{k-1})`$ so large that for $`\Lambda_k=R^{\lambda_k}`$ and $`\varepsilon_8=\Lambda_k^{-1/4}`$
-   ```math
-   \frac{(k_0+1)^2}{\pi_{\min}^2\Lambda_k^{1/2}}\le\frac\delta{100C_3B_k},\qquad\Lambda_k^{-1/4}\frac{\lambda_k^2}{A_2^2}\le\frac\delta{100C_3B_k},\qquad\frac{\lambda_k^2}{A_2^2\Lambda_k}\le A_2 ;
-   ```
+
+   $`\displaystyle \frac{(k_0+1)^2}{\pi_{\min}^2\Lambda_k^{1/2}}\le\frac\delta{100C_3B_k},\qquad\Lambda_k^{-1/4}\frac{\lambda_k^2}{A_2^2}\le\frac\delta{100C_3B_k},\qquad\frac{\lambda_k^2}{A_2^2\Lambda_k}\le A_2 ;`$
+
    and $`\kappa_k=\varepsilon_1/\Lambda_k`$;
 4. $`\mu_k\in(0,\frac12]`$ with $`\mu_k(1+\lambda_k^2A_2^{-2})\le\delta/(100C_3B_k)`$;
 5. $`\gamma_k\in(0,\frac12]`$ such that
-   ```math
-   \gamma_k\le2^{-k}\varepsilon_0,\qquad\gamma_k'=22(\lambda_k+1)m^{\lambda_k+2}\gamma_k\le2^{-k}\min\Bigl\{\frac1{24n_3},\ \min_{j\le k}\frac{\delta}{100\,C_3\,m_2B_j}\Bigr\};
-   ```
+
+   $`\displaystyle \gamma_k\le2^{-k}\varepsilon_0,\qquad\gamma_k'=22(\lambda_k+1)m^{\lambda_k+2}\gamma_k\le2^{-k}\min\Bigl\{\frac1{24n_3},\ \min_{j\le k}\frac{\delta}{100\,C_3\,m_2B_j}\Bigr\};`$
 6. I<sub>k</sub> and π<sub>k</sub> with (2.1).
 
 Since ε<sub>1</sub> ≤ A<sub>2</sub>, err is at most $`6\delta/(100C_3B_k)`$ for the label group k (it is at most the sum of the six quantities which are bounded by $`\delta/(100C_3B_k)`$ in the choices 1 to 4), and $`\gamma_>=\sum_{j>k}\gamma_j'\le\delta/(100C_3m_2B_k)`$. So (8.3) holds, and $`\sum_j\gamma'_j\le1/(24n_3)`$, as was required for (4.7). (3.4) holds, too.

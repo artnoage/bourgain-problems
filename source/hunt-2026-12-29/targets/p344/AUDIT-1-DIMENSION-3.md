@@ -107,7 +107,7 @@ loss log²(2/β').
 |---|---|
 | Section 1, BD (3) | \|ρj/2\| ≤ ½ iff \|j\| ≤ N'; the N'+1 intervals with j ≡ N' mod 2 tile the union, and their centres are ρ-separated. \|ξ−c\| ≤ ρ/√2 < ρ and 2ρ² < 3ρ² leave room for φ(εx). The affine map has determinant 1 and preserves η−\|ξ\|². So L = 1, A_0 = 3; the limit is Fatou on the left and dominated convergence on the right. The hypothesis "f̂ supported in the union of the θ" is the right reading of BD: at the outer edge their θ need not cover the δ-neighbourhood. |
 | (2.1), (2.2), (2.3) | K ≤ (max #Θ)^q from ‖F‖_∞^{p−2}‖F‖_2². (2.2) uses only B = B^T. (2.3) with G^ω(x) = e(ζ^ω·x)F^ω(T^Tx); both sides scale by \|det T\|^{−1}. |
-| Lemma 2.6 | (a) ‖M'^{−1}‖ ≤ b_*^{−2}, \|x\| ≤ b_*^{−3}\|(x_j)_{j≠i}\|. (b) \|v_0\| ≤ b_*^{−2}, so \|e_i·v_0\|/\|v_0\| ≥ b_*³, and \|t\|(b_*³−4κ) ≤ \|w−w'\|+2\|y\|; the constant does not depend on C_i. (c) \|𝓛_1^Te_j\| ≥ b_*², D·BD' ≥ σ²(b_*⁴−3κ_1b_*^{−2}). |
+| Lemma 2.6 | (a) ‖M'^{−1}‖ ≤ b_\*^{−2}, \|x\| ≤ b_\*^{−3}\|(x_j)\_{j≠i}\|. (b) \|v_0\| ≤ b_\*^{−2}, so \|e_i·v_0\|/\|v_0\| ≥ b_\*³, and \|t\|(b_\*³−4κ) ≤ \|w−w'\|+2\|y\|; the constant does not depend on C_i. (c) \|𝓛_1^Te_j\| ≥ b_\*², D·BD' ≥ σ²(b_\*⁴−3κ_1b_\*^{−2}). |
 | Deduction of Theorem 1 | M^♯ ≤ K < ∞ by Hölder, K ≤ C+¼K+¼K. The case Λρ > 1 is trivial. |
 | (H1)–(H4), (3.1) | (H2): constants e^{−4}8^{−3/2} and e·2^{3m} ≤ 3·2^{3m}. (H3): Jensen. (3.1): factor 2^{−(H−3)k}. |
 | Lemma 3.1 | (i) q(q−1)∬S^{q−2}\|∇S\|² ≤ ∫S_0^q. (ii) −Hess of X^γZ^δ as stated; δ = q−γ may exceed 1 and this is covered by C_γ. (iii) ∫\|y\|²p_t = 6t. (iv) Hessian determinant 2β(1−β)v²X^{−2β−2}, β = 2−q. |
@@ -134,7 +134,7 @@ Sums over scales, and what pays for them:
 | Sections 8, 9 (read only) | blocks of scales | the mass; at most Cα^{ε_I} or Cα^{ε_B}log α blocks, paid by a power of α |
 | Section 10 (read only) | dyadic levels α | α^{−c_1} |
 
-The order of choice is b_*(p); the absolute constant μ; κ(p,b_*,μ); σ(p,κ); then δ, L_0, L_1 (from c_B(b_*,σ)) and ε, λ ≤ δ; then α_0; and Λ at the
+The order of choice is b_\*(p); the absolute constant μ; κ(p,b_\*,μ); σ(p,κ); then δ, L_0, L_1 (from c_B(b_\*,σ)) and ε, λ ≤ δ; then α_0; and Λ at the
 end. The exponent H of the kernels is fixed by the exponents of Section 8.1 alone. I compared this with every place in Sections 2 to 5 where a
 constant is required to be small. There is no circle, and the conditions on κ do not involve σ.
 
@@ -142,7 +142,7 @@ constant is required to be small. There is no circle, and the conditions on κ d
 
 None succeeded. The numbers are observations, not proofs.
 
-* **Full lattice, constant coefficients.** Let R_p be the mean of |F|^p divided by ‖a‖_2^p for the N×N lattice. The major arcs give
+* **Full lattice, constant coefficients.** Let R_p be the mean of |F|^p divided by ‖a‖\_2^p for the N×N lattice. The major arcs give
   N^{2p−4}Σ_{r≤N}r^{3−p}, which is about N^p/(4−p) for p < 4 and has a logarithm only at p = 4. Computed values for N = 4, 16, 64, 256:
   p = 3.5: 2.267, 2.846, 3.144, 3.293; p = 3.8: 2.830, 4.052, 4.984, 5.690; p = 4: 3.313, 5.308, 7.299, 9.291. For p < 4 the increments shrink by
   a factor of about 2^{−(4−p)} per doubling of N; at p = 4 they stay near 1.
@@ -197,8 +197,8 @@ inequality and Lemma 4.3. The Stein-Weiss theorem (change of measure, exponent 2
 
 ### 7.3 Lemma 3.2 by Brownian motion
 
-Let X_r have the generator Δ and start from Lebesgue measure. Then Ψ(t_*−r,X_r)−∫_0^r𝖤(t_*−r',X_{r'})dr' is a supermartingale. Stop it when
-(t_*−r,X_r) first enters one of the sets {τ_l}×B_l. This gives ψ_0·P(hit) ≤ ∫Ψ(t_*)+∬𝖤, where P is an infinite measure but P(hit) < ∞. The expected
+Let X_r have the generator Δ and start from Lebesgue measure. Then Ψ(t_\*−r,X_r)−∫\_0^r𝖤(t_\*−r',X_{r'})dr' is a supermartingale. Stop it when
+(t_\*−r,X_r) first enters one of the sets {τ_l}×B_l. This gives ψ_0·P(hit) ≤ ∫Ψ(t_\*)+∬𝖤, where P is an infinite measure but P(hit) < ∞. The expected
 number of hits is Σ|B_l|. After a first hit at time τ_m the expected number of further hits is at most (4/3)^{3/2}, since the B_l are disjoint and
 τ_l ≤ τ_m/4. So Σ|B_l| ≤ (1+(4/3)^{3/2})P(hit), the same constant as in the object.
 

@@ -526,7 +526,7 @@ hypothesis. This proves (7.7).
 ```
 By Plancherel's theorem, the Cauchy-Schwarz inequality for every ζ, and (7.7), $`\|𝒯H\|_2^2\le\beta\sum_Qm_Q\|H_Q\|_2^2`$. By the Riesz-Thorin theorem with $`\frac1q=\frac{1-\vartheta}r+\frac\vartheta2`$
 ```math
-\|𝒯H\|_q^q\le C_r\,\beta^{\vartheta q/2}\sum_Qm_Q\|H_Q\|_q^q\qquad(1<r<q<2).
+\|𝒯H\|_q^q\le C_r\,\beta^{\vartheta q/2}\sum_Qm_Q\|H_Q\|_q^q\qquad(1< r< q<2).
 ```
 For r → 1 the number ϑq/2 tends to q−1. Choose r > 1 depending on q, ε′ with ϑq/2 ≥ q−1−ε′. As $`\vartheta q/2=\frac{q-r}{2-r}\le q-1`$ and β ≤ 2, then $`\beta^{\vartheta q/2}\le2^{\varepsilon'}\beta^{q-1-\varepsilon'}`$. With $`H_Q=h_Q/m_Q`$, P<sub>Q</sub> h<sub>Q</sub> = h<sub>Q</sub> and (7.4) we get
 ```math
@@ -558,14 +558,14 @@ Since m(F<sub>i</sub>) ≤ 1, at most $`\beta_j^{-1}=\alpha^{j\eta}`$ slabs are 
 
 **8.2 Blocks.** We divide 𝒮 into intervals of consecutive scales $`I=\{r_-,2r_-,\dots,r_+\}`$ (*blocks*), such that for every i the set
 ```math
-Ch_{i,I}=\{\theta\in\Theta_{F_i}:\ r_-<r_j(\theta)\le r_+\text{ for some }j\in\{1,\dots,Y\}\}
+Ch_{i,I}=\{\theta\in\Theta_{F_i}:\ r_-< r_j(\theta)\le r_+\text{ for some }j\in\{1,\dots,Y\}\}
 ```
 has mass ≤ α<sup>−ε<sub>B</sub></sup>. (For r<sub>−</sub> = r<sub>+</sub> it is empty.) Choose the blocks greedily, beginning with the finest scale, and each of them as long as possible. If a block cannot be prolonged, then for some i and j the mass of $`\{\theta\in\Theta_{F_i}:r_-<r_j(\theta)\le2r_+\}`$ is at least $`\alpha^{-\varepsilon_B}/Y`$. The intervals (r<sub>−</sub>,2r<sub>+</sub>] of different blocks are disjoint, and for each pair
 (i,j) the sum of the masses of {r<sub>j</sub> = r}, r ∈ 𝒮, is at most 1. So there are at most $`1+nY^2\alpha^{\varepsilon_B}`$ blocks. **The number of blocks does not depend on the number of scales.**
 
 **8.3 Groups.** Let $`I=\{r_-,\dots,r_+\}`$ be a block. If $`\theta\in\Theta_{F_i}\setminus Ch_{i,I}`$, then each r<sub>j</sub>(θ) is either ≤ r<sub>−</sub> or > r<sub>+</sub>. For 1 ≤ j ≤ Y let
 ```math
-\Theta_i^{j,I}=\{\theta\in\Theta_{F_i}\setminus Ch_{i,I}:\ r_j(\theta)\le r_-,\ r_{j'}(\theta)>r_+\text{ for all }1\le j'<j\},\quad\Theta_i^{\infty,I}=\{\theta\in\Theta_{F_i}\setminus Ch_{i,I}:\ r_{j}(\theta)>r_+\text{ for all }j\} .
+\Theta_i^{j,I}=\{\theta\in\Theta_{F_i}\setminus Ch_{i,I}:\ r_j(\theta)\le r_-,\ r_{j'}(\theta)>r_+\text{ for all }1\le j'< j\},\quad\Theta_i^{\infty,I}=\{\theta\in\Theta_{F_i}\setminus Ch_{i,I}:\ r_{j}(\theta)>r_+\text{ for all }j\} .
 ```
 These sets and Ch<sub>i,I</sub> form a partition of Θ<sub>F<sub>i</sub></sub>. Let F<sub>i</sub><sup>j,I</sup> (j ∈ {1,…,Y,∞}) and F<sub>i</sub><sup>Ch,I</sup> be the partial sums of F<sub>i</sub>. They do not depend on the scale r ∈ I. By (8.1) and (8.2):
 
@@ -940,7 +940,7 @@ $`|G|^2\le\|\Phi\|_1\,|G|^2*|\Phi|`$.
 $`|G|^2*w_\theta=(|\tilde G|^2*w_{\tilde\theta})\circ𝒜`$.
 
 **2.4 The theorem of Bourgain and Demeter.** We use [BD, Theorem 1.1] at p = p<sub>c</sub>: *if f̂ is supported in the δ-neighbourhood of
-$`P^{n-1}=\{(\xi,|\xi|^2):|\xi_i|\le1/2\}`$, then for every ε > 0, $`\|f\|_{p_c}\le C_\varepsilon\delta^{-\varepsilon}(\sum_{\theta\in𝒫_\delta}\|f_\theta\|_{p_c}^2)^{1/2}`$*; here 𝒫<sub>δ</sub> is a
+$`P^{n-1}=\{(\xi,|\xi|^2):|\xi_i|\le1/2\}`$, then for every ε > 0,* $`\|f\|_{p_c}\le C_\varepsilon\delta^{-\varepsilon}(\sum_{\theta\in𝒫_\delta}\|f_\theta\|_{p_c}^2)^{1/2}`$; here 𝒫<sub>δ</sub> is a
 finitely overlapping cover by the regions $`\{(\xi,\eta+|\xi|^2):\xi\in C_\theta,|\eta|\le2\delta\}`$, C<sub>θ</sub> runs over cubes of side δ<sup>1/2</sup> with centres in
 $`\frac{\delta^{1/2}}2ℤ^{d}\cap[-\frac12,\frac12]^{d}`$, and f<sub>θ</sub> is the Fourier restriction of f to θ.
 

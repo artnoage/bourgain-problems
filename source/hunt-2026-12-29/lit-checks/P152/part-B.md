@@ -22,8 +22,8 @@ The three most notable points (none is serious, none affects the main theorem):
    where I classified them, all lie on proper algebraic subsets that the proof discards, and their density falls as the box grows. So
    this is no counterexample; but the conclusion must not be quoted for arbitrary offsets. The uses I read (Part E) are for the
    chosen offsets.
-3. Proposition 5.2(ii). If the cut lies below the index 2 floor(n_0/20) of the isolated site k_*, the one surviving upper class can be
-   k_* itself (x = k_*, D = y = 0). The statement covers this (2488-2490, 2729), and Part D allows for it ("allowing the probe", 5271-5330).
+3. Proposition 5.2(ii). If the cut lies below the index 2 floor(n_0/20) of the isolated site k_\*, the one surviving upper class can be
+   k_\* itself (x = k_\*, D = y = 0). The statement covers this (2488-2490, 2729), and Part D allows for it ("allowing the probe", 5271-5330).
 
 ## 1. Statements
 
@@ -66,7 +66,7 @@ two adjusted coordinates is 2(c_b-c_a) up to sign. Four insertions give 13 entri
 
 ### Section 5.2, two integer directions (2052-2209), (5.3) line 2062, (5.4) line 2184 -- OK
 Claim. For J >= 1 there are independent integral null vectors u, v in V = s^perp, orthogonal for q, of size (2+J)^{O(1)}, the line of u meeting the patch,
-such that for l not in Zs, |l|_1 <= J: l.u != 0; 2 sum l_i u_i^2 != (l.u)^2 unless l = as+2e_i; sum l_i z_i^2 is proportional to (l.z)^2 on <u,v>
+such that for l not in Zs, |l|\_1 <= J: l.u != 0; 2 sum l_i u_i^2 != (l.u)^2 unless l = as+2e_i; sum l_i z_i^2 is proportional to (l.z)^2 on <u,v>
 only for l = as+re_i, with ratio 1/r. There are integral null u', v' orthogonal to u, v with q(u',v') = 1. Then
 k = p 1 + u' + (g-p^2)/2 v' + z_1 u + z_2 v has signed moments (p, g).
 Uses. Patch of 5.1; J = ceil(U(n)^50); (4.1), (4.5).
@@ -74,7 +74,7 @@ Checks. Basis a_i, b_i, Gram matrices, triangular correction to q = 2x.y. A form
 on s^perp, hence <= 3 nonzero entries, hence <= 1 (the others are free since some entry vanishes). Passage to planes through a third null vector.
 Product of O((2J+1)^13) nonzero polynomials of bounded degree on a rational grid. u', v' by a unimodular change (Tx, T^{-t}y) and Bezout.
 q(1) = 1 and 1 is orthogonal to V, so s.k = p, q(k) = p^2+(g-p^2) = g. The first three terms of (5.4) are o(P_N); the two z-intervals have length
->= P_N/n^2 and are fixed before targets and offsets.
+\>= P_N/n^2 and are fixed before targets and offsets.
 
 ### Lemma 5.1 (2224-2481), (5.5)-(5.8) lines 2233, 2298, 2313, 2339 -- OK
 Claim. R = 2^N, X integral, v(X) = N+O(1), |X| ~ R, T | X a power of 2 with log_2 T = (1-o(1))N, Q = az^2+bz+c and t (degree <= 1) integral with
@@ -112,14 +112,14 @@ Checks, (ii).
 - Nonwhole upper core: sum l_iz_i^2 = (l.z)^2 on its plane, so l = as+e_i; two such cores give a mixed term; coefficient 2x' of the extra site forces x' = 0.
 - Upper classes: (sum c_id_i)^2 = sum c_id_i^2 and (x_0+sum c_iX_i)sum c_id_i = sum c_iX_id_i; Lemma 2.2 gives all c_i = 0, or one count 1 and x_0 = 0.
 - (5.14): the left side is O(2^{j_0}n^{-10}) and divisible by 2^{floor(j_0)-2}, hence 0; without a surviving class y^2 = D, impossible for D != 0 as
-  |D| = 5*4^k or 24*4^k.
+  |D| = 5\*4^k or 24\*4^k.
 Checks, (iii) (alpha = F^{-9}, N' = floor(n/2), T = 2^{min(v(X), floor(n/2-100n/F))}).
 - V^2 = X^2+2Xt+Q+4y_1y_2 with t = d-p, Q = (d-p)^2+2(g-p^2).
 - Losses per test: 2^{-alpha^9 N'}, O(2^{-c alpha^20 n}) for valuations, exp(-cn/F^5) for ends of lines; at most exp(n/F^{900}) tests. Summable.
 - Nonwhole upper core: quadratic part 2 sum l_iz_i^2-(l.z)^2. Not proportional to t^2: 5.1(i). Proportional: l = a_0s+re_i, ratio 2/r-1; negative for
   r != 0,1,2: 5.1(iv); r = 1: g = p^2. l = a_0s+2e_i: Q = 2(d^2+g_1)-(d+p_1)^2-4(d+p_1)f, so 5.1(ii), or 5.1(iii) if d+p_1 = 0; the quadratic part of
   d^2+g_1 is nonzero since rows have zero signed sum of leading first coordinates and X_h != 0.
-- Whole upper cores: at most one at steps >= 0.8n, since 2*0.776 > 1.06. No row through h: disc_d Q = -8(g-p^2), 5.1(i) unless g = p^2.
+- Whole upper cores: at most one at steps >= 0.8n, since 2\*0.776 > 1.06. No row through h: disc_d Q = -8(g-p^2), 5.1(i) unless g = p^2.
 - Row through h, offsets r+z, r-rho z, r, d = r+kappa z. Sign +1: slope -4p_1 in r (5.1(ii)); if p_1 = 0, Q = ((kappa-1+rho)^2+4rho)z^2+2g_1, 5.1(i) for
   g_1 != 0; for g_1 = 0 and h a donor Q/t^2 is a nonsquare, 5.1(iv); the survivor kappa = 0, p_1 = g_1 = 0 is the actual row. Sign -1: slope
   4(kappa-1+rho)z in r (5.1(ii)), except kappa = 0, rho = 1 with Q = -4z^2+2g_1-p_1^2, t = 2r-p_1 (5.1(iii)).
@@ -127,7 +127,7 @@ Checks, (iii) (alpha = F^{-9}, N' = floor(n/2), T = 2^{min(v(X), floor(n/2-100n/
 - Final choice: total failure probability < 1, finite products, diagonal subsequence.
 
 ### Section 6.1, vacant frequencies (3040-3152), (6.1)-(6.4) lines 3047, 3069, 3076, 3109 -- OK (given Appendix A)
-Claim. |chi_j| <= C/<j>^2 for actions with bounded second moment; Q^2 chi_{Qv} = kappa v^{-2}+O(Q^{-1/4}) in C^p on ratio intervals away from occupied labels,
+Claim. |chi_j| <= C/\<j>^2 for actions with bounded second moment; Q^2 chi_{Qv} = kappa v^{-2}+O(Q^{-1/4}) in C^p on ratio intervals away from occupied labels,
 -C <= kappa <= -c < 0.
 Uses. (6.1)-(6.3), the vacant-site expansion (A.14) line 8544, the tree expansion with two inverse differences per unequal edge (Appendix A).
 Checks. Integration of (6.2) along the segment. Labels |j| <= Q^{1/4}: remainder (Q^{1/4}/Q)^3 Q^2 = Q^{-1/4}; kappa = A-B = <|U_o|^4>/2-M^2 =
@@ -218,7 +218,7 @@ All arithmetic is exact (integers, fractions, sympy rationals). They support the
   glancing pair; donors with exchanged heights). Consistent.
 - (6.10)-(6.12): 4147, 4249, 4625-4632, 4777-4785. (6.10) equals 2 (8.10)(8.5). Consistent. The separations of 6.3: 4588-4592.
 - Proposition 6.1: 5010-5018, 7200. Consistent.
-- (6.1), (6.2) and |chi_j| <= C/<j>^2 (facts of Appendix A with labels in Section 6): 6743, 6791, 6853-6855, 7605-7608, 8881, 8917. Consistent.
+- (6.1), (6.2) and |chi_j| <= C/\<j>^2 (facts of Appendix A with labels in Section 6): 6743, 6791, 6853-6855, 7605-7608, 8881, 8917. Consistent.
 
 ## 4. Parameters and inequalities used (compatible for n_0 large)
 1. dF/d(log log x) <= 1; F = O(log log x); F(n_0) large, e.g. F^2 > 693.

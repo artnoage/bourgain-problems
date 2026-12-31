@@ -158,7 +158,7 @@ This estimate is due to Kunz and Souillard (see Section 12). We give a complete 
 *Step 1. New variables.* For λ ∈ ℝ and z ∈ (ℝ∖{0})<sup>n−1</sup> let V = V(λ,z) be given by
 
 ```math
-V_1=\lambda-z_1,\qquad V_k=\lambda-z_k-z_{k-1}^{-1}\ (1<k<n),\qquad V_n=\lambda-z_{n-1}^{-1}.
+V_1=\lambda-z_1,\qquad V_k=\lambda-z_k-z_{k-1}^{-1}\ (1< k< n),\qquad V_n=\lambda-z_{n-1}^{-1}.
 ```
 
 Then φ(k) = φ(1)z<sub>1</sub>⋯z<sub>k−1</sub> is an eigenvector of H<sub>B</sub> for the potential V and the eigenvalue λ, and every pair of an eigenvalue and an eigenvector (up to a factor) without zeros is obtained from exactly one (λ,z), with z<sub>k</sub> = φ(k+1)/φ(k). The potentials for which some eigenvector has a zero form a null set: if φ(k) = 0, then 1 < k < n, and the eigenvalue is a common eigenvalue of the matrices belonging to {1,…,k−1} and {k+1,…,n}; so the resultant of their characteristic polynomials vanishes, and this is a polynomial in V which is not identically 0. So almost every V has exactly n preimages.
@@ -241,7 +241,7 @@ Since ∑<sub>j</sub> φ<sub>j</sub>(x)<sup>2</sup> = 1, at most C log(t w<sub>x
 *Counting.* For y ∈ Λ let 𝖯<sub>y</sub> be the number of the eigenvectors with x̄ ≤ y, 𝖯<sub>−N−1</sub> = 0, and $`R_y=\frac8\gamma\log(t\,w_y)`$. We claim
 
 ```math
-𝖯_y\le y+N+1+R_y+\tfrac12\ \ (y\in\Lambda),\qquad𝖯_y\ge y+N+1-R_{y+1}-\tfrac12\ \ (-N-1\le y<N).\qquad(2.9)
+𝖯_y\le y+N+1+R_y+\tfrac12\ \ (y\in\Lambda),\qquad𝖯_y\ge y+N+1-R_{y+1}-\tfrac12\ \ (-N-1\le y< N).\qquad(2.9)
 ```
 
 In fact, 𝖯<sub>y</sub> is the sum of φ(x)<sup>2</sup> over all x and all eigenvectors with x̄ ≤ y. The x ≤ y+R<sub>y</sub> contribute at most $`\sum_{x\le y+R_y}\sum_j\varphi_j(x)^2\le y+N+1+R_y`$. By (2.8) the x > y+R<sub>y</sub> contribute at most

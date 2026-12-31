@@ -149,7 +149,7 @@ U_A^{(i)}(p,x)=\min_{a\in𝒜_A^{(i)}}\Theta_a(p,x),\qquad 𝒰(p,x)=\sum_{i=1}^
 ```
 where the numbers $`K_1,\dots,K_h\ge1`$ are defined recursively by
 ```math
-K_k=\frac{12}{\varepsilon\varsigma^2}\Bigl(1+\sum_{i<k}K_i|𝔄_i|\Bigr),\qquad \varsigma=\frac{\tau}{(h+1)z_{\max}},\qquad z_{\max}=(h/\pi_{\min})^{1/2}.\qquad(3.9)
+K_k=\frac{12}{\varepsilon\varsigma^2}\Bigl(1+\sum_{i< k}K_i|𝔄_i|\Bigr),\qquad \varsigma=\frac{\tau}{(h+1)z_{\max}},\qquad z_{\max}=(h/\pi_{\min})^{1/2}.\qquad(3.9)
 ```
 Here |𝔄<sub>i</sub>| is the number of elements of the family 𝔄<sub>i</sub>. The numbers K<sub>k</sub> depend only on 𝒮, ℙ, τ, h. Put $`K=(h/\pi_{\min})^{1/2}\sum_{i=1}^hK_i|𝔄_i|`$. The functions $`U_A^{(i)}(\cdot,x)`$ and 𝒰(·,x) are continuous on Π(x), since $`\Theta_a(p,x)`$ is continuous in (a,p) and $`𝒜_A^{(i)}`$ is compact. Clearly 𝒰 ≤ 0.
 
@@ -227,11 +227,11 @@ Since $`M_t^{-1}\le2C(x)^{-1}`$ on H, $`\langle M_t^{-1}w_t,w_t\rangle\le2|u+tg|
 
 Let k ≤ d, and let y be as in (E<sub>k</sub>). If i ≥ k and A ∈ 𝔄<sub>i</sub>, then A ∈ 𝔄<sub>k</sub> and $`y\in𝒵_A^{(k)}\subset𝒵_A^{(i)}`$. So we can use (3.16) for all i ≥ k and all A ∈ 𝔄<sub>i</sub>. For i < k we use (3.17). With (3.18) we get for every A ∈ 𝔄<sub>k</sub>
 ```math
-\frac{\varepsilon K_k}2\sum_{l=1}^ds_l\bigl(u_{A,l}^{(k)}\bigr)^2\le\Bigl(1+\sum_{i<k}K_i|𝔄_i|\Bigr)|S(y-\omega)| .
+\frac{\varepsilon K_k}2\sum_{l=1}^ds_l\bigl(u_{A,l}^{(k)}\bigr)^2\le\Bigl(1+\sum_{i< k}K_i|𝔄_i|\Bigr)|S(y-\omega)| .
 ```
 Here $`|S(y-\omega)|^2=\sum_{l\ge k}s_l^2(y_l-\omega_l)^2\le s_k^2|y-\omega|^2\le36s_k^2`$, because $`y_l=\omega_l`$ for l < k; see (3.13). The left side is at least $`\frac{\varepsilon K_k}2s_k\sum_{l\le k}(u_{A,l}^{(k)})^2`$. We divide by s<sub>k</sub> > 0 and use (3.9):
 ```math
-\sum_{l\le k}\bigl(u_{A,l}^{(k)}\bigr)^2\le\frac{12}{\varepsilon K_k}\Bigl(1+\sum_{i<k}K_i|𝔄_i|\Bigr)=\varsigma^2\qquad\text{for all }A\in𝔄_k .
+\sum_{l\le k}\bigl(u_{A,l}^{(k)}\bigr)^2\le\frac{12}{\varepsilon K_k}\Bigl(1+\sum_{i< k}K_i|𝔄_i|\Bigr)=\varsigma^2\qquad\text{for all }A\in𝔄_k .
 ```
 Recall that $`u_A^{(k)}=\omega-za_A^{(k)}`$ with $`za_A^{(k)}\in𝒵_A^{(k)}`$. We change the first k coordinates of $`za_A^{(k)}`$ to those of ω. This is a translation by a vector of length at most ς, so by (3.15)
 ```math
@@ -515,7 +515,7 @@ Let $`\gamma_0=\gamma_0(h')=\frac12(h'+1)^{-h'}`$ and let $`m_2=2/\gamma_0=4(h'+
 ```
 All points of 𝒮<sub>k</sub> have positive probability. We shall have (see (7.2))
 ```math
-\sum_{j<k}(m_1+1)\gamma_j\le\frac{\gamma_0}2,\qquad3m_2\sum_{j>k}(m_1+1)\gamma_j\le\frac{\tau_k}2 .\qquad(6.6)
+\sum_{j< k}(m_1+1)\gamma_j\le\frac{\gamma_0}2,\qquad3m_2\sum_{j>k}(m_1+1)\gamma_j\le\frac{\tau_k}2 .\qquad(6.6)
 ```
 
 **Lemma 6.2.** Let $`K_k^*=K(𝒮_k,ℙ_k,\tau_k/2,h')`$ be the number from Lemma 3.1. There are numbers a<sub>J</sub>(P) with (6.2), and with (6.3) for $`K=K_k^*`$.
@@ -577,9 +577,9 @@ These data depend only on $`F,\delta,h,m,𝕂`$. We check the conditions which w
 * (6.6): $`\sum_{j}(m_1+1)\gamma_j\le\gamma_0/2`$. Since $`\tau_j\le\tau_k`$ for j > k, $`3m_2\sum_{j>k}(m_1+1)\gamma_j\le3m_2(m_1+1)\sum_{j>k}2^{-j}\frac{\tau_k}{6m_2(m_1+1)}\le\frac{\tau_k}2`$.
 * Proof of Proposition 4.1: $`\kappa_k(K_k^*+6)𝔅_k\le\delta/12`$.
 * The remaining conditions in Section 4: we have $`10\kappa_j\le\eta_j`$, so
-  ```math
-  \sum_{j\ge1}(10\kappa_j+\eta_j+2\tau_j+2\gamma_j)\le\sum_{j\ge1}(4\eta_j+2\gamma_j)\le6\varepsilon_0\le\frac\delta{16}\le1,\qquad(7.4)
-  ```
+
+  $`\displaystyle \sum_{j\ge1}(10\kappa_j+\eta_j+2\tau_j+2\gamma_j)\le\sum_{j\ge1}(4\eta_j+2\gamma_j)\le6\varepsilon_0\le\frac\delta{16}\le1,\qquad(7.4)`$
+
   and in particular $`8\kappa_j+\eta_j+2\tau_j\le\frac12`$, $`\kappa_j<\eta_j`$ and $`\tau_j\le\frac12`$.
 
 This completes the proof of Theorem 1. □

@@ -713,7 +713,7 @@ T=\frac1t\Bigl((Te_1)(T^Te_1)^T+e_2e_2^T\Bigr) ,
 because det T = 1. For T = D<sub>ik</sub>, k ≥ 2, we have t ≠ 0 by (G2), and with (G1) we get $`D_{ik}=\rho_{ik}\bigl(a_{ik}(a^*_{ik})^T+𝖤_{ik}\bigr)`$ with ρ<sub>ik</sub> ≠ 0 and ‖𝖤<sub>ik</sub>‖ ≤ e<sup>−2g<sub>1</sub>d</sup>. Let S ⊂ {1,…,r+1}, and v<sub>k</sub> = w<sup>S</sup><sub>𝗑<sub>k</sub></sub> for k ≤ r. Let 𝗎<sub>1</sub> = a<sub>i1</sub> and $`𝗎_{k+1}=\bigl(a_{i,k+1}(a^*_{i,k+1})^T+𝖤_{i,k+1}\bigr)A_{\lambda_i}(v_k)𝗎_k`$ for 1 ≤ k ≤ r. We claim that for 1 ≤ k ≤ r+1
 
 ```math
-𝗎_{k}=\Bigl(\prod_{l<k}\tau_{il}(v_l)\Bigr)(a_{ik}+𝗁_{k}),\qquad\|𝗁_{k}\|\le\Bigl(\Bigl(\frac{2M_0}{\delta_0}\Bigr)^{k-1}-1\Bigr)e^{-2g_1d} .
+𝗎_{k}=\Bigl(\prod_{l< k}\tau_{il}(v_l)\Bigr)(a_{ik}+𝗁_{k}),\qquad\|𝗁_{k}\|\le\Bigl(\Bigl(\frac{2M_0}{\delta_0}\Bigr)^{k-1}-1\Bigr)e^{-2g_1d} .
 ```
 
 This is true for k = 1 with 𝗁<sub>1</sub> = 0. If it is true for some k ≤ r, then the first formula holds for k+1 with
@@ -861,7 +861,7 @@ with X<sub>j</sub> = ∞ if a denominator is 0, and let ℬ<sub>j</sub> be the e
 Multiplying by k<sub>i</sub> and summing over i, we get $`|F_{j+1}-X_j|\le\frac{8m}{\gamma^3}\omega_j^2`$. By (v) and (iii), $`|F_{j+1}|\le|F_\infty|+|F_{j+1}-F_\infty|\le\kappa+\frac{2m}\gamma\omega_{j+1}\le\kappa+\frac{2m}\gamma N^{-2𝖺_3}\omega_j`$. By (iv) and (5.18) κ ≤ N<sup>−𝖺<sub>2</sub>−1</sup> ω<sub>j</sub>. By (i) and (5.17) $`\frac{8m}{\gamma^3}\omega_j\le\frac{8m\cdot36\,\eta^2}{\gamma^5}\le N^{-𝖺_2-1}`$. By the definition of 𝖺<sub>3</sub> also $`\frac{2m}\gamma N^{-2𝖺_3}\le N^{-𝖺_2-1}`$. Altogether
 
 ```math
-|X_j|\le3N^{-𝖺_2-1}\omega_j<N^{-𝖺_2}\omega_j .
+|X_j|\le3N^{-𝖺_2-1}\omega_j< N^{-𝖺_2}\omega_j .
 ```
 
 *End of the proof of Proposition C.* For fixed y<sub>0</sub> and 𝐤<sup>(1)</sup> we have ℬ<sub>j</sub> ∈ 𝔉<sub>j+1</sub> ⊂ 𝔉<sub>J</sub> for j < J. So Claim 1 gives $`ℙ(ℬ_1\cap\dots\capℬ_J)\le(1-\frac{c_{10}}m)\,ℙ(ℬ_1\cap\dots\capℬ_{J-1})\le\dots\le(1-\frac{c_{10}}m)^J\le N^{-A-2m-3}`$. There are at most N numbers y<sub>0</sub>, and for each of them at most (2N+1)<sup>m</sup> combinations 𝐤<sup>(1)</sup>, because an integer vector with |·|<sub>1</sub>≤ m is a sum of m vectors, each of which is 0 or, up to the sign, a unit coordinate vector. In Claim 2 the pair (y<sub>0</sub>,𝐤<sup>(1)</sup>) depends on the potential, but it is always one of these fixed pairs. By Claim 2 the probability that there is k with 0 < |k|<sub>1</sub> ≤ m, |x<sub>i</sub>| ≤ R/2 on supp k and |∑<sub>i</sub> k<sub>i</sub> E<sub>i</sub>| < κ is at most
@@ -914,7 +914,7 @@ This depends only on (V<sub>x</sub>)<sub>|x−b|≤R</sub>. So the events "b is 
 *(b) Let supp ϱ ⊂ [−B<sub>1</sub>,B<sub>1</sub>], and take B = max{B<sub>0</sub>,B<sub>1</sub>} for all K. There are c<sub>6</sub> ∈ (0,1] and s<sub>\*</sub> ∈ (0,½), which depend only on p, ϱ, B<sub>1</sub>, such that*
 
 ```math
-ℙ(b\text{ is good})\ge\tfrac12\qquad\text{for }0<s\le s_*\text{ and all integers }K\text{ with }1\le K\le c_6\bigl(\log\tfrac1s\bigr)^{1/13} .
+ℙ(b\text{ is good})\ge\tfrac12\qquad\text{for }0< s\le s_*\text{ and all integers }K\text{ with }1\le K\le c_6\bigl(\log\tfrac1s\bigr)^{1/13} .
 ```
 
 *Always $`\log\frac1s\le R<n`$, and we can choose s<sub>\*</sub> such that $`n\le(\log\frac1s)^2`$ for all s, K in (a) and (b).*
@@ -1099,7 +1099,7 @@ and |x<sup>\*</sup>| < X−P/2 by (7.3).
 *(c) Two good points with little mass around them.* For 1 ≤ k ≤ k<sub>0</sub>+1 let b<sub>+</sub><sup>(k)</sup> be the smallest good point ≥ x<sup>\*</sup> + kW′, and b<sub>−</sub><sup>(k)</sup> the largest good point ≤ x<sup>\*</sup> − kW′. For large j, ℓ ≤ μ<sup>−1/3</sup> ≤ T ≤ P/2. So the interval [x<sup>\*</sup> − ℓ,x<sup>\*</sup> + ℓ] is contained in [−X,X] ⊂ [−2T<sup>4</sup>,2T<sup>4</sup>]. As 𝔅<sub>j</sub> does not occur,
 
 ```math
-x^*+kW'\le b_+^{(k)}<x^*+kW'+W,\qquad x^*-kW'-W<b_-^{(k)}\le x^*-kW' .\qquad(7.5)
+x^*+kW'\le b_+^{(k)}< x^*+kW'+W,\qquad x^*-kW'-W< b_-^{(k)}\le x^*-kW' .\qquad(7.5)
 ```
 
 Hence all these points, together with their neighbourhoods of radius R+1, are contained in [x<sup>\*</sup> − ℓ,x<sup>\*</sup> + ℓ]. Let S<sub>k</sub> = ∑|u(x,t<sub>1</sub>)|<sup>2</sup>, where the sum is over b<sub>−</sub><sup>(k)</sup> ≤ x < b<sub>+</sub><sup>(k)</sup>, and let m<sub>±</sub><sup>(k)</sup> be the values of m<sub>b</sub>(u(t<sub>1</sub>)) for b = b<sub>±</sub><sup>(k)</sup>. Since W′ > W+R+1, (7.5) shows that for 2 ≤ k ≤ k<sub>0</sub>
@@ -1290,7 +1290,7 @@ Let i<sub>\*</sub> ≥ 5 be so large that for all i ≥ i<sub>\*</sub> the numbe
 As $`\frac12\le\frac i{i+1}\le\frac{\log s_i}{\log s}\le1`$, these functions satisfy (0.2). If the support is compact, let c<sub>0</sub> = c<sub>6</sub>/8, and let 𝗏, 𝗐 be the functions (0.6); they also satisfy (0.2). By the choice of N<sub>i</sub> we have $`N_i+1\ge\frac{c_6}2(\log\frac1{s_i})^{1/13}-2\ge\frac{c_6}4(\log\frac1s)^{1/13}`$ for s<sub>i+1</sub> < s ≤ s<sub>i</sub>, if i<sub>\*</sub> is large, and $`\log\frac1{s_i}\ge\frac12\log\frac1s`$. So in both cases
 
 ```math
-s_i^{N_i+1}\le𝗏(s),\qquad4W_i^2+36\,W_iC_{U,i}\le𝗐(s)\qquad(s_{i+1}<s\le s_i,\ i\ge i_*).\qquad(8.10)
+s_i^{N_i+1}\le𝗏(s),\qquad4W_i^2+36\,W_iC_{U,i}\le𝗐(s)\qquad(s_{i+1}< s\le s_i,\ i\ge i_*).\qquad(8.10)
 ```
 
 The functions 𝗏, 𝗐 depend only on p and ϱ. Let

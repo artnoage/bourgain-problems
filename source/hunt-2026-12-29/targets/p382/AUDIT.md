@@ -36,11 +36,11 @@ Setting: Γ < SL_2(Z) is non-elementary and convex cocompact, contains −e and 
 
 **Theorem 1 (Haar form).** "There are η>0, C>0 and q_0>1, depending only on Γ, such that the following holds for **every** integer q≥1 with (q,q_0)=1. Let 𝒬⊂Γ\G be compact. There is C_𝒬, depending only on Γ and 𝒬, such that for all real ψ_1,ψ_2∈C_c^1(Γ(q)\G) whose supports project into 𝒬, and all t≥0,
 
-|e^{(1−δ)t} ∫ ψ_1(ga_t)ψ_2(g) dg − m_q^{BR}(ψ_1) m_q^{BR_*}(ψ_2) / m_q^{BMS}(Γ(q)\G)| ≤ C_𝒬 ‖ψ_1‖_{C^1} ‖ψ_2‖_{C^1} q^C e^{−ηt}."
+|e^{(1−δ)t} ∫ ψ_1(ga_t)ψ_2(g) dg − m_q^{BR}(ψ_1) m_q^{BR_\*}(ψ_2) / m_q^{BMS}(Γ(q)\G)| ≤ C_𝒬 ‖ψ_1‖\_{C^1} ‖ψ_2‖\_{C^1} q^C e^{−ηt}."
 
 **Theorem 2 (BMS form).** The same with m_q^{BMS} in place of dg and without the factor e^{(1−δ)t}. The constants depend only on Γ, not on the supports.
 
-**Theorem 3 (congruence transfer operators).** ‖M̂^m_{ab,q}H‖_{L²(ν;L²(G_q))} ≤ C q^C e^{−εm} ‖H‖_{D,b} for (q,q_0)=1, |a| ≤ a_0, all real b, all m ≥ 0 and all H : Û → L_0²(G_q).
+**Theorem 3 (congruence transfer operators).** ‖M̂^m_{ab,q}H‖\_{L²(ν;L²(G_q))} ≤ C q^C e^{−εm} ‖H‖\_{D,b} for (q,q_0)=1, |a| ≤ a_0, all real b, all m ≥ 0 and all H : Û → L_0²(G_q).
 
 **Method.** For |b| > 1 the file uses the Dolgopyat operators of [OW], which do not see q. For |b| ≤ 1, [OW] use the ℓ²-flattening lemma, which needs q square-free. The file replaces it by three things: a decoupling argument, the expansion theorem of [BV] for finitely many fixed sets, and a lower bound for the dimension of new representations of G_q. A Laplace transform then gives Theorem 2, and a direct argument passes to Haar measure.
 
@@ -55,7 +55,7 @@ Setting: Γ < SL_2(Z) is non-elementary and convex cocompact, contains −e and 
 | Group | "non-elementary convex cocompact subgroup containing −e and no other torsion" | the same | same |
 | Constants | "Do there exist η>0, C>0 and q_0>1 such that for every integer q≥1 with (q,q_0)=1, not only square-free q, …" | "There are η>0, C>0 and q_0>1, depending only on Γ, such that the following holds for every integer q≥1 with (q,q_0)=1" | same order of quantifiers |
 | Functions | "all ψ_1,ψ_2∈C^1_c(Γ(q)\G)" | "all real ψ_1,ψ_2∈C^1_c(Γ(q)\G)" | [OW] also define the matrix coefficient for real-valued functions. Complex functions follow by bilinearity |
-| Formula | "e^{(1−δ)t}⟨a_tψ_1,ψ_2⟩ = m^{BR}_q(ψ_1) m^{BR_*}_q(ψ_2)/m^{BMS}_q(Γ(q)\G) + O(‖ψ_1‖_{C^1}‖ψ_2‖_{C^1} q^C e^{−ηt}) (t→+∞)" | the same main term and error, for all t≥0 | slightly stronger |
+| Formula | "e^{(1−δ)t}⟨a_tψ_1,ψ_2⟩ = m^{BR}\_q(ψ_1) m^{BR_\*}\_q(ψ_2)/m^{BMS}\_q(Γ(q)\G) + O(‖ψ_1‖\_{C^1}‖ψ_2‖\_{C^1} q^C e^{−ηt}) (t→+∞)" | the same main term and error, for all t≥0 | slightly stronger |
 | Implied constant | "uniform over ψ_1,ψ_2 whose supports project into a fixed compact subset of Γ\G" | C_𝒬 depends only on Γ and 𝒬 | same. η, C, q_0 do not depend on 𝒬 |
 | Odd functions | included in "all ψ" when q≥3 | included. The proof never passes to PSL_2 or divides by the centre | covered |
 
@@ -87,7 +87,7 @@ Every step is **OK**. I found no GAP and no ERROR.
 
 **3. Section 1.5(B), Oh–Winter's Theorem 3.3 with the metric D: OK. It is a deduction, not a quotation.**
 - [OW, Theorem 3.1] holds "for any normal subgroup Γ(q) of Γ of finite index", and b_0 = 1 is fixed after (3.13). It is stated for a norm built from the metric d. The file needs D, and Theorem 3.3(3) is formulated with D.
-- Take the constant h_0 = 2‖H‖_{D,b}. Then |H| ≤ h_0, and Lip_D(H) ≤ (1+|b|)‖H‖_{D,b} ≤ |b|h_0 for |b| > 1. So Theorem 3.3(3) applies and can be iterated. The factor is (1−ε)^{j/2}, as the file says.
+- Take the constant h_0 = 2‖H‖\_{D,b}. Then |H| ≤ h_0, and Lip_D(H) ≤ (1+|b|)‖H‖\_{D,b} ≤ |b|h_0 for |b| > 1. So Theorem 3.3(3) applies and can be iterated. The factor is (1−ε)^{j/2}, as the file says.
 - I read [OW, Section 3] for hidden uses of q. The finite group enters only because the cocycle is locally constant and the representation is unitary. No constant depends on q.
 - *A slip in [OW, proof of Lemma 3.19], not mentioned in the file.* "Without loss of generality, we assume that |v| ≤ |w|" is decided at one point u''. But the index i in χ^{(i)} must be the same for all u'' in Ẑ_{j''}. *Repair:* |H∘v_i| and the weights vary on Ẑ_{j''} only by bounded factors. So |v| ≤ |w| at one point gives |v| ≤ K|w| on the whole set, with K independent of N, q and b. The final inequality then holds once μ is small enough in terms of K and of the fixed lower bound c_2ε_1/4 for the angle between v and w. This is harmless: μ is the last constant chosen, and [OW, (3.13)] bounds it only from above.
 
@@ -115,7 +115,7 @@ Every step is **OK**. I found no GAP and no ERROR.
 | 16 | Proposition 7.1: Laplace transform | OK | (7.5) including λ_a^n and the shift of γ. (7.6)–(7.8). Continuity of ρ, Fourier inversion, shift to Re ξ = −a_1/2 |
 | 17 | 7.3: end of Theorem 2 | OK | The invariant part through (C) gives the main term. (7.9) from contraction along H. η = min(η_1, η_2/2, 1/2) |
 | 18 | 8.1–8.3: leaf measures, Z^±, partition into boxes | OK | (8.2)–(8.4), κ_{γz} = κ_z, Lemma 8.1. There are at most (Iq³)² pairs of boxes, so C becomes C+6 |
-| 19 | 8.4: (8.5), (8.6), Steps 2 and 3 | OK | m_q^{BMS}(Ψ') = m_q^{BR}(Ψ) and m_q^{BMS}(Φ†) = m_q^{BR_*}(Φ). ‖Ψ'‖_{C^1} and ‖Φ†‖_{C^1} are bounded uniformly |
+| 19 | 8.4: (8.5), (8.6), Steps 2 and 3 | OK | m_q^{BMS}(Ψ') = m_q^{BR}(Ψ) and m_q^{BMS}(Φ†) = m_q^{BR_\*}(Φ). ‖Ψ'‖\_{C^1} and ‖Φ†‖\_{C^1} are bounded uniformly |
 | 20 | Dependence of constants | OK | p, ε_0, q_2, ρ_0, K_0, l, C_1–C_5 and q_1 depend only on Γ and the coding. Nothing depends on q, a, b, m, t or the functions unless stated. Measurability is unproblematic |
 
 ### 3.3 Cited results: hypotheses and hidden conditions on q
@@ -236,8 +236,8 @@ So the file is the first written proof that I know of. The positive answer itsel
 
 **Missing in the file:**
 
-1. **[MOW, Theorem 4].** For Schottky semigroups in SL_2(Z): ‖L^m_{s,q}f‖_{C^1} ≤ Cq^Cρ_0^m‖f‖_{C^1} for |b| ≤ b_0, f orthogonal to constants and all q coprime to a fixed Q_0; and ‖L^m_{s,q}‖_{C^1} ≤ C_η|b|^{1+η}ρ_η^m uniformly in q for |b| > b_0. The setting includes Schottky groups: the definition is extended "to include Schottky groups in our discussion of Schottky semigroups", and the appendix says that "this setting contains the case that Γ is a Schottky group". By a theorem of Button, quoted in [Soa], these are the groups of P382 up to the factor ±e. So this is the closest refereed predecessor of the file's Theorem 3. The coding is different (boundary map instead of a Markov section of the flow), and the application is counting ([MOW, Theorem 1]), not mixing. I expect that the BMS form could also be deduced from [MOW, Theorem 4] by an argument like Section 7 of the file. I have not carried this out, and I have not seen it written.
-2. **[Mag, Theorems 1.4(C) and 3.5].** Uniform exponential mixing of the Teichmüller flow on congruence covers, for all q coprime to Q_0. The functions are C^1 with supports projecting into a fixed compact set K, and the error is C(K)‖u‖_{C^1}‖v‖_{C^1}q^ηe^{−δt}. The chain of arguments is the same: Laplace transform, Dolgopyat for high frequencies, decoupling with a corrected comparison for low frequencies, quasirandomness for general moduli. It is another flow, so it does not contain P382. But the repair of item 1 and a proper version of item 5 were in print in 2019.
+1. **[MOW, Theorem 4].** For Schottky semigroups in SL_2(Z): ‖L^m_{s,q}f‖\_{C^1} ≤ Cq^Cρ_0^m‖f‖\_{C^1} for |b| ≤ b_0, f orthogonal to constants and all q coprime to a fixed Q_0; and ‖L^m_{s,q}‖\_{C^1} ≤ C_η|b|^{1+η}ρ_η^m uniformly in q for |b| > b_0. The setting includes Schottky groups: the definition is extended "to include Schottky groups in our discussion of Schottky semigroups", and the appendix says that "this setting contains the case that Γ is a Schottky group". By a theorem of Button, quoted in [Soa], these are the groups of P382 up to the factor ±e. So this is the closest refereed predecessor of the file's Theorem 3. The coding is different (boundary map instead of a Markov section of the flow), and the application is counting ([MOW, Theorem 1]), not mixing. I expect that the BMS form could also be deduced from [MOW, Theorem 4] by an argument like Section 7 of the file. I have not carried this out, and I have not seen it written.
+2. **[Mag, Theorems 1.4(C) and 3.5].** Uniform exponential mixing of the Teichmüller flow on congruence covers, for all q coprime to Q_0. The functions are C^1 with supports projecting into a fixed compact set K, and the error is C(K)‖u‖\_{C^1}‖v‖\_{C^1}q^ηe^{−δt}. The chain of arguments is the same: Laplace transform, Dolgopyat for high frequencies, decoupling with a corrected comparison for low frequencies, quasirandomness for general moduli. It is another flow, so it does not contain P382. But the repair of item 1 and a proper version of item 5 were in print in 2019.
 3. **The case δ > 1/2.** [OW] say after Theorem 1.1 that for δ > 1/2 a version was already known, and that their main contribution is δ ≤ 1/2. The same holds for all moduli:
    - [BV, Theorem 1] gives expansion for all q. [BGS, Theorem 1.2] turns it into a uniform spectral gap, for any family of normal subgroups of finite index.
    - [EO, Theorem 1.1] turns the gap into mixing, with an implied constant that depends only on ε. Smoothing passes to C^1 norms.

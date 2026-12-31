@@ -207,7 +207,7 @@ So 𝒯<sub>k</sub>(H) depends also on m. If H ≢ 0 every T is in one of these 
 
 *(a) |H<sub>𝒯</sub>| ≤ |H|, and for every K: $`|H_{𝒯}(X)|^2\le C_K2^km\sum_{T\in𝒯}e^{-K|X-X_T|_\tau^{1/2}}`$. So |H<sub>𝒯</sub>|<sup>2</sup> ≤ C2<sup>k</sup> m, $`\|H_{𝒯}\|_2^2\le C2^km|T|\,\#𝒯`$.*
 
-*(b) For T ∈ 𝒯<sub>k</sub>(H) there is a point Y<sub>T</sub> such that, with r<sub>T</sub> = |Y<sub>T</sub>−X<sub>T</sub>|<sub>τ</sub> and $`B_T=\{Y:|Y-Y_T|_\tau\le c_0\}`$*
+*(b) For T ∈ 𝒯<sub>k</sub>(H) there is a point Y<sub>T</sub> such that, with r<sub>T</sub> = |Y<sub>T</sub>−X<sub>T</sub>|<sub>τ</sub> and* $`B_T=\{Y:|Y-Y_T|_\tau\le c_0\}`$
 ```math
 |H(Y)|^2\ge\tfrac14\,2^km\,e^{4r_T^{1/2}}\qquad(Y\in B_T).
 ```
@@ -266,7 +266,7 @@ The function G<sub>top</sub> = G<sub>[0,1)<sup>d</sup></sub> is called the top f
 ```
 *Energies:* e(θ) = ‖f<sub>θ</sub>‖<sub>2</sub><sup>2</sup> for θ ∈ 𝒜<sub>J</sub>, and
 ```math
-e(Q)=2^{k(y)}m_Q|T|\,\#𝒯(Q)\quad(Q\in𝒜_y,\ y<J,\ |T|=2^{y(d+2)}),\qquad e(y)=\sum_{Q\in𝒜_y}e(Q).
+e(Q)=2^{k(y)}m_Q|T|\,\#𝒯(Q)\quad(Q\in𝒜_y,\ y< J,\ |T|=2^{y(d+2)}),\qquad e(y)=\sum_{Q\in𝒜_y}e(Q).
 ```
 By Lemma 3.1(a) ‖G<sub>Q</sub>‖<sub>2</sub><sup>2</sup> ≤ Ce(Q).
 
@@ -329,7 +329,7 @@ For y ∈ 𝒢, y < J, let h(y) = k(y)−k(y<sup>+</sup>), h<sup>±</sup> = max(
 ```
 By Lemma 4.1 and (4.1) ℓ(y) ≥ 0 (if C<sub>♯</sub> is large). λ(y) is called the *loss* of the cell (y,y<sup>+</sup>], and h(y)<sup>+</sup> the *drop*. For y < z in 𝒢 let
 ```math
-\lambda(y,z]=\sum_{w\in𝒢,\,y\le w<z}\lambda(w),\qquad D(y,z]=\sum_{w\in𝒢,\,y\le w<z}h(w)^+ .
+\lambda(y,z]=\sum_{w\in𝒢,\,y\le w< z}\lambda(w),\qquad D(y,z]=\sum_{w\in𝒢,\,y\le w< z}h(w)^+ .
 ```
 For P ∈ 𝒜<sub>y</sub> and z ≥ y let the *lineage set* 𝒜<sub>z</sub>(P) be the set of the Q ∈ 𝒜<sub>z</sub> with Q ⊂ P such that for all w ∈ 𝒢∩(y,z) the cube of 𝒟<sub>w</sub> that contains Q belongs to 𝒜<sub>w</sub>, and $`e_z(P)=\sum_{Q\in𝒜_z(P)}e(Q)`$.
 
@@ -426,7 +426,7 @@ The first inequality in (5.1) is an equality up to a small loss for most planks:
 
 *Proof.* Let q = q<sub>−</sub>, let C<sub>3</sub> ≥ 1 be the constant in the first inequality in (5.1), and s<sub>0</sub> = −log<sub>2</sub> C<sub>3</sub> ≤ 0. Fix z. For y < z let 𝔅(y) be the smallest number such that for all P ∈ 𝒜<sub>y</sub> and all s ≥ s<sub>0</sub> the left-hand side is at most 𝔅(y)2<sup>−θ<sub>\*</sub> s</sup> e<sub>z</sub>(P). (For s = s<sub>0</sub> all T ∈ 𝒯(P) are counted.) We prove, with b = y<sup>+</sup>,
 ```math
-𝔅(y)\le C𝔇_q(b-y)2^{-(q-1)h(y)}\cdot\begin{cases}1&(b=z),\\ 𝔅(b)&(b<z).\end{cases}\qquad(5.2)
+𝔅(y)\le C𝔇_q(b-y)2^{-(q-1)h(y)}\cdot\begin{cases}1&(b=z),\\ 𝔅(b)&(b< z).\end{cases}\qquad(5.2)
 ```
 Iteration gives $`𝔅(y)\le2^{\sum(L_0-(q_--1)h(w))}`$ (sum over the w ∈ 𝒢 with y ≤ w < z), and $`-(q_--1)(k(y)-k(z))\le-(q_*-1)(k(y)-k(z))+\varepsilon\sum h(w)^+`$. This is the claim.
 
@@ -442,7 +442,7 @@ Multiply by $`e^{-r_T^{1/2}}1_{B_T}`$, integrate, sum over the T in question, an
 
 *The case b < z.* Let P ∈ 𝒜<sub>y</sub>, s ≥ s<sub>0</sub>, I = max(0,⌈s⌉). For Q ∈ 𝒜<sub>b</sub>, Q ⊂ P, divide 𝒯(Q) into the sets
 ```math
-𝒯^i(Q)=\{T':C_32^{-i-1}<2^{-k(z)}m_Q^{-1}S_z^2(Q;X_{T'})\le C_32^{-i}\}\ (0\le i<I),\qquad𝒯^I(Q)=\{T':2^{-k(z)}m_Q^{-1}S_z^2(Q;X_{T'})\le C_32^{-I}\}.
+𝒯^i(Q)=\{T':C_32^{-i-1}<2^{-k(z)}m_Q^{-1}S_z^2(Q;X_{T'})\le C_32^{-i}\}\ (0\le i< I),\qquad𝒯^I(Q)=\{T':2^{-k(z)}m_Q^{-1}S_z^2(Q;X_{T'})\le C_32^{-I}\}.
 ```
 Let $`G_Q^i=\sum_{T'\in𝒯^i(Q)}F_Q\eta_{T'}`$, F<sub>P</sub><sup>i</sup> = ∑<sub>Q</sub> G<sub>Q</sub><sup>i</sup>, $`S_{(i)}^2=\sum_Q|G_Q^i|^2*w_Q`$. So $`F_P=\sum_{i=0}^IF_P^i`$.
 
@@ -487,7 +487,7 @@ $`S_a^2(P;(x,t))=\int w^0(x',t')\sum_Q|G_Q(x-x'+2t'c_Q,t-t')|^2dx'dt'`$. Use (5.
 
 This is the only section in which the theorem in dimension n−1 is used. Let
 ```math
-1<𝗊'<q(n-1),\qquad\kappa'=\max(𝗊'-1,\tfrac12),\qquad\kappa=\frac{𝗊'-q_*}{\kappa'} .
+1<𝗊'< q(n-1),\qquad\kappa'=\max(𝗊'-1,\tfrac12),\qquad\kappa=\frac{𝗊'-q_*}{\kappa'} .
 ```
 𝗊′ is fixed in Section 12, and 𝗊′ > q<sub>\*</sub>. Note 𝗊′ < 2. By (H) there is a quasi-polylogarithmic function 𝔇′<sub>𝗊′</sub>(j) such that in ℝ<sup>n−1</sup>
 ```math
@@ -560,7 +560,7 @@ where $`\mathrm V`$ runs over the slabs of width C<sub>s</sub> 2<sup>−b</sup>.
 
 **Proposition 7.1.** *There is C<sub>4</sub> = C<sub>4</sub>(n,q<sub>\*</sub>) such that the following holds. Let z ∈ 𝒢, z > a, N = #(𝒢∩[a,z)), 0 < β ≤ 1, and $`C_4^{N+1}2^{k(z)}\le\beta2^{k(a)}`$. Let Y ⊂ ℝ<sup>n</sup> be a measurable set with $`S_a^2(P;X)\ge\beta2^{k(a)}m_P`$ for X ∈ Y. Then*
 ```math
-|Y|\le2^{L_0+CN}\beta^{-2}\,\frac{\mu_a(P)}{2^{2k(a)}m_P}\max_{b\in𝒢,\,a\le b<z}2^{k(b)-(q_--1)h(b)}e_{b^+}(P).
+|Y|\le2^{L_0+CN}\beta^{-2}\,\frac{\mu_a(P)}{2^{2k(a)}m_P}\max_{b\in𝒢,\,a\le b< z}2^{k(b)-(q_--1)h(b)}e_{b^+}(P).
 ```
 
 *Proof.* All statements are invariant under the rescaling 2.2 (volumes and energies are multiplied by the same factor). So we assume that P = [0,1)<sup>d</sup> *in this proof*; the cubes Q ∈ 𝒜<sub>b</sub>(P) then belong to 𝒟<sub>j</sub>, j = b−y.
@@ -619,11 +619,11 @@ u_{i}=u^I_{i,Q}=\Psi\big(m_Q^{-1}P_{\rho_i}v_Q^I\big),\qquad U_{i,Q}=\sum_I\chi_
 ```
 For t ∈ 2I we have $`m_Q^{-1}|G_Q|^2\le\min(H,m_Q^{-1}|F_Q|^2)\le\min(H,Cm_Q^{-1}P_{\rho_0}v_Q^I)\le Cu_{0,Q}^I`$, by (a). So $`m_Q^{-1}|G_Q|^2\le CU_{0,Q}`$. Since $`P_{\rho_{i+1}}=P_{\rho_i}P_{\rho_i}`$ and Ψ is concave, Jensen's inequality gives P<sub>ρ<sub>i</sub></sub> u<sub>i</sub> ≤ u<sub>i+1</sub>. Hence $`u_i\le u_{i+1}+(1-P_{\rho_i})u_i`$, and as P<sub>ρ</sub> commutes with the multiplication by functions of t,
 ```math
-m_Q^{-1}|G_Q|^2\le C\,U_{i_1,Q}+C\sum_{0\le i<i_1}(1-P_{\rho_i})U_{i,Q} .
+m_Q^{-1}|G_Q|^2\le C\,U_{i_1,Q}+C\sum_{0\le i< i_1}(1-P_{\rho_i})U_{i,Q} .
 ```
 Apply m<sub>Q</sub> 𝒲<sub>Q</sub> and sum over Q ∈ 𝒜<sub>b</sub>(P):
 ```math
-Z_b\le C\sum_Qm_Q𝒲_QU_{i_1,Q}+\Xi_b,\qquad\Xi_b=C\Big|\sum_{0\le i<i_1}\sum_Qm_Q𝒲_Q(1-P_{\rho_i})U_{i,Q}\Big| .
+Z_b\le C\sum_Qm_Q𝒲_QU_{i_1,Q}+\Xi_b,\qquad\Xi_b=C\Big|\sum_{0\le i< i_1}\sum_Qm_Q𝒲_Q(1-P_{\rho_i})U_{i,Q}\Big| .
 ```
 *The first sum.* $`m_QU_{i_1,Q}\le\sum_I\chi_IP_{\rho}v_Q^I`$ with ρ = 2<sup>j<sub>+</sub></sup>; we use (7.3). It remains to see that for Q′ ⊂ Q, g ≥ 0
 ```math
@@ -781,7 +781,7 @@ t(y)=\tfrac14\big(p^+(y)-y\big),\qquad\Delta_y(u)=\nu([y,y+u))\quad(u\ge0).
 
 (R0) Let y<sub>0</sub> be the smallest level with k(y<sub>0</sub>) < ρ<sub>1</sub>k<sub>0</sub> (k(J) = 0). All levels with k(y) < ρ<sub>1</sub>k<sub>0</sub> are in [y<sub>0</sub>,J), and $`\nu([y_0,J))=k(y_0)+\sum_{w\ge y_0}h(w)^-\le(\rho_1+C\varepsilon)k_0`$. By Lemma 4.3(d) h(w)<sup>+</sup> ≤ d(w<sup>+</sup> − w)+C. So for p ∈ 𝒮 the levels in [p−R<sub>1</sub>,p) have a mass ≤ CR<sub>1</sub>. All these intervals together have a mass at most $`CR_1\#𝒮\le CR_1C_{\eta,\rho_0}\log(3+J)\le\varepsilon k_0`$, by (4.3), if J is large.
 
-(R1) Let y<sub>1</sub> be the smallest level for which (R1) fails, $`\lambda(y_1,w_1]>\varepsilon'\nu([y_1,w_1))`$; let y<sub>2</sub> be the smallest level ≥ w<sub>1</sub> for which it fails, and so on. The disjoint intervals [y<sub>i</sub>,w<sub>i</sub>) contain all levels for which (R1) fails. So their mass is at most $`\varepsilon'^{-1}\sum_y\lambda(y)\le C\varepsilon\varepsilon'^{-1}k_0`$.
+(R1) Let y<sub>1</sub> be the smallest level for which (R1) fails, $`\lambda(y_1,w_1] >\varepsilon'\nu([y_1,w_1))`$; let y<sub>2</sub> be the smallest level ≥ w<sub>1</sub> for which it fails, and so on. The disjoint intervals [y<sub>i</sub>,w<sub>i</sub>) contain all levels for which (R1) fails. So their mass is at most $`\varepsilon'^{-1}\sum_y\lambda(y)\le C\varepsilon\varepsilon'^{-1}k_0`$.
 
 (R2) Fix δ. Let y<sub>1</sub> be the smallest level for which (R2) fails, t<sub>i</sub> = t(y<sub>i</sub>), and let y<sub>i+1</sub> be the smallest level ≥ y<sub>i</sub>+δt<sub>i</sub> for which it fails. The exceptional levels are contained in the union of the intervals [y<sub>i</sub>,y<sub>i</sub>+δt<sub>i</sub>). Their mass is at most $`\frac\delta{100}\sum_i\nu([y_i,y_i+t_i))`$. Let x ∈ [y<sub>i</sub>,y<sub>i</sub>+t<sub>i</sub>). Then x < p<sup>+</sup>(y<sub>i</sub>), hence p<sup>+</sup>(x) = p<sup>+</sup>(y<sub>i</sub>) =: p, and p−y<sub>i</sub> = 4t<sub>i</sub>, p−x ∈ (3t<sub>i</sub>,4t<sub>i</sub>]. So $`t_i\in[\frac14(p-x),\frac13(p-x))`$ and x−y<sub>i</sub> < ⅓(p−x) for all i with this property. Since $`y_{i+1}-y_i\ge\delta t_i\ge\frac\delta4(p-x)`$, there are at most $`1+\frac4{3\delta}\le\frac2\delta`$ such i. So the mass is at most $`\frac1{50}\nu([0,J))`$ for each of the two δ.
 
@@ -874,7 +874,7 @@ On B<sub>T</sub>, T ∈ 𝒯(Q), we have $`|F_Q|^2\ge\frac142^{k(w)}m_Qe^{4r_T^{
 ```
 and (10.4), q<sub>−</sub> > 1, show that this is at most C times the right-hand side of (10.4) for λ = 2<sup>k(w)</sup>. By Lemma 3.1(a) and (10.3) for Q′ (w<sup>+</sup> ≤ b), $`\int|G_{Q'}|^2\vartheta\le Ce^\vartheta(Q')`$. Hence
 ```math
-e^\vartheta(Q)\le2^{L_0-(q_--1)h(w)}\sum_{Q'}e^\vartheta(Q')\qquad(Q\in𝒜_w(P),\ y\le w<b).
+e^\vartheta(Q)\le2^{L_0-(q_--1)h(w)}\sum_{Q'}e^\vartheta(Q')\qquad(Q\in𝒜_w(P),\ y\le w< b).
 ```
 *The last level.* Iterating, $`e^\vartheta(P)\le2^{\lambda(y,b]-(q_--1)(k(y)-k(b))}\sum_{Q\in𝒜_b(P)}e^\vartheta(Q)`$. By Lemma 3.1(b) e<sup>ϑ</sup>(Q) ≤ C ∫|F<sub>Q</sub>|<sup>2</sup>ϑ for Q ∈ 𝒜<sub>b</sub>(P). For fixed t′, ϑ(·,t′) is constant up to a factor C on balls of radius R = 2<sup>a−y</sup>, so by Lemma 5.2 (for the levels b < a and the functions F<sub>Q</sub>)
 ```math
@@ -925,9 +925,9 @@ and b the largest level with $`2^{b-y}\le c_12^{-w_1}T`$. We check the hypothese
 
 * *Sizes.* $`T\le2^{u_i}=2^{2u_{i+1}}\le2^{2u}`$. $`u-w_1\ge\frac12u_{i+1}\ge C_7`$. Levels with $`2^{b-y}\le c_12^{-w_1}T`$ exist: y is one, because $`a_i'-y-w_1-\log_2\frac1{c_1}\ge(1-\delta_5)u_i>0`$. Moreover b ≤ a<sub>i</sub>′ ≤ y+t, so (9.2) gives b<sup>+</sup> − b ≤ 4ηt [editor, B 3]. By (11.2) and (9.2) $`b-y\ge a_i'-y-w_1-\log_2\frac1{c_1}-4\eta t\ge(1-\delta_5)u_i`$. In particular b ≥ a, because $`a-y\le\frac12(1+\frac{\delta_5}{100})u_i`$; and b−y ≤ u<sub>i</sub> ≤ t.
 * *Slabs.* Let w be the largest level ≤ y+w<sub>1</sub>. By (9.2) and (11.1) $`w-y\ge w_1-4\eta t\ge\frac12w_1`$, so y < w ≤ a. Let $`\mathrm V`$ be a slab of width 2<sup>−w<sub>1</sub></sup> ≤ 2<sup>−(w−y)</sup> (P-coordinates). If Q ∈ 𝒜<sub>a</sub>(P) is in $`\mathrm V`$, then the cube Q″ ∈ 𝒜<sub>w</sub>(P) that contains Q lies in the slab with the same centre and the width $`(1+\sqrt d)2^{-(w-y)}\le C_s2^{-(w-y)}`$. By (6.5) the sum in (8.1) is at most
-  ```math
-  2^{-\kappa\Delta(w-y)+C\lambda(y,w]}m_P .
-  ```
+
+  $`\displaystyle 2^{-\kappa\Delta(w-y)+C\lambda(y,w]}m_P .`$
+
   Here $`\Delta(w-y)\ge\Delta(\frac12w_1)\ge\Delta(\delta't)`$ with δ′ = ¼δ<sub>5</sub> 2<sup>−I</sup>, and (R2) gives $`\Delta(w-y)\ge\frac{\delta'}{100}\Delta(t)`$. On the other hand a−y ≤ t, so λ(y,w] ≤ λ(y,a] ≤ ε′Δ(t) and $`\log_2\frac1{c_1\beta_a}\le C\varepsilon'\Delta(t)`$. So (8.1) holds if ε′ ≤ cκδ′.
 * *Lower bound.* $`S_a^2(P;\cdot)\ge\beta_a2^{k(a)}m_P`$ on 𝖸<sub>a</sub> is (10.2).
 

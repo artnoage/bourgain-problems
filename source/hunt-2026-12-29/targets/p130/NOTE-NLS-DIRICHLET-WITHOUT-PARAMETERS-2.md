@@ -41,7 +41,7 @@ Let $`T`$ be a tree in $`\mathrm{ad}_F^n(\dots)`$. All $`\lambda_v`$ have no sim
 *Step 1: six symbolic sweeps.* A *symbolic sweep* is the following procedure. It starts with a function $`P^{(2)}`$ which has the order $`\mu\le5`$, with $`\|P^{(2)}\|_{𝒢,\rho_2}\le a`$, $`|P^{(2)}|_{V_2,\rho_2}\le a`$. Let $`\delta_i=\frac1{20}i^{-2}`$, $`\rho_{i+1}=e^{-3\delta_i}\rho_i`$, $`i\ge2`$; so $`\rho_i\ge\rho_\infty\ge e^{-1/2}\rho_2`$. If $`P^{(i)}`$ has been defined, let $`F_i=\sum_{\lambda\in𝒮_i}\frac1{\mathrm iD(\lambda)}P^{(i)}_\lambda X^\lambda`$, and let $`P^{(i+1)}=P^{(i)}-P^{(i)}_{𝒮_i}+\Delta_i`$ be the result of (3.11). The result of the sweep is $`P^{(\infty)}=\lim P^{(i)}`$. For all $`i`$
 
 ```math
-P^{(i)}=P^{(2)}-P^{(2)}_{𝒮_2\cup\dots\cup𝒮_{i-1}}+\sum_{2\le l<i}\bigl(\Delta_l-(\Delta_l)_{𝒮_{l+1}\cup\dots\cup𝒮_{i-1}}\bigr),\qquad|\widetilde P^{(i)}(\lambda)|\le|\widetilde P^{(2)}(\lambda)|+\sum_{l<i}|\widetilde\Delta_l(\lambda)|. \qquad(3.12)
+P^{(i)}=P^{(2)}-P^{(2)}_{𝒮_2\cup\dots\cup𝒮_{i-1}}+\sum_{2\le l< i}\bigl(\Delta_l-(\Delta_l)_{𝒮_{l+1}\cup\dots\cup𝒮_{i-1}}\bigr),\qquad|\widetilde P^{(i)}(\lambda)|\le|\widetilde P^{(2)}(\lambda)|+\sum_{l< i}|\widetilde\Delta_l(\lambda)|. \qquad(3.12)
 ```
 
 *(1) The class $`𝒢`$.* By Lemma 3.7(a) $`\|P^{(i)}\|_{𝒢,\rho_i}\le C_1\bigl(a+\sum_{l<i}\|\Delta_l\|_{𝒢,\rho_{l+1}}\bigr)`$. If $`\|P^{(l)}\|_{𝒢,\rho_l}\le2C_1a`$, then $`\|F_l\|_{𝒢,\rho_l}\le C4^{-l}a`$ by Lemma 3.7(b), and $`\|\Delta_l\|_{𝒢,\rho_{l+1}}\le C\delta_l^{-C}4^{-l}a^2`$ by Lemma 3.6. The sum over $`l`$ is at most $`Ca^2`$. So for small $`a`$ $`\|P^{(i)}\|_{𝒢,\rho_i}\le2C_1a`$ for all $`i`$ by induction; the limit exists for every fixed $`\lambda`$, and it has the same bound with $`\rho_\infty`$; as the $`c_k(P^{(i)},\lambda')`$ are bounded and unique, they converge for every fixed $`\lambda'`$ to $`c_k(P^{(\infty)},\lambda')`$.
@@ -75,7 +75,7 @@ We carry out six symbolic sweeps, starting with $`P^0`$, which has the order $`0
 *Step 2: $`p`$ sweeps in $`w_1`$.* Now we start with a function $`P^{(0)}`$ of the order $`6`$. Let $`N_0=N_0(p)`$ be a large power of $`2`$, $`N_j=2^jN_0`$, $`\delta_j=\frac1{20}(j+1)^{-2}`$, and $`𝒮_j=\{\lambda\inℛ:N_j\le w_1(k(\lambda))<2N_j\}`$, $`j\ge0`$. If $`P^{(j)}`$ has been defined, let $`F_j=\sum_{\lambda\in𝒮_j}\frac1{\mathrm iD(\lambda)}P_\lambda^{(j)}X^\lambda`$, and let $`P^{(j+1)}=P^{(j)}-P^{(j)}_{𝒮_j}+\Delta_j`$ be the result of (3.11). By Lemma 3.2(b) $`|D|\ge\frac12w_1(k)\ge\frac12N_j`$ on $`𝒮_j`$, so all vertices of $`F_j`$ are good. The result of the sweep is $`P^{(\infty)}=\lim P^{(j)}`$. For every $`\lambda`$ and $`j`$
 
 ```math
-|\widetilde P^{(j)}(\lambda)|\le|\widetilde P^{(0)}(\lambda)|+\sum_{l<j}|\widetilde\Delta_l(\lambda)|,\qquad\widetilde P^{(\infty)}(\lambda)=\sum_{l\ge j}\widetilde\Delta_l(\lambda)\ \text{ if }\lambda\in𝒮_j . \qquad(3.14)
+|\widetilde P^{(j)}(\lambda)|\le|\widetilde P^{(0)}(\lambda)|+\sum_{l< j}|\widetilde\Delta_l(\lambda)|,\qquad\widetilde P^{(\infty)}(\lambda)=\sum_{l\ge j}\widetilde\Delta_l(\lambda)\ \text{ if }\lambda\in𝒮_j . \qquad(3.14)
 ```
 
 *(1) The norms with $`𝔴=W^{p'}`$, $`0\le p'\le p`$.* Let $`|P^{(0)}|_{𝔴,\rho_0}\le a\le1`$, $`\rho_{j+1}=e^{-3\delta_j}\rho_j`$; so $`\rho_j\ge\rho_\infty\ge e^{-1/2}\rho_0`$. By Lemma 3.3 $`𝔴(\lambda(T))\le R^{2p}\prod_v𝔴(\lambda_v)`$. If $`|P^{(j)}|_{𝔴,\rho_j}\le2a`$, then $`|F_j|_{𝔴,\rho_j}\le4a/N_j`$, and Lemma 3.1 gives
@@ -156,7 +156,7 @@ with $`C_0=C_0(f)`$; *the monomials of $`P'`$ satisfy (2.5), those of degree $`4
 **The resonances of the Dirichlet problem.** Let $`\kappa=\pm(𝐞_a+𝐞_b-𝐞_c-𝐞_d)\inℤ^{ℕ}\setminus\{0\}`$, where $`𝐞_j`$ are the unit vectors, with $`a^2+b^2=c^2+d^2`$. Such a $`\kappa`$ is called a *quadruple*. After a change of the names and of the sign
 
 ```math
-\kappa=𝐞_a+𝐞_b-𝐞_c-𝐞_d,\qquad1\le a<c\le d<b,\qquad a^2+b^2=c^2+d^2, \qquad(3.17)
+\kappa=𝐞_a+𝐞_b-𝐞_c-𝐞_d,\qquad1\le a< c\le d< b,\qquad a^2+b^2=c^2+d^2, \qquad(3.17)
 ```
 
 (the smallest of the four numbers is called $`a`$), and we write $`a=a(\kappa)`$. For example $`1^2+7^2=5^2+5^2`$, $`1^2+8^2=4^2+7^2`$. Let $`z_j=j^{-2}`$ and $`\kappa\cdot z=\sum\kappa_jz_j`$.
@@ -220,7 +220,7 @@ where the first sum is over ordered pairs $`(a,a')`$. For three different modes 
 For $`l<a`$ the function $`G_l(t)=(\sqrt t-l)^{-2}+(\sqrt t+l)^{-2}=2(t+l^2)(t-l^2)^{-2}`$ has on $`[a^2,\infty)`$ an expansion $`\frac2t+\frac{6l^2}{t^2}+\dots`$ in powers of $`1/t`$ with positive coefficients. So by Lemma 3.11(a), *for a quadruple $`\kappa`$ as in (3.17)*
 
 ```math
-\sum_j\kappa_jG_l(j^2)\ \ge\ 2\,\kappa\cdot z\qquad(1\le l<a). \qquad(3.20)
+\sum_j\kappa_jG_l(j^2)\ \ge\ 2\,\kappa\cdot z\qquad(1\le l< a). \qquad(3.20)
 ```
 
 This inequality is the reason why the resonances of the Dirichlet problem do not destroy the iteration: *in the frequencies there is the term $`-\frac18\hat b^2\sum_{l\ne j}I_l^2G_l(j^2)`$, and by (3.20) the contribution of its part with $`l<a`$ to $`\sum_j\kappa_j\partial_{I_j}𝒵`$ is negative for all quadruples (3.17), and its absolute value is not smaller than $`\frac14\hat b^2(\sum_{l<a}I_l^2)\,\kappa\cdot z\ge\frac18\hat b^2(\sum_{l<a}I_l^2)a^{-4}`$.* (For $`a=1`$ this part is empty; there the term $`-\frac12\beta I_a`$ of the frequencies is needed.) If $`f_2\ne0`$, there are further functions of the actions of degree $`6`$ at the odd points, from monomials with $`k\ne0`$, $`\kappa=0`$ (mirrored pairs). For $`f=f_1y+f_2y^2`$ they are $`-3f_2I_hI_lI_{h+l}`$ $`(h<l)`$ and $`-\frac34f_2I_h^2I_{2h}`$. For small $`a`$ they have the same order $`A^2`$ as the main term. Step (2) in the proof of Lemma 6.5 treats them and uses that $`a\ge2^{1.08m_0/M}`$ is large.

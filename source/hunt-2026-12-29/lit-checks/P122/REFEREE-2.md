@@ -19,17 +19,17 @@ No error and no gap. The repairs R1-R8 are all in the text. What remains are the
 
 **1. Step 7.** Derivatives of F: order ≤ k+1 in R_k, ≤ k in ∇^{k-1}g, 3 in ∇A and A_t, ≤ k+1 in the Strichartz parts (∇^j g, j ≤ k); enumerated for k = 2..8.
 Level j < k of the induction needs order ≤ j+1. So C^{k,1} is enough at every level. ∂^βF_ν = (∂^βF)*ρ_ν for |β| ≤ k+1 gives the uniform bounds, F_ν is real,
-and the data are ≤ M in H^1 and ≤ ‖u(0)‖_{H^k} in H^k; so the constants of Steps 3-6 do not depend on ν, τ, T.
+and the data are ≤ M in H^1 and ≤ ‖u(0)‖\_{H^k} in H^k; so the constants of Steps 3-6 do not depend on ν, τ, T.
 The order of the argument is correct and not circular: τ (smooth and ≤ 2M) → H^k bound → K (depends on T, not on ν, τ) → H³ bound (depends on ν, used only to
-continue u_ν) → w → 0 in H^1 uniformly on [0,τ) → ‖u_ν‖_{H^1} ≤ M+o(1) < 2M → τ = T → weak limit in H^k.
+continue u_ν) → w → 0 in H^1 uniformly on [0,τ) → ‖u_ν‖\_{H^1} ≤ M+o(1) < 2M → τ = T → weak limit in H^k.
 Range: any p for d ≤ 2; p < 6 for d = 3; p = 3 for d = 4 (the example |u|^p then gives k ≤ 4 for d = 3 and only k = 2 for d = 4, unless p is even).
 
 **2. Lemmas.** (L3): Y ≥ N²/C + 1, N² ≤ CY, Y' ≤ (C^{1-σ}P + P_1')Y^{1-σ}. (L4): N_j² ≤ (C+P(T)²)Y_j with Y_j = E(t_j)+P_1(T), so (L2) applies with constant P(T), and
 j ≤ T+1. The worst case (equality everywhere) was also integrated numerically for σ = 1/4, 1/6, 9/20: never above the bound. Exponents: 3/2 = 2-2/4 (Steps 1, 5, 9),
 5/3 = 2-2/6 (Step 6, k ≥ 4), 1+9η = 2-2σ with σ = (1-9η)/2 (Step 6, k = 3).
 
-**3. Wave equation.** N' ≤ C; N' ≤ C(1+log(2+N))^{m/2}; ((1+N)^{1/2})' ≤ C(1+‖⟨u⟩‖_{12}²); ((1+N)^{1/3})' ≤ C(1+‖⟨u⟩‖_6). This gives 1, 1+ε, 2, 3. The new inequality on l. 207,
-‖u‖_∞ ≤ C‖u‖_{H^1}^{1/2}‖u‖_{H³}^{1/2} on T⁴, is true (2 = (1+3)/2; lattice sums checked).
+**3. Wave equation.** N' ≤ C; N' ≤ C(1+log(2+N))^{m/2}; ((1+N)^{1/2})' ≤ C(1+‖⟨u⟩‖\_{12}²); ((1+N)^{1/3})' ≤ C(1+‖⟨u⟩‖\_6). This gives 1, 1+ε, 2, 3. The new inequality on l. 207,
+‖u‖\_∞ ≤ C‖u‖\_{H^1}^{1/2}‖u‖\_{H³}^{1/2} on T⁴, is true (2 = (1+3)/2; lattice sums checked).
 
 **4. Appendix B.** The interpolation inequality holds for s > 1/2; its power 2s turns e^{t/2} into e^{st}, and c > 0 for u_0 ≠ 0. Persistence: one L² step multiplies the H^s norm by
 at most a fixed factor (Gronwall), so the sentence is enough. H on l. 251 is right and conserved. Numerical solution with W ≠ 0: growth rates 0.599, 0.750, 1.000,

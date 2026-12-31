@@ -15,7 +15,7 @@ Let $`\gamma=\frac1{25}`$. "$`m_0`$ large" may from now on also depend on the co
 *(The given point.)* For $`v\in B_n`$ and $`m=𝗆(v)`$ the points $`u^{(n'+1)}(v)=\Phi_{n'}^{-1}(u^{(n')}(v))`$, $`n'<n`$, are defined, where $`u^{(0)}`$ is the point of Section 5.3. They are odd. For $`1\le h\le N`$
 
 ```math
-|J_h^{(n'+1)}(v)-J_h^{(n')}(v)|\le2^{-0.3m_{n'}}\,𝔲^{\rm a}_{n',h},\qquad|\theta_h^{(n'+1)}(v)-\theta_h^{(n')}(v)|\le2^{-0.3m_{n'}}\qquad(n'<n). \qquad(6.1)
+|J_h^{(n'+1)}(v)-J_h^{(n')}(v)|\le2^{-0.3m_{n'}}\,𝔲^{\rm a}_{n',h},\qquad|\theta_h^{(n'+1)}(v)-\theta_h^{(n')}(v)|\le2^{-0.3m_{n'}}\qquad(n'< n). \qquad(6.1)
 ```
 
 *(Its derivatives.)* The derivatives with respect to $`v`$, including the dependence via $`m=𝗆(v)`$, are $`\frac{d}{dv_i}=𝐗_i+𝐗_*`$ on $`I_h^{(n)}:=2J_h^{(n)},\theta_h^{(n)}`$ (the vectors $`𝐗_i=𝐗_i^{(n)}`$, $`𝐗_*=𝐗_*^{(n)}`$ are defined recursively in Section 6.6), where for $`i\inℕ_N\cup\{*\}`$, with $`\langle*\rangle:=1`$, $`\delta_{*h}:=0`$, $`\eta_n:=\sum_{n'<n}2^{-0.3m_{n'}}`$,
@@ -27,7 +27,7 @@ Let $`\gamma=\frac1{25}`$. "$`m_0`$ large" may from now on also depend on the co
 *(The Hamiltonian.)* At odd points $`H_0\circ\Phi_0\circ\dots\circ\Phi_{n-1}=H_n`$, where $`H_n=h_n+R_n+W_n+T_n+\sum_{l>n}V^{(l)}_{(n)}`$ and
 
 ```math
-h_n=h_0+\sum_{n'<n}e_{n'},\qquad e_{n'}=\langle\!\langle T_{n'}+[E_{n'}]_{\rm neutral}\rangle\!\rangle,\qquad[\![E_{n'}]\!]_{n',\sigma_{n'+1}}\le2^{-s\,S_E(m_{n'})}, \qquad(6.3)
+h_n=h_0+\sum_{n'< n}e_{n'},\qquad e_{n'}=\langle\!\langle T_{n'}+[E_{n'}]_{\rm neutral}\rangle\!\rangle,\qquad[\![E_{n'}]\!]_{n',\sigma_{n'+1}}\le2^{-s\,S_E(m_{n'})}, \qquad(6.3)
 ```
 
 $`E_{n'}`$ is a series with respect to $`𝔖_{n'}(B_{n'+1})`$; $`R_n`$, $`W_n`$ and $`T_n`$ are series with respect to $`𝔖_n(B_n)`$; all monomials of $`R_n`$ are strong at $`n`$, all monomials of $`W_n`$ are weak at $`n`$, and all monomials of $`T_n`$ are neutral; $`r_n:=[\![R_n]\!]_{n,\sigma_n}<\infty`$, $`T_0=0`$, $`T_n=[V^{(n)}_{(n)}]_{\rm neutral}`$ for $`n\ge1`$, and
@@ -39,7 +39,7 @@ $`E_{n'}`$ is a series with respect to $`𝔖_{n'}(B_{n'+1})`$; $`R_n`$, $`W_n`$
 $`V^{(l)}_{(n)}`$ is a series with respect to $`𝔖_{n,l}(B_n)`$, all its indices $`𝗄`$ satisfy $`\mathrm{supp}\,𝗄\subset\Lambda_l`$, $`\mathrm{supp}\,𝗄\not\subset\Lambda_{l-1}`$, and
 
 ```math
-[\![V_{(n)}^{(l)}]\!]^\flat_{n,l,\sigma_n}\le2^{-s\,S_V(m_l)}\prod_{n'<n}(1+2^{-0.035m_{n'}})\le2\cdot2^{-s\,S_V(m_l)}. \qquad(6.5)
+[\![V_{(n)}^{(l)}]\!]^\flat_{n,l,\sigma_n}\le2^{-s\,S_V(m_l)}\prod_{n'< n}(1+2^{-0.035m_{n'}})\le2\cdot2^{-s\,S_V(m_l)}. \qquad(6.5)
 ```
 
 (6.1) implies (5.8): $`2J_h^{(0)}=v_h`$, $`𝔲_{n',h}^{\rm a}\le\frac1{100}a_h\le\frac1{25}v_h`$, and the maps $`\Phi_{n'}`$ preserve $`\sum_n|u_n|^2`$ and the odd points.

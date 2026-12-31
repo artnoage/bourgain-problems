@@ -33,14 +33,14 @@ None of these findings needs a change of the proof.
 3. **Lines 1782, 1867, 1874, 1879, 1942, factors H^{-C}.** For H = 1 this factor is 1, and the bounds hold only with an additional fixed constant. The sign "greater up to a constant" allows this, and the proof itself works with powers of 2H (lines 1823, 1848, 1850). Cosmetic.
 4. **Lines 2128-2139, the symbols W_v and W_w.** They are not defined there. They must be the sums of the original weights over the retained terminal caps below v and below w. Then W >= sum of the W_w, and the later steps are right. Cosmetic.
 5. **Lines 2122-2125, "the cost is M^{o(1)}".** This uses the case q = a of the equal-width assertion for a larger C_0, because the windows chi_B enlarge the supports. It is allowed: by lines 2093-2096 the case q = a is available for all fixed parameters. A reference at this place would help the reader. Cosmetic.
-6. **Line 1831.** The proof gives the separation r = 2^{-floor(j_*/2)}, which is larger than the stated s = 2^{-j_*}. The weaker bound is enough. Remark only.
+6. **Line 1831.** The proof gives the separation r = 2^{-floor(j_\*/2)}, which is larger than the stated s = 2^{-j_\*}. The weaker bound is enough. Remark only.
 
 Objections that I tried and that failed:
 
 - *"The exponent of H grows with the number of steps."* It does not. H enters in the discard (L_0), in the d+1 selections (sigma) and in the last use of (32). All this happens once, before the iteration. Afterwards only X_2(k_0, 2^{k_0}) >~ H^{-C} is used.
-- *"The factor 2^D enters (34)."* It does not. The bandwidth of F_omega(B y) along v_omega is v_omega . B^T zeta = (B v_omega) . zeta, and B v_omega = (-grad phi(c_omega), 1). So the bandwidth is that of the original wave, O(2^{-2j} + s_*^2) = O(1/rho). The factor 2^D appears only in the angle (2^{D-4D}) and in the uncertainty of the local L^2 step (2^{D-2k_i} = 2^{-k_{i+1}}).
+- *"The factor 2^D enters (34)."* It does not. The bandwidth of F_omega(B y) along v_omega is v_omega . B^T zeta = (B v_omega) . zeta, and B v_omega = (-grad phi(c_omega), 1). So the bandwidth is that of the original wave, O(2^{-2j} + s_\*^2) = O(1/rho). The factor 2^D appears only in the angle (2^{D-4D}) and in the uncertainty of the local L^2 step (2^{D-2k_i} = 2^{-k_{i+1}}).
 - *"There is a loss in rho/r."* There is none. Each family gives (rho/r)^d, the d+1 families have the power 1/d, and this cancels (r/rho)^{d+1} exactly. Test D shows that the exponents are exactly right for tubes through one point.
-- *"K_* is used with enlarged parameters."* It is not. In all places the constants K_*, K_Q, K_omega, K(M), K(m) are applied to sums of the original terminal waves. Enlarged parameters occur only for whole ancestor cubes, and there only estimates are used that are available for all parameters (dimension d-1, and case q = a when q < a).
+- *"K_\* is used with enlarged parameters."* It is not. In all places the constants K_\*, K_Q, K_omega, K(M), K(m) are applied to sums of the original terminal waves. Enlarged parameters occur only for whole ancestor cubes, and there only estimates are used that are available for all parameters (dimension d-1, and case q = a when q < a).
 - *"The hyperplane in (33) depends on the ball."* In (33) the hyperplane is fixed first, and then one sums over the balls. In (30) it may depend on the ball, and the proof allows it, because the right-hand side contains all Q.
 
 ## 3. Table of steps
@@ -49,26 +49,26 @@ Objections that I tried and that failed:
 
 | No. | Lines | Step | Result |
 |---|---|---|---|
-| C1 | 1726-1735 | s = 2^{-j_*}, r = 2^{-floor(j_*/2)}: r^2 = s or 2s, and r >= s. | OK |
+| C1 | 1726-1735 | s = 2^{-j_\*}, r = 2^{-floor(j_\*/2)}: r^2 = s or 2s, and r >= s. | OK |
 | C2 | 1752-1757 | chi_B F_Q satisfies (3) at width r with a fixed larger C_0: the window adds O(s) = O(r^2) to the thickness, because the gradient of phi is bounded on the enlarged unit cube. | OK |
 | C3 | 1757-1763 | One-hyperplane estimate of 2.2.3 at width r with q = a. The constant does not depend on the hyperplane or on B. Adding the remaining Q on the right is allowed. | OK |
 | C4 | 1764-1766 | l^a norm in B, Minkowski, sum of \|chi_B\|^{2a} bounded: (30). | OK |
 | C5 | 1768-1770 | On a broad ball the norm of F - F_Pi is at least half the norm of F, for every Pi. | OK |
-| C6 | 1790-1796 | Integral of T^a <= sum m_theta^{1-a} int T_theta^a <= K_*. Uses sum m_theta = 1, Jensen for the probability kernels, and K_* for the subfamily below theta. | OK |
+| C6 | 1790-1796 | Integral of T^a <= sum m_theta^{1-a} int T_theta^a <= K_\*. Uses sum m_theta = 1, Jensen for the probability kernels, and K_\* for the subfamily below theta. | OK |
 | C7 | 1797-1814 | (32). For one hyperplane (11) at exponents (A, a) with the weights T_theta gives int \|F_j\|^{2A}/T_j^{A-a} <~ K_* m_j^a. It needs Prop. 1.3 in dimension d-1 at (A, a), and A < min{2, 1+2/d} < 1+2/(d-1) holds. In \|F_j\|^{2a} = (...)^{a/A} (T_j^a)^{1-a/A} the powers of T_j cancel. At most H groups give H^{2a-1}. | OK |
-| C8 | 1816-1824 | Discard. T_theta is comparable on B, since 2^{j_*} <= 2^{k_0}. The discarded part is at most C H^{2a-1} L_0^{-(1-a/A)} K_*, so a fixed power L_0 of 2H leaves K_*/8. | OK |
+| C8 | 1816-1824 | Discard. T_theta is comparable on B, since 2^{j_\*} <= 2^{k_0}. The discarded part is at most C H^{2a-1} L_0^{-(1-a/A)} K_\*, so a fixed power L_0 of 2H leaves K_\*/8. | OK |
 | C9 | 1826-1836 | For theta in I_Pi: distance >= (C_1 - Lambda sqrt(d)/2) r >= r >= s. F - F_Pi = F_{I_Pi} is an identity of finite sums, no projection is used. | OK |
 | C10 | 1837-1845 | (33): balls with T_{I_Pi} <= sigma T carry at most C H^{2a-1} K_* sigma^{a(1-a/A)}. | OK |
 | C11 | 1847-1868 | Selection. Through at most d points there is a hyperplane. Caps with T_theta < sigma m_theta T/2 contribute at most sigma T/2. Hoelder gives mass of G(B) >= (sigma/2)^{a/(a-1)} L_0^{-1/(a-1)}. Averaging with weights E(B) gives one cap in I_Pi that works on a part H^{-C} of the mass. The number of caps and very unequal masses play no role. | OK |
 | C12 | 1868-1871 | d+1 selections. The exponent depends only on d, a, A. No dependence on j_*, on the depth or on the number of caps. | OK |
-| C13 | 1873-1880 | (32) for all caps on the retained union gives int T^a >~ H^{-C} K_*. There T_{theta_i}/m_{theta_i} >~ H^{-C} T, so the integral of the product is >~ H^{-C} K_*. | OK |
+| C13 | 1873-1880 | (32) for all caps on the retained union gives int T^a >~ H^{-C} K_\*. There T_{theta_i}/m_{theta_i} >~ H^{-C} T, so the integral of the product is >~ H^{-C} K_\*. | OK |
 | C14 | 1882-1896 | (19) with r = d+1, gamma = (a-1)/d, no weights. E_i has mass one and int \|G_i\|^{2a} <= K_* for each translate. Solving for the product integral gives the power d/(a-1), and Fubini gives fixed translations: (31). | OK |
-| C15 | 1903-1911 | The E-mass is at least int \|F\|^{2a} >= K_*/2, so narrow or broad balls carry K_*/4. Narrow case: K_* <~ (sum_Q \|\|F_Q\|\|^2)^a <= max K_Q. | OK |
+| C15 | 1903-1911 | The E-mass is at least int \|F\|^{2a} >= K_\*/2, so narrow or broad balls carry K_\*/4. Narrow case: K_\* <~ (sum_Q \|\|F_Q\|\|^2)^a <= max K_Q. | OK |
 | C16 | 1911-1914 | Translations and division by sqrt(m) do not change supports. The bound with K_omega stays true, and each family has mass one. | OK |
 | C17 | 1915-1922 | \|det B\| = product of the d successive distances >= s^d. Cofactors: \|\|B^{-1}\|\| <= C s^{-d} <= 2^D for D = d j_* + C_{d,Lambda}. | OK |
 | C18 | 1939-1943 | Bandwidth in y is O(2^{-k_0}), because B^T is bounded. Bernstein and (31): X_2(k_0, 2^{k_0}) >~ H^{-C}. The determinant cancels. | OK |
 | C19 | 1945-1953 | X_{2a}(j, r) <= max K_omega/K_* <= 1: Hoelder with d+1 factors, Minkowski in L^a, kernels of mass one, determinant cancels. | OK |
-| C20 | 1955-1965 | u = max{2, 2ad/(d+1)} satisfies 1/u = beta_*/2 + (1-beta_*)/(2a) and 2a/((d+1)u) <= 1/d. 2 beta_* > 1 holds exactly for a < 1+2/d. | OK |
+| C20 | 1955-1965 | u = max{2, 2ad/(d+1)} satisfies 1/u = beta_\*/2 + (1-beta_\*)/(2a) and 2a/((d+1)u) <= 1/d. 2 beta_\* > 1 holds exactly for a < 1+2/d. | OK |
 | C21 | 1974-1979 | \|v_omega - e_i\| <= 2^D O(2^{-4D}). All determinants of unit directions are >= 1/2 for large j_*. | OK |
 | C22 | 1979-1992 | Axial bandwidth O(1/rho), see Section 2. | OK |
 | C23 | 1993-2016 | One-dimensional Bernstein, Jensen with u >= 1, convolution with w_r, average over the transverse r-disk. The density is at most C (rho/r)^d w_rho(z - y_0). The total weight is at most C (rho/r)^d A_omega, by w_rho * w_r <~ w_rho (L' > d+1). | OK |
@@ -77,9 +77,9 @@ Objections that I tried and that failed:
 | C26 | 2040-2048 | Hoelder on the ball lowers 1/d to 2a/((d+1)u), which gives the exponent a/(d+1). Integration in y_0 gives (34). The constant does not depend on j, r, rho, D, H. | OK |
 | C27 | 2051-2059 | k_i = (3*2^i+1)D, r_{i+1} = 2^{2k_i} = 2^{k_{i+1}+D}, 2^{k_i} <= r_i <= 2^{2k_i}. | OK |
 | C28 | 2059-2067 | Local L^2 step: frequencies differ by at most C 2^{D-2k_i} = C 2^{-k_{i+1}}, so each cube has boundedly many partners. | OK |
-| C29 | 2069-2075 | X_2(k_i, r_i) <~ X_2(k_{i+1}, r_{i+1})^{beta_*} X_{2a}(k_i, r_{i+1})^{1-beta_*}. | OK |
-| C30 | 2075-2087 | J steps: C_J = C^{1+beta_*+...+beta_*^{J-1}}. H appears only at the start. This is (29). | OK |
-| C31 | 1684-1722 | Deduction of Lemma 3.3. J is chosen from alpha (2 beta_*)^J nu(...) > 6C'. This is no circle, because C' does not depend on J. Fubini gives x with nu_x(4dr) <= 3*2^{-J}. The depths differ by O(1) from continuity points. Both terms of (29) tend to zero. | OK |
+| C29 | 2069-2075 | X_2(k_i, r_i) <~ X_2(k_{i+1}, r_{i+1})^{beta_\*} X_{2a}(k_i, r_{i+1})^{1-beta_\*}. | OK |
+| C30 | 2075-2087 | J steps: C_J = C^{1+beta_\*+...+beta_\*^{J-1}}. H appears only at the start. This is (29). | OK |
+| C31 | 1684-1722 | Deduction of Lemma 3.3. J is chosen from alpha (2 beta_\*)^J nu(...) > 6C'. This is no circle, because C' does not depend on J. Fubini gives x with nu_x(4dr) <= 3\*2^{-J}. The depths differ by O(1) from continuity points. Both terms of (29) tend to zero. | OK |
 
 ### 3.2 Section 3.3
 
@@ -87,7 +87,7 @@ Objections that I tried and that failed:
 |---|---|---|---|
 | C32 | 2092-2097 | Choice of q. If q < a is chosen, the case q = a is true for all fixed parameters. | OK |
 | C33 | 2098-2109 | q = a: S -> 0 at width l = s 2^{-floor(4R/5)} by (26). At h = s 2^{-R} each limit law has mass >= 1/2 on [1/2, 1]. So it is not the point mass at 0, and by Lemma 3.2 it has no atom at 0. | OK |
-| C34 | 2111-2127 | q < a, inside one s-cube scaled to size one. The terminal weights are comparable on balls of radius s/s_*. The windows give thickness s_*/s, so the case q = a can be used down to width C sqrt(s_*/s), at cost M^{o(1)}. l/s is this width up to a factor bounded above and below. | OK |
+| C34 | 2111-2127 | q < a, inside one s-cube scaled to size one. The terminal weights are comparable on balls of radius s/s_\*. The windows give thickness s_\*/s, so the case q = a can be used down to width C sqrt(s_\*/s), at cost M^{o(1)}. l/s is this width up to a factor bounded above and below. | OK |
 | C35 | 2129-2142 | (10) on each ball with masses m_v/m_w. The sum over the balls is controlled by the decay of the windows and (4). sum_v (m_v/m_w)^{1-q} m_v^q = m_w^q. Result M^{o(1)} K(M^{1-eta_0}) m_w^q, with original parameters. | OK |
 | C36 | 2143-2148 | The s-cubes lie near O(M^eta log 2M) hyperplanes. The triangle inequality costs M^{(2a-q) eta}. With (23) the integral is o(K(M)), but by (24) a part of mass bounded below has integral >= c K(M). Contradiction. | OK |
 | C37 | 2151-2156 | Order of choice: tolerance, kappa_0, subsequence, eta_0, eta, then M large. No choice depends on a later one. No atom at 0 is needed for eta_0, and S -> 0 at width l for eta. | OK |

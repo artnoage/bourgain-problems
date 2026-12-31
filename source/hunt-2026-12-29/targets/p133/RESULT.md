@@ -715,7 +715,7 @@ and $`ℋ=\frac12u'^2-\frac12u^2+\frac14u^4`$. Then ℋ′ = −u′<sup>2</sup>
 
 *(B) u<sub>β<sub>−</sub></sub> has exactly k zeros in (0,r<sub>−</sub>] and $`ℋ_{\beta_-}(r_-)<0`$;  (C) u<sub>β<sub>+</sub></sub> has at least k+1 zeros in (0,r<sub>+</sub>].*
 
-*Then for some $`\beta^*\in(\beta_-,\beta_+)`$ the function u = u<sub>β<sup>\*</sup></sub> has exactly k zeros, $`W(x)=u(|x|)\in𝒮(ℝ^2)`$ solves (BS), and with $`\kappa=(1-\frac12u(r_1)^2)^{1/2}`$*
+*Then for some $`\beta^*\in(\beta_-,\beta_+)`$ the function u = u<sub>β<sup>\*</sup></sub> has exactly k zeros, $`W(x)=u(|x|)\in𝒮(ℝ^2)`$ solves (BS), and with* $`\kappa=(1-\frac12u(r_1)^2)^{1/2}`$
 
 ```math
 0<\int_{r_1}^\infty u^2r\,dr\le u(r_1)^2\Big(\frac{r_1}{2\kappa}+\frac1{4\kappa^2}\Big).\qquad(6.2)
