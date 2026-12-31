@@ -1,0 +1,26 @@
+(A) adversarial failure probability against the bound prod (1-p)^m, m = floor((|I|-2)/eps)
+   worst case 0.000161   bound 0.000218   ok
+   worst case 0.000138   bound 0.000226   ok
+   worst case 0.000000   bound 0.000000   ok
+   worst case 0.000000   bound 0.000000   ok
+   worst case 0.010800   bound 0.013688   ok
+   worst case 0.000008   bound 0.000013   ok
+(B) LP: min over p of the larger parity class of sum_l w_l, divided by #N  (c0/20 -> rho0, beta coarse)
+   rho0=0.050 beta=1.25  #N= 5  pairs=  272  min = 0.01242   min/#N = 0.002484
+   rho0=0.050 beta=1.25  #N= 7  pairs=  511  min = 0.01564   min/#N = 0.002235
+   rho0=0.050 beta=1.25  #N= 9  pairs=  824  min = 0.01924   min/#N = 0.002137
+   rho0=0.050 beta=1.25  #N=11  pairs= 1212  min = 0.02231   min/#N = 0.002029
+   rho0=0.050 beta=1.25  #N=13  pairs= 1675  min = 0.02620   min/#N = 0.002015
+   (solver failed: scaling) 15
+   rho0=0.010 beta=1.25  #N= 5  pairs=  308  min = 0.00240   min/#N = 0.000481
+   rho0=0.010 beta=1.25  #N= 7  pairs=  562  min = 0.00316   min/#N = 0.000451
+   rho0=0.010 beta=1.25  #N= 9  pairs=  889  min = 0.00377   min/#N = 0.000419
+   rho0=0.010 beta=1.25  #N=11  pairs= 1291  min = 0.00448   min/#N = 0.000407
+   rho0=0.010 beta=1.25  #N=13  pairs= 1768  min = 0.00531   min/#N = 0.000409
+   (solver failed: scaling) 15
+   rho0=0.050 beta=1.10  #N= 5  pairs=  632  min = 0.00578   min/#N = 0.001156
+   rho0=0.050 beta=1.10  #N= 7  pairs= 1191  min = 0.00726   min/#N = 0.001038
+   rho0=0.050 beta=1.10  #N= 9  pairs= 1924  min = 0.00860   min/#N = 0.000956
+   rho0=0.050 beta=1.10  #N=11  pairs= 2831  min = 0.01003   min/#N = 0.000912
+   rho0=0.050 beta=1.10  #N=13  pairs= 3913  min = 0.01198   min/#N = 0.000922
+   (solver failed: scaling) 15

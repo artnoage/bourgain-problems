@@ -1,0 +1,20 @@
+N 2 L 4 model C : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 62 coefficients; max marks in U: 1
+N 3 L 3 model C : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 53 coefficients; max marks in U: 2
+N 3 L 4 model B : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 64 coefficients; max marks in U: 2
+N 3 L 4 model C : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 223 coefficients; max marks in U: 2
+N 4 L 3 model A : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 17 coefficients; max marks in U: 3
+N 4 L 3 model B : Lemma 3.1, (T1)-(T4), number of marks, identity 1 verified; 31 coefficients; max marks in U: 3
+seeds 0 60 {'crowded': 20509, 'free': 13644, 'selected': 25309, 'deleted': 1979, 'maxI': 162, 'selected2': 13644, 'A': 8151}
+seeds 1000 1060 {'crowded': 24276, 'free': 15604, 'selected': 28853, 'deleted': 2343, 'maxI': 214, 'selected2': 15604, 'A': 8862}
+seeds 2000 2060 {'crowded': 25627, 'free': 16844, 'selected': 31420, 'deleted': 2262, 'maxI': 189, 'selected2': 16844, 'A': 10593}
+seeds 3000 3060 {'crowded': 25184, 'free': 16257, 'selected': 30100, 'deleted': 2404, 'maxI': 173, 'selected2': 16257, 'A': 9743}
+seeds 4000 4060 {'crowded': 22944, 'free': 16522, 'selected': 30883, 'deleted': 2153, 'maxI': 189, 'selected2': 16522, 'A': 9917}
+seeds 5000 5060 {'crowded': 27854, 'free': 13378, 'selected': 24947, 'deleted': 1807, 'maxI': 215, 'selected2': 13378, 'A': 8082}
+seeds 6000 6060 {'crowded': 19751, 'free': 14695, 'selected': 27409, 'deleted': 1969, 'maxI': 146, 'selected2': 14695, 'A': 9557}
+seeds 7000 7060 {'crowded': 20308, 'free': 13646, 'selected': 25413, 'deleted': 1879, 'maxI': 194, 'selected2': 13646, 'A': 8177}
+seed 1 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.857, 1: 0.857, 2: 0.8, 3: 0.774, 4: 0.438, 5: 0.566, 6: 0.584, 7: 0.512}
+seed 2 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.75, 1: 0.857, 2: 0.8, 3: 0.828, 4: 0.525, 5: 0.762, 6: 0.525}
+seed 3 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.857, 1: 1.0, 2: 1.143, 3: 0.727, 4: 0.615, 5: 0.582, 6: 0.719}
+seed 4 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.857, 1: 1.0, 2: 0.667, 3: 0.696, 4: 0.629, 5: 0.525, 6: 0.646, 7: 0.667}
+seed 5 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.818, 1: 0.8, 2: 0.727, 3: 0.667, 4: 0.667, 5: 0.619, 6: 0.408}
+seed 6 trees checked 642 max of (#edges of step s in alpha)*2^s/|alpha|: {0: 0.75, 1: 0.857, 2: 1.043, 3: 0.774, 4: 0.545, 5: 0.756, 6: 0.711, 7: 0.502}

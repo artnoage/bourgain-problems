@@ -1,0 +1,8 @@
+Section 1: (1.1), (1.2), x_g = Y(g^-1), Lemma 1.2
+  max error 6.223e-61
+  (1.5) and A^-1 = JAJ ok
+  (1.3), q_w(g z) = q_{g^-1 w g}(z): max error 3.9827e-59
+Section 8: (8.2) under (g1),(g2),(g3) at the borderline
+  violations: 0  min/max of log(e^N Theta')/D: 24.06222 26.0
+Section 10: (10.5), (10.6) with arcs; L = |S((2I)^c)| plays the role of 1/Lambda_0
+  sup of lhs/rhs in (10.5): 0.26648   in (10.6): 0.0517781  (both must be <= 1)

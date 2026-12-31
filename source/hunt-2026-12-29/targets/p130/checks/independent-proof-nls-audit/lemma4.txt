@@ -1,0 +1,14 @@
+(2.1) max error by quadrature: 4.440892098500626e-16
+kappa_*=0.01667 power1.2  |lam-j^2|=0.0049 (2k=0.0333)  Lip g=0.0037 (<=.0625)  col/row sums |T-1|^.4: 0.208 0.208   col/row Lip(T)^.6: 1.795 1.438
+kappa_*=0.01667 power2    |lam-j^2|=0.0102 (2k=0.0333)  Lip g=0.0042 (<=.0625)  col/row sums |T-1|^.4: 0.198 0.198   col/row Lip(T)^.6: 1.796 1.438
+kappa_*=0.01667 one       |lam-j^2|=0.0137 (2k=0.0333)  Lip g=0.0068 (<=.0625)  col/row sums |T-1|^.4: 0.145 0.145   col/row Lip(T)^.6: 1.799 1.441
+kappa_*=0.01667 lac       |lam-j^2|=0.0028 (2k=0.0333)  Lip g=0.0019 (<=.0625)  col/row sums |T-1|^.4: 0.174 0.172   col/row Lip(T)^.6: 1.791 1.434
+kappa_*=0.01667 flat      |lam-j^2|=0.0008 (2k=0.0333)  Lip g=0.0011 (<=.0625)  col/row sums |T-1|^.4: 0.139 0.138   col/row Lip(T)^.6: 1.789 1.433
+kappa_*=0.001 power1.2  |lam-j^2|=0.0002 (2k=0.0020)  Lip g=0.0002 (<=.0625)  col/row sums |T-1|^.4: 0.055 0.055   col/row Lip(T)^.6: 1.788 1.431
+kappa_*=0.001 power2    |lam-j^2|=0.0006 (2k=0.0020)  Lip g=0.0002 (<=.0625)  col/row sums |T-1|^.4: 0.064 0.064   col/row Lip(T)^.6: 1.788 1.432
+kappa_*=0.001 one       |lam-j^2|=0.0010 (2k=0.0020)  Lip g=0.0005 (<=.0625)  col/row sums |T-1|^.4: 0.049 0.049   col/row Lip(T)^.6: 1.789 1.433
+kappa_*=0.001 lac       |lam-j^2|=0.0002 (2k=0.0020)  Lip g=0.0001 (<=.0625)  col/row sums |T-1|^.4: 0.041 0.040   col/row Lip(T)^.6: 1.787 1.431
+kappa_*=0.001 flat      |lam-j^2|=0.0001 (2k=0.0020)  Lip g=0.0000 (<=.0625)  col/row sums |T-1|^.4: 0.052 0.052   col/row Lip(T)^.6: 1.786 1.430
+kappa_* = 0.016666666666666666  max row sum of 4(tau+tau^t), first order: {'power1.2': 2.077, 'power2': 1.888, 'one': 1.193, 'flat': 1.56}
+kappa_* = 0.001  max row sum of 4(tau+tau^t), first order: {'power1.2': 0.674, 'power2': 0.613, 'one': 0.387, 'flat': 0.506}
+kappa_* = 0.0001  max row sum of 4(tau+tau^t), first order: {'power1.2': 0.268, 'power2': 0.244, 'one': 0.154, 'flat': 0.201}

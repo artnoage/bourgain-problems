@@ -1,0 +1,8 @@
+Step A/B: all three types available on [p*,3p*]; max |Z| = 3.39e-15   (t^{1-k0} = 9.358e-14)
+Step D from e^{-p*}: 60 halvings; max |k_b| = 56 (claim <= 101); max |log(w^-1 g)|/eta = 0.0085393 (claim <= 1/2)
+Step D across e^{-3p*}: 60 halvings; max |k_b| = 51 (claim <= 101); max |log(w^-1 g)|/eta = 0.0089458 (claim <= 1/2)
+Step C: max |Z| = 4.652e-15
+
+real	1m48.512s
+user	0m49.242s
+sys	0m0.028s

@@ -1,6 +1,6 @@
-*A second proof of the statement of P382, written by an AI agent (Grok Bot using Grok Build) that was given only the statement and did not see the proof in `papers/p382-uniform-exponential-mixing-all-moduli.pdf`. No human has checked it. The numerical tests mentioned in Section 15 are in the folder `checks`.*
+*A second proof of the statement of P382, written by an AI agent (Grok Bot using Grok Build) that was given only the statement and did not see the proof in `papers/p382-uniform-exponential-mixing-all-moduli.pdf`. Two other AI agents, who had no part in writing the text, audited it on 31 December 2026, each of them a part: Sections 0 to 5 (`AUDIT-SECOND-PROOF-1.md`; verdict: VALID WITH MINOR FIXES) and Sections 6 to 12 (`AUDIT-SECOND-PROOF-2.md`; verdict: VALID). Sections 13 to 15 (commentary and numerical checks) contain no part of the proof and were not part of the audits. Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-1.md`): three remarks were added, on the fact δ < 1 (in (Q3) of Section 0.2), on complex-valued functions (Section 0.1) and on the constant in Proposition 12.1. Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-2.md`): the use of the constants C<sub>Q</sub>, c<sub>Q</sub>, t<sub>Q</sub> is explained in Section 0.4; the other corrections of this report are contained in those of the first one. sha256 of the audited version: f5ab5ad119a08d308a5f4f0fb98deca3703d20502f90db751f4a40ed4f6ff421. No human has checked it. The numerical tests mentioned in Section 15 are in the folder `checks`.*
 
-*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
+*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. Apart from the corrections after the audits the content is unchanged.*
 
 # P382. Uniform exponential mixing in Haar form for all moduli q coprime to q<sub>0</sub>
 
@@ -24,13 +24,13 @@ Setting. G = SL<sub>2</sub>(ℝ), $`a_t=\mathrm{diag}(e^{t/2},e^{-t/2})`$. Γ < 
 \Bigl|\,e^{(1-\delta)t}\int_{\Gamma(q)\backslash G}\psi_1(ga_t)\psi_2(g)\,dg-\frac{m_q^{BR}(\psi_1)\,m_q^{BR_\ast}(\psi_2)}{m_q^{BMS}(\Gamma(q)\backslash G)}\Bigr|\le C_Q\,|G_q|\,\|\psi_1\|_{C^1}\|\psi_2\|_{C^1}\,e^{-\eta t}.\qquad(0.1)
 ```
 
-Since $`|G_q|=q^3\prod_{p\mid q}(1-p^{-2})\le q^3`$, this is the statement to be proved, with C = 3.
+Since $`|G_q|=q^3\prod_{p\mid q}(1-p^{-2})\le q^3`$, this is the statement to be proved, with C = 3. (For complex-valued functions the same holds with 4C<sub>Q</sub> instead of C<sub>Q</sub>, because the left side is bilinear before the absolute value is taken.)
 
 ### 0.2 What is quoted
 
 * **(Q1)** Bourgain–Varjú [BV, Theorem 1] (arXiv:1006.3365v1; Invent. Math. 188 (2012)): *Let S ⊂ SL<sub>d</sub>(ℤ) be finite and symmetric. Assume that S generates a subgroup 𝒢 < SL<sub>d</sub>(ℤ) which is Zariski dense in SL<sub>d</sub>. Then the Cayley graphs of π<sub>q</sub>(𝒢) with respect to π<sub>q</sub>(S) form a family of expanders, when S is fixed and q runs through the integers. Moreover, there is an integer q<sub>0</sub> such that $`\pi_q(𝒢)=\mathrm{SL}_d(ℤ/qℤ)`$ if q is prime to q<sub>0</sub>.* In [BV], x, y are joined iff y ∈ π<sub>q</sub>(S)x, and "expanders" means that $`𝖼=\min\{|\partial X|/|X|:\ 0<|X|\le|\text{vertices}|/2\}`$ is bounded away from 0, ∂X being the set of edges leaving X.
 * **(Q2)** Discrete Cheeger inequality (Dodziuk, Alon–Milman; [HLW, Theorem 2.4]): for a finite k-regular graph with adjacency matrix Adj and f orthogonal to the constants, $`\langle(k-\mathrm{Adj})f,f\rangle\ge\frac{𝖼^2}{2k}\|f\|^2`$. (For complex f apply this to the real and the imaginary part.)
-* **(Q3)** Standard facts on a non-elementary, torsion-free, convex cocompact Fuchsian group Γ̄ (Patterson, Sullivan): a conformal density of dimension δ on Λ exists; Λ is the smallest non-empty closed invariant subset of ∂ℍ<sup>2</sup>; non-trivial elements are hyperbolic with fixed points in Λ; Γ̄ acts freely and properly discontinuously on $`ℍ^2\cup(\partialℍ^2\setminus\Lambda)`$ with compact quotient.
+* **(Q3)** Standard facts on a non-elementary, torsion-free, convex cocompact Fuchsian group Γ̄ (Patterson, Sullivan): a conformal density of dimension δ on Λ exists; Λ is the smallest non-empty closed invariant subset of ∂ℍ<sup>2</sup>; non-trivial elements are hyperbolic with fixed points in Λ; Γ̄ acts freely and properly discontinuously on $`ℍ^2\cup(\partialℍ^2\setminus\Lambda)`$ with compact quotient; moreover 0 < δ ≤ 1, and δ < 1 if Γ̄\\ℍ<sup>2</sup> has infinite area. (This is the case for our Γ: a subgroup of finite index in SL<sub>2</sub>(ℤ) contains a matrix (1,n; 0,1) with n ≥ 1, which is not hyperbolic; so Γ has infinite index in SL<sub>2</sub>(ℤ).)
 * **(Q4)** Kato's analytic perturbation theory of an isolated simple eigenvalue.
 * **(Q5)** A compact connected orientable surface with non-empty boundary is a closed disc with finitely many 1-handles attached.
 * **(Q6)** Elementary textbook facts: maps from simply connected (locally path connected) spaces lift to coverings; a simple arc in the closed disc that joins two different boundary points and is otherwise in the interior separates the disc into two components; (1,1; 0,1) and (1,0; 1,1) generate SL<sub>2</sub>(ℤ), and $`\mathrm{SL}_2(ℤ)\to\mathrm{SL}_2(ℤ/qℤ)`$ is onto; subgroups of free groups are free, and commuting elements of a free group are powers of a common element; proper algebraic subgroups of SL<sub>2</sub> are virtually solvable.
@@ -50,7 +50,7 @@ Everything else is proved here. Not used: Markov sections, ℓ<sup>2</sup>-flatt
 
 ### 0.4 Constants
 
-A constant is **admissible** if it depends only on Γ (including choices made once for all in terms of Γ). C, c > 0 denote admissible constants that may change from line to line; numbered constants are fixed. Constants that depend also on the compact set Q are written C<sub>Q</sub>, c<sub>Q</sub>. No constant depends on q, on a representation or its dimension, on t, on ψ<sub>1</sub>, ψ<sub>2</sub>, or on s = σ+ib; every such dependence is displayed. A list is in Section 11. (The letter η denotes the exponent in (0.1) and, in Sections 8–12, also a point of I; no confusion will arise.)
+A constant is **admissible** if it depends only on Γ (including choices made once for all in terms of Γ). C, c > 0 denote admissible constants that may change from line to line; numbered constants are fixed. Constants that depend also on the compact set Q are written C<sub>Q</sub>, c<sub>Q</sub>; C<sub>Q</sub> may change from line to line, c<sub>Q</sub> is fixed in Lemma 9.2, and t<sub>Q</sub> is increased in Section 12. No constant depends on q, on a representation or its dimension, on t, on ψ<sub>1</sub>, ψ<sub>2</sub>, or on s = σ+ib; every such dependence is displayed. A list is in Section 11. (The letter η denotes the exponent in (0.1) and, in Sections 8–12, also a point of I; no confusion will arise.)
 
 ### 0.5 Coordinates, measures, norms
 
@@ -687,6 +687,8 @@ Apart from exact identities ($`[\Gamma:\Gamma(q)]=|G_q|`$, $`m_q^{BMS}(\Gamma(q)
 ```math
 \Bigl|\int_{\Gamma(q)\backslash G}\psi_1(ga_t)\psi_2(g)\,dm_q^{BMS}(g)-\frac{m_q^{BMS}(\psi_1)m_q^{BMS}(\psi_2)}{m_q^{BMS}(\Gamma(q)\backslash G)}\Bigr|\le C_Q|G_q|\|\psi_1\|_{C^1}\|\psi_2\|_{C^1}e^{-\eta t}.
 ```
+
+Here C<sub>Q</sub> can be replaced by a constant that depends only on Γ, as in [OW, Theorem 1.5]: m<sub>q</sub><sup>BMS</sup> is carried by the preimage of the set of all Γg with g<sup>+</sup>, g<sup>−</sup> ∈ Λ, which is compact and a<sub>t</sub>-invariant. So the left side does not change if ψ<sub>1</sub> and ψ<sub>2</sub> are multiplied by a fixed function in C<sub>c</sub><sup>∞</sup>(Γ\\G) that equals 1 on this set, and the C<sup>1</sup> norms grow at most by a constant factor.
 
 *Proof.* Sections 1–8, 9.1, 9.2 and Lemma 9.2 are unchanged (m̃<sup>BMS</sup> replaces dg in (9.3)); in particular F<sub>t</sub>(e) = 0 for t ≥ t<sub>Q</sub>. At fixed x = g<sup>+</sup>, y = g<sup>−</sup> we have $`ds=2\,dc/|c|=2\,dd/|d|`$, so $`d\tilde m^{BMS}=2|x-y|^{-2\delta}d\mu(x)d\mu(y)\frac{dc}{|c|}`$ on G. Let t ≥ t<sub>Q</sub>, w ≠ e, and put ξ = w∞, η = w<sup>−1</sup>∞, $`D=-e^{-t/2}c_w/c`$, k = wga<sub>t</sub>. Use the variable x′ = k<sup>+</sup> = wx ∈ Λ; by (0.4), (2.1) $`d\mu(x)=|c_w|^{-2\delta}|x'-\xi|^{-2\delta}d\mu(x')`$. So
 ```math

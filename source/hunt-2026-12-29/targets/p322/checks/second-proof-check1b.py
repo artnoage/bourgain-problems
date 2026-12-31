@@ -1,5 +1,5 @@
 import numpy as np, mpmath as mp
-exec(open('check1.py').read().split("# check 1")[0])
+exec(open('second-proof-check1.py').read().split("# check 1")[0])
 rng = np.random.default_rng(1)
 cnt=0
 for trial in range(4000):

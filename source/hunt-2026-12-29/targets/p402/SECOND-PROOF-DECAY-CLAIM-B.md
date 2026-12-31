@@ -1,18 +1,18 @@
-*Written on 30 December 2026 by the AI agent that wrote `SECOND-PROOF-DECAY.md`: another proof of Claim B there, without oscillatory integrals. The coordinating AI agent read it and found no gap. No human has checked it. sha256 of the original file: f63a2d855a3de2c7ca681a6a9d4ba9834e8144b6434c72366c448a000a38985f.*
+*Written on 30 December 2026 by the AI agent that wrote `SECOND-PROOF-DECAY.md`: another proof of Claim B there, without oscillatory integrals. The coordinating AI agent read it and found no gap. Another AI agent, who had no part in writing the text, audited it together with `SECOND-PROOF-DECAY.md` on 31 December 2026 (`AUDIT-SECOND-PROOF-DECAY.md`; verdict: proof VALID, statement VALID WITH MINOR FIXES). Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-DECAY.md`): the constant C in the statement depends on μ, too; it is said for which groups Lemma 6.3 of the main file is used; a reference to O. Khalil was added. sha256 of the audited version: 1ae023b97ff9b2212ee205484596f5ce36aeb20cf11829e39c78df3ee8dd5bc3. No human has checked it. sha256 of the original file: f63a2d855a3de2c7ca681a6a9d4ba9834e8144b6434c72366c448a000a38985f.*
 
-*Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
+*Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. Apart from the corrections after the audit the content is unchanged.*
 
 # A second proof of Claim B (exponent (δ−1)/(δ+7), without oscillatory integrals)
 
-This file supplements `SECOND-PROOF-DECAY.md` (called RESULT.md below) and is not needed there. Notation, normalisation (1.6) and Lemmas 1.1-1.5 are those of
-RESULT.md, Section 1; the chain lemma is Lemma 6.3 there (with (6.2), (6.3)); it is proved in RESULT.md, 6.4, and does not use anything else.
+This file supplements `SECOND-PROOF-DECAY.md` (called the main file below) and is not needed there. Notation, normalisation (1.6) and Lemmas 1.1-1.5 are those of
+the main file, Section 1; the chain lemma is Lemma 6.3 there (with (6.2), (6.3)); it is proved in the main file, 6.4, for every $`\Gamma`$ as in Section 0 there: the proof uses only Section 1 and (6.2), (6.3), not the assumption (6.1) made in 6.3-6.7.
 
 **Statement.** Let $`1<\delta<2`$ and let $`\Gamma`$ be convex cocompact with $`\delta_\Gamma=\delta`$, $`\infty\notin\Lambda`$. Then the left side of (0.1) is at most
-$`C\,T^{-(\delta-1)/(\delta+7)}(\log(2+T))^{1/4}`$, with $`C`$ depending on $`\Gamma,U,c_1`$ only.
+$`C\,T^{-(\delta-1)/(\delta+7)}(\log(2+T))^{1/4}`$, with $`C`$ depending on $`\Gamma,\mu,U,c_1`$ only.
 
 **Idea.** The phase of the decomposed integral is $`N\,\mathrm{Re}(\beta_{xx'}u)`$, where $`u`$ is the (blown up) position in the limit set and
 $`\beta_{xx'}`$ the derivative of $`\gamma_x\gamma_{x'}`$. For most $`x`$ the numbers $`\beta_{xx'}`$ have $`L^2`$-dimension $`\delta`$, and
-$`\delta+\delta>2`$ implies decay.
+$`\delta+\delta>2`$ implies decay. (O. Khalil, arXiv:2404.09424v2, Section 1.1, describes this strategy in $`ℝ^d`$ for measures of dimension greater than $`d/2`$.)
 
 Let $`1<\delta<2`$. Let $`N`$ be large and put
 ```math

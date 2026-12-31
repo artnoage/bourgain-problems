@@ -1,0 +1,6 @@
+step nu=0: terms in F 36, E1 1, E2 0; Lemma 3.1 (I1) violations 0, (I2) violations 0  [5.6s]
+step nu=1: terms in F 430, E1 4, E2 8; Lemma 3.1 (I1) violations 0, (I2) violations 0  [22.0s]
+step nu=2: terms in F 1358, E1 4, E2 4; Lemma 3.1 (I1) violations 0, (I2) violations 0  [23.5s]
+identity 1 of Prop 3.5 for z and zbar, all orders <= 5 : violations 0
+Birkhoff test: d h_n/dI_j at I=a^2 with v=omega+U : nonzero values 0 of 10   [25.3s]
+U_n nonzero: [[0, 1, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1]]

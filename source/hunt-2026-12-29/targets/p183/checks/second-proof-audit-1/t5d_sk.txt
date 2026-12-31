@@ -1,0 +1,6 @@
+t=exp(-300), p*=7200, prec=29719 bits
+p=   7205.0 b=e  log10(length)=12.78  log(delta)=-286.1
+p=   7205.0 b=f  log10(length)=12.78  log(delta)=-573.5
+p=   7205.0 b=h  log10(length)=17.89  log(delta)=-274.6
+Step D: q=7260 steps=95 (<=2q) log10(length)=19.63 worst ratio |log(w^-1 g)|/eta=0.0086
+Step D: q=7230 steps=51 (<=2q) log10(length)=19.80 worst ratio |log(w^-1 g)|/eta=0.0087

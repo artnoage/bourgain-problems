@@ -1,0 +1,6 @@
+kappa_*=0.0003 N=8: |gamma|_1=0.0268 (<=.08)  O-part/|gamma|_1^2=1.08  R-part=0.0017   min j^2 gamma_j/c2=1.070
+kappa_*=0.0003 N=12: |gamma|_1=0.0280 (<=.08)  O-part/|gamma|_1^2=1.25  R-part=0.0023   min j^2 gamma_j/c2=1.067
+kappa_*=0.0003 N=16: |gamma|_1=0.0287 (<=.08)  O-part/|gamma|_1^2=1.32  R-part=0.0028   min j^2 gamma_j/c2=1.065
+kappa_*=0.0003 N=20: |gamma|_1=0.0291 (<=.08)  O-part/|gamma|_1^2=1.38  R-part=0.0031   min j^2 gamma_j/c2=1.063
+sup_b sum_{a=b(2)} |a^2-b^2|^{-2/3} = (np.float64(1.25263387921372), 3)   |..|^{-3/2}: (np.float64(0.06806058455323985), 3)   sum |..|^{-3/5}: (np.float64(2.247537663692617), 3)
+contraction factors at kappa_*=1/60: l^{2/5}: 0.4570329138340556  l^{3/5}: 0.09387814509036481   sum xhat^p <= 0.6360759713124147  |x|_1 <= 0.00631578947368421

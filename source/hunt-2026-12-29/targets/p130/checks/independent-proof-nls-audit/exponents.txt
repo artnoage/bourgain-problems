@@ -1,0 +1,43 @@
+--- (5.2) as hypotheses; S-size: 0
+--- (5.8)
+ok   a <= 2^{-.45H} lhs (-0.45, 0.0) rhs (-0.45, 0.0) margin at H=H0: 0.0
+ok   |F0|' first lhs (-0.05, 0.0) rhs (-0.05, 0.0) margin at H=H0: 0.0
+ok   |F0|' second lhs (-0.075, 0.0) rhs (-0.05, 0.0) margin at H=H0: 0.025
+--- (5.9)
+ok   Y' : s' a^beta lhs (-0.115, 0.0) rhs (-0.05, 0.0) margin at H=H0: 0.065
+ok   F1' first lhs (0.55, 0.0) rhs (0.55, 0.0) margin at H=H0: 0.0
+ok   F1' second lhs (0.525, 0.0) rhs (0.55, 0.0) margin at H=H0: 0.025
+ok   b<=... lhs (-0.05, -0.4) rhs (-0.05, -0.4) margin at H=H0: 0.0
+table sizes E0,E1,F0,F1: -1.275 -0.675 -0.675 -0.075
+ok   P0W largest exponent -0.725 ('E0', "root'", 1) claimed -0.725
+ok   P1W largest exponent -0.125 ('E1/Y', "root'", 1) claimed -0.125
+ok   P2W+P2{S,F} largest exponent 0.55 ('S', "F1'", 1) claimed 0.55
+--- omega:
+ok   s a lhs (-0.45, 0.0) rhs (-0.448, 0.0) margin at H=H0: 0.002
+ok   2^{pH}(A+D)^2 lhs (-0.5, 0.0) rhs (-0.448, 0.0) margin at H=H0: 0.052
+--- Section 6: |mu|^p = 2^{-.9H0}
+ok   s2^{pH}A_n vs B_n-threshold lhs (-0.45, -0.95) rhs (-0.45, -0.45) margin at H=H0: 0.5
+ok   A_n <= 2^{-.85H} lhs (-0.85, -0.05) rhs (-0.85, 0.0) margin at H=H0: 0.05
+ok   D_n <= 2^{-.45H} lhs (-0.45, -0.45) rhs (-0.45, 0.0) margin at H=H0: 0.45
+ok   2^{pH}A_n lhs (-0.45, -0.05) rhs (-0.05, -0.4) margin at H=H0: 0.05
+ok   2^{pH}D_n lhs (-0.05, -0.45) rhs (-0.05, -0.4) margin at H=H0: 0.05
+ok   A'_0 lhs (0.0, -1.35) rhs (0.0, -0.65) margin at H=H0: 0.7
+ok   B'_0 lhs (0.0, -1.35) rhs (0.0, -0.05) margin at H=H0: 1.3
+Lemma 9 factors, alpha=21/20: 1-1/alpha = 0.047619047619047616  h_{n-1}/H_n <= 0.9524761904761905
+ok   Class III: Lambda_n^{1}*2^{-H}*max(Lambda^K,2^{h_{n-1}}) lhs (-0.04742380952380952, 0.0) rhs (-0.047, 0.0) margin at H=H0: 0.0004238095238095238
+ok   Class II lhs (-0.047619047619047616, 0.0) rhs (-0.046, 0.0) margin at H=H0: 0.0016190476190476191
+ok   Class III lhs (-0.047, 0.0) rhs (-0.046, 0.0) margin at H=H0: 0.001
+--- expectations
+sum_{i<n}H_i =  20 (H_n-H_0)
+rate A: 0.91  rate of 2^{pH}A: 0.51
+ok   induction B lhs (-0.045, 0.0) rhs (-0.025, 0.0) margin at H=H0: 0.02
+Markov A,B: 0.06 0.05
+ok   A' : .046+.65 vs .65*alpha lhs (-0.696, 0.0) rhs (-0.6825, 0.0) margin at H=H0: 0.0135
+ok   A' second lhs (-0.72, 0.0) rhs (-0.6825, 0.0) margin at H=H0: 0.0375
+ok   B' : .095 vs .05*alpha lhs (-0.095, 0.0) rhs (-0.0525, 0.0) margin at H=H0: 0.0425
+ok   B' second lhs (-0.12, 0.0) rhs (-0.0525, 0.0) margin at H=H0: 0.0675
+S' : 0.588 >=0.56, .555
+ok   Lemma 12: -1.12H + h_{n-1} lhs (-1.12, 0.0) rhs (-0.9524761904761905, 0.0) margin at H=H0: 0.16752380952380952
+total probability exponent in |mu|: 0.0011111111111111111 >= 0.001: True
+sum e_n exponent: 1.1225 >= 1.12; |mu|^{2/5} = 2^{-.9H0}
+ALL OK

@@ -4,7 +4,7 @@
 
 # P183, core theorem: referee report
 
-Slug `p183-audit-core`, 30 December 2026. Written by an AI model (Claude Opus). No human has checked this report.
+30 December 2026. Written by an AI model (Claude Opus). No human has checked this report.
 
 **Object.** `NOTE-1-MAIN-PROOF.md`, 355 lines, sha256 `257282131a6390e6aeb51eb83ffaeac206325472d5eccbf498bc85fcde82df7e`.
 

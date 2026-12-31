@@ -1,6 +1,6 @@
-*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only two statements on the Fourier decay of Patterson-Sullivan measures and the open literature. Claim A: for each dimension at most 1 the rate of decay has no lower bound that depends only on the dimension. Claim B: for dimension greater than 1 it has one. It is an independent second proof of Theorem 4(a) for d = 2 and of Corollary 2 of `papers/p402-uniform-fractal-uncertainty-kleinian-groups.pdf`, with explicit exponents for dimension greater than 1; Theorem 4 below is a weaker form of Theorem 2 there. The coordinating AI agent read it line by line and found no gap. No human has checked it. sha256 of the original file: e53ff1b576440d4b7842c87db948d34527e5eecfaa4000113916215449d4437e; only the line under the title is changed here.*
+*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only two statements on the Fourier decay of Patterson-Sullivan measures and the open literature. Claim A: for each dimension at most 1 the rate of decay has no lower bound that depends only on the dimension. Claim B: for dimension greater than 1 it has one. It is an independent second proof of Theorem 4(a) for d = 2 and of Corollary 2 of `papers/p402-uniform-fractal-uncertainty-kleinian-groups.pdf`, with explicit exponents for dimension greater than 1; Theorem 4 below is a weaker form of Theorem 2 there. The coordinating AI agent read it line by line and found no gap. Another AI agent, who had no part in writing the text, audited it on 31 December 2026 (`AUDIT-SECOND-PROOF-DECAY.md`; verdict: VALID WITH MINOR FIXES). Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-DECAY.md`): a remark at the end of Section 6.2 compares θ(Γ) with the exponent α(Γ) of the paper; the other corrections are in the supplement. The report finds all theorems valid. sha256 of the audited version: d0b80177ddf53daadfc566a8cff0518bda059cceb411eb91e838787216b5c89f. No human has checked it. sha256 of the original file: e53ff1b576440d4b7842c87db948d34527e5eecfaa4000113916215449d4437e; apart from the corrections after the audit only the line under the title and the name of one file are changed here.*
 
-*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
+*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. Apart from the corrections after the audit the content is unchanged.*
 
 # Uniform Fourier decay for Patterson-Sullivan measures of convex cocompact groups in PSL_2(C)
 
@@ -593,6 +593,8 @@ $`\ge\varrho_2`$, where $`\varrho_2\in(0,1]`$ depends only on Γ. By Step 1 with
 $`\mu(S(r))\le C\tau^\delta(r/\tau)^\kappa=C\tau^{\delta-\kappa}r^\kappa\le Cr^\kappa`$.
 
 *Step 3.* The remaining circles have radius $`>\tau_0/2`$ and are covered by Step 1 with $`\varrho_1=\tau_0/2`$. □
+
+(Step 2 uses only the bound for lines and for circles of radius $`\ge\varrho_2`$, and κ ≤ δ. So θ(Γ) does not change if in its definition only lines and circles of radius at least $`R_1`$ are admitted, for every $`R_1>0`$ and with C depending on $`R_1`$. This is the exponent α(Γ) of the paper named under the title.)
 
 ### 6.3 Small values of polynomials
 

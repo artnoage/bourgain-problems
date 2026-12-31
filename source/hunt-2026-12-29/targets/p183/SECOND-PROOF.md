@@ -1,6 +1,6 @@
-*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only the statement, the open literature and the public repository as it was before the paper on this problem was added to it. It is an independent second proof of the theorems of `papers/p183-lipschitz-density-of-states-anderson-bernoulli.pdf`, by a different and shorter route, and it gives a density in L^p for every finite p. The coordinating agent read it line by line and found no gap. No human has checked it. sha256 of the original file: a1af1f3e8e2811d67067849595a3090e43ea5f5276cdd58fc8d43600755cab8a; only names of files are changed here.*
+*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only the statement, the open literature and the public repository as it was before the paper on this problem was added to it. It is an independent second proof of the theorems of `papers/p183-lipschitz-density-of-states-anderson-bernoulli.pdf`, by a shorter route (the overall plan is the same, the main steps are different), and for every finite p it gives a density in L^p if |λ| is small in terms of p (for the exponents 2400 and 4800 of the paper see the remark at the end of Section 11). The coordinating agent read it line by line and found no gap. Two other AI agents, who had no part in writing the text, audited it on 31 December 2026, each of them a part: Sections 0 to 6 (`AUDIT-SECOND-PROOF-1.md`; verdict: VALID WITH MINOR FIXES) and Sections 7 to 14 (`AUDIT-SECOND-PROOF-2.md`; verdict: VALID WITH MINOR FIXES). Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-1.md`): two standard facts were added to the list at the end of Section 14. The finding on the exponents 2400 and 4800 of the paper is answered by the remark at the end of Section 11, which comes from the second report. Corrected on 31 December 2026 after the audit (`AUDIT-SECOND-PROOF-2.md`): a remark on the exponents 2400 and 4800 of the paper was added at the end of Section 11 (it was written by the auditor), the second sentence here and Section 13 say for which λ the bounds in L^p hold, a fraction in Section 9.1 is written without ambiguity, and Section 9.3 gives the reason for the number of trials. sha256 of the audited version: c39fb6ac7a25fbb9189514b3e19996e0f80b7978a7b0f7c83b629edbb3a3e593. No human has checked it. sha256 of the original file: a1af1f3e8e2811d67067849595a3090e43ea5f5276cdd58fc8d43600755cab8a; apart from the corrections after the audits only names of files are changed here.*
 
-*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
+*Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. Apart from the corrections after the audits the content is unchanged.*
 
 # The integrated density of states of the Anderson–Bernoulli model is Lipschitz, and C¹, at small coupling
 
@@ -529,7 +529,7 @@ n and s depend on the remaining distance through a deterministic schedule.
 
 Put $`\beta_0=1+\frac1{22020}`$ and
 ```math
-𝒩=\{2^j:\ N^{1/6}\le2^j\le(N/50\Gamma)^{1/3}\},
+𝒩=\{2^j:\ N^{1/6}\le2^j\le(N/(50\Gamma))^{1/3}\},
 ```
 with Γ from Proposition 3.3. For n ∈ 𝒩 let S<sub>n</sub> be the (finite) support of μ<sup>n</sup> and $`R_n=\max_{V\in S_n}\|V\|`$; by Lemma 1.1, $`R_n^2\le\lambda^{-1}e^{14\sqrt\lambda n}`$. Let
 ```math
@@ -592,7 +592,7 @@ for small λ, because $`D_i(n)\ge cn`$.
 Let T be the number of letters read at the end. T is a stopping time and it is finite almost surely, because u(W<sub>n</sub>) → ∞ almost surely.
 
 *Failure is unlikely.* A single letter changes t by at most $`2<0.2D^{(k)}`$, so it cannot jump over ℐ<sub>k</sub>; a trial changes t by at most $`\varepsilon_{n_k}\le10^{-3}D^{(k)}`$. Phase k−1 ends with $`t\ge\minℐ_{k-1}-\varepsilon_{n_{k-1}}>s^{(k-1)}>\maxℐ_k`$; so phase k begins above ℐ<sub>k</sub> (also for k = 1). To pass from
-above ℐ<sub>k</sub> to below ℐ<sub>k</sub>, t must decrease through an interval of length at least $`0.2D^{(k)}-2`$ by trials alone. So without success at least
+above ℐ<sub>k</sub> to below ℐ<sub>k</sub>, t must decrease through an interval of length at least $`0.2D^{(k)}-2`$ by trials alone (after the last moment at which t is above ℐ<sub>k</sub>, one letter lowers t by at most 2, and then only trials follow). So without success at least
 ```math
 m_k=\Big\lfloor\frac{0.2D^{(k)}-2}{\varepsilon_{n_k}}\Big\rfloor\ge\frac{0.1D^{(k)}}{\varepsilon_{n_k}}\ge c\,\lambda^{-c_2/12}\,\frac{s^{(k)}}{n_k}
 ```
@@ -721,6 +721,13 @@ We record for later use (with p = 10, $`P_0=P_0(10)`$): for all small λ, all |E
 \|f_{\lambda,E}-f_{\lambda,E}*K_m\|_{L^1(X)}\le\sum_{k>m}k^{-P_0},\qquad\|f_{\lambda,E}\|_{L^3(X)}\le C\Lambda .\qquad(11.2)
 ```
 
+**Remark (exponents; added on 31 December 2026 after the audit).** Take p = 10 and write f = f<sub>λ,E</sub>, so $`f_0=f*K_{N_0}`$. By (11.2) with m = N<sub>0</sub> and the bound for $`\sum_{k>N_0}k^{-P_0}`$ in the proof of the Claim, $`\|f-f_0\|_1\le\varepsilon`$. Here $`\varepsilon\le\Lambda_0^{-40}`$, because $`2000\,\varepsilon\le(3s)^{-20}`$ and $`3s\ge\Lambda_0^2`$.
+The bound for $`\int f^{p'}dx`$ in the proof of Theorem 1, with p′ = 3 and p′ = 5, gives $`\|f\|_3\le C\Lambda^{2/3}`$ and $`\|f\|_5\le C\Lambda^{4/5}`$, and f<sub>0</sub> satisfies the same bounds. As $`\Lambda=\Lambda_0^3/\lambda`$ and C<sub>0</sub> = 2410, for small λ
+```math
+\|f-f_0\|_2\le\|f-f_0\|_1^{1/4}\|f-f_0\|_3^{3/4}\le C\Lambda_0^{-10}\Lambda^{1/2}\le1,\qquad\|f-f_0\|_4\le\|f-f_0\|_1^{1/16}\|f-f_0\|_5^{15/16}\le C\Lambda_0^{-5/2}\Lambda^{3/4}\le1 .
+```
+Since $`0\le f_0\le C_7\Lambda_0`$ and $`\int f_0=1`$, we get $`\|f\|_2\le(C_7\Lambda_0)^{1/2}+1\le\lambda^{-1206}`$ and $`\|f\|_4\le(C_7\Lambda_0)^{3/4}+1\le\lambda^{-1808}`$ for all small λ and all |E| ≤ 2+2λ. So $`C'(\lambda)\le\lambda^{-2412}`$ in Theorem 2(a).
+
 ## 12. The integrated density of states; proof of Theorem 2
 
 Let H<sub>[1,L]</sub> be the restriction of H<sub>λ</sub> to {1,…,L} with Dirichlet conditions, and $`N(E)=\lim_{L\to\infty}\frac1L𝐄\,\#\{\text{eigenvalues of }H_{[1,L]}\text{ smaller than }E\}`$. This is the usual integrated density of states
@@ -770,7 +777,7 @@ and n is continuous on $`(-2-2\lambda,2+2\lambda)`$ for the same reason. So N is
 ## 13. What this does and does not settle; what is due to others; delicate steps
 
 **Settled, if the proof is correct.** The Claim (i)–(iii) of problem P183 for every real λ with $`0<|\lambda|\le\lambda_0`$ and all energies, including E = 0 and the band edges, with constants polynomial in 1/|λ|:
-$`\|f_{\lambda,E}\|_{L^p}\le C_p|\lambda|^{-C_2}`$, $`|N(E)-N(E')|\le C|\lambda|^{-C_2}|E-E'|`$, C<sub>2</sub> absolute (and very large). λ<sub>0</sub> is absolute but extremely small.
+$`\|f_{\lambda,E}\|_{L^p}\le C_p|\lambda|^{-C_2}`$ (for finite p, $`|\lambda|\le\lambda(p)`$ and $`|E|\le2+2|\lambda|`$), $`|N(E)-N(E')|\le C|\lambda|^{-C_2}|E-E'|`$, C<sub>2</sub> absolute (and very large). λ<sub>0</sub> is absolute but extremely small.
 
 **Not settled.** (1) N<sub>λ</sub> ∈ C<sup>k</sup>, k ≥ 2, or Hölder continuity of N<sub>λ</sub>′ (the conjecture that N<sub>λ</sub> becomes arbitrarily smooth as λ → 0): only $`\|\kappa_N*\nu\|_1\le N^{-P(\lambda)}`$ with P(λ) → ∞ is proved, which is
 decay in the logarithm of the frequency. (2) Boundedness of f<sub>λ,E</sub>. (3) A spectral gap at all high frequencies; only the stationary measure is controlled. (4) Realistic values of λ.
@@ -813,4 +820,4 @@ Nothing else in the shared store of the project was opened. (At the start I list
 
 Of the archive [H] I also read the README. The papers arXiv:1506.06385, arXiv:1610.02641, arXiv:2612.37168, arXiv:0906.4377 and the other papers of the archive were downloaded, but not read and not used.
 
-Standard facts used without reference: the singular value decomposition, Vitali's covering lemma, the differentiation theorem for measures on the line, van der Corput's lemma, the inertia formula for Schur complements, elementary algebraic number theory.
+Standard facts used without reference: the singular value decomposition, Vitali's covering lemma, the differentiation theorem for measures on the line, van der Corput's lemma, the inertia formula for Schur complements, elementary algebraic number theory, the Baker–Campbell–Hausdorff formula near 0 (Section 4.1), Haar measure and Young's inequality on the unimodular group SL₂(𝐑) (Section 4.2).
