@@ -212,7 +212,7 @@ For projections with a w\*-closed kernel which is invariant under a nonconstant 
 *Not settled.*
 
 * The conjecture itself, and the missing implication after Theorem 6 (if the A_k do not factor uniformly through X, then X is a script-L_∞-space).
-* Projections of norm one which are neither w\*-continuous nor satisfy P1 = 1. For these projections other ranges occur. Let x_1, x_2 ∈ K lie over the points 1 and −1 of T. Then Pf = f(x_1)((1+z)/2)² + f(x_2)((1−z)/2)² is a projection of norm one, because |1+z|²+|1−z|² ≤ 4 in D, and its range is isometric to l^∞ of dimension 2. In a similar way l^∞ itself occurs (`AUDIT-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS-A.md`, Section 3(e), example 5).
+* Projections of norm one which are neither w\*-continuous nor satisfy P1 = 1. For these projections other ranges occur. Let x_1, x_2 ∈ K lie over the points 1 and −1 of T. Then Pf = f(x_1)((1+z)/2)² + f(x_2)((1−z)/2)² is a projection of norm one, because |1+z|²+|1−z|² ≤ 4 in D, and its range is isometric to l^∞ of dimension 2. In a similar way l^∞ itself occurs (`AUDIT-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS-A.md`, Section 3(e), example 5). (Added on 31 December 2026: Bourgain's dichotomy holds for these projections, too; see Theorem 14 of the third note, `NOTE-ALL-NORM-ONE-PROJECTIONS.md`.)
 * Complemented X with ψX ⊂ X where ψ does not charge the outer boundary. By Example 4.4 and by Example 3.2 of the first note, X ≅ l^∞ can occur; X ≅ H^∞ occurs for every ψ (X = H^∞). A dichotomy is not proved.
 * Kernels invariant under an inner function which is not a finite Blaschke product. Theorem 11(a) gives a sufficient condition for PH^∞ ≅ H^∞. By Proposition 12 the full question contains the question for all spaces (⊕E_j)\_∞, which I cannot answer.
 
