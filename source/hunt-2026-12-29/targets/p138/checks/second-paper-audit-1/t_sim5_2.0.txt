@@ -1,0 +1,12 @@
+f=y+y^2   lam0=2.0 T=      40: max|dI|/a median 0.0264 90% 0.0732 fraction>1/4 0.016; sup|dE| median 0.0245 90% 0.1058
+f=y+y^2   lam0=2.0 T=     403: max|dI|/a median 0.0375 90% 0.0965 fraction>1/4 0.016; sup|dE| median 0.0362 90% 0.1115
+f=y+y^2   lam0=2.0 T=    4034: max|dI|/a median 0.0490 90% 0.1505 fraction>1/4 0.031; sup|dE| median 0.0425 90% 0.1121
+   mass err 2e-08 (106s)
+f=-y+y^2  lam0=2.0 T=      40: max|dI|/a median 0.0246 90% 0.0575 fraction>1/4 0.016; sup|dE| median 0.0254 90% 0.0897
+f=-y+y^2  lam0=2.0 T=     403: max|dI|/a median 0.0341 90% 0.0856 fraction>1/4 0.016; sup|dE| median 0.0390 90% 0.0932
+f=-y+y^2  lam0=2.0 T=    4034: max|dI|/a median 0.0538 90% 0.1490 fraction>1/4 0.062; sup|dE| median 0.0413 90% 0.0986
+   mass err 1e-08 (115s)
+f=y       lam0=2.0 T=      40: max|dI|/a median 0.0251 90% 0.0630 fraction>1/4 0.000; sup|dE| median 0.0216 90% 0.0926
+f=y       lam0=2.0 T=     403: max|dI|/a median 0.0259 90% 0.0709 fraction>1/4 0.000; sup|dE| median 0.0260 90% 0.0997
+f=y       lam0=2.0 T=    4034: max|dI|/a median 0.0286 90% 0.0761 fraction>1/4 0.000; sup|dE| median 0.0277 90% 0.1000
+   mass err 2e-08 (99s)

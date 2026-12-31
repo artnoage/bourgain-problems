@@ -1,0 +1,6 @@
+theta=1/100 bits=10200 cases {'three': 155, 'threeborder': 56, 'threeclose': 52, 'opp2': 46, 'same2': 50, 'same3': 39} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.01 ( opp2 ), min |k.n^2|/X = 2.0
+theta=1/100 bits=14000 cases {'three': 107, 'threeclose': 40, 'threeborder': 42, 'same3': 40, 'opp2': 40, 'same2': 29} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.01 ( opp2 ), min |k.n^2|/X = 2.0
+theta=1/100 bits=20000 cases {'three': 76, 'threeclose': 32, 'opp2': 20, 'same3': 21, 'same2': 26, 'threeborder': 24} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.01 ( opp2 ), min |k.n^2|/X = 2.0
+theta=1/10 bits=2000 cases {'threeclose': 92, 'three': 333, 'opp2': 81, 'same3': 105, 'same2': 95, 'threeborder': 94} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.1 ( opp2 ), min |k.n^2|/X = 2.0
+theta=1/5 bits=1200 cases {'same2': 173, 'opp2': 180, 'threeclose': 195, 'threeborder': 205, 'three': 563, 'same3': 178} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.2 ( opp2 ), min |k.n^2|/X = 2.0
+theta=1/3 bits=600 cases {'same3': 225, 'opp2': 240, 'threeborder': 290, 'same2': 240, 'three': 756, 'threeclose': 241} max of |sum k_n/a_n| a_X <X>^{2-theta}/|k.n^2| = 0.333333 ( opp2 ), min |k.n^2|/X = 2.0

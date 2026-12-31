@@ -1,0 +1,1307 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,array,longtable}
+\usepackage{microtype}
+\usepackage[hmargin=1in,vmargin=0.78in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={An invariant measure on smooth functions for the nonlinear Schroedinger equation on the circle: a proof without invariant tori},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{remarks}{Remarks}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=2em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\NN}{\mathbb{N}_0}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\la}{\lambda}
+\newcommand{\La}{\Lambda}
+\newcommand{\sg}{\sigma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\Babs}[1]{\Bigl\lvert#1\Bigr\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\jap}[1]{\langle#1\rangle}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ee}{\mathbf{e}}
+\newcommand{\dir}{\mathsf{d}}
+\newcommand{\pp}{\mathfrak{p}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\bad}{\mathfrak{B}}
+\newcommand{\In}{\mathrm{In}}
+\newcommand{\DD}{\mathbf{D}}
+\newcommand{\Xh}{\hat X}
+\newcommand{\vs}{\varsigma}
+\newcommand{\vp}{\varpi}
+\newcommand{\PP}{\mathbf{P}}
+\newcommand{\EE}{\mathbf{E}}
+\newcommand{\Leb}{\mathrm{Leb}}
+\newcommand{\low}{\mathrm{low}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ad}{\operatorname{ad}}
+% coefficientwise order of power series
+\newcommand{\lea}{\preccurlyeq}
+% majorant with the weight t_nu, and with the weight \tilde t_nu
+\newcommand{\mj}[2]{[#1]^{#2}}
+\newcommand{\mjt}[2]{[#1]^{\tilde{#2}}}
+\newcommand{\nt}[1]{\lVert#1\rVert^{\sim}}
+
+\begin{document}
+
+\title[An invariant measure on smooth functions]{An invariant measure on smooth functions\\ for the nonlinear Schr\"odinger equation on the circle:\\ a proof without invariant tori}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{31 December 2026}
+
+\subjclass[2020]{Primary 37K55, 37L40; Secondary 35Q55, 35R60, 60H30}
+
+\keywords{Nonlinear Schr\"odinger equation, invariant measure, smooth functions, Gaussian measure, normal form, small divisors, random initial data}
+
+\begin{abstract}
+We consider the nonlinear Schr\"odinger equation $\ii u_t=-u_{xx}+f(\abs u^2)u$ on the circle, where $f$ is a real polynomial with $f(0)=0$ and $f'(0)\ne0$. Let $\rho$ be the Gaussian measure on $C^\infty(\T)$ under which the Fourier coefficients $u_n$ are independent and complex Gaussian with the variances $a_n=\exp(-2\la_0-2\abs n^\theta)$, $0<\theta\le1/100$. We prove that for all large $\la_0$ there is a probability measure $\mu=g\rho$ with a bounded density, $0\le g\le8e$, which is invariant under the flow of the equation. This gives an answer, for this equation and for small data, to a question of Bourgain (1998, 2002). A first proof of such a theorem, for other variances, constructs invariant tori through typical initial data. The proof in this paper is different and much shorter, and it uses no invariant tori. For the truncated systems we show that the sum $\sum_n\abs{u_n}^2/a_n$, which defines the Gaussian measure, grows by at most $1$ for all times on a set of measure at least $1/4$, uniformly in the number of the modes. The invariant measure is then obtained as a limit of normalized measures which have on small data the density $\mathrm{const}\cdot\exp(-\sup_t\sum_n\abs{u_n(t)}^2/a_n)$. When $\la_0\to\infty$, the same proof gives a density $\le1+o(1)$, and for typical data each action $\abs{u_n(t)}^2$ changes for all times by at most $o(1)\,a_n$, uniformly in $n$ and $t$. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question and the results}\label{subsec:results}
+Let $\T=\R/2\pi\Z$. We consider the nonlinear Schr\"odinger equation
+\begin{equation}\label{eq:nls}
+\ii u_t=-u_{xx}+f(\abs u^2)u,\qquad x\in\T,
+\end{equation}
+where $f$ is a real polynomial with $f(0)=0$ and $b:=f'(0)\ne0$. For $f(y)=by$ this is the cubic equation, which is integrable. All other polynomials with $f(0)=0$ and $f'(0)\ne0$ are allowed as well, for instance $f(y)=y+y^2$, for which the equation is not one of the known integrable equations. In 1998 Bourgain wrote about invariant measures \cite[p.~15]{Bo98}:
+\begin{quote}
+``From a classical point of view, the most desirable situation could be to construct such a measure on smooth functions. Except for the integrable model of the 1D cubic NLS $iu_t+u_{xx}\pm u|u|^2=0$, whether this may be done or not is unknown.''
+\end{quote}
+In 2002 the question is the first item in a list of problems \cite[Section~11]{Bo02}: ``Existence of invariant measures on smooth phase spaces. Unknown except in integrable case (1D cubic NLS) and Kolmogorov--Arnold--Moser-type results.'' Kuksin asked for a measure which is ``supported by smooth functions'', but not ``by a trivial invariant set like a periodic trajectory of the equation'' \cite[Section~2.1]{Ku98}.
+
+Let $0<\theta\le1/100$ and $\la_0>0$, and let
+\begin{equation}\label{eq:an}
+a_n=\exp(-2\la_0-2\abs n^\theta),\qquad n\in\Z .
+\end{equation}
+Let $\gamma_n$, $n\in\Z$, be independent standard complex Gaussian variables, i.e.\ $\EE\gamma_n=\EE\gamma_n^2=0$ and $\EE\abs{\gamma_n}^2=1$, and let $\rho$ be the law of the random function
+\begin{equation}\label{eq:gauss}
+u(x)=\sum_{n\in\Z}a_n^{1/2}\gamma_n\,e^{\ii nx}.
+\end{equation}
+As $\sum_n(1+\abs n)^sa_n^{1/2}\EE\abs{\gamma_n}<\infty$ for every $s$, the series converges almost surely in $C^\infty(\T)$. So $\rho$ is a Gaussian probability measure on $C^\infty(\T)$. For large $\la_0$ it is concentrated near $0$, and all results below are results on small data.
+
+\begin{theorem}\label{thm:main}
+Let $f$ be a real polynomial with $f(0)=0$ and $f'(0)\ne0$, and let $0<\theta\le1/100$. There is a number $\la_*=\la_*(f,\theta)$ such that for every $\la_0\ge\la_*$ there is a Borel function $g$ on $C^\infty(\T)$ with
+\[
+0\le g\le8e,\qquad\int g\,d\rho=1,
+\]
+for which the probability measure $\mu=g\rho$ on $C^\infty(\T)$ has the following properties.
+\begin{enumerate}
+\item[(a)] For $\mu$-almost every $u_0$ the equation \eqref{eq:nls} has exactly one solution $u\in C(\R;H^1(\T))$ with $u(0)=u_0$, and this solution belongs to $C(\R;C^\infty(\T))$.
+\item[(b)] The measure $\mu$ is invariant. More precisely, there is a Borel set $X\subset C^\infty(\T)$ with $\mu(X)=1$, which consists of initial values as in \textup{(a)}, such that for every $t\in\R$ the map $\Phi_t:u_0\mapsto u(t)$ maps $X$ onto $X$, and $\mu(\{u_0\in X:\Phi_tu_0\in A\})=\mu(A)$ for all Borel sets $A\subset C^\infty(\T)$.
+\end{enumerate}
+\end{theorem}
+
+The second theorem says what the same proof gives when $\la_0$ tends to infinity. We write $u_n(t)$ for the Fourier coefficients of $u(t)$.
+
+\begin{theorem}\label{thm:large}
+Let $f$ and $\theta$ be as in Theorem~\textup{\ref{thm:main}} and let $0<\delta<1$. There is a number $\la_*(f,\theta,\delta)$ such that for every $\la_0\ge\la_*(f,\theta,\delta)$ the following is true.
+\begin{enumerate}
+\item[(a)] In Theorem~\textup{\ref{thm:main}} the function $g$ can be chosen with $0\le g\le1+\delta$. Then $\abs{\mu(A)-\rho(A)}\le\delta$ for all Borel sets $A\subset C^\infty(\T)$.
+\item[(b)] There is a Borel set $Y\subset C^\infty(\T)$ with $\rho(Y)\ge1-\delta$ such that for every $u_0\in Y$ the equation \eqref{eq:nls} has exactly one solution $u\in C(\R;H^1(\T))$ with $u(0)=u_0$, this solution belongs to $C(\R;C^\infty(\T))$, and
+\[
+\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le\delta\,a_n\qquad\text{for all }n\in\Z\text{ and all }t\in\R .
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{remarks}
+(1) \emph{In which sense $\mu$ is not trivial.} A set of $\rho$-measure $0$ has $\mu$-measure $0$. Let $A$ be a set of finite Hausdorff dimension in $H^1(\T)$, and let $2m$ be larger than this dimension. The image of $A$ under the Lipschitz map $u\mapsto(u_1,\dots,u_m)\in\CC^m$ is a Lebesgue null set, and the law of $(u_1,\dots,u_m)$ under $\rho$ has a density. So $A$ is contained in a Borel set of $\rho$-measure $0$, and $\mu$ gives measure $0$ to every countable union of such sets. Examples are the set of all trigonometric polynomials, which contains the plane waves, and the orbit of every solution in $C(\R;C^\infty(\T))$, because such an orbit is a continuously differentiable curve in $H^1(\T)$. Also the closure of any single orbit in $H^1(\T)$ has $\mu$-measure $0$: the mass $\sum\abs{u_n}^2$ is constant on it, and it has a continuous distribution under $\rho$.
+
+(2) \emph{Other spaces and the support.} For every $s\ge1$ the measure $\mu$ is also an invariant probability measure on the Sobolev space $H^s(\T)$. In fact $\sum_ne^{c\abs n^\theta}\abs{u_n}<\infty$ for all $c<1$ and $\rho$-almost every $u$, so $\rho$ and $\mu$ are carried by a Gevrey class of order $1/\theta$. The support of $\rho$ is the whole space $C^\infty(\T)$. The support of $\mu$ is smaller: our measure is carried by a ball of $H^1(\T)$ whose radius depends only on $f$.
+
+(3) \emph{Actions.} The numbers $\abs{u_n}^2$ are the actions of the linear equation. In Theorem~\ref{thm:large}(b) their changes are compared with the variances $a_n$. For $\rho$-almost every $u$ there are infinitely many $n$ for which $\abs{u_n}^2$ is much smaller than $a_n$, and for these modes the estimate does not say that the relative change is small.
+\end{remarks}
+
+\subsection{The idea of the proof}\label{subsec:idea}
+Let $N\ge1$. The truncated system with the modes $\abs n\le N$ is Hamiltonian, and its flow $\Phi^N_t$ preserves the Lebesgue measure. The truncated Gaussian measure $\rho_N$ has the density $\mathrm{const}\cdot e^{-E(u)}$ with
+\[
+E(u)=\sum_{\abs n\le N}\frac{\abs{u_n}^2}{a_n}.
+\]
+The function $E$ is not conserved, and it is large: its mean value is $2N+1$. Suppose that nevertheless
+\begin{equation}\label{eq:star-intro}
+\rho_N\Bigl\{u:\sup_{\abs t\le T}\bigl(E(\Phi^N_tu)-E(u)\bigr)\le1\Bigr\}\ge\frac14\qquad\text{for all }N\ge1\text{ and all }T>0 .
+\end{equation}
+We replace $E$ in the Gaussian density by $E^+(u)=\sup_{t\in\R}E(\Phi^N_tu)$. This function is constant along the orbits, so $e^{-E^+}du$ is an invariant measure of the truncated system. As $E^+\ge E$, its density with respect to $e^{-E}du$ is at most $1$, and by \eqref{eq:star-intro} its mass is not too small. So we have invariant probability measures of the truncated systems whose densities with respect to $\rho_N$ are bounded uniformly in $N$. A weak-$*$ limit of the densities gives $\mu$ (Section~\ref{sec:reduction}).
+
+The estimate \eqref{eq:star-intro} is proved with a sequence of normal form transformations. For given $N$ and $T$ only finitely many of them are needed, but all bounds are uniform in $N$, in $T$ and in the number of the steps. Let $\la_n=\la_0+\abs n^\theta$, so $a_n=e^{-2\la_n}$, and let $\ell_i=(1.01)^i\la_0$ for $i=0,1,2,\dots$
+
+\emph{Scales.} At the step $i$ the actions $I_n=\abs{u_n}^2$ of the modes with $\la_n\le4.6\,\ell_i$ are expanded about given values $\xi_n$. At the beginning of the step $i$ the Hamiltonian is $h_i(I)+P_i$, where $h_i$ depends only on the actions and $P_i$ is of the size $e^{-4.4\ell_i}$. This size is measured in units $R_n^{(i)}$ for the variables $u_n$ which are much larger than the typical values $e^{-\la_n}$ and which decrease with $i$. The next transformation removes the terms of $P_i$ with an index $k$ in a certain set $K_i$. All other terms contain so many factors $u_n$ or $\bar u_n$, or so many of them in high modes, that they are small enough in the units of the next step (Lemma~\ref{lem:gain}).
+
+\emph{Small divisors.} A term with the index $k\in K_i$ has at most three factors in very high modes. By an elementary computation the divisor $\sum k_nn^2$ is then large, unless all modes of $k$ are smaller than a power of $\ell_i$ (Lemma~\ref{lem:arith}). So at most $e^{0.006\ell_i}$ vectors $k$ need a condition, and for them we require that the divisor is at least $e^{-2.06\ell_i}$. The equation contains no parameters. The divisors are moved only by the actions, since the frequency of the mode $n$ is $n^2-b\abs{u_n}^2+\dots$ after the mass $\sum\abs{u_n}^2$ has been frozen. Each of these $k$ has a mode with $\la_n<\ell_{i+1}=1.01\,\ell_i$, and the action of this mode is about $e^{-2\la_n}\ge e^{-2.02\ell_i}$. So the condition fails with a probability of about $e^{(2.02-2.06)\ell_i}$ for each $k$, and the sum over $k$ and $i$ is small (Section~\ref{sec:measure}). For this argument the influence of the corrections of the frequencies has to be small, uniformly in $N$. Their derivatives with respect to the actions decrease like $1/\max(\abs l,\abs n)$ away from the diagonal, and Hardy's inequality applies.
+
+\emph{The sum $E$.} A transformation changes each action only by a small multiple of $a_n$. But the sum of these bounds over all modes is not bounded uniformly in $N$. A term with the index $k$ changes $E$ by an amount which contains the factor $\sum_nk_n/a_n$, divided by the divisor, which is nearly $\sum_nk_nn^2$. If two high modes are coupled to low modes, then each of the two sums is, up to small terms, the difference of the values of a smooth function at two points near each other, and the two points are the same for both sums. The quotient of the two sums therefore gains a factor $\abs n^{\theta-2}$, and the sum over $n$ converges (Lemma~\ref{lem:arith}(c) and Section~\ref{sec:typical}). This is why the regularity of the sequence $(a_n)$ matters.
+
+\subsection{Comparison with the first proof}\label{subsec:compare}
+A first answer to the question for \eqref{eq:nls} was given in \cite{I1}, a paper of about 70 pages. For every $\delta>0$ it gives a Gaussian measure $\rho$ on $C^\infty(\T)$ and an invariant probability measure with a density $\le1+\delta$ with respect to $\rho$, at a distance $\le\delta$ from $\rho$ in total variation \cite[Main Theorem and Theorem~4]{I1}. The variances there are $A\exp(-\mathcal L(\log\max(1,\abs n)))$ with a small number $A$ and a convex function $\mathcal L$ with $\mathcal L'(t)\to\infty$ and $\mathcal L'(t)\le C(1+t)^\alpha$, $\alpha<1$. They decrease faster than every power of $1/\abs n$, but much more slowly than the numbers \eqref{eq:an}, for which $\mathcal L'$ grows exponentially. So the two theorems concern different Gaussian measures, and neither of them contains the other one.
+
+The first proof gives the following results which the present proof does not give.
+\begin{itemize}
+\item \emph{Invariant tori.} In \cite{I1} the solution with a random initial value lies, with a probability close to $1$, on an invariant torus of full dimension, and it is almost periodic in time. The invariant measure can be chosen as an integral over such tori. Here no invariant tori of \eqref{eq:nls} are constructed. Except for Theorem~\ref{thm:large}(b) and for Poincar\'e's recurrence theorem, which applies to every invariant probability measure, we obtain no information on the motion on the support of $\mu$.
+\item \emph{A small relative change of all actions.} In \cite{I1} every action $\abs{u_n(t)}^2$ stays for all times in a small relative distance of its initial value. In Theorem~\ref{thm:large}(b) the change is only compared with the variance $a_n$.
+\item \emph{Variances with polynomial decay,} $a_n=A\max(1,\abs n)^{-M}$ with $M\ge10^{15}$, and invariant measures which belong to them. These measures live on spaces of finite smoothness and give measure $0$ to $C^\infty(\T)$. Our proof uses the fast decay \eqref{eq:an} at many places.
+\end{itemize}
+The present proof is much shorter. Normal forms are used only for truncated systems with a frozen mass, with finitely many steps for each $N$ and $T$, and no limit of transformations has to be controlled. The initial values are treated together, on closed sets of actions, and not one by one. The Gaussian measures are carried by a Gevrey class; typical data in Gevrey classes are not covered by \cite[Section~1.4]{I1}. The two proofs were found independently (see ``Provenance'' at the end), but they have some ideas in common: the mass is treated as a parameter, the frequencies are moved only by the actions of the initial value, $E$ is nearly constant because of a cancellation between $1/a_n$ and $n^2$ (Lemma~15.1 in \cite{I1}, Lemma~\ref{lem:arith}(c) here), and the invariant measure is a weak-$*$ limit of invariant measures of truncated systems, in whose Gaussian densities $E$ is replaced by an extreme value of $E$ on the orbit (the infimum in \cite[Section~15.5]{I1}, the supremum here).
+
+\subsection{What was known}\label{subsec:known}
+The history of the question and the literature are discussed in \cite[Sections~1 and 12]{I1}. Here we mention only the results which are closest to this paper.
+
+\emph{Invariant measures on smooth functions.} For integrable equations such measures were constructed from the higher conservation laws, on Sobolev spaces of finite order, by Zhidkov \cite{Zh} for the cubic Schr\"odinger equation and by Tzvetkov and Visciglia \cite{TV} for the Benjamin--Ono equation. Sy \cite{Sy18} constructed an invariant measure on $C^\infty(\T)$ for the Benjamin--Ono equation as a limit of stationary measures of damped and randomly forced equations. For equations which are not integrable this method gives invariant measures on Sobolev spaces of finite order \cite{KS04,Sy19}, but for Schr\"odinger equations little is known about their support \cite[Remark~1.7]{SY}. Apart from \cite{I1} we have not found an invariant measure for an equation \eqref{eq:nls} with $f$ not linear which is absolutely continuous with respect to a Gaussian measure on smooth functions.
+
+\emph{Small typical data.} Bourgain \cite{Bo00}, as quoted in \cite{BFG} and \cite{BP}, and Bernier, Faou and Gr\'ebert \cite{BFG} proved for most small data that the Sobolev norms of the solution of \eqref{eq:nls} are controlled and that its actions are nearly constant for times $\eps^{-r}$, where $\eps$ is the size of the data and $r$ is any given number. There, too, the frequencies are moved by the actions through the cubic term, and small divisors are excluded with a small probability. The finite-time result which is closest to Theorem~\ref{thm:large}(b) is due to Liu and Xiang \cite[Theorem~2.1]{LX}. For the same equation, also with real analytic $f$, and for typical data of the size $\eps$ in a Gevrey space with the weights $e^{s\abs n^\theta}$, $s>0$, $0<\theta<1$, they proved that every action stays within $\eps^{5/2}e^{-2s\abs n^\theta}$ of its initial value for the times $\abs t\le\eps^{-\abs{\ln\eps}^\beta}$, where $\beta<1$ is any given number. Theorem~\ref{thm:large}(b) is a statement of this kind for all times, but only for $\theta\le1/100$ and for polynomials $f$.
+
+For all times the following was known. For the quintic equation with a random convolution potential Biasco, Corsi, Gentile and Procesi \cite[Theorem~2.3 and p.~13]{BCGP} proved such a result, for most data in Gevrey classes. For the integrable equation $f(y)=by$ without a potential the actions are almost preserved for all times and all small data (Gr\'ebert and Kappeler \cite{GK}, as quoted in \cite[p.~2]{BP}). So Theorem~\ref{thm:large}(b) can be new only if $f$ is not linear. In this case Bernier and Procesi \cite[p.~2]{BP} call the problem for all times without a potential ``still fully open''. The theorems in \cite{I1} and Theorem~\ref{thm:large}(b) are results on this problem, each for the typical data which are considered there.
+
+\emph{Invariant tori without external parameters.} Tori of infinite dimension for \eqref{eq:nls} are due to Bernier, Gr\'ebert and Robert \cite{BGR}, and tori of full dimension to Bernier and Procesi \cite{BP}. Before, Geng \cite[Theorem~1]{Ge} had stated the existence of tori of full dimension for the equation with a constant potential, under the additional assumption that the frequencies can be regarded as independent parameters; he writes that he does not know how to prove his theorems without it \cite[Remark~4]{Ge}. We use no result of these papers, but some of the ideas of \cite{BGR} and \cite{BP}. The mass is treated as a new variable, so that the terms disappear in which an action $\abs{u_n}^2$ occurs without another factor of the mode $n$. This device is taken from \cite{BGR}; see also \cite[p.~12]{BP}. Our property \eqref{eq:nopair} is a form of \cite[Lemma~2.11]{BGR}, whose proof is taken there from Deng, Nahmod and Yue. The remaining derivatives of the frequencies decrease like $1/(1+\abs i+\abs j)$, and an inequality of Hilbert's type controls them on $\ell^2$ \cite[p.~11 and Lemma~6.7]{BP}. The lower bound for the divisors in Lemma~\ref{lem:arith}(b) and the comparison of two points on a line in Section~\ref{sec:measure} are of the same kind as \cite[Lemmas~6.4 and 6.5]{BP}. All these steps are proved below.
+
+\subsection{What stays open}\label{subsec:open}
+Theorem~\ref{thm:main} answers the question for the equations \eqref{eq:nls} on the circle and for small data. It says nothing about the following points.
+\begin{itemize}
+\item \emph{Large data.} The number $\la_*(f,\theta)$ which the proof gives is extremely large, and we have not tried to find a good value; see Section~\ref{sec:comments}.
+\item \emph{Other equations.} The proof uses the conservation of the momentum and of the mass at many places, and it uses $f'(0)\ne0$. Nonlinear terms which depend on $x$ and Dirichlet conditions are not covered. (For Dirichlet, Neumann and mixed conditions on an interval there are results by the first method; see the notes which are cited in \cite[Section~1.6]{I1}.) For $\T^d$, $d\ge2$, the proof fails at the first step; see Section~\ref{sec:comments}.
+\item \emph{Other variances.} The theorem is proved only for the numbers \eqref{eq:an} with $\theta\le1/100$. For variances with a polynomial decay of low order the question is open also after \cite{I1}.
+\item \emph{The structure of $\mu$.} The mass $M=\sum\abs{u_n}^2$ is conserved and has a continuous distribution. So $\mu$ is not ergodic. With $\mu$ also the measures $\psi(M)\mu$ with bounded functions $\psi\ge0$ are invariant, so an invariant measure with a bounded density is not unique. We do not know whether there is one whose density is positive almost everywhere on a ball of $H^1(\T)$, and we do not know whether $\mu$ is an integral over invariant tori.
+\end{itemize}
+
+\subsection{Conventions}\label{subsec:conv}
+$\jap n=1+\abs n$. The numbers $f$, $\theta$ and $b=f'(0)$ are fixed, and
+\begin{equation}\label{eq:ell}
+\la_n=\la_0+\abs n^\theta,\quad a_n=e^{-2\la_n},\qquad\ell_i=(1.01)^i\la_0\quad(i\ge0),\qquad\ell_{-1}:=\la_0 .
+\end{equation}
+$N\ge1$ is the number of the truncation, $\La=\{n\in\Z:\abs n\le N\}$, and $V_N$ is the space of the trigonometric polynomials $\sum_{n\in\La}u_ne^{\ii nx}$. From Section~\ref{sec:ham} on all modes belong to $\La$, unless we say something else, and vectors indexed by the modes are elements of $\R^\La$, $\Z^\La$, $\NN^\La$, where $\NN=\{0,1,2,\dots\}$. The unit vectors are $\ee_n$. We put
+\[
+I_n=\abs{u_n}^2,\qquad M=\sum_nI_n,\qquad E(u)=\sum_n\frac{I_n}{a_n},\qquad\norm u_{H^1}^2=\sum_n(1+n^2)\abs{u_n}^2 .
+\]
+$\rho_N$ is the law of $\sum_{n\in\La}a_n^{1/2}\gamma_ne^{\ii nx}$. It has the density $\mathrm{const}\cdot e^{-E}$ with respect to the Lebesgue measure of $V_N$.
+
+$C$ and $c$ are positive constants which depend only on $f$ and $\theta$ and which may change from line to line. ``For large $\la_0$'' means for $\la_0\ge\la_*(f,\theta)$. \emph{No bound depends on $N$, on the time $T$, on the value $\kappa$ of the mass, on the step $i$ or on a mode, unless this is said.} We write $\pp_i$ for any quantity with $0\le\pp_i\le C\ell_i^{\,C}$; it may change from line to line. As $\ell_i\ge\la_0$, we have for large $\la_0$
+\begin{equation}\label{eq:absorb}
+\pp_i\,e^{-x\ell_i}\le e^{-y\ell_i}\qquad\text{for all }i,\text{ if }y<x .
+\end{equation}
+This will be used only for finitely many pairs of numbers $x,y$. They are listed in Appendix~\ref{app:numbers}.
+
+\section{Reduction to a statement on truncated systems}\label{sec:reduction}
+
+Let $\Pi_N$ be the orthogonal projection $\sum_nu_ne^{\ii nx}\mapsto\sum_{\abs n\le N}u_ne^{\ii nx}$. The truncated equation is
+\begin{equation}\label{eq:trunc}
+\ii u_t=-u_{xx}+\Pi_N\bigl(f(\abs u^2)u\bigr),\qquad u(t)\in V_N .
+\end{equation}
+It is an ordinary differential equation with a polynomial right-hand side and it preserves $M$, so it has a global flow $\Phi^N_t$ on $V_N$. We write $\cN(u)=f(\abs u^2)u$ and $\mathsf F(y)=\int_0^yf(s)\,ds$. The function
+\begin{equation}\label{eq:H}
+H(u)=\sum_nn^2\abs{u_n}^2+\frac1{2\pi}\int_\T\mathsf F(\abs u^2)\,dx
+\end{equation}
+is preserved by $\Phi^N_t$, too (Section~\ref{sec:ham}).
+
+\begin{lemma}\label{lem:flow}
+There is a number $\delta_0=\delta_0(f)\in(0,\frac18]$ with the following properties.
+\begin{enumerate}
+\item[(a)] Let $0\le\delta\le2\delta_0$. If $\norm{u_0}_{H^1}\le\delta$, then \eqref{eq:nls} has exactly one solution $u\in C(\R;H^1(\T))$ with $u(0)=u_0$, and $\norm{u(t)}_{H^1}\le2\delta$ for all $t$. If $u_0\in V_N$ and $\norm{u_0}_{H^1}\le\delta$, then $\norm{\Phi^N_tu_0}_{H^1}\le2\delta$ for all $t$.
+\item[(b)] If in addition $u_0\in C^\infty(\T)$, then the solution in \textup{(a)} belongs to $C(\R;C^\infty(\T))$.
+\item[(c)] Let $\norm{u_0}_{H^1}\le2\delta_0$ and $T>0$, and let $u$ be the solution in \textup{(a)}. Then $\sup_{\abs t\le T}\norm{u(t)-\Phi^N_t\Pi_Nu_0}_{H^1}\to0$ for $N\to\infty$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$H^1(\T)$ is an algebra, so $\cN$ is Lipschitz continuous on bounded subsets of $H^1(\T)$, and the group $e^{\ii t\partial_x^2}$ is unitary on $H^1(\T)$. Hence \eqref{eq:nls} has a unique local solution in $H^1(\T)$, on a time interval whose length depends only on $\norm{u_0}_{H^1}$. For $s=1,2,\dots$ we have $\norm{\cN(u)}_{H^s}\le C_s(\norm u_\infty)\norm u_{H^s}$. So by Gronwall's lemma the solution stays in $H^s(\T)$ as long as it exists in $H^1(\T)$, if $u_0\in H^s(\T)$. This gives (b) once (a) is proved, because the topology of $C^\infty(\T)$ is given by the norms of the spaces $H^s(\T)$. For smooth solutions $M$ and $H$ are constant; by approximation this is true for all solutions in $H^1(\T)$.
+
+We have $\norm u_\infty\le(\sum_n(1+n^2)^{-1})^{1/2}\norm u_{H^1}\le2\norm u_{H^1}$ and $\abs{\mathsf F(y)}\le Cy^2$ for $0\le y\le1$. So there is a constant $C'=C'(f)$ such that $\babs{\frac1{2\pi}\int\mathsf F(\abs u^2)}\le C'\norm u_{H^1}^4$ if $\norm u_{H^1}\le\frac12$. Let $\delta\le2\delta_0\le\frac14$ and $\norm{u(0)}_{H^1}\le\delta$. As long as $\norm{u(t)}_{H^1}\le2\delta$, the identity $\norm u_{H^1}^2=M+H-\frac1{2\pi}\int\mathsf F(\abs u^2)$ and the conservation laws give
+\[
+\norm{u(t)}_{H^1}^2\le\norm{u(0)}_{H^1}^2+C'\delta^4+C'(2\delta)^4\le\delta^2+17C'\delta^4<4\delta^2 ,
+\]
+if $\delta_0$ is so small that $68\,C'\delta_0^2<3$ (and $\delta>0$). By continuity the norm never reaches $2\delta$, and the solution is global. The same argument applies to $\Phi^N_t$.
+
+(c) Let $v(t)=\Phi^N_t\Pi_Nu_0$ and $w=u-v$. Both $u$ and $v$ stay in the ball of radius $4\delta_0$. The integral equations give for $\abs t\le T$
+\[
+\norm{w(t)}_{H^1}\le\norm{(1-\Pi_N)u_0}_{H^1}+\int_{-T}^T\norm{(1-\Pi_N)\cN(u(s))}_{H^1}ds+C\,\Babs{\int_0^t\norm{w(s)}_{H^1}ds} .
+\]
+The set $\{\cN(u(s)):\abs s\le T\}$ is compact in $H^1(\T)$, so the first integral tends to $0$ for $N\to\infty$. Now use Gronwall's lemma.
+\end{proof}
+
+We write $\Phi_tu_0=u(t)$ for the solution in Lemma~\ref{lem:flow}, and $B=\{u\in H^1(\T):\norm u_{H^1}\le2\delta_0\}$.
+
+\begin{proposition}\label{prop:reduction}
+Let $\la_0>0$ and $\alpha,\beta,\gamma\ge0$, $\beta+\gamma<1$, and suppose that for the variances \eqref{eq:an}
+\begin{gather}
+\label{eq:star}
+\rho_N\Bigl\{u\in V_N:\sup_{\abs t\le T}\bigl(E(\Phi^N_tu)-E(u)\bigr)\le\alpha\Bigr\}\ge1-\beta\qquad\text{for all }N\ge1,\ T>0,\\
+\label{eq:gamma}
+\rho\{u:\norm u_{H^1}>\delta_0\}\le\gamma .
+\end{gather}
+Then there is a Borel function $g$ with $0\le g\le e^\alpha/(1-\beta-\gamma)$ and $\int g\,d\rho=1$, such that $\mu=g\rho$ has the properties \textup{(a)} and \textup{(b)} of Theorem~\textup{\ref{thm:main}}.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: invariant measures of the truncated systems.} For $u\in V_N$ let $E^+(u)=\sup_{t\in\R}E(\Phi^N_tu)$. It is finite, because $E\le M\max_{\abs n\le N}a_n^{-1}$ and $M$ is preserved. As a supremum of continuous functions it is lower semicontinuous, and it is constant on the orbits of $\Phi^N$. The sets in \eqref{eq:star} decrease when $T$ increases, and their intersection is $\{E^+-E\le\alpha\}$. So $\rho_N\{E^+-E\le\alpha\}\ge1-\beta$. The set
+\[
+S_N=\{u\in V_N:\norm{\Phi^N_tu}_{H^1}\le2\delta_0\text{ for all }t\in\R\}
+\]
+is closed and invariant, and by Lemma~\ref{lem:flow}(a) it contains $\{u\in V_N:\norm u_{H^1}\le\delta_0\}$. Let $G_N=\one_{S_N}e^{E-E^+}$; so $0\le G_N\le1$. The measure $G_N\rho_N$ has the density $\mathrm{const}\cdot\one_{S_N}e^{-E^+}$ with respect to the Lebesgue measure of $V_N$. The Lebesgue measure is preserved by $\Phi^N_t$ by Liouville's theorem, and the density is an invariant function. So $G_N\rho_N$ is invariant under $\Phi^N_t$. Since $\rho_N$ is the image of $\rho$ under $\Pi_N$, \eqref{eq:gamma} gives $\rho_N\{\norm u_{H^1}>\delta_0\}\le\gamma$, and the mass of $G_N\rho_N$ is
+\[
+Z_N=\int G_N\,d\rho_N\ge e^{-\alpha}\rho_N\bigl(\{E^+-E\le\alpha\}\cap\{\norm u_{H^1}\le\delta_0\}\bigr)\ge e^{-\alpha}(1-\beta-\gamma).
+\]
+
+\emph{Step 2: the limit.} Let $g_N(u)=G_N(\Pi_Nu)/Z_N$ for $u\in H^1(\T)$. Then $0\le g_N\le K:=e^\alpha/(1-\beta-\gamma)$ and $\int g_N\,d\rho=1$. The space $L^1(\rho)$ is separable, so a subsequence converges in the weak-$*$ topology of $L^\infty(\rho)$ to a function $g$, i.e.\ $\int\varphi g_N\,d\rho\to\int\varphi g\,d\rho$ for all $\varphi\in L^1(\rho)$ along this subsequence. We choose a Borel function $g$ with $0\le g\le K$; we have $\int g\,d\rho=1$. Let $\mu=g\rho$. If $g_N(u)\ne0$, then $\norm{\Pi_Nu}_{H^1}\le2\delta_0$. So
+\begin{equation}\label{eq:outside}
+\int_{B^c}g_N\,d\rho\le K\rho\{u:\norm{\Pi_Nu}_{H^1}\le2\delta_0<\norm u_{H^1}\}\longrightarrow0\qquad(N\to\infty),
+\end{equation}
+because $\norm{\Pi_Nu}_{H^1}$ increases to $\norm u_{H^1}$. Hence $\mu(B)=1$.
+
+\emph{Step 3: invariance.} Let $\varphi$ be a bounded continuous function on $H^1(\T)$ and $t\in\R$. By Step~1
+\begin{equation}\label{eq:invN}
+\int\varphi(\Phi^N_t\Pi_Nu)\,g_N(u)\,d\rho(u)=\int\varphi(\Pi_Nu)\,g_N(u)\,d\rho(u).
+\end{equation}
+We have $\varphi(\Pi_Nu)\to\varphi(u)$ for all $u$, and the functions $g_N$ are bounded by $K$. By dominated convergence the right-hand side of \eqref{eq:invN} is $\int\varphi g_N\,d\rho+o(1)$, and it tends to $\int\varphi\,d\mu$ along the subsequence. For $u\in B$ we have $\varphi(\Phi^N_t\Pi_Nu)\to\varphi(\Phi_tu)$ by Lemma~\ref{lem:flow}(c). With \eqref{eq:outside} the left-hand side of \eqref{eq:invN} is $\int_B\varphi(\Phi_tu)g_N(u)\,d\rho(u)+o(1)$, and it tends to $\int_B\varphi(\Phi_tu)\,d\mu(u)$. (The map $\Phi_t:B\to H^1(\T)$ is a Borel map, as a limit of the continuous maps $\Phi^N_t\Pi_N$.) So both limits are equal for every $\varphi$, i.e.
+\begin{equation}\label{eq:invH1}
+\mu\{u\in B:\Phi_tu\in A\}=\mu(A)\qquad\text{for all Borel sets }A\subset H^1(\T)\text{ and all }t\in\R .
+\end{equation}
+
+\emph{Step 4: smooth functions.} The Borel sets of $C^\infty(\T)$ are the sets $A\cap C^\infty(\T)$ with a Borel set $A\subset H^1(\T)$, and $C^\infty(\T)$ is a Borel set in $H^1(\T)$. In fact, for $s\ge1$ and $v\in C^\infty(\T)$ the function $u\mapsto\norm{u-v}_{H^s}=\sup_m\norm{\Pi_m(u-v)}_{H^s}\in[0,\infty]$ is a Borel function on $H^1(\T)$, because it is a supremum of continuous functions. With $v=0$ we see that $C^\infty(\T)=\bigcap_{s\in\mathbb N}\{\norm u_{H^s}<\infty\}$ is a Borel set. Moreover, the balls of these norms in $C^\infty(\T)$ are traces of Borel sets of $H^1(\T)$. As $C^\infty(\T)$ is separable and metrizable, each of its open sets is a countable union of finite intersections of such balls. The converse is clear, since the embedding is continuous.
+
+Let $X=\{u\in C^\infty(\T)\cap B:\Phi_tu\in B\text{ for all }t\in\R\}$. By \eqref{eq:invH1} with $A=B$ we have $\mu\{u\in B:\Phi_tu\in B\}=1$ for every rational $t$, and $t\mapsto\Phi_tu$ is continuous. Since $\rho(C^\infty(\T))=1$, also $\mu(C^\infty(\T))=1$. So $X$ is a Borel set and $\mu(X)=1$. For $u_0\in X$ Lemma~\ref{lem:flow}(a), (b) gives the statement (a) of Theorem~\ref{thm:main}. For $u_0\in X$ and $s\in\R$ the function $\Phi_su_0$ is smooth, and $\Phi_t\Phi_su_0=\Phi_{t+s}u_0\in B$ for all $t$. So $\Phi_sX\subset X$, and $\Phi_s\Phi_{-s}=\mathrm{id}$ on $X$ gives $\Phi_sX=X$. Finally, if $A=A'\cap C^\infty(\T)$ is a Borel set of $C^\infty(\T)$, then \eqref{eq:invH1} for $A'$ gives $\mu\{u\in X:\Phi_tu\in A\}=\mu(A)$.
+\end{proof}
+
+\begin{proposition}\label{prop:main}
+For large $\la_0$, i.e.\ for $\la_0\ge\la_*(f,\theta)$, we have for all $N\ge1$ and all $T>0$
+\[
+\rho_N\Bigl\{u\in V_N:\sup_{\abs t\le T}\bigl(E(\Phi^N_tu)-E(u)\bigr)\le1\Bigr\}\ge\frac14 .
+\]
+\end{proposition}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:main}}, if Proposition~\textup{\ref{prop:main}} is true]
+By Chebyshev's inequality $\rho\{\norm u_{H^1}>\delta_0\}\le\delta_0^{-2}\sum_n(1+n^2)a_n$, and this is at most $\frac18$ for large $\la_0$. So Proposition~\ref{prop:reduction} applies with $\alpha=1$, $\beta=\frac34$ and $\gamma=\frac18$, and $e^\alpha/(1-\beta-\gamma)=8e$.
+\end{proof}
+
+Sections~\ref{sec:ham}--\ref{sec:end} contain the proof of Proposition~\ref{prop:main}. The proof gives more than is needed here; this will be used in Section~\ref{sec:large} for Theorem~\ref{thm:large}.
+
+\section{The Hamiltonian with frozen mass}\label{sec:ham}
+
+From now on $N$ is fixed, and all sums over modes are sums over $\La$. For functions $G,F$ of $(u_n,\bar u_n)_{n\in\La}$ let
+\begin{equation}\label{eq:bracket}
+\{G,F\}=-\ii\sum_n\bigl(\partial_{u_n}G\,\partial_{\bar u_n}F-\partial_{\bar u_n}G\,\partial_{u_n}F\bigr).
+\end{equation}
+If $F$ is real, then $\{G,F\}$ is the derivative of $G$ along the flow $\ii\dot u_n=\partial_{\bar u_n}F$ of $F$; we write $\Phi_F^t$ for this flow and $\Phi_F=\Phi_F^1$. The flow $\Phi^N_t$ of \eqref{eq:trunc} is the flow of the function $H$ in \eqref{eq:H}.
+
+For $k\in\Z^\La$ let
+\[
+u^{(k)}=\prod_{k_n>0}u_n^{k_n}\prod_{k_n<0}\bar u_n^{\abs{k_n}},\qquad\abs k=\sum_n\abs{k_n},\qquad\abs k_2=\Bigl(\sum_nk_n^2\Bigr)^{1/2},\qquad k\cdot n^2:=\sum_nk_nn^2,
+\]
+and let $\cK$ be the set of all $k\in\Z^\La$ with $\sum_nk_n=0$ and $\sum_nnk_n=0$. If $k\in\cK$ and $k\ne0$, then $\abs k$ is even and at least $4$: for $\abs k=2$ we would have $k=\ee_a-\ee_b$ with $a=b$. We have $\{I_n,u^{(k)}\}=\ii k_nu^{(k)}$, and hence for functions $h$ and $A$ of the actions
+\begin{equation}\label{eq:hbracket}
+\{h(I),A(I)u^{(k)}\}=\ii\,(k\cdot\partial_Ih)\,A(I)u^{(k)} .
+\end{equation}
+In particular, all functions $\sum_{k\in\cK}A_k(I)u^{(k)}$ commute with $M$.
+
+In $H$ there are terms like $\abs{u_1}^2\abs{u_n}^2$ for all $n$. They would make the derivatives $\partial\omega_l/\partial I_n$ of the frequencies large for all $l$ and $n$. All these terms can be expressed by the mass, which is constant. The next lemma makes this precise.
+
+\begin{lemma}\label{lem:frozen}
+For $0\le\kappa\le1$ there is a real polynomial $\cH^\kappa$ on $V_N$, whose coefficients are polynomials in $\kappa$, such that $H(u)=\cH^{M(u)}(u)$ if $M(u)\le1$, and
+\begin{equation}\label{eq:Hkappa}
+\cH^\kappa=c(\kappa)+\sum_nn^2I_n-\frac{b_\kappa}2\sum_nI_n^2+Q+P^\sharp,\qquad Q=\sum_{k\in\cK,\,\abs k=4}q_ku^{(k)},\qquad P^\sharp=\sum_{k,m}c_{k,m}I^mu^{(k)} .
+\end{equation}
+In $P^\sharp$ we have $k\in\cK$, $m\in\NN^\La$, and the degree $\abs k+2\abs m$ of each monomial is one of the numbers $6,8,\dots,2\deg f+2$. The coefficients are real, depend on $\kappa$ and satisfy $q_{-k}=q_k$, $\abs{q_k}\le C$, $\abs{c_{k,m}}\le C$ and $\abs{b_\kappa-b}\le C\kappa$. (The numbers $c(\kappa)$, $b_\kappa$, $q_k$ and $c_{k,m}$ may depend on $N$, but the constants $C$ do not.) Moreover,
+\begin{equation}\label{eq:nopair}
+\text{no monomial }I^mu^{(k)}\text{ of }\textstyle\sum I_n^2,\ Q\text{ and }P^\sharp\text{ has }(k_n,m_n)=(0,1)\text{ for some }n .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $r\ge2$ we have
+\begin{equation}\label{eq:multi}
+\frac1{2\pi}\int_\T\abs u^{2r}dx=\sum\frac{(r!)^2}{\alpha!\,\beta!}\,u^\alpha\bar u^\beta,
+\end{equation}
+where the sum is over all $\alpha,\beta\in\NN^\La$ with $\abs\alpha=\abs\beta=r$ and $\sum n\alpha_n=\sum n\beta_n$. Let $k=\alpha-\beta$ and $m=\min(\alpha,\beta)$, componentwise. Then $k\in\cK$, $u^\alpha\bar u^\beta=I^mu^{(k)}$ and $\abs k+2\abs m=2r$. For a term with $(k,m)$ let $S$ be the set of the modes with $(k_n,m_n)=(0,1)$, let $m^\circ=m-\one_S$, and let $W=\supp k\cup\supp m^\circ$. The modes of $S$ contribute only the factors $1!\cdot1!$ to $\alpha!\beta!$. So the coefficient depends only on $(k,m^\circ)$. If we fix $(k,m^\circ)$, then $S$ runs through all subsets of $\La\setminus W$ with $t=r-\frac12\abs k-\abs{m^\circ}$ elements. Hence \eqref{eq:multi} is a sum of terms
+\[
+\mathrm{const}(k,m^\circ)\;I^{m^\circ}u^{(k)}\,e_t\bigl(I_n:n\in\La\setminus W\bigr)
+\]
+with the elementary symmetric polynomials $e_t$; the terms with $t>\abs{\La\setminus W}$ do not occur. By Newton's identities $\sum_te_tz^t=\exp\bigl(\sum_{j\ge1}(-1)^{j-1}s_jz^j/j\bigr)$ the function $e_t$ is a polynomial in the power sums $s_j=\sum_{n\in\La\setminus W}I_n^j$, $1\le j\le t$, with coefficients which depend only on $t$. Here we insert $s_1=M-\sum_{n\in W}I_n$ and expand all products. The factors $I_n^j$ with $j\ge2$ and $n\notin W$ lead to exponents $m_n\ge2$. A factor $I_n$ with $n\in W$ multiplies a monomial in which $(k_n,m^\circ_n)$ is neither $(0,0)$ nor $(0,1)$. So no pair $(0,1)$ is created. Every monomial $I^mu^{(k)}$ arises in at most $C(r)$ ways, with coefficients $\le C(r)$. Now we replace $M$ by the number $\kappa$ and add the terms of \eqref{eq:H}. This defines $\cH^\kappa$. It is real, because the construction is symmetric with respect to the exchange of $\alpha$ and $\beta$.
+
+A monomial of degree $2$ would have $k=0$ and one exponent $m_n=1$, so there is none. A monomial of degree $4$ is either $u^{(k)}$ with $\abs k=4$, or it has $k=0$, and then it is $I_n^2$ by \eqref{eq:nopair}. The coefficient of $I_n^2$ does not depend on $n$, because the part of \eqref{eq:multi} with $k=0$ is a symmetric function of the actions and our construction respects this symmetry. For $r=2$ the part with $k=0$ is
+\[
+\sum_nI_n^2+4\sum_{n<l}I_nI_l=2M^2-\sum_nI_n^2 ,
+\]
+and $\abs u^4$ has the coefficient $b/2$ in $\mathsf F(\abs u^2)$. For $r\ge3$ all terms of degree $4$ contain a factor $\kappa^{r-2}$. This gives the assertion on $b_\kappa$.
+\end{proof}
+
+For example, the part of $\frac1{2\pi}\int\abs u^6$ with $k=0$ is $6M^3-9M\sum I_n^2+4\sum I_n^3$. So for $f(y)=by+cy^2$ we obtain $b_\kappa=b+6c\kappa$.
+
+Let $\kappa>0$ and $M(u_0)=\kappa\le1$. On $\{M=\kappa\}$ we have $dH=d\cH^\kappa+(\partial_\kappa\cH^\kappa)\,dM$, hence $\partial_{\bar u_n}H=\partial_{\bar u_n}\cH^\kappa+(\partial_\kappa\cH^\kappa)u_n$. Let $u(t)=\Phi^N_tu_0$ and let $\beta(t)$ be the real function with $\beta'(t)=(\partial_\kappa\cH^\kappa)(u(t))$, $\beta(0)=0$. As $\cH^\kappa$ is invariant under $u\mapsto e^{\ii\vartheta}u$, the function $v=e^{\ii\beta}u$ satisfies $\ii\dot v_n=e^{\ii\beta}(\partial_{\bar u_n}H-\beta'u_n)=\partial_{\bar u_n}\cH^\kappa(v)$. So
+\begin{equation}\label{eq:same}
+\text{if }M(u_0)=\kappa,\text{ then }I_n(\Phi^N_tu_0)=I_n(\Phi^t_{\cH^\kappa}(u_0))\text{ for all }n\in\La\text{ and }t\in\R .
+\end{equation}
+
+We fix a number $\kappa_0=\kappa_0(f)\in(0,1]$ with $\abs{b_\kappa-b}\le\frac1{10}\abs b$ for $0\le\kappa\le\kappa_0$. From now on $\kappa\in(0,\kappa_0]$ is fixed, and $\cH=\cH^\kappa$.
+
+\section{Scales}\label{sec:scales}
+
+Let $\sg_*=10^{-5}$, $\sg_i=\sg_*\bigl(2-\frac1{i+1}\bigr)$ for $i\ge0$, and
+\[
+\phi(x)=\min\Bigl\{\frac25x,\ \frac{11}{30}+\frac x{30},\ \frac{11}{20}\Bigr\},\qquad x>0 .
+\]
+The first two terms are equal at $x=1$, the last two at $x=5.5$, and $\phi(4.6)=0.52$. For $i\ge0$ and $n\in\Z$ we define
+\begin{equation}\label{eq:eta}
+\eta_i(n)=\ell_i\,\phi(\la_n/\ell_i)+\sg_i\min(\la_n,5.5\,\ell_i),\qquad R^{(i)}_n=e^{-2\eta_i(n)} .
+\end{equation}
+So the first term is $\min\{\frac25\la_n,\frac{11}{30}\ell_i+\frac1{30}\la_n,\frac{11}{20}\ell_i\}$. The number $R^{(i)}_n$ will be the unit for the variable $u_n$ at the step $i$. It is much larger than the typical size $e^{-\la_n}$ of $u_n$. The function $\phi$ is chosen for Lemma~\ref{lem:gain}: when $i$ increases by one, six factors $u_n$, $\bar u_n$ with $\la_n\ge\ell_{i+1}$, or four factors with $\la_n\ge5.5\,\ell_{i+1}$, gain together at least $6\cdot\frac{11}{30}=4\cdot\frac{11}{20}=2.2$ times $\ell_{i+1}-\ell_i$ in the exponents $\eta$; the small term with $\sg_i$ gives the same gain for monomials with very many factors. Let
+\[
+\In_i=\{n\in\Z:\la_n\le4.6\,\ell_i\},\qquad\#_i=\text{the number of the elements of }\In_i .
+\]
+The modes in $\In_i$ are called \emph{inner}, the others \emph{outer} modes at the step $i$. If $n\in\In_i$, then $\jap n\le\#_i$. We put $\tau^{(i)}_n=1.06\,\ell_i-2\eta_i(n)$ for inner $n$, $\tau^{(i)}_n=0$ for outer $n$, and
+\begin{equation}\label{eq:Xhat}
+\upsilon_i(n)=\tau^{(i)}_n+2\eta_i(n),\qquad\Xh^{(i)}_n=e^{-2\upsilon_i(n)}=e^{-2\tau^{(i)}_n}\bigl(R^{(i)}_n\bigr)^2 .
+\end{equation}
+So $\Xh_n^{(i)}=e^{-2.12\ell_i}$ for inner $n$ and $\Xh^{(i)}_n=(R^{(i)}_n)^2$ for outer $n$. This is the unit for the deviation of the action $I_n$ from its centre at the step $i$. For $i=-1$ let $\In_{-1}=\emptyset$ and, for all $n$,
+\begin{equation}\label{eq:minusone}
+R^{(-1)}_n=R_*:=2e^{-0.8\la_0},\qquad\tau^{(-1)}_n=0,\qquad\upsilon_{-1}(n)=0.8\,\la_0,\qquad\Xh^{(-1)}_n=e^{-1.6\la_0}=(R_*/2)^2 .
+\end{equation}
+Finally let
+\begin{equation}\label{eq:zeta}
+\zeta_n=(40\,\jap n\la_na_n)^{1/2} .
+\end{equation}
+
+\begin{lemma}\label{lem:scales}
+For large $\la_0$ the following is true for all $n\in\Z$.
+\begin{enumerate}
+\item[(a)] For $i\ge0$ we have $\eta_i(n)\le0.40002\,\la_n$, $\eta_i(n)\le0.5502\,\ell_i$, $\eta_0(n)\ge0.4\,\la_0$, and $\eta_i(n)\le\eta_{i+1}(n)$. So $R^{(i+1)}_n\le R^{(i)}_n$ for $i\ge0$, and $R^{(0)}_n\le R_*/2$.
+\item[(b)] If $i\ge0$ and $n\in\In_i$, then $\tau^{(i)}_n\ge0.0198\,\ell_i$, hence $e^{-2\tau^{(i)}_n}\le\frac14$, and $\tau^{(i+1)}_n\ge\tau^{(i)}_n$.
+\item[(c)] For $i\ge0$ we have $1.04\,\ell_i\le\upsilon_i(n)\le1.1004\,\ell_i$. So $\Xh_n^{(i)}\le e^{-2.08\ell_i}$ and $1/\Xh_n^{(i)}\le e^{2.2008\ell_i}$.
+\item[(d)] If $-1\le i<i'$, then $\upsilon_{i'}(n)-\upsilon_i(n)\ge0.007\,\ell_i$, i.e.\ $\bigl(\Xh^{(i')}_n/\Xh^{(i)}_n\bigr)^{1/2}\le e^{-0.007\ell_i}$.
+\item[(e)] Let $\beta_i(n)=\la_n-2\eta_i(n)$ for $i\ge0$ and $\beta_{-1}(n)=\la_n-0.8\la_0$. If $\la_n\ge\la_l$ and $i\ge-1$, then
+\[
+0.1999\,(\la_n-\la_l)\le\beta_i(n)-\beta_i(l)\le\la_n-\la_l,\qquad\beta_i(n)\ge0.1999\,\la_n .
+\]
+\item[(f)] For all $i\ge-1$ we have $\displaystyle\sum_{n\in\Z}e^{0.01\la_n}\,\zeta_n/R^{(i)}_n\le\frac1{100}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $\eta_i(n)\le(0.4+2\sg_*)\la_n$ and $\eta_i(n)\le(0.55+11\sg_*)\ell_i$. Since $\la_n\ge\la_0$ and $\phi$ is nondecreasing, $\eta_0(n)\ge\la_0\phi(1)=0.4\la_0$. All three terms in the minimum, and $\sg_i\min(\la_n,5.5\ell_i)$, are nondecreasing in $i$.
+
+(b) For $\la_n\le4.6\ell_i$ we have $2\eta_i(n)\le(2\phi(4.6)+4\sg_*\cdot4.6)\ell_i=1.040184\,\ell_i$. Let $\Delta=\ell_{i+1}-\ell_i=\ell_i/100$. As $\la_n\le4.6\ell_i$, the third term in the minimum is not smaller than the second one at $\ell_i$ and at $\ell_{i+1}$. So $2(\eta_{i+1}-\eta_i)(n)\le\frac{22}{30}\Delta+2(\sg_{i+1}-\sg_i)\la_n\le\frac{22}{30}\Delta+4.6\,\sg_*\ell_i\le0.74\,\Delta$, because $\sg_{i+1}-\sg_i=\sg_*/((i+1)(i+2))\le\sg_*/2$ and $4.6\,\sg_*\ell_i=0.0046\,\Delta$. This is less than $1.06\,\Delta$.
+
+(c) For inner $n$ we have $\upsilon_i(n)=1.06\,\ell_i$. For outer $n$ we have $2\eta_i(n)\ge2\phi(4.6)\ell_i=1.04\,\ell_i$, and $2\eta_i(n)\le(1.1+22\sg_*)\ell_i$.
+
+(d) For $i=-1$ use (c): $1.04\la_0-0.8\la_0=0.24\la_0$. Let $i\ge0$. If $n$ is inner at $i$, then it is inner at $i'$, and the difference is $1.06(\ell_{i'}-\ell_i)\ge0.0106\,\ell_i$. If $n$ is outer at $i'$, then $\la_n>\ell_{i'}$, and for $\ell_i\le\ell\le\ell_{i'}$ the function $\ell\mapsto\min\{\frac{11}{30}\ell+\frac1{30}\la_n,\frac{11}{20}\ell\}$, which is the minimum in \eqref{eq:eta}, has a slope $\ge\frac{11}{30}$. So the difference is $\ge\frac{22}{30}(\ell_{i'}-\ell_i)\ge0.0073\,\ell_i$. If $n$ is outer at $i$ and inner at $i'$, then $2\eta_i(n)\le\frac{22}{30}\ell_i+\frac{9.2}{30}\ell_{i'}+22\sg_*\ell_i$, because $\la_n\le4.6\ell_{i'}$, and $1.06=\frac{22}{30}+\frac{9.2}{30}+\frac{0.6}{30}$. So the difference is $\ge\frac{22}{30}(\ell_{i'}-\ell_i)+0.02\,\ell_{i'}-0.00022\,\ell_i\ge0.027\,\ell_i$.
+
+(e) As a function of $\la_n$, $\beta_i$ is continuous and piecewise linear with slopes between $1-0.8-4\sg_*=0.19996$ and $1$, and $2\eta_i(n)\le0.80004\,\la_n$. For $i=-1$ the slope is $1$, and $\beta_{-1}(n)\ge0.2\,\la_n$.
+
+(f) By (e) $\zeta_n/R^{(i)}_n\le(40\jap n\la_n)^{1/2}e^{-\beta_i(n)}\le(40\jap n\la_n)^{1/2}e^{-0.1999\la_n}$ for all $i\ge-1$. The sum over $n\in\Z$ of $(40\jap n\la_n)^{1/2}e^{-0.1899\la_n}$ converges, and it tends to $0$ for $\la_0\to\infty$.
+\end{proof}
+
+At the step $i$ the perturbation will be of the size $e^{-4.4\ell_i}$, the divisors will be at least $e^{-2.06\ell_i}$, and a Poisson bracket will cost the factor $1/\Xh_n\le e^{2.2008\ell_i}$. The iteration works because $-4.4+2.06+2.2008<0$.
+
+\section{Arithmetic of resonances}\label{sec:arith}
+
+For $k\in\cK\setminus\{0\}$ let $n_1(k)$ be a mode in $\supp k$ with the largest absolute value; if there are two such modes, we choose the positive one. We think of $k$ as a set of $\abs k$ \emph{legs}: each mode $n\in\supp k$ is counted $\abs{k_n}$ times, and all these legs have the sign of $k_n$. For $i\ge0$ let $B_i=2200(i+1)(i+2)$, and let $K_i$ be the set of all $k\in\cK\setminus\{0\}$ with
+\begin{equation}\label{eq:Ki}
+\sum_{\la_n\ge\ell_{i+1}}\abs{k_n}\le5,\qquad\sum_{\la_n\ge5.5\,\ell_{i+1}}\abs{k_n}\le3,\qquad\sum_n\abs{k_n}\min(\la_n,5.5\,\ell_i)\le B_i\ell_i .
+\end{equation}
+Let $K_{-1}=\{k\in\cK:\abs k=4,\ \sum_{\la_n\ge5.5\la_0}\abs{k_n}\le3\}$. The terms with $k\in K_i$ will be removed at the step $i$. The next lemma says that the other terms become smaller by themselves, when we pass to the units of the step $i+1$.
+
+\begin{lemma}\label{lem:gain}
+Let $i\ge0$, $k\in\cK\setminus\{0\}$ and $k\notin K_i$. Then $\sum_n\abs{k_n}\bigl(\eta_{i+1}(n)-\eta_i(n)\bigr)\ge2.2\,(\ell_{i+1}-\ell_i)$.
+\end{lemma}
+
+\begin{proof}
+Let $\Delta=\ell_{i+1}-\ell_i=\ell_i/100$. All differences $\eta_{i+1}(n)-\eta_i(n)$ are $\ge0$. If $\la_n\ge\ell_{i+1}$, then the minimum in \eqref{eq:eta} increases by at least $\frac{11}{30}\Delta$, and if $\la_n\ge5.5\ell_{i+1}$, it increases by $\frac{11}{20}\Delta$. So six legs with $\la_n\ge\ell_{i+1}$, or four legs with $\la_n\ge5.5\ell_{i+1}$, give $\frac{66}{30}\Delta=\frac{44}{20}\Delta=2.2\,\Delta$. The second term in \eqref{eq:eta} increases by at least $(\sg_{i+1}-\sg_i)\min(\la_n,5.5\ell_i)$. If the third condition in \eqref{eq:Ki} fails, then the sum of these increments is at least
+\[
+\frac{\sg_*}{(i+1)(i+2)}\,B_i\ell_i=2200\,\sg_*\ell_i=0.022\,\ell_i=2.2\,\Delta .\qedhere
+\]
+\end{proof}
+
+\begin{lemma}\label{lem:arith}
+There is a number $C_1=C_1(\theta)$ such that with $p_i=\ell_i^{\,C_1}$ for $i\ge0$ and $p_{-1}=p_0$ the following is true for large $\la_0$ and all $i\ge-1$.
+\begin{enumerate}
+\item[(a)] $\abs k\le p_i$ for all $k\in K_i$, and $\#_i\le p_i$ if $i\ge0$.
+\item[(b)] If $k\in K_i$ and $\jap{n_1(k)}>p_i$, then $\abs{k\cdot n^2}\ge\abs{n_1(k)}$. If $k\in\cK$ and $\abs k=4$, then $\abs{k\cdot n^2}\ge2$.
+\item[(c)] If $k\in K_i$ and $\jap{n_1(k)}>p_i$, then
+\[
+\Babs{\sum_n\frac{k_n}{a_n}}\le14\,\jap{n_1(k)}^{\theta-2}\,\frac{\abs{k\cdot n^2}}{a_{n_1(k)}} .
+\]
+\item[(d)] If $i\ge0$, then the number of all $k\in K_i$ with $\jap{n_1(k)}\le p_i$ is at most $e^{0.006\ell_i}$.
+\item[(e)] Let $i\ge0$, $k\in K_i$ and $\abs k\ge6$. Let $k_\low$ be the restriction of $k$ to the modes with $\la_n<\ell_{i+1}$, i.e.\ $(k_\low)_n=k_n$ for these modes and $(k_\low)_n=0$ for the others. Then $k_\low\ne0$, and there is a vector $\dir\in\Z^\La$ with
+\begin{gather*}
+\dir_n=0\text{ if }\la_n\ge\ell_{i+1},\qquad\sum_n\dir_n=0,\qquad\abs{\dir}\le p_i,\\
+k\cdot\dir=\abs{k_\low}_2^2,\qquad\abs k_2\le6\,\abs{k_\low}_2,\qquad\abs{\dir}_2\le6\,\abs{k_\low}_2 .
+\end{gather*}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As $\min(\la_n,5.5\ell_i)\ge\la_0$, the third condition in \eqref{eq:Ki} gives $\abs k\le B_i\ell_i/\la_0=B_i(1.01)^i\le C\ell_i^2$. If $n\in\In_i$, then $\abs n^\theta\le4.6\ell_i$, so $\#_i\le1+2(4.6\ell_i)^{1/\theta}$. We come back to the choice of $C_1$ in a moment.
+
+(b) Let $q=\abs k$, $X=\abs{n_1(k)}$, and $Q=(5.5\ell_{i+1}-\la_0)^{1/\theta}$. A leg $n$ is called \emph{far} if $\abs n\ge Q$, i.e.\ if $\la_n\ge5.5\ell_{i+1}$, and \emph{near} otherwise. There are at most three far legs. Let $R_1$ and $R_2$ be the sums of $sn$ and of $sn^2$ over all near legs $n$, where $s$ is the sign of the leg. Then $\abs{R_1}\le qQ$ and $\abs{R_2}\le qQ^2$. By (a), $q$ and $Q$ are at most powers of $\ell_i$ (of $\ell_0$, if $i=-1$) with exponents which depend only on $\theta$. So we can choose $C_1(\theta)$ such that for large $\la_0$ the statement (a) holds, that $p_i\ge q+5$ and that $p_i\ge12q^2Q^2+1$. Then $\jap{n_1(k)}>p_i$ implies $X\ge12q^2Q^2$. We assume this inequality and put
+\[
+T=\abs{k\cdot n^2} .
+\]
+Since $k\in\cK$, the sum of $sn$ over the far legs is $-R_1$. Without far legs we would have $X<Q$, and with exactly one far leg $X=\abs{R_1}\le qQ$. Both are impossible. So there are two or three far legs, and one of the following cases takes place.
+
+\emph{Case 1: all far legs have the same sign.} Then $T\ge X^2-qQ^2\ge\frac12X^2$.
+
+\emph{Case 2: there are two far legs $f_1$, $f_2$, and they have opposite signs.} Then $f_1\ne f_2$, and $r=\abs{f_1-f_2}=\abs{R_1}$ satisfies $1\le r\le qQ$. One of the numbers $\abs{f_1},\abs{f_2}$ is $X$, so $\abs{f_1+f_2}\ge2X-r$ and
+\[
+T\ge r(2X-r)-qQ^2\ge r(2X-qQ-qQ^2)\ge rX .
+\]
+
+\emph{Case 3: there are three far legs, and they do not have the same sign.} We may replace $k$ by $-k$. So let $g_1,g_2$ be the far legs with the sign $+$ and $g_3$ the one with the sign $-$. Then $g_3=g_1+g_2+R_1$, and an elementary computation gives
+\begin{equation}\label{eq:factor}
+k\cdot n^2=g_1^2+g_2^2-g_3^2+R_2=-2(g_1+R_1)(g_2+R_1)+R_1^2+R_2 .
+\end{equation}
+Let $D_1=\abs{g_1+R_1}=\abs{g_3-g_2}$ and $D_2=\abs{g_2+R_1}=\abs{g_3-g_1}$. Both are $\ge1$, since $g_3$ has another sign than $g_1$ and $g_2$. We number $g_1,g_2$ such that $D_2\le D_1$. As $g_1$, $g_2$ and $g_3$ are at most $D_1+D_2+qQ$ in absolute value, $X\le D_1+D_2+qQ$. By \eqref{eq:factor}, $T\ge2D_1D_2-2q^2Q^2$. Because of $2D_1D_2\ge2(D_1+D_2)-2$ this gives $T\ge2X-2qQ-2-2q^2Q^2\ge X$, and because of $2D_1\ge X-qQ$ it gives
+\begin{equation}\label{eq:T3}
+T\ge(X-qQ)D_2-2q^2Q^2\ge\tfrac12XD_2 .
+\end{equation}
+
+In all three cases $T\ge X$. This proves the first part of (b). Now let $\abs k=4$, $k=\ee_a+\ee_b-\ee_c-\ee_d$ with $a+b=c+d$ and $c\notin\{a,b\}$. Then $k\cdot n^2=a^2+b^2-c^2-(a+b-c)^2=-2(c-a)(c-b)$, and this is a nonzero even number.
+
+(c) We keep the notation and the assumption $X>p_i-1$. Let $G(x)=e^{2\la_0+2\abs x^\theta}$; so $1/a_n=G(n)$, and $G(n)\le G(X)$ for all legs $n$. We show
+\begin{equation}\label{eq:canc}
+\Babs{\sum_nk_nG(n)}\le7X^{\theta-2}\,T\,G(X).
+\end{equation}
+As $X^{\theta-2}\le2(1+X)^{\theta-2}$, this implies (c). We use two remarks.
+
+(i) \emph{Small legs.} A leg $g$ is called small if $\abs g^\theta\le\frac12X^\theta$; then $G(g)\le e^{-X^\theta}G(X)$. All near legs are small, because $X\ge Q^2$ and $Q^\theta\ge4$ give $X^\theta\ge4Q^\theta$. The contribution of any set of small legs to the sum in \eqref{eq:canc} is at most $qe^{-X^\theta}G(X)\le X^{\theta-1}G(X)\le X^{\theta-2}TG(X)$, because $q\le p_i\le X+1$ and $X>p_i-1$ is large.
+
+(ii) \emph{Two legs near each other.} If $g$ and $g'$ have the same sign as numbers, and $\frac12X\le\abs g,\abs{g'}\le X$, then
+\begin{equation}\label{eq:Gdiff}
+\abs{G(g)-G(g')}\le4\theta\abs{g-g'}X^{\theta-1}G(X),
+\end{equation}
+since $G'(x)=2\theta x^{\theta-1}G(x)$ and $x^{\theta-1}\le2X^{\theta-1}$ for $\frac12X\le x\le X$.
+
+\emph{Case 1.} The far legs contribute at most $3G(X)\le6X^{-2}TG(X)$.
+
+\emph{Case 2.} Here $r\le qQ<\frac12X$, so \eqref{eq:Gdiff} applies to $f_1$ and $f_2$. The far legs contribute at most $4\theta rX^{\theta-1}G(X)\le4\theta X^{\theta-2}TG(X)$.
+
+\emph{Case 3.} If $D_2\ge X^{1-\theta}$, then $T\ge\frac12X^{2-\theta}$ by \eqref{eq:T3}, and the far legs contribute at most $3G(X)\le6X^{\theta-2}TG(X)$. Let $D_2<X^{1-\theta}$. Then $\abs{g_2}\le D_2+qQ\le2X^{1-\theta}$, because $qQ\le X^{1/2}$. So $\abs{g_2}^\theta\le2^\theta X^{\theta-\theta^2}\le\frac12X^\theta$, since $X$ is large, and $g_2$ is a small leg. Hence $X=\max(\abs{g_1},\abs{g_3})$, and $\abs{g_1-g_3}=D_2<\frac12X$. By \eqref{eq:Gdiff} and \eqref{eq:T3} the legs $g_1,g_3$ contribute at most $4\theta D_2X^{\theta-1}G(X)\le8\theta X^{\theta-2}TG(X)$.
+
+Together with the small legs we obtain \eqref{eq:canc} in all cases.
+
+(d) Let $\eps=0.005/B_i$ and $w(n)=\min(\la_n,5.5\ell_i)$. By the third condition in \eqref{eq:Ki} the number in question is at most
+\[
+\sum_ke^{\eps(B_i\ell_i-\sum_n\abs{k_n}w(n))}=e^{0.005\ell_i}\prod_{\jap n\le p_i}\Bigl(1+\frac2{e^{\eps w(n)}-1}\Bigr),
+\]
+where the sum is over all integer vectors $k$ on the set $\{\jap n\le p_i\}$. For $x>0$ we have $\log(1+\frac2{e^x-1})\le\frac{2e^{-x}}{1-e^{-x}}\le2e^{-x}(1+\frac1x)$. As $w(n)\ge\la_0$ and $e^{-\eps w(n)}\le e^{-\eps\abs n^\theta}+e^{-5.5\eps\ell_i}$, the logarithm of the product is at most
+\[
+2\Bigl(1+\frac1{\eps\la_0}\Bigr)\Bigl(\sum_{n\in\Z}e^{-\eps\abs n^\theta}+2p_ie^{-5.5\eps\ell_i}\Bigr)\le2\Bigl(1+\frac1{\eps\la_0}\Bigr)\bigl(1+2\,\Gamma(1+\tfrac1\theta)\,\eps^{-1/\theta}+2p_ie^{-0.0275\ell_i/B_i}\bigr).
+\]
+Here $1/\eps=200B_i\le C(1+i)^2$. Moreover $\ell_i/B_i=(\la_0\ell_i)^{1/2}(1.01)^{i/2}/B_i\ge c(\la_0\ell_i)^{1/2}$, so $2p_ie^{-0.0275\ell_i/B_i}\le1$ for large $\la_0$ and all $i$. Hence the logarithm is at most $C(1+i)^C$. For large $\la_0$ this is at most $0.001\,\la_0(1.01)^i=0.001\,\ell_i$ for all $i\ge0$.
+
+(e) By the first condition in \eqref{eq:Ki} at most five legs of $k$ have $\la_n\ge\ell_{i+1}$. As $\abs k\ge6$, $k_\low\ne0$, and $s:=\sum_n(k_\low)_n=-\sum_n(k-k_\low)_n$ satisfies $\abs s\le5$. If $s=0$, let $\dir=k_\low$. If $s\ne0$, let $n_0$ be the smallest positive integer which is not in $\supp k$. Then $n_0\le\abs k+1$, and by (a) $n_0^\theta\le(C(1+i)^2(1.01)^i)^\theta<0.01(1.01)^i\la_0\le\ell_{i+1}-\la_0$ for large $\la_0$, so $\la_{n_0}<\ell_{i+1}$. If $n_0$ were larger than $N$, then all modes in $\La$ would satisfy $\la_n<\ell_{i+1}$, hence $k=k_\low$ and $s=0$. So $n_0\in\La$, and we put $\dir=k_\low-s\,\ee_{n_0}$. Since $k_{n_0}=0$, we have $k\cdot\dir=k\cdot k_\low=\abs{k_\low}_2^2$ in both cases. The other assertions follow from $\abs{\dir}\le\abs k+5\le p_i$, from $\abs k_2\le\abs{k_\low}_2+5$, $\abs{\dir}_2\le\abs{k_\low}_2+5$, and from $\abs{k_\low}_2\ge1$.
+\end{proof}
+
+\begin{remark}
+For $\abs k\ge6$ there are exact resonances $k\cdot n^2=0$, for instance $k=2\ee_{-1}+\ee_2-2\ee_1-\ee_{-2}$. By (b) they have only modes with $\jap n\le p_i$, when they are in $K_i$. They can be controlled only by means of the actions; this is done in Section~\ref{sec:measure}. There is no gain in (b) for four far legs: for $k=\ee_m+\ee_{m+3}-\ee_{m+1}-\ee_{m+2}$ we have $k\cdot n^2=4$ for all $m$. This is the reason for the second condition in \eqref{eq:Ki}.
+\end{remark}
+
+\section{Majorants, Poisson brackets and Lie series}\label{sec:maj}
+
+\subsection{Frames and norms}\label{subsec:frames}
+Let $i\ge-1$. A \emph{centre} at the step $i$ is a vector $\xi=(\xi_n)_{n\in\In_i\cap\La}$ with $0\le\xi_n\le10\la_na_n$; for $i=-1$ it is empty. In this section $i$ and $\xi$ are fixed, and we write $R_n,\tau_n,\Xh_n$ for $R_n^{(i)},\tau_n^{(i)},\Xh_n^{(i)}$. Let $J_n=I_n-\xi_n$ for inner $n$ and $J_n=I_n$ for outer $n$. A \emph{series in the frame} $(i,\xi)$ is a series
+\[
+P=\sum_{k\in\cK,\,m\in\NN^\La}P_{k,m}J^mu^{(k)},\qquad P_{k,m}\in\CC ,
+\]
+and we put $S_n=S_n(k,m)=\abs{k_n}+2m_n$. For $\nu\in\La$ let
+\[
+t_\nu(k,m)=\begin{cases}\jap\nu&\text{if }(k_\nu,m_\nu)=(0,1),\\1&\text{otherwise,}\end{cases}\qquad
+\tilde t_\nu(k,m)=\begin{cases}\jap\nu&\text{if }k_\nu\ne0\text{ or }(k_\nu,m_\nu)=(0,1),\\1&\text{otherwise.}\end{cases}
+\]
+The majorants of $P$ are the following functions of $y\in[0,\infty)^\La$ with values in $[0,\infty]$:
+\[
+\mj P\nu(y)=\sum_{k,m}\abs{P_{k,m}}\,t_\nu(k,m)\prod_ne^{-2\tau_nm_n}y_n^{S_n} ;
+\]
+$\mjt P\nu$ is defined in the same way with $\tilde t_\nu$ in place of $t_\nu$, and $[P]$ with the weight $1$. So
+\begin{equation}\label{eq:useofmaj}
+\abs{P(u)}\le[P](y)\quad\text{if }\abs{u_n}\le y_n\text{ for all }n\text{ and }\abs{J_n}\le e^{-2\tau_n}y_n^2\text{ for all inner }n .
+\end{equation}
+For $0\le\delta<1$ let
+\[
+\cY_i^\delta=\Bigl\{y\in[0,\infty)^\La:\sum_ny_n/R_n\le1-\delta,\ y_n\ge\zeta_n\text{ for inner }n\Bigr\},\qquad\cY_i=\cY_i^0,\qquad\DD_i=\sum_nR_n\partial_{y_n},
+\]
+\[
+\norm P_{i,\delta}=\max_{\nu\in\La}\ \sup_{\cY_i^\delta}\DD_i\mj P\nu,\qquad\norm P_i=\norm P_{i,0} ,
+\]
+and let $\nt P_{i,\delta}$, $\nt P_i$ be defined with $\mjt P\nu$ in place of $\mj P\nu$.
+
+We explain this choice. The operator $\DD_i$ removes one factor $y_n$ in all possible ways and replaces it by its unit. By the conservation of the momentum this mode is determined by the other ones. The other factors are summed with $\sum y_n/R_n\le1$. This is why the bounds do not depend on $N$ (see Section~\ref{subsec:first}). The weight $t_\nu$ records that terms which are linear in $J_\nu$ and do not contain $u_\nu$ carry a factor $1/\jap\nu$. Without this decay the influence of the corrections of the frequencies could not be controlled uniformly in $N$. The norm does not see constant terms.
+
+Since $y_n\le R_n$ on $\cY_i$, we have $R_n\partial_{y_n}y^S\ge S_ny^S$ and $y_n\partial_{y_n}y^S\le R_n\partial_{y_n}y^S$ there. Hence
+\begin{equation}\label{eq:PleD}
+\mj P\nu\le\DD_i\mj P\nu\ \text{ on }\cY_i,\text{ if }P\text{ has no constant term},\qquad y_n\partial_{y_n}[P]\le\DD_i[P]\ \text{ on }\cY_i\text{ for all }n .
+\end{equation}
+
+\emph{The order $\lea$.} We write $y_n=\zeta_n+z_n$ for inner $n$ and $y_n=z_n$ for outer $n$. For power series $A,B$ let $A\lea B$ mean that every coefficient of $A$ \emph{as a power series in $z$} is at most the corresponding coefficient of $B$. For series with nonnegative coefficients this relation is preserved by sums, products and by the derivatives $\partial_{y_n}=\partial_{z_n}$, and it implies $A\le B$ on $\cY_i$. For inner $n$ we have $\jap n\xi_n\le10\jap n\la_na_n=\frac14\zeta_n^2$ and $e^{-2\tau_n}\le\frac14$. So all coefficients of $(1-e^{-2\tau_n})(\zeta_n+z_n)^2-\jap n\xi_n$ are nonnegative, i.e.
+\begin{equation}\label{eq:order}
+\jap n\,\xi_n+e^{-2\tau_n}y_n^2\lea y_n^2\qquad(n\in\In_i).
+\end{equation}
+This would be false for the coefficients as a power series in $y$. It is the reason for the condition $y_n\ge\zeta_n$ in $\cY_i^\delta$.
+
+\begin{lemma}\label{lem:bracket}
+Let $P,P',F$ be series in the frame $(i,\xi)$. Then
+\begin{equation}\label{eq:prodbr}
+\mj{PP'}\nu\lea\mj P\nu\,\mjt{P'}\nu,\qquad\mj{\{P,F\}}\nu\lea\sum_ne^{2\tau_n}\,\partial_{y_n}\mj P\nu\;\partial_{y_n}\mjt F\nu .
+\end{equation}
+The same is true without the weights, i.e.\ with $[\,\cdot\,]$ in place of $\mj{\,\cdot\,}\nu$ and $\mjt{\,\cdot\,}\nu$.
+\end{lemma}
+
+The products $PP'$ and $\{P,F\}$ have to be written as series in the frame. If there are inner modes, then their coefficients are sums of infinitely many terms, since $u_n\bar u_n=\xi_n+J_n$. The proof shows that these sums converge absolutely if the right-hand sides are finite at a point $y$ with $y_n>0$ and $z_n\ge0$ for all $n$. This is the case in all applications.
+
+\begin{proof}
+Both sides are additive in the terms of $P$, $P'$ and $F$, up to the triangle inequality on the left. So we may assume that $P,P',F$ are monomials. These are products over $n$ of monomials in one mode, $J_n^mu_n^{(\kappa)}$ with $u_n^{(\kappa)}=u_n^\kappa$ for $\kappa\ge0$ and $u_n^{(\kappa)}=\bar u_n^{\abs\kappa}$ for $\kappa<0$. We have $\{\prod_nv_n,\prod_nv_n'\}=\sum_n\{v_n,v'_n\}\prod_{l\ne n}v_lv'_l$, and $t_\nu$, $\tilde t_\nu$ depend only on the factor with the mode $\nu$. So it is sufficient to consider one mode. We omit the index $n$ and write $v=J^mu^{(\kappa)}$, $v'=J^{m'}u^{(\kappa')}$, $S=2m+\abs\kappa$, $S'=2m'+\abs{\kappa'}$. The unweighted majorants are $[v]=e^{-2\tau m}y^S$, $[v']=e^{-2\tau m'}y^{S'}$. For an outer mode $\tau=0$ and $J=I$, and we put $\xi=0$ in this case.
+
+\emph{Products without weights.} We have $vv'=J^{m+m'}I^cu^{(\kappa+\kappa')}$ with $c=\frac12(\abs\kappa+\abs{\kappa'}-\abs{\kappa+\kappa'})$. The majorant of $I^c=(\xi+J)^c$ is $(\xi+e^{-2\tau}y^2)^c$, and this is $\lea y^{2c}$ by \eqref{eq:order}. So $[vv']\lea[v][v']$, and by the triangle inequality this holds for all series in one mode.
+
+\emph{Brackets without weights.} The map $D=\{\,\cdot\,,v'\}$ is a derivation, and
+\[
+D(J)=\ii\kappa'v',\qquad D(u)=-\ii\,\partial_{\bar u}v',\qquad D(\bar u)=\ii\,\partial_uv' .
+\]
+First, $[D(J)]=\abs{\kappa'}[v']\lea y\,\partial_y[v']$. Secondly, $\partial_uv'=m'J^{m'-1}\bar u\,u^{(\kappa')}+J^{m'}\partial_uu^{(\kappa')}$. By the product rule for majorants, which was just proved,
+\[
+[\partial_uv']\lea m'e^{-2\tau(m'-1)}y^{2(m'-1)+1+\abs{\kappa'}}+\abs{\kappa'}e^{-2\tau m'}y^{S'-1}\lea e^{2\tau}S'e^{-2\tau m'}y^{S'-1}=e^{2\tau}\partial_y[v'] ,
+\]
+and the same is true for $\partial_{\bar u}v'$. By the Leibniz rule and the product rule for majorants
+\begin{align*}
+[\{v,v'\}]&\lea m\,e^{-2\tau(m-1)}y^{S-2}\cdot y\,\partial_y[v']+\abs\kappa\,e^{-2\tau m}y^{S-1}\cdot e^{2\tau}\partial_y[v']\\
+&=(m+\abs\kappa)\,e^{2\tau}e^{-2\tau m}y^{S-1}\,\partial_y[v']\lea e^{2\tau}\,\partial_y[v]\,\partial_y[v'] ,
+\end{align*}
+because $m+\abs\kappa\le S$.
+
+\emph{Weights.} Let the mode be $\nu$, and let $v''$ be a monomial which occurs in $vv'$ or in $\{v,v'\}$. We have to show that $t_\nu(v'')=\jap\nu$ implies $t_\nu(v)=\jap\nu$ or $\tilde t_\nu(v')=\jap\nu$. If $t_\nu(v'')=\jap\nu$, then $v''=J_\nu$, and hence $\kappa'=-\kappa$. If $\kappa'\ne0$, then $\tilde t_\nu(v')=\jap\nu$. If $\kappa=\kappa'=0$, then $\{v,v'\}=0$, and $vv'=J_\nu^{m+m'}=J_\nu$ implies that $v$ or $v'$ is $J_\nu$.
+\end{proof}
+
+\subsection{Lie series}\label{subsec:lie}
+Let $\ad_FG=\{G,F\}$.
+
+\begin{lemma}\label{lem:lie}
+Let $F,G$ be series in the frame $(i,\xi)$, let $\delta'\ge0$, $\delta>0$, $\delta'+\delta\le\frac12$, $\norm G_{i,\delta'}<\infty$ and
+\begin{equation}\label{eq:chi}
+\chi:=\max_n\bigl(e^{2\tau_n}R_n^{-2}\bigr)\,\nt F_{i,\delta'}<\infty .
+\end{equation}
+\begin{enumerate}
+\item[(a)] $\norm{\{G,F\}}_{i,\delta'+\delta}\le\dfrac{2\chi}\delta\,\norm G_{i,\delta'}$.
+\item[(b)] If $\chi\le\delta/(8e)$, then for every $\nu$ the series $\sum_{r\ge0}\frac{T^r}{r!}\mj{\ad_F^rG}\nu$ and $\sum_{r\ge0}\frac{T^r}{r!}\DD_i\mj{\ad_F^rG}\nu$ converge on $\cY_i^{\delta'+\delta}$ for $0\le T<4$, and for $\abs t\le1$ the series $G_t=\sum_{r\ge0}\frac{t^r}{r!}\ad_F^rG$ satisfies
+\[
+\norm{G_t}_{i,\delta'+\delta}\le\Bigl(1+\frac{8\chi}\delta\Bigr)\norm G_{i,\delta'} .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) We may assume $\chi>0$. Fix $\nu$ and let $g=\mj G\nu$, $V_n=e^{2\tau_n}\partial_{y_n}\mjt F\nu$, $\psi=\DD_i\mjt F\nu$. These are power series in $z$ with nonnegative coefficients. If $a$ is such a series, $z\ge0$ and $W\in[0,\infty)^\La$, then
+\begin{equation}\label{eq:convex}
+a(y+W)\ge a(y)+\sum_nW_n\,\partial_{y_n}a(y) .
+\end{equation}
+Let $y\in\cY_i^{\delta'+\delta}$. First,
+\begin{equation}\label{eq:V1}
+\sum_n\frac{V_n(y)}{R_n}=\sum_n\frac{e^{2\tau_n}}{R_n^2}\,R_n\partial_{y_n}\mjt F\nu(y)\le\max_n\bigl(e^{2\tau_n}R_n^{-2}\bigr)\psi(y)\le\chi .
+\end{equation}
+So $y+\frac\delta\chi V(y)\in\cY_i^{\delta'}$, and \eqref{eq:convex} for $a=\DD_ig$ gives $\sum_nV_n\partial_{y_n}(\DD_ig)\le\frac\chi\delta\norm G_{i,\delta'}$ at the point $y$. Secondly, $y+\delta R_n\ee_n\in\cY_i^{\delta'}$, and \eqref{eq:convex} for $a=\psi$ gives $\delta R_n\partial_{y_n}\psi(y)\le\nt F_{i,\delta'}$. As $\DD_iV_n=e^{2\tau_n}\partial_{y_n}\psi$, we obtain $\DD_iV_n(y)\le\chi R_n/\delta$. Together
+\[
+\DD_i\Bigl(\sum_nV_n\partial_{y_n}g\Bigr)=\sum_nV_n\partial_{y_n}(\DD_ig)+\sum_n(\DD_iV_n)\partial_{y_n}g\le\frac\chi\delta\norm G_{i,\delta'}+\frac\chi\delta\DD_ig\le\frac{2\chi}\delta\norm G_{i,\delta'} .
+\]
+By Lemma~\ref{lem:bracket} $\mj{\{G,F\}}\nu\lea\sum_nV_n\partial_{y_n}g$, and $\DD_i$ preserves the order $\lea$.
+
+(b) Let $r\ge1$. We apply (a) $r$ times, with $\delta/r$ in place of $\delta$ and with $\delta'+j\delta/r$, $j=0,\dots,r-1$, in place of $\delta'$. The number $\chi$ does not increase. As $r^r\le e^rr!$,
+\[
+\frac1{r!}\norm{\ad_F^rG}_{i,\delta'+\delta}\le\frac1{r!}\Bigl(\frac{2\chi r}\delta\Bigr)^r\norm G_{i,\delta'}\le x^r\norm G_{i,\delta'},\qquad x=\frac{2e\chi}\delta\le\frac14 .
+\]
+So $\norm{G_t}_{i,\delta'+\delta}\le(1-x)^{-1}\norm G_{i,\delta'}\le(1+\frac43x)\norm G_{i,\delta'}$, and $\frac83e<8$. The second series in (b) converges for $Tx<1$. For the first one we have to add that by \eqref{eq:V1}
+\[
+\mj{\{G',F\}}\nu\le\sum_nV_n\partial_{y_n}\mj{G'}\nu\le\max_n\frac{V_n}{R_n}\,\DD_i\mj{G'}\nu\le\chi\,\DD_i\mj{G'}\nu\quad\text{on }\cY_i^{\delta'+\delta}
+\]
+for $G'=\ad_F^{r-1}G$, so that also the constant terms are controlled.
+\end{proof}
+
+\subsection{Change of the frame}\label{subsec:frame}
+
+\begin{lemma}\label{lem:frame}
+Let $\xi$ be a centre at the step $i\ge-1$, and let $\xi'$ be a centre at the step $i+1$ with $\xi'_n=\xi_n$ for $n\in\In_i\cap\La$. Then $\cY_{i+1}\subset\cY_i$. Let $P$ be a series in the frame $(i,\xi)$, and denote its majorants by $\mj P\nu_i$. Suppose that they are finite on $\cY_{i+1}$. If $P$ is written as a series in the frame $(i+1,\xi')$, with the majorants $\mj P\nu_{i+1}$, then
+\begin{equation}\label{eq:frame}
+\mj P\nu_{i+1}\lea\mj P\nu_i\ \text{ for all }\nu,\qquad\text{hence}\qquad\DD_{i+1}\mj P\nu_{i+1}\le\DD_{i+1}\mj P\nu_i\ \text{ on }\cY_{i+1} ,
+\end{equation}
+where $\lea$ is the order of the frame $(i+1,\xi')$. Moreover,
+\begin{equation}\label{eq:rescale}
+(\DD_{i+1}y^S)(y)=\prod_n\bigl(R_n^{(i+1)}/R_n^{(i)}\bigr)^{S_n}(\DD_iy^S)(y'),\qquad y'_n=y_n\,R_n^{(i)}/R_n^{(i+1)} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The inclusion follows from $R_n^{(i+1)}\le R_n^{(i)}$ and $\In_i\subset\In_{i+1}$. \eqref{eq:rescale} is seen by inserting $y_n=y_n'R_n^{(i+1)}/R_n^{(i)}$. For \eqref{eq:frame} it suffices to consider monomials, and one mode $n$ after the other. If $n\in\In_i$, then $J_n$ is the same in both frames, and only $e^{-2\tau_n}$ changes; it does not increase by Lemma~\ref{lem:scales}(b). If $n\notin\In_{i+1}$, nothing changes. Let $n\in\In_{i+1}\setminus\In_i$ and $x=e^{-2\tau_n^{(i+1)}}y_n^2$. The factor $I_n^mu_n^{(\kappa)}$ becomes $(\xi'_n+J_n)^mu_n^{(\kappa)}$ with the unweighted majorant $(\xi'_n+x)^my_n^{\abs\kappa}\lea y_n^{2m+\abs\kappa}$, by \eqref{eq:order}. This is sufficient for all weights with $\nu\ne n$, and also for $\nu=n$ if $\kappa\ne0$. Let $\nu=n$ and $\kappa=0$. For $m=1$ the old majorant is $\jap ny_n^2$, and the new one is $\xi'_n+\jap nx\lea\jap n(\jap n\xi'_n+x)\lea\jap ny_n^2$. For $m\ge2$ the old majorant is $y_n^{2m}$. In the new one only the term $m\xi_n'^{\,m-1}x$ gets the factor $\jap n$, and $\jap n\xi_n'^{\,m-1}\le(\jap n\xi'_n)^{m-1}$. So it is $\lea(\jap n\xi'_n+x)^m\lea y_n^{2m}$.
+\end{proof}
+
+\section{Functions of the actions}\label{sec:actions}
+
+Let $i'\ge-1$, let $\xi$ be a centre at the step $i'$, and let $Z=\sum_mz_mJ^m$ be a function of the actions, given as a series in the frame $(i',\xi)$. We write $\Xh=\Xh^{(i')}$, and
+\[
+\hat Z^\nu(X)=\sum_{m\ne0}\abs{z_m}\,t_\nu(m)X^m,\quad X\in[0,\infty)^\La,\qquad t_\nu(m)=\jap\nu\text{ if }m_\nu=1,\quad t_\nu(m)=1\text{ otherwise}.
+\]
+So $\mj Z\nu(y)=\abs{z_0}+\hat Z^\nu(X)$ with $X_n=e^{-2\tau_n}y_n^2$, and for $i'\ge0$ we have $(X_n/\Xh_n)^{1/2}=y_n/R_n^{(i')}$. Consider the condition
+\begin{equation}\label{eq:hyp}
+\hat Z^\nu(X)\le\epsilon\quad\text{for all }\nu\in\La\text{ and all }X\in[0,\infty)^\La\text{ with }\sum_n(X_n/\Xh_n)^{1/2}\le\frac34 .
+\end{equation}
+
+\begin{lemma}\label{lem:deriv}
+Suppose that \eqref{eq:hyp} holds.
+\begin{enumerate}
+\item[(a)] If $X\in[0,\infty)^\La$ and $\sum_n(X_n/\Xh_n)^{1/2}\le\frac18$, then $\partial_{X_l}\partial_{X_n}\hat Z^\nu(X)\le2^8\epsilon/(\Xh_l\Xh_n)$ for all $l,n,\nu$.
+\item[(b)] Let $X^*\in\R^\La$ and $\jap n\abs{X^*_n}\le w_n\Xh_n$ with numbers $w_n\le\frac1{64}$, $\sum_nw_n^{1/2}\le\frac18$. Then the series $Z$ and its derivatives converge at $J=X^*$, and
+\begin{gather}
+\label{eq:grad}
+\abs{\partial_{J_l}Z(X^*)}\le\frac{8\,\epsilon}{\jap l\,\Xh_l},\\
+\label{eq:hess}
+\abs{\partial_{J_l}\partial_{J_n}Z(X^*)}\le\frac{2^9\epsilon}{\Xh_l\Xh_n\max(\jap l,\jap n)}\ \ (l\ne n),\qquad\abs{\partial_{J_l}^2Z(X^*)}\le\frac{2^9\epsilon}{\Xh_l^2} .
+\end{gather}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We use $(s+t)^{1/2}\le s^{1/2}+t^{1/2}$ to check that points belong to the domain in \eqref{eq:hyp}.
+
+(a) Let $X'=X+\frac1{16}(\Xh_l\ee_l+\Xh_n\ee_n)$. If $l\ne n$, then $\sum_j(X'_j/\Xh_j)^{1/2}\le\frac18+\frac14+\frac14$, and as the coefficients are nonnegative, $\epsilon\ge\hat Z^\nu(X')\ge2^{-8}\Xh_l\Xh_n\partial_{X_l}\partial_{X_n}\hat Z^\nu(X)$. If $l=n$, then the sum is $\le\frac18+(\frac18)^{1/2}$, and $\hat Z^\nu(X')\ge\frac12\cdot2^{-6}\Xh_l^2\,\partial^2_{X_l}\hat Z^\nu(X)$.
+
+(b) Let $x_n=\abs{X_n^*}$; so $\sum_n(x_n/\Xh_n)^{1/2}\le\frac18$. The left-hand sides are bounded by the same derivatives of $\sum\abs{z_m}x^m$. We use that $sr^{s-1}\le2r$ for integers $s\ge2$ and $0\le r\le\frac12$.
+
+\emph{Proof of \eqref{eq:grad}.} Let $X'=x+\frac14\Xh_l\ee_l$. This is a point of the domain. The terms with $m_l=1$ are estimated by means of the weight for $\nu=l$:
+\[
+\epsilon\ge\hat Z^l(X')\ge\sum_{m_l=1}\abs{z_m}\,\jap lX'^m\ge\jap l\,\frac{\Xh_l}4\sum_{m_l=1}\abs{z_m}x^{m-\ee_l} .
+\]
+For the terms with $m_l\ge2$ let $r=x_l/X'_l\le4w_l/\jap l\le\frac1{16}$. Then $m_lx^{m-\ee_l}=m_lr^{m_l-1}X'^m/X'_l\le2rX'^m/X_l'$. So these terms contribute at most $2r\epsilon/X'_l\le32w_l\epsilon/(\jap l\Xh_l)\le\epsilon/(\jap l\Xh_l)$.
+
+\emph{Proof of \eqref{eq:hess}.} For $l=n$ use (a). Let $l\ne n$. By symmetry it is sufficient to prove the bound with $\jap l$ in place of $\max(\jap l,\jap n)$. Let $X'=x+\frac1{16}(\Xh_l\ee_l+\Xh_n\ee_n)$, again a point of the domain. For the mode $n$ we use $m_nx_n^{m_n-1}\cdot\frac1{16}\Xh_n\le X_n'^{\,m_n}$. In the terms with $m_l=1$ we use $1\le16X'_l/\Xh_l$. So these terms contribute at most $2^8\hat Z^l(X')/(\jap l\Xh_l\Xh_n)$. For $m_l\ge2$ let $r=x_l/X'_l\le16w_l/\jap l\le1/(4\jap l)$. Then
+\[
+m_lx_l^{m_l-1}=m_lr^{m_l-1}X_l'^{\,m_l-1}\le2r\,\frac{X_l'^{\,m_l}}{X_l'}\le\frac1{2\jap l}\cdot\frac{16}{\Xh_l}\,X_l'^{\,m_l} ,
+\]
+and these terms contribute at most $2^3\cdot2^4\,\epsilon/(\jap l\Xh_l\Xh_n)$. Now $2^8+2^7\le2^9$.
+\end{proof}
+
+In the next lemma the frame of the step $i'$, in which $Z$ is given, is replaced by the frame of a later step.
+
+\begin{lemma}\label{lem:reexp}
+Let $\la_0$ be large, $-1\le i'<i$, let $\xi$ be a centre at the step $i$, and let $Z$ be a function of the actions which is given in the frame $(i',\xi|_{\In_{i'}})$ by a series with \eqref{eq:hyp}. We write $\partial_{I_l}Z$ as a series in the frame $(i,\xi)$. Then for every $\nu\ne l$, and also without a weight, we have on $\cY_i$
+\begin{equation}\label{eq:reexp}
+\DD_i\mj{\partial_{I_l}Z}\nu\le2^9e^{-2.08\ell_i}\,\epsilon\,\max_n\frac1{\Xh_l^{(i')}\Xh_n^{(i')}} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The variables of the old frame are $X_n^\circ+J_n$, where $J_n$ are the new ones, $X_n^\circ=\xi_n$ for $n\in\In_i\setminus\In_{i'}$, and $X_n^\circ=0$ otherwise. Let $X_n=e^{-2\tau_n^{(i)}}y_n^2$, let $X_n^\sharp=X_n^\circ$ for $n\ne\nu$, and $X^\sharp_\nu=\jap\nu X_\nu^\circ$. We claim that, coefficientwise in $X$, $\mj{\partial_{I_l}Z}\nu$ is at most $(\partial_{X_l}\hat Z^\nu)(X^\sharp+X)$. In fact, $\partial_{I_l}$ does not change the exponent of the mode $\nu$, because $\nu\ne l$. A factor $(X_n^\circ+J_n)^m$ with $n\ne\nu$ has the majorant $(X_n^\circ+X_n)^m$. For $n=\nu$ and $X_\nu^\circ=\xi_\nu$ we argue as in the proof of Lemma~\ref{lem:frame}: for $m=1$ we have $\xi_\nu+\jap\nu X_\nu\le\jap\nu(X_\nu^\sharp+X_\nu)$, and for $m\ge2$ the weighted majorant is at most $(X_\nu^\sharp+X_\nu)^m$. Without a weight we take $X^\sharp=X^\circ$.
+
+For a function $h$ of $X$ with nonnegative coefficients we have on $\cY_i$
+\[
+\DD_ih=\sum_n2R_n^{(i)}e^{-2\tau_n^{(i)}}y_n\,\partial_{X_n}h=\sum_n2\,\Xh_n^{(i)}\frac{y_n}{R_n^{(i)}}\,\partial_{X_n}h\le2e^{-2.08\ell_i}\max_n\partial_{X_n}h ,
+\]
+by Lemma~\ref{lem:scales}(c). So \eqref{eq:reexp} follows from Lemma~\ref{lem:deriv}(a), if the point $X^\sharp+X$ satisfies the condition there. Since $X_n^\sharp\le\jap n\xi_n\le\frac14\zeta_n^2$, and $X^\sharp_n=0$ if $n$ is inner at the step $i'$, we have $(X_n^\sharp/\Xh_n^{(i')})^{1/2}\le\zeta_n/R_n^{(i')}$, also for $i'=-1$, where $\Xh_n=(R_*/2)^2$. By Lemma~\ref{lem:scales}(d), (f)
+\[
+\sum_n\Bigl(\frac{X_n^\sharp+X_n}{\Xh_n^{(i')}}\Bigr)^{1/2}\le\sum_n\frac{\zeta_n}{R_n^{(i')}}+\sum_n\Bigl(\frac{\Xh_n^{(i)}}{\Xh_n^{(i')}}\Bigr)^{1/2}\frac{y_n}{R_n^{(i)}}\le\frac1{100}+e^{-0.007\la_0}\le\frac18 .\qedhere
+\]
+\end{proof}
+
+The condition $\nu\ne l$ is necessary. For $Z=I_l^2$ with an outer mode $l$ the weight of $X_l^2$ is $1$, but $\partial_{I_l}Z=2I_l$ has the weight $\jap l$ for $\nu=l$.
+
+\section{The iteration}\label{sec:iteration}
+
+\subsection{Domains}\label{subsec:domains}
+For $i\ge0$ let $\vs_i=e^{-2.12\ell_i}/(16\,\#_i^4)$. For a centre $\xi$ at the step $i\ge0$ let
+\begin{equation}\label{eq:domains}
+\cU_i(\xi)=\Bigl\{u\in V_N:\ \abs{I_n-\xi_n}<\vs_i\text{ for }n\in\In_i\cap\La,\ \sum_{n\notin\In_i}\abs{u_n}/R_n^{(i)}<\tfrac14\Bigr\},
+\end{equation}
+and let $\cV_i(\xi)$ be the same set with $\frac12\vs_i$ in place of $\vs_i$ and $\frac18$ in place of $\frac14$. For $i=-1$ let
+\[
+\cU_{-1}=\Bigl\{u\in V_N:\sum_n\abs{u_n}<R_*\Bigr\},\qquad\cV_{-1}=\Bigl\{u\in V_N:\sum_n\abs{u_n}<\tfrac12R_*\Bigr\} .
+\]
+For $u\in\cU_i(\xi)$ we define $y=y(u)$ by $y_n=\abs{u_n}$ for outer $n$ and $y_n=\max(\zeta_n,e^{\tau_n^{(i)}}\abs{J_n}^{1/2})$ for inner $n$. Then
+\begin{equation}\label{eq:yu}
+\abs{u_n}\le y_n\ \text{for all }n,\qquad\abs{J_n}\le e^{-2\tau_n^{(i)}}y_n^2\ \text{for inner }n,\qquad y(u)\in\cY_i^{1/2}\text{ if }i\ge0 .
+\end{equation}
+In fact, for inner $n$ we have $\abs{u_n}^2\le\xi_n+\abs{J_n}\le\frac14\zeta_n^2+\frac14y_n^2\le y_n^2$ and $e^{\tau_n}\abs{J_n}^{1/2}/R_n=(\abs{J_n}/\Xh_n)^{1/2}\le(e^{2.12\ell_i}\vs_i)^{1/2}=1/(4\,\#_i^2)$. So $\sum_ny_n/R_n\le\frac1{100}+\frac1{4\,\#_i}+\frac14\le\frac12$, because $\#_i\ge\#_0\ge8$ for large $\la_0$. Hence a series $P$ in the frame $(i,\xi)$ with $\norm P_{i,1/2}<\infty$ converges absolutely on $\cU_i(\xi)$, and $\abs{P(u)}\le[P](y(u))$ by \eqref{eq:useofmaj}. The sum of the $y_n(u)/R_n$ is even smaller than $\frac12$, and $\La$ is finite. So the series converges uniformly also for all complex values of the variables near $u$, and $P$ is real analytic on $\cU_i(\xi)$. For $i=-1$ we have $y(u)=(\abs{u_n})_n$. It belongs to $\cY_{-1}$ if $u\in\cU_{-1}$, and to $\cY_{-1}^{1/2}$ if $u\in\cV_{-1}$.
+
+If $\xi'$ is a centre at the step $i+1$ and $\xi=\xi'|_{\In_i}$, then
+\begin{equation}\label{eq:nested}
+\cU_{i+1}(\xi')\subset\cV_i(\xi) .
+\end{equation}
+For $i=-1$ this follows from $\sum_n\abs{u_n}\le\sum_n\zeta_n+\#_0\vs_0^{1/2}+\frac14\max_nR_n^{(0)}\le\frac1{100}R_*+e^{-1.06\la_0}+\frac18R_*<\frac12R_*$. Let $i\ge0$. The condition for $n\in\In_i$ follows from $\vs_{i+1}<\frac12\vs_i$. For the modes outside $\In_i$ we use Lemma~\ref{lem:scales}(d). The modes $n\notin\In_{i+1}$ contribute at most $\frac14\max_nR_n^{(i+1)}/R_n^{(i)}\le\frac14e^{-0.007\ell_i}\le\frac1{32}$ to $\sum_{n\notin\In_i}\abs{u_n}/R_n^{(i)}$. For $n\in\In_{i+1}\setminus\In_i$ we have $\abs{u_n}\le\zeta_n+\vs_{i+1}^{1/2}$ and
+\[
+\frac{\vs_{i+1}^{1/2}}{R_n^{(i)}}=\frac1{4\,\#_{i+1}^2}\Bigl(\frac{\Xh_n^{(i+1)}}{\Xh_n^{(i)}}\Bigr)^{1/2}\le\frac1{4\,\#_{i+1}^2} .
+\]
+So these modes contribute at most $\frac1{100}+\frac1{4\,\#_{i+1}}\le\frac1{100}+\frac1{32}$. The sum is smaller than $\frac18$.
+
+\subsection{The statement}\label{subsec:statement}
+For $i\ge0$ let
+\[
+\cT_i=\bigl\{\xi\in\R^{\In_i\cap\La}:\ \la_0^{-1}\jap n^{-2}a_n\le\xi_n\le10\la_na_n\text{ for all }n\in\In_i\cap\La\bigr\} .
+\]
+We shall define closed sets $\Xi_i\subset\Xi_i^-\subset\cT_i$ by induction: $\Xi_0^-=\cT_0$, and for $i\ge1$
+\[
+\Xi_i^-=\{\xi\in\cT_i:\xi|_{\In_{i-1}}\in\Xi_{i-1}\} ;
+\]
+the set $\Xi_i$ is defined in \eqref{eq:Xi} below. Let
+\[
+\cU_i^-=\bigcup_{\xi\in\Xi_i^-}\cU_i(\xi),\qquad\cU_i=\bigcup_{\xi\in\Xi_i}\cU_i(\xi),\qquad\cV_i=\bigcup_{\xi\in\Xi_i}\cV_i(\xi) .
+\]
+These are open sets, and $\cU_{i+1}^-\subset\cV_i$ by \eqref{eq:nested}. For $i=-1$ there is only one centre, the empty vector; $\Xi_{-1}$ consists of this vector, and for it $\cU_{-1}(\xi)=\cU_{-1}$, $\cV_{-1}(\xi)=\cV_{-1}$.
+
+\begin{proposition}\label{prop:iter}
+For large $\la_0$ there are real analytic functions $H_i$ on $\cU_i^-$ and $F_i$ on $\cU_i$ for $i\ge0$, and $F_{-1}$ on $\cU_{-1}$, with the following properties. Let $H_{-1}=\cH$.
+\begin{enumerate}
+\item[(A)] If $i\ge-1$, $\xi\in\Xi_i$ and $\abs t\le1$, then $\Phi^t_{F_i}$ is defined on $\cV_i(\xi)$ and maps it into $\cU_i(\xi)$. On $\cU_{i+1}^-$ we have $H_{i+1}=H_i\circ\Phi_{F_i}$.
+\item[(B)] $H_i=h_i(I)+P_i$ for $i\ge0$ with
+\begin{equation}\label{eq:hi}
+h_i(I)=c(\kappa)+\sum_nn^2I_n-\frac{b_\kappa}2\sum_nI_n^2+\sum_{-1\le i'<i}Z^{(i')}(I) .
+\end{equation}
+For every $\xi\in\Xi_i^-$ the function $P_i$ is given on $\cU_i(\xi)$ by a series in the frame $(i,\xi)$ without terms with $k=0$, and $\norm{P_i}_i\le\varrho_ie^{-4.4\ell_i}$, where $\varrho_0=\frac12$ and $\varrho_{i+1}=\varrho_i+e^{-0.08\ell_i}$. So $\varrho_i\le1$ for all $i$.
+\item[(C)] Let $i'\ge-1$. For every $\xi\in\Xi_{i'}$ the function $Z^{(i')}$ is given on $\cV_{i'}(\xi)$ by a series in the frame $(i',\xi)$ which satisfies \eqref{eq:hyp} with $\epsilon=\epsilon_{i'}$, where $\epsilon_{-1}=e^{-4.7\la_0}$ and $\epsilon_{i'}=e^{-4.53\ell_{i'}}$ for $i'\ge0$.
+\end{enumerate}
+\end{proposition}
+
+\emph{Functions on unions.} The sets $\cU_i(\xi)$, $\cV_i(\xi)$ and their unions are invariant under all maps $u_n\mapsto e^{\ii\vartheta_n}u_n$, $\vartheta\in\R^\La$. If $G=\sum_kG_k(I)u^{(k)}$ on such a set, then $G_k(I)u^{(k)}$ is the mean value of $G(e^{\ii\vartheta}u)e^{-\ii k\cdot\vartheta}$ over $\vartheta\in[0,2\pi]^\La$. So the function $G$ determines $G_k(I)u^{(k)}$, and it determines $G_k(I)$ where $u^{(k)}\ne0$, hence everywhere by continuity. All definitions below use only this decomposition. Therefore $H_i,P_i,Z^{(i)}$ and $F_i$ are functions on the unions, and a centre $\xi$ is only a label for the power series which represent them on $\cU_i(\xi)$ or $\cV_i(\xi)$. The change of the frame in Lemma~\ref{lem:frame} is a rearrangement of an absolutely convergent series.
+
+\subsection{One transformation}\label{subsec:one}
+The following computation will be used for $i=-1$ and for $i\ge0$. Let $h$ be a function of the actions, let $P$ be given in the frame $(i,\xi)$ by a series with $\norm P_i<\infty$, and let $P_K$ be the sum of some of the terms of this series. Suppose that $F$ is a real function, given by a series in the same frame, with
+\[
+\{h,F\}=-P_K,\qquad\chi:=\max_n\bigl(e^{2\tau_n^{(i)}}(R_n^{(i)})^{-2}\bigr)\,\nt F_i\le\frac\delta{8e},\qquad0<\delta\le\frac14 .
+\]
+Suppose also that $\Phi_F^t$ maps $\cV_i(\xi)$ into $\cU_i(\xi)$ for $\abs t\le1$. Then on $\cV_i(\xi)$
+\begin{equation}\label{eq:transf}
+(h+P)\circ\Phi_F=h+(P-P_K)+\cR,\qquad\cR=\int_0^1\bigl\{P-(1-t)P_K,\,F\bigr\}\circ\Phi_F^t\,dt,
+\end{equation}
+because the derivative of $(h+P-(1-t)P_K)\circ\Phi^t_F$ with respect to $t$ is $(\{h,F\}+\{P-(1-t)P_K,F\}+P_K)\circ\Phi_F^t$. The function $\cR$ is given on $\cV_i(\xi)$ by a series in the frame $(i,\xi)$, and
+\begin{equation}\label{eq:Rest}
+\norm{\cR}_{i,2\delta}\le\frac{4\chi}\delta\,\norm P_i .
+\end{equation}
+In fact, let $0\le s\le1$ and $G=\{P-(1-s)P_K,F\}$. The majorants of $P-(1-s)P_K$ are at most those of $P$, so Lemma~\ref{lem:lie}(a) gives $\norm G_{i,\delta}\le\frac{2\chi}\delta\norm P_i$, and Lemma~\ref{lem:lie}(b) with $\delta'=\delta$ gives $\norm{G_t}_{i,2\delta}\le2\norm G_{i,\delta}$ for the Lie series $G_t$, $\abs t\le1$. With $s=t$ we integrate over $t\in[0,1]$ and obtain \eqref{eq:Rest}. It remains to see that $G_t=G\circ\Phi_F^t$ on $\cV_i(\xi)$. Let $u\in\cV_i(\xi)$. The functions $P$, $P_K$, $F$ and $G$ are real analytic on $\cU_i(\xi)$ (for $i=-1$ they are polynomials), so $t\mapsto G(\Phi_F^t(u))$ is real analytic on a neighbourhood of $[-1,1]$. Its $r$-th derivative at $t=0$ is $(\ad_F^rG)(u)$. By \eqref{eq:yu} $y(u)\in\cY_i^{1/2}\subset\cY_i^{2\delta}$ (for $i=-1$ because of $u\in\cV_{-1}$), so by Lemma~\ref{lem:lie}(b) its Taylor series at $0$ converges for $\abs t<4$. Two real analytic functions on $[-1,1]$ with the same Taylor series at $0$ are equal.
+
+\subsection{The first step}\label{subsec:first}
+Let $h_{-1}=c(\kappa)+\sum n^2I_n$ and $P_{-1}=-\frac{b_\kappa}2\sum I_n^2+Q+P^\sharp$; so $\cH=h_{-1}+P_{-1}$. By \eqref{eq:nopair} we have $t_\nu=1$ for all monomials of $P_{-1}$. So $\mj{P_{-1}}\nu=[P_{-1}]\le C\sum_qW_q$, where $q$ runs through $4,6,\dots,2\deg f+2$ and
+\[
+W_q(y)=\sum y_{n_1}y_{n_2}\cdots y_{n_q}\quad\text{over all }n\in\La^q\text{ with }n_1+\dots+n_{q/2}=n_{q/2+1}+\dots+n_q .
+\]
+Each index in such a tuple is determined by the $q-1$ others. Hence $\DD_{-1}W_q\le qR_*(\sum_ny_n)^{q-1}\le qR_*^q$ on $\cY_{-1}$, and
+\begin{equation}\label{eq:P-1}
+\norm{P_{-1}}_{-1}\le CR_*^4,\qquad\norm Q_{-1}\le CR_*^4,\qquad\norm{P^\sharp}_{-1}\le CR_*^6 .
+\end{equation}
+Let $Q_K=\sum_{k\in K_{-1}}q_ku^{(k)}$ and
+\begin{equation}\label{eq:F-1}
+F_{-1}=\sum_{k\in K_{-1}}\frac{\ii\,q_k}{k\cdot n^2}\,u^{(k)},\qquad\text{so}\quad\{h_{-1},F_{-1}\}=-Q_K
+\end{equation}
+by \eqref{eq:hbracket}. $F_{-1}$ is real because of $K_{-1}=-K_{-1}$ and $q_{-k}=q_k\in\R$. By Lemma~\ref{lem:arith}(b)
+\begin{equation}\label{eq:div-1}
+\jap{n_1(k)}\le p_0\,\abs{k\cdot n^2}\qquad(k\in K_{-1}),
+\end{equation}
+since $\abs{k\cdot n^2}\ge2$, and $\abs{k\cdot n^2}\ge\abs{n_1(k)}\ge\frac12\jap{n_1(k)}$ if $\jap{n_1(k)}>p_0$. The weight $\tilde t_\nu$ of $u^{(k)}$ is at most $\jap{n_1(k)}$. So $\nt{F_{-1}}_{-1}\le p_0\norm Q_{-1}\le Cp_0R_*^4$, and $\chi_{-1}:=R_*^{-2}\nt{F_{-1}}_{-1}\le Cp_0R_*^2$. This is as small as we like for large $\la_0$. On $\cU_{-1}$ we have $\sum_n\abs{\partial_{\bar u_n}F_{-1}}\le\sum_n\partial_{y_n}[F_{-1}](y(u))\le R_*^{-1}\nt{F_{-1}}_{-1}\le Cp_0R_*^3<\frac14R_*$. So an orbit of $F_{-1}$ which starts in $\cV_{-1}$ stays in a compact subset of $\cU_{-1}$ for $\abs t\le1$. This gives (A) for $i=-1$. Section~\ref{subsec:one} applies with $P=P_{-1}$, $P_K=Q_K$ and $\delta=\frac14$, and $\cH\circ\Phi_{F_{-1}}=h_{-1}+P_{-1}-Q_K+\cR_{-1}$ on $\cV_{-1}$ with
+\begin{equation}\label{eq:R-1}
+\norm{\cR_{-1}}_{-1,1/2}\le16\,\chi_{-1}\norm{P_{-1}}_{-1}\le Cp_0R_*^6 .
+\end{equation}
+
+Let $Z^{(-1)}$ be the part of $P^\sharp+\cR_{-1}$ with $k=0$, let $P'_0$ be the part of $P^\sharp+\cR_{-1}$ with $k\ne0$, let $Q_4=Q-Q_K$ and $P_0=Q_4+P_0'$. Then $H_0=\cH\circ\Phi_{F_{-1}}=h_0+P_0$ on $\cU_0^-$ with $h_0$ as in \eqref{eq:hi}.
+
+\emph{(C) for $i'=-1$.} Let $\sum_n(X_n/\Xh_n^{(-1)})^{1/2}\le1$ and $y_n=X_n^{1/2}$. Then $\sum_ny_n\le\frac12R_*$, i.e.\ $y\in\cY^{1/2}_{-1}$. We apply \eqref{eq:PleD} to $Z^{(-1)}$ minus its constant term and obtain
+\[
+\widehat{Z^{(-1)}}{}^\nu(X)\le\DD_{-1}\mj{Z^{(-1)}}\nu(y)\le Cp_0R_*^6=2^6Cp_0e^{-4.8\la_0}\le e^{-4.7\la_0} .
+\]
+
+\emph{(B) for $i=0$.} Let $\xi\in\Xi_0^-=\cT_0$. As $R_n^{(0)}\le\frac12R_*$, we have $\cY_0\subset\cY_{-1}^{1/2}$, and $\DD_0\le\DD_{-1}$ on series with nonnegative coefficients. So Lemma~\ref{lem:frame} gives $\norm{P_0'}_0\le Cp_0R_*^6\le\pp_0e^{-4.8\la_0}$. The part $Q_4$ is the sum of the terms $q_ku^{(k)}$ with $\abs k=4$ and $k\notin K_{-1}$. So all four legs satisfy $\la_n\ge5.5\la_0$. These modes are outer modes at the step $0$, and by \eqref{eq:eta} their units are $R_n^{(0)}=r_0:=e^{-(1.1+11\sg_*)\la_0}$. As above, one leg is determined by the others, and the sum of $y_n$ over these modes is at most $r_0$ on $\cY_0$. Hence $\norm{Q_4}_0\le Cr_0^4=Ce^{-4.4\la_0-44\sg_*\la_0}$. Together
+\[
+\norm{P_0}_0\le\bigl(Ce^{-44\sg_*\la_0}+\pp_0e^{-0.4\la_0}\bigr)e^{-4.4\la_0}\le\tfrac12e^{-4.4\la_0}\qquad\text{for large }\la_0 .
+\]
+
+\emph{Now let $i\ge0$, and suppose that $H_i$ with \textup{(B)} and $Z^{(i')}$ with \textup{(C)} for $-1\le i'<i$ are given.} In Sections~\ref{subsec:freq}--\ref{subsec:newham} we construct $\Xi_i$, $F_i$, $Z^{(i)}$ and $H_{i+1}$.
+
+\subsection{Frequencies}\label{subsec:freq}
+Let $\omega_i(I)=\partial_Ih_i(I)$, a function with values in $\R^\La$. For $\xi\in\Xi_i^-$ let $(\xi,0)$ be the point with $I_n=\xi_n$ for $n\in\In_i\cap\La$ and $I_n=0$ for the other $n$, and let $\omega^{(i)}(\xi)=\omega_i(\xi,0)$. (If $I_l=0$, then $\partial_{I_l}$ is the derivative of the power series. By continuity it does not depend on the centre.) Let $-1\le i'<i$. In the frame $(i',\xi|_{\In_{i'}})$ the point $(\xi,0)$ has the coordinates $J_n=X_n^*$ with
+\[
+X_n^*=\xi_n\text{ for }n\in\In_i\setminus\In_{i'},\qquad X_n^*=0\text{ otherwise.}
+\]
+We have $\jap n\xi_n\le\frac14\zeta_n^2\le w_n\Xh_n^{(i')}$ with $w_n=(\zeta_n/R_n^{(i')})^2$ for $n\in\In_i\setminus\In_{i'}$, also for $i'=-1$. By Lemma~\ref{lem:scales}(f) the numbers $w_n$ satisfy the condition in Lemma~\ref{lem:deriv}(b). So (C) and \eqref{eq:grad} give
+\begin{equation}\label{eq:gradZ}
+\abs{\partial_{I_l}Z^{(i')}(\xi,0)}\le\frac{8\,\epsilon_{i'}}{\jap l\Xh_l^{(i')}}\le\frac{e^{-2.32\,\ell_{i'}}}{\jap l}\qquad(l\in\La),
+\end{equation}
+because $-4.53+2.2008<-2.32$, and $-4.7+1.6<-2.32$ for $i'=-1$. With $\xi_l:=0$ for outer $l$ it follows that
+\begin{equation}\label{eq:freq}
+\abs{\omega^{(i)}_l(\xi)-l^2}\le\abs{b_\kappa}\xi_l+\sum_{i'\ge-1}e^{-2.32\,\ell_{i'}}\le e^{-\la_0} .
+\end{equation}
+For later use we note that by Lemma~\ref{lem:scales}(c) and \eqref{eq:minusone}
+\begin{equation}\label{eq:hessZ}
+\frac{\epsilon_{i'}}{\Xh_l^{(i')}\Xh_n^{(i')}}\le e^{-0.12\,\ell_{i'}}\qquad\text{for all }i'\ge-1\text{ and all }l,n ,
+\end{equation}
+since $-4.53+4.4016=-0.1284$, and $-4.7+3.2=-1.5$ for $i'=-1$.
+
+For $k\in K_i$ let
+\[
+D(k)=\abs{k\cdot\omega^{(i)}(\xi)},\qquad g_k=k\cdot(\omega_i(I)-\omega^{(i)}(\xi)) .
+\]
+$g_k$ is a function of the actions without constant term in the frame $(i,\xi)$, and on $\cY_i$
+\begin{equation}\label{eq:gk}
+\DD_i[g_k]\le e^{-2.07\ell_i},\qquad\text{and}\quad\DD_i\mj{g_k}\nu\le e^{-2.07\ell_i}\ \text{ for all }\nu\text{ with }k_\nu=0 .
+\end{equation}
+To see this, we note first that the part $-b_\kappa\sum_lk_lJ_l$ of $g_k$ contributes
+\[
+\abs{b_\kappa}\sum_l\abs{k_l}e^{-2\tau_l}\,2R_ly_l=2\abs{b_\kappa}\sum_l\abs{k_l}\,\Xh_l^{(i)}\,\frac{y_l}{R_l^{(i)}}\le2\abs{b_\kappa}\abs k\,e^{-2.08\ell_i} ;
+\]
+if $k_\nu=0$, then $J_\nu$ does not occur in it. The part from $Z^{(i')}$ is $\sum_lk_l\partial_{I_l}Z^{(i')}$ minus its constant term. If $k_\nu=0$, then $\nu\ne l$ for all $l$ which occur, and Lemma~\ref{lem:reexp} with \eqref{eq:hessZ} gives the bound $\abs k\,2^9e^{-2.08\ell_i}e^{-0.12\ell_{i'}}$, with and without the weight. The sum over $i'$ converges, and $\abs k\le p_i$. So the left-hand sides in \eqref{eq:gk} are at most $\pp_ie^{-2.08\ell_i}$.
+
+\subsection{The nonresonant centres and the function \texorpdfstring{$F_i$}{F}}\label{subsec:Fi}
+We define
+\begin{equation}\label{eq:Xi}
+\Xi_i=\Bigl\{\xi\in\Xi_i^-:\ \babs{k\cdot\omega^{(i)}(\xi)}\ge e^{-2.06\ell_i}\ \text{ for all }k\in K_i\text{ with }\abs k\ge6\text{ and }\jap{n_1(k)}\le p_i\Bigr\} .
+\end{equation}
+This is a closed set. In fact, if $\xi\in\Xi_i^-$ is close to $\xi_0\in\Xi_i^-$, then the points $u$ with the actions $(\xi,0)$ belong to $\cU_i(\xi_0)$, where $\omega_i$ is given by convergent power series. So $\omega^{(i)}$ is continuous on the closed set $\Xi_i^-$.
+
+Let $\xi\in\Xi_i$ and $k\in K_i$. Then
+\begin{equation}\label{eq:Dk}
+D(k)\ge e^{-2.06\ell_i}\ \text{ if }\jap{n_1(k)}\le p_i,\qquad D(k)\ge\tfrac12\abs{k\cdot n^2}\ge\tfrac12\abs{n_1(k)}\ \text{ if }\jap{n_1(k)}>p_i .
+\end{equation}
+For $\abs k\ge6$ the first statement is \eqref{eq:Xi}; for $\abs k=4$ we have $D(k)\ge2-4e^{-\la_0}$ by Lemma~\ref{lem:arith}(b) and \eqref{eq:freq}. If $\jap{n_1(k)}>p_i$, then $\abs ke^{-\la_0}\le p_ie^{-\la_0}\le\frac12(p_i-1)\le\frac12\abs{n_1(k)}\le\frac12\abs{k\cdot n^2}$, by the same lemma, and the second statement follows. In both cases
+\begin{equation}\label{eq:n1D}
+\frac{\jap{n_1(k)}}{D(k)}\le p_ie^{2.06\ell_i},
+\end{equation}
+because $2\jap{n_1(k)}/\abs{n_1(k)}\le4$ in the second case. We write $P_i=\sum_kP_{i,k}(I)u^{(k)}$ and define
+\begin{equation}\label{eq:Fi}
+F_i=\sum_{k\in K_i}F_{i,k}(I)u^{(k)},\qquad F_{i,k}=\frac{\ii\,P_{i,k}}{k\cdot\omega_i},\qquad\text{so}\quad\{h_i,F_i\}=-P_{i,K}:=-\sum_{k\in K_i}P_{i,k}u^{(k)} .
+\end{equation}
+$F_i$ is real, since $K_i=-K_i$. By \eqref{eq:PleD}, \eqref{eq:gk} and \eqref{eq:Dk} we have $[g_k]\le\DD_i[g_k]\le\frac12D(k)$ on $\cY_i$, and the same with the index $\nu$ if $k_\nu=0$. (In the second case of \eqref{eq:Dk} the divisor is even large.) So $1/(k\cdot\omega_i)=1/(k\cdot\omega^{(i)}(\xi)+g_k)$ can be expanded in powers of $g_k$, and by Lemma~\ref{lem:bracket}
+\begin{equation}\label{eq:Fik}
+[F_{i,k}u^{(k)}]\le\frac2{D(k)}\,[P_{i,k}u^{(k)}]\ \text{ on }\cY_i .
+\end{equation}
+Moreover,
+\begin{equation}\label{eq:Fnorm}
+\nt{F_i}_i\le4p_ie^{2.06\ell_i}\norm{P_i}_i\le e^{-2.339\ell_i} .
+\end{equation}
+
+\begin{proof}[Proof of \eqref{eq:Fnorm}]
+Fix $\nu\in\La$ and $k\in K_i$, and let $A=\mj{P_{i,k}u^{(k)}}\nu$. If $k_\nu\ne0$, then all monomials of $F_{i,k}u^{(k)}$ have the weight $\tilde t_\nu=\jap\nu\le\jap{n_1(k)}$, and $t_\nu=1$. By the product rule in Lemma~\ref{lem:bracket} without weights
+\[
+\mjt{F_{i,k}u^{(k)}}\nu\lea\jap{n_1(k)}\,A\,\sum_{j\ge0}D(k)^{-j-1}\gamma^j\qquad\text{with }\gamma=[g_k] .
+\]
+If $k_\nu=0$, then $\tilde t_\nu=t_\nu$ for all monomials of $P_{i,k}u^{(k)}$, of $g_k$ and of $F_{i,k}u^{(k)}$, and Lemma~\ref{lem:bracket} gives the same estimate with $\gamma=\mj{g_k}\nu$ and without the factor $\jap{n_1(k)}$. In both cases $\gamma\le\DD_i\gamma\le\frac12D(k)$ on $\cY_i$. So the series is $(D(k)-\gamma)^{-1}\le2/D(k)$, and $\DD_i(D(k)-\gamma)^{-1}=(D(k)-\gamma)^{-2}\DD_i\gamma\le2/D(k)$. As $k\ne0$, \eqref{eq:PleD} gives $A\le\DD_iA$. Therefore
+\[
+\DD_i\bigl(A\,(D(k)-\gamma)^{-1}\bigr)\le\frac2{D(k)}\DD_iA+\frac2{D(k)}A\le\frac4{D(k)}\DD_iA ,
+\]
+and by \eqref{eq:n1D} $\DD_i\mjt{F_{i,k}u^{(k)}}\nu\le4p_ie^{2.06\ell_i}\DD_i\mj{P_{i,k}u^{(k)}}\nu$. We take the sum over $k\in K_i$. The second inequality in \eqref{eq:Fnorm} follows from (B), since $2.06-4.4=-2.34$.
+\end{proof}
+
+\subsection{The flow of \texorpdfstring{$F_i$}{F}}\label{subsec:flow}
+Let $\xi\in\Xi_i$, $u\in\cU_i(\xi)$ and $y=y(u)\in\cY_i^{1/2}$. For inner $n$, \eqref{eq:PleD} and \eqref{eq:Fnorm} give
+\[
+\abs{\{I_n,F_i\}}\le\sum_{k\in K_i}\abs{k_n}[F_{i,k}u^{(k)}](y)\le y_n\partial_{y_n}[F_i](y)\le\DD_i[F_i](y)\le e^{-2.339\ell_i}<\tfrac14\vs_i ,
+\]
+as $2.339>2.12$. For outer $n$ we have $\abs{\partial_{\bar u_n}F_i}\le\partial_{y_n}[F_i](y)$, and by Lemma~\ref{lem:scales}(c)
+\[
+\sum_{n\notin\In_i}\frac{\abs{\partial_{\bar u_n}F_i}}{R_n^{(i)}}\le\max_n(R_n^{(i)})^{-2}\,\DD_i[F_i](y)\le e^{(2.2008-2.339)\ell_i}<\tfrac1{16} ;
+\]
+the maximum is over the outer modes. So an orbit of $F_i$ which starts in $\cV_i(\xi)$ stays in a compact subset of $\cU_i(\xi)$ for $\abs t\le1$. This is the first part of (A). $F_i$ is one function on the open set $\cU_i$. So $\Phi_{F_i}:\cV_i\to\cU_i$ is injective, real analytic and symplectic, and it preserves $M$.
+
+\subsection{The new Hamiltonian}\label{subsec:newham}
+Let $\delta_i=\frac1{8(i+2)^2}$. By Lemma~\ref{lem:scales}(c) and \eqref{eq:Fnorm}
+\[
+\chi_i:=\max_n\bigl(e^{2\tau_n^{(i)}}(R_n^{(i)})^{-2}\bigr)\,\nt{F_i}_i\le e^{(2.2008-2.339)\ell_i}\le e^{-0.138\ell_i}\le\frac{\delta_i}{8e}
+\]
+for large $\la_0$ and all $i\ge0$. By Section~\ref{subsec:one}, with $h=h_i$, $P=P_i$, $P_K=P_{i,K}$ and $\delta=\delta_i$, we have $H_i\circ\Phi_{F_i}=h_i+(P_i-P_{i,K})+\cR_i$ on $\cV_i$ with
+\begin{equation}\label{eq:Hnew}
+\norm{\cR_i}_{i,2\delta_i}\le\frac{4\chi_i}{\delta_i}\norm{P_i}_i\le32(i+2)^2e^{-0.138\ell_i-4.4\ell_i}\le e^{-4.53\ell_i}=\epsilon_i .
+\end{equation}
+Let $Z^{(i)}$ be the part of $\cR_i$ with $k=0$, let $h_{i+1}=h_i+Z^{(i)}$, let $P_{i+1}$ be the sum of $P_i-P_{i,K}$ and of the part of $\cR_i$ with $k\ne0$, and let $H_{i+1}=H_i\circ\Phi_{F_i}=h_{i+1}+P_{i+1}$ on $\cU_{i+1}^-\subset\cV_i$.
+
+\emph{(C) for $i'=i$.} Let $\xi\in\Xi_i$ and $\sum_n(X_n/\Xh_n^{(i)})^{1/2}\le\frac34$. We put $y_n=R_n^{(i)}(X_n/\Xh_n^{(i)})^{1/2}$ for outer $n$, and let $y_n$ be the maximum of this number and of $\zeta_n$ for inner $n$. Then $X_n\le e^{-2\tau_n}y_n^2$ and $\sum_ny_n/R_n^{(i)}\le\frac34+\frac1{100}\le1-2\delta_i$, so $y\in\cY_i^{2\delta_i}$. By \eqref{eq:PleD}, applied to $Z^{(i)}$ minus its constant term in the frame $(i,\xi)$, and by \eqref{eq:Hnew} we obtain $\widehat{Z^{(i)}}{}^\nu(X)\le\DD_i\mj{Z^{(i)}}\nu(y)\le\epsilon_i$.
+
+\emph{(B) for $i+1$.} Let $\xi'\in\Xi_{i+1}^-$ and $\xi=\xi'|_{\In_i}\in\Xi_i$. Let $y\in\cY_{i+1}$, and let $y'$ be the point in \eqref{eq:rescale}. Then $y'\in\cY_i$, because $\sum_ny'_n/R_n^{(i)}=\sum_ny_n/R_n^{(i+1)}\le1$ and $y'_n\ge y_n\ge\zeta_n$ for $n\in\In_i$. All monomials $J^mu^{(k)}$ of $P_i-P_{i,K}$ have $k\notin K_i$, and $S_n\ge\abs{k_n}$. So by Lemma~\ref{lem:gain}
+\[
+\prod_n\bigl(R_n^{(i+1)}/R_n^{(i)}\bigr)^{S_n}\le\exp\Bigl(-2\sum_n\abs{k_n}\bigl(\eta_{i+1}(n)-\eta_i(n)\bigr)\Bigr)\le e^{-4.4(\ell_{i+1}-\ell_i)} ,
+\]
+and Lemma~\ref{lem:frame} gives
+\[
+\DD_{i+1}\mj{P_i-P_{i,K}}\nu_{i+1}(y)\le\DD_{i+1}\mj{P_i-P_{i,K}}\nu_i(y)\le e^{-4.4(\ell_{i+1}-\ell_i)}\,\DD_i\mj{P_i}\nu_i(y')\le\varrho_ie^{-4.4\ell_{i+1}} .
+\]
+For the part from $\cR_i$ we use the second term in \eqref{eq:eta}. If $\sg_*\la_0\ge1$, then
+\[
+\frac{R_n^{(i+1)}}{R_n^{(i)}}\le e^{-2(\sg_{i+1}-\sg_i)\la_0}\le\exp\Bigl(-\frac2{(i+1)(i+2)}\Bigr)\le1-\frac1{(i+1)(i+2)}\le1-2\delta_i ,
+\]
+because $e^{-x}\le1-\frac x2$ for $0\le x\le1$. So $\cY_{i+1}\subset\cY_i^{2\delta_i}$. By Lemma~\ref{lem:frame} and \eqref{eq:Hnew} the contribution of $\cR_i$ to $\norm{P_{i+1}}_{i+1}$ is at most $\norm{\cR_i}_{i,2\delta_i}\le e^{-4.53\ell_i}\le e^{-0.08\ell_i}e^{-4.4\ell_{i+1}}$, since $4.4\,\ell_{i+1}=4.444\,\ell_i$. Hence $\norm{P_{i+1}}_{i+1}\le(\varrho_i+e^{-0.08\ell_i})e^{-4.4\ell_{i+1}}$. For large $\la_0$ we have $\sum_{i\ge0}e^{-0.08\ell_i}\le\frac12$. This completes the induction and the proof of Proposition~\ref{prop:iter}.\qed
+
+\section{The nonresonant set has large measure}\label{sec:measure}
+
+\begin{lemma}\label{lem:twist}
+Let $\la_0$ be large, $i\ge0$, $k\in K_i$ and $\abs k\ge6$, and let $\dir$ be the vector in Lemma~\textup{\ref{lem:arith}(e)}. If $t\in\R$ and both $\xi$ and $\xi+t\dir$ belong to $\Xi_i^-$, then
+\[
+\babs{k\cdot\omega^{(i)}(\xi+t\dir)-k\cdot\omega^{(i)}(\xi)}\ge\tfrac12\abs b\,\abs t .
+\]
+\end{lemma}
+
+\begin{proof}
+We have $\supp\dir\subset\{\la_n<\ell_{i+1}\}\subset\In_i$. By \eqref{eq:hi} the difference is $-b_\kappa t\,(k\cdot\dir)+\sum_{-1\le i'<i}\Delta_{i'}$ with
+\[
+\Delta_{i'}=\sum_lk_l\bigl[\partial_{I_l}Z^{(i')}(\xi+t\dir,0)-\partial_{I_l}Z^{(i')}(\xi,0)\bigr],
+\]
+and $k\cdot\dir=\abs{k_\low}_2^2\ge1$. We shall show
+\begin{equation}\label{eq:Delta}
+\abs{\Delta_{i'}}\le e^{-0.11\,\ell_{i'}}\,\abs t\,\abs k_2\,\abs{\dir}_2 .
+\end{equation}
+Since $\abs k_2\abs{\dir}_2\le36\abs{k_\low}_2^2$, the sum of the $\abs{\Delta_{i'}}$ is then at most $\frac14\abs b\abs t\abs{k_\low}_2^2$ for large $\la_0$, and the lemma follows from $\abs{b_\kappa}\ge0.9\abs b$. Note that $\Xi_i^-$ is only a closed set. The segment between the two points need not belong to it. We distinguish two cases.
+
+\emph{Case \textup{(a)}: $\abs{t\dir_n}\le\frac14\vs_{i'}$ for all $n\in\In_{i'}$.} This is always true for $i'=-1$. For $0\le s\le1$ the point $(\xi+st\dir,0)$ has in the frame $(i',\xi|_{\In_{i'}})$ the coordinates $J_n=X_n^*(s)$ with
+\[
+X_n^*=st\dir_n\ (n\in\In_{i'}),\qquad X_n^*=\xi_n+st\dir_n\in[0,10\la_na_n]\ (n\in\In_i\setminus\In_{i'}),\qquad X_n^*=0\ \text{otherwise;}
+\]
+the second statement is true by convexity, because it holds for $s=0$ and $s=1$. For the same reason all numbers $\xi_n+st\dir_n$ are nonnegative. The points $u$ with these actions belong to $\cV_{i'}(\xi|_{\In_{i'}})$, since $\abs{X_n^*}<\frac12\vs_{i'}$ for $n\in\In_{i'}$, and since the other modes satisfy $\sum\abs{X_n^*}^{1/2}/R_n^{(i')}\le\sum\zeta_n/R_n^{(i')}\le\frac1{100}$. On this set $Z^{(i')}$ is given by one power series, also near the point with $s=1$, because $Z^{(i')}$ is one function on $\cV_{i'}$. The hypothesis of Lemma~\ref{lem:deriv}(b) is satisfied with $w_n=1/(64\,\#_{i'}^3)$ for $n\in\In_{i'}$, because then $\jap n\le\#_{i'}$ and $\frac14\vs_{i'}=\Xh_n^{(i')}/(64\,\#_{i'}^4)$, and with $w_n=(\zeta_n/R_n^{(i')})^2$ for the other $n$. In fact, $\sum_nw_n^{1/2}\le\frac18\#_{i'}^{-1/2}+\frac1{100}\le\frac18$. So we can integrate the second derivatives over $s\in[0,1]$, and \eqref{eq:hess} and \eqref{eq:hessZ} give
+\[
+\abs{\Delta_{i'}}\le2^9e^{-0.12\ell_{i'}}\abs t\Bigl(\sum_l\abs{k_l}\abs{\dir_l}+\sum_{l,n}\frac{\abs{k_l}\abs{\dir_n}}{\max(\jap l,\jap n)}\Bigr)\le9\cdot2^9e^{-0.12\ell_{i'}}\,\abs t\,\abs k_2\abs{\dir}_2 .
+\]
+Here we have used Hardy's inequality in the form
+\begin{equation}\label{eq:hardy}
+\sum_{l,n\in\Z}\frac{x_ly_n}{\max(\jap l,\jap n)}\le8\,\abs x_2\,\abs y_2\qquad(x,y\in\ell^2(\Z),\ x_n,y_n\ge0) .
+\end{equation}
+It follows from Schur's test, because for $L=\jap l$
+\[
+\sum_{n\in\Z}\frac{\jap n^{-1/2}}{\max(L,\jap n)}\le\frac2L\sum_{j=1}^Lj^{-1/2}+2\sum_{j>L}j^{-3/2}\le4L^{-1/2}+4L^{-1/2}=8\jap l^{-1/2} .
+\]
+
+\emph{Case \textup{(b)}: not (a).} Then $i'\ge0$ and $\abs t\abs{\dir}_2>\frac14\vs_{i'}$. The estimate \eqref{eq:gradZ} holds at both points: at $\xi$ with the centre $\xi|_{\In_{i'}}$, and at $\xi+t\dir$ with the centre $(\xi+t\dir)|_{\In_{i'}}$; both centres belong to $\Xi_{i'}$, since $i'<i$. As $\sum_{l\in\Z}\jap l^{-2}<4$, we obtain
+\[
+\abs{\Delta_{i'}}\le2e^{-2.32\ell_{i'}}\sum_l\frac{\abs{k_l}}{\jap l}\le4e^{-2.32\ell_{i'}}\abs k_2\le4e^{-2.32\ell_{i'}}\,\frac{4\abs t\abs{\dir}_2}{\vs_{i'}}\,\abs k_2=256\,\#_{i'}^4\,e^{(2.12-2.32)\ell_{i'}}\abs t\,\abs k_2\abs{\dir}_2 .
+\]
+In both cases \eqref{eq:Delta} follows for large $\la_0$.
+\end{proof}
+
+\emph{Conditional laws.} For $\kappa>0$ the set $\{M=\kappa\}\subset V_N$ is a sphere. Let $m_\kappa$ be the measure on it for which $\int\varphi\,d\Leb=\int_0^\infty\int_{\{M=\kappa\}}\varphi\,dm_\kappa\,d\kappa$ (the surface measure divided by $\abs{\nabla M}$), and let
+\[
+\PP_\kappa=\frac{e^{-E}m_\kappa}{\int e^{-E}dm_\kappa} .
+\]
+So $\PP_\kappa$ is the law $\rho_N$ under the condition $M=\kappa$, and $\rho_N(A)=\int_0^\infty\PP_\kappa(A)\,dP^M(\kappa)$ for Borel sets $A\subset V_N$, where $P^M$ is the law of $M$ under $\rho_N$. In the variables $I_n$ and $\arg u_n$ the Lebesgue measure of $V_N$ is, up to a constant, the product measure. So under $\PP_\kappa$ the vector $I=(I_n)_{n\in\La}$ has on the simplex $\{I\in[0,\infty)^\La:\sum I_n=\kappa\}$ the density $\mathrm{const}\cdot e^{-\sum I_n/a_n}$ with respect to the Lebesgue measure of the simplex. Let
+\[
+\cT=\bigl\{I\in[0,\infty)^\La:\ \la_0^{-1}\jap n^{-2}a_n\le I_n\le10\la_na_n\text{ for all }n\in\La\bigr\} .
+\]
+
+\begin{lemma}\label{lem:measure}
+For large $\la_0$, all $\kappa\in(0,\kappa_0]$ and all $i\ge0$ we have
+\[
+\PP_\kappa\bigl\{I\in\cT,\ I|_{\In_i}\in\Xi_i^-\setminus\Xi_i\bigr\}\le e^{-0.03\,\ell_i} .
+\]
+\end{lemma}
+
+\begin{proof}
+For $k\in K_i$ with $\abs k\ge6$ and $\jap{n_1(k)}\le p_i$ let $\bad_k$ be the set of all $I\in\cT$ with $\sum I_n=\kappa$, $I|_{\In_i}\in\Xi_i^-$ and $\babs{k\cdot\omega^{(i)}(I|_{\In_i})}<e^{-2.06\ell_i}$. By \eqref{eq:Xi} the event in the lemma is the union of the events $\{I\in\bad_k\}$. Fix $k$, and let $\dir$ be the vector in Lemma~\ref{lem:arith}(e). As $\sum_n\dir_n=0$ and $\dir\ne0$, the simplex is a union of parallel segments with the direction $\dir$. We estimate the conditional probability of $\bad_k$ on such a segment.
+
+If $I$ and $I+t\dir$ belong to $\bad_k$, then Lemma~\ref{lem:twist} gives $\frac12\abs b\abs t\le2e^{-2.06\ell_i}$. So the part of $\bad_k$ on the segment is contained in an interval of values of $t$ of the length $4e^{-2.06\ell_i}/\abs b$. Let $L$ be the length of the whole segment, measured in $t$. The conditional law of $t$ on the segment has a density proportional to $e^{-st}$ with $s=\sum_n\dir_n/a_n$. This density is at most $\abs s/(1-e^{-\abs sL})\le\abs s+1/L$, and $1/L$ if $s=0$. We have $\abs s\le\abs{\dir}e^{2\ell_{i+1}}\le p_ie^{2\ell_{i+1}}$, because $\la_n<\ell_{i+1}$ on $\supp\dir$. If the segment contains a point $I$ of $\bad_k$, then we move from $I$ in the direction $\dir$ until one of the coordinates with $\dir_n<0$ vanishes. This shows
+\[
+L\ge\min_{\dir_n\ne0}\frac{I_n}{\abs{\dir_n}}\ge\frac1{p_i}\min_{\la_n<\ell_{i+1}}\la_0^{-1}\jap n^{-2}a_n\ge\frac{e^{-2\ell_{i+1}}}{\la_0p_i^3} ,
+\]
+as $\jap n\le\#_i\le p_i$ for these $n$. So the density is at most $\pp_ie^{2\ell_{i+1}}=\pp_ie^{2.02\ell_i}$ on every segment which meets $\bad_k$, and
+\[
+\PP_\kappa\{I\in\bad_k\}\le\pp_i\,e^{2.02\ell_i}\,e^{-2.06\ell_i}\le e^{-0.038\ell_i} .
+\]
+By Lemma~\ref{lem:arith}(d) there are at most $e^{0.006\ell_i}$ vectors $k$.
+\end{proof}
+
+\section{Typical points: the displacement of the actions and the variation of \texorpdfstring{$E$}{E}}\label{sec:typical}
+
+The bound $\abs{\{I_n,F_i\}}\le e^{-2.339\ell_i}$ of Section~\ref{subsec:flow} is much too weak for the modes with small $a_n$. In this section we use that the points in which we are interested have the size $\abs{u_n}\approx a_n^{1/2}$, up to powers of $\jap n$ and $\la_n$.
+
+Let $i\ge-1$, and let $\xi$ be a centre at the step $i$. We call $u\in V_N$ \emph{typical at the step} $i$ (with respect to $\xi$) if
+\begin{equation}\label{eq:typical}
+I_n(u)\le11\la_na_n\ \text{ for all }n\in\La,\qquad\abs{I_n(u)-\xi_n}\le e^{-2\tau_n^{(i)}}\zeta_n^2\ \text{ for }n\in\In_i\cap\La .
+\end{equation}
+Let $y_n^*=\zeta_n$ for inner $n$, $y_n^*=(11\la_na_n)^{1/2}$ for outer $n$, and $\vp_n=y^*_n/R_n^{(i)}$. Then $y_n^*\le\zeta_n$, so $\vp_n\le\zeta_n/R_n^{(i)}$, and $y^*\in\cY_i$ by Lemma~\ref{lem:scales}(f). By \eqref{eq:useofmaj}
+\[
+\abs{P(u)}\le[P](y^*)\qquad\text{if }u\text{ is typical at the step }i,
+\]
+for every series $P$ in the frame $(i,\xi)$ with $[P](y^*)<\infty$. The next lemma uses that every monomial with $k_n\ne0$ contains, besides $u_n$ or $\bar u_n$, another factor which is not much larger than $u_n$.
+
+\begin{lemma}\label{lem:second}
+Let $\la_0$ be large, $n\in\La$, let $P$ be a series in the frame $(i,\xi)$, and let $P^{[n]}$ be the part of $P$ with $k_n\ne0$. Then $[P^{[n]}](y^*)\le8p_i\,\vp_n^2\,\norm P_i$.
+\end{lemma}
+
+\begin{proof}
+Let $\hat y_n=\frac14R_n$ and $\hat y_l=e^{0.01\la_l}y_l^*$ for $l\ne n$, where $R_n=R_n^{(i)}$. By Lemma~\ref{lem:scales}(f) $\sum_l\hat y_l/R_l\le\frac14+\frac1{100}$ and $\zeta_n\le\frac14R_n$, so $\hat y\in\cY_i$. Consider a monomial $J^mu^{(k)}$ of $P$ with $k_n\ne0$, and $y^S=\prod_ly_l^{S_l}$. We remove one factor $y_n$ from $y^S$. Let $n'$ be a mode with the largest absolute value among the remaining factors. We remove also one factor $y_{n'}$; the remaining factors form a multiset of modes, which we call ``rest''. So $y^S=y_n\,y_{n'}\prod_{l\in\mathrm{rest}}y_l$. The contribution of the monomial to $\DD_i[P](\hat y)$ is at least its coefficient times
+\[
+R_{n'}\,\partial_{y_{n'}}y^S\big|_{y=\hat y}\ge R_{n'}\,\hat y_n\prod_{l\in\mathrm{rest}}\hat y_l ,
+\]
+and
+\begin{equation}\label{eq:ratio}
+\frac{(y^*)^S}{R_{n'}\,\hat y_n\prod_{\mathrm{rest}}\hat y_l}=\frac{y_n^*}{\hat y_n}\cdot\frac{y_{n'}^*}{R_{n'}}\prod_{l\in\mathrm{rest}}\frac{y_l^*}{\hat y_l}\le4\,\vp_n\,\vp_{n'}\prod_{l\in\mathrm{rest}}e^{-0.01\la_l} ;
+\end{equation}
+for $l=n$ in the rest we have used $4\vp_n\le e^{-0.01\la_n}$, which follows from Lemma~\ref{lem:scales}(f). It remains to show
+\begin{equation}\label{eq:partner}
+\vp_{n'}\le2p_i\,\vp_n\prod_{l\in\mathrm{rest}}e^{0.01\la_l} .
+\end{equation}
+
+Since $\sum_lk_ll=0$ and $k_n\ne0$, $\abs n$ is at most the sum of $\abs l$ over the other legs of $k$. These legs are among $n'$ and the rest. So $\abs n\le\abs{n'}+\sum_{\mathrm{rest}}\abs l$, and $\abs l\le\abs{n'}$ for all $l$ in the rest. For $x\ge y\ge0$ we have $(x+y)^\theta\le x^\theta+(2^\theta-1)y^\theta$, because $s\mapsto(1+s)^\theta-s^\theta$ is decreasing, and $2^\theta-1\le2^{0.01}-1<0.007$. We apply this for one mode of the rest after the other and obtain
+\begin{equation}\label{eq:lambdan}
+\la_n\le\la_{n'}+0.007\sum_{l\in\mathrm{rest}}\la_l .
+\end{equation}
+Up to a factor which does not depend on $l$ (it is $\frac12$ for $i=-1$ and $1$ for $i\ge0$) we have $\vp_l=c_le^{-\beta_i(l)}$ with $c_l=(40\jap l\la_l)^{1/2}$ for inner $l$ and $c_l=(11\la_l)^{1/2}$ for outer $l$. As $\jap l\le\#_i\le p_i$ for inner $l$, $c_{n'}/c_n\le(\frac{40}{11}p_i\la_{n'}/\la_n)^{1/2}\le2(p_i\la_{n'}/\la_n)^{1/2}$. Now we use Lemma~\ref{lem:scales}(e). If $\la_{n'}\le\la_n$, then
+\[
+\vp_{n'}\le2p_i^{1/2}e^{\la_n-\la_{n'}}\vp_n\le2p_i^{1/2}\,\vp_n\prod_{l\in\mathrm{rest}}e^{0.007\la_l} .
+\]
+If $\la_{n'}>\la_n$, then $\vp_{n'}\le2p_i^{1/2}(\la_{n'}/\la_n)^{1/2}e^{-0.1999(\la_{n'}-\la_n)}\vp_n\le2p_i^{1/2}\vp_n$, since $\la_{n'}/\la_n\le e^{(\la_{n'}-\la_n)/\la_n}$ and $\la_n\ge\la_0$ is large. This proves \eqref{eq:partner}.
+
+By \eqref{eq:ratio} and \eqref{eq:partner} the contribution of each monomial to $[P^{[n]}](y^*)$ is at most $8p_i\vp_n^2$ times its contribution to $\DD_i[P](\hat y)$. The sum is at most $8p_i\vp_n^2\DD_i[P](\hat y)\le8p_i\vp_n^2\norm P_i$.
+\end{proof}
+
+\begin{lemma}\label{lem:drift}
+Let $\la_0$ be large, $i\ge-1$, $\xi\in\Xi_i$, and let $u(s)$, $0\le s\le1$, be an orbit of $F_i$ in $\cU_i(\xi)$. For every $s$ for which $u(s)$ is typical at the step $i$ we have
+\[
+\Babs{\frac{dI_n}{ds}}\le a_ne^{-2\tau_n^{(i)}-0.2\ell_i}\ \ (n\in\In_i),\qquad\Babs{\frac{dI_n}{ds}}\le a_ne^{-0.1\ell_i}\ \ (n\notin\In_i),\qquad\Babs{\frac{dE}{ds}}\le e^{-0.1\ell_i} .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $i\ge0$ and $A_k=[P_{i,k}u^{(k)}](y^*)$ for $k\in K_i$. As $y^*\in\cY_i$, \eqref{eq:Fik} gives $\abs{F_{i,k}u^{(k)}}\le2A_k/D(k)$ at the point $u(s)$, and by Lemma~\ref{lem:second} and (B)
+\begin{equation}\label{eq:Ak}
+\sum_{k\in K_i,\,k_n\ne0}A_k\le8p_i\,\vp_n^2\,e^{-4.4\ell_i}\qquad(n\in\La).
+\end{equation}
+
+\emph{Actions.} We have $dI_n/ds=\{I_n,F_i\}=\ii\sum_kk_nF_{i,k}u^{(k)}$. If $k_n\ne0$, then $\jap n\le\jap{n_1(k)}$, and \eqref{eq:n1D} gives $1/D(k)\le p_ie^{2.06\ell_i}/\jap n$. So by \eqref{eq:Ak}
+\[
+\Babs{\frac{dI_n}{ds}}\le\sum_{k_n\ne0}\abs{k_n}\frac{2A_k}{D(k)}\le\frac{16p_i^3}{\jap n}\,\vp_n^2\,e^{-2.34\ell_i} .
+\]
+For inner $n$ we have $\vp_n^2=40\jap n\la_na_ne^{4\eta_i(n)}$ with $4\eta_i(n)=2.12\ell_i-2\tau_n$, and $\la_n\le4.6\ell_i$. So the bound is $\pp_i\,a_ne^{-2\tau_n-0.22\ell_i}$. For outer $n$ we have $\vp_n^2=11\la_na_n/\Xh_n^{(i)}\le11\la_na_ne^{2.2008\ell_i}$ and $\la_n/\jap n\le\la_0+1$, and the bound is $\pp_i\,a_ne^{-0.1392\ell_i}$.
+
+\emph{The function $E$.} We have $dE/ds=\ii\sum_{k\in K_i}\bigl(\sum_nk_n/a_n\bigr)F_{i,k}u^{(k)}$. We order the vectors $k$ by the mode $w=n_1(k)$. In all cases \eqref{eq:Ak} with $n=w$ will be used.
+
+Let $\jap w>p_i$. Then $w$ is an outer mode, since $\#_i\le p_i$. By Lemma~\ref{lem:arith}(c) and \eqref{eq:Dk}
+\begin{equation}\label{eq:farE}
+\Babs{\sum_n\frac{k_n}{a_n}}\,\frac{2A_k}{D(k)}\le\frac{14\,\jap w^{\theta-2}\abs{k\cdot n^2}}{a_w}\cdot\frac{4A_k}{\abs{k\cdot n^2}}=\frac{56\,\jap w^{\theta-2}}{a_w}\,A_k .
+\end{equation}
+For fixed $w$ the sum over $k$ is at most $56\jap w^{\theta-2}a_w^{-1}\cdot8p_i\vp_w^2e^{-4.4\ell_i}\le\pp_i\,\la_w\jap w^{\theta-2}e^{(2.2008-4.4)\ell_i}$. The sum over $w$ is finite, uniformly in $N$:
+\[
+\sum_{w\in\Z}\la_w\jap w^{\theta-2}\le(\la_0+1)\sum_{w\in\Z}\jap w^{2\theta-2}\le C(\la_0+1) .
+\]
+So all these $k$ contribute at most $\pp_ie^{-2.199\ell_i}$ to $\abs{dE/ds}$.
+
+Let $\jap w\le p_i$. Then $\abs{\sum_nk_n/a_n}\le\abs k/a_w\le p_i/a_w$ and $1/D(k)\le p_ie^{2.06\ell_i}$. In both cases, $w$ inner or outer, $\vp_w^2/a_w\le40\jap w\la_w(R_w^{(i)})^{-2}\le\pp_ie^{2.2008\ell_i}$. So for fixed $w$ the sum over $k$ is at most $\pp_ie^{(2.06+2.2008-4.4)\ell_i}=\pp_ie^{-0.1392\ell_i}$, and there are at most $2p_i$ such $w$. Together $\abs{dE/ds}\le\pp_ie^{-0.1392\ell_i}\le e^{-0.1\ell_i}$.
+
+\emph{The case $i=-1$.} The computation is the same with $q_k$ in place of $P_{-1,k}$, $D(k)=\abs{k\cdot n^2}$ and $\abs{F_{-1,k}u^{(k)}}\le A_k/D(k)$. All modes are outer modes. By \eqref{eq:div-1} $1/D(k)\le p_0/\jap{n_1(k)}$, by \eqref{eq:P-1} $\norm Q_{-1}\le CR_*^4=16Ce^{-3.2\la_0}$, and $\vp_n^2=11\la_na_n/R_*^2=\frac{11}4\la_na_ne^{1.6\la_0}$. So all three bounds contain the factor $\pp_0e^{(1.6-3.2)\la_0}=\pp_0e^{-1.6\la_0}$.
+\end{proof}
+
+In \eqref{eq:farE} the factor $\jap w^{\theta-2}$ is decisive. The estimate $\abs{\sum k_n/a_n}\le\abs k/a_w$ together with $D(k)\ge\frac12\abs w$ would only give the sum $\sum_w\la_w/\jap w$, which diverges for $N\to\infty$.
+
+\section{Proof of Proposition~\ref{prop:main}}\label{sec:end}
+
+Let $\la_0$ be large, and let
+\begin{equation}\label{eq:eps}
+\eps_1=\sum_{i\ge-1}e^{-0.1\ell_i}\le\frac1{10},\qquad\eps_2=\sum_{i\ge0}e^{-0.03\ell_i}\le\frac18,\qquad\eps_3=\sum_{n\in\Z}\bigl(\la_0^{-1}\jap n^{-2}+e^{-10\la_n}\bigr)\le\frac1{100} .
+\end{equation}
+These numbers depend only on $\la_0$ and $\theta$, and they tend to $0$ for $\la_0\to\infty$. We fix $N\ge1$, $T>0$ and $\kappa\in(0,\kappa_0]$. We choose $J\ge1$ so large that $\la_N\le4.6\,\ell_J$, i.e.\ all modes $n\in\La$ are inner modes at the step $J$, and that
+\begin{equation}\label{eq:J}
+T\,e^{-4.4\ell_J}\le\frac1{100\,(2N+1)}\,e^{-2.2\ell_J}\min_{n\in\La}a_n .
+\end{equation}
+$J$ depends on $N$ and $T$, but no estimate below depends on $J$. By Proposition~\ref{prop:iter}(A) and \eqref{eq:nested} the map
+\[
+\Psi=\Phi_{F_{-1}}\circ\Phi_{F_0}\circ\dots\circ\Phi_{F_{J-1}}
+\]
+is defined on $\cU_J$, and there $\cH\circ\Psi=H_J$. It is real analytic, injective and symplectic, and it preserves $M$.
+
+\emph{Step 1: the map $\Psi$ changes $E$ and the actions only a little.} Let $\xi\in\Xi_J$, $v\in V_N$ and
+\begin{equation}\label{eq:near}
+\abs{I_n(v)-\xi_n}\le\tfrac1{100}e^{-2.2\ell_J}a_n\qquad\text{for all }n\in\La .
+\end{equation}
+We claim that $v\in\cU_J(\xi)$ and
+\begin{equation}\label{eq:step1}
+\abs{E(\Psi(v))-E(v)}\le\eps_1,\qquad\abs{I_n(\Psi(v))-I_n(v)}\le\eps_1a_n\ \text{ for all }n\in\La .
+\end{equation}
+The first claim follows from $2.2>2.12$. Let $v_J=v$ and $v_i=\Phi_{F_i}(v_{i+1})$ for $i=J-1,\dots,-1$; so $\Psi(v)=v_{-1}$. Let
+\[
+c_j(n)=e^{-2\tau_n^{(j)}-0.2\ell_j}\ \text{ if }n\in\In_j,\qquad c_j(n)=e^{-0.1\ell_j}\ \text{ if }n\notin\In_j,\qquad b_i(n)=\tfrac1{100}e^{-2.2\ell_J}+\sum_{i\le j<J}c_j(n) .
+\]
+We show by downward induction on $i$ that on the whole orbit $\Phi_{F_i}^s(v_{i+1})$, $0\le s\le1$, from $v_{i+1}$ to $v_i$
+\begin{equation}\label{eq:indstep}
+\abs{I_n-\xi_n}\le a_nb_i(n)\qquad\text{for all }n\in\La .
+\end{equation}
+First we compare $b_i(n)$ with the condition \eqref{eq:typical}. If $n\in\In_i$, then $n\in\In_j$ and $\tau_n^{(j)}\ge\tau_n^{(i)}$ for $j\ge i$, by Lemma~\ref{lem:scales}(b), and $2\tau_n^{(i)}\le2.12\,\ell_i\le2.2\,\ell_J$. So $b_i(n)\le(\frac1{100}+\sum_{j\ge0}e^{-0.2\ell_j})e^{-2\tau_n^{(i)}}\le\frac12e^{-2\tau_n^{(i)}}$. If $n\notin\In_i$, then $b_i(n)\le\frac1{100}+\eps_1\le\frac12$. Since $\xi_n\le10\la_na_n$ and $\zeta_n^2=40\jap n\la_na_n$, every point with \eqref{eq:indstep} is typical at the step $i$ with respect to $\xi|_{\In_i}$.
+
+Now let $i\le J-1$, and suppose that $v_{i+1}$ satisfies \eqref{eq:indstep} with $b_{i+1}(n)$; for $i+1=J$ this is \eqref{eq:near}. We have $v_{i+1}\in\cU_{i+1}(\xi|_{\In_{i+1}})$, for $i+1=J$ by the first claim and for $i+1<J$ by (A), applied in the step before, and $\cU_{i+1}(\xi|_{\In_{i+1}})\subset\cV_i(\xi|_{\In_i})$ by \eqref{eq:nested}. So by (A) the orbit $u(s)=\Phi^s_{F_i}(v_{i+1})$, $0\le s\le1$, stays in $\cU_i(\xi|_{\In_i})$. Let $s^*$ be the largest number in $[0,1]$ such that \eqref{eq:indstep} holds for $0\le s\le s^*$. For these $s$ the point $u(s)$ is typical, and Lemma~\ref{lem:drift} gives $\abs{dI_n/ds}\le a_nc_i(n)$. Hence $\abs{I_n(u(s))-\xi_n}\le a_n(b_{i+1}(n)+s\,c_i(n))$ for $s\le s^*$. For $s<1$ this is strictly smaller than $a_nb_i(n)$, so $s^*=1$ by continuity. This proves \eqref{eq:indstep}. Moreover, Lemma~\ref{lem:drift} gives $\abs{E(v_i)-E(v_{i+1})}\le e^{-0.1\ell_i}$ and $\abs{I_n(v_i)-I_n(v_{i+1})}\le a_nc_i(n)\le a_ne^{-0.1\ell_i}$. The sum over $i$ gives \eqref{eq:step1}.
+
+\emph{Step 2: dynamics.} Let $v\in V_N$, $M(v)=\kappa$ and $\xi:=I(v)\in\Xi_J$. Let $v(t)$ be the orbit of $H_J$ with $v(0)=v$. As long as $v(t)\in\cU_J(\xi)$ we have by \eqref{eq:PleD}, with $y=y(v(t))$,
+\[
+\Babs{\frac{dI_n}{dt}}=\abs{\{I_n,P_J\}}\le y_n\partial_{y_n}[P_J](y)\le\norm{P_J}_J\le e^{-4.4\ell_J} .
+\]
+By \eqref{eq:J} this gives $\abs{I_n(v(t))-\xi_n}\le\frac1{100(2N+1)}e^{-2.2\ell_J}a_n$ for $\abs t\le T$. So $v(t)$ exists and stays in $\cU_J(\xi)$ for $\abs t\le T$, it satisfies \eqref{eq:near}, and $\abs{E(v(t))-E(v)}\le\frac1{100}e^{-2.2\ell_J}$. Let $u=\Psi(v)$. As $\Psi$ is symplectic and $\cH\circ\Psi=H_J$, $\Psi(v(t))$ is the orbit of $\cH$ which starts at $u$. We have $M(u)=\kappa$, so by \eqref{eq:same} it has the same actions as $\Phi^N_tu$. We apply Step~1 to $v(t)$ and to $v$ and obtain for all $\abs t\le T$ and all $n\in\La$
+\begin{equation}\label{eq:step2}
+\abs{E(\Phi^N_tu)-E(u)}\le2\eps_1+e^{-2.2\la_0},\qquad\abs{I_n(\Phi^N_tu)-I_n(u)}\le\bigl(2\eps_1+e^{-2.2\la_0}\bigr)a_n .
+\end{equation}
+
+\emph{Step 3: the measure for fixed mass.} Let $K_\kappa=\Psi(\{v\in V_N:M(v)=\kappa,\ I(v)\in\Xi_J\})$. This is a compact set, and by Step~2 all its points satisfy \eqref{eq:step2} for $\abs t\le T$ and $n\in\La$. $\Psi$ preserves the Lebesgue measure and the function $M$. So it preserves the measures $m_\kappa$, because $m_\kappa$ is determined by $d\Leb=dM\wedge m_\kappa$ on $\{M=\kappa\}$, where $dM\ne0$. By \eqref{eq:step1}
+\[
+\PP_\kappa(K_\kappa)=\frac{\int_{\{I(v)\in\Xi_J\}}e^{-E(\Psi(v))}\,dm_\kappa(v)}{\int e^{-E}\,dm_\kappa}\ge e^{-\eps_1}\,\PP_\kappa\{I\in\Xi_J\} .
+\]
+If $I\in\cT$ and $I$ does not belong to the events of Lemma~\ref{lem:measure} for $i=0,\dots,J$, then it follows by induction that $I|_{\In_i}\in\Xi_i$ for $i=0,\dots,J$; for $i=J$ this is $I\in\Xi_J$. Hence
+\begin{equation}\label{eq:step3}
+\PP_\kappa(K_\kappa)\ge e^{-\eps_1}\bigl(\PP_\kappa\{I\in\cT\}-\eps_2\bigr) .
+\end{equation}
+
+\emph{Step 4: conclusion.} Let $A_{N,T}$ be the set of all $u\in V_N$ which satisfy \eqref{eq:step2} for all $\abs t\le T$ and $n\in\La$. It is closed and does not depend on $\kappa$ or $J$, and $K_\kappa\subset A_{N,T}$ for all $\kappa\in(0,\kappa_0]$. Under $\rho_N$ the variables $I_n/a_n$ are independent and exponentially distributed with the mean value $1$. So
+\[
+\rho_N\{I\notin\cT\}\le\sum_{n\in\La}\bigl(\la_0^{-1}\jap n^{-2}+e^{-10\la_n}\bigr)\le\eps_3 .
+\]
+If $I\in\cT$, then $M\le\sum_n10\la_na_n\le\kappa_0$ for large $\la_0$. So $\PP_\kappa\{I\in\cT\}=0$ for $\kappa>\kappa_0$. We integrate \eqref{eq:step3} over $\kappa\in(0,\kappa_0]$ with respect to the law $P^M$ of $M$ under $\rho_N$ and obtain
+\begin{equation}\label{eq:final}
+\rho_N(A_{N,T})\ge\int_{(0,\kappa_0]}\PP_\kappa(A_{N,T})\,dP^M(\kappa)\ge e^{-\eps_1}\bigl(\rho_N\{I\in\cT\}-\eps_2\bigr)\ge e^{-\eps_1}(1-\eps_2-\eps_3)\ge\frac34 .
+\end{equation}
+(The objects in Sections~\ref{sec:iteration}--\ref{sec:end} depend on $\kappa$. But only the lower bound \eqref{eq:step3} for $\PP_\kappa(A_{N,T})\ge\PP_\kappa(K_\kappa)$ is used, for each single $\kappa$, and $A_{N,T}$ does not depend on $\kappa$.) On $A_{N,T}$ we have $E(\Phi^N_tu)-E(u)\le\frac15+\frac1{100}\le1$ for $\abs t\le T$. This proves Proposition~\ref{prop:main}, and with it Theorem~\ref{thm:main}.\qed
+
+\section{Large \texorpdfstring{$\lambda_0$}{lambda}: proof of Theorem~\ref{thm:large}}\label{sec:large}
+
+Let $0<\delta<1$ and $\delta'=\frac18\delta$. The numbers $\eps_1,\eps_2,\eps_3$ in \eqref{eq:eps} and $\sum_n(1+n^2)a_n$ tend to $0$ for $\la_0\to\infty$. So for large $\la_0$, now depending also on $\delta$,
+\begin{equation}\label{eq:small}
+2\eps_1+e^{-2.2\la_0}\le\delta',\qquad e^{-\eps_1}(1-\eps_2-\eps_3)\ge1-\delta',\qquad\rho\{\norm u_{H^1}>\delta_0\}\le\delta' .
+\end{equation}
+For $N\ge1$ and $T>0$ let $A'_{N,T}$ be the set of all $u\in V_N$ with
+\[
+\abs{E(\Phi^N_tu)-E(u)}\le\delta'\quad\text{and}\quad\abs{I_n(\Phi^N_tu)-I_n(u)}\le\delta'a_n\ \text{ for all }n\in\La,\qquad\text{if }\abs t\le T .
+\]
+This set contains the set $A_{N,T}$ of Section~\ref{sec:end}, so $\rho_N(A'_{N,T})\ge1-\delta'$ by \eqref{eq:final}. The sets $A'_{N,T}$ are closed and decrease when $T$ increases. Hence $A'_N:=\bigcap_{T>0}A'_{N,T}$ is closed and $\rho_N(A_N')\ge1-\delta'$.
+
+\emph{\textup{(a)}} By \eqref{eq:small} the assumptions of Proposition~\ref{prop:reduction} hold with $\alpha=\beta=\gamma=\delta'$. So we obtain a measure $\mu=g\rho$ with the properties in Theorem~\ref{thm:main} and $0\le g\le e^{\delta'}/(1-2\delta')$. For $0\le x\le\frac18$ we have $e^x\le1+x+x^2\le(1+8x)(1-2x)$, because $17x^2\le5x$. So $g\le1+8\delta'=1+\delta$. Then $\mu(A)-\rho(A)=\int_A(g-1)\,d\rho\le\delta$ for all Borel sets $A$. The same estimate for the complement of $A$ gives $\rho(A)-\mu(A)\le\delta$.
+
+\emph{\textup{(b)}} Let $Y_N=\{u\in C^\infty(\T):\norm u_{H^1}\le2\delta_0,\ \Pi_Nu\in A'_N\}$ and $Y=\bigcap_{m\ge1}\bigcup_{N\ge m}Y_N$. These are Borel sets, and $\rho(Y_N)\ge1-2\delta'$, because $\rho_N$ is the image of $\rho$ under $\Pi_N$. So $\rho(\bigcup_{N\ge m}Y_N)\ge1-2\delta'$ for all $m$, and $\rho(Y)\ge1-2\delta'\ge1-\delta$. Let $u_0\in Y$. By Lemma~\ref{lem:flow} the solution $u(t)=\Phi_tu_0$ exists for all times, is unique and belongs to $C(\R;C^\infty(\T))$. Let $n\in\Z$ and $t\in\R$. There are infinitely many $N\ge\abs n$ with $\Pi_Nu_0\in A'_N$, and for these $N$ the $n$-th Fourier coefficient $v_{N,n}(t)$ of $\Phi^N_t\Pi_Nu_0$ satisfies $\babs{\abs{v_{N,n}(t)}^2-\abs{u_n(0)}^2}\le\delta'a_n$. By Lemma~\ref{lem:flow}(c) $v_{N,n}(t)\to u_n(t)$ for $N\to\infty$. Hence $\babs{\abs{u_n(t)}^2-\abs{u_n(0)}^2}\le\delta'a_n$. This proves Theorem~\ref{thm:large}.\qed
+
+\section{Comments}\label{sec:comments}
+
+\emph{Where the hypotheses are used.} (1) $f'(0)\ne0$ is used in the choice of $\kappa_0$ and in Lemma~\ref{lem:twist}. Without it this proof cannot work. Let $f(y)=cy^2$, so $b_\kappa=6c\kappa$, and let $N\ge2$ and $k=2\ee_{-1}+\ee_2-2\ee_1-\ee_{-2}$. This is an element of $K_0$ with $\abs k=6$ and $k\cdot n^2=0$. For typical data $\kappa\le\pp_0e^{-2\la_0}$, and the estimates of Section~\ref{subsec:freq} give $\abs{k\cdot\omega^{(0)}(\xi)}\le\pp_0e^{-3.1\la_0}$ for all $\xi\in\cT_0$. This is smaller than the bound $e^{-2.06\la_0}$ in \eqref{eq:Xi}. So $\Xi_0$ is empty for these $\kappa$, and the iteration stops.
+
+(2) The conservation of the momentum excludes the terms with $\abs k=2$. It shows that one leg of $k$ is determined by the others, which gives estimates uniform in $N$, and it is used for the lower bound of the divisors and in Lemma~\ref{lem:second}. The gauge invariance and the conservation of the mass are used for \eqref{eq:nopair}. This property and the weights $t_\nu$ give the decay in \eqref{eq:hess}.
+
+(3) The dimension one is used in Lemma~\ref{lem:arith}(b), (c). For the equation on $\T^2$ let $k$ be given by the corners of a rectangle with integer coordinates, with alternating signs. Then $\abs k=4$ and $\sum k_n\abs n^2=0$, and already $F_{-1}$ is not defined.
+
+(4) The special form of $a_n$ is used for the cancellation in Lemma~\ref{lem:arith}(c), for the count in Lemma~\ref{lem:arith}(d) and for the sums in Lemma~\ref{lem:scales}(f). The bound $\theta\le1/100$ is used for \eqref{eq:lambdan}; at the other places $\theta<\frac12$ would be sufficient. We have not tried to find the best range.
+
+(5) $f$ is a polynomial. This is used in Lemma~\ref{lem:frozen} and in \eqref{eq:P-1}, where the number of the degrees has to be finite.
+
+\emph{Which terms are not removed.} The quadratic form $-\frac{b_\kappa}2\sum I_n^2$ and the functions $Z^{(i)}(I)$ stay in the Hamiltonian; they move the frequencies. For fixed $N$ the function $P_J$ remains at the end. It is used only for times $\abs t\le T$, and $J$ is chosen after $T$. This is why no convergence of transformations is needed for $N\to\infty$ and $T\to\infty$.
+
+\emph{The size of $\la_*$.} For $\theta=1/100$ already the count in Lemma~\ref{lem:arith}(d), as it is written, needs $\la_0$ of the order $10^{1500}$. We have not tried to improve this. The number $8e$ in Theorem~\ref{thm:main} has no special meaning; see Theorem~\ref{thm:large}(a).
+
+\emph{The delicate points.} At the following places a small change of a statement would make it false or useless. The order $\lea$ in \eqref{eq:order} and \eqref{eq:prodbr} refers to power series in $z=y-\zeta$, and not in $y$. In Lemma~\ref{lem:reexp} the condition $\nu\ne l$ is necessary; where the lemma is used, it follows from $k_\nu=0$ in \eqref{eq:gk}. Case~(b) in the proof of Lemma~\ref{lem:twist} is needed, because the two points belong to a closed set on which no Lipschitz estimate for the functions $\partial Z^{(i')}$ is available. The vector $\dir$ has to satisfy $\sum\dir_n=0$, because the mass is fixed. Without the factor $\jap{n_1(k)}^{\theta-2}$ in Lemma~\ref{lem:arith}(c) our bound for the variation of $E$ would not be uniform in $N$.
+
+\appendix
+\section{Notation, order of the choices, and the numbers in the proof}\label{app:numbers}
+
+\emph{Notation.} Besides Section~\ref{subsec:conv}: $\cK$, $u^{(k)}$, $k\cdot n^2$, $\cH=\cH^\kappa$, $b_\kappa$ (Section~\ref{sec:ham}); $\sg_i$, $\eta_i(n)$, $R_n^{(i)}$, $\In_i$, $\#_i$, $\tau_n^{(i)}$, $\upsilon_i(n)$, $\Xh_n^{(i)}$, $\zeta_n$, $\beta_i(n)$ (Section~\ref{sec:scales}); $n_1(k)$, $B_i$, $K_i$, $p_i$, $k_\low$, $\dir$ (Section~\ref{sec:arith}); $J_n$, $t_\nu$, $\mj P\nu$, $\mjt P\nu$, $\cY_i^\delta$, $\DD_i$, $\norm\cdot_{i,\delta}$, $\nt\cdot_{i,\delta}$, $\lea$ (Section~\ref{subsec:frames}); $\hat Z^\nu$ (Section~\ref{sec:actions}); $\vs_i$, $\cU_i(\xi)$, $\cV_i(\xi)$, $y(u)$, $\cT_i$, $\Xi_i^-$, $\Xi_i$, $h_i$, $P_i$, $F_i$, $Z^{(i)}$, $\epsilon_i$, $\omega_i$, $\omega^{(i)}(\xi)$, $D(k)$, $g_k$, $\delta_i$, $\chi_i$ (Section~\ref{sec:iteration}); $m_\kappa$, $\PP_\kappa$, $\cT$ (Section~\ref{sec:measure}); $y_n^*$, $\vp_n$, $A_k$ (Section~\ref{sec:typical}); $\eps_1,\eps_2,\eps_3$, $J$, $\Psi$ (Section~\ref{sec:end}).
+
+\emph{The order of the choices.} Given are $f$ and $\theta$, and $\delta$ in Theorem~\ref{thm:large}. First $\delta_0(f)$ and $\kappa_0(f)$ are chosen (Lemma~\ref{lem:flow} and the end of Section~\ref{sec:ham}). The numbers $\sg_*=10^{-5}$, $B_i=2200(i+1)(i+2)$ and the function $\phi$ are absolute. Then $C_1(\theta)$ is chosen in the proof of Lemma~\ref{lem:arith}. The number $\la_0$ is chosen last. It has to be larger than finitely many numbers which depend only on $f$, $\theta$ (and $\delta$) and on the choices before. $N$, $T$, $\kappa\in(0,\kappa_0]$, the steps $i$ and the modes are arbitrary. The number $J$ of the steps depends on $N$ and $T$, but no estimate depends on it.
+
+\emph{The numbers.} The table contains all pairs $x>y$ for which \eqref{eq:absorb} is used, and the other numerical inequalities. In the rows with exponents an entry $-x<-y$ means $\pp_ie^{-x\ell_i}\le e^{-y\ell_i}$; for $i=-1$ and for the first step $\ell_i$ is $\la_0$. The number $1/\Xh_n^{(i)}\le e^{2.2008\ell_i}$ is the price of a Poisson bracket, and $2.06$ is the exponent of the divisors. All entries were checked in exact rational arithmetic.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lll@{}}
+\hline
+Place & Meaning & Inequality\\
+\hline
+\endfirsthead
+\hline
+Place & Meaning & Inequality\\
+\hline
+\endhead
+\hline
+\endfoot
+Section \ref{sec:scales} & corners of $\phi$ & $\frac25=\frac{11}{30}+\frac1{30}$,\quad $\frac{11}{30}+\frac{5.5}{30}=\frac{11}{20}$,\quad $\phi(4.6)=0.52$\\
+Lemma \ref{lem:scales}(a) & bounds for $\eta_i$ & $0.4+2\sg_*=0.40002$,\quad $0.55+11\sg_*=0.55011<0.5502$\\
+Lemma \ref{lem:scales}(b) & $\tau_n^{(i)}\ge0.0198\,\ell_i$ & $1.04+18.4\,\sg_*=1.040184<1.06-0.0198$\\
+ & $\tau_n^{(i)}$ increases & $\frac{22}{30}+0.0046<0.74<1.06$\\
+Lemma \ref{lem:scales}(c) & bounds for $\upsilon_i$ & $1.04<1.06$,\quad $1.1+22\sg_*=1.10022<1.1004$\\
+Lemma \ref{lem:scales}(d) & $\Xh_n^{(i)}$ decreases & $0.24,\ 0.0106,\ 0.0073,\ 0.027>0.007$\\
+Lemma \ref{lem:scales}(e), (f) & $\beta_i$ increases & $0.2-4\sg_*=0.19996>0.1999>0.01$\\
+Lemma \ref{lem:gain} & terms with $k\notin K_i$ & $6\cdot\frac{11}{30}=4\cdot\frac{11}{20}=2200\,\sg_*\cdot100=2.2$\\
+Lemma \ref{lem:arith}(d) & number of vectors $k$ & $0.005+0.001=0.006$\\
+Lemmas \ref{lem:lie}, \ref{lem:deriv} & constants & $\frac83e<8$,\quad $4+1<8$,\quad $2^8+2^7<2^9$\\
+\eqref{eq:yu};\ \ \eqref{eq:nested} & $y(u)\in\cY_i^{1/2}$;\ \ domains & $\frac1{100}+\frac1{32}+\frac14<\frac12$;\quad $\frac1{32}+\frac1{100}+\frac1{32}<\frac18$\\
+\eqref{eq:nested} & $i=-1$;\ \ $\vs_{i+1}<\frac12\vs_i$ & $-1.06<-0.8$;\quad $-2.12\cdot1.01<-2.12$\\
+Section \ref{subsec:first} & $\chi_{-1}$;\ \ flow of $F_{-1}$ & $-2\cdot0.8=-1.6<0$\\
+ & (C) for $i'=-1$ & $-6\cdot0.8=-4.8<-4.7$\\
+ & (B) for $i=0$ & $-4.8<-4.4$,\quad $-4(1.1+11\sg_*)=-4.40044<-4.4$\\
+\eqref{eq:gradZ} & gradient of $Z^{(i')}$ & $-4.53+2.2008=-2.3292<-2.32$;\quad $i'=-1$:\ \ $-4.7+1.6=-3.1$\\
+\eqref{eq:freq} & shift of the frequencies & $-2<-1$;\quad $-2.32<-1$\\
+\eqref{eq:hessZ} & Hessian of $Z^{(i')}$ & $-4.53+4.4016=-0.1284<-0.12$;\quad $i'=-1$:\ \ $-4.7+3.2=-1.5$\\
+\eqref{eq:gk} & variation of $\omega_i$ & $-2.08<-2.07<-2.06$\\
+\eqref{eq:Fnorm} & size of $F_i$ & $2.06-4.4=-2.34<-2.339$\\
+Section \ref{subsec:flow} & inner;\ outer modes & $-2.339<-2.12$;\quad $2.2008-2.339=-0.1382<0$\\
+\eqref{eq:Hnew} & $\chi_i$;\ \ remainder $\cR_i$ & $-0.1382<-0.138$;\quad $-4.4-0.138=-4.538<-4.53$\\
+Section \ref{subsec:newham} & (C) for $i'=i$ & $\frac34+\frac1{100}<1-\frac1{16}\le1-2\delta_i$\\
+ & (B) for $i+1$ & $-4.53<-0.08-4.4\cdot1.01=-4.524$\\
+\eqref{eq:Delta} & Case (a);\ Case (b) & $-0.12<-0.11$;\quad $-2.32+2.12=-0.2<-0.11$\\
+Lemma \ref{lem:measure} & one vector $k$;\ all $k$ & $2\cdot1.01-2.06=-0.04<-0.038$;\quad $-0.038+0.006=-0.032<-0.03$\\
+\eqref{eq:lambdan} & subadditivity & $2^{0.01}-1=0.00695\ldots<0.007<0.01$\\
+Lemma \ref{lem:drift} & actions: inner modes & $2.12+2.06-4.4=-0.22<-0.2$\\
+ & actions: outer modes & $2.2008+2.06-4.4=-0.1392<-0.1$\\
+ & $E$: large $\jap w$ & $2.2008-4.4=-2.1992<-2.199$\\
+ & $E$: small $\jap w$ & $2.06+2.2008-4.4=-0.1392<-0.1$\\
+ & $i=-1$ & $1.6-4\cdot0.8=-1.6<-0.1$\\
+Section \ref{sec:end} & Step 1;\ choice of $J$ & $-2.2<-2.12$;\quad $-4.4<-2.2$\\
+ & Step 4 & $e^{-0.1}(1-\frac18-\frac1{100})=0.782\ldots>\frac34$\\
+\end{longtable}}
+
+\section*{Provenance}
+The proof of Theorem~\ref{thm:main} in this paper was found by an AI agent (Grok Bot using Grok Build). This agent was given only the statement, two quotations on the question and a list of literature. It could use the public literature, but it did not know the first proof \cite{I1}, which is due to other AI agents. Three further AI agents, who had no part in finding the proof, audited it. The first one checked the part which corresponds to Sections~\ref{sec:reduction}--\ref{sec:actions}, the second one the part which corresponds to Sections~\ref{sec:iteration}--\ref{sec:end}, and the third one the logic of the whole proof, the role of the hypotheses and the literature. They derived the steps again. The first two found their parts valid, the third one the whole proof, and none of them found a gap.
+
+The present paper was written from this text by another AI agent. Several proofs were replaced by simpler ones from the reports of the auditors: the proof of Lemma~\ref{lem:arith}(c) and the proofs of Lemmas~\ref{lem:bracket} and~\ref{lem:lie} come from the first report, the test point in the proof of Lemma~\ref{lem:second} from the second one, and some of the credits in Section~\ref{subsec:known} and the example in Section~\ref{sec:comments}~(1) from the third one. The argument on the Borel sets of $C^\infty(\T)$ in Section~\ref{sec:reduction}, the end of Section~\ref{subsec:one}, Step~4 in Section~\ref{sec:end}, the lower bound for the actions in the definitions of $\cT_i$ and $\cT$, and several numerical constants also differ from the text which was audited. Theorem~\ref{thm:large} and Section~\ref{sec:large} were added when this paper was written. They were not contained in that text.
+
+The present paper was audited by two further AI agents, who had no part in writing it. Both read the whole paper, and neither of them found a gap or an error in a proof. The first one checked the abstract, Sections~\ref{sec:intro}--\ref{sec:actions}, \ref{sec:large} and~\ref{sec:comments}, Appendix~\ref{app:numbers} and the bibliography line by line, and it followed every step of Sections~\ref{sec:iteration}--\ref{sec:end} as a reader. The second one checked Sections~\ref{sec:reduction}--\ref{sec:large}, which contain the complete proofs of both theorems, line by line, and it read the rest as a reader. So both of them checked Theorem~\ref{thm:large} and its proof line by line. The first verdict on the whole paper is ``valid with minor fixes'': some credits were missing, above all the paper \cite{LX}, and some sentences were not precise. The second verdict is ``valid'', with some remarks on the wording. The corrections for which they asked are carried out, one of them by a change of \cite{I1}. The reports are \nolinkurl{AUDIT-SECOND-PAPER-1.md} and \nolinkurl{AUDIT-SECOND-PAPER-2.md} in the folder of \cite{I2}. They refer to the version before the corrections.
+
+The original text, the three reports on it and the two reports on this paper are public in the repository \url{https://github.com/paatai/bourgain-problems}; see \cite{I2}. This paper is unrefereed. No human has checked this proof or the first one.
+
+\begin{thebibliography}{BCGP}
+
+\bibitem[BCGP]{BCGP} L.~Biasco, L.~Corsi, G.~Gentile, M.~Procesi, \emph{Asymptotically full measure sets of almost-periodic solutions for the NLS equation}, arXiv:2412.02648v2 (25 January 2025).
+
+\bibitem[BFG]{BFG} J.~Bernier, E.~Faou, B.~Gr\'ebert, \emph{Rational normal forms and stability of small solutions to nonlinear Schr\"odinger equations}, Ann. PDE \textbf{6} (2020), 14; read as arXiv:1812.11414v1 (29 December 2018).
+
+\bibitem[BGR]{BGR} J.~Bernier, B.~Gr\'ebert, T.~Robert, \emph{Infinite dimensional invariant tori for nonlinear Schr\"odinger equations}, arXiv:2412.11845v2 (12 February 2025).
+
+\bibitem[Bo98]{Bo98} J.~Bourgain, \emph{On nonlinear Schr\"odinger equations}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{S88} (1998), 11--21.
+
+\bibitem[Bo00]{Bo00} J.~Bourgain, \emph{On diffusion in high-dimensional Hamiltonian systems and PDE}, J. Anal. Math. \textbf{80} (2000), 1--35; quoted after \cite{BFG} and \cite{BP}.
+
+\bibitem[Bo02]{Bo02} J.~Bourgain, \emph{On the global Cauchy problem for the nonlinear Schr\"odinger equation}, Proc. Natl. Acad. Sci. USA \textbf{99} (2002), 15262--15268.
+
+\bibitem[BP]{BP} J.~Bernier, M.~Procesi, \emph{Lagrangian invariant tori for completely resonant nonlinear Schr\"odinger equations}, arXiv:2610.26044v1 (19 October 2026).
+
+\bibitem[Ge]{Ge} J.~Geng, \emph{Invariant tori of full dimension for a nonlinear Schr\"odinger equation}, J. Differential Equations \textbf{252} (2012), 1--34.
+
+\bibitem[GK]{GK} B.~Gr\'ebert, T.~Kappeler, \emph{The defocusing NLS equation and its normal form}, European Mathematical Society, Z\"urich, 2014; quoted after \cite{BP}.
+
+\bibitem[I1]{I1} {\raggedright\emph{An invariant measure on smooth functions and invariant tori for the nonlinear Schr\"odinger equation on the circle}, curated by Paata Ivanisvili, 31 December 2026, 72 pages; \nolinkurl{p138-invariant-measure-smooth-functions-nls-circle.pdf} in the folder \nolinkurl{papers} of the repository \url{https://github.com/paatai/bourgain-problems}.\par}
+
+\bibitem[I2]{I2} \emph{A second proof for P138: invariant measures absolutely continuous with respect to a Gaussian measure on $C^\infty(\T)$ for NLS on the circle}, files \nolinkurl{INDEPENDENT-PROOF.md} and \nolinkurl{INDEPENDENT-PROOF-2.md} in the folder \nolinkurl{source/hunt-2026-12-29/targets/p138} of the same repository; the reports of the auditors are \nolinkurl{AUDIT-INDEPENDENT-PROOF-A.md}, \nolinkurl{-B.md} and \nolinkurl{-C.md}.
+
+\bibitem[KS04]{KS04} S.~Kuksin, A.~Shirikyan, \emph{Randomly forced CGL equation: stationary measures and the inviscid limit}, J. Phys. A \textbf{37} (2004), 3805--3822; quoted after \cite{Sy19}.
+
+\bibitem[Ku98]{Ku98} S.~B.~Kuksin, \emph{Elements of a qualitative theory of Hamiltonian PDEs}, Proceedings of the International Congress of Mathematicians, Vol.~II (Berlin, 1998), Doc. Math. Extra Vol.~II (1998), 819--829.
+
+\bibitem[LX]{LX} J.~Liu, D.~Xiang, \emph{Exact global control of small divisors in rational normal form}, Nonlinearity \textbf{37} (2024), 075020; read as arXiv:2307.12652v1 (24 July 2023).
+
+\bibitem[Sy18]{Sy18} M.~Sy, \emph{Invariant measure and long time behavior of regular solutions of the Benjamin--Ono equation}, Anal. PDE \textbf{11} (2018), 1841--1879; read as arXiv:1601.05055v2 (18 August 2021).
+
+\bibitem[Sy19]{Sy19} M.~Sy, \emph{Almost sure global well-posedness for the energy supercritical Schr\"odinger equations}, arXiv:1905.03866v7 (18 August 2021).
+
+\bibitem[SY]{SY} M.~Sy, X.~Yu, \emph{Global well-posedness and long-time behavior of the fractional NLS}, Stoch. Partial Differ. Equ. Anal. Comput. \textbf{10} (2022), 1261--1317; read as arXiv:2011.13904v2 (18 August 2021).
+
+\bibitem[TV]{TV} N.~Tzvetkov, N.~Visciglia, \emph{Gaussian measures associated to the higher order conservation laws of the Benjamin--Ono equation}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{46} (2013), 249--299; \emph{Invariant measures and long-time behavior for the Benjamin--Ono equation}, Int. Math. Res. Not. IMRN \textbf{2014}, no.~17, 4679--4714; \emph{Invariant measures and long time behaviour for the Benjamin--Ono equation II}, J. Math. Pures Appl. (9) \textbf{103} (2015), 102--141; quoted after \cite{Sy18}.
+
+\bibitem[Zh]{Zh} P.~E.~Zhidkov, \emph{On an infinite sequence of invariant measures for the cubic nonlinear Schr\"odinger equation}, Int. J. Math. Math. Sci. \textbf{28} (2001), 375--394; quoted after \cite{Sy18}.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,4 @@
+Lemma 6.2(a): worst quotient left/right 0.1646  (must be <= 1), 150 cases
+Lemma 6.2(b), chi = delta/(8e), terms r <= 4: worst quotient 0.7421
+Part 11.1 of the report, chi = delta/2, terms r <= 4, bound e^{2 chi/delta}: worst quotient 0.4285
+Lemma 7.2, coefficientwise claim: ok in 18649 comparisons with nu != l; it fails 3452 times for nu = l (as the paper says)

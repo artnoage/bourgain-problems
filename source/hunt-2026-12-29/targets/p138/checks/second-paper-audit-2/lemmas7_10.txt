@@ -1,0 +1,9 @@
+Lemma 7.1: worst quotients left/right (must be <= 1): {'grad': np.float64(0.22224733179289452), 'hess': np.float64(0.098782708933506), 'diag': np.float64(0.012345679029410342)}
+Hardy constant for |n| <= 100 : 4.969981506564143 (8 in the paper)
+Hardy constant for |n| <= 1000 : 5.90338032688701 (8 in the paper)
+Hardy constant for |n| <= 4000 : 6.279741727384311 (8 in the paper)
+step -1, lambda_0=2000: max log(left/right) in (10.3) = -952.811;  max(left-right) in (10.4) = -28.0032   (must be <= 0)
+step 0, lambda_0=2000: max log(left/right) in (10.3) = -951.477;  max(left-right) in (10.4) = -28.0021   (must be <= 0)
+step 50, lambda_0=2000: max log(left/right) in (10.3) = -1010.64;  max(left-right) in (10.4) = -28.0031   (must be <= 0)
+step 300, lambda_0=2000: max log(left/right) in (10.3) = -1309.04;  max(left-right) in (10.4) = -28.0019   (must be <= 0)
+step 0, lambda_0=20000: max log(left/right) in (10.3) = -1588.31;  max(left-right) in (10.4) = -280.003   (must be <= 0)
