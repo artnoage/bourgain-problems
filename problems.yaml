@@ -445,7 +445,7 @@ problems:
   paper: Bourgain, Bull. Soc. Math. Belg., Sér. B 36 (1984)
   status: OPEN
   status_label: OPEN
-  our_progress: No progress yet.
+  our_progress: 'Open; no new case of the problem is claimed. A note in this repository gives an elementary, self-contained proof of Bourgain''s theorem of 1984 (known to us only through the review Zbl 0565.43006 and the preprint IHES/M/85/11) that a set Λ with A(Λ) = B_0(Λ) meets the set of all sums of at most r distinct elements of a dissociate set in a Sidon set, for every r, and it gives a uniform constant: Λ contains at most K N of these sums for every dissociate set with N elements, where K depends only on Λ and r (this uniform form also follows from Bourgain''s theorem). A consequence: Λ contains no sumset A + A'' of two large finite sets. A short reduction, which does not use the theorem: the problem for all compact abelian groups is equivalent to its case for subsets of a sum of two independent sets. Checked in hostile audits by two AI auditors, each for a part of the text; no independent second proof (30 December 2026, AI-generated, not refereed, not checked by a human)'
   slug: pigno-saeki-problem-b0-forces-sidon
   pdf: problems/p034-pigno-saeki-problem-b0-forces-sidon/problem.pdf
   solution: ''
