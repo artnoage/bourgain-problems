@@ -1,0 +1,578 @@
+=== aggregate of batch A (seeds 101-107, lpq_main_version.py) and batch B (seeds 201-207, lpq.py) ===
+{'files': 14, 'configs': 28000, 'good': 2912322, 'points': 3865212, 'violations': 0, 'pairs 5.2': 2257980, 'places 6.1': 955024}
+5.2 I.1                Ah=1:  582723       4.999  (6) | Ah=50:  290561      53.997  (104) | Ah=1000:  140015    1003.999  (2004)
+5.2 I.2(i)             Ah=1:  313525       1.001  (5.2) | Ah=50:  153263       1.001  (5.2) | Ah=1000:   72373       1.001  (5.2)
+5.2 I.2(ii)            Ah=1:  126878       4.000  (5.2) | Ah=50:   67913       4.000  (5.2) | Ah=1000:   29953       4.000  (5.2)
+5.2 II(a) j            Ah=1:   31967      14.841  (42) | Ah=50:   16182     230.562  (630) | Ah=1000:    7044    4603.971  (12030)
+5.2 II(a) j-1          Ah=1:  158485       7.796  (42) | Ah=50:   75974     127.867  (630) | Ah=1000:   34893    2511.706  (12030)
+5.2 II(b)              Ah=1:   25056       1.000  (3) | Ah=50:   11189       1.000  (3) | Ah=1000:    5175       1.000  (3)
+5.2 III j              Ah=1:   13303       4.000  (5.4) | Ah=50:    8682       4.000  (5.4) | Ah=1000:    3400       4.000  (5.4)
+5.2 III j-1            Ah=1:   48691       4.000  (5.4) | Ah=50:   27923       4.017  (5.4) | Ah=1000:   12812       4.003  (5.4)
+6.1 alpha sigma<K8     Ah=1:  243850       0.000  (186) | Ah=50:  123502       0.000  (9006) | Ah=1000:   63855       0.000  (180006)
+6.1 alpha sigma>=K8    Ah=1:   20412       3.749  (186) | Ah=50:   10120      94.409  (9006) | Ah=1000:    5193    1704.703  (180006)
+6.1 beta sigma<K8      Ah=1:  185539       0.000  (186) | Ah=50:   92394       0.000  (9006) | Ah=1000:   46557       0.000  (180006)
+6.1 beta sigma>=K8     Ah=1:   94767       3.795  (186) | Ah=50:   46973     187.107  (9006) | Ah=1000:   21862    2274.358  (180006)
+
+=== batch A: lpq_101.txt ===
+seed0=101 configs=1500 M<=14 Ah=1.0 good=156801/192222 violations=0
+   Prop 5.2 case I.1        pairs  27641  worst LP value/R =     4.9979   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs   2123  worst LP value/R =     1.0009   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs   9355  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1289  worst LP value/R =     8.3997   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs   6382  worst LP value/R =     7.3799   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs    425  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    406  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2242  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      15711  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            8468  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       395  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1640  worst LP value/rho =     3.3965   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        5383  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4522  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1403  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              154  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       2615  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2106  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            498  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              70  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== batch A: lpq_102.txt ===
+seed0=102 configs=1500 M<=14 Ah=1.0 good=157969/194886 violations=0
+   Prop 5.2 case I.1        pairs  29155  worst LP value/R =     4.9727   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs   2879  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs   8646  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1062  worst LP value/R =     5.7018   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs   6279  worst LP value/R =     6.8864   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs    341  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    301  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   1760  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      15251  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            8456  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       333  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1593  worst LP value/rho =     3.5358   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        5204  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4582  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1438  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              148  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       2730  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2103  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            516  worst LP value/rho =     2.5833   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              76  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== batch A: lpq_103.txt ===
+seed0=103 configs=1500 M<=18 Ah=1.0 good=169313/208596 violations=0
+   Prop 5.2 case I.1        pairs  27451  worst LP value/R =     4.9663   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs   2268  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs   9893  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1300  worst LP value/R =     7.5213   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs   7921  worst LP value/R =     7.7957   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs    405  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    305  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2215  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      14897  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            7774  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       287  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1336  worst LP value/rho =     3.1620   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        5896  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4476  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1416  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              205  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       2630  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2195  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            493  worst LP value/rho =     2.2489   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              76  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== batch A: lpq_104.txt ===
+seed0=104 configs=1500 M<=14 Ah=50.0 good=161236/197766 violations=0
+   Prop 5.2 case I.1        pairs  28185  worst LP value/R =    53.9887   bound of the text 104.0000
+   Prop 5.2 case I.2(i)     pairs   2646  worst LP value/R =     1.0009   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs  10468  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1965  worst LP value/R =   181.7021   bound of the text 630.0000
+   Prop 5.2 case II(a) j-1  pairs   7916  worst LP value/R =   121.1433   bound of the text 630.0000
+   Prop 5.2 case II(b)      pairs    463  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    598  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2035  worst LP value/R =     4.0168   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      15453  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            8422  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8                       301  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1616  worst LP value/rho =    84.1451   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8                        5408  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4648  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1476  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              138  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8                       2769  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2186  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            613  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              68  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+
+=== batch A: lpq_105.txt ===
+seed0=105 configs=1500 M<=18 Ah=50.0 good=168713/209430 violations=0
+   Prop 5.2 case I.1        pairs  29446  worst LP value/R =    53.9842   bound of the text 104.0000
+   Prop 5.2 case I.2(i)     pairs   2434  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs  10602  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1328  worst LP value/R =   116.6276   bound of the text 630.0000
+   Prop 5.2 case II(a) j-1  pairs   7521  worst LP value/R =   113.9642   bound of the text 630.0000
+   Prop 5.2 case II(b)      pairs    376  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    700  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2875  worst LP value/R =     4.0011   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      15101  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            7767  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8                       346  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1407  worst LP value/rho =    94.4094   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8                        5969  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4589  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1474  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              167  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8                       2793  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2043  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            626  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              96  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+
+=== batch A: lpq_106.txt ===
+seed0=106 configs=1500 M<=10 Ah=1000.0 good=145360/178440 violations=0
+   Prop 5.2 case I.1        pairs  26819  worst LP value/R =  1003.9891   bound of the text 2004.0000
+   Prop 5.2 case I.2(i)     pairs   3201  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs   9015  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1141  worst LP value/R =  2556.2691   bound of the text 12030.0000
+   Prop 5.2 case II(a) j-1  pairs   5744  worst LP value/R =  2476.5717   bound of the text 12030.0000
+   Prop 5.2 case II(b)      pairs    265  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    528  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2333  worst LP value/R =     4.0005   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      16127  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            8357  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma>=K8                       332  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1585  worst LP value/rho =  1704.7027   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8                        5673  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4583  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1533  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              146  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8                       2357  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2001  worst LP value/rho =  2000.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            511  worst LP value/rho =  2152.3071   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              83  worst LP value/rho =  2000.0000   allowed 2A_3 = 180006.0
+
+=== batch A: lpq_107.txt ===
+seed0=107 configs=1500 M<=22 Ah=1.0 good=184230/228384 violations=0
+   Prop 5.2 case I.1        pairs  27767  worst LP value/R =     4.9926   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs   2831  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs   9876  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs   1378  worst LP value/R =     7.9096   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs   8231  worst LP value/R =     6.4782   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs    391  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j      pairs    392  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1    pairs   2630  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      14318  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            7269  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       311  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           1258  worst LP value/rho =     3.3987   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        6009  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           4736  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            1481  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              162  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       2960  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          2161  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            535  worst LP value/rho =     2.8158   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              64  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== batch B: lpqB_201.txt ===
+seed0=201 configs=2500 M<=14 Ah=1.0 good=239789/336114 violations=0
+   Prop 5.2 case I.1            pairs 110419  worst LP value/R =     4.9961   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs  75211  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  18901  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   2150  worst LP value/R =    12.0154   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs   3915  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs  30020  worst LP value/R =     7.5231   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs    254  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   4784  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   3002  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   9488  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      25628  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           12609  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       413  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2847  worst LP value/rho =     3.7494   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                       14568  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          11662  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            6868  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              497  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       6849  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          7090  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           2970  worst LP value/rho =     2.5693   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             230  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== batch B: lpqB_202.txt ===
+seed0=202 configs=2500 M<=14 Ah=1.0 good=247482/340140 violations=0
+   Prop 5.2 case I.1            pairs 115822  worst LP value/R =     4.9991   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs  75236  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  21897  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   1668  worst LP value/R =    10.6724   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs   4051  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs  29592  worst LP value/R =     6.9141   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs    431  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   4988  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   2942  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs  10475  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      26949  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           11955  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       425  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2766  worst LP value/rho =     3.4722   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                       15233  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          12295  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            6986  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              539  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       6813  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          7194  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           2917  worst LP value/rho =     2.9475   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             260  worst LP value/rho =     3.7953   allowed 2A_3 = 186.0
+
+=== batch B: lpqB_203.txt ===
+seed0=203 configs=2500 M<=18 Ah=1.0 good=260955/366174 violations=0
+   Prop 5.2 case I.1            pairs 117047  worst LP value/R =     4.9985   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs  76878  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  23781  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   2364  worst LP value/R =    14.8405   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs   4398  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs  32705  worst LP value/R =     7.4319   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs    343  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   5324  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   3507  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   9951  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      24914  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           12205  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       483  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2947  worst LP value/rho =     3.3963   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                       15739  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          11871  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            6979  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              551  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       7638  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          7314  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           2987  worst LP value/rho =     2.5196   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             266  worst LP value/rho =     3.2940   allowed 2A_3 = 186.0
+
+=== batch B: lpqB_204.txt ===
+seed0=204 configs=2500 M<=14 Ah=50.0 good=247384/338304 violations=0
+   Prop 5.2 case I.1            pairs 116429  worst LP value/R =    53.9932   bound of the text 104.0000
+   Prop 5.2 case I.2(i)         pairs  73001  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  22474  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   1866  worst LP value/R =   220.7503   bound of the text 630.0000
+   Prop 5.2 case II(a) j o=o1   pairs   4012  worst LP value/R =     1.0000   bound of the text 630.0000
+   Prop 5.2 case II(a) j-1      pairs  30600  worst LP value/R =   127.2177   bound of the text 630.0000
+   Prop 5.2 case II(b) o!=o1    pairs    311  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   4916  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   3517  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs  10952  worst LP value/R =     4.0055   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      26758  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           12393  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8                       381  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2897  worst LP value/rho =    82.4884   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8                       14457  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          11762  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            7312  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              498  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8                       6951  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          6564  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           3412  worst LP value/rho =   112.8870   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             219  worst LP value/rho =   187.1075   allowed 2A_3 = 9006.0
+
+=== batch B: lpqB_205.txt ===
+seed0=205 configs=2500 M<=18 Ah=50.0 good=260287/363474 violations=0
+   Prop 5.2 case I.1            pairs 116501  worst LP value/R =    53.9966   bound of the text 104.0000
+   Prop 5.2 case I.2(i)         pairs  75182  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  24369  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   1911  worst LP value/R =   230.5623   bound of the text 630.0000
+   Prop 5.2 case II(a) j o=o1   pairs   5100  worst LP value/R =     1.0000   bound of the text 630.0000
+   Prop 5.2 case II(a) j-1      pairs  29937  worst LP value/R =   127.8669   bound of the text 630.0000
+   Prop 5.2 case II(b) o!=o1    pairs    297  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   4826  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   3867  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs  12061  worst LP value/R =     4.0140   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      25649  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           11959  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8                       436  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2736  worst LP value/rho =    91.3180   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8                       14566  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          11653  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            7757  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              520  worst LP value/rho =     0.0001   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8                       8045  worst LP value/rho =     0.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          6608  worst LP value/rho =   100.0000   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           3743  worst LP value/rho =   121.1239   allowed 2A_3 = 9006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             237  worst LP value/rho =   175.8293   allowed 2A_3 = 9006.0
+
+=== batch B: lpqB_206.txt ===
+seed0=206 configs=2500 M<=12 Ah=1000.0 good=239280/327942 violations=0
+   Prop 5.2 case I.1            pairs 113196  worst LP value/R =  1003.9992   bound of the text 2004.0000
+   Prop 5.2 case I.2(i)         pairs  69172  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  20938  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   2133  worst LP value/R =  4603.9714   bound of the text 12030.0000
+   Prop 5.2 case II(a) j o=o1   pairs   3770  worst LP value/R =     1.0000   bound of the text 12030.0000
+   Prop 5.2 case II(a) j-1      pairs  29149  worst LP value/R =  2511.7065   bound of the text 12030.0000
+   Prop 5.2 case II(b) o!=o1    pairs    398  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   4512  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   2872  worst LP value/R =     4.0002   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs  10479  worst LP value/R =     4.0032   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      27118  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           12253  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma>=K8                       389  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2887  worst LP value/rho =  1699.6910   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8                       14124  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          12188  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            7814  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              496  worst LP value/rho =     0.0001   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8                       6651  worst LP value/rho =     0.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          6424  worst LP value/rho =  2000.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           3582  worst LP value/rho =  2000.0000   allowed 2A_3 = 180006.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             253  worst LP value/rho =  2274.3576   allowed 2A_3 = 180006.0
+
+=== batch B: lpqB_207.txt ===
+seed0=207 configs=2500 M<=22 Ah=1.0 good=273523/383340 violations=0
+   Prop 5.2 case I.1            pairs 127421  worst LP value/R =     4.9952   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs  76099  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs  24529  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs   2857  worst LP value/R =    11.5271   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs   5535  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs  37355  worst LP value/R =     7.7348   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs    449  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs   6921  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   2448  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   9930  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                      24745  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0           12701  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                       454  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0           2924  worst LP value/rho =     3.4876   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                       14751  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1          12145  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1            7151  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0              489  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       8755  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1          7908  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1           3423  worst LP value/rho =     2.9319   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0             325  worst LP value/rho =     2.6454   allowed 2A_3 = 186.0
+
+=== variation of the parameters: TH=4 K0=4 K7=100 G0=100 ===
+seed0=301 configs=300 M<=14 Ah=1.0 good=5038/42042 violations=0
+   Prop 5.2 case I.1            pairs   4067  worst LP value/R =     4.9363   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs    432  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs    851  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs      3  worst LP value/R =     3.9892   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs      2  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs    165  worst LP value/R =     8.5626   bound of the text 42.0000
+   Prop 5.2 case II(b) o=o1     pairs      2  worst LP value/R =     0.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs      1  worst LP value/R =     1.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs     25  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        891  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             783  worst LP value/rho =     0.0010   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                        24  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0            101  worst LP value/rho =     2.9020   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         468  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            639  worst LP value/rho =     0.0010   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1              33  worst LP value/rho =     0.0004   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               10  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                         13  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           320  worst LP value/rho =     2.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1             10  worst LP value/rho =     2.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              13  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+
+=== variation of the parameters: TH=200 K0=1000 K7=10000 G0=100000 ===
+seed0=302 configs=300 M<=14 Ah=1.0 good=32370/39798 violations=0
+   Prop 5.2 case I.1            pairs  14123  worst LP value/R =     4.9269   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs   6755  worst LP value/R =     1.0009   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs   1674  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs    204  worst LP value/R =    10.8267   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs    663  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs   3329  worst LP value/R =     6.5542   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs     70  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    568  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs    411  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   1074  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                       3644  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            1269  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                        44  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0            379  worst LP value/rho =     2.5548   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        1858  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           1260  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             895  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               50  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                       1012  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           707  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            419  worst LP value/rho =     2.7889   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              24  worst LP value/rho =     2.8658   allowed 2A_3 = 186.0
+
+=== control: with (G6) (comparison run) ===
+seed0=23 configs=80 M<=14 Ah=1.0 good=7190/10758 violations=0
+   Prop 5.2 case I.1            pairs   4235  worst LP value/R =     4.9660   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs   2367  worst LP value/R =     1.0007   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs    285  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs     46  worst LP value/R =    11.2334   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs    182  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs    997  worst LP value/R =     7.0141   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs     12  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    145  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs     48  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs    213  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        755  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             361  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         4  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             71  worst LP value/rho =     2.1304   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         465  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            399  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             285  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               23  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                        193  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           243  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            112  worst LP value/rho =     2.5713   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              13  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+
+=== control: without (G6) ===
+seed0=23 configs=80 M<=14 Ah=1.0 good=7190/10758 violations=12
+   Prop 5.2 case I.1            pairs   4235  worst LP value/R =     4.9660   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs   2367  worst LP value/R =     1.0007   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs    285  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs     46  worst LP value/R =    13.3262   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs    182  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs    997  worst LP value/R =     7.0141   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs     12  worst LP value/R =    30.9570   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    145  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs     48  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs    213  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        755  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             361  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         4  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             71  worst LP value/rho =     2.1304   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         465  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            399  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             285  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               23  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                        193  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           243  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            112  worst LP value/rho =     2.5713   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              13  worst LP value/rho =     4.7705   allowed 2A_3 = 186.0
+   CONTROL RUN without ['G6']
+   violated bounds: {'II(b) o!=o1': 12}
+
+=== control: without (G6), first generator (II(b) with o != o' never occurs) ===
+seed0=11 configs=40 M<=14 Ah=1.0 good=5056/6078 violations=0
+   Prop 5.2 case I.1        pairs   1071  worst LP value/R =     4.7900   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs     58  worst LP value/R =     1.0001   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs    403  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs     97  worst LP value/R =     1.4146   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs    287  worst LP value/R =     6.9949   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs      6  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j-1    pairs     25  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        411  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             252  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         6  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             50  worst LP value/rho =     1.4547   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         264  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            142  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1              37  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0                1  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                         65  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1            56  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1             11  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0               4  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   CONTROL RUN without ['G6']
+
+=== control: without (S5) in (N3) ===
+seed0=11 configs=40 M<=14 Ah=1.0 good=5056/6078 violations=33
+   Prop 5.2 case I.1        pairs   1071  worst LP value/R =     4.7900   bound of the text 6.0000
+   Prop 5.2 case I.2(i)     pairs     58  worst LP value/R =     1.0001   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)    pairs    403  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j    pairs     97  worst LP value/R =     1.4146   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1  pairs    287  worst LP value/R =     6.9949   bound of the text 42.0000
+   Prop 5.2 case II(b)      pairs      6  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j-1    pairs     25  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        411  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             252  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         6  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             50  worst LP value/rho =     1.4547   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         264  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            142  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1              37  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0                1  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                         65  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1            56  worst LP value/rho =        inf   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1             11  worst LP value/rho =        inf   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0               4  worst LP value/rho =  1150.0273   allowed 2A_3 = 186.0
+   CONTROL RUN without ['N3']
+   violated bounds: {'6.1 beta sigma>=K8': 33}
+
+=== control: without (G2) ===
+seed0=24 configs=40 M<=14 Ah=1.0 good=5532/5532 violations=22
+   Prop 5.2 case I.1            pairs   2663  worst LP value/R =     4.9160   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs    814  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs    665  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs    101  worst LP value/R =     7.2444   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs     89  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs    724  worst LP value/R =     4.2938   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs      6  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    193  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs    144  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs    429  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        537  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             212  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         7  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             78  worst LP value/rho =     0.6292   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         224  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            216  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             156  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               14  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                        132  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           154  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1             53  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0               7  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   CONTROL RUN without ['G2']
+   failed geometric claims: {'I.1: P_j': 12, 'I: Q_j': 10}
+
+=== control: R <= min(T,T') instead of R <= eps_2 min(T,T'), first run ===
+seed0=24 configs=40 M<=14 Ah=1.0 good=4104/5532 violations=0
+   Prop 5.2 case I.1            pairs   1741  worst LP value/R =     4.8955   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs   1674  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs    488  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs     87  worst LP value/R =     6.8472   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs     70  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs    992  worst LP value/R =     4.8638   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs      3  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    159  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs    328  worst LP value/R =     4.0000   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   1149  worst LP value/R =     4.0000   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                        447  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0             174  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                         7  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0             58  worst LP value/rho =     0.6292   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                         222  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1            212  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             104  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0                9  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                        109  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           123  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1             42  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0               6  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   CONTROL RUN without ['R']
+
+=== control: R <= min(T,T') instead of R <= eps_2 min(T,T'), second run ===
+seed0=25 configs=300 M<=14 Ah=1.0 good=27626/39084 violations=37
+   Prop 5.2 case I.1            pairs  11766  worst LP value/R =     4.9835   bound of the text 6.0000
+   Prop 5.2 case I.2(i)         pairs  16738  worst LP value/R =     1.0010   bound of the text 5.2000
+   Prop 5.2 case I.2(ii)        pairs   1362  worst LP value/R =     4.0000   bound of the text 5.2000
+   Prop 5.2 case II(a) j o!=o1  pairs    492  worst LP value/R =    10.6787   bound of the text 42.0000
+   Prop 5.2 case II(a) j o=o1   pairs    594  worst LP value/R =     1.0000   bound of the text 42.0000
+   Prop 5.2 case II(a) j-1      pairs   8493  worst LP value/R =     7.2115   bound of the text 42.0000
+   Prop 5.2 case II(b) o!=o1    pairs     22  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case II(b) o=o1     pairs    874  worst LP value/R =     1.0000   bound of the text 3.0000
+   Prop 5.2 case III j          pairs   1326  worst LP value/R =        inf   bound of the text 5.4000
+   Prop 5.2 case III j-1        pairs   7936  worst LP value/R =        inf   bound of the text 5.4000
+   Lemma 6.1 alpha sigma<K8                       3187  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma<K8 levels 0,0            1512  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8                        45  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 alpha sigma>=K8 levels 0,0            316  worst LP value/rho =     3.1587   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8                        1470  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels -1,-1           1428  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,-1             771  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma<K8 levels 0,0               46  worst LP value/rho =     0.0001   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8                        850  worst LP value/rho =     0.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels -1,-1           876  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,-1            317  worst LP value/rho =     2.0000   allowed 2A_3 = 186.0
+   Lemma 6.1 beta sigma>=K8 levels 0,0              29  worst LP value/rho =     2.9759   allowed 2A_3 = 186.0
+   CONTROL RUN without ['R']
+   violated bounds: {'III j': 31, 'III j-1': 6}

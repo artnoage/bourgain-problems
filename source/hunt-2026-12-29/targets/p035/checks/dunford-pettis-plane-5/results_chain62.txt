@@ -1,0 +1,12 @@
+Lemma 6.2: seed0=2 configs=40 Ah=1.0 accepted strands 616/1016 violations=0
+    case 1: pairs 144  max |U_J-U_J'|/r = 4.0000  (A_0 = 1161.0)
+    case 2: pairs 758  max |U_J-U_J'|/r = 1.0020  (A_0 = 1161.0)
+    (6.5): max |V(p_b)-V(p_i)|/D_i = 1.0002  (4A_3 = 372.0), > 0.001 for 83 of 616 strands;  number of different levels in a pair: {1: 148, 2: 580, 3: 140, 4: 32, 5: 2}
+Lemma 6.2: seed0=3 configs=300 Ah=1.0 accepted strands 4368/7200 violations=0
+    case 1: pairs 892  max |U_J-U_J'|/r = 4.0000  (A_0 = 1161.0)
+    case 2: pairs 4830  max |U_J-U_J'|/r = 1.0740  (A_0 = 1161.0)
+    (6.5): max |V(p_b)-V(p_i)|/D_i = 1.0013  (4A_3 = 372.0), > 0.001 for 591 of 4368 strands;  number of different levels in a pair: {1: 1470, 2: 3020, 3: 786, 4: 340, 5: 76, 6: 28, 7: 2}
+Lemma 6.2: seed0=4 configs=200 Ah=50.0 accepted strands 2889/4752 violations=0
+    case 1: pairs 862  max |U_J-U_J'|/r = 50.0000  (A_0 = 54669.0)
+    case 2: pairs 3124  max |U_J-U_J'|/r = 50.0000  (A_0 = 54669.0)
+    (6.5): max |V(p_b)-V(p_i)|/D_i = 50.0099  (4A_3 = 18012.0), > 0.001 for 348 of 2889 strands;  number of different levels in a pair: {1: 1330, 2: 1862, 3: 568, 4: 180, 5: 22, 6: 22, 7: 2}

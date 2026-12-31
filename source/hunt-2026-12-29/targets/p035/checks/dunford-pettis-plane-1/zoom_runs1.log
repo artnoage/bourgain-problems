@@ -1,0 +1,14 @@
+gam= 0.00 om=3.0 windows  3 x   25 e-folds K1=10 kap=0.30 A=1.0 | E|u|/eb^2: new 0.031  old 0.035 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.06, E|D_J-Do|/(eb^2 Do) 2.58, EX/(eb^2 Zo) 1.59 | mean clock Do 0.0095 old 0.00352 | max alpha 1.00, max|a| 0.00, min D_J 0.0e+00
+gam= 0.00 om=3.0 windows  6 x   25 e-folds K1=10 kap=0.30 A=1.0 | E|u|/eb^2: new 0.054  old 0.066 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.06, E|D_J-Do|/(eb^2 Do) 2.58, EX/(eb^2 Zo) 1.59 | mean clock Do 0.0096 old 0.00376 | max alpha 1.00, max|a| 0.00, min D_J 0.0e+00
+gam= 0.00 om=3.0 windows 12 x   25 e-folds K1=10 kap=0.30 A=1.0 | E|u|/eb^2: new 0.086  old 0.120 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.06, E|D_J-Do|/(eb^2 Do) 2.58, EX/(eb^2 Zo) 1.70 | mean clock Do 0.0097 old 0.00389 | max alpha 1.00, max|a| 0.00, min D_J 0.0e+00
+gam= 0.00 om=3.0 windows 24 x   25 e-folds K1=10 kap=0.30 A=1.0 | E|u|/eb^2: new 0.116  old 0.202 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.06, E|D_J-Do|/(eb^2 Do) 2.58, EX/(eb^2 Zo) 1.59 | mean clock Do 0.0097 old 0.00397 | max alpha 1.00, max|a| 0.00, min D_J 0.0e+00
+time 80
+gam= 2.00 om=3.0 windows  3 x   25 e-folds K1=10 kap=0.15 A=1.0 | E|u|/eb^2: new 0.093  old 0.100 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.07, E|D_J-Do|/(eb^2 Do) 2.68, EX/(eb^2 Zo) 1.70 | mean clock Do 0.0221 old 0.00619 | max alpha 1.96, max|a| 0.43, min D_J -1.7e-05
+gam= 2.00 om=3.0 windows  6 x   25 e-folds K1=10 kap=0.15 A=1.0 | E|u|/eb^2: new 0.163  old 0.189 | max|u|/A1 new 0.02 old 0.02 | E|Z_J-Zo|/(eb^2 Zo) 4.07, E|D_J-Do|/(eb^2 Do) 2.68, EX/(eb^2 Zo) 1.70 | mean clock Do 0.0222 old 0.00662 | max alpha 1.96, max|a| 0.43, min D_J -1.7e-05
+gam= 2.00 om=3.0 windows 12 x   25 e-folds K1=10 kap=0.15 A=1.0 | E|u|/eb^2: new 0.272  old 0.361 | max|u|/A1 new 0.02 old 0.03 | E|Z_J-Zo|/(eb^2 Zo) 4.07, E|D_J-Do|/(eb^2 Do) 2.68, EX/(eb^2 Zo) 1.71 | mean clock Do 0.0223 old 0.00686 | max alpha 1.96, max|a| 0.43, min D_J -1.8e-05
+gam= 2.00 om=3.0 windows 24 x   25 e-folds K1=10 kap=0.15 A=1.0 | E|u|/eb^2: new 0.407  old 0.667 | max|u|/A1 new 0.03 old 0.03 | E|Z_J-Zo|/(eb^2 Zo) 4.07, E|D_J-Do|/(eb^2 Do) 2.68, EX/(eb^2 Zo) 1.75 | mean clock Do 0.0224 old 0.00698 | max alpha 1.96, max|a| 0.43, min D_J -1.8e-05
+time 155
+
+real	2m35.903s
+user	3m13.404s
+sys	0m21.529s

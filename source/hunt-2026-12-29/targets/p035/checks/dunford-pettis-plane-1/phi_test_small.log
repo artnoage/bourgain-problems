@@ -1,0 +1,23 @@
+E sigma = 1.500000, rho^1(1) = 0.034615, int f = 1.000000000007
+(G.7): max rho0-z^2 1.6e-13, rho1-z^2 0.0e+00, |rho0'|-4 -1.0e+00, rho0-4|z| 0.0e+00, (rho1')^2-4rho1 0.0e+00, min rho1'' for |z|>=1 1.0000
+finite differences: gradient 4.8e-06, Hessian 6.6e-05 (Upsilon'' is of size up to 0.2)
+s=1: Upsilon quadrature 4.23921, Monte Carlo 4.23848 +- 0.00049
+s=2: Upsilon quadrature 8.62248, Monte Carlo 8.62341 +- 0.00089
+s=3: Upsilon quadrature 10.73592, Monte Carlo 10.73359 +- 0.00091
+s=1 (300 trials)
+  G4(a) quotients (must be <=1): 0.7500 0.8704 0.7500 0.8705;  (b) min d_jUps/E sigma (must be 1): 1.000000
+  G4(c) sup |d_jd_m Ups| (r_j r_m)^{1/2} = 4.44, sup r_j d_j^2 Ups = 5.25, min d_j^2 Ups = 0.0e+00; min eigenvalue of scaled Ups'' = -1.5e-15
+  G5(i) 0.5509 0.4664; (ii) 0.6279 0.4537; (iii) eigenvalues of Phi''(z_S) on R^S in [2.0000, 9.65]; (iv) constant C needed: 9.840
+s=2 (300 trials)
+  G4(a) quotients (must be <=1): 0.7500 0.8157 0.7500 0.8264;  (b) min d_jUps/E sigma (must be 1): 1.000000
+  G4(c) sup |d_jd_m Ups| (r_j r_m)^{1/2} = 4.43, sup r_j d_j^2 Ups = 5.44, min d_j^2 Ups = -1.3e-04; min eigenvalue of scaled Ups'' = -1.5e-09
+  G5(i) 0.5904 0.6641; (ii) 0.6411 0.4538; (iii) eigenvalues of Phi''(z_S) on R^S in [2.0000, 6.59]; (iv) constant C needed: 4.882
+s=3 (300 trials)
+  G4(a) quotients (must be <=1): 0.7500 0.7915 0.7500 0.8111;  (b) min d_jUps/E sigma (must be 1): 1.000000
+  G4(c) sup |d_jd_m Ups| (r_j r_m)^{1/2} = 4.44, sup r_j d_j^2 Ups = 5.58, min d_j^2 Ups = -5.1e-05; min eigenvalue of scaled Ups'' = -1.1e-09
+  G5(i) 0.5945 0.7434; (ii) 0.6357 0.4538; (iii) eigenvalues of Phi''(z_S) on R^S in [2.0000, 10.62]; (iv) constant C needed: 9.811
+time 6 s
+
+real	0m6.838s
+user	0m5.986s
+sys	0m0.789s

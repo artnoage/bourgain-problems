@@ -346,7 +346,7 @@ A version of Theorem M(a) for the strands that cross a box, with estimates for $
 * Flows whose strands are not graphs over one axis. If one cuts general curves into pieces which are graphs over one of the two axes, then births arise.
 * Families (0.1) or (0.6) for which $`|\phi|`$ is only integrable. If $`|\phi|\le W_0`$, one can apply the theorems to $`\phi/W_0`$; so the constant depends on $`\delta/W_0`$. So Theorem V does not show that the space of all functionals (0.1) with $`\phi\in L_1(dt\times\lambda)`$ has cotype 2.
 
-So (H) is not proved for $`ℱ(𝕋^2)`$ or $`ℱ(ℝ^2)`$. The cotype of $`ℱ(ℝ^d)`$, $`d\ge2`$, is open, and no case of Bourgain's question on the Dunford–Pettis property of $`C^{(1)}(𝕋^d)^{**}`$ is decided.
+So (H) is not proved for $`ℱ(𝕋^2)`$ or $`ℱ(ℝ^2)`$. The cotype of $`ℱ(ℝ^d)`$, $`d\ge2`$, is open, and no case of Bourgain's question on the Dunford–Pettis property of $`C^{(1)}(𝕋^d)^{**}`$ is decided. (*Added on 31 December 2026:* the case $`d=2`$ of the second question is decided now, with a positive answer; see `NOTE-DUNFORD-PETTIS-PLANE.md`, Theorem Q. The cotype stays open.)
 
 ## 22. Credits
 

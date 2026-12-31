@@ -1,0 +1,17 @@
+ok   Lemma G6(i): R[Q_J] = Z_J
+ok   Lemma G6(i): R[(Q+Qb)/2] = Delta for every register Q, R[Q]=Z
+ok   (9.3) with a free register
+ok   (10.4) with a free register
+ok   (G.18): terms with Delta_J = terms with Delta_circ + additional source
+ok   consistency of D_t c = v'c/2 with (1.1) and d_s v
+ok   formula before (14.3): R[D_t f + v'f] = 3/2 D(v'f) + D_t zeta + v' zeta
+ok   curly D in arc length
+ok   Proposition 21: equation of omega (F arbitrary)
+ok   Proposition 21: omega' - H
+ok   (G.21)
+ok   D_t F = Theta D_t u + Y_J, Y_J = Y_J^0 + kappa b/2 u (phi_J^. + bar phi_J^.)
+all identities verified exactly
+
+real	0m3.142s
+user	0m3.082s
+sys	0m0.060s

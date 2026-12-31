@@ -1,0 +1,12 @@
+gam=0.0 windows 1 x 60 e-folds kap=1.0 K1=10 A=2 | s=2: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 1.6, E|D_J-Do|/(eb^2 Do) 1.0, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.7, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.001, max|u|/A1 0.00
+gam=0.0 windows 2 x 60 e-folds kap=1.0 K1=10 A=2 | s=2: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.3, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.7, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.001, max|u|/A1 0.00
+gam=0.0 windows 4 x 60 e-folds kap=1.0 K1=10 A=2 | s=2: E|u|/eb^2 0.001, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.3, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.7, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.001, max|u|/A1 0.00
+gam=0.0 windows 8 x 60 e-folds kap=1.0 K1=10 A=2 | s=2: E|u|/eb^2 0.001, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.3, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.000, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.7, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.003, max|u|/A1 0.00
+gam=2.0 windows 1 x 60 e-folds kap=0.5 K1=10 A=2 | s=2: E|u|/eb^2 0.003, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 1.3, E|D_J-Do|/(eb^2 Do) 0.9, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.003, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.9, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.003, max|u|/A1 0.00
+gam=2.0 windows 2 x 60 e-folds kap=0.5 K1=10 A=2 | s=2: E|u|/eb^2 0.003, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.2, E|D_J-Do|/(eb^2 Do) 1.1, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.003, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.9, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.003, max|u|/A1 0.00
+gam=2.0 windows 4 x 60 e-folds kap=0.5 K1=10 A=2 | s=2: E|u|/eb^2 0.004, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.3, min Zo/(b al sum_S|Dg|^2) 2.00 | s=1: E|u|/eb^2 0.004, max|u|/A1 0.00, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.9, min Zo/(b al sum_S|Dg|^2) 0.00 | old: E|u|/eb^2 0.007, max|u|/A1 0.00
+time 175
+
+real	2m56.000s
+user	15m14.358s
+sys	0m7.918s

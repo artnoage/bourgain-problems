@@ -1,0 +1,9 @@
+N=256 A=0.5 K1=15.0 kappa=0.8 seed=4 J=(2, 2) s0=0.006 etab=0.397; solved in 217 s
+max|phat_J| at S/2: 0.0 <= A/2 = 0.25
+int_{n1}^{log S} int W (v'^2, Sigma_0^2, (D_t barQ)^2, dphi_J^2, dbarphi_J^2) / Lambda = [0.04059 0.10357 0.0023  0.00914 0.00899]
+min over the grid of Q_J, barQ_J-Q_J, alpha-barQ_J: -1.80e-17 ;  max residual of (G.21): 1.5e-07
+max|phat_J| = 0.7112  A = 0.5 ; max|u| = 5.166e-03 ; max|Theta| = 0.066 ; max|U'| = 1.0529
+n*-n0=0.00: int lam om^2 = 1.1354833756e-05; 2 intW e^2 = 9.0623797401e-06; 2 intW H^2 = 2.0417212487e-05; defect of (16.2) = 1.0e-12; 32*first integral = 3.409e-04; residual of D_tF=Theta D_tu+Y_J: 2.5e-06 (with the old Y instead: 9.5e-04)
+n*-n0=0.50: int lam om^2 = 1.5606082161e-08; 2 intW e^2 = 1.3051383341e-08; 2 intW H^2 = 2.8657429880e-08; defect of (16.2) = 3.6e-14; 32*first integral = 4.750e-07; residual of D_tF=Theta D_tu+Y_J: 4.4e-07 (with the old Y instead: 1.2e-05)
+n*-n0=1.00: int lam om^2 = 1.7305753306e-20; 2 intW e^2 = 1.1325996434e-18; 2 intW H^2 = 1.4187002545e-23; defect of (16.2) = 1.1e-18; 32*first integral = 1.307e-24; residual of D_tF=Theta D_tu+Y_J: 1.9e-13 (with the old Y instead: 1.5e-13)
+n*-n0=2.00: int lam om^2 = 2.1113959780e-21; 2 intW e^2 = 1.2880364249e-18; 2 intW H^2 = 2.3233781235e-26; defect of (16.2) = 1.3e-18; 32*first integral = 6.856e-26; residual of D_tF=Theta D_tu+Y_J: 2.5e-14 (with the old Y instead: 1.6e-14)

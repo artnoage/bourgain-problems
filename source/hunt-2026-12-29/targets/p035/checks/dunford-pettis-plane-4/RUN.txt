@@ -1,0 +1,7 @@
+Commands (Python 3 with numpy; scipy only in t_reduction.py; run in this folder). They prove nothing.
+python3 t_red_q.py 0 60 ; python3 t_red_q.py 60 120 ; python3 t_red_q.py 120 180 ; python3 t_red_q.py 180 240      -> red_q_0.log, red_q_60.log, red_q_120.log, red_q_180.log
+python3 t_params_q.py                                                                                              -> t_params_q.log
+python3 t_levels_q.py 100 260                                                                                      -> levels_q.log
+python3 t_theoremS.py 10 60 3                                                                                      -> thS_q3.log
+python3 t_theoremS.py 100 125 4                                                                                    -> thS_q4.log
+t_reduction.py is a module which t_red_q.py imports (optimal transport, cycles, cutting of [R], Lemma 1).

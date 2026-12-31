@@ -1,0 +1,5 @@
+weak damping, density y^2, X=5: gam=2.0 s=1 om=(3.0,) amp=1.00 windows of 25 e-folds, kap=0.15 K1=10 A=1 eta=[0.0001 0.0001] | mean Delta^o 0.02241, damping length 297 e-folds, max|u|/A1 new 0.03 old 0.03, G7(i) 4.07, G7(ii) 2.68 | 38 s
+   R              1       2       3       6      12      24
+   new        0.038   0.066   0.093   0.163   0.272   0.407
+   geometric  0.038   0.073   0.105   0.186   0.298   0.407
+   old        0.039   0.070   0.100   0.189   0.360   0.667

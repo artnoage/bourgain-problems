@@ -1,0 +1,708 @@
+# Logs of the numerical tests of AUDIT-DUNFORD-PETTIS-PLANE-3.md. Numerical evidence is not proof.
+# "ratio" = left side of (S2)/((Abar+1) R); "max" in the kinds S3: slope of What/(theta_0 (Abar+1)). 1000000000 = artificial bound of the LP variables (LP unbounded).
+# lp_s2.py: 24 seeds, 59439 configurations
+seed 1 Abar 5.0 kind none   n= 495  max ratio/(Abar+1) =    0.901  mean   0.416
+seed 1 Abar 5.0 kind one    n= 494  max ratio/(Abar+1) =    3.359  mean   0.554
+seed 1 Abar 5.0 kind two    n= 496  max ratio/(Abar+1) =    3.097  mean   1.007
+seed 1 Abar 5.0 kind same   n= 497  max ratio/(Abar+1) =   17.240  mean   0.937
+seed 1 Abar 5.0 kind empty  n= 494  max ratio/(Abar+1) =    1.051  mean   0.454
+seed 2 Abar 9.0 kind none   n= 497  max ratio/(Abar+1) =    0.932  mean   0.366
+seed 2 Abar 9.0 kind one    n= 495  max ratio/(Abar+1) =    2.787  mean   0.488
+seed 2 Abar 9.0 kind two    n= 494  max ratio/(Abar+1) =    3.980  mean   0.914
+seed 2 Abar 9.0 kind same   n= 498  max ratio/(Abar+1) =    9.822  mean   0.611
+seed 2 Abar 9.0 kind empty  n= 498  max ratio/(Abar+1) =    1.019  mean   0.379
+seed 3 Abar 1.0 kind none   n= 488  max ratio/(Abar+1) =    0.913  mean   0.631
+seed 3 Abar 1.0 kind one    n= 495  max ratio/(Abar+1) =    3.675  mean   0.870
+seed 3 Abar 1.0 kind two    n= 494  max ratio/(Abar+1) =    4.473  mean   1.317
+seed 3 Abar 1.0 kind same   n= 493  max ratio/(Abar+1) =   26.573  mean   1.217
+seed 3 Abar 1.0 kind empty  n= 497  max ratio/(Abar+1) =    1.344  mean   0.759
+seed 4 Abar 5.0 kind none   n= 496  max ratio/(Abar+1) =    0.900  mean   0.405
+seed 4 Abar 5.0 kind one    n= 495  max ratio/(Abar+1) =    2.765  mean   0.579
+seed 4 Abar 5.0 kind two    n= 495  max ratio/(Abar+1) =    3.299  mean   1.062
+seed 4 Abar 5.0 kind same   n= 493  max ratio/(Abar+1) =   13.934  mean   0.935
+seed 4 Abar 5.0 kind empty  n= 495  max ratio/(Abar+1) =    1.046  mean   0.477
+seed 5 Abar 9.0 kind none   n= 498  max ratio/(Abar+1) =    0.934  mean   0.359
+seed 5 Abar 9.0 kind one    n= 498  max ratio/(Abar+1) =    3.066  mean   0.485
+seed 5 Abar 9.0 kind two    n= 497  max ratio/(Abar+1) =    3.303  mean   0.940
+seed 5 Abar 9.0 kind same   n= 496  max ratio/(Abar+1) =   13.815  mean   0.798
+seed 5 Abar 9.0 kind empty  n= 492  max ratio/(Abar+1) =    1.019  mean   0.418
+seed 6 Abar 1.0 kind none   n= 495  max ratio/(Abar+1) =    0.914  mean   0.623
+seed 6 Abar 1.0 kind one    n= 495  max ratio/(Abar+1) =    4.059  mean   0.883
+seed 6 Abar 1.0 kind two    n= 497  max ratio/(Abar+1) =    4.452  mean   1.337
+seed 6 Abar 1.0 kind same   n= 497  max ratio/(Abar+1) =   19.312  mean   1.316
+seed 6 Abar 1.0 kind empty  n= 494  max ratio/(Abar+1) =    1.277  mean   0.760
+seed 7 Abar 5.0 kind none   n= 492  max ratio/(Abar+1) =    0.896  mean   0.402
+seed 7 Abar 5.0 kind one    n= 493  max ratio/(Abar+1) =    2.445  mean   0.573
+seed 7 Abar 5.0 kind two    n= 497  max ratio/(Abar+1) =    3.749  mean   1.031
+seed 7 Abar 5.0 kind same   n= 495  max ratio/(Abar+1) =   12.422  mean   0.889
+seed 7 Abar 5.0 kind empty  n= 497  max ratio/(Abar+1) =    1.049  mean   0.470
+seed 8 Abar 9.0 kind none   n= 496  max ratio/(Abar+1) =    0.928  mean   0.338
+seed 8 Abar 9.0 kind one    n= 494  max ratio/(Abar+1) =    3.055  mean   0.482
+seed 8 Abar 9.0 kind two    n= 495  max ratio/(Abar+1) =    3.266  mean   0.946
+seed 8 Abar 9.0 kind same   n= 493  max ratio/(Abar+1) =   11.135  mean   0.747
+seed 8 Abar 9.0 kind empty  n= 495  max ratio/(Abar+1) =    1.018  mean   0.402
+seed 9 Abar 1.0 kind none   n= 497  max ratio/(Abar+1) =    0.908  mean   0.621
+seed 9 Abar 1.0 kind one    n= 491  max ratio/(Abar+1) =    3.702  mean   0.859
+seed 9 Abar 1.0 kind two    n= 496  max ratio/(Abar+1) =    3.994  mean   1.367
+seed 9 Abar 1.0 kind same   n= 494  max ratio/(Abar+1) =   22.831  mean   1.142
+seed 9 Abar 1.0 kind empty  n= 497  max ratio/(Abar+1) =    1.321  mean   0.792
+seed 10 Abar 5.0 kind none   n= 497  max ratio/(Abar+1) =    0.921  mean   0.430
+seed 10 Abar 5.0 kind one    n= 496  max ratio/(Abar+1) =    4.078  mean   0.528
+seed 10 Abar 5.0 kind two    n= 497  max ratio/(Abar+1) =    3.317  mean   1.053
+seed 10 Abar 5.0 kind same   n= 497  max ratio/(Abar+1) =   15.109  mean   0.932
+seed 10 Abar 5.0 kind empty  n= 493  max ratio/(Abar+1) =    1.057  mean   0.482
+seed 11 Abar 9.0 kind none   n= 495  max ratio/(Abar+1) =    0.914  mean   0.360
+seed 11 Abar 9.0 kind one    n= 497  max ratio/(Abar+1) =    2.506  mean   0.479
+seed 11 Abar 9.0 kind two    n= 496  max ratio/(Abar+1) =    3.179  mean   0.989
+seed 11 Abar 9.0 kind same   n= 493  max ratio/(Abar+1) =   14.251  mean   0.775
+seed 11 Abar 9.0 kind empty  n= 496  max ratio/(Abar+1) =    1.014  mean   0.377
+seed 12 Abar 1.0 kind none   n= 496  max ratio/(Abar+1) =    0.914  mean   0.619
+seed 12 Abar 1.0 kind one    n= 492  max ratio/(Abar+1) =    3.280  mean   0.887
+seed 12 Abar 1.0 kind two    n= 492  max ratio/(Abar+1) =    4.515  mean   1.299
+seed 12 Abar 1.0 kind same   n= 494  max ratio/(Abar+1) =   16.049  mean   1.205
+seed 12 Abar 1.0 kind empty  n= 500  max ratio/(Abar+1) =    1.308  mean   0.788
+seed 13 Abar 5.0 kind none   n= 495  max ratio/(Abar+1) =    0.874  mean   0.393
+seed 13 Abar 5.0 kind one    n= 493  max ratio/(Abar+1) =    4.068  mean   0.554
+seed 13 Abar 5.0 kind two    n= 494  max ratio/(Abar+1) =    3.542  mean   0.976
+seed 13 Abar 5.0 kind same   n= 498  max ratio/(Abar+1) =   11.034  mean   0.855
+seed 13 Abar 5.0 kind empty  n= 498  max ratio/(Abar+1) =    1.056  mean   0.456
+seed 14 Abar 9.0 kind none   n= 498  max ratio/(Abar+1) =    0.944  mean   0.366
+seed 14 Abar 9.0 kind one    n= 494  max ratio/(Abar+1) =    3.437  mean   0.489
+seed 14 Abar 9.0 kind two    n= 496  max ratio/(Abar+1) =    3.762  mean   0.931
+seed 14 Abar 9.0 kind same   n= 496  max ratio/(Abar+1) =    8.011  mean   0.664
+seed 14 Abar 9.0 kind empty  n= 498  max ratio/(Abar+1) =    1.021  mean   0.377
+seed 15 Abar 1.0 kind none   n= 495  max ratio/(Abar+1) =    0.927  mean   0.630
+seed 15 Abar 1.0 kind one    n= 499  max ratio/(Abar+1) =    3.541  mean   0.864
+seed 15 Abar 1.0 kind two    n= 495  max ratio/(Abar+1) =    4.222  mean   1.270
+seed 15 Abar 1.0 kind same   n= 496  max ratio/(Abar+1) =   14.214  mean   1.262
+seed 15 Abar 1.0 kind empty  n= 496  max ratio/(Abar+1) =    1.283  mean   0.765
+seed 16 Abar 5.0 kind none   n= 494  max ratio/(Abar+1) =    0.892  mean   0.399
+seed 16 Abar 5.0 kind one    n= 496  max ratio/(Abar+1) =    3.731  mean   0.522
+seed 16 Abar 5.0 kind two    n= 495  max ratio/(Abar+1) =    3.246  mean   0.972
+seed 16 Abar 5.0 kind same   n= 495  max ratio/(Abar+1) =   11.033  mean   0.724
+seed 16 Abar 5.0 kind empty  n= 499  max ratio/(Abar+1) =    1.036  mean   0.451
+seed 17 Abar 9.0 kind none   n= 495  max ratio/(Abar+1) =    0.932  mean   0.361
+seed 17 Abar 9.0 kind one    n= 499  max ratio/(Abar+1) =    2.747  mean   0.483
+seed 17 Abar 9.0 kind two    n= 496  max ratio/(Abar+1) =    3.698  mean   0.879
+seed 17 Abar 9.0 kind same   n= 498  max ratio/(Abar+1) =   18.311  mean   0.755
+seed 17 Abar 9.0 kind empty  n= 494  max ratio/(Abar+1) =    1.026  mean   0.371
+seed 18 Abar 1.0 kind none   n= 496  max ratio/(Abar+1) =    0.916  mean   0.610
+seed 18 Abar 1.0 kind one    n= 494  max ratio/(Abar+1) =    3.108  mean   0.878
+seed 18 Abar 1.0 kind two    n= 496  max ratio/(Abar+1) =    4.620  mean   1.318
+seed 18 Abar 1.0 kind same   n= 493  max ratio/(Abar+1) =   15.279  mean   1.141
+seed 18 Abar 1.0 kind empty  n= 500  max ratio/(Abar+1) =    1.333  mean   0.788
+seed 19 Abar 5.0 kind none   n= 496  max ratio/(Abar+1) =    0.918  mean   0.405
+seed 19 Abar 5.0 kind one    n= 492  max ratio/(Abar+1) =    2.580  mean   0.563
+seed 19 Abar 5.0 kind two    n= 493  max ratio/(Abar+1) =    3.489  mean   1.010
+seed 19 Abar 5.0 kind same   n= 494  max ratio/(Abar+1) =   13.602  mean   0.787
+seed 19 Abar 5.0 kind empty  n= 495  max ratio/(Abar+1) =    1.043  mean   0.439
+seed 20 Abar 9.0 kind none   n= 495  max ratio/(Abar+1) =    0.933  mean   0.345
+seed 20 Abar 9.0 kind one    n= 496  max ratio/(Abar+1) =    3.621  mean   0.477
+seed 20 Abar 9.0 kind two    n= 495  max ratio/(Abar+1) =    4.649  mean   0.931
+seed 20 Abar 9.0 kind same   n= 498  max ratio/(Abar+1) =   19.933  mean   0.809
+seed 20 Abar 9.0 kind empty  n= 496  max ratio/(Abar+1) =    1.019  mean   0.375
+seed 21 Abar 1.0 kind none   n= 498  max ratio/(Abar+1) =    0.914  mean   0.634
+seed 21 Abar 1.0 kind one    n= 495  max ratio/(Abar+1) =    2.860  mean   0.881
+seed 21 Abar 1.0 kind two    n= 495  max ratio/(Abar+1) =    4.086  mean   1.261
+seed 21 Abar 1.0 kind same   n= 493  max ratio/(Abar+1) =   14.284  mean   1.250
+seed 21 Abar 1.0 kind empty  n= 494  max ratio/(Abar+1) =    1.308  mean   0.788
+seed 22 Abar 5.0 kind none   n= 494  max ratio/(Abar+1) =    0.907  mean   0.414
+seed 22 Abar 5.0 kind one    n= 495  max ratio/(Abar+1) =    2.480  mean   0.550
+seed 22 Abar 5.0 kind two    n= 495  max ratio/(Abar+1) =    3.330  mean   0.858
+seed 22 Abar 5.0 kind same   n= 494  max ratio/(Abar+1) =   16.350  mean   0.824
+seed 22 Abar 5.0 kind empty  n= 495  max ratio/(Abar+1) =    1.061  mean   0.476
+seed 23 Abar 9.0 kind none   n= 493  max ratio/(Abar+1) =    0.914  mean   0.359
+seed 23 Abar 9.0 kind one    n= 497  max ratio/(Abar+1) =    2.454  mean   0.479
+seed 23 Abar 9.0 kind two    n= 499  max ratio/(Abar+1) =    4.087  mean   0.904
+seed 23 Abar 9.0 kind same   n= 496  max ratio/(Abar+1) =   15.841  mean   0.797
+seed 23 Abar 9.0 kind empty  n= 495  max ratio/(Abar+1) =    1.021  mean   0.404
+seed 24 Abar 1.0 kind none   n= 494  max ratio/(Abar+1) =    0.911  mean   0.613
+seed 24 Abar 1.0 kind one    n= 497  max ratio/(Abar+1) =    3.273  mean   0.896
+seed 24 Abar 1.0 kind two    n= 495  max ratio/(Abar+1) =    6.194  mean   1.310
+seed 24 Abar 1.0 kind same   n= 492  max ratio/(Abar+1) =   10.386  mean   1.280
+seed 24 Abar 1.0 kind empty  n= 491  max ratio/(Abar+1) =    1.289  mean   0.751
+# lp_s2b.py: 16 seeds (min R/d = smallest tested quotient R/d of the seed); repaired script (objective multiplied by 1e3, see lp_sat.py)
+seed 1 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  22.948 mean=  1.303 min R/d=6.0e-06 | R/d in [1e-07,1e-04): n=52 max=19.13 | R/d in [1e-04,1e-03): n=89 max=15.83 | R/d in [1e-03,1e-02): n=92 max=22.95 | R/d in [1e-02,1e-01): n=107 max=7.87 | R/d in [1e-01,1e+00): n=59 max=13.57 | R/d in [1e+00,1e+09): n=1 max=0.86
+seed 1 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  393  max=   1.172 mean=  0.564
+seed 1 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  392  max=   2.949 mean=  0.645
+seed 1 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  393  max=   2.336 mean=  0.609
+seed 1 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  37.994 mean=  3.027 | R/d in [1e-03,1e-02): n=1 max=0.17 | R/d in [1e-02,1e-01): n=51 max=37.99 | R/d in [1e-01,1e+00): n=112 max=24.29 | R/d in [1e+00,1e+09): n=236 max=27.28
+seed 2 Abar 9.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  17.729 mean=  1.498 min R/d=9.1e-06 | R/d in [1e-07,1e-04): n=42 max=17.14 | R/d in [1e-04,1e-03): n=108 max=17.06 | R/d in [1e-03,1e-02): n=100 max=17.73 | R/d in [1e-02,1e-01): n=79 max=13.86 | R/d in [1e-01,1e+00): n=67 max=8.09 | R/d in [1e+00,1e+09): n=3 max=1.32
+seed 2 Abar 9.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  393  max=   1.871 mean=  0.553
+seed 2 Abar 9.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  391  max=   2.763 mean=  0.575
+seed 2 Abar 9.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  394  max=   3.187 mean=  0.584
+seed 2 Abar 9.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  33.006 mean=  2.356 | R/d in [1e-03,1e-02): n=1 max=19.04 | R/d in [1e-02,1e-01): n=59 max=26.79 | R/d in [1e-01,1e+00): n=133 max=33.01 | R/d in [1e+00,1e+09): n=207 max=26.26
+seed 3 Abar 1.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  16.241 mean=  1.802 min R/d=8.1e-06 | R/d in [1e-07,1e-04): n=62 max=12.84 | R/d in [1e-04,1e-03): n=100 max=16.24 | R/d in [1e-03,1e-02): n=95 max=10.37 | R/d in [1e-02,1e-01): n=97 max=12.23 | R/d in [1e-01,1e+00): n=45 max=9.46 | R/d in [1e+00,1e+09): n=1 max=1.13
+seed 3 Abar 1.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  389  max=   2.554 mean=  0.772
+seed 3 Abar 1.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  390  max=   2.351 mean=  0.873
+seed 3 Abar 1.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  395  max=   2.557 mean=  0.804
+seed 3 Abar 1.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  43.257 mean=  4.019 | R/d in [1e-03,1e-02): n=2 max=21.94 | R/d in [1e-02,1e-01): n=61 max=32.73 | R/d in [1e-01,1e+00): n=114 max=43.26 | R/d in [1e+00,1e+09): n=223 max=19.45
+seed 4 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  18.496 mean=  1.702 min R/d=4.5e-06 | R/d in [1e-07,1e-04): n=53 max=10.96 | R/d in [1e-04,1e-03): n=98 max=18.50 | R/d in [1e-03,1e-02): n=102 max=14.45 | R/d in [1e-02,1e-01): n=84 max=12.32 | R/d in [1e-01,1e+00): n=60 max=12.67 | R/d in [1e+00,1e+09): n=2 max=2.41
+seed 4 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.417 mean=  0.562
+seed 4 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  392  max=   2.137 mean=  0.646
+seed 4 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  390  max=   2.018 mean=  0.596
+seed 4 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  47.447 mean=  2.934 | R/d in [1e-02,1e-01): n=77 max=34.51 | R/d in [1e-01,1e+00): n=110 max=26.85 | R/d in [1e+00,1e+09): n=213 max=47.45
+seed 5 Abar 9.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  18.623 mean=  1.371 min R/d=8.1e-06 | R/d in [1e-07,1e-04): n=53 max=6.23 | R/d in [1e-04,1e-03): n=88 max=18.62 | R/d in [1e-03,1e-02): n=124 max=13.87 | R/d in [1e-02,1e-01): n=80 max=12.53 | R/d in [1e-01,1e+00): n=55 max=7.36
+seed 5 Abar 9.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  394  max=   1.963 mean=  0.515
+seed 5 Abar 9.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.832 mean=  0.601
+seed 5 Abar 9.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  392  max=   1.613 mean=  0.548
+seed 5 Abar 9.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  33.796 mean=  2.672 | R/d in [1e-02,1e-01): n=64 max=33.80 | R/d in [1e-01,1e+00): n=119 max=33.60 | R/d in [1e+00,1e+09): n=217 max=31.22
+seed 6 Abar 1.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  20.297 mean=  1.880 min R/d=6.4e-06 | R/d in [1e-07,1e-04): n=51 max=17.49 | R/d in [1e-04,1e-03): n=113 max=20.30 | R/d in [1e-03,1e-02): n=103 max=10.25 | R/d in [1e-02,1e-01): n=82 max=16.87 | R/d in [1e-01,1e+00): n=51 max=9.09
+seed 6 Abar 1.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  392  max=   2.928 mean=  0.766
+seed 6 Abar 1.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   3.337 mean=  0.902
+seed 6 Abar 1.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  388  max=   2.872 mean=  0.832
+seed 6 Abar 1.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  38.980 mean=  3.985 | R/d in [1e-03,1e-02): n=1 max=16.44 | R/d in [1e-02,1e-01): n=68 max=30.88 | R/d in [1e-01,1e+00): n=118 max=38.98 | R/d in [1e+00,1e+09): n=213 max=24.99
+seed 7 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  20.418 mean=  1.350 min R/d=5.1e-06 | R/d in [1e-07,1e-04): n=58 max=20.42 | R/d in [1e-04,1e-03): n=92 max=11.25 | R/d in [1e-03,1e-02): n=105 max=13.78 | R/d in [1e-02,1e-01): n=87 max=11.02 | R/d in [1e-01,1e+00): n=57 max=7.40
+seed 7 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  396  max=   3.438 mean=  0.567
+seed 7 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.207 mean=  0.629
+seed 7 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  395  max=   1.588 mean=  0.607
+seed 7 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  49.081 mean=  3.501 | R/d in [1e-02,1e-01): n=58 max=49.08 | R/d in [1e-01,1e+00): n=129 max=43.42 | R/d in [1e+00,1e+09): n=213 max=44.79
+seed 8 Abar 9.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  14.526 mean=  1.664 min R/d=5.2e-06 | R/d in [1e-07,1e-04): n=65 max=14.53 | R/d in [1e-04,1e-03): n=95 max=13.15 | R/d in [1e-03,1e-02): n=108 max=14.33 | R/d in [1e-02,1e-01): n=88 max=12.62 | R/d in [1e-01,1e+00): n=42 max=10.17 | R/d in [1e+00,1e+09): n=1 max=2.77
+seed 8 Abar 9.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  398  max=   1.198 mean=  0.541
+seed 8 Abar 9.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  391  max=   2.180 mean=  0.551
+seed 8 Abar 9.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  395  max=   2.231 mean=  0.546
+seed 8 Abar 9.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  33.520 mean=  2.613 | R/d in [1e-03,1e-02): n=4 max=0.10 | R/d in [1e-02,1e-01): n=48 max=33.52 | R/d in [1e-01,1e+00): n=105 max=23.87 | R/d in [1e+00,1e+09): n=243 max=32.16
+seed 9 Abar 1.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  18.323 mean=  2.005 min R/d=3.4e-06 | R/d in [1e-07,1e-04): n=49 max=17.01 | R/d in [1e-04,1e-03): n=103 max=16.61 | R/d in [1e-03,1e-02): n=86 max=10.35 | R/d in [1e-02,1e-01): n=101 max=18.32 | R/d in [1e-01,1e+00): n=60 max=9.55 | R/d in [1e+00,1e+09): n=1 max=3.04
+seed 9 Abar 1.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  386  max=   1.677 mean=  0.759
+seed 9 Abar 1.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  395  max=   2.160 mean=  0.868
+seed 9 Abar 1.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  396  max=   4.267 mean=  0.801
+seed 9 Abar 1.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  48.401 mean=  3.529 | R/d in [1e-02,1e-01): n=54 max=48.40 | R/d in [1e-01,1e+00): n=115 max=33.62 | R/d in [1e+00,1e+09): n=231 max=34.00
+seed 10 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  27.503 mean=  1.733 min R/d=7.4e-06 | R/d in [1e-07,1e-04): n=56 max=27.50 | R/d in [1e-04,1e-03): n=96 max=24.00 | R/d in [1e-03,1e-02): n=86 max=13.21 | R/d in [1e-02,1e-01): n=99 max=15.15 | R/d in [1e-01,1e+00): n=62 max=7.78 | R/d in [1e+00,1e+09): n=1 max=1.86
+seed 10 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.844 mean=  0.602
+seed 10 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.284 mean=  0.618
+seed 10 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  398  max=   2.080 mean=  0.600
+seed 10 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  42.381 mean=  3.289 | R/d in [1e-02,1e-01): n=59 max=42.38 | R/d in [1e-01,1e+00): n=132 max=30.98 | R/d in [1e+00,1e+09): n=209 max=27.85
+seed 11 Abar 9.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  17.287 mean=  1.289 min R/d=6.9e-06 | R/d in [1e-07,1e-04): n=43 max=5.05 | R/d in [1e-04,1e-03): n=80 max=10.60 | R/d in [1e-03,1e-02): n=100 max=10.92 | R/d in [1e-02,1e-01): n=102 max=17.29 | R/d in [1e-01,1e+00): n=73 max=6.31 | R/d in [1e+00,1e+09): n=2 max=3.50
+seed 11 Abar 9.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  395  max=   1.267 mean=  0.518
+seed 11 Abar 9.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   3.309 mean=  0.566
+seed 11 Abar 9.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  390  max=   1.724 mean=  0.533
+seed 11 Abar 9.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  47.814 mean=  2.620 | R/d in [1e-03,1e-02): n=1 max=0.10 | R/d in [1e-02,1e-01): n=64 max=47.81 | R/d in [1e-01,1e+00): n=131 max=24.82 | R/d in [1e+00,1e+09): n=204 max=26.28
+seed 12 Abar 1.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  13.938 mean=  1.684 min R/d=8.3e-06 | R/d in [1e-07,1e-04): n=53 max=11.51 | R/d in [1e-04,1e-03): n=99 max=10.00 | R/d in [1e-03,1e-02): n=101 max=13.94 | R/d in [1e-02,1e-01): n=93 max=11.72 | R/d in [1e-01,1e+00): n=54 max=7.59
+seed 12 Abar 1.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  386  max=   1.706 mean=  0.776
+seed 12 Abar 1.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  395  max=   2.430 mean=  0.876
+seed 12 Abar 1.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  394  max=   2.502 mean=  0.797
+seed 12 Abar 1.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  49.034 mean=  3.433 | R/d in [1e-03,1e-02): n=1 max=14.93 | R/d in [1e-02,1e-01): n=55 max=19.77 | R/d in [1e-01,1e+00): n=122 max=49.03 | R/d in [1e+00,1e+09): n=222 max=21.91
+seed 13 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  18.702 mean=  1.679 min R/d=4.2e-06 | R/d in [1e-07,1e-04): n=49 max=17.85 | R/d in [1e-04,1e-03): n=97 max=16.58 | R/d in [1e-03,1e-02): n=119 max=14.99 | R/d in [1e-02,1e-01): n=90 max=18.70 | R/d in [1e-01,1e+00): n=45 max=8.99
+seed 13 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  392  max=   1.877 mean=  0.578
+seed 13 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  393  max=   2.531 mean=  0.628
+seed 13 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  393  max=   1.294 mean=  0.592
+seed 13 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  48.938 mean=  3.003 | R/d in [1e-03,1e-02): n=1 max=0.17 | R/d in [1e-02,1e-01): n=66 max=21.06 | R/d in [1e-01,1e+00): n=124 max=48.94 | R/d in [1e+00,1e+09): n=209 max=22.26
+seed 14 Abar 9.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  20.077 mean=  1.182 min R/d=4.6e-06 | R/d in [1e-07,1e-04): n=48 max=20.08 | R/d in [1e-04,1e-03): n=82 max=6.25 | R/d in [1e-03,1e-02): n=102 max=6.14 | R/d in [1e-02,1e-01): n=99 max=8.34 | R/d in [1e-01,1e+00): n=69 max=6.89
+seed 14 Abar 9.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  393  max=   1.555 mean=  0.548
+seed 14 Abar 9.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  393  max=   3.198 mean=  0.633
+seed 14 Abar 9.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  390  max=   2.242 mean=  0.564
+seed 14 Abar 9.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  52.281 mean=  2.625 | R/d in [1e-03,1e-02): n=1 max=0.10 | R/d in [1e-02,1e-01): n=44 max=27.13 | R/d in [1e-01,1e+00): n=132 max=52.28 | R/d in [1e+00,1e+09): n=222 max=30.54
+seed 15 Abar 1.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  27.114 mean=  1.856 min R/d=6.3e-06 | R/d in [1e-07,1e-04): n=51 max=27.11 | R/d in [1e-04,1e-03): n=95 max=11.59 | R/d in [1e-03,1e-02): n=97 max=17.59 | R/d in [1e-02,1e-01): n=90 max=9.92 | R/d in [1e-01,1e+00): n=67 max=6.71
+seed 15 Abar 1.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  391  max=   2.613 mean=  0.766
+seed 15 Abar 1.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  390  max=   3.316 mean=  0.871
+seed 15 Abar 1.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  395  max=   3.219 mean=  0.825
+seed 15 Abar 1.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  38.867 mean=  3.789 | R/d in [1e-02,1e-01): n=53 max=29.61 | R/d in [1e-01,1e+00): n=119 max=22.09 | R/d in [1e+00,1e+09): n=228 max=38.87
+seed 16 Abar 5.0 kind far     n= 400 (skipped 0) with d=0,D>0:    0  max=  20.869 mean=  1.619 min R/d=5.6e-06 | R/d in [1e-07,1e-04): n=66 max=13.74 | R/d in [1e-04,1e-03): n=76 max=18.03 | R/d in [1e-03,1e-02): n=104 max=11.90 | R/d in [1e-02,1e-01): n=94 max=20.87 | R/d in [1e-01,1e+00): n=60 max=7.90
+seed 16 Abar 5.0 kind zero1   n= 400 (skipped 0) with d=0,D>0:  390  max=   1.955 mean=  0.583
+seed 16 Abar 5.0 kind zero2   n= 400 (skipped 0) with d=0,D>0:  394  max=   2.460 mean=  0.661
+seed 16 Abar 5.0 kind zerotwo n= 400 (skipped 0) with d=0,D>0:  392  max=   2.383 mean=  0.601
+seed 16 Abar 5.0 kind S3      n= 400 (skipped 0) with d=0,D>0:    0  max=  31.280 mean=  2.981 | R/d in [1e-03,1e-02): n=2 max=0.17 | R/d in [1e-02,1e-01): n=41 max=23.02 | R/d in [1e-01,1e+00): n=136 max=28.82 | R/d in [1e+00,1e+09): n=220 max=31.28
+# lp_s2b.py with M3=1e4 (one label replaced by a sum of 10^4 labels): 8 seeds
+seed 201 Abar 1.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  22.610 mean=  2.077 min R/d=5.5e-06 | R/d in [1e-07,1e-04): n=27 max=22.61 | R/d in [1e-04,1e-03): n=38 max=8.80 | R/d in [1e-03,1e-02): n=31 max=13.67 | R/d in [1e-02,1e-01): n=30 max=9.85 | R/d in [1e-01,1e+00): n=24 max=4.66
+seed 201 Abar 1.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  146  max=   1.375 mean=  0.748
+seed 201 Abar 1.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  146  max=   2.324 mean=  0.852
+seed 201 Abar 1.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  142  max=   2.095 mean=  0.798
+seed 201 Abar 1.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  31.914 mean=  3.648 | R/d in [1e-02,1e-01): n=13 max=10.13 | R/d in [1e-01,1e+00): n=46 max=20.75 | R/d in [1e+00,1e+09): n=91 max=31.91
+seed 202 Abar 5.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  13.488 mean=  1.507 min R/d=9.9e-06 | R/d in [1e-07,1e-04): n=26 max=13.49 | R/d in [1e-04,1e-03): n=34 max=13.16 | R/d in [1e-03,1e-02): n=33 max=9.47 | R/d in [1e-02,1e-01): n=36 max=7.02 | R/d in [1e-01,1e+00): n=21 max=5.30
+seed 202 Abar 5.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  146  max=   2.186 mean=  0.602
+seed 202 Abar 5.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  146  max=   1.659 mean=  0.646
+seed 202 Abar 5.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  146  max=   1.952 mean=  0.649
+seed 202 Abar 5.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  27.061 mean=  3.017 | R/d in [1e-02,1e-01): n=18 max=13.82 | R/d in [1e-01,1e+00): n=50 max=24.89 | R/d in [1e+00,1e+09): n=82 max=27.06
+seed 203 Abar 9.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  22.518 mean=  1.527 min R/d=3.7e-06 | R/d in [1e-07,1e-04): n=21 max=6.07 | R/d in [1e-04,1e-03): n=32 max=7.08 | R/d in [1e-03,1e-02): n=36 max=22.52 | R/d in [1e-02,1e-01): n=40 max=10.18 | R/d in [1e-01,1e+00): n=21 max=11.97
+seed 203 Abar 9.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  148  max=   2.215 mean=  0.583
+seed 203 Abar 9.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  150  max=   2.140 mean=  0.621
+seed 203 Abar 9.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  146  max=   2.853 mean=  0.556
+seed 203 Abar 9.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  40.339 mean=  3.209 | R/d in [1e-03,1e-02): n=1 max=0.10 | R/d in [1e-02,1e-01): n=26 max=14.45 | R/d in [1e-01,1e+00): n=40 max=40.34 | R/d in [1e+00,1e+09): n=83 max=28.04
+seed 204 Abar 1.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  17.740 mean=  1.805 min R/d=9.8e-06 | R/d in [1e-07,1e-04): n=16 max=3.44 | R/d in [1e-04,1e-03): n=38 max=17.74 | R/d in [1e-03,1e-02): n=40 max=11.70 | R/d in [1e-02,1e-01): n=29 max=7.39 | R/d in [1e-01,1e+00): n=27 max=6.15
+seed 204 Abar 1.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  147  max=   1.710 mean=  0.754
+seed 204 Abar 1.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  149  max=   3.682 mean=  0.950
+seed 204 Abar 1.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  145  max=   2.019 mean=  0.795
+seed 204 Abar 1.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  26.934 mean=  2.889 | R/d in [1e-02,1e-01): n=25 max=26.93 | R/d in [1e-01,1e+00): n=54 max=19.88 | R/d in [1e+00,1e+09): n=71 max=17.04
+seed 205 Abar 5.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  18.237 mean=  2.051 min R/d=1.0e-05 | R/d in [1e-07,1e-04): n=29 max=15.35 | R/d in [1e-04,1e-03): n=38 max=18.24 | R/d in [1e-03,1e-02): n=36 max=17.55 | R/d in [1e-02,1e-01): n=25 max=14.83 | R/d in [1e-01,1e+00): n=22 max=6.94
+seed 205 Abar 5.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  147  max=   1.999 mean=  0.560
+seed 205 Abar 5.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  149  max=   2.532 mean=  0.681
+seed 205 Abar 5.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  148  max=   2.161 mean=  0.657
+seed 205 Abar 5.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  33.046 mean=  2.912 | R/d in [1e-02,1e-01): n=26 max=33.05 | R/d in [1e-01,1e+00): n=48 max=29.44 | R/d in [1e+00,1e+09): n=76 max=25.49
+seed 206 Abar 9.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  14.585 mean=  1.260 min R/d=1.0e-05 | R/d in [1e-07,1e-04): n=25 max=14.58 | R/d in [1e-04,1e-03): n=41 max=9.55 | R/d in [1e-03,1e-02): n=30 max=6.49 | R/d in [1e-02,1e-01): n=30 max=6.01 | R/d in [1e-01,1e+00): n=24 max=5.44
+seed 206 Abar 9.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  145  max=   1.018 mean=  0.508
+seed 206 Abar 9.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  148  max=   2.184 mean=  0.635
+seed 206 Abar 9.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  149  max=   2.047 mean=  0.522
+seed 206 Abar 9.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  32.911 mean=  2.639 | R/d in [1e-03,1e-02): n=1 max=2.14 | R/d in [1e-02,1e-01): n=23 max=23.58 | R/d in [1e-01,1e+00): n=47 max=11.39 | R/d in [1e+00,1e+09): n=79 max=32.91
+seed 207 Abar 1.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  11.163 mean=  1.798 min R/d=8.0e-06 | R/d in [1e-07,1e-04): n=21 max=4.43 | R/d in [1e-04,1e-03): n=29 max=10.79 | R/d in [1e-03,1e-02): n=45 max=7.80 | R/d in [1e-02,1e-01): n=34 max=7.49 | R/d in [1e-01,1e+00): n=20 max=11.16 | R/d in [1e+00,1e+09): n=1 max=3.73
+seed 207 Abar 1.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  149  max=   3.635 mean=  0.825
+seed 207 Abar 1.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  149  max=   2.498 mean=  0.885
+seed 207 Abar 1.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  145  max=   1.665 mean=  0.787
+seed 207 Abar 1.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  40.317 mean=  4.430 | R/d in [1e-03,1e-02): n=2 max=2.33 | R/d in [1e-02,1e-01): n=12 max=35.34 | R/d in [1e-01,1e+00): n=57 max=40.32 | R/d in [1e+00,1e+09): n=78 max=28.09
+seed 208 Abar 5.0 kind far     n= 150 (skipped 0) with d=0,D>0:    0  max=  16.828 mean=  1.782 min R/d=1.2e-05 | R/d in [1e-07,1e-04): n=19 max=15.17 | R/d in [1e-04,1e-03): n=39 max=9.31 | R/d in [1e-03,1e-02): n=38 max=16.83 | R/d in [1e-02,1e-01): n=32 max=9.40 | R/d in [1e-01,1e+00): n=22 max=7.61
+seed 208 Abar 5.0 kind zero1   n= 150 (skipped 0) with d=0,D>0:  144  max=   1.846 mean=  0.546
+seed 208 Abar 5.0 kind zero2   n= 150 (skipped 0) with d=0,D>0:  146  max=   2.489 mean=  0.603
+seed 208 Abar 5.0 kind zerotwo n= 150 (skipped 0) with d=0,D>0:  147  max=   2.175 mean=  0.606
+seed 208 Abar 5.0 kind S3      n= 150 (skipped 0) with d=0,D>0:    0  max=  28.408 mean=  3.191 | R/d in [1e-03,1e-02): n=1 max=0.17 | R/d in [1e-02,1e-01): n=23 max=28.41 | R/d in [1e-01,1e+00): n=48 max=24.82 | R/d in [1e+00,1e+09): n=78 max=14.93
+# lp_sat.py: p' -> p with the configuration, the partition of unity and p fixed, both points exceptional for the same label: 16 seeds
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+seed 0 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 18.65 16.42 19.15 19.18 19.18 19.18 19.18
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 1.4e+00 5.4e-01 5.5e-04 5.5e-05 5.0e-06
+seed 1 Abar 5.0 configurations 150: max ratio for R/d=1e-1..1e-7: 16.21 20.57 21.08 21.02 21.01 21.01 21.01
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 3.2e+00 5.0e-01 1.7e-01 3.4e-05 3.1e-06
+seed 2 Abar 9.0 configurations 150: max ratio for R/d=1e-1..1e-7: 13.53 15.66 14.88 14.87 14.87 14.87 14.87
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 1.8e+00 7.4e-01 5.0e-01 2.6e-01 2.0e-01
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+seed 3 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 16.38 14.88 15.86 15.90 15.90 15.90 15.90
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 8.7e-01 4.1e-01 4.2e-04 4.2e-05 3.8e-06
+seed 4 Abar 5.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.49 13.96 13.19 13.16 13.16 13.16 13.16
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 1.1e+00 9.7e-02 3.5e-02 2.9e-05 2.6e-06
+seed 5 Abar 9.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.62 15.54 15.72 15.74 15.74 15.74 15.74
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 7.0e-01 4.1e-01 4.7e-04 4.7e-05 4.3e-06
+seed 6 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.10 20.38 20.04 20.09 20.09 20.09 20.09
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 2.0e+00 2.6e-01 4.0e-04 4.0e-05 3.6e-06
+seed 7 Abar 5.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.51 12.67 13.91 13.96 13.97 13.97 13.97
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 2.6e+00 3.5e-01 4.2e-04 4.2e-05 3.8e-06
+seed 8 Abar 9.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.03 15.79 15.90 15.92 15.92 15.92 15.92
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 5.8e+00 2.9e-01 2.0e-01 4.0e-05 3.6e-06
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
+seed 9 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 15.72 21.32 28.48 28.47 28.47 28.47 28.47
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 9.0e-01 7.4e-01 7.4e-02 3.5e-05 3.2e-06
+seed 10 Abar 5.0 configurations 150: max ratio for R/d=1e-1..1e-7: 15.75 11.10 13.58 13.73 13.73 13.73 13.73
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 3.6e+00 1.2e+00 1.1e-03 3.8e-05 3.5e-06
+seed 11 Abar 9.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.36 11.75 12.49 12.52 12.52 12.52 12.52
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 9.8e-01 2.5e-01 3.8e-04 3.8e-05 3.4e-06
+seed 12 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 21.53 26.80 18.09 17.24 17.24 17.24 17.24
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 8.1e-01 3.1e-01 2.9e-04 2.8e-05 2.6e-06
+seed 13 Abar 5.0 configurations 150: max ratio for R/d=1e-1..1e-7: 17.49 19.26 19.93 19.89 19.89 19.89 19.89
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 3.1e+00 2.4e+00 3.6e-04 3.6e-05 3.3e-06
+seed 14 Abar 9.0 configurations 150: max ratio for R/d=1e-1..1e-7: 15.13 13.14 12.54 12.51 12.51 12.51 12.51
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 4.6e+00 7.4e-01 3.9e-01 3.4e-05 3.1e-06
+seed 15 Abar 1.0 configurations 150: max ratio for R/d=1e-1..1e-7: 14.20 17.95 18.31 18.34 18.34 18.34 18.34
+   largest relative difference to the value at the smallest R/d, for R/d=1e-2, 1e-3, ...: 1.7e+00 1.9e-01 1.6e-03 3.9e-05 3.5e-06
+# kink_check1.py: configuration 31 of lp_sat.py, seed 2 (growing until R/d=1e-7): p is close to the edge of the support of psi_17
+relevant centres (psi>0 or almost):
+2 psi 0.3411208419523424 2-8n/d(x_a)= 0.3411208419523424 (y-y_a)/d 0.1043328769701782 TH(t-t_a)/d 0.102019728083067 z_a 5
+4 psi 0.6059253161404738 2-8n/d(x_a)= 0.6059253161404738 (y-y_a)/d -0.000974927016311823 TH(t-t_a)/d -0.1530075747055774 z_a 5
+5 psi 1.0 2-8n/d(x_a)= 1.516104827428401 (y-y_a)/d -0.03135099477609054 TH(t-t_a)/d -0.025685916068356258 z_a 5
+16 psi 0.7793384049100172 2-8n/d(x_a)= 0.7793384049100172 (y-y_a)/d -0.06944125892192227 TH(t-t_a)/d 0.08560824245232787 z_a 7
+17 psi 2.0791487518323493e-06 2-8n/d(x_a)= 2.0791487518323493e-06 (y-y_a)/d -0.19015053846427676 TH(t-t_a)/d 0.026298576538833322 z_a 20
+19 psi 0.13574244593594798 2-8n/d(x_a)= 0.13574244593594798 (y-y_a)/d 0.1449751747834501 TH(t-t_a)/d -0.05075778934133427 z_a 5
+22 psi 0.5900214661931678 2-8n/d(x_a)= 0.5900214661931678 (y-y_a)/d -0.0852615069241521 TH(t-t_a)/d -0.0673329546170758 z_a 7
+25 psi 1.0 2-8n/d(x_a)= 1.1762066354389633 (y-y_a)/d 0.042559557051111 TH(t-t_a)/d 0.05991439711129581 z_a 5
+26 psi 0.5354739003304627 2-8n/d(x_a)= 0.5354739003304627 (y-y_a)/d -0.0072234560805521 TH(t-t_a)/d 0.17495302999390586 z_a 7
+28 psi 0.13495793196310157 2-8n/d(x_a)= 0.13495793196310157 (y-y_a)/d 0.19558210093147108 TH(t-t_a)/d -0.0002176590908723437 z_a 5
+32 psi 1.0 2-8n/d(x_a)= 1.1049017384028113 (y-y_a)/d 0.03774089502476334 TH(t-t_a)/d -0.06647703146240572 z_a 5
+36 psi 0.7710615062284594 2-8n/d(x_a)= 0.7710615062284594 (y-y_a)/d -0.12403768326549576 TH(t-t_a)/d -0.009123730108418349 z_a 20
+38 psi 0.10151898525241143 2-8n/d(x_a)= 0.10151898525241143 (y-y_a)/d 0.07753809343311216 TH(t-t_a)/d -0.1210989161972876 z_a 5
+40 psi 1.0 2-8n/d(x_a)= 1.1708574844784598 (y-y_a)/d 0.09706439771147729 TH(t-t_a)/d 0.00024052083005596519 z_a 5
+50 psi 0.20686249355736397 2-8n/d(x_a)= 0.20686249355736397 (y-y_a)/d 0.15573097881397646 TH(t-t_a)/d 0.0534905356555691 z_a 5
+s 1e-03  sum|dphi| d/||x-y|| = 8.4997
+s 1e-04  sum|dphi| d/||x-y|| = 8.5045
+s 1e-05  sum|dphi| d/||x-y|| = 8.5362
+s 1e-06  sum|dphi| d/||x-y|| = 8.8522
+s 3e-07  sum|dphi| d/||x-y|| = 9.6713
+s 1e-07  sum|dphi| d/||x-y|| = 10.0117
+s 3e-08  sum|dphi| d/||x-y|| = 10.0117
+s 1e-08  sum|dphi| d/||x-y|| = 10.0117
+s 1e-09  sum|dphi| d/||x-y|| = 10.0117
+s 1e-10  sum|dphi| d/||x-y|| = 10.0116
+# kink_check2.py: the same configuration, value of the programme (a value with a message of the solver may be too small)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-04: value of the programme / (Abar+1) for three scalings: 4.9732 4.9732 4.9732
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-05: value of the programme / (Abar+1) for three scalings: 5.0105 5.0105 4.9902
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-06: value of the programme / (Abar+1) for three scalings: 5.3840 5.3840 5.3842
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 3e-07: value of the programme / (Abar+1) for three scalings: 6.3526 6.3526 6.3527
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-07: value of the programme / (Abar+1) for three scalings: 6.7551 6.7551 6.7553
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 3e-08: value of the programme / (Abar+1) for three scalings: 6.7551 6.7551 6.7552
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-08: value of the programme / (Abar+1) for three scalings: 6.7551 6.7551 6.7556
+LP status 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+R/d 1e-09: value of the programme / (Abar+1) for three scalings: 2.9534 6.7551 6.7550
+# box_check2.py: configurations of lp_s2b.py (kind far) for which another artificial bound of the variables gave another value or no solution: the value for the bounds 1e9 R, 5e9 R, and, after rescaling, 1e11 R, 1e13 R
+seed 3 Abar 1.0 it 107 R 1.1e-06 R/d 4.2e-04: bound/R 1e9: 0.7752  5e9: nan  1e11: 0.7751  1e13: 0.7742
+seed 3 Abar 1.0 it 167 R 3.5e-06 R/d 4.0e-05: bound/R 1e9: 0.9083  5e9: 0.9042  1e11: 0.9083  1e13: 0.9079
+seed 6 Abar 1.0 it 198 R 1.0e-06 R/d 5.9e-04: bound/R 1e9: 0.8787  5e9: nan  1e11: 0.8787  1e13: 0.8786
+seed 6 Abar 1.0 it 226 R 3.4e-06 R/d 5.7e-04: bound/R 1e9: 0.8001  5e9: nan  1e11: 0.8001  1e13: 0.7999
+seed 6 Abar 1.0 it 334 R 3.1e-05 R/d 1.5e-03: bound/R 1e9: 0.7958  5e9: nan  1e11: 0.7958  1e13: 0.7952
+seed 6 Abar 1.0 it 380 R 1.1e-06 R/d 1.1e-04: bound/R 1e9: 1.0877  5e9: nan  1e11: 1.0877  1e13: 1.0889
+seed 7 Abar 5.0 it 361 R 7.1e-07 R/d 6.1e-04: bound/R 1e9: 0.2742  5e9: nan  1e11: 0.2743  1e13: 0.2740
+seed 9 Abar 1.0 it 298 R 5.2e-06 R/d 3.0e-04: bound/R 1e9: 0.9324  5e9: nan  1e11: 0.9324  1e13: 0.9335
+seed 9 Abar 1.0 it 304 R 2.0e-06 R/d 5.5e-04: bound/R 1e9: 0.8545  5e9: nan  1e11: 0.8545  1e13: 0.8529
+seed 9 Abar 1.0 it 386 R 2.1e-04 R/d 6.3e-04: bound/R 1e9: 0.7922  5e9: 0.7883  1e11: 0.7922  1e13: 0.7925
+seed 11 Abar 9.0 it 276 R 6.5e-05 R/d 2.7e-03: bound/R 1e9: 0.1752  5e9: nan  1e11: 0.1752  1e13: 0.1751
+seed 12 Abar 1.0 it 177 R 3.3e-06 R/d 5.7e-05: bound/R 1e9: 0.5274  5e9: 0.5219  1e11: 0.5274  1e13: 0.5280
+seed 12 Abar 1.0 it 267 R 4.8e-07 R/d 1.1e-05: bound/R 1e9: 0.8510  5e9: 0.7749  1e11: 0.8508  1e13: 0.8500
+seed 15 Abar 1.0 it 67 R 5.9e-04 R/d 1.1e-03: bound/R 1e9: 0.8361  5e9: nan  1e11: 0.8361  1e13: nan
+seed 15 Abar 1.0 it 261 R 1.5e-06 R/d 8.0e-06: bound/R 1e9: 3.2744  5e9: nan  1e11: 3.2744  1e13: 3.2750
+seed 15 Abar 1.0 it 296 R 7.7e-06 R/d 1.8e-04: bound/R 1e9: 0.9452  5e9: nan  1e11: 0.9452  1e13: 0.9457
+seed 15 Abar 1.0 it 327 R 1.4e-06 R/d 1.4e-03: bound/R 1e9: 0.8156  5e9: nan  1e11: 0.8156  1e13: 0.8154
+seed 15 Abar 1.0 it 337 R 7.4e-07 R/d 4.1e-04: bound/R 1e9: 0.8020  5e9: 0.7953  1e11: 0.8020  1e13: 0.8019
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=(none: the correct definition, for comparison), three single labels
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=  15.933 mean=  1.884 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=12.81 | R/d in [1e-04,1e-03): n=70 max=15.93 | R/d in [1e-03,1e-02): n=60 max=11.51 | R/d in [1e-02,1e-01): n=74 max=10.86 | R/d in [1e-01,1e+00): n=42 max=14.21
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   2.862 mean=  0.783
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   1.841 mean=  0.860
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=   2.640 mean=  0.779
+seed 101 Abar 1.0 kind S3      n= 300 (skipped 0) with d=0,D>0:    0  max=  30.671 mean=  3.756 | R/d in [1e-03,1e-02): n=1 max=0.50 | R/d in [1e-02,1e-01): n=39 max=26.16 | R/d in [1e-01,1e+00): n=81 max=30.67 | R/d in [1e+00,1e+09): n=179 max=21.28
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=(none: the correct definition, for comparison), M3=10000
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=  15.933 mean=  1.884 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=12.81 | R/d in [1e-04,1e-03): n=70 max=15.93 | R/d in [1e-03,1e-02): n=60 max=11.51 | R/d in [1e-02,1e-01): n=74 max=10.86 | R/d in [1e-01,1e+00): n=42 max=14.21
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   2.862 mean=  0.786
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   1.841 mean=  0.862
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=   2.640 mean=  0.785
+seed 101 Abar 1.0 kind S3      n= 300 (skipped 0) with d=0,D>0:    0  max=  30.671 mean=  3.757 | R/d in [1e-03,1e-02): n=1 max=0.50 | R/d in [1e-02,1e-01): n=39 max=26.16 | R/d in [1e-01,1e+00): n=81 max=30.67 | R/d in [1e+00,1e+09): n=179 max=21.28
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=noref, three single labels
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=1000000005.843 mean=22669856.387 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=300584.59 | R/d in [1e-04,1e-03): n=70 max=1174416.90 | R/d in [1e-03,1e-02): n=60 max=30117184.17 | R/d in [1e-02,1e-01): n=74 max=178219291.83 | R/d in [1e-01,1e+00): n=42 max=1000000005.84
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   6.700 mean=  0.885
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=1000000002.083 mean=485179552.058
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=1000000003.193 mean=673333334.124
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=noref, M3=10000
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=1000000006.238 mean=22669856.426 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=300585.04 | R/d in [1e-04,1e-03): n=70 max=1174416.90 | R/d in [1e-03,1e-02): n=60 max=30117184.17 | R/d in [1e-02,1e-01): n=74 max=178219292.23 | R/d in [1e-01,1e+00): n=42 max=1000000006.24
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=  73.110 mean=  2.582
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=1000000002.511 mean=485179552.073
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=1000000023.353 mean=673333334.231
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nosp, three single labels
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=1000000000.758 mean=3339563.292 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=106932.35 | R/d in [1e-04,1e-03): n=70 max=25189.73 | R/d in [1e-03,1e-02): n=60 max=955.48 | R/d in [1e-02,1e-01): n=74 max=144.75 | R/d in [1e-01,1e+00): n=42 max=18.74
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   2.862 mean=  0.787
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   1.897 mean=  0.872
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=   2.724 mean=  0.786
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nosp, M3=10000
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=1000000000.758 mean=3342770.179 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=111931.85 | R/d in [1e-04,1e-03): n=70 max=28572.62 | R/d in [1e-03,1e-02): n=60 max=5927.54 | R/d in [1e-02,1e-01): n=74 max=5144.63 | R/d in [1e-01,1e+00): n=42 max=5010.02
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   2.862 mean=  0.790
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=1033.669 mean= 60.161
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max= 854.452 mean= 39.364
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nocj, three single labels
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=   1.263 mean=  0.973 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=1.25 | R/d in [1e-04,1e-03): n=70 max=1.25 | R/d in [1e-03,1e-02): n=60 max=1.26 | R/d in [1e-02,1e-01): n=74 max=1.25 | R/d in [1e-01,1e+00): n=42 max=1.25
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=1000000000.908 mean=1000000000.729
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   1.287 mean=  0.943
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=1000000001.277 mean=1000000000.938
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nocj, M3=10000
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=   1.263 mean=  0.973 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=1.25 | R/d in [1e-04,1e-03): n=70 max=1.25 | R/d in [1e-03,1e-02): n=60 max=1.26 | R/d in [1e-02,1e-01): n=74 max=1.25 | R/d in [1e-01,1e+00): n=42 max=1.25
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=1000000000.908 mean=1000000000.729
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   1.287 mean=  0.944
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=1000000001.331 mean=1000000000.942
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nofe, three single labels
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=  16.183 mean=  2.297 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=12.92 | R/d in [1e-04,1e-03): n=70 max=16.18 | R/d in [1e-03,1e-02): n=60 max=11.51 | R/d in [1e-02,1e-01): n=74 max=11.03 | R/d in [1e-01,1e+00): n=42 max=14.28
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=   3.321 mean=  1.291
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=   2.486 mean=  1.331
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=   3.289 mean=  1.235
+# NEGATIVE CONTROL lp_s2b.py 101 300 1, NC=nofe, M3=10000
+seed 101 Abar 1.0 kind far     n= 300 (skipped 0) with d=0,D>0:    0  max=5002.129 mean=3266.382 min R/d=7.3e-06 | R/d in [1e-07,1e-04): n=53 max=5002.02 | R/d in [1e-04,1e-03): n=70 max=5002.02 | R/d in [1e-03,1e-02): n=60 max=5001.77 | R/d in [1e-02,1e-01): n=74 max=5002.13 | R/d in [1e-01,1e+00): n=42 max=5002.02
+seed 101 Abar 1.0 kind zero1   n= 300 (skipped 0) with d=0,D>0:  296  max=5002.178 mean=3431.955
+seed 101 Abar 1.0 kind zero2   n= 300 (skipped 0) with d=0,D>0:  297  max=5002.015 mean=3341.939
+seed 101 Abar 1.0 kind zerotwo n= 300 (skipped 0) with d=0,D>0:  292  max=5002.428 mean=3131.298
+# lp_s5.py: 6 seeds
+seed 1 Abar 5.0 case A1: n= 200 max=  0.0500 mean=  0.0500
+seed 1 Abar 5.0 case A2: n= 200 max=  0.1009 mean=  0.0977
+seed 1 Abar 5.0 case A3: n=  55 max=  0.0208 mean=  0.0004
+seed 1 Abar 5.0 case B: n= 163 max=  0.0782 mean=  0.0508
+seed 2 Abar 9.0 case A1: n= 200 max=  0.0500 mean=  0.0500
+seed 2 Abar 9.0 case A2: n= 200 max=  0.1009 mean=  0.0979
+seed 2 Abar 9.0 case A3: n=  60 max=  0.0605 mean=  0.0029
+seed 2 Abar 9.0 case B: n= 162 max=  0.1144 mean=  0.0513
+seed 3 Abar 1.0 case A1: n= 200 max=  0.0500 mean=  0.0497
+seed 3 Abar 1.0 case A2: n= 200 max=  0.1004 mean=  0.0945
+seed 3 Abar 1.0 case A3: n=  65 max=  0.0000 mean=  0.0000
+seed 3 Abar 1.0 case B: n= 160 max=  0.0907 mean=  0.0508
+seed 4 Abar 5.0 case A1: n= 200 max=  0.0500 mean=  0.0498
+seed 4 Abar 5.0 case A2: n= 200 max=  0.1007 mean=  0.0981
+seed 4 Abar 5.0 case A3: n=  66 max=  0.3465 mean=  0.0080
+seed 4 Abar 5.0 case B: n= 157 max=  0.1306 mean=  0.0520
+seed 5 Abar 9.0 case A1: n= 200 max=  0.0500 mean=  0.0500
+seed 5 Abar 9.0 case A2: n= 200 max=  0.1012 mean=  0.0974
+seed 5 Abar 9.0 case A3: n=  70 max=  0.0782 mean=  0.0035
+seed 5 Abar 9.0 case B: n= 167 max=  0.0906 mean=  0.0518
+seed 6 Abar 1.0 case A1: n= 200 max=  0.0500 mean=  0.0496
+seed 6 Abar 1.0 case A2: n= 200 max=  0.1005 mean=  0.0945
+seed 6 Abar 1.0 case A3: n=  56 max=  0.0000 mean=  0.0000
+seed 6 Abar 1.0 case B: n= 162 max=  0.0755 mean=  0.0508
+# lp_s5b.py (d=0, D>0): 8 seeds
+seed 1 Abar 5.0 d=0,D>0 case A2: n= 192 max=  0.1022 mean=  0.0636
+seed 1 Abar 5.0 d=0,D>0 case A3: n=  63 max=  0.3135 mean=  0.0074
+seed 2 Abar 9.0 d=0,D>0 case A2: n= 192 max=  0.1004 mean=  0.0647
+seed 2 Abar 9.0 d=0,D>0 case A3: n=  72 max=  0.3407 mean=  0.0128
+seed 3 Abar 1.0 d=0,D>0 case A2: n= 195 max=  0.1007 mean=  0.0626
+seed 3 Abar 1.0 d=0,D>0 case A3: n=  52 max=  0.0000 mean=  0.0000
+seed 4 Abar 5.0 d=0,D>0 case A2: n= 197 max=  0.1007 mean=  0.0659
+seed 4 Abar 5.0 d=0,D>0 case A3: n=  67 max=  0.2585 mean=  0.0046
+seed 5 Abar 9.0 d=0,D>0 case A2: n= 189 max=  0.1003 mean=  0.0628
+seed 5 Abar 9.0 d=0,D>0 case A3: n=  54 max=  0.2542 mean=  0.0103
+seed 6 Abar 1.0 d=0,D>0 case A2: n= 191 max=  0.1004 mean=  0.0673
+seed 6 Abar 1.0 d=0,D>0 case A3: n=  70 max=  0.0000 mean=  0.0000
+seed 7 Abar 5.0 d=0,D>0 case A2: n= 195 max=  0.1007 mean=  0.0646
+seed 7 Abar 5.0 d=0,D>0 case A3: n=  69 max=  0.1785 mean=  0.0026
+seed 8 Abar 9.0 d=0,D>0 case A2: n= 196 max=  0.1004 mean=  0.0651
+seed 8 Abar 9.0 d=0,D>0 case A3: n=  63 max=  0.0135 mean=  0.0004
+# toy laws: smallest P(i_k=i) over all seeds: enum_s.py (seeds 0-12) 5.1e-08, enum_s2.py (seeds 0-7) 5.1e-08; q=5, 1024 J
+# enum_s.py: 13 seeds
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 4  #A_* = 0  exceptional triples: 2217
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 1.086e-05 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 1.086e-05 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 13839375), 'one': (np.float64(0.592), 7595236), 'same': (np.float64(0.6), 31376050), 'two': (np.float64(0.554), 381322)}
+(S3): max slope/(theta0 (Abar+1)) = 0.199
+Abar of the toy law = 4.145  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 0  exceptional triples: 2080
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.016e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.016e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.389), 16309938), 'one': (np.float64(0.595), 10216126), 'same': (np.float64(0.583), 27353994), 'two': (np.float64(0.206), 145152)}
+(S3): max slope/(theta0 (Abar+1)) = 0.458
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 0  exceptional triples: 1985
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 4.61e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 4.387e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 15236951), 'one': (np.float64(0.505), 10242360), 'same': (np.float64(0.5), 29664286), 'two': (np.float64(0.499), 615664)}
+(S3): max slope/(theta0 (Abar+1)) = 0.512
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 0  exceptional triples: 2316
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 5.188e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 5.208e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 12838145), 'same': (np.float64(0.5), 28519176), 'one': (np.float64(0.415), 8116248), 'two': (np.float64(0.263), 229264)}
+(S3): max slope/(theta0 (Abar+1)) = 0.908
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 0  exceptional triples: 2294
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 1.105e-05 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 1.105e-05 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 13420100), 'one': (np.float64(0.5), 7696206), 'same': (np.float64(0.552), 27800482), 'two': (np.float64(0.449), 12600)}
+(S3): max slope/(theta0 (Abar+1)) = 2.151
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 0  exceptional triples: 1525
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 9.207e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 7.893e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 31294143), 'same': (np.float64(0.619), 40886368), 'one': (np.float64(0.514), 10872364), 'two': (np.float64(0.431), 140880)}
+(S3): max slope/(theta0 (Abar+1)) = 0.879
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 0  exceptional triples: 2750
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.267e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.267e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 8256341), 'same': (np.float64(0.6), 24802099), 'one': (np.float64(0.545), 4773694), 'two': (np.float64(0.299), 107112)}
+(S3): max slope/(theta0 (Abar+1)) = 0.024
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 0  exceptional triples: 1420
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 6.996e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 7.048e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 33833263), 'one': (np.float64(0.556), 2746356), 'same': (np.float64(0.647), 52585864)}
+(S3): max slope/(theta0 (Abar+1)) = 1.068
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 1  #A_* = 0  exceptional triples: 990
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 7.837e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.054e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 45832045), 'one': (np.float64(0.621), 14471300), 'same': (np.float64(0.6), 35602762), 'two': (np.float64(0.353), 273808)}
+(S3): max slope/(theta0 (Abar+1)) = 1.822
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 1  #A_* = 0  exceptional triples: 1532
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.923e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.923e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 25827432), 'one': (np.float64(0.575), 8839796), 'same': (np.float64(0.6), 39136586), 'two': (np.float64(0.56), 304460)}
+(S3): max slope/(theta0 (Abar+1)) = 1.51
+Abar of the toy law = 4.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 4  #A_* = 0  exceptional triples: 1810
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 5.666e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 5.666e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 25375461), 'one': (np.float64(0.601), 2378840), 'same': (np.float64(0.662), 49193530)}
+(S3): max slope/(theta0 (Abar+1)) = 1.879
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 0  exceptional triples: 2080
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 9.854e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 9.854e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 16517910), 'same': (np.float64(0.752), 30884577), 'one': (np.float64(0.464), 9321030), 'two': (np.float64(0.336), 252232)}
+(S3): max slope/(theta0 (Abar+1)) = 2.676
+Abar of the toy law = 5.0  #J = 1024
+points 360 admissible 360
+exceptional triples with d=0, D>0: 0  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 0  exceptional triples: 1972
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.088e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.088e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 19203561), 'same': (np.float64(0.5), 36064506), 'one': (np.float64(0.517), 7849100), 'two': (np.float64(0.254), 187220)}
+(S3): max slope/(theta0 (Abar+1)) = 0.571
+# enum_s2.py (crossing strands): 8 seeds
+Abar of the toy law = 4.0  #J = 1024
+points 906 admissible 906
+exceptional triples with d=0, D>0: 97  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 4  #A_* = 28  exceptional triples: 5536
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 1.086e-05 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 1.086e-05 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 82611647), 'one': (np.float64(0.637), 46915600), 'same': (np.float64(0.742), 187517724), 'two': (np.float64(0.458), 3182172)}
+(S3): max slope/(theta0 (Abar+1)) = 1.39
+Abar of the toy law = 4.145  #J = 1024
+points 1023 admissible 1023
+exceptional triples with d=0, D>0: 124  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 35  exceptional triples: 5978
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.016e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.016e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.389), 113353865), 'one': (np.float64(0.61), 82490632), 'same': (np.float64(0.617), 209102083), 'two': (np.float64(0.581), 5820444)}
+(S3): max slope/(theta0 (Abar+1)) = 1.898
+Abar of the toy law = 5.0  #J = 1024
+points 1140 admissible 1140
+exceptional triples with d=0, D>0: 135  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 40  exceptional triples: 6617
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 5.637e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 5.82e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 127770886), 'one': (np.float64(0.522), 95977950), 'same': (np.float64(0.526), 253777507), 'two': (np.float64(0.497), 6890956)}
+(S3): max slope/(theta0 (Abar+1)) = 1.674
+Abar of the toy law = 5.0  #J = 1024
+points 1257 admissible 1257
+exceptional triples with d=0, D>0: 186  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 1  #A_* = 46  exceptional triples: 7895
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 5.208e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 5.208e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 140288357), 'same': (np.float64(0.532), 272699552), 'one': (np.float64(0.5), 114469998), 'two': (np.float64(0.37), 4218500)}
+(S3): max slope/(theta0 (Abar+1)) = 1.027
+Abar of the toy law = 5.0  #J = 1024
+points 1023 admissible 1023
+exceptional triples with d=0, D>0: 117  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 34  exceptional triples: 6587
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 1.335e-05 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 1.105e-05 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 94489168), 'one': (np.float64(0.5), 58318094), 'same': (np.float64(0.674), 204562351), 'two': (np.float64(0.494), 949294)}
+(S3): max slope/(theta0 (Abar+1)) = 1.599
+Abar of the toy law = 4.0  #J = 1024
+points 750 admissible 750
+exceptional triples with d=0, D>0: 63  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 21  exceptional triples: 3327
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 7.831e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 7.893e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 116239742), 'same': (np.float64(0.623), 164105387), 'one': (np.float64(0.601), 46922982), 'two': (np.float64(0.488), 1846198)}
+(S3): max slope/(theta0 (Abar+1)) = 3.315
+Abar of the toy law = 4.0  #J = 1024
+points 984 admissible 984
+exceptional triples with d=0, D>0: 99  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 3  #A_* = 34  exceptional triples: 7509
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 8.267e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 8.267e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.4), 58396424), 'same': (np.float64(0.711), 181884095), 'one': (np.float64(0.644), 33470098), 'two': (np.float64(0.469), 776552)}
+(S3): max slope/(theta0 (Abar+1)) = 0.51
+Abar of the toy law = 5.0  #J = 1024
+points 672 admissible 672
+exceptional triples with d=0, D>0: 48  of these in the branch hit by the old bug: 0
+pairs (k,i) with H empty: 2  #A_* = 16  exceptional triples: 2615
+(S1): max_{p,(k,i)} P^{k,i}(p discarded) = 6.996e-06 ;  nu2+nu3/nu2^2 = 0.13
+Lemma S1: max P^{k,i}(K_p not in {k}) = 7.048e-06 ; bound 4 nu3/nu2^2 = 0.32
+(S2): max ratio / (Abar+1) over ALL J: {'none': (np.float64(0.333), 106082027), 'one': (np.float64(0.5), 23509094), 'same': (np.float64(0.72), 150778318), 'two': (np.float64(0.251), 671046)}
+(S3): max slope/(theta0 (Abar+1)) = 2.259
+# bessel_test.py seed 0 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2478, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1864  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 1 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2439, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1844  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 2 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2467, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1858  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 3 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2272, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1635  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 4 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2427, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1820  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 5 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2431, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1823  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 6 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2398, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1822  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# bessel_test.py seed 7 (Lemma S1 for adversarial events)
+random product spaces with local search: max S nu2^2/(4 nu3) = 0.2442, max P^{k,i}(...) nu2^2/(4 nu3) = 0.1742  (claim <= 1)
+Phi = {at least m rare labels}: max quotient = 0.4117 at q=10000, mean number=1.58, m=3, nu3=0.213, nu2=0.47  (claim <= 1)
+the same, only cases in which the bound 4 nu3/nu2^2 is at most 0.1: max quotient = 0.0627 at q=10000, mean number=0.00501, m=1, nu3=0.005, nu2=0.5
+# sec1_test.py seed 0 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 4.7e-16
+F_z(r*) >= kappa: min F_z(r*) = 0.1355, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.1254
+mean weighted length with |A|>r*: 0.0045 <= kappa;  total Lambda-length 0.8403
+Lemma 1.1: left/right = 0.2785 (random g), 0.2860 (sparse g);  claim <= 1  #J = 16  smallest P(i_k=i) = 1.4e-04
+# sec1_test.py seed 1 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 2.0e-15
+F_z(r*) >= kappa: min F_z(r*) = 0.1300, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.1300
+mean weighted length with |A|>r*: 0.0071 <= kappa;  total Lambda-length 0.9928
+Lemma 1.1: left/right = 0.2893 (random g), 0.2877 (sparse g);  claim <= 1  #J = 48  smallest P(i_k=i) = 3.7e-06
+# sec1_test.py seed 2 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 2.6e-15
+F_z(r*) >= kappa: min F_z(r*) = 0.1316, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.1271
+mean weighted length with |A|>r*: 0.0145 <= kappa;  total Lambda-length 0.8760
+Lemma 1.1: left/right = 0.4201 (random g), 0.4315 (sparse g);  claim <= 1  #J = 48  smallest P(i_k=i) = 3.2e-03
+# sec1_test.py seed 3 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 3.0e-16
+F_z(r*) >= kappa: min F_z(r*) = 0.1929, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.0912
+mean weighted length with |A|>r*: 0.0208 <= kappa;  total Lambda-length 0.8489
+Lemma 1.1: left/right = 0.3890 (random g), 0.3821 (sparse g);  claim <= 1  #J = 12  smallest P(i_k=i) = 1.4e-03
+# sec1_test.py seed 4 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 1.1e-15
+F_z(r*) >= kappa: min F_z(r*) = 0.1311, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.1262
+mean weighted length with |A|>r*: 0.0188 <= kappa;  total Lambda-length 0.9213
+Lemma 1.1: left/right = 0.3704 (random g), 0.3724 (sparse g);  claim <= 1  #J = 24  smallest P(i_k=i) = 5.3e-05
+# sec1_test.py seed 5 (Section 1)
+chains: max distance / rho = 2.000 (claim <= 4);  (1.2): excess of mu-part, total, gap over the bounds: {'mu': 0.0, 'tot': 0.0, 'gap': 0.0}
+(1.1): max relative error of the covering weight = 7.1e-16
+F_z(r*) >= kappa: min F_z(r*) = 0.1340, kappa = 0.130;  max P^{k,i}(|A|>r*) = 0.1220
+mean weighted length with |A|>r*: 0.0284 <= kappa;  total Lambda-length 0.7970
+Lemma 1.1: left/right = 0.6319 (random g), 0.6549 (sparse g);  claim <= 1  #J = 36  smallest P(i_k=i) = 2.9e-05

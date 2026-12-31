@@ -1,0 +1,44 @@
+s=1: largest quotients over 1500 random points (<=1 required where the right side has an explicit constant; otherwise this is the constant C)
+   G4a  sum dUps/(2s)                                       0.8167
+   G4a  max dUps/2                                          0.7500
+   G4c  |d_j d_m Ups| (r_j r_m)^(1/2)                       5.1836
+   G5i  Phi/(2s+1)                                          0.5815
+   G5i  Phi/(2s t0+3|z|^2)                                  0.7500
+   G5ii sum|dPhi|/(4s+1)                                    0.6759
+   G5ii |d_m Phi|/(6|z_m|)                                  0.5138
+   convexity: -min eigenvalue                               0.0000
+   G5iii 1/(min eigenvalue)                                 0.5000
+   G5iii max eigenvalue                                     8.4204
+   G5iv n=0: max eig(+-D - 2P)                              0.0000
+   G5iv n>=1: C                                             17.2540
+   G5iv n>=1: rest not controlled by 2P (should be <=0)     0.0000
+s=2: largest quotients over 1500 random points (<=1 required where the right side has an explicit constant; otherwise this is the constant C)
+   G4a  sum dUps/(2s)                                       0.7966
+   G4a  max dUps/2                                          0.7500
+   G4c  |d_j d_m Ups| (r_j r_m)^(1/2)                       5.1319
+   G5i  Phi/(2s+1)                                          0.6435
+   G5i  Phi/(2s t0+3|z|^2)                                  0.7500
+   G5ii sum|dPhi|/(4s+1)                                    0.7102
+   G5ii |d_m Phi|/(6|z_m|)                                  0.5138
+   convexity: -min eigenvalue                               0.0000
+   G5iii 1/(min eigenvalue)                                 0.5000
+   G5iii max eigenvalue                                     8.7242
+   G5iv n>=1: C                                             16.9655
+   G5iv n>=1: rest not controlled by 2P (should be <=0)     0.0000
+   G5iv n=0: max eig(+-D - 2P)                              0.0000
+s=3: largest quotients over 1500 random points (<=1 required where the right side has an explicit constant; otherwise this is the constant C)
+   G4a  sum dUps/(2s)                                       0.7889
+   G4a  max dUps/2                                          0.7500
+   G4c  |d_j d_m Ups| (r_j r_m)^(1/2)                       5.1166
+   G5i  Phi/(2s+1)                                          0.6907
+   G5i  Phi/(2s t0+3|z|^2)                                  0.7500
+   G5ii sum|dPhi|/(4s+1)                                    0.7386
+   G5ii |d_m Phi|/(6|z_m|)                                  0.5138
+   convexity: -min eigenvalue                               0.0000
+   G5iii 1/(min eigenvalue)                                 0.5000
+   G5iii max eigenvalue                                     4.8588
+   G5iv n>=1: C                                             11.7593
+   G5iv n>=1: rest not controlled by 2P (should be <=0)     0.0000
+   G5iv n=0: max eig(+-D - 2P)                              0.0000
+s=1: finite differences: |grad error| = 5.2e-06, |Hessian error| = 1.3e-03,  max|Hessian| = 3.02
+s=2: finite differences: |grad error| = 4.0e-04, |Hessian error| = 1.7e-02,  max|Hessian| = 12.16

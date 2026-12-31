@@ -1,0 +1,10 @@
+two, density 1: gam=0.0 s=2 om=(1.2, 1.9) amp=0.50 windows of 60 e-folds, kap=1.00 K1=10 A=1 eta=[0.0001 0.0001 0.0001] | mean Delta^o 0.00593, damping length 169 e-folds, max|u|/A1 new 0.03 old 0.03, G7(i) 2.47, G7(ii) 1.28 | 243 s
+   R              1       2       4       8      16      32
+   new        0.018   0.028   0.042   0.054   0.059   0.059
+   geometric  0.018   0.030   0.045   0.056   0.059   0.059
+   old        0.021   0.036   0.067   0.121   0.198   0.283
+two, density y^2: gam=2.0 s=2 om=(1.2, 1.9) amp=0.50 windows of 60 e-folds, kap=0.50 K1=10 A=1 eta=[0.0001 0.0001 0.0001] | mean Delta^o 0.00795, damping length 252 e-folds, max|u|/A1 new 0.03 old 0.04, G7(i) 2.49, G7(ii) 1.32 | 260 s
+   R              1       2       4       8      16      32
+   new        0.034   0.046   0.080   0.108   0.129   0.137
+   geometric  0.034   0.060   0.098   0.136   0.156   0.159
+   old        0.036   0.054   0.106   0.185   0.311   0.463

@@ -1,0 +1,12 @@
+gam=0.0 windows 1 x 60 e-folds kap=1.0 K1=10 A=1 | s=2: E|u|/eb^2 0.018, max|u|/A1 0.02, E|Z_J-Zo|/(eb^2 Zo) 1.5, E|D_J-Do|/(eb^2 Do) 1.0 | old: E|u|/eb^2 0.021, max|u|/A1 0.03
+gam=0.0 windows 2 x 60 e-folds kap=1.0 K1=10 A=1 | s=2: E|u|/eb^2 0.028, max|u|/A1 0.02, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.2 | old: E|u|/eb^2 0.036, max|u|/A1 0.03
+gam=0.0 windows 4 x 60 e-folds kap=1.0 K1=10 A=1 | s=2: E|u|/eb^2 0.042, max|u|/A1 0.02, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.2 | old: E|u|/eb^2 0.067, max|u|/A1 0.03
+gam=0.0 windows 8 x 60 e-folds kap=1.0 K1=10 A=1 | s=2: E|u|/eb^2 0.054, max|u|/A1 0.02, E|Z_J-Zo|/(eb^2 Zo) 2.5, E|D_J-Do|/(eb^2 Do) 1.3 | old: E|u|/eb^2 0.121, max|u|/A1 0.03
+gam=2.0 windows 1 x 60 e-folds kap=0.5 K1=10 A=1 | s=2: E|u|/eb^2 0.034, max|u|/A1 0.03, E|Z_J-Zo|/(eb^2 Zo) 1.5, E|D_J-Do|/(eb^2 Do) 0.9 | old: E|u|/eb^2 0.036, max|u|/A1 0.04
+gam=2.0 windows 2 x 60 e-folds kap=0.5 K1=10 A=1 | s=2: E|u|/eb^2 0.046, max|u|/A1 0.03, E|Z_J-Zo|/(eb^2 Zo) 2.2, E|D_J-Do|/(eb^2 Do) 1.2 | old: E|u|/eb^2 0.054, max|u|/A1 0.04
+gam=2.0 windows 4 x 60 e-folds kap=0.5 K1=10 A=1 | s=2: E|u|/eb^2 0.080, max|u|/A1 0.03, E|Z_J-Zo|/(eb^2 Zo) 2.4, E|D_J-Do|/(eb^2 Do) 1.2 | old: E|u|/eb^2 0.106, max|u|/A1 0.04
+time 117
+
+real	1m57.698s
+user	10m11.987s
+sys	0m6.255s

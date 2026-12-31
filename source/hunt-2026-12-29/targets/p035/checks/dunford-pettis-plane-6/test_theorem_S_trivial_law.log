@@ -1,0 +1,12 @@
+q=1 n=12 mutation=None: kept=148707 (class ii: 9091) discarded=0 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.500  (S3) slope/(theta0(Abar+1))=0.328 | McShane variant: 7.936, 11.741
+q=1 n=12 mutation=noref: kept=148707 (class ii: 9091) discarded=0 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.500  (S3) slope/(theta0(Abar+1))=0.328 | McShane variant: 7.936, 11.741
+q=2 n=7 mutation=None: kept=643903 (class ii: 102804) discarded=10945 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.561  (S3) slope/(theta0(Abar+1))=0.667 | McShane variant: 7.931, 11.938
+q=2 n=7 mutation=noref: kept=650107 (class ii: 109008) discarded=4741 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.561  (S3) slope/(theta0(Abar+1))=0.667 | McShane variant: 7.931, 11.938
+q=2 n=7 mutation=twolabels: kept=643903 (class ii: 102804) discarded=10945 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.561  (S3) slope/(theta0(Abar+1))=0.667 | McShane variant: 7.931, 11.938
+q=3 n=4 mutation=None: kept=1225879 (class ii: 245837) discarded=27621 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.500  (S3) slope/(theta0(Abar+1))=0.408 | McShane variant: 7.997, 11.560
+q=3 n=4 mutation=noref: kept=1243775 (class ii: 263733) discarded=9725 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.500  (S3) slope/(theta0(Abar+1))=0.408 | McShane variant: 7.997, 11.560
+q=3 n=4 mutation=twolabels: kept=1225879 (class ii: 245837) discarded=27621 A_*=0 maxAbar=1.00 | (S2) ratio/(Abar+1)=0.500  (S3) slope/(theta0(Abar+1))=0.408 | McShane variant: 7.997, 11.560
+
+real	13m42.775s
+user	9m7.881s
+sys	4m34.884s

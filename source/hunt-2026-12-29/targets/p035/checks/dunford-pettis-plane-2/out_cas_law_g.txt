@@ -1,0 +1,31 @@
+== Section 4: (8.2) for a function of several relative slopes; Q_J, bar Q_J
+OK   R[alpha]=0
+OK   R[G]=0
+OK   R[al Phi(g)] = al Phi''(g)[Dg,Dg],  Phi=z1
+OK   (G.21),  Phi=z1
+OK   R[al Phi(g)] = al Phi''(g)[Dg,Dg],  Phi=z1**2
+OK   (G.21),  Phi=z1**2
+OK   R[al Phi(g)] = al Phi''(g)[Dg,Dg],  Phi=z1*z2
+OK   (G.21),  Phi=z1*z2
+OK   R[al Phi(g)] = al Phi''(g)[Dg,Dg],  Phi=z1**2*z2
+OK   (G.21),  Phi=z1**2*z2
+OK   R[al Phi(g)] = al Phi''(g)[Dg,Dg],  Phi=z1**3*z2**2
+OK   (G.21),  Phi=z1**3*z2**2
+== Section 7: the source Y_J
+OK   D_t F(sf) = Theta D_t u + Y_J^0 + (kappa b/2) u (dphi_J + dbarphi_J)
+== (14.3) for bar phi_J:  R[f]=N(f-f1)  ==>  R[D_t f + v'f] = 3/2 scriptD(v'f) + N(D_t f + v'f - D_t f1 - v'f1)
+OK   (14.3)
+== mass coordinate z: d_z = c^2 d_y, d_s|z = d_s + c' d_y, d_t|z = D_t; aa = c^-3
+OK   s d_s|z log aa = -(3/2) k
+OK   D_t log aa = -(3/2) v'
+OK   v_s|z = (1/2)(aa v_z)_z
+OK   v' = lam v_z
+OK   R[lam w] = s lam [ (aa w)_zz - w_s|z ]
+OK   D_t f + v'f = lam D_t w
+OK   bar w_s = (aa bar w)_zz - (N/s)(bar w - w)
+OK   its D_t-derivative
+OK   definition of k in the mass coordinate
+OK   r_s = (aa r)_zz - (N/s)(r - r1)
+OK   d_s(s aa r^2) = aa r^2 (1-3k/2) - 2s (aa r)_z^2 - 2N aa r (r-r1) + d_z[..]
+OK   d_s(k^2) = -2 aa k_z^2 + 3 v' aa bar w k_z + d_z[..]
+number of failures: 0

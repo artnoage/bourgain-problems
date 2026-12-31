@@ -1,0 +1,12 @@
+om=1.0 a1=0.95 a2=0.95 A=1.0 kappa=0.4 K1=20.0; windows of length 1.5*100.5 at distance 100.5 scales; 7 windows below the active one
+min Z, B (old, new), |x|<=6: -2.8864106476483853e-08 -0.009850542493256224 -9.083512990681553e-11 -1.0334296525922278e-10  max Q: 0.47500000000018927 0.4888656936329626
+mean of the clock over |x|<=1 below the active window: old 0.0002, new 0.0068
+max |u| (|x|<=1), old and new: [0.12998797 0.13108794] ; A_1/2 = 10.0
+  windows used   scales   E[|u| | l]/etabar^2: old clock   clock of Q_J     |u| after that many windows (old, new)
+        2          201             0.270               0.202          1.27e-01  6.83e-02
+        3          302             0.402               0.249          1.26e-01  4.13e-02
+        4          402             0.533               0.276          1.24e-01  2.50e-02
+        5          503             0.662               0.293          1.23e-01  1.51e-02
+        6          603             0.789               0.303          1.21e-01  9.13e-03
+        7          704             0.915               0.310          1.20e-01  5.52e-03
+        8          804             1.040               0.313          1.18e-01  3.34e-03
