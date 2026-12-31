@@ -1,0 +1,16 @@
+m=1 kappa=0.002: S_1=0.3905 |u_K|=3.3e-19 |u_0|=1.4e-16 rel.err |u|^2: 6.2e-12  E_3: 7.6e-12  E_4: 8.1e-12  max|lambda_n - ev_n|: 1.7e-12
+m=1 kappa=0.002: S_1=0.3905 |u_K|=2.1e-19 |u_0|=1.1e-16 rel.err |u|^2: 1.4e-11  E_3: 1.7e-11  E_4: 1.9e-11  max|lambda_n - ev_n|: 2.8e-12
+   eigenvalues of L_u from u: (lambda_n(T)-lambda_n(0))/kappa for n<24, nonzero ones: {1: -0.277, 3: 0.277, 4: 0.277, 8: -0.277, 9: -0.277, 11: 0.277, 13: 0.7559, 15: -0.7559, 16: -0.7559, 20: 0.7559, 21: 0.7559, 23: -0.7559}
+   change of E_4 from u directly: -2.18131598e-03   from (40.17): -2.18327570e-03   divided by kappa^2: -545.3290
+m=1 kappa=0.01: S_1=1.9525 |u_K|=4.1e-27 |u_0|=8.9e-16 rel.err |u|^2: 1.2e-12  E_3: 1.6e-12  E_4: 1.7e-12  max|lambda_n - ev_n|: 1.6e-12
+m=1 kappa=0.01: S_1=1.9525 |u_K|=5.7e-27 |u_0|=1.7e-15 rel.err |u|^2: 1.3e-12  E_3: 1.6e-12  E_4: 1.6e-12  max|lambda_n - ev_n|: 1.6e-12
+   eigenvalues of L_u from u: (lambda_n(T)-lambda_n(0))/kappa for n<24, nonzero ones: {1: -0.277, 3: 0.277, 4: 0.277, 8: -0.277, 9: -0.277, 11: 0.277, 13: 0.7559, 15: -0.7559, 16: -0.7559, 20: 0.7559, 21: 0.7559, 23: -0.7559}
+   change of E_4 from u directly: -5.58414065e-02   from (40.17): -5.58413755e-02   divided by kappa^2: -558.4141
+m=2 kappa=0.003: S_1=0.6528 |u_K|=2.2e-25 |u_0|=0.0e+00 rel.err |u|^2: 1.1e-11  E_3: 1.6e-11  E_4: 1.8e-11  max|lambda_n - ev_n|: 3.4e-12
+m=2 kappa=0.003: S_1=0.6528 |u_K|=1.9e-27 |u_0|=1.1e-16 rel.err |u|^2: 1.1e-11  E_3: 1.6e-11  E_4: 1.9e-11  max|lambda_n - ev_n|: 3.2e-12
+   eigenvalues of L_u from u: (lambda_n(T)-lambda_n(0))/kappa for n<24, nonzero ones: {1: -0.2602, 3: 0.2602, 4: 0.2602, 8: -0.2602, 9: -0.2602, 11: 0.2602, 13: 0.7428, 15: -0.7428, 16: -0.7428, 20: 0.7428, 21: 0.7428, 23: -0.7428}
+   change of E_4 from u directly: -4.02043466e-03   from (40.17): -4.02059549e-03   divided by kappa^2: -446.7150
+
+real	0m1.856s
+user	0m13.362s
+sys	0m0.357s

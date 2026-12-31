@@ -1,0 +1,33 @@
+ok   supports of D_c, Y_c as listed, disjoint, without b_c, inside the cell
+ok   (40.1): moments r=0..3 vanish, r=4 does not
+ok   c+1 = 2^nu(2j+1); c^+ has the same nu and j+1
+ok   every cell occurs in at most two terms (own, predecessor)
+ok   chain nu=0 is c_j=2j; chain nu: c_j=2^nu(2j+1)-1
+ok   degrees 48, 18, 80,80,80,80: {(48, 18, 80, 80, 80, 80)}
+ok   moduli and phases in R_c: G cos A, G cos B, -G/2 cos(A+B), -G/2 cos(A-B)
+ok   identity (35.5)
+ok   every exponent k has moments 0..3 equal to zero (translations, phases, and also n^2, n^3)
+ok   every monomial contains each of its modes at least twice
+ok   max n/n' over cells which occur in a common term is 72: (Fraction(72, 1), (72, 1))
+ok   Lemma 40.2(a)
+ok   w_a table
+ok   sums with sigma, w
+ok   special modes are +5,+8,+17,+20 in the cell
+ok   (40.17), (B3), (B4) from the residues, 40 random rational sequences
+ok   block formula for the change of E_4 (with the exact switch correction) and of H_BO, m=1,2,3
+ok   2160, 1530, 17280, 4050: 2160, 1530, 17280, 4050
+ok   mu_0^2 = 3/4, mu_N^2 = 6/11
+ok   limit of the change of E_4: -4320/11 k^2 + -14580/11 k^3
+     4320/11 = 392.72727272727275   14580/11 = 1325.4545454545455
+ok   the same from -sum d(lambda_n^3)
+ok   0.68: 2(0.35-rho/25)>=0.68 for rho<=1/4; 0.738^2<6/11<0.739^2
+ok   list (ii)
+ok   list (iii)
+ok   no other block contributes to these S_{n+1}
+ok   exponents 31+204(2s+3) = 408s+643; 4*41+40 = 204
+ok   12*rho + 2/50*rho <= 13 rho;  12+sqrt3 < 14;  12+2*1.04 <= 17
+     m=3 rho=1/50: coefficients of k^2, k^3: (-409.18039772727275, -1325.448409090909)
+     m=6 rho=1/2000: coefficients of k^2, k^3: (-393.15693803267044, -1325.4545430575283)
+     m=10 rho=1/100000: coefficients of k^2, k^3: (-392.729849988764, -1325.4545454543581)
+     m=16 rho=1/10000000: coefficients of k^2, k^3: (-392.72727368566717, -1325.4545454545455)
+ALL OK

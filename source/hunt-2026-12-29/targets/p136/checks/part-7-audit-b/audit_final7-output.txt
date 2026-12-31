@@ -1,0 +1,12 @@
+S_1(J^0), m = 1 : 195.25
+S_1(J^0), m = 2 : 217.6
+S_1(J^0), m = 12 : 239.97802834375
+ok   4 is not in E, m=1..7;  1,2,3 are in E: True
+n with |d lambda_n| = 2|dP_{y_0}|, all n: [13, 15, 16, 20, 21, 23, 61, 63, 64, 68, 69, 71]   among n<24: [13, 15, 16, 20, 21, 23]
+sum 4^-j(3456j+432) = 2112.0   (1296+4752)/4 = 1512   72*13+360, 72*61+360 = 1296 4752
+ok   -4320/11, -14580/11 from 2112, 1512, 17280, 4050
+ok   E_4 = N^4(c-c^2+c^3) for gamma_N = N c
+ok   L_u g = (1-c) g - c (float);  |L_u g|^2 = 0.424072265625  c-c^2+c^3 = 0.424072265625
+ok   block formula and correction by the switch mode (all n outside the six positions do not depend on p)
+ok   14.08, 12.04, 12+sqrt3<14;  102*0.1/115 = 0.08869565217391304  (102/115)/(1-0.0887) = 0.9732824427480916
+ALL OK

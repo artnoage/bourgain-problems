@@ -1,0 +1,12 @@
+|zeta_n|^2 - gamma_n: 7.99e-16   gamma: ['0.075026', '0.083428', '0.0019316', '0.00060237', '7.8383e-5']
+translation (B4): 1.98e-40
+size of the last gradient coefficients (k=16): 1.59e-6
+{zeta_n,zeta_m}=0: 6.63e-12   {zeta_n,conj zeta_m}=-i delta: 6.56e-12
+H=|u|^2/2:  d zeta_n[u_x] - i n zeta_n: 1.08e-23
+H=H_BO:     d zeta_n[X_BO] - i omega_n zeta_n: 3.19e-13
+(40.4): d zeta_n[d_x grad F] - i dP/d conj zeta_n: 1.73e-12   (size of the right side: 0.0866)
+seconds: 250.3
+
+real	4m10.340s
+user	4m10.312s
+sys	0m0.008s
