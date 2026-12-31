@@ -1,0 +1,17 @@
+(1) duality
+   cases 120  largest |primal - dual| = 8.212162949661206e-09
+(2) volumes
+   cases {1: 840, 2: 840, 3: 76}  largest vol K(g)/vol K(0) by n: {1: np.float64(0.9896), 2: np.float64(0.9899), 3: np.float64(0.99899)}  (must be <= 1)
+   smallest ratio in the concavity inequality: 1.0  (must be >= 1)
+   control, constant term in g (0 in S): 4.181903670311556
+(3) counting
+   |S|=0 k=3  |G|=1 <= 1 <= 20.1
+   |S|=1 k=2  |G|=13 <= 15 <= 66.5
+   |S|=1 k=4  |G|=41 <= 70 <= 873.6
+   |S|=2 k=3  |G|=129 <= 165 <= 990.1
+   |S|=3 k=2  |G|=85 <= 91 <= 362.1
+   6 beta eta / c_* = 0.9428090415820635
+
+real	0m31.887s
+user	0m32.372s
+sys	0m1.080s

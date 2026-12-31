@@ -1,0 +1,9 @@
+(1) sets: 227  with an element of order 2: 59  largest error/theta^2 on Q: 0.348, outside: 0.656 (must be <= 1)
+    smallest |p|_inf / sum|c| found: 0.6617  (Lemma: >= 1/16 = 0.0625)
+(2) smallest |int pK| / (alpha^2/16 sum|c|) = 1.942  (must be >= 1)
+(3) k_b(e_g) = theta b_g, k_b(-e_g) = 0, |k_b(m)| <= theta^2 for |m| >= 2: verified for |A| <= 4
+(4) E W = 1, E[FW] >= sum c/2 >= N/4, E W^2 <= 1/|V|: verified in 12 cases
+
+real	0m2.979s
+user	0m16.258s
+sys	0m0.076s

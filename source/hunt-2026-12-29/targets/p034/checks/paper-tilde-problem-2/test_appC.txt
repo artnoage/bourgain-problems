@@ -1,0 +1,21 @@
+(A) formula and bounds correct for all 1 <= N, d <= 40;  e.g. N=3, d=2: 25
+(B) 2 sigma = 0.0324637, as a series 0.0324637, log(2)/20 = 0.0346574
+    sizes [300, 300000, 300000000]  j = 1:  log(number)/n = 0.000000  <= 2 sigma: True
+    sizes [300, 300000, 300000000]  j = 2:  log(number)/n = 0.030992  <= 2 sigma: True
+    sizes [300, 300000, 300000000]  j = 3:  log(number)/n = 0.015538  <= 2 sigma: True
+    sizes [300, 300000]  j = 1:  log(number)/n = 0.000000  <= 2 sigma: True
+    sizes [300, 300000]  j = 2:  log(number)/n = 0.015496  <= 2 sigma: True
+    sizes [317, 317001, 317001013]  j = 1:  log(number)/n = 0.000000  <= 2 sigma: True
+    sizes [317, 317001, 317001013]  j = 2:  log(number)/n = 0.030993  <= 2 sigma: True
+    sizes [317, 317001, 317001013]  j = 3:  log(number)/n = 0.015538  <= 2 sigma: True
+    sizes [1000, 1000000]  j = 1:  log(number)/n = 0.014509  <= 2 sigma: True
+    sizes [1000, 1000000]  j = 2:  log(number)/n = 0.015504  <= 2 sigma: True
+(C) pairs (Q_1', Q_2') checked: 7290  configurations with j-relations: 314  removals checked: 16594
+(D) n = 300: log(expected number) <= -10.20;  P(|J| < n/5) = 0.0175 <= 0.2500
+(D) n = 301: log(expected number) <= -10.86;  P(|J| < n/5) = 0.0228 <= 0.2492
+(D) n = 305: log(expected number) <= -10.73;  P(|J| < n/5) = 0.0168 <= 0.2459
+(D) n = 1000: log(expected number) <= -35.62;  P(|J| < n/5) = 0.0001 <= 0.0750
+
+real	0m8.449s
+user	0m9.623s
+sys	0m0.060s

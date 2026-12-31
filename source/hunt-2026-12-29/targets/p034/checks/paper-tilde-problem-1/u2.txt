@@ -1,0 +1,9 @@
+(A) (5.9), |A_1| = 1, 600 random pairs g, g' in V: max vol K(g)/vol K(0) = 0.8099, violations of concavity of vol^(1/2): 0
+(B) Step 1: strong duality max_sigma int f = min (delta||a||_1 + max(f - Re g_a)) in 12 random cases, and max u >= 0: ok
+(C) N=2: max off 0 of |nu^| = 0.2303 (MC error about 0.0004), |nu^(I,J)| <= 2^-max(|I|,|J|) ok; int p dnu = 0.3256, exact 0.3253 >= 1/pi = 0.3183
+(C) N=4: max off 0 of |nu^| = 0.1617 (MC error about 0.0004), |nu^(I,J)| <= 2^-max(|I|,|J|) ok; int p dnu = 0.3217, exact 0.3217 >= 1/pi = 0.3183
+(C) N=8: max off 0 of |nu^| = 0.1136 (MC error about 0.0003), |nu^(I,J)| <= 2^-max(|I|,|J|) ok; int p dnu = 0.3200, exact 0.3200 >= 1/pi = 0.3183
+    N=  16: coefficient at s_i+t_j: +-0.0798, int p dnu = 0.3191
+    N=  64: coefficient at s_i+t_j: +-0.0398, int p dnu = 0.3185
+    N= 256: coefficient at s_i+t_j: +-0.0199, int p dnu = 0.3184
+    N=1024: coefficient at s_i+t_j: +-0.0099, int p dnu = 0.3183

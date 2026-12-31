@@ -1,0 +1,1187 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.87in]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={The tilde problem for discrete abelian groups},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corol}[lemma]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{remarks}{Remarks}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=2em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+\def\UrlBreaks{\do\/\do\-}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\Babs}[1]{\Bigl\lvert#1\Bigr\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert#1\Bigr\rVert}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\tA}{\widetilde{A}}
+\newcommand{\CK}{C_{\mathrm{K}}}
+\newcommand{\PS}{\textup{(S)}}
+\newcommand{\PT}{\textup{(T)}}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\spec}{spec}
+\DeclareMathOperator{\vol}{vol}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\linspan}{span}
+
+\begin{document}
+
+\title[The tilde problem for discrete abelian groups]{Sets with $A(\Lambda)=\widetilde A(\Lambda)$ are Sidon sets:\\ the tilde problem for discrete abelian groups}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{31 December 2026}
+
+\subjclass[2020]{Primary 43A46; Secondary 43A25, 42A55}
+
+\keywords{Sidon set, tilde problem, Fourier--Stieltjes transform, quasi-independent set, metric entropy, volume}
+
+\begin{abstract}
+Let $G$ be a compact abelian group with discrete dual group $\Gamma$, and let $\Lambda\subset\Gamma$. Suppose that for every measure $\mu$ on $G$ whose Fourier transform tends to $0$ on $\Lambda$ there is an integrable function whose transform is equal to $\hat\mu$ on $\Lambda$. We prove that then $\Lambda$ is a Sidon set. For sets of integers this is a positive answer to the question that is called the ``tilde problem'' in the book of Graham and McGehee (1979); Blei stated it in 1974 for all discrete abelian groups. Pigno and Saeki considered a weaker property, in which only those measures are admitted whose transform tends to $0$ on the whole group $\Gamma$. For sets with this property we prove that every set of $n$ nonzero elements of $\Lambda$ contains a quasi-independent set with at least $c\,n^{1/2}$ elements, where $c>0$ depends only on $\Lambda$. Whether they must be Sidon sets is not settled here. The proofs compare the volume of the unit ball of a space of trigonometric polynomials with the volumes of convex sets that cover a linear image of it. The theorems of Pisier and of Rider that are used are proved in appendices. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $G$ be a compact abelian group with discrete dual group $\Gamma$, and let $\Lambda\subset\Gamma$. Let $M(G)$ be the space of the complex regular Borel measures on $G$, let $\hat\mu(\gamma)=\int\overline\gamma\,d\mu$, and let $c_0(\Lambda)$ be the space of the functions on $\Lambda$ that tend to $0$ at infinity. We consider
+\begin{gather*}
+A(\Lambda)=\{\hat f|_\Lambda:f\in L^1(G)\},\qquad B_0(\Lambda)=\{\hat\mu|_\Lambda:\mu\in M(G),\ \hat\mu\in c_0(\Gamma)\},\\
+\tA(\Lambda)=\{\hat\mu|_\Lambda:\mu\in M(G)\}\cap c_0(\Lambda).
+\end{gather*}
+By the Riemann--Lebesgue lemma $A(\Lambda)\subset B_0(\Lambda)\subset\tA(\Lambda)\subset c_0(\Lambda)$. The set $\Lambda$ is a \emph{Sidon set} if there is a constant $C$ with $\sum\abs{a_\gamma}\le C\norm{\sum a_\gamma\gamma}_\infty$ for all finite sums over $\Lambda$; it is well known that this means $A(\Lambda)=c_0(\Lambda)$ (Section~\ref{subsec:defs}). So all four spaces are equal if $\Lambda$ is a Sidon set. We consider the properties
+\[
+\PS\quad A(\Lambda)=B_0(\Lambda),\qquad\qquad\PT\quad A(\Lambda)=\tA(\Lambda).
+\]
+\PT{} implies \PS, and every Sidon set has \PT. The question is whether there are other sets with these properties.
+
+For \PT{} Blei wrote in 1974: ``A natural question, the answer to which is still not known, is the following: Can we have a non-Sidon set $E\subset\Gamma$, and $\tA(E)=A(E)$?'' \cite[Introduction]{Bl}. Here $\Gamma$ is an arbitrary discrete abelian group. In the book of Graham and McGehee, in the chapter on unsolved problems, the question has a name \cite[Section~13.8]{GM}: for sets $E$ of integers it is not known whether ``$A(E)=C_0(E)$ whenever $A(E)=\tA(E)$; that is the `tilde problem' (see Chapter~12). Perhaps $A(E)=C_0(E)$ whenever $A(E)=B_0(E)$.'' Their $C_0(E)$ is our $c_0(E)$. The last sentence concerns \PS, a property that was introduced by Pigno and Saeki~\cite{PS0}. They wrote in 1975: ``We do not know whether or not property $(\alpha)$ characterizes Sidon sets if $G$ is compact'' \cite[p.~91, Remark~(1)]{PS}; property $(\alpha)$ is~\PS. (Several of the older works were accessible to us only in part, in the index of a search engine, or only through a review. For each item the bibliography says what was read.)
+
+\subsection{Results}\label{subsec:results}
+The main result of this paper is the following theorem.
+
+\begin{theorem}\label{thm:tilde}
+Let $\Gamma$ be a discrete abelian group, and let $\Lambda\subset\Gamma$ be a set with $A(\Lambda)=\tA(\Lambda)$. Then $\Lambda$ is a Sidon set.
+\end{theorem}
+
+So the sets with \PT{} are exactly the Sidon sets. This answers the question of Blei for every $\Gamma$, and the tilde problem in the form in which it is stated in~\cite{GM}.
+
+Under the weaker hypothesis \PS{} our result is weaker. A finite set $B\subset\Gamma$ is \emph{quasi-independent} if $\sum_{b\in B}n_bb=0$ with $n_b\in\{-1,0,1\}$ holds only for $n_b=0$ $(b\in B)$. For a finite set $A\subset\Gamma$ let $q(A)$ be the largest number of elements of a quasi-independent subset of~$A$.
+
+\begin{theorem}\label{thm:sqrt}
+Let $\Gamma$ be a discrete abelian group, and let $\Lambda\subset\Gamma$ be a set with $A(\Lambda)=B_0(\Lambda)$. There is a constant $C(\Lambda)$ such that
+\[
+\abs A\le C(\Lambda)\,q(A)^2\qquad\text{for every finite nonempty set }A\subset\Lambda\setminus\{0\}.
+\]
+\end{theorem}
+
+In other words, every set of $n\ge1$ elements of $\Lambda\setminus\{0\}$ contains a quasi-independent set with at least $c\,n^{1/2}$ elements, where $c=C(\Lambda)^{-1/2}$. By a theorem of Pisier (Proposition~\ref{prop:pisier} and Corollary~\ref{cor:onlyif}; the element $0$ can be added to a Sidon set by~\eqref{eq:addpoint}) $\Lambda$ is a Sidon set if and only if there is a constant $C$ with $\abs A\le C\,q(A)$ for all these sets~$A$. So for a positive answer to the question of Pigno and Saeki one would need the exponent $1$ in place of~$2$.
+
+Theorem~\ref{thm:sqrt} bounds the growth of $\Lambda$. For a finite nonempty set $A\subset\Gamma$ let $C_A$ be the space of the trigonometric polynomials with spectrum in $A$, with the supremum norm, and let $d(A)$ be the arithmetical diameter of Bourgain \cite[Definition~1]{B1}: the smallest $N$ for which there is a linear map $\Theta:C_A\to\ell_N^\infty$ with $\norm p_\infty\le\norm{\Theta p}\le2\norm p_\infty$ for all $p\in C_A$.
+
+\begin{corollary}\label{cor:growth}
+Let $\Lambda\subset\Gamma$ be a set with $A(\Lambda)=B_0(\Lambda)$. There are constants $c>0$ and $C$, which depend only on $\Lambda$, such that the following holds.
+\begin{enumerate}
+\item[(a)] $\abs{\Lambda\cap W}\le C(1+\log\abs W)^2$ for every finite subgroup $W$ of $\Gamma$.
+\item[(b)] $\abs{\Lambda\cap P}\le C(1+\log L)^2$ for every arithmetic progression $P=\{a+jd:1\le j\le L\}$ with $a,d\in\Gamma$ and $L\ge1$.
+\item[(c)] $\log d(A)\ge c\,\abs A^{1/2}$ for every finite set $A\subset\Lambda$ with $\abs A\ge C$.
+\end{enumerate}
+\end{corollary}
+
+\subsection{What was known}\label{subsec:known}
+\emph{Blei.} Let $\cP$ be the class of all $F\subset\Gamma$ for which $(\Delta+F)\cap F$ is finite for every finite set $\Delta\subset\Gamma\setminus\{0\}$. Blei proved that a set $E\in\cP$ with $\tA(E)=A(E)$ is a Sidon set, and, for metrizable $G$, that $E$ is a Sidon set if all its subsets in $\cP$ are Sidon sets \cite[Theorem~A]{Bl}. This gives Theorem~\ref{thm:tilde} for $\Lambda\in\cP$, and also a hereditary form of it: if \emph{all} subsets of $\Lambda$ have \PT, then $\Lambda$ is a Sidon set. (For general $G$ one uses that a set that is not a Sidon set has a countable subset with this property.) It is not obvious from the definition that \PT{} passes to subsets; so Theorem~\ref{thm:tilde} does not follow directly from these statements.
+
+\emph{Bourgain.} In~\cite{B1} the problem for \PS{} is called ``a strong version'' of the tilde problem. That paper, which refers to~\cite{B84} for more complete proofs, contains the following result (Lemma~6 and Proposition~14, together with Drury's theorem on finite unions of Sidon sets): if $\Lambda$ has \PS{} and $D$ is a dissociate set, that is, all finite subsets of $D$ are quasi-independent, then for every $r$ those elements of $\Lambda$ that are sums of $r$ different elements of $D$ form a Sidon set. So for sets of such sums both questions had a positive answer; Theorem~\ref{thm:sqrt} does not contain this. Bourgain also proved $\log d(A)\ge\exp(c(\log\abs A)^{1/2})$ for the large finite subsets $A$ of a set with \PS{} \cite[Proposition~16]{B1}, and Corollary~\ref{cor:growth}~(c) improves this estimate. According to its review, the earlier paper~\cite{B84} contains the first result, and the second one for groups of bounded order.
+
+\emph{Compact sets.} For countable compact subsets $E$ of the real line, with Helson sets in place of Sidon sets, the question is older. (For uncountable compact sets the answer can be negative: an interval $E$ is not a Helson set, but $A(E)=\tA(E)$ by a theorem of Helson that is quoted in \cite[p.~59]{KM1}; see also \cite[Introduction]{KM2}.) Katznelson and McGehee proved $A(E)\ne\tA(E)$ for countable compact sets that have only finitely many accumulation points and are not Helson sets, and asked whether this holds for all countable compact sets that are not Helson sets \cite[Theorem~I and Section~5]{KM1}. We do not treat this question.
+
+\emph{Quasi-independent sets.} The criterion that we use at the end of the proof of Theorem~\ref{thm:tilde} is due to Pisier \cite[Theorem~2]{P83}; another proof was given by Bourgain~\cite{B2}. The estimates in Sections~\ref{sec:entropy} and~\ref{sec:kernel} are closely related to a theorem of Rodr\'{\i}guez-Piazza on random polynomials (\cite{RP}, see \cite[Theorem~3.4]{LLQR}): there is an absolute constant $K$ with
+\begin{equation}\label{eq:rp}
+\EE\Bnorm{\sum_{\gamma\in A}c_\gamma Z_\gamma\gamma}_\infty\le\Bigl(K\,q(A)\sum_{\gamma\in A}\abs{c_\gamma}^2\Bigr)^{1/2}
+\end{equation}
+for every finite nonempty set $A\subset\Gamma\setminus\{0\}$ and all $c_\gamma\in\CC$, where the $Z_\gamma$ are independent standard complex Gaussian variables. We do not use it; the connection is explained after Proposition~\ref{prop:entropy} and after Lemma~\ref{lem:kernel}.
+
+We have found no earlier solution of the tilde problem in the sources that we could read.
+
+\subsection{The idea of the proofs}\label{subsec:idea}
+Let $A$ be a finite subset of $\Lambda$ and $q=q(A)$. The letters $c$, $C$ stand for constants that depend only on~$\Lambda$.
+
+\emph{Quantitative form.} A gliding hump argument shows: for every $\eps>0$ there is $\delta>0$ such that $\abs{\int p\,d\nu}\le\eps\norm p_\infty$ for all polynomials $p$ with spectrum in $\Lambda$ outside a finite set and for all probability measures $\nu$ with small coefficients, $\abs{\hat\nu}\le\delta$. Under \PS{} the coefficients have to be small on $\Gamma\setminus\{0\}$, under \PT{} only on finitely many translates of $-\Lambda\cup\{0\}$, without the point~$0$ (Lemma~\ref{lem:quant}).
+
+\emph{Entropy, and a kernel with a small spectrum.} The characters in $A$ define the distance $\rho_A(x,y)=(\abs A^{-1}\sum_{\gamma\in A}\abs{\gamma(x)-\gamma(y)}^2)^{1/2}$ on $G$. By a variant of the entropy theorem of Mendelson and Vershynin~\cite{MV} there are at most $\exp(H(\eta)q)$ points with mutual distances at least $\eta$ (Proposition~\ref{prop:entropy}). So the ball $U=\{\rho_A(x,0)<\frac14\}$ has measure at least $e^{-Cq}$. Let $\kappa$ be the normalised Haar measure on $U$. Then $\hat\kappa\ge\frac12$ on a set $A_1$ that contains most of $A$. The set $S_\delta$ of the $\chi\ne0$ with $\abs{\hat\kappa(\chi)}>\delta$ has at most $e^{Cq}$ elements, and it contains only quasi-independent sets with at most $Cq$ elements (Lemma~\ref{lem:kernel}).
+
+\emph{Volumes.} We fix a small number $\eps$. Let $\cB$ be the unit ball of $C_{A_1}$. Convolution with $\kappa$ maps $\cB$ onto a set whose volume is at least $4^{-\abs{A_1}}\vol\cB$. On the other hand, let $\cS$ be the set of those elements of $S_\delta$ at which the hypothesis needs small coefficients. By duality the image of $\cB$ consists of polynomials $h$ with $\re h\le2\eps+\re g$, where $g$ is a combination of the characters $\overline\chi$, $\chi\in\cS$, with bounded coefficient sum. By a random choice one can replace $g$ by one of at most $\exp(Cq\log(2+\abs\cS/q))$ functions. For fixed functions $g$ (for $h,\ii h,-h,-\ii h$) these conditions define a convex set. By the Brunn--Minkowski inequality and a mean value over the translations of $G$ its volume is largest for $g=0$, and then it is at most $e^{-4\abs{A_1}}\vol\cB$. So $\abs A\le Cq\log(2+\abs\cS/q)$ (Proposition~\ref{prop:volume}). The duality, the convolution with a positive kernel whose transform has a small support, and the choice of $g$ from a small family of functions are also steps of Bourgain's proof of \cite[Proposition~16]{B1}. What is different is the kernel, which comes here from the entropy estimate, and the last step, the comparison of volumes.
+
+\emph{End.} Under \PS{} we have $\cS=S_\delta$ and $\abs\cS\le e^{Cq}$, and this gives $\abs A\le Cq^2$. Under \PT{} only those elements of $S_\delta$ belong to $\cS$ that lie in finitely many translates of $-\Lambda\cup\{0\}$. Their number is controlled by the growth of $\Lambda$ itself: with $f(m)=\sup\{\abs A:q(A)\le m\}$ we get $f(m)\le Cm\log(2+f(Mm)/m)$ with a constant $M$, and together with the trivial bound $f(m)\le3^m$ this implies $f(m)\le Cm$. Then Pisier's criterion applies.
+
+\subsection{Why the method settles \texorpdfstring{\PT}{(T)} but not \texorpdfstring{\PS}{(S)}}\label{subsec:why}
+The number $\abs\cS$ enters only through its logarithm. Under \PT{} the set $\cS$ comes from $\Lambda$ itself, so the estimate improves itself until it is linear. Under \PS{} the measures $\nu$ must have small coefficients everywhere, all of $S_\delta$ enters, and we know only $\log\abs{S_\delta}\le Cq$. One could hope for a better kernel. In Section~\ref{sec:limit} we show by an example that no choice of a kernel with $\abs{\hat\kappa}\ge\frac12$ on at least half of $A$ gives a linear estimate for \PS{} in this way.
+
+\subsection{What the theorems do not say}\label{subsec:notsay}
+The question of Pigno and Saeki is not answered here. For $\Gamma=\Z$ it stays open. For groups of bounded exponent a positive answer is given in another note of the collection to which this paper belongs~\cite{BE}; we do not use it. We do not claim that the exponent $2$ in Theorem~\ref{thm:sqrt} is sharp. The constants in all estimates are large, and we have not tried to make them small. More on this is in Section~\ref{sec:open}.
+
+\emph{Plan of the paper.} Section~\ref{sec:quant} contains the quantitative form, Section~\ref{sec:entropy} the entropy estimate, Section~\ref{sec:kernel} the kernel and Section~\ref{sec:volume} the volume argument. Theorem~\ref{thm:sqrt} and Corollary~\ref{cor:growth} are proved in Section~\ref{sec:sqrt}, Theorem~\ref{thm:tilde} in Section~\ref{sec:tilde}; the two proofs are independent of each other. Section~\ref{sec:limit} is about the limit of the method, and Section~\ref{sec:open} contains open questions and remarks on the literature. The appendices contain two proofs of Pisier's criterion and a proof of Rider's theorem.
+
+\section{Definitions, and quantitative forms of the two properties}\label{sec:quant}
+
+\subsection{Notation}\label{subsec:notation}
+$G$ is a compact abelian group (Hausdorff, not necessarily metrizable) with normalised Haar measure $dx$, and $\Gamma$ is its discrete dual group, written additively. For $\gamma\in\Gamma$ and $x\in G$ the value $\gamma(x)$ lies in $\TT=\{z\in\CC:\abs z=1\}$; so $(\gamma+\gamma')(x)=\gamma(x)\gamma'(x)$, $(-\gamma)(x)=\overline{\gamma(x)}$, and $0\in\Gamma$ is the trivial character. We write $\abs\cdot$ for the absolute value, for the number of elements of a finite set and for the Haar measure of a Borel subset of~$G$. Logarithms are natural, and $\ii$ is the imaginary unit. $M(G)$ is the space of complex regular Borel measures on $G$, and
+\[
+\hat\nu(\gamma)=\int\overline\gamma\,d\nu ,\qquad \hat f(\gamma)=\int f\overline\gamma\,dx\qquad(\nu\in M(G),\ f\in L^1(G),\ \gamma\in\Gamma).
+\]
+For $F\subset\Gamma$ let $C_F$ be the space of the trigonometric polynomials $p=\sum_{\gamma\in F}\hat p(\gamma)\gamma$ (finite sums) with the supremum norm $\norm p_\infty$ on~$G$. We write $\spec p=\{\gamma:\hat p(\gamma)\ne0\}$ and $\norm{\hat p}_1=\sum_\gamma\abs{\hat p(\gamma)}$. For $p\in C_\Gamma$ and $\nu\in M(G)$ we have
+\begin{equation}\label{eq:pairing}
+\int p\,d\nu=\sum_\gamma\hat p(\gamma)\,\hat\nu(-\gamma).
+\end{equation}
+For $\Lambda\subset\Gamma$ let $c_0(\Lambda)$ be the space of all functions $\varphi$ on $\Lambda$ for which the set $\{\abs\varphi\ge\eps\}$ is finite for every $\eps>0$. The spaces $A(\Lambda)\subset B_0(\Lambda)\subset\tA(\Lambda)\subset c_0(\Lambda)$ and the properties \PS{} and \PT{} were defined in Section~\ref{subsec:question}.
+
+For a measure $\mu$ on $G$ let $\mu^\vee(E)=\mu(-E)$. Then $\int f\,d\mu^\vee=\int f(-x)\,d\mu(x)$, and
+\begin{equation}\label{eq:reflect}
+\widehat{\mu^\vee}(\gamma)=\hat\mu(-\gamma)=\int\gamma\,d\mu .
+\end{equation}
+
+\emph{Kernels.} For every finite set $E\subset\Gamma$ and every $\eps>0$ there is a trigonometric polynomial $e\ge0$ on $G$ with
+\begin{equation}\label{eq:kernel}
+\int e\,dx=1,\qquad 0\le\hat e\le1\ \text{ on }\Gamma,\qquad\hat e\ge1-\eps\ \text{ on }E .
+\end{equation}
+Indeed, the group generated by $E$ is a finitely generated abelian group; so there is an isomorphism $\iota$ of $\Z^r\times W$, with some $r\ge0$ and a finite group $W$, onto it. Let $H=\iota(\{1,\dots,N\}^r\times W)$. If $\gamma=\iota(a,b)$ and $N\ge\max_j\abs{a_j}$, then $\abs{H\cap(H+\gamma)}=\abs W\prod_{j=1}^r(N-\abs{a_j})$. So $\abs{H\cap(H+\gamma)}\ge(1-\eps)\abs H$ for all $\gamma\in E$ if $N$ is large enough. The polynomial $e=\abs H^{-1}\babs{\sum_{\chi\in H}\chi}^2$ has the coefficients $\hat e(\gamma)=\abs{H\cap(H+\gamma)}/\abs H$, and this proves~\eqref{eq:kernel}.
+
+\subsection{Remarks on the definitions}\label{subsec:defs}
+\emph{Sidon sets.} $\Lambda$ is a Sidon set if there is a constant $C$ with $\sum\abs{a_\gamma}\le C\norm{\sum a_\gamma\gamma}_\infty$ for all finite sums over $\Lambda$; the smallest such $C$ is the \emph{Sidon constant} of $\Lambda$. It is well known that $\Lambda$ is a Sidon set if and only if $A(\Lambda)=c_0(\Lambda)$. Indeed, the adjoint of the operator $L^1(G)\to c_0(\Lambda)$, $f\mapsto\hat f|_\Lambda$, is the operator $\ell^1(\Lambda)\to L^\infty(G)$, $a\mapsto\sum a_\gamma\overline\gamma$. The first operator is onto if and only if the second one is bounded below; it is enough to test this for finitely supported $a$, and $\norm{\sum a_\gamma\overline\gamma}_\infty=\norm{\sum a_\gamma\gamma}_\infty$ (replace $x$ by $-x$). So every Sidon set has the properties \PT{} and~\PS.
+
+\emph{The space $\tA(\Lambda)$.} The definition in Section~\ref{subsec:question} is that of~\cite{Bl}. In the literature the space is also defined in the following two ways. The first one is the definition in \cite[Chapter~12]{GM}, there for closed subsets of locally compact groups, the second one is used in \cite{KM2} for compact subsets of the line. For subsets of $\Gamma$ both give the space above.
+
+(i) \emph{$\tA(\Lambda)$ is the set of all $\varphi\in c_0(\Lambda)$ for which there is a constant $C$ with
+\[
+\Babs{\sum_\gamma a_\gamma\varphi(\gamma)}\le C\,\Bnorm{\sum_\gamma a_\gamma\gamma}_\infty\qquad\text{for all finite sums over }\Lambda .
+\]}%
+If $\varphi=\hat\mu|_\Lambda$, then $\abs{\sum a_\gamma\varphi(\gamma)}=\abs{\int\sum a_\gamma\overline\gamma\,d\mu}\le\norm\mu\,\norm{\sum a_\gamma\overline\gamma}_\infty=\norm\mu\,\norm{\sum a_\gamma\gamma}_\infty$. Conversely, by the theorems of Hahn--Banach and Riesz the inequality gives $\nu\in M(G)$ with $\int\gamma\,d\nu=\varphi(\gamma)$ for $\gamma\in\Lambda$, and $\mu=\nu^\vee$ satisfies $\hat\mu|_\Lambda=\varphi$ by~\eqref{eq:reflect}.
+
+(ii) \emph{$\tA(\Lambda)$ is the set of the uniform limits on $\Lambda$ of those sequences in $A(\Lambda)$ that are bounded in the quotient norm $\norm\varphi_{A(\Lambda)}=\inf\{\norm f_1:\hat f|_\Lambda=\varphi\}$.} Let $\varphi=\hat\mu|_\Lambda\in c_0(\Lambda)$. The set $\{\varphi\ne0\}$ is countable; so by~\eqref{eq:kernel} there are trigonometric polynomials $e_n\ge0$ with $\int e_n=1$, $0\le\hat e_n\le1$ and $\hat e_n\to1$ at every point of this set. Let $\varphi_n=(\mu*e_n)^\wedge|_\Lambda=\varphi\cdot\hat e_n|_\Lambda$. Then $\norm{\varphi_n}_{A(\Lambda)}\le\norm\mu$, $\abs{\varphi_n}\le\abs\varphi$ and $\varphi_n\to\varphi$ pointwise. Given $\eps>0$, the set $\{\abs\varphi\ge\eps\}$ is finite, and off this set $\abs{\varphi_n-\varphi}\le2\eps$; so the convergence is uniform. Conversely, let $\varphi_n\to\varphi$ uniformly on $\Lambda$ with $\norm{\varphi_n}_{A(\Lambda)}<C$ for all~$n$, and choose $f_n\in L^1(G)$ with $\hat f_n|_\Lambda=\varphi_n$ and $\norm{f_n}_1<C$. A weak* cluster point $\mu$ of the measures $f_n\,dx$ satisfies $\hat\mu|_\Lambda=\varphi$, and $\varphi\in c_0(\Lambda)$ because all $\varphi_n$ are in~$c_0(\Lambda)$.
+
+\subsection{A quantitative form of the two properties}\label{subsec:quant}
+The following lemma is the only place where the hypothesis on $\Lambda$ is used.
+
+\begin{lemma}\label{lem:quant}
+Let $\Lambda\subset\Gamma$ have \PS{} and put $R=\Gamma$, or let $\Lambda$ have \PT{} and put $R=-\Lambda\cup\{0\}$. For every $c>0$ there are $\delta\in(0,1)$ and finite sets $\Phi\subset\Lambda$ and $\Psi\subset\Gamma$, $\Psi\ne\emptyset$, such that
+\begin{equation}\label{eq:quant}
+\Babs{\int p\,d\nu}\le c\,\norm p_\infty
+\end{equation}
+for every finite set $F\subset\Lambda\setminus\Phi$, every $p\in C_F$ and every probability measure $\nu$ on $G$ with
+\[
+\abs{\hat\nu(\chi)}\le\delta\qquad\text{for all }\chi\in(R+\Psi)\setminus\{0\}.
+\]
+\end{lemma}
+
+In the case of \PS{} the condition on $\nu$ is $\abs{\hat\nu}\le\delta$ on $\Gamma\setminus\{0\}$, and $\Psi$ plays no role. For \PS{} a similar statement, without proof, is Lemma~6 of~\cite{B1}: there $\Lambda$ is divided into finitely many sets, and the inequality holds for each of them. The point of the lemma for \PT{} is that the coefficients of $\nu$ have to be small only on finitely many translates of $-\Lambda\cup\{0\}$.
+
+\begin{proof}
+Suppose that the assertion fails for some $c>0$. Since $\abs{\int p\,d\nu}\le\norm p_\infty$, we have $c<1$. For all $\delta\in(0,1)$ and all finite sets $\Phi\subset\Lambda$ and $\emptyset\ne\Psi\subset\Gamma$ there are a finite set $F\subset\Lambda\setminus\Phi$, $p\in C_F$ with $\norm p_\infty=1$ and a probability measure $\nu$ with $\abs{\hat\nu}\le\delta$ on $(R+\Psi)\setminus\{0\}$ and $\abs{\int p\,d\nu}>c$. Let $e\ge0$ be a kernel as in~\eqref{eq:kernel}, with $\hat e$ so close to $1$ on the finite set $-F$ that $\abs{\int p\,d(\nu*e)}>c$; this is possible because $\int p\,d(\nu*e)=\sum_{\gamma\in F}\hat p(\gamma)\hat\nu(-\gamma)\hat e(-\gamma)$. The measure $\nu*e$ has the density $g(x)=\int e(x-y)\,d\nu(y)\ge0$. This is a trigonometric polynomial with $\hat g=\hat\nu\hat e$, so $\int g\,dx=1$ and $\abs{\hat g}\le\abs{\hat\nu}$. After multiplying $p$ by a constant of absolute value $1$ we have found
+\begin{equation}\label{eq:badpair}
+p\in C_F,\ \norm p_\infty=1,\qquad g\ge0,\ \int g\,dx=1,\ \abs{\hat g}\le\delta\text{ on }(R+\Psi)\setminus\{0\},\qquad\int pg\,dx>c .
+\end{equation}
+
+\emph{Construction.} We construct inductively trigonometric polynomials $P_J\ge0$ $(J\ge0)$, $P_0=1$, pairwise disjoint finite sets $F_J\subset\Lambda$ and $p_J\in C_{F_J}$ with $\norm{p_J}_\infty=1$ $(J\ge1)$. Let $P_0,\dots,P_J$ and $F_i,p_i$ $(1\le i\le J)$ be given, with $\int P_J\,dx\ge\frac78$. Put
+\begin{gather*}
+m_J=1+\max\bigl(\{0\}\cup\{\norm{\hat p_i}_1:1\le i\le J\}\bigr),\qquad\delta_{J+1}=\frac{c\,2^{-J-4}}{\norm{\hat P_J}_1\,m_J},\\
+\Phi_{J+1}=F_1\cup\dots\cup F_J,\qquad\Psi_{J+1}=-\spec P_J .
+\end{gather*}
+As $\norm{\hat P_J}_1\ge\hat P_J(0)=\int P_J\,dx\ge\frac78$, we have $\delta_{J+1}\in(0,1)$ and $\Psi_{J+1}\ne\emptyset$. Choose $F_{J+1}=F$, $p$ and $g$ as in~\eqref{eq:badpair} for $\delta_{J+1},\Phi_{J+1},\Psi_{J+1}$. For $t\in G$ let $p_t(x)=p(x-t)$ and $g_t(x)=g(x-t)$. Then
+\[
+\int_G\Bigl(\int P_J\,p_t\,g_t\,dx\Bigr)dt=\int P_J\,dx\cdot\int pg\,dx>c\int P_J\,dx ,
+\]
+so there is $t\in G$ with
+\begin{equation}\label{eq:choicet}
+\re\int P_J\,p_t\,g_t\,dx\ge c\int P_J\,dx .
+\end{equation}
+Put $P_{J+1}=P_Jg_t\ge0$ and $p_{J+1}=p_t\in C_{F_{J+1}}$. For $\chi\in R$ we have, because of $\hat g_t(0)=\int g\,dx=1$,
+\[
+\hat P_{J+1}(\chi)-\hat P_J(\chi)=\sum_{\psi\in\spec P_J,\ \psi\ne\chi}\hat P_J(\psi)\,\hat g_t(\chi-\psi),
+\]
+and all characters $\chi-\psi$ in this sum belong to $(R+\Psi_{J+1})\setminus\{0\}$. Since $\abs{\hat g_t}=\abs{\hat g}$, it follows that
+\begin{equation}\label{eq:small}
+\babs{\hat P_{J+1}(\chi)-\hat P_J(\chi)}\le\delta_{J+1}\norm{\hat P_J}_1=\frac{c\,2^{-J-4}}{m_J}\qquad(\chi\in R).
+\end{equation}
+As $0\in R$ and $m_i\ge1$, this gives $\abs{\hat P_{J+1}(0)-1}\le\sum_{i\ge0}c\,2^{-i-4}=c/8$. So $\int P_{J+1}\,dx\in[\frac78,\frac98]$, and the construction can be continued.
+
+\emph{The limit.} By~\eqref{eq:small} the sequence $\hat P_J$ converges uniformly on $R$. Since every $\hat P_J$ has finite support, the limit is in $c_0(R)$. Let $\mu\ge0$ be a weak* cluster point of the measures $P_J\,dx$; their masses are at most $\frac98$. Then $\hat\mu=\lim_J\hat P_J$ on $R$; so $\hat\mu|_R\in c_0(R)$.
+
+Let $j\ge1$. By~\eqref{eq:choicet}, $\re\int p_jP_j\,dx\ge c\int P_{j-1}\,dx\ge\frac c2$. For $J\ge j$ we have $-F_j\subset-\Lambda\subset R$ and $\norm{\hat p_j}_1\le m_J$, so~\eqref{eq:pairing} and~\eqref{eq:small} give
+\[
+\Babs{\int p_jP_{J+1}\,dx-\int p_jP_J\,dx}=\Babs{\sum_{\gamma\in F_j}\hat p_j(\gamma)\bigl(\hat P_{J+1}(-\gamma)-\hat P_J(-\gamma)\bigr)}\le c\,2^{-J-4}.
+\]
+The sum of these bounds over all $J\ge j$ is at most $\frac c8$. Therefore
+\begin{equation}\label{eq:large}
+\Babs{\int p_j\,d\mu}\ge\frac c2-\frac c8>\frac c4\qquad\text{for all }j\ge1 .
+\end{equation}
+
+\emph{The contradiction.} By~\eqref{eq:reflect}, $\widehat{\mu^\vee}(\gamma)=\hat\mu(-\gamma)=\int\gamma\,d\mu$. If $\Lambda$ has \PS{} and $R=\Gamma$, then $\widehat{\mu^\vee}\in c_0(\Gamma)$, so $\widehat{\mu^\vee}|_\Lambda\in B_0(\Lambda)=A(\Lambda)$. If $\Lambda$ has \PT{} and $R=-\Lambda\cup\{0\}$, then $\widehat{\mu^\vee}|_\Lambda\in c_0(\Lambda)$, so $\widehat{\mu^\vee}|_\Lambda\in\tA(\Lambda)=A(\Lambda)$. In both cases there is $f\in L^1(G)$ with $\hat f(\gamma)=\int\gamma\,d\mu$ for all $\gamma\in\Lambda$. As $p_j\in C_\Lambda$,
+\[
+\int p_j\,d\mu=\sum_\gamma\hat p_j(\gamma)\hat f(\gamma)=\int f(x)\,p_j(-x)\,dx .
+\]
+Let $h$ be a trigonometric polynomial with $\norm{f-h}_1<c/8$. The sets $F_j$ are pairwise disjoint; so for large $j$ the finite set $\spec h$ does not meet $F_j$. For these $j$ we have $\int h(x)p_j(-x)\,dx=\sum_\gamma\hat p_j(\gamma)\hat h(\gamma)=0$, and hence $\abs{\int p_j\,d\mu}\le\norm{f-h}_1\norm{p_j}_\infty<c/8$. This contradicts~\eqref{eq:large}.
+\end{proof}
+
+\begin{remark}
+For countable $\Lambda$ the lemma can also be derived from Baire's theorem. One applies it to the closed set of all functions $\hat\mu|_R\in c_0(R)$, $\mu\ge0$, $\frac12\le\mu(G)\le1$, in the Banach space $c_0(R)$, and to the lower semicontinuous functions $\mu\mapsto\sup\{\abs{\int p\,d\mu}:p\in C_{\Lambda\setminus\Phi},\ \norm p_\infty\le1\}$ with finite $\Phi\subset\Lambda$. The general case can be reduced to the countable one. This variant is carried out in \nolinkurl{AUDIT-TILDE-PROBLEM-ALL-GROUPS-A.md} and in \nolinkurl{AUDIT-TILDE-PROBLEM-ALL-GROUPS-D.md} (see ``Provenance'').
+\end{remark}
+
+\section{Quasi-independent families and entropy}\label{sec:entropy}
+
+\subsection{Relations, and the main estimate of this section}\label{subsec:relations}
+It is convenient to work with families instead of sets. Let $\cT=(\chi_i)_{i\in I}$ be a finite family in $\Gamma$; repetitions are allowed. For $n\in\{-1,0,1\}^I$ let $\abs n=\sum_i\abs{n_i}$. A \emph{relation} of $\cT$ is an $n\in\{-1,0,1\}^I$ with $\sum_in_i\chi_i=0$. The family $\cT$ is \emph{quasi-independent} if $n=0$ is its only relation. The members of a quasi-independent family are different from each other and from~$0$. For a finite family $\cT$ let
+\[
+q(\cT)=\max\{\abs J:J\subset I,\ (\chi_i)_{i\in J}\text{ is quasi-independent}\}.
+\]
+This number depends only on the set $\{\chi_i:i\in I\}$. It is the number $q$ of this finite set, as defined in Section~\ref{subsec:results}, and it does not become smaller if the set is enlarged. If $\chi\ne0$, then the family with the only member $\chi$ is quasi-independent; so $q(\cT)\ge1$ unless all $\chi_i$ are~$0$.
+
+The group $\Gamma$ may have torsion. An element $\chi\ne0$ with $2\chi=0$ may belong to a quasi-independent family. Only the coefficients $-1,0,1$ are admitted; for such a $\chi$ the coefficients $1$ and $-1$ have the same effect, but they are counted as different when relations are counted. A family that contains one character twice, or $\chi$ and $-\chi$ as two different members, is not quasi-independent.
+
+For a nonempty finite family $\cT$ let
+\[
+\rho_\cT(x,y)=\Bigl(\frac1{\abs I}\sum_{i\in I}\abs{\chi_i(x)-\chi_i(y)}^2\Bigr)^{1/2}\qquad(x,y\in G).
+\]
+This is a continuous pseudometric on $G$. It is invariant under translations, because $\abs{\chi(x+z)-\chi(y+z)}=\abs{\chi(x)-\chi(y)}$. If $\cT$ consists of the elements of a finite set $A$, each taken once, then we write $\rho_A$ for $\rho_\cT$. The aim of this section is the following estimate. It can be deduced from the entropy theorem of Mendelson and Vershynin \cite[Theorem~1]{MV} and from Lemma~\ref{lem:large} below, which goes back to arguments of Pisier and Bourgain. We give a complete proof; Lemmas~\ref{lem:split} and~\ref{lem:shatter} and the sampling in Section~\ref{subsec:entropyproof} follow~\cite{MV}.
+
+\begin{proposition}\label{prop:entropy}
+For every $\eta\in(0,1]$ there is a constant $H(\eta)$ with the following property. Let $\cT$ be a finite nonempty family of characters of a compact abelian group $G$, and let $X\subset G$ be such that $\rho_\cT(x,y)\ge\eta$ for all $x\ne y$ in $X$. Then $X$ is finite and $\abs X\le\exp(H(\eta)\,q(\cT))$.
+\end{proposition}
+
+The constant $H(\eta)$ depends neither on the group nor on the number of members of~$\cT$. The proposition also follows from the theorem~\eqref{eq:rp} of Rodr\'{\i}guez-Piazza, even with $H(\eta)=C\eta^{-2}$: let $A$ be the set of the characters $\ne0$ that occur in $\cT$, let $c_\gamma=(m_\gamma/\abs I)^{1/2}$ if $\gamma$ occurs $m_\gamma$ times, and apply Sudakov's minoration to the Gaussian process $x\mapsto\re\sum_{\gamma\in A}c_\gamma Z_\gamma\gamma(x)$. The proof below does not use Gaussian processes.
+
+\begin{corol}\label{cor:ball}
+Let $\eta\in(0,1]$ and let $\cT$ be a finite nonempty family of characters of $G$. The open set $U=\{x\in G:\rho_\cT(x,0)<\eta\}$ has Haar measure $\abs U\ge\exp(-H(\eta)\,q(\cT))$.
+\end{corol}
+
+\begin{proof}
+By Proposition~\ref{prop:entropy} the number of elements of a set $X$ as in the proposition is bounded. Let $X$ be such a set with the maximal number of elements. For every $y\in G$ there is $x\in X$ with $\rho_\cT(y,x)<\eta$, and then $\rho_\cT(y-x,0)<\eta$. So $G=\bigcup_{x\in X}(x+U)$, and $1\le\abs X\,\abs U$.
+\end{proof}
+
+\subsection{A splitting lemma}\label{subsec:split}
+
+\begin{lemma}\label{lem:split}
+Let $Y$ be a bounded real random variable with variance $\sigma^2>0$, and let $0<w<\sigma/\sqrt{24}$. There are $a\in\R$ and $\beta\in(0,\frac12]$ such that
+\begin{align*}
+\text{either}\quad&\PP(Y\le a-w)\ge1-\beta\ \text{ and }\ \PP(Y\ge a+w)\ge\beta/2,\\
+\text{or}\quad&\PP(Y\ge a+w)\ge1-\beta\ \text{ and }\ \PP(Y\le a-w)\ge\beta/2 .
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+Suppose that there are no such $a,\beta$. Let $M$ be a median of $Y$, that is, $\PP(Y\le M)\ge\frac12$ and $\PP(Y\ge M)\ge\frac12$, and let $t_j=M+2wj$ and $\beta_j=\PP(Y>t_j)$ for $j\ge0$. Then $\beta_j\le\beta_0\le\frac12$. If $\beta_j>0$, we consider $a=t_j+w$ and $\beta=\beta_j$. As $\PP(Y\le a-w)=\PP(Y\le t_j)=1-\beta_j$, the first alternative must fail in its second part. So $\PP(Y\ge t_{j+1})<\beta_j/2$, and $\beta_{j+1}\le\beta_j/2$. The last inequality is trivial if $\beta_j=0$. Hence $\beta_j\le2^{-j-1}$ for all $j\ge0$.
+
+On the event $\{t_j<Y\le t_{j+1}\}$, which has the probability $\beta_j-\beta_{j+1}$, we have $(Y-M)^2\le(2w(j+1))^2$. Since $Y$ is bounded, only finitely many $\beta_j$ are different from $0$, and summation by parts gives
+\begin{align*}
+\EE(Y-M)_+^2&\le4w^2\sum_{j\ge0}(j+1)^2(\beta_j-\beta_{j+1})=4w^2\sum_{j\ge0}\bigl((j+1)^2-j^2\bigr)\beta_j\\
+&\le4w^2\sum_{j\ge0}(2j+1)2^{-j-1}=12w^2 .
+\end{align*}
+The second alternative for $Y$ and $a$ is the first alternative for $-Y$ and $-a$, and $-M$ is a median of $-Y$; so in the same way $\EE(Y-M)_-^2\le12w^2$. Therefore $\sigma^2\le\EE(Y-M)^2\le24w^2<\sigma^2$, a contradiction.
+\end{proof}
+
+\subsection{Shattered sets}\label{subsec:shatter}
+Let $\cF$ be a finite nonempty set of functions $f:\{1,\dots,n\}\to[-1,1]$ and let $w\in(0,1]$. We consider pairs $(I,h)$ with $I\subset\{1,\dots,n\}$ and $h:I\to w\Z\cap[-1,1]$. The pair $(I,h)$ is \emph{shattered} by $\cF$ if for every $\eps\in\{-1,1\}^I$ there is $f\in\cF$ with
+\[
+\eps_i\bigl(f(i)-h(i)\bigr)\ge w/2\qquad\text{for all }i\in I .
+\]
+The pair with $I=\emptyset$ is always shattered.
+
+\begin{lemma}\label{lem:shatter}
+Let $\eta\in(0,1]$ and $w=\eta/16$, and suppose that $\frac1n\sum_{i=1}^n\abs{f(i)-f'(i)}^2\ge\eta^2/2$ for all $f\ne f'$ in~$\cF$. Then at least $\abs\cF^{1/2}$ pairs $(I,h)$ are shattered by~$\cF$.
+\end{lemma}
+
+\begin{proof}
+Let $s(\cF)$ be the number of shattered pairs. We use induction on $\abs\cF$; note that the hypothesis is inherited by the nonempty subsets of $\cF$, with the same $w$. If $\abs\cF=1$, then the pair with $I=\emptyset$ gives $s(\cF)\ge1$. Let $\abs\cF\ge2$, and let $f,f'$ be independent and uniformly distributed on $\cF$. Then
+\[
+\frac1n\sum_{i=1}^n2\Var f(i)=\EE\,\frac1n\sum_{i=1}^n\abs{f(i)-f'(i)}^2\ge\Bigl(1-\frac1{\abs\cF}\Bigr)\frac{\eta^2}2\ge\frac{\eta^2}4 .
+\]
+So there is an index $i$ with $\Var f(i)\ge\eta^2/8>\frac{24}{256}\eta^2=24w^2$. We apply Lemma~\ref{lem:split} to $Y=f(i)$; let $a,\beta$ be the numbers that it gives. Since $\PP(Y\le a-w)>0$ and $\PP(Y\ge a+w)>0$, we have $a\in[-1+w,1-w]$. So the element $b$ of $w\Z$ that is closest to $a$ satisfies $\abs{a-b}\le w/2$ and $b\in[-1,1]$. Let
+\begin{align*}
+\cF_-&=\{f\in\cF:f(i)\le b-w/2\}\supset\{f\in\cF:f(i)\le a-w\},\\
+\cF_+&=\{f\in\cF:f(i)\ge b+w/2\}\supset\{f\in\cF:f(i)\ge a+w\}.
+\end{align*}
+One of these two disjoint sets has at least $(1-\beta)\abs\cF$ elements, and the other one has at least $\frac\beta2\abs\cF$ elements. Both are nonempty, so both are proper subsets of $\cF$. By the induction hypothesis
+\[
+s(\cF_-)+s(\cF_+)\ge\bigl(\sqrt{1-\beta}+\sqrt{\beta/2}\bigr)\abs\cF^{1/2}\ge\abs\cF^{1/2},
+\]
+because the function in the bracket is concave on $[0,\frac12]$ and has the values $1$ at $0$ and $\frac{1+\sqrt2}2>1$ at~$\frac12$.
+
+It remains to show that $s(\cF)\ge s(\cF_-)+s(\cF_+)$. Pairs that are shattered by $\cF_-$ or by $\cF_+$ are shattered by $\cF$. Let $(I,h)$ be shattered by both. Then $i\notin I$. Otherwise there would be $f\in\cF_-$ with $h(i)+\frac w2\le f(i)\le b-\frac w2$ and $f'\in\cF_+$ with $b+\frac w2\le f'(i)\le h(i)-\frac w2$, so $h(i)\le b-w$ and $h(i)\ge b+w$, which is impossible. Let $h'=h$ on $I$ and $h'(i)=b$. The pair $(I\cup\{i\},h')$ is shattered by $\cF$: given signs on $I\cup\{i\}$, take a suitable $f\in\cF_-$ if the sign at $i$ is $-1$, and a suitable $f\in\cF_+$ if it is $1$. But it is shattered neither by $\cF_-$ nor by $\cF_+$, since $f(i)<b+\frac w2$ for $f\in\cF_-$ and $f(i)>b-\frac w2$ for $f\in\cF_+$. Different pairs $(I,h)$ give different pairs $(I\cup\{i\},h')$. So for every pair that is counted twice in $s(\cF_-)+s(\cF_+)$ there is one additional pair that is shattered by~$\cF$.
+\end{proof}
+
+\subsection{Shattered families contain large quasi-independent families}\label{subsec:large}
+By Khinchine's inequality there is an absolute constant $\CK\ge1$ with
+\begin{equation}\label{eq:khinchine}
+\Bigl(\EE\,\Babs{\sum_i\eps_ib_i}^p\Bigr)^{1/p}\le\CK\sqrt p\,\Bigl(\sum_i\abs{b_i}^2\Bigr)^{1/2}\qquad(p\ge1)
+\end{equation}
+for all finite sequences of complex numbers $b_i$ and independent signs $\eps_i$ with $\PP(\eps_i=1)=\PP(\eps_i=-1)=\frac12$; for complex $b_i$ one applies the inequality for real coefficients to the real and to the imaginary parts.
+
+\begin{lemma}\label{lem:large}
+Let $c_1=(2048\,e^2\CK^2)^{-1}$. Let $(\chi_i)_{i\in J}$ be a finite nonempty family in $\Gamma$, $u\in\{1,-\ii\}$, $h_i\in\R$ $(i\in J)$ and $w'\in(0,1]$, and suppose that for every $\eps\in\{-1,1\}^J$ there is $x\in G$ with
+\begin{equation}\label{eq:signs}
+\eps_i\bigl(\re(u\chi_i(x))-h_i\bigr)\ge w'\qquad\text{for all }i\in J .
+\end{equation}
+Then the family has a quasi-independent subfamily with at least $c_1w'^2\abs J$ members.
+\end{lemma}
+
+\begin{proof}
+Let $r_i=\re(u\chi_i)$. This is $\re\chi_i$, an even function on $G$, if $u=1$, and $\im\chi_i$, an odd function, if $u=-\ii$. Let $v=\abs J$.
+
+(a) \emph{Measures.} Let $a\in\R^J$, let $\eps_i\in\{-1,1\}$ with $\eps_ia_i=\abs{a_i}$, and let $x,x'$ be points as in~\eqref{eq:signs} for $\eps$ and for $-\eps$. Then
+\[
+\sum_ia_ir_i(x)-\sum_ia_ir_i(x')=\sum_i\abs{a_i}\Bigl(\eps_i\bigl(r_i(x)-h_i\bigr)-\eps_i\bigl(r_i(x')-h_i\bigr)\Bigr)\ge2w'\sum_i\abs{a_i} .
+\]
+So
+\[
+\Bnorm{\sum_ia_ir_i}_\infty\ge w'\sum_i\abs{a_i}\qquad(a\in\R^J).
+\]
+By the Hahn--Banach theorem in the space of the real continuous functions on $G$, for every $\eps\in\{-1,1\}^J$ there is a real measure $\mu$ on $G$ with $\norm\mu\le1/w'$ and $\int r_i\,d\mu=\eps_i$ for all $i\in J$. Let $\mu_\eps=\frac12(\mu+\mu^\vee)$ if $u=1$, and $\mu_\eps=\frac12(\mu-\mu^\vee)$ if $u=-\ii$. Then $\norm{\mu_\eps}\le1/w'$, and still $\int r_i\,d\mu_\eps=\eps_i$, because $r_i$ is even in the first case and odd in the second one. For the same reason $\int\im\chi_i\,d\mu_\eps=0$ if $u=1$, and $\int\re\chi_i\,d\mu_\eps=0$ if $u=-\ii$. So, with $\vartheta=1$ if $u=1$ and $\vartheta=\ii$ if $u=-\ii$,
+\begin{equation}\label{eq:interpol}
+\norm{\mu_\eps}\le\frac1{w'},\qquad\int\chi_i\,d\mu_\eps=\vartheta\,\eps_i\qquad(i\in J,\ \eps\in\{-1,1\}^J).
+\end{equation}
+
+(b) \emph{Moments.} Let $a\in\CC^J$ and $p\ge1$. As $\eps_i^2=1$, for every $\eps$ and every $x\in G$ we have
+\[
+\vartheta\sum_ia_i\chi_i(x)=\int\sum_i\eps_ia_i\chi_i(x+y)\,d\mu_\eps(y).
+\]
+Hence $\norm{\sum_ia_i\chi_i}_{L^p(G)}\le\frac1{w'}\norm{\sum_i\eps_ia_i\chi_i}_{L^p(G)}$. The left side does not depend on $\eps$. We take the mean value of the $p$-th powers over all $\eps$ and use~\eqref{eq:khinchine} at every point $x$. This gives
+\begin{equation}\label{eq:moments}
+\Bnorm{\sum_{i\in J}a_i\chi_i}_{L^p(G)}\le\frac{\CK}{w'}\sqrt p\,\Bigl(\sum_{i\in J}\abs{a_i}^2\Bigr)^{1/2}\qquad(p\ge1).
+\end{equation}
+
+(c) \emph{The number of relations.} For $\ell\ge1$ let $R_\ell$ be the number of the relations $n$ of the family with $\abs n=\ell$. Let $Q=\sum_{i\in J}(\chi_i+\overline{\chi_i})$. Expanding $Q^\ell$ we get the sum of the characters $s_1\chi_{i_1}+\dots+s_\ell\chi_{i_\ell}$ over all $s_1,\dots,s_\ell\in\{-1,1\}$ and $i_1,\dots,i_\ell\in J$. So $\int Q^\ell\,dx$ is the number of those choices for which this character is~$0$. A relation $n$ with $\abs n=\ell$ gives $\ell!$ such choices: $i_1,\dots,i_\ell$ are the elements of $\{i:n_i\ne0\}$ in any order, and $s_j=n_{i_j}$. Different relations give different choices. By~\eqref{eq:moments} with $p=\ell$ and all $a_i=1$,
+\[
+\ell!\,R_\ell\le\int Q^\ell\,dx\le\norm Q_{L^\ell}^\ell\le\Bigl(\frac{2\CK}{w'}\sqrt{\ell v}\Bigr)^\ell .
+\]
+As $\ell!\ge(\ell/e)^\ell$, it follows that
+\begin{equation}\label{eq:relations}
+R_\ell\le\Bigl(B\sqrt{v/\ell}\Bigr)^\ell,\qquad B=\frac{2e\CK}{w'}\qquad(\ell\ge1).
+\end{equation}
+
+(d) \emph{A random subfamily.} Let $\tau=1/(64B^2)$. Suppose first that $\tau v<8$. The functions $r_i$ are not constant, because~\eqref{eq:signs} can be satisfied for $\eps_i=1$ and for $\eps_i=-1$. So $\chi_i\ne0$, and every single $\chi_i$ is a quasi-independent subfamily with one member; and $1>\tau v/8$.
+
+Let $\tau v\ge8$. Let $J_1$ be a random subset of $J$ that contains each $i\in J$ with probability $\tau$, independently. The expected number of the relations $n$ with $\abs n=\ell$ and $\{i:n_i\ne0\}\subset J_1$ is $\tau^\ell R_\ell\le(\tau B\sqrt{v/\ell})^\ell$. This is at most $4^{-\ell}$ if $\ell\ge16\tau^2B^2v=\tau v/4$. So with probability at least $1-\sum_{\ell\ge1}4^{-\ell}=\frac23$ there is no relation with $\{i:n_i\ne0\}\subset J_1$ and $\abs n\ge\tau v/4$. The number $\abs{J_1}$ has expectation $\tau v$ and variance at most $\tau v$; so by Chebyshev's inequality $\PP(\abs{J_1}<\tau v/2)\le4/(\tau v)\le\frac12$. As $\frac23+\frac12>1$, we can fix $J_1$ with $\abs{J_1}\ge\tau v/2$ such that $\abs n<\tau v/4$ for all relations with $\{i:n_i\ne0\}\subset J_1$. Let $n$ be such a relation with maximal $\abs n$, possibly $n=0$, and let $J_2=\{i\in J_1:n_i=0\}$. If $n'$ is a relation with $\{i:n'_i\ne0\}\subset J_2$, then $n+n'$ has values in $\{-1,0,1\}$, it is a relation with $\{i:(n+n')_i\ne0\}\subset J_1$, and $\abs{n+n'}=\abs n+\abs{n'}$; so $n'=0$. Hence $(\chi_i)_{i\in J_2}$ is quasi-independent, and $\abs{J_2}=\abs{J_1}-\abs n\ge\tau v/4$.
+
+In both cases there is a quasi-independent subfamily with at least
+\[
+\frac{\tau v}8=\frac v{512B^2}=\frac{w'^2v}{2048\,e^2\CK^2}
+\]
+members.
+\end{proof}
+
+The method in (c) and (d), a random subset without long relations and then the removal of a relation of maximal length, is that of \cite[Lemma~1]{B2}. Parts (b), (c), (d) use only~\eqref{eq:interpol} and $\chi_i\ne0$. This gives the known converse of Proposition~\ref{prop:pisier} below, which we mention only for completeness.
+
+\begin{corol}\label{cor:onlyif}
+Let $\Lambda\subset\Gamma$ be a Sidon set with Sidon constant at most $C'$, $C'\ge1$. Then $q(A)\ge c_1C'^{-2}\abs A$ for every finite set $A\subset\Lambda\setminus\{0\}$.
+\end{corol}
+
+\begin{proof}
+Let $A\ne\emptyset$. For $\eps\in\{-1,1\}^A$ the linear functional $\sum_{\gamma\in A}a_\gamma\gamma\mapsto\sum_{\gamma\in A}a_\gamma\eps_\gamma$ on $C_A$ has norm at most $C'$. By the Hahn--Banach theorem there is a measure $\mu_\eps$ on $G$ with $\norm{\mu_\eps}\le C'$ and $\int\gamma\,d\mu_\eps=\eps_\gamma$ for $\gamma\in A$. This is~\eqref{eq:interpol} with $w'=1/C'$ and $\vartheta=1$, and $0\notin A$. So parts (b), (c), (d) of the proof of Lemma~\ref{lem:large} give the assertion.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:entropy}}\label{subsec:entropyproof}
+\emph{First step: an estimate that depends on the number of members.} Let $\cT=(\chi_1,\dots,\chi_k)$ and let $X\subset G$ be finite with $N=\abs X\ge2$ and $\rho_\cT(x,y)\ge\eta$ for all $x\ne y$ in $X$. For $x\in X$ let $f_x$ be the function on $\{1,\dots,2k\}$ with $f_x(i)=\re\chi_i(x)$ and $f_x(k+i)=\im\chi_i(x)$ for $1\le i\le k$. Then
+\[
+\frac1{2k}\sum_{i=1}^{2k}\abs{f_x(i)-f_y(i)}^2=\frac12\rho_\cT(x,y)^2\ge\frac{\eta^2}2\qquad(x\ne y\text{ in }X).
+\]
+In particular the functions $f_x$ are different from each other. By Lemma~\ref{lem:shatter} with $n=2k$ and $w=\eta/16$ at least $N^{1/2}$ pairs $(I,h)$ are shattered by $\{f_x:x\in X\}$. Let $v$ be the maximum of $\abs I$ over all shattered pairs. Since $N^{1/2}>1$ and only one pair has $I=\emptyset$, we have $1\le v\le2k$. For $h(i)$ there are at most $\frac2w+1=\frac{32}\eta+1\le\frac{33}\eta$ values. So
+\begin{equation}\label{eq:step1}
+N^{1/2}\le\sum_{i=0}^v\binom{2k}i\Bigl(\frac{33}\eta\Bigr)^i\le\Bigl(\frac{33}\eta\Bigr)^v\Bigl(\frac{2ek}v\Bigr)^v,\qquad\text{that is,}\qquad\log N\le2v\log\frac{66\,e\,k}{\eta\,v} .
+\end{equation}
+Let $(I,h)$ be a shattered pair with $\abs I=v$. Then at least $v/2$ elements of $I$ belong to $\{1,\dots,k\}$, or at least $v/2$ of them belong to $\{k+1,\dots,2k\}$. In the first case Lemma~\ref{lem:large} can be applied with $u=1$, in the second case with $u=-\ii$, to a subfamily of $\cT$ with at least $v/2$ members and with $w'=w/2=\eta/32$. Hence $q(\cT)\ge c_1w'^2v/2$, that is,
+\begin{equation}\label{eq:step1b}
+v\le\frac{2\,q(\cT)}{c_1w'^2}=C_2\,\eta^{-2}q(\cT),\qquad C_2=\frac{2048}{c_1} .
+\end{equation}
+
+\emph{Second step: sampling.} Let $\cT$ be an arbitrary finite nonempty family, and let $X\subset G$ be finite with $N=\abs X\ge2$ and $\rho_\cT(x,y)\ge\eta$ for all $x\ne y$ in $X$. Let $k=\lceil64\,\eta^{-4}\log N\rceil$, and let $\cT'=(\chi_1',\dots,\chi_k')$ be a random family whose members are chosen independently and uniformly among the members of $\cT$. For $x\ne y$ in $X$ the number $\rho_{\cT'}(x,y)^2$ is the mean of $k$ independent random variables with values in $[0,4]$ and with expectation $\rho_\cT(x,y)^2\ge\eta^2$. By Hoeffding's inequality
+\[
+\PP\bigl(\rho_{\cT'}(x,y)^2<\eta^2/2\bigr)\le\exp\Bigl(-\frac{2k(\eta^2/2)^2}{16}\Bigr)=\exp\Bigl(-\frac{k\eta^4}{32}\Bigr)\le N^{-2}.
+\]
+There are fewer than $N^2/2$ pairs $\{x,y\}$. So we can fix $\cT'$ such that $\rho_{\cT'}(x,y)\ge\eta/\sqrt2$ for all $x\ne y$ in $X$. Clearly $q(\cT')\le q(\cT)$. We apply~\eqref{eq:step1} and~\eqref{eq:step1b} to $\cT'$ and $\eta/\sqrt2$. There is an integer $v$ with $1\le v\le2C_2\eta^{-2}q(\cT)$ and
+\[
+\log N\le2v\log\frac{66\sqrt2\,e\,k}{\eta\,v},\qquad k\le64\,\eta^{-4}\log N+1\le66\,\eta^{-4}\log N .
+\]
+Here we used $2\log N\ge2\log2>1$. So $z=(\log N)/v$ satisfies $z\le2\log(C_3\eta^{-5}z)$ with $C_3=66^2\sqrt2\,e$. As $\log z=\log4+\log\frac z4\le\log4+\frac z4-1<\frac z4+\frac12$, we get $z\le2\log(C_3\eta^{-5})+\frac z2+1$, hence
+\[
+z\le C_4(\eta):=4\log(C_3\eta^{-5})+2 .
+\]
+This gives $\log N=zv\le H(\eta)\,q(\cT)$ with
+\[
+H(\eta)=2\,C_2\,C_4(\eta)\,\eta^{-2}.
+\]
+So every finite set $X$ as in Proposition~\ref{prop:entropy} with at least two elements has at most $\exp(H(\eta)q(\cT))$ elements; for sets with at most one element this is trivial. Hence $X$ cannot be infinite, and the proposition is proved. \qed
+
+\begin{remark}
+There is a shorter proof with random thresholds, which uses Lemma~\ref{lem:large} and the lemma of Sauer and Shelah instead of Lemmas~\ref{lem:split} and~\ref{lem:shatter}. It is in Section~7.3 of \nolinkurl{AUDIT-TILDE-PROBLEM-ALL-GROUPS-A.md} (see ``Provenance''). Let $\Omega$ be the family of the $2\abs I$ functions $\re\chi_i,\im\chi_i$, let $(\alpha_j,t_j)$, $1\le j\le m$, be chosen independently and uniformly in $\Omega\times[-1,1]$, and compare $\alpha_j(x)$ with $t_j$ for all $x\in X$ and all $j$. With a suitable $m$ of the order $\eta^{-2}\log N$ and a margin of the order $\eta^2$ one gets at least $N^{1/2}$ different sign vectors.
+\end{remark}
+
+\section{A kernel with a small spectrum}\label{sec:kernel}
+
+\begin{lemma}\label{lem:kernel}
+Let $A\subset\Gamma\setminus\{0\}$ be finite and nonempty, and let $m\ge q(A)$ be an integer. Let
+\[
+U=\bigl\{x\in G:\rho_A(x,0)<\tfrac14\bigr\},\qquad d\kappa=\frac1{\abs U}\one_U\,dx .
+\]
+Then $\kappa$ is a probability measure on $G$ with the following properties.
+\begin{enumerate}
+\item[(a)] $\abs U\ge e^{-Cm}$ with an absolute constant $C\ge1$.
+\item[(b)] $\hat\kappa$ is real and $\hat\kappa(-\gamma)=\hat\kappa(\gamma)$ for all $\gamma\in\Gamma$. The set $A_1=\{\gamma\in A:\hat\kappa(\gamma)\ge\frac12\}$ has at least $\frac{15}{16}\abs A$ elements.
+\item[(c)] For $\delta\in(0,1)$ the set $S_\delta=\{\chi\in\Gamma\setminus\{0\}:\abs{\hat\kappa(\chi)}>\delta\}$ has at most $\delta^{-2}\abs U^{-1}$ elements.
+\item[(d)] Let $\delta\in(0,1)$ and $\psi\in\Gamma$, and let $B\subset\Gamma$ be a finite quasi-independent set with $\abs{\hat\kappa(\psi-b)}>\delta$ for all $b\in B$. Then $\abs B\le8\,\delta^{-2}\log(2/\abs U)$.
+\end{enumerate}
+\end{lemma}
+
+For $\psi=0$ part (d) is a theorem of Chang~\cite{Ch}. In the proof of Theorem~\ref{thm:tilde} we need it for finitely many $\psi$, and it is essential that only $B$ itself has to be quasi-independent, not the translate $\psi-B$. A kernel of a similar kind occurs in the proof of~\eqref{eq:rp}: there is a trigonometric polynomial $P$ with $\norm P_1=1$, $\log_2\norm P_\infty\le5e\,q(A)$ and $\hat P\ge\frac1{4e}$ on $A$ \cite[p.~13]{LLQR}.
+
+\begin{proof}
+(a) $U$ is open and contains $0$. The assertion is Corollary~\ref{cor:ball} for $\eta=\frac14$, with $C=\max(1,H(\frac14))$, because $q(A)\le m$.
+
+(b) As $\abs{\gamma(-x)-1}=\abs{\gamma(x)-1}$, we have $U=-U$. So $\hat\kappa$ is real and even. Since $\abs{\gamma(x)-1}^2=2-2\re\gamma(x)$,
+\[
+\frac1{\abs A}\sum_{\gamma\in A}\bigl(1-\hat\kappa(\gamma)\bigr)=\int\frac1{2\abs A}\sum_{\gamma\in A}\abs{\gamma(x)-1}^2\,d\kappa(x)=\frac12\int\rho_A(x,0)^2\,d\kappa(x)\le\frac1{32}.
+\]
+All terms on the left side are nonnegative, and each $\gamma\in A\setminus A_1$ contributes more than $\frac1{2\abs A}$; so $\abs{A\setminus A_1}\le\abs A/16$.
+
+(c) By Plancherel's theorem $\delta^2\abs{S_\delta}\le\sum_\chi\abs{\hat\kappa(\chi)}^2=\int(\one_U/\abs U)^2\,dx=1/\abs U$.
+
+(d) Let $B\ne\emptyset$. Choose $\theta_b\in\TT$ with $\theta_b\hat\kappa(\psi-b)=\abs{\hat\kappa(\psi-b)}$ and put $F=\sum_{b\in B}\theta_bb$. As $\hat\kappa(\psi-b)=\int\overline\psi\,b\,d\kappa$,
+\[
+\delta\abs B<\sum_{b\in B}\abs{\hat\kappa(\psi-b)}=\int\overline\psi F\,d\kappa\le\int\abs F\,d\kappa .
+\]
+For $t\ge0$ and $s\in[-1,1]$ the convexity of the exponential function gives $e^{ts}\le\frac{1+s}2e^t+\frac{1-s}2e^{-t}=\cosh t\,(1+s\tanh t)$. We use this for $s=\re(\zeta_bb(x))$ with $\zeta_b\in\TT$. Since $B$ is quasi-independent,
+\begin{equation}\label{eq:riesz}
+\int\prod_{b\in B}\bigl(1+\tanh(t)\re(\zeta_bb)\bigr)\,dx=1\qquad(\zeta_b\in\TT).
+\end{equation}
+Indeed, if we expand the product, we get multiples of the characters $\sum_bn_bb$ with $n\in\{-1,0,1\}^B$, and only $n=0$ contributes to the integral. Hence, for $\zeta\in\TT$ and $t\ge0$,
+\[
+\int e^{t\re(\zeta F)}\,dx=\int\prod_{b\in B}e^{t\re(\zeta\theta_bb)}\,dx\le(\cosh t)^{\abs B}\le e^{t^2\abs B/2}.
+\]
+Let $\lambda>0$. As $\abs F\le\abs{\re F}+\abs{\im F}$,
+\[
+e^{\lambda\abs F}\le\tfrac12\bigl(e^{2\lambda\abs{\re F}}+e^{2\lambda\abs{\im F}}\bigr)\le\frac12\sum_{j=0}^3e^{2\lambda\re(\ii^jF)},\qquad\text{so}\qquad\int e^{\lambda\abs F}\,dx\le2\,e^{2\lambda^2\abs B}.
+\]
+By Jensen's inequality
+\[
+e^{\lambda\delta\abs B}\le\int e^{\lambda\abs F}\,d\kappa\le\frac1{\abs U}\int e^{\lambda\abs F}\,dx\le\frac2{\abs U}\,e^{2\lambda^2\abs B}.
+\]
+For $\lambda=\delta/4$ this gives $\frac{\delta^2}8\abs B=\bigl(\lambda\delta-2\lambda^2\bigr)\abs B\le\log(2/\abs U)$.
+\end{proof}
+
+\section{The volume argument}\label{sec:volume}
+
+We fix the number
+\[
+c_*=\frac{e^{-2}}{3\sqrt2}.
+\]
+Its value is not important; what we need is $3\sqrt2\,c_*<\frac12$, with some room.
+
+\begin{proposition}\label{prop:volume}
+For every $\delta\in(0,1)$ there is a constant $C_\delta$, which depends only on $\delta$ (not on $\Gamma$), with the following property. Let $A_1,\cS\subset\Gamma\setminus\{0\}$ be finite, and let $\kappa$ be a probability measure on $G$ with $\abs{\hat\kappa(-\gamma)}\ge\frac12$ for all $\gamma\in A_1$. Suppose that
+\begin{equation}\label{eq:hyp}
+\Babs{\int p\,d(\sigma*\kappa)}\le c_*\norm p_\infty
+\end{equation}
+for all $p\in C_{A_1}$ and all probability measures $\sigma$ on $G$ with $\abs{\hat\sigma}\le\delta$ on~$\cS$. Then
+\[
+\abs{A_1}\le2k\log\Bigl(e\Bigl(1+\frac{4\abs\cS}k\Bigr)\Bigr)\qquad\text{for every integer }k\ge C_\delta\,(1+q(\cS)).
+\]
+\end{proposition}
+
+The number $\abs\cS$ enters only through its logarithm, and the factor in front of the logarithm is controlled by $q(\cS)$. The proof has three steps: duality, discretisation (by Maurey's empirical method), and a comparison of volumes.
+
+\begin{proof}
+We may assume that $n:=\abs{A_1}\ge1$. For $p\in C_{A_1}$ let
+\[
+p_\kappa(x)=\int p(x+y)\,d\kappa(y)=\sum_{\gamma\in A_1}\hat p(\gamma)\,\hat\kappa(-\gamma)\,\gamma(x).
+\]
+So $p\mapsto p_\kappa$ is a linear map of $C_{A_1}$ into itself, and $\int p_\kappa\,d\sigma=\int p\,d(\sigma*\kappa)$ for $\sigma\in M(G)$. For $a\in\CC^\cS$ let $g_a=\sum_{\chi\in\cS}a_\chi\overline\chi$ and $\norm a_1=\sum_{\chi\in\cS}\abs{a_\chi}$.
+
+\subsection*{Step 1: duality} \emph{For every $p\in C_{A_1}$ with $\norm p_\infty\le1$ there is $a\in\CC^\cS$ with
+\begin{equation}\label{eq:dual}
+\re p_\kappa\le2c_*+\re g_a\ \text{ on }G,\qquad\norm a_1\le\frac{2c_*}\delta .
+\end{equation}}%
+Let $f=\re p_\kappa$, let $C_\R(G)$ be the space of the real continuous functions on $G$, and let
+\[
+\cD=\bigl\{\re g_a+u:\ a\in\CC^\cS,\ u\in C_\R(G),\ \delta\norm a_1+\max_Gu\le2c_*\bigr\}\subset C_\R(G).
+\]
+This set is convex, because $(a,u)\mapsto\delta\norm a_1+\max u$ is a convex function and $(a,u)\mapsto\re g_a+u$ is linear over $\R$; and it contains all $u$ with $\norm u_\infty<2c_*$. Suppose that $f\notin\cD$. By the Hahn--Banach theorem there is a real measure $\sigma\ne0$ on $G$ with
+\[
+\int f\,d\sigma\ge\int h\,d\sigma\qquad\text{for all }h\in\cD .
+\]
+For $h=-tv$ with $v\in C_\R(G)$, $v\ge0$ and $t\to\infty$ we get $\int v\,d\sigma\ge0$. So $\sigma\ge0$, and we may normalise $\sigma$ to a probability measure. For the constant function $h=2c_*$ we get $\int f\,d\sigma\ge2c_*$. For $a\in\CC^\cS$ and $t>0$ the function $h=\re g_{ta}+2c_*-\delta t\norm a_1$ belongs to $\cD$. For $t\to\infty$ we get
+\[
+\re\sum_{\chi\in\cS}a_\chi\hat\sigma(\chi)=\int\re g_a\,d\sigma\le\delta\norm a_1\qquad\text{for all }a\in\CC^\cS,
+\]
+that is, $\abs{\hat\sigma}\le\delta$ on $\cS$. So~\eqref{eq:hyp} gives $\int f\,d\sigma=\re\int p\,d(\sigma*\kappa)\le c_*$. This contradicts $\int f\,d\sigma\ge2c_*$. Hence $f\in\cD$, that is, $f=\re g_a+u$ with $\delta\norm a_1+\max u\le2c_*$. Since $0\notin A_1$ and $0\notin\cS$, we have $\int p_\kappa\,dx=\int g_a\,dx=0$; so $\int u\,dx=0$ and $\max u\ge0$. It follows that $\norm a_1\le2c_*/\delta$ and $u\le2c_*$, and this is~\eqref{eq:dual}.
+
+\subsection*{Step 2: discretisation} Let $\beta=2\sqrt2\,c_*/\delta$, and let $\cZ$ be the finite set that consists of the function $0$ and of the functions $\beta\,\ii^j\,\overline\chi$ $(\chi\in\cS,\ 0\le j\le3)$. For an integer $k\ge1$ let $\cG$ be the set of all functions $\frac1k(z_1+\dots+z_k)$ with $z_1,\dots,z_k\in\cZ$. Such a function is determined by a multiset of $k$ elements of $\cZ$, and $\cZ$ has at most $4\abs\cS+1$ elements. So
+\begin{equation}\label{eq:count}
+\abs\cG\le\binom{4\abs\cS+k}k\le\Bigl(\frac{e(4\abs\cS+k)}k\Bigr)^k,\qquad\log\abs\cG\le k\log\Bigl(e\Bigl(1+\frac{4\abs\cS}k\Bigr)\Bigr).
+\end{equation}
+\emph{We claim that $C_\delta$ can be chosen such that for every integer $k\ge C_\delta(1+q(\cS))$ and every $p\in C_{A_1}$ with $\norm p_\infty\le1$ there is $g'\in\cG$ with
+\begin{equation}\label{eq:discrete}
+\re p_\kappa\le3c_*+\re g'\qquad\text{on }G .
+\end{equation}}%
+Let $a$ be as in Step~1 and $g=g_a$. Write $a_\chi=\sum_{j=0}^3\ii^jb_{\chi j}$, where $b_{\chi0},b_{\chi2}\ge0$ are the positive and the negative part of $\re a_\chi$, and $b_{\chi1},b_{\chi3}\ge0$ those of $\im a_\chi$. Then
+\[
+\sum_{\chi,j}b_{\chi j}=\sum_\chi\bigl(\abs{\re a_\chi}+\abs{\im a_\chi}\bigr)\le\sqrt2\,\norm a_1\le\beta .
+\]
+Let $Z$ be a random element of $\cZ$ that is $\beta\,\ii^j\,\overline\chi$ with probability $b_{\chi j}/\beta$, and $0$ with the remaining probability. Its expectation is $g$. Let $Z_1,\dots,Z_k$ be independent copies of $Z$, and let $g'=\frac1k\sum_{l=1}^kZ_l\in\cG$. Let $Z_1',\dots,Z_k'$ be further independent copies, and let $\eps_1,\dots,\eps_k$ be independent random signs that are independent of all $Z_l,Z_l'$. All these random variables have finitely many values. By the usual symmetrisation
+\begin{equation}\label{eq:symm}
+\EE\norm{g'-g}_\infty\le\EE\,\Bnorm{\frac1k\sum_{l=1}^k(Z_l-Z_l')}_\infty=\EE\,\Bnorm{\frac1k\sum_{l=1}^k\eps_l(Z_l-Z_l')}_\infty\le2\,\EE\,\Bnorm{\frac1k\sum_{l=1}^k\eps_lZ_l}_\infty .
+\end{equation}
+Fix the values of the $Z_l$. Let $L=\{l:Z_l\ne0\}$, and for $l\in L$ let $Z_l=\beta u_l\overline{\chi_l}$ with $\chi_l\in\cS$ and $u_l\in\{1,\ii,-1,-\ii\}$. If $L=\emptyset$, then the sum on the right side of~\eqref{eq:symm} is~$0$. Otherwise let $\cT=(\chi_l)_{l\in L}$; a character may occur several times in this family. We have $\abs L\le k$ and $q(\cT)\le q(\cS)$. Let
+\[
+\eta=\delta/18,
+\]
+and let $X\subset G$ be a set with $\rho_\cT(x,y)\ge\eta$ for all $x\ne y$ in $X$ that has the maximal number of elements. By Proposition~\ref{prop:entropy} it exists, and $\abs X\le\exp(H(\eta)\,q(\cS))$. For every $x\in G$ there is $x'\in X$ with $\rho_\cT(x,x')<\eta$, and by the Cauchy--Schwarz inequality
+\[
+\Babs{\frac1k\sum_{l\in L}\eps_lu_l\overline{\chi_l(x)}-\frac1k\sum_{l\in L}\eps_lu_l\overline{\chi_l(x')}}\le\frac1{\abs L}\sum_{l\in L}\abs{\chi_l(x)-\chi_l(x')}\le\rho_\cT(x,x')<\eta .
+\]
+For fixed $x'\in X$ we apply Hoeffding's inequality to the real part and to the imaginary part of the last average. Each of them is $\frac1k$ times a sum of $\abs L\le k$ independent random variables $\eps_lr_l$ with real numbers $r_l$, $\abs{r_l}\le1$; so the probability that its absolute value is at least $\eta/\sqrt2$ is at most $2\exp(-(k\eta/\sqrt2)^2/(2\abs L))\le2\exp(-k\eta^2/4)$. Hence
+\[
+\PP_\eps\Bigl(\Babs{\frac1k\sum_{l\in L}\eps_lu_l\overline{\chi_l(x')}}\ge\eta\Bigr)\le4\,e^{-k\eta^2/4}.
+\]
+As this average is at most $1$ in absolute value,
+\[
+\EE_\eps\,\Bnorm{\frac1k\sum_{l=1}^k\eps_lZ_l}_\infty\le\beta\bigl(\eta+\eta+4\abs X\,e^{-k\eta^2/4}\bigr)\le3\beta\eta ,\qquad\text{if }\ k\ge\frac4{\eta^2}\Bigl(H(\eta)\,q(\cS)+\log\frac4\eta\Bigr).
+\]
+The last condition is satisfied for $k\ge C_\delta(1+q(\cS))$ if we choose
+\begin{equation}\label{eq:Cdelta}
+C_\delta=\frac4{\eta^2}\max\Bigl\{H(\eta),\,\log\frac4\eta\Bigr\},\qquad\eta=\frac\delta{18}.
+\end{equation}
+This number depends only on $\delta$. Then~\eqref{eq:symm} gives $\EE\norm{g'-g}_\infty\le6\beta\eta=\frac{2\sqrt2}3c_*<c_*$. So there is $g'\in\cG$ with $\norm{g'-g}_\infty\le c_*$, and by~\eqref{eq:dual} $\re p_\kappa\le2c_*+\re g\le3c_*+\re g'$. This proves the claim.
+
+\subsection*{Step 3: volumes} Let $k\ge C_\delta(1+q(\cS))$ be an integer, and let $\cG$ be as in Step~2. We identify $C_{A_1}$ with $\CC^{A_1}=\R^{2n}$ by means of the coefficients, and we write $\vol$ for the Lebesgue measure there. The set $\cB=\{p\in C_{A_1}:\norm p_\infty\le1\}$ is compact, convex and a neighbourhood of~$0$; so $0<\vol\cB<\infty$.
+
+\emph{The convex sets.} Let $V$ be the finite-dimensional real vector space of all $\mathbf g=(g_0,g_1,g_2,g_3)$ with $g_j\in\linspan_\CC\{\overline\chi:\chi\in\cS\}$; so $\cG^4\subset V$. For $\mathbf g\in V$ let
+\[
+\cK(\mathbf g)=\bigl\{h\in C_{A_1}:\ \re(\ii^jh)\le3c_*+\re g_j\ \text{ on }G,\ j=0,1,2,3\bigr\}.
+\]
+This set is closed and convex. It is bounded, because $\abs{\re h}$ and $\abs{\im h}$ are at most $3c_*+\max_j\norm{g_j}_\infty$ on $G$ for its elements $h$. So it is compact (possibly empty), and its volume is finite.
+
+\emph{Covering.} Let $p\in\cB$. We apply~\eqref{eq:discrete} to the four polynomials $\ii^jp\in\cB$, $0\le j\le3$. As $(\ii^jp)_\kappa=\ii^jp_\kappa$, there is $\mathbf g\in\cG^4$ with $p_\kappa\in\cK(\mathbf g)$. So the image $\cB_\kappa=\{p_\kappa:p\in\cB\}$ is contained in $\bigcup_{\mathbf g\in\cG^4}\cK(\mathbf g)$. The map $p\mapsto p_\kappa$ multiplies the coefficient of $\gamma$ by the complex number $\hat\kappa(-\gamma)$. As a map of $\R^{2n}$ it multiplies volumes by $\prod_{\gamma\in A_1}\abs{\hat\kappa(-\gamma)}^2\ge4^{-n}$. Hence
+\begin{equation}\label{eq:cover}
+4^{-n}\vol\cB\le\vol\cB_\kappa\le\abs\cG^4\max_{\mathbf g\in\cG^4}\vol\cK(\mathbf g).
+\end{equation}
+
+\emph{The set $\cK(0)$.} If $h\in\cK(0)$, then the four inequalities say that $\abs{\re h}\le3c_*$ and $\abs{\im h}\le3c_*$ on $G$. So $\norm h_\infty\le3\sqrt2\,c_*=e^{-2}$, that is, $\cK(0)\subset e^{-2}\cB$ and
+\begin{equation}\label{eq:K0}
+\vol\cK(0)\le e^{-4n}\vol\cB .
+\end{equation}
+
+\emph{The set $\cK(0)$ has the largest volume.} We show that
+\begin{equation}\label{eq:maxvol}
+\vol\cK(\mathbf g)\le\vol\cK(0)\qquad\text{for all }\mathbf g\in V .
+\end{equation}
+For $y\in G$ and a function $h$ on $G$ let $\tau_yh(x)=h(x-y)$, and let $\tau_y\mathbf g=(\tau_yg_0,\dots,\tau_yg_3)$. Then $\tau_y\cK(\mathbf g)=\cK(\tau_y\mathbf g)$. On $C_{A_1}$ the map $\tau_y$ multiplies the coefficient of $\gamma$ by $\overline{\gamma(y)}$; so it is an orthogonal map of $\R^{2n}$ and preserves volumes. Hence
+\begin{equation}\label{eq:invariant}
+\vol\cK(\tau_y\mathbf g)=\vol\cK(\mathbf g)\qquad(\mathbf g\in V,\ y\in G).
+\end{equation}
+If $\vol\cK(\mathbf g)=0$, there is nothing to prove. Fix $\mathbf g\in V$ with $t:=\vol\cK(\mathbf g)>0$, and let $M_t=\{\mathbf g'\in V:\vol\cK(\mathbf g')\ge t\}$. The set $M_t$ is convex. For let $\mathbf g',\mathbf g''\in M_t$ and $s\in[0,1]$. The sets $\cK(\mathbf g')$ and $\cK(\mathbf g'')$ are nonempty and compact, and
+\[
+(1-s)\cK(\mathbf g')+s\,\cK(\mathbf g'')\subset\cK\bigl((1-s)\mathbf g'+s\mathbf g''\bigr).
+\]
+By the Brunn--Minkowski inequality
+\[
+\bigl(\vol\cK((1-s)\mathbf g'+s\mathbf g'')\bigr)^{\frac1{2n}}\ge(1-s)\bigl(\vol\cK(\mathbf g')\bigr)^{\frac1{2n}}+s\bigl(\vol\cK(\mathbf g'')\bigr)^{\frac1{2n}}\ge t^{\frac1{2n}} .
+\]
+By~\eqref{eq:invariant} $M_t$ contains the orbit $\{\tau_y\mathbf g:y\in G\}$, and so it contains the convex hull of the orbit. Since $\tau_y\overline\chi=\chi(y)\,\overline\chi$, the map $y\mapsto\tau_y\mathbf g$ from $G$ to $V$ is continuous. So the orbit is compact, and in the finite-dimensional space $V$ its convex hull is compact, too. Therefore the convex hull contains the mean value $\int_G\tau_y\mathbf g\,dy$. In this mean value the coefficient of $\overline\chi$ is multiplied by $\int_G\chi(y)\,dy=0$, because $\chi\ne0$ for all $\chi\in\cS$. So the mean value is $0$. Hence $0\in M_t$, that is, $\vol\cK(0)\ge t=\vol\cK(\mathbf g)$. This proves~\eqref{eq:maxvol}.
+
+\emph{Conclusion.} From~\eqref{eq:cover}, \eqref{eq:maxvol} and~\eqref{eq:K0} we get $4^{-n}\le\abs\cG^4e^{-4n}$, that is, $(4-\log4)\,n\le4\log\abs\cG$. As $4-\log4>2$, it follows that $n\le2\log\abs\cG$, and~\eqref{eq:count} gives the assertion.
+\end{proof}
+
+\begin{remarks}
+(i) The hypothesis $0\notin\cS$ is used twice, in Step~1 for $\max u\ge0$ and in Step~3 for the mean value~$0$. Inequality~\eqref{eq:maxvol} says that one-sided bounds with the same mean value define the largest set if they are constant. It is of the type of Anderson's theorem on symmetric convex sets~\cite{An}, with the translations of $G$ in place of the reflection at~$0$.
+
+(ii) Three parts of the method are in Bourgain's proof of \cite[Proposition~16]{B1}: the duality in Step~1, the convolution with a positive function of integral $1$ whose transform has a small support (Lemma~11 there), and the replacement of a combination of characters by one with few characters (Lemma~12 there). In Step~2 the net $X$ costs only the factor $\exp(H(\eta)\,q(\cS))$, whatever the number of elements of $\cS$ is. So the entropy estimate of Section~\ref{sec:entropy} is used twice, here and in Lemma~\ref{lem:kernel}~(a).
+\end{remarks}
+
+\section{Sets with property \texorpdfstring{\PS}{(S)}: proof of Theorem~\ref{thm:sqrt} and Corollary~\ref{cor:growth}}\label{sec:sqrt}
+
+\subsection{Proof of Theorem~\ref{thm:sqrt}}\label{subsec:sqrtproof}
+Let $\Lambda$ have \PS, and let $\delta\in(0,1)$ and $\Phi$ be as in Lemma~\ref{lem:quant} for $R=\Gamma$ and $c=c_*$. They depend only on $\Lambda$. Let $C$ be the constant of Lemma~\ref{lem:kernel}~(a).
+
+Let first $A\subset\Lambda\setminus(\Phi\cup\{0\})$ be finite and nonempty, and let $m=q(A)\ge1$. Let $\kappa$, $U$, $A_1$ and $S_\delta$ be as in Lemma~\ref{lem:kernel}. We apply Proposition~\ref{prop:volume} to $A_1$ and $\cS=S_\delta$. The set $S_\delta$ is finite by Lemma~\ref{lem:kernel}~(c), and $0\notin A_1\cup S_\delta$. As $\hat\kappa$ is even, $\abs{\hat\kappa(-\gamma)}\ge\frac12$ for $\gamma\in A_1$. If $\sigma$ is a probability measure with $\abs{\hat\sigma}\le\delta$ on $S_\delta$, then $\nu=\sigma*\kappa$ is a probability measure with $\abs{\hat\nu}=\abs{\hat\sigma}\abs{\hat\kappa}\le\delta$ on $\Gamma\setminus\{0\}$: on $S_\delta$ because of $\sigma$, elsewhere because of $\kappa$. As $A_1\subset\Lambda\setminus\Phi$, inequality~\eqref{eq:hyp} holds by Lemma~\ref{lem:quant}. By Lemma~\ref{lem:kernel}~(a), (c), and (d) with $\psi=0$,
+\begin{equation}\label{eq:Sdelta}
+\abs{S_\delta}\le\delta^{-2}e^{Cm},\qquad q(S_\delta)\le8\,\delta^{-2}\log\frac2{\abs U}\le8\,\delta^{-2}(1+Cm).
+\end{equation}
+Let $k=\lceil C_\delta(1+q(S_\delta))\rceil\ge1$. As $m\ge1$, we have $k\le C'm$ with $C'=C_\delta(1+8\delta^{-2}(1+C))+1$. Moreover $1+4\abs{S_\delta}\le5\,\delta^{-2}e^{Cm}$. So Proposition~\ref{prop:volume} and Lemma~\ref{lem:kernel}~(b) give
+\begin{align*}
+\abs A\le\tfrac{16}{15}\abs{A_1}&\le\tfrac{32}{15}\,k\log\bigl(e(1+4\abs{S_\delta})\bigr)\\
+&\le\tfrac{32}{15}\,C'm\,\bigl(1+\log(5\,\delta^{-2})+Cm\bigr)\le C''m^2=C''q(A)^2
+\end{align*}
+with $C''=\frac{32}{15}C'(1+\log(5\delta^{-2})+C)$, a number that depends only on~$\Lambda$.
+
+Let now $A\subset\Lambda\setminus\{0\}$ be an arbitrary finite nonempty set. Then $q(A)\ge1$ and $q(A\setminus\Phi)\le q(A)$, so
+\[
+\abs A\le\abs\Phi+C''q(A\setminus\Phi)^2\le\bigl(\abs\Phi+C''\bigr)\,q(A)^2 .
+\]
+This proves Theorem~\ref{thm:sqrt}. \qed
+
+\subsection{Riesz products}\label{subsec:riesz}
+For part~(c) of Corollary~\ref{cor:growth} we use that quasi-independent sets are Sidon sets with a fixed constant. This is well known; see the remark after the theorem in \cite[Section~2]{B2}. The following lemma contains it; the lemma is used again in Appendix~\ref{app:second}.
+
+\begin{lemma}\label{lem:riesz}
+Let $Q\subset\Gamma$ be a finite quasi-independent set, $\theta\in(0,1]$ and $b=(b_g)_{g\in Q}\in\TT^Q$. There is a trigonometric polynomial $K$ on $G$ with $\norm K_1\le1$ such that
+\begin{align*}
+\Babs{\int\gamma K\,dx-\frac\theta2\,\overline{b_\gamma}}&\le\theta^2\quad\text{for }\gamma\in Q,&
+\Babs{\int\gamma K\,dx}&\le\theta^2\quad\text{for }\gamma\in\Gamma\setminus(Q\cup\{0\}).
+\end{align*}
+Consequently $\sum_{g\in Q}\abs{c_g}\le16\,\norm{\sum_{g\in Q}c_gg}_\infty$ for all $c\in\CC^Q$.
+\end{lemma}
+
+\begin{proof}
+For $b\in\TT^Q$ let $R_b=\prod_{g\in Q}(1+\theta\re(b_gg))\ge0$, and let
+\[
+K=\tfrac12\bigl(R_b+\ii R_{\ii b}\bigr),\qquad\ii b=(\ii b_g)_{g\in Q}.
+\]
+For $n\in\{-1,0,1\}^Q$ let $\chi_n=\sum_{g\in Q}n_gg\in\Gamma$, $b^n=\prod_{n_g=1}b_g\prod_{n_g=-1}\overline{b_g}$ and $s(n)=\sum_gn_g$. As $1+\theta\re(b_gg)=1+\frac\theta2(b_gg+\overline{b_g}\,\overline g)$, expanding the products gives
+\[
+R_b=\sum_n\Bigl(\frac\theta2\Bigr)^{\abs n}b^n\chi_n ,\qquad K=\sum_n\frac{1+\ii^{\,1+s(n)}}2\Bigl(\frac\theta2\Bigr)^{\abs n}b^n\chi_n .
+\]
+As $Q$ is quasi-independent, $\int R_b\,dx=\int R_{\ii b}\,dx=1$ (only $n=0$ contributes), so $\norm K_1\le1$.
+
+Let $\gamma\in\Gamma\setminus\{0\}$. The integral $\int\gamma K\,dx$ is the sum of the coefficients in the expansion of $K$ over all $n$ with $\chi_n=-\gamma$. The term $n=0$ does not occur, since $\gamma\ne0$. If $\abs n=1$ and $n_g=1$ for one $g$, then $s(n)=1$ and the coefficient is $0$. If $\abs n=1$ and $n_g=-1$ for one $g$, then $g=\gamma$, so $\gamma\in Q$; here $s(n)=-1$, and the coefficient is $\frac\theta2\overline{b_\gamma}$. The sum of the absolute values of all coefficients with $\abs n\ge2$ is at most
+\[
+\sum_{\abs n\ge2,\ \chi_n=-\gamma}\Bigl(\frac\theta2\Bigr)^{\abs n}\le\theta^2\sum_{\chi_n=-\gamma}2^{-\abs n}\le\theta^2 .
+\]
+In the last step we used that the function $\prod_{g\in Q}(1+\re g)\ge0$ has the integral $1$, and that $\sum2^{-\abs n}$, taken over all $n$ with $\chi_n=-\gamma$, is its Fourier coefficient at $-\gamma$. This proves the two inequalities.
+
+Let $c\in\CC^Q$ and $p=\sum_{g\in Q}c_gg$. Choose $b_g\in\TT$ with $c_g\overline{b_g}=\abs{c_g}$. Then
+\[
+\norm p_\infty\ge\Babs{\int pK\,dx}\ge\Bigl(\frac\theta2-\theta^2\Bigr)\sum_{g\in Q}\abs{c_g},
+\]
+and for $\theta=\frac14$ the factor is $\frac1{16}$.
+\end{proof}
+
+\subsection{Proof of Corollary~\ref{cor:growth}}\label{subsec:growthproof}
+Let $B$ be a quasi-independent set with $m\ge1$ elements. The $2^m$ sums $\sum_{b\in Q}b$, $Q\subset B$, are different from each other, because the difference of two of them is $\sum_bn_bb$ with $n\in\{-1,0,1\}^B$, $n\ne0$.
+
+(a) If $B\subset W$, this gives $2^m\le\abs W$. So $q(\Lambda\cap W\setminus\{0\})\le\log\abs W/\log2$, and Theorem~\ref{thm:sqrt} for the set $A=\Lambda\cap W\setminus\{0\}$ gives (a); the element $0$ adds at most~$1$.
+
+(b) Let $B\subset P=\{a+jd:1\le j\le L\}$. The sums with $\abs Q=s\ge1$ belong to $\{sa+jd:s\le j\le sL\}$, a set with at most $sL\le mL$ elements. So $2^m\le1+m^2L$, and $m\le C(1+\log L)$ with an absolute constant $C$. Theorem~\ref{thm:sqrt} for $A=\Lambda\cap P\setminus\{0\}$ gives~(b).
+
+(c) Let $A\subset\Lambda$ be finite with at least two elements, and let $B\subset A$ be quasi-independent with $m:=\abs B=q(A)\ge1$. Let $N=d(A)$, and let $\Theta:C_A\to\ell^\infty_N$ be a linear map with $\norm p_\infty\le\norm{\Theta p}\le2\norm p_\infty$ for all $p\in C_A$. For $c\in\CC^B$ let $\varphi_i(c)$ be the $i$-th coordinate of $16\,\Theta(\sum_{b\in B}c_bb)$. By Lemma~\ref{lem:riesz} we have $\frac1{16}\sum_b\abs{c_b}\le\norm{\sum_bc_bb}_\infty\le\sum_b\abs{c_b}$, and so
+\[
+\sum_{b\in B}\abs{c_b}\le\max_{1\le i\le N}\abs{\varphi_i(c)}\le32\sum_{b\in B}\abs{c_b}\qquad(c\in\CC^B).
+\]
+So $\varphi_i$ is a linear functional on $\CC^B$ whose coefficients have absolute value at most $32$. Let the $c_b$ be independent random signs. For fixed $i$ Hoeffding's inequality for the real part and for the imaginary part of $\varphi_i(c)$, each with the bound $m/\sqrt2$, gives
+\[
+\PP\bigl(\abs{\varphi_i(c)}\ge m\bigr)\le4\exp\Bigl(-\frac{m^2/2}{2\cdot32^2\,m}\Bigr)=4\exp\Bigl(-\frac m{4096}\Bigr).
+\]
+Since $\max_i\abs{\varphi_i(c)}\ge m$ for all $c\in\{-1,1\}^B$, we get $4N\ge\exp(m/4096)$, that is,
+\begin{equation}\label{eq:diam}
+\log d(A)\ge\frac{q(A)}{4096}-\log4 .
+\end{equation}
+By Theorem~\ref{thm:sqrt}, $q(A)\ge q(A\setminus\{0\})\ge\bigl(C(\Lambda)^{-1}(\abs A-1)\bigr)^{1/2}$, and (c) follows. \qed
+
+If $\Lambda$ is a Sidon set, then we use $\abs A\le C\,q(A)$ (Corollary~\ref{cor:onlyif}) in place of Theorem~\ref{thm:sqrt}. In this way we get the exponent $1$ instead of $2$ in (a) and (b), and $\abs A$ instead of $\abs A^{1/2}$ in~(c).
+
+\section{Sets with property \texorpdfstring{\PT}{(T)}: proof of Theorem~\ref{thm:tilde}}\label{sec:tilde}
+
+\subsection{A criterion of Pisier}\label{subsec:pisier}
+At the end of the proof we use the following theorem.
+
+\begin{proposition}[Pisier]\label{prop:pisier}
+Let $\Lambda'\subset\Gamma\setminus\{0\}$ and $D\ge1$, and suppose that every finite nonempty set $A\subset\Lambda'$ contains a quasi-independent set with at least $\abs A/D$ elements. Then $\Lambda'$ is a Sidon set, and its Sidon constant is at most $C D^4$ with an absolute constant~$C$.
+\end{proposition}
+
+This is one half of Theorem~2 in~\cite{P83}; the other half is Corollary~\ref{cor:onlyif}. Another proof is in Bourgain's paper \cite[Sections~2 and~3]{B2}. We include two proofs: the first one, in Appendix~\ref{app:pisier}, reduces the assertion to Rider's theorem, which is proved in Appendix~\ref{app:rider}; the second one, in Appendix~\ref{app:second}, is a version of Bourgain's proof and gives the better bound $C D^2$.
+
+\subsection{Preparation}\label{subsec:prep}
+Let $\Lambda$ have \PT, and let $\delta\in(0,1)$, $\Phi$ and $\Psi$ be as in Lemma~\ref{lem:quant} for $R=-\Lambda\cup\{0\}$ and $c=c_*$. Put $\Lambda'=\Lambda\setminus(\Phi\cup\{0\})$. If $\Lambda'=\emptyset$, then $\Lambda$ is finite and therefore a Sidon set. So let $\Lambda'\ne\emptyset$. For integers $m\ge1$ let
+\[
+f(m)=\sup\{\abs A:\ A\subset\Lambda'\text{ finite},\ q(A)\le m\} .
+\]
+The function $f$ is nondecreasing, and $f(m)\ge1$, because $q(\{\lambda\})=1$ for $\lambda\in\Lambda'$. Moreover
+\begin{equation}\label{eq:trivial}
+f(m)\le3^m\qquad(m\ge1).
+\end{equation}
+For let $A\subset\Lambda'$ be finite and nonempty with $q(A)\le m$, and let $B\subset A$ be quasi-independent with $q(A)$ elements. If $\gamma\in A\setminus B$, then $B\cup\{\gamma\}$ is not quasi-independent. In a nontrivial relation of this set the coefficient of $\gamma$ is not $0$, because $B$ is quasi-independent; so $\gamma$ is a sum $\sum_{b\in B}n_bb$ with $n\in\{-1,0,1\}^B$. This is trivially true for $\gamma\in B$. So $\abs A\le3^{\abs B}\le3^m$.
+
+\subsection{Step 1: the growth of \texorpdfstring{$\Lambda'$}{Λ'} controls itself at a larger scale}\label{subsec:step1}
+\emph{There are an integer $M\ge2$ and a constant $D_3\ge1$ such that
+\begin{equation}\label{eq:self}
+f(m)\le D_3\,m\log\Bigl(2+\frac{f(Mm)}m\Bigr)\qquad\text{for all integers }m\ge1 .
+\end{equation}
+Here $M$ depends only on $\delta$, and $D_3$ only on $\delta$, $\abs\Phi$ and $\abs\Psi$.}
+
+Let $C$ be the constant of Lemma~\ref{lem:kernel}~(a), and let $M=\max(2,\lceil8\,\delta^{-2}(C+1)\rceil)$. Let $m\ge1$, let $A\subset\Lambda'$ be finite and nonempty with $q(A)\le m$, and let $U$, $\kappa$, $A_1$, $S_\delta$ be as in Lemma~\ref{lem:kernel}. By part~(a) of this lemma
+\begin{equation}\label{eq:M}
+8\,\delta^{-2}\log\frac2{\abs U}\le8\,\delta^{-2}(1+Cm)\le Mm .
+\end{equation}
+Let
+\begin{equation}\label{eq:Sset}
+\cS=\bigl((-\Lambda\cup\{0\})+\Psi\bigr)\cap S_\delta .
+\end{equation}
+This is a finite set, and $0\notin\cS$.
+
+\emph{The hypothesis of Proposition~\ref{prop:volume}.} Let $\sigma$ be a probability measure on $G$ with $\abs{\hat\sigma}\le\delta$ on $\cS$. Then the probability measure $\nu=\sigma*\kappa$ satisfies $\abs{\hat\nu}=\abs{\hat\sigma}\abs{\hat\kappa}\le\delta$ on $((-\Lambda\cup\{0\})+\Psi)\setminus\{0\}$: on $\cS$ because of $\sigma$, and outside $S_\delta$ because of $\kappa$. As $A_1\subset\Lambda\setminus\Phi$, inequality~\eqref{eq:hyp} holds by Lemma~\ref{lem:quant}. Also $\abs{\hat\kappa(-\gamma)}=\hat\kappa(\gamma)\ge\frac12$ for $\gamma\in A_1$, and $0\notin A_1\cup\cS$. So Proposition~\ref{prop:volume} can be applied to $A_1$ and~$\cS$.
+
+\emph{The number $q(\cS)$.} The function $\hat\kappa$ is even. So by Lemma~\ref{lem:kernel}~(d) with $\psi=0$ and by~\eqref{eq:M}
+\[
+q(\cS)\le q(S_\delta)\le Mm .
+\]
+
+\emph{The number $\abs\cS$.} For $\psi\in\Psi$ let
+\[
+\Lambda'_\psi=\{\lambda\in\Lambda':\ \abs{\hat\kappa(\psi-\lambda)}>\delta\}.
+\]
+This set is finite, because $\psi-\lambda\in S_\delta\cup\{0\}$ for its elements $\lambda$. Lemma~\ref{lem:kernel}~(d), applied to the quasi-independent subsets $B$ of $\Lambda'_\psi$, and~\eqref{eq:M} give $q(\Lambda'_\psi)\le Mm$. So $\abs{\Lambda'_\psi}\le f(Mm)$. Every element of $\cS$ has the form $\psi-\lambda$ with $\psi\in\Psi$ and $\lambda\in\Lambda\cup\{0\}$, and $\abs{\hat\kappa(\psi-\lambda)}>\delta$. If $\lambda\in\Lambda'$, then $\lambda\in\Lambda'_\psi$; otherwise $\lambda\in\Phi\cup\{0\}$. Hence
+\begin{equation}\label{eq:countS}
+\abs\cS\le\abs\Psi\bigl(f(Mm)+\abs\Phi+1\bigr).
+\end{equation}
+
+\emph{End of Step 1.} Let $k=\max\{m,\lceil C_\delta(1+Mm)\rceil\}$. Then $k\ge C_\delta(1+q(\cS))$, $k\ge m$, and $k\le C'm$ with $C'=C_\delta(1+M)+1$. We use Lemma~\ref{lem:kernel}~(b), Proposition~\ref{prop:volume}, $k\le C'm$ in front of the logarithm, and $k\ge m$ inside it. With $y=f(Mm)/m$ we get
+\[
+\abs A\le\tfrac{16}{15}\abs{A_1}\le\tfrac{32}{15}\,k\log\Bigl(e\Bigl(1+\frac{4\abs\cS}k\Bigr)\Bigr)\le4C'm\log\bigl(e+4e\abs\Psi(y+\abs\Phi+1)\bigr).
+\]
+Let $a=4e\abs\Psi(\abs\Phi+2)$. The argument of the last logarithm is at most $a(1+y)\le a(2+y)$, and $\log(a(2+y))\le\bigl(1+\frac{\log a}{\log2}\bigr)\log(2+y)$. So~\eqref{eq:self} holds with $D_3=4C'\bigl(1+\frac{\log a}{\log2}\bigr)$.
+
+\subsection{Step 2: a linear bound}\label{subsec:step2}
+\emph{There is a constant $D\ge1$, which depends only on $\delta$, $\abs\Phi$ and $\abs\Psi$, with $f(m)\le Dm$ for all $m\ge1$.}
+
+From~\eqref{eq:self} and~\eqref{eq:trivial} we get first a quadratic bound: as $2+3^{Mm}\le3^{Mm+1}$,
+\begin{equation}\label{eq:quadratic}
+f(m)\le D_3\,m\,(Mm+1)\log3\le D_2m^2,\qquad D_2=2D_3M\log3 .
+\end{equation}
+Let $F(m)=f(m)/m$ for $m\ge1$, and let $\ell(y)=D_3\log(2+My)$ for $y\ge0$. As $f(Mm)/m=M\,F(Mm)$, inequality~\eqref{eq:self} says that
+\[
+F(m)\le\ell\bigl(F(Mm)\bigr)\qquad(m\ge1).
+\]
+Choose $D\ge1$ such that $\ell(y)\le y/(2M)$ for all $y\ge D$; so $D$ depends only on $D_3$ and $M$. The function $\ell$ is increasing. So $\ell(y)\le\ell(D)\le D$ for $0\le y\le D$, and
+\[
+\ell(y)\le\max\Bigl(D,\frac y{2M}\Bigr)\qquad\text{for all }y\ge0 .
+\]
+We claim that
+\begin{equation}\label{eq:iterate}
+F(m)\le\max\bigl(D,\,(2M)^{-j}F(M^jm)\bigr)\qquad\text{for all }m\ge1\text{ and }j\ge1 .
+\end{equation}
+For $j=1$ this was just shown. If it holds for some $j$ and all $m$, then we use it for $Mm$ in place of $m$ and get
+\begin{align*}
+F(m)\le\max\Bigl(D,\frac{F(Mm)}{2M}\Bigr)&\le\max\Bigl(D,\ \frac D{2M},\ (2M)^{-j-1}F(M^{j+1}m)\Bigr)\\
+&=\max\bigl(D,\ (2M)^{-j-1}F(M^{j+1}m)\bigr).
+\end{align*}
+This proves~\eqref{eq:iterate}. By~\eqref{eq:quadratic}, $(2M)^{-j}F(M^jm)\le(2M)^{-j}D_2M^jm=2^{-j}D_2m$, and this tends to $0$ for $j\to\infty$. So $F(m)\le D$, that is, $f(m)\le Dm$, for all $m\ge1$.
+
+\subsection{Step 3: end of the proof}\label{subsec:step3}
+By Step~2, $\abs A\le f(q(A))\le D\,q(A)$ for every finite nonempty set $A\subset\Lambda'$. So each such $A$ contains a quasi-independent set with at least $\abs A/D$ elements. By Proposition~\ref{prop:pisier} $\Lambda'$ is a Sidon set. The set $\Lambda\setminus\Lambda'\subset\Phi\cup\{0\}$ is finite. Let $\Lambda''$ be a Sidon set with constant $C''$ and let $\gamma_0\in\Gamma\setminus\Lambda''$. For a finite sum $h=a\gamma_0+\sum_{\gamma\in\Lambda''}a_\gamma\gamma$ we have $\abs a=\abs{\int h\overline{\gamma_0}\,dx}\le\norm h_\infty$, so
+\begin{equation}\label{eq:addpoint}
+\abs a+\sum_{\gamma\in\Lambda''}\abs{a_\gamma}\le\norm h_\infty+C''\norm{h-a\gamma_0}_\infty\le(1+2C'')\norm h_\infty .
+\end{equation}
+So $\Lambda''\cup\{\gamma_0\}$ is a Sidon set, too. By induction $\Lambda$ is a Sidon set. This completes the proof of Theorem~\ref{thm:tilde}. \qed
+
+\subsection{Remarks}\label{subsec:remarks}
+(i) \emph{Heredity.} Subsets of Sidon sets are Sidon sets; so by Theorem~\ref{thm:tilde} property \PT{} passes from $\Lambda$ to all subsets of $\Lambda$. This is not obvious from the definition.
+
+(ii) \emph{Quantitative form.} The proof gives a bound for the Sidon constant of $\Lambda\setminus(\Phi\cup\{0\})$ that depends only on the numbers $\delta$, $\abs\Phi$, $\abs\Psi$ of Lemma~\ref{lem:quant} for $c=c_*$. Theorem~\ref{thm:sqrt} is not used in the proof of Theorem~\ref{thm:tilde}.
+
+(iii) \emph{Positive measures.} The hypothesis is used only in the proof of Lemma~\ref{lem:quant}, and there only for one positive measure. So Theorem~\ref{thm:tilde} holds under the weaker hypothesis that $\hat\mu|_\Lambda\in A(\Lambda)$ for all \emph{positive} measures $\mu$ with $\hat\mu|_\Lambda\in c_0(\Lambda)$, and Theorem~\ref{thm:sqrt} holds if $\hat\mu|_\Lambda\in A(\Lambda)$ for all positive $\mu$ with $\hat\mu\in c_0(\Gamma)$. The second condition is equivalent to \PS: if $\hat\mu\in c_0(\Gamma)$, then $(h\mu)^\wedge\in c_0(\Gamma)$ for all trigonometric polynomials $h$, hence for all $h\in L^1(\abs\mu)$, and this can be applied to the positive and the negative parts of $\re\mu$ and $\im\mu$.
+
+(iv) \emph{A finite form.} \emph{For every $\delta\in(0,1)$ there is a constant $C(\delta)$ such that the following holds for all discrete abelian groups $\Gamma$. Let $E\subset\Gamma\setminus\{0\}$ be finite and nonempty, and suppose that
+\begin{equation}\label{eq:finiteform}
+\Babs{\int p\,d\nu}\le c_*\norm p_\infty
+\end{equation}
+for all $p\in C_E$ and all probability measures $\nu$ on $G$ with $\abs{\hat\nu}\le\delta$ on $-E$. Then the Sidon constant of $E$ is at most $C(\delta)$.} For the proof repeat Steps~1 and~2 with $\Lambda=\Lambda'=E$, $\Phi=\emptyset$ and $\Psi=\{0\}$. The hypothesis~\eqref{eq:finiteform} replaces Lemma~\ref{lem:quant}, because $((-E\cup\{0\})+\{0\})\setminus\{0\}=-E$. So $\abs A\le D\,q(A)$ for all nonempty $A\subset E$, where $D$ depends only on $\delta$, and Proposition~\ref{prop:pisier} gives the assertion. Conversely, if $E$ has the Sidon constant $C$, then $\abs{\int p\,d\nu}\le\sum_\gamma\abs{\hat p(\gamma)}\abs{\hat\nu(-\gamma)}\le\delta C\norm p_\infty$ for these $p$ and $\nu$, and~\eqref{eq:finiteform} holds for $\delta=c_*/(1+C)$.
+
+(v) \emph{The case $A=E$ in the finite form.} For the set $E$ itself neither the kernel nor the iteration is needed. We apply Proposition~\ref{prop:volume} with the unit mass at $0$ as $\kappa$, with $A_1=E$ and $\cS=-E$. As $q(-E)=q(E)$, for $k=\lceil C_\delta(1+q(E))\rceil$ it gives $\abs E\le2k\log(e(1+4\abs E/k))$. So $\abs E/k$ is bounded by an absolute constant, and $\abs E\le C'(\delta)\,q(E)$. The kernel of Section~\ref{sec:kernel} is needed for the subsets $A$ of $E$, for which~\eqref{eq:finiteform} says something only about measures that have small coefficients on all of $-E$. This costs the change of scale from $m$ to $Mm$ in~\eqref{eq:self}.
+
+\section{A limit of the method for property \texorpdfstring{\PS}{(S)}}\label{sec:limit}
+
+The proof of Theorem~\ref{thm:sqrt} uses one particular kernel $\kappa$. One could try to get a better estimate from Proposition~\ref{prop:volume} with another kernel. In this section we show by an example that a linear estimate cannot be obtained in this way. This is a statement on the method. It does not say that Theorem~\ref{thm:sqrt} is sharp, and it is not used elsewhere in the paper.
+
+\subsection{The argument with an arbitrary kernel}\label{subsec:anykernel}
+Let $\Lambda$ have \PS, and let $\delta$ and $\Phi$ be as in Lemma~\ref{lem:quant} for $c=c_*$. Let $A\subset\Lambda\setminus(\Phi\cup\{0\})$ be finite and nonempty. For a probability measure $\kappa$ on $G$ let $S_\delta(\kappa)=\{\chi\in\Gamma\setminus\{0\}:\abs{\hat\kappa(\chi)}>\delta\}$. Suppose that this set is finite and that
+\begin{equation}\label{eq:half}
+\abs{\hat\kappa(-\gamma)}\ge\tfrac12\quad\text{for at least half of the elements }\gamma\text{ of }A .
+\end{equation}
+Then as in Section~\ref{subsec:sqrtproof} Proposition~\ref{prop:volume} can be applied to $\cS=S_\delta(\kappa)$ and to the set $A_1$ of the $\gamma\in A$ with $\abs{\hat\kappa(-\gamma)}\ge\frac12$, and we get
+\begin{equation}\label{eq:anykernel}
+\abs A\le4k\log\Bigl(e\Bigl(1+\frac{4\abs{S_\delta(\kappa)}}k\Bigr)\Bigr)\qquad\text{for all integers }k\ge C_\delta\bigl(1+q(S_\delta(\kappa))\bigr).
+\end{equation}
+If one could always choose $\kappa$ such that $q(S_\delta(\kappa))\le C\,q(A)$ and $\abs{S_\delta(\kappa)}\le(2+q(A))^C$, this would give $\abs A\le C'q(A)\log(2+q(A))$. We may restrict ourselves to $\delta\le c_*$: for $\gamma\in A$ and $\nu=(1-\delta)\,dx+\delta\cdot(\text{unit mass at }0)$ we have $\abs{\hat\nu}=\delta$ on $\Gamma\setminus\{0\}$ and $\int\gamma\,d\nu=\delta$, so $\delta\le c_*$ by~\eqref{eq:quant}.
+
+\subsection{The example}\label{subsec:example}
+In the rest of this section $\Gamma$ is the dual group of the Cantor group $G=\{-1,1\}^{\mathbb N}$, a vector space of countable dimension over $\FF_2$. All characters are real. A relation $\sum_bn_bb=0$ with $n_b\in\{-1,0,1\}$ says that the sum of the $b$ with $n_b\ne0$ is $0$; so quasi-independent means linearly independent, and $q(A)$ is the dimension of the span of~$A$.
+
+\begin{proposition}\label{prop:limit}
+Let $0<\delta\le c_*$. There are a Sidon set $\Lambda\subset\Gamma\setminus\{0\}$, integers $m_1\ge m_0\ge1$, a number $c_\delta'>0$ and pairwise disjoint finite sets $A_m\subset\Lambda$ $(m\ge m_0)$ with
+\[
+q(A_m)=m,\qquad\abs{A_m}=2^{16}m ,
+\]
+such that for $m\ge m_1$, $A=A_m$ and every probability measure $\kappa$ with~\eqref{eq:half} and with a finite set $S_\delta(\kappa)$ the right side of~\eqref{eq:anykernel} is at least $c'_\delta m^2$ for all integers $k\ge C_\delta(1+q(S_\delta(\kappa)))$. The set $\Lambda$ and the sets $A_m$ do not depend on $\delta$.
+\end{proposition}
+
+As a Sidon set $\Lambda$ has \PS, and for large $m$ the set $A_m$ does not meet the finite set $\Phi$ of Section~\ref{subsec:anykernel}. So for this $\Lambda$ the bound~\eqref{eq:anykernel} for $\abs{A_m}$ is at best quadratic in $q(A_m)=m$, although $\abs{A_m}=2^{16}q(A_m)$.
+
+\begin{proof}
+\emph{The sets $A_m$.} Let $W_m$ $(m\ge1)$ be subgroups of $\Gamma$ with $\abs{W_m}=2^m$ whose sum is direct. Fix $m$, let $W=W_m$ and $n=2^{16}m$, and let $W^\perp=\{x\in G:\chi(x)=1\text{ for all }\chi\in W\}$. The group $G/W^\perp$ has $2^m$ elements, and $W$ is its dual group. We claim that for all large $m$ there is a set $A_m\subset W\setminus\{0\}$ with $n$ elements such that
+\begin{alignat}{2}
+\Babs{\sum_{a\in A_m}a(x)}&\le\frac n{64}&\qquad&\text{for all }x\in G\setminus W^\perp,\label{eq:flat}\\
+\abs{A_m\cap V}&\le2^{17}\dim V&\qquad&\text{for all subspaces }V\subset W.\label{eq:subspace}
+\end{alignat}
+Let $a_1,\dots,a_n\in W$ be independent and uniformly distributed. If $x\notin W^\perp$, then the numbers $a_1(x),\dots,a_n(x)$ are independent random signs with mean~$0$. By Hoeffding's inequality $\abs{\sum_ia_i(x)}>n/64$ has probability at most $2\exp(-n/2^{13})=2e^{-8m}$, so the probability that this happens for one of the $2^m-1$ cosets $x+W^\perp\ne W^\perp$ is at most $2^{m+1}e^{-8m}$. The probability that two of the $a_i$ are equal or that one of them is $0$ is at most $n^22^{-m}$. If this does not happen, then~\eqref{eq:subspace} is clear for $\dim V\ge m/2$. Let $1\le d<m/2$. There are at most $2^{md}$ subspaces $V$ of dimension $d$. For each of them the probability that at least $4d$ of the $a_i$ belong to $V$ is at most $n^{4d}2^{-4d(m-d)}\le(n^42^{-2m})^d$. So the probability that this happens for some $V$ with $1\le\dim V<m/2$ is at most $\sum_{d\ge1}(n^42^{-m})^d$. All these bounds tend to $0$ for $m\to\infty$. So the claim holds for all $m\ge m_0$, with some $m_0$. We choose such sets $A_m$.
+
+By~\eqref{eq:flat} the span of $A_m$ is $W_m$: otherwise there would be $x\in G\setminus W_m^\perp$ with $a(x)=1$ for all $a\in A_m$. So $q(A_m)=m$.
+
+\emph{The set $\Lambda$.} Let $\Lambda=\bigcup_{m\ge m_0}A_m$. If $A'\subset\Lambda$ is finite and $V$ is its span, then by~\eqref{eq:subspace}
+\[
+\abs{A'}\le\sum_m\abs{A_m\cap V}\le2^{17}\sum_m\dim(W_m\cap V)\le2^{17}\dim V=2^{17}q(A').
+\]
+So $\Lambda$ is a Sidon set by Proposition~\ref{prop:pisier}.
+
+\emph{The spectrum of an arbitrary kernel.} Let $A=A_m$, $W=W_m$ and $n=\abs A$, and let $\kappa$ be a probability measure on $G$ with $\abs{\hat\kappa}\ge\frac12$ on a set $A_1\subset A$ with $\abs{A_1}\ge\frac n2$. We show
+\begin{equation}\label{eq:largespec}
+\babs{\{\chi\in W:\abs{\hat\kappa(\chi)}>\delta\}}\ge c_\delta\,2^m,\qquad c_\delta=\frac1{576}-\delta^2 .
+\end{equation}
+Here $c_\delta>0$, because $c_*^2=e^{-4}/18<\frac1{900}$. Let $\kappa'$ be the image of $\kappa$ on the finite group $G/W^\perp$. Then $\hat\kappa'=\hat\kappa$ on $W$. The numbers $\hat\kappa(a)$, $a\in A_1$, are real; let $s_a$ be their signs, and let $F=\sum_{a\in A_1}s_aa$, a function on $G/W^\perp$. Then $\int F\,d\kappa'=\sum_{a\in A_1}\abs{\hat\kappa(a)}\ge\frac12\abs{A_1}$ and $F\le\abs{A_1}$. For $U'=\{x\in G/W^\perp:F(x)\ge\frac14\abs{A_1}\}$ this gives $\frac12\le\kappa'(U')+\frac14(1-\kappa'(U'))$, so $\kappa'(U')\ge\frac13$. Let $x_1,\dots,x_N$ be different points of $U'$. By the Cauchy--Schwarz inequality and~\eqref{eq:flat}
+\begin{align*}
+\frac{N^2\abs{A_1}^2}{16}&\le\Bigl(\sum_{i=1}^NF(x_i)\Bigr)^2\le\abs{A_1}\sum_{a\in A}\Bigl(\sum_{i=1}^Na(x_i)\Bigr)^2\\
+&=\abs{A_1}\sum_{i,j=1}^N\sum_{a\in A}a(x_i-x_j)\le\abs{A_1}\,n\Bigl(N+\frac{N^2}{64}\Bigr).
+\end{align*}
+As $\abs{A_1}\ge\frac n2$, it follows that $\frac{N^2}{32}\le N+\frac{N^2}{64}$, that is, $N\le64$. So $U'$ has at most $64$ points, and
+\[
+2^{-m}\sum_{\chi\in W}\abs{\hat\kappa(\chi)}^2=\sum_{x\in G/W^\perp}\kappa'(\{x\})^2\ge\frac{\kappa'(U')^2}{\abs{U'}}\ge\frac1{9\cdot64}=\frac1{576}.
+\]
+The $\chi$ with $\abs{\hat\kappa(\chi)}\le\delta$ contribute at most $\delta^2$ to the left side, and all others at most $2^{-m}$ each. This proves~\eqref{eq:largespec}.
+
+\emph{Conclusion.} By~\eqref{eq:largespec} the set $S_\delta(\kappa)\cup\{0\}$ contains at least $c_\delta2^m$ elements of $W$. So $\abs{S_\delta(\kappa)}\ge c_\delta2^m-1$, and the span of $S_\delta(\kappa)$ has dimension at least $m-\log_2(1/c_\delta)$; this is a lower bound for $q(S_\delta(\kappa))$. The function $k\mapsto k\log(e(1+4s/k))$ is increasing for every $s\ge0$, because its derivative is $\log(1+u)+1-\frac u{1+u}>0$ with $u=4s/k$; and it is increasing in $s$. If $m$ is large, then every admissible $k$ is at least $C_\delta m/2$, and $\abs{S_\delta(\kappa)}\ge\frac12c_\delta2^m$. So the right side of~\eqref{eq:anykernel} is at least
+\[
+2C_\delta m\log\Bigl(\frac{4c_\delta2^m}{C_\delta m}\Bigr)\ge c'_\delta m^2
+\]
+for all $m\ge m_1$, with $c'_\delta=C_\delta/2$ and a number $m_1\ge m_0$ that depends only on~$\delta$.
+\end{proof}
+
+\begin{remark}
+For these sets $A_m$ the word ``half'' in~\eqref{eq:half} cannot be replaced by an arbitrarily small positive proportion. Let $A_1\subset A_m$ be a basis of $W_m$ and $d\kappa=\prod_{a\in A_1}(1+\frac12a)\,dx$. Then $\hat\kappa=\frac12$ on $A_1$, a set with $2^{-16}\abs{A_m}$ elements, and $S_\delta(\kappa)$ consists of sums of fewer than $\log_2(1/\delta)$ different elements of $A_1$; so $\abs{S_\delta(\kappa)}\le(1+m)^{\log_2(1/\delta)}$. In this case Proposition~\ref{prop:volume} gives a bound of the order $m\log(2+m)$ for $\abs{A_1}=2^{-16}\abs{A_m}$.
+\end{remark}
+
+\section{What is not settled, and remarks on the literature}\label{sec:open}
+
+\emph{The question of Pigno and Saeki.} By Theorem~\ref{thm:tilde} it is equivalent to the following question: does \PS{} imply $B_0(\Lambda)=\tA(\Lambda)$? Indeed, \PS{} and $B_0(\Lambda)=\tA(\Lambda)$ together are \PT, and for a Sidon set both spaces are equal to $c_0(\Lambda)$. The spaces $B_0(\Lambda)$ and $\tA(\Lambda)$ can be different: every infinite discrete abelian group $\Gamma$ contains a set $\Lambda$ with $B_0(\Lambda)\ne\tA(\Lambda)$ (\cite[pp.~191--192]{HMP}; the result goes back to Katznelson and McGehee). The question of Pigno and Saeki is open for $\Gamma=\Z$, and, as far as we know, for all groups $\Gamma$ in which the orders of the elements are not bounded. If the orders are bounded, the answer is positive by~\cite{BE}; this text was audited by AI agents, but it is unrefereed and has not been checked by a human. Other notes of the collection, with the same reservations, contain necessary conditions for \PS{} in arbitrary discrete abelian groups (\nolinkurl{NOTE-LAYERED-SETS.md}, \nolinkurl{NOTE-SETS-OF-SMALL-DOUBLING.md}, \nolinkurl{NOTE-SETS-WITH-PROPERTY-S.md}, \nolinkurl{NOTE-BOUNDED-WORDS-AND-SMALL-DOUBLING.md} and \nolinkurl{NOTE-SHORT-RELATIONS-AND-RANDOM-SETS.md}, which also treats random sets of integers), positive answers for certain classes of sets (\nolinkurl{NOTE-QUASI-INDEPENDENT-SUBSETS-OF-PROPORTIONAL-RANK.md} and \nolinkurl{NOTE-TRANSFERENCE-AND-FINITE-GROUPS.md}), and reformulations of the question for finite sets and finite groups (\nolinkurl{NOTE-FINITE-FORM.md}, \nolinkurl{NOTE-TRANSFERENCE-AND-FINITE-GROUPS.md} and \nolinkurl{NOTE-GROUPS-WITH-TORSION-OF-BOUNDED-RANK.md}). They are not used here, and they do not answer the question for $\Gamma=\Z$ either.
+
+\emph{The exponent in Theorem~\ref{thm:sqrt}.} We do not know whether the exponent $2$ can be replaced by a smaller one. The inequality in Theorem~\ref{thm:sqrt} is necessary for \PS, but it is not sufficient, not even in the dual group of the Cantor group. Let $\Gamma$ be this group, let $s_1,t_1,s_2,t_2,\dots$ be linearly independent elements of it, and let $\Lambda=\{s_i+t_j:i,j\ge1\}$. A finite set $A\subset\Lambda$ is the set of the edges of a finite bipartite graph without isolated vertices, and $q(A)$ is the number of its vertices minus the number of its components. A component with $a+b$ vertices has at most $ab\le(a+b-1)^2$ edges. So $\abs A\le q(A)^2$ for all finite $A\subset\Lambda$. But $\Lambda$ is not a Sidon set by Corollary~\ref{cor:onlyif}, because for $A=\{s_i+t_j:i,j\le n\}$ we have $\abs A=n^2$ and $q(A)=2n-1$. So $\Lambda$ does not have \PS{} by the result of Bourgain that is quoted in Section~\ref{subsec:known}.
+
+The first auditor of this paper (see ``Provenance'') gave the following direct proof that this set $\Lambda$ does not have~\PS. Let $N$ be a power of $2$, let $(h_{ij})$ be an $N\times N$ Hadamard matrix and $U=N^{-1/2}(h_{ij})$, let $Y$ and $Z$ be independent standard Gaussian vectors in $\R^N$, and let $X=\frac12UY+\frac{\sqrt3}2Z$. As $U$ is orthogonal, $X$ is a standard Gaussian vector, too. Given a finite set $\Phi\subset\Lambda$, choose $N$ of the $s_i$ and $N$ of the $t_j$, and number them from $1$ to $N$, such that no $s_i+t_j$ with $i,j\le N$ is in $\Phi$. Let $\nu$ be the probability measure on $G$ for which these $2N$ characters have the joint distribution of the signs of $X_1,\dots,X_N,Y_1,\dots,Y_N$ and for which $\hat\nu=0$ outside the group generated by them. For $\chi=\sum_{i\in I}s_i+\sum_{j\in J}t_j\ne0$ we have $\abs{\hat\nu(\chi)}\le2^{-\max(\abs I,\abs J)}$. For let $\varphi(x)=\prod_{i\in I}\operatorname{sgn}x_i$. The conditional expectation of $\varphi(X)$ for given $Y$ is $(T\varphi)(UY)$, where $T$ is the Mehler operator that multiplies the Hermite polynomials of total degree $d$ by $2^{-d}$; since $\varphi$ is odd in $\abs I$ variables, $\norm{T\varphi}_2\le2^{-\abs I}$, and the roles of $X$ and $Y$ can be exchanged. If $\abs I$ and $\abs J$ stay bounded, then $\hat\nu(\chi)\to0$ uniformly for $N\to\infty$, because $\EE X_iY_j=\frac12N^{-1/2}h_{ij}\to0$. So $\sup_{\chi\ne0}\abs{\hat\nu(\chi)}\to0$. But the polynomial $p$ with $\hat p(s_i+t_j)=N^{-3/2}h_{ij}$ for $i,j\le N$ and no other coefficients satisfies $\norm p_\infty\le1$ and $\int p\,d\nu=N^{1/2}\cdot\frac2\pi\arcsin(\frac12N^{-1/2})\ge\frac1\pi$. For \PS{} and $c=\frac14$ this contradicts Lemma~\ref{lem:quant}.
+
+The same auditor remarked that the inequality is not sufficient for $\Gamma=\Z$ either: the set $\{2^i+2^j:0\le i<j\}$ satisfies it with some constant. (Regard a finite subset as a graph with the edges $\{i,j\}$. A maximal matching in it is quasi-independent, and by Corollary~\ref{cor:onlyif} the edges at one vertex contain a quasi-independent set of proportional size.) But this set is not a Sidon set, and by the same result of Bourgain it does not have~\PS.
+
+\emph{Descriptive set theory.} Ramsey wrote: ``Whether $A=\tA$ sets are $F_\sigma$ in $2^\Gamma$ is not known'' \cite[after Proposition~5]{Ram}. By Theorem~\ref{thm:tilde} they are, because the class of all Sidon sets is an $F_\sigma$ in $2^\Gamma$ \cite[Proposition~3]{Ram}. For the class of the sets with \PS, for which he says the same, this stays open here.
+
+\emph{A related problem.} The dichotomy problem asks whether for every $\Lambda$ that is not a Sidon set only analytic functions operate on $A(\Lambda)$. For $\Gamma=\Z$ a positive answer is claimed in the recent preprint~\cite{Uy}. According to its abstract the proof is also formalized in Lean; we have not checked this. The preprint is not refereed, and it does not treat the properties \PS{} and~\PT. Theorem~\ref{thm:sqrt} has some similarity with a result of Bourgain on this problem for groups of bounded order; according to the review of~\cite{B87} he proved that either only analytic functions operate on $A(\Lambda)$, or every subset of $\Lambda$ with $n\ge2$ elements contains a dissociate set with at least $n^c$ elements, where $c>0$ depends on~$\Lambda$. C.~Graham observed that a positive solution of the dichotomy problem, in its form for the algebra of all restrictions $\hat\mu|_\Lambda$ with $\mu\in M(G)$, implies the following theorem, which Bourgain proved without it: if for every $\mu\in M(G)$ there is a discrete measure $\mu'$ with $\hat\mu'=\hat\mu$ on $\Lambda$, then $\Lambda$ is a Sidon set \cite[Theorem~3 and Section~5]{B1}. We know no way to deduce Theorem~\ref{thm:tilde} or Theorem~\ref{thm:sqrt} from results on the dichotomy problem. For compact subsets of the line analyticity does not exclude $A(E)=\tA(E)$: an interval $E$ has this property (Section~\ref{subsec:known}), although only analytic functions operate on $A(E)$ \cite[Section~13.1]{GM}.
+
+\emph{Vector spaces over a prime field.} If $\Gamma$ is a vector space over $\FF_p$, there is a simpler proof of Theorem~\ref{thm:tilde}, in which quasi-independent sets are replaced by linearly independent sets, and entropy and kernels by subspaces. It is in an earlier note of the collection, \nolinkurl{NOTE-TILDE-PROBLEM.md} (see ``Provenance''), which also contains Lemma~\ref{lem:quant} and part~(a) of Corollary~\ref{cor:growth}.
+
+\emph{Search for earlier solutions.} We looked for a solution of the tilde problem from the years 1974 to 2026 in Crossref, zbMATH Open, the arXiv and with a search engine, and found none. In zbMATH Open we also searched the titles, and the reviews as far as they are available, of all works of the classes 43A25, 43A45, 43A46 and 42A55. The index of open problems in the book~\cite{GH} on Sidon sets lists neither of the two problems. The search was limited to sources that are openly available; for instance, the text of Chapter~12 of~\cite{GM} and the main text of~\cite{GH} were not available to us.
+
+\appendix
+
+\section{Proof of Pisier's criterion}\label{app:pisier}
+
+In this appendix we prove Proposition~\ref{prop:pisier}. We bound the mean value of the norm of a random polynomial $\sum_g\omega_gc_gg$ from below and apply Rider's theorem (Proposition~\ref{prop:rider} in Appendix~\ref{app:rider}). The lower bound is a direct form of known estimates for random Fourier series; we do not claim that it is new.
+
+\begin{lemma}\label{lem:random}
+Let $B\subset\Gamma$ be a quasi-independent set with $N\ge512$ elements, let $b>0$ and $\frac b2\le c_g\le b$ for $g\in B$, and let $V\subset G$ be a Borel set with $\abs V\ge e^{-N/512}$. Let $\omega=(\omega_g)_{g\in B}$ be uniformly distributed on $\TT^B$. Then
+\[
+\EE\,\sup_{x\in V}\re\sum_{g\in B}\omega_gc_gg(x)\ge\frac{bN}8 .
+\]
+\end{lemma}
+
+\begin{proof}
+We may assume $b=1$. Let $p(\omega,x)=\sum_g\omega_gc_gg(x)$, let $F(\omega)=\sup_{x\in V}\re p(\omega,x)$, and let
+\[
+W(\omega)=\frac1{\abs V}\int_V\prod_{g\in B}\bigl(1+\re(\omega_gg(x))\bigr)\,dx\ge0 .
+\]
+$F$ is a Lipschitz function of $\omega$, hence measurable. For $\zeta,\zeta'\in\TT$ we have
+\[
+\EE\re(\omega_g\zeta)=0,\qquad\EE\re(\omega_g\zeta)\re(\omega_g\zeta')=\tfrac12\re(\zeta\overline{\zeta'}),
+\]
+because $\re u\re v=\frac12\re(uv)+\frac12\re(u\overline v)$ and $\EE\,\omega_g^2=0$. By independence $\EE W=1$. Since $F(\omega)\ge\re p(\omega,x)$ for $x\in V$ and the products are nonnegative,
+\begin{align*}
+\EE[FW]&\ge\frac1{\abs V}\int_V\EE\Bigl[\re p(\omega,x)\prod_{g\in B}\bigl(1+\re(\omega_gg(x))\bigr)\Bigr]dx\\
+&=\frac1{\abs V}\int_V\sum_{g\in B}c_g\,\EE\bigl[\re(\omega_gg(x))\bigl(1+\re(\omega_gg(x))\bigr)\bigr]dx=\frac12\sum_{g\in B}c_g\ge\frac N4 .
+\end{align*}
+Similarly, as $g(x)\overline{g(y)}=g(x-y)$,
+\[
+\EE W^2=\frac1{\abs V^2}\int_V\int_V\prod_{g\in B}\bigl(1+\tfrac12\re g(x-y)\bigr)\,dx\,dy\le\frac1{\abs V}\int_G\prod_{g\in B}\bigl(1+\tfrac12\re g(x)\bigr)\,dx=\frac1{\abs V}.
+\]
+Here the factors are positive, so the domain of integration for $x$ may be enlarged from $V$ to $G$; the last equation holds because $B$ is quasi-independent.
+
+If one coordinate $\omega_g$ is changed, $F$ changes by at most $2c_g\le2$. So McDiarmid's inequality gives $\PP(F-\EE F\ge s)\le e^{-s^2/(2N)}$ for $s\ge0$. Let $s_0=N/16$. We use $F\le\EE F+s_0+\int_{s_0}^\infty\one_{\{F-\EE F>s\}}\,ds$, $W\ge0$, $\EE W=1$ and the Cauchy--Schwarz inequality, and get
+\begin{align*}
+\EE[FW]&\le\EE F+s_0+\int_{s_0}^\infty\EE\bigl[W\one_{\{F-\EE F>s\}}\bigr]\,ds\\
+&\le\EE F+\frac N{16}+\abs V^{-1/2}\int_{s_0}^\infty e^{-s^2/(4N)}\,ds .
+\end{align*}
+The last integral is at most $\int_{s_0}^\infty\frac s{s_0}e^{-s^2/(4N)}\,ds=\frac{2N}{s_0}e^{-s_0^2/(4N)}=32\,e^{-N/1024}$, and $\abs V^{-1/2}\le e^{N/1024}$. So $\EE F\ge\frac N4-\frac N{16}-32\ge\frac N8$, since $N\ge512$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:pisier}]
+Let $A\subset\Lambda'$ be finite and nonempty and $(c_g)\in\CC^A$, and let $\omega$ be uniformly distributed on $\TT^A$. We show
+\begin{equation}\label{eq:randomsidon}
+\sum_{g\in A}\abs{c_g}\le C_5D\ \EE\,\Bnorm{\sum_{g\in A}\omega_gc_gg}_\infty
+\end{equation}
+with an absolute constant $C_5\ge1$. By Proposition~\ref{prop:rider} with $\varrho=1/(C_5D)$ the Sidon constant of every finite nonempty set $A\subset\Lambda'$ is then at most $4(C_5D)^4$, and the proposition follows. Let $E_A$ be the expectation in~\eqref{eq:randomsidon}. The distribution of $(\omega_gc_g)_g$ depends only on the numbers $\abs{c_g}$. So we may assume $c_g\ge0$. If all $c_g$ are $0$, there is nothing to prove; otherwise we remove the $g$ with $c_g=0$ from $A$ and assume $c_g>0$ for all $g\in A$.
+
+\emph{Choice of levels.} For $l\in\Z$ let $A_l=\{g\in A:2^{-l-1}<c_g\le2^{-l}\}$, and let $B_l\subset A_l$ be a quasi-independent set with $N_l:=\abs{B_l}\ge\abs{A_l}/D$, where $B_l=\emptyset$ if $A_l=\emptyset$. Let $l_0$ be the smallest $l$ with $A_l\ne\emptyset$. Then
+\begin{equation}\label{eq:levels}
+\sum_{g\in A}c_g\le\sum_l2^{-l}\abs{A_l}\le D\sum_l2^{-l}N_l .
+\end{equation}
+Let $r=5000$. Let $l_1$ be the smallest $l$ with $N_l\ge512$, let $l_2$ be the smallest $l>l_1$ with $N_l\ge rN_{l_1}$, let $l_3$ be the smallest $l>l_2$ with $N_l\ge rN_{l_2}$, and so on. Only finitely many $N_l$ are different from $0$; so the procedure ends. Let $l_1<\dots<l_s$ be the levels found in this way, $s\ge0$. For $l<l_1$ (for all $l$, if $s=0$) we have $N_l<512$, and for $l_j<l<l_{j+1}$ (for $l>l_s$, if $j=s$) we have $N_l<rN_{l_j}$. Therefore
+\begin{equation}\label{eq:levelsum}
+\sum_l2^{-l}N_l\le1024\cdot2^{-l_0}+(1+r)\sum_{j=1}^s2^{-l_j}N_{l_j}.
+\end{equation}
+There is $g\in A$ with $c_g>2^{-l_0-1}$, and $\norm{\sum_g\omega_gc_gg}_\infty\ge\max_gc_g$, because the coefficients of a polynomial are bounded by its norm. So $2^{-l_0}\le2E_A$. It remains to show
+\begin{equation}\label{eq:chain}
+\sum_{j=1}^sb_jn_j\le10\,E_A,\qquad b_j=2^{-l_j},\quad Q_j=B_{l_j},\quad n_j=\abs{Q_j};
+\end{equation}
+then~\eqref{eq:levels} and~\eqref{eq:levelsum} give~\eqref{eq:randomsidon} with $C_5=2048+10(1+r)$. Let $s\ge1$. The sets $Q_1,\dots,Q_s$ are pairwise disjoint and quasi-independent, $\frac{b_j}2\le c_g\le b_j$ for $g\in Q_j$, $n_1\ge512$ and $n_{j+1}\ge rn_j$.
+
+\emph{Small neighbourhoods.} Let $V_1=G$, and for $2\le j\le s$ let
+\[
+V_j=\bigl\{v\in G:\ \abs{g(v)-1}\le2^{i-j}/100\ \text{ for all }g\in Q_i,\ 1\le i<j\bigr\}.
+\]
+For $1\le i<j$ divide $\TT$ into $a_{ij}=700\cdot2^{j-i}$ half-open arcs of equal length $2\pi/a_{ij}\le2^{i-j}/100$. If for every $g\in Q_i$, $1\le i<j$, we fix one of the $a_{ij}$ arcs, then the set $Y$ of all $x\in G$ for which $g(x)$ lies in the arc of $g$ for all these $g$ is a Borel set with $\abs{g(x)-g(y)}\le2^{i-j}/100$ for $x,y\in Y$ and $g\in Q_i$. $G$ is the union of these $\prod_{i<j}a_{ij}^{n_i}$ sets. So one of them has measure at least $\prod_{i<j}a_{ij}^{-n_i}$, and $Y-y\subset V_j$ for $y\in Y$. As $n_i\le r^{-(j-i)}n_j$ and $\log a_{ij}\le7+(j-i)$,
+\[
+\log\frac1{\abs{V_j}}\le\sum_{i<j}n_i\log a_{ij}\le n_j\sum_{t\ge1}r^{-t}(7+t)=n_j\Bigl(\frac7{r-1}+\frac r{(r-1)^2}\Bigr)\le\frac{n_j}{512}.
+\]
+
+\emph{Finite sets.} Let $p_j(\omega,x)=\sum_{g\in Q_j}\omega_gc_gg(x)$. By Lemma~\ref{lem:random}, $\EE\sup_{x\in V_j}\re p_j(\omega,x)\ge b_jn_j/8$. The image of $V_j$ under $x\mapsto(g(x))_{g\in Q_j}\in\TT^{Q_j}$ is totally bounded. So there is a finite set $V_j'\subset V_j$ such that for every $x\in V_j$ there is $x'\in V_j'$ with $\abs{g(x)-g(x')}\le\frac1{100}$ for all $g\in Q_j$, and then $\abs{p_j(\omega,x)-p_j(\omega,x')}\le b_jn_j/100$ for all $\omega$. Hence
+\begin{equation}\label{eq:finite}
+\EE\max_{v\in V_j'}\re p_j(\omega,v)\ge\Bigl(\frac18-\frac1{100}\Bigr)b_jn_j .
+\end{equation}
+
+\emph{A chain of points.} The random vectors $\omega^{(j)}=(\omega_g)_{g\in Q_j}$, $1\le j\le s$, are independent. We define random points $x_0=0$ and $x_j=x_{j-1}+v_j$ $(1\le j\le s)$, where $v_j$ is the first point $v$ of $V_j'$, in a fixed enumeration, for which $\re p_j(\omega,x_{j-1}+v)$ is maximal. So $x_j$ has only finitely many values and is a Borel function of $\omega^{(1)},\dots,\omega^{(j)}$. For a fixed value $z$ of $x_{j-1}$ we have $p_j(\omega,z+v)=\sum_{g\in Q_j}\omega_gg(z)\,c_gg(v)$, and $(\omega_gg(z))_{g\in Q_j}$ has the same distribution as $\omega^{(j)}$. As $x_{j-1}$ and $\omega^{(j)}$ are independent, \eqref{eq:finite} gives
+\[
+\EE\re p_j(\omega,x_j)\ge\Bigl(\frac18-\frac1{100}\Bigr)b_jn_j .
+\]
+Let $g\in Q_j$. As $v_t\in V_t$ for all $t$,
+\[
+\abs{g(x_s)-g(x_j)}=\abs{g(v_{j+1}+\dots+v_s)-1}\le\sum_{t=j+1}^s\abs{g(v_t)-1}\le\sum_{t>j}\frac{2^{j-t}}{100}\le\frac1{100}.
+\]
+So $\abs{p_j(\omega,x_s)-p_j(\omega,x_j)}\le b_jn_j/100$, and
+\[
+\EE\,\sup_{x\in G}\re\sum_{j=1}^sp_j(\omega,x)\ge\sum_{j=1}^s\EE\re p_j(\omega,x_s)\ge\Bigl(\frac18-\frac2{100}\Bigr)\sum_{j=1}^sb_jn_j\ge\frac1{10}\sum_{j=1}^sb_jn_j .
+\]
+Finally, integrating inside the norm over the variables $\omega_g$ with $g\in A\setminus\bigcup_jQ_j$ we see that $E_A\ge\EE\norm{\sum_jp_j(\omega,\cdot)}_\infty$. This proves~\eqref{eq:chain}.
+\end{proof}
+
+\section{Rider's theorem}\label{app:rider}
+
+The following is Rider's theorem~\cite{Ri} (a set that is a Sidon set in the sense of random signs is a Sidon set), here for independent random coefficients that are uniformly distributed on $\TT$. The idea of the proof, a mean value over $G$ and a Riesz product in the auxiliary group, is the well-known one of Drury~\cite{Dr} and Rider.
+
+\begin{proposition}[Rider]\label{prop:rider}
+Let $A\subset\Gamma\setminus\{0\}$ be finite and nonempty, let $\varrho\in(0,1]$, and suppose that
+\begin{equation}\label{eq:rider}
+\int_{\TT^A}\Bnorm{\sum_{g\in A}\omega_gc_g\,g}_\infty d\omega\ \ge\ \varrho\sum_{g\in A}\abs{c_g}\qquad\text{for all }(c_g)\in\CC^A .
+\end{equation}
+Then $\sum_{g\in A}\abs{c_g}\le4\,\varrho^{-4}\,\norm{\sum_{g\in A}c_gg}_\infty$ for all $(c_g)\in\CC^A$.
+\end{proposition}
+
+\begin{proof}
+Let $\Omega=\TT^A$, let $\omega^m=\prod_g\omega_g^{m_g}$ for $m\in\Z^A$, and for $F\in C(\Omega\times G)$ let
+\[
+|||F|||=\int_\Omega\sup_{x\in G}\abs{F(\omega,x)}\,d\omega\le\norm F_\infty .
+\]
+
+\emph{A functional.} Let $F_g(\omega,x)=\overline{\omega_g}\,g(x)$ for $g\in A$. By~\eqref{eq:rider} and the substitution $\omega\mapsto\overline\omega$,
+\[
+\Babs{\varrho\sum_gc_g}\le\varrho\sum_g\abs{c_g}\le\Bigl|\Bigl|\Bigl|\sum_gc_gF_g\Bigr|\Bigr|\Bigr| .
+\]
+So $\sum_gc_gF_g\mapsto\varrho\sum_gc_g$ is a well-defined linear functional on the span of the $F_g$ that is bounded by $|||\cdot|||$. By the Hahn--Banach theorem there is a linear functional $L_0$ on $C(\Omega\times G)$ with $\abs{L_0(F)}\le|||F|||$ for all $F$ and $L_0(F_g)=\varrho$ for $g\in A$. For $t\in G$ let $\tau_t(\omega,x)=((g(t)\omega_g)_{g\in A},x+t)$. Then $\tau_s\circ\tau_t=\tau_{s+t}$, $|||F\circ\tau_t|||=|||F|||$ and $F_g\circ\tau_t=F_g$, and $t\mapsto F\circ\tau_t$ is continuous in the uniform norm, because $F$ is uniformly continuous on the compact group $\Omega\times G$. So $L(F)=\int_GL_0(F\circ\tau_t)\,dt$ is defined, and
+\[
+\abs{L(F)}\le|||F|||,\qquad L(F_g)=\varrho\ (g\in A),\qquad L(F\circ\tau_t)=L(F)\ (t\in G).
+\]
+
+\emph{Coefficients.} Put $\varphi_\chi(m)=L(\overline{\omega^m}\,\chi(x))$ for $\chi\in\Gamma$ and $m\in\Z^A$. Composition with $\tau_t$ multiplies the function $\overline{\omega^m}\,\chi(x)$ by $(\chi-\sum_gm_gg)(t)$. Therefore
+\begin{equation}\label{eq:riderphi}
+\varphi_\chi(m)=0\ \text{ unless }\ \sum_gm_gg=\chi;\qquad\varphi_g(e_g)=\varrho\ (g\in A);\qquad\sum_{m\in\Z^A}\abs{\varphi_\chi(m)}^2\le1 .
+\end{equation}
+Here $e_g$ is the unit vector. The last inequality follows from
+\[
+\Babs{\sum_ma_m\varphi_\chi(m)}\le\int_\Omega\Babs{\sum_ma_m\overline{\omega^m}}\,d\omega\le\Bigl(\sum_m\abs{a_m}^2\Bigr)^{1/2}
+\]
+for finite sequences $(a_m)$.
+
+\emph{A Riesz product on $\Omega$.} Let $0<\theta\le\frac12$. For $b\in\TT^A$ let $R_b(\omega)=\prod_{g\in A}(1+2\theta\re(b_g\omega_g))\ge0$. Then $\int_\Omega R_b\,d\omega=1$. Let $K_b=\frac12(R_b-\ii R_{\ii b})$ with $(\ii b)_g=\ii b_g$. Then $\norm{K_b}_{L^1(\Omega)}\le1$ and $K_b=\sum_{m\in\{-1,0,1\}^A}k_b(m)\,\omega^m$ with
+\[
+k_b(m)=\tfrac12\,\theta^{\abs m}\,b^m\,\bigl(1-\ii\cdot\ii^{\,\sum_gm_g}\bigr),\qquad\abs m=\sum_g\abs{m_g} .
+\]
+So
+\[
+k_b(e_g)=\theta b_g,\qquad k_b(-e_g)=0,\qquad\abs{k_b(m)}\le\theta^2\ \text{ if }\abs m\ge2 .
+\]
+
+\emph{End of the proof.} As $\abs{L(F)}\le\norm F_\infty$, $L$ is given by a measure $\phi$ on $\Omega\times G$ with $\norm\phi\le1$. For $h\in C(G)$ put
+\[
+\lambda_b(h)=\iint h(x+x')\,K_b(\overline{\omega\omega'})\,d\phi(\omega,x)\,d\phi(\omega',x').
+\]
+For fixed $(\omega',x')$ the inner integral is $L(F)$ for the function $F(\omega,x)=h(x+x')K_b(\overline{\omega\omega'})$, and $|||F|||\le\norm h_\infty\norm{K_b}_{L^1(\Omega)}\le\norm h_\infty$. So $\abs{\lambda_b(h)}\le\norm h_\infty$. For $h=g\in A$ we have $h(x+x')=g(x)g(x')$, and so
+\[
+\lambda_b(g)=\sum_mk_b(m)\,\varphi_g(m)^2 .
+\]
+Here only $m$ with $\sum_{g'}m_{g'}g'=g$ contribute. Since $g\ne0$, we have $m\ne0$. If $\abs m=1$, then $m=e_g$, or $m=-e_{g'}$ with $g'=-g$, and in the second case $k_b(m)=0$. Hence by~\eqref{eq:riderphi}
+\[
+\babs{\lambda_b(g)-\theta\varrho^2b_g}\le\theta^2\sum_m\abs{\varphi_g(m)}^2\le\theta^2\qquad(g\in A).
+\]
+Given $(c_g)$ choose $b_g\in\TT$ with $b_gc_g=\abs{c_g}$, and let $\theta=\varrho^2/2$. Then
+\[
+\Bnorm{\sum_gc_gg}_\infty\ge\Babs{\lambda_b\Bigl(\sum_gc_gg\Bigr)}\ge(\theta\varrho^2-\theta^2)\sum_g\abs{c_g}=\tfrac14\,\varrho^4\sum_g\abs{c_g}.\qedhere
+\]
+\end{proof}
+
+\section{A second proof of Pisier's criterion}\label{app:second}
+
+This proof does not use Rider's theorem. It follows the implications $(3)\Rightarrow(4)\Rightarrow(1)$ of the theorem in \cite[Section~2]{B2} (the argument for the second one is in Section~3 there), and it gives the bound $CD^2$ for the Sidon constant in Proposition~\ref{prop:pisier}. Lemma~\ref{lem:union} is Lemma~2 there, with explicit constants. A proof along the same lines, for $\Gamma=\Z$, is also in the appendix of~\cite{Uy}.
+
+\begin{lemma}\label{lem:union}
+Let $Q_1,\dots,Q_s\subset\Gamma$ be pairwise disjoint finite quasi-independent sets, $n_j=\abs{Q_j}$, with $n_1\ge300$ and $n_{j+1}\ge R\,n_j$ for $1\le j<s$, where $R=1000$. There are sets $Q_j'\subset Q_j$ with $\abs{Q_j'}\ge n_j/10$ such that $Q_1'\cup\dots\cup Q_s'$ is quasi-independent.
+\end{lemma}
+
+\begin{proof}
+For a function $z$ with integer values on a finite set we write $\abs z$ for the sum of its absolute values. Fix $j$ and put $n=n_j$. A \emph{$j$-relation} consists of a function $\eps:Q_j\to\{-1,0,1\}$, $\eps\ne0$, and of functions $z_k:Q_k\to\Z$ $(k\ne j)$ with
+\[
+\abs{z_k}\le\frac{n_j}{n_k}\abs\eps\quad(k\ne j),\qquad\sum_{g\in Q_j}\eps(g)\,g+\sum_{k\ne j}\sum_{g\in Q_k}z_k(g)\,g=0 .
+\]
+Its \emph{support} is the set $\{g\in Q_j:\eps(g)\ne0\}$.
+
+(1) \emph{If $Q_j'\subset Q_j$ are sets such that for every $j$ no $j$-relation has its support in $Q_j'$, then $\bigcup_jQ'_j$ is quasi-independent.} Suppose that there is a nontrivial relation. It is given by functions $\eps_k:Q_k\to\{-1,0,1\}$ that vanish off $Q_k'$. Choose $j$ such that $n_j\abs{\eps_j}$ is maximal. Then $\eps_j\ne0$ and $\abs{\eps_k}\le\frac{n_j}{n_k}\abs{\eps_j}$ for $k\ne j$. So $\eps_j$ and the $\eps_k$, $k\ne j$, are a $j$-relation with support in~$Q_j'$.
+
+(2) \emph{The sum of two $j$-relations with disjoint supports is a $j$-relation,} because $\abs{\eps+\eps'}=\abs\eps+\abs{\eps'}$ in this case.
+
+(3) \emph{The number of the families $(z_k)_{k\ne j}$ of functions $z_k:Q_k\to\Z$ with $\abs{z_k}\le n^2/n_k$ for all $k\ne j$ is at most $e^{2n\sigma}$ with $\sigma=\sum_{t\ge1}R^{-t}\log(4eR^{2t})$.} For integers $N,d\ge1$, $a=\min(N,d)$ and $b=\max(N,d)$ the number of $z\in\Z^N$ with $\abs z\le d$ is
+\[
+\sum_{i=0}^a2^i\binom Ni\binom di\le2^a\sum_{i=0}^a\binom ai\binom bi=2^a\binom{a+b}a\le2^a\Bigl(\frac{e(a+b)}a\Bigr)^a\le\Bigl(\frac{4eb}a\Bigr)^a .
+\]
+For the first expression one chooses the support of $z$, the signs, and the absolute values, which are $i$ positive integers with sum at most $d$. Let $k\ne j$, $t=\abs{k-j}$, $N=n_k$ and $d=\lfloor n^2/n_k\rfloor$. If $d=0$, then only $z_k=0$ is possible. Let $d\ge1$. If $k<j$, then $x:=n_k/n\le R^{-t}$ and $n^2/n_k\ge n_k$, so $a=n_k$ and $b=d\le n^2/n_k$, and the number of the $z_k$ is at most $(4e/x^2)^{xn}$. If $k>j$, then $x:=n/n_k\le R^{-t}$ and $n^2/n_k\le n_k$, so $a=d\le xn$ and $b=n_k$. Since $a\mapsto a\log(4en_k/a)$ is increasing for $a\le4n_k$, the number of the $z_k$ is again at most $(4en_k/(xn))^{xn}=(4e/x^2)^{xn}$. The function $x\mapsto x\log(4e/x^2)$ is increasing on $(0,1]$; so in both cases the logarithm of the number is at most $nR^{-t}\log(4eR^{2t})$. For every $t\ge1$ there are at most two $k$ with $\abs{k-j}=t$. This proves (3). For $R=1000$ we have
+\[
+2\sigma=\frac{2\log(4e)}{R-1}+\frac{4R\log R}{(R-1)^2}<0.033<\frac{\log2}{20} .
+\]
+
+(4) \emph{For fixed $\chi\in\Gamma$ and $u\ge0$ there are at most $2^u$ functions $\eps:Q_j\to\{-1,0,1\}$ with $\abs\eps=u$ and $\sum_g\eps(g)g=\chi$.} Indeed, the function $\prod_{g\in Q_j}(1+\re g)\ge0$ has the integral $1$, because $Q_j$ is quasi-independent, and its Fourier coefficient at $\chi$ is $\sum2^{-\abs\eps}$, taken over all $\eps$ with $\sum_g\eps(g)g=\chi$.
+
+(5) \emph{Random choice.} Let $J$ be a random subset of $Q_j$ that contains each element with probability $\frac14$, independently. In a $j$-relation we have $\abs\eps\le n$, so $\abs{z_k}\le n^2/n_k$. By (3) and (4) there are at most $e^{2n\sigma}2^u$ $j$-relations with $\abs\eps=u$. So the expected number of the $j$-relations with $\abs\eps\ge n/10$ and with support in $J$ is at most
+\[
+e^{2n\sigma}\sum_{u\ge n/10}2^u4^{-u}\le2\,e^{2n\sigma}\,2^{-n/10}\le2\cdot2^{-n/20}<\tfrac14 ,
+\]
+because $n\ge300$. The number $\abs J$ has expectation $\frac n4$ and variance $\frac{3n}{16}$; so $\PP(\abs J<\frac n5)\le\frac{3n}{16}\bigl(\frac{20}n\bigr)^2=\frac{75}n\le\frac14$. Hence we can fix $J$ with $\abs J\ge\frac n5$ such that $\abs\eps<\frac n{10}$ for all $j$-relations with support in~$J$.
+
+(6) \emph{Removal.} If there is no $j$-relation with support in $J$, let $Q_j'=J$. Otherwise take one with maximal $\abs\eps$, and let $Q_j'$ be the set of the elements of $J$ that do not belong to its support. By (2) and the maximality no $j$-relation has its support in $Q_j'$. In both cases $\abs{Q_j'}\ge\frac n5-\frac n{10}=\frac n{10}$. We do this for every $j$, and (1) gives the assertion.
+\end{proof}
+
+\begin{proof}[Second proof of Proposition~\ref{prop:pisier}]
+Let $A\subset\Lambda'$ be finite and nonempty, and let $c\in\CC^A$. We may assume that $c_g\ne0$ for all $g\in A$.
+
+\emph{There is a quasi-independent set $Q\subset A$ with}
+\begin{equation}\label{eq:weighted}
+\sum_{g\in Q}\abs{c_g}\ge\alpha\sum_{g\in A}\abs{c_g},\qquad\alpha=\frac1{21220\,D} .
+\end{equation}
+We choose the sets $A_l=\{g\in A:2^{-l-1}<\abs{c_g}\le2^{-l}\}$, $B_l\subset A_l$, the numbers $N_l$, $l_0$ and the levels $l_1<\dots<l_s$ as in Appendix~\ref{app:pisier}, but with $300$ in place of $512$ and with $r=1000$. With $b_j=2^{-l_j}$ and $n_j=N_{l_j}$ we get, as in~\eqref{eq:levels} and~\eqref{eq:levelsum},
+\begin{equation}\label{eq:levels2}
+\sum_{g\in A}\abs{c_g}\le D\sum_l2^{-l}N_l\le D\Bigl(600\cdot2^{-l_0}+1001\sum_{j=1}^sb_jn_j\Bigr).
+\end{equation}
+Let $g_0\in A$ be an element with the largest $\abs{c_g}$. Then $\abs{c_{g_0}}>\frac12\,2^{-l_0}$, and $\{g_0\}$ is quasi-independent, since $g_0\ne0$. If $s\ge1$, let $Q'$ be the union of the sets $Q_j'$ which Lemma~\ref{lem:union} gives for $Q_j=B_{l_j}$; then
+\[
+\sum_{g\in Q'}\abs{c_g}\ge\sum_{j=1}^s\frac{n_j}{10}\cdot\frac{b_j}2=\frac1{20}\sum_{j=1}^sb_jn_j .
+\]
+Let $Q$ be the one of the sets $\{g_0\}$ and $Q'$ for which $T=\sum_{g\in Q}\abs{c_g}$ is larger, and $Q=\{g_0\}$ if $s=0$. Then $2^{-l_0}\le2T$ and $\sum_jb_jn_j\le20\,T$, and the right side of~\eqref{eq:levels2} is at most $D(1200+20020)\,T$. This is~\eqref{eq:weighted}.
+
+Now we use Lemma~\ref{lem:riesz} for this $Q$, with $\theta=\alpha/4$ and with $b_g\in\TT$ such that $c_g\overline{b_g}=\abs{c_g}$ for $g\in Q$. Let $K$ be the polynomial of the lemma and $p=\sum_{g\in A}c_gg$. As $0\notin A$,
+\[
+\norm p_\infty\ge\Babs{\int pK\,dx}\ge\frac\theta2\sum_{g\in Q}\abs{c_g}-\theta^2\sum_{g\in A}\abs{c_g}\ge\Bigl(\frac{\theta\alpha}2-\theta^2\Bigr)\sum_{g\in A}\abs{c_g}=\frac{\alpha^2}{16}\sum_{g\in A}\abs{c_g}.
+\]
+So the Sidon constant of $\Lambda'$ is at most $16\,\alpha^{-2}=16\cdot(21220)^2D^2$.
+\end{proof}
+
+\section*{Provenance}
+The proofs of Theorems~\ref{thm:tilde} and~\ref{thm:sqrt} were found by an AI agent (Grok Bot using Grok Build) on 30 December 2026. Four other AI agents, who had no part in finding them, audited the text on which this paper is based, each of them a part: the quantitative form and the entropy estimate (first report), the kernel and the volume argument (second report), the proofs of the two theorems and the theorems of Pisier and Rider (third report), the logic of the whole, the limit of the method and the literature (fourth report). They derived the steps in their parts again and found no error and no gap in a theorem or a proof; the fourth report asked for corrections of wording and of credits, and for one missing condition in a remark on the limit of the method. These corrections were made after the audit. The reports contain second derivations of the critical steps, but they were written with knowledge of the text. There is no independent second proof of the theorems.
+
+The present paper was written from this text by another AI agent, who derived every step again. It takes from the audit reports the separation argument and the convexity argument in Steps~1 and~3 of the proof of Proposition~\ref{prop:volume} (second report), inequality~\eqref{eq:trivial}, by which the proof of Theorem~\ref{thm:tilde} does not depend on Theorem~\ref{thm:sqrt}, the iteration in Section~\ref{subsec:step2}, and Lemma~\ref{lem:riesz} and Appendix~\ref{app:second} (third report). Inequality~\eqref{eq:trivial}, with a slightly different iteration, is also in the fourth report. Remark~(v) in Section~\ref{subsec:remarks} is in the third and in the fourth report; the remark at the end of Section~\ref{sec:limit} and the example with the sums $s_i+t_j$ in Section~\ref{sec:open} are in the fourth report, the example with another direct proof that it does not have~\PS. The variant with Baire's theorem that is mentioned in Section~\ref{subsec:quant} is in the first and in the fourth report, the one with random thresholds that is mentioned in Section~\ref{subsec:entropyproof} is in the first report.
+
+Two AI agents audited the present paper. The first auditor checked the abstract, Sections~\ref{sec:intro} to~\ref{sec:volume} and~\ref{sec:open}, this section and the bibliography line by line and read the rest; the second auditor checked Sections~\ref{sec:kernel} to~\ref{sec:limit} and the appendices line by line, and Lemma~\ref{lem:quant} and Section~\ref{sec:entropy} step by step. The first auditor had written the third of the four reports described above, the second auditor the first one. So both knew the method, and neither is an independent reader of what this paper takes from that agent's earlier report. Both derived the proofs in their parts again and found no error and no gap in a statement or a proof. They asked for a more complete credit to Bourgain's proof of \cite[Proposition~16]{B1}, for corrections of two sentences in Section~\ref{sec:intro} (on compact sets, and on the last step in the outline of the proofs), and for other changes of credits, of wording and of remarks on the literature. These corrections were made after the audits, and the reports refer to the text before them. The reports contain second proofs of the critical steps, which were also written with knowledge of the text. There is still no independent (blind) proof of the theorems.
+
+The theorem~\eqref{eq:rp} of Rodr\'{\i}guez-Piazza in Section~\ref{subsec:known} and the remarks on it after Proposition~\ref{prop:entropy} and after Lemma~\ref{lem:kernel} were added after the audits; the auditors have not read them, and the proofs do not depend on them.
+
+The text on which the paper is based, \nolinkurl{NOTE-TILDE-PROBLEM-ALL-GROUPS.md}, its supplement \nolinkurl{NOTE-TILDE-PROBLEM-LIMIT-OF-METHOD.md}, the four reports on them, \nolinkurl{AUDIT-TILDE-PROBLEM-ALL-GROUPS-A.md} to \nolinkurl{AUDIT-TILDE-PROBLEM-ALL-GROUPS-D.md}, and the two reports on the present paper, \nolinkurl{AUDIT-PAPER-TILDE-PROBLEM-1.md} and \nolinkurl{AUDIT-PAPER-TILDE-PROBLEM-2.md}, are in the folder \nolinkurl{source/hunt-2026-12-29/targets/p034} of the repository \url{https://github.com/paatai/bourgain-problems}. The auditors tested single statements numerically; no computer calculation is used in the proofs. The paper is unrefereed, and no human has checked it.
+
+\begin{thebibliography}{LLQR}
+
+\bibitem[An]{An} T.~W.~Anderson, \emph{The integral of a symmetric unimodal function over a symmetric convex set and some probability inequalities}, Proc. Amer. Math. Soc. \textbf{6} (1955), no.~2, 170--176. Not read.
+
+\bibitem[BE]{BE} \emph{Groups of bounded exponent: every set with $A(\Lambda)=B_0(\Lambda)$ is a Sidon set}, note of 30 December 2026, \nolinkurl{NOTE-BOUNDED-EXPONENT.md} in the folder that is named in ``Provenance''. Unrefereed.
+
+\bibitem[Bl]{Bl} R.~C.~Blei, \emph{Some thin sets in discrete abelian groups}, Trans. Amer. Math. Soc. \textbf{193} (1974), 55--65. Read: the abstract and the introduction, in the index of a search engine, where the tilde sign is lost (we restored it from the context).
+
+\bibitem[B84]{B84} J.~Bourgain, \emph{Some properties of sets satisfying $A(E)=B_0(E)$}, Bull. Soc. Math. Belg. S\'er.~B \textbf{36} (1984), 171--191. Not read; quoted after the review Zbl~0565.43006 by S.~Hartman. The review adds that according to the author the proof of the second result works also for $G=\TT$.
+
+\bibitem[B1]{B1} J.~Bourgain, \emph{Subspaces of $\ell_N^\infty$, arithmetical diameter and Sidon sets}, in: Probability in Banach Spaces~V, Lecture Notes in Mathematics \textbf{1153}, Springer, 1985, pp.~96--127. We cite the preprint IHES/M/85/11. Read in the index of a search engine, in which the displayed formulas are partly garbled. We read Proposition~14 for sums of $r$ different elements of~$D$.
+
+\bibitem[B2]{B2} J.~Bourgain, \emph{Sidon sets and Riesz products}, Ann. Inst. Fourier (Grenoble) \textbf{35} (1985), no.~1, 137--148.
+
+\bibitem[B87]{B87} J.~Bourgain, \emph{A density condition for analyticity of the restriction algebra}, in: Geometrical Aspects of Functional Analysis, Lecture Notes in Mathematics \textbf{1267}, Springer, 1987, pp.~151--156. Not read; quoted after the review Zbl~0625.43006 by F.~Forelli.
+
+\bibitem[Ch]{Ch} M.-C.~Chang, \emph{A polynomial bound in Freiman's theorem}, Duke Math.~J. \textbf{113} (2002), no.~3, 399--419. Not read.
+
+\bibitem[Dr]{Dr} S.~W.~Drury, \emph{Sur les ensembles de Sidon}, C. R. Acad. Sci. Paris S\'er.~A \textbf{271} (1970), 162--163. Not read.
+
+\bibitem[GH]{GH} C.~C.~Graham and K.~E.~Hare, \emph{Interpolation and Sidon Sets for Compact Groups}, CMS Books in Mathematics, Springer, 2013. Only the index of open problems (p.~249) was read.
+
+\bibitem[GM]{GM} C.~C.~Graham and O.~C.~McGehee, \emph{Essays in Commutative Harmonic Analysis}, Grundlehren der mathematischen Wissenschaften \textbf{238}, Springer, 1979. Read: Chapter~13, in the index of a search engine, where the tilde sign is lost (we restored it from the context), and the abstract of Chapter~12. According to~\cite{B1} the quotation in Section~\ref{subsec:question} is on p.~409.
+
+\bibitem[HMP]{HMP} B.~Host, J.-F.~M\'ela and F.~Parreau, \emph{Analyse harmonique des mesures}, Ast\'erisque \textbf{135--136} (1986). Quoted after the fourth audit report; pp.~191--192 were compared with an open scan by the first auditor of this paper. The paper of Katznelson and McGehee is: \emph{Un ensemble d'entiers $E$ tel que $B_0(E)\ne B(E)_0$}, C. R. Acad. Sci. Paris S\'er.~A \textbf{280} (1975), 31--32 (not read).
+
+\bibitem[KM1]{KM1} Y.~Katznelson and C.~McGehee, \emph{Measures and pseudomeasures on compact subsets of the line}, Math. Scand. \textbf{23} (1968), 57--68. Read: Sections~1 and~5 and Theorem~I, in the index of a search engine; the first auditor of this paper compared the text with an open scan. The space $\tA(E)$ is denoted by $B(E)$ there.
+
+\bibitem[KM2]{KM2} Y.~Katznelson and C.~McGehee, \emph{Some Banach algebras associated with quotients of $L^1(R)$}, Indiana Univ. Math.~J. \textbf{21} (1971/72), no.~5, 419--436. Read: the introduction, in the index of a search engine.
+
+\bibitem[LLQR]{LLQR} P.~Lef\`evre, D.~Li, H.~Queff\'elec and L.~Rodr\'{\i}guez-Piazza, \emph{Thin sets of integers in harmonic analysis and $p$-stable random Fourier series}, J. Anal. Math. \textbf{115} (2011), no.~1, 187--211; arXiv:0902.2625v1. We cite the arXiv version. In Theorem~3.4 there the set $A=\{0\}$ has to be excluded.
+
+\bibitem[MV]{MV} S.~Mendelson and R.~Vershynin, \emph{Entropy and the combinatorial dimension}, Invent. Math. \textbf{152} (2003), no.~1, 37--55; arXiv:math/0203275v3. We cite the arXiv version.
+
+\bibitem[PS0]{PS0} L.~Pigno and S.~Saeki, \emph{Measures whose transforms vanish at infinity}, Bull. Amer. Math. Soc. \textbf{79} (1973), no.~4, 800--801. Read in the index of a search engine. The sets with \PS{} are called ``Riesz sets of type~$0$'' there.
+
+\bibitem[PS]{PS} L.~Pigno and S.~Saeki, \emph{Fourier--Stieltjes transforms which vanish at infinity}, Math.~Z. \textbf{141} (1975), no.~1, 83--91. The quotation was compared with a scan of pp.~90--91 by the author of the fourth audit report.
+
+\bibitem[P83]{P83} G.~Pisier, \emph{Arithmetic characterizations of Sidon sets}, Bull. Amer. Math. Soc. (N.S.) \textbf{8} (1983), no.~1, 87--89. Read in the index of a search engine. The part of Theorem~2 that is our Proposition~\ref{prop:pisier} is derived there from a theorem in: G.~Pisier, \emph{De nouvelles caract\'erisations des ensembles de Sidon}, Adv. in Math. Suppl. Stud. \textbf{7B} (1981), 685--726 (not read).
+
+\bibitem[Ram]{Ram} L.~T.~Ramsey, \emph{Comparisons of Sidon and $I_0$ sets}, Colloq. Math. \textbf{70} (1996), no.~1, 103--132. We cite the manuscript of 23 May 1995 on the author's page.
+
+\bibitem[Ri]{Ri} D.~Rider, \emph{Randomly continuous functions and Sidon sets}, Duke Math.~J. \textbf{42} (1975), no.~4, 759--764. Not read.
+
+\bibitem[RP]{RP} L.~Rodr\'{\i}guez-Piazza, \emph{Caract\'erisation des ensembles $p$-Sidon p.s.}, C. R. Acad. Sci. Paris S\'er.~I \textbf{305} (1987), 237--240. Not read; quoted after~\cite{LLQR}, where the thesis of the author (Universidad de Sevilla, 1991) is named, too, and after the review Zbl~0623.43007 by S.~Hartman.
+
+\bibitem[Uy]{Uy} A.~Uyar, \emph{The Sidon--analyticity dichotomy on the integers}, preprint, 28 December 2026, \url{https://doi.org/10.5281/zenodo.25705883}. Not refereed. Read: Sections~1 to~4 and~9 and the appendix. We have not checked its proofs.
+
+\end{thebibliography}
+
+\end{document}
