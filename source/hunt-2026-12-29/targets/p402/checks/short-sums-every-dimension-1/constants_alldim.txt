@@ -1,0 +1,5 @@
+cases 864 failures 0 []
+d=2 kappa=1 gamma=1: k=240 n0=15328 number of beta with |beta|<2/kappa: 2 <= Q_0=9.0 ; log2(eps) with eps_F=1/8: -38.9
+d=2 kappa=1/2 gamma=1: k=560 n0=35776 number of beta with |beta|<2/kappa: 9 <= Q_0=25.0 ; log2(eps) with eps_F=1/8: -42.5
+d=3 kappa=1/2 gamma=1/2: k=5120 n0=327616 number of beta with |beta|<2/kappa: 19 <= Q_0=125.0 ; log2(eps) with eps_F=1/8: -52.1
+d=2 kappa=1/10 gamma=1: k=8880 n0=568000 number of beta with |beta|<2/kappa: 209 <= Q_0=441.0 ; log2(eps) with eps_F=1/8: -54.5

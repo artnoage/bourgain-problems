@@ -1,0 +1,10 @@
+GA delta=0.95977753 top eigenvalue-1=1.8e-14
+  tau=0.1 cells=176  sum mu=1.0000005561  cells*tau^delta=19.31  mu/diam^delta in [0.106,0.148]  second moment 1.2705975040
+  tau=0.01 cells=1520  sum mu=1.0000001848  cells*tau^delta=18.29  mu/diam^delta in [0.106,0.147]  second moment 1.2705973868
+  tau=0.001 cells=14360  sum mu=0.9999993953  cells*tau^delta=18.96  mu/diam^delta in [0.106,0.147]  second moment 1.2705964979
+  largest mass of rho-neighbourhoods of lines, rho=0.1,0.03,0.01,0.003: 0.2730 0.1648 0.0924 0.0553  slope 0.462
+GB delta=0.55553643 top eigenvalue-1=2.9e-14
+  tau=0.1 cells=44  sum mu=1.0000000776  cells*tau^delta=12.24  mu/diam^delta in [0.159,0.206]  second moment 3.6180351060
+  tau=0.01 cells=148  sum mu=1.0000003924  cells*tau^delta=11.46  mu/diam^delta in [0.157,0.206]  second moment 3.6180361618
+  tau=0.001 cells=580  sum mu=1.0000006467  cells*tau^delta=12.50  mu/diam^delta in [0.157,0.206]  second moment 3.6180370227
+  largest mass of rho-neighbourhoods of lines, rho=0.1,0.03,0.01,0.003: 0.6481 0.3669 0.2708 0.1537  slope 0.398

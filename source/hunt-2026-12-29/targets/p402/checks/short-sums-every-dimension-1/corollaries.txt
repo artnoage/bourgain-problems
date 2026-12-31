@@ -1,0 +1,15 @@
+elements 191645 time 0
+(5.3) max relative error 9.4e-13
+(5.5) max relative error of the height 3.3e-13 ; | |Z_gamma-p_v| - lambda_v |Z_g-q_v|/|go-q_v|^2 | <= 3.0e-13
+X=3000 terms 6720 and 8063 ; X^-delta sum of |terms|: 1.745 and 2.145
+  T0=1        kappa=inf  Cor.3: 1.6718   Cor.4: 2.0554   (random size ~ 0.0635)
+  T0=10       kappa=3.48  Cor.3: 0.1499   Cor.4: 0.1970   (random size ~ 0.0635)
+  T0=100      kappa=1.74  Cor.3: 0.2286   Cor.4: 0.0618   (random size ~ 0.0635)
+  T0=1000     kappa=1.16  Cor.3: 0.1860   Cor.4: 0.1072   (random size ~ 0.0635)
+  T0=10000    kappa=0.87  Cor.3: 0.2348   Cor.4: 0.0659   (random size ~ 0.0635)
+  T0=100000   kappa=0.70  Cor.3: 0.1814   Cor.4: 0.0983   (random size ~ 0.0635)
+  T0=1e+06    kappa=0.58  Cor.3: 0.1996   Cor.4: 0.0954   (random size ~ 0.0635)
+  T0=1e+07    kappa=0.50  Cor.3: 0.1754   Cor.4: 0.0799   (random size ~ 0.0635)
+time 1
+terms 6720 distinct lambda 448 mean multiplicity 15.00, sum m^2/sum m = 16.04
+rms size of the sum with multiplicities: 0.1012, times 2.5: 0.2531
