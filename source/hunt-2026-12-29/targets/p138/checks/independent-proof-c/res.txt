@@ -1,0 +1,59 @@
+# N=3 b=1 c=1 theta=0.01 lam0=1.5 (a_1=0.00674, I_0^res/a_0=0.168) T=20000 phases=4 max rel.err H 7.5e-11
+  delta=-0.600  max|dI_0|/a_1 mean 0.0486 max 0.0524   sup|E-E0| mean 0.0421 max 0.0454
+  delta=-0.400  max|dI_0|/a_1 mean 0.1514 max 0.3859   sup|E-E0| mean 0.1313 max 0.3347
+  delta=-0.300  max|dI_0|/a_1 mean 0.2288 max 0.3603   sup|E-E0| mean 0.1986 max 0.3129
+  delta=-0.200  max|dI_0|/a_1 mean 0.3142 max 0.3579   sup|E-E0| mean 0.2727 max 0.3103
+  delta=-0.150  max|dI_0|/a_1 mean 0.2970 max 0.3211   sup|E-E0| mean 0.2577 max 0.2783
+  delta=-0.100  max|dI_0|/a_1 mean 0.2515 max 0.2949   sup|E-E0| mean 0.2181 max 0.2561
+  delta=-0.050  max|dI_0|/a_1 mean 0.2331 max 0.2693   sup|E-E0| mean 0.2025 max 0.2339
+  delta=+0.000  max|dI_0|/a_1 mean 0.2162 max 0.2683   sup|E-E0| mean 0.1876 max 0.2327
+  delta=+0.050  max|dI_0|/a_1 mean 0.2194 max 0.2664   sup|E-E0| mean 0.1904 max 0.2315
+  delta=+0.100  max|dI_0|/a_1 mean 0.2598 max 0.3293   sup|E-E0| mean 0.2254 max 0.2856
+  delta=+0.150  max|dI_0|/a_1 mean 0.2826 max 0.3189   sup|E-E0| mean 0.2451 max 0.2766
+  delta=+0.200  max|dI_0|/a_1 mean 0.3276 max 0.3764   sup|E-E0| mean 0.2842 max 0.3266
+  delta=+0.300  max|dI_0|/a_1 mean 0.3929 max 0.4290   sup|E-E0| mean 0.3408 max 0.3721
+  delta=+0.400  max|dI_0|/a_1 mean 0.3220 max 0.5124   sup|E-E0| mean 0.2794 max 0.4444
+  delta=+0.600  max|dI_0|/a_1 mean 0.2606 max 0.6289   sup|E-E0| mean 0.2262 max 0.5455
+  delta=+1.000  max|dI_0|/a_1 mean 0.1345 max 0.1781   sup|E-E0| mean 0.1166 max 0.1543
+# N=3 b=1 c=1 theta=0.01 lam0=2 (a_1=0.00248, I_0^res/a_0=0.168) T=60000 phases=4 max rel.err H 1.5e-10
+  delta=-0.600  max|dI_0|/a_1 mean 0.0185 max 0.0206   sup|E-E0| mean 0.0160 max 0.0179
+  delta=-0.400  max|dI_0|/a_1 mean 0.0309 max 0.0355   sup|E-E0| mean 0.0268 max 0.0308
+  delta=-0.300  max|dI_0|/a_1 mean 0.0457 max 0.0590   sup|E-E0| mean 0.0397 max 0.0511
+  delta=-0.200  max|dI_0|/a_1 mean 0.1571 max 0.2527   sup|E-E0| mean 0.1363 max 0.2192
+  delta=-0.150  max|dI_0|/a_1 mean 0.1846 max 0.2345   sup|E-E0| mean 0.1601 max 0.2034
+  delta=-0.100  max|dI_0|/a_1 mean 0.1941 max 0.2147   sup|E-E0| mean 0.1684 max 0.1861
+  delta=-0.050  max|dI_0|/a_1 mean 0.1629 max 0.1887   sup|E-E0| mean 0.1414 max 0.1637
+  delta=+0.000  max|dI_0|/a_1 mean 0.1373 max 0.1627   sup|E-E0| mean 0.1192 max 0.1412
+  delta=+0.050  max|dI_0|/a_1 mean 0.1426 max 0.1593   sup|E-E0| mean 0.1237 max 0.1382
+  delta=+0.100  max|dI_0|/a_1 mean 0.1688 max 0.1912   sup|E-E0| mean 0.1464 max 0.1658
+  delta=+0.150  max|dI_0|/a_1 mean 0.1830 max 0.2298   sup|E-E0| mean 0.1587 max 0.1994
+  delta=+0.200  max|dI_0|/a_1 mean 0.2118 max 0.2674   sup|E-E0| mean 0.1837 max 0.2320
+  delta=+0.300  max|dI_0|/a_1 mean 0.1413 max 0.3211   sup|E-E0| mean 0.1226 max 0.2785
+  delta=+0.400  max|dI_0|/a_1 mean 0.0774 max 0.1154   sup|E-E0| mean 0.0671 max 0.1000
+  delta=+0.600  max|dI_0|/a_1 mean 0.0589 max 0.0779   sup|E-E0| mean 0.0511 max 0.0675
+  delta=+1.000  max|dI_0|/a_1 mean 0.0494 max 0.0633   sup|E-E0| mean 0.0429 max 0.0549
+# N=3 b=1 c=1 theta=0.01 lam0=2.5 (a_1=0.000912, I_0^res/a_0=0.168) T=200000 phases=2 max rel.err H 1.4e-10
+  delta=-0.600  max|dI_0|/a_1 mean 0.0065 max 0.0074   sup|E-E0| mean 0.0057 max 0.0064
+  delta=-0.400  max|dI_0|/a_1 mean 0.0102 max 0.0110   sup|E-E0| mean 0.0088 max 0.0095
+  delta=-0.300  max|dI_0|/a_1 mean 0.0146 max 0.0156   sup|E-E0| mean 0.0127 max 0.0135
+  delta=-0.200  max|dI_0|/a_1 mean 0.0216 max 0.0231   sup|E-E0| mean 0.0188 max 0.0201
+  delta=-0.150  max|dI_0|/a_1 mean 0.0299 max 0.0308   sup|E-E0| mean 0.0259 max 0.0267
+  delta=-0.100  max|dI_0|/a_1 mean 0.1377 max 0.1399   sup|E-E0| mean 0.1194 max 0.1214
+  delta=-0.050  max|dI_0|/a_1 mean 0.1305 max 0.1417   sup|E-E0| mean 0.1132 max 0.1229
+  delta=+0.000  max|dI_0|/a_1 mean 0.1009 max 0.1032   sup|E-E0| mean 0.0875 max 0.0895
+  delta=+0.050  max|dI_0|/a_1 mean 0.1072 max 0.1122   sup|E-E0| mean 0.0930 max 0.0973
+  delta=+0.100  max|dI_0|/a_1 mean 0.1366 max 0.1390   sup|E-E0| mean 0.1185 max 0.1206
+  delta=+0.150  max|dI_0|/a_1 mean 0.1543 max 0.1654   sup|E-E0| mean 0.1339 max 0.1435
+  delta=+0.200  max|dI_0|/a_1 mean 0.0393 max 0.0413   sup|E-E0| mean 0.0341 max 0.0358
+  delta=+0.300  max|dI_0|/a_1 mean 0.0271 max 0.0272   sup|E-E0| mean 0.0235 max 0.0237
+  delta=+0.400  max|dI_0|/a_1 mean 0.0215 max 0.0221   sup|E-E0| mean 0.0186 max 0.0191
+  delta=+0.600  max|dI_0|/a_1 mean 0.0177 max 0.0178   sup|E-E0| mean 0.0153 max 0.0155
+  delta=+1.000  max|dI_0|/a_1 mean 0.0155 max 0.0162   sup|E-E0| mean 0.0134 max 0.0141
+# N=3 b=0 c=1 theta=0.01 lam0=1.5 (a_1=0.00674, I_0^res/a_0=0.168) T=40000 phases=4 max rel.err H 1.5e-10
+  delta=-0.600  max|dI_0|/a_1 mean 0.6164 max 0.7577   sup|E-E0| mean 0.5348 max 0.6573
+  delta=-0.300  max|dI_0|/a_1 mean 0.6106 max 0.7815   sup|E-E0| mean 0.5297 max 0.6779
+  delta=+0.000  max|dI_0|/a_1 mean 0.5757 max 0.8317   sup|E-E0| mean 0.4995 max 0.7215
+  delta=+0.300  max|dI_0|/a_1 mean 0.6663 max 0.8017   sup|E-E0| mean 0.5781 max 0.6955
+  delta=+0.600  max|dI_0|/a_1 mean 0.8044 max 0.9159   sup|E-E0| mean 0.6978 max 0.7946
+  delta=+1.000  max|dI_0|/a_1 mean 0.8747 max 1.2135   sup|E-E0| mean 0.7588 max 1.0527
+RESDONE

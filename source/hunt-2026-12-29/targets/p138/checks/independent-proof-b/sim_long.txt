@@ -1,0 +1,10 @@
+N=2 lam0=1.50 theta=0.010 T=5000 samples=16: mean sup(E(t)-E(0))=0.1543 max=0.6964 fraction>1: 0.000  (rel. mass drift 3.4e-05)
+N=2 lam0=2.00 theta=0.010 T=5000 samples=16: mean sup(E(t)-E(0))=0.0490 max=0.2100 fraction>1: 0.000  (rel. mass drift 3.1e-06)
+N=2 lam0=1.50 theta=0.010 T=20000 samples=16: mean sup(E(t)-E(0))=0.1543 max=0.6964 fraction>1: 0.000  (rel. mass drift 1.4e-04)
+N=2 lam0=2.00 theta=0.010 T=20000 samples=16: mean sup(E(t)-E(0))=0.0491 max=0.2100 fraction>1: 0.000  (rel. mass drift 1.2e-05)
+N=2 lam0=1.50 theta=0.010 T=100000 samples=16: mean sup(E(t)-E(0))=0.1544 max=0.6964 fraction>1: 0.000  (rel. mass drift 6.8e-04)
+N=2 lam0=2.00 theta=0.010 T=100000 samples=16: mean sup(E(t)-E(0))=0.0492 max=0.2100 fraction>1: 0.000  (rel. mass drift 6.2e-05)
+N=3 lam0=2.00 theta=0.010 T=2000 samples=16: mean sup(E(t)-E(0))=0.0562 max=0.1395 fraction>1: 0.000  (rel. mass drift 3.1e-07)
+N=3 lam0=2.00 theta=0.010 T=10000 samples=16: mean sup(E(t)-E(0))=0.0751 max=0.2904 fraction>1: 0.000  (rel. mass drift 1.5e-06)
+N=3 lam0=2.00 theta=0.010 T=40000 samples=16: mean sup(E(t)-E(0))=0.0764 max=0.3000 fraction>1: 0.000  (rel. mass drift 6.1e-06)
+done
