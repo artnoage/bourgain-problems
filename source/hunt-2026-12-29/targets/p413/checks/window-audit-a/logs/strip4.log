@@ -1,0 +1,76 @@
+eta'/(threshold thr/pi)= 0.05
+f/lambda= {0: 2.5, 1: 1.2, -1: 1.2} lambda= 40.0 eta*lambda^2= 0.047635577828081005 T= 800 W= 4  lambda r_omega= 2.993
+  target s/thr=-2.00  found s/thr= -2.007 res 8e-15  participation=    1.8  decay/index= 0.6892  Lyap= 0.6968  mass on chain=1.000
+  target s/thr=-2.00  found s/thr= -1.993 res 3e-14  participation=    1.8  decay/index= 0.6557  Lyap= 0.6897  mass on chain=1.000
+  target s/thr=-0.50: no eigenvalue found near
+  target s/thr=-0.10  found s/thr= -0.101 res 4e-14  participation=  493.1  decay/index=-0.0000  Lyap= 0.0003  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.097 res 3e-14  participation=  493.8  decay/index= 0.0000  Lyap= 0.0001  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.101 res 2e-14  participation=  431.3  decay/index=-0.0001  Lyap= 0.0005  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.098 res 3e-14  participation=  429.7  decay/index= 0.0000  Lyap= 0.0005  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.485 res 7e-08  participation=  385.5  decay/index= 0.0065  Lyap= 0.0008  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.485 res 9e-07  participation=  385.4  decay/index= 0.0005  Lyap= 0.0007  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.000 res 1e-14  participation=    1.6  decay/index= 0.7294  Lyap= 0.7159  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.001 res 9e-15  participation=    1.6  decay/index= 0.7267  Lyap= 0.7152  mass on chain=1.000
+eta'/(threshold thr/pi)= 0.5
+f/lambda= {0: 2.5, 1: 1.2, -1: 1.2} lambda= 40.0 eta*lambda^2= 0.47635577828081005 T= 800 W= 4  lambda r_omega= 2.993
+  target s/thr=-2.00  found s/thr= -2.001 res 2e-14  participation=    4.3  decay/index= 0.6571  Lyap= 0.6902  mass on chain=1.000
+  target s/thr=-2.00  found s/thr= -2.006 res 1e-14  participation=    3.5  decay/index= 0.6894  Lyap= 0.6919  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.475 res 8e-08  participation=    8.1  decay/index= 0.0356  Lyap= 0.0537  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.100 res 2e-14  participation=  250.8  decay/index= 0.0049  Lyap= 0.0139  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.100 res 6e-14  participation=  246.8  decay/index= 0.0002  Lyap= 0.0123  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.152 res 2e-14  participation=    7.9  decay/index= 0.2739  Lyap= 0.2536  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.152 res 2e-14  participation=    7.9  decay/index= 0.2882  Lyap= 0.2538  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.481 res 2e-14  participation=    3.2  decay/index= 0.4306  Lyap= 0.4340  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.421 res 2e-14  participation=    6.4  decay/index= 0.4095  Lyap= 0.3709  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  1.985 res 2e-14  participation=    2.0  decay/index= 0.8362  Lyap= 0.8717  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.016 res 9e-15  participation=    2.3  decay/index= 0.9375  Lyap= 0.8809  mass on chain=1.000
+eta'/(threshold thr/pi)= 1.5
+f/lambda= {0: 2.5, 1: 1.2, -1: 1.2} lambda= 40.0 eta*lambda^2= 1.42906733484243 T= 800 W= 4  lambda r_omega= 2.993
+  target s/thr=-2.00  found s/thr= -2.174 res 4e-07  participation=    4.0  decay/index= 0.0054  Lyap= 0.7434  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.500 res 3e-14  participation=    1.7  decay/index= 0.5949  Lyap= 0.5620  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.506 res 9e-14  participation=    1.6  decay/index= 0.5916  Lyap= 0.5605  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.104 res 4e-14  participation=    2.4  decay/index= 0.7716  Lyap= 0.7671  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.087 res 9e-15  participation=    2.3  decay/index= 0.7825  Lyap= 0.7753  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.118 res 9e-15  participation=    2.0  decay/index= 0.8753  Lyap= 0.8537  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.066 res 9e-15  participation=    2.0  decay/index= 0.8750  Lyap= 0.8367  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.511 res 1e-14  participation=    2.2  decay/index= 0.9696  Lyap= 0.9472  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.486 res 7e-15  participation=    2.2  decay/index= 0.9937  Lyap= 0.9427  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.003 res 2e-14  participation=    1.4  decay/index= 1.0375  Lyap= 0.9815  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  1.995 res 2e-15  participation=    1.4  decay/index= 1.0102  Lyap= 0.9829  mass on chain=1.000
+eta'/(threshold thr/pi)= 3.0
+f/lambda= {0: 2.5, 1: 1.2, -1: 1.2} lambda= 40.0 eta*lambda^2= 2.85813466968486 T= 800 W= 4  lambda r_omega= 2.993
+  target s/thr=-2.00  found s/thr= -1.968 res 2e-14  participation=    2.1  decay/index= 1.1899  Lyap= 1.0991  mass on chain=1.000
+  target s/thr=-2.00  found s/thr= -1.968 res 5e-15  participation=    2.1  decay/index= 1.1972  Lyap= 1.0989  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.495 res 3e-14  participation=    1.1  decay/index= 1.1800  Lyap= 1.1349  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.495 res 2e-14  participation=    1.5  decay/index= 1.1224  Lyap= 1.1349  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.100 res 2e-14  participation=    2.7  decay/index= 1.0996  Lyap= 1.0993  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.101 res 5e-14  participation=    1.2  decay/index= 1.0554  Lyap= 1.0993  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.172 res 3e-15  participation=    1.8  decay/index= 1.2967  Lyap= 1.2769  mass on chain=1.000
+  target s/thr= 0.10  found s/thr= -0.040 res 8e-15  participation=    2.4  decay/index= 1.0102  Lyap= 1.1297  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.546 res 1e-14  participation=    1.9  decay/index= 1.4104  Lyap= 1.3743  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.438 res 1e-14  participation=    1.9  decay/index= 1.3948  Lyap= 1.3517  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  1.981 res 7e-15  participation=    2.2  decay/index= 1.6562  Lyap= 1.5210  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.136 res 2e-14  participation=    2.1  decay/index= 1.6593  Lyap= 1.5262  mass on chain=1.000
+v=(cos2pi x+0.4cos6pi x)/1.4
+f/lambda= {0: 2.5, 1: 1.2, -1: 1.2} lambda= 40.0 eta*lambda^2= 0.0 T= 800 W= 4  lambda r_omega= 162.682
+  target s/thr=-2.00  found s/thr= -1.996 res 2e-14  participation=    1.1  decay/index= 4.7441  Lyap= 4.6197  mass on chain=1.000
+  target s/thr=-2.00  found s/thr= -2.016 res 2e-14  participation=    1.1  decay/index= 4.7564  Lyap= 4.6298  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.495 res 2e-14  participation=    2.0  decay/index= 3.3169  Lyap= 3.2364  mass on chain=1.000
+  target s/thr=-0.50  found s/thr= -0.507 res 2e-14  participation=    2.0  decay/index= 3.3356  Lyap= 3.2601  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.087 res 7e-15  participation=    2.7  decay/index= 1.6605  Lyap= 1.5613  mass on chain=1.000
+  target s/thr=-0.10  found s/thr= -0.087 res 2e-14  participation=    2.7  decay/index= 1.6547  Lyap= 1.5597  mass on chain=1.000
+  target s/thr=-0.03  found s/thr= -0.030 res 2e-14  participation=    2.6  decay/index= 0.6157  Lyap= 0.6161  mass on chain=1.000
+  target s/thr=-0.03  found s/thr= -0.030 res 2e-14  participation=    2.7  decay/index= 0.6142  Lyap= 0.6151  mass on chain=1.000
+  target s/thr=-0.01: no eigenvalue found near
+  target s/thr= 0.01  found s/thr=  0.006 res 1e-14  participation=    6.3  decay/index= 0.1134  Lyap= 0.1136  mass on chain=1.000
+  target s/thr= 0.03  found s/thr=  0.027 res 4e-14  participation=    2.4  decay/index= 0.2141  Lyap= 0.2111  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.099 res 2e-14  participation=    2.2  decay/index= 1.6117  Lyap= 1.5291  mass on chain=1.000
+  target s/thr= 0.10  found s/thr=  0.101 res 5e-15  participation=    2.3  decay/index= 1.6258  Lyap= 1.5439  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.487 res 3e-14  participation=    2.0  decay/index= 3.2908  Lyap= 3.1898  mass on chain=1.000
+  target s/thr= 0.50  found s/thr=  0.516 res 2e-14  participation=    2.0  decay/index= 3.3379  Lyap= 3.2475  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  2.004 res 1e-14  participation=    1.1  decay/index= 4.3093  Lyap= 4.6161  mass on chain=1.000
+  target s/thr= 2.00  found s/thr=  1.994 res 3e-15  participation=    1.1  decay/index= 4.3019  Lyap= 4.6108  mass on chain=1.000
+
+real	0m6.699s
+user	0m33.994s
+sys	0m0.162s

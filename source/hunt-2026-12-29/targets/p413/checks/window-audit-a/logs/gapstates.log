@@ -1,0 +1,7 @@
+lambda=10: 204 states found, 200 with participation>100; largest L among them: [(np.float64(4.858405), np.float64(192.4), np.float64(0.408)), (np.float64(4.858455), np.float64(192.2), np.float64(0.408)), (np.float64(4.858536), np.float64(191.9), np.float64(0.408)), (np.float64(4.85865), np.float64(185.0), np.float64(0.408)), (np.float64(4.858796), np.float64(189.8), np.float64(0.408)), (np.float64(4.858972), np.float64(187.9), np.float64(0.408))]
+lambda=40: 192 states found, 187 with participation>100; largest L among them: [(np.float64(5.037916), np.float64(150.7), np.float64(0.147)), (np.float64(5.037956), np.float64(150.3), np.float64(0.147)), (np.float64(5.038021), np.float64(149.6), np.float64(0.147)), (np.float64(5.038111), np.float64(133.8), np.float64(0.147)), (np.float64(5.038225), np.float64(143.5), np.float64(0.146)), (np.float64(5.038358), np.float64(137.2), np.float64(0.145))]
+lambda=160: 192 states found, 187 with participation>100; largest L among them: [(np.float64(5.050199), np.float64(147.7), np.float64(0.041)), (np.float64(5.050237), np.float64(147.3), np.float64(0.04)), (np.float64(5.050301), np.float64(146.5), np.float64(0.038)), (np.float64(5.05039), np.float64(129.9), np.float64(0.036)), (np.float64(5.050501), np.float64(139.9), np.float64(0.033)), (np.float64(5.050631), np.float64(133.2), np.float64(0.028))]
+
+real	0m51.869s
+user	1m20.257s
+sys	0m0.040s

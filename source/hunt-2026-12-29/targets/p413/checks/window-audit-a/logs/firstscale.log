@@ -1,0 +1,44 @@
+
+f/lambda (1.2, 2.5, 1.2) s 6.5 eta' 0.0  L=0.7755, gamma_*=min(1/20,L/8)=0.0500
+  H~^inf       M= 8 : -log(residual)/M  median 0.939  min 0.592 ;  log||g||/M max 0.344
+  H~^inf       M=14 : -log(residual)/M  median 0.862  min 0.727 ;  log||g||/M max 0.178
+  lambda=200   M= 8 : -log(residual)/M  median 0.889  min 0.721 ;  log||g||/M max 0.268
+  lambda=200   M=14 : -log(residual)/M  median 0.805  min 0.689 ;  log||g||/M max 0.177
+  lambda=30    M= 8 : -log(residual)/M  median 0.956  min 0.465 ;  log||g||/M max 0.235
+  lambda=30    M=14 : -log(residual)/M  median 0.842  min 0.690 ;  log||g||/M max 0.195
+
+f/lambda (0.2, 0.8, -0.3) s -3.0 eta' 0.0  L=0.4272, gamma_*=min(1/20,L/8)=0.0500
+  H~^inf       M= 8 : -log(residual)/M  median 0.644  min 0.302 ;  log||g||/M max 0.384
+  H~^inf       M=14 : -log(residual)/M  median 0.502  min 0.435 ;  log||g||/M max 0.198
+  lambda=200   M= 8 : -log(residual)/M  median 0.519  min 0.195 ;  log||g||/M max 0.478
+  lambda=200   M=14 : -log(residual)/M  median 0.452  min 0.342 ;  log||g||/M max 0.385
+  lambda=30    M= 8 : -log(residual)/M  median 0.585  min 0.363 ;  log||g||/M max 0.348
+  lambda=30    M=14 : -log(residual)/M  median 0.524  min 0.371 ;  log||g||/M max 0.241
+
+f/lambda (0.2, 0.8, -0.3) s 0.4 eta' 1.0  L=0.7220, gamma_*=min(1/20,L/8)=0.0500
+  H~^inf       M= 8 : -log(residual)/M  median 0.866  min 0.620 ;  log||g||/M max 0.135
+  H~^inf       M=14 : -log(residual)/M  median 0.808  min 0.344 ;  log||g||/M max 0.196
+  lambda=200   M= 8 : -log(residual)/M  median 0.855  min 0.581 ;  log||g||/M max 0.133
+  lambda=200   M=14 : -log(residual)/M  median 0.780  min 0.626 ;  log||g||/M max 0.129
+  lambda=30    M= 8 : -log(residual)/M  median 0.872  min 0.492 ;  log||g||/M max 0.144
+  lambda=30    M=14 : -log(residual)/M  median 0.733  min 0.545 ;  log||g||/M max 0.231
+
+f/lambda (1.0, 0.8, 1.1) s 1.5 eta' 0.0  L=1.0300, gamma_*=min(1/20,L/8)=0.0500
+  H~^inf       M= 8 : -log(residual)/M  median 0.950  min 0.872 ;  log||g||/M max 0.351
+  H~^inf       M=14 : -log(residual)/M  median 1.034  min 0.945 ;  log||g||/M max 0.193
+  lambda=200   M= 8 : -log(residual)/M  median 1.046  min 0.863 ;  log||g||/M max 0.336
+  lambda=200   M=14 : -log(residual)/M  median 1.048  min 0.937 ;  log||g||/M max 0.147
+  lambda=30    M= 8 : -log(residual)/M  median 1.106  min 0.802 ;  log||g||/M max 0.339
+  lambda=30    M=14 : -log(residual)/M  median 1.071  min 0.986 ;  log||g||/M max 0.211
+
+kind (I): s large
+  f (1.2, 2.5, 1.2) s 60.0 eta' 0.0 lambda 60.0  M= 8 : rate median 2.955  min 2.603 ;  log||g||/M max 0.132
+  f (1.2, 2.5, 1.2) s 60.0 eta' 0.0 lambda 60.0  M=14 : rate median 2.457  min 2.059 ;  log||g||/M max 0.516
+  f (0.2, 0.8, -0.3) s -60.0 eta' 0.0 lambda 60.0  M= 8 : rate median 3.150  min 2.442 ;  log||g||/M max 0.229
+  f (0.2, 0.8, -0.3) s -60.0 eta' 0.0 lambda 60.0  M=14 : rate median 2.548  min 2.514 ;  log||g||/M max 0.051
+  f (0.2, 0.8, -0.3) s 0.0 eta' 60.0 lambda 60.0  M= 8 : rate median 3.408  min 3.074 ;  log||g||/M max 0.219
+  f (0.2, 0.8, -0.3) s 0.0 eta' 60.0 lambda 60.0  M=14 : rate median 2.584  min 2.449 ;  log||g||/M max 0.147
+
+real	0m32.563s
+user	4m7.829s
+sys	0m0.121s

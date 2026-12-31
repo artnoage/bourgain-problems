@@ -1,0 +1,21 @@
+f/lambda {-1: 2.5, 0: 2.5, 1: 2.5}  q= 0.0 lambda= 60.0
+   target s=  0.03 found s=   0.0285 participation=    2.1 decay/index=  2.283 mass on line=0.975, on chain=1.000
+   target s=  0.10 found s=   0.1068 participation=    2.4 decay/index=  2.884 mass on line=0.902, on chain=1.000
+   target s=  0.30 found s=   0.3030 participation=    3.0 decay/index=  3.465 mass on line=0.718, on chain=1.000
+   target s=  1.00 found s=   1.0424 participation=    1.1 decay/index=  3.878 mass on line=0.028, on chain=1.000
+   target s=  3.00 found s=   1.0704 participation=    1.0 decay/index=  3.920 mass on line=0.002, on chain=1.000
+f/lambda {-1: 2.2, 0: 2.5, 1: 2.8}  q= 0.0 lambda= 60.0
+   target s=  0.03 found s=   0.0290 participation=    2.0 decay/index=  0.045 mass on line=0.978, on chain=1.000
+   target s=  0.10 found s=   0.1032 participation=    2.4 decay/index=  2.923 mass on line=0.910, on chain=1.000
+   target s=  0.30 found s=   0.2992 participation=    3.0 decay/index=  3.557 mass on line=0.715, on chain=1.000
+   target s=  1.00 found s=   0.9768 participation=    1.2 decay/index=  3.965 mass on line=0.081, on chain=1.000
+   target s=  3.00 found s=   1.0538 participation=    1.0 decay/index=  3.991 mass on line=0.014, on chain=1.000
+f/lambda {-1: 2.5, 0: 2.51, 1: 2.5}  q= -0.019999999999999574 lambda= 60.0
+   target s= -3.00 found s=  -2.8683 participation=    2.3 decay/index=  4.145 mass on line=0.917, on chain=1.000
+   target s= -1.00 found s=  -0.9984 participation=    2.1 decay/index=  3.183 mass on line=0.971, on chain=1.000
+   target s= -0.30 found s=  -0.3023 participation=    2.0 decay/index=  2.240 mass on line=0.991, on chain=1.000
+   target s= -0.03 found s=  -0.0300 participation=    3.8 decay/index=  0.252 mass on line=0.999, on chain=1.000
+
+real	0m2.541s
+user	0m19.368s
+sys	0m0.220s

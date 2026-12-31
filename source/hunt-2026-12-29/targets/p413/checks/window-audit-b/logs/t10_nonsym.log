@@ -1,0 +1,54 @@
+lam=20 f/lam={0: 2.6, 1: 0.3, -1: -0.4} L=600 q=-5.30 r_om=0.2852; zeros of d_+: False, of d_-: False; states 548
+   (E-f0)/r in [-0.10, 0.10): 142 states, PR median   395.4 max   600.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 207 states, PR median   281.4 max   381.3; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95): 133 states, PR median     4.3 max    24.3; exponent min 0.075 max 0.770; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.95, 1.05):  21 states, PR median     2.5 max     2.9; exponent min 0.773 max 0.845; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 1.05, 2.00):  45 states, PR median     2.2 max     3.9; exponent min 0.895 max 1.021; log|x| bound at the inner edge 0.049
+lam=20 f/lam={0: 0.8, 1: 0.2, -1: -1.5} L=600 q=-2.90 r_om=0.1561; zeros of d_+: True, of d_-: False; states 501
+   (E-f0)/r in [-4.00,-2.00):  10 states, PR median     2.1 max     3.1; exponent min 1.526 max 1.655; log|x| bound at the inner edge 0.693
+   (E-f0)/r in [-2.00,-1.05):  22 states, PR median     2.6 max     2.8; exponent min 0.991 max 1.494; log|x| bound at the inner edge 0.049
+   (E-f0)/r in [-1.05,-0.95):   2 states, PR median     2.8 max     2.8; exponent min 0.921 max 0.940; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.95,-0.50):  35 states, PR median     3.2 max     6.3; exponent min 0.451 max 0.895; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.50,-0.10):  82 states, PR median     7.5 max   269.8; exponent min 0.000 max 0.436; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.10, 0.10):  64 states, PR median   344.2 max   600.0; exponent min -0.000 max 0.113; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50):  89 states, PR median    31.1 max    98.0; exponent min 0.000 max 0.299; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95):  32 states, PR median     4.9 max     7.5; exponent min 0.365 max 0.435; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.95, 1.05):   6 states, PR median     5.6 max     6.3; exponent min 0.437 max 0.441; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 1.05, 2.00): 149 states, PR median     2.7 max     6.2; exponent min 0.349 max 0.851; log|x| bound at the inner edge 0.049
+   (E-f0)/r in [ 2.00, 4.00):  10 states, PR median     2.0 max     3.2; exponent min 0.910 max 1.184; log|x| bound at the inner edge 0.693
+lam=20 f/lam={0: 2.6, 1: 0.3, -1: -0.4} L=1200 q=-5.30 r_om=0.2852; zeros of d_+: False, of d_-: False; states 597
+   (E-f0)/r in [-0.10, 0.10): 284 states, PR median   790.5 max  1200.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 313 states, PR median   657.3 max   767.2; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+lam=20 f/lam={0: 0.8, 1: 0.2, -1: -1.5} L=1200 q=-2.90 r_om=0.1561; zeros of d_+: True, of d_-: False; states 504
+   (E-f0)/r in [-0.95,-0.50):  38 states, PR median     3.7 max     6.3; exponent min 0.451 max 0.650; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.50,-0.10): 153 states, PR median     6.6 max   374.7; exponent min 0.000 max 0.444; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.10, 0.10): 122 states, PR median   482.1 max  1200.0; exponent min -0.000 max 0.084; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 182 states, PR median    39.6 max   155.4; exponent min 0.000 max 0.309; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95):   9 states, PR median     4.2 max     4.6; exponent min 0.379 max 0.406; log|x| bound at the inner edge 0.000
+lam=40 f/lam={0: 2.6, 1: 0.3, -1: -0.4} L=600 q=-5.30 r_om=0.1426; zeros of d_+: False, of d_-: False; states 548
+   (E-f0)/r in [-0.10, 0.10): 142 states, PR median   395.4 max   600.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 207 states, PR median   280.7 max   380.9; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95): 129 states, PR median     4.3 max    22.7; exponent min 0.045 max 0.351; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.95, 1.05):  23 states, PR median     2.6 max     3.0; exponent min 0.773 max 0.885; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 1.05, 2.00):  47 states, PR median     2.2 max     3.8; exponent min 0.901 max 1.062; log|x| bound at the inner edge 0.049
+lam=40 f/lam={0: 0.8, 1: 0.2, -1: -1.5} L=600 q=-2.90 r_om=0.0780; zeros of d_+: True, of d_-: False; states 516
+   (E-f0)/r in [-4.00,-2.00):  16 states, PR median     2.1 max     3.2; exponent min 1.530 max 2.034; log|x| bound at the inner edge 0.693
+   (E-f0)/r in [-2.00,-1.05):  14 states, PR median     2.5 max     2.6; exponent min 1.013 max 1.436; log|x| bound at the inner edge 0.049
+   (E-f0)/r in [-1.05,-0.95):   2 states, PR median     2.7 max     2.7; exponent min 0.936 max 0.955; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.95,-0.50):  31 states, PR median     3.2 max     6.2; exponent min 0.451 max 0.904; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.50,-0.10):  85 states, PR median     7.4 max   324.4; exponent min 0.000 max 0.446; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.10, 0.10):  62 states, PR median   373.4 max   600.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50):  95 states, PR median    77.1 max   147.2; exponent min 0.000 max 0.142; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95):  34 states, PR median     4.7 max     6.3; exponent min 0.316 max 0.410; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 1.05, 2.00): 143 states, PR median     2.8 max     6.7; exponent min 0.325 max 0.865; log|x| bound at the inner edge 0.049
+   (E-f0)/r in [ 2.00, 4.00):  29 states, PR median     2.0 max     2.5; exponent min 0.906 max 1.822; log|x| bound at the inner edge 0.693
+lam=40 f/lam={0: 2.6, 1: 0.3, -1: -0.4} L=1200 q=-5.30 r_om=0.1426; zeros of d_+: False, of d_-: False; states 597
+   (E-f0)/r in [-0.10, 0.10): 284 states, PR median   790.4 max  1200.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 313 states, PR median   656.1 max   766.3; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+lam=40 f/lam={0: 0.8, 1: 0.2, -1: -1.5} L=1200 q=-2.90 r_om=0.0780; zeros of d_+: True, of d_-: False; states 540
+   (E-f0)/r in [-0.95,-0.50):  43 states, PR median     3.5 max     6.2; exponent min 0.451 max 0.726; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.50,-0.10): 167 states, PR median     6.6 max   605.7; exponent min 0.000 max 0.444; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [-0.10, 0.10): 125 states, PR median   656.7 max  1200.0; exponent min -0.000 max 0.000; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.10, 0.50): 189 states, PR median   109.1 max   303.4; exponent min 0.000 max 0.067; log|x| bound at the inner edge 0.000
+   (E-f0)/r in [ 0.50, 0.95):  16 states, PR median     5.0 max     5.1; exponent min 0.337 max 0.383; log|x| bound at the inner edge 0.000
+exit 0

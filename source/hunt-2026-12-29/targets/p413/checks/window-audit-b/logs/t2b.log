@@ -1,0 +1,44 @@
+L=500 W=3 lam=20 u=2.02  r_omega=0.21741  varkappa=4.3917  2/(varkappa-4)=5.105  s_max(|mu|)>=5.105
+  number of eigenvalues found: 415
+  [ 0.00, 0.30)  # 132  median PR     305.2 sites   median decay  -0.0002  mean log|mu|  -3.2012
+  [ 0.30, 0.60)  #  61  median PR     192.1 sites   median decay  -0.0000  mean log|mu|  -0.8606
+  [ 0.60, 0.80)  #  50  median PR     196.2 sites   median decay  -0.0002  mean log|mu|  -0.3793
+  [ 0.80, 0.90)  #  15  median PR     110.7 sites   median decay   0.0002  mean log|mu|  -0.1848
+  [ 0.90, 0.95)  #  14  median PR      96.5 sites   median decay   0.0021  mean log|mu|  -0.0633
+  [ 0.95, 1.00)  #  23  median PR      93.7 sites   median decay   0.0037  mean log|mu|  -0.0172
+  [ 1.00, 1.05)  #  19  median PR      33.0 sites   median decay   0.0215  mean log|mu|   0.0168
+  [ 1.05, 1.10)  #  14  median PR      12.3 sites   median decay   0.0605  mean log|mu|   0.0568
+  [ 1.10, 1.20)  #   2  median PR       2.2 sites   median decay   0.3591  mean log|mu|   0.1462
+  [ 1.40, 1.60)  #  23  median PR       4.3 sites   median decay   0.3638  mean log|mu|   0.4476
+  [ 1.60, 1.80)  #  36  median PR       2.9 sites   median decay   0.4770  mean log|mu|   0.5284
+  [ 1.80, 2.00)  #  26  median PR       2.8 sites   median decay   0.5764  mean log|mu|   0.6111
+L=1000 W=3 lam=20 u=2.02  r_omega=0.21741  varkappa=4.3917  2/(varkappa-4)=5.105  s_max(|mu|)>=5.105
+  number of eigenvalues found: 814
+  [ 0.00, 0.30)  # 249  median PR     590.8 sites   median decay  -0.0001  mean log|mu|  -3.1704
+  [ 0.30, 0.60)  # 123  median PR     390.3 sites   median decay  -0.0001  mean log|mu|  -0.8576
+  [ 0.60, 0.80)  #  99  median PR     389.6 sites   median decay  -0.0000  mean log|mu|  -0.3771
+  [ 0.80, 0.90)  #  30  median PR     212.5 sites   median decay   0.0008  mean log|mu|  -0.1852
+  [ 0.90, 0.95)  #  29  median PR     182.7 sites   median decay   0.0012  mean log|mu|  -0.0630
+  [ 0.95, 1.00)  #  47  median PR     194.6 sites   median decay   0.0030  mean log|mu|  -0.0161
+  [ 1.00, 1.05)  #  36  median PR      30.3 sites   median decay   0.0198  mean log|mu|   0.0174
+  [ 1.05, 1.10)  #  29  median PR      10.0 sites   median decay   0.0599  mean log|mu|   0.0567
+  [ 1.10, 1.20)  #   1  median PR       2.3 sites   median decay   0.4060  mean log|mu|   0.1788
+  [ 1.40, 1.60)  #  47  median PR       4.3 sites   median decay   0.4357  mean log|mu|   0.4473
+  [ 1.60, 1.80)  #  72  median PR       2.9 sites   median decay   0.5037  mean log|mu|   0.5291
+  [ 1.80, 2.00)  #  52  median PR       2.8 sites   median decay   0.5771  mean log|mu|   0.6116
+L=2000 W=3 lam=20 u=2.02  r_omega=0.21741  varkappa=4.3917  2/(varkappa-4)=5.105  s_max(|mu|)>=5.105
+  number of eigenvalues found: 1411
+  [ 0.00, 0.30)  # 342  median PR    1031.2 sites   median decay  -0.0001  mean log|mu|  -3.0085
+  [ 0.30, 0.60)  # 236  median PR     772.1 sites   median decay  -0.0001  mean log|mu|  -0.8536
+  [ 0.60, 0.80)  # 193  median PR     784.9 sites   median decay  -0.0001  mean log|mu|  -0.3793
+  [ 0.80, 0.90)  #  59  median PR     436.2 sites   median decay   0.0002  mean log|mu|  -0.1859
+  [ 0.90, 0.95)  #  58  median PR     376.8 sites   median decay   0.0007  mean log|mu|  -0.0633
+  [ 0.95, 1.00)  #  61  median PR     412.7 sites   median decay   0.0013  mean log|mu|  -0.0230
+  [ 1.00, 1.05)  #  60  median PR      28.1 sites   median decay   0.0229  mean log|mu|   0.0213
+  [ 1.05, 1.10)  #  58  median PR       9.8 sites   median decay   0.0616  mean log|mu|   0.0567
+  [ 1.10, 1.20)  #   1  median PR       2.3 sites   median decay   0.4060  mean log|mu|   0.1788
+  [ 1.20, 1.40)  #   1  median PR       2.2 sites   median decay   0.5328  mean log|mu|   0.3323
+  [ 1.40, 1.60)  #  94  median PR       4.3 sites   median decay   0.4370  mean log|mu|   0.4470
+  [ 1.60, 1.80)  # 146  median PR       2.9 sites   median decay   0.5064  mean log|mu|   0.5286
+  [ 1.80, 2.00)  # 102  median PR       2.8 sites   median decay   0.5776  mean log|mu|   0.6116
+exit 0

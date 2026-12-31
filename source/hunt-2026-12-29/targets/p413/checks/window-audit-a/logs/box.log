@@ -1,0 +1,29 @@
+u= 2.5 lambda=10, box 70 x 70 : lambda r_omega=5.756 ; eigenfunctions in window: 70 , with >50% on |n1-n2|<=1: 70
+   s/(lambda r) in (-0.1,0.1]:  17 eigenfunctions; std along the diagonal: median 20.21, max 25.62;  Lyapunov exponent of (27.1): min 0.000, median 0.001
+   s/(lambda r) in (0.1,0.5]:  26 eigenfunctions; std along the diagonal: median 20.04, max 20.63;  Lyapunov exponent of (27.1): min 0.000, median 0.000
+   s/(lambda r) in (0.5,0.9]:  27 eigenfunctions; std along the diagonal: median 19.16, max 21.23;  Lyapunov exponent of (27.1): min 0.000, median 0.222
+u= 3.0 lambda=10, box 70 x 70 : lambda r_omega=6.907 ; eigenfunctions in window: 70 , with >50% on |n1-n2|<=1: 70
+   s/(lambda r) in (-0.1,0.1]:  22 eigenfunctions; std along the diagonal: median 20.15, max 25.62;  Lyapunov exponent of (27.1): min 0.000, median 0.001
+   s/(lambda r) in (0.1,0.5]:  45 eigenfunctions; std along the diagonal: median 20.22, max 21.68;  Lyapunov exponent of (27.1): min 0.000, median 0.001
+   s/(lambda r) in (0.5,0.9]:   3 eigenfunctions; std along the diagonal: median 18.89, max 20.88;  Lyapunov exponent of (27.1): min 0.001, median 0.002
+u= 0.5 lambda=10, box 70 x 70 : lambda r_omega=1.151 ; eigenfunctions in window: 233 , with >50% on |n1-n2|<=1: 61
+   s/(lambda r) in (-6.0,-2.0]:   8 eigenfunctions; std along the diagonal: median 0.86, max 0.95;  Lyapunov exponent of (27.1): min 0.699, median 1.037
+   s/(lambda r) in (-2.0,-1.1]:  10 eigenfunctions; std along the diagonal: median 1.73, max 2.96;  Lyapunov exponent of (27.1): min 0.338, median 0.474
+   s/(lambda r) in (-1.1,-0.9]:   5 eigenfunctions; std along the diagonal: median 2.83, max 4.02;  Lyapunov exponent of (27.1): min 0.239, median 0.301
+   s/(lambda r) in (-0.9,-0.5]:  13 eigenfunctions; std along the diagonal: median 10.98, max 17.73;  Lyapunov exponent of (27.1): min 0.001, median 0.001
+   s/(lambda r) in (-0.5,-0.1]:   8 eigenfunctions; std along the diagonal: median 5.19, max 12.08;  Lyapunov exponent of (27.1): min 0.000, median 0.087
+   s/(lambda r) in (-0.1,0.1]:  12 eigenfunctions; std along the diagonal: median 12.99, max 23.61;  Lyapunov exponent of (27.1): min 0.000, median 0.001
+   s/(lambda r) in (2.0,6.0]:   5 eigenfunctions; std along the diagonal: median 0.51, max 0.51;  Lyapunov exponent of (27.1): min 1.911, median 1.916
+u= 1.0 lambda=10, box 70 x 70 : lambda r_omega=2.302 ; eigenfunctions in window: 360 , with >50% on |n1-n2|<=1: 73
+   s/(lambda r) in (-6.0,-2.0]:  11 eigenfunctions; std along the diagonal: median 0.66, max 1.42;  Lyapunov exponent of (27.1): min 0.780, median 1.155
+   s/(lambda r) in (-2.0,-1.1]:  16 eigenfunctions; std along the diagonal: median 1.77, max 7.04;  Lyapunov exponent of (27.1): min 0.168, median 0.289
+   s/(lambda r) in (-0.9,-0.5]:   1 eigenfunctions; std along the diagonal: median 1.01, max 1.01;  Lyapunov exponent of (27.1): min 0.395, median 0.395
+   s/(lambda r) in (-0.5,-0.1]:  10 eigenfunctions; std along the diagonal: median 13.28, max 18.90;  Lyapunov exponent of (27.1): min 0.000, median 0.001
+   s/(lambda r) in (-0.1,0.1]:   8 eigenfunctions; std along the diagonal: median 19.90, max 22.59;  Lyapunov exponent of (27.1): min 0.000, median 0.000
+   s/(lambda r) in (0.9,1.1]:  12 eigenfunctions; std along the diagonal: median 6.36, max 10.79;  Lyapunov exponent of (27.1): min 0.081, median 0.175
+   s/(lambda r) in (1.1,2.0]:   6 eigenfunctions; std along the diagonal: median 1.84, max 3.42;  Lyapunov exponent of (27.1): min 0.130, median 0.236
+   s/(lambda r) in (2.0,6.0]:   9 eigenfunctions; std along the diagonal: median 0.53, max 0.74;  Lyapunov exponent of (27.1): min 1.425, median 1.512
+
+real	0m18.357s
+user	1m8.024s
+sys	0m1.183s

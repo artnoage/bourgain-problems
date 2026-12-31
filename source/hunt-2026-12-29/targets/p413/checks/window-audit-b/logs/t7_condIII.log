@@ -1,0 +1,20 @@
+lam=10 f={-1: 0.8, 0: 0.8, 1: 0.8} om=0.6180  states 584, |s| max 0.12
+   |s|=lam|E-f(0)| in [0,0.001):  65 states, PR(n) median  291.0 max  999.9, weight on the line median 0.96
+   |s|=lam|E-f(0)| in [0.001,0.01): 236 states, PR(n) median   68.9 max  379.3, weight on the line median 0.97
+   |s|=lam|E-f(0)| in [0.01,0.03): 134 states, PR(n) median    7.5 max   27.6, weight on the line median 0.98
+   |s|=lam|E-f(0)| in [0.03,0.1): 131 states, PR(n) median    3.9 max    6.3, weight on the line median 0.97
+   |s|=lam|E-f(0)| in [0.1,0.3):  18 states, PR(n) median    3.9 max    6.0, weight on the line median 0.94
+lam=20 f={-1: 0.8, 0: 0.8, 1: 0.8} om=0.6180  states 624, |s| max 0.03
+   |s|=lam|E-f(0)| in [0,0.001): 129 states, PR(n) median  325.4 max  957.3, weight on the line median 0.99
+   |s|=lam|E-f(0)| in [0.001,0.01): 403 states, PR(n) median   76.0 max  357.6, weight on the line median 0.99
+   |s|=lam|E-f(0)| in [0.01,0.03):  88 states, PR(n) median    3.9 max    4.4, weight on the line median 0.99
+   |s|=lam|E-f(0)| in [0.03,0.1):   4 states, PR(n) median    3.8 max    3.8, weight on the line median 0.99
+lam=40 f={-1: 0.8, 0: 0.8, 1: 0.8} om=0.6180  states 634, |s| max 0.01
+   |s|=lam|E-f(0)| in [0,0.001): 450 states, PR(n) median  279.1 max  981.1, weight on the line median 1.00
+   |s|=lam|E-f(0)| in [0.001,0.01): 184 states, PR(n) median    4.2 max   25.1, weight on the line median 1.00
+lam=20 f={-1: 0.8, 0: 0.8, 1: 0.83} om=0.6180  states 560, |s| max 0.07
+   |s|=lam|E-f(0)| in [0,0.001):  65 states, PR(n) median   35.6 max 1000.0, weight on the line median 1.00
+   |s|=lam|E-f(0)| in [0.001,0.01): 131 states, PR(n) median   22.0 max  156.5, weight on the line median 1.00
+   |s|=lam|E-f(0)| in [0.01,0.03): 119 states, PR(n) median    4.0 max    8.7, weight on the line median 1.00
+   |s|=lam|E-f(0)| in [0.03,0.1): 245 states, PR(n) median    3.3 max    7.3, weight on the line median 0.99
+exit 0

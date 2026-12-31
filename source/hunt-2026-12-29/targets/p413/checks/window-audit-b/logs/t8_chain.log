@@ -1,0 +1,7 @@
+y=d K=30 s=3.00 eta'=0.00: log|A_K|/K ~ 0.624, residual l1 7.16e-08 = exp(-0.548 K), residual indices {-30..31} (n0-K=-30, n0+K+1=31), supp u in [-30,31], (27.18): |sin|=2.28e-01 >= 1.14e-01 True [-30, 31]
+y=d K=40 s=-2.00 eta'=1.50: log|A_K|/K ~ 1.716, residual l1 2.64e-30 = exp(-1.703 K), residual indices {-40..41} (n0-K=-40, n0+K+1=41), supp u in [-40,41], (27.18): |sin|=2.75e-01 >= 1.37e-01 True [-40, 41]
+y=p K=30 s=3.00 eta'=0.00: log|A_K|/K ~ 0.624, residual l1 3.57e-07 = exp(-0.495 K), residual indices {-30..31} (n0-K=-30, n0+K+1=31), supp u in [-30,31], (27.18): |sin|=2.28e-01 >= 1.14e-01 True [-30, 31]
+y=p K=40 s=-2.00 eta'=1.50: log|A_K|/K ~ 1.716, residual l1 6.32e-30 = exp(-1.681 K), residual indices {-40..41} (n0-K=-40, n0+K+1=41), supp u in [-40,41], (27.18): |sin|=2.75e-01 >= 1.37e-01 True [-40, 41]
+y=q K=30 s=3.00 eta'=0.00: log|A_K|/K ~ 0.624, residual l1 2.27e-07 = exp(-0.510 K), residual indices {-30..31} (n0-K=-30, n0+K+1=31), supp u in [-30,31], (27.18): |sin|=2.28e-01 >= 1.14e-01 True [-30, 31]
+y=q K=40 s=-2.00 eta'=1.50: log|A_K|/K ~ 1.716, residual l1 1.66e-29 = exp(-1.657 K), residual indices {-40..41} (n0-K=-40, n0+K+1=41), supp u in [-40,41], (27.18): |sin|=2.75e-01 >= 1.37e-01 True [-40, 41]
+exit 0

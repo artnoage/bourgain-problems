@@ -1,0 +1,7 @@
+b=2.02 kappa=4.3917: spec K_x from 4.98e-07 to s_+=25.6322; mu(s_+)=5.8948 >= 2/(kappa-4)=5.1054 : True
+     lam=20, full operator: lam(E-f(0)) of the 6 eigenvalues nearest to f(0)+s_+/lam: [18.481 18.484 18.484 18.486 18.487 18.488]   r_om*lam=4.348, |E-f(0)|/r_om: [4.25 4.25 4.25 4.25 4.25 4.25]
+b=2.1 kappa=4.7465: spec K_x from 4.51e-07 to s_+=15.1759; mu(s_+)=3.3572 >= 2/(kappa-4)=2.6792 : True
+     lam=20, full operator: lam(E-f(0)) of the 6 eigenvalues nearest to f(0)+s_+/lam: [13.308 13.309 13.309 13.31  13.31  13.311]   r_om*lam=4.520, |E-f(0)|/r_om: [2.94 2.94 2.94 2.94 2.94 2.94]
+b=3 kappa=9.6867: spec K_x from 2.30e-07 to s_+=3.7583; mu(s_+)=0.5820 >= 2/(kappa-4)=0.3517 : True
+     lam=20, full operator: lam(E-f(0)) of the 6 eigenvalues nearest to f(0)+s_+/lam: [3.741 3.741 3.741 3.741 3.741 3.741]   r_om*lam=6.458, |E-f(0)|/r_om: [0.58 0.58 0.58 0.58 0.58 0.58]
+exit 0

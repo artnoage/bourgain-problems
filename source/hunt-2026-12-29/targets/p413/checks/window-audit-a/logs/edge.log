@@ -1,0 +1,10 @@
+limit chain: s_max = 5.22089  s_max/(lambda r_omega)=0.9071
+lambda=   10  s_max=5.02132   difference=-0.19957   difference*lambda^2=-19.957
+lambda=   20  s_max=5.16705   difference=-0.05384   difference*lambda^2=-21.536
+lambda=   40  s_max=5.20714   difference=-0.01375   difference*lambda^2=-22.001
+lambda=   80  s_max=5.21742   difference=-0.00347   difference*lambda^2=-22.193
+lambda=  160  s_max=5.22001   difference=-0.00088   difference*lambda^2=-22.527
+
+real	0m12.400s
+user	0m13.902s
+sys	0m0.060s
