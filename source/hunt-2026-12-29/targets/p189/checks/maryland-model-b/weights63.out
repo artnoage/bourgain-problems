@@ -1,0 +1,6 @@
+g1=1.873 C1=1.000 C2=4.41 4/g1=2.14
+R=   3: sup over q of the two norms = 1.017417;  1+C2/(2R) = 1.7348; 1+C2/R = 2.4696;  ok=True
+R=  20: sup over q of the two norms = 1.002583;  1+C2/(2R) = 1.1102; 1+C2/R = 1.2204;  ok=True
+R=  50: sup over q of the two norms = 1.001033;  1+C2/(2R) = 1.0441; 1+C2/R = 1.0882;  ok=True
+R= 200: sup over q of the two norms = 1.000258;  1+C2/(2R) = 1.0110; 1+C2/R = 1.0220;  ok=True
+weights of 6.1, (W2) with e^{|x-y|/R} and (W3): violations in 200 random trials: 0

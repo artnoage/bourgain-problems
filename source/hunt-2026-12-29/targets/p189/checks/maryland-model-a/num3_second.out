@@ -1,0 +1,65 @@
+g=1 e=1 two far points             N=2 sigma=       2.0  A:  0.3333  B:  0.004983  C:  0.2477  OK
+g=1 e=1 third diff 1e-3            N=4 sigma=  6.697e-6  A: 0.03704  B: 0.0001426  C: 0.05361  OK
+g=1 e=1 fifth diff 1e-3            N=6 sigma=   3.06e-8  A:0.004115  B:  7.946e-7  C: 0.04232  OK
+g=1 e=1 two clusters 1e-3          N=5 sigma=   0.02518  A: 0.08318  B:  3.481e-6  C: 0.07771  OK
+g=1 e=1 third diff 1e-9            N=4 sigma= 6.697e-24  A: 0.03704  B: 0.0001426  C: 0.05356  OK
+g=1 e=1 fifth diff 1e-9            N=6 sigma=  3.06e-38  A:0.004115  B:   7.96e-7  C: 0.04216  OK
+g=1 e=1 two clusters 1e-9          N=5 sigma=  2.513e-8  A: 0.08333  B:  3.488e-6  C: 0.07761  OK
+g=1 e=1 random                     N=6 sigma=      8.02  A:  0.7482  B:  2.108e-7  C:  0.2333  OK
+g=1 e=1 random                     N=4 sigma=     6.956  A:   0.228  B:  4.197e-5  C:  0.2163  OK
+g=1 e=1 random                     N=4 sigma=     7.628  A:  0.1938  B:  3.134e-5  C:   0.239  OK
+g=0.7 e=3 two far points           N=2 sigma=       2.0  A:  0.3333  B: 0.0004075  C: 0.06037  OK
+g=0.7 e=3 third diff 1e-3          N=4 sigma=  6.697e-6  A: 0.03704  B:   5.58e-5  C:  0.0132  OK
+g=0.7 e=3 fifth diff 1e-3          N=6 sigma=   3.06e-8  A:0.004115  B:  3.646e-7  C:0.008166  OK
+g=0.7 e=3 two clusters 1e-3        N=5 sigma=   0.02518  A: 0.08318  B:  2.163e-8  C: 0.01974  OK
+g=0.7 e=3 third diff 1e-9          N=4 sigma= 6.697e-24  A: 0.03704  B:  5.621e-5  C: 0.01299  OK
+g=0.7 e=3 fifth diff 1e-9          N=6 sigma=  3.06e-38  A:0.004115  B:  3.765e-7  C:0.007444  OK
+g=0.7 e=3 two clusters 1e-9        N=5 sigma=  2.513e-8  A: 0.08333  B:   2.17e-8  C: 0.01866  OK
+g=0.7 e=3 random                   N=5 sigma=       8.0  A:     1.0  B:  4.478e-9  C: 0.07434  OK
+g=0.7 e=3 random                   N=6 sigma=     6.025  A:  0.8299  B: 1.105e-10  C: 0.05714  OK
+g=0.7 e=3 random                   N=3 sigma=     3.237  A:  0.3333  B:  1.827e-5  C: 0.05985  OK
+g=2 e=0.3 two far points           N=2 sigma=       2.0  A:  0.3333  B:   0.01424  C:  0.7645  OK
+g=2 e=0.3 third diff 1e-3          N=4 sigma=  6.697e-6  A: 0.03704  B:  6.847e-5  C:  0.2128  OK
+g=2 e=0.3 fifth diff 1e-3          N=6 sigma=   3.06e-8  A:0.004115  B:  1.902e-7  C:  0.1674  OK
+g=2 e=0.3 two clusters 1e-3        N=5 sigma=   0.02518  A: 0.08318  B:  5.542e-5  C:  0.3259  OK
+g=2 e=0.3 third diff 1e-9          N=4 sigma= 6.697e-24  A: 0.03704  B:  6.847e-5  C:  0.2127  OK
+g=2 e=0.3 fifth diff 1e-9          N=6 sigma=  3.06e-38  A:0.004115  B:  1.902e-7  C:  0.1674  OK
+g=2 e=0.3 two clusters 1e-9        N=5 sigma=  2.513e-8  A: 0.08333  B:  5.553e-5  C:  0.3259  OK
+g=2 e=0.3 random                   N=7 sigma=     7.337  A:  0.8178  B:  3.188e-5  C:  0.5241  OK
+g=2 e=0.3 random                   N=2 sigma=       3.0  A:     1.0  B:   0.04803  C:   0.509  OK
+g=2 e=0.3 random                   N=2 sigma=     2.872  A:  0.3333  B:   0.01715  C:  0.5205  OK
+g=0.2 e=5 two far points           N=2 sigma=       2.0  A:  0.3333  B:  1.152e-5  C: 0.01036  OK
+g=0.2 e=5 third diff 1e-3          N=4 sigma=  6.697e-6  A: 0.03704  B:  7.533e-6  C:0.0002973  OK
+g=0.2 e=5 fifth diff 1e-3          N=6 sigma=   3.06e-8  A:0.004115  B:  2.878e-8  C:2.109e-5  OK
+g=0.2 e=5 two clusters 1e-3        N=5 sigma=   0.02518  A: 0.08318  B: 1.801e-11  C:0.002093  OK
+g=0.2 e=5 third diff 1e-9          N=4 sigma= 6.697e-24  A: 0.03704  B:  9.456e-6  C:0.0001445  OK
+g=0.2 e=5 fifth diff 1e-9          N=6 sigma=  3.06e-38  A:0.004115  B:  6.647e-8  C:2.511e-6  OK
+g=0.2 e=5 two clusters 1e-9        N=5 sigma=  2.513e-8  A: 0.08333  B: 1.899e-11  C:0.002418  OK
+g=0.2 e=5 random                   N=2 sigma=     1.039  A:  0.3418  B:  2.941e-5  C: 0.01019  OK
+g=0.2 e=5 random                   N=6 sigma=       9.0  A:     1.0  B:  1.62e-15  C: 0.01565  OK
+g=0.2 e=5 random                   N=6 sigma=     7.533  A:  0.7965  B: 2.704e-15  C: 0.01701  OK
+ALL OK
+
+D: components of {|F_k| <= kappa} on the circle (g=1, e=1)
+  second difference, distance 1e-6     kappa=1e-20: components=3 (boundary points 6), total length=1.276e-9
+  second difference, distance 1e-6     kappa=1e-30: components=3 (boundary points 6), total length=1.276e-19
+  second difference, distance 1e-6     kappa=1e-40: components=3 (boundary points 6), total length=1.276e-29
+  third difference, distance 1e-6      kappa=1e-20: components=2 (boundary points 4), total length=6.43e-5
+  third difference, distance 1e-6      kappa=1e-30: components=2 (boundary points 4), total length=6.43e-15
+  third difference, distance 1e-6      kappa=1e-40: components=2 (boundary points 4), total length=6.43e-25
+  1,-1 and 1,-1 at distance .37        kappa=1e-20: components=2 (boundary points 4), total length=7.922e-15
+  1,-1 and 1,-1 at distance .37        kappa=1e-30: components=2 (boundary points 4), total length=7.922e-25
+  1,-1 and 1,-1 at distance .37        kappa=1e-40: components=2 (boundary points 4), total length=7.922e-35
+  5 generic points                     kappa=1e-20: components=1 (boundary points 2), total length=2.792e-22
+  5 generic points                     kappa=1e-30: components=1 (boundary points 2), total length=2.792e-32
+  5 generic points                     kappa=1e-40: components=1 (boundary points 2), total length=2.792e-42
+
+E: G(z) = tanh(pi z/(4 delta))^n: |G|<=1 for |Im z|<delta, |G(i delta/2)| = tan(pi/8)^n = a_0,
+   length of {|G|<=kappa} = (8 delta/pi) artanh(kappa^(1/n)), so kappa^(c/log(1/a_0)) with c = log cot(pi/8) is attained
+   n=4: length/(8 delta/pi) = 0.005051,  kappa^(log cot(pi/8)/log(1/a_0)) = 0.005051
+   n=16: length/(8 delta/pi) = 0.005051,  kappa^(log cot(pi/8)/log(1/a_0)) = 0.005051
+   n=64: length/(8 delta/pi) = 0.005051,  kappa^(log cot(pi/8)/log(1/a_0)) = 0.005051
+
+real	1m55.363s
+user	1m55.227s
+sys	0m0.049s

@@ -1,0 +1,24 @@
+D=1 g=1.0 eps=1.0 theta=0.0:  max relative residual of H u = E_y u: 7.0e-15,  max|Im psi_E| 5.6e-16,  sum_y |phi_y(0)|^2 over |y|<=12: 0.9999974656
+D=1 g=1.0 eps=1.0 theta=0.1234:  max relative residual of H u = E_y u: 1.9e-14,  max|Im psi_E| 5.9e-16,  sum_y |phi_y(0)|^2 over |y|<=12: 0.9999990782
+     E=     10.0: v_E(0)=0.984928-0.100502j  max_(x!=0)|v_E(x)|=1.03e-01
+     E=    100.0: v_E(0)=0.999850-0.010001j  max_(x!=0)|v_E(x)|=1.00e-02
+     E=   1000.0: v_E(0)=0.999998-0.001000j  max_(x!=0)|v_E(x)|=1.00e-03
+     E=  10000.0: v_E(0)=1.000000-0.000100j  max_(x!=0)|v_E(x)|=1.00e-04
+     E= -10000.0: v_E(0)=-1.000000-0.000100j  max_(x!=0)|v_E(x)|=1.00e-04
+D=1 g=0.7 eps=-1.5 theta=0.0:  max relative residual of H u = E_y u: 1.6e-14,  max|Im psi_E| 7.5e-16,  sum_y |phi_y(0)|^2 over |y|<=12: 0.9997064865
+D=1 g=0.7 eps=-1.5 theta=0.1234:  max relative residual of H u = E_y u: 4.2e-14,  max|Im psi_E| 8.3e-16,  sum_y |phi_y(0)|^2 over |y|<=12: 0.9994748594
+     E=     10.0: v_E(0)=0.974323-0.071477j  max_(x!=0)|v_E(x)|=1.52e-01
+     E=    100.0: v_E(0)=0.999750-0.007001j  max_(x!=0)|v_E(x)|=1.50e-02
+     E=   1000.0: v_E(0)=0.999998-0.000700j  max_(x!=0)|v_E(x)|=1.50e-03
+     E=  10000.0: v_E(0)=1.000000-0.000070j  max_(x!=0)|v_E(x)|=1.50e-04
+     E= -10000.0: v_E(0)=-1.000000-0.000070j  max_(x!=0)|v_E(x)|=1.50e-04
+D=2 g=1.0 eps=0.8 theta=0.0:  max relative residual of H u = E_y u: 2.4e-14,  max|Im psi_E| 1.5e-15,  sum_y |phi_y(0)|^2 over |y|<=3: 0.4049807445
+D=2 g=1.0 eps=0.8 theta=0.1234:  max relative residual of H u = E_y u: 6.8e-14,  max|Im psi_E| 1.7e-15,  sum_y |phi_y(0)|^2 over |y|<=3: 0.4632500639
+     E=     10.0: v_E(0)=0.981234-0.100760j  max_(x!=0)|v_E(x)|=8.77e-02
+     E=    100.0: v_E(0)=0.999822-0.010001j  max_(x!=0)|v_E(x)|=8.07e-03
+     E=   1000.0: v_E(0)=0.999998-0.001000j  max_(x!=0)|v_E(x)|=8.01e-04
+     E=  10000.0: v_E(0)=1.000000-0.000100j  max_(x!=0)|v_E(x)|=8.00e-05
+     E= -10000.0: v_E(0)=-1.000000-0.000100j  max_(x!=0)|v_E(x)|=8.00e-05
+completeness, D=2, g=1, eps=0.8: sum over |y|<=Y of |phi_y(0)|^2
+  theta 0.0 [(3, np.float64(0.404980745)), (6, np.float64(0.770028736)), (12, np.float64(0.955421812)), (18, np.float64(0.996011342)), (24, np.float64(0.999864605))]
+  theta 0.1234 [(3, np.float64(0.463250064)), (6, np.float64(0.860455465)), (12, np.float64(0.987191707)), (18, np.float64(0.999483749)), (24, np.float64(0.999985377))]

@@ -1,0 +1,22 @@
+oddness on the real line: 7.964886979117156e-16
+n=0: h_n^- - h_n^+ = 0.00000000-1.99999997j   (expected -2j)
+n=1: h_n^- - h_n^+ = 0.00000000-1.99999997j   (expected -2j)
+n=2: h_n^- - h_n^+ = 0.00000000-1.99999997j   (expected -2j)
+n=5: h_n^- - h_n^+ = 0.00000000-1.99999997j   (expected -2j)
+N=5 k=[-1, 1, -1, -1, -2] sup_delta/sigma=0.267  sup_(delta/2)/sigma=0.253 >= 1.6e-07  OK
+N=4 k=[-1, 1, 1, -2] sup_delta/sigma=0.993  sup_(delta/2)/sigma=0.957 >= 3.72e-06  OK
+N=4 k=[2, -1, 2, -2] sup_delta/sigma=0.369  sup_(delta/2)/sigma=0.344 >= 3.72e-06  OK
+N=2 k=[-1, -2] sup_delta/sigma=1.03  sup_(delta/2)/sigma=0.974 >= 0.00202  OK
+N=5 k=[1, -1, -1, -2, 1] sup_delta/sigma=0.46  sup_(delta/2)/sigma=0.437 >= 1.6e-07  OK
+N=4 k=[-1, 1, -1, 1] sup_delta/sigma=0.906  sup_(delta/2)/sigma=0.882 >= 3.72e-06  OK
+N=4 k=[2, 2, -1, 2] sup_delta/sigma=0.689  sup_(delta/2)/sigma=0.664 >= 3.72e-06  OK
+N=5 k=[-1, -2, -2, 1, 2] sup_delta/sigma=0.411  sup_(delta/2)/sigma=0.382 >= 1.6e-07  OK
+N=3 k=[-1, -1, -2] sup_delta/sigma=0.805  sup_(delta/2)/sigma=0.766 >= 8.68e-05  OK
+N=4 k=[-1, 1, 2, 2] sup_delta/sigma=0.732  sup_(delta/2)/sigma=0.686 >= 3.72e-06  OK
+N=3 k=[2, 2, 1] sup_delta/sigma=0.695  sup_(delta/2)/sigma=0.667 >= 8.68e-05  OK
+N=5 k=[-1, -2, -2, -1, -2] sup_delta/sigma=0.282  sup_(delta/2)/sigma=0.263 >= 1.6e-07  OK
+ALL OK
+
+real	0m19.151s
+user	0m19.811s
+sys	0m0.088s

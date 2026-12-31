@@ -1,0 +1,15 @@
+D1 eps=1: D=1 box=601^1 eps=1.0 g=1.0 theta=0.1234: max rel. eigenvalue error 8.03e-14; largest |phi_y(x)| for |x-y|>=30: 1.15e-07; max|E_y| 115
+D1 eps=3 (large hopping): D=1 box=1201^1 eps=3.0 g=0.7 theta=0.377: max rel. eigenvalue error 9.04e-13; largest |phi_y(x)| for |x-y|>=30: 1.23e-02; max|E_y| 138
+D1 theta=0: D=1 box=601^1 eps=1.0 g=1.0 theta=0.0: max rel. eigenvalue error 1.83e-13; largest |phi_y(x)| for |x-y|>=30: 1.13e-07; max|E_y| 48.4
+D1 eps=-1: D=1 box=601^1 eps=-1.0 g=1.0 theta=0.1234: max rel. eigenvalue error 8.03e-14; largest |phi_y(x)| for |x-y|>=30: 1.15e-07; max|E_y| 115
+D1 near pole at x=0: D=1 box=601^1 eps=1.0 g=1.0 theta=0.5000001: max rel. eigenvalue error 9.26e-10; largest |phi_y(x)| for |x-y|>=30: 1.15e-07; max|E_y| 3.18e+06
+D2 eps=0.4: D=2 box=41^2 eps=0.4 g=1.0 theta=0.21: max rel. eigenvalue error 4.40e-10; largest |phi_y(x)| for |x-y|>=3: 6.45e-02; max|E_y| 365
+D2 eps=0.8 theta=0: D=2 box=45^2 eps=0.8 g=1.5 theta=0.0: max rel. eigenvalue error 1.44e-08; largest |phi_y(x)| for |x-y|>=3: 2.08e-01; max|E_y| 45.1
+
+excluded phase, Dirichlet at x0
+g=1.0 eps=1.0 x0=0: max rel. error over y != x0, |y|<=60: 9.83e-14
+g=0.7 eps=2.0 x0=5: max rel. error over y != x0, |y|<=60: 1.15e-13
+
+real	0m2.615s
+user	0m12.406s
+sys	0m0.227s
