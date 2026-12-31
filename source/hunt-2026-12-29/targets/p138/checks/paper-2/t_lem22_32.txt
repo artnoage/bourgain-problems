@@ -1,0 +1,10 @@
+K(u;m(u))=P(u): 3.469446951953614e-18
+Lemma 2.2: max|u(T)-exp(-i theta_*)w(T)| = 7.963344393343706e-11  theta_*(T)= -0.4664391823755847
+Lemma 3.2(a): cases 86920 violations 0
+Lemma 3.2(b)/(b') e=1: tested 287651 violations 0, min |D|/w1 = 1.993
+Lemma 3.2(b)/(b') e=2: tested 575103 violations 0, min |D|/w1 = 9.000
+Lemma 3.2(b)/(b') e=3: tested 862567 violations 0, min |D|/w1 = 9.000
+(a') e=2: min |D|/w1 = 2.000 >= c_e = 0.1250
+(a') e=3: min |D|/w1 = 2.000 >= c_e = 0.1250
+(a') e=4: min |D|/w1 = 2.000 >= c_e = 0.0312
+examples with |k|=6, D=0: [((-5, -2, -2), (-4, -4, -1)), ((-5, -1, 0), (-4, -3, 1)), ((-5, 0, 2), (-4, -2, 3)), ((-5, 0, 3), (-3, -3, 4)), ((-5, 1, 1), (-3, -3, 3))] 24

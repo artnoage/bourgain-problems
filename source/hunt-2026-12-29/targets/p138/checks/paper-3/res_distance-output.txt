@@ -1,0 +1,17 @@
+pairs of triples with the same sum and the same sum of squares: 4
+different vectors k up to the sign: 4
+eps=1e-3: samples with prediction < 0.1 eps^(1/2): 129; measured/predicted: min 0.58, median 0.99, max 1.64
+          measured > eps^(1/2): 43; the prediction is > 0.5 eps^(1/2) for 43 of them
+eps=1e-4: samples with prediction < 0.1 eps^(1/2): 259; measured/predicted: min 0.54, median 0.97, max 1.74
+          measured > eps^(1/2): 14; the prediction is > 0.5 eps^(1/2) for 14 of them
+eps=1e-5: samples with prediction < 0.1 eps^(1/2): 352; measured/predicted: min 0.53, median 0.96, max 1.74
+          measured > eps^(1/2): 2; the prediction is > 0.5 eps^(1/2) for 2 of them
+eps=1e-6: samples with prediction < 0.1 eps^(1/2): 383; measured/predicted: min 0.53, median 0.95, max 1.73
+          measured > eps^(1/2): 2; the prediction is > 0.5 eps^(1/2) for 2 of them
+the six samples with the largest prediction (seed, prediction/eps, k.I(0), k for the modes -3..3):
+    60     10551.8  +9.46e-05  (0, 0, 1, -2, 0, 2, -1)
+   265      3291.0  +2.75e-03  (0, 1, -2, 0, 2, -1, 0)
+   142       371.1  +2.48e-02  (0, 1, -2, 0, 2, -1, 0)
+   299       284.1  -1.25e-02  (1, -2, 0, 2, -1, 0, 0)
+   102       272.9  -6.27e-02  (1, -1, -1, 0, 1, 1, -1)
+    99       264.3  +4.59e-03  (1, -1, -1, 0, 1, 1, -1)

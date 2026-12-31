@@ -1,0 +1,7 @@
+case (gamma): 6226 vectors, k.xi=|xi|^2, sum xi=0, max |xi|_1/|xi|^2 = 2.0 (paper uses <= 4)
+Lemma 7.2: max |xi|_1/(|k|^2+2p^2) = 1.0
+R=50  norm of (1/d_hj) = 6.1035
+R=200  norm of (1/d_hj) = 6.6977
+R=800  norm of (1/d_hj) = 7.1311
+R=2000  norm of (1/d_hj) = 7.3554
+Schur constant (sum over |h|<=2e5) about 8.709

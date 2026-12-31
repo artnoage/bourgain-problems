@@ -1,0 +1,21 @@
+Numerical experiments (evidence only, no part of a proof).  Report of an AI agent (Grok Bot using Grok Build). No human has checked it.
+
+1. resonant_model.c: resonant terms of order 4 and 6 for f(y)=y+f2 y^2, scaled, eps=f2*A, random Gaussian data
+   w_j(0)=g_j<j>^(-M-1/2), integration time 500 eps^(-1/2).  Oscillation = max_{j,t} | |w_j(t)|/|w_j(0)| - 1 |.
+2. nls.c: Galerkin system with |n|<=N, data uniform in the annuli a_n/2<=|u_n|^2<=a_n, a_n=A<n>^(-M), integration time 6.3 A^(-3/2).
+   Oscillation = max_{n,t} | |u_n(t)|^2/|u_n(0)|^2 - 1 |.
+
+N3M2 eps=1e-2 n=400 median=4.737e-02=4.74 eps, 90%-quantile 2.96e-01, max 4.89e+00, fraction > c eps^(1/2): c=1 0.3100, c=3 0.0975, c=10 0.0175
+N3M2 eps=1e-3 n=400 median=4.971e-03=4.97 eps, 90%-quantile 3.43e-02, max 2.60e-01, fraction > c eps^(1/2): c=1 0.1075, c=3 0.0300, c=10 0.0000
+N3M2 eps=1e-4 n=400 median=5.015e-04=5.01 eps, 90%-quantile 3.57e-03, max 6.61e-02, fraction > c eps^(1/2): c=1 0.0350, c=3 0.0075, c=10 0.0000
+N3M2 eps=1e-5 n=400 median=5.013e-05=5.01 eps, 90%-quantile 3.58e-04, max 3.31e-02, fraction > c eps^(1/2): c=1 0.0050, c=3 0.0050, c=10 0.0025
+N3M2 eps=1e-6 n=400 median=5.013e-06=5.01 eps, 90%-quantile 3.58e-05, max 9.71e-03, fraction > c eps^(1/2): c=1 0.0050, c=3 0.0050, c=10 0.0000
+N4M1 eps=1e-2 n=400 median=1.490e-01=14.90 eps, 90%-quantile 8.06e-01, max 1.52e+01, fraction > c eps^(1/2): c=1 0.6100, c=3 0.2900, c=10 0.0500
+N4M1 eps=1e-3 n=400 median=1.514e-02=15.14 eps, 90%-quantile 7.40e-02, max 7.78e-01, fraction > c eps^(1/2): c=1 0.3000, c=3 0.0750, c=10 0.0150
+N4M1 eps=1e-4 n=400 median=1.539e-03=15.39 eps, 90%-quantile 8.02e-03, max 8.73e-02, fraction > c eps^(1/2): c=1 0.0875, c=3 0.0225, c=10 0.0000
+N4M1 eps=1e-5 n=400 median=1.543e-04=15.43 eps, 90%-quantile 9.02e-04, max 1.17e-02, fraction > c eps^(1/2): c=1 0.0250, c=3 0.0025, c=10 0.0000
+N4M1 eps=1e-6: only 27 of 400 samples finished, not used
+Galerkin N=3 M=2 f=y+3y^2 A=4e-3 n=200 median=0.6096=9.64 A^(1/2), 90%-quantile 0.9283, max 1.466, fraction > 5A^(1/2) 0.920, > 10A^(1/2) 0.470
+Galerkin N=3 M=2 f=y+3y^2 A=1e-3 n=200 median=0.2494=7.89 A^(1/2), 90%-quantile 0.5563, max 1.163, fraction > 5A^(1/2) 0.665, > 10A^(1/2) 0.415
+Galerkin N=3 M=2 f=y+3y^2 A=2.5e-4 n=200 median=0.0636=4.02 A^(1/2), 90%-quantile 0.2150, max 0.548, fraction > 5A^(1/2) 0.450, > 10A^(1/2) 0.215
+Galerkin A=6.25e-5: only 20 of 80 samples finished, not used

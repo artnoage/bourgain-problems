@@ -1,0 +1,8 @@
+Lemma 15.1: exact cases 717060  largest quotient to the bound 0.1875 ([(-1, 1), (-1, 1), (-2, -1), (0, -1)], 2)
+Lemma 15.1, increasing slope: cases 283033  largest quotient 0.18023108123767803
+(14.8), y=x alpha 0.5 : log c = 10^0,...,10^12: 15 17.4 -88.4 -1.65e+03 -1.89e+04 -1.96e+05 -1.99e+06 -2e+07 -2e+08 -2e+09 -2e+10 -2e+11 -2e+12 | tends to -infinity (bounded)
+(14.8), y=x alpha 0.9 : log c = 10^0,...,10^12: 21.9 78.7 508 3.57e+03 2.42e+04 1.51e+05 7.86e+05 2.13e+06 -2.42e+07 -6.04e+08 -8.91e+09 -1.12e+11 -1.3e+12 | tends to -infinity (bounded)
+(14.8), y=x alpha 1.0 : log c = 10^0,...,10^12: 24 106 924 9.11e+03 9.09e+04 9.09e+05 9.09e+06 9.09e+07 9.09e+08 9.09e+09 9.09e+10 9.09e+11 9.09e+12 | tends to +infinity (unbounded)
+Lemma 14.3, n=3c, o1=o2=c alpha 0.5 : log c = 10^0,...,10^12: 12 9.87 -111 -1.72e+03 -1.91e+04 -1.97e+05 -1.99e+06 -2e+07 -2e+08 -2e+09 -2e+10 -2e+11 -2e+12 | tends to -infinity (bounded)
+Lemma 14.3, n=3c, o1=o2=c alpha 0.9 : log c = 10^0,...,10^12: 18.4 59.5 362 2.41e+03 1.5e+04 7.79e+04 2.08e+05 -2.46e+06 -6.07e+07 -8.94e+08 -1.12e+10 -1.3e+11 -1.45e+12 | tends to -infinity (bounded)
+Lemma 14.3, n=3c, o1=o2=c alpha 1.0 : log c = 10^0,...,10^12: 20.4 81.5 693 6.8e+03 6.79e+04 6.79e+05 6.79e+06 6.79e+07 6.79e+08 6.79e+09 6.79e+10 6.79e+11 6.79e+12 | tends to +infinity (unbounded)
