@@ -1,0 +1,30 @@
+N=60 KS=4 zoom=1 r-nodes 19375 interval-nodes 40814 edges 431777 components 7
+  size      8777 labels I:8777                     nearest node to (r*,0): dist 0.0561 r=(0.3250,0.6602,0.6620) beta=0.0548
+  size      7971 labels A:7971                     nearest node to (r*,0): dist 0.0399 r=(0.3583,0.6768,0.6787) beta=0.0268
+  size      7245 labels B:7245                     nearest node to (r*,0): dist 0.1616 r=(0.3250,0.5602,0.7620) beta=0.0749
+  size      6443 labels C-:6443                    nearest node to (r*,0): dist 0.1946 r=(0.3417,0.6602,0.6620) beta=0.1943
+  size      3808 labels E:3808                     nearest node to (r*,0): dist 0.2111 r=(0.3250,0.6102,0.6953) beta=0.2012
+  size      3353 labels D:3353                     nearest node to (r*,0): dist 0.0632 r=(0.3583,0.6768,0.6787) beta=0.0559
+  size      3217 labels C+:3217                    nearest node to (r*,0): dist 0.1616 r=(0.3250,0.5602,0.7620) beta=0.0749
+  further components: 0 with together 0 nodes; mixed labels: 0
+  components per label: A:1 B:1 C+:1 C-:1 D:1 E:1 I:1
+N=120 KS=4 zoom=1 r-nodes 149450 interval-nodes 312807 edges 3660363 components 7
+  size     69151 labels I:69151                    nearest node to (r*,0): dist 0.0386 r=(0.3292,0.6634,0.6643) beta=0.0382
+  size     60882 labels A:60882                    nearest node to (r*,0): dist 0.0330 r=(0.3458,0.6717,0.6727) beta=0.0295
+  size     55221 labels B:55221                    nearest node to (r*,0): dist 0.1090 r=(0.3292,0.5968,0.7310) beta=0.0532
+  size     49080 labels C-:49080                   nearest node to (r*,0): dist 0.1090 r=(0.3292,0.5968,0.7310) beta=0.0532
+  size     28867 labels E:28867                    nearest node to (r*,0): dist 0.1511 r=(0.3292,0.6218,0.6977) beta=0.1408
+  size     25078 labels D:25078                    nearest node to (r*,0): dist 0.0436 r=(0.3542,0.6717,0.6810) beta=0.0351
+  size     24528 labels C+:24528                   nearest node to (r*,0): dist 0.1193 r=(0.3292,0.5884,0.7393) beta=0.0530
+  further components: 0 with together 0 nodes; mixed labels: 0
+  components per label: A:1 B:1 C+:1 C-:1 D:1 E:1 I:1
+N=200 KS=4 zoom=1 r-nodes 681750 interval-nodes 1423005 edges 17354598 components 7
+  size    318153 labels I:318153                   nearest node to (r*,0): dist 0.0295 r=(0.3325,0.6631,0.6686) beta=0.0293
+  size    276566 labels A:276566                   nearest node to (r*,0): dist 0.0215 r=(0.3475,0.6731,0.6736) beta=0.0132
+  size    250751 labels B:250751                   nearest node to (r*,0): dist 0.0570 r=(0.3325,0.6381,0.6936) beta=0.0412
+  size    222731 labels C-:222731                  nearest node to (r*,0): dist 0.0570 r=(0.3325,0.6381,0.6936) beta=0.0412
+  size    130769 labels E:130769                   nearest node to (r*,0): dist 0.0570 r=(0.3325,0.6381,0.6936) beta=0.0413
+  size    112846 labels D:112846                   nearest node to (r*,0): dist 0.0352 r=(0.3475,0.6731,0.6736) beta=0.0308
+  size    111189 labels C+:111189                  nearest node to (r*,0): dist 0.0675 r=(0.3325,0.6280,0.7036) beta=0.0412
+  further components: 0 with together 0 nodes; mixed labels: 0
+  components per label: A:1 B:1 C+:1 C-:1 D:1 E:1 I:1

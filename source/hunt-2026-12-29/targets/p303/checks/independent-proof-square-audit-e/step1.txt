@@ -1,0 +1,71 @@
+===== SS+ A
+ p,q,x,y = 1 1 5/4 1/2  detK' = -13/16  detQ = -9/16  K33 = -1/9
+ H1 = [[Fraction(-1, 2), Fraction(-5, 8)], [Fraction(-5, 8), Fraction(-1, 2)]] det -9/64
+ H2 = [[Fraction(-810, 1729), Fraction(-900, 1729)], [Fraction(-900, 1729), Fraction(-640, 1729)]] det -291600/2989441
+ types: saddle saddle
+  P(X,v) = det calK : (-1/2 + 0*I)*X**2 + (-5/4 + 0*I)*X*v + (11/12 + 0*I)*X + (-1/2 + 0*I)*v**2 + (23/24 + 0*I)*v + (-7/18 + 0*I)
+  gradient system is linear with determinant (-9/16 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(9/13+27/26i), (-153/130-27/65i), (-16/65-63/65i), (1+0i)] |u2|^2 = (133/26+0i)
+===== SS- A
+ p,q,x,y = 1 -1 3/4 1/2  detK' = -29/16  detQ = -25/16  K33 = -2/9
+ H1 = [[Fraction(-1, 2), Fraction(-3, 8)], [Fraction(-3, 8), Fraction(1, 2)]] det -25/64
+ H2 = [[Fraction(810, 3857), Fraction(-540, 3857)], [Fraction(-540, 3857), Fraction(-640, 3857)]] det -810000/14876449
+ types: saddle saddle
+  P(X,v) = det calK : (1/2 + 0*I)*X**2 + (-3/4 + 0*I)*X*v + (-1/4 + 0*I)*X + (-1/2 + 0*I)*v**2 + (17/24 + 0*I)*v + (-1/18 + 0*I)
+  gradient system is linear with determinant (-25/16 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(9/13+27/26i), (-153/130-27/65i), (-16/65-63/65i), (1+0i)] |u2|^2 = (133/26+0i)
+===== EE+ A
+ p,q,x,y = 1 1 3/5 2/5  detK' = 12/25  detQ = 16/25  K33 = 29/90
+ H1 = [[Fraction(-1, 2), Fraction(-3, 10)], [Fraction(-3, 10), Fraction(-1, 2)]] det 4/25
+ H2 = [[Fraction(3375, 4256), Fraction(225, 532)], [Fraction(225, 532), Fraction(250, 399)]] det 5625/17689
+ types: max min
+  P(X,v) = det calK : (-1/2 + 0*I)*X**2 + (-3/5 + 0*I)*X*v + (7/10 + 0*I)*X + (-1/2 + 0*I)*v**2 + (19/30 + 0*I)*v + (-101/360 + 0*I)
+  gradient system is linear with determinant (16/25 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(9/13+27/26i), (-153/130-27/65i), (-16/65-63/65i), (1+0i)] |u2|^2 = (133/26+0i)
+===== EE- A
+ p,q,x,y = 1 1 3/5 6/5  detK' = -4/5  detQ = 16/25  K33 = 29/90
+ H1 = [[Fraction(-1, 2), Fraction(-3, 10)], [Fraction(-3, 10), Fraction(-1, 2)]] det 4/25
+ H2 = [[Fraction(-2025, 4256), Fraction(-135, 532)], [Fraction(-135, 532), Fraction(-50, 133)]] det 2025/17689
+ types: max max
+  P(X,v) = det calK : (-1/2 + 0*I)*X**2 + (-3/5 + 0*I)*X*v + (7/10 + 0*I)*X + (-1/2 + 0*I)*v**2 + (19/30 + 0*I)*v + (-101/360 + 0*I)
+  gradient system is linear with determinant (16/25 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(9/13+27/26i), (-153/130-27/65i), (-16/65-63/65i), (1+0i)] |u2|^2 = (133/26+0i)
+===== B> B
+ p,q,x,y = 1 5/4 1/2 -1  detK' = 0  detQ = 1  K33 = 1
+ H1 = [[Fraction(-1, 2), Fraction(-1, 4)], [Fraction(-1, 4), Fraction(-5, 8)]] det 1/4
+ H2 = [[Fraction(61250, 184167), Fraction(6125, 40926)], [Fraction(6125, 40926), Fraction(18375, 54568)]] det 37515625/418734369
+ types: max min
+  lambda K33 = 1  |mu|^2 = 148/1225
+  P(X,v) = det calK : (-5/8 + 0*I)*X**2 + (-1/2 + 0*I)*X*v + (2/3 + 0*I)*X + (-1/2 + 0*I)*v**2 + (2/3 + 0*I)*v + (-5/18 + 0*I)
+  gradient system is linear with determinant (1 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(-1/3-1i), (-1/3+1i), (-3/5+4/5i), (1+0i)] |u2|^2 = (38/9+0i)
+===== B< B
+ p,q,x,y = 1 5/4 1/2 -1  detK' = 0  detQ = 1  K33 = -1/2
+ H1 = [[Fraction(-1, 2), Fraction(-1, 4)], [Fraction(-1, 4), Fraction(-5, 8)]] det 1/4
+ H2 = [[Fraction(-1250, 4617), Fraction(-125, 1026)], [Fraction(-125, 1026), Fraction(-125, 456)]] det 15625/263169
+ types: max max
+  lambda K33 = -1/2  |mu|^2 = 29/50
+  P(X,v) = det calK : (-5/8 + 0*I)*X**2 + (-1/2 + 0*I)*X*v + (2/3 + 0*I)*X + (-1/2 + 0*I)*v**2 + (2/3 + 0*I)*v + (-5/18 + 0*I)
+  gradient system is linear with determinant (1 + 0*I) -> unique singular point (X0,v0); p q != 0 -> none with kappa_1=0 or kappa_2=0
+  u2 = [(-1/3-1i), (-1/3+1i), (-3/5+4/5i), (1+0i)] |u2|^2 = (38/9+0i)
+===== C+ C0
+ p,q,x,y = 1 0 1 1/2  detK' = -5/4  detQ = -1  K33 = -9/20
+ H1 = [[Fraction(-1, 2), Fraction(-1, 2)], [Fraction(-1, 2), Fraction(0, 1)]] det -1/4
+ H2 = [[Fraction(36, 77), Fraction(32, 77)], [Fraction(32, 77), Fraction(0, 1)]] det -1024/5929
+ types: saddle saddle
+  c' = 5/8  p c' = 5/8  v0 = 1/3
+  P(X,v) = det calK : (-1 + 0*I)*X*v + (1/3 + 0*I)*X + (-1/2 + 0*I)*v**2 + (1/3 + 0*I)*v + (41/72 + 0*I)
+  centre of conic 0 1/3  value c' = (5/8+0i)
+  kappa_1=0: x != 0 -> only v0 balanced; kappa_2=0: excluded by p != 0
+  u2 = [(3/8+9/8i), (27/40-39/40i), (-4/5+3/5i), (1+0i)] |u2|^2 = (77/16+0i)
+===== C- C0
+ p,q,x,y = 1 0 1 1/2  detK' = -5/4  detQ = -1  K33 = 11/20
+ H1 = [[Fraction(-1, 2), Fraction(-1, 2)], [Fraction(-1, 2), Fraction(0, 1)]] det -1/4
+ H2 = [[Fraction(-36, 77), Fraction(32, 77)], [Fraction(32, 77), Fraction(0, 1)]] det -1024/5929
+ types: saddle saddle
+  c' = -5/8  p c' = -5/8  v0 = 1/3
+  P(X,v) = det calK : (-1 + 0*I)*X*v + (1/3 + 0*I)*X + (-1/2 + 0*I)*v**2 + (1/3 + 0*I)*v + (-49/72 + 0*I)
+  centre of conic 0 1/3  value c' = (-5/8+0i)
+  kappa_1=0: x != 0 -> only v0 balanced; kappa_2=0: excluded by p != 0
+  u2 = [(3/8+9/8i), (27/40-39/40i), (-4/5+3/5i), (1+0i)] |u2|^2 = (77/16+0i)
+ALL EXACT CHECKS PASSED

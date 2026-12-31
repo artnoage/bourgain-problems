@@ -1,0 +1,88 @@
+[EE-] d omega_2/d eps=-0.76619 ; t = 0.0040123 ... 1.5625e-5 ; fit residuals (M_reg, a_1, a_2) max: ['1.5e-13', '3.0e-22', '3.0e-22']
+     structure (6.2): |a_1(0,0)F|=9.1e-27 |a_2(0,0)F|=3.6e-26
+     hermitian defect of R: 3.0e-29 ;  time 148s
+     delta_3^ff(L)/(2 pi i) at L=-50: |delta_3/(2 pi i) - K_1| = 9.984e-03 , L*(delta_3/(2 pi i)-K_1) norm 0.4992 ; |L delta_3^xf|=7.8261 , |L^2 delta_3^xx|=22.4672
+     delta_3^ff(L)/(2 pi i) at L=-200: |delta_3/(2 pi i) - K_1| = 2.614e-03 , L*(delta_3/(2 pi i)-K_1) norm 0.5228 ; |L delta_3^xf|=8.0799 , |L^2 delta_3^xx|=23.6526
+     delta_3^ff(L)/(2 pi i) at L=-1000: |delta_3/(2 pi i) - K_1| = 5.285e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.5285 ; |L delta_3^xf|=8.1542 , |L^2 delta_3^xx|=23.9192
+     delta_3^ff(L)/(2 pi i) at L=-5000: |delta_3/(2 pi i) - K_1| = 1.059e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.5296 ; |L delta_3^xf|=8.1693 , |L^2 delta_3^xx|=23.9696
+     order-3 divided differences, blocks xx, xf, ff:   R itself   |   R - G - t^3 P_3^reg   |   R - G (Prop. 6.3)
+       t=0.0005         64.7      38.1      16.7 |      61.6      37.3      16.6 |      61.6      37.4      16.8
+       t=0.00025        43.8      25.8      15.7 |      37.5      23.4      15.6 |      37.5      23.9      15.8
+       t=0.000125       83.6      24.9      15.6 |      29.4      19.4      15.5 |      29.4      20.2      15.7
+       t=6.25e-5       322.0      29.9      15.7 |      25.8      17.9      15.5 |      25.8      18.8      15.7
+       t=3.13e-5     1.22e+3      42.2      15.7 |      24.1      17.3      15.6 |      24.1      18.3      15.8
+       t=1.56e-5     4.44e+3      66.8      15.7 |      23.3      17.0      15.6 |      23.3      18.0      15.8
+     increments of the divided differences from row to row (a term t^3 L gives |coefficient|*log 2 = const; Prop. 6.3 predicts decay after subtraction)
+       t=0.00025        31.2      15.2       1.0 |      24.3      14.9      1.02 |      24.3      14.8     0.993
+       t=0.000125       66.8      7.37     0.128 |      8.26      4.99     0.127 |      8.27      4.92     0.115
+       t=6.25e-5       246.0      9.13    0.0722 |      3.67      2.23    0.0335 |      3.68      2.17    0.0601
+       t=3.13e-5       900.0      15.2     0.075 |      1.76      1.08    0.0301 |      1.76      1.02    0.0585
+       t=1.56e-5     3.22e+3      26.6    0.0709 |     0.864     0.531    0.0193 |     0.868      0.48     0.047
+     predicted ff-increment log2*|K_1| = 0.06067
+     [182s]
+[SS+] d omega_2/d eps=-0.76619 ; t = 0.0039989 ... 1.5625e-5 ; fit residuals (M_reg, a_1, a_2) max: ['2.8e-13', '5.5e-22', '5.5e-22']
+     structure (6.2): |a_1(0,0)F|=1.2e-26 |a_2(0,0)F|=3.0e-26
+     hermitian defect of R: 2.9e-29 ;  time 151s
+     delta_3^ff(L)/(2 pi i) at L=-50: |delta_3/(2 pi i) - K_1| = 9.675e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.0484 ; |L delta_3^xf|=0.7106 , |L^2 delta_3^xx|=1.8222
+     delta_3^ff(L)/(2 pi i) at L=-200: |delta_3/(2 pi i) - K_1| = 2.658e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.0532 ; |L delta_3^xf|=0.6985 , |L^2 delta_3^xx|=2.1386
+     delta_3^ff(L)/(2 pi i) at L=-1000: |delta_3/(2 pi i) - K_1| = 5.498e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0550 ; |L delta_3^xf|=0.6934 , |L^2 delta_3^xx|=2.2205
+     delta_3^ff(L)/(2 pi i) at L=-5000: |delta_3/(2 pi i) - K_1| = 1.108e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0554 ; |L delta_3^xf|=0.6923 , |L^2 delta_3^xx|=2.2366
+     order-3 divided differences, blocks xx, xf, ff:   R itself   |   R - G - t^3 P_3^reg   |   R - G (Prop. 6.3)
+       t=0.0005         15.4      14.2      13.2 |      12.9      14.5      13.1 |      12.9      14.4      13.2
+       t=0.00025        14.5      8.88      11.7 |      2.84      9.35      11.7 |      2.84      9.27      11.7
+       t=0.000125       32.8      7.58      11.3 |      2.05      8.19      11.3 |      2.06      8.11      11.3
+       t=6.25e-5        77.8      7.23      11.1 |      3.64      7.89      11.1 |      3.64      7.81      11.2
+       t=3.12e-5       179.0      7.61      11.1 |      4.51      7.81      11.1 |      4.51      7.72      11.1
+       t=1.56e-5       402.0      9.85      11.0 |      4.96      7.79      11.1 |      4.96       7.7      11.1
+     increments of the divided differences from row to row (a term t^3 L gives |coefficient|*log 2 = const; Prop. 6.3 predicts decay after subtraction)
+       t=0.00025        11.4      6.59      1.51 |      10.3      6.42       1.5 |      10.3      6.42       1.5
+       t=0.000125       19.0      2.59     0.412 |      3.92      2.25     0.401 |      3.93      2.25     0.401
+       t=6.25e-5        45.1      1.89     0.152 |      1.87      1.04     0.136 |      1.87      1.04     0.137
+       t=3.12e-5       102.0      2.51    0.0786 |     0.928     0.507    0.0539 |     0.928     0.508    0.0541
+       t=1.56e-5       230.0      4.28    0.0582 |     0.464     0.252    0.0232 |     0.465     0.253     0.024
+     predicted ff-increment log2*|K_1| = 0.05207
+     [185s]
+[SS-] d omega_2/d eps=-0.76619 ; t = 0.0040091 ... 1.5625e-5 ; fit residuals (M_reg, a_1, a_2) max: ['1.4e-19', '1.1e-26', '3.0e-26']
+     structure (6.2): |a_1(0,0)F|=4.1e-27 |a_2(0,0)F|=3.5e-26
+     hermitian defect of R: 2.7e-29 ;  time 152s
+     delta_3^ff(L)/(2 pi i) at L=-50: |delta_3/(2 pi i) - K_1| = 8.731e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.0437 ; |L delta_3^xf|=1.0361 , |L^2 delta_3^xx|=1.2359
+     delta_3^ff(L)/(2 pi i) at L=-200: |delta_3/(2 pi i) - K_1| = 2.511e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.0502 ; |L delta_3^xf|=1.2861 , |L^2 delta_3^xx|=1.6709
+     delta_3^ff(L)/(2 pi i) at L=-1000: |delta_3/(2 pi i) - K_1| = 5.233e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0523 ; |L delta_3^xf|=1.3659 , |L^2 delta_3^xx|=1.8255
+     delta_3^ff(L)/(2 pi i) at L=-5000: |delta_3/(2 pi i) - K_1| = 1.056e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0528 ; |L delta_3^xf|=1.3826 , |L^2 delta_3^xx|=1.8589
+     order-3 divided differences, blocks xx, xf, ff:   R itself   |   R - G - t^3 P_3^reg   |   R - G (Prop. 6.3)
+       t=0.0005         26.5      8.89      9.83 |      14.1      8.86       9.8 |      14.1      8.85      9.84
+       t=0.00025        48.5      5.91      8.89 |      6.45      5.84      8.86 |      6.45      5.82       8.9
+       t=0.000125      131.0      5.35      8.69 |      3.99      5.17      8.65 |      3.99      5.14       8.7
+       t=6.25e-5       381.0       5.5      8.64 |      3.13      4.99       8.6 |      3.13      4.96      8.65
+       t=3.13e-5     1.15e+3      6.43      8.62 |      2.85      4.94      8.59 |      2.85       4.9      8.64
+       t=1.56e-5     3.53e+3      8.98      8.62 |      2.76      4.92      8.59 |      2.76      4.88      8.63
+     increments of the divided differences from row to row (a term t^3 L gives |coefficient|*log 2 = const; Prop. 6.3 predicts decay after subtraction)
+       t=0.00025        26.4      3.73     0.947 |      7.95      3.73     0.947 |      7.95      3.73     0.945
+       t=0.000125       82.9      1.38     0.207 |      2.89      1.28     0.206 |      2.89      1.28     0.204
+       t=6.25e-5       251.0      1.15     0.057 |      1.34     0.584    0.0539 |      1.34     0.584    0.0524
+       t=3.13e-5       768.0      1.87     0.023 |     0.657     0.285    0.0169 |     0.657     0.285    0.0152
+       t=1.56e-5     2.39e+3      3.43    0.0157 |     0.327     0.141   0.00671 |     0.327     0.141   0.00527
+     predicted ff-increment log2*|K_1| = 0.01386
+     [186s]
+[B>] d omega_2/d eps=0.884842 ; t = 0.0039992 ... 1.5625e-5 ; fit residuals (M_reg, a_1, a_2) max: ['5.9e-21', '9.8e-27', '1.7e-26']
+     structure (6.2): |a_1(0,0)F|=5.6e-27 |a_2(0,0)F|=2.0e-26
+     hermitian defect of R: 3.4e-29 ;  time 147s
+     delta_3^ff(L)/(2 pi i) at L=-50: |delta_3/(2 pi i) - K_1| = 1.271e-03 , L*(delta_3/(2 pi i)-K_1) norm 0.0635 ; |L delta_3^xf|=1.4058 , |L^2 delta_3^xx|=1.4364
+     delta_3^ff(L)/(2 pi i) at L=-200: |delta_3/(2 pi i) - K_1| = 3.027e-04 , L*(delta_3/(2 pi i)-K_1) norm 0.0605 ; |L delta_3^xf|=1.4284 , |L^2 delta_3^xx|=1.7278
+     delta_3^ff(L)/(2 pi i) at L=-1000: |delta_3/(2 pi i) - K_1| = 5.967e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0597 ; |L delta_3^xf|=1.4329 , |L^2 delta_3^xx|=1.8012
+     delta_3^ff(L)/(2 pi i) at L=-5000: |delta_3/(2 pi i) - K_1| = 1.190e-05 , L*(delta_3/(2 pi i)-K_1) norm 0.0595 ; |L delta_3^xf|=1.4338 , |L^2 delta_3^xx|=1.8156
+     order-3 divided differences, blocks xx, xf, ff:   R itself   |   R - G - t^3 P_3^reg   |   R - G (Prop. 6.3)
+       t=0.0005         63.1      12.9      12.0 |      14.5      11.8      11.9 |      14.5      11.9      12.0
+       t=0.00025       155.0      9.66      10.9 |       8.8      6.76      10.8 |      8.79      6.91      10.9
+       t=0.000125      435.0      11.5      10.6 |      12.6      6.02      10.6 |      12.6      6.18      10.6
+       t=6.25e-5     1.27e+3      15.7      10.5 |      15.1      6.06      10.5 |      15.1      6.22      10.5
+       t=3.12e-5     3.79e+3      23.1      10.5 |      16.4      6.17      10.5 |      16.4      6.32      10.5
+       t=1.56e-5     1.15e+4      36.2      10.5 |      17.1      6.25      10.5 |      17.1      6.39      10.5
+     increments of the divided differences from row to row (a term t^3 L gives |coefficient|*log 2 = const; Prop. 6.3 predicts decay after subtraction)
+       t=0.00025        94.2      6.79       1.1 |      15.4      6.56      1.09 |      15.4      6.56       1.1
+       t=0.000125      280.0      3.68      0.26 |      6.15      2.39     0.259 |      6.16      2.39     0.265
+       t=6.25e-5       834.0      4.71    0.0783 |       3.0      1.12    0.0746 |       3.0      1.12    0.0814
+       t=3.12e-5     2.52e+3      7.76    0.0339 |      1.51     0.557    0.0254 |      1.51     0.554    0.0316
+       t=1.56e-5     7.75e+3      13.4    0.0258 |      0.76     0.278   0.00972 |     0.762     0.276    0.0161
+     predicted ff-increment log2*|K_1| = 0.02542
+     [181s]

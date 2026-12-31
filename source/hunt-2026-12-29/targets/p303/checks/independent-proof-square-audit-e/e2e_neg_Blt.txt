@@ -1,0 +1,10 @@
+===== B< (complete lists of critical points)
+   M'(0,0)F: two values of sigma differ by 3.3e-09; |M'F|=1.41
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 1.2e-49
+  side t<0, t0=1e-6
+    xx, 3 points: |observed|=1.4371e-11  |observed-predicted|=2.90e-12 (rel. 2.0e-01)
+    xx, 4 points: |observed|=7.8919e-12  |observed-predicted|=6.16e-16 (rel. 7.8e-05)
+    xf, 4 points: |observed|=5.0769e-15  |observed-predicted|=2.29e-16 (rel. 4.5e-02)
+    xf, 5 points: |observed|=2.3295e-15  |observed-predicted|=3.86e-19 (rel. 1.7e-04)
+    ff, 5 points: |observed|=1.1294e-18  |observed-predicted|=5.11e-21 (rel. 4.5e-03)
+    ff, 6 points: |observed|=5.6585e-19  |observed-predicted|=1.51e-22 (rel. 2.7e-04)

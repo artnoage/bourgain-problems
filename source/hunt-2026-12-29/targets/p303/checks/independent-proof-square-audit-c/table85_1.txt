@@ -1,0 +1,27 @@
+[C+] crit.residual 2.2e-61  |S0-sum d u u^*|=1.1e-19   tr(D0D0^*)^-1 K1 / |K1| = 9.0e-34   min Re D0 ok: True   herm(beta) 4.3e-33
+     F1      own (-0.1369639 + 0.1164791j)          table -0.13696+0.11648i
+     F2(12)  own -0.007991576                       table -0.0079916
+     F2(21)  own -0.002268099                       table -0.0022681
+     F3      own -3.295514e-5                       table -3.296e-5
+     F4      own (5.526193 - 1.538808j)             table 5.526-1.539i
+     F5      own -7.536182e-5                       table -7.536e-5
+     F6      own 2.795146e-5                        table 2.795e-5
+     [14s]
+[C-] crit.residual 2.8e-61  |S0-sum d u u^*|=5.2e-14   tr(D0D0^*)^-1 K1 / |K1| = 3.5e-33   min Re D0 ok: True   herm(beta) 6.3e-33
+     F1      own (-0.129611 + 0.1158101j)           table -0.12961+0.11581i
+     F2(12)  own -0.001273905                       table -0.0012739
+     F2(21)  own -0.01138884                        table -0.011389
+     F3      own -0.0001397111                      table -1.397e-4
+     F4      own (2.393528 - 5.284386j)             table 2.394-5.284i
+     F5      own 0.009630963                        table 0.009631
+     F6      own 6.231924e-6                        table 6.232e-6
+     [13s]
+[SS-] crit.residual 2.4e-61  |S0-sum d u u^*|=8.7e-18   tr(D0D0^*)^-1 K1 / |K1| = 2.8e-62   min Re D0 ok: True
+     F1      own (0.005649348 + 0.0005726956j)      table 0.005649+0.000573i
+     F2(12)  own 0.000171299                        table 0.00017130
+     F2(21)  own -9.765412e-5                       table -9.7654e-5
+     F3      own -0.000100452                       table -0.0001005
+     F4      own -0.4162519                         table -0.4163
+     F5      own -1.168896                          table -1.16890
+     F6      own -1.072365                          table -1.072
+     [12s]

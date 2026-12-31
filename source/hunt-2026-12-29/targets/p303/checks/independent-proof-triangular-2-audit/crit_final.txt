@@ -1,0 +1,8 @@
+coins 64000  redone with the fine grid 57  with the expected number of zeros 64000
+min of (distance of critical angles in theta)/min(|Phi-1|^1.5,dx^2,dy^2): 0.532
+wall distance in [0,0.001): n=1633 min|e2|=3.207e-04 min|g-kappa|=1.072e-05 min distance of critical angles=1.816e-08
+wall distance in [0.001,0.01): n=12769 min|e2|=2.828e-03 min|g-kappa|=1.084e-03 min distance of critical angles=1.820e-05
+wall distance in [0.01,0.03): n=20415 min|e2|=1.548e-02 min|g-kappa|=9.247e-03 min distance of critical angles=6.386e-04
+wall distance in [0.03,0.06): n=17038 min|e2|=3.791e-02 min|g-kappa|=2.772e-02 min distance of critical angles=3.300e-03
+wall distance in [0.06,1): n=12145 min|e2|=6.515e-02 min|g-kappa|=5.550e-02 min distance of critical angles=9.506e-03
+DONE

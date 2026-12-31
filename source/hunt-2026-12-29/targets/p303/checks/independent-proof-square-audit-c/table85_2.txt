@@ -1,0 +1,45 @@
+[SS+] crit.residual 1.7e-61  |S0-sum d u u^*|=6.6e-11   tr(D0D0^*)^-1 K1 / |K1| = 3.2e-62   min Re D0 ok: True
+     F1      own (0.01601208 - 2.07295e-5j)         table 0.01601-0.0000207i
+     F2(12)  own -0.002097869                       table -0.0020979
+     F2(21)  own -0.0005931564                      table -0.00059316
+     F3      own -0.003182808                       table -0.003183
+     F4      own -0.9536453                         table -0.9536
+     F5      own 1.307275e-5                        table 1.3073e-5
+     F6      own -150.6498                          table -150.6
+     [12s]
+[EE+] crit.residual 1.9e-61  |S0-sum d u u^*|=9.1e-18   tr(D0D0^*)^-1 K1 / |K1| = 1.3e-60   min Re D0 ok: False
+     F1      own (-0.03188797 + 0.01392251j)        table -0.03189+0.01392i
+     F2(12)  own 0.005456394                        table 0.0054564
+     F2(21)  own 0.04218599                         table 0.042186
+     F3      own -0.0001660734                      table -0.0001661
+     F4      own 0.02657848                         table 0.02658
+     F5      own 6.619029e+10                       table 6.6190e10
+     F6      own -13.88918                          table -13.89
+     [12s]
+[EE-] crit.residual 2.2e-61  |S0-sum d u u^*|=5.7e-14   tr(D0D0^*)^-1 K1 / |K1| = 1.5e-61   min Re D0 ok: False
+     F1      own (0.04248088 - 0.0007955992j)       table 0.04248-0.000796i
+     F2(12)  own -0.07236142                        table -0.072361
+     F2(21)  own -0.001981879                       table -0.0019819
+     F3      own -0.008783053                       table -0.008783
+     F4      own 0.8213481                          table 0.8213
+     F5      own 946.8233                           table 946.82
+     F6      own -3781.291                          table -3781
+     [25s]
+[B>] crit.residual 2.5e-61  |S0-sum d u u^*|=2.1e-19   tr(D0D0^*)^-1 K1 / |K1| = 4.8e-61   min Re D0 ok: False
+     F1      own (-0.003110913 + 0.01082708j)       table -0.003111+0.01083i
+     F2(12)  own 0.0002975702                       table 0.00029757
+     F2(21)  own 0.0001869433                       table 0.00018694
+     F3      own -0.004834201                       table -0.004834
+     F4      own 0.2296236                          table 0.2296
+     F5      own 0.0001988429                       table 1.98843e-4
+     F6      own -18.49459                          table -18.49
+     [12s]
+[B<] crit.residual 1.3e-61  |S0-sum d u u^*|=6.3e-13   tr(D0D0^*)^-1 K1 / |K1| = 1.3e-61   min Re D0 ok: False
+     F1      own (0.002532467 - 0.008813879j)       table 0.002532-0.008814i
+     F2(12)  own -0.004137949                       table -0.0041380
+     F2(21)  own -0.0001474339                      table -0.00014743
+     F3      own -0.004834201                       table -0.004834
+     F4      own -0.6360442                         table -0.6360
+     F5      own 2.205588                           table 2.2056
+     F6      own -18.49459                          table -18.49
+     [12s]

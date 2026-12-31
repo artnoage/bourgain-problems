@@ -1,0 +1,22 @@
+coin 0 number of critical zeros 12  (max/min: 6  saddles: 6 )
+   smallest distance of critical values: 0.1814
+   signs [-1. -1.]  |b_pred|=0.2828  relative error of numerical b: 3.5e-02 (plain), 7.8e-03 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.2069  relative error of numerical b: 4.6e-02 (plain), 1.0e-02 (extrapolated)
+   signs [-1. -1.]  |b_pred|=0.2828  relative error of numerical b: 3.5e-02 (plain), 7.8e-03 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.2176  relative error of numerical b: 3.6e-02 (plain), 8.2e-03 (extrapolated)
+coin 1 number of critical zeros 12  (max/min: 6  saddles: 6 )
+   smallest distance of critical values: 0.1881
+   signs [-1.  1.]  |b_pred|=0.2858  relative error of numerical b: 3.5e-02 (plain), 8.2e-03 (extrapolated)
+   signs [1. 1.]  |b_pred|=0.1245  relative error of numerical b: 1.6e-01 (plain), 2.4e-02 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.2949  relative error of numerical b: 6.2e-02 (plain), 1.3e-02 (extrapolated)
+   signs [1. 1.]  |b_pred|=0.1245  relative error of numerical b: 1.6e-01 (plain), 2.4e-02 (extrapolated)
+coin 2 number of critical zeros 12  (max/min: 6  saddles: 6 )
+   smallest distance of critical values: 0.1547
+   signs [-1.  1.]  |b_pred|=0.8753  relative error of numerical b: 8.5e-02 (plain), 2.8e-02 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.8104  relative error of numerical b: 8.4e-02 (plain), 2.6e-02 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.8104  relative error of numerical b: 8.4e-02 (plain), 2.6e-02 (extrapolated)
+   signs [-1.  1.]  |b_pred|=0.8104  relative error of numerical b: 8.4e-02 (plain), 2.6e-02 (extrapolated)
+
+real	3m34.432s
+user	2m1.162s
+sys	1m33.825s

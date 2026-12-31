@@ -1,0 +1,26 @@
+OK   (2.2) det Hessian = e2(s)
+OK   (4.1) row sums
+OK   (4.1) col sums
+OK   x_j=B_jj-S/3
+OK   y_0
+OK   y_1
+OK   y_2
+OK   (4.2) eta
+OK   (4.2) 1-S
+OK   Lemma 5.1(c)
+OK   f symmetric in the pair of rows
+OK   f symmetric rows<->columns
+OK   Heron factorisation
+OK   -|x|^2/2 = -2eh - e^4/3
+OK   x0x1x2 = h^2+2/3 e^3 h+2/27 e^6
+OK   Lemma 5.3: f = 4(gh+ek)^2 mod e^2+g^2=1
+     remark after 5.3: C C* entries:
+     diag r0**2 + r1**2 + r2**2 + s0**2 + s1**2 + s2**2 | offdiag r0*r1 + r0*r2 + r1*r2 + s0*s1 + s0*s2 + s1*s2 | r0*r1 + r0*r2 + r1*r2 + s0*s1 + s0*s2 + s1*s2 | r0*r1 + r0*r2 + r1*r2 + s0*s1 + s0*s2 + s1*s2
+OK   Lemma 4.1
+OK   (4.3) modulo g^2+e1(s)^2=1
+OK   1-S = g^2-3k^2+2e2
+OK   rho rho rho cos delta
+OK   Step 3 discriminant
+OK   Step 4: e3(s)-e3(s')
+OK   Step 4: Sigma
+OK   Step 4: e2=k^2 => eta^2=(g^2-k^2)^2

@@ -1,0 +1,6 @@
+simulation done
+P U^n P (n<=90) == coefficient of (6.2)/(6.3): True
+first return amplitudes a_n (n<=90) from simulation == from (6.2): True
+partial sum of a_n^* a_n, n<=90: eigenvalues [0.06087553 0.22720432 0.43264604]
+a_3 = [[Fraction(8, 27), Fraction(-4, 27), Fraction(10, 27)], [Fraction(-4, 27), Fraction(8, 27), Fraction(10, 27)], [Fraction(-2, 27), Fraction(-2, 27), Fraction(8, 27)]]
+a_6 = [[Fraction(-4, 243), Fraction(20, 243), Fraction(-38, 243)], [Fraction(20, 243), Fraction(-4, 243), Fraction(-38, 243)], [Fraction(22, 243), Fraction(22, 243), Fraction(8, 243)]]

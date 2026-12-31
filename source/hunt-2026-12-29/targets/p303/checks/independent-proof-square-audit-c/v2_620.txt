@@ -1,0 +1,77 @@
+--- Case I saddle seed 21 ; e1=sup|g_f-main|/|t| on the polydiscs, e2=sup|d_l g_f-main||L|/|t|, last=|D_ff-2 pi i t^3 K'|/(|t|^3/|L|+|t|^4)
+   |t^1L|=0.1   t=1e-02 |L|=1.0e+01 : e1=1.29 e2=0.61   last=0.193   (|D_ff|/scale 1.65)
+   |t^1L|=0.1   t=1e-03 |L|=1.0e+02 : e1=1.78 e2=0.846   last=0.215   (|D_ff|/scale 14.9)
+   |t^1L|=0.1   t=1e-04 |L|=1.0e+03 : e1=1.87 e2=0.907   last=0.22   (|D_ff|/scale 147)
+   |t^1L|=0.1   t=1e-05 |L|=1.0e+04 : e1=1.88 e2=0.913   last=0.221   (|D_ff|/scale 1.47e+03)
+   |L|=t^-1/2   t=1e-02 |L|=1.0e+01 : e1=1.29 e2=0.61   last=0.193   (|D_ff|/scale 1.65)
+   |L|=t^-1/2   t=1e-03 |L|=3.2e+01 : e1=1.58 e2=0.714   last=0.155   (|D_ff|/scale 4.96)
+   |L|=t^-1/2   t=1e-04 |L|=1.0e+02 : e1=1.71 e2=0.831   last=0.158   (|D_ff|/scale 15.6)
+   |L|=t^-1/2   t=1e-05 |L|=3.2e+02 : e1=1.78 e2=0.877   last=0.162   (|D_ff|/scale 49.4)
+--- Case I ext seed 22 ; e1=sup|g_f-main|/|t| on the polydiscs, e2=sup|d_l g_f-main||L|/|t|, last=|D_ff-2 pi i t^3 K'|/(|t|^3/|L|+|t|^4)
+   |t^1L|=0.1   t=1e-02 |L|=1.0e+01 : e1=0.976 e2=0.623   last=0.425   (|D_ff|/scale 1.76)
+   |t^1L|=0.1   t=1e-03 |L|=1.0e+02 : e1=1.1 e2=0.736   last=0.589   (|D_ff|/scale 19.1)
+   |t^1L|=0.1   t=1e-04 |L|=1.0e+03 : e1=1.15 e2=0.77   last=0.614   (|D_ff|/scale 193)
+   |t^1L|=0.1   t=1e-05 |L|=1.0e+04 : e1=1.15 e2=0.776   last=0.617   (|D_ff|/scale 1.93e+03)
+   |L|=t^-1/2   t=1e-02 |L|=1.0e+01 : e1=0.976 e2=0.623   last=0.425   (|D_ff|/scale 1.76)
+   |L|=t^-1/2   t=1e-03 |L|=3.2e+01 : e1=1.01 e2=0.674   last=0.549   (|D_ff|/scale 6.31)
+   |L|=t^-1/2   t=1e-04 |L|=1.0e+02 : e1=1.11 e2=0.743   last=0.611   (|D_ff|/scale 20.8)
+   |L|=t^-1/2   t=1e-05 |L|=3.2e+02 : e1=1.15 e2=0.767   last=0.634   (|D_ff|/scale 66.5)
+--- Case II saddle seed 21 ; e1=sup|g_f-main|/|t| on the polydiscs, e2=sup|d_l g_f-main||L|/|t|, last=|D_ff-t^3 delta_3-2 pi i t^5 K'|/(|t|^4/|L|+|t|^6)
+   |t^2L|=0.1   t=3e-02 |L|=1.1e+02 : e1=1.51 e2=0.723 e3=0.342  last=0.61   (|D_ff|/scale 2.11)
+   |t^2L|=0.1   t=1e-02 |L|=1.0e+03 : e1=1.54 e2=0.768 e3=0.342  last=0.572   (|D_ff|/scale 5.66)
+   |t^2L|=0.1   t=3e-03 |L|=1.1e+04 : e1=1.54 e2=0.776 e3=0.342  last=0.55   (|D_ff|/scale 18.5)
+   |t^2L|=0.1   t=1e-03 |L|=1.0e+05 : e1=1.54 e2=0.778 e3=0.342  last=0.543   (|D_ff|/scale 55.1)
+   |L|=t^-3/2   t=3e-02 |L|=1.9e+02 : e1=1.61 e2=0.782 e3=0.342  last=0.759   (|D_ff|/scale 3.67)
+   |L|=t^-3/2   t=1e-02 |L|=1.0e+03 : e1=1.54 e2=0.768 e3=0.342  last=0.572   (|D_ff|/scale 5.66)
+   |L|=t^-3/2   t=3e-03 |L|=6.1e+03 : e1=1.49 e2=0.767 e3=0.342  last=0.482   (|D_ff|/scale 9.82)
+   |L|=t^-3/2   t=1e-03 |L|=3.2e+04 : e1=1.47 e2=0.764 e3=0.342  last=0.445   (|D_ff|/scale 16.6)
+   |tL|=2       t=3e-02 |L|=6.7e+01 : e1=1.43 e2=0.681 e3=0.342  last=0.531   (|D_ff|/scale 1.35)
+   |tL|=2       t=1e-02 |L|=2.0e+02 : e1=1.43 e2=0.729 e3=0.342  last=0.449   (|D_ff|/scale 1.24)
+   |tL|=2       t=3e-03 |L|=6.7e+02 : e1=1.44 e2=0.749 e3=0.342  last=0.419   (|D_ff|/scale 1.2)
+   |tL|=2       t=1e-03 |L|=2.0e+03 : e1=1.44 e2=0.755 e3=0.342  last=0.41   (|D_ff|/scale 1.19)
+   |tL|=1/2     t=3e-02 |L|=1.7e+01 : e1=1.21 e2=0.551 e3=0.342  last=0.359   (|D_ff|/scale 0.738)
+   |tL|=1/2     t=1e-02 |L|=5.0e+01 : e1=1.34 e2=0.651 e3=0.342  last=0.394   (|D_ff|/scale 0.611)
+   |tL|=1/2     t=3e-03 |L|=1.7e+02 : e1=1.4 e2=0.722 e3=0.342  last=0.403   (|D_ff|/scale 0.534)
+   |tL|=1/2     t=1e-03 |L|=5.0e+02 : e1=1.43 e2=0.745 e3=0.342  last=0.405   (|D_ff|/scale 0.526)
+   |L|=t^-1/2   t=3e-02 |L|=5.8e+00 : e1=1.01 e2=0.479 e3=0.342  last=0.177   (|D_ff|/scale 1.31)
+   |L|=t^-1/2   t=1e-02 |L|=1.0e+01 : e1=1.08 e2=0.489 e3=0.342  last=0.237   (|D_ff|/scale 2.92)
+   |L|=t^-1/2   t=3e-03 |L|=1.8e+01 : e1=1.19 e2=0.559 e3=0.342  last=0.299   (|D_ff|/scale 5.27)
+   |L|=t^-1/2   t=1e-03 |L|=3.2e+01 : e1=1.27 e2=0.606 e3=0.342  last=0.339   (|D_ff|/scale 7.46)
+--- Case II saddle seed 23 ; e1=sup|g_f-main|/|t| on the polydiscs, e2=sup|d_l g_f-main||L|/|t|, last=|D_ff-t^3 delta_3-2 pi i t^5 K'|/(|t|^4/|L|+|t|^6)
+   |t^2L|=0.1   t=3e-02 |L|=1.1e+02 : e1=5.61 e2=3.66 e3=1.22  last=2.51   (|D_ff|/scale 4.01)
+   |t^2L|=0.1   t=1e-02 |L|=1.0e+03 : e1=6.31 e2=4.06 e3=1.38  last=2.77   (|D_ff|/scale 15.4)
+   |t^2L|=0.1   t=3e-03 |L|=1.1e+04 : e1=6.41 e2=4.11 e3=1.4  last=2.85   (|D_ff|/scale 55.6)
+   |t^2L|=0.1   t=1e-03 |L|=1.0e+05 : e1=6.42 e2=4.12 e3=1.4  last=2.87   (|D_ff|/scale 170)
+   |L|=t^-3/2   t=3e-02 |L|=1.9e+02 : e1=7.26 e2=5.79 e3=1.29  last=4.04   (|D_ff|/scale 9.47)
+   |L|=t^-3/2   t=1e-02 |L|=1.0e+03 : e1=6.31 e2=4.06 e3=1.38  last=2.77   (|D_ff|/scale 15.4)
+   |L|=t^-3/2   t=3e-03 |L|=6.1e+03 : e1=5.82 e2=3.2 e3=1.4  last=2.19   (|D_ff|/scale 26)
+   |L|=t^-3/2   t=1e-03 |L|=3.2e+04 : e1=5.6 e2=2.84 e3=1.4  last=1.93   (|D_ff|/scale 43)
+   |tL|=2       t=3e-02 |L|=6.7e+01 : e1=4.8 e2=2.79 e3=1.18  last=1.86   (|D_ff|/scale 1.93)
+   |tL|=2       t=1e-02 |L|=2.0e+02 : e1=5.08 e2=2.55 e3=1.29  last=1.65   (|D_ff|/scale 2.02)
+   |tL|=2       t=3e-03 |L|=6.7e+02 : e1=5.23 e2=2.47 e3=1.37  last=1.62   (|D_ff|/scale 2.03)
+   |tL|=2       t=1e-03 |L|=2.0e+03 : e1=5.28 e2=2.44 e3=1.39  last=1.61   (|D_ff|/scale 2.04)
+   |tL|=1/2     t=3e-02 |L|=1.7e+01 : e1=2.98 e2=1.68 e3=0.944  last=1.18   (|D_ff|/scale 1.59)
+   |tL|=1/2     t=1e-02 |L|=5.0e+01 : e1=4.14 e2=2.11 e3=1.15  last=1.37   (|D_ff|/scale 1.97)
+   |tL|=1/2     t=3e-03 |L|=1.7e+02 : e1=4.87 e2=2.33 e3=1.27  last=1.52   (|D_ff|/scale 1.4)
+   |tL|=1/2     t=1e-03 |L|=5.0e+02 : e1=5.15 e2=2.4 e3=1.36  last=1.58   (|D_ff|/scale 1.26)
+   |L|=t^-1/2   t=3e-02 |L|=5.8e+00 : e1=1.62 e2=1.04 e3=0.642  last=0.884   (|D_ff|/scale 2.83)
+   |L|=t^-1/2   t=1e-02 |L|=1.0e+01 : e1=2.26 e2=1.35 e3=0.796  last=1.06   (|D_ff|/scale 8.34)
+   |L|=t^-1/2   t=3e-03 |L|=1.8e+01 : e1=3.02 e2=1.64 e3=0.967  last=1.21   (|D_ff|/scale 20.9)
+   |L|=t^-1/2   t=1e-03 |L|=3.2e+01 : e1=3.65 e2=1.91 e3=1.08  last=1.31   (|D_ff|/scale 39)
+--- change of frame, Case II: Gamma from the fixed frame F(0), full linear forms, against Gamma of (6.18); regime t^2 L = 0.1 e^{2.5 i}
+   seed 21, |F*F'(0)|=6.3e-16, |u_1* V X|=2.2e-16: Gamma fixed/moving rel.diff 1.2e-15; |form(j=2,i=2) at s=t|=1.35 (not divisible by s-t); entries of frakB differ by 3.3e-17 6.5e-17
+        t=1e-02: |F(t)#N F(t)-F#N F|/t^2=0.851  (/t: 0.00851)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.44
+        t=1e-03: |F(t)#N F(t)-F#N F|/t^2=0.814  (/t: 0.000814)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.44
+        t=1e-04: |F(t)#N F(t)-F#N F|/t^2=0.811  (/t: 8.11e-05)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.44
+   seed 21, |F*F'(0)|=1.2, |u_1* V X|=8.7e-17: Gamma fixed/moving rel.diff 2.1e-15; |form(j=2,i=2) at s=t|=1.76 (not divisible by s-t); entries of frakB differ by 2.8e-17 1.1e-16
+        t=1e-02: |F(t)#N F(t)-F#N F|/t^2=45.9  (/t: 0.459)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.58
+        t=1e-03: |F(t)#N F(t)-F#N F|/t^2=449  (/t: 0.449)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.57
+        t=1e-04: |F(t)#N F(t)-F#N F|/t^2=4.48e+03  (/t: 0.448)   |(F#N F)^-1-D_0-Gamma_fixed|/t=1.57
+   seed 23, |F*F'(0)|=2.2e-15, |u_1* V X|=9.6e-16: Gamma fixed/moving rel.diff 8.5e-16; |form(j=2,i=2) at s=t|=1.01 (not divisible by s-t); entries of frakB differ by 3.5e-17 2.0e-16
+        t=1e-02: |F(t)#N F(t)-F#N F|/t^2=3.23  (/t: 0.0323)   |(F#N F)^-1-D_0-Gamma_fixed|/t=3.67
+        t=1e-03: |F(t)#N F(t)-F#N F|/t^2=3.48  (/t: 0.00348)   |(F#N F)^-1-D_0-Gamma_fixed|/t=3.9
+        t=1e-04: |F(t)#N F(t)-F#N F|/t^2=3.51  (/t: 0.000351)   |(F#N F)^-1-D_0-Gamma_fixed|/t=3.93
+   seed 23, |F*F'(0)|=1.9, |u_1* V X|=2.8e-16: Gamma fixed/moving rel.diff 9.9e-16; |form(j=2,i=2) at s=t|=1.16 (not divisible by s-t); entries of frakB differ by 6.9e-17 2.0e-16
+        t=1e-02: |F(t)#N F(t)-F#N F|/t^2=61.5  (/t: 0.615)   |(F#N F)^-1-D_0-Gamma_fixed|/t=4.47
+        t=1e-03: |F(t)#N F(t)-F#N F|/t^2=631  (/t: 0.631)   |(F#N F)^-1-D_0-Gamma_fixed|/t=4.7
+        t=1e-04: |F(t)#N F(t)-F#N F|/t^2=6.32e+03  (/t: 0.632)   |(F#N F)^-1-D_0-Gamma_fixed|/t=4.73

@@ -2,12 +2,13 @@
 
 Status: 29 December 2026. Written by an AI agent (Grok Bot using Grok Build); the certificate of Section 5 is a computer calculation in exact and ball
 arithmetic. An independent AI agent audited the first version (`AUDIT.md`: both theorems valid with minor fixes); its corrections 1-13, 15 and 16 are
-made in this version. No human has checked the text, and nobody has reconstructed the proof independently.
+made in this version. No human has checked the text. Two other AI agents, who were given only the statement, have proved Theorem 1 independently: `INDEPENDENT-PROOF-TRIANGULAR.md` and
+`INDEPENDENT-PROOF-TRIANGULAR-2.md`. Three further AI agents audited these two texts (added on 31 December 2026).
 
 ## 1. Setting and statements
 
 d channels with steps v_1,...,v_d in Z^2, S = shift, U = S(1 x C) on l^2(Z^2) x C^d, C in U(d). P = projection on the site 0,
-Q = 1-P, a_n = P U (QU)^{n-1} P in Mat_d, R(C) = sum_{n>=1} a_n^* a_n.
+Q = 1-P, a_n = P U (QU)^{n-1} P in Mat_d, R(C) = sum_{n>=1} a_n^\* a_n.
 - Triangular lattice: d = 3, channels 0,1,2, v_1 = e1, v_2 = e2, v_0 = -e1-e2. This is the lattice called hexagonal in [BGVW], taken from
   Kollar et al. [K, Eqs. (4)-(6)]; it is not the honeycomb lattice.
 - Square lattice: d = 4, channels E, W, N, S with steps e1, -e1, e2, -e2.
@@ -30,7 +31,7 @@ A(z) = sum a_n z^n. First-return decomposition: M = 1 + M A, so N := M^{-1} = 1 
 Hence |N| <= 2, and with v = Mu: |Av|^2 = |Mu-u|^2 = |Mu|^2 - 2Re<u,Mu> + |u|^2 <= |v|^2, so |A| <= 1. By Parseval, with
 dm = normalised arc length and boundary values almost everywhere,
 
-(2.1)  R = int A^*A dm = int N^*N dm - 1,   1 - R = int N^* rho N dm,  rho := M + M^* - 1 >= 0,  N^* rho N = 1 - A^*A.
+(2.1)  R = int A^\*A dm = int N^\*N dm - 1,   1 - R = int N^\* rho N dm,  rho := M + M^\* - 1 >= 0,  N^\* rho N = 1 - A^\*A.
 
 Symmetries. (S1) R(e^{ia}D(k_0)C) = R(C) (shift k and z). (S2) R(D^{-1}CD) = D^{-1}R(C)D for diagonal unitary D.
 (S3) R(Pi C Pi^{-1}) = Pi R(C) Pi^{-1} for permutations Pi of the channels induced by linear automorphisms of the lattice.
@@ -86,20 +87,20 @@ int_0^{r^2/4} du/(s+ue) = (Log(s+er^2/4) - Log s)/e. This is (3.1) with
 b(s,C) = -const int G(-s/e(theta),theta;s,C) dtheta/e(theta). At s = 0, G = const.Pi(C) with a non-zero constant and
 int_0^{2pi} dtheta/e(theta) = 2pi/sqrt(AB) /= 0, A = e_1(1+ie_1eta)^2, B = e_2(1+ie_2eta)^2.
 
-*Step 2: bound for N at a critical level.* Conjugate by a holomorphic V(C), V(C_0) = 1, such that V^{-1}Pi(C)V = Pi(C_0) = phi phi^*.
+*Step 2: bound for N at a critical level.* Conjugate by a holomorphic V(C), V(C_0) = 1, such that V^{-1}Pi(C)V = Pi(C_0) = phi phi^\*.
 In blocks with respect to phi + phi^perp, V^{-1}M_CV = [[beta Log s + O(1), O(1)],[O(1), a_1 + o(1)]] as (s,C) -> (0,C_0), where a_1 is the
 compression of a(0,C_0) to phi^perp. For C = C_0, Re M >= 1/2 gives Re a_1 >= 1/2 (the term b Log s contributes O(|s Log s|) to
 this block). By the Schur complement, after shrinking W and for 0 < |s| < eps, Im s >= 0, M_C is invertible and
 N_C = M_C^{-1} is bounded by a constant K. It is holomorphic in C.
 
-*Step 3: the outer function.* For |z| > 1 let M'_C(z) = int (1 - z^{-1}C^{-1}D(k)^{-1})^{-1}dk, N'_C = (M'_C)^{-1}. For unitary C,
-N'_C(z) = N_C(1/conj z)^*. For C in W, M'_C(z) = M_{C^+}(1/conj z)^* with C^+ = (C^{-1})^*, so Lemma 2.1 and Steps 1, 2 hold for M', N' with
+*Step 3: the outer function.* For |z| > 1 let M'\_C(z) = int (1 - z^{-1}C^{-1}D(k)^{-1})^{-1}dk, N'\_C = (M'\_C)^{-1}. For unitary C,
+N'\_C(z) = N_C(1/conj z)^\*. For C in W, M'\_C(z) = M_{C^+}(1/conj z)^\* with C^+ = (C^{-1})^\*, so Lemma 2.1 and Steps 1, 2 hold for M', N' with
 the lower half plane, and with the same points z_j(C), because conj(1/z_j(C^+)) is holomorphic in C and equals z_j(C) for unitary C.
 
 *Step 4.* For C in W let Gamma_C consist of the arcs {z_j(C)e^{is}: -eps < s < eps} and of arcs joining their end points close to
-the unit circle. Put R(C) = int_{Gamma_C} N'_C N_C dz/(2 pi i z) - 1, N_C and N'_C being the continuations from inside and
+the unit circle. Put R(C) = int_{Gamma_C} N'\_C N_C dz/(2 pi i z) - 1, N_C and N'\_C being the continuations from inside and
 outside. For unitary C, Gamma_C can be the circle and this is (2.1). On the critical arcs the integrand is, for fixed real s /= 0,
-holomorphic in C and bounded by K^2, so the integral is holomorphic in C. On the joining arcs N_C and N'_C are holomorphic in
+holomorphic in C and bounded by K^2, so the integral is holomorphic in C. On the joining arcs N_C and N'\_C are holomorphic in
 (z,C) (Lemma 2.1; M_{C_0} is invertible there since Re M_{C_0} >= 1/2), so the integral depends only on the end points, which are
 holomorphic in C. Hence R is holomorphic on W. []
 
@@ -139,7 +140,7 @@ f = r_0^2r_1^2+r_0^2r_2^2+r_1^2r_2^2 - 2r_0r_1r_2 cos(delta). By (S1)-(S3), disc
 *Proof.* (a) Cofactors of a unitary matrix: c_klc_lk = c_kkc_ll - conj(c_jj) det C, {j,k,l} = {0,1,2}; so m_klm_lk = r_k^2r_l^2 + r_j^2 -
 2r_0r_1r_2cos(delta). Row and column sums give m_01, m_10 = (1-Sr2+2r_2^2 +- J)/2; multiply out. (b) Take dC = iHC, H Hermitian. A linear
 relation sum alpha_j dr_j + beta d delta = 0 for all H reads Re tr(iHCW) + beta tr H = 0 with W = diag(w_j), w_j = alpha_j + i beta/r_j,
-i.e. CW - W^*C^* = 2i beta. Off the diagonal |c_ij||w_j| = |c_ji||w_i|. If J > 0 then |w_1| = |c_10/c_01||w_0|, |w_2| = |c_21/c_12||w_1|,
+i.e. CW - W^\*C^\* = 2i beta. Off the diagonal |c_ij||w_j| = |c_ji||w_i|. If J > 0 then |w_1| = |c_10/c_01||w_0|, |w_2| = |c_21/c_12||w_1|,
 |w_0| = |c_02/c_20||w_2| with quotients < 1, so W = 0. J < 0: same. []
 
 Omega := {(r,delta): 0<r_0<r_1<r_2<1, J^2(r,delta) > 0}, J^2(r,delta) defined by (a); it decreases in |delta| on [0,pi]. At delta = 0
@@ -201,10 +202,10 @@ number 2 each, hence index 0 each: impossible. []
 
 **4.6 (bad set).** T := {(r,delta) in Omega: f = 0, 1/r_0 < 1/r_1+1/r_2}. If (r,delta) in Omega is not in K or T, all C over it satisfy (i), (ii) of
 Proposition 3.1. *Proof.* Only (ii) is left. Let k /= k' be critical at the same level, D(k)Cu = lambda u, D(k')Cu' = lambda u'.
-Critical means sum|u_j|^2v_j = 0, so we may take |u_j| = |u'_j| = 1. Let A = diag(conj(Cu)) C diag(u), z = conj(u)u' (entrywise). A is
-unitary, A1 = 1, A^*1 = 1, Az =: z' has unimodular entries, prod z'_j/z_j = det D(k)/det D(k') = 1 and sum z'_j = <1,Az> = <1,z> = sum z_j. So the
+Critical means sum|u_j|^2v_j = 0, so we may take |u_j| = |u'\_j| = 1. Let A = diag(conj(Cu)) C diag(u), z = conj(u)u' (entrywise). A is
+unitary, A1 = 1, A^\*1 = 1, Az =: z' has unimodular entries, prod z'\_j/z_j = det D(k)/det D(k') = 1 and sum z'\_j = <1,Az> = <1,z> = sum z_j. So the
 elementary symmetric functions e_1, e_3 and e_2 = e_3 conj(e_1) of z and z' agree, and z' = P_s z for a permutation s. z is not
-proportional to 1 (else D(k) = D(k')). So B = P_s^{-1}A fixes 1 and z: B = 1+(e^{it}-1)nn^*, |n| = 1, n orthogonal to 1 and z; |b_ij| = |b_ji|.
+proportional to 1 (else D(k) = D(k')). So B = P_s^{-1}A fixes 1 and z: B = 1+(e^{it}-1)nn^\*, |n| = 1, n orthogonal to 1 and z; |b_ij| = |b_ji|.
 s = 1: J = 0. s = (i k): |a_ii| = |b_ki| = |b_ik| = |a_kk|, so r_i = r_k. Both are excluded. s a 3-cycle: r_j = |e^{it}-1||n_i||n_k| up to
 relabelling, so 1/r_j is proportional to |n_{l(j)}|; sum conj(n_j) = sum conj(n_j)z_j = 0 with z not proportional to 1 means that the |n_j| satisfy the
 strict triangle inequalities. The symmetry of |b_ij|^2 gives J = +-(1-Sr2), i.e. f = 0. []
@@ -214,38 +215,38 @@ over the same r with kappa = 0 = e_2, f = 0, and f(r,.) has at most one zero in 
 
 **4.7 (fixed r).** Let G(x) = (r_0^2-x)^{-1/2}-(r_1^2-x)^{-1/2}-(r_2^2-x)^{-1/2}, 0 <= x < r_0^2. For sigma_0<0<sigma_1,sigma_2: e_2 = |sigma_0|sigma_1sigma_2G(kappa^2). If G(x) = 0 then
 G'(x) > 0 (a = b+c implies a^3 > b^3+c^3); G -> +infinity at r_0^2. So if 1/r_0 > 1/r_1+1/r_2 all (r,delta) in Omega are of type I and not in T; if
-equality holds, K occurs only for kappa = 0. Let now 1/r_0 < 1/r_1+1/r_2 and let kappa_* in (0,r_0) be the zero of G(kappa^2). Middle saddles have
-|kappa| < kappa_*, degenerate points kappa = +-kappa_*. S(kappa) has S' = kappa G, so 0 < S <= r_1+r_2-r_0 < 1 for |kappa| <= kappa_*. The two signs of c are exchanged by
+equality holds, K occurs only for kappa = 0. Let now 1/r_0 < 1/r_1+1/r_2 and let kappa_\* in (0,r_0) be the zero of G(kappa^2). Middle saddles have
+|kappa| < kappa_\*, degenerate points kappa = +-kappa_\*. S(kappa) has S' = kappa G, so 0 < S <= r_1+r_2-r_0 < 1 for |kappa| <= kappa_\*. The two signs of c are exchanged by
 (kappa,sigma,c,delta) -> (-kappa,sigma,-c,-delta) (complex conjugation). Take c = -(1-S^2)^{1/2} and let delta(kappa) be defined by (4.1). From
-delta = X-sum psi_j, dpsi_j = -dkappa/sigma_j, dX = -(kappa/c)sum dkappa/sigma_j: delta' = -(1-kappa/c)G(kappa^2). Let L = {|kappa|<kappa_*: J^2(r,delta(kappa)) > 0}.
-**Claim.** L is empty or an interval (-kappa_*,b), delta is increasing on it with values in (0,pi), J^2(r,delta(-kappa_*)) > 0, and b = kappa_* or
-J^2 = 0 at b. Hence, with delta^- = delta(-kappa_*), delta^+ = delta(kappa_*): the points (r,delta) in Omega with 0 <= delta <= pi of type II are those with
-delta^- < delta < delta(b), those of type K are delta^- and (if b = kappa_*) delta^+, all others have type I. If L is empty all are of type I.
+delta = X-sum psi_j, dpsi_j = -dkappa/sigma_j, dX = -(kappa/c)sum dkappa/sigma_j: delta' = -(1-kappa/c)G(kappa^2). Let L = {|kappa|<kappa_\*: J^2(r,delta(kappa)) > 0}.
+**Claim.** L is empty or an interval (-kappa_\*,b), delta is increasing on it with values in (0,pi), J^2(r,delta(-kappa_\*)) > 0, and b = kappa_\* or
+J^2 = 0 at b. Hence, with delta^- = delta(-kappa_\*), delta^+ = delta(kappa_\*): the points (r,delta) in Omega with 0 <= delta <= pi of type II are those with
+delta^- < delta < delta(b), those of type K are delta^- and (if b = kappa_\*) delta^+, all others have type I. If L is empty all are of type I.
 *Proof.* On L, (4.2) with e_2 < 0 gives (c-kappa)(c+3kappa) > 0, so c < kappa < -c/3 and delta' > 0. delta = 0, pi do not occur on L: conjugation would give a
-second middle saddle. At kappa = +-kappa_*, e_2 = 0 and (4.1) gives r_0r_1r_2 sin(delta) = S kappa^3+|c|(kappa^2S+|sigma_0|sigma_1sigma_2), positive at kappa_*. Let (a,b) be a component of L
-with delta in (0,pi). If a > -kappa_*, then J^2 = 0 at a and, J^2(r,.) being decreasing on [0,pi], J^2 < 0 right of a: contradiction. So a = -kappa_*, and
-J^2(r,delta^-) >= J^2(r,delta(kappa)) > 0. In a component with delta in (-pi,0) the same argument gives b = kappa_*, but sin delta(kappa_*) > 0: contradiction.
-delta^- > 0, because at delta = 0 conjugation would give two degenerate points. If J^2 > 0 at kappa_* or at -kappa_*, then L contains points near it; so
-delta^+ belongs to Omega only if b = kappa_*, and if L is empty there are no points of K over r. The branch c > 0 gives the values -delta(kappa). []
-On K, (4.2) reads f = kappa^3(3kappa-2c): f > 0 at delta^+; f = kappa_*^3(3kappa_*-2|c|) at delta^-. f is increasing in delta on [0,pi].
+second middle saddle. At kappa = +-kappa_\*, e_2 = 0 and (4.1) gives r_0r_1r_2 sin(delta) = S kappa^3+|c|(kappa^2S+|sigma_0|sigma_1sigma_2), positive at kappa_\*. Let (a,b) be a component of L
+with delta in (0,pi). If a > -kappa_\*, then J^2 = 0 at a and, J^2(r,.) being decreasing on [0,pi], J^2 < 0 right of a: contradiction. So a = -kappa_\*, and
+J^2(r,delta^-) >= J^2(r,delta(kappa)) > 0. In a component with delta in (-pi,0) the same argument gives b = kappa_\*, but sin delta(kappa_\*) > 0: contradiction.
+delta^- > 0, because at delta = 0 conjugation would give two degenerate points. If J^2 > 0 at kappa_\* or at -kappa_\*, then L contains points near it; so
+delta^+ belongs to Omega only if b = kappa_\*, and if L is empty there are no points of K over r. The branch c > 0 gives the values -delta(kappa). []
+On K, (4.2) reads f = kappa^3(3kappa-2c): f > 0 at delta^+; f = kappa_\*^3(3kappa_\*-2|c|) at delta^-. f is increasing in delta on [0,pi].
 
-**Proposition 4.8.** Let r_* = (1/3,2/3,2/3). Every point of Omega \ (K u T) can be joined in Omega \ (K u T) to points with
-r -> r_* and J -> 0.
+**Proposition 4.8.** Let r_\* = (1/3,2/3,2/3). Every point of Omega \ (K u T) can be joined in Omega \ (K u T) to points with
+r -> r_\* and J -> 0.
 *Proof.* By conjugation let 0 <= delta <= pi. Write e for a small positive continuous function on the path.
 *Type II.* Coordinates: sigma in Sg = {sigma_0<0<-sigma_0<sigma_1<sigma_2, e_2<0, S<1, 3h<1-S^2}, h = |e_2|, a sign for c = +-(1-S^2)^{1/2}, and
 kappa = (c+theta D)/3, D = (c^2-3h)^{1/2}. (4.2) becomes J^2 = (c-kappa)^2(4-theta^2)D^2/3, f = (kappa^2+h)(theta^2-1)D^2/3. (J^2 > 0 forces c^2 > 3h: the maximum of (c-kappa)(c+3kappa) is 4c^2/3.)
 So type II is |theta| < 2, and T is theta = +-1. Keep
 theta and the sign of c. Sg is star-shaped with respect to 0 and its directions (-a,b,1), b/(1+b) < a < b < 1, form a connected set, so Sg is
 connected. (-1/3,2/3,2/3) is in its closure: b = 1-q, a = b/(1+b)+q/4, S = 1-q, q -> 0 (then 3h = 2q/3+O(q^2) < 1-S^2 = 2q-q^2). Along this path c, D, kappa -> 0, so
-r -> r_*, J -> 0. A middle saddle is present all the time, so K is avoided.
+r -> r_\*, J -> 0. A middle saddle is present all the time, so K is avoided.
 *Type I*, cases:
 (B1) 1/r_0<1/r_1+1/r_2, L not empty, delta > delta^+. Lower delta to delta^+ +e (f > 0 there, so T is avoided). The point delta^+ is given by sigma with
 e_2(sigma) = 0, c = -(1-S^2)^{1/2}, kappa = theta c, and J^2 = c^4(1-theta)^3(1+3theta) > 0, so -1/3 < theta < 0. Keep theta and move sigma = l(-b/(1+b),b,1), 0<b<1, S < 1,
-to b -> 1, S -> 1. Then r = (kappa^2+sigma^2)^{1/2} -> r_*, J -> 0, and along the path f > 0 on K and (r,delta^+ +e) has type I.
+to b -> 1, S -> 1. Then r = (kappa^2+sigma^2)^{1/2} -> r_\*, J -> 0, and along the path f > 0 on K and (r,delta^+ +e) has type I.
 (B2) same, but delta < delta^- and f(r,delta) > 0. Raise delta to delta^- -e; f stays positive, so f = kappa^3(3kappa-2c) > 0 at delta^-, i.e. kappa = theta c with 2/3 < theta < 1. Keep
 theta and move sigma as in (B1), with the points (r,delta^- -e).
 (B3) 1/r_0 >= 1/r_1+1/r_2. After a small change of r_0 the inequality is strict; lower delta to 0. The set {r_0<r_1<r_2, r_1+r_2<1+r_0,
-r_0 < r_1r_2/(r_1+r_2)} is convex (r_1r_2/(r_1+r_2) is concave) and r_* is in its closure; go straight to r_*, delta = 0. There are no points of K, T.
+r_0 < r_1r_2/(r_1+r_2)} is convex (r_1r_2/(r_1+r_2) is concave) and r_\* is in its closure; go straight to r_\*, delta = 0. There are no points of K, T.
 (B4) 1/r_0<1/r_1+1/r_2, f(r,delta) < 0. Then delta < delta^- or L is empty, since f > 0 for delta >= delta^+. Lower delta to 0: f decreases, the type stays I.
 At delta = 0 all points are of type I (4.7), and f = 2r_0r_1r_2(g-1), g = (r_0r_1/r_2+r_0r_2/r_1+r_1r_2/r_0)/2; so g < 1. Scale r -> l r, l < 1 small (g is
 homogeneous of degree 1), then lower r_0 to slightly below r_1r_2/(r_1+r_2), where g = (r_1^2+r_1r_2+r_2^2)/(r_1+r_2) < 1; g is convex in r_0, so g < 1
@@ -254,43 +255,43 @@ on the way. Continue with (B3).
  If g(r) >= 1, make g(r) > 1 by a small scaling (if L becomes non-empty use (B1), (B2)) and lower delta to 0. Write r_j = t/sin A_j, A_0>A_1>A_2>0,
 A_0+A_1+A_2 = pi. The conditions r_1+r_2<1+r_0, g > 1 are 1/(cot A_0+cot A_1+cot A_2) < t < 1/(csc A_1+csc A_2-csc A_0). This interval is not empty, because
 csc A-cot A = tan(A/2) and cot(A_0/2) = tan((A_1+A_2)/2) > tan(A_1/2)+tan(A_2/2). So the set is connected; for A_1, A_2 -> 0, A_1/A_2 -> 1
-both bounds are ~ 2A_2/3 and r -> r_*. At delta = 0 type K does not occur and T is g = 1.
+both bounds are ~ 2A_2/3 and r -> r_\*. At delta = 0 type K does not occur and T is g = 1.
  If g(r) < 1, lower delta to delta_T+e, cos(delta_T) = g(r). On T put a_j = r_j^{-2}/sum r_i^{-2} (so a_0>a_1>a_2, sum a_j = 1), E = a_0a_1+a_0a_2+a_1a_2 > 1/4, and
 r_j = h(a_0a_1a_2/a_j)^{1/2}. Then g = h/2, Sr2 = h^2E, and (4.1) is solved by sigma_j = h(1/2-a_j), S = h/2, c = -(1-h^2/4)^{1/2}, kappa = +-(h/2)(4E-1)^{1/2}:
 two extrema (e_2 = kappa^2 > 0, S > 0), with c-kappa of the same sign if h^2E < 1. (r,delta_T) lies in Omega and has type I, i.e. one maximum and one
-minimum, so h^2E > 1 there (h^2E = 1 would mean J = 0). T_+ = {(a,h): a_0>a_1>a_2>0, sum a_j = 1, sum a_j^2 < 1/2, E^{-1/2}<h<2} is connected, and a -> (4,1,1)/6, h -> 2 gives r -> r_*, J^2 =
+minimum, so h^2E > 1 there (h^2E = 1 would mean J = 0). T_+ = {(a,h): a_0>a_1>a_2>0, sum a_j = 1, sum a_j^2 < 1/2, E^{-1/2}<h<2} is connected, and a -> (4,1,1)/6, h -> 2 gives r -> r_\*, J^2 =
 (1-h^2E)^2 -> 0. Follow such a path in T_+, shifted to delta_T+e. As long as the path in T_+ does not meet K, the type is I and f > 0. If it
 meets K, the first time is at a point of K with f = 0, hence at delta^-, not delta^+; slightly before, L is not empty, the type is I and f > 0, so
 (B1) or (B2) applies. []
 
-## 5. The coin C_* and a certificate that R(C_*) is simple
+## 5. The coin C_\* and a certificate that R(C_\*) is simple
 
-C_* = (1/3)[[1,2,2],[2,-2,1],[2,1,-2]] = 2nn^T - 1, n = (2,1,1)/sqrt(6).
+C_\* = (1/3)[[1,2,2],[2,-2,1],[2,1,-2]] = 2nn^T - 1, n = (2,1,1)/sqrt(6).
 
-**5.1 (regular levels).** The critical points of C_* lie at levels z with z^3 = +-1 only. *Proof.* C_* has r = r_*, delta = 0, J = 0; (4.1), (4.2) do
+**5.1 (regular levels).** The critical points of C_\* lie at levels z with z^3 = +-1 only. *Proof.* C_\* has r = r_\*, delta = 0, J = 0; (4.1), (4.2) do
 not need J /= 0. sigma_1 = +-sigma_2. If sigma_1 = -sigma_2, (4.1) gives kappa+i sigma_0 = (1/3)e^{iX} and S = sigma_0 = sin X, so sin X = 0. If sigma_1 = sigma_2 = s: the imaginary
 part of prod(kappa+i sigma_j) = (4/27)e^{iX} gives s(2kappa^2-8/27)+sigma_0(2kappa^2-16/27) = 0; with y = 27kappa^2, squaring:
 (3-y)(8-y)^2 = (12-y)(4-y)^2, i.e. 19y^2 = 20y^2, y = 0, so s = +-2/3, sigma_0 = -+1/3, sin X = +-1. X = 3 omega/2 mod pi in both cases. []
-By Lemma 2.2, R is continuous at C_*.
+By Lemma 2.2, R is continuous at C_\*.
 
 **5.2 (density).** In this subsection omega denotes the argument of z: z = e^{i omega}, x = 3 omega in (0,pi), tau = tan(x/2), z e^{ik.v_j} = e^{i phi_j}, t_j = tan(phi_j/2), sum phi_j = x. By Sherman-Morrison,
-(1-zU(k))^{-1} = (1+zD)^{-1} + (i/2)(n_jn_l(1+it_j)(1-it_l))_{jl}/g, g = sum n_j^2t_j. So spectral points are g = 0 with eigenvector phi^_j = n_j(1+it_j),
-|phi^|^2 = 2 dg/d omega, and rho = (1/4pi) int delta(g) phi^ phi^^* dphi_1dphi_2. With s = t_1+t_2, p = t_1t_2, t_0 = (tau(1-p)-s)/(1-p+tau s): g = 0 iff
+(1-zU(k))^{-1} = (1+zD)^{-1} + (i/2)(n_jn_l(1+it_j)(1-it_l))\_{jl}/g, g = sum n_j^2t_j. So spectral points are g = 0 with eigenvector phi^\_j = n_j(1+it_j),
+|phi^|^2 = 2 dg/d omega, and rho = (1/4pi) int delta(g) phi^ phi^^\* dphi_1dphi_2. With s = t_1+t_2, p = t_1t_2, t_0 = (tau(1-p)-s)/(1-p+tau s): g = 0 iff
 1-p = s(4-tau s)/(4tau+s); then t_0 = -s/4, t_{1,2} = (s+-Y)/2, Y^2 = (s^3+12s-16tau)/(s+4tau), and collecting the Jacobians
 (dphi_j = 2dt_j/(1+t_j^2), dt_1dt_2 = ds dY/2, (1+t_1^2)(1+t_2^2) = (1-p)^2+s^2, 1+t_0^2 = (1+tau^2)((1-p)^2+s^2)/(1-p+tau s)^2)
-  rho = (24/pi) sum_{+-} int_{Y^2>0} phi^ phi^^* dmu,   dmu = ds/(|s|(16+s^2)Y).
-The exchange of channels 1, 2 commutes with C_*, so R splits into the odd line (e_1-e_2)/sqrt2 and the even block span(e_0,(e_1+e_2)/sqrt2). The odd
+  rho = (24/pi) sum_{+-} int_{Y^2>0} phi^ phi^^\* dmu,   dmu = ds/(|s|(16+s^2)Y).
+The exchange of channels 1, 2 commutes with C_\*, so R splits into the odd line (e_1-e_2)/sqrt2 and the even block span(e_0,(e_1+e_2)/sqrt2). The odd
 component of phi^ is iY/sqrt(12), the even one is (sqrt(2/3)(1-is/4), (1+is/2)/sqrt3), so
 (5.1)  rho_odd = (4/pi) int Y^2 dmu,   det rho_even = (288/pi^2)(m_0m_2-m_1^2),  m_k = int s^k dmu.
 (Check: numerically the mean of rho over the circle is the identity, as it must be; code/szego.py.)
 
 **5.3 (inequalities).** (In 5.3 and 5.4, S is the lower bound in (5.2), m_1, m_2 are the coefficients of log det M, and dm is the normalised measure on the
-circle; the moments m_k of 5.2 are not meant.) B := 1-A^*A = N^* rho N on an invariant block of size m; det(1-R)^{1/m} >= int det(B)^{1/m} dm (concavity of det^{1/m}),
+circle; the moments m_k of 5.2 are not meant.) B := 1-A^\*A = N^\* rho N on an invariant block of size m; det(1-R)^{1/m} >= int det(B)^{1/m} dm (concavity of det^{1/m}),
 det B = det rho |det N|^2. det M has no zero in the disc and det M(0) = 1; let log det M = m_1w+m_2w^2+..., w = z^3. For a trigonometric
 polynomial pi(x) = 1+2c_1cos x+2c_2cos 2x >= 0, Fatou (log|det N| is bounded above) gives int pi log|det N| dm >= -(c_1m_1+c_2m_2).
 Jensen with the weight pi:
 (5.2)  det(1-R_even) >= S^2,  log S >= (1/2)int pi log det rho_even - c_1m_1 - c_2m_2 - int pi log pi;   1-R_odd >= exp int log rho_odd.
-Also R >= R_60 := sum_{n<=60} a_n^*a_n, an exact rational matrix.
+Also R >= R_60 := sum_{n<=60} a_n^\*a_n, an exact rational matrix.
 
 **5.4 (numbers).** `code/cert_cstar.py` (output `code/cert_cstar.out`) uses integers for R_60, m_1 = 4/9, m_2 = 8/81, and Arb balls for the
 integrals, with c_1 = 3/16, c_2 = -1/8. m_0m_2-m_1^2 = (1/2)int int (s-s')^2 dmu dmu' and int Y^2dmu are monotone in the density, so on each cell of a
@@ -306,21 +307,21 @@ to 64, the rest is dropped; s_0 in [0,1/64], then ratio 1.006 up to 16. Tail: ke
 integrals scale to det rho_even >= V s_0^{-2}, rho_odd >= V' s_0^{-2} with explicit constants V, V', and s_0^3 <= 16tau <= 32/(pi-x). Result:
   R_odd >= 0.22708, lambda_max(R_even) >= 0.43254;  int pi log det rho_even >= -0.53829, int log rho_odd >= -0.32642, S >= 0.67163.
 Since (1-lambda_max)(1-lambda_min) >= S^2 on the even block: lambda_min(R_even) <= 1-S^2/(1-0.43254) <= 0.2051 and R_odd <= 1-e^{-0.32642} <= 0.2785. So
-**the eigenvalues of R(C_*) are <= 0.2051, in [0.2270,0.2785], >= 0.4325: R(C_*) is simple.** (Floating-point values: 0.0610, 0.2273, 0.4327.)
+**the eigenvalues of R(C_\*) are <= 0.2051, in [0.2270,0.2785], >= 0.4325: R(C_\*) is simple.** (Floating-point values: 0.0610, 0.2273, 0.4327.)
 
 ## 6. Proof of Theorem 1
 
 Let Sigma be the union of {r_j = 0}, {r_i = r_k}, {J = 0} and the preimages of K u T (for all orders of the r_j). It is closed (4.6),
 semialgebraic (K and T are projections of semialgebraic sets) and null, and R is real-analytic off Sigma (4.6, Prop. 3.1). Let G_1 be a component of U(3) \ Sigma; after a permutation (S3) r_0<r_1<r_2 on G_1. Take C in G_1.
-By 4.8 and path lifting (4.1) there are C_n in G_1 with r(C_n) -> r_*, J(C_n) -> 0. Let C_n -> C' along a subsequence. The numbers r_j, J
+By 4.8 and path lifting (4.1) there are C_n in G_1 with r(C_n) -> r_\*, J(C_n) -> 0. Let C_n -> C' along a subsequence. The numbers r_j, J
 determine all |c_ij|, so 3|C'| = [[1,2,2],[2,2,1],[2,1,2]]. Make the first row and column of 3C' positive by diagonal unitaries: orthogonality of
-rows 0, 1 reads 2+4e^{ia}+2e^{ib} = 0, so e^{ib} = 1, e^{ia} = -1; same for rows 0, 2. So C' = D_1C_*D_2, and R(C') = D_2^{-1}R(C_*)D_2 is simple by
+rows 0, 1 reads 2+4e^{ia}+2e^{ib} = 0, so e^{ib} = 1, e^{ia} = -1; same for rows 0, 2. So C' = D_1C_\*D_2, and R(C') = D_2^{-1}R(C_\*)D_2 is simple by
 Section 5; R is continuous at C' (5.1, S1, S2). So Delta(C_n) /= 0 for large n, Delta is not identically 0 on G_1, and its zero set in G_1 is
 null. There are at most countably many components. []
 
 ## 7. The four tabulated doublings of the source
 
-**Lemma 7.1.** Let W be unitary or antiunitary with WP = PW and WUW^{-1} = mu U, |mu| = 1. Then R commutes with W_0 = W|_{ran P}.
+**Lemma 7.1.** Let W be unitary or antiunitary with WP = PW and WUW^{-1} = mu U, |mu| = 1. Then R commutes with W_0 = W|\_{ran P}.
 (W_0a_nW_0^{-1} = mu^n a_n or its conjugate version.) The eigenvalue doubles if such W_0 act irreducibly on a plane.
 1. *Grover, square* (C = |1><1|/2-1). All permutations of channels commute with C; the symmetry group D_4 of the lattice acts, and
    C^4 = 1 + 1 + (plane spanned by E-W, N-S). One eigenvalue of multiplicity at least two; that the other eigenvalues are different from it is
@@ -336,7 +337,7 @@ null. There are at most countably many components. []
    the walk is a family of two-state walks on the line in the variable a; channel 1 is the right mover (1 time step), channel 2 followed by
    0 the left mover (2 steps). With t = z^3, the reflection amplitude F of a half line satisfies, for u = tF, u^2-sqrt2(1-t)u-t = 0,
    u = (1-t-(1+t^2)^{1/2})/sqrt2. e_0, e_1 at the origin are the two inputs of one node; after the node the right output returns only as
-   left mover and the left output only as right mover, both with amplitude +-F times a power of z. So R = |F|_2^2 1 on span(e_0,e_1),
+   left mover and the left output only as right mover, both with amplitude +-F times a power of z. So R = |F|\_2^2 1 on span(e_0,e_1),
    |F|^2 = (1/2)(1+sum_{k>=1} binom(1/2,k)^2) = 2/pi. The state e_2 is alone in its sector: A = -u^2/t, |u^2|^2 = 8/pi-2. So R(C_0^3) =
    (2/pi)1_2 + (8/pi-2): the doubling is the known scalarity of the return operator of two-state walks on the line (Section 4.1.3 of [BGVW]).
 5. *C_F^3* (the Fourier coin of Figure 4 of the source, not in its table; added after the audit): C = (w^{jk})/sqrt3, w = e^{2 pi i/3}. With D = diag(1,w,w^2):
@@ -358,16 +359,16 @@ and compares 4 with a direct propagation.
 that only finitely many levels of C_sq are critical. With Theorem 2: *R(C) is simple for almost every C in every component of G whose closure
 contains C_sq.* This uses [E, Theorem 1], which I have read but not re-computed; Theorem 1 above does not use [E].
 
-**8.2 (finite time).** Let R_N(C) = sum_{n<=N} a_n^*a_n. There is N_0 such that for almost every C in U(4) all R_N(C), N >= N_0, are simple; also R_2(C) is
+**8.2 (finite time).** Let R_N(C) = sum_{n<=N} a_n^\*a_n. There is N_0 such that for almost every C in U(4) all R_N(C), N >= N_0, are simple; also R_2(C) is
 simple for almost every C. *Proof.* R_N is a polynomial in the entries of C and conj C and U(4) is connected, so the discriminant of R_N is identically
-zero or non-zero almost everywhere. R_N(C_sq) -> R(C_sq), which is simple by [E]; so the first case is excluded for N >= N_0. R_2 = C^* L C with
-L = diag(|c_WE|^2,|c_EW|^2,|c_SN|^2,|c_NS|^2) in the order E, W, N, S. [] The first statement also holds on the triangular lattice, with C_* in place of C_sq. This says nothing about the limit N -> infinity.
+zero or non-zero almost everywhere. R_N(C_sq) -> R(C_sq), which is simple by [E]; so the first case is excluded for N >= N_0. R_2 = C^\* L C with
+L = diag(|c_WE|^2,|c_EW|^2,|c_SN|^2,|c_NS|^2) in the order E, W, N, S. [] The first statement also holds on the triangular lattice, with C_\* in place of C_sq. This says nothing about the limit N -> infinity.
 
 **8.3 (the gap).** What is missing for U(4) is exactly this: *for every connected component of G in U(4), one coin in the component (or in its closure, with
 almost every level regular) for which R is simple.* The complement of G contains hypersurfaces where two critical levels cross, where two critical points
 merge, or where U(k) has a double eigenvalue, and numerically coins with 16, 20, 24, 28 and 32 critical points occur, so that G has several components. Lemma 2.2 gives continuity of R across such a wall, but I see no unique continuation:
 when two levels cross, N has two logarithmic singularities that merge, and a formal calculation (not used here) gives a term of order t/log^4|t| in the
-distance t to the wall. For d = 3 the difficulty is removed by Proposition 4.8, which moves every component to the same coin C_*. For d = 4 the
+distance t to the wall. For d = 3 the difficulty is removed by Proposition 4.8, which moves every component to the same coin C_\*. For d = 4 the
 moduli space has dimension 10 instead of 4, and I found neither a list of the components nor a coin that all of them approach. I also found no symmetry or
 other reason that would force a double eigenvalue on an open set of U(4); numerically 60 random coins of U(4) and 60 of U(3) are simple (project scout report of 5 December 2026), and so are 394 Haar coins
 of U(4) in the audit (sums over 200 steps); this is not a proof.

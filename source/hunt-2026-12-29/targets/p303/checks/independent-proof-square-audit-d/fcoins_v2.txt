@@ -1,0 +1,81 @@
+[SS+]
+   Re F1   0.016012083      printed 0.01601      agrees
+   Im F1   -2.0729504e-5    printed -0.0000207   agrees
+   F2(12)  -0.0020978693    printed -0.0020979   agrees
+   F2(21)  -0.0005931564    printed -0.00059316  agrees
+   F3      -0.0031828077    printed -0.003183    agrees
+   Re F4   -0.9536453       printed -0.9536      agrees
+   Im F4   2.9883385e-92    printed 0            agrees
+   F5      1.307275e-5      printed 1.3073e-5    agrees
+   F6      -150.6498        printed -150.6       agrees
+[SS-]
+   Re F1   0.0056493476     printed 0.005649     agrees
+   Im F1   0.0005726956     printed 0.000573     agrees
+   F2(12)  0.000171299      printed 0.00017130   agrees
+   F2(21)  -9.7654125e-5    printed -9.7654e-5   agrees
+   F3      -0.00010045203   printed -0.0001005   agrees
+   Re F4   -0.41625191      printed -0.4163      agrees
+   Im F4   5.9278601e-93    printed 0            agrees
+   F5      -1.168896        printed -1.16890     agrees
+   F6      -1.0723646       printed -1.072       agrees
+[EE+]
+   Re F1   -0.031887969     printed -0.03189     agrees
+   Im F1   0.013922513      printed 0.01392      agrees
+   F2(12)  0.005456394      printed 0.0054564    agrees
+   F2(21)  0.042185988      printed 0.042186     agrees
+   F3      -0.00016607344   printed -0.0001661   agrees
+   Re F4   0.026578482      printed 0.02658      agrees
+   Im F4   -5.606088e-93    printed 0            agrees
+   F5      6.6190293e+10    printed 6.6190e10    agrees
+   F6      -13.88918        printed -13.89       agrees
+[EE-]
+   Re F1   0.042480881      printed 0.04248      agrees
+   Im F1   -0.00079559919   printed -0.000796    agrees
+   F2(12)  -0.072361425     printed -0.072361    agrees
+   F2(21)  -0.0019818789    printed -0.0019819   agrees
+   F3      -0.0087830535    printed -0.008783    agrees
+   Re F4   0.8213481        printed 0.8213       agrees
+   Im F4   -1.1768567e-93   printed 0            agrees
+   F5      946.82331        printed 946.82       agrees
+   F6      -3781.2912       printed -3781        agrees
+[B>]
+   Re F1   -0.0031109134    printed -0.003111    agrees
+   Im F1   0.010827077      printed 0.01083      agrees
+   F2(12)  0.00029757022    printed 0.00029757   agrees
+   F2(21)  0.00018694328    printed 0.00018694   agrees
+   F3      -0.0048342005    printed -0.004834    agrees
+   Re F4   0.22962357       printed 0.2296       agrees
+   Im F4   -3.0340687e-92   printed 0            agrees
+   F5      0.00019884287    printed 1.98843e-4   agrees
+   F6      -18.494586       printed -18.49       agrees
+[B<]
+   Re F1   0.0025324669     printed 0.002532     agrees
+   Im F1   -0.0088138787    printed -0.008814    agrees
+   F2(12)  -0.0041379495    printed -0.0041380   agrees
+   F2(21)  -0.00014743395   printed -0.00014743  agrees
+   F3      -0.0048342005    printed -0.004834    agrees
+   Re F4   -0.63604418      printed -0.6360      agrees
+   Im F4   1.862473e-92     printed 0            agrees
+   F5      2.2055876        printed 2.2056       agrees
+   F6      -18.494586       printed -18.49       agrees
+[C+]
+   Re F1   -0.13696393      printed -0.13696     agrees
+   Im F1   0.11647915       printed 0.11648      agrees
+   F2(12)  -0.0079915755    printed -0.0079916   agrees
+   F2(21)  -0.0022680985    printed -0.0022681   agrees
+   F3      -3.2955141e-5    printed -3.296e-5    agrees
+   Re F4   5.5261934        printed 5.526        agrees
+   Im F4   -1.5388082       printed -1.539       agrees
+   F5      -7.536182e-5     printed -7.536e-5    agrees
+   F6      2.7951459e-5     printed 2.795e-5     agrees
+[C-]
+   Re F1   -0.12961096      printed -0.12961     agrees
+   Im F1   0.11581005       printed 0.11581      agrees
+   F2(12)  -0.0012739045    printed -0.0012739   agrees
+   F2(21)  -0.011388836     printed -0.011389    agrees
+   F3      -0.00013971111   printed -1.397e-4    agrees
+   Re F4   2.3935283        printed 2.394        agrees
+   Im F4   -5.2843861       printed -5.284       agrees
+   F5      0.0096309629     printed 0.009631     agrees
+   F6      6.2319241e-6     printed 6.232e-6     agrees
+entries that differ by more than one unit of the last printed digit: 0

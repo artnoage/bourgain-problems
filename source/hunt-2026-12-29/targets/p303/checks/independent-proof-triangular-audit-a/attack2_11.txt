@@ -1,0 +1,2 @@
+coins r tested: region I 125, region II 154; intersections found 270; violating Lemma 2: 0
+(region II, v_M<=1, number of double points) -> count [((np.False_, np.False_, 0), 70), ((np.False_, np.True_, 0), 55), ((np.True_, np.False_, 0), 19), ((np.True_, np.True_, 2), 135)]

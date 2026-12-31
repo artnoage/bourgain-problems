@@ -1,0 +1,14 @@
+SS+ unitarity 2.3e-120
+   critical points mod iota: 10, energies: ['1.40351e-121', '1e-05', '0.0864119', '0.219373', '0.327522', '1.05716', '1.4057', '1.82399', '2.05949', '2.62947']
+   evaluations of M: 930
+nq,ns 12 12 time 3.5 
+nq,ns 24 12 time 4.7 diff to previous 6.79e-16
+nq,ns 24 16 time 5.8 diff to previous 1.87e-09
+nq,ns 24 24 time 7.4 diff to previous 3.68e-11
+nq,ns 32 24 time 9.4 diff to previous 8.68e-22
+nq,ns 32 32 time 10.9 diff to previous 1.02e-14
+nq,ns 32 48 time 16.3 diff to previous 3.24e-18
+
+real	0m58.674s
+user	5m53.452s
+sys	0m0.987s

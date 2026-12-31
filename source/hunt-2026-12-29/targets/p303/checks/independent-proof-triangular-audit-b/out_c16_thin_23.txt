@@ -1,0 +1,12 @@
+shape 0 0 0
+shape 1 57 0
+shape 2 114 0
+shape 3 180 1
+shape 4 240 1
+shape 5 303 1
+shape 6 366 1
+shape 7 426 1
+thin done 1
+[('I thin I', 54), ('V2+9l2=1 thin A', 24), ('V2+9l2=1 thin B', 24), ('V2+9l2=1 thin C-', 24), ('V2+l2=1 thin A', 6), ('V2+l2=1 thin D', 24), ('e1=1 thin A', 24), ('e1=1 thin B', 24), ('near bdry B thin A', 9), ('near bdry B thin B', 9), ('near bdry B thin C+', 9), ('near bdry B thin C-', 9), ('near bdry B thin D', 15), ('near bdry B thin E', 9), ('sum r=.4 thin A', 24), ('sum r=.4 thin B', 24), ('sum r=.4 thin C-', 24), ('sum r=.4 thin E', 24), ('sum r=1 thin A', 24), ('sum r=1 thin B', 24), ('sum r=1 thin C-', 24), ('sum r=1 thin E', 24), ('vM=1 thin C+', 18), ('vM=1 thin D', 24), ('vM>1 thin C+', 18), ('vM>1 thin D', 24)]
+paths: 540  failures: 1
+('sum r=1 thin', 'E', 'crossed 7', ['0.00539638317595829', '0.0053963831773048', '0.989207233646737'], '3.13860366915846', ['0.0278864366451536', '0.0286531524773761', '0.988878525785668'], '0.394662984826635')

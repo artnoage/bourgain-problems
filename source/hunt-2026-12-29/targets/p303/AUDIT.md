@@ -26,7 +26,7 @@ an argument. The most serious issues are:
 
 ## 1. Claim as stated
 
-U = S(1 x C) on l^2(Z^2) x C^d, P = projection on one site, Q = 1-P, a_n = PU(QU)^{n-1}P, R(C) = sum_{n>=1} a_n^*a_n; Delta = discriminant of R(C).
+U = S(1 x C) on l^2(Z^2) x C^d, P = projection on one site, Q = 1-P, a_n = PU(QU)^{n-1}P, R(C) = sum_{n>=1} a_n^\*a_n; Delta = discriminant of R(C).
 
 - *Theorem 1.* d = 3, steps v_1, v_2, v_0 = -v_1-v_2. For Haar-almost every C in U(3), R(C) has three different eigenvalues. More precisely: there is
   an explicit closed semialgebraic set Sigma of dimension <= 8 such that R is real-analytic on U(3) \ Sigma and Delta is not identically 0 on any
@@ -55,7 +55,7 @@ the table (correction 16).
   "three internal degrees of freedom that control a conditional shift S to the three nearest neighbors". Reference [20] is Kollar et al., who take
   three displacement vectors with sum zero (their Eqs. (4), (5)) and U = S(1 x C) (Eq. (6)): the *oriented triangular* lattice of Theorem 1.
 
-**Numerical confirmation of this reading.** The eigenvalues of R_N = sum_{n<=N} a_n^*a_n, cut to four digits, equal *all four* rows of the source's
+**Numerical confirmation of this reading.** The eigenvalues of R_N = sum_{n<=N} a_n^\*a_n, cut to four digits, equal *all four* rows of the source's
 table for every N from 102 to 107; so the table contains finite-time values. With the honeycomb lattice the values are different (for C_G^3: 0.2778,
 0.3679, 0.3679 instead of 0.2411, 0.2411, 0.8017). I also compared the plotted data of the source's figures (EPS files in the arXiv source) with my
 own curves, one affine map per figure. Square lattice: all 12 curves agree up to 6e-5 with U = SC. "Hexagonal" lattice (Figure 4): the site and state
@@ -69,9 +69,9 @@ already proved by Eriksson [E].
 
 ## 3. Step-by-step check
 
-**1. Formulas of Section 2, (2.1). OK.** (1-zU)^{-1}+(1-zU)^{-*}-1 = (1-|z|^2)(1-zU)^{-1}(1-zU)^{-*} >= 0, so 2 Re M >= 1. M = 1+MA is the
+**1. Formulas of Section 2, (2.1). OK.** (1-zU)^{-1}+(1-zU)^{-\*}-1 = (1-|z|^2)(1-zU)^{-1}(1-zU)^{-\*} >= 0, so 2 Re M >= 1. M = 1+MA is the
 first-return equation and N = 1-A, with |N| <= 2 and |A| <= 1. The sum R converges because its partial sums increase and are bounded by 1. A(0) = 0
-gives int N^*N = 1+R, and N^*rho N = N+N^*-N^*N = 1-A^*A.
+gives int N^\*N = 1+R, and N^\*rho N = N+N^\*-N^\*N = 1-A^\*A.
 
 **2. Symmetries (S1)-(S4). OK.** For d = 3 the phases (a_0,a_1,a_2) are a+(-k_1-k_2,k_1,k_2) with a = (a_0+a_1+a_2)/3, so every diagonal unitary is
 e^{ia}D(k_0).
@@ -98,7 +98,7 @@ is holomorphic in (u,s,C). int dtheta/e(theta) = 2 pi/sqrt(AB) /= 0 because A, B
 **8. Step 2, bound for N. OK.** The entry beta Log s+O(1) tends to infinity, the complementary block tends to a_1 with Re a_1 >= 1/2, and the Schur
 complement gives |N| <= K uniformly in C near C_0.
 
-**9. Step 3, outer function. OK.** M'_C(z) = M_{C^+}(1/conj z)^* with C^+ = (C^{-1})^*. The singular points conj(1/z_j(C^+)) are holomorphic in C and
+**9. Step 3, outer function. OK.** M'\_C(z) = M_{C^+}(1/conj z)^\* with C^+ = (C^{-1})^\*. The singular points conj(1/z_j(C^+)) are holomorphic in C and
 equal z_j(C) on U(d), hence everywhere.
 
 **10. Step 4. OK.** On the critical arcs dz/(2 pi i z) = ds/2 pi does not depend on C and the integrand is bounded by K^2 and holomorphic in C for s
@@ -115,7 +115,7 @@ full support.
 need not separate (correction 11). For d = 3 it is true, since the number of critical orbits is locally constant on G and equals 4 or 6 by 4.5. It is
 not used in the proofs.
 
-**13. 4.1 (moduli). OK.** m_kl m_lk from cofactors; m_01, m_10 = (1-Sr2+2r_2^2 +- J)/2; (a) follows. In (b), Hermitian part zero gives CW-W^*C^* = 2i
+**13. 4.1 (moduli). OK.** m_kl m_lk from cofactors; m_01, m_10 = (1-Sr2+2r_2^2 +- J)/2; (a) follows. In (b), Hermitian part zero gives CW-W^\*C^\* = 2i
 beta, and the cyclic chain of quotients < 1 forces W = 0. The factorisation of J^2(r,0) is right, Omega is connected, and a path with J^2 > 0 cannot
 reach r_2 = 1. The map to Omega is a proper submersion (J is bounded away from 0 over compact sets), so paths lift from any starting coin.
 
@@ -125,7 +125,7 @@ there is no monodromy, and critical orbits are the critical points of omega_1.
 
 **15. 4.3 (at most six). OK.** 4x beta p = Y^2-q_w; at a singular point d_w q_w = 4x beta Q_1 /= 0 (otherwise an eigenphase would increase by 2 pi
 along a closed loop). Hence Disc vanishes to order mu; w^3 divides Disc and deg Disc <= 9. The coefficient of w^3 vanishes only for delta = 0, r_0 =
-r_1r_2, where there are four non-degenerate points. *Second proof of the bound:* critical orbits solve |(Cu)_0| = |(Cu)_1| = 1, u = (1,X,Y), two
+r_1r_2, where there are four non-degenerate points. *Second proof of the bound:* critical orbits solve |(Cu)\_0| = |(Cu)\_1| = 1, u = (1,X,Y), two
 Laurent polynomials with the same hexagon of area 3 as Newton polygon, so there are at most 6 (Bernstein-Kushnirenko).
 
 **16. 4.4 (two saddles with sigma_1 sigma_2 < 0). OK.** e_2 < 0 in both sign cases; sigma_1 is never 0, so the set is open and closed; the limit r_0
@@ -134,27 +134,27 @@ Laurent polynomials with the same hexagon of area 3 as Newton polygon, so there 
 **17. 4.5 (types I, II, K). OK.** The other orbits have total Milnor number <= 4 and index 2. All cases checked, including two degenerate points
 (index 0, impossible).
 
-**18. 4.6 (coinciding levels). OK.** A1 = A^*1 = 1, z' is a permutation of z, B = 1+(e^{it}-1)nn^*. Identity: J = 0. Transposition: r_i = r_k.
+**18. 4.6 (coinciding levels). OK.** A1 = A^\*1 = 1, z' is a permutation of z, B = 1+(e^{it}-1)nn^\*. Identity: J = 0. Transposition: r_i = r_k.
 3-cycle: J = +-(1-Sr2), i.e. f = 0, and strict triangle inequality for 1/r_j. K and T are null and K u T is closed in Omega: a limit of T outside T
 has 1/r_0 = 1/r_1+1/r_2 and f = 0, and is a point of K.
 
 **19. 4.7 (fixed r). OK.** S' = kappa G and delta' = -(1-kappa/c)G recomputed. On L one has c < kappa < -c/3, so delta increases and J^2 decreases.
-This gives a = -kappa_*, excludes components with delta < 0, and gives the list of types. sin delta(kappa_*) > 0 and f = kappa^3(3kappa-2c) on K are
+This gives a = -kappa_\*, excludes components with delta < 0, and gives the list of types. sin delta(kappa_\*) > 0 and f = kappa^3(3kappa-2c) on K are
 right.
 
-**20. 4.8 (every component reaches r_*). OK in all cases.** The cases are exhaustive: type II; type I with 1/r_0 >= 1/r_1+1/r_2 (B3), f < 0 (B4), f >
+**20. 4.8 (every component reaches r_\*). OK in all cases.** The cases are exhaustive: type II; type I with 1/r_0 >= 1/r_1+1/r_2 (B3), f < 0 (B4), f >
 0 and L non-empty (B1, B2), f > 0 and L empty (B5).
 - *Type II:* J^2 = (c-kappa)^2(4-theta^2)D^2/3 and f = (kappa^2+h)(theta^2-1)D^2/3 recomputed. With theta fixed, T (theta = +-1) is avoided; the
   middle saddle excludes K. At the end 3h ~ 2q/3 < 2q-q^2.
 - *B1, B2:* on K, J^2 = c^4(1-theta)^3(1+3theta) and f = c^4 theta^3(3theta-2). So -1/3 < theta < 0 or 2/3 < theta < 1, and both signs are kept.
-- *B3:* the set is convex and has r_* in its closure; no K, no T there.
+- *B3:* the set is convex and has r_\* in its closure; no K, no T there.
 - *B4:* at delta = 0, f = 2r_0r_1r_2(g-1); g is homogeneous and convex in r_0, so g < 1 on the way to (B3).
-- *B5, g >= 1:* g = t(cot A_0+cot A_1+cot A_2); the t-interval is non-empty because tan is superadditive; both ends tend to r_*.
+- *B5, g >= 1:* g = t(cot A_0+cot A_1+cot A_2); the t-interval is non-empty because tan is superadditive; both ends tend to r_\*.
 - *B5, g < 1:* on T, Sr2 = h^2E, J^2 = (1-h^2E)^2, kappa = +-(h/2)(4E-1)^{1/2}, and (4.1) holds with e^{-i delta} = S+ic. One maximum and one minimum
   force h^2E > 1. If the path meets K, this happens at delta^-, and (B1) or (B2) applies just before.
 
-**21. 5.1 (levels of C_*). OK.** Both sign cases recomputed; the squared equation reduces to 19y^2 = 20y^2. Only z^3 = +-1 is critical, so R is
-continuous at C_*.
+**21. 5.1 (levels of C_\*). OK.** Both sign cases recomputed; the squared equation reduces to 19y^2 = 20y^2. Only z^3 = +-1 is critical, so R is
+continuous at C_\*.
 
 **22. 5.2 (density). OK.** All Jacobians recomputed. (5.1) agrees with my own boundary values of M to 1e-10 ... 5e-8 at nodes from x = 0.05 to 3.12.
 
@@ -171,7 +171,7 @@ pi dm; pi >= 3/8.
   estimate of its own: R >= R_60 is used from below, and Szego/Jensen from above.
 
 **25. Section 6. OK.** Sigma is closed because the preimage of K u T is closed in the open set where all r_j are positive and different and J /= 0.
-The limit coin is D_1C_*D_2 (rows 0,1 give 1+2e^{ia}+e^{ib} = 0, so e^{ib} = 1, e^{ia} = -1). R is continuous there, so Delta(C_n) /= 0 for large n,
+The limit coin is D_1C_\*D_2 (rows 0,1 give 1+2e^{ia}+e^{ib} = 0, so e^{ib} = 1, e^{ia} = -1). R is continuous there, so Delta(C_n) /= 0 for large n,
 Delta is not identically 0 on the component, and its zero set is null.
 
 **26. Section 7. OK, with a wording point (correction 12).** Relations of rows 1-3 and the reduction of row 4 verified: PCP^{-1} = iD^{-1}CD^{-1},
@@ -179,7 +179,7 @@ W_0^4 = -1, I W_0 I = -iW_0^{-1}, |F|^2 = 2/pi, |u^2|^2 = 8/pi-2. For rows 1-3 t
 eigenvalues differ is numerical. The fifth walk of the source, C_F^3, is not mentioned (correction 16).
 
 **27. Section 8. OK.** 8.1 and 8.2 follow from [E, Theorem 1, end of Section 7] and Theorem 2. I checked the proof of [E, Theorem 1] as well (Section
-5 below). R_2 = C^*LC verified (error 5e-16). 8.3 describes the open point correctly.
+5 below). R_2 = C^\*LC verified (error 5e-16). 8.3 describes the open point correctly.
 
 **28. Section 9. ERROR in the last bullet (correction 1), not used anywhere.** Steps +2, -1, coin [[0,1],[1,0]]: from the first channel the walk
 returns after 3 steps with probability 1, from the second it never returns, so R = diag(1,0). All levels of this walk are regular (omega' = 1/2), so R
@@ -191,7 +191,7 @@ stays simple for all coins near this one. For three-state walks on the line (ste
 
 **Reruns of the author's code.** All five scripts give output identical to the stored files.
 
-**Eigenvalues of R(C_*).** Two independent programs:
+**Eigenvalues of R(C_\*).** Two independent programs:
 
 | Method | odd | even, small | even, large |
 |---|---|---|---|
@@ -211,7 +211,7 @@ other grids):
 | odd eigenvalue in | [0.22708, 0.27850] | [0.22708, 0.27237] | 0.2273 |
 | lambda_max(even) >= | 0.43254 | 0.43254 | 0.4327 |
 
-Both certify that R(C_*) is simple.
+Both certify that R(C_\*) is simple.
 
 **Statements of Section 4 on random coins.**
 - 20000 Haar coins of U(3): 4 critical orbits in 16108 cases, 6 in 3892, never another number; sum of indices always 0.
@@ -222,7 +222,7 @@ Both certify that R(C_*) is simple.
 - 3000 random starts in all cases: number of critical orbits constant (4 on type I, 6 on type II) and no crossing of levels. Ten type II paths first
   stopped because my root finder lost a solution when two solutions had almost the same first coordinate. With another elimination all ten pass.
 - 1500 further starts with the repaired solver: no failure.
-- R at the ends of lifted paths tends to the spectrum of C_*, for instance 0.060999, 0.227319, 0.432801 in case B1.
+- R at the ends of lifted paths tends to the spectrum of C_\*, for instance 0.060999, 0.227319, 0.432801 in case B1.
 
 **Simplicity on random coins.** 4000 Haar coins of U(3), all eight component types present: all simple, smallest gap 0.0009, median 0.080. Three of
 the coins with the smallest gaps were confirmed with the second program. 394 Haar coins of U(4), R_200: all simple, smallest gap 0.0027.

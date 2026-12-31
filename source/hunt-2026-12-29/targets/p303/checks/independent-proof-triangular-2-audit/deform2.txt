@@ -1,0 +1,24 @@
+seed 1 extremum v*=-0.606 lam_min(H0^2)=0.013
+   tau=(0.004+0.002j) min|p~| (b) 2.69e-03 (c) 2.69e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.14 ; |M_def-M| = 3.0e-14
+   tau=(-0.004+0.002j) min|p~| (b) 1.15e-03 (c) 1.18e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.25 ; |M_def-M| = 3.4e-05
+   tau=(0.0005+0.004j) min|p~| (b) 2.43e-03 (c) 2.43e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.19 ; |M_def-M| = 7.2e-12
+   tau=(0.006+0.0004j) min|p~| (b) 3.61e-03 (c) 3.61e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.77 ; |M_def-M| = --
+   tau=(-0.006+0.0004j) min|p~| (b) 2.30e-04 (c) 2.71e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.89 ; |M_def-M| = --
+seed 2 extremum v*=-1.055 lam_min(H0^2)=0.036
+   tau=(0.004+0.002j) min|p~| (b) 4.70e-03 (c) 4.70e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.33 ; |M_def-M| = 3.5e-14
+   tau=(-0.004+0.002j) min|p~| (b) 2.06e-03 (c) 2.24e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.38 ; |M_def-M| = 5.9e-07
+   tau=(0.0005+0.004j) min|p~| (b) 4.24e-03 (c) 4.25e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.54 ; |M_def-M| = 4.4e-14
+   tau=(0.006+0.0004j) min|p~| (b) 6.31e-03 (c) 6.31e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.47 ; |M_def-M| = --
+   tau=(-0.006+0.0004j) min|p~| (b) 4.10e-04 (c) 6.28e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.52 ; |M_def-M| = --
+seed 3 saddle v*=0.887 lam_min(H0^2)=0.116
+   tau=(0.004+0.002j) min|p~| (b) 1.58e-03 (c) 2.03e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.37 ; |M_def-M| = 1.3e-06
+   tau=(-0.004+0.002j) min|p~| (b) 1.57e-03 (c) 1.83e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.37 ; |M_def-M| = 1.7e-07
+   tau=(0.0005+0.004j) min|p~| (b) 3.15e-03 (c) 3.54e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.74 ; |M_def-M| = 4.9e-10
+   tau=(0.006+0.0004j) min|p~| (b) 3.23e-04 (c) 7.68e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 1.67 ; |M_def-M| = --
+   tau=(-0.006+0.0004j) min|p~| (b) 3.19e-04 (c) 5.57e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 1.67 ; |M_def-M| = --
+seed 4 saddle v*=-0.823 lam_min(H0^2)=0.027
+   tau=(0.004+0.002j) min|p~| (b) 1.15e-03 (c) 1.61e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.18 ; |M_def-M| = 1.6e-06
+   tau=(-0.004+0.002j) min|p~| (b) 1.16e-03 (c) 1.98e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.22 ; |M_def-M| = 1.2e-05
+   tau=(0.0005+0.004j) min|p~| (b) 2.30e-03 (c) 3.21e-03 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 3.39 ; |M_def-M| = 4.4e-07
+   tau=(0.006+0.0004j) min|p~| (b) 2.44e-04 (c) 4.07e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.42 ; |M_def-M| = --
+   tau=(-0.006+0.0004j) min|p~| (b) 2.37e-04 (c) 8.99e-04 ; min over |x|<.35 of sgn(v*)Im p~/(|v*|Im tau/4 + s|v*|lam|x|^2/2) = 2.46 ; |M_def-M| = --

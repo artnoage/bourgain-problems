@@ -1,0 +1,22 @@
+(gamma) degree of (1+v^2)(1+X^2) on the curve: 8
+(gamma) coefficient of 1/tau is 0 for all 16 entries (exact): True
+(gamma) coefficients of tau^0, tau^-2 are not all 0: True True ; tau^-3 not all 0: True
+(gamma) kappa_2 in powers of 1/tau (up to order 12, exact): ['0', '0', '-6', '0', '12', '0', '-6', '0', '-60', '0', '1194/5', '0', '-276']
+(gamma) max |G(-i,v)| for v=1e3,1e6,1e9: [1.498499078762053, 1.4999984999990625, 1.4999999985]
+(beta) v at k0: -0.666666666666667  |disc(k0,0)| = 1.4895204919483639e-15  d disc/dk2 = (-0.688737575926801-3.9302959498943575j) (nonzero: simple zero)
+(beta) c0,c2 at k0 (nonzero): 0.8010450893183623 0.8010450893183622
+(beta) residue formula against quadrature: 3.340023444508829e-15
+(beta)  sigma   kappa_*(i sigma)-k0        sup |Psi_s||k2-k_*|^{1/2}   int_{|k2-k0|<0.3}|Psi_s-Psi_0|
+       1e-01  (-0.001169033-0.202663341j)  1.00488   8.978e-01
+       1e-02  (-1.4907e-05-0.02043444j)  0.96621   3.876e-01
+       1e-03  (-1.49e-07-0.002043624j)  0.96418   1.332e-01
+       1e-04  (-1e-09-0.000204363j)  0.96400   4.305e-02
+       1e-05  (-0-2.0436e-05j)  0.96399   1.355e-02
+(beta) sup |Psi_s-Psi_0| for |k2|>0.2, |k2-k0|>0.2: [('1e-02', 3.195), ('1e-03', 0.8298), ('1e-04', 0.08659)]
+(5.2/8.2) det d(kappa)/d(xi,eta) for kappa=xi(1,1)+eta(1,-1): -2
+(C0) min over 4000 random (K,r) of second singular value / |K_12| (positive): 0.494976964245044
+(3.1) K'' recovered from (T,E,Phi(p)), 200 random points, largest relative error: 4.450824105234232e-15
+
+real	0m2.476s
+user	0m3.247s
+sys	0m0.012s

@@ -1,0 +1,40 @@
+===== SS+
+   Phi3 ['0', '0.82138183 + 0.63714760j', '0.82138183 - 0.63714760j', '0'] hermitian defect 3.9e-121
+   Phi4 ['-0.46889167 + 0e-114j', '16.108809 + 6.0232661j', '16.108809 - 6.0232661j', '0.45913376 + 0e-114j'] hermitian defect 2.6e-119
+   Phi5 ['-14.938741 + 0e-113j', '146.21504 - 18.453651j', '146.21504 + 18.453651j', '-3.1151451 + 0e-113j'] hermitian defect 3.2e-118
+   gamma_* check: (1.936295957424659e-120+1.5490367659397273e-120j)
+   L=-200: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 37198.6 ; |delta_1| L^4 = 17.61
+   L=-400: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 38021.9 ; |delta_1| L^4 = 18.58
+   L=-800: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 38424.9 ; |delta_1| L^4 = 19.08
+   quadrature check |J(48)-J(24)| = 2.1e-49
+   P_1 with 60 and 30 terms differ by 2.21e-11 (expected ~ |2 pi 30|^-6 = 2.2e-14 * const)
+   after elimination of 1,t,..,t^m (m=0..): with t P_1 subtracted : ['1.2e-13', '7.7e-16', '3.5e-20', '1.9e-20', '3.2e-22', '9.7e-21']
+                                            without subtraction      : ['1.3e-13', '1.8e-15', '3.2e-15', '1.9e-14', '2.6e-13', '7.8e-12']
+===== EE+
+   Phi3 ['0', '-2.4906585 - 0.63433139j', '-2.4906585 + 0.63433139j', '0'] hermitian defect 1.5e-120
+   Phi4 ['1.0184130 + 0e-114j', '2.4793186 - 6.4978431j', '2.4793186 + 6.4978431j', '1.1208091 + 0e-114j'] hermitian defect 8.8e-120
+   Phi5 ['1.3260938 + 0e-113j', '20.033815 - 1.3552038j', '20.033815 + 1.3552038j', '-4.5288637 + 0e-113j'] hermitian defect 1.1e-118
+   gamma_* check: (-4.647110297819182e-120-1.5490367659397273e-120j)
+   L=-200: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 1137.87 ; |delta_1| L^4 = 48.49
+   L=-400: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 1145.96 ; |delta_1| L^4 = 48.48
+   L=-800: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 1149.81 ; |delta_1| L^4 = 48.47
+   quadrature check |J(48)-J(24)| = 5.7e-49
+   P_1 with 60 and 30 terms differ by 6.57e-13 (expected ~ |2 pi 30|^-6 = 2.2e-14 * const)
+   after elimination of 1,t,..,t^m (m=0..): with t P_1 subtracted : ['2.1e-12', '3.4e-15', '6.3e-19', '8.2e-20', '4.6e-22', '1.7e-21']
+                                            without subtraction      : ['2.1e-12', '1.5e-14', '2.5e-14', '1.5e-13', '2.0e-12', '5.9e-11']
+===== C+
+   Phi3 ['0', '3.4062315 + 4.0052734j', '3.4062315 - 4.0052734j', '0'] hermitian defect 3.1e-120
+   Phi4 ['0.26238843 + 0e-114j', '71.291675 + 34.989236j', '71.291675 - 34.989236j', '-0.84424491 + 0e-114j'] hermitian defect 2.5e-119
+   Phi5 ['-45.924993 + 0e-112j', '792.37365 + 49.131016j', '792.37365 - 49.131016j', '-76.314473 + 0e-112j'] hermitian defect 5.8e-118
+   gamma_* check: (6.196147063758909e-120+9.294220595638364e-120j)
+   L=-200: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 245750 ; |delta_1| L^4 = 90.38
+   L=-400: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 251924 ; |delta_1| L^4 = 94.64
+   L=-800: |P(L+2 pi i)-P(L)-delta_1(L)|*|L|^7 = 254977 ; |delta_1| L^4 = 96.85
+   quadrature check |J(48)-J(24)| = 3.2e-49
+   P_1 with 60 and 30 terms differ by 1.47e-10 (expected ~ |2 pi 30|^-6 = 2.2e-14 * const)
+   after elimination of 1,t,..,t^m (m=0..): with t P_1 subtracted : ['1.5e-13', '1.2e-15', '3.4e-20', '2.9e-20', '2.1e-21', '6.4e-20']
+                                            without subtraction      : ['2.3e-13', '1.3e-14', '2.3e-14', '1.3e-13', '1.8e-12', '5.5e-11']
+
+real	1m2.682s
+user	1m2.593s
+sys	0m0.081s

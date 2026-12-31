@@ -1,0 +1,9 @@
+P - (tau^2+3v+2)/2 with tau=X-v+1/2 : 0
+limit of T/((1+v^2)(1+X^2)) at tau=oo: Matrix([[-1/4, -1/4, -1/4, -1/4], [-1/4, -1/4, -1/4, -1/4], [-1/4, -1/4, -1/4, -1/4], [-1/4, -1/4, -1/4, -1/4]])
+coefficient of 1/tau: Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])  zero: True
+d_X P and d_v P at the point v=-2/3, X=v-1/2 : 0 3/2  P: 0
+P(-i,v) = vr**2/2 + vr + I*vr + 5/8 - I/2 ; Re, Im: vr**2/2 + vr + 5/8 , vr - 1/2 ; Re at the zero of Im: [5/4]
+
+real	0m7.536s
+user	0m0.777s
+sys	0m0.065s

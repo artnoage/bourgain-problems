@@ -1,0 +1,24 @@
+===== EE+ (complete lists of critical points)
+   M'(0,0)F: two values of sigma differ by 2.4e-09; |M'F|=1.5
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 8.7e-51
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=4.3023e-09  |observed-predicted|=1.84e-09 (rel. 4.3e-01)
+    xx, 4 points: |observed|=1.4801e-09  |observed-predicted|=8.73e-13 (rel. 5.9e-04)
+    xf, 4 points: |observed|=2.9137e-12  |observed-predicted|=1.06e-13 (rel. 3.6e-02)
+    xf, 5 points: |observed|=1.2811e-12  |observed-predicted|=8.35e-16 (rel. 6.5e-04)
+    ff, 5 points: |observed|=5.6446e-16  |observed-predicted|=1.41e-16 (rel. 2.5e-01)
+    ff, 6 points: |observed|=3.0851e-16  |observed-predicted|=1.69e-18 (rel. 5.5e-03)
+===== EE+ (complete lists of critical points)
+   M'(0,0)F: two values of sigma differ by 2.4e-09; |M'F|=1.5
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 8.7e-51
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=3.1630e-09  |observed-predicted|=1.83e-09 (rel. 5.8e-01)
+    xx, 4 points: |observed|=1.2093e-09  |observed-predicted|=6.95e-13 (rel. 5.7e-04)
+    xf, 4 points: |observed|=2.7847e-12  |observed-predicted|=1.08e-13 (rel. 3.9e-02)
+    xf, 5 points: |observed|=1.1817e-12  |observed-predicted|=1.31e-15 (rel. 1.1e-03)
+    ff, 5 points: |observed|=6.5669e-16  |observed-predicted|=1.40e-16 (rel. 2.1e-01)
+    ff, 6 points: |observed|=2.5004e-16  |observed-predicted|=1.08e-18 (rel. 4.3e-03)
+
+real	7m13.980s
+user	54m15.939s
+sys	0m3.930s

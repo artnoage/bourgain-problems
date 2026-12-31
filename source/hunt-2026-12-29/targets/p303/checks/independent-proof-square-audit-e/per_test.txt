@@ -1,0 +1,28 @@
+===== SS+
+  j=1 |a_j(0,0)-d_j u u^*| = 4.2e-69 ; |alpha_j(period)-alpha_j(6.3)| = 6.8e-14 ; |alpha_j| = 0.7153
+  j=2 |a_j(0,0)-d_j u u^*| = 7.3e-73 ; |alpha_j(period)-alpha_j(6.3)| = 1.2e-08 ; |alpha_j| = 0.725
+===== SS-
+  j=1 |a_j(0,0)-d_j u u^*| = 3.6e-69 ; |alpha_j(period)-alpha_j(6.3)| = 3.4e-23 ; |alpha_j| = 0.3134
+  j=2 |a_j(0,0)-d_j u u^*| = 6.9e-80 ; |alpha_j(period)-alpha_j(6.3)| = 2.9e-12 ; |alpha_j| = 0.8375
+===== EE+
+  j=1 |a_j(0,0)-d_j u u^*| = 7.1e-82 ; |alpha_j(period)-alpha_j(6.3)| = 2.1e-16 ; |alpha_j| = 0.6365
+  j=2 |a_j(0,0)-d_j u u^*| = 3.1e-84 ; |alpha_j(period)-alpha_j(6.3)| = 2.7e-20 ; |alpha_j| = 0.7169
+===== EE-
+  j=1 |a_j(0,0)-d_j u u^*| = 1.3e-81 ; |alpha_j(period)-alpha_j(6.3)| = 4.8e-16 ; |alpha_j| = 1.4
+  j=2 |a_j(0,0)-d_j u u^*| = 5.7e-84 ; |alpha_j(period)-alpha_j(6.3)| = 3.5e-11 ; |alpha_j| = 1.686
+===== B>
+  j=1 |a_j(0,0)-d_j u u^*| = 1.1e-77 ; |alpha_j(period)-alpha_j(6.3)| = 8.1e-24 ; |alpha_j| = 0.9333
+  j=2 |a_j(0,0)-d_j u u^*| = 9.7e-80 ; |alpha_j(period)-alpha_j(6.3)| = 2.0e-13 ; |alpha_j| = 0.7405
+===== B<
+  j=1 |a_j(0,0)-d_j u u^*| = 8.8e-78 ; |alpha_j(period)-alpha_j(6.3)| = 2.8e-19 ; |alpha_j| = 0.9673
+  j=2 |a_j(0,0)-d_j u u^*| = 7.9e-80 ; |alpha_j(period)-alpha_j(6.3)| = 1.1e-09 ; |alpha_j| = 1.047
+===== C+
+  j=1 |a_j(0,0)-d_j u u^*| = 6.1e-89 ; |alpha_j(period)-alpha_j(6.3)| = 2.0e-23 ; |alpha_j| = 0
+  j=2 |a_j(0,0)-d_j u u^*| = 2.7e-107 ; |alpha_j(period)-alpha_j(6.3)| = 3.8e-07 ; |alpha_j| = 0
+===== C-
+  j=1 |a_j(0,0)-d_j u u^*| = 8.8e-69 ; |alpha_j(period)-alpha_j(6.3)| = 5.5e-20 ; |alpha_j| = 0
+  j=2 |a_j(0,0)-d_j u u^*| = 2.7e-107 ; |alpha_j(period)-alpha_j(6.3)| = 5.7e-07 ; |alpha_j| = 0
+
+real	0m11.457s
+user	0m11.443s
+sys	0m0.012s

@@ -1,0 +1,4 @@
+{'seed': 204, 'case': 'beta/sector1', 'HD': np.float64(-0.021799750337809787), 'start': ({'min': 0, 'max': 1, 'sad': 5}, False)}
+{'seed': 230, 'case': 'alpha', 'HD': np.float64(-15.530354875309738), 'start': ({'min': 1, 'max': 2, 'sad': 5}, True), 'mingap': np.float64(4.214051330109214e-11), 'event': 'pair of two other points', 't1': 35.3401480615139, 'path_end_f0_event_param': 119, 'crossings': ['X1', 'X8', 'X1', 'X8'], 'npoints': [10]}
+{'seed': 226, 'case': 'alpha', 'HD': np.float64(0.08202713896586383), 'start': ({'min': 2, 'max': 2, 'sad': 6}, True), 'event': 'fold', 't1': 74.89993640780449, 'path_end_f0_event_param': 119, 'crossings': ['F', 'X10', 'F', 'X8'], 'npoints': [10, 12]}
+done

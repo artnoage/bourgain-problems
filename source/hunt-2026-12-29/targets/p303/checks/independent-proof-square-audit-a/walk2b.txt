@@ -1,0 +1,10 @@
+{'seed': 108, 'case': 'beta/sector2/alpha', 'HD': np.float64(-0.37032336018932177), 'start': ({'min': 2, 'max': 3, 'sad': 7}, True), 'mingap': np.float64(3.47633033470629e-12), 'event': 'pair of two other points', 't1': 6.8235152661800385, 'path_end_f0_event_param': 477, 'crossings': ['X1', 'X12', 'X1', 'X12'], 'npoints': [14]}
+{'seed': 110, 'case': 'alpha', 'HD': np.float64(-4.537610362496189), 'start': ({'min': 1, 'max': 3, 'sad': 6}, True), 'event': 'fold', 't1': 16.672563403844833, 'path_end_f0_event_param': 239, 'crossings': ['F', 'X10', 'F', 'X12'], 'npoints': [12, 14]}
+{'seed': 117, 'case': 'alpha', 'HD': np.float64(-2.167337543122903), 'start': ({'min': 2, 'max': 2, 'sad': 6}, True), 'mingap': np.float64(0.0), 'event': 'third point at the Dirac energy', 't1': 119.00000002980232, 'path_end_f0_event_param': 120, 'crossings': ['X1', 'X1', 'X10', 'X1', 'X1', 'X10'], 'npoints': [12]}
+{'seed': 119, 'case': 'beta/sector1', 'HD': np.float64(-1.8385380314171953), 'start': ({'min': 1, 'max': 2, 'sad': 5}, True), 'mingap': np.float64(0.0030340099382328845), 'event': 'pair of two other points', 't1': 138.99999997019768, 'path_end_f0_event_param': 239, 'crossings': ['X8', 'X8'], 'npoints': [10]}
+{'seed': 118, 'case': 'alpha', 'HD': np.float64(-10.240712332475347), 'start': ({'min': 2, 'max': 1, 'sad': 5}, True), 'mingap': np.float64(1.1895417983964762e-10), 'event': 'third point at the Dirac energy', 't1': 137.99565413594246, 'path_end_f0_event_param': 239, 'crossings': ['X1', 'X1', 'X8', 'X1', 'X1', 'X8'], 'npoints': [10]}
+{'seed': 122, 'case': 'alpha', 'HD': np.float64(-0.5898954409223042), 'start': ({'min': 2, 'max': 2, 'sad': 6}, True), 'mingap': np.float64(0.0), 'event': 'third point at the Dirac energy', 't1': 119.00000002980232, 'path_end_f0_event_param': 120, 'crossings': ['X1', 'X1', 'X10', 'X1', 'X1', 'X10'], 'npoints': [12]}
+
+real	12m5.849s
+user	54m52.500s
+sys	0m9.615s

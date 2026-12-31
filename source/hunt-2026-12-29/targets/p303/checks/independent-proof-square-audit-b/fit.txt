@@ -1,0 +1,21 @@
+points: t<0: 36  t>0: 36
+sign t: -1  J= 30  logs (3, 4, 5, 6, 7)  points 36  unknowns 36
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 1.4629e-21
+sign t: -1  J= 28  logs (1, 2, 3, 4, 5, 6, 7)  points 36  unknowns 36
+   coefficient of t^1 log|t|: norm 1.652e-41
+   coefficient of t^2 log|t|: norm 4.0324e-29
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 4.5429e-21
+sign t: -1  J= 26  logs (3, 4, 5, 6)  points 36  unknowns 31
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 5.1469e-20
+sign t: 1  J= 30  logs (3, 4, 5, 6, 7)  points 36  unknowns 36
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 1.4629e-21
+sign t: 1  J= 28  logs (1, 2, 3, 4, 5, 6, 7)  points 36  unknowns 36
+   coefficient of t^1 log|t|: norm 1.652e-41
+   coefficient of t^2 log|t|: norm 4.0326e-29
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 4.5431e-21
+sign t: 1  J= 26  logs (3, 4, 5, 6)  points 36  unknowns 31
+   |d_3+(3/2)B_3|/|(3/2)B_3| = 1.1952e-19
+same function B(t)? J= 30  |d_4(+)-d_4(-)|/|d_4| = 2.0622e-18   |d_5(+)-d_5(-)|/|d_5| = 2.3959e-5
+same function B(t)? J= 26  |d_4(+)-d_4(-)|/|d_4| = 7.968e-12   |d_5(+)-d_5(-)|/|d_5| = 1.566e-5
+sign -1  eigenvalues of -(2/3)d_3: ['-243.5350948694', '-0.03029267234773505', '3.409869861108796e-22', '1.720494697247608']
+sign 1  eigenvalues of -(2/3)d_3: ['-243.5350948694', '-0.03029267234773505', '-3.409846227165003e-22', '1.720494697247608']

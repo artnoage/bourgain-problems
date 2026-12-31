@@ -1,0 +1,9 @@
+coin 0 Phi=1.253 critical zeros mod sym: 4
+  e2=+0.127 g-k=+0.174 |B_pred|=0.1166 rank test sv2/sv1=8.7e-16 ;  |diff(.04,.02)-B|=0.0708  |diff(.02,.01)-B|=0.0389  |Richardson-B|=0.0090
+  e2=-0.219 g-k=-0.406 |B_pred|=0.2069 rank test sv2/sv1=2.3e-16 ;  |diff(.04,.02)-B|=0.0370  |diff(.02,.01)-B|=0.0208  |Richardson-B|=0.0054
+coin 1 Phi=1.308 critical zeros mod sym: 4
+  e2=+0.273 g-k=-0.575 |B_pred|=0.2625 rank test sv2/sv1=2.4e-16 ;  |diff(.04,.02)-B|=0.0527  |diff(.02,.01)-B|=0.0293  |Richardson-B|=0.0066
+  e2=-0.216 g-k=+0.690 |B_pred|=0.3545 rank test sv2/sv1=4.2e-16 ;  |diff(.04,.02)-B|=0.1072  |diff(.02,.01)-B|=0.0574  |Richardson-B|=0.0137
+coin 2 Phi=1.250 critical zeros mod sym: 4
+  e2=+0.197 g-k=+0.412 |B_pred|=0.2217 rank test sv2/sv1=1.4e-15 ;  |diff(.04,.02)-B|=0.0846  |diff(.02,.01)-B|=0.0477  |Richardson-B|=0.0139
+  e2=-0.140 g-k=+1.069 |B_pred|=0.6822 rank test sv2/sv1=1.7e-16 ;  |diff(.04,.02)-B|=0.2465  |diff(.02,.01)-B|=0.1348  |Richardson-B|=0.0460

@@ -1,0 +1,30 @@
+===== SS+ side t>0
+  t0=1e-5, 3 points: |observed|=2.7294e-10  |observed-predicted|=1.28e-10 (rel. 4.7e-01); with the asymptotic series up to L^-3: 8.7e+00, L^-4: 1.0e+01, L^-5: 8.8e+00
+  t0=1e-5, 4 points: |observed|=4.5951e-11  |observed-predicted|=7.90e-14 (rel. 1.7e-03); with the asymptotic series up to L^-3: 1.6e+01, L^-4: 1.6e+01, L^-5: 1.0e+01
+     observed (1,2) entry (-3.31835100324872e-11+3.1785741751114484e-11j)  predicted (-3.323194114345257e-11+3.176794163932587e-11j)
+     observed diagonal -5.7873488255975965e-12 -7.2446402332661175e-12  predicted -5.864041125548105e-12 -7.16570454688149e-12
+  t0=1e-7, 3 points: |observed|=5.9824e-13  |observed-predicted|=1.28e-14 (rel. 2.1e-02); with the asymptotic series up to L^-3: 7.2e+00, L^-4: 5.8e+00, L^-5: 3.3e+00
+  t0=1e-7, 4 points: |observed|=3.0855e-13  |observed-predicted|=1.83e-18 (rel. 5.9e-06); with the asymptotic series up to L^-3: 5.2e+00, L^-4: 3.9e+00, L^-5: 2.0e+00
+     observed (1,2) entry (-2.0784256822411384e-13-2.2803879290412964e-13j)  predicted (-2.0784434156692863e-13-2.280392620105352e-13j)
+     observed diagonal -5.607155013213786e-15 2.2036353607854922e-14  predicted -5.608715505177786e-15 2.203806383642109e-14
+  t0=1e-9, 3 points: |observed|=4.2364e-15  |observed-predicted|=1.28e-18 (rel. 3.0e-04); with the asymptotic series up to L^-3: 2.9e+00, L^-4: 1.7e+00, L^-5: 7.6e-01
+  t0=1e-9, 4 points: |observed|=1.9526e-15  |observed-predicted|=7.82e-23 (rel. 4.0e-08); with the asymptotic series up to L^-3: 2.5e+00, L^-4: 1.5e+00, L^-5: 5.9e-01
+     observed (1,2) entry (-1.2404001833717467e-15-1.5079581173875075e-15j)  predicted (-1.2404002610113405e-15-1.5079581244668443e-15j)
+     observed diagonal -2.1699423833918384e-17 1.1315416848875729e-16  predicted -2.1699477611827925e-17 1.1315422946727696e-16
+===== SS+ side t<0
+  t0=1e-5, 3 points: |observed|=3.0716e-10  |observed-predicted|=1.28e-10 (rel. 4.2e-01); with the asymptotic series up to L^-3: 7.2e+00, L^-4: 9.5e+00, L^-5: 7.6e+00
+  t0=1e-5, 4 points: |observed|=7.2907e-11  |observed-predicted|=9.38e-14 (rel. 1.3e-03); with the asymptotic series up to L^-3: 9.9e+00, L^-4: 1.0e+01, L^-5: 6.5e+00
+     observed (1,2) entry (-2.1826731858750468e-11-6.956339743286473e-11j)  predicted (-2.1888670368424583e-11-6.957466436740437e-11j)
+     observed diagonal -1.3388555767295374e-11 -5.696012731940562e-12  predicted -1.3449252219508034e-11 -5.602181968358243e-12
+  t0=1e-7, 3 points: |observed|=6.8777e-13  |observed-predicted|=1.28e-14 (rel. 1.9e-02); with the asymptotic series up to L^-3: 6.1e+00, L^-4: 5.1e+00, L^-5: 2.9e+00
+  t0=1e-7, 4 points: |observed|=3.2993e-13  |observed-predicted|=2.12e-18 (rel. 6.4e-06); with the asymptotic series up to L^-3: 4.8e+00, L^-4: 3.7e+00, L^-5: 1.9e+00
+     observed (1,2) entry (2.633497222271061e-13-1.987419711682543e-13j)  predicted (2.63347783807494e-13-1.987425484700342e-13j)
+     observed diagonal -1.0147176273018753e-14 1.5614599914170978e-14  predicted -1.0148253479461618e-14 1.5616723044173182e-14
+  t0=1e-9, 3 points: |observed|=4.3264e-15  |observed-predicted|=1.28e-18 (rel. 3.0e-04); with the asymptotic series up to L^-3: 2.8e+00, L^-4: 1.7e+00, L^-5: 7.4e-01
+  t0=1e-9, 4 points: |observed|=1.9834e-15  |observed-predicted|=8.38e-23 (rel. 4.2e-08); with the asymptotic series up to L^-3: 2.5e+00, L^-4: 1.4e+00, L^-5: 5.8e-01
+     observed (1,2) entry (1.7265094634678087e-15-9.762704513159321e-16j)  predicted (1.72650938465688e-15-9.762704798157297e-16j)
+     observed diagonal -2.2881627894146516e-17 8.635322556557914e-17  predicted -2.2881659342724386e-17 8.635330683605478e-17
+
+real	9m48.239s
+user	60m47.795s
+sys	0m5.406s

@@ -1,0 +1,95 @@
+===== SS+
+   M'(0,0)F: two values of sigma differ by 3.4e-09; |M'F|=3.19
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 1.8e-49
+   setup 2 s
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=5.1497e-10  |observed-predicted|=9.97e-10 (rel. 1.9e+00)
+    xx, 4 points: |observed|=3.6871e-11  |observed-predicted|=9.59e-14 (rel. 2.6e-03)
+    xf, 4 points: |observed|=8.0573e-13  |observed-predicted|=5.27e-13 (rel. 6.5e-01)
+    xf, 5 points: |observed|=2.5260e-13  |observed-predicted|=1.35e-16 (rel. 5.4e-04)
+    ff, 5 points: |observed|=1.6280e-15  |observed-predicted|=4.01e-17 (rel. 2.5e-02)
+    ff, 6 points: |observed|=8.2685e-16  |observed-predicted|=1.22e-18 (rel. 1.5e-03)
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=5.1641e-10  |observed-predicted|=9.97e-10 (rel. 1.9e+00)
+    xx, 4 points: |observed|=5.8361e-11  |observed-predicted|=1.36e-13 (rel. 2.3e-03)
+    xf, 4 points: |observed|=3.2589e-13  |observed-predicted|=5.27e-13 (rel. 1.6e+00)
+    xf, 5 points: |observed|=2.6596e-13  |observed-predicted|=4.84e-16 (rel. 1.8e-03)
+    ff, 5 points: |observed|=1.6697e-15  |observed-predicted|=3.91e-17 (rel. 2.3e-02)
+    ff, 6 points: |observed|=8.2135e-16  |observed-predicted|=1.13e-18 (rel. 1.4e-03)
+   total 244 s
+===== EE+
+   M'(0,0)F: two values of sigma differ by 2.4e-09; |M'F|=1.5
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 8.7e-51
+   setup 2 s
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=4.3015e-09  |observed-predicted|=1.83e-09 (rel. 4.3e-01)
+    xx, 4 points: |observed|=1.4801e-09  |observed-predicted|=8.76e-13 (rel. 5.9e-04)
+    xf, 4 points: |observed|=2.9430e-12  |observed-predicted|=1.09e-13 (rel. 3.7e-02)
+    xf, 5 points: |observed|=1.2809e-12  |observed-predicted|=9.84e-16 (rel. 7.7e-04)
+    ff, 5 points: |observed|=4.3687e-16  |observed-predicted|=3.83e-16 (rel. 8.8e-01)
+    ff, 6 points: |observed|=3.0379e-16  |observed-predicted|=6.42e-18 (rel. 2.1e-02)
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=3.1669e-09  |observed-predicted|=1.83e-09 (rel. 5.8e-01)
+    xx, 4 points: |observed|=1.2093e-09  |observed-predicted|=7.49e-13 (rel. 6.2e-04)
+    xf, 4 points: |observed|=2.7865e-12  |observed-predicted|=1.07e-13 (rel. 3.8e-02)
+    xf, 5 points: |observed|=1.1815e-12  |observed-predicted|=1.27e-15 (rel. 1.1e-03)
+    ff, 5 points: |observed|=7.9343e-16  |observed-predicted|=3.85e-16 (rel. 4.8e-01)
+    ff, 6 points: |observed|=2.4563e-16  |observed-predicted|=4.83e-18 (rel. 2.0e-02)
+   total 288 s
+===== C+
+   M'(0,0)F: two values of sigma differ by 5.3e-09; |M'F|=0.847
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 5.4e-51
+   setup 2 s
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=1.6282e-09  |observed-predicted|=4.64e-10 (rel. 2.8e-01)
+    xx, 4 points: |observed|=7.0203e-10  |observed-predicted|=1.29e-13 (rel. 1.8e-04)
+    xf, 4 points: |observed|=4.5509e-13  |observed-predicted|=1.87e-14 (rel. 4.1e-02)
+    xf, 5 points: |observed|=1.8492e-13  |observed-predicted|=5.20e-17 (rel. 2.8e-04)
+    ff, 5 points: |observed|=6.0073e-17  |observed-predicted|=1.36e-17 (rel. 2.3e-01)
+    ff, 6 points: |observed|=1.9613e-17  |observed-predicted|=1.14e-20 (rel. 5.8e-04)
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=2.1136e-09  |observed-predicted|=4.64e-10 (rel. 2.2e-01)
+    xx, 4 points: |observed|=7.2722e-10  |observed-predicted|=8.38e-14 (rel. 1.2e-04)
+    xf, 4 points: |observed|=4.7580e-13  |observed-predicted|=1.87e-14 (rel. 3.9e-02)
+    xf, 5 points: |observed|=1.9237e-13  |observed-predicted|=4.61e-17 (rel. 2.4e-04)
+    ff, 5 points: |observed|=1.7567e-17  |observed-predicted|=1.36e-17 (rel. 7.7e-01)
+    ff, 6 points: |observed|=4.6524e-18  |observed-predicted|=5.59e-21 (rel. 1.2e-03)
+   total 328 s
+===== B<
+   M'(0,0)F: two values of sigma differ by 3.3e-09; |M'F|=1.41
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 1.2e-49
+   setup 2 s
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=5.2718e-10  |observed-predicted|=2.90e-10 (rel. 5.5e-01)
+    xx, 4 points: |observed|=5.7709e-11  |observed-predicted|=4.80e-13 (rel. 8.3e-03)
+    xf, 4 points: |observed|=6.8920e-13  |observed-predicted|=2.28e-13 (rel. 3.3e-01)
+    xf, 5 points: |observed|=3.3389e-13  |observed-predicted|=4.04e-16 (rel. 1.2e-03)
+    ff, 5 points: |observed|=1.1258e-15  |observed-predicted|=5.94e-17 (rel. 5.3e-02)
+    ff, 6 points: |observed|=5.6405e-16  |observed-predicted|=1.12e-18 (rel. 2.0e-03)
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=4.9818e-10  |observed-predicted|=2.90e-10 (rel. 5.8e-01)
+    xx, 4 points: |observed|=1.1756e-10  |observed-predicted|=1.71e-13 (rel. 1.5e-03)
+    xf, 4 points: |observed|=8.5833e-13  |observed-predicted|=2.30e-13 (rel. 2.7e-01)
+    xf, 5 points: |observed|=2.9095e-13  |observed-predicted|=4.92e-16 (rel. 1.7e-03)
+    ff, 5 points: |observed|=1.1224e-15  |observed-predicted|=5.56e-17 (rel. 5.0e-02)
+    ff, 6 points: |observed|=5.6176e-16  |observed-predicted|=1.12e-18 (rel. 2.0e-03)
+   total 473 s
+===== EE-
+   M'(0,0)F: two values of sigma differ by 3.8e-09; |M'F|=1.07
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 3.0e-49
+   setup 2 s
+  side t>0, t0=1e-5
+    xx, 3 points: |observed|=1.0312e-09  |observed-predicted|=1.73e-09 (rel. 1.7e+00)
+    xx, 4 points: |observed|=5.3887e-10  |observed-predicted|=8.60e-13 (rel. 1.6e-03)
+    xf, 4 points: |observed|=4.2252e-12  |observed-predicted|=5.91e-13 (rel. 1.4e-01)
+    xf, 5 points: |observed|=1.8056e-12  |observed-predicted|=3.79e-15 (rel. 2.1e-03)
+    ff, 5 points: |observed|=2.1189e-15  |observed-predicted|=3.69e-16 (rel. 1.7e-01)
+    ff, 6 points: |observed|=9.7467e-16  |observed-predicted|=3.63e-18 (rel. 3.7e-03)
+  side t<0, t0=1e-5
+    xx, 3 points: |observed|=1.6881e-09  |observed-predicted|=1.73e-09 (rel. 1.0e+00)
+    xx, 4 points: |observed|=6.0295e-10  |observed-predicted|=7.26e-13 (rel. 1.2e-03)
+    xf, 4 points: |observed|=3.6110e-12  |observed-predicted|=6.01e-13 (rel. 1.7e-01)
+    xf, 5 points: |observed|=1.6548e-12  |observed-predicted|=2.95e-15 (rel. 1.8e-03)
+    ff, 5 points: |observed|=1.8654e-15  |observed-predicted|=3.56e-16 (rel. 1.9e-01)
+    ff, 6 points: |observed|=9.8462e-16  |observed-predicted|=2.72e-18 (rel. 2.8e-03)
+   total 1150 s

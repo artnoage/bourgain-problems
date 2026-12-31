@@ -1,0 +1,32 @@
+seed 1 definite e2=0.117 v*=-0.606 r1=0.25 s0=0.08 |C-C0|=1.3e-03 vartheta(C)-theta1=5.87e-04 Psi_0(.;0,C0)=id err 7.5e-15
+   tau=(0.004+0.002j): min|p~| real 2.69e-03, (A) 2.69e-03, (B) 2.69e-03 ; |M_deformed-M_direct| = 7.1e-08  (|M|=1.70)
+   tau=(-0.004+0.002j): min|p~| real 1.15e-03, (A) 1.16e-03, (B) 1.22e-03 ; |M_deformed-M_direct| = 3.9e-05  (|M|=2.03)
+   tau=(0.0005+0.004j): min|p~| real 2.43e-03, (A) 2.43e-03, (B) 2.44e-03 ; |M_deformed-M_direct| = 6.5e-08  (|M|=1.85)
+   tau=(0.006+0.0004j): min|p~| real 3.61e-03, (A) 3.61e-03, (B) 3.61e-03 ; |M_deformed-M_direct| = --  (|M|=1.59)
+   tau=(-0.006+0.0004j): min|p~| real 2.29e-04, (A) 2.43e-04, (B) 2.49e-04 ; |M_deformed-M_direct| = --  (|M|=2.05)
+   (0,C0), s=s0, |t|>=r1/3: min|p~| = 4.12e-03
+   c*dp~(X) on a neighbourhood of Z_1 minus beta*: min 1.46e-04
+seed 2 definite e2=0.142 v*=-1.055 r1=0.24 s0=0.08 |C-C0|=1.2e-03 vartheta(C)-theta1=-1.84e-04 Psi_0(.;0,C0)=id err 4.5e-14
+   tau=(0.004+0.002j): min|p~| real 4.70e-03, (A) 4.70e-03, (B) 4.70e-03 ; |M_deformed-M_direct| = 1.8e-09  (|M|=2.34)
+   tau=(-0.004+0.002j): min|p~| real 2.06e-03, (A) 2.06e-03, (B) 2.12e-03 ; |M_deformed-M_direct| = 1.2e-06  (|M|=2.80)
+   tau=(0.0005+0.004j): min|p~| real 4.25e-03, (A) 4.25e-03, (B) 4.25e-03 ; |M_deformed-M_direct| = 2.8e-09  (|M|=2.55)
+   tau=(0.006+0.0004j): min|p~| real 6.31e-03, (A) 6.31e-03, (B) 6.31e-03 ; |M_deformed-M_direct| = --  (|M|=2.18)
+   tau=(-0.006+0.0004j): min|p~| real 4.10e-04, (A) 4.13e-04, (B) 4.24e-04 ; |M_deformed-M_direct| = --  (|M|=2.82)
+   (0,C0), s=s0, |t|>=r1/3: min|p~| = 6.80e-03
+   c*dp~(X) on a neighbourhood of Z_1 minus beta*: min 3.40e-04
+seed 3 saddle e2=-0.191 v*=0.887 r1=0.35 s0=0.08 |C-C0|=1.3e-03 vartheta(C)-theta1=5.93e-04 Psi_0(.;0,C0)=id err 1.3e-14
+   tau=(0.004+0.002j): min|p~| real 1.58e-03, (A) 1.58e-03, (B) 1.58e-03 ; |M_deformed-M_direct| = 7.1e-07  (|M|=3.20)
+   tau=(-0.004+0.002j): min|p~| real 1.56e-03, (A) 1.56e-03, (B) 1.56e-03 ; |M_deformed-M_direct| = 1.2e-07  (|M|=3.19)
+   tau=(0.0005+0.004j): min|p~| real 3.15e-03, (A) 3.15e-03, (B) 3.15e-03 ; |M_deformed-M_direct| = 9.8e-09  (|M|=3.21)
+   tau=(0.006+0.0004j): min|p~| real 3.21e-04, (A) 3.21e-04, (B) 3.21e-04 ; |M_deformed-M_direct| = --  (|M|=3.15)
+   tau=(-0.006+0.0004j): min|p~| real 3.22e-04, (A) 3.25e-04, (B) 3.43e-04 ; |M_deformed-M_direct| = --  (|M|=3.13)
+   (0,C0), s=s0, |t|>=r1/3: min|p~| = 2.12e-03
+   c*dp~(X) on a neighbourhood of Z_1 minus beta*: min 5.78e-04
+seed 4 saddle e2=-0.152 v*=-0.823 r1=0.25 s0=0.08 |C-C0|=8.5e-04 vartheta(C)-theta1=1.74e-04 Psi_0(.;0,C0)=id err 1.1e-13
+   tau=(0.004+0.002j): min|p~| real 1.15e-03, (A) 1.15e-03, (B) 1.15e-03 ; |M_deformed-M_direct| = 6.8e-06  (|M|=3.05)
+   tau=(-0.004+0.002j): min|p~| real 1.16e-03, (A) 1.16e-03, (B) 1.16e-03 ; |M_deformed-M_direct| = 1.5e-05  (|M|=2.98)
+   tau=(0.0005+0.004j): min|p~| real 2.28e-03, (A) 2.28e-03, (B) 2.28e-03 ; |M_deformed-M_direct| = 1.8e-06  (|M|=3.02)
+   tau=(0.006+0.0004j): min|p~| real 2.38e-04, (A) 2.38e-04, (B) 2.38e-04 ; |M_deformed-M_direct| = --  (|M|=3.00)
+   tau=(-0.006+0.0004j): min|p~| real 2.49e-04, (A) 2.49e-04, (B) 2.49e-04 ; |M_deformed-M_direct| = --  (|M|=2.91)
+   (0,C0), s=s0, |t|>=r1/3: min|p~| = 9.88e-04
+   c*dp~(X) on a neighbourhood of Z_1 minus beta*: min 2.22e-04

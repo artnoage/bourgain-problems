@@ -1,0 +1,10 @@
+===== EE+
+   M'(0,0)F: two values of sigma differ by 2.4e-09; |M'F|=1.5
+   check a_j(0,0)=d_j u_j u_j^*: 0.0e+00 ; c_j(0,0) F-part vs alpha_j: 8.7e-51
+  side t>0, t0=1e-6
+    xx, 3 points: |observed|=1.9171e-10  |observed-predicted|=1.83e-11 (rel. 9.6e-02)
+    xx, 4 points: |observed|=7.1363e-11  |observed-predicted|=6.81e-15 (rel. 9.5e-05)
+    xf, 4 points: |observed|=2.0072e-14  |observed-predicted|=1.00e-16 (rel. 5.0e-03)
+    xf, 5 points: |observed|=8.8773e-15  |observed-predicted|=7.87e-19 (rel. 8.9e-05)
+    ff, 5 points: |observed|=4.9797e-19  |observed-predicted|=2.41e-20 (rel. 4.8e-02)
+    ff, 6 points: |observed|=2.3663e-19  |observed-predicted|=7.17e-23 (rel. 3.0e-04)
