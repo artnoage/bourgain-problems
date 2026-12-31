@@ -272,7 +272,9 @@ def main() -> None:
         "SOLVED IN THE LITERATURE counts the yellow disks."
     )
     lines.append("")
-    lines.append(f"Problem PDFs in this commit: **{len(sheets)}**.")
+    counted = {p["id"] for p in sheets}
+    former = sorted(d.name[:4].upper() for d in (ROOT / "problems").iterdir() if (d / "problem.pdf").exists() and d.name[:4].upper() not in counted)
+    lines.append(f"Problem PDFs in this commit: **{len(sheets)}**" + (f", and the former sheets of {', '.join(former)}, which are solved in the literature" if former else "") + ".")
     if missing:
         lines.append("")
         lines.append(

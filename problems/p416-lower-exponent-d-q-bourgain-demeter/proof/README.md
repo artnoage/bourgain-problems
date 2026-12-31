@@ -2,7 +2,7 @@
 
 [Paper](paper/polynomial-preimages.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25710245) · [Lean 4.35.0 source](https://github.com/artnoage/polynomial-preimages-lean/tree/f8bf1de19087027091c6304d17ee5b1893d661fc)
 
-**Proposed solution, pending audit.** The [P416 sheet](../problem.pdf) already records a bound with an additive cost for the number of distinct prime factors of the step. This contribution addresses the remaining uniform estimate.
+**Proposed solution, pending audit.** (Added on 31 December 2026 by the maintainers: the check was made on 28 December. The manuscript was compared with the sheet and the Lean development was rebuilt; no fatal gap was found, and P416 and P414 have green disks.) The [P416 sheet](../problem.pdf) already records a bound with an additive cost for the number of distinct prime factors of the step. This contribution addresses the remaining uniform estimate.
 
 For each integer $k\ge2$ there is a positive $C_k$ such that, for every $P\in\mathbb Z[X]$ of degree $k$, all integers $a,q$ with $q\ne0$, and every integer $N\ge1$,
 

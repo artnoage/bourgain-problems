@@ -2,7 +2,7 @@
 
 [Paper (PDF)](paper/bourgain-rudnick-nodal-width.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25675733) · [Lean source](https://github.com/artnoage/bourgain-rudnick-nodal-width-lean/tree/47cc2b9783deb6d3b80eb4d3f2772421a129d1c1) · [Mechanical check](https://github.com/artnoage/bourgain-rudnick-nodal-width-lean/actions/runs/52055970713)
 
-**Claimed, audit pending.** This is a proposed solution to
+**Claimed, audit pending.** (Added on 31 December 2026 by the maintainers: the check was made on 28 December. The manuscript was compared line by line with the sheet and the Lean development was rebuilt; no fatal gap was found, and P256 has a green disk.) This is a proposed solution to
 [P256](https://github.com/paatai/bourgain-problems/blob/8769f2da105912f082b8c2f320897a86ef81c0b0/problems/p256-width-regular-nodal-arcs-t/problem.pdf),
 [Bourgain and Rudnick's Conjecture 1, (1.7)](https://arxiv.org/pdf/1012.3843v2#page=3).
 
