@@ -1,0 +1,8 @@
+j=    24 r=5 beta=  64 N=     6193: S.dV_3 = -1.10777e-26 | bound 16 sup|G| Xi_j = 3.035e-16 | quotient 3.65e-11 | S.dV_3/(beta kappa^(3/2) rho_j) = 3.55e-23 | Xi_j/rho_j = 0.111
+j=   100 r=5 beta=  64 N=    25801: S.dV_3 = -3.0443e-32 | bound 16 sup|G| Xi_j = 6.702e-21 | quotient 4.54e-12 | S.dV_3/(beta kappa^(3/2) rho_j) = 7.01e-28 | Xi_j/rho_j = 0.00133
+j=  1000 r=5 beta=  64 N=   258001: S.dV_3 = -3.10019e-41 | bound 16 sup|G| Xi_j = 7.343e-29 | quotient 4.22e-13 | S.dV_3/(beta kappa^(3/2) rho_j) = 8.38e-35 | Xi_j/rho_j = 1.76e-6
+j=  4094 r=5 beta=  64 N=  1056253: S.dV_3 = -9.61131e-47 | bound 16 sup|G| Xi_j = 6.858e-34 | quotient 1.4e-13 | S.dV_3/(beta kappa^(3/2) rho_j) = 1.24e-38 | Xi_j/rho_j = 5.44e-8
+j=  4095 r=6 beta= 128 N=  1056511: S.dV_3 = -1.045e-49 | bound 16 sup|G| Xi_j = 1.393e-34 | quotient 7.5e-16 | S.dV_3/(beta kappa^(3/2) rho_j) = 6.77e-42 | Xi_j/rho_j = 1.11e-8
+j= 16383 r=7 beta= 256 N=  7372543: S.dV_3 = -1.32637e-61 | bound 16 sup|G| Xi_j = 1.157e-43 | quotient 1.15e-18 | S.dV_3/(beta kappa^(3/2) rho_j) = 3.89e-52 | Xi_j/rho_j = 2.85e-13
+j= 65535 r=8 beta= 512 N= 57802495: S.dV_3 = -1.87878e-75 | bound 16 sup|G| Xi_j = 1.242e-54 | quotient 1.51e-21 | S.dV_3/(beta kappa^(3/2) rho_j) = 4.98e-64 | Xi_j/rho_j = 2.68e-19
+sum of the weights of Gamma (first moment, should be tiny compared with the third): 4.2321e-26 0.0072133

@@ -1,0 +1,12 @@
+(N1) beta: True  c: True  L_{j+1}<=2L_j: True  s_j: True  s_i/i nondecreasing: True
+(N2) rho_j>=2^-j: True  decreasing: True
+     first j with r_j=6: 4095  first j with r_j=7: 16383
+(N3) max rho_j'/rho_j = 1.139983755195433 (<=2)
+(49.3) exact for the blocks 0, 1, 4094, 4095, 4096
+bracket/Q = 1.1078551878984546 >= 2/3; Q = 1065024
+Xi_j<=rho_j and 2beta_j<=0.4 theta N hold (on the grid 2^2..2^60) from j = 26
+  j=2^12: log2 Xi=-44.4  log2 rho=-18.0  -lam^2/4=-36.0
+  j=2^20: log2 Xi=-163.2  log2 rho=-50.0  -lam^2/4=-100.0
+  j=2^30: log2 Xi=-420.5  log2 rho=-112.5  -lam^2/4=-225.0
+  j=2^48: log2 Xi=-1188.1  log2 rho=-288.0  -lam^2/4=-576.0
+  j=2^55: log2 Xi=-1579.6  log2 rho=-378.1  -lam^2/4=-756.2

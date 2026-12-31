@@ -1,0 +1,35 @@
+== 49.1 ==
+r_j=5, beta_j=64, L_j=129, c_j=1 exactly for j<=4094; r_4095 = 6  L_4095 = 257
+(N1) exact for j <= 2^17; also s_{j+2} <= 7 s_j (j>=1), s_2 = 258
+(N2) min over 1<=j<=70000 of (4j-lambda_j^2)/j = 2.65216 (>=0 needed; rho_j>=2^{-j/2})
+(N3) max over 1<=j<=70000 of log2(rho_j'/rho_j) = 0.18901327 at (j,j') = (2, 1) ; proved bound 5/8, needed 1
+== 49.2 ==
+blocks 0..5999: consecutive, disjoint, cover all odd n; first 2s_j+1, last 2s_{j+1}-1 = b_j
+(49.3) exact for j in {0,1,2,17,4094..4096,16382..16384,65534..65536}; the moment r_j+1 is not 0
+j=    0 degrees of the 6 cosine terms (12 monomials): [384, 130, 640, 640, 640, 640] ; every mode 2 or 4 times; moments k=0..5 of all exponents are 0
+j= 4093 degrees of the 6 cosine terms (12 monomials): [384, 130, 640, 640, 640, 640] ; every mode 2 or 4 times; moments k=0..5 of all exponents are 0
+j= 4094 degrees of the 6 cosine terms (12 monomials): [640, 258, 896, 896, 896, 896] ; every mode 2 or 4 times; moments k=0..5 of all exponents are 0
+j= 4095 degrees of the 6 cosine terms (12 monomials): [768, 258, 1280, 1280, 1280, 1280] ; every mode 2 or 4 times; moments k=0..5 of all exponents are 0
+j=16382 degrees of the 6 cosine terms (12 monomials): [1280, 514, 1792, 1792, 1792, 1792] ; every mode 2 or 4 times; moments k=0..5 of all exponents are 0
+invariance of h_E: factors outside E of the monomials which are not supported in E
+  m = 1  least number of factors outside E: 2 (>=2 needed); inside: [(0, 'cos(d_j-2d_j+1)'), (0, 'A'), (0, 'B'), (0, 'A+B'), (0, 'A-B'), (1, 'I_b cos(y_j+1)'), (1, 'A'), (1, 'B'), (1, 'A+B'), (1, 'A-B')]
+  m = 2  least number of factors outside E: 2 (>=2 needed); inside: [(0, 'cos(d_j-2d_j+1)'), (0, 'A'), (0, 'B'), (0, 'A+B'), (0, 'A-B'), (1, 'cos(d_j-2d_j+1)'), (1, 'A'), (1, 'B'), (1, 'A+B'), (1, 'A-B'), (2, 'I_b cos(y_j+1)'), (2, 'A'), (2, 'B'), (2, 'A+B'), (2, 'A-B')]
+  m = 3  least number of factors outside E: 2 (>=2 needed); inside: 20
+  m = 4094  least number of factors outside E: 2 (>=2 needed); inside: 10
+== 51.1-51.3 ==
+numbers of factors in U_j, W_j: <= 3 beta, 5 beta with beta >= 64(m+2)^{1/2}: exact
+K_c^15 = K^{15*5/4}: exponent 75/4 <= 20;  1536 = 1536 ; 8*64 = 512
+== 51.5 ==
+Q = 1065024  N(Y_0) = 2446656  N(Y_1) = 13047360  N(Y_0)+N(Y_1) >= 14Q: True
+sum 4^-j N(D_j), j<200 = 4560981.333333333  bound (164/27)Q = 6469034.666666667
+limit bracket at Theta=4/3: 1179892.3636363635  (2/3)Q = 710016.0  ok: True
+160*9*(2Q/3-1) - 1000Q = -42602400 (with pi^2 replaced by 9!)
+160*pi^2*(2Q/3-1)/Q = 1052.7563 >= 1000
+constant in N(D_j) <= C (j+1)^{7/2}: 4260096
+log2 of the bound for the blocks j>=4095: -8124.3311
+(j+1)^{7/2} <= 2^j for j >= 4095: True
+Theta: 4/3 - Theta <= sum_{j>=4095}4^-j = (4/3)4^-4095 <= 4^-4000: True
+y-components of v_N: ['1/2', '1/2', '0', '0', '0', '0']
+(ii): S(Y_0) = {129,...,255}, |S(Y_0)| = 64, change >= 2*(0.70*0.5-0.02-0.02) = 0.62
+b_m <= 258 K^{3/2}:  True
+J_n <= (6+2*1.04) rho_j = 8.08 rho_j <= 9 rho_j

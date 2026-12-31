@@ -1,0 +1,7 @@
+(N1) ok for j < 2200000 ; values of beta_j: [64, 128, 256, 512, 1024, 2048]
+(N2) ok; min of (log2 rho_j + j) for j>=1: 0.875
+(N3) max of log2(rho_j'/rho_j) = 0.189 <= 5/8
+(49.2),(49.3): blocks, vanishing moments up to exactly r_j, |D_j|^2 = |Y_j|^2 = 256 c_j ok, also for j with r_j = 6, 7, 8, 10; S(Y_0) = 129,131,...,255
+exponents at the change of the length (j = 4094, 16382): sum k_n n^r = 0 for r <= 5; the four monomials of R_j have the same modulus; powers beta_j+2beta_{j+1}, 3beta_j+2beta_{j+1} ok
+(35.5) and the phases ok
+(D1)-(D3) with weights ok (m = 1, 2, 5, 9, 12; three kinds of weights with c_0 = 1), (v_N)_{y_0} = 1/2

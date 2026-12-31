@@ -1,0 +1,31 @@
+m=3 Lf=2 u=0.1 w=0.1 weights=[1.0, 1.0, 1.0, 1.0, 1.0] (C=1), step 0.100: L_1 = w^-1/2 = 3.2, |g_1-g_0|_c* = 115.9;  Newton 8 steps, gradient 3.5e-13, 0s
+   length of the broken line 622.864575, of the minimiser 622.268826, of the straight segment g_0 g_(N+1) in |.|_c* 608.529011
+   segment 0: max |P-mu_i c^-1 v_i|_c = 0.1198, in the middle third 4.0e-03;  (min |P - v_i/|v_i||_c = 0.000)
+   segment 1: max |P-mu_i c^-1 v_i|_c = 0.0986, in the middle third 4.9e-03;  (min |P - v_i/|v_i||_c = 0.000);  at g_1: |y(xi)|_oo = 0.7876, |e(xi)|_oo = 0.0280
+   segment 2: max |P-mu_i c^-1 v_i|_c = 0.1070, in the middle third 3.2e-03;  (min |P - v_i/|v_i||_c = 0.000);  at g_2: |y(xi)|_oo = 0.7787, |e(xi)|_oo = 0.0277
+   segment 3: max |P-mu_i c^-1 v_i|_c = 0.0921, in the middle third 3.8e-03;  (min |P - v_i/|v_i||_c = 0.000);  at g_3: |y(xi)|_oo = 0.7630, |e(xi)|_oo = 0.0294
+   segment 4: max |P-mu_i c^-1 v_i|_c = 0.1007, in the middle third 1.9e-03;  (min |P - v_i/|v_i||_c = 0.001);  at g_4: |y(xi)|_oo = 0.7211, |e(xi)|_oo = 0.0236
+   sigma_1 = 621.93, sigma_1/(Lf 4^m) = 4.859;  P_y0 from 0.0000 to 0.3692, mu_N/2 = 0.3698;  bound (48.1) 13 (K w^1/2)^(1/3) = 15.14
+   barrier: (min length through g_i + xi  -  min length)/w^(1/2) over 16 points xi of the boundary of G: min 3.730e-01, max 5.670e-01; c_2 K_c^-4/25 of the proof = 9.8e-18
+m=3 Lf=2 u=0.1 w=0.1 weights=[1.0, 1.5, 2.0, 3.0, 4.0] (C=4), step 0.100: L_1 = w^-1/2 = 3.2, |g_1-g_0|_c* = 110.3;  Newton 7 steps, gradient 6.9e-12, 0s
+   length of the broken line 587.648215, of the minimiser 587.261796, of the straight segment g_0 g_(N+1) in |.|_c* 576.000540
+   segment 0: max |P-mu_i c^-1 v_i|_c = 0.1036, in the middle third 2.7e-03;  (min |P - v_i/|v_i||_c = 0.252)
+   segment 1: max |P-mu_i c^-1 v_i|_c = 0.0824, in the middle third 4.2e-03;  (min |P - v_i/|v_i||_c = 0.282);  at g_1: |y(xi)|_oo = 0.7415, |e(xi)|_oo = 0.0196
+   segment 2: max |P-mu_i c^-1 v_i|_c = 0.0898, in the middle third 2.8e-03;  (min |P - v_i/|v_i||_c = 0.279);  at g_2: |y(xi)|_oo = 0.7413, |e(xi)|_oo = 0.0251
+   segment 3: max |P-mu_i c^-1 v_i|_c = 0.0756, in the middle third 3.3e-03;  (min |P - v_i/|v_i||_c = 0.279);  at g_3: |y(xi)|_oo = 0.7260, |e(xi)|_oo = 0.0256
+   segment 4: max |P-mu_i c^-1 v_i|_c = 0.0855, in the middle third 1.8e-03;  (min |P - v_i/|v_i||_c = 0.251);  at g_4: |y(xi)|_oo = 0.6823, |e(xi)|_oo = 0.0156
+   sigma_1 = 587.04, sigma_1/(Lf 4^m) = 4.586;  P_y0 from 0.0000 to 0.3922, mu_N/2 = 0.3929;  bound (48.1) 13 (K w^1/2)^(1/3) = 15.14
+   barrier: (min length through g_i + xi  -  min length)/w^(1/2) over 16 points xi of the boundary of G: min 2.239e-01, max 3.814e-01; c_2 K_c^-4/25 of the proof = 6.1e-19
+m=4 Lf=2 u=0.05 w=0.05 weights=[1.0, 1.5, 2.0, 3.0, 4.0, 4.0] (C=4), step 0.100: L_1 = w^-1/2 = 4.5, |g_1-g_0|_c* = 220.6;  Newton 8 steps, gradient 1.3e-12, 2s
+   length of the broken line 2110.282536, of the minimiser 2109.887005, of the straight segment g_0 g_(N+1) in |.|_c* 2075.604721
+   segment 0: max |P-mu_i c^-1 v_i|_c = 0.0567, in the middle third 7.7e-04;  (min |P - v_i/|v_i||_c = 0.264)
+   segment 1: max |P-mu_i c^-1 v_i|_c = 0.0460, in the middle third 1.9e-03;  (min |P - v_i/|v_i||_c = 0.281);  at g_1: |y(xi)|_oo = 0.6644, |e(xi)|_oo = 0.0114
+   segment 2: max |P-mu_i c^-1 v_i|_c = 0.0496, in the middle third 1.5e-03;  (min |P - v_i/|v_i||_c = 0.293);  at g_2: |y(xi)|_oo = 0.6877, |e(xi)|_oo = 0.0177
+   segment 3: max |P-mu_i c^-1 v_i|_c = 0.0423, in the middle third 1.8e-03;  (min |P - v_i/|v_i||_c = 0.292);  at g_3: |y(xi)|_oo = 0.6904, |e(xi)|_oo = 0.0173
+   segment 4: max |P-mu_i c^-1 v_i|_c = 0.0513, in the middle third 1.1e-03;  (min |P - v_i/|v_i||_c = 0.288);  at g_4: |y(xi)|_oo = 0.6699, |e(xi)|_oo = 0.0176
+   segment 5: max |P-mu_i c^-1 v_i|_c = 0.0397, in the middle third 1.7e-03;  (min |P - v_i/|v_i||_c = 0.290);  at g_5: |y(xi)|_oo = 0.6640, |e(xi)|_oo = 0.0188
+   segment 6: max |P-mu_i c^-1 v_i|_c = 0.0454, in the middle third 1.2e-03;  (min |P - v_i/|v_i||_c = 0.287);  at g_6: |y(xi)|_oo = 0.6707, |e(xi)|_oo = 0.0150
+   segment 7: max |P-mu_i c^-1 v_i|_c = 0.0395, in the middle third 1.3e-03;  (min |P - v_i/|v_i||_c = 0.276);  at g_7: |y(xi)|_oo = 0.6500, |e(xi)|_oo = 0.0146
+   segment 8: max |P-mu_i c^-1 v_i|_c = 0.0462, in the middle third 6.7e-04;  (min |P - v_i/|v_i||_c = 0.260);  at g_8: |y(xi)|_oo = 0.5999, |e(xi)|_oo = 0.0086
+   sigma_1 = 2109.67, sigma_1/(Lf 4^m) = 4.120;  P_y0 from 0.0000 to 0.3925, mu_N/2 = 0.3927;  bound (48.1) 13 (K w^1/2)^(1/3) = 14.34
+   barrier: (min length through g_i + xi  -  min length)/w^(1/2) over 32 points xi of the boundary of G: min 1.495e-01, max 2.884e-01; c_2 K_c^-4/25 of the proof = 2.9e-19

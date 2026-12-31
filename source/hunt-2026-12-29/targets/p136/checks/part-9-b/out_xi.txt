@@ -1,0 +1,23 @@
+== conditions on j_1 (all are conditions on absolute numbers) ==
+theta N >= 10 fails (N = 2s_j+1) for j in [] ; 2 beta_j <= 0.4 theta N fails for j in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+== Xi_j against rho_j with the true N = 2 s_j + 1 ==
+Xi_j <= rho_j fails only for j <= 11
+  j=       5 r= 5 N=       1291 theta N=       124.9  log2 Xi_j =      2.64   -lambda^2/4 =    -1.67   log2 rho_j =    -0.84
+  j=      10 r= 5 N=       2581 theta N=       186.5  log2 Xi_j =     -0.84   -lambda^2/4 =    -2.99   log2 rho_j =    -1.50
+  j=      20 r= 5 N=       5161 theta N=       293.8  log2 Xi_j =     -4.77   -lambda^2/4 =    -4.82   log2 rho_j =    -2.41
+  j=     100 r= 5 N=      25801 theta N=       968.8  log2 Xi_j =    -15.10   -lambda^2/4 =   -11.08   log2 rho_j =    -5.54
+  j=    1000 r= 5 N=     258001 theta N=      6471.2  log2 Xi_j =    -31.54   -lambda^2/4 =   -24.84   log2 rho_j =   -12.42
+  j=    4094 r= 5 N=    1056253 theta N=     22005.9  log2 Xi_j =    -42.13   -lambda^2/4 =   -36.00   log2 rho_j =   -18.00
+  j=    4095 r= 6 N=    1056511 theta N=     22010.6  log2 Xi_j =    -44.43   -lambda^2/4 =   -36.00   log2 rho_j =   -18.00
+  j=   16383 r= 7 N=    7372543 theta N=    131652.6  log2 Xi_j =    -66.18   -lambda^2/4 =   -49.00   log2 rho_j =   -24.50
+  j=   65535 r= 8 N=   57802495 theta N=    903164.0  log2 Xi_j =    -93.70   -lambda^2/4 =   -64.00   log2 rho_j =   -32.00
+  j= 1048575 r=10 N= 3683647231 theta N=  46045590.4  log2 Xi_j =   -163.23   -lambda^2/4 =  -100.00   log2 rho_j =   -50.00
+  j= 4194303 r=11 N=29459742463 theta N= 334769800.7  log2 Xi_j =   -205.12   -lambda^2/4 =  -121.00   log2 rho_j =   -60.50
+== the chain of inequalities of the text (only N >= 258 j is used there) ==
+lambda/4 >= 1/2 + 2 log2 lambda  <=>  lambda >= 46.251401 (derivative of the left minus right > 0 for lambda > 8/ln 2 = 11.542 )
+so j_1 ~ 2^46.25, 1/rho_{j_1} ~ 2^267.4
+log2 Xi_j <= R^2/2 + R log2 R + R log2 la - R la <= -R(3la/4-1/2-2log2 la) <= -R la/2 <= -la^2/4 for sampled la in [47,100]: True
+  cut at N/2 (Part 8) would give rho_{j/2}/rho_j = 2^0.66 at j = 10
+  cut at N/2 (Part 8) would give rho_{j/2}/rho_j = 2^2.36 at j = 1000
+  cut at N/2 (Part 8) would give rho_{j/2}/rho_j = 2^4.86 at j = 1000000
+  cut at N/2 (Part 8) would give rho_{j/2}/rho_j = 2^11.62 at j = 140737488355328

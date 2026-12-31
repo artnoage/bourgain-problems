@@ -1,0 +1,21 @@
+m=1 eps=1.0 Lf=4 beta=[16, 32, 64] weights c=[1.0, 2.0, 4.0]: The maximum number of mesh nodes is exceeded. nodes 105459, 43s; sigma_1=114.35294, sum |g_(i+1)-g_i|_c* = 114.87699
+   U_j at the start [0.0198 0.0494]  W_j [0.0251 0.0142] ; energy - 1/2 along the orbit: 2.9e-02;  min d(d_0)/dsigma = 0.803
+   segment 0: mean P = [1.021e+00 2.540e-01 9.800e-02 5.400e-02 1.000e-03]   mu_i c^-1 v_i = [0.943 0.236 0.    0.    0.   ]   max|P-P_i|_c = 0.346  (|mean - P_i|_c = 0.149, |mean - v_i/|v_i||_c = 0.325)
+   segment 1: mean P = [ 0.919  0.236  0.364  0.187 -0.001]   mu_i c^-1 v_i = [0.816 0.204 0.408 0.204 0.   ]   max|P-P_i|_c = 0.303  (|mean - P_i|_c = 0.123, |mean - v_i/|v_i||_c = 0.374)   |X(tau_i)-g_i|_inf = 5.248
+   P_y0: start 0.0194, end 0.4173;  mu_N/2 = 0.4082;  sigma_1/(Lf 4^m) = 7.147 (bounds 3 and 4 pi)
+   FULL vector field against (51.4) at 200 random points: max difference 5.3e-13 (161 modes up to 451, block lengths [33, 65, 129])
+   FULL system in 12 windows of sigma-length 12 along the orbit (rotating frame): max |I_n/kappa - (J^0+Delta(P))_n| = 5.6e-01, 0s
+m=1 eps=0.25 Lf=8 beta=[16, 32, 64] weights c=[1.0, 2.0, 4.0]: The maximum number of mesh nodes is exceeded. nodes 74413, 29s; sigma_1=229.42511, sum |g_(i+1)-g_i|_c* = 229.75397
+   U_j at the start [0.0058 0.0123]  W_j [0.0071 0.0036] ; energy - 1/2 along the orbit: 4.9e-02;  min d(d_0)/dsigma = 0.795
+   segment 0: mean P = [ 0.954  0.237  0.094  0.05  -0.   ]   mu_i c^-1 v_i = [0.943 0.236 0.    0.    0.   ]   max|P-P_i|_c = 0.336  (|mean - P_i|_c = 0.118, |mean - v_i/|v_i||_c = 0.325)
+   segment 1: mean P = [0.85  0.215 0.34  0.17  0.   ]   mu_i c^-1 v_i = [0.816 0.204 0.408 0.204 0.   ]   max|P-P_i|_c = 0.338  (|mean - P_i|_c = 0.091, |mean - v_i/|v_i||_c = 0.388)   |X(tau_i)-g_i|_inf = 10.323
+   P_y0: start 0.0265, end 0.4004;  mu_N/2 = 0.4082;  sigma_1/(Lf 4^m) = 7.170 (bounds 3 and 4 pi)
+   FULL vector field against (51.4) at 200 random points: max difference 1.4e-13 (161 modes up to 451, block lengths [33, 65, 129])
+   FULL system in 12 windows of sigma-length 12 along the orbit (rotating frame): max |I_n/kappa - (J^0+Delta(P))_n| = 2.5e-01, 0s
+m=1 eps=0.0625 Lf=16 beta=[16, 32, 64] weights c=[1.0, 2.0, 4.0]: The maximum number of mesh nodes is exceeded. nodes 148852, 73s; sigma_1=448.93635, sum |g_(i+1)-g_i|_c* = 459.50795
+   U_j at the start [0.0016 0.0031]  W_j [0.0018 0.0009] ; energy - 1/2 along the orbit: 4.7e-02;  min d(d_0)/dsigma = 0.783
+   segment 0: mean P = [ 0.933  0.234  0.173  0.057 -0.   ]   mu_i c^-1 v_i = [0.943 0.236 0.    0.    0.   ]   max|P-P_i|_c = 0.243  (|mean - P_i|_c = 0.192, |mean - v_i/|v_i||_c = 0.360)
+   segment 1: mean P = [0.868 0.218 0.271 0.164 0.   ]   mu_i c^-1 v_i = [0.816 0.204 0.408 0.204 0.   ]   max|P-P_i|_c = 0.325  (|mean - P_i|_c = 0.158, |mean - v_i/|v_i||_c = 0.408)   |X(tau_i)-g_i|_inf = 37.420
+   P_y0: start 0.1547, end 0.3522;  mu_N/2 = 0.4082;  sigma_1/(Lf 4^m) = 7.015 (bounds 3 and 4 pi)
+   FULL vector field against (51.4) at 200 random points: max difference 1.4e-13 (161 modes up to 451, block lengths [33, 65, 129])
+   FULL system in 12 windows of sigma-length 12 along the orbit (rotating frame): max |I_n/kappa - (J^0+Delta(P))_n| = 2.6e-01, 0s

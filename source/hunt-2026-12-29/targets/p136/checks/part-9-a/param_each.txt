@@ -1,0 +1,76 @@
+kappa = 1e-30
+   (51.2) K<=l                                   last failure at y = 11.75
+   (51.2) beta_j<=beta (j<=m+1)                  last failure at y = 11.75
+   (51.2) rho_j>=rho (j<=m+1)                    last failure at y = 11.75
+   (51.2) c_j<=C                                 last failure at y = none (from y = 1)
+   (51.2) beta^2 K Lambda u rho^-2<=eps^1/2      last failure at y = 9.0
+   K^5 rho<=1                                    last failure at y = 12.0
+   A1 upper U                                    last failure at y = none (from y = 1)
+   A1 upper W (equality)                         last failure at y = none (from y = 1)
+   A2' C(...)<=1/200, <=rho/200                  last failure at y = 8.5
+   A3' C(...)<=1e-4                              last failure at y = 8.5
+   A4' r_e formula                               last failure at y = none (from y = 1)
+   A4' r_e<=rho^32<=1/(20K_c)                    last failure at y = none (from y = 1)
+   A4' K_c Lambda u<=1e-3                        last failure at y = 8.5
+   A4' K_c Lambda w^1/2<=1e-8                    last failure at y = 9.25
+   A4' 2^-m                                      last failure at y = 9.25
+   delta_*<=rho/100                              last failure at y = 9.25
+   T_eps upper (47.1)                            last failure at y = 38.0
+   T_eps lower l^40/eps                          last failure at y = none (from y = 1)
+kappa = 1e-6
+   (51.2) K<=l                                   last failure at y = 11.5
+   (51.2) beta_j<=beta (j<=m+1)                  last failure at y = 11.5
+   (51.2) rho_j>=rho (j<=m+1)                    last failure at y = 11.5
+   (51.2) c_j<=C                                 last failure at y = none (from y = 1)
+   (51.2) beta^2 K Lambda u rho^-2<=eps^1/2      last failure at y = 8.5
+   K^5 rho<=1                                    last failure at y = 11.75
+   A1 upper U                                    last failure at y = none (from y = 1)
+   A1 upper W (equality)                         last failure at y = none (from y = 1)
+   A2' C(...)<=1/200, <=rho/200                  last failure at y = 8.0
+   A3' C(...)<=1e-4                              last failure at y = 8.0
+   A4' r_e formula                               last failure at y = none (from y = 1)
+   A4' r_e<=rho^32<=1/(20K_c)                    last failure at y = none (from y = 1)
+   A4' K_c Lambda u<=1e-3                        last failure at y = 8.0
+   A4' K_c Lambda w^1/2<=1e-8                    last failure at y = 8.75
+   A4' 2^-m                                      last failure at y = 9.0
+   delta_*<=rho/100                              last failure at y = 8.75
+   T_eps upper (47.1)                            last failure at y = 38.0
+   T_eps lower l^40/eps                          last failure at y = none (from y = 1)
+kappa = 0.1
+   (51.2) K<=l                                   last failure at y = 11.25
+   (51.2) beta_j<=beta (j<=m+1)                  last failure at y = 11.25
+   (51.2) rho_j>=rho (j<=m+1)                    last failure at y = 11.25
+   (51.2) c_j<=C                                 last failure at y = none (from y = 1)
+   (51.2) beta^2 K Lambda u rho^-2<=eps^1/2      last failure at y = 8.5
+   K^5 rho<=1                                    last failure at y = 11.75
+   A1 upper U                                    last failure at y = none (from y = 1)
+   A1 upper W (equality)                         last failure at y = none (from y = 1)
+   A2' C(...)<=1/200, <=rho/200                  last failure at y = 7.75
+   A3' C(...)<=1e-4                              last failure at y = 7.75
+   A4' r_e formula                               last failure at y = none (from y = 1)
+   A4' r_e<=rho^32<=1/(20K_c)                    last failure at y = none (from y = 1)
+   A4' K_c Lambda u<=1e-3                        last failure at y = 7.75
+   A4' K_c Lambda w^1/2<=1e-8                    last failure at y = 8.75
+   A4' 2^-m                                      last failure at y = 8.75
+   delta_*<=rho/100                              last failure at y = 8.75
+   T_eps upper (47.1)                            last failure at y = 38.0
+   T_eps lower l^40/eps                          last failure at y = none (from y = 1)
+kappa = 0.99
+   (51.2) K<=l                                   last failure at y = 11.25
+   (51.2) beta_j<=beta (j<=m+1)                  last failure at y = 11.25
+   (51.2) rho_j>=rho (j<=m+1)                    last failure at y = 11.25
+   (51.2) c_j<=C                                 last failure at y = none (from y = 1)
+   (51.2) beta^2 K Lambda u rho^-2<=eps^1/2      last failure at y = 8.5
+   K^5 rho<=1                                    last failure at y = 11.75
+   A1 upper U                                    last failure at y = none (from y = 1)
+   A1 upper W (equality)                         last failure at y = none (from y = 1)
+   A2' C(...)<=1/200, <=rho/200                  last failure at y = 7.75
+   A3' C(...)<=1e-4                              last failure at y = 7.75
+   A4' r_e formula                               last failure at y = none (from y = 1)
+   A4' r_e<=rho^32<=1/(20K_c)                    last failure at y = none (from y = 1)
+   A4' K_c Lambda u<=1e-3                        last failure at y = 7.75
+   A4' K_c Lambda w^1/2<=1e-8                    last failure at y = 8.75
+   A4' 2^-m                                      last failure at y = 8.75
+   delta_*<=rho/100                              last failure at y = 8.75
+   T_eps upper (47.1)                            last failure at y = 38.0
+   T_eps lower l^40/eps                          last failure at y = none (from y = 1)

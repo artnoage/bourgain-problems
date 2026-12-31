@@ -1,0 +1,6 @@
+kappa=1e-300: all conditions hold for l = 10^y, y >= 39.25; last failure at y = 39.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.49e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 293.8
+kappa=1e-30: all conditions hold for l = 10^y, y >= 38.25; last failure at y = 38.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.42e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 289.1
+kappa=1e-6: all conditions hold for l = 10^y, y >= 38.25; last failure at y = 38.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.42e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 288.7
+kappa=1e-3: all conditions hold for l = 10^y, y >= 38.25; last failure at y = 38.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.42e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 288.6
+kappa=0.1: all conditions hold for l = 10^y, y >= 38.25; last failure at y = 38.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.41e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 288.6
+kappa=0.99: all conditions hold for l = 10^y, y >= 38.25; last failure at y = 38.0: ('T_eps upper (47.1)',);  there m/l = 0.7213; at l = 1e200: m/l - 1/(2 log 2) = 4.41e-93, (2 m log2 - l)/(l^1/2 (log l)^2) = 288.6
