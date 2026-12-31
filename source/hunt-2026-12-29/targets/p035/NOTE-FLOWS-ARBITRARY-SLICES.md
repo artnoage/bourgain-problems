@@ -188,6 +188,8 @@ Let $`𝒢=2\lambda-s\partial_s\lambda`$. Since $`\gamma=1+s\partial_s𝖼/𝖼=
 
 $`\gamma>0`$ gives $`𝔭<2𝔢`$, so $`𝔢>0`$. The rest follows from $`Da=\frac {𝔢}2-𝔭\in[-\frac{3𝔢}2,\frac {𝔢}2]`$ and $`D𝔢=-2a\,Da`$. $`\square`$
 
+(*Added on 31 December 2026:* The two inequalities $`𝔭\ge0`$, that is $`s𝖼''\le\frac23`$, and $`\gamma\ge0`$, that is $`s\,\partial_s\lambda\le2\lambda`$, are known: they are the case $`m=\frac12`$, in dimension 1, of the estimates of D. G. Aronson and P. Bénilan and of P. Bénilan and M. G. Crandall for the equation $`\partial_su=\Delta(u^m)`$; see P. Lu, L. Ni, J.-L. Vázquez, C. Villani, arXiv:0806.1142v1 (6 June 2008), (1.2), and M. Bonforte, J. L. Vázquez, arXiv:0805.4823v2 (1 December 2008), p. 12.)
+
 So $`𝔢`$ is log-Lipschitz, and every deviation from the exact tail of one pole, that is of one point mass ($`\lambda_s=9s^2y^{-4}`$, for which $`a^2=\frac43`$ and $`Da=0`$), is $`O(𝔢)`$.
 
 **Lemma 2.** $`|m-y|\le2l`$ and $`0<\alpha\le17`$.

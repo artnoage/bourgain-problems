@@ -1,0 +1,33 @@
+--- Part 3
+ok   (8.1) R[v] = s[(cv')' - 2(c'v)' - d_s v]
+ok   R[alpha] = 0, R[G] = 0
+ok   (8.2) R[alpha Phi(g)] = alpha Phi''(g) (Dg)^2
+ok   (8.5) R[(Q+Qb)/2] = Delta
+ok   (9.3) <=> P = F+u solves d_sigma P = (cP')' - 2(cF' - c'F)'
+ok   control: (9.3) with 3/2 instead of 2 in the term a Theta Du   [negative control: difference found]
+ok   (10.4) with chi, chi_1
+ok   control: (10.4) without the term with Theta kappa Delta u   [negative control: difference found]
+elapsed 0.2 s
+--- Part 5
+ok   (i) consistent: d_s d_t lambda = d_t d_s lambda
+ok   (14.1) D_t lambda, D_t(c lambda), D_t c
+ok   (14.1) D_t(phi') = (D_t phi)' - v' phi'
+ok   Lemma 17 (iii): d_s int lambda v^2 = - int c lambda v'^2   (integral identity)
+ok   Lemma 18: equation of D_t h
+ok   Lemma 18: energy of D_t h   (integral identity)
+ok   cal D phi = D^2 phi - a/2 D phi - k phi
+ok   (14.2) equation of v'
+ok   (14.2) R[D_t G + v' G] = 3/2 cal D(v' G)
+ok   control: (14.2) with 1 instead of 3/2   [negative control: difference found]
+ok   (14.3)
+ok   (15.1): d_n int W phi^2 = int W[(1-7k/2) phi^2 - 2(D phi)^2 + 2 phi phi_1]   (integral identity)
+ok   control: (15.1) with 5/2 in the place of 7/2   (integral identity)   [negative control: difference found]
+ok   Proposition 21: equation of omega
+ok   omega' - H = D_t u + 3/4 v'F + 1/4 v'u
+ok   (16.2) differentiated   (integral identity)
+ok   control: (16.2) with 1/2 in the place of 1/4 in H   (integral identity)   [negative control: difference found]
+elapsed 2.7 s
+--- Theorem 22: D_t F = Theta D_t u + Y
+ok   D_t(F - <xi,G>) = Theta D_t u + Y
+elapsed 2.7 s
+ALL OK

@@ -371,7 +371,7 @@ $`\kappa\Delta\le\kappa C_M\varphi_M`$, i.e. the hypothesis on the killing rate 
 ```math
 \sum_{j\ge1}\int 𝗐\,\varphi_M\tilde u\,(\cdot,n_*+j)\le C_M\sum_{\bar n \in n_*+\{1,2,\dots\}}\int 𝗐\,\bar b\,(\cdot,\bar n ).
 ```
-By Lemma 10 $`\sum_{\bar n }\int 𝗐\,\mathrm{Win}(\langle Z\rangle_1+\langle\Delta\rangle_1)(\cdot,\bar n )\le C/\kappa`$. Therefore the last two sums are at most $`C_M\kappa^{-1}(\varepsilon_1+\kappaℳ)+C_\epsilon`$ and $`C\kappa^{-1}(\varepsilon_1+\theta_0\kappaℳ)`$, where $`C_\epsilon\to0`$ for $`\epsilon\to0`$ ($`S`$ fixed). With (d), $`\epsilon\to0`$ and the supremum over all $`(y_*,n_*)`$:
+By Lemma 10 $`\sum_{\bar n }\int 𝗐\,\mathrm{Win}(\langle Z\rangle_1+\langle\Delta\rangle_1)(\cdot,\bar n )\le C/\kappa`$. Therefore the last two sums (without the factors $`C_M\theta_0`$ and $`C`$ in front of them) are at most $`C_M\kappa^{-1}(\varepsilon_1+\kappaℳ)+C_\epsilon`$ and $`C\kappa^{-1}(\varepsilon_1+\theta_0\kappaℳ)`$, where $`C_\epsilon\to0`$ for $`\epsilon\to0`$ ($`S`$ fixed). With (d), $`\epsilon\to0`$ and the supremum over all $`(y_*,n_*)`$:
 ```math
 ℳ\le C_M\Bigl(\frac{\varepsilon_1}\kappa+\theta_0ℳ\Bigr).
 ```

@@ -176,7 +176,7 @@ As $`\epsilon`$ is small, the Lipschitz constant of $`\sigma_k`$ is at most $`\f
 ## 4. Squares, laws, and the function $`V`$
 
 ### 4.1. Random squares
-Let $`\sigma:ℝ^2\to[0,\infty)`$ be bounded, with Lipschitz constant $`\le\frac1{20}`$. For a dyadic grid $`𝒟`$ of squares let $`𝒲(\sigma,𝒟)`$ be the family of the maximal $`P\in𝒟`$ with $`\ell(P)\le\sigma(x)`$ for all $`x\in P`$; $`\ell(P)`$ is the side length. These squares are disjoint, they cover $`\{\sigma>0\}`$, and
+Let $`\sigma:ℝ^2\to[0,\infty)`$ be bounded, with Lipschitz constant $`\le\frac1{20}`$. For a dyadic grid $`𝒟`$ of half-open squares let $`𝒲(\sigma,𝒟)`$ be the family of the maximal $`P\in𝒟`$ with $`\ell(P)\le\sigma(x)`$ for all $`x\in P`$; $`\ell(P)`$ is the side length. These squares are disjoint, they cover $`\{\sigma>0\}`$, and
 ```math
 \ell(P)\le\sigma(x)\le3\ell(P)\qquad(x\in P\in𝒲(\sigma,𝒟)),\qquad(4.1)
 ```

@@ -1,0 +1,21 @@
+thin rectangle h=0.3               L=      2.6 chains=   1 longest arcs=[0.65] shortest=0.65 gaps/L=0 added/L=0 chord/arc>=0.7071
+thin rectangle h=0.03              L=     2.06 chains=   9 longest arcs=[0.24 0.24 0.24 0.24] shortest=0.095 gaps/L=0.117 added/L=0.117 chord/arc>=0.1250
+thin rectangle h=0.003             L=    2.006 chains=  95 longest arcs=[0.024 0.024 0.024 0.024] shortest=0.008 gaps/L=0.141 added/L=0.141 chord/arc>=0.1250
+segment, 6 times forth and back    L=       12 chains=12000 longest arcs=[0.001 0.001 0.001 0.001] shortest=0.00025 gaps/L=7.32e-14 added/L=3.67e-13 chord/arc>=inf
+segment, irregular                 L=      4.4 chains=4400 longest arcs=[0.001 0.001 0.001 0.001] shortest=0.00025 gaps/L=5.38e-14 added/L=4.93e-14 chord/arc>=inf
+spiral (5 turns), closed           L=     16.4 chains=  27 longest arcs=[3.753 2.722 1.725 1.41 ] shortest=0.001 gaps/L=0.0937 added/L=0.0937 chord/arc>=0.1250
+Hilbert polygon, generation 3      L=     8.75 chains=1041 longest arcs=[1.219 1.112 1.    0.425] shortest=0.001 gaps/L=0.0465 added/L=0.0465 chord/arc>=0.1250
+zigzags at all scales, 4 gen.      L=    7.823 chains=  27 longest arcs=[1.348 0.547 0.479 0.479] shortest=0.0001 gaps/L=0.0444 added/L=0.0444 chord/arc>=0.1250
+back and forth at all scales       L=    4.103 chains=2112 longest arcs=[0.297 0.188 0.15  0.119] shortest=0.001 gaps/L=0.0608 added/L=0.0608 chord/arc>=0.1250
+random polygon 0                   L=    2.937 chains=  24 longest arcs=[0.398 0.356 0.337 0.241] shortest=0.001 gaps/L=0.0653 added/L=0.0653 chord/arc>=0.1250
+random polygon 1                   L=    2.994 chains=  63 longest arcs=[0.329 0.247 0.218 0.185] shortest=0.001 gaps/L=0.113 added/L=0.113 chord/arc>=0.1250
+random polygon 2                   L=    4.665 chains=   7 longest arcs=[1.535 0.719 0.299 0.161] shortest=0.0022 gaps/L=0.0548 added/L=0.0548 chord/arc>=0.1250
+random polygon 3                   L=    6.445 chains= 142 longest arcs=[0.631 0.464 0.428 0.391] shortest=0.001 gaps/L=0.122 added/L=0.122 chord/arc>=0.1250
+random polygon 4                   L=    4.715 chains=  68 longest arcs=[0.442 0.382 0.374 0.349] shortest=0.001 gaps/L=0.0965 added/L=0.0965 chord/arc>=0.1250
+random polygon 5                   L=    2.733 chains= 255 longest arcs=[0.077 0.072 0.071 0.068] shortest=0.001 gaps/L=0.134 added/L=0.134 chord/arc>=0.1250
+random polygon 6                   L=    4.775 chains=  14 longest arcs=[1.17  0.807 0.589 0.363] shortest=0.001 gaps/L=0.0724 added/L=0.0724 chord/arc>=0.1250
+random polygon 7                   L=     6.33 chains= 127 longest arcs=[1.09  0.986 0.55  0.405] shortest=0.001 gaps/L=0.106 added/L=0.106 chord/arc>=0.1250
+random polygon 8                   L=    4.434 chains= 162 longest arcs=[0.62  0.583 0.366 0.272] shortest=0.001 gaps/L=0.113 added/L=0.113 chord/arc>=0.1250
+random polygon 9                   L=    5.865 chains=  26 longest arcs=[1.066 0.762 0.683 0.487] shortest=0.001 gaps/L=0.0763 added/L=0.0763 chord/arc>=0.1250
+random polygon 10                  L=    2.693 chains=  10 longest arcs=[0.731 0.397 0.25  0.152] shortest=0.001 gaps/L=0.0586 added/L=0.0586 chord/arc>=0.1250
+random polygon 11                  L=     3.56 chains=  10 longest arcs=[1.201 0.487 0.276 0.267] shortest=0.001 gaps/L=0.0647 added/L=0.0647 chord/arc>=0.1250
