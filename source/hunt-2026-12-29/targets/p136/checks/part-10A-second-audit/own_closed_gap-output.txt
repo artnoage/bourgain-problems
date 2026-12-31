@@ -1,0 +1,16 @@
+I_1 = 5.0  J = ['0.0', '1.0']  mu_1 - (l_n(s_1)) = 0.0  mu_2 = 39.9942395997
+   one-sided differences of H* : -6.10277772814671119
+   (9.3)                       : -6.10277772814671119   rel. difference 2.31e-37
+   direct part of the closed gap -(6+2 r_1/(mu_2-mu_1)^2) J_2^2 = -6.09619517393194
+I_1 = 40.0  J = ['0.5', '1.0']  mu_1 - (l_n(s_1)) = -3.742e-50  mu_2 = 43.0088926888
+   one-sided differences of H* : -8.83849954848937881
+   (9.3)                       : -8.83849954848937881   rel. difference 8.38e-36
+   direct part of the closed gap -(6+2 r_1/(mu_2-mu_1)^2) J_2^2 = -6.4309358927587
+I_1 = 40.0  J = ['-1.0', '0.7']  mu_1 - (l_n(s_1)) = -3.742e-50  mu_2 = 43.0088926888
+   one-sided differences of H* : -6.94133684410268644
+   (9.3)                       : -6.94133684410268644   rel. difference 6.41e-36
+   direct part of the closed gap -(6+2 r_1/(mu_2-mu_1)^2) J_2^2 = -3.15115858745176
+
+real	2m14.760s
+user	2m14.732s
+sys	0m0.016s

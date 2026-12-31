@@ -1,0 +1,19 @@
+A: I1(T0/eps)/I1(0) against exp(2 T0), T0 = 1
+   eps 0.1 ratio 7.389056099021367 exact 7.38905609893065  I1-I2 0.0
+   eps 0.01 ratio 7.389056099025389 exact 7.38905609893065  I1-I2 0.0
+   eps 0.001 ratio 7.389056099033535 exact 7.38905609893065  I1-I2 0.0
+B1  sup over 5688 data of |I(t)-I(0)|_1, t <= 1/eps
+   eps 0.040000  sup 0.23534   sup/sqrt(eps) 1.177
+   eps 0.010000  sup 0.19022   sup/sqrt(eps) 1.902
+   eps 0.002500  sup 0.10677   sup/sqrt(eps) 2.135
+   eps 0.000625  sup 0.06500   sup/sqrt(eps) 2.600
+B2  sup over 5688 data of |I(t)-I(0)|_1, t <= 1/eps
+   eps 0.040000  sup 1.56534   sup/sqrt(eps) 7.827
+   eps 0.010000  sup 1.56535   sup/sqrt(eps) 15.654
+   eps 0.002500  sup 1.56539   sup/sqrt(eps) 31.308
+   eps 0.000625  sup 1.56555   sup/sqrt(eps) 62.622
+B3  sup over 5688 data of |I(t)-I(0)|_1, t <= 1/eps
+   eps 0.040000  sup 0.66171   sup/sqrt(eps) 3.309
+   eps 0.010000  sup 0.40189   sup/sqrt(eps) 4.019
+   eps 0.002500  sup 0.19183   sup/sqrt(eps) 3.837
+   eps 0.000625  sup 0.06643   sup/sqrt(eps) 2.657

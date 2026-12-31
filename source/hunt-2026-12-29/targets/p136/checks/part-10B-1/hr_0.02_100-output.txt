@@ -1,0 +1,5 @@
+N=96 KM=31 dt=0.001 eps=0.02 T=100: max H3 1064.8, median over data of max H3 322.9, initial max 27.0 median 11.1; energy err 9.2e-04; last mode max 2.8e-03; change of actions: max 0.4563 median 0.1870
+N=192 KM=63 dt=0.00025 eps=0.02 T=100: max H3 1096.3, median over data of max H3 323.5, initial max 27.0 median 11.1; energy err 2.0e-06; last mode max 6.7e-06; change of actions: max 0.4558 median 0.1870
+worst data [25 18  4 34 23 47] H3 KM31 [1064.8  692.5  670.8  635.3  602.4  524.6] KM63 [1096.3  701.6  679.1  637.2  606.2  527.7]
+changes KM31 [0.4563 0.2346 0.1509 0.2172 0.1968 0.2417] KM63 [0.4558 0.2347 0.151  0.2169 0.1966 0.2419]
+largest difference of the changes over data: 0.0028

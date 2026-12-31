@@ -1,0 +1,11 @@
+A: (6.3) exact for l<k and moment 2k = prod(om0^2-omp^2) exact: 360 cases, k<=12, incl. om0=0 and om0<0
+B: bound for chi exact in all cases; largest ratio 1.0
+C: k=1 lam1=0.7 om0=0.8681 order of vanishing: 2.999998423 (2k+1=3);  l_i(h)/(-lead h^(2k+1)) = 0.999999635671;  l_i(0) = -4.91e-82
+C: k=1 lam1=-1.3 om0=-1.1319 order of vanishing: 2.999998416 (2k+1=3);  l_i(h)/(-lead h^(2k+1)) = 0.999999634099;  l_i(0) = -2.83e-82
+C: k=2 lam1=0.7 om0=0.8681 order of vanishing: 4.999996276 (2k+1=5);  l_i(h)/(-lead h^(2k+1)) = 0.999999139553;  l_i(0) = -4.05e-82
+C: k=2 lam1=-1.3 om0=-1.1319 order of vanishing: 4.999996273 (2k+1=5);  l_i(h)/(-lead h^(2k+1)) = 0.999999138804;  l_i(0) = -3.95e-82
+C: k=3 lam1=0.7 om0=0.8681 order of vanishing: 6.999993925 (2k+1=7);  l_i(h)/(-lead h^(2k+1)) = 0.999998596431;  l_i(0) = -4.53e-82
+C: k=3 lam1=-1.3 om0=-1.1319 order of vanishing: 6.999993923 (2k+1=7);  l_i(h)/(-lead h^(2k+1)) = 0.999998595994;  l_i(0) = -3.34e-82
+C: k=4 lam1=0.7 om0=0.8681 order of vanishing: 8.999991483 (2k+1=9);  l_i(h)/(-lead h^(2k+1)) = 0.999998032142;  l_i(0) = -3.96e-82
+C: k=4 lam1=-1.3 om0=-1.1319 order of vanishing: 8.999991482 (2k+1=9);  l_i(h)/(-lead h^(2k+1)) = 0.999998031856;  l_i(0) = -4.08e-82
+D: gradient of F_A against k_0, h_p, k_n (real points and extension): largest relative error 1.67e-49

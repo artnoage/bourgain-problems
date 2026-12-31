@@ -1,0 +1,36 @@
+== omega_0 changes sign: lam1=-0.25, omega_0 from -0.1875 to 0.3125
+m=81 k=2 D=40 M=300 s=0.25 s'=0.1 R=1 lam1=-0.25 afac=1 | mu=0.3333 Kmax(offpeak)=0.3056 (tries 0) om*=5.905e+04 Lam=3.874e+08 tau=6.195e-08 k om* tau=0.00732 1/m=0.0123 epsP=9.499e+05 gamma/R=0.001667 gamma/(epsP tau/2)=0.0566
+  pass 1: |y|/R 0.25 -> 0.75000000 (0.75 + rounding predicted: 0.75000000)
+  pass 2 (autonomous, all pulses, start at time 0): |y|/R -> 0.75000000, max |z|_s^2/R^2 = 0.68749, fixed point defect max_i |x_(i+1)-Phi| = 0.00e+00, energy: H+epsF changes by -1.16e-07, energy of mode 1 by 3.1250e-02
+  (d') max|l_i|/(epsP tau^2) = 0.02028  [C_3=37.5];  max|l_i|/tau = 0.001194;  |l_i'| other = 4.03e-06
+  (a') m*max|q_i-K| = 5.81e-08 [3];  offpeak |q_i'| max = 0.3056 [mu=0.333, 2mu]
+  (e') max|k_n|/(eta sig0) = 2.36e-06 [1];  J: max|J/sig0^2-1| = 1.826e-09 [box 4 eta T=3.336e-01; 1/(4m)=3.086e-03];  phi: max = 3.721e-09 [box 1.668e-01]
+  (f') max |inc rho - gamma|/gamma = 3.802e-10; rho box ratio 1.061e-10 [0.01];  absorbers: max inc/gamma*m = 0.0374 [2], box |rho_p-beta| m/(i gamma) = 0.00771 [2], max|rho_p-beta|/beta = 0.000173
+  b: max|b_ip| = 2.964e-05 [b_*=0.001293], max|chi| = 1.333 [3], (4m)^(2s) b_* m = 1.89
+== omega_0 = 0 at start: lam1=-0.0625
+m=81 k=3 D=40 M=300 s=0.25 s'=0.1 R=1 lam1=-0.0625 afac=1 | mu=0.3333 Kmax(offpeak)=0.3056 (tries 0) om*=5.905e+04 Lam=3.874e+08 tau=6.195e-08 k om* tau=0.011 1/m=0.0123 epsP=9.499e+05 gamma/R=0.001667 gamma/(epsP tau/2)=0.0566
+  pass 1: |y|/R 0.25 -> 0.75000000 (0.75 + rounding predicted: 0.75000000)
+  pass 2 (autonomous, all pulses, start at time 0): |y|/R -> 0.75000000, max |z|_s^2/R^2 = 0.68746, fixed point defect max_i |x_(i+1)-Phi| = 0.00e+00, energy: H+epsF changes by -1.20e-07, energy of mode 1 by 1.2500e-01
+  (d') max|l_i|/(epsP tau^2) = 0.02298  [C_3=34.88];  max|l_i|/tau = 0.001352;  |l_i'| other = 5.89e-06
+  (a') m*max|q_i-K| = 7.73e-08 [3];  offpeak |q_i'| max = 0.3056 [mu=0.333, 2mu]
+  (e') max|k_n|/(eta sig0) = 2.88e-06 [1];  J: max|J/sig0^2-1| = 2.438e-09 [box 4 eta T=3.103e-01; 1/(4m)=3.086e-03];  phi: max = 4.967e-09 [box 1.551e-01]
+  (f') max |inc rho - gamma|/gamma = 5.076e-10; rho box ratio 1.697e-10 [0.01];  absorbers: max inc/gamma*m = 0.0828 [2], box |rho_p-beta| m/(i gamma) = 0.0277 [2], max|rho_p-beta|/beta = 0.00118
+  b: max|b_ip| = 6.56e-05 [b_*=0.001452], max|chi| = 1.5 [3], (4m)^(2s) b_* m = 2.12
+== s=1,s'=0.95
+m=81 k=3 D=40 M=300 s=1 s'=0.95 R=1 lam1=0.3 afac=1 | mu=0.3333 Kmax(offpeak)=0.3056 (tries 0) om*=4.305e+07 Lam=2.824e+11 tau=8.498e-11 k om* tau=0.011 1/m=0.0123 epsP=6.925e+08 gamma/R=0.001667 gamma/(epsP tau/2)=0.0566
+  pass 1: |y|/R 0.25 -> 0.75000000 (0.75 + rounding predicted: 0.75000000)
+  pass 2 (autonomous, all pulses, start at time 0): |y|/R -> 0.75000000, max |z|_s^2/R^2 = 0.68698, fixed point defect max_i |x_(i+1)-Phi| = 0.00e+00, energy: H+epsF changes by -2.34e-08, energy of mode 1 by 3.0625e-01
+  (d') max|l_i|/(epsP tau^2) = 0.02901  [C_3=38.2];  max|l_i|/tau = 0.001707;  |l_i'| other = 1.29e-08
+  (a') m*max|q_i-K| = 4.72e-07 [3];  offpeak |q_i'| max = 0.3056 [mu=0.333, 2mu]
+  (e') max|k_n|/(eta sig0) = 2.14e-06 [1];  J: max|J/sig0^2-1| = 1.794e-08 [box 4 eta T=2.719e+00; 1/(4m)=3.086e-03];  phi: max = 3.843e-08 [box 1.359e+00]
+  (f') max |inc rho - gamma|/gamma = 1.351e-08; rho box ratio 5.211e-09 [0.01];  absorbers: max inc/gamma*m = 0.755 [2], box |rho_p-beta| m/(i gamma) = 0.355 [2], max|rho_p-beta|/beta = 0.0152
+  b: max|b_ip| = 1.577e-07 [b_*=2.221e-06], max|chi| = 1.5 [3], (4m)^(2s) b_* m = 18.9
+== large lam1=-20
+m=81 k=3 D=40 M=300 s=0.25 s'=0.1 R=1 lam1=-20 afac=1 | mu=0.3333 Kmax(offpeak)=0.3056 (tries 0) om*=5.905e+04 Lam=3.874e+08 tau=6.195e-08 k om* tau=0.011 1/m=0.0123 epsP=9.499e+05 gamma/R=0.001667 gamma/(epsP tau/2)=0.0566
+  pass 1: |y|/R 0.25 -> 0.75000000 (0.75 + rounding predicted: 0.75000000)
+  pass 2 (autonomous, all pulses, start at time 0): |y|/R -> 0.75000000, max |z|_s^2/R^2 = 0.69070, fixed point defect max_i |x_(i+1)-Phi| = 0.00e+00, energy: H+epsF changes by -1.19e-07, energy of mode 1 by -9.8438e+00
+  (d') max|l_i|/(epsP tau^2) = 0.2693  [C_3=314];  max|l_i|/tau = 0.01585;  |l_i'| other = 0.000172
+  (a') m*max|q_i-K| = 1.66e-06 [3];  offpeak |q_i'| max = 0.3056 [mu=0.333, 2mu]
+  (e') max|k_n|/(eta sig0) = 3.75e-06 [1];  J: max|J/sig0^2-1| = 5.282e-08 [box 4 eta T=2.793e+00; 1/(4m)=3.086e-03];  phi: max = 1.076e-07 [box 1.397e+00]
+  (f') max |inc rho - gamma|/gamma = 1.101e-08; rho box ratio 5.862e-09 [0.01];  absorbers: max inc/gamma*m = 2.97 [2], box |rho_p-beta| m/(i gamma) = 2.09 [2], max|rho_p-beta|/beta = 0.0894
+  b: max|b_ip| = 0.002351 [b_*=0.01549], max|chi| = 1.5 [3], (4m)^(2s) b_* m = 22.6

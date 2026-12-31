@@ -1,0 +1,8 @@
+lambda_0(0)=-0.50 eps=0.0800 T=25 dt=0.001  sum n|dI_n|: max over data,t: 0.6083 ; median over data of max over t: 0.4299 ; energy error 2.9e-04 ; max H3 1299.6 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0400 T=50 dt=0.001  sum n|dI_n|: max over data,t: 0.4508 ; median over data of max over t: 0.2829 ; energy error 5.3e-04 ; max H3 1037.9 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0200 T=100 dt=0.0005  sum n|dI_n|: max over data,t: 0.4560 ; median over data of max over t: 0.1877 ; energy error 2.9e-05 ; max H3 942.5 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0100 T=200 dt=0.0005  sum n|dI_n|: max over data,t: 0.2101 ; median over data of max over t: 0.1268 ; energy error 5.8e-05 ; max H3 1123.8 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0025 T=800 dt=0.001  sum n|dI_n|: max over data,t: 0.0873 ; median over data of max over t: 0.0599 ; energy error 7.1e-03 ; max H3 1266.2 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0050 T=400 dt=0.0005  sum n|dI_n|: max over data,t: 0.1633 ; median over data of max over t: 0.0870 ; energy error 1.1e-04 ; max H3 1218.4 (initial 27.0)
+lambda_0(0)=-0.50 eps=0.0000 T=400 dt=0.0005  sum n|dI_n|: max over data,t: 0.0015 ; median over data of max over t: 0.0000 ; energy error 1.1e-04 ; max H3 1094.6 (initial 27.0)
+done

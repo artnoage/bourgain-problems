@@ -1,0 +1,18 @@
+m=3  predicted: largest |eigenvalue| = 21.1354 (sup of the symbol 23.3752)
+   N=   32  largest |eigenvalue| 19.6454   max deviation of all 34 eigenvalues from the prediction: 3.4396 (times N: 110.1)   control/N: 6.6143, max deviation from the prediction (f_u^): 2.2284
+   N=   64  largest |eigenvalue| 19.1167   max deviation of all 34 eigenvalues from the prediction: 2.0187 (times N: 129.2)   control/N: 5.3653, max deviation from the prediction (f_u^): 0.9795
+   N=  128  largest |eigenvalue| 20.0725   max deviation of all 34 eigenvalues from the prediction: 1.0629 (times N: 136.1)   control/N: 4.8348, max deviation from the prediction (f_u^): 0.4489
+   N=  256  largest |eigenvalue| 20.5904   max deviation of all 34 eigenvalues from the prediction: 0.5450 (times N: 139.5)   control/N: 4.5984, max deviation from the prediction (f_u^): 0.2252
+   N=  512  largest |eigenvalue| 20.8595   max deviation of all 34 eigenvalues from the prediction: 0.2759 (times N: 141.3)   control/N: 4.4888, max deviation from the prediction (f_u^): 0.1302
+m=4  predicted: largest |eigenvalue| = 32.6445 (sup of the symbol 36.0896)
+   N=   32  largest |eigenvalue| 28.0202   max deviation of all 34 eigenvalues from the prediction: 10.6812 (times N: 341.8)   control/N: 5.7961, max deviation from the prediction (f_u^): 0.3887
+   N=   64  largest |eigenvalue| 26.6511   max deviation of all 34 eigenvalues from the prediction: 5.9934 (times N: 383.6)   control/N: 4.5307, max deviation from the prediction (f_u^): 1.0295
+   N=  128  largest |eigenvalue| 29.4708   max deviation of all 34 eigenvalues from the prediction: 3.1737 (times N: 406.2)   control/N: 4.8653, max deviation from the prediction (f_u^): 0.6949
+   N=  256  largest |eigenvalue| 31.0107   max deviation of all 34 eigenvalues from the prediction: 1.6338 (times N: 418.2)   control/N: 5.1915, max deviation from the prediction (f_u^): 0.3686
+   N=  512  largest |eigenvalue| 31.8154   max deviation of all 34 eigenvalues from the prediction: 0.8290 (times N: 424.5)   control/N: 5.3706, max deviation from the prediction (f_u^): 0.1896
+m=5  predicted: largest |eigenvalue| = 15.9029 (sup of the symbol 19.3683)
+   N=   32  largest |eigenvalue| 20.4385   max deviation of all 34 eigenvalues from the prediction: 4.5356 (times N: 145.1)   control/N: 2.3761, max deviation from the prediction (f_u^): 0.2699
+   N=   64  largest |eigenvalue| 17.5860   max deviation of all 34 eigenvalues from the prediction: 1.6831 (times N: 107.7)   control/N: 2.0881, max deviation from the prediction (f_u^): 0.1294
+   N=  128  largest |eigenvalue| 16.6293   max deviation of all 34 eigenvalues from the prediction: 0.7264 (times N: 93.0)   control/N: 2.0555, max deviation from the prediction (f_u^): 0.0863
+   N=  256  largest |eigenvalue| 16.2398   max deviation of all 34 eigenvalues from the prediction: 0.3369 (times N: 86.2)   control/N: 2.0744, max deviation from the prediction (f_u^): 0.0394
+   N=  512  largest |eigenvalue| 16.0650   max deviation of all 34 eigenvalues from the prediction: 0.1621 (times N: 83.0)   control/N: 2.0888, max deviation from the prediction (f_u^): 0.0186

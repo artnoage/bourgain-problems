@@ -1,0 +1,15 @@
+Part A: largest generalised eigenvalue of the second-order part in h (frequencies N/2..N); control = imaginary part
+  m=3 N=   8   real part (= dE[df]):  664.3210    control, imaginary part:   2655.395  (/N: 331.9244)
+  m=3 N=  16   real part (= dE[df]):  221.3515    control, imaginary part:   1078.876  (/N: 67.4297)
+  m=3 N=  32   real part (= dE[df]):  123.8905    control, imaginary part:    886.921  (/N: 27.7163)
+  m=3 N=  64   real part (= dE[df]):   89.5105    control, imaginary part:   1176.702  (/N: 18.3860)
+  m=3 N= 128   real part (= dE[df]):   79.1442    control, imaginary part:   2002.419  (/N: 15.6439)
+  m=4 N=   8   real part (= dE[df]): 1555.2361    control, imaginary part:   6903.868  (/N: 862.9835)
+  m=4 N=  16   real part (= dE[df]):  294.9167    control, imaginary part:   1451.141  (/N: 90.6963)
+  m=4 N=  32   real part (= dE[df]):  142.2333    control, imaginary part:    891.442  (/N: 27.8576)
+  m=4 N=  64   real part (= dE[df]):  104.9280    control, imaginary part:   1029.465  (/N: 16.0854)
+  m=4 N= 128   real part (= dE[df]):   92.3606    control, imaginary part:   1734.045  (/N: 13.5472)
+
+real	1m36.693s
+user	1m14.237s
+sys	0m24.473s

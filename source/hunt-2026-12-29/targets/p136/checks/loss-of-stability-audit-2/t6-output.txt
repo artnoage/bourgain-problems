@@ -1,0 +1,20 @@
+m=128 k=2 D=40 M=60 s=0.1 s'=0.05 R=0.5 lam1=0.1 afac=1 | mu=0.2973 Kmax(offpeak)=0.239 (tries 0) om*=4.324e+04 Lam=7.084e+08 tau=3.798e-08 k om* tau=0.00328 1/m=0.00781 epsP=4.302e+06 gamma/R=0.008333 gamma/(epsP tau/2)=0.051
+  conditions: k om* tau*m=0.42 [<=1], k b*=0.00212 [<=1], sqrt(k)(4m)^2s b*=0.00522 [<=1], (4m)^2s b* m=0.472 [<=1], M tau/T'=0.23 [<=1], eta T'^2 m^3=3.23 [<=1], 16beta^2/(k om*)=1.4e-06, 360 Om k^2.5/m=21.5 [<=1 wanted]
+  random x in K, 2 samples: end point of every segment relative to the box C_(i+1) (<=1 means inside):
+   rho 2.4283  alpha 0.9531  rho_p 0.9638  alpha_p 0.9661  J 0.9813  phi 0.9826
+   (4.5') J,phi relative to 1/(4m): 71.6;  (d') max|l_i|/(epsP tau^2)=0.01068 [C_3=21.9, own C_3'=4.625];  max|k_n|/(eta sig0)=3.86e-06;  max|b|/b*=0.0291
+m=128 k=2 D=40 M=60 s=0.1 s'=0.05 R=0.5 lam1=0.1 afac=1 | mu=0.2973 Kmax(offpeak)=0.239 (tries 0) om*=4.324e+04 Lam=7.084e+08 tau=3.798e-08 k om* tau=0.00328 1/m=0.00781 epsP=4.302e+06 gamma/R=0.008333 gamma/(epsP tau/2)=0.051
+  conditions: k om* tau*m=0.42 [<=1], k b*=0.00212 [<=1], sqrt(k)(4m)^2s b*=0.00522 [<=1], (4m)^2s b* m=0.472 [<=1], M tau/T'=0.23 [<=1], eta T'^2 m^3=3.23 [<=1], 16beta^2/(k om*)=1.4e-06, 360 Om k^2.5/m=21.5 [<=1 wanted]
+  corner x in K, 2 samples: end point of every segment relative to the box C_(i+1) (<=1 means inside):
+   rho 3.4889  alpha 0.9860  rho_p 0.9833  alpha_p 0.9917  J 0.9833  phi 0.9833
+   (4.5') J,phi relative to 1/(4m): 71.8;  (d') max|l_i|/(epsP tau^2)=0.01419 [C_3=21.9, own C_3'=4.625];  max|k_n|/(eta sig0)=6.79e-06;  max|b|/b*=0.0284
+m=200 k=3 D=40 M=60 s=0.1 s'=0.05 R=0.5 lam1=-0.1 afac=1 | mu=0.2659 Kmax(offpeak)=0.1867 (tries 0) om*=1.154e+05 Lam=4.617e+09 tau=6.517e-09 k om* tau=0.00226 1/m=0.005 epsP=2.679e+07 gamma/R=0.008333 gamma/(epsP tau/2)=0.0477
+  conditions: k om* tau*m=0.451 [<=1], k b*=0.00146 [<=1], sqrt(k)(4m)^2s b*=0.00321 [<=1], (4m)^2s b* m=0.37 [<=1], M tau/T'=0.219 [<=1], eta T'^2 m^3=0.496 [<=1], 16beta^2/(k om*)=2.4e-07, 360 Om k^2.5/m=37.9 [<=1 wanted]
+  random x in K, 2 samples: end point of every segment relative to the box C_(i+1) (<=1 means inside):
+   rho 1.0190  alpha 0.9638  rho_p 0.9725  alpha_p 0.9756  J 0.9824  phi 0.9824
+   (4.5') J,phi relative to 1/(4m): 23.9;  (d') max|l_i|/(epsP tau^2)=0.004042 [C_3=21.9, own C_3'=4.625];  max|k_n|/(eta sig0)=7.9e-07;  max|b|/b*=0.00525
+m=200 k=3 D=40 M=60 s=0.1 s'=0.05 R=0.5 lam1=-0.1 afac=1 | mu=0.2659 Kmax(offpeak)=0.1867 (tries 0) om*=1.154e+05 Lam=4.617e+09 tau=6.517e-09 k om* tau=0.00226 1/m=0.005 epsP=2.679e+07 gamma/R=0.008333 gamma/(epsP tau/2)=0.0477
+  conditions: k om* tau*m=0.451 [<=1], k b*=0.00146 [<=1], sqrt(k)(4m)^2s b*=0.00321 [<=1], (4m)^2s b* m=0.37 [<=1], M tau/T'=0.219 [<=1], eta T'^2 m^3=0.496 [<=1], 16beta^2/(k om*)=2.4e-07, 360 Om k^2.5/m=37.9 [<=1 wanted]
+  corner x in K, 2 samples: end point of every segment relative to the box C_(i+1) (<=1 means inside):
+   rho 1.3085  alpha 0.9838  rho_p 0.9833  alpha_p 0.9911  J 0.9833  phi 0.9833
+   (4.5') J,phi relative to 1/(4m): 24;  (d') max|l_i|/(epsP tau^2)=0.004446 [C_3=21.9, own C_3'=4.625];  max|k_n|/(eta sig0)=9.51e-07;  max|b|/b*=0.00563

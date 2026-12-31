@@ -1,0 +1,6 @@
+actions (approx.) [0.15524 0.04588 0.00902 0.      0.      0.     ]  sum n^3 I=0.7661  sum n^5 I=3.8190
+unperturbed, T=2: drift (np.float64(8.736815363017372e-07), np.float64(7.6028498989037586e-06), np.float64(4663.185155535462))
+eps 0.4000 T= 0.25  Hamiltonian: sum n^3|dI|=0.00278 sum n^5|dI|=0.01638 max|u|_H3=4669.2   friction control: 0.25250
+eps 0.2000 T= 0.50  Hamiltonian: sum n^3|dI|=0.00159 sum n^5|dI|=0.00879 max|u|_H3=4663.1   friction control: 0.25250
+eps 0.1000 T= 1.00  Hamiltonian: sum n^3|dI|=0.00091 sum n^5|dI|=0.00515 max|u|_H3=4667.2   friction control: 0.25250
+eps 0.0500 T= 2.00  Hamiltonian: sum n^3|dI|=0.00045 sum n^5|dI|=0.00257 max|u|_H3=4665.3   friction control: 0.25250

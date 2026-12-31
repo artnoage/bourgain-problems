@@ -1,0 +1,7 @@
+gammas [0.1947 0.0133 0.0051 0.0004 0.     0.    ]
+unperturbed, T=5, H=-i sign(n): drift (np.float64(1.6880785658202058e-10), np.float64(1.0820643470133007e-07)) ; opposite sign of H: drift (np.float64(0.34709378522892353), np.float64(104.34019211843568))
+eps 0.2000  T=  5.0  Hamiltonian: sum n|dI|=0.1200 sum n^5|dI|=1.344   friction control: 0.1073  (sum n I=0.238, sum n^5 I=2.38)
+eps 0.1000  T= 10.0  Hamiltonian: sum n|dI|=0.0615 sum n^5|dI|=0.708   friction control: 0.1074  (sum n I=0.238, sum n^5 I=2.38)
+eps 0.0500  T= 20.0  Hamiltonian: sum n|dI|=0.0302 sum n^5|dI|=0.330   friction control: 0.1074  (sum n I=0.238, sum n^5 I=2.38)
+eps 0.0250  T= 40.0  Hamiltonian: sum n|dI|=0.0146 sum n^5|dI|=0.160   friction control: 0.1074  (sum n I=0.238, sum n^5 I=2.38)
+eps 0.0125  T= 80.0  Hamiltonian: sum n|dI|=0.0072 sum n^5|dI|=0.078   friction control: 0.1074  (sum n I=0.238, sum n^5 I=2.38)

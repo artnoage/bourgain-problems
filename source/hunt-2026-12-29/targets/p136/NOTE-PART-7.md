@@ -391,7 +391,7 @@ The same is true in the complexified spaces, which is what the proof in [BG] use
 
 ### 41.2 Not settled
 
-1. *Local perturbations*, and also $`\int f(x,\partial_x^{-1}u)dx`$. The reasons are those in Part 6, 38.2, item 1: the coefficients of the monomials cannot be chosen.
+1. *Local perturbations*, and also $`\int f(x,\partial_x^{-1}u)dx`$. The reasons are those in Part 6, 38.2, item 1: the coefficients of the monomials cannot be chosen. (For the perturbations $`\varepsilon\,\partial_xf(x,u)`$ stability with a change $`o(1)`$ up to times $`T(\varepsilon)/\varepsilon`$ with some $`T(\varepsilon)\to\infty`$ is now proved in Part 10B, `NOTE-PART-10B.md`, for all initial values in a ball of $`H^p`$, $`p\ge3`$ an integer. For times $`\varepsilon^{-1-b}`$, $`b>0`$, the question is open.)
 2. *KdV and NLS with a change which does not tend to $`0`$.* There the Hamiltonian is not a quadratic function of the actions, and the vectors $`D_c`$, $`Y_c`$ are resonant only up to errors; see Part 6, 38.2, item 2. (For the KdV equation, with a functional which is not local, see now Part 8, `NOTE-PART-8.md`.)
 3. *A change bounded from below for one fixed $`u_0`$ and $`\varepsilon_k\to0`$.* The initial values in Theorem 14 converge to $`u_0^*`$, but they depend on $`\varepsilon`$, and we do not know how the solution with the initial value $`u_0^*`$ itself behaves.
 4. *Typical initial values in the sense of a measure.*

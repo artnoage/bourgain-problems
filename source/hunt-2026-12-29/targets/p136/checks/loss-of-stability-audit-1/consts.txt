@@ -1,0 +1,34 @@
+s=1 R=1 lam1=0 a1=1: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=0.1 R=5 lam1=3 a1=1: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=3 R=0.2 lam1=-2 a1=0.5: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=6 R=10 lam1=1 a1=1: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=0.01 R=1 lam1=0.3 a1=1: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=20 R=1 lam1=0 a1=1: all hold for sqrt(L) > 19055.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.905e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1820.0'), ('8 Lam T/mu<=eps^-4', '1820.0')]
+s=1 R=1000 lam1=1000000.0 a1=1: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+s=1 R=0.001 lam1=1000000.0 a1=1e-06: all hold for sqrt(L) > 18197.0 on the grid up to 1e9; last failures: [('3.1a T<=eps^-9/8', '1.82e+4'), ('phi box', '8710.0'), ('3.1b T/tau<=eps^-4', '1738.0'), ('8 Lam T/mu<=eps^-4', '1738.0')]
+
+values at sqrt(L)=3e4, s=1,R=1,lam1=0,a1=1 (all must be negative):
+  3.1a T<=eps^-9/8                     -3.8208e+7
+  3.1b T/tau<=eps^-4                   -8.25716e+8
+  3.1c T<=eps^-1 exp(125 l log L)      -3.02516e+6
+  3.2 2mu<=exp(-l/8)                   -3749.31
+  3.2a                                 -8.02447e+9
+  3.2b                                 -1.52232e+10
+  3.3                                  -14973.4
+  8 Lam T/mu<=eps^-4                   -8.25701e+8
+  lam_n>=0                             -1.8e+9
+  rho<=0.76R                           -2.69999e+9
+  3 sqrt eps<=mu                       -4.49992e+8
+  Gamma<=2                             -1.0
+  J box                                -1.2757e+9
+  phi box                              -3.01409e+8
+  admissible                           -0.75
+  |q_i|^D<=2                           -0.693147
+  |alpha'|<=Om                         -1.4071
+  alpha-theta                          -1.5
+  PDn^2s<=1                            -7.42245e+7
+  eps^10<=Om tau                       -7.20001e+9
+  (f)                                  -3.14999e+9
+  (f) gamma/100                        -4.49992e+8
+  rho<0.77R                            -2.69999e+9
+  |z|^2<=0.7R^2                        -0.0446

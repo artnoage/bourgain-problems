@@ -1,0 +1,11 @@
+A=[[1,5],[-5,1]]  (H2) holds, omega not a gradient
+   eps 0.040000  sup |I(t)-I(0)|_1 = 0.59040
+   eps 0.010000  sup |I(t)-I(0)|_1 = 0.26971
+   eps 0.002500  sup |I(t)-I(0)|_1 = 0.09625
+   eps 0.000625  sup |I(t)-I(0)|_1 = 0.04602
+A=[[1,5],[-5,-1]] (H2') fails
+   eps 0.040000  sup |I(t)-I(0)|_1 = 1.56533
+   eps 0.010000  sup |I(t)-I(0)|_1 = 1.56535
+   eps 0.002500  sup |I(t)-I(0)|_1 = 1.56541
+   eps 0.000625  sup |I(t)-I(0)|_1 = 1.56568
+(RK4 with step 0.025; with step 0.1 the numerical damping of RK4 spoils the last lines of the second block. Exact value of the growth in the second block for |z1|=|z2|=0.35, z1 z2 = -i|z1|^2: 2*0.1225*(e^2-1)=1.5653.)

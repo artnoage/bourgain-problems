@@ -1,0 +1,5 @@
+Proposition 2.6: 366149 uses checked for m=3..30, violations: []
+i=0 in the L^2 part of (f): x=-2, y=m-2, z=m-3 admissible? [False, False, False] -> separate treatment is necessary
+Lemma 2.2(i): 1256 terms for m=2..12, violations: []
+  m=2, alpha=0, b>=2: [((2, 1), 'orders in v=u_x: [1, 0, 1], sum 2 <= 2'), ((1, 1, 1), 'orders in v=u_x: [0, 0, 0, 1], sum 1 <= 2')]
+  m=3, alpha=0, b>=2: [((3, 1), 'orders in v=u_x: [2, 0, 2], sum 4 <= 4'), ((2, 2), 'orders in v=u_x: [1, 1, 2], sum 4 <= 4'), ((2, 1, 1), 'orders in v=u_x: [1, 0, 0, 2], sum 3 <= 4'), ((1, 1, 1, 1), 'orders in v=u_x: [0, 0, 0, 0, 2], sum 2 <= 4')]

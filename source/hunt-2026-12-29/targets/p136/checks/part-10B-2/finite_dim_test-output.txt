@@ -1,0 +1,19 @@
+case A eps = 0.10000  max 4.7026  median 1.1267   left the set: 0
+case A eps = 0.05000  max 2.7884  median 0.5607   left the set: 0
+case A eps = 0.02500  max 2.0082  median 0.2890   left the set: 0
+case A eps = 0.01250  max 1.3314  median 0.1484   left the set: 0
+case A eps = 0.00625  max 0.7591  median 0.0740   left the set: 0
+case B eps = 0.10000  max 69.4479  median 1.1471   left the set: 22
+case B eps = 0.05000  max 72.7093  median 0.6219   left the set: 8
+case B eps = 0.02500  max 72.3291  median 0.3330   left the set: 0
+case B eps = 0.01250  max 66.7980  median 0.1706   left the set: 1
+case B eps = 0.00625  max 65.4035  median 0.0846   left the set: 1
+case C eps = 0.10000  max 28.5490  median 2.6872   left the set: 0
+case C eps = 0.05000  max 26.1493  median 1.3261   left the set: 0
+case C eps = 0.02500  max 25.9773  median 0.6986   left the set: 0
+case C eps = 0.01250  max 25.8667  median 0.3614   left the set: 0
+case C eps = 0.00625  max 25.7329  median 0.1932   left the set: 0
+
+real	1m32.503s
+user	1m33.263s
+sys	0m0.012s

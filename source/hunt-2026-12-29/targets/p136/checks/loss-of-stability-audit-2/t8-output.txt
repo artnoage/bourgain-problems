@@ -1,0 +1,5 @@
+epsP=0.4 tau=0.08 epsP tau^2=0.00256
+ x/tau=-0.25: l_i= 1.267572e-08  -f_i+force+shift= 1.267572e-08  diff -4.5e-20 | -f_i= 1.27e-08 force=-2.656e-12 (pulse i alone -2.649e-12) shift=-3.683e-13 | l_i/(epsP tau^2)= 0.0000
+ x/tau=+0.00: l_i=-4.450503e-06  -f_i+force+shift=-4.450503e-06  diff -6.6e-15 | -f_i=-0.00e+00 force=-3.906e-06 (pulse i alone -3.906e-06) shift=-5.449e-07 | l_i/(epsP tau^2)=-0.0017
+ x/tau=+0.25: l_i=-4.886130e-05  -f_i+force+shift=-4.886130e-05  diff -7.3e-14 | -f_i=-1.27e-08 force=-4.282e-05 (pulse i alone -4.282e-05) shift=-6.029e-06 | l_i/(epsP tau^2)=-0.0191
+ x/tau=+0.50: l_i=-9.769510e-05  -f_i+force+shift=-9.769510e-05  diff -1.5e-13 | -f_i=-4.04e-07 force=-8.523e-05 (pulse i alone -8.523e-05) shift=-1.206e-05 | l_i/(epsP tau^2)=-0.0382

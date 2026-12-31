@@ -1,0 +1,8 @@
+s=1.0 lam1=1.0 Lam=100000000.0 m=100 D=24 M=400 seed=3 a_n=n^1.5 tau=1.600e-07 T=0.0001
+  max |K| on [tau/2,M tau] = 0.274; sum of far pulses <= M*off^(D-1) = 4.53e-11; gamma=1.2516e-03; eps P=1.3585e+05; eps_eff = epsP*D*(2m)^2s = 1.304e+11
+  sweep 0 (causal): |z_1(T)| = 0.75019708   [20s]
+  sweep 1: max change of the x_i = 3.77e-13, |z_1(T)| = 0.75019708   [51s]
+  autonomous system: |z_1| 0.250000 -> 0.75019708; R/4+M gamma = 0.75062578; growth/(M gamma) = 0.999144
+  max_i |rho(i tau)-R/4-i gamma|/(i gamma) = 8.56e-04 (text: <= 0.01); increments/gamma in [0.99785,1.00000]
+  distance to the x_i: 0.00e+00; clock actions J_n/sigma_0^2-1 in [-0.0207,0.0223]; |z(T)|_s = 0.79075; energy drift 7.05e-05 of 4.722e+02; total phase of z_1 ~ 0.00 rad; evals 994802 [84s]
+  control with random theta_i: |z_1(T)| = 0.25027, max = 0.25032 (random walk size gamma*sqrt(M/2) = 0.0177)   [129s]

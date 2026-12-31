@@ -1,0 +1,11 @@
+(2.2) is a polynomial identity in eta and the jets: True
+v_j homogeneous of weight j+2 with linear part (-1)^j d^j u: True for j <= 12
+m=2: int v_{2m+2} = -sum int v_i v_k: True; quadratic part = int (d^m u)^2: True; orders of Q_m: True, after integration by parts all <= m-1: True (2 monomials); same functional: True; (P1) exact: True; orders for (P2): True  [0.0s]
+m=3: int v_{2m+2} = -sum int v_i v_k: True; quadratic part = int (d^m u)^2: True; orders of Q_m: True, after integration by parts all <= m-1: True (5 monomials); same functional: True; (P1) exact: True; orders for (P2): True  [0.0s]
+    E_3 density: {(0, 0, 0, 0, 0): 14, (0, 0, 0, 2): -76, (0, 0, 1, 1): -158, (0, 2, 2): 14, (1, 1, 2): 10, (3, 3): 1}
+m=4: int v_{2m+2} = -sum int v_i v_k: True; quadratic part = int (d^m u)^2: True; orders of Q_m: True, after integration by parts all <= m-1: True (10 monomials); same functional: True; (P1) exact: True; orders for (P2): True  [0.0s]
+m=5: int v_{2m+2} = -sum int v_i v_k: True; quadratic part = int (d^m u)^2: True; orders of Q_m: True, after integration by parts all <= m-1: True (19 monomials); same functional: True; (P1) exact: True; orders for (P2): True  [0.0s]
+
+real	0m0.021s
+user	0m0.013s
+sys	0m0.008s

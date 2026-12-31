@@ -1,0 +1,24 @@
+row 0: gaps [1], I = ['0.01'], h = [1]
+   differences -5.999637221424599   formula -5.999637221424599   sum r - (3/2)P = -4.31e-30   (1 s)
+row 1: gaps [1], I = [5], h = [1]
+   differences -5.830409938857187   formula -5.830409938857187   sum r - (3/2)P = 0.0   (1 s)
+row 2: gaps [1, 2], I = ['0.5', '0.3'], h = [1, '-0.7']
+   differences -8.90043479860453   formula -8.90043479860453   sum r - (3/2)P = 7.16e-28   (4 s)
+row 3: gaps [1, 3], I = [8, 3], h = ['0.3', 1]
+   differences -6.583689856585375   formula -6.583689856585376   sum r - (3/2)P = -7.57e-28   (4 s)
+row 4: gaps [2, 3, 5], I = [6, 9, 4], h = [1, '-1.3', '0.4']
+   differences -16.70788084755367   formula -16.70788084755366   sum r - (3/2)P = 3.84e-27   (12 s)
+row 5: gaps [1, 2, 3], I = [10, 12, 9], h = [1, 1, -1]
+   differences -18.66739593044275   formula -18.66739593044275   sum r - (3/2)P = -2.32e-27   (12 s)
+row 6: gaps [1, 2, 3, 4], I = [5, 4, 3, 2], h = [1, -1, 1, -1]
+   differences -23.46472232278156   formula -23.46472232278157   sum r - (3/2)P = 2.11e-26   (26 s)
+row 7: gaps [1, 2], I = [100, 80], h = ['-0.5', 1]
+   differences -5.556365393368744   formula -5.556365393368744   sum r - (3/2)P = -8.08e-28   (7 s)
+row 8: gaps [1, 2, 3], I = [100, 80, 60], h = [1, -1, 1]
+   differences -12.17658926807041   formula -12.17658926807041   sum r - (3/2)P = 1.62e-27   (19 s)
+row 9: gaps [1], I = [300], h = [1]
+   differences -3.4463078379836   formula -3.446307837983256   sum r - (3/2)P = 1.21e-27   (5 s)
+row 10: gap 1 open, gap 2 closed, I_1 = 5, J = [0, 1]
+   differences -6.102777728146695   formula -6.102777728146711   sum r - (3/2)P = 0.0   (3 s)
+row 11: gap 1 open, gap 2 closed, I_1 = 40, J = ['0.5', 1]
+   differences -8.838499548489375   formula -8.838499548489379   sum r - (3/2)P = 0.0   (4 s)

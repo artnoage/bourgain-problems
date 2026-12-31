@@ -1,0 +1,12 @@
+configurations: 3000  C between 1.002 and 5.993  median 1.25
+largest value of (left side)/(right side); must be <= 1:
+   (6.1) upper                0.605135
+   (6.1) lower                0.605234
+   m_n                        0.604829
+   w_n(mu_n)                  0.604638
+   sigma_n^2                  0.365527
+   3 sigma^2 <= r             1
+   M_nk                       0.0509854
+   |x_k| <= 2K^2 C k s_k      0.298476
+   |h| <= 8K^3 C^5.5 |s|      0.0894531
+   max |Im zero| / scale      0

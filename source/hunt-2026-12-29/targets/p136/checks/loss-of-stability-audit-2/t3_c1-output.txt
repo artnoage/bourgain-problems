@@ -1,0 +1,9 @@
+== M=1200
+m=100 k=0 D=40 M=1200 s=0.25 s'=0.1 R=1 lam1=0.3 afac=1 | mu=0.3162 Kmax(offpeak)=0.2912 (tries 1) om*=1e+05 Lam=1e+09 tau=2.53e-08 k om* tau=0 1/m=0.01 epsP=6.115e+05 gamma/R=0.0004167 gamma/(epsP tau/2)=0.0539
+  pass 1: |y|/R 0.25 -> 0.74999999 (0.75 + rounding predicted: 0.75000000)
+  pass 2 (autonomous, all pulses, start at time 0): |y|/R -> 0.74999999, max |z|_s^2/R^2 = 0.62500, fixed point defect max_i |x_(i+1)-Phi| = 0.00e+00, energy: H+epsF changes by 7.12e-07, energy of mode 1 by 3.0625e-01
+  (d') max|l_i|/(epsP tau^2) = 20.88  [C_3=38.2];  max|l_i|/tau = 0.3229;  |l_i'| other = 1.3e-05
+  (a') m*max|q_i-K| = 2.05e-05 [3];  offpeak |q_i'| max = 0.2912 [mu=0.316, 2mu]
+  (e') max|k_n|/(eta sig0) = 0.002 [1];  J: max|J/sig0^2-1| = 5.017e-07 [box 4 eta T=4.263e-02; 1/(4m)=2.500e-03];  phi: max = 8.028e-10 [box 2.131e-02]
+  (f') max |inc rho - gamma|/gamma = 4.696e-08; rho box ratio 1.654e-08 [0.01];  absorbers: max inc/gamma*m = 0 [2], box |rho_p-beta| m/(i gamma) = 0 [2], max|rho_p-beta|/beta = 0
+  b: max|b_ip| = 0 [b_*=0.000552], max|chi| = 0 [3], (4m)^(2s) b_* m = 1.1

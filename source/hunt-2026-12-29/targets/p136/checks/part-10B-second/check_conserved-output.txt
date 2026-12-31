@@ -1,0 +1,9 @@
+BO m 0 E 1.3986760079258913 dE along BO -1.1102230246251564e-11  (random direction: -0.15729442156553475 )
+BO m 1 E 7.521657691109933 dE along BO 3.2507330161024584e-08  (random direction: -1.510972354701323 )
+BO m 2 E 86.83426827037462 dE along BO 2.0889956431346945e-06  (random direction: -899.8755736499219 )
+BO m 3 E 1522.3104357083926 dE along BO 9.220002539223059e-05  (random direction: 6630.092820944355 )
+BO m 4 E 40122.69800585299 dE along BO 0.0028197973733767863  (random direction: -180437.02122959073 )
+KdV m 0  gradient of S_m = 2*u(x)  conserved: True
+KdV m 1  gradient of S_m = 6*u(x)**2 - 2*Derivative(u(x), (x, 2))  conserved: True
+KdV m 2  gradient of S_m = ...  conserved: True
+KdV m 3  gradient of S_m = ...  conserved: True

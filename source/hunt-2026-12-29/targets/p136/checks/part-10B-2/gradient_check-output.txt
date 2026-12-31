@@ -1,0 +1,7 @@
+max |(a) - (b)| for n <= 100: 1.9e-06, max |g_n| = 10.293
+m =   0  sum n|g_n| = 38.74   (sum n^5 gamma_n)^(1/2) = 13.16   quotient 2.944
+m =   5  sum n|g_n| = 5.69   (sum n^5 gamma_n)^(1/2) = 4.561   quotient 1.247
+m =  10  sum n|g_n| = 0.09349   (sum n^5 gamma_n)^(1/2) = 2.532   quotient 0.037
+m =  20  sum n|g_n| = 0.01475   (sum n^5 gamma_n)^(1/2) = 2.026   quotient 0.007
+m =  40  sum n|g_n| = 0.0001126   (sum n^5 gamma_n)^(1/2) = 0.2721   quotient 0.000
+m =  60  sum n|g_n| = 8.906e-09   (sum n^5 gamma_n)^(1/2) = 0.09753   quotient 0.000

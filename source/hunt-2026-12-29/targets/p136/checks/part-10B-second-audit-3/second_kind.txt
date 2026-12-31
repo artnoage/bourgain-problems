@@ -1,0 +1,12 @@
+S=(1,) I=['3.0']: relative error of [nu^-5]D_n = W'(c_n)/4 : ['1.4e-39']
+   variation identity at lambda = (9.63159 + 3.5j): left (-0.00274481751089 + 0.00739324338114j)  right (-0.00274481751112 + 0.00739324338131j)
+S=(1, 2) I=['4.0', '1.0']: relative error of [nu^-5]D_n = W'(c_n)/4 : ['1.2e-25', '8.1e-27']
+   variation identity at lambda = (25.3443 + 3.5j): left (-0.000466378022458 - 0.000496158359892j)  right (-0.000466378022471 - 0.000496158359887j)
+S=(2, 3, 5) I=['3.0', '0.5', '4.0']: relative error of [nu^-5]D_n = W'(c_n)/4 : ['3.5e-36', '9.9e-39', '2.1e-40']
+   variation identity at lambda = (140.341 + 3.5j): left (1.74314173414e-5 - 4.83486421702e-6j)  right (1.74314173401e-5 - 4.83486421608e-6j)
+S=(1, 2, 3) I=['5.0', '1.0', '6.0']: relative error of [nu^-5]D_n = W'(c_n)/4 : ['9.6e-24', '6.7e-25', '1.3e-25']
+   variation identity at lambda = (46.2579 + 3.5j): left (0.000122216820045 - 0.000720983290514j)  right (0.000122216820061 - 0.000720983290514j)
+
+real	0m35.987s
+user	0m35.964s
+sys	0m0.020s
