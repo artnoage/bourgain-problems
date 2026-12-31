@@ -1,0 +1,14 @@
+d=5 p=2 general  min.dist=0.434 |wedge|=0.304: max ratio=1.967 (defect 1.44e+00, iota 2.84e+00, dim U=20); runs with defect<1e-6: 0
+d=5 p=2 sphere   min.dist=0.451 |wedge|=0.762: max ratio=2.175 (defect 1.22e+00, iota 2.64e+00, dim U=1); runs with defect<1e-6: 0
+d=5 p=2 general  min.dist=0.198 |wedge|=0.503: max ratio=2.087 (defect 1.38e+00, iota 2.89e+00, dim U=1); runs with defect<1e-6: 0
+d=5 p=2 sphere   min.dist=0.406 |wedge|=0.240: max ratio=2.228 (defect 1.46e+00, iota 3.25e+00, dim U=1); runs with defect<1e-6: 0
+d=5 p=2 general  min.dist=0.333 |wedge|=0.354: max ratio=2.224 (defect 1.20e+00, iota 2.66e+00, dim U=1); runs with defect<1e-6: 0
+d=5 p=2 sphere   min.dist=0.156 |wedge|=1.006: max ratio=1.859 (defect 1.20e+00, iota 2.24e+00, dim U=1); runs with defect<1e-6: 0
+d=7 p=2 general  min.dist=0.546 |wedge|=0.771: max ratio=2.681 (defect 1.10e+00, iota 2.95e+00, dim U=1); runs with defect<1e-6: 0
+d=8 p=3 general  min.dist=0.556 |wedge|=0.710: max ratio=2.205 (defect 1.69e+00, iota 3.73e+00, dim U=1); runs with defect<1e-6: 0
+d=7 p=2 sphere   min.dist=0.279 |wedge|=0.502: max ratio=2.093 (defect 1.53e+00, iota 3.20e+00, dim U=1); runs with defect<1e-6: 0
+d=8 p=3 sphere   min.dist=0.289 |wedge|=0.082: max ratio=2.019 (defect 3.51e+00, iota 7.09e+00, dim U=41); runs with defect<1e-6: 0
+
+real	3m30.070s
+user	3m30.344s
+sys	0m0.032s

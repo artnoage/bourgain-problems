@@ -1,0 +1,84 @@
+ok    [F_1] 5: F-small is F'-small  :  b1' << b
+ok    [F_1] 5: rho^{sigma/2} is F'-small  :  b1' << s1
+ok    [F_1] 5: r^{-Q l'} rho^{b_Z} is F'-small  :  s1', b1' << b0
+ok    [F_1] 5: t-u >= l > 101 l'  :  s1' << s1
+ok    [F_1] 5.1: (5.1), 1.5(d) with nu=rho^{c_nat}  :  c1 << b
+ok    [F_1] 5.3: number of classes  :  w, c1 << c1'
+ok    [F_1] 5.3: contraction r^{s'} against the radius rho^{c_nat'}  :  c1' << s1'
+ok    [F_1] 5 Step1: 1.5(f) first part  :  c1 << s1
+ok    [F_1] 5 Step1: rho^{sigma/4N} <= width of the F' lists  :  b1' << s1
+ok    [F_1] 5 Step1: values of V_t times exceptional mass  :  c1 << c1'
+ok    [F_1] 5 Step1: 1.5(f) second part, nu=rho^{c_nat'}  :  c1' << s1'
+ok    [F_1] 5 Step1: 1.5(f) second part, nu=rho^{c_nat'}, F'-small  :  c1' << b1'
+ok    [F_1] 5 Step2: r^{-200 l'} rho^{b_Z} <= rho^{b_Z/2}  :  s1' << b0
+ok    [F_1] 5 Step2: heavy spaces of dimension p+2 (3.1)  :  w << b0
+ok    [F_1] 5 Step2: number of the Z_1 <= rho^{-Q1^2 w}, n(Z_1)  :  w << c1'
+ok    [F_1] 5 Step2: v_{i1} in Lambda^2 Z_1 with an F'-small error  :  w, b1' << b0
+ok    [F_1] 5 Step2: r^{-4a} eps  :  s1' << b1'
+ok    [F_1] 5 Step2: r^{-4a+i2-u} rho^{-2 Q1 w}  :  w << s1'
+ok    [F_1] 5 Step2: eta<1, nu_0=rho^{c_nat'}  :  c1' << s1'
+ok    [F_1] 5 Step3: n(B_t) >= rho^{c_nat} >= nu_0  :  c1 << c1'
+ok    [F_1] 5: exceptional sets against rho^{2 Q1 w}  :  w << c1
+ok    [F_1] 5: exceptional sets against rho^{2 Q1 w} (F')  :  w << c1'
+ok    [F_1] 6.1: typical words  :  w << c1
+ok    [F_1] (6.1): 1.5(g), nu=rho^{c_nat}  :  c1 << b
+ok    [F_1] (6.2): full: n(B)  :  c1 << s1
+ok    [F_1] (6.2): full: iota, inclusion  :  bl << b
+ok    [F_1] (6.3): r^{-4l}, n(hB)  :  s1, c1 << b
+ok    [F_2] 5: F-small is F'-small  :  b2' << b
+ok    [F_2] 5: rho^{sigma/2} is F'-small  :  b2' << s2
+ok    [F_2] 5: r^{-Q l'} rho^{b_Z} is F'-small  :  s2', b2' << b0
+ok    [F_2] 5: t-u >= l > 101 l'  :  s2' << s2
+ok    [F_2] 5.1: (5.1), 1.5(d) with nu=rho^{c_nat}  :  c2 << b
+ok    [F_2] 5.3: number of classes  :  w, c2 << c2'
+ok    [F_2] 5.3: contraction r^{s'} against the radius rho^{c_nat'}  :  c2' << s2'
+ok    [F_2] 5 Step1: 1.5(f) first part  :  c2 << s2
+ok    [F_2] 5 Step1: rho^{sigma/4N} <= width of the F' lists  :  b2' << s2
+ok    [F_2] 5 Step1: values of V_t times exceptional mass  :  c2 << c2'
+ok    [F_2] 5 Step1: 1.5(f) second part, nu=rho^{c_nat'}  :  c2' << s2'
+ok    [F_2] 5 Step1: 1.5(f) second part, nu=rho^{c_nat'}, F'-small  :  c2' << b2'
+ok    [F_2] 5 Step2: r^{-200 l'} rho^{b_Z} <= rho^{b_Z/2}  :  s2' << b0
+ok    [F_2] 5 Step2: heavy spaces of dimension p+2 (3.1)  :  w << b0
+ok    [F_2] 5 Step2: number of the Z_1 <= rho^{-Q1^2 w}, n(Z_1)  :  w << c2'
+ok    [F_2] 5 Step2: v_{i1} in Lambda^2 Z_1 with an F'-small error  :  w, b2' << b0
+ok    [F_2] 5 Step2: r^{-4a} eps  :  s2' << b2'
+ok    [F_2] 5 Step2: r^{-4a+i2-u} rho^{-2 Q1 w}  :  w << s2'
+ok    [F_2] 5 Step2: eta<1, nu_0=rho^{c_nat'}  :  c2' << s2'
+ok    [F_2] 5 Step3: n(B_t) >= rho^{c_nat} >= nu_0  :  c2 << c2'
+ok    [F_2] 5: exceptional sets against rho^{2 Q1 w}  :  w << c2
+ok    [F_2] 5: exceptional sets against rho^{2 Q1 w} (F')  :  w << c2'
+ok    [F_2] 6.1: typical words  :  w << c2
+ok    [F_2] (6.1): 1.5(g), nu=rho^{c_nat}  :  c2 << b
+ok    [F_2] (6.2): full: n(B)  :  c2 << s1
+ok    [F_2] (6.2): full: iota, inclusion  :  bl << b
+ok    [F_2] (6.3): r^{-4l}, n(hB)  :  s2, c2 << b
+ok    (6.4): F-small <= rho^{b_C}  :  bC << b
+ok    (6.4): number of values times rho^{2 c_C}  :  c1 << cC
+ok    (6.4): rho^{b_C circ} <= rho^{b_l}  :  bl << bC
+ok    6.3: V' perp Ad(w)N up to rho^{b_l}  :  s1, bl << b
+ok    6.4: all b^[a] >> b  :  b << b0
+ok    6.4 (Z1): r^{-2s} rho^{4 b^[a+1]} <= rho^{b^[a+1]}  :  s1 << b0
+ok    6.4 (Z1): exceptional set <= rho^{c0}, D_1(m)  :  w << c0
+ok    6.4 (Z2): dimension >= p+2  :  c0 << b0
+ok    6.4 (Z2): n(Z) >= rho^{sigma_1}  :  c0 << s1
+ok    6.4 (Z3): Ad(h_a) Lambda^2 Z_{a+1} = Lambda^2 Z_a up to rho^{b_C}  :  bC << b0
+ok    6.4 (Z3): number of values times rho^{2 c_C}  :  c0 << cC
+ok    6.4 (Z3): rho^{b_C circ} <= rho^{b_l}  :  bl << bC
+ok    6.4: R(m,w_a) against 2.1(c)  :  w << c0
+ok    6.4 (6.5): r^{-2L}  :  s1 << b0
+ok    6.4 (6.6): width of the V-list >= rho^{b^[a+1]}  :  b << b0
+ok    6.4 (6.6): r^{-2L} rho^{4 b^(..)} is F-small  :  s1 << b
+ok    6.4: B against P  :  w << c1
+ok    6.4: number of the Z times rho^{2 c_1}  :  c0 << c1
+ok    6.4: (6.6) gives (3.3)  :  bl << b
+ok    7: values of f_t  :  cC << c2
+ok    7.1: r^{-Q L}, rho^{-Q sigma_1} against rho^{b_l}  :  s1, s2 << bl
+ok    7.1: rho^{b_C circ} <= rho^{b_l}  :  bl << bC
+ok    7.1: 4.3(iii) rho^{-Q_2 sigma_2}  :  s2 << bl
+ok    7.1: n(B_i) >= rho^{c_nat} (1.5(a),(c))  :  c2 << bl
+ok    7 (I): (R1), r^{-4L}, F_2-small <= rho^{c(d) b_l}  :  s1, bl << b
+ok    7 (I): n(h_2 B) >= rho^{Q sigma_1}  :  c2 << s1
+ok    7 (I): 1.5(g), nu=rho^{Q sigma_1}  :  s1 << bl
+ok    7: typical words for F_2  :  w << c2
+ok    7: s_1 multiple of 2 l_2  :  s2 << s1
+83 relations, 0 against the order (3.2)

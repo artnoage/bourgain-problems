@@ -1,0 +1,31 @@
+SUPERSEDED by lemma15g_check.txt: bases orthonormal for the Lorentz form, no lower bound for n(B1). See AUDIT-GAP-ABOVE-OBSTRUCTION-3.md, Section 7.
+--- d=7, unconstrained
+  f=1.75e-07 |g|=4.69e+03 n(B1)=2.24e-07 max|B(B,E1)|=7.07e-01 max|K|=3.64e-04
+  f=2.61e-08 |g|=1.37e+04 n(B1)=1.33e-08 max|B(B,E1)|=7.07e-01 max|K|=7.46e-05
+  f=1.74e-07 |g|=4.13e+03 n(B1)=3.55e-07 max|B(B,E1)|=7.07e-01 max|K|=4.30e-04
+  f=1.76e-07 |g|=4.08e+03 n(B1)=2.51e-07 max|B(B,E1)|=7.07e-01 max|K|=2.77e-04
+  f=1.20e-07 |g|=6.08e+03 n(B1)=7.90e-08 max|B(B,E1)|=7.07e-01 max|K|=1.83e-04
+  f=1.30e-07 |g|=4.84e+03 n(B1)=1.52e-07 max|B(B,E1)|=7.07e-01 max|K|=2.35e-04
+  f=1.54e-07 |g|=4.69e+03 n(B1)=1.18e-07 max|B(B,E1)|=7.07e-01 max|K|=1.58e-04
+  f=9.32e-08 |g|=6.54e+03 n(B1)=7.98e-08 max|B(B,E1)|=7.07e-01 max|K|=1.86e-04
+  |g|<=  2.0: min f_b=4.940e-01  n(B1)=1.00e+00 max|B(B,E1)|=2.84e-03 max|K|=2.17e-03
+  |g|<=  4.0: min f_b=1.249e-01  n(B1)=9.99e-01 max|B(B,E1)|=1.28e-02 max|K|=1.39e-02
+  |g|<=  8.0: min f_b=3.125e-02  n(B1)=9.93e-01 max|B(B,E1)|=4.69e-02 max|K|=5.25e-02
+  |g|<= 16.0: min f_b=7.817e-03  n(B1)=9.04e-01 max|B(B,E1)|=2.04e-01 max|K|=1.61e-01
+--- d=8, unconstrained
+  f=2.86e-09 |g|=1.42e+01 n(B1)=1.09e-02 max|B(B,E1)|=7.02e-01 max|K|=1.79e-05
+  f=2.09e-09 |g|=7.11e+01 n(B1)=4.75e-04 max|B(B,E1)|=7.07e-01 max|K|=1.22e-05
+  f=1.35e-10 |g|=1.31e+01 n(B1)=1.19e-02 max|B(B,E1)|=7.03e-01 max|K|=3.23e-06
+  f=1.62e-09 |g|=4.41e+01 n(B1)=1.12e-03 max|B(B,E1)|=5.54e-01 max|K|=8.39e-06
+  f=2.81e-11 |g|=1.21e+01 n(B1)=1.40e-02 max|B(B,E1)|=7.01e-01 max|K|=2.27e-06
+  f=1.76e-10 |g|=1.10e+01 n(B1)=1.74e-02 max|B(B,E1)|=6.98e-01 max|K|=3.93e-06
+  f=1.04e-09 |g|=1.80e+01 n(B1)=6.45e-03 max|B(B,E1)|=7.01e-01 max|K|=1.34e-05
+  f=2.52e-10 |g|=1.21e+01 n(B1)=1.40e-02 max|B(B,E1)|=6.99e-01 max|K|=4.40e-06
+  |g|<=  2.0: min f_b=4.950e-10  n(B1)=5.43e-01 max|B(B,E1)|=4.08e-01 max|K|=3.87e-06
+  |g|<=  4.0: min f_b=2.154e-10  n(B1)=1.48e-01 max|B(B,E1)|=4.55e-01 max|K|=2.56e-06
+  |g|<=  8.0: min f_b=3.010e-10  n(B1)=4.53e-02 max|B(B,E1)|=4.77e-01 max|K|=4.21e-06
+  |g|<= 16.0: min f_b=4.129e-10  n(B1)=4.98e-02 max|B(B,E1)|=5.32e-01 max|K|=5.73e-06
+
+real	1m7.812s
+user	9m0.780s
+sys	0m0.104s

@@ -1,0 +1,12 @@
+A. finite model: 1620 experiments, bad mass <= sum #L_l theta_{l-1} <= sum theta_l^2 in all; largest bad/bound 0.443
+B. metric model D0=2 with the true widths: 4127 conditions checked
+C. norm of Ad(h) for h with lambda=10^-k: |Ad(h)|*lambda and |h~|^2*lambda^2 (naive bound)
+   k= 2  |Ad(h)|_F*lam = 5.0739   |h~|_F^2*lam^2 = 4.7551
+   k= 4  |Ad(h)|_F*lam = 4.4784   |h~|_F^2*lam^2 = 3.7266
+   k= 8  |Ad(h)|_F*lam = 5.0691   |h~|_F^2*lam^2 = 4.9462
+   k=16  |Ad(h)|_F*lam = 5.3394   |h~|_F^2*lam^2 = 5.358
+   Lemma 2.2: 40 random pairs (lambda~1e-20, theta=1e-2): loxodromic, |P-p_h|,|Q-p_h'| <= C lambda/theta, c lambda^2 <= t <= C lambda^2/theta^4
+
+real	1m22.515s
+user	1m22.591s
+sys	0m0.028s

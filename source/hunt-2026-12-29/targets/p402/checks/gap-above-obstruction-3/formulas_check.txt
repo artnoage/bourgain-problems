@@ -1,0 +1,15 @@
+(1.2) relative error: 5.2829e-67   |g'(x)| = 6.3925e-8
+Ad(w)(v^v) identity, relative error: 1.4813e-74
+1.1(d): type (a,e)=(1,0): dim L_x = 2, a*p+e = 2
+1.1(d): type (a,e)=(0,2): dim L_x = 2, a*p+e = 2
+1.1(d): type (a,e)=(0,3): dim L_x = 3, a*p+e = 3
+1.1(d): type (a,e)=(1,1): dim L_x = 3, a*p+e = 3
+3.2(c): |B(v(y_i),w1)| / |v(y_i)^w1| against lam (p=2, points y^j on a 2-sphere)
+   lam = 1e-2: ratio/lam = 0.0247101
+   lam = 1e-4: ratio/lam = 0.035356
+   lam = 1e-8: ratio/lam = 0.00851989
+   lam = 1e-12: ratio/lam = 0.0159242
+
+real	0m0.170s
+user	0m0.166s
+sys	0m0.004s

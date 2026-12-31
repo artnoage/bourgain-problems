@@ -1,0 +1,15 @@
+(i) exact identities: failures 0
+(ii) max dist([X,w],V)/eps, V=(exactly invariant space) perturbed by eps; rotations: random, order 2, order 3, identity
+   d=5 t=0.50  eps=1e-4,1e-6,1e-8: ratio <= ['1.4e+00', '1.7e+00', '2.4e+00']
+   d=5 t=0.10  eps=1e-4,1e-6,1e-8: ratio <= ['7.5e-01', '1.7e+00', '4.4e-01']
+   d=5 t=0.01  eps=1e-4,1e-6,1e-8: ratio <= ['9.3e-01', '4.8e-02', '3.0e-01']
+   d=7 t=0.50  eps=1e-4,1e-6,1e-8: ratio <= ['3.2e+00', '6.1e+00', '3.3e+00']
+   d=7 t=0.10  eps=1e-4,1e-6,1e-8: ratio <= ['3.3e-01', '1.8e+00', '1.8e+00']
+   d=7 t=0.01  eps=1e-4,1e-6,1e-8: ratio <= ['9.6e-01', '4.3e-02', '5.5e-02']
+(iii) quadruples at distance h from a circle: best approximation of a^c by X, a^w1, a^w2, a^u with coefficients <= 1/sqrt(eps)
+   h=1e-01  max over eps of (error)/sqrt(eps) = 0.33
+   h=1e-02  max over eps of (error)/sqrt(eps) = 5.81
+   h=1e-03  max over eps of (error)/sqrt(eps) = 623.55
+   h=1e-05  max over eps of (error)/sqrt(eps) = 351.67
+   h=1e-07  max over eps of (error)/sqrt(eps) = 13.33
+   h=0e+00  max over eps of (error)/sqrt(eps) = 0.04

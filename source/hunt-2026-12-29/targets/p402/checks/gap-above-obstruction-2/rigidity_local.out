@@ -1,0 +1,7 @@
+d=5 p=2 rotation in B: False: 22 types, kernel of D always inside kernel of I (largest leak 4.4e-08); largest linear constant 3.81 at (a,e,c)=(1, 2, 0); largest ratio of true subspaces 0.982
+d=5 p=2 rotation in B: True: 22 types, kernel of D always inside kernel of I (largest leak 4.8e-08); largest linear constant 2.69 at (a,e,c)=(1, 2, 1); largest ratio of true subspaces 0.587
+d=7 p=2 rotation in B: False: 12 types, kernel of D always inside kernel of I (largest leak 4.6e-08); largest linear constant 3.73 at (a,e,c)=(1, 0, 1); largest ratio of true subspaces 0.962
+d=7 p=2 rotation in B: True: 12 types, kernel of D always inside kernel of I (largest leak 4.9e-08); largest linear constant 2.35 at (a,e,c)=(0, 2, 1); largest ratio of true subspaces 0.567
+d=8 p=3 rotation in B: False: 12 types, kernel of D always inside kernel of I (largest leak 5.9e-08); largest linear constant 5.56 at (a,e,c)=(1, 3, 1); largest ratio of true subspaces 0.8
+d=8 p=3 rotation in B: True: 12 types, kernel of D always inside kernel of I (largest leak 6.1e-08); largest linear constant 2.65 at (a,e,c)=(1, 4, 1); largest ratio of true subspaces 0.398
+largest linear constant: 5.558

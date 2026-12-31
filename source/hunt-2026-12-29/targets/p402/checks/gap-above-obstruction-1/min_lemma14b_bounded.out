@@ -1,0 +1,16 @@
+b d=4 p=1 d<=3p+1:True |g|_F<=6  smallest penalised values: ['6.46e-02', '6.46e-02', '6.46e-02']  |B|_{BxE1}|=0.999 max|g_ij|=2.92
+b d=4 p=1 d<=3p+1:True |g|_F<=12  smallest penalised values: ['1.44e-02', '1.44e-02', '1.44e-02']  |B|_{BxE1}|=1.000 max|g_ij|=5.96
+b d=4 p=1 d<=3p+1:True |g|_F<=24  smallest penalised values: ['3.50e-03', '3.50e-03', '3.50e-03']  |B|_{BxE1}|=1.000 max|g_ij|=11.98
+b d=5 p=1 d<=3p+1:False |g|_F<=6  smallest penalised values: ['3.70e-16', '6.57e-16', '7.02e-16']  |B|_{BxE1}|=1.012 max|g_ij|=2.13
+b d=5 p=1 d<=3p+1:False |g|_F<=12  smallest penalised values: ['4.72e-16', '6.46e-16', '9.24e-16']  |B|_{BxE1}|=1.284 max|g_ij|=1.80
+b d=5 p=1 d<=3p+1:False |g|_F<=24  smallest penalised values: ['7.52e-16', '8.27e-16', '1.00e-15']  |B|_{BxE1}|=1.081 max|g_ij|=1.76
+b d=7 p=2 d<=3p+1:True |g|_F<=6  smallest penalised values: ['7.16e-02', '7.16e-02', '7.16e-02']  |B|_{BxE1}|=0.999 max|g_ij|=2.78
+b d=7 p=2 d<=3p+1:True |g|_F<=12  smallest penalised values: ['1.47e-02', '1.47e-02', '1.47e-02']  |B|_{BxE1}|=1.000 max|g_ij|=5.89
+b d=7 p=2 d<=3p+1:True |g|_F<=24  smallest penalised values: ['3.52e-03', '3.52e-03', '3.52e-03']  |B|_{BxE1}|=1.000 max|g_ij|=11.95
+b d=8 p=2 d<=3p+1:False |g|_F<=6  smallest penalised values: ['2.37e-15', '2.68e-15', '4.30e-15']  |B|_{BxE1}|=1.050 max|g_ij|=1.60
+b d=8 p=2 d<=3p+1:False |g|_F<=12  smallest penalised values: ['2.13e-15', '5.31e-15', '6.34e-15']  |B|_{BxE1}|=1.028 max|g_ij|=1.64
+b d=8 p=2 d<=3p+1:False |g|_F<=24  smallest penalised values: ['2.12e-15', '5.47e-15', '6.67e-15']  |B|_{BxE1}|=1.042 max|g_ij|=1.67
+
+real	0m34.809s
+user	1m9.474s
+sys	0m0.060s

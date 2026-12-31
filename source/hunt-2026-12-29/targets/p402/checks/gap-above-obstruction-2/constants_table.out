@@ -1,0 +1,129 @@
+d= 5 beta=0.111 Q=10^33940: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-543046
+d= 5 beta=0.001 Q=10^33940: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-543046
+d= 6 beta=0.111 Q=10^60561: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-968981
+d= 6 beta=0.001 Q=10^60561: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-968981
+d= 7 beta=0.111 Q=10^100443: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-1607095
+d= 7 beta=0.001 Q=10^100443: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-1607095
+d= 8 beta=0.111 Q=10^157414: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-2518630
+d= 8 beta=0.001 Q=10^157414: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-2518630
+d= 9 beta=0.111 Q=10^235795: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-3772725
+d= 9 beta=0.001 Q=10^235795: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-3772725
+d=10 beta=0.111 Q=10^340407: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-5446517
+d=10 beta=0.001 Q=10^340407: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-5446517
+d=13 beta=0.111 Q=10^867304: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-13876873
+d=13 beta=0.001 Q=10^867304: 110 inequalities, all true: True; order in (3.2) as claimed: True; omega=10^-13876873
+neighbouring pairs that are not used directly: [('s2', 'c1p')]
+3.2 | L <= K*/100: 10 m s1 <= 1/100 | s1<<b0
+3.3 | splitting: 54(k+1) <= 5000k; 2L < 6K* | s1<<b0
+3.4 | bl < bC° = c(d) bC | bl<<bC
+3.4 | third window: 6L+s1 <= 2K* | s1<<b0
+3.6 I | 40 p w/beta < b0 | w<<b0
+3.6 II | 20*3^(d+2) w < beta b0 M^-(d+2): dim >= p+2 | w<<b0
+3.6 II | Q1 w < 2 b0 | w<<b0
+3.7 | b < bZ | b<<b0
+L 3.2(a) | 1/4 < 1/2-4b0 | 
+L 3.2(b) | 30 m s1 <= 3/100, 1/4 < 1/2-2b0-3/100 | s1<<b0
+4.1 F1 | b < 1/4 | b<<b0
+4.1 F1 | 2s < 4b^(j)-b^(j+1), j <= 2m+1 | s1<<b
+4.1 F1 | Q1 w < 2c  (F_1 is larger than the exceptional sets) | w<<c1
+4.1 F1 | 5c <= c^(0) and 2c^(a+1)-3^D c^(a) > c^(a+1) | 
+L 4.2 F1 | 2c < csharp | 
+P 4.3 F1 | 4 C1 csharp <= s, c_nat < s/2 | c1<<s1
+L 2.2 F1 | r^s <= theta^(p+8), theta=rho^{8 csharp/beta} | c1<<s1
+P 4.3 F1 | loss: Q2 s < small/(2 N) | s1<<b
+L 1.5 F1 | nu=rho^{8 s}: C*8 s < small/(2N) | s1<<b
+L 1.5 F1 | nu=rho^{c_nat}: C c_nat < s/(4N) | c1<<s1
+4.2 F1 | r^{-4l}: 4 m s < small/(2N) | s1<<b
+4.1 F2 | b < 1/4 | b<<b0
+4.1 F2 | 2s < 4b^(j)-b^(j+1), j <= 2m+1 | s2<<b
+4.1 F2 | Q1 w < 2c  (F_1 is larger than the exceptional sets) | w<<c2
+4.1 F2 | 5c <= c^(0) and 2c^(a+1)-3^D c^(a) > c^(a+1) | 
+L 4.2 F2 | 2c < csharp | 
+P 4.3 F2 | 4 C1 csharp <= s, c_nat < s/2 | c2<<s2
+L 2.2 F2 | r^s <= theta^(p+8), theta=rho^{8 csharp/beta} | c2<<s2
+P 4.3 F2 | loss: Q2 s < small/(2 N) | s2<<b
+L 1.5 F2 | nu=rho^{8 s}: C*8 s < small/(2N) | s2<<b
+L 1.5 F2 | nu=rho^{c_nat}: C c_nat < s/(4N) | c2<<s2
+4.2 F2 | r^{-4l}: 4 m s < small/(2N) | s2<<b
+4.1 F1' | b < 1/4 | b1p<<b0
+4.1 F1' | 2s < 4b^(j)-b^(j+1), j <= 2m+1 | s1p<<b1p
+4.1 F1' | Q1 w < 2c  (F_1 is larger than the exceptional sets) | w<<c1p
+4.1 F1' | 5c <= c^(0) and 2c^(a+1)-3^D c^(a) > c^(a+1) | 
+L 4.2 F1' | 2c < csharp | 
+P 4.3 F1' | 4 C1 csharp <= s, c_nat < s/2 | c1p<<s1p
+L 2.2 F1' | r^s <= theta^(p+8), theta=rho^{8 csharp/beta} | c1p<<s1p
+P 4.3 F1' | loss: Q2 s < small/(2 N) | s1p<<b1p
+L 1.5 F1' | nu=rho^{8 s}: C*8 s < small/(2N) | s1p<<b1p
+L 1.5 F1' | nu=rho^{c_nat}: C c_nat < s/(4N) | c1p<<s1p
+4.2 F1' | r^{-4l}: 4 m s < small/(2N) | s1p<<b1p
+4.1 F2' | b < 1/4 | b2p<<b0
+4.1 F2' | 2s < 4b^(j)-b^(j+1), j <= 2m+1 | s2p<<b2p
+4.1 F2' | Q1 w < 2c  (F_1 is larger than the exceptional sets) | w<<c2p
+4.1 F2' | 5c <= c^(0) and 2c^(a+1)-3^D c^(a) > c^(a+1) | 
+L 4.2 F2' | 2c < csharp | 
+P 4.3 F2' | 4 C1 csharp <= s, c_nat < s/2 | c2p<<s2p
+L 2.2 F2' | r^s <= theta^(p+8), theta=rho^{8 csharp/beta} | c2p<<s2p
+P 4.3 F2' | loss: Q2 s < small/(2 N) | s2p<<b2p
+L 1.5 F2' | nu=rho^{8 s}: C*8 s < small/(2N) | s2p<<b2p
+L 1.5 F2' | nu=rho^{c_nat}: C c_nat < s/(4N) | c2p<<s2p
+4.2 F2' | r^{-4l}: 4 m s < small/(2N) | s2p<<b2p
+4.2/7 F2 | values of f_t: (3^{D*D}+1) cC <= c2 | cC<<c2
+5 F1 | F-small is F'-small; rho^{s/2} is F'-small | b1p<<s1, s1<<b
+5 F1 | bZ-300 m s'-Q1 w >= b' | s1p<<b0, b1p<<b0, w<<b0
+L 5.3 F1 | Q1^2 w, csharp <= csharp' | w<<c1p, c1<<c1p
+L 5.3 F1 | 4 csharp' < beta c_nat' | 
+L 5.3 F1 | c_nat' < s'/2 | c1p<<s1p
+5 St.1 F1 | b' < s/(4N) | b1p<<s1
+5 St.1 F1 | s/(4N) < small: from V^ to V | s1<<b
+5 St.1 F1 | 2 c'^(0)-2csharp > 2c' | c1<<c1p
+5 St.1 F1 | C c_nat' < min(small', s'/2)/N | c1p<<s1p, s1p<<b1p
+5 St.2 F1 | 200 m s' < bZ/2 | s1p<<b0
+5 St.2 F1 | Case II again: 8 Q1 3^(d+2) w < beta (bZ/2) M^-(d+2) | w<<b0
+5 St.2 F1 | n(Z1): 3 Q1^2 w <= c_nat' | w<<c1p
+5 St.2/3 F1 | small'-8 m s' >= 50 m s'; 92 m s'-2 Q1 w >= 50 m s' | s1p<<b1p
+5 St.2/3 F1 | 2 Q1 w < 42 m s' | w<<s1p
+5 St.2/3 F1 | eta<1: C c_nat' < 50 m s'/N | c1p<<s1p
+5 St.3 F1 | 102 l' < l; s is a multiple of l' | s1p<<s1
+5 end F1 | 2 Q1 w < c, c' | w<<c1, w<<c1p
+5 F2 | F-small is F'-small; rho^{s/2} is F'-small | b2p<<s2, s2<<b
+5 F2 | bZ-300 m s'-Q1 w >= b' | s2p<<b0, b2p<<b0, w<<b0
+L 5.3 F2 | Q1^2 w, csharp <= csharp' | w<<c2p, c2<<c2p
+L 5.3 F2 | 4 csharp' < beta c_nat' | 
+L 5.3 F2 | c_nat' < s'/2 | c2p<<s2p
+5 St.1 F2 | b' < s/(4N) | b2p<<s2
+5 St.1 F2 | s/(4N) < small: from V^ to V | s2<<b
+5 St.1 F2 | 2 c'^(0)-2csharp > 2c' | c2<<c2p
+5 St.1 F2 | C c_nat' < min(small', s'/2)/N | c2p<<s2p, s2p<<b2p
+5 St.2 F2 | 200 m s' < bZ/2 | s2p<<b0
+5 St.2 F2 | Case II again: 8 Q1 3^(d+2) w < beta (bZ/2) M^-(d+2) | w<<b0
+5 St.2 F2 | n(Z1): 3 Q1^2 w <= c_nat' | w<<c2p
+5 St.2/3 F2 | small'-8 m s' >= 50 m s'; 92 m s'-2 Q1 w >= 50 m s' | s2p<<b2p
+5 St.2/3 F2 | 2 Q1 w < 42 m s' | w<<s2p
+5 St.2/3 F2 | eta<1: C c_nat' < 50 m s'/N | c2p<<s2p
+5 St.3 F2 | 102 l' < l; s is a multiple of l' | s2p<<s2
+5 end F2 | 2 Q1 w < c, c' | w<<c2, w<<c2p
+(6.2) | c_nat <= s1 | c1<<s1, c2<<s1
+(6.2) | bl <= small | bl<<b
+(6.4) | bC <= small | bC<<b
+(6.4) | 2 csharp < cC | c1<<cC
+(6.4) | bl < bC° | bl<<bC
+6.3 | r^{-4l}: 4 m s1 + bl < small | s1<<b, bl<<b
+6.4 | 2 Q1 w < c1 | w<<c1
+6.4 | b < b^[a], a <= d+3 | b<<b0
+6.4 Z | 12 w < c0 | w<<c0
+6.4 Z | c^[a] < c1/2, Q3 c0 < c1 | c0<<c1
+6.4 Z1 | 2 s1 < 4b^[a+1]-b^[a+2] | s1<<b0
+6.4 Z2 | Q3 c0 < beta b^[a] M^-(d+2) | c0<<b0
+6.4 Z2 | 5 Q3 c0/beta <= s1 | c0<<s1
+6.4 Z3 | Q3 c0 + c0 < 2 cC | c0<<cC
+(6.5) | loss r^{-L}: 10 m s1 < 3 b^[a+1] | s1<<b0
+(6.6) | 2 L: 20 m s1 + bl < small | s1<<b, bl<<b
+6.4 B | 3 Q1 w < c1 | w<<c1
+L 7.1 | Q2 s2 + C s1 < bl/(..N) | s2<<s1, s1<<bl
+7 | s1 is a multiple of 2 m s2: s2 <= s1/(2m) | s2<<s1
+7 | typical for F2: 2 Q1 w < c2 | w<<c2
+7 (I),(II) | loss r^{-4L}: 40 m s1 + bl < small | s1<<b, bl<<b
+
+real	0m0.076s
+user	0m0.068s
+sys	0m0.008s
