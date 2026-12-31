@@ -29,7 +29,7 @@ I found no gap. I re-derived the whole part line by line twice and went through 
 
 ## 2. Findings
 
-The author's `CORRECTIONS.md` (04:57 UTC) already contains corrected texts K1 to K7 for F1 to F7. I checked each of them; they are correct and sufficient, and the corrected texts below agree with them in substance. F8 and F9 are not in that file.
+A file of the author, which is not published separately, already contains corrected texts K1 to K7 for F1 to F7. I checked each of them; they are correct and sufficient, and the corrected texts below agree with them in substance. F8 and F9 are not in that file.
 
 **F1. Missing credit for Proposition 1.1.** *Place:* Proposition 1.1; Section 0, "What is used from others" ("Everything else is proved here"); Section 6, "Credits". *Seriousness:* no effect on the proof, but the credit must be given. M. Lee, H. Oh, [arXiv:2511.09377v3](https://arxiv.org/abs/2511.09377) (10 October 2026; v1 12 November 2025), Theorem 1.7: for a geometrically finite, non-lattice subgroup $`\Gamma`$ of a connected simple group of rank one, "the collection $`\{S\in𝒮_X: S\subset\Lambda \text{ maximal}\}`$ consists of finitely many closed $`\Gamma`$-orbits in $`𝒮_X`$". Their Theorem 7.5 treats bounded submanifolds for every discrete $`\Gamma`$ with non-compact quotient. For convex cocompact $`\Gamma`$ this is Proposition 1.1: Selberg's lemma removes their standing assumption that $`\Gamma`$ is torsion-free; a closed $`\Gamma`$-orbit of spheres is discrete by Baire's theorem, and this gives the local finiteness; part (ii) is trivial for the family of all maximal round spheres. Their Remark 1.5 attributes the case $`d=2`$ to McMullen–Mohammadi–Oh (convex cocompact) and Benoist–Oh. *Corrected text:* K1. The proof in the second note can stay as a self-contained proof for convex cocompact groups.
 
@@ -93,7 +93,7 @@ I compared each quotation with the source.
 
 **4.8 Point (f).** *Torsion:* it could matter only in (QC), in step (1) of Lemma 1.2 and for the cocompactness of $`\Gamma_\Sigma`$, and these are correct with torsion; in Theorem B there is none. *Orientation-reversing elements:* the dynamics uses $`\Gamma^+`$, of index at most 2, and $`\Gamma_\Sigma\cap\Gamma^+`$ is still cocompact; poles for Γ are poles for $`\Gamma^+`$. *Elementary groups:* the Hilbert–Schmidt bound gives the exponent $`d/2`$ (take $`\rho=1-\varepsilon/d`$). *$`\delta<d/2`$:* the proof does not use δ, and the text says correctly that no improvement of $`d/2-\delta`$ is claimed.
 
-**4.9 Corollary C and Section 6.** I re-derived Corollary C: the frequency cut-off $`\psi_h`$ costs $`O(h^N)`$, Schur's test gives $`\|E\|\le Ch^{(\sigma-d)/2}`$, and the product is $`h^{d/2}h^{\sigma-d}h^\beta=h^{\sigma-d/2+\beta}`$. Apart from F8 and F9 the remarks in Section 6 are correct. In particular the claim in (a) on $`d=2`$ is justified: I read and re-derived the elementary proof of local finiteness in GAP-H3.md, Section 1.
+**4.9 Corollary C and Section 6.** I re-derived Corollary C: the frequency cut-off $`\psi_h`$ costs $`O(h^N)`$, Schur's test gives $`\|E\|\le Ch^{(\sigma-d)/2}`$, and the product is $`h^{d/2}h^{\sigma-d}h^\beta=h^{\sigma-d/2+\beta}`$. Apart from F8 and F9 the remarks in Section 6 are correct. In particular the claim in (a) on $`d=2`$ is justified: I read and re-derived the elementary proof of local finiteness in `NOTE-3-MANIFOLDS.md`, Section 1.
 
 ## 5. How Theorem I^d and Sections 2 to 4 are used
 
@@ -151,7 +151,7 @@ I read the first other proof only after my own check, and then checked it line b
 ## 10. What I did not check
 
 - The proof of Theorem I^d and the proofs in Sections 2 to 4 (only the statements and their use).
-- Lemmas 15 and 16 of `p402/RESULT.md`, on which Theorem 5 there rests; it is used only in a remark (F8).
+- Lemmas 15 and 16 of `../p402/NOTE.md`, on which Theorem 5 there rests; it is used only in a remark (F8).
 - RESULT-SPHERICAL.md, the second proof of the spherical class. Nothing in the second note depends on it.
 
 I ran the program of the author. It reproduces the numbers claimed in the second note. I do not count this as evidence for any statement. Nothing was committed, pushed or posted.

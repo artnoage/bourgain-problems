@@ -48,8 +48,8 @@ Option A is used as well.
 
 ## 1. Claim as stated
 
-Theorem 1. For every n ≥ 2 there is a real orthonormal system φ_1,…,φ_n on {−1,1}^n such that (i) ‖φ_j‖_∞ ≤ √2;
-(ii) ‖Σa_jφ_j‖_{ψ2} ≤ (4/√3)|a| for all a ∈ C^n; (iii) for some m ≤ n there are x_1,…,x_n in the unit ball of real ℓ_∞^m
+Theorem 1. For every n ≥ 2 there is a real orthonormal system φ_1,…,φ_n on {−1,1}^n such that (i) ‖φ_j‖\_∞ ≤ √2;
+(ii) ‖Σa_jφ_j‖\_{ψ2} ≤ (4/√3)|a| for all a ∈ C^n; (iii) for some m ≤ n there are x_1,…,x_n in the unit ball of real ℓ_∞^m
 with E‖Σr_jx_j‖ ≥ max{1, 0.08385 √(log₂n)} ∫‖Σφ_jx_j‖dμ. In particular K_n(4/√3, √2) ≥ 0.1007 √(ln n).
 
 Further claims: Corollary 1 (a)-(d) (no uniform constant for C ≥ 4/√3, M ≥ √2; a second proof from the non-Sidon systems of
@@ -111,7 +111,7 @@ optional or recommended change. There is no GAP in any proof of a numbered resul
 | 6 | Theorem 3 | OK | See 29 |
 | 7 | Discussion | **F2**; F3, F4, F5 | Mechanism described correctly; new sentences in Section 4 |
 | 8 | Definition 2.1 | OK | κ_R ≤ κ ≤ 2κ_R is right |
-| 9 | Remark 2.2 | **FIX, F6** | ‖f‖_{ψ2} ≤ ‖f‖_O ≤ 2‖f‖_{ψ2} is true, but the proof of the left inequality is incomplete: it needs k‖f‖_O < 1+s, and "s/k ≈ ‖f‖_{ψ2}" would need k‖f‖_O ≈ 1. For \|f\| = 1 the optimal k has k‖f‖_O = e^{1/2}. Bounds C ≥ 1.2011 and M ≥ 1: OK |
+| 9 | Remark 2.2 | **FIX, F6** | ‖f‖\_{ψ2} ≤ ‖f‖\_O ≤ 2‖f‖\_{ψ2} is true, but the proof of the left inequality is incomplete: it needs k‖f‖\_O < 1+s, and "s/k ≈ ‖f‖\_{ψ2}" would need k‖f‖\_O ≈ 1. For \|f\| = 1 the optimal k has k‖f‖_O = e^{1/2}. Bounds C ≥ 1.2011 and M ≥ 1: OK |
 | 10 | Lemma 2.3 (a)-(c) | OK (F7) | (b) with a complex kernel and real X needs Re k; trivial |
 | 11 | Remark 2.4 (Lévy) | OK | It is [P1, Proposition 1.5] with p = 1 and [P2, (10)-(11)]. The place in [Ta] could not be read (Section 8) |
 | 12 | Lemma 2.5 (a)-(e) | OK (F8) | (a) exponent −2t²/Σℓ_k². (b) (1−2sσ²)^{−1/2} = 2 at s = 3/(8σ²); Hölder step right. (c) needs k ≥ 1. (d) e^u−1 ≥ u²/2 and ∫\|f\|² ≤ (∫\|f\|)^{2/3}(∫\|f\|⁴)^{1/3} give \|a\|/(√2C²). (e) convexity: OK |
@@ -442,7 +442,7 @@ The status search on 5~December 2026 found no published answer. M.~Lewko posted 
 
 ## 7. Computations rerun
 
-My own scripts and outputs are in `refs/scripts/`. None of the proofs in the paper depends on a computation beyond the
+My own scripts and outputs are not published. None of the proofs in the paper depends on a computation beyond the
 one-line constants.
 
 - `constants.py` (interval arithmetic, 40 digits): θ = 1.6651092223…, 4/√3 = 2.3094010767…, (ln 2)^{−1/2} = 1.2011224087…,

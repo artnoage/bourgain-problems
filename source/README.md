@@ -14,7 +14,5 @@ Bourgain's papers, followed by attacks on the most promising ones.
 - `REPORT.md`, `paper/` (`paper.pdf`): final deliverables.
 - `scripts/`: helper scripts (`sync.sh` mirrors the repo to the persistent store).
 
-The project repository was created locally (no remote-creation tool was available to this run); every commit is
-mirrored to `/cursor/stores/bot/bourgain72/` as a git bundle (`repo.bundle`), a tarball of HEAD
-(`tree.tar.gz`), and copies of `STATE.md` / `PROGRESS.md`. Restore with
-`git clone /cursor/stores/bot/bourgain72/repo.bundle bourgain72`.
+This folder is the archive of the first round. `STATE.md`, `PROGRESS.md` and `PROTOCOL.md` are working records of 5 to 8 December 2026; they name paths and tools of the working machine, and their
+statements about what is open are those of that time. Later rounds: [hunt-2026-12-20](hunt-2026-12-20/README.md) and [hunt-2026-12-29](hunt-2026-12-29/README.md). The current status is in the [main README](../README.md).

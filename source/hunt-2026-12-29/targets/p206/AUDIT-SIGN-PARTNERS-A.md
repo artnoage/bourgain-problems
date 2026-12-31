@@ -75,7 +75,7 @@ On [c_0,c_1] the sum i(|sin b|+sin b) is 0 = 4ih, on [c_1,c_2] it is 2i sin b = 
 **Lemma 2.2.** For almost every (t,x) the vector v_j = h(t+j/P,x) has v̂ = 0 on R. The minimum of Σ_jθ(t+j/P,x)|v_j|² over the compact set {(t,x,v) : |v| = 1, v̂|_R = 0} is positive by (iii). Integration gives the claim. c depends on θ, P, R only.
 
 **Lemma 2.3.**
-* Reduction to cosets: N_1 | N_j, so Nt is constant on t_0+N_1^{−1}Z. If s mod P ∈ R and |s|_{N_1} > L, then no n ≡ s mod N_1 is an allowed frequency (here P | N_1 is used), so v̂(s) = 0.
+* Reduction to cosets: N_1 | N_j, so Nt is constant on t_0+N_1^{−1}Z. If s mod P ∈ R and |s|\_{N_1} > L, then no n ≡ s mod N_1 is an allowed frequency (here P | N_1 is used), so v̂(s) = 0.
 * Limits of v_r: for r ∈ R only the finitely many s with |s| ≤ L contribute, with |v̂(s)| ≤ 1; compactness of the coefficients gives uniform convergence to p_r(i/N_1).
 * (2.1): |v(i+jN_1/P)|² ≤ δ^{−1}(θ|v|²)(i+jN_1/P) for i/N_1 ∈ U, j ∉ J(τ_0). Correct.
 * "Vanishes on U, so everywhere": ℓ∘p is a trigonometric polynomial of degree ≤ L. Correct. So p(τ) ∈ W(J_1) for all τ, with one J_1.
@@ -123,11 +123,11 @@ At each place I compared the hypotheses of the statement, as it is proved, with 
 
 * **5.4: Lemma 2.5(i), (ii).** F and F^♯ are closed; sup_a|F_a| ≤ 10^{−3} and sup_u|On(u)| ≤ 5·10^{−4}; r_0 has to serve only the finitely many moduli M = 3^e,…,3^{e_+}. Correct.
 * **5.5, Q_j: Lemmas 2.3 (m = 0), 2.6(i), 2.4.** Modulus P' = 3^{e+j−1}; exceptional frequencies |n| ≤ L_{j−1}; 2ν ≤ P'/200 ≤ |R^−|. c_0 depends on L_{j−1}, not on L_j. Correct.
-* **5.5, H_j: Lemmas 2.3 (m = 0), 2.6(ii), 2.4.** Modulus M = 3^{e+j} ≤ 3^{e_+}; R^+_{e+j−1} is a progression in Z/M with at least M/100 elements; 2ν ≤ M/200. Correct.
+* **5.5, H_j: Lemmas 2.3 (m = 0), 2.6(ii), 2.4.** Modulus M = 3^{e+j} ≤ 3^{e_+}; R^+\_{e+j−1} is a progression in Z/M with at least M/100 elements; 2ν ≤ M/200. Correct.
 * **5.6(4), 5.7(1), 5.9: Lemma 3.1.** Different carriers use different variables, so the mixed terms average to 0. Correct.
 * **5.6(7): Lemmas 2.2, 2.6(i), (iii), 2.4.** ν ≤ P/400; θ is K-invariant and independent of the new variables; the forbidden part is a tail of a function that is fixed before L_P. c_0 does not depend on L_P. Correct.
 * **5.7(6): the same lemmas.** ν ≤ P/400+6·10^{−4}P; θ_C = θ(t,a)ϑ_3(t,u) keeps k̂ mod 2 and k_gad. Correct.
-* **5.8(3): Lemmas 2.3 (general m, X = T^{m_n}), 2.5(ii), 2.6(i), (iii), 2.4.** N_j = N_1^j, so P | N_1 | N_2 | …; {S^D = −1} lies in {dist(n',N_1Z) ≤ L or n' mod P ∉ R^−}, and {S^D = 1} in the same set with R^0; 2ν ≤ 3.4·10^{−3}P ≤ P/5. c_0 depends on L = max(L_J,L_P,L_G), not on N_1. The norms ||θ_D∘Φ||_{C^s} grow like a power of N_1, the errors decrease faster than every power. Correct.
+* **5.8(3): Lemmas 2.3 (general m, X = T^{m_n}), 2.5(ii), 2.6(i), (iii), 2.4.** N_j = N_1^j, so P | N_1 | N_2 | …; {S^D = −1} lies in {dist(n',N_1Z) ≤ L or n' mod P ∉ R^−}, and {S^D = 1} in the same set with R^0; 2ν ≤ 3.4·10^{−3}P ≤ P/5. c_0 depends on L = max(L_J,L_P,L_G), not on N_1. The norms ||θ_D∘Φ||\_{C^s} grow like a power of N_1, the errors decrease faster than every power. Correct.
 * **5.9: Lemma 3.4.** Y = T^m×T^{m_n}, Y' = T^{m_n}, G(t,a_n) = (Nt,a_n), and P | N_j gives G(t+1/P,·) = G(t,·). F^(3) ⊂ (F^C)^{[r_1]} and ν ≤ 1.7·10^{−3}P ≤ 2s. ∫φ = 0, and φ = 0 on Φ^{−1}(F^(2)). C(P), n_c and |K_n| are fixed before L_1,…,N_1. The exception at (0,0) is built into S_+. Correct.
 * **6.1: Lemmas 4.1(i), 2.2, 2.4, 3.1, 3.4.** See Section 6 above. Correct.
 * **Section 7 of the text: Lemma 6.1, Theorem 1, Addendum.** (RR)(1)–(4) are verified for the limits q, h (I recomputed (7.1), the sums over i, and the bounds |q|, |h| ≤ ½ off F_0). The Addendum is used with 4K, which is even and ≥ 4. With d = a−b, j = a−d·wind f_1, f(x) = e(jx)f_1(dx), g(x) = e(jx)g_1(dx) one gets wind f = a and wind g = a−d = b, and f̂ = ĝ off j+4KdZ. Correct.

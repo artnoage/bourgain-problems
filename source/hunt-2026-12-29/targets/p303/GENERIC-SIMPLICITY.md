@@ -313,7 +313,7 @@ to 64, the rest is dropped; s_0 in [0,1/64], then ratio 1.006 up to 16. Tail: ke
 integrals scale to det rho_even >= V s_0^{-2}, rho_odd >= V' s_0^{-2} with explicit constants V, V', and s_0^3 <= 16tau <= 32/(pi-x). Result:
   R_odd >= 0.22708, lambda_max(R_even) >= 0.43254;  int pi log det rho_even >= -0.53829, int log rho_odd >= -0.32642, S >= 0.67163.
 Since (1-lambda_max)(1-lambda_min) >= S^2 on the even block: lambda_min(R_even) <= 1-S^2/(1-0.43254) <= 0.2051 and R_odd <= 1-e^{-0.32642} <= 0.2785. So
-**the eigenvalues of R(C_\*) are <= 0.2051, in [0.2270,0.2785], >= 0.4325: R(C_\*) is simple.** (Floating-point values: 0.0610, 0.2273, 0.4327.)
+**the eigenvalues of R(C_\*) are <= 0.2051, in [0.2270,0.2785], >= 0.4325: R(C_\*) is simple.** (Floating-point values: 0.0610, 0.2273, 0.4328.)
 
 ## 6. Proof of Theorem 1
 

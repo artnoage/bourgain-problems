@@ -54,7 +54,7 @@ What remains in E is j < m for the first kind, j = m for the second, j ≤ m for
 **(c) Step 2.** Correct.
 * (B2) gives φ̇ = ∂K/∂γ and γ̇ = −∂K/∂φ.
 * For n in E and k ≤ 24N' we have min(k,n) = k. So the low modes give the same term for all n in E, and ΣD_n = 0 removes it.
-* For low n the modes of E give −2nM. Here M = κ Σ_E J_n^0 is constant, because ΣΔ(P)_n = 0.
+* For low n the modes of E give −2nM. Here M = κ Σ_E J_n^0 is constant, because ΣΔ(P)\_n = 0.
 * −2Σ_l S_l(γ)S_l(D) = −48κP for the component which belongs to D, by (a).
 * ε D·∂_γ P_E = 48κ·(ε/(48κ²))·κ D·∂_γ P_E, so D·φ̇ = −48κ ∂_P 𝓗. As φ(0) = 0 and X(0) = 0, D·φ is the component of X for all t.
 * γ̇ = 48κ² Δ(∂_X 𝓗) = −ε ∂_φ P_E.

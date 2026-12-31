@@ -4,7 +4,7 @@
 
 # P317. Neumann eigenfunctions in the plane: lim sup ν(u<sub>k</sub>)/k ≤ 2/π
 
-Date: 29 December 2026. Status: a claim. The proofs are complete but have not been refereed. They depend on one unrefereed input, Lemma 2.1 of K. Jin's manuscript "The sharp planar Pleijel constant for Dirichlet eigenfunctions" (`main.pdf`, sha256 `e3c084b7b1224eacdc6a50dae605ee904a0317736cb5b20f7d26ae8afc3d5dd3`, 20 December 2026), which is quoted in 3.1. The audit of the addendum (Theorems B and A′) is in `AUDIT.md`. "A1–A8" and "the addendum" refer to `NOTE-1-DIRICHLET.md`, sha256 `14b7063280b02390efb783cc15119d1f53f75f32cff7e6ed46b9d17aad9b2ae8`.
+Date: 29 December 2026. Status: a claim. The proofs are complete but have not been refereed. They depend on one unrefereed input, Lemma 2.1 of K. Jin's manuscript "The sharp planar Pleijel constant for Dirichlet eigenfunctions" (`main.pdf`, sha256 `e3c084b7b1224eacdc6a50dae605ee904a0317736cb5b20f7d26ae8afc3d5dd3`, 20 December 2026), which is quoted in 3.1. The audit of the addendum (Theorems B and A′) is in `AUDIT-2.md`. "A1–A8" and "the addendum" refer to `NOTE-1-DIRICHLET.md`, sha256 `14b7063280b02390efb783cc15119d1f53f75f32cff7e6ed46b9d17aad9b2ae8`.
 
 ## 1. Statements
 
@@ -423,4 +423,4 @@ Here $`\gamma(2)=4/j_*^2=0.6917`$. For the plane, all these results except those
 
 *Not claimed:* the proof of Theorem B★ uses (H2) only through Lemma 1, Lemma 2 and the chain of discs in Lemma 4. It may extend to uniform domains, the class of De Ponti–Farinelli–Violo. I did not check this.
 
-*Numerical checks* (evidence, not proof; described in Section 7 of `AUDIT.md`, scripts in `checks/`): rectangles, square, sectors, disc, the counting step of Lemma 7 for 288 triples, and 1198 random fields for the closing points. No counterexample was found.
+*Numerical checks* (evidence, not proof; described in Section 7 of `AUDIT-2.md`; the scripts are not in the repository): rectangles, square, sectors, disc, the counting step of Lemma 7 for 288 triples, and 1198 random fields for the closing points. No counterexample was found.

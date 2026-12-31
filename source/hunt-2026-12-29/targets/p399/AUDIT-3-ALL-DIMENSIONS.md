@@ -44,7 +44,7 @@ I re-derived every inequality twice and read the text a third time before writin
 **(c) Proposition 3.1.**
 * *Good levels.* The double count gives (w+1)(αn′−j_*−w) ≤ (w+1)#good+J′n′, hence at least αn′/4 good levels for each point.
 * *Transfer from ζ to supp η_i.* L=κϱ_**/4 costs at most a quarter of κϱ, so (2.2) holds with κ₀=κ/4 at every point of supp η_i.
-* *One step.* With e^{c′η²}=1+c′η̃² the step is an identity plus one commutator of size L^{-1}. The term c′A²‖1_{U_i}g‖\_ω² is absorbed by c₃₆‖1_{U_i}g‖_ω² from the weights. What remains is (1+C₄₀c′(C₃₅ε²+L^{-2})).
+* *One step.* With e^{c′η²}=1+c′η̃² the step is an identity plus one commutator of size L^{-1}. The term c′A²‖1_{U_i}g‖\_ω² is absorbed by c₃₆‖1_{U_i}g‖\_ω² from the weights. What remains is (1+C₄₀c′(C₃₅ε²+L^{-2})).
 * *Many scales.* With g_i=W_i^{1/2}(D)f one has e^{c′η_i²}g_i=g_{i+1}, so the product over the levels is an exact telescoping; no regularity of W_i is used. The gain per level (c′α/2 on average) and the losses are both proportional to c′. So ε and L are chosen from α, and c′ may be chosen last, after A. The constants do not depend on n′, M or the model set.
 
 **(d) §4.1.** The powers of 1+|z|² and of |γ′| are unimodular factors, as claimed. Finitely many γ suffice. Theorem 4.1 with ρ=ρ₀ gives the condition of Dyatlov–Zahl with any ρ′∈(ρ₀,1), for all C₁ and χ₀.
@@ -77,7 +77,7 @@ All failed. The computations are sanity checks, not proofs (scripts in the folde
 
 ## 5. Second derivation for the critical steps
 
-Written before I read the d=2 text. Full version: `SECOND-DERIVATION.md`.
+Written before I read the d=2 text. The full version is not published.
 
 **A. The multiplier budget in Lemma 2.4.** Removing a sphere by a factor 2^{−N′}, N′\~c₂₅rν₁ϱ, costs naively a kernel radius N′/ϱ~ν₁r, which is exactly the order of the budget δr/8. Only a gain that tends to infinity as ν₁→0 can decide.
 

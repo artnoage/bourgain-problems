@@ -106,7 +106,7 @@ Points that need no change:
 
 ### 4.4 Prop. 3.1 and the end of Section 3.4
 
-* In Prop. 3.1 the weights a_θ enter only through (3.3) and (3.4), whose constants do not depend on them. The choice a_θ = ‖f_θ‖_p/A gives exactly A^p.
+* In Prop. 3.1 the weights a_θ enter only through (3.3) and (3.4), whose constants do not depend on them. The choice a_θ = ‖f_θ‖\_p/A gives exactly A^p.
 * Order of the choices: p_0 = (p+4)/2; b_*(p_0); κ; σ(p_0,κ); ε, λ; Λ = max(1,Λ_0(p_0,2L,2A_0,κ,ε,λ)); then K = K(ρ;p_0,2L,2A_0,Λ); τ = ¼; C_{1/4}; τ_1 = 1/(4C_{1/4}+4); C_{τ_1}.
 * This gives K ≤ C+K/2 with C independent of ρ. As K < ∞ by (3.2), K ≤ 2C. For Λρ > 1 one has #Θ ≤ C.
 * N_2 is fixed by (11.1) from exponents that depend on p only. μ and c_μ are absolute. In Sections 7 to 12, κ, ε, λ are used only under the conditions listed in Section 3.5.

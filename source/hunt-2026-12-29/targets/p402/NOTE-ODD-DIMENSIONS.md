@@ -46,7 +46,7 @@ No Zariski density is assumed; Λ_Γ may be contained in a round sphere, or cont
 
 **Corollary 3 (families with degenerating gap).** *Let d ≥ 3, 0<δ ≤ d/2, and let Γ_n ⊂ Isom(H^{d+1}) be torsion-free, non-elementary convex cocompact groups with δ_{Γ_n}=δ and i(Γ_n)→0. Let S_n be the round sphere of smallest dimension p_n which contains Λ_{Γ_n}. Then for all large n: p_n ≥ 3; p_n ≥ 2δ; if p_n is odd, then δ ≤ (p_n−1)/2; and α_{S_n}(Γ_n)→0. In particular, for d=3 such a family can exist only if δ ≤ 1, and then for large n no Λ_{Γ_n} is contained in a round 2-sphere, and α(Γ_n)→0.*
 
-We do not know whether such families exist.
+We do not know whether such families exist. (For d=3 and d=4 they do not, and for d ≥ 5 there are none with δ>⌊(d−2)/3⌋; this was proved later, see §8. For d ≥ 5 and δ ≤ ⌊(d−2)/3⌋ the question is open.)
 
 **Remark 1 (no Fourier decay).** For p ≤ d−1 the Patterson–Sullivan measure μ of a group as in Corollary 2 has no Fourier decay at all. Indeed, for a normalisation of Γ in R^d, Λ_Γ lies in a round (d−1)-sphere or hyperplane Σ. Let φ be a smooth function which is constant on Σ and has ∇φ≠0 near Λ_Γ (a linear function, or |x−c|² with c the centre of Σ), and let g=1 near Λ_Γ. Then |∫e^{iTφ}g dμ|=μ(Λ_Γ) for all T; so κ(Γ)=0 in the notation of ALLDIM. The same happens in Theorem U: a uniform gain in the FUP does not need any Fourier decay.
 
@@ -212,7 +212,7 @@ By (Q3), for t∈[0,ϱ′^{ε₀(n)}) the matrix (t/2)I is within ϱ′ of a sum
 
 They are bounded, and up to O(r²) their multiples by r are in ⟨𝒢⟩\_{6s²}: G_t+G_{t′}−G_{t+t′}=rD₁(t,t′), G_tG_{t′}−G_{tt′}=rD₂(t,t′)+r²E_tE_{t′}. Let 𝒦 be the closed convex hull of all ±D₁,±D₂.
 
-(a) *If X∈𝒦 and t∈[0,t₀], then dist(rtX,⟨𝒢⟩_{17(D+1)s³}) ≤ Cr².* By Carathéodory's theorem X is within r of Σ_{i=0}^Dc_iσ_iD^{(i)}, c_i ≥ 0, Σc_i=1, σ_i=±1, with D^{(i)} among the D₁,D₂. Let H_i∈⟨𝒢⟩\_{6s²}, H_i=rD^{(i)}+O(r²). Then Σ_iσ_iG_{tc_i}H_i=Σ_iσ_i(tc_iI+rE_{tc_i})(rD^{(i)}+O(r²))=rtX+O(r²).
+(a) *If X∈𝒦 and t∈[0,t₀], then dist(rtX,⟨𝒢⟩\_{17(D+1)s³}) ≤ Cr².* By Carathéodory's theorem X is within r of Σ_{i=0}^Dc_iσ_iD^{(i)}, c_i ≥ 0, Σc_i=1, σ_i=±1, with D^{(i)} among the D₁,D₂. Let H_i∈⟨𝒢⟩\_{6s²}, H_i=rD^{(i)}+O(r²). Then Σ_iσ_iG_{tc_i}H_i=Σ_iσ_i(tc_iI+rE_{tc_i})(rD^{(i)}+O(r²))=rtX+O(r²).
 
 (b) *E_t∈13𝒦 for 0 ≤ t ≤ t₀².* Let ℓ be a linear functional on M_d, h=max_𝒦ℓ=max_𝒦|ℓ|, f(t)=ℓ(E_t). By the definition of 𝒦, f satisfies the hypothesis of Lemma 3.2, and |tf(t′)+t′f(t)−f(tt′)| ≤ h for t,t′∈[0,t₀]. So f(t)=ct+O(3h), and with t=t′=t₀ we get |c|t₀² ≤ h+2t₀·3h+3h ≤ 10h. Hence |ℓ(E_t)| ≤ |c|t+3h ≤ 13h for t ≤ t₀². As ℓ is arbitrary, E_t∈13𝒦.
 

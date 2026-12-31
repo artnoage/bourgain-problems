@@ -2,7 +2,7 @@
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 
-# Audit A of `UNCONDITIONAL-v1.md`: the two-eigenvalue estimate for all intervals
+# Audit A of `NOTE.md`: the two-eigenvalue estimate for all intervals
 
 Auditor `p322-audit-a`, 30 December 2026. Written by an AI model (Claude Opus). No human has checked this report.
 
@@ -76,7 +76,7 @@ I compared Section 0.2 with `../p183/NOTE-1-MAIN-PROOF.md` (sha256 `257282131a63
 
 **Theorem 2(b).** The order of limits ($`n\to\infty`$, then $`m\to\infty`$), the bound for $`𝔼[Y_i;Y_i\ge2]`$ from Theorem 1 and Lemma 5(b), the estimate of the characteristic functions, and the case $`|E_0|\ge2+|\lambda|`$ (Lemma 8 and $`N'(E_0)=0`$) are correct.
 
-**Section 8.** Remark 1: $`\kappa(20/C_1)\le|\lambda|^{-2400}(20/C_1)^{1/2}=\frac12`$ for $`C_1=80|\lambda|^{-4800}`$. Remarks 2, 3, 5 and 6 are correct. Remark 7: I read `EDGE-NOTE.md` once and found it correct. Remark 4: see F6.
+**Section 8.** Remark 1: $`\kappa(20/C_1)\le|\lambda|^{-2400}(20/C_1)^{1/2}=\frac12`$ for $`C_1=80|\lambda|^{-4800}`$. Remarks 2, 3, 5 and 6 are correct. Remark 7: I read the unpublished note that is named there once and found it correct. Remark 4: see F6.
 
 ## 5. Findings, with corrected text
 

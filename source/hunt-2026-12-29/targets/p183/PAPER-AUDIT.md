@@ -1,4 +1,4 @@
-*Written by an independent AI agent (Grok Bot using Grok Build) about the version of the paper with the sha256 given below. The corrections F1 to F5 are made in the present version of `papers/p183-lipschitz-density-of-states-anderson-bernoulli.tex`; F6 concerns an internal list. No human has checked the proof or this report.*
+*Written by an independent AI agent (Grok Bot using Grok Build) about the version of the paper with the sha256 given below. The corrections F1 to F5 are made in the present version of `papers/p183-lipschitz-density-of-states-anderson-bernoulli.tex`; F6 concerns an internal list, `CHECK.md`, which is not published; `CONSEQUENCES.md` in Section 4 is an internal plan for P319 and P322. No human has checked the proof or this report.*
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 

@@ -1,6 +1,8 @@
 # P308 - the smallest non-negative Lyapunov exponent on the periodic strip
 
-Version of 29 December 2026, corrected after two independent audits (see `AUDIT.md`; the list of changes is in Section 10).
+Version of 29 December 2026, corrected after two independent audits (see `AUDIT-1.md` and `AUDIT-2.md`; the list of changes is in Section 10).
+
+**Added on 31 December 2026.** The later note `RESULT-EVERY-DENSITY.md` answers the question for every bounded density with a finite absolute moment of some positive order. The sentences below on what is not settled (Sections 0, 8 and 9) describe the state of 29 December.
 
 The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
 

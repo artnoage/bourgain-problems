@@ -110,7 +110,7 @@ P_𝒱Q_{j−1} has only frequencies with |(n,k)| > L_j, because S_j = S_{j−1}
 * *Pairing.* By (5.6) the numbers of sheets with q_0h_0 = α² and −α² agree over each cell. In a pair exactly one of q_0, h_0 changes sign, so types 1 and 2 are exhaustive. All other sheets are singles or have q_0 = h_0 = 0. 2τ = 0, so the parity decomposition makes sense.
 * *Smoothness.* 1_G is smooth on Ω only, but it is always multiplied by c, c' or by a function that vanishes for ϱ ≤ ε_2. avg_v(f²) ≥ 1/2.
 * *Table S_gad.* All entries are correct for types 1 and 2 and for both kinds of singles. Γ_G is odd and A_G even, so ρ(b^G)A_G and ρ(b^G)B_G are in different classes.
-* *Flux (3).* The K_n-average of x^{C*}y^{C*} on a type 1 pair is W_1x_evy_od + W_2x_ody_ev + W_3(xy)_ev − cc'Γ_G. The first two terms average over b to cc'Γ_G and the third to 0, up to negligible terms. Type 2 is the same with exchanged parities, and singles give W_3cc'q_0h_0 = 0.
+* *Flux (3).* The K_n-average of x^{C*}y^{C*} on a type 1 pair is W_1x_evy_od + W_2x_ody_ev + W_3(xy)\_ev − cc'Γ_G. The first two terms average over b to cc'Γ_G and the third to 0, up to negligible terms. Type 2 is the same with exchanged parities, and singles give W_3cc'q_0h_0 = 0.
 * *Frozen set (4).* On 𝒲_G: ϑ_1 = 1, Ψ = 0, f = 0, X = ϑ_2χ̃, X' = ϑ_2χ̃', and one of χ̃, χ̃' is 0. So x^{C*}y^{C*} = 0 there.
  On 𝒲_G∖F_G either ϱ < 3ε_2, hence ϑ_2 = 0, or v_G is outside (A∪B)+supp η, hence χ̃ = χ̃' = 0. In both cases x^{C*} = y^{C*} = 0.
  So 1_{𝒲_G}x^{C*} is supported in the compact set F_G inside the open set 𝒲_G, and it **is smooth**. The same holds for y^{C*}. U_G does not meet F, so Q_f^CH_f^C = 0 off F_0.

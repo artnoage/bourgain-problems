@@ -104,7 +104,7 @@ The sum over ≤ Cs^{-δ} elements a₀ and ≤ Cϖ^{-2ε₆} circles C⁰ is �
 *Claim A.* Let ν₁,ν₂ be measures on a fixed disc with ν_i(B(z,ρ)) ≤ C_νρ^δ. For all circles C,C′ of radius ≥ c₁ and 0<η ≤ 1, the set {(x,y)∈C×C′: |x−y| ≥ c₀, |cos(dir_C(x)+dir_{C′}(y)−2arg(x−y))| ≤ η} has (ν₁×ν₂)-measure ≤ Aη^{δ/5}, with A independent of C,C′.
 *Proof.* Fix x; g=g_{C′}(x), n=n_{C′}(x), w=1/(y−x). Then w lies on the normalised circle Ĉ: g|w|²+2Re(nw)+a_{C′}=0 of radius 1/|g|, and dir_Ĉ(w)=dir_{C′}(y)−2arg(y−x). So the condition fixes the direction of Ĉ at w up to O(η). Put κ₀=η^{4/5}. If |g| ≥ κ₀, y lies in two discs of size Cη/κ₀. If |g|<κ₀, then dir_Ĉ(w)=−dir_{C′}(x)+O(κ₀), so C and C′ cross near x at an angle ≥ 1, and by Lemma 7 x lies in two discs of radius Cκ₀^{1/4}. ∎
 
-*Model case.* If μ₁,μ₂ are δ-regular and carried by ≤ H circles each, and μ₂ has one-dimensional Fourier decay with exponent β along each of its circles, then ‖B‖ ≤ CH²T^{-c(β,δ₀)}: cut the circles into arcs of length T^{-2/5}; the pairs of arcs with |G| ≥ T^{-1/20} have a nondegenerate bilinear phase; the others have small Hilbert–Schmidt norm by Claim A. (Details in `SECOND_DERIVATION.md`.) So circles in any position are no obstruction.
+*Model case.* If μ₁,μ₂ are δ-regular and carried by ≤ H circles each, and μ₂ has one-dimensional Fourier decay with exponent β along each of its circles, then ‖B‖ ≤ CH²T^{-c(β,δ₀)}: cut the circles into arcs of length T^{-2/5}; the pairs of arcs with |G| ≥ T^{-1/20} have a nondegenerate bilinear phase; the others have small Hilbert–Schmidt norm by Claim A. (The details are not published.) So circles in any position are no obstruction.
 
 ## 5. Attempts to break Theorem 6
 
@@ -156,6 +156,6 @@ All exponents are positive. None tends to 0 along a family.
 ## 7. Scope and files
 
 Not audited: Theorems 1, 2, 4, 5, the upper bound in Theorem 3, Sections 9–12, questions of priority. The quoted theorems were compared with the sources, not re-proved.
-Files in this folder: `AUDIT.md`, `NOTES.md`, `SECOND_DERIVATION.md`, `check_exponents.py`, `check_alt.py`, `group_checks.py`, `lemma_checks.py`, `kernel_direction.py`, `crossfam.py`, `psnorm.py`, `norms.py`, `norms2.py`, `crossing.py` and their outputs (`*.out`).
+The programs `check_exponents.py`, `check_alt.py`, `group_checks.py`, `lemma_checks.py`, `kernel_direction.py`, `crossfam.py`, `psnorm.py`, `norms.py`, `norms2.py`, `crossing.py` are in the folder `checks`, where their names begin with `audit1-`. The outputs and the working notes are not published.
 
 Sources read: [HS] He, de Saxcé, arXiv:2204.11453v2, definition of NC and Theorem 2.1 with proof. [DZ] Dyatlov, Zahl, arXiv:1504.06589v3, Definition 1.1 with the following remark, Theorem 3 and Section 5.

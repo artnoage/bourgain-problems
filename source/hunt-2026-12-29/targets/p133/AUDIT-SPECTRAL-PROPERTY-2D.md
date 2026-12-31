@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the preceding version of `spectral-property-2d/SPECTRAL-PROPERTY-2D.md` together with a list of 24 corrections; the published version contains these corrections and the remarks of this report. The programs are unchanged. sha256 of the original report: 5917d0e13795a6e13ec8553991164e91a47f94e3b6a438359a91829899371d5a.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the preceding version of `spectral-property-2d/SPECTRAL-PROPERTY-2D.md` together with a list of 24 corrections; the published version contains these corrections and the remarks of this report. The programs are unchanged. `STABILITY-2D-v1.md` is the version before `NOTE-STABILITY-DIMENSION-2.md`. sha256 of the original report: 5917d0e13795a6e13ec8553991164e91a47f94e3b6a438359a91829899371d5a.*
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 

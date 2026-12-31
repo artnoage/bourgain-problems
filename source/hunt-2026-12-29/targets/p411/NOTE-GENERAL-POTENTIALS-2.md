@@ -242,10 +242,10 @@ So x₀ is 48-regular. Since l_j/l_{j+1} ≤ 2N^{−c₃/20} ≤ 2N^{−ϖ} and 
 
 Let ω ∈ Ω₀, U ∈ 𝒰_∞(C_int), W ∈ 𝒜(h₀), sup|U|+‖W‖_{h₀} ≤ 1, σ = min(c₃/30,σ₀). For M ≥ 1 consider the two statements
 
-**(7.1)_M** For all E ∈ 𝓔(ω), θ ∈ R², n ∈ Z² and e ∈ R² with ¼ ≤ max(|e₁|,|e₂|) ≤ 4:
+**(7.1)\_M** For all E ∈ 𝓔(ω), θ ∈ R², n ∈ Z² and e ∈ R² with ¼ ≤ max(|e₁|,|e₂|) ≤ 4:
   |{t ∈ [0,1] : n is not M-good for (H_{ω,θ+te,U,W},E)}| ≤ e^{−M^σ}.
 
-**(7.2)_M** For all E ∈ 𝓔(ω), θ ∈ R², x ∈ Z² and all integers L with M^{1/ε_a} ≤ L ≤ exp(M^σ/4):
+**(7.2)\_M** For all E ∈ 𝓔(ω), θ ∈ R², x ∈ Z² and all integers L with M^{1/ε_a} ≤ L ≤ exp(M^σ/4):
   #{n ∈ Q_L(x) : n is not fairly M-good for (H_{ω,θ,U,W},E)} ≤ L^{4/5}.
 
 **Lemma 7.1 (count at every phase).** There is ε_a ∈ (0,1/4], depending only on C_int, such that for M ≥ C(ω): (7.1)_M ⇒ (7.2)_M.

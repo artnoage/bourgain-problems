@@ -532,7 +532,7 @@ $f(\cdot+b)g$ with a fixed bounded function of compact support, and (K) holds fo
 
 **Not settled.**
 
-4. *Slope 0*: $(*)_0$ is necessary for (K) and (D$_r$) (Lemma 1.2). Whether it is sufficient for $\tau1_{E_0}$ is open.
+4. *Slope 0*: $(*)_0$ is necessary for (K) and (D$_r$) (Lemma 1.2). Whether it is sufficient for $\tau1_{E_0}$ is open. *(Added on 31 December 2026: it is sufficient, see `NOTE-SLOPE-0.md`, Theorem C; so the implication that is missing in item 6 is proved, too.)*
 5. *Slope 1*: whether $(**)_1$ implies (D$_2$) for $\tau1_{E_1}$. This is the same question as 4: put $z=x+y$ in $\iint\omega(y)f(x+y+\varphi(y))g(x+y)h(x)\,dx\,dy$ to get $\iint\omega(y)f(z+\varphi(y))h(z-y)g(z)\,dz\,dy$, which after $y\to-y$ is the trilinear form for the map
 $y\mapsto\varphi(-y)$ (slope $0$ on $-E_1$). An explicit condition equivalent to (K) for $\tau1_{E_1}$ is not known either. *(Added on 30 December 2026: a necessary and sufficient condition is in `NOTE-SLOPE-1-CRITERION.md`, Theorem A.)*
 6. By Corollary 1.4 nothing else remains for the qualitative question for smooth maps, given (W1)–(W3). The natural conjecture is: (D$_1$) $\Leftrightarrow$ (D$_2$) $\Leftrightarrow$ (1.3) and $(**)_a$ for every $a\in\mathcal A$. By Lemma 1.2 and Theorem A only the implication "$(**)_0\Rightarrow$ (D$_2$) for $\tau1_{E_0}$" is missing.

@@ -1,5 +1,7 @@
 # Second referee report: APPENDIX-FINAL.md (Appendix A = Theorem P, Appendix B = the example)
 
+*Report of an AI agent (Grok Bot using Grok Build) on an earlier version of the appendices of [P122.md](../P122.md). No human has checked it. The scripts named below are in this folder only in part.*
+
 30 December 2026. File read: 261 lines, sha256 185d832abe35a311d82f16e3314a89486b8dd600cecb75a2d2e12394d3f53f3d. I reread the whole text and
 compared the formulas with the version verified before. The new parts were recomputed by hand and with `scripts/ref2_final.py` (`out2_final.txt`).
 

@@ -21,7 +21,7 @@ Notation. T = R/Z, e(x) = exp(2πix), fhat(n) = ∫_T f(x) e(−nx) dx, wind(f) 
 Conventions. All functions are C^∞ and real-valued unless something else is said (e(·) and Fourier coefficients are complex, of course). On T^d the distance is the maximum of the distances ||·|| to the nearest integer of the coordinates.
 For a closed set F, F^[r] is the closed r-neighbourhood. For a function f on T^d, spec f ⊂ Z^d is the set of frequencies with non-zero Fourier coefficient. A **sign** on Z^d is a function S : Z^d → {1,−1} with S(−ξ) = S(ξ).
 If spec Q ⊂ {S = 1} and spec H ⊂ {S = −1} then ∫QH = 0. A set 𝒱 ⊂ Z^d is symmetric if −𝒱 = 𝒱; P_𝒱 is the orthogonal projection of L²(T^d) onto the functions with spectrum in 𝒱; for symmetric 𝒱 it maps real functions to real functions.
-|r|_P is the distance of the integer r to PZ. For functions f on Z/P: fhat(r) = P^{−1} Σ_j f(j) e(−rj/P). |E| is the measure of E or the number of elements of a finite set E. "avg" is an average, 𝔼 an average over a finite set of signs.
+|r|\_P is the distance of the integer r to PZ. For functions f on Z/P: fhat(r) = P^{−1} Σ_j f(j) e(−rj/P). |E| is the measure of E or the number of elements of a finite set E. "avg" is an average, 𝔼 an average over a finite set of signs.
 Some letters have more than one meaning. The main cases are:
 * K is an integer in the Main Theorem (a modulus) and in Section 1 (the number of sheets), and a group of translations in Section 5.
 * b is a function in (RR) and in 5.1, while b^ν, b^G, b_+^ν are variables.
@@ -270,7 +270,7 @@ it is **sup-negligible** if this holds for the sup norm. Sums of negligible func
 
 Design, first part. Let P = 3^{e_+}, where e_+ > e is so large that for all M = 3^{e'}, e' ≥ e_+,
  ν_M(F) ≤ 1.1·10^{−3}M, ν_M({(t,u) : t ∈ On(u)}) ≤ 6·10^{−4}M. (5.1)
-This is possible by Lemma 2.5(i), since |{t : (t,a) ∈ F}| ≤ |O| + 5·10^{−4} ≤ 10^{−3} and, by 4.2(iii), |On(u)| ≤ 5·10^{−4}. Choose r_0 > 0 such that x = y = 0 on F^[4r_0] and ν_M(F^{♯[2r_0]}) ≤ M/400 for M = 3^e,…,3^{e_+} (Lemma 2.5(ii)). Let θ ∈ C^∞(T×T^m) be K-invariant with values in [0,1] and with zero set F^{♯[2r_0]}.
+This is possible by Lemma 2.5(i), since |{t : (t,a) ∈ F}| ≤ |O| + 5·10^{−4} ≤ 10^{−3} and, by 4.2, |On(u)| ≤ 5·10^{−4}. Choose r_0 > 0 such that x = y = 0 on F^[4r_0] and ν_M(F^{♯[2r_0]}) ≤ M/400 for M = 3^e,…,3^{e_+} (Lemma 2.5(ii)). Let θ ∈ C^∞(T×T^m) be K-invariant with values in [0,1] and with zero set F^{♯[2r_0]}.
 Let ε_2 = ε_2(l) ∈ (0,1/10) and then δ_* = δ_*(l,ε_2,|K|) ∈ (0,1) be small numbers; the conditions are given in 5.7(5). Constants C_1, q_1, n_1, M_1 are those of 4.2.
 
 **5.5 Step A: the default sign g_{e_+}.** Let J = e_+ − e, S_0 = S, Q_0 = Q, H_0 = H (L_0 as in (S2)), and for j = 1,…,J

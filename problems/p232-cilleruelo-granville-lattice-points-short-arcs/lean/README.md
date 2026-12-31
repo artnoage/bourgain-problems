@@ -2,7 +2,7 @@
 
 **Claimed, audit pending.** Prepared by Vaios Laschos with AI assistance, including Codex. The local kernel checks below are separate from the collection’s review process.
 
-This project proves [Cilleruelo and Granville, *Close Lattice Points on Circles*, Conjecture 12.1](https://dms.umontreal.ca/~andrew/PDF/closelattice.pdf#page=25), listed as [P232 in the Bourgain collection](https://github.com/paatai/bourgain-problems/blob/main/problems/p232-cilleruelo-granville-lattice-points-short-arcs/problem.pdf).
+This project proves [Cilleruelo and Granville, *Close Lattice Points on Circles*, Conjecture 12.1](https://dms.umontreal.ca/~andrew/PDF/closelattice.pdf#page=25), listed as [P232 in the Bourgain collection](https://github.com/paatai/bourgain-problems/blob/c4f6e60357b905ad459018e6d157dfcfe8286719/problems/p232-cilleruelo-granville-lattice-points-short-arcs/problem.pdf).
 
 For every real ε > 0 there is a natural number B such that every closed arc of length at most $R^{1-\varepsilon}$ on the circle of radius R > 0 centered at the origin contains at most B integer lattice points.
 

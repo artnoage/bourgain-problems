@@ -2,7 +2,7 @@
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 
-# Audit of `edges/RESULT.md` (P183, input for the core theorem)
+# Audit of `NOTE-2-WINDOW-GAP.md` (P183, input for the core theorem)
 
 30 December 2026. Referee report written by an AI model (Claude Opus 5.6). No human has checked this report.
 

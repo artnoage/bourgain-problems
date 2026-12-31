@@ -937,7 +937,7 @@ These computations were made to test Theorem 1, Theorem 9 and the constants.
 
 ## 13. Files
 
-`cert/`: `CERT.md`, `certificate.json`, `verify_arb.py`, `verify_int.py` (Theorem 3(a)); `CERT_VORTEX.md`, `certificate_vortex.json`, `verify_vortex_arb.py`, `verify_vortex_int.py` (Theorem 3(b)); `CERT_d34.md`, `certificate_d34.json`, `verify_d34_arb.py`, `verify_d34_second.py`, `METHOD_d34_second.md` (Theorem 3(c)); the printed outputs; the reports of an internal referee with further programs in `cert/referee/` and `cert/referee_vortex/`. `num/`: `explicit_m.py` (Remark 3.2), `vortex2d.py`, `ring_d.py` (Section 12), `two_momenta_d4.py` (Remark A.1). `lit/`: literature reports L1, L2, L3. All programs are started without arguments, e.g. `python3 verify_int.py`; those with `arb` in the name need python-flint.
+`cert/`: `CERT.md`, `certificate.json`, `verify_arb.py`, `verify_int.py` (Theorem 3(a)); `CERT_VORTEX.md`, `certificate_vortex.json`, `verify_vortex_arb.py`, `verify_vortex_int.py` (Theorem 3(b)); `CERT_d34.md`, `certificate_d34.json`, `verify_d34_arb.py`, `verify_d34_second.py`, `METHOD_d34_second.md` (Theorem 3(c)); the printed outputs; the reports of an internal referee with further programs in `cert/referee/` and `cert/referee_vortex/`. The folders `num/` (`explicit_m.py` for Remark 3.2, `vortex2d.py` and `ring_d.py` for Section 12, `two_momenta_d4.py` for Remark A.1) and `lit/` (literature reports L1, L2, L3) are not published; no proof uses them, and the audit has its own programs for Remark 3.2 and Section 12 in `checks/audit/`. All programs are started without arguments, e.g. `python3 verify_int.py`; those with `arb` in the name need python-flint.
 
 ---
 

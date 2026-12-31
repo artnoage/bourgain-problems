@@ -1,4 +1,4 @@
-*Working note of 29 December 2026 (sha256 of the audited file: 257282131a6390e6aeb51eb83ffaeac206325472d5eccbf498bc85fcde82df7e; only names of files are changed here). It is replaced by the paper `papers/p183-lipschitz-density-of-states-anderson-bernoulli.pdf`, in which the corrections of the audits are made, above all a correction of the credits: the surplus argument of Section 5 is due to Paik and Shmalo and to Kittle and Kogler. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.*
+*Working note of 29 December 2026 (sha256 of the audited file: 257282131a6390e6aeb51eb83ffaeac206325472d5eccbf498bc85fcde82df7e; only names of files are changed here). It is replaced by the paper `papers/p183-lipschitz-density-of-states-anderson-bernoulli.pdf`, in which the corrections of the audits are made, above all a correction of the credits: the surplus argument of Section 5 is due to Paik and Shmalo and to Kittle and Kogler. The input (I1) to (I5), which the verdict below calls unaudited, was audited on 30 December 2026 (`AUDIT-2-WINDOW-GAP.md`). The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.*
 
 *Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
 
@@ -38,7 +38,7 @@ $`u(g)=2\log\|g\|\ge0`$ is the *depth* of g. If ‖g‖ > 1, x<sub>g</sub> is th
 \nu(J)=𝔼\,\nu(W_T^{-1}J),\qquad \nu(A_v^{-1}J)\le2\nu(J).\qquad(1.3)
 ```
 
-**1.3 Input.** From [Ed] (file `edges/RESULT.md`) I use exactly the following statements. There are absolute $`\lambda_0,c_0,m_0,C_0`$ such that for $`0<\lambda\le\lambda_0`$, $`|E|\le2+\lambda`$:
+**1.3 Input.** From [Ed] (file `NOTE-2-WINDOW-GAP.md`) I use exactly the following statements. There are absolute $`\lambda_0,c_0,m_0,C_0`$ such that for $`0<\lambda\le\lambda_0`$, $`|E|\le2+\lambda`$:
 
 - (I1) $`𝔼\|W_n\|^{-1}\le\exp(-\lambda^2\lfloor n/2\rfloor/10368)`$ for n ≥ 1. There is $`𝗀\in SL_2(ℝ)`$, $`\|𝗀\|\le2\Lambda^{1/3}`$, with $`\|𝗀A_\pm𝗀^{-1}\|\le1+C_0\lambda^{1/3}`$. The Lyapunov exponent $`L=\lim\frac1n𝔼\log\|W_n\|`$ satisfies $`\lambda^2/20736\le L\le C_0\lambda^{1/3}`$. [Ed, Theorem 1]
 - (I2) $`P(W_jx\in I)\le\Lambda^{131}|I|`$ for every x ∈ ℙ, every $`j\ge\Lambda^{1/3}`$ and every arc I with $`|I|\ge\exp(-\Lambda^{1/100})`$. [Ed, Theorem 2]
@@ -490,4 +490,4 @@ with one-sided derivatives at the ends. The right side is continuous.
 
 **New here, as far as I know.** Theorems 1–3. In the proof: the pathwise surplus argument (Lemma 5.2) in place of asymptotic entropy arguments; Lemma 4.1, which loses only the energy of ν at scales $`\ge e^{-j}`$; Proposition 1.2; the closed induction in Proposition 2.2.
 
-**Checks (not part of the proof).** `checks/check_formula.py`: (6.2) agrees with Sturm counting (ℓ = 2000, 4000 samples) up to 0.005 at four pairs (λ,E) with $`\lambda=0.2,0.3`$; this is the size of the boundary effect and the sampling error. (5.7) was tested on 20000 random pairs of matrices (largest ratio of the two sides without C: 2.9). Two other AI agents read Sections 1, 2, 6 and Sections 3–5 as referees, taking (I1)–(I5) as given. They found no error; their small corrections are included.
+**Checks (not part of the proof).** `checks/note1-check_formula.py`: (6.2) agrees with Sturm counting (ℓ = 2000, 4000 samples) up to 0.005 at four pairs (λ,E) with $`\lambda=0.2,0.3`$; this is the size of the boundary effect and the sampling error. (5.7) was tested on 20000 random pairs of matrices (largest ratio of the two sides without C: 2.9). Two other AI agents read Sections 1, 2, 6 and Sections 3–5 as referees, taking (I1)–(I5) as given. They found no error; their small corrections are included.

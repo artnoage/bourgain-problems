@@ -108,7 +108,7 @@ So C<sub>3</sub> = 14Ω+4a<sub>1</sub>R²+2 works. It depends on R, λ<sub>1</su
 
 No polar coordinates, no δ's, and no use of |χ| ≤ 3 for the free part. Fix the segment i, t<sub>0</sub> = iτ. Put w<sub>0</sub> = y, w<sub>p</sub> = v<sub>p</sub>; frozen frequencies ω̄<sub>0</sub> = ω<sub>i,0</sub>, ω̄<sub>p</sub> = ω<sub>i,p</sub>; ϑ<sub>0</sub> = θ<sub>i</sub>, ϑ<sub>p</sub> = θ<sub>i,p</sub>; B<sub>0</sub> = 1, B<sub>p</sub> = b<sub>i,p</sub>; W<sub>0</sub> = 1, W<sub>p</sub> = n<sub>p</sub><sup>2s</sup>. Then ℓ<sub>i</sub> = Σ<sub>q=0</sub><sup>k</sup>B<sub>q</sub> Im[e<sup>iϑ<sub>q</sub></sup>w<sub>q</sub>] and, with Δ<sub>q</sub>(t) = ω<sub>q</sub>(|w<sub>q</sub>(t)|)−ω̄<sub>q</sub> and the force κ<sub>q</sub> (= k<sub>0</sub>, h<sub>p</sub>),
 
-w<sub>q</sub>(t) = e<sup>-iω̄<sub>q</sub>(t−t<sub>0</sub>)</sup>w<sub>q</sub>(t<sub>0</sub>)+∫<sub>t<sub>0</sub></sub><sup>t</sup>e<sup>-iω̄<sub>q</sub>(t−t')</sup>[κ<sub>q</sub>−iΔ<sub>q</sub>w<sub>q</sub>](t')dt'.
+w<sub>q</sub>(t) = e<sup>-iω̄<sub>q</sub>(t−t<sub>0</sub>)</sup>w<sub>q</sub>(t<sub>0</sub>)+∫<sub>t<sub>0</sub></sub><sup>t</sup>e<sup>-iω̄<sub>q</sub>(t−t')</sup>\[κ<sub>q</sub>−iΔ<sub>q</sub>w<sub>q</sub>\](t')dt'.
 
 *Free part.* w<sub>q</sub>(t<sub>0</sub>) = ϱ̄<sub>q</sub>e<sup>-iᾱ<sub>q</sub></sup>, ϑ<sub>q</sub> = ᾱ<sub>q</sub>+ω̄<sub>q</sub>τ/2, so the free part of ℓ<sub>i</sub> is −ΣB<sub>q</sub>ϱ̄<sub>q</sub> sin(ω̄<sub>q</sub>(t−t<sub>i</sub>)) = −f<sub>i</sub>(t−t<sub>i</sub>).
 

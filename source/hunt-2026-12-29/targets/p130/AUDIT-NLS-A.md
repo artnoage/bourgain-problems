@@ -165,7 +165,7 @@ The verdict on Theorem 1 and its corollaries presupposes Theorem 2, which anothe
 
 ## 10. Postscript: comparison with the internal reports
 
-Sections 0–9 were finished, and a version of this file was hashed (sha256 `1542522d6da39e294e075f589aebac46aab7b749d90d8e091a518669a06097d3`, 30 December 2026, 09:56 UTC) before the author's working files and internal reports were opened. Afterwards I read `CORRECTIONS-B.md`, `B-REFEREE-2.md`, `B-REFEREE-3.md` (on an earlier draft) and `B-REFEREE-4.md` (on v1), and re-derived anything that I now quote below. The verdict of Section 0 is unchanged.
+Sections 0–9 were finished, and a version of this file was hashed (sha256 `1542522d6da39e294e075f589aebac46aab7b749d90d8e091a518669a06097d3`, 30 December 2026, 09:56 UTC) before the author's working files and internal reports were opened. Afterwards I read (these four files are not published) `CORRECTIONS-B.md`, `B-REFEREE-2.md`, `B-REFEREE-3.md` (on an earlier draft) and `B-REFEREE-4.md` (on v1), and re-derived anything that I now quote below. The verdict of Section 0 is unchanged.
 
 **Agreement.** The internal reports also find no error and no gap. They recheck the paper's own arithmetic in Steps 3 and 4 of Lemma 5.1 and confirm the thresholds $`M\ge80K+443`$ (nondiagonal monomials, Step 3) and $`M\ge20K+83`$ (diagonal monomials, Step 4; I had written the equivalent condition $`M-3\ge20(K+4)`$). Section 5 of this report reaches the very same two thresholds by a different, independent route (a one-stage normal form instead of the text's two-stage argument), which I consider good evidence that the estimate is right.
 

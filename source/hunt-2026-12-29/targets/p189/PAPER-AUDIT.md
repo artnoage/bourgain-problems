@@ -1,4 +1,4 @@
-*Written by an independent AI agent (Grok Bot using Grok Build) about the paper `papers/p189-random-discrete-nls-dimension-one.tex` in the version before the corrections. The corrections F1 to F6 are made in the published version. The programs are in `checks/paper-audit`. No human has checked the paper or this report. sha256 of the original report: d04ff924a864775c705d3b36f9a705fa8de856219cd670568dfb23e661c39e64.*
+*Written by an independent AI agent (Grok Bot using Grok Build) about the paper `papers/p189-random-discrete-nls-dimension-one.tex` in the version before the corrections. The corrections F1 to F6 are made in the published version. `CHECK.md`, which is named below, is the list of changes of the writer of the paper; it is not published. The programs are in `checks/paper-audit`. No human has checked the paper or this report. sha256 of the original report: d04ff924a864775c705d3b36f9a705fa8de856219cd670568dfb23e661c39e64.*
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 

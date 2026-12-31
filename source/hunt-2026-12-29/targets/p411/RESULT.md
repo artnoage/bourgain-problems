@@ -1,4 +1,4 @@
-*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). The two audits `AUDIT-1.md` (Sections 1 to 5) and `AUDIT-2.md` (Sections 5.1 and 6 to 9, the appendix, and the quoted result (Q5)) are about this text; the sha256 of the original file is 9e9cdf0ed423cca54ed65cf491a31edeadee7c93c20a589bbb9ac5d82544eeaf. The paper `papers/p411-two-weakly-interacting-quasiperiodic-particles.pdf` contains this proof with more details; extensions to general analytic potentials are in `NOTE-GENERAL-POTENTIALS-2.md`, `NOTE-ANY-ACCELERATION.md` and `NOTE-ONE-EXCEPTIONAL-ENERGY.md`, and the model with two different frequencies is treated in `NOTE-TWO-FREQUENCIES.md`. Only this heading and the list of corrections were added; the text from Section 0 on is unchanged. The proof is unrefereed and has not been checked by a human.*
+*Working note of 30 December 2026 by an AI agent (Grok Bot using Grok Build). The two audits `AUDIT-1.md` (Sections 1 to 5) and `AUDIT-2.md` (Sections 5.1 and 6 to 9, the appendix, and the quoted result (Q5)) are about this text; the sha256 of the original file is 9e9cdf0ed423cca54ed65cf491a31edeadee7c93c20a589bbb9ac5d82544eeaf. The paper `papers/p411-two-weakly-interacting-quasiperiodic-particles.pdf` contains this proof with more details; extensions to general analytic potentials are in `NOTE-GENERAL-POTENTIALS-2.md`, `NOTE-ANY-ACCELERATION.md` and `NOTE-ONE-EXCEPTIONAL-ENERGY.md`, localization at all energies for equal couplings and almost every pair of phases (item 2 under "Not settled" in Section 11) is proved in `NOTE-ALL-ENERGIES.md`, and the model with two different frequencies is treated in `NOTE-TWO-FREQUENCIES.md`. Only this heading and the list of corrections were added; the text from Section 0 on is unchanged. The proof is unrefereed and has not been checked by a human.*
 
 **Corrections after the audits.** Both audits find the theorem and its proof correct as stated. The following remarks improve the wording. None of them changes a statement or a constant of the proof, except that item 2 makes one sentence of Section 11 correct.
 
@@ -253,7 +253,7 @@ Only V on Q_M(x) matters. The following facts are immediate.
 
   |ψ_a(n)|+|φ_a(n)| ≤ Cκ^{−2}(1+|a|)^{2τ}e^{−γ₂|n−a|}.  (5.5)
 
-*Claim: for every t ∈ T′ there are |a|,|c| ≤ M/4 with |ℰ_a+ℰ′_c−E| < e^{−M^b/2}.* Suppose not. Let χ = 1_{[−M,M]} on Z, H′ = h_{λ₁}(x)⊗1+1⊗h_{λ₂}(y′), and
+*Claim: for every t ∈ T′ there are |a|,|c| ≤ M/4 with |ℰ_a+ℰ′\_c−E| < e^{−M^b/2}.* Suppose not. Let χ = 1_{[−M,M]} on Z, H′ = h_{λ₁}(x)⊗1+1⊗h_{λ₂}(y′), and
 
   g = Σ_{|a|,|c|≤M/4}ψ_a(0)φ_c(0)(ℰ_a+ℰ′_c−E)^{−1}(χψ_a)⊗(χφ_c), supp g ⊂ Q_M(0).
 
@@ -338,10 +338,10 @@ So x₀ is 48-regular. Since l_j/l_{j+1} ≤ 2N^{−c₃/20} ≤ 2N^{−ϖ} and 
 
 Fix C_int, ω ∈ DC_*, δ ∈ (0,1], U ∈ 𝒰(C_int) with sup|U| ≤ 1. Put σ = c₃/30 (< σ₀). For M ≥ 1 consider the two statements
 
-**(7.1)_M** For all E ∈ 𝓔_{δ/2}, θ ∈ R², n ∈ Z² and e ∈ R² with ¼ ≤ max(|e₁|,|e₂|) ≤ 4:
+**(7.1)\_M** For all E ∈ 𝓔_{δ/2}, θ ∈ R², n ∈ Z² and e ∈ R² with ¼ ≤ max(|e₁|,|e₂|) ≤ 4:
   |{t ∈ [0,1] : n is not M-good for (H_{ω,θ+te,U},E)}| ≤ e^{−M^σ}.
 
-**(7.2)_M** For all E ∈ 𝓔_{δ/2}, θ ∈ R², x ∈ Z² and M^{1/ε_a} ≤ L ≤ exp(M^σ/4):
+**(7.2)\_M** For all E ∈ 𝓔_{δ/2}, θ ∈ R², x ∈ Z² and M^{1/ε_a} ≤ L ≤ exp(M^σ/4):
   #{n ∈ Q_L(x) : n is not fairly M-good for (H_{ω,θ,U},E)} ≤ L^{4/5}.
 
 **Lemma 7.1 (count at every phase).** There is ε_a ∈ (0,1/4], depending only on C_int, such that for M ≥ C: (7.1)_M ⇒ (7.2)_M.

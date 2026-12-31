@@ -212,7 +212,7 @@ The works listed as "related recent work" in line 438 exist and have the describ
 - *Control, d=2.* The same construction with two orthogonal great circles in S², ϵ=0.1: the norm falls from 0.4976 to 0.1752 (T=2¹²), with local exponents 0.24–0.27 for T ≥ 2¹⁰, larger than δ_G−δ′=0.19. So this obstruction is absent for d=2, in accordance with line 409.
 - *Scripts of RESULT*: `check_identities`, `delta_free_product`, `theorem1_test`, `norm_test` rerun; outputs reproduced exactly, in agreement with Section 12.
 
-My scripts and outputs: `capgroup.py`, `t1_delta.py/.out`, `t5_linked.py/.out`. All steps: `NOTES.md`.
+My scripts `capgroup.py`, `t1_delta.py` and `t5_linked.py` are in the folder `checks`, where their names begin with `audit2-`. The outputs and the working notes are not published.
 
 ## 10. Outside my part, and not checked
 

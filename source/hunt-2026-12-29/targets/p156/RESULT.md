@@ -540,7 +540,7 @@ New, to my knowledge: (i) the bound $N^{\varepsilon}$ for the number of bad bloc
 
 A search on 30 December 2026 (arXiv and general web search) gave no result with an exponent larger than those in [1] for this model.
 
-### 11.4 Numerical tests (not part of the proof)
+### 11.4 Numerical tests (not part of the proof; the programs named here are not published)
 
 * `num/curve_second_order.py` ($v=\cos$, $\omega$ the golden mean, $\lambda=15,30,60,120$, blocks of length 7 and 9): for the exact zero $X$ of $\det(H_{\Lambda'}(\cdot,y)-\lambda e)$ near $\zeta$ the difference between $\lambda^2(v(X)-e)$ and $R_\chi(\zeta,Y)$ in (7.6) scales like $\lambda^{-2}$. The oscillation in $Y$ of $\arctan$ of the function (0.1), minimized over $x_*$, is between $0.46$ and $0.79$ for seven values of $\omega\ne0$ (from $\omega=\frac12$ to $\omega=0.01$) and $4\cdot10^{-10}$ for $\omega=0$, $x_*=\frac14$, in agreement with Proposition G.
 * `num/visits.py`: the number of visits of an orbit $0\le j\le N$ ($N=50,100,200,400$; four values of $\omega$; start points chosen such that two visits are forced) to the $\delta$-neighbourhood of the second order curve $v(x)-e=\lambda^{-2}R(x_*,y)$ was at most $4,3,2$ for $\delta=N^{-2},N^{-2.5},N^{-3}$. For comparison, an algebraic curve (a parabola fitted to the orbit) gets up to $20$ visits. So the counting statement is far from sharp, and algebraic curves are indeed the obstruction.

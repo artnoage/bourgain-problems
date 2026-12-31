@@ -44,7 +44,7 @@ No assumption is made on Zariski density, on the dimension δ of Λ or on round 
 
 ‖1_{𝒳_h(W,ν,α)}B_χ(h)1_{𝒳_h(W,ν,α)}‖_{L²→L²} ≤ Ch^{c₀}, 0<h<1, B_χ(h)f(x)=(2πh)^{-d/2}∫|x−y|^{2i/h}χ(x,y)f(y)dy,
 
-*with an absolute constant c₀>0 (c₀=10^{-9} there) and C depending on Γ,𝓜,W,ν,α,χ.* (Version 3 of that text, RESULT-v3.md, has the same statement with a shorter proof and c₀=10^{-4}.) No maximality of the members of 𝓜 is assumed.
+*with an absolute constant c₀>0 (c₀=10^{-9} there) and C depending on Γ,𝓜,W,ν,α,χ.* (Section 9 of the paper named above contains this theorem for the family of the maximal spheres, with a shorter proof and the exponent 1/7200.) No maximality of the members of 𝓜 is assumed.
 
 **Reductions.** (1) If Γ is elementary, Λ is empty or consists of two points, |Λ(C₁h^ρ)| ≤ Ch^{ρd}, and the Hilbert–Schmidt norm of the operator in (QA) is ≤Ch^{ρd−d/2}; so Theorem A is trivial (and in Theorem B the standard gap is d/2, since δ=0). From now on Γ is non-elementary. (2) *Theorem A implies Theorem B.* If Γ preserves the orientation, this is (QA), with half of the exponent of Theorem A as β; note that Λ≠S^d because M has infinite volume [if Λ=S^d, then hull(Λ)=H^{d+1} and M is compact by (QC)]. In general let Γ⁺⊂Γ be the subgroup of the orientation-preserving elements. The resolvent of M is the restriction of the resolvent of Γ⁺\H^{d+1} to functions that are invariant under Γ/Γ⁺, so Theorem B for Γ⁺ implies Theorem B for Γ.
 

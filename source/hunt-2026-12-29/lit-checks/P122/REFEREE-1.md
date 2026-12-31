@@ -1,5 +1,7 @@
 # Referee report on THEOREM-P.md ("Theorem P", Sections 0-8)
 
+*Report of an AI agent (Grok Bot using Grok Build) on an earlier version of the appendices of [P122.md](../P122.md). No human has checked it. The scripts named below are in this folder only in part.*
+
 30 December 2026. Text refereed: THEOREM-P.md, 205 lines, sha256 a63ff94cc1a19eb4e93a64fca5df585f8a760c733ffc627b2de2552e2591c037.
 "l." = line number of that file. The author's own checks were not opened. Every step was recomputed by hand; all identities and exponents were
 also recomputed by my own scripts (folder `scripts/`, outputs `scripts/out_*.txt`, see the end of this report).

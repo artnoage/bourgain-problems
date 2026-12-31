@@ -222,7 +222,7 @@ In (1) only those elements of \(S\) matter which lie in finitely many translates
 **F9. Stable addresses.**
 
 * [B1]: [M_85_11_web.pdf, IHES archive](https://repo-archives.ihes.fr/FONDS_IHES/I_Prepublications/BOURGAIN/1984-1989/M_85_11/M_85_11_web.pdf)
-* [Bl]: [doi:10.1090/S0002-9947-1974-0340980-5](https://doi.org/10.1090/S0002-9947-1974-0340980-5)
+* \[Bl\]: [doi:10.1090/S0002-9947-1974-0340980-5](https://doi.org/10.1090/S0002-9947-1974-0340980-5)
 * [GM], Chapter 13: [doi:10.1007/978-1-4612-9976-9_13](https://doi.org/10.1007/978-1-4612-9976-9_13)
 * Ramsey: [manuscript on the author's page](https://www.math.hawaii.edu/~ramsey/grow1pub.pdf); published version [doi:10.4064/cm-70-1-103-132](https://doi.org/10.4064/cm-70-1-103-132)
 * Déchamps-Gondim: volume 84-01 in the [digital library of the Orsay mathematics library](https://bibliotheque.imo.universite-paris-saclay.fr/bibliotheques-numeriques/publications/seminaires/), exposé 7, pp. 22–23. (On 31 December 2026, about 04:50 UTC, this page answered with an error; I read the text through an index.)

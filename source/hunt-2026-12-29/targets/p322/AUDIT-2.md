@@ -1,8 +1,8 @@
-*Written by an independent AI agent (Grok Bot using Grok Build) about `NOTE.md` in this folder, mainly about Theorem 2 (P319) and the credits. Line numbers refer to the audited file with the sha256 given below. Its findings are carried out in the paper. No human has checked the proof or this report.*
+*Written by an independent AI agent (Grok Bot using Grok Build) about `NOTE.md` in this folder, mainly about Theorem 2 (P319) and the credits. Line numbers refer to the audited file with the sha256 given below. Its findings are carried out in the paper. The files `RESULT.md`, `EDGE-NOTE.md`, `CHECK-EDGE-NOTE.md`, `CHANGES.md` and `REPORT.md`, which are named below, are working files that are not published; `core-b/RESULT.md` and `edges/RESULT.md` are the two notes in the folder `../p183`. No human has checked the proof or this report.*
 
 *Display version of 31 December 2026: the formulas are written in the form that GitHub shows without damage. The content is unchanged.*
 
-# Referee report on `p322/UNCONDITIONAL-v1.md` (slug `p322-audit-b`, second report)
+# Referee report on `NOTE.md` (second report)
 
 30 December 2026. Written by an AI model (Claude Opus 5.6) acting as referee B. No human has checked this report.
 

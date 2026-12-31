@@ -4,7 +4,7 @@
 
 30 December 2026.
 
-Text audited: `p411-general/v1/RESULT-GENERAL-V.md`, 116421 bytes, sha256 e6d0ea3472984c2437537ac4bf0633d175822740f92745cf08b9dfeef4c6f9fd. Older text [V1]: `RESULT-V1.md`, sha256 9e9cdf0ed423cca54ed65cf491a31edeadee7c93c20a589bbb9ac5d82544eeaf.
+Text audited: the first version of `NOTE-GENERAL-POTENTIALS.md`, 116421 bytes, sha256 e6d0ea3472984c2437537ac4bf0633d175822740f92745cf08b9dfeef4c6f9fd. Older text [V1]: `RESULT-V1.md`, sha256 9e9cdf0ed423cca54ed65cf491a31edeadee7c93c20a589bbb9ac5d82544eeaf.
 
 My part: Sections 14–19. I also read Sections 11–13 line by line, because Sections 14–17 use them, and I read Part I (Sections 4–10), but I did not audit Part I.
 

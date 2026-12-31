@@ -60,6 +60,8 @@ These are independent questions, so we state them separately.
 
 Neither source is refereed. We therefore did not propose P406 as an open problem. We suggest labelling it "possibly resolved, pending verification".
 
+(Added on 31 December 2026 by the maintainers: both proofs and the deduction have since been checked by AI agents of this project, and the collection lists P406 as solved, claimed. See [the check](../source/hunt-2026-12-29/lit-checks/P406.md); the sheet was removed.)
+
 ## P407: the regime η < 1/K
 
 **Source.** Bourgain–Watt II v1, [§3, p. 4](https://arxiv.org/abs/1709.04340v1): "If η < 1/K, one expects clearly better bounds for (3.2) … This is why we did not pursue this direction here".

@@ -125,7 +125,7 @@ The remark is correct. The referee recommends naming the places in two other pap
   * C¹ norms are taken with left-invariant fields, so the coordinates (p,n) → zpn cost the same constant for every z.
 * Counting (10.14): each interval I_γ has δ-leaf measure at least C^{-1}e^{−δt}, all of them lie in {|s| ≤ 5s_0}, and a point lies in at most C_K of them. So the number of γ is at most Ce^{δt}, for all t ≥ 0 and all translates.
 * Step 2 uses (10.4) with exponents (δ,1) and (δ,δ); the factor e^{δv} is the same in both. The masses agree: m^BMS(Ψ′) = m^BR(Ψ) and m^BMS(Φ′) = m^{BR_*}(Φ).
-* There are at most J²q⁶ pairs of boxes. Theorem 1 follows with η = min(η_*, 1) and exponent C_* + 6.
+* There are at most J²q⁶ pairs of boxes. Theorem 1 follows with η = min(η_\*, 1) and exponent C_\* + 6.
 
 ### 3.2 Functions that are odd under −e: covered
 
@@ -166,7 +166,7 @@ T_μ consists of right translations, so every eigenspace of T_μ*T_μ on E_q^q i
 ### 3.7 The range |b| > 1 (Section 3): correct
 
 * Theorem B is quoted as in [OW16, Theorem 3.3]. It holds for every normal subgroup of finite index, with constants and operators that do not depend on the subgroup.
-* In Lemma 4 the cone condition holds with h_0 = 2‖H‖_{D,b}, because Lip_D(H) ≤ (1+|b|)‖H‖_{D,b} ≤ |b|h_0. Induction gives (1−ε′)^{j/2}. The exponents that are not multiples of N cost a constant.
+* In Lemma 4 the cone condition holds with h_0 = 2‖H‖\_{D,b}, because Lip_D(H) ≤ (1+|b|)‖H‖\_{D,b} ≤ |b|h_0. Induction gives (1−ε′)^{j/2}. The exponents that are not multiples of N cost a constant.
 * I also read the proof of [OW16, Theorem 3.3]. Its constants work for all |b| > 1.
 * The proof of [OW16, Lemma 3.19] does need the detail that the paper adds: the index i must be the same on the whole set. The remark in the paper settles this completely. I re-derived the equivalence of the two inequalities and the condition μ(K+1) ≤ 1 − cos θ. For this step Stoyanov's paper only refers to earlier papers (end of the proof of Lemma 5.10), so the remark is useful.
 
@@ -179,7 +179,7 @@ T_μ consists of right translations, so every eigenspace of T_μ*T_μ on E_q^q i
 | M1 | Lemma 4 from [OW16, Theorem 3.3] alone; remark on Lemma 3.19 | See 3.7 | OK |
 | M2 | (2.9) only for points of the core | x and u lie on one leaf of N^-, and so do P(x) and P(u). All displacements are small, so a_{τ(u)−τ(x)} lies in N^- and τ(u) = τ(x). The core has full measure, and (9.1), (9.2) and (9.11) use nothing else | OK |
 | M3 | Injectivity radius with −e; all powers Tr^m, m ≥ m_0, positive; ρ_1 < 1 | See 3.2. If Tr^{m_0} is positive, then Tr has no zero row, so all later powers are positive. ρ_1 < 1 is Lemma 3.2 in Stoyanov's paper | OK |
-| M4 | Complex functions; comparison of norms | All formulas are bilinear. d ≤ D and max(1,\|b\|) ≤ 1+\|b\| give ‖H‖_{D,b} ≤ ‖H‖_{1,b} | OK |
+| M4 | Complex functions; comparison of norms | All formulas are bilinear. d ≤ D and max(1,\|b\|) ≤ 1+\|b\| give ‖H‖\_{D,b} ≤ ‖H‖\_{1,b} | OK |
 | M5 | Normalisation of the densities | A factor κ changes m^BR and m^{BR_*} by κ and m^BMS by κ². The main term in Theorem 1 does not change | OK |
 | M6 | (9.3) as definition of ν_u for all u | It agrees with the conditional measures for almost all u. The denominators are bounded below, because y^- runs through a neighbourhood of z_i^- in the limit set. This gives (9.4) | OK |
 | M7 | Multiplicity for K_2 and K_3; leaf integrals of \|Ψ′\|; derivatives of Ξ | See 3.1. Ξ is Γ-invariant and positive on ΓQ, so the bounds follow by compactness | OK |

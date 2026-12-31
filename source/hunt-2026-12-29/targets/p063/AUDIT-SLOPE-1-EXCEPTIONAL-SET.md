@@ -63,7 +63,7 @@ The text uses the right version later: Lemma 9 assumes (R2).
 **F3 (minor; the origin of an input is not stated). L. 302, and through it Corollary 4 and L. 381; also L. 96.** Lemma 9(b) quotes S1, Corollary E.1. That corollary rests on v1, Corollary 1.4, and so on (W1) and (W2) of v1, which are results of Wang's unrefereed preprint 2612.09441. (The audit of S1, F7, says that both can be replaced by results of this collection.) L. 3 says that v1 and S1 are quoted where the results are applied to smooth maps, and L. 96 names (W1). But the text never says that these inputs come from Wang's preprint, and Section 8, which lists what is due to him, does not mention them. The logical position is good and worth stating:
 
 * The negative statements (α_− and Theorem 5: "τ does not have (K)") need only Lemma 1(iii): if τ had (K), then so would 1_{E'}. No result of Wang is used.
-* (∗)_1 and (X) are also proved without Wang.
+* (∗)\_1 and (X) are also proved without Wang.
 * The positive statement "α_+ has (K)" for smooth τ and the first sentence of L. 96 need (W1), for the part of τ off E_1. The application in L. 381 needs (W1) for "if" and (W2) for the necessity of (X).
 
 *Suggested text, after the proof of Lemma 9:* "Corollary E.1 of S1 uses (W1) and (W2) of v1, which are taken from Wang's preprint (see the audit of S1, F7, for proofs that do not use it). The implication '(K) for τ ⇒ (K)_{E∩{τ≠0}}', and so the failure of (K) for α_− and in Theorem 5, needs only Lemma 1(iii)." *And in Section 8, in the paragraph on Wang:* "The condition (X) and the facts (W1), (W2) of v1, which are used here through S1, Corollary E.1, are due to him."
@@ -76,7 +76,7 @@ The text uses the right version later: Lemma 9 assumes (R2).
 * **I4. L. 68, 377: "a criterion in terms of α alone".** (1.7) also contains the numbers p_l, q_l of the representation of β. "In terms of α and the numbers p_l, q_l" is exact.
 * **I5. L. 381.** The statement is right. A reader may want two half-sentences. A translation in y and an additive constant in β only translate h and f, so N_l and (K) do not change. The sets P_j need not be disjoint, by Lemma 1(iii), (iv). "(1.6) holds for every P_j" means: for the translate of P_j into [0,1) and the function of class S that belongs to it.
 * **I6. L. 70–80.** (P1) and (P2) together force p_l → ∞, so the arcs in (1.7) become short by themselves. (The mean over j mod p_l of the differences in (P1), with j = 0 included, is 0, and the term j = 0 is σ_l(k)². So η_l ≥ σ_l(k)²/(p_l−1).) This could be said.
-* **I7. L. 199.** ‖R_j‖_{L²(ν)} ≤ 2π²j²‖ζ‖²_{L⁴(ν)} is true, since R_j is R_j' minus its mean. The text has 4π², which is fine. Also |Δ| ≤ 3.
+* **I7. L. 199.** ‖R_j‖\_{L²(ν)} ≤ 2π²j²‖ζ‖²_{L⁴(ν)} is true, since R_j is R_j' minus its mean. The text has 4π², which is fine. Also |Δ| ≤ 3.
 
 ## 4. What I checked, by groups of questions
 
@@ -105,16 +105,16 @@ Theorem 3: two arcs of the form ≤ 1/p_l cover one of the form ≤ 2/p_l, so (1
 **(h) Lemma 2.** The Fourier coefficients of v ↦ e(tv/p) and the bound C log p are right. The Gauss sums have modulus p^{−1/2} for b ≠ b' and the mean is 0 for b = b' ≠ 0. (P2): σ² = 1−1/p ≥ 2/3. (N): the range |t| ≤ 1/2 uses Var(V/p) ≥ c > 0 for all odd p. The range 1/2 ≤ |t| ≤ p/2 uses |ĉ_0| ≤ 2/3 for large p, and continuity without zeros for the finitely many other primes. All odd primes are covered, 3 and 5 included.
 
 **(i) Lemma 9, Corollary 4.** The removed measure is at most 1/2, and E is flat for β as claimed. I read v1, Section 3.1, again: the paragraphs "Extension", "Slopes" and "(1.3) holds" use only that E is compact, that E has no isolated points, and that β is flat on E. (R2) for both maps is right.
-α_−: the relations from v1, (3.1) and (3.2), give (S3) with C_0 = 6 and (R1). q_lβ_{l−1} ∈ ℤ, and the supremum in (1.7) is |E'| for every l. (∗)_1 is proved in v1, Section 3.2.
-α_+: (5.1) gives (S1), (S3), (R1), and q_{l+1}β_l ≡ v_l/p_l mod 1. An arc of length < 2/p_l contains at most two of the points v/p_l, each of mass ≤ 2/p_l. (∗)_1 follows from (K).
-The primes and the patterns "squares mod p_l" are the same for both maps. The numbers q_l, r_l differ, and the text says so. The condition p_l ≥ 16^l is used only in v1, (3.3), for (∗)_1 of α_−.
+α_−: the relations from v1, (3.1) and (3.2), give (S3) with C_0 = 6 and (R1). q_lβ_{l−1} ∈ ℤ, and the supremum in (1.7) is |E'| for every l. (∗)\_1 is proved in v1, Section 3.2.
+α_+: (5.1) gives (S1), (S3), (R1), and q_{l+1}β_l ≡ v_l/p_l mod 1. An arc of length < 2/p_l contains at most two of the points v/p_l, each of mass ≤ 2/p_l. (∗)\_1 follows from (K).
+The primes and the patterns "squares mod p_l" are the same for both maps. The numbers q_l, r_l differ, and the text says so. The condition p_l ≥ 16^l is used only in v1, (3.3), for (∗)\_1 of α_−.
 Remark L. 320: the example of the S1 audit, Section 7, "has had no audit of its own". So I re-derived its Steps 1 and 2. They are right: the square of the form is at most (5/8)^{l−1}+3(5/8)^{l−1}. With the extra condition (S2) the example is of class S with (N); (S3) follows from its condition 1 and m_l = 4^ln_{l−1}. γ_{l,k} = (e(kb_l)−1)r_l/2, so N_l ≤ θ_l and (1.6) holds.
 
 **(j) Theorem 5.** (6.1) can be satisfied step by step and gives (S1), (S3), (R1). (6.2) holds because φ_i, i < l, is constant on full periods of φ_l. (R2) needs Σ1/p_l = ∞.
-Section 6.1: σ_l² ≤ 4/p_l. A window [N,Ψ(N)] that starts in B_l ends before 2^{l+2}n_{l+1}, by q_{l+1} ≥ Ψ(2^{l+1}n_l). For (∗)_1 the δ-windows are right, also for m < 0. The bound is uniform in λ, first for fixed δ, then δ → 0.
-Section 6.2: 2Q_l | Q_{l'} for l' > l makes k/Q_l an integer for l ≤ l_1, and gives 1/2+ℤ+[0,4^{−l}] for l_1 < l ≤ l_2. c ∈ (0,e^{−2}], since p_l ≥ 4 there. The representation of z ∈ S is unique, because 2^l/Q_l ≤ min(1/q_l,1/Q_{l−1}). The three losses in (6.4) are β_{l_1}/2 ≤ 1/8, 2^{−l_1} and 4^{−l_2}. (6.5) holds with |q_lz|_𝕋 ≤ 3·4^{−l}. The main term is ∫_{E'}(1−cρ)O ≥ (1−e^{−2})(7/8−o(1))|E'|, and (1−e^{−2})·7/8 = 0.756… > 1/2. h has mean 0 over its short period, so it tends weakly to 0, and P_N is compact on L²[−1,2]. The contradiction is complete. It works for every E' ⊂ [0,1) of positive measure.
+Section 6.1: σ_l² ≤ 4/p_l. A window [N,Ψ(N)] that starts in B_l ends before 2^{l+2}n_{l+1}, by q_{l+1} ≥ Ψ(2^{l+1}n_l). For (∗)\_1 the δ-windows are right, also for m < 0. The bound is uniform in λ, first for fixed δ, then δ → 0.
+Section 6.2: 2Q_l | Q_{l'} for l' > l makes k/Q_l an integer for l ≤ l_1, and gives 1/2+ℤ+[0,4^{−l}] for l_1 < l ≤ l_2. c ∈ (0,e^{−2}], since p_l ≥ 4 there. The representation of z ∈ S is unique, because 2^l/Q_l ≤ min(1/q_l,1/Q_{l−1}). The three losses in (6.4) are β_{l_1}/2 ≤ 1/8, 2^{−l_1} and 4^{−l_2}. (6.5) holds with |q_lz|\_𝕋 ≤ 3·4^{−l}. The main term is ∫\_{E'}(1−cρ)O ≥ (1−e^{−2})(7/8−o(1))|E'|, and (1−e^{−2})·7/8 = 0.756… > 1/2. h has mean 0 over its short period, so it tends weakly to 0, and P_N is compact on L²[−1,2]. The contradiction is complete. It works for every E' ⊂ [0,1) of positive measure.
 
-**(k) Sections 7, 8.** I found no false sentence. The text says clearly that (K)_{E_s} is open for arbitrary smooth maps, and that Bourgain's question in its literal form is not completely answered. The condition in the "Question" is necessary, since h_{k,N} has norm ≤ |E|^{1/2} and frequencies |ξ| ≥ N. The sentence that such test functions detect all known failures is marked as "not a claim". I checked it for class P and for Section 6.2: 1_Ee(kβ) is 1_E·(constant) plus 1_EΓ(q_l·), respectively 1_E(ρ−c), up to o(1), and the part of the first term with frequencies |ξ| ≥ N tends to 0 as N → ∞. If g is localised to [0,δ) with a small fixed δ, then 1_E(y−z) can be replaced by 1_E(y), and the lower bounds of the text survive with constants that depend on δ and E, but not on the scale.
+**(k) Sections 7, 8.** I found no false sentence. The text says clearly that (K)\_{E_s} is open for arbitrary smooth maps, and that Bourgain's question in its literal form is not completely answered. The condition in the "Question" is necessary, since h_{k,N} has norm ≤ |E|^{1/2} and frequencies |ξ| ≥ N. The sentence that such test functions detect all known failures is marked as "not a claim". I checked it for class P and for Section 6.2: 1_Ee(kβ) is 1_E·(constant) plus 1_EΓ(q_l·), respectively 1_E(ρ−c), up to o(1), and the part of the first term with frequencies |ξ| ≥ N tends to 0 as N → ∞. If g is localised to [0,δ) with a small fixed δ, then 1_E(y−z) can be replaced by 1_E(y), and the lower bounds of the text survive with constants that depend on δ and E, but not on the scale.
 The description of what is open agrees with Bourgain's remark (2) as it is quoted on the sheet of Problem P063 ("decide when the compactness property … holds").
 Section 8 against Wang's version 2: I read the TeX source of Hexagon 2612.09441v2, 30 December 2026, completely. The numbers of the statements (Theorem 1.2, Propositions 7.4 and 7.5), the quoted sentence, the description of the finite moment F_1(n,H_R), the Rajchman images of the slope-one pair, and the bounded overlap of frequency windows are reported correctly. The credit is fair, apart from F3.
 
@@ -138,7 +138,7 @@ So f(z+β(y)) can be replaced by (𝓜_{>l}f)(z+β_l(y)). The term with 𝓜_{>l
 |∬wΔ_l g h_l| ≤ √3‖g‖‖h_l‖{ρ(‖𝓜_{>l}f‖²−‖𝓜_{>l−1}f‖²)^{1/2} + C(1+C')2^{−l/2}‖w‖‖f‖}.
 
 *Proof.* Split f = Σf_a into windows [aW_l,(a+1)W_l), k_a = aW_l, f_a = e(k_a·)f_a°. On the window of f_a the multiplier μ_{>l} differs from μ_{>l}(k_a) by at most CW_lΣ_{i>l}ω_i ≤ C2^{−l}. A shift of f_a° by φ_l(y) costs at most CW_lω_l ≤ C2^{−l}. The same holds for μ_{>l−1}. As k_aβ_{l−1}(y) ∈ ℤ, for every y
-Δ_l[f_a](y,z) = e(k_az)μ_{>l}(k_a)γ_{l,k_a}(y)f_a°(z+β_{l−1}(y)) + (error of L²(dz) norm ≤ C2^{−l}‖f_a‖).
+Δ_l\[f_a\](y,z) = e(k_az)μ_{>l}(k_a)γ_{l,k_a}(y)f_a°(z+β_{l−1}(y)) + (error of L²(dz) norm ≤ C2^{−l}‖f_a‖).
 For fixed a only the part g_a of g with frequencies in −((a−1)W_l,(a+2)W_l) enters, and Σ‖g_a‖² ≤ 3‖g‖². So the left side is at most
 Σ_a(|μ_{>l}(k_a)|N_l(k_a;w)+C2^{−l}‖w‖)‖f_a‖‖g_a‖‖h_l‖ ≤ √3‖g‖‖h_l‖{ρ(Σ_a|μ_{>l}(k_a)|²σ_l(k_a)²‖f_a‖²)^{1/2}+(C+C')2^{−l/2}‖w‖‖f‖}.
 Finally Σ_a|μ_{>l}(k_a)|²σ_l(k_a)²‖f_a‖² = Σ_a(|μ_{>l}(k_a)|²−|μ_{>l−1}(k_a)|²)‖f_a‖² = ‖𝓜_{>l}f‖²−‖𝓜_{>l−1}f‖²+O(2^{−l})‖f‖². ∎
@@ -151,7 +151,7 @@ This proof uses the windows of f only for one scale at a time. So the point "k d
 
 ### 5.2 Failure of (K) in Section 6.2 without a test function h
 
-Let (K)_{E'} hold. For n = l_1 → ∞ take the k, ρ, c, S, D of Section 6.2, written k_n, ρ_n, c_n, S_n, D_n, and let T_n = T_{1_{E'}}(e(k_n·)D_n, e(−k_n·)D_n). Then
+Let (K)\_{E'} hold. For n = l_1 → ∞ take the k, ρ, c, S, D of Section 6.2, written k_n, ρ_n, c_n, S_n, D_n, and let T_n = T_{1_{E'}}(e(k_n·)D_n, e(−k_n·)D_n). Then
 T_n(x) = ∫_{E'}e(k_nβ(y))D_n(x+y+β(y))D_n(x+y)dy, supported in [−1,2].
 By (6.3) we may replace e(k_nβ(y)) by ρ_n(y). By (6.5), used with z = x+y ∈ S_n, we may replace ρ_n(y) by ρ_n(y−z) = ρ_n(−x). Both errors are O(4^{−n}) in L¹(dx). So
 T_n(x) = ρ_n(−x)P_n(x)+o(1) in L¹, P_n(x) = ∫_{E'}D_n(x+y+β(y))D_n(x+y)dy ≥ 0, ∫P_n = ∫_{E'}O_n(y)dy ≥ (7/8−o(1))|E'|.

@@ -1,4 +1,4 @@
-*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only two statements on the Fourier decay of Patterson-Sullivan measures and the open literature. Claim A: for each dimension at most 1 the rate of decay has no lower bound that depends only on the dimension. Claim B: for dimension greater than 1 it has one. It is an independent second proof of the theorems on Fourier decay of `papers/p402-uniform-fractal-uncertainty-kleinian-groups.pdf`, with better exponents. The coordinating AI agent read it line by line and found no gap. No human has checked it. sha256 of the original file: e53ff1b576440d4b7842c87db948d34527e5eecfaa4000113916215449d4437e; only the line under the title is changed here.*
+*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build) that was given only two statements on the Fourier decay of Patterson-Sullivan measures and the open literature. Claim A: for each dimension at most 1 the rate of decay has no lower bound that depends only on the dimension. Claim B: for dimension greater than 1 it has one. It is an independent second proof of Theorem 4(a) for d = 2 and of Corollary 2 of `papers/p402-uniform-fractal-uncertainty-kleinian-groups.pdf`, with explicit exponents for dimension greater than 1; Theorem 4 below is a weaker form of Theorem 2 there. The coordinating AI agent read it line by line and found no gap. No human has checked it. sha256 of the original file: e53ff1b576440d4b7842c87db948d34527e5eecfaa4000113916215449d4437e; only the line under the title is changed here.*
 
 *Display version of 31 December 2026: simple formulas are written as plain text, because GitHub renders only a limited number of formulas per page. The content is unchanged.*
 
@@ -329,7 +329,7 @@ Both exponents of T are equal to $`-\dfrac{\delta(\delta-1)}{(1+\delta)(4-\delta
 *Remarks.* 1. Every constant C may depend on Γ; all exponents depend only on δ. 2. No attempt was made to optimise the exponent. 3. A second,
 independent proof, which avoids oscillatory integrals (it shows that the products $`\gamma_x'(\gamma_{x'}y)\gamma_{x'}'(y)`$ are spread out like a δ-dimensional
 set, and then uses that the Fourier transform of a multiplicative convolution of two measures of dimension δ > 1 on ℂ decays), gives the exponent
-$`(\delta-1)/(\delta+7)`$; it is in the separate file SECOND_PROOF_CLAIM_B.md and is not needed here.
+$`(\delta-1)/(\delta+7)`$; it is in the separate file `SECOND-PROOF-DECAY-CLAIM-B.md` and is not needed here.
 
 ---
 

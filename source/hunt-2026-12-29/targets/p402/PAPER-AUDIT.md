@@ -211,7 +211,7 @@ Zariski dense.
 
 **Where Γ enters.** Through C₁, r_Γ, R₀, C₂, C₃, C₇ (hence c₈, C₈), r₁ and the thresholds τ₀, T₀. All of them end up in the constant C.
 
-**Finite sums.** A dependence on Γ or T could still hide in the number of steps. It does not: there are k letters, 2n+1 types, and L ≤ 1 + 128/(ε₃c₃ε₂) levels, all bounded in terms of δ₀. The number i_max ≤ C(ϖ′)^{−ε₅} of heavy lines grows with T, but Lemma 7.3 pays for it: (ϖ′)^{−ε₅}·(ϖ′)^{ε₅′/2} = (ϖ′)^{ε₅}, and (M′)^{c_*/8 − c_*/2} is still small.
+**Finite sums.** A dependence on Γ or T could still hide in the number of steps. It does not: there are k letters, 2n+1 types, and L ≤ 1 + 128/(ε₃c₃ε₂) levels, all bounded in terms of δ₀. The number i_max ≤ C(ϖ′)^{−ε₅} of heavy lines grows with T, but Lemma 7.3 pays for it: (ϖ′)^{−ε₅}·(ϖ′)^{ε₅′/2} = (ϖ′)^{ε₅}, and (M′)^{c_\*/8 − c_\*/2} is still small.
 
 ## 4. The quoted theorems
 
@@ -313,4 +313,4 @@ The statements in the paper are the same as in the note or stronger: κ ≤ δ/2
 - [Bo10], [Na05] and [St11], which I could not read openly; the paper says that it quotes them second-hand. I also have not read Beardon's original papers.
 - Explicit values of constants.
 
-Files in the output folder: `AUDIT.md`, `NOTES.md` (working notes), `exponents.py`, `identities.py`.
+The working notes and the two programs (`exponents.py`, `identities.py`) are not published.

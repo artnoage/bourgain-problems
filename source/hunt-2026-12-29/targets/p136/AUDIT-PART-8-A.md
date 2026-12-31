@@ -104,7 +104,7 @@ The changes in (11) tend to $0$ like a power of $1/L$; for KdV those in (13) do 
 
 In "What this means for the question", after "by (11), already for single actions, that is, also in the weak topology", one can add "For KdV this remains true if changes of a small fixed size are allowed, by (13)." The label, the paragraph on the method and the list of proofs need the number (13) as well.
 
-**Optional simplification (not an error), proof of Lemma 43.2.** Every monomial has degree 2 or 4 in each of its modes. So ∂P_ν/∂v_(±n) still contains a factor of the same mode n and is bounded by C(1+|v|_0)^(10B)|v|_(n). Then |X_(P_ν)(v)|_p ≤ C(1+|v|_0)^(10B)|v|_p. The neighbouring blocks and the factors (4L)^(p+1/2)(3L)^(1/2) are not needed.
+**Optional simplification (not an error), proof of Lemma 43.2.** Every monomial has degree 2 or 4 in each of its modes. So ∂P_ν/∂v_(±n) still contains a factor of the same mode n and is bounded by C(1+|v|\_0)^(10B)|v|\_(n). Then |X_(P_ν)(v)|\_p ≤ C(1+|v|\_0)^(10B)|v|\_p. The neighbouring blocks and the factors (4L)^(p+1/2)(3L)^(1/2) are not needed.
 
 ## 3. The delicate points
 
