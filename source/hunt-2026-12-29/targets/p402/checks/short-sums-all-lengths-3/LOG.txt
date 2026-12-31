@@ -1,0 +1,72 @@
+== exact_identities.py
+A: 180 cases
+B: 15 cases
+C: 300 cases
+== lower_bound_factor.py
+kappa 1.0 min ratio 0.9999999999999998  ratio/kappa 0.9999999999999998
+kappa 0.5 min ratio 0.4999999999999999  ratio/kappa 0.9999999999999998
+kappa 0.2 min ratio 0.19999999999999996  ratio/kappa 0.9999999999999998
+kappa 0.05 min ratio 0.04999999999999999  ratio/kappa 0.9999999999999998
+== schottky.py
+generators 2 gap 0.070 N(X) [5, 10, 20, 35, 64] slopes [0.576 0.631 0.465 0.549]
+   (6.1), largest relative error 4.7e-14 in 47 cases
+generators 3 gap 0.070 N(X) [10, 25, 63, 164, 406] slopes [0.761 0.841 0.795 0.825]
+   (6.1), largest relative error 3.8e-15 in 5 cases
+generators 4 gap 0.070 N(X) [16, 54, 176, 593, 1966] slopes [1.01  1.075 1.009 1.091]
+   (6.1), largest relative error 5.1e-15 in 1 cases
+== groups.py
+generators 4 gap 0.039 N(X) [19, 64, 204, 681] slopes [1.009 1.055 1.001]
+generators 6 gap 0.046 N(X) [20, 76, 258, 1044] slopes [1.109 1.113 1.161]
+generators 8 gap 0.040 N(X) [19, 72, 318, 1359] slopes [1.107 1.352 1.206]
+generators 10 gap 0.043 N(X) [11, 61, 234, 1191] slopes [1.423 1.224 1.352]
+== cosh_sums.py
+A: 3 generators (exponent about 0.8) orbit points 1883
+  X=100 N=19  T in [X^1/2,X^1]: 0.5340 at T=95.0 (random size 0.6281);  T in [X^1,X^2]: 0.7596 at T=2202.0 (random size 0.8665);  T in [X^2,X^3]: 0.8565 at T=839344.0 (random size 1.0490)
+  X=300 N=48  T in [X^1/2,X^1]: 0.2805 at T=155.8 (random size 0.4306);  T in [X^1,X^2]: 0.5274 at T=37676.5 (random size 0.5948);  T in [X^2,X^3]: 0.6551 at T=10934045.0 (random size 0.7216)
+  X=1000 N=140  T in [X^1/2,X^1]: 0.2131 at T=73.1 (random size 0.2657);  T in [X^1,X^2]: 0.3542 at T=408163.0 (random size 0.3678)
+  X=3000 N=306  T in [X^1/2,X^1]: 0.1774 at T=1566.8 (random size 0.1988);  T in [X^1,X^2]: 0.2542 at T=577473.0 (random size 0.2757)
+B: 8 generators (exponent about 1.2) orbit points 72469
+  X=30 N=19  T in [X^1/2,X^1]: 0.7337 at T=5.5 (random size 0.5256);  T in [X^1,X^2]: 0.5658 at T=665.5 (random size 0.7259);  T in [X^2,X^3]: 0.7038 at T=4680.5 (random size 0.8758)
+  X=100 N=111  T in [X^1/2,X^1]: 0.3518 at T=10.0 (random size 0.2509);  T in [X^1,X^2]: 0.2740 at T=1395.0 (random size 0.3461);  T in [X^2,X^3]: 0.4059 at T=502200.5 (random size 0.4189)
+  X=300 N=404  T in [X^1/2,X^1]: 0.1281 at T=294.3 (random size 0.1425);  T in [X^1,X^2]: 0.1790 at T=1341.0 (random size 0.1968);  T in [X^2,X^3]: 0.2280 at T=23189885.0 (random size 0.2388)
+  X=1000 N=1810  T in [X^1/2,X^1]: 0.0619 at T=993.6 (random size 0.0755);  T in [X^1,X^2]: 0.0927 at T=428240.0 (random size 0.1046)
+  X=3000 N=7275  T in [X^1/2,X^1]: 0.0284 at T=1382.8 (random size 0.0401);  T in [X^1,X^2]: 0.0516 at T=7742363.5 (random size 0.0556)
+== one_ball.py
+ball 0 h/s=30 terms 20  R in [1,3]: 0.819 0.937; R in [3,10]: 0.516 0.588; R in [10,30]: 0.418 0.644  1/sqrt(N) 0.271
+ball 0 h/s=100 terms 81  R in [1,3]: 0.859 0.935; R in [3,10]: 0.448 0.559; R in [10,30]: 0.193 0.267; R in [30,100]: 0.317 0.307  1/sqrt(N) 0.135
+ball 0 h/s=300 terms 331  R in [1,3]: 0.879 0.944; R in [3,10]: 0.493 0.614; R in [10,30]: 0.131 0.148; R in [30,100]: 0.106 0.195; R in [100,300]: 0.132 0.153  1/sqrt(N) 0.064
+ball 0 h/s=1000 terms 1542  R in [1,3]: 0.860 0.935; R in [3,10]: 0.453 0.552; R in [10,30]: 0.143 0.126; R in [30,100]: 0.052 0.092; R in [100,300]: 0.064 0.070  1/sqrt(N) 0.030
+ball 0 h/s=3000 terms 5873  R in [1,3]: 0.859 0.934; R in [3,10]: 0.460 0.554; R in [10,30]: 0.149 0.125; R in [30,100]: 0.034 0.046; R in [100,300]: 0.040 0.043  1/sqrt(N) 0.016
+ball 1 h/s=30 terms 30  R in [1,3]: 0.863 0.929; R in [3,10]: 0.501 0.512; R in [10,30]: 0.378 0.517  1/sqrt(N) 0.267
+ball 1 h/s=100 terms 111  R in [1,3]: 0.855 0.932; R in [3,10]: 0.564 0.561; R in [10,30]: 0.282 0.254; R in [30,100]: 0.368 0.288  1/sqrt(N) 0.143
+ball 1 h/s=300 terms 428  R in [1,3]: 0.877 0.935; R in [3,10]: 0.467 0.568; R in [10,30]: 0.216 0.235; R in [30,100]: 0.120 0.181; R in [100,300]: 0.140 0.201  1/sqrt(N) 0.077
+ball 1 h/s=1000 terms 1947  R in [1,3]: 0.853 0.927; R in [3,10]: 0.467 0.532; R in [10,30]: 0.098 0.116; R in [30,100]: 0.056 0.075; R in [100,300]: 0.089 0.080  1/sqrt(N) 0.034
+ball 1 h/s=3000 terms 7502  R in [1,3]: 0.861 0.930; R in [3,10]: 0.452 0.533; R in [10,30]: 0.139 0.129; R in [30,100]: 0.034 0.049; R in [100,300]: 0.038 0.053  1/sqrt(N) 0.017
+integer entries, largest deviation 2.7e-12; 2D integer up to 2.6e-09 gap 0.236
+  X=100 N=16 distinct 8  T in [X^1/2,X^1]: 0.5346 at T=19.5 (random size 0.6311);  T in [X^1,X^2]: 0.9388 at T=9783.0 (random size 0.8706);  T in [X^2,X^3]: 0.9818 at T=811275.0 (random size 1.0539)
+  X=300 N=66 distinct 33  T in [X^1/2,X^1]: 0.4313 at T=187.3 (random size 0.3621);  T in [X^1,X^2]: 0.5871 at T=29949.0 (random size 0.5002);  T in [X^2,X^3]: 0.7489 at T=3381341.5 (random size 0.6067)
+  X=1000 N=226 distinct 108  T in [X^1/2,X^1]: 0.3041 at T=90.6 (random size 0.2123);  T in [X^1,X^2]: 0.3794 at T=479035.5 (random size 0.2939)
+  X=3000 N=698 distinct 341  T in [X^1/2,X^1]: 0.2044 at T=1592.3 (random size 0.1310);  T in [X^1,X^2]: 0.2498 at T=4138936.5 (random size 0.1818)
+integer entries, largest deviation 6.2e-12; 2D integer up to 9.7e-09 gap 0.236
+  X=10000 N=2426 distinct 1153  T in [X^1/2,X^1]: 0.0921 at T=8260.5 (random size 0.0739);  T in [X^1,X^2]: 0.1376 at T=2957199.5 (random size 0.1028)
+== words.py
+d=2 k=1
+  tau=0.01  |eta(P1)/(s rho prod zeta)-1|/tau <= 9.13;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 2.01e-5;  |E'Z-E'Z'-main|/(tau |main|) <= 7.37;  rho in [1/K,K], K=27.8
+  tau=0.001  |eta(P1)/(s rho prod zeta)-1|/tau <= 10.1;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 7.28e-9;  |E'Z-E'Z'-main|/(tau |main|) <= 10.0;  rho in [1/K,K], K=29.8
+  tau=0.0001  |eta(P1)/(s rho prod zeta)-1|/tau <= 13.4;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 3.69e-12;  |E'Z-E'Z'-main|/(tau |main|) <= 10.1;  rho in [1/K,K], K=12.2
+d=2 k=2
+  tau=0.01  |eta(P1)/(s rho prod zeta)-1|/tau <= 12.6;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 5.22e-9;  |E'Z-E'Z'-main|/(tau |main|) <= 17.8;  rho in [1/K,K], K=13.8
+  tau=0.001  |eta(P1)/(s rho prod zeta)-1|/tau <= 11.5;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 5.88e-14;  |E'Z-E'Z'-main|/(tau |main|) <= 14.8;  rho in [1/K,K], K=21.3
+  tau=0.0001  |eta(P1)/(s rho prod zeta)-1|/tau <= 12.2;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 1.15e-18;  |E'Z-E'Z'-main|/(tau |main|) <= 20.0;  rho in [1/K,K], K=15.6
+d=3 k=1
+  tau=0.01  |eta(P1)/(s rho prod zeta)-1|/tau <= 2.99;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 4.57e-6;  |E'Z-E'Z'-main|/(tau |main|) <= 4.69;  rho in [1/K,K], K=60.8
+  tau=0.001  |eta(P1)/(s rho prod zeta)-1|/tau <= 5.38;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 3.17e-9;  |E'Z-E'Z'-main|/(tau |main|) <= 6.5;  rho in [1/K,K], K=19.2
+  tau=0.0001  |eta(P1)/(s rho prod zeta)-1|/tau <= 8.74;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 5.78e-11;  |E'Z-E'Z'-main|/(tau |main|) <= 12.2;  rho in [1/K,K], K=28.0
+d=3 k=2
+  tau=0.01  |eta(P1)/(s rho prod zeta)-1|/tau <= 5.73;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 4.72e-10;  |E'Z-E'Z'-main|/(tau |main|) <= 7.01;  rho in [1/K,K], K=15.7
+  tau=0.001  |eta(P1)/(s rho prod zeta)-1|/tau <= 9.19;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 2.35e-14;  |E'Z-E'Z'-main|/(tau |main|) <= 6.72;  rho in [1/K,K], K=25.7
+  tau=0.0001  |eta(P1)/(s rho prod zeta)-1|/tau <= 5.05;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 7.86e-21;  |E'Z-E'Z'-main|/(tau |main|) <= 7.58;  rho in [1/K,K], K=31.9
+d=4 k=1
+  tau=0.01  |eta(P1)/(s rho prod zeta)-1|/tau <= 2.17;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 3.58e-7;  |E'Z-E'Z'-main|/(tau |main|) <= 3.02;  rho in [1/K,K], K=29.5
+  tau=0.001  |eta(P1)/(s rho prod zeta)-1|/tau <= 4.38;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 3.13e-9;  |E'Z-E'Z'-main|/(tau |main|) <= 5.56;  rho in [1/K,K], K=48.0
+  tau=0.0001  |eta(P1)/(s rho prod zeta)-1|/tau <= 3.44;  |Z(uE'go')-u(E'Z_g)|/(h s1^2) <= 1.67e-12;  |E'Z-E'Z'-main|/(tau |main|) <= 4.51;  rho in [1/K,K], K=23.3

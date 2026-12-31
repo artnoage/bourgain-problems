@@ -1,0 +1,27 @@
+
+== Schottky group in PSL(2,C): d=2, tau=6e-06, #S_tau=13734, delta ~ 0.66, lam/tau in [0.03,1.00]
+   concentration near hyperplanes, coordinates scaled to interquartile range 1; rho = [0.3    0.1    0.03   0.01   0.003  0.001  0.0003]
+   J=0: median over 12 pairs [0.3728 0.1477 0.0499 0.0194 0.0071 0.003  0.0013]  max [0.3993 0.1828 0.0617 0.0232 0.0085 0.0036 0.0017]  slope (0.1 to 0.001): min 0.82, median 0.86
+   J=1: median over 12 pairs [0.6536 0.4774 0.2622 0.1169 0.0377 0.0135 0.0046]  max [0.6891 0.4986 0.3162 0.1741 0.0651 0.023  0.0083]  slope (0.1 to 0.001): min 0.65, median 0.79
+   J=2: median over 12 pairs [0.7903 0.7126 0.6235 0.5375 0.4092 0.2833 0.1583]  max [0.827  0.7359 0.6505 0.5938 0.5311 0.491  0.394 ]  slope (0.1 to 0.001): min 0.08, median 0.20
+   J=3: median over 12 pairs [0.8495 0.8022 0.7386 0.6693 0.616  0.5777 0.5228]  max [0.8894 0.8314 0.7572 0.7269 0.6974 0.6698 0.6313]  slope (0.1 to 0.001): min 0.03, median 0.07
+   Lemma 4, n=0, m=3: P(||Omega|| < t*median), t=[1.e-01 1.e-02 1.e-03 1.e-04 1.e-05 1.e-06]: [0.061  0.0008 0.0003 0.0003 0.0003 0.0003]
+   Lemma 4, n=1, m=4: P(||Omega|| < t*median), t=[1.e-01 1.e-02 1.e-03 1.e-04 1.e-05 1.e-06]: [0.13735 0.0165  0.0008  0.0004  0.0004  0.0004 ]
+   Lemma 4, n=2, m=5: P(||Omega|| < t*median), t=[1.e-01 1.e-02 1.e-03 1.e-04 1.e-05 1.e-06]: [0.29835 0.14525 0.05905 0.01825 0.0047  0.00125]
+
+== Fuchsian group (limit set on a line, alpha = 0; the hypothesis fails): d=2, tau=0.001, #S_tau=494, delta ~ 0.78, lam/tau in [0.01,0.91]
+   concentration near hyperplanes, coordinates scaled to interquartile range 1; rho = [0.3    0.1    0.03   0.01   0.003  0.001  0.0003]
+   J=0: median over 4 pairs [1. 1. 1. 1. 1. 1. 1.]  max [1. 1. 1. 1. 1. 1. 1.]  slope (0.1 to 0.001): min 0.00, median 0.00
+   J=1: median over 4 pairs [1. 1. 1. 1. 1. 1. 1.]  max [1. 1. 1. 1. 1. 1. 1.]  slope (0.1 to 0.001): min 0.00, median 0.00
+
+== Schottky group in Isom(H^4): d=3, tau=0.0015, #S_tau=2540, delta ~ 0.91, lam/tau in [0.05,0.99]
+   concentration near hyperplanes, coordinates scaled to interquartile range 1; rho = [0.3    0.1    0.03   0.01   0.003  0.001  0.0003]
+   J=0: median over 8 pairs [0.4562 0.2237 0.0881 0.0349 0.0143 0.0084 0.0061]  max [0.4657 0.2346 0.0969 0.0373 0.0147 0.0095 0.0065]  slope (0.1 to 0.001): min 0.71, median 0.73
+   J=1: median over 8 pairs [0.5814 0.3184 0.1153 0.0422 0.0173 0.009  0.0065]  max [0.6181 0.4122 0.1484 0.0525 0.021  0.0104 0.0073]  slope (0.1 to 0.001): min 0.71, median 0.78
+   J=2: median over 8 pairs [0.7595 0.6584 0.4601 0.1868 0.0594 0.0204 0.0094]  max [0.8229 0.7167 0.6744 0.492  0.1819 0.0605 0.0186]  slope (0.1 to 0.001): min 0.54, median 0.77
+   Lemma 4, n=0, m=10: P(||Omega|| < t*median), t=[1.e-01 1.e-02 1.e-03 1.e-04 1.e-05 1.e-06]: [0.18712 0.04888 0.0215  0.0195  0.0195  0.0195 ]
+   Lemma 4, n=1, m=11: P(||Omega|| < t*median), t=[1.e-01 1.e-02 1.e-03 1.e-04 1.e-05 1.e-06]: [0.20312 0.05612 0.02425 0.02025 0.02025 0.02025]
+
+real	0m14.899s
+user	0m14.838s
+sys	0m0.057s

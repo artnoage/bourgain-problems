@@ -1,0 +1,24 @@
+(1.1), d=2: three formulas for points of H^(d+1) and R^d: True
+(1.1), d=3: three formulas for points of H^(d+1) and R^d: True
+(1.1), d=4: three formulas for points of H^(d+1) and R^d: True
+2.1, d=2: Z^T Z = zeta^2 I: True;  Z in M and O_a Z in E_0 (d=2): True;  U^(n) is the stated polynomial map, n=0..3: True
+2.1, d=3: Z^T Z = zeta^2 I: True;  U^(n) is the stated polynomial map, n=0..3: True
+2.1, d=4: Z^T Z = zeta^2 I: True;  U^(n) is the stated polynomial map, n=0..3: True
+(2.2), d=2: at (p_b,q_b): True;  also at (p_b,x) and (y,q_b) for arbitrary x,y: True;  |Omega^(n)^e_n| = |Pi Omega^(n-1)|: True
+(2.2), d=3: at (p_b,q_b): True;  also at (p_b,x) and (y,q_b) for arbitrary x,y: True;  |Omega^(n)^e_n| = |Pi Omega^(n-1)|: True
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 3 random letters, d=2, J=0: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 4 random letters, d=2, J=1: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 5 random letters, d=2, J=2: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 6 random letters, d=2, J=3: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 7 random letters, d=2, J=4: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 8 random letters, d=2, J=5: full in 30 of 30
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 10 random letters, d=3, J=0: full in 8 of 8
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 11 random letters, d=3, J=1: full in 8 of 8
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 12 random letters, d=3, J=2: full in 8 of 8
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 13 random letters, d=3, J=3: full in 8 of 8
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 18 random letters, d=4, J=1: full in 2 of 2
+rank of (Z, zeta^2,...,zeta^(2J), 1) for 19 random letters, d=4, J=2: full in 2 of 2
+d=2, an orientation reversing letter: Z in M? False (expected False)
+det_E: |a_0|^2 = det a_0 for d=2, (det a_0)^3 for d=3: True
+alternating sum of det(X+...) = D0(Y_1..Y_d), independent of X: True;  D0(I,..,I) = d!: True;  linear in each slot: True
+d=2: squared HS norm of the projection of f u^T to E_0 = |f|^2|u|^2/2: True
