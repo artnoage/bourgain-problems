@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the audited version of the second proof for P138, now `INDEPENDENT-PROOF.md` and `INDEPENDENT-PROOF-2.md`: the logic of the whole proof, and the literature; Sections 0 to 6 and 7 to 10 are read line by line in the reports `AUDIT-INDEPENDENT-PROOF-A.md` and `AUDIT-INDEPENDENT-PROOF-B.md`. The findings F1 to F6 are carried out in the published version; for F1 and F2 the quoted places in the papers on arXiv were opened again (of the papers of Bourgain, 2000, and of Kuksin and Shirikyan, 2004, only the bibliographic data were checked again), and the source of Lemma 2.11 of arXiv:2412.11845v2 is given with its place. What the audited version called "targets 1, 2, 3" are the three weaker statements which the published version lists in Section 0. The remark R1 in Section 4(g) refers to an older entry of the catalogue: since 30 December 2026 the first proof gives measures on $`C^\infty(𝕋)`$, too (`NOTE-SMOOTH-DATA.md`, Theorem S2). The second derivation in Section 5 is not repeated in the proof. In Section 4 the letters (a) to (g) are groups of questions. The programs are in `checks/independent-proof-c`. sha256 of the original report: 8ef87ea6dd0e83bcc27422921473396b1b82f48d8ea45ea845a43b5dc9e91314.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the audited version of the second proof for P138, now `INDEPENDENT-PROOF.md` and `INDEPENDENT-PROOF-2.md`: the logic of the whole proof, and the literature; Sections 0 to 6 and 7 to 10 are read line by line in the reports `AUDIT-INDEPENDENT-PROOF-A.md` and `AUDIT-INDEPENDENT-PROOF-B.md`. The findings F1 to F6 are carried out in the published version; for F1 and F2 the quoted places in the papers on arXiv were opened again (of the papers of Bourgain, 2000, and of Kuksin and Shirikyan, 2004, only the bibliographic data were checked again), and the source of Lemma 2.11 of arXiv:2412.11845v2 is given with its place. What the audited version called "targets 1, 2, 3" are the three weaker statements which the published version lists in Section 0. The remark R1 in Section 4(g) refers to an older entry of the catalogue: since 30 December 2026 the first proof gives measures on $`C^\infty(𝕋)`$, too (`NOTE-SMOOTH-DATA.md`, Theorem S2). The second derivation in Section 5 is not repeated in the proof. In Section 4 the letters (a) to (g) are groups of questions. The programs are in `checks/independent-proof-c`. sha256 of the original report: 513c40be01024cf2198356455d85e9b824563e892f4936711b066502f0c4fd53 (final version; the first publication here was made from a version that differs from it in three sentences).*
 
 # Audit C of the second proof: the logic of the whole proof, and the literature
 
@@ -8,7 +8,7 @@ I formed my opinion without looking for other reports. I did not read the first,
 
 ## 1. Result
 
-**Verdict on the proof as a whole: VALID.** I found no gap and no wrong exponent. I went through Sections 0–10 line by line four times and re-derived every inequality; the exponents were also checked in exact rational arithmetic. My findings (Section 2) concern credits, wording and labels. None of them touches the proof.
+**Verdict on the proof as a whole: VALID.** I found no gap and no wrong exponent. I went through Sections 0–10 line by line five times (the last time from the start, after this report was written) and re-derived every inequality; the exponents were also checked in exact rational arithmetic. My findings (Section 2) concern credits, wording and labels. None of them touches the proof.
 
 | Statement (v2) | Verdict |
 |---|---|
@@ -208,7 +208,7 @@ For λ\_0 large the sum over i' is ≤¼|b||t|d, and |b\_κ|≥0.9|b|, so |k·Δ
 
 This is complete, and it does not use the direction e or the bilinear form of (8.1) itself. Test of (∗): for 5,400 random k the best pair has ratio ≤2.6, for k spread over up to 512 legs ≤3.7; the proof allows 36C\_K≈323.
 
-*A direct check of the decay in (6.2).* The k=0 part of second order after the first step, computed without majorants (`hessian_energy.cpp`), satisfies sup\_{l≠n}|∂²Z/∂I\_l∂I\_n|·max(⟨l⟩,⟨n⟩)/κ≈1.0–1.3 for N=20,…,640: uniform in N.
+*A direct check of the decay in (6.2).* The k=0 part of second order after the first step, computed without majorants (`hessian_energy.cpp`), satisfies, for λ\_0=2 and N=20,…,640, sup\_{l≠n}|∂²Z/∂I\_l∂I\_n|·max(⟨l⟩,⟨n⟩)/κ=1.26,…,1.05 for θ=0.3 and ≤1.0 for θ=0.01: bounded uniformly in N.
 
 ## 6. Numerical experiments (consistency only, not proof)
 
@@ -234,6 +234,8 @@ The median falls about like e^{−2λ\_0}, as the first step predicts, and the f
 Larger N at λ\_0=2: for θ=0.5, N=8 (T=5·10³) gives 1.00 / 0.048 and N=12 (T=2·10³) gives 1.00 / 0.038; for θ=0.01, N=8 (T=5·10³) gives 0.98 / 0.21.
 
 For θ=0.01 and such small N all a\_n are nearly equal, so the mass and the number of resonances grow with N. Uniformity in N can only set in at the astronomically large λ\_0 of the theorem; these runs do not test it.
+
+*Control with b=0* (f(y)=y², outside the theorem), N=3, θ=0.5, T=2·10⁴: 0.98 / 0.11 for λ\_0=1 and 1.00 / 0.022 for λ\_0=2, much the same as for b=1. So this experiment does not distinguish b=0 from b≠0; the resonance scan below does.
 
 *Resonance scan for (b).* N=3, θ=0.01, k=2e\_2+e\_{−1}−2e\_0−e\_3, I\_0=(1+δ)I\_0^{res} with k·I=0 at δ=0. Mean over phases of max\_t|ΔI\_0|/a\_1:
 
