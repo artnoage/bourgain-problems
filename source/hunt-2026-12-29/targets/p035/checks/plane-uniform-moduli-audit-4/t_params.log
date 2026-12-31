@@ -1,0 +1,37 @@
+order: b0 < Astar < A0 < n < e' < vk < beta0 < th0 < H < beta5 < beta < KA < tau < C0 < beta1 < K0 < K2 < cD < theta < K3 < K4 < K6 < eps2 < m0 < K7 < K8 < eps < csig < K9 < kappa < eta
+number of checked inequalities 55 violated: []
+  b0     depends on                                                              log2 = 1.58496
+  Astar  depends on Abar                                                         log2 = 10.6439
+  A0     depends on Astar                                                        log2 = 10.6448
+  n      depends on A0,delta                                                     log2 = 47.0
+  e'     depends on delta,A0                                                     log2 = -18.2886
+  vk     depends on delta,A0                                                     log2 = -16.6448
+  beta0  depends on vk,delta,A0                                                  log2 = -34.2895
+  th0    depends on n                                                            log2 = -56.9658
+  H      depends on th0                                                          log2 = 56.9658
+  beta5  depends on th0,e'                                                       log2 = -81.8983
+  beta   depends on beta0                                                        log2 = -44.2553
+  KA     depends on e',beta                                                      log2 = 54.2211
+  tau    depends on th0,e',beta5,KA                                              log2 = -224.603
+  C0     depends on KA,tau,beta,th0,e'                                           log2 = 738.872
+  beta1  depends on beta,KA,H,C0,beta0                                           log2 = -1680.19
+  K0     depends on C0,KA,beta1                                                  log2 = 2.64613e+222
+  K2     depends on e',beta1                                                     log2 = 1705.12
+  cD     depends on K2                                                           log2 = -1711.76
+  theta  depends on H,C0,beta0                                                   log2 = -840.093
+  K3     depends on theta                                                        log2 = 846.737
+  K4     depends on theta                                                        log2 = 843.415
+  K6     depends on K3,theta                                                     log2 = 1693.47
+  eps2   depends on K2,K6,th0,e'                                                 log2 = -3492.78
+  m0     depends on C0,K0,eps2                                                   log2 = 1477.74
+  K7     depends on H,m0,beta0                                                   log2 = 1590.52
+  K8     depends on H,m0,beta0,K7                                                log2 = 3181.03
+  eps    depends on H,m0,beta0,K7,K0,eps2,theta,K3,K2                            log2 = -2.64613e+222
+  csig   depends on eps,K2                                                       log2 = -2.64613e+222
+  K9     depends on csig,K4,eps,cD,th0,e'                                        log2 = 2.64613e+222
+  kappa  depends on n,K9,K3,K6,K8,cD,th0,e'                                      log2 = -2.64613e+222
+  eta    depends on K3,K4,K6,K8,m0                                               log2 = -4678.71
+
+real	0m0.054s
+user	0m0.048s
+sys	0m0.005s

@@ -1,0 +1,37 @@
+nu=1, one line (exact: sqrt(pi/2)=1.2533)                      Pi/lam = 1.0000   E||.||/lam = 0.8010 +- 0.0134   Pi/E||.|| = 1.248
+point mass, nu=2 Rademacher functions                          Pi/lam = 1.0000   E||.||/lam = 0.7991 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.200, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7991 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.200, phi opposite                     Pi/lam = 0.6828   E||.||/lam = 0.5444 +- 0.0154   Pi/E||.|| = 1.254
+two masses 1, 1e-3 at distance 0.200, phi opposite             Pi/lam = 0.9994   E||.||/lam = 0.7986 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.020, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7991 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.020, phi opposite                     Pi/lam = 0.0683   E||.||/lam = 0.0544 +- 0.0015   Pi/E||.|| = 1.254
+two masses 1, 1e-3 at distance 0.020, phi opposite             Pi/lam = 0.9981   E||.||/lam = 0.7977 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.002, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7991 +- 0.0212   Pi/E||.|| = 1.251
+two masses at distance 0.002, phi opposite                     Pi/lam = 0.0068   E||.||/lam = 0.0054 +- 0.0002   Pi/E||.|| = 1.254
+two masses 1, 1e-3 at distance 0.002, phi opposite             Pi/lam = 0.9980   E||.||/lam = 0.7976 +- 0.0212   Pi/E||.|| = 1.251
+point mass, nu=4 Rademacher functions                          Pi/lam = 1.0000   E||.||/lam = 0.7880 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.200, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7880 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.200, phi opposite                     Pi/lam = 0.9914   E||.||/lam = 0.7316 +- 0.0144   Pi/E||.|| = 1.355
+two masses 1, 1e-3 at distance 0.200, phi opposite             Pi/lam = 1.0000   E||.||/lam = 0.7878 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.020, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7880 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.020, phi opposite                     Pi/lam = 0.2112   E||.||/lam = 0.1674 +- 0.0045   Pi/E||.|| = 1.262
+two masses 1, 1e-3 at distance 0.020, phi opposite             Pi/lam = 0.9984   E||.||/lam = 0.7867 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.002, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7880 +- 0.0148   Pi/E||.|| = 1.269
+two masses at distance 0.002, phi opposite                     Pi/lam = 0.0211   E||.||/lam = 0.0167 +- 0.0004   Pi/E||.|| = 1.262
+two masses 1, 1e-3 at distance 0.002, phi opposite             Pi/lam = 0.9980   E||.||/lam = 0.7864 +- 0.0148   Pi/E||.|| = 1.269
+point mass, nu=6 Rademacher functions                          Pi/lam = 1.0000   E||.||/lam = 0.7998 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.200, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7998 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.200, phi opposite                     Pi/lam = 1.0000   E||.||/lam = 0.7838 +- 0.0117   Pi/E||.|| = 1.276
+two masses 1, 1e-3 at distance 0.200, phi opposite             Pi/lam = 1.0000   E||.||/lam = 0.7998 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.020, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7998 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.020, phi opposite                     Pi/lam = 0.6701   E||.||/lam = 0.4777 +- 0.0105   Pi/E||.|| = 1.403
+two masses 1, 1e-3 at distance 0.020, phi opposite             Pi/lam = 0.9991   E||.||/lam = 0.7990 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.002, phi equal                        Pi/lam = 1.0000   E||.||/lam = 0.7998 +- 0.0118   Pi/E||.|| = 1.250
+two masses at distance 0.002, phi opposite                     Pi/lam = 0.0701   E||.||/lam = 0.0565 +- 0.0013   Pi/E||.|| = 1.242
+two masses 1, 1e-3 at distance 0.002, phi opposite             Pi/lam = 0.9981   E||.||/lam = 0.7983 +- 0.0118   Pi/E||.|| = 1.250
+16 lines (Cantor), random phi, equal masses, nu=4              Pi/lam = 0.7605   E||.||/lam = 0.5587 +- 0.0145   Pi/E||.|| = 1.361
+16 lines (Cantor), random phi, masses 1..1e-6, nu=4            Pi/lam = 0.9529   E||.||/lam = 0.7470 +- 0.0196   Pi/E||.|| = 1.276
+16 lines (Cantor), random phi, equal masses, nu=8              Pi/lam = 0.7874   E||.||/lam = 0.5602 +- 0.0103   Pi/E||.|| = 1.406
+16 lines (Cantor), random phi, masses 1..1e-6, nu=8            Pi/lam = 0.9647   E||.||/lam = 0.7466 +- 0.0144   Pi/E||.|| = 1.292
+16 lines (Cantor), phi(t,y_j) = e_j r_5(t)                     Pi/lam = 0.9043   E||.||/lam = 0.6387 +- 0.0092   Pi/E||.|| = 1.416
+time 20.4

@@ -1,0 +1,55 @@
+OK   lambda_s = (lambda^(1/2))''
+OK   (c lambda)' = -c' lambda
+OK   (m lambda)_s = (c m lambda)''
+OK   l' = a/2
+OK   s c' = l a
+OK   L = D^2 + a/2 D
+OK   Da = k - a^2/2
+OK   Da = e/2 - p
+OK   gamma = 1 + k/2 - a^2
+OK   gamma = e - p/2
+OK   gamma - Da = V
+OK   d_n D = D d_n + gamma/2 D on m
+OK   d_n D = D d_n + gamma/2 D on C
+OK   (l f)' = (D + a/2) f
+OK   d_s c'' formula
+OK   d_n k
+OK   (2.2)
+OK   G = 2 lambda gamma
+OK   G_s = (c G/2)''
+OK   De = -2 a Da
+OK   d_n m = D^2 m - 5/2 a D m
+OK   (2.3)
+OK   Q y = 2 a l
+OK   Q l = (V/2+a^2) l
+OK   Q l^2
+OK   Q x = -2 a l
+OK   Q x^2
+OK   Dz = alpha - 1 - a z/2
+OK   Q z^2
+OK   Q alpha
+OK   d_n log c = Da/2 - 3/4 a^2
+OK   d_n a
+OK   d_n a, second form
+OK   (2.9)
+OK   Dp = -l s c'''
+OK   rbar = D log w + a/2
+OK   (3.3)
+OK   (3.4)
+OK   (3.5)
+OK   (3.7) with F=C [explicit flux]
+OK   (3.7) with F=m [explicit flux]
+OK   (3.7) with F=r^2 [explicit flux]
+OK   (3.7) with F=rbar^2 [explicit flux]
+OK   (3.7) with F=alpha [explicit flux]
+OK   (3.8) [explicit flux]
+OK   (3.9) [explicit flux]
+OK   (3.13) [explicit flux]
+OK   (iii): int rho rbar Df = - int rho f (rhat rbar + D rbar) [explicit flux]
+OK   int rho rhat^4 = -3 int rho rhat^2 D rhat [explicit flux]
+OK   (4.2)
+OK   D L u = L D u + Da/2 Du
+OK   (5.1)b
+OK   (5.1)a
+OK   (8.1): s[(c v')' - 2 (c' v)'] = D^2 v - 3/2 a D v - 2k v
+ALL OK

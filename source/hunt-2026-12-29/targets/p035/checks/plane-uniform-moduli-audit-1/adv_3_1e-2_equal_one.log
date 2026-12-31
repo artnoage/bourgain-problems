@@ -1,0 +1,24 @@
+K=3 q=0.01 masses=equal sign=+1: pts 2306, n from -56.1 to 2.0, max alpha 3.2511, min gamma 2.50e-05  [0s]
+  1: d=1*1[alpha<1], nbar=-3, peak(+0.50) R0=3   max    1.293 at n0=  -17.72 y=-2.98e-01 | running max per scale: 1.243 1.290 1.293 1.293 1.293 1.293 1.293
+  1: d=1*1[alpha<0.1], nbar=-3, dip(+0.25) R0=3  max    1.866 at n0=  -20.57 y=-2.98e-01 | running max per scale: 1.629 1.825 1.866 1.866 1.866 1.866 1.866
+  1: d=1*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    2.053 at n0=  -21.07 y=-2.98e-01 | running max per scale: 1.675 1.967 2.053 2.053 2.053 2.053 2.053
+  2: d=1*1[alpha<1e], nbar=-3, dip(+0.25) R0=3   max    2.015 at n0=  -21.02 y=-2.14e-01 | running max per scale: 1.572 1.912 2.015 2.015 2.015 2.015 2.015
+  2: d=1*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.109 at n0=  -21.12 y=-2.28e-01 | running max per scale: 1.678 2.004 2.109 2.109 2.109 2.109 2.109
+  1: d=10*1[alpha<1], nbar=-3, peak(+0.50) R0=3  max    0.784 at n0=  -13.57 y=-3.12e-01 | running max per scale: 0.767 0.784 0.784 0.784 0.784 0.784 0.784
+  1: d=10*1[alpha<0.1], nbar=-3, peak(+0.00) R0=3 max    1.657 at n0=  -22.82 y=+1.07e-01 | running max per scale: 1.412 1.551 1.657 1.657 1.657 1.657 1.657
+  1: d=10*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    2.008 at n0=  -21.02 y=-3.26e-01 | running max per scale: 1.672 1.933 2.008 2.008 2.008 2.008 2.008
+  2: d=10*1[alpha<1e], nbar=-3, peak(+0.50) R0=3 max    1.888 at n0=  -20.97 y=-2.07e-01 | running max per scale: 1.436 1.790 1.888 1.888 1.888 1.888 1.888
+  2: d=10*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.116 at n0=  -21.12 y=-2.28e-01 | running max per scale: 1.675 2.008 2.116 2.116 2.116 2.116 2.116
+test_prop4_adv.py:27: RuntimeWarning: overflow encountered in exp
+  J, Jo, B, Bo = (np.exp(prolong(yc, np.log(np.maximum(f, 1e-290)), yf)) for f in (J, Jo, B, Bo))
+  1: d=100*1[alpha<1], nbar=-3, peak(+0.00) R0=3 max    1.338 at n0=  -55.37 y=-1.30e-01 | running max per scale: 0.447 0.447 0.447 0.447 0.599 0.693 0.724
+  1: d=100*1[alpha<0.1], nbar=-3, dip(+0.50) R0=3 max    1.608 at n0=  -22.77 y=+1.10e-01 | running max per scale: 1.358 1.516 1.608 1.608 1.608 1.608 1.608
+  1: d=100*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    1.984 at n0=  -21.02 y=-3.40e-01 | running max per scale: 1.666 1.914 1.984 1.984 1.984 1.984 1.984
+  2: d=100*1[alpha<1e], nbar=0, peak(+0.00) R0=3 max    1.816 at n0=  -20.97 y=-2.07e-01 | running max per scale: 1.024 1.597 1.815 1.816 1.816 1.816 1.816 1.816
+  2: d=100*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.112 at n0=  -21.12 y=-2.28e-01 | running max per scale: 1.663 2.003 2.112 2.112 2.112 2.112 2.112
+  3: v=0.1V, d=0, nbar=-3, dip(+0.25) R0=3       max    1.792 at n0=  -21.37 y=-2.77e-01 | running max per scale: 1.505 1.723 1.792 1.792 1.792 1.792 1.792
+  3: v=1V, d=0, nbar=-3, dip(+0.25) R0=3         max    0.693 at n0=   -7.12 y=-3.89e-01 | running max per scale: 0.693 0.693 0.693 0.693 0.693 0.693 0.693
+  3: v=3V, d=0, nbar=-3, dip(+0.00) R0=3         max    0.341 at n0=   -4.17 y=-2.70e-01 | running max per scale: 0.341 0.341 0.341 0.341 0.341 0.341 0.341
+  4: v=0.3V, d=10*1[alpha<0.1], nbar=-3, dip(+0.25) R0=3 max    1.556 at n0=  -14.62 y=-3.26e-01 | running max per scale: 1.406 1.556 1.556 1.556 1.556 1.556 1.556
+  4: v=3V, d=10*1[alpha<0.1], nbar=-3, dip(+0.00) R0=3 max    0.341 at n0=   -4.22 y=-2.56e-01 | running max per scale: 0.341 0.341 0.341 0.341 0.341 0.341 0.341
+  [51s]

@@ -1,0 +1,8 @@
+P r      = V/2 r + D v                     : True
+-P* rbar = V/2 rbar + D(V-2d)/2            : True
+-P* al   = -(2 rbar + a) D al - 2 k al     : True
+rho (P+P*) F = 2 d_y(s c rho F_y)          : True
+P(F^2) = 2 F P F + 2 (DF)^2 (space part)   : True
+-2k + Da = -4/3 + e/2 + p                  : True
+integrand of (3.13): difference is exact   : True
+mutant (must be False)                     : False

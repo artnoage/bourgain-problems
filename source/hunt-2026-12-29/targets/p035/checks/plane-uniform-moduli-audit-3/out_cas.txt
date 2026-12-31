@@ -1,0 +1,51 @@
+== Section 1
+OK   d_s lam = (lam^{1/2})'' equivalent to (1.1)
+OK   (c lam)' = -c' lam
+== Lemma 17
+OK   d_s I = (c I')'/2, I = v lam
+OK   d_t(lam^{1/2}) = (c/2) d_t lam
+OK   consistency: rule d_t c = v'c/2 - v c' is d_t lam = -(v lam)'
+OK   flows in s and t commute on c (this *forces* the equation of v)
+OK   Lemma 17(iii): d_s(lam v^2) + c lam v'^2 is a y-derivative
+== (14.1)
+OK   D_t lam
+OK   D_t(c lam)
+OK   D_t c
+OK   D_t(phi')
+== Lemma 18
+OK   d_t d_s h = d_s d_t h (definition)
+OK   d_s hdot expansion
+OK   Lemma 18 equation
+OK   Lemma 18 energy: flux coefficients [{al: 1, be: 2, gm: -3}]
+OK   Gdot = hdot' - v'G
+== arc length: scriptD, (14.2), general rule, (15.1)
+OK   scriptD phi = D^2 phi - (a/2) D phi - k phi
+OK   R[G] = 0
+OK   (14.2) first equation
+OK   (14.2) second equation
+OK   (8.1): the two forms of R
+OK   general rule after (14.2)
+OK   (15.1): flux coefficients [{al: 2, be: -1}]
+== Section 16
+OK   Prop. 21: equation of omega
+OK   omega' - H = D_t u + 3/4 v'F + 1/4 v'u
+OK   Prop. 21: energy identity up to a y-derivative
+== Theorem 22: H = Theta e + Y + v'[(1/4-3/4 Th)F + (3/4 - 1/4 Th)u]
+OK   decomposition
+OK   D_t(F - <xi,G>) = Theta D_t u + Y
+constant in Thm 22: 4*max((11/32)^2+(25/32)^2) = 373/128 <= 8;  2*(1/8)^2 = 1/32
+OK   d_s lam = -(lam c')'            (dz closed, part 1)
+OK   d_t lam = -(lam v)'             (dz closed, part 2)
+OK   d_s(lam v) = d_t(lam c')        (dz closed, part 3)
+OK   [d_s|_z , d_z] = 0
+OK   [D_t , d_z] = 0
+OK   [D_t , d_s|_z] = 0
+OK   d_s|_z v = (1/2) d_z(c^-3 v_z)
+OK   D_t c = v'c/2
+OK   d_s|_z h = d_z(c^-3 h_z)
+OK   d_s|_z hdot = d_z(c^-3 hdot_z) - (3/2) d_z(c^-1 v' h')
+OK   T_z = c^2(u+F)
+OK   -d_s|_z T = d_z[c^-1 (u-F)]
+OK   omega_z = c^2 (P+H)
+OK   -d_s|_z omega = d_z[c^-1 (P-H)]
+OK   energy density: -d_s|_z omega^2 = d_z[..] - 2c(P^2-H^2)

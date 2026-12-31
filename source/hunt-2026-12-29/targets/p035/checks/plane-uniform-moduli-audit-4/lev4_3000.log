@@ -1,0 +1,4 @@
+3000 {'n': 830, 'levels': 6, 'rmin': 1.024, 'rmax': 1.9723230759180213, 'active': 164, 'skipped': 0, 'i': (1, 1, 3, 3), 'ii': (1, 1, 3, 3)}
+3010 {'n': 527, 'levels': 3, 'rmin': 1.0091919979138468, 'rmax': 1.930749173240092, 'active': 214, 'skipped': 0, 'i': (1, 1, 2, 2), 'ii': (1, 1, 7, 7)}
+STAT {'d_all': 9980, 'd_nonvac': 5706, 'd_limited': 818, 'phases_ge2': 686, 'phases_two_levels': 0, 'Dk_decides': 3638, 'sq_all': 9980, 'squares': 2126, 'squares_ge2': 89, 'max_active': 18, 'active_nonlast': 905, 'active_last': 1674}
+RESULT 3000 3015 max (levels,sizes,squares,total): {'i': [1, 1, 3, 3], 'ii': [1, 1, 7, 7]} sigma/l in [1.0, 2.000774044102712] number of levels {3: 2, 4: 8, 5: 3, 6: 2} families with two levels 0 points 9980

@@ -1,0 +1,3 @@
+3020 {'n': 1057, 'levels': 3, 'rmin': 1.0057914209616425, 'rmax': 2.0067244837000935, 'active': 229, 'skipped': 0, 'i': (1, 1, 3, 3), 'ii': (1, 1, 3, 3)}
+STAT {'d_all': 14654, 'd_nonvac': 6543, 'd_limited': 1007, 'phases_ge2': 926, 'phases_two_levels': 0, 'Dk_decides': 6196, 'sq_all': 14654, 'squares': 2879, 'squares_ge2': 108, 'max_active': 19, 'active_nonlast': 1286, 'active_last': 2180}
+RESULT 3015 3030 max (levels,sizes,squares,total): {'i': [1, 1, 3, 3], 'ii': [1, 1, 6, 6]} sigma/l in [1.0, 2.0067244837000935] number of levels {3: 3, 4: 1, 5: 7, 6: 4} families with two levels 0 points 14654

@@ -1,0 +1,16 @@
+K=4 q=0.01 masses=equal sign=+1: pts 4245, n from -63.0 to 2.0, max alpha 3.2475, min gamma 1.46e-06  [1s]
+  resolved places exist for n >= -50.7; time range used: 53; min alpha there 4.6e-06, min V 1.9e-06
+  after 10 sources [57s]: C1: 0.34  C2: 0.14  C3: 0.74  C4 d=0: 0.28  C4 d>0: 0.28
+  after 20 sources [111s]: C1: 0.59  C2: 0.23  C3: 0.74  C4 d=0: 0.28  C4 d>0: 0.28
+  after 30 sources [176s]: C1: 0.79  C2: 0.24  C3: 0.78  C4 d=0: 0.62  C4 d>0: 0.63
+  after 40 sources [223s]: C1: 0.79  C2: 0.30  C3: 0.78  C4 d=0: 0.62  C4 d>0: 0.63
+  C1       max quotient 0.790 at n=-10.9 y=+1.25e-01  (chi at n=-10.3 y=+1.25e-01 w=0.4 T=0.5 osc=2.5)
+  C2       max quotient 0.299 at n=-45.8 y=-2.79e-07  (chi at n=-45.5 y=-2.88e-07 w=0.4 T=1.0 osc=2.5)
+  C3       max quotient 0.778 at n=-10.9 y=+2.15e-01  (chi at n=-10.3 y=+1.25e-01 w=0.4 T=0.5 osc=2.5)
+  C4 d=0   max quotient 0.624 at n=-13.4 y=+8.30e-02  (chi at n=-12.9 y=+8.06e-02 w=0.4 T=1.0 osc=2.5)
+  C4 d>0   max quotient 0.628 at n=-13.4 y=+8.30e-02  (chi at n=-12.9 y=+8.06e-02 w=0.4 T=1.0 osc=2.5)
+  C1       max quotient as a function of the time distance to the source (steps of 5): 0.79 0.0025 0.0024 0.0012 0.0011 0.00081 0.00068 0.00046 0.0002 3.4e-05
+  C2       max quotient as a function of the time distance to the source (steps of 5): 0.3 0.0026 0.002 0.0014 0.001 0.00071 0.00033 0.00023 1.9e-05 2.7e-06
+  C3       max quotient as a function of the time distance to the source (steps of 5): 0.78 0.69 0.7 0.64 0.61 0.64 0.63 0.54 0.44 0.46
+  C4 d=0   max quotient as a function of the time distance to the source (steps of 5): 0.62 0.16 0.18 0.18 0.14 0.045 0.045 0.045 0.018 0.012
+  C4 d>0   max quotient as a function of the time distance to the source (steps of 5): 0.63 0.2 0.2 0.2 0.2 0.017 0.012 0.012 0.012 0.0066

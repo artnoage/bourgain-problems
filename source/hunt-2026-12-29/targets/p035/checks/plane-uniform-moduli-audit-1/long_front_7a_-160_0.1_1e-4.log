@@ -1,0 +1,10 @@
+log10 B=-160 eps=0.1: pts 1916, n from -214.6 to 2.0, max alpha 3.2635, min gamma -7.92e-04  [1s]
+  front from n=-188.1 to -3.4: T=184.7; averages dy at n=-95.7: alpha 0.9965 (exact 1), e 0.3412 (1/3), p 0.6667 (2/3)
+  delta=0.3 kappa=0.003: largest ratio 6.892 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [5s]
+  delta=0.3 kappa=0.01: largest ratio 7.247 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [10s]
+  delta=0.3 kappa=0.03: largest ratio 8.494 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [14s]
+  delta=0.3 kappa=0.1: largest ratio 19.130 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [18s]
+  delta=0.1 kappa=0.003: largest ratio 21.094 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [23s]
+  delta=0.1 kappa=0.01: largest ratio 24.535 at n0=-214.3 y=+0.500 (nbar=-95.7, R0=+0.00)  [27s]
+  delta=0.1 kappa=0.03: largest ratio 43.879 at n0=-214.3 y=+0.500 (nbar=-3.9, R0=+3.00)  [32s]
+  delta=0.1 kappa=0.1: largest ratio 21504.560 at n0=-214.3 y=+0.500 (nbar=-3.9, R0=+3.00)  [36s]

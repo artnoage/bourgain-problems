@@ -1,0 +1,8 @@
+1 line                                     N=16 nu=6: ratio after ascent 1.299 (Pi/lam=0.938, rel.err 0.014); 1.395 (Pi/lam=0.964, rel.err 0.018)   (11s)
+2 lines, distance .06, equal masses        N=16 nu=6: ratio after ascent 1.381 (Pi/lam=0.849, rel.err 0.013); 1.398 (Pi/lam=0.814, rel.err 0.015)   (23s)
+2 lines, distance .06, masses 1, .05       N=16 nu=6: ratio after ascent 1.407 (Pi/lam=0.931, rel.err 0.019); 1.374 (Pi/lam=0.891, rel.err 0.017)   (36s)
+4 lines, equal masses                      N=16 nu=8: ratio after ascent 1.480 (Pi/lam=0.797, rel.err 0.011); 1.465 (Pi/lam=0.822, rel.err 0.011)   (51s)
+4 lines, masses 1,.1,.01,.1                N=16 nu=8: ratio after ascent 1.385 (Pi/lam=0.774, rel.err 0.014); 1.399 (Pi/lam=0.892, rel.err 0.017)   (66s)
+8 lines (Cantor), equal masses             N=32 nu=8: ratio after ascent 1.497 (Pi/lam=0.784, rel.err 0.010); 1.474 (Pi/lam=0.794, rel.err 0.011)   (211s)
+8 lines (Cantor), unequal masses           N=32 nu=8: ratio after ascent 1.472 (Pi/lam=0.611, rel.err 0.011); 1.440 (Pi/lam=0.603, rel.err 0.011)   (393s)
+16 lines, equidistant 1/32                 N=32 nu=8: ratio after ascent 1.455 (Pi/lam=0.788, rel.err 0.010); 1.432 (Pi/lam=0.799, rel.err 0.010)   (677s)

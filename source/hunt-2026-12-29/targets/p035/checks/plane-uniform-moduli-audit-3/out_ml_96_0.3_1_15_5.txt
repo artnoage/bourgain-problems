@@ -1,0 +1,14 @@
+forward done 21.0 s
+max|phat| at S/2: 9.927801976350707e-13  A/2 = 0.15
+law done 39.1 s
+Lambda=0.433454  mass at S=0.433454
+Lemma 17: max over s of |continuity residual| = 2.00e-05
+          max|v| = 0.6436, max|v0|=0.6436
+          int int W v'^2 = 0.06147635;  int lam0 v0^2 - int lam_S v_S^2 = 0.06147713  (exact identity; <= Lambda)
+Lemma 18: int int W Sigma_0^2 = 0.1180 = 0.272 Lambda
+Lemma 20: int int W (D_t Qbar)^2 = 0.0011 = 0.0026 Lambda
+max |phat| over n (should exceed A for a nontrivial test): 4.329617649311561  A = 0.3
+n*-n0=0.00: int lam om^2 = 5.3094948964e-01; 2 int W e^2 = 1.6767976699e-01; 2 int W H^2 = 6.9864989962e-01; defect of (16.2) = -2.06e-05;  16*rhs(16.3) = 7.3358e+00;  max|u| = 6.0735e-01; D_tF=Th D_tu+Y residual 1.1e+00
+n*-n0=0.50: int lam om^2 = 5.1080623427e-01; 2 int W e^2 = 1.0667410163e-01; 2 int W H^2 = 6.1751018140e-01; defect of (16.2) = -2.98e-05;  16*rhs(16.3) = 5.9409e+00;  max|u| = 5.8425e-01; D_tF=Th D_tu+Y residual 8.3e-01
+n*-n0=1.00: int lam om^2 = 4.2185908924e-01; 2 int W e^2 = 5.7080717098e-02; 2 int W H^2 = 4.7897443877e-01; defect of (16.2) = -3.46e-05;  16*rhs(16.3) = 4.3167e+00;  max|u| = 5.9575e-01; D_tF=Th D_tu+Y residual 6.2e-01
+n*-n0=2.00: int lam om^2 = 1.1543678330e-01; 2 int W e^2 = 1.5077972244e-02; 2 int W H^2 = 1.3051426451e-01; defect of (16.2) = 4.91e-07;  16*rhs(16.3) = 1.1182e+00;  max|u| = 4.6683e-01; D_tF=Th D_tu+Y residual 1.5e-01

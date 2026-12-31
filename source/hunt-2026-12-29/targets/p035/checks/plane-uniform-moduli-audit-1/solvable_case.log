@@ -1,0 +1,6 @@
+mass of rho constant: 1
+rh = -x/(2*tau)  E rh^2 = 1/(2*tau)  E rh^4 = 3/(4*tau**2)  E (D rb)^2 = 1/(4*tau**2)
+(3.8) : True
+(3.9) : True
+(3.11): 3/(4*tau**2) <= 9 * 1/(4*tau**2)
+(3.13): d/dn log int rho alpha = 2*R*mu + 2*mu**2 - 2*sqrt(3)*mu/3 - 4/3 ; right side = 2*R*mu + 2*mu**2 - 2*sqrt(3)*mu/3 - 4/3 ; equal: True

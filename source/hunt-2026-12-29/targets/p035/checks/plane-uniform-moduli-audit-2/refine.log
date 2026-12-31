@@ -1,0 +1,15 @@
+--- refinement of the geometry (Lemma 1: p>0, gamma>0) and of sup E<u>_1
+Ny=2048 dn=0.0500: min p=-2.637e-02  min(gamma)=3.138e-02  max|a|=1.13139  min e=5.330e-02  max alpha=3.2450  max|m-y|/l=2.2947
+Ny=2048 dn=0.0125: min p=-5.171e-03  min(gamma)=1.338e-02  max|a|=1.14166  min e=2.995e-02  max alpha=3.2464  max|m-y|/l=2.2947
+Ny=4096 dn=0.0125: min p=-5.159e-03  min(gamma)=1.335e-02  max|a|=1.14170  min e=2.985e-02  max alpha=3.2461  max|m-y|/l=2.2770
+Ny=8192 dn=0.0063: min p=-1.683e-03  min(gamma)=1.027e-02  max|a|=1.14346  min e=2.584e-02  max alpha=3.2463  max|m-y|/l=2.2726
+Ny=1024 dn=0.0500 A=2: sup E<u>_1 = 1.0132e-03   |u|max=2.5889
+Ny=1024 dn=0.0500 A=3: sup E<u>_1 = 1.2370e-05   |u|max=1.1402
+Ny=2048 dn=0.0500 A=2: sup E<u>_1 = 1.0150e-03   |u|max=2.5816
+Ny=2048 dn=0.0500 A=3: sup E<u>_1 = 1.2407e-05   |u|max=1.1383
+Ny=2048 dn=0.0250 A=2: sup E<u>_1 = 1.0556e-03   |u|max=2.5827
+Ny=2048 dn=0.0250 A=3: sup E<u>_1 = 1.3035e-05   |u|max=1.1391
+Ny=2048 dn=0.0125 A=2: sup E<u>_1 = 1.0755e-03   |u|max=2.5830
+Ny=2048 dn=0.0125 A=3: sup E<u>_1 = 1.3348e-05   |u|max=1.1395
+Ny=4096 dn=0.0125 A=2: sup E<u>_1 = 1.0760e-03   |u|max=2.5812
+Ny=4096 dn=0.0125 A=3: sup E<u>_1 = 1.3356e-05   |u|max=1.1388

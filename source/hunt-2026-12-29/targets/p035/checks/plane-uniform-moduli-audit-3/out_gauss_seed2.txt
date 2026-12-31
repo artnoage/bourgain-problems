@@ -1,0 +1,10 @@
+N=128 seed=2 samples=32 Lambda=0.3589
+A=0.5: E int lam|D_t T|^2(n0)/Lam = 5.113e-02 +- 1.6e-02;  E int int lam|T'|^2/Lam = 6.221e-02 +- 1.5e-02;  mean P(|phat|>A) at n0 = 0.5288;  exp(-A^2/2)=0.882
+A=0.75: E int lam|D_t T|^2(n0)/Lam = 1.442e-02 +- 4.4e-03;  E int int lam|T'|^2/Lam = 2.183e-02 +- 7.2e-03;  mean P(|phat|>A) at n0 = 0.3735;  exp(-A^2/2)=0.755
+A=1.0: E int lam|D_t T|^2(n0)/Lam = 5.161e-03 +- 2.3e-03;  E int int lam|T'|^2/Lam = 6.190e-03 +- 2.7e-03;  mean P(|phat|>A) at n0 = 0.2334;  exp(-A^2/2)=0.607
+A=1.5: E int lam|D_t T|^2(n0)/Lam = 1.842e-04 +- 1.0e-04;  E int int lam|T'|^2/Lam = 1.354e-04 +- 8.0e-05;  mean P(|phat|>A) at n0 = 0.0835;  exp(-A^2/2)=0.325
+A=2.0: E int lam|D_t T|^2(n0)/Lam = 2.141e-07 +- 1.7e-07;  E int int lam|T'|^2/Lam = 5.756e-08 +- 4.9e-08;  mean P(|phat|>A) at n0 = 0.0247;  exp(-A^2/2)=0.135
+
+real	5m2.357s
+user	35m5.464s
+sys	0m0.973s

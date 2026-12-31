@@ -1,0 +1,100 @@
+seed0=21 configs=6000 M=8 pairs=51284 good=326059/454248 viol=0
+   case 6.1a count 70302 max |dV|/R = 7.635  allowed 600000
+   case 6.1b count 65084 max |dV|/R = 19.23  allowed 600000
+   case I.1 count 11373 max |dV|/R = 0  allowed 0
+   case I.2 count 17943 max |dV|/R = 33.7  allowed 2500
+   case II.1 count 5818 max |dV|/R = 3.996e-06  allowed 2
+   case II.2 count 511 max |dV|/R = 21.54  allowed 200000002
+   case III.1 count 12818 max |dV|/R = 4.994e-10  allowed 1
+   case III.2 count 2821 max |dV|/R = 21.54  allowed 200000001
+   control: max ratio, some point in a layer: 9.9e+14 ; R > eps2 min T: 2.2e+54
+seed0=22 configs=6000 M=10 pairs=57873 good=378089/527984 viol=0
+   case 6.1a count 72020 max |dV|/R = 17.46  allowed 600000
+   case 6.1b count 76790 max |dV|/R = 16.7  allowed 600000
+   case I.1 count 12329 max |dV|/R = 0  allowed 0
+   case I.2 count 19288 max |dV|/R = 26.53  allowed 2500
+   case II.1 count 6502 max |dV|/R = 4.503e-06  allowed 2
+   case II.2 count 840 max |dV|/R = 13.49  allowed 200000002
+   case III.1 count 15827 max |dV|/R = 4.995e-10  allowed 1
+   case III.2 count 3087 max |dV|/R = 30.95  allowed 200000001
+   control: max ratio, some point in a layer: 2.12e+18 ; R > eps2 min T: 1.49e+46
+seed0=23 configs=6000 M=12 pairs=64095 good=428132/595352 viol=0
+   case 6.1a count 72403 max |dV|/R = 5.468  allowed 600000
+   case 6.1b count 85711 max |dV|/R = 21.66  allowed 600000
+   case I.1 count 13593 max |dV|/R = 0  allowed 0
+   case I.2 count 18491 max |dV|/R = 42.09  allowed 2500
+   case II.1 count 7651 max |dV|/R = 4.853e-06  allowed 2
+   case II.2 count 1203 max |dV|/R = 12.53  allowed 200000002
+   case III.1 count 19409 max |dV|/R = 4.994e-10  allowed 1
+   case III.2 count 3748 max |dV|/R = 12.39  allowed 200000001
+   control: max ratio, some point in a layer: 1.99e+17 ; R > eps2 min T: 5.1e+17
+seed0=24 configs=6000 M=14 pairs=70960 good=472612/654992 viol=0
+   case 6.1a count 71129 max |dV|/R = 38.83  allowed 600000
+   case 6.1b count 93411 max |dV|/R = 23.52  allowed 600000
+   case I.1 count 14152 max |dV|/R = 0  allowed 0
+   case I.2 count 20498 max |dV|/R = 25.06  allowed 2500
+   case II.1 count 8224 max |dV|/R = 4.39e-06  allowed 2
+   case II.2 count 1248 max |dV|/R = 7.981  allowed 200000002
+   case III.1 count 22308 max |dV|/R = 4.992e-10  allowed 1
+   case III.2 count 4530 max |dV|/R = 33.84  allowed 200000001
+   control: max ratio, some point in a layer: 5.75e+60 ; R > eps2 min T: 1.78e+19
+seed0=25 configs=6000 M=16 pairs=82982 good=527575/727536 viol=0
+   case 6.1a count 74544 max |dV|/R = 14.81  allowed 600000
+   case 6.1b count 100648 max |dV|/R = 29.14  allowed 600000
+   case I.1 count 17107 max |dV|/R = 0  allowed 0
+   case I.2 count 21990 max |dV|/R = 32.9  allowed 2500
+   case II.1 count 10129 max |dV|/R = 4.858e-06  allowed 2
+   case II.2 count 1396 max |dV|/R = 4.143  allowed 200000002
+   case III.1 count 26181 max |dV|/R = 4.993e-10  allowed 1
+   case III.2 count 6179 max |dV|/R = 39.63  allowed 200000001
+   control: max ratio, some point in a layer: 5.58e+25 ; R > eps2 min T: 3.59e+24
+seed0=26 configs=2500 M=18 pairs=37281 good=240813/333096 viol=0
+   case 6.1a count 31411 max |dV|/R = 4.55  allowed 600000
+   case 6.1b count 45036 max |dV|/R = 28.5  allowed 600000
+   case I.1 count 7136 max |dV|/R = 0  allowed 0
+   case I.2 count 9187 max |dV|/R = 18.23  allowed 2500
+   case II.1 count 5002 max |dV|/R = 4.718e-06  allowed 2
+   case II.2 count 730 max |dV|/R = 14.4  allowed 200000002
+   case III.1 count 12523 max |dV|/R = 4.994e-10  allowed 1
+   case III.2 count 2703 max |dV|/R = 21.26  allowed 200000001
+   control: max ratio, some point in a layer: 3.65e+18 ; R > eps2 min T: 2.92e+20
+seed0=27 configs=2500 M=20 pairs=41261 good=261491/359728 viol=0
+   case 6.1a count 31955 max |dV|/R = 8.051  allowed 600000
+   case 6.1b count 48121 max |dV|/R = 19.89  allowed 600000
+   case I.1 count 7914 max |dV|/R = 0  allowed 0
+   case I.2 count 10714 max |dV|/R = 31.13  allowed 2500
+   case II.1 count 5223 max |dV|/R = 3.194e-06  allowed 2
+   case II.2 count 822 max |dV|/R = 16.76  allowed 200000002
+   case III.1 count 13459 max |dV|/R = 4.991e-10  allowed 1
+   case III.2 count 3129 max |dV|/R = 16.47  allowed 200000001
+   control: max ratio, some point in a layer: 8.19e+42 ; R > eps2 min T: 8.22e+37
+seed0=28 configs=2500 M=22 pairs=47651 good=284272/387016 viol=0
+   case 6.1a count 32542 max |dV|/R = 4.7  allowed 600000
+   case 6.1b count 51586 max |dV|/R = 12.74  allowed 600000
+   case I.1 count 8673 max |dV|/R = 0  allowed 0
+   case I.2 count 11716 max |dV|/R = 21.5  allowed 2500
+   case II.1 count 6294 max |dV|/R = 3.684e-06  allowed 2
+   case II.2 count 1027 max |dV|/R = 2.947  allowed 200000002
+   case III.1 count 16391 max |dV|/R = 4.994e-10  allowed 1
+   case III.2 count 3550 max |dV|/R = 18.11  allowed 200000001
+   control: max ratio, some point in a layer: 6.82e+17 ; R > eps2 min T: 4.83e+19
+seed0=61 configs=1200 M=26 pairs=26829 good=155217/212312 viol=0
+   case 6.1a count 16077 max |dV|/R = 2.869  allowed 600000
+   case 6.1b count 26232 max |dV|/R = 25  allowed 600000
+   case I.1 count 4752 max |dV|/R = 0  allowed 0
+   case I.2 count 6178 max |dV|/R = 10.54  allowed 2500
+   case II.1 count 4033 max |dV|/R = 4.481e-06  allowed 2
+   case II.2 count 496 max |dV|/R = 0.2914  allowed 200000002
+   case III.1 count 9173 max |dV|/R = 4.991e-10  allowed 1
+   case III.2 count 2197 max |dV|/R = 7.137  allowed 200000001
+   control: max ratio, some point in a layer: 4.51e+16 ; R > eps2 min T: 6.22e+16
+seed0=62 configs=1200 M=30 pairs=31019 good=173374/235416 viol=0
+   case 6.1a count 16253 max |dV|/R = 5.177  allowed 600000
+   case 6.1b count 28201 max |dV|/R = 8.289  allowed 600000
+   case I.1 count 5342 max |dV|/R = 0  allowed 0
+   case I.2 count 7108 max |dV|/R = 13.27  allowed 2500
+   case II.1 count 4508 max |dV|/R = 2.988e-06  allowed 2
+   case II.2 count 809 max |dV|/R = 10.78  allowed 200000002
+   case III.1 count 10576 max |dV|/R = 4.994e-10  allowed 1
+   case III.2 count 2676 max |dV|/R = 14.92  allowed 200000001
+   control: max ratio, some point in a layer: 1.99e+15 ; R > eps2 min T: 3.48e+16

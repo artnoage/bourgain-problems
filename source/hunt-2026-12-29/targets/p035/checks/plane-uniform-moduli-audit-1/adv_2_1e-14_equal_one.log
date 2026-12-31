@@ -1,0 +1,22 @@
+K=2 q=1e-14 masses=equal sign=+1: pts 3185, n from -90.7 to 2.0, max alpha 3.2516, min gamma 7.10e-07  [1s]
+  1: d=1*1[alpha<1], nbar=-3, dip(+0.25) R0=3    max    1.300 at n0=  -16.95 y=-3.07e-01 | running max per scale: 1.300
+  1: d=1*1[alpha<0.1], nbar=-3, dip(+0.25) R0=3  max    1.858 at n0=  -20.70 y=-2.93e-01 | running max per scale: 1.858
+  1: d=1*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    2.030 at n0=  -21.10 y=-2.93e-01 | running max per scale: 2.030
+  2: d=1*1[alpha<1e], nbar=-3, dip(+0.25) R0=3   max    2.009 at n0=  -21.10 y=-2.09e-01 | running max per scale: 2.009
+  2: d=1*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.083 at n0=  -21.20 y=-2.37e-01 | running max per scale: 2.083
+  1: d=10*1[alpha<1], nbar=-3, dip(+0.00) R0=3   max    0.783 at n0=  -16.90 y=-3.07e-01 | running max per scale: 0.783
+  1: d=10*1[alpha<0.1], nbar=-3, dip(+0.50) R0=3 max    1.652 at n0=  -22.80 y=+1.07e-01 | running max per scale: 1.652
+  1: d=10*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    1.987 at n0=  -21.10 y=-3.21e-01 | running max per scale: 1.987
+  2: d=10*1[alpha<1e], nbar=-3, dip(+0.25) R0=3  max    1.895 at n0=  -21.05 y=-1.95e-01 | running max per scale: 1.895
+  2: d=10*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.092 at n0=  -21.15 y=-2.37e-01 | running max per scale: 2.092
+  1: d=100*1[alpha<1], nbar=-3, peak(+0.25) R0=3 max    0.741 at n0=  -53.65 y=+1.08e-01 | running max per scale: 0.740
+  1: d=100*1[alpha<0.1], nbar=-3, peak(+0.00) R0=3 max    1.605 at n0=  -22.75 y=+1.07e-01 | running max per scale: 1.605
+  1: d=100*1[alpha<0.01], nbar=-3, dip(+0.25) R0=3 max    1.965 at n0=  -21.05 y=-3.35e-01 | running max per scale: 1.965
+  2: d=100*1[alpha<1e], nbar=-3, dip(+0.00) R0=3 max    1.835 at n0=  -21.05 y=-1.95e-01 | running max per scale: 1.835
+  2: d=100*1[alpha<0.1e], nbar=-3, dip(+0.25) R0=3 max    2.090 at n0=  -21.15 y=-2.37e-01 | running max per scale: 2.090
+  3: v=0.1V, d=0, nbar=-3, dip(+0.25) R0=3       max    1.751 at n0=  -21.40 y=-2.79e-01 | running max per scale: 1.751
+  3: v=1V, d=0, nbar=-3, dip(+0.25) R0=3         max    0.666 at n0=   -6.95 y=-3.91e-01 | running max per scale: 0.666
+  3: v=3V, d=0, nbar=-3, dip(+0.25) R0=3         max    0.326 at n0=   -4.15 y=-4.47e-01 | running max per scale: 0.326
+  4: v=0.3V, d=10*1[alpha<0.1], nbar=-3, dip(+0.25) R0=3 max    1.546 at n0=  -15.80 y=-3.21e-01 | running max per scale: 1.546
+  4: v=3V, d=10*1[alpha<0.1], nbar=-3, dip(+0.00) R0=3 max    0.345 at n0=  -73.00 y=+6.25e-15 | running max per scale: 0.330
+  [101s]

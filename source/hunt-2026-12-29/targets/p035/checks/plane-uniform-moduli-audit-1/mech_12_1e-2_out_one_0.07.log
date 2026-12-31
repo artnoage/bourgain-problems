@@ -1,0 +1,8 @@
+K=12 q=0.01 masses=out sign=+1: pts 8881, n from -118.3 to 2.0, max alpha 3.2548, min gamma 1.15e-07  [2s]
+  max |D log psi| of the smoothed weights: 0.467
+scales passed   T=nbar-n0    A/H     (3.10)   (3.12)rh^4  (3.12)(Drb)^2   2nd moment   err(3.13)   [maxima over starts and weights]
+       1            9.9     0.567     0.016      0.269        0.113          0.239     4.18e-03   [8s]
+       2           16.9     0.486     0.014      0.244        0.112          0.251     4.07e-03   [21s]
+       3           23.8     0.473     0.014      0.228        0.108          0.262     4.03e-03   [42s]
+       6           44.5     0.466     0.014      0.216        0.103          0.272     3.52e-03   [102s]
+      11           79.0     0.465     0.014      0.211        0.100          0.278     3.19e-03   [286s]

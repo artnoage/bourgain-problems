@@ -1,0 +1,20 @@
+K=2 q=1e-09 masses=equal sign=+1: pts 1768, n from -73.4 to 2.0, max alpha 3.2591, min gamma 6.53e-07  [0s]
+  resolved places exist for n >= -46.6; time range used: 49; min alpha there 1.7e-12, min V 6.7e-07
+  after 10 sources [10s]: C1: 0.71  C2: 0.38  C3: 0.73  C4 d=0: 0.38  C4 d>0: 0.13
+  after 20 sources [22s]: C1: 0.84  C2: 0.38  C3: 0.73  C4 d=0: 0.43  C4 d>0: 0.30
+  after 30 sources [31s]: C1: 0.84  C2: 0.38  C3: 0.75  C4 d=0: 0.43  C4 d>0: 0.30
+  after 40 sources [40s]: C1: 0.84  C2: 0.38  C3: 0.76  C4 d=0: 0.43  C4 d>0: 0.30
+  after 50 sources [51s]: C1: 1.01  C2: 0.38  C3: 0.78  C4 d=0: 0.55  C4 d>0: 0.50
+  after 60 sources [61s]: C1: 1.01  C2: 0.38  C3: 0.78  C4 d=0: 0.55  C4 d>0: 0.50
+  after 70 sources [69s]: C1: 1.01  C2: 0.38  C3: 0.78  C4 d=0: 0.55  C4 d>0: 0.50
+  after 80 sources [79s]: C1: 1.01  C2: 0.38  C3: 0.78  C4 d=0: 0.55  C4 d>0: 0.50
+  C1       max quotient 1.008 at n=-40.7 y=-5.56e-10  (chi at n=-37.5 y=+3.00e-10 w=1.0 T=0.5 osc=0.0)
+  C2       max quotient 0.376 at n=-31.9 y=+1.69e-10  (chi at n=-32.8 y=+1.69e-10 w=1.0 T=2.0 osc=2.5)
+  C3       max quotient 0.777 at n=-6.0 y=+4.94e-01  (chi at n=-5.6 y=-1.74e-01 w=0.4 T=0.5 osc=2.5)
+  C4 d=0   max quotient 0.545 at n=-34.5 y=-5.76e-07  (chi at n=-34.1 y=-4.74e-07 w=0.4 T=0.5 osc=2.5)
+  C4 d>0   max quotient 0.500 at n=-6.0 y=-2.14e-01  (chi at n=-5.6 y=-1.74e-01 w=0.4 T=0.5 osc=2.5)
+  C1       max quotient as a function of the time distance to the source (steps of 5): 1 0.0063 0.0059 0.0054 0.005 0.0048 0.0048 0.0047 0.0046 4.9e-06
+  C2       max quotient as a function of the time distance to the source (steps of 5): 0.38 0.0056 0.003 0.002 0.0017 0.0014 0.0011 0.00077 0.00045 1.1e-06
+  C3       max quotient as a function of the time distance to the source (steps of 5): 0.78 0.75 0.73 0.68 0.68 0.62 0.7 0.69 0.6 0.54
+  C4 d=0   max quotient as a function of the time distance to the source (steps of 5): 0.55 0.13 0.13 0.14 0.11 0.089 0.069 0.057 0.04 0.0062
+  C4 d>0   max quotient as a function of the time distance to the source (steps of 5): 0.5 0.13 0.13 0.13 0.13 0.13 0.14 0.13 0.027 0.00083

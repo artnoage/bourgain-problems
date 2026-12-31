@@ -1,0 +1,10 @@
+K=3 q=0.01 masses=equal sign=+1: pts 2306, n from -56.1 to 2.0, max alpha 3.2511, min gamma 2.50e-05  [0s]
+  d=100*1[alpha<1] BDF2 nbar=-3, peak(+0.00) R0=3 max    1.338 at n0=  -55.37 y=-1.30e-01 | running max per scale: 0.447 0.447 0.447 0.447 0
+  d=100*1[alpha<1] Euler nbar=-3, dip(+0.25) R0=3 max    0.742 at n0=  -55.82 y=-3.43e-01 | running max per scale: 0.589 0.609 0.665 0.720 0
+  d=100*1[alpha<1-1e-9] BDF2 nbar=0, dip(+0.50) R0=3 max    0.742 at n0=  -55.82 y=-3.47e-01 | running max per scale: 0.574 0.609 0.609 0.70
+  d=100*1[alpha<1-1e-9] Euler nbar=-3, dip(+0.25) R0=3 max    0.742 at n0=  -55.82 y=-3.47e-01 | running max per scale: 0.589 0.609 0.665 0.
+K=12 q=0.01 masses=equal sign=+1: pts 8881, n from -118.3 to 2.0, max alpha 3.2527, min gamma 3.93e-07  [2s]
+  d=100*1[alpha<1] BDF2 nbar=-3, dip(+0.00) R0=3 max    0.743 at n0= -117.98 y=+1.13e-17 | running max per scale: 0.579 0.582 0.663 0.720 0.
+  d=100*1[alpha<1] Euler nbar=-3, dip(+0.00) R0=3 max    0.742 at n0= -117.98 y=+1.13e-17 | running max per scale: 0.598 0.606 0.663 0.720 0
+  d=100*1[alpha<1-1e-9] BDF2 nbar=0, dip(+0.25) R0=3 max    0.747 at n0= -117.98 y=-3.47e-01 | running max per scale: 0.593 0.605 0.605 0.70
+  d=100*1[alpha<1-1e-9] Euler nbar=-3, dip(+0.25) R0=3 max    0.747 at n0= -117.98 y=-3.47e-01 | running max per scale: 0.597 0.606 0.663 0.

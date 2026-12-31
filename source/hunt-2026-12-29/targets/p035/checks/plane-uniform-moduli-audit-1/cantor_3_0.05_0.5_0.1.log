@@ -1,0 +1,11 @@
+K=3 q=0.05 p=0.5 bumps=8: pts 3078, n from -51.3 to 2.0, max alpha 3.2653, min gamma 9.15e-05  [0s]
+  Prop. 4, nbar=-3, peak(+0.50) R0=3             max    2.033 at n0=  -21.74 y=+4.55e-01 | running max per scale: 1.306 1.652 1.871 2.023 2.033 2.033 2.033 2.033 2.033 2.033
+  Thm 7(b) delta=0.3, nbar=0, peak(+0.25) R0=3   max    5.699 at n0=  -29.24 y=+1.07e-01 | running max per scale: 2.942 4.485 5.135 5.503 5.678 5.685 5.699 5.699 5.699 5.699 5.699
+  Thm 7(b) delta=0.1, nbar=0, peak(+0.00) R0=3   max   14.157 at n0=  -39.59 y=-1.85e-01 | running max per scale: 4.244 7.704 9.887 11.503 12.659 12.896 13.460 13.818 14.157 14.157 14.157
+  [7s]
+  phi_M with M=8.0: max 3.265  [8s]
+  Thm 7(a) delta=.3 kill=0.003*phi, nbar=-3, dip(+0.00) R0=3 max    5.124 at n0=  -50.99 y=+4.50e-01 | running max per scale: 3.444 4.331 4.732 4.947 5.056 5.106 5.120 5.123 5.124 5.124
+  Thm 7(a) delta=.3 kill=0.01*phi, nbar=-3, dip(+0.00) R0=3 max    5.322 at n0=  -50.99 y=+4.50e-01 | running max per scale: 3.501 4.436 4.872 5.112 5.239 5.299 5.316 5.320 5.321 5.322
+  Thm 7(a) delta=.3 kill=0.03*phi, nbar=-3, dip(+0.00) R0=3 max    5.967 at n0=  -50.99 y=+4.50e-01 | running max per scale: 3.672 4.757 5.307 5.634 5.823 5.923 5.954 5.963 5.966 5.967
+  Thm 7(a) delta=.3 kill=0.1*phi, nbar=-3, dip(+0.00) R0=3 max    9.689 at n0=  -50.99 y=+4.50e-01 | running max per scale: 4.360 6.147 7.294 8.142 8.813 9.329 9.546 9.634 9.670 9.685
+  [19s]

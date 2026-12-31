@@ -1,0 +1,18 @@
+Commands for the logs in this folder (python3 with numpy; run in this folder).
+t_levels2.py a b   > lev2_i.log     (a,b) = (1000,1100), (1100,1200), ..., (1500,1600), i = 0..5
+t_levels3.py a b   > lev3_a.log     (a,b) = (2000,2010), ..., (2050,2060)
+t_levels4.py a b   > lev4_a.log     (a,b) = (3000,3015), ..., (3045,3060)
+t_adv.py a b       > adv_i.log      (a,b) = (1000,11000), (11000,21000), ..., (51000,61000), i = 0..5
+t_adv2.py a b      > adv2_i.log     (a,b) = (100000,104000), (104000,108000), (108000,112000), i = 0..2
+t_control.py 1000 5000 > control.log        (negative control; reads t_adv.py)
+t_two3.py          > t_two3.log
+t_cross.py i 250   > cross_i.log    i = 1, 2, 3
+t_strand2.py i 200 > strand2_i.log  i = 1, 2, 3
+t_reduction.py a b > red_i.log      (a,b) = (0,60), (60,120), i = 0, 1
+t_prop11.py a b    > prop11_a.log   (a,b) = (0,80), (80,160)      (imports t_reduction.py)
+t_params.py        > t_params.log
+t_lemma2.py        > t_lemma2.log
+t_conflict.py      > conflict.log
+t_levels2-4, t_adv, t_adv2, t_reduction, t_prop11 and t_conflict stop with an AssertionError at the first violation.
+t_control, t_cross, t_strand2, t_params and t_lemma2 count violations or print the largest ratio (value / claimed bound).
+t_two3 only shows that two levels and two sizes occur.

@@ -1,0 +1,20 @@
+K=6 q=0.01 masses=out sign=-1: pts 3164, n from -76.8 to 2.0, max alpha 3.2602, min gamma -3.37e-03  [1s]
+  resolved places exist for n >= -51.8; time range used: 54; min alpha there 1.3e-04, min V 1.5e-04
+  after 10 sources [19s]: C1: 0.51  C2: 0.21  C3: 0.72  C4 d=0: 0.40  C4 d>0: 0.40
+  after 20 sources [35s]: C1: 0.77  C2: 0.25  C3: 0.72  C4 d=0: 0.45  C4 d>0: 0.40
+  after 30 sources [51s]: C1: 3.01  C2: 0.31  C3: 0.72  C4 d=0: 0.45  C4 d>0: 0.40
+  after 40 sources [67s]: C1: 3.01  C2: 0.31  C3: 0.72  C4 d=0: 0.45  C4 d>0: 0.40
+  after 50 sources [85s]: C1: 3.01  C2: 0.31  C3: 0.78  C4 d=0: 0.53  C4 d>0: 0.40
+  after 60 sources [104s]: C1: 3.01  C2: 0.37  C3: 0.78  C4 d=0: 0.53  C4 d>0: 0.40
+  after 70 sources [115s]: C1: 3.01  C2: 0.37  C3: 0.78  C4 d=0: 0.53  C4 d>0: 0.40
+  after 80 sources [131s]: C1: 3.01  C2: 0.37  C3: 0.78  C4 d=0: 0.53  C4 d>0: 0.40
+  C1       max quotient 3.011 at n=-44.3 y=-4.07e-11  (both at n=-40.9 y=+6.74e-11 w=1.0 T=0.5 osc=0.0)
+  C2       max quotient 0.370 at n=-11.3 y=-1.06e-03  (chi at n=-11.9 y=-1.06e-03 w=0.4 T=2.0 osc=2.5)
+  C3       max quotient 0.782 at n=-19.3 y=+1.18e-04  (chi at n=-18.6 y=+2.54e-03 w=1.0 T=1.0 osc=2.5)
+  C4 d=0   max quotient 0.532 at n=-15.7 y=-1.06e-03  (chi at n=-15.2 y=-1.60e-03 w=0.4 T=1.0 osc=2.5)
+  C4 d>0   max quotient 0.396 at n=-19.7 y=+5.48e-03  (chi at n=-18.7 y=+4.10e-03 w=1.0 T=0.5 osc=0.0)
+  C1       max quotient as a function of the time distance to the source (steps of 5): 3 0.006 0.0056 0.0056 0.0062 0.0062 0.006 0.0053 0.0029 0.0026
+  C2       max quotient as a function of the time distance to the source (steps of 5): 0.37 0.0063 0.003 0.0021 0.0014 0.00076 0.00014 2.8e-05 6.1e-06 2.8e-06
+  C3       max quotient as a function of the time distance to the source (steps of 5): 0.78 0.71 0.72 0.67 0.67 0.59 0.59 0.59 0.59 0.58
+  C4 d=0   max quotient as a function of the time distance to the source (steps of 5): 0.53 0.12 0.12 0.13 0.12 0.064 0.063 0.052 0.052 0.042
+  C4 d>0   max quotient as a function of the time distance to the source (steps of 5): 0.4 0.091 0.084 0.083 0.073 0.067 0.061 0.08 0.062 0.03

@@ -1,0 +1,144 @@
+seed0=3 configs=1500 M=6 good pairs=67437 viol=0  goodness: {True: 96646, 'PF': 88071, False: 100701, 'G6': 6151, 'G5': 27943}
+   case I.1 count 22376 max |dU|/R = 1.991  allowed 18  max |dF|/R = 989
+   case I.2 count 913 max |dU|/R = 0.9999  allowed 4  max |dF|/R = 0.9999
+   case II.1 count 15609 max |dU|/R = 1.734  allowed 246  max |dF|/R = 1.734
+   case III.1 count 28539 max |dU|/R = 1.973  allowed 42  max |dF|/R = 971.4
+   control: max |dU|/R if one point is not good: 7.854e+17
+seed0=4 configs=1500 M=6 good pairs=64639 viol=0  goodness: {'PF': 87663, False: 98814, True: 95312, 'G5': 27009, 'G6': 5518}
+   case I.1 count 20743 max |dU|/R = 1.995  allowed 18  max |dF|/R = 993.8
+   case I.2 count 794 max |dU|/R = 0.9999  allowed 4  max |dF|/R = 0.9999
+   case II.1 count 15193 max |dU|/R = 1.685  allowed 246  max |dF|/R = 1.685
+   case III.1 count 27909 max |dU|/R = 1.978  allowed 42  max |dF|/R = 932.7
+   control: max |dU|/R if one point is not good: 1.186e+15
+seed0=5 configs=1500 M=6 good pairs=67305 viol=0  goodness: {True: 98900, 'PF': 86136, False: 100581, 'G5': 26717, 'G6': 5654}
+   case I.1 count 21573 max |dU|/R = 1.995  allowed 18  max |dF|/R = 994.3
+   case I.2 count 1009 max |dU|/R = 1  allowed 4  max |dF|/R = 1
+   case II.1 count 15697 max |dU|/R = 1.805  allowed 246  max |dF|/R = 1.805
+   case III.1 count 29026 max |dU|/R = 1.983  allowed 42  max |dF|/R = 987.7
+   control: max |dU|/R if one point is not good: 2.605e+12
+seed0=6 configs=1500 M=6 good pairs=68113 viol=0  goodness: {'PF': 85779, True: 98034, False: 100185, 'G6': 5871, 'G5': 26403}
+   case I.1 count 21929 max |dU|/R = 1.998  allowed 18  max |dF|/R = 983.4
+   case I.2 count 1139 max |dU|/R = 1  allowed 4  max |dF|/R = 1
+   case II.1 count 15742 max |dU|/R = 1.708  allowed 246  max |dF|/R = 1.708
+   case III.1 count 29303 max |dU|/R = 1.985  allowed 42  max |dF|/R = 983.3
+   control: max |dU|/R if one point is not good: 2.584e+16
+seed0=31 configs=1000 M=6 good pairs=52310 viol=0  goodness: {'PF': 61986, False: 66216, True: 72091, 'N3 fails': 87674, 'G6': 7046, 'G5': 5877}
+   case 6.1a count 171607 max |V-v|/(eta rho) = 4.851e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 60408 max |V-v|/(eta rho) = 4.258e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 50534 max |V-v|/(eta rho) = 6.362e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 13643 max |dU|/R = 1.983  allowed 18  max |dF|/R = 991.5
+   case I.2 count 689 max |dU|/R = 0.9995  allowed 4  max |dF|/R = 0.9995
+   case II.1 count 13377 max |dU|/R = 1.879  allowed 246  max |dF|/R = 885.2
+   case III.1 count 24601 max |dU|/R = 1.905  allowed 42  max |dF|/R = 919.6
+   control: max |dU|/R if one point is not good: 2.514e+14
+seed0=32 configs=1000 M=6 good pairs=54068 viol=0  goodness: {True: 73049, 'PF': 60502, 'N3 fails': 85238, 'G5': 5954, False: 65304, 'G6': 6571}
+   case 6.1a count 175740 max |V-v|/(eta rho) = 2.296e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 60666 max |V-v|/(eta rho) = 6.284e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 51223 max |V-v|/(eta rho) = 6.917e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 14435 max |dU|/R = 1.977  allowed 18  max |dF|/R = 988.6
+   case I.2 count 736 max |dU|/R = 0.9999  allowed 4  max |dF|/R = 0.9999
+   case II.1 count 13644 max |dU|/R = 1.934  allowed 246  max |dF|/R = 953.6
+   case III.1 count 25253 max |dU|/R = 1.952  allowed 42  max |dF|/R = 968.5
+   control: max |dU|/R if one point is not good: 7.277e+14
+seed0=33 configs=1000 M=6 good pairs=53582 viol=0  goodness: {False: 65442, 'N3 fails': 85412, True: 71333, 'PF': 57444, 'G6': 6634, 'G5': 4743}
+   case 6.1a count 173876 max |V-v|/(eta rho) = 3.296e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 60469 max |V-v|/(eta rho) = 5.876e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 50448 max |V-v|/(eta rho) = 5.431e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 14151 max |dU|/R = 1.972  allowed 18  max |dF|/R = 981.3
+   case I.2 count 712 max |dU|/R = 1  allowed 4  max |dF|/R = 1
+   case II.1 count 13488 max |dU|/R = 1.923  allowed 246  max |dF|/R = 928.5
+   case III.1 count 25231 max |dU|/R = 1.914  allowed 42  max |dF|/R = 926.3
+   control: max |dU|/R if one point is not good: 2.249e+12
+seed0=34 configs=1000 M=7 good pairs=42582 viol=0  goodness: {'PF': 58357, True: 66737, False: 66948, 'G5': 19336, 'G6': 4154, 'N3 fails': 92164}
+   case 6.1a count 162533 max |V-v|/(eta rho) = 229.8  allowed 320000  max |dF|/R = 0
+   case 6.1b count 55984 max |V-v|/(eta rho) = 2.966e-08  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 50457 max |V-v|/(eta rho) = 5.304e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 13156 max |dU|/R = 1.992  allowed 18  max |dF|/R = 969.4
+   case I.2 count 588 max |dU|/R = 0.9956  allowed 4  max |dF|/R = 0.9956
+   case II.1 count 10025 max |dU|/R = 1.701  allowed 246  max |dF|/R = 1.701
+   case III.1 count 18813 max |dU|/R = 1.99  allowed 42  max |dF|/R = 954.2
+   control: max |dU|/R if one point is not good: 2.799e+18
+seed0=41 configs=800 M=5 good pairs=62918 viol=0  goodness: {'PF': 54123, True: 64799, 'N3 fails': 36868, False: 48015, 'G5': 3910, 'G6': 6789}
+   case 6.1a count 182897 max |V-v|/(eta rho) = 2.254e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 72697 max |V-v|/(eta rho) = 5.213e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 85629 max |V-v|/(eta rho) = 6.45e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 6324 max |dU|/R = 1.982  allowed 18  max |dF|/R = 991.1
+   case I.2(i) count 1211 max |dU|/R = 0.9997  allowed 4  max |dF|/R = 0.9997
+   case I.2(ii) boundary count 17091 max |dU|/R = 971.5  allowed 1001  max |dF|/R = 971.5
+   case II.1 count 7148 max |dU|/R = 1.83  allowed 246  max |dF|/R = 883.7
+   case II.2 boundary count 5211 max |dU|/R = 788.5  allowed 1001  max |dF|/R = 788.5
+   case III.1 count 11775 max |dU|/R = 1.882  allowed 42  max |dF|/R = 900.5
+   case III.2 boundary count 14158 max |dU|/R = 971.4  allowed 1001  max |dF|/R = 971.4
+   control: max |dU|/R if one point is not good: 3.6e+08
+seed0=42 configs=800 M=5 good pairs=61323 viol=0  goodness: {True: 64537, 'PF': 52104, 'N3 fails': 36094, False: 46587, 'G6': 6504, 'G5': 4112}
+   case 6.1a count 191047 max |V-v|/(eta rho) = 2.706e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 73172 max |V-v|/(eta rho) = 4.982e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 87757 max |V-v|/(eta rho) = 4.982e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 5701 max |dU|/R = 1.984  allowed 18  max |dF|/R = 989.4
+   case I.2(i) count 1090 max |dU|/R = 0.999  allowed 4  max |dF|/R = 0.999
+   case I.2(ii) boundary count 17164 max |dU|/R = 968.6  allowed 1001  max |dF|/R = 968.6
+   case II.1 count 7158 max |dU|/R = 1.826  allowed 246  max |dF|/R = 851.7
+   case II.2 boundary count 5020 max |dU|/R = 877.7  allowed 1001  max |dF|/R = 877.7
+   case III.1 count 11051 max |dU|/R = 1.902  allowed 42  max |dF|/R = 940.3
+   case III.2 boundary count 14139 max |dU|/R = 903.5  allowed 1001  max |dF|/R = 903.5
+   control: max |dU|/R if one point is not good: 6.836e+06
+seed0=43 configs=800 M=5 good pairs=59419 viol=0  goodness: {True: 65325, False: 47409, 'PF': 53097, 'N3 fails': 35896, 'G6': 6713, 'G5': 3880}
+   case 6.1a count 189119 max |V-v|/(eta rho) = 9777  allowed 320000  max |dF|/R = 0
+   case 6.1b count 74504 max |V-v|/(eta rho) = 6.716e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 86907 max |V-v|/(eta rho) = 6.637e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 6269 max |dU|/R = 1.963  allowed 18  max |dF|/R = 974.3
+   case I.2(i) count 1026 max |dU|/R = 0.9995  allowed 4  max |dF|/R = 0.9995
+   case I.2(ii) boundary count 16475 max |dU|/R = 955.1  allowed 1001  max |dF|/R = 955.1
+   case II.1 count 6506 max |dU|/R = 1.799  allowed 246  max |dF|/R = 834.6
+   case II.2 boundary count 5403 max |dU|/R = 852.1  allowed 1001  max |dF|/R = 852.1
+   case III.1 count 10902 max |dU|/R = 1.964  allowed 42  max |dF|/R = 973.9
+   case III.2 boundary count 12838 max |dU|/R = 921.7  allowed 1001  max |dF|/R = 921.7
+   control: max |dU|/R if one point is not good: 8.463e+15
+seed0=45 configs=700 M=8 good pairs=52133 viol=0  goodness: {False: 47052, 'PF': 50198, True: 64587, 'N3 fails': 29422, 'G6': 5925, 'G5': 3754}
+   case 6.1a count 152551 max |V-v|/(eta rho) = 1.456e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 64868 max |V-v|/(eta rho) = 2.398e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 69238 max |V-v|/(eta rho) = 4.232e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 5508 max |dU|/R = 1.96  allowed 18  max |dF|/R = 974.9
+   case I.2(i) count 979 max |dU|/R = 0.999  allowed 4  max |dF|/R = 0.999
+   case I.2(ii) boundary count 12971 max |dU|/R = 946.8  allowed 1001  max |dF|/R = 946.8
+   case II.1 count 6479 max |dU|/R = 1.878  allowed 246  max |dF|/R = 893.6
+   case II.2 boundary count 4240 max |dU|/R = 594.3  allowed 1001  max |dF|/R = 594.3
+   case III.1 count 10894 max |dU|/R = 1.909  allowed 42  max |dF|/R = 919
+   case III.2 boundary count 11062 max |dU|/R = 890  allowed 1001  max |dF|/R = 890
+   control: max |dU|/R if one point is not good: 1.718e+09
+seed0=46 configs=700 M=8 good pairs=55409 viol=0  goodness: {True: 66538, 'PF': 48487, False: 47043, 'N3 fails': 29361, 'G6': 6218, 'G5': 3854}
+   case 6.1a count 156205 max |V-v|/(eta rho) = 1.116e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 65800 max |V-v|/(eta rho) = 8.091e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 75307 max |V-v|/(eta rho) = 8.091e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 5904 max |dU|/R = 2  allowed 18  max |dF|/R = 999.9
+   case I.2(i) count 814 max |dU|/R = 1  allowed 4  max |dF|/R = 1
+   case I.2(ii) boundary count 13649 max |dU|/R = 970.8  allowed 1001  max |dF|/R = 970.8
+   case II.1 count 6719 max |dU|/R = 1.754  allowed 246  max |dF|/R = 841.4
+   case II.2 boundary count 4569 max |dU|/R = 899.5  allowed 1001  max |dF|/R = 899.5
+   case III.1 count 11536 max |dU|/R = 1.902  allowed 42  max |dF|/R = 930.5
+   case III.2 boundary count 12218 max |dU|/R = 970.4  allowed 1001  max |dF|/R = 970.4
+   control: max |dU|/R if one point is not good: 2.004e+18
+seed0=47 configs=700 M=8 good pairs=58054 viol=0  goodness: {True: 65388, False: 47055, 'PF': 49695, 'N3 fails': 27560, 'G6': 6013, 'G5': 3461}
+   case 6.1a count 160832 max |V-v|/(eta rho) = 4932  allowed 320000  max |dF|/R = 0
+   case 6.1b count 68192 max |V-v|/(eta rho) = 6.75e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 78843 max |V-v|/(eta rho) = 3.797e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 5357 max |dU|/R = 1.986  allowed 18  max |dF|/R = 992.9
+   case I.2(i) count 959 max |dU|/R = 0.9987  allowed 4  max |dF|/R = 0.9987
+   case I.2(ii) boundary count 16523 max |dU|/R = 976.8  allowed 1001  max |dF|/R = 976.8
+   case II.1 count 6255 max |dU|/R = 1.796  allowed 246  max |dF|/R = 805.6
+   case II.2 boundary count 5029 max |dU|/R = 862.2  allowed 1001  max |dF|/R = 862.2
+   case III.1 count 9637 max |dU|/R = 1.956  allowed 42  max |dF|/R = 969.4
+   case III.2 boundary count 14294 max |dU|/R = 946.5  allowed 1001  max |dF|/R = 946.5
+   control: max |dU|/R if one point is not good: 5.631e+15
+seed0=44 configs=800 M=5 good pairs=40712 viol=0  goodness: {'PF': 51089, False: 48342, True: 51125, 'G6': 3167, 'G5': 20169, 'N3 fails': 45011}
+   case 6.1a count 147742 max |V-v|/(eta rho) = 2.04e+04  allowed 320000  max |dF|/R = 0
+   case 6.1b count 52350 max |V-v|/(eta rho) = 1.741e-09  allowed 320000  max |dF|/R = 0
+   case 6.1b lower level count 62844 max |V-v|/(eta rho) = 3.872e+04  allowed 320000  max |dF|/R = 0
+   case I.1 count 6570 max |dU|/R = 1.998  allowed 18  max |dF|/R = 982.1
+   case I.2(i) count 825 max |dU|/R = 1  allowed 4  max |dF|/R = 1
+   case I.2(ii) boundary count 7615 max |dU|/R = 1.942  allowed 1001  max |dF|/R = 1.942
+   case II.1 count 5408 max |dU|/R = 1.48  allowed 246  max |dF|/R = 1.48
+   case II.2 boundary count 2857 max |dU|/R = 1.943  allowed 1001  max |dF|/R = 1.943
+   case III.1 count 9352 max |dU|/R = 1.974  allowed 42  max |dF|/R = 979
+   case III.2 boundary count 8085 max |dU|/R = 1.943  allowed 1001  max |dF|/R = 1.943
+   control: max |dU|/R if one point is not good: 2.862e+18

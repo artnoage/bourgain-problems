@@ -1,0 +1,7 @@
+upper bound constant: sup = r/(pi*k)  (expected r/(pi k)) True
+pointwise variance of V: r**2/(2*pi**2*k**2)  (expected r^2/(2 pi^2 k^2)) True
+R= 1:    2 frequencies  Pi <= sigma/pi = 0.4502   E||.|| >= 0.2378 (test function pot/Lip)   quotient <= 1.89
+R= 2:    6 frequencies  Pi <= sigma/pi = 0.5955   E||.|| >= 0.2281 (test function pot/Lip)   quotient <= 2.61
+R= 4:   24 frequencies  Pi <= sigma/pi = 0.7536   E||.|| >= 0.2467 (test function pot/Lip)   quotient <= 3.06
+R= 8:   98 frequencies  Pi <= sigma/pi = 0.8886   E||.|| >= 0.2642 (test function pot/Lip)   quotient <= 3.36
+R=16:  398 frequencies  Pi <= sigma/pi = 1.0060   E||.|| >= 0.2709 (test function pot/Lip)   quotient <= 3.71

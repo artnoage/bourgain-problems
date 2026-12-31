@@ -1,0 +1,36 @@
+eps'      ~ 1e-5
+varkappa  ~ 1e-4
+beta0     ~ 1e-9
+theta0    ~ 1e-5
+H         ~ 1e+5
+beta5     ~ 1e-13
+beta      ~ 1e-12
+K_A       ~ 1e+15
+tau       ~ 1e-44
+beta1     ~ 1e-40
+K0        ~ 1e+71
+K2        ~ 1e+47
+theta     ~ 1e-20
+K3        ~ 1e+22
+K4        ~ 1e+21
+K6        ~ 1e+44
+eps2      ~ 1e-109
+m0        ~ 1e+4
+K7        ~ 1e+26
+K8        ~ 1e+52
+eps       ~ 1e-124
+c_sigma   ~ 1e-172
+K9        ~ 1e+210
+violated: []
+1 10 10 violated: []
+1 10 1000 violated: []
+1 10000 10 violated: []
+1 10000 1000 violated: []
+3 10 10 violated: []
+3 10 1000 violated: []
+3 10000 10 violated: []
+3 10000 1000 violated: []
+100 10 10 violated: []
+100 10 1000 violated: []
+100 10000 10 violated: []
+100 10000 1000 violated: []

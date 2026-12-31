@@ -1,0 +1,13 @@
+e = 4/3 sech^2            : True
+p = 2e, gamma = 0         : True True
+(2.2) stationary          : True
+(2.3) stationary          : True
+equation of a stationary  : True
+alpha_m = 3.25193; alpha/e^(2/3) = 2.6844;  <alpha> = 1.000000, <e> = 0.333333, <V> = 0.500000
+delta=0.3: lam(delta)=0.08431, lam(2 delta)=0.08588; limit of the ratio of Theorem 7(b) for T->inf: at the middle 6.954, sup 7.281 at |theta|=9.1;   2/delta=6.67
+delta=0.1: lam(delta)=0.04391, lam(2 delta)=0.07332; limit of the ratio of Theorem 7(b) for T->inf: at the middle 20.218, sup 20.497 at |theta|=25.0;   2/delta=20.00
+delta=0.03: lam(delta)=0.01448, lam(2 delta)=0.02788; limit of the ratio of Theorem 7(b) for T->inf: at the middle 66.868, sup 67.136 at |theta|=25.0;   2/delta=66.67
+delta=0.01: lam(delta)=0.00494, lam(2 delta)=0.00977; limit of the ratio of Theorem 7(b) for T->inf: at the middle 200.198, sup 200.462 at |theta|=25.0;   2/delta=200.00
+Theorem 7(a), limits for T->inf with d = kappa alpha: sup g/w_k, where (-L+kappa alpha-lam_w) B = 0, A = (-L+kappa alpha-lam_J)^{-1}(alpha h) ...
+  delta=0.3: lam_J=0.0833;  kappa=0.003: lam_w=0.0030, 1/(lam_J-lam_w)=12.4;  kappa=0.01: lam_w=0.0098, 1/(lam_J-lam_w)=13.6;  kappa=0.03: lam_w=0.0281, 1/(lam_J-lam_w)=18.1;  kappa=0.1: lam_w=0.0745, 1/(lam_J-lam_w)=113.4
+  delta=0.1: lam_J=0.0439;  kappa=0.003: lam_w=0.0030, 1/(lam_J-lam_w)=24.4;  kappa=0.01: lam_w=0.0098, 1/(lam_J-lam_w)=29.3;  kappa=0.03: lam_w=0.0281, 1/(lam_J-lam_w)=63.1;  kappa=0.1: lam_w=0.0745, 1/(lam_J-lam_w)=none (unbounded)
