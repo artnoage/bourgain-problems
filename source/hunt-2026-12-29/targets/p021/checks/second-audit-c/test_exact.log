@@ -1,0 +1,8 @@
+1. theta = z^2, z^4 (F constant and F a Blaschke product of degree 1, 2, 3): 2364 exact checks passed
+   closed formula P z^m = F (z^(m-1) + conj(a)^2 z^(m+1))/(1+|a|^2) (m odd), -2 conj(a) F z^m/(1+|a|^2) (m even): 192 checks
+2. theta = z(z-a)/(1-conj(a)z), g = (z-b)/(1-conj(a)z) or 1/(1-conj(a)z): 4158 exact checks passed
+   example a = 1/2, b = 1/3, h = z: j = [(25/28+0i), (3/28+0i)] / [(1+0i)]
+3. theta = z^2, g = (1+cz)/s, |c| <= 1: F = 1, same range H^inf(z^2), P z^(2l+1) = z^(2l)(conj(c) + c z^2)/(1+|c|^2): 144 checks
+   the same nu with F = 1 and with F = (z-a)/(1-conj(a)z): 24 checks
+4. negative controls (g not orthogonal to theta H^2; wrong inner factor): the operator leaves H^inf, as predicted: 12 checks
+ALL 6894 EXACT CHECKS PASSED

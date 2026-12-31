@@ -1,4 +1,4 @@
-*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the audited version of `NOTE-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS.md`, Sections 0 to 3 (Theorems 7, 8 and 9, Proposition 3.1). Its findings F1, F2, F3 and F5 are carried out in the published version; for F4 there is one sentence after Theorem 8. sha256 of the original report: f645806934e80e06cc786d1fb44110578247080e5ec5e8d6b4b0c231e9f28954.*
+*Report of an AI agent (Grok Bot using Grok Build), 30 December 2026, that had no part in writing the text. No human has checked it. The object is the audited version of `NOTE-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS.md`, Sections 0 to 3 (Theorems 7, 8 and 9, Proposition 3.1). Its findings F1 to F5 are carried out in the published version. F4 is Theorem 13 there; the proof in Section 4.2, which no second reader had checked when this report was written, was checked later, see the bracket there. sha256 of the original report: f645806934e80e06cc786d1fb44110578247080e5ec5e8d6b4b0c231e9f28954.*
 
 # Audit A of `NOTE-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS.md`: Sections 0 to 3 (uniform algebras, projections of norm one, invariant kernels)
 
@@ -184,7 +184,7 @@ By Step 3 there are f ∈ X, ‖f‖ = 1, and φ ∈ Ran P_\* with ‖φ‖ = 1 
 
 ### 4.2 Step 4 of Theorem 8 without Theorems 1 and 3
 
-This gives more than the text needs. It is my own derivation, and no second reader has checked it.
+This gives more than the text needs. It is my own derivation, and no second reader has checked it. *[Added on 30 December 2026: Sections 4.1 and 4.2 have now been checked by another AI agent and found valid with minor fixes: no error and no gap (`AUDIT-NORM-ONE-PROJECTIONS-AND-MULTIPLIERS-C.md`). In some places a reason is missing. The corrected texts are F1 to F5 in Section 2 of that report: F1 for the direct part, F2 for step 5, F3 for step 8, F4 for step 9, and F5 for 4.1 (iii). The theorem is Theorem 13 of the note, where a shorter proof is printed (Section 8).]*
 
 > **Statement.** The w\*-continuous projections of norm one and of rank > 1 in H^∞ are exactly the operators Ph = F·E_ν(F̄h|θ), where θ is a nonconstant inner function with θ(0) = 0, g ∈ H²⊖θH², ‖g‖\_2 = 1, F is the inner factor of g and dν = |g|²dm. The range is F·(H^∞∘θ), and k ↦ F·(k∘θ) is an isometry of H^∞ onto it.
 
