@@ -1,0 +1,27 @@
+v=2*2*cos(2pi x)+2*0.15*sin(4pi x), omega=cubic
+  n1=  12 e1=-4.260892 slopes -6.92 6.48  L(e1)=0.72373 acc=1.000  -log gap=  10.6993  minus L|n1|= 2.0145 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -17 e1=-0.928674 slopes 17.18 -21.64  L(e1)=0.69064 acc=1.000  -log gap=  14.4019  minus L|n1|= 2.6610 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  23 e1=+4.471550 slopes -1.35 1.35  L(e1)=0.72683 acc=1.000  -log gap=  22.3076  minus L|n1|= 5.5905 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -31 e1=+4.423790 slopes -3.65 3.53  L(e1)=0.72612 acc=1.000  -log gap=  25.0362  minus L|n1|= 2.5264 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  40 e1=-1.135752 slopes -21.03 16.82  L(e1)=0.69158 acc=1.000  -log gap=  30.9999  minus L|n1|= 3.3369 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  60 e1=-1.061449 slopes 17.02 -21.36  L(e1)=0.69122 acc=1.000  -log gap=  42.4739  minus L|n1|= 1.0007 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -85 e1=+4.340584 slopes -5.78 5.47  L(e1)=0.72490 acc=1.000  -log gap=  64.5751  minus L|n1|= 2.9585 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= 120 e1=+4.003974 slopes 6.49 -6.91  L(e1)=0.72009 acc=1.000  -log gap=  92.1713  minus L|n1|= 5.7608 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+v=2*3*cos(2pi x)+2*0.3*sin(4pi x), omega=cubic
+  n1=  12 e1=-6.009453 slopes -13.47 12.21  L(e1)=1.14283 acc=1.000  -log gap=  15.0406  minus L|n1|= 1.3267 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -17 e1=-1.395988 slopes 27.63 -39.30  L(e1)=1.09301 acc=1.000  -log gap=  20.6917  minus L|n1|= 2.1105 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  23 e1=+6.398616 slopes -2.63 2.56  L(e1)=1.14861 acc=1.000  -log gap=  31.3747  minus L|n1|= 4.9567 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -31 e1=+6.314754 slopes -6.90 6.56  L(e1)=1.14735 acc=1.000  -log gap=  37.4362  minus L|n1|= 1.8683 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  40 e1=+1.745608 slopes 27.04 -37.90  L(e1)=1.09494 acc=1.000  -log gap=  46.5679  minus L|n1|= 2.7701 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  60 e1=-1.620226 slopes 27.30 -38.51  L(e1)=1.09420 acc=1.000  -log gap=  66.1500  minus L|n1|= 0.4980 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -85 e1=+6.160049 slopes -10.94 10.10  L(e1)=1.14504 acc=1.000  -log gap=  99.6379  minus L|n1|= 2.3093 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= 120 e1=+5.486888 slopes 14.07 -15.88  L(e1)=1.13533 acc=1.000  -log gap= 141.0772  minus L|n1|= 4.8376 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+v=2*3*cos(2pi x)+2*0.3*sin(4pi x), omega=golden
+  n1=  12 e1=+1.099711 slopes 16.43 -19.81  L(e1)=1.09016 acc=1.000  -log gap=  15.1512  minus L|n1|= 2.0692 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -17 e1=+0.097472 slopes 25.43 -35.41  L(e1)=1.08795 acc=1.000  -log gap=  19.9341  minus L|n1|= 1.4390 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  23 e1=+4.951516 slopes 20.03 -24.18  L(e1)=1.12691 acc=1.000  -log gap=  27.2278  minus L|n1|= 1.3089 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -31 e1=+5.529048 slopes -19.96 17.18  L(e1)=1.13498 acc=1.000  -log gap=  38.4058  minus L|n1|= 3.2214 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  40 e1=+4.137750 slopes -28.42 22.54  L(e1)=1.11633 acc=1.000  -log gap=  46.7826  minus L|n1|= 2.1292 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1=  60 e1=-6.094684 slopes -10.73 9.93  L(e1)=1.14324 acc=1.000  -log gap=  71.5109  minus L|n1|= 2.9165 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= -85 e1=+0.481158 slopes 24.45 -33.48  L(e1)=1.08835 acc=1.000  -log gap=  96.7047  minus L|n1|= 4.1949 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750
+  n1= 120 e1=-5.481956 slopes -20.58 17.65  L(e1)=1.13431 acc=1.000  -log gap= 140.6687  minus L|n1|= 4.5517 | Im zeta/(gap/|a_b-a_j|)=1.00000000 winding=1.000000 min|D| on circle/(gap^2)=0.750

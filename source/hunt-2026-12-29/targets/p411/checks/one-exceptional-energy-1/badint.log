@@ -1,0 +1,12 @@
+non-even: 5cos(2pi x)+0.75 sin(4pi x)
+   T=6 histogram of the maximal number of disjoint bad intervals: {0: 107, 1: 133}
+   T=10 histogram of the maximal number of disjoint bad intervals: {0: 119, 1: 121}
+   e=-5.16928 L=1.0065 slopes/(2 pi) on [0,.01],[.01,.02],..:  1.000 1.000 1.000 1.000
+   e=-4.97925 L=1.0007 slopes/(2 pi) on [0,.01],[.01,.02],..:  1.000 1.000 1.000 1.000
+   e=-4.18282 L=0.9766 slopes/(2 pi) on [0,.01],[.01,.02],..:  1.000 1.000 1.000 1.000
+acceleration two: 6cos(4pi x)+0.5 cos(2pi x+1)
+   T=6 histogram of the maximal number of disjoint bad intervals: {0: 85, 1: 147, 2: 8}
+   T=10 histogram of the maximal number of disjoint bad intervals: {0: 120, 1: 120}
+   e=-5.88337 L=1.0986 slopes/(2 pi) on [0,.01],[.01,.02],..:  2.000 2.000 2.000 2.000
+   e=+2.03251 L=1.0987 slopes/(2 pi) on [0,.01],[.01,.02],..:  1.999 2.000 2.000 2.000
+   e=-6.32598 L=1.2892 slopes/(2 pi) on [0,.01],[.01,.02],..:  1.000 1.000 1.000 1.966

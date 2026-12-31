@@ -1,0 +1,11 @@
+GPS a=2.5 b=0.3  max |Re m_{0.02}-Re m_{0.04}| = 1.4e-04
+   explicit l~' agrees with Re m_{0.02}: 2.0e-04
+   eps=1e-01: |Re m(e+i eps) - l~'(e)|: median 0.1302, 80%-quantile 0.2698, max 0.9195 ;  median density -Im m/pi = 0.1249
+   eps=1e-02: |Re m(e+i eps) - l~'(e)|: median 0.0145, 80%-quantile 0.3948, max 1.3946 ;  median density -Im m/pi = 0.1905
+   eps=1e-03: |Re m(e+i eps) - l~'(e)|: median 0.0025, 80%-quantile 0.0820, max 2.2228 ;  median density -Im m/pi = 0.1927
+   eps=1e-04: |Re m(e+i eps) - l~'(e)|: median 0.0061, 80%-quantile 0.0148, max 7.1767 ;  median density -Im m/pi = 0.1999
+5cos+0.6 sin4pi x  max |Re m_{0.02}-Re m_{0.04}| = 6.4e-05
+   eps=1e-01: |Re m(e+i eps) - l~'(e)|: median 0.0636, 80%-quantile 0.1753, max 0.6397 ;  median density -Im m/pi = 0.1363
+   eps=1e-02: |Re m(e+i eps) - l~'(e)|: median 0.0120, 80%-quantile 0.1864, max 1.3797 ;  median density -Im m/pi = 0.1721
+   eps=1e-03: |Re m(e+i eps) - l~'(e)|: median 0.0027, 80%-quantile 0.0222, max 0.5779 ;  median density -Im m/pi = 0.1719
+   eps=1e-04: |Re m(e+i eps) - l~'(e)|: median 0.0153, 80%-quantile 0.0233, max 0.1095 ;  median density -Im m/pi = 0.1751
