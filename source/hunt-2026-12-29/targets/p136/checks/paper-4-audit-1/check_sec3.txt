@@ -1,0 +1,16 @@
+PTE cells: (C1), (C2) and the chains hold for 0<=c<3000; chain starts [0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047]
+Thue-Morse cells: (C1), (C2), (3.13) hold for the tested j; r_4094, r_4095 = 5 6  beta_4095= 128
+(N1), (N2), (N3) hold for j<20000; max rho_j'/rho_j in (N3) = 1.1400 (allowed 2, proof 2^(5/8)=1.5422)
+Lemma 3.2(b): 210 tests with g=1/(x-p); max quotient 0.045
+(3.2)=(3.5) and invariance (iii): max relative error 7.5e-12
+(3.8): max relative error 1.7e-13
+  mode 1  |grad_n P|/|v|_(n) for |v|_(n) scaled by 1,.1,.01,1e-4,1e-6: 1.046e+00 1.046e+00 1.046e+00 1.050e+00 0.000e+00
+  mode 4  |grad_n P|/|v|_(n) for |v|_(n) scaled by 1,.1,.01,1e-4,1e-6: 2.853e-01 2.853e-01 2.853e-01 2.715e-01 0.000e+00
+  mode 13  |grad_n P|/|v|_(n) for |v|_(n) scaled by 1,.1,.01,1e-4,1e-6: 2.952e-01 2.952e-03 2.824e-05 0.000e+00 0.000e+00
+  mode 49  |grad_n P|/|v|_(n) for |v|_(n) scaled by 1,.1,.01,1e-4,1e-6: 3.241e+00 1.649e-01 1.366e-01 1.392e-01 0.000e+00
+  mode 61  |grad_n P|/|v|_(n) for |v|_(n) scaled by 1,.1,.01,1e-4,1e-6: 1.247e-01 2.999e-01 3.020e-01 3.162e-01 0.000e+00
+formulas for U_j, W_j, h, V in the proof of Prop. 3.3: max relative error 1.9e-13
+
+real	0m1.391s
+user	0m1.367s
+sys	0m0.024s

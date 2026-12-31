@@ -1,0 +1,41 @@
+ok   (D2) |v_i| <= 1.385  lhs<= 1.3844373  rhs>= 1.385
+ok   delta_* <= 0.029  lhs<= 0.028007651  rhs>= 0.029
+ok   (2.9) lower  lhs<= 0.98  rhs>= 0.98994949
+ok   (2.9) upper  lhs<= 1.0099505  rhs>= 1.02
+ok   a_i lower  lhs<= 0.979  rhs>= 0.97994949
+ok   a_i upper  lhs<= 1.0199505  rhs>= 1.02
+ok   mu_i lower  lhs<= 0.7  rhs>= 0.70685921
+ok   (2.10) factor  lhs<= 1.030303  rhs>= 1.04
+ok   (2.12) second  lhs<= 0.002525  rhs>= 0.003
+ok   eta  lhs<= 0.14594  rhs>= 0.146
+ok   tau  lhs<= 0.1168  rhs>= 0.117
+ok   1.02 tau+0.51 tau^2 <= 1.25 tau  lhs<= 1.07967  rhs>= 1.25
+ok   coefficient of chi  lhs<= -0.0177  rhs>= 0.0
+ok   final coefficient of chi  lhs<= 0.039  rhs>= 0.039248
+ok   (b) coefficient of G  lhs<= 1.031665  rhs>= 1.04
+ok   (b) coefficient of beta^2  lhs<= 0.24  rhs>= 0.24117647
+ok   (b) sin^2  lhs<= 1.0416667  rhs>= 1.05
+ok   1-cos t >= 0.4 t^2  lhs<= 0.4  rhs>= 0.45969769
+ok   |a|,|b| <= 1/4  lhs<= 0.21666667  rhs>= 0.25
+ok   (2.16) second case  lhs<= 0.009  rhs>= 0.009375
+ok   (2.16) x>=1, x<=pi  lhs<= 0.15  rhs>= 0.15852902
+ok   (2.16) x>=pi  lhs<= 0.15  rhs>= 0.68169011
+ok   (2.16) x<=1  lhs<= 0.15  rhs>= 0.15833333
+ok   sqrt 6000  lhs<= 77.459667  rhs>= 80.0
+ok   1/0.0006  lhs<= 1666.6667  rhs>= 1700.0
+ok   1700^(1/4)  lhs<= 6.4211414  rhs>= 7.0
+ok   Lemma 2.5 factor  lhs<= 10.100404  rhs>= 25.0
+ok   Lemma 2.5 potential  lhs<= 2.8333333  rhs>= 3.0
+ok   |tau| (K=3, decreasing in K)  lhs<= 0.00052704685  rhs>= 0.01
+ok   E_+ on G  lhs<= 25.25  rhs>= 25.3
+ok   excess  lhs<= 50.6  rhs>= 51.0
+ok   M^3  lhs<= 824.24242  rhs>= 825.0
+ok   M  lhs<= 9.3788873  rhs>= 9.4
+ok   d_X V  lhs<= 8.5285967  rhs>= 9.0
+ok   dz/dsigma  lhs<= 0.5  rhs>= 0.651
+ok   gain > loss per bad index  lhs<= 2.1e-10  rhs>= 1.6e-9
+ok   gain < half of first term  lhs<= 5.6843419e-44  rhs>= 3.0517578e-15
+ok   sigma_1 lower  lhs<= 3.0  rhs>= 3.0799928
+ok   |P| <= 1.01  lhs<= 1.0099505  rhs>= 1.01
+all numbers of Section 2 hold
+Lemma 2.3: 4000 random tests, 2..6 degrees of freedom; min of [L-P_i.v]/[(1-cos)+G] = 0.9932 (needed 0.02); max of [L-P_i.v]/[sin^2+G] = 1.0042 (allowed 2)

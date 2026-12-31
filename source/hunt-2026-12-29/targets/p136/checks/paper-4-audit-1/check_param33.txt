@@ -1,0 +1,16 @@
+KdV (rho=2^(-la^2/8), beta=64(l+1)^(1/2), A=1, q=1536, kappa=1e-6) 
+   all conditions hold for l >= about 1e92.0 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+NLS p=2 (rho=l^-7, kappa=l^-19, beta=8, A=3, q=64) 
+   all conditions hold for l >= about 1e90.5 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+NLS p=10 (rho=l^-23, kappa=l^-51) 
+   all conditions hold for l >= about 1e90.5 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+BO (rho=exp(-l^(1/2)), A=1, q=48, kappa=1e-3) 
+   all conditions hold for l >= about 1e90.5 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+BO (rho=exp(-l^(1/2)), kappa=1e3) 
+   all conditions hold for l >= about 1e90.5 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+BO (rho=l^-7, s=2) 
+   all conditions hold for l >= about 1e90.5 (up to 1e110); there m/l = 0.7213 (1/(2 log 2) = 0.7213); last to become true: (iv) upper
+
+real	0m1.615s
+user	0m1.607s
+sys	0m0.008s

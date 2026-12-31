@@ -1,0 +1,30 @@
+### step 1/14, expected quadrature error about exp(-2 pi 0.25 * 14) = 3e-10
+T1 (4.9): n, dV_3/dI_n, 8(r_n + 3/4 I_n), relative difference
+     1  4.75179555685103e-6  4.75179555689035e-6  8.3e-12
+    17  -1.12104811881709e-8  -9.79311158727515e-9  1.4e-01
+    31  -1.81892756721753e-9  -6.38244393596184e-7  1.0e+00
+    37  -1.06760249177452e-9  -9.78893217295899e-7  1.0e+00
+T2 (4.12), (4.14): largest errors 3.6e-12, 1.2e-07
+    31  -2.17e-09  -6.42e-16  8.1e-47  -1.52e-20   (action of the mode: 3e-06)
+    37  2.54e-09  -2.51e-16  8.9e-47  8.79e-21   (action of the mode: 4e-06)
+T4 (4.29): S.dV_3 = -2.357796903e-10, 16 sum tau GG = -2.358028698e-10, difference 2.32e-14;  sizes: 2 sum |dV_3| = 1.13e-08, largest action in supp S = 5e-06, kappa^(3/2) = 2.8e-03
+### step 1/28, expected quadrature error about exp(-2 pi 0.25 * 28) = 8e-20
+T1 (4.9): n, dV_3/dI_n, 8(r_n + 3/4 I_n), relative difference
+     1  4.75179555685378e-6  4.75179555685378e-6  2.7e-21
+    17  -1.1210481187837e-8  -1.12104811878377e-8  6.1e-14
+    31  -1.81892756320448e-9  -1.81892648905977e-9  5.9e-07
+    37  -1.0676024910215e-9  -1.06760093609595e-9  1.5e-06
+T2 (4.12), (4.14): largest errors 5.0e-21, 1.9e-16
+    31  -2.16e-09  -6.37e-16  6.5e-48  -1.52e-20   (action of the mode: 3e-06)
+    37  2.55e-09  -2.56e-16  4.1e-47  8.80e-21   (action of the mode: 4e-06)
+T4 (4.29): S.dV_3 = -2.357796835e-10, 16 sum tau GG = -2.358028698e-10, difference 2.32e-14;  sizes: 2 sum |dV_3| = 1.13e-08, largest action in supp S = 5e-06, kappa^(3/2) = 2.8e-03
+### step 1/42, expected quadrature error about exp(-2 pi 0.25 * 42) = 2e-29
+T1 (4.9): n, dV_3/dI_n, 8(r_n + 3/4 I_n), relative difference
+     1  4.75179555685378e-6  4.75179555685378e-6  1.1e-21
+    17  -1.1210481187837e-8  -1.1210481187837e-8  2.0e-15
+    31  -1.81892756320452e-9  -1.81892756320448e-9  2.1e-14
+    37  -1.06760249102155e-9  -1.06760249102149e-9  5.4e-14
+T2 (4.12), (4.14): largest errors 1.6e-29, 2.0e-25
+    31  -2.16e-09  -6.37e-16  5.0e-47  -1.52e-20   (action of the mode: 3e-06)
+    37  2.55e-09  -2.56e-16  1.1e-47  8.80e-21   (action of the mode: 4e-06)
+T4 (4.29): S.dV_3 = -2.357796835e-10, 16 sum tau GG = -2.358028698e-10, difference 2.32e-14;  sizes: 2 sum |dV_3| = 1.13e-08, largest action in supp S = 5e-06, kappa^(3/2) = 2.8e-03

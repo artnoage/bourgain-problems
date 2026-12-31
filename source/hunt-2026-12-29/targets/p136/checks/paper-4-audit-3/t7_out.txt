@@ -1,0 +1,11 @@
+j=30 theta n0=390.6  identity err 4.2e-53  inverse err 3.7e-53  |sum|=4.43e-10  |sum by inverse|=4.43e-10  bound paper 1.78e-03  bound inverse 1.49e-06
+j=100 theta n0=968.8  identity err 2.1e-53  inverse err 3.7e-53  |sum|=9.15e-13  |sum by inverse|=9.15e-13  bound paper 3.84e-06  bound inverse 2.71e-09
+j=1000 theta n0=6471.2  identity err 2.4e-54  inverse err 3.4e-54  |sum|=1.66e-18  |sum by inverse|=1.66e-18  bound paper 3.44e-12  bound inverse 2.70e-15
+j=4000 theta n0=21560.8  identity err 4.1e-54  inverse err 4.6e-54  |sum|=1.64e-21  |sum by inverse|=1.64e-21  bound paper 2.90e-15  bound inverse 2.37e-18
+Lemma 3.2: r=0  1/(w-x): 2.17e-02 <= 9.76e-02 ;  sum tau_a a^(r+1) = 1, 2^(r(r+1)/2)(r+1)! = 1 ; lower powers vanish: True
+Lemma 3.2: r=1  1/(w-x): 1.75e-03 <= 1.83e-02 ;  sum tau_a a^(r+1) = 4, 2^(r(r+1)/2)(r+1)! = 4 ; lower powers vanish: True
+Lemma 3.2: r=2  1/(w-x): 1.06e-04 <= 2.59e-03 ;  sum tau_a a^(r+1) = 48, 2^(r(r+1)/2)(r+1)! = 48 ; lower powers vanish: True
+Lemma 3.2: r=3  1/(w-x): 4.23e-06 <= 2.39e-04 ;  sum tau_a a^(r+1) = 1536, 2^(r(r+1)/2)(r+1)! = 1536 ; lower powers vanish: True
+Lemma 3.2: r=4  1/(w-x): 1.05e-07 <= 1.37e-05 ;  sum tau_a a^(r+1) = 122880, 2^(r(r+1)/2)(r+1)! = 122880 ; lower powers vanish: True
+Lemma 3.2: r=5  1/(w-x): 1.56e-09 <= 4.61e-07 ;  sum tau_a a^(r+1) = 23592960, 2^(r(r+1)/2)(r+1)! = 23592960 ; lower powers vanish: True
+Lemma 3.2: r=6  1/(w-x): 1.35e-11 <= 9.03e-09 ;  sum tau_a a^(r+1) = 10569646080, 2^(r(r+1)/2)(r+1)! = 10569646080 ; lower powers vanish: True

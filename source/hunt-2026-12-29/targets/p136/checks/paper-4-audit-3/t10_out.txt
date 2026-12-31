@@ -1,0 +1,25 @@
+Newton step 0: residual 4.7e-02  (0 s)
+Newton step 1: residual 5.3e-04  (7 s)
+Newton step 2: residual 7.1e-08  (13 s)
+Newton step 3: residual 1.3e-15  (19 s)
+Newton step 4: residual 1.5e-29  (26 s)
+Newton step 5: residual 3.8e-33  (32 s)
+lambda_0 = -0.00769216104163,  sum 2 pi n 2 I_n = 0.729188787639 (= int u^2)
+half lengths: ['0.05642', '0.02575', '0.0001676', '0.0001241', '0.0001553', '9.537e-5', '0.0001312']  min v on nodes > 0: True
+T1 (4.9): n, dV_3/dI_n, 8(r_n + 3/4 I_n), relative difference
+     1  4.75179555685378e-6  4.75179555685378e-6  7.9e-22
+     3  -2.46477185741063e-6  -2.46477185741063e-6  9.2e-21
+    17  -1.12104811878371e-8  -1.1210481187837e-8  5.9e-15
+    31  -1.81892756320444e-9  -1.81892756320448e-9  2.3e-14
+    33  -1.5066578230564e-9  -1.50665782305637e-9  2.0e-14
+    35  -1.26198238941913e-9  -1.26198238941909e-9  2.5e-14
+    37  -1.0676024910215e-9  -1.06760249102149e-9  7.6e-15
+T2 (4.12), (4.14): largest errors 6.7e-35, 1.0e-30
+circle: radius 54.538; low gaps end at 9.4509, circle starts at 42.851; theta n_0 = 24.8, 2 B = 8 <= 0.4 theta n_0: True
+T3 (4.27) and residue: n, x_n - pi n, <G_(n)> - G_<(c_n), GG(x_n) - G_<(c_n), GG(x_n) - GG(pi n)
+    31  -2.16e-09  -6.37e-16  9.5e-48  -1.52e-20   (action of the mode: 3e-06)
+    33  3.43e-10  -3.92e-16  9.2e-47  1.88e-21   (action of the mode: 5e-06)
+    35  1.65e-09  -9.58e-16  6.1e-47  7.12e-21   (action of the mode: 2e-06)
+    37  2.55e-09  -2.56e-16  1.2e-46  8.80e-21   (action of the mode: 4e-06)
+T4 (4.29): S.dV_3 = -2.357796835e-10, 16 sum tau GG = -2.358028698e-10, difference 2.32e-14;  sizes: 2 sum |dV_3| = 1.13e-08, largest action in supp S = 5e-06, kappa^(3/2) = 2.8e-03
+time 46 s

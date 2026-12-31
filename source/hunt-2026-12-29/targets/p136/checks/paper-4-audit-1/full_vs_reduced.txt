@@ -1,0 +1,14 @@
+invariance under the linear flows: KdV, Thue-Morse cells 1.7e-10;  NLS, PTE cells 2.7e-15
+NLS + toy V_3, PTE cells: m=1, 41 modes; change of P 0.297, max|X| 2.96; max |I_n/kappa - J_n(reduced)| = 2.64e-08
+NLS + toy V_3, PTE cells: m=2, 57 modes; change of P 0.232, max|X| 8.66; max |I_n/kappa - J_n(reduced)| = 5.61e-08
+NLS + toy V_3, PTE cells, chain nu=1, kappa=1/2: m=2, 57 modes; change of P 0.344, max|X| 11.1; max |I_n/kappa - J_n(reduced)| = 1.01e-08
+KdV + toy V_3, PTE cells: m=2, 57 modes; change of P 0.101, max|X| 1.89; max |I_n/kappa - J_n(reduced)| = 6.14e-12
+KdV + toy V_3, Thue-Morse cells: m=1, 321 modes; change of P 0.05, max|X| 2.38; max |I_n/kappa - J_n(reduced)| = 5.65e-11
+BO: nu=0, chain [0, 2, 4], m=1, 0 low modes with 0 monomials of P_low; change of P 0.0108, max|X| 5.98; change of the low actions 0.00e+00; max |gamma_n/kappa - J_n(reduced)| = 8.20e-08
+BO: nu=0, chain [0, 2, 4, 6], m=2, 0 low modes with 0 monomials of P_low; change of P 0.00622, max|X| 6.03; change of the low actions 0.00e+00; max |gamma_n/kappa - J_n(reduced)| = 1.28e-07
+BO: nu=1, chain [1, 5, 9, 13], m=2, 24 low modes with 0 monomials of P_low; change of P 0.0145, max|X| 12; change of the low actions 5.89e-11; max |gamma_n/kappa - J_n(reduced)| = 5.12e-07
+BO: nu=2, chain [3, 11, 19, 27], m=2, 72 low modes with 6 monomials of P_low; change of P 0.0306, max|X| 3.6; change of the low actions 5.64e-03; max |gamma_n/kappa - J_n(reduced)| = 3.17e-06
+
+real	4m47.450s
+user	4m47.252s
+sys	0m0.160s

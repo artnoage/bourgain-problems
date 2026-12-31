@@ -1,0 +1,18 @@
+C=   1: min eta/(mu^4/(80^4 C^2)) = 2.53e+06 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.0617 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (1, 1, np.float64(0.25), np.float64(0.25), np.float64(-0.373), np.float64(0.00024100445338032478))
+C=   2: min eta/(mu^4/(80^4 C^2)) = 1.02e+07 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.08763 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (1, 2, np.float64(0.25), np.float64(0.25), np.float64(-0.354), np.float64(0.0002420572734454058))
+C=   4: min eta/(mu^4/(80^4 C^2)) = 4.15e+07 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.1267 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (4, 4, np.float64(0.02), np.float64(0.02), np.float64(-0.028), np.float64(1.013466319098504e-08))
+C=  16: min eta/(mu^4/(80^4 C^2)) = 6.45e+08 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.2461 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (16, 1, np.float64(0.25), np.float64(0.25), np.float64(-0.341), np.float64(0.0002403756619552067))
+C=  64: min eta/(mu^4/(80^4 C^2)) = 9.55e+09 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.4553 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (64, 1, np.float64(0.25), np.float64(0.25), np.float64(-0.436), np.float64(0.0002222933248046517))
+C= 256: min eta/(mu^4/(80^4 C^2)) = 1.09e+11 (text needs >= 1);  min eta C^(1/2)/mu^4 = 0.648 (second derivation needs >= 0.0006);  attained at (c_j,c_j+1,a,b,b',eta) = (1, 256, np.float64(0.25), np.float64(0.25), np.float64(-0.326), np.float64(0.00015819758241700335))
+1560 minimisations
+   mu=0.25: eta/mu^4 for C = 1, 4, 16, 64, 256, 1024, 4096, b'=0: [0.2358 0.2096 0.1564 0.0939 0.0485 0.0243 0.0121]
+            eta/mu^2 for the same C, b' = 60 (fast rotation of the second form): [0.3161 0.1766 0.0886 0.043  0.0192 0.0077 0.003 ]
+   mu=0.1: eta/mu^4 for C = 1, 4, 16, 64, 256, 1024, 4096, b'=0: [0.2475 0.2417 0.2225 0.1769 0.1135 0.0606 0.0304]
+            eta/mu^2 for the same C, b' = 60 (fast rotation of the second form): [0.3151 0.1755 0.0875 0.0419 0.0183 0.0072 0.0027]
+   mu=0.02: eta/mu^4 for C = 1, 4, 16, 64, 256, 1024, 4096, b'=0: [0.2499 0.2497 0.2487 0.2448 0.2314 0.1949 0.1341]
+            eta/mu^2 for the same C, b' = 60 (fast rotation of the second form): [0.3144 0.1749 0.0869 0.0413 0.0179 0.0069 0.0025]
+(a) C=1: min/(e^2) = 0.2186 >= 1/(40 C) = 0.0250
+(a) C=2: min/(e^2) = 0.1575 >= 1/(40 C) = 0.0125
+(a) C=4: min/(e^2) = 0.1118 >= 1/(40 C) = 0.0063
+(a) C=16: min/(e^2) = 0.0559 >= 1/(40 C) = 0.0016
+(a) C=256: min/(e^2) = 0.0140 >= 1/(40 C) = 0.0001

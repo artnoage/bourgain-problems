@@ -12,7 +12,7 @@ Let $`\mathsf E=\frac18`$. For $`x,v\inℍ`$ let $`D_x=\{p\inℍ:\mathsf H(p,x)\
 ```
 For a Lipschitz curve $`\gamma`$ let $`ℒ(\gamma)=\intℒ(\gamma,\dot\gamma)dt`$, and let $`\mathsf d(x,x')`$ be the infimum of $`ℒ(\gamma)`$ over all curves from $`x`$ to $`x'`$. As in Lemma 10.2 (whose proof uses only that $`\mathsf H`$ is smooth, (15.13) and (15.26)):
 
-*(i) For all $`x,x'`$ there is a curve from $`x`$ to $`x'`$ with $`ℒ(\gamma)=\mathsf d(x,x')`$ ("minimal curve"). (ii) A locally minimizing curve (every interior point lies in the interior of an arc of the curve which is minimal between its end points) is, with a suitable parametrization, smooth and the $`x`$-component of a solution $`(p,x)(\sigma)`$ of $`x'=\partial_p\mathsf H`$, $`p'=-\partial_x\mathsf H`$ with $`\mathsf H=\mathsf E`$ and $`p\cdot x'=ℒ(x,x')`$.*
+*(i) For all $`x,x'`$ there is a curve from $`x`$ to $`x'`$ with $`ℒ(\gamma)=\mathsf d(x,x')`$ ("minimal curve"). (ii) A curve which is not constant on any interval and is locally minimizing (every interior point lies in the interior of an arc of the curve which is minimal between its end points) is, with a suitable parametrization, smooth and the $`x`$-component of a solution $`(p,x)(\sigma)`$ of $`x'=\partial_p\mathsf H`$, $`p'=-\partial_x\mathsf H`$ with $`\mathsf H=\mathsf E`$ and $`p\cdot x'=ℒ(x,x')`$.* (Addition of 31 December 2026: the words "which is not constant on any interval" were missing. Without them the statement is false for a curve which stops at a corner. We apply it only to curves parametrized by the arc length, which do not stop.)
 
 *Slow and fast levels.* Fix $`i\in\{0,\dots,N\}`$. The level $`j`$ is called *slow* if $`\beta_{i,j}<\omega_f`$ and *fast* otherwise. Let
 ```math
