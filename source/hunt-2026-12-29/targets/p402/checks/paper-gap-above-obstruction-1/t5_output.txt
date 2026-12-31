@@ -1,0 +1,15 @@
+d=2 eps=1e-2: case n1<sqrt(eps):   433 subspaces, max diameter/eps^(1/4) =   2.0022;   case n1>=sqrt(eps):   409 subspaces, max |x-y|/eps^(1/4) =   0.0920
+d=2 eps=1e-4: case n1<sqrt(eps):   329 subspaces, max diameter/eps^(1/4) =   1.8477;   case n1>=sqrt(eps):   293 subspaces, max |x-y|/eps^(1/4) =   0.0067
+d=2 eps=1e-6: case n1<sqrt(eps):   274 subspaces, max diameter/eps^(1/4) =   1.5548;   case n1>=sqrt(eps):   210 subspaces, max |x-y|/eps^(1/4) =   0.0008
+d=2 eps=1e-8: case n1<sqrt(eps):   276 subspaces, max diameter/eps^(1/4) =   1.8435;   case n1>=sqrt(eps):   161 subspaces, max |x-y|/eps^(1/4) =   0.0000
+d=2 eps=1e-10: case n1<sqrt(eps):   296 subspaces, max diameter/eps^(1/4) =   0.9614;   case n1>=sqrt(eps):   165 subspaces, max |x-y|/eps^(1/4) =   0.0000
+d=3 eps=1e-2: case n1<sqrt(eps):   409 subspaces, max diameter/eps^(1/4) =   2.1953;   case n1>=sqrt(eps):   413 subspaces, max |x-y|/eps^(1/4) =   0.0954
+d=3 eps=1e-4: case n1<sqrt(eps):   333 subspaces, max diameter/eps^(1/4) =   1.9932;   case n1>=sqrt(eps):   307 subspaces, max |x-y|/eps^(1/4) =   0.0084
+d=3 eps=1e-6: case n1<sqrt(eps):   336 subspaces, max diameter/eps^(1/4) =   1.9109;   case n1>=sqrt(eps):   241 subspaces, max |x-y|/eps^(1/4) =   0.0007
+d=3 eps=1e-8: case n1<sqrt(eps):   310 subspaces, max diameter/eps^(1/4) =   1.2590;   case n1>=sqrt(eps):   245 subspaces, max |x-y|/eps^(1/4) =   0.0001
+d=3 eps=1e-10: case n1<sqrt(eps):   310 subspaces, max diameter/eps^(1/4) =   1.9931;   case n1>=sqrt(eps):   211 subspaces, max |x-y|/eps^(1/4) =   0.0000
+d=5 eps=1e-2: case n1<sqrt(eps):   417 subspaces, max diameter/eps^(1/4) =   1.9439;   case n1>=sqrt(eps):   484 subspaces, max |x-y|/eps^(1/4) =   0.0849
+d=5 eps=1e-4: case n1<sqrt(eps):   349 subspaces, max diameter/eps^(1/4) =   2.0575;   case n1>=sqrt(eps):   325 subspaces, max |x-y|/eps^(1/4) =   0.0068
+d=5 eps=1e-6: case n1<sqrt(eps):   352 subspaces, max diameter/eps^(1/4) =   1.5288;   case n1>=sqrt(eps):   303 subspaces, max |x-y|/eps^(1/4) =   0.0008
+d=5 eps=1e-8: case n1<sqrt(eps):   350 subspaces, max diameter/eps^(1/4) =   1.5458;   case n1>=sqrt(eps):   305 subspaces, max |x-y|/eps^(1/4) =   0.0001
+d=5 eps=1e-10: case n1<sqrt(eps):   370 subspaces, max diameter/eps^(1/4) =   1.5431;   case n1>=sqrt(eps):   263 subspaces, max |x-y|/eps^(1/4) =   0.0000

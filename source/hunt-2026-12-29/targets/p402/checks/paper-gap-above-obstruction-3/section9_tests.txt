@@ -1,0 +1,16 @@
+d=1: identities (9.3)-(9.5), exact rational arithmetic, 200 configurations: (True, [])
+d=2: identities (9.3)-(9.5), exact rational arithmetic, 200 configurations: (True, [])
+d=3: identities (9.3)-(9.5), exact rational arithmetic, 200 configurations: (True, [])
+d=5: identities (9.3)-(9.5), exact rational arithmetic, 200 configurations: (True, [])
+d=2: (9.1) min of -B(w,w)/(n(B)^2|w|^2) = 1.0033;   with n(B)^1 instead: 1.00e+00
+d=3: (9.1) min of -B(w,w)/(n(B)^2|w|^2) = 1.0062;   with n(B)^1 instead: 1.00e+00
+d=5: (9.1) min of -B(w,w)/(n(B)^2|w|^2) = 1.0490;   with n(B)^1 instead: 1.00e+00
+d=2: 9.1 (b),(c),(d) and invariance of (9.2): True
+d=3: 9.1 (b),(c),(d) and invariance of (9.2): True
+d=5: 9.1 (b),(c),(d) and invariance of (9.2): True
+d=2: 9.2/9.3 generated algebras (dim B, dim B1, dim(B+B1)): (True, [(4, 4, 4)])
+d=3: 9.2/9.3 generated algebras (dim B, dim B1, dim(B+B1)): (True, [(4, 4, 5), (4, 5, 5), (5, 4, 5), (5, 5, 5)])
+d=5: 9.2/9.3 generated algebras (dim B, dim B1, dim(B+B1)): (True, [(4, 4, 7), (4, 7, 7), (5, 4, 6), (5, 4, 7), (5, 5, 7), (5, 6, 7), (5, 7, 7), (6, 4, 7), (6, 5, 7), (6, 6, 7), (6, 7, 7), (7, 4, 7), (7, 5, 7), (7, 6, 7)])
+d=2: (9.6), and number of cases with equality: (True, 1851)
+d=3: (9.6), and number of cases with equality: (True, 1799)
+d=5: (9.6), and number of cases with equality: (True, 1696)

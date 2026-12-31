@@ -1,0 +1,29 @@
+d = 1 done
+d = 2 done
+d = 3 done
+d = 5 done
+signature (1,d+1)                                       exact, 4 cases
+(2.1)                                                   exact, 42 cases
+(2.2) derivative                                        exact, 42 cases
+data of the inverse                                     exact, 42 cases
+(2.3) first                                             exact, 42 cases
+(2.3) second                                            exact, 42 cases
+Lemma 2.1 product                                       exact, 168 cases
+(2.5) p                                                 exact, 42 cases
+(2.5) q                                                 exact, 42 cases
+(2.6)a                                                  exact, 42 cases
+(2.6)b                                                  exact, 42 cases
+(2.6)c                                                  exact, 42 cases
+(2.7)                                                   exact, 42 cases
+(2.8)=(2.9)                                             exact, 42 cases
+lift preserves B                                        exact, 42 cases
+lift multiplicative                                     exact, 42 cases
+lift of the inverse                                     exact, 42 cases
+kappa                                                   exact, 42 cases
+bracket                                                 exact, 42 cases
+Ad preserves kappa                                      exact, 42 cases
+Ad = conjugation                                        exact, 42 cases
+Lemma 2.3: no term lam^-2 (and none with lam^2)         exact, 42 cases
+(2.10)                                                  exact, 42 cases
+(2.11)                                                  exact, 42 cases
+ALL EXACT TESTS PASSED

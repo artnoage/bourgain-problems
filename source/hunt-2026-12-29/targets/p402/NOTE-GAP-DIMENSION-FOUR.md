@@ -352,7 +352,7 @@ As P_A⁰ is the law of ξ−ξ′ with independent ξ,ξ′ ∼ P_A, there is �
 
 As #𝓑_h ≥ cτ^{-δ}, r^{(v−u)δ}#𝖥 ≥ cΣ_{A ∈ 𝒜}r^{|A|δ}∏_hP_h(A)𝖬^{-ω} ≥ c𝖬^{-2ω}. For y′ ∈ D₁ there is (y,l) ∈ 𝖯_A^- with y=l(y′), and |l′(y′)| ≥ cr^{-u}, so r^{uδ}Σ_l∫1_{𝖣(𝐦)}dμ(y) ≥ cμ(D₁). The balls B(p_R,C₃r^{n−v}) with R ∈ 𝖣′(𝐦) cover D₁′ and have masses ≤ Cr^{(n−v)δ}. As 𝖬^{-3ω} ≥ ϱ_\*^{9ω} ≥ C𝗁, (3.7) follows. Finally (3.8) follows from (3.11) and (3.9), since σ_A^{-1}λ_𝐦 ∈ [C^{-1},C], 𝖬^{-3/4}+τ ≤ 2ϱ_\*^{3/4} and r^{n−v} ≤ T^{-2}. ∎
 
-*Remark.* The sets 𝖣(𝐦),𝖣′(𝐦) depend on the word 𝐦 in an unknown way. The only information is the size of the sets and (3.8). In the words 𝐦 ∈ 𝖥 the blocks b_h need not come from the same path of 𝒬; but all functions with compatible ranges have the right values.
+*Remark.* The sets 𝖣(𝐦),𝖣′(𝐦) depend on the word 𝐦 in an unknown way. The only information is the size of the sets and (3.8). The blocks b_h of a word 𝐦 ∈ 𝖥 are chosen independently of each other, each one from some path of 𝒬 with the same A. The composed word belongs again to paths of 𝒬, so all functions with compatible ranges have the right values. (This sentence was corrected on 31 December 2026, finding F7 of `AUDIT-PAPER-GAP-ABOVE-OBSTRUCTION-2.md`.)
 
 ## 4. Directions along the orbit of a path
 

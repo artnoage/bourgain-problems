@@ -1,0 +1,22 @@
+d=1 L0=4 rho^a2=1e-2: composition err 0.0, (A) rel.err 6.19e-5934, (B) max log10 -1.043, (D) max |A_ij|/vs^(2(L-j)) = 16.09, (E) min = 0.002339
+    log10 of the pivots of (M_ij): ['1.2065', '-6.2185', '-21.432', '-5995.0']  (rank <= 3: the 4rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 517.412 (must be > 1: such data are not in T)
+d=1 L0=4 rho^a2=1e-2: composition err 0.0, (A) rel.err 3.04e-5933, (B) max log10 -1.178, (D) max |A_ij|/vs^(2(L-j)) = 53.38, (E) min = 0.003313
+    log10 of the pivots of (M_ij): ['1.7274', '-6.0555', '-20.78', '-5994.3']  (rank <= 3: the 4rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 517.607 (must be > 1: such data are not in T)
+d=2 L0=5 rho^a2=1e-2: composition err 1.21e-4674, (A) rel.err 4.32e-5915, (B) max log10 -0.7563, (D) max |A_ij|/vs^(2(L-j)) = 191.2, (E) min = 0.000189
+    log10 of the pivots of (M_ij): ['2.2814', '-4.6693', '-20.047', '-37.8', '-5993.4']  (rank <= 4: the 5rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 647.176 (must be > 1: such data are not in T)
+d=2 L0=5 rho^a2=1e-2: composition err 7.84e-4675, (A) rel.err 1.15e-5914, (B) max log10 -0.8523, (D) max |A_ij|/vs^(2(L-j)) = 464.0, (E) min = 7.645e-5
+    log10 of the pivots of (M_ij): ['2.6665', '-4.7715', '-19.629', '-39.758', '-5993.1']  (rank <= 4: the 5rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 646.85 (must be > 1: such data are not in T)
+d=3 L0=6 rho^a2=1e-1: composition err 0.0, (A) rel.err 4.28e-5941, (B) max log10 -1.279, (D) max |A_ij|/vs^(2(L-j)) = 1.988e+6, (E) min = 3.706e-6
+    log10 of the pivots of (M_ij): ['6.2985', '2.528', '-6.656', '-17.219', '-27.663', '-5991.5']  (rank <= 5: the 6rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 392.073 (must be > 1: such data are not in T)
+d=3 L0=6 rho^a2=1e-1: composition err 3.12e-5201, (A) rel.err 1.29e-5941, (B) max log10 -1.29, (D) max |A_ij|/vs^(2(L-j)) = 8.192e+5, (E) min = 3.076e-6
+    log10 of the pivots of (M_ij): ['5.9134', '2.3022', '-6.8899', '-16.616', '-27.752', '-5991.7']  (rank <= 5: the 6rd pivot must be rounding error)
+    largest quotient |A_ij| / bound (C), j<=i, for these generic data: 10^ 392.106 (must be > 1: such data are not in T)
+
+real	0m12.820s
+user	0m12.798s
+sys	0m0.020s

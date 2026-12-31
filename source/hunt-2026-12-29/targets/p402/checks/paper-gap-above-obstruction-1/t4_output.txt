@@ -1,0 +1,11 @@
+det O_a = -1.0 (orientation preserving), det O_b = 1.0 (orientation reversing)
+number of elements used: 4372  smallest lambda: 3.286309683847768e-11
+critical exponent delta is about 0.36
+C_1 (C_1+3)^2 r = 0.729
+S: AA AB Ab BA BB Ba aB aa ab bA ba bb ABA ABa AbA Aba BAB BAb BaB Bab aBA aBa abA aba bAB bAb baB bab  candidates: 28
+(i) covering and Psi = 1 near the limit set: ok
+(ii) w_a = 0 on B(q_a, 1/(C_1(C_1+3))): ok, 5600 points
+s=(2.6+3j): (iii) |P(L F)-P(Psi F)|/|P(Psi F)| = 5.49e-15;  (iv) sum G = -0.00117506404198+0.00350644129294j, right side = -0.00117506404199+0.00350644129294j, rel. error 1.93e-12 (terms in the first sum: 1, in q_s: 5)
+s=(2.1-5j): (iii) |P(L F)-P(Psi F)|/|P(Psi F)| = 1.96e-11;  (iv) sum G = -0.000230842089918+2.38742083428e-05j, right side = -0.00023084208977+2.38742082384e-05j, rel. error 7.81e-10 (terms in the first sum: 0, in q_s: 6)
+s=(1.7+9j): (iii) |P(L F)-P(Psi F)|/|P(Psi F)| = 1.10e-11;  (iv) sum G = 2.2497850784e-05-2.23359715118e-05j, right side = 2.24978507834e-05-2.23359715064e-05j, rel. error 1.72e-10 (terms in the first sum: 0, in q_s: 5)
+finished

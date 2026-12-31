@@ -1,0 +1,49 @@
+=== formulas_exact.py  (10:25 UTC)
+all identities hold; 240 random cases, d = 2, 3, 5, 7
+--- exit code 0
+
+=== ranks_exact.py  (10:25 UTC)
+d = 3p+2: (a), (b), (c) of Lemma 9.4 all fail, p = 1..5; d = 3p+1: the needed ranks are p+3, 2, 2
+d=5 p=2 dim(B+B1)=7: generated algebra has dimension 21
+d=5 p=2 dim(B+B1)=7: generated algebra has dimension 21
+d=5 p=2 dim(B+B1)=5: generated algebra has dimension 10
+d=6 p=2 dim(B+B1)=6: generated algebra has dimension 15
+d=7 p=2 dim(B+B1)=8: generated algebra has dimension 28
+--- exit code 0
+
+=== min_lemma94.py  (10:25 UTC)
+item a  d=7: min = 4.03e-02   d=8: min = 8.61e-17
+item b  d=7: min = 7.31e-03   d=8: min = 2.93e-16
+item c  d=7: min = 8.91e-02   d=8: min = 1.61e-16
+--- exit code 0
+
+=== model_linked_spheres.py  (10:27 UTC)
+p=2 d=5
+  before the change: type of V (1.0, 0.0, 0)  type of N (0.0, 3.0, 3)  V perp N: True
+  after the change : type of V (0.0, 3.0, 3)  type of N (1.0, 0.0, 0)  V perp N: True
+  change at time u, p+1 fixed points y: type of V (0.0, 2.0, 2) ; p+2 fixed points y: (0.0, 3.0, 2)
+p=2 d=7
+  before the change: type of V (1.0, 0.0, 0)  type of N (0.0, 3.0, 3)  V perp N: True
+  after the change : type of V (0.0, 3.0, 3)  type of N (1.0, 0.0, 0)  V perp N: True
+  change at time u, p+1 fixed points y: type of V (0.0, 2.0, 2) ; p+2 fixed points y: (0.0, 3.0, 2)
+p=3 d=10
+  before the change: type of V (1.0, 0.0, 0)  type of N (0.0, 4.0, 6)  V perp N: True
+  after the change : type of V (0.0, 4.0, 6)  type of N (1.0, 0.0, 0)  V perp N: True
+  change at time u, p+1 fixed points y: type of V (0.0, 3.0, 3) ; p+2 fixed points y: (0.0, 4.0, 3)
+three linked spheres, d = 3p+2 = 8, letters of the second sphere: type of V (0.0, 3.0, 3)  type of N (0.0, 3.0, 3)  V perp N: True
+--- exit code 0
+
+=== windows_exact.py  (10:27 UTC)
+8408 checks hold; floor((d-2)/3) = floor((d-3)/2) for d >= 5 only for d = [5, 6, 8]
+--- exit code 0
+
+=== constants_order.py  (10:27 UTC)
+89 uses, 37 different relations; against the order (11.1): []
+neighbours in (11.1) that are never used directly: [('s2', "c1'")]
+--- exit code 0
+
+=== resolvent_kernel.py  (10:27 UTC)
+largest relative residual of the radial equation: 1.32e-38
+--- exit code 0
+
+ALLDONE

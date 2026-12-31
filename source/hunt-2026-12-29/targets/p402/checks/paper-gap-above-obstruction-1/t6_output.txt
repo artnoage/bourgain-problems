@@ -1,0 +1,17 @@
+c', e' in N: exact in 35 cases
+(9.3) first: exact in 35 cases
+(9.3) second: exact in 35 cases
+(9.4): exact in 35 cases
+(9.5): exact in 35 cases
+a^c = c2 X + a^c': exact in 35 cases
+9.1(d), a = 0: exact in 22 cases
+9.1(d), a = 1: exact in 22 cases
+9.1(d), L_x = 0 on the exterior square of the complement: exact in 22 cases
+orthogonal frame: exact in 3 cases
+three blocks of dimension p+1: exact in 3 cases
+(c) fails for d = 3p+2: two linked spheres and a third space orthogonal to both: exact in 3 cases
+(a) fails for d = 3p+2 (B = B_1): exact in 3 cases
+similarity: M v(x) = R^-1 v(sx): exact in 15 cases
+similarity preserves the form: exact in 15 cases
+similarity: L_{sx} Ad(M) = R L_x: exact in 15 cases
+ALL PASSED

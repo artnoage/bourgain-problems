@@ -1,0 +1,9 @@
+d=2: |B(b_u,b_u)|/|b_u|^2 <= 1.4e-15, |v| <= 1.000000, |l_0|/n(B) >= 0.634, frame length * n(B) <= 1.000, |B(c,b_u) - l_0(1+<v,u>)| <= 2.8e-14
+d=3: |B(b_u,b_u)|/|b_u|^2 <= 1.5e-15, |v| <= 0.999999, |l_0|/n(B) >= 0.653, frame length * n(B) <= 1.000, |B(c,b_u) - l_0(1+<v,u>)| <= 2.8e-14
+d=5: |B(b_u,b_u)|/|b_u|^2 <= 1.5e-15, |v| <= 0.999998, |l_0|/n(B) >= 0.649, frame length * n(B) <= 1.000, |B(c,b_u) - l_0(1+<v,u>)| <= 2.8e-14
+d=7: |B(b_u,b_u)|/|b_u|^2 <= 1.2e-15, |v| <= 0.999998, |l_0|/n(B) >= 0.690, frame length * n(B) <= 1.000, |B(c,b_u) - l_0(1+<v,u>)| <= 2.8e-14
+
+angle 1e-01: smallest nonzero singular value of (b_i^c_j) = 4.46e-02 (so unit vectors of B^B_1 need coefficients up to 2.2e+01)
+angle 1e-02: smallest nonzero singular value of (b_i^c_j) = 7.66e-03 (so unit vectors of B^B_1 need coefficients up to 1.3e+02)
+angle 1e-03: smallest nonzero singular value of (b_i^c_j) = 3.74e-04 (so unit vectors of B^B_1 need coefficients up to 2.7e+03)
+angle 1e-04: smallest nonzero singular value of (b_i^c_j) = 5.08e-05 (so unit vectors of B^B_1 need coefficients up to 2.0e+04)

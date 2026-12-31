@@ -1,0 +1,12 @@
+(a) max relative residual of the ODE: 1.64e-40
+(b) d=2: G/leading term at rho=0.02: (1.0076242 - 0.026204134j)
+(b) d=3: G/leading term at rho=0.02: (1.0018126 + 0.0014107755j)
+(b) d=4: G/leading term at rho=0.02: (0.99996161 + 0.00073889996j)
+(b) d=5: G/leading term at rho=0.02: (0.99976521 + 0.00049425975j)
+(b) d=6: G/leading term at rho=0.02: (0.99966179 + 0.00041574494j)
+(b) d=7: G/leading term at rho=0.02: (0.99957646 + 0.00037676831j)
+(b) d=1: (G(.01)-G(.02))/(log 2/(2 pi)) = (1.000874 - 0.00043902302j)
+(c) closed form for d=2 and recursion d->d+2, max relative error: 2.64e-40
+(d) values at s with s-d/2+1 in {0,-1,...}:  ['0.0078032154', '0.0026976806', '0.0041627387', '0.0015543765', '0.0031933054']
+(e) formula for h^(-s) G_s, max relative error: 5.94e-30
+DONE
