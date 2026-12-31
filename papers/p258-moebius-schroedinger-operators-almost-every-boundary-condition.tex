@@ -1,0 +1,875 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.87in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Moebius Schroedinger operators: pure point spectrum for almost every boundary condition},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{remarks}{Remarks}
+\numberwithin{equation}{section}
+\raggedbottom
+\emergencystretch=2em
+\allowdisplaybreaks[1]
+\makeatletter\@secpenalty=0 \makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Zp}{\mathbb{Z}_+}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert#1\bigr\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\ip}[2]{\langle#1,#2\rangle}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\SL}{\mathrm{SL}(2,\R)}
+\newcommand{\zt}{\zeta}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\im}{Im}
+\DeclareMathOperator{\arccosh}{arccosh}
+\DeclareMathOperator{\tr}{tr}
+
+\begin{document}
+
+\title[M\"obius Schr\"odinger operators]{M\"obius Schr\"odinger operators:\\ pure point spectrum for almost every boundary condition}
+
+\author{Curated by Paata Ivanisvili}
+
+\date{31 December 2026}
+
+\subjclass[2020]{Primary 47B36; Secondary 81Q10, 47A10, 11N25}
+
+\keywords{Discrete Schr\"odinger operator, M\"obius function, pure point spectrum, boundary condition, singular continuous spectrum, squarefree numbers}
+
+\begin{abstract}
+Let $\mu$ be the M\"obius function and let $\lambda\ne0$ be real. Bourgain asked whether the discrete Schr\"odinger operator $\Delta+\lambda\mu$ on the half-line satisfies Anderson localization. His question concerns the boundary condition $\psi(0)=0$, and it stays open. We consider the boundary conditions $\psi(0)=t\,\psi(1)$, $t\in\R$. For every $\lambda\ne0$ and Lebesgue almost every $t$ we prove that the operator has pure point spectrum, that its eigenvalues are dense in $[-2,2]$, and that every eigenfunction $u$ satisfies $|u(n)|\le\exp(-n^{1-\eps})$ for every $\eps>0$ and all large $n$. This is not exponential decay. The same holds for every potential that vanishes at the numbers that are not squarefree and whose absolute values at the squarefree numbers lie between two positive constants. The proof uses only where $\mu$ vanishes. It uses no randomness and no information on the signs or on the correlations of $\mu$. For a dense $G_\delta$ set of $t$ the spectrum in $(-2,2)$ is purely singular continuous, so ``almost every'' cannot be replaced by ``every''. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{subsec:question}
+Let $\mu$ be the M\"obius function, let $\lambda\ne0$ be a real number and let $(\Delta\psi)(n)=\psi(n+1)+\psi(n-1)$. Bourgain \cite{B} studies the discrete Schr\"odinger operator
+\begin{equation}\label{eq:H}
+H=\Delta+\lambda\mu\qquad\text{on }\ell^2(\Zp),\quad \Zp=\{1,2,3,\dots\},\quad \psi(0)=0 .
+\end{equation}
+He proves the following \cite[Theorem~1]{B}. For all $E\in\R$ outside a set of measure zero, every solution $\psi\not\equiv0$ of $H\psi=E\psi$ with $\psi(0)=0$ satisfies $\limsup_{n\to\infty}\frac1n\log^+|\psi(n)|>0$. After this theorem he writes:
+\begin{quote}
+``The question whether (1.0) satisfies Anderson localization remains open and is probably difficult.''
+\end{quote}
+Here (1.0) is the operator~\eqref{eq:H}. Anderson localization usually means that the spectrum is pure point and that the eigenfunctions decay exponentially; see for example Bourgain and Goldstein \cite[p.~836]{BG}.
+
+This question stays open. We study the same potential with other boundary conditions. For $t\in\R$ let
+\begin{equation}\label{eq:Ht}
+H_t=H+t\,\ip{\delta_1}{\cdot}\,\delta_1 ,
+\end{equation}
+where $\delta_n$ is the unit vector at the place $n$. If $u\in\ell^2(\Zp)$ and if we put $u(0)=t\,u(1)$, then $(H_tu)(n)=u(n+1)+u(n-1)+\lambda\mu(n)u(n)$ for all $n\ge1$. So $H_t$ is the operator $\Delta+\lambda\mu$ with the boundary condition $\psi(0)=t\,\psi(1)$, and $H_0=H$. The condition $\psi(0)\cos\theta=\psi(1)\sin\theta$ with $|\theta|<\pi/2$ is the one with $t=\tan\theta$. So ``almost every~$t$'' means the same as ``almost every~$\theta$''.
+
+\subsection{Results}\label{subsec:results}
+Measure always means Lebesgue measure, and we write $|\cB|$ for the measure of $\cB\subset\R$. A bounded selfadjoint operator has \emph{pure point spectrum} if its eigenvectors span a dense subspace. Then the spectrum is the closure of the set of the eigenvalues.
+
+\begin{theorem}\label{thm:mobius}
+Let $\lambda\ne0$ be real. There is a set $\cT\subset\R$ with $|\R\setminus\cT|=0$ such that for every $t\in\cT$ the following holds for the operator $H_t$ in~\eqref{eq:Ht}.
+\begin{enumerate}
+\item[(i)] $H_t$ has pure point spectrum.
+\item[(ii)] The eigenvalues of $H_t$ are dense in $[-2,2]$, that is, every point of $[-2,2]$ is a limit of eigenvalues.
+\item[(iii)] For every eigenfunction $u$ of $H_t$ there is $\kappa>0$ such that
+\begin{equation}\label{eq:decay}
+|u(n)|\le\exp\bigl(-n\,e^{-(\log n)^{1-\kappa}}\bigr)\qquad\text{for all large }n .
+\end{equation}
+\end{enumerate}
+In particular, for every $\eps>0$ and every eigenfunction $u$, $|u(n)|\le\exp(-n^{1-\eps})$ for all large $n$.
+\end{theorem}
+
+The last sentence follows from (iii), because $(\log n)^{1-\kappa}\le\eps\log n$ for all large $n$. No unproved hypothesis is used. The proof uses only \emph{where} $\mu$ vanishes, not its signs, and it gives more:
+
+\begin{theorem}\label{thm:squarefree}
+Let $0<c_0\le C_0$ and let $V:\Zp\to\R$ be a function such that $V(n)=0$ if $n$ is not squarefree and $c_0\le|V(n)|\le C_0$ if $n$ is squarefree. Then all statements of Theorem~\ref{thm:mobius} hold for the operators $H_t=\Delta+V+t\,\ip{\delta_1}{\cdot}\,\delta_1$, that is, for $\Delta+V$ with the boundary conditions $\psi(0)=t\,\psi(1)$.
+\end{theorem}
+
+Theorem~\ref{thm:mobius} is the case $V=\lambda\mu$, $c_0=C_0=|\lambda|$. Other examples are $V=\lambda\mu^2$ and $V=\mu^2g$ with any function $g:\Zp\to[-C_0,-c_0]\cup[c_0,C_0]$. ``Almost every'' cannot be replaced by ``every'':
+
+\begin{theorem}\label{thm:sc}
+Let $V$ and $H_t$ be as in Theorem~\ref{thm:squarefree}. There is a dense $G_\delta$ set of $t\in\R$ for which the spectrum of $H_t$ in $(-2,2)$ is purely singular continuous. This means that $(-2,2)$ is contained in the spectrum of $H_t$ and that $H_t$ has no eigenvalue in $(-2,2)$ and no absolutely continuous spectrum.
+\end{theorem}
+
+Theorems~\ref{thm:mobius} and~\ref{thm:squarefree} follow from a criterion for general bounded potentials, Theorem~\ref{thm:abstract} in Section~\ref{sec:criterion}. Roughly speaking, it assumes that for every $m$ there are stretches of length $K^m$ on which the potential vanishes except at the $m$ places $K,K^2,\dots,K^m$, where it is bounded away from zero, and that the frequency of these stretches is at least $\exp(-\Lambda^m)$, which may be very small. It gives (i) and (iii) for almost every~$t$.
+
+\subsection{What was known}\label{subsec:known}
+The operator~\eqref{eq:H} has no absolutely continuous spectrum. This is a special case of a theorem of Remling on potentials with finitely many values \cite[Theorem~1.1]{R}, as Bourgain remarks. The other result that we know of is the theorem of Bourgain quoted above; compare Kr\"uger \cite[Theorem~4.1]{Kr}. Bourgain's second theorem \cite[Theorem~2]{B} gives the same for all potentials with finitely many values in which long pieces of periodic sequences have small frequency. This includes $\lambda\mu^2$ and all other potentials of Theorem~\ref{thm:squarefree} with finitely many values: a periodic limit of their shifts must be~$0$, and long runs of zeros have small frequency. Dal Negro, Zhu, Chen, Prado and Pinheiro \cite{DN} computed the eigenvectors of finite models with the M\"obius function and with the Liouville function as potential and found all of them strongly localized; this is numerical evidence, not a theorem. We do not know of an earlier theorem on pure point spectrum for the M\"obius potential or for another potential that is supported on the squarefree numbers.
+
+For other fixed potentials pure point spectrum for almost every boundary condition was known: for slowly oscillating potentials \cite{SZ,LS98}, for certain potentials that tend to zero \cite{R97,R98,Kr11}, and for high barriers \cite{G90,GMT,KMP92,LS98}. The outline of our proof is that of Remling \cite{R98}, and most of its parts are known: Carmona's identity, an argument of Ruelle, the method of Simon and Wolff, and averaging over the phase on stretches without potential. We do not claim that Theorem~\ref{thm:abstract} is new as a criterion. New, as far as we know, are the result for the potentials of Theorem~\ref{thm:squarefree} and the estimate for barriers with unknown values, Proposition~\ref{prop:barrier}. For the special potential $\lambda\mu^2$ known methods already give the result, see Section~\ref{sec:mu2}. Section~\ref{sec:notes} contains the credits in detail and says which works we could not read.
+
+\subsection{The idea of the proof}\label{subsec:idea}
+Let $\psi_E$ be the solution of $\Delta\psi+V\psi=E\psi$ with $\psi_E(0)=0$ and $\psi_E(1)=1$, and let $R_E(n)=(\psi_E(n)^2+\psi_E(n+1)^2)^{1/2}$. It suffices to show that for almost every $E$ the function $R_E(n)$ grows almost exponentially. Then there is another solution that decays at the same rate, and spectral averaging turns ``almost every energy'' into ``almost every boundary condition'' (Lemmas~\ref{lem:ruelle} and~\ref{lem:SW}).
+
+(a) \emph{Losses are rare.} For two places $a<b$ and $\delta>0$ the set of all energies with $R_E(b)\le\delta R_E(a)$ has measure at most $2\pi\delta^2$ (Corollary~\ref{cor:loss}). This holds for every potential, and the bound does not depend on $a$ and $b$. It is what replaces independence.
+
+(b) \emph{Barriers.} Consider a stretch $\{x+1,\dots,x+K^m\}$ on which $V$ vanishes except at the places $x+K,x+K^2,\dots,x+K^m$. If $K$ is large, then the phase of a solution turns many times between two of these places when the energy varies a little. So the $m$ places act almost like independent ones, and the transfer matrix of the stretch is exponentially large in $m$ for all energies in a given compact interval in $\R\setminus\{-2,2\}$ outside a set of measure $e^{-cm}$. The values of $V$ at these places are not important, as long as their absolute values lie between $c_0$ and~$C_0$. Together with (a) this shows that $R_E$ grows by a factor $e^{cm}$ over the stretch, again outside a set of measure $e^{-cm}$ (Proposition~\ref{prop:barrier}).
+
+(c) \emph{There are many barriers.} By the Chinese remainder theorem such stretches occur with a positive frequency in every potential of Theorem~\ref{thm:squarefree}. The frequency is at least $\exp(-\Lambda^m)$ with a constant~$\Lambda$ (Lemma~\ref{lem:patterns}).
+
+(d) \emph{All scales.} For a given $N$ we use at least $N\exp(-\Lambda^m)$ disjoint barriers of the level $m\approx c'\log\log N$ in $[1,N]$. Bad barriers and losses between the barriers are controlled on average. This gives $\log R_E(N)\ge N\exp(-\Lambda^m)$ outside a set of energies whose measure is so small that the Borel--Cantelli lemma works for the scales $N_j=\exp(j^B)$. Between two scales we use (a) again.
+
+Thus the position of its zeros is the only property of $\mu$ that is used. We do \emph{not} use randomness, the existence of frequencies of patterns or a rate of convergence, estimates for the sums or the correlations of~$\mu$, or the Chowla conjecture.
+
+\subsection{What the theorems do not say}\label{subsec:not}
+Theorems~\ref{thm:mobius} and~\ref{thm:squarefree} say nothing about any single boundary condition, and in particular nothing about Bourgain's condition $\psi(0)=0$, that is $t=0$. The set of the exceptional $t$ has measure zero, but by Theorem~\ref{thm:sc} it contains a dense $G_\delta$ set, and we cannot exclude that it contains~$0$. The proof gives no explicit value of $t$ that is not exceptional.
+
+The bound~\eqref{eq:decay} is not exponential decay. For this reason we do not use the word localization for our result. We do not know whether the eigenfunctions $u$ in Theorem~\ref{thm:mobius} satisfy $|u(n)|\le e^{-cn}$ with some $c>0$ for all large $n$. For almost every $t$ this holds for infinitely many~$n$, by the second remark at the end of Section~\ref{sec:proof4}. That remark also contains a different proof of Bourgain's theorem \cite[Theorem~1]{B}. In our proof the size of the loss in~\eqref{eq:decay} comes from Lemma~\ref{lem:patterns}, which guarantees barriers of level $m$ only with the frequency $\exp(-\Lambda^m)$.
+
+The method needs long stretches of zeros. So it says nothing about the Liouville function, which takes only the values $1$ and $-1$.
+
+\section{A criterion: barriers on many scales}\label{sec:criterion}
+
+\begin{definition}\label{def:barrier}
+Let $V:\Zp\to\R$, let $c_0>0$, and let $K\ge4$, $m\ge1$ and $x\ge0$ be integers. We say that $V$ has a \emph{barrier of level $m$ at $x$} (for $K$ and $c_0$) if
+\begin{equation}\label{eq:barrier}
+\begin{aligned}
+V(x+j)&=0&&\text{for all }j\in\{1,\dots,K^m\}\setminus\{K,K^2,\dots,K^m\},\\
+|V(x+K^i)|&\ge c_0&&\text{for }1\le i\le m .
+\end{aligned}
+\end{equation}
+\end{definition}
+
+\begin{definition}\label{def:P}
+We say that $V:\Zp\to\R$ satisfies \emph{condition} (P) if there are constants $0<c_0\le C_0$ such that $|V|\le C_0$ and such that for arbitrarily large integers $K\ge4$ there is a number $\Lambda=\Lambda_K\ge2$ with the following property. For all integers $m\ge1$ and $N\ge\exp(\Lambda^m)$ there is a set of at least $N\exp(-\Lambda^m)$ integers $x\ge0$ such that $V$ has a barrier of level $m$ (for $K$ and $c_0$) at each of them, and such that the sets $\{x+1,\dots,x+K^m\}$ for these $x$ are contained in $\{1,\dots,N\}$ and pairwise disjoint.
+\end{definition}
+
+\begin{theorem}\label{thm:abstract}
+Let $V$ satisfy condition {\rm(P)} and let $H_t=\Delta+V+t\,\ip{\delta_1}{\cdot}\,\delta_1$ on $\ell^2(\Zp)$ with $\psi(0)=0$. Then for almost every $t\in\R$ the operator $H_t$ has pure point spectrum, and every eigenfunction of $H_t$ satisfies~\eqref{eq:decay} with some $\kappa>0$.
+
+Moreover, for almost every $E\in\R$ there is $\kappa>0$ such that the solution $\psi_E$ of $\Delta\psi+V\psi=E\psi$ with $\psi(0)=0$ and $\psi(1)=1$ satisfies
+\begin{equation}\label{eq:growth}
+\log\bigl(\psi_E(n)^2+\psi_E(n+1)^2\bigr)^{1/2}\ \ge\ n\,e^{-(\log n)^{1-\kappa}}\qquad\text{for all large }n .
+\end{equation}
+\end{theorem}
+
+Theorem~\ref{thm:abstract} is proved in Sections~\ref{sec:prelim}--\ref{sec:proof4}. In Section~\ref{sec:patterns} we show that the potentials of Theorem~\ref{thm:squarefree} satisfy condition (P), and we prove Theorems~\ref{thm:mobius} and~\ref{thm:squarefree}. Theorem~\ref{thm:sc} is proved in Section~\ref{sec:sc}.
+
+\section{Preliminaries}\label{sec:prelim}
+
+Throughout, $V:\Zp\to\R$ is a function with $|V|\le C_0$. We write $|\cdot|$ for the Euclidean norm of a vector in $\R^2$ and $\norm\cdot$ for the operator norm of a matrix, and $y^-=\max(-y,0)$ for $y\in\R$.
+
+\subsection{Transfer matrices}\label{subsec:transfer}
+For $E\in\R$ consider the equation
+\begin{equation}\label{eq:schr}
+\psi(n+1)+\psi(n-1)+V(n)\psi(n)=E\psi(n),\qquad n\ge1,
+\end{equation}
+for real functions $\psi$ on $\{0,1,2,\dots\}$. A solution is determined by $\psi(0)$ and $\psi(1)$. Put $\Psi(n)=(\psi(n+1),\psi(n))^T$ for $n\ge0$; we call $\Psi(n)$ the vector of the solution at $n$. Then $\Psi(n)=A_n(E)\Psi(n-1)$ for $n\ge1$ with
+\[
+A_n(E)=\begin{pmatrix}E-V(n)&-1\\1&0\end{pmatrix}\in\SL ,\qquad \norm{A_n(E)^{\pm1}}\le M_E:=1+|E|+C_0 .
+\]
+Here we used that $\norm{A^{-1}}=\norm A$ for $A\in\SL$.
+
+Let $\psi_E$ be the solution with $\psi_E(0)=0$ and $\psi_E(1)=1$, let $\Psi_E(n)$ be its vector at $n$, and let
+\[
+R_E(n)=|\Psi_E(n)|=\bigl(\psi_E(n)^2+\psi_E(n+1)^2\bigr)^{1/2} .
+\]
+Then $R_E(0)=1$ and $R_E(n)>0$ for all $n$. For fixed $n\ge1$ the function $E\mapsto\psi_E(n)$ is a polynomial of degree $n-1$. In particular $R_E(n)$ is continuous in $E$.
+
+\subsection{Losses are rare}\label{subsec:losses}
+
+\begin{lemma}[Carmona's identity]\label{lem:carmona}
+For all integers $1\le a\le b$ we have $\displaystyle\int_\R\frac{\psi_E(a)^2}{R_E(b)^2}\,dE=\pi$.
+\end{lemma}
+
+The identity is known; see Section~\ref{subsec:methods}. We prove it by averaging over a boundary condition.
+
+\begin{proof}
+For $s\in\R$ let $H^{(s)}$ be the real symmetric $b\times b$ matrix that has the entries $V(1),\dots,V(b-1),V(b)+s$ on the diagonal, the entries $1$ next to the diagonal and $0$ elsewhere. Let $v\in\R^b\setminus\{0\}$, and put $v(0)=0$ and $v(b+1)=s\,v(b)$. Then $H^{(s)}v=Ev$ if and only if $v$ satisfies~\eqref{eq:schr} for $1\le n\le b$. In this case $v(1)\ne0$ and $v(n)=v(1)\psi_E(n)$ for $n\le b+1$. So $E$ is an eigenvalue of $H^{(s)}$ if and only if
+\begin{equation}\label{eq:rightbc}
+\psi_E(b+1)=s\,\psi_E(b),
+\end{equation}
+and all eigenvalues of $H^{(s)}$ are simple. Hence $H^{(s)}$ has exactly $b$ different real eigenvalues.
+
+Let $Z=\{E\in\R:\psi_E(b)=0\}$. This set has at most $b-1$ elements. For $E\in Z$ we have $\psi_E(b+1)\ne0$, so~\eqref{eq:rightbc} holds for no $s$. For $E\in\R\setminus Z$ it holds for exactly one $s$, namely for $s(E)=\psi_E(b+1)/\psi_E(b)$.
+
+The function $s(E)$ is strictly increasing on every interval of $\R\setminus Z$. To see this, let a prime denote $d/dE$ and let $W_n=\psi_E'(n+1)\psi_E(n)-\psi_E(n+1)\psi_E'(n)$ for $n\ge0$. If we differentiate~\eqref{eq:schr} for $\psi_E$, multiply the result by $\psi_E(n)$ and subtract~\eqref{eq:schr} multiplied by $\psi_E'(n)$, then we get
+\[
+\psi_E'(n+1)\psi_E(n)+\psi_E'(n-1)\psi_E(n)-\psi_E(n+1)\psi_E'(n)-\psi_E(n-1)\psi_E'(n)=\psi_E(n)^2 ,
+\]
+that is, $W_n-W_{n-1}=\psi_E(n)^2$. As $W_0=0$, we get
+\begin{equation}\label{eq:sprime}
+s'(E)=\frac{W_b}{\psi_E(b)^2}=\frac{S(E)}{\psi_E(b)^2}>0 ,\qquad S(E):=\sum_{n=1}^b\psi_E(n)^2 .
+\end{equation}
+The set $\R\setminus Z$ consists of at most $b$ open intervals. On each of them $s(E)$ takes every value at most once, and on their union it takes every real value exactly $b$ times. So there are exactly $b$ intervals $I_1,\dots,I_b$, and $s$ maps each of them bijectively onto $\R$. Let $E_j(s)\in I_j$ be the eigenvalue of $H^{(s)}$ in $I_j$. The normalised eigenvectors of $H^{(s)}$ form an orthonormal basis of $\R^b$. We expand the $a$-th unit vector in this basis:
+\[
+\sum_{j=1}^b\frac{\psi_{E_j(s)}(a)^2}{S(E_j(s))}=1\qquad(s\in\R).
+\]
+We integrate this against $ds/(1+s^2)$ and substitute $s=s(E)$ on $I_j$. By~\eqref{eq:sprime},
+\begin{align*}
+\pi=\int_\R\frac{ds}{1+s^2}
+&=\sum_{j=1}^b\int_{I_j}\frac{\psi_E(a)^2}{S(E)}\cdot\frac{S(E)}{\psi_E(b)^2}\cdot\frac{dE}{1+\psi_E(b+1)^2/\psi_E(b)^2}\\
+&=\int_\R\frac{\psi_E(a)^2}{\psi_E(b)^2+\psi_E(b+1)^2}\,dE .\qedhere
+\end{align*}
+\end{proof}
+
+\begin{corollary}\label{cor:loss}
+For all integers $0\le a<b$ and all $\delta>0$,
+\begin{equation}\label{eq:loss}
+\babs{\{E\in\R:\ R_E(b)\le\delta R_E(a)\}}\le2\pi\delta^2 .
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Let first $a\ge1$. Then $a+1\le b$. By Lemma~\ref{lem:carmona} for $a$ and for $a+1$ the integral of $R_E(a)^2/R_E(b)^2$ over $\R$ is $2\pi$. If $a=0$, then $R_E(0)^2=1=\psi_E(1)^2$, and the integral is $\pi$. On the set in~\eqref{eq:loss} the integrand is at least $\delta^{-2}$.
+\end{proof}
+
+\begin{lemma}\label{lem:monotone}
+For almost every $E\in\R$ there is $c_E\in(0,1]$ such that
+\begin{equation}\label{eq:monotone}
+R_E(b)\ge c_E\,b^{-2}R_E(a)\qquad\text{for all integers }0\le a<b .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:loss} with $\delta=b^{-2}$, the measures of the sets $\{E:R_E(b)\le b^{-2}R_E(a)\}$, summed over all pairs $0\le a<b$, give at most $\sum_{b\ge1}b\cdot2\pi b^{-4}<\infty$. By the Borel--Cantelli lemma, for almost every $E$ only finitely many pairs $(a,b)$ satisfy $R_E(b)\le b^{-2}R_E(a)$. For such an $E$ let $c_E$ be the minimum of $1$ and of the numbers $b^2R_E(b)/R_E(a)>0$ for these finitely many pairs.
+\end{proof}
+
+\subsection{The decaying solution}\label{subsec:decaying}
+
+\begin{lemma}[Ruelle's argument]\label{lem:ruelle}
+Let $E\in\R$ be such that~\eqref{eq:monotone} holds with some $c_E\in(0,1]$ and $R_E(n)\ge\exp(n^{1/2})$ for all large $n$. Then there are a constant $C_E$ and a solution $u_E\not\equiv0$ of~\eqref{eq:schr} with
+\begin{equation}\label{eq:uE}
+|u_E(n)|+|u_E(n+1)|\le C_E\,\frac{n^{15}}{R_E(n)}\qquad\text{for all }n\ge1 .
+\end{equation}
+For every solution $\psi$ of~\eqref{eq:schr} that is not a multiple of $u_E$ there is $c>0$ such that $|\Psi(n)|\ge c\,R_E(n)$ for all large $n$.
+\end{lemma}
+
+\begin{proof}
+For $w\in\R^2$ let $w^\perp$ be the vector $w$ turned by the angle $\pi/2$ in the positive direction, so $|w^\perp|=|w|$ and $\det(w,w^\perp)=|w|^2$. Put $w_n=\Psi_E(n)$, so $|w_n|=R_E(n)$, and let $z_n$ be the vector at $n$ of the solution with $z_0=w_0^\perp$. Since $\det A_n(E)=1$, we have $\det(w_n,z_n)=\det(w_0,z_0)=|w_0|^2=1$ for all $n$. We write $z_n$ in the orthogonal basis $w_n,w_n^\perp$. The last identity gives the coefficient of $w_n^\perp$:
+\[
+z_n=\alpha_nw_n+|w_n|^{-2}w_n^\perp,\qquad\alpha_n\in\R,\quad\alpha_0=0 .
+\]
+From $z_n=A_n(E)z_{n-1}=\alpha_{n-1}w_n+|w_{n-1}|^{-2}A_n(E)w_{n-1}^\perp$ we get, by taking the inner product with $w_n$,
+\begin{equation}\label{eq:alpha}
+|\alpha_n-\alpha_{n-1}|=\frac{|\ip{A_n(E)w_{n-1}^\perp}{w_n}|}{|w_{n-1}|^2\,|w_n|^2}\le\frac{M_E}{R_E(n-1)R_E(n)}\qquad(n\ge1).
+\end{equation}
+By the growth of $R_E$ the sequence $\alpha_n$ converges. Let $\alpha$ be its limit and let $U_n=z_n-\alpha w_n$. This is the vector at $n$ of a solution $u_E$ of~\eqref{eq:schr}. As $\det(w_n,U_n)=1$, we have $u_E\not\equiv0$. By~\eqref{eq:alpha},
+\begin{equation}\label{eq:Un}
+|U_n|\le|\alpha_n-\alpha|\,|w_n|+|w_n|^{-1}\le M_ER_E(n)\sum_{j>n}\frac1{R_E(j-1)R_E(j)}+\frac1{R_E(n)} .
+\end{equation}
+
+We estimate the sum. Let first $n<j\le n^3$. By~\eqref{eq:monotone} for the pairs $(n,j-1)$ and $(n,j)$ we have $R_E(j-1)\ge c_Ej^{-2}R_E(n)$ (this is trivial if $j-1=n$) and $R_E(j)\ge c_Ej^{-2}R_E(n)$. So $R_E(j-1)R_E(j)\ge c_E^2j^{-4}R_E(n)^2\ge c_E^2n^{-12}R_E(n)^2$. There are at most $n^3$ such $j$, and they contribute at most $c_E^{-2}n^{15}R_E(n)^{-2}$ to the sum. Let now $j>n^3$ and let $n$ be so large that $R_E(i)\ge\exp(i^{1/2})$ for all $i\ge n$. Then $R_E(j-1)R_E(j)\ge\exp(2(j-1)^{1/2})$. On the other hand $R_E(n)^2\le M_E^{2n}\le\exp(2j^{1/3}\log M_E)$, because $R_E(0)=1$ and $n<j^{1/3}$. So these $j$ contribute at most
+\[
+R_E(n)^{-2}\sum_{j\ge2}\exp\bigl(2j^{1/3}\log M_E-2(j-1)^{1/2}\bigr)=C_E'\,R_E(n)^{-2}
+\]
+with a finite constant $C_E'$. Together with~\eqref{eq:Un} we get $|U_n|\le C_E''n^{15}/R_E(n)$ for all large $n$, and for all $n\ge1$ if we increase $C_E''$. This gives~\eqref{eq:uE}.
+
+Since $\det(w_n,U_n)=1$, the vectors of every solution $\psi$ are of the form $\Psi(n)=c_1w_n+c_2U_n$ with constants $c_1,c_2$. If $\psi$ is not a multiple of $u_E$, then $c_1\ne0$. As $R_E(n)\to\infty$ and $U_n\to0$, we get $|\Psi(n)|\ge|c_1|R_E(n)-|c_2||U_n|\ge\frac12|c_1|R_E(n)$ for all large $n$.
+\end{proof}
+
+\subsection{From almost every energy to almost every boundary condition}\label{subsec:SW}
+Let $H_t=\Delta+V+t\,\ip{\delta_1}{\cdot}\,\delta_1$ on $\ell^2(\Zp)$ with $\psi(0)=0$, and let $\rho_t$ be the spectral measure of $H_t$ and $\delta_1$. It is a probability measure with compact support. The following lemma is known; see \cite[Theorem~1.8]{S}. We give a short proof.
+
+\begin{lemma}[Spectral averaging]\label{lem:averaging}
+For every Borel set $\cB\subset\R$ the function $t\mapsto\rho_t(\cB)$ is Borel measurable, and
+\begin{equation}\label{eq:averaging}
+\int_\R\rho_t(\cB)\,dt=|\cB| .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We have $\norm{H_t-H_{t'}}=|t-t'|$. So for a polynomial $f$, and then by the theorem of Weierstrass for every continuous $f$ with compact support, the function $t\mapsto\int f\,d\rho_t=\ip{\delta_1}{f(H_t)\delta_1}$ is continuous. The bounded Borel functions $f$ for which $t\mapsto\int f\,d\rho_t$ is Borel measurable form a vector space that is closed under bounded pointwise limits. So this class contains all bounded Borel functions. By monotone convergence $\nu(\cB):=\int_\R\rho_t(\cB)\,dt$ is a measure on the Borel sets of $\R$ with values in $[0,\infty]$, and $\int f\,d\nu=\int_\R\int f\,d\rho_t\,dt$ for every Borel function $f\ge0$.
+
+Let $\im z>0$ and $F_t(z)=\ip{\delta_1}{(H_t-z)^{-1}\delta_1}$. The resolvent identity gives $F_t(z)=F_0(z)-t\,F_t(z)F_0(z)$. As $\im F_0(z)>0$, we may write $1/F_0(z)=p-\ii q$ with $p\in\R$ and $q>0$, and we get $F_t(z)=1/(t+p-\ii q)$. Hence
+\[
+\int_\R\im F_t(z)\,dt=\int_\R\frac{q\,dt}{(t+p)^2+q^2}=\pi .
+\]
+Let $P_y(x)=\frac1\pi\frac y{x^2+y^2}$ be the Poisson kernel. Since $\im F_t(E+\ii y)=\pi\int P_y(x-E)\,d\rho_t(x)$, we have proved that
+\begin{equation}\label{eq:poisson}
+\int_\R P_y(x-E)\,d\nu(x)=1\qquad\text{for all }E\in\R,\ y>0 .
+\end{equation}
+Let $f$ be continuous with compact support and let $f_y(x)=\int_\R P_y(x-E)f(E)\,dE$. By~\eqref{eq:poisson} and Fubini's theorem $\int f_y\,d\nu=\int_\R f(E)\,dE$ for every $y>0$. As $y\to0$, we have $f_y\to f$ pointwise. There is a constant $C_f$ such that $|f_y(x)|\le C_f/(1+x^2)$ for all $x\in\R$ and $0<y\le1$, and $\int d\nu(x)/(1+x^2)=\pi$ by~\eqref{eq:poisson} with $E=0$, $y=1$. So $\int f\,d\nu=\int_\R f(E)\,dE$ by dominated convergence. Thus $\nu$ is the Lebesgue measure.
+\end{proof}
+
+\begin{lemma}\label{lem:SW}
+Suppose that there is a Borel set $\cN\subset\R$ with $|\cN|=0$ such that every $E\in\R\setminus\cN$ satisfies the hypotheses of Lemma~\ref{lem:ruelle}. Then for almost every $t\in\R$ the operator $H_t$ has pure point spectrum, all its eigenvalues are in $\R\setminus\cN$, and each eigenfunction for an eigenvalue $E$ is on $\Zp$ a multiple of the solution $u_E$ of Lemma~\ref{lem:ruelle}.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:averaging} we have $\rho_t(\cN)=0$ for almost every $t$. Fix such a $t$. For $E\in\R$ let $\varphi(n)=\varphi(n,E)$, $n\ge0$, be the solution of
+\[
+\varphi(n+1)+\varphi(n-1)+V(n)\varphi(n)+t\,\one_{\{n=1\}}\varphi(1)=E\varphi(n)\quad(n\ge1),\qquad\varphi(0)=0,\ \varphi(1)=1 .
+\]
+For fixed $n\ge1$ this is a polynomial in $E$, and $\varphi(n,H_t)\delta_1=\delta_n$ for all $n\ge1$. This follows by induction from $\delta_{n+1}=(H_t-V(n)-t\,\one_{\{n=1\}})\delta_n-\one_{\{n\ge2\}}\delta_{n-1}$. In particular $\delta_1$ is a cyclic vector for $H_t$. Moreover
+\[
+\int\varphi(n,E)^2\,d\rho_t(E)=\norm{\varphi(n,H_t)\delta_1}^2=1\qquad(n\ge1),
+\]
+so $\int\sum_{n\ge1}n^{-2}\varphi(n,E)^2\,d\rho_t(E)<\infty$. Hence for $\rho_t$-almost every $E$ there is $C(E)$ with $|\varphi(n,E)|\le C(E)\,n$ for all $n\ge1$.
+
+Let $E\in\R\setminus\cN$ be such an energy. We change the value of $\varphi(\cdot,E)$ at $0$ from $0$ to $t$ and leave all other values as they are. Then $\varphi(\cdot,E)$ is a solution of~\eqref{eq:schr}; at $n=1$ the new term $\varphi(0)=t$ is the term $t\varphi(1)$ from before. Since $\varphi(n,E)=O(n)$ and $R_E(n)\ge\exp(n^{1/2})$ for all large $n$, Lemma~\ref{lem:ruelle} shows that $\varphi(\cdot,E)$ is a multiple of $u_E$. By~\eqref{eq:uE} it is in $\ell^2(\Zp)$. So $E$ is an eigenvalue of $H_t$. We have shown that $\rho_t$-almost every $E$ is an eigenvalue of $H_t$. There are at most countably many eigenvalues. So $\rho_t$ is a pure point measure. Since $\delta_1$ is cyclic, $H_t$ is unitarily equivalent to the multiplication by $E$ on $L^2(\rho_t)$. Hence $H_t$ has pure point spectrum.
+
+Let now $E$ be any eigenvalue of $H_t$ and let $u$ be an eigenfunction. Then $u(1)\ne0$, because $u(1)=0$ would give $u=0$ by the recursion. We may assume that $u(1)=1$; then $u$ is real. We have $\rho_t(\{E\})\ge|\ip{\delta_1}{u}|^2/\norm u^2>0$, and therefore $E\notin\cN$. With the value $u(0)=t$ the function $u$ is a solution of~\eqref{eq:schr} that tends to $0$. By Lemma~\ref{lem:ruelle} it is a multiple of $u_E$.
+\end{proof}
+
+\section{Barriers}\label{sec:barriers}
+
+\subsection{A contracted vector becomes small on the way}\label{subsec:contracted}
+
+If a product of matrices in $\SL$ has a large norm, then most vectors are expanded, but some vectors may be contracted. The next lemma says that a vector that is not expanded must become small at one of the intermediate steps.
+
+\begin{lemma}\label{lem:contracted}
+Let $S_1,\dots,S_m\in\SL$ with $\norm{S_i}\le M$, let $w_0\in\R^2\setminus\{0\}$, $w_i=S_iw_{i-1}$ for $1\le i\le m$, and $s=\norm{S_m\cdots S_1}$. Let $0<\delta\le1$ and suppose that $|w_i|\ge\delta|w_0|$ for $1\le i\le m$. Then
+\begin{equation}\label{eq:contracted}
+\frac{|w_m|}{|w_0|}\ge\frac{s\,\delta^2}{2+mM} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We may assume that $|w_0|=1$. Let $e$ be a unit vector with $|S_m\cdots S_1e|=s$. We write $e=a_0w_0+r_0$ with $r_0\perp w_0$, and then, for $i=1,\dots,m$,
+\[
+S_ir_{i-1}=a_iw_i+r_i ,\qquad a_i\in\R,\quad r_i\perp w_i .
+\]
+Since $S_iw_{i-1}=w_i$, induction on $i$ gives $S_i\cdots S_1e=(a_0+a_1+\dots+a_i)w_i+r_i$. The matrices have determinant $1$. So for $i\ge1$
+\[
+\det(w_i,r_i)=\det(w_i,S_ir_{i-1})=\det(S_iw_{i-1},S_ir_{i-1})=\det(w_{i-1},r_{i-1}) .
+\]
+As $r_i\perp w_i$, this means that $|w_i||r_i|=|w_{i-1}||r_{i-1}|$. Hence $|w_i||r_i|=|w_0||r_0|\le1$ for all $i$. Moreover $|a_0|\le1$, and for $i\ge1$
+\[
+|a_i||w_i|\le|S_ir_{i-1}|\le M|r_{i-1}|\le\frac M{|w_{i-1}|},\qquad\text{so}\qquad|a_i|\le\frac M{|w_{i-1}||w_i|}\le M\delta^{-2} .
+\]
+We have $1\le\delta^{-2}$, and $|w_m|\ge\delta$ gives $|r_m|\le|w_m|^{-1}\le\delta^{-2}|w_m|$. It follows that
+\[
+s=|S_m\cdots S_1e|\le(1+mM\delta^{-2})|w_m|+|r_m|\le(2+mM)\,\delta^{-2}|w_m| .\qedhere
+\]
+\end{proof}
+
+\subsection{The estimate for one barrier}\label{subsec:onebarrier}
+The next proposition is the main step of the paper.
+
+\begin{proposition}\label{prop:barrier}
+Let $0<c_0\le C_0$ and let $I\subset\R\setminus\{-2,2\}$ be a compact interval. There are constants $K_0\ge4$, $m_0\ge1$ and $c>0$, which depend only on $c_0$, $C_0$ and $I$, with the following property. Let $V:\Zp\to\R$ with $|V|\le C_0$, let $K\ge K_0$ and $m\ge m_0$ be integers, and let $x\ge0$ be an integer at which $V$ has a barrier of level $m$ in the sense of~\eqref{eq:barrier}. Then there is a Borel set $\cB\subset I$ with $|\cB|\le e^{-cm}$ and
+\begin{equation}\label{eq:gain}
+R_E(x+K^m)\ge e^{cm}R_E(x)\qquad\text{for all }E\in I\setminus\cB .
+\end{equation}
+\end{proposition}
+
+The constants do not depend on $x$, on the values $V(x+K^i)$ or on $V$ outside $\{x+1,\dots,x+K^m\}$. The set $\cB$ does depend on $V$ also to the left of $x$, because $R_E(x)$ and the direction of $\Psi_E(x)$ do. But the bound for its measure does not. This is the point where Corollary~\ref{cor:loss} replaces independence.
+
+The rest of this section contains the proof. The interval $I$ is contained in $\{|E|>2\}$ or in $(-2,2)$.
+
+\subsection{Energies outside \texorpdfstring{$[-2,2]$}{[-2,2]}}\label{subsec:outside}
+Let $I\subset\{|E|>2\}$. Here we use only the longest run of zeros. Let $\gamma_0=\min_{E\in I}\arccosh(|E|/2)>0$ and $M=1+\max_{E\in I}|E|+C_0$. Put
+\[
+a=x+K^{m-1},\qquad L=K^m-K^{m-1}-1,\qquad\text{so that}\quad a+L=x+K^m-1 .
+\]
+By~\eqref{eq:barrier}, $V=0$ on $\{a+1,\dots,a+L\}$. (If $m=1$, then $a=x+1$, and this is also true.) So $\Psi_E(a+i)=S\,\Psi_E(a+i-1)$ for $1\le i\le L$ with $S=\bigl(\begin{smallmatrix}E&-1\\1&0\end{smallmatrix}\bigr)$. The eigenvalues of $S$ are the solutions $\xi$ of $\xi+\xi^{-1}=E$, and one of them has the modulus $\exp(\arccosh(|E|/2))$. Hence $\norm{S^L}\ge e^{\gamma_0L}$ for $E\in I$.
+
+Let $\delta=e^{-\gamma_0L/4}$ and let $\cB$ be the union of the sets
+\[
+\{E\in I:R_E(a+i)\le\delta R_E(a)\},\ 1\le i\le L,\qquad\text{and}\qquad\{E\in I:R_E(a)\le e^{-\gamma_0L/16}R_E(x)\} .
+\]
+By Corollary~\ref{cor:loss}, $|\cB|\le2\pi L\,e^{-\gamma_0L/2}+2\pi e^{-\gamma_0L/8}$. Let $E\in I\setminus\cB$. Lemma~\ref{lem:contracted} for the $L$ matrices $S,\dots,S$ and $w_0=\Psi_E(a)$ gives
+\[
+R_E(a+L)\ge\frac{e^{\gamma_0L}\,\delta^2}{2+LM}R_E(a)\ge\frac{e^{\gamma_0L/2}}{2+LM}\,e^{-\gamma_0L/16}R_E(x) .
+\]
+Since $\norm{A_{x+K^m}(E)^{-1}}\le M$, we have $R_E(x+K^m)\ge M^{-1}R_E(a+L)$, and so $R_E(x+K^m)\ge e^{\gamma_0L/4}R_E(x)$ if $L$ is large. Finally $L\ge\frac34K^m-1\ge\frac12K^m\ge\frac12 4^m$. So $|\cB|\le e^{-m}$ and $R_E(x+K^m)\ge e^mR_E(x)$ for $E\in I\setminus\cB$, if $m\ge m_0$, where $m_0$ depends only on $\gamma_0$ and $M$. This is the proposition for $I\subset\{|E|>2\}$, with $K_0=4$ and $c=1$.
+
+\subsection{Energies in \texorpdfstring{$(-2,2)$}{(-2,2)}: coordinates}\label{subsec:coordinates}
+Let now $I=\{2\cos k:k\in[k_1,k_2]\}$ with $0<k_1\le k_2<\pi$. We put $r=\frac12\min(1,\pi-k_2)$ and
+\[
+\hat I=[k_1,k_2+r],\qquad\sigma=\min_{k\in\hat I}\sin k>0,\qquad v_*=\frac{C_0}\sigma,\qquad D=\frac{C_0}{\sigma^2},\qquad M=1+v_* ;
+\]
+so $M$ is no longer the number of Section~\ref{subsec:outside}. We regard $\CC$ as $\R^2$. For $v\in\R$ let
+\begin{equation}\label{eq:Uv}
+U_v(\xi)=\xi-v\im\xi\qquad(\xi\in\CC).
+\end{equation}
+As a real linear map $U_v$ has the matrix $\bigl(\begin{smallmatrix}1&-v\\0&1\end{smallmatrix}\bigr)$. So it is in $\SL$, and $\norm{U_v^{\pm1}}\le1+|v|$. The multiplication by a number of modulus $1$ is a rotation and also in $\SL$.
+
+Let $E=2\cos k$ and let $\psi$ be a real solution of~\eqref{eq:schr}. Put
+\[
+\zt(n)=\psi(n+1)-e^{-\ii k}\psi(n)\in\CC\qquad(n\ge0).
+\]
+For $n\ge1$ we have $e^{\ii k}\zt(n-1)=e^{\ii k}\psi(n)-\psi(n-1)$. The imaginary part of this number is $\sin k\,\psi(n)$, because $\psi$ is real. On the other hand $\psi(n+1)=(e^{\ii k}+e^{-\ii k}-V(n))\psi(n)-\psi(n-1)$, so $\zt(n)=e^{\ii k}\psi(n)-\psi(n-1)-V(n)\psi(n)$. Hence
+\begin{equation}\label{eq:zetastep}
+\zt(n)=U_{V(n)/\sin k}\bigl(e^{\ii k}\zt(n-1)\bigr)\qquad(n\ge1).
+\end{equation}
+Where $V$ vanishes, $\zt$ is only rotated by the angle $k$. Since $|\zt(n)|^2=\psi(n)^2+\psi(n+1)^2-2\cos k\,\psi(n)\psi(n+1)$, we have
+\begin{equation}\label{eq:compare}
+\tau\,|\Psi(n)|\le|\zt(n)|\le\sqrt2\,|\Psi(n)|,\qquad\tau:=\min_{k\in[k_1,k_2]}(1-|\cos k|)^{1/2}>0 .
+\end{equation}
+
+Let $V$ have a barrier of level $m$ at $x$, and put
+\[
+y_0=x,\quad y_i=x+K^i\ (1\le i\le m),\qquad g_i=y_i-y_{i-1},\qquad v_i(k)=\frac{V(y_i)}{\sin k} .
+\]
+So $g_1=K$ and $g_i=K^i-K^{i-1}$ for $i\ge2$. For $1\le i\le m$ let
+\begin{equation}\label{eq:Si}
+S_i(k)\xi=U_{v_i(k)}\bigl(e^{\ii g_ik}\xi\bigr)\qquad(\xi\in\CC).
+\end{equation}
+Since $V=0$ strictly between $y_{i-1}$ and $y_i$, we get from~\eqref{eq:zetastep}, for every real solution $\psi$ of~\eqref{eq:schr},
+\begin{equation}\label{eq:zetabarrier}
+\zt(y_i)=S_i(k)\,\zt(y_{i-1})\qquad(1\le i\le m).
+\end{equation}
+For $k\in\hat I$ we have the bounds
+\begin{equation}\label{eq:vbounds}
+c_0\le|v_i(k)|\le v_*,\qquad|v_i'(k)|\le D,\qquad\norm{S_i(k)^{\pm1}}\le M ,
+\end{equation}
+where the prime denotes $d/dk$. We also note that $g_i\ge\frac34K^i\ge\frac12K^i$ for all $i\ge1$.
+
+\subsection{Averaging over the phase}\label{subsec:averaging}
+For $v\in\R$ let
+\begin{equation}\label{eq:Phi}
+\Phi(v)=\frac1{2\pi}\int_0^{2\pi}\frac{d\theta}{|U_v(e^{\ii\theta})|} .
+\end{equation}
+
+\begin{lemma}\label{lem:Phi}
+The function $\Phi$ is continuous, and $\Phi(v)<1$ for $v\ne0$.
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:Uv}, $|U_v(e^{\ii\theta})|^2=(\cos\theta-v\sin\theta)^2+\sin^2\theta$. This is continuous in $(v,\theta)$ and at least $(1+|v|)^{-2}$. So $\Phi$ is continuous. For a smooth curve $\xi(\theta)$ in $\CC\setminus\{0\}$ the derivative of a continuous argument is $\det(\xi,\xi')/|\xi|^2$. For $\xi(\theta)=U_v(e^{\ii\theta})$ we have $\xi'(\theta)=U_v(\ii e^{\ii\theta})$ and $\det(\xi,\xi')=\det U_v\cdot\det(e^{\ii\theta},\ii e^{\ii\theta})=1$. So the argument has the derivative $|U_v(e^{\ii\theta})|^{-2}$. The closed curve $\xi$ has the winding number $1$ around $0$, because it is deformed into the unit circle in $\CC\setminus\{0\}$ by $U_{hv}(e^{\ii\theta})$, $0\le h\le1$. Therefore
+\[
+\frac1{2\pi}\int_0^{2\pi}\frac{d\theta}{|U_v(e^{\ii\theta})|^2}=1 .
+\]
+By the Cauchy--Schwarz inequality $\Phi(v)\le1$, with equality only if $|U_v(e^{\ii\theta})|$ does not depend on $\theta$. This modulus is $1$ for $\theta=0$ and $(1+v^2)^{1/2}$ for $\theta=\pi/2$. So $\Phi(v)<1$ for $v\ne0$.
+\end{proof}
+
+By Lemma~\ref{lem:Phi} we can define
+\begin{equation}\label{eq:q}
+q_0=\max\{\Phi(v):c_0\le|v|\le v_*\}<1 ,\qquad q=\frac{1+q_0}2<1 .
+\end{equation}
+
+\begin{lemma}\label{lem:average}
+There is $K_0\ge4$, which depends only on $c_0$, $C_0$ and $I$, with the following property. Let $K\ge K_0$ and $m\ge1$ be integers, and let $V$ with $|V|\le C_0$ have a barrier of level $m$ at $x$. Then the functions
+\[
+\omega_0(k)=1,\qquad\omega_i(k)=S_i(k)\omega_{i-1}(k)\quad(1\le i\le m,\ k\in\hat I)
+\]
+satisfy
+\begin{equation}\label{eq:average}
+\int_{k_1}^{k_2}\frac{dk}{|\omega_m(k)|}\le\pi q^m .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The functions $\omega_i$ are smooth and do not vanish on $\hat I$. We always assume that $K\ge\max(4,2D,12M^2)$ and put
+\begin{equation}\label{eq:epseta}
+\eps=\frac{6M^2}K\le\frac12,\qquad\eta=\frac{8\pi D}K .
+\end{equation}
+
+\emph{Step 1: the derivatives.} Let $D_i=\sup_{k\in\hat I}|\omega_i'(k)|/|\omega_i(k)|$. We claim that
+\begin{equation}\label{eq:Di}
+D_i\le3M^2g_i\quad(1\le i\le m)\qquad\text{and}\qquad D_{i-1}\le\eps g_i\quad(1\le i\le m).
+\end{equation}
+Let $\xi_i=e^{\ii g_ik}\omega_{i-1}$, so that $\omega_i=U_{v_i}(\xi_i)$. Then $\omega_i'=U_{v_i}(\xi_i')-v_i'\im\xi_i$ and $|\xi_i'|\le g_i|\omega_{i-1}|+|\omega_{i-1}'|$. With~\eqref{eq:vbounds} we get
+\[
+|\omega_i'|\le M\bigl(g_i|\omega_{i-1}|+|\omega_{i-1}'|\bigr)+D|\omega_{i-1}|,\qquad|\omega_i|\ge|\omega_{i-1}|/M ,
+\]
+and hence $D_i\le M^2(g_i+D_{i-1})+MD$. Now we prove~\eqref{eq:Di} by induction on $i$. We have $D_0=0$. Let $1\le i\le m$ and let $D_{i-1}\le\eps g_i$ be known. As $D\le\frac12K\le g_i$ and $\eps\le1$, we get $D_i\le M^2g_i+M^2\eps g_i+Mg_i\le3M^2g_i$. If $i<m$, then $g_i\le K^i\le\frac2Kg_{i+1}$, and therefore $D_i\le\frac{6M^2}Kg_{i+1}=\eps g_{i+1}$. This proves~\eqref{eq:Di}.
+
+\emph{Step 2: one turn of the phase.} Let $1\le i\le m$. Let $\theta(k)$ be a continuous argument of $\xi_i(k)=e^{\ii g_ik}\omega_{i-1}(k)$ on $\hat I$. Its derivative differs from $g_i$ by the derivative of an argument of $\omega_{i-1}$, and this is at most $|\omega_{i-1}'|/|\omega_{i-1}|\le D_{i-1}\le\eps g_i$ in absolute value. So
+\begin{equation}\label{eq:thetaprime}
+(1-\eps)g_i\le\theta'(k)\le(1+\eps)g_i\qquad(k\in\hat I).
+\end{equation}
+Let $I'\subset\hat I$ be a compact interval on which $\theta$ grows by exactly $2\pi$. We claim that
+\begin{equation}\label{eq:oneturn}
+\int_{I'}\frac{dk}{|\omega_i(k)|}\le q\int_{I'}\frac{dk}{|\omega_{i-1}(k)|}
+\end{equation}
+if $K\ge K_0$. By~\eqref{eq:thetaprime} and $\eps\le\frac12$,
+\begin{equation}\label{eq:lengthI}
+\frac{2\pi}{(1+\eps)g_i}\le|I'|\le\frac{2\pi}{(1-\eps)g_i}\le\frac{4\pi}{g_i}\le\frac{8\pi}K .
+\end{equation}
+Let $\alpha\le\beta$ be the minimum and the maximum of $|\omega_{i-1}|$ on $I'$. The derivative of $\log|\omega_{i-1}|$ is at most $D_{i-1}\le\eps g_i$ in absolute value. So $\beta\le e^{4\pi\eps}\alpha$ by~\eqref{eq:lengthI}. Fix a point $k'\in I'$ and put $v=v_i(k')$. By~\eqref{eq:vbounds} and~\eqref{eq:lengthI}, $|v_i(k)-v|\le8\pi D/K=\eta$ for $k\in I'$. For $|\xi|=1$ and $k\in I'$ we have $|U_{v_i(k)}(\xi)-U_v(\xi)|\le\eta\le\eta M|U_v(\xi)|$, and hence $|U_{v_i(k)}(\xi)|\ge(1-M\eta)|U_v(\xi)|$. Let $K$ be so large that $M\eta<1$. Since $\omega_i(k)=U_{v_i(k)}(\xi_i(k))$ and $\xi_i(k)=|\omega_{i-1}(k)|e^{\ii\theta(k)}$, we get
+\[
+|\omega_i(k)|=|\omega_{i-1}(k)|\,\babs{U_{v_i(k)}(e^{\ii\theta(k)})}\ge\alpha(1-M\eta)\,\babs{U_v(e^{\ii\theta(k)})}\qquad(k\in I').
+\]
+We take $\theta$ as a new variable. By~\eqref{eq:thetaprime},
+\[
+\int_{I'}\frac{dk}{|\omega_i(k)|}\le\frac1{\alpha(1-M\eta)}\int_{I'}\frac{\theta'(k)\,dk}{(1-\eps)g_i\,|U_v(e^{\ii\theta(k)})|}=\frac{2\pi\,\Phi(v)}{\alpha(1-M\eta)(1-\eps)g_i} .
+\]
+On the other hand $\int_{I'}|\omega_{i-1}|^{-1}dk\ge|I'|/\beta\ge2\pi/((1+\eps)g_i\beta)$ by~\eqref{eq:lengthI}. As $c_0\le|v|\le v_*$, we have $\Phi(v)\le q_0$, and so
+\[
+\int_{I'}\frac{dk}{|\omega_i(k)|}\le q_0\,\frac{(1+\eps)\,e^{4\pi\eps}}{(1-\eps)(1-M\eta)}\int_{I'}\frac{dk}{|\omega_{i-1}(k)|} .
+\]
+By~\eqref{eq:epseta} the fraction tends to $1$ as $K\to\infty$, and $q_0<q$. So there is $K_0$, which depends only on $q_0$, $M$ and $D$, such that~\eqref{eq:oneturn} holds for $K\ge K_0$.
+
+\emph{Step 3: all turns and all places.} Let $\beta_m=k_2$ and $\beta_{i-1}=\beta_i+4\pi/g_i$ for $i=m,\dots,1$. As $g_i\ge\frac12K^i$ and $K\ge2$,
+\[
+\beta_0\le k_2+\sum_{i\ge1}\frac{8\pi}{K^i}=k_2+\frac{8\pi}{K-1}\le k_2+\frac{16\pi}K\le k_2+r ,
+\]
+if $K\ge16\pi/r$. We increase $K_0$ accordingly. So $[k_1,\beta_{i-1}]\subset\hat I$ for $1\le i\le m$. Fix $i$ and start at the point $k_1$. By~\eqref{eq:thetaprime} the argument $\theta$ grows by at least $2\pi$ on every interval of length $4\pi/g_i$ in $\hat I$. So we can cover $[k_1,\beta_i]$ by finitely many consecutive intervals, on each of which $\theta$ grows by exactly $2\pi$. Each of them has length at most $4\pi/g_i$, and the last one starts before $\beta_i$ (or at $\beta_i$). So all of them are contained in $[k_1,\beta_{i-1}]$. We add the inequalities~\eqref{eq:oneturn} for these intervals and get
+\[
+\int_{k_1}^{\beta_i}\frac{dk}{|\omega_i(k)|}\le q\int_{k_1}^{\beta_{i-1}}\frac{dk}{|\omega_{i-1}(k)|}\qquad(1\le i\le m).
+\]
+We iterate this from $i=m$ down to $i=1$. Since $\omega_0=1$ and $\beta_0-k_1\le\pi$, this gives~\eqref{eq:average}.
+\end{proof}
+
+A second derivation of~\eqref{eq:average}, by integration by parts and with another constant in place of~$\pi$, is in Section~5.1 of the audit report \nolinkurl{AUDIT-PAPER-1.md} (see ``Provenance'').
+
+\subsection{Energies in \texorpdfstring{$(-2,2)$}{(-2,2)}: end of the proof of Proposition~\ref{prop:barrier}}\label{subsec:inside}
+Let $K\ge K_0$ with $K_0$ from Lemma~\ref{lem:average}. We use the notation of the last two subsections. Let
+\[
+s=q^{-m/2},\qquad\delta=q^{m/8} .
+\]
+Let $\cB_1$ be the set of all $E=2\cos k\in I$ with $|\omega_m(k)|<s$. By~\eqref{eq:average} and Chebyshev's inequality the set of these $k\in[k_1,k_2]$ has measure at most $\pi sq^m=\pi q^{m/2}$. As $|dE/dk|\le2$, we get $|\cB_1|\le2\pi q^{m/2}$. For $E\in I\setminus\cB_1$ we have $s':=\norm{S_m(k)\cdots S_1(k)}\ge|S_m(k)\cdots S_1(k)1|=|\omega_m(k)|\ge s$.
+Let
+\[
+\cB_2=\bigcup_{i=1}^m\Bigl\{E\in I:\ R_E(x+K^i)\le\frac{\sqrt2}\tau\,\delta\,R_E(x)\Bigr\} .
+\]
+By Corollary~\ref{cor:loss}, $|\cB_2|\le m\cdot2\pi\cdot2\tau^{-2}\delta^2=4\pi m\tau^{-2}q^{m/4}$. We put $\cB=\cB_1\cup\cB_2$. This is a Borel set.
+
+Let $E=2\cos k\in I\setminus\cB$. Let $w_i=\zt(y_i)$, $0\le i\le m$, for the solution $\psi_E$. Then $w_i=S_i(k)w_{i-1}$ by~\eqref{eq:zetabarrier}, and by~\eqref{eq:compare}
+\[
+|w_i|\ge\tau R_E(x+K^i)\ge\sqrt2\,\delta R_E(x)\ge\delta|w_0|\qquad(1\le i\le m).
+\]
+So Lemma~\ref{lem:contracted} applies, and with~\eqref{eq:compare} we get
+\[
+|w_m|\ge\frac{s'\,\delta^2}{2+mM}|w_0|\ge\frac{q^{-m/4}}{2+mM}|w_0|,\qquad R_E(x+K^m)\ge\frac\tau{\sqrt2}\cdot\frac{q^{-m/4}}{2+mM}\,R_E(x) .
+\]
+Let $c=\frac16\log(1/q)$, so that $e^{-cm}=q^{m/6}$. For $m\ge m_0$ we have $|\cB|\le2\pi q^{m/2}+4\pi m\tau^{-2}q^{m/4}\le e^{-cm}$ and $R_E(x+K^m)\ge q^{-m/6}R_E(x)=e^{cm}R_E(x)$ for $E\in I\setminus\cB$. Here $m_0$ depends only on $q$, $\tau$ and $M$. This proves Proposition~\ref{prop:barrier}. \qed
+
+Section~5.2 of \nolinkurl{AUDIT-PAPER-1.md} contains another way from the norm of $S_m(k)\cdots S_1(k)$ to $\psi_E$, without $\delta$ and $\cB_2$, and Section~6.1 of \nolinkurl{AUDIT-PAPER-2.md} a second proof of Proposition~\ref{prop:barrier} with Boole's identity in place of Lemma~\ref{lem:contracted}.
+
+\section{One scale}\label{sec:onescale}
+
+\begin{proposition}\label{prop:onescale}
+Let $V$ satisfy condition {\rm(P)} and let $I\subset\R\setminus\{-2,2\}$ be a compact interval. There are $\Lambda\ge2$, $c>0$ and $m_1\ge1$ such that for all integers $m\ge m_1$ and $N\ge\exp(\Lambda^m)$
+\begin{equation}\label{eq:onescale}
+\babs{\{E\in I:\ \log R_E(N)<N\exp(-\Lambda^m)\}}\le e^{-cm/3} .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Let $c_0$ and $C_0$ be the constants in condition (P), and let $K_0$, $m_0$ and $c$ be the constants of Proposition~\ref{prop:barrier} for $c_0$, $C_0$ and $I$. By condition (P) there is an integer $K\ge K_0$ with a number $\Lambda=\Lambda_K$ as in Definition~\ref{def:P}. We fix $K$ and $\Lambda$. Let $m\ge m_0$ and $N\ge\exp(\Lambda^m)$ be integers, and let $x_1<\dots<x_J$ be the places of the barriers in Definition~\ref{def:P}, so
+\begin{equation}\label{eq:J}
+J\ge N\exp(-\Lambda^m) .
+\end{equation}
+Put $b_0=0$, $b_j=x_j+K^m$ for $1\le j\le J$, and $x_{J+1}=N$. The sets $\{x_j+1,\dots,x_j+K^m\}$ are pairwise disjoint and contained in $\{1,\dots,N\}$, so $b_j\le x_{j+1}$ for $0\le j\le J$. Let
+\[
+X_j=\log\frac{R_E(b_j)}{R_E(x_j)}\ \ (1\le j\le J),\qquad Y_j=\log\frac{R_E(x_{j+1})}{R_E(b_j)}\ \ (0\le j\le J).
+\]
+These are functions of $E$. As $R_E(b_0)=R_E(0)=1$,
+\begin{equation}\label{eq:telescope}
+\log R_E(N)=\sum_{j=1}^JX_j+\sum_{j=0}^JY_j .
+\end{equation}
+
+\emph{Losses.} For $y>0$ Corollary~\ref{cor:loss} with $\delta=e^{-y}$ gives $|\{E\in\R:X_j\le-y\}|\le2\pi e^{-2y}$ and $|\{E\in\R:Y_j\le-y\}|\le2\pi e^{-2y}$. (If $b_j=x_{j+1}$, then $Y_j=0$ and the second set is empty.) Let $h=cm/4$. Then
+\begin{equation}\label{eq:lossint}
+\int_\R(X_j+h)^-\,dE=\int_0^\infty\babs{\{E:X_j<-h-y\}}\,dy\le\int_0^\infty2\pi e^{-2(h+y)}\,dy=\pi e^{-2h},
+\end{equation}
+and in the same way $\int_\R(Y_j+h)^-\,dE\le\pi e^{-2h}$. The shift $h$ makes these bounds exponentially small in $m$; with $h=0$ the bound for the exceptional set at the end of this proof would only be of the order $1/m$, and this is not summable over the scales of Section~\ref{subsec:growth}.
+
+\emph{Gains.} Let $\cB_j\subset I$ be the exceptional set of Proposition~\ref{prop:barrier} for the barrier at $x_j$. So $|\cB_j|\le e^{-cm}$, and $X_j\ge cm$ on $I\setminus\cB_j$. On $\cB_j$ we use the trivial inequality $X_j\ge-h-(X_j+h)^-$. Both cases together give
+\[
+X_j\ge cm-(cm+h)\one_{\cB_j}-(X_j+h)^-\quad\text{on }I,\qquad Y_j\ge-h-(Y_j+h)^- .
+\]
+We insert this into~\eqref{eq:telescope}. Since $(J+1)h\le2Jh=\frac12Jcm$ and $cm+h=\frac54cm$, we get on $I$
+\[
+\log R_E(N)\ge Jcm-(J+1)h-G(E)\ge\tfrac12Jcm-G(E)
+\]
+with
+\[
+G=\sum_{j=1}^J\Bigl(\tfrac54cm\,\one_{\cB_j}+(X_j+h)^-\Bigr)+\sum_{j=0}^J(Y_j+h)^- .
+\]
+By~\eqref{eq:lossint} and $2h=cm/2$,
+\[
+\int_IG\,dE\le\tfrac54Jcm\,e^{-cm}+(2J+1)\pi e^{-cm/2}\le J\bigl(\tfrac54cm\,e^{-cm}+3\pi e^{-cm/2}\bigr).
+\]
+By Chebyshev's inequality the set of all $E\in I$ with $G(E)>\frac14Jcm$ has measure at most
+\[
+\frac4{Jcm}\int_IG\,dE\le5e^{-cm}+\frac{12\pi}{cm}\,e^{-cm/2}\le e^{-cm/3},
+\]
+where the last inequality holds for all $m\ge m_1$, if $m_1$ is large. We also take $m_1\ge\max(m_0,4/c)$. For all other $E\in I$ we have, by~\eqref{eq:J},
+\[
+\log R_E(N)\ge\tfrac12Jcm-\tfrac14Jcm=\tfrac14Jcm\ge J\ge N\exp(-\Lambda^m) .\qedhere
+\]
+\end{proof}
+
+A second proof is in Section~6.2 of the audit report \nolinkurl{AUDIT-PAPER-2.md}. It uses the inequality between geometric and arithmetic means in place of truncated logarithms and gives $e^{-cm/9}$ in place of $e^{-cm/3}$, which is also sufficient for Section~\ref{sec:proof4}.
+
+\section{Proof of Theorem~\ref{thm:abstract}}\label{sec:proof4}
+
+\subsection{Growth at all places}\label{subsec:growth}
+Let $V$ satisfy condition (P), let $I\subset\R\setminus\{-2,2\}$ be a compact interval, and let $\Lambda$, $c$ and $m_1$ be as in Proposition~\ref{prop:onescale}. For $j\ge1$ let
+\[
+m_j=\Bigl\lceil\frac6c\log(j+1)\Bigr\rceil,\qquad B=\frac6c\log\Lambda+2,\qquad N_j=\lceil\exp(j^B)\rceil .
+\]
+Then $e^{-cm_j/3}\le(j+1)^{-2}$. Moreover
+\[
+\Lambda^{m_j}\le\Lambda\cdot\Lambda^{(6/c)\log(j+1)}=\Lambda\,(j+1)^{B-2}\le j^{B-1}\qquad\text{for }j\ge j_0,
+\]
+if $j_0$ is large. We increase $j_0$ such that also $m_j\ge m_1$ for $j\ge j_0$. As $N_j\ge\exp(j^B)\ge\exp(j^{B-1})\ge\exp(\Lambda^{m_j})$, we can apply Proposition~\ref{prop:onescale} with $m=m_j$ and $N=N_j$ for $j\ge j_0$. Since $N_j\exp(-j^{B-1})\le N_j\exp(-\Lambda^{m_j})$, the set of the $E\in I$ with $\log R_E(N_j)<N_j\exp(-j^{B-1})$ has measure at most $(j+1)^{-2}$. By the Borel--Cantelli lemma, for almost every $E\in I$
+\begin{equation}\label{eq:scales}
+\log R_E(N_j)\ge N_j\exp(-j^{B-1})\qquad\text{for all large }j .
+\end{equation}
+
+By Lemma~\ref{lem:monotone} almost every $E\in I$ satisfies both~\eqref{eq:scales} and~\eqref{eq:monotone}. Fix such an $E$. Let $j$ be large and let $N_j\le n<N_{j+1}$. Then $j^B\le\log n$, so $j^{B-1}\le(\log n)^{1-1/B}$. By the mean value theorem $(j+1)^B-j^B\le B(j+1)^{B-1}\le B2^Bj^{B-1}$. Since $N_{j+1}\le\exp((j+1)^B+1)$,
+\[
+N_j\ge n\,\frac{N_j}{N_{j+1}}\ge n\exp\bigl(j^B-(j+1)^B-1\bigr)\ge n\exp\bigl(-B2^Bj^{B-1}-1\bigr) .
+\]
+We use~\eqref{eq:monotone} for the pair $(N_j,n)$ and then~\eqref{eq:scales}. With $C_B=B2^B+2$ we get
+\begin{equation}\label{eq:allplaces}
+\begin{aligned}
+\log R_E(n)&\ge\log R_E(N_j)-2\log n-\log(1/c_E)\\
+&\ge n\exp\bigl(-C_B(\log n)^{1-1/B}\bigr)-2\log n-\log(1/c_E) .
+\end{aligned}
+\end{equation}
+Let $0<\kappa<1/B$. For all large $n$ the last two terms in~\eqref{eq:allplaces} are together at most half of the first one, and $C_B(\log n)^{1-1/B}+\log2\le(\log n)^{1-\kappa}$. So $\log R_E(n)\ge n\exp(-(\log n)^{1-\kappa})$ for all large $n$. The set $\R\setminus\{-2,2\}$ is a countable union of compact intervals. Hence~\eqref{eq:growth} holds for almost every $E\in\R$ with some $\kappa=\kappa(E)>0$.
+
+\subsection{Point spectrum and decay}\label{subsec:pp}
+Let $\cG$ be the set of all $E\in\R$ such that~\eqref{eq:monotone} holds with some $c_E>0$ and~\eqref{eq:growth} holds with some $\kappa\in(0,1)$. In the first condition we may restrict $c_E$ to the numbers $1/j$, $j=1,2,\dots$, and in the second one $\kappa$ to rational numbers. As $R_E(n)$ is continuous in $E$ for every $n$, it follows that $\cG$ is a Borel set. By Section~\ref{subsec:growth} and Lemma~\ref{lem:monotone} the set $\cN=\R\setminus\cG$ has measure zero. For $E\in\cG$ and all large $n$ we have $R_E(n)\ge\exp(n^{1/2})$ by~\eqref{eq:growth}. So all $E\in\R\setminus\cN$ satisfy the hypotheses of Lemma~\ref{lem:ruelle}. By Lemma~\ref{lem:SW}, for almost every $t$ the operator $H_t$ has pure point spectrum, its eigenvalues are in $\cG$, and an eigenfunction $u$ for an eigenvalue $E$ satisfies, by~\eqref{eq:uE} and~\eqref{eq:growth},
+\[
+|u(n)|\le C\,\frac{n^{15}}{R_E(n)}\le C\,n^{15}\exp\bigl(-n\,e^{-(\log n)^{1-\kappa}}\bigr)\qquad\text{for all large }n
+\]
+with constants $C$ and $\kappa>0$ that depend on $u$. Let $0<\kappa'<\kappa$. Then the quotient of $n\,e^{-(\log n)^{1-\kappa}}$ and $n\,e^{-(\log n)^{1-\kappa'}}$ tends to infinity, and $\log(Cn^{15})$ is at most $\frac12n\,e^{-(\log n)^{1-\kappa}}$ for all large $n$. So $|u(n)|\le\exp(-n\,e^{-(\log n)^{1-\kappa'}})$ for all large $n$. This is~\eqref{eq:decay} with $\kappa'$ in place of $\kappa$. The proof of Theorem~\ref{thm:abstract} is complete.\qed
+
+\begin{remarks}
+(i) On a compact interval $I\subset\R\setminus\{-2,2\}$ the exponent $\kappa$ can be chosen uniformly. Let $B=B(I)$ be the constant of Section~\ref{subsec:growth}. Then every $\kappa<1/B$ works in~\eqref{eq:growth} for almost every $E\in I$. So for almost every $t$ every $\kappa<1/B$ works in~\eqref{eq:decay} for all eigenfunctions with eigenvalues in $I$.
+
+(ii) For $V=\lambda\mu$, $\lambda\ne0$, Bourgain proved that $\limsup_n\frac1n\log R_E(n)>0$ for almost every $E\in\R$ \cite[Theorem~1]{B}; see Section~\ref{subsec:known} for other potentials with finitely many values. This is true for every $V$ that satisfies condition {\rm(P)}, and Proposition~\ref{prop:onescale} gives a different proof, which does not use the theorems of Kotani and Remling. Indeed, let $I$, $\Lambda$, $c$ and $m_1$ be as in this proposition and let $m\ge m_1$. If $\limsup_n\frac1n\log R_E(n)<\exp(-\Lambda^m)$, then $E$ is in the set in~\eqref{eq:onescale} for all large $N$. By Fatou's lemma the set of all such $E\in I$ has measure at most $e^{-cm/3}$. Now let $m\to\infty$.
+
+The energies with $\limsup_n\frac1n\log R_E(n)\le0$ form a Borel set of measure zero, and we can add this set to $\cN$. Then~\eqref{eq:uE} shows the following for almost every $t$: for each eigenfunction $u$ of $H_t$ there are $\beta>0$ and infinitely many $n$ with $|u(n)|+|u(n+1)|\le e^{-\beta n}$.
+\end{remarks}
+
+\section{The zeros of the M\"obius function; proof of Theorems~\ref{thm:mobius} and~\ref{thm:squarefree}}\label{sec:patterns}
+
+\begin{lemma}\label{lem:patterns}
+Let $V$ be as in Theorem~\ref{thm:squarefree}. Then $V$ satisfies condition {\rm(P)}. More precisely, every integer $K\ge4$ has the property in Definition~\ref{def:P} with $\Lambda_K=9K^3$.
+\end{lemma}
+
+\begin{proof}
+Let $K\ge4$ and $m\ge1$ be integers and put
+\[
+A=K^m,\qquad\cS=\{K,K^2,\dots,K^m\},\qquad\cZ=\{1,\dots,A\}\setminus\cS,\qquad z=4m .
+\]
+Note that $A\ge4^m\ge4m=z$. In the following $p$ and $q_j$ denote primes.
+
+\emph{Step 1: the modulus.} By Bertrand's postulate each of the intervals $(2^{i-1}A,2^iA]$, $1\le i\le A$, contains a prime. So there are distinct primes $q_j>A$, $j\in\cZ$, with
+\[
+\prod_{j\in\cZ}q_j\le\prod_{i=1}^A2^iA\le2^{A^2}A^A\le2^{2A^2} .
+\]
+Here we used $A(A+1)/2\le A^2$ and $A\le2^A$. The primes $q_j$ are larger than $z$. Let
+\[
+Q=\prod_{p\le z}p^2\ \prod_{j\in\cZ}q_j^2 .
+\]
+We use the well-known inequality $\prod_{p\le z}p\le4^z$ and get
+\begin{equation}\label{eq:Q}
+Q\le4^{2z}\,2^{4A^2}=2^{16m+4K^{2m}}\le\exp(K^{3m}) .
+\end{equation}
+For the last step note that $16m\le4K^m\le K^{2m}$ and $5\log2<4\le K^m$, so $(\log2)(16m+4K^{2m})\le(5\log2)K^{2m}\le K^{3m}$.
+
+\emph{Step 2: a residue class.} By the Chinese remainder theorem there is $x_*\in\{0,1,\dots,Q-1\}$ with
+\begin{align*}
+x_*&\equiv-j\pmod{q_j^2}&&\text{for }j\in\cZ,\\
+x_*&\equiv0\pmod{p^2}&&\text{for }p\le z,\ p\nmid K,\\
+x_*&\equiv1\pmod{p^2}&&\text{for }p\le z,\ p\mid K .
+\end{align*}
+Let $x\ge0$ be an integer with $x\equiv x_*\pmod Q$. For $j\in\cZ$ the number $x+j$ is divisible by $q_j^2$, so it is not squarefree and $V(x+j)=0$. Let now $1\le i\le m$. We claim that $x+K^i$ is not divisible by $p^2$ for any prime $p$ that divides $Q$. If $p=q_j$ with $j\in\cZ$, then $x+K^i\equiv K^i-j\pmod p$ and $0<|K^i-j|<A<p$. If $p\le z$ and $p\nmid K$, then $x+K^i\equiv K^i\not\equiv0\pmod p$. If $p\le z$ and $p\mid K$, then $x+K^i\equiv1\pmod p$. This proves the claim. So if $x+K^i$ is not squarefree, then it is divisible by $p^2$ for a prime $p\nmid Q$, and such a prime is larger than~$z$.
+
+\emph{Step 3: counting.} Let $N\ge\exp(\Lambda^m)$ be an integer with $\Lambda=9K^3$, so $\log N\ge9^mK^{3m}$. By~\eqref{eq:Q},
+\begin{equation}\label{eq:QN}
+Q\le\exp(K^{3m})\le N^{1/9^m}\le N^{1/9} .
+\end{equation}
+As $1\in\cZ$, we have $Q\ge q_1^2>A$. The integers $x\ge0$ with $x\equiv x_*\pmod Q$ and $x+A\le N$ are the numbers $x=x_*+Ql$ with $0\le l<T$, where $T=\lfloor(N-A-x_*)/Q\rfloor+1$. Since $A<Q$ and $x_*<Q$ and $4Q\le4N^{1/9}\le N$, we have
+\begin{equation}\label{eq:T}
+T\ge\frac{N-A-x_*}Q\ge\frac{N-2Q}Q\ge\frac N{2Q}\ge\tfrac12N^{8/9} .
+\end{equation}
+Fix $i\in\{1,\dots,m\}$ and a prime $p\nmid Q$. The condition $p^2\mid x_*+Ql+K^i$ determines $l$ modulo $p^2$. So it holds for at most $T/p^2+1$ of the numbers $l\in\{0,\dots,T-1\}$. If $p^2>N$, it holds for none of them, because $0<x+K^i\le N$. So the number of all $l\in\{0,\dots,T-1\}$ for which at least one of the numbers $x_*+Ql+K^i$, $1\le i\le m$, is not squarefree is at most
+\[
+m\Bigl(T\sum_{p>z}\frac1{p^2}+\sqrt N\Bigr)\le m\Bigl(\frac Tz+\sqrt N\Bigr)=\frac T4+m\sqrt N .
+\]
+Here we used $\sum_{n>z}n^{-2}\le\int_z^\infty y^{-2}\,dy=1/z$. Moreover $4m\sqrt N\le\frac12N^{8/9}\le T$. Indeed, $\log N\ge9^mK^{3m}\ge576^m\geq576m$, so $N^{7/18}\ge e^{224m}\ge8m$. Hence at least $T-\frac T4-\frac T4=\frac T2$ of the numbers $l$ remain. By~\eqref{eq:T} and~\eqref{eq:QN},
+\[
+\frac T2\ge\frac N{4Q}\ge\frac N4\exp(-K^{3m})\ge N\exp(-9^mK^{3m})=N\exp(-\Lambda^m) .
+\]
+For each of these $l$ and $x=x_*+Ql$ all numbers $x+K^i$, $1\le i\le m$, are squarefree, so $|V(x+K^i)|\ge c_0$, and $V$ has a barrier of level $m$ at $x$. The sets $\{x+1,\dots,x+A\}$ are contained in $\{1,\dots,N\}$. They are pairwise disjoint, because different $x$ differ by at least $Q>A$.
+\end{proof}
+
+The same proof works for the $r$-free numbers with any integer $r\ge2$, that is, for the numbers that are not divisible by $p^r$ for any prime~$p$. One replaces $p^2$ and $q_j^2$ by $p^r$ and $q_j^r$ and takes $\Lambda_K=\frac{9r}2K^3$; then $Q\le\exp(\frac r2K^{3m})\le N^{1/9}$, and the other estimates remain true. So Theorems~\ref{thm:squarefree} and~\ref{thm:sc} hold with ``$r$-free'' in place of ``squarefree''. Another count for Lemma~\ref{lem:patterns}, which gives a constant of the form $\Lambda_K=CK\log K$, is in Section~6.4 of the audit report \nolinkurl{AUDIT-PAPER-2.md}.
+
+\begin{proof}[Proof of Theorems~\ref{thm:mobius} and~\ref{thm:squarefree}]
+Let $V$ be as in Theorem~\ref{thm:squarefree}. By Lemma~\ref{lem:patterns} and Theorem~\ref{thm:abstract}, for almost every $t$ the operator $H_t$ has pure point spectrum and its eigenfunctions satisfy~\eqref{eq:decay}. Let $\cT$ be the set of these $t$. It remains to show (ii). For this we prove that
+\begin{equation}\label{eq:spectrum}
+[-2,2]\subset\sigma(H_t)\qquad\text{for every }t\in\R .
+\end{equation}
+
+Let $l\ge1$ be an integer. We take $K$ as in condition (P) and $m$ so large that $K^m-K^{m-1}-1>l$. Then $V$ has barriers of level $m$ at arbitrarily large places $x$, because $N\exp(-\Lambda^m)\to\infty$ as $N\to\infty$. Since $V$ vanishes strictly between $x+K^{m-1}$ and $x+K^m$, there is an integer $y_l\ge3$ with $V=0$ on $\{y_l,y_l+1,\dots,y_l+l\}$. Let $k\in(0,\pi)$, and let $f_l(n)=(l+1)^{-1/2}e^{\ii kn}$ for $y_l\le n\le y_l+l$ and $f_l(n)=0$ for all other $n\in\Zp$. Then $\norm{f_l}=1$. As $e^{\ii k(n+1)}+e^{\ii k(n-1)}=2\cos k\,e^{\ii kn}$ and $V=0$ on the support of $f_l$, the function $(H_t-2\cos k)f_l$ vanishes except at the four places $y_l-1,\ y_l,\ y_l+l,\ y_l+l+1$, where its modulus is $(l+1)^{-1/2}$. So $\norm{(H_t-2\cos k)f_l}=2(l+1)^{-1/2}\to0$ as $l\to\infty$, and $2\cos k\in\sigma(H_t)$. Since the spectrum is closed, this proves~\eqref{eq:spectrum}.
+
+Let $t\in\cT$. As $H_t$ has pure point spectrum, $\sigma(H_t)$ is the closure of the set of its eigenvalues. By~\eqref{eq:spectrum} every open interval that meets $[-2,2]$ contains an eigenvalue. This is (ii), and Theorem~\ref{thm:squarefree} is proved. Theorem~\ref{thm:mobius} is the special case $V=\lambda\mu$, $c_0=C_0=|\lambda|$.
+\end{proof}
+
+\section{Not every boundary condition; proof of Theorem~\ref{thm:sc}}\label{sec:sc}
+
+Let $V$ and $H_t$ be as in Theorem~\ref{thm:squarefree}. By Theorem~\ref{thm:squarefree} there is $t_0$ for which $H_{t_0}$ has pure point spectrum. So $H_{t_0}$ has no absolutely continuous spectrum. (For $V=\lambda\mu$ this follows also from Remling's theorem \cite[Theorem~1.1]{R}, for every $t_0$. So in this case Theorem~\ref{thm:sc} does not depend on Theorem~\ref{thm:mobius}.) By~\eqref{eq:spectrum}, $[-2,2]\subset\sigma(H_{t_0})$. The vector $\delta_1$ is cyclic for $H_{t_0}$. These are the hypotheses of a theorem of del Rio, Makarov and Simon \cite[Corollary~4.2]{DMS} on perturbations $A_0+sP$, $s\in\R$, with an orthogonal projection $P$ of rank one, here $H_t=H_{t_0}+(t-t_0)\,\ip{\delta_1}{\cdot}\,\delta_1$. It says that for a dense $G_\delta$ set of $t$ the operator $H_t$ has singular continuous spectrum on all of $(-2,2)$ and only singular continuous spectrum there. The absolutely continuous part of a selfadjoint operator does not change, up to unitary equivalence, under a perturbation of rank one. So no $H_t$ has absolutely continuous spectrum. This proves Theorem~\ref{thm:sc}. Gordon obtained the result on the absence of eigenvalues, on which this theorem rests, independently and by different methods; see \cite[p.~60]{DMS} and \cite{G}. A second proof, which uses the theorem of Aronszajn and Donoghue in place of \cite[Corollary~4.2]{DMS}, is in Section~6.3 of the audit report \nolinkurl{AUDIT-PAPER-2.md}.
+
+The proofs of~\eqref{eq:spectrum} and of Theorem~\ref{thm:sc} use only condition (P) and Theorem~\ref{thm:abstract}. So (ii) in Theorem~\ref{thm:mobius} and Theorem~\ref{thm:sc} hold for all potentials that satisfy condition (P).
+
+\section{A second proof for the potential \texorpdfstring{$\lambda\mu^2$}{lambda mu squared}}\label{sec:mu2}
+
+For the special potential $V=\lambda\mu^2$, $\lambda\ne0$, there is a different proof of Theorem~\ref{thm:squarefree}. Here the growth of $R_E(n)$ is shown without barriers. This is possible because the frequencies of all patterns in the set of the squarefree numbers are known, with a rate. The method is that of Simon and Zhu \cite{SZ}. In this section $C$ denotes constants that depend only on $\lambda$ and, where $I$ occurs, on $I$; they may change from line to line. Let $\bar c=2+|\lambda|$.
+
+\subsection{The ergodic operator}\label{subsec:ergodic}
+Let $G=\prod_p\Z/p^2\Z$, the product over all primes, with the Haar probability measure $P$, and let $T(g)=g+(1,1,\dots)$. By the Chinese remainder theorem the multiples of $(1,1,\dots)$ are dense in $G$, so $T$ is ergodic. For $g\in G$ and $n\in\Z$ let $V_g(n)=\lambda$ if $g_p+n\ne0$ in $\Z/p^2\Z$ for all $p$, and $V_g(n)=0$ otherwise. So $V_g(n)=V_{T^ng}(0)$, and for $g=0$ and $n\ge1$ this is $\lambda\mu^2(n)$. Up to isomorphism $(G,P,T)$ is the known dynamical system of the squarefree numbers; see Cellarosi and Sinai \cite[Main Theorem, p.~4]{CS}, who also refer to Sarnak and, for the frequencies of patterns, to Mirsky.
+
+For $P$-almost every $g$ the sequence $V_g$ is not periodic. Indeed, $V_g(0)=\lambda$ has the probability $\prod_p(1-p^{-2})>0$, so by ergodicity almost every $V_g$ takes the value $\lambda$ at some place $n_0$. If such a $V_g$ had a period $d\ge1$, then for a prime $p\nmid d$ there would be $j\in\Z$ with $g_p+n_0+jd=0$ in $\Z/p^2\Z$, and $V_g(n_0+jd)=0\ne\lambda=V_g(n_0)$, a contradiction.
+
+Let $H_g=\Delta+V_g$ on $\ell^2(\Z)$, let $\gamma(E)$ be the Lyapunov exponent of this family, and let $dk$ be its density of states measure, that is, $\int\varphi\,dk=\int_G\ip{\delta_0}{\varphi(H_g)\delta_0}\,dP(g)$ for continuous $\varphi$. As $V_g$ takes only two values and is almost surely not periodic, a theorem of Kotani \cite{K89} (quoted from \cite[Theorem~9]{D}) says that $\gamma(E)>0$ for almost every $E\in\R$. The Thouless formula \cite[(4)]{D} says that $\gamma(E)=\int\log|E-E'|\,dk(E')$.
+
+\subsection{Patterns}\label{subsec:freq}
+Let $1\le L\le\log N$ be an integer. Let $\pi_N$ be the distribution of the pattern $(V(x+j))_{|j|\le L}$ for a random integer $x$ that is uniformly distributed in $\{L+1,\dots,N-L\}$, and let $\pi$ be the distribution of $(V_g(j))_{|j|\le L}$ for a random $g$ with the distribution $P$. We claim that
+\begin{equation}\label{eq:TV}
+|\pi_N(\mathcal A)-\pi(\mathcal A)|\le C\,\frac L{\log N}\qquad\text{for all sets }\mathcal A\text{ of patterns and all large }N .
+\end{equation}
+Let $z=\frac18\log N$ and $W=\prod_{p\le z}p^2$. Then $W\le4^{2z}=N^{(\log16)/8}\le N^{0.35}$. Let $V'$ and $V'_g$ be defined like $V$ and $V_g$, but with the primes $p\le z$ only. So $V'(n)=\lambda$ if $p^2\nmid n$ for all $p\le z$, and $V'(n)=0$ otherwise. If $V(n)\ne V'(n)$, then $p^2\mid n$ for some $p>z$. There are at most $\sum_{p>z}N/p^2\le CN/z$ such $n\le N$. So the patterns of $V$ and of $V'$ around $x$ are different with probability at most $(2L+1)CN/(z(N-2L))\le CL/\log N$. In the same way the patterns of $V_g$ and $V_g'$ are different with probability at most $(2L+1)\sum_{p>z}p^{-2}\le CL/\log N$. The pattern of $V'$ around $x$ depends only on $x$ modulo $W$, and by the Chinese remainder theorem the pattern of $V'_g$ has the same distribution as the pattern of $V'$ around a random $x$ that is uniformly distributed modulo $W$. Finally, a uniformly distributed element of a set of $N-2L$ consecutive integers has every residue modulo $W$ with a probability that differs from $1/W$ by at most $1/(N-2L)$. This changes the probability of a set of patterns by at most $W/(N-2L)\le CN^{-0.65}$. This proves~\eqref{eq:TV}.
+
+\subsection{The density of states}\label{subsec:dos}
+Let $H_{(N)}$ be the restriction of $\Delta+V$ to $\{1,\dots,N\}$, an $N\times N$ matrix, and let $\nu_N$ be the normalised counting measure of its eigenvalues. Then $\nu_N$ and $dk$ are probability measures on $[-\bar c,\bar c]$. We claim that their Wasserstein distance $w_N=\sup_f|\int f\,d\nu_N-\int f\,dk|$, where $f$ runs through the functions with $|f(E')-f(E'')|\le|E'-E''|$, satisfies
+\begin{equation}\label{eq:W1}
+w_N\le C(\log N)^{-1/2}\qquad\text{for all large }N .
+\end{equation}
+Let $f$ be such a function. We may assume $f(0)=0$, so $|f|\le\bar c$ on $[-\bar c,\bar c]$. By Jackson's theorem, for every $L\ge1$ there is a polynomial $\varphi$ of degree at most $L$ with $|f-\varphi|\le C/L$ on $[-\bar c,\bar c]$. We have
+\[
+\int\varphi\,d\nu_N=\frac1N\tr\varphi(H_{(N)})=\frac1N\sum_{x=1}^N\ip{\delta_x}{\varphi(H_{(N)})\delta_x} .
+\]
+For $L<x\le N-L$ the number $\ip{\delta_x}{\varphi(H_{(N)})\delta_x}$ depends only on the pattern $(V(x+j))_{|j|\le L}$, because $\ip{\delta_x}{H_{(N)}^i\delta_x}$ is a sum over closed paths of length $i\le L$ from $x$ to $x$. It is the same function of the pattern as $\ip{\delta_0}{\varphi(H_g)\delta_0}$ is of $(V_g(j))_{|j|\le L}$. All these numbers are at most $\max_{[-\bar c,\bar c]}|\varphi|\le C$ in absolute value. So~\eqref{eq:TV} gives $|\int\varphi\,d\nu_N-\int\varphi\,dk|\le CL/\log N+CL/N$. Hence $|\int f\,d\nu_N-\int f\,dk|\le C/L+CL/\log N$. We take $L=\lceil(\log N)^{1/2}\rceil$ and get~\eqref{eq:W1}.
+
+\subsection{Growth}\label{subsec:growthmu2}
+Expanding the determinant along the last row we see that $\det(E-H_{(N)})$ satisfies the recursion~\eqref{eq:schr}, so $\det(E-H_{(N)})=\psi_E(N+1)$. Hence
+\[
+\frac1N\log|\psi_E(N+1)|-\gamma(E)=u_N(E):=\int\log|E-E'|\,d\nu_N(E')-\int\log|E-E'|\,dk(E')
+\]
+for almost every $E$. Let $I=[-a,a]$ with $a\ge\bar c$. For $E',E''\in[-\bar c,\bar c]$ and $h=|E'-E''|>0$ we claim that
+\begin{equation}\label{eq:logint}
+\int_I\babs{\log|E-E'|-\log|E-E''|}\,dE\le\Omega(h):=C_1h\log\frac{2ea}h .
+\end{equation}
+Let $E''=E'\pm h$. On the set $\{|E-E'|\le2h\}$ we substitute $E=E'\pm hy$; this part of the integral is at most $h\int_{|y|\le2}\babs{\log|y|-\log|y-1|}\,dy=C_2h$. On the set $\{|E-E'|>2h\}$ we have $|E-E''|\ge\frac12|E-E'|$, so the integrand is at most $2h/|E-E'|$, and this part is at most $4h\log^+(a/h)$, because $|E-E'|\le2a$. As $h\le2\bar c\le2a$, we have $\log(2ea/h)\ge1$, and~\eqref{eq:logint} follows with $C_1=C_2+4$.
+
+The function $\Omega$ is increasing and concave on $(0,2a]$. By the duality theorem of Kantorovich and Rubinstein there is a probability measure on $[-\bar c,\bar c]^2$ with the marginals $\nu_N$ and $dk$ for which the mean of $|E'-E''|$ is $w_N$. We integrate~\eqref{eq:logint} against this measure and use Jensen's inequality and~\eqref{eq:W1}:
+\[
+\int_I|u_N(E)|\,dE\le\Omega(w_N)\le C(\log N)^{-1/2}\log\log N\qquad\text{for all large }N .
+\]
+Let $N_j=\lceil\exp(j^4)\rceil$. Then $\sum_j\int_I|u_{N_j}|\,dE<\infty$, because the terms are at most $Cj^{-2}\log j$ for large $j$. So $u_{N_j}(E)\to0$ for almost every $E\in I$. As $a$ is arbitrary, for almost every $E\in\R$ we have $\gamma(E)>0$ and
+\[
+\log R_E(N_j)\ge\log|\psi_E(N_j+1)|\ge\tfrac12\gamma(E)N_j\qquad\text{for all large }j .
+\]
+If $N_j\le n<N_{j+1}$, then $j^3\le(\log n)^{3/4}$ and $N_j\ge n\exp(-Cj^3)$, because $(j+1)^4-j^4\le15j^3$. By~\eqref{eq:monotone} we get, for almost every $E$ and all large $n$,
+\[
+\log R_E(n)\ge\tfrac12\gamma(E)\,n\exp\bigl(-C(\log n)^{3/4}\bigr)-2\log n-\log(1/c_E) .
+\]
+So~\eqref{eq:growth} holds for almost every $E$, here with every $\kappa<\frac14$. Section~\ref{subsec:pp} and the proof of~(ii) in Section~\ref{sec:patterns} complete this second proof. We have not tried to find the best decay that this method gives. For $\lambda\mu$ one would need the frequencies of the sign patterns of $\mu$, and it is not known that they converge.
+
+\section{Notes on earlier work}\label{sec:notes}
+
+\subsection{Theorems of the same type}\label{subsec:sametype}
+For the following fixed potentials pure point spectrum for almost every boundary condition was known.
+\begin{itemize}
+\item \emph{Slowly oscillating potentials on the half-line.} Simon and Zhu \cite[Theorem~4.1]{SZ} treat $-d^2/dx^2+\cos(x^\nu)$, $0<\nu<1$, and energies in $(-1,1)$. They credit the point spectrum to an unpublished result of Kirsch and Stolz, which is stated in \cite{KMP92}, and the exponential decay of the eigenfunctions to the thesis of Stolz (1994). Another proof is in Last and Simon \cite[Theorem~1.1 and the text before it]{LS98}.
+\item \emph{Potentials that tend to zero.} Remling constructs potentials $V(x)=O(x^{-c})$, $c>0$, on the half-line \cite{R97} and $V(n)=O(n^{-c})$ on $\Zp$ \cite[Theorem~2.1 and pp.~201--202]{R98} with this property. In \cite{R98} the operator is $\Delta+V$, and the spectrum is dense pure point in $[-2,2]$ for almost every value of $V(1)$; this is the same as almost every~$t$. Kr\"uger \cite[Theorem~1.2]{Kr11} proves the same for $V(n)=n^{-\gamma}\cos(2\pi n^\rho)$, $1<\rho<2$, $0<\gamma<(2-\rho)/2$, with eigenfunctions bounded by $\exp(-n^\eps)$ for some $\eps>0$ \cite[Remark~1.4]{Kr11}. Frank and Larson \cite[Proposition~1.2(3) and Appendix~A]{FL} give a modified proof of one lemma of \cite{Kr11} whose proof they could not verify. These papers also say that a dense $G_\delta$ set of boundary conditions is exceptional, as in Theorem~\ref{thm:sc}; see \cite[p.~200]{R98} and \cite[p.~110]{Kr11}.
+\item \emph{High barriers.} The first deterministic examples are due to Gordon \cite{G90}, according to Last and Simon \cite[p.~514]{LS98}, and to Gordon, Molchanov and Tsagani \cite{GMT} and Kirsch, Molchanov and Pastur \cite{KMP92}, according to the introduction of \cite{R97}. They use very high barriers, which in \cite{G90,KMP92} are sparse, but not too sparse \cite[pp.~514 and 519]{LS98}. Last and Simon \cite[Theorem~2.1]{LS98} treat $V(j^2)=e^{\beta j}$ for $j\ge2$, $V(n)=0$ at all other places, $\beta>0$, and energies in $[-2,2]$.
+\end{itemize}
+For random potentials and for the doubling map see Kotani \cite{K86}, Simon and Wolff \cite{SW} and Damanik and Killip \cite[Corollary~1]{DK}.
+
+\subsection{Methods}\label{subsec:methods}
+The outline of our proof is that of Remling \cite{R98}: exceptional energies of summable measure, the Borel--Cantelli lemma, a growing solution, a solution in $\ell^2$, spectral averaging, and singular continuous spectrum for a dense $G_\delta$ set of boundary conditions; compare Kr\"uger \cite{Kr11}. Remling writes in the introduction of \cite{R97} that his strategy is similar in some respects to a proof of Gordon, Molchanov and Tsagani \cite{GMT}. The scheme is older than \cite{R97,R98}. Stolz uses it for barriers, and in the introduction of \cite{St} he credits some of the basic ideas, among them the use of the Borel--Cantelli lemma, to Kirsch, Molchanov and Pastur \cite{KMP92}.
+
+The identity in Lemma~\ref{lem:carmona} is contained in a theorem of Simon \cite[Theorem~2.1 and (2.7)]{S07}, who presents his theorem as an analogue for Jacobi matrices of a formula of Carmona \cite[Lemma~II.2]{C}; see also \cite[(3.12), (3.13)]{LS99}. A bound of the same kind as~\eqref{eq:loss} for the Green's functions of finite blocks, with $\delta$ in place of $\delta^2$, is in Gordon, Jak\v{s}i\'c, Molchanov and Simon \cite[Lemma~A.1]{GJMS}, who quote it from lectures of Molchanov. Lemma~\ref{lem:ruelle} is an argument of Ruelle; see Last and Simon \cite[Theorems~8.1--8.3]{LS99}. For Lemma~\ref{lem:averaging} see \cite[Theorem~1.8]{S}. Lemma~\ref{lem:SW} is the argument of Simon and Wolff \cite[Theorem~2]{SW}; see also \cite[Corollary~3.2]{DSS}, \cite[Theorem~5.1]{DMS} and \cite[p.~520]{LS98}. Averaging over the phase on stretches where the potential vanishes is used for sparse potentials by Kiselev, Last and Simon \cite[Theorem~1.7]{KLS} and by Zlato\v{s} \cite[Theorems~4.1 and~6.3]{Z}.
+
+\subsection{Criteria, and what was not read}\label{subsec:criteria}
+Criteria for pure point spectrum from rare deterministic barriers, for almost every boundary condition or coupling, are due to Gordon \cite{G90}, Kirsch, Molchanov and Pastur \cite{KMP90}, Molchanov \cite[Theorems~1 and~2]{M}, Stolz \cite[Theorems~1 and~2]{St}, Kirsch, Molchanov, Pastur and Vainberg \cite{KMPV}, and Molchanov and Zheng \cite[Theorem~III]{MZ}. In the criteria that we could read, the barriers must be good one by one, and strong compared with the growth of the distances. For energies outside $[-2,2]$ long runs of zeros are such barriers. They correspond to the ``wide'' barriers of \cite{KMP92} (quoted from the introduction of \cite{St}). For these energies the statement on pure point spectrum in Theorem~\ref{thm:abstract} can also be deduced from \cite[Theorem~1]{M}, which is stated there without proof. In $(-2,2)$ this is different. Each of our barriers is bad for a small set of energies, and a selection of barriers for which these sets have a finite total measure seems to be too sparse for such criteria. Proposition~\ref{prop:onescale} uses a large family of barriers of one level and allows that a small proportion of them is bad. A lemma on good blocks with a similar purpose is Lemma~4 of Bourgain \cite{B}, which he takes from \cite{B00}. A result that Gordon, Holt, Laptev and Molchanov announce without proof \cite[Theorem~1.5(b) and p.~119]{GHLM} seems to need a similar averaging of losses.
+
+We could not read \cite{B00}, whose lemma on good blocks should be compared with Proposition~\ref{prop:onescale}. Kr\"uger writes \cite[p.~110]{Kr11} that arguments similar to those of his proof were first used by Kirsch, Molchanov and Pastur, then by Stolz and by Bourgain \cite{B00}, and that Bourgain's proof is closest to his. Of \cite{KMPV}, which contains general criteria, we read only the abstract. This is one reason why we do not claim that Theorem~\ref{thm:abstract} is new as a criterion. We know \cite{G,G90,GMT,K86,K89,KMP90,KMP92} only through reviews or quotations.
+
+\section*{Provenance}
+The proof was found by an AI agent (Grok Bot using Grok Build). Two other AI agents, who had no part in finding it, audited the text on which this paper is based. They derived all steps again, and one of them compared the result with the literature. Both found the proof valid with minor corrections, and neither of them found a gap. A later, unpublished list of small corrections, which goes back to a further AI agent, was also taken into account. The present paper was written from this text by another AI agent. The proof of Lemma~\ref{lem:averaging} comes from the first audit report. The proofs of Lemma~\ref{lem:carmona} and Lemma~\ref{lem:contracted}, the change of variables in the proof of Lemma~\ref{lem:average}, the remarks at the end of Section~\ref{sec:proof4}, the second one in a weaker form, and the second proof in Section~\ref{sec:mu2} come from the second one. No independent second proof of Theorem~\ref{thm:mobius} was written.
+
+Two further AI agents, who had no part in the writing, then audited this paper in an earlier version with 19~pages. Each of them read the complete paper line by line and derived every step again. They found all numbered statements valid and no gap. After their reports the informal description of Theorem~\ref{thm:abstract} in Section~\ref{subsec:results} and some phrases were made more precise, a wrong lemma number was corrected in Section~\ref{subsec:criteria}, and credits were added in Sections~\ref{subsec:known}, \ref{subsec:ergodic}, \ref{subsec:sametype} and~\ref{subsec:criteria}. Remark~(ii) in Section~\ref{sec:proof4} was extended from $\lambda\mu$ to all potentials with condition~{\rm(P)}, as the second auditor proposed. New are also the remark on $r$-free numbers in Section~\ref{sec:patterns}, the sentence on the shift $h$ in Section~\ref{sec:onescale} and the references to second derivations. These changes were not audited again.
+
+The text on which the paper is based, the two reports on it and the two reports on the present paper, \nolinkurl{AUDIT-PAPER-1.md} and \nolinkurl{AUDIT-PAPER-2.md}, are in the folder \nolinkurl{source/hunt-2026-12-29/targets/p258} of the repository \url{https://github.com/paatai/bourgain-problems}. The paper is unrefereed, and no human has checked the proofs.
+
+\begin{thebibliography}{KMP92}
+
+\bibitem[B]{B} J.~Bourgain, \emph{Moebius Schr\"odinger}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics \textbf{2050}, Springer, 2012, pp.~143--150; arXiv:1012.5217v1. We cite the arXiv version.
+
+\bibitem[B00]{B00} J.~Bourgain, \emph{Positive Lyapounov exponents for most energies}, in: Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics \textbf{1745}, Springer, 2000, pp.~37--66. Not read.
+
+\bibitem[BG]{BG} J.~Bourgain and M.~Goldstein, \emph{On nonperturbative localization with quasi-periodic potential}, Ann. of Math. (2) \textbf{152} (2000), no.~3, 835--879; arXiv:math-ph/0011053v1.
+
+\bibitem[C]{C} R.~Carmona, \emph{One-dimensional Schr\"odinger operators with random or deterministic potentials: New spectral types}, J. Funct. Anal. \textbf{51} (1983), no.~2, 229--258.
+
+\bibitem[CS]{CS} F.~Cellarosi and Ya.~G.~Sinai, \emph{Ergodic properties of square-free numbers}, J. Eur. Math. Soc. (JEMS) \textbf{15} (2013), no.~4, 1343--1374; arXiv:1112.4691v2. We cite the arXiv version.
+
+\bibitem[D]{D} D.~Damanik, \emph{Lyapunov exponents and spectral analysis of ergodic Schr\"odinger operators: a survey of Kotani theory and its applications}, in: Spectral Theory and Mathematical Physics: A Festschrift in Honor of Barry Simon's 60th Birthday, Proc. Sympos. Pure Math. \textbf{76}, Part~2, Amer. Math. Soc., 2007, pp.~539--563; arXiv:math-ph/0605054. We cite the arXiv version.
+
+\bibitem[DK]{DK} D.~Damanik and R.~Killip, \emph{Almost everywhere positivity of the Lyapunov exponent for the doubling map}, Comm. Math. Phys. \textbf{257} (2005), no.~2, 287--290; arXiv:math-ph/0405061v2.
+
+\bibitem[DMS]{DMS} R.~del Rio, N.~Makarov and B.~Simon, \emph{Operators with singular continuous spectrum: II. Rank one operators}, Comm. Math. Phys. \textbf{165} (1994), no.~1, 59--67.
+
+\bibitem[DN]{DN} L.~Dal Negro, Y.~Zhu, Y.~Chen, M.~Prado and F.~A.~Pinheiro, \emph{Wave localization in number-theoretic landscapes}, Phys. Rev. B \textbf{106} (2022), no.~22, 224203; arXiv:2208.10239v2. We cite the arXiv version.
+
+\bibitem[DSS]{DSS} R.~del Rio, B.~Simon and G.~Stolz, \emph{Stability of spectral types for Sturm--Liouville operators}, Math. Res. Lett. \textbf{1} (1994), no.~4, 437--450.
+
+\bibitem[FL]{FL} R.~L.~Frank and S.~Larson, \emph{Discrete Schr\"odinger operators with decaying and oscillating potentials}, St. Petersburg Math. J. \textbf{35} (2024), no.~1, 233--244; arXiv:2108.05083v2. We cite the arXiv version.
+
+\bibitem[G]{G} A.~Ya.~Gordon, \emph{Pure point spectrum under 1-parameter perturbations and instability of Anderson localization}, Comm. Math. Phys. \textbf{164} (1994), no.~3, 489--505. Quoted from \cite{DMS}.
+
+\bibitem[G90]{G90} A.~Ya.~Gordon, \emph{Deterministic potential with a pure point spectrum}, Math. Notes \textbf{48} (1990), no.~6, 1197--1203. Quoted from \cite{LS98} and from a review.
+
+\bibitem[GHLM]{GHLM} A.~Gordon, J.~Holt, A.~Laptev and S.~Molchanov, \emph{On the Simon--Spencer theorem}, J. Math. Phys. Anal. Geom. \textbf{4} (2008), no.~1, 108--120.
+
+\bibitem[GJMS]{GJMS} Y.~A.~Gordon, V.~Jak\v{s}i\'c, S.~Mol\v{c}anov and B.~Simon, \emph{Spectral properties of random Schr\"odinger operators with unbounded potentials}, Comm. Math. Phys. \textbf{157} (1993), no.~1, 23--50.
+
+\bibitem[GMT]{GMT} A.~Ya.~Gordon, S.~A.~Molchanov and B.~Tsagani, \emph{Spectral theory of one-dimensional Schr\"odinger operators with strongly fluctuating potentials}, Funct. Anal. Appl. \textbf{25} (1991), no.~3, 236--238. Quoted from \cite{R97}.
+
+\bibitem[K86]{K86} S.~Kotani, \emph{Lyapunov exponents and spectra for one-dimensional random Schr\"odinger operators}, in: Random Matrices and Their Applications, Contemp. Math. \textbf{50}, Amer. Math. Soc., 1986, pp.~277--286. Quoted from a review.
+
+\bibitem[K89]{K89} S.~Kotani, \emph{Jacobi matrices with random potentials taking finitely many values}, Rev. Math. Phys. \textbf{1} (1989), no.~1, 129--133. Quoted from \cite{D}.
+
+\bibitem[KLS]{KLS} A.~Kiselev, Y.~Last and B.~Simon, \emph{Modified Pr\"ufer and EFGP transforms and the spectral analysis of one-dimensional Schr\"odinger operators}, Comm. Math. Phys. \textbf{194} (1998), no.~1, 1--45.
+
+\bibitem[KMP90]{KMP90} W.~Kirsch, S.~A.~Molchanov and L.~A.~Pastur, \emph{One-dimensional Schr\"odinger operator with unbounded potential: The pure point spectrum}, Funct. Anal. Appl. \textbf{24} (1990), no.~3, 176--186. Quoted from a review.
+
+\bibitem[KMP92]{KMP92} W.~Kirsch, S.~A.~Molchanov and L.~A.~Pastur, \emph{One dimensional Schr\"odinger operators with high potential barriers}, in: Operator Calculus and Spectral Theory, Oper. Theory Adv. Appl. \textbf{57}, Birkh\"auser, 1992, pp.~163--170. Quoted from \cite{LS98}, \cite{R97}, \cite{St}, \cite{SZ} and from a review.
+
+\bibitem[KMPV]{KMPV} W.~Kirsch, S.~A.~Molchanov, L.~A.~Pastur and B.~Vainberg, \emph{Quasi 1D localization: deterministic and random potentials}, Markov Process. Related Fields \textbf{9} (2003), no.~4, 687--708. Only the abstract was read.
+
+\bibitem[Kr]{Kr} H.~Kr\"uger, \emph{Probabilistic averages of Jacobi operators}, Comm. Math. Phys. \textbf{295} (2010), no.~3, 853--875; arXiv:0904.4226v1. We cite the arXiv version.
+
+\bibitem[Kr11]{Kr11} H.~Kr\"uger, \emph{Schr\"odinger operators with potential $V(n)=n^{-\gamma}\cos(2\pi n^\rho)$}, in: Entropy and the Quantum II, Contemp. Math. \textbf{552}, Amer. Math. Soc., 2011, pp.~109--116.
+
+\bibitem[LS98]{LS98} Y.~Last and B.~Simon, \emph{Modified Pr\"ufer and EFGP transforms and deterministic models with dense point spectrum}, J. Funct. Anal. \textbf{154} (1998), no.~2, 513--530.
+
+\bibitem[LS99]{LS99} Y.~Last and B.~Simon, \emph{Eigenfunctions, transfer matrices, and absolutely continuous spectrum of one-dimensional Schr\"odinger operators}, Invent. Math. \textbf{135} (1999), no.~2, 329--367; arXiv:math-ph/9907023.
+
+\bibitem[M]{M} S.~A.~Molchanov, \emph{Localization and intermittency: new results}, in: Proceedings of the International Congress of Mathematicians, Kyoto 1990, Vol.~II, Mathematical Society of Japan and Springer, 1991, pp.~1091--1103.
+
+\bibitem[MZ]{MZ} S.~Molchanov and L.~Zheng, \emph{Cluster expansion of the resolvent for the Schr\"odinger operator on non-percolating graphs with applications to Simon--Spencer type theorems and localization}, J. Spectr. Theory \textbf{7} (2017), no.~3, 733--770.
+
+\bibitem[R]{R} C.~Remling, \emph{The absolutely continuous spectrum of Jacobi matrices}, Ann. of Math. (2) \textbf{174} (2011), no.~1, 125--171; arXiv:0706.1101v2.
+
+\bibitem[R97]{R97} C.~Remling, \emph{Some Schr\"odinger operators with power-decaying potentials and pure point spectrum}, Comm. Math. Phys. \textbf{186} (1997), no.~2, 481--493. Read in the preprint version mp\_arc 97-19.
+
+\bibitem[R98]{R98} C.~Remling, \emph{Some Schr\"odinger operators with power-decaying potentials and pure point spectrum, II. The discrete case}, Helv. Phys. Acta \textbf{71} (1998), no.~2, 200--213.
+
+\bibitem[S]{S} B.~Simon, \emph{Spectral analysis of rank one perturbations and applications}, in: Mathematical Quantum Theory II: Schr\"odinger Operators, CRM Proc. Lecture Notes \textbf{8}, Amer. Math. Soc., 1995, pp.~109--149.
+
+\bibitem[S07]{S07} B.~Simon, \emph{Orthogonal polynomials with exponentially decaying recursion coefficients}, in: Probability and Mathematical Physics, CRM Proc. Lecture Notes \textbf{42}, Amer. Math. Soc., 2007, pp.~453--463; arXiv:math/0603099v1. We cite the arXiv version.
+
+\bibitem[St]{St} G.~Stolz, \emph{Localization for Schr\"odinger operators with effective barriers}, J. Funct. Anal. \textbf{146} (1997), no.~2, 416--429.
+
+\bibitem[SW]{SW} B.~Simon and T.~Wolff, \emph{Singular continuous spectrum under rank one perturbations and localization for random Hamiltonians}, Comm. Pure Appl. Math. \textbf{39} (1986), no.~1, 75--90.
+
+\bibitem[SZ]{SZ} B.~Simon and Y.~Zhu, \emph{The Lyapunov exponents for Schr\"odinger operators with slowly oscillating potentials}, J. Funct. Anal. \textbf{140} (1996), no.~2, 541--556.
+
+\bibitem[Z]{Z} A.~Zlato\v{s}, \emph{Sparse potentials with fractional Hausdorff dimension}, J. Funct. Anal. \textbf{207} (2004), no.~1, 216--252; arXiv:math-ph/0210054v1. We cite the arXiv version.
+
+\end{thebibliography}
+
+\end{document}

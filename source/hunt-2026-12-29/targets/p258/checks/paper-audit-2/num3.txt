@@ -1,0 +1,9 @@
+A: largest measure / (16 eta) = 0.0587 (must be <= 1)
+   constant 1.0 instead of 1/(3 sqrt2): ratios [0.2552 0.2325 0.211  0.1507]
+   constant 0.5 instead of 1/(3 sqrt2): ratios [0.1196 0.108  0.0901 0.0519]
+B: eta 0.2  measure 0.4  2 eta 0.4
+B: eta 0.02  measure 0.04  2 eta 0.04
+C: int exp(-(1/2J) sum) = 1.9032  <= mean of products = 2.4159 ; int exp(-2Y_j) max = 3.628 <= 2 pi + |I|
+   int exp(-2X_j) max = 3.918 <= 2 pi
+D: mu(x+1..x+16) = [0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1]
+   mu(48..51) = [0, 0, 0, 1] (K=4, m=1, x=47)

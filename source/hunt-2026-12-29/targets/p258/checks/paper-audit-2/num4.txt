@@ -1,0 +1,16 @@
+lam=1.0 left=mu(1..60)  K=12 m=1: |gain<1|=1.375 |log gain<0.05m|=1.525 (of 3.6), mean log gain per place=0.079
+lam=1.0 left=mu(1..60)  K=12 m=2: |gain<1|=1.181 |log gain<0.05m|=1.421 (of 3.6), mean log gain per place=0.125
+lam=1.0 left=mu(1..60)  K=12 m=3: |gain<1|=0.990 |log gain<0.05m|=1.254 (of 3.6), mean log gain per place=0.139
+lam=1.0 left=mu(1..60)  K=12 m=4: |gain<1|=0.890 |log gain<0.05m|=1.194 (of 3.6), mean log gain per place=0.145
+lam=1.0 left=random     K=12 m=1: |gain<1|=1.325 |log gain<0.05m|=1.434 (of 3.6), mean log gain per place=0.112
+lam=1.0 left=random     K=12 m=2: |gain<1|=1.136 |log gain<0.05m|=1.383 (of 3.6), mean log gain per place=0.141
+lam=1.0 left=random     K=12 m=3: |gain<1|=0.938 |log gain<0.05m|=1.189 (of 3.6), mean log gain per place=0.150
+lam=1.0 left=random     K=12 m=4: |gain<1|=0.813 |log gain<0.05m|=1.101 (of 3.6), mean log gain per place=0.151
+lam=2.0 left=mu(1..60)  K=12 m=1: |gain<1|=1.052 |log gain<0.05m|=1.121 (of 3.6), mean log gain per place=0.314
+lam=2.0 left=mu(1..60)  K=12 m=2: |gain<1|=0.728 |log gain<0.05m|=0.844 (of 3.6), mean log gain per place=0.391
+lam=2.0 left=mu(1..60)  K=12 m=3: |gain<1|=0.488 |log gain<0.05m|=0.591 (of 3.6), mean log gain per place=0.412
+lam=2.0 left=mu(1..60)  K=12 m=4: |gain<1|=0.357 |log gain<0.05m|=0.459 (of 3.6), mean log gain per place=0.425
+lam=2.0 left=random     K=12 m=1: |gain<1|=0.919 |log gain<0.05m|=0.985 (of 3.6), mean log gain per place=0.359
+lam=2.0 left=random     K=12 m=2: |gain<1|=0.651 |log gain<0.05m|=0.769 (of 3.6), mean log gain per place=0.408
+lam=2.0 left=random     K=12 m=3: |gain<1|=0.446 |log gain<0.05m|=0.538 (of 3.6), mean log gain per place=0.429
+lam=2.0 left=random     K=12 m=4: |gain<1|=0.326 |log gain<0.05m|=0.421 (of 3.6), mean log gain per place=0.436

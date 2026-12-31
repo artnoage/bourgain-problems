@@ -1,0 +1,8 @@
+(4.4): max relative error 3.33e-40 ; (4.5) holds
+v= 0.01  mean |U|^-2 = 1.0  Phi = 0.999993750088
+v= 0.3  mean |U|^-2 = 1.0  Phi = 0.99444509786
+v= 1  mean |U|^-2 = 1.0  Phi = 0.94500633093
+v= 3  mean |U|^-2 = 1.0  Phi = 0.728929778273
+v= 20  mean |U|^-2 = 0.999999999515  Phi = 0.234415654226
+dissipative matrix: errors 8.04e-41 2.75e-41
+Lemma 3.4: (3.7),(3.8) hold: True ; max |U_n| R_n for n<750 = 25.4216 ; log R_E(750)/750 = 0.028809
