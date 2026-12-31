@@ -1,0 +1,27 @@
+step2 - text = 0
+step3 - text = 0
+|Exc| exponent - text = 0
+step4 - text = 0
+step5 = 2q' - 2q0 - cA^+ + ( cV*(n - qp) + e3 + 4*e4 + e5*(2*cA + 2*n + 4*q0 - 4) )
+
+checks for n = 4,5,6,... with q' in [q0 - cV, q0), eps5=e, eps4=e^2, eps3=e^3, cV=e^4
+4 0.1 e=2.50e-04 OK
+4 0.001 e=2.50e-06 OK
+4 1e-06 e=2.50e-09 OK
+5 0.1 e=2.00e-04 OK
+5 0.001 e=2.00e-06 OK
+5 1e-06 e=2.00e-09 OK
+6 0.1 e=1.67e-04 OK
+6 0.001 e=1.67e-06 OK
+6 1e-06 e=1.67e-09 OK
+7 0.1 e=1.43e-04 OK
+7 0.001 e=1.43e-06 OK
+7 1e-06 e=1.43e-09 OK
+10 0.1 e=1.00e-04 OK
+10 0.001 e=1.00e-06 OK
+10 1e-06 e=1.00e-09 OK
+20 0.1 e=5.00e-05 OK
+20 0.001 e=5.00e-07 OK
+20 1e-06 e=5.00e-10 OK
+
+(x^2/(1+x))' = x*(x + 2)/(x + 1)**2 ; at x=1/n: 1/(n*(n + 1))

@@ -1,0 +1,10 @@
+sum of exponents - (1-eps_a): 0
+(1-eps_a) eps_b/(n-1) - eps_w/2: 0
+(1-eps_a)(1-eps_b)-(n-2)w': 0
+q_1 = (n-1) w = q_0 (1-eps_w): 0
+threshold for w' >= 1/(2n): eps_w <= (n + 2)/n**2
+threshold for eps_b < 1:     eps_w < 2/n
+threshold for q_1 > 1:       eps_w < 1/(n - 1)
+points outside Y_B: 131994  violations of (b): 0
+sup of w' kappa_max/eps_6 (theory: < 1): {4: 0.9999132420091325, 5: 0.999882005899705, 6: 0.9993651376146789, 7: 0.9986385135135135, 8: 0.9990570485619991, 9: 0.9999409340659341}
+min of [sum p|X|^2-|sum pX|^2]/(eps_a sum p|X|^2) (theory: >= 1): 1.0

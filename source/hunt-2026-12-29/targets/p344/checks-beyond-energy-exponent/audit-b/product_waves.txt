@@ -1,0 +1,33 @@
+product formula F = F'(x_1..x_{n-1}) P(x_n, v.x): 200 exact tests passed
+t = 0
+  J= 2  mean |P|^2 = 0.95   sum of the events in Omega: 0.800   without the restriction: 1.25
+  J= 4  mean |P|^2 = 1.03   sum of the events in Omega: 1.451   without the restriction: 4.10
+  J= 6  mean |P|^2 = 0.92   sum of the events in Omega: 1.770   without the restriction: 9.18
+  J= 8  mean |P|^2 = 1.02   sum of the events in Omega: 2.091   without the restriction: 25.16
+  J=10  mean |P|^2 = 1.04   sum of the events in Omega: 2.540   without the restriction: 45.87
+t generic
+  J= 2  mean |P|^2 = 1.01   sum of the events in Omega: 0.567   without the restriction: 0.78
+  J= 4  mean |P|^2 = 0.98   sum of the events in Omega: 0.653   without the restriction: 0.92
+  J= 6  mean |P|^2 = 0.98   sum of the events in Omega: 0.742   without the restriction: 0.94
+  J= 8  mean |P|^2 = 0.98   sum of the events in Omega: 0.778   without the restriction: 0.97
+  J=10  mean |P|^2 = 1.01   sum of the events in Omega: 0.750   without the restriction: 0.92
+t up to 8^-J
+  J= 2  mean |P|^2 = 0.99   sum of the events in Omega: 0.716   without the restriction: 1.03
+  J= 4  mean |P|^2 = 1.03   sum of the events in Omega: 1.168   without the restriction: 1.96
+  J= 6  mean |P|^2 = 1.00   sum of the events in Omega: 1.402   without the restriction: 2.51
+  J= 8  mean |P|^2 = 0.93   sum of the events in Omega: 1.522   without the restriction: 2.70
+  J=10  mean |P|^2 = 1.05   sum of the events in Omega: 1.545   without the restriction: 3.22
+t = 0, Riesz products at random points, many scales
+  K= 2  J=2: 0.373  J=4: 0.442  J=6: 0.486  J=8: 0.514  J=10: 0.533  J=20: 0.574  J=50: 0.587  J=100: 0.587  J=200: 0.587  (+- 0.002)
+  K= 4  J=2: 0.811  J=4: 1.504  J=6: 1.824  J=8: 2.027  J=10: 2.164  J=20: 2.434  J=50: 2.520  J=100: 2.522  J=200: 2.522  (+- 0.009)
+  K=16  J=2: 1.010  J=4: 3.466  J=6: 6.905  J=8: 9.485  J=10: 11.394  J=20: 15.457  J=50: 16.737  J=100: 16.762  J=200: 16.762  (+- 0.100)
+independent phases
+  J=  2  sum of the events in Omega: 0.814 +- 0.002
+  J=  4  sum of the events in Omega: 1.460 +- 0.003
+  J=  6  sum of the events in Omega: 1.768 +- 0.004
+  J=  8  sum of the events in Omega: 1.965 +- 0.005
+  J= 10  sum of the events in Omega: 2.101 +- 0.005
+  J= 20  sum of the events in Omega: 2.393 +- 0.006
+  J= 50  sum of the events in Omega: 2.493 +- 0.006
+  J=100  sum of the events in Omega: 2.496 +- 0.006
+  J=200  sum of the events in Omega: 2.496 +- 0.006

@@ -1,0 +1,26 @@
+6.4: maximal defect of (3.10) divided by c_3, from the joint LP, and the value of the mean-value computation
+n=4 J=    64: joint LP +0.078792   mean value +0.078792
+n=4 J=   256: joint LP +0.016226   mean value +0.016226
+n=4 J=  1024: joint LP +0.000584   mean value +0.000584
+n=4 J=  4096: joint LP -0.003326   mean value -0.003326
+n=5 J=   100: joint LP +0.046327   mean value +0.046326
+n=5 J=   400: joint LP +0.008804   mean value +0.008804
+n=5 J=  1600: joint LP -0.000577   mean value -0.000577
+n=5 J=  6400: joint LP -0.002922   mean value -0.002922
+n=6 J=   144: joint LP +0.030569   mean value +0.030569
+n=6 J=   576: joint LP +0.005559   mean value +0.005559
+n=6 J=  2304: joint LP -0.000693   mean value -0.000694
+n=6 J=  9216: joint LP -0.002257   mean value -0.002257
+n=7 J=   196: joint LP +0.021700   mean value +0.021700
+n=7 J=   784: joint LP +0.003838   mean value +0.003838
+n=7 J=  3136: joint LP -0.000628   mean value -0.000628
+n=7 J= 12544: joint LP -0.001744   mean value -0.001744
+Lemma 6.6: maximal defect of (3.10) against -surplus/((n-1)(n-2))
+n=4 surplus=0.001: joint LP -0.00016667   predicted -0.00016667
+n=4 surplus=0.01: joint LP -0.00166667   predicted -0.00166667
+n=5 surplus=0.001: joint LP -0.00008333   predicted -0.00008333
+n=5 surplus=0.01: joint LP -0.00083333   predicted -0.00083333
+n=6 surplus=0.001: joint LP -0.00005000   predicted -0.00005000
+n=6 surplus=0.01: joint LP -0.00050000   predicted -0.00050000
+n=7 surplus=0.001: joint LP -0.00003333   predicted -0.00003333
+n=7 surplus=0.01: joint LP -0.00033333   predicted -0.00033333

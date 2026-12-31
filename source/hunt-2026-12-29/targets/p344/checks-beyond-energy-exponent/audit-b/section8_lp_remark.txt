@@ -1,0 +1,10 @@
+n=4 q0=1.5000 qc=1.6667 | q_k at w=1/(n-2), at w=n/(n-1)^2: k=0: 1.5, 1.5; k=1: 1.5774, 1.5903; k=2: 1.6287, 1.6334; k=3: 1.6667, 1.6667 | k=1, weights 1/(n-1): 11/7=1.5714
+n=5 q0=1.3333 qc=1.5000 | q_k at w=1/(n-2), at w=n/(n-1)^2: k=0: 1.3333, 1.3333; k=1: 1.3904, 1.3994; k=2: 1.4343, 1.4391; k=3: 1.47, 1.472; k=4: 1.5, 1.5 | k=1, weights 1/(n-1): 18/13=1.3846
+n=6 q0=1.2500 qc=1.4000 | q_k at w=1/(n-2), at w=n/(n-1)^2: k=0: 1.25, 1.25; k=1: 1.2899, 1.2956; k=2: 1.3233, 1.327; k=3: 1.3521, 1.3542; k=4: 1.3774, 1.3784; k=5: 1.4, 1.4 | k=1, weights 1/(n-1): 9/7=1.2857
+n=7 q0=1.2000 qc=1.3333 | q_k at w=1/(n-2), at w=n/(n-1)^2: k=0: 1.2, 1.2; k=1: 1.2287, 1.2324; k=2: 1.254, 1.2567; k=3: 1.2767, 1.2785; k=4: 1.2972, 1.2983; k=5: 1.316, 1.3165; k=6: 1.3333, 1.3333 | k=1, weights 1/(n-1): 38/31=1.2258
+n=8 q0=1.1667 qc=1.2857 | q_k at w=1/(n-2), at w=n/(n-1)^2: k=0: 1.1667, 1.1667; k=1: 1.1881, 1.1906; k=2: 1.2076, 1.2095; k=3: 1.2255, 1.2269; k=4: 1.2421, 1.2431; k=5: 1.2576, 1.2582; k=6: 1.2721, 1.2724; k=7: 1.2857, 1.2857 | k=1, weights 1/(n-1): 51/43=1.1860
+
+(4) and (5): the flow of a single wave cannot be started at this profile for q > q0, and no scale is closing (assertions passed).
+k=0 is the flow without pruning.  At w=1/(n-2) it gives q0 (range of [N]); k=n-1 gives the critical exponent.
+n=4, one pruned wave (6.2-6.4): the profile is a solution for q >= 1.5903 (p >= 3.181), whatever w and the weights are;
+with two pruned waves for q >= 1.6334.  So "there are solutions for q >= 1.62" is true for the inequalities with one pruned wave.
