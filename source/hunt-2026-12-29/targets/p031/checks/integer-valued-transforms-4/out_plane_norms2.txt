@@ -1,0 +1,16 @@
+convex lattice polygons with the primitive vectors as edges, W = all vertices
+n= 4  lattice points=   4  0.9619 <= N <= 1.0015  grid (8, 8), it 700, 0s
+n= 8  lattice points=  12  1.3608 <= N <= 1.4890  grid (16, 16), it 700, 0s
+n=16  lattice points=  68  1.8116 <= N <= 2.0609  grid (40, 40), it 1700, 0s
+n=24  lattice points= 232  2.1187 <= N <= 2.4437  grid (72, 72), it 2300, 0s
+n=32  lattice points= 540  2.4779 <= N <= 2.8197  grid (120, 120), it 2850, 2s
+n=40  lattice points=1060  2.8351 <= N <= 3.2507  grid (160, 160), it 3100, 3s
+n=48  lattice points=1908  3.0034 <= N <= 3.4707  grid (216, 216), it 6000, 11s
+parabola polygons, more iterations
+n= 4  lattice points=   8  1.1324 <= N <= 1.2152  grid (20, 50), it 7050, 0s
+n= 6  lattice points=  26  1.4293 <= N <= 1.5485  grid (30, 135), it 12000, 2s
+n= 8  lattice points=  64  1.6321 <= N <= 1.7829  grid (40, 250), it 9900, 3s
+n=12  lattice points= 232  2.0119 <= N <= 2.2062  grid (60, 625), it 12000, 18s
+n=16  lattice points= 576  1.9769 <= N <= 2.5515  grid (48, 720), it 5000, 7s
+n=20  lattice points=1160  2.2073 <= N <= 2.8810  grid (60, 1125), it 5000, 14s
+exit 0

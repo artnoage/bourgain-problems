@@ -1,0 +1,12 @@
+(A) cases with N >= Q: 2847, failures 0, min of sum|A_b|/N_- over the r smallest good classes: 5.33
+(B) bookkeeping of Lemma 14: 3000 random cases correct
+(C) Theorem B(b), removal of cosets with infinite trace: 400 random relations correct
+(D) m=  5 R=  200 theta=0.10 spread : fractional   5 <=  11, ones   17 >= m, largest row sum on sigma 0.037 <= 0.100
+(D) m=  5 R=  200 theta=0.10 sparse : fractional   4 <=  11, ones   19 >= m, largest row sum on sigma 0.000 <= 0.100
+(D) m=  5 R=  200 theta=0.10 mixed  : fractional   5 <=  11, ones   19 >= m, largest row sum on sigma 0.027 <= 0.100
+(D) m= 20 R=  800 theta=0.10 spread : fractional  19 <=  41, ones   70 >= m, largest row sum on sigma 0.030 <= 0.100
+(D) m= 20 R=  800 theta=0.10 sparse : fractional  13 <=  41, ones   76 >= m, largest row sum on sigma 0.000 <= 0.100
+(D) m= 20 R=  800 theta=0.10 mixed  : fractional  11 <=  41, ones   78 >= m, largest row sum on sigma 0.024 <= 0.100
+(D) m= 60 R= 2400 theta=0.10 spread : fractional  57 <= 121, ones  209 >= m, largest row sum on sigma 0.028 <= 0.100
+(D) m= 60 R= 2400 theta=0.10 sparse : fractional  33 <= 121, ones  230 >= m, largest row sum on sigma 0.000 <= 0.100
+(D) m= 60 R= 2400 theta=0.10 mixed  : fractional  25 <= 121, ones  235 >= m, largest row sum on sigma 0.020 <= 0.100

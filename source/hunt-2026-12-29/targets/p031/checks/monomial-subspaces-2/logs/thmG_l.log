@@ -1,0 +1,30 @@
+ group          case                                   |A|   ||P_A||   ||P_B|sigma||  ||Phi||  ||Phi^-1||   err
+ Z2^6         l=2, index 8, 8, general position    no sigma
+ Z2^6         l=2, index 8, 8, cosets              no sigma
+ Z2^7         l=2, index 8, 8, general position    no sigma
+ Z2^7         l=2, index 8, 8, cosets              no sigma
+ Z2^8         l=2, index 8, 8, general position    no sigma
+ Z2^8         l=2, index 8, 8, cosets              no sigma
+ Z2^9         l=2, index 8, 8, general position    no sigma
+ Z2^9         l=2, index 8, 8, cosets              no sigma
+ Z2^10        l=2, index 8, 8, general position    no sigma
+ Z2^10        l=2, index 8, 8, cosets              no sigma
+ Z2^7         l=3, index 8,8,8 (three 'lines')     no sigma
+ Z2^8         l=3, index 8,8,8 (three 'lines')     no sigma
+ Z2^9         l=3, index 8,8,8 (three 'lines')     no sigma
+ Z2^10        l=3, index 8,8,8 (three 'lines')     no sigma
+ Z256         l=2: 8Z, 1+16Z                       no sigma
+ Z512         l=2: 8Z, 1+16Z                       no sigma
+ Z1024        l=2: 8Z, 1+16Z                       no sigma
+ Z210         l=2: 10Z, 21Z                           180    3.4286       0.4857     12.215      3.870   1.2e-13
+ Z420         l=2: 10Z, 21Z                           360    3.4286       0.4905     13.191      4.056   1.3e-13
+ Z840         l=2: 10Z, 21Z                           720    3.4286       0.5048     13.821      4.340   2.2e-13
+ Z1680        l=2: 10Z, 21Z                          1440    3.4286       0.5000     14.773      4.547   2.7e-13
+ Z272         l=3: 16Z, 17Z, 1+17Z                    225    3.8245       0.6958     17.485      4.428   8.1e-14
+ Z544         l=3: 16Z, 17Z, 1+17Z                    450    3.8245       0.6681     20.589      4.684   2.0e-13
+ Z1088        l=3: 16Z, 17Z, 1+17Z                    900    3.8245       0.6823     21.922      4.974   4.9e-13
+ Z1632        l=3: 16Z, 17Z, 1+17Z                   1350    3.8245       0.6916     22.893      5.381   6.4e-13
+
+real	0m5.384s
+user	0m41.066s
+sys	0m1.780s

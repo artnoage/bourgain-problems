@@ -1,0 +1,17 @@
+    L      N    N' |     V'V-1 |   |V|<=   |W|<= | max over q of |P_D V| bound/(1/q+1/L), one point: L*|psi|_1
+    4     12     2 |   0.0e+00 |   1.000   4.000 | 1.268   1.273
+    5     40     7 |   2.2e-16 |   1.000   3.813 | 1.399   1.406
+    8     24     2 |   1.1e-16 |   1.000   3.974 | 1.434   1.445
+   16    100     5 |   4.4e-16 |   1.000   4.533 | 1.423   1.445
+   32   1000    30 |   4.6e-16 |   1.000   4.534 | 1.403   1.448
+   64   5000    77 |   4.6e-16 |   1.000   4.543 | 1.361   1.448
+  128   4000    30 |   6.7e-16 |   1.000   4.544 | 1.284   1.448
+  101   9999    98 |   9.2e-16 |   1.000   4.544 | 1.316   1.448
+
+Step 1 of Lemma 14: V' P_{[N)\A} V is a diagonal multiplier; estimated norm (max over random polynomials) and largest entry
+L=32 moduli about 101, l=1: off-diagonal 0.0e+00, largest entry 0.127, sampled norm 0.043, (number of terms)*(1/q+1/L) = 0.041
+L=32 moduli about 101, l=3: off-diagonal 0.0e+00, largest entry 0.192, sampled norm 0.084, (number of terms)*(1/q+1/L) = 0.288
+L=64 moduli about 1009, l=3: off-diagonal 0.0e+00, largest entry 0.063, sampled norm 0.015, (number of terms)*(1/q+1/L) = 0.116
+L=64 moduli about 64, l=2: off-diagonal 0.0e+00, largest entry 0.018, sampled norm 0.018, (number of terms)*(1/q+1/L) = 0.094
+L=64 moduli about 128, l=4: off-diagonal 0.0e+00, largest entry 0.074, sampled norm 0.050, (number of terms)*(1/q+1/L) = 0.352
+L=16 moduli about 7, l=1: off-diagonal 0.0e+00, largest entry 0.254, sampled norm 0.197, (number of terms)*(1/q+1/L) = 0.205

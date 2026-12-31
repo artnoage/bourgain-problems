@@ -1,0 +1,24 @@
+(i) quotient of projection constants of X_A and t_n
+  l=1: between 1.000 and 1.539
+  l=2: between 1.000 and 2.183
+  l=3: between 1.000 and 2.755
+  l=4: between 1.000 and 3.317
+(i') Corollary D(b): ||D_n||_1/log(n+1) and interpolation norm/log(n+1)
+  n=     1: 1.443 1.443
+  n=     2: 1.158 1.287
+  n=     3: 1.035 1.202
+  n=    10: 0.801 1.013
+  n=   100: 0.617 0.844
+  n=  1000: 0.547 0.776
+  n= 10000: 0.511 0.741
+(ii) triangle kernel
+  N=   16: ||D||_1 =   4.669, /(log N)^2 = 0.607, t_n-value for the same dimension 3.021
+  N=   64: ||D||_1 =   7.605, /(log N)^2 = 0.440, t_n-value for the same dimension 4.088
+  N=  256: ||D||_1 =  11.364, /(log N)^2 = 0.370, t_n-value for the same dimension 5.194
+  N= 1024: ||D||_1 =  15.894, /(log N)^2 = 0.331, t_n-value for the same dimension nan
+  N= 2000: ||D||_1 =  18.352, /(log N)^2 = 0.318, t_n-value for the same dimension nan
+(iii) 12.6: int |kappa| dsigma, K = 2, theta = 1 on [1/2,2], 0 outside [1/4,4]
+  m=1, n=2,5,20,80,200: 1.562 1.673 1.903 1.906 1.906
+  m=2, n=2,5,20,80,200: 2.531 3.120 3.996 4.212 4.261
+  m=3, n=2,5,20,80,200: 3.659 5.209 7.775 8.873 9.159
+  m=4, n=2,5,20,80,200: 5.013 8.214 14.428 18.131 19.224

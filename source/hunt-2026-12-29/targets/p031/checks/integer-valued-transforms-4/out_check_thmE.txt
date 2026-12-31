@@ -1,0 +1,12 @@
+N=1, m=1, q=5: 3 frequencies, exactly 1 of them in Omega_m (the points of V), norm 2; cone, map h and subsets W ok
+N=1, m=4, q=5: 81 frequencies, exactly 4 of them in Omega_m (the points of V), norm 2; cone, map h and subsets W ok
+N=1, m=9, q=5: 19683 frequencies, exactly 9 of them in Omega_m (the points of V), norm 2; cone, map h and subsets W ok
+N=2, m=5, q=9: 3125 frequencies, exactly 5 of them in Omega_m (the points of V), norm 3/2; cone, map h and subsets W ok
+N=2, m=7, q=9: 78125 frequencies, exactly 7 of them in Omega_m (the points of V), norm 3/2; cone, map h and subsets W ok
+N=3, m=6, q=13: 117649 frequencies, exactly 6 of them in Omega_m (the points of V), norm 4/3; cone, map h and subsets W ok
+N=5, m=5, q=21: 161051 frequencies, exactly 5 of them in Omega_m (the points of V), norm 6/5; cone, map h and subsets W ok
+N=10, m=4, q=41: 194481 frequencies, exactly 4 of them in Omega_m (the points of V), norm 11/10; cone, map h and subsets W ok
+N=1: the claim (for m <= 4) already holds for q=3
+N=2: the claim (for m <= 4) already holds for q=4
+N=3: the claim (for m <= 4) already holds for q=6
+exit 0

@@ -1,0 +1,6 @@
+k<=60, all q, a: max of sup_v sum G = 13.613 at (k,q,a) = (60, 1, 0)
+k = 255 q = 1 (16q > sqrt k): sup_v sum G = 28.248
+k = 1000 q = 2 (16q > sqrt k): sup_v sum G = 28.011
+k = 10000 q = 7 (16q > sqrt k): sup_v sum G = 25.32
+k = 250000 q = 32 (16q > sqrt k): sup_v sum G = 27.695
+exit code 0 ; 115 s
