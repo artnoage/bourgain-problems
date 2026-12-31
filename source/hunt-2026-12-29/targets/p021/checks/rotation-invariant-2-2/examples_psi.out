@@ -1,0 +1,9 @@
+|n|^(1/2)  |trace-1| max 7.771561172376096e-16  blocks available 60
+   #{s: M_i(s) >= .5}, i = 0,2,4,6,8: [np.int64(11), np.int64(15), np.int64(19), np.int64(21), np.int64(22)]    >= .1: [np.int64(20), np.int64(24), np.int64(28), np.int64(32), np.int64(37)]
+   sum_n n ||delta^2 a_i(n)||_1, i = 0,1,2,3,5,8: [3.207 2.888 3.056 3.115 2.901 1.984]
+|n|  |trace-1| max 1.5662917629555295e-09  blocks available 60
+   #{s: M_i(s) >= .5}, i = 0,2,4,6,8: [np.int64(6), np.int64(8), np.int64(10), np.int64(11), np.int64(11)]    >= .1: [np.int64(10), np.int64(12), np.int64(14), np.int64(16), np.int64(19)]
+   sum_n n ||delta^2 a_i(n)||_1, i = 0,1,2,3,5,8: [3.401 3.466 3.785 4.016 4.277 4.323]
+log(1+|n|)  |trace-1| max 6.661338147750939e-16  blocks available 900
+   #{s: M_i(s) >= .5}, i = 0,2,4,6,8: [np.int64(56), np.int64(217), np.int64(884), np.int64(897), np.int64(889)]    >= .1: [np.int64(900), np.int64(900), np.int64(900), np.int64(900), np.int64(900)]
+   sum_n n ||delta^2 a_i(n)||_1, i = 0,1,2,3,5,8: [2.511 1.986 1.919 1.777 1.321 0.586]

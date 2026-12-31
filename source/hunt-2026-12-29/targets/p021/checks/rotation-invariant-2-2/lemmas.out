@@ -1,0 +1,9 @@
+T1 max r_i /(2C sum_U |E_ij|) = 0.8032466288669754
+T2 norms ||W_s||_1: [np.float64(1.273), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064), np.float64(1.064)]
+T3 max ratios lhs/rhs: Lemma 10, Lemma 11, short substitute = (np.float64(0.017683660635118274), np.float64(0.02671745610556527), np.float64(0.36753130853568433))
+T4 max ratios: N sum|d2b|/(2Y+6m+4Z), Z/(3Y+2C) = (np.float64(0.9832933646608972), np.float64(0.25160500507238226))
+T5 max ratio = 1.000004788368831
+
+real	0m1.112s
+user	0m1.876s
+sys	0m0.020s
