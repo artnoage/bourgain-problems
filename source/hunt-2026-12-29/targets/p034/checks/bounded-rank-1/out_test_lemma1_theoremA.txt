@@ -1,0 +1,8 @@
+Q/Z : only the trivial relation for |n_m| <= 2 L_m; last choice [Fraction(1, 3), Fraction(1, 10), Fraction(1, 7)]
+Z(2^infinity) : only the trivial relation for |n_m| <= 2 L_m; last choice [Fraction(1, 4), Fraction(1, 64), Fraction(1, 256)]
+sum of Z/p over the primes : only the trivial relation for |n_m| <= 2 L_m; last choice [((1, 1),), ((4, 1),), ((2, 1),)]
+sum of Z/2^j : only the trivial relation for |n_m| <= 2 L_m; last choice [((1, 1),), ((3, 1),), ((2, 1),)]
+Z + Z/2 : only the trivial relation for |n_m| <= 2 L_m; last choice [(1, 1), (2, 1), (17, 0)]
+sum of Z/6 (bounded exponent) : choice for L = (3) possible: False ; for L = (2,2): True
+rho: rho^ kappa^ = 1 on the blocks and 1 + sum <= 2 in 200 random cases
+T h has the transform kappa^ h^ on phi(D) and 0 elsewhere; largest error 4.0e-15

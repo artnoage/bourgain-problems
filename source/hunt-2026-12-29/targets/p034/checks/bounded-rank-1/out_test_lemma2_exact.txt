@@ -1,0 +1,11 @@
+(3.1) from the definition, positivity, sum <= 1, no trivial character: 29484 cases, M = 2..40
+|lam|_M > M/3 implies |lam - gamma_M|_M <= M/4: all M < 2000
+(3.3) exact, k = 1, n = 1, all lam mod M, M = 2..60: 1770
+(3.3) exact, k = 2, n = 2, all elements, 2 <= M1 <= M2 <= 12: 3223
+(3.3) exact, k = 2,3,4, n = k or k+1, random elements: 400
+k = 1  C (for equidistant points) = 3.220e+02
+k = 2  C (for equidistant points) = 2.851e+06
+k = 3  C (for equidistant points) = 4.824e+10
+k = 4  C (for equidistant points) = 1.184e+15
+k = 5  C (for equidistant points) = 5.381e+19
+k = 6  C (for equidistant points) = 2.561e+24

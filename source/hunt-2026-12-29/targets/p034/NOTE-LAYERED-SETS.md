@@ -453,7 +453,7 @@ a contradiction. This proves Theorem E. □
 
 ## 6. Remarks
 
-1. Theorem E is a necessary condition for (S). It is valid for every Λ with (S) in every discrete abelian group, but it does not settle the problem of Pigno and Saeki, whether (S) implies that Λ is a Sidon set. For the class of sets in Corollary E3 the answer is yes.
+1. Theorem E is a necessary condition for (S). It is valid for every Λ with (S) in every discrete abelian group, but it does not settle the problem of Pigno and Saeki, whether (S) implies that Λ is a Sidon set. For the class of sets in Corollary E3 the answer is yes. (Added on 31 December 2026: a more general form of Theorem E, for words of bounded length, is Theorem 2 in `NOTE-BOUNDED-WORDS-AND-SMALL-DOUBLING.md`.)
 
 2. Corollary E1 excludes "two-level structures" of the following kind. Let $`L\ge1`$, let $`W\subset\Gamma`$ be a finite subgroup, and let $`x_1,\dots,x_r`$, $`r\ge1`$, be different elements which form a set that is quasi-independent modulo *W*, with $`\log|W|\le Lr`$. If Λ has (S), then at least one of the cosets $`x_i+W`$ contains fewer than $`K(\Lambda,L)`$ elements of Λ. The condition on $`|W|`$ cannot be omitted: an infinite linearly independent set in $`𝔽_2^{(ℕ)}`$ is a Sidon set, and for all *r* and *k* it contains *k* elements in each of *r* cosets $`x_i+W`$ of this kind, with $`|W|=2^{r(k-1)}`$. In this form the corollary is used in `NOTE-BOUNDED-EXPONENT.md` (Fact 2 and Section 5), where the question of Pigno and Saeki is answered for groups of bounded exponent. The present note does not depend on that note.
 

@@ -1,0 +1,15 @@
+(A) k=1, 1 components, M<=80:   3160 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 1), (0, 1, 0), (1, 1, 0)]
+(A) k=2, 1 components, M<=60:   1770 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 1), (0, 1, 0), (1, 1, 0)]
+(A) k=2, 2 components, M<=13:   6084 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 1, 1), (1, 2, 0), (2, 2, 0)]
+(A) k=2, 2 components, M<=60:   1500 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 1, 1), (1, 2, 0), (2, 2, 0)]
+(A) k=3, 1 components, M<=40:    780 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 1), (0, 1, 0), (1, 1, 0)]
+(A) k=3, 2 components, M<=40:    500 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 1, 1), (1, 2, 0), (2, 2, 0)]
+(A) k=3, 3 components, M<=40:    250 elements chi, (3.3) exact in all cases; classes (g,a,b) met: [(0, 0, 3), (0, 1, 2), (0, 2, 1), (0, 3, 0), (1, 1, 2), (1, 2, 1), (1, 3, 0), (2, 2, 1), (2, 3, 0)]
+    k=1: the constant C of the proof (these points): 322
+    k=2: the constant C of the proof (these points): 2.85e+06
+    k=3: the constant C of the proof (these points): 4.82e+10
+(B) measures built on H, k=1,2, n=1,2,3: 242 characters, max |sum B_Q int chi dkappa^Q_z - chi~(z)| = 1.6e-11, min density 0.0e+00
+
+real	0m11.067s
+user	0m11.682s
+sys	0m0.056s

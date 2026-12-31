@@ -1,0 +1,12 @@
+shapes of V and U: ok; B < 12(k+1)
+(A) k=1, 1 components, M<=80: 3160 elements chi, second formula exact in all cases; classes (g,a,b): [(0, 0, 1), (0, 1, 0), (1, 1, 0)]
+(A) k=2, 1 components, M<=60: 1770 elements chi, second formula exact in all cases; classes (g,a,b): [(0, 0, 1), (0, 1, 0), (1, 1, 0)]
+(A) k=2, 2 components, M<=13: 6084 elements chi, second formula exact in all cases; classes (g,a,b): [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 1, 1), (1, 2, 0), (2, 2, 0)]
+(A) k=2, 2 components, M<=60: 1500 elements chi, second formula exact in all cases; classes (g,a,b): [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 1, 1), (1, 2, 0), (2, 2, 0)]
+(A) k=3, 3 components, M<=40: 400 elements chi, second formula exact in all cases; classes (g,a,b): [(0, 0, 3), (0, 1, 2), (0, 2, 1), (0, 3, 0), (1, 1, 2), (1, 2, 1), (1, 3, 0), (2, 2, 1), (2, 3, 0)]
+(B) density of K^v_z: smallest value times (B+9) = 1.2953 (>= 1 is claimed), mass 1
+(B) measures built on H: 214 characters, max error of the second formula 1.4e-13
+
+real	0m45.296s
+user	0m46.049s
+sys	0m0.024s
