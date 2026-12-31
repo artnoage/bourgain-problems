@@ -1,0 +1,19 @@
+# The author's program sim_nls.py, in the audited version, with the initial values |u_1|^2 = linspace(33,39,32) instead of linspace(28,38.8,24), mass 40, T0 = 2.
+90,91c90,91
+<     bs=np.linspace(0.70*S,0.97*S,24)
+<     for eps in (0.08,0.04,0.02,0.01):
+---
+>     bs=np.linspace(33,39,32)
+>     for eps in (0.04,0.01):
+constant: I_0, |u|^2 [7.12899436e-23 0.00000000e+00 1.69000000e+00 0.00000000e+00
+ 5.57588115e-22] 1.69
+sum I_n, int|u|^2 13.249999917912817 13.25
+[0.0000e+00 0.0000e+00 2.0000e-04 1.4000e-03 1.0600e-01 8.8293e+00
+ 4.0255e+00 3.1600e-02 2.5350e-01 2.5000e-03 0.0000e+00 0.0000e+00
+ 0.0000e+00]
+eps 0.04 largest change 3.3192 at |u_1|^2 = 38.419  median 1.0156  ratio to sqrt(eps) 16.596  time 29.2
+eps 0.01 largest change 1.5676 at |u_1|^2 = 37.645  median 0.2345  ratio to sqrt(eps) 15.676  time 62.5
+
+real	1m31.853s
+user	6m30.007s
+sys	0m0.424s

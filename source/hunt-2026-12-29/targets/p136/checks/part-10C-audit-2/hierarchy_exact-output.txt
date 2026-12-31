@@ -1,0 +1,13 @@
+p=1: monomials 2, equal degrees in u and w: True, homogeneous degree {4} (2p+2=4), coefficient of |d^p u|^2: 1, orders in P <= 0, most factors of order p-1 in P: 4, reduction exact: True, integral of (59.1): True, 0.0s
+   J_1 density: 1*u[0, 0]w[0, 0]
+p=2: monomials 6, equal degrees in u and w: True, homogeneous degree {6} (2p+2=6), coefficient of |d^p u|^2: 1, orders in P <= 1, most factors of order p-1 in P: 2, reduction exact: True, integral of (59.1): True, 0.0s
+   J_2 density: 1*u[0, 0]w[1, 1] + 2*u[0, 0, 0]w[0, 0, 0] + 8*u[0, 1]w[0, 1] + 1*u[1, 1]w[0, 0]
+p=3: monomials 16, equal degrees in u and w: True, homogeneous degree {8} (2p+2=8), coefficient of |d^p u|^2: 1, orders in P <= 2, most factors of order p-1 in P: 2, reduction exact: True, integral of (59.1): True, 0.0s
+   J_3 density: 1*u[0, 0]w[2, 2] + -30*u[0, 0, 0]w[0, 0, 2] + -50*u[0, 0, 0]w[0, 1, 1] + 5*u[0, 0, 0, 0]w[0, 0, 0, 0] + -64*u[0, 0, 1]w[0, 0, 1] + -8*u[0, 0, 2]w[0, 0, 0] + 16*u[0, 1]w[1, 2] + -6*u[0, 1, 1]w[0, 0, 0] + 12*u[0, 2]w[0, 2] + 11*u[0, 2]w[1, 1] + -6*u[1, 2]w[0, 1] + 1*u[2, 2]w[0, 0]
+p=4: monomials 39, equal degrees in u and w: True, homogeneous degree {10} (2p+2=10), coefficient of |d^p u|^2: 1, orders in P <= 3, most factors of order p-1 in P: 2, reduction exact: True, integral of (59.1): True, 0.0s
+p=5: monomials 90, equal degrees in u and w: True, homogeneous degree {12} (2p+2=12), coefficient of |d^p u|^2: 1, orders in P <= 4, most factors of order p-1 in P: 2, reduction exact: True, integral of (59.1): True, 0.0s
+p=6: monomials 197, equal degrees in u and w: True, homogeneous degree {14} (2p+2=14), coefficient of |d^p u|^2: 1, orders in P <= 5, most factors of order p-1 in P: 2, reduction exact: True, integral of (59.1): True, 0.1s
+
+real	0m0.133s
+user	0m0.133s
+sys	0m0.000s

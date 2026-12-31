@@ -1,0 +1,18 @@
+one gap: ['8.0']
+two gaps of length 2 at the distance d
+  d = 1.0 ['9.52487', '9.52487']
+  d = 0.3 ['11.0174', '11.0174']
+  d = 0.1 ['12.14', '12.14']
+  d = 0.03 ['12.9785', '12.9785']
+  d = 0.01 ['13.4929', '13.4929']
+  d = 0.003 ['13.8899', '13.8899']
+  d = 0.001 ['14.1568', '14.1568']
+N gaps of length 1 at equal distances d
+  N = 3 d = 0.3 smallest coefficient 11.0178
+  N = 3 d = 0.05 smallest coefficient 14.7573
+  N = 5 d = 0.3 smallest coefficient 11.7052
+  N = 5 d = 0.05 smallest coefficient 17.3133
+  N = 7 d = 0.3 smallest coefficient 11.9886
+  N = 7 d = 0.05 smallest coefficient 18.4961
+random gaps and bands (lengths 3 * 10^(-3 t) and 0.05 + 3 t, t uniform in (0,1))
+  smallest coefficient in 40 examples: 8.0000051

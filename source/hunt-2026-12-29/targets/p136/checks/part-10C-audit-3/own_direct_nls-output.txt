@@ -1,0 +1,35 @@
+gaps [-1, 0, 1] I ['0.7', '1.3', '0.4'] h ['0.9', '-0.5', '0.3']
+  period defect of u            1.41e-43   edges of Delta minus branch points 6.07e-45
+  max |I_n(from Delta)-(I+sh)_n| 2.89e-44   |int|u|^2 - sum I_n| 2.87e-48
+  dH_S(h): difference 53.77357368468164024092   4 sum e_k h_k 53.77357368468164024092
+  D2H_S(h,h): second difference -0.2799087365289719021637   (60.5) -0.2799087365289719021637   rel. diff 8.26e-25
+  edge formula 16 sum_e Q p^2/(P R') -0.2799087365289719021637   minus (60.5): 1.07e-49
+  4(sum h)^2 = 1.96   D2H_S*(h,h) = -2.23990873653   rho_k ['-0.349184', '-0.651574', '-0.199242']   time 12.0
+gaps [-1, 0, 1] I ['2.1', '0.35', '3.0'] h ['0.2', '1.0', '0.6']
+  period defect of u            2.06e-46   edges of Delta minus branch points 2.46e-47
+  max |I_n(from Delta)-(I+sh)_n| 6.41e-38   |int|u|^2 - sum I_n| 6.41e-38
+  dH_S(h): difference 64.63202486958462555444   4 sum e_k h_k 64.63202486958462555444
+  D2H_S(h,h): second difference 9.175774945980867572942   (60.5) 9.175774945980867572942   rel. diff 7.23e-26
+  edge formula 16 sum_e Q p^2/(P R') 9.175774945980867572942   minus (60.5): -4.28e-50
+  4(sum h)^2 = 12.96   D2H_S*(h,h) = -3.78422505402   rho_k ['-1.05115', '-0.169949', '-1.5039']   time 11.7
+gaps [0, 1] I ['1.1', '0.8'] h ['1.0', '-1.0']
+  period defect of u            2.92e-44   edges of Delta minus branch points 4.86e-45
+  max |I_n(from Delta)-(I+sh)_n| 2.74e-44   |int|u|^2 - sum I_n| 2.15e-49
+  dH_S(h): difference -40.05097303158650850139   4 sum e_k h_k -40.05097303158650850139
+  D2H_S(h,h): second difference -3.817392004118971034886   (60.5) -3.817392004118971034886   rel. diff 2.63e-25
+  edge formula 16 sum_e Q p^2/(P R') -3.817392004118971034886   minus (60.5): 3.21e-50
+  4(sum h)^2 = 0.0   D2H_S*(h,h) = -3.81739200412   rho_k ['-0.55038', '-0.39962']   time 8.1
+gaps [0, 3] I ['0.5', '2.5'] h ['0.7', '0.4']
+  period defect of u            7.85e-45   edges of Delta minus branch points 2.49e-45
+  max |I_n(from Delta)-(I+sh)_n| 4.52e-44   |int|u|^2 - sum I_n| 2.67e-49
+  dH_S(h): difference 152.5822854129650376453   4 sum e_k h_k 152.5822854129650376453
+  D2H_S(h,h): second difference 3.507164510707959256829   (60.5) 3.507164510707959256829   rel. diff 4.12e-30
+  edge formula 16 sum_e Q p^2/(P R') 3.507164510707959256829   minus (60.5): 8.02e-51
+  4(sum h)^2 = 4.84   D2H_S*(h,h) = -1.33283548929   rho_k ['-0.249944', '-1.25006']   time 7.7
+gaps [-2, -1, 1] I ['0.9', '1.7', '0.6'] h ['-0.3', '0.8', '0.5']
+  period defect of u            1.33e-42   edges of Delta minus branch points 2.12e-44
+  max |I_n(from Delta)-(I+sh)_n| 2.44e-43   |int|u|^2 - sum I_n| 1.04e-43
+  dH_S(h): difference 13.85235645195761972321   4 sum e_k h_k 13.85235645195761972321
+  D2H_S(h,h): second difference 2.028328715524183711172   (60.5) 2.028328715524183711172   rel. diff 8.42e-27
+  edge formula 16 sum_e Q p^2/(P R') 2.028328715524183711172   minus (60.5): 8.77e-49
+  4(sum h)^2 = 4.0   D2H_S*(h,h) = -1.97167128448   rho_k ['-0.448366', '-0.851776', '-0.299858']   time 12.0

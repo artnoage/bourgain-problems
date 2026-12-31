@@ -1,0 +1,10 @@
+constant: I_0, |u|^2 [7.12899436e-23 0.00000000e+00 1.69000000e+00 0.00000000e+00
+ 5.57588115e-22] 1.69
+sum I_n, int|u|^2 13.249999917912817 13.25
+[0.0000e+00 0.0000e+00 2.0000e-04 1.4000e-03 1.0600e-01 8.8293e+00
+ 4.0255e+00 3.1600e-02 2.5350e-01 2.5000e-03 0.0000e+00 0.0000e+00
+ 0.0000e+00]
+eps 0.08 largest change 4.5329 at |u_1|^2 = 38.8  median 1.1171  ratio to sqrt(eps) 16.026  time 18.1
+eps 0.04 largest change 3.2518 at |u_1|^2 = 38.33  median 0.5774  ratio to sqrt(eps) 16.259  time 22.5
+eps 0.02 largest change 2.1074 at |u_1|^2 = 37.861  median 0.2647  ratio to sqrt(eps) 14.902  time 32.1
+eps 0.01 largest change 1.056 at |u_1|^2 = 36.452  median 0.129  ratio to sqrt(eps) 10.56  time 50.7

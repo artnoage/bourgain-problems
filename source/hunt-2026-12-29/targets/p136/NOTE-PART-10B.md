@@ -433,7 +433,7 @@ The term with $`w_x`$ is $`\partial_x\nabla`$ of $`3c\|w\|_0^2=12\pi c\sum nI_n(
 1. *Rates.* We have no estimate for $`o(1)`$ and for $`T(\varepsilon)`$. For local perturbations it is open whether the actions stay almost constant, uniformly for data in a ball of $`H^p`$, for times $`\varepsilon^{-1-b}`$ or longer, and whether there is a diffusion as in Problem 7.6 of [K]. For general perturbations (Theorem 20) there is no lower bound for $`T(\varepsilon)`$ which holds for all $`F`$ of class $`C^1`$ on $`H^1`$ (Remark 3 in 55.1). For analytic $`F`$ we do not have one either; for KdV and the functional $`F`$ of Theorem 16, which is analytic, $`T(\varepsilon)`$ is at most a power of $`\log\frac1\varepsilon`$ for small $`\varepsilon`$ (55.3).
 2. *The norm.* The data are bounded in $`H^p`$ and the changes are small in $`H^{p-1}`$. By the sources (Z1) is true for all real $`m\ge0`$. With this, the proof in 57.2 shows that the changes are small in $`H^{p'}`$ for every real $`p'<p`$. We do not say that they are small in $`H^p`$.
 3. $`p\ge3`$ is used in (57.7), where $`u_x`$ must be bounded by $`\|u\|_{p-1}`$, and for the continuity of $`g`$ for general $`F`$.
-4. *Other equations*, for example the cubic NLS equation, are not treated.
+4. *Other equations* are not treated here. For the defocusing cubic NLS equation see Part 10C (`NOTE-PART-10C.md`).
 
 ### 58.2 Claims
 

@@ -1,0 +1,27 @@
+gaps n = [0, 1, 2]  actions = ['4.0', '7.5', '0.002']
+  branch points ['-2.76973919007', '0.751559552518', '1.16299815938', '6.26058166013', '7.56284412061', '7.63867773072']
+  coefficient of 1/lam in w' (must be 0): -1.4e-45
+  sum I + 2 c1 = -6.19e-42    4 sum J_3 + 8 c3 = 4.3e-42
+  H_S = 476.59916886356200055   sum (2 pi n)^2 I + 2 (sum I)^2 - sum I^2 = 488.745963374
+  mu ['-0.7980973567', '3.500947733', '7.60061064']  rho ['-1.94238', '-3.80772', '-0.000901509']
+  h = ['1.0', '0.0', '0.0']
+     leading coefficient of p + (sum h)/2 = 4.38e-47
+     dH/ds by differences  34.18262494825043661691    4 sum e_k h_k = 34.18262494825043661691   diff -1.44e-32
+     d2H/ds2 by differences 1.66121816932175129   right side of (60.5) = 1.66121816932175129   diff 9.15e-25
+  h = ['0.0', '1.0', '0.0']
+     leading coefficient of p + (sum h)/2 = -8.76e-47
+     dH/ds by differences  68.15092332248254358831    4 sum e_k h_k = 68.15092332248254358831   diff -4.73e-32
+     d2H/ds2 by differences 1.85133933024778143   right side of (60.5) = 1.85133933024778143   diff -1.48e-25
+  h = ['0.0', '0.0', '1.0']
+     leading coefficient of p + (sum h)/2 = 0.0
+     dH/ds by differences  201.1180191332510324932    4 sum e_k h_k = 201.1180191332510324932   diff -3.14e-32
+     d2H/ds2 by differences 1.33783760847438548   right side of (60.5) = 1.33783760847438548   diff 1.74e-25
+  h = ['1.0', '-1.0', '0.3']
+     leading coefficient of p + (sum h)/2 = 1.31e-46
+     dH/ds by differences  26.36710736574320277655    4 sum e_k h_k = 26.36710736574320277655   diff -1.09e-32
+     d2H/ds2 by differences -2.83141394481145442   right side of (60.5) = -2.83141394481145442   diff 1.31e-24
+  h = ['-0.2', '0.5', '-1.0']
+     leading coefficient of p + (sum h)/2 = -4.38e-47
+     dH/ds by differences  -173.8790824616598480224    4 sum e_k h_k = -173.8790824616598480224   diff 2.51e-32
+     d2H/ds2 by differences -0.714574472820773361   right side of (60.5) = -0.714574472820773361   diff 4.14e-25
+  time 29.5 s

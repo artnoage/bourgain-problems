@@ -1,0 +1,6 @@
+p = 2  largest ratio by size of |u|_p (2^b <= 1+|u|_p < 2^(b+1)): {1: np.float64(1019.52), 2: np.float64(13792.62), 4: np.float64(2631.04), 8: np.float64(1243.06), 16: np.float64(370.57), 32: np.float64(802.8), 64: np.float64(0.43)}
+p = 3  largest ratio by size of |u|_p (2^b <= 1+|u|_p < 2^(b+1)): {1: np.float64(44268.35), 2: np.float64(180373.33), 4: np.float64(186326.84), 8: np.float64(88078.62), 16: np.float64(20966.41), 32: np.float64(18205.78), 64: np.float64(405.73)}
+
+real	0m1.229s
+user	0m1.333s
+sys	0m0.012s

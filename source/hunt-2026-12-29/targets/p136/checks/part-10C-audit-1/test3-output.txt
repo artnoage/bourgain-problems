@@ -1,0 +1,26 @@
+gaps of length 1/(1+|n|), centred at pi n
+m=1                          N=  3  smallest gap 0.5       largest gap 1.0       smallest band 2.39     eig(M): min 1.9752    max 2.0685     min |rho|/gamma^2 0.1258    max row sum 0.5096   max column sum 0.5
+m=2                          N=  5  smallest gap 0.333     largest gap 1.0       smallest band 2.39     eig(M): min 1.9773    max 2.0746     min |rho|/gamma^2 0.1259    max row sum 0.5124   max column sum 0.5
+m=4                          N=  9  smallest gap 0.2       largest gap 1.0       smallest band 2.39     eig(M): min 1.9777    max 2.0759     min |rho|/gamma^2 0.1253    max row sum 0.5145   max column sum 0.5
+m=8                          N= 17  smallest gap 0.111     largest gap 1.0       smallest band 2.39     eig(M): min 1.9778    max 2.0761     min |rho|/gamma^2 0.1251    max row sum 0.5158   max column sum 0.5
+m=12                         N= 25  smallest gap 0.0769    largest gap 1.0       smallest band 2.39     eig(M): min 1.9778    max 2.0761     min |rho|/gamma^2 0.125     max row sum 0.5163   max column sum 0.5
+gaps of length 2.4/(1+|n|)^0.6, centred at pi n
+m=1                          N=  3  smallest gap 1.58      largest gap 2.4       smallest band 1.15     eig(M): min 1.8259    max 2.5482     min |rho|/gamma^2 0.1363    max row sum 0.5458   max column sum 0.5
+m=2                          N=  5  smallest gap 1.24      largest gap 2.4       smallest band 1.15     eig(M): min 1.8519    max 2.648      min |rho|/gamma^2 0.1329    max row sum 0.5602   max column sum 0.5
+m=4                          N=  9  smallest gap 0.914     largest gap 2.4       smallest band 1.15     eig(M): min 1.8619    max 2.6802     min |rho|/gamma^2 0.129     max row sum 0.5718   max column sum 0.5
+m=8                          N= 17  smallest gap 0.642     largest gap 2.4       smallest band 1.15     eig(M): min 1.8649    max 2.6865     min |rho|/gamma^2 0.1267    max row sum 0.5793   max column sum 0.5
+m=12                         N= 25  smallest gap 0.515     largest gap 2.4       smallest band 1.15     eig(M): min 1.8655    max 2.6875     min |rho|/gamma^2 0.126     max row sum 0.5822   max column sum 0.5
+random centres and lengths, some of them tiny
+seed 0                       N= 13  smallest gap 2.76e-6   largest gap 0.0407    smallest band 2.79     eig(M): min 2.0       max 2.0001     min |rho|/gamma^2 0.125     max row sum 0.5      max column sum 0.5
+seed 1                       N= 13  smallest gap 1.58e-6   largest gap 0.536     smallest band 2.54     eig(M): min 1.9926    max 2.0144     min |rho|/gamma^2 0.125     max row sum 0.5049   max column sum 0.5
+seed 2                       N= 13  smallest gap 1.14e-6   largest gap 0.464     smallest band 2.47     eig(M): min 1.9942    max 2.0112     min |rho|/gamma^2 0.125     max row sum 0.5038   max column sum 0.5
+seed 3                       N= 13  smallest gap 1.4e-6    largest gap 0.726     smallest band 2.4      eig(M): min 1.9852    max 2.0298     min |rho|/gamma^2 0.125     max row sum 0.5099   max column sum 0.5
+seed 4                       N= 13  smallest gap 2.7e-6    largest gap 0.304     smallest band 2.68     eig(M): min 1.9978    max 2.0043     min |rho|/gamma^2 0.125     max row sum 0.5015   max column sum 0.5
+seed 5                       N= 13  smallest gap 2.26e-6   largest gap 0.863     smallest band 2.5      eig(M): min 1.9805    max 2.0395     min |rho|/gamma^2 0.125     max row sum 0.5136   max column sum 0.5
+two equal gaps of length 2, distance d -> 0 (C_0 -> infinity)
+d=1.0                        N=  2  smallest gap 2.0       largest gap 2.0       smallest band 1.0      eig(M): min 1.8544    max 2.3812     min |rho|/gamma^2 0.1341    max row sum 0.5      max column sum 0.5
+d=0.3                        N=  2  smallest gap 2.0       largest gap 2.0       smallest band 0.3      eig(M): min 1.6626    max 2.7543     min |rho|/gamma^2 0.1465    max row sum 0.5      max column sum 0.5
+d=0.1                        N=  2  smallest gap 2.0       largest gap 2.0       smallest band 0.1      eig(M): min 1.4662    max 3.035      min |rho|/gamma^2 0.1597    max row sum 0.5      max column sum 0.5
+d=0.03                       N=  2  smallest gap 2.0       largest gap 2.0       smallest band 0.03     eig(M): min 1.2732    max 3.2446     min |rho|/gamma^2 0.173     max row sum 0.5      max column sum 0.5
+d=0.01                       N=  2  smallest gap 2.0       largest gap 2.0       smallest band 0.01     eig(M): min 1.1277    max 3.3732     min |rho|/gamma^2 0.1832    max row sum 0.5      max column sum 0.5
+d=0.003                      N=  2  smallest gap 2.0       largest gap 2.0       smallest band 0.003    eig(M): min 0.99831   max 3.4725     min |rho|/gamma^2 0.192     max row sum 0.5      max column sum 0.5
