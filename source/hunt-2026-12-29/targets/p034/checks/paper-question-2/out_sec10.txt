@@ -1,0 +1,10 @@
+Lemma 10.3: random mean-zero functions, largest quotient 1.5230 (bound pi = 3.1416)
+   M = 4, n = 10: quotient 2.54558
+   M = 8, n = 100: quotient 3.03085
+   M = 64, n = 10000: quotient 3.14002
+   M = 1000, n = 1000000: quotient 3.14158
+Lemma 10.2: 20 cases, primal and dual value agree up to the polygon error, largest relative gap 2.40e-14, failures 0
+
+real	0m0.676s
+user	0m0.515s
+sys	0m0.177s

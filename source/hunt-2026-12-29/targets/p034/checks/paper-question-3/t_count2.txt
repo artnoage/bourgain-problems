@@ -1,0 +1,29 @@
+two sets: max over signs of r/d^k
+Z d=5 path ov=1 r2=0.32 | pathp ov=2 r2=0.64 | tr ov=5 r2=1.60 | ntr ov=5 r2=1.60 | half ov=2 r2=0.32 | fresh ov=1 r2=0.16
+Z d=8 path ov=1 r2=0.22 | pathp ov=2 r2=0.44 | tr ov=8 r2=1.75 | ntr ov=8 r2=1.75 | half ov=4 r2=0.38 | fresh ov=1 r2=0.06
+Z d=11 path ov=1 r2=0.17 | pathp ov=2 r2=0.33 | tr ov=11 r2=1.82 | ntr ov=11 r2=1.82 | half ov=5 r2=0.33 | fresh ov=1 r2=0.03
+Z_2^17 d=5 path ov=2 r2=0.80 | pathp ov=2 r2=0.80 | tr ov=5 r2=1.60 | ntr ov=5 r2=1.60 | half ov=2 r2=0.32 | fresh ov=1 r2=0.16
+Z_2^26 d=8 path ov=2 r2=0.56 | pathp ov=2 r2=0.56 | tr ov=8 r2=1.75 | ntr ov=8 r2=1.75 | half ov=4 r2=0.38 | fresh ov=1 r2=0.06
+Z_2^35 d=11 path ov=2 r2=0.40 | pathp ov=2 r2=0.40 | tr ov=11 r2=1.82 | ntr ov=11 r2=1.82 | half ov=5 r2=0.33 | fresh ov=1 r2=0.03
+Z_3^17 d=5 path ov=1 r2=0.32 | pathp ov=2 r2=0.64 | tr ov=5 r2=1.60 | ntr ov=5 r2=1.60 | half ov=2 r2=0.32 | fresh ov=1 r2=0.16
+Z_3^26 d=8 path ov=1 r2=0.22 | pathp ov=2 r2=0.44 | tr ov=8 r2=1.75 | ntr ov=8 r2=1.75 | half ov=4 r2=0.38 | fresh ov=1 r2=0.06
+Z_3^35 d=11 path ov=1 r2=0.17 | pathp ov=2 r2=0.33 | tr ov=11 r2=1.82 | ntr ov=11 r2=1.82 | half ov=5 r2=0.33 | fresh ov=1 r2=0.03
+Z_4^17 d=5 path ov=1 r2=0.32 | pathp ov=2 r2=0.64 | tr ov=5 r2=1.60 | ntr ov=5 r2=1.60 | half ov=2 r2=0.32 | fresh ov=1 r2=0.16
+Z_4^26 d=8 path ov=1 r2=0.22 | pathp ov=2 r2=0.44 | tr ov=8 r2=1.75 | ntr ov=8 r2=1.75 | half ov=4 r2=0.38 | fresh ov=1 r2=0.06
+Z_4^35 d=11 path ov=1 r2=0.17 | pathp ov=2 r2=0.33 | tr ov=11 r2=1.82 | ntr ov=11 r2=1.82 | half ov=5 r2=0.33 | fresh ov=1 r2=0.03
+Z_5^17 d=5 path ov=1 r2=0.32 | pathp ov=2 r2=0.64 | tr ov=5 r2=1.60 | ntr ov=5 r2=1.60 | half ov=2 r2=0.32 | fresh ov=1 r2=0.16
+Z_5^26 d=8 path ov=1 r2=0.22 | pathp ov=2 r2=0.44 | tr ov=8 r2=1.75 | ntr ov=8 r2=1.75 | half ov=4 r2=0.38 | fresh ov=1 r2=0.06
+Z_5^35 d=11 path ov=1 r2=0.17 | pathp ov=2 r2=0.33 | tr ov=11 r2=1.82 | ntr ov=11 r2=1.82 | half ov=5 r2=0.33 | fresh ov=1 r2=0.03
+three sets, slots 1+1+1 (d^1.5), 2+1+1 (d^2)
+Z d=6 ov=1: 1+1+1: 0.408   2+1+1: 0.278
+Z d=9 ov=1: 1+1+1: 0.333   2+1+1: 0.198
+Z d=12 ov=1: 1+1+1: 0.289   2+1+1: 0.153
+Z_2^20 d=6 ov=1: 1+1+1: 0.408   2+1+1: 0.278
+Z_2^29 d=9 ov=1: 1+1+1: 0.333   2+1+1: 0.198
+Z_2^38 d=12 ov=1: 1+1+1: 0.289   2+1+1: 0.153
+Z_3^20 d=6 ov=1: 1+1+1: 0.408   2+1+1: 0.278
+Z_3^29 d=9 ov=1: 1+1+1: 0.333   2+1+1: 0.198
+Z_3^38 d=12 ov=1: 1+1+1: 0.289   2+1+1: 0.153
+Z_4^20 d=6 ov=1: 1+1+1: 0.408   2+1+1: 0.278
+Z_4^29 d=9 ov=1: 1+1+1: 0.333   2+1+1: 0.198
+Z_4^38 d=12 ov=1: 1+1+1: 0.289   2+1+1: 0.153

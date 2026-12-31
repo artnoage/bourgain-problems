@@ -1,0 +1,37 @@
+1. every j is outside of the inner parts for exactly 2r shifts; size of the inner part
+   r=1  L=3  exactly 2r: True  inner size 1
+   r=2  L=9  exactly 2r: True  inner size 5
+   r=3  L=19  exactly 2r: True  inner size 13
+   r=4  L=33  exactly 2r: True  inner size 25
+   r=5  L=51  exactly 2r: True  inner size 41
+   r=6  L=73  exactly 2r: True  inner size 61
+   r=7  L=99  exactly 2r: True  inner size 85
+2. coverage: every J with |J|<=r has a good shift
+   r=1  J in {0..40}: number of J, ok, bad J: (41, True, None)
+   r=2  J in {0..60}: number of J, ok, bad J: (1891, True, None)
+   r=3  J in {0..80}: number of J, ok, bad J: (88641, True, None)
+   r=4  J in {0..45}: number of J, ok, bad J: (179446, True, None)
+3. gaps against lower blocks (exact), smallest ratio gap/lower over all u, m
+   r=1 q=2: (3.500106814783166, 2, 4)
+   r=1 q=3: (13.000000905992415, 2, 4)
+   r=1 q=4: (31.50000002933666, 2, 4)
+   r=1 q=5: (62.00000000203162, 2, 4)
+   r=1 q=10: (499.5000000000005, 2, 4)
+   r=2 q=2: (7.984375000116188, 3, 3)
+   r=2 q=3: (60.74691358024691, 3, 3)
+   r=2 q=4: (255.9990234375, 0, 3)
+   r=2 q=5: (781.2496, 0, 3)
+   r=2 q=7: (4201.749895876718, 0, 3)
+   r=3 q=2: (21.333292643306777, 4, 1)
+   r=3 q=3: (364.49999968638724, 4, 1)
+4. complete enumeration of all sums over blocks (number of sums, all different)
+   r=1 q=2 blocks -1..4: 1215
+   r=1 q=3 blocks -1..4: 1215
+   r=2 q=2 blocks -1..1: 205335
+   r=2 q=3 blocks -1..1: 508429
+5. numbers a in D_r(q): fixed representation, shift, decomposition
+   q=2 r=1 positions<=30: 63 numbers ok
+   q=2 r=2 positions<=20: 807 numbers ok
+   q=3 r=2 positions<=20: 885 numbers ok
+   q=2 r=3 positions<=12: 1703 numbers ok
+   q=5 r=2 positions<=15: 545 numbers ok

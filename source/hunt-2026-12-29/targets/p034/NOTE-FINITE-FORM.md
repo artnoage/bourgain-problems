@@ -2,6 +2,8 @@
 
 *Added on 30 December 2026: for all groups of bounded exponent, in particular for the dual of the Cantor group, the question of Pigno and Saeki has the answer yes, see `NOTE-BOUNDED-EXPONENT.md`. What this note says about open cases in these groups is the state before that result. For other groups, in particular for the integers, the question stays open.*
 
+*Added on 31 December 2026: the paper [`papers/p034-pigno-saeki-question-groups-of-bounded-exponent.pdf`](../../../../papers/p034-pigno-saeki-question-groups-of-bounded-exponent.pdf) contains Theorem A of this note with a complete proof (Sections 2 and 10 there), but not Theorem B. Four AI agents audited the paper (`AUDIT-PAPER-QUESTION-OF-PIGNO-AND-SAEKI-1.md` to `-4.md`). It is not refereed, and no human has checked it.*
+
 # The condition A(Λ) = B₀(Λ) and Sidon sets: an exact finite form of the problem of Pigno and Saeki, and two-level structures in the Cantor group
 
 Problem P034 (L. Pigno and S. Saeki; J. Bourgain 1984 and 1985). This is the third note on this problem in this collection. The first two are `NOTE-SETS-WITH-PROPERTY-S.md` and `NOTE-TILDE-PROBLEM.md`.
@@ -102,7 +104,7 @@ For finite $`F\subset\Gamma`$ and $`\varphi:F\toℂ`$ let $`\|\varphi\|_{A(F)}=\
 
 *Proof.* $`\|\cdot\|_{A(F)}`$ is a norm on $`ℂ^F`$: it is finite, since $`f=\sum_F\varphi(\gamma)\gamma`$ is admissible, and $`|\varphi(\gamma)|\le\|\varphi\|_{A(F)}`$. Its open unit ball is $`\{\hat f|_F:\|f\|_1<1\}`$. The linear functional $`\varphi\mapsto\sum_Fa_\gamma\varphi(\gamma)`$ has on this ball the supremum $`\sup_{\|f\|_1<1}|\int p(-x)f(x)dx|=\|p\|_\infty`$, $`p=\sum_Fa_\gamma\gamma`$. The first formula is therefore the Hahn–Banach theorem in $`ℂ^F`$. The second statement is clear. $`\square`$
 
-**Lemma 3.3.** Let $`p_m\in C(G_m)`$ ($`m\in I`$, $`I`$ finite) with $`\int p_m=0`$. Then $`\sum_{m\in I}\|p_m\|_\infty\le\pi\,\bigl\|\sum_{m\in I}p_m(x_m)\bigr\|_{C(\prod_{m\in I}G_m)}`$.
+**Lemma 3.3.** Let $`p_m\in C(G_m)`$ ($`m\in I`$, $`I`$ finite) with $`\int p_m=0`$. Then $`\sum_{m\in I}\|p_m\|_\infty\le\pi\,\bigl\|\sum_{m\in I}p_m(x_m)\bigr\|_{C(\prod_{m\in I}G_m)}`$. (*Added on 31 December 2026:* this inequality is known. It is Lemma 12.2.2, p. 370, in the book of Graham and McGehee, [4] in Section 7, quoted from [5].)
 
 *Proof.* Let $`p_m`$ take the value $`\|p_m\|_\infty e^{i\alpha_m}`$. For real $`\theta`$ the maximum of $`\mathrm{Re}(e^{-i\theta}p_m)`$ is at least $`\|p_m\|_\infty\cos(\alpha_m-\theta)`$, and it is at least $`0`$ because the mean is $`0`$. The coordinates $`x_m`$ can be chosen independently of each other, hence $`\|\sum p_m(x_m)\|_\infty\ge\sum_m\|p_m\|_\infty\max(0,\cos(\alpha_m-\theta))`$. The mean of $`\max(0,\cos)`$ is $`1/\pi`$; average over $`\theta`$. $`\square`$
 

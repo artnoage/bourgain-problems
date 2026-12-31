@@ -1,0 +1,14 @@
+(1) Lemma 6.2: max over |I0|<=2 and small n of 2^-|I0| |int|, times sqrt k; min_j int min(|S|,|S|^2)
+k= 2  max coefficient 0.2896  (x sqrt k: 0.410)   min_j int min = 0.818 (needed >=1/4)
+k= 3  max coefficient 0.2304  (x sqrt k: 0.399)   min_j int min = 0.792 (needed >=1/4)
+k= 4  max coefficient 0.1991  (x sqrt k: 0.398)   min_j int min = 0.791 (needed >=1/4)
+k= 6  max coefficient 0.1610  (x sqrt k: 0.394)   min_j int min = 0.784 (needed >=1/4)
+k= 8  max coefficient 0.1395  (x sqrt k: 0.395)   min_j int min = 0.781 (needed >=1/4)
+k=12  max coefficient 0.1141  (x sqrt k: 0.395)   min_j int min = 0.777 (needed >=1/4)
+k=16  max coefficient 0.0986  (x sqrt k: 0.395)   min_j int min = 0.774 (needed >=1/4)
+k=24  max coefficient 0.0812  (x sqrt k: 0.398)   min_j int min = 0.774 (needed >=1/4)
+(2) Section 7.4
+F_2^12, 2gamma=0                   d=5 |I|=2: min Pi=0.251, int Pi in [1.000000,1.000000], mean int p Pi=0.84251, formula 0.84251 (>= 0.27951), max coeff 0.188
+Z_4^2 x F_2^8, 2gamma in Gamma_1   d=4 |I|=2: min Pi=0.259, int Pi in [1.000000,1.000000], mean int p Pi=0.78711, formula 0.78711 (>= 0.25000), max coeff 0.113
+Z_3^8                              d=3 |I|=2: min Pi=0.250, int Pi in [1.000000,1.000000], mean int p Pi=0.68109, formula 0.68109 (>= 0.21651), max coeff 0.115
+Z_8 x F_2^9, one index             d=8 |I|=1: min Pi=0.500, int Pi in [1.000000,1.000000], mean int p Pi=0.52407, formula 0.52407 (>= 0.17678), max coeff 0.069

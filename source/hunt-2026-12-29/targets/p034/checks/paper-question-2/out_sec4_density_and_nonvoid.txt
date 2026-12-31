@@ -1,0 +1,21 @@
+(1) hypotheses of Theorem 3 for unions of independent cosets
+   N  Omega   k          m            K        1/rho     s0/rho   (1.1)
+   2     1   14   1000000000     23637.12      5678.94     128.02   True K >= 1/rho: True
+   3     1   10   1000000000     53748.72     17956.41     255.38   True K >= 1/rho: True
+   4     2    9   1000000000    189096.92     90926.77     512.42   True K >= 1/rho: True
+   6     2    7   1000000000    156235.26    117521.80     512.42   True K >= 1/rho: True
+   8     3    7   1000000000   1008516.92    307286.20     769.65   True K >= 1/rho: True
+   9     2    6   1000000000    241869.22    144122.38     512.44   True K >= 1/rho: True
+  12     3    6   1000000000   1201648.35    367222.35     769.69   True K >= 1/rho: True
+
+(2) all hypotheses except (1.1), N = 2, M = 178 n
+    n     K            F_A(s0)/l     s0/2      1/rho      |A cap V0|/(K log|V0|)   largest m possible for c = 1e-6
+   20  4.2400e+02   0.01688     0.01127      59.24     178.39    cK small, conclusion trivial  K >= 1/rho: True
+   40  2.2154e+08   0.01696     0.01127      58.98     179.00    m <=   33.2, but log|V| >=     4.7  K >= 1/rho: True
+   80  1.2180e+20   0.01696     0.01127      58.98     179.00    m <=   34.2, but log|V| >=    31.7  K >= 1/rho: True
+  160  7.3621e+43   0.01696     0.01127      58.98     179.00    m <=   35.2, but log|V| >=    86.5  K >= 1/rho: True
+  320  5.3798e+91   0.01696     0.01127      58.98     179.00    m <=   36.2, but log|V| >=   196.7  K >= 1/rho: True
+  640  5.7456e+187   0.01696     0.01127      58.98     179.00    m <=   37.2, but log|V| >=   417.8  K >= 1/rho: True
+
+(3) N = 2, k = 60, m = 10^30: constants of (4.9)
+    1/rho = 5678.49, 1/c = 2.826e+15, K = 1.66331e+18, K > 1/c: True

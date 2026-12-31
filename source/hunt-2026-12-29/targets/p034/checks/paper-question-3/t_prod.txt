@@ -1,0 +1,43 @@
+1.
+  q=2 d=2: mean int S phi = 0.303265 (= 0.303265), sup|phi| = 0.4289
+  q=2 d=3: mean int S phi = 0.303265 (= 0.303265), sup|phi| = 0.4669
+  q=2 d=4: mean int S phi = 0.303265 (= 0.303265), sup|phi| = 0.4549
+  q=2 d=5: mean int S phi = 0.303265 (= 0.303265), sup|phi| = 0.4557
+  q=2 d=6: mean int S phi = 0.303265 (= 0.303265), sup|phi| = 0.4815
+  q=3 d=2: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4289
+  q=3 d=3: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4669
+  q=3 d=4: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4549
+  q=3 d=5: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4557
+  q=3 d=6: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4815
+  q=4 d=2: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4289
+  q=4 d=3: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4669
+  q=4 d=4: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4549
+  q=4 d=5: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4557
+  q=4 d=6: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4815
+  q=5 d=2: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4289
+  q=5 d=3: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4669
+  q=5 d=4: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4549
+  q=5 d=5: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4557
+  q=5 d=6: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4815
+  q=6 d=2: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4289
+  q=6 d=3: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4669
+  q=6 d=4: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4549
+  q=6 d=5: mean int S phi = 0.151633 (= 0.151633), sup|phi| = 0.4557
+2. two sets of d independent elements of F_2^n, overlap r (after no translation), random signs
+  d=4 overlap 0: max_u |int u phi_1 phi_2| = 0.0230
+  d=4 overlap 1: max_u |int u phi_1 phi_2| = 0.0230
+  d=4 overlap 2: max_u |int u phi_1 phi_2| = 0.0287
+  d=4 overlap 4: max_u |int u phi_1 phi_2| = 0.0719
+  d=8 overlap 0: max_u |int u phi_1 phi_2| = 0.0115
+  d=8 overlap 1: max_u |int u phi_1 phi_2| = 0.0115
+  d=8 overlap 4: max_u |int u phi_1 phi_2| = 0.0467
+  d=8 overlap 8: max_u |int u phi_1 phi_2| = 0.0466
+  d=9 overlap 0: max_u |int u phi_1 phi_2| = 0.0102
+  d=9 overlap 1: max_u |int u phi_1 phi_2| = 0.0102
+  d=9 overlap 4: max_u |int u phi_1 phi_2| = 0.0202
+  d=9 overlap 9: max_u |int u phi_1 phi_2| = 0.0273
+3. N^t for three letters
+  q=2 d=4 letters of order (2, 2, 2) modulo Gamma_1: min N = 0.258, int N = 1.000000, largest coefficient 0.1391 <= 0.1516
+  q=3 d=3 letters of order (2, 3, 7) modulo Gamma_1: min N = 0.310, int N = 1.000000, largest coefficient 0.0724 <= 0.0875
+  q=4 d=3 letters of order (2, 2, 4) modulo Gamma_1: min N = 0.244, int N = 1.000000, largest coefficient 0.0874 <= 0.0875
+  q=5 d=2 letters of order (2, 7, 7) modulo Gamma_1: min N = 0.246, int N = 1.000000, largest coefficient 0.1004 <= 0.1072

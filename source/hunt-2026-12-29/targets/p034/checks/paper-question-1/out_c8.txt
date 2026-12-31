@@ -1,0 +1,10 @@
+(i),(ii): 660 tests, min of sum_E |c| D logN / sum_A |c| = 1.0000 (>= 1), min of mean norm / (sum_E|c|/2) = 1.623 (>= 1)
+(iii): 1849 pairs (A, U), violations of (1.1): 0
+(iv): (2.5) max violation 1.4551915228366852e-11 0.0
+      (2.7) min of min(s,s^2) - s^2 + s^4/4 : 0.0
+      (1+f)log(1+f) - f - f^2/2 - |f|^3, max: 0.0
+      (2.6) n = 1 max of P(|S| >= s) / (4 exp(-s^2/2n)) = 0.4053
+      (2.6) n = 2 max of P(|S| >= s) / (4 exp(-s^2/2n)) = 0.25
+      (2.6) n = 5 max of P(|S| >= s) / (4 exp(-s^2/2n)) = 0.25
+      (2.6) n = 20 max of P(|S| >= s) / (4 exp(-s^2/2n)) = 0.25
+(v): min of k_n^(gamma) - (2 - |H_(n+1)|/|H_n|) = -1.11e-16 (>= 0)

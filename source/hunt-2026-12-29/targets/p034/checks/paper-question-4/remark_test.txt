@@ -1,0 +1,4 @@
+R = [1, 1, 1, 1, 1, 1] Pruefer: ['1/4', '1/16', '1/64', '1/256', '1/1024', '1/4096'] 729 | direct sum: [3, 5, 7, 11, 13, 17] 729
+R = [3, 5, 7, 2] Pruefer: ['1/8', '1/128', '1/2048', '1/16384'] 5775 | direct sum: [7, 11, 17, 19] 5775
+R = [10, 4, 9] Pruefer: ['1/32', '1/512', '1/16384'] 3591 | direct sum: [23, 29, 31] 3591
+finding 1: the weak reading of the hypothesis holds for 200 random sets (and trivially for all sets)

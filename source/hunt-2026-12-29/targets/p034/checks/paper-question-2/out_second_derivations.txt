@@ -1,0 +1,8 @@
+(A) identity E[g 1] = -((K-u) P)' : 32 polynomials, failures: 0
+(B) backward induction for Lemma 4.1: 96 cases (exact), failures: 0
+(C) k = 14, m = 1000000: K = 23636.785, F_A(s0)/l = 0.000162106, 1/rho = 6168.81; K >= 1/rho: True
+    (1.1) for U = V' + span of j elements gamma_i (dim V' = i): True  log|V|/m = 9.704e-6  |A cap (gamma_i+V)|/K = 0.693157
+
+real	0m1.439s
+user	0m1.399s
+sys	0m0.040s

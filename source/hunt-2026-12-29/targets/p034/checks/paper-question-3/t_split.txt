@@ -1,0 +1,39 @@
+two halves d=24 k=2 |T|/d^k=0.500
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 144 of 144, N*={}, translate with {1: 12} elements (sign:number)
+two thirds, rest fresh d=24 k=2 |T|/d^k=0.222
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 64 of 64, N*={}, translate with {1: 8} elements (sign:number)
+half path + half translate d=24 k=2 |T|/d^k=0.229
+   J=2, final classes 2 (large: 1), histories ['', 'y']
+   density of T in P: 0.91, good tuples 110 of 110, N*={}, translate with {1: 11} elements (sign:number)
+two halves d=60 k=2 |T|/d^k=0.500
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 900 of 900, N*={}, translate with {1: 30} elements (sign:number)
+two thirds, rest fresh d=60 k=2 |T|/d^k=0.222
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 400 of 400, N*={}, translate with {1: 20} elements (sign:number)
+half path + half translate d=60 k=2 |T|/d^k=0.242
+   J=1, final classes 1 (large: 1), histories ['y']
+   density of T in P: 0.97, good tuples 812 of 812, N*={}, translate with {1: 29} elements (sign:number)
+two halves d=90 k=2 |T|/d^k=0.500
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 2025 of 2025, N*={}, translate with {1: 45} elements (sign:number)
+two thirds, rest fresh d=90 k=2 |T|/d^k=0.222
+   J=2, final classes 2 (large: 2), histories ['y']
+   density of T in P: 1.00, good tuples 900 of 900, N*={}, translate with {1: 30} elements (sign:number)
+half path + half translate d=90 k=2 |T|/d^k=0.244
+   J=1, final classes 1 (large: 1), histories ['y']
+   density of T in P: 0.98, good tuples 1892 of 1892, N*={}, translate with {1: 44} elements (sign:number)
+two translates, k=3 d=24 k=3 |T|/d^k=0.344
+   J=3, final classes 3 (large: 2), histories ['', 'yy']
+   density of T in P: 0.91, good tuples 1320 of 1320, N*={}, translate with {1: 11} elements (sign:number)
+translate + path, k=3 d=24 k=3 |T|/d^k=0.095
+   J=2, final classes 2 (large: 1), histories ['', 'yy']
+   density of T in P: 0.72, good tuples 720 of 720, N*={}, translate with {1: 10} elements (sign:number)
+two translates, k=3 d=40 k=3 |T|/d^k=0.356
+   J=2, final classes 2 (large: 2), histories ['yy']
+   density of T in P: 0.95, good tuples 6840 of 6840, N*={}, translate with {1: 19} elements (sign:number)
+translate + path, k=3 d=40 k=3 |T|/d^k=0.107
+   J=2, final classes 2 (large: 1), histories ['', 'yy']
+   density of T in P: 0.84, good tuples 4896 of 4896, N*={}, translate with {1: 18} elements (sign:number)

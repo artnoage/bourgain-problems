@@ -1,0 +1,8 @@
+cD has 225 elements; phi_1 and phi_2 are injective on it; b = 5
+1. kernel of T2 V1: min real part -3.331e-15, max |imag| 1.1e-13, mean over G' in [1.000000, 1.000000]
+2. max |tau^ sigma^ - 1| on cD: 2.91e-12 ; bound for |tau|: 1235585.0
+3. ratios |q|/|p| in [0.730, 1.434], allowed [1/|tau|, |tau|], violations: 0
+4. transfer of test values, delta = 0.15
+   G' -> G: 0.8858 <= 7226.0634 : True ;  G -> G': 0.8858 <= 7226.0634 : True
+   G' -> G: 1.3428 <= 15785.0122 : True ;  G -> G': 1.3428 <= 15785.0122 : True
+   G' -> G: 1.2003 <= 7392.9854 : True ;  G -> G': 1.2003 <= 7392.9854 : True

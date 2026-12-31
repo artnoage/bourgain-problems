@@ -1,0 +1,30 @@
+--- structured sets over F_2
+path       d=6 ov=2 k=1: r/d^k=0.3333 k=2: r/d^k=0.7778
+star       d=6 ov=5 k=1: r/d^k=0.8333 k=2: r/d^k=1.1111
+triples    d=6 ov=6 k=1: r/d^k=1.0000 k=2: r/d^k=1.6667
+half same  d=6 ov=3 k=1: r/d^k=0.5000 k=2: r/d^k=0.3333
+path       d=10 ov=2 k=1: r/d^k=0.2000 k=2: r/d^k=0.4400
+star       d=10 ov=9 k=1: r/d^k=0.9000 k=2: r/d^k=1.4400
+triples    d=10 ov=2 k=1: r/d^k=0.2000 k=2: r/d^k=0.4000
+half same  d=10 ov=5 k=1: r/d^k=0.5000 k=2: r/d^k=0.4000
+path       d=16 ov=2 k=1: r/d^k=0.1250 k=2: r/d^k=0.2656
+star       d=16 ov=15 k=1: r/d^k=0.9375 k=2: r/d^k=1.6406
+triples    d=16 ov=2 k=1: r/d^k=0.1250 k=2: r/d^k=0.2500
+half same  d=16 ov=8 k=1: r/d^k=0.5000 k=2: r/d^k=0.4375
+path       d=24 ov=2 k=1: r/d^k=0.0833
+star       d=24 ov=23 k=1: r/d^k=0.9583
+triples    d=24 ov=24 k=1: r/d^k=1.0000
+half same  d=24 ov=12 k=1: r/d^k=0.5000
+--- hill climbing: maximise the number of solutions for k=2 with ov<=t
+d=6 ov<=1: best r/d^2 = 0.4444
+d=6 ov<=2: best r/d^2 = 0.7778
+d=6 ov<=3: best r/d^2 = 1.2222
+d=8 ov<=1: best r/d^2 = 0.3750
+d=8 ov<=2: best r/d^2 = 0.6875
+d=8 ov<=3: best r/d^2 = 0.7500
+d=10 ov<=1: best r/d^2 = 0.3200
+d=10 ov<=2: best r/d^2 = 0.4800
+d=10 ov<=3: best r/d^2 = 0.6400
+d=12 ov<=1: best r/d^2 = 0.2222
+d=12 ov<=2: best r/d^2 = 0.3889
+d=12 ov<=3: best r/d^2 = 0.5000
