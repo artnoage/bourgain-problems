@@ -1,0 +1,10 @@
+d=1: K_0=4608 K_1=292 K_2=4659 gamma_0*C_0=1205
+   beta <= 1/32000,  M_0 >= 589824000 = 5.898e+08;  printed figure 400 K_0 = 1843200
+   rho_0/gamma_0 <= 2.59e-08 (with ell_*=1); ell_0 >= 10^293; ell_* >= 10^4660; so rho_0/gamma_0 < 10^-4660
+d=2: K_0=153 K_1=312 K_2=4979 gamma_0*C_0=1285
+   beta <= 1/32000,  M_0 >= 19584000 = 1.958e+07;  printed figure 400 K_0 = 61200
+   rho_0/gamma_0 <= 2.43e-08 (with ell_*=1); ell_0 >= 10^313; ell_* >= 10^4980; so rho_0/gamma_0 < 10^-4980
+d=3: K_0=209 K_1=332 K_2=5299 gamma_0*C_0=1365
+   beta <= 1/32000,  M_0 >= 26752000 = 2.675e+07;  printed figure 400 K_0 = 83600
+   rho_0/gamma_0 <= 2.29e-08 (with ell_*=1); ell_0 >= 10^333; ell_* >= 10^5300; so rho_0/gamma_0 < 10^-5300
+ALL OK

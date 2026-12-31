@@ -1,0 +1,35 @@
+2 sites, V1=V2+0.05 (resonant), a = 0.01: max|omega - (lambda+Sg+v)| = 1.153e-05 ( /a^2 = 0.115 ),  max|d omega/d v - 1| = 4.061e-03 ( /a = 0.406 )
+2 sites, V1=V2+0.05 (resonant), a = 0.001: max|omega - (lambda+Sg+v)| = 1.155e-07 ( /a^2 = 0.116 ),  max|d omega/d v - 1| = 4.062e-04 ( /a = 0.406 )
+   eigenvalues [-0.67531  1.32531]  eigenfunctions (rows): [[-0.71589  0.69821] [ 0.69821  0.71589]]
+   d omega/d v at fixed g: [[ 1.00041  0.00008] [-0.00021  0.99968]]  det = 1.00008
+   d omega/d xi at fixed V: [[0.50011 0.99933] [0.99948 0.50047]] ; B = [[0.50031 0.99938] [0.99938 0.50031]]  det B = -0.74844
+2 sites, B singular, a = 0.01: max|omega - (lambda+Sg+v)| = 7.110e-06 ( /a^2 = 0.071 ),  max|d omega/d v - 1| = 2.891e-03 ( /a = 0.289 )
+2 sites, B singular, a = 0.001: max|omega - (lambda+Sg+v)| = 7.084e-08 ( /a^2 = 0.071 ),  max|d omega/d v - 1| = 2.882e-04 ( /a = 0.288 )
+   eigenvalues [-1.22474  1.22474]  eigenfunctions (rows): [[ 0.4597  -0.88807] [-0.88807 -0.4597 ]]
+   d omega/d v at fixed g: [[ 1.00008 -0.00029] [ 0.00018  0.99996]]  det = 1.00004
+   d omega/d xi at fixed V: [[0.66679 0.66668] [0.66668 0.66656]] ; B = [[0.66667 0.66667] [0.66667 0.66667]]  det B = -0.0
+2 sites, different b of one sign, a = 0.01: max|omega - (lambda+Sg+v)| = 7.522e-05 ( /a^2 = 0.752 ),  max|d omega/d v - 1| = 8.795e-03 ( /a = 0.879 )
+2 sites, different b of one sign, a = 0.001: max|omega - (lambda+Sg+v)| = 7.650e-07 ( /a^2 = 0.765 ),  max|d omega/d v - 1| = 8.911e-04 ( /a = 0.891 )
+   eigenvalues [-0.67531  1.32531]  eigenfunctions (rows): [[-0.71589  0.69821] [ 0.69821  0.71589]]
+   d omega/d v at fixed g: [[ 1.00089 -0.00067] [ 0.00069  0.99941]]  det = 1.0003
+   d omega/d xi at fixed V: [[0.97416 1.99877] [1.99882 1.02704]] ; B = [[0.97563 1.99875] [1.99875 1.02562]]  det B = -2.99438
+2 sites, b<0, a = 0.01: max|omega - (lambda+Sg+v)| = 2.728e-05 ( /a^2 = 0.273 ),  max|d omega/d v - 1| = 6.845e-03 ( /a = 0.685 )
+2 sites, b<0, a = 0.001: max|omega - (lambda+Sg+v)| = 2.709e-07 ( /a^2 = 0.271 ),  max|d omega/d v - 1| = 6.836e-04 ( /a = 0.684 )
+   eigenvalues [-0.67531  1.32531]  eigenfunctions (rows): [[-0.71589  0.69821] [ 0.69821  0.71589]]
+   d omega/d v at fixed g: [[0.99932 0.00002] [0.00011 1.0005 ]]  det = 0.99981
+   d omega/d xi at fixed V: [[-0.73852 -1.4991 ] [-1.49891 -0.76251]] ; B = [[-0.73797 -1.49906] [-1.49906 -0.76296]]  det B = -1.68414
+2 sites, far from resonance, a = 0.01: max|omega - (lambda+Sg+v)| = 5.899e-06 ( /a^2 = 0.059 ),  max|d omega/d v - 1| = 1.343e-03 ( /a = 0.134 )
+2 sites, far from resonance, a = 0.001: max|omega - (lambda+Sg+v)| = 5.911e-08 ( /a^2 = 0.059 ),  max|d omega/d v - 1| = 1.349e-04 ( /a = 0.135 )
+   eigenvalues [-0.30278  3.30278]  eigenfunctions (rows): [[-0.95709  0.28978] [ 0.28978  0.95709]]
+   d omega/d v at fixed g: [[ 1.00003 -0.00013] [ 0.00013  1.00004]]  det = 1.00006
+   d omega/d xi at fixed V: [[0.84633 0.30761] [0.30759 0.84612]] ; B = [[0.84615 0.30769] [0.30769 0.84615]]  det B = 0.6213
+3 sites, 1 and 3 resonant through 2, a = 0.01: max|omega - (lambda+Sg+v)| = 1.957e-05 ( /a^2 = 0.196 ),  max|d omega/d v - 1| = 5.669e-03 ( /a = 0.567 )
+3 sites, 1 and 3 resonant through 2, a = 0.001: max|omega - (lambda+Sg+v)| = 1.955e-07 ( /a^2 = 0.196 ),  max|d omega/d v - 1| = 5.666e-04 ( /a = 0.567 )
+   eigenvalues [0.01236 0.70503 3.59262]  eigenfunctions (rows): [[ 0.63961 -0.43982  0.63044] [-0.70321 -0.00354  0.71097] [ 0.31047  0.89808  0.31155]]
+   d omega/d v at fixed g: [[ 1.00057 -0.00021 -0.00012] [-0.00016  0.9998  -0.00032] [-0.0003   0.00015  1.00006]]  det = 1.00042
+   d omega/d xi at fixed V: [[0.42027 0.8868  0.7022 ] [0.88687 0.55135 0.21328] [0.70215 0.21328 1.12607]] ; B = [[0.42054 0.88679 0.70193] [0.88679 0.55115 0.21312] [0.70193 0.21312 1.12647]]  det B = -0.65009
+3 sites, all spread, a = 0.01: max|omega - (lambda+Sg+v)| = 3.422e-05 ( /a^2 = 0.342 ),  max|d omega/d v - 1| = 1.163e-02 ( /a = 1.163 )
+3 sites, all spread, a = 0.001: max|omega - (lambda+Sg+v)| = 3.415e-07 ( /a^2 = 0.342 ),  max|d omega/d v - 1| = 1.172e-03 ( /a = 1.172 )
+   eigenvalues [-0.55096  0.55832  2.39264]  eigenfunctions (rows): [[ 0.4825  -0.60359  0.63472] [ 0.74106 -0.10499 -0.66318] [-0.46693 -0.79035 -0.39663]]
+   d omega/d v at fixed g: [[ 1.00017  0.00004 -0.00069] [ 0.00021  1.00026 -0.0003 ] [-0.00117 -0.00035  1.00007]]  det = 1.0005
+   d omega/d xi at fixed V: [[0.44811 0.69301 0.93674] [0.69288 0.53364 0.42655] [0.9367  0.42654 0.66226]] ; B = [[0.44806 0.693   0.93635] [0.693   0.53389 0.42618] [0.93635 0.42618 0.66252]]  det B = -0.15607

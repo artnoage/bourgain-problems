@@ -1,0 +1,12 @@
+no cut-off (all supports admissible): Delta must be 0
+n=2 K1=3 a=1e-2: (5.9) 1.09e-14, without T_1 7.08e-9, (6.6) 4.01e-15, |xi'-J| 2.44e-5, (6.3) 1.8e-43, (6.7) 7.9e-42, max|Delta| 0.0
+n=2 K1=3 a=1e-3: (5.9) 8.31e-20, without T_1 7.04e-12, (6.6) 4.01e-20, |xi'-J| 2.44e-7, (6.3) 5.6e-44, (6.7) 9.8e-42, max|Delta| 0.0  orders: (5.9) 5.12, without T_1 3.00, (6.6) 5.00, xi'-J 2.00
+n=2 K1=3 a=1e-4: (5.9) 8.05e-25, without T_1 7.04e-15, (6.6) 4.01e-25, |xi'-J| 2.44e-9, (6.3) 2.8e-45, (6.7) 1.3e-41, max|Delta| 0.0  orders: (5.9) 5.01, without T_1 3.00, (6.6) 5.00, xi'-J 2.00
+   expected orders in a: (5.9) K_1+2 = 5 ; without T_1: 3; (6.6) K_1+2; xi'-J: 2
+n=3 K1=2 a=1e-2: (5.9) 4.28e-9, without T_1 4.26e-7, (6.6) 6.65e-9, |xi'-J| 8.76e-5, (6.3) 3.1e-43, (6.7) 1.1e-41, max|Delta| 0.0
+n=3 K1=2 a=1e-3: (5.9) 4.24e-13, without T_1 4.31e-10, (6.6) 6.65e-13, |xi'-J| 8.77e-7, (6.3) 3.4e-44, (6.7) 5.9e-42, max|Delta| 0.0  orders: (5.9) 4.00, without T_1 2.99, (6.6) 4.00, xi'-J 2.00
+n=3 K1=2 a=1e-4: (5.9) 4.23e-17, without T_1 4.31e-13, (6.6) 6.66e-17, |xi'-J| 8.77e-9, (6.3) 2.1e-45, (6.7) 1.2e-41, max|Delta| 0.0  orders: (5.9) 4.00, without T_1 3.00, (6.6) 4.00, xi'-J 2.00
+   expected orders in a: (5.9) K_1+2 = 4 ; without T_1: 3; (6.6) K_1+2; xi'-J: 2
+with an artificial cut-off: supports of diameter <= 1
+n=3, b<0, cut-off, a=1e-2: (5.9) 8.21e-13, (6.6) 5.07e-13, (6.3) 1.6e-43, (6.7) 1.5e-41, max|Delta| 0.126
+n=3, b<0, cut-off, a=1e-3: (5.9) 8.1e-17, (6.6) 5.07e-17, (6.3) 7.7e-44, (6.7) 2.2e-41, max|Delta| 0.126

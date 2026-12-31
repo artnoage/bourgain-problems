@@ -1,0 +1,157 @@
+===== exponents.py
+place                     have          need        margin  ok  desc
+l.1890                -221/800       -27/100         1/160  OK  [[F_n]] <= 3^s chi^{-s} r_n <= 2^{-0.27 m} 
+(B.18)                 -27/100       -53/200         1/200  OK  (8/delta) 2^{-0.27m} <= f_n = 2^{-0.265m} [absorbs 2^{n+8}]
+(B.20)                -221/800       -27/100         1/160  OK  C delta^{-3} chi^{-s}(2r+q) <= 2^{-0.27m} [absorbs C 2^{3n+15}]
+l.1928                  -53/20          -5/4           7/5  OK  kappa_n <= eps_n [constant 2^5]
+l.1928                 -81/200          -1/4        31/200  OK  eps^{-s}kappa^{2s} <= 2^{-0.25m} [constant 2^0.5]
+(B.23)                 -53/200          -1/4         3/200  OK  2kappa^s <= 2 2^{-0.25m} 
+l.1935                    -1/2          -2/5          1/10  OK  q_{n+1}: -0.5 Delta vs -0.4 Delta (coefficient of Delta) [absorbs 8]
+l.1948                  -19/80        -19/80             0  OK  2^m chi_{n+1} = 2^{-0.2375m} 
+l.1952                   -9/80       -11/100         1/400  OK  eps^{-s} 2^m chi <= 2^{-0.11m} [absorbs 8*2^1.5]
+l.1952                 -29/200       -11/100         7/200  OK  eps^{-s} 2^{-0.27m} <= 2^{-0.11m} 
+l.1953                  -13/20        -16/25         1/100  OK  2^{-0.25m}2^{-0.4m} <= 2^{-0.64m} [absorbs 6]
+l.1955                     1/2           1/2             0  OK  r-bar: n=0: 0.43+0.07 = 0.5 
+l.1957                  -27/50        -43/80         1/400  OK  r-bar: 0.11+0.43 vs 0.43*5/4 [absorbs 2^{0.43}*2]
+l.1958                 -13/400             0        13/400  OK  r-bar: -0.64+0.5375+0.07 < 0 (m_n>=m_0) [absorbs 2^{0.43}*2]
+l.1960                  -3/100        -3/100             0  OK  Markov 0.4-0.43 
+(B.26)                 -53/200          -1/5        13/200  OK  4 f_0 <= 2^{-0.2m0} 
+l.1983                  -53/20         -13/5          1/20  OK  sum kappa_n <= 2^{-2.6 m0} 
+l.1990                      -5            -5             0  OK  2*2^{-4 m_1} <= 2*2^{-5 m0} 
+Lemma 24(a)         -1999/2000       -99/100       19/2000  OK  K_{n+1}2^{-m_{n+1}} vs chi_{n+1}/18 (per m_{n+1}) 
+(d) l.1996                  -3            -2             1  OK  -4 +1 < -2 
+(4.2)                    43/16         43/16             0  OK  I^2 = nu I a^{2k} 
+(4.2)                     11/4          11/4             0  OK  2n_* = nu+I+4k 
+(7.10)                    5/16          5/16             0  OK  min(1-k, n_*-1-2k) = 5/16 = 10k 
+(H1) r_j                 31/32             0         31/32  OK  -tau + tau + (1-k) > 0 
+(H1) zeta2                1/32             0          1/32  OK  -tau + nu + 2k = k > 0 
+(H2)                        20         1/640     12799/640  OK  A^{20} vs A^{k/20} 
+(H3)                    3/1600         1/800        1/1600  OK  A^{0.06k} vs A^{0.04k} 
+(H4)                      1/16             0          1/16  OK  a^{2k} > 0 
+(9.6)                  7/32000       7/32000             0  OK  0.07 k/10 = 0.007k 
+(9.8) a,b               1/1600        1/1600             0  OK  0.2 k/10 = k/50 
+(9.8) z*              13/16000        1/1600       3/16000  OK  2.6 s k/10 vs k/50 
+(9.8) y*, a^+            1/160        1/1600        9/1600  OK  2k s vs k/50 
+(9.8) a^B               31/320        1/1600        77/800  OK  s(1-k) vs k/50 
+(9.9) g                 1/1600        1/1920        1/9600  OK  k/50 vs k/60 [absorbs C]
+(9.9) |K|^2               5/16           1/4          1/16  OK  10k vs 1/4 = 8k [absorbs a^{-C beta}]
+(9.10) P_*               43/32         21/16          1/32  OK  nu+2k = 43/32 vs 21/16 
+(9.10)                   21/16           5/4          1/16  OK  21/16 vs 5/4 
+(9.10) T_4           63999/320             0     63999/320  OK  A^{200} 2^{m0} : 200 - k/10 > 0 
+10.3 inj                 1/192         1/192             0  OK  (k/60)/s = k/6 
+(1.6) upper        12499/12500        99/100       31/3125  OK  1 - 8 rho0/gamma0 vs 99/100 (rho0<=1e-5 gamma0) [absorbs (3R)^{2d}]
+10.3 D_xy                    2             2             0  OK  gamma0 R/4 = 2 
+10.3 lower                   2           7/4           1/4  OK  gamma0 r/2 = 2 ; 2 vs 1+3/4 
+10.3 lower               99/50           7/4        23/100  OK  2-2beta vs 1+3/4 (beta<=1/100) 
+Lemma 16                  1/50     101/10000      99/10000  OK  beta+beta^2 < 2 beta (beta=1/100): margin beta-beta^2 [absorbs (1+2 rho_i)^{K_0}]
+(10.8)->(1.7)            65/32         49/32           1/2  OK  2+k vs 1/2+1+k 
+(1.7)                      1/4           1/5          1/20  OK  1/4 vs 1/5 
+(1.7) lower              33/32         33/32             0  OK  33/32 vs 1+k (exponent equal, const 1/2 -> 1/4) 
+(1.8)                      5/4           9/8           1/8  OK  min(5/4,2+2k,2+k) vs 9/8 
+(1.7) psi                1/100       1/16000     159/16000  OK  1/100 vs k/500 
+data lower bd              1/2         1/128        63/128  OK  |z|^2<a^{1/2}: sum a^{1/2} 
+all ok: True
+smallest positive margins App. B: [(Fraction(1, 400), 'l.1952', 'eps^{-s} 2^m chi <= 2^{-0.11m}'), (Fraction(1, 400), 'l.1957', 'r-bar: 0.11+0.43 vs 0.43*5/4'), (Fraction(1, 200), '(B.18)', '(8/delta) 2^{-0.27m} <= f_n = 2^{-0.265m}'), (Fraction(1, 160), '(B.20)', 'C delta^{-3} chi^{-s}(2r+q) <= 2^{-0.27m}'), (Fraction(1, 160), 'l.1890', '[[F_n]] <= 3^s chi^{-s} r_n <= 2^{-0.27 m}'), (Fraction(19, 2000), 'Lemma 24(a)', 'K_{n+1}2^{-m_{n+1}} vs chi_{n+1}/18 (per m_{n+1})')]
+smallest positive margins Sec 9/10: [(Fraction(1, 9600), '(9.9) g', 'k/50 vs k/60'), (Fraction(3, 16000), '(9.8) z*', '2.6 s k/10 vs k/50'), (Fraction(1, 1600), '(H3)', 'A^{0.06k} vs A^{0.04k}'), (Fraction(9, 1600), '(9.8) y*, a^+', '2k s vs k/50'), (Fraction(99, 10000), 'Lemma 16', 'beta+beta^2 < 2 beta (beta=1/100): margin beta-beta^2'), (Fraction(31, 3125), '(1.6) upper', '1 - 8 rho0/gamma0 vs 99/100 (rho0<=1e-5 gamma0)'), (Fraction(159, 16000), '(1.7) psi', '1/100 vs k/500'), (Fraction(1, 32), '(9.10) P_*', 'nu+2k = 43/32 vs 21/16')]
+d 1 C0*gamma0 = 1205  rho0/gamma0 <= 8.298755186721992e-06 True  gamma0*C0/2= 1205/2  /8= 1205/8
+d 2 C0*gamma0 = 1285  rho0/gamma0 <= 7.782101167315174e-06 True  gamma0*C0/2= 1285/2  /8= 1285/8
+d 3 C0*gamma0 = 1365  rho0/gamma0 <= 7.326007326007326e-06 True  gamma0*C0/2= 1365/2  /8= 1365/8
+exit 0
+
+===== second_derivation_exponents.py
+p = -19/80 = -0.2375 ; eps_n^{-s} exponent 1/8 ; gain 0.2275 ; recursion exponent 0.1025
+threshold a=0.4: rec + a - 1.25 a = 1/400 (must be > 0)
+largest possible threshold exponent a = 4 rec = 41/100 ; for theta -> 0: 9/20
+new terms: 0.64 - 1.25*0.4 - 0.05 = 9/100 (must be > 0; the 0.05 m_0 is kept)
+start: 0.5 - 0.4 - 0.05 = 1/20 (must be >= 0)
+probability of failure in step n: 8*2^{-m_n/100}; the sum over n is at most 2^{-0.009 m_0} for large m_0
+exit 0
+
+===== lemma_tests.py
+c_s = 6.64276203668866
+(B.3) matrix             largest ratio lhs/rhs = 0.2898 OK
+(B.3) product            largest ratio lhs/rhs = 0.2989 OK
+(B.7) 1st                largest ratio lhs/rhs = 0.2020 OK
+(B.7) 2nd                largest ratio lhs/rhs = 0.3438 OK
+Lemma 21 |w o T|         largest ratio lhs/rhs = 0.4472 OK
+Lemma 21 |w o T-w|       largest ratio lhs/rhs = 0.0032 OK
+Lemma 25 (1)             largest ratio lhs/rhs = 0.5000 OK
+Lemma 25 (2)             largest ratio lhs/rhs = 0.9288 OK
+Lemma 25 (3)             largest ratio lhs/rhs = 0.2500 OK
+exit 0
+
+===== lemma19_test.py
+Lemma 19: largest ratio lhs/rhs with W: 0.8805, with W_j: 0.8805 OK
+exit 0
+
+===== lemma24_b13.py
+(B.13): violations 0   max log2(lhs/rhs) = 0.0
+Lemma 24(b): largest ratio probability/bound = 0.9899298484019877
+exit 0
+
+===== lemma16_test.py
+A=1e-02: samples 1 (left out: 299), gap*max ratio: eigenfunctions 0.199 (median 0.2), energies 0.127 (median 0.13); largest |pi(j)-j| 0
+A=1e-03: samples 214 (left out: 86), gap*max ratio: eigenfunctions 0.697 (median 0.047), energies 0.258 (median 0.012); largest |pi(j)-j| 7
+A=1e-04: samples 293 (left out: 7), gap*max ratio: eigenfunctions 0.76 (median 0.035), energies 0.265 (median 0.0083); largest |pi(j)-j| 0
+A=1e-05: samples 298 (left out: 2), gap*max ratio: eigenfunctions 0.753 (median 0.034), energies 0.265 (median 0.0081); largest |pi(j)-j| 0
+A=1e-06: samples 300 (left out: 0), gap*max ratio: eigenfunctions 0.752 (median 0.034), energies 0.265 (median 0.0081); largest |pi(j)-j| 0
+exit 0
+
+===== nls_frequencies.py
+gap 0.36787386820359735
+eps=4e-02: max|omega-E|=6.068e-02  max|omega-E-B I|=3.915e-04 
+eps=2e-02: max|omega-E|=3.038e-02  max|omega-E-B I|=1.282e-04  ratio 3.05 (4 = second order)
+eps=1e-02: max|omega-E|=1.519e-02  max|omega-E-B I|=3.806e-05  ratio 3.37 (4 = second order)
+eps=5e-03: max|omega-E|=7.591e-03  max|omega-E-B I|=1.143e-05  ratio 3.33 (4 = second order)
+j=2: dv_j=-1.569e-04;  (d omega)/dv_j at fixed g: [ 0.017 -0.005  0.986 -0.008 -0.011  0.    -0.007]
+       (d omega)/dv_j at fixed V: [-0.181 -1.072 -1.014 -0.802 -0.494 -0.718 -1.118]
+j=4: dv_j=-3.049e-05;  (d omega)/dv_j at fixed g: [-0.009  0.006  0.006 -0.004  1.002  0.01   0.005]
+       (d omega)/dv_j at fixed V: [-0.281 -0.757 -0.437 -0.792 -0.998 -1.037 -1.595]
+exit 0
+
+===== kam_toy.py
+A. no small divisor
+  n=0 chi=1e-01 max|R_n|=3.50e-08 max|X_n|=0.00e+00 postponed l: []
+  n=1 chi=1e-02 max|R_n|=1.37e-09 max|X_n|=0.00e+00 postponed l: []
+  n=2 chi=1e-04 max|R_n|=2.36e-17 max|X_n|=0.00e+00 postponed l: []
+  n=3 chi=1e-06 max|R_n|=1.64e-25 max|X_n|=0.00e+00 postponed l: []
+  n=4 chi=1e-08 max|R_n|=0.00e+00 max|X_n|=0.00e+00 postponed l: []
+  n=5 chi=1e-10 max|R_n|=0.00e+00 max|X_n|=0.00e+00 postponed l: []
+   (B.25): Psi_N(x_N,0)-(theta*,0): theta-part 0.0e+00 (double precision), y-part 2.98e-23 ;  |x_N-theta*| = 2.3e-08   max|c^(n)| = 1.8e-07
+   omega-v = [ 1.62557390e-09  6.25225982e-10 -6.70574707e-11]   l*.omega= 3.820e-01
+   T=4000.0: max |solution - K(x*+t omega)| = 6.64e-11,  max |y| on the solution = 3.42e-07
+B. l*=(1,-1,0), l*.v=2e-3: postponed twice, then removed
+  n=0 chi=1e-01 max|R_n|=3.50e-08 max|X_n|=3.50e-08 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=1 chi=1e-02 max|R_n|=7.00e-07 max|X_n|=7.00e-07 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=2 chi=1e-04 max|R_n|=1.40e-05 max|X_n|=0.00e+00 postponed l: []
+  n=3 chi=1e-06 max|R_n|=2.63e-07 max|X_n|=0.00e+00 postponed l: []
+  n=4 chi=1e-08 max|R_n|=3.79e-11 max|X_n|=0.00e+00 postponed l: []
+  n=5 chi=1e-10 max|R_n|=1.51e-15 max|X_n|=0.00e+00 postponed l: []
+   (B.25): Psi_N(x_N,0)-(theta*,0): theta-part 0.0e+00 (double precision), y-part 3.26e-21 ;  |x_N-theta*| = 1.5e-04   max|c^(n)| = 1.2e-02
+   omega-v = [ 4.32692566e-07  1.44296391e-07 -7.73934250e-11]   l*.omega= 2.000e-03
+   T=4000.0: max |solution - K(x*+t omega)| = 6.73e-11,  max |y| on the solution = 6.27e-05
+C. l*.v=2e-5: postponed longer
+  n=0 chi=1e-01 max|R_n|=3.50e-11 max|X_n|=3.50e-11 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=1 chi=1e-02 max|R_n|=7.00e-10 max|X_n|=7.00e-10 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=2 chi=1e-04 max|R_n|=1.40e-08 max|X_n|=1.40e-08 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=3 chi=1e-06 max|R_n|=2.80e-07 max|X_n|=0.00e+00 postponed l: []
+  n=4 chi=1e-08 max|R_n|=2.63e-08 max|X_n|=0.00e+00 postponed l: []
+  n=5 chi=1e-10 max|R_n|=6.37e-11 max|X_n|=0.00e+00 postponed l: []
+   (B.25): Psi_N(x_N,0)-(theta*,0): theta-part 0.0e+00 (double precision), y-part 8.13e-22 ;  |x_N-theta*| = 1.5e-03   max|c^(n)| = 2.3e-02
+   omega-v = [ 4.32298337e-08  1.44100034e-08 -7.74935671e-14]   l*.omega= 2.003e-05
+   T=4000.0: max |solution - K(x*+t omega)| = 9.50e-11,  max |y| on the solution = 1.49e-07
+D. exact resonance l*.v=0 (generic phase)
+  n=0 chi=1e-01 max|R_n|=3.50e-11 max|X_n|=3.50e-11 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=1 chi=1e-02 max|R_n|=7.00e-10 max|X_n|=7.00e-10 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=2 chi=1e-04 max|R_n|=1.40e-08 max|X_n|=1.40e-08 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=3 chi=1e-06 max|R_n|=2.80e-07 max|X_n|=2.80e-07 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=4 chi=1e-08 max|R_n|=5.60e-06 max|X_n|=5.60e-06 postponed l: [(-1, 1, 0), (1, -1, 0)]
+  n=5 chi=1e-10 max|R_n|=1.12e-04 max|X_n|=1.12e-04 postponed l: [(-1, 1, 0), (1, -1, 0)]
+   (B.25): Psi_N(x_N,0)-(theta*,0): theta-part 0.0e+00 (double precision), y-part 3.03e-27 ;  |x_N-theta*| = 9.4e-12   max|c^(n)| = 2.1e-11
+   omega-v = [-5.16364729e-13 -1.06026299e-13 -7.74935671e-14]   l*.omega= -4.103e-13
+   T=4000.0: max |solution - K(x*+t omega)| = 4.61e-06,  max |y| on the solution = 1.58e-07
+   exact resonance: T= 1000  y_1(T) = -3.957e-08 (linear growth = no torus through this point near y=0)
+   exact resonance: T= 2000  y_1(T) = -7.908e-08 (linear growth = no torus through this point near y=0)
+   exact resonance: T= 4000  y_1(T) = -1.581e-07 (linear growth = no torus through this point near y=0)
+exit 0
+

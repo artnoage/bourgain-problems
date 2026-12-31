@@ -1,0 +1,6 @@
+K_2=1, eps=1e-3: |(N_0+P_*) o phi_F - N_0 - Z| = 9.058e-6
+K_2=1, eps=1e-4: |(N_0+P_*) o phi_F - N_0 - Z| = 9.04e-8   order 2.001 (expected 2)
+K_2=2, eps=1e-3: |(N_0+P_*) o phi_F - N_0 - Z| = 7.522e-8
+K_2=2, eps=1e-4: |(N_0+P_*) o phi_F - N_0 - Z| = 7.747e-11   order 2.987 (expected 3)
+K_2=3, eps=1e-3: |(N_0+P_*) o phi_F - N_0 - Z| = 3.35e-9
+K_2=3, eps=1e-4: |(N_0+P_*) o phi_F - N_0 - Z| = 3.351e-13   order 4.000 (expected 4)

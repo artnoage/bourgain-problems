@@ -1,0 +1,21 @@
+A. effective potential, centre xi (no recentring), exclusion with frequencies affine in v
+ok  correction of the frequency by first normal form  a^2  vs divisor nu                          2 vs    41/32  margin   23/32 =  23.00 kappa
+ok  Delta-terms a^10 a^{-beta}  vs 1 (slope of l.varpi in v_j)                                   10 vs        0  margin      10 = 320.00 kappa
+ok  move of xi_j: t  vs xi_min                                                                17/16 vs    33/32  margin    1/32 =   1.00 kappa
+ok  move of h_x: t  vs a^{1+3k/2} (thickness of U^+)                                          17/16 vs    67/64  margin    1/64 =   0.50 kappa
+ok  move of |q_x|^2: a^{1/2} t xi_min^{-1/2}  vs a^{1+k}                                      67/64 vs    33/32  margin    1/64 =   0.50 kappa
+ok  volume of U^+ (h): a^{1+3k/2}/w  vs 1; needs M_0 * k/2 > d                                 1/64 vs        0  margin    1/64 =   0.50 kappa
+ok  probability nu/t  vs a^{1/8}                                                               7/32 vs      1/8  margin    3/32 =   3.00 kappa
+ok  box B in U: tau (q-part tau a^{1/2} xi^{-1/2} = tau a^{-k/2})/w  vs a^{1/4} after the loss k/2    17/64 vs      1/4  margin    1/64 =   0.50 kappa
+   given point after the first normal form, centre xi:
+   y^1 ~ a^ 21/32 = a^(2-43/32): True
+ok  y^1  vs a^{2k} (all that is needed in (9.3))                                              21/32 vs     1/16  margin   19/32 =  19.00 kappa
+ok  rescaling I/\hat I <= 1                                                                    5/16 vs        0  margin    5/16 =  10.00 kappa
+ok  (H1): Delta-part a^10  vs 1;  Z-part tau^{-1} nu a^{2k} = a^k  vs 1                        1/32 vs        0  margin    1/32 =   1.00 kappa
+B. second normal form by successive steps
+   d=1: K_2=4659; all steps ok; exponent of a_k in [T]_W: 25.262 >= 23+2d = 25: True ; exponent without (nu I)^s: 25.0
+   d=2: K_2=4979; all steps ok; exponent of a_k in [T]_W: 27.262 >= 23+2d = 27: True ; exponent without (nu I)^s: 27.0
+   d=3: K_2=5299; all steps ok; exponent of a_k in [T]_W: 29.262 >= 23+2d = 29: True ; exponent without (nu I)^s: 29.0
+   d=4: K_2=5619; all steps ok; exponent of a_k in [T]_W: 31.262 >= 23+2d = 31: True ; exponent without (nu I)^s: 31.0
+C. window for the exponent n_* = x with kappa fixed: 1+5k < x (nu << t), x < 3/2 + k (a^3 << nu I a^{2k}): 37/32 < 11/8 < 49/32 : True
+ALL OK
