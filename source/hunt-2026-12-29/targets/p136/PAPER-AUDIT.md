@@ -56,7 +56,7 @@ F1-F12 are contained in `suggested_changes.diff` (14 hunks; `patch -p1`; the pat
 
 **F2. L292 (Section 1.8, item 5). Minor (a sentence that is weaker than what the paper proves).** "We do not know whether for all bounded sets of entire functions the actions are stable for times longer than every power of 1/ε." Both natural readings of this question are settled by the theorems of the paper.
 
-*(i) The time T(ε) may depend on the family (Γ_a): yes.* Let δ < δ' < 1. For every integer M Corollary 1.2 with δ' gives C_M and ε_M. Choose ε'_M ≤ ε_M, decreasing to 0, with C_M (ε'_M)^{δ'−δ} ≤ 1, and put T(ε) = ε^{−M} for ε'_{M+1} < ε ≤ ε'_M. Then ε^M T(ε) → ∞ for every M, and the weighted sum is at most ε^{2+δ} for |t| ≤ T(ε).
+*(i) The time T(ε) may depend on the family (Γ_a): yes.* Let δ < δ' < 1. For every integer M Corollary 1.2 with δ' gives C_M and ε_M. Choose ε'\_M ≤ ε_M, decreasing to 0, with C_M (ε'\_M)^{δ'−δ} ≤ 1, and put T(ε) = ε^{−M} for ε'_{M+1} < ε ≤ ε'_M. Then ε^M T(ε) → ∞ for every M, and the weighted sum is at most ε^{2+δ} for |t| ≤ T(ε).
 
 *(ii) One function T for all families (Γ_a): no, for the F of Theorem 3.* Let ε^M T(ε) → ∞ for every M. Theorem 3 with a = j gives M_j and C_j ≥ 1 and, for all small ε̂, data with Σ|u_n(0)|e^{j|n|} ≤ C_j ε̂ for which |u_4|² changes by at least ε̂²/20 within the time ε̂^{−M_j}. Put ε_j = C_j ε̂ with ε̂ so small that (C_j/ε_j)^{M_j} ≤ T(ε_j) and ε_j^{1/j} ≤ 1/(40 C_j²). The change is then at least ε_j²/(20C_j²) ≥ 2ε_j^{2+1/j}, within the time T(ε_j). By continuous dependence in H¹ we may cut off the data at some |n| ≤ D_j such that the change is still at least ε_j^{2+1/j}. For a ≤ j we have |u_n(0)| ≤ ε_j e^{−a|n|}, and for the finitely many j < a we have |u_n(0)| ≤ e^{aD_j} ε_j e^{−a|n|}. So all these data belong to one family, Γ_a = max(1, max_{j<a} e^{aD_j}), and ‖u(0)‖_1 ≤ Σ e^{|n|}|u_n(0)| ≤ ε_j. For this family the bound ε^{2+δ} up to the time T(ε) fails at ε = ε_j as soon as 1/j < δ.
 
@@ -151,9 +151,9 @@ B = ⌊e^{20a}⌋ + 2 ≥ 3, so all conditions hold for every a > 0, and a' = (l
 - **Lemma 6.2.** (W1): eight factors in [¼, 4]. (W2): |k_i|_1 ≥ 24, so two derivatives cost at most C_B; ε^{16B} ≤ ε^{32} ≤ κ^{0.4} absorbs 5mC_B. (W3): ν/κ² ≤ 1. (W4): 0.1 + (0.4B + 0.35) + (8B + 8) ≤ 8.4B + 8.5, plus 46 from Lemma 6.1(b).
 - **Lemma 7.2.** (a) from (7.1) and (W4). (b) |v|² ≤ 1 + 2δ². (c) p = (1+τ)p° is admissible. (d) the gradient of 𝒦_Q at p° lies between ϱ/4 and 3ϱ.
 - **Lemma 8.1.** The three parts of p are orthogonal; 𝒲_L ≥ c_*²|Q|² ≥ ½|∇𝒞|²; the set |Q| = ρ_1 is treated separately.
-- **Lemma 8.2.** v_0 = ∇ℋ_*(p*); Δ ≥ cμν sin²q; |ξ| ≤ Cκ^{−1}μν sin²q and 2|ξ|² ≤ Δ because μν ≪ κ²; the tail exp(−c√μ τ_*) comes from the differential equation for q.
+- **Lemma 8.2.** v_0 = ∇ℋ_\*(p\*); Δ ≥ cμν sin²q; |ξ| ≤ Cκ^{−1}μν sin²q and 2|ξ|² ≤ Δ because μν ≪ κ²; the tail exp(−c√μ τ_\*) comes from the differential equation for q.
 - **Lemma 8.3.** 2 dist + 2𝒞(Q) ≤ Cρ_Q², hence |Q| ≤ κ⁹; a detour in q would cost c√μ ≥ cκ^{1/4}.
-- **Lemma 8.4.** (a) δ_1² = 2c_*^{−2}/ℓ_0 ≤ 2κ and c_*^{−2} = κ·κ^{−M_0}. (b) ℓ_0 = |e−e'|^{−1/2}. (c) the excess of the straight segment is ≤ ϱ|Δ|²/ℓ'; in the lower bound c c_*²κ^{−M_0}/2 = cκ^{−1}/2 > 1.
+- **Lemma 8.4.** (a) δ_1² = 2c_\*^{−2}/ℓ_0 ≤ 2κ and c_\*^{−2} = κ·κ^{−M_0}. (b) ℓ_0 = |e−e'|^{−1/2}. (c) the excess of the straight segment is ≤ ϱ|Δ|²/ℓ'; in the lower bound c c_\*²κ^{−M_0}/2 = cκ^{−1}/2 > 1.
 - **Lemma 8.5.** Case 1: 3ν√μ against 1.4ν√μ. Case 2: the surgery gives −2δ² against −δ²; 0.59·0.088 = 0.0519 ≥ 0.042; ½·0.3·0.03 = 0.0045 ≥ 0.004. The mirrored argument for 𝓑^- does not use a symmetry v ↦ −v, as stated.
 - **Section 9.** Step 1: both brackets are ≥ c_1ν√μ; |Δ𝔡| ≤ (π/N_0 + C/(κℓ))C/κ. Step 2: the arc has length ≤ Cρ_Q²/μ ≤ ρ_Q/4. Step 3: a curve near γ̂ crosses q = π(l+½) inside the gate, so γ̂ is minimal among nearby curves, hence locally minimizing. No symmetry of 𝓛 is used.
 - **Section 10.** (max 𝗁)³ ≤ 8∫𝗁² ≤ Cκ^{20}, so 𝗁 ≤ κ⁶; |ϖ| ≤ C√μ; the truncation is inactive, since J_n^0 ≥ κ ≫ κ⁶. |y*|² = 22/35, y_1 ≥ 0.686, 2ϱ·0.68 = 0.085 ≥ 0.08. |x'| ≥ ϱ/4. J_n ≤ 2J_n^0 gives |w_n| ≤ 2√B ε e^{−a'n} at all times.

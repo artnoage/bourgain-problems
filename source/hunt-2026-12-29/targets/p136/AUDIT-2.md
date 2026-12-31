@@ -78,14 +78,14 @@ Order of choice, and why each step uses only earlier ones:
 2. λ, then P and F with C₀(λ); then a; then B and a′ by (4.5).
 3. ε, then m = 2^i with κ^{1/40} ≤ ε ≤ κ^{1/80}. This is an interval [x, 2x] for m, so there is such a power of two, and m → ∞ as ε → 0.
 4. κ, g, μ, ε₀, c_*, ρ_Q by explicit formulas.
-5. D of Lemma 4.7: only κ^{−D} ≥ Cc_*^{−2} is needed, for example D = 2D_* + 1. Then c₄ (absolute) and c₆ (absolute; it depends on c₄ and on the constant of Lemma 4.1(c)).
+5. D of Lemma 4.7: only κ^{−D} ≥ Cc_\*^{−2} is needed, for example D = 2D_\* + 1. Then c₄ (absolute) and c₆ (absolute; it depends on c₄ and on the constant of Lemma 4.1(c)).
 6. M₁: M₁ ≥ 3D, and all terms with negative powers of ℓ together are ≤ ½c₄ε₀√μ, where ε₀√μ ≥ κ^{β+10}. For example M₁ = 3(β + D + 13). It is bounded by an absolute constant times B.
 7. ℓ, N₀, δ_e.
 
 C₃ in Lemma 4.6 is fixed through (4.16) and is absolute, so m₀ may depend on it.
 
 μ = κ^{1/10}B^{−(2B+1)/10}ε^{14} has an exponent between 0.275 and 0.45, plus (2B+1)/(10m). So κ^{1/2} ≤ μ ≤ κ^{1/4} for m ≥ 2(2B+1). ε₀ has an exponent between β + 8.2 and β + 8.4.
-In (4.8): ε₀ ≤ κ^{β+8}; ρ_Q²/(κ^{20}c_*) = 24ε₀√μ c_*^{−2}κ^{−20} ≤ 24κ^{8.125}; and ε₀√μ ≤ ρ_Q² is trivial.
+In (4.8): ε₀ ≤ κ^{β+8}; ρ_Q²/(κ^{20}c_\*) = 24ε₀√μ c_\*^{−2}κ^{−20} ≤ 24κ^{8.125}; and ε₀√μ ≤ ρ_Q² is trivial.
 
 All conditions "m ≥ m₀" have the form (constant depending on B)·(power of m)·(positive power of κ) ≤ 1, or they are super-exponentially small (4^{−n} and exp(−c√μ/κ), with n ≥ cκ^{−1/2}).
 λ enters only through T = σ₁/(|λ|ε²) and through P, F and the map Φ, that is, only in C₀ and in ε₀(a). I wrote down 35 inequalities of 4.4–4.11 with the explicit constants of my own derivation and checked them together
@@ -112,17 +112,17 @@ For |Q| < r₁ one uses W_L ≥ c_*²|Q|² = |∇C|². For |Q| > r₁ the functi
 On {|Q| = r₁} the function C is not differentiable, but at almost all times with |Q(t)| = r₁ the derivative of |Q(t)|² vanishes, and p without the C-term is admissible.
 The bound W_L ≥ c_*²|Q|² holds on the full ball |Q| ≤ r₁, because |k_i·Q| ≤ π/2 there.
 
-Whether curves can *profit* from other zeros of the locks is a different question. Lemma 4.6 excludes it: a curve which leaves |Q| < r₁ pays at least ½c_*(r₁² − ρ_Q²) before and again afterwards, while the possible gain anywhere is at most
-S(4) − S(−4) + Cρ_Q² ≤ Cρ_Q², and ρ_Q² ≤ κ^{20}c_*. It is important that the lower bound with f = −4 holds for all Q and X. It does: ΣA_a(p) ≤ 3.26 + Cκ ≤ 4 for the momentum p above.
+Whether curves can *profit* from other zeros of the locks is a different question. Lemma 4.6 excludes it: a curve which leaves |Q| < r₁ pays at least ½c_\*(r₁² − ρ_Q²) before and again afterwards, while the possible gain anywhere is at most
+S(4) − S(−4) + Cρ_Q² ≤ Cρ_Q², and ρ_Q² ≤ κ^{20}c_\*. It is important that the lower bound with f = −4 holds for all Q and X. It does: ΣA_a(p) ≤ 3.26 + Cκ ≤ 4 for the momentum p above.
 For ς = −1 one needs that m_P is even in ϖ. It is.
 
 ### (d) The test curves of 4.8
 
-(4.17) is correct. I recomputed H₁ − H_* = μm_P(ϖ)ε₀[f* − ΣA_a(p)cos2ψ_a]sin²q, H_*(p*) = E, ∇H_*(p*) = v₀ = (0, Re, q′), Δ ≥ cμε₀sin²q, |ζ| ≤ Cκ^{−1}με₀sin²q. The Taylor inequality with Hessian ≥ ½, and p·Q′ = (p−p*)·Q′ (p* has no V-component), give
-p·x′ ≤ p*·v₀ + μ|Q|² − Δ + 2|ζ|² + 2|Q′|², and 2|ζ|² ≤ Δ because κ^{−2}με₀ is small by (4.8). So the loss is at most 3|Q₀|² for 0 ≤ σ ≤ 1 and zero afterwards. The term −Δ is really needed: it pays for the dependence of A_a on p, whose derivative is of size κ^{−1}.
+(4.17) is correct. I recomputed H₁ − H_\* = μm_P(ϖ)ε₀[f\* − ΣA_a(p)cos2ψ_a]sin²q, H_\*(p\*) = E, ∇H_\*(p\*) = v₀ = (0, Re, q′), Δ ≥ cμε₀sin²q, |ζ| ≤ Cκ^{−1}με₀sin²q. The Taylor inequality with Hessian ≥ ½, and p·Q′ = (p−p\*)·Q′ (p\* has no V-component), give
+p·x′ ≤ p\*·v₀ + μ|Q|² − Δ + 2|ζ|² + 2|Q′|², and 2|ζ|² ≤ Δ because κ^{−2}με₀ is small by (4.8). So the loss is at most 3|Q₀|² for 0 ≤ σ ≤ 1 and zero afterwards. The term −Δ is really needed: it pays for the dependence of A_a on p, whose derivative is of size κ^{−1}.
 
-Transitions: a half crossing ends at distance ≤ 2exp(−c√μϱ_*/R) from the sheet, and Lemma 4.3(b) closes this gap at the cost of its square. In Lemma 4.7(c) the two half crossings are joined by a straight segment inside Π_{l+1}, where the metric is exactly R|v|. Its excess is
-R(|ℓ′e+Δ| − e·(ℓ′e+Δ)) ≤ R|Δ|²/ℓ′ ≤ ℓ^{2/3}/ℓ. The displacements are controlled by Lemma 4.7(a): the part before the first point with |Q|² + sin²q ≤ δ₁² has length ≤ c_*^{−2}δ₁^{−2} by Lemma 4.3(a). All this is correct.
+Transitions: a half crossing ends at distance ≤ 2exp(−c√μϱ_\*/R) from the sheet, and Lemma 4.3(b) closes this gap at the cost of its square. In Lemma 4.7(c) the two half crossings are joined by a straight segment inside Π_{l+1}, where the metric is exactly R|v|. Its excess is
+R(|ℓ′e+Δ| − e·(ℓ′e+Δ)) ≤ R|Δ|²/ℓ′ ≤ ℓ^{2/3}/ℓ. The displacements are controlled by Lemma 4.7(a): the part before the first point with |Q|² + sin²q ≤ δ₁² has length ≤ c_\*^{−2}δ₁^{−2} by Lemma 4.3(a). All this is correct.
 
 ### (e) The minimal excess functions of 4.9
 
@@ -171,7 +171,7 @@ So all coefficients are ≤ |λ|. The lowest degree is 2 + 16 = 18. (Λ+Z₄)∘
 
 **Lemma 4.5.** See (d). q′ ≥ 20ϖ because m_P′ ≤ 0. p*·v₀ = R² + ϖq′, so the excess is ≤ ∫ϖdq + 3|Q₀|² ≤ ½S(f*) + 3|Q₀|². For S⁻ the curve is defined for σ ≤ 0 and has the right orientation. (4.16): 2·1.63 ≤ 4 − 10^{−3}.
 
-**Lemma 4.6.** 2dist(h,[h₁,h₂]) + 2C(Q(x)) ≤ S(4) − S(−4) + C₃ρ_Q² + c_*ρ_Q², so min(|Q|,r₁)² ≤ Cρ_Q²/c_* ≤ Cκ^{20}. An excursion of q by 0.1 beyond a zero of sin q costs at least c√μ, which is much more than Cρ_Q².
+**Lemma 4.6.** 2dist(h,[h₁,h₂]) + 2C(Q(x)) ≤ S(4) − S(−4) + C₃ρ_Q² + c_\*ρ_Q², so min(|Q|,r₁)² ≤ Cρ_Q²/c_\* ≤ Cκ^{20}. An excursion of q by 0.1 beyond a zero of sin q costs at least c√μ, which is much more than Cρ_Q².
 
 **Lemma 4.7.** (a) δ₁² = 2c_*^{−2}/H; the first point with |Q|²+sin²q ≤ δ₁² is near Π_{l+1} and not near Π_l by Lemma 4.6. (b) and (c): see (e), (d) and F1.
 

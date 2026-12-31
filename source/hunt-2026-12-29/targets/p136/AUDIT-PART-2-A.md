@@ -127,7 +127,7 @@ I found no published result and no preprint which gives, for **all** small H¹ (
 
 ## 7. Section 9
 
-**Lemma 9.1.** ⟨{G,G′}⟩ ≤ 2(n₀+1)²⟨G⟩⟨G′⟩ ≤ 8n₀²⟨G⟩⟨G′⟩ for n₀ ≥ 2. a₀ ≤ 2C₁ϖ. The two Lie sums are at most 2(e^{q_j}−1)a_{j−1}, q_j ≤ 32n₀²C₁ϖ = 1/(8n₀), hence a_j ≤ e^{1/2}a₀ ≤ 2a₀ and (9.4). *Domains:* the total loss of radius is at most Cη ≤ 1, B₈ → B₇ → B₅, and ‖(DΦ^{(j)})^{−1}‖ ≤ 1+2 sup‖η^jDX_{χ_j}‖. *Schwarz lemma:* η^jχ_j(w) = ε^{−2}χ_j(εw), so the unscaled map and remainder do not depend on ε. X_{R_un} starts with degree 2n₀+3 and is ≤ Cε_*η_* on B_{7ε_*}. This gives Cη_*(η/η_*)^{n₀+1} with η_* = c₁n₀^{−3}. No constant depends on n₀.
+**Lemma 9.1.** ⟨{G,G′}⟩ ≤ 2(n₀+1)²⟨G⟩⟨G′⟩ ≤ 8n₀²⟨G⟩⟨G′⟩ for n₀ ≥ 2. a₀ ≤ 2C₁ϖ. The two Lie sums are at most 2(e^{q_j}−1)a_{j−1}, q_j ≤ 32n₀²C₁ϖ = 1/(8n₀), hence a_j ≤ e^{1/2}a₀ ≤ 2a₀ and (9.4). *Domains:* the total loss of radius is at most Cη ≤ 1, B₈ → B₇ → B₅, and ‖(DΦ^{(j)})^{−1}‖ ≤ 1+2 sup‖η^jDX_{χ_j}‖. *Schwarz lemma:* η^jχ_j(w) = ε^{−2}χ_j(εw), so the unscaled map and remainder do not depend on ε. X_{R_un} starts with degree 2n₀+3 and is ≤ Cε_\*η_\* on B_{7ε_\*}. This gives Cη_\*(η/η_\*)^{n₀+1} with η_\* = c₁n₀^{−3}. No constant depends on n₀.
 
 **9.2, 9.3.** n₀ = N+2 ≤ 3N and ηn₀³ ≤ 27ε^{1.9}. (9.7) needs only ηN⁶ ≤ 1. |k·J| ≥ 2Kr−(3/2)Kr = Kr/2 on 𝒰. One denominator contributes (2/(Kr))·K·4 = 8/r to (9.9). For (9.10): 2dd′ contractions, and {g_k,𝔪′} = (2iν/(Kr))g_k²𝔪′ with |ν| ≤ 2d′K gives 4qd′/r; symmetric for q′d. (9.12): 18N²+48N²/r ≤ 66N²/r for r ≤ 1; with h_i, i ≤ N+1: 6N(N+3)+8N(N+3)/r ≤ 56N²/r. All brackets that occur are covered.
 
