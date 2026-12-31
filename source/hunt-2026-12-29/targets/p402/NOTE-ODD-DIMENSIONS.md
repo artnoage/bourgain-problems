@@ -12,7 +12,7 @@
 
  𝓑_χ(h)v(y)=(2πh)^{-n/2}∫_{S^n}|y−y′|^{2i/h}χ(y,y′)v(y′)dy′, 0<h<1.
 
-For a compact set Λ ⊂ S^n let Λ(r)={y∈S^n: dist(y,Λ) ≤ r} and N_n(h;χ,r,Λ)=‖1_{Λ(r)}𝓑_χ(h)1_{Λ(r)}‖_{L²(S^n)→L²(S^n)}. Following [DZ, Def. 1.1], *Λ satisfies the FUP with exponent β∈R* if for every ε₁>0 there is ρ∈(0,1) such that for all C₁ ≥ 1 and all χ there is a C with N_n(h;χ,C₁h^ρ,Λ) ≤ Ch^{β−ε₁} for 0<h<1. Let β_n^*(Λ) be the supremum of these β. By Lemma 6.2 below β_n^*(Λ) ≥ 0; if it is finite, it is itself an admissible exponent (use the exponent β_n^*(Λ)−ε₁/2 with ε₁/2). By Lemma 6.1, β_n^* is invariant under Möbius maps. So for a round p-sphere S ⊂ S^d and a compact Λ ⊂ S the number β_S^*(Λ):=β_p^*(φΛ), where φ:S→S^p is the restriction of a Möbius map of S^d that maps S onto S^p, is well defined: two such φ differ by a Möbius map of S^p.
+For a compact set Λ ⊂ S^n let Λ(r)={y∈S^n: dist(y,Λ) ≤ r} and N_n(h;χ,r,Λ)=‖1_{Λ(r)}𝓑_χ(h)1_{Λ(r)}‖_{L²(S^n)→L²(S^n)}. Following [DZ, Def. 1.1], *Λ satisfies the FUP with exponent β∈R* if for every ε₁>0 there is ρ∈(0,1) such that for all C₁ ≥ 1 and all χ there is a C with N_n(h;χ,C₁h^ρ,Λ) ≤ Ch^{β−ε₁} for 0<h<1. Let β_n^\*(Λ) be the supremum of these β. By Lemma 6.2 below β_n^\*(Λ) ≥ 0; if it is finite, it is itself an admissible exponent (use the exponent β_n^\*(Λ)−ε₁/2 with ε₁/2). By Lemma 6.1, β_n^\* is invariant under Möbius maps. So for a round p-sphere S ⊂ S^d and a compact Λ ⊂ S the number β_S^\*(Λ):=β_p^\*(φΛ), where φ:S→S^p is the restriction of a Möbius map of S^d that maps S onto S^p, is well defined: two such φ differ by a Möbius map of S^p.
 
 For a non-elementary convex cocompact group Γ ⊂ Isom(H^{d+1}) put
 
@@ -27,16 +27,16 @@ For a torsion-free convex cocompact Γ ⊂ Isom(H^{d+1}) with δ_Γ ≤ d/2 let 
 No Zariski density is assumed; Λ_Γ may be contained in a round sphere, or contain round spheres. (For δ_Γ ≥ d/2+ε(d,η) the statement follows from β_d^* ≥ 0; its content is the range (d−1)/2+η ≤ δ_Γ<d/2+ε(d,η).) For d=1 the corresponding statement is due to Bourgain and Dyatlov (arXiv:1704.02909v2, Theorems 1 and 2 and the remarks after them: the gain depends only on δ_Γ∈(0,1) and can be chosen as an increasing function of δ_Γ).
 
 **Corollary 1.** *Let d ≥ 3 be odd.*
- (a) *(Dichotomy for the FUP.) For 0<δ<d let e_*(d,δ) be the infimum of e(Γ) over all normalised Γ ⊂ Isom(H^{d+1}) with δ_Γ=δ (inf∅=+∞). Then e_*(d,δ)=0 for 0<δ ≤ (d−1)/2, and e_*(d,δ)>0 for (d−1)/2<δ<d.*
+ (a) *(Dichotomy for the FUP.) For 0<δ<d let e_\*(d,δ) be the infimum of e(Γ) over all normalised Γ ⊂ Isom(H^{d+1}) with δ_Γ=δ (inf∅=+∞). Then e_\*(d,δ)=0 for 0<δ ≤ (d−1)/2, and e_\*(d,δ)>0 for (d−1)/2<δ<d.*
  (b) *(Gap.) If Γ is torsion-free and (d−1)/2+η ≤ δ_Γ ≤ d/2, then i(Γ) ≥ ε(d,η).*
  (c) *There is ε(d)>0 such that for every non-elementary torsion-free convex cocompact Γ ⊂ Isom(H^{d+1}) with δ_Γ ≤ d/2+ε(d) and every ε₁>0 the resolvent of Γ\H^{d+1} has only finitely many poles in {Im λ>−ε(d)+ε₁}.*
 
 *For example, for d=3 the improvement of the essential gap of a convex cocompact hyperbolic 4-manifold with 1+η ≤ δ_Γ ≤ 3/2 is bounded below by a positive number that depends only on η.*
 
-**Theorem G (reduction of dimension).** *Let 1 ≤ p<d, S ⊂ S^d a round p-sphere and ∅≠Λ ⊂ S compact. Then β_d^*(Λ)=β_S^*(Λ)+(d−p)/2.*
+**Theorem G (reduction of dimension).** *Let 1 ≤ p<d, S ⊂ S^d a round p-sphere and ∅≠Λ ⊂ S compact. Then β_d^\*(Λ)=β_S^\*(Λ)+(d−p)/2.*
 
 **Corollary 2 (limit sets in round spheres).** *Let d ≥ 3, Γ ⊂ Isom(H^{d+1}) non-elementary and convex cocompact, and S a round p-sphere, 1 ≤ p ≤ d, with Λ_Γ ⊂ S.*
- (i) *e(Γ)=β_S^*(Λ_Γ)−(p/2−δ_Γ) ≥ δ_Γ−p/2.*
+ (i) *e(Γ)=β_S^\*(Λ_Γ)−(p/2−δ_Γ) ≥ δ_Γ−p/2.*
  (ii) *If p ≤ 2 and δ_Γ ≥ δ₀∈(0,1), then e(Γ) ≥ min{ε(δ₀),1}, where ε(δ₀)>0 is the number of P402, Theorem 6.*
  (iii) *If p ≥ 3 is odd and δ_Γ ≥ (p−1)/2+η, η∈(0,1], then e(Γ) ≥ ε(p,η), the number of Theorem U in dimension p.*
  (iv) *If p ≥ 3 is the smallest dimension of a round sphere containing Λ_Γ, Λ_Γ≠S and α_S(Γ) ≥ α₀∈(0,1], then e(Γ) ≥ ε′(p,α₀), the number of ALLDIM, Theorem D(a), in dimension p.* (α_S(Γ) is the sphere exponent of ALLDIM §0 of the group Γ|_S, which acts on H^{p+1} by Lemma 7.1, with respect to the round (p−1)-spheres of S.)
@@ -70,7 +70,7 @@ We do not know whether such families exist.
 
 **(Q2) Classical facts.** For a normalised Γ and the Patterson–Sullivan measure μ: cr^δ ≤ μ(B(x,r)) ≤ Cr^δ for x∈Λ, 0<r ≤ 1 (Sullivan 1979, Theorem 7, as quoted in [DZ, §1.3]; if Γ has torsion, pass to a torsion-free subgroup of finite index, which has the same μ); so μ(B(x,r)) ≤ Cr^δ for all x∈R^d, r>0, and Λ_Γ is covered by ≤ Cr^{-δ} balls of radius r∈(0,1).
 
-**(Q3) He–de Saxcé** [HS1], arXiv:1806.06375v3 (27 Jan 2021), Theorem 2.3 (read in the source). For a connected real Lie group G with a left-invariant Riemannian metric, a normed G-module V, A ⊂ G and X ⊂ V, ⟨A,X⟩_s is the set of the elements of V that can be obtained as combinations of sums, differences and products of at most s elements from A and X; p_{V′}:G→GL(V′) is the representation on a subquotient V′; N(·,ρ) is the covering number by ρ-balls. *There is a neighbourhood U of 1 in G such that for all ε₀,κ>0 there are s ≥ 1 and ε>0 such that the following holds for all sufficiently small δ>0. Let A ⊂ U and X ⊂ B_V(0,1) satisfy: (i) there is a Jordan–Hölder sequence 0=V₀<⋯<V_ℓ=V with N(p_{V_{i+1}/V_i}(A),ρ) ≥ δ^ερ^{-κ} for all i and ρ ≥ δ; (ii) for every subspace W ⊂ V which is not a submodule there is a∈A with d(a,(Stab_GW)^∘) ≥ δ^ε; (iii) for every proper submodule W there is x∈X with d(x,W) ≥ δ^ε. Then B_V(0,δ^{ε₀}) ⊂ ⟨A,X⟩_s+B_V(0,δ).*
+**(Q3) He–de Saxcé** [HS1], arXiv:1806.06375v3 (27 Jan 2021), Theorem 2.3 (read in the source). For a connected real Lie group G with a left-invariant Riemannian metric, a normed G-module V, A ⊂ G and X ⊂ V, ⟨A,X⟩\_s is the set of the elements of V that can be obtained as combinations of sums, differences and products of at most s elements from A and X; p_{V′}:G→GL(V′) is the representation on a subquotient V′; N(·,ρ) is the covering number by ρ-balls. *There is a neighbourhood U of 1 in G such that for all ε₀,κ>0 there are s ≥ 1 and ε>0 such that the following holds for all sufficiently small δ>0. Let A ⊂ U and X ⊂ B_V(0,1) satisfy: (i) there is a Jordan–Hölder sequence 0=V₀<⋯<V_ℓ=V with N(p_{V_{i+1}/V_i}(A),ρ) ≥ δ^ερ^{-κ} for all i and ρ ≥ δ; (ii) for every subspace W ⊂ V which is not a submodule there is a∈A with d(a,(Stab_GW)^∘) ≥ δ^ε; (iii) for every proper submodule W there is x∈X with d(x,W) ≥ δ^ε. Then B_V(0,δ^{ε₀}) ⊂ ⟨A,X⟩_s+B_V(0,δ).*
 
 **(Q4) Balog–Szemerédi–Gowers**, asymmetric form of Tao–Vu (Additive Combinatorics, Corollary 2.36), as quoted in O. Khalil, arXiv:2305.00527 (V3), subsection "Asymmetric Balog–Szemerédi–Gowers Lemma" (read there): *let A,B ⊂ R^d be finite, ‖1_A∗1_B‖₂² ≥ 2α|A||B|², |A| ≤ L|B|, 0<α ≤ 1, L ≥ 1, and ε′>0. Then there are A′ ⊂ A, B′ ⊂ B with |A′| ≫ α^{O(1)}L^{-ε′}|A|, |B′| ≫ α^{O(1)}L^{-ε′}|B|, |A′+B′| ≪ α^{-O(1)}L^{ε′}|A′|*, with constants depending on ε′. We use it with ε′=1.
 
@@ -122,7 +122,7 @@ E is covered by ≤ Cr^{-δ} such balls, so μ(E) ≤ Cϵ^{η/4}.
 
 *then |𝐯(x₀)∧⋯∧𝐯(x_n)|·|𝐯(q₀)∧⋯∧𝐯(q_n)| ≤ Cρ. (C depends on d and R.)*
 
-*Proof.* Let m_{ij}=𝔅(𝐯(x_i),𝐯(q_j))=|x_i−q_j|². By (2.3), m_{ij}=m_{i0}m_{0j}/m_{00}+O(ρ). Let V_x=|𝐯(x₀)∧⋯∧𝐯(x_n)|>0. The linear map Ψ: R^{d+2}→R^{n+1}, Ψ(ω)=(𝔅(𝐯(x_i),ω))_i, is surjective; its singular values are ≤ C, and the smallest one is ≥ cV_x, because V_x is the product of the n+1 singular values of the matrix with the rows 𝐯(x_i), which are ≤ C, and 𝔅 is non-degenerate. Its kernel N has dimension d+2−(n+1)=d−p ≤ p=n−1. The space 𝖪={c∈R^{n+1}: Σ_jc_jm_{0j}=0} has dimension n>dim N. For c∈𝖪 put ω_c=Σ_jc_j𝐯(q_j). The orthogonal projection of ω_c to N vanishes for some c∈𝖪 with |c|=1. For this c, Ψ(ω_c)_i=Σ_jc_jm_{ij}=(m_{i0}/m_{00})Σ_jc_jm_{0j}+O(ρ)=O(ρ), and ω_c ⊥ N, so |ω_c| ≤ Cρ/V_x. Hence the smallest singular value of the matrix with the rows 𝐯(q_j) is ≤ Cρ/V_x, and |𝐯(q₀)∧⋯∧𝐯(q_n)| ≤ Cρ/V_x. ∎
+*Proof.* Let m_{ij}=𝔅(𝐯(x_i),𝐯(q_j))=|x_i−q_j|². By (2.3), m_{ij}=m_{i0}m_{0j}/m_{00}+O(ρ). Let V_x=|𝐯(x₀)∧⋯∧𝐯(x_n)|>0. The linear map Ψ: R^{d+2}→R^{n+1}, Ψ(ω)=(𝔅(𝐯(x_i),ω))\_i, is surjective; its singular values are ≤ C, and the smallest one is ≥ cV_x, because V_x is the product of the n+1 singular values of the matrix with the rows 𝐯(x_i), which are ≤ C, and 𝔅 is non-degenerate. Its kernel N has dimension d+2−(n+1)=d−p ≤ p=n−1. The space 𝖪={c∈R^{n+1}: Σ_jc_jm_{0j}=0} has dimension n>dim N. For c∈𝖪 put ω_c=Σ_jc_j𝐯(q_j). The orthogonal projection of ω_c to N vanishes for some c∈𝖪 with |c|=1. For this c, Ψ(ω_c)\_i=Σ_jc_jm_{ij}=(m_{i0}/m_{00})Σ_jc_jm_{0j}+O(ρ)=O(ρ), and ω_c ⊥ N, so |ω_c| ≤ Cρ/V_x. Hence the smallest singular value of the matrix with the rows 𝐯(q_j) is ≤ Cρ/V_x, and |𝐯(q₀)∧⋯∧𝐯(q_n)| ≤ Cρ/V_x. ∎
 
 **Proposition 2.3.** *There is κ₁=κ₁(d,η)∈(0,1) with the following property. Let ε_b∈(0,1), 0<s ≤ τ ≤ τ₀(Γ,ε_b), M=τ^{-1/4}, r∈{s,τ} and a∈S_r. Then for all but CM^{-ε_bκ₁}τ^{-δ} of the elements a′∈S_τ*
 
@@ -140,7 +140,7 @@ E is covered by ≤ Cr^{-δ} such balls, so μ(E) ≤ Cϵ^{η/4}.
 
  ≥ (cκ̃^{n+1}τ^{-(n+3)δ})^n/(Cτ^{-(n+2)δ})^{n−1}=cκ̃^{n(n+1)}τ^{-(2n+2)δ}.
 
-For each such tuple x_i=p_{a′_i} and q_j=q_{b_j} satisfy (2.3) with Cρ instead of ρ: divide (2.6) for (b₀,b_j,a′_i) by (2.6) for (b₀,b_j,a′₀). By Lemma 2.2 one of the numbers V_x=|𝐯(x₀)∧⋯∧𝐯(x_n)|, V_q=|𝐯(q₀)∧⋯∧𝐯(q_n)| is ≤ Cρ^{1/2}.
+For each such tuple x_i=p_{a′\_i} and q_j=q_{b_j} satisfy (2.3) with Cρ instead of ρ: divide (2.6) for (b₀,b_j,a′_i) by (2.6) for (b₀,b_j,a′₀). By Lemma 2.2 one of the numbers V_x=|𝐯(x₀)∧⋯∧𝐯(x_n)|, V_q=|𝐯(q₀)∧⋯∧𝐯(q_n)| is ≤ Cρ^{1/2}.
 
 *Counting.* V_x=|𝐯(x₀)|∏_{i=1}^n dist(𝐯(x_i),L_i), L_i=span(𝐯(x₀),…,𝐯(x_{i−1})), dim L_i ≤ i ≤ p+1, |𝐯(x₀)| ≥ 1. If V_x ≤ Cρ^{1/2}, then dist(𝐯(x_i),L_i) ≤ Cρ^{1/(2n)} for some i. By Lemma 2.1(ii) (note that ρ^{1/(2n)} ≥ ρ ≥ τ^{1/4} ≥ τ) for given a′₀,…,a′_{i−1} there are ≤ Cρ^{η/(16n)}τ^{-δ} such a′_i. So V_x ≤ Cρ^{1/2} holds for at most Cρ^{η/(16n)}τ^{-(2n+2)δ} tuples, and the same bound holds for V_q ≤ Cρ^{1/2}. Hence κ̃^{n(n+1)} ≤ Cρ^{η/(16n)}, which is (2.5).
 
@@ -150,7 +150,7 @@ For each such tuple x_i=p_{a′_i} and q_j=q_{b_j} satisfy (2.3) with Cρ instea
 
 ## 3. Scalar matrices from conformal matrices with non-concentrated conformal factor
 
-CO(d)={tO: t>0, O∈O(d)}. In this section ‖·‖ is the operator norm on M_d=M_d(R), so ‖tO‖=t, and E^{(σ)} is the closed σ-neighbourhood. For 𝒢 ⊂ CO(d) and s∈N let ⟨𝒢⟩_s be the set of all sums ±h₁±⋯±h_m, m ≤ s, in which every h_i is a product of at most s elements of 𝒢∪𝒢^{-1} (the empty product is I). Then ⟨𝒢⟩_s±⟨𝒢⟩_{s′} ⊂ ⟨𝒢⟩_{s+s′} and ⟨𝒢⟩_s·⟨𝒢⟩_{s′} ⊂ ⟨𝒢⟩_{ss′+s+s′}. D=d².
+CO(d)={tO: t>0, O∈O(d)}. In this section ‖·‖ is the operator norm on M_d=M_d(R), so ‖tO‖=t, and E^{(σ)} is the closed σ-neighbourhood. For 𝒢 ⊂ CO(d) and s∈N let ⟨𝒢⟩\_s be the set of all sums ±h₁±⋯±h_m, m ≤ s, in which every h_i is a product of at most s elements of 𝒢∪𝒢^{-1} (the empty product is I). Then ⟨𝒢⟩\_s±⟨𝒢⟩\_{s′} ⊂ ⟨𝒢⟩\_{s+s′} and ⟨𝒢⟩\_s·⟨𝒢⟩\_{s′} ⊂ ⟨𝒢⟩_{ss′+s+s′}. D=d².
 
 **Proposition 3.1.** *Let κ,ε₀∈(0,1). There are s∈N and ε₄∈(0,1), depending only on d,κ,ε₀, and for every C₀ ≥ 1 there is ϱ₀>0 such that for 0<ϱ ≤ ϱ₀: let θ be a probability measure on {g∈CO(d): C₀^{-1} ≤ ‖g‖ ≤ C₀} with*
 
@@ -160,35 +160,35 @@ CO(d)={tO: t>0, O∈O(d)}. In this section ‖·‖ is the operator norm on M_d=
 
 The conformal parts may be anything (for example all equal to I, or a set generating a dense subgroup of SO(d)). First we find a scale ϱ^{c} and an algebra that is adapted to 𝒢 at this scale, and apply the theorem of He and de Saxcé (Q3). Then we improve the scale.
 
-**3.1 Algebras closed under transposition.** A **-subalgebra* is a subalgebra E∋I of M_d with E^T=E.
+**3.1 Algebras closed under transposition.** A *\*-subalgebra* is a subalgebra E∋I of M_d with E^T=E.
 
-(A1) *There are finitely many of them up to conjugation by O(d).* This is classical. R^d is an orthogonal sum of irreducible E-submodules, since orthogonal complements of submodules are submodules. If T: V→W is an isomorphism of irreducible submodules, T^TT commutes with E and is self-adjoint, so it is a scalar, and T is a multiple of an isometry. The commutant K of E in End(V) is a division algebra with K^T=K; for x∈K the element xx^T is again a scalar, so K is R, C or H acting by multiples of isometries, V is isometric to K^n with the standard action, and E|_V=End_K(V) by the density theorem. So up to an orthogonal change of coordinates E consists of all ⊕_i(x_i⊕⋯⊕x_i) (m_i equal blocks), x_i∈Mat_{n_i}(K_i), with Σm_in_i dim_RK_i=d.
+(A1) *There are finitely many of them up to conjugation by O(d).* This is classical. R^d is an orthogonal sum of irreducible E-submodules, since orthogonal complements of submodules are submodules. If T: V→W is an isomorphism of irreducible submodules, T^TT commutes with E and is self-adjoint, so it is a scalar, and T is a multiple of an isometry. The commutant K of E in End(V) is a division algebra with K^T=K; for x∈K the element xx^T is again a scalar, so K is R, C or H acting by multiples of isometries, V is isometric to K^n with the standard action, and E|\_V=End_K(V) by the density theorem. So up to an orthogonal change of coordinates E consists of all ⊕_i(x_i⊕⋯⊕x_i) (m_i equal blocks), x_i∈Mat_{n_i}(K_i), with Σm_in_i dim_RK_i=d.
 
 (A2) If x∈E is invertible, then x^{-1}, |x|=(x^Tx)^{1/2} and |x|^{-1} are in E (they are polynomials in x or x^Tx).
 
 (A3) *As a left E-module, E is a direct sum of simple modules, and each of them is isomorphic to a submodule of R^d:* x↦(xe₁,…,xe_d) embeds E into the semisimple module (R^d)^d.
 
-(A4) *There are a ≥ 1 and c>0, depending only on d, with the following property. Let E be a *-subalgebra, A ⊂ E∩CO(d), ½ ≤ ‖g‖ ≤ 2 for g∈A, and σ∈(0,1]. If A is not contained in F^{(σ)} for any proper *-subalgebra F of E, then A is not contained in F^{(cσ^a)} for any proper subalgebra F∋I of E.*
+(A4) *There are a ≥ 1 and c>0, depending only on d, with the following property. Let E be a \*-subalgebra, A ⊂ E∩CO(d), ½ ≤ ‖g‖ ≤ 2 for g∈A, and σ∈(0,1]. If A is not contained in F^{(σ)} for any proper \*-subalgebra F of E, then A is not contained in F^{(cσ^a)} for any proper subalgebra F∋I of E.*
 
 *Proof of (A4).* By (A1) we may fix E; let m=dim E ≥ 2 (for m=1 there is no proper subalgebra containing I). Let 1 ≤ l<m, let Gr be the Grassmannian of the l-dimensional subspaces of E and P_F the orthogonal projection to F (Hilbert–Schmidt), which depends analytically on F∈Gr. The function
 
  φ(g₁,…,g_m,F)=Σ_i|(1−P_F)g_i|²+Σ_i|g_i^Tg_i−d^{-1}tr(g_i^Tg_i)I|²+|(1−P_F)I|²+Σ_{i,j}|(1−P_F)((P_Fu_i)(P_Fu_j))|²,
 
-(u_i) a basis of E, is real analytic on E^m×Gr. φ(g,F)=0 means that F is a subalgebra, I∈F, and that the g_i lie in F and are 0 or in CO(d)∪(−CO(d))=CO(d). By the Łojasiewicz inequality ([He, Theorem 13]) there are C,a with dist((g,F),{φ=0}) ≤ Cφ(g,F)^{1/(2a)} for ‖g_i‖ ≤ 2 and small φ(g,F). Now let A be as in the statement, F a proper subalgebra with I∈F, dim F=l, A ⊂ F^{(σ₁)}. Choose g₁,…,g_m∈A such that every g∈A is Σt_ig_i with |t_i| ≤ 2 (take linearly independent elements for which the volume |g₁∧⋯∧g_{m′}|, m′=dim span A, is at least half of the supremum, use Cramer's rule, and repeat elements if m′<m). Then φ(g₁,…,g_m,F) ≤ Cσ₁², so there is a zero (g′,F′) of φ with |g_i−g_i′| ≤ Cσ₁^{1/a}. If σ₁ is small, g_i′≠0, so g_i′∈CO(d)∩F′. Then g_i′^{-1}∈F′ and g_i′^T=‖g_i′‖²g_i′^{-1}∈F′. So the algebra F_* generated by I,g₁′,…,g_m′ is a *-subalgebra, it is contained in F′ and therefore proper, and dist(g,F_*) ≤ Σ|t_i||g_i−g_i′| ≤ Cσ₁^{1/a} for all g∈A. Hence σ<Cσ₁^{1/a}. ∎
+(u_i) a basis of E, is real analytic on E^m×Gr. φ(g,F)=0 means that F is a subalgebra, I∈F, and that the g_i lie in F and are 0 or in CO(d)∪(−CO(d))=CO(d). By the Łojasiewicz inequality ([He, Theorem 13]) there are C,a with dist((g,F),{φ=0}) ≤ Cφ(g,F)^{1/(2a)} for ‖g_i‖ ≤ 2 and small φ(g,F). Now let A be as in the statement, F a proper subalgebra with I∈F, dim F=l, A ⊂ F^{(σ₁)}. Choose g₁,…,g_m∈A such that every g∈A is Σt_ig_i with |t_i| ≤ 2 (take linearly independent elements for which the volume |g₁∧⋯∧g_{m′}|, m′=dim span A, is at least half of the supremum, use Cramer's rule, and repeat elements if m′<m). Then φ(g₁,…,g_m,F) ≤ Cσ₁², so there is a zero (g′,F′) of φ with |g_i−g_i′| ≤ Cσ₁^{1/a}. If σ₁ is small, g_i′≠0, so g_i′∈CO(d)∩F′. Then g_i′^{-1}∈F′ and g_i′^T=‖g_i′‖²g_i′^{-1}∈F′. So the algebra F_\* generated by I,g₁′,…,g_m′ is a \*-subalgebra, it is contained in F′ and therefore proper, and dist(g,F_\*) ≤ Σ|t_i||g_i−g_i′| ≤ Cσ₁^{1/a} for all g∈A. Hence σ<Cσ₁^{1/a}. ∎
 
 **3.2 The first scale.** *Constants.* Let c_D=1. For n=D,D−1,…,1 let successively ε₀(n)=ε₀c_n/16, let ε(n)∈(0,1), s(n)∈N be numbers ε,s for which (Q3) holds with ε₀(n),κ instead of ε₀,κ for all pairs G_E=(E^×)^∘ (identity component), V=E with the left multiplication and the norm ‖·‖, where E is a *-subalgebra with dim E=n, and let c_{n−1}=ε(n)c_n/(4a). By (A1) there are finitely many pairs up to isometric isomorphism, so this is possible; also there is r_U∈(0,½) such that {x∈E: ‖x−I‖ ≤ r_U} lies in the neighbourhood U of (Q3) for all these E. Put ε₄=min_nε(n)c_n/8. All these numbers depend only on d,κ,ε₀. Constants C, and "ϱ small", may depend on C₀, too.
 
-Cover {g∈CO(d): C₀^{-2} ≤ ‖g‖ ≤ C₀²} by N_U Borel sets of diameter ≤ r_U/(4C₀²) and put c_U=1/N_U. For 1 ≤ n ≤ D let 𝒫(n) be the statement: *there are a *-subalgebra E with dim E=n, a Borel set 𝒢_* ⊂ 𝒢 with θ(𝒢_*) ≥ c_U^{D−n}θ(𝒢), and h∈𝒢_*, such that h^{-1}𝒢_* ⊂ E^{(ϱ^{c_n})}.* 𝒫(D) is true (E=M_d). Let n be the smallest number for which 𝒫(n) is true, and let E,𝒢_*,h be as in 𝒫(n).
+Cover {g∈CO(d): C₀^{-2} ≤ ‖g‖ ≤ C₀²} by N_U Borel sets of diameter ≤ r_U/(4C₀²) and put c_U=1/N_U. For 1 ≤ n ≤ D let 𝒫(n) be the statement: *there are a \*-subalgebra E with dim E=n, a Borel set 𝒢_\* ⊂ 𝒢 with θ(𝒢_\*) ≥ c_U^{D−n}θ(𝒢), and h∈𝒢_\*, such that h^{-1}𝒢_\* ⊂ E^{(ϱ^{c_n})}.* 𝒫(D) is true (E=M_d). Let n be the smallest number for which 𝒫(n) is true, and let E,𝒢_\*,h be as in 𝒫(n).
 
-There is 𝒢_{**} ⊂ 𝒢_* with θ(𝒢_{**}) ≥ c_Uθ(𝒢_*) such that h^{-1}𝒢_{**} has diameter ≤ r_U/(4C₀²). Fix g₀∈𝒢_{**}. For g∈𝒢_{**} we have ‖g₀^{-1}g−I‖ ≤ r_U/4, and since g₀^{-1}g=(h^{-1}g₀)^{-1}(h^{-1}g) and E is closed under inverses, there is x∈E with ‖g₀^{-1}g−x‖ ≤ Cϱ^{c_n}. Let t=‖g₀^{-1}g‖=‖g‖/‖g₀‖. Then x^Tx=t²I+O(ϱ^{c_n}), |x|=tI+O(ϱ^{c_n}), and
+There is 𝒢_{\*\*} ⊂ 𝒢_\* with θ(𝒢_{\*\*}) ≥ c_Uθ(𝒢_\*) such that h^{-1}𝒢_{\*\*} has diameter ≤ r_U/(4C₀²). Fix g₀∈𝒢_{\*\*}. For g∈𝒢_{\*\*} we have ‖g₀^{-1}g−I‖ ≤ r_U/4, and since g₀^{-1}g=(h^{-1}g₀)^{-1}(h^{-1}g) and E is closed under inverses, there is x∈E with ‖g₀^{-1}g−x‖ ≤ Cϱ^{c_n}. Let t=‖g₀^{-1}g‖=‖g‖/‖g₀‖. Then x^Tx=t²I+O(ϱ^{c_n}), |x|=tI+O(ϱ^{c_n}), and
 
  y_g:=t·x|x|^{-1}∈E∩CO(d), ‖y_g‖=‖g‖/‖g₀‖, ‖y_g−g₀^{-1}g‖ ≤ C₂ϱ^{c_n}.
 
 Let A₀={y_g: g∈𝒢_{**}} ⊂ {x∈E: ‖x−I‖ ≤ r_U}. We apply (Q3) with G=G_E, V=E, A=A₀, X={½I} and ϱ′=ϱ^{c_n} instead of δ. Since G_E is open in E, the G_E-submodules of E are the left ideals. We check the hypotheses.
 
-(i) Let 0=V₀<V₁<⋯<V_ℓ=E be a Jordan–Hölder sequence obtained from (A3). The quotient V_{i+1}/V_i is isomorphic to a submodule U of R^d. If T is an isomorphism, then ‖π(g)−π(g′)‖ ≥ c‖g|_U−g′|_U‖ ≥ c|‖g‖−‖g′‖| for the action π on the quotient and g,g′∈E∩CO(d), because g|_U is ‖g‖ times an isometry. So if π(A₀) is covered by m balls of radius ρ∈[ϱ′,1], then {‖g‖: g∈𝒢_{**}} is covered by Cm intervals of length ρ, and (3.1) gives c_U^Dϱ^{ε₄} ≤ θ(𝒢_{**}) ≤ Cmϱ^{-ε₄}ρ^κ. Hence m ≥ cϱ^{2ε₄}ρ^{-κ} ≥ ϱ′^{ε(n)}ρ^{-κ} for small ϱ. For ρ ≥ 1 this is trivial.
+(i) Let 0=V₀<V₁<⋯<V_ℓ=E be a Jordan–Hölder sequence obtained from (A3). The quotient V_{i+1}/V_i is isomorphic to a submodule U of R^d. If T is an isomorphism, then ‖π(g)−π(g′)‖ ≥ c‖g|\_U−g′|\_U‖ ≥ c|‖g‖−‖g′‖| for the action π on the quotient and g,g′∈E∩CO(d), because g|\_U is ‖g‖ times an isometry. So if π(A₀) is covered by m balls of radius ρ∈[ϱ′,1], then {‖g‖: g∈𝒢_{\*\*}} is covered by Cm intervals of length ρ, and (3.1) gives c_U^Dϱ^{ε₄} ≤ θ(𝒢_{\*\*}) ≤ Cmϱ^{-ε₄}ρ^κ. Hence m ≥ cϱ^{2ε₄}ρ^{-κ} ≥ ϱ′^{ε(n)}ρ^{-κ} for small ϱ. For ρ ≥ 1 this is trivial.
 
-(ii) *A₀ is not contained in F^{(σ)}, σ=½ϱ^{c_{n−1}}, for any proper *-subalgebra F of E.* Otherwise g₀^{-1}𝒢_{**} ⊂ F^{(σ+C₂ϱ^{c_n})} ⊂ F^{(ϱ^{c_{n′}})}, n′=dim F ≤ n−1, because c_{n′} ≤ c_{n−1}<c_n; as θ(𝒢_{**}) ≥ c_U^{D−n+1}θ(𝒢) ≥ c_U^{D−n′}θ(𝒢), 𝒫(n′) would be true (with g₀ in the role of h). By (A4), A₀ is not contained in F^{(c′ϱ^{ac_{n−1}})} for any proper subalgebra F∋I of E, and ac_{n−1}=ε(n)c_n/4. Now let W ⊂ E be a subspace that is not a left ideal, and F={x∈E: xW ⊂ W}, a proper subalgebra with I∈F. If all a∈A₀ had distance <ϱ′^{ε(n)} from the group (Stab_{G_E}W)^∘ ⊂ F in the left-invariant metric of G_E, then, since this metric is comparable with ‖·‖ near I, A₀ ⊂ F^{(Cϱ′^{ε(n)})}=F^{(Cϱ^{ε(n)c_n})}, a contradiction for small ϱ. So the hypothesis (ii) of (Q3) holds.
+(ii) *A₀ is not contained in F^{(σ)}, σ=½ϱ^{c_{n−1}}, for any proper \*-subalgebra F of E.* Otherwise g₀^{-1}𝒢_{\*\*} ⊂ F^{(σ+C₂ϱ^{c_n})} ⊂ F^{(ϱ^{c_{n′}})}, n′=dim F ≤ n−1, because c_{n′} ≤ c_{n−1}<c_n; as θ(𝒢_{\*\*}) ≥ c_U^{D−n+1}θ(𝒢) ≥ c_U^{D−n′}θ(𝒢), 𝒫(n′) would be true (with g₀ in the role of h). By (A4), A₀ is not contained in F^{(c′ϱ^{ac_{n−1}})} for any proper subalgebra F∋I of E, and ac_{n−1}=ε(n)c_n/4. Now let W ⊂ E be a subspace that is not a left ideal, and F={x∈E: xW ⊂ W}, a proper subalgebra with I∈F. If all a∈A₀ had distance <ϱ′^{ε(n)} from the group (Stab_{G_E}W)^∘ ⊂ F in the left-invariant metric of G_E, then, since this metric is comparable with ‖·‖ near I, A₀ ⊂ F^{(Cϱ′^{ε(n)})}=F^{(Cϱ^{ε(n)c_n})}, a contradiction for small ϱ. So the hypothesis (ii) of (Q3) holds.
 
 (iii) A proper left ideal W contains no invertible element, so dist(½I,W) ≥ ½ ≥ ϱ′^{ε(n)}.
 
@@ -204,15 +204,15 @@ By (Q3), for t∈[0,ϱ′^{ε₀(n)}) the matrix (t/2)I is within ϱ′ of a sum
 
 *Proof.* (This is a simple case of a theorem of Skof.) g(x)=f(x)−cx satisfies the same inequality and g(t₀)=0. Let S=sup|g|. For x ≤ t₀/2, |2g(x)| ≤ |g(2x)|+h ≤ S+h. For x>t₀/2, |g(x)| ≤ |g(t₀−x)|+h ≤ (S+h)/2+h. So S ≤ (S+3h)/2. ∎
 
-**Lemma 3.3.** *There is C₈=C₈(d) with the following property. Let 𝒢 ⊂ CO(d), s∈N, 0<r ≤ 1, 0<t₀ ≤ 1/26, and dist(tI,⟨𝒢⟩_s) ≤ r for all t∈[0,t₀]. Then dist(tI,⟨𝒢⟩_{s′}) ≤ C₈r² for all t∈[0,t₀⁴], where s′=20(D+1)s³.*
+**Lemma 3.3.** *There is C₈=C₈(d) with the following property. Let 𝒢 ⊂ CO(d), s∈N, 0<r ≤ 1, 0<t₀ ≤ 1/26, and dist(tI,⟨𝒢⟩\_s) ≤ r for all t∈[0,t₀]. Then dist(tI,⟨𝒢⟩_{s′}) ≤ C₈r² for all t∈[0,t₀⁴], where s′=20(D+1)s³.*
 
 *Proof.* For t∈[0,t₀] choose G_t∈⟨𝒢⟩_s with ‖G_t−tI‖ ≤ 2r and write G_t=tI+rE_t, ‖E_t‖ ≤ 2. Consider the matrices
 
  D₁(t,t′)=E_t+E_{t′}−E_{t+t′} (t,t′,t+t′∈[0,t₀]), D₂(t,t′)=tE_{t′}+t′E_t−E_{tt′} (t,t′∈[0,t₀]).
 
-They are bounded, and up to O(r²) their multiples by r are in ⟨𝒢⟩_{6s²}: G_t+G_{t′}−G_{t+t′}=rD₁(t,t′), G_tG_{t′}−G_{tt′}=rD₂(t,t′)+r²E_tE_{t′}. Let 𝒦 be the closed convex hull of all ±D₁,±D₂.
+They are bounded, and up to O(r²) their multiples by r are in ⟨𝒢⟩\_{6s²}: G_t+G_{t′}−G_{t+t′}=rD₁(t,t′), G_tG_{t′}−G_{tt′}=rD₂(t,t′)+r²E_tE_{t′}. Let 𝒦 be the closed convex hull of all ±D₁,±D₂.
 
-(a) *If X∈𝒦 and t∈[0,t₀], then dist(rtX,⟨𝒢⟩_{17(D+1)s³}) ≤ Cr².* By Carathéodory's theorem X is within r of Σ_{i=0}^Dc_iσ_iD^{(i)}, c_i ≥ 0, Σc_i=1, σ_i=±1, with D^{(i)} among the D₁,D₂. Let H_i∈⟨𝒢⟩_{6s²}, H_i=rD^{(i)}+O(r²). Then Σ_iσ_iG_{tc_i}H_i=Σ_iσ_i(tc_iI+rE_{tc_i})(rD^{(i)}+O(r²))=rtX+O(r²).
+(a) *If X∈𝒦 and t∈[0,t₀], then dist(rtX,⟨𝒢⟩_{17(D+1)s³}) ≤ Cr².* By Carathéodory's theorem X is within r of Σ_{i=0}^Dc_iσ_iD^{(i)}, c_i ≥ 0, Σc_i=1, σ_i=±1, with D^{(i)} among the D₁,D₂. Let H_i∈⟨𝒢⟩\_{6s²}, H_i=rD^{(i)}+O(r²). Then Σ_iσ_iG_{tc_i}H_i=Σ_iσ_i(tc_iI+rE_{tc_i})(rD^{(i)}+O(r²))=rtX+O(r²).
 
 (b) *E_t∈13𝒦 for 0 ≤ t ≤ t₀².* Let ℓ be a linear functional on M_d, h=max_𝒦ℓ=max_𝒦|ℓ|, f(t)=ℓ(E_t). By the definition of 𝒦, f satisfies the hypothesis of Lemma 3.2, and |tf(t′)+t′f(t)−f(tt′)| ≤ h for t,t′∈[0,t₀]. So f(t)=ct+O(3h), and with t=t′=t₀ we get |c|t₀² ≤ h+2t₀·3h+3h ≤ 10h. Hence |ℓ(E_t)| ≤ |c|t+3h ≤ 13h for t ≤ t₀². As ℓ is arbitrary, E_t∈13𝒦.
 
@@ -282,7 +282,7 @@ By (4.2) and Proposition 3.1 every tI, 0 ≤ t ≤ ϱ^{ε₀}, is within ϱ of a
 
 (4.8) #{(a′,b′)∈𝖠_ϱ²: dist(a′−b′,W) ≤ ϱ^{c₆}} ⪅ ϱ^{c₆η}N₁² ⪅ ϱ^{c₆η}#𝒫.
 
-The constants hidden in ⪅ do not depend on ε₃. So, if ε₃ is small (depending on d,η,κ,ε′) and ϱ is small, the left side is <#𝒫, and for every such W there is (a′,b′)∈𝒫 with dist(a′−b′,W)>ϱ^{c₆}. So we find successively (a′_i,b′_i)∈𝒫, 1 ≤ i ≤ p, such that y_i=a′_i−b′_i has distance >ϱ^{c₆} from span(y₁,…,y_{i−1}).
+The constants hidden in ⪅ do not depend on ε₃. So, if ε₃ is small (depending on d,η,κ,ε′) and ϱ is small, the left side is <#𝒫, and for every such W there is (a′,b′)∈𝒫 with dist(a′−b′,W)>ϱ^{c₆}. So we find successively (a′\_i,b′\_i)∈𝒫, 1 ≤ i ≤ p, such that y_i=a′\_i−b′\_i has distance >ϱ^{c₆} from span(y₁,…,y_{i−1}).
 
 *Conclusion.* Let T_i=T(a′_i,b′_i). For t_i∈T_i we have Σt_iy_i∈p𝖠−p𝖠+B(0,2pϱ). The linear map (t_i)↦Σt_iy_i, R^p→R^d, is injective with Jacobian |y₁∧⋯∧y_p| ≥ ϱ^{pc₆}. So the image of ∏T_i is a subset of a p-dimensional subspace of p-dimensional measure ⪆ ϱ^{pc₆+pε₀}, and N(p𝖠−p𝖠) ⪆ ϱ^{-p+pc₆+pε₀}=ϱ^{-p+ε′/2}. By the Plünnecke–Ruzsa inequality and (4.3), N(p𝖠−p𝖠) ⪅ N(𝖠) ≈ q^{-1} ⪅ ϱ^{-p+ε′}. Hence
 
@@ -308,9 +308,9 @@ which is false if ε₃ is small. ∎
 
 (5.2) ∫|g|dν′=∫(∫σ(ζ)e^{i⟨ζ,w⟩}dν′(ζ))dm(w) ≤ (∫|∫σ(ζ)e^{i⟨ζ,w⟩}dν′(ζ)|²dm(w))^{1/2} ≤ (∫∫|g(ζ−ζ′)|dν′(ζ)dν′(ζ′))^{1/2}.
 
-Since g_{u,j−1}(ζ)=E g_{u,j}(X_j^Tζ), we get, with ν′_j the law of gξ, g∼θ_j, ξ∼ν_{j−1},
+Since g_{u,j−1}(ζ)=E g_{u,j}(X_j^Tζ), we get, with ν′\_j the law of gξ, g∼θ_j, ξ∼ν_{j−1},
 
- ∫|g_{u,j−1}|dν_{j−1} ≤ ∫|g_{u,j}|dν′_j ≤ (∫|g_{u,j}|dν_j)^{1/2}.
+ ∫|g_{u,j−1}|dν_{j−1} ≤ ∫|g_{u,j}|dν′\_j ≤ (∫|g_{u,j}|dν_j)^{1/2}.
 
 Integrating over u and iterating (Jensen's inequality) we obtain
 
@@ -380,17 +380,17 @@ Insert this into (5.7), sum over the ≤ Cτ^{-kδ} good tuples, and add the oth
 
 **6.1 Preliminaries.**
 
-**Lemma 6.1.** *Let m be a Möbius map of S^n and Λ ⊂ S^n compact. Then β_n^*(mΛ)=β_n^*(Λ).*
+**Lemma 6.1.** *Let m be a Möbius map of S^n and Λ ⊂ S^n compact. Then β_n^\*(mΛ)=β_n^\*(Λ).*
 
-*Proof.* For y,y′∈S^n, |m(y)−m(y′)|=(|m′(y)||m′(y′)|)^{1/2}|y−y′|, where |m′| is the conformal factor. The map (Uv)(z)=|m′(z)|^{n/2}v(m(z)) is unitary on L²(S^n), and U𝓑_χ(h)U^{-1} has the kernel (2πh)^{-n/2}|m′(z)|^{i/h}|m′(z′)|^{i/h}|z−z′|^{2i/h}χ₁(z,z′) with χ₁(z,z′)=|m′(z)|^{n/2}|m′(z′)|^{n/2}χ(m(z),m(z′)). The unimodular factors commute with 1_{Λ(r)}, and χ₁ is smooth and vanishes near the diagonal. As m^{-1}((mΛ)(r)) ⊂ Λ(Lr), L ≥ 1 a Lipschitz constant of m^{-1}, we get N_n(h;χ,r,mΛ) ≤ N_n(h;χ₁,Lr,Λ). So β_n^*(mΛ) ≥ β_n^*(Λ), and the converse follows by exchanging m and m^{-1}. ∎
+*Proof.* For y,y′∈S^n, |m(y)−m(y′)|=(|m′(y)||m′(y′)|)^{1/2}|y−y′|, where |m′| is the conformal factor. The map (Uv)(z)=|m′(z)|^{n/2}v(m(z)) is unitary on L²(S^n), and U𝓑_χ(h)U^{-1} has the kernel (2πh)^{-n/2}|m′(z)|^{i/h}|m′(z′)|^{i/h}|z−z′|^{2i/h}χ₁(z,z′) with χ₁(z,z′)=|m′(z)|^{n/2}|m′(z′)|^{n/2}χ(m(z),m(z′)). The unimodular factors commute with 1_{Λ(r)}, and χ₁ is smooth and vanishes near the diagonal. As m^{-1}((mΛ)(r)) ⊂ Λ(Lr), L ≥ 1 a Lipschitz constant of m^{-1}, we get N_n(h;χ,r,mΛ) ≤ N_n(h;χ₁,Lr,Λ). So β_n^\*(mΛ) ≥ β_n^\*(Λ), and the converse follows by exchanging m and m^{-1}. ∎
 
-**Lemma 6.2.** *‖𝓑_χ(h)‖_{L²(S^n)→L²(S^n)} ≤ C(χ) for 0<h<1; hence β_n^*(Λ) ≥ 0. If Λ is covered by ≤ C_Λr^{-δ} balls of radius r for every r∈(0,1), then β_n^*(Λ) ≥ n/2−δ. If Λ has at least two points, then β_n^*(Λ) ≤ n/2.*
+**Lemma 6.2.** *‖𝓑_χ(h)‖_{L²(S^n)→L²(S^n)} ≤ C(χ) for 0<h<1; hence β_n^\*(Λ) ≥ 0. If Λ is covered by ≤ C_Λr^{-δ} balls of radius r for every r∈(0,1), then β_n^\*(Λ) ≥ n/2−δ. If Λ has at least two points, then β_n^\*(Λ) ≤ n/2.*
 
-*Proof.* 𝓑_χ^*𝓑_χ has the kernel K(y,y′)=(2πh)^{-n}∫_{S^n}e^{iTΦ(x)}χ̄(x,y)χ(x,y′)dx, T=2/h, Φ(x)=log|x−y′|−log|x−y|. For x∈S^n, y≠x, the gradient of x↦log|x−y| along S^n is −P_xy/|x−y|², P_x the orthogonal projection onto T_xS^n=x^⊥; this is −½ times the image of y under the stereographic projection σ_x from x onto x^⊥, and |σ_x(y)−σ_x(y′)|=2|y−y′|/(|x−y||x−y′|). So |∇Φ(x)|=|y−y′|/(|x−y||x−y′|) ≥ |y−y′|/4 on the support of the amplitude, where |x−y|,|x−y′| ≥ c_χ. There all derivatives of Φ are ≤ C|y−y′| (for |y−y′| ≤ c_χ/2 integrate along the geodesic from y to y′, which stays at distance ≥ c_χ/2 from x; for larger |y−y′| this is trivial). Integrating by parts n+1 times, |K(y,y′)| ≤ Ch^{-n}(1+|y−y′|/h)^{-n−1}, and Schur's test gives ‖𝓑_χ‖² ≤ C. The kernel of 1_{Λ(r)}𝓑_χ1_{Λ(r)} is bounded by Ch^{-n/2}; so N_n(h;χ,r,Λ) ≤ Ch^{-n/2}|Λ(r)| ≤ Ch^{-n/2}r^{n−δ} under the covering hypothesis; with r=C₁h^ρ and ρ→1 we get β_n^* ≥ n/2−δ. Let x₀≠x₁ be in Λ, χ=1 near (x₀,x₁), f=1_{B(x₁,c₀h)} with a small c₀∈(0,1], and h small. For x∈B(x₀,c₀h) the phase (2/h)log|x−y| varies by ≤ 1/2 for y∈B(x₁,c₀h), so |𝓑_χ(h)f(x)| ≥ ch^{-n/2}h^n. Hence the norm of 𝓑_χ(h)f in L²(B(x₀,c₀h)) is ≥ ch^{n}, while ‖f‖ ≤ Ch^{n/2}. Both balls lie in Λ(C₁h^ρ) for C₁ ≥ 1, 0<ρ<1. So N_n(h;χ,C₁h^ρ,Λ) ≥ ch^{n/2}, and β_n^* ≤ n/2. ∎
+*Proof.* 𝓑_χ^\*𝓑_χ has the kernel K(y,y′)=(2πh)^{-n}∫_{S^n}e^{iTΦ(x)}χ̄(x,y)χ(x,y′)dx, T=2/h, Φ(x)=log|x−y′|−log|x−y|. For x∈S^n, y≠x, the gradient of x↦log|x−y| along S^n is −P_xy/|x−y|², P_x the orthogonal projection onto T_xS^n=x^⊥; this is −½ times the image of y under the stereographic projection σ_x from x onto x^⊥, and |σ_x(y)−σ_x(y′)|=2|y−y′|/(|x−y||x−y′|). So |∇Φ(x)|=|y−y′|/(|x−y||x−y′|) ≥ |y−y′|/4 on the support of the amplitude, where |x−y|,|x−y′| ≥ c_χ. There all derivatives of Φ are ≤ C|y−y′| (for |y−y′| ≤ c_χ/2 integrate along the geodesic from y to y′, which stays at distance ≥ c_χ/2 from x; for larger |y−y′| this is trivial). Integrating by parts n+1 times, |K(y,y′)| ≤ Ch^{-n}(1+|y−y′|/h)^{-n−1}, and Schur's test gives ‖𝓑_χ‖² ≤ C. The kernel of 1_{Λ(r)}𝓑_χ1_{Λ(r)} is bounded by Ch^{-n/2}; so N_n(h;χ,r,Λ) ≤ Ch^{-n/2}|Λ(r)| ≤ Ch^{-n/2}r^{n−δ} under the covering hypothesis; with r=C₁h^ρ and ρ→1 we get β_n^\* ≥ n/2−δ. Let x₀≠x₁ be in Λ, χ=1 near (x₀,x₁), f=1_{B(x₁,c₀h)} with a small c₀∈(0,1], and h small. For x∈B(x₀,c₀h) the phase (2/h)log|x−y| varies by ≤ 1/2 for y∈B(x₁,c₀h), so |𝓑_χ(h)f(x)| ≥ ch^{-n/2}h^n. Hence the norm of 𝓑_χ(h)f in L²(B(x₀,c₀h)) is ≥ ch^{n}, while ‖f‖ ≤ Ch^{n/2}. Both balls lie in Λ(C₁h^ρ) for C₁ ≥ 1, 0<ρ<1. So N_n(h;χ,C₁h^ρ,Λ) ≥ ch^{n/2}, and β_n^\* ≤ n/2. ∎
 
-**Lemma 6.3 (smooth amplitudes).** *Let χ̃∈C^∞(S^p×S^p) vanish near the diagonal, and let M∈N, 2M ≥ 3p. There is C such that for all a∈C^{2M}(S^p×S^p) with a=χ̃a, all h∈(0,1) and all Borel sets X ⊂ S^p, ‖1_X𝓑_a(h)1_X‖ ≤ C‖a‖_{C^{2M}}‖1_X𝓑_{χ̃}(h)1_X‖.*
+**Lemma 6.3 (smooth amplitudes).** *Let χ̃∈C^∞(S^p×S^p) vanish near the diagonal, and let M∈N, 2M ≥ 3p. There is C such that for all a∈C^{2M}(S^p×S^p) with a=χ̃a, all h∈(0,1) and all Borel sets X ⊂ S^p, ‖1_X𝓑_a(h)1_X‖ ≤ C‖a‖\_{C^{2M}}‖1_X𝓑_{χ̃}(h)1_X‖.*
 
-*Proof.* Let {Y_{j,m}} be an orthonormal basis of spherical harmonics, Y_{j,m} of degree j, −ΔY_{j,m}=j(j+p−1)Y_{j,m}; there are ≤ C(1+j)^{p−1} of degree j, and ‖Y_{j,m}‖_∞ ≤ C(1+j)^{(p−1)/2}. Expand a(x,y)=Σa_{jmkm′}Y_{j,m}(x)Y_{k,m′}(y). Applying Δ^M in x if j ≥ k and in y if j<k, and integrating by parts, |a_{jmkm′}| ≤ C(1+j+k)^{-2M}‖a‖_{C^{2M}}. So Σ|a_{jmkm′}|‖Y_{j,m}‖_∞‖Y_{k,m′}‖_∞ ≤ C‖a‖_{C^{2M}}Σ_{j,k}(1+j)^{3(p−1)/2}(1+k)^{3(p−1)/2}(1+j+k)^{-2M} ≤ C‖a‖_{C^{2M}}. Since a=aχ̃, 1_X𝓑_a1_X=Σa_{jmkm′}M_{Y_{j,m}}1_X𝓑_{χ̃}1_XM_{Y_{k,m′}} with multiplication operators M_Y; the series converges in operator norm. ∎
+*Proof.* Let {Y_{j,m}} be an orthonormal basis of spherical harmonics, Y_{j,m} of degree j, −ΔY_{j,m}=j(j+p−1)Y_{j,m}; there are ≤ C(1+j)^{p−1} of degree j, and ‖Y_{j,m}‖\_∞ ≤ C(1+j)^{(p−1)/2}. Expand a(x,y)=Σa_{jmkm′}Y_{j,m}(x)Y_{k,m′}(y). Applying Δ^M in x if j ≥ k and in y if j<k, and integrating by parts, |a_{jmkm′}| ≤ C(1+j+k)^{-2M}‖a‖\_{C^{2M}}. So Σ|a_{jmkm′}|‖Y_{j,m}‖\_∞‖Y_{k,m′}‖\_∞ ≤ C‖a‖\_{C^{2M}}Σ_{j,k}(1+j)^{3(p−1)/2}(1+k)^{3(p−1)/2}(1+j+k)^{-2M} ≤ C‖a‖\_{C^{2M}}. Since a=aχ̃, 1_X𝓑_a1_X=Σa_{jmkm′}M_{Y_{j,m}}1_X𝓑_{χ̃}1_XM_{Y_{k,m′}} with multiplication operators M_Y; the series converges in operator norm. ∎
 
 **Lemma 6.4 (coordinates near S^p).** *Let 1 ≤ p<d and S^p=S^d∩(R^{p+1}×0). For y∈S^d with |y″|<1 write y=(b y′,y″), y′∈S^p, y″∈R^{d−p}, b=(1−|y″|²)^{1/2}.*
  (a) *dy=(1−|y″|²)^{(p−1)/2}dy′dy″.*
@@ -401,20 +401,20 @@ Insert this into (5.7), sum over the ≤ Cτ^{-kδ} good tuples, and add the oth
 
 **6.2 The proof.** By Lemma 6.1 (in dimensions d and p) we may assume S=S^p=S^d∩(R^{p+1}×0). Write N_d(h;χ,r)=N_d(h;χ,r,Λ) and N_p(h;χ,r) for the operators on S^d and S^p. If Λ is one point, then 𝓑_χ(h)=0 on Λ(r) for small r and both sides are +∞. Otherwise both sides are finite (Lemma 6.2).
 
-**Step 1: β_d^*(Λ) ≥ β_p^*(Λ)+(d−p)/2.** *Claim.* Let 1/2 ≤ ρ<1, C₁ ≥ 1, χ∈C^∞(S^d×S^d) with χ(x,y)=0 for |x−y|<c_χ, c_χ ≤ 1. Let χ̃∈C^∞(S^p×S^p), χ̃=1 for |x′−y′| ≥ c_χ/2, χ̃=0 for |x′−y′| ≤ c_χ/4. There are h₀∈(0,1), C with
+**Step 1: β_d^\*(Λ) ≥ β_p^\*(Λ)+(d−p)/2.** *Claim.* Let 1/2 ≤ ρ<1, C₁ ≥ 1, χ∈C^∞(S^d×S^d) with χ(x,y)=0 for |x−y|<c_χ, c_χ ≤ 1. Let χ̃∈C^∞(S^p×S^p), χ̃=1 for |x′−y′| ≥ c_χ/2, χ̃=0 for |x′−y′| ≤ c_χ/4. There are h₀∈(0,1), C with
  N_d(h;χ,C₁h^ρ) ≤ Ch^{(d−p)/2−(1−ρ)(d−p)}N_p(h;χ̃,2C₁h^ρ), 0<h ≤ h₀.
 
 *Proof.* Let r=C₁h^ρ, h small. For |x″|,|y″| ≤ r put a_{x″y″}(x′,y′)=e^{iϑ(x′,y′)}χ(x,y) with ϑ of Lemma 6.4(c) for c₀=c_χ/2. If χ(x,y)≠0, then |x′−y′|² ≥ c_χ²−4r² ≥ c_χ²/4; so a_{x″y″}=χ̃a_{x″y″} is well defined, and its C^{2M}-norm is ≤ C, uniformly in x″,y″,h, since r²/h ≤ C₁²h^{2ρ−1} ≤ C. Let v∈L²(S^d), supp v ⊂ Λ(r). By Lemma 6.4(b), v(·,y″)=0 unless |y″| ≤ r, and v(·,y″) is supported in Λ_p(2r). For x∈Λ(r) we have x′∈Λ_p(2r), |x″| ≤ r and by Lemma 6.4(a)
- 𝓑_χ(h)v(x)=(2πh)^{-(d−p)/2}∫_{|y″| ≤ r}[𝓑^p_{a_{x″y″}}(h)v(·,y″)](x′)(1−|y″|²)^{(p−1)/2}dy″,
-𝓑^p the operator on S^p. By Lemma 6.3, ‖1_{Λ_p(2r)}𝓑^p_{a_{x″y″}}1_{Λ_p(2r)}‖ ≤ CN_p(h;χ̃,2r). So ‖𝓑_χv(·,x″)‖_{L²(Λ_p(2r))} ≤ Ch^{-(d−p)/2}N_p∫_{|y″| ≤ r}‖v(·,y″)‖dy″ ≤ Ch^{-(d−p)/2}N_pr^{(d−p)/2}‖v‖. Taking the L²-norm over |x″| ≤ r gives ‖1_{Λ(r)}𝓑_χv‖ ≤ Ch^{-(d−p)/2}r^{d−p}N_p(h;χ̃,2r)‖v‖. ∎(claim)
+ 𝓑_χ(h)v(x)=(2πh)^{-(d−p)/2}∫_{|y″| ≤ r}\[𝓑^p_{a_{x″y″}}(h)v(·,y″)](x′)(1−|y″|²)^{(p−1)/2}dy″,
+𝓑^p the operator on S^p. By Lemma 6.3, ‖1_{Λ_p(2r)}𝓑^p_{a_{x″y″}}1_{Λ_p(2r)}‖ ≤ CN_p(h;χ̃,2r). So ‖𝓑_χv(·,x″)‖\_{L²(Λ_p(2r))} ≤ Ch^{-(d−p)/2}N_p∫_{|y″| ≤ r}‖v(·,y″)‖dy″ ≤ Ch^{-(d−p)/2}N_pr^{(d−p)/2}‖v‖. Taking the L²-norm over |x″| ≤ r gives ‖1_{Λ(r)}𝓑_χv‖ ≤ Ch^{-(d−p)/2}r^{d−p}N_p(h;χ̃,2r)‖v‖. ∎(claim)
 
 Let β be an admissible exponent for Λ in S^p, ε₁>0, and ρ₀ the number of the definition for ε₁/2. Let ρ=max{ρ₀,1/2,1−ε₁/(2(d−p))}<1. For all C₁,χ and 0<h ≤ h₀, N_p(h;χ̃,2C₁h^ρ) ≤ N_p(h;χ̃,2C₁h^{ρ₀}) ≤ Ch^{β−ε₁/2}, so N_d(h;χ,C₁h^ρ) ≤ Ch^{β+(d−p)/2−ε₁}. For h∈(h₀,1), N_d ≤ C by Lemma 6.2. So β+(d−p)/2 is admissible in S^d.
 
-**Step 2: β_p^*(Λ) ≥ β_d^*(Λ)−(d−p)/2.** *Claim.* Let 1/2 ≤ ρ<1, C₁ ≥ 1, and χ∈C^∞(S^p×S^p) with χ(x′,y′)=0 for |x′−y′|<c₁, c₁ ≤ 1. There are χ^{(1)}∈C^∞(S^p×S^p) and 𝛘∈C^∞(S^d×S^d), both vanishing near the diagonal, and h₀,C with
+**Step 2: β_p^\*(Λ) ≥ β_d^\*(Λ)−(d−p)/2.** *Claim.* Let 1/2 ≤ ρ<1, C₁ ≥ 1, and χ∈C^∞(S^p×S^p) with χ(x′,y′)=0 for |x′−y′|<c₁, c₁ ≤ 1. There are χ^{(1)}∈C^∞(S^p×S^p) and 𝛘∈C^∞(S^d×S^d), both vanishing near the diagonal, and h₀,C with
  N_p(h;χ,C₁h^ρ) ≤ Ch^{-(d−p)/2}N_d(h;𝛘,3C₁h^ρ)+ChN_p(h;χ^{(1)},C₁h^ρ), 0<h ≤ h₀.
 
 *Proof.* Let χ^{(1)}=1 for |x′−y′| ≥ c₁ and =0 for |x′−y′| ≤ c₁/2. Let ζ∈C_c^∞(R^{d−p}), ζ=1 near 0, ζ(z)=0 for |z| ≥ c₁/4. Then 𝛘(x,y)=χ(x′,y′)ζ(x″)ζ(y″) (0 if |x″| ≥ 1 or |y″| ≥ 1) is smooth on S^d×S^d, and where it is not 0, |x−y|² ≥ c₁²−4(c₁/4)² ≥ c₁²/2 by Lemma 6.4(c). Let r=C₁h^ρ ≤ 1/3; note h ≤ r. Let g∈L²(S^p) with supp g ⊂ Λ_p(r), and v(y)=h^{-(d−p)/2}1_{|y″|<h}g(y′). Then ‖v‖ ≤ C‖g‖, and supp v ⊂ Λ(3r) by Lemma 6.4(b). Let x′∈Λ_p(r), |x″|<h, h small. By Lemma 6.4(c) with c₀=c₁ and with h in place of r, for |y″|<h
- e^{iϑ}χ(x′,y′)(1−|y″|²)^{(p−1)/2}=χ(x′,y′)+hψ_{x″y″}(x′,y′), ψ_{x″y″}=χ^{(1)}ψ_{x″y″}, ‖ψ_{x″y″}‖_{C^{2M}} ≤ C,
+ e^{iϑ}χ(x′,y′)(1−|y″|²)^{(p−1)/2}=χ(x′,y′)+hψ_{x″y″}(x′,y′), ψ_{x″y″}=χ^{(1)}ψ_{x″y″}, ‖ψ_{x″y″}‖\_{C^{2M}} ≤ C,
 because the derivatives of ϑ are O(h²/h) and 1−(1−|y″|²)^{(p−1)/2}=O(h²). So, with c₂=(2π)^{-(d−p)/2}ω_{d−p}>0 and the average over |y″|<h,
  𝓑_𝛘(h)v(x)=c₂[𝓑^p_χ(h)g(x′)+h·avg_{|y″|<h}𝓑^p_{ψ_{x″y″}}(h)g(x′)].
 By Lemma 6.3, ‖1_{Λ_p(r)}𝓑^p_{ψ_{x″y″}}g‖ ≤ CN_p(h;χ^{(1)},r)‖g‖. The set {x′∈Λ_p(r),|x″|<h} is contained in Λ(3r). Integrating over it, ‖1_{Λ(3r)}𝓑_𝛘v‖ ≥ ch^{(d−p)/2}(‖1_{Λ_p(r)}𝓑^p_χg‖−ChN_p(h;χ^{(1)},r)‖g‖). On the other hand ‖1_{Λ(3r)}𝓑_𝛘v‖ ≤ CN_d(h;𝛘,3r)‖g‖. Take the supremum over g. ∎(claim)
@@ -430,13 +430,13 @@ Let β be admissible for Λ in S^d, ε₁>0, ρ=max(ρ₀,1/2) with ρ₀ the nu
 **Proof of Corollary 1.** (a) e(Γ) ≥ 0 always. For δ ≤ (d−1)/2=⌊(d−1)/2⌋ and every η′>0, (Q7)(b) gives a normalised Γ with δ_Γ=δ and e(Γ) ≤ η′; so e_*(d,δ)=0. For δ>(d−1)/2 use Theorem U with η=min{1,δ−(d−1)/2}. (b) As δ_Γ<d, Λ_Γ≠S^d, and we may normalise Γ. By Theorem U and (Q8), i(Γ) ≥ e(Γ) ≥ ε(d,η).
 (c) Let ε₀=ε(d,1/4) ≤ ½ and ε(d)=ε₀/2 ≤ 1/4. Let Γ be as in (c). If δ_Γ<d/2−1/4, then R(λ) is holomorphic in {Im λ>−1/4} ⊃ {Im λ>−ε(d)}. If d/2−1/4 ≤ δ_Γ ≤ d/2+ε(d), then δ_Γ ≥ (d−1)/2+1/4 and δ_Γ<d; by Theorem U the FUP holds with the exponent d/2−δ_Γ+ε₀ ≥ ε₀−ε(d)=ε(d)>0, and (Q8) gives the assertion. ∎
 
-**Lemma 7.1.** *Let Γ ⊂ Isom(H^{d+1}) be non-elementary and convex cocompact, and let S be the round sphere of smallest dimension p that contains Λ_Γ; 1 ≤ p ≤ d. Let H_S be the totally geodesic (p+1)-dimensional subspace with ∂H_S=S. Then ΓS=S, the restriction Γ→Isom(H_S)≅Isom(H^{p+1}) has a finite kernel, and its image Γ|_S is discrete, non-elementary and convex cocompact, with limit set Λ_Γ and exponent δ_Γ. If S₁ ⊃ S is a round q-sphere, p<q ≤ d, then there is a non-elementary, convex cocompact and orientation preserving group Γ₁ ⊂ Isom(H_{S₁})≅Isom(H^{q+1}) with limit set Λ_Γ and exponent δ_Γ.*
+**Lemma 7.1.** *Let Γ ⊂ Isom(H^{d+1}) be non-elementary and convex cocompact, and let S be the round sphere of smallest dimension p that contains Λ_Γ; 1 ≤ p ≤ d. Let H_S be the totally geodesic (p+1)-dimensional subspace with ∂H_S=S. Then ΓS=S, the restriction Γ→Isom(H_S)≅Isom(H^{p+1}) has a finite kernel, and its image Γ|\_S is discrete, non-elementary and convex cocompact, with limit set Λ_Γ and exponent δ_Γ. If S₁ ⊃ S is a round q-sphere, p<q ≤ d, then there is a non-elementary, convex cocompact and orientation preserving group Γ₁ ⊂ Isom(H_{S₁})≅Isom(H^{q+1}) with limit set Λ_Γ and exponent δ_Γ.*
 
-*Proof.* The intersection of two round spheres is a round sphere, a point or empty, and Λ_Γ is infinite. So S is unique, and ΓS=S because ΓΛ_Γ=Λ_Γ. Hence ΓH_S=H_S. Let o∈H_S. The elements of the kernel fix o, so the kernel is finite. Γ acts properly discontinuously on H_S, so Γ|_S is discrete. The convex hull of Λ_Γ is contained in H_S, and Γ acts on it cocompactly; so Γ|_S is convex cocompact, and its limit set is Λ_Γ. The Poincaré series of Γ at o is the one of Γ|_S multiplied by the order of the kernel. For the last statement use the hyperboloid model: H_{S₁} ⊂ R^{1,q+1}=R^{1,p+1}⊕R^{q−p} and H_S=H_{S₁}∩R^{1,p+1}. Let r be a reflection of R^{q−p}. For g∈Γ|_S let ĝ=g⊕1 or g⊕r such that ĝ preserves the orientation of H_{S₁}; g↦ĝ is an injective homomorphism into Isom(H_{S₁}). Its image Γ₁ preserves H_S and acts there as Γ|_S; so Γ₁ is discrete, its limit set is Λ_Γ, it acts cocompactly on the convex hull of Λ_Γ, and it has the exponent δ_Γ. ∎
+*Proof.* The intersection of two round spheres is a round sphere, a point or empty, and Λ_Γ is infinite. So S is unique, and ΓS=S because ΓΛ_Γ=Λ_Γ. Hence ΓH_S=H_S. Let o∈H_S. The elements of the kernel fix o, so the kernel is finite. Γ acts properly discontinuously on H_S, so Γ|\_S is discrete. The convex hull of Λ_Γ is contained in H_S, and Γ acts on it cocompactly; so Γ|\_S is convex cocompact, and its limit set is Λ_Γ. The Poincaré series of Γ at o is the one of Γ|\_S multiplied by the order of the kernel. For the last statement use the hyperboloid model: H_{S₁} ⊂ R^{1,q+1}=R^{1,p+1}⊕R^{q−p} and H_S=H_{S₁}∩R^{1,p+1}. Let r be a reflection of R^{q−p}. For g∈Γ|\_S let ĝ=g⊕1 or g⊕r such that ĝ preserves the orientation of H_{S₁}; g↦ĝ is an injective homomorphism into Isom(H_{S₁}). Its image Γ₁ preserves H_S and acts there as Γ|_S; so Γ₁ is discrete, its limit set is Λ_Γ, it acts cocompactly on the convex hull of Λ_Γ, and it has the exponent δ_Γ. ∎
 
 **Proof of Corollary 2.** Let S be a round p-sphere containing Λ_Γ. By Theorem G (for p=d there is nothing to prove) and the definition of e(Γ),
 
-(7.1) e(Γ)=β_S^*(Λ_Γ)+(d−p)/2−d/2+δ_Γ=β_S^*(Λ_Γ)−(p/2−δ_Γ).
+(7.1) e(Γ)=β_S^\*(Λ_Γ)+(d−p)/2−d/2+δ_Γ=β_S^\*(Λ_Γ)−(p/2−δ_Γ).
 
 (i) β_S^*(Λ_Γ) ≥ 0 by Lemma 6.2. If Λ_Γ=S, then δ_Γ=p, and (i) gives e(Γ) ≥ p/2. This proves (ii) for Λ_Γ=S with p=2, and (iii) for Λ_Γ=S.
 
@@ -461,7 +461,7 @@ Let β be admissible for Λ in S^d, ε₁>0, ρ=max(ρ₀,1/2) with ρ₀ the nu
 
 ## 9. What is new and what is due to others
 
-**New, as far as we know** (search described below): Theorem U and Corollary 1 for d ≥ 3 (for δ_Γ close to d/2 see the item on Wu–Peng and Peng–Wu below); Proposition 2.3 (non-concentration of the conformal factor without any hypothesis except δ>⌈d/2⌉−1); Proposition 3.1 (scalars from conformal matrices with non-concentrated norms, whatever their rotational parts are); Theorem G in the exact form β_d^*(Λ)=β_S^*(Λ)+(d−p)/2 (the case Λ=S¹ ⊂ S² was known, see below); Corollaries 2 and 3.
+**New, as far as we know** (search described below): Theorem U and Corollary 1 for d ≥ 3 (for δ_Γ close to d/2 see the item on Wu–Peng and Peng–Wu below); Proposition 2.3 (non-concentration of the conformal factor without any hypothesis except δ>⌈d/2⌉−1); Proposition 3.1 (scalars from conformal matrices with non-concentrated norms, whatever their rotational parts are); Theorem G in the exact form β_d^\*(Λ)=β_S^\*(Λ)+(d−p)/2 (the case Λ=S¹ ⊂ S² was known, see below); Corollaries 2 and 3.
 
 **Due to others.**
 - *Bourgain–Dyatlov*, arXiv:1704.02909v2: the case d=1, and the idea that the gain can depend on δ only, by the discretised sum-product theorem applied to the derivatives of the group elements. In their §1.1 they consider a group which acts on H³ and preserves a circle; this is an instance of the phenomenon behind Theorem G. *Jin–Zhang–Zhang*, arXiv:2601.19663v1, Proposition 3.16, prove the exponent 1/2 for Λ=S¹ ⊂ S² by treating the normal variable as a parameter; this is the inequality ≥ of Theorem G for d=2, p=1, Λ=S.

@@ -77,10 +77,10 @@ The lemma is stated for functions with |∂^βp| ≤ 1 but applied to functions 
 
 | case | step [σ,σ′) | fixed in the block | depends on the small cube | why the set is thin | exponent |
 |---|---|---|---|---|---|
-| g1 | [j₀+⌈w/3⌉, j₀+⌈w/3⌉+⌊w/4⌋) | S, S′, x_*, y_*, x₀, y₀ | nothing | S is flat in A and transversal to the direction ν′ | −122499.5 |
-| g2 | [j₀+r, l₀) | S, S′, y_*, λ, λ′ | x_*(A′) | Lemma 3; S is young | −1798 |
-| g3 | [l₁, j₁−r) | S, S′, x_*, λ, λ′ | y_*(B) | Lemma 3 with exchanged roles; S′ is young | −1797.5 |
-| g4 | [l₁, j₁−r) | S, S′, x_*, x₀, a_g | y_*(B) | y is near S; S′ is large and young | −297.5 |
+| g1 | [j₀+⌈w/3⌉, j₀+⌈w/3⌉+⌊w/4⌋) | S, S′, x_\*, y_\*, x₀, y₀ | nothing | S is flat in A and transversal to the direction ν′ | −122499.5 |
+| g2 | [j₀+r, l₀) | S, S′, y_\*, λ, λ′ | x_\*(A′) | Lemma 3; S is young | −1798 |
+| g3 | [l₁, j₁−r) | S, S′, x_\*, λ, λ′ | y_\*(B) | Lemma 3 with exchanged roles; S′ is young | −1797.5 |
+| g4 | [l₁, j₁−r) | S, S′, x_\*, x₀, a_g | y_\*(B) | y is near S; S′ is large and young | −297.5 |
 
 Positions of the steps: in g1, σ−j₀ ≥ w/3 and j₁−σ′ ≥ 5w/12−1 ≥ w/4, so (i) and (ii) hold; in g2, j₁−σ′=w−s_I; in g3 and g4, σ−j₀=w−s_I.
 
@@ -101,7 +101,7 @@ Positions of the steps: in g1, σ−j₀ ≥ w/3 and j₁−σ′ ≥ 5w/12−1 
 
 **(c) Constants.** The constant per step depends only on Γ,𝓜,d: not on K, L, w or the position. Steps of length 1 (also at lost levels) cost M₂ each, in total ≤ M₂^n ≤ h^{-log M₂/log K}. This is harmless because K is chosen after M₂.
 
-**(d) The cases (g2)–(g4).** Fixed and varying points are used exactly as in the table above. The slab is the same for the whole block: in g2, λ depends only on (S,S′,y_*,g′), and y_* belongs to the fixed cube B_{l₁} ⊃ B′; in g3 the same holds with x_*∈3A_{l₀}; in g4 the centre −a_g/2 depends only on (S,x₀). The special configurations:
+**(d) The cases (g2)–(g4).** Fixed and varying points are used exactly as in the table above. The slab is the same for the whole block: in g2, λ depends only on (S,S′,y_\*,g′), and y_\* belongs to the fixed cube B_{l₁} ⊃ B′; in g3 the same holds with x_\*∈3A_{l₀}; in g4 the centre −a_g/2 depends only on (S,x₀). The special configurations:
 - *p+q<d, S=S′, S ⊂ S′:* θ≡1, so e₀=1 and only case g1 occurs. Different dimensions play no role, since each gain uses one pair of normals.
 - *y on S:* then D_S(y)=0 and Lemma 3 says nothing. The text excludes this in g2 by ω₁=1. If ω₁=0, the window is treated by g1, g3 or g4, or it is bad and Lemma 13(b2) applies.
 - *Centre far away:* the position of the centre is never used, only R(S) ≥ K^{-j₀} and R(S′) ≥ hK^{j₁}.
@@ -109,7 +109,7 @@ Positions of the steps: in g1, σ−j₀ ≥ w/3 and j₁−σ′ ≥ 5w/12−1 
 
 **(e) Lemma 13.** Correct.
 - Maximality is used twice. No 𝐜″∈F_i with u″ ≤ j₀ exists, because I_{𝐜″,𝐜′} would strictly contain I. And a window Ĩ ⊃ I_{𝐜_*,𝐜′} exists.
-- The fixed pair of Ĩ is harmless: for *every* pair (𝐜₁,𝐜₁′) of Ĩ we have 𝐜₁∈F_i, so u₁ ≥ u_*, and the left end of Ĩ lies between u₁ and u_*. So Ĩ begins at the birth of its own x-sphere.
+- The fixed pair of Ĩ is harmless: for *every* pair (𝐜₁,𝐜₁′) of Ĩ we have 𝐜₁∈F_i, so u₁ ≥ u_\*, and the left end of Ĩ lies between u₁ and u_\*. So Ĩ begins at the birth of its own x-sphere.
 - First and last level: I^* ⊂ [v′,u′] or [u,v], so I^* ⊂ 𝕁. The contradictions u₁=2 against u₁>j₀ ≥ 2, and u₁′=n−3 against u₁′<j₁−1 ≤ n−3, are correct.
 - Windows with w<q are counted correctly: each lost level is adjacent to at most two windows.
 - Independent test of 6.3, 6.4 and the claim in Lemma 13 with small constants: 9312886 configurations (exhaustive for 6 to 10 levels with at most 3 intervals per side, all pairs of a window, all admissible ω, 2393264 bad windows) and 600000 random ones; no failure.
@@ -140,7 +140,7 @@ All tests use my own code and are [N]. The scripts are in the folder `checks` (n
 (In g2–g4, ε is the bound for θ or for dist(y,S).)
 
 - *Orthogonal pairs* are the worst simple examples. There 𝒱_S⊥𝒱_{S′}, so θ=D_S(y)D_{S′}(x)/(2|x−y|²), which vanishes for all x if y∈S. [H]: near S∩S′ the kernel does not oscillate as long as dist(x,S′)·dist(y,S) ≲ h^{1/2}, which gives h^{1/4}.
-- *The bits e₁,e₂ are necessary.* In one g3 configuration x_* was close to S′ (1/D_{S′}(x_*)=28b′). Then all cubes B had θ<1/16 and there was no gain. The slab has width θ/D_{S′}(x_*), not θR(S′), exactly as in Lemma 3.
+- *The bits e₁,e₂ are necessary.* In one g3 configuration x_\* was close to S′ (1/D_{S′}(x_\*)=28b′). Then all cubes B had θ<1/16 and there was no gain. The slab has width θ/D_{S′}(x_\*), not θR(S′), exactly as in Lemma 3.
 - *Two generations, the most degenerate case I found.* S₁ is the unit circle; at about h^{-1/2} equidistant points it is crossed orthogonally by small circles of radius ~h^{1/2}. Points follow S₁ at scales ≥ h^{1/2} and a small circle below. If y is a crossing point, θ vanishes for all x∈S₁. The proof handles this: a small circle S₂′ has distance ≳ 1 from x_*, so e₂=1, and the window ends within O(1) levels of the birth of S₂′, so one of g1, g2, g3 applies. If the small circles are replaced by straight segments (pieces of h^{-1/2} large circles), Lemma 5(a) fails, the argument of Section 8 breaks down, and the measured decay is slower (mean exponent 0.27).
 - *Without Lemma 5(a)* the version without a group is false: for the family of all unit circles in a ball of radius 10, every point of the concentric ball of radius 9 is (W,1)-spherical at every scale ≤ 1. So local finiteness is really needed.
 - The author's two scripts run, and the numbers in Section 13 are reproduced.

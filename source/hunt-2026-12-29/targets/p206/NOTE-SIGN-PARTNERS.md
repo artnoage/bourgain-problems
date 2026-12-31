@@ -112,17 +112,17 @@ Proof. On a coset t_0 + N_1^{−1}Z/Z the vector Nt is constant. By restriction 
 Suppose not. Then there are N_1 → ∞, (t_0,y,x) → (t*,y*,x*) and v = v^{(N_1)} with avg|v|² = 1 and avg θ|v|² → 0. For r ∈ R let v_r(i) = P^{−1} Σ_j v(i + jN_1/P) e(−rj/P) = Σ_{s≡r mod P} vhat(s) e(si/N_1); here only |s| ≤ L contributes, and |vhat(s)| ≤ 1.
 After passing to a subsequence v_r(i) − p_r(i/N_1) → 0 uniformly, where p_r is a trigonometric polynomial with frequencies s ≡ r mod P, |s| ≤ L. Put p = (p_r)_{r∈R} : T → C^R.
 
-For τ ∈ T let J(τ) = {j : θ(t*+τ+j/P,y*,x*) = 0}; |J(τ)| ≤ ν = ν_P(θ). Every τ_0 has a neighbourhood U such that θ(t_0+τ+j/P,y,x) ≥ δ > 0 for τ ∈ U, j ∉ J(τ_0) and N_1 large. So
+For τ ∈ T let J(τ) = {j : θ(t\*+τ+j/P,y\*,x\*) = 0}; |J(τ)| ≤ ν = ν_P(θ). Every τ_0 has a neighbourhood U such that θ(t_0+τ+j/P,y,x) ≥ δ > 0 for τ ∈ U, j ∉ J(τ_0) and N_1 large. So
  the average over i of 1[i/N_1 ∈ U]|v(i+jN_1/P)|² tends to 0 for j ∉ J(τ_0). (2.1)
-Since (v_r(i))_r = P^{−1} Σ_j v(i+jN_1/P) V_j, (2.1) shows that every linear functional ℓ on C^R which vanishes on W(J(τ_0)) satisfies ∫_U |ℓ(p(τ))|² dτ = 0. The trigonometric polynomial ℓ∘p vanishes on U, so everywhere. Hence p(τ) ∈ W(J_1) for ALL τ, with one fixed J_1 = J(τ_0).
+Since (v_r(i))\_r = P^{−1} Σ_j v(i+jN_1/P) V_j, (2.1) shows that every linear functional ℓ on C^R which vanishes on W(J(τ_0)) satisfies ∫_U |ℓ(p(τ))|² dτ = 0. The trigonometric polynomial ℓ∘p vanishes on U, so everywhere. Hence p(τ) ∈ W(J_1) for ALL τ, with one fixed J_1 = J(τ_0).
 Moreover p_r(τ+g/P) = e(rg/P) p_r(τ), and diag(e(rg/P)) maps V_j to V_{j−g}. So p(τ) ∈ W(J_1 − g) for all g ∈ Z/P. As |R| ≥ 2ν, repeated use of Lemma 2.1(ii) gives p(τ) ∈ W(∩_g (J_1 − g)) = W(∅) = 0 (J_1 ≠ Z/P because |J_1| ≤ |R|/2 < P). So v_r → 0 uniformly for r ∈ R.
 Now let τ_0 and U be as above. By (2.1), Σ_{j∈J(τ_0)} v(i+jN_1/P) V_j → 0 in the mean square over i/N_1 ∈ U, and the V_j, j ∈ J(τ_0), are independent. So (2.1) holds for all j. Cover T by finitely many such U: avg|v|² → 0, a contradiction. ∎
 
 **Lemma 2.4 (corrections).** Let θ ∈ C^∞(T^d), θ ≥ 0, let 𝒱 ⊂ Z^d be symmetric and c ∈ (0,1] with ∫θ|h|² ≥ c∫|h|² for all h ∈ L² with spec h ⊂ 𝒱. Let ψ ∈ C^∞(T^d) be real with spec ψ ⊂ 𝒱. Then there is a real w ∈ C^∞(T^d) with spec w ⊂ 𝒱 and P_𝒱(θw) = ψ, and for all s
- ||w||_{H^s} ≤ C(s,d) c^{−s−1} (1+||θ||_{C^s})^s ||ψ||_{H^s}.
+ ||w||\_{H^s} ≤ C(s,d) c^{−s−1} (1+||θ||\_{C^s})^s ||ψ||_{H^s}.
 
 Proof. On L²_𝒱 = {h : spec h ⊂ 𝒱} the operator A h = P_𝒱(θh) is selfadjoint and ≥ c, so w = A^{−1}ψ exists, is unique, and is real because its complex conjugate is also a solution. P_𝒱 commutes with translations. Taking difference quotients of P_𝒱(θw) = ψ we get w ∈ H^1 and
-P_𝒱(θ ∂_i w) = ∂_i ψ − P_𝒱((∂_iθ) w); by induction w ∈ H^s for all s and P_𝒱(θ∂^β w) = ∂^β ψ − Σ_{0≠γ≤β} binom(β,γ) P_𝒱(∂^γθ ∂^{β−γ}w), so ||∂^βw|| ≤ c^{−1}(||∂^βψ|| + C||θ||_{C^s}||w||_{H^{|β|−1}}), |β| ≤ s. ∎
+P_𝒱(θ ∂_i w) = ∂_i ψ − P_𝒱((∂_iθ) w); by induction w ∈ H^s for all s and P_𝒱(θ∂^β w) = ∂^β ψ − Σ_{0≠γ≤β} binom(β,γ) P_𝒱(∂^γθ ∂^{β−γ}w), so ||∂^βw|| ≤ c^{−1}(||∂^βψ|| + C||θ||\_{C^s}||w||_{H^{|β|−1}}), |β| ≤ s. ∎
 
 *How it is used.* If a real function Q has a small part ψ = P_𝒱 Q in a forbidden set 𝒱, then Q − θw (with w from the lemma) has no spectrum in 𝒱, and it is equal to Q where θ = 0. Note that θw can have spectrum outside 𝒱.
 
@@ -138,10 +138,10 @@ Proof. (i) Let g_r = max(0, 1 − dist(·,F)/r). As r ↓ 0 the continuous funct
  π^2_e(n) = −1 iff 0 < |n|_P ≤ 2s;
 and Π_e = {g_e, π^0_e, π^1_e, π^2_e}.
 
-**Lemma 2.6.** Let e ≥ 7, P = 3^e. The set R^−_e = {r ∈ Z/P : 3P/8 < r < 5P/8} is a progression in Z/P of length ≥ P/5. The set R^+_e = {2,4,…,2⌊s_e/2⌋} is a progression in Z/3P of length ≥ 3P/100. The set R^0_e = {|r|_P ≤ P/8} is a progression in Z/P of length ≥ P/5.
+**Lemma 2.6.** Let e ≥ 7, P = 3^e. The set R^−_e = {r ∈ Z/P : 3P/8 < r < 5P/8} is a progression in Z/P of length ≥ P/5. The set R^+\_e = {2,4,…,2⌊s_e/2⌋} is a progression in Z/3P of length ≥ 3P/100. The set R^0_e = {|r|\_P ≤ P/8} is a progression in Z/P of length ≥ P/5.
  (i) If π ∈ Π_e ∪ {g_{e+1}} and π(n) = −1, then n mod P ∉ R^−_e. (ii) If π ∈ Π_e ∪ {g_{e+1}} and π(n) = 1, then n mod 3P ∉ R^+_e. (iii) If g_e(n) = 1, then n mod P ∉ R^0_e.
 
-Proof. P ≥ 2187. The lengths are ≥ P/4 − 1, ≥ P/32 − 1 ≥ 3P/100 and ≥ P/4 − 1; the differences 1, 2, 1 are prime to 3. (i) For π ∈ Π_e, π(n) = −1 implies |n|_P ≤ P/8. If g_{e+1}(n) = −1 then n ≡ j mod 3P with |j| ≤ 3P/8, so |n|_P ≤ 3P/8. (ii) Let n ≡ 2r mod 3P, 1 ≤ r ≤ s/2. Then 0 < 2r ≤ s, so all
+Proof. P ≥ 2187. The lengths are ≥ P/4 − 1, ≥ P/32 − 1 ≥ 3P/100 and ≥ P/4 − 1; the differences 1, 2, 1 are prime to 3. (i) For π ∈ Π_e, π(n) = −1 implies |n|\_P ≤ P/8. If g_{e+1}(n) = −1 then n ≡ j mod 3P with |j| ≤ 3P/8, so |n|\_P ≤ 3P/8. (ii) Let n ≡ 2r mod 3P, 1 ≤ r ≤ s/2. Then 0 < 2r ≤ s, so all
 π ∈ Π_e have π(n) = −1, and g_{e+1}(n) = −1 since 2r ≤ 3P/8. (iii) is the definition. ∎
 
 ## 3. Carriers and the exact removal of a small flux
@@ -181,7 +181,7 @@ and for each ν there is π ∈ {π^0_e, π^1_e, π^2_e} such that spec A_ν ⊂
 Moreover, let (U_β) be any finite open cover of the orbit space of the action t → t + j/P of Z/P on T×Y such that the part of T×Y over each U_β is a disjoint union of P open sets W_β + j/P, j ∈ Z/P ("sheets"), and every sheet which meets F^(1) is contained in F^(2). Then one can take n_c = 1 + 2·#{β}.
 
 Proof. The group Z/P acts freely on T×Y by t → t + j/P. Let 𝒪 be the orbit space, a compact manifold. By compactness there is a finite cover of 𝒪 by open sets U_β such that the part of T×Y over U_β is a disjoint union of P sheets {σ_β + j/P}, j ∈ Z/P (σ_β a smooth local section), and every sheet which meets F^(1) is contained in F^(2). (Only these two properties of the cover are used below. If U_β and W_β are given as at the end of the lemma, then the projection W_β → U_β is a bijective local diffeomorphism, and its inverse is a smooth local section σ_β.)
-There is a similar cover (U'_γ) such that each sheet which meets F^(2) is contained in F^(3). Let J_β, J'_γ ⊂ Z/P be the sets of these sheets. We have |J_β|, |J'_γ| ≤ 2s, since each P-fibre over U_β or U'_γ has one point in each of these sheets, and these points lie in F^(3). Let (ω_β), (ω'_γ) be smooth partitions of unity subordinate to the covers, and ω̃_β ∈ C^∞(𝒪) with values in [0,1], support in U_β, ω̃_β = 1 on supp ω_β. We regard these as
+There is a similar cover (U'\_γ) such that each sheet which meets F^(2) is contained in F^(3). Let J_β, J'\_γ ⊂ Z/P be the sets of these sheets. We have |J_β|, |J'\_γ| ≤ 2s, since each P-fibre over U_β or U'\_γ has one point in each of these sheets, and these points lie in F^(3). Let (ω_β), (ω'\_γ) be smooth partitions of unity subordinate to the covers, and ω̃_β ∈ C^∞(𝒪) with values in [0,1], support in U_β, ω̃_β = 1 on supp ω_β. We regard these as
 Z/P-invariant functions on T×Y, and by composition with Φ as functions on T×Y'; they are invariant under t → t+1/P. In the same way a function on Z/P gives, by the numbering of the sheets, a function on the part over U_β. For a function f on T×Y' the component Σ_{n≡r mod P} f_n(y')e(nt) is P^{−1}Σ_j f(t+j/P,y')e(−rj/P).
 So conditions on n mod P can be checked on each P-fibre of T×Y', and Φ maps P-fibres to P-fibres, respecting the numbering.
 
@@ -210,9 +210,9 @@ Since (1+S_q)b = (1+1/q)b + T_qb = ζ(1−T_qb) + T_qb, we get 1 − (1+S_q)b = 
 The multiplier of 1+S_q is 2 or 0, that of 1−S_q is 0 or 2 (and 0 at n = 0). This gives the means and the frequencies. ∎
 
 **4.2 Sparse labels.** Fix once and for all a prime q_1 ≥ 1000, q_1 ≡ 1 mod 4, and ζ_1 ∈ C^∞(T), 0 ≤ ζ_1 ≤ 1, ζ_1(z) = 1 for ||z|| ≤ 1/(4q_1), supp ζ_1 ⊂ {||z|| < 1/(2q_1)}. Let c_1, c_1' be the functions of Lemma 4.1 for q_1, ζ_1 (X a point). For integers n_1 ≥ 1, M_1 ≥ 2, u ∈ T^{n_1} and t ∈ T put
- c_S(u,t) = Π_ν c_1(u_ν − M_1^ν t), c'_S(u,t) = Π_ν c'_1(u_ν − M_1^ν t), ϱ_S(u,t) = Π_ν (1 − ζ_1(u_ν − M_1^ν t)) (ν = 1,…,n_1),
+ c_S(u,t) = Π_ν c_1(u_ν − M_1^ν t), c'\_S(u,t) = Π_ν c'\_1(u_ν − M_1^ν t), ϱ_S(u,t) = Π_ν (1 − ζ_1(u_ν − M_1^ν t)) (ν = 1,…,n_1),
  On(u) = {t : ||u_ν − M_1^ν t|| ≥ 1/(4q_1) for all ν}.
-Then ϱ_S(u,t) = 0 for t ∉ On(u), ∫c_S du = ∫c'_S du = 1 for every t, and the frequencies k_u of c_S (of c'_S) in u have only components k with k = 0 or S_{q_1}(k) = 1 (k = 0 or S_{q_1}(k) = −1).
+Then ϱ_S(u,t) = 0 for t ∉ On(u), ∫c_S du = ∫c'\_S du = 1 for every t, and the frequencies k_u of c_S (of c'\_S) in u have only components k with k = 0 or S_{q_1}(k) = 1 (k = 0 or S_{q_1}(k) = −1).
 |On(u)| is small: the set {t : ||u_ν − M_1^νt|| ≥ 1/(4q_1)} consists of M_1^ν arcs, is periodic with period M_1^{−ν} and has density d = 1−1/(2q_1). So its intersection with an arc of length a has measure ≤ d a + M_1^{−ν}. The intersection of the first ν sets consists of at most M_1+…+M_1^ν ≤ 2M_1^ν arcs.
 By induction |On(u)| ≤ d^{n_1} + (2/M_1)/(1−d). We fix n_1 and then M_1 such that |On(u)| ≤ 5·10^{−4} for all u. So q_1, n_1, M_1, and C_1 := 3^{n_1+1} are absolute constants.
 
@@ -228,12 +228,12 @@ For κ ≠ κ_1 choose x°(κ) ∈ m_1Z[½] close to x(κ) and y°(κ) ∈ Z[½]
 
 Proof. In {±1}^l the points with φ = 1 are: w_1 = 1 and exactly one of w_2,…,w_l equal to 1 (l−1 = R+1 points; weight m = 1/(2R)); w_1 = −1, w_2 = … = w_l = 1 (one point; weight m = (R−1)/(2R)). Then
  Σm = 1, Σm w_1 = 1/R, Σm w_j = (1−R)/(2R) + (R−1)/(2R) = 0 (j ≥ 2).
-Let 1^c be the indicator function of W∖Z. The matrix (𝔼 1^c w_iw_j)_{0≤i,j≤l} (with w_0 replaced by the constant 1 for the index 0) is I − G, where 0 ≤ G and ||G|| ≤ trace G ≤ l(l+1)2^{−l} ≤ 0.11. So for each v ∈ R^{l+1} there is an affine function λ = a_0 + Σ_{j≥1}a_jw_j with 𝔼(1^cλ) = v_0, 𝔼(1^cλw_j) = v_j;
+Let 1^c be the indicator function of W∖Z. The matrix (𝔼 1^c w_iw_j)\_{0≤i,j≤l} (with w_0 replaced by the constant 1 for the index 0) is I − G, where 0 ≤ G and ||G|| ≤ trace G ≤ l(l+1)2^{−l} ≤ 0.11. So for each v ∈ R^{l+1} there is an affine function λ = a_0 + Σ_{j≥1}a_jw_j with 𝔼(1^cλ) = v_0, 𝔼(1^cλw_j) = v_j;
 and |a − v| ≤ (0.11/0.89)|v|, sup|λ| ≤ Σ|v_j| + √(l+1) l(l+1) 2^{−l}|v|/0.89 ≤ Σ|v_j| + ½|v| (the factor of |v| is decreasing in l ≥ 10, and is ≤ 0.41 for l = 10). Let λ belong to v = (0, −1/R, 0,…,0) and λ^0 to v = (1,0,…,0). So |λ| ≤ 3/(2R), |λ^0| ≤ 3/2. Let μ ≥ 0, μ² = 𝔼(1^cλ²)/𝔼(1^c); μ ≤ 3/(2R). Put
  χ = 2^{l+1} m 1_B + 1^c(λ + μw_0w_1), χ' = 2^{l+1} m 1_A + 1^c(λ − μw_0w_1), χ_0 = 1^cλ^0.
 Since 1^c, λ do not depend on w_0, 𝔼χ = Σm + 0 = 1, 𝔼χw_1 = 1/R − 1/R = 0, 𝔼χw_j = 0 for j ≥ 2, and the same holds for χ' and χ_0. 𝔼(χχ') = 𝔼 1^c(λ² − μ²w_0²w_1²) = 0. The rest is clear. ∎
 
-**4.5 Smooth version.** Let K_v = {0,½}^{l+1} ⊂ T^{l+1}; κ ∈ K_v corresponds to the point (e(κ_j))_j of W, and we write χ(κ) etc. Fix η, η_1 ∈ C^∞(T^{l+1}) with values in [0,1], supports in the open cube (−¼,¼)^{l+1}, ∫η ≥ ½·2^{−(l+1)}, η_1 = 1 in a neighbourhood of supp η. For a function χ on W put
+**4.5 Smooth version.** Let K_v = {0,½}^{l+1} ⊂ T^{l+1}; κ ∈ K_v corresponds to the point (e(κ_j))\_j of W, and we write χ(κ) etc. Fix η, η_1 ∈ C^∞(T^{l+1}) with values in [0,1], supports in the open cube (−¼,¼)^{l+1}, ∫η ≥ ½·2^{−(l+1)}, η_1 = 1 in a neighbourhood of supp η. For a function χ on W put
  χ̃(v) = Σ_κ χ(κ) η(v−κ)/(2^{l+1}∫η), φ̃(v) = Σ_κ φ(κ)η_1(v−κ), f(v) = 1 − Σ_{κ∈A∪B} η_1(v−κ).
 For each v at most one term of each sum is not 0. The Fourier coefficient of χ̃ at k ∈ Z^{l+1} is 𝔼(χ·w^k) η̂(k)/∫η, w^k = Π w_j^{k_j}. We write [k] for the class of k mod 2, that is for the character w^k. So
  χ̃, χ̃', χ̃_0 have mean 1 and no frequencies k with [k] ∈ 𝒞_0; φ̃ has only frequencies k with [k] ∈ 𝒞_0. (4.1)
@@ -277,7 +277,7 @@ Let ε_2 = ε_2(l) ∈ (0,1/10) and then δ_* = δ_*(l,ε_2,|K|) ∈ (0,1) be sm
  S_j(n,k) = S_{j−1}(n,k) if |(n,k)| ≤ L_j, S_j(n,k) = g_{e+j}(n) if |(n,k)| > L_j (|·| = maximum norm).
 *Claim.* There are real smooth Q_j, H_j with spec Q_j ⊂ {S_j = 1}, spec H_j ⊂ {S_j = −1}, Q_j = Q_{j−1}, H_j = H_{j−1} on {θ = 0}, and Q_j − Q_{j−1}, H_j − H_{j−1} → 0 in every C^s if L_j → ∞ and all earlier choices are fixed.
 Proof. Let 𝒱 = {S_j = −1}. If (n,k) ∈ 𝒱 and |n| > L_{j−1}, then π(n) = −1 for some π ∈ Π_{e+j−1} ∪ {g_{e+j}} (for j = 1 by (S2)). By Lemma 2.6(i), n mod 3^{e+j−1} ∉ R^−_{e+j−1}. By (S5) and the choice of r_0, ν(θ) ≤ 3^{e+j−1}/400 for the modulus 3^{e+j−1}. So Lemma 2.3 (with X = T^m, and with 0 in place of m) gives
-∫θ|h|² ≥ c_pos∫|h|² for spec h ⊂ 𝒱, where c_pos ∈ (0,1] depends on L_{j−1}, but not on L_j. The function ψ = P_𝒱Q_{j−1} has only frequencies with |(n,k)| > L_j; so its H^s-norms tend to 0 for L_j → ∞. Take w from Lemma 2.4 and Q_j = Q_{j−1} − θw. For H_j use 𝒱 = {S_j = 1}, Lemma 2.6(ii), the modulus 3^{e+j} and |R^+_{e+j−1}| ≥ 3^{e+j}/100. ∎
+∫θ|h|² ≥ c_pos∫|h|² for spec h ⊂ 𝒱, where c_pos ∈ (0,1] depends on L_{j−1}, but not on L_j. The function ψ = P_𝒱Q_{j−1} has only frequencies with |(n,k)| > L_j; so its H^s-norms tend to 0 for L_j → ∞. Take w from Lemma 2.4 and Q_j = Q_{j−1} − θw. For H_j use 𝒱 = {S_j = 1}, Lemma 2.6(ii), the modulus 3^{e+j} and |R^+\_{e+j−1}| ≥ 3^{e+j}/100. ∎
 Let S^A = S_J, Q^A = Q_J = Q_f + x^A, H^A = H_J = H_f + y^A. So S^A(n,k) = g_{e_+}(n) for |(n,k)| > L_J; x^A − x and y^A − y are negligible and vanish on {θ = 0} ⊃ F^[2r_0].
 
 **5.6 Step B: active values close to 0, ±α.**
@@ -305,24 +305,24 @@ For each Θ and κ choose functions q_0(κ,·), h_0(κ,·) : K_σ → {0,α,−�
  q^♯ has average 0 over translations of a^Q by K_σ and is invariant under translations of a^H by K_σ; h^♯ has average 0 over translations of a^H by K_σ and is invariant under translations of a^Q by K_σ. (5.5)
 For every Θ: Σ_{z∈K̂} q_0h_0 = 2^{2σ}Σ_κ x°y° = 0. (5.6)
 
-(4) *Carriers.* On Ω let ε_x = x−x°, ε_y = y−y°, r = xy − x°y°, λ = √δ_*, and for τ ∈ K∖{0} let 1_τ be the indicator function of the union of the sheets z ⊂ 𝒰 with z+τ ⊂ 𝒰. Put
+(4) *Carriers.* On Ω let ε_x = x−x°, ε_y = y−y°, r = xy − x°y°, λ = √δ_\*, and for τ ∈ K∖{0} let 1_τ be the indicator function of the union of the sheets z ⊂ 𝒰 with z+τ ⊂ 𝒰. Put
  A_1 = −λq^♯, B_1 = ε_y/λ; A_2 = ε_x/λ, B_2 = −λh^♯; A_τ = λα 1_τ, B_τ = −1_τ (r − r(·+τ))/(λα n_𝒰),
 where B_τ := 0 outside 𝒰; on 𝒰 we have n_𝒰 ≥ 1. These functions are smooth on Ω, zero outside 𝒰. On 𝒰: Σ_{τ≠0} 1_τ(r−r(·+τ)) = n_𝒰 r − Σ_{κ∈K} r(·+κ) = n_𝒰 r, because r = 0 outside 𝒰 and Σ_κ r(·+κ) = 0 by (S6) and (5.4). So Σ_ν A_νB_ν = −q^♯ε_y − ε_xh^♯ − r. Let
  x̂ = x + q^♯ + Σ_ν ρ(b^ν)A_ν, ŷ = y + h^♯ + Σ_ν ρ(b^ν)B_ν on Ω.
 Let avg_b be the average over the translations of all b^ν by {0,½}². By Lemma 3.1, avg_b(x̂ŷ) = (x+q^♯)(y+h^♯) + ΣA_νB_ν. Since (x+q^♯)(y+h^♯) − q_0h_0 = r + ε_xh^♯ + q^♯ε_y, we get
  avg_b(x̂ŷ) = q_0h_0 on Ω. (5.7)
-Moreover x̂ = q_0 + ε_x + Σρ(b^ν)A_ν etc., |r| ≤ 2δ_*α², and so
- |x̂−q_0|, |ŷ−h_0| ≤ C_K √δ_* α, C_K depends only on |K|. (5.8)
+Moreover x̂ = q_0 + ε_x + Σρ(b^ν)A_ν etc., |r| ≤ 2δ_\*α², and so
+ |x̂−q_0|, |ŷ−h_0| ≤ C_K √δ_\* α, C_K depends only on |K|. (5.8)
 
 (5) *Definition.* Q^{B*} = Q^A + (c−1)x + c(q^♯+Σ_νρ(b^ν)A_ν), H^{B*} = H^A + (c'−1)y + c'(h^♯+Σ_νρ(b^ν)B_ν). By (5.3) these are smooth functions of all variables, and
  Q^{B*} − Q_f = c x̂ + (x^A−x), H^{B*} − H_f = c'ŷ + (y^A−y). (5.9)
 
-(6) *Signs.* Let k_new = (k_Q,k_H,k_u,k_w,k_b), k_b = (k_{b^ν})_ν, be the frequencies of the new variables, and k = (k',k'') those of a = (a',a''). Let 𝒦_± be the set of all (k_u,k_w) ≠ 0 such that each component k of k_u is 0 or has S_{q_1}(k) = ±1, and k_w = 0 or S_q(k_w) = ±1. 𝒦_+ ∩ 𝒦_− = ∅. For k_new ≠ 0 define S_new = S_new(k'' mod 2, k_new) ∈ {1,−1}:
+(6) *Signs.* Let k_new = (k_Q,k_H,k_u,k_w,k_b), k_b = (k_{b^ν})\_ν, be the frequencies of the new variables, and k = (k',k'') those of a = (a',a''). Let 𝒦_± be the set of all (k_u,k_w) ≠ 0 such that each component k of k_u is 0 or has S_{q_1}(k) = ±1, and k_w = 0 or S_q(k_w) = ±1. 𝒦_+ ∩ 𝒦_− = ∅. For k_new ≠ 0 define S_new = S_new(k'' mod 2, k_new) ∈ {1,−1}:
  * k_b = 0: S_new = 1 if k_Q ∉ 2Z^σ, k_H ∈ 2Z^σ; S_new = −1 if k_Q ∈ 2Z^σ, k_H ∉ 2Z^σ; if k_Q,k_H ∈ 2Z^σ: S_new = 1 on 𝒦_+, S_new = −1 on 𝒦_−;
  * exactly one k_{b^ν} ≠ 0: for ν = 1: S_new = 1 iff k_Q ∉ 2Z^σ; for ν = 2: S_new = −1 iff k_H ∉ 2Z^σ; for ν = τ: S_new = e(k''·τ);
  * S_new = 1 in all other cases.
-S_new is even. *Claim:* the part of Q^{B*} (of H^{B*}) with k_new = 0 is Q^A (is H^A); all frequencies of Q^{B*} with k_new ≠ 0 have S_new = 1; all frequencies of H^{B*} with k_new ≠ 0 have S_new = −1.
-Proof. c_W and c'_W contain a'', a^Q, a^H only through 2a'', 2a^Q, 2a^H; x and y do not depend on the new variables. (c−1)x: k_b = 0, k_Q,k_H ∈ 2Z^σ, and (k_u,k_w) ∈ 𝒦_+, because the mean of c over (u,w) is 1 (4.2, Lemma 4.1). cq^♯: k_b = 0, k_Q ∉ 2Z^σ, k_H ∈ 2Z^σ by (5.5).
+S_new is even. *Claim:* the part of Q^{B\*} (of H^{B\*}) with k_new = 0 is Q^A (is H^A); all frequencies of Q^{B\*} with k_new ≠ 0 have S_new = 1; all frequencies of H^{B\*} with k_new ≠ 0 have S_new = −1.
+Proof. c_W and c'\_W contain a'', a^Q, a^H only through 2a'', 2a^Q, 2a^H; x and y do not depend on the new variables. (c−1)x: k_b = 0, k_Q,k_H ∈ 2Z^σ, and (k_u,k_w) ∈ 𝒦_+, because the mean of c over (u,w) is 1 (4.2, Lemma 4.1). cq^♯: k_b = 0, k_Q ∉ 2Z^σ, k_H ∈ 2Z^σ by (5.5).
 For the carriers exactly one k_{b^ν} is ≠ 0 (Lemma 3.1). ν = 1: cA_1 has k_Q ∉ 2Z^σ. ν = 2: cA_2 = c(x−x°)/λ is invariant under translations of a^H by K_σ: k_H ∈ 2Z^σ. ν = τ: cA_τ is invariant under a'' → a''+τ: e(k''·τ) = 1. In the same way: (c'−1)y has (k_u,k_w) ∈ 𝒦_−, k_Q,k_H ∈ 2Z^σ;
 c'h^♯ has k_H ∉ 2Z^σ, k_Q ∈ 2Z^σ; c'B_1 = c'(y−y°)/λ has k_Q ∈ 2Z^σ; c'B_2 has k_H ∉ 2Z^σ; c'B_τ changes its sign under a'' → a''+τ: e(k''·τ) = −1. ∎
 
@@ -347,12 +347,12 @@ Here, with f = f(v_G) from 4.5, λ' = √ε_2 α, and W_1 = avg_v(XX'), W_2 = av
  Γ_G = W_1 avg_b(x̂_ev ŷ_od) + W_2 avg_b(x̂_od ŷ_ev) (type 1), Γ_G = W_1 avg_b(x̂_od ŷ_ev) + W_2 avg_b(x̂_ev ŷ_od) (type 2).
 (ϱ, c, c' are K̂-invariant.) Let Q^{C*} = Q_f + x^{C*}, H^{C*} = H_f + y^{C*}. Since X−1, X'−1, Ψ−1 contain the factor ϑ_1(ϱ), and A_G, B_G contain c, c', the functions Q^{C*}−Q^B and H^{C*}−H^B are smooth by (5.3). They are zero outside 𝒰, so for (t,a) ∈ F^[2r_0].
 
-(2) *Signs.* Let k_gad = (k_{v_G},k_{b^G})_G. For k ∈ Z^{l+1} let s(k) = 1 if [k] ∉ 𝒞_0 and s(k) = −1 if [k] ∈ 𝒞_0. Let k̂ = (k'',k_Q,k_H). For k_gad ≠ 0 define S_gad = S_gad(k̂ mod 2, k_gad): if there is exactly one G with (k_{v_G},k_{b^G}) ≠ 0, then
+(2) *Signs.* Let k_gad = (k_{v_G},k_{b^G})\_G. For k ∈ Z^{l+1} let s(k) = 1 if [k] ∉ 𝒞_0 and s(k) = −1 if [k] ∈ 𝒞_0. Let k̂ = (k'',k_Q,k_H). For k_gad ≠ 0 define S_gad = S_gad(k̂ mod 2, k_gad): if there is exactly one G with (k_{v_G},k_{b^G}) ≠ 0, then
  pair of type 1, k_{b^G} = 0: S_gad = s(k_{v_G})e(k̂·τ); pair of type 2, k_{b^G} = 0: S_gad = −s(k_{v_G})e(k̂·τ); pair, k_{b^G} ≠ 0: S_gad = e(k̂·τ);
  Q-single, k_{b^G} = 0: S_gad = s(k_{v_G}); H-single, k_{b^G} = 0: S_gad = −s(k_{v_G});
-and S_gad = 1 in all other cases. S_gad is even. *Claim:* the parts of Q^{C*}, H^{C*} with k_gad = 0 are Q^B, H^B; all frequencies of Q^{C*} (of H^{C*}) with k_gad ≠ 0 have S_gad = 1 (have S_gad = −1).
-Proof. A function on U_G (extended by 0) which is even (odd) under translation by τ has only frequencies with e(k̂·τ) = 1 (= −1). By (4.1), X−1 and X'−1 have only frequencies k_{v_G} ≠ 0 with s = 1, and Ψ−1 has only frequencies with s = −1 (these are ≠ 0). For type 1, Q^{C*}−Q^B = Σ over G of 1_G(x^B_ev(X−1) + x^B_od(Ψ−1) + ρ(b^G)A_G):
-first term s = 1, e(k̂·τ) = 1; second term s = −1, e(k̂·τ) = −1; third term k_{b^G} ≠ 0, A_G even. H^{C*}−H^B: y^B_od(X'−1): s = 1, e(k̂·τ) = −1; y^B_ev(Ψ−1): s = −1, e(k̂·τ) = 1; B_G is odd, because c' is even and Γ_G is odd. For type 2 the parities of the first two terms are exchanged. Singles: clear. ∎
+and S_gad = 1 in all other cases. S_gad is even. *Claim:* the parts of Q^{C\*}, H^{C\*} with k_gad = 0 are Q^B, H^B; all frequencies of Q^{C\*} (of H^{C\*}) with k_gad ≠ 0 have S_gad = 1 (have S_gad = −1).
+Proof. A function on U_G (extended by 0) which is even (odd) under translation by τ has only frequencies with e(k̂·τ) = 1 (= −1). By (4.1), X−1 and X'−1 have only frequencies k_{v_G} ≠ 0 with s = 1, and Ψ−1 has only frequencies with s = −1 (these are ≠ 0). For type 1, Q^{C\*}−Q^B = Σ over G of 1_G(x^B_ev(X−1) + x^B_od(Ψ−1) + ρ(b^G)A_G):
+first term s = 1, e(k̂·τ) = 1; second term s = −1, e(k̂·τ) = −1; third term k_{b^G} ≠ 0, A_G even. H^{C\*}−H^B: y^B_od(X'−1): s = 1, e(k̂·τ) = −1; y^B_ev(Ψ−1): s = −1, e(k̂·τ) = 1; B_G is odd, because c' is even and Γ_G is odd. For type 2 the parities of the first two terms are exchanged. Singles: clear. ∎
 
 (3) *The flux.* Let avg_n be the average over the translations of all b^ν, b^G by {0,½}² and of all v_G by {0,½}^{l+1}. *Claim:* avg_n(x^{C*}y^{C*}) is sup-negligible.
 Proof. We only need sup norms here. By (5.10), (5.7) and because c, c' do not depend on b: avg_b(x^By^B) = cc'q_0h_0 + negligible (=: 0 + negligible outside Ω). Outside ∪U_G this proves the claim. On U_G only the averages over b, v_G, b^G matter, and x^B, y^B do not depend on v_G, b^G. By 4.5, avg_v(XΨ) = avg_vX − ϑ_1avg_v(Xφ̃) = 1−ϑ_1+ϑ_1avg_vχ̃ =: W_3, and avg_v(X'Ψ) has the same value.
@@ -402,17 +402,17 @@ We write Q^D = Q_f^D+x^D, H^D = H_f^D+y^D with Q_f^D(t,a_n) = Q_f^C(t,Nt,a_n), H
 
 **5.9 Step E: exact flux 0.** Let F^(i) = (F^C)^[ir_1/5], i = 1,2,3,4, and let μ be a design function with values in [0,1], μ = 0 on F^(2), μ = 1 outside F^(3). Let K_n be the group of the translations in avg_n. Put
  φ = −φ_0·(μ∘Φ)/avg_n(μ∘Φ).
-If φ_0(z) ≠ 0, then z+κ ∉ Φ^{−1}(F^(4)) for some κ ∈ K_n, so avg_n(μ∘Φ)(z) ≥ 1/|K_n|. If avg_n(μ∘Φ)(z) = 0, then z+κ ∈ Φ^{−1}(F^(3)) for all κ ∈ K_n, and φ_0 = 0 near z. So φ (:= 0 where the denominator is 0) is smooth, |φ| ≤ |K_n| ||φ_0||_∞, avg_nφ = −φ_0, φ = 0 on Φ^{−1}(F^(2)). Moreover
+If φ_0(z) ≠ 0, then z+κ ∉ Φ^{−1}(F^(4)) for some κ ∈ K_n, so avg_n(μ∘Φ)(z) ≥ 1/|K_n|. If avg_n(μ∘Φ)(z) = 0, then z+κ ∈ Φ^{−1}(F^(3)) for all κ ∈ K_n, and φ_0 = 0 near z. So φ (:= 0 where the denominator is 0) is smooth, |φ| ≤ |K_n| ||φ_0||\_∞, avg_nφ = −φ_0, φ = 0 on Φ^{−1}(F^(2)). Moreover
  ∫φ = −∫φ_0 = −∫x^Dy^D = −∫Q^DH^D + ∫Q_f^DH_f^D = 0 + ∫_{F_0}Q_KH_K dt = 0,
 because the spectra of Q^D, H^D are disjoint, x^D, y^D vanish on the supports of Q_f^D, H_f^D, and by (5.0). ν_P(F^(3)) ≤ 1.7·10^{−3}P ≤ 2s_{e_+} by (5.14), and Φ has the form required in Lemma 3.4, since P | N_j. Lemma 3.4 gives A_ν, B_ν (ν = 1,…,n_c) with ΣA_νB_ν = φ, which vanish on Φ^{−1}(F^(1)) and are bounded by
-C(P)||φ||_∞^{1/2}; n_c depends only on the design. With new variables b_+^ν ∈ T², ν = 1,…,n_c, let
+C(P)||φ||\_∞^{1/2}; n_c depends only on the design. With new variables b_+^ν ∈ T², ν = 1,…,n_c, let
  Q_+ = Q^D + Σ_νρ(b_+^ν)A_ν(t,a_n), H_+ = H^D + Σ_νρ(b_+^ν)B_ν(t,a_n).
 
 *This is the new state.* Variables: a_+' = (a^Q,a^H,u,w) (passive), a_+'' = ((b^ν),(v_G),(b^G),(b_+^ν)) (active), K_+ = the group of all translations of a_+'' by vectors with components 0,½. Q_{f,+} = Q_f^D, H_{f,+} = H_f^D, x_+ = x^D+Σρ(b_+^ν)A_ν, y_+ = y^D+Σρ(b_+^ν)B_ν,
  O_+ = {t : (t,Nt) ∈ F}, E_+ = {(t,a_+) : Φ(t,a_n) ∈ E^C}, so F_+ = {(t,a_+) : Φ(t,a_n) ∈ F^C}.
 S_+ = S^D(n,k_n) if all k_{b_+^ν} = 0; if exactly one k_{b_+^ν} ≠ 0, S_+ = π(n) with the function π ∈ {π^0_{e_+},π^1_{e_+},π^2_{e_+}} belonging to ν in Lemma 3.4, except that S_+ = −1 for (n,k_n) = (0,0) if π = π^2_{e_+}; S_+ = g_{e_+}(n) in all other cases.
 
-(S1) holds by 5.8(3), Lemma 3.4 and Lemma 3.1. (S2) holds by 5.8(1) with e_+. (S3): F_0 ⊂ O_+ since F_0×T^m ⊂ F; the supports are clear; x_+ = y_+ = 0 on Φ^{−1}(F^(1)); for t ∈ F_0 we have Q_f^D = Q_f(t,Nt) = Q_K(t); and Q_f^CH_f^C = 0 for t ∉ F_0. (S4) with α/2: |x_+|,|y_+| ≤ α/4 + √3n_cC(P)||φ||_∞^{1/2} ≤ α/2, because ||φ||_∞ ≤ |K_n| ||φ_0||_∞ and we can choose L_1,…,N_1 such that ||φ_0||_∞ ≤ α²/(48 n_c² C(P)² |K_n|). (5.15) The right-hand side belongs to the design.
+(S1) holds by 5.8(3), Lemma 3.4 and Lemma 3.1. (S2) holds by 5.8(1) with e_+. (S3): F_0 ⊂ O_+ since F_0×T^m ⊂ F; the supports are clear; x_+ = y_+ = 0 on Φ^{−1}(F^(1)); for t ∈ F_0 we have Q_f^D = Q_f(t,Nt) = Q_K(t); and Q_f^CH_f^C = 0 for t ∉ F_0. (S4) with α/2: |x_+|,|y_+| ≤ α/4 + √3n_cC(P)||φ||\_∞^{1/2} ≤ α/2, because ||φ||\_∞ ≤ |K_n| ||φ_0||\_∞ and we can choose L_1,…,N_1 such that ||φ_0||\_∞ ≤ α²/(48 n_c² C(P)² |K_n|). (5.15) The right-hand side belongs to the design.
 (S6): averaging over the b_+^ν gives x^Dy^D+φ, averaging over K_n gives φ_0−φ_0 = 0.
 (S5): if (t,a_+) ∈ F_+^♯, then (t,Nt) ∈ F or t ∈ On(u), because u is passive; and (t,a_+) ∈ E_+^♯ implies t ∈ On(u). This gives |{t : (t,a_+) ∈ E_+^♯}| ≤ 5·10^{−4}. Let M = 3^{e'}, e' ≥ e_+. If M ≤ N_1, then Nt is constant on M-fibres, and as in (5.14) ν_M(F_+^♯) ≤ 1.7·10^{−3}M ≤ M/400.
 If M > N_1, an M-fibre is a disjoint union of M/N_1 N_1-fibres, and the bound for N_1 gives the bound for M.
@@ -420,8 +420,8 @@ If M > N_1, an M-fibre is a disjoint union of M/N_1 N_1-fibres, and the bound fo
 *Proof of (a), (b), (c).* (a) ∫Q_+da_+ = ∫Q^Dda_n; up to a small error this is ∫Q^C(t,Nt,a_n)da_n = Q^A(t,Nt) = Q(t,Nt) + small. (b) Q_+ − Q(t,Nt) = x_+ + Σ_G(1_{𝒲_G}x^{C*})(t,Nt,a_n) − x(t,Nt), at most one summand of the sum is ≠ 0, so the absolute value is ≤ α/2 + C_1·2^{l+3}·α + α + small ≤ C_2·2^l·α with C_2 = 8C_1+3.
 (c) F is closed, and ∫f(t,Nt)dt = ∫f for each trigonometric polynomial f on T×T^m if N_1 is large. So limsup |{t : (t,Nt) ∈ F}| ≤ |F| ≤ |O|+|E| for N_1 → ∞. For fixed values of all variables except the v_G, the point belongs to at most one U_G, and then v_G lies in a set of measure ≤ l2^{−l} if the point is in E^C. So |E_+| ≤ l2^{−l}.
 
-*Summary of the choices.* Design: the functions of Lemma 4.5 for R and l, e_+, P, r_0, θ, ε_2, δ_*, M_0, 𝒩, σ, x°, y°, M, q, ε, ζ_0, c, c', ϱ, the cells and sheets, 𝒰, n_𝒰, q_0, h_0, q^♯, h^♯, the A_ν, B_ν of 5.6, x̂, ŷ, S_new, the gadgets, X, X', Ψ, W_1, W_2, W_3, Γ_G, A_G, B_G, S_gad, F_G, E^C, 𝒲_G, F^C, 𝒲, θ_C, all cut-off functions (ζ_W, ϑ_1, ϑ_2, ϑ_3, η, η_1), r_1, θ_D, μ, K_n, the data P, F^(i), n_c, C(P) of Lemma 3.4, the auxiliary numbers and functions λ, λ', η', 1_τ, the constants c_pos in 5.6(7) and 5.7(6), and the bound (5.15) for φ_0;
-they use only the functions x, y of the given state, never x^A, y^A. Then L_1,…,L_J, L_P, L_G, N_1 are chosen in this order, large enough. L_1,…,L_G are so large that the negligible and sup-negligible terms of Steps A–C are small enough for |x^D|,|y^D| ≤ α/4, for (5.15) and for (a) and (b). The last number N_1 is a power of 3 with N_1 ≥ P, N_1 ≥ 16(L+1) and N_1 ≥ N_*, where N_* is the number of Lemma 2.3 for θ_D, P, L and each of the progressions R^−_{e_+} and R^0_{e_+};
+*Summary of the choices.* Design: the functions of Lemma 4.5 for R and l, e_+, P, r_0, θ, ε_2, δ_\*, M_0, 𝒩, σ, x°, y°, M, q, ε, ζ_0, c, c', ϱ, the cells and sheets, 𝒰, n_𝒰, q_0, h_0, q^♯, h^♯, the A_ν, B_ν of 5.6, x̂, ŷ, S_new, the gadgets, X, X', Ψ, W_1, W_2, W_3, Γ_G, A_G, B_G, S_gad, F_G, E^C, 𝒲_G, F^C, 𝒲, θ_C, all cut-off functions (ζ_W, ϑ_1, ϑ_2, ϑ_3, η, η_1), r_1, θ_D, μ, K_n, the data P, F^(i), n_c, C(P) of Lemma 3.4, the auxiliary numbers and functions λ, λ', η', 1_τ, the constants c_pos in 5.6(7) and 5.7(6), and the bound (5.15) for φ_0;
+they use only the functions x, y of the given state, never x^A, y^A. Then L_1,…,L_J, L_P, L_G, N_1 are chosen in this order, large enough. L_1,…,L_G are so large that the negligible and sup-negligible terms of Steps A–C are small enough for |x^D|,|y^D| ≤ α/4, for (5.15) and for (a) and (b). The last number N_1 is a power of 3 with N_1 ≥ P, N_1 ≥ 16(L+1) and N_1 ≥ N_\*, where N_\* is the number of Lemma 2.3 for θ_D, P, L and each of the progressions R^−_{e_+} and R^0_{e_+};
 moreover it is so large that the corrections in 5.8(3) are small enough for the same conditions, and that the error in (c) is at most δ. This proves Proposition 5.3. ∎
 
 ## 6. The first state
@@ -432,9 +432,9 @@ Proof. Let P = 3^7 = 2187. (1) Put Q_0 = (1+1/p)^{−1}(1+S_p)Q_K, H_0 = (1−1/
 The supports of the functions Q_K(·+j/p), 0 ≤ j < p, are disjoint. So T_pQ_K, T_pH_K are bounded by 2p^{−1/2}, and they are 0 for |t| ≤ 1/(100p).
 
 (2) *Default sign.* For L > 0 let S_1(n) = S_p(n) if |n| ≤ L, S_1(n) = g_7(n) if |n| > L. Let θ_0 ∈ C^∞(T) have values in [0,1] and zero set {|t| ≤ 1/(100p)}. *Claim:* there is c ∈ (0,1], independent of L, with ∫θ_0|h|² ≥ c∫|h|² whenever spec h ⊂ {S_1 = −1} or spec h ⊂ {S_1 = 1}.
-Proof. We use Lemma 2.2 (X = a point) with the modulus pP. The indices j ∈ Z/pP of the zeros of θ_0 in a pP-fibre lie in a set of at most P/50+1 < 45 consecutive integers. Let R = {r mod pP : r ≡ 1 mod p, |r|_P > P/8}. If n mod pP ∈ R, then S_p(n) = g_7(n) = 1, so S_1(n) = 1 for every L. Thus {S_1 = −1} ⊂ {n mod pP ∉ R}.
-The elements of R are r = 1+pr', where r' ∈ Z/P runs through a progression with difference p^{−1} mod P (gcd(p,3) = 1) and length ≥ 3P/4−1 > 45. Now e(−rj/(pP)) = e(−j/(pP)) e(−r'j/P), and the relevant j are distinct mod P. So the vectors (e(−rj/(pP)))_{r∈R} are independent by Lemma 2.1(i), as Lemma 2.2 requires.
-For {S_1 = 1} use R = {r ≡ r_* mod p, |r|_P ≤ P/8} with a quadratic non-residue r_* mod p; the length is ≥ P/4−1 > 45. ∎
+Proof. We use Lemma 2.2 (X = a point) with the modulus pP. The indices j ∈ Z/pP of the zeros of θ_0 in a pP-fibre lie in a set of at most P/50+1 < 45 consecutive integers. Let R = {r mod pP : r ≡ 1 mod p, |r|\_P > P/8}. If n mod pP ∈ R, then S_p(n) = g_7(n) = 1, so S_1(n) = 1 for every L. Thus {S_1 = −1} ⊂ {n mod pP ∉ R}.
+The elements of R are r = 1+pr', where r' ∈ Z/P runs through a progression with difference p^{−1} mod P (gcd(p,3) = 1) and length ≥ 3P/4−1 > 45. Now e(−rj/(pP)) = e(−j/(pP)) e(−r'j/P), and the relevant j are distinct mod P. So the vectors (e(−rj/(pP)))\_{r∈R} are independent by Lemma 2.1(i), as Lemma 2.2 requires.
+For {S_1 = 1} use R = {r ≡ r_\* mod p, |r|\_P ≤ P/8} with a quadratic non-residue r_\* mod p; the length is ≥ P/4−1 > 45. ∎
 As in 5.5: P_{S_1=−1}Q_0 and P_{S_1=1}H_0 have only frequencies |n| > L, so they tend to 0 in all H^s for L → ∞, and Lemma 2.4 gives (for a suitable L = L(p)) real smooth functions Q̃ = Q_K+x̃, H̃ = H_K+ỹ with spec Q̃ ⊂ {S_1 = 1}, spec H̃ ⊂ {S_1 = −1}, x̃ = ỹ = 0 for |t| ≤ 1/(100p), |x̃|,|ỹ| ≤ 3p^{−1/2}.
 
 (3) *Flux.* Let φ = −x̃ỹ. φ = 0 for |t| ≤ 1/(100p), |φ| ≤ 9/p, and ∫φ = −∫Q̃H̃+∫Q_KH_K = 0, since Q̃, H̃ have disjoint spectra, x̃H_K = ỹQ_K = 0 and ∫Q_KH_K = 0 by (5.0). We apply Lemma 3.4 with P = 3^7, Y, Y' = points, Φ = id, F^(i) = {|t| ≤ i/(300p)}, i = 1,2,3. The translates of F^(3) by the multiples of 1/P are disjoint, because 6/(300p) < 1/P, that is p > P/50 = 43.74 (we have p ≥ 10^4). So ν_P(F^(3)) = 1, and the following two covers have the properties which are needed in Lemma 3.4 and in its proof. We can use for F^(1), F^(2) the cover of T/(P^{−1}Z) by the two arcs which are the images of {|t| < 2/(300p)} and {t : dist(t,P^{−1}Z) > 1/(300p)},
@@ -445,8 +445,8 @@ and for F^(2), F^(3) the cover by the images of {|t| < 3/(300p)} and {t : dist(t
 
 ## 7. Proof of the Main Theorem
 
-Let R_*, C_2 be the constants of Proposition 5.3 and C_* that of Lemma 6.1. They depend neither on the kink nor on the prime p, which is chosen below. For an integer R_0 ≥ R_* let R_i = R_0 + 2⌈log_2(i+1)⌉, l_i = R_i+2 (i ≥ 1). Then 2^{l_i} ≤ 2^{R_0+4}(i+1)² and Σ_i l_i2^{−l_i} ≤ 2^{−R_0−2} Σ_i (R_0+4+2log_2(i+1))(i+1)^{−2}. We fix R_0 such that the right-hand side is ≤ 10^{−4}; R_0 is an absolute constant.
-Let p ≡ 1 mod 4 be a large prime. State 1 is the state of Lemma 6.1, α_1 = C_*p^{−1/2} ≤ 1. Apply Proposition 5.3 inductively: state i+1 is the new state for state i with R = R_i and δ = δ_i = 2^{−i}·min(α_1,10^{−4}). The amplitude of state i is α_i = 2^{1−i}α_1. We write Q_i, H_i, O_i, E_i, N^{(i)} etc.
+Let R_\*, C_2 be the constants of Proposition 5.3 and C_\* that of Lemma 6.1. They depend neither on the kink nor on the prime p, which is chosen below. For an integer R_0 ≥ R_\* let R_i = R_0 + 2⌈log_2(i+1)⌉, l_i = R_i+2 (i ≥ 1). Then 2^{l_i} ≤ 2^{R_0+4}(i+1)² and Σ_i l_i2^{−l_i} ≤ 2^{−R_0−2} Σ_i (R_0+4+2log_2(i+1))(i+1)^{−2}. We fix R_0 such that the right-hand side is ≤ 10^{−4}; R_0 is an absolute constant.
+Let p ≡ 1 mod 4 be a large prime. State 1 is the state of Lemma 6.1, α_1 = C_\*p^{−1/2} ≤ 1. Apply Proposition 5.3 inductively: state i+1 is the new state for state i with R = R_i and δ = δ_i = 2^{−i}·min(α_1,10^{−4}). The amplitude of state i is α_i = 2^{1−i}α_1. We write Q_i, H_i, O_i, E_i, N^{(i)} etc.
 By (c), |E_{i+1}| ≤ l_i2^{−l_i} and |O_{i+1}| ≤ |O_1| + Σ_{j≤i}(|E_j|+δ_j) ≤ 1/(200p) + 10^{−4}+10^{−4} ≤ 5·10^{−4}, so the hypothesis |O_i| ≤ 5·10^{−4} always holds.
 
 Let q_i(t) = ∫Q_i(t,a)da, h_i(t) = ∫H_i(t,a)da, continuous functions on T. By (a) for the states i+1 and i+2, and (b) for the state i+1 at the point a_+ = N^{(i+1)}t,

@@ -20,7 +20,7 @@ S^{(r)} is the open r-neighbourhood, S_{z,ϱ}(w)=(w−z)/ϱ, o₁=(0,1)∈H³=C�
 
 **Quoted results.**
 (QA) [DZ] Dyatlov–Zahl, arXiv:1504.06589v3, Definition 1.1 and Theorem 3 (quoted in `../p402/NOTE.md`, (Q3)).
-(QB) Kovrijkine's theorem as stated in [BF] Badalucco–Franchi, arXiv:2612.35433v1, Section 3 ("Theorem (Kovrijkine)", label thm:thick, sketch of proof in their appendix): *there is an absolute C_K ≥ 1 such that, if 𝒯⊂R is measurable with |𝒯∩I| ≥ γℓ for every interval I of length ℓ, and q∈L²(R) has q̂ supported in an interval of length λ, then ‖q‖_{L²(𝒯)} ≥ (γ/C_K)^{C_K(ℓλ+1)}‖q‖_{L²(R)}.*
+(QB) Kovrijkine's theorem as stated in [BF] Badalucco–Franchi, arXiv:2612.35433v1, Section 3 ("Theorem (Kovrijkine)", label thm:thick, sketch of proof in their appendix): *there is an absolute C_K ≥ 1 such that, if 𝒯⊂R is measurable with |𝒯∩I| ≥ γℓ for every interval I of length ℓ, and q∈L²(R) has q̂ supported in an interval of length λ, then ‖q‖\_{L²(𝒯)} ≥ (γ/C_K)^{C_K(ℓλ+1)}‖q‖_{L²(R)}.*
 (QC) Facts on convex cocompact groups: Γ acts cocompactly on hull(Λ) ⊂ H³, contains no parabolic elements, and Λ is nowhere dense if Λ≠Ĉ.
 
 ## 1. Circles in the limit set
@@ -61,11 +61,11 @@ We conjugate Γ such that ∞∈Ω(Γ); then Λ⊂B(0,R₀)⊂C is compact. 𝒞
 (G3) Otherwise (G0) gives g_i→g in 𝒢 such that g_iΛ is 1/i-dense in a fixed disc; then gΛ contains a disc, a contradiction to (QC).
 (G4) If this fails for some L₂, there are L₁^{(i)}→∞, c₁₁^{(i)}→0, model sets Λ_i′, ϱ_i ≤ 1/L₁^{(i)} and segments I_i. Rescale by S_{z_i,ϱ_i} with z_i∈Λ_i′ close to the midpoint. By (G0) the sets become g_iΛ, g_i→g after passing to a subsequence, and the segments converge to a line ℓ through 0, ℓ⊂gΛ. So ℓ∪{∞}=gC with C∈𝒞_Λ. The circles g_iC⊂g_iΛ converge to ℓ∪{∞}; for large i they have radius ≥L₂ and are within 1/8 of the segments on B(0,L₂), a contradiction. ∎
 
-*Consequence (crossing).* There are κ_*>0 and C₄₁ such that, in the situation of (G2), |g_C(w)|,|g_{C′}(w)| ≤ κϱ with κ ≤ κ_* implies that C and C′ have a common point q with |q−w| ≤ C₄₁κϱ. (By (G2) the normals at w make an angle with |sin| ≥ c₀/4, and after rescaling the curvatures are ≤1; apply the inverse function theorem to (g_C,g_{C′}).)
+*Consequence (crossing).* There are κ_\*>0 and C₄₁ such that, in the situation of (G2), |g_C(w)|,|g_{C′}(w)| ≤ κϱ with κ ≤ κ_\* implies that C and C′ have a common point q with |q−w| ≤ C₄₁κϱ. (By (G2) the normals at w make an angle with |sin| ≥ c₀/4, and after rescaling the curvatures are ≤1; apply the inverse function theorem to (g_C,g_{C′}).)
 
 **Lemma 1.3 (holes on segments after removal of the large circles).** *Let L₂:=65c₀^{-2}, let L₁,c₁₁ be the constants of (G4) for this L₂, C₁₈:=8L₁+24, γ₀:=c₁₁/(320L₁). Let Λ′ be a model set, 0<H ≤ ϱ, ℓ:=C₁₈(Hϱ)^{1/2} ≤ 1 and*
-Λ*:=Λ′∖∪{C^{(H)}: C∈𝒞′, ρ_C ≥ ϱ}.
-*Then |{ξ∈I: dist(ξ,Λ*) ≥ c₁₁H/2}| ≥ γ₀ℓ for every segment I⊂B(0,3/c_χ) of length ℓ.* (The constants do not depend on H/ϱ. Λ*=∅ is allowed.)
+Λ\*:=Λ′∖∪{C^{(H)}: C∈𝒞′, ρ_C ≥ ϱ}.
+*Then |{ξ∈I: dist(ξ,Λ\*) ≥ c₁₁H/2}| ≥ γ₀ℓ for every segment I⊂B(0,3/c_χ) of length ℓ.* (The constants do not depend on H/ϱ. Λ\*=∅ is allowed.)
 
 *Proof.* Call ξ∈I *good* if dist(ξ,Λ*) ≥ c₁₁H/2. Let τ be the direction of I, I′ its middle half, and I_ξ the segment in direction τ with midpoint ξ and length L₁H. Note L₁H ≤ ℓ/8 ≤ 1.
 
@@ -98,23 +98,23 @@ The estimates of Lemma 2.1 (a),(b) use only the first property, with N₁ replac
 (c) *if b is real, |∂^αb| ≤ L^{-|α|} for |α| ≤ α₀, L ≥ 1, then |⟨[b(D),ω]f,g⟩| ≤ CL^{-1}‖f‖_ω‖g‖_ω.*
 *C depends only on C_ω.*
 
-*Proof.* Let 1=Σ_{k≥0}χ_k, χ_0∈C_c^∞(B(0,2)), χ_k=χ(2^{-k}·) for k ≥ 1, supp χ⊂{1/2 ≤ |x| ≤ 2}. The operator T_k with kernel χ_k(x−x′)b^∨(x−x′) is the multiplier b^{(k)}=χ̂_k*b, and for k ≥ 1, b^{(k)}=(|x|^{-2m}χ_k)^*((−Δ/4π²)^mb), where (|x|^{-2m}χ_k)^ has L¹ norm C_m2^{-2mk}. So |b^{(k)}| ≤ C2^{-2mk}B (values in ℓ²). Tile R² by squares Q of side 2^k. For x∈Q, T_kf(x) depends only on f on 5Q. So ‖1_QT_kf‖_ω² ≤ sup_Qω·C2^{-4mk}B²∫_{5Q}|f|² ≤ C2^{kN−4mk}B²‖1_{5Q}f‖_ω², N the exponent of the weight. Sum over Q and over k (4m>N). (b) is proved in the same way. (c) Use the partition χ_k(Lx) and squares of side 2^k/L with centres x_Q. Now |b^{(k)}| ≤ C2^{-2mk}, and on Q we have [T_k,ω]f=T_k((ω−ω(x_Q))f)−(ω−ω(x_Q))T_kf. By (2.1), |ω−ω(x_Q)| ≤ C(2^k/L)2^{kN₁}ω(x_Q) and ω ≥ c2^{-kN₁}ω(x_Q) on 5Q. So |⟨[T_k,ω]f,1_Qg⟩| ≤ C2^{-2mk}(2^k/L)2^{2kN₁}‖1_{5Q}f‖_ω‖1_Qg‖_ω. Sum over Q and k. ∎
+*Proof.* Let 1=Σ_{k≥0}χ_k, χ_0∈C_c^∞(B(0,2)), χ_k=χ(2^{-k}·) for k ≥ 1, supp χ⊂{1/2 ≤ |x| ≤ 2}. The operator T_k with kernel χ_k(x−x′)b^∨(x−x′) is the multiplier b^{(k)}=χ̂_k\*b, and for k ≥ 1, b^{(k)}=(|x|^{-2m}χ_k)^\*((−Δ/4π²)^mb), where (|x|^{-2m}χ_k)^ has L¹ norm C_m2^{-2mk}. So |b^{(k)}| ≤ C2^{-2mk}B (values in ℓ²). Tile R² by squares Q of side 2^k. For x∈Q, T_kf(x) depends only on f on 5Q. So ‖1_QT_kf‖\_ω² ≤ sup_Qω·C2^{-4mk}B²∫_{5Q}|f|² ≤ C2^{kN−4mk}B²‖1_{5Q}f‖\_ω², N the exponent of the weight. Sum over Q and over k (4m>N). (b) is proved in the same way. (c) Use the partition χ_k(Lx) and squares of side 2^k/L with centres x_Q. Now |b^{(k)}| ≤ C2^{-2mk}, and on Q we have [T_k,ω]f=T_k((ω−ω(x_Q))f)−(ω−ω(x_Q))T_kf. By (2.1), |ω−ω(x_Q)| ≤ C(2^k/L)2^{kN₁}ω(x_Q) and ω ≥ c2^{-kN₁}ω(x_Q) on 5Q. So |⟨[T_k,ω]f,1_Qg⟩| ≤ C2^{-2mk}(2^k/L)2^{2kN₁}‖1_{5Q}f‖_ω‖1_Qg‖_ω. Sum over Q and k. ∎
 
 **Lemma 2.2 (Bernstein).** *If |b| ≤ 1 and b^∨ is supported in B(0,1), then |∂^αb| ≤ C_α.* (b=b*ψ̂ with ψ∈C_c^∞, ψ=1 on B(0,1).) ∎
 
 **Lemma 2.3 ([BF], Lemma lem:chebychev).** *There is an absolute c_d∈(0,1] such that for y∈R², r>0, δ∈(0,1/16], θ∈S¹, n ≥ 1 and z=y+rθ/2, b=(1/2+2δ)r, b′=(1/2+δ)r there is a function w with |w| ≤ 1 outside B(z,b), w ≥ ½exp(c_dn√δ) on B(z,b′), |w| ≤ 4^n, and ŵ is a finite measure supported in B(0,n/b).* (w(z+bx)=T_n(1+(1−|x|²)ψ(x)), T_n the Chebyshev polynomial, ψ ≥ 0 a Schwartz function with ψ̂⊂B(0,1), inf_{B(0,1)}ψ>0, (1+|x|²)ψ ≤ 1.) ∎
 
-**Lemma 2.4 (enlargement of a disc).** *Let κ₀,r_*∈(0,1). There are δ∈(0,1/16), C₃₁,C₃₃ ≥ 1, c₃₂,c₃₄∈(0,1), depending only on Γ,c_χ,κ₀,r_*, such that the following holds. Let Λ′ be a model set, λ ≥ 1, 𝒮=λΛ′, C₃₃ ≤ ϱ ≤ c₃₄λ, r_* ≤ r ≤ 3, and ξ₀∈B(0,2λ/c_χ) with dist(ξ₀,𝒮) ≤ 3 and*
+**Lemma 2.4 (enlargement of a disc).** *Let κ₀,r_\*∈(0,1). There are δ∈(0,1/16), C₃₁,C₃₃ ≥ 1, c₃₂,c₃₄∈(0,1), depending only on Γ,c_χ,κ₀,r_\*, such that the following holds. Let Λ′ be a model set, λ ≥ 1, 𝒮=λΛ′, C₃₃ ≤ ϱ ≤ c₃₄λ, r_\* ≤ r ≤ 3, and ξ₀∈B(0,2λ/c_χ) with dist(ξ₀,𝒮) ≤ 3 and*
 
 (2.2) dist(ξ₀,C) ≥ κ₀ϱ *for all C∈λ𝒞′ with ρ_C ≥ ϱ.*
 
 *Then there is a multiplier m, 0 ≤ m ≤ 1, m ≥ 1/2 on B(ξ₀,2), m^∨ supported in B(0,δr/4), such that for all y∈R² and u∈L²(R²) with supp û⊂𝒮(1)*
 
-(2.3) ‖m(D)u‖_{L²(B(y,(1+δ/2)r))} ≤ C₃₁e^{C₃₁ϱ}‖u‖_{L²(B(y,(1+δ/4)r))}+C₃₁e^{−c₃₂ϱ}‖u‖_y.
+(2.3) ‖m(D)u‖\_{L²(B(y,(1+δ/2)r))} ≤ C₃₁e^{C₃₁ϱ}‖u‖_{L²(B(y,(1+δ/4)r))}+C₃₁e^{−c₃₂ϱ}‖u‖_y.
 
 *Proof.* *Constants.* Let φ∈C_c^∞(B(0,1)) be even, ≥0, ∫φ=1. Then φ̂ is real, φ̂(η) ≥ 1−2π²|η|², and |φ̂(η)| ≤ (1+c_φ|η|²)^{-1} for some c_φ∈(0,1). Put
 
-c₂₅=c₁₁/16, C_γ=C_K log(C_K/γ₀), c₂₇=min(1/4, c_dc₂₅/(40C_γC₁₈)), D_*=1+80c₂₅/(c₂₇²√c_φ), N₅=N(D_*+4) (see (G1)), q₁=2⌈5/(κ₀²c_φ)⌉.
+c₂₅=c₁₁/16, C_γ=C_K log(C_K/γ₀), c₂₇=min(1/4, c_dc₂₅/(40C_γC₁₈)), D_\*=1+80c₂₅/(c₂₇²√c_φ), N₅=N(D_\*+4) (see (G1)), q₁=2⌈5/(κ₀²c_φ)⌉.
 
 These do not depend on the small number ν₁∈(0,κ₀/32), which is chosen such that
 
@@ -124,7 +124,7 @@ Put H=ν₁ϱ, δ=c₂₇²ν₁, n_T=⌊c₂₅rH⌋, N′=10n_T. In the follow
 
 *Step 1: the multiplier.* Let σ=δr/8 and m_loc(ξ)=φ̂(σ(ξ−ξ₀)/N′)^{N′} ≥ 0. Its kernel is supported in B(0,σ), and |m_loc| ≤ (1+c_φσ²|ξ−ξ₀|²/N′²)^{-N′} ≤ 2^{-N′} for |ξ−ξ₀| ≥ N′/(σ√c_φ). As N′/σ ≤ 80c₂₅ν₁ϱ/δ=80c₂₅ϱ/c₂₇²,
 
-(2.5) |m_loc(ξ)| ≤ 2^{-N′} *for |ξ−ξ₀| ≥ (D_*−1)ϱ.*
+(2.5) |m_loc(ξ)| ≤ 2^{-N′} *for |ξ−ξ₀| ≥ (D_\*−1)ϱ.*
 
 Let 𝒦 be the set of all C∈λ𝒞′ with ρ_C ≥ ϱ that meet B(ξ₀,(D_*+1)ϱ); #𝒦 ≤ N₅. For C∈𝒦 the function g̃(ζ)=g_C(ξ₀+ϱζ)/ϱ=a′|ζ|²+2Re(b̄′ζ)+e′ is the normalised equation of the rescaled circle: a′=±ϱ/ρ_C, b′=n_C(ξ₀), e′=g_C(ξ₀)/ϱ, |b′|²−a′e′=1. So |a′| ≤ 1, |e′| ≥ κ₀ by (0.1) and (2.2), |b′|²/e′² ≤ 2/κ₀². Define
 
@@ -152,40 +152,40 @@ Take ψ,ψ₂∈C^∞ with values in [0,1] and derivatives ≤C_α, ψ=1 on 𝒮
 (2.8) ‖v‖₂ ≤ C‖u‖_y, ‖φ_ym̃(D)u‖₂ ≤ C2^{-N′/2}‖u‖_y.
 
 Let θ∈S¹ and let z,b,b′,w be as in Lemma 2.3 with n=n_T; E:=B(z,b)∖B(y,r), E′:=B(z,b′)∖B(y,r). For x∈E we have (1−2δ−4δ²)r<⟨x−y,θ⟩<(1+2δ)r; so E lies in a strip of width ≤5δr orthogonal to θ. The Fourier transform of wv is supported in 𝒮_rem(9+n_T/b), and n_T/b ≤ 2c₂₅H=c₁₁H/8. So for ϱ large it vanishes on Ω:={ξ: dist(ξ,𝒮_rem) ≥ c₁₁H/2}.
-*Each segment I of length ℓ:=C₁₈(Hϱ)^{1/2} satisfies |I∩Ω| ≥ γ₀ℓ.* If I does not meet B(ξ₀,(D_*+1)ϱ), then I⊂Ω. Otherwise I⊂B(0,3λ/c_χ) and ℓ ≤ λ if c₃₄ is small, and Lemma 1.3, applied to λ^{-1}I, H/λ, ϱ/λ, gives the claim since 𝒮_rem⊂λΛ*.
-Let h:=1_Ewv. On each line parallel to θ, ĥ is the one-dimensional Fourier transform of a function supported in an interval of length ≤5δr. By (QB) and Fubini ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}‖ĥ‖_{L²(Ω)}. On Ω, ĥ=−(1_{E^c}wv)^. As E^c=B(y,r)∪B(z,b)^c,
+*Each segment I of length ℓ:=C₁₈(Hϱ)^{1/2} satisfies |I∩Ω| ≥ γ₀ℓ.* If I does not meet B(ξ₀,(D_\*+1)ϱ), then I⊂Ω. Otherwise I⊂B(0,3λ/c_χ) and ℓ ≤ λ if c₃₄ is small, and Lemma 1.3, applied to λ^{-1}I, H/λ, ϱ/λ, gives the claim since 𝒮_rem⊂λΛ\*.
+Let h:=1_Ewv. On each line parallel to θ, ĥ is the one-dimensional Fourier transform of a function supported in an interval of length ≤5δr. By (QB) and Fubini ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}‖ĥ‖\_{L²(Ω)}. On Ω, ĥ=−(1_{E^c}wv)^. As E^c=B(y,r)∪B(z,b)^c,
 
-½e^{c_dn_T√δ}‖v‖_{L²(E′)} ≤ ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}(4^{n_T}‖v‖_{L²(B(y,r))}+‖v‖₂).
+½e^{c_dn_T√δ}‖v‖\_{L²(E′)} ≤ ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}(4^{n_T}‖v‖_{L²(B(y,r))}+‖v‖₂).
 
 Here 5C_γδrℓ=5C_γC₁₈c₂₇√δ·rH ≤ (c_dc₂₅/8)√δ·rH, because δν₁^{1/2}=c₂₇δ^{1/2}ν₁, while c_dn_T√δ ≥ c_dc₂₅√δ·rH−1. The sets E′ for a δ-net of ≤10/δ directions θ, together with B(y,r), cover B(y,(1+δ/2)r). [If r ≤ |x−y| ≤ (1+δ/2)r and |θ−(x−y)/|x−y||<δ, then |x−y−rθ/2|<|x−y|−r/2+δr/2 ≤ b′.] So with c:=c_dc₂₅√δν₁r_*/2
 
-‖v‖_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖v‖_{L²(B(y,r))}+Ce^{−cϱ}‖v‖₂.
+‖v‖\_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖v‖_{L²(B(y,r))}+Ce^{−cϱ}‖v‖₂.
 
 Since 1 ≤ |φ_y| ≤ C on B(y,4), (2.8) and (mψ)(D)u=m(D)u−m̃(D)u give
 
-‖m(D)u‖_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖m(D)u‖_{L²(B(y,r))}+C(4^{n_T}2^{-N′/2}+e^{−cϱ})‖u‖_y.
+‖m(D)u‖\_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖m(D)u‖_{L²(B(y,r))}+C(4^{n_T}2^{-N′/2}+e^{−cϱ})‖u‖_y.
 
-Finally 4^{n_T}2^{-N′/2}=2^{-3n_T}, 4^{n_T} ≤ e^{Cϱ}, and ‖m(D)u‖_{L²(B(y,r))} ≤ ‖u‖_{L²(B(y,(1+δ/4)r))} because |m| ≤ 1 and m^∨ is supported in B(0,δr/4). ∎
+Finally 4^{n_T}2^{-N′/2}=2^{-3n_T}, 4^{n_T} ≤ e^{Cϱ}, and ‖m(D)u‖\_{L²(B(y,r))} ≤ ‖u‖_{L²(B(y,(1+δ/4)r))} because |m| ≤ 1 and m^∨ is supported in B(0,δr/4). ∎
 
-**Lemma 2.5 (chain).** *Let κ₀,r_*∈(0,1). There are J∈N, C₃₈ ≥ 2, c₃₉>0, depending only on Γ,c_χ,κ₀,r_*, and for every ε∈(0,1) a number ϱ_*(ε), such that the following holds. Let Λ′,λ,𝒮,ξ₀ be as in Lemma 2.4, but with (2.2) for J numbers ϱ_*(ε) ≤ ϱ₁<…<ϱ_J ≤ R, ϱ_{j+1} ≥ C₃₈ϱ_j, and R ≤ c₃₄λ. Let p=φ̂(r_*·/100), p_{ξ₀}=p(·−ξ₀). There is a multiplier a with |∂^αa(ξ)| ≤ C_{α,k}⟨ξ−ξ₀⟩^{-k}, a ≥ c₃₉ on B(ξ₀,2), and for all y and all u∈L² with supp û⊂𝒮(1)*
+**Lemma 2.5 (chain).** *Let κ₀,r_\*∈(0,1). There are J∈N, C₃₈ ≥ 2, c₃₉>0, depending only on Γ,c_χ,κ₀,r_\*, and for every ε∈(0,1) a number ϱ_\*(ε), such that the following holds. Let Λ′,λ,𝒮,ξ₀ be as in Lemma 2.4, but with (2.2) for J numbers ϱ_\*(ε) ≤ ϱ₁<…<ϱ_J ≤ R, ϱ_{j+1} ≥ C₃₈ϱ_j, and R ≤ c₃₄λ. Let p=φ̂(r_\*·/100), p_{ξ₀}=p(·−ξ₀). There is a multiplier a with |∂^αa(ξ)| ≤ C_{α,k}⟨ξ−ξ₀⟩^{-k}, a ≥ c₃₉ on B(ξ₀,2), and for all y and all u∈L² with supp û⊂𝒮(1)*
 
-(2.9) ‖a(D)u‖_{L²(B(y,3))} ≤ A‖p_{ξ₀}(D)u‖_{L²(B(y,r_*))}+ε‖p_{ξ₀}(D)u‖_y.
+(2.9) ‖a(D)u‖\_{L²(B(y,3))} ≤ A‖p_{ξ₀}(D)u‖\_{L²(B(y,r_\*))}+ε‖p_{ξ₀}(D)u‖_y.
 
-*C_{α,k} depends only on α,k,Γ,c_χ,κ₀,r_*; A depends in addition on R.*
+*C_{α,k} depends only on α,k,Γ,c_χ,κ₀,r_\*; A depends in addition on R.*
 
-*Proof.* Take δ,C₃₁,… from Lemma 2.4 for r_*/2 instead of r_*. Let R_0=3, R_j=R_{j−1}(1+δ/4)/(1+δ/2), J the first index with R_J ≤ r_*, r^{(j)}=R_{j−1}/(1+δ/2)∈[r_*/2,3], and m_j the multiplier for (ϱ_j,r^{(j)}). Put u_J=p_{ξ₀}(D)u, u_{j−1}=m_j(D)u_j, a=m₁⋯m_Jp_{ξ₀}. By (2.3)
+*Proof.* Take δ,C₃₁,… from Lemma 2.4 for r_\*/2 instead of r_\*. Let R_0=3, R_j=R_{j−1}(1+δ/4)/(1+δ/2), J the first index with R_J ≤ r_\*, r^{(j)}=R_{j−1}/(1+δ/2)∈[r_\*/2,3], and m_j the multiplier for (ϱ_j,r^{(j)}). Put u_J=p_{ξ₀}(D)u, u_{j−1}=m_j(D)u_j, a=m₁⋯m_Jp_{ξ₀}. By (2.3)
 
-‖u_{j−1}‖_{L²(B(y,R_{j−1}))} ≤ A_j‖u_j‖_{L²(B(y,R_j))}+ε_j‖u_j‖_y, A_j=C₃₁e^{C₃₁ϱ_j}, ε_j=C₃₁e^{−c₃₂ϱ_j}.
+‖u_{j−1}‖\_{L²(B(y,R_{j−1}))} ≤ A_j‖u_j‖_{L²(B(y,R_j))}+ε_j‖u_j‖_y, A_j=C₃₁e^{C₃₁ϱ_j}, ε_j=C₃₁e^{−c₃₂ϱ_j}.
 
-By Lemmas 2.1 and 2.2, ‖u_j‖_y ≤ C^J‖u_J‖_y. So (2.9) holds with A=A₁⋯A_J and with ε replaced by Σ_jA₁⋯A_{j−1}ε_jC^J. If C₃₈ ≥ 4C₃₁/c₃₂, then C₃₁(ϱ₁+…+ϱ_{j−1}) ≤ 2C₃₁ϱ_{j−1} ≤ c₃₂ϱ_j/2, and the sum is ≤C^{J+1}Je^{−c₃₂ϱ₁/2} ≤ ε for ϱ₁ ≥ ϱ_*(ε). The other statements follow from Lemma 2.2 and p ≥ 0.9 on B(0,2). ∎
+By Lemmas 2.1 and 2.2, ‖u_j‖\_y ≤ C^J‖u_J‖\_y. So (2.9) holds with A=A₁⋯A_J and with ε replaced by Σ_jA₁⋯A_{j−1}ε_jC^J. If C₃₈ ≥ 4C₃₁/c₃₂, then C₃₁(ϱ₁+…+ϱ_{j−1}) ≤ 2C₃₁ϱ_{j−1} ≤ c₃₂ϱ_j/2, and the sum is ≤C^{J+1}Je^{−c₃₂ϱ₁/2} ≤ ε for ϱ₁ ≥ ϱ_\*(ε). The other statements follow from Lemma 2.2 and p ≥ 0.9 on B(0,2). ∎
 
-**Lemma 2.6 (all good frequencies together).** *Let 𝒢 be a set of points ξ₀ as in Lemma 2.5 (with the same ε,R; the numbers ϱ_j may depend on ξ₀). Let η be a real function with supp η⊂𝒢 and |∂^αη| ≤ B_α. For each square Q of the tiling of R² by unit squares let y_Q be a point with Q⊂B(y_Q,3), and U:=∪_QB(y_Q,2r_*). Then for admissible ω and u∈L² with supp û⊂𝒮(1)*
+**Lemma 2.6 (all good frequencies together).** *Let 𝒢 be a set of points ξ₀ as in Lemma 2.5 (with the same ε,R; the numbers ϱ_j may depend on ξ₀). Let η be a real function with supp η⊂𝒢 and |∂^αη| ≤ B_α. For each square Q of the tiling of R² by unit squares let y_Q be a point with Q⊂B(y_Q,3), and U:=∪_QB(y_Q,2r_\*). Then for admissible ω and u∈L² with supp û⊂𝒮(1)*
 
 (2.10) ‖η(D)u‖_ω² ≤ C₃₅(A²‖1_Uu‖_ω²+ε²‖u‖_ω²),
 
-*where C₃₅ depends only on Γ,c_χ,κ₀,r_*,C_ω and the B_α; not on ε,R.*
+*where C₃₅ depends only on Γ,c_χ,κ₀,r_\*,C_ω and the B_α; not on ε,R.*
 
-*Proof.* Let Ξ be a maximal 1-separated subset of supp η, a_{ξ₀} the multiplier of Lemma 2.5, 𝒜=Σ_{Ξ}a_{ξ₀}². Then 𝒜 ≥ c₃₉² near supp η, and b_{ξ₀}:=ηa_{ξ₀}/𝒜 satisfies Σ_Ξ|∂^αb_{ξ₀}|² ≤ C, η=Σ_Ξb_{ξ₀}a_{ξ₀}. By Lemma 2.1(b), ‖η(D)u‖_ω² ≤ CΣ_Ξ‖a_{ξ₀}(D)u‖_ω² ≤ CΣ_ΞΣ_Qω(y_Q)‖a_{ξ₀}(D)u‖²_{L²(B(y_Q,3))}. Use (2.9). As p^∨ is supported in B(0,r_*/100), Plancherel's theorem gives Σ_Ξ‖p_{ξ₀}(D)u‖²_{L²(B(y_Q,r_*))} ≤ Σ_Ξ‖p_{ξ₀}(D)(1_{B(y_Q,2r_*)}u)‖₂² ≤ C‖u‖²_{L²(B(y_Q,2r_*))}, and by Lemma 2.1(a) Σ_Ξ‖p_{ξ₀}(D)u‖_{y_Q}² ≤ C‖u‖_{y_Q}². Finally Σ_Qω(y_Q)⟨x−y_Q⟩^{-N₂} ≤ Cω(x) since N₂ ≥ N₁+3, and ω(y_Q) ≤ Cω on B(y_Q,2r_*). ∎
+*Proof.* Let Ξ be a maximal 1-separated subset of supp η, a_{ξ₀} the multiplier of Lemma 2.5, 𝒜=Σ_{Ξ}a_{ξ₀}². Then 𝒜 ≥ c₃₉² near supp η, and b_{ξ₀}:=ηa_{ξ₀}/𝒜 satisfies Σ_Ξ|∂^αb_{ξ₀}|² ≤ C, η=Σ_Ξb_{ξ₀}a_{ξ₀}. By Lemma 2.1(b), ‖η(D)u‖\_ω² ≤ CΣ_Ξ‖a_{ξ₀}(D)u‖\_ω² ≤ CΣ_ΞΣ_Qω(y_Q)‖a_{ξ₀}(D)u‖²_{L²(B(y_Q,3))}. Use (2.9). As p^∨ is supported in B(0,r_\*/100), Plancherel's theorem gives Σ_Ξ‖p_{ξ₀}(D)u‖²_{L²(B(y_Q,r_\*))} ≤ Σ_Ξ‖p_{ξ₀}(D)(1_{B(y_Q,2r_\*)}u)‖₂² ≤ C‖u‖²_{L²(B(y_Q,2r_\*))}, and by Lemma 2.1(a) Σ_Ξ‖p_{ξ₀}(D)u‖\_{y_Q}² ≤ C‖u‖\_{y_Q}². Finally Σ_Qω(y_Q)⟨x−y_Q⟩^{-N₂} ≤ Cω(x) since N₂ ≥ N₁+3, and ω(y_Q) ≤ Cω on B(y_Q,2r_\*). ∎
 
 ## 3. All scales, linear phase
 
@@ -198,31 +198,31 @@ Let Λ′ be a model set, ζ∈R², s∈(0,1]. The scale s is called *κ-non-cir
 
 ∫_{X₁}|f|²dx ≤ C2^{−2β₀n′}‖f‖₂² = C2^{−2β₀n′}M^{-2}‖F‖₂².
 
-*Proof.* *Parameters*, in this order: κ₀=κ/4, r_*=r₁/3; then δ,J,C₃₈,c₃₄,C₃₅ from §2; J′:=J(⌈log₂C₃₈⌉+1); then ε∈(0,1) small; then ϱ_**=2^{j_*} ≥ ϱ_*(ε) large, L:=κϱ_**/4 ≥ 1; then w∈N with w+1 ≥ 2J′/α, R:=2^{j_*+w}; then A; then c′∈(0,1] small; K₀:=R/c₃₄. We may assume X₁≠∅ and n′ ≥ 4(j_*+w)/α (otherwise the claim is trivial for large C).
+*Proof.* *Parameters*, in this order: κ₀=κ/4, r_\*=r₁/3; then δ,J,C₃₈,c₃₄,C₃₅ from §2; J′:=J(⌈log₂C₃₈⌉+1); then ε∈(0,1) small; then ϱ_\*\*=2^{j_\*} ≥ ϱ_\*(ε) large, L:=κϱ_\*\*/4 ≥ 1; then w∈N with w+1 ≥ 2J′/α, R:=2^{j_\*+w}; then A; then c′∈(0,1] small; K₀:=R/c₃₄. We may assume X₁≠∅ and n′ ≥ 4(j_\*+w)/α (otherwise the claim is trivial for large C).
 
-*Levels.* For 0 ≤ i ≤ n′ let t_i=2^{-i}t_max, λ_i=t_iM ≥ K₀, 𝒮_i=λ_iΛ′. In the coordinates x=t_ix̃ the function f has its spectrum in λ_i𝒵⊂𝒮_i(t_i/t_max)⊂𝒮_i(1). The scale ϱ=2^l for 𝒮_i corresponds to the scale 2^l/λ_i=s_{i+l} for Λ′. For ζ∈𝒵 let 𝒥(ζ)⊂{0,…,n′} be the set of j for which s_j is κ-non-circular. The level i<n′ is *good* for ζ if #(𝒥(ζ)∩[i+j_*,i+j_*+w]) ≥ J′.
-*Each ζ∈𝒵 has at least αn′/4 good levels.* Indeed (w+1)(αn′−j_*−w) ≤ (w+1)#(𝒥∩[j_*+w,n′]) ≤ Σ_{i<n′}#(𝒥∩[i+j_*,i+j_*+w]) ≤ (w+1)#{good levels}+J′n′.
-Let 𝒵_i={ζ∈𝒵: i is good for ζ}, and let η_i:R²→[0,1] be 1 on (λ_i𝒵_i)(L/3), 0 off (λ_i𝒵_i)(2L/3), |∂^αη_i| ≤ C_αL^{-|α|}. If ξ∈supp η_i, then |ξ−λ_iζ| ≤ L=κϱ_**/4 for some ζ∈𝒵_i, so (2.2) holds at ξ (with κ₀=κ/4, λ=λ_i) for at least J′ dyadic numbers ϱ∈[ϱ_**,R], hence for J numbers with quotients ≥C₃₈. Let ψ₂∈C^∞ be 1 on 𝒮_i(1) and 0 off 𝒮_i(2). For functions g with spectrum in 𝒮_i(1) we have η_i(D)g=(η_iψ₂)(D)g, and supp(η_iψ₂) consists of points as in Lemma 2.5. Hence Lemma 2.6 gives, in the coordinates x̃ and for admissible ω,
+*Levels.* For 0 ≤ i ≤ n′ let t_i=2^{-i}t_max, λ_i=t_iM ≥ K₀, 𝒮_i=λ_iΛ′. In the coordinates x=t_ix̃ the function f has its spectrum in λ_i𝒵⊂𝒮_i(t_i/t_max)⊂𝒮_i(1). The scale ϱ=2^l for 𝒮_i corresponds to the scale 2^l/λ_i=s_{i+l} for Λ′. For ζ∈𝒵 let 𝒥(ζ)⊂{0,…,n′} be the set of j for which s_j is κ-non-circular. The level i<n′ is *good* for ζ if #(𝒥(ζ)∩[i+j_\*,i+j_\*+w]) ≥ J′.
+*Each ζ∈𝒵 has at least αn′/4 good levels.* Indeed (w+1)(αn′−j_\*−w) ≤ (w+1)#(𝒥∩[j_\*+w,n′]) ≤ Σ_{i<n′}#(𝒥∩[i+j_\*,i+j_\*+w]) ≤ (w+1)#{good levels}+J′n′.
+Let 𝒵_i={ζ∈𝒵: i is good for ζ}, and let η_i:R²→[0,1] be 1 on (λ_i𝒵_i)(L/3), 0 off (λ_i𝒵_i)(2L/3), |∂^αη_i| ≤ C_αL^{-|α|}. If ξ∈supp η_i, then |ξ−λ_iζ| ≤ L=κϱ_\*\*/4 for some ζ∈𝒵_i, so (2.2) holds at ξ (with κ₀=κ/4, λ=λ_i) for at least J′ dyadic numbers ϱ∈[ϱ_\*\*,R], hence for J numbers with quotients ≥C₃₈. Let ψ₂∈C^∞ be 1 on 𝒮_i(1) and 0 off 𝒮_i(2). For functions g with spectrum in 𝒮_i(1) we have η_i(D)g=(η_iψ₂)(D)g, and supp(η_iψ₂) consists of points as in Lemma 2.5. Hence Lemma 2.6 gives, in the coordinates x̃ and for admissible ω,
 
-(3.1) ‖η_i(D)g‖_ω² ≤ C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²) *if* supp ĝ⊂𝒮_i(1).
+(3.1) ‖η_i(D)g‖\_ω² ≤ C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²) *if* supp ĝ⊂𝒮_i(1).
 
-Here U_i=∪_QB(y_Q,2r_*), where B(y_Q,r₁) is a disc disjoint from t_i^{-1}X₁ in the disc of radius 1 around the centre of Q. So dist(x̃,t_i^{-1}X₁) ≥ r_* on U_i.
+Here U_i=∪_QB(y_Q,2r_\*), where B(y_Q,r₁) is a disc disjoint from t_i^{-1}X₁ in the disc of radius 1 around the centre of Q. So dist(x̃,t_i^{-1}X₁) ≥ r_\* on U_i.
 
 *Weights.* Let ω_i(x)=(1+dist(x,X₁)/t_i)^{-N₁}. In the coordinates x̃, the weights ω_i and ω_{i+1} are admissible with an absolute constant, ω_{i+1} ≤ ω_i, and
 
-(3.2) ω_{i+1} ≤ (1−c₃₆)ω_i on U_i, c₃₆:=1−((1+r_*)/(1+2r_*))^{N₁}.
+(3.2) ω_{i+1} ≤ (1−c₃₆)ω_i on U_i, c₃₆:=1−((1+r_\*)/(1+2r_\*))^{N₁}.
 
 For 0 ≤ i ≤ n′ let W_i(ξ)=exp(−2c′Σ_{i ≤ i′<n′}η_{i′}(t_{i′}ξ)²), and M_i:=∫ω_i|W_i^{1/2}(D)f|²dx. As W_{n′}=1 and ω_{n′}=1 on X₁,
 
 ∫_{X₁}|f|² ≤ M_{n′}, and M_0 ≤ sup_{M𝒵}W_0·‖f‖₂² ≤ e^{−c′αn′/2}‖f‖₂².
 
-*One step.* We claim M_{i+1} ≤ (1+C₄₀c′(C₃₅ε²+L^{-2}))M_i with an absolute C₄₀. Work in the coordinates x̃; write ω=ω_i, ω⁺=ω_{i+1}, η=η_i, g=W_i^{1/2}(D)f. Then M_i=‖g‖_ω² and M_{i+1}=‖e^{c′η²}(D)g‖²_{ω⁺}. Put η̃=η((e^{c′η²}−1)/(c′η²))^{1/2}; this is a smooth function of η with |∂^αη̃| ≤ C_αL^{-|α|}, and e^{c′η²}=1+c′η̃². So
+*One step.* We claim M_{i+1} ≤ (1+C₄₀c′(C₃₅ε²+L^{-2}))M_i with an absolute C₄₀. Work in the coordinates x̃; write ω=ω_i, ω⁺=ω_{i+1}, η=η_i, g=W_i^{1/2}(D)f. Then M_i=‖g‖\_ω² and M_{i+1}=‖e^{c′η²}(D)g‖²_{ω⁺}. Put η̃=η((e^{c′η²}−1)/(c′η²))^{1/2}; this is a smooth function of η with |∂^αη̃| ≤ C_αL^{-|α|}, and e^{c′η²}=1+c′η̃². So
 
 M_{i+1}=‖g‖²_{ω⁺}+2c′Re⟨η̃(D)g,η̃(D)(ω⁺g)⟩+c′²‖η̃²(D)g‖²_{ω⁺}.
 
-By Lemma 2.1(c) the second term is ≤2c′(‖η̃(D)g‖²_{ω⁺}+CL^{-1}‖η̃(D)g‖_{ω⁺}‖g‖_{ω⁺}) ≤ 3c′‖η̃(D)g‖²_{ω⁺}+Cc′L^{-2}‖g‖²_{ω⁺}; the third is ≤Cc′‖η̃(D)g‖²_{ω⁺}. Also ‖η̃(D)g‖_{ω⁺}² ≤ ‖η̃(D)g‖_ω² ≤ C‖η(D)g‖_ω². With (3.1) and (3.2)
+By Lemma 2.1(c) the second term is ≤2c′(‖η̃(D)g‖²_{ω⁺}+CL^{-1}‖η̃(D)g‖\_{ω⁺}‖g‖\_{ω⁺}) ≤ 3c′‖η̃(D)g‖²_{ω⁺}+Cc′L^{-2}‖g‖²_{ω⁺}; the third is ≤Cc′‖η̃(D)g‖²_{ω⁺}. Also ‖η̃(D)g‖_{ω⁺}² ≤ ‖η̃(D)g‖_ω² ≤ C‖η(D)g‖_ω². With (3.1) and (3.2)
 
-M_{i+1} ≤ ‖g‖_ω²−c₃₆‖1_{U_i}g‖_ω²+Cc′C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²)+Cc′L^{-2}‖g‖_ω².
+M_{i+1} ≤ ‖g‖\_ω²−c₃₆‖1_{U_i}g‖\_ω²+Cc′C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²)+Cc′L^{-2}‖g‖_ω².
 
 If c′ ≤ c₃₆/(CC₃₅A²), the claim follows.
 
@@ -290,9 +290,9 @@ We apply Proposition 3.1 with the model set Λ′=−m_{x₀}(Λ), X₁=A∩X, 1
 
 ## 5. Norms of the blocks
 
-Let j₀ ≤ i ≤ i′ ≤ j₁, w=i′−i, A∈𝒜_i, B′∈ℬ_{i′}, with |x−y| ≥ c_χ/2 on 10A×10B′. Write a=2^{-i}, a′=2^{-i′}=2^{-w}a, b′=2^{-(n−i′)}, b=2^{-(n−i)}=2^{-w}b′. So ab=a′b′=2^{-n}∈[h,2h) and ab′=2^{w−n}∈[2^wh,2^{w+1}h). Let 𝒮₁ be a set of cells A′∈𝒜_{i′}, A′⊂A, and 𝒮₂ a set of cells B∈ℬ_i, B⊂B′. The *block* 𝖳=𝖳(𝒮₁,𝒮₂) maps (v_B)_{B∈𝒮₂}, v_B∈H⁴(A), to (v′_{A′})_{A′∈𝒮₁},
+Let j₀ ≤ i ≤ i′ ≤ j₁, w=i′−i, A∈𝒜_i, B′∈ℬ_{i′}, with |x−y| ≥ c_χ/2 on 10A×10B′. Write a=2^{-i}, a′=2^{-i′}=2^{-w}a, b′=2^{-(n−i′)}, b=2^{-(n−i)}=2^{-w}b′. So ab=a′b′=2^{-n}∈[h,2h) and ab′=2^{w−n}∈[2^wh,2^{w+1}h). Let 𝒮₁ be a set of cells A′∈𝒜_{i′}, A′⊂A, and 𝒮₂ a set of cells B∈ℬ_i, B⊂B′. The *block* 𝖳=𝖳(𝒮₁,𝒮₂) maps (v_B)\_{B∈𝒮₂}, v_B∈H⁴(A), to (v′\_{A′})_{A′∈𝒮₁},
 
-v′_{A′}=Σ_{B∈𝒮₂}e^{iT(Φ(x,y_B)−Φ(x,y_{B′}))}v_B|_{A′}, ‖𝖳‖: ⊕_{𝒮₂}H⁴(A)→⊕_{𝒮₁}H⁴(A′).
+v′\_{A′}=Σ_{B∈𝒮₂}e^{iT(Φ(x,y_B)−Φ(x,y_{B′}))}v_B|\_{A′}, ‖𝖳‖: ⊕_{𝒮₂}H⁴(A)→⊕_{𝒮₁}H⁴(A′).
 
 In this section C depends only on Γ; the cut-off χ does not occur (also not in Lemma 4.2(b)).
 
@@ -304,9 +304,9 @@ In this section C depends only on Γ; the cut-off χ does not occur (also not in
 
 *Proof of (E0), (E1).* For |β| ≤ 4,
 
-(5.1) (a′∂)^βv′_{A′}=Σ_{B∈𝒮₂}e^{iT(Φ(x,y_B)−Φ(x,y_{B′}))}Σ_{β′ ≤ β}2^{-w|β′|}g_{β,β′,B}(x)(a∂)^{β′}v_B,
+(5.1) (a′∂)^βv′\_{A′}=Σ_{B∈𝒮₂}e^{iT(Φ(x,y_B)−Φ(x,y_{B′}))}Σ_{β′ ≤ β}2^{-w|β′|}g_{β,β′,B}(x)(a∂)^{β′}v_B,
 
-where the g's are polynomials in a′T∂_x^γ(Φ(x,y_B)−Φ(x,y_{B′})), |γ| ≥ 1, and have bounded derivatives, because a′Tb′ ≤ C. (E0): the terms with β′≠0 are estimated on A by the Cauchy–Schwarz inequality (#𝒮₂ ≤ 2^{2w}): their norm is ≤C2^w2^{-w|β′|}(Σ‖v_B‖²)^{1/2}. The terms with β′=0 are estimated by Lemma 4.2(b). (E1): by Cauchy–Schwarz ‖v′_{A′}‖²_{H⁴(A′)} ≤ C#𝒮₂Σ_BΣ_{|β′| ≤ 4}2^{-2w|β′|}‖(a∂)^{β′}v_B‖²_{L²(A′)}. For β′≠0 use 2^{-2w|β′|} ≤ 2^{-2w}; for β′=0 Sobolev's inequality gives ‖v_B‖²_{L²(A′)} ≤ a′²sup_A|v_B|² ≤ C2^{-2w}‖v_B‖²_{H⁴(A)}. Sum over A′∈𝒮₁. ∎
+where the g's are polynomials in a′T∂_x^γ(Φ(x,y_B)−Φ(x,y_{B′})), |γ| ≥ 1, and have bounded derivatives, because a′Tb′ ≤ C. (E0): the terms with β′≠0 are estimated on A by the Cauchy–Schwarz inequality (#𝒮₂ ≤ 2^{2w}): their norm is ≤C2^w2^{-w|β′|}(Σ‖v_B‖²)^{1/2}. The terms with β′=0 are estimated by Lemma 4.2(b). (E1): by Cauchy–Schwarz ‖v′\_{A′}‖²_{H⁴(A′)} ≤ C#𝒮₂Σ_BΣ_{|β′| ≤ 4}2^{-2w|β′|}‖(a∂)^{β′}v_B‖²_{L²(A′)}. For β′≠0 use 2^{-2w|β′|} ≤ 2^{-2w}; for β′=0 Sobolev's inequality gives ‖v_B‖²_{L²(A′)} ≤ a′²sup_A|v_B|² ≤ C2^{-2w}‖v_B‖²_{H⁴(A)}. Sum over A′∈𝒮₁. ∎
 
 *Reduction of (E2), (E3) to integral operators.* We may assume that w is large (otherwise use (E0)). Then #𝒮₁,#𝒮₂ ≤ C2^w, because the length of C₁ in 10A is ≤Ca and that of C₂ in 10B′ is ≤Cb′. For z∈R, |z| ≤ 3a′, let C_z be the circle concentric with C₁ of radius ρ_{C₁}+z, and
 
@@ -314,11 +314,11 @@ where the g's are polynomials in a′T∂_x^γ(Φ(x,y_B)−Φ(x,y_{B′})), |γ|
 
 (5.2) ‖𝖳‖ ≤ C2^{-w/2}+C(ab′)^{-1/2}sup_{|z| ≤ 3a′}‖𝒯_z‖.
 
-Proof: Let P=∪𝒮₁. In (5.1) the terms with β′≠0 have norm ≤C2^{w/2}2^{-w}(Σ‖v_B‖²)^{1/2} by Cauchy–Schwarz. So consider ‖Σ_Be^{iTΦ(x,y_B)}g_Bv_B‖_{L²(P)}, where g_Bv_B∈H⁴(A) has norm ≤C‖v_B‖. For B∈𝒮₂ choose an arc J_B⊂C₂∩B(y_B,4b) of length b/2 (possible as ρ_{C₂} ≥ b′ ≥ b). These arcs have bounded overlap. Let x_A be the centre of A. For y∈J_B the function T(Φ(x,y_B)−Φ(x,y))−T(Φ(x_A,y_B)−Φ(x_A,y)) and its derivatives (a∂_x)^γ are bounded on A, since Tab ≤ C. So
+Proof: Let P=∪𝒮₁. In (5.1) the terms with β′≠0 have norm ≤C2^{w/2}2^{-w}(Σ‖v_B‖²)^{1/2} by Cauchy–Schwarz. So consider ‖Σ_Be^{iTΦ(x,y_B)}g_Bv_B‖\_{L²(P)}, where g_Bv_B∈H⁴(A) has norm ≤C‖v_B‖. For B∈𝒮₂ choose an arc J_B⊂C₂∩B(y_B,4b) of length b/2 (possible as ρ_{C₂} ≥ b′ ≥ b). These arcs have bounded overlap. Let x_A be the centre of A. For y∈J_B the function T(Φ(x,y_B)−Φ(x,y))−T(Φ(x_A,y_B)−Φ(x_A,y)) and its derivatives (a∂_x)^γ are bounded on A, since Tab ≤ C. So
 
-e^{iTΦ(x,y_B)}g_Bv_B(x)=|J_B|^{-1}∫_{J_B}e^{iTΦ(x,y)}E_B(x,y)|dy|, ‖E_B(·,y)‖_{H⁴(A)} ≤ C‖v_B‖_{H⁴(A)}.
+e^{iTΦ(x,y_B)}g_Bv_B(x)=|J_B|^{-1}∫_{J_B}e^{iTΦ(x,y)}E_B(x,y)|dy|, ‖E_B(·,y)‖\_{H⁴(A)} ≤ C‖v_B‖_{H⁴(A)}.
 
-Expand E_B(·,y) (extended from A) in a Fourier series Σ_kc_{B,k}(y)e^{πi⟨k,x−x_A⟩/a}, Σ_k⟨k⟩⁸|c_{B,k}(y)|² ≤ Ca^{-2}‖v_B‖². The exponential factor is independent of B and y. So the sum over B equals Σ_ke^{πi⟨k,x−x_A⟩/a}∫e^{iTΦ(x,y)}c_k(y)|dy| with c_k=Σ_B1_{J_B}c_{B,k}/|J_B|, and (Σ_k‖c_k‖_{L²(C₂)})² ≤ CΣ_k⟨k⟩⁸‖c_k‖² ≤ Cb^{-1}a^{-2}Σ_B‖v_B‖². As P⊂∪_{|z| ≤ 3a′}C_z∩10A, integration in polar coordinates gives ‖Σ_B…‖²_{L²(P)} ≤ Ca′sup_z‖𝒯_z‖²·b^{-1}a^{-2}Σ‖v_B‖², and a′/(ba²)=1/(ab′). ∎(5.2)
+Expand E_B(·,y) (extended from A) in a Fourier series Σ_kc_{B,k}(y)e^{πi⟨k,x−x_A⟩/a}, Σ_k⟨k⟩⁸|c_{B,k}(y)|² ≤ Ca^{-2}‖v_B‖². The exponential factor is independent of B and y. So the sum over B equals Σ_ke^{πi⟨k,x−x_A⟩/a}∫e^{iTΦ(x,y)}c_k(y)|dy| with c_k=Σ_B1_{J_B}c_{B,k}/|J_B|, and (Σ_k‖c_k‖\_{L²(C₂)})² ≤ CΣ_k⟨k⟩⁸‖c_k‖² ≤ Cb^{-1}a^{-2}Σ_B‖v_B‖². As P⊂∪_{|z| ≤ 3a′}C_z∩10A, integration in polar coordinates gives ‖Σ_B…‖²_{L²(P)} ≤ Ca′sup_z‖𝒯_z‖²·b^{-1}a^{-2}Σ‖v_B‖², and a′/(ba²)=1/(ab′). ∎(5.2)
 
 *The mixed derivative.* Let x(s) and y(r) be parametrisations of C_z and C₂ by arc length, τ=x′(s), τ′=y′(r) (complex numbers). From Φ=Re log(x−y),
 
@@ -328,13 +328,13 @@ Expand E_B(·,y) (extended from A) in a Fourier series Σ_kc_{B,k}(y)e^{πi⟨k,
 
 [For x(s)=z₀+Re^{is/R}, u=x−z₀: τ=iu/R, so ∂_sϑ=Im(τ̇/τ−2τ/(x−y))=R^{-1}(1−2⟨u,x−y⟩/|x−y|²)=(|y−z₀|²−R²)/(R|x−y|²). The second formula follows by symmetry.] By (0.1), |∂_sϑ| ≤ C(1+1/ρ_{C₁}), |∂_rϑ| ≤ C(1+1/ρ_{C₂}). The arcs C_z∩10A and C₂∩10B′ have lengths ≤Cmin(a,ρ_{C₁}) and ≤Cmin(b′,ρ_{C₂}). So they can be divided into ≤C arcs S, S′ such that ϑ varies by at most 1/10 on each product S×S′. It suffices to estimate the operators 𝒯_{S,S′} with kernel e^{iTΦ} on S×S′.
 
-*Proof of (E2).* Let ρ:=ρ_{C₁} ≤ c₂₃; the radius R of C_z satisfies ρ/2 ≤ R ≤ 2ρ. Since |x−y| ≥ c_χ/2, the distance of y∈S′ from the centre z₀ is ≥3c_χ/8 if c₂₃ is small, so g_{C_z}(y) ≥ c/ρ. The kernel of 𝒯*_{S,S′}𝒯_{S,S′} is
+*Proof of (E2).* Let ρ:=ρ_{C₁} ≤ c₂₃; the radius R of C_z satisfies ρ/2 ≤ R ≤ 2ρ. Since |x−y| ≥ c_χ/2, the distance of y∈S′ from the centre z₀ is ≥3c_χ/8 if c₂₃ is small, so g_{C_z}(y) ≥ c/ρ. The kernel of 𝒯\*\_{S,S′}𝒯_{S,S′} is
 
 K(r₁,r)=∫_Se^{iψ(s)}ds, ψ(s)=T(Φ(x(s),y(r))−Φ(x(s),y(r₁))), ψ′(s)=T∫_{r₁}^rθ(s,r′)dr′.
 
 *Case 1: |cos ϑ| ≥ 1/4 somewhere on S×S′.* Then |cos ϑ| ≥ 1/8 on S×S′ with a fixed sign, so |ψ′| ≥ cT|r−r₁|, while |ψ″| ≤ CT|r−r₁|/ρ. Integration by parts gives |K| ≤ C/(T|r−r₁|)·(1+|S|/ρ) ≤ Ch/|r−r₁|. Also |K| ≤ |S| ≤ Cρ. So |K| ≤ C(hρ/|r−r₁|)^{1/2}.
 *Case 2: |cos ϑ|<1/4 on S×S′.* Then |sin ϑ| ≥ 0.9 and, by (5.4), ∂_sθ=−|x−y|^{-2}sin ϑ ∂_sϑ+cos ϑ ∂_s|x−y|^{-2} has a fixed sign and |∂_sθ| ≥ c/ρ, if c₂₃ is small. So |ψ″| ≥ cT|r−r₁|/ρ, and van der Corput's lemma gives |K| ≤ C(hρ/|r−r₁|)^{1/2}.
-Schur's test: ‖𝒯_{S,S′}‖² ≤ sup_{r₁}∫_{S′}|K(r₁,r)|dr ≤ C(hρb′)^{1/2}. So (ab′)^{-1}‖𝒯_z‖² ≤ C(hρ/(a²b′))^{1/2} ≤ C(2^{-w}ρ/a)^{1/2}. With (5.2) this is the first claim. The second one is proved in the same way with 𝒯_{S,S′}𝒯*_{S,S′}, with kernel ∫_{S′}e^{iT(Φ(x(s),y(r))−Φ(x(s₁),y(r)))}dr and ∂_rϑ=±g_{C₂}(x)/|x−y|²: ‖𝒯_z‖² ≤ C(hρ_{C₂}a)^{1/2}, (ab′)^{-1}‖𝒯_z‖² ≤ C(2^{-w}ρ_{C₂}/b′)^{1/2}. ∎
+Schur's test: ‖𝒯_{S,S′}‖² ≤ sup_{r₁}∫_{S′}|K(r₁,r)|dr ≤ C(hρb′)^{1/2}. So (ab′)^{-1}‖𝒯_z‖² ≤ C(hρ/(a²b′))^{1/2} ≤ C(2^{-w}ρ/a)^{1/2}. With (5.2) this is the first claim. The second one is proved in the same way with 𝒯_{S,S′}𝒯\*\_{S,S′}, with kernel ∫_{S′}e^{iT(Φ(x(s),y(r))−Φ(x(s₁),y(r)))}dr and ∂_rϑ=±g_{C₂}(x)/|x−y|²: ‖𝒯_z‖² ≤ C(hρ_{C₂}a)^{1/2}, (ab′)^{-1}‖𝒯_z‖² ≤ C(2^{-w}ρ_{C₂}/b′)^{1/2}. ∎
 
 *Proof of (E3).* The circles in 𝒞_Λ with radius ≥c₂₃/4 are finite in number (Proposition 1.1). So we fix C₁,C₂; constants may depend on them. We claim: for |z| ≤ h^{1/2}
 
@@ -350,7 +350,7 @@ because the integral over v ≤ 2u is ≤C and the integrand is ≤2/v for v ≥
 
 ## 6. Points with few non-circular scales
 
-**6.1 Following circles.** Let κ₁:=min(κ_*/3,1/(6C₄₁)), with κ_*,C₄₁ from the end of §1. Let κ₂<κ₁/4 (to be chosen) and s₁:=⌊log₂(κ₁/κ₂)⌋. Let x∈X_I. A level j∈[j₀,j₁] is called circular for x if the scale 2^{-j} is κ₂-circular for Λ at x. At most αn levels are not circular. For C∈𝒞_Λ with dist(x,C)<κ₁2^{-j₀} let e_x(C):=max{j∈[j₀,j₁]: dist(x,C)<κ₁2^{-j}}.
+**6.1 Following circles.** Let κ₁:=min(κ_\*/3,1/(6C₄₁)), with κ_\*,C₄₁ from the end of §1. Let κ₂<κ₁/4 (to be chosen) and s₁:=⌊log₂(κ₁/κ₂)⌋. Let x∈X_I. A level j∈[j₀,j₁] is called circular for x if the scale 2^{-j} is κ₂-circular for Λ at x. At most αn levels are not circular. For C∈𝒞_Λ with dist(x,C)<κ₁2^{-j₀} let e_x(C):=max{j∈[j₀,j₁]: dist(x,C)<κ₁2^{-j}}.
 
 Let b₁ be the smallest circular level. If b_k is defined, let C_k=C_k(x) be a circle for which e_x(C) is maximal among all C∈𝒞_Λ with ρ_C ≥ 2^{-b_k} and dist(x,C)<κ₁2^{-b_k} (a finite non-empty set; ties are decided by a fixed enumeration of 𝒞_Λ); e_k:=e_x(C_k); b_{k+1} is the smallest circular level >e_k, if there is one. Let r_k ≥ 0 be the integer with 2^{-r_k} ≤ ρ_{C_k}<2^{1−r_k}; r_k:=0 if ρ_{C_k} ≥ 1. Let K be the number of circles.
 
@@ -368,13 +368,13 @@ By (6.2) and e_{k−1}+1 ≤ b_k these intervals follow each other without overl
 
 (6.4) *for k ≥ 2, R_k:=[r_k,b_k] lies between S_{k−1} and S_k, and all its steps have the type D_k or N; and b₁−r₁ ≤ b₁ ≤ j₀+αn.*
 
-*Patterns.* The pattern of x is p=(b_k,e_k,r_k)_{k ≤ K}; X_p is the set of all x∈X_I with pattern p. As b_k, e_k and (for k ≥ 2) r_k are increasing, the number of patterns is ≤(n+1)(Σ_{K ≤ n/s₁+1}binom(n+1,K))³ ≤ 2^{ϵ(s₁)n} for n ≥ n₀(s₁), with ϵ(s₁)→0 for s₁→∞.
+*Patterns.* The pattern of x is p=(b_k,e_k,r_k)\_{k ≤ K}; X_p is the set of all x∈X_I with pattern p. As b_k, e_k and (for k ≥ 2) r_k are increasing, the number of patterns is ≤(n+1)(Σ_{K ≤ n/s₁+1}binom(n+1,K))³ ≤ 2^{ϵ(s₁)n} for n ≥ n₀(s₁), with ϵ(s₁)→0 for s₁→∞.
 
 (6.5) *Let i<i′, A∈𝒜_i, 𝒮₁={A′∈𝒜_{i′}: A′⊂A, A′∩X_p≠∅}. If [i,i′]⊂D_k, then #𝒮₁ ≤ C. If [i,i′]⊂S_k, there are at most C circles C∈𝒞_Λ with 2^{-i} ≤ 2^{-r_k} ≤ ρ_C (and ρ_C<2^{1−r_k} if r_k ≥ 1) such that each A′∈𝒮₁ satisfies dist(A′,C) ≤ 2^{-i′} for one of them.* Here C=C(Γ).
 
 [Let x∈A′∩X_p. In the second case take C=C_k(x); then dist(x,C)<κ₁2^{-i′} as i′ ≤ e_k, and r_k ≤ b_k ≤ i. All these circles have radius ≥2^{-i} and meet the disc of radius 5·2^{-i} around a point of Λ; use (G1). In the first case |x−q| ≤ 2^{-i′} for a common point q of C_{k−1}(x) and C_k(x); both have radius ≥2^{-r_k} ≥ 2^{-i}, since ρ_{C_{k−1}} ≥ 2^{-b_{k−1}}; by (G1) there are at most C such points q for given A.]
 
-*The variable y.* For y∈X_I we use the same construction and denote its data by b̂_l,ê_l,r̂_l, 1 ≤ l ≤ K̂. The cells B∈ℬ_j have side 2^{-(n−j)}; so we reflect the levels: S′_l:=n−Ŝ_l, D′_l:=n−D̂_l, R′_l:=n−R̂_l=[n−b̂_l,n−r̂_l]. From left to right the order is now …,S′₂,D′₂,S′₁ (with N-steps in between), the right end of S′_l is n−b̂_l, and for l ≥ 2 R′_l lies between S′_l and S′_{l−1}. For B′∈ℬ_{i′} and 𝒮₂={B∈ℬ_i: B⊂B′, B∩X_{p′}≠∅}, (6.5) says: #𝒮₂ ≤ C if [i,i′]⊂D′_l; if [i,i′]⊂S′_l, there are at most C circles with radius ≥2^{-r̂_l} ≥ 2^{-(n−i′)} (and <2^{1−r̂_l} if r̂_l ≥ 1) such that each B∈𝒮₂ has distance ≤2^{-(n−i)} from one of them.
+*The variable y.* For y∈X_I we use the same construction and denote its data by b̂_l,ê_l,r̂_l, 1 ≤ l ≤ K̂. The cells B∈ℬ_j have side 2^{-(n−j)}; so we reflect the levels: S′\_l:=n−Ŝ_l, D′\_l:=n−D̂_l, R′\_l:=n−R̂_l=[n−b̂_l,n−r̂_l]. From left to right the order is now …,S′₂,D′₂,S′₁ (with N-steps in between), the right end of S′\_l is n−b̂_l, and for l ≥ 2 R′\_l lies between S′\_l and S′\_{l−1}. For B′∈ℬ_{i′} and 𝒮₂={B∈ℬ_i: B⊂B′, B∩X_{p′}≠∅}, (6.5) says: #𝒮₂ ≤ C if [i,i′]⊂D′_l; if [i,i′]⊂S′_l, there are at most C circles with radius ≥2^{-r̂_l} ≥ 2^{-(n−i′)} (and <2^{1−r̂_l} if r̂_l ≥ 1) such that each B∈𝒮₂ has distance ≤2^{-(n−i)} from one of them.
 
 **6.2 Windows.** Fix patterns p for x and p′ for y. The end points of all intervals of constant type, for x and for y, divide [j₀,j₁] into *windows* W=[i,i′]; w=i′−i. In a window the types of x and of y are constant. There are at most 3(K+K̂)+4 ≤ 6n/s₁+10 windows. Put r₀:=⌈log₂(2/c₂₃)⌉.
 
@@ -388,7 +388,7 @@ By (6.2) and e_{k−1}+1 ≤ b_k these intervals follow each other without overl
 
 **6.3 The product.** *‖1_{X_p}𝖡1_{X_{p′}}‖ ≤ C·C₄₃^{#W}2^{−Σ_Wg(W)}.*
 
-*Proof.* Let f be supported in X_{p′}, let j₀=i₀<i₁<…<i_q=j₁ be the end points of the windows, and N_s²:=Σ‖v_{A,B}‖²_{H⁴(A)}, the sum over all A∈𝒜_{i_s} that meet X_p and all B∈ℬ_{i_s}. By Lemma 4.2(a) N_0 ≤ C‖f‖. By Lemma 4.2(b) ‖1_{X_p}𝖡f‖ ≤ CN_q. If A′∈𝒜_{i_s} meets X_p, so does the cell A∈𝒜_{i_{s−1}} that contains A′; and v_{A,B}=0 if B∩X_{p′}=∅. So by (4.1), for each pair (A,B′)∈𝒜_{i_{s−1}}×ℬ_{i_s} the block 𝖳(𝒮₁,𝒮₂) maps (v_{A,B})_{B⊂B′} to (v_{A′,B′})_{A′⊂A}. Different pairs (A,B′) involve disjoint sets of indices. So N_s ≤ C₄₃2^{-g(W_s)}N_{s−1}. ∎
+*Proof.* Let f be supported in X_{p′}, let j₀=i₀<i₁<…<i_q=j₁ be the end points of the windows, and N_s²:=Σ‖v_{A,B}‖²_{H⁴(A)}, the sum over all A∈𝒜_{i_s} that meet X_p and all B∈ℬ_{i_s}. By Lemma 4.2(a) N_0 ≤ C‖f‖. By Lemma 4.2(b) ‖1_{X_p}𝖡f‖ ≤ CN_q. If A′∈𝒜_{i_s} meets X_p, so does the cell A∈𝒜_{i_{s−1}} that contains A′; and v_{A,B}=0 if B∩X_{p′}=∅. So by (4.1), for each pair (A,B′)∈𝒜_{i_{s−1}}×ℬ_{i_s} the block 𝖳(𝒮₁,𝒮₂) maps (v_{A,B})\_{B⊂B′} to (v_{A′,B′})\_{A′⊂A}. Different pairs (A,B′) involve disjoint sets of indices. So N_s ≤ C₄₃2^{-g(W_s)}N_{s−1}. ∎
 
 **6.4 Lemma 6.2.** *Let j₀ ≤ n/32 and n large. Let Λ_N be the number of steps whose x-type or y-type is N; so Λ_N ≤ 2αn+K+K̂+2. Then Σ_Wg(W) ≥ c₄₅n−C₄₆(Λ_N+αn+j₀) with absolute constants c₄₅,C₄₆>0.*
 
@@ -397,10 +397,10 @@ By (6.2) and e_{k−1}+1 ≤ b_k these intervals follow each other without overl
 (6.6) w<2(i−r_k) if r_k ≥ r₀; w<2(n−r̂_l−i′) if r̂_l ≥ r₀.
 
 *(α)* Bad windows with r_k ≥ r₀, i=b_k: there is at most one for each k, and w<2(b_k−r_k); this is 2|R_k| if k ≥ 2 and ≤2(j₀+αn) if k=1.
-*(β)* Bad windows with r̂_l ≥ r₀, i′=n−b̂_l: at most one for each l, and w<2|R′_l| if l ≥ 2, w<2(j₀+αn) if l=1.
+*(β)* Bad windows with r̂_l ≥ r₀, i′=n−b̂_l: at most one for each l, and w<2|R′\_l| if l ≥ 2, w<2(j₀+αn) if l=1.
 By (6.4) the steps in ∪_{k ≥ 2}R_k have x-type D_k or N; so they lie in windows of the kinds (D),(N), and Σ_{k ≥ 2}|R_k| ≤ G+Λ_N. The same holds for y. Hence the total length of the bad windows in (α),(β) is ≤4(G+Λ_N)+4(j₀+αn).
 
-*(γ)* Let W=[i,i′] be a bad window with r_k ≥ r₀ which is not in (α) or (β). So i>b_k, and the x-type is S_k on [b_k,i′]. Let W₁=[i₁,i₁′]⊂[b_k,i] be a window. Its x-type is S_k, and the x-type does not change at i₁′; so the y-type changes at i₁′. Suppose W₁ is bad, with y-type S′_{l₁}. Then i₁′ is the right end n−b̂_{l₁} of S′_{l₁}. As S′_l lies to the right of S′_{l₁}, we have l₁>l ≥ 1, so r̂_{l₁} ≥ r₀ and W₁ is in (β): w₁<2|R′_{l₁}|. Here R′_{l₁} lies between S′_{l₁} and S′_{l₁−1}, so R′_{l₁}⊂[i₁′,i], and its steps have x-type S_k and y-type D′_{l₁} or N. So if G_k and Λ_k denote the numbers of steps in [b_k,i] that lie in windows counted in G, resp. have a type N, then the bad windows in [b_k,i] have total length ≤2(G_k+Λ_k), and i−b_k ≤ 3(G_k+Λ_k). By (6.6)
+*(γ)* Let W=[i,i′] be a bad window with r_k ≥ r₀ which is not in (α) or (β). So i>b_k, and the x-type is S_k on [b_k,i′]. Let W₁=[i₁,i₁′]⊂[b_k,i] be a window. Its x-type is S_k, and the x-type does not change at i₁′; so the y-type changes at i₁′. Suppose W₁ is bad, with y-type S′\_{l₁}. Then i₁′ is the right end n−b̂_{l₁} of S′\_{l₁}. As S′\_l lies to the right of S′\_{l₁}, we have l₁>l ≥ 1, so r̂_{l₁} ≥ r₀ and W₁ is in (β): w₁<2|R′\_{l₁}|. Here R′\_{l₁} lies between S′\_{l₁} and S′\_{l₁−1}, so R′\_{l₁}⊂[i₁′,i], and its steps have x-type S_k and y-type D′_{l₁} or N. So if G_k and Λ_k denote the numbers of steps in [b_k,i] that lie in windows counted in G, resp. have a type N, then the bad windows in [b_k,i] have total length ≤2(G_k+Λ_k), and i−b_k ≤ 3(G_k+Λ_k). By (6.6)
 
 w<2(b_k−r_k)+2(i−b_k) ≤ 2(b_k−r_k)+6(G_k+Λ_k).
 

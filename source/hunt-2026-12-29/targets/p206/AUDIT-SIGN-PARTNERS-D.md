@@ -67,7 +67,7 @@ I wrote down all choices with all their dependencies (82 objects, 223 dependenci
 | c_0, N_* in step D | θ_D, P, L = max(L_J, L_P, L_G) | N_1 |
 | n_c, C(P), K_n in step E | design only | smallness of φ_0 (L_1,…,N_1) |
 
-Global order: q_1, n_1, M_1 → C_1 = 3^{n_1+1} → R_* = max(8, 256 C_1), C_2 = 8C_1+3 → R_0 → C_3; separately C(3^7) → C_*; then p; then the states. C_1, C_2, C_3, R_0, C_* do not depend on p.
+Global order: q_1, n_1, M_1 → C_1 = 3^{n_1+1} → R_\* = max(8, 256 C_1), C_2 = 8C_1+3 → R_0 → C_3; separately C(3^7) → C_\*; then p; then the states. C_1, C_2, C_3, R_0, C_\* do not depend on p.
 
 Margins of the numerical inequalities (condition against what is available):
 * step A for Q: 2ν ≤ 2·3^{e+j-1}/400 against |R^-| ≥ 3^{e+j-1}/5; for H: 2ν ≤ 2·3^{e+j}/400 against |R^+| ≥ 3^{e+j}/100 (factor 2, the tightest one here);
@@ -128,7 +128,7 @@ Frozen part: ≤ 2C_1·2^{l+2}α. |K| enters only through C_K, which δ_1 beats.
 
 ## 8. First state, limit, reduction (point (f))
 
-* Lemma 6.1: with the modulus pP and R = {r ≡ 1 mod p, |r|_P > P/8} both S_p and g_7 are +1 on R, so {S_1 = −1} avoids R for every L; |R| = 1640, at most 44 consecutive zeros of θ_0. For {S_1 = 1}: a class of a non-residue, |R| = 547. So c is independent of L, and L can be chosen after it. The amplitude is C_* p^{-1/2} with C_* absolute, because step (3) uses only the modulus 3^7, not p.
+* Lemma 6.1: with the modulus pP and R = {r ≡ 1 mod p, |r|\_P > P/8} both S_p and g_7 are +1 on R, so {S_1 = −1} avoids R for every L; |R| = 1640, at most 44 consecutive zeros of θ_0. For {S_1 = 1}: a class of a non-residue, |R| = 547. So c is independent of L, and L can be chosen after it. The amplitude is C_\* p^{-1/2} with C_\* absolute, because step (3) uses only the modulus 3^7, not p.
 * Limit: the coefficient of q_i at k is the coefficient of Q_i at (k,0). By (S1) the product of the coefficients of q_i and h_i at k is 0 for every i and k, also k = 0; this passes to the limit. (7.1), that is (a) for states i+1 and i+2 and (b) at a_+ = N^{(i+1)}t, gives Σ_i (C_2 2^{l_i} α_i + δ_i + δ_{i+1}) ≤ C_3 α_1. For t ∉ F_0: Q_iH_i(t,a) is 0 or at most α_i² in absolute value, and q_{i+1}h_{i+1}(t) = Q_iH_i(t,N^{(i)}t) + O(δ_i) → 0. |q|, |h| ≤ (C_3+2)α_1 ≤ 1/2 off F_0, because state 1 has no frozen values there.
 * Reduction: the kink is the only place where F_l/G_l can pass −1, only sheet 3 goes round, once. Off C this uses |q| < 1, which is why C_3 must not depend on p.
 * All pairs: f(x) = e(jx)f_1(dx), g(x) = e(jx)g_1(dx), d = a−b, also for d < 0. The exceptional n lie in j+4KdZ ⊂ j+KZ.
@@ -138,7 +138,7 @@ Frozen part: ≤ 2C_1·2^{l+2}α. |K| enters only through C_K, which δ_1 beats.
 **Lemma 2.3 (constant independent of N_1), direct proof.** Fix (t_0,y,x); let v on Z/N_1 have v^(s) = 0 if s mod P ∈ R and |s| > L; put η = avg θ|v|². Claim: avg|v|² ≤ Cη for N_1 ≥ N_*.
 1. By compactness there are δ, r > 0 such that for each (t,y,x) there is J ⊂ Z/P, |J| ≤ ν, with θ(t'+j/P,y,x) ≥ δ for |t'−t| ≤ r, j ∉ J.
 2. Let I be an arc of length r with set J. Then N_1^{-1} Σ_{i: i/N_1 ∈ I} Σ_{j∉J} |v(i+jN_1/P)|² ≤ Pη/δ.
-3. Let p(τ) = (Σ_{|s|≤L, s≡r mod P} v^(s)e(sτ))_{r∈R}. Then p(i/N_1) = P^{-1}Σ_j v(i+jN_1/P)V_j. So for a unit vector ℓ orthogonal to W(J), the sum N_1^{-1}Σ_{i/N_1∈I}|ℓ·p(i/N_1)|² is O(η/δ). ℓ·p is a trigonometric polynomial of degree ≤ L. For N_1 ≥ N_*(L,r) the sum controls the integral over I, and by Turán/Remez the norm on T is at most K(L,r) times the norm on I. Hence ∫_T dist(p(τ),W(J))² dτ ≤ K'η.
+3. Let p(τ) = (Σ_{|s|≤L, s≡r mod P} v^(s)e(sτ))\_{r∈R}. Then p(i/N_1) = P^{-1}Σ_j v(i+jN_1/P)V_j. So for a unit vector ℓ orthogonal to W(J), the sum N_1^{-1}Σ_{i/N_1∈I}|ℓ·p(i/N_1)|² is O(η/δ). ℓ·p is a trigonometric polynomial of degree ≤ L. For N_1 ≥ N_\*(L,r) the sum controls the integral over I, and by Turán/Remez the norm on T is at most K(L,r) times the norm on I. Hence ∫_T dist(p(τ),W(J))² dτ ≤ K'η.
 4. p(τ+g/P) = D_g p(τ) with D_g unitary, and D_g permutes the V_j by a shift of j. So the same bound holds for W(J+g), all g ∈ Z/P. As |R| ≥ 2ν, the intersection of all W(J+g) is W(∅) = 0 (Lemma 2.1(ii)), so Σ_g dist(u,W(J+g))² ≥ κ(P,R)|u|², and ||p||² ≤ K''η.
 5. The rest v_1 = v − (part with s mod P ∈ R, |s| ≤ L) has no frequencies in R mod P, and Lemma 2.2 on the fibre gives avg|v_1|² ≤ c_1^{-1}(2η + 2 sup θ·K''η). ∎
 
@@ -152,7 +152,7 @@ All programs are my own and are in `checks/sign-partners-audit-d` with their log
 
 **Single statements.** t1: Theorem 1 and Addendum for random (q,h) with the kink, K = 4, 6, 8, 12: winding difference 1, coefficient identities to 6·10^{-17}. t2: Lemma 2.3 for P = 27: with |R| = 2ν the smallest eigenvalue is stable for N_1 = 81,…,2187; with |R| = ν it can be 0, so some condition of this kind is needed. t3: Lemma 2.6 by brute force, e = 7, 8, 9. t4: Lemma 3.2, exact ranks modulo a prime for P = 27, 81, 243: always the number of points off J minus 1. t5: Lemma 4.1 for q = 1009, 4129, 16253. t6: Lemma 4.4 in exact rationals.
 
-**Toy I: Lemma 6.1 with a real kink** (P = 81; p = 101, 401, 1009). Forbidden coefficients ≤ 10^{-19}; ∫x~y~ about 10^{-21}; n_c = 5; ΣA_νB_ν = −x~y~ to 2·10^{-17}. Area balance as in Section 2.
+**Toy I: Lemma 6.1 with a real kink** (P = 81; p = 101, 401, 1009). Forbidden coefficients ≤ 10^{-19}; ∫x\~y~ about 10^{-21}; n_c = 5; ΣA_νB_ν = −x\~y~ to 2·10^{-17}. Area balance as in Section 2.
 
 **Toy III: 5.6 and 5.7 literally, all variables continuous** (m'' = 1, 2, and 3 for 5.6 only; σ = 7; |K̂| = 32768 to 131072; q about 1.7·10^6; 450, 500 and 40 random points; all gadget types occur for m'' = 1, 2). (5.4) to 3·10^{-17}; (5.7) to 3·10^{-16}, also by brute force over the carriers; sign rule S_new to 6·10^{-17}, S_gad to 4·10^{-15}; flux claim 5.7(3) to 5·10^{-14} with frozen values up to 4·10³; the product is exactly 0 on the frozen sets.
 

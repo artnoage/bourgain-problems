@@ -205,7 +205,7 @@ The object handles all of them. I found no further place.
 | R^{d+2} | 2p+3 | 7 | 9 |
 | N; N^⊥ | p; p+1 | 2; 3 | 3; 4 |
 | F(y,N); F(y,N^⊥) | p+1; p+2 | 3; 4 | 4; 5 |
-| L, L_*; Σ, Σ_* | p+2; p+3 | 4; 5 | 5; 6 |
+| L, L_\*; Σ, Σ_\* | p+2; p+3 | 4; 5 | 5; 6 |
 | S₁, S(A,B) (not heavy) | p+1 | 3 | 4 |
 | L_G | ≤ 3 | 3 (border case) | 3 |
 

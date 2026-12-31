@@ -10,7 +10,7 @@ Verdict line: **SOLVED-CLAIM** for H³ (Theorems 1, 2, 3, 6), **PARTIAL-CLAIM** 
 
 **Notation.** Γ is a non-elementary convex cocompact group of isometries of H^{d+1} with limit set Λ=Λ_Γ ≠ S^d and critical exponent δ=δ_Γ ∈ (0,d). We conjugate Γ such that ∞ ∈ Ω(Γ) and the stabiliser of ∞ is trivial ("Γ is *normalised*"); then Λ ⊂ R^d is compact. μ is the Patterson–Sullivan measure, normalised by μ(γE)=∫_E|γ′|^δ dμ with the Euclidean derivative. For d=2 we write R²=C and Γ ⊂ PSL₂(C). A *circle* is a Euclidean circle or a real line in C (radius ∞). S^{(ρ)} is the open ρ-neighbourhood of a set S.
 
-*Decay exponent.* κ(Γ) is the supremum of all κ ≥ 0 with the following property: for every neighbourhood U of Λ and every c₁>0 there is C such that |∫e^{iTφ}g dμ| ≤ C T^{-κ} for all T ≥ 1 and all real φ ∈ C²(U), g ∈ C¹(U) with ‖φ‖_{C²}+‖g‖_{C¹} ≤ c₁ and |∇φ| ≥ 1/c₁ on supp g. (This is the form in which decay is stated by Bourgain–Dyatlov [BD, Thm 2] and Li–Naud–Pan [LNP, Thm 1.1].)
+*Decay exponent.* κ(Γ) is the supremum of all κ ≥ 0 with the following property: for every neighbourhood U of Λ and every c₁>0 there is C such that |∫e^{iTφ}g dμ| ≤ C T^{-κ} for all T ≥ 1 and all real φ ∈ C²(U), g ∈ C¹(U) with ‖φ‖\_{C²}+‖g‖_{C¹} ≤ c₁ and |∇φ| ≥ 1/c₁ on supp g. (This is the form in which decay is stated by Bourgain–Dyatlov [BD, Thm 2] and Li–Naud–Pan [LNP, Thm 1.1].)
 
 *Circle exponent* (d=2). α(Γ) is the supremum of all α ≥ 0 such that for every R₁>0 there is C with μ(S^{(ρ)}) ≤ Cρ^α for all ρ∈(0,1) and all circles S of radius ≥ R₁. One has max(0,δ−1) ≤ α(Γ) ≤ δ (§6).
 
@@ -32,7 +32,7 @@ Since for δ_Γ>1 there are only finitely many resonances in Re s>1, this is the
  (a) *Let 0<δ ≤ 1, or 0<δ<(d−1)/2, and η>0. There is a classical Schottky group Γ ⊂ Isom⁺(H^{d+1}) whose limit set is not contained in a round (d−1)-sphere or hyperplane, with δ_Γ=δ exactly and κ(Γ) ≤ η. For d=2 it is Zariski dense in PSL₂(C) (as a real group).*
  (b) *Let G ⊂ Isom(H^d) be convex cocompact and non-elementary, or a cocompact lattice, and let Λ_G not be contained in a round (d−2)-sphere of ∂H^d (automatic for d=2 and for lattices). There is η_G>0 such that for every δ∈(δ_G,δ_G+η_G) there is a convex cocompact Γ ⊂ Isom(H^{d+1}), with limit set not contained in a round (d−1)-sphere or hyperplane, such that δ_Γ=δ exactly and κ(Γ) ≤ δ−δ_G.* (For a lattice δ_G=d−1.)
 
-*Consequence for H³.* Let κ_*(δ) be the infimum of κ(Γ) over all Zariski dense convex cocompact Γ ⊂ PSL₂(C) with δ_Γ=δ. Then κ_*(δ)=0 for 0<δ ≤ 1 and κ_*(δ)>0 for 1<δ<2: **exact dichotomy at δ=1**. By (b) with G a cocompact Fuchsian group, c(1)(δ−1) ≤ κ_*(δ) ≤ δ−1 for δ slightly above 1.
+*Consequence for H³.* Let κ_\*(δ) be the infimum of κ(Γ) over all Zariski dense convex cocompact Γ ⊂ PSL₂(C) with δ_Γ=δ. Then κ_\*(δ)=0 for 0<δ ≤ 1 and κ_\*(δ)>0 for 1<δ<2: **exact dichotomy at δ=1**. By (b) with G a cocompact Fuchsian group, c(1)(δ−1) ≤ κ_\*(δ) ≤ δ−1 for δ slightly above 1.
 
 **Theorem 4 (generalised FUP).** *Let d ≥ 2, 0<δ ≤ 1 or 0<δ<⌊d/2⌋/2, and η>0. There are an orthogonal matrix A (depending only on d) and a classical Schottky group Γ ⊂ Isom⁺(H^{d+1}) with δ_Γ=δ, limit set not contained in a round (d−1)-sphere or hyperplane, such that for Φ(x,y)=⟨x,Ay⟩ and b∈C_c^∞, b=1 near Λ×Λ, the operators 𝓑_h f(x)=(2πh)^{-d/2}∫e^{iΦ(x,y)/h}b(x,y)f(y)dy satisfy ‖1_{Λ^{(h)}}𝓑_h1_{Λ^{(h)}}‖_{L²→L²} ≥ c h^{d/2−δ+η} for small h.* So the gain over the trivial exponent d/2−δ is not bounded below in terms of δ.
 
@@ -42,9 +42,9 @@ What is new and what is due to others: §11. What remains open: §10. Numerical 
 
 ## 1. Quoted results
 
-**(Q1) He–de Saxcé** [HS], arXiv:2204.11453v2 (6 Jan 2025), Theorem 2.1, p. 7. *Let E be a normed finite-dimensional semisimple algebra over R and κ>0. There are s∈N and ε>0, depending on E,κ, such that for every τ∈(0,εκ) and every sufficiently small scale ϱ>0: if η₁,…,η_s are probability measures on E satisfying NC(ε,κ,τ) at scale ϱ, then |(η₁∗⋯∗η_s)^(ξ)| ≤ ϱ^{ετ} for all ξ∈E^* with ϱ^{-1+ε} ≤ ‖ξ‖ ≤ ϱ^{-1-ε}.* Here ∗ is multiplicative convolution, the Fourier transform is ∫e^{2πi⟨ξ,x⟩}, and NC(ε,κ,τ) holds in particular if (i) supp η ⊂ B(0,ϱ^{-ε}); (ii) η(x+{a:|det_E a| ≤ ϱ^ε}) ≤ ϱ^τ for all x (det_E a is the determinant of y↦ay); (iii) η(W^{(ρ)}) ≤ ϱ^{-ε}ρ^κ for all ρ∈[ϱ,1] and all proper affine subspaces W. (They credit E=R to Bourgain and E=R⊕⋯⊕R to J. Li.) We use E=R and E=C, a two-dimensional real algebra; for E=C the relevant W are the real lines.
+**(Q1) He–de Saxcé** [HS], arXiv:2204.11453v2 (6 Jan 2025), Theorem 2.1, p. 7. *Let E be a normed finite-dimensional semisimple algebra over R and κ>0. There are s∈N and ε>0, depending on E,κ, such that for every τ∈(0,εκ) and every sufficiently small scale ϱ>0: if η₁,…,η_s are probability measures on E satisfying NC(ε,κ,τ) at scale ϱ, then |(η₁∗⋯∗η_s)^(ξ)| ≤ ϱ^{ετ} for all ξ∈E^\* with ϱ^{-1+ε} ≤ ‖ξ‖ ≤ ϱ^{-1-ε}.* Here ∗ is multiplicative convolution, the Fourier transform is ∫e^{2πi⟨ξ,x⟩}, and NC(ε,κ,τ) holds in particular if (i) supp η ⊂ B(0,ϱ^{-ε}); (ii) η(x+{a:|det_E a| ≤ ϱ^ε}) ≤ ϱ^τ for all x (det_E a is the determinant of y↦ay); (iii) η(W^{(ρ)}) ≤ ϱ^{-ε}ρ^κ for all ρ∈[ϱ,1] and all proper affine subspaces W. (They credit E=R to Bourgain and E=R⊕⋯⊕R to J. Li.) We use E=R and E=C, a two-dimensional real algebra; for E=C the relevant W are the real lines.
 
-**Corollary Q2.** *Let E∈{R,C}, κ∈(0,1). There are s_E(κ)∈N, ε_E(κ)∈(0,κ/8] and N_*(κ) such that for N ≥ N_*: if η₁,…,η_s (s=s_E(κ)) are probability measures on {z∈E:|z| ≤ N^{ε}}, ε=ε_E(κ), with η_i(W^{(ρ)}) ≤ N^{ε}ρ^κ for all ρ∈[1/N,1] and all points W (E=R) resp. real lines W (E=C), then |∫exp(i Re(ξz₁⋯z_s))∏dη_i(z_i)| ≤ N^{-ε} for all ξ∈E with N^{1-ε} ≤ |ξ| ≤ N^{1+ε}.*
+**Corollary Q2.** *Let E∈{R,C}, κ∈(0,1). There are s_E(κ)∈N, ε_E(κ)∈(0,κ/8] and N_\*(κ) such that for N ≥ N_\*: if η₁,…,η_s (s=s_E(κ)) are probability measures on {z∈E:|z| ≤ N^{ε}}, ε=ε_E(κ), with η_i(W^{(ρ)}) ≤ N^{ε}ρ^κ for all ρ∈[1/N,1] and all points W (E=R) resp. real lines W (E=C), then |∫exp(i Re(ξz₁⋯z_s))∏dη_i(z_i)| ≤ N^{-ε} for all ξ∈E with N^{1-ε} ≤ |ξ| ≤ N^{1+ε}.*
 
 *Proof.* The conclusion of (Q1) for some ε₀ implies it for every smaller ε₀ (NC becomes stronger, the range of ξ smaller, the bound weaker). So let ε₀ ≤ κ/8 be admissible in (Q1), take τ=ε₀κ/4, ϱ=1/N and ε=ε₀²κ/16. (i), (iii) hold since ε<ε₀. The set x+{|det a| ≤ N^{-ε₀}} is contained in a disc (interval) of radius N^{-ε₀/2}, so (iii) with ρ=2N^{-ε₀/2} gives mass ≤ 2N^{ε−ε₀κ/2} ≤ N^{-τ}. The functional z↦Re(ξz)/2π has norm |ξ|/2π ∈ [N^{1-ε₀},N^{1+ε₀}]. The bound is N^{-ε₀τ} ≤ N^{-ε}. ∎ (Again ε_E(κ) may be decreased.)
 
@@ -142,7 +142,7 @@ A class is *negligible* if for some j its label is 0 and θ_j(F₀)<M₁^{-ε_C/
 
 *Proof.* (i) The sum is ≤ Σ_j M₁^{-ε_C/4}∏_iC₁³size_i.
 
-(ii),(iii). For j∈𝒥 let η_j be the probability measure θ_j|_{𝓕_j}/θ_j(𝓕_j), and Ξ_𝒞=Ξ∏_{j∉𝒥}ζ_j(b_j), so |Ξ_𝒞| ≍ |Ξ|. Because W̃_{AB} is a product, the left side of (3.5) equals W̃(𝒞)·|∫exp(i Re(Ξ_𝒞∏_{j∈𝒥}ζ_j(b_j)))∏_{j∈𝒥}dη_j(b_j)|. We have to bound this integral, I. All |ζ_j| ≍ 1.
+(ii),(iii). For j∈𝒥 let η_j be the probability measure θ_j|\_{𝓕_j}/θ_j(𝓕_j), and Ξ_𝒞=Ξ∏_{j∉𝒥}ζ_j(b_j), so |Ξ_𝒞| ≍ |Ξ|. Because W̃_{AB} is a product, the left side of (3.5) equals W̃(𝒞)·|∫exp(i Re(Ξ_𝒞∏_{j∈𝒥}ζ_j(b_j)))∏_{j∈𝒥}dη_j(b_j)|. We have to bound this integral, I. All |ζ_j| ≍ 1.
 
 *Type g.* N=M₁, θ_j(𝓕_j) ≥ M₁^{-ε_C/4}. By (3.1), η_j{ζ_j∈ℓ^{(ρ)}} ≤ N^{ε_C}ρ^κ for ρ∈[N^{-1},N^{-ε₂}]; for ρ∈[N^{-ε₂},1] this is trivial since N^{ε_C−κε₂}=1. Q2 (E=C, exponent κ, s_C factors) gives |I| ≤ N^{-ε_C}.
 
@@ -171,10 +171,10 @@ Let 𝒫_{a₀} be the set of all α=(A,𝒞,e,η,η′) with A good, 𝒞 non-n
 
 This is possible because for F ≥ 0 the right side is between 0 and ∫Fψ_{a₀}dμ. Note that Q(A,𝒞,e) does not depend on B∈𝒞.
 
-**Proposition 5.** *There is c_*>0 depending only on δ₀ such that the following holds for every C₂ that is large enough in terms of Γ and for τ ≤ τ₀(Γ,C₂,δ₀), with a constant C=C(Γ,C₂). Let Ψ be a real Borel function on Λ and D∈C with |D|sτ^{2k} ≤ C₂M and*
+**Proposition 5.** *There is c_\*>0 depending only on δ₀ such that the following holds for every C₂ that is large enough in terms of Γ and for τ ≤ τ₀(Γ,C₂,δ₀), with a constant C=C(Γ,C₂). Let Ψ be a real Borel function on Λ and D∈C with |D|sτ^{2k} ≤ C₂M and*
 (4.3) |Ψ(v)−Ψ(v′)−Re(D(V(v)−V(v′)))| ≤ τ^{1/2} *for v,v′∈Λ∩B(p_{a₀},C₂s)*.
 *Then*
- |∫e^{iΨ}qψ_{a₀}dμ|² ≤ C s^{2δ}(M^{-c_*}+𝐦{α∈𝒫_{a₀}: α is D-bad}),
+ |∫e^{iΨ}qψ_{a₀}dμ|² ≤ C s^{2δ}(M^{-c_\*}+𝐦{α∈𝒫_{a₀}: α is D-bad}),
 *where α=(A,𝒞,e,η,η′) is D-bad if η,η′∈Q(A,𝒞,e) and, with Ξ=Dσ_A(m(eη)−m(eη′)) and N=N(𝒞), either* (B1) |Ξ|<N^{1−ε′}, *or* (B2) |Ξ| ≥ N^{1−ε′}, 𝒞 *is an origin class and |Re(Ξe^{iω(𝒞)})|<N^{1/2+ε′}.*
 
 *Proof.* By (2.4) and (4.2) the integral is Σ_{a₁,…,a_k}Σ_B∫…; we discard, with an error ≤ Cs^δM^{-c}: (1) the A that are not good (they are ≤ CM^{-ε_bδ/4}τ^{-kδ} in number, and Σ_BW_{AB} ≤ Cτ^{-kδ}s^δτ^{2kδ}); (2) the B with W̃_{AB}=0 (Lemma 2(i): total ≤ Cτs^δ); (3) the negligible classes (Lemma 2(i), Proposition 4(i)). In the remaining terms we replace W_{AB}(eη) by W̃_{AB}w_{a_k}(eη), with total error ≤ Cτs^δ. There remains ΣΣ_{(A,𝒞)}S(A,𝒞),
@@ -280,22 +280,22 @@ Since Σ_{a₀}ψ_{a₀}=1 and the Y_i partition J∩Λ₂, B=𝒢+ℛ with
 
 **Lemma 10.** ‖𝒢‖_{L²(μ₂)→L²(μ₁)} ≤ C(ϖ′^{ε₇/4}+M′^{-c}).
 
-*Proof.* ‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}‖⁴ ≤ ∫∫_{Y_i²}|K_i|²dμ₂dμ₂, K_i(y,y′)=∫e^{iΨ}χ̄(x,y)χ(x,y′)q_iψ_{a₀}dμ(x), Ψ(x)=T log|x−y′|−T log|x−y|. As in Lemma 9, Proposition 5 applies with D=T(U(y′)−U(y)), Q=Q_i: the error in (4.3) is O(Tr₁²s²) ≤ ½τ′^{1/2}, |D|sτ′^{2k} ≤ CM′. So ∫∫_{Y_i²}|K_i|² ≤ Cs^{2δ}(M′^{-c_*}+∫𝐦(dα)(μ₂×μ₂){(y,y′)∈Y_i²: α D-bad}). (B1) contributes ≤ CM′^{-c} as before (we take c_* so small that c=c_* works). Consider (B2), with N=N(𝒞), N^{-1/2+2ε′} ≤ ϖ′^{3/2}:
+*Proof.* ‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}‖⁴ ≤ ∫∫_{Y_i²}|K_i|²dμ₂dμ₂, K_i(y,y′)=∫e^{iΨ}χ̄(x,y)χ(x,y′)q_iψ_{a₀}dμ(x), Ψ(x)=T log|x−y′|−T log|x−y|. As in Lemma 9, Proposition 5 applies with D=T(U(y′)−U(y)), Q=Q_i: the error in (4.3) is O(Tr₁²s²) ≤ ½τ′^{1/2}, |D|sτ′^{2k} ≤ CM′. So ∫∫_{Y_i²}|K_i|² ≤ Cs^{2δ}(M′^{-c_\*}+∫𝐦(dα)(μ₂×μ₂){(y,y′)∈Y_i²: α D-bad}). (B1) contributes ≤ CM′^{-c} as before (we take c_\* so small that c=c_\* works). Consider (B2), with N=N(𝒞), N^{-1/2+2ε′} ≤ ϖ′^{3/2}:
 
 (8.5) ∠(arg(U(y)−U(y′))+arg(m(eη)−m(eη′)), π/2−arg σ_A−ω(𝒞)) ≤ 2ϖ′^{3/2}.
 
 If i=0, then for given α,y′ the point U(y) is within Cϖ′^{3/2}<ϖ′ of a line, so y lies in a set of measure <ϖ′^{ε₇}. Let i ≥ 1. The pairs with |U(y)−U(y′)|<ϖ′^{1/2} have measure ≤ Cϖ′^{δ/2}. For the other pairs U(y),U(y′)∈ℓ_i^{(ϖ′)} gives ∠(arg(U(y)−U(y′)),arg ℓ_i) ≤ Cϖ′^{1/2}, so by (8.5) the direction of m(eη)−m(eη′) is within Cϖ′^{1/2} of β_i. With ℓ the line through m(eη′) of direction β_i, both η and η′ belong to H={η₁∈U_e: m(eη₁)∈ℓ^{(ϖ′^{1/4}t(𝒞))}} by (4.1). Since η′∈Q_i, η′∉Z_i, we have μ(H)<ϖ′^{ε₇′}. So for given (A,𝒞,e),η′ and (y,y′) the bad η have measure <ϖ′^{ε₇′}. Altogether (note ε₇′<δ/2)
- ‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}‖² ≤ Cs^δ(M′^{-c_*/2}+ϖ′^{ε₇′/2}) (i ≥ 1), and ≤ Cs^δ(M′^{-c_*/2}+ϖ′^{ε₇/2}) (i=0).
+ ‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}‖² ≤ Cs^δ(M′^{-c_\*/2}+ϖ′^{ε₇′/2}) (i ≥ 1), and ≤ Cs^δ(M′^{-c_\*/2}+ϖ′^{ε₇/2}) (i=0).
 At each x only boundedly many ψ_{a₀} are ≠0 and there are boundedly many J. By Cauchy–Schwarz over the ≤ 1+i_max values of i ≥ 1 and 0 ≤ ψ_{a₀}q_i ≤ 1,
- ‖𝒢f‖² ≤ CΣ_{a₀,J}{‖ψ_{a₀}^{1/2}B1_{Y₀}f‖²+i_maxΣ_{i≥1}‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}f‖²} ≤ C{M′^{-c_*/2}+ϖ′^{ε₇/2}+ϖ′^{-ε₇}(M′^{-c_*/2}+ϖ′^{2ε₇})}‖f‖²,
-using #S_s ≤ Cs^{-δ} and Σ_i‖1_{Y_i}f‖² ≤ ‖f‖². As ϖ′^{-ε₇} ≤ M′^{c_*/8} the claim follows. ∎
+ ‖𝒢f‖² ≤ CΣ_{a₀,J}{‖ψ_{a₀}^{1/2}B1_{Y₀}f‖²+i_maxΣ_{i≥1}‖q_i^{1/2}ψ_{a₀}^{1/2}B1_{Y_i}f‖²} ≤ C{M′^{-c_\*/2}+ϖ′^{ε₇/2}+ϖ′^{-ε₇}(M′^{-c_\*/2}+ϖ′^{2ε₇})}‖f‖²,
+using #S_s ≤ Cs^{-δ} and Σ_i‖1_{Y_i}f‖² ≤ ‖f‖². As ϖ′^{-ε₇} ≤ M′^{c_\*/8} the claim follows. ∎
 
-**Lemma 11 (where ℛ lives).** *The kernel of ℛ is bounded by C. For (μ₁×μ₂)-almost all (x,y) at which it is ≠0 there are: a point x₀ with |x−x₀| ≤ Cs, a circle C₂∋x₀ of radius ≥ c with y∈C₂^{(Cϖ′)} and μ₂(C₂^{(Cϖ′)}) ≥ ϖ′^{ε₇}; and a number s^♯=N/T, where N is one of the ≤ 2n+1 values N(𝒞) (so N′_min/T ≤ s^♯ ≤ M′/T), such that the line L^* through x **orthogonal to the tangent of C₂ at x₀** satisfies*
- μ₁(B(x,Cs^♯)∩L^{*(Cϖ′^{1/4}s^♯)}) ≥ c(s^♯)^δϖ′^{ε₇′}.
+**Lemma 11 (where ℛ lives).** *The kernel of ℛ is bounded by C. For (μ₁×μ₂)-almost all (x,y) at which it is ≠0 there are: a point x₀ with |x−x₀| ≤ Cs, a circle C₂∋x₀ of radius ≥ c with y∈C₂^{(Cϖ′)} and μ₂(C₂^{(Cϖ′)}) ≥ ϖ′^{ε₇}; and a number s^♯=N/T, where N is one of the ≤ 2n+1 values N(𝒞) (so N′_min/T ≤ s^♯ ≤ M′/T), such that the line L^\* through x **orthogonal to the tangent of C₂ at x₀** satisfies*
+ μ₁(B(x,Cs^♯)∩L^{\*(Cϖ′^{1/4}s^♯)}) ≥ c(s^♯)^δϖ′^{ε₇′}.
 
 *Proof.* For given x,y the kernel is Σ_{a₀}ψ_{a₀}(x)(1−q_i(x))|x−y|^{iT}χ(x,y) with J∋y and i determined by a₀,y; so it is bounded. If it is ≠0, then for some a₀,J,i ≥ 1 we have y∈Y_i and, up to a null set, by (4.2) x=E_{AB}eη with A good, 𝒞 a non-negligible class, B∈𝒞, η∈Λ∖Q_i(A,𝒞,e) and W_{AB}(eη)w_e(η)≠0. So 𝒞 is an origin class and η∈Z_i: there is a line ℓ of direction β_i such that H={η₁∈U_e: m(eη₁)∈ℓ^{(ϖ′^{1/4}t)}} contains η and μ(H) ≥ ϖ′^{ε₇′} (t=t(𝒞), N=N(𝒞)=M′t). Put x₀=p_{a₀} and C₂=U^{-1}(ℓ_i). C₂ passes through x₀ and within Cϖ′ of y, and |y−x₀| ≥ c, so its radius is ≥ c; Y_i ⊂ C₂^{(Cϖ′)}.
 
-For η₁∈H put x₁=E_{AB}eη₁∈Λ. By Lemma 2(iii) V(x₁)−V(x)=σ_A∏ζ_j(b_j)(m(eη₁)−m(eη))(1+O(τ′)). By Proposition 4(iii) arg∏ζ_j(b_j)=ω(𝒞)+O(N^{-2}) mod π, and N^{-2} ≤ ϖ′. So V(x₁)−V(x) lies within C|σ_A|t(ϖ′^{1/4}+ϖ′+τ′) of the line through 0 with direction arg σ_A+ω(𝒞)+β_i=π/2−arg ℓ_i. Here |σ_A|t ≍ sτ′^{2k}t=N/(Tr₁) ≍ s^♯ and τ′ ≤ ϖ′^{1/4}. By (2.1) for V, V(x₁)−V(x)=(y_J−x₀)(x₁−x)/((y_J−x)(y_J−x₁))=(x₁−x)(y_J−x₀)^{-1}(1+O(s)). Hence |x₁−x| ≤ Cs^♯ and x₁∈L^{*(Cϖ′^{1/4}s^♯)}, where L^* is the line through x with direction θ^*=arg(y_J−x₀)+π/2−arg ℓ_i.
+For η₁∈H put x₁=E_{AB}eη₁∈Λ. By Lemma 2(iii) V(x₁)−V(x)=σ_A∏ζ_j(b_j)(m(eη₁)−m(eη))(1+O(τ′)). By Proposition 4(iii) arg∏ζ_j(b_j)=ω(𝒞)+O(N^{-2}) mod π, and N^{-2} ≤ ϖ′. So V(x₁)−V(x) lies within C|σ_A|t(ϖ′^{1/4}+ϖ′+τ′) of the line through 0 with direction arg σ_A+ω(𝒞)+β_i=π/2−arg ℓ_i. Here |σ_A|t ≍ sτ′^{2k}t=N/(Tr₁) ≍ s^♯ and τ′ ≤ ϖ′^{1/4}. By (2.1) for V, V(x₁)−V(x)=(y_J−x₀)(x₁−x)/((y_J−x)(y_J−x₁))=(x₁−x)(y_J−x₀)^{-1}(1+O(s)). Hence |x₁−x| ≤ Cs^♯ and x₁∈L^{\*(Cϖ′^{1/4}s^♯)}, where L^\* is the line through x with direction θ^\*=arg(y_J−x₀)+π/2−arg ℓ_i.
 
 As y→x₀ along C₂, U(y)→∞ along ℓ_i and U(y)(y−x₀)→x₀−y_J; so the tangent of C₂ at x₀ has direction arg(y_J−x₀)−arg ℓ_i=θ^*−π/2.
 
@@ -305,10 +305,10 @@ Finally, by Lemma 2(iii) and |e′(η₁)| ≍ t on U_e, |(E_{AB}e)′| ≍ sτ�
 
 Let 𝔈 be the union of the following subsets of 𝔛 (the constants C,c in the second and the third set are those of Lemma 11):
  𝔈_j (1 ≤ j<m): there are a j-admissible C and a (j+1)-admissible C′ for x with ∠(dir_C(x),dir_{C′}(x)) ≥ ϖ^{1/8};
- 𝔈^♯_N (for each of the ≤ 2n+1 values N, with s^♯=N/T and j^*=min{j: r_j ≤ s^♯}): there are a j^*-admissible C and a line L∋x with μ₁(B(x,Cs^♯)∩L^{(Cϖ′^{1/4}s^♯)}) ≥ c(s^♯)^δϖ′^{ε₇′} and ∠(dir_C(x),dir L) ≥ ϖ^{1/8};
+ 𝔈^♯_N (for each of the ≤ 2n+1 values N, with s^♯=N/T and j^\*=min{j: r_j ≤ s^♯}): there are a j^\*-admissible C and a line L∋x with μ₁(B(x,Cs^♯)∩L^{(Cϖ′^{1/4}s^♯)}) ≥ c(s^♯)^δϖ′^{ε₇′} and ∠(dir_C(x),dir L) ≥ ϖ^{1/8};
  𝔈_∞: there are a 1-admissible C and a circle C₂ of radius ≥ c with μ₂(C₂^{(Cϖ′)}) ≥ ϖ′^{ε₇}, dist(x,C₂) ≤ Cs and ∠(dir_C(x),dir_{C₂}(x)) ≥ 1.
 
-(j^* exists: r_m ≤ 2ϖ^{-1/2}Mτ^{-2k-1}/T ≤ 2M²τ^{-2k-1}/T=2τ^{-2k-3/2}/T ≤ τ^{-2k-2}/T ≤ N′_min/T ≤ s^♯. For large T, r₁>s^♯, so j^* ≥ 2 and r_{j^*} ≥ ½ϖ^{1/2}s^♯.)
+(j^\* exists: r_m ≤ 2ϖ^{-1/2}Mτ^{-2k-1}/T ≤ 2M²τ^{-2k-1}/T=2τ^{-2k-3/2}/T ≤ τ^{-2k-2}/T ≤ N′\_min/T ≤ s^♯. For large T, r₁>s^♯, so j^\* ≥ 2 and r_{j^\*} ≥ ½ϖ^{1/2}s^♯.)
 
 **Lemma 12.** μ₁(𝔈) ≤ Cϖ^{δ₀/20}.
 
@@ -320,7 +320,7 @@ Let 𝔈 be the union of the following subsets of 𝔛 (the constants C,c in the
 
 **Lemma 13.** *If x∈𝔛∖𝔈, then the kernel of ℛ vanishes at (x,y) for μ₂-almost all y* (for μ₁-almost all such x).
 
-*Proof.* Otherwise Lemma 11 gives x₀,C₂,s^♯=N/T,L^*. Choose j-admissible circles C^{(j)} for x, 1 ≤ j ≤ j^*. Since x∉𝔈, the direction of C^{(1)} at x differs from that of L^* by ≤ (j^*−1)ϖ^{1/8}+ϖ^{1/8} ≤ mϖ^{1/8}. The direction of C₂ at x₀ is orthogonal to L^*; since C₂ has radius ≥ c and |x−x₀| ≤ Cs, ∠(dir_{C₂}(x),dir_{C₂}(x₀)) ≤ Cs. So ∠(dir_{C^{(1)}}(x),dir_{C₂}(x)) ≥ π/2−mϖ^{1/8}−Cs ≥ 1 and x∈𝔈_∞, a contradiction. ∎
+*Proof.* Otherwise Lemma 11 gives x₀,C₂,s^♯=N/T,L^\*. Choose j-admissible circles C^{(j)} for x, 1 ≤ j ≤ j^\*. Since x∉𝔈, the direction of C^{(1)} at x differs from that of L^\* by ≤ (j^\*−1)ϖ^{1/8}+ϖ^{1/8} ≤ mϖ^{1/8}. The direction of C₂ at x₀ is orthogonal to L^\*; since C₂ has radius ≥ c and |x−x₀| ≤ Cs, ∠(dir_{C₂}(x),dir_{C₂}(x₀)) ≤ Cs. So ∠(dir_{C^{(1)}}(x),dir_{C₂}(x)) ≥ π/2−mϖ^{1/8}−Cs ≥ 1 and x∈𝔈_∞, a contradiction. ∎
 
 **8.4 End of the proof.** By Lemmas 12, 13 and the boundedness of its kernel, ‖1_𝔛ℛ‖² ≤ ‖1_𝔛ℛ‖²_{HS} ≤ Cμ₁(𝔈)μ₂(Λ₂) ≤ Cϖ^{δ₀/20}. Since Λ₁=𝔛∪P₁∪⋯∪P_m,
  ‖B‖ ≤ Σ_{j=1}^m‖1_{P_j}B‖+‖𝒢‖+‖1_𝔛ℛ‖ ≤ C(M^{-c}+ϖ^{ε₆})^{1/4}+C(ϖ′^{ε₇/4}+M′^{-c})+Cϖ^{δ₀/40} ≤ CT^{-ε}
@@ -336,8 +336,8 @@ Let 𝒵 be a maximal h-separated subset of B(0,C₁h^ρ); #𝒵 ≤ Ch^{-2(1−
 
  F(x)=∫_{|w|<2h}F_w(x)dw, F_w(x)=(2πh)^{-1}∫|x−y₁−w|^{iT}χ(x,y₁+w)f_w(y₁)dμ₂(y₁), f_w(y₁)=f(y₁+w)/μ₂(B(y₁+w,2h)).
 
-In the same way ‖1_{X₁}F‖² ≤ Ch^{-δ}∫_{|w′|<2h}∫|F(x₁+w′)|²dμ₁(x₁)dw′. For fixed w,w′ the map f_w↦F_w(·+w′) is, up to the factor (2πh)^{-1}, the operator of 8.0 for the translates of μ by v₁+w′ and v₂+w. So ‖F_w(·+w′)‖_{L²(μ₁)} ≤ Ch^{-1+ε}‖f_w‖_{L²(μ₂)}, and by Cauchy–Schwarz in w
- ‖F(·+w′)‖_{L²(μ₁)} ≤ Ch^{-1+ε}·h·(∫‖f_w‖²_{L²(μ₂)}dw)^{1/2} ≤ Ch^{ε−δ/2}‖f‖,
+In the same way ‖1_{X₁}F‖² ≤ Ch^{-δ}∫_{|w′|<2h}∫|F(x₁+w′)|²dμ₁(x₁)dw′. For fixed w,w′ the map f_w↦F_w(·+w′) is, up to the factor (2πh)^{-1}, the operator of 8.0 for the translates of μ by v₁+w′ and v₂+w. So ‖F_w(·+w′)‖\_{L²(μ₁)} ≤ Ch^{-1+ε}‖f_w‖\_{L²(μ₂)}, and by Cauchy–Schwarz in w
+ ‖F(·+w′)‖\_{L²(μ₁)} ≤ Ch^{-1+ε}·h·(∫‖f_w‖²_{L²(μ₂)}dw)^{1/2} ≤ Ch^{ε−δ/2}‖f‖,
 since ∫∫|f(y₁+w)|²μ₂(B(y₁+w,2h))^{-2}1_{|w|<2h}dμ₂(y₁)dw=∫|f(y)|²μ₂(B(y,2h))^{-1}dy. Therefore ‖1_{X₁}F‖² ≤ Ch^{-δ}·h²·h^{2ε−δ}‖f‖². ∎
 
 *Proof of (b).* This is (a) and (Q3) with n=3. For the consequences stated after Theorem 6: for δ ≤ 1 take δ₀=min(δ,1/2) (or any value ≤ δ in (0,1)); with η=ε(1/2)/2 every Γ with 1 ≤ δ_Γ ≤ 1+η has 1−δ_Γ+ε(1/2) ≥ η. ∎
@@ -348,7 +348,7 @@ since ∫∫|f(y₁+w)|²μ₂(B(y₁+w,2h))^{-2}1_{|w|<2h}dμ₂(y₁)dw=∫|f(
 
 (9.1) |γ′(x)|=λ_γ|x−q_γ|^{-2}, |γx−p_γ|=λ_γ/|x−q_γ|, |γx−γy|=(|γ′(x)||γ′(y)|)^{1/2}|x−y|.
 
-For a normalised discrete Γ let S_Γ(σ)=Σ_{γ≠1}λ_γ^σ. As in (2.3), dist(o,γo)=log(1/λ_γ)+O(1); so S_Γ(σ)<∞ for σ>δ_Γ and =∞ for σ<δ_Γ. If x_*∈R^d has a neighbourhood without points q_γ, then |γ′(x_*)| ≍ λ_γ, so S_Γ(σ)<∞ iff Σ_γ|γ′(x_*)|^σ<∞. If Γ is convex cocompact and non-elementary, then S_Γ(σ)→∞ as σ↓δ_Γ: by the proof of Lemma 1(iii) (valid for all d), for each small r the balls B(p_γ,Cr) with r/C ≤ λ_γ ≤ Cr cover Λ; there are ≥ cr^{-δ} of them, so S_Γ(δ_Γ)=∞.
+For a normalised discrete Γ let S_Γ(σ)=Σ_{γ≠1}λ_γ^σ. As in (2.3), dist(o,γo)=log(1/λ_γ)+O(1); so S_Γ(σ)<∞ for σ>δ_Γ and =∞ for σ<δ_Γ. If x_\*∈R^d has a neighbourhood without points q_γ, then |γ′(x_\*)| ≍ λ_γ, so S_Γ(σ)<∞ iff Σ_γ|γ′(x_\*)|^σ<∞. If Γ is convex cocompact and non-elementary, then S_Γ(σ)→∞ as σ↓δ_Γ: by the proof of Lemma 1(iii) (valid for all d), for each small r the balls B(p_γ,Cr) with r/C ≤ λ_γ ≤ Cr cover Λ; there are ≥ cr^{-δ} of them, so S_Γ(δ_Γ)=∞.
 
 For a closed ball B=B̄(a,r) let ι_B(x)=a+r²(x−a)/|x−a|² be the inversion in ∂B (λ=r², p=q=a); it maps the complement of B in R^d∪{∞} onto int B. For a finite family 𝓑 of pairwise disjoint closed balls let W(𝓑)=⟨ι_B: B∈𝓑⟩.
 
@@ -364,12 +364,12 @@ For a closed ball B=B̄(a,r) let ι_B(x)=a+r²(x−a)/|x−a|² be the inversion
 
 Let O=(R^d∪∞)∖(Δ∪∪B_j)∋∞. If n ≥ 1, then γO ⊂ g₀(int B_{j₁}): g_nO is disjoint from B_{j_n}, ι_j maps the complement of B_j into int B_j, and g∈G∖1 maps D into int Δ; go from right to left. If n=0 and g₀≠1, then γO ⊂ int Δ. So γO∩O=∅ except for n=0, g₀=1. Hence (9.2) is unique, Γ is the free product, it is discrete, and ∞∈Ω(Γ) has trivial stabiliser.
 
-Let U_j ⊂ H^{d+1} be the open half-ball over B_j, P=H^{d+1}∖∪_{g∈G,j}gU_j, o∈int P (a point high above Δ∪D; the gU_j are half-balls over balls in Δ∪D). *(a) ΓP=H^{d+1}.* For x∈H^{d+1} choose γ with dist(o,γx) minimal. If γx∈gU_j, then gι_jg^{-1}γx is closer to o, since the hyperplane g∂U_j separates o from γx. So γx∈P. *(b) Λ_Γ∩E=∅ for E=Ω(G)∖∪_{g,j}g(int B_j).* The closed balls gB_j are pairwise disjoint and locally finite in Ω(G), because the B_j are compact subsets of Ω(G). Let ξ∈Λ_Γ∩E, ξ=lim γ_i∞ with distinct γ_i. By (9.2), γ_i∞ lies in G∞ or in g₀(int B_{j₁}), g₀,j₁ the first letters of γ_i. As ξ∉Λ_G, we have (after passing to a subsequence) ξ∈g∂B_j and γ_i=gι_jγ_i′ with fixed g,j, where γ_i′ does not begin with ι_j. The reflection gι_jg^{-1} fixes ξ, so ξ=lim gγ_i′∞, and gγ_i′ does not begin with gι_j. The same argument gives ξ∈g^*∂B_{j^*} with (g^*,j^*)≠(g,j), a contradiction. *(c)* At infinity, the closure of the convex hull 𝓒 of Λ_Γ is Λ_Γ, and the closure of P meets Ω(G) only in E. So by (b) the image of 𝓒∩P in the compact space (H^{d+1}∪Ω(G))/G is closed; hence 𝓒∩P=GK with K ⊂ H^{d+1} compact, and 𝓒=ΓK by (a).
+Let U_j ⊂ H^{d+1} be the open half-ball over B_j, P=H^{d+1}∖∪_{g∈G,j}gU_j, o∈int P (a point high above Δ∪D; the gU_j are half-balls over balls in Δ∪D). *(a) ΓP=H^{d+1}.* For x∈H^{d+1} choose γ with dist(o,γx) minimal. If γx∈gU_j, then gι_jg^{-1}γx is closer to o, since the hyperplane g∂U_j separates o from γx. So γx∈P. *(b) Λ_Γ∩E=∅ for E=Ω(G)∖∪_{g,j}g(int B_j).* The closed balls gB_j are pairwise disjoint and locally finite in Ω(G), because the B_j are compact subsets of Ω(G). Let ξ∈Λ_Γ∩E, ξ=lim γ_i∞ with distinct γ_i. By (9.2), γ_i∞ lies in G∞ or in g₀(int B_{j₁}), g₀,j₁ the first letters of γ_i. As ξ∉Λ_G, we have (after passing to a subsequence) ξ∈g∂B_j and γ_i=gι_jγ_i′ with fixed g,j, where γ_i′ does not begin with ι_j. The reflection gι_jg^{-1} fixes ξ, so ξ=lim gγ_i′∞, and gγ_i′ does not begin with gι_j. The same argument gives ξ∈g^\*∂B_{j^\*} with (g^\*,j^\*)≠(g,j), a contradiction. *(c)* At infinity, the closure of the convex hull 𝓒 of Λ_Γ is Λ_Γ, and the closure of P meets Ω(G) only in E. So by (b) the image of 𝓒∩P in the compact space (H^{d+1}∪Ω(G))/G is closed; hence 𝓒∩P=GK with K ⊂ H^{d+1} compact, and 𝓒=ΓK by (a).
 
-Below x_*∈R^d∖(Δ∪D) is fixed; x_*∈O, so |γ′(x_*)| ≍ λ_γ.
-(ii) The elements g₁w₁g₂w₂⋯g_nw_n, g_i∈G∖1, w_i∈W∖1, are distinct. By (9.1), |w_n′(x_*)| ≥ cλ_{w_n}, |g_i′| ≥ cλ_{g_i} on D, |w_i′| ≥ cλ_{w_i} on Δ, with c=c(G,D,x_*). So Σ_γ|γ′(x_*)|^σ ≥ Σ_n(c^{2σ}S_G(σ)S_W(σ))^n. For the last assertion: S_W(σ) ≥ r₁^{2σ} and S_G(σ)→∞ as σ↓δ_G.
-(iii) Let I′ ⊂ I be compact, t∈I′. For γ as in (9.2) put y_n=g_nx_*, z_i=ι_{j_i}y_i∈B_{j_i}, y_{i−1}=g_{i−1}z_i. Then y_i∈Δ, or y_i=x_* (i=n), or y_i∈B_{j_{i+1}} with j_{i+1}≠j_i. So dist(y_i,B_{j_i}) ≥ c and |ι_{j_i}′(y_i)| ≤ q<1 with c,q depending on I′ only. As |g_i′| ≤ 1 on D∪{x_*} for all g_i∈G, |γ_t′(x_*)| ≤ q^n. For t′∈I′ close to t let y_i′,z_i′ be the points for the same word, and ϖ=max_j(|a_j(t)−a_j(t′)|+|r_j(t)−r_j(t′)|). By the last formula in (9.1), |z_i−z_i′| ≤ q′|y_i−y_i′|+Cϖ (q′<1) and |y_{i−1}−y_{i−1}′| ≤ |z_i−z_i′|. So all differences are ≤ Cϖ, and the 2n+1 factors in the chain rule for γ_t′(x_*) and γ_{t′}′(x_*) have quotients between (1+Cϖ)^{-1} and 1+Cϖ. Thus |γ_{t′}′(x_*)| ≤ (1+Cϖ)^{2n+1}|γ_t′(x_*)| ≤ 2|γ_t′(x_*)|^{1−ϑ}, ϑ=2log(1+Cϖ)/log(1/q), for all words, and (1−ϑ)δ(Γ_{t′}) ≤ δ(Γ_t). Exchange t and t′.
-(iv) δ(Γ_t) ≥ δ_G. Let σ>δ_G and ρ=max r_j(t). For small t the points y_i of (iii) satisfy |y_i−a_{j_i}(t)| ≥ c, so Σ_γ|γ′(x_*)|^σ ≤ Σ_{n ≥ 0}N^n(Cρ²)^{nσ}(1+CS_G(σ))^{n+1}<∞ for small t, and δ(Γ_t) ≤ σ. ∎
+Below x_\*∈R^d∖(Δ∪D) is fixed; x_\*∈O, so |γ′(x_\*)| ≍ λ_γ.
+(ii) The elements g₁w₁g₂w₂⋯g_nw_n, g_i∈G∖1, w_i∈W∖1, are distinct. By (9.1), |w_n′(x_\*)| ≥ cλ_{w_n}, |g_i′| ≥ cλ_{g_i} on D, |w_i′| ≥ cλ_{w_i} on Δ, with c=c(G,D,x_\*). So Σ_γ|γ′(x_\*)|^σ ≥ Σ_n(c^{2σ}S_G(σ)S_W(σ))^n. For the last assertion: S_W(σ) ≥ r₁^{2σ} and S_G(σ)→∞ as σ↓δ_G.
+(iii) Let I′ ⊂ I be compact, t∈I′. For γ as in (9.2) put y_n=g_nx_\*, z_i=ι_{j_i}y_i∈B_{j_i}, y_{i−1}=g_{i−1}z_i. Then y_i∈Δ, or y_i=x_\* (i=n), or y_i∈B_{j_{i+1}} with j_{i+1}≠j_i. So dist(y_i,B_{j_i}) ≥ c and |ι_{j_i}′(y_i)| ≤ q<1 with c,q depending on I′ only. As |g_i′| ≤ 1 on D∪{x_\*} for all g_i∈G, |γ_t′(x_\*)| ≤ q^n. For t′∈I′ close to t let y_i′,z_i′ be the points for the same word, and ϖ=max_j(|a_j(t)−a_j(t′)|+|r_j(t)−r_j(t′)|). By the last formula in (9.1), |z_i−z_i′| ≤ q′|y_i−y_i′|+Cϖ (q′<1) and |y_{i−1}−y_{i−1}′| ≤ |z_i−z_i′|. So all differences are ≤ Cϖ, and the 2n+1 factors in the chain rule for γ_t′(x_\*) and γ_{t′}′(x_\*) have quotients between (1+Cϖ)^{-1} and 1+Cϖ. Thus |γ_{t′}′(x_\*)| ≤ (1+Cϖ)^{2n+1}|γ_t′(x_\*)| ≤ 2|γ_t′(x_\*)|^{1−ϑ}, ϑ=2log(1+Cϖ)/log(1/q), for all words, and (1−ϑ)δ(Γ_{t′}) ≤ δ(Γ_t). Exchange t and t′.
+(iv) δ(Γ_t) ≥ δ_G. Let σ>δ_G and ρ=max r_j(t). For small t the points y_i of (iii) satisfy |y_i−a_{j_i}(t)| ≥ c, so Σ_γ|γ′(x_\*)|^σ ≤ Σ_{n ≥ 0}N^n(Cρ²)^{nσ}(1+CS_G(σ))^{n+1}<∞ for small t, and δ(Γ_t) ≤ σ. ∎
 
 **9.3 Two families.** *(A)* For 0<u ≤ π/3 let 𝓦_u consist of the three balls with centres e^{2πik/3}/cos u, k=0,1,2, in the plane span(e₁,e₂)=C, and radius tan u. They lie in B(0,4), are orthogonal to the unit circle S¹ ⊂ C, disjoint for u<π/3 (√3/cos u>2tan u) and mutually tangent for u=π/3. W(𝓦_u) preserves S¹, so its limit set lies in S¹ and δ(W(𝓦_u)) ≤ 1. W(𝓦_{π/3}) acts on the unit disc as the reflection group of an ideal triangle, a lattice; so its exponent is 1 and S_{W(𝓦_{π/3})}(1)=∞. For a fixed word w the number λ_w is continuous in u∈(0,π/3]; by Fatou S_{W(𝓦_u)}(1)→∞ as u→π/3. (This is McMullen's family of symmetric three-geodesic reflection groups.)
 
@@ -392,7 +392,7 @@ Below x_*∈R^d∖(Δ∪D) is fixed; x_*∈O, so |γ′(x_*)| ≍ λ_γ.
 
 (b) G acts on S^d=∂H^{d+1}, preserving S^{d−1} and its two sides; it is convex cocompact in H^{d+1}, with the same δ_G and limit set Λ_G ⊂ S^{d−1}. Choose ∞∈S^d∖S^{d−1} with trivial stabiliser and a ball D disjoint from Δ and S^{d−1}, with centre a and radius r₀. Let Γ_t=⟨G,ι_{B̄(a,t)}⟩, 0<t ≤ r₀. By Lemma 14, δ(Γ_t) is continuous, >δ_G, and tends to δ_G for t→0; so it takes all values in (δ_G,δ_G+η_G) for some η_G∈(0,1/2]. Theorem 1 with S^{d−1} gives κ(Γ_t) ≤ δ(Γ_t)−δ_G. By the assumption on Λ_G the only round (d−1)-sphere containing Λ_G is S^{d−1}, and Λ_{Γ_t} has points in D. For d=2, G ⊂ PSL₂(R), the group Γ_t⁺ ⊂ PSL₂(C) has the same properties and is Zariski dense as in (a). ∎
 
-*Consequence for H³:* κ_*(δ)=0 for δ ≤ 1 by (a); κ_*(δ) ≥ c(1)(δ−1) for δ>1 by Theorem 3; κ_*(δ) ≤ δ−1 for δ∈(1,1+η_G) by (b) with a cocompact Fuchsian group G.
+*Consequence for H³:* κ_\*(δ)=0 for δ ≤ 1 by (a); κ_\*(δ) ≥ c(1)(δ−1) for δ>1 by Theorem 3; κ_\*(δ) ≤ δ−1 for δ∈(1,1+η_G) by (b) with a cocompact Fuchsian group G.
 
 **9.5 Proof of Theorem 4.** Let p=⌊d/2⌋, V=R^p×{0}, and let A be the orthogonal matrix with Ae_i=e_{p+i}, Ae_{p+i}=e_i (i ≤ p), and Ae_d=e_d if d is odd. Then Φ(x,y)=⟨x,Ay⟩=0 for x,y∈V. Let η<δ, 𝓑 from Lemma 15, G=W(𝓑), δ′=δ_G∈(δ−η,δ), Γ from Lemma 16 (or Γ⁺). For x,y∈X:=Λ_G^{(c₀h)}, Λ_G ⊂ V, we have |Φ(x,y)| ≤ Cc₀h ≤ h if c₀ is small. So |𝓑_h1_X| ≥ (2πh)^{-d/2}cos(1)|X| on X for small h, and |X| ≥ ch^dN(Λ_G,h) ≥ ch^{d−δ′}. As X ⊂ Λ_Γ^{(h)}, the norm is ≥ ch^{-d/2}|X| ≥ ch^{d/2−δ′} ≥ ch^{d/2−δ+η}. ∎
 

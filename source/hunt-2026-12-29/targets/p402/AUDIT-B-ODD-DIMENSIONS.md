@@ -36,8 +36,8 @@ I take Propositions 2.3 and 3.1, Lemmas 6.1 and 6.2 and Theorem G as stated; the
 
 ## 2. Findings
 
-**F1. §8, "Not settled" (2). A false statement; minor.** The text says for even d: "For d/2−1<δ_Γ<d we do not know it". For d/2<δ_Γ<d it is known and trivial: Lemma 6.2 gives β_d^*(Λ_Γ) ≥ 0, so e(Γ) ≥ δ_Γ−d/2>0. This is also Corollary 2(i) with p=d. The open range is d/2−1<δ_Γ ≤ d/2. The parenthesis "(so for δ_Γ ≥ d−1+η)" then becomes empty, because d−1+η>d/2.
-*Corrected text:* "For d/2<δ_Γ<d the bound β_d^* ≥ 0 gives e(Γ) ≥ δ_Γ−d/2. For d/2−1<δ_Γ ≤ d/2 we do not know it, except for α(Γ) ≥ α₀ and for the groups of Corollary 2." Then add the sentence on Peng–Wu from F13.
+**F1. §8, "Not settled" (2). A false statement; minor.** The text says for even d: "For d/2−1<δ_Γ<d we do not know it". For d/2<δ_Γ<d it is known and trivial: Lemma 6.2 gives β_d^\*(Λ_Γ) ≥ 0, so e(Γ) ≥ δ_Γ−d/2>0. This is also Corollary 2(i) with p=d. The open range is d/2−1<δ_Γ ≤ d/2. The parenthesis "(so for δ_Γ ≥ d−1+η)" then becomes empty, because d−1+η>d/2.
+*Corrected text:* "For d/2<δ_Γ<d the bound β_d^\* ≥ 0 gives e(Γ) ≥ δ_Γ−d/2. For d/2−1<δ_Γ ≤ d/2 we do not know it, except for α(Γ) ≥ α₀ and for the groups of Corollary 2." Then add the sentence on Peng–Wu from F13.
 
 **F2. §8 (2), last part. Imprecise; minor.** "§5 would need slightly more than d/2" is true only if both measures are made to grow. §5 lets one of them grow and leaves the other at dimension p−1+η; then one needs p+1−η+ε″, as the remark at the end of §5 says.
 *Corrected text:* "they give growth to dimension d/2−ε′, while the last step of §5 needs two measures whose dimensions add up to more than d."
@@ -194,7 +194,7 @@ With ε₀=c₆=ε′/(4p) this is N₁ ⪆ ϱ^{-p+ε′/2}, against N₁ ⪅ ϱ
 - **Corollary 3.** The passage to a constant p and the three exclusions are correct.
 - **Remark 1.** Correct: the phase is constant on Σ and the condition on ∇φ in ALLDIM's definition of κ(Γ) holds. **Remark 2.** 2/5−3δ/4−1/2+δ=δ/4−1/10. **Remark 3.** Correct.
 
-*Tests.* Λ=S² ⊂ S³: β^*=1/2, e=1. Λ=S¹ ⊂ S³: β^*=1, e=1/2=δ−p/2; the analogous case S¹ ⊂ S² is the example in Bourgain–Dyatlov §1.1 and is proved by Jin–Zhang–Zhang, Proposition 3.16. For two linked circles in S³ the block of the operator has norm of order h^{-3/2}h²=h^{1/2}, so e=0. This is the threshold δ=(d−1)/2. An attempt to break Theorem U just above it: thicken both circles to tubes of radius h^{1−η/2}, 0<η<1, which have the volume of a set of dimension 1+η at the scale h. Up to a harmless smooth factor the kernel then splits into two restriction operators for the circle, and the norm of the block is ≲ h^{1/2−η/2}, against the volume bound h^{1/2−η}. So there is a gain h^{η/2}, and the attempt fails, as it should. (This is a computation at one scale, not a proof.)
+*Tests.* Λ=S² ⊂ S³: β^\*=1/2, e=1. Λ=S¹ ⊂ S³: β^\*=1, e=1/2=δ−p/2; the analogous case S¹ ⊂ S² is the example in Bourgain–Dyatlov §1.1 and is proved by Jin–Zhang–Zhang, Proposition 3.16. For two linked circles in S³ the block of the operator has norm of order h^{-3/2}h²=h^{1/2}, so e=0. This is the threshold δ=(d−1)/2. An attempt to break Theorem U just above it: thicken both circles to tubes of radius h^{1−η/2}, 0<η<1, which have the volume of a set of dimension 1+η at the scale h. Up to a harmless smooth factor the kernel then splits into two restriction operators for the circle, and the norm of the block is ≲ h^{1/2−η/2}, against the volume bound h^{1/2−η}. So there is a gain h^{η/2}, and the attempt fails, as it should. (This is a computation at one scale, not a proof.)
 
 ## 8. Sections 0, 8, 9: novelty
 
@@ -212,7 +212,7 @@ With ε₀=c₆=ε′/(4p) this is N₁ ⪆ ϱ^{-p+ε′/2}, against N₁ ⪅ ϱ
 | Tao, arXiv:2403.19550v2, Theorem A.1 | Essential gap if Λ_Γ contains no round circle, no condition on δ_Γ; its size depends on Γ. Not mentioned (F6). |
 | Kim–Miller, arXiv:2503.01528v2 | Semiclassical measures on compact hyperbolic manifolds; no uniform gap. |
 | Jin–Zhang–Zhang, arXiv:2601.19663v1 | Explicit gap for quasi-Fuchsian groups (d=2); depends on the porosity. Proposition 3.16 is the case Λ=S¹ ⊂ S² of Theorem G. Not mentioned (F6). |
-| Cohen–Dyatlov, arXiv:2609.30261v2, Theorem 1.4 | d=1, phase log|x−y|: a gain that depends only on δ for all δ-regular sets, 2/5<δ<8/15. Only Theorem 1.2 is used (F14). |
+| Cohen–Dyatlov, arXiv:2609.30261v2, Theorem 1.4 | d=1, phase log\|x−y\|: a gain that depends only on δ for all δ-regular sets, 2/5<δ<8/15. Only Theorem 1.2 is used (F14). |
 | Wu–Peng, doi:10.5281/zenodo.25676373, v1.0.0 | Entropy of quantum limits on closed hyperbolic three-manifolds; d=2. Not mentioned (F13). |
 | Peng–Wu, *A uniform gap above half entropy …*, v2.0.0 | The same for every d ≥ 2; would give Theorem U near δ_Γ=d/2. Not mentioned (F13). |
 | Wu–Peng, *An explicit polynomial excess …*, v1.0.0 | The same for d ≥ 3 with an explicit constant. Not mentioned (F13). |

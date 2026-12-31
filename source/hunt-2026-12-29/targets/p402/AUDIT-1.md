@@ -26,10 +26,10 @@ The verdicts rest on three quoted results. I compared the first two with the sou
 |---|---|---|---|---|
 | F1 | Theorem 6(a), 8.5 | [DZ, Def. 1.1] is stated for an exponent β>0. If δ_Γ ≥ 1+ε, then 1−δ_Γ+ε ≤ 0 and (a) is outside that definition. What is proved, (8.6), is true for all δ_Γ. | wording | "(a) For every ε₁>0 there is ρ<1 such that the estimate in [DZ, Def. 1.1] holds with h^{1−δ_Γ+ε−ε₁}. So Λ_Γ satisfies the FUP with exponent 1−δ_Γ+ε if this number is positive." |
 | F2 | 8.3, Lemma 12 | 𝔈_j, 𝔈^♯_N, 𝔈_∞ are defined as subsets of 𝔛, later each is replaced by a finite union of discs. Then 𝔈 is no longer a subset of 𝔛. Harmless: Lemma 13 is used only for x∈𝔛∖𝔈, and 8.4 uses only μ₁(𝔈). | cosmetic | "Let 𝔈̃ ⊃ 𝔈 be the finite union of discs from the proof; from now on write 𝔈 for 𝔈̃." |
-| F3 | 8.5, reduction to X₁,X₂ | The sum over 𝒵×𝒵 needs a disjoint partition. | cosmetic | "Choose disjoint Borel sets X′_v ⊂ (Λ+v)(h) with union ⊃ Λ(C₁h^ρ); then the norm is ≤ Σ_{v,v′}‖1_{X′_v}𝖡1_{X′_{v′}}‖." |
+| F3 | 8.5, reduction to X₁,X₂ | The sum over 𝒵×𝒵 needs a disjoint partition. | cosmetic | "Choose disjoint Borel sets X′\_v ⊂ (Λ+v)(h) with union ⊃ Λ(C₁h^ρ); then the norm is ≤ Σ_{v,v′}‖1_{X′\_v}𝖡1_{X′_{v′}}‖." |
 | F4 | 8.0 | After a translation that makes v₂=0 the other vector lies in B(0,2), not in B(0,1). | cosmetic | "v₁,v₂∈B(0,2)" |
 | F5 | Lemma 8 | The hypothesis r ≤ 1/c₈ is not used: scaling keeps ν(B(z,ρ)) ≤ C₇ρ^δ and gives ν(Q) ≤ C₇. | cosmetic | Delete it. Then the fixed disc for 𝔈_∞ needs no condition. |
-| F6 | Prop. 5, §7, §8 | C is the plane, a constant and a circle ("dist(x,C) ≤ CrN^{…}" in Lemma 9). C₂ is a constant in Prop. 5 and a circle in Lemmas 11–13. s_C, s_R, ε_C, ε_R are functions and values. | notation | Write S for circles, S₂ for the circle of Lemma 11, and C_* for the constant in Prop. 5. |
+| F6 | Prop. 5, §7, §8 | C is the plane, a constant and a circle ("dist(x,C) ≤ CrN^{…}" in Lemma 9). C₂ is a constant in Prop. 5 and a circle in Lemmas 11–13. s_C, s_R, ε_C, ε_R are functions and values. | notation | Write S for circles, S₂ for the circle of Lemma 11, and C_\* for the constant in Prop. 5. |
 | F7 | 8.0 Levels | "m is bounded in terms of δ₀" holds for T ≥ T₀(Γ,χ,δ₀). | cosmetic | Add "for large T". |
 
 No finding changes a statement that is used later.
@@ -67,7 +67,7 @@ No finding changes a statement that is used later.
 - *Lemma 10*: η′∉Z_i gives μ(H)<ϖ′^{ε₇′}. The loss i_max ≤ Cϖ′^{-ε₇} is compensated by ϖ′^{ε₇′/2}=ϖ′^{2ε₇}.
 - *Lemma 11*: V(x₁)−V(x) has direction π/2−arg ℓ_i up to O(ϖ′^{1/4}), because arg∏ζ_j=ω(𝒞)+O(N^{-2}) for all B∈𝒞. U(y)(y−x₀)→x₀−y_J gives the tangent of C₂ at x₀, and L^* is orthogonal to it. Independent reason: for y,y′∈C₂ the function x↦log|x−y|−log|x−y′| has Apollonius circles as level curves, and these are orthogonal to every circle through y,y′.
 - *Lemma 12*: radii ϖ^{0.0875}, ϖ^{0.2125}, ϖ^{0.243} against ϖ^{1/12}; numbers of classes ϖ^{-2ε₆} each. For 𝔈^♯_N, ϖ′^{1/5}s^♯ ≤ ϖr′ uses ϖ′ ≤ ϖ^{10}. Correct.
-- *Lemma 13*: chain L^* – C^{(j^*)} – … – C^{(1)} with total turning ≤ mϖ^{1/8}, then C^{(1)} and C₂ cross at an angle ≥ 1 near x, so x∈𝔈_∞. j^* exists, since r_m ≤ 2τ^{-2k-3/2}/T ≤ N′_min/T, and j^* ≥ 2.
+- *Lemma 13*: chain L^\* – C^{(j^\*)} – … – C^{(1)} with total turning ≤ mϖ^{1/8}, then C^{(1)} and C₂ cross at an angle ≥ 1 near x, so x∈𝔈_∞. j^\* exists, since r_m ≤ 2τ^{-2k-3/2}/T ≤ N′_min/T, and j^\* ≥ 2.
 - *Measurability*: P_j, U_e, Z_i, Y_i are Borel; the 𝔈-sets are replaced by finite unions of discs. The statements for almost all x are sufficient for the Hilbert–Schmidt bound.
 - *Number of levels*: ϖ is a power of T with exponent from δ₀, so m ≤ C(δ₀). *Final sum*: correct.
 

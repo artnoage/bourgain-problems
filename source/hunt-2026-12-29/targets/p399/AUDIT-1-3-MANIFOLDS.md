@@ -41,7 +41,7 @@ Corrected texts:
 
 **F2.** Add to the proof of (G2): "*We take c₀ ≤ 1. If one of the two rescaled circles does not meet B(w,1), then its |g| at w is ≥1 by (0.1). Otherwise both circles meet B(0,3).*" In "crossing" take κ_* ≤ c₀/2.
 
-**F3.** "*… and for every ε∈(0,1) a number ϱ_*(ε) ≥ C₃₃ (C₃₃ from Lemma 2.4 for r_*/2) …*"
+**F3.** "*… and for every ε∈(0,1) a number ϱ_\*(ε) ≥ C₃₃ (C₃₃ from Lemma 2.4 for r_\*/2) …*"
 
 **F4.** "*X₁ measurable*" (or replace it by its closure; the hypothesis does not change). And: "*supp η_i⊂B(0,3λ_i/(2c_χ)+L) and L ≤ R ≤ c₃₄λ_i ≤ λ_i/(2c_χ), so |ξ| ≤ 2λ_i/c_χ on supp η_i, as Lemma 2.4 requires.*"
 
@@ -91,12 +91,12 @@ All numbers recomputed (also by computer): |T| ≥ 1.98·|J|/2, |hull| ≤ 2.19|
 ### Proposition 3.1: correct (F4)
 - *Scales:* the scale 2^l for 𝒮_i is s_{i+l} for Λ′; the spectrum of f lies in 𝒮_i(t_i/t_max).
 - *Good levels:* #good ≥ αn′−(j_*+w)−J′n′/(w+1) ≥ αn′/4.
-- *Transfer:* |ξ−λ_iζ| ≤ L=κϱ_**/4 gives dist(ξ,C) ≥ (3/4)κϱ ≥ κ₀ϱ for ϱ ≥ ϱ_**.
-- *Holes of X₁:* dist(x̃,t_i^{−1}X₁) ≥ r₁−2r_*=r_* on U_i. Porosity is used at t₀,…,t_{n′−1} only.
+- *Transfer:* |ξ−λ_iζ| ≤ L=κϱ_\*\*/4 gives dist(ξ,C) ≥ (3/4)κϱ ≥ κ₀ϱ for ϱ ≥ ϱ_\*\*.
+- *Holes of X₁:* dist(x̃,t_i^{−1}X₁) ≥ r₁−2r_\*=r_\* on U_i. Porosity is used at t₀,…,t_{n′−1} only.
 - *Iteration:* W_{n′}=1 and W₀ ≤ e^{−c′αn′/2} on M𝒵. M_{i+1} has the larger multiplier e^{c′η²} and the smaller weight. The errors per level are c′·O(C₃₅ε²) from (3.1) and c′·O(L^{−2}) from the commutator; the total gain is c′αn′/2. At a level that is not good for a frequency nothing is gained and only these errors are lost. Since both carry the factor c′, the choice of ε and L from α alone makes the sum of all errors at most half of the total gain. So 2β₀=c′α/(4 log 2).
 
 ## 4. Dependence of the constants (no circle)
-Γ → R₀,c_χ → 𝒢,N(·),c₀,ν₀,(L₁,c₁₁) → C₁₈,γ₀ → [κ₀] c₂₅,C_γ,c₂₇,D_*,N₅,q₁ → ν₁ → δ → [r_*] C₃₁,C₃₃,c₃₂,c₃₄ → J,C₃₈,c₃₉,C₃₅,J′ → [α] ε → ϱ_**,L → w,R → A → c′ → K₀,β₀.
+Γ → R₀,c_χ → 𝒢,N(·),c₀,ν₀,(L₁,c₁₁) → C₁₈,γ₀ → [κ₀] c₂₅,C_γ,c₂₇,D_\*,N₅,q₁ → ν₁ → δ → [r_\*] C₃₁,C₃₃,c₃₂,c₃₄ → J,C₃₈,c₃₉,C₃₅,J′ → [α] ε → ϱ_\*\*,L → w,R → A → c′ → K₀,β₀.
 In Section 4: κ₂,α → κ(κ₂,Γ), r₁=ν₀/2, C₅₁,C₅₂,C₅₄ → β₀ → β_II → ρ₀. C₅₀ depends on Γ only; K₀ enters only through n ≥ n₀ (F1).
 
 ## 5. Interface with Section 4
@@ -111,7 +111,7 @@ In Section 4: κ₂,α → κ(κ₂,Γ), r₁=ν₀/2, C₅₁,C₅₂,C₅₄ �
 Let τ=δr/4 be the kernel radius that may be spent, H=ν₁ϱ.
 1. The step of [BF] with a Chebyshev polynomial of degree n_T needs 2n_T/r ≤ c₁₁H/8, so n_T≈c₂₅rν₁ϱ. Its gain is ≈n_Tδ^{1/2}, its loss ≈δrℓ with ℓ=C₁₈(Hϱ)^{1/2}. The gain wins iff δ ≤ c·H/ϱ. So δ=c₂₇²ν₁, where c₂₇ depends only on c₁₁, γ₀, C₁₈ (and absolute constants).
 2. The multiplier must be ≤2^{−5n_T} on the part of the spectrum outside 𝒮_rem. The demand per unit of type is 5n_T/(τϱ)≈20c₂₅/c₂₇²=:Q, **independent of ν₁, r, ϱ**.
-3. The localisation to |ξ−ξ₀| ≤ D_*ϱ costs type ≈τ with D_*=D_*(Q). So the number N₅ of circles that have to be treated depends on Q only.
+3. The localisation to |ξ−ξ₀| ≤ D_\*ϱ costs type ≈τ with D_\*=D_\*(Q). So the number N₅ of circles that have to be treated depends on Q only.
 4. For one circle at distance ≥κ₀ϱ, F_C has kernel radius q₁/ϱ and is ≤16ν₁/κ₀ on C^{(2H)}. Its decay per unit of type is log₂(κ₀/16ν₁)/q₁→∞ as ν₁→0 (a circle is a polar set). So N₅Qq₁ ≤ c·log(1/ν₁) is achieved by the last choice, ν₁.
 
 The argument would fail if γ₀ or C₁₈ depended on H/ϱ. Lemma 1.3 excludes this: a line stays H-close to a circle of radius r<ϱ only for a length ≤C(rH)^{1/2} ≤ C(ϱH)^{1/2}. It then crosses {H ≤ g_C ≤ 8H} along a comparable length, and there (G2) forbids that it follows another circle.
@@ -121,7 +121,7 @@ Let G be a finite abelian group with unitary Fourier transform F, let D=D₀⊔D
 
 **Claim.** There is q<1, depending only on G,D,E, such that ‖1_{E^k}F_kf‖² ≤ Σ_ξ q^{N₁(ξ)}|f(ξ)|² for all k and all f supported in D^k. So on {N₁ ≥ αk} the norm is ≤q^{αk/2}.
 
-*Proof.* Let T=1_EF1_D. For u supported in D, ‖Tu‖²=‖u‖²−‖1_{E^c}Fu‖². By (U) the kernel of u↦1_{E^c}Fu lies in the kernel of u↦1_{D₁}u; so ‖1_{D₁}u‖ ≤ A‖1_{E^c}Fu‖ with some A ≥ 1. Hence 0 ≤ T*T ≤ Q:=1_{D₀}+(1−A^{−2})1_{D₁}, and (T*T)^{⊗k} ≤ Q^{⊗k}. ∎
+*Proof.* Let T=1_EF1_D. For u supported in D, ‖Tu‖²=‖u‖²−‖1_{E^c}Fu‖². By (U) the kernel of u↦1_{E^c}Fu lies in the kernel of u↦1_{D₁}u; so ‖1_{D₁}u‖ ≤ A‖1_{E^c}Fu‖ with some A ≥ 1. Hence 0 ≤ T\*T ≤ Q:=1_{D₀}+(1−A^{−2})1_{D₁}, and (T\*T)^{⊗k} ≤ Q^{⊗k}. ∎
 
 This is Proposition 3.1 with W=q^{N₁}: the good scales depend on the point, the other scales lose nothing, and there is no union over patterns. (U) is what Lemmas 2.4-2.6 supply, up to ε. In R² the product structure is lost, and the price is the commutator of 6.3.
 

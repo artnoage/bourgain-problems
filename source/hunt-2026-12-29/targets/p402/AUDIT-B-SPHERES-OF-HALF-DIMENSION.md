@@ -134,7 +134,7 @@ By (2.6) and part (iv) of He, arXiv:1611.09639v2, Lemma 30, N(𝖠+t₁𝖠+⋯+
 
 **B. (4.3) directly from (0.1), without Lemmas 1 and 2 of the object.** This is the new input of Sections 4 and 5.3. Let y=J(x−v₀), 1/R ≤ |y| ≤ R, E₁ affine, dim E₁ ≤ p−1=m, e∈E₁, |y−e| ≤ r ≤ 1/(2R). Put x̃=v₀+J(e). As |J(y)−J(e)|=|y−e|/(|y||e|), we get |x−x̃| ≤ 2R²r. The point x̃ lies in v₀+J(E₁), that is, in a round sphere or plane of dimension ≤ m. By (0.1) the μ-measure of these x is ≤ Cr^α for every α<α_m(Γ), in particular for α=β=α₀/9, uniformly in v₀ and E₁. The same holds with q_{a_k}. ∎
 
-**C. The branch ∗ (§5.1, item 4).** Let x be a value of X with d(x^TV,V′)>ϑ_{j+1} and T=P_{V′^⊥}x^T|_V. Since x is conformal, ‖T‖=‖x‖d(x^TV,V′) ≥ C₀^{-1}ϑ_{j+1}. Let 𝗇∈V be a unit singular vector of T for ‖T‖. If ξ,ξ₁∈V^{(w_j)} and x^Tξ,x^Tξ₁∈E^{(w_j)}, then v=P_Vξ and v₁=P_Vξ₁ satisfy ‖T‖|⟨v−v₁,𝗇⟩| ≤ |T(v−v₁)| ≤ Cw_j. So all these ξ lie within Cϱ^{a/2} of the affine (p−1)-plane v₁+(V∩𝗇^⊥). ∎
+**C. The branch ∗ (§5.1, item 4).** Let x be a value of X with d(x^TV,V′)>ϑ_{j+1} and T=P_{V′^⊥}x^T|\_V. Since x is conformal, ‖T‖=‖x‖d(x^TV,V′) ≥ C₀^{-1}ϑ_{j+1}. Let 𝗇∈V be a unit singular vector of T for ‖T‖. If ξ,ξ₁∈V^{(w_j)} and x^Tξ,x^Tξ₁∈E^{(w_j)}, then v=P_Vξ and v₁=P_Vξ₁ satisfy ‖T‖|⟨v−v₁,𝗇⟩| ≤ |T(v−v₁)| ≤ Cw_j. So all these ξ lie within Cϱ^{a/2} of the affine (p−1)-plane v₁+(V∩𝗇^⊥). ∎
 
 ## 10. Attempts to break the theorem
 

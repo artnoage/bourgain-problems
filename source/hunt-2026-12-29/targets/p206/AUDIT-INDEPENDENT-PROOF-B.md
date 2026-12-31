@@ -206,7 +206,7 @@ and R_r of (1.3) equals W_r+O(h|A_ι||A_ι'|). The oscillating part is as large 
 
 So the correction exists and is unique exactly when Θ ≠ 0 and sin ω_j ≠ 0 for all j ≠ 0, and (1.4) is the quantitative form of this. Waves use the rare resonant directions (probability about h). Corrections use the typical non-resonant ones, which is why good directions are abundant.
 
-*Energy.* 2Σ_ι|A_ι(p)|² = Σ_Fχ̃_F(p)²·δ·(mean of n_1 independent variables with expectation 𝓔[Ω_O](p_F), each at most B/h), up to δ⁵. The variance of the mean is ≤ B/(n_1h) ≤ Bδ^{0.05}. The accuracy needed is δ^{0.02}, because the gain per step is δ^{0.01}. Since 2·0.02 < 0.05, the failure probability beats the number of faces. With (6.1) and (6.2),
+*Energy.* 2Σ_ι|A_ι(p)|² = Σ_Fχ̃_F(p)²·δ·(mean of n_1 independent variables with expectation 𝓔\[Ω_O](p_F), each at most B/h), up to δ⁵. The variance of the mean is ≤ B/(n_1h) ≤ Bδ^{0.05}. The accuracy needed is δ^{0.02}, because the gain per step is δ^{0.01}. Since 2·0.02 < 0.05, the failure probability beats the number of faces. With (6.1) and (6.2),
 
   1−|f^+|² = δ^{1.01}Γ+g_3−δ𝓔[Ω_O]+O(δ^{1.018}) = δ^{1.01}Γ+O(δ^{1.018}).
 

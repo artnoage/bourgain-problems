@@ -68,11 +68,11 @@ The pointer "compare [MMO22, Section 4]" (l. 2084) leads to "Recurrence of horoc
 **(b) Lemma 5.3.** Yes: γ₀=c₁/(32L₁) does not depend on H/ϱ. The decisive points are |J|≤2(2C₁Hr)^{1/2}≤ℓ/4 for every radius r<ϱ; that all spheres that count at one point have radius at least r₁≥2C₁H, so there are at most N_Γ(1); and 4/√258=0.2490<1/4. A second proof is in 5(B).
 
 **(c) Sections 6 and 7.**
-- *Order of the constants:* N_Γ(·) → C₁,L₂ → L₁,c₁ → C₂,γ₀ → c₃,C₃,c₄ → D_*,N_*,q → μ → δ → C₄,C₅,c₅,c₆ → k_*,C₆,c₇,C₇ → ε → l₀,L → l₁,R,K₀,K₁ → c_*,β₀. No arrow points backwards. D_* does not depend on μ, because 10N/s≤80c₃ϱ/c₄². C₇ does not depend on ε and R, because the bounds (6.21) do not.
-- *Multipliers.* |F_S|≤1, F_S(ξ₀)=1, F_S is even about ξ₀, so F_S^p=1−O(1/ϱ) on B(ξ₀,2) although p~ϱ, and |F_S|≤16μ/κ₀ on S^{(2H)}. The kernel of the product has radius N_*pq/ϱ≤δr/8 by (6.8). For spheres of dimension less than d−1 the zero set of g is larger than S. This only makes m smaller away from Y*, which is harmless.
+- *Order of the constants:* N_Γ(·) → C₁,L₂ → L₁,c₁ → C₂,γ₀ → c₃,C₃,c₄ → D_\*,N_\*,q → μ → δ → C₄,C₅,c₅,c₆ → k_\*,C₆,c₇,C₇ → ε → l₀,L → l₁,R,K₀,K₁ → c_\*,β₀. No arrow points backwards. D_\* does not depend on μ, because 10N/s≤80c₃ϱ/c₄². C₇ does not depend on ε and R, because the bounds (6.21) do not.
+- *Multipliers.* |F_S|≤1, F_S(ξ₀)=1, F_S is even about ξ₀, so F_S^p=1−O(1/ϱ) on B(ξ₀,2) although p~ϱ, and |F_S|≤16μ/κ₀ on S^{(2H)}. The kernel of the product has radius N_\*pq/ϱ≤δr/8 by (6.8). For spheres of dimension less than d−1 the zero set of g is larger than S. This only makes m smaller away from Y\*, which is harmless.
 - *Enlargement of balls.* The slab has width at most 5δr, the spectrum of 𝔞v misses Ω, and Lemma 5.3 is applied to λ^{-1}I, H/λ, ϱ/λ within its hypotheses. Cost: 5C₃δrℓ≤(1/8)c₂c₃√δ rH. Gain: c₂c₃√δ rH−1. Localisation error: 4^N2^{−5N}.
 - *Chain and sum over frequencies.* The smallest scale belongs to the largest ball, so e^{−c₅ϱ_j} beats e^{C₄(ϱ₁+…+ϱ_{j−1})}. The scales may depend on ξ₀, since only k_*, K₁, ε and the symbol bounds enter Lemma 6.7.
-- *Iteration.* Each ζ∈Z has at least αn̄/4 good levels. On supp η_i the non-sphericity of the point itself survives with κ₀=κ/4. One step is an identity plus one commutator of size L^{-1}; gain and loss are both proportional to c_*, so c_* can be chosen last. Only the good scales of the point are used.
+- *Iteration.* Each ζ∈Z has at least αn̄/4 good levels. On supp η_i the non-sphericity of the point itself survives with κ₀=κ/4. One step is an identity plus one commutator of size L^{-1}; gain and loss are both proportional to c_\*, so c_\* can be chosen last. Only the good scales of the point are used.
 
 **(d) Section 8.** The conformal change of variables gives a cut-off that satisfies (8.2), and ς is absorbed by ρ>ρ₀. In Proposition 8.2(i) one has Tb²≤4 and the scales 2^{−i}, j+C₁₀≤i≤j₁. In (ii) one has Ta²≤4 and the scales 2^{i+C₁₀}b up to 2^{−j₀}. All hypotheses of Proposition 7.1 hold: t_minM≥K₀ for small h, Z⊂B(0,3/(2c_Γ)), dist(ζ,Λ′)≤s₀, the number of non-spherical scales with α/2, and porosity with ν₀/2 (from C₁₀ in (i), from 2^{C₉}>2/ν₀ in (ii)). Lemma 8.3 is correct for spheres of every dimension: a sphere of radius less than s near y has an image of radius less than 2^{C₁₁}s, so it does not count at that scale. The adjoint argument gives the other two operators. β₁ does not depend on ρ₀, as Section 10 needs.
 
@@ -108,7 +108,7 @@ Both sums are geometric; one is dominated by the largest radius and one by the s
 
 The amplifier gains c₂N√δ~c₂c₃c₄μ^{3/2}ρ. Theorem B costs 5C₃δρ·C₂μ^{1/2}=5C₃C₂c₄²μ^{3/2}ρ. The powers of μ agree, and c₄ decides. If the holes came only at distances μ^θϱ with θ<½, one would need δ~μ^{2−2θ}; then the removal of the spheres would require Θ≥cμ^{2θ−1}, a power of 1/μ, and the proof would fail. So the exponent ½ in Lemma 5.3 is exactly what is needed.
 
-**(D) Lemma 7.4 by differentiation.** Let g_τ=e^{c_*τη²}(D)g and φ(τ)=‖g_τ‖²_{ω⁺}, 0≤τ≤1. As η is real, φ′(τ)=2c_*Re⟨η(D)g_τ,η(D)(ω⁺g_τ)⟩. By Lemma 6.2(c) and (a) this is at most Cc_*(‖η(D)g‖_ω²+L^{−2}‖g‖_ω²). Moreover φ(0)≤‖g‖_ω²−c₈‖1_{𝒰_i}g‖_ω². With (7.7) for ‖η(D)g‖_ω² we get (7.10). The function G of the paper is not needed.
+**(D) Lemma 7.4 by differentiation.** Let g_τ=e^{c_\*τη²}(D)g and φ(τ)=‖g_τ‖²_{ω⁺}, 0≤τ≤1. As η is real, φ′(τ)=2c_\*Re⟨η(D)g_τ,η(D)(ω⁺g_τ)⟩. By Lemma 6.2(c) and (a) this is at most Cc_\*(‖η(D)g‖\_ω²+L^{−2}‖g‖\_ω²). Moreover φ(0)≤‖g‖\_ω²−c₈‖1_{𝒰_i}g‖_ω². With (7.7) for ‖η(D)g‖_ω² we get (7.10). The function G of the paper is not needed.
 
 ## 6. Attempts to break the theorem
 

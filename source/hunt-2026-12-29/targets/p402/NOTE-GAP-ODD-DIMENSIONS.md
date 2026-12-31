@@ -69,7 +69,7 @@ By [C, Lemma 1] with j=p−1 this holds with β=α₀/9 if α_{p−1}(Γ) ≥ α
 
 **Lemma 3 (directions).** *Let c₁>0; x,y,… are points of B₀, U,U′ ∈ Gr(p,d), and ϵ is small.*
  (a) *If x≠y, then L=F(y,U)+R𝐯(x) has dimension p+2, dir(L,y)=U, dir(L,x)=R_{x−y}U. If γ≠1, x≠q_γ and dir(L,x) is defined, then dir(γ̃L,γx)=O_γR_{x−q_γ}dir(L,x).*
- (b) *Let 𝐯(x) ∈ L, 𝐯(x′) ∈ L′, L,L′ ∈ Gr(p+2,d+2), and let the norms of 𝔅(𝐯(x),·)|_L, 𝔅(𝐯(x′),·)|_{L′} be ≥ c₁. Then d(dir(L,x),dir(L′,x′)) ≤ C(d(L,L′)+|x−x′|).*
+ (b) *Let 𝐯(x) ∈ L, 𝐯(x′) ∈ L′, L,L′ ∈ Gr(p+2,d+2), and let the norms of 𝔅(𝐯(x),·)|\_L, 𝔅(𝐯(x′),·)|_{L′} be ≥ c₁. Then d(dir(L,x),dir(L′,x′)) ≤ C(d(L,L′)+|x−x′|).*
  (c) *Let |x−y| ≥ c₁, x,y ∈ L^{[ϵ]}, L ∈ Gr(p+2,d+2). Then d(L,F(y,U)+R𝐯(x)) ≤ Cϵ for some U.*
  (d) *Let |x−q|,|y−q| ≥ c₁, x,y ∈ L^{[ϵ]}, 𝐯(q) ∈ L ∈ Gr(p+2,d+2), U=dir(L,q). Then dist(J(x−q)−J(y−q),U) ≤ Cϵ.*
  (e) *Let |x−y|,|x−y′| ≥ c₁. Then d(F(y,U)+R𝐯(x),F(y′,U′)+R𝐯(x)) ≤ C(|y−y′|+d(U,U′)).*
@@ -110,7 +110,7 @@ In [D3, §3] d=3 and (p₁,p₂)=(1,2). Conditions of the form (2.3) are inherit
  (i) *If |Hu| ≥ ρ₀|u| for all u, ϱ ≤ ρ₀ ≤ 1, then |I(H)| ≤ C(ϱρ₀)^{-d/2}Q(ν)^{1/2}Q(P)^{1/2}.*
  (ii) *Let V ∈ Gr(p₁,d), W ∈ Gr(p₂,d), ϱ ≤ w ≤ 1, supp ν ⊂ V^{(w)}, supp P ⊂ W^{(w)}, σ=‖P_VHP_W‖>0. Then |I(H)| ≤ Cϱ^{-d}w^{d/2}(ϱ/σ)^{1/2}Q(ν)^{1/2}Q(P)^{1/2}.*
 
-*Proof.* (i) is [D3, Lemma 9(i)] with the same proof, with N>d in the place of N>3 and CR^d in the place of CR³ in [D3, (3.1)]; in [C, (4.1)] it is stated for every d. (ii) As in [D3, Lemma 9(ii)], I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu with functions F_ν,F_P that live near the supports and satisfy ‖F_ν‖₂² ≤ Cϱ^{-d}Q(ν), ‖F_P‖₂² ≤ Cϱ^{-d}Q(P). Write ζ=ζ₁+ζ₂ ∈ V⊕V^⊥, u=u₁+u₂ ∈ W⊕W^⊥, |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. By the singular value decomposition of P_VHP_W: W→V there are orthonormal coordinates ζ₁=(s,s′), u₁=(t,t′), s,t ∈ R, in which ⟨ζ₁,P_VHP_Wu₁⟩=σst+ψ(s′,t′). For fixed s′,t′ the kernel e^{iMσst} on bounded sets has norm ≤ C(ϱ/σ)^{1/2} by Plancherel's theorem. With the Cauchy–Schwarz inequality in s′,t′ the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. The variables ζ₂ and u₂ vary in sets of volume ≤ Cw^{d−p₁} and ≤ Cw^{d−p₂}; since (d−p₁)+(d−p₂)=d, the Cauchy–Schwarz inequality gives the claim. ∎
+*Proof.* (i) is [D3, Lemma 9(i)] with the same proof, with N>d in the place of N>3 and CR^d in the place of CR³ in [D3, (3.1)]; in [C, (4.1)] it is stated for every d. (ii) As in [D3, Lemma 9(ii)], I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu with functions F_ν,F_P that live near the supports and satisfy ‖F_ν‖₂² ≤ Cϱ^{-d}Q(ν), ‖F_P‖₂² ≤ Cϱ^{-d}Q(P). Write ζ=ζ₁+ζ₂ ∈ V⊕V^⊥, u=u₁+u₂ ∈ W⊕W^⊥, |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. By the singular value decomposition of P_VHP_W: W→V there are orthonormal coordinates ζ₁=(s,s′), u₁=(t,t′), s,t ∈ R, in which ⟨ζ₁,P_VHP_Wu₁⟩=σst+ψ(s′,t′). For fixed s′,t′ the kernel e^{iMσst} on bounded sets has norm ≤ C(ϱ/σ)^{1/2} by Plancherel's theorem. With the Cauchy–Schwarz inequality in s′,t′ the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖\_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. The variables ζ₂ and u₂ vary in sets of volume ≤ Cw^{d−p₁} and ≤ Cw^{d−p₂}; since (d−p₁)+(d−p₂)=d, the Cauchy–Schwarz inequality gives the claim. ∎
 
 **Proposition 6 (no heavy plane on one side).** *Let η,κ ∈ (0,1), ε ∈ (0,½]. There are k₂,ε₅,ε₆, depending only on d,η,κ,ε, such that for k ≥ k₂ and M ≥ M₀(C₀,k): if (2.2), (2.3) hold and if ν(E^{(ϱ^{1−ε})})<ϱ^ε for every affine p₁-plane E or P(E^{(ϱ^{1−ε})})<ϱ^ε for every affine p₂-plane E, then 𝒥(ν;X₁,…,X_k;P) ≤ M^{-ε₆}.*
 
@@ -132,7 +132,7 @@ as there. The rest is the same word for word, *because dim V+dim W=d is all that
 *Then 𝒥(ν₀;X₁,…,X_k;P₀) ≤ M^{-ε₆}+(M^{4ω}π)^{β′}.*
 
 *Proof.* The proof of [D3, Proposition 12] holds with the following replacements: Propositions 7, 10, 11 there by (2.1) and Propositions 6, 7 here; "affine line" and Gr(1,3) for ν by "affine p₁-plane" and Gr(p₁,d); "affine plane" and Gr(2,3) for P by "affine p₂-plane" and Gr(p₂,d); a₀=ε̂/20 by a₀=ε̂/(4(d+2)); "for p=1,2" in the choice of the constants by "for l=p₁ and l=p₂" (so k₁ is the larger and ε₅^{(1)} the smaller one of the constants of (2.1)(a) with ε=a₀); in Step 1 the letter p there means p₁, in Step 2 it means p₂; Gr(p,3) becomes Gr(p₁,d) or Gr(p₂,d). We go through the places where dimensions enter.
-- *Step 0.* The sets D_i are neighbourhoods of affine p₁-planes, the sets D′_{i′} of affine p₂-planes; the rests R,R′ are treated by the first and by the second alternative of Proposition 6. The convolutions ν_i∗ν̌_i, P_{i′}∗P̌_{i′} are supported near *linear* subspaces V_i ∈ Gr(p₁,d), W_{i′} ∈ Gr(p₂,d).
+- *Step 0.* The sets D_i are neighbourhoods of affine p₁-planes, the sets D′\_{i′} of affine p₂-planes; the rests R,R′ are treated by the first and by the second alternative of Proposition 6. The convolutions ν_i∗ν̌_i, P_{i′}∗P̌_{i′} are supported near *linear* subspaces V_i ∈ Gr(p₁,d), W_{i′} ∈ Gr(p₂,d).
 - *Step 1.* The condition (3.9) there is: supp ν ⊂ V^{(w_j)} and ν(E^{(ρ)}) ≤ CM^{ε₈+ε₅}ρ^η for all affine (p₁−1)-planes E. It passes to the children, because a conformal matrix maps affine planes to affine planes of the same dimension and changes distances by bounded factors. By (2.1)(a) with l=p₁, ε=a₀ every vertex of level k₁ is a leaf.
 - *The set ∗ in the recursion.* Let E=ξ₀+V′ be an affine p₁-plane and x a value of X with d(x^TV,V′)>ϑ_{j+1}. Let α ∈ x^TV be a unit vector for which |P_{V′^⊥}α| is maximal; this maximum is d(x^TV,V′). By the singular value decomposition |P_{V′^⊥}w| ≥ d(x^TV,V′)|⟨w,α⟩| for all w ∈ x^TV. So the v ∈ V with |P_{V′^⊥}x^T(v−v₁)| ≤ Cw_j satisfy |⟨x^T(v−v₁),α⟩| ≤ Cw_j/ϑ_{j+1}, and they lie in the Cϱ^{a/2}-neighbourhood of an affine (p₁−1)-plane. Its measure is ≤ Cϱ^{aη/4} as there.
 - *Step 2* is the same with p₂ (the words "on affine lines" become "on affine (p₂−1)-planes"), and in *Step 3* Proposition 7 is used. The last estimate ‖P_{V_i}X₁⋯X_kP_{W_{i′}}‖ ≤ Cϱ^{1−3ε̂/4}+Cϑ_{k₁} ≤ ϱ^{1−ε̂} holds, as ϑ_{k₁} ≤ ϱ^{1−a₀}. ∎
@@ -194,7 +194,7 @@ A class is called *negligible* if it has a bit χ_{i,b}=1, or bits π_{i,b_{m+1}
 
 the supremum over all Borel functions with |α_𝐦| ≤ 1_{Y(𝐦)}, |β_𝐦| ≤ 1_{X(𝐦)}; 𝐦 runs through all words of length i₂−i₁ ≥ 2K+2. As there, 𝒮(𝒬;i₁,i₂) ≤ C|𝒬|.
 
-**Proposition 11 (main estimate).** *There is ε*>0, depending only on d and β, such that for every class 𝒬 and all T ≥ T₀(Γ,β) there are 0 ≤ i₁ ≤ N₀+K, i₁<i₂ ≤ 2N₀−1, i₂−i₁ ≥ N₀−2K, with 𝒮(𝒬;i₁,i₂) ≤ T^{-ε*}.*
+**Proposition 11 (main estimate).** *There is ε\*>0, depending only on d and β, such that for every class 𝒬 and all T ≥ T₀(Γ,β) there are 0 ≤ i₁ ≤ N₀+K, i₁<i₂ ≤ 2N₀−1, i₂−i₁ ≥ N₀−2K, with 𝒮(𝒬;i₁,i₂) ≤ T^{-ε\*}.*
 
 *Proof, up to Propositions 14 and 15 below.* The distinction of cases is that of [D3, Proposition 16]. If 𝒬 is negligible, take i₁=0, i₂=N₀ and use 𝒮 ≤ C|𝒬| and Lemma 10. Let 𝒬 be not negligible.
 *Case 1: π_{i,b₁}=1 for all 0 ≤ i ≤ N₀.* Take (i₁,i₂)=(0,N₀−⌈2b₁K⌉) and use Proposition 15 with w=ϱ^{b₁}.
@@ -262,9 +262,9 @@ Suppose that |y−y′| ≥ ϱ^{c₅}. Let z=J(x_i−y), z₂=J(y′−y), ê=(z
 
 Let g=d(N,N₂). *(a) g ≥ ϱ^{1−c₃}.* By Lemma 4(i) there is G ∈ 𝔤(N,N₂), dim G ≤ 1, with dist(ê,G) ≤ 2ϵ/g ≤ Cϱ^{c₃−4ε̂}. So z−z₂ has distance ≤ Cϱ^{c₃−4ε̂−c₅} from G, and by (4.9) x_i ∈ L_G^{[Cϱ^{c₃−4ε̂−c₅}]} with L_G=F(y,G)+R𝐯(y′), dim L_G ≤ 3 ≤ p+1. *(b) g<ϱ^{1−c₃}.* As 4ε̂<c₃, Lemma 4(ii) gives |P_{N^⊥}ê| ≤ 2ϱ^{1−c₃} or |P_Nê| ≤ 2ϱ^{1−c₃}. So z−z₂ has distance ≤ Cϱ^{1−c₃−c₅} from N or from N^⊥, and by (4.9), since ε″>c₃+c₅,
 
- x_i ∈ L_*^{[ϱ^{1−ε″}]}, L_*=F(y,N)+R𝐯(y′) ∈ Gr(p+2,d+2), or x_i ∈ Σ_*^{[ϱ^{1−ε″}]}, Σ_*=F(y,N^⊥)+R𝐯(y′) ∈ Gr(p+3,d+2).
+ x_i ∈ L_\*^{[ϱ^{1−ε″}]}, L_\*=F(y,N)+R𝐯(y′) ∈ Gr(p+2,d+2), or x_i ∈ Σ_\*^{[ϱ^{1−ε″}]}, Σ_\*=F(y,N^⊥)+R𝐯(y′) ∈ Gr(p+3,d+2).
 
-The at most four spaces L_G and the spaces L_*,Σ_* depend only on l̂,l̂′, and 𝐯(y) ∈ L_*, F(y,N^⊥) ⊂ Σ_*. By (1.1) μ(L_G^{[Cϱ^{c₃−4ε̂−c₅}]}) ≤ Cϱ^{ε′β/20} ≤ h₂. If (l̂,R̂) ∈ 𝓞_i^0 and x_i ∈ L_*^{[ϱ^{1−ε″}]}, then the mass of this set is <h₂, by the definition of the tangent type; the same holds for Σ_*. So by (4.6), for fixed l̂,l̂′ with |y−y′| ≥ ϱ^{c₅},
+The at most four spaces L_G and the spaces L_\*,Σ_\* depend only on l̂,l̂′, and 𝐯(y) ∈ L_\*, F(y,N^⊥) ⊂ Σ_\*. By (1.1) μ(L_G^{[Cϱ^{c₃−4ε̂−c₅}]}) ≤ Cϱ^{ε′β/20} ≤ h₂. If (l̂,R̂) ∈ 𝓞_i^0 and x_i ∈ L_\*^{[ϱ^{1−ε″}]}, then the mass of this set is <h₂, by the definition of the tangent type; the same holds for Σ_\*. So by (4.6), for fixed l̂,l̂′ with |y−y′| ≥ ϱ^{c₅},
 
  𝗆₂{R̂: (l̂,R̂),(l̂′,R̂) ∈ 𝓞_i^0} ≤ CM^{2ω}h₂.
 
@@ -326,7 +326,7 @@ we have C^{-1} ≤ ‖X_h‖ ≤ C, for fixed A the matrices X₁,…,X_k are in
 
 (5.3) λ_𝐦O_𝐦=σ_A(X₁⋯X_kO_{a_k}+O(τ)), |p_𝐦−p_{a₀}|,|q_𝐦−q_{a_k}| ≤ Cτ.
 
-Let ξ=J(y′−p_{a₀}) for y′ ∈ Y_A and 𝗎=t_AO_{a_k}J(x−q_{a_k}) for x ∈ X_A, let P_A be the law of ξ under μ|_{Y_A}/μ(Y_A), ν_A the law of 𝗎 under μ|_{X_A}/μ(X_A), P_A⁰=P_A∗P̌_A, ν_A⁰=ν_A∗ν̌_A and 𝒥_A=𝒥(P_A⁰;X₁,…,X_k;ν_A⁰). Two applications of the Cauchy–Schwarz inequality, where the resulting integrals are ≥ 0 so that the average can be extended to all (b_h) ∈ ∏𝓑_h, give as in [D3, (6.5)]
+Let ξ=J(y′−p_{a₀}) for y′ ∈ Y_A and 𝗎=t_AO_{a_k}J(x−q_{a_k}) for x ∈ X_A, let P_A be the law of ξ under μ|\_{Y_A}/μ(Y_A), ν_A the law of 𝗎 under μ|_{X_A}/μ(X_A), P_A⁰=P_A∗P̌_A, ν_A⁰=ν_A∗ν̌_A and 𝒥_A=𝒥(P_A⁰;X₁,…,X_k;ν_A⁰). Two applications of the Cauchy–Schwarz inequality, where the resulting integrals are ≥ 0 so that the average can be extended to all (b_h) ∈ ∏𝓑_h, give as in [D3, (6.5)]
 
 (5.4) 𝒮(𝒬;u,v) ≤ CMτ+CΣ_Ar^{|A|δ}μ(Y_A)μ(X_A)𝒥_A^{1/4}.
 
@@ -432,11 +432,11 @@ and b_h ∈ 𝓑_h(𝐋). In the same way (6.5) with i=j_k, i′=i₂, 𝐠=a_k 
 
 (6.8) |P_{𝖵₀}𝖷v−X̂₁⋯X̂_kv| ≤ Cε₁²|v| *for v ∈ 𝖵_k*, ‖P_{𝖵₀^⊥}𝖷P_{𝖵_k}‖ ≤ Cε₁, ‖P_{𝖵₀}𝖷P_{𝖵_k^⊥}‖ ≤ Cε₁.
 
-*Proof.* Let X_h=‖X_h‖O_h. For v ∈ 𝖵_h we have |P_{𝖵_{h−1}^⊥}O_hv| ≤ ε₁|v|, so (1−ε₁²)|v|² ≤ |P_{𝖵_{h−1}}O_hv|² ≤ |v|². Let P_{𝖵_{h−1}}O_h|_{𝖵_h}=Ô_hS_h be the polar decomposition, Ô_h: 𝖵_h→𝖵_{h−1} an isometry; then 1−ε₁² ≤ S_h² ≤ 1, so ‖S_h−1‖ ≤ ε₁². Put X̂_h=‖X_h‖Ô_h. Then for v ∈ 𝖵_h
+*Proof.* Let X_h=‖X_h‖O_h. For v ∈ 𝖵_h we have |P_{𝖵_{h−1}^⊥}O_hv| ≤ ε₁|v|, so (1−ε₁²)|v|² ≤ |P_{𝖵_{h−1}}O_hv|² ≤ |v|². Let P_{𝖵_{h−1}}O_h|\_{𝖵_h}=Ô_hS_h be the polar decomposition, Ô_h: 𝖵_h→𝖵_{h−1} an isometry; then 1−ε₁² ≤ S_h² ≤ 1, so ‖S_h−1‖ ≤ ε₁². Put X̂_h=‖X_h‖Ô_h. Then for v ∈ 𝖵_h
 
  X_hv=X̂_hv+ρ′+ρ″, ρ′ ∈ 𝖵_{h−1}, |ρ′| ≤ C₀ε₁²|v|, ρ″ ∈ 𝖵_{h−1}^⊥, |ρ″| ≤ C₀ε₁|v|.
 
-Since O_h is orthogonal and dim 𝖵_h=dim 𝖵_{h−1}, d(O_h𝖵_h^⊥,𝖵_{h−1}^⊥)=d(O_h𝖵_h,𝖵_{h−1}) ≤ ε₁, so ‖P_{𝖵_{h−1}}X_hP_{𝖵_h^⊥}‖ ≤ C₀ε₁. By induction on h=k,k−1,…,1 we get X_h⋯X_kv=X̂_h⋯X̂_kv+ρ′_h+ρ″_h with ρ′_h ∈ 𝖵_{h−1}, |ρ′_h| ≤ Cε₁²|v|, ρ″_h ∈ 𝖵_{h−1}^⊥, |ρ″_h| ≤ Cε₁|v|: the matrix X_{h−1} maps the error ρ″_h ∈ 𝖵_{h−1}^⊥ to a vector whose component in 𝖵_{h−2} is ≤ C₀ε₁·Cε₁|v|. For h=1 this gives the first and the second claim. The third one is the second one for 𝖷^T=X_k^T⋯X₁^T, since d(X_h^T𝖵_{h−1},𝖵_h)=d(𝖵_{h−1},X_h𝖵_h). ∎
+Since O_h is orthogonal and dim 𝖵_h=dim 𝖵_{h−1}, d(O_h𝖵_h^⊥,𝖵_{h−1}^⊥)=d(O_h𝖵_h,𝖵_{h−1}) ≤ ε₁, so ‖P_{𝖵_{h−1}}X_hP_{𝖵_h^⊥}‖ ≤ C₀ε₁. By induction on h=k,k−1,…,1 we get X_h⋯X_kv=X̂_h⋯X̂_kv+ρ′\_h+ρ″\_h with ρ′\_h ∈ 𝖵_{h−1}, |ρ′\_h| ≤ Cε₁²|v|, ρ″\_h ∈ 𝖵_{h−1}^⊥, |ρ″\_h| ≤ Cε₁|v|: the matrix X_{h−1} maps the error ρ″\_h ∈ 𝖵_{h−1}^⊥ to a vector whose component in 𝖵_{h−2} is ≤ C₀ε₁·Cε₁|v|. For h=1 this gives the first and the second claim. The third one is the second one for 𝖷^T=X_k^T⋯X₁^T, since d(X_h^T𝖵_{h−1},𝖵_h)=d(𝖵_{h−1},X_h𝖵_h). ∎
 
 We fix A and 𝐋 with d(𝖵_k,O_{a_k}𝖴) ≤ C₇w₁ and consider the part of (3.4) that belongs to α_{𝐦,(L₀,…,L_k)} and β_{𝐦,L_{k+1}}. By Lemma 16 only the 𝐦 with b_h ∈ 𝓑_h(𝐋) for all h contribute. Let ξ(y′)=J(y′−p_{a₀}) for y′ ∈ D₁ and 𝗎(x)=O_{a_k}J(x−q_{a_k}) for x ∈ D₂; these vectors are bounded. By Lemma 3(d), used for the spaces F(p_{a₀},𝖵₀)+R𝐯(ŷ) and F(q_{a_k},𝖴)+R𝐯(x̂), which have distance ≤ Cs from L₀ and L_{k+1},
 
@@ -464,7 +464,7 @@ with functions |α*|,|β*| ≤ 1 that depend on 𝐦. Two applications of the Ca
 
  |∫_D∫_{D₂}…|⁴ ≤ μ(D)²μ(D₂)²∫_{D²}∫_{D₂²}e^{i𝖬t_A⟨s₁(y′)−s₁(y″),X̂₁⋯X̂_k(s₂(x)−s₂(x″))⟩}.
 
-The right side does not depend on α*,β*. Under the uniform distribution on ∏𝓑_h(𝐋) the maps X̂_h are independent, because X̂_h depends only on b_h (and on 𝖵_h,𝖵_{h−1}, which are fixed). We choose orthonormal bases of the spaces 𝖵_h. Then X̂_h ∈ CO(p), ‖X̂_h‖=‖X_h‖ ∈ [C^{-1},C]. Let P_D be the law of s₁ ∈ 𝖵₀=R^p on D under μ|_D/μ(D), and ν the law of t_As₂ ∈ 𝖵_k=R^p on D₂ under μ|_{D₂}/μ(D₂). We get
+The right side does not depend on α\*,β\*. Under the uniform distribution on ∏𝓑_h(𝐋) the maps X̂_h are independent, because X̂_h depends only on b_h (and on 𝖵_h,𝖵_{h−1}, which are fixed). We choose orthonormal bases of the spaces 𝖵_h. Then X̂_h ∈ CO(p), ‖X̂_h‖=‖X_h‖ ∈ [C^{-1},C]. Let P_D be the law of s₁ ∈ 𝖵₀=R^p on D under μ|\_D/μ(D), and ν the law of t_As₂ ∈ 𝖵_k=R^p on D₂ under μ|_{D₂}/μ(D₂). We get
 
 (6.12) 𝖤*|∫_D∫_{D₂}…| ≤ μ(D)μ(D₂)𝒥(P_D∗P̌_D;X̂₁,…,X̂_k;ν∗ν̌)^{1/4},
 

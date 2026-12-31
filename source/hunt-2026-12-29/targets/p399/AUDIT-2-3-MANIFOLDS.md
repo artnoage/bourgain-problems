@@ -81,7 +81,7 @@
 
 **6.3.** Correct. Different pairs (A,B′) use disjoint indices, so the norms multiply. The constant C₄₃ that enters once per window depends only on Γ, not on χ, κ₂ or α.
 
-**Lemma 6.2.** Correct. The delicate case is (γ). Let W₁ be a bad window to the left of W in the same S_k. The y-type must change at its right end, so that end is n−b̂_{l₁} with l₁ ≥ 2, and |W₁| < 2|R′_{l₁}|. The R′_{l₁} are disjoint, lie in [b_k,i] and consist of D- or N-steps. Hence i−b_k ≤ 3(G_k+Λ_k). With explicit constants the proof gives
+**Lemma 6.2.** Correct. The delicate case is (γ). Let W₁ be a bad window to the left of W in the same S_k. The y-type must change at its right end, so that end is n−b̂_{l₁} with l₁ ≥ 2, and |W₁| < 2|R′\_{l₁}|. The R′_{l₁} are disjoint, lie in [b_k,i] and consist of D- or N-steps. Hence i−b_k ≤ 3(G_k+Λ_k). With explicit constants the proof gives
 
   n′ ≤ 37(G+Λ_N) + 12(j₀+αn) + |W₀|,
 

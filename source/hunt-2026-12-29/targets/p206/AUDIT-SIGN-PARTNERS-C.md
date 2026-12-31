@@ -68,12 +68,12 @@ Seriousness: **[1]** the mathematics is affected (there is no such finding); **[
 The last item of Section 9 ("I have not found the following in the literature I read ([BK], [TZ], [E])") is honest, but it rests on three papers. It must not be shortened to "new".
 
 **F9 [3]. 5.4 and "Summary of the choices".** The order is right, but the list is not complete. Missing design objects: ϑ_1, ϑ_2, ϑ_3, λ = √δ_1, λ' = √ε_2 α, n_𝒰, 1_τ, η, η_1. Missing requirements: the bound that φ_0 must satisfy and the lower bounds for N_1. (L_1 > L_0 is not written down either; it is natural, but the proof does not need it.) Add at the end:
-> Design, too: ϑ_1, ϑ_2, ϑ_3, λ, λ', η', n_𝒰, 1_τ, η, η_1, the constants c_0 of 5.6 (7) and 5.7 (6), and the bound ||φ_0||_∞ ≤ α²/(48 n_c² C(P)² |K_n|), which is what (S4) needs. We take L_1 > L_0. N_1 = 3^f is chosen last, with f ≥ e_+, N_1 ≥ 16(L+1), N_1 ≥ N_* (Lemma 2.3 for θ_D, P, R^−_{e_+}, R^0_{e_+}, L), and so large that the corrections in 5.8 (3) and the errors in (a) and (c) are small enough.
+> Design, too: ϑ_1, ϑ_2, ϑ_3, λ, λ', η', n_𝒰, 1_τ, η, η_1, the constants c_0 of 5.6 (7) and 5.7 (6), and the bound ||φ_0||\_∞ ≤ α²/(48 n_c² C(P)² |K_n|), which is what (S4) needs. We take L_1 > L_0. N_1 = 3^f is chosen last, with f ≥ e_+, N_1 ≥ 16(L+1), N_1 ≥ N_\* (Lemma 2.3 for θ_D, P, R^−_{e_+}, R^0_{e_+}, L), and so large that the corrections in 5.8 (3) and the errors in (a) and (c) are small enough.
 
 **F10 [3]. 5.8 (2).** Several (n,k) can go to the same n'. This does no harm, because the estimate is made for each frequency of Q^C separately. Add:
 > By the triangle inequality the H^s-norm of P_{S^D=−1}Q^↓ is at most the sum of (1+|n'|+|k_n|)^s |Q̂^C(n,k,k_n)| over |(n,k)| ≥ N_1/4−L.
 
-**F11 [3]. 5.1, Proposition 5.3, Section 7.** The kink depends on ι, and ι = 1/(400p) is fixed only at the end of Section 7. The argument needs that R_*, C_2 and C_* do not depend on ι. This is true (they come from q_1, n_1, M_1 and from C(3^7)), and "absolute" says it, but the reader should be told: "The constants R_* and C_2 do not depend on ι or on the kink."
+**F11 [3]. 5.1, Proposition 5.3, Section 7.** The kink depends on ι, and ι = 1/(400p) is fixed only at the end of Section 7. The argument needs that R_\*, C_2 and C_\* do not depend on ι. This is true (they come from q_1, n_1, M_1 and from C(3^7)), and "absolute" says it, but the reader should be told: "The constants R_\* and C_2 do not depend on ι or on the kink."
 
 **F12 [3]. Notation.** Many letters have several meanings: n_1 (number of labels in 4.2; a frequency in 5.8), M, q (function; prime), f (function; exponent in N_1 = 3^f; gadget function), b, K (group; number of sheets), C, J, A, B, φ, m, H (function; H^s). In 5.8 this really disturbs. Write, for example, n' = ñ + N·k̃ for the second representation and N_1 = 3^r.
 
@@ -135,7 +135,7 @@ Passive and active variables are used consistently: a^Q, a^H, u, w become passiv
 
 ## 6. Second derivation of the critical step (5.8 (3))
 
-**Claim.** Let R ⊂ Z/P be a progression, 2ν ≤ |R|, L ≥ 0, δ_0 ∈ (0,1]. There are N_* = N_*(P,R,ν,L) and c = c(P,R,ν,L) > 0 such that for P | N_1, N_1 ≥ N_*: if θ ≥ 0 on Z/N_1 has at most ν points with θ < δ_0 in each P-fibre {i+jN_1/P}, and v̂(s) = 0 for all s with s mod P ∈ R and |s|_{N_1} > L, then avg θ|v|² ≥ c δ_0 avg|v|².
+**Claim.** Let R ⊂ Z/P be a progression, 2ν ≤ |R|, L ≥ 0, δ_0 ∈ (0,1]. There are N_\* = N_\*(P,R,ν,L) and c = c(P,R,ν,L) > 0 such that for P | N_1, N_1 ≥ N_\*: if θ ≥ 0 on Z/N_1 has at most ν points with θ < δ_0 in each P-fibre {i+jN_1/P}, and v̂(s) = 0 for all s with s mod P ∈ R and |s|_{N_1} > L, then avg θ|v|² ≥ c δ_0 avg|v|².
 
 This gives 5.8 (3). For continuous θ_D with ν_P(θ_D) ≤ ν there is δ_0 > 0 such that every P-fibre has at most ν points with θ_D < δ_0 (compactness). On a coset t_0+Z/N_1 the point Nt is constant. Restrict to these cosets and integrate.
 
@@ -147,7 +147,7 @@ This gives 5.8 (3). For continuous θ_D with ν_P(θ_D) ≤ ν there is δ_0 > 0
 
 (3) *Upper bound for m.* Let A_i = {j : θ(i_j) < δ_0} and T_0 = avg_i P^{−1}Σ_{j∉A_i}|v(i_j)|². Then T_0 ≤ δ_0^{−1} avg θ|v|². By Cauchy–Schwarz, m(z(i))² ≤ |R|P^{−1}Σ_{j∉A_i}|v(i_j)|². With (2), avg|z|² ≤ 2|R|T_0/κ.
 
-(4) *The values on A_i.* Let σ > 0 be the smallest singular value of all systems (V_j)_{j∈A}, |A| ≤ ν (positive by Lemma 2.1 (i)). Since Σ_{j∈A_i}v(i_j)V_j = Pz(i) − Σ_{j∉A_i}v(i_j)V_j, the average of P^{−1}Σ_{j∈A_i}|v(i_j)|² is at most (2P/σ²)(avg|z|²+|R|T_0).
+(4) *The values on A_i.* Let σ > 0 be the smallest singular value of all systems (V_j)\_{j∈A}, |A| ≤ ν (positive by Lemma 2.1 (i)). Since Σ_{j∈A_i}v(i_j)V_j = Pz(i) − Σ_{j∉A_i}v(i_j)V_j, the average of P^{−1}Σ_{j∈A_i}|v(i_j)|² is at most (2P/σ²)(avg|z|²+|R|T_0).
 
 Together: avg|v|² ≤ (1+(2P|R|/σ²)(1+2/κ)) T_0, which is the claim. ∎
 
@@ -242,7 +242,7 @@ Sections 1–11 were finished first. After that I read the author's list of chan
 > Sums of sup-negligible functions, and products of them with functions bounded uniformly in L_1,…,N_1, are sup-negligible.
 
 **A third proof of the lower bound in 5.8 (3) for powers of 3 (reader A).** I checked it, and it is correct. Let P | N_0 | N_1.
-1. Let v on Z/N_1 satisfy the hypothesis of the claim in Section 6. Its restriction to a coset of (N_1/N_0)Z satisfies the same hypothesis on Z/N_0, because s' ≡ s mod N_0 implies s' ≡ s mod P and |s'|_{N_1} ≥ |s|_{N_0}. So the best constant for N_1 is at least the best constant for N_0.
+1. Let v on Z/N_1 satisfy the hypothesis of the claim in Section 6. Its restriction to a coset of (N_1/N_0)Z satisfies the same hypothesis on Z/N_0, because s' ≡ s mod N_0 implies s' ≡ s mod P and |s'|\_{N_1} ≥ |s|_{N_0}. So the best constant for N_1 is at least the best constant for N_0.
 2. So one N_0 with a positive constant is enough. Let N_0 > 2^{P+1}L. The parameters (t_0,a,a_n) and the unit vectors v form a compact set. So it is enough to show: if v satisfies the hypothesis and vanishes where θ ≠ 0, then v = 0. For such v the polynomial vector ζ satisfies ζ(i/N_0) ∈ W(J(i)) for all i, where J(i) is the set of zeros of θ in the fibre. One set J_1 occurs for more than 2L values of i. A trigonometric polynomial of degree ≤ L with more than 2L zeros is 0, so ζ(τ) ∈ W(J_1) for all τ. As in Section 6 this gives ζ = 0 and then v = 0.
 
 In 5.8 all numbers P, N_1 are powers of 3, so every N_1 ≥ N_0 is a multiple of N_0. The step that I find most critical now has three proofs.

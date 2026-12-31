@@ -19,10 +19,10 @@ What this verdict is: the judgement of one AI agent, by hand derivation, support
 | Remark after Theorem 1 | 231-233 | VALID (wording, F2) | - |
 | Lemma 2.1 | 243-255 | VALID | none |
 | Lemma 2.2 | 257-269 | VALID | c on theta, P, R; not on the set of the allowed frequencies |
-| Lemma 2.3 | 271-306 | VALID | c and N_* on theta, P, R, L; **not on N** |
+| Lemma 2.3 | 271-306 | VALID | c and N_\* on theta, P, R, L; **not on N** |
 | Remark after 2.3 | 308-310 | VALID | (second proof for multiples of one N_0) |
 | Lemma 2.4 | 312-327 | VALID | C(s,d) c^(-s-1) (1+\|theta\|_{C^s})^s |
-| Lemma 2.5 | 329-341 | VALID | M_* on F, delta; r on F, M |
+| Lemma 2.5 | 329-341 | VALID | M_\* on F, delta; r on F, M |
 | Lemma 2.6 | 352-363 | VALID | none (needs P >= 800; P >= 2187 here) |
 | Lemma 3.1 | 367-377 | VALID | absolute |
 | Lemmas 3.2, 3.3 | 384-411 | VALID | on P and J (finitely many J) |
@@ -32,9 +32,9 @@ What this verdict is: the judgement of one AI agent, by hand derivation, support
 | Lemma 4.3 | 488-494 | VALID | sigma on the finitely many pairs and on delta |
 | Lemmas 4.4, 4.5 | 496-545 | VALID | only on R, l (and eta, eta_1) |
 | Definition 5.2 | 565-582 | VALID (consistent; every property is used) | - |
-| Proposition 5.3 (Steps A-E) | 586-931 | VALID | R_*, C_2 absolute; the rest on the old state, R, delta |
-| Lemma 6.1 | 935-959 | VALID | C_* absolute; L on p |
-| Proposition 7.1 | 963-1017 | VALID | R_0 on R_*; C_3 on C_2, R_0; p on C_*, C_3 |
+| Proposition 5.3 (Steps A-E) | 586-931 | VALID | R_\*, C_2 absolute; the rest on the old state, R, delta |
+| Lemma 6.1 | 935-959 | VALID | C_\* absolute; L on p |
+| Proposition 7.1 | 963-1017 | VALID | R_0 on R_\*; C_3 on C_2, R_0; p on C_\*, C_3 |
 | Proposition 8.1, remark after it | 1031-1090 | VALID | none |
 | Section 9.1 | 1094-1114 | VALID | - |
 | Section 9.2 (remarks and open questions) | 1116-1134 | VALID WITH MINOR FIXES (one imprecise sentence, F1; the statement proved in question (3) is VALID) | - |

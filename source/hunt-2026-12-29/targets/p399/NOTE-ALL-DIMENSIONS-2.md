@@ -8,7 +8,7 @@
 
 **Theorem A.** *Let d ≥ 2 and let Γ be a convex cocompact discrete group of isometries of H^{d+1} whose limit set Λ is not the whole sphere S^d. Then Λ satisfies the fractal uncertainty principle of Dyatlov–Zahl [DZ, Def. 1.1] with some exponent β=β(Γ)>0.*
 
-**Theorem B.** *Let d ≥ 2 and let M=Γ\H^{d+1} be a convex cocompact hyperbolic manifold of infinite volume. There is β>0 such that the resolvent R(λ)=(−Δ−d²/4−λ²)^{-1} of M (continued meromorphically) has only finitely many poles in {Im λ>−β}; moreover, for χ∈C_c^∞(M) and ε>0, ‖χR(λ)χ‖_{L²→L²} ≤ C_{χ,ε}|λ|^{−1−2min(0,Im λ)+ε} if −β ≤ Im λ ≤ 1 and |λ| ≥ C₀(ε).*
+**Theorem B.** *Let d ≥ 2 and let M=Γ\H^{d+1} be a convex cocompact hyperbolic manifold of infinite volume. There is β>0 such that the resolvent R(λ)=(−Δ−d²/4−λ²)^{-1} of M (continued meromorphically) has only finitely many poles in {Im λ>−β}; moreover, for χ∈C_c^∞(M) and ε>0, ‖χR(λ)χ‖\_{L²→L²} ≤ C_{χ,ε}|λ|^{−1−2min(0,Im λ)+ε} if −β ≤ Im λ ≤ 1 and |λ| ≥ C₀(ε).*
 
 No assumption is made on Zariski density, on the dimension δ of Λ or on round spheres contained in Λ. β depends on Γ and is not computed. (For d=1 both theorems are due to Bourgain and Dyatlov.)
 
@@ -34,7 +34,7 @@ No assumption is made on Zariski density, on the dimension δ of Λ or on round 
 
 (QA) *Fractal uncertainty principle ⇒ gap.* [DZ] S. Dyatlov, J. Zahl, arXiv:1504.06589v3 (11 May 2016), Definition 1.1 and Theorem 3; they consider M=Γ\H^n for every n ≥ 2, Γ⊂PSO(1,n) convex cocompact (§4 there); here n=d+1. *Definition 1.1:* for χ₀∈C_c^∞({(y,y′)∈S^{n−1}×S^{n−1}: y≠y′}) let 𝓑_{χ₀}(h)v(y)=(2πh)^{(1−n)/2}∫_{S^{n−1}}|y−y′|^{2i/h}χ₀(y,y′)v(y′)dy′, |y−y′| the distance in R^n. Λ satisfies the uncertainty principle with exponent β>0 if for each ε>0 there is ρ∈(0,1) such that for all C₁ ≥ 1 and all χ₀: ‖1_{Λ(C₁h^ρ)}𝓑_{χ₀}(h)1_{Λ(C₁h^ρ)}‖_{L²→L²} ≤ Ch^{β−ε}, 0<h<1, with C depending on C₁,χ₀. *Theorem 3:* if this holds, then R(λ) has finitely many poles in {Im λ>−β+ε} for each ε>0, and the resolvent estimate in Theorem B holds for Im λ∈[−β+ε,1]. (Zh. Tao uses the same theorem in every dimension, loc. cit., Corollary A.5.)
 
-(QB) *Kovrijkine's theorem*, as stated in [BF] V. Badalucco, L. Franchi, arXiv:2612.35433v1, Section 3 (label thm:thick; sketch of proof in their appendix): *there is an absolute C_K ≥ 1 such that, if 𝒯⊂R is measurable with |𝒯∩I| ≥ γℓ for every interval I of length ℓ, γ∈(0,1], and q∈L²(R) has q̂ supported in an interval of length λ, then ‖q‖_{L²(𝒯)} ≥ (γ/C_K)^{C_K(ℓλ+1)}‖q‖_{L²(R)}.*
+(QB) *Kovrijkine's theorem*, as stated in [BF] V. Badalucco, L. Franchi, arXiv:2612.35433v1, Section 3 (label thm:thick; sketch of proof in their appendix): *there is an absolute C_K ≥ 1 such that, if 𝒯⊂R is measurable with |𝒯∩I| ≥ γℓ for every interval I of length ℓ, γ∈(0,1], and q∈L²(R) has q̂ supported in an interval of length λ, then ‖q‖\_{L²(𝒯)} ≥ (γ/C_K)^{C_K(ℓλ+1)}‖q‖_{L²(R)}.*
 
 (QC) *Convex cocompact groups.* Γ is discrete and acts cocompactly on hull(Λ)⊂H^{d+1}, and Λ is not a single point. *Consequences:* Γ contains no parabolic elements, the translation lengths of its loxodromic elements are ≥ε_Γ>0, and, if Γ is non-elementary, Λ is nowhere dense or equal to S^d. [Let 𝒟₀ be compact with Γ𝒟₀⊃hull(Λ). Only finitely many γ∈Γ satisfy dist(x,γx) ≤ 1 for some x∈𝒟₀, and an element of infinite order has no fixed point in H^{d+1}. So there is ε_Γ>0 with dist(x,γx) ≥ ε_Γ for all x∈𝒟₀, hence for all x∈hull(Λ), and all γ∈Γ of infinite order. A parabolic γ would have points with arbitrarily small displacement on a geodesic ray in hull(Λ) that ends at its fixed point. If Γ is non-elementary, Λ is the smallest non-empty closed Γ-invariant subset of S^d; so its boundary is empty or equal to Λ.]
 
@@ -92,7 +92,7 @@ For Σ∈𝒪 let 𝒜_Σ:={x∈X: dist(xa_s,O_Σ)→0 for s→∞}; this is a B
 
 *Proof.* For Σ′∈ΓΣ let F_{Σ′,s}(t)=|π_{Σ′}(ga_su_tp₀)|²=sinh²dist(ga_su_to₁,hull Σ′). As u_t is unipotent with (u_1−1)³=0 on R^{d+1,1}, this is a polynomial in t of degree ≤4. For t→±∞ the points ga_su_to₁=gu_{e^st}a_so₁ converge to g∞∉Σ′, uniformly in s∈[0,n]; so F_{Σ′,s}(t)→∞, uniformly in s∈[0,n]. Let N_Σ be the number of all Σ′∈ΓΣ for which hull(Σ′) meets the closed 1-neighbourhood of a compact set 𝒟₀ with Γ𝒟₀⊃hull(Λ). N_Σ is finite by (b). As ga_su_to₁∈hull(Λ) and ΓΣ is Γ-invariant, at each t at most N_Σ of the functions F_{Σ′,s} are <1.
 
-The components of the sets {t: F_{Σ′,s}(t)<1} are bounded open intervals J with F_{Σ′,s}=1 at their end points. The spheres Σ′ with F_{Σ′,s}(0)<1 for some s∈[0,n] are finite in number, because hull(Σ′) meets a fixed compact set; so there is T₀ such that no component J (for any s∈[0,n], Σ′∈ΓΣ) contains [0,T₀]. Let T ≥ T₀, fix s, and let J be a component with J∩[0,T]≠∅. J′:=J∩[0,T] is an interval with at least one end point at which F_{Σ′,s}=1. By Remez' inequality 1 ≤ (4|J′|/|J′_δ|)⁴δ² for J′_δ:={t∈J′: F_{Σ′,s}(t)<δ²}, if |J′_δ|>0. So |J′_δ| ≤ 4δ^{1/2}|J′|. Sum over all components and all Σ′; each t lies in at most N_Σ of the intervals. ∎
+The components of the sets {t: F_{Σ′,s}(t)<1} are bounded open intervals J with F_{Σ′,s}=1 at their end points. The spheres Σ′ with F_{Σ′,s}(0)<1 for some s∈[0,n] are finite in number, because hull(Σ′) meets a fixed compact set; so there is T₀ such that no component J (for any s∈[0,n], Σ′∈ΓΣ) contains [0,T₀]. Let T ≥ T₀, fix s, and let J be a component with J∩[0,T]≠∅. J′:=J∩[0,T] is an interval with at least one end point at which F_{Σ′,s}=1. By Remez' inequality 1 ≤ (4|J′|/|J′\_δ|)⁴δ² for J′\_δ:={t∈J′: F_{Σ′,s}(t)<δ²}, if |J′_δ|>0. So |J′_δ| ≤ 4δ^{1/2}|J′|. Sum over all components and all Σ′; each t lies in at most N_Σ of the intervals. ∎
 
 *Proof of Proposition 1.1(i).* A family of finitely many orbits ΓΣ, Σ∈𝒪, is locally finite by (b). Suppose that there are pairwise Γ-inequivalent Σ_i∈𝒮, i∈N. Passing to a subsequence we may assume dim Σ_i=p for all i. Let Σ^0:=span(e₁,…,e_p)∪{∞}, Q:={g∈G: gΣ^0=Σ^0}⊃H₁, and h_i∈G with h_iΣ^0=Σ_i. The group h_i^{-1}Γ⁺h_i∩Q acts cocompactly on hull(Σ^0), on which Q acts transitively with compact stabilisers. So Γ⁺h_iQ is compact; it is contained in X; let λ_i be the Q-invariant probability measure on it. After passing to a subsequence λ_i converges weakly to a probability measure ν on X, which is H₁-invariant.
 *Claim: ν(O_Σ)=0 for all Σ∈𝒪.* As O_Σ⊂O_{Σ̃} for Σ⊂Σ̃∈𝒮, we may assume Σ∈𝒮. For all but at most one i, Σ_i∉ΓΣ. For such i and Σ′∈ΓΣ the set Σ′∩Σ_i is a sphere of dimension <p, a point or empty; otherwise Σ_i⊂Σ′ and Σ_i=Σ′ by maximality. So for almost all q∈Q the point h_iq∞ lies in no Σ′∈ΓΣ, and Lemma 1.3 (with n=0) applies to g=h_iq. By the U-invariance of λ_i and Fatou's lemma
@@ -134,7 +134,7 @@ Let N₁:=N(1) from (G1), C₀:=86N₁² (so 4(3C₀)^{-1/2}N₁ ≤ 1/4), L₂:
 
 Λ*:=Λ′∖∪{S^{(H)}: S∈𝒮′, ρ_S ≥ ϱ}.
 
-*Then |{ξ∈I: dist(ξ,Λ*) ≥ c₁₁H/2}| ≥ γ₀ℓ for every segment I⊂B(0,3/c_χ) of length ℓ.* (γ₀ does not depend on H/ϱ. Λ*=∅ is allowed.)
+*Then |{ξ∈I: dist(ξ,Λ\*) ≥ c₁₁H/2}| ≥ γ₀ℓ for every segment I⊂B(0,3/c_χ) of length ℓ.* (γ₀ does not depend on H/ϱ. Λ\*=∅ is allowed.)
 
 *Proof.* Call ξ∈I *good* if dist(ξ,Λ*) ≥ c₁₁H/2. Let I′ be the middle half of I, and for ξ∈I′ let I_ξ be the segment with midpoint ξ, length L₁H and the direction of I. As L₁H ≤ L₁(Hϱ)^{1/2} ≤ ℓ/2, we have I_ξ⊂I and L₁H ≤ 1.
 
@@ -167,7 +167,7 @@ The estimates of Lemma 2.1(a),(b) use only the first property, with ⟨x−x′�
 (c) *if b is real, |∂^αb| ≤ L^{-|α|} for |α| ≤ α₀, L ≥ 1, then |⟨[b(D),ω]f,g⟩| ≤ CL^{-1}‖f‖_ω‖g‖_ω.*
 *C depends only on d,C_ω.*
 
-*Proof.* Let 1=Σ_{k≥0}χ_k, χ_0∈C_c^∞(B(0,2)), χ_k=χ_*(2^{-k}·) for k ≥ 1, supp χ_*⊂{1/2 ≤ |x| ≤ 2}. The operator T_k with kernel χ_k(x−x′)b^∨(x−x′) is the multiplier b^{(k)}=χ̂_k*b, and for k ≥ 1, b^{(k)}=(|x|^{-2m}χ_k)^*((−Δ/4π²)^mb), where (|x|^{-2m}χ_k)^ has L¹ norm C_m2^{-2mk}. So |b^{(k)}| ≤ C2^{-2mk}B (values in ℓ²). Tile R^d by cubes Q of side 2^k. For x∈Q, T_kf(x) depends only on f on 5Q. So ‖1_QT_kf‖_ω² ≤ sup_Qω·C2^{-4mk}B²∫_{5Q}|f|² ≤ C2^{kN−4mk}B²‖1_{5Q}f‖_ω², N the exponent of the weight. Sum over Q and over k (4m>N). (b) is proved in the same way. (c) Use the partition χ_k(Lx) and cubes of side 2^k/L with centres x_Q. Now |b^{(k)}| ≤ C2^{-2mk}, and on Q we have [T_k,ω]f=T_k((ω−ω(x_Q))f)−(ω−ω(x_Q))T_kf. By (2.1), |ω−ω(x_Q)| ≤ C(2^k/L)2^kω(x_Q) and ω ≥ c2^{-k}ω(x_Q) on 5Q. So |⟨[T_k,ω]f,1_Qg⟩| ≤ C2^{-2mk}(2^k/L)2^{2k}‖1_{5Q}f‖_ω‖1_Qg‖_ω. Sum over Q and k. ∎
+*Proof.* Let 1=Σ_{k≥0}χ_k, χ_0∈C_c^∞(B(0,2)), χ_k=χ_\*(2^{-k}·) for k ≥ 1, supp χ_\*⊂{1/2 ≤ |x| ≤ 2}. The operator T_k with kernel χ_k(x−x′)b^∨(x−x′) is the multiplier b^{(k)}=χ̂_k\*b, and for k ≥ 1, b^{(k)}=(|x|^{-2m}χ_k)^\*((−Δ/4π²)^mb), where (|x|^{-2m}χ_k)^ has L¹ norm C_m2^{-2mk}. So |b^{(k)}| ≤ C2^{-2mk}B (values in ℓ²). Tile R^d by cubes Q of side 2^k. For x∈Q, T_kf(x) depends only on f on 5Q. So ‖1_QT_kf‖\_ω² ≤ sup_Qω·C2^{-4mk}B²∫_{5Q}|f|² ≤ C2^{kN−4mk}B²‖1_{5Q}f‖\_ω², N the exponent of the weight. Sum over Q and over k (4m>N). (b) is proved in the same way. (c) Use the partition χ_k(Lx) and cubes of side 2^k/L with centres x_Q. Now |b^{(k)}| ≤ C2^{-2mk}, and on Q we have [T_k,ω]f=T_k((ω−ω(x_Q))f)−(ω−ω(x_Q))T_kf. By (2.1), |ω−ω(x_Q)| ≤ C(2^k/L)2^kω(x_Q) and ω ≥ c2^{-k}ω(x_Q) on 5Q. So |⟨[T_k,ω]f,1_Qg⟩| ≤ C2^{-2mk}(2^k/L)2^{2k}‖1_{5Q}f‖_ω‖1_Qg‖_ω. Sum over Q and k. ∎
 
 **Lemma 2.2 (Bernstein).** *If |b| ≤ 1 and b^∨ is supported in B(0,1), then |∂^αb| ≤ C_α.* (b=b*ψ̂ with ψ∈C_c^∞, ψ=1 on B(0,1).) ∎
 
@@ -175,17 +175,17 @@ The estimates of Lemma 2.1(a),(b) use only the first property, with ⟨x−x′�
 
 *Proof (from [BF]).* Let ψ ≥ 0 be a Schwartz function with supp ψ̂⊂B(0,1), inf_{B(0,1)}ψ>0 and (1+|x|²)ψ ≤ 1; F(x)=1+(1−|x|²)ψ(x), w(z+bx)=T_n(F(x)) with the Chebyshev polynomial T_n. For |x| ≥ 1 we have 0 ≤ F ≤ 1, so |w| ≤ 1. For |x| ≤ b′/b we have 1−|x|² ≥ 1−b′/b=δ/(1/2+2δ) ≥ δ, so F ≥ 1+cδ, and T_n(1+t) ≥ ½e^{cn√t} for 0<t ≤ 1. |w| ≤ 4^n since 0 ≤ F ≤ 2. The Fourier transform of F^k, k ≤ n, is a finite measure supported in B(0,k); rescale. ∎
 
-**Lemma 2.4 (enlargement of a ball).** *Let κ₀,r_*∈(0,1). There are δ∈(0,1/16), C₃₁,C₃₃ ≥ 1, c₃₂,c₃₄∈(0,1), depending only on Γ,c_χ,κ₀,r_*, such that the following holds. Let Λ′ be a model set, λ ≥ 1, 𝖸:=λΛ′, C₃₃ ≤ ϱ ≤ c₃₄λ, r_* ≤ r ≤ 3, and ξ₀∈B(0,2λ/c_χ) with dist(ξ₀,𝖸) ≤ 3 and*
+**Lemma 2.4 (enlargement of a ball).** *Let κ₀,r_\*∈(0,1). There are δ∈(0,1/16), C₃₁,C₃₃ ≥ 1, c₃₂,c₃₄∈(0,1), depending only on Γ,c_χ,κ₀,r_\*, such that the following holds. Let Λ′ be a model set, λ ≥ 1, 𝖸:=λΛ′, C₃₃ ≤ ϱ ≤ c₃₄λ, r_\* ≤ r ≤ 3, and ξ₀∈B(0,2λ/c_χ) with dist(ξ₀,𝖸) ≤ 3 and*
 
 (2.2) dist(ξ₀,S) ≥ κ₀ϱ *for all S∈λ𝒮′ with ρ_S ≥ ϱ.*
 
 *Then there is a multiplier m, 0 ≤ m ≤ 1, m ≥ 1/2 on B(ξ₀,2), m^∨ supported in B(0,δr/4), such that for all y∈R^d and u∈L²(R^d) with supp û⊂𝖸(1)*
 
-(2.3) ‖m(D)u‖_{L²(B(y,(1+δ/2)r))} ≤ C₃₁e^{C₃₁ϱ}‖u‖_{L²(B(y,(1+δ/4)r))}+C₃₁e^{−c₃₂ϱ}‖u‖_y.
+(2.3) ‖m(D)u‖\_{L²(B(y,(1+δ/2)r))} ≤ C₃₁e^{C₃₁ϱ}‖u‖_{L²(B(y,(1+δ/4)r))}+C₃₁e^{−c₃₂ϱ}‖u‖_y.
 
 *Proof.* *Constants.* Let φ∈C_c^∞(B(0,1)) be even, ≥0, ∫φ=1. Then φ̂ is real, φ̂(η) ≥ 1−2π²|η|², and |φ̂(η)| ≤ (1+c_φ|η|²)^{-1} for some c_φ∈(0,1). With the constants of §1.3 put
 
-c₂₅=c₁₁/16, C_γ=C_K log(C_K/γ₀), c₂₇=min(1/4, c_dc₂₅/(40C_γC₁₈)), D_*=1+80c₂₅/(c₂₇²√c_φ), N₅=N(D_*+4) (see (G1)), q₁=2⌈5/(κ₀²c_φ)⌉.
+c₂₅=c₁₁/16, C_γ=C_K log(C_K/γ₀), c₂₇=min(1/4, c_dc₂₅/(40C_γC₁₈)), D_\*=1+80c₂₅/(c₂₇²√c_φ), N₅=N(D_\*+4) (see (G1)), q₁=2⌈5/(κ₀²c_φ)⌉.
 
 These do not depend on the small number ν₁∈(0,κ₀/32), which is chosen such that
 
@@ -195,7 +195,7 @@ Put H=ν₁ϱ, δ=c₂₇²ν₁, n_T=⌊c₂₅rH⌋, N′=10n_T. In the follow
 
 *Step 1: the multiplier.* Let σ=δr/8 and m_loc(ξ)=φ̂(σ(ξ−ξ₀)/N′)^{N′} ≥ 0 (N′ is even). Its kernel is supported in B(0,σ), and |m_loc| ≤ (1+c_φσ²|ξ−ξ₀|²/N′²)^{-N′} ≤ 2^{-N′} for |ξ−ξ₀| ≥ N′/(σ√c_φ). As N′/σ ≤ 80c₂₅ν₁ϱ/δ=80c₂₅ϱ/c₂₇²,
 
-(2.5) |m_loc(ξ)| ≤ 2^{-N′} *for |ξ−ξ₀| ≥ (D_*−1)ϱ.*
+(2.5) |m_loc(ξ)| ≤ 2^{-N′} *for |ξ−ξ₀| ≥ (D_\*−1)ϱ.*
 
 Let 𝒦 be the set of all S∈λ𝒮′ with ρ_S ≥ ϱ that meet B(ξ₀,(D_*+1)ϱ). By (G1), applied at the scale ϱ/λ to a point of Λ′ at distance ≤3/λ from ξ₀/λ, #𝒦 ≤ N₅. For S∈𝒦 choose g=g^{(S)}∈𝒩_S with |g(ξ₀)|=g_S(ξ₀); so |g(ξ₀)| ≥ κ₀ϱ by (0.1) and (2.2). Write
 
@@ -227,40 +227,40 @@ Take ψ,ψ₂∈C^∞ with values in [0,1] and derivatives ≤C_α, ψ=1 on 𝖸
 (2.8) ‖v‖₂ ≤ C‖u‖_y, ‖φ_ym̃(D)u‖₂ ≤ C2^{-N′/2}‖u‖_y.
 
 Let θ∈S^{d−1} and let z,b,b′,w be as in Lemma 2.3 with n=n_T; E:=B(z,b)∖B(y,r), E′:=B(z,b′)∖B(y,r). For x∈E we have (1−2δ−4δ²)r<⟨x−y,θ⟩<(1+2δ)r; so E lies in a slab of width ≤5δr orthogonal to θ. The Fourier transform of wv is supported in 𝖸_rem(9+n_T/b), and n_T/b ≤ 2c₂₅H=c₁₁H/8. So for ϱ large it vanishes on Ω:={ξ: dist(ξ,𝖸_rem) ≥ c₁₁H/2}.
-*Each segment I of length ℓ:=C₁₈(Hϱ)^{1/2} satisfies |I∩Ω| ≥ γ₀ℓ.* If I does not meet B(ξ₀,(D_*+1)ϱ), then I⊂Ω. Otherwise I⊂B(0,3λ/c_χ) and ℓ ≤ λ if c₃₄ is small, and Lemma 1.5, applied to λ^{-1}I, H/λ, ϱ/λ, gives the claim since 𝖸_rem⊂λΛ*.
-Let h:=1_Ewv. On each line parallel to θ, ĥ is the one-dimensional Fourier transform of a function supported in an interval of length ≤5δr. By (QB) and Fubini's theorem ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}‖ĥ‖_{L²(Ω)}. On Ω, ĥ=−(1_{E^c}wv)^. As E^c=B(y,r)∪B(z,b)^c,
+*Each segment I of length ℓ:=C₁₈(Hϱ)^{1/2} satisfies |I∩Ω| ≥ γ₀ℓ.* If I does not meet B(ξ₀,(D_\*+1)ϱ), then I⊂Ω. Otherwise I⊂B(0,3λ/c_χ) and ℓ ≤ λ if c₃₄ is small, and Lemma 1.5, applied to λ^{-1}I, H/λ, ϱ/λ, gives the claim since 𝖸_rem⊂λΛ\*.
+Let h:=1_Ewv. On each line parallel to θ, ĥ is the one-dimensional Fourier transform of a function supported in an interval of length ≤5δr. By (QB) and Fubini's theorem ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}‖ĥ‖\_{L²(Ω)}. On Ω, ĥ=−(1_{E^c}wv)^. As E^c=B(y,r)∪B(z,b)^c,
 
-½e^{c_dn_T√δ}‖v‖_{L²(E′)} ≤ ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}(4^{n_T}‖v‖_{L²(B(y,r))}+‖v‖₂).
+½e^{c_dn_T√δ}‖v‖\_{L²(E′)} ≤ ‖h‖₂ ≤ e^{C_γ(1+5δrℓ)}(4^{n_T}‖v‖_{L²(B(y,r))}+‖v‖₂).
 
 Here 5C_γδrℓ=5C_γC₁₈c₂₇√δ·rH ≤ (c_dc₂₅/8)√δ·rH, because δν₁^{1/2}=c₂₇δ^{1/2}ν₁, while c_dn_T√δ ≥ c_dc₂₅√δ·rH−1. The sets E′ for a δ-net of ≤Cδ^{1−d} directions θ, together with B(y,r), cover B(y,(1+δ/2)r). [If r ≤ |x−y| ≤ (1+δ/2)r and |θ−(x−y)/|x−y||<δ, then |x−y−rθ/2|<|x−y|−r/2+δr/2 ≤ b′.] So with c:=c_dc₂₅√δν₁r_*/2
 
-‖v‖_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖v‖_{L²(B(y,r))}+Ce^{−cϱ}‖v‖₂.
+‖v‖\_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖v‖_{L²(B(y,r))}+Ce^{−cϱ}‖v‖₂.
 
 Since 1 ≤ |φ_y| ≤ C on B(y,4), (2.8) and (mψ)(D)u=m(D)u−m̃(D)u give
 
-‖m(D)u‖_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖m(D)u‖_{L²(B(y,r))}+C(4^{n_T}2^{-N′/2}+e^{−cϱ})‖u‖_y.
+‖m(D)u‖\_{L²(B(y,(1+δ/2)r))} ≤ C4^{n_T}‖m(D)u‖_{L²(B(y,r))}+C(4^{n_T}2^{-N′/2}+e^{−cϱ})‖u‖_y.
 
-Finally 4^{n_T}2^{-N′/2}=2^{-3n_T}, 4^{n_T} ≤ e^{Cϱ}, and ‖m(D)u‖_{L²(B(y,r))} ≤ ‖u‖_{L²(B(y,(1+δ/4)r))} because |m| ≤ 1 and m^∨ is supported in B(0,δr/4). ∎
+Finally 4^{n_T}2^{-N′/2}=2^{-3n_T}, 4^{n_T} ≤ e^{Cϱ}, and ‖m(D)u‖\_{L²(B(y,r))} ≤ ‖u‖_{L²(B(y,(1+δ/4)r))} because |m| ≤ 1 and m^∨ is supported in B(0,δr/4). ∎
 
-**Lemma 2.5 (chain).** *Let κ₀,r_*∈(0,1). There are J∈N, C₃₈ ≥ 2, c₃₉>0, depending only on Γ,c_χ,κ₀,r_*, and for every ε∈(0,1) a number ϱ_*(ε), such that the following holds. Let Λ′,λ,𝖸,ξ₀ be as in Lemma 2.4, but with (2.2) for J numbers ϱ_*(ε) ≤ ϱ₁<…<ϱ_J ≤ R, ϱ_{j+1} ≥ C₃₈ϱ_j, and R ≤ c₃₄λ. Let p=φ̂(r_*·/100), p_{ξ₀}=p(·−ξ₀). There is a multiplier a with |∂^αa(ξ)| ≤ C_{α,k}⟨ξ−ξ₀⟩^{-k}, a ≥ c₃₉ on B(ξ₀,2), and for all y and all u∈L² with supp û⊂𝖸(1)*
+**Lemma 2.5 (chain).** *Let κ₀,r_\*∈(0,1). There are J∈N, C₃₈ ≥ 2, c₃₉>0, depending only on Γ,c_χ,κ₀,r_\*, and for every ε∈(0,1) a number ϱ_\*(ε), such that the following holds. Let Λ′,λ,𝖸,ξ₀ be as in Lemma 2.4, but with (2.2) for J numbers ϱ_\*(ε) ≤ ϱ₁<…<ϱ_J ≤ R, ϱ_{j+1} ≥ C₃₈ϱ_j, and R ≤ c₃₄λ. Let p=φ̂(r_\*·/100), p_{ξ₀}=p(·−ξ₀). There is a multiplier a with |∂^αa(ξ)| ≤ C_{α,k}⟨ξ−ξ₀⟩^{-k}, a ≥ c₃₉ on B(ξ₀,2), and for all y and all u∈L² with supp û⊂𝖸(1)*
 
-(2.9) ‖a(D)u‖_{L²(B(y,3))} ≤ A‖p_{ξ₀}(D)u‖_{L²(B(y,r_*))}+ε‖p_{ξ₀}(D)u‖_y.
+(2.9) ‖a(D)u‖\_{L²(B(y,3))} ≤ A‖p_{ξ₀}(D)u‖\_{L²(B(y,r_\*))}+ε‖p_{ξ₀}(D)u‖_y.
 
-*C_{α,k} depends only on α,k,Γ,c_χ,κ₀,r_*; A depends in addition on R. (c₃₄ is the constant of Lemma 2.4 for r_*/2 instead of r_*.)*
+*C_{α,k} depends only on α,k,Γ,c_χ,κ₀,r_\*; A depends in addition on R. (c₃₄ is the constant of Lemma 2.4 for r_\*/2 instead of r_\*.)*
 
-*Proof.* Take δ,C₃₁,… from Lemma 2.4 for r_*/2 instead of r_*. Let R_0=3, R_j=R_{j−1}(1+δ/4)/(1+δ/2), J the first index with R_J ≤ r_*, r^{(j)}=R_{j−1}/(1+δ/2)∈[r_*/2,3], and m_j the multiplier for (ϱ_j,r^{(j)}). Put u_J=p_{ξ₀}(D)u, u_{j−1}=m_j(D)u_j, a=m₁⋯m_Jp_{ξ₀}. By (2.3)
+*Proof.* Take δ,C₃₁,… from Lemma 2.4 for r_\*/2 instead of r_\*. Let R_0=3, R_j=R_{j−1}(1+δ/4)/(1+δ/2), J the first index with R_J ≤ r_\*, r^{(j)}=R_{j−1}/(1+δ/2)∈[r_\*/2,3], and m_j the multiplier for (ϱ_j,r^{(j)}). Put u_J=p_{ξ₀}(D)u, u_{j−1}=m_j(D)u_j, a=m₁⋯m_Jp_{ξ₀}. By (2.3)
 
-‖u_{j−1}‖_{L²(B(y,R_{j−1}))} ≤ A_j‖u_j‖_{L²(B(y,R_j))}+ε_j‖u_j‖_y, A_j=C₃₁e^{C₃₁ϱ_j}, ε_j=C₃₁e^{−c₃₂ϱ_j}.
+‖u_{j−1}‖\_{L²(B(y,R_{j−1}))} ≤ A_j‖u_j‖_{L²(B(y,R_j))}+ε_j‖u_j‖_y, A_j=C₃₁e^{C₃₁ϱ_j}, ε_j=C₃₁e^{−c₃₂ϱ_j}.
 
-By Lemmas 2.1 and 2.2, ‖u_j‖_y ≤ C^J‖u_J‖_y. So (2.9) holds with A=A₁⋯A_J and with ε replaced by Σ_jA₁⋯A_{j−1}ε_jC^J. If C₃₈ ≥ 4C₃₁/c₃₂, then C₃₁(ϱ₁+…+ϱ_{j−1}) ≤ 2C₃₁ϱ_{j−1} ≤ c₃₂ϱ_j/2, and the sum is ≤C₃₁^JC^JJe^{−c₃₂ϱ₁/2} ≤ ε for ϱ₁ ≥ ϱ_*(ε). The other statements follow from Lemma 2.2 and p ≥ 0.9 on B(0,2). ∎
+By Lemmas 2.1 and 2.2, ‖u_j‖\_y ≤ C^J‖u_J‖\_y. So (2.9) holds with A=A₁⋯A_J and with ε replaced by Σ_jA₁⋯A_{j−1}ε_jC^J. If C₃₈ ≥ 4C₃₁/c₃₂, then C₃₁(ϱ₁+…+ϱ_{j−1}) ≤ 2C₃₁ϱ_{j−1} ≤ c₃₂ϱ_j/2, and the sum is ≤C₃₁^JC^JJe^{−c₃₂ϱ₁/2} ≤ ε for ϱ₁ ≥ ϱ_\*(ε). The other statements follow from Lemma 2.2 and p ≥ 0.9 on B(0,2). ∎
 
-**Lemma 2.6 (all good frequencies together).** *Let 𝒢₀ be a set of points ξ₀ as in Lemma 2.5 (with the same ε,R; the numbers ϱ_j may depend on ξ₀). Let η be a real function with supp η⊂𝒢₀ and |∂^αη| ≤ B_α. For each cube Q of the tiling of R^d by cubes of side d^{-1/2} let y_Q be a point with Q⊂B(y_Q,3), and U:=∪_QB(y_Q,2r_*), r_* ≤ 1/3. Then for admissible ω and u∈L² with supp û⊂𝖸(1)*
+**Lemma 2.6 (all good frequencies together).** *Let 𝒢₀ be a set of points ξ₀ as in Lemma 2.5 (with the same ε,R; the numbers ϱ_j may depend on ξ₀). Let η be a real function with supp η⊂𝒢₀ and |∂^αη| ≤ B_α. For each cube Q of the tiling of R^d by cubes of side d^{-1/2} let y_Q be a point with Q⊂B(y_Q,3), and U:=∪_QB(y_Q,2r_\*), r_\* ≤ 1/3. Then for admissible ω and u∈L² with supp û⊂𝖸(1)*
 
 (2.10) ‖η(D)u‖_ω² ≤ C₃₅(A²‖1_Uu‖_ω²+ε²‖u‖_ω²),
 
-*where C₃₅ depends only on Γ,c_χ,κ₀,r_*,C_ω and the B_α; not on ε,R.*
+*where C₃₅ depends only on Γ,c_χ,κ₀,r_\*,C_ω and the B_α; not on ε,R.*
 
-*Proof.* Let Ξ be a maximal 1-separated subset of supp η, a_{ξ₀} the multiplier of Lemma 2.5, 𝒜=Σ_{Ξ}a_{ξ₀}². Then 𝒜 ≥ c₃₉² in the 1-neighbourhood of supp η, and b_{ξ₀}:=ηa_{ξ₀}/𝒜 satisfies Σ_Ξ|∂^αb_{ξ₀}|² ≤ C, η=Σ_Ξb_{ξ₀}a_{ξ₀}. By Lemma 2.1(b), ‖η(D)u‖_ω² ≤ CΣ_Ξ‖a_{ξ₀}(D)u‖_ω² ≤ CΣ_ΞΣ_Qω(y_Q)‖a_{ξ₀}(D)u‖²_{L²(B(y_Q,3))}. Use (2.9). As p^∨ is supported in B(0,r_*/100), Plancherel's theorem gives Σ_Ξ‖p_{ξ₀}(D)u‖²_{L²(B(y_Q,r_*))} ≤ Σ_Ξ‖p_{ξ₀}(D)(1_{B(y_Q,2r_*)}u)‖₂² ≤ C‖u‖²_{L²(B(y_Q,2r_*))}, and by Lemma 2.1(a) Σ_Ξ‖p_{ξ₀}(D)u‖_{y_Q}² ≤ C‖u‖_{y_Q}². Finally Σ_Qω(y_Q)⟨x−y_Q⟩^{-N₂} ≤ Cω(x) since N₂=d+2, each point lies in ≤C of the balls B(y_Q,2r_*), and ω(y_Q) ≤ Cω on these balls. ∎
+*Proof.* Let Ξ be a maximal 1-separated subset of supp η, a_{ξ₀} the multiplier of Lemma 2.5, 𝒜=Σ_{Ξ}a_{ξ₀}². Then 𝒜 ≥ c₃₉² in the 1-neighbourhood of supp η, and b_{ξ₀}:=ηa_{ξ₀}/𝒜 satisfies Σ_Ξ|∂^αb_{ξ₀}|² ≤ C, η=Σ_Ξb_{ξ₀}a_{ξ₀}. By Lemma 2.1(b), ‖η(D)u‖\_ω² ≤ CΣ_Ξ‖a_{ξ₀}(D)u‖\_ω² ≤ CΣ_ΞΣ_Qω(y_Q)‖a_{ξ₀}(D)u‖²_{L²(B(y_Q,3))}. Use (2.9). As p^∨ is supported in B(0,r_\*/100), Plancherel's theorem gives Σ_Ξ‖p_{ξ₀}(D)u‖²_{L²(B(y_Q,r_\*))} ≤ Σ_Ξ‖p_{ξ₀}(D)(1_{B(y_Q,2r_\*)}u)‖₂² ≤ C‖u‖²_{L²(B(y_Q,2r_\*))}, and by Lemma 2.1(a) Σ_Ξ‖p_{ξ₀}(D)u‖\_{y_Q}² ≤ C‖u‖\_{y_Q}². Finally Σ_Qω(y_Q)⟨x−y_Q⟩^{-N₂} ≤ Cω(x) since N₂=d+2, each point lies in ≤C of the balls B(y_Q,2r_\*), and ω(y_Q) ≤ Cω on these balls. ∎
 
 ## 3. All scales, linear phase
 
@@ -273,31 +273,31 @@ Let Λ′ be a model set, ζ∈R^d, s∈(0,1]. The scale s is called *κ-non-sph
 
 ∫_{X₁}|f|²dx ≤ C2^{−2β₀n′}‖f‖₂² = C2^{−2β₀n′}M^{-d}‖F‖₂².
 
-*Proof.* *Parameters*, in this order: κ₀=κ/4, r_*=r₁/3; then δ,J,C₃₈,c₃₄,C₃₅ from §2; J′:=J(⌈log₂C₃₈⌉+1); then ε∈(0,1) small; then ϱ_**=2^{j_*} ≥ ϱ_*(ε) large, j_* ≥ 1, L:=κϱ_**/4 ≥ 1; then w∈N with w+1 ≥ 2J′/α, R:=2^{j_*+w}; then A; then c′∈(0,1] small; K₀:=R/c₃₄. We may assume X₁≠∅ and n′ ≥ 4(j_*+w)/α (otherwise the claim is trivial for large C).
+*Proof.* *Parameters*, in this order: κ₀=κ/4, r_\*=r₁/3; then δ,J,C₃₈,c₃₄,C₃₅ from §2; J′:=J(⌈log₂C₃₈⌉+1); then ε∈(0,1) small; then ϱ_\*\*=2^{j_\*} ≥ ϱ_\*(ε) large, j_\* ≥ 1, L:=κϱ_\*\*/4 ≥ 1; then w∈N with w+1 ≥ 2J′/α, R:=2^{j_\*+w}; then A; then c′∈(0,1] small; K₀:=R/c₃₄. We may assume X₁≠∅ and n′ ≥ 4(j_\*+w)/α (otherwise the claim is trivial for large C).
 
-*Levels.* For 0 ≤ i ≤ n′ let t_i=2^{-i}t_max, λ_i=t_iM ≥ K₀, 𝖸_i=λ_iΛ′. In the coordinates x=t_ix̃ the function f has its spectrum in λ_i𝒵⊂𝖸_i(t_i/t_max)⊂𝖸_i(1). The scale ϱ=2^l for 𝖸_i corresponds to the scale 2^l/λ_i=s_{i+l} for Λ′. For ζ∈𝒵 let 𝒥(ζ)⊂{0,…,n′} be the set of j for which s_j is κ-non-spherical. The level i<n′ is *good* for ζ if #(𝒥(ζ)∩[i+j_*,i+j_*+w]) ≥ J′.
-*Each ζ∈𝒵 has at least αn′/4 good levels.* Indeed (w+1)(αn′−j_*−w) ≤ (w+1)#(𝒥∩[j_*+w,n′]) ≤ Σ_{0≤i<n′}#(𝒥∩[i+j_*,i+j_*+w]) ≤ (w+1)#{good levels}+J′n′.
-Let 𝒵_i={ζ∈𝒵: i is good for ζ}, and let η_i:R^d→[0,1] be 1 on (λ_i𝒵_i)(L/3), 0 off (λ_i𝒵_i)(2L/3), |∂^αη_i| ≤ C_αL^{-|α|}. If ξ∈supp η_i, then |ξ−λ_iζ| ≤ L=κϱ_**/4 for some ζ∈𝒵_i, so (2.2) holds at ξ (with κ₀=κ/4, λ=λ_i) for at least J′ dyadic numbers ϱ∈[ϱ_**,R], hence for J numbers with quotients ≥C₃₈; moreover |ξ| ≤ 2λ_i/c_χ, because L ≤ R ≤ λ_i. Let ψ₂∈C^∞ be 1 on 𝖸_i(1) and 0 off 𝖸_i(2), with bounded derivatives. For functions g with spectrum in 𝖸_i(1) we have η_i(D)g=(η_iψ₂)(D)g, and supp(η_iψ₂) consists of points as in Lemma 2.5. Hence Lemma 2.6 gives, in the coordinates x̃ and for admissible ω,
+*Levels.* For 0 ≤ i ≤ n′ let t_i=2^{-i}t_max, λ_i=t_iM ≥ K₀, 𝖸_i=λ_iΛ′. In the coordinates x=t_ix̃ the function f has its spectrum in λ_i𝒵⊂𝖸_i(t_i/t_max)⊂𝖸_i(1). The scale ϱ=2^l for 𝖸_i corresponds to the scale 2^l/λ_i=s_{i+l} for Λ′. For ζ∈𝒵 let 𝒥(ζ)⊂{0,…,n′} be the set of j for which s_j is κ-non-spherical. The level i<n′ is *good* for ζ if #(𝒥(ζ)∩[i+j_\*,i+j_\*+w]) ≥ J′.
+*Each ζ∈𝒵 has at least αn′/4 good levels.* Indeed (w+1)(αn′−j_\*−w) ≤ (w+1)#(𝒥∩[j_\*+w,n′]) ≤ Σ_{0≤i<n′}#(𝒥∩[i+j_\*,i+j_\*+w]) ≤ (w+1)#{good levels}+J′n′.
+Let 𝒵_i={ζ∈𝒵: i is good for ζ}, and let η_i:R^d→[0,1] be 1 on (λ_i𝒵_i)(L/3), 0 off (λ_i𝒵_i)(2L/3), |∂^αη_i| ≤ C_αL^{-|α|}. If ξ∈supp η_i, then |ξ−λ_iζ| ≤ L=κϱ_\*\*/4 for some ζ∈𝒵_i, so (2.2) holds at ξ (with κ₀=κ/4, λ=λ_i) for at least J′ dyadic numbers ϱ∈[ϱ_\*\*,R], hence for J numbers with quotients ≥C₃₈; moreover |ξ| ≤ 2λ_i/c_χ, because L ≤ R ≤ λ_i. Let ψ₂∈C^∞ be 1 on 𝖸_i(1) and 0 off 𝖸_i(2), with bounded derivatives. For functions g with spectrum in 𝖸_i(1) we have η_i(D)g=(η_iψ₂)(D)g, and supp(η_iψ₂) consists of points as in Lemma 2.5. Hence Lemma 2.6 gives, in the coordinates x̃ and for admissible ω,
 
-(3.1) ‖η_i(D)g‖_ω² ≤ C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²) *if* supp ĝ⊂𝖸_i(1).
+(3.1) ‖η_i(D)g‖\_ω² ≤ C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²) *if* supp ĝ⊂𝖸_i(1).
 
-Here U_i=∪_QB(y_Q,2r_*), where B(y_Q,r₁) is a ball disjoint from t_i^{-1}X₁ in the ball of radius 1 around the centre of Q. So dist(x̃,t_i^{-1}X₁) ≥ r₁−2r_*=r_* on U_i.
+Here U_i=∪_QB(y_Q,2r_\*), where B(y_Q,r₁) is a ball disjoint from t_i^{-1}X₁ in the ball of radius 1 around the centre of Q. So dist(x̃,t_i^{-1}X₁) ≥ r₁−2r_\*=r_\* on U_i.
 
 *Weights.* Let ω_i(x)=(1+dist(x,X₁)/t_i)^{-1}. In the coordinates x̃, the weights ω_i and ω_{i+1} are admissible with an absolute constant, ω_{i+1} ≤ ω_i, and
 
-(3.2) ω_{i+1} ≤ (1−c₃₆)ω_i on U_i, c₃₆:=r_*/(1+2r_*).
+(3.2) ω_{i+1} ≤ (1−c₃₆)ω_i on U_i, c₃₆:=r_\*/(1+2r_\*).
 
 [(1+D)/(1+2D) is decreasing in D=dist(x,X₁)/t_i ≥ r_*.] For 0 ≤ i ≤ n′ let W_i(ξ)=exp(−2c′Σ_{i ≤ i′<n′}η_{i′}(t_{i′}ξ)²), and M_i:=∫ω_i|W_i^{1/2}(D)f|²dx. As W_{n′}=1 and ω_{n′}=1 on X₁, and as Σ_{i′}η_{i′}(λ_{i′}ζ)² is at least the number of good levels of ζ,
 
 ∫_{X₁}|f|² ≤ M_{n′}, and M_0 ≤ sup_{M𝒵}W_0·‖f‖₂² ≤ e^{−c′αn′/2}‖f‖₂².
 
-*One step.* We claim M_{i+1} ≤ (1+C₄₀c′(C₃₅ε²+L^{-2}))M_i with C₄₀=C₄₀(d). Work in the coordinates x̃; write ω=ω_i, ω⁺=ω_{i+1}, η=η_i, g=W_i^{1/2}(D)f. Then M_i and M_{i+1} are (up to the same factor t_i^d) ‖g‖_ω² and ‖e^{c′η²}(D)g‖²_{ω⁺}. Put η̃=η((e^{c′η²}−1)/(c′η²))^{1/2}; this is a smooth function of η with |∂^αη̃| ≤ C_αL^{-|α|}, and e^{c′η²}=1+c′η̃². So
+*One step.* We claim M_{i+1} ≤ (1+C₄₀c′(C₃₅ε²+L^{-2}))M_i with C₄₀=C₄₀(d). Work in the coordinates x̃; write ω=ω_i, ω⁺=ω_{i+1}, η=η_i, g=W_i^{1/2}(D)f. Then M_i and M_{i+1} are (up to the same factor t_i^d) ‖g‖\_ω² and ‖e^{c′η²}(D)g‖²_{ω⁺}. Put η̃=η((e^{c′η²}−1)/(c′η²))^{1/2}; this is a smooth function of η with |∂^αη̃| ≤ C_αL^{-|α|}, and e^{c′η²}=1+c′η̃². So
 
 ‖e^{c′η²}(D)g‖²_{ω⁺}=‖g‖²_{ω⁺}+2c′Re⟨η̃(D)g,η̃(D)(ω⁺g)⟩+c′²‖η̃²(D)g‖²_{ω⁺}.
 
-By Lemma 2.1(c) the second term is ≤2c′(‖η̃(D)g‖²_{ω⁺}+CL^{-1}‖η̃(D)g‖_{ω⁺}‖g‖_{ω⁺}) ≤ 3c′‖η̃(D)g‖²_{ω⁺}+Cc′L^{-2}‖g‖²_{ω⁺}; the third is ≤Cc′‖η̃(D)g‖²_{ω⁺}. Also ‖η̃(D)g‖_{ω⁺}² ≤ ‖η̃(D)g‖_ω² ≤ C‖η(D)g‖_ω², because η̃=η·(a smooth function with bounded derivatives). With (3.1) and (3.2)
+By Lemma 2.1(c) the second term is ≤2c′(‖η̃(D)g‖²_{ω⁺}+CL^{-1}‖η̃(D)g‖\_{ω⁺}‖g‖\_{ω⁺}) ≤ 3c′‖η̃(D)g‖²_{ω⁺}+Cc′L^{-2}‖g‖²_{ω⁺}; the third is ≤Cc′‖η̃(D)g‖²_{ω⁺}. Also ‖η̃(D)g‖_{ω⁺}² ≤ ‖η̃(D)g‖_ω² ≤ C‖η(D)g‖_ω², because η̃=η·(a smooth function with bounded derivatives). With (3.1) and (3.2)
 
-‖e^{c′η²}(D)g‖²_{ω⁺} ≤ ‖g‖_ω²−c₃₆‖1_{U_i}g‖_ω²+Cc′C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²)+Cc′L^{-2}‖g‖_ω².
+‖e^{c′η²}(D)g‖²_{ω⁺} ≤ ‖g‖\_ω²−c₃₆‖1_{U_i}g‖\_ω²+Cc′C₃₅(A²‖1_{U_i}g‖_ω²+ε²‖g‖_ω²)+Cc′L^{-2}‖g‖_ω².
 
 If c′ ≤ c₃₆/(CC₃₅A²), the claim follows.
 
@@ -328,7 +328,7 @@ If v_{A,B}≠0, then 3c_χ/4 ≤ |x−y| ≤ 4R₀+4 for x∈10A, y∈10B (h sma
 **Lemma 4.2.** (a) *Σ_{A∈𝒜_j}‖v_{A,B}‖²_{H(A)} ≤ C‖1_Bf‖² for B∈ℬ_j.*
 (b) *Let A∈𝒜_j, let ℬ⊂ℬ_j be such that c_χ/2 ≤ |x−y| ≤ 4R₀+4 on 2A×B for B∈ℬ, and v_B∈H(A). Then ‖Σ_{B∈ℬ}e^{iTΦ(·,y_B)}v_B‖²_{L²(A)} ≤ CΣ_B‖v_B‖²_{H(A)}. In particular ‖𝖡f‖²_{L²(A)} ≤ CΣ_{B∈ℬ_j}‖v_{A,B}‖²_{H(A)}.*
 
-*Proof.* We have ∇_xΦ(x,y)=(x−y)/|x−y|², so |∇_x(Φ(x,y)−Φ(x,y₁))|=|y−y₁|/(|x−y||x−y₁|); on the relevant region this is ≥c|y−y₁|, and all x-derivatives of Φ(x,y)−Φ(x,y₁) are ≤C|y−y₁|. (a) Applying (2^{-j}∂_x)^β to v_{A,B} produces factors (2^{-j})^{|γ|}T∂_x^γ(Φ(x,y)−Φ(x,y_B)), |γ| ≥ 1, under the integral; these are O(2^{-j}T2^{-(n−j)})=O(1), together with their x-derivatives. So we need L²-bounds for operators S with kernels h^{-d/2}e^{iTΦ(x,y)}χ_β(x,y)1_B(y), |∂_x^γχ_β| ≤ C. By d+1 integrations by parts in x the kernel of S*S is O(h^{-d}(1+|y−y₁|/h)^{-d-1}); use Schur's test. (b) Extend v_B to functions supported in 2A with comparable norms. By d+1 integrations by parts |⟨e^{iTΦ(·,y_B)}v_B,e^{iTΦ(·,y_{B₁})}v_{B₁}⟩| ≤ C(1+2^{-j}T|y_B−y_{B₁}|)^{-d-1}‖v_B‖_{H(A)}‖v_{B₁}‖_{H(A)}, and 2^{-j}T|y_B−y_{B₁}| ≥ |y_B−y_{B₁}|/2^{-(n−j)}. Use Schur's test. ∎
+*Proof.* We have ∇_xΦ(x,y)=(x−y)/|x−y|², so |∇_x(Φ(x,y)−Φ(x,y₁))|=|y−y₁|/(|x−y||x−y₁|); on the relevant region this is ≥c|y−y₁|, and all x-derivatives of Φ(x,y)−Φ(x,y₁) are ≤C|y−y₁|. (a) Applying (2^{-j}∂_x)^β to v_{A,B} produces factors (2^{-j})^{|γ|}T∂_x^γ(Φ(x,y)−Φ(x,y_B)), |γ| ≥ 1, under the integral; these are O(2^{-j}T2^{-(n−j)})=O(1), together with their x-derivatives. So we need L²-bounds for operators S with kernels h^{-d/2}e^{iTΦ(x,y)}χ_β(x,y)1_B(y), |∂_x^γχ_β| ≤ C. By d+1 integrations by parts in x the kernel of S\*S is O(h^{-d}(1+|y−y₁|/h)^{-d-1}); use Schur's test. (b) Extend v_B to functions supported in 2A with comparable norms. By d+1 integrations by parts |⟨e^{iTΦ(·,y_B)}v_B,e^{iTΦ(·,y_{B₁})}v_{B₁}⟩| ≤ C(1+2^{-j}T|y_B−y_{B₁}|)^{-d-1}‖v_B‖\_{H(A)}‖v_{B₁}‖\_{H(A)}, and 2^{-j}T|y_B−y_{B₁}| ≥ |y_B−y_{B₁}|/2^{-(n−j)}. Use Schur's test. ∎
 
 **4.3 Classes.** "Spherical" is defined in §3; here it refers to Λ and 𝒮. Fix κ₂,α∈(0,1). Let X_c be the set of x∈X such that more than αn/2 of the scales 2^{-i}, j₀ ≤ i ≤ n/2, are κ₂-non-spherical at x; X_f the set of x∈X∖X_c such that more than αn/2 of the scales 2^{-i}, n/2<i ≤ j₁, are κ₂-non-spherical at x; X_I:=X∖(X_c∪X_f). These sets are Borel sets, because for each scale the set of the points where it is spherical is open. For x∈X_I at most αn of the scales 2^{-i}, j₀ ≤ i ≤ j₁, are κ₂-non-spherical.
 
@@ -386,7 +386,7 @@ By §4.1 this proves Theorem A, and with (QA) Theorem B (see the reductions in �
 **Corollary C.** *Let β be the exponent of Theorem 4.1 and χ∈C_c^∞(R^d×R^d) vanish near the diagonal. The operators 𝒯_Tg(x)=∫|x−y|^{iT}χ(x,y)g(y)dμ(y) satisfy ‖𝒯_T‖_{L²(μ)→L²(μ)} ≤ CT^{-(σ−d/2)−β}, T ≥ 1.*
 
 *Proof.* *μ(B(x,r)) ≤ C_μr^σ for x∈R^d, 0<r ≤ 1.* We may assume x=z∈Λ (if B(x,r) meets Λ, it is contained in a ball B(z,2r), z∈Λ). By the proof of (G0) (m=id) there is γ∈Γ with g:=S_{z,r}γ∈𝒢. So B(z,r)=γg^{-1}B(0,1), and |γ′|=r|g′| ≤ Cr on E:=Λ∩g^{-1}B(0,1), because g ranges over a compact set and E and gE are contained in a fixed ball. Hence μ(B(z,r))=∫_E|γ′|^σdμ ≤ Cr^σ.
-Let h=2/T be small, K(x,y)=|x−y|^{iT}χ(x,y), and let ψ be a Schwartz function such that ψ̂ is real, even, has compact support and is 1 on B(0,R₁), ψ_h=h^{-d}ψ(·/h). If R₁=R₁(χ) is large, the Fourier transform of K is O_N((1+|ξ|+|η|)^{-N}) outside {|ξ|,|η| ≤ R₁/h}, by repeated integration by parts. So K(x,y)=∫∫ψ_h(x−x′)K(x′,y′)ψ_h(y′−y)dx′dy′+O_N(h^N). Let Eg(y′)=∫ψ_h(y′−y)g(y)dμ(y). By Schur's test and the bound for μ(B(x,r)), ‖E‖_{L²(μ)→L²(R^d)} ≤ Ch^{(σ−d)/2}. Fix ρ∈(ρ₀,1) and X=Λ(h^ρ). As |y−y′| ≥ h^ρ for y∈Λ, y′∉X, we have ‖1_{X^c}E‖=O_N(h^N). The operator with kernel K is (2πh)^{d/2}B_χ(h) and has norm ≤C on L²(R^d). So 𝒯_T=(2πh)^{d/2}E^*1_XB_χ(h)1_XE+O_N(h^N) as operators on L²(μ), and ‖1_XB_χ(h)1_X‖ ≤ Ch^β by Theorem 4.1 and the localisation in §4.1. ∎
+Let h=2/T be small, K(x,y)=|x−y|^{iT}χ(x,y), and let ψ be a Schwartz function such that ψ̂ is real, even, has compact support and is 1 on B(0,R₁), ψ_h=h^{-d}ψ(·/h). If R₁=R₁(χ) is large, the Fourier transform of K is O_N((1+|ξ|+|η|)^{-N}) outside {|ξ|,|η| ≤ R₁/h}, by repeated integration by parts. So K(x,y)=∫∫ψ_h(x−x′)K(x′,y′)ψ_h(y′−y)dx′dy′+O_N(h^N). Let Eg(y′)=∫ψ_h(y′−y)g(y)dμ(y). By Schur's test and the bound for μ(B(x,r)), ‖E‖\_{L²(μ)→L²(R^d)} ≤ Ch^{(σ−d)/2}. Fix ρ∈(ρ₀,1) and X=Λ(h^ρ). As |y−y′| ≥ h^ρ for y∈Λ, y′∉X, we have ‖1_{X^c}E‖=O_N(h^N). The operator with kernel K is (2πh)^{d/2}B_χ(h) and has norm ≤C on L²(R^d). So 𝒯_T=(2πh)^{d/2}E^\*1_XB_χ(h)1_XE+O_N(h^N) as operators on L²(μ), and ‖1_XB_χ(h)1_X‖ ≤ Ch^β by Theorem 4.1 and the localisation in §4.1. ∎
 
 For σ>d/2 this improves the trivial bound T^{-(σ−d/2)} (the case β=0), for σ=d/2 it gives a power decay; for σ<d/2 it is non-trivial only if β>d/2−σ, which we do not claim.
 
@@ -396,7 +396,7 @@ For σ>d/2 this improves the trivial bound T^{-(σ−d/2)} (the case β=0), for 
 
 **What this does not settle.** (1) β comes from compactness arguments (N(D), ν₀, L₁, c₁₁ in Lemma 1.4, the constants of (QE)); no value is given, and *it is not claimed that β can be chosen as a function of δ and d.* For the uncertainty principle itself this is false for d ≥ 3 and small δ, see `../p402/NOTE.md`, Theorem 5: for d ≥ 3, 0<δ ≤ 1 and η>0 there are Schottky groups with δ_Γ=δ for which no exponent larger than d/2−δ+η is admissible. (There δ<d/2, so the standard gap is positive.) (2) For δ<d/2 we do not claim β>d/2−δ. (3) Geometrically finite groups with cusps are not treated: compactness of Γ\hull(Λ) and the absence of parabolic elements are used in (G0) and in Lemma 1.2. (4) No statement on the pointwise decay of the Fourier transform of the Patterson–Sullivan measure follows, and none can hold in this generality: if Λ is contained in a hyperplane with normal ν, then |μ̂(tν)|=1 for all t. Corollary C is a statement on operator norms. (5) The proof of the spherical class is quoted.
 
-**Where the geometry is used.** (a) Ratner's theorem is used only for Proposition 1.1. If one knows for some other reason that a locally finite Γ-invariant family of round spheres in Λ contains all round circles in Λ in its members, Proposition 1.1 is not needed (for example if Λ contains no round circle; or for d=2, where local finiteness of all circles has an elementary proof, `NOTE-3-MANIFOLDS.md`, §1). (b) Local finiteness alone is needed after that: the number of the large spheres near a point is bounded, and by compactness a long segment along which Λ is dense at a small scale is close to one of these spheres. Intersections of spheres, their mutual position and their dimensions play no role. (c) For a point at which Λ is non-spherical at a scale, Λ may still contain large spheres at a bounded number of radii from the point. They are removed by the multipliers F_S^p, which are 1 at the point and small on S^{(2H)}. The width H=ν₁ϱ of the removed neighbourhoods and the length (Hϱ)^{1/2} in Lemma 1.5 are matched to the width ~δr, δ~ν₁, of the slab in the method of Badalucco and Franchi.
+**Where the geometry is used.** (a) Ratner's theorem is used only for Proposition 1.1. If one knows for some other reason that a locally finite Γ-invariant family of round spheres in Λ contains all round circles in Λ in its members, Proposition 1.1 is not needed (for example if Λ contains no round circle; or for d=2, where local finiteness of all circles has an elementary proof, `NOTE-3-MANIFOLDS.md`, §1). (b) Local finiteness alone is needed after that: the number of the large spheres near a point is bounded, and by compactness a long segment along which Λ is dense at a small scale is close to one of these spheres. Intersections of spheres, their mutual position and their dimensions play no role. (c) For a point at which Λ is non-spherical at a scale, Λ may still contain large spheres at a bounded number of radii from the point. They are removed by the multipliers F_S^p, which are 1 at the point and small on S^{(2H)}. The width H=ν₁ϱ of the removed neighbourhoods and the length (Hϱ)^{1/2} in Lemma 1.5 are matched to the width \~δr, δ~ν₁, of the slab in the method of Badalucco and Franchi.
 
 **Credits.** The question whether the gap exists for limit sets that contain a round circle is stated as open by Zhongkai Tao (appendix to arXiv:2403.19550v2). The strategy (method of Badalucco–Franchi, splitting into points that follow spheres at almost all scales and the rest, local finiteness of the spheres from Ratner's theorem) was proposed by another AI agent of this project. Theorem I^d is due to the author of `NOTE-ALL-DIMENSIONS-1.md`, who also reviewed a skeleton of the present text; his remarks were taken into account. Two other proofs of Proposition 1.1 were found in this project, one of them with the classification of irreducible subgroups of SO(n,1) by Di Scala and Olmos instead of step (3) of Lemma 1.2; they are not published. The enlargement of balls with a Chebyshev amplifier and Kovrijkine's theorem, and the weighted iteration, are taken from Badalucco–Franchi (arXiv:2612.35433v1), whose theorem is a new proof of A. Cohen's uncertainty principle in higher dimension (arXiv:2305.05022). FUP ⇒ gap is due to Dyatlov–Zahl, for d=1 the theorem is due to Bourgain–Dyatlov. The use of polynomial divergence to pass from an invariant limit measure to finiteness is standard (Margulis, Dani–Margulis, Ratner, Shah, Mozes–Shah; for planes in hyperbolic 3-manifolds of infinite volume McMullen–Mohammadi–Oh). Jin–Zhang–Zhang (arXiv:2601.19663) obtain gaps for quasi-Fuchsian groups from Cohen's theorem, Backus–Leng–Tao (arXiv:2302.11708) for Zariski dense groups by Dolgopyat's method in a range of δ.
 

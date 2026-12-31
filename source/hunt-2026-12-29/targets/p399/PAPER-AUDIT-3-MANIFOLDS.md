@@ -109,14 +109,14 @@ I re-derived the whole paper first. I read the earlier note, the two earlier rep
 ### 4.2 Section 4
 - **Lemma 4.2.** The kernel pieces have multipliers ≤ C2^{-10k}B. (a), (b): 8-20 = -12 per k in the squared norm. (c): 2^{-10k}·2^{5k}·2^{4k} = 2^{-k}, and one factor 1/L.
 - **Lemma 4.4, (4.4), (4.5).** cosh√t ≤ 1+t on [0,1]; |F-1| ≤ (1+|x|²)ψ ≤ 1. The strip has width (4δ+4δ²)r ≤ 5δr.
-- **Lemma 4.5.** *Support of the kernel of m:* s = δr/8 from m_loc, and N_*pq/ϱ ≤ c_4²μr/16 + 2N_*q/ϱ ≤ δr/8 from the product. *Size:* m_loc ≤ 2^{-10N} for |ξ-ξ_0| ≥ (D_*-1)ϱ, because 10N/s ≤ 80c_3ϱ/c_4²; here μ cancels. |F_S| ≤ 1, and |F_S| ≤ 16μ/κ_0 = 2^{-Θ} on S^{(2H)}; so F_S^p ≤ 2^{-10N}. *Lower bound:* F_S is even in ζ, so 1-F_S = O(|ζ|²) and the product is ≥ 1-O(1/ϱ) on B(ξ_0,2). *Cap:* the spectrum of av misses Ω, because 9+N/r_1 ≤ 9+c_1H/8 < c_1H/2. Thickness γ_0 at length ℓ = C_2μ^{1/2}ϱ follows from Lemma 3.6 for all segments. *Exponents:* cost 5C_3δrℓ = 5C_3C_2c_4·√δ·rH ≤ (1/8)c_2c_3√δ·rH; gain ≥ c_2c_3√δ·rH-1. *Error:* 4^N·2^{-5N} = 2^{-3N}.
+- **Lemma 4.5.** *Support of the kernel of m:* s = δr/8 from m_loc, and N_\*pq/ϱ ≤ c_4²μr/16 + 2N_\*q/ϱ ≤ δr/8 from the product. *Size:* m_loc ≤ 2^{-10N} for |ξ-ξ_0| ≥ (D_\*-1)ϱ, because 10N/s ≤ 80c_3ϱ/c_4²; here μ cancels. |F_S| ≤ 1, and |F_S| ≤ 16μ/κ_0 = 2^{-Θ} on S^{(2H)}; so F_S^p ≤ 2^{-10N}. *Lower bound:* F_S is even in ζ, so 1-F_S = O(|ζ|²) and the product is ≥ 1-O(1/ϱ) on B(ξ_0,2). *Cap:* the spectrum of av misses Ω, because 9+N/r_1 ≤ 9+c_1H/8 < c_1H/2. Thickness γ_0 at length ℓ = C_2μ^{1/2}ϱ follows from Lemma 3.6 for all segments. *Exponents:* cost 5C_3δrℓ = 5C_3C_2c_4·√δ·rH ≤ (1/8)c_2c_3√δ·rH; gain ≥ c_2c_3√δ·rH-1. *Error:* 4^N·2^{-5N} = 2^{-3N}.
 - **Lemma 4.6.** (1+δ/2)r^{(j)} and (1+δ/4)r^{(j)} are consecutive radii; K^{(1)}...K^{(j-1)}ε_j ≤ C_4^{k_*}e^{-c_5ϱ_j/2} by lacunarity. Only K_1 depends on R.
 - **Lemma 4.7.** b_{ξ_0} = ηa_{ξ_0}/Σa² has square-summable derivatives. C_7 does not depend on ε and R.
 
 ### 4.3 Section 5
 - The scale 2^l for Y_i is s_{i+l} for Λ'. Lemma 5.2: α-α/4-α/2 = α/4.
 - Lemma 5.3: dist(ξ,S) ≥ κ2^l-L ≥ (3/4)κ2^l ≥ κ_0 2^l, and |ξ| ≤ 3λ_i/(2c_Γ)+L < 2λ_i/c_Γ.
-- Lemma 5.4: W_{i+1}^{1/2} = W_i^{1/2}e^{c_*η²}, e^{c_*η²} = 1+c_*η̃². The gain -c_8‖1_U g‖² pays for Cc_*C_7K_1²‖1_U g‖². The errors are c_*(C_7ε²+L^{-2}), so they carry the same factor c_* as the reward. Total exponent -c_*αn̄/2+c_*αn̄/4.
+- Lemma 5.4: W_{i+1}^{1/2} = W_i^{1/2}e^{c_\*η²}, e^{c_\*η²} = 1+c_\*η̃². The gain -c_8‖1_U g‖² pays for Cc_\*C_7K_1²‖1_U g‖². The errors are c_\*(C_7ε²+L^{-2}), so they carry the same factor c_\* as the reward. Total exponent -c_\*αn̄/2+c_\*αn̄/4.
 
 ### 4.4 Section 6
 - Theorem 3 ⇒ Theorem 1: the stereographic factors and |γ'|^{±i/h} are unimodular; f → |γ'|(f∘γ) is an isometry of L²; ρ = (1+ρ_0)/2.
@@ -136,7 +136,7 @@ I re-derived the whole paper first. I read the earlier note, the two earlier rep
 - Lemma 8.3: three increasing sequences in {0,...,n} and r_1. Lemma 8.4: N_Γ(5) circles, 2N_Γ(5)² crossing points. The constants do not depend on κ and α; this is essential and true.
 - Lemma 8.5: (L) w ≥ (3/4)n-(3/64)n, ab' ≥ 2^{-19n/64}, exponent -13n/128.
 - Lemma 8.6: v_{A,B} = 0 if B misses X_{p'}; every pair is counted once.
-- Lemma 8.7: j_1-j_0 ≤ (1+4+32)(G+𝓛)+(4+8)(j_0+αn)+w_0. The delicate step is (γ): the right end of a bad window W_1 in [b_k,i] is an interior point of F_k, so the y-type changes there, hence l_1 > l ≥ 1 and |W_1| < 2|R'_{l_1}| with disjoint R'_{l_1} ⊂ [i_1',i]. Correct.
+- Lemma 8.7: j_1-j_0 ≤ (1+4+32)(G+𝓛)+(4+8)(j_0+αn)+w_0. The delicate step is (γ): the right end of a bad window W_1 in [b_k,i] is an interior point of F_k, so the y-type changes there, hence l_1 > l ≥ 1 and |W_1| < 2|R'\_{l_1}| with disjoint R'_{l_1} ⊂ [i_1',i]. Correct.
 
 ### 4.7 Section 9
 𝓛 ≤ 2αn+2n/N_κ+2, 2^{j_0} ≤ C2^{n/10400}, τ = -1/1300+1/5200+3/15600+1/10400 = -3/10400 < -1/5200.
@@ -145,7 +145,7 @@ I re-derived the whole paper first. I read the earlier note, the two earlier rep
 Bad intervals carry at most Σ4^{-k} = 1/3 of the mass. |E_1| ≥ γ/2 and 2jd < γ/2 allow N points with |x_i-x_j| ≥ |i-j|d. The Lagrange polynomial is ≤ (2/d)^{N-1}/(N-1)! times the maximum, N^{N-1}/(N-1)! ≤ e^N. The remainder is ≤ 2^{1-N}(1+2πλ) ≤ 1/2 for N = ⌈4πe(λ+1)⌉.
 
 ### 4.9 Order of the constants (no circle)
-Γ → R_0, c_Γ → N_Γ(·), c_0, ν_0 → L_2, L_1, c_1 → C_2, γ_0; κ_*, C_1 → C_11, C_12, C_10, c_9, q_0, C_13, κ_1, C_9 → κ → α → [κ_0, r_* → c_3, C_3, c_4, D_*, N_*, q → μ → δ → C_4, C_5, c_5, c_6 → k_*, C_6, c_7 → C_7 → ε → l_0, L → l_1, R → K_0, K_1 → c_* → β_0] → β_1 → ρ_0 → β → h_0. D_*, N_*, q do not depend on μ; C_7 does not depend on ε, R; C_13 does not depend on κ, α; β_1 does not depend on ρ_0. Each of these facts is used, and each is true.
+Γ → R_0, c_Γ → N_Γ(·), c_0, ν_0 → L_2, L_1, c_1 → C_2, γ_0; κ_\*, C_1 → C_11, C_12, C_10, c_9, q_0, C_13, κ_1, C_9 → κ → α → [κ_0, r_\* → c_3, C_3, c_4, D_\*, N_\*, q → μ → δ → C_4, C_5, c_5, c_6 → k_\*, C_6, c_7 → C_7 → ε → l_0, L → l_1, R → K_0, K_1 → c_\* → β_0] → β_1 → ρ_0 → β → h_0. D_\*, N_\*, q do not depend on μ; C_7 does not depend on ε, R; C_13 does not depend on κ, α; β_1 does not depend on ρ_0. Each of these facts is used, and each is true.
 
 ## 5. Second derivations
 
@@ -154,7 +154,7 @@ Let U be the set of all steps in windows of kind (0) and in windows counted in G
 
 *Claim. Every bad window W = [i,i'] other than W_0 lies in an interval I_W ⊂ [0,n] with |I_W ∩ U_+| ≥ |I_W|/9.*
 
-By the reflection j → n-j we may assume r_k ≥ q_0. Let I_W = [r_k,i']. By (8.8) |I_W| < 3(i-r_k). The steps in [r_k,b_k] belong to U_+: for k ≥ 2 by Lemma 8.2(b), for k = 1 since b_1 ≤ j_0+αn. The interval [b_k,i] is a union of windows of x-type F_k. If W_1 = [i_1,i_1'] is a bad one with y-type F'_{l_1}, then i_1' is an interior point of F_k, so F'_{l_1} ends there, i_1' = n-b̂_{l_1}, and l_1 > l because F'_l lies to the right. So l_1 ≥ 2, r̂_{l_1} ≥ q_0, and (8.8) gives |W_1| < 2|R'_{l_1}| with R'_{l_1} ⊂ [i_1',i] ∩ U. These intervals R' are disjoint for different W_1. So i-b_k ≤ 3|U ∩ [b_k,i]|, and i-r_k ≤ 3|U_+ ∩ [r_k,i]|. This proves the claim.
+By the reflection j → n-j we may assume r_k ≥ q_0. Let I_W = [r_k,i']. By (8.8) |I_W| < 3(i-r_k). The steps in [r_k,b_k] belong to U_+: for k ≥ 2 by Lemma 8.2(b), for k = 1 since b_1 ≤ j_0+αn. The interval [b_k,i] is a union of windows of x-type F_k. If W_1 = [i_1,i_1'] is a bad one with y-type F'\_{l_1}, then i_1' is an interior point of F_k, so F'\_{l_1} ends there, i_1' = n-b̂_{l_1}, and l_1 > l because F'\_l lies to the right. So l_1 ≥ 2, r̂_{l_1} ≥ q_0, and (8.8) gives |W_1| < 2|R'\_{l_1}| with R'\_{l_1} ⊂ [i_1',i] ∩ U. These intervals R' are disjoint for different W_1. So i-b_k ≤ 3|U ∩ [b_k,i]|, and i-r_k ≤ 3|U_+ ∩ [r_k,i]|. This proves the claim.
 
 Choose finitely many of the I_W with the same union such that no point is in more than two of them. Then all bad windows other than W_0 have total length ≤ 9·2·|U_+|, and
 
@@ -216,7 +216,7 @@ Is a sentence stronger than the theorem behind it? Only F3, and in a harmless wa
 ## 7. Attempts to break the statements
 - *Λ a circle:* one window W_0, equal circles, exponent 1/2 for the circle pair. *Λ a Cantor set in a circle:* no circles in Λ, all scales are non-circular. *Trivial and cyclic groups:* F6 and the area bound.
 - *Two circles of Λ at a right angle:* the worst pair; the gain h^{1/4} is attained, so (E3) is sharp up to the logarithm. Nearly right angles: Section 5.2 shows that nothing is lost.
-- *A circle of radius just below ϱ through ξ_0:* allowed in Lemma 4.5, not removed, and handled by Step 3 of Lemma 3.6. *H = ϱ, Λ^* empty, F_k of length 0, windows of length 1, two double types at once:* all covered.
+- *A circle of radius just below ϱ through ξ_0:* allowed in Lemma 4.5, not removed, and handled by Step 3 of Lemma 3.6. *H = ϱ, Λ^\* empty, F_k of length 0, windows of length 1, two double types at once:* all covered.
 - *Does κ or α enter a block constant?* No: in Section 8 the points are κ_1-close to the circles that they follow, and κ_1 depends only on Γ.
 - *Does Proposition 5.1 contradict the threshold a+b > 1 of Peng-Tang-Zheng?* No: here X is porous at all scales (a = 1).
 - I found no counterexample to any statement.

@@ -163,7 +163,7 @@ As 𝔅 is a bilinear form on R^{d+2}, rank(M_{ij}) ≤ d+2. By (1.2) M_{ij}=1/�
 
  |det B| ≥ cρ^{2a₂L}−Cρ^{1−2a₂−2(L−2)a}.
 
-Here 2a₂L=1/32, and the second exponent is >7/8, because 2a₂+2(L−2)a=1/8−7/(32L). So det B≠0 for small ρ, and (M_{ij}−M_{i0})_{0 ≤ i<L, 1 ≤ j ≤ L} has rank L=d+3. But its columns are linear combinations of the columns of (M_{ij}), whose rank is ≤ d+2. This contradiction proves Step 3, with the same a, a₂ and κ₁ as in the text. ∎
+Here 2a₂L=1/32, and the second exponent is >7/8, because 2a₂+2(L−2)a=1/8−7/(32L). So det B≠0 for small ρ, and (M_{ij}−M_{i0})\_{0 ≤ i<L, 1 ≤ j ≤ L} has rank L=d+3. But its columns are linear combinations of the columns of (M_{ij}), whose rank is ≤ d+2. This contradiction proves Step 3, with the same a, a₂ and κ₁ as in the text. ∎
 
 ## 6. Numerical tests (no part of a proof; programs and outputs in `checks/spheres-of-half-dimension-audit-a`)
 

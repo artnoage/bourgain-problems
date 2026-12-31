@@ -16,11 +16,11 @@ This is the improvement over the volume bound. Γ is *normalised* if Λ_Γ≠S^d
 
 No Zariski density is assumed; Λ_Γ may contain round spheres or be contained in one. In [U] this was proved for odd d ≥ 3 and δ_Γ ≥ (d−1)/2+η. Together with earlier results we obtain the complete answer for the uncertainty principle.
 
-**Corollary 1 (dichotomy in every dimension).** *Let d ≥ 1 and 0<δ<d, and let e_*(d,δ) be the infimum of e(Γ) over all normalised Γ ⊂ Isom(H^{d+1}) with δ_Γ=δ (inf∅=+∞). Then*
+**Corollary 1 (dichotomy in every dimension).** *Let d ≥ 1 and 0<δ<d, and let e_\*(d,δ) be the infimum of e(Γ) over all normalised Γ ⊂ Isom(H^{d+1}) with δ_Γ=δ (inf∅=+∞). Then*
 
  e_*(d,δ)>0 *if and only if* δ>⌊(d−1)/2⌋.
 
-*Moreover, for every η>0 the infimum of e_*(d,δ) over ⌊(d−1)/2⌋+η ≤ δ<d is positive.*
+*Moreover, for every η>0 the infimum of e_\*(d,δ) over ⌊(d−1)/2⌋+η ≤ δ<d is positive.*
 
 The parts of this statement are due to: Bourgain–Dyatlov, arXiv:1704.02909v2 (d=1); P402, Theorem 6 (d=2); [U], Theorem U (odd d ≥ 3); Theorem E (even d ≥ 4); ALLDIM, Theorem D(b) (e_*(d,δ)=0 for d ≥ 3, δ ≤ ⌊(d−1)/2⌋).
 
@@ -94,7 +94,7 @@ We have 𝔅(D_xh,𝐯(x))=0, so F(x,U) ⊂ {ω: 𝔅(ω,𝐯(x))=0}=F(x,R^d). (
 
 (L1) If dim A=dim B and A ⊂^ϵ B, then d(A,B)=‖P_{B^⊥}P_A‖ ≤ ϵ (if ϵ<1), so also B ⊂^ϵ A. If dim A>dim B, then A ⊂^ϵ B implies ϵ ≥ 1. If A ⊂^ϵ B and B ⊂^{ϵ′} B′, ϵ ≤ 1, then A ⊂^{ϵ+2ϵ′} B′. If g is invertible and A ⊂^ϵ B, then gA ⊂^{ϵ₁} gB with ϵ₁=‖g‖‖g^{-1}‖ϵ.
 
-(L2) *Let dim S=dim S′, d(S,S′) ≥ ϵ₁>0. There is a subspace S₁ ⊂ S with dim S₁=dim S−1 such that dist(x,S),dist(x,S′) ≤ ϵ₂ implies dist(x,S₁) ≤ 3ϵ₂/ϵ₁.* Proof: let T=P_{S′^⊥}|_S, σ=‖T‖=d(S,S′), α∈S and β unit vectors with Tα=σβ, T^Tβ=σα, S₁=S∩α^⊥. Write x=l+r, l∈S, |r| ≤ ϵ₂. Then σ|⟨l,α⟩|=|⟨Tl,β⟩| ≤ |P_{S′^⊥}l| ≤ 2ϵ₂. ∎
+(L2) *Let dim S=dim S′, d(S,S′) ≥ ϵ₁>0. There is a subspace S₁ ⊂ S with dim S₁=dim S−1 such that dist(x,S),dist(x,S′) ≤ ϵ₂ implies dist(x,S₁) ≤ 3ϵ₂/ϵ₁.* Proof: let T=P_{S′^⊥}|\_S, σ=‖T‖=d(S,S′), α∈S and β unit vectors with Tα=σβ, T^Tβ=σα, S₁=S∩α^⊥. Write x=l+r, l∈S, |r| ≤ ϵ₂. Then σ|⟨l,α⟩|=|⟨Tl,β⟩| ≤ |P_{S′^⊥}l| ≤ 2ϵ₂. ∎
 
 (L3) *Let F be a subspace, x∉F, dist(y,F) ≥ c₁>0 and dist(y,F+Rx) ≤ ϵ<c₁. Then d(F+Rx,F+Ry) ≤ ϵ/c₁.* Proof: for a unit vector z=f+ty∈F+Ry we have |t|dist(y,F)=dist(z,F) ≤ 1, so dist(z,F+Rx) ≤ |t|ϵ ≤ ϵ/c₁; use (L1). ∎
 
@@ -150,7 +150,7 @@ and N(𝖠′∩B(x,r))q ⪅ ν′(B(x,Cr)), so N(𝖠′∩B(x,r)) ⪅ ϱ^{-ε�
 
  T(a′,b′)={t∈[0,ϱ^{ε₀}]: t(a′−b′)∈𝖠_ϱ−𝖠_ϱ+B̄(0,2ϱ)} *has Lebesgue measure* ⪆ ϱ^{ε₀}.
 
-Let W ⊂ R^d be a subspace with dim W ≤ p−1. For fixed b′ the points a′∈𝖠_ϱ with dist(a′−b′,W) ≤ ϱ^{c₆} lie in ≤ Cϱ^{-c₆(p−1)} balls of radius ϱ^{c₆}, so their number is ⪅ ϱ^{c₆η−ε₅}N₁ ≤ ϱ^{c₆η/2}N₁. If ε₃ is small (*), the number of all pairs (a′,b′)∈𝖠_ϱ² with dist(a′−b′,W) ≤ ϱ^{c₆} is therefore <#𝒫. So we find successively (a′_i,b′_i)∈𝒫, 1 ≤ i ≤ p, such that y_i=a′_i−b′_i has distance >ϱ^{c₆} from span(y₁,…,y_{i−1}). Let V=span(y₁,…,y_p)∈Gr(p,d) and
+Let W ⊂ R^d be a subspace with dim W ≤ p−1. For fixed b′ the points a′∈𝖠_ϱ with dist(a′−b′,W) ≤ ϱ^{c₆} lie in ≤ Cϱ^{-c₆(p−1)} balls of radius ϱ^{c₆}, so their number is ⪅ ϱ^{c₆η−ε₅}N₁ ≤ ϱ^{c₆η/2}N₁. If ε₃ is small (\*), the number of all pairs (a′,b′)∈𝖠_ϱ² with dist(a′−b′,W) ≤ ϱ^{c₆} is therefore <#𝒫. So we find successively (a′\_i,b′\_i)∈𝒫, 1 ≤ i ≤ p, such that y_i=a′\_i−b′\_i has distance >ϱ^{c₆} from span(y₁,…,y_{i−1}). Let V=span(y₁,…,y_p)∈Gr(p,d) and
 
  Y={Σ_it_iy_i: t_i∈T(a′_i,b′_i)} ⊂ V∩(p𝖠−p𝖠+B(0,2pϱ)).
 
@@ -196,7 +196,7 @@ By transposition there are the same inequalities for P, with X_ku−X_k′u′.
 (i) So I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)dζdP″(u), P″=φ̂(H·)^{-1}P, |P″| ≤ 2P. By the Cauchy–Schwarz inequality in ζ (with a Schwartz function that is ≥ 1 on the support of F_ν)
  |I(H)|² ≤ ‖F_ν‖₂²·C_N∫∫(1+M|H(u−u′)|)^{-N}dP(u)dP(u′) ≤ Cϱ^{-d}Q(ν)Σ_{i ≥ 0}2^{-iN}(P⊗P){|u−u′| ≤ 2^iϱ/ρ₀} ≤ Cϱ^{-d}Q(ν)ρ₀^{-d}Q(P)
 by (2.1), if N>d.
-(ii) Put also F_P=P″∗φ_ϱ. Then |F_P| ≤ 2P∗φ_ϱ, ‖F_P‖₂² ≤ Cϱ^{-d}Q(P), and I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu. Write ζ=ζ₁+ζ₂∈V⊕V^⊥, u=u₁+u₂∈W⊕W^⊥; on the supports |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase M⟨ζ,Hu⟩ is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. The kernel e^{iM⟨ζ₁,P_VHP_Wu₁⟩} on bounded balls of V×W is, by the singular value decomposition, a product of p kernels e^{iMσ_ist}, s,t∈[−C,C], with σ₁=σ; the first one has norm ≤ C(ϱ/σ)^{1/2} on L² by Plancherel's theorem, the others ≤ C. So the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. We integrate over ζ₂ and u₂, which vary in sets of volume ≤ Cw^p, with the Cauchy–Schwarz inequality. ∎
+(ii) Put also F_P=P″∗φ_ϱ. Then |F_P| ≤ 2P∗φ_ϱ, ‖F_P‖₂² ≤ Cϱ^{-d}Q(P), and I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu. Write ζ=ζ₁+ζ₂∈V⊕V^⊥, u=u₁+u₂∈W⊕W^⊥; on the supports |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase M⟨ζ,Hu⟩ is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. The kernel e^{iM⟨ζ₁,P_VHP_Wu₁⟩} on bounded balls of V×W is, by the singular value decomposition, a product of p kernels e^{iMσ_ist}, s,t∈[−C,C], with σ₁=σ; the first one has norm ≤ C(ϱ/σ)^{1/2} on L² by Plancherel's theorem, the others ≤ C. So the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖\_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. We integrate over ζ₂ and u₂, which vary in sets of volume ≤ Cw^p, with the Cauchy–Schwarz inequality. ∎
 
 (3.3) *Norms of products.* If (3.1) holds for X₁,…,X_ℓ and ℓ ≤ k, then P(|‖X₁⋯X_ℓ‖−t| ≤ ρ) ≤ CM^{ε₅}ρ^κ for all t and ρ∈[M^{-1},1], C=C(C₀,k): since ‖X₁⋯X_ℓ‖=∏‖X_i‖, condition on X₂,…,X_ℓ.
 
@@ -243,7 +243,7 @@ Let k₂,ε₅^{(2)},ε₆^{(2)} be the constants of Proposition 2 for ε=ε₂.
 
 In the proof C depends on C₀ and all these constants, and M is large in terms of them.
 
-*Step 0: planes in ν₀ and P₀.* 𝒥 is the integral of a fixed non-negative function with respect to ν₀⊗P₀, hence additive in both measures. As long as this is possible we choose disjoint Borel sets D₁,D₂,… of the form D_i=E_i^{(ϱ^{1−a/2})}∩B(0,C₀)∖(D₁∪…∪D_{i−1}) with ν₀(D_i) ≥ ϱ^{ε′}, E_i=ξ_i+V_i an affine p-plane. The procedure ends. For the rest R=B(0,C₀)∖∪D_i we have ν₀(R∩E^{(ϱ^{1−a/2})})<ϱ^{ε′} for every affine p-plane E. If ν₀(R) ≤ ϱ^{ε₇}, the part of 𝒥 that belongs to R is ≤ ϱ^{ε₇}. Otherwise ν₀(R)^{-1}ν₀|_R has ball masses ≤ M^{ε₅+ε₇}r^{p−1+η} and gives mass <ϱ^{ε′−ε₇} ≤ ϱ^{ε′/2} to E^{(ϱ^{1−ε′/2})}, and Proposition 2 shows that this part is ≤ M^{-ε₆^{(3)}}. In the same way we choose D′_{i′},E′_{i′}=ξ′_{i′}+W_{i′} for P₀. With the normalised restrictions ν_i of ν₀ to D_i and P_{i′} of P₀ to D′_{i′}
+*Step 0: planes in ν₀ and P₀.* 𝒥 is the integral of a fixed non-negative function with respect to ν₀⊗P₀, hence additive in both measures. As long as this is possible we choose disjoint Borel sets D₁,D₂,… of the form D_i=E_i^{(ϱ^{1−a/2})}∩B(0,C₀)∖(D₁∪…∪D_{i−1}) with ν₀(D_i) ≥ ϱ^{ε′}, E_i=ξ_i+V_i an affine p-plane. The procedure ends. For the rest R=B(0,C₀)∖∪D_i we have ν₀(R∩E^{(ϱ^{1−a/2})})<ϱ^{ε′} for every affine p-plane E. If ν₀(R) ≤ ϱ^{ε₇}, the part of 𝒥 that belongs to R is ≤ ϱ^{ε₇}. Otherwise ν₀(R)^{-1}ν₀|\_R has ball masses ≤ M^{ε₅+ε₇}r^{p−1+η} and gives mass <ϱ^{ε′−ε₇} ≤ ϱ^{ε′/2} to E^{(ϱ^{1−ε′/2})}, and Proposition 2 shows that this part is ≤ M^{-ε₆^{(3)}}. In the same way we choose D′\_{i′},E′\_{i′}=ξ′\_{i′}+W_{i′} for P₀. With the normalised restrictions ν_i of ν₀ to D_i and P_{i′} of P₀ to D′_{i′}
 
 (3.6) 𝒥(ν₀;X₁,…,X_k;P₀) ≤ 2M^{-ε₇}+2M^{-ε₆^{(3)}}+max_{i,i′}𝒥(ν_i;X₁,…,X_k;P_{i′}).
 
@@ -265,7 +265,7 @@ The root is (V_i,ν_i⁰). (V,ν) is a *leaf* if Q(ν) ≤ ϱ^{p−1/4}. Let (V,
 
 (3.9) 𝒥(ν;X_{j+1},…,X_m;P) ≤ e₀+(Σ_cP(c)𝒥(ν^{(c)};X_{j+2},…,X_m;P))^{1/2}, e₀=ϱ^{ε″/2}+M^{-ε₆^{(2)}},
 
-c running through the classes ≠∗. We have to show that the contribution of ∗ is ≤ e₀. We may assume P(∗)>ϱ^{ε″/2}. Let X have the law of X_{j+1} under the condition X_{j+1}∈∗, let ν^♭ be the law of X^Tξ, ξ∼ν; by Lemma 1(i) the contribution is ≤ 𝒥(ν^♭;X_{j+2},…,X_m;P). Let E=ξ₀+V′ be an affine p-plane. The event d(X^TV,V′) ≤ ϑ_{j+1} has probability ≤ ϱ^{ε″/2}. If x is a value of X with d(x^TV,V′)>ϑ_{j+1}, let α be a unit vector in x^TV with |P_{V′^⊥}α|=‖P_{V′^⊥}|_{x^TV}‖>ϑ_{j+1}, a maximal singular vector. If ξ,ξ₁∈V^{(w_j)} are such that x^Tξ,x^Tξ₁∈E^{(w_j)}, and v,v₁ are their projections to V, then |P_{V′^⊥}x^T(v−v₁)| ≤ Cw_j, and so |⟨x^T(v−v₁),α⟩| ≤ Cw_j/ϑ_{j+1}=Cϱ^{a/2}. So all these ξ lie in the Cϱ^{a/2}-neighbourhood of one affine (p−1)-plane, and by (3.8) they have ν-measure ≤ Cϱ^{-(p−1)a/2}M^{ε′+ε₅}ϱ^{(p−1+η)a/2} ≤ Cϱ^{aη/4}. Hence ν^♭(E^{(ϱ^{1−ε₂})}) ≤ ν^♭(E^{(w_j)}) ≤ ϱ^{ε″/2}+Cϱ^{aη/4}<ϱ^{ε₂}. ν^♭ has ball masses ≤ CM^{ε′+ε₅}r^{p−1+η} ≤ M^{ε₅^{(2)}}r^{p−1+η}, and Proposition 2 gives 𝒥(ν^♭;X_{j+2},…,X_m;P) ≤ M^{-ε₆^{(2)}}.
+c running through the classes ≠∗. We have to show that the contribution of ∗ is ≤ e₀. We may assume P(∗)>ϱ^{ε″/2}. Let X have the law of X_{j+1} under the condition X_{j+1}∈∗, let ν^♭ be the law of X^Tξ, ξ∼ν; by Lemma 1(i) the contribution is ≤ 𝒥(ν^♭;X_{j+2},…,X_m;P). Let E=ξ₀+V′ be an affine p-plane. The event d(X^TV,V′) ≤ ϑ_{j+1} has probability ≤ ϱ^{ε″/2}. If x is a value of X with d(x^TV,V′)>ϑ_{j+1}, let α be a unit vector in x^TV with |P_{V′^⊥}α|=‖P_{V′^⊥}|\_{x^TV}‖>ϑ_{j+1}, a maximal singular vector. If ξ,ξ₁∈V^{(w_j)} are such that x^Tξ,x^Tξ₁∈E^{(w_j)}, and v,v₁ are their projections to V, then |P_{V′^⊥}x^T(v−v₁)| ≤ Cw_j, and so |⟨x^T(v−v₁),α⟩| ≤ Cw_j/ϑ_{j+1}=Cϱ^{a/2}. So all these ξ lie in the Cϱ^{a/2}-neighbourhood of one affine (p−1)-plane, and by (3.8) they have ν-measure ≤ Cϱ^{-(p−1)a/2}M^{ε′+ε₅}ϱ^{(p−1+η)a/2} ≤ Cϱ^{aη/4}. Hence ν^♭(E^{(ϱ^{1−ε₂})}) ≤ ν^♭(E^{(w_j)}) ≤ ϱ^{ε″/2}+Cϱ^{aη/4}<ϱ^{ε₂}. ν^♭ has ball masses ≤ CM^{ε′+ε₅}r^{p−1+η} ≤ M^{ε₅^{(2)}}r^{p−1+η}, and Proposition 2 gives 𝒥(ν^♭;X_{j+2},…,X_m;P) ≤ M^{-ε₆^{(2)}}.
 
 *Iteration.* For a leaf λ reached through the classes c₁,…,c_{j} let j(λ)=j, P(λ)=∏P(c_i), and let (V_λ,ν_λ) be the pair. As Σ_λP(λ) ≤ 1, induction with (3.9), (x+y)^{1/2} ≤ x^{1/2}+y^{1/2} and Hölder's inequality Σ_cP(c)x_c^θ ≤ (Σ_cP(c)x_c)^θ (0<θ ≤ 1) give, if m ≥ k₁+k₂,
 
@@ -357,11 +357,11 @@ Since |p_R−q_j| ≥ c, we have |y_R|∈[c,C], |z₂| ≤ ρ^{-c₅}, c ≤ |y_
 
 (4.6) d(R_êV₁,V₂′) ≤ 2ρ^{1/3} *for all R∈ℬ. Here V₁,V₂′,z₂ do not depend on R.*
 
-*What (4.6) says about ê.* Let a=P_{V₁}ê, b=P_{V₂′^⊥}ê, a′=P_{V₂′}ê, so ê=a′+b, and let Θ=P_{V₂′^⊥}|_{V₁}, σ=‖Θ‖=d(V₁,V₂′). For x∈V₁, R_êx=x−2⟨x,a⟩ê, so by (4.6) P_{V₂′^⊥}x=2⟨x,a⟩b+O(ρ^{1/3})|x|, that is
+*What (4.6) says about ê.* Let a=P_{V₁}ê, b=P_{V₂′^⊥}ê, a′=P_{V₂′}ê, so ê=a′+b, and let Θ=P_{V₂′^⊥}|\_{V₁}, σ=‖Θ‖=d(V₁,V₂′). For x∈V₁, R_êx=x−2⟨x,a⟩ê, so by (4.6) P_{V₂′^⊥}x=2⟨x,a⟩b+O(ρ^{1/3})|x|, that is
 
 (4.7) Θ=2b⊗a+O(ρ^{1/3}), σ=2|a||b|+O(ρ^{1/3}).
 
-As R_ê²=1, also d(R_êV₂′,V₁) ≤ 2ρ^{1/3}, and so P_{V₁^⊥}|_{V₂′}=2(P_{V₁^⊥}ê)⊗a′+O(ρ^{1/3}). Finally |a|=|a′|+O(ρ^{1/3}), because P_{V₁}=R_êP_{V₂′}R_ê+O(ρ^{1/3}) and R_êê=−ê.
+As R_ê²=1, also d(R_êV₂′,V₁) ≤ 2ρ^{1/3}, and so P_{V₁^⊥}|\_{V₂′}=2(P_{V₁^⊥}ê)⊗a′+O(ρ^{1/3}). Finally |a|=|a′|+O(ρ^{1/3}), because P_{V₁}=R_êP_{V₂′}R_ê+O(ρ^{1/3}) and R_êê=−ê.
 
 *Case 1: σ ≥ ρ^{1/9}.* Let β∈V₂′^⊥ be a unit vector with Θα=σβ for a unit vector α∈V₁, and α′∈V₂′ a unit vector with (P_{V₁^⊥}|_{V₂′})^Tβ′=σα′ for a unit vector β′∈V₁^⊥ (the norm of this map is also σ). By (4.7) β=2σ^{-1}⟨a,α⟩b+O(ρ^{1/3−1/9}), so b=±|b|β+O(ρ^{2/9}). In the same way a′=±|a′|α′+O(ρ^{2/9}). Write |a′|=cos φ, |b|=sin φ, φ∈[0,π/2]. Then sin 2φ=2|a′||b|=σ+O(ρ^{1/3}), so |φ−φ_j| ≤ Cρ^{1/6} for φ₁=½arcsin σ or φ₂=π/2−φ₁. (For φ,φ₁∈[0,π/4], sin 2φ−sin 2φ₁=2cos(φ+φ₁)sin(φ−φ₁) and π/2−φ−φ₁ ≥ |φ−φ₁|, so |sin 2φ−sin 2φ₁| ≥ c|φ−φ₁|²; the other half is symmetric.) So ê or −ê is within Cρ^{1/6} of one of the four vectors u=cos φ_jα′±sin φ_jβ, *which do not depend on R*. By (1.6) with x=q₁, z=y_R
 
@@ -515,7 +515,7 @@ This proves the second statement (for η>1 use η=1). For δ>m apply it with η=
 (a) As δ_Γ ≤ d/2<d, Λ_Γ≠S^d and we may normalise Γ. By Dyatlov–Zahl, arXiv:1504.06589v3, Theorem 3 (see [U, (Q8)]; there also groups with orientation reversing elements are discussed), i(Γ) ≥ e(Γ) ≥ ε(d,η).
 (b) Let η₀=1/4 for odd d and η₀=3/4 for even d, so that ⌊(d−1)/2⌋+η₀=d/2−1/4. Let ε(d)=½ε(d,η₀) ≤ 1/4. If δ_Γ<d/2−1/4, then the resolvent is holomorphic in {Im λ>−1/4} ⊃ {Im λ>−ε(d)}. If d/2−1/4 ≤ δ_Γ ≤ d/2+ε(d), then δ_Γ<d, and the FUP holds with the exponent d/2−δ_Γ+ε(d,η₀) ≥ ε(d)>0; use the same theorem of Dyatlov and Zahl. ∎
 
-**Proof of Corollary 3.** It is enough to consider a value p that p_n takes for infinitely many n, and only these n. Let S_n be the round p-sphere containing Λ_{Γ_n}. By [U, (Q8)], e(Γ_n) ≤ i(Γ_n)→0, and by [U, (7.1)], e(Γ_n)=β_{S_n}^*(Λ_{Γ_n})−(p/2−δ). If Λ_{Γ_n}=S_n, then δ=p and e(Γ_n) ≥ p/2 by [U, Corollary 2(i)], which is possible only for finitely many n. For the other n, by [U, Lemma 7.1], the group Γ_n|_{S_n} ⊂ Isom(H^{p+1}) is non-elementary and convex cocompact with limit set Λ_{Γ_n}≠S_n and exponent δ, p ≥ 1. We normalise it. Then e(Γ_n)=e(Γ_n|_{S_n}) ≥ e_*(p,δ). If δ>⌊(p−1)/2⌋, the right side is a positive constant by Corollary 1 in dimension p, a contradiction. So δ ≤ ⌊(p−1)/2⌋ ≤ ⌊(d−1)/2⌋. ∎
+**Proof of Corollary 3.** It is enough to consider a value p that p_n takes for infinitely many n, and only these n. Let S_n be the round p-sphere containing Λ_{Γ_n}. By [U, (Q8)], e(Γ_n) ≤ i(Γ_n)→0, and by [U, (7.1)], e(Γ_n)=β_{S_n}^\*(Λ_{Γ_n})−(p/2−δ). If Λ_{Γ_n}=S_n, then δ=p and e(Γ_n) ≥ p/2 by [U, Corollary 2(i)], which is possible only for finitely many n. For the other n, by [U, Lemma 7.1], the group Γ_n|\_{S_n} ⊂ Isom(H^{p+1}) is non-elementary and convex cocompact with limit set Λ_{Γ_n}≠S_n and exponent δ, p ≥ 1. We normalise it. Then e(Γ_n)=e(Γ_n|\_{S_n}) ≥ e_\*(p,δ). If δ>⌊(p−1)/2⌋, the right side is a positive constant by Corollary 1 in dimension p, a contradiction. So δ ≤ ⌊(p−1)/2⌋ ≤ ⌊(d−1)/2⌋. ∎
 
 (In particular p_n ≥ 3 for all large n. By [U, Corollary 3] also the sphere exponents α_{S_n}(Γ_n) tend to 0.)
 

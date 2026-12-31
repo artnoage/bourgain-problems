@@ -238,7 +238,7 @@ Let d=2p, p ≥ 2, and β as in §1. We go through [E, §§3–5] and list every
 
 **5.2 Counting group elements** ([E, §4]). *[E, Proposition 5] holds with c₂=β/20000.* The lower bound for δ is used there as follows.
  1. *Lemma 3* (#{γ: λ_γ ≍ t, dist(𝐯(p_γ),S₁) ≤ ϵ} ≤ Cϵ^{η/8}t^{-δ} for dim S₁ ≤ p+1): its proof uses (T4). By (1.2) it holds with ϵ^β, hence with ϵ^{β/8}. So Lemma 3 and its consequence (4.2) hold with β in the place of η.
- 2. *4.2(a)*: if one of the functionals 𝔅(𝐯(p_g),·)|_L, 𝔅(𝐯(q_g),·)|_{L′} has norm <ρ^{1/2}, then #𝒢 ≤ Cρ^{δ/4}r^{-δ}. There δ ≥ 1 was used. By (1.3) δ/4 ≥ β/4>c₂, which is enough.
+ 2. *4.2(a)*: if one of the functionals 𝔅(𝐯(p_g),·)|\_L, 𝔅(𝐯(q_g),·)|_{L′} has norm <ρ^{1/2}, then #𝒢 ≤ Cρ^{δ/4}r^{-δ}. There δ ≥ 1 was used. By (1.3) δ/4 ≥ β/4>c₂, which is enough.
  3. *Lemma 5(ii)*: the pairs (l₁,l₂) with |q_{l₁}−q_{l₂}| ≤ ρ^{c₅}, c₅=1/72, contribute ≤ Cρ^{c₅δ}t^{-2δ}t′^{-δ}. There c₅δ ≥ c₅ was used. By (1.3) c₅δ ≥ β/72>2c₂, which is enough.
  4. *All other places* (Lemma 5(i), Case 1 of Lemma 5(ii) with a subspace of dimension ≤ 3 ≤ p+1, Lemmas 6 and 7) use only Lemma 3 and (4.2), and numerical relations between c₂ and η which are now relations between c₂ and β. The hypothesis p ≥ 2 is used there, not a bound for δ.
 

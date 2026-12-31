@@ -91,15 +91,15 @@ I went through §§2–6 and §9.1 three times, line by line, writing out all es
 
 ## 4. Second derivation of the two most critical steps
 
-**(A) Mass near spheres controls all affine hyperplanes of M_d** (replaces Lemma 6; only the case of D+1 vectors is needed later). Write Ω_𝐛=Ω′_𝐛+Ω″_𝐛∧e_*.
+**(A) Mass near spheres controls all affine hyperplanes of M_d** (replaces Lemma 6; only the case of D+1 vectors is needed later). Write Ω_𝐛=Ω′\_𝐛+Ω″\_𝐛∧e_\*.
 
 *(A1) For 1 ≤ m ≤ D, 𝐛∈S_τ^m, b∈S_τ: ‖Ω_{(𝐛,b)}‖ ≥ c|Ω″_𝐛(p_b,q_b)|⁵ and ‖Ω″_𝐛‖ ≥ c‖Ω_𝐛‖.*
 
-Proof. Let σ=|Ω″_𝐛(p_b,q_b)| ≤ C. As m−1<D, max_{|X| ≤ 1}|ζ∧X| is a norm on ∧^{m−1}M_d, and by Lemma 5 every such X is a bounded combination of matrices R_{v′}G_bR_v. So |Ω″_𝐛(p_b,q_b)∧R_{v′}G_bR_v| ≥ c₅σ for some unit vectors v,v′. For 0<h ≤ 1, y=p_b−hv′, x=q_b+hv we have 𝖴_b=h⁴(R_{v′}G_bR_v,h⁴), so the e_*-part of Ω_𝐛∧𝖴_b at (y,x) has norm ≥ h⁴(c₅σ−C₆h−C₆h⁴). Take h=c₅σ/(4C₆). The second inequality follows from 𝖴_{b₁}∧Ω_𝐛=0 as in the text. ∎
+Proof. Let σ=|Ω″\_𝐛(p_b,q_b)| ≤ C. As m−1<D, max_{|X| ≤ 1}|ζ∧X| is a norm on ∧^{m−1}M_d, and by Lemma 5 every such X is a bounded combination of matrices R_{v′}G_bR_v. So |Ω″\_𝐛(p_b,q_b)∧R_{v′}G_bR_v| ≥ c₅σ for some unit vectors v,v′. For 0<h ≤ 1, y=p_b−hv′, x=q_b+hv we have 𝖴_b=h⁴(R_{v′}G_bR_v,h⁴), so the e_\*-part of Ω_𝐛∧𝖴_b at (y,x) has norm ≥ h⁴(c₅σ−C₆h−C₆h⁴). Take h=c₅σ/(4C₆). The second inequality follows from 𝖴_{b₁}∧Ω_𝐛=0 as in the text. ∎
 
 *(A2) For τ^{1/4} ≤ ρ ≤ 1 all but Cρ^{c′}τ^{-(D+1)δ} of the 𝐛∈S_τ^{D+1} satisfy ‖Ω_𝐛‖ ≥ cρ^{1/2}, with c′=a_{8D}/(4E), E=5+5²+⋯+5^D.*
 
-Proof. Let ε=ρ^{1/(2E)} ≥ τ^{1/2}. By Lemma 4(iii) for the largest coordinate of Ω″_𝐛, all but Cε^{a_{8m}/2}τ^{-δ} of the b satisfy |Ω″_𝐛(p_b,q_b)| ≥ cε‖Ω_𝐛‖, hence ‖Ω_{(𝐛,b)}‖ ≥ c(ε‖Ω_𝐛‖)⁵. Start with ‖𝖴_{b₁}‖ ≥ 1 and iterate D times: ‖Ω_𝐛‖ ≥ cε^E=cρ^{1/2} outside a proportion Cε^{a_{8D}/2}. ∎
+Proof. Let ε=ρ^{1/(2E)} ≥ τ^{1/2}. By Lemma 4(iii) for the largest coordinate of Ω″\_𝐛, all but Cε^{a_{8m}/2}τ^{-δ} of the b satisfy |Ω″\_𝐛(p_b,q_b)| ≥ cε‖Ω_𝐛‖, hence ‖Ω_{(𝐛,b)}‖ ≥ c(ε‖Ω_𝐛‖)⁵. Start with ‖𝖴_{b₁}‖ ≥ 1 and iterate D times: ‖Ω_𝐛‖ ≥ cε^E=cρ^{1/2} outside a proportion Cε^{a_{8D}/2}. ∎
 
 Then one concludes as in Proposition 7. The reason why spheres suffice: W enters only through the determinant; for fixed blocks b_i the determinant is a polynomial of bounded degree in the *outer* variables (q_a,p_{a′}); its small values are controlled by Lemma 4, which knows μ only through spheres. The rotations O_b need not be spread out, because for one single b the directions around the pole (p_b,q_b) already produce all of M_d (Lemma 5).
 

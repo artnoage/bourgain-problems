@@ -46,8 +46,8 @@ and the same for v. By (S.1), ¼Σ_l u_l(y)e(−nl/4) = 0 if n ≡ 2 mod 4, and 
  * on I: f_0 = sin ψ + i cos ψ, f_1 = conj f_0, f_2 = −conj f_0, f_3 = −f_0, so Π = 1.
 Since b goes from b(c_1) = 0 to b(c_2) = π/2 on [c_1,c_2], the increment of the argument of Π is −2π, and wind(f) = −1. ∎
 
-*Proof of Theorem S.* In Section 7 of the main text a solution q, h of (RR) is constructed. It has the property (3'): for t ∉ F_0 it is shown there that |h(t)| ≤ (C_3+2)α_1 ≤ ½; on F_0∖C we have h = H_K, and 0 ≤ H_K ≤ ½ by 5.1. Let f_* be the function of Proposition S1. For given d put f(x) = f_*(−dx).
-If d ≠ 0, the coefficient of Re f (of Im f) at n is that of Re f_* (of Im f_*) at −n/d if d | n, and 0 otherwise. So the spectra are disjoint, and wind(f) = d. For d = 0 let f = 1.
+*Proof of Theorem S.* In Section 7 of the main text a solution q, h of (RR) is constructed. It has the property (3'): for t ∉ F_0 it is shown there that |h(t)| ≤ (C_3+2)α_1 ≤ ½; on F_0∖C we have h = H_K, and 0 ≤ H_K ≤ ½ by 5.1. Let f_\* be the function of Proposition S1. For given d put f(x) = f_\*(−dx).
+If d ≠ 0, the coefficient of Re f (of Im f) at n is that of Re f_\* (of Im f_\*) at −n/d if d | n, and 0 otherwise. So the spectra are disjoint, and wind(f) = d. For d = 0 let f = 1.
 Finally fhat(n) = uhat(n)+i vhat(n) and (conj f)^(n) = uhat(n)−i vhat(n) with u = Re f, v = Im f. If vhat(n) = 0, the two are equal; if uhat(n) = 0, the second is minus the first. ∎
 
 **Remarks.**

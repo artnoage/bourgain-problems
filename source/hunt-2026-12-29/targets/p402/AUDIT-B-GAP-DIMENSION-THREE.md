@@ -175,7 +175,7 @@ The roles of l̂ and R̂ are exchanged, and the inversion chart (5.8), (5.9) is 
 
 For o∈𝓞 let d_i=dir(L_i,x_i)=R_{x_i−y_i}n_i. By Lemma 4(a), with e=e_{i+1}: d_i=±O_eR_{x_{i+1}−q_e}d_{i+1}, and if 𝐯(x_{i+1})∈L and dir(L,x_{i+1}) is defined, then 𝐯(x_i)∈ẽL and
 
-(5.4*) |dir(ẽL,x_i)−d_i|_±=|dir(L,x_{i+1})−d_{i+1}|_±.
+(5.4\*) |dir(ẽL,x_i)−d_i|\_±=|dir(L,x_{i+1})−d_{i+1}|_±.
 
 Fix i, K ≤ i<m. If l̂ and l̂′ belong to the same R̂, their directions d_m differ by ≤ Cϱ^{1−4ε̂} (Lemma 4(b) at x), hence also their directions d_i. Let d(R̂) be d_i for the first l̂, in a fixed order, with (l̂,R̂)∈𝓞; it is a Borel function of x. So
 
@@ -213,7 +213,7 @@ Let o∈𝓞 be outside all these sets, K ≤ i<m. We prove for i=m,…,K
 
 *i=m:* take L_m, as in the text.
 
-*From i+1 to i.* Let L⁰=ẽL_{i+1}′ and K₁∈𝔎, d(K₁,L_{i+1}′) ≤ ϱ^{1/2}. Then 𝐯(x_i)∈L⁰, and by (5.4*) |dir(L⁰,x_i)−d_i|_± ≤ (m−i−1)ϱ^{1/5}. From 𝐯(y_i)=|e′(y_{i+1})|ẽ𝐯(y_{i+1}), |e′(y_{i+1})| ≤ C/r, ‖ẽ‖ ≤ C/r we get dist(𝐯(y_i),L⁰) ≤ Cr^{-2}ϱ^{1−ε″} ≤ ϱ^{1/2}. (Here e expands; the loss occurs once and is not inherited, because L_i′ will be new.) So dist(𝐯(y_i),ẽK₁) ≤ C₅r^{-2}ϱ^{1/2}. As o∉𝓞_i^{0*}, o has one of the two types.
+*From i+1 to i.* Let L⁰=ẽL_{i+1}′ and K₁∈𝔎, d(K₁,L_{i+1}′) ≤ ϱ^{1/2}. Then 𝐯(x_i)∈L⁰, and by (5.4\*) |dir(L⁰,x_i)−d_i|\_± ≤ (m−i−1)ϱ^{1/5}. From 𝐯(y_i)=|e′(y_{i+1})|ẽ𝐯(y_{i+1}), |e′(y_{i+1})| ≤ C/r, ‖ẽ‖ ≤ C/r we get dist(𝐯(y_i),L⁰) ≤ Cr^{-2}ϱ^{1−ε″} ≤ ϱ^{1/2}. (Here e expands; the loss occurs once and is not inherited, because L_i′ will be new.) So dist(𝐯(y_i),ẽK₁) ≤ C₅r^{-2}ϱ^{1/2}. As o∉𝓞_i^{0\*}, o has one of the two types.
 
 *circle\*:* let L″ be the space in the definition and K₂∈𝔎, d(K₂,L″) ≤ ϱ^{1/2}. As o∉𝓞_i^{1*}, d(K₂,ẽK₁)<ϱ^{1/4}, so d(L″,L⁰) ≤ 2ϱ^{1/4}. Both spaces contain 𝐯(x_i) and a vector near 𝐯(y_i). Lemma 4(b) at x_i gives (G_i*) with L_i′=L″.
 

@@ -84,7 +84,7 @@ For x∈R³ let 𝐯(x)=(x,|x|²,1)∈R⁵, and let 𝔅((x,s,t),(x′,s′,t′
 
 **Lemma 4.** *Let c₁>0; x,y,… are points of B₀.*
  (a) *If x≠y, |e|=1, then L=F(y,Re)+R𝐯(x) has dimension 3, dir(L,y)=e, dir(L,x)=R_{x−y}e. If γ≠1, x≠q_γ and dir(L,x) is defined, then dir(γ̃L,γx)=O_γR_{x−q_γ}dir(L,x).*
- (b) *Let 𝐯(x)∈L, 𝐯(x′)∈L′, and let the norms of the functionals 𝔅(𝐯(x),·)|_L, 𝔅(𝐯(x′),·)|_{L′} be ≥ c₁. Then |dir(L,x)−dir(L′,x′)|_± ≤ C(d(L,L′)+|x−x′|).*
+ (b) *Let 𝐯(x)∈L, 𝐯(x′)∈L′, and let the norms of the functionals 𝔅(𝐯(x),·)|\_L, 𝔅(𝐯(x′),·)|_{L′} be ≥ c₁. Then |dir(L,x)−dir(L′,x′)|_± ≤ C(d(L,L′)+|x−x′|).*
  (c) *Let |x−y| ≥ c₁, x,y∈L^{[ϵ]}, dim L=3, ϵ small. Then d(L,F(y,Re)+R𝐯(x)) ≤ Cϵ for some unit vector e.*
  (d) *Let |x−p|,|y−p| ≥ c₁, x,y∈L^{[ϵ]}, 𝐯(p)∈L, dim L=3, ϵ small, e=dir(L,p). Then J(x−p)−J(y−p) has distance ≤ Cϵ from Re.*
  (e) *Let |x−y|,|x−y′| ≥ c₁, |e|=|e′|=1. Then d(F(y,Re)+R𝐯(x),F(y′,Re′)+R𝐯(x)) ≤ C(|y−y′|+|e−e′|_±).*
@@ -135,7 +135,7 @@ and call this a *configuration* if
 
 (2.3) (b₁^j,c₀,b₃^i)∈𝒯, (b₁′,c′,b₃^i)∈𝒯, (b₁^j,c″,b₃″)∈𝒯 *for all i,j∈{0,1,2}.*
 
-*The proportion of the configurations is* ≥ κ̃^{27}/32. Indeed, for 𝐯=(b₁^j)_j,𝐮=(b₃^i)_i let D(c₀,𝐯,𝐮)∈{0,1} be the indicator function of the first condition for all i,j, let H(𝐮) be the proportion of the (b₁′,c′) with the second and H′(𝐯) the proportion of the (c″,b₃″) with the third property. For fixed c₀ let t_{c₀} be the proportion of the (b₁,b₃) with (b₁,c₀,b₃)∈𝒯. Applying Hölder's inequality twice, 𝖤_{𝐯,𝐮}D(c₀,·,·) ≥ t_{c₀}^9, so 𝖤D ≥ 𝖤t_{c₀}^9 ≥ κ̃^9. If D=1, then (b₁^0,c₀) is one of the pairs counted in H(𝐮); so 𝖤D1[H<κ̃^9/4] ≤ 𝖤_𝐮H1[H<κ̃^9/4] ≤ κ̃^9/4, and in the same way 𝖤D1[H′<κ̃^9/4] ≤ κ̃^9/4. Hence 𝖤DHH′ ≥ (κ̃^9/2)(κ̃^9/4)²=κ̃^{27}/32.
+*The proportion of the configurations is* ≥ κ̃^{27}/32. Indeed, for 𝐯=(b₁^j)\_j,𝐮=(b₃^i)\_i let D(c₀,𝐯,𝐮)∈{0,1} be the indicator function of the first condition for all i,j, let H(𝐮) be the proportion of the (b₁′,c′) with the second and H′(𝐯) the proportion of the (c″,b₃″) with the third property. For fixed c₀ let t_{c₀} be the proportion of the (b₁,b₃) with (b₁,c₀,b₃)∈𝒯. Applying Hölder's inequality twice, 𝖤_{𝐯,𝐮}D(c₀,·,·) ≥ t_{c₀}^9, so 𝖤D ≥ 𝖤t_{c₀}^9 ≥ κ̃^9. If D=1, then (b₁^0,c₀) is one of the pairs counted in H(𝐮); so 𝖤D1[H<κ̃^9/4] ≤ 𝖤_𝐮H1[H<κ̃^9/4] ≤ κ̃^9/4, and in the same way 𝖤D1[H′<κ̃^9/4] ≤ κ̃^9/4. Hence 𝖤DHH′ ≥ (κ̃^9/2)(κ̃^9/4)²=κ̃^{27}/32.
 
 *Degenerate configurations.* Those with
 
@@ -229,7 +229,7 @@ As in the proof of Proposition 7, (3.4) is inherited, with an additional factor 
 (i) So I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)dζdP″(u), P″=φ̂(H·)^{-1}P, |P″| ≤ 2P. By the Cauchy–Schwarz inequality in ζ (with a Schwartz function that is ≥ 1 on the support of F_ν)
  |I(H)|² ≤ ‖F_ν‖₂²·C_N∫∫(1+M|H(u−u′)|)^{-N}dP(u)dP(u′) ≤ Cϱ^{-3}Q(ν)Σ_{i ≥ 0}2^{-iN}(P⊗P){|u−u′| ≤ 2^iϱ/ρ₀} ≤ Cϱ^{-3}Q(ν)ρ₀^{-3}Q(P)
 by (3.1), if N>3. (iii) is the same computation in dimension one.
-(ii) Put also F_P=P″∗φ_ϱ, so |F_P| ≤ 2P∗φ_ϱ and ‖F_P‖₂² ≤ Cϱ^{-3}Q(P). Then I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu. Write ζ=ζ₁+ζ₂∈V⊕V^⊥, u=u₁+u₂∈W⊕W^⊥; on the supports |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase M⟨ζ,Hu⟩ is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. In suitable orthonormal coordinates ζ₁=s, u₁=(t,t₂) we have ⟨ζ₁,P_VHP_Wu₁⟩=σst. The kernel e^{iMσst} on bounded sets has norm ≤ C(ϱ/σ)^{1/2} from L²(W) to L²(V), by Plancherel's theorem in t and the Cauchy–Schwarz inequality in t₂. So the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. We integrate over ζ₂ and u₂, which vary in sets of volume ≤ Cw² and ≤ Cw, with the Cauchy–Schwarz inequality. ∎
+(ii) Put also F_P=P″∗φ_ϱ, so |F_P| ≤ 2P∗φ_ϱ and ‖F_P‖₂² ≤ Cϱ^{-3}Q(P). Then I(H)=∫∫e^{iM⟨ζ,Hu⟩}F_ν(ζ)φ̂(H^Tζ)^{-1}F_P(u)dζdu. Write ζ=ζ₁+ζ₂∈V⊕V^⊥, u=u₁+u₂∈W⊕W^⊥; on the supports |ζ₂|,|u₂| ≤ 2w. For fixed ζ₂,u₂ the phase M⟨ζ,Hu⟩ is M⟨ζ₁,P_VHP_Wu₁⟩ plus a function of ζ₁ plus a function of u₁. In suitable orthonormal coordinates ζ₁=s, u₁=(t,t₂) we have ⟨ζ₁,P_VHP_Wu₁⟩=σst. The kernel e^{iMσst} on bounded sets has norm ≤ C(ϱ/σ)^{1/2} from L²(W) to L²(V), by Plancherel's theorem in t and the Cauchy–Schwarz inequality in t₂. So the integral over ζ₁,u₁ is ≤ C(ϱ/σ)^{1/2}‖F_ν(·+ζ₂)‖\_{L²(V)}‖F_P(·+u₂)‖_{L²(W)}. We integrate over ζ₂ and u₂, which vary in sets of volume ≤ Cw² and ≤ Cw, with the Cauchy–Schwarz inequality. ∎
 
 (3.5) *If (3.3) holds for X₁,…,X_ℓ, then P(|‖X₁⋯X_ℓ‖−t| ≤ ρ) ≤ CM^{ε₅}ρ^κ for t∈R, ρ∈[M^{-1},1]*, because ‖X₁⋯X_ℓ‖=∏‖X_i‖. *For X,X′∈CO(3) we have |(X−X′)u| ≥ |‖X‖−‖X′‖||u|. If X′ is an independent copy of X=X₁⋯X_k, then 𝒥(ν;X₁,…,X_k;P)² ≤ E|I(X−X′)|* by the Cauchy–Schwarz inequality in (ξ,u).
 
@@ -283,7 +283,7 @@ Let k₂,ε₅^{(2)},ε₆^{(2)} be the constants of Proposition 10 for ε=ε₂
 
 In the proof C depends on C₀ and all these constants, and M is large in terms of them.
 
-*Step 0: lines in ν₀ and planes in P₀.* 𝒥 is the integral of a fixed non-negative function with respect to ν₀⊗P₀, hence additive in both measures. As long as this is possible we choose disjoint Borel sets D₁,D₂,… of the form D_i=E_i^{(ϱ^{1−a/2})}∩B(0,C₀)∖(D₁∪…∪D_{i−1}) with ν₀(D_i) ≥ ϱ^{ε₈}, E_i=ξ_i+V_i an affine line. The procedure ends. For the rest R=B(0,C₀)∖∪D_i we have ν₀(R∩E^{(ϱ^{1−a/2})})<ϱ^{ε₈} for every affine line E. If ν₀(R) ≤ ϱ^{ε₇}, the part of 𝒥 that belongs to R is ≤ ϱ^{ε₇}. Otherwise ν₀(R)^{-1}ν₀|_R satisfies the first condition in (3.4) with ε₅+ε₇ ≤ ε₅^{(3)} in the place of ε₅, and it gives mass <ϱ^{ε₈−ε₇} ≤ ϱ^{ε₈/2} to E^{(ϱ^{1−ε₈/2})}; so Proposition 10 shows that this part is ≤ M^{-ε₆^{(3)}}. In the same way we choose D′_{i′} and affine planes E′_{i′}=ξ′_{i′}+W_{i′} for P₀; with the rest R′=B(0,C₀)∖∪D′_{i′} we have 𝒥(ν₀;X₁,…,X_k;P₀|_{R′}) ≤ ϱ^{ε₇}+M^{-ε₆^{(3)}} by the second alternative in Proposition 10. By additivity and positivity 𝒥(ν₀;…;P₀) ≤ 𝒥(ν₀|_R;…;P₀)+𝒥(ν₀;…;P₀|_{R′})+Σ_{i,i′}𝒥(ν₀|_{D_i};…;P₀|_{D′_{i′}}). So with the normalised restrictions ν_i of ν₀ to D_i and P_{i′} of P₀ to D′_{i′}
+*Step 0: lines in ν₀ and planes in P₀.* 𝒥 is the integral of a fixed non-negative function with respect to ν₀⊗P₀, hence additive in both measures. As long as this is possible we choose disjoint Borel sets D₁,D₂,… of the form D_i=E_i^{(ϱ^{1−a/2})}∩B(0,C₀)∖(D₁∪…∪D_{i−1}) with ν₀(D_i) ≥ ϱ^{ε₈}, E_i=ξ_i+V_i an affine line. The procedure ends. For the rest R=B(0,C₀)∖∪D_i we have ν₀(R∩E^{(ϱ^{1−a/2})})<ϱ^{ε₈} for every affine line E. If ν₀(R) ≤ ϱ^{ε₇}, the part of 𝒥 that belongs to R is ≤ ϱ^{ε₇}. Otherwise ν₀(R)^{-1}ν₀|\_R satisfies the first condition in (3.4) with ε₅+ε₇ ≤ ε₅^{(3)} in the place of ε₅, and it gives mass <ϱ^{ε₈−ε₇} ≤ ϱ^{ε₈/2} to E^{(ϱ^{1−ε₈/2})}; so Proposition 10 shows that this part is ≤ M^{-ε₆^{(3)}}. In the same way we choose D′\_{i′} and affine planes E′\_{i′}=ξ′\_{i′}+W_{i′} for P₀; with the rest R′=B(0,C₀)∖∪D′\_{i′} we have 𝒥(ν₀;X₁,…,X_k;P₀|\_{R′}) ≤ ϱ^{ε₇}+M^{-ε₆^{(3)}} by the second alternative in Proposition 10. By additivity and positivity 𝒥(ν₀;…;P₀) ≤ 𝒥(ν₀|\_R;…;P₀)+𝒥(ν₀;…;P₀|\_{R′})+Σ_{i,i′}𝒥(ν₀|\_{D_i};…;P₀|\_{D′\_{i′}}). So with the normalised restrictions ν_i of ν₀ to D_i and P_{i′} of P₀ to D′_{i′}
 
 (3.7) 𝒥(ν₀;X₁,…,X_k;P₀) ≤ 2M^{-ε₇}+2M^{-ε₆^{(3)}}+max_{i,i′}𝒥(ν_i;X₁,…,X_k;P_{i′}).
 
@@ -305,7 +305,7 @@ The root is (V_i,ν_i⁰). (V,ν) is a *leaf* if Q(ν) ≤ ϱ^{p−a₀}. Let (V
 
 (3.10) 𝒥(ν;X_{j+1},…,X_m;P) ≤ e₀+(Σ_𝖼P(𝖼)𝒥(ν^{(𝖼)};X_{j+2},…,X_m;P))^{1/2}, e₀=ϱ^{ε″/2}+M^{-ε₆^{(2)}},
 
-𝖼 running through the classes ≠∗. We have to show that the contribution of ∗ is ≤ e₀. We may assume P(∗)>ϱ^{ε″/2}. Let X have the law of X_{j+1} under the condition X_{j+1}∈∗, let ν^♭ be the law of X^Tξ, ξ∼ν; by Lemma 8(i) the contribution is ≤ 𝒥(ν^♭;X_{j+2},…,X_m;P). Let E=ξ₀+V′ be an affine p-plane. The event d(X^TV,V′) ≤ ϑ_{j+1} has probability ≤ ϱ^{ε″/2}. If x is a value of X with d(x^TV,V′)>ϑ_{j+1}, let α be a unit vector in x^TV with |P_{V′^⊥}α|=‖P_{V′^⊥}|_{x^TV}‖>ϑ_{j+1}, a maximal singular vector. If ξ,ξ₁∈V^{(w_j)} are such that x^Tξ,x^Tξ₁∈E^{(w_j)}, and v,v₁ are their projections to V, then |P_{V′^⊥}x^T(v−v₁)| ≤ Cw_j, and so |⟨x^T(v−v₁),α⟩| ≤ Cw_j/ϑ_{j+1}=Cϱ^{a/2}. So all these ξ lie in the Cϱ^{a/2}-neighbourhood of one affine (p−1)-plane, and by (3.9) they have ν-measure ≤ CM^{ε₈+ε₅}ϱ^{aη/2} ≤ Cϱ^{aη/4}. Hence ν^♭(E^{(ϱ^{1−ε₂})}) ≤ ν^♭(E^{(w_j)}) ≤ ϱ^{ε″/2}+Cϱ^{aη/4}<ϱ^{ε₂}. ν^♭ satisfies the condition for ν in (3.4) with CM^{ε₈+ε₅} ≤ M^{ε₅^{(2)}}, and Proposition 10 gives 𝒥(ν^♭;X_{j+2},…,X_m;P) ≤ M^{-ε₆^{(2)}}.
+𝖼 running through the classes ≠∗. We have to show that the contribution of ∗ is ≤ e₀. We may assume P(∗)>ϱ^{ε″/2}. Let X have the law of X_{j+1} under the condition X_{j+1}∈∗, let ν^♭ be the law of X^Tξ, ξ∼ν; by Lemma 8(i) the contribution is ≤ 𝒥(ν^♭;X_{j+2},…,X_m;P). Let E=ξ₀+V′ be an affine p-plane. The event d(X^TV,V′) ≤ ϑ_{j+1} has probability ≤ ϱ^{ε″/2}. If x is a value of X with d(x^TV,V′)>ϑ_{j+1}, let α be a unit vector in x^TV with |P_{V′^⊥}α|=‖P_{V′^⊥}|\_{x^TV}‖>ϑ_{j+1}, a maximal singular vector. If ξ,ξ₁∈V^{(w_j)} are such that x^Tξ,x^Tξ₁∈E^{(w_j)}, and v,v₁ are their projections to V, then |P_{V′^⊥}x^T(v−v₁)| ≤ Cw_j, and so |⟨x^T(v−v₁),α⟩| ≤ Cw_j/ϑ_{j+1}=Cϱ^{a/2}. So all these ξ lie in the Cϱ^{a/2}-neighbourhood of one affine (p−1)-plane, and by (3.9) they have ν-measure ≤ CM^{ε₈+ε₅}ϱ^{aη/2} ≤ Cϱ^{aη/4}. Hence ν^♭(E^{(ϱ^{1−ε₂})}) ≤ ν^♭(E^{(w_j)}) ≤ ϱ^{ε″/2}+Cϱ^{aη/4}<ϱ^{ε₂}. ν^♭ satisfies the condition for ν in (3.4) with CM^{ε₈+ε₅} ≤ M^{ε₅^{(2)}}, and Proposition 10 gives 𝒥(ν^♭;X_{j+2},…,X_m;P) ≤ M^{-ε₆^{(2)}}.
 
 *Iteration.* For a leaf λ reached through the classes 𝖼₁,…,𝖼_j let j(λ)=j, P(λ)=∏P(𝖼_i), and let (V_λ,ν_λ) be the pair. As Σ_λP(λ) ≤ 1, induction with (3.10), (x+y)^{1/2} ≤ x^{1/2}+y^{1/2} and Hölder's inequality Σ_𝖼P(𝖼)x_𝖼^θ ≤ (Σ_𝖼P(𝖼)x_𝖼)^θ (0<θ ≤ 1) give, if m ≥ k₁+k₂,
 
@@ -402,7 +402,7 @@ where 𝐦 runs through all words of length i₂−i₁ and the supremum is over
 
 (4.6) 𝒮(𝒬;i₁,i₂) ≤ Σ_𝐦r^{(i₂−i₁)δ}μ(Y(𝐦))μ(X(𝐦)) ≤ C|𝒬|.
 
-**Proposition 16 (main estimate).** *There is ε*>0, depending only on δ₀, such that for every class 𝒬 and all T ≥ T₀(Γ,δ₀) there are 0 ≤ i₁ ≤ N₀+K, i₁<i₂ ≤ 2N₀−1, i₂−i₁ ≥ N₀−2K, with 𝒮(𝒬;i₁,i₂) ≤ T^{-ε*}.*
+**Proposition 16 (main estimate).** *There is ε\*>0, depending only on δ₀, such that for every class 𝒬 and all T ≥ T₀(Γ,δ₀) there are 0 ≤ i₁ ≤ N₀+K, i₁<i₂ ≤ 2N₀−1, i₂−i₁ ≥ N₀−2K, with 𝒮(𝒬;i₁,i₂) ≤ T^{-ε\*}.*
 
 *Proof, up to Propositions 19 and 20 below.* If 𝒬 is negligible, we take i₁=0,i₂=N₀ and use (4.6) and Lemma 15. Let 𝒬 be not negligible.
 
@@ -444,7 +444,7 @@ For 𝔏 this is Lemma 3(b), as (ϱ^{ε̂})^{δ₀/3} is much smaller than M^{-4
 
 By (4.2) |x_i−y_i| ≥ c₂/5, |x_i−p_{e_{i+1}}|,|y_{i+1}−q_{e_{i+1}}| ≤ Cr and |x_{i+1}−q_{e_{i+1}}|,|y_i−p_{e_{i+1}}| ≥ c₂/5 for large T.
 
-(5.4) *Let e=e_{i+1}, K ≤ i<m. Then ẽL_{i+1}=L_i. More generally, if 𝐯(y_{i+1})∈L∈Gr(3,5) and dir(L,y_{i+1}) is defined, then 𝐯(y_i)∈ẽL and |dir(ẽL,y_i)−n_i|_±=|dir(L,y_{i+1})−n_{i+1}|_±.*
+(5.4) *Let e=e_{i+1}, K ≤ i<m. Then ẽL_{i+1}=L_i. More generally, if 𝐯(y_{i+1})∈L∈Gr(3,5) and dir(L,y_{i+1}) is defined, then 𝐯(y_i)∈ẽL and |dir(ẽL,y_i)−n_i|\_±=|dir(L,y_{i+1})−n_{i+1}|_±.*
 
 Indeed y_{i+1}=e^{-1}(y_i) and x_i=e(x_{i+1}). By Lemma 4(a) dir(ẽL,y_i)=O_eR_{y_{i+1}−q_e}dir(L,y_{i+1}). By (1.2) y_i−p_e is a multiple of O_e(y_{i+1}−q_e), so O_eR_{y_{i+1}−q_e}=R_{y_i−p_e}O_e. By (1.5) O_{l_{i+1}}=O_{l_i}R_{p_e−y_i}O_e, so n_{i+1}=O_e^{-1}R_{p_e−y_i}n_i and O_eR_{y_{i+1}−q_e}n_{i+1}=n_i. This proves the second claim, and the first one follows, since L_i is determined by 𝐯(y_i), n_i and 𝐯(x_i).
 
@@ -547,7 +547,7 @@ As Tr^m=r^{-K}=M, the number t_A=2Tσ_A/M is in [C^{-1},C]. For y′∈Y_A, x∈
 
 (6.4) |∫∫α(y′)β(x)e^{iM⟨ξ,H𝗎⟩}dμdμ| ≤ μ(Y_A)^{1/2}μ(X_A)^{1/2}(∫_{Y_A²}∫_{X_A²}e^{iM⟨ξ−ξ₁,H(𝗎−𝗎₁)⟩})^{1/4},
 
-*and the last integral is ≥ 0:* it is ∫_{X_A²}|∫_{Y_A}e^{iM⟨ξ,H(𝗎−𝗎₁)⟩}dμ(y′)|²dμ(x)dμ(x₁). (First the integral over y′, with the function α removed; then the integral over (x,x₁).) So in the average over the b_h we may *extend the sum from the words 𝐦 to all (b_h)∈∏𝓑_h, after α_𝐦 and β_𝐦 have disappeared.* Let P_A be the law of ξ, if y′ has the law μ|_{Y_A}/μ(Y_A), ν_A the law of 𝗎, if x has the law μ|_{X_A}/μ(X_A), P_A⁰=P_A∗P̌_A, ν_A⁰=ν_A∗ν̌_A and 𝒥_A=𝒥(P_A⁰;X₁,…,X_k;ν_A⁰). By (6.1)–(6.4) and Hölder's inequality
+*and the last integral is ≥ 0:* it is ∫_{X_A²}|∫_{Y_A}e^{iM⟨ξ,H(𝗎−𝗎₁)⟩}dμ(y′)|²dμ(x)dμ(x₁). (First the integral over y′, with the function α removed; then the integral over (x,x₁).) So in the average over the b_h we may *extend the sum from the words 𝐦 to all (b_h)∈∏𝓑_h, after α_𝐦 and β_𝐦 have disappeared.* Let P_A be the law of ξ, if y′ has the law μ|\_{Y_A}/μ(Y_A), ν_A the law of 𝗎, if x has the law μ|_{X_A}/μ(X_A), P_A⁰=P_A∗P̌_A, ν_A⁰=ν_A∗ν̌_A and 𝒥_A=𝒥(P_A⁰;X₁,…,X_k;ν_A⁰). By (6.1)–(6.4) and Hölder's inequality
 
 (6.5) 𝒮(𝒬;u,v) ≤ CMτ+CΣ_Ar^{|A|δ}μ(Y_A)μ(X_A)𝒥_A^{1/4}.
 
@@ -607,7 +607,7 @@ and 6ω=6ε̂ω₁/40<ω₁/10. ∎
 
 (7.4) d(L_i,ẽ_{i+1}L_{i+1}) ≤ w₁ *for i₁ ≤ i<i₂.*
 
-Let x^i=e_{i+1}⋯e_{i₂}(X_{i₂}). By (4.4) |x^i−X_i| ≤ Cϱ. By Lemma 4(c) there are unit vectors g_i such that d(L_i,L_i°) ≤ Cw for L_i°=F(x^i,Rg_i)+R𝐯(Y_i). Let e=e_{i+1}. The space ẽL_{i+1}° contains 𝐯(x^i), its direction there is O_eR_{x^{i+1}−q_e}g_{i+1} by Lemma 4(a), and its distance from L_i° is ≤ Cr^{-2}w+w₁+Cw ≤ Cw₁. So by Lemma 4(b) |g_i−O_eR_{x^{i+1}−q_e}g_{i+1}|_± ≤ Cw₁. By (1.2) O_eR_{x^{i+1}−q_e} is the orthogonal part of the derivative e′(x^{i+1}). By the chain rule the product of these matrices for i₁ ≤ i<i₂ is O_𝐦R_{X_{i₂}−q_𝐦}. *All errors are only added,* and |g_{i₁}−O_𝐦R_{X_{i₂}−q_𝐦}g_{i₂}|_± ≤ Cw₁. By Lemma 4(a) R_{X_{i₂}−Y_{i₂}}g_{i₂} is the direction of L_{i₂}° at Y_{i₂}, and |Y_{i₂}−q_𝐦| ≤ Cϱ. Hence
+Let x^i=e_{i+1}⋯e_{i₂}(X_{i₂}). By (4.4) |x^i−X_i| ≤ Cϱ. By Lemma 4(c) there are unit vectors g_i such that d(L_i,L_i°) ≤ Cw for L_i°=F(x^i,Rg_i)+R𝐯(Y_i). Let e=e_{i+1}. The space ẽL_{i+1}° contains 𝐯(x^i), its direction there is O_eR_{x^{i+1}−q_e}g_{i+1} by Lemma 4(a), and its distance from L_i° is ≤ Cr^{-2}w+w₁+Cw ≤ Cw₁. So by Lemma 4(b) |g_i−O_eR_{x^{i+1}−q_e}g_{i+1}|\_± ≤ Cw₁. By (1.2) O_eR_{x^{i+1}−q_e} is the orthogonal part of the derivative e′(x^{i+1}). By the chain rule the product of these matrices for i₁ ≤ i<i₂ is O_𝐦R_{X_{i₂}−q_𝐦}. *All errors are only added,* and |g_{i₁}−O_𝐦R_{X_{i₂}−q_𝐦}g_{i₂}|\_± ≤ Cw₁. By Lemma 4(a) R_{X_{i₂}−Y_{i₂}}g_{i₂} is the direction of L_{i₂}° at Y_{i₂}, and |Y_{i₂}−q_𝐦| ≤ Cϱ. Hence
 
 (7.5) |dir(L_{i₁}°,x^{i₁})−O_𝐦dir(L_{i₂}°,Y_{i₂})|_± ≤ Cw₁.
 
@@ -637,7 +637,7 @@ with functions |α*|,|β*| ≤ 1 that depend on 𝐦. We apply the Cauchy–Schw
 
  ∫_{D²}∫_{D₂²}e^{2iTλ_𝐦(s₁(y′)−s₁(y″))(s₂(x)−s₂(x″))}
 
-is ≥ 0 and does not depend on the sign; so we can again extend the average to all (b_h)∈∏𝓑_h. By (7.3) we may replace 2Tλ_𝐦 by 2Tσ_Aζ₁⋯ζ_k with an error O(𝖬τ). Let P_D be the law of s₁ on D with respect to μ|_D/μ(D), and ν the law of (2Tσ_A/𝖬)s₂ on D₂ with respect to μ|_{D₂}/μ(D₂). We get
+is ≥ 0 and does not depend on the sign; so we can again extend the average to all (b_h)∈∏𝓑_h. By (7.3) we may replace 2Tλ_𝐦 by 2Tσ_Aζ₁⋯ζ_k with an error O(𝖬τ). Let P_D be the law of s₁ on D with respect to μ|\_D/μ(D), and ν the law of (2Tσ_A/𝖬)s₂ on D₂ with respect to μ|_{D₂}/μ(D₂). We get
 
 (7.8) 𝖤|∫_D∫_{D₂}…| ≤ μ(D)μ(D₂)(𝒥′+C𝖬τ)^{1/4}, 𝒥′=∫∫|𝖤e^{i𝖬ξζ₁⋯ζ_ku}|d(P_D∗P̌_D)(ξ)d(ν∗ν̌)(u).
 
@@ -665,11 +665,11 @@ the same holds for ν. So 𝒥′ ≤ 𝖬^{-ε_A}. We sum over A, over the ≤ 
 
 *Proof.* From P(γx,γy)|γ′(y)|_S=P(x,y), |·|_S the conformal factor on S³, and the invariance of u we see that ω and the distribution ω_γ(ψ)=ω(|(γ^{-1})′|_S^s·ψ∘γ^{-1}) have the same transform u. *The transform is injective for s∉{0,−1,−2,…}:* if ω(|x−·|^{-2s})=0 for all |x|<1, we expand |x−y|^{-2s}=Σ_k|x|^kC_k(⟨x/|x|,y⟩), where C_k is a polynomial of degree k with the leading coefficient 2^ks(s+1)⋯(s+k−1)/k!≠0. The part of |x−y|^{-2s} of degree k in the spherical harmonics of y is therefore c|x|^kZ_k(x/|x|,y)+O(|x|^{k+1}), c≠0, Z_k the zonal harmonic; so the component of ω in the spherical harmonics of degree k vanishes, for every k. Hence ω=ω_γ. Let S³∖{point}=R³ by the stereographic projection, which has the conformal factor χ, and f(φ)=ω(χ^{-s}φ). As |γ′|_S=(χ∘γ)|γ′|/χ, we have f(φ)=ω(|γ′|_S^s(χ^{-s}φ)∘γ)=ω(χ^{-s}|γ′|^sφ∘γ)=f(|γ′|^sφ∘γ). ∎
 
-**8.2 The functions F_c^*.** Let 0<ε<½, s=σ+iT with δ−ε ≤ σ ≤ δ, T ≥ 1 large; constants C do not depend on s. *f extends continuously to C¹-functions near Λ.* To see this let S_t be a set as in 4.2 for a scale t instead of r, with functions ψ_a,w_a. By (8.1) f(φ)=Σ_{a∈S_t}f(ψ_aφ)=Σ_af(|a′|^sw_a·φ∘a). If f has order N, then, since a contracts by a factor ≤ Ct on supp w_a and #S_t ≤ Ct^{-δ}, |f(φ)| ≤ C_ft^{σ−δ}Σ_{i ≤ N}t^i‖φ‖_{C^i}. For φ∈C^∞ let φ=φ₀+Σ_{j ≥ 1}φ_j with smoothings at the scales 2^{-j}, ‖φ_j‖_{C^i} ≤ C2^{j(i−1)}‖φ‖_{C¹}. With t=2^{-j}, |f(φ_j)| ≤ C_f2^{j(δ−σ−1)}‖φ‖_{C¹}, which is summable. (S_t exists only for small t; for the finitely many other scales one uses the order N of f. The constant C_f depends on f and on s, and it is used only for F_max<∞.)
+**8.2 The functions F_c^\*.** Let 0<ε<½, s=σ+iT with δ−ε ≤ σ ≤ δ, T ≥ 1 large; constants C do not depend on s. *f extends continuously to C¹-functions near Λ.* To see this let S_t be a set as in 4.2 for a scale t instead of r, with functions ψ_a,w_a. By (8.1) f(φ)=Σ_{a∈S_t}f(ψ_aφ)=Σ_af(|a′|^sw_a·φ∘a). If f has order N, then, since a contracts by a factor ≤ Ct on supp w_a and #S_t ≤ Ct^{-δ}, |f(φ)| ≤ C_ft^{σ−δ}Σ_{i ≤ N}t^i‖φ‖\_{C^i}. For φ∈C^∞ let φ=φ₀+Σ_{j ≥ 1}φ_j with smoothings at the scales 2^{-j}, ‖φ_j‖\_{C^i} ≤ C2^{j(i−1)}‖φ‖\_{C¹}. With t=2^{-j}, |f(φ_j)| ≤ C_f2^{j(δ−σ−1)}‖φ‖_{C¹}, which is summable. (S_t exists only for small t; for the finitely many other scales one uses the order N of f. The constant C_f depends on f and on s, and it is used only for F_max<∞.)
 
 For y∈Λ and c>0 let 𝒳_{y,c} be the set of all φ∈C¹(R³) with ‖φ‖_{C¹} ≤ 1 and φ=0 on B(y,c), and
 
- F_c^*(y)=sup{|f(|·−y|^{-2s}φ)|: φ∈𝒳_{y,c}}, F_max=sup_{y∈Λ}F_{2c₂}^*(y).
+ F_c^\*(y)=sup{|f(|·−y|^{-2s}φ)|: φ∈𝒳_{y,c}}, F_max=sup_{y∈Λ}F_{2c₂}^\*(y).
 
 So F_c^* is decreasing in c, and F_max<∞. *F_max>0:* there is φ with f(φ)≠0, and we may assume that supp φ ⊂ B(z,c₂), z∈Λ. If c₂ is small, there is y∈Λ with |y−z| ≥ 3c₂, and φ=|·−y|^{-2s}(|·−y|^{2s}φ).
 
@@ -691,7 +691,7 @@ and Φ_𝐞, w_{e_m} vanish on B(q_{e_m},4c₂) ⊃ B(g^{-1}(y),3c₂), as |g^{-
 
  ½F_max ≤ CΣ_𝐞r^{mσ}F_{3c₂}^*(z_𝐞), z_𝐞=(e₁⋯e_m)^{-1}(y₀)∈Λ,
 
-the sum over the words with |y₀−p_{e₁}| ≥ c₂. We have |z_𝐞−q_𝐞| ≤ Cr^m. If |y_j−z_𝐞| ≤ 2ϵ₁/T, then F_{3c₂}^*(z_𝐞) ≤ 2F_{5c₂/2}^*(y_j): for φ∈𝒳_{z_𝐞,3c₂} we write |·−z_𝐞|^{-2s}φ=|·−y_j|^{-2s}φ₁, φ₁=(|·−y_j|/|·−z_𝐞|)^{2s}φ, and ‖φ₁‖_{C¹} ≤ 1+C|s|ϵ₁/T ≤ 2. This applies to all j for which Q_j meets B(z_𝐞,r^m). These balls have mass ≥ cr^{mδ} and bounded overlap by (4.3). So r^{mδ}F_{3c₂}^*(z_𝐞) ≤ CΣ_jμ(Q_j∩B(z_𝐞,r^m))F_{5c₂/2}^*(y_j). Sum over 𝐞 and use r^{m(σ−δ)} ≤ T^{2ε}. ∎
+the sum over the words with |y₀−p_{e₁}| ≥ c₂. We have |z_𝐞−q_𝐞| ≤ Cr^m. If |y_j−z_𝐞| ≤ 2ϵ₁/T, then F_{3c₂}^\*(z_𝐞) ≤ 2F_{5c₂/2}^\*(y_j): for φ∈𝒳_{z_𝐞,3c₂} we write |·−z_𝐞|^{-2s}φ=|·−y_j|^{-2s}φ₁, φ₁=(|·−y_j|/|·−z_𝐞|)^{2s}φ, and ‖φ₁‖\_{C¹} ≤ 1+C|s|ϵ₁/T ≤ 2. This applies to all j for which Q_j meets B(z_𝐞,r^m). These balls have mass ≥ cr^{mδ} and bounded overlap by (4.3). So r^{mδ}F_{3c₂}^\*(z_𝐞) ≤ CΣ_jμ(Q_j∩B(z_𝐞,r^m))F_{5c₂/2}^\*(y_j). Sum over 𝐞 and use r^{m(σ−δ)} ≤ T^{2ε}. ∎
 
 **8.4 An upper bound.** Now let n=3N₀, and let (i₁,i₂) be the numbers of Proposition 16 for the class 𝒬.
 
@@ -701,7 +701,7 @@ the sum over the words with |y₀−p_{e₁}| ≥ c₂. We have |z_𝐞−q_𝐞
 
 (8.4) ½Σ_jμ(Q_j)F_{5c₂/2}^*(y_j) ≤ I:=∫ϑ(y)f(|·−y|^{-2s}φ_y)dμ(y).
 
-*The last factor.* We use (8.2), (8.3) with m=n. Let R₀=e_{2N₀}⋯e_n (N₀+1 letters), choose a point y*∈Λ with |y*−p_{e_{2N₀}}| ≥ c₂, depending only on e_{2N₀}, and let z*=R₀^{-1}(y*)∈Λ, G=f(|·−z*|^{-2s}w_{e_n}). So |G| ≤ CF_max. For a path (y;𝐞) both g^{-1}(y) and z* are within Cr^{N₀+1}=Cr/T of q_{R₀}. So
+*The last factor.* We use (8.2), (8.3) with m=n. Let R₀=e_{2N₀}⋯e_n (N₀+1 letters), choose a point y\*∈Λ with |y\*−p_{e_{2N₀}}| ≥ c₂, depending only on e_{2N₀}, and let z\*=R₀^{-1}(y\*)∈Λ, G=f(|·−z\*|^{-2s}w_{e_n}). So |G| ≤ CF_max. For a path (y;𝐞) both g^{-1}(y) and z\* are within Cr^{N₀+1}=Cr/T of q_{R₀}. So
 
  |·−g^{-1}(y)|^{-2s}w_{e_n}=|·−z*|^{-2s}(w_{e_n}+w_{e_n}·O_{C¹}(|s|r/T)), f(|·−g^{-1}(y)|^{-2s}w_{e_n})=G+O(rF_max).
 

@@ -109,8 +109,8 @@ Lemma 8.1(b). 𝒳₁, 𝒳₂ may be arbitrary Borel sets: 1_{𝒳₂} is absor
 condition; h_*K^{N−2}≤K^{-2}. S∈𝒮(A_u(x)) and S∈𝒮(B_{u′+1}(y)) hold. The sphere S_𝐜(A) is the same for all x∈A∩𝒳_Π because the name is read in the
 cube Â of the birth index, which contains A. (9.12): 2^{N₀} possible sets of births and 2^{N₀} possible sets of deaths at each stage.
 
-**Lemma 9.7.** ϱ_j∈(K^{-j-1}/(2κ),K^{-j-1}/κ]: dist(x,S)<K^{-j-1} and rad(S)>K^{w₀−j}, so x follows S on [j−w₀,j]. For y: dist<h_*K^j, rad(S)>h_*K^{j+w₀+1}, so y follows S
-on [j,j+w₀]. ϱ_j, ϱ_j′≥h_*. #𝓛≤2αn+C′(κ,K), 2αn<(N+1)/10000.
+**Lemma 9.7.** ϱ_j∈(K^{-j-1}/(2κ),K^{-j-1}/κ]: dist(x,S)<K^{-j-1} and rad(S)>K^{w₀−j}, so x follows S on [j−w₀,j]. For y: dist<h_\*K^j, rad(S)>h_\*K^{j+w₀+1}, so y follows S
+on [j,j+w₀]. ϱ_j, ϱ_j′≥h_\*. #𝓛≤2αn+C′(κ,K), 2αn<(N+1)/10000.
 
 **Lemma 9.8.** If j₀−1 and j₁ are not lost, [j₁−w₀,j₁] and [j₀−1,j₀−1+w₀] both contain [j₀−1,j₁], against maximality. At the ends: j₀=2 or j₁−1=N−3 gives I⊂𝓛.
 
@@ -120,7 +120,7 @@ on [j,j+w₀]. ϱ_j, ϱ_j′≥h_*. #𝓛≤2αn+C′(κ,K), 2αn<(N+1)/10000.
 **Lemma 9.10.** w>(5/6)(N−4). For every step that meets [j₀,j₂] one of Â and B̂ is fixed in each block, see 3(b). ε=1: dist(y₀,S)≥½K^{-w/5}, D_S(y₀)≥cK^{-1−w/5},
 exponent ≤1−w/20. ε=0: r₀=K^{-2}, τ=K^{-w/5}, 1/b′≤K^{3+w/10}, exponent ≤3−w/20. And 3−(N−4)/25≤−N/60 for N≥136.
 
-**Lemma 9.11.** See 3(e) and 5.2. Numbers: ⌊w/10⌋≥w/15 and w+w*≤16w* for w≥20; 49·41/5000=0.4018; (0.59N−4)/49≥N/90 for N≥88.
+**Lemma 9.11.** See 3(e) and 5.2. Numbers: ⌊w/10⌋≥w/15 and w+w\*≤16w\* for w≥20; 49·41/5000=0.4018; (0.59N−4)/49≥N/90 for N≥88.
 
 **End.** 1/270·1/20=1/5400 and 1/5400−1/21600=1/7200; K^{-N}<2Kh. Correct.
 
@@ -132,7 +132,7 @@ and have norm ≤1. So all product masks are controlled by one number, the norm 
 
 **(b) Product form: yes, everywhere.** "(A,B) active" depends in a block only on B, "(A′,B′) active" only on A′. In Lemma 9.9 m_s=1. In Lemma 9.10 the only further cut-off is
 e(Â,B̂)=ε. If σ∈[j₀,j₂], then Â⊃A is fixed and B̂ depends on B only; if σ′∈[j₀,j₂], then B̂⊃B′ is fixed and Â depends on A′ only; one of the two always holds
-(also for s_*, where σ∈{j₀,j₂}). For s_* with ε=1 the bit is even constant on the block. The pattern cut-offs 1_{𝒳_Π}(x)1_{𝒳′_{Π′}}(y) are products globally.
+(also for s_\*, where σ∈{j₀,j₂}). For s_\* with ε=1 the bit is even constant on the block. The pattern cut-offs 1_{𝒳_Π}(x)1_{𝒳′_{Π′}}(y) are products globally.
 Product form is really needed: [N] for an adversarial non-product mask 𝖭(m)=2.2, 3.0, 5.1 for L=4, 8, 16.
 
 **(c) Patterns.** At most 4^{2N₀N} pairs, N₀=N_Γ(4√d) independent of K, κ, α. The count uses only that at every stage at most N₀ spheres are followed, and that a
@@ -149,8 +149,8 @@ end of the window and only the first half is used.
 - *Band-limitation after inversion:* the frequency of x↦e^{iφ_B} in the direction ν′ of the coordinate ι_{y₀}(x) is T⟨y_B−y₀,ν′⟩=O(Tb)=O(1/a). The quadratic remainder is O(Tb′²)=O(Tb)
 because b′≤1/L; this holds because σ′ has distance ≥⌊w/2⌋ from N.
 
-**(e) Bad windows, ends of the range.** I*⊂[v′,u′] or I*⊂[u,v], so I*⊂𝕁. The new x-sphere has u₁>j₀≥2, so it is not large and (Y1) applies; the new y-sphere has u₁′<j₁−1≤N−3, so (Y2) applies.
-The argument works for whatever pair was fixed for the window Ĩ: its x-sphere is alive at i, hence u₁≥u_*, and the left end of Ĩ lies between u₁ and u_*. Short windows at the ends are lost.
+**(e) Bad windows, ends of the range.** I\*⊂[v′,u′] or I\*⊂[u,v], so I\*⊂𝕁. The new x-sphere has u₁>j₀≥2, so it is not large and (Y1) applies; the new y-sphere has u₁′<j₁−1≤N−3, so (Y2) applies.
+The argument works for whatever pair was fixed for the window Ĩ: its x-sphere is alive at i, hence u₁≥u_\*, and the left end of Ĩ lies between u₁ and u_\*. Short windows at the ends are lost.
 A long window with u=2, u′=N−3 and both δ_±<w/10 is (Y3) and excluded; with δ₊≥w/10 or δ₋≥w/10 it is bad and treated as all others.
 
 **(f) Order of the constants.** Γ → c_Γ, R₀, s_Γ, N₀, C₁₃ → K=2^k → ε₁=½K^{-21}, ε₂=1/(20000k) → κ, α → h₀ → C_χ. C₁₃ is one constant for all K≥K_*(Γ), so (9.15) is not circular. χ enters only through C_χ
@@ -196,9 +196,9 @@ thickness Ca′≤C′ϱ₁ (as r≥a′), and a line meets the shell | |X−z�
 
 For a window I with pair (𝐜,𝐜′) let H(I)=[u,u′]⊃I, so #(H(I)∖I)=δ₋(I)+δ₊(I). Let 𝒰=𝓛∪𝓛′∪𝓛₊.
 
-*Claim: H(I)∖I⊂𝒰 for **every** window I.* Let j₁≤i≤u′, i not lost. Then v=j₁−1. Let u_* be the smallest birth among the x-spheres alive at i. If u_*≤j₀, this sphere and 𝐜′ are both alive on [j₀,i]⊋I, against maximality. So u_*>j₀≥v′, and [u_*,i]
-is contained in some I_{𝐜″,𝐜′}, hence in a window Ĩ. The x-sphere of Ĩ is alive at i, so its birth is ≥u_*; it is also ≤ the left end of Ĩ, which is ≤u_*. So Ĩ begins with the birth of its x-sphere, and this birth is >2: Ĩ is short (i∈𝓛′) or
-satisfies (Y1) (i∈𝓛₊). For u≤i<j₀ exchange the roles: v′=j₀; let u_*′ be the largest birth among the y-spheres alive at i; u_*′≥j₁−1 is impossible by maximality; every window that contains [i,u_*′] ends with the birth u_*′<N−3 of its y-sphere: short or (Y2). ∎
+*Claim: H(I)∖I⊂𝒰 for **every** window I.* Let j₁≤i≤u′, i not lost. Then v=j₁−1. Let u_\* be the smallest birth among the x-spheres alive at i. If u_\*≤j₀, this sphere and 𝐜′ are both alive on [j₀,i]⊋I, against maximality. So u_\*>j₀≥v′, and [u_\*,i]
+is contained in some I_{𝐜″,𝐜′}, hence in a window Ĩ. The x-sphere of Ĩ is alive at i, so its birth is ≥u_\*; it is also ≤ the left end of Ĩ, which is ≤u_\*. So Ĩ begins with the birth of its x-sphere, and this birth is >2: Ĩ is short (i∈𝓛′) or
+satisfies (Y1) (i∈𝓛₊). For u≤i<j₀ exchange the roles: v′=j₀; let u_\*′ be the largest birth among the y-spheres alive at i; u_\*′≥j₁−1 is impossible by maximality; every window that contains [i,u_\*′] ends with the birth u_\*′<N−3 of its y-sphere: short or (Y2). ∎
 
 *Count.* Without (Y3) a bad window has δ₋+δ₊≥w/10, so #H(I)≤11·#(H(I)∖I). By Vitali there are bad windows I_i with pairwise disjoint hulls that contain at least ⅓ as many stages as the union of the hulls of all bad windows. Then #⋃_{bad}I≤3Σ#H(I_i)≤33Σ#(H(I_i)∖I_i)≤33·#𝒰, and
 N−4≤34·#𝒰≤34·41·N/5000+34·#𝓛₊. So #𝓛₊≥(0.72N−4)/34≥N/48 for large N, about twice the bound N/90 of the paper. ∎

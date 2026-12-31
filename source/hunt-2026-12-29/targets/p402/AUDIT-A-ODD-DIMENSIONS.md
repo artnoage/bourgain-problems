@@ -151,7 +151,7 @@ I consider (2.5) the most critical step. It produces the threshold δ>⌈d/2⌉�
 1. By (2.6) and (2.2), for (b,b′,a′)∈𝒯: |𝔅(𝐯(p_{a′}),u_{b′})| ≤ Cρ, where u_{b′}=R_{bb′}𝐯(q_{b′})−𝐯(q_b), and R_{bb′}∈[c,C] does not depend on a′.
 2. Fix b with ≥ cκ̃τ^{-2δ} pairs (b′,a′). By Hölder there are ≥ cκ̃^{n+1}τ^{-(n+2)δ} tuples (b′;a′₀,…,a′_n) with (b,b′,a′_i)∈𝒯 for all i.
 3. By Lemma 2.1(ii) at most Cρ^{η/(16n)}τ^{-(n+1)δ} tuples (a′₀,…,a′_n) have V_x ≤ ρ^{1/2}. So either κ̃^{n+1} ≤ Cρ^{η/(16n)}, and we are done, or there is a tuple (a′₀,…,a′_n) with V_x>ρ^{1/2} for which the set B′ of all b′ with (b,b′,a′_i)∈𝒯 for all i has ≥ cκ̃^{n+1}τ^{-δ} elements.
-4. For this tuple and b′∈B′: the map Ψ(ω)=(𝔅(𝐯(p_{a′_i}),ω))_i has smallest singular value ≥ cρ^{1/2} and a kernel N of dimension d−p. Since |Ψ(u_{b′})| ≤ Cρ, the vector u_{b′} is within Cρ^{1/2} of N. So 𝐯(q_{b′}) is within Cρ^{1/2} of L=N+R𝐯(q_b), and dim L ≤ d−p+1 ≤ p+1, because 2p ≥ d.
+4. For this tuple and b′∈B′: the map Ψ(ω)=(𝔅(𝐯(p_{a′\_i}),ω))\_i has smallest singular value ≥ cρ^{1/2} and a kernel N of dimension d−p. Since |Ψ(u_{b′})| ≤ Cρ, the vector u_{b′} is within Cρ^{1/2} of N. So 𝐯(q_{b′}) is within Cρ^{1/2} of L=N+R𝐯(q_b), and dim L ≤ d−p+1 ≤ p+1, because 2p ≥ d.
 5. By Lemma 2.1(ii), #B′ ≤ Cρ^{η/16}τ^{-δ}. Hence κ̃ ≤ Cρ^{η/(16n(n+1))} in all cases. ∎
 
 This confirms (2.5), even with a slightly better exponent, and shows directly where 2p ≥ d is needed.
@@ -160,7 +160,7 @@ This confirms (2.5), even with a slightly better exponent, and shows directly wh
 
 **8.3 Second proof of Lemma 3.3(b), without duality.** Let F_x=E_x−(x/t₀)E_{t₀}. Then F_{t₀}=0 and F_x+F_y−F_{x+y}∈𝒦. If x ≤ t₀/2, then F_x∈½F_{2x}+½𝒦. If x>t₀/2, then F_x∈−F_{t₀−x}+𝒦 ⊂ −½F_{2(t₀−x)}+(3/2)𝒦. Iterating, F_x∈±2^{-k}F_{x_k}+3𝒦 for every k. As F is bounded and 𝒦 is closed, F_x∈3𝒦. Next, t₀E_{t₀}=D₂(t₀,t₀)+F_{t₀²}∈4𝒦. So for t ≤ t₀²: E_t=(t/t₀²)(t₀E_{t₀})+F_t∈7𝒦 ⊂ 13𝒦. ∎
 
-**8.4 Theorem G at a single scale.** Let ½<ρ<1, r=C₁h^ρ, P_r={|x″| ≤ r, x′∈Λ_p(r)}, 𝛘=χ(x′,y′)ζ(x″)ζ(y″), and W_r=∫_{|y″| ≤ r}(1−|y″|²)^{(p−1)/2}dy″ ≍ r^{d−p}. On P_r×P_r the kernel of 𝓑_𝛘 is (2πh)^{-(d−p)/2}e^{iϑ} times the kernel of 𝓑^p_χ, and ‖(e^{iϑ}−1)χ‖_{C^{2M}} ≤ Ch^{2ρ−1}. The operator f↦∫_{|y″| ≤ r}f has rank one and norm W_r. So by Lemma 6.3
+**8.4 Theorem G at a single scale.** Let ½<ρ<1, r=C₁h^ρ, P_r={|x″| ≤ r, x′∈Λ_p(r)}, 𝛘=χ(x′,y′)ζ(x″)ζ(y″), and W_r=∫_{|y″| ≤ r}(1−|y″|²)^{(p−1)/2}dy″ ≍ r^{d−p}. On P_r×P_r the kernel of 𝓑_𝛘 is (2πh)^{-(d−p)/2}e^{iϑ} times the kernel of 𝓑^p_χ, and ‖(e^{iϑ}−1)χ‖\_{C^{2M}} ≤ Ch^{2ρ−1}. The operator f↦∫_{|y″| ≤ r}f has rank one and norm W_r. So by Lemma 6.3
 
  ‖1_{P_r}𝓑_𝛘1_{P_r}‖ = (2πh)^{-(d−p)/2}W_rN_p(h;χ,r)+O(h^{-(d−p)/2}W_rh^{2ρ−1}N_p(h;χ^{(1)},r)).
 

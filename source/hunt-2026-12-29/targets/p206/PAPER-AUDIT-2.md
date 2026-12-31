@@ -147,7 +147,7 @@ I take the lower bound that is uniform in N (Lemma 2.3) and the algebraic core o
 As in the paper it is enough to treat v on Z/N_1 with v̂(s) = 0 whenever s mod P ∈ R and |s| > L (distance modulo N_1). Let ν = ν_P(θ), so |R| ≥ 2ν, and let N_1 > 2L.
 
 1. By compactness there is δ ∈ (0,1] such that every P-fibre has at most ν points with θ ≤ δ.
-2. For i ∈ Z/N_1 let W_i = (v(i+jN_1/P))_j. Let J_i be the set of the j with θ ≤ δ at the j-th point of the fibre of i, so |J_i| ≤ ν. Put a_i² = Σ_{j∉J_i}|W_i(j)|². Then avg_i a_i² ≤ δ^{-1}P·avg(θ|v|²).
+2. For i ∈ Z/N_1 let W_i = (v(i+jN_1/P))\_j. Let J_i be the set of the j with θ ≤ δ at the j-th point of the fibre of i, so |J_i| ≤ ν. Put a_i² = Σ_{j∉J_i}|W_i(j)|². Then avg_i a_i² ≤ δ^{-1}P·avg(θ|v|²).
 3. For r ∈ R let p_r(τ) = Σ v̂(s)e(sτ), summed over s ≡ r mod P with |s| ≤ L, and let p = (p_r). Then p(i/N_1) = P^{-1}Σ_j W_i(j)V_j. So the distance of p(i/N_1) to V(J_i) is at most a_i.
 4. On the finite-dimensional space of all such p let G(p) = ∫ min_{|J|≤ν} dist(p(τ),V(J))² dτ. If G(p) = 0, then one set J_1 occurs on a set of positive measure, and so p(τ) ∈ V(J_1) for all τ. Since p(τ+g/P) is the image of p(τ) under a diagonal matrix that permutes the V_j, p(τ) lies in V(J_1−g) for all g. By |R| ≥ 2ν and Lemma 2.1(ii) this gives p = 0. By compactness G(p) ≥ c_1‖p‖² with c_1 = c_1(P,R,L,ν) > 0.
 5. The integrand in G has a Lipschitz constant at most C(P,L)‖p‖². So avg_i a_i² ≥ (c_1/2)‖p‖² for all N_1 that are large enough, depending on P, R, L and ν.

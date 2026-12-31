@@ -43,7 +43,7 @@ Corrected text: "(5.7) *Let A,B be such that W̃_{AB}≠0, and let g=E_{AB}. The
 
 ### F2. Section 7, "Not settled" (3), line 524. Presentation only.
 
-The text says that for δ_Γ > d/2+ε Theorem E "is a statement about the uncertainty principle only; it gives no gap". In fact it says nothing there. By [U, Lemma 6.2] β_d^*(Λ_Γ) ≥ 0 always, so e(Γ) ≥ δ_Γ−d/2 ≥ ε. In the same way e_*(d,δ) > 0 is trivial for δ > d/2.
+The text says that for δ_Γ > d/2+ε Theorem E "is a statement about the uncertainty principle only; it gives no gap". In fact it says nothing there. By [U, Lemma 6.2] β_d^\*(Λ_Γ) ≥ 0 always, so e(Γ) ≥ δ_Γ−d/2 ≥ ε. In the same way e_\*(d,δ) > 0 is trivial for δ > d/2.
 
 Corrected text: "(3) For δ_Γ ≥ d/2+ε(d,η) Theorem E is trivial, because β_d^*(Λ_Γ) ≥ 0 always ([U, Lemma 6.2]). Its content lies in d/2−1+η ≤ δ_Γ < d/2+ε(d,η)." The sentence (4) in [U, §8] can be changed in the same way.
 

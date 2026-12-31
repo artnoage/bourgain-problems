@@ -84,7 +84,7 @@ On [c_0,c_1] the sum i(|sin b|+sin b) is 0 = 4ih, on [c_1,c_2] it is 2i sin b = 
 * The constant is independent of N_1 ≥ N_*, N_2,…,N_m: these numbers enter only through y = Nt_0, and y runs through the compact set T^m. It depends on θ, P, R, L.
 * I consider this the most critical step of my part. A second, direct proof without contradiction argument is in 9.1.
 
-**Lemma 2.4.** A = P_𝒱θ on L²_𝒱 is bounded, selfadjoint and ≥ c. The solution is unique, and 𝒱 = −𝒱 gives reality. Difference quotients are allowed because P_𝒱 commutes with translations. The recursion ||w||_{H^s} ≤ Cc^{−1}(||ψ||_{H^s}+||θ||_{C^s}||w||_{H^{s−1}}) gives the stated bound.
+**Lemma 2.4.** A = P_𝒱θ on L²_𝒱 is bounded, selfadjoint and ≥ c. The solution is unique, and 𝒱 = −𝒱 gives reality. Difference quotients are allowed because P_𝒱 commutes with translations. The recursion ||w||\_{H^s} ≤ Cc^{−1}(||ψ||\_{H^s}+||θ||\_{C^s}||w||_{H^{s−1}}) gives the stated bound.
 
 **(d) Spectrum of θw outside 𝒱.**
 * In 5.5, 5.8(3) and 6.1(2) the set 𝒱 is the whole complement of the allowed set. There P_𝒱(Q−θw) = 0 is all that is needed, and other spectrum of θw is harmless.
@@ -92,7 +92,7 @@ On [c_0,c_1] the sum i(|sin b|+sin b) is 0 = 4ih, on [c_1,c_2] it is 2i sin b = 
 
 **Lemma 2.5.** (i) x ↦ ∫g_r(t,x)dt is continuous and decreases to |F_x|, so Dini's argument applies; g_r has Lipschitz constant 1/r, which controls the fibre averages uniformly in x. (ii) There are finitely many J ⊂ Z/M, and F is closed. Correct.
 
-**Lemma 2.6.** Lengths: ≥ P/4−1 ≥ P/5; ⌊s/2⌋ ≥ P/32−1 ≥ 3P/100 for P ≥ 800; ≥ P/4−1. (i) For π ∈ Π_e, π(n) = −1 gives |n|_P ≤ P/8; for g_{e+1} it gives |n|_P ≤ 3P/8. (ii) n ≡ 2r mod 3P with 1 ≤ r ≤ s/2 gives 0 < 2r ≤ s, so all five functions are −1. (iii) is the definition. I checked all cases by computer for e = 7, 8, 9. The modulus 3P in (ii) is necessary for g_{e+1}; the text uses 3P.
+**Lemma 2.6.** Lengths: ≥ P/4−1 ≥ P/5; ⌊s/2⌋ ≥ P/32−1 ≥ 3P/100 for P ≥ 800; ≥ P/4−1. (i) For π ∈ Π_e, π(n) = −1 gives |n|\_P ≤ P/8; for g_{e+1} it gives |n|\_P ≤ 3P/8. (ii) n ≡ 2r mod 3P with 1 ≤ r ≤ s/2 gives 0 < 2r ≤ s, so all five functions are −1. (iii) is the definition. I checked all cases by computer for e = 7, 8, 9. The modulus 3P in (ii) is necessary for g_{e+1}; the text uses 3P.
 
 ## 5. Section 3 (point (f))
 
@@ -113,7 +113,7 @@ On [c_0,c_1] the sum i(|sin b|+sin b) is 0 = 4ih, on [c_1,c_2] it is 2i sin b = 
 ## 6. Section 6, Lemma 6.1 (point (g))
 
 1. (1±S_p)f = (1±1/p)f ± T_pf by Lemma 4.1(i), whose kernel I recomputed: κ_p(j) = (1+(j/p)√p)/p for j ≠ 0, κ_p(0) = 1/p. supp Q_K ⊂ [−ι,ι] with 2ι = 1/(200p) < 1/p, so the translates by j/p are disjoint and |T_pQ_K|, |T_pH_K| ≤ max_j|κ_p(j)| ≤ 2p^{−1/2}. They vanish for |t| ≤ 1/(100p).
-2. Positivity: Lemma 2.2 with modulus pP. The zeros of θ_0 in a pP-fibre are at most P/50+1 < 45 consecutive points. R = {r ≡ 1 mod p, |r|_P > P/8}: there S_p = g_7 = 1, so S_1 = 1 **for every L**. For r = 1+pr' one has e(−rj/(pP)) = e(−j/(pP))e(−r'j/P), r' runs through a progression in Z/P of length ≥ 3P/4−1, and the j are distinct mod P; so the vectors are independent. The same with a non-residue r_* and |r|_P ≤ P/8 (length ≥ P/4−1 = 545.75). So c does not depend on L, and L can be chosen after c. No circularity.
+2. Positivity: Lemma 2.2 with modulus pP. The zeros of θ_0 in a pP-fibre are at most P/50+1 < 45 consecutive points. R = {r ≡ 1 mod p, |r|\_P > P/8}: there S_p = g_7 = 1, so S_1 = 1 **for every L**. For r = 1+pr' one has e(−rj/(pP)) = e(−j/(pP))e(−r'j/P), r' runs through a progression in Z/P of length ≥ 3P/4−1, and the j are distinct mod P; so the vectors are independent. The same with a non-residue r_\* and |r|_P ≤ P/8 (length ≥ P/4−1 = 545.75). So c does not depend on L, and L can be chosen after c. No circularity.
 3. ∫φ = −∫Q̃H̃+∫Q_KH_K = 0 by disjoint spectra, by x̃ = ỹ = 0 on the supports of Q_K, H_K, and by (5.0). F^(i) = {|t| ≤ i/(300p)}; ν_P(F^(3)) = 1 since 1/(50p) < 1/P. The two covers with two sets each have the required property. So n_c = 5 and C(3^7) is absolute.
 4. (S1): the 0-band by step 2, the bands with exactly one k_{b^ν} ≠ 0 by Lemma 3.4 with S(0,k) = −1 for π = π^2_7; there are no other bands. (S2): g_7 or π^i_7 for |n| > L. (S3): x = y = 0 for |t| ≤ 1/(300p), and F_0 = {|t| ≤ 1/(400p)}. (S4): C_* = 3+15√3C(3^7). (S5): M/(200p)+1 ≤ M/400 for M ≥ 3^7. (S6): x̃ỹ+ΣA_νB_ν = 0.
 
@@ -153,7 +153,7 @@ Let Z = T×T^m×X, ν = ν_P(θ), |R| ≥ 2ν, V_j and W(J) as in the text. Cons
 * η ∈ (0,½), δ > 0 such that for every z = (t,y,x) ∈ Z there is J_z, |J_z| ≤ ν, with θ(t+τ+j/P,y,x) ≥ δ for |τ| ≤ η, j ∉ J_z. They exist by continuity of θ and a Lebesgue number of a finite cover of Z.
 * 𝒦 and N_2 (depending on L, η) such that sup_T|ℓ|² ≤ 𝒦·N_1^{−1}Σ_{i/N_1∈U}|ℓ(i/N_1)|² for all trigonometric polynomials ℓ of degree ≤ L, all arcs U of length 2η, all N_1 ≥ N_2 (finite dimension, translation invariance, Riemann sums).
 
-Let P | N_1, N_1 ≥ N_* = max(2L+1,N_2), and let v be as in the Claim with avg|v|² = 1. Put ε² = avg θ|v|² and v_j(i) = v(i+jN_1/P). For p(τ) = (p_r(τ))_{r∈R}, p_r(τ) = Σ_{|s|≤L, s≡r mod P} v̂(s)e(sτ), we have **exactly** p(i/N_1) = P^{−1}Σ_jv_j(i)V_j and p(τ+g/P) = D_gp(τ).
+Let P | N_1, N_1 ≥ N_\* = max(2L+1,N_2), and let v be as in the Claim with avg|v|² = 1. Put ε² = avg θ|v|² and v_j(i) = v(i+jN_1/P). For p(τ) = (p_r(τ))\_{r∈R}, p_r(τ) = Σ_{|s|≤L, s≡r mod P} v̂(s)e(sτ), we have **exactly** p(i/N_1) = P^{−1}Σ_jv_j(i)V_j and p(τ+g/P) = D_gp(τ).
 
 (a) Fix an arc U of length 2η and its set J_U (from the midpoint of U). Let S_U(i) = Σ_{j∉J_U}|v_j(i)|². Then N_1^{−1}Σ_{i/N_1∈U}S_U(i) ≤ Pε²/δ. By Cauchy–Schwarz dist(p(i/N_1), W(J_U))² ≤ S_U(i). The norm equivalence, applied to the components of p orthogonal to W(J_U), gives
  dist(p(τ), W(J_U)) ≤ (𝒦P/δ)^{1/2}ε for **all** τ ∈ T.

@@ -103,8 +103,8 @@ Then E_{a_i} = 1 + cot^2 psi_{a_i} and res_{a_i} = 2i chi_0(a_1+a_i) e^{i psi_{a
 (T) *tan-cluster*: the same sites, cos psi_{a_i} != 0, the third pattern of 1.1, A_{a_i} = 1 + i tan psi_{a_i}. Then E_{a_i} = 1 + tan^2 psi_{a_i} and res_{a_i} = -2i e^{i psi_{a_i}} kappa, kappa = (1/4) sum_l tan psi_{a_l}.
 
 In all cases S_alpha A vanishes outside S, so res = 0 outside S.
-Proof. (P): (S_alpha A)_a = -A_b, (S_alpha A)_b = -A_a; res_a = 1 - 1 = 0, res_b = e^{-i(psi_a+psi_b)} - e^{i(psi_a+psi_b)}.
-(C): a_1+a_4 = a_2+a_3 = (a_1+a_2)+(a_1+a_3), so Gamma is a group. (1/2) sum_gamma chi_0(gamma) A_{a_i+gamma} = (chi_0(a_1+a_i)/2) sum_l chi_0(a_1+a_l) A_{a_l} = 2 i chi_0(a_1+a_i)(kappa + i). So (S_alpha A)_{a_i} = i chi_0(a_1+a_i) ( -cot psi + i + 2 kappa ) with psi = psi_{a_i}, and
+Proof. (P): (S_alpha A)\_a = -A_b, (S_alpha A)\_b = -A_a; res_a = 1 - 1 = 0, res_b = e^{-i(psi_a+psi_b)} - e^{i(psi_a+psi_b)}.
+(C): a_1+a_4 = a_2+a_3 = (a_1+a_2)+(a_1+a_3), so Gamma is a group. (1/2) sum_gamma chi_0(gamma) A_{a_i+gamma} = (chi_0(a_1+a_i)/2) sum_l chi_0(a_1+a_l) A_{a_l} = 2 i chi_0(a_1+a_i)(kappa + i). So (S_alpha A)\_{a_i} = i chi_0(a_1+a_i) ( -cot psi + i + 2 kappa ) with psi = psi_{a_i}, and
 e^{-i psi}(cot psi + i) = 1/sin psi, e^{i psi}(-cot psi + i) = -1/sin psi. (T): (S_alpha A)_{a_i} = 1 + i tan psi - 2(1 + i kappa) = -1 + i tan psi - 2 i kappa, and e^{-i psi}(1+i tan psi) = 1/cos psi, e^{i psi}(-1 + i tan psi) = -1/cos psi. QED
 
 So a pair is resonant if psi_a + psi_b in pi Z, a cot-cluster if the sum of the four cotangents is 0, a tan-cluster if the sum of the four tangents is 0.
@@ -176,7 +176,7 @@ w(sigma u(y) + t(x)), 0 <= sigma <= 1, is a homotopy from w(t(x)) to W_0, and w(
 
 *The function f_0.* H = 0 for x outside [0,eps_1] and |H| <= 2. For n != 0 let h_n(y) = int conj(H(x,y)) e(-nx) dx. As sum_{n != 0} (2 pi n)^{-2} = 1/12,
 
-  sum_{n != 0} |h_n(y)| <= || d_x H(.,y) ||_{L^2(T)},  sum_{n != 0} 2 pi |n| |h_n(y)| <= || d_x^2 H(.,y) ||_{L^2(T)} <= C eps_1^{-2},
+  sum_{n != 0} |h_n(y)| <= || d_x H(.,y) ||\_{L^2(T)},  sum_{n != 0} 2 pi |n| |h_n(y)| <= || d_x^2 H(.,y) ||\_{L^2(T)} <= C eps_1^{-2},
   sum_{n != 0} |h_n(y) - h_n(y')| <= || d_x H(.,y) - d_x H(.,y') ||_{L^2(T)} <= C eps_1^{-1} |u(y) - u(y')|.     (3.1)
 
 Let S(n) = S(-n) in {+1,-1}, n >= 1, and Scal conj H' (x,y) := sum_{n != 0} S(n) h_n(y) e(nx). By (3.1) this is a continuous function (the series converges uniformly, by d_x^2 H in L^2 uniformly in y). Let <F> be the mean over the orbits of H_0 and
@@ -219,13 +219,13 @@ Put B^+ = I + R_0 >= 0, B^- = R_0 and b_0 = int B^+ = int B^- = int R_0 > 0. For
   m^I = at^+(xi_1) r(xi_2) r(xi_3),   m^II = B^+(xi_1) B^-(xi_3) rho_eps(sigma)/(2 b_0 sigma),  sigma := -xi_1 - xi_2,
 
 where at^+ = max(at,0), at^- = max(-at,0). On the support of m^II, xi_2 = -xi_1 - sigma and xi_4 = -xi_3 + sigma. The support condition holds because eps <= 1/4.
-For a function p on R write O[p](xi) = p(xi) - p(-xi).
+For a function p on R write O\[p](xi) = p(xi) - p(-xi).
 
 For m^I: m_1 = at^+, m_2 = m_3 = r . int at^+ (even), m_4(xi) = (at^+ * r * r)(-xi). As at is odd, at^+(-xi) = at^-(xi), and O[m_1+m_2+m_3+m_4] = at^+ - at^- + (at^- - at^+) * r * r = at - h.
 For m^II: m_1 = c B^+, m_3 = c B^- with c = int rho_eps(sigma)/(2 sigma) d sigma; both are even. As B^+ and B^- are even,
 m_2(xi) = int B^+(xi+sigma) rho_eps(sigma)/(2 sigma) d sigma, m_4(xi) = int B^-(xi-sigma) rho_eps(sigma)/(2 sigma) d sigma. Hence
 
-  O[m_1+...+m_4](xi) = int ( [B^+(xi+sigma) - B^+(xi-sigma)] - [B^-(xi+sigma) - B^-(xi-sigma)] ) rho_eps(sigma)/(2 sigma) d sigma
+  O\[m_1+...+m_4](xi) = int ( [B^+(xi+sigma) - B^+(xi-sigma)] - [B^-(xi+sigma) - B^-(xi-sigma)] ) rho_eps(sigma)/(2 sigma) d sigma
    = int ( I(xi+sigma) - I(xi-sigma) ) rho_eps(sigma)/(2 sigma) d sigma = int rho_eps(sigma) (1/(2 sigma)) int_{xi-sigma}^{xi+sigma} h  d sigma = h(xi) + O(eps^2).
 
 Together O[m_1+...+m_4] = at + O(eps^2), and both sides vanish for |xi| > 9/2. Multiplication by pi(1+xi^2)^2 gives e(psi) - e(-psi) = a(psi) + O(eps^2) (at psi = 0 both sides are 0). Choose eps = c vartheta^{1/2}. The bounds for m, m_4 and e are clear from the formulas. QED
@@ -235,12 +235,12 @@ a'(psi) = 0 if |cot psi| > 2. If e' belongs to a', then e(psi) = e'(pi/2 - psi) 
 
 ## 5. The static lemma
 
-In this section H = F_2^q, N = 2^q, Psi = (Psi_a)_{a in H} are phases in R/2 pi Z and g = (g_a)_{a in H} real numbers. "Cluster" is meant as in 1.5, with psi_a = Psi_a. c_1 := 1/64.
+In this section H = F_2^q, N = 2^q, Psi = (Psi_a)\_{a in H} are phases in R/2 pi Z and g = (g_a)_{a in H} real numbers. "Cluster" is meant as in 1.5, with psi_a = Psi_a. c_1 := 1/64.
 Hypotheses, with 0 < delta <= 1/2, eta, kappa in (0,1/8]:
 
 (S1) for all a_1 in H and all F: (R/2 pi Z)^3 -> R with |F| <= delta^{-4} and Lipschitz constant <= delta^{-6}:
- | < F(Psi_{a_2},Psi_{a_3},Psi_{a_4}) >_{a_2+a_3+a_4 = a_1} - int F d mu^3 | <= eta int |F| d mu^3 + delta^8;
-(S2) |g_a - 1| <= kappa, and there is a function gt on R/pi Z with Lipschitz constant <= delta^{-1}, |gt - 1| <= kappa, such that | <g_a zeta(Psi_a)>_{a in H} - (1/pi) int_{R/pi Z} gt zeta d psi | <= delta^8 for all pi-periodic zeta with |zeta| <= 1 and Lipschitz constant <= delta^{-2};
+ | < F(Psi_{a_2},Psi_{a_3},Psi_{a_4}) >\_{a_2+a_3+a_4 = a_1} - int F d mu^3 | <= eta int |F| d mu^3 + delta^8;
+(S2) |g_a - 1| <= kappa, and there is a function gt on R/pi Z with Lipschitz constant <= delta^{-1}, |gt - 1| <= kappa, such that | <g_a zeta(Psi_a)>\_{a in H} - (1/pi) int_{R/pi Z} gt zeta d psi | <= delta^8 for all pi-periodic zeta with |zeta| <= 1 and Lipschitz constant <= delta^{-2};
 (S3) | int_{R/pi Z} gt sin 2psi d psi | <= delta;
 (S4) N >= delta^{-20}.
 
@@ -293,8 +293,8 @@ Therefore (T_l - T_{-l})/N = (1/pi) int [ a(psi) - (ee(psi) - ee(-psi)) ] zeta_l
   | T_{-l}/T_l - 1 | <= omega_* := C ( vartheta kappa + K kappa eta + K delta ).
 
 For a, b in H put v_ab = sum_l r_a zeta_l(Psi_a) r_b zeta_{-l}(Psi_b) (T_l T_{-l})^{-1/2}. Replacing l by -l we see v_ab = v_ba. Moreover v_ab <= (9/4) . 5L/N <= 12 L/N, and
-sum_b v_ab = r_a sum_l zeta_l(Psi_a) (T_{-l}/T_l)^{1/2} = r_a + O(omega_*). If v_ab != 0 then dist(Psi_a + Psi_b, pi Z) <= 2 pi/L <= 2 pi delta.
-For a != b with v_ab > 0 we use the pair {a,b} with weight v_ab. By 1.5 (P) its energies are 1 and |res| <= 2 |sin(Psi_a+Psi_b)| <= 4 pi delta. The energy of all pairs at the site a is sum_{b != a} v_ab = r_a + O(omega_* + L/N).
+sum_b v_ab = r_a sum_l zeta_l(Psi_a) (T_{-l}/T_l)^{1/2} = r_a + O(omega_\*). If v_ab != 0 then dist(Psi_a + Psi_b, pi Z) <= 2 pi/L <= 2 pi delta.
+For a != b with v_ab > 0 we use the pair {a,b} with weight v_ab. By 1.5 (P) its energies are 1 and |res| <= 2 |sin(Psi_a+Psi_b)| <= 4 pi delta. The energy of all pairs at the site a is sum_{b != a} v_ab = r_a + O(omega_\* + L/N).
 
 *Step 4: partners.* Let Ccal be the set of all clusters c used so far (distinct ordered quadruples of the two types, and pairs), with weights lambda_c > 0. By Steps 2 and 3,
 
@@ -314,7 +314,7 @@ As N ( 2 exp(-n_1 c''^2/200) + exp(-10 n_1/3) ) < 1, there is a selection with |
 **Proposition 6.1.** There are absolute constants C_1 >= 1, eta_* in (0,1) and C_5 >= 1 with the following property. Let X = Z x T^q with group H = F_2^q, d = dim X >= 1, f in V'(X), 0 < delta < 1 and 0 < A <= 1. Suppose
 
 (a) | |f|^2 - 1 | <= delta on X;
-(b) for all p in X, i_1 in H, psi_2,psi_3,psi_4 in R/2 pi Z: | < prod_{b=2}^4 k_A( psi_b - arg f(p+i_b) ) >_{i_2+i_3+i_4=i_1} - prod_{b=2}^4 M(psi_b) | <= eta_*;
+(b) for all p in X, i_1 in H, psi_2,psi_3,psi_4 in R/2 pi Z: | < prod_{b=2}^4 k_A( psi_b - arg f(p+i_b) ) >\_{i_2+i_3+i_4=i_1} - prod_{b=2}^4 M(psi_b) | <= eta_\*;
 (c) A >= C_5 delta^{1/3} and C_5 (d + log(1/delta))^{C_5} delta^{1/4} <= 1.
 
 Then there are an integer m <= C_5 log(1/delta), a real function phi in C(T^m), |phi| <= 1, and f^+ in V'(X^+), X^+ = X x T^m x T (points (p,y',theta), group H^+ = H x F_2^m acting on (p,y')), such that
@@ -332,12 +332,12 @@ Means < > are taken over the orbits of Hh on Xh. Let
 
 By 1.2 (c), (b), f1, f2 in V'(Xh). For the site a = (i,s) of the orbit of ph = (p,y') we have Psi(ph+a) = psi_i + A phi(y'+s/2) with psi_i = arg f(p+i), and |f2(ph+a)| = (1-C_1 delta)|f(p+i)| =: rho_i.
 
-*6.2. Statistics.* Claim: at every ph the phases Psi_a = Psi(ph+a) satisfy (S1) of Section 5 with eta = (4 pi)^3 eta_*. Let F be as in (S1). For fixed i_2,i_3,i_4 with sum i_1, (iii) applied to delta^4 F( psi_{i_2} + A tau_2, ... ) (Lipschitz constant <= delta^{-2}) shows that the mean of F over s_2+s_3+s_4 = s_1 is
+*6.2. Statistics.* Claim: at every ph the phases Psi_a = Psi(ph+a) satisfy (S1) of Section 5 with eta = (4 pi)^3 eta_\*. Let F be as in (S1). For fixed i_2,i_3,i_4 with sum i_1, (iii) applied to delta^4 F( psi_{i_2} + A tau_2, ... ) (Lipschitz constant <= delta^{-2}) shows that the mean of F over s_2+s_3+s_4 = s_1 is
 int F(psi_{i_b} + A tau_b) prod k(tau_b) d tau + O(delta^{16}) = int_{(R/2 pi Z)^3} F(psi) prod_b k_A(psi_b - psi_{i_b}) d psi + O(delta^{16}). Now take the mean over i_2+i_3+i_4 = i_1 and use (b):
-the result is int F(psi) prod M(psi_b) d psi + O*(eta_* int |F| d psi) + O(delta^{16}), where O*(x) means a number of modulus at most x, and int |F| d psi <= (4 pi)^3 int |F| d mu^3 by (M1). This proves the claim.
+the result is int F(psi) prod M(psi_b) d psi + O\*(eta_\* int |F| d psi) + O(delta^{16}), where O\*(x) means a number of modulus at most x, and int |F| d psi <= (4 pi)^3 int |F| d mu^3 by (M1). This proves the claim.
 In the same way, for functions F_i(psi) (i in H) on R/2 pi Z with |F_i| <= 2 and Lipschitz constant <= delta^{-3}:
 
-  < F_i(Psi_a) >_{a=(i,s)} = < int F_i(psi) k_A(psi - psi_i) d psi >_{i in H} + O(delta^{17}).     (6.1)
+  < F_i(Psi_a) >\_{a=(i,s)} = < int F_i(psi) k_A(psi - psi_i) d psi >_{i in H} + O(delta^{17}).     (6.1)
 
 *6.3. The slow correction.* Let b = < (1-|f2|^2) sin 2Psi > / ( 2 < |f2| sin Psi sin 2Psi > ). By (S1) and (M4), <sin Psi sin 2Psi> = -1/8 + O(eta + delta^8), and |f2| = 1 + O(C_1 delta); so for small eta_* and delta the denominator is <= -1/5 and b is a continuous, real, Hh-invariant function on Xh.
 We have 1 - |f2|^2 = 2 C_1 delta + O(delta) + O(C_1^2 delta^2), and |<sin 2Psi>| <= eta + delta^8 by (M3). So |b| <= C (C_1 eta + 1) delta + C C_1^2 delta^2 <= C delta, if C_1 eta <= 1 and delta is small. Put
@@ -348,9 +348,9 @@ Hence < (1-|f3|^2) sin 2Psi > = -b^2 <sin 2Psi>, by the choice of b. Let g = (1 
 
   g_i(psi) = ( 1 - rho_i^2 - b^2 - 2 b rho_i sin psi )/(2 C_1 delta),  |g_i(psi) - 1| <= C/C_1,  |g_i'| <= C/C_1.
 
-*6.4. The hypotheses of Section 5.* At a point ph let gt(psi) = pi sum_{j=0,1} < g_i(psi + j pi) k_A(psi + j pi - psi_i) >_{i in H}, psi in R/pi Z. By (6.1), for pi-periodic zeta with |zeta| <= 1 and Lipschitz constant <= delta^{-2},
-<g_a zeta(Psi_a)> = <int g_i zeta k_A(psi-psi_i) d psi>_i + O(delta^{17}) = (1/pi) int_{R/pi Z} gt zeta d psi + O(delta^{17}). gt has Lipschitz constant <= C A^{-2} <= delta^{-1} by (c). Integrating (b) over psi_3, psi_4 we get |<k_A(psi-psi_i)>_i - M(psi)| <= (2 pi)^2 eta_*, so with (M2)
-|gt - 1| <= C eta_* + C/C_1. So (S2) holds with kappa = C_6 (eta_* + 1/C_1), C_6 absolute. With zeta = sin 2psi: int gt sin 2psi d psi = pi <g sin 2Psi> + O(delta^{17}) = -(pi/(2C_1 delta)) b^2 <sin 2Psi> + O(delta^{17}), which is at most delta in modulus for C_1 large; this is (S3). (S4) holds by the choice of m.
+*6.4. The hypotheses of Section 5.* At a point ph let gt(psi) = pi sum_{j=0,1} < g_i(psi + j pi) k_A(psi + j pi - psi_i) >\_{i in H}, psi in R/pi Z. By (6.1), for pi-periodic zeta with |zeta| <= 1 and Lipschitz constant <= delta^{-2},
+<g_a zeta(Psi_a)> = <int g_i zeta k_A(psi-psi_i) d psi>\_i + O(delta^{17}) = (1/pi) int_{R/pi Z} gt zeta d psi + O(delta^{17}). gt has Lipschitz constant <= C A^{-2} <= delta^{-1} by (c). Integrating (b) over psi_3, psi_4 we get |<k_A(psi-psi_i)>\_i - M(psi)| <= (2 pi)^2 eta_\*, so with (M2)
+|gt - 1| <= C eta_\* + C/C_1. So (S2) holds with kappa = C_6 (eta_\* + 1/C_1), C_6 absolute. With zeta = sin 2psi: int gt sin 2psi d psi = pi <g sin 2Psi> + O(delta^{17}) = -(pi/(2C_1 delta)) b^2 <sin 2Psi> + O(delta^{17}), which is at most delta in modulus for C_1 large; this is (S3). (S4) holds by the choice of m.
 
 *6.5. Choice of the constants.* Let C be the constant of Proposition 5.1. Take c'' = 1/(64 C_1). First choose the absolute constant vartheta in (0,1) with 4 C C_6 vartheta <= 1/64, then K = K(vartheta) as in Proposition 5.1, where we may take K >= 8 (then kappa, eta <= 1/K gives kappa, eta <= 1/8, as Section 5 requires), then C_1 so large that 2 C_6/C_1 <= 1/K (and as required above), then eta_* so small that eta_* <= 1/C_1, C_1 eta <= 1, eta <= 1/K and 2 C C_6 K eta <= 1/64, where eta = (4 pi)^3 eta_*.
 Then kappa <= 2 C_6/C_1 <= 1/K, and the right side of (R5) is at most c'' + C( vartheta kappa + K kappa eta + K delta ) <= (1/C_1)(1/64 + 1/128 + 1/64) + C K delta <= 1/(16 C_1), if delta is small. n_1 = ceil(400 c''^{-2} log(4N)) <= C(C_1)(d + log(1/delta)), so n_1^{1/10} <= 1/delta by (c).
@@ -400,7 +400,7 @@ More precisely f in V(T^infinity) and g = conj f.
 Proof. Let C_1, eta_*, C_5 be as in Proposition 6.1. Let a_0 in (0,1/2] and delta_0 in (0,a_0^6] be small numbers to be fixed (first a_0, then delta_0), delta_j = 2^{-j} delta_0, A_j = a_0/j^2 (j >= 1). We construct tori X_j = Z_j x T^{q_j} with groups H_j = F_2^{q_j}, d_j = dim X_j, and f_j in V'(X_j), j = 0,1,2,..., such that
 
 (H1) | |f_j|^2 - 1 | <= delta_j;
-(H2) for all p in X_j, i_1 in H_j, psi_2,psi_3,psi_4: | < prod_{b=2}^4 k_{A_{j+1}}( psi_b - arg f_j(p+i_b) ) >_{i_2+i_3+i_4=i_1} - prod_b M(psi_b) | <= eta_j, eta_j <= eta_*;
+(H2) for all p in X_j, i_1 in H_j, psi_2,psi_3,psi_4: | < prod_{b=2}^4 k_{A_{j+1}}( psi_b - arg f_j(p+i_b) ) >\_{i_2+i_3+i_4=i_1} - prod_b M(psi_b) | <= eta_j, eta_j <= eta_\*;
 (H3) d_j <= C_7 (j + 1 + log(1/delta_0))^2.
 
 *Start.* Proposition 3.1 with A = A_1 = a_0 and lambda = delta_0 gives X_0 = T x T^{m_0}, f_0 and W_0, with eta_0 = C a_0 and d_0 = 1 + m_0 <= C log(1/delta_0).
@@ -413,7 +413,7 @@ Since prod_b k_{A'}(psi_b - .) is bounded by C A'^{-3} and has Lipschitz constan
 c A'^3 prod_b k_{A'}(psi_b - psi_{i_b} - A tau_b) of tau (Lipschitz constant <= C A/A' <= C), equal to prod_b int k_{A'}(psi_b - psi_{i_b} - A tau) k(tau) d tau + O(A'^{-3} delta_j^{20}) = prod_b (k_{A'} * k_A)(psi_b - psi_{i_b}) + O(A'^{-3} delta_j^{20}).
 The mean over i_2+i_3+i_4 = i_1 of the last product is, by (H2) for j,
 
-  int int int prod_b k_{A'}(psi_b - psi'_b) < prod_b k_A(psi'_b - psi_{i_b}) > d psi'_2 d psi'_3 d psi'_4 = prod_b (k_{A'} * M)(psi_b) + O*(eta_j) = prod_b M(psi_b) + O(A') + O*(eta_j),
+  int int int prod_b k_{A'}(psi_b - psi'\_b) < prod_b k_A(psi'\_b - psi_{i_b}) > d psi'\_2 d psi'\_3 d psi'\_4 = prod_b (k_{A'} \* M)(psi_b) + O\*(eta_j) = prod_b M(psi_b) + O(A') + O\*(eta_j),
 
 where O*(eta_j) is at most eta_j in modulus, since the k_{A'} are probability densities. So (H2) holds for j+1 with
 
@@ -469,7 +469,7 @@ Proof. |Fhat(-n)| = |Fhat(n)| for all n, so int Im(conj(F) F') dt = 2 pi sum_n n
 So polynomials P as in Corollary C (delta < 1) satisfy int |theta'| >= 2 pi/(3 delta): their Lipschitz constants are not bounded as delta -> 0. This alone does not exclude a common modulus of continuity for a suitable choice of the polynomials; for the polynomials constructed in the proof of Corollary C there is none (Remark 7.2).
 
 **Lemma 8.3 (injectivity fails).** Suppose that the radii r = r_j of 6.6 tend to 0 in the construction of Theorem A. Let M = (M_1, M_2, ...) be any sequence of integers. Then n -> n.M is not injective on spec(f), and for all large i it is not injective on spec(f_i).
-Proof. (1) Let q be continuous on T^infinity and let n -> n.M be injective on spec(q). Then int_0^1 |q(x + tM)|^2 dt = ||q||_2^2 for EVERY x in T^infinity. For the Fejer means of q this is Parseval's identity, because the integers n.M, n in spec(q), are distinct; pass to the limit. So if q != 0, then every curve {x + tM : t in T} meets the support of q.
+Proof. (1) Let q be continuous on T^infinity and let n -> n.M be injective on spec(q). Then int_0^1 |q(x + tM)|^2 dt = ||q||\_2^2 for EVERY x in T^infinity. For the Fejer means of q this is Parseval's identity, because the integers n.M, n in spec(q), are distinct; pass to the limit. So if q != 0, then every curve {x + tM : t in T} meets the support of q.
 (2) Fix j and one amplitude A = A_{beta,iota} != 0 of the step from f_j to f_{j+1}, with carrier k. Let mean(F) be the average of F over the orbits of H_{j+1}. Let q be the part of f - mean(f) that has frequency k in the variable theta of this step and frequency 0 in the variables theta of all later steps. In every later step (from f_i to f_{i+1}, i > j) B + E has only non-zero frequencies in the new variable theta; the function b is invariant under a group that contains H_{j+1}; and the factor (1 - C_1 delta_i) e^{i A_{i+1} phi_{i+1}} depends only on the new variables y', on which H_{j+1} does not act. Hence q = c e^{i rho} (A - mean(A)) e(k theta) with a number c > 0 and a real function rho. On every orbit A is non-zero on at most four points, and the orbits are larger. So A is not invariant, and q != 0.
 (3) In the first two coordinates (x_1,x_2) = (x,y_1) the support of q lies over two discs of radius r_j with centres z and z + (0,1/2). If M_1 = M_2 = 0, some curve {x + tM} misses the support of q. Otherwise let g_0 be the greatest common divisor of M_1 and M_2. The character (M_2 x_1 - M_1 x_2)/g_0 is constant on every curve {x + tM}, and it maps the two discs into two arcs of total length at most 4 r_j (M_1^2 + M_2^2)^{1/2}/g_0. If j is large, this number is < 1, and some curve {x + tM} misses the support of q. By (1), n -> n.M is not injective on spec(q), and spec(q) is a subset of spec(f). The same proof works for f_i, i > j. QED
 

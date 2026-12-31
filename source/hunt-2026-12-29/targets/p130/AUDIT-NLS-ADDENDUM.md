@@ -55,8 +55,8 @@ Theorem A itself is stated correctly, and Theorem B covers these cases.
 *Corrected text:* "If all the coefficients of cos kx, k≥1, are random, or if only the even ones are random and V_1 is symmetric, we get the same estimate of the probability as in [B] (Theorem A). In general, for instance if only the even coefficients are random and V_1 is not symmetric, we get the results for almost every potential, but no rate for the probability (Theorem B in Section 5)."
 Optional: add the example to Remark 2. It shows that finitely many random odd coefficients do not suffice for (ND), not even for V_1=0.
 
-**F2 (Lemma 3, proof, "Choice of e, e'", line 96). Minor.** ε_j is given only for j≤N, but ε''_j and e_i=ε_i are used for all indices >J_*.
-*Corrected text:* "Put ε_j=0 for j>N. Let ε''_j=ε_j for j>J_* …". Then e_i=0 for i>N, and e,e'∈ℝ^N because N≥J_*.
+**F2 (Lemma 3, proof, "Choice of e, e'", line 96). Minor.** ε_j is given only for j≤N, but ε''\_j and e_i=ε_i are used for all indices >J_\*.
+*Corrected text:* "Put ε_j=0 for j>N. Let ε''\_j=ε_j for j>J_\* …". Then e_i=0 for i>N, and e,e'∈ℝ^N because N≥J_\*.
 
 **F3 (Lemma 5, line 194). Minor.** In the third assertion "For every V_0∈L^∞(0,π)" should read "For every *real valued* V_0∈L^∞(0,π)". The proof uses real simple eigenvalues at s⁰, and E(V) is defined for real V only. The lemma is applied only to real V_0.
 
@@ -79,7 +79,7 @@ Optional: add the example to Remark 2. It shows that finitely many random odd co
 - f²(gχ)'-2ff'gχ = fχ[f,g]+fg[f,χ]: recomputed. The boundary term f²gχ vanishes because f=0 at both ends.
 - j=m: ∫f²=1. j≠m: [f,g]'=(ν_j-ν_m)fg and [f,χ]'=(ν_j-ν_m)fχ, so the integrand is a total derivative, and [f,g]=0 at 0 and π. So (2) holds. (Consistency: χ→χ+tψ_m changes the left side by t∫ψ_j²(ψ_m²)'dx, which is 0.)
 - Constant h: c_m/2=h[ψ_mχ]_0^π=0. Interchanging sum and integral is allowed, since sup_j‖ψ_j‖_∞≤√(2/π) sup_jΣ_a|U_aj|<∞.
-- (F): {cos kx}_{k≥0} is complete in L²(0,π). (S): ψ_j² is symmetric, {cos 2ix}_{i≥0} is complete in the symmetric functions. Both are used correctly; no condition on V beyond boundedness is hidden.
+- (F): {cos kx}\_{k≥0} is complete in L²(0,π). (S): ψ_j² is symmetric, {cos 2ix}_{i≥0} is complete in the symmetric functions. Both are used correctly; no condition on V beyond boundedness is hidden.
 
 ### (b) Lemma 2
 - (4): for |j²-b²|≥4b_* one gets ≥½|j²-b²|. Finitely many pairs remain; there the gap is positive and continuous on the compact 𝒦_0.
@@ -94,7 +94,7 @@ Optional: add the example to Remark 2. It shows that finitely many random odd co
 - Row sums on all of 𝒦_0 by N→∞, then X→∞. Tails C(j)/X by two partial integrations (h'=2ψ_jψ_j'=0 at the ends). Hence 𝗍(X)→0 and norm continuity of E, B' on 𝒦_0.
 - (5): E^T is a norm limit of finite rank operators. (ND) is used only for the limit potential V∈𝒦_0. The constant C_1 does not depend on N.
 - Hahn–Banach: the functional has norm ≤C_1‖r‖_∞ on the range, the dual of ℓ¹⊕ℓ¹ is ℓ^∞⊕ℓ^∞ with the maximum norm, and (6) follows with c=𝐞_j.
-- For j≤J_*: z_j-ε_j = -Σ_{i>J_*}(E_jiê_i+B'_jiê'_i), at most C_0𝗍(J_*). For j>J_*: z_j-ε_j = Σ_i(E_jie_i+B'_jie'_i), at most C_0·C log(J_*+1)/J_*. Both recomputed.
+- For j≤J_\*: z_j-ε_j = -Σ_{i>J_\*}(E_jiê_i+B'\_jiê'\_i), at most C_0𝗍(J_\*). For j>J_\*: z_j-ε_j = Σ_i(E_jie_i+B'\_jie'\_i), at most C_0·C log(J_\*+1)/J_\*. Both recomputed.
 - δ_0 from uniform continuity on the compact 𝒦_0. C_0'=1+C_1(1+sup‖E‖) is fixed before J_* and δ_0. The later enlargement of C_0 is harmless.
 - *Second derivation of solvability.* T:ℓ¹→ℓ¹⊕ℓ¹, Tc=(c+E^Tc,B'^Tc) is bounded below by (5), hence injective with closed range. So its adjoint T*(ê,ê')=(1+E)ê+B'ê' is onto ℓ^∞, with a right inverse bound C_1. This is (6).
 
@@ -131,8 +131,8 @@ Compiled from the text of [B] itself (complete reading, and a search for all occ
 *Uniformity.* 2C_0|l|, 12C_0², 24C_0² do not depend on N, on the mode, on the step n or on m_0. The κ_i' with i>J_* never enter: e_i'=0 there, the weights contain only i∈Λ, and b_{n,i}≤2^{-m_n} is all that Lemma 4.4(a) needs. Extremely small κ_i' with i≤J_* only make m_0 larger, i.e. μ_0 smaller.
 
 *Order of the constants, no circle.*
-data → 𝒦_0, b_*, constant in (4), C in (3) → 𝗍(·), C_1 in (5) → 1+C_1(1+sup‖E‖) → J_*, δ_0 → final C_0 (also ≥b_*, ≥2J_*, ≥ the bound of the derivatives) → N_0, C_1, ε_1 of Proposition 3.3 of [B] (another C_1) → constant of Lemma 2.2, C_2 of Lemma 5.1 → m_*(C_0) and the conditions with κ_i,κ_i' (i≤J_*) and δ_0 → μ_0 → μ → m_0=m_0(μ) from C_2|μ|^s≤2^{-m_0/2} → boxes, N≥J_*.
-C_2 does not depend on m_0: (5.4) has the constant max(2,1/c_0), and ‖·‖_0≤‖·‖_*.
+data → 𝒦_0, b_\*, constant in (4), C in (3) → 𝗍(·), C_1 in (5) → 1+C_1(1+sup‖E‖) → J_\*, δ_0 → final C_0 (also ≥b_\*, ≥2J_\*, ≥ the bound of the derivatives) → N_0, C_1, ε_1 of Proposition 3.3 of [B] (another C_1) → constant of Lemma 2.2, C_2 of Lemma 5.1 → m_\*(C_0) and the conditions with κ_i,κ_i' (i≤J_\*) and δ_0 → μ_0 → μ → m_0=m_0(μ) from C_2|μ|^s≤2^{-m_0/2} → boxes, N≥J_\*.
+C_2 does not depend on m_0: (5.4) has the constant max(2,1/c_0), and ‖·‖\_0≤‖·‖_\*.
 For Theorem B: first η → k → 𝒲_η → C_1(η), then the same chain, and N≥N_η.
 
 ### (e) The measure estimate in the new Lemma 4.4(b)
@@ -153,7 +153,7 @@ So ℙ(|f|<χ)≤(2χ/|l|)Σ_i|e_i|/b_{n,i}. This is exactly the bound of the ad
 
 ### (f) Lemma 4
 - *q'≥G.* q'=q²-S+ν_1, q''=2qq'-2G²y, q'''=2q'²+2qq''-2G². At the minimum q'(y_0)²≥G², and the sign is positive. Correct, also for y_0=0. The argument for ψ_1'<0 on (0,L) is correct.
-- *Gaps.* q²-q'=S-ν_1, so A=∂+q gives A*A=-∂²+S-ν_1 and AA*=-∂²+q²+q'. g_k=Aψ_k vanishes of second order at ±L, so it is in H_0^1 and the singular term ~2/(L-|y|)² is harmless. The quadratic form estimate gives ν_j≤ν_{j+1}-2G. *Second view:* g_k satisfies (-∂²+S+2q')g_k=ν_kg_k and 2q'≥2G.
+- *Gaps.* q²-q'=S-ν_1, so A=∂+q gives A\*A=-∂²+S-ν_1 and AA\*=-∂²+q²+q'. g_k=Aψ_k vanishes of second order at ±L, so it is in H_0^1 and the singular term ~2/(L-|y|)² is harmless. The quadratic form estimate gives ν_j≤ν_{j+1}-2G. *Second view:* g_k satisfies (-∂²+S+2q')g_k=ν_kg_k and 2q'≥2G.
 - *Prüfer angle.* ∂_νθ=k∫ψ²/(ψ'²+k²ψ²)(L); |ℰ'|≤(2/(15L))ℰ on an interval of length 2L (factor e^{4/15}); gap ≥c_*ν_j^{1/2}. The case ν_{j-1}<½ν_j is trivial. Σd_j^{-2}≤C/G correct.
 - *(b).* 𝗉=±𝗎𝗌. In S≤ν: |𝗉'|≤2(ν/(ν-S))^{1/2}. h≤ν because ν≥G. In the strip of width h/(G√ν): 2((ν/h)^{1/2}+h/G)=4(ν/G)^{1/3}. In S≥ν: |𝗉'|≤4+|𝗉'(y_t)|. All recomputed. If y_t>L there is no third region.
 - *(c).* d_j≥2G≥8a, ‖R‖≤8/(7d_j), ε≤1/7, so γ>0. The term ψ_jf_1 is odd and w_m is even, so the first order vanishes. The rest has L¹-norm ≤ε²+2ε²+ε²=4ε²=5.23a²/d_j²≤6a²/d_j².
@@ -161,7 +161,7 @@ So ℙ(|f|<χ)≤(2χ/|l|)Σ_i|e_i|/b_{n,i}. This is exactly the bound of the ad
 
 ### (g) Lemma 5
 - By (9) E^T:ℓ²→ℓ¹, so injectivity on ℓ¹ and on ℓ² are the same, and by the Fredholm alternative this is det_2(1+E)≠0.
-- Continuity: V_n→V in L² with bounded maximum norms gives norm resolvent convergence, since ‖(V_n-V)u‖_{L²}≤‖V_n-V‖_{L²}‖u‖_∞. Rows converge by Bessel, tails by (9).
+- Continuity: V_n→V in L² with bounded maximum norms gives norm resolvent convergence, since ‖(V_n-V)u‖\_{L²}≤‖V_n-V‖_{L²}‖u‖_∞. Rows converge by Bessel, tails by (9).
 - Complex s: uniform d on the compact Q; the size of the neighbourhood depends only on d and n. The projection is symmetric for the bilinear form, so its kernel is ψ_j(x)ψ_j(x') with ∫ψ_j²=1, and ‖ψ_j‖²=‖P_j‖≤5/4. (9) for complex s needs exactly the four facts named there.
 - *Second derivation of the analyticity of the entries.* E_ji(V_s)+δ_ij=-2Tr(cos(2i·)P_j(s)), and P_j(s) is analytic in operator norm with values of rank one, hence analytic in trace norm.
 - Bounded and coordinatewise analytic with values in a Hilbert space implies analytic: correct.
@@ -182,7 +182,7 @@ So ℙ(|f|<χ)≤(2χ/|l|)Σ_i|e_i|/b_{n,i}. This is exactly the bound of the ad
 ### (j) Attempts to break the statements (numerics; not proof)
 - (2), 34 digits: V=30cos x-25cos 3x+17sin 2x; V=60cos 4x+0.01x (λ_2-λ_1=0.016); V=-80exp(-8(x-1)²)+20x (λ_1=-38). Error <6e-11.
 - (3), (9): max_{j≤300} j/log(j+1)·(row sum) between 15 and 29 for four rough or large V, decreasing for large j.
-- Lemma 3 with J_*=60, 120, N=300: max_j|z_j-ε_j| about 0.03–0.12, decreasing in J_*. For the nearly degenerate double well 300cos 4x (λ_2-λ_1=1.7e-8) the error is still 0.6–1.5, so a larger J_* is needed there. C_1 is up to 1e9 but finite. So the constants can be enormous, as the addendum admits.
+- Lemma 3 with J_\*=60, 120, N=300: max_j|z_j-ε_j| about 0.03–0.12, decreasing in J_\*. For the nearly degenerate double well 300cos 4x (λ_2-λ_1=1.7e-8) the error is still 0.6–1.5, so a larger J_\* is needed there. C_1 is up to 1e9 but finite. So the constants can be enormous, as the addendum admits.
 - (H1′) near V: a vector e chosen at V works for ‖V'-V‖_∞≤0.5 with error ≤0.015 (in the tested example).
 - Remark 2: |∫fψ_j²|<2e-14 for j≤60; smallest singular value of 1+E about 1e-16; in the range t<40 zeros of det_2(1+E(t cos x)) were found exactly at the values t=abπ²/8. With all coefficients ((F)) the smallest singular value is about 1.
 - Lemma 4: min gap/(2G)=1.0000 for G≥10, so the bound 2G seems to be sharp; GΣd_j^{-2}≤0.49; sup_m‖w_m‖_∞≈2.02 for all G (the bound CG^{1/3} is true but not sharp); (8): ratio ≤0.15; sup_mΣ_j|∫(ψ_j(V)²-ψ_j²)w_m| tends to 0 (≤0.08 at G=120 for three A of size up to 30).

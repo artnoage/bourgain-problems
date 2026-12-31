@@ -31,20 +31,20 @@ I re-derived every inequality twice and read the text a third time before writin
 **Lemmas 2.1–2.3.** Correct (for example 4m>d+2 and 2m>3 in Lemma 2.1).
 
 **(a) Lemma 2.4 (the critical step).**
-* *Order of constants.* c₂₅, C_γ, c₂₇, D_*, N₅=N(D_*+4), q₁ do not depend on ν₁. Then ν₁ is chosen by (2.4), then δ=c₂₇²ν₁, then C₃₃. This is essential, and it is possible only because γ₀ in Lemma 1.5 does not depend on H/ϱ.
+* *Order of constants.* c₂₅, C_γ, c₂₇, D_\*, N₅=N(D_\*+4), q₁ do not depend on ν₁. Then ν₁ is chosen by (2.4), then δ=c₂₇²ν₁, then C₃₃. This is essential, and it is possible only because γ₀ in Lemma 1.5 does not depend on H/ϱ.
 * *Kernel supports.* m_loc has kernel radius σ=δr/8, and N′/σ ≤ 80c₂₅ϱ/c₂₇² gives (2.5) with D_* independent of ν₁. The product of the F_S^p has kernel radius ≤N₅q₁(10c₂₅rν₁/Θ+2/ϱ); by (2.4) the first term is at most half of δr/8. So m^∨ lives in B(0,δr/4).
 * *Size.* |F_S| ≤ 1 because of φ̂^{q₁}; F_S(ξ₀)=1; |F_S| ≤ 16ν₁/κ₀ on S^{(2H)}; F_S is even around ξ₀, so F_S^p=1−O(1/ϱ) on B(ξ₀,2), although p is of order ϱ. (2.7) and the estimate of m̃ by Landau–Kolmogorov are correct.
-* *Kovrijkine on lines.* The set E lies in a slab of width 4δr+4δ²r ≤ 5δr. The spectrum of wv stays in 𝖸_rem(9+c₁₁H/8), which is disjoint from Ω for large ϱ. A segment that misses B(ξ₀,(D_*+1)ϱ) lies in Ω. For every other segment, of any direction, Lemma 1.5 applies to λ^{-1}I, H/λ, ϱ/λ, and all its hypotheses hold (length ≤1, position in B(0,3/c_χ), H ≤ ϱ ≤ λ), since 𝖸_rem⊂λΛ*.
+* *Kovrijkine on lines.* The set E lies in a slab of width 4δr+4δ²r ≤ 5δr. The spectrum of wv stays in 𝖸_rem(9+c₁₁H/8), which is disjoint from Ω for large ϱ. A segment that misses B(ξ₀,(D_\*+1)ϱ) lies in Ω. For every other segment, of any direction, Lemma 1.5 applies to λ^{-1}I, H/λ, ϱ/λ, and all its hypotheses hold (length ≤1, position in B(0,3/c_χ), H ≤ ϱ ≤ λ), since 𝖸_rem⊂λΛ\*.
 * *Balance.* The cost is 5C_γδrℓ=5C_γC₁₈c₂₇√δ·rH ≤ (c_dc₂₅/8)√δ·rH, the gain is c_dc₂₅√δ·rH−1. Both are of order ν₁^{3/2}rϱ; their ratio is controlled by c₂₇ alone. The error 4^{n_T}2^{−N′/2}=2^{−3n_T} is exponentially small in ϱ.
 
 **(b) Lemma 2.5.** J, C₃₈, c₃₉ depend on Γ, c_χ, κ₀, r_* only, not on ε. The smallest scale ϱ₁ belongs to the largest ball, so the error e^{−c₃₂ϱ_j} beats the amplification e^{C₃₁(ϱ₁+…+ϱ_{j−1})} as soon as C₃₈ ≥ 4C₃₁/c₃₂. The multiplier a does not depend on y. The right-hand side of (2.9) still contains p_{ξ₀}(D)u, so it is localised near ξ₀.
 
-**(b) Lemma 2.6.** This localisation allows the ℓ²-sum over all good frequencies: Σ_Ξ|p_{ξ₀}|² ≤ C(r_*). The radii ϱ_j may depend on ξ₀, because only A, ε, J and the symbol bounds enter. The overlap constants depend on r_*, not on ε or R. N₂=d+2 is sufficient for the sum over Q.
+**(b) Lemma 2.6.** This localisation allows the ℓ²-sum over all good frequencies: Σ_Ξ|p_{ξ₀}|² ≤ C(r_\*). The radii ϱ_j may depend on ξ₀, because only A, ε, J and the symbol bounds enter. The overlap constants depend on r_\*, not on ε or R. N₂=d+2 is sufficient for the sum over Q.
 
 **(c) Proposition 3.1.**
 * *Good levels.* The double count gives (w+1)(αn′−j_*−w) ≤ (w+1)#good+J′n′, hence at least αn′/4 good levels for each point.
 * *Transfer from ζ to supp η_i.* L=κϱ_**/4 costs at most a quarter of κϱ, so (2.2) holds with κ₀=κ/4 at every point of supp η_i.
-* *One step.* With e^{c′η²}=1+c′η̃² the step is an identity plus one commutator of size L^{-1}. The term c′A²‖1_{U_i}g‖_ω² is absorbed by c₃₆‖1_{U_i}g‖_ω² from the weights. What remains is (1+C₄₀c′(C₃₅ε²+L^{-2})).
+* *One step.* With e^{c′η²}=1+c′η̃² the step is an identity plus one commutator of size L^{-1}. The term c′A²‖1_{U_i}g‖\_ω² is absorbed by c₃₆‖1_{U_i}g‖_ω² from the weights. What remains is (1+C₄₀c′(C₃₅ε²+L^{-2})).
 * *Many scales.* With g_i=W_i^{1/2}(D)f one has e^{c′η_i²}g_i=g_{i+1}, so the product over the levels is an exact telescoping; no regularity of W_i is used. The gain per level (c′α/2 on average) and the losses are both proportional to c′. So ε and L are chosen from α, and c′ may be chosen last, after A. The constants do not depend on n′, M or the model set.
 
 **(d) §4.1.** The powers of 1+|z|² and of |γ′| are unimodular factors, as claimed. Finitely many γ suffice. Theorem 4.1 with ρ=ρ₀ gives the condition of Dyatlov–Zahl with any ρ′∈(ρ₀,1), for all C₁ and χ₀.
@@ -58,7 +58,7 @@ I re-derived every inequality twice and read the text a third time before writin
 
 **(d) Lemma 4.4.** Correct for spheres of every dimension p ≥ 1 and for planes. A scale s that is κ₂-non-spherical at y for Λ gives the scale s′=2^{C₅₂}s, which is 2κ-non-spherical at μ(y) for μ(Λ). The point is that a sphere of radius <s near y has an image of radius ≤5s′/8<s′, so it does not count at the scale s′. L₀, C₅₂, C₅₃ do not depend on x₀.
 
-**Order of all constants.** Γ,c_χ → N(·),ν₀,L₁,c₁₁,C₁₈,γ₀ → (with κ₀,r_*) c₂₅,C_γ,c₂₇,D_*,N₅,q₁ → ν₁ → δ → C₃₁,c₃₂,C₃₃,c₃₄ → J,C₃₈,c₃₉,C₃₅ → ε → ϱ_**,L → w → R → A → c′ → K₀,β₀; in §4: κ₂,α → κ=κ₂/C₅₃ → β_II → n large (depending on ρ,χ). No arrow points backwards.
+**Order of all constants.** Γ,c_χ → N(·),ν₀,L₁,c₁₁,C₁₈,γ₀ → (with κ₀,r_\*) c₂₅,C_γ,c₂₇,D_\*,N₅,q₁ → ν₁ → δ → C₃₁,c₃₂,C₃₃,c₃₄ → J,C₃₈,c₃₉,C₃₅ → ε → ϱ_\*\*,L → w → R → A → c′ → K₀,β₀; in §4: κ₂,α → κ=κ₂/C₅₃ → β_II → n large (depending on ρ,χ). No arrow points backwards.
 
 **(e) Uniformity for d ≥ 3.** The dimension p of the spheres enters only through (0.1), (0.2) and Lemma 4.4. For a circle in R³, the zero set of the chosen g is a 2-sphere or plane through the circle. By (0.1) its distance from ξ₀ is at least one third of the distance of the circle. F_S is small near all of it, which is more than needed. On lines, {g_S<C₀H} is controlled by g₁ alone, for every p.
 
@@ -79,7 +79,7 @@ All failed. The computations are sanity checks, not proofs (scripts in the folde
 
 Written before I read the d=2 text. Full version: `SECOND-DERIVATION.md`.
 
-**A. The multiplier budget in Lemma 2.4.** Removing a sphere by a factor 2^{−N′}, N′~c₂₅rν₁ϱ, costs naively a kernel radius N′/ϱ~ν₁r, which is exactly the order of the budget δr/8. Only a gain that tends to infinity as ν₁→0 can decide.
+**A. The multiplier budget in Lemma 2.4.** Removing a sphere by a factor 2^{−N′}, N′\~c₂₅rν₁ϱ, costs naively a kernel radius N′/ϱ~ν₁r, which is exactly the order of the budget δr/8. Only a gain that tends to infinity as ν₁→0 can decide.
 
 *Flat case, with another multiplier.* Let P be a plane, D=dist(ξ₀,P) ≥ κ₀ϱ, q its nearest point, ν=(ξ₀−q)/D, and s_P(ξ)=sin²(π⟨ξ−q,ν⟩/(2D)). Then s_P(D) is a combination of three translations by 0 and ±ν/(2D); s_P(ξ₀)=1; 0 ≤ s_P ≤ 1; s_P ≥ 1−(π/(κ₀ϱ))² on B(ξ₀,2); and s_P ≤ (πν₁/κ₀)² on P^{(2H)}. So the power N′/(2log₂(κ₀/(πν₁))) suffices. For N planes the kernel radius is at most 5Nc₂₅rν₁/(2κ₀log₂(κ₀/(πν₁)))+N/(2κ₀ϱ). This fits the budget once log₂(κ₀/(πν₁)) ≥ 40Nc₂₅/(κ₀c₂₇²), a condition of the same form as (2.4). For curved spheres one flat multiplier per cap would cost a power of 1/ν₁; the quadratic g treats all caps at once.
 
