@@ -1,0 +1,874 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,left=2.3cm,right=2.3cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage{enumitem,fancyhdr,multicol,xcolor}
+\usepackage[hyphens]{url}
+\definecolor{darkblue}{rgb}{0,0,0.42}
+\usepackage[colorlinks,allcolors=darkblue,bookmarksdepth=2,pdfauthor={Curated by Paata Ivanisvili},pdftitle={Translation invariant complemented subspaces of C(G) and complemented spaces of monomials in the ball algebra}]{hyperref}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus 1pt}
+\emergencystretch=3em
+\tolerance=1500
+\hbadness=3000
+\allowdisplaybreaks
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Complemented subspaces of \(C(G)\) and \(A(B_2)\)}
+\fancyhead[R]{\small\nouppercase{\rightmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\sectionmark}[1]{\markright{\thesection. #1}}
+\renewcommand{\subsectionmark}[1]{}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\bnorm}[1]{\bigl\lVert #1\bigr\rVert}
+\newcommand{\Bnorm}[1]{\Bigl\lVert #1\Bigr\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\babs}[1]{\bigl\lvert #1\bigr\rvert}
+\newcommand{\Babs}[1]{\Bigl\lvert #1\Bigr\rvert}
+\newcommand{\li}[1]{\ell_\infty^{#1}}
+\newcommand{\sZ}{{}^*\Z}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\fq}{\mathfrak q}
+\newcommand{\fh}{\mathfrak h}
+\newcommand{\fp}{\mathfrak p}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\lcm}{lcm}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{1.6em}}
+\newcommand{\Contents}{\par\addvspace{6pt}\noindent\textbf{Contents}\par\nopagebreak
+  \begin{multicols}{2}\raggedcolumns\footnotesize\@starttoc{toc}\end{multicols}}
+\makeatother
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\Large\bfseries Translation invariant complemented subspaces of \(C(G)\)\\ and complemented spaces of monomials in the ball algebra\par}
+\vspace{10pt}
+{\large Curated by Paata Ivanisvili\par}
+\vspace{4pt}
+{31 December 2026\par}
+\end{center}
+
+\begin{quotation}\small\noindent\textbf{Abstract.} We prove that every translation invariant subspace \(E\) of \(C(G)\), \(G\) a compact abelian group, which has a finite dimension \(n\) and is the range of a projection of norm at most \(M\), is \(\lambda(M)\)-isomorphic to \(\ell_\infty^n\), for complex and for real scalars. This answers a question of M.~Zippin (2003), the translation invariant case of the finite-dimensional \(P_\lambda\) problem. The proof combines the quantitative idempotent theorem of Green and Sanders with an elementary cancellation lemma. We also treat the subspaces of the ball algebra \(A(B_2)\) that are spanned by monomials \(z_1^jz_2^{k-j}\) of one degree \(k\). Up to constants that do not depend on \(k\) we describe the complemented ones: the set of the exponents \(j\) is a combination of a bounded number of arithmetic progressions and points, up to a bounded number of exceptions in every window of length about \(\sqrt{j(k-j)/k}\). It follows that these spaces, too, are isomorphic to \(\ell_\infty^n\) with a constant that depends only on the norm of the projection. For the space of all homogeneous polynomials of degree \(k\) this is a theorem of J.~Bourgain (1989). The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.\end{quotation}
+
+\Contents
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The \texorpdfstring{\(P_\lambda\)}{P-lambda} problem and a question of Zippin}\label{ss:plambda}
+A subspace \(E\) of a Banach space \(X\) is \emph{\(M\)-complemented} in \(X\) if there is a linear projection of \(X\) onto \(E\) of norm at most \(M\). Two Banach spaces \(X\) and \(Y\) are \emph{\(\lambda\)-isomorphic} if there is an isomorphism \(u\) of \(X\) onto \(Y\) with \(\norm u\,\norm{u^{-1}}\le\lambda\). The Banach--Mazur distance \(d(X,Y)\) is the infimum of these numbers \(\lambda\).
+
+The finite-dimensional \emph{\(P_\lambda\) problem} asks whether there is a function \(\varphi\) such that \(d(E,\li n)\le\varphi(M)\) for every \(n\)-dimensional subspace \(E\) of a space \(C(K)\) that is \(M\)-complemented in \(C(K)\). [The hypothesis does not depend on the embedding of \(E\) into \(C(K)\): such a space \(E\) is \(M\)-complemented in every Banach space that contains it isometrically, because the bidual of \(C(K)\) is injective with the constant \(1\).] In 1968 J.~Lindenstrauss and A.~Pe{\l}czy\'nski called this ``a `well known' problem which has been already raised by several authors in the last decade'' \cite[Problem~7, p.~323]{LP}. It is open; M.~Lassak and S.~J.~Szarek count it among ``the most important open problems in this circle of ideas'' \cite[Section~7.2.2, Problem~23]{LS}. Two general results are known. For \(M\) near \(1\) the answer is yes, at least for real scalars (M.~Zippin \cite{Zi81}). And for all \(M\) every such \(E\) contains a subspace \(F\) with \(\dim F\ge c(M)n\) and \(d(F,\li{\dim F})\le1/c(M)\), where \(c(M)>0\) (J.~Bourgain \cite[Theorem~1]{Bo82}).
+
+In his article for the Handbook of the Geometry of Banach Spaces M.~Zippin writes: ``The isomorphic identity of the finite dimensional \(P_\lambda\) spaces is unknown even in some natural special cases'' \cite[end of Section~2]{Zi}, and he states one of these cases as an open problem.
+
+\begin{quote}
+\emph{Problem 2.15.} Does there exist a function \(\varphi(\lambda)\) such that, for every finite abelian group \(G\) and any translation invariant projection \(P\) on \(\ell_\infty(G)\) with \(\norm P=\lambda\) and \(\rank(P)=k\), \(d(P(\ell_\infty(G)),\li k)\le\varphi(\lambda)\)?
+\end{quote}
+
+\noindent(The quotations and the number of the problem are taken from the preprint on the author's home page. The printed chapter is not openly accessible, and they were not compared with it.) Our first theorem gives a positive answer.
+
+\begin{theorem}\label{thm:G}
+For every \(M\ge1\) there is a number \(\lambda(M)<\infty\) with the following property. Let \(G\) be a compact abelian group, let \(n\ge1\), and let \(E\) be an \(n\)-dimensional translation invariant subspace of \(C(G)\) that is \(M\)-complemented in \(C(G)\). Then \(E\) is \(\lambda(M)\)-isomorphic to \(\li n\). In the same way every \(n\)-dimensional translation invariant subspace of \(L^1(G)\) that is \(M\)-complemented in \(L^1(G)\) is \(\lambda(M)\)-isomorphic to \(\ell_1^n\). Both statements are true for complex scalars and for real scalars.
+\end{theorem}
+
+If \(G\) is finite, then \(C(G)=\ell_\infty(G)\), and the range of a translation invariant projection \(P\) is a translation invariant \(\norm P\)-complemented subspace. So Theorem~\ref{thm:G} contains the answer to Problem~2.15. The number \(\lambda(M)\) does not depend on \(G\) and \(n\). Up to the constants the hypothesis is also necessary: if a subspace \(E\) of a Banach space \(X\) is \(\lambda\)-isomorphic to \(\li n\), then \(E\) is \(\lambda\)-complemented in \(X\). [Let \(u\) be an isomorphism of \(E\) onto \(\li n\) with \(\norm u\,\norm{u^{-1}}\le\lambda\). By the Hahn--Banach theorem, applied to the \(n\) coordinates, \(u\) has an extension \(\tilde u:X\to\li n\) with the same norm, and \(u^{-1}\tilde u\) is a projection onto \(E\).] For complex scalars one can state the first part of the theorem without projections. By an averaging argument of W.~Rudin \cite{Ru} the span \(E_\Lambda\) of a finite set \(\Lambda\) of characters is \(M\)-complemented in \(C(G)\) if and only if \(\bnorm{\sum_{\chi\in\Lambda}\chi}_{L^1(G)}\le M\). So the \(L^1\)-norm of this one function bounds the distance of \(E_\Lambda\) from \(\li{\abs\Lambda}\).
+
+\subsection{Monomials of one degree on the ball}\label{ss:monomials}
+Let \(B_2\) be the open unit ball of \(\C^2\) and \(A(B_2)\) the ball algebra, that is, the space of the continuous functions on the closed ball that are holomorphic in \(B_2\), with the supremum norm. For \(k\ge1\) let \(H_k\subset A(B_2)\) be the space of the homogeneous polynomials
+\[f(z)=\sum_{j=0}^ka_jz_1^jz_2^{k-j},\qquad \norm f=\max\{\abs{f(z)}:\abs{z_1}^2+\abs{z_2}^2=1\}.\]
+For \(\Lambda\subset\{0,\dots,k\}\) let \(E_\Lambda\subset H_k\) be the span of the monomials \(z_1^jz_2^{k-j}\), \(j\in\Lambda\). For \(x\in[0,k]\) let
+\begin{equation}\label{eq:omega}
+\omega(x)=2\sqrt{\frac{x(k-x)}k},\qquad J_a(x)=[x-a\,\omega(x),\,x+a\,\omega(x)]\quad(a>0).
+\end{equation}
+So \(\omega(x)\le\sqrt k\), with equality for \(x=k/2\), and near the ends of \([0,k]\) the number \(\omega(x)\) is about \(2\sqrt x\) or \(2\sqrt{k-x}\). The intervals \(J_1(x)\) are called \emph{windows}. A \emph{residue class} is a set \(r+q\Z\) with \(r\in\Z\) and \(q\in\N\), \(q\ge1\). A \emph{coset in \(\Z\)} is a residue class or a set with one point.
+
+\begin{theorem}\label{thm:F}
+For every \(M\ge1\) there are natural numbers \(s\), \(z\) and a number \(\lambda<\infty\) with the following properties. Let \(k\ge1\), let \(\Lambda\subset\{0,\dots,k\}\) have \(n\ge1\) elements, and suppose that \(E_\Lambda\) is \(M\)-complemented in \(A(B_2)\).
+
+\textup{(a)} There are cosets \(D_1,\dots,D_t\) in \(\Z\), \(0\le t\le s\), and signs \(\eps_i\in\{1,-1\}\) such that for every \(x\in[0,k]\)
+\begin{equation}\label{eq:F}
+\Babs{\Bigl\{j\in\{0,\dots,k\}\cap J_1(x):\one_\Lambda(j)\ne\sum_{i\le t}\eps_i\one_{D_i}(j)\Bigr\}}\le z.
+\end{equation}
+
+\textup{(b)} \(E_\Lambda\) is \(\lambda\)-isomorphic to \(\li n\).
+
+\noindent Conversely, let \(k\ge1\), \(\Lambda\subset\{0,\dots,k\}\) and \(s,z\ge1\), and suppose that there are cosets \(D_1,\dots,D_t\) in \(\Z\), \(0\le t\le s\), and signs \(\eps_i\) with \eqref{eq:F} for all \(x\in[0,k]\). Then \(E_\Lambda\) is \(Csz\)-complemented in \(A(B_2)\), where \(C\) is an absolute constant.
+\end{theorem}
+
+The numbers \(s\), \(z\) and \(\lambda\) depend only on \(M\), not on \(k\) and \(\Lambda\). For \(\Lambda=\{0,\dots,k\}\) part (b) is the theorem of J.~Bourgain \cite{Bo89} that the spaces \(H_k\) are uniformly isomorphic to \(\li{k+1}\). The proof below contains a proof of this case with an explicit isomorphism (Lemma~\ref{lem:class}). By a theorem of J.~Ryll and P.~Wojtaszczyk \cite[Proposition~1.1]{RW} the space \(H_k\) is \(2\)-complemented in \(C(\partial B_2)\). [For \(B_2\) this is easy to see. The kernel of the orthogonal projection is \((k+1)\langle z,w\rangle^k\), on the sphere \(\abs{w_1}^2\) is uniformly distributed in \([0,1]\), and so the norm of the projection is \((k+1)\int_0^1r^{k/2}\,dr=2(k+1)/(k+2)\).] So \(E_\Lambda\) is \(2M\)-complemented in \(C(\partial B_2)\), and part (b) is a special case of the \(P_\lambda\) problem. The same theorem holds with \(H_k\) or \(H^\infty(B_2)\) in place of \(A(B_2)\); see~\ref{ss:average}. The description in part (a) has the same form as a theorem of I.~Klemes \cite{Kl} on the idempotent multipliers of the Hardy space \(H^1(\T)\); see Section~\ref{sec:known}.
+
+\begin{corollary}\label{cor:F}
+Let \(X=A(B_2)\) and let \(E\) be a closed subspace of \(X\), or let \(X=H^\infty(B_2)\) and let \(E\) be a finite-dimensional subspace of \(X\). Suppose that \(E\) is \(M\)-complemented in \(X\) and invariant under all maps \((z_1,z_2)\mapsto(e^{it_1}z_1,e^{it_2}z_2)\). Then for every \(k\ge1\) with \(E\cap H_k\ne\{0\}\) the space \(E\cap H_k\) is \(\lambda(M)\)-isomorphic to \(\li m\), \(m=\dim(E\cap H_k)\), where \(\lambda(M)\) is the number \(\lambda\) of Theorem~\textup{\ref{thm:F}}.
+\end{corollary}
+
+\begin{remark}\label{rem:squares}
+The exceptions in \eqref{eq:F} are necessary. Let \(\Lambda=\{j^2:0\le j\le\sqrt k\}\). Every window contains at most three squares. [If \(x\ge4\) and \(j^2\in J_1(x)\), then \(x-2\sqrt x\le j^2\le x+2\sqrt x\), because \(\omega(x)\le2\sqrt x\), and so \(\sqrt x-2\le j<\sqrt x+1\). If \(x<4\) and \(j^2\in J_1(x)\), then \(j^2<8\).] So \eqref{eq:F} is true without any coset and with \(z=3\), and \(E_\Lambda\) is \(3C\)-complemented for all \(k\). But there is no \(s\) such that for infinitely many \(k\) the function \(\one_\Lambda\) is on \(\{0,\dots,k\}\) a sum of at most \(s\) functions \(\pm\one_D\) with cosets \(D\). Otherwise, for a subsequence of these \(k\), the number of the cosets and the signs do not depend on \(k\), and each of the cosets converges pointwise on \(\Z\) to a coset or to the empty set. Then the indicator function of the set of all squares is equal on \(\N\) to a finite sum of functions \(\pm\one_D\). So it is periodic on \([j_0,\infty)\) for some \(j_0\), and this is impossible for an infinite set of density \(0\).
+\end{remark}
+
+\subsection{The ideas of the proofs}\label{ss:ideas}
+\emph{Theorem~\ref{thm:G}.} After averaging over \(G\) the projection is the convolution with an idempotent measure of norm at most \(M\). By the quantitative idempotent theorem of B.~Green and T.~Sanders \cite{GS} the set \(\Lambda\) of the characters in \(E\) is a combination of at most \(L(M)\) cosets of subgroups of the dual group. So \(\Lambda\) is a disjoint union of a bounded number of sets \(D\setminus(D_1\cup\dots\cup D_l)\), where \(D\) is a coset and the \(D_i\subset D\) are smaller cosets. A finite coset \(D\) gives a space that is isometric to \(\li{\abs D}\). If one of the cosets \(D_i\) has a small index in \(D\), we divide \(D\) into a small number of parts, and in each part this \(D_i\) disappears or fills everything. If all indices are large, then \(D\) is finite, and the set \(B=D_1\cup\dots\cup D_l\) that is taken away is small in comparison with \(D\). By induction on \(l\) the span of \(B\) is isomorphic to \(\li{\abs B}\). So the space for \(D\setminus B\) is the kernel of a projection in \(\li N\), \(N=\abs D\), whose range is isomorphic to \(\li m\) with \(m\le\delta N\). A cancellation lemma (Lemma~\ref{lem:cancel}) says that such a kernel is isomorphic to \(\li{N-m}\). This lemma is a special case of a theorem of W.~B.~Johnson and G.~Schechtman \cite[Corollary~5]{JS}; we give a short proof.
+
+\emph{Theorem~\ref{thm:F}.} In a window \(J_1(u)\) the norm of \(H_k\) looks like the supremum norm of trigonometric polynomials. So if \(E_\Lambda\) is \(M\)-complemented, then \(\one_\Lambda\) agrees in this window with the Fourier transform of a measure on the circle whose norm is at most \(CM\). A local form of Cohen's idempotent theorem (Theorem~\ref{thm:local}) shows that \(\one_\Lambda\) is, in a window that is shorter by a factor which depends only on \(M\), a combination of a bounded number of cosets. The main point is that one can take the same cosets for all windows. For this we look at the density of \(\Lambda\) on long arithmetic progressions with the same difference. Up to small errors these densities are sums of a bounded number of terms \(\pm1/t\) with natural numbers \(t\ge1\). Such sums form a closed countable set, and so they leave gaps. On the other hand the density changes only a little if one moves the progression by one step. Therefore it cannot pass through a gap, and this is enough to compare the cosets of a window with those of the window in the middle. For part (b) we show that the span of the monomials with \(j\) in one residue class is isomorphic to a space \(\ell_\infty^r\) by a local cosine basis. The exceptional points span spaces \(\ell_\infty^r\) for a simpler reason, because the normalized monomials for sparse exponents behave like the unit vectors. The rest is the same induction with the cancellation lemma as for Theorem~\ref{thm:G}.
+
+\subsection{What the theorems do not say}\label{ss:limits}
+The invariance is essential for the method, because it turns the projection into a multiplier: in Theorem~\ref{thm:G} into the convolution with an idempotent measure, and in Theorem~\ref{thm:F} into the projection of \(H_k\) onto \(E_\Lambda\) that maps every monomial to itself or to \(0\). About complemented subspaces that are not invariant the theorems say nothing, and the \(P_\lambda\) problem remains open. Theorem~\ref{thm:F} treats monomials of one degree on the ball of \(\C^2\). For a torus invariant complemented subspace of \(A(B_2)\) with monomials of many degrees Corollary~\ref{cor:F} describes every homogeneous part, but not how the parts fit together. We do not know which finite sets \(\mathcal A\subset\N^2\) have the property that the projection \(\sum c_az^a\mapsto\sum_{a\in\mathcal A}c_az^a\) has norm at most \(M\) on \(A(B_2)\), and we do not know the isomorphic type of the span of these monomials. The balls \(B_m\), \(m\ge3\), are not treated. Our proof of Theorem~\ref{thm:F} uses compactness arguments and gives no values of \(s\), \(z\) and \(\lambda\). In Theorem~\ref{thm:G} the number \(\lambda(M)\) could be computed from the bound of Green and Sanders; we have not done this.
+
+\subsection{The relation to Bourgain's programme}\label{ss:programme}
+In his lecture for the International Congress of 1983 J.~Bourgain wrote: ``Nothing is known about the local structure of algebras of bounded analytic functions in more variables'' \cite[p.~947]{Bo83}. And in a paper on the disc algebra and \(H^\infty\) he wrote: ``At this time, we don't know of extensions to other natural spaces, such as the polydisc-and ball-algebra's or spaces defined by singular integrals'' \cite[p.~4]{Bo84}. This is a programme and not a single question. In one variable he proved that every finite-dimensional \(M\)-complemented subspace \(E\) of \(H^\infty(D)\), \(D\) the unit disc, contains a subspace \(F\) with \(\dim F\ge c(M)\dim E\) and \(d(F,\li{\dim F})\le1/c(M)\) \cite[Theorem~5.1]{Bo84}. Theorem~\ref{thm:F} is a contribution to this programme for the ball algebra \(A(B_2)\). It concerns only a small class of complemented subspaces, but it describes them completely, up to constants that do not depend on \(k\). An earlier text in the repository named in Section~\ref{sec:prov}, the second one on this programme, treats the complemented subspaces of the polydisc algebras \(A(D^d)\) that are invariant under all rotations. There other spaces occur: every \(n\)-dimensional rotation invariant \(M\)-complemented subspace of \(A(D^2)\) is \(\lambda(M)\)-isomorphic to the span of \(1,z,\dots,z^{n-1}\) in \(A(D)\), and the distance of this span from \(\li n\) is of the order \(\log(n+1)\).
+The fourth text there, \file{NOTE-INVARIANT-SUBSPACES-OF-INFINITE-DIMENSION.md}, which is not used here, treats the rotation invariant complemented subspaces of infinite dimension of \(A(D^d)\), and those of \(H^\infty(D^d)\) that are weak\(^*\) closed. According to it every closed rotation invariant \(M\)-complemented subspace of infinite dimension of \(A(D^2)\) is \(\lambda(M)\)-isomorphic to \(A(D)\) or to \(A(D^2)\).
+Theorem~\ref{thm:G} does not concern analytic functions. We have put it first because its proof is short and shows the last part of the proof of Theorem~\ref{thm:F} in a simpler situation.
+
+\subsection{Conventions}\label{ss:conventions}
+\(\N=\{0,1,2,\dots\}\), \(\T=\R/2\pi\Z\), and \(\abs A\) is the number of elements of a finite set \(A\). The function \(\one_A\) is the indicator function of \(A\). Finite direct sums of Banach spaces carry the maximum norm. For a finite set \(S\) the space \(\li S\) is the space of the functions on \(S\) with the maximum norm. \(C\) denotes absolute constants, not always the same, and \(C(a)\), \(C(M)\), \dots\ depend only on the numbers in the brackets. The scalars are complex, except in Section~\ref{sec:cancel}, where they are real or complex, and in Section~\ref{sec:real}. Sections \ref{sec:cancel} to \ref{sec:real} contain the proof of Theorem~\ref{thm:G}, and Sections \ref{sec:sphere} to \ref{sec:Fb} the proof of Theorem~\ref{thm:F}. Section~\ref{sec:known} says what was known before.
+
+\section{A cancellation lemma}\label{sec:cancel}
+
+In this section the scalars are real or complex. We begin with three elementary facts, which are used several times.
+
+\begin{lemma}\label{lem:elem}
+Let \(X\) be a Banach space.
+
+\textup{(a)} Let \(p_1\), \(p_2\) be bounded projections in \(X\) with the same range. Then \(1-p_2\) maps \(\ker p_1\) onto \(\ker p_2\), and the restriction is an isomorphism with the inverse \((1-p_1)|_{\ker p_2}\). So \(\ker p_1\) and \(\ker p_2\) are \((1+\norm{p_1})(1+\norm{p_2})\)-isomorphic.
+
+\textup{(b)} Let \(X\) be the algebraic direct sum of the subspaces \(X_1,\dots,X_r\), and let the corresponding projections \(Q_i\) of \(X\) onto \(X_i\) have norm at most \(c\). Then \(X\) is \(cr\)-isomorphic to the direct sum \(X_1\oplus\dots\oplus X_r\) with the maximum norm. If moreover each \(X_i\) is \(\lambda\)-isomorphic to \(\li{n_i}\), then \(X\) is \(cr\lambda\)-isomorphic to \(\li{n_1+\dots+n_r}\).
+
+\textup{(c)} Let \(J\) be an abelian group. There is a finitely additive translation invariant probability measure \(\mathfrak m\) on the family of all subsets of \(J\). If \(J'\) is a subgroup of \(J\) whose index is infinite or at least \(\fq\in\N\), \(\fq\ge1\), then \(\mathfrak m(x+J')\le1/\fq\) for all \(x\in J\). If the index is infinite, then \(\mathfrak m(x+J')=0\). In particular, \(J\) is not a finite union of cosets of subgroups of infinite index.
+\end{lemma}
+
+\begin{proof}
+(a) We have \(p_1p_2=p_2\) and \(p_2p_1=p_1\). For \(x\in\ker p_1\) we get \((1-p_1)(1-p_2)x=x-p_1x-p_2x+p_1p_2x=x\), and in the same way \((1-p_2)(1-p_1)x=x\) for \(x\in\ker p_2\).
+
+(b) The map \(x\mapsto(Q_1x,\dots,Q_rx)\) has norm at most \(c\), and its inverse \((x_i)\mapsto\sum x_i\) has norm at most \(r\). If \(u_i\) is an isomorphism of \(X_i\) onto \(\li{n_i}\) with \(\norm{u_i}\le1\) and \(\norm{u_i^{-1}}\le\lambda\), then \((x_i)\mapsto(u_ix_i)\) is a \(\lambda\)-isomorphism of the direct sum onto \(\li{n_1+\dots+n_r}\).
+
+(c) The existence of \(\mathfrak m\) is the well known fact that abelian groups are amenable. If the index of \(J'\) is at least \(\fq\), then there are \(\fq\) pairwise disjoint translates of \(x+J'\), and all of them have the same measure. So \(\mathfrak m(x+J')\le1/\fq\). The rest follows. (The last statement is a special case of a lemma of B.~H.~Neumann \cite{Ne}.)
+\end{proof}
+
+The following lemma is contained in a theorem of Johnson and Schechtman \cite[Corollary~5]{JS}, which treats all spaces \(\ell_p^n\), \(1\le p\le\infty\). We give a short proof for \(p=\infty\); for the origin of its ideas see Section~\ref{sec:known}.
+
+\begin{lemma}[cancellation]\label{lem:cancel}
+For every \(\lambda\ge1\) there are \(\delta(\lambda)>0\) and \(\lambda'(\lambda)<\infty\) with the following property. Let \(N\ge1\), let \(X\) be a Banach space that is \(\lambda\)-isomorphic to \(\li N\), and let \(P\) be a projection in \(X\) with \(\norm P\le\lambda\) whose range \(PX\) has dimension \(m\) with \(1\le m\le\delta(\lambda)N\) and is \(\lambda\)-isomorphic to \(\li m\). Then \(\ker P\) is \(\lambda'(\lambda)\)-isomorphic to \(\li{N-m}\).
+\end{lemma}
+
+\begin{proof}
+Let \(u\) be an isomorphism of \(X\) onto \(\li N\) with \(\norm u\,\norm{u^{-1}}\le\lambda\). We replace \(P\) by \(uPu^{-1}\). This is a projection in \(\li N\) of norm at most \(\lambda^2\), its range \(u(PX)\) is \(\lambda^2\)-isomorphic to \(\li m\), and its kernel is \(u(\ker P)\). So it suffices to prove the assertion for \(X=\li N\) with the constant \(\mu=\lambda^2\) in place of \(\lambda\). We show that one can take \(\delta=1/(6\mu^2)\).
+
+\emph{Step 1: \(m\) coordinates on which \(P\) is small.} Let \(Y=PX\), and let \(T\) be an isomorphism of \(Y\) onto \(\li m\) with \(\norm T\le1\) and \(\norm{T^{-1}}\le\mu\). Let \((t_{i\nu})\), \(1\le i\le m\), \(1\le\nu\le N\), be the matrix of the operator \(TP:\li N\to\li m\). Then \(\sum_\nu\abs{t_{i\nu}}\le\norm{TP}\le\mu\) for every \(i\). Put \(\vartheta=1/(2\mu^2)\) and let
+\[\cQ=\Bigl\{x\in[0,1]^N:\ \sum_{\nu=1}^Nx_\nu\ge\vartheta N,\quad\sum_{\nu=1}^N\abs{t_{i\nu}}x_\nu\le\vartheta\mu\ \text{ for }i=1,\dots,m\Bigr\}.\]
+This is a compact convex polytope. It is not empty, because \((\vartheta,\dots,\vartheta)\in\cQ\). Let \(x\) be an extreme point of \(\cQ\). Then at least \(N\) of the inequalities that define \(\cQ\) are equalities at \(x\), and the corresponding linear forms contain \(N\) linearly independent ones. At most \(m+1\) of these \(N\) are among the \(m+1\) inequalities with sums. So at least \(N-m-1\) coordinates of \(x\) are equal to \(0\) or \(1\), and at most \(m+1\) of them lie in the open interval \((0,1)\). Hence
+\[\babs{\{\nu:x_\nu=1\}}\ge\sum_\nu x_\nu-(m+1)\ge\vartheta N-m-1\ge m,\]
+because \(m\le\delta N\) gives \(\vartheta N\ge3m\ge2m+1\). We choose a set \(\sigma\subset\{\nu:x_\nu=1\}\) with \(m\) elements. Let \(\li\sigma\) be the space of all \(f\in\li N\) that vanish outside \(\sigma\). For \(f\in\li\sigma\) we have
+\[\norm{TPf}\le\max_i\sum_{\nu\in\sigma}\abs{t_{i\nu}}\,\norm f\le\max_i\sum_{\nu=1}^N\abs{t_{i\nu}}x_\nu\,\norm f\le\vartheta\mu\norm f,\]
+and so
+\begin{equation}\label{eq:half}
+\norm{Pf}\le\norm{T^{-1}}\,\vartheta\mu\,\norm f\le\tfrac12\norm f\qquad(f\in\li\sigma).
+\end{equation}
+
+\emph{Step 2: two disjoint projections.} Let \(R\) be the projection of \(\li N\) onto \(\li\sigma\) that restricts a function to \(\sigma\), and let \(v=R(1-P)\). For \(f\in\li\sigma\) we have \(\norm{f-vf}=\norm{RPf}\le\frac12\norm f\) by \eqref{eq:half}. So \(v\) maps \(\li\sigma\) onto itself, and the inverse \((v|_{\li\sigma})^{-1}\) has norm at most \(2\). Let
+\[q=(v|_{\li\sigma})^{-1}v,\qquad p=P(1-q).\]
+Then \(q\) is a projection onto \(\li\sigma\), and \(q=0\) on \(Y\), because \(1-P=0\) on \(Y\). So \(p\) is the identity on \(Y\), and since it maps into \(Y\), it is a projection onto \(Y\). Moreover \(p=0\) on \(\li\sigma\). Hence \(pq=qp=0\). The norms of \(p\) and \(q\) are bounded by a function of \(\mu\). Let \(S=\ker p\cap\ker q\). Then \(\li N\) is the direct sum of \(Y\), \(\li\sigma\) and \(S\) with the projections \(p\), \(q\) and \(1-p-q\), and
+\[\ker p=\li\sigma\oplus S,\qquad\ker q=Y\oplus S.\]
+
+\emph{Step 3: conclusion.} In the following chain ``\(\simeq\)'' means isomorphic with a constant that depends only on \(\mu\):
+\[\ker P\simeq\ker p\simeq\li\sigma\oplus S\simeq Y\oplus S\simeq\ker q\simeq\ker R=\li{N-m}.\]
+The first relation follows from Lemma~\ref{lem:elem}(a), because \(P\) and \(p\) are projections onto \(Y\). The third one holds because \(Y\) and \(\li\sigma\) are \(\mu\)-isomorphic. The second and the fourth one follow from Lemma~\ref{lem:elem}(b). The fifth one follows from Lemma~\ref{lem:elem}(a), because \(q\) and \(R\) are projections onto \(\li\sigma\).
+\end{proof}
+
+\section{Proof of Theorem \ref{thm:G} for complex scalars}\label{sec:complex}
+
+\subsection{Notation}\label{ss:Gnotation}
+Let \(G\) be a compact abelian group with the normalized Haar measure, and let \(\Delta\) be its dual group. We consider \(\Delta\) as a discrete group and write it additively; so \(-\chi\) is the complex conjugate of the character \(\chi\). A \emph{coset in \(\Delta\)} is a coset of a subgroup of \(\Delta\); the subgroup may be finite or infinite.
+
+For a finite set \(A\subset\Delta\) let \(E_A\subset C(G)\) be the span of \(A\), and let \(P_Af=f*\sum_{\chi\in A}\chi\). This is a projection of \(C(G)\) onto \(E_A\), with \(P_A\chi=\chi\) for \(\chi\in A\) and \(P_A\chi=0\) for \(\chi\in\Delta\setminus A\). Its norm is the norm of a convolution operator:
+\begin{equation}\label{eq:norm}
+\norm{P_A}=\Bnorm{\sum_{\chi\in A}\chi}_{L^1(G)},
+\end{equation}
+in \(C(G)\) and also in \(L^1(G)\). Let \(D=x+K\) be a coset of a subgroup \(K\subset\Delta\), and let \(K^\perp\subset G\) be the annihilator of \(K\). The convolution with the product of the character \(x\) and the normalized Haar measure of \(K^\perp\) is a projection \(P_D\) of norm \(1\) in \(C(G)\) with \(P_D\chi=\chi\) for \(\chi\in D\) and \(P_D\chi=0\) for \(\chi\in\Delta\setminus D\). For a finite coset this is the operator defined before. We put \(P_\emptyset=0\). So if \(A=D\setminus(D_1\cup\dots\cup D_l)\) is finite, where \(D\) is a coset and each \(D_i\) is a coset or empty, then
+\begin{equation}\label{eq:prod}
+P_A=P_D(1-P_{D_1})\cdots(1-P_{D_l}),\qquad\norm{P_A}\le2^l.
+\end{equation}
+[Both sides agree on the characters, and the trigonometric polynomials are dense in \(C(G)\).]
+
+If \(D=x+K\) is a finite coset, then
+\begin{equation}\label{eq:coset}
+E_D\ \text{is isometric to}\ \li{\abs D}.
+\end{equation}
+Indeed, the multiplication by the character \(x\) is an isometry of \(E_K\) onto \(E_D\). The finite group \(K\) is the dual group of \(G/K^\perp\). So \(E_K\) is the space of all functions on \(G\) that are constant on the cosets of \(K^\perp\), and there are \(\abs K\) such cosets.
+
+\subsection{Reduction to one set}\label{ss:Greduction}
+Let \(E\) be an \(n\)-dimensional translation invariant subspace of \(C(G)\), and let \(P\) be a projection of \(C(G)\) onto \(E\) with \(\norm P\le M\). The translations define a continuous representation of the compact abelian group \(G\) on the finite-dimensional space \(E\). So \(E\) is spanned by functions \(f\) with \(f(x+y)=\chi(y)f(x)\) for a character \(\chi\), and such an \(f\) is a multiple of \(\chi\). Hence \(E=E_\Lambda\) with a set \(\Lambda\subset\Delta\), \(\abs\Lambda=n\).
+
+We average \(P\), following Rudin \cite{Ru}. For \(y\in G\) let \((T_yf)(x)=f(x+y)\), and let \(P_0f=\int_GT_{-y}PT_yf\,dy\). Then \(\norm{P_0}\le M\), \(P_0\) maps \(C(G)\) into \(E\), and \(P_0f=f\) for \(f\in E\). Since \(P_0\) commutes with the translations, \(P_0\chi\) is a multiple of \(\chi\) for every \(\chi\in\Delta\). If \(\chi\notin\Lambda\), then \(P_0\chi\in E_\Lambda\) gives \(P_0\chi=0\). So \(P_0=P_\Lambda\), and by \eqref{eq:norm}
+\begin{equation}\label{eq:Lambda}
+\Bnorm{\sum_{\chi\in\Lambda}\chi}_{L^1(G)}=\norm{P_\Lambda}\le M.
+\end{equation}
+Let \(\mu\) be the measure on \(G\) with the density \(\sum_{\chi\in\Lambda}\chi\) with respect to the Haar measure. Its Fourier transform is \(\one_\Lambda\). So \(\mu*\mu=\mu\), and \(\norm\mu\le M\). We use the following theorem.
+
+\begin{theorem}[{B.~Green, T.~Sanders \cite[Theorem~1.2]{GS}}]\label{thm:GS}
+Let \(\mu\) be an idempotent measure on a locally compact abelian group \(G\). Then \(\hat\mu=\sum_{j=1}^L\pm\one_{\gamma_j+\Gamma_j}\), where \(\gamma_j\in\hat G\), each \(\Gamma_j\) is an open subgroup of \(\hat G\), and \(L\le\exp\exp(C\norm\mu^4)\) with an absolute constant \(C\).
+\end{theorem}
+
+\noindent(The theorem also bounds the number of different subgroups \(\Gamma_j\) by \(\norm\mu+\frac1{100}\). We do not need this.)
+
+In our case all subgroups of the discrete group \(\hat G=\Delta\) are open. So there are \(L(M)\in\N\), \(s\le L(M)\), cosets \(C_1,\dots,C_s\) in \(\Delta\) and signs \(\eps_i\) with
+\begin{equation}\label{eq:GSrep}
+\one_\Lambda=\sum_{i\le s}\eps_i\one_{C_i}.
+\end{equation}
+For \(I\subset\{1,\dots,s\}\) let \(A_I\) be the set of all \(\chi\in\Delta\) that belong to \(C_i\) for \(i\in I\) and do not belong to \(C_i\) for \(i\notin I\). On \(A_I\) the function \(\one_\Lambda\) has the constant value \(\sum_{i\in I}\eps_i\). So \(\Lambda\) is the disjoint union of the sets \(A_I\) for which this number is \(1\), and for these sets \(I\ne\emptyset\). If \(I\ne\emptyset\) and \(A_I\ne\emptyset\), then \(D=\bigcap_{i\in I}C_i\) is a coset, \(A_I=D\setminus\bigcup_{i\notin I}(D\cap C_i)\), and the sets \(D\cap C_i\) are cosets or empty. By \eqref{eq:prod} the projections \(P_{A_I}\) for these sets have norms at most \(2^s\), and there are at most \(2^s\) of them. So by Lemma~\ref{lem:elem}(b) the assertion of Theorem~\ref{thm:G} for complex subspaces of \(C(G)\) follows from the next proposition.
+
+\begin{proposition}\label{prop:G}
+For every \(l\ge0\) there is \(\lambda_l<\infty\) with the following property. Let \(G\) be a compact abelian group with the dual group \(\Delta\), let \(D\) be a coset in \(\Delta\), let each of \(D_1,\dots,D_l\) be a coset contained in \(D\) or empty, and suppose that \(A=D\setminus(D_1\cup\dots\cup D_l)\) is finite and not empty. Then \(E_A\) is \(\lambda_l\)-isomorphic to \(\li{\abs A}\).
+\end{proposition}
+
+\begin{proof}
+We use induction on \(l\). For \(l=0\) the assertion is \eqref{eq:coset}, with \(\lambda_0=1\). Let \(l\ge1\), and suppose that the assertion is true for \(l-1\). (Then it is true for all smaller numbers with the same constant \(\lambda_{l-1}\), because empty sets \(D_i\) are allowed.) Let
+\[c_1=l\,2^{l-1}\lambda_{l-1},\qquad\lambda=\max(c_1,1+2^l),\]
+and let \(\fq\) be a natural number with \(\fq>l\) and \(l/\fq\le\delta(\lambda)\), where \(\delta(\lambda)\) is the number from Lemma~\ref{lem:cancel}. All these numbers depend only on \(l\).
+
+\emph{Step 1: small indices.} Let \(D=x+K\), and for \(D_i\ne\emptyset\) let \(D_i\) be a coset of \(K_i\). Since \(D_i\subset D\), we have \(K_i\subset K\). We begin with \(K'=K\). If there is an \(i\) with \(D_i\ne\emptyset\) and \(2\le[K':K'\cap K_i]<\fq\), we replace \(K'\) by \(K'\cap K_i\). After this step \(K'\subset K_i\), and this remains true. So there are at most \(l\) steps, and at the end we have a group \(K'\subset K\) with \([K:K']\le\fq^l\) such that for every \(i\) with \(D_i\ne\emptyset\) the index \([K':K'\cap K_i]\) is \(1\), or at least \(\fq\), or infinite.
+
+\(D\) is the disjoint union of at most \(\fq^l\) cosets of \(K'\). We show:
+\begin{equation}\label{eq:part}
+\begin{minipage}{0.87\textwidth}
+if \(D'\subset D\) is a coset of \(K'\) and \(A'=A\cap D'\ne\emptyset\), then \(E_{A'}\) is \(\lambda'(\lambda)\)-isomorphic to \(\li{\abs{A'}}\),
+\end{minipage}
+\end{equation}
+where \(\lambda'(\lambda)\) is from Lemma~\ref{lem:cancel}. We may assume \(\lambda'(\lambda)\ge1\). The projections \(P_{A'}=P_{D'}P_A\) have norms at most \(2^l\) by \eqref{eq:prod}. So the assertion for \(l\) follows from \eqref{eq:part} and Lemma~\ref{lem:elem}(b).
+
+\emph{Step 2: large indices.} Let \(D'\) and \(A'\) be as in \eqref{eq:part}, and let \(D_i'=D_i\cap D'\). This set is empty or a coset of \(K'\cap K_i\). If \([K':K'\cap K_i]=1\), then \(D_i'\) is empty or equal to \(D'\); so it is empty, because \(A'\ne\emptyset\). Hence every nonempty \(D_i'\) is a coset of a subgroup of \(K'\) whose index is infinite or at least \(\fq\).
+
+\(D'\) is finite. Otherwise \(K'\) is infinite. We take the measure \(\mathfrak m\) of Lemma~\ref{lem:elem}(c) for the group \(K'\) and transfer it to \(D'\) by a translation. Then the finite set \(A'\) has measure \(0\) (apply Lemma~\ref{lem:elem}(c) to the trivial subgroup), and each of the at most \(l\) sets \(D_i'\) has measure at most \(1/\fq\). Since \(D'\) is the union of these sets, we get \(1\le l/\fq\), a contradiction.
+
+Let \(N=\abs{D'}\) and \(B=D'\setminus A'=\bigcup_iD_i'\). Then \(\abs B\le lN/\fq\le\delta(\lambda)N\). If \(B=\emptyset\), then \eqref{eq:part} follows from \eqref{eq:coset}. Let \(B\ne\emptyset\). It is the disjoint union of the sets
+\[B_i=D_i'\setminus\bigcup_{h<i}(D_i'\cap D_h'),\qquad i=1,\dots,l.\]
+By the induction hypothesis \(E_{B_i}\) is \(\lambda_{l-1}\)-isomorphic to \(\li{\abs{B_i}}\) if \(B_i\ne\emptyset\), and by \eqref{eq:prod} \(\norm{P_{B_i}}\le2^{l-1}\). So \(E_B\) is \(c_1\)-isomorphic to \(\li{\abs B}\) by Lemma~\ref{lem:elem}(b). The space \(X=E_{D'}\) is isometric to \(\li N\) by \eqref{eq:coset}. The restriction of \(P_B=P_{D'}-P_{A'}\) to \(X\) is a projection of \(X\) onto \(E_B\) with the kernel \(E_{A'}\), and its norm is at most \(1+2^l\). So Lemma~\ref{lem:cancel} shows that \(E_{A'}\) is \(\lambda'(\lambda)\)-isomorphic to \(\li{N-\abs B}=\li{\abs{A'}}\). This proves \eqref{eq:part} and the proposition.
+\end{proof}
+
+\section{Real scalars, and subspaces of \texorpdfstring{\(L^1(G)\)}{L1(G)}}\label{sec:real}
+
+\subsection{Reduction}\label{ss:Rreduction}
+The notation is as in Section~\ref{sec:complex}. Let \(C(G;\R)\) be the real Banach space of the real continuous functions on \(G\). For a finite set \(A\subset\Delta\) with \(A=-A\) let \(E_A^\R\) be the space of all real functions in \(E_A\). The space \(E_A\) contains with \(f\) also \(\bar f\). So \(E_A=E_A^\R+iE_A^\R\), and the real dimension of \(E_A^\R\) is \(\abs A\). The function \(\sum_{\chi\in A}\chi\) is real. So \(P_A\) maps \(C(G;\R)\) onto \(E_A^\R\), and its norm there is again the number \eqref{eq:norm}.
+
+Let \(E\) be an \(n\)-dimensional translation invariant subspace of \(C(G;\R)\), and let \(P\) be a projection of \(C(G;\R)\) onto \(E\) with \(\norm P\le M\). The complex space \(E+iE\) is translation invariant, it contains with \(f\) also \(\bar f\), and its complex dimension is \(n\). So \(E+iE=E_\Lambda\) with \(\abs\Lambda=n\) and \(\Lambda=-\Lambda\), and \(E=E_\Lambda^\R\). As in~\ref{ss:Greduction} we may assume that \(P\) commutes with the translations. Then the complex linear extension of \(P\) to \(C(G)\) commutes with the translations, too, and it is a projection onto \(E_\Lambda\). As in~\ref{ss:Greduction} it is equal to \(P_\Lambda\). Hence \(\bnorm{\sum_{\chi\in\Lambda}\chi}_{L^1(G)}=\norm P\le M\), and by Theorem~\ref{thm:GS} we have \eqref{eq:GSrep} with \(s\le L(M)\). We need two facts.
+
+\begin{lemma}\label{lem:real}
+\textup{(a)} Let \(A\subset\Delta\) be a finite nonempty set with \(A\cap(-A)=\emptyset\), let \(\norm{P_A}\le c\), and let the complex space \(E_A\) be \(\lambda\)-isomorphic to the complex space \(\li{\abs A}\). Then \(E^\R_{A\cup(-A)}\) is \(3c\lambda\)-isomorphic to the real space \(\li{2\abs A}\).
+
+\textup{(b)} If \(D\) is a finite coset in \(\Delta\) with \(D=-D\), then \(E_D^\R\) is isometric to the real space \(\li{\abs D}\).
+\end{lemma}
+
+\begin{proof}
+(a) For \(f\in E^\R_{A\cup(-A)}\) let \(g=P_Af\). Then \(\bar g=P_{-A}f\), and \(f=g+\bar g\). Conversely, for \(g\in E_A\) the function \(f=g+\bar g\) belongs to \(E^\R_{A\cup(-A)}\), and \(P_Af=g\). So \(f\mapsto P_Af\) is a real linear isomorphism of \(E^\R_{A\cup(-A)}\) onto \(E_A\), its norm is at most \(c\), and the norm of the inverse is at most \(2\). The complex space \(\li m\), considered as a real space, is \(\sqrt2\)-isomorphic to the real space \(\li{2m}\). Since \(2\sqrt2<3\), this proves (a).
+
+(b) Let \(D=x+K\). From \(-x\in D\) we get \(2x\in K\). If \(x\in K\), then \(D=K\), and \(E_K^\R\) is the space of all real functions on \(G\) that are constant on the cosets of \(K^\perp\); see the proof of \eqref{eq:coset}. Let \(x\notin K\). Then \(K_1=K\cup(x+K)\) is a finite group with \(2\abs K\) elements. Let \(\Gamma=G/K_1^\perp\). This is the dual group of \(K_1\), and \(E_{K_1}\) is the space of all functions on \(\Gamma\). There is an element \(h\in\Gamma\) with \(\chi(h)=1\) for \(\chi\in K\) and \(\chi(h)=-1\) for \(\chi\in x+K\). So \(E_D\) is the space of all functions \(f\) on \(\Gamma\) with \(f(\gamma+h)=-f(\gamma)\) for all \(\gamma\in\Gamma\). The group \(\Gamma\) is the disjoint union of \(\abs K\) pairs \(\{\gamma,\gamma+h\}\). We choose one point from every pair. The restriction to the set of these points is an isometry of \(E_D^\R\) onto the real space \(\li{\abs K}\), and \(\abs K=\abs D\).
+\end{proof}
+
+\begin{proposition}\label{prop:Greal}
+For every \(l\ge0\) there is \(\lambda_l^\R<\infty\) with the following property. Let \(D\) be a coset in the dual group \(\Delta\) of a compact abelian group, \(D=-D\), and let \(\cB\) be a set of at most \(l\) cosets contained in \(D\) such that \(-B\in\cB\) for all \(B\in\cB\). Suppose that \(A=D\setminus\bigcup_{B\in\cB}B\) is finite and not empty. Then \(E_A^\R\) is \(\lambda_l^\R\)-isomorphic to the real space \(\li{\abs A}\).
+\end{proposition}
+
+\begin{proof}
+We use induction on \(l\). For \(l=0\) the assertion is Lemma~\ref{lem:real}(b), with \(\lambda_0^\R=1\). Let \(l\ge1\), and suppose that the assertion is true for \(l-1\). Let \(\lambda_l\) be the number from Proposition~\ref{prop:G}, let
+\[c_1=l\,2^l\max(\lambda_{l-1}^\R,\,3\cdot2^l\lambda_l),\qquad\lambda=\max(c_1,1+2^l),\]
+and let \(\fq\) be a natural number with \(\fq>l\) and \(l/\fq\le\delta(\lambda)\), where \(\delta(\lambda)\) is the number from Lemma~\ref{lem:cancel} for real scalars. Let \(D=x+K\), and let \(B\in\cB\) be a coset of \(K_B\subset K\). As in Step~1 of the proof of Proposition~\ref{prop:G} we find a group \(K'\subset K\) with \([K:K']\le\fq^l\) such that for all \(B\in\cB\) the index \([K':K'\cap K_B]\) is \(1\), or at least \(\fq\), or infinite.
+
+If \(D'\subset D\) is a coset of \(K'\), then \(-D'\) is also a coset of \(K'\) contained in \(D\). So \(A\) is the disjoint union of the sets \(A\cap D'\) with \(D'=-D'\) and of the sets \(A\cap(D'\cup(-D'))\) with \(D'\ne-D'\). There are at most \(\fq^l\) such sets, all of them are symmetric, and the norms of the corresponding projections are at most \(2^l\) in the first case and at most \(2^{l+1}\) in the second case. By Lemma~\ref{lem:elem}(b), for real scalars, it suffices to consider one of these sets, if it is not empty.
+
+\emph{The case \(D'\ne-D'\).} Let \(A'=A\cap D'\ne\emptyset\). Then \(A\cap(-D')=-A'\), and \(A'\cap(-A')=\emptyset\). By Proposition~\ref{prop:G} the space \(E_{A'}\) is \(\lambda_l\)-isomorphic to \(\li{\abs{A'}}\), and \(\norm{P_{A'}}\le2^l\). So by Lemma~\ref{lem:real}(a) \(E^\R_{A'\cup(-A')}\) is \(3\cdot2^l\lambda_l\)-isomorphic to the real space \(\li{2\abs{A'}}\).
+
+\emph{The case \(D'=-D'\).} Let \(A'=A\cap D'\ne\emptyset\), and let \(\cB'\) be the set of all nonempty sets \(B\cap D'\), \(B\in\cB\). These are at most \(l\) cosets contained in \(D'\), and with \(B'\) also \(-B'\) belongs to \(\cB'\). As in Step~2 of the proof of Proposition~\ref{prop:G} we see that the sets \(B'\in\cB'\) are cosets of subgroups of \(K'\) whose index is infinite or at least \(\fq\), and that \(D'\) is finite. Let \(N=\abs{D'}\) and \(B^*=D'\setminus A'=\bigcup_{B'\in\cB'}B'\). Then \(\abs{B^*}\le lN/\fq\le\delta(\lambda)N\). If \(B^*=\emptyset\), we apply Lemma~\ref{lem:real}(b). Let \(B^*\ne\emptyset\).
+
+We write \(\cB'=\{B_1,-B_1,\dots,B_r,-B_r\}\), where \(r\le l\), the sets \(\{B_i,-B_i\}\) are pairwise disjoint subsets of \(\cB'\), and \(B_i=-B_i\) is allowed. \(B_i\) and \(-B_i\) are cosets of the same group. So they are equal or disjoint. \(B^*\) is the disjoint union of the symmetric sets
+\[W_i=(B_i\cup(-B_i))\setminus\bigcup_{h<i}(B_h\cup(-B_h)),\qquad i=1,\dots,r.\]
+If \(B_i=-B_i\), then \(W_i\) is the set \(B_i\) without the members of the symmetric set of the nonempty cosets \(B_i\cap B_h\) and \(B_i\cap(-B_h)\), \(h<i\). These are at most \(l-1\) cosets, because \(B_i\) itself is a member of \(\cB'\). By the induction hypothesis \(E^\R_{W_i}\) is \(\lambda^\R_{l-1}\)-isomorphic to the real space \(\li{\abs{W_i}}\), if \(W_i\ne\emptyset\), and \(\norm{P_{W_i}}\le2^{l-1}\). If \(B_i\ne-B_i\), let \(U=B_i\setminus\bigcup_{h<i}(B_h\cup(-B_h))\). Then \(W_i\) is the disjoint union of \(U\) and \(-U\), and \(U\) is the set \(B_i\) without the union of at most \(l-2\) cosets \(B_i\cap(\pm B_h)\). So \(\norm{P_U}\le2^{l-2}\) and \(\norm{P_{W_i}}\le2^{l-1}\), and by Proposition~\ref{prop:G} and Lemma~\ref{lem:real}(a) \(E^\R_{W_i}\) is \(3\cdot2^l\lambda_l\)-isomorphic to the real space \(\li{\abs{W_i}}\), if \(W_i\ne\emptyset\). Therefore \(E^\R_{B^*}\) is \(c_1\)-isomorphic to the real space \(\li{\abs{B^*}}\) by Lemma~\ref{lem:elem}(b).
+
+The space \(X=E_{D'}^\R\) is isometric to the real space \(\li N\) by Lemma~\ref{lem:real}(b). The restriction of \(P_{B^*}=P_{D'}-P_{A'}\) to \(X\) is a projection of \(X\) onto \(E^\R_{B^*}\) with the kernel \(E^\R_{A'}\), and its norm is at most \(1+2^l\). So by Lemma~\ref{lem:cancel} \(E^\R_{A'}\) is \(\lambda'(\lambda)\)-isomorphic to the real space \(\li{\abs{A'}}\).
+\end{proof}
+
+\subsection{End of the proof for real subspaces of \texorpdfstring{\(C(G)\)}{C(G)}}\label{ss:Rend}
+Let \(E=E^\R_\Lambda\) be as in~\ref{ss:Rreduction}, with \eqref{eq:GSrep} and \(\Lambda=-\Lambda\). Let \(\cC\) be the set of the cosets \(C_1,\dots,C_s,-C_1,\dots,-C_s\). For \(I\subset\cC\) let \(A_I\) be the set of all \(\chi\in\Delta\) that belong to all members of \(I\) and to no other member of \(\cC\). These sets are pairwise disjoint, \(\one_\Lambda\) is constant on each of them, \(\one_\Lambda=0\) on \(A_\emptyset\), and \(-A_I=A_{-I}\), where \(-I=\{-C:C\in I\}\). So \(\Lambda\) is a disjoint union of nonempty sets \(A_I\) with \(I\ne\emptyset\), and with \(A_I\) also \(-A_I\) occurs in this union. The sets \(A_I\) and \(-A_I\) are equal or disjoint, and \(\norm{P_{A_I}}\le2^{2s}\) by \eqref{eq:prod}, as in~\ref{ss:Greduction}. Therefore \(\Lambda\) is the disjoint union of at most \(2^{2s}\) sets of the following two kinds.
+
+First, the sets \(A_I=-A_I\ne\emptyset\). Here \(I=-I\), so \(D=\bigcap_{C\in I}C\) is a coset with \(D=-D\), and \(A_I\) is the set \(D\) without the members of the symmetric set of the nonempty sets \(C\cap D\), \(C\in\cC\setminus I\). These are at most \(2s\) cosets. By Proposition~\ref{prop:Greal} \(E^\R_{A_I}\) is isomorphic to the real space \(\li{\abs{A_I}}\) with a constant that depends only on \(s\).
+
+Second, the sets \(A_I\cup(-A_I)\) with \(A_I\cap(-A_I)=\emptyset\ne A_I\). Here Proposition~\ref{prop:G} and Lemma~\ref{lem:real}(a) show that \(E^\R_{A_I\cup(-A_I)}\) is isomorphic to the real space \(\li{2\abs{A_I}}\) with a constant that depends only on \(s\).
+
+Since \(s\le L(M)\), Lemma~\ref{lem:elem}(b) gives the assertion of Theorem~\ref{thm:G} for real subspaces of \(C(G)\).
+
+\subsection{Subspaces of \texorpdfstring{\(L^1(G)\)}{L1(G)}}\label{ss:L1}
+Let \(E\) be an \(n\)-dimensional translation invariant subspace of \(L^1(G)\) that is \(M\)-complemented in \(L^1(G)\), with complex or real scalars. As before, \(E\) is the span of a set \(\Lambda\subset\Delta\) with \(n\) elements, or the space of the real functions in such a span with \(\Lambda=-\Lambda\). By averaging we see that the operator \(f\mapsto f*\kappa\), \(\kappa=\sum_{\chi\in\Lambda}\chi\), has norm at most \(M\) in \(L^1(G)\). So \(\norm\kappa_1\le M\) by \eqref{eq:norm}. Let \(\bar\kappa=\sum_{\chi\in-\Lambda}\chi\), and let \(F\) be the space of the functions \(\bar f\), \(f\in E\), with the norm of \(C(G)\). The operator \(h\mapsto h*\bar\kappa\) is a projection of \(C(G)\) onto \(F\) (of \(C(G;\R)\) in the real case), and its norm is \(\norm{\bar\kappa}_1\le M\). So \(F\) is \(\lambda(M)\)-isomorphic to \(\li n\) by the part of Theorem~\ref{thm:G} which has been proved. Let \(f\in E\). Since \(\bar\kappa(x)=\kappa(-x)\), we have for all \(h\in C(G)\)
+\[\int_Gf\,h=\int_G(f*\kappa)\,h=\int_Gf\,(h*\bar\kappa).\]
+We take the supremum over all \(h\in C(G)\) (or \(h\in C(G;\R)\)) with \(\norm h_\infty\le1\) and get
+\[\norm f_1\le M\sup\Bigl\{\Babs{\int_Gfg}:g\in F,\ \norm g_\infty\le1\Bigr\}\le M\norm f_1.\]
+So the map that sends \(f\in E\) to the functional \(g\mapsto\int fg\) on \(F\) is an isomorphism of \(E\) onto a subspace of \(F^*\), and by the dimensions it is onto \(F^*\). Hence \(E\) is \(M\)-isomorphic to \(F^*\), and \(F^*\) is \(\lambda(M)\)-isomorphic to \(\ell_1^n\). So \(E\) is \(M\lambda(M)\)-isomorphic to \(\ell_1^n\). If we write \(\lambda(M)\) for the largest of the numbers that we have found, the proof of Theorem~\ref{thm:G} is complete. \qed
+
+\section{The monomials on the sphere}\label{sec:sphere}
+
+From now on \(k\ge1\), and \(H_k\), \(E_\Lambda\), \(\omega\), \(J_a\) are as in~\ref{ss:monomials}. For \(\Lambda\subset\{0,\dots,k\}\) let \(P_\Lambda\) be the projection of \(H_k\) onto \(E_\Lambda\) that maps \(z_1^jz_2^{k-j}\) to \(0\) for all \(j\in\{0,\dots,k\}\setminus\Lambda\). \(\norm{P_\Lambda}\) is its norm as an operator in \(H_k\).
+
+\subsection{Averaging, and the proof of Corollary \ref{cor:F}}\label{ss:average}
+\begin{lemma}\label{lem:average}
+Let \(\Lambda\subset\{0,\dots,k\}\), and let \(X\) be one of the spaces \(H_k\), \(A(B_2)\) and \(H^\infty(B_2)\). Then \(E_\Lambda\) is \(M\)-complemented in \(X\) if and only if \(\norm{P_\Lambda}\le M\).
+\end{lemma}
+
+\begin{proof}
+For \(\varrho=(t_1,t_2)\in\T^2\) let \((R_\varrho f)(z_1,z_2)=f(e^{it_1}z_1,e^{it_2}z_2)\). This is an isometry of \(X\) onto \(X\). Let \(P\) be a projection of \(X\) onto \(E_\Lambda\) with \(\norm P\le M\). For \(f\in H_k\) let \(P_0f\) be the mean value of \(R_\varrho^{-1}PR_\varrho f\) over all \(\varrho\in\T^2\) with respect to the Haar measure. (These functions of \(\varrho\) are continuous, because \(R_\varrho f\) stays in the finite-dimensional space \(H_k\).) Then \(P_0\) is an operator in \(H_k\) of norm at most \(M\) with values in \(E_\Lambda\), it commutes with all \(R_\varrho\), and it is the identity on \(E_\Lambda\). Since the monomials in \(H_k\) belong to different characters of \(\T^2\), \(P_0\) maps each of them to a multiple of itself. This multiple is \(0\) for \(j\notin\Lambda\). So \(P_0=P_\Lambda\), and \(\norm{P_\Lambda}\le M\).
+
+Conversely, for \(f\in H^\infty(B_2)\) the function \(f_k(z)=(2\pi)^{-1}\int_0^{2\pi}f(e^{it}z)e^{-ikt}\,dt\) is the homogeneous part of degree \(k\) of \(f\), and \(\norm{f_k}\le\norm f\). So \(f\mapsto P_\Lambda f_k\) is a projection of \(X\) onto \(E_\Lambda\), and its norm is at most \(\norm{P_\Lambda}\).
+\end{proof}
+
+So Theorem~\ref{thm:F} is a statement on the number \(\norm{P_\Lambda}\), and it is true in the same form for \(H_k\) and \(H^\infty(B_2)\) in place of \(A(B_2)\).
+
+\begin{proof}[Proof of Corollary \textup{\ref{cor:F}} from Theorem \textup{\ref{thm:F}}]
+Let \(R_\varrho\) be as in the proof of Lemma~\ref{lem:average}, and let \(V=E\cap H_k\ne\{0\}\). This is a finite-dimensional space, and it is invariant under all \(R_\varrho\). For \(f=\sum_jc_jz_1^jz_2^{k-j}\in V\) and \(j\in\{0,\dots,k\}\) the function
+\[c_jz_1^jz_2^{k-j}=\frac1{(2\pi)^2}\int_0^{2\pi}\!\!\int_0^{2\pi}e^{-i(jt_1+(k-j)t_2)}R_{(t_1,t_2)}f\,dt_1dt_2\]
+belongs to \(V\). So \(V\) is spanned by monomials, and \(V=E_\Lambda\) with \(\Lambda=\{j:z_1^jz_2^{k-j}\in E\}\).
+
+Let \(P\) be a projection of \(X\) onto \(E\) with \(\norm P\le M\). For \(f\in H_k\) let \(P_0f\) be again the mean value of \(R_\varrho^{-1}PR_\varrho f\) over all \(\varrho\in\T^2\). The functions \(PR_\varrho f\) and \(R_\varrho^{-1}PR_\varrho f\) of \(\varrho\) are continuous with values in \(E\). [For the first one this is clear, because \(R_\varrho f\) stays in \(H_k\). For the second one we need that for \(g\in E\) the function \(\varrho\mapsto R_\varrho g\) is continuous. If \(X=A(B_2)\), this is true, because \(g\) is uniformly continuous. If \(\dim E<\infty\), it is true, because \(R_\varrho g\) is in \(E\) and depends continuously on \(\varrho\) at every point of \(B_2\), and on \(E\) the topology of the pointwise convergence on \(B_2\) is the topology of the norm.] So \(P_0f\in E\) and \(\norm{P_0f}\le M\norm f\). The operator \(P_0\) commutes with all \(R_\varrho\). So \(g=P_0(z_1^jz_2^{k-j})\) satisfies \(R_\varrho g=e^{i(jt_1+(k-j)t_2)}g\) for all \(\varrho=(t_1,t_2)\), and by its power series \(g\) is a multiple of \(z_1^jz_2^{k-j}\). This multiple belongs to \(E\), so it is \(0\) if \(j\notin\Lambda\). Since \(P_0\) is the identity on \(V\), we get \(P_0=P_\Lambda\), and \(\norm{P_\Lambda}\le M\). By Lemma~\ref{lem:average} \(E_\Lambda\) is \(M\)-complemented in \(A(B_2)\), and Theorem~\ref{thm:F}(b) gives the assertion.
+\end{proof}
+
+\subsection{The size of the monomials}\label{ss:size}
+For \(j\in\{0,\dots,k\}\) let \(e_j=z_1^jz_2^{k-j}/\norm{z_1^jz_2^{k-j}}\). For \(x\in[0,k]\) and \(0<u<k\) let
+\begin{equation}\label{eq:Gdef}
+\begin{gathered}
+\Phi(x,u)=\Bigl(\frac ux\Bigr)^{x/2}\Bigl(\frac{k-u}{k-x}\Bigr)^{(k-x)/2}\quad(0<x<k),\\
+\Phi(0,u)=\Bigl(\frac{k-u}k\Bigr)^{k/2},\qquad\Phi(k,u)=\Bigl(\frac uk\Bigr)^{k/2}.
+\end{gathered}
+\end{equation}
+For a point \(z\) of the sphere we write \(\abs{z_1}^2=u/k\) and \(\abs{z_2}^2=(k-u)/k\) with \(0\le u\le k\). Then \(\abs{z_1^jz_2^{k-j}}=(u/k)^{j/2}((k-u)/k)^{(k-j)/2}\) has its maximum at \(u=j\). So \(\abs{e_j(z)}=\Phi(j,u)\) for \(0<u<k\). For \(f=\sum_jb_je_j\in H_k\) and \(0<u<k\) let
+\[f_u(t)=\sum_{0\le j\le k}b_j\Phi(j,u)e^{ijt}\qquad(t\in\R).\]
+For \(z_1=\sqrt{u/k}\,e^{i\alpha}\) and \(z_2=\sqrt{(k-u)/k}\,e^{i\beta}\) we have \(f(z)=e^{ik\beta}f_u(\alpha-\beta)\). The points with \(0<u<k\) are dense in the sphere. Therefore
+\begin{equation}\label{eq:sup}
+\norm f=\sup_{0<u<k}\norm{f_u}_\infty,\qquad\abs{b_j}\le\norm f\quad(0\le j\le k).
+\end{equation}
+For the second assertion we note that \(b_j\Phi(j,u)\) is a Fourier coefficient of \(f_u\), so \(\abs{b_j}\Phi(j,u)\le\norm f\), and \(\sup_{0<u<k}\Phi(j,u)=1\).
+
+Let \(\tau(x)=\sqrt k\,\arcsin\sqrt{x/k}\) for \(x\in[0,k]\), and \(T=\frac\pi2\sqrt k\). The function \(\tau\) is an increasing map of \([0,k]\) onto \([0,T]\). From \(x=k\sin^2(\tau/\sqrt k)\) we get \(dx/d\tau=\sqrt k\,\sin(2\tau/\sqrt k)=\omega(x)\). So we can consider \(\omega\) as a function of \(\tau\in[0,T]\), and then
+\begin{equation}\label{eq:tau}
+\begin{minipage}{0.84\textwidth}
+\(\omega\) is concave and vanishes at \(0\) and \(T\), it increases up to its maximum \(\sqrt k\) at the middle of \([0,T]\) (which belongs to \(x=k/2\)) and then decreases, \(\abs{d\omega/d\tau}\le2\), and \(dx/d\tau=\omega\).
+\end{minipage}
+\end{equation}
+
+\begin{lemma}\label{lem:G}
+Let \(x\in[0,k]\) and \(u,v\in(0,k)\).
+
+\textup{(a)} \(\exp\bigl(-2(x-u)^2/\omega(u)^2\bigr)\le\Phi(x,u)\le\exp\bigl(-(\tau(x)-\tau(u))^2/2\bigr)\). In particular, \(\abs{\tau(x)-\tau(u)}\le2\abs{x-u}/\omega(u)\).
+
+\textup{(b)} \(\Phi(x,v)=\Phi(x,u)\,e^{\alpha+\beta x}\) with real numbers \(\alpha\), \(\beta\) that do not depend on \(x\).
+
+\textup{(c)} The function \(h(x)=-\log\Phi(x,u)\) satisfies \(h(u)=h'(u)=0\), and \(h''(x)=2/\omega(x)^2\) for \(0<x<k\).
+\end{lemma}
+
+\begin{proof}
+(a) Let \(p=x/k\) and \(q=u/k\), and let first \(0<p<1\). By the inequality between the weighted geometric and arithmetic mean
+\[\Phi(x,u)^{1/k}=\Bigl(\sqrt{q/p}\Bigr)^p\Bigl(\sqrt{(1-q)/(1-p)}\Bigr)^{1-p}\le\sqrt{pq}+\sqrt{(1-p)(1-q)}=\cos\frac{\tau(x)-\tau(u)}{\sqrt k},\]
+and \(\cos\vartheta\le e^{-\vartheta^2/2}\) for \(\abs\vartheta\le\frac\pi2\). This is the upper estimate. On the other hand, \(\log y\le y-1\) gives
+\begin{align*}
+-\log\Phi(x,u)&=\frac k2\Bigl(p\log\frac pq+(1-p)\log\frac{1-p}{1-q}\Bigr)\le\frac k2\Bigl(\frac{p(p-q)}q+\frac{(1-p)(q-p)}{1-q}\Bigr)\\
+&=\frac k2\cdot\frac{(p-q)^2}{q(1-q)}=\frac{2(x-u)^2}{\omega(u)^2}.
+\end{align*}
+For \(p\in\{0,1\}\) both estimates follow by continuity. The last assertion follows from the two estimates.
+
+(b) For \(0<x<k\) we have \(\Phi(x,v)/\Phi(x,u)=(v/u)^{x/2}((k-v)/(k-u))^{(k-x)/2}\), and this is also true for \(x\in\{0,k\}\).
+
+(c) \(h(x)=\frac x2\log\frac xu+\frac{k-x}2\log\frac{k-x}{k-u}\), so \(h'(x)=\frac12\log\frac xu-\frac12\log\frac{k-x}{k-u}\) and \(h''(x)=\frac1{2x}+\frac1{2(k-x)}=\frac k{2x(k-x)}\).
+\end{proof}
+
+\subsection{Smooth functions on a window}\label{ss:smooth}
+\begin{lemma}\label{lem:smooth}
+For every \(a\ge1\) there is \(C(a)\) with the following property. Let \(0<u<k\) and \(\omega(u)\ge8a\). Then \(J_{2a}(u)\subset[0,k]\), and \(\omega(x)\ge\omega(u)/2\) for \(x\in J_a(u)\). Let \(\varphi:\R\to\C\) be a function of class \(C^2\) that vanishes outside \(J_a(u)\), with \(\abs\varphi\le1\) and \(\abs{\varphi''}\le\omega(u)^{-2}\). Let \(0<v<k\), and let
+\[\psi_1(x)=\varphi(x)/\Phi(x,u),\qquad\psi_2(x)=\varphi(x)\Phi(x,v)\qquad\text{for }x\in J_a(u),\]
+and \(\psi_1=\psi_2=0\) outside \(J_a(u)\). Then \(\psi_1\) and \(\psi_2\) are functions of class \(C^2\) on \(\R\), and
+\begin{equation}\label{eq:psi}
+\begin{gathered}
+\abs{\psi_1}\le C(a),\quad\abs{\psi_1''}\le C(a)\,\omega(u)^{-2},\quad\abs{\psi_2}\le C(a)\,\mathcal E,\quad\abs{\psi_2''}\le C(a)\,\mathcal E\,\omega(u)^{-2},\\
+\text{where}\quad\mathcal E=\exp\bigl(-(\tau(u)-\tau(v))^2/4\bigr).
+\end{gathered}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We write \(\omega=\omega(u)\). From \(8a\le\omega\le2\sqrt u\) we get \(\sqrt u\ge4a\) and \(2a\omega\le4a\sqrt u\le u\). In the same way \(2a\omega\le k-u\). So \(J_{2a}(u)\subset[0,k]\). For \(x\in J_a(u)\) we have \(\abs{x-u}\le a\omega\le\frac12\min(u,k-u)\), so \(x\ge u/2\) and \(k-x\ge(k-u)/2\), and \(\omega(x)\ge\omega/2\).
+
+The functions \(\varphi\), \(\varphi'\), \(\varphi''\) vanish at the ends of \(J_a(u)\), and these are interior points of \([0,k]\). So \(\psi_1\) and \(\psi_2\) are of class \(C^2\). Since \(\varphi'\) vanishes at the ends of \(J_a(u)\), we have \(\abs{\varphi'}\le2a/\omega\).
+
+Let \(h\) be as in Lemma~\ref{lem:G}(c). On \(J_a(u)\) we have \(0\le h''\le8/\omega^2\), \(\abs{h'}\le8a/\omega\) and \(0\le h\le4a^2\). Now \(\psi_1=\varphi e^h\), and
+\[(\varphi e^{\pm h})''=e^{\pm h}\bigl(\varphi''\pm2\varphi'h'\pm\varphi h''+\varphi(h')^2\bigr).\]
+So \(\varphi e^h\) and \(\varphi e^{-h}\) are bounded by \(e^{4a^2}\), and their second derivatives by \(C(a)\omega^{-2}\). This proves the assertion on \(\psi_1\). Also \(\abs{(\varphi e^{-h})'}\le\abs{\varphi'}+\abs{h'}\le10a/\omega\).
+
+By Lemma~\ref{lem:G}(b) we have \(\psi_2=\varphi e^{-h}w\) with \(w(x)=\Phi(x,v)/\Phi(x,u)=e^{\alpha+\beta x}\). Let \(x\in J_{2a}(u)\). Lemma~\ref{lem:G}(a) gives \(\abs{\tau(x)-\tau(u)}\le4a\) and
+\[w(x)\le e^{8a^2}\exp\bigl(-(\tau(x)-\tau(v))^2/2\bigr).\]
+Since \((\tau(u)-\tau(v))^2\le2(\tau(x)-\tau(v))^2+32a^2\), we get \(w\le e^{16a^2}\mathcal E\) on \(J_{2a}(u)\). Now let \(x\in J_a(u)\), and let \(x'=x+a\omega\) if \(\beta\ge0\), and \(x'=x-a\omega\) if \(\beta<0\). This point is in \(J_{2a}(u)\), and with \(y=\abs\beta a\omega\) we have \(w(x)e^y=w(x')\le e^{16a^2}\mathcal E\). So on \(J_a(u)\)
+\[w\le e^{16a^2}\mathcal E,\qquad\abs{w'}=\frac{y\,w}{a\omega}\le\frac{e^{16a^2}\mathcal E}{a\omega},\qquad\abs{w''}=\frac{y^2w}{(a\omega)^2}\le\frac{e^{16a^2}\mathcal E}{(a\omega)^2},\]
+because \(ye^{-y}\le1\) and \(y^2e^{-y}\le1\) for \(y\ge0\). With the estimates for \(\varphi e^{-h}\) and its first two derivatives we get the assertion on \(\psi_2\).
+\end{proof}
+
+\begin{lemma}\label{lem:mult}
+Let \(A\ge1\) and \(C_1\ge1\), and let \(b:\R\to\C\) be a function of class \(C^2\) that vanishes outside an interval of length \(C_1A\), with \(\abs b\le C_1\) and \(\abs{b''}\le C_1A^{-2}\). Then with \(C_2=12C_1^2\)
+\[\Babs{\sum_{j\in\Z}b(j)e^{ijt}}\le\frac{C_2A}{1+A^2\abs t^2}\qquad(t\in\R),\]
+where \(\abs t\) is the distance of \(t\) from \(2\pi\Z\). So the operator \(\sum_jc_je^{ijt}\mapsto\sum_jb(j)c_je^{ijt}\) has norm at most \(C_2\) on the space of the trigonometric polynomials with the supremum norm.
+\end{lemma}
+
+\begin{proof}
+Let \(\mathcal K(t)\) be the sum. At most \(C_1A+1\le2C_1A\) of its terms are not \(0\). So \(\abs{\mathcal K}\le2C_1^2A\). Moreover
+\[(e^{it}-2+e^{-it})\mathcal K(t)=\sum_{j\in\Z}\bigl(b(j-1)-2b(j)+b(j+1)\bigr)e^{ijt}.\]
+The coefficients of this sum are bounded by \(\sup\abs{b''}\le C_1A^{-2}\), and at most \(C_1A+3\le4C_1A\) of them are not \(0\). For \(\abs t\le\pi\) we have \(2-2\cos t=4\sin^2(t/2)\ge4t^2/\pi^2\). So \(\abs{\mathcal K(t)}\le\pi^2C_1^2A^{-1}\abs t^{-2}\), and hence \((1+A^2\abs t^2)\abs{\mathcal K(t)}\le(2+\pi^2)C_1^2A\le C_2A\). The operator is the convolution with \(\mathcal K\), and
+\[\frac1{2\pi}\int_{-\pi}^\pi\abs{\mathcal K(t)}\,dt\le\frac{C_2}{2\pi}\int_{-\infty}^\infty\frac{A\,dt}{1+A^2t^2}=\frac{C_2}2.\qedhere\]
+\end{proof}
+
+For a complex measure \(\mu\) on \(\T\) let \(\hat\mu(j)=\int e^{-ijt}\,d\mu(t)\), \(j\in\Z\), and let \(\norm\mu\) be its total variation.
+
+\begin{lemma}\label{lem:window}
+\textup{(a)} There is an absolute constant \(C_0\ge1\) with the following property. If \(\Lambda\subset\{0,\dots,k\}\), \(\norm{P_\Lambda}\le M\), \(0<u<k\) and \(\omega(u)\ge16\), then \(J_1(u)\subset[0,k]\), and there is a complex measure \(\mu\) on \(\T\) with \(\norm\mu\le C_0M\) and \(\hat\mu(j)=\one_\Lambda(j)\) for all integers \(j\in J_1(u)\).
+
+\textup{(b)} Let \(a\), \(u\) and \(\varphi\) be as in Lemma~\textup{\ref{lem:smooth}}. Then \(\bnorm{\sum_j\varphi(j)b_je^{ijt}}_\infty\le C(a)\norm f\) for all \(f=\sum_jb_je_j\in H_k\).
+\end{lemma}
+
+\begin{proof}
+(b) The function \(\sum_j\varphi(j)b_je^{ijt}\) arises from \(f_u\) by the multiplier \(\psi_1\), and \(\norm{f_u}_\infty\le\norm f\). So the assertion follows from Lemma~\ref{lem:smooth} and Lemma~\ref{lem:mult} with \(A=\omega(u)\).
+
+(a) Let \(\chi:\R\to[0,1]\) be a fixed function of class \(C^2\) with \(\chi=1\) on \([-1,1]\) and \(\chi=0\) outside \([-2,2]\), let \(c\in(0,1]\) be a constant with \(c\abs{\chi''}\le1\), and let \(\varphi(x)=c\,\chi((x-u)/\omega(u))\). This function satisfies the assumptions of Lemma~\ref{lem:smooth} with \(a=2\). In particular \(\varphi(j)=0\) for \(j\in\Z\setminus\{0,\dots,k\}\). Let \(p(t)=\sum_jc_je^{ijt}\) be a trigonometric polynomial with \(\norm p_\infty\le1\), and let \(f=\sum_j\varphi(j)c_je_j\in H_k\). For \(0<v<k\) the function \(f_v\) arises from \(p\) by the multiplier \(\psi_2\). So \(\norm{f_v}_\infty\le C\) by Lemma~\ref{lem:smooth} and Lemma~\ref{lem:mult}, and \(\norm f\le C\) by \eqref{eq:sup}. Hence \(\norm{P_\Lambda f}\le CM\). By (b), applied to \(P_\Lambda f\),
+\[\Bnorm{\sum_j\one_\Lambda(j)\varphi(j)^2c_je^{ijt}}_\infty\le CM.\]
+We look at this function at the point \(t=0\). The linear functional \(p\mapsto c^{-2}\sum_j\one_\Lambda(j)\varphi(j)^2c_j\) has norm at most \(CM\) on the space of the trigonometric polynomials with the supremum norm. By the theorems of Hahn--Banach and Riesz it is given by a measure \(\nu\) on \(\T\) with \(\norm\nu\le CM\). So \(\int e^{ijt}\,d\nu(t)=c^{-2}\one_\Lambda(j)\varphi(j)^2\) for all \(j\in\Z\), and this is \(\one_\Lambda(j)\) for \(j\in J_1(u)\). The image \(\mu\) of \(\nu\) under \(t\mapsto-t\) has the required properties.
+\end{proof}
+
+\section{A local form of Cohen's theorem on the integers}\label{sec:local}
+
+\begin{theorem}\label{thm:local}
+For every \(M\ge1\) there are natural numbers \(K\ge1\) and \(L\ge1\) with the following property. Let \(N\ge1\) be a natural number, let \(\mu\) be a complex measure on \(\T\) with \(\norm\mu\le M\), and suppose that \(\hat\mu(j)\) is an integer for all \(j\in\Z\) with \(\abs j\le KN\). Then there are cosets \(D_1,\dots,D_s\) in \(\Z\), \(s\le L\), and signs \(\eps_i\) such that \(\hat\mu(j)=\sum_{i\le s}\eps_i\one_{D_i}(j)\) for all \(j\in\Z\) with \(\abs j\le N\).
+\end{theorem}
+
+\begin{remark}\label{rem:local}
+The theorem is also true with \(K=1\). This is a special case of a more general theorem on integer-valued transforms on intervals and on convex sets; its proof is much longer and is contained in the text \file{NOTE-INTEGER-VALUED-TRANSFORMS-ON-CONVEX-SETS.md}, see Section~\ref{sec:prov}. We do not need it. The proof below is an adaptation of a part of that proof. It is indirect and gives no bounds for \(K\) and \(L\).
+\end{remark}
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:local}}]
+Suppose that the theorem is false for some \(M\). Then for every \(n\ge1\), with \(K=L=n\), there are a natural number \(N_n\ge1\) and a measure \(\mu_n\) with \(\norm{\mu_n}\le M\) such that \(\hat\mu_n(j)\in\Z\) for \(\abs j\le nN_n\), and such that on \(\{j:\abs j\le N_n\}\) the function \(\hat\mu_n\) is not a sum of at most \(n\) functions \(\pm\one_D\) with cosets \(D\) in \(\Z\).
+
+\emph{Step 1: a limit group.} We fix a free ultrafilter \(\fp\) on \(\{1,2,\dots\}\) and say that a statement is true for \emph{almost all} \(n\) if the set of these \(n\) belongs to \(\fp\). Let \(\sZ\) be the set of the classes \([p_n]\) of sequences of integers, where two sequences are identified if they agree for almost all \(n\). This is an ordered commutative ring with the componentwise operations; \([p_n]<[p_n']\) means that \(p_n<p_n'\) for almost all \(n\). Let
+\[H=\{[p_n]\in\sZ:\text{there is }c\in\N\text{ with }\abs{p_n}\le cN_n\text{ for almost all }n\}.\]
+This is a subgroup of \(\sZ\), and it is convex: if \(x\in H\), \(y\in\sZ\) and \(\abs y\le\abs x\), then \(y\in H\).
+
+Let \(x=[p_n]\in H\) and \(\abs{p_n}\le cN_n\) for almost all \(n\). Since \(\fp\) is free, \(n\ge c\) for almost all \(n\). So \(\hat\mu_n(p_n)\) is for almost all \(n\) an integer of modulus at most \(M\). Hence there is exactly one integer \(m\) with \(\hat\mu_n(p_n)=m\) for almost all \(n\). It does not depend on the choice of the sequence, and we put \(f(x)=m\).
+
+\emph{Step 2: \(f\) is a transform.} Let \(\hat H\) be the compact group of all characters of the discrete group \(H\). We show that there is a complex regular Borel measure \(\nu\) on \(\hat H\) with \(\norm\nu\le M\) and
+\begin{equation}\label{eq:nu}
+f(x)=\int_{\hat H}\chi(x)\,d\nu(\chi)\qquad(x\in H).
+\end{equation}
+By the theorems of Hahn--Banach and Riesz it suffices to prove
+\[\Babs{\sum_{x\in F}a_xf(x)}\le M\sup_{\chi\in\hat H}\Babs{\sum_{x\in F}a_x\chi(x)}\]
+for all finite sets \(F\subset H\) and complex numbers \(a_x\). Let \(x=[p_n^x]\) for \(x\in F\). For every \(n\) there is \(t_n\in\T\) such that
+\[\Babs{\sum_{x\in F}a_x\hat\mu_n(p_n^x)}=\Babs{\int_\T\sum_{x\in F}a_xe^{-ip_n^xt}\,d\mu_n(t)}\le M\,\Babs{\sum_{x\in F}a_xe^{-ip_n^xt_n}}.\]
+The function \([p_n]\mapsto\lim_\fp e^{-ip_nt_n}\) is a character \(\chi\) of \(H\), and in the limit along \(\fp\) we get \(\babs{\sum a_xf(x)}\le M\babs{\sum a_x\chi(x)}\).
+
+\emph{Step 3: Cohen's theorem.} \(f\) has finitely many values, and they are integers. For each of these values \(m\) the function \(\one_{\{f=m\}}\) is a polynomial in \(f\). So it is also of the form \eqref{eq:nu}, with a measure whose convolution square is the measure itself. By the theorem of P.~J.~Cohen (see \cite[Theorem~1.1]{GS}), applied to the compact group \(\hat H\) with the dual group \(H\), \(\one_{\{f=m\}}\) is a finite sum of functions \(\pm\one_{x+T}\), where \(x\in H\) and \(T\) is a subgroup of \(H\). Hence
+\begin{equation}\label{eq:Cohen}
+f=\sum_{j\le r}m_j\one_{x_j+T_j}
+\end{equation}
+with \(r<\infty\), \(m_j\in\Z\), \(x_j\in H\) and subgroups \(T_j\) of \(H\). Nothing is known about these subgroups at this point.
+
+\emph{Step 4: internal sets.} Let \(\cS\) be the family of all sets \(S\subset H\) for which there are sets \(S_n\subset\Z\) such that for all \([p_n]\in H\): \([p_n]\in S\) if and only if \(p_n\in S_n\) for almost all \(n\). With two sets also their intersection, their union and their complements in \(H\) belong to \(\cS\), and with \(S\) also every translate \(S+h\), \(h\in H\). The sets \(\{f=m\}\), \(m\in\Z\), belong to \(\cS\): take \(S_n=\{j\in\Z:\abs j\le nN_n,\ \hat\mu_n(j)=m\}\). We use the following two lemmas, whose proofs are given below.
+
+\begin{lemma}\label{lem:sub}
+If a subgroup \(T\) of \(H\) belongs to \(\cS\), then \(T=q\,\sZ\cap H\) with some \(q\in\sZ\), \(q\ge0\).
+\end{lemma}
+
+\begin{lemma}\label{lem:repr}
+Let \(g=\sum_{j\le r}m_j\one_{x_j+T_j}\) with \(r<\infty\), \(m_j\in\Z\), \(x_j\in H\) and subgroups \(T_j\) of \(H\), and suppose that the sets \(\{g=m\}\), \(m\in\Z\), belong to \(\cS\). Then there are finitely many \(n_i\in\Z\), \(u_i\in H\) and \(q_i\in\sZ\), \(q_i\ge0\), such that \(g=\sum_in_i\one_{u_i+q_i\sZ}\) on \(H\).
+\end{lemma}
+
+\emph{Step 5: end of the proof.} By \eqref{eq:Cohen} and Lemma~\ref{lem:repr} we have \(f=\sum_{i\le r'}n_i\one_{u_i+q_i\sZ}\) on \(H\). Let \(u_i=[u_{i,n}]\) and \(q_i=[q_{i,n}]\) with \(q_{i,n}\ge0\). We claim that for almost all \(n\)
+\begin{equation}\label{eq:transfer}
+\hat\mu_n(j)=\sum_{i\le r'}n_i\one_{u_{i,n}+q_{i,n}\Z}(j)\qquad\text{for all }j\in\Z\text{ with }\abs j\le N_n.
+\end{equation}
+Otherwise for almost all \(n\) there is an integer \(p_n\) with \(\abs{p_n}\le N_n\) for which the two sides of \eqref{eq:transfer} are different. Then \(x=[p_n]\in H\). For almost all \(n\) the left side at \(j=p_n\) is \(f(x)\), and the right side is \(\sum_in_i\one_{u_i+q_i\sZ}(x)\). So these two numbers are different, a contradiction. The sets \(u_{i,n}+q_{i,n}\Z\) are cosets in \(\Z\). So for almost all \(n\) the function \(\hat\mu_n\) is on \(\{\abs j\le N_n\}\) a sum of \(\sum_i\abs{n_i}\) functions \(\pm\one_D\). For \(n\ge\sum_i\abs{n_i}\) this contradicts the choice of \(\mu_n\).
+\end{proof}
+
+\begin{proof}[Proof of Lemma \textup{\ref{lem:sub}}]
+If \(T=\{0\}\), we take \(q=0\). Let \(T\ne\{0\}\), and let \(S_n\subset\Z\) be sets which belong to \(T\) as in the definition of \(\cS\). \(T\) contains an element \(y=[y_n]>0\), so for almost all \(n\) the set \(S_n\) contains the positive number \(y_n\). For these \(n\) let \(q_n\) be the smallest positive element of \(S_n\), and \(q=[q_n]\). Then \(0<q\le y\). So \(q\in H\), and \(q\in T\). If \(x=[p_n]\in T\) and \(x>0\), then \(p_n\ge q_n\) for almost all \(n\). So \(q\) is the smallest positive element of \(T\).
+
+We show \(q\,\sZ\cap H\subset T\). Suppose that there is \(c=[c_n]\in\sZ\) with \(cq\in H\) and \(cq\notin T\). Since \(T\) is a group, we may assume \(c>0\). For almost all \(n\) we have \(c_n\ge1\) and \(c_nq_n\notin S_n\). For these \(n\) let \(b_n\) be the smallest natural number \(b\ge1\) with \(bq_n\notin S_n\), and \(b=[b_n]\). Then \(1\le b\le c\). So \(0<bq\le cq\), and \(bq\in H\). By the choice of \(b_n\) we have \(bq\notin T\), and so \(b\ne1\). Hence \(b_n\ge2\) for almost all \(n\), and \((b_n-1)q_n\in S_n\), that is, \((b-1)q\in T\). But then \(bq=(b-1)q+q\in T\), a contradiction.
+
+Conversely let \(x\in T\). Division with remainder in every component gives \(x=cq+\varrho\) with \(c,\varrho\in\sZ\) and \(0\le\varrho<q\). Then \(\varrho\in H\) and \(cq=x-\varrho\in H\). So \(cq\in T\), and \(\varrho=x-cq\in T\). Since \(q\) is the smallest positive element of \(T\), we get \(\varrho=0\) and \(x\in q\,\sZ\).
+\end{proof}
+
+\begin{proof}[Proof of Lemma \textup{\ref{lem:repr}}]
+Two subgroups \(T\), \(T'\) of \(H\) are called \emph{commensurable} if \(T\cap T'\) has a finite index in \(T\) and in \(T'\). We write \(T\preceq T'\) if \([T:T\cap T']<\infty\). This relation is transitive: if \(T\preceq T'\preceq T''\), then \([T\cap T':T\cap T'\cap T'']\le[T':T'\cap T'']<\infty\), and so \([T:T\cap T'\cap T'']<\infty\). Hence commensurability is an equivalence relation, and \(\preceq\) defines a partial order for the classes. We prove the lemma by induction on the number of the classes to which the groups \(T_1,\dots,T_r\) belong. If this number is \(0\), then \(g=0\), and there is nothing to prove.
+
+Let \(\fh\) be a class that is maximal with respect to \(\preceq\) among the classes of \(T_1,\dots,T_r\), and let \(J\) be the intersection of all \(T_j\in\fh\). Then \(J\in\fh\), and \(J\) has a finite index in every \(T_j\in\fh\). If \(T_j\notin\fh\), then \([J:J\cap T_j]=\infty\); otherwise \(J\preceq T_j\), and the maximality of \(\fh\) would give \(T_j\in\fh\). Let
+\[g_\fh=\sum_{T_j\in\fh}m_j\one_{x_j+T_j}.\]
+This function is constant on the cosets of \(J\), and it is different from \(0\) only on finitely many of them.
+
+\emph{The sets \(\{g_\fh=m\}\) belong to \(\cS\).} Let \(l\) be the number of all \(j\) with \(T_j\notin\fh\). By Lemma~\ref{lem:elem}(c) \(J\) is not a finite union of cosets of the groups \(J\cap T_j\), \(T_j\notin\fh\). So we can choose one after the other \(w_1,\dots,w_{2l+1}\in J\) such that \(w_i-w_{i'}\notin T_j\) for all \(i\ne i'\) and all \(j\) with \(T_j\notin\fh\). Let \(p\in H\). For every \(j\) with \(T_j\notin\fh\) there is at most one \(i\) with \(p+w_i\in x_j+T_j\). So for all \(i\) with at most \(l\) exceptions we have \(g(p+w_i)=g_\fh(p+w_i)=g_\fh(p)\). Therefore \(g_\fh(p)=m\) if and only if \(g(p+w_i)=m\) for at least \(l+1\) of the \(2l+1\) indices \(i\). This means
+\[\{g_\fh=m\}=\bigcup_{\abs I=l+1}\ \bigcap_{i\in I}\bigl(\{g=m\}-w_i\bigr)\in\cS,\]
+where \(I\) runs through the subsets of \(\{1,\dots,2l+1\}\) with \(l+1\) elements.
+
+\emph{The function \(g_\fh\) has the required form.} We may assume \(g_\fh\ne0\). Let \(u_1+J,\dots,u_\varrho+J\) be the different cosets of \(J\) on which \(g_\fh\ne0\), and let \(n_i=g_\fh(u_i)\). Let \(T\) be the group of all \(p\in H\) with \(g_\fh(x+p)=g_\fh(x)\) for all \(x\in H\). Then \(J\subset T\). We show
+\[T=\{p\in H:g_\fh(u_i+p)=n_i\text{ for }i=1,\dots,\varrho\}=\bigcap_{i\le\varrho}\bigl(\{g_\fh=n_i\}-u_i\bigr).\]
+Let \(p\) belong to the set in the middle. For \(x\in u_i+J\) we have \(g_\fh(x+p)=g_\fh(u_i+p)=n_i=g_\fh(x)\). So the translation by \(p\) maps the finite set \(\{u_1+J,\dots,u_\varrho+J\}\) of cosets into itself. It is injective, so it is a permutation of this set. Hence \(g_\fh(x)=0\) implies \(g_\fh(x+p)=0\), and \(p\in T\). The other inclusion is clear. So \(T\in\cS\), and \(T=q\,\sZ\cap H\) by Lemma~\ref{lem:sub}. The function \(g_\fh\) is constant on the cosets of \(T\), and since \(J\subset T\), it is different from \(0\) only on finitely many cosets \(v_1+T,\dots,v_{\varrho'}+T\) of \(T\). So \(g_\fh=\sum_ig_\fh(v_i)\one_{v_i+q\sZ}\) on \(H\).
+
+\emph{Induction.} The function \(g-g_\fh=\sum_{T_j\notin\fh}m_j\one_{x_j+T_j}\) has one class less. The set \(\{g-g_\fh=m\}\) is the union of the sets \(\{g=m+m'\}\cap\{g_\fh=m'\}\) over the finitely many values \(m'\) of \(g_\fh\). So it belongs to \(\cS\), and the induction hypothesis can be applied to \(g-g_\fh\).
+\end{proof}
+
+\section{Fitting the windows: proof of Theorem \ref{thm:F}(a)}\label{sec:Fa}
+
+\subsection{One window}\label{ss:one}
+Let \(M\ge1\), and let \(C_0\) be the constant of Lemma~\ref{lem:window}(a). Let \(K=K(C_0M)\) and \(L=L(C_0M)\) be the numbers from Theorem~\ref{thm:local}, and
+\begin{equation}\label{eq:kappa}
+\kappa=\frac1{4K},\qquad\omega_0=\max(16,4K).
+\end{equation}
+
+\begin{lemma}\label{lem:one}
+Let \(\Lambda\subset\{0,\dots,k\}\) and \(\norm{P_\Lambda}\le M\). If \(0<u<k\) and \(\omega(u)\ge\omega_0\), then the function \(\one_\Lambda\) is on \(J_\kappa(u)\cap\Z\) a sum of at most \(L\) functions \(\pm\one_D\) with cosets \(D\) in \(\Z\).
+\end{lemma}
+
+\begin{proof}
+Let \(\mu\) be the measure from Lemma~\ref{lem:window}(a), \(y\) an integer with \(\abs{y-u}\le\frac12\), and \(N=\lfloor(\omega(u)-\frac12)/K\rfloor\). Then \(N\ge1\). For \(\abs j\le KN\) we have \(\abs{y+j-u}\le\frac12+KN\le\omega(u)\), so \(y+j\in J_1(u)\). The measure \(e^{-iyt}\,d\mu(t)\) has norm at most \(C_0M\), and its transform at \(j\) is \(\hat\mu(y+j)\). For \(\abs j\le KN\) this is \(\one_\Lambda(y+j)\in\{0,1\}\). So by Theorem~\ref{thm:local}, and after a translation by \(y\), \(\one_\Lambda\) is on \(\{y-N,\dots,y+N\}\) a sum of at most \(L\) functions \(\pm\one_D\). If \(j\in J_\kappa(u)\cap\Z\), then \(\abs{j-y}\le\frac{\omega(u)}{4K}+\frac12\). Since \(\omega(u)\ge4K\ge2K+2\), we have \(\frac34\omega(u)\ge\frac32K+\frac12\). This is the second inequality in
+\[N>\frac{\omega(u)-\frac12}K-1\ge\frac{\omega(u)}{4K}+\frac12.\]
+So \(\abs{j-y}<N\).
+\end{proof}
+
+\subsection{All windows}\label{ss:all}
+\begin{proposition}\label{prop:fit}
+For all numbers \(L\in\N\), \(L\ge1\), \(0<\kappa\le1\) and \(\omega_0\ge8\) there is \(z_0=z_0(L,\kappa,\omega_0)\in\N\) with the following property. Let \(k\ge\omega_0^2\), let \(\Lambda\subset\{0,\dots,k\}\), and suppose that for every \(u\in(0,k)\) with \(\omega(u)\ge\omega_0\) the function \(\one_\Lambda\) is on \(J_\kappa(u)\cap\Z\) a sum of at most \(L\) functions \(\pm\one_D\) with cosets \(D\) in \(\Z\). For the middle window, \(u=k/2\), \(\omega(u)=\sqrt k\), let \(d\) be such a sum:
+\[d=\sum_{i\le t}\eps_i\one_{D_i},\quad t\le L,\qquad\one_\Lambda=d\ \text{ on }J_\kappa(k/2)\cap\Z.\]
+Then for every \(u\in(0,k)\) there are at most \(z_0\) integers \(j\in J_\kappa(u)\cap[0,k]\) with \(\one_\Lambda(j)\ne d(j)\).
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: sums of few unit fractions.} Let \(R_L\) be the set of all sums \(\sum_{i\le r}\eps_i/t_i\) with \(0\le r\le L\), \(\eps_i\in\{1,-1\}\) and natural numbers \(t_i\ge1\). This set is countable. It is compact, because it consists of all sums of \(L\) elements of the compact set \(\{0\}\cup\{\pm1/t:t\ge1\}\). So there are \(\xi\in(\frac14,\frac34)\) and \(\delta>0\) such that \(\abs{\xi-y}\ge\delta\) for all \(y\in R_L\). We choose a natural number
+\begin{equation}\label{eq:N}
+N>\max\bigl(4L,(L+1)/\delta\bigr).
+\end{equation}
+\(\xi\), \(\delta\) and \(N\) depend only on \(L\).
+
+\emph{Step 2: densities.} Let \(k\) and \(\Lambda\) be as in the proposition. For \(r\in\Z\) and a natural number \(Q\ge1\) let
+\[B(r,Q)=\{r+iQ:0\le i<N\},\qquad A(r,Q)=\tfrac1N\abs{B(r,Q)\cap\Lambda}.\]
+We say that a block \(B(r,Q)\) is \emph{good} if it is contained in \(J_\kappa(w)\) for some \(w\in(0,k)\) with \(\omega(w)\ge\omega_0\). Suppose that this is so, and that \(\one_\Lambda=\sum_{i\le t}\eps_i'\one_{D_i'}\) on \(J_\kappa(w)\cap\Z\), \(t\le L\), with cosets \(D_i'\) and signs \(\eps_i'\). Let \(\mathcal I\) be the set of all \(i\) for which \(D_i'\) is a residue class with \(D_i'\cap(r+Q\Z)\ne\emptyset\), and let \(q_i'\) be the modulus of \(D_i'\). Then
+\begin{equation}\label{eq:dens}
+\Babs{A(r,Q)-\sum_{i\in\mathcal I}\frac{\eps_i'}{t_i}}\le\frac LN,\qquad t_i=\frac{q_i'}{\gcd(q_i',Q)}.
+\end{equation}
+Indeed, for \(i\in\mathcal I\) the set \(\{h\in\Z:r+hQ\in D_i'\}\) is a residue class modulo \(t_i\), and the number of its elements in \(\{0,\dots,N-1\}\) differs from \(N/t_i\) by at most \(1\). If \(i\notin\mathcal I\), then \(D_i'\) contains at most one point of the block.
+
+Next we show:
+\begin{equation}\label{eq:walk}
+\begin{minipage}{0.84\textwidth}
+if \(r_1\equiv r_2\) mod \(Q\), and if all blocks \(B(r,Q)\) with \(r\equiv r_1\) mod \(Q\) and \(\min(r_1,r_2)\le r\le\max(r_1,r_2)\) are good, then \(A(r_1,Q)\) and \(A(r_2,Q)\) are both smaller than \(\xi\) or both larger than \(\xi\).
+\end{minipage}
+\end{equation}
+For all these \(r\) we have \(\abs{A(r,Q)-\xi}\ge\delta-L/N>1/N\) by \eqref{eq:dens}, because the sum in \eqref{eq:dens} belongs to \(R_L\). On the other hand \(\abs{A(r+Q,Q)-A(r,Q)}\le1/N\). So \(A(r,Q)-\xi\) and \(A(r+Q,Q)-\xi\) have the same sign.
+
+The same function on \(\Z\) can be a sum of different cosets, for example \(\one_{2\Z}=\one_{4\Z}+\one_{2+4\Z}\). So one cannot compare the sums for two windows coset by coset. In the next step we therefore collect the cosets into classes.
+
+\emph{Step 3: a sequence of counterexamples.} Suppose that the proposition is false for some \(L\), \(\kappa\), \(\omega_0\). Then for every \(n\in\N\) there are \(k_n\ge\omega_0^2\), \(\Lambda_n\) and \(d_n\) as in the proposition and a point \(u_n\in(0,k_n)\) such that \(\one_{\Lambda_n}(j)\ne d_n(j)\) for more than \(n\) integers \(j\in J_\kappa(u_n)\cap[0,k_n]\). \(J_\kappa(u_n)\) has the length \(2\kappa\omega(u_n)\), so \(\omega(u_n)\to\infty\). (Here \(\omega\) is the function which belongs to \(k_n\).) We omit finitely many \(n\) and assume \(\omega(u_n)\ge\omega_0\) for all \(n\). Then \(\one_{\Lambda_n}=d_n'\) on \(J_\kappa(u_n)\cap\Z\), where \(d_n'\) is a sum of at most \(L\) functions \(\pm\one_D\). We write
+\[d_n=\sum_{\alpha\in\mathcal A}\eps_\alpha\one_{D_\alpha},\qquad d_n'=\sum_{\alpha\in\mathcal A'}\eps_\alpha\one_{D_\alpha}\]
+with disjoint finite index sets \(\mathcal A\) and \(\mathcal A'\); the cosets \(D_\alpha=D_\alpha(n)\) depend on \(n\). We pass several times to a subsequence and may assume: \(\mathcal A\), \(\mathcal A'\) and the signs do not depend on \(n\); for every \(\alpha\) the coset \(D_\alpha(n)\) is a point for all \(n\), or a residue class for all \(n\). Let \(\mathcal A_0\) be the set of the \(\alpha\) of the second kind, and let \(q_\alpha=q_\alpha(n)\) be the modulus of \(D_\alpha(n)\). For \(\alpha,\beta\in\mathcal A_0\) let
+\[g_{\alpha\beta}=\frac{q_\alpha}{\gcd(q_\alpha,q_\beta)}.\]
+We may assume that every \(g_{\alpha\beta}\) does not depend on \(n\) or tends to \(\infty\), and that \(\omega(u_n)/q_\alpha\) converges in \([0,\infty]\) for every \(\alpha\in\mathcal A_0\).
+
+We write \(\alpha\lhd\beta\) if \(g_{\alpha\beta}\) does not depend on \(n\). This relation is reflexive. It is transitive: \(q_\alpha\) divides \(g_{\alpha\beta}q_\beta\), and \(q_\beta\) divides \(g_{\beta\gamma}q_\gamma\), so \(q_\alpha\) divides \(g_{\alpha\beta}g_{\beta\gamma}q_\gamma\), and hence \(g_{\alpha\gamma}\) divides \(g_{\alpha\beta}g_{\beta\gamma}\). So ``\(\alpha\lhd\beta\) and \(\beta\lhd\alpha\)'' is an equivalence relation on \(\mathcal A_0\), and \(\lhd\) defines a partial order for its classes. We call \(\alpha\) \emph{dense} if \(\omega(u_n)/q_\alpha\to\infty\). If \(\alpha\lhd\beta\) and \(\beta\) is dense, then \(\alpha\) is dense, because \(q_\alpha\le g_{\alpha\beta}q_\beta\). In particular, all members of a class are dense or none. For a class \(\fh\) let
+\[e_\fh=\sum_{\alpha\in\fh\cap\mathcal A'}\eps_\alpha\one_{D_\alpha}-\sum_{\alpha\in\fh\cap\mathcal A}\eps_\alpha\one_{D_\alpha}.\]
+This is a function on \(\Z\) which depends on \(n\). We may assume that for every class \(\fh\) it is identically \(0\) for all \(n\) or for no \(n\).
+
+On \(J_\kappa(u_n)\cap\Z\) we have \(\one_{\Lambda_n}-d_n=d_n'-d_n\), and this is the sum of the functions \(e_\fh\) over all classes and of at most \(2L\) functions \(\pm\one_{D_\alpha}\) for which \(D_\alpha\) is a point. If \(\alpha\in\mathcal A_0\) is not dense, then \(D_\alpha\) has at most \(2\kappa\omega(u_n)/q_\alpha+1\) points in \(J_\kappa(u_n)\), and this number is bounded for \(n\to\infty\). So if \(e_\fh=0\) for all dense classes \(\fh\), then the number of the integers \(j\in J_\kappa(u_n)\) with \(\one_{\Lambda_n}(j)\ne d_n(j)\) is bounded for \(n\to\infty\), and this contradicts the choice of \(u_n\). Hence there are dense classes \(\fh\) with \(e_\fh\ne0\) for all \(n\). Let \(\fh\) be minimal with respect to \(\lhd\) among them.
+
+\emph{Step 4: the common modulus.} We fix \(\beta\in\fh\), and let \(Q=Q_n\) be the least common multiple of all \(q_\alpha\) with \(\alpha\lhd\beta\). Since \(q_\alpha\) divides \(g_{\alpha\beta}q_\beta\), there is a number \(c\in\N\) that does not depend on \(n\) such that \(Q\) divides \(cq_\beta\). So \(\omega(u_n)/Q\to\infty\). For \(\alpha\in\mathcal A_0\) we have
+\begin{equation}\label{eq:mod}
+q_\alpha\mid Q\ \text{ if }\alpha\lhd\beta,\qquad\frac{q_\alpha}{\gcd(q_\alpha,Q)}\to\infty\ \text{ otherwise}.
+\end{equation}
+The second assertion is true because \(\gcd(q_\alpha,Q)\le\gcd(q_\alpha,cq_\beta)\le c\gcd(q_\alpha,q_\beta)\), and so the quotient is at least \(g_{\alpha\beta}/c\). If \(\alpha\lhd\beta\), then all members \(\alpha'\) of the class of \(\alpha\) are dense and satisfy \(\alpha'\lhd\beta\), and this class is \(\fh\) or a class \(\fh'\) with \(e_{\fh'}=0\), by the choice of \(\fh\). So
+\begin{equation}\label{eq:eh}
+\sum_{\alpha\in\mathcal A',\,\alpha\lhd\beta}\eps_\alpha\one_{D_\alpha}-\sum_{\alpha\in\mathcal A,\,\alpha\lhd\beta}\eps_\alpha\one_{D_\alpha}=e_\fh\ne0.
+\end{equation}
+By \eqref{eq:mod} both sums are constant on the residue classes modulo \(Q\). For every \(n\) we choose \(r=r_n\in\Z\) with \(e_\fh(r)\ne0\). Let \(a'\) and \(a\) be the values of the first and of the second sum at \(r\). They are integers, and \(a'\ne a\).
+
+\emph{Step 5: two densities.} From now on let \(n\) be so large that \(NQ\le\kappa\omega(u_n)/2\) and \(\omega(u_n)\ge2\omega_0\). (The number \(N\) does not depend on \(n\).) Let \(r_1\) be the smallest element of \(r+Q\Z\) with \(r_1\ge u_n\), and \(r_2\) the smallest one with \(r_2\ge k_n/2\). Then
+\[B(r_1,Q)\subset[u_n,u_n+NQ]\subset J_\kappa(u_n),\qquad B(r_2,Q)\subset[k_n/2,k_n/2+NQ]\subset J_\kappa(k_n/2),\]
+because \(\omega(u_n)\le\sqrt{k_n}=\omega(k_n/2)\). We apply \eqref{eq:dens} with \(w=u_n\) and the sum \(d_n'\), and with \(w=k_n/2\) and the sum \(d_n\). If \(\alpha\lhd\beta\), then \(q_\alpha/\gcd(q_\alpha,Q)=1\), and \(D_\alpha\) meets \(r+Q\Z\) if and only if \(r\in D_\alpha\). For all other \(\alpha\in\mathcal A_0\) the number \(q_\alpha/\gcd(q_\alpha,Q)\) tends to \(\infty\) by \eqref{eq:mod}. Therefore
+\[\abs{A(r_1,Q)-a'}\le\frac LN+o(1),\qquad\abs{A(r_2,Q)-a}\le\frac LN+o(1)\qquad(n\to\infty).\]
+Since \(L/N<\frac14\), for large \(n\) both left sides are smaller than \(\frac14\). The densities are in \([0,1]\), and \(a\ne a'\) are integers. So \(\{a,a'\}=\{0,1\}\). One of the numbers \(A(r_1,Q)\), \(A(r_2,Q)\) is smaller than \(\frac14\), the other one is larger than \(\frac34\), and \(\xi\) is between them.
+
+On the other hand we can apply \eqref{eq:walk}. Let \(r^*\equiv r\) mod \(Q\) be between \(r_1\) and \(r_2\). Then \(r^*\) is between \(u_n\) and \(k_n/2\), or in \([u_n,u_n+Q]\), or in \([k_n/2,k_n/2+Q]\). In the first case \(\omega(r^*)\ge\omega(u_n)\), because \(\omega\) increases on \([0,k_n/2]\) and decreases on \([k_n/2,k_n]\). In the other two cases \(r^*\in J_1(u_n)\) or \(r^*\in J_1(k_n/2)\), and Lemma~\ref{lem:smooth} with \(a=1\) gives \(\omega(r^*)\ge\omega(u_n)/2\). So in all cases \(\omega(r^*)\ge\omega(u_n)/2\ge\omega_0\) and \(NQ\le\kappa\omega(u_n)/2\le\kappa\omega(r^*)\). Hence \(B(r^*,Q)\subset[r^*,r^*+NQ]\subset J_\kappa(r^*)\), and this block is good. By \eqref{eq:walk} the numbers \(A(r_1,Q)\) and \(A(r_2,Q)\) are on the same side of \(\xi\). This is a contradiction.
+\end{proof}
+
+\subsection{End of the proof of part (a)}\label{ss:enda}
+Suppose that \(E_\Lambda\) is \(M\)-complemented in \(A(B_2)\). Then \(\norm{P_\Lambda}\le M\) by Lemma~\ref{lem:average}. Let \(K\), \(L\), \(\kappa\) and \(\omega_0\) be as in~\ref{ss:one}, let \(z_0=z_0(L,\kappa,\omega_0)\) be the number from Proposition~\ref{prop:fit}, and
+\[s=L,\qquad z=\max(8Kz_0,\,4\omega_0+1).\]
+These numbers depend only on \(M\). If \(\sqrt k<\omega_0\), then \(\omega(x)<\omega_0\) for all \(x\), so \(J_1(x)\) contains at most \(2\omega_0+1\) integers, and \eqref{eq:F} is true with \(t=0\).
+
+Let \(\sqrt k\ge\omega_0\). By Lemma~\ref{lem:one} the assumptions of Proposition~\ref{prop:fit} are satisfied. Let \(d=\sum_{i\le t}\eps_i\one_{D_i}\) be the function that belongs to the middle window. We show that \eqref{eq:F} is true with these cosets \(D_i\). Let \(x\in[0,k]\). If \(\omega(x)<2\omega_0\), then \(J_1(x)\) contains at most \(4\omega_0+1\) integers. Let \(\omega(x)\ge2\omega_0\). We divide \(J_1(x)\) into \(8K\) intervals of the same length \(\omega(x)/(4K)\). Let \(u\) be the centre of one of them. By Lemma~\ref{lem:smooth} with \(a=1\) we have \(J_1(x)\subset[0,k]\) and \(\omega(u)\ge\omega(x)/2\ge\omega_0\). So this interval is contained in \([u-\frac{\omega(x)}{8K},u+\frac{\omega(x)}{8K}]\subset J_\kappa(u)\). By Proposition~\ref{prop:fit} it contains at most \(z_0\) integers \(j\) with \(\one_\Lambda(j)\ne d(j)\). Together these are at most \(8Kz_0\) integers in \(J_1(x)\). \qed
+
+\begin{remark}\label{rem:explicit}
+The number \(z_0\) of Proposition~\ref{prop:fit} can be bounded explicitly by a finite version of the argument; see Section~4 of the report \file{AUDIT-MONOMIAL-SUBSPACES-1.md} in the folder named in Section~\ref{sec:prov}, where this is done for \(\kappa=1\) and \(\omega_0=16\), and Section~4.1 of the second report on this paper, which is named there, too, for all \(\kappa\) and \(\omega_0\). The numbers \(K\) and \(L\) come from the indirect proof in Section~\ref{sec:local}.
+\end{remark}
+
+\section{Sparse sets and residue classes}\label{sec:classes}
+
+\subsection{Sparse sets, and the converse in Theorem \ref{thm:F}}\label{ss:sparse}
+Let \(z\ge1\). A set \(S\subset\{0,\dots,k\}\) is called \emph{\(z\)-sparse} if every interval of length at most \(1\) contains at most \(z\) of the numbers \(\tau(j)\), \(j\in S\).
+
+\begin{lemma}\label{lem:sparse}
+\textup{(a)} If \(S\subset\{0,\dots,k\}\) has at most \(z\) points in every interval \(J_1(x)\), \(x\in[0,k]\), then \(S\) is \(\max(z,2)\)-sparse.
+
+\textup{(b)} There is an absolute constant \(C_3\ge1\) such that for every \(z\)-sparse set \(S\ne\emptyset\) and all complex numbers \(b_j\)
+\[\sum_{j\in S}\Phi(j,u)\le C_3z\quad(0<u<k),\qquad\max_{j\in S}\abs{b_j}\le\Bnorm{\sum_{j\in S}b_je_j}\le C_3z\max_{j\in S}\abs{b_j}.\]
+So \(\norm{P_S}\le C_3z\), and \(E_S\) is \(C_3z\)-isomorphic to \(\li{\abs S}\).
+\end{lemma}
+
+\begin{proof}
+(a) Let \(I\subset[0,T]\) be an interval of length at most \(1\) with the centre \(\tau(u)\). By \eqref{eq:tau} we have \(\omega\le\omega(u)+1\) on \(I\). So \(\abs{x-u}\le\frac12(\omega(u)+1)\) for all \(x\) with \(\tau(x)\in I\). If \(\omega(u)\ge1\), then all these \(x\) are in \(J_1(u)\). If \(\omega(u)<1\), then they form an interval of length less than \(2\), and this interval contains at most two integers.
+
+(b) By Lemma~\ref{lem:G}(a) \(\Phi(j,u)\le\exp(-(\tau(j)-\tau(u))^2/2)\), and for every \(i\in\Z\) there are at most \(z\) points \(j\in S\) with \(i\le\tau(j)-\tau(u)<i+1\). This gives the first assertion. The second one follows from it and from \eqref{eq:sup}. For \(f=\sum_jb_je_j\in H_k\) we get \(\norm{P_Sf}\le C_3z\max\abs{b_j}\le C_3z\norm f\).
+\end{proof}
+
+For \(S\subset\Z\) we write from now on \(P_S\) and \(E_S\) instead of \(P_{S\cap\{0,\dots,k\}}\) and \(E_{S\cap\{0,\dots,k\}}\). These projections commute, and \(P_{S_1}P_{S_2}=P_{S_1\cap S_2}\). For every coset \(D\) in \(\Z\)
+\begin{equation}\label{eq:PD}
+\norm{P_D}\le1.
+\end{equation}
+For a point this is \eqref{eq:sup}. For a residue class \(D=p+q\Z\) it follows from
+\[(P_Df)(z_1,z_2)=\frac1q\sum_{0\le l<q}e^{-2\pi ipl/q}f(e^{2\pi il/q}z_1,z_2)\qquad(f\in H_k).\]
+
+\begin{proof}[Proof of the last part of Theorem \textup{\ref{thm:F}}]
+Let \eqref{eq:F} be true for all \(x\in[0,k]\), and let \(d=\sum_{i\le t}\eps_i\one_{D_i}\), \(t\le s\). By Lemma~\ref{lem:sparse}(a) the set \(Z=\{j\in\{0,\dots,k\}:\one_\Lambda(j)\ne d(j)\}\) is \(\max(z,2)\)-sparse. For \(f=\sum_jb_je_j\in H_k\) we have
+\[P_\Lambda f=\sum_{i\le t}\eps_iP_{D_i}f+\sum_{j\in Z}(\one_\Lambda(j)-d(j))b_je_j,\]
+and \(\abs{\one_\Lambda-d}\le s+1\). So \(\norm{P_\Lambda}\le s+C_3(s+1)\max(z,2)\le Csz\) by \eqref{eq:PD} and Lemma~\ref{lem:sparse}(b). By Lemma~\ref{lem:average} \(E_\Lambda\) is \(Csz\)-complemented in \(A(B_2)\).
+\end{proof}
+
+\subsection{Residue classes}\label{ss:class}
+The next lemma contains Bourgain's theorem that \(H_k\) is \(C\)-isomorphic to \(\li{k+1}\); this is the case \(q=1\).
+
+\begin{lemma}\label{lem:class}
+There is an absolute constant \(C_4\) such that for all natural numbers \(k,q\ge1\) and every residue class \(D\) modulo \(q\) with \(D\cap\{0,\dots,k\}\ne\emptyset\) the space \(E_D\) is \(C_4\)-isomorphic to \(\li N\), \(N=\abs{D\cap\{0,\dots,k\}}\).
+\end{lemma}
+
+\begin{proof}
+Let \(p\) be the smallest element of \(D\cap\{0,\dots,k\}\). So \(D\cap\{0,\dots,k\}=\{p+q\nu:0\le\nu<N\}\). Let \(\tau_\nu=\tau(p+q\nu)\).
+
+\emph{Step 1: blocks.} We consider \(\omega\) as a function of \(\tau\in[0,T]\). An integer \(\iota\ge0\) is called \emph{good} if \([\iota,\iota+1]\subset[0,T]\) and \(\omega\ge16q\) on this interval. Since \(\omega\) is concave, the good numbers are consecutive integers \(\iota_1,\dots,\iota_2\), if there are any. For a good \(\iota\) let \(\omega_\iota\) be the minimum of \(\omega\) on \([\iota,\iota+1]\), and let \(\mathcal J_\iota\) be the set of all \(\nu\in\{0,\dots,N-1\}\) with \(\iota\le\tau_\nu<\iota+1\). The interval \(\{x:\iota\le\tau(x)<\iota+1\}\) has a length between \(\omega_\iota\) and \(\omega_\iota+2\) by \eqref{eq:tau}. So
+\begin{equation}\label{eq:J}
+\frac{\omega_\iota}q-1\le\abs{\mathcal J_\iota}\le\frac{\omega_\iota}q+3,\qquad\abs{\omega_\iota-\omega_{\iota+1}}\le2\ \text{ if }\iota\text{ and }\iota+1\text{ are good}.
+\end{equation}
+In particular \(\abs{\mathcal J_\iota}\ge15\). We divide \(\{0,\dots,N-1\}\) into the sets \(\mathcal J_\iota\) for all good \(\iota\) and into the one-point sets \(\{\nu\}\) for all other \(\nu\). These sets are called \emph{blocks}. We number them from the left to the right. The block with the number \(\varrho\), \(1\le\varrho\le R\), is \(\{c_\varrho,\dots,c_{\varrho+1}-1\}\), where \(0=c_1<c_2<\dots<c_{R+1}=N\). Let
+\[m_\varrho=c_{\varrho+1}-c_\varrho,\qquad\sigma_\varrho=c_\varrho-\tfrac12.\]
+The blocks \(\mathcal J_\iota\), \(\iota\) good, are called good blocks. The good blocks except the first and the last one of them are called \emph{inner} blocks, and all other blocks are called \emph{outer} blocks. We note:
+\begin{equation}\label{eq:outer}
+\begin{minipage}{0.84\textwidth}
+if there are good numbers, then \(\abs{\mathcal J_{\iota_1}}\le21\), \(\abs{\mathcal J_{\iota_2}}\le21\), and \(\omega\le18q\) on \([0,\iota_1]\) and on \([\iota_2+1,T]\); if there are no good numbers, then \(\omega\le18q\) on \([0,T]\).
+\end{minipage}
+\end{equation}
+Indeed, let there be good numbers. Then \(\iota_1\ge1\), because \(\omega\) vanishes at \(\tau=0\). Since \(\iota_1-1\) is not good, there is a point \(\tau^*\in[\iota_1-1,\iota_1]\) with \(\omega(\tau^*)<16q\). By \eqref{eq:tau} \(\omega\le16q+2\le18q\) on \([\tau^*,\iota_1]\). Since \(\omega\ge16q\) at the point \(\iota_1\), the concavity gives \(\omega<16q\) on \([0,\tau^*]\). So \(\omega_{\iota_1}\le18q\), and \(\abs{\mathcal J_{\iota_1}}\le21\) by \eqref{eq:J}. On the other side we have \(\iota_2+2\le T\); otherwise \(\omega<2\) at the point \(\iota_2+1\), because \(\omega\) vanishes at \(T\). So \(\iota_2+1\) is not good only because \(\omega<16q\) at some point of \([\iota_2+1,\iota_2+2]\), and the same argument applies. If there are no good numbers, then the set \(\{\omega\ge16q\}\) is empty or an interval of length less than \(2\), at whose ends \(\omega=16q\). So \(\omega\le16q+2\) everywhere.
+
+\emph{Step 2: a local cosine basis.} The following construction is well known (R.~Coifman and Y.~Meyer, H.~Malvar; see \cite{AWW}). Let \(2\le\varrho\le R\). If the blocks \(\varrho-1\) and \(\varrho\) are both good, let \(\eta_\varrho=\lfloor\min(m_{\varrho-1},m_\varrho)/2\rfloor\); otherwise let \(\eta_\varrho=0\). Let \(\eta_1=\eta_{R+1}=0\). So
+\begin{equation}\label{eq:eta}
+\eta_\varrho\le\tfrac12m_\varrho,\qquad\eta_{\varrho+1}\le\tfrac12m_\varrho,\qquad\eta_\varrho+\eta_{\varrho+1}\le m_\varrho=\sigma_{\varrho+1}-\sigma_\varrho\qquad(1\le\varrho\le R).
+\end{equation}
+Let \(r:\R\to[0,1]\) be a fixed non-decreasing function of class \(C^\infty\) with \(r(x)=0\) for \(x\le-1\), \(r(x)=1\) for \(x\ge1\), and \(r(x)^2+r(-x)^2=1\) for all \(x\). For \(x\in\Z+\frac12\) let \(r_\varrho(x)=r(x/\eta_\varrho)\) if \(\eta_\varrho\ge1\), and \(r_\varrho(x)=\one_{(0,\infty)}(x)\) if \(\eta_\varrho=0\). So \(r_\varrho(x)^2+r_\varrho(-x)^2=1\), \(r_\varrho(x)=1\) for \(x>\eta_\varrho\), and \(r_\varrho(x)=0\) for \(x<-\eta_\varrho\). For \(\nu\in\Z\), \(1\le\varrho\le R\) and \(0\le l<m_\varrho\) let
+\[b_\varrho(\nu)=r_\varrho(\nu-\sigma_\varrho)\,r_{\varrho+1}(\sigma_{\varrho+1}-\nu),\qquad c_{\varrho,l}(\nu)=\cos\frac{\pi(l+\frac12)(\nu-\sigma_\varrho)}{m_\varrho}.\]
+\(b_\varrho\) vanishes outside the set of all \(\nu\) with \(\sigma_\varrho-\eta_\varrho<\nu<\sigma_{\varrho+1}+\eta_{\varrho+1}\). By \eqref{eq:eta} this set is contained in \(\{0,\dots,N-1\}\), it has at most \(2m_\varrho\) elements, and it meets only the blocks \(\varrho-1\), \(\varrho\) and \(\varrho+1\). For \(\beta=(\beta_\nu)_{0\le\nu<N}\in\C^N\) let
+\begin{equation}\label{eq:X}
+X_{\varrho,l}(\beta)=\sum_\nu b_\varrho(\nu)c_{\varrho,l}(\nu)\beta_\nu\qquad(1\le\varrho\le R,\ 0\le l<m_\varrho).
+\end{equation}
+These are \(\sum_\varrho m_\varrho=N\) numbers. We show that the matrix with the entries \((2/m_\varrho)^{1/2}b_\varrho(\nu)c_{\varrho,l}(\nu)\), where \((\varrho,l)\) numbers the rows and \(\nu\) the columns, is orthogonal. Therefore
+\begin{equation}\label{eq:inv}
+\beta_\nu=\sum_{\varrho,l}\frac2{m_\varrho}X_{\varrho,l}(\beta)\,b_\varrho(\nu)c_{\varrho,l}(\nu)\qquad(0\le\nu<N),
+\end{equation}
+and \(\beta\mapsto(X_{\varrho,l}(\beta))\) is a bijective map of \(\C^N\) onto \(\C^N\).
+
+Since the matrix is a square matrix, it suffices to show that its columns are orthonormal, that is,
+\begin{equation}\label{eq:orth}
+\sum_\varrho b_\varrho(\nu)b_\varrho(\nu')\,\frac2{m_\varrho}\sum_{0\le l<m_\varrho}c_{\varrho,l}(\nu)c_{\varrho,l}(\nu')=[\nu=\nu']\qquad(0\le\nu,\nu'<N),
+\end{equation}
+where \([\,\cdot\,]\) is \(1\) if the assertion in the brackets is true and \(0\) otherwise. For \(m\ge1\) and \(w\in\Z\), \(\abs w<4m\), let \(\Sigma_m(w)=\frac1m\sum_{0\le l<m}\cos(\pi(l+\frac12)w/m)\). Then \(\Sigma_m(0)=1\), \(\Sigma_m(\pm2m)=-1\), and \(\Sigma_m(w)=0\) for all other \(w\), because then the sum over \(l\) is equal to \(\sin(\pi w)/(2\sin(\pi w/(2m)))=0\). Let \(b_\varrho(\nu)\ne0\) and \(b_\varrho(\nu')\ne0\), and let \(y=\nu-\sigma_\varrho\), \(y'=\nu'-\sigma_\varrho\). By \eqref{eq:eta} \(-\frac12m_\varrho<y,y'<\frac32m_\varrho\). So \(\abs{y-y'}<2m_\varrho\) and \(-m_\varrho<y+y'<3m_\varrho\), and
+\begin{align*}
+\frac2{m_\varrho}\sum_{0\le l<m_\varrho}c_{\varrho,l}(\nu)c_{\varrho,l}(\nu')&=\Sigma_{m_\varrho}(y-y')+\Sigma_{m_\varrho}(y+y')\\
+&=[\nu=\nu']+[\nu+\nu'=2\sigma_\varrho]-[\nu+\nu'=2\sigma_{\varrho+1}].
+\end{align*}
+So the left side of \eqref{eq:orth} is
+\begin{equation}\label{eq:three}
+[\nu=\nu']\sum_\varrho b_\varrho(\nu)^2+\sum_{\varrho=1}^R[\nu+\nu'=2\sigma_\varrho]\,b_\varrho(\nu)b_\varrho(\nu')-\sum_{\varrho=2}^{R+1}[\nu+\nu'=2\sigma_\varrho]\,b_{\varrho-1}(\nu)b_{\varrho-1}(\nu').
+\end{equation}
+The intervals \((\sigma_\varrho-\eta_\varrho,\sigma_\varrho+\eta_\varrho)\), \(2\le\varrho\le R\), are pairwise disjoint by \eqref{eq:eta}. If \(\nu=\sigma_\varrho+x\) belongs to one of them, then \(b_\varrho(\nu)=r_\varrho(x)\), \(b_{\varrho-1}(\nu)=r_\varrho(-x)\), and all other \(b_{\varrho'}(\nu)\) are \(0\). If \(\nu\) belongs to none of them, then \(b_\varrho(\nu)=1\) for the block \(\varrho\) that contains \(\nu\), and all other \(b_{\varrho'}(\nu)\) are \(0\). So \(\sum_\varrho b_\varrho(\nu)^2=1\) for all \(\nu\in\{0,\dots,N-1\}\). Now let \(\nu+\nu'=2\sigma_\varrho\), \(\nu=\sigma_\varrho+x\), \(\nu'=\sigma_\varrho-x\). The cases \(\varrho=1\) and \(\varrho=R+1\) are impossible, because \(2\sigma_1=-1\) and \(2\sigma_{R+1}=2N-1\). For \(2\le\varrho\le R\) each of the products \(b_\varrho(\nu)b_\varrho(\nu')\) and \(b_{\varrho-1}(\nu)b_{\varrho-1}(\nu')\) is \(0\) if \(\abs x>\eta_\varrho\), and it is \(r_\varrho(x)r_\varrho(-x)\) if \(\abs x<\eta_\varrho\). So the last two sums in \eqref{eq:three} cancel, and \eqref{eq:orth} is proved.
+
+\emph{Step 3: \(\norm f\) controls the numbers \(X_{\varrho,l}\).} For \(\beta\in\C^N\) let \(f=\sum_{0\le\nu<N}\beta_\nu e_{p+q\nu}\). These are all elements of \(E_D\). We show
+\begin{equation}\label{eq:lower}
+\abs{X_{\varrho,l}(\beta)}\le C\norm f\qquad\text{for all }\varrho,l.
+\end{equation}
+By \eqref{eq:sup} \(\abs{\beta_\nu}\le\norm f\). If \(\varrho\) is an outer block, then \(b_\varrho(\nu)\ne0\) for at most \(42\) numbers \(\nu\) by \eqref{eq:outer}, and \eqref{eq:lower} is clear. Let \(\varrho\) be an inner block, and let \(\mathcal J_\iota\) be this block. Then the blocks \(\varrho-1\) and \(\varrho+1\) are also good. By \eqref{eq:J} the numbers \(m_{\varrho-1}\), \(m_\varrho\), \(m_{\varrho+1}\) are at least \(\omega_\iota/q-3\). So \(\eta_\varrho\) and \(\eta_{\varrho+1}\) are at least \(\frac12(\omega_\iota/q-4)\ge\frac38\omega_\iota/q\), because \(\omega_\iota/q\ge16\). Therefore \(b_\varrho\) is the restriction to \(\Z\) of the function
+\[b_\varrho(x)=r\Bigl(\frac{x-\sigma_\varrho}{\eta_\varrho}\Bigr)r\Bigl(\frac{\sigma_{\varrho+1}-x}{\eta_{\varrho+1}}\Bigr)\quad(x\in\R),\qquad0\le b_\varrho\le1,\quad\abs{b_\varrho''}\le C\Bigl(\frac q{\omega_\iota}\Bigr)^2.\]
+Let \(u\) be the point with \(\tau(u)=\iota+\frac12\). Then \(\omega_\iota\le\omega(u)\le\omega_\iota+1\) by \eqref{eq:tau}, so \(\omega(u)\ge16\). We show
+\begin{equation}\label{eq:near}
+b_\varrho\Bigl(\frac{x-p}q\Bigr)\ne0\ \Longrightarrow\ \abs{x-u}\le2\omega(u).
+\end{equation}
+The points \(p+q\nu\), \(\nu\in\mathcal J_\iota\), and \(u\) are in an interval of length at most \(\omega_\iota+2\). The function \(b_\varrho\) vanishes at all points whose distance from \([c_\varrho,c_{\varrho+1}-1]\) is larger than \(\frac12+\max(\eta_\varrho,\eta_{\varrho+1})\le\frac12+\frac12m_\varrho\). By \eqref{eq:J} \(qm_\varrho\le\omega_\iota+3q\). So in \eqref{eq:near}
+\[\abs{x-u}\le(\omega_\iota+2)+\tfrac12q+\tfrac12(\omega_\iota+3q)=\tfrac32\omega_\iota+2+2q\le\tfrac74\omega_\iota<2\omega(u),\]
+because \(2\le2q\le\frac18\omega_\iota\). Hence the function \(\varphi(x)=c'b_\varrho((x-p)/q)\) with a suitable absolute constant \(c'\in(0,1]\) satisfies the assumptions of Lemma~\ref{lem:smooth} with this \(u\) and with \(a=2\). By Lemma~\ref{lem:window}(b)
+\[\Bnorm{\sum_\nu b_\varrho(\nu)\beta_\nu e^{i(p+q\nu)t}}_\infty\le C\norm f.\]
+So \(\babs{\sum_\nu b_\varrho(\nu)\beta_\nu e^{i\nu\theta}}\le C\norm f\) for all \(\theta\in\R\). Let \(\theta_l=\pi(l+\frac12)/m_\varrho\). Then
+\begin{equation}\label{eq:cosexp}
+c_{\varrho,l}(\nu)=\tfrac12\bigl(e^{-i\sigma_\varrho\theta_l}e^{i\nu\theta_l}+e^{i\sigma_\varrho\theta_l}e^{-i\nu\theta_l}\bigr).
+\end{equation}
+So \(X_{\varrho,l}(\beta)\) is the arithmetic mean of two numbers of this form with \(\theta=\pm\theta_l\), up to factors of modulus \(1\). This proves \eqref{eq:lower}.
+
+\emph{Step 4: the numbers \(X_{\varrho,l}\) control \(\norm f\).} We show \(\norm f\le C\max_{\varrho,l}\abs{X_{\varrho,l}(\beta)}\). Let \(\abs{X_{\varrho,l}(\beta)}\le1\) for all \(\varrho,l\). By \eqref{eq:inv} \(f=\sum_\varrho f^\varrho\) with
+\[f^\varrho=\sum_\nu\beta_\nu^\varrho e_{p+q\nu},\qquad\beta_\nu^\varrho=\frac2{m_\varrho}\sum_{0\le l<m_\varrho}X_{\varrho,l}(\beta)b_\varrho(\nu)c_{\varrho,l}(\nu),\qquad\abs{\beta_\nu^\varrho}\le2.\]
+Let \(0<v<k\). We show \(\sum_\varrho\norm{f_v^\varrho}_\infty\le C\), where \(f_v^\varrho\) belongs to \(f^\varrho\) as in~\ref{ss:size}. By \eqref{eq:sup} this gives \(\norm f\le C\).
+
+\emph{Outer blocks.} Let \(S\) be the set of all numbers \(p+q\nu\) such that \(b_\varrho(\nu)\ne0\) for some outer block \(\varrho\). If an outer block \(\varrho\) has only one point, only this point occurs, because then \(\eta_\varrho=\eta_{\varrho+1}=0\). The set of the points \(p+q\nu\) with \(\tau_\nu\notin[\iota_1,\iota_2+1)\) (of all points \(p+q\nu\), if there are no good numbers) is \(38\)-sparse. Indeed, an interval of length at most \(1\) without \([\iota_1,\iota_2+1)\) consists of at most two intervals, of which at most one is not empty (we do not need the last remark). By \eqref{eq:outer} and \eqref{eq:tau} the points \(x\) for which \(\tau(x)\) is in one of them form an interval of length at most \(18q\), and this interval contains at most \(19\) points of \(D\). For the first and the last good block together at most \(84\) points occur. So \(S\) is \(122\)-sparse. For every \(\nu\) there are at most two \(\varrho\) with \(b_\varrho(\nu)\ne0\). So by Lemma~\ref{lem:sparse}(b)
+\[\sum_{\varrho\text{ outer}}\norm{f_v^\varrho}_\infty\le4\sum_{j\in S}\Phi(j,v)\le C.\]
+
+\emph{Inner blocks.} Let \(\varrho\) be an inner block, and let \(\mathcal J_\iota\), \(u\), \(\varphi\) and \(c'\) be as in Step~3. Let \(\psi(x)=b_\varrho(x)\Phi(p+qx,v)\) if \(p+qx\in J_2(u)\), and \(\psi(x)=0\) otherwise. This is the value of the function \(\psi_2/c'\) of Lemma~\ref{lem:smooth} at the point \(p+qx\). By \eqref{eq:J} \(m_\varrho\le\frac{19}{16}\omega_\iota/q\le\frac{19}{16}\omega(u)/q\). So
+\[\abs\psi\le C\mathcal E_\varrho,\quad\abs{\psi''}\le C\mathcal E_\varrho\Bigl(\frac q{\omega(u)}\Bigr)^2\le C\mathcal E_\varrho m_\varrho^{-2},\qquad\mathcal E_\varrho=\exp\bigl(-(\iota+\tfrac12-\tau(v))^2/4\bigr),\]
+and \(\psi\) vanishes outside an interval of length \(2m_\varrho\). By Lemma~\ref{lem:mult} with \(A=m_\varrho\), applied to \(\psi/\mathcal E_\varrho\), the function \(\mathcal K(\theta)=\sum_\nu\psi(\nu)e^{i\nu\theta}\) satisfies \(\abs{\mathcal K(\theta)}\le C\mathcal E_\varrho m_\varrho(1+m_\varrho^2\abs\theta^2)^{-1}\), where \(\abs\theta\) is the distance of \(\theta\) from \(2\pi\Z\). By \eqref{eq:cosexp}
+\begin{align*}
+\abs{f_v^\varrho(t)}&=\Babs{\frac2{m_\varrho}\sum_{0\le l<m_\varrho}X_{\varrho,l}(\beta)\sum_\nu\psi(\nu)c_{\varrho,l}(\nu)e^{i\nu qt}}\\
+&\le\frac1{m_\varrho}\sum_{0\le l<m_\varrho}\bigl(\abs{\mathcal K(qt+\theta_l)}+\abs{\mathcal K(qt-\theta_l)}\bigr).
+\end{align*}
+The \(2m_\varrho\) points \(\pm\theta_l\) have modulo \(2\pi\) distances at least \(\pi/m_\varrho\) from each other. So the last expression is at most \(C\mathcal E_\varrho\). Different inner blocks have different numbers \(\iota\). So the sum of the numbers \(\mathcal E_\varrho\) over all inner blocks is at most \(C\). This proves the claim.
+
+By Steps 2 to 4 the linear map \(f\mapsto(X_{\varrho,l}(\beta))_{\varrho,l}\) is a \(C\)-isomorphism of \(E_D\) onto \(\li N\).
+\end{proof}
+
+\section{Proof of Theorem \ref{thm:F}(b)}\label{sec:Fb}
+
+The notation \(P_S\), \(E_S\) for \(S\subset\Z\) is as in~\ref{ss:sparse}. The constants \(C_3\) and \(C_4\) are those of Lemma~\ref{lem:sparse} and Lemma~\ref{lem:class}.
+
+\begin{lemma}\label{lem:main}
+For all integers \(l\ge0\) and \(z\ge1\) there is \(\lambda(l,z)<\infty\) with the following property. Let \(k\ge1\), let \(D\) be a coset in \(\Z\), let each of \(D_1,\dots,D_l\) be a coset in \(\Z\) or empty, let \(Z\subset\{0,\dots,k\}\) be \(z\)-sparse, and suppose that
+\[A=\{0,\dots,k\}\cap D\setminus(D_1\cup\dots\cup D_l\cup Z)\]
+is not empty. Then \(\norm{P_A}\le2^l(1+C_3z)\), and \(E_A\) is \(\lambda(l,z)\)-isomorphic to \(\li{\abs A}\).
+\end{lemma}
+
+\begin{proof}
+We have \(P_A=P_D(1-P_{D_1})\cdots(1-P_{D_l})(1-P_Z)\). So the estimate for \(\norm{P_A}\) follows from \eqref{eq:PD} and Lemma~\ref{lem:sparse}(b). We prove the second assertion by induction on \(l\). Let \(l\ge0\), and suppose, if \(l\ge1\), that it is true for \(l-1\) and all \(z\).
+
+If \(D\) has only one point, then \(\dim E_A=1\), and the assertion is trivial. Let \(D\) be a residue class modulo \(q\). We replace \(D_i\) by \(D_i\cap D\). Then every \(D_i\) is empty, or a point, or a residue class whose modulus is a multiple of \(q\). If one of the sets \(D_i\) is empty, we can omit it, and if it is a point, we can add this point to \(Z\) (if it is in \(\{0,\dots,k\}\)), and then \(Z\) is \((z+1)\)-sparse. In both cases the assertion follows from the induction hypothesis. So let \(D_i\) be a residue class modulo \(q_iq\), \(q_i\ge1\), for \(i=1,\dots,l\).
+
+\emph{Step 1: large moduli.} Let \(\fq\ge2\) and \(b\ge2\) be natural numbers which depend only on \(l\) and \(z\); they will be chosen in a moment. We suppose \(q_i\ge\fq\) for \(i=1,\dots,l\).
+
+If \(\sqrt k<bq\), then \(D\cap\{0,\dots,k\}\) is \(b\)-sparse. Indeed, let \(I\) be an interval of length at most \(1\). By \eqref{eq:tau} the points \(x\) with \(\tau(x)\in I\) form an interval of length at most \(\sqrt k<bq\), and this interval contains at most \(b\) points of \(D\). So \(A\) is \(b\)-sparse, and Lemma~\ref{lem:sparse}(b) gives the assertion with the constant \(C_3b\).
+
+Let \(\sqrt k\ge bq\), and let \(N=\abs{D\cap\{0,\dots,k\}}\). From \(k\ge b^2q^2\ge2q\) we get
+\begin{equation}\label{eq:NN}
+N\ge\frac kq-1\ge\frac k{2q}\ge\frac{b\sqrt k}2.
+\end{equation}
+The interval \([0,T]\), \(T=\frac\pi2\sqrt k\), is covered by at most \(T+1\le3\sqrt k\) intervals of length \(1\). So by \eqref{eq:NN} \(\abs Z\le3z\sqrt k\le(6z/b)N\). The set \(D_i\cap\{0,\dots,k\}\) contains every \(q_i\)-th element of \(D\cap\{0,\dots,k\}\), beginning with one of them, or it is empty. So by \eqref{eq:NN}
+\[\babs{D_i\cap\{0,\dots,k\}}\le\frac N\fq+1\le\Bigl(\frac1\fq+\frac2b\Bigr)N.\]
+Let \(B=D\cap\{0,\dots,k\}\setminus A\). Then
+\begin{equation}\label{eq:B}
+\abs B\le\Bigl(\frac{6z}b+l\Bigl(\frac1\fq+\frac2b\Bigr)\Bigr)N,
+\end{equation}
+and \(B\) is the disjoint union of \(D\cap Z\) and of the sets
+\[B_i=\{0,\dots,k\}\cap D_i\setminus(D_1\cup\dots\cup D_{i-1}\cup Z),\qquad i=1,\dots,l.\]
+The set \(D\cap Z\) is \(z\)-sparse. So \(\norm{P_{D\cap Z}}\le C_3z\), and if \(D\cap Z\ne\emptyset\), then \(E_{D\cap Z}\) is \(C_3z\)-isomorphic to \(\li{\abs{D\cap Z}}\), by Lemma~\ref{lem:sparse}(b). By the first part of the proof \(\norm{P_{B_i}}\le2^l(1+C_3z)\), and by the induction hypothesis \(E_{B_i}\) is \(\lambda(l-1,z)\)-isomorphic to \(\li{\abs{B_i}}\), if \(B_i\ne\emptyset\). So by Lemma~\ref{lem:elem}(b), if \(B\ne\emptyset\), then \(E_B\) is \(c_1\)-isomorphic to \(\li{\abs B}\), where \(c_1\) depends only on \(l\) and \(z\), and not on \(\fq\) and \(b\). Let
+\[\lambda=\max\bigl(c_1,\,C_4,\,1+2^l(1+C_3z)\bigr),\]
+and let \(\delta(\lambda)\) be the number from Lemma~\ref{lem:cancel}. Now we choose \(\fq\) and \(b\), depending only on \(l\) and \(z\), so large that the factor of \(N\) in \eqref{eq:B} is at most \(\delta(\lambda)\). By Lemma~\ref{lem:class} the space \(X=E_D\) is \(C_4\)-isomorphic to \(\li N\). If \(B=\emptyset\), then \(E_A=X\), and the assertion is proved. Let \(B\ne\emptyset\). The restriction of \(P_B=P_D-P_A\) to \(X\) is a projection of \(X\) onto \(E_B\) with the kernel \(E_A\), and its norm is at most \(1+2^l(1+C_3z)\). So by Lemma~\ref{lem:cancel} \(E_A\) is \(\lambda'(\lambda)\)-isomorphic to \(\li{N-\abs B}=\li{\abs A}\).
+
+\emph{Step 2: the general case.} Let \(\fq\) be the number chosen in Step~1. There is a natural number \(Q\le\fq^l\) such that for every \(i\) the number \(q_i/\gcd(q_i,Q)\) is \(1\) or at least \(\fq\). [We begin with \(Q=1\). If there is an \(i\) with \(2\le q_i/\gcd(q_i,Q)<\fq\), we replace \(Q\) by the least common multiple of \(Q\) and \(q_i\). This multiplies \(Q\) by \(q_i/\gcd(q_i,Q)<\fq\), and it happens at most once for every \(i\).] \(D\) is the disjoint union of \(Q\) residue classes \(D^1,\dots,D^Q\) modulo \(Qq\). For every \(i\) and \(h\) the set \(D_i\cap D^h\) is empty or a residue class whose modulus is the least common multiple of \(q_iq\) and \(Qq\), and this number is \(Qq\cdot q_i/\gcd(q_i,Q)\). Let \(A^h=A\cap D^h\ne\emptyset\). Then
+\[A^h=\{0,\dots,k\}\cap D^h\setminus\Bigl(\bigcup_i(D_i\cap D^h)\cup Z\Bigr).\]
+If \(q_i/\gcd(q_i,Q)=1\), then \(D_i\cap D^h\) is empty or equal to \(D^h\), and the second case is impossible. So \(A^h\) satisfies the assumptions of Step~1, with \(D^h\) and \(Qq\) in place of \(D\) and \(q\), or one of the sets \(D_i\cap D^h\) is empty and the induction hypothesis applies. Hence \(E_{A^h}\) is isomorphic to \(\li{\abs{A^h}}\) with a constant that depends only on \(l\) and \(z\). Since \(\norm{P_{A^h}}\le2^l(1+C_3z)\), and since there are at most \(\fq^l\) sets \(A^h\), the assertion follows from Lemma~\ref{lem:elem}(b).
+\end{proof}
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:F}(b)}]
+Let \(E_\Lambda\) be \(M\)-complemented in \(A(B_2)\), let \(D_1,\dots,D_t\), \(t\le s\), \(\eps_i\) and \(z\) be as in part (a), let \(d=\sum_{i\le t}\eps_i\one_{D_i}\), and \(Z=\{j\in\{0,\dots,k\}:\one_\Lambda(j)\ne d(j)\}\). By \eqref{eq:F} and Lemma~\ref{lem:sparse}(a) \(Z\) is \(\max(z,2)\)-sparse. For \(I\subset\{1,\dots,t\}\) let \(A_I\) be the set of all \(j\in\{0,\dots,k\}\setminus Z\) that belong to \(D_i\) for \(i\in I\) and do not belong to \(D_i\) for \(i\notin I\). On \(A_I\) we have \(\one_\Lambda=d=\sum_{i\in I}\eps_i\). So \(\Lambda\) is the disjoint union of \(\Lambda\cap Z\) and of the sets \(A_I\) for which this number is \(1\), and for these sets \(I\ne\emptyset\). If \(A_I\ne\emptyset\) and \(I\ne\emptyset\), then \(D_I=\bigcap_{i\in I}D_i\) is a coset in \(\Z\), and
+\[A_I=\{0,\dots,k\}\cap D_I\setminus\Bigl(\bigcup_{i\notin I}D_i\cup Z\Bigr).\]
+By Lemma~\ref{lem:main} the space \(E_{A_I}\) is isomorphic to \(\li{\abs{A_I}}\) with a constant that depends only on \(s\) and \(z\), and \(\norm{P_{A_I}}\) is bounded by such a constant. By Lemma~\ref{lem:sparse}(b) the same is true for \(\Lambda\cap Z\), if this set is not empty. There are at most \(2^s+1\) sets. So by Lemma~\ref{lem:elem}(b) \(E_\Lambda\) is isomorphic to \(\li n\) with a constant that depends only on \(s\) and \(z\), that is, only on \(M\).
+\end{proof}
+
+\section{What was known, and credits}\label{sec:known}
+
+\emph{The \(P_\lambda\) problem.} See \cite[Problem~7]{LP} and \cite[Section~7.2.2, Problem~23]{LS}; in the second place the known partial results are listed, among them the one of C.~Sch\"utt on spaces with a symmetric norm. The result of \cite{Zi81}, with a correction in \cite{Zi84}, is quoted here from \cite[Section~2]{Zi}. For real scalars and \(M<22/21\) a recent preprint of B.~Deregowska and B.~Lewandowska gives the explicit bound \(d(E,\li n)\le M/(22-21M)\) for the spaces \(E\) in~\ref{ss:plambda} \cite[Theorem~1.1]{DL}. For the spaces \(E\subset C(G)\) of Theorem~\ref{thm:G} theorems on idempotent measures of small norm give more: the set \(\Lambda\) of the characters in \(E\) (in \(E+iE\) for real scalars) is a coset if \(M<(1+\sqrt2)/2\), by S.~Saeki \cite{Sae}, see \cite[Theorem~1.1(i)]{MP}, and it is a coset or a union of two cosets of one subgroup if \(M<4/3\), by J.~Mudge and H.~L.~Pham \cite[Theorem~3.4]{MP}. So in the first case \(E\) is isometric to \(\li n\), by \eqref{eq:coset} and Lemma~\ref{lem:real}(b), and in the second case it is \(2\)-isomorphic to \(\li n\) for complex scalars and \(3\)-isomorphic for real scalars, by Lemmas \ref{lem:elem}(b) and~\ref{lem:real}.
+
+\emph{Problem~2.15.} We have read the end of Section~2 of \cite{Zi} in the preprint on the author's home page. An earlier reader compared this passage with a copy of 10~December 2015 in the Internet Archive and found no difference. There the general problem is Problem~2.13, and the translation invariant case is Problem~2.15. That the number \(\lambda(M)\) exists is a consequence of two known theorems: the quantitative idempotent theorem \cite{GS}, which is younger than the question, and the cancellation theorem \cite[Corollary~5]{JS}. We have found no place in the literature where this is stated, and we have found no earlier answer to Problem~2.15 in the sources that we could read. We looked for one in arXiv, zbMATH Open and Crossref, and among the titles of the papers that cite \cite{Zi}, \cite{GS} or \cite{Bo82} according to OpenAlex. This is no proof that there is none. Two other papers of M.~Zippin on translation invariant projections, \cite{Zi00} and \cite{Zi04}, were not accessible to us. According to their reviews in zbMATH they treat projections of almost minimal norm, and the reviews do not mention an answer.
+
+\emph{Idempotents.} The averaging of a projection is due to W.~Rudin \cite{Ru}. Without constants the description of the complemented translation invariant subspaces is known: a closed translation invariant subspace of \(L^1(G)\) or \(C(G)\), \(G\) compact, is complemented if and only if the set of its characters belongs to the coset ring of the dual group. This follows from the averaging and from P.~J.~Cohen's idempotent theorem; see \cite[Section~2, Theorem~2]{Ki}, and Section~4 there for a theorem of H.~P.~Rosenthal on groups that are not compact. Theorem~\ref{thm:GS} is due to B.~Green and T.~Sanders \cite{GS}, and the qualitative theorem which is used in Section~\ref{sec:local} is due to P.~J.~Cohen \cite{Co}. The bound for the number of the cosets was improved later by T.~Sanders \cite{Sa} and, in a preprint, by G.~Carenini \cite{Ca}. Such theorems concern the whole dual group. In Section~\ref{sec:Fa} the information is given only on an interval, and therefore we need Theorem~\ref{thm:local}. What was known about measures whose transform is integer-valued only on a part of the group, for example on the positive elements of an ordered group or on \(\N^d\), is described in Section~14 of the second text named in Section~\ref{sec:prov}.
+
+\emph{Cancellation.} Corollary~5 of W.~B.~Johnson and G.~Schechtman \cite{JS} says: if \(\ell_p^n=X\oplus Y\), where the projection onto \(X\) along \(Y\) has norm at most \(c\), \(Y\) is \(c\)-isomorphic to \(\ell_p^m\) and \(m\le\delta(p,c)n\), then \(X\) is isomorphic to \(\ell_p^{n-m}\) with a constant that depends only on \(p\) and \(c\). Their proofs are written for real scalars, and they say that ``with the obvious changes they work also in the complex case''. Lemma~\ref{lem:cancel} is the case \(p=\infty\). Its proof is not new in its main parts. The algebraic part (Steps~2 and~3) is a version of \cite[Proposition~4]{JS}, which the authors credit to J.~Bourgain and L.~Tzafriri \cite[Theorem~1]{BT}. In \cite{JS} the \(m\) coordinates are found by means of a theorem of Bourgain and Tzafriri on submatrices, and here by an extreme point; this is the well known method of ``floating variables'', see \cite[Section~1]{Ba}. For \(1<p<\infty\) Johnson and Schechtman note that another result of this kind (their Corollary~1) settles a translation invariant case: the span in \(L_p[0,2\pi]\) of the functions \(e^{ijt}\), \(j\in\{0,\dots,n\}\setminus S\), where \(S\) is a \(\Lambda(p^*)\)-set, \(p^*=\max(p,p')\).
+
+\emph{Homogeneous polynomials on the ball.} J.~Ryll and P.~Wojtaszczyk \cite[Proposition~1.1]{RW} proved that the orthogonal projection of \(C(\partial B_m)\) onto the homogeneous polynomials of degree \(k\) has norm less than \(2^{m-1}\), and they studied the distance of \(H_k\) from \(\li{k+1}\). J.~Bourgain \cite{Bo89} proved that this distance is bounded. According to his introduction the spaces \(H_k\) had been natural candidates for a counterexample to the \(P_\lambda\) problem, and they are members of a larger class of \(P_\lambda\)-spaces, which are defined by other windows and which all turn out to be \(\ell_\infty\)-spaces. In Section~2 of \cite{Bo89} he describes the norm of \(H_k\) by the same windows as here, up to constant factors in their length. Subsets \(\Lambda\) of \(\{0,\dots,k\}\) do not occur there. The description of the norm of \(H_k\) by a weight was, as he says, pointed out in \cite{RW} and used in \cite{Bo85}. An explicit unconditional basis of a kind similar to that in Lemma~\ref{lem:class} was found for the Bargmann--Fock spaces with the exponents \(1\le p<\infty\), and in a weak form for \(p=\infty\), by K.~Gröchenig and D.~Walnut \cite{GW}. Local cosine bases are due to R.~Coifman and Y.~Meyer and to H.~Malvar; see \cite{AWW}. For the norm of the orthogonal projection of \(C(\partial B_m)\) onto the span of a finite set of monomials there is an exact integral formula \cite[Proposition~3.1.1]{DGMMM}, but no description of the sets for which this norm is bounded.
+
+\emph{Idempotent multipliers of \(H^1(\T)\).} The description in Theorem~\ref{thm:F}(a) has the same form as a theorem of I.~Klemes \cite{Kl}, which was conjectured by A.~Pe{\l}czy\'nski: the supports of the idempotent multipliers of \(H^1(\T)\) are the finite Boolean combinations of arithmetic progressions, lacunary sets and finite sets. In other words, up to a set with a bounded number of points in every window \([y,2y)\), \(y\ge1\), they are finite unions of arithmetic progressions.
+
+\section{Provenance}\label{sec:prov}
+
+The proofs in this paper were generated using Grok Bot using Grok Build. The author of the texts and all readers and auditors mentioned below were AI agents. \emph{There is no independent second proof of the theorems, the paper has not been refereed by a journal, and no human has checked the proofs.}
+
+\emph{The texts.} Bourgain's programme (Section~\ref{ss:programme}) is listed as Problem P031 in the repository \file{github.com/paatai/bourgain-problems}. The theorems of this paper and the first version of their proofs are in the third text on this problem. It is public in the folder \file{source/hunt-2026-12-29/targets/p031/} of the repository, together with the reports of its audits:
+\begin{itemize}[nosep]
+\item \file{NOTE-MONOMIAL-AND-TRANSLATION-INVARIANT-SUBSPACES.md},
+\item \file{AUDIT-MONOMIAL-SUBSPACES-1.md} and \file{AUDIT-MONOMIAL-SUBSPACES-2.md}.
+\end{itemize}
+It uses some results of the second text on this problem, which is in the same folder, \file{NOTE-INTEGER-VALUED-TRANSFORMS-ON-CONVEX-SETS.md} (in three files; the names of the second and the third one end with \texttt{-2} and \texttt{-3}): a theorem on integer-valued transforms on intervals, two lemmas on cancellation and an estimate for multipliers.
+
+\emph{The audits of these texts.} Two agents who had no part in writing the third text audited it with the aim of finding errors, each of them a part. One of them read the description of the complemented spaces \(E_\Lambda\) (here Sections \ref{sec:sphere} and \ref{sec:Fa}), with the verdict ``valid with minor fixes''. The other one read the parts on sparse sets, residue classes, Theorem~\ref{thm:F}(b) and Theorem~\ref{thm:G} (here Sections \ref{sec:complex}, \ref{sec:real}, \ref{sec:classes} and \ref{sec:Fb}), with the verdict ``valid''. Neither of them found an error or a gap in a proof. Before that, two other agents had read an earlier version, and another one had compared it with the literature; their findings were carried out, and their reports are not published. The second text was audited in the same way by four agents, each of them a part, with the verdicts ``valid'' (three parts) and ``valid with minor fixes'' (one part). No auditor found an error in a proof.
+
+\emph{What is different in this paper.} The proofs were arranged anew for this paper, and the following parts are not covered by the audits just mentioned.
+\begin{enumerate}[nosep]
+\item Lemma~\ref{lem:cancel} replaces the two lemmas on cancellation. Its proof is a simpler version of the proof of one of them. The inductions in Propositions \ref{prop:G} and \ref{prop:Greal} and in Lemma~\ref{lem:main} are not in the third text, which works with signed sums of commuting projections. They follow Section~3 of the second report: it contains an elementary proof of Proposition~\ref{prop:G} by the same induction and with the same projections \(p\) and \(q\), where only the \(m\) coordinates are chosen in another way, and short sketches of the two other inductions.
+\item Theorem~\ref{thm:local} replaces the theorem on integer-valued transforms on intervals. It is weaker, because it loses the factor \(K\) in the length of the interval, but it is sufficient here, and its proof is much shorter. It is an adaptation of a part of the proof in the second text.
+\item Proposition~\ref{prop:fit} is proved with sequences; in the third text there is an ultraproduct. The number \(\xi\) in a gap of the set \(R_L\), the relation \(\lhd\) with a minimal class, the common modulus \(Q\) and the comparison of the two densities are as in Section~4 of the first report.
+\item Lemma~\ref{lem:mult} has a written proof, and the orthogonality in the proof of Lemma~\ref{lem:class} is proved in the way of the second report.
+\end{enumerate}
+
+\emph{The audit of this paper.} Two of the four auditors of the second text, who had no part in writing the texts and this paper, audited the first version of this paper with the aim of finding errors. One of them had audited the part of the second text from which the proof of Theorem~\ref{thm:local} is adapted. Neither of them had audited the third text. The first one checked the abstract, Section~\ref{ss:plambda}, Sections \ref{sec:cancel}, \ref{sec:complex}, \ref{sec:real} and~\ref{sec:local} and the literature on Theorem~\ref{thm:G} line by line, and read the rest. The second one checked Sections \ref{ss:monomials} to~\ref{ss:programme}, Lemma~\ref{lem:cancel}, Sections \ref{sec:sphere} to~\ref{sec:Fb}, this section and the last two paragraphs of Section~\ref{sec:known} line by line, and read the rest. So the four parts in the list above are covered, and Lemma~\ref{lem:cancel} and Theorem~\ref{thm:local} were checked by both. Both verdicts are ``valid with minor fixes''. No error and no gap was found in a proof. The fixes concern credits, this section and the wording of a few sentences. They are carried out, and they were not audited again. The reports are in the same folder:
+\begin{itemize}[nosep]
+\item \file{AUDIT-PAPER-TRANSLATION-INVARIANT-SUBSPACES-1.md},
+\item \file{AUDIT-PAPER-TRANSLATION-INVARIANT-SUBSPACES-2.md}.
+\end{itemize}
+They refer to the version before the corrections. They contain second derivations of single steps, which are not used here. In the first report these steps are Lemma~\ref{lem:cancel}, the case of large indices in Proposition~\ref{prop:G}, and Lemmas \ref{lem:sub} and~\ref{lem:repr}. In the second report they are Proposition~\ref{prop:fit} (without sequences, with a formula for \(z_0\)), Lemma~\ref{lem:cancel} and Lemma~\ref{lem:window}(a).
+
+\begin{thebibliography}{DGMMM}\small\setlength{\itemsep}{2pt}
+\bibitem[AWW]{AWW} P.~Auscher, G.~Weiss, M.~V.~Wickerhauser, \emph{Local sine and cosine bases of Coifman and Meyer and the construction of smooth wavelets}, in: C.~K.~Chui (ed.), Wavelets: A Tutorial in Theory and Applications, Academic Press, 1992, 237--256. DOI 10.1016/B978-0-12-174590-5.50014-9. (Not read by us.)
+\bibitem[Ba]{Ba} I.~B\'ar\'any, \emph{On the power of linear dependencies}, in: Building Bridges, Bolyai Society Mathematical Studies 19, Springer, 2008, 31--45. DOI 10.1007/978-3-540-85221-6\_1. (Read in the version on the author's home page.)
+\bibitem[Bo82]{Bo82} J.~Bourgain, \emph{A remark on finite-dimensional \(P_\lambda\)-spaces}, Studia Math. 72 (1982), 285--289. DOI 10.4064/sm-72-3-285-289.
+\bibitem[Bo83]{Bo83} J.~Bourgain, \emph{New Banach space properties of certain spaces of analytic functions}, Proc. Int. Congr. Math. Warszawa 1983, vol.~2, 945--951.
+\bibitem[Bo84]{Bo84} J.~Bourgain, \emph{New Banach space properties of the disc algebra and \(H^\infty\)}, Acta Math. 152 (1984), 1--48. DOI 10.1007/BF02392189.
+\bibitem[Bo85]{Bo85} J.~Bourgain, \emph{Applications of the spaces of homogeneous polynomials to some problems on the ball algebra}, Proc. Amer. Math. Soc. 93 (1985), 277--283. DOI 10.1090/S0002-9939-1985-0770536-4.
+\bibitem[Bo89]{Bo89} J.~Bourgain, \emph{Homogeneous polynomials on the ball and polynomial bases}, Israel J. Math. 68 (1989), 327--347. DOI 10.1007/BF02764988. (Read in the preprint IHES/M/89/40.)
+\bibitem[BT]{BT} J.~Bourgain, L.~Tzafriri, \emph{Complements of subspaces of \(\ell_p^n\), \(p\ge1\), which are uniquely determined}, in: Geometrical Aspects of Functional Analysis (Israel Seminar 1985--86), Lecture Notes in Math. 1267, Springer, 1987, 39--52. DOI 10.1007/BFb0078135. (Not accessible to us; quoted from \cite{JS}.)
+\bibitem[Ca]{Ca} G.~Carenini, \emph{Blocky matrices and group idempotents}, arXiv:2609.27951v1 (2026).
+\bibitem[Co]{Co} P.~J.~Cohen, \emph{On a conjecture of Littlewood and idempotent measures}, Amer. J. Math. 82 (1960), 191--212. DOI 10.2307/2372731. (Not read by us; quoted from \cite{GS}.)
+\bibitem[DGMMM]{DGMMM} A.~Defant, D.~Galicer, M.~Mansilla, M.~Masty{\l}o, S.~Muro, \emph{Projection constants for spaces of multivariate polynomials}, arXiv:2208.06467v1 (2022).
+\bibitem[DL]{DL} B.~Deregowska, B.~Lewandowska, \emph{Linear stability in the finite-dimensional \(P_\lambda\) problem near \(\lambda=1\)}, arXiv:2612.13590v1 (2026).
+\bibitem[GS]{GS} B.~Green, T.~Sanders, \emph{A quantitative version of the idempotent theorem in harmonic analysis}, Ann. of Math. 168 (2008), 1025--1054. DOI 10.4007/annals.2008.168.1025. (Read in the version arXiv:math/0611286v2.)
+\bibitem[GW]{GW} K.~Gröchenig, D.~Walnut, \emph{A Riesz basis for Bargmann--Fock space related to sampling and interpolation}, Ark. Mat. 30 (1992), 283--295. DOI 10.1007/BF02384875.
+\bibitem[JS]{JS} W.~B.~Johnson, G.~Schechtman, \emph{On the distance of subspaces of \(\ell_p^n\) to \(\ell_p^k\)}, Trans. Amer. Math. Soc. 324 (1991), 319--329. DOI 10.1090/S0002-9947-1991-0989576-2. (Read in a machine-readable text.)
+\bibitem[Ki]{Ki} S.~V.~Kislyakov, \emph{Banach spaces and classical harmonic analysis}, in: Handbook of the Geometry of Banach Spaces, vol.~1, Elsevier, 2001, 871--898. DOI 10.1016/S1874-5849(01)80022-X. (Read in the preprint ESI~711, 1999.)
+\bibitem[Kl]{Kl} I.~Klemes, \emph{Idempotent multipliers of \(H^1(T)\)}, Canad. J. Math. 39 (1987), 1223--1234. DOI 10.4153/CJM-1987-062-5.
+\bibitem[LP]{LP} J.~Lindenstrauss, A.~Pe{\l}czy\'nski, \emph{Absolutely summing operators in \(\mathcal L_p\)-spaces and their applications}, Studia Math. 29 (1968), 275--326. DOI 10.4064/sm-29-3-275-326.
+\bibitem[LS]{LS} M.~Lassak, S.~J.~Szarek, \emph{Banach--Mazur distance and related methods of comparing convex bodies}, arXiv:2611.21947v1 (2026).
+\bibitem[MP]{MP} J.~Mudge, H.~L.~Pham, \emph{Idempotents with small norms}, J. Funct. Anal. 270 (2016), 4597--4603. DOI 10.1016/j.jfa.2016.02.011. (Read in the version arXiv:1510.03535v1.)
+\bibitem[Ne]{Ne} B.~H.~Neumann, \emph{Groups covered by permutable subsets}, J. London Math. Soc. 29 (1954), 236--248. DOI 10.1112/jlms/s1-29.2.236. (Not read by us.)
+\bibitem[RW]{RW} J.~Ryll, P.~Wojtaszczyk, \emph{On homogeneous polynomials on a complex ball}, Trans. Amer. Math. Soc. 276 (1983), 107--116. DOI 10.1090/S0002-9947-1983-0684495-9.
+\bibitem[Ru]{Ru} W.~Rudin, \emph{Projections on invariant subspaces}, Proc. Amer. Math. Soc. 13 (1962), 429--432. DOI 10.1090/S0002-9939-1962-0138012-4. (Not read by us; quoted from \cite[Theorem~2.2.1]{DGMMM}.)
+\bibitem[Sa]{Sa} T.~Sanders, \emph{Bounds in Cohen's idempotent theorem}, J. Fourier Anal. Appl. 26 (2020), article 25. DOI 10.1007/s00041-020-09732-y.
+\bibitem[Sae]{Sae} S.~Saeki, \emph{On norms of idempotent measures}, Proc. Amer. Math. Soc. 19 (1968), 600--602. DOI 10.1090/S0002-9939-1968-0225102-6. (Quoted from \cite{MP}.)
+\bibitem[Zi]{Zi} M.~Zippin, \emph{Extension of bounded linear operators}, in: Handbook of the Geometry of Banach Spaces, vol.~2, Elsevier, 2003, 1703--1741. DOI 10.1016/S1874-5849(03)80047-5. (Read in the author's preprint.)
+\bibitem[Zi81]{Zi81} M.~Zippin, \emph{The finite-dimensional \(P_\lambda\) spaces with small \(\lambda\)}, Israel J. Math. 39 (1981), 359--364. DOI 10.1007/BF02761680.
+\bibitem[Zi84]{Zi84} M.~Zippin, \emph{Correction to ``The finite-dimensional \(P_\lambda\) spaces with small \(\lambda\)''}, Israel J. Math. 48 (1984), 255--256. DOI 10.1007/BF02761169.
+\bibitem[Zi00]{Zi00} M.~Zippin, \emph{Orthogonal almost locally minimal projections on \(\ell_1^n\)}, Israel J. Math. 115 (2000), 253--268. DOI 10.1007/BF02810589.
+\bibitem[Zi04]{Zi04} M.~Zippin, \emph{A variant of Rudin's inequality for translation invariant projections on group algebras and its generalization to finite dimensional Banach spaces}, Arch. Math. 82 (2004), 61--67. DOI 10.1007/s00013-003-0582-x.
+\end{thebibliography}
+
+\end{document}

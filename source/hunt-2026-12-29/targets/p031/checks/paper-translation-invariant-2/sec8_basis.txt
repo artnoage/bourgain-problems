@@ -1,0 +1,8 @@
+1892 triples (k,q,p): all counts and supports as stated; orthogonality error <= 5.55e-15; outer points: sparsity <= 20 (text: 122)
+k=256 q=1: N=257, good blocks 0, inner 0, ||f|| <= 40.013 max|X| (grid)
+k=1000 q=1: N=1001, good blocks 32, inner 30, ||f|| <= 35.903 max|X| (grid)
+k=4000 q=1: N=4001, good blocks 82, inner 80, ||f|| <= 34.259 max|X| (grid)
+k=4000 q=2: N=2000, good blocks 65, inner 63, ||f|| <= 36.545 max|X| (grid)
+k=10000 q=3: N=3334, good blocks 106, inner 104, ||f|| <= 38.483 max|X| (grid)
+k=20000 q=5: N=4000, good blocks 136, inner 134, ||f|| <= 39.020 max|X| (grid)
+k=40000 q=1: N=40001, good blocks 297, inner 295, ||f|| <= 26.697 max|X| (grid)

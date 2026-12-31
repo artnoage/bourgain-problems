@@ -1,0 +1,51 @@
+--- one coset removed, growing N, index 7 and index about 50
+N=   70 n=   60 cosets=[(0, 7)] fq=7 M= 1.714  distortion bound=    7.00  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  140 n=  120 cosets=[(0, 7)] fq=7 M= 1.714  distortion bound=    7.00  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  280 n=  240 cosets=[(0, 7)] fq=7 M= 1.714  distortion bound=    7.00  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  560 n=  480 cosets=[(0, 7)] fq=7 M= 1.714  distortion bound=    7.16  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1120 n=  960 cosets=[(0, 7)] fq=7 M= 1.714  distortion bound=    7.16  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  100 n=   98 cosets=[(3, 50)] fq=7 M= 1.960  distortion bound=    7.75  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  200 n=  196 cosets=[(3, 50)] fq=7 M= 1.960  distortion bound=    7.91  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  400 n=  392 cosets=[(3, 50)] fq=7 M= 1.960  distortion bound=    7.84  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  800 n=  784 cosets=[(3, 50)] fq=7 M= 1.960  distortion bound=    7.91  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1600 n= 1568 cosets=[(3, 50)] fq=7 M= 1.960  distortion bound=    7.91  cancellations=1 (in the range m<=N/(6mu^2): 1)
+--- one point removed
+N=   16 n=   15 cosets=[(0, 16)] fq=7 M= 1.875  distortion bound=    7.17  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=   64 n=   63 cosets=[(0, 64)] fq=7 M= 1.969  distortion bound=    7.81  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  256 n=  255 cosets=[(0, 256)] fq=7 M= 1.992  distortion bound=    7.95  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1024 n= 1023 cosets=[(0, 1024)] fq=7 M= 1.998  distortion bound=    7.99  cancellations=1 (in the range m<=N/(6mu^2): 1)
+--- two cosets with large indices, inside the range of the lemma
+N=  768 n=  764 cosets=[(0, 256), (0, 384)] fq=7 M= 2.656  distortion bound=   16.81  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  768 n=  763 cosets=[(0, 256), (64, 384)] fq=7 M= 2.654  distortion bound=   18.80  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1536 n= 1528 cosets=[(0, 256), (0, 384)] fq=7 M= 2.656  distortion bound=   19.58  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1536 n= 1526 cosets=[(0, 256), (64, 384)] fq=7 M= 2.654  distortion bound=   21.40  cancellations=1 (in the range m<=N/(6mu^2): 1)
+--- two and three cosets with large indices, sigma chosen greedily
+N=  288 n=  276 cosets=[(0, 32), (0, 48)] fq=7 M= 2.583  distortion bound=   20.90  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  288 n=  270 cosets=[(0, 32), (0, 48), (0, 36)] fq=7 M= 3.542  distortion bound=   63.02  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N=  288 n=  265 cosets=[(0, 32), (4, 48), (2, 36)] fq=7 M= 3.327  distortion bound=   49.18  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N=  576 n=  552 cosets=[(0, 32), (0, 48)] fq=7 M= 2.583  distortion bound=   22.05  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  576 n=  540 cosets=[(0, 32), (0, 48), (0, 36)] fq=7 M= 3.542  distortion bound=   72.08  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N=  576 n=  530 cosets=[(0, 32), (4, 48), (2, 36)] fq=7 M= 3.327  distortion bound=   53.62  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N= 1152 n= 1104 cosets=[(0, 32), (0, 48)] fq=7 M= 2.583  distortion bound=   22.64  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1152 n= 1080 cosets=[(0, 32), (0, 48), (0, 36)] fq=7 M= 3.542  distortion bound=   82.49  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N= 1152 n= 1060 cosets=[(0, 32), (4, 48), (2, 36)] fq=7 M= 3.327  distortion bound=   55.56  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N= 1728 n= 1656 cosets=[(0, 32), (0, 48)] fq=7 M= 2.583  distortion bound=   21.25  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N= 1728 n= 1620 cosets=[(0, 32), (0, 48), (0, 36)] fq=7 M= 3.542  distortion bound=   89.70  cancellations=1 (in the range m<=N/(6mu^2): 0)
+N= 1728 n= 1590 cosets=[(0, 32), (4, 48), (2, 36)] fq=7 M= 3.327  distortion bound=   56.39  cancellations=1 (in the range m<=N/(6mu^2): 0)
+--- small and large indices together
+N=  360 n=   96 cosets=[(0, 2), (0, 3), (1, 5)] fq=7 M= 2.133  distortion bound=    8.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+N=  360 n=   84 cosets=[(0, 2), (1, 3), (5, 12), (7, 40)] fq=13 M= 2.667  distortion bound=   42.63  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  360 n=  248 cosets=[(0, 8), (0, 9), (1, 10)] fq=11 M= 4.178  distortion bound=  152.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+N=  720 n=  192 cosets=[(0, 2), (0, 3), (1, 5)] fq=7 M= 2.133  distortion bound=    8.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+N=  720 n=  168 cosets=[(0, 2), (1, 3), (5, 12), (7, 40)] fq=13 M= 2.667  distortion bound=   42.86  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N=  720 n=  496 cosets=[(0, 8), (0, 9), (1, 10)] fq=11 M= 4.178  distortion bound=  152.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+N= 1440 n=  384 cosets=[(0, 2), (0, 3), (1, 5)] fq=7 M= 2.133  distortion bound=    8.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+N= 1440 n=  336 cosets=[(0, 2), (1, 3), (5, 12), (7, 40)] fq=13 M= 2.667  distortion bound=   42.86  cancellations=1 (in the range m<=N/(6mu^2): 1)
+N= 1440 n=  992 cosets=[(0, 8), (0, 9), (1, 10)] fq=11 M= 4.178  distortion bound=  152.00  cancellations=0 (in the range m<=N/(6mu^2): 0)
+--- range of the lemma itself (LP vertex), one coset
+N=  300 n=  250 cosets=[(0, 6)] fq=6 M= 1.667  distortion bound=    6.36  cancellations=1 (in the range m<=N/(6mu^2): 0)
+      {'N': 300, 'm': 50, 'mu': np.float64(1.0), 'half': np.float64(0.167), 'regime': np.False_, 'np_': np.float64(1.0), 'nq': np.float64(2.0), 'dist': np.float64(6.36)}
+N=  600 n=  550 cosets=[(0, 12)] fq=6 M= 1.833  distortion bound=    7.54  cancellations=1 (in the range m<=N/(6mu^2): 1)
+      {'N': 600, 'm': 50, 'mu': np.float64(1.0), 'half': np.float64(0.167), 'regime': np.True_, 'np_': np.float64(1.0), 'nq': np.float64(2.0), 'dist': np.float64(7.539), 'frac': 0, 'ones': 300}
+N= 1200 n= 1188 cosets=[(0, 100)] fq=6 M= 1.980  distortion bound=    7.96  cancellations=1 (in the range m<=N/(6mu^2): 1)
+      {'N': 1200, 'm': 12, 'mu': np.float64(1.0), 'half': np.float64(0.02), 'regime': np.True_, 'np_': np.float64(1.0), 'nq': np.float64(2.0), 'dist': np.float64(7.958), 'frac': 0, 'ones': 600}

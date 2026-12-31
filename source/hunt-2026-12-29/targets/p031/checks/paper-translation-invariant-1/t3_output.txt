@@ -1,0 +1,23 @@
+greedy
+144 bound 79.00 {'N': 144.0, 'm': 38.0, 'mu': 3.62, 'half': 0.83, 'regime': 0.0, 'np_': 4.095, 'nq': 5.095, 'dist': 79.002}
+288 bound 93.51 {'N': 288.0, 'm': 76.0, 'mu': 3.62, 'half': 0.83, 'regime': 0.0, 'np_': 4.06, 'nq': 5.06, 'dist': 93.509}
+576 bound 111.09 {'N': 576.0, 'm': 152.0, 'mu': 3.62, 'half': 0.83, 'regime': 0.0, 'np_': 4.15, 'nq': 5.15, 'dist': 111.091}
+1152 bound 123.34 {'N': 1152.0, 'm': 304.0, 'mu': 3.62, 'half': 0.83, 'regime': 0.0, 'np_': 4.153, 'nq': 5.153, 'dist': 123.344}
+2304 bound 126.92 {'N': 2304.0, 'm': 608.0, 'mu': 3.62, 'half': 0.83, 'regime': 0.0, 'np_': 4.147, 'nq': 5.147, 'dist': 126.919}
+linear programme
+Traceback (most recent call last):
+  File "t3_growth.py", line 35, in <module>
+    for N in [144,288,576,1152,2304]: run(N,fam,1,7)
+                                      ^^^^^^^^^^^^^^
+  File "t3_growth.py", line 16, in run
+    V,U = t2.buildR(N,eps,fam,fq,log)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "t2_induction_real.py", line 101, in buildR
+    V, U = cancel(P, VB, UB, log)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "t3_growth.py", line 29, in cancel_lp
+    out = CAN(P,VB,UB,log)
+          ^^^^^^^^^^^^^^^^
+  File "t1_induction_cyclic.py", line 94, in cancel
+    raise RuntimeError('no good sigma, half=%.2f' % half)
+RuntimeError: no good sigma, half=1.13

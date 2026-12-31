@@ -1,0 +1,19 @@
+maximum over 7 points u within 2 windows of the middle:  lower-upper (grid)
+B1  0 mod 2 or 0 mod 3                     k=512: 1.67-1.71
+B2  0,1 mod 5                              k=512: 1.29-1.32
+B3  squares                                k=512: 1.06-1.08
+B4  (0 mod 3) xor squares                  k=512: 1.95-1.99
+B5  (0 mod 2) xor one point per window     k=512: 2.06-2.11
+U1  j <= k/2                               k=512: 1.82-1.86
+U2  even left, odd right                   k=512: 2.13-2.18
+U3  0 mod 2 left, 0 mod 3 right            k=512: 2.02-2.07
+U4  modulus grows by 1 each window         k=512: 2.24-2.29
+U5  modulus grows by 1 each 2 windows      k=512: 2.01-2.06
+U6  class mod 3 moves each window          k=512: 2.00-2.04
+U7  class mod 3 moves each 3 windows       k=512: 1.92-1.96
+U8  Beatty floor(n phi)                    k=512: 2.28-2.33
+U9  Beatty floor(n sqrt 8)                 k=512: 2.01-2.06
+U10 {j^2 phi} < 1/2                        k=512: 3.14-3.19
+U11 random, density 1/2                    k=512: 3.18-3.24
+U12 random, density 1/6                    k=512: 2.04-2.09
+done

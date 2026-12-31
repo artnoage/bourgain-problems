@@ -1,0 +1,18 @@
+maximum over 7 points u within 2 windows of the middle:  lower-upper (grid)
+B1  0 mod 2 or 0 mod 3                     k=64: 1.67-1.70  k=128: 1.67-1.70  k=256: 1.67-1.70
+B2  0,1 mod 5                              k=64: 1.30-1.32  k=128: 1.29-1.32  k=256: 1.29-1.32
+B3  squares                                k=64: 1.11-1.13  k=128: 1.08-1.10  k=256: 1.07-1.09
+B4  (0 mod 3) xor squares                  k=64: 1.78-1.81  k=128: 1.86-1.89  k=256: 1.91-1.95
+B5  (0 mod 2) xor one point per window     k=64: 1.81-1.84  k=128: 1.85-1.89  k=256: 2.00-2.04
+U1  j <= k/2                               k=64: 1.51-1.54  k=128: 1.60-1.64  k=256: 1.71-1.75
+U2  even left, odd right                   k=64: 1.80-1.83  k=128: 1.89-1.93  k=256: 2.02-2.06
+U3  0 mod 2 left, 0 mod 3 right            k=64: 1.79-1.82  k=128: 1.72-1.76  k=256: 2.04-2.09
+U4  modulus grows by 1 each window         k=64: 1.69-1.72  k=128: 1.84-1.88  k=256: 2.04-2.09
+U5  modulus grows by 1 each 2 windows      k=64: 1.66-1.70  k=128: 1.76-1.80  k=256: 1.87-1.91
+U6  class mod 3 moves each window          k=64: 1.61-1.64  k=128: 1.73-1.77  k=256: 1.86-1.90
+U7  class mod 3 moves each 3 windows       k=64: 1.53-1.56  k=128: 1.77-1.81  k=256: 1.84-1.88
+U8  Beatty floor(n phi)                    k=64: 1.87-1.90  k=128: 2.03-2.06  k=256: 2.16-2.21
+U9  Beatty floor(n sqrt 8)                 k=64: 1.65-1.68  k=128: 1.73-1.76  k=256: 1.86-1.90
+U10 {j^2 phi} < 1/2                        k=64: 2.03-2.07  k=128: 2.35-2.40  k=256: 2.73-2.79
+U11 random, density 1/2                    k=64: 2.05-2.09  k=128: 2.38-2.42  k=256: 2.66-2.72
+U12 random, density 1/6                    k=64: 1.08-1.09  k=128: 1.83-1.87  k=256: 2.22-2.27

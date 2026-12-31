@@ -1,0 +1,5 @@
+I: closed sets, bound for Q, inclusion-exclusion: 3000 random systems
+   gaps: L=1: xi=5/12, delta=1/12; L=2: xi=732/1009, delta >= 0.02453
+   (7.3) and |A - xi| > 1/N, exact: L=1, N = 25 ; L=2, N = 123
+II: 120 random projections: the explicit isomorphism ker P -> l_inf^(N-m) is correct; largest constant 22.5
+III: norm of the multiplier chi(j) Phi(j,v)/Phi(j,u) <= 15.38 for all tested k, u, v  (so mu^ = 1_Lambda on J_1(u) with ||mu|| <= 15.38 M)
