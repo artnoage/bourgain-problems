@@ -1,0 +1,16 @@
+(2, 2) cases so far 25 levels {1: 22, 2: 2, 3: 1} | direct max - Theta*: [-6.7e-13, -4.3e-29], defects (2.5) 1.1e-08 (2.6) 1.4e-08 | (||Pi a||^2-I)/(2 int min(r,1)) <= 0.98765 , /gamma <= 1.4427
+(4,) cases so far 50 levels {1: 39, 2: 6, 3: 5} | direct max - Theta*: [-6.7e-13, -5.1e-30], defects (2.5) 2.9e-07 (2.6) 2.9e-07 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(3,) cases so far 75 levels {1: 64, 2: 6, 3: 5} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 2.9e-07 (2.6) 2.9e-07 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(6,) cases so far 100 levels {1: 80, 2: 11, 3: 9} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 3.1e-06 (2.6) 3.1e-06 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(2, 2, 2) cases so far 120 levels {1: 91, 2: 20, 3: 9} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 3.1e-06 (2.6) 3.1e-06 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(2, 4) cases so far 140 levels {1: 102, 2: 25, 3: 12, 5: 1} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 1.4e-05 (2.6) 2.5e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(8,) cases so far 160 levels {1: 111, 2: 31, 3: 13, 5: 2, 4: 2, 7: 1} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 1.4e-05 (2.6) 2.5e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(3, 3) cases so far 180 levels {1: 126, 2: 34, 3: 15, 5: 2, 4: 2, 7: 1} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 2.4e-05 (2.6) 2.5e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(2, 5) cases so far 190 levels {1: 132, 2: 35, 3: 15, 5: 3, 4: 2, 7: 1, 6: 2} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 2.4e-05 (2.6) 2.5e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(2, 2, 3) cases so far 200 levels {1: 137, 2: 38, 3: 17, 5: 3, 4: 2, 7: 1, 6: 2} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 5.3e-05 (2.6) 5.7e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+(4, 3) cases so far 210 levels {1: 143, 2: 41, 3: 18, 5: 3, 4: 2, 7: 1, 6: 2} | direct max - Theta*: [-6.7e-13, -1.4e-30], defects (2.5) 5.3e-05 (2.6) 5.7e-05 | (||Pi a||^2-I)/(2 int min(r,1)) <= 1.0 , /gamma <= 1.4427
+50 digits: defect of (2.5) 3.98e-39 ; Theta*-J(w_N span S') for N=10^12 1.07e-23 ; kernel distance 1.18e-11 ; min Theta(S)-J(W) -1.21e-47 ; min Theta(S')-entropy(k) -2.67e-51 ; telescoping defect 5.35e-51 ; functions 18900 ; min gamma 0.0
+
+real	0m37.926s
+user	3m36.453s
+sys	0m0.052s

@@ -1,0 +1,13 @@
+(2, 2, 2) examples 120 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9849, /gamma = 1.4406
+(2, 4) examples 120 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4425
+(2, 2) examples 40 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4427
+(4,) examples 40 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4427
+(2, 2, 2, 2) examples 8 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4427
+(4, 4) examples 8 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4427
+(2, 2, 4) examples 8 so far: largest (||Pi a||^2 - int int k)/(2 int min(r,1)) = 0.9929, /gamma = 1.4427
+{'examples': 344, 'functions': 232664, 'atoms': 251, 'blocks': {1: 68, 2: 244, 3: 32}, 'theta_checked': 344, 'notin': 0}
+largest atom 100/107 = 0.9345794392523364 ; min Theta(S)-J(W) = -2.2959e-41 ; min Theta(S')-entropy = -2.2959e-41
+
+real	5m53.169s
+user	5m53.094s
+sys	0m0.024s
