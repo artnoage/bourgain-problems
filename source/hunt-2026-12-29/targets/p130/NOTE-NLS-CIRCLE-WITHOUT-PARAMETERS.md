@@ -4,7 +4,7 @@
 
 **Addendum.** `ADDENDUM-NLS-CIRCLE-FOURIER-MULTIPLIERS.md` extends Theorems 1 and 2 to equations with a fixed bounded Fourier multiplier $`V`$, if the divisors of four waves are bounded away from $`0`$ (for example if $`\sup_n|V_n|<\frac12`$), and to dispersion of real order at least two. It has its own audit.
 
-**Continuation** (added on 30 December 2026). `../p138/NOTE-INVARIANT-MEASURE.md` uses these tori to construct an invariant probability measure for (1.1) which is absolutely continuous with respect to a Gaussian measure on a Sobolev space of any given order.
+**Continuation** (added on 30 December 2026). `../p138/NOTE-INVARIANT-MEASURE.md` uses these tori to construct an invariant probability measure for (1.1) which is absolutely continuous with respect to a Gaussian measure on a Sobolev space of any given order. `../p138/NOTE-SMOOTH-DATA.md` extends Theorems 1 and 2, and this result, to a class of random data whose variances decrease faster than every power of $`1/\langle n\rangle`$, so that the data are infinitely differentiable.
 
 **Contents.** The text is one proof. It is divided into five files, because GitHub shows only a limited number of formulas in one file.
 

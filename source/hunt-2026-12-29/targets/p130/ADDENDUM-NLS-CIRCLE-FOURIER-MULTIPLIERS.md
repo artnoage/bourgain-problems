@@ -4,6 +4,8 @@
 
 This addendum is to be read together with the note "The nonlinear Schrödinger equation on the circle without external parameters: invariant tori of full dimension through typical initial data with polynomially decaying Fourier coefficients", `NOTE-NLS-CIRCLE-WITHOUT-PARAMETERS.md` and its four further parts in this folder, which is quoted as "the note". All numbers of sections, lemmas and formulas without the letter A refer to the note, and we use its notation.
 
+**Continuation** (added on 30 December 2026). Section S.6 of `../p138/NOTE-SMOOTH-DATA.md` extends Theorem 3 to a class of random data which are infinitely differentiable, and for $`𝖾\le10^{14}`$ it contains invariant measures for (A.2) which are absolutely continuous with respect to Gaussian measures.
+
 ## A.0 The result
 
 In the note the linear part of the equation is $`-u_{xx}`$, or $`(-\partial_x^2)^{𝖾}u`$ with $`𝖾=2,3,\dots`$ (Section 3.7), so that all linear frequencies are integers. Here we show that this is not important. The proof of the note works for every bounded Fourier multiplier, if the divisors of four waves are bounded away from $`0`$. In this addendum $`|\partial_x|^{𝖾}`$ is the multiplier $`|n|^{𝖾}`$; so $`𝖾`$ stands for the number $`2𝖾`$ of Section 3.7, and it need not be an integer.
