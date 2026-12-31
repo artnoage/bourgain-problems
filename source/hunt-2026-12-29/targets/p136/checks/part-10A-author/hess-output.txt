@@ -1,0 +1,12 @@
+1 0 formula -4.6832214534639 finite difference -4.683221453794 | w const 2.95e-19 | dI-h 5.66e-15 | interlacing True | rho<0 True
+1 1 formula -0.028328635466679 finite difference -0.028328635466679 | w const 2.53e-28 | dI-h 2.67e-23 | interlacing True | rho<0 True
+1 2 formula -3.5885917986034 finite difference -3.588591798633 | w const 1.79e-18 | dI-h 6.5e-14 | interlacing True | rho<0 True
+2 0 formula -3.8931657667149 finite difference -3.8931657613412 | w const 4.51e-18 | dI-h 9.62e-14 | interlacing True | rho<0 True
+2 1 formula -3.8304541195628 finite difference -3.8304541216903 | w const 3.19e-22 | dI-h 3.83e-18 | interlacing True | rho<0 True
+2 2 formula -6.2451747386012 finite difference -6.2451747442054 | w const 2.56e-21 | dI-h 6.03e-17 | interlacing True | rho<0 True
+3 0 formula -6.5055414789613 finite difference -6.5055414804507 | w const 1.14e-22 | dI-h 4.68e-18 | interlacing True | rho<0 True
+3 1 formula -7.9583989816163 finite difference -7.9583989948708 | w const 1.04e-18 | dI-h 1.88e-14 | interlacing True | rho<0 True
+3 2 formula -12.921456455692 finite difference -12.921456454284 | w const 2.55e-23 | dI-h 1.57e-19 | interlacing True | rho<0 True
+4 0 formula -9.0420243225808 finite difference -9.0420242651488 | w const 2.75e-18 | dI-h 2.09e-14 | interlacing True | rho<0 True
+4 1 formula -9.0958096887236 finite difference -9.0958096980208 | w const 4.2e-20 | dI-h 7.69e-16 | interlacing True | rho<0 True
+4 2 formula -6.7445654677599 finite difference -6.7445655542461 | w const 1.29e-18 | dI-h 1.3e-14 | interlacing True | rho<0 True

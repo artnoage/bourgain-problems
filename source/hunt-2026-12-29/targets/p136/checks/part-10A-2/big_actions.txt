@@ -1,0 +1,18 @@
+I = 100 e_1                        |I|=  100.0 C0>=   54.4 eig in [3.6718, 7.7714]  main component of the lowest eigenvector: n=1  k*phi in [0.136,1.335]  max|J|k(n-k)^2=4.7e-01 (35s)
+I = 100 e_2                        |I|=  100.0 C0>=   50.7 eig in [4.5359, 9.6610]  main component of the lowest eigenvector: n=2  k*phi in [0.215,0.560]  max|J|k(n-k)^2=3.8e-01 (29s)
+I = 100 e_5                        |I|=  100.0 C0>=   50.2 eig in [5.2005, 7.7183]  main component of the lowest eigenvector: n=5  k*phi in [0.285,0.379]  max|J|k(n-k)^2=1.5e-01 (26s)
+I = 100 e_10                       |I|=  100.0 C0>=   50.1 eig in [5.5449, 6.9161]  main component of the lowest eigenvector: n=10  k*phi in [0.306,0.346]  max|J|k(n-k)^2=7.9e-02 (25s)
+I = 100 e_20                       |I|=  100.0 C0>=   50.1 eig in [5.8473, 6.3852]  main component of the lowest eigenvector: n=20  k*phi in [0.314,0.332]  max|J|k(n-k)^2=4.0e-02 (24s)
+I = 100 (1,...,1)/sqrt N           |I|=  100.0 C0>=   24.0 eig in [5.2834, 8.4795]  main component of the lowest eigenvector: n=1  k*phi in [0.254,0.722]  max|J|k(n-k)^2=1.4e-01 (29s)
+I = 100 (1/n) normalized           |I|=  100.0 C0>=   42.6 eig in [3.9923, 9.2104]  main component of the lowest eigenvector: n=1  k*phi in [0.191,1.329]  max|J|k(n-k)^2=3.4e-01 (35s)
+Traceback (most recent call last):
+  File "big_actions.py", line 13, in <module>
+    for j in (1, 2, 5, 10, 20): run("I = %g e_%d" % (M, j), M*e[j-1])
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "big_actions.py", line 5, in run
+    t = time.time(); g = fg_np.path(np.maximum(np.array(I, float), 1e-8), n=n, steps=steps).quant()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "fg_np.py", line 172, in path
+    if tprev and ts[i]/tprev < 1.0005: raise RuntimeError("continuation failed at t=%g" % ts[i])
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: continuation failed at t=0.480804

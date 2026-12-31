@@ -1,0 +1,6 @@
+nq=40  int u^2/2 - sum 2 pi n I_n = -5.9e-03   2D/|h|^2 from the ODE = 4.99561726
+nq=80  int u^2/2 - sum 2 pi n I_n = -2.8e-05   2D/|h|^2 from the ODE = 4.99564552
+nq=160  int u^2/2 - sum 2 pi n I_n = -2.1e-09   2D/|h|^2 from the ODE = 4.99564566
+nq=320  int u^2/2 - sum 2 pi n I_n = -4.5e-13   2D/|h|^2 from the ODE = 4.99564566
+from (53.3), 6 Gauss nodes on the segment, 64 nodes on the gaps, N=12: 4.99259986
+from (53.3), 10 Gauss nodes on the segment, 96 nodes on the gaps, N=12: 4.99116181
