@@ -1,0 +1,30 @@
+AUDIT-DUNFORD-PETTIS-FURTHER-SPACES, 31 December 2026: numerical and computer algebra tests for NOTE-DUNFORD-PETTIS-FURTHER-SPACES.md (audited version) and its appendix
+Python 3, sympy (exact part), numpy (floating point part). One core, no input files. Tests are no proofs.
+
+python3 t1_theorem92_cas.py 4     -> t1_theorem92_cas.log      (exact rational arithmetic, sympy)
+python3 t1_theorem92_cas.py 5     -> t1_theorem92_cas_k5.log
+    Theorem 9.2, d = 2, all 0 <= j < k <= KMAX.
+    (A) (3.1): recursion for psi (d/dx: psi -> psi'; d/dt: psi -> (n-l) psi - (y psi)'), compared with the
+        derivatives of G for exponentials, Taylor coefficients in t; two orders of differentiation.
+    (B) g = x_+^n (jump of g^(n) at 0), polynomial bump which is not even: Fg is C^(k-1) across all rays and at t = 0;
+        the derivatives of order k are homogeneous of degree 0 and bounded; every term t^(j-i) D^(l-i) G with i < j, l < k
+        is t^(k-l) times a bounded function of x/t; d_t^j Fg(.,0) = g.
+    Result: all OK for all 15 pairs (j,k), k <= 5.
+
+python3 t2_theorem92_d3_and_periodic.py   -> t2_theorem92.log
+    (A) d = 3, exact: (3.1) with div(y psi), n = 1, 2, orders n .. n+2, all monomials of degree <= n+7. OK.
+    (B) periodic g_N = N^(-n) cos(2 pi N x) with the cut-off chi, N = 1 .. 4096: the quotient
+        sup_{order <= k} |D F g_N| / ||g_N|| stays bounded.
+    (C) g^(n) continuous (lacunary series): the difference of the k-th derivatives at t = 2^-e and t = -2^-e tends to 0.
+    Remark: in a first run (B), (C) gave false large values for |sigma| > 2000, because the Gauss rule with 2000 nodes does
+    not resolve the oscillation there. Repaired: the moments are set to 0 for |sigma| > 1200, after a check with 6000 nodes
+    that they are at most 3.2e-15 there.
+
+python3 t3_lemma94_91a_appendix.py   -> t3.log
+    Lemma 9.4 (1), (2): Lipschitz constants of A, B, a, b on random pairs, BA = id, ba = id; no growth with the number of scales.
+    9.1(a): operators a_j, b_j on finite samples of the sphere S^2 (stereographic charts) and of the graph K5
+        (locally bi-Lipschitz embeddable in the plane, not planar): sum b_j a_j = id, norms bounded.
+    Appendix, Step 4: n * int_0^inf J_n(r) dr/r = 1 (this gives the Fourier transform of p.v. r^-2 e^(i n theta));
+        coefficient of log 1/|x| of p.v. K * psi compared with a = int Omega^- h_j for three multipliers q.
+    Remark: in a first run the identity ba = id seemed to fail; the test points were outside of the finite range of scales
+    used in the test. Repaired by the choice of the points; the script also varies the number of scales.

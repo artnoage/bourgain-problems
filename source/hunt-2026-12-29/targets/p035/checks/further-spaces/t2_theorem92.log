@@ -1,0 +1,20 @@
+(A) d=3, (3.1) with div(y psi), 50 derivatives, n=1,2, n<=l<=n+2, all monomials of degree <= n+7 in lambda, exact: OK [14.9s]
+    tail check: |M^(b)(i sigma)| for sigma in [1200,4500], 6000 nodes: <= 3.2e-15; 2000 against 6000 nodes for sigma <= 1200: 3.2e-15
+(B) sup_{order<=k} |D F g_N| / ||g_N||_{W^{n,inf}},  g_N = N^-n cos(2 pi N x), N = 2^0..2^12:
+    k=1 j=0:      1.25          1          1          1          1          1          1
+    k=2 j=0:      4.34          1          1          1          1          1          1
+    k=2 j=1:      9.09        1.5        1.5        1.5        1.5        1.5        1.5
+    k=3 j=0:      16.3          1          1          1          1          1          1
+    k=3 j=1:      42.4        1.5        1.5        1.5        1.5        1.5        1.5
+    k=3 j=2:      51.6       2.73       2.24       2.24       2.24       2.24       2.24
+    k=4 j=0:       560          1          1          1          1          1          1
+    k=4 j=1:       946        1.5        1.5        1.5        1.5        1.5        1.5
+    k=4 j=2:       770       3.39       2.24       2.24       2.24       2.24       2.24
+    k=4 j=3:       566       13.2       8.65        8.4       7.68       7.14       7.14
+    [46.4s]
+(C) g^(n)(x) = sum (i+1)^-2 cos(2 pi 2^i x): D^k F g at (x0,t), t = +-2^-e; oscillation must tend to 0 (slowly: modulus of continuity ~ 1/log)
+    k=1 j=0: max_b |D(x0,+t)-D(x0,-t)| for t=2^-4,2^-10,...,2^-28: 1.17e-01  8.41e-03  6.40e-04  9.34e-04  5.70e-04
+    k=2 j=1: max_b |D(x0,+t)-D(x0,-t)| for t=2^-4,2^-10,...,2^-28: 7.18e-01  4.46e-02  3.66e-03  3.56e-03  3.06e-03
+    k=3 j=1: max_b |D(x0,+t)-D(x0,-t)| for t=2^-4,2^-10,...,2^-28: 7.18e-01  4.46e-02  3.66e-03  3.56e-03  3.06e-03
+    k=3 j=2: max_b |D(x0,+t)-D(x0,-t)| for t=2^-4,2^-10,...,2^-28: 6.51e-01  4.33e-02  1.73e-02  1.78e-03  2.34e-03
+done [46.7s]

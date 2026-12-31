@@ -1,0 +1,13 @@
+Lemma 9.4(1): sup Lip(h_bar) = 1.974 (claimed <= 3), sup Lip(A(h_n)) = 1.784 (<= 3), |g(p)-g(p+3e1)| <= 2.997 (<= 3), |BA-id| <= 3.8e-15
+Lemma 9.4(2): sum theta(2^-m x) = 1 up to 1.1e-15; at most 2 summands non-zero; max 2^m/|x| on supp = 3.998 (<= 4); theta~ = 1 on supp theta: 0.0e+00
+              |m| <= 3: sup_m Lip((a g)_m) = 6.99 Lip g, Lip(b(h)) <= 19.17 sup||h_m||; |ba g - g|/|x| <= 1.1e-15
+              |m| <= 14: sup_m Lip((a g)_m) = 6.87 Lip g, Lip(b(h)) <= 31.07 sup||h_m||; |ba g - g|/|x| <= 1.3e-15
+              |m| <= 40: sup_m Lip((a g)_m) = 6.89 Lip g, Lip(b(h)) <= 28.72 sup||h_m||; |ba g - g|/|x| <= 1.1e-15
+Theorem 9.1(a), sphere, geodesic metric: N=100, min chi=0.643, Lip of (chi_j f)o iota_j^-1 with 0 at 0: <= 2.02||f||, ||b_j g|| <= 6.87 Lip g, |sum b_j a_j f - f| <= 2.2e-16
+Theorem 9.1(a), sphere, geodesic metric: N=400, min chi=0.626, Lip of (chi_j f)o iota_j^-1 with 0 at 0: <= 2.13||f||, ||b_j g|| <= 7.82 Lip g, |sum b_j a_j f - f| <= 2.2e-16
+Theorem 9.1(a), sphere, geodesic metric: N=1200, min chi=0.558, Lip of (chi_j f)o iota_j^-1 with 0 at 0: <= 2.06||f||, ||b_j g|| <= 7.56 Lip g, |sum b_j a_j f - f| <= 1.1e-16
+Theorem 9.1(a), graph K5 (locally planar, not planar): N=115, min chi=0.125, Lip of (chi_j f)o iota_j^-1 with 0 at 0: <= 1.42||f||, ||b_j g|| <= 31.60 Lip g, |sum b_j a_j f - f| <= 1.1e-16
+Appendix: int_0^inf J_n(r) dr/r * n: ['1.0', '1.0', '1.0', '1.0'] (claimed 1; gives the transform 2 pi (-i)^|n| /|n| e^{in theta})
+   k=2: q = xi_1^2/|xi|^2: g = cos(3 th), j=1: a = -1.000000;  d/dlogR of p.v. integral at R=5,50,500: -0.940000, -0.999400, -0.999994
+   k=3: q = xi_1^4/|xi|^4: g = cos(3 th), j=1: a = -1.250000;  d/dlogR of p.v. integral at R=5,50,500: -1.160000, -1.249100, -1.249991
+   odd part: q = cos th + cos 2th: g = cos(3 th), j=1: a = -2.000000;  d/dlogR of p.v. integral at R=5,50,500: -1.880000, -1.998800, -1.999988
