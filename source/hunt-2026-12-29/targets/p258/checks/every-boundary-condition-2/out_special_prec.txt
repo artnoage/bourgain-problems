@@ -1,0 +1,14 @@
+300 pairs, N=30000000: largest relative difference of the slopes in double and quadruple precision = 4.71e-11 at E=2cos(0pi/1), E-lambda=2cos(3pi/5)
+pairs with a relative difference > 1e-6: 0
+E=2cos(7pi/12) E-lambda=2cos(3pi/5): double 1.495062840e-05  quadruple 1.495062840e-05  N*slope=448.5
+E=2cos(2pi/5) E-lambda=2cos(5pi/12): double 2.767913802e-05  quadruple 2.767913802e-05  N*slope=830.4
+E=2cos(1pi/12) E-lambda=2cos(1pi/10): double 3.136779839e-05  quadruple 3.136779839e-05  N*slope=941.0
+E=2cos(9pi/10) E-lambda=2cos(11pi/12): double 5.412938717e-05  quadruple 5.412938717e-05  N*slope=1623.9
+E=2cos(3pi/5) E-lambda=2cos(5pi/8): double 7.198065277e-05  quadruple 7.198065277e-05  N*slope=2159.4
+E=2cos(2pi/3) E-lambda=2cos(7pi/10): double 9.630928391e-05  quadruple 9.630928391e-05  N*slope=2889.3
+E=2cos(4pi/5) E-lambda=2cos(5pi/6): double 9.873470204e-05  quadruple 9.873470204e-05  N*slope=2962.0
+E=2cos(1pi/6) E-lambda=2cos(1pi/5): double 1.163197281e-04  quadruple 1.163197281e-04  N*slope=3489.6
+E=2cos(1pi/8) E-lambda=2cos(1pi/6): double 1.298335337e-04  quadruple 1.298335337e-04  N*slope=3895.0
+E=2cos(7pi/12) E-lambda=2cos(5pi/8): double 1.940295753e-04  quadruple 1.940295753e-04  N*slope=5820.9
+E=2cos(1pi/10) E-lambda=2cos(1pi/8): double 2.980275928e-04  quadruple 2.980275928e-04  N*slope=8940.8
+E=2cos(0pi/1) E-lambda=2cos(1pi/12): double 4.325194523e-04  quadruple 4.325194523e-04  N*slope=12975.6

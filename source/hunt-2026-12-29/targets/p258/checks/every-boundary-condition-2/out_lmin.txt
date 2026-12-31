@@ -1,0 +1,42 @@
+lambda=0.1 n=2^21 windows=24 grid 64 on [-1.95,2.05]: min slope 1.099e-05 at E=0.2063 (ell_n=24.915, ell_2n=47.969 there); slopes below 3 std.err.: 0
+   E=0.2063 slope=1.099e-05 ell_2n/2n=1.144e-05
+   E=-0.6687 slope=1.128e-05 ell_2n/2n=1.191e-05
+   E=-0.6062 slope=1.143e-05 ell_2n/2n=1.133e-05
+   E=0.7688 slope=1.215e-05 ell_2n/2n=1.271e-05
+   E=0.0188 slope=1.265e-05 ell_2n/2n=1.244e-05
+lambda=0.25 n=2^20 windows=24 grid 160 on [-1.9,2.15]: min slope 1.266e-04 at E=-0.3180 (ell_n=131.701, ell_2n=264.460 there); slopes below 3 std.err.: 0
+   E=-0.3180 slope=1.266e-04 ell_2n/2n=1.261e-04
+   E=-0.0902 slope=1.402e-04 ell_2n/2n=1.402e-04
+   E=-0.0648 slope=1.478e-04 ell_2n/2n=1.472e-04
+   E=-0.3433 slope=1.604e-04 ell_2n/2n=1.618e-04
+   E=0.9223 slope=1.713e-04 ell_2n/2n=1.730e-04
+lambda=0.5 n=2^19 windows=24 grid 300 on [-1.9,2.4]: min slope 1.283e-03 at E=-0.1728 (ell_n=671.639, ell_2n=1344.249 there); slopes below 3 std.err.: 0
+   E=-0.1728 slope=1.283e-03 ell_2n/2n=1.282e-03
+   E=1.0742 slope=1.319e-03 ell_2n/2n=1.321e-03
+   E=0.0278 slope=1.450e-03 ell_2n/2n=1.473e-03
+   E=-0.4308 slope=1.451e-03 ell_2n/2n=1.452e-03
+   E=-0.4022 slope=1.460e-03 ell_2n/2n=1.457e-03
+lambda=1 n=2^18 windows=24 grid 600 on [-2.1,3.1]: min slope 1.151e-02 at E=0.1230 (ell_n=3058.454, ell_2n=6075.534 there); slopes below 3 std.err.: 0
+   E=0.1230 slope=1.151e-02 ell_2n/2n=1.159e-02
+   E=0.1317 slope=1.195e-02 ell_2n/2n=1.200e-02
+   E=0.1143 slope=1.210e-02 ell_2n/2n=1.214e-02
+   E=0.0363 slope=1.299e-02 ell_2n/2n=1.295e-02
+   E=0.1403 slope=1.306e-02 ell_2n/2n=1.307e-02
+lambda=2 n=2^17 windows=24 grid 1000 on [-2.2,4.2]: min slope 5.934e-02 at E=0.8560 (ell_n=7791.497, ell_2n=15569.259 there); slopes below 3 std.err.: 0
+   E=0.8560 slope=5.934e-02 ell_2n/2n=5.939e-02
+   E=0.8496 slope=6.140e-02 ell_2n/2n=6.138e-02
+   E=0.8432 slope=6.230e-02 ell_2n/2n=6.233e-02
+   E=0.8624 slope=6.238e-02 ell_2n/2n=6.237e-02
+   E=0.8368 slope=6.525e-02 ell_2n/2n=6.521e-02
+lambda=3 n=2^17 windows=24 grid 1000 on [-2.2,5.2]: min slope 1.096e-01 at E=-0.6053 (ell_n=14352.687, ell_2n=28715.162 there); slopes below 3 std.err.: 0
+   E=-0.6053 slope=1.096e-01 ell_2n/2n=1.095e-01
+   E=3.2427 slope=1.286e-01 ell_2n/2n=1.286e-01
+   E=3.2205 slope=1.377e-01 ell_2n/2n=1.377e-01
+   E=1.7553 slope=1.391e-01 ell_2n/2n=1.391e-01
+   E=1.7627 slope=1.405e-01 ell_2n/2n=1.405e-01
+lambda=6 n=2^16 windows=24 grid 1500 on [-2.2,8.2]: min slope 1.806e-01 at E=-0.3245 (ell_n=11808.515, ell_2n=23647.462 there); slopes below 3 std.err.: 0
+   E=-0.3245 slope=1.806e-01 ell_2n/2n=1.804e-01
+   E=6.1651 slope=2.488e-01 ell_2n/2n=2.489e-01
+   E=6.1235 slope=2.653e-01 ell_2n/2n=2.653e-01
+   E=6.1096 slope=2.677e-01 ell_2n/2n=2.676e-01
+   E=6.1165 slope=2.680e-01 ell_2n/2n=2.679e-01

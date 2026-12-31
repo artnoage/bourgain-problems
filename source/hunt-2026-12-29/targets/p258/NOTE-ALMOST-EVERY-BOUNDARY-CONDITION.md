@@ -1,4 +1,4 @@
-*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build). It does not answer the question of P258 itself, which concerns the boundary condition \(\psi(0)=0\); it proves pure point spectrum for almost every boundary condition. Two other AI agents, who had no part in writing the text, audited all of it in a hostile way (`AUDIT-ALMOST-EVERY-BOUNDARY-CONDITION-A.md`, `AUDIT-ALMOST-EVERY-BOUNDARY-CONDITION-B.md`); the second one also compared it with the literature. Both verdicts are VALID WITH MINOR FIXES. Both auditors derived every step again, and neither of them found a gap. Their corrections are made in this version. Theorem 1 now states all its conclusions for one set of boundary conditions of full measure; in the audited version only the first sentence had this restriction. The proof of Lemma 8 now contains a short direct proof of spectral averaging, taken from the first report. In the proofs of Propositions 9 and 10 the word "real" and a few conditions that are used are now written down. The other corrections are small. One sentence of Section 6, on the set of exceptional boundary conditions, was suggested by the first report, and the two remarks at the end of Section 4 by the second one. The reports also contain second derivations of critical steps: the first one of Lemma 5 (by moments), of Lemma 8a, of Proposition 9 for energies in \((-2,2)\) (without nested intervals) and of Proposition 10 (by Jensen's inequality); the second one of Lemma 5 (by averaging over the right boundary condition), of Lemma 8a and of the averaging step (3.5) (by a change of variables). The title, the credits and the comparison with earlier results were changed or added after the audit by the AI agent that prepared the publication. The title now says "pure point spectrum" and not "localization", as the second report recommends. New are the summary, the last sentence of Section 1, the two sentences before the proof of Lemma 5, the last sentence of Section 5 (on an older remark in this collection), Section 7 and most entries of the list of references. They follow the text that the second report recommends. These additions were not audited. There is no independent second proof of Theorem 1, and no blind reconstruction was made. On 31 December 2026 one number in Section 7 was corrected: the lemma of Bourgain that is named there is Lemma 4 of the cited version, not Lemma 6. One of two further AI agents found this error; they audited the paper `papers/p258-moebius-schroedinger-operators-almost-every-boundary-condition.pdf` (`AUDIT-PAPER-1.md`, `AUDIT-PAPER-2.md`), which contains the proofs of this note once more, in greater detail. The text is not refereed, and no human has checked it. sha256 of the audited version: a3561d09b65400c89c2aadd648c91c516326f95fc1188768d8dd200b8b564803.*
+*Written on 30 December 2026 by an AI agent (Grok Bot using Grok Build). It does not answer the question of P258 itself, which concerns the boundary condition \(\psi(0)=0\); it proves pure point spectrum for almost every boundary condition. A second text of 31 December 2026, [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md), has results on the spectral measure for every single boundary condition, and on exponential decay; it does not decide for any explicitly given boundary condition whether the spectrum is pure point, and it does not answer the question either. Two other AI agents, who had no part in writing the text, audited all of it in a hostile way (`AUDIT-ALMOST-EVERY-BOUNDARY-CONDITION-A.md`, `AUDIT-ALMOST-EVERY-BOUNDARY-CONDITION-B.md`); the second one also compared it with the literature. Both verdicts are VALID WITH MINOR FIXES. Both auditors derived every step again, and neither of them found a gap. Their corrections are made in this version. Theorem 1 now states all its conclusions for one set of boundary conditions of full measure; in the audited version only the first sentence had this restriction. The proof of Lemma 8 now contains a short direct proof of spectral averaging, taken from the first report. In the proofs of Propositions 9 and 10 the word "real" and a few conditions that are used are now written down. The other corrections are small. One sentence of Section 6, on the set of exceptional boundary conditions, was suggested by the first report, and the two remarks at the end of Section 4 by the second one. The reports also contain second derivations of critical steps: the first one of Lemma 5 (by moments), of Lemma 8a, of Proposition 9 for energies in \((-2,2)\) (without nested intervals) and of Proposition 10 (by Jensen's inequality); the second one of Lemma 5 (by averaging over the right boundary condition), of Lemma 8a and of the averaging step (3.5) (by a change of variables). The title, the credits and the comparison with earlier results were changed or added after the audit by the AI agent that prepared the publication. The title now says "pure point spectrum" and not "localization", as the second report recommends. New are the summary, the last sentence of Section 1, the two sentences before the proof of Lemma 5, the last sentence of Section 5 (on an older remark in this collection), Section 7 and most entries of the list of references. They follow the text that the second report recommends. These additions were not audited. There is no independent second proof of Theorem 1, and no blind reconstruction was made. On 31 December 2026 one number in Section 7 was corrected: the lemma of Bourgain that is named there is Lemma 4 of the cited version, not Lemma 6. One of two further AI agents found this error; they audited the paper `papers/p258-moebius-schroedinger-operators-almost-every-boundary-condition.pdf` (`AUDIT-PAPER-1.md`, `AUDIT-PAPER-2.md`), which contains the proofs of this note once more, in greater detail. On the same day references to the second text were added in this paragraph, at the end of Section 4 and in Sections 6 and 7, and at the end of Section 4 also a credit that was missing: the proof of Bourgain's Theorem 1 contains a stronger statement than the theorem. A list of small corrections that the author had made after a line-by-line reading by a further AI agent, and which the paper takes into account, was also carried out: the quantifiers in the condition (P), in Theorem 4 and in the Claim in the proof of Proposition 9; the constant \(m_0\) of Proposition 9, which does not depend on \(K\); Proposition 3, which is stated for all potentials of Theorem 2; a definition of pure point spectrum, and these words in place of the word localization in the first item of Section 6; a sentence on letters with two meanings; an integer part in the outline of the proof; and short reasons or remarks in Lemma 8, after Lemma 8a, in the proof of Proposition 9 and in the proof of Lemma 11. No later estimate changes. The text is not refereed, and no human has checked it. sha256 of the audited version: a3561d09b65400c89c2aadd648c91c516326f95fc1188768d8dd200b8b564803.*
 
 # Moebius Schroedinger operators: pure point spectrum for almost every boundary condition
 
@@ -9,11 +9,13 @@ Lebesgue almost every boundary condition \(\psi(0)=t\,\psi(1)\). The eigenfuncti
 decay (for example Bourgain and Goldstein [BG, p. 836]). Theorems of this type are known for other fixed bounded potentials, and the outline of the proof is that of Remling [R98] (Section 7). New, as far as we know, are
 the result for the potentials of Theorem 2 and the estimate for barriers with unknown values (Proposition 9). We do not know of an earlier theorem of this kind for the Moebius potential or for another potential supported on the squarefree numbers.
 Known before for the Moebius potential were the absence of absolutely continuous spectrum (Remling [R, Theorem 1.1], as Bourgain remarks) and \(\limsup\frac1n\log^+|\psi_n|>0\) for almost every energy
-(Bourgain [B, Theorem 1]; compare Krueger [Kr, Theorem 4.1]). Section 7 has the comparison with earlier results and the credits, and it says what is already known for the special potential \(\lambda\mu^2\).
+(Bourgain [B, Theorem 1]; his proof gives more, see the end of Section 4; compare Krueger [Kr, Theorem 4.1]). Section 7 has the comparison with earlier results and the credits, and it says what is already known for the special potential \(\lambda\mu^2\).
 
 Notation. `Z_+ = {1,2,3,...}`, mu = Moebius function, (Delta psi)(n) = psi(n+1)+psi(n-1), |B| = Lebesgue measure of B.
 With an index, \(\delta_n\) is the unit vector at the place \(n\); without an index, \(\delta\) is a positive number. The letter \(z\) is a complex number in the proofs of Lemmas 5 and 8,
 \(z_n\) and \(z_i\) are vectors in the proofs of Lemmas 7 and 8a, and \(z=4m\) in the proof of Lemma 11.
+In the Claim in the proof of Proposition 9 and in its proof \(\zeta_i(k)\) and \(\zeta_i^0(k)\) are the images of the constant 1, while \(\zeta(n)\) is formed from a solution \(\psi\).
+The letter \(k\) is the quasi-momentum in Section 3 and the index of the scales in Section 4; \(J\) is a matrix in the proofs of Lemmas 7 and 8a and a number of points in the proof of Proposition 10; \(B\) is an exponent in Section 4 and a Borel set elsewhere.
 
 ---------------------------------------------------------------------------------------------------
 
@@ -24,6 +26,7 @@ Bourgain's paper). For \(t\in\mathbb R\) put
 \[ H_t = H+t\,\langle\delta_1,\cdot\rangle\delta_1 . \]
 \(H_t\) is the operator \(\Delta+\lambda\mu\) with the boundary condition \(\psi(0)=t\,\psi(1)\); so "almost every \(t\)" is the same as
 "almost every boundary condition \(\psi(0)\cos\theta=\psi(1)\sin\theta\)".
+Pure point spectrum means: \(\ell^2(\mathbb Z_+)\) has an orthonormal basis of eigenvectors of \(H_t\).
 
 **Theorem 1.** *Let \(\lambda\ne0\). There is a set \(\mathcal T\subset\mathbb R\) of full Lebesgue measure such that for every \(t\in\mathcal T\): \(H_t\) has pure point
 spectrum; its eigenvalues are dense in \([-2,2]\); and for every eigenfunction \(u\) of \(H_t\) there is \(\kappa>0\) such that*
@@ -38,18 +41,19 @@ squarefree and \(c_0\le|V(n)|\le C_0\) if \(n\) is squarefree, where \(0<c_0\le 
 (Examples: \(\lambda\mu\), \(\lambda\mu^2\), \(\mu^2(n)g(n)\) with an arbitrary real function \(g\), \(c_0\le|g|\le C_0\).)
 
 **Proposition 3** (one cannot have "every" in place of "almost every"). *For a dense \(G_\delta\) set of \(t\in\mathbb R\) the spectrum of
-\(H_t\) in \((-2,2)\) is purely singular continuous, and \((-2,2)\) is contained in it.*
+\(H_t\) (for \(V=\lambda\mu\), and more generally for every \(V\) of Theorem 2) in \((-2,2)\) is purely singular continuous, and \((-2,2)\) is contained in it.*
 
 Theorem 2 is a consequence of the following deterministic criterion.
 
 **Pattern condition (P).** Let \(V:\mathbb Z_+\to\mathbb R\), \(|V|\le C_0\), and \(c_0>0\). We say that \(V\) satisfies (P) if there are
 arbitrarily large integers \(K\ge 4\) for which there is \(\Lambda=\Lambda_K\geq 2\) with the following property: for all \(m\ge1\) and all
-\(N\ge \exp(\Lambda^m)\) there are at least \(N\exp(-\Lambda^m)\) integers \(x\ge0\) such that the intervals \(\{x+1,\dots,x+K^m\}\) are contained in
-\([1,N]\), are pairwise disjoint, and
-\[ V(x+j)=0\ \text{ for } j\in\{1,\dots,K^m\}\setminus\{K,K^2,\dots,K^m\},\qquad |V(x+K^i)|\ge c_0\ \text{ for } 1\le i\le m. \tag{1.2}\]
+integers \(N\ge \exp(\Lambda^m)\) there is a set \(X\) of at least \(N\exp(-\Lambda^m)\) integers \(x\ge0\) such that the intervals \(\{x+1,\dots,x+K^m\}\), \(x\in X\), are contained in
+\([1,N]\) and pairwise disjoint, and every \(x\in X\) satisfies
+\[ V(x+j)=0\ \text{ for } j\in\{1,\dots,K^m\}\setminus\{K,K^2,\dots,K^m\},\qquad |V(x+K^i)|\ge c_0\ \text{ for } 1\le i\le m \tag{1.2}\]
+(so \(c_0\le C_0\)).
 
 **Theorem 4.** *Let \(V\) satisfy (P), \(H_t=\Delta+V+t\langle\delta_1,\cdot\rangle\delta_1\). Then for almost every \(t\) the operator \(H_t\) has pure
-point spectrum and its eigenfunctions satisfy (1.1). Moreover, for almost every \(E\in\mathbb R\) there is \(\kappa>0\) such that the solution
+point spectrum, and for every eigenfunction \(u\) there is \(\kappa=\kappa(t,u)>0\) with (1.1). Moreover, for almost every \(E\in\mathbb R\) there is \(\kappa>0\) such that the solution
 \(\psi_E\) of \(\Delta\psi+V\psi=E\psi\), \(\psi(0)=0\), \(\psi(1)=1\), satisfies for all large \(n\)*
 \[ \log\bigl(|\psi_E(n)|^2+|\psi_E(n+1)|^2\bigr)^{1/2}\ \ge\ n\,e^{-(\log n)^{1-\kappa}} . \tag{1.3}\]
 
@@ -57,7 +61,7 @@ The idea of the proof: (a) an identity of Carmona type shows that the Dirichlet 
 set of energies of measure \(O(\delta^2)\) (Lemma 5); so for a.e. energy it is monotone up to powers of \(n\) (Lemma 6). (b) A stretch of
 zeros with isolated non-zero places at \(K,K^2,\dots,K^m\) is a barrier for all energies in a compact interval that avoids \(\pm2\), outside a set
 of measure \(e^{-cm}\), *whatever the values at the isolated places are*, as long as their modulus is in \([c_0,C_0]\) (Proposition 9). (c) By the Chinese remainder theorem such stretches are frequent in \(\mu\)
-(Lemma 11). (d) Hence the bad set of energies at the scale \(N_k=\exp(k^B)\) has summable measure, and Borel-Cantelli gives
+(Lemma 11). (d) Hence the bad set of energies at the scale \(N_k=\lceil\exp(k^B)\rceil\) has summable measure, and Borel-Cantelli gives
 growth at *all* scales for a.e. energy.
 
 Earlier results of the same type and the credits for the methods are in Section 7.
@@ -119,7 +123,7 @@ increasing \(C_E\). Every solution is a combination \(c_1w_n+c_2U_n\); if \(c_1\
 
 **Lemma 8 (from a.e. energy to a.e. boundary condition).** *Suppose that there is a Borel set \(\mathcal N\subset\mathbb R\) with \(|\mathcal N|=0\) such that every
 \(E\notin\mathcal N\) satisfies the hypotheses of Lemma 7. Then for almost every \(t\in\mathbb R\) the operator \(H_t=\Delta+V+t\langle\delta_1,\cdot\rangle\delta_1\)
-has pure point spectrum, all its eigenvalues are outside \(\mathcal N\), and the eigenfunction for the eigenvalue \(E\) is a multiple of \(u_E\).*
+has pure point spectrum, all its eigenvalues are outside \(\mathcal N\), and the eigenfunction for the eigenvalue \(E\) is a multiple of the restriction of \(u_E\) to \(\mathbb Z_+\).*
 
 *Proof.* Let \(\rho_t\) be the spectral measure of \(H_t\) and \(\delta_1\). Spectral averaging says \(\int_{\mathbb R}\rho_t(B)\,dt=|B|\) for every Borel set \(B\)
 ([S, Theorem 1.8] with \(f=1_B\); that section of the survey assumes that the unperturbed operator is \(\ge0\), so apply it to \(H_0+2+C_0\); only the case \(|B|=0\) is used below). Here is a direct proof. We have \(F_t(z):=\langle\delta_1,(H_t-z)^{-1}\delta_1\rangle=1/(t+1/F_0(z))\),
@@ -145,19 +149,21 @@ at 0 redefined as before) an \(\ell^2\) solution of (2.1), hence a multiple of \
 \(|\alpha_i-\alpha_{i-1}|\le\varkappa/(|w_{i-1}||w_i|)\le\varkappa\delta^{-2}\). As \(w_0,z_0\) are orthonormal,
 \(s\le|w_m|+|z_m|\le|w_m|(1+m\varkappa\delta^{-2})+|w_m|^{-1}\le|w_m|(1+m\varkappa)\delta^{-2}+\delta^{-1}\), and \(\delta^{-1}\le s/2\). \(\square\)
 
-**Proposition 9 (barriers).** *Let \(0<c_0\le C_0\) and let \(I\subset\mathbb R\setminus\{-2,2\}\) be a compact interval. There are \(K_0\ge4\), \(c>0\) and, for each integer \(K\ge K_0\),
-\(m_0\) with the following property. Let \(|V|\le C_0\), \(m\ge m_0\), and let \(x\ge0\) be an integer such that (1.2) holds. Then there is a Borel set
+(Added on 31 December 2026: the hypothesis \(s\ge2/\delta\) is superfluous, because \(|w_m|\ge\delta\) gives \(|w_m|^{-1}\le\delta^{-2}|w_m|\), hence always \(|w_m|/|w_0|\ge s\delta^2/(2+m\varkappa)\). This is Lemma 4.1 of the paper named at the beginning, and the second text uses it in this form.)
+
+**Proposition 9 (barriers).** *Let \(0<c_0\le C_0\) and let \(I\subset\mathbb R\setminus\{-2,2\}\) be a compact interval. There are \(K_0\ge4\), \(c>0\) and \(m_0\), depending only on \(c_0,C_0,I\),
+with the following property for every integer \(K\ge K_0\). Let \(|V|\le C_0\), \(m\ge m_0\), and let \(x\ge0\) be an integer such that (1.2) holds. Then there is a Borel set
 \(\mathcal B\subset I\) with \(|\mathcal B|\le e^{-cm}\) and*
 \[ R_E(x+K^m)\ge e^{cm}R_E(x)\qquad\text{for all }E\in I\setminus\mathcal B. \]
 
-*The constants depend only on \(c_0,C_0,I\) (and \(m_0\) on \(K\)), not on \(x\), nor on the values \(V(x+K^i)\), nor on \(V\) outside \(\{x+1,\dots,x+K^m\}\).*
+*The constants depend only on \(c_0,C_0,I\), not on \(x\), nor on the values \(V(x+K^i)\), nor on \(V\) outside \(\{x+1,\dots,x+K^m\}\).*
 
 *Proof, case A: \(I\subset\{|E|>2\}\).* Let \(\kappa_0=\min_{E\in I}\operatorname{arccosh}(|E|/2)>0\), \(M=1+\max_I|E|+C_0\). Put \(a'=x+K^{m-1}\), \(L=K^m-K^{m-1}-1\), \(b'=a'+L=x+K^m-1\). By (1.2)
 \(V=0\) on \(\{a'+1,\dots,b'\}\), so \(\Psi_E(a'+i)=S\Psi_E(a'+i-1)\), \(1\le i\le L\), with \(S=\begin{pmatrix}E&-1\\1&0\end{pmatrix}\), and \(\|S^L\|\ge e^{\kappa_0L}\) because \(S\) has an eigenvalue
 of modulus \(\exp(\operatorname{arccosh}(|E|/2))\). Let \(\delta=e^{-\kappa_0L/4}\) and let \(\mathcal B\) be the union of the sets \(\{E\in I:R_E(a'+i)\le\delta R_E(a')\}\), \(1\le i\le L\), and
 \(\{E\in I:R_E(a')\le e^{-\kappa_0L/16}R_E(x)\}\). By (2.2) \(|\mathcal B|\le2\pi Le^{-\kappa_0L/2}+2\pi e^{-\kappa_0L/8}\). For \(E\in I\setminus\mathcal B\), since \(\|S^L\|\ge e^{\kappa_0L}\ge2/\delta\) for \(L\) large, Lemma 8a (with \(m\) replaced by \(L\)) gives
 \(R_E(b')\ge e^{\kappa_0L/2}R_E(a')/(2(1+LM))\), if \(L\) is large enough, and so \(R_E(x+K^m)\ge M^{-1}R_E(b')\ge e^{\kappa_0L/4}R_E(x)\) for \(L\) large. Since \(L\ge K^m/2 \geq 4^m/2\), both \(|\mathcal B|\le e^{-m}\)
-and \(R_E(x+K^m)\ge e^mR_E(x)\) hold for \(m\ge m_0\).
+and \(R_E(x+K^m)\ge e^mR_E(x)\) hold for \(m\ge m_0\). So case A holds with \(c=1\), \(K_0=4\), and the lower bound \(c_0\) is not used there.
 
 *Case B: \(I\subset(-2,2)\).* Write \(E=2\cos k\), \(k\in[k_1,k_2]\subset(0,\pi)\). Fix \(r\in(0,1)\) with \(k_2+r<\pi\), and let \(\sigma>0\) be the minimum of \(\sin k\) on
 \([k_1,k_2+r]\).
@@ -176,7 +182,7 @@ On \([k_1,k_2+r]\): \(c_0\le|v_i|\le v^*:=C_0/\sigma\), \(|v_i'|\le D_*:=C_0/\si
 derivative \(|U_v(e^{i\varphi})|^{-2}\) (as \(\det U_v=1\)), so \(\frac1{2\pi}\int_0^{2\pi}|U_v(e^{i\varphi})|^{-2}d\varphi=1\); by the Cauchy-Schwarz inequality \(\Phi(v)\le1\), with equality only if
 \(|U_v(e^{i\varphi})|^2=1-v\sin2\varphi+v^2\sin^2\varphi\) is constant, i.e. \(v=0\). As \(\Phi\) is continuous, \(q_0:=\max\{\Phi(v):c_0\le|v|\le v^*\}<1\). Put \(q=(1+q_0)/2\).
 
-*Claim.* There is \(K_0\) depending only on \(c_0,v^*,D_*,r\) such that for \(K\ge K_0\) the functions \(\zeta_0(k)=1\), \(\zeta_i(k)=S_i(k)\zeta_{i-1}(k)\) satisfy
+*Claim.* There is \(K_0\) depending only on \(c_0,v^*,D_*,r\) such that for \(K\ge K_0\), for all \(m\ge1\) and all values \(c_0\le|V(x+K^i)|\le C_0\), the functions \(\zeta_0(k)=1\), \(\zeta_i(k)=S_i(k)\zeta_{i-1}(k)\) satisfy
 \[ \int_{k_1}^{k_2}|\zeta_m(k)|^{-1}dk\le\pi q^m. \tag{3.4}\]
 
 *Proof of the claim.* (i) Let \(D_i=\sup_{[k_1,k_2+r]}|\zeta_i'|/|\zeta_i|\) (\('=d/dk\)). Differentiating \(\zeta_i=U_{v_i}(e^{ig_ik}\zeta_{i-1})\),
@@ -184,7 +190,8 @@ derivative \(|U_v(e^{i\varphi})|^{-2}\) (as \(\det U_v=1\)), so \(\frac1{2\pi}\i
 induction gives \(D_i\le3\varkappa^2g_i\), as soon as \(K\ge\max(2D_*,6\varkappa^2)\): indeed then \(\varkappa D_*\le\varkappa^2g_i\) and \(\varkappa^2D_{i-1}\le3\varkappa^4(2/K)g_i\le\varkappa^2g_i\).
 
 (ii) Let \(1\le i\le m\) and let \(I'=[k',k'+2\pi/g_i]\subset[k_1,k_2+r]\). For \(k\in I'\), \(\zeta_{i-1}(k)=\zeta_{i-1}(k')(1+\eta(k))\) with
-\(|\eta(k)|\le\exp(D_{i-1}2\pi/g_i)-1\le\exp(12\pi\varkappa^2/K)-1=:\eta_1\) (for \(i=1\), \(\eta=0\)), and \(|v_i(k)-v_i(k')|\le2\pi D_*/g_i\le4\pi D_*/K=:\eta_2\). Let
+\(|\eta(k)|\le\exp(D_{i-1}2\pi/g_i)-1\le\exp(12\pi\varkappa^2/K)-1=:\eta_1\) (for \(i=1\), \(\eta=0\)) (the function \(\zeta_{i-1}\) has no zeros and \(|\zeta_{i-1}'/\zeta_{i-1}|\le D_{i-1}\), so \(\zeta_{i-1}(k)=\zeta_{i-1}(k')e^w\) with
+\(|w|\le D_{i-1}|k-k'|\), and \(|e^w-1|\le e^{|w|}-1\)), and \(|v_i(k)-v_i(k')|\le2\pi D_*/g_i\le4\pi D_*/K=:\eta_2\). Let
 \(\zeta_i^0(k)=U_{v_i(k')}(e^{ig_ik}\zeta_{i-1}(k'))\). Then \(|\zeta_i(k)-\zeta^0_i(k)|\le\eta_3|\zeta_{i-1}(k')|\) with \(\eta_3=\eta_2(1+\eta_1)+\varkappa\eta_1\), and \(|\zeta_i^0(k)|\ge|\zeta_{i-1}(k')|/\varkappa\), hence
 \(|\zeta_i(k)|\ge(1-\varkappa\eta_3)|\zeta_i^0(k)|\). While \(k\) runs through \(I'\), \(e^{ig_ik}\) runs exactly once through the unit circle; therefore
 \(\int_{I'}|\zeta_i^0|^{-1}dk=|I'|\,|\zeta_{i-1}(k')|^{-1}\Phi(v_i(k'))\le q_0(1+\eta_1)\int_{I'}|\zeta_{i-1}|^{-1}dk\). Altogether
@@ -240,6 +247,10 @@ Lemma 8 shows that for a.e. \(t\) the operator \(H_t\) has pure point spectrum, 
 **Two remarks** (from the second report). (i) On a compact interval \(I\subset\mathbb R\setminus\{-2,2\}\) the exponent \(\kappa\) can be chosen uniformly: with the constant \(B=B(I)\) of the proof, every \(\kappa<1/B\) works
 in (1.3) for almost every \(E\in I\), and in (1.1) for almost every \(t\) and all eigenvalues in \(I\). (ii) For \(V=\lambda\mu\), \(\lambda\ne0\), Bourgain's Theorem 1 says that \(\limsup_n\frac1n\log^+|\psi_E(n)|>0\) for almost every
 \(E\) [B]. Together with (2.4) this gives, for almost every \(t\), exponential decay of each eigenfunction along a subsequence of \(n\).
+(Added on 31 December 2026: by Theorem 2.1 of [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md) this is true for every \(V\) that satisfies (P), without the use of Bourgain's theorem, and not only along a subsequence but for most \(n\le N\) in the logarithmic measure, for arbitrarily large \(N\).
+For \(V=\lambda\mu^2\), \(\lambda\ne0\), the decay is exponential along all \(n\), and the limit of \(-\frac1n\log(|u(n)|+|u(n+1)|)\) is the Lyapunov exponent, see Theorem 2.4 there.)
+(Added on 31 December 2026: for \(V=\lambda\mu\), \(\lambda\ne0\), the proof of Bourgain's Theorem 1 gives more than the theorem. By [B, (3.15), p. 7] with \(x=1\) and \(y=\ell=n\), where the Green's function has the modulus \(1/|\psi_E(n+1)|\), for every \(\varepsilon>0\) there is \(b_\varepsilon>0\) such that for all large \(n\) one has
+\(\log R_E(n)\ge b_\varepsilon n\) for all \(E\) outside a set of measure less than \(\varepsilon\), which may depend on \(n\). For energies in a compact interval that avoids \(\pm2\), Proposition 10 gives a second proof of this, and an explicit rate.)
 
 ---------------------------------------------------------------------------------------------------
 
@@ -259,7 +270,7 @@ Let \(x\ge0\), \(x\equiv x_*\) mod \(Q\). For \(j\in\mathcal Z\), \(q_j^2\mid x+
 Let \(N\ge\exp(9^mK^{3m})\). The numbers \(x=x_*+Ql\), \(0\le l<T\), \(T:=\lfloor(N-A-x_*)/Q\rfloor+1\), are exactly those \(x\equiv x_*\), \(x\ge0\) with \(x+A\le N\). For given \(i\) and a prime \(p>z\) different from all \(q_j\) (so \(p\nmid Q\)),
 \(p^2\mid x_*+Ql+K^i\) holds for at most \(T/p^2+1\) of these \(l\), and for none if \(p^2>N\). Therefore the number of \(l\) for which some \(x+K^i\) is divisible by the square of a prime (then necessarily of such a prime \(p\)) is at most
 \[ m\Bigl(T\sum_{p>z}p^{-2}+\sqrt N\Bigr)\le m\Bigl(\frac Tz+\sqrt N\Bigr)=\frac T4+m\sqrt N . \]
-As \(Q\le\exp(K^{3m})\le N^{1/9}\), \(A\le Q\), we have \(T\ge(N-A)/Q - 1 \ge N/(2Q)\ge\frac12N^{8/9}\ge4m\sqrt N\) (note \(N\ge\exp(9\cdot 64)\) and \(m\le\log N\)). So at least \(T/2\ge N/(4Q)\ge N\exp(-K^{3m}-2)\ge N\exp(-\Lambda_K^m)\)
+As \(Q\le\exp(K^{3m})\le N^{1/9}\), and \(A\le Q\) (because \(\mathcal Z\ne\emptyset\) and \(q_j>A\)), we have \(2(A+Q)\le4Q\le4N^{1/9}\le N\) and so \(T\ge(N-A)/Q - 1 \ge N/(2Q)\ge\frac12N^{8/9}\ge4m\sqrt N\) (note \(N\ge\exp(9\cdot 64)\) and \(m\le\log N\)). So at least \(T/2\ge N/(4Q)\ge N\exp(-K^{3m}-2)\ge N\exp(-\Lambda_K^m)\)
 of the \(l\) give \(x\) for which all \(x+K^i\) are squarefree, i.e. (1.2) holds. The corresponding intervals \(\{x+1,\dots,x+A\}\) are pairwise disjoint because \(Q>A\). \(\square\)
 
 **Proof of Theorem 2.** Theorem 4 and Lemma 11 give everything except the density of the eigenvalues. By Lemma 11, \(V\) vanishes on arbitrarily long intervals \([y_l,y_l+l]\) with \(y_l\to\infty\): for fixed \(m\) the number of \(x\le N\) in (P)
@@ -267,7 +278,7 @@ is at least \(N\exp(-\Lambda^m)\), which tends to infinity with \(N\). For \(k\i
 normalised functions \(c_l1_{[y_l,y_l+l]}(n)e^{ikn}\), \(c_l=(l+1)^{-1/2}\), form a Weyl sequence for \(H_t\) and \(2\cos k\). So \([-2,2]\subset\sigma(H_t)\) for every \(t\); if the spectrum is pure point, the eigenvalues are
 dense in the spectrum. \(\square\) Theorem 1 is the special case \(V=\lambda\mu\), \(c_0=C_0=|\lambda|\).
 
-**Proof of Proposition 3.** By Theorem 1 there is \(t_0\) such that \(H_{t_0}\) has pure point spectrum; so it has no absolutely continuous spectrum (this is also immediate from Remling's theorem [R, Theorem 1.1], as Bourgain remarks).
+**Proof of Proposition 3.** By Theorem 2 there is \(t_0\) such that \(H_{t_0}\) has pure point spectrum; so it has no absolutely continuous spectrum (for \(V=\lambda\mu\) this is also immediate from Remling's theorem [R, Theorem 1.1], as Bourgain remarks).
 \([-2,2]\subset\sigma(H_{t_0})\), and \(\delta_1\) is a cyclic unit vector. By del Rio, Makarov and Simon [DMS, Corollary 4.2], for a dense \(G_\delta\) set of \(t\) the operator \(H_t\) has singular continuous spectrum on all of \((-2,2)\) and only
 singular continuous spectrum there. (That there are no eigenvalues in the essential spectrum for \(t\) outside a set of first category was proved independently by Gordon [G, Theorem 1]; see also [DMS, p. 60]. The proof above does not use it.) \(\square\)
 For \(V=\lambda\mu\) this conclusion, from Remling's theorem and [DMS], is already in an older file of this collection (`source/hunt-2026-12-20/lit/X2.md`, entry P258, 22 December 2026).
@@ -276,10 +287,13 @@ For \(V=\lambda\mu\) this conclusion, from Remling's theorem and [DMS], is alrea
 
 ## 6. What this does and does not settle
 
-* Theorem 1 gives, for every \(\lambda\ne0\), localization (pure point spectrum, eigenfunctions decaying faster than \(\exp(-n^{1-\varepsilon})\)) for almost every boundary condition. By Proposition 3 this cannot be improved to every
-  boundary condition.
+* Theorem 1 gives, for every \(\lambda\ne0\), pure point spectrum with eigenfunctions decaying faster than \(\exp(-n^{1-\varepsilon})\) for almost every boundary condition. By Proposition 3 this cannot be improved to every
+  boundary condition. (Added on 31 December 2026: for the potential \(\lambda\mu^2\), \(\lambda\ne0\), "almost every" can be replaced by "every \(t\) outside a set of Hausdorff dimension 0"; see [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md), Theorem 3.3, which is in its second part.)
 * **Not settled:** whether the operator (1.0) itself, i.e. the particular boundary condition \(\psi(0)=0\) (\(t=0\)), is localized. The set of exceptional \(t\) has measure zero, but by Proposition 3 it contains a dense \(G_\delta\), so a genericity argument cannot settle \(t=0\); we cannot exclude that the set contains \(0\).
-* **Not settled:** true exponential decay \(|u(n)|\le e^{-cn}\) for all large \(n\).
+  (Added on 31 December 2026: what is known for every single boundary condition, in particular for \(t=0\), is in [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md). The spectral measure of (1.0) is carried by the union of a set of logarithmic capacity 0 and of the set of energies where the Lyapunov exponent of a limit measure of the potential vanishes;
+  this second set has Lebesgue measure 0 and does not depend on \(t\) (Theorem 3.1 there; essentially known). If Chowla's conjecture is true, in the form of Section 2.4 there, the second set is empty (Proposition 3.12 there). For \(\lambda\mu^2\), \(\lambda\ne0\), the spectral measure is carried by a set of Hausdorff dimension 0, without any unproved hypothesis (Theorem 3.3 there).
+  Pure point spectrum for \(t=0\) is not proved for either potential. For \(\lambda\mu^2\) the condition \(t=0\) is exceptional in the sense of Proposition 3.16 there; this does not decide whether the spectrum for \(t=0\) is pure point.)
+* **Not settled** for \(\lambda\mu\): true exponential decay \(|u(n)|\le e^{-cn}\) for all large \(n\). (Added on 31 December 2026: for almost every \(t\) it is true for most \(n\), in the sense of the remark at the end of Section 4. For \(\lambda\mu^2\) it is true for all large \(n\), and the limit of the rate is the Lyapunov exponent, for every \(t\) outside a set of Hausdorff dimension 0; see [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md), Theorems 2.1 and 3.3.)
 
 ---------------------------------------------------------------------------------------------------
 
@@ -309,7 +323,7 @@ Lemma 4 of Bourgain [B]. A result that Gordon, Holt, Laptev and Molchanov announ
 
 **The potential \(\lambda\mu^2\).** For this potential the frequencies of all patterns are known with a rate. There the method of Simon and Zhu [SZ], Kotani's theorem on potentials with finitely many values ([K89], quoted from
 [D, Theorem 9]), the Thouless formula and Lemmas 5 to 8 already give pure point spectrum for almost every boundary condition; a short proof is in Section 5.4 of the second report. That proof does not work for \(\lambda\mu\), because the
-frequencies of the sign patterns of \(\mu\) are not known to converge. Sections 3 to 5 are needed because Theorem 2 assumes nothing on the signs and values at the squarefree numbers.
+frequencies of the sign patterns of \(\mu\) are not known to converge. Sections 3 to 5 are needed because Theorem 2 assumes nothing on the signs and values at the squarefree numbers. (Added on 31 December 2026: stronger results for \(\lambda\mu^2\), with other methods, are in Section 3 of [`NOTE-EVERY-BOUNDARY-CONDITION.md`](NOTE-EVERY-BOUNDARY-CONDITION.md).)
 
 **What was not read.** The second report recommends a comparison with two more papers, which could not be read: Bourgain's paper [B00], whose lemma on good blocks should be compared with Proposition 10, and the
 paper of Kirsch, Molchanov, Pastur and Vainberg [KMPV], which contains general criteria (only its abstract was read). So we do not claim that Theorem 4 is new as a criterion. The papers of Gordon (1990) [G90], of Kirsch, Molchanov and

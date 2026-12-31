@@ -1,0 +1,23 @@
+v=3
+E=0, words m=2^ 4: exact E log||M||=    3.250  /sqrt(m)=0.8126 (limit 0.7679)   floating point product: 3.280
+E=0, words m=2^ 6: exact E log||M||=    6.403  /sqrt(m)=0.8003 (limit 0.7679)   floating point product: 6.398
+E=0, words m=2^ 8: exact E log||M||=   12.575  /sqrt(m)=0.7859 (limit 0.7679)   floating point product: 13.056
+E=0, words m=2^10: exact E log||M||=   24.954  /sqrt(m)=0.7798 (limit 0.7679)   floating point product: 30.885
+E=0, words m=2^12: exact E log||M||=   49.405  /sqrt(m)=0.7719 (limit 0.7679)   floating point product: 107.033
+E=0, words m=2^14: exact E log||M||=   97.167  /sqrt(m)=0.7591 (limit 0.7679)   floating point product: 393.873
+E=0, words m=2^16: exact E log||M||=  190.943  /sqrt(m)=0.7459 (limit 0.7679)   floating point product: 1492.039
+E=0, words m=2^18: exact E log||M||=  391.498  /sqrt(m)=0.7646 (limit 0.7679)   floating point product: 6132.524
+E=0, words m=2^20: exact E log||M||=  764.146  /sqrt(m)=0.7462 (limit 0.7679)   floating point product: 24571.892
+E= 5.0e-01  L(E)=0.33529  L*log(1/E)=0.2324   k([-E,E])=0.261295  k*log^2(1/E)=0.1255
+E= 1.0e-01  L(E)=0.16269  L*log(1/E)=0.3746   k([-E,E])=0.074039  k*log^2(1/E)=0.3925
+E= 1.0e-02  L(E)=0.09589  L*log(1/E)=0.4416   k([-E,E])=0.022293  k*log^2(1/E)=0.4728
+E= 1.0e-03  L(E)=0.06660  L*log(1/E)=0.4601   k([-E,E])=0.010032  k*log^2(1/E)=0.4787
+E= 1.0e-04  L(E)=0.05066  L*log(1/E)=0.4666   k([-E,E])=0.005712  k*log^2(1/E)=0.4846
+E= 1.0e-05  L(E)=0.04056  L*log(1/E)=0.4669   k([-E,E])=0.003636  k*log^2(1/E)=0.4819
+E= 1.0e-06  L(E)=0.03388  L*log(1/E)=0.4680   k([-E,E])=0.002509  k*log^2(1/E)=0.4788
+E= 1.0e-07  L(E)=0.02903  L*log(1/E)=0.4680   k([-E,E])=0.001843  k*log^2(1/E)=0.4789
+E= 1.0e-08  L(E)=0.02531  L*log(1/E)=0.4662   k([-E,E])=0.001411  k*log^2(1/E)=0.4787
+E= 1.0e-09  L(E)=0.02258  L*log(1/E)=0.4680   k([-E,E])=0.001108  k*log^2(1/E)=0.4760
+E= 1.0e-10  L(E)=0.02035  L*log(1/E)=0.4685   k([-E,E])=0.000896  k*log^2(1/E)=0.4753
+E= 1.0e-11  L(E)=0.01846  L*log(1/E)=0.4675   k([-E,E])=0.000735  k*log^2(1/E)=0.4718
+E= 1.0e-12  L(E)=0.01691  L*log(1/E)=0.4671   k([-E,E])=0.000617  k*log^2(1/E)=0.4710

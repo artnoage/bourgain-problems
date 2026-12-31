@@ -1,0 +1,9 @@
+5.1: max of diam{t: rho_t(I)>=s}/(|I|/s) = 0.9676 (must be <=1; =1 for a 1x1 matrix)
+(E4): max of int rho_t(I)dtau / (10 eps^beta) = 0.2292 (must be <=1)
+5.2: max of log||M_n||+log a_n-log(8 r^-3) = -2.075 (must be <=0), min of log||M_n||+log a_n = 1.41e-06 (must be >=0)
+5.3: lambda= 0.25  delta=0.00154  sqrt(9-delta^2)=2.99999960
+5.3: lambda= 0.50  delta=0.00500  sqrt(9-delta^2)=2.99999583
+5.3: lambda= 1.00  delta=0.01389  sqrt(9-delta^2)=2.99996785
+5.3: lambda= 2.00  delta=0.03125  sqrt(9-delta^2)=2.99983724
+5.3: lambda= 3.00  delta=0.04500  sqrt(9-delta^2)=2.99966248
+5.3: lambda=10.00  delta=0.08681  sqrt(9-delta^2)=2.99874387

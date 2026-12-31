@@ -1,0 +1,24 @@
+lambda=0.5
+N=       100  sup|F_N-F_ref|=1.506e-02   *loglogN=2.299e-02   *sqrt(N)=0.151
+N=      1000  sup|F_N-F_ref|=3.972e-03   *loglogN=7.676e-03   *sqrt(N)=0.126
+N=     10000  sup|F_N-F_ref|=9.041e-04   *loglogN=2.007e-03   *sqrt(N)=0.090
+N=    100000  sup|F_N-F_ref|=2.877e-04   *loglogN=7.031e-04   *sqrt(N)=0.091
+N=   1000000  sup|F_N-F_ref|=7.281e-05   *loglogN=1.912e-04   *sqrt(N)=0.073
+N=  10000000  sup|F_N-F_ref|=2.568e-05   *loglogN=7.138e-05   *sqrt(N)=0.081
+N= 100000000  sup|F_N-F_ref|=6.613e-06   *loglogN=1.927e-05   *sqrt(N)=0.066
+lambda=1
+N=       100  sup|F_N-F_ref|=1.827e-02   *loglogN=2.791e-02   *sqrt(N)=0.183
+N=      1000  sup|F_N-F_ref|=5.535e-03   *loglogN=1.070e-02   *sqrt(N)=0.175
+N=     10000  sup|F_N-F_ref|=1.157e-03   *loglogN=2.569e-03   *sqrt(N)=0.116
+N=    100000  sup|F_N-F_ref|=3.485e-04   *loglogN=8.515e-04   *sqrt(N)=0.110
+N=   1000000  sup|F_N-F_ref|=1.144e-04   *loglogN=3.003e-04   *sqrt(N)=0.114
+N=  10000000  sup|F_N-F_ref|=2.994e-05   *loglogN=8.323e-05   *sqrt(N)=0.095
+N= 100000000  sup|F_N-F_ref|=5.920e-06   *loglogN=1.725e-05   *sqrt(N)=0.059
+lambda=3
+N=       100  sup|F_N-F_ref|=2.104e-02   *loglogN=3.212e-02   *sqrt(N)=0.210
+N=      1000  sup|F_N-F_ref|=5.679e-03   *loglogN=1.098e-02   *sqrt(N)=0.180
+N=     10000  sup|F_N-F_ref|=1.179e-03   *loglogN=2.617e-03   *sqrt(N)=0.118
+N=    100000  sup|F_N-F_ref|=3.184e-04   *loglogN=7.780e-04   *sqrt(N)=0.101
+N=   1000000  sup|F_N-F_ref|=5.810e-05   *loglogN=1.526e-04   *sqrt(N)=0.058
+N=  10000000  sup|F_N-F_ref|=2.345e-05   *loglogN=6.519e-05   *sqrt(N)=0.074
+N= 100000000  sup|F_N-F_ref|=3.210e-06   *loglogN=9.352e-06   *sqrt(N)=0.032

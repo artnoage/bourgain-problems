@@ -1,0 +1,7 @@
+A(l)N=A(0): True
+SNS^-1=N : True
+S A(l)^-1 N A(l) S^-1 = N': True
+M(i)=M°(i)U(Y): ok on 3 random words of length 7, all Y
+entries of M_w = +-D_w, +-D_w' : ok for n=1..4
+D_w1 D_w2/D_w=(1+g12)(1+g21)-g11 g22: ok for (2,2),(3,2)
+A^-1 A(l)A(l) A^-1 = 1: True  A^-1 A(l)A(0) A^-1 = N': True  A^-1 A(0)A(l) A^-1 = N: True
