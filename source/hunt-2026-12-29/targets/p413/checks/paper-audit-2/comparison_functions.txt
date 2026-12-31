@@ -1,0 +1,17 @@
+(A1) max V0-log(28 d/|S''|): -0.253   ok
+(A1) min V0 on |z-xi*|<=d: 1.3814   ok
+(A1) max V0/L_a on B_a: 1.5919   ok
+(A1) max G'' on Z_*: 3.7533   ok
+(A1) second case: max V0-log(3.3 t_E/|S''|): -0.1939   ok
+(A1) second case: min V0 on |z|<=t_E/8: 1.2506   ok
+(A2) min G+ rho1/h on K_2: 0.1215   ok
+(A2) max G+ on |z-z2|=h/8, compared with log 9: 2.1972   ok
+(A3) rho1/rc=1e-02: V2<=1 on K_2 True, V2<=0 off K_2 True, V2=0 on |z|=rc True, min T' V2(xi_1): 0.2299   ok
+(A3) rho1/rc=3e-03: V2<=1 on K_2 True, V2<=0 off K_2 True, V2=0 on |z|=rc True, min T' V2(xi_1): 0.2309   ok
+(A3) rho1/rc=1e-03: V2<=1 on K_2 True, V2<=0 off K_2 True, V2=0 on |z|=rc True, min T' V2(xi_1): 0.231   ok
+(A3) rho1/rc=1e-05: V2<=1 on K_2 True, V2<=0 off K_2 True, V2=0 on |z|=rc True, min T' V2(xi_1): 0.231   ok
+(A3) rho1/rc=1e-10: V2<=1 on K_2 True, V2<=0 off K_2 True, V2=0 on |z|=rc True, min T' V2(xi_1): 0.231   ok
+(A3) test of the numerical Green function (symmetry, boundary values): True   ok
+(A3) max G2(xi_1,xi_a) T'/(1+j_a), |xi_a|<=rc/8: 2.392   ok
+(A3) max G2(xi_1,xi_a)-log(2.3 rc/|xi_1-xi_a|), |xi_a|>rc/8: -0.081   ok
+ALL OK

@@ -1,0 +1,62 @@
+# Exact (rational) check of the inequalities between exponents which are used in Sections 5 and 6 of the paper.
+# "l." = line of the .tex (sha256 ee62d762...). Every line has the form  smaller < larger.
+# The unspecified small constants are taken at the extreme values which the paper allows: tau4 = 1/100, tau1 = 1/300.
+from fractions import Fraction as Q
+b,beta,b1=Q(19,20),Q(9,10),Q(91,100)
+tau4,tau1=Q(1,100),Q(1,300)
+T=[]
+def lt(place,text,x,y): T.append((place,text,Q(x),Q(y)))
+# --- Section 5
+lt('l. 911','0.81 < (46/50)(1-3 tau4)  (B_J is empty)',Q(81,100),Q(46,50)*(1-3*tau4))
+lt('l. 923','(k+1)l: 1/50+45/46 < 0.999',Q(1,50)+Q(45,46),Q(999,1000))
+lt('l. 923','(k+1)M^b: 1/50+b < 0.999',Q(1,50)+b,Q(999,1000))
+lt('l. 924','rate: 1/1000 > 1/10^4 (loss against gain)',Q(1,10**4),Q(1,1000))
+lt('l. 984','U in Regime A: 0.81+1/400 < 0.82',Q(81,100)+Q(1,400),Q(82,100))
+lt('l. 984','b-0.82 > 1/10',Q(1,10),b-Q(82,100))
+lt('l. 986','Regime B: b < 0.97 (vr against M_0)',b,Q(97,100))
+lt('l. 986','U in Regime B: 0.81+tau1 b < 0.82',Q(81,100)+tau1*b,Q(82,100))
+lt('l. 1001','c3 <= 1/1000 < 1/200',Q(1,1000),Q(1,200))
+# --- Section 6, abstract part
+lt('l. 1028','(X1) Regime A: log(lambda) <= N^{1/400}, 1/400 < 1/300',Q(1,400),Q(1,300))
+lt('l. 1065','1/40 < 1/11 (holes against errors)',Q(1,40),Q(1,11))
+lt('l. 1068','|B| log(lambda M_0): 0.812+1/200 < 0.82',Q(812,1000)+Q(1,200),Q(82,100))
+lt('l. 1098','0.82-0.95 < -1/10',Q(82,100)-b,-Q(1,10))
+lt('l. 1096','1/21 < 1/20 (measure of H)',Q(1,21),Q(1,20))
+lt('l. 1101','1/200 < 1/190 and 1/200 < 1/21',Q(1,200),min(Q(1,190),Q(1,21)))
+lt('l. 1115','1/190 < 1/25 (second term of eta)',Q(1,190),Q(1,25))
+lt('l. 1117','holes are smaller than all powers of beta_N: 1/190 < 1/10',Q(1,190),Q(1,10))
+lt('l. 1128','gamma D/50 < gamma D/40',Q(1,50),Q(1,40))
+lt('l. 1143','Step 6: 1/190+1/1000 < 1/100',Q(1,190)+Q(1,1000),Q(1,100))
+lt('l. 1164','Step 7: 1/100+1/190 < 1/20',Q(1,100)+Q(1,190),Q(1,20))
+# --- Regime A (exponents of 1/lambda in units of c')
+lt('l. 1174','r_c <= r_0^2: 2/11 < 1/5',Q(2,11),Q(1,5))
+lt('l. 1174','8 delta_N <= r_c^2: 2/5 < 1/2',Q(2,5),Q(1,2))
+lt('l. 1182','lambda sigma_0 >> g: 1/12 < 1/11',Q(1,12),Q(1,11))
+lt('l. 1202','lambda/g << lambda^{1-c\'/6} (c\' <= 1/128): c\'/11 < 1-c\'/6',Q(1,128)/11,1-Q(1,128)/6)
+lt('l. 1204','lambda r_c << lambda^{1-c\'/6}: 1/6 < 1/5',Q(1,6),Q(1,5))
+lt('l. 1207','(X4): 1/5 < 8',Q(1,5),8)
+lt('l. 1180','cN^{-2} > 4 lambda^{-c\'/24}: 2/1000 < 1/24',Q(2,1000),Q(1,24))
+lt('l. 1212','D^{-1/2} <= N^{-1/20}: (1/2)(1/10) >= 1/20, and 1/25 < 1/20',Q(1,25),Q(1,20))
+# --- Regime B (powers of m_x)
+lt('l. 1220','g against G_1..G_3: b1 < 0.92',b1,Q(92,100))
+lt('l. 1220','0.92 < b',Q(92,100),b)
+lt('l. 1220','b < 0.96',b,Q(96,100))
+lt('l. 1220','(X1): tau1 b < 1/200',tau1*b,Q(1,200))
+lt('l. 1230','bad centres near a cut: 0.998+1/1000 < 0.9995',Q(998,1000)+Q(1,1000),Q(9995,10000))
+lt('l. 1230','size of a piece: 1/10^4+0.9995 < 1',Q(1,10**4)+Q(9995,10000),1)
+lt('l. 1262','loss in Lemma 6.2(a): 1/10^4+0.92 < 0.93',Q(1,10**4)+Q(92,100),Q(93,100))
+lt('l. 1262','loss against decay: 0.93 < 1',Q(93,100),1)
+lt('l. 1276','(12 m_x+1) m_x^C N^{4/5}: 4/5 < 0.812',Q(4,5),Q(812,1000))
+lt('l. 1312','N^{1/10} < N^{0.812}',Q(1,10),Q(812,1000))
+lt('l. 1326','vk = exp(-N^{1/11}): 1/11 < 1/10',Q(1,11),Q(1,10))
+lt('l. 1348','g r_0^{-3} r_c^2: 2*0.92 powers are negligible against 0.96',Q(92,100),Q(96,100))
+# --- Lemma 6.3
+lt('l. 1362','(20l)^{0.93} << w(l): 0.93 < 0.998',Q(93,100),Q(998,1000))
+lt('l. 1362','eigenvalue error e^{-w} << e^{-l^{b1}}: 0.91 < 0.998',b1,Q(998,1000))
+lt('l. 1367','m-localization against G^2, G^3: b1 < 0.93',b1,Q(93,100))
+lt('l. 1366','m <= m_x: (1/2)/b1 < 1',Q(1,2)/b1,1)
+ok=True
+for p,t,x,y in T:
+    good=x<y; ok&=good
+    print(('ok  ' if good else 'FAIL'),p.ljust(8),t,'  [',float(x),'<',float(y),']')
+print(len(T),'inequalities,','ALL OK' if ok else 'FAILURE')

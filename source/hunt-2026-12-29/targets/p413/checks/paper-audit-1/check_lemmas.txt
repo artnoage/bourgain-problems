@@ -1,0 +1,38 @@
+Lemma 1.1: 300 random cases, max lhs/rhs = 5.367e-05 (must be <= 1)
+Lemma 1.2: max |det|/Phi = 0.421, max ||inv|| |det|/Phi = 0.464 (must be <= 1)
+Lemma 1.3: max(lhs-rhs) = -1.006 (must be <= 0)
+Lemma 1.9: violations = 0
+Lemma 2.3 (l=0, c'=1/128): constant C needed in the tests: 0.53
+Formula (4.2) with the contour of the proof:
+  components of Z: 9, hypothesis on Z holds: True, relative error of (4.2): 2.19e-13
+  components of Z: 9, hypothesis on Z holds: True, relative error of (4.2): 1.49e-14
+  components of Z: 9, hypothesis on Z holds: True, relative error of (4.2): 4.16e-14
+  components of Z: 8, hypothesis on Z holds: True, relative error of (4.2): 1.65e-14
+  components of Z: 9, hypothesis on Z holds: True, relative error of (4.2): 3.93e-14
+  components of Z: 9, hypothesis on Z holds: True, relative error of (4.2): 1.39e-14
+Lemma 4.1: m, lam, level R=1/(joint resonance), ||A^-1||, 278 n^3 lam^3 (2R)^4 [second derivation], max over |p-q|>=m/4 of |A^-1(p,q)| e^{1.8 gamma |p-q|}
+  10    5000  R=1.053e+05  ||A^-1||=1.053e+05  ratio to R: 1.000e+00  bound=6.332e+38  log(max weighted)=  -0.82
+  10    5000  R=1.396e+01  ||A^-1||=1.396e+01  ratio to R: 1.000e+00  bound=1.954e+23  log(max weighted)=  -6.79
+  10    5000  R=1.185e+05  ||A^-1||=1.185e+05  ratio to R: 1.000e+00  bound=1.016e+39  log(max weighted)=  -0.41
+  10    1000  R=2.092e-01  ||A^-1||=1.053e-01  ratio to R: 5.034e-01  bound=7.886e+13  log(max weighted)= -10.46
+  10     200  R=1.253e+05  ||A^-1||=1.253e+05  ratio to R: 1.000e+00  bound=8.121e+34  log(max weighted)=   5.57
+  10    5000  R=1.360e-02  ||A^-1||=6.810e-03  ratio to R: 5.006e-01  bound=1.763e+11  log(max weighted)= -17.43
+  10     200  R=5.416e+00  ||A^-1||=2.728e+00  ratio to R: 5.038e-01  bound=2.834e+17  log(max weighted)=  -5.67
+  10    5000  R=1.186e+01  ||A^-1||=1.186e+01  ratio to R: 1.000e+00  bound=1.018e+23  log(max weighted)=  -9.40
+  10     200  R=2.673e+03  ||A^-1||=1.443e+03  ratio to R: 5.397e-01  bound=1.682e+28  log(max weighted)=  -0.24
+  10     200  R=1.683e+05  ||A^-1||=1.647e+05  ratio to R: 9.784e-01  bound=2.642e+35  log(max weighted)=   5.21
+  10    5000  R=1.017e+05  ||A^-1||=1.017e+05  ratio to R: 1.000e+00  bound=5.515e+38  log(max weighted)=  -0.63
+  10    1000  R=1.042e+05  ||A^-1||=1.042e+05  ratio to R: 1.000e+00  bound=4.850e+36  log(max weighted)=   1.83
+  10     200  R=1.603e+03  ||A^-1||=1.603e+03  ratio to R: 1.000e+00  bound=2.178e+27  log(max weighted)=   0.38
+  10     200  R=2.783e+00  ||A^-1||=1.411e+00  ratio to R: 5.070e-01  bound=1.977e+16  log(max weighted)=  -6.54
+  10     200  R=1.476e+05  ||A^-1||=1.476e+05  ratio to R: 1.000e+00  bound=1.564e+35  log(max weighted)=   5.29
+  10    1000  R=2.980e+03  ||A^-1||=2.944e+03  ratio to R: 9.880e-01  bound=3.246e+30  log(max weighted)=  -1.35
+  10    1000  R=2.295e+01  ||A^-1||=1.224e+01  ratio to R: 5.334e-01  bound=1.143e+22  log(max weighted)=  -6.44
+  10    1000  R=1.039e+05  ||A^-1||=1.039e+05  ratio to R: 1.000e+00  bound=4.799e+36  log(max weighted)=   2.20
+  10     200  R=1.930e+05  ||A^-1||=1.930e+05  ratio to R: 1.000e+00  bound=4.573e+35  log(max weighted)=   4.50
+  10    5000  R=1.539e+04  ||A^-1||=1.468e+04  ratio to R: 9.543e-01  bound=2.886e+35  log(max weighted)=  -2.09
+  10    1000  R=1.622e+03  ||A^-1||=1.622e+03  ratio to R: 1.000e+00  bound=2.852e+29  log(max weighted)=  -1.50
+  10    1000  R=2.013e+03  ||A^-1||=1.190e+03  ratio to R: 5.908e-01  bound=6.768e+29  log(max weighted)=  -2.15
+  10    1000  R=6.655e-01  ||A^-1||=3.384e-01  ratio to R: 5.085e-01  bound=8.078e+15  log(max weighted)= -10.25
+  10    1000  R=1.106e+03  ||A^-1||=1.106e+03  ratio to R: 1.000e+00  bound=6.157e+28  log(max weighted)=   1.15
+  max ||A^-1||/bound = 3.863e-14 (must be <= 1)

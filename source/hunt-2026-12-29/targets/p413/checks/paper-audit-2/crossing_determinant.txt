@@ -1,0 +1,21 @@
+N=14 lam=6.0 u=0.0 E=0.0: 16 nice pairs of 2N+1=29, |B|=105, centres [np.int64(-9), np.int64(-8), np.int64(-7), np.int64(-6), np.int64(-5), np.int64(-4), np.int64(-3), np.int64(-2), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]
+  complex |xi|<=0.01: max ||At^-1||=126.80  log|D_*| in [-108.37,-91.93]  max||X - i lam 1_B At^-1||=1.25e+01
+  complex |xi|<=0.001: max ||At^-1||=23.51  log|D_*| in [-119.18,-111.43]  max||X - i lam 1_B At^-1||=4.90e+01
+  complex |xi|<=0.0001: max ||At^-1||=21.55  log|D_*| in [-129.74,-125.36]  max||X - i lam 1_B At^-1||=6.33e+02
+  real |xi|<=0.01: log|D_*| in [-134.12,-91.17], ||A^-1|| median 333 max 1.37e+05; max of ||A^-1||*min|eps_a-E| = 8.24
+  real |xi|<=0.001: log|D_*| in [-129.20,-111.71], ||A^-1|| median 3.05e+03 max 1.21e+04; max of ||A^-1||*min|eps_a-E| = 6.60
+  real |xi|<=0.0001: log|D_*| in [-131.11,-125.36], ||A^-1|| median 1.17e+04 max 2.71e+04; max of ||A^-1||*min|eps_a-E| = 3.43
+N=14 lam=6.0 u=3.0 E=0.0: 16 nice pairs of 2N+1=29, |B|=105, centres [np.int64(-9), np.int64(-8), np.int64(-7), np.int64(-6), np.int64(-5), np.int64(-4), np.int64(-3), np.int64(-2), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]
+  complex |xi|<=0.01: max ||At^-1||=117.43  log|D_*| in [-104.31,-90.56]  max||X - i lam 1_B At^-1||=1.25e+01
+  complex |xi|<=0.001: max ||At^-1||=99.41  log|D_*| in [-112.38,-106.40]  max||X - i lam 1_B At^-1||=4.90e+01
+  complex |xi|<=0.0001: max ||At^-1||=82.16  log|D_*| in [-117.92,-115.77]  max||X - i lam 1_B At^-1||=6.33e+02
+  real |xi|<=0.01: log|D_*| in [-118.01,-89.94], ||A^-1|| median 333 max 2.78e+05; max of ||A^-1||*min|eps_a-E| = 6.68
+  real |xi|<=0.001: log|D_*| in [-116.99,-106.72], ||A^-1|| median 3.05e+03 max 1.21e+04; max of ||A^-1||*min|eps_a-E| = 6.60
+  real |xi|<=0.0001: log|D_*| in [-117.23,-115.77], ||A^-1|| median 1.17e+04 max 2.71e+04; max of ||A^-1||*min|eps_a-E| = 3.43
+N=14 lam=6.0 u=15.0 E=0.0: 16 nice pairs of 2N+1=29, |B|=105, centres [np.int64(-9), np.int64(-8), np.int64(-7), np.int64(-6), np.int64(-5), np.int64(-4), np.int64(-3), np.int64(-2), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]
+  complex |xi|<=0.01: max ||At^-1||=54.16  log|D_*| in [-104.04,-88.87]  max||X - i lam 1_B At^-1||=1.25e+01
+  complex |xi|<=0.001: max ||At^-1||=10.81  log|D_*| in [-111.54,-106.11]  max||X - i lam 1_B At^-1||=4.90e+01
+  complex |xi|<=0.0001: max ||At^-1||=10.46  log|D_*| in [-117.18,-114.90]  max||X - i lam 1_B At^-1||=6.33e+02
+  real |xi|<=0.01: log|D_*| in [-116.35,-88.50], ||A^-1|| median 333 max 1.47e+05; max of ||A^-1||*min|eps_a-E| = 6.68
+  real |xi|<=0.001: log|D_*| in [-116.79,-105.59], ||A^-1|| median 3.05e+03 max 1.21e+04; max of ||A^-1||*min|eps_a-E| = 6.60
+  real |xi|<=0.0001: log|D_*| in [-118.34,-114.89], ||A^-1|| median 1.17e+04 max 1.25e+05; max of ||A^-1||*min|eps_a-E| = 8.23

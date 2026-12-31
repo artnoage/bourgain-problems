@@ -1,0 +1,92 @@
+[typical] L=24 lam=6.0 u=0.0 th1=0.5118 phi=0.123400
+    |E|<0.5:    66 states, max width  10, 99%  10.0, max 1/IPR    4.2, min rate  0.45
+    |E-u|<0.5:    66 states, max width  10, 99%  10.0, max 1/IPR    4.2, min rate  0.45
+    all:   600 states, max width  10, 99%  10.0, max 1/IPR    4.4, min rate  0.44
+[typical] L=24 lam=6.0 u=0.0 th1=0.9505 phi=0.123400
+    |E|<0.5:    63 states, max width   7, 99%   7.0, max 1/IPR    4.3, min rate  0.91
+    |E-u|<0.5:    63 states, max width   7, 99%   7.0, max 1/IPR    4.3, min rate  0.91
+    all:   625 states, max width   7, 99%   7.0, max 1/IPR    4.3, min rate  0.87
+[typical] L=24 lam=6.0 u=3.0 th1=0.1442 phi=0.123400
+    |E|<0.5:    61 states, max width  25, 99%  24.4, max 1/IPR   12.1, min rate  0.08
+    |E-u|<0.5:    17 states, max width   8, 99%   7.7, max 1/IPR    3.4, min rate  0.80
+    all:   553 states, max width  25, 99%  20.5, max 1/IPR   12.1, min rate  0.08
+[typical] L=24 lam=6.0 u=3.0 th1=0.9486 phi=0.123400
+    |E|<0.5:    63 states, max width  34, 99%  30.9, max 1/IPR    8.2, min rate  0.13
+    |E-u|<0.5:    17 states, max width   7, 99%   7.0, max 1/IPR    2.6, min rate  0.72
+    all:   624 states, max width  34, 99%  16.0, max 1/IPR    8.2, min rate  0.13
+[typical] L=24 lam=6.0 u=6.0 th1=0.3118 phi=0.123400
+    |E|<0.5:    60 states, max width  39, 99%  39.0, max 1/IPR   20.6, min rate  0.06
+    |E-u|<0.5:    24 states, max width   6, 99%   6.0, max 1/IPR    2.4, min rate  0.85
+    all:   600 states, max width  39, 99%  25.0, max 1/IPR   20.6, min rate  0.06
+[typical] L=24 lam=6.0 u=6.0 th1=0.4233 phi=0.123400
+    |E|<0.5:    52 states, max width  42, 99%  38.4, max 1/IPR   21.0, min rate  0.05
+    |E-u|<0.5:    28 states, max width   6, 99%   6.0, max 1/IPR    2.5, min rate  0.86
+    all:   605 states, max width  42, 99%  26.9, max 1/IPR   21.0, min rate  0.05
+[typical] L=24 lam=6.0 u=12.0 th1=0.8277 phi=0.123400
+    |E|<0.5:    54 states, max width  43, 99%  38.8, max 1/IPR   20.4, min rate  0.05
+    |E-u|<0.5:    14 states, max width   5, 99%   5.0, max 1/IPR    1.2, min rate  0.87
+    all:   575 states, max width  43, 99%  25.3, max 1/IPR   20.4, min rate  0.05
+[typical] L=24 lam=6.0 u=12.0 th1=0.4092 phi=0.123400
+    |E|<0.5:    52 states, max width  48, 99%  43.4, max 1/IPR   22.6, min rate  0.05
+    |E-u|<0.5:    13 states, max width   8, 99%   8.0, max 1/IPR    1.1, min rate  0.83
+    all:   582 states, max width  48, 99%  29.4, max 1/IPR   22.6, min rate  0.05
+[phi=0] L=24 lam=6.0 u=0.0 th1=0.5496 phi=0.000000
+    |E|<0.5:   132 states, max width  43, 99%  42.7, max 1/IPR    8.5, min rate  0.01
+    |E-u|<0.5:   132 states, max width  43, 99%  42.7, max 1/IPR    8.5, min rate  0.01
+    all:  1327 states, max width  46, 99%  43.0, max 1/IPR    8.5, min rate  0.01
+[phi=0] L=24 lam=6.0 u=3.0 th1=0.0276 phi=0.000000
+    |E|<0.5:   131 states, max width  42, 99%  41.7, max 1/IPR    7.2, min rate  0.01
+    |E-u|<0.5:    54 states, max width  43, 99%  43.0, max 1/IPR    8.1, min rate  0.02
+    all:  1440 states, max width  46, 99%  44.0, max 1/IPR    8.7, min rate  0.01
+[phi=0] L=24 lam=6.0 u=6.0 th1=0.7535 phi=0.000000
+    |E|<0.5:   135 states, max width  38, 99%  37.3, max 1/IPR    6.7, min rate  0.01
+    |E-u|<0.5:    54 states, max width  41, 99%  41.0, max 1/IPR    6.1, min rate  0.01
+    all:  1405 states, max width  48, 99%  43.0, max 1/IPR    8.8, min rate  0.01
+[crossing phase N=0] L=24 lam=6.0 u=0.0 th1=0.1883 phi=0.123400
+    |E|<0.5:    65 states, max width  42, 99%  42.0, max 1/IPR   15.7, min rate  0.04
+    |E-u|<0.5:    65 states, max width  42, 99%  42.0, max 1/IPR   15.7, min rate  0.04
+    all:   583 states, max width  42, 99%  36.0, max 1/IPR   15.7, min rate  0.04
+[crossing phase, off by 1e-3] L=24 lam=6.0 u=0.0 th1=0.1888 phi=0.123400
+    |E|<0.5:    58 states, max width   6, 99%   6.0, max 1/IPR    4.3, min rate  0.75
+    |E-u|<0.5:    58 states, max width   6, 99%   6.0, max 1/IPR    4.3, min rate  0.75
+    all:   576 states, max width   6, 99%   6.0, max 1/IPR    4.3, min rate  0.75
+[crossing phase N=0] L=24 lam=6.0 u=3.0 th1=0.1883 phi=0.123400
+    |E|<0.5:    62 states, max width  43, 99%  40.6, max 1/IPR   15.4, min rate  0.02
+    |E-u|<0.5:    14 states, max width   6, 99%   6.0, max 1/IPR    3.0, min rate  0.98
+    all:   581 states, max width  43, 99%  36.0, max 1/IPR   15.4, min rate  0.02
+[crossing phase, off by 1e-3] L=24 lam=6.0 u=3.0 th1=0.1888 phi=0.123400
+    |E|<0.5:    55 states, max width  23, 99%  23.0, max 1/IPR    9.0, min rate  0.10
+    |E-u|<0.5:    14 states, max width   6, 99%   6.0, max 1/IPR    3.1, min rate  0.91
+    all:   574 states, max width  23, 99%  16.3, max 1/IPR    9.0, min rate  0.10
+[phi near 1/2] L=24 lam=6.0 u=3.0 th1=0.5381 phi=0.450000
+    |E|<0.5:    52 states, max width   8, 99%   8.0, max 1/IPR    4.1, min rate  0.60
+    |E-u|<0.5:    17 states, max width   9, 99%   9.0, max 1/IPR    4.9, min rate  0.47
+    all:   576 states, max width  11, 99%   9.2, max 1/IPR    4.9, min rate  0.15
+[phi near 1/2] L=24 lam=6.0 u=100.0 th1=0.3297 phi=0.450000
+    |E|<0.5:    52 states, max width   7, 99%   6.5, max 1/IPR    4.1, min rate  0.88
+    |E-u|<0.5:     4 states, max width   1, 99%   1.0, max 1/IPR    1.0, min rate  3.62
+    all:   532 states, max width   8, 99%   7.0, max 1/IPR    4.1, min rate  0.52
+[phi near 1/2] L=24 lam=6.0 u=3.0 th1=0.7884 phi=0.490000
+    |E|<0.5:    40 states, max width   6, 99%   6.0, max 1/IPR    2.7, min rate  0.93
+    |E-u|<0.5:    27 states, max width  22, 99%  21.7, max 1/IPR    6.7, min rate  0.16
+    all:   550 states, max width  22, 99%  16.5, max 1/IPR    6.7, min rate  0.16
+[phi near 1/2] L=24 lam=6.0 u=100.0 th1=0.3032 phi=0.490000
+    |E|<0.5:    40 states, max width   6, 99%   6.0, max 1/IPR    2.5, min rate  0.82
+    |E-u|<0.5:    25 states, max width   3, 99%   3.0, max 1/IPR    1.8, min rate  2.14
+    all:   573 states, max width   9, 99%   7.0, max 1/IPR    4.0, min rate  0.43
+[phi near 1/2] L=24 lam=6.0 u=3.0 th1=0.4535 phi=0.499000
+    |E|<0.5:    35 states, max width   6, 99%   6.0, max 1/IPR    2.1, min rate  0.95
+    |E-u|<0.5:    39 states, max width  46, 99%  45.6, max 1/IPR   31.2, min rate  0.02
+    all:   607 states, max width  46, 99%  37.0, max 1/IPR   31.2, min rate  0.02
+[phi near 1/2] L=24 lam=6.0 u=100.0 th1=0.1340 phi=0.499000
+    |E|<0.5:    45 states, max width   6, 99%   6.0, max 1/IPR    3.0, min rate  0.88
+    |E-u|<0.5:    35 states, max width  43, 99%  42.7, max 1/IPR   15.8, min rate  0.03
+    all:   585 states, max width  43, 99%  39.2, max 1/IPR   15.8, min rate  0.03
+[phi near 1/2] L=24 lam=6.0 u=3.0 th1=0.4031 phi=0.500000
+    |E|<0.5:    42 states, max width   6, 99%   6.0, max 1/IPR    2.8, min rate  0.97
+    |E-u|<0.5:    44 states, max width  48, 99%  48.0, max 1/IPR   49.0, min rate  0.03
+    all:   589 states, max width  48, 99%  42.5, max 1/IPR   49.0, min rate  0.03
+[phi near 1/2] L=24 lam=6.0 u=100.0 th1=0.2035 phi=0.500000
+    |E|<0.5:    36 states, max width   6, 99%   6.0, max 1/IPR    2.2, min rate  0.84
+    |E-u|<0.5:    49 states, max width  48, 99%  47.5, max 1/IPR   49.0, min rate  0.03
+    all:   597 states, max width  48, 99%  45.0, max 1/IPR   49.0, min rate  0.03

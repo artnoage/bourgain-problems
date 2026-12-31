@@ -1,0 +1,24 @@
+lam=6 N=20 u=0 E=0.001 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 2.83, 3.14, 4.15, 5.50
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [1.0, 0.8, 0.15, 0.05, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [-0.16, 0.13, 0.58, 0.65]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=0.001 E=0.001 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 2.83, 3.14, 4.15, 5.50
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [1.0, 0.8, 0.15, 0.05, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [-0.16, 0.13, 0.58, 0.65]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=0.001 E=0 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 3.31, 3.61, 4.41, 4.90
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [1.0, 1.0, 0.275, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.29, 0.4, 0.59, 0.65]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=0.01 E=0.01 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 2.34, 2.87, 3.32, 4.94
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [1.0, 0.4, 0.025, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.18, 0.28, 0.41, 0.48]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=0.1 E=0.1 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 2.33, 2.54, 3.40, 4.10
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [1.0, 0.2, 0.025, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.35, 0.51, 0.66, 0.7]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=1 E=1 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 1.61, 1.73, 2.09, 2.63
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [0.25, 0.0, 0.0, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.32, 0.43, 0.68, 0.75]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=3 E=3.01 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 1.66, 2.02, 2.80, 3.56
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [0.55, 0.075, 0.0, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.21, 0.39, 0.59, 0.68]  log(lam)/4= 0.448  log(lam)= 1.792
+lam=6 N=20 u=3 E=3 |xi|<0.001, 40 samples: log10||G|| quantiles 10,50,90,max: 1.70, 1.93, 2.73, 3.55
+   P(||G||>T), T=1e2,1e3,1e4,1e5,1e6:  [0.425, 0.025, 0.0, 0.0, 0.0]  union bound sum_a 1/(T|b_a| r): [38.585, 3.859, 0.386, 0.039, 0.004]
+   decay rate min_{|m-n|>=N/2} -log|G(m,n)|/|m-n| quantiles 0,10,50,90: [0.22, 0.41, 0.59, 0.66]  log(lam)/4= 0.448  log(lam)= 1.792
