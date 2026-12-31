@@ -1,0 +1,5 @@
+# group G1 delta=0.4739 kappa=0.5 ; window = the whole cell (length <= T^-kappa)
+T=1e+03 cells=28 points=28 K=200 | adapted alpha,beta: 0.4025 (op.norm 0.4647) | +z: 0.4867 | +z,w: 0.5730 | max atom 0.0828 | sqrt(logT/N)=0.497
+T=1e+04 cells=48 points=48 K=600 | adapted alpha,beta: 0.3141 (op.norm 0.3664) | +z: 0.4109 | +z,w: 0.4724 | max atom 0.0828 | sqrt(logT/N)=0.438
+T=1e+05 cells=92 points=92 K=1897 | adapted alpha,beta: 0.2318 (op.norm 0.2792) | +z: 0.2988 | +z,w: 0.3769 | max atom 0.0438 | sqrt(logT/N)=0.354
+T=1e+06 cells=156 points=156 K=6000 | adapted alpha,beta: 0.1750 (op.norm 0.2192) | +z: 0.2445 | +z,w: 0.3212 | max atom 0.0208 | sqrt(logT/N)=0.298

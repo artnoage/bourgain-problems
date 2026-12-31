@@ -1,0 +1,43 @@
+(P) one block of n0 points, 6 cells, z_a and beta adapted; value 1 = perfect coherence; compare sqrt(log(T^{1-kappa})/n0)
+  kappa=0.5 T=1e+04 n0= 4  arith 0.601  geom/rand 0.591  rand 0.838   ref 1.073
+  kappa=0.5 T=1e+04 n0= 8  arith 0.558  geom/rand 0.573  rand 0.684   ref 0.759
+  kappa=0.5 T=1e+04 n0=16  arith 0.442  geom/rand 0.551  rand 0.610   ref 0.536
+  kappa=0.5 T=1e+04 n0=32  arith 0.399  geom/rand 0.443  rand 0.570   ref 0.379
+  kappa=0.5 T=1e+04 n0=64  arith 0.386  geom/rand 0.446  rand 0.419   ref 0.268
+  kappa=0.5 T=1e+06 n0= 4  arith 0.626  geom/rand 0.619  rand 0.690   ref 1.314
+  kappa=0.5 T=1e+06 n0= 8  arith 0.613  geom/rand 0.551  rand 0.627   ref 0.929
+  kappa=0.5 T=1e+06 n0=16  arith 0.490  geom/rand 0.578  rand 0.540   ref 0.657
+  kappa=0.5 T=1e+06 n0=32  arith 0.433  geom/rand 0.539  rand 0.500   ref 0.465
+  kappa=0.5 T=1e+06 n0=64  arith 0.475  geom/rand 0.487  rand 0.469   ref 0.329
+  kappa=0.5 T=1e+08 n0= 4  arith 0.704  geom/rand 0.649  rand 0.638   ref 1.517
+  kappa=0.5 T=1e+08 n0= 8  arith 0.474  geom/rand 0.585  rand 0.658   ref 1.073
+  kappa=0.5 T=1e+08 n0=16  arith 0.480  geom/rand 0.630  rand 0.508   ref 0.759
+  kappa=0.5 T=1e+08 n0=32  arith 0.421  geom/rand 0.522  rand 0.489   ref 0.536
+  kappa=0.5 T=1e+08 n0=64  arith 0.428  geom/rand 0.460  rand 0.479   ref 0.379
+  kappa=0.3 T=1e+04 n0= 4  arith 0.941  geom/rand 0.857  rand 0.914   ref 1.270
+  kappa=0.3 T=1e+04 n0= 8  arith 0.759  geom/rand 0.768  rand 0.689   ref 0.898
+  kappa=0.3 T=1e+04 n0=16  arith 0.698  geom/rand 0.592  rand 0.683   ref 0.635
+  kappa=0.3 T=1e+04 n0=32  arith 0.589  geom/rand 0.649  rand 0.556   ref 0.449
+  kappa=0.3 T=1e+04 n0=64  arith 0.551  geom/rand 0.632  rand 0.472   ref 0.317
+  kappa=0.3 T=1e+06 n0= 4  arith 0.922  geom/rand 0.911  rand 0.981   ref 1.555
+  kappa=0.3 T=1e+06 n0= 8  arith 0.817  geom/rand 0.847  rand 0.870   ref 1.099
+  kappa=0.3 T=1e+06 n0=16  arith 0.715  geom/rand 0.697  rand 0.673   ref 0.777
+  kappa=0.3 T=1e+06 n0=32  arith 0.550  geom/rand 0.535  rand 0.544   ref 0.550
+  kappa=0.3 T=1e+06 n0=64  arith 0.502  geom/rand 0.563  rand 0.562   ref 0.389
+  kappa=0.3 T=1e+08 n0= 4  arith 0.841  geom/rand 0.978  rand 0.997   ref 1.795
+  kappa=0.3 T=1e+08 n0= 8  arith 0.809  geom/rand 0.913  rand 0.901   ref 1.270
+  kappa=0.3 T=1e+08 n0=16  arith 0.698  geom/rand 0.790  rand 0.827   ref 0.898
+  kappa=0.3 T=1e+08 n0=32  arith 0.622  geom/rand 0.635  rand 0.646   ref 0.635
+  kappa=0.3 T=1e+08 n0=64  arith 0.506  geom/rand 0.551  rand 0.533   ref 0.449
+(H) w in the open upper half-plane, group G1, kappa=1/2
+  T=1e+03 Im w=T^-kappa*U    alpha,beta: 0.4002   +z: 0.5062
+  T=1e+03 Im w=U             alpha,beta: 0.3863   +z: 0.4391
+  T=1e+04 Im w=T^-kappa*U    alpha,beta: 0.3149   +z: 0.4033
+  T=1e+04 Im w=U             alpha,beta: 0.3115   +z: 0.3920
+  T=1e+05 Im w=T^-kappa*U    alpha,beta: 0.2323   +z: 0.3046
+  T=1e+05 Im w=U             alpha,beta: 0.2250   +z: 0.2907
+(G) small gamma: nu on the cells w of a sub-Cantor set (words in 2 letters), group G1, kappa=1/2
+  T=1e+04 points 11 (dimension ~0.52) cells 48  alpha,beta: 0.4241  +z: 0.5600   ref sqrt(log T/N)=0.915
+  T=1e+05 points 14 (dimension ~0.46) cells 92  alpha,beta: 0.3431  +z: 0.4699   ref sqrt(log T/N)=0.907
+  T=1e+06 points 20 (dimension ~0.43) cells 156  alpha,beta: 0.2831  +z: 0.4463   ref sqrt(log T/N)=0.831
+  T=1e+07 points 26 (dimension ~0.40) cells 270  alpha,beta: 0.2480  +z: 0.4125   ref sqrt(log T/N)=0.787

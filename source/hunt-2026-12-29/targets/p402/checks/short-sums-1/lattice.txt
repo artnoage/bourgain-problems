@@ -1,0 +1,20 @@
+kappa=0.4 T=1e+06 cells=82 points=82  max shift=0.77 T^-kappa | phase Tzw: lattice 1.0000, centres 0.2267 | phase T log|z-w|: lattice 0.2778, best of 40 lattices 0.3424, centres 0.2368
+kappa=0.4 T=1e+07 cells=124 points=124  max shift=0.61 T^-kappa | phase Tzw: lattice 1.0000, centres 0.1931 | phase T log|z-w|: lattice 0.2205, best of 40 lattices 0.2863, centres 0.1915
+kappa=0.4 T=1e+08 cells=196 points=196  max shift=0.50 T^-kappa | phase Tzw: lattice 1.0000, centres 0.1517 | phase T log|z-w|: lattice 0.1791, best of 40 lattices 0.2328, centres 0.1524
+kappa=0.4 T=1e+09 cells=300 points=300  max shift=0.39 T^-kappa | phase Tzw: lattice 1.0000, centres 0.1240 | phase T log|z-w|: lattice 0.1376, best of 40 lattices 0.1775, centres 0.1212
+kappa=0.4 T=1e+10 cells=464 points=464  max shift=0.31 T^-kappa | phase Tzw: lattice 1.0000, centres 0.1009 | phase T log|z-w|: lattice 0.1094, best of 40 lattices 0.1496, centres 0.0998
+one pair of blocks of radius rho; lattices of step (2 pi)^{1/2}|z0-w0| T^{-1/2} in z and in w (all points of the lattice, at most 101)
+  T=1e+09 rho=T^-0.25:  39 x  39 lattice points, alpha,beta adapted: 0.7848   (random points: 0.2801)
+  T=1e+09 rho=T^-0.30:  13 x  13 lattice points, alpha,beta adapted: 0.9995   (random points: 0.4406)
+  T=1e+09 rho=T^-0.33:   7 x   7 lattice points, alpha,beta adapted: 1.0000   (random points: 0.5462)
+  T=1e+09 rho=T^-0.36:   3 x   3 lattice points, alpha,beta adapted: 1.0000   (random points: 0.7141)
+  T=1e+12 rho=T^-0.25: 101 x 101 lattice points, alpha,beta adapted: 0.5236   (random points: 0.1697)
+  T=1e+12 rho=T^-0.30:  55 x  55 lattice points, alpha,beta adapted: 0.9968   (random points: 0.2215)
+  T=1e+12 rho=T^-0.33:  21 x  21 lattice points, alpha,beta adapted: 1.0000   (random points: 0.3773)
+  T=1e+12 rho=T^-0.36:  11 x  11 lattice points, alpha,beta adapted: 1.0000   (random points: 0.4639)
+  T=1e+12 rho=T^-0.40:   3 x   3 lattice points, alpha,beta adapted: 1.0000   (random points: 0.9216)
+  T=1e+15 rho=T^-0.25: 101 x 101 lattice points, alpha,beta adapted: 0.3325   (random points: 0.1690)
+  T=1e+15 rho=T^-0.30: 101 x 101 lattice points, alpha,beta adapted: 0.9896   (random points: 0.1684)
+  T=1e+15 rho=T^-0.33:  69 x  69 lattice points, alpha,beta adapted: 1.0000   (random points: 0.2119)
+  T=1e+15 rho=T^-0.36:  27 x  27 lattice points, alpha,beta adapted: 1.0000   (random points: 0.3207)
+  T=1e+15 rho=T^-0.40:   7 x   7 lattice points, alpha,beta adapted: 1.0000   (random points: 0.6415)

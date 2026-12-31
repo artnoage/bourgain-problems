@@ -1,0 +1,6 @@
+(A) Lemma 3: random models 300, violations 0 ; q in [0,0.91]; min I/q^{2k}=1.197; min lam(G)/c=2.395
+(B) 4.3: tested 101836  violations 0  largest |Q0(u_l)|/bound = 0.0393
+   k=1, u0 real, u=u0+i sqrt(0.01):  D=0.02  |u-u0|^2=0.01
+   k=1, u0 real, u=u0+i sqrt(0.0001):  D=0.0002  |u-u0|^2=0.0001
+   k=1, u0 real, u=u0+i sqrt(1e-06):  D=2e-06  |u-u0|^2=1e-06
+   k=1, only j=1: D=0 but |u-u0|=0.7  (so 2k jets are needed for points in the half-plane)

@@ -1,0 +1,34 @@
+Corollary 1 kappa=1
+  X=1e+02 T~1e+02 words=5  words/X^delta=0.56 | smooth: max 0.9598 rms 0.6118 | sharp: max 0.8166 | N^-1/2=0.4472, (log T/N)^1/2=0.960
+  X=1e+03 T~1e+03 words=16  words/X^delta=0.61 | smooth: max 0.6845 rms 0.2698 | sharp: max 0.6245 | N^-1/2=0.2500, (log T/N)^1/2=0.657
+  X=1e+04 T~1e+04 words=56  words/X^delta=0.71 | smooth: max 0.4313 rms 0.1560 | sharp: max 0.3594 | N^-1/2=0.1336, (log T/N)^1/2=0.406
+  X=1e+05 T~1e+05 words=150  words/X^delta=0.64 | smooth: max 0.2630 rms 0.0948 | sharp: max 0.2267 | N^-1/2=0.0816, (log T/N)^1/2=0.277
+  X=1e+06 T~1e+06 words=468  words/X^delta=0.67 | smooth: max 0.1502 rms 0.0546 | sharp: max 0.1299 | N^-1/2=0.0462, (log T/N)^1/2=0.172
+  slope of log(max) in log T: -0.203
+Corollary 1 kappa=0.5
+  X=1e+02 T~1e+04 words=5  words/X^delta=0.56 | smooth: max 0.9973 rms 0.5886 | sharp: max 0.9735 | N^-1/2=0.4472, (log T/N)^1/2=1.357
+  X=1e+03 T~1e+06 words=16  words/X^delta=0.61 | smooth: max 0.7946 rms 0.3016 | sharp: max 0.6545 | N^-1/2=0.2500, (log T/N)^1/2=0.929
+  X=1e+04 T~1e+08 words=56  words/X^delta=0.71 | smooth: max 0.4322 rms 0.1588 | sharp: max 0.4113 | N^-1/2=0.1336, (log T/N)^1/2=0.574
+  X=1e+05 T~1e+10 words=150  words/X^delta=0.64 | smooth: max 0.2729 rms 0.0935 | sharp: max 0.2589 | N^-1/2=0.0816, (log T/N)^1/2=0.392
+  X=1e+06 T~1e+12 words=468  words/X^delta=0.67 | smooth: max 0.1706 rms 0.0535 | sharp: max 0.1357 | N^-1/2=0.0462, (log T/N)^1/2=0.243
+  slope of log(max) in log T: -0.100
+Corollary 1 kappa=0.4
+  X=1e+02 T~1e+05 words=5  words/X^delta=0.56 | smooth: max 0.9956 rms 0.5931 | sharp: max 0.9892 | N^-1/2=0.4472, (log T/N)^1/2=1.517
+  X=1e+03 T~3e+07 words=16  words/X^delta=0.61 | smooth: max 0.7180 rms 0.2983 | sharp: max 0.7234 | N^-1/2=0.2500, (log T/N)^1/2=1.039
+  X=1e+04 T~1e+10 words=56  words/X^delta=0.71 | smooth: max 0.4246 rms 0.1554 | sharp: max 0.3838 | N^-1/2=0.1336, (log T/N)^1/2=0.641
+  X=1e+05 T~3e+12 words=150  words/X^delta=0.64 | smooth: max 0.2613 rms 0.0939 | sharp: max 0.2266 | N^-1/2=0.0816, (log T/N)^1/2=0.438
+  slope of log(max) in log T: -0.079
+Corollary 2 kappa=0.75
+  X=1e+02 T~5e+02 words=12  words/X^delta=1.35 | smooth: max 0.8807 rms 0.5317 | sharp: max 0.9320 | N^-1/2=0.2887, (log T/N)^1/2=0.715
+  X=1e+03 T~1e+04 words=28  words/X^delta=1.06 | smooth: max 0.7841 rms 0.2831 | sharp: max 0.7216 | N^-1/2=0.1890, (log T/N)^1/2=0.574
+  X=1e+04 T~2e+05 words=96  words/X^delta=1.22 | smooth: max 0.4683 rms 0.1663 | sharp: max 0.4062 | N^-1/2=0.1021, (log T/N)^1/2=0.358
+  X=1e+05 T~5e+06 words=276  words/X^delta=1.18 | smooth: max 0.2720 rms 0.0959 | sharp: max 0.2397 | N^-1/2=0.0602, (log T/N)^1/2=0.236
+  X=1e+06 T~1e+08 words=742  words/X^delta=1.06 | smooth: max 0.1705 rms 0.0587 | sharp: max 0.1525 | N^-1/2=0.0367, (log T/N)^1/2=0.158
+  slope of log(max) in log T: -0.141
+Corollary 2 kappa=0.55
+  X=1e+02 T~4e+03 words=12  words/X^delta=1.35 | smooth: max 0.9765 rms 0.5563 | sharp: max 0.9071 | N^-1/2=0.2887, (log T/N)^1/2=0.835
+  X=1e+03 T~3e+05 words=28  words/X^delta=1.06 | smooth: max 0.7029 rms 0.2778 | sharp: max 0.6812 | N^-1/2=0.1890, (log T/N)^1/2=0.670
+  X=1e+04 T~2e+07 words=96  words/X^delta=1.22 | smooth: max 0.4771 rms 0.1668 | sharp: max 0.4329 | N^-1/2=0.1021, (log T/N)^1/2=0.418
+  X=1e+05 T~1e+09 words=276  words/X^delta=1.18 | smooth: max 0.2660 rms 0.0960 | sharp: max 0.2288 | N^-1/2=0.0602, (log T/N)^1/2=0.275
+  X=1e+06 T~8e+10 words=742  words/X^delta=1.06 | smooth: max 0.1661 rms 0.0595 | sharp: max 0.1410 | N^-1/2=0.0367, (log T/N)^1/2=0.184
+  slope of log(max) in log T: -0.108

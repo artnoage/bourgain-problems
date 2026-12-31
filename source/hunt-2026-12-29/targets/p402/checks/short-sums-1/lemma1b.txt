@@ -1,0 +1,10 @@
+G1 J=1 R=10..10^6 (max over 12 cells): 0.964 0.521 0.266 0.222 0.127 0.065 | slope over the last 5: -0.213; -delta/J=-0.474, -delta/(4J)=-0.118; smallest relative hull 0.070; cells <= 2031
+G1 J=2 R=10..10^7 (max over 12 cells): 1.000 0.982 0.547 0.335 0.284 0.159 0.108 | slope over the last 5: -0.174; -delta/J=-0.237, -delta/(4J)=-0.059; smallest relative hull 0.071; cells <= 4059
+G1 J=3 R=10..10^9 (max over 12 cells): 1.000 1.000 0.994 0.701 0.402 0.394 0.267 0.173 0.129 | slope over the last 5: -0.134; -delta/J=-0.158, -delta/(4J)=-0.039; smallest relative hull 0.071; cells <= 26571
+G1 J=5 R=10..10^12 (max over 12 cells): 1.000 1.000 1.000 1.000 1.000 0.951 0.688 0.448 0.511 0.360 0.185 0.208 | slope over the last 5: -0.111; -delta/J=-0.095, -delta/(4J)=-0.024; smallest relative hull 0.071; cells <= 396371
+G1 J=8 R=10..10^14 (max over 12 cells): 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.899 0.886 0.465 0.402 0.385 | slope over the last 5: -0.108; -delta/J=-0.059, -delta/(4J)=-0.015; smallest relative hull 0.071; cells <= 1293657
+G2 J=1 R=10..10^6 (max over 12 cells): 0.962 0.740 0.545 0.301 0.220 0.219 | slope over the last 5: -0.145; -delta/J=-0.293, -delta/(4J)=-0.073; smallest relative hull 0.065; cells <= 123
+G2 J=2 R=10..10^7 (max over 12 cells): 1.000 0.991 0.829 0.658 0.654 0.427 0.407 | slope over the last 5: -0.081; -delta/J=-0.146, -delta/(4J)=-0.037; smallest relative hull 0.065; cells <= 137
+G2 J=3 R=10..10^9 (max over 12 cells): 1.000 1.000 0.997 0.717 0.533 0.594 0.668 0.431 0.276 | slope over the last 5: -0.071; -delta/J=-0.098, -delta/(4J)=-0.024; smallest relative hull 0.065; cells <= 331
+G2 J=5 R=10..10^12 (max over 12 cells): 1.000 1.000 1.000 1.000 1.000 0.976 0.622 0.740 0.447 0.444 0.490 0.408 | slope over the last 5: -0.048; -delta/J=-0.059, -delta/(4J)=-0.015; smallest relative hull 0.065; cells <= 1075
+G2 J=8 R=10..10^14 (max over 12 cells): 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.940 0.611 0.761 0.704 0.436 | slope over the last 5: -0.061; -delta/J=-0.037, -delta/(4J)=-0.009; smallest relative hull 0.065; cells <= 1097

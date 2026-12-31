@@ -1,0 +1,12 @@
+(H) w in the open upper half-plane, group G1, kappa=1/2
+  T=1e+03 Im w=T^-kappa*U    alpha,beta: 0.4024   +z: 0.5074
+  T=1e+03 Im w=U             alpha,beta: 0.4448   +z: 0.4912
+  T=1e+04 Im w=T^-kappa*U    alpha,beta: 0.3137   +z: 0.3940
+  T=1e+04 Im w=U             alpha,beta: 0.2998   +z: 0.3603
+  T=1e+05 Im w=T^-kappa*U    alpha,beta: 0.2318   +z: 0.3036
+  T=1e+05 Im w=U             alpha,beta: 0.2174   +z: 0.2872
+(G) small gamma: nu on the cells w of a sub-Cantor set (words in 2 letters), group G1, kappa=1/2
+  T=1e+04 points 11 (dimension ~0.52) cells 48  alpha,beta: 0.4241  +z: 0.5606   ref sqrt(log T/N)=0.915
+  T=1e+05 points 14 (dimension ~0.46) cells 92  alpha,beta: 0.3432  +z: 0.4877   ref sqrt(log T/N)=0.907
+  T=1e+06 points 20 (dimension ~0.43) cells 156  alpha,beta: 0.2831  +z: 0.4460   ref sqrt(log T/N)=0.831
+  T=1e+07 points 26 (dimension ~0.40) cells 270  alpha,beta: 0.2480  +z: 0.4099   ref sqrt(log T/N)=0.787
