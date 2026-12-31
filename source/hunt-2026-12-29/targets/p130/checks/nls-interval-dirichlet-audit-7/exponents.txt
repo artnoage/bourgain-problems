@@ -1,0 +1,159 @@
+154 inequalities, 0 violated
+
+equalities (margin 0, all of them intended):
+   5.1 | sigma_n-sigma_{n+1} = 32 delta_n
+   (5.2) | Upsilon_n <= 2^{0.001 Delta_n}
+   (5.4) | |j|^{M-q} <= 2^{1.0101 m}
+   5.2 | the numbers in u_n(w) agree at w=2^{0.59m/q}
+   (5.5) | p_{n,i} <= 2^{-1.6m} on S_n
+   (5.6) | 2^{-1.6m}/p <= 2^{-0.1(m_n-m_n1)}
+   L5.1 | L^s <= 2^{0.16 Delta}
+   (5.12) | p: 0.1+Y q/6 = 0.6
+   (5.12) | 2^{-1.6m} <= 2^{-0.6m}|j|^{-q/3}
+   L5.6(a) | 1/u_h <= 2^{1.0102002 x}
+   L5.6(c) | w^{-2q} <= 2^{-6x-}
+   L5.6(d) | Y^{-q/12} = 2^{-m/4}
+   (6.6) | S_E-1.6x >= 0.24 m_0  [min at x=2 m_0, slope at infinity 0.12]
+   (6.6) | S_E-1.6x >= 0.12 x  [min at x=2 m_0, slope at infinity 0]
+   (6.6) | S_E >= 2.32 m_0  [min at x=1 m_0, slope at infinity 1.72]
+   (6.6) | S_*-1.032x >= 0.368x  [min at x=2 m_0, slope at infinity 0]
+   L6.3a | 1.01-1/20 = 0.96
+   L6.5 | a_a < 2^{-0.99*2.1 m_0}
+   (6.13) | s*0.368
+   (8.1) | six letters
+   L8.1 | 0.05-0.0006 = 0.0494
+   8.3 | s(0.02+0.03) = 0.005
+   L9.4 | S_*-0.03x >= 1.37x  [min at x=2 m_0, slope at infinity 0]
+
+sorted by margin, smallest first:
+  8.9900e-17 per m_n       | (5.4)       | |j| <= 2^{1.1m/M}
+  4.0000e-16 per m_{n+1}   | L6.4a       | 1.1/M+1/(2M) <= 2/M
+  1.8750e-09 per m_n       | (5.4)       | 2^{1.1m/M} <= Y^{1/16}
+  1.8750e-09 per m_n       | 5.4         | psi_l=0 on the close modes of Lambda_l
+  6.9970e-08 per m_n       | 10.2        | 3(1+mu)/q <= 1e-7
+  9.0000e-08 per m_n       | (5.4)       | |j|^q <= 2^{2e-7 m}
+  1.0000e-07 per m_n       | (5.2)       | Y_n^30 and constants <= Upsilon_n
+  9.6997e-07 per m_n       | L5.1        | Y_{n+1} <= Upsilon_n
+  9.7000e-07 per m_n       | L5.2        | (ii): s*0.1*(mu/2) >= 4e-6 + Y
+  1.0000e-06 per m_n       | L5.6(c)     | s(1.6x+0.99m_0) >= s S_V + ups x  (coefficient of x)
+  1.4700e-06 per m_n       | L6.4b       | (1e5/Q)^s: s mu/40 > Y+ups
+  3.9700e-06 per m_n       | (5.6)       | s*0.05*mu beats #i <= Y_n
+  9.0000e-06 per m_l       | L6.2        | 0.036/100 >= s*0.0035+ups
+  9.9000e-06 per m_n       | 10.2        | 3m_{n+1}/q <= 1e-7 m_n <= 0.01 Delta_n
+  9.9201e-06 per m_n       | (6.9)       | 0.10002/1.001+1.5 <= 1.59993
+  2.5125e-05 per m_n       | L6.4b       | chi_{n+1} >= 2^{-1.0009m-1}
+  4.9900e-05 per m_n       | (8.1)       | close at n': (0.02+g+2e-7)/2 -> <= 1e-4 after G
+  7.4875e-05 per m_n       | L6.5        | 2chi_{n+1} <= 2^{1-1.0008m}
+  7.9000e-05 per m_n       | 6.6         | 0.0368-2sg >= 0.0367+ups
+  9.9800e-05 per m_n       | L5.3        | C_L=2^{2gm}: 2^{-gm} w'^{-q} >= 2^{-2gm}
+  9.9900e-05 per m_n       | (8.1)       | third case
+  9.9970e-05 per m_n       | L10.2       | 0.005-A^{1/3}Y >= 0.0049
+  1.0900e-04 per m_n       | (6.13)      | 1.0009+0.03 <= 1.032
+  1.2500e-04 per m_{n+1}   | L6.4a       | 1-2/M > 1-mu/8
+  1.9900e-04 per m_n       | 6.6         | 0.0367 >= 0.0365+ups
+  2.9900e-04 per m_n       | 6.5 V       | 0.0368 >= 0.0365+ups
+  3.3333e-04 per log Y     | 5.2         | 0.196 < 0.59/3 < 0.197
+  4.8000e-04 per m_l       | L6.2        | 1.59998+0.0035 >= 1.603
+  4.9900e-04 per m_n       | 6.5 V       | 0.0365 >= 0.036+ups
+  5.0000e-04 per log 1/A   | Thm 1       | 1-A^{0.0015} >= 1-A^{1/1000}
+  5.0897e-04 per m_n       | L6.4b       | (u^+ D)^s: 0.1006-Y >= 0.10009+ups
+  5.7842e-04 per m_n       | (6.9)       | 1.60002/1.001 <= 1.599
+  6.8228e-04 per m_n       | L5.6(b)     | |kappa|>=6: s(2.97 back - 1.0102002) >= s 1.95+ups
+  7.9876e-04 per m_n       | L5.2        | (4.12): 1.6(m_l-m_n1) beats Y^8
+  9.0000e-04 per m_0       | L5.6(b)     | |kappa|=4: m_n <= 1.001*2.1 m_0+1 <= 2.103 m_0
+  9.7898e-04 per m_n       | L5.6(a)     | 6 letters - unit: s(2.97-1.0102002) >= s 1.95 + ups
+  9.9897e-04 per m_n       | L6.3b       | T**: 1.603-1.6-Y >= 0.002
+  1.0000e-03 per m_n       | (6.5)       | 0.036 > 0.035
+  1.0400e-03 per m_0       | 8.3         | A^{0.004}
+  1.7990e-03 per m_n       | 6.5 E_n     | 1.032+0.03 <= 1.08
+  1.9390e-03 per m_n       | L8.1        | s 0.0494 >= s 0.03+ups+Y
+  1.9788e-03 per m_n       | (6.9)       | d_kappa d_h: 2e-5+8Y <= 0.002
+  1.9985e-03 per m_n       | (6.9)       | h_0: 16Y <= 0.002
+  1.9990e-03 per m_n       | L6.4b       | 2K Y(|b|+1) <= D^{1/2}
+  2.0690e-03 per m_n       | (6.9)       | 1.59993 <= 1.6+0.002
+  2.8012e-03 per m_n       | L5.6(b)     | |kappa|>=6: s 1.98 back >= s 1.95+ups
+  2.9630e-03 per log 1/A   | L5.6(d)     | C A^{1/25} <= A^{1/27}
+  2.9990e-03 per m_n       | L5.6(a)     | 4 letters: s 1.98 >= s 1.95 + ups
+  2.9990e-03 per m_n       | (6.9)       | 1.599 <= 1.6+0.002
+  3.4150e-03 per m_0       | L10.2       | 0.0049 >= 0.0015*0.99
+  3.9850e-03 per m_0/M     | L7.1(3)     | 0.5005*2.03 <= 1.02
+  4.0000e-03 per m_0       | L5.6(b)     | |kappa|=4, text: ..-0.06m_0 on [1,2]  [min at x=2 m_0]
+  4.8750e-03 per Delta_n   | 8.3         | 1-(1+mu)/8-0.17 >= 0.7
+  4.8750e-03 per Delta_n   | 10.2        | 2^{m_n}chi_{n+1} <= 2^{-0.87 Delta}
+  5.0000e-03 per log 1/A   | (5.12)      | sum of s-th powers: s/4 >= 1/50
+  5.0000e-03 per m_n       | 6.6         | eps: 0.365 >= 0.36
+  5.1000e-03 per m_n       | L6.4b       | 1.01-0.004 >= 1.0009
+  5.1705e-03 per b^2 A^2   | L6.5        | 0.45^2/4 >= 1/22
+  5.3704e-03 per log 1/A   | L6.2        | A^{10/27} -> A^{0.365} -> A^{0.36}
+  5.4545e-03 per b^2 A^2   | L6.5        | 1/22 > 1/25
+  6.3110e-03 per m_0       | L5.6(b)     | |kappa|=4, text: ..-0.01m_0 on [2,2.103]  [min at x=2.103 m_0]
+  7.5281e-03 per m_0       | L7.1(3)     | m_n <= 2.03 m_0+..
+  9.0000e-03 per m_0       | L6.5        | a_a negligible: 2.079(1-4/M) >= 2.07
+  9.0000e-03 per Delta_n   | L5.1        | 0.16+0.001 <= 0.17
+  9.0000e-03 per m_0       | L6.5        | a^M >= 2^{1.08 m_0}
+  9.8000e-03 per Delta_n   | L5.1        | 2g m_{n+1} <= 0.21 Delta_n
+  9.8000e-03 per m_n       | L9.4        | 1.37-2g >= 1.36
+  9.9979e-03 per m_0       | L6.3b       | E: S_E-1.6x-Y x-ups x >= 0.23 m_0  [min at x=2 m_0, slope at infinity 0.12]
+  1.0000e-02 per m_n       | (5.6)       | 2^{-1.01m}i^{-q}/p <= 2^{-0.9m}
+  1.0000e-02 per m_n       | 8.2         | (4n+5) 2^{-0.001 m} <= 1/4
+  1.0000e-02 per m_0       | (9.2)       | S_*-1.032x-0.008x >= 0.65 m_0 for x<=2  [min at x=1 m_0]
+  1.0000e-02 per m_n       | L9.3        | 0.3+1.01 >= 1.3
+  1.1000e-02 per m_0       | L6.3b       | 0.11*2.1 >= 0.22
+  1.3760e-02 per m_0       | (8.3)       | S_E = 2S_*-1.08x; S_*-1.1x-3.12 Delta >= 0.29x  [min at x=2 m_0, slope at infinity 0.00688]
+  1.8018e-02 per m_0       | L5.6(b)     | |kappa|=4: 0.99m_0+(1.98back-1.0102002)x >= S_*+0.03x+ups  [min at x=2.103 m_0]
+  1.9800e-02 per m_0       | (6.10)      | A^{-gamma/2} >= 2^{m_0/M}
+  1.9998e-02 per m_0       | L6.3b       | E: S_E-1.6x-Y x-ups x >= 0.11 x  [min at x=2 m_0, slope at infinity 0.009999]
+  2.0100e-02 per m_n       | 5.2         | active => close
+  2.5000e-02 per m_l       | L6.2        | d_ij <= Y_{n°} <= zeta^{-1/4}
+  4.5500e-02 per m_0       | (9.1)       | 0.59 >= 0.55*0.99
+  4.9598e-02 per m_0       | (9.2)       | tau_n: eps 2^{2gm}Ups <= tau_n, x<=2  [min at x=2 m_0]
+  4.9750e-02 per m_l       | L5.6(d)     | 2^{-m_{l-1}/4} <= zeta^2
+  5.0000e-02 per t         | L6.3a       | new modes: 0.1 > 1/20
+  5.2500e-02 per m_n       | (5.12)      | far/spectators: 0.3 >= 0.99/4
+  5.8000e-02 per Delta_n   | 8.3         | psi_n/psi_{n+1} <= 2^{0.142 Delta} <= 2^{0.2 Delta}
+  5.9799e-02 per m_n       | (6.2)       | 0.36-2g-4Y-ups >= 0.3
+  5.9799e-02 per m_n       | (9.2)       | x>=2: 0.36-2g-ups >= 0.3
+  6.2579e-02 per m_0       | L5.6(b)     | |kappa|=4: 0.99m_0+0.99 back x >= S_*+0.03x+ups  [min at x=2.103 m_0]
+  7.0000e-02 per m_0       | L5.6(b)     | e nonempty: 1.97x >= S_*+0.2x  [min at x=1 m_0, slope at infinity 0.37]
+  8.0000e-02 per m_0       | L6.5        | a_a negligible: 2.07 >= 1.98+0.01
+  8.4000e-02 per m_l       | L6.2        | zeta <= u^-(n°)
+  8.4000e-02 per m_l       | L6.2        | zeta^2/u^- <= zeta
+  8.9580e-02 per m_n       | L6.3b       | d_m^2 g: 1.01+1.59998-2(1.01+2g) >= 0.5
+  8.9780e-02 per m_n       | L6.3b       | d_m d_j g: 1.59998-(1.01+2g) >= 0.5+Y
+  1.0000e-01 per m_n       | (6.1)->L5.1 | 0.3 >= 0.2
+  1.0400e-01 per m_n       | (5.13)      | Q_n u: 0.6 - mu >= 0.495
+  1.1168e-01 per m_0       | L6.5        | >= 2chi_{n+1} at m_n = 2.1m_0: 1.0008*2.1 >= 1.99+4Y*2.1
+  1.2500e-01 per M log N   | (9.5)       | N^{-M/4} C A <= N^{-M/8}
+  1.2744e-01 per log Y     | L5.1        | Y_{n+1}^{1/16} <= Y_n^{0.19} (< Y^{0.196})
+  1.8040e-01 per m_0       | L6.3b       | 0.22 > gamma*0.99
+  2.1000e-01 per m_0       | L6.5        | e_n1: 2.3-Y.. >= 2.2 > 1.99
+  2.1999e-01 per m_0       | L5.6(b)     | 1.95x >= S_*+0.03x  [min at x=1 m_0, slope at infinity 0.51999]
+  2.6040e-01 per m_0       | L7.1        | eta_n <= A^gamma
+  2.7500e-01 per m_n       | L5.2        | r^{10q} >= 2^{1.6 m}
+  2.7998e-01 per m_0       | L6.3b       | S_V >= 2.3 m_0 and S_V>=1.59998x  [min at x=1 m_0, slope at infinity 1.6]
+  2.9598e-01 per m_0       | (8.2)       | S_E, nu=4: min(S1,S2)-S_*-0.05x, scan of x in [1.001,2.103] m_0 [min at 2.1030]
+  2.9900e-01 per log Y     | L5.6(c)     | w2 < Y^0.2 => r >= Y^{1/2}
+  2.9910e-01 per m_n       | L9.6        | 1.3-1/(2M) >= 1.0009
+  2.9978e-01 per m_n       | L9.3        | d_m e_n: 1.59998-2g >= 1.3
+  2.9998e-01 per m_n       | L9.3        | d_j e_n: 1.59998-Y >= 1.3
+  3.2000e-01 per log 1/A   | L6.3b       | 3A^{0.36} <= A^gamma/8
+  4.3533e-01 per m_0       | (8.2)       | S_E, nu=6: min(S1,S2)-S_*-0.05x, scan of x in [1.001,6] m_0 [min at 2.0420]
+  4.6667e-01 per q         | L5.2        | slope of psi*phi: 1.6*16q/3+q <= 10q
+  4.8950e-01 per m_n       | (6.10)      | 0.5005 <= 0.99
+  4.9450e-01 per 1         | L7.1(3)     | 0.5005*11+.. <= 7
+  5.5596e-01 per m_0       | (8.2)       | S_V, nu=4: min(S1,S2)-S_*-0.05x, scan of x in [1.001,2.103] m_0 [min at 2.1030]
+  5.8980e-01 per m_n       | 5.2         | close units >= u^-
+  6.1000e-01 per m_n       | L5.6(c)     | e={1,2}: 3.2 >= 1.6+0.99
+  6.9998e-01 per m_0       | (6.6)       | S_V-S_* >= 0.18x  [min at x=1 m_0, slope at infinity 0.01998]
+  7.0000e-01 per m_n       | L5.6(c)     | r^q >= 2^{1.5x} >= 2^{0.8x}
+  7.8434e-01 per m_0       | (8.2)       | S_V, nu=6: min(S1,S2)-S_*-0.05x, scan of x in [1.001,6] m_0 [min at 1.0222]
+  7.8550e-01 per M         | L7.1(3)     | ..+11M
+  7.9900e-01 per log Y     | 5.4         | Y_{n-1} >= Y_n^{0.2}
+  8.9900e-01 per m_n       | L6.3a       | new modes: 0.9 > mu
+  1.0700e+00 per m_0       | L6.5        | A^2 a^{1-M}: 1.08(1-5/M) >= 0.01
+  1.9040e+00 per m_n       | L5.6(c)     | w4<Y^{1/8}: 1.6-1.5+6back >= 4.19
+  2.0000e+00 per 1         | 5.2         | A_0 empty: A < 2^{-0.99 m_0}
+  2.6040e+00 per m_n       | L5.6(c)     | Y^{1/8}<=w4<Y^0.2: 1.6+1-1.8+6back >= 4.19
+  4.6436e+00 per m_0       | L6.2        | zeta^{1/2} <= 2^{-5m_0} <= A^{0.36}
+  1.5000e+07 per m_n       | (5.6)       | a_i/p <= i^{-M/2}
+  1.0000e+13 per log       | (7.1)       | w'/w: 0.01 m_n/M >= 0.01 M

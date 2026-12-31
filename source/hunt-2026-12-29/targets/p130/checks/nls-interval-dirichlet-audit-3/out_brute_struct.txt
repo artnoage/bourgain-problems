@@ -1,0 +1,13 @@
+A  (4.2), (4.3), Lemma 4.7: 144000 cases ok
+B  (4.11): (36752, Fraction(1, 4)) (monomials, largest ratio lhs^2/rhs^2)
+C  Lemma 5.4(a), r=4: (12540, 0.25)
+   Lemma 5.4(a), r=6: (60650, 0.3333333333333333)
+   Lemma 5.4(b), r=4: (7080, 1.52587890625e-05)
+   Lemma 5.4(b), r=6: (158066, 5.953741807651273e-07)
+   Lemma 5.4(b), r=8: (135744, 1.430511474609375e-06)
+   random, up to 12 letters: 273706 cases ok
+D  Lemma 3.11(a): 106863 quadruples with b <= 600; max sum kappa_j j^-4/(3 a^-2 kz) = 0.8893, min 2 a^4 kz = 1.8654
+
+real	0m24.473s
+user	0m24.459s
+sys	0m0.009s

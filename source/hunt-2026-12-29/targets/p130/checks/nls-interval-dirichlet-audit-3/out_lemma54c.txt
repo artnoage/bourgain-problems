@@ -1,0 +1,8 @@
+1  identity for the first derivative (N=3, r=4,6,8): [(21, 0, 36, 6), (60, 4, 225, 9), (154, 28, 984, 12)]
+   (N=5, r=6): (232, 12, 1025, 50) = (#lambda with kappa=0, of these with k != 0, #lambda', #coefficients)
+3  Lemma 3.11(b), worst ratio of what (3.6) allows to q^8 kappa.z: 0.0753 (text: 40) at (14, 47, 17, 46, 4) ; quadruples: 42997
+4  explicit terms of degree 6: 128412 cases; max |sum kappa_j G_l(j^2)|/(l^8 kappa.z) = 4.8840
+
+real	0m18.383s
+user	0m18.381s
+sys	0m0.000s

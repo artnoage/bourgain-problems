@@ -1,0 +1,11 @@
+low (1, 1, 2, 2) after Step 0: c_2=15.500000 ; final: c_0=9.2e-109, c_1=-3.8e-98, c_2=23.500000, c_3=70.5000, c_4=167.6250 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=47.000000, 2c_2=47.000000 [2s]
+low (1, 1, 1, 2) after Step 0: c_2=10.500000 ; final: c_0=3.0e-110, c_1=-1.2e-99, c_2=10.500000, c_3=23.0000, c_4=31.5000 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=21.000000, 2c_2=21.000000 [1s]
+low (1, 2, 2, 3) after Step 0: c_2=2.000000 ; final: c_0=3.0e-111, c_1=-2.8e-100, c_2=-35.750000, c_3=-143.0000, c_4=-537.3750 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=-71.500000, 2c_2=-71.500000 [4s]
+low (-1, 1, 1, 2) after Step 0: c_2=0.250000 ; final: c_0=2.2e-107, c_1=-8.9e-97, c_2=-18.319444, c_3=-126.6389, c_4=-183.9375 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=-36.638889, 2c_2=-36.638889 [5s]
+low (1, 1, 1, 1) after Step 0: c_2=0.000000 ; final: c_0=9.6e-104, c_1=-9.9e-94, c_2=-8.000000, c_3=-16.0000, c_4=-30.0000 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=-16.000000, 2c_2=-16.000000 [0s]
+low (1, 1, 3, 3) after Step 0: c_2=3.781250 ; final: c_0=1.8e-111, c_1=-1.6e-100, c_2=9.062500, c_3=36.2500, c_4=131.2500 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=18.125000, 2c_2=18.125000 [2s]
+low (1, 1, 2, 3) after Step 0: c_2=-1.000000 ; final: c_0=2.7e-111, c_1=-2.5e-100, c_2=-18.875000, c_3=-7.7500, c_4=53.0625 same for -h: True ; long quadruple a=1e9, c-a=3: ratio=-37.750000, 2c_2=-37.750000 [4s]
+
+real	0m18.666s
+user	0m18.457s
+sys	0m0.202s

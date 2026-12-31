@@ -1,0 +1,6 @@
+low (1, 1, 2, 2) jump between h=2300 and 2301: h^2 f = 31.0000 -> -4.9531
+   worst quadruple near the jump: ratio -7.578e+07 for (2303, 6914, 2306, 6913) ; ratio/a = -3.29e+04 ; ratio/a^2 = -14.29
+low (1, 1, 2, 2) jump between h=9213 and 9214: h^2 f = 43.3751 -> -18382.7503
+   worst quadruple near the jump: ratio -2.868e+07 for (9215, 27650, 9218, 27649) ; ratio/a = -3112 ; ratio/a^2 = -0.3377
+low (1, 1, 1, 1) jump between h=2301 and 2302: h^2 f = -0.0000 -> -7.9931
+   worst quadruple near the jump: ratio 6209 for (2301, 6908, 2304, 6907) ; ratio/a = 2.698 ; ratio/a^2 = 0.001173

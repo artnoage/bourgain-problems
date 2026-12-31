@@ -1,0 +1,16 @@
+(a) 2 kappa-letters, 2 pairs: e={}: -1.9597998, e!={}: -1.9800000   (needed <= -1.95) h in supp k
+(a) 4 kappa-letters, 1 pairs: e={}: -1.9597998, e!={}: -1.9800000   (needed <= -1.95) h in supp k
+(a) 6 kappa-letters, 0 pairs: e={}: -1.9597998, e!={}: -2.9700000   (needed <= -1.95) h in supp k
+(b) |kappa| >= 6:
+   xi=0.0000  e={}: -1.9568328 <= -S_*-0.03 = -1.4300000;  e!={}: -2.9670330 <= -S_*-0.2 = -1.6000 h in supp k
+   xi=0.9990  e={}: -1.9568328 <= -S_*-0.03 = -1.7294006;  e!={}: -2.9670330 <= -S_*-0.2 = -1.8994 h in supp k
+(b) |kappa| = 4, m_{n-1} < 2.1 m_0:
+   xi=0.4755  e={}: -1.4385778 <= -S_*-0.03 = -1.4300000 (text: exponent <= -(0.99 xi + 0.967) = -1.4377561);  e!={}: -1.9780220 ('h in supp k', (4,), (('c', Fraction(90, 91)),), (('mirr', ('c', Fraction(330, 701))),), ('c', Fraction(90, 91)))
+   xi=0.5000  e={}: -1.4628218 <= -S_*-0.03 = -1.4300000 (text: exponent <= -(0.99 xi + 0.967) = -1.4620000);  e!={}: -1.9780220 ('h in supp k', (4,), (('c', Fraction(90, 91)),), (('mirr', ('c', Fraction(99, 200))),), ('c', Fraction(90, 91)))
+   xi=0.9990  e={}: -1.9568328 <= -S_*-0.03 = -1.7294006 (text: exponent <= -(0.99 xi + 0.967) = -1.9560110);  e!={}: -1.9780220 ('h in supp k', (4,), (('c', Fraction(90, 91)),), (('mirr', ('c', Fraction(90, 91))),), ('c', Fraction(90, 91)))
+(c) e={}: largest (exponent + 1.6 + S_V/x) = -2.000e-05 at m_0/x=1e-09, t1=0.9990, t4=0.5000;  e={1}: -2.000e-05 at m_0/x=1e-09
+    s times this must be <= -1e-6 per factor Upsilon_l = 2^{1e-6 x} up to 0.001 m_0:  s*(-2e-5) = -2e-06
+
+real	0m14.160s
+user	0m14.154s
+sys	0m0.004s

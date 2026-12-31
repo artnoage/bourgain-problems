@@ -1,0 +1,5 @@
+3828078 quadruples with a<=250, c-a<=1500
+b>=4a, c<=2a: min of kz*5a^4/b = 2.387134059033588
+c>=2a:        min of kz*2a^2   = 1.2896777305517877
+all:          min of kz*a^4/b  = 8.888884938271604e-07
+sum k_j/j / (a kz) in [0.4086,0.9993];  a*sum k_j/j^3 / kz <= 1.7232

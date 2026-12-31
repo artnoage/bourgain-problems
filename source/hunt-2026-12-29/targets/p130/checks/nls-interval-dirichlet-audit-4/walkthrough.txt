@@ -1,0 +1,42 @@
+n_2 = 743,  m_(n_2)/m_0 = 2.101452,  m_(n_2-1)/m_0 = 2.099353
+
+quadruple (1,8;4,7)
+  mode 1: log2 j = 0, log2 a_j = -0.990000 m_0; dynamic from n = 0 (1.0000), close from 0 (1.0000), in A'_n from 0 (1.0000), active from 1 (1.0010)
+  mode 8: log2 j = 3, log2 a_j = -0.990000 m_0; dynamic from n = 0 (1.0000), close from 0 (1.0000), in A'_n from 0 (1.0000), active from 1 (1.0010)
+  mode 4: log2 j = 2, log2 a_j = -0.990000 m_0; dynamic from n = 0 (1.0000), close from 0 (1.0000), in A'_n from 0 (1.0000), active from 1 (1.0010)
+  mode 7: log2 j = 2.80735, log2 a_j = -0.990000 m_0; dynamic from n = 0 (1.0000), close from 0 (1.0000), in A'_n from 0 (1.0000), active from 1 (1.0010)
+  all four modes dynamic from n = 0; weak for 0 <= n <= 0, strong from n = 1
+  generation of removal n = 1 (m_n = 1.0010 m_0): log2 of (b^2/25)A^2 kappa.z = -1.980000 m_0, log2 a_a (size of the twist term) = -0.990000 m_0, log2 chi_(n+1) = -1.001876 m_0
+     a mode is active: Lemma 7.1, probability of |divisor| <= chi_(n+1) is <= 32*2^(m_n) chi_(n+1) = 2^(-0.000876 m_0)
+
+quadruple (a,3a+5;a+3,3a+4), log2 a = 1.1e+15
+  mode a: log2 j = 1.1e+15, log2 a_j = -2.090000 m_0; dynamic from n = 0 (1.0000), close from 728 (2.0702), in A'_n from 738 (2.0910), active from 748 (2.1120)
+  mode b=3a+5: log2 j = 1.1e+15, log2 a_j = -2.090000 m_0; dynamic from n = 0 (1.0000), close from 728 (2.0702), in A'_n from 738 (2.0910), active from 748 (2.1120)
+  mode c=a+3: log2 j = 1.1e+15, log2 a_j = -2.090000 m_0; dynamic from n = 0 (1.0000), close from 728 (2.0702), in A'_n from 738 (2.0910), active from 748 (2.1120)
+  mode d=3a+4: log2 j = 1.1e+15, log2 a_j = -2.090000 m_0; dynamic from n = 0 (1.0000), close from 728 (2.0702), in A'_n from 738 (2.0910), active from 748 (2.1120)
+  all four modes dynamic from n = 0; weak for 0 <= n <= 742, strong from n = 743
+  generation of removal n = 743 (m_n = 2.1015 m_0): log2 of (b^2/25)A^2 kappa.z = -1.980000 m_0, log2 a_a (size of the twist term) = -2.090000 m_0, log2 chi_(n+1) = -2.103291 m_0
+     no mode active: Lemma 6.5 applies, margin (divisor / 2 chi) = 2^(0.1233 m_0); twist/divisor = 2^(-0.1100 m_0)
+     smallest margin for n = 743..747: 2^(0.1233 m_0); from n = 748 on a mode is active: Lemma 7.1, P(|div| <= chi) <= 32 * 2^(m_n) chi_(n+1) = 2^(-0.001848 m_0)
+
+quadruple (a,3a+5;a+3,3a+4), log2 a = 1.5e+15
+  mode a: log2 j = 1.5e+15, log2 a_j = -2.490000 m_0; dynamic from n = 0 (1.0000), close from 903 (2.4659), in A'_n from 913 (2.4907), active from 923 (2.5157)
+  mode b=3a+5: log2 j = 1.5e+15, log2 a_j = -2.490000 m_0; dynamic from n = 0 (1.0000), close from 903 (2.4659), in A'_n from 913 (2.4907), active from 923 (2.5157)
+  mode c=a+3: log2 j = 1.5e+15, log2 a_j = -2.490000 m_0; dynamic from n = 0 (1.0000), close from 903 (2.4659), in A'_n from 913 (2.4907), active from 923 (2.5157)
+  mode d=3a+4: log2 j = 1.5e+15, log2 a_j = -2.490000 m_0; dynamic from n = 0 (1.0000), close from 903 (2.4659), in A'_n from 913 (2.4907), active from 923 (2.5157)
+  all four modes dynamic from n = 0; weak for 0 <= n <= 742, strong from n = 743
+  generation of removal n = 743 (m_n = 2.1015 m_0): log2 of (b^2/25)A^2 kappa.z = -1.980000 m_0, log2 a_a (size of the twist term) = -2.490000 m_0, log2 chi_(n+1) = -2.103291 m_0
+     no mode active: Lemma 6.5 applies, margin (divisor / 2 chi) = 2^(0.1233 m_0); twist/divisor = 2^(-0.5100 m_0)
+     smallest margin for n = 743..922: 2^(0.1233 m_0); from n = 923 on a mode is active: Lemma 7.1, P(|div| <= chi) <= 32 * 2^(m_n) chi_(n+1) = 2^(-0.002201 m_0)
+
+quadruple with b >> a: log2 a = 1.1e15, c ~ a^2, b ~ d ~ c^2/2 = a^4/2
+  mode a: log2 j = 1.1e+15, log2 a_j = -2.090000 m_0; dynamic from n = 0 (1.0000), close from 728 (2.0702), in A'_n from 738 (2.0910), active from 748 (2.1120)
+  mode b: log2 j = 4.4e+15, log2 a_j = -5.390000 m_0; dynamic from n = 0 (1.0000), close from 1676 (5.3397), in A'_n from 1686 (5.3933), active from 1696 (5.4475)
+  mode c: log2 j = 2.2e+15, log2 a_j = -3.190000 m_0; dynamic from n = 0 (1.0000), close from 1151 (3.1595), in A'_n from 1161 (3.1913), active from 1171 (3.2233)
+  mode d: log2 j = 4.4e+15, log2 a_j = -5.390000 m_0; dynamic from n = 0 (1.0000), close from 1676 (5.3397), in A'_n from 1686 (5.3933), active from 1696 (5.4475)
+  all four modes dynamic from n = 0; weak for 0 <= n <= 742, strong from n = 743
+  generation of removal n = 743 (m_n = 2.1015 m_0): log2 of (b^2/25)A^2 kappa.z = -1.980000 m_0, log2 a_a (size of the twist term) = -2.090000 m_0, log2 chi_(n+1) = -2.103291 m_0
+     no mode active: Lemma 6.5 applies, margin (divisor / 2 chi) = 2^(0.1233 m_0); twist/divisor = 2^(-0.1100 m_0)
+     smallest margin for n = 743..747: 2^(0.1233 m_0); from n = 748 on a mode is active: Lemma 7.1, P(|div| <= chi) <= 32 * 2^(m_n) chi_(n+1) = 2^(-0.001848 m_0)
+
+long quadruple, log2 a = 1.1e15: size of |q_1|^2 q_a q_b conj(q_c q_d) = 2^(-5.1700 m_0);  divided by the smallest unit of its modes (2^(-1.01..m) close or 2^(-1.6 m)): at n_2 >= -3.0475, <= -1.8077;  target -S_*(m_n2) = -2.9420

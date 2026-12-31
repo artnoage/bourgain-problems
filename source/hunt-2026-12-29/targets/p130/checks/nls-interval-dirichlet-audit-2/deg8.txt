@@ -1,0 +1,36 @@
+==== f'(0)= 1  f''(0)/2= 0
+low (1, 1, 1) c_1..c_4(h>0): ['-0.000000', '+0.000000', '-0.000000', '+0.500000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000009 0.002106
+low (1, 1, 2) c_1..c_4(h>0): ['+0.000000', '-1.000000', '-2.000000', '-3.000000'] c_0=0: True  same c_k for +-h: True  2c_2=-2.000000 ratio min/max over long quadruples: -2.012479 -2.000052
+low (1, 2, 2) c_1..c_4(h>0): ['+0.000000', '-1.000000', '-4.000000', '-12.000000'] c_0=0: True  same c_k for +-h: True  2c_2=-2.000000 ratio min/max over long quadruples: -2.050293 -2.000207
+low (-1, 1, 1) c_1..c_4(h>0): ['+0.000000', '-0.250000', '-0.500000', '-0.750000'] c_0=0: True  same c_k for +-h: True  2c_2=-0.500000 ratio min/max over long quadruples: -0.503120 -0.500013
+low (-1, 1, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-2, 1, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 3, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-3, -3, 2) c_1..c_4(h>0): ['-0.000000', '-0.040000', '+0.240000', '-1.080000'] c_0=0: True  same c_k for +-h: True  2c_2=-0.080000 ratio min/max over long quadruples: -0.084584 -0.080019
+low (-4, 1, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+==== f'(0)= 0  f''(0)/2= 1
+low (1, 1, 1) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 1, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 2, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-1, 1, 1) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-1, 1, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-2, 1, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 3, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-3, -3, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-4, 1, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+==== f'(0)= 1  f''(0)/2= 1
+low (1, 1, 1) c_1..c_4(h>0): ['-0.000000', '+4.000000', '+8.000000', '+12.500000'] c_0=0: True  same c_k for +-h: True  2c_2=8.000000 ratio min/max over long quadruples: 8.000215 8.052021
+low (1, 1, 2) c_1..c_4(h>0): ['+0.000000', '-1.000000', '-2.000000', '-3.000000'] c_0=0: True  same c_k for +-h: True  2c_2=-2.000000 ratio min/max over long quadruples: -2.012479 -2.000052
+low (1, 2, 2) c_1..c_4(h>0): ['+0.000000', '-1.000000', '-4.000000', '-12.000000'] c_0=0: True  same c_k for +-h: True  2c_2=-2.000000 ratio min/max over long quadruples: -2.050293 -2.000207
+low (-1, 1, 1) c_1..c_4(h>0): ['+0.000000', '-0.250000', '-0.500000', '-0.750000'] c_0=0: True  same c_k for +-h: True  2c_2=-0.500000 ratio min/max over long quadruples: -0.503120 -0.500013
+low (-1, 1, 2) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-1, 2, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-2, 1, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (1, 3, 4) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000
+low (-3, -3, 2) c_1..c_4(h>0): ['-0.000000', '-0.040000', '+0.240000', '-1.080000'] c_0=0: True  same c_k for +-h: True  2c_2=-0.080000 ratio min/max over long quadruples: -0.084584 -0.080019
+low (-4, 1, 3) c_1..c_4(h>0): ['+0.000000', '+0.000000', '+0.000000', '+0.000000'] c_0=0: True  same c_k for +-h: True  2c_2=0.000000 ratio min/max over long quadruples: 0.000000 0.000000

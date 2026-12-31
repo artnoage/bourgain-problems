@@ -1,0 +1,96 @@
+eps=0.02 b=1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['0.74', '0.32', '-0.40', '-0.20', '-0.10', '-0.05']
+   second order part of the prediction /eps^2 : ['-1.194', '-1.155', '-0.454', '-0.209', '-0.105', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0166107, predicted -0.0166186 (first order -0.0162449); with -(b/4)I_0^2 in (N.4) it would be -0.00661825
+eps=0.01 b=1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['0.74', '0.31', '-0.41', '-0.20', '-0.10', '-0.05']
+   second order part of the prediction /eps^2 : ['-1.191', '-1.153', '-0.453', '-0.210', '-0.105', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00820394, predicted -0.00820493 (first order -0.00811188); with -(b/4)I_0^2 in (N.4) it would be -0.00320454
+eps=0.005 b=1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['0.73', '0.31', '-0.41', '-0.20', '-0.10', '-0.05']
+   second order part of the prediction /eps^2 : ['-1.190', '-1.152', '-0.453', '-0.210', '-0.105', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00407615, predicted -0.00407627 (first order -0.00405305); with -(b/4)I_0^2 in (N.4) it would be -0.00157613
+eps=0.02 b=-1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.72', '-0.28', '0.42', '0.20', '0.10', '0.05']
+   second order part of the prediction /eps^2 : ['-1.182', '-1.148', '-0.452', '-0.211', '-0.106', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.0157686, predicted 0.0157764 (first order 0.0161443); with -(b/4)I_0^2 in (N.4) it would be 0.00578186
+eps=0.01 b=-1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.73', '-0.29', '0.42', '0.20', '0.10', '0.05']
+   second order part of the prediction /eps^2 : ['-1.185', '-1.150', '-0.452', '-0.210', '-0.105', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.00799346, predicted 0.00799444 (first order 0.00808678); with -(b/4)I_0^2 in (N.4) it would be 0.00299548
+eps=0.005 b=-1 f2=0 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.73', '-0.30', '0.42', '0.20', '0.10', '0.05']
+   second order part of the prediction /eps^2 : ['-1.187', '-1.151', '-0.453', '-0.210', '-0.105', '-0.054']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.00402353, predicted 0.00402365 (first order 0.00404678); with -(b/4)I_0^2 in (N.4) it would be 0.00152387
+eps=0.02 b=1 f2=0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-1.00', '-1.69', '-1.73', '-1.14', '-0.90', '-0.74']
+   second order part of the prediction /eps^2 : ['0.464', '0.911', '1.753', '2.081', '2.207', '2.269']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0168102, predicted -0.0168126 (first order -0.0161906); with -(b/4)I_0^2 in (N.4) it would be -0.00684952
+eps=0.01 b=1 f2=0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-1.00', '-1.70', '-1.73', '-1.13', '-0.91', '-0.75']
+   second order part of the prediction /eps^2 : ['0.464', '0.911', '1.755', '2.080', '2.206', '2.269']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00825217, predicted -0.00825245 (first order -0.00809726); with -(b/4)I_0^2 in (N.4) it would be -0.00326173
+eps=0.005 b=1 f2=0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['-1.01', '-1.70', '-1.73', '-1.12', '-0.92', '-0.76']
+   second order part of the prediction /eps^2 : ['0.465', '0.911', '1.757', '2.079', '2.205', '2.269']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00408798, predicted -0.00408802 (first order -0.00404926); with -(b/4)I_0^2 in (N.4) it would be -0.00159035
+eps=0.02 b=1 f2=-0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['2.50', '2.34', '0.89', '0.75', '0.54', '0.49']
+   second order part of the prediction /eps^2 : ['-2.847', '-3.218', '-2.664', '-2.497', '-2.412', '-2.375']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0164215, predicted -0.0164351 (first order -0.0163101); with -(b/4)I_0^2 in (N.4) it would be -0.00639696
+eps=0.01 b=1 f2=-0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['2.52', '2.35', '0.89', '0.75', '0.55', '0.50']
+   second order part of the prediction /eps^2 : ['-2.844', '-3.216', '-2.664', '-2.498', '-2.413', '-2.376']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0081572, predicted -0.00815891 (first order -0.00812805); with -(b/4)I_0^2 in (N.4) it would be -0.00314878
+eps=0.005 b=1 f2=-0.05 c=[1.0, 0.83, 0.47, 0.31, 0.19, 0.12]
+   (omega_j-j^2-prediction)/eps^3 : ['2.53', '2.36', '0.91', '0.76', '0.58', '0.53']
+   second order part of the prediction /eps^2 : ['-2.842', '-3.215', '-2.664', '-2.498', '-2.414', '-2.376']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0040645, predicted -0.00406471 (first order -0.00405705); with -(b/4)I_0^2 in (N.4) it would be -0.0015621
+eps=0.02 b=1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['0.52', '-0.02', '-0.25', '-0.17', '-0.04', '-0.02']
+   second order part of the prediction /eps^2 : ['-1.093', '-0.876', '-0.433', '-0.245', '-0.145', '-0.076']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00964248, predicted -0.00964818 (first order -0.00933695); with -(b/4)I_0^2 in (N.4) it would be -0.00265173
+eps=0.01 b=1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['0.52', '-0.03', '-0.25', '-0.17', '-0.04', '-0.02']
+   second order part of the prediction /eps^2 : ['-1.090', '-0.875', '-0.432', '-0.246', '-0.146', '-0.076']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00473573, predicted -0.00473644 (first order -0.0046589); with -(b/4)I_0^2 in (N.4) it would be -0.00123747
+eps=0.005 b=1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['0.52', '-0.03', '-0.26', '-0.17', '-0.04', '-0.02']
+   second order part of the prediction /eps^2 : ['-1.089', '-0.874', '-0.431', '-0.246', '-0.146', '-0.076']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00234644, predicted -0.00234653 (first order -0.00232718); with -(b/4)I_0^2 in (N.4) it would be -0.000596807
+eps=0.02 b=-1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.51', '0.05', '0.26', '0.17', '0.04', '0.02']
+   second order part of the prediction /eps^2 : ['-1.083', '-0.871', '-0.430', '-0.246', '-0.147', '-0.077']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.00895632, predicted 0.00896191 (first order 0.00926851); with -(b/4)I_0^2 in (N.4) it would be 0.00195601
+eps=0.01 b=-1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.51', '0.04', '0.26', '0.17', '0.04', '0.02']
+   second order part of the prediction /eps^2 : ['-1.086', '-0.872', '-0.430', '-0.246', '-0.147', '-0.077']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.00456412, predicted 0.00456483 (first order 0.00464178); with -(b/4)I_0^2 in (N.4) it would be 0.0010635
+eps=0.005 b=-1 f2=0 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.51', '0.04', '0.26', '0.17', '0.04', '0.02']
+   second order part of the prediction /eps^2 : ['-1.087', '-0.873', '-0.431', '-0.246', '-0.146', '-0.076']
+   quadruple 0^2+5^2=3^2+4^2: measured 0.00230354, predicted 0.00230363 (first order 0.0023229); with -(b/4)I_0^2 in (N.4) it would be 0.000553314
+eps=0.02 b=1 f2=0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-1.08', '-1.45', '-1.23', '-0.92', '-0.65', '-0.32']
+   second order part of the prediction /eps^2 : ['1.028', '1.455', '2.213', '2.272', '2.549', '2.518']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00955343, predicted -0.00955483 (first order -0.00904518); with -(b/4)I_0^2 in (N.4) it would be -0.00265504
+eps=0.01 b=1 f2=0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.95', '-1.32', '-1.09', '-0.75', '-0.47', '-0.19']
+   second order part of the prediction /eps^2 : ['1.024', '1.454', '2.216', '2.270', '2.549', '2.516']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00471168, predicted -0.00471177 (first order -0.00458389); with -(b/4)I_0^2 in (N.4) it would be -0.00123702
+eps=0.005 b=1 f2=0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['-0.88', '-1.25', '-1.01', '-0.67', '-0.39', '-0.11']
+   second order part of the prediction /eps^2 : ['1.022', '1.453', '2.217', '2.270', '2.549', '2.515']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00234022, predicted -0.00234023 (first order -0.00230819); with -(b/4)I_0^2 in (N.4) it would be -0.00059659
+eps=0.02 b=1 f2=-0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['2.70', '2.06', '1.46', '1.00', '0.92', '0.85']
+   second order part of the prediction /eps^2 : ['-3.199', '-3.204', '-3.079', '-2.757', '-2.841', '-2.662']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00970304, predicted -0.00971614 (first order -0.00961104); with -(b/4)I_0^2 in (N.4) it would be -0.00263042
+eps=0.01 b=1 f2=-0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['2.78', '2.13', '1.54', '1.06', '0.98', '0.93']
+   second order part of the prediction /eps^2 : ['-3.198', '-3.201', '-3.080', '-2.759', '-2.841', '-2.664']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.00475689, predicted -0.00475856 (first order -0.0047324); with -(b/4)I_0^2 in (N.4) it would be -0.00123598
+eps=0.005 b=1 f2=-0.05 c=[0.7, 1.0, 0.35, 0.55, 0.2, 0.28]
+   (omega_j-j^2-prediction)/eps^3 : ['2.81', '2.15', '1.56', '1.09', '1.00', '0.95']
+   second order part of the prediction /eps^2 : ['-3.197', '-3.200', '-3.080', '-2.760', '-2.841', '-2.665']
+   quadruple 0^2+5^2=3^2+4^2: measured -0.0023523, predicted -0.00235251 (first order -0.00234599); with -(b/4)I_0^2 in (N.4) it would be -0.000596776

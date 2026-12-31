@@ -1,0 +1,12 @@
+deg 8 low (1, 1) after Step 0 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['1.113e-06', '1.008e-10', '1.001e-14', '1e-18']
+deg 8 low (1, 2) after Step 0 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['0', '0', '0', '0']
+deg 10 low (1, 1, 2) after Step 0 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['3.635', '3.621', '3.621', '3.621']
+deg 10 low (1, 1, 2) after 2 symbolic sweeps : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['3.635', '1.996', '0.008067', '2.556e-08']
+deg 10 low (1, 1, 2) after 1 sweep in w_1 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['3.635', '0.00015', '1.5e-06', '1.5e-08']
+deg 10 low (-1, 2, 2) after Step 0 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['0.3074', '0.3072', '0.3072', '0.3072']
+deg 10 low (-1, 2, 2) after 2 symbolic sweeps : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['0.3074', '0.3072', '0.5194', '1.708e-07']
+deg 10 low (-1, 2, 2) after 1 sweep in w_1 : max V_2*|P(lambda)| for i=1e3,1e5,1e7,1e9: ['0.3074', '0.00159', '1.59e-05', '1.59e-07']
+
+real	0m13.062s
+user	0m13.012s
+sys	0m0.048s

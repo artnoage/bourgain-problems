@@ -1,0 +1,14 @@
+(i)   Lemma 3.2(a): 291580 monomials, 10800 with the mode 0, violations: 0
+(ii)  Lemma 3.2(b): 2314878 monomials, violations: 0
+(iii),(iv) modes <=40: |kappa|=2 with D=0: 0;  quadruples (ordered pairs of sides): 32 with the mode 0, 360 without
+(v)   parity: 1679 monomials of degree 2,4,6 with modes |n|<=4, violations: 0
+(vi)  c=0.1: 22391 quadruples with 1<=a, b<=300: max kappa.omega = -3.8611e-9 <0 ; ratio to -c^2 kappa.z/2 in [0.904989,0.999996]
+(vi)  c=-0.1: 22391 quadruples with 1<=a, b<=300: max kappa.omega = -3.8611e-9 <0 ; ratio to -c^2 kappa.z/2 in [1.0,1.12239]
+(vi)  c=0.01: 22391 quadruples with 1<=a, b<=300: max kappa.omega = -3.8611e-11 <0 ; ratio to -c^2 kappa.z/2 in [0.989454,1.0]
+(vi)  c=-0.01: 22391 quadruples with 1<=a, b<=300: max kappa.omega = -3.8611e-11 <0 ; ratio to -c^2 kappa.z/2 in [1.0,1.01081]
+(vii) c=0.01: 209 quadruples with a=0: kappa.omega/(-c) in [0.999333,1.0]
+(vii) c=-0.01: 209 quadruples with a=0: kappa.omega/(-c) in [1.0,1.00067]
+
+real	0m5.631s
+user	0m5.614s
+sys	0m0.016s

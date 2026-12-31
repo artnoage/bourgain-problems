@@ -1,0 +1,18 @@
+xi in n_2=min{m_n>=xi m_0}:
+  lower: a_a negligible   0.99 xi (1-4/M) >= 1.98+0.01  -> xi >= 2.010101010101018
+  lower: >= 2chi_{n+1}    1.0008 xi >= 1.99+4Y xi       -> xi >= 1.988409511000341
+  slope of the four-letter bound: 0.967821778021978 (text 0.967)
+  upper: 1.43x <= 0.98m_0+0.967x -> x <= 2.1166306695464363  -> xi <= 2.114516153393043
+  with the smallest possible S_* = 1.331 x+0.0198m_0: x <= 2.6714156887378353
+S_*: lower limit from S_E-1.6x >= 0.99 gamma m_0: S_* >= 1.34 x + 0.0198 m_0 (with 1.08); 1.331 x (with 1.062)
+     upper limits: 1.95x-0.03x (six letters); 0.99m_0+0.967x-0.03x (four letters, x<=2.103m_0)
+     x=1.000: lower 1.3598  S_* 1.7000  upper 1.9200
+     x=1.500: lower 2.0298  S_* 2.2500  upper 2.3967
+     x=2.000: lower 2.6998  S_* 2.8000  upper 2.8656
+     x=2.103: lower 2.8378  S_* 2.9442  upper 2.9622
+     x=3.000: lower 4.0398  S_* 4.2000  upper 5.7600
+delta in S_V=(1.6-delta)x+c m_0: lower 1e-05 (L5.6(c)), upper 0.0005 (1.603 in L6.2); in principle 0.0036
+c in S_V: lower 0.70002 (S_V>=2.3m_0), upper 0.99 (two further letters give only 2^{-0.99m_0})
+gamma: lower 2.0606060606060606e-15 upper 0.2222222222222222
+upsilon (Upsilon_n=2^{upsilon m_n}): lower 9e-07 upper 2e-06 (L5.6(c)), 2.47e-06 (L6.4(b))
+probability exponent: available 0.004949494949494949  used 0.0015, stated 0.001

@@ -1,0 +1,81 @@
+f(y) = 1 y + 0 y^2, I_1 = 0.01: mu = 1.01499065421, nu_1 = 3.05e-23
+   (2,11;5,10): divisor/I_1^2 = -0.12683482, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -0.6090085, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -0.12880814, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -0.6014582, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.032592424, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.3762615, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.014209442, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.3191147, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.0079025278, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.2944576, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.0071370821, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.2960841, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0019590123, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.2693138, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0041155308, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.2707616, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.0010607613, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.2629477, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.02', '-3.89088e-13', '-2.50623e-5', '-1.48858e-9', '-7.50182e-5'] ; c2/I_1^2 = -0.2506231, c4/c2 = 2.9933 (text: -1/4, 3)
+f(y) = -1 y + 0 y^2, I_1 = 0.01: mu = 0.984990595619, nu_1 = 7.35e-23
+   (2,11;5,10): divisor/I_1^2 = -0.12745859, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -0.6120036, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -0.12942463, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -0.6043369, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.032511154, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.3753233, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.014155157, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.3178956, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.0078685541, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.2931917, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.0071066048, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.2948197, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0019497655, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.2680426, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0040962109, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.2694906, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.0010556531, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.2616815, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['-0.02', '-4.08419e-13', '-2.49373e-5', '-1.56212e-9', '-7.48911e-5'] ; c2/I_1^2 = -0.2493731, c4/c2 = 3.0032 (text: -1/4, 3)
+f(y) = 1 y + 1 y^2, I_1 = 0.01: mu = 1.01524002243, nu_1 = 5.13e-23
+   (2,11;5,10): divisor/I_1^2 = -0.88139366, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -4.232089, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -0.88352771, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -4.125555, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.036099249, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.4167459, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.01536644, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.3450985, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.0085463945, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.3184488, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.0077185761, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.3202075, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0021186432, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.291259, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0044508845, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.2928246, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.0011471979, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.2843741, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.0204496', '-4.17556e-13', '-2.71045e-5', '-1.59734e-9', '-8.1138e-5'] ; c2/I_1^2 = -0.2710446, c4/c2 = 2.9935 (text: -1/4, 3)
+f(y) = 1 y + -1 y^2, I_1 = 0.01: mu = 1.0147412664, nu_1 = 2.52e-23
+   (2,11;5,10): divisor/I_1^2 = 0.62765487, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = 3.01374, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = 0.62583605, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = 2.922286, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.029234836, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.3375, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.01309463, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.2940783, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.0072837841, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.2714024, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.0065782714, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.2729016, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0018056132, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.2482254, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0037932693, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.24956, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.00097769507, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.2423568, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.0195504', '-3.56227e-13', '-2.30995e-5', '-1.36269e-9', '-6.916e-5'] ; c2/I_1^2 = -0.2309949, c4/c2 = 2.994 (text: -1/4, 3)
+f(y) = 1 y + 1 y^2, I_1 = 0.001: mu = 1.00150240565, nu_1 = 5.35e-24
+   (2,11;5,10): divisor/I_1^2 = -0.87756957, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -4.213727, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -0.87955541, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -4.107006, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.032900591, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.3798191, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.01429881, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.3211217, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.0079505128, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.2962455, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.0071805127, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.2978858, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0019705323, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.2708975, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0041397805, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.272357, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.001066953, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.2644826, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.0020045', '-4.00937e-15', '-2.52066e-7', '-1.53372e-11', '-7.55628e-7'] ; c2/I_1^2 = -0.2520664, c4/c2 = 2.9977 (text: -1/4, 3)
+f(y) = 1 y + 1 y^2, I_1 = 0.1: mu = 1.17340648844, nu_1 = 7.86e-22
+   (2,11;5,10): divisor/I_1^2 = -0.92041362, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -4.419446, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -0.92429743, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -4.315925, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.073778616, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.8517333, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.028013584, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.6291272, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.015629075, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.5823579, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.014112066, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.5854435, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0038857576, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.5341918, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0081619288, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.536975, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.0021051577, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.5218388, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.244565', '-2.57245e-11', '-0.00497788', '-9.70221e-8', '-0.0146974'] ; c2/I_1^2 = -0.4977875, c4/c2 = 2.9525 (text: -1/4, 3)
+f(y) = 1 y + 5 y^2, I_1 = 0.01: mu = 1.01623729953, nu_1 = 5.52e-23
+   (2,11;5,10): divisor/I_1^2 = -3.9003201, limit by (3.19) -0.12714595;  divisor/(I_1^2 kappa.z) = -18.72773, bound of Lemma 6.5: -0.04
+   (2,9;6,7): divisor/I_1^2 = -3.9031595, limit by (3.19) -0.12911565;  divisor/(I_1^2 kappa.z) = -18.22546, bound of Lemma 6.5: -0.04
+   (3,11;7,9): divisor/I_1^2 = -0.051618044, limit by (3.19) -0.032552083;  divisor/(I_1^2 kappa.z) = -0.5959018, bound of Lemma 6.5: -0.04
+   (4,13;8,11): divisor/I_1^2 = -0.020416269, limit by (3.19) -0.014182414;  divisor/(I_1^2 kappa.z) = -0.4585072, bound of Lemma 6.5: -0.04
+   (5,14;10,11): divisor/I_1^2 = -0.01137301, limit by (3.19) -0.0078855995;  divisor/(I_1^2 kappa.z) = -0.4237719, bound of Lemma 6.5: -0.04
+   (5,20;8,19): divisor/I_1^2 = -0.010271311, limit by (3.19) -0.0071218966;  divisor/(I_1^2 kappa.z) = -0.4261085, bound of Lemma 6.5: -0.04
+   (8,29;11,28): divisor/I_1^2 = -0.0028194716, limit by (3.19) -0.001954402;  divisor/(I_1^2 kappa.z) = -0.3876048, bound of Lemma 6.5: -0.04
+   (7,24;15,20): divisor/I_1^2 = -0.0059231924, limit by (3.19) -0.0041058987;  divisor/(I_1^2 kappa.z) = -0.3896881, bound of Lemma 6.5: -0.04
+   (10,35;13,34): divisor/I_1^2 = -0.0015266402, limit by (3.19) -0.0010582142;  divisor/(I_1^2 kappa.z) = -0.3784325, bound of Lemma 6.5: -0.04
+   nu_h+mu-h^2 = sum c_k h^-k, interpolation at h=20..27: c0..c4 = ['0.0222479', '-4.87484e-13', '-3.60661e-5', '-1.86106e-9', '-0.000108231'] ; c2/I_1^2 = -0.3606611, c4/c2 = 3.0009 (text: -1/4, 3)
+
+real	0m37.266s
+user	0m37.244s
+sys	0m0.016s

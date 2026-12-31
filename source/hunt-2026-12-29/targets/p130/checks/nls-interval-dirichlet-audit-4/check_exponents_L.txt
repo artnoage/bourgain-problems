@@ -1,0 +1,87 @@
+--- Section 5.1, 5.2
+ok  Y^30 <= Upsilon with room                                                              min (lhs-rhs)/x =  0.0000001 at x/m0 = 1
+ok  (5.4) |j| <= 2^(1.1 m/M) <= Y^(1/16)                                                   min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+ok  (5.4) |j|^q <= 2^(2e-7 m)                                                              min (lhs-rhs)/x =  0.0000001 at x/m0 = 1
+ok  (5.4) |j|^(M-q) <= 2^(1.0101 m) gives |j| <= 2^(1.1 m/M)                               min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+ok  p_{n,i} <= 2^(-1.6 m): 0.1 + (q/2)*Yexp - 1.6 = 0 (shifted)                            min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+--- (6.6)
+ok  S_E - 1.6x - 0.12x >= 0 (shifted by 1e-12)                                             min (lhs-rhs)/x =  0.0000000 at x/m0 = 2
+ok  S_E - 1.6x - 0.24 m0 >= 0 (shifted)                                                    min (lhs-rhs)/x =  0.0000000 at x/m0 = 2
+ok  S_E >= 2.32 m0 (shifted)                                                               min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+ok  S_* - 1.032x >= 0.368x (shifted)                                                       min (lhs-rhs)/x =  0.0000000 at x/m0 = 2
+ok  S_V >= S_* + 0.18x                                                                     min (lhs-rhs)/x =  0.0199800 at x/m0 = 1e+12
+--- Lemma 5.6
+ok  (a) 1.98 m0, 2.97-1.0102002 against 1.95 m0                                            min (lhs-rhs)/x =  0.0097982 at x/m0 = 1
+ok  (b) |kappa|>=6, e=0: min(1.98x-, 2.97x- -1.0102002x) >= S_*+0.03x                      min (lhs-rhs)/x =  0.2268312 at x/m0 = 1
+ok  (b) |kappa|=4, e=0, x<=2.103 m0                                                        min (lhs-rhs)/x =  0.0085762 at x/m0 = 2.103
+ok  (b) e != 0: 1.98x- >= S_* + 0.03x                                                      min (lhs-rhs)/x =  0.2480210 at x/m0 = 1
+ok  (c) w4 >= Y^0.2: 3.2x+0.99m0 against 1.6x + S_V                                        min (lhs-rhs)/x =  0.0000190 at x/m0 = 1e+12
+ok  (c) Y^(1/8)<=w4<Y^0.2: 0.8x+6x-                                                        min (lhs-rhs)/x =  2.6140250 at x/m0 = 1
+ok  (c) w4<Y^(1/8): 0.1x+6x-                                                               min (lhs-rhs)/x =  1.9140250 at x/m0 = 1
+ok  (c) e={1}: 1.6x+0.99m0 >= S_V                                                          min (lhs-rhs)/x =  0.0000190 at x/m0 = 1e+12
+ok  (c) e={1,2}: 3.2x >= S_V                                                               min (lhs-rhs)/x =  0.6200190 at x/m0 = 1
+ok  (d) 2^(-m_{l-1}/4) <= zeta^2                                                           min (lhs-rhs)/x =  0.0497502 at x/m0 = 1
+--- Lemma 5.1 / 5.2 / 5.3
+ok  L^s: 2g m_{n+1} <= 0.21 Delta                                                          min (lhs-rhs)/x =  0.0000098 at x/m0 = 1
+ok  L^s <= 2^(0.16 Delta): max(1.0102,1.6,1.01+0.21) s                                     min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+ok  C(1+Y_{n+1}) <= 2^(0.001 Delta) (Ups <= 0.001 mu, shifted)                             min (lhs-rhs)/x =  0.0000000 at x/m0 = 1
+ok  5.3: 2 s g + Ups: from 0.0368 to 0.0367                                                min (lhs-rhs)/x =  0.0000790 at x/m0 = 1
+--- Lemma 6.2
+ok  T**: 0.036/100 >= s*0.0035                                                             min (lhs-rhs)/x =  0.0000100 at x/m0 = 1
+ok  S_V + 0.0035x >= 1.603x + 0.98m0                                                       min (lhs-rhs)/x =  0.0004800 at x/m0 = 1
+ok  zeta = 2^(-0.1x) <= u^-(n0) = 2^(-1.6x/100)                                            min (lhs-rhs)/x =  0.0840000 at x/m0 = 1
+ok  zeta^2/u^- <= zeta                                                                     min (lhs-rhs)/x =  0.0840000 at x/m0 = 1
+ok  zeta^3/(u^-)^2 <= zeta * zeta^(1/4)                                                    min (lhs-rhs)/x =  0.1430000 at x/m0 = 1
+ok  Y_{n0} <= zeta^(-1/4)                                                                  min (lhs-rhs)/x =  0.0250000 at x/m0 = 1
+ok  (2A^(1/27))^10 <= A^0.365: 10/27-0.365                                                 min (lhs-rhs)/x =  0.0053704 at x/m0 = 1
+ok  zeta^(1/2) <= 2^(-5 m0) <= A^0.36 (x>=100)                                             min (lhs-rhs)/x =  0.0203000 at x/m0 = 12
+--- Lemma 6.3
+ok  t >= mu/2                                                                              min (lhs-rhs)/x =  0.0004990 at x/m0 = 1
+ok  (b) E: S_E-1.6x-Yexp x >= 0.23 m0                                                      min (lhs-rhs)/x =  0.0050000 at x/m0 = 2
+ok  (b) E: S_E-1.6x-Yexp x >= 0.11 x                                                       min (lhs-rhs)/x =  0.0100000 at x/m0 = 2
+ok  (b) T**: 1.603-1.6-Yexp >= 0.002                                                       min (lhs-rhs)/x =  0.0010000 at x/m0 = 1
+ok  0.22 m0 > gamma*0.99 m0                                                                min (lhs-rhs)/x =  0.1804000 at x/m0 = 1
+ok  eps/u_*: 1.59998-1.0102-Y >= 0.5                                                       min (lhs-rhs)/x =  0.0897800 at x/m0 = 1
+ok  u+ eps/u_*^2: 1.01+1.59998-2.0204 >= 0.5                                               min (lhs-rhs)/x =  0.0895800 at x/m0 = 1
+ok  (6.9) 1.60002x' <= 1.599x                                                              min (lhs-rhs)/x =  0.0005784 at x/m0 = 1
+ok  (6.9) 0.10002x'+1.5x <= 1.59993x                                                       min (lhs-rhs)/x =  0.0000099 at x/m0 = 1
+ok  (6.9) 1.59993x+Ups+16Y <= 1.6x+0.002x                                                  min (lhs-rhs)/x =  0.0020685 at x/m0 = 1
+ok  (6.9) d_kappa d_h: 8Y+2e-5 <= 0.002                                                    min (lhs-rhs)/x =  0.0019788 at x/m0 = 1
+--- (6.10), Lemma 6.4
+ok  (6.10) (0.5005 m - 0.99 (m-m0)) <= m0                                                  min (lhs-rhs)/x =  0.4895000 at x/m0 = 1e+12
+      (1-mu/8)(1+mu) = 1.000874875
+ok  1-2/M > (1-mu/8): (a)                                                                  min (lhs-rhs)/x =  0.0001250 at x/m0 = 1
+ok  (b) 1.01-0.004 > 1.0009                                                                min (lhs-rhs)/x =  0.0051000 at x/m0 = 1
+ok  chi_{n+1} >= 2^(-1.0009 m)                                                             min (lhs-rhs)/x =  0.0000251 at x/m0 = 1
+ok  (b) Y_n Q_n^(-s): s mu/40 > Yexp                                                       min (lhs-rhs)/x =  0.0000025 at x/m0 = 1
+ok  (b) Y_n (u+ D_n)^s <= chi^s                                                            min (lhs-rhs)/x =  0.0005100 at x/m0 = 1
+ok  (b) K Y_n^2 <= D^(1/2)                                                                 min (lhs-rhs)/x =  0.0019999 at x/m0 = 1
+--- Lemma 6.5
+ok  a_a a^4 <= 2^(-2.07 m0): 2.079(1-4/M) > 2.07                                           min (lhs-rhs)/x =  0.0090000 at x/m0 = 1
+ok  negligible: 2.07 > 1.98+0.01                                                           min (lhs-rhs)/x =  0.0800000 at x/m0 = 1
+ok  e_n': 2.2 > 1.99                                                                       min (lhs-rhs)/x =  0.2100000 at x/m0 = 1
+ok  e_n': min(2.3, 1.59998x) - 4Y >= 2.2 for x>=1 (max of both)                            min (lhs-rhs)/x =  0.0707963 at x/m0 = 1.4125
+ok  first generation: 1.0008x - 4Yx > 1.99 m0 for x>=2.1                                   min (lhs-rhs)/x =  0.0531808 at x/m0 = 2.1
+ok  chi: 1.000874875 > 1.0008                                                              min (lhs-rhs)/x =  0.0000749 at x/m0 = 1
+      smallest x/m0 for which the comparison with chi works: 1.978269261679688
+      smallest x/m0 for which a_a < A^2:                     2.0
+      0.45^2/4 = 0.050625  1/22 = 0.045454545454545456  1/25 = 0.04
+--- (6.13), 6.5, 6.6
+ok  (6.13) 1.0009+0.03 <= 1.032                                                            min (lhs-rhs)/x =  0.0011000 at x/m0 = 1
+ok  E_n: 2S_*-1.062x >= 2S_*-1.08x + Ups/s                                                 min (lhs-rhs)/x =  0.0179900 at x/m0 = 1
+ok  T_n in E_n: S_V >= S_* - 0.03x                                                         min (lhs-rhs)/x =  0.2299800 at x/m0 = 1e+12
+ok  (6.14) 0.0365-Ups >= 0.036                                                             min (lhs-rhs)/x =  0.0004990 at x/m0 = 1
+ok  6.6: 0.365 -> 0.36 -> 0.3 with Y^4 2^(2g)                                              min (lhs-rhs)/x =  0.0597989 at x/m0 = 1
+--- Section 7
+ok  (7.1) 0.01 m/M >= 3 for m >= M^2 (in units of m0=M^2)                                  min (lhs-rhs)/x =  9999999999997.0000000 at x/m0 = 1
+ok  (3) 0.4895 m <= 0.99 m0 + 5M  => m <= 2.03 m0                                          min (lhs-rhs)/x =  0.0075281 at x/m0 = 1
+ok  (3) A^(gamma/2) K <= 1                                                                 min (lhs-rhs)/x =  0.0198000 at x/m0 = 1
+--- Lemma 8.1
+ok  (8.2) nu=6 S_E: min(S1,S2)-S_*-0.05x >= 0   min/x = 0.21307 at x=2.0500, x'=2.0074
+ok  (8.2) nu=6 S_V: min(S1,S2)-S_*-0.05x >= 0   min/x = 0.09564 at x=10000.0000, x'=9792.1880
+ok  (8.2) nu=4 S_E: min(S1,S2)-S_*-0.05x >= 0   min/x = 0.14074 at x=2.1030, x'=1.0000
+ok  (8.2) nu=4 S_V: min(S1,S2)-S_*-0.05x >= 0   min/x = 0.26436 at x=2.1030, x'=1.0000
+ok  (8.3) S_E(x)-1.7D-S_*(x+D)-0.02(x+D) > 0                                               min (lhs-rhs)/x =  0.2968800 at x/m0 = 2
+ok  Prop 8.2: -1+1/8(1+mu)+0.17 <= -0.7                                                    min (lhs-rhs)/x =  0.0048750 at x/m0 = 1
+
+ALL OK

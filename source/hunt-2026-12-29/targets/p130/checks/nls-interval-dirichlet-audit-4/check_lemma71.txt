@@ -1,0 +1,27 @@
+(i) case (1)
+   w=    32: sup_i of the bound of Sigma_i/|kappa_i| in the proof = 21.118 at i=32
+   w=   100: sup_i of the bound of Sigma_i/|kappa_i| in the proof = 21.230 at i=100
+   w=  1000: sup_i of the bound of Sigma_i/|kappa_i| in the proof = 21.329 at i=1000
+   w= 10000: sup_i of the bound of Sigma_i/|kappa_i| in the proof = 21.361 at i=10000
+   w=100000: sup_i of the bound of Sigma_i/|kappa_i| in the proof = 21.371 at i=100000
+(ii) case (2): N modes, all active
+   N=    10: sup_i Sigma_i/|kappa_i| = 3.434 at i=6
+   N=  1000: sup_i Sigma_i/|kappa_i| = 5.296 at i=38
+   N=100000: sup_i Sigma_i/|kappa_i| = 5.797 at i=340
+(iii) random kappa, literal choice of i and i'
+   w=640, K=20: 3938 vectors, max ratio = 2.092
+   w=3200, K=100: 3980 vectors, max ratio = 2.004
+   w=32000, K=1000: 3990 vectors, max ratio = 1.167
+   all active, N=2, K=6: 3000 vectors, max error ratio/|kappa_i-kappa_i'| = 2.62
+   all active, N=3, K=8: 2637 vectors, max error ratio/|kappa_i-kappa_i'| = 11.47
+   all active, N=10, K=30: 2993 vectors, max error ratio/|kappa_i-kappa_i'| = 14.46
+   all active, N=300, K=50: 2991 vectors, max error ratio/|kappa_i-kappa_i'| = 3.44
+   all active, N=5000, K=200: 2973 vectors, max error ratio/|kappa_i-kappa_i'| = 1.45
+(iv) naive choice (i active, |kappa_i| i^(1/2) maximal among active modes): kappa = e_(w-1) - (L+1) e_w + L e_(5w)
+   L=10: Sigma_i/|kappa_i| >= |kappa_w|/d_(w-1,w) = 11;   with rho: i = w, |kappa_i| = 11, Sigma_i/|kappa_i| = 0.0912
+   L=100: Sigma_i/|kappa_i| >= |kappa_w|/d_(w-1,w) = 101;   with rho: i = w, |kappa_i| = 101, Sigma_i/|kappa_i| = 0.0099
+   L=1000: Sigma_i/|kappa_i| >= |kappa_w|/d_(w-1,w) = 1001;   with rho: i = w, |kappa_i| = 1001, Sigma_i/|kappa_i| = 0.0010
+
+real	0m44.885s
+user	0m44.702s
+sys	0m0.944s

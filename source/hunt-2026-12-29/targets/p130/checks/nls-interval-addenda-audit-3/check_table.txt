@@ -1,0 +1,23 @@
+1 remark/number section | # The nonlinear Schrödinger equation on an interval with Dirichlet boundary conditions: invariant tori of full dimension through typical initial data 
+7 remark/number section | We study the nonlinear Schrödinger equation with Dirichlet boundary conditions
+11 remark/number section | There is no potential and no other parameter in the equation. We write \(u=\sqrt2\sum_{j\ge1}q_j\sin jx\).
+14 remark/number section | \[ \bigl||q_j(t)|^2-|q_j(0)|^2\bigr|\le5A^{1/2}|q_j(0)|^2\qquad\text{for all }j\ge1\text{ and all }t\in\mathbb R . \]
+16 remark/number section | J. Bourgain proposed this equation in 1996, in a paper on Dirichlet boundary conditions, as "a natural example" for a proof of long time stability for
+18 remark/number section | *The new difficulty.* On the circle the conservation of mass and momentum and the equation \(\sum k_nn^2=0\) imply that a non-trivial resonant term co
+26 remark/number section | which comes from the terms of degree \(6\) in the normal form, and for a quadruple \(a^2+b^2=c^2+d^2\) of high modes the contributions of the modes \(
+30 remark/number section | 1. *Odd points (Section 2).* We work with functions of all variables \(u_n\), \(n\in\mathbb Z\), for which charge and momentum are conserved, and eval
+38 remark/number section | 5. *Neutral terms (Section 6).* There are terms with a non-zero index \(k\) and the folded index \(0\). At odd points they are functions of the action
+92 remark/number section | 5. *The lower bound \(|\zeta_j|^2\ge\frac12\)* can be replaced by \(|\zeta_j|^2\ge\alpha_0\) with a fixed number \(\alpha_0\in(0,1)\) (with the obviou
+96 remark/number section | This section explains the main idea; it is not used in the proofs. Let \(\omega_j\) be the frequencies, and let \(\kappa\in\mathbb Z^{\mathbb N}_{\rm 
+100 remark/number section | So the monomial \(u_1\bar u_{-1}u_au_b\bar u_c\bar u_d\) satisfies the conservation of the momentum, and at odd points it is a multiple of \(|q_1|^2q_
+110 remark/number section | In Section 2 the odd functions are embedded into the space of all periodic functions, and the mass is introduced as an additional parameter. In Sectio
+473 remark/number section | with \(C_0=C_0(f)\); *the monomials of \(P'\) satisfy (2.5), those of degree \(4\) are \(-\frac12\beta(m)\sum_n|u_n|^4\), \(\beta(m)=b+O(m)\), all oth
+1550 remark/number section | *What is proved.* For the equation (1.1) on \((0,\pi)\) with Dirichlet boundary conditions and a real polynomial \(f\), \(f(0)=0\), \(f'(0)\ne0\), and
+1564 remark/number section | 5. *Other nonlinear terms.* The proof uses that the odd extension of a solution solves an equation on the circle which is invariant under translations
+1566 remark/number section | 6. *Other boundary conditions and equations.* Neumann boundary conditions correspond to the even functions on the circle. There the mode \(0\) is pres
+1568 remark/number section | 7. *Regularity in time.* By the equation for the odd extension \(u\in C^k(\mathbb R,H^{\sigma-2k})\) for all integers \(k\ge0\) and all \(\sigma\) wit
+1570 remark/number section | *Relation to the remark of Bourgain.* The paper of 1996 contains a remark on the equation (1.1) with typical small initial data, in the context of Dir
+1578 remark/number section | * *The question.* J. Bourgain, *Construction of approximative and almost periodic solutions of perturbed linear Schrödinger and wave equations*, Geom.
+1582 remark/number section | * *The Dirichlet problem.* S. Kuksin and J. Pöschel (Ann. of Math. 143 (1996), quoted after the texts named here) constructed tori of finite dimension
+1584 remark/number section | * *Tori of infinite and of full dimension without parameters in the equation.* J. Bernier, B. Grébert and T. Robert, *Infinite dimensional invariant t
+lines with a hit: 196  outside the rows: 22

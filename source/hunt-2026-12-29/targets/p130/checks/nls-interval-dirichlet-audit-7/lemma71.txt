@@ -1,0 +1,15 @@
+case (1): w >= 32K, w' = 4w
+  K=    4  max Sigma_i/|k_i| = 2.023   max Sigma_i'/|k_i| = 1.020   max (1/i+1/i')H/|k_i| = 1.039
+  K=   16  max Sigma_i/|k_i| = 6.033   max Sigma_i'/|k_i| = 1.008   max (1/i+1/i')H/|k_i| = 1.066
+  K=   64  max Sigma_i/|k_i| = 17.123   max Sigma_i'/|k_i| = 1.001   max (1/i+1/i')H/|k_i| = 1.063
+  K=  256  max Sigma_i/|k_i| = 6.674   max Sigma_i'/|k_i| = 0.066   max (1/i+1/i')H/|k_i| = 1.031
+  K= 1024  max Sigma_i/|k_i| = 8.024   max Sigma_i'/|k_i| = 0.066   max (1/i+1/i')H/|k_i| = 1.554
+case (2): all modes 1..N active
+  N=    2  max Sigma_i/|k_i| = 1.500   max Sigma_i'/|k_i| = 1.500   max (1/i+1/i')H/|k_i| = 2.250
+  N=    3  max Sigma_i/|k_i| = 2.633   max Sigma_i'/|k_i| = 2.262   max (1/i+1/i')H/|k_i| = 3.206
+  N=    5  max Sigma_i/|k_i| = 3.316   max Sigma_i'/|k_i| = 5.445   max (1/i+1/i')H/|k_i| = 4.596
+  N=    8  max Sigma_i/|k_i| = 3.682   max Sigma_i'/|k_i| = 7.277   max (1/i+1/i')H/|k_i| = 5.938
+  N=   20  max Sigma_i/|k_i| = 4.129   max Sigma_i'/|k_i| = 12.106   max (1/i+1/i')H/|k_i| = 5.853
+  N=  100  max Sigma_i/|k_i| = 1.704   max Sigma_i'/|k_i| = 9.322   max (1/i+1/i')H/|k_i| = 5.699
+  N=  500  max Sigma_i/|k_i| = 1.363   max Sigma_i'/|k_i| = 4.300   max (1/i+1/i')H/|k_i| = 1.604
+  N= 2000  max Sigma_i/|k_i| = 0.860   max Sigma_i'/|k_i| = 1.523   max (1/i+1/i')H/|k_i| = 0.822

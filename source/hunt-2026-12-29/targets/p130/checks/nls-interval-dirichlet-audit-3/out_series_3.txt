@@ -1,0 +1,8 @@
+c_s = 6.6428, quadruples [(1, 5, 5, 7), (1, 4, 7, 8), (2, 10, 10, 14), (2, 5, 10, 11), (2, 8, 14, 16), (1, 7, 11, 13)]
+4.1  max LHS/RHS (difference): full 0.008, flat 0.008;  4.7(a) sharp: 0.005   (must be <= 1)
+4.3  max |X_F|/((4/delta)[[F]]): 0.226, flat with <F>: 0.226   (must be <= 1)
+4.3, 4.7(a)  bracket, max LHS/((4/(s delta^2)) [[F]] [[G]]): full 0.0258, flat 0.0258, sharp 0.0238   (must be <= 1)
+4.4(b)  max (u^+)^s [[1/g]] chi^s = 1.131   (must be <= 2)
+4.5  max LHS/((1+#N)L^s RHS) = 1.000 (#N=0; an absolute constant);  flat, N empty: 1.000 (<= 1);  4.7(b) sharp: 1.000 (<= 1)
+4.6  max LHS/(C_L^s RHS): (a) 0.990, (b) 0.990   (statement: <= (C'/delta)^{C'})
+exit 0

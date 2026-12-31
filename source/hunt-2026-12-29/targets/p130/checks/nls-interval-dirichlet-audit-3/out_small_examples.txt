@@ -1,0 +1,5 @@
+(1) 42997 quadruples: min d_kappa(sum s_i/i)/a(kappa) = 0.4036 (claim >= 3/8); d_kappa(sum s_i/i^2) = 1 exactly
+    largest d_kappa(sum s_i/i) for a = 1, 10, 50, 100: [1.0, 9.55, 40.57, 68.01]
+(2) lambda = {(h,+),(1,-),(-i,+),(i,-)}, i=(h-1)/2, satisfies (2.5); without the mirrored pair the momentum is 1-h != 0: rho = R_h^{1/2}
+(3) {(j+1,+),(-j-1,-),(-j,+),(j,-),(-1,+),(1,-)}: (2.5), kappa = 0, no simple pair, W = 1; d_{j+1,j} = 1
+(4) (5.6): m_n >= q/3 gives 2^{-4.97e-6 m_n} <= 2^{-165.7}

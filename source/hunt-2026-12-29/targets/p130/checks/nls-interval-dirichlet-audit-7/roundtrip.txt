@@ -1,0 +1,20 @@
+quadruples with b<=8: [(1, 7, 5, 5), (1, 8, 4, 7)]
+log2(1/A)/m_0 = 0.990000  log2(A/a_8)/m_0 = 3e-15 (all eight modes have the same scale)
+
+n=0: m_n=1.000000  all modes dynamic: True, close: True; active modes: []
+  sizes as 2^-(..m_0): term of degree 6 in units of n: 1.959800 ; S_*: 1.700000 ; good: 1.670000 ; S_V(m_n): 2.579980 ; S_E: 2.320000
+  chi_{n+1}: 1.000875 ; probability factor 2^{m_n}chi_{n+1}: 2^-( 0.000875 m_0 )
+  weak: the quadruples (D=0, no active mode, n<n_2).  strong: only D != 0, true divisor >= 1/2: F_0 ~ 1.959800  (bound of the text 0.668000 )
+  new terms {F_n,R_n} (degree >= 10): 3.939800 ; bound of the text for E_n: 2.320000
+
+n=1: m_n=1.001000  all modes dynamic: True, close: True; active modes: [1, 2, 3, 4, 5, 6, 7, 8]
+  sizes as 2^-(..m_0): term of degree 6 in units of n: 1.958790 ; S_*: 1.701100 ; good: 1.671070 ; S_V(m_n): 2.581580 ; S_E: 2.321120
+  chi_{n+1}: 1.001876 ; probability factor 2^{m_n}chi_{n+1}: 2^-( 0.000876 m_0 )
+  all indices strong; divisor of (1,8;4,7): -(I_1+I_8-I_4-I_7)/2+O(A^2) ~ 0.990000  if not resonant; F_n <= 0.956914 (bound of the text 0.668068 )
+  new terms {F_n,R_n} (degree >= 10): 2.936914 ; bound of the text for E_n: 2.321120
+
+n=2: m_n=1.002001  all modes dynamic: True, close: True; active modes: [1, 2, 3, 4, 5, 6, 7, 8]
+  sizes as 2^-(..m_0): term of degree 6 in units of n: 1.957779 ; S_*: 1.702201 ; good: 1.672141 ; S_V(m_n): 2.583182 ; S_E: 2.322241
+  chi_{n+1}: 1.002878 ; probability factor 2^{m_n}chi_{n+1}: 2^-( 0.000877 m_0 )
+  all indices strong; divisor of (1,8;4,7): -(I_1+I_8-I_4-I_7)/2+O(A^2) ~ 0.990000  if not resonant; F_n <= 0.954901 (bound of the text 0.668136 )
+  new terms {F_n,R_n} (degree >= 10): 2.934901 ; bound of the text for E_n: 2.322241

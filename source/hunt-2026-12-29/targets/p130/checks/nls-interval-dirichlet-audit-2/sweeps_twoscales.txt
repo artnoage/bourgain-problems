@@ -1,0 +1,34 @@
+--- letters ((-1000262, 1), (-2, -1), (-2, 1), (-1, -1), (1, 1), (2, 1), (3, -1), (1000265, 1)) step of lambda: 23 steps of possible vertices: [2, 3, 4, 5, 21, 22]
+   contributions of the steps l<s (removed at step s): c_0=-1.717e-07
+   two scales: c'=-2 p'=-4 q=10002650 sweep 1, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.1s]
+   two scales: c'=-2 p'=-4 q=10002650 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   WITHOUT ordering (all of P removed in one step): c'=-2 p'=-4 q=10002650 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['-8.59e-08', '0', '-3.54e-17', '0', '-3.55e-21', '0']  [2.0s]
+--- letters ((-1000305, -1), (-2, 1), (-2, 1), (2, 1), (2, 1), (3, -1), (3, -1), (1000308, 1)) step of lambda: 23 steps of possible vertices: [3, 4, 21, 22, 23]
+   contributions of the steps l<s (removed at step s): c_0=-1.87e-08
+   two scales: c'=-2 p'=-2000607 q=10003080 sweep 1, degree 10: order in 1/h: 2, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '-8.05e-29', '0', '0', '0']  [0.2s]
+   two scales: c'=-2 p'=-2000607 q=10003080 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.2s]
+   WITHOUT ordering (all of P removed in one step): c'=-2 p'=-2000607 q=10003080 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['-9.35e-09', '0', '-2.96e-24', '0', '0', '0']  [0.6s]
+--- letters ((-1, 1), (1, -1), (1, -1), (1, 1), (2, -1), (3, -1), (1000617, -1), (1000620, 1)) step of lambda: 23 steps of possible vertices: [2, 3, 4, 5, 21, 22]
+   contributions of the steps l<s (removed at step s): c_0=6.117e-07
+   two scales: c'=2 p'=4 q=10006200 sweep 1, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.1s]
+   two scales: c'=2 p'=4 q=10006200 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   WITHOUT ordering (all of P removed in one step): c'=2 p'=4 q=10006200 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['-1.34e-07', '0', '1.80e-22', '0', '0', '0']  [1.4s]
+--- letters ((-1000416, 1), (-3, -1), (-3, -1), (-3, -1), (-1, 1), (3, -1), (3, 1), (1000420, 1)) step of lambda: 23 steps of possible vertices: [3, 4, 5, 6, 21, 22]
+   contributions of the steps l<s (removed at step s): c_0=-1.632e-07
+   two scales: c'=0 p'=-12 q=10004200 sweep 1, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   two scales: c'=0 p'=-12 q=10004200 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   WITHOUT ordering (all of P removed in one step): c'=0 p'=-12 q=10004200 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['-8.16e-08', '-5.69e-16', '2.76e-19', '2.30e-22', '0', '0']  [0.7s]
+--- letters ((-3, -1), (-3, 1), (-3, 1), (0, -1), (1, -1), (1, 1), (1000007, 1), (1000011, -1)) step of lambda: 23 steps of possible vertices: [2, 3, 4, 5, 6, 21, 22]
+   contributions of the steps l<s (removed at step s): c_0=-6.124e-07
+   two scales: c'=0 p'=7 q=10000110 sweep 1, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.3s]
+   two scales: c'=0 p'=7 q=10000110 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   WITHOUT ordering (all of P removed in one step): c'=0 p'=7 q=10000110 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['-1.34e-07', '2.11e-16', '-3.64e-19', '-1.50e-21', '0', '0']  [1.2s]
+--- letters ((-1000100, 1), (-2, -1), (-2, -1), (-1, -1), (1, 1), (3, -1), (3, -1), (1000107, 1)) step of lambda: 23 steps of possible vertices: [2, 3, 4, 5, 6, 21, 22]
+   contributions of the steps l<s (removed at step s): c_0=6.121e-13
+   two scales: c'=2 p'=-7 q=10001070 sweep 1, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.1s]
+   two scales: c'=2 p'=-7 q=10001070 sweep 2, degree 10: order in 1/h: >=8, c_k equal for +-h: True, c_k/q^(2k): ['0', '0', '0', '0', '0', '0']  [0.0s]
+   WITHOUT ordering (all of P removed in one step): c'=2 p'=-7 q=10001070 sweep 1, degree 10: order in 1/h: 0, c_k equal for +-h: True, c_k/q^(2k): ['4.08e-13', '0', '2.82e-17', '0', '2.46e-21', '0']  [1.3s]
+
+real	0m19.254s
+user	0m18.641s
+sys	0m0.543s

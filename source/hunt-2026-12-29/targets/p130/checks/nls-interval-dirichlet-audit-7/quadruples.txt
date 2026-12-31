@@ -1,0 +1,16 @@
+exact, b<=110: 2183 quadruples; all assertions of Lemma 3.11(a), (3.20) and 'no momentum conservation in degree 4' hold
+  min a^4 kappa.z (text: >= 1/2): 0.932717 at (1, 8, 4, 7)
+  min c-a: 3.000000 at (1, 8, 4, 7)
+  min d/b (b < sqrt2 d): 0.707317 at (1, 41, 29, 29)
+  min of sum kappa_j G_l(j^2) / (2 kappa.z) over l<a (text: >= 1): 1.001056 at (80, 109, 91, 100, 1)
+
+floating point, b<=2000: 1523951 quadruples; min a^4 kappa.z = 0.93272 at (1, 8, 4, 7); min(c-a) = 3 at (1, 8, 4, 7); min over a>=2 of a^3 kappa.z = 1.66612 at (2, 11, 5, 10)
+family b=3a+5, c=a+3, d=3a+4: a^3 kappa.z = [0.9327, 4.0341, 5.6696, 5.9233] -> 480/81 = 5.9259
+
+sum over quadruples of a^4 ((a/(bcd))^{M'/2}+(b/(acd))^{M'/2}+(c/(abd))^{M'/2}+(d/(abc))^{M'/2}) for M'=20 (rapidly convergent):
+   a>=1: 6.933e-06
+   a>=2: 8.332e-09
+   a>=3: 1.050e-10
+   a>=5: 3.509e-13
+   a>=10: 5.717e-17
+   a>=20: 7.664e-21

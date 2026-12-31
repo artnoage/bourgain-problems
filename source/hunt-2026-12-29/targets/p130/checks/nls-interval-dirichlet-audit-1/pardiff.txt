@@ -1,0 +1,240 @@
+~~~ CHANGED (0.80): ## 2. Odd functions, the Hamiltonian and the mass
+      [K] << 2. The Hamiltonian >>   [L] << 2. Odd functions, the Hamiltonian >>
+~~~ CHANGED (0.65): ### 2.1 Odd functions
+      [K] << .1 Notation >>   [L] << .1 Odd functions >>
++++ NEW : \(\langle n\rangle=\max(1,|n|)\) for \(n\in\mathbb Z\); \(⨍=\frac1{2\pi}\int_0^{2\pi}dx\). The odd \(2\pi\)-periodic extension of a solution of (1.1) is a solution of the same equation on \(\mathbb T=
++++ NEW : \[ u_j=\frac{q_j}{\sqrt2\,\mathrm i},\qquad u_{-j}=-u_j\quad(j\ge1),\qquad u_0=0. \tag{2.1}\]
++++ NEW : A point \(u=(u_n)_{n\in\mathbb Z}\) with \(u_{-n}=-u_n\) for all \(n\) is called an *odd point*. For \(j\ge1\) let
++++ NEW : \[ I_j=|u_j|^2+|u_{-j}|^2;\qquad\text{at odd points }I_j=2|u_j|^2=2|u_{-j}|^2=|q_j|^2. \tag{2.2}\]
++++ NEW : The equation on \(\mathbb T\) reads \(\mathrm i\dot u_n=\partial_{\bar u_n}H\) with
+~~~ CHANGED (0.99): \[ H(u)=\mathcal N(u)+P(u),\qquad\mathcal N=\sum_nn^2|u_n|^2,\qquad P(u)=\sum_{p=1}^{d}\fr
+      [K] << {2.1}\ >>   [L] << {2.3}\ >>
++++ NEW : Let \((\mathsf Su)_n=-u_{-n}\). The odd points are the fixed points of \(\mathsf S\), and \(H\circ\mathsf S=H\). *All Hamiltonians in this paper are invariant under \(\mathsf S\).* If \(F\) is such a 
+~~~ CHANGED (0.58): \[ \mathrm i\dot q_j=\partial_{\bar q_j}F_{\rm odd},\quad j\ge1,\qquad F_{\rm odd}(q):=F(u
+      [K] << i\dot u_n >>   [L] << i\dot q_j >>
+      [K] <<  u_n=\partial >>   [L] <<  q_j=\partial >>
+      [K] << {\bar u_n >>   [L] << {\bar q_j >>
+      [K] <<  u_n}K >>   [L] <<  q_j}F >>
+      [K] << _n}K,\qquad >>   [L] << _j}F_{\rm odd},\quad j\ge1,\qquad >>
+      [K] << K,\qquad\dot m >>   [L] << 1,\qquad F >>
+      [K] << \qquad\dot m=0 >>   [L] << ,\qquad F_{\rm odd}(q):=F >>
+      [K] <<  m=0,\qquad\dot\theta_*=\partial_mK.  >>   [L] << ):=F(u(q)).  >>
+      [K] << {2.3}\ >>   [L] << {2.4}\ >>
++++ NEW : *In particular two functions which are invariant under \(\mathsf S\) and which coincide at all odd points have the same flow on the odd points.* We work with functions of all variables \(u_n\), \(n\in
++++ NEW : ### 2.2 Brackets and monomials
++++ NEW : As usual \(u\) and \(\bar u\) are treated as independent variables, where complex values are needed. The brackets are
+=== SAME: \[ \{G,F\}=-\mathrm i\sum_n\bigl(\partial_{u_n}G\,\partial_{\bar u_n}F-\partial_{\bar u_n}
+~~~ CHANGED (0.68): where \(\varphi_F^t\) is the flow of \(\mathrm i\dot u_n=\partial_{\bar u_n}F\). For \(u_n
+      [K] << \) the  >>   [L] << \) (one variable for every \(n\in\mathbb Z\)) the  >>
+      [K] << F\), and >>   [L] << F\). In >>
+      [K] << ), and \ >>   [L] << ). In the variables \ >>
+      [K] <<  \(\{ >>   [L] <<  \(q_j=I_j^{1/2}e^{-\mathrm i\vartheta_j}\) >>
+      [K] << \(\{G,F\} >>   [L] << j}\) of the odd points we have in the same way \( >>
+      [K] << ,F\}=\sum >>   [L] << way \(\dot\vartheta_j=\partial >>
+      [K] << \}=\sum_n(\partial_{\theta_n}G\,\partial_ >>   [L] << _j=\partial_ >>
+      [K] << {I_n}F >>   [L] << {I_j}F >>
+      [K] << n}F-\partial >>   [L] << j}F_{\rm odd}\), \(\dot I_j=-\partial >>
+      [K] << \partial_{I_ >>   [L] << \partial_{\vartheta_j}F_{\rm odd}\) with \(I_ >>
+      [K] << {I_n}G\,\partial_{\theta_n}F)\) >>   [L] << (I_j\) >>
+      [K] << )\). >>   [L] << j\) as in (2.2 >>
+      [K] << \). >>   [L] << (2.2). >>
+~~~ CHANGED (0.92): *Letters and monomials.* A *letter* is a pair \(\mathfrak n=(n,\pm)\), \(n\in\mathbb Z\); 
+      [K] << ,\pm)\) >>   [L] << ,\pm)\), \(n\in\mathbb Z\) >>
+      [K] << \mathbb Z_N}\ >>   [L] << \mathbb Z}\ >>
+      [K] << \)); so \(X^\lambda\) is \(e^{\mathrm ik\cdot\theta}\) times a function of the actions.  >>   [L] << \)).  >>
+~~~ CHANGED (0.98): \[ \sum_nk_n(\lambda)=0,\qquad\sum_nn\,k_n(\lambda)=0, \tag{2.5}\]
+      [K] << {2.2}\ >>   [L] << {2.5}\ >>
+~~~ CHANGED (0.68): i.e. they are invariant under \(u\mapsto e^{\mathrm i\varphi}u\) and under translations of
+      [K] << by brackets.  >>   [L] << by brackets, and so is the invariance under \(\mathsf S\).  >>
+      [K] <<  once. >>   [L] <<  once. For \(\lambda=\{(n_\nu,\pm)\}\) let \(\mathsf S\lambda=\{(-n_\nu,\pm)\}\). As \(|\lambda|\) is even by (2.5), \(X^\lambda\circ\mathsf S=X^{\mathsf S\lambda}\); so invariance under \(\mathsf S\) means that \(\lambda\) and \(\mathsf S\lambda\) have the same coefficient. >>
++++ NEW : *The folded index.* For \(k\in\mathbb Z^{\mathbb Z}\) (with finite support) let \(\kappa(k)\in\mathbb Z^{\mathbb N}\), \(\mathbb N=\{1,2,\dots\}\),
++++ NEW : \[ \kappa_j(k)=k_j+k_{-j}\quad(j\ge1). \]
++++ NEW : At odd points \(X^\lambda=0\) if the mode \(0\) occurs in \(\lambda\); otherwise \(X^\lambda\) is, up to a factor \(\pm\mathrm i^{\cdot}\) and powers of \(2\), equal to \(e^{\mathrm i\kappa(k(\lambda)
+~~~ CHANGED (0.97): ### 2.3 The mass as a parameter
+      [K] <<  2.2 The >>   [L] <<  2.3 The >>
+~~~ CHANGED (0.61): Let \(\mathbf m(u)=\sum_n|u_n|^2\); at odd points \(\mathbf m=\sum_{j\ge1}I_j\).
+      [K] << 2\). >>   [L] << 2\); at odd points \(\mathbf m=\sum_{j\ge1}I_j\). >>
+~~~ CHANGED (1.00): **Lemma 2.1.** *There is a polynomial \(P_{\rm red}(u,\bar u;m)\), whose monomials \(\lamb
+      [K] << (2.2), >>   [L] << (2.5), >>
+=== SAME: \[ P(u)=P_{\rm red}(u;\mathbf m(u)). \]
+~~~ CHANGED (0.79): *Its coefficients are polynomials in \(m\) which are bounded for \(|m|\le1\) by a constant
+      [K] << ) only, not >>   [L] << ) only. The coefficient of a monomial depends only on the multiplicities of its letters; it does not >>
+      [K] <<  not on \ >>   [L] <<  not change if >>
+      [K] <<  on \(N\).  >>   [L] <<  change if the modes are renamed injectively.  >>
+~~~ CHANGED (0.99): *Proof.* \(⨍|u|^{2p+2}=\sum_{(\alpha,\beta)}\frac{((p+1)!)^2}{\alpha!\,\beta!}u^\alpha\bar
+      [K] <<  \(I_ >>   [L] <<  \(\mathsf I_ >>
+~~~ CHANGED (0.93): \[ \prod_{h\notin\operatorname{supp}\varkappa}(1+z\mathsf I_h)=\exp\sum_{a\ge1}\frac{(-1)^
+      [K] << (1+zI_h >>   [L] << (1+z\mathsf I_h >>
+      [K] << (\sum_hI_h >>   [L] << (\sum_h\mathsf I_h >>
+      [K] << }\varkappa}I_ >>   [L] << }\varkappa}\mathsf I_ >>
+~~~ CHANGED (0.94): Here we replace \(\sum_h\mathsf I_h\) (the case \(a=1\) of the first sum) by \(m\). The re
+      [K] << (\sum_hI_h >>   [L] << (\sum_h\mathsf I_h >>
+      [K] << (\sum_hI_h >>   [L] << (\sum_h\mathsf I_h >>
+      [K] <<  \(I_ >>   [L] <<  \(\mathsf I_ >>
+      [K] <<  \(I_ >>   [L] <<  \(\mathsf I_ >>
+      [K] <<  \(I_ >>   [L] <<  \(\mathsf I_ >>
+      [K] << p\).  >>   [L] << p\), and its coefficient depends only on the multiplicities.  >>
+      [K] << (2.2), >>   [L] << (2.5), >>
+      [K] << -\sum I_ >>   [L] << -\sum \mathsf I_ >>
+      [K] << +\sum_hI_h >>   [L] << +\sum_h\mathsf I_h >>
+      [K] << 2\sum_hI_h >>   [L] << 2\sum_h\mathsf I_h >>
+      [K] << }\sum_hI_h >>   [L] << }\sum_h\mathsf I_h >>
+=== SAME: Let \(K(u;m)=\mathcal N(u)+P_{\rm red}(u;m)\), so that \(H(u)=K(u;\mathbf m(u))\). In \(K\
+~~~ CHANGED (0.99): \[ \mathrm i\dot u_n=\partial_{\bar u_n}K,\qquad\dot m=0,\qquad\dot\theta_*=\partial_mK. \
+      [K] << {2.3}\ >>   [L] << {2.6}\ >>
+~~~ CHANGED (0.99): **Lemma 2.2.** *Let \((w(t),m,\theta_*(t))\) be a solution of (2.6) with \(m=\mathbf m(w(0
+      [K] << (2.3)  >>   [L] << (2.6)  >>
+      [K] << n}H_N\) >>   [L] << n}H\) >>
+~~~ CHANGED (1.00): *Proof.* By (2.5) \(\mathbf m(w(t))=m\) for all \(t\), and \(\partial_{\bar u_n}H=\partial
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+~~~ CHANGED (1.00): All transformations below are flows of functions \(F(u;m)\) with (2.5) in this extended ph
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+=== SAME: ## 3. A normal form without small divisors
+~~~ CHANGED (0.61): The aim of this section is a preliminary transformation, for all \(u\) and without small d
+      [K] << \rangle\).  >>   [L] << \rangle\); and, this is new in comparison with [K], (iv) *the coefficients which belong to the action of a high mode \(h\) have an expansion in powers of \(1/h\) with a remainder \(O(|h|^{-6})\), whose coefficients depend neither on \(|h|\) nor on the sign of \(h\)*. The properties (i)–(iii) are those of [K, Section 3]; property (iv) is needed for the resonances \(a^2+b^2=c^2+d^2\), which exist under Dirichlet conditions, see Section 3.8.  >>
+      [K] << this section the >>   [L] << this section all modes \(n\in\mathbb Z\) occur, and the >>
+      [K] << 1\), and \ >>   [L] << 1\); \ >>
+      [K] <<  coefficient. >>   [L] <<  coefficient. All sets \(\mathcal S\) of monomials that will be used satisfy \(\mathsf S\mathcal S=\mathcal S\) and \(\bar{\mathcal S}=\mathcal S\), so that the generating functions are real and invariant under \(\mathsf S\). >>
+=== SAME: ### 3.1 A norm for the coefficients, brackets and trees
+~~~ CHANGED (1.00): A Hamiltonian is written as \(F=\sum_{r\ge4}\sum_{\mathfrak n_1,\dots,\mathfrak n_r}\widet
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+=== SAME: \[ |F|_{\mathfrak w,\rho}=\sum_{r}\rho^{r-2}\sup_{|\lambda|=r}\mathfrak w(\lambda)|\wideti
+=== SAME: By the definition of the bracket
+=== SAME: \[ \{G,F\}^\sim(\mathfrak n_1,\dots,\mathfrak n_{r})=-\mathrm i\sum_{r_1+r_2=r+2}r_1r_2\ \
+~~~ CHANGED (1.00): where \(\mathrm{Sym}\) is the mean over all permutations of \(\mathfrak n_1,\dots,\mathfra
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+~~~ CHANGED (1.00): *Trees.* Let \(\operatorname{ad}_FG=\{G,F\}\). By (3.1) \((\operatorname{ad}_F^nG)^\sim(\l
+      [K] << (2.2); >>   [L] << (2.5); >>
+=== SAME: **Lemma 3.1.** *Let \(\mathfrak w,\mathfrak w_0,\mathfrak w_1\ge1\) be functions of \(\lam
+=== SAME: \[ \tfrac1{n!}|\operatorname{ad}_F^nG|_{\mathfrak w,e^{-3\delta}\rho}\le C_2\delta^{-C_1}\
+=== SAME: *For \(n=1\) we have moreover \(\mathfrak w(\lambda)|\{G,F\}^\sim(\lambda)|\le C_1(r+2)^{C
++++ NEW : *Majorants.* For two sequences \(g,f\ge0\) let \(a_0=g\), \(a_{n+1}(r)=\sum_{r_1+r_2=r+2}r_1r_2\,a_n(r_1)f(r_2)\), and \(|g|_\rho=\sum_r\rho^{r-2}g(r)\). Then for \(C_1\ge1\), \(n\ge1\)
+~~~ CHANGED (0.62): \[ \frac1{n!}\sum_r(e^{-3\delta}\rho)^{r-2}(r+2n)^{C_1}a_n(r)\le C_2\delta^{-C_1}\bigl(C_2
+      [K] << \[ \tfrac1{ >>   [L] << \[ \frac1{ >>
+      [K] << n!}|\operatorname{ad}_F >>   [L] << n!}\sum_r >>
+      [K] << ad}_F^nG|_{\mathfrak w,e^ >>   [L] << }\sum_r(e^ >>
+      [K] << \delta}\rho}\le >>   [L] << \delta}\rho)^{r-2}( >>
+      [K] << }\rho}\le  >>   [L] << -2}(r+2n)^{C_1}a_n(r)\le  >>
+      [K] << 2}|F|_ >>   [L] << 2}|f|_ >>
+      [K] << F|_{\mathfrak w_1,\rho} >>   [L] << f|_\rho\bigr >>
+      [K] << 1,\rho}\bigr) >>   [L] << |_\rho\bigr) >>
+      [K] << ^n|G|_ >>   [L] << ^n|g|_ >>
+      [K] << G|_{\mathfrak w >>   [L] << g|_\rho . >>
+      [K] << {\mathfrak w_0,\rho}\qquad(n\ge1).  >>   [L] << _\rho .  >>
+      [K] << ). \] >>   [L] <<  . \tag{3.2}\] >>
++++ NEW : *If \(g(r)\ge\sup_{|\lambda|=r}|\widetilde G(\lambda)|\) and \(f(r)\ge\sup_{|\lambda|=r}|\widetilde F(\lambda)|\), then the sum over all trees \(T\) in \((\operatorname{ad}_F^nG)^\sim(\lambda)\) of th
++++ NEW : *Proof.* The last statement follows from (3.1) by induction. Let \(\rho_1=e^{-\delta}\rho\) and \(f'=\sum_rr\rho_1^{r-2}f(r)\le\frac3\delta|f|_\rho\) (because \(re^{-\delta(r-2)}\le\frac1{e\delta}+2\l
+~~~ CHANGED (1.00): *Leaves which belong to a letter.* Let \(T\) be a tree, \(R=R(T)\). To every letter \(\mat
+      [K] << (2.2)  >>   [L] << (2.5)  >>
++++ NEW : \[ \langle\ell(\mathfrak c)\rangle\ge\frac{\langle\mathfrak c\rangle}{\#\{\text{leaves of }T_{\mathfrak c}\}}\ge\frac{\langle\mathfrak c\rangle}{|\lambda(T)|}\ge\frac{\langle\mathfrak c\rangle}R . \ta
+~~~ CHANGED (0.85): Branches of different letters of the same vertex are disjoint. *So for each vertex \(v\) t
+      [K] << (3.2). >>   [L] << (3.3). >>
+      [K] << ).* >>   [L] << ).* If \(\mathfrak c\) is a leaf we put \(T_{\mathfrak c}=\{\mathfrak c\}\). >>
+=== SAME: ### 3.2 Divisors
+=== SAME: For \(k\ne0\) let \(w_1(k)=\max\{\langle n\rangle:k_n\ne0\}\), and let \(w_4(\lambda)\) be
+~~~ CHANGED (0.99): **Lemma 3.2.** *Let \(\lambda\) satisfy (2.5), \(r=|\lambda|\), \(k=k(\lambda)\neq0\), \(w
+      [K] << (2.2), >>   [L] << (2.5), >>
+=== SAME: *(a) If \(r=4\), then \(\lambda\) contains no pair of conjugate letters, \(|D(\lambda)|\ge
+=== SAME: *(b) If \(w_4(\lambda)\le w_1^{1/2}/(8r)\), then \(|D(\lambda)|\ge w_1/2\).*
+=== SAME: *Proof.* (a) \(\lambda=\{(a,+),(b,+),(c,-),(d,-)\}\), \(a+b=c+d\). If \(\{a,b\}\cap\{c,d\}
+~~~ CHANGED (1.00): (b) Cancel pairs of conjugate letters in \(\lambda\) until none is left. The remaining mul
+      [K] << (2.2), >>   [L] << (2.5), >>
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+~~~ CHANGED (1.00): In particular, *if \(k(\lambda)\neq0\) and \(D(\lambda)=0\), then \(|k(\lambda)|\ge6\) and
+      [K] << (2.2), >>   [L] << (2.5), >>
+=== SAME: ### 3.3 Three weights
+=== SAME: Let \(\mathcal R=\{\lambda:k(\lambda)\ne0,\ w_4(\lambda)\le w_1(k(\lambda))^{1/2}/(8|\lamb
+=== SAME: \[ W(\lambda)=\max\Bigl(1,\frac{w_1(k(\lambda))^{1/2}}{8|\lambda|\,w_4(\lambda)}\Bigr)\ \t
+=== SAME: Let \(i_1(\lambda),i_2(\lambda),\dots\) be the simple pairs of \(\lambda\), ordered such t
+=== SAME: \[ V_l(\lambda)=\max\Bigl(1,\frac{\langle i_1(\lambda)\rangle}{v_l(\lambda)}\Bigr),\qquad 
+=== SAME: So \(V_1\le V_2\). A vertex \(v\) of a tree with \(k(\lambda_v)\ne0\) is called *good* if 
+=== SAME: **Lemma 3.3.** *For every tree \(W(\lambda(T))\le R(T)^2\max_vW(\lambda_v)\).*
+~~~ CHANGED (1.00): *Proof.* Let \(\lambda=\lambda(T)\), \(k(\lambda)\ne0\). The letters of an edge cancel in 
+      [K] << (3.2)  >>   [L] << (3.3)  >>
+=== SAME: **Lemma 3.4.** *Let \(T\) be a tree such that every vertex except possibly the root is goo
+=== SAME: *(a) \(V_1(\lambda)\le2R^2V_1(\lambda_v)\) for some vertex \(v\), or there is a good verte
+=== SAME: *(b) \(V_2(\lambda)\le8R^4V_2(\lambda_v)\) for some vertex \(v\); or there is a good verte
+=== SAME: *Proof.* *Preparation.* Assume that the root is the only vertex \(v\) for which \(k_i(\lam
+~~~ CHANGED (1.00): (a) We may assume \(\langle i\rangle>2R^2v_1\), \(v_1=v_1(\lambda)\). All leaves except th
+      [K] << (3.2)  >>   [L] << (3.3)  >>
+~~~ CHANGED (1.00): (b) Let \(v_2=v_2(\lambda)\); we may assume \(\langle i\rangle>8R^4v_2\). If \(j\) does no
+      [K] << (3.2)  >>   [L] << (3.3)  >>
+=== SAME: *Claim.* Let \(\mathfrak c\) be a letter of a vertex \(v\) with \(\langle\mathfrak c\rangl
+=== SAME: *Proof of the claim.* Let \(v_0=v,v_1,\dots,v_t\) be the path from \(v\) to the vertex whi
+=== SAME: *Case 1: \(k_i(\lambda_v)\ne0\) for a vertex \(v\) which is not the root.* If \(v\) is goo
+~~~ CHANGED (1.00): *Case 2: otherwise.* Then we are in the situation (E). Let \(v\in\mathcal K\), and let \(O
+      [K] << (2.2)  >>   [L] << (2.5)  >>
+~~~ CHANGED (0.63): ### 3.4 Pairs of high letters
+      [K] <<  3.7 Dispersion >>   [L] <<  3.4 Pairs >>
+      [K] << .7 Dispersion of >>   [L] << .4 Pairs of >>
+      [K] <<  of higher order >>   [L] <<  of high letters >>
+      [K] <<  higher order >>   [L] <<  high letters >>
++++ NEW : Let \(\lambda'\) be a multiset of \(r-2\ge2\) letters, \(r\) even, and let
++++ NEW : \[ v(\lambda')=\max_{\mathfrak n\in\lambda'}\langle\mathfrak n\rangle,\quad \mathsf q(\lambda')=r\,v(\lambda'),\quad c'=\sum_nk_n(\lambda'),\quad p'=\sum_nnk_n(\lambda'),\quad D'=D(\lambda'). \]
++++ NEW : For \(h\in\mathbb Z\setminus\{0\}\) we ask for pairs of letters, one of which has the mode \(h\), such that \(\lambda'\) together with this pair satisfies (2.5). They exist only if \(c'\in\{0,2,-2\}\)
++++ NEW : \[ \mathrm{pair}_h(\lambda')=\begin{cases}\{(h,+),(h-p',-)\},&c'=0,\\ \{(h,+),(p'-h,+)\},&c'=2,\\ \{(h,-),(-p'-h,-)\},&c'=-2.\end{cases} \tag{3.4}\]
++++ NEW : (For \(c'=0\) the monomials in which \(h\) is the mode of the letter with the sign \(-\) are obtained from \(h+p'\) instead of \(h\).) The divisor \(D\) of \(\lambda'\cup\mathrm{pair}_h(\lambda')\) is
++++ NEW : \[ -2p'h+p'^2+D',\qquad-2h^2+2p'h-p'^2+D',\qquad2h^2+2p'h+p'^2+D' \tag{3.5}\]
++++ NEW : in the three cases. \(\lambda'\) is called *diagonal* if \(c'=0\) and \(p'=0\), that is if \(\mathrm{pair}_h(\lambda')=\{(h,+),(h,-)\}\), and *non-diagonal* if \(c'=0,p'\ne0\) or \(c'=\pm2\). We have 
++++ NEW : **Lemma 3.5.** *Let \(\lambda'\) be non-diagonal and \(\mathsf q=\mathsf q(\lambda')\). There is a holomorphic function \(e(\zeta)\) in the disc \(|\zeta|\le1/(2\mathsf q^2)\), \(|e|\le1\), such that 
++++ NEW : *Proof.* If \(c'=0\), then \(D=-2p'\zeta^{-1}(1-\zeta(p'^2+D')/(2p'))\), \(|(p'^2+D')/(2p')|\le\frac12(r-2)v+\frac12(r-2)v^2\le(r-2)v^2\le\frac18\mathsf q^2\) because of \(8(r-2)\le r^2\); hence \(|D^
+~~~ CHANGED (0.59): ### 3.5 The class \(\mathcal G\)
+      [K] <<  The transformation >>   [L] <<  The class \(\mathcal G\) >>
++++ NEW : For a Hamiltonian \(F\) and a multiset \(\lambda'\) as in Section 3.4 with \(c'\in\{0,\pm2\}\) we consider the function
++++ NEW : \[ F_{\lambda'}(h)=\widetilde F\bigl(\lambda'\cup\mathrm{pair}_h(\lambda')\bigr),\qquad h\in\mathbb Z\setminus\{0\}. \]
++++ NEW : Let \(b_r(F)\) be the infimum of the numbers \(B\ge\sup_{|\lambda|=r}|\widetilde F(\lambda)|\) with the following property: *for every \(\lambda'\) with \(r-2\) letters there are numbers \(c_0,\dots,c
++++ NEW : \[ |c_k|\le B\mathsf q^{2k}\ (0\le k\le5),\qquad\Bigl|F_{\lambda'}(h)-\sum_{k=0}^5c_kh^{-k}\Bigr|\le B\Bigl(\frac{\mathsf q^2}{|h|}\Bigr)^6\quad\text{for all }h\in\mathbb Z\setminus\{0\}. \tag{3.6}\]
++++ NEW : (The numbers \(c_k=c_k(F,\lambda')\) are holomorphic functions of \(m\).) *The point is that the \(c_k\) are the same for \(h>0\) and for \(h<0\).* They are uniquely determined by \(F_{\lambda'}\), so
+~~~ CHANGED (0.55): \[ \|F\|_{\mathcal G,\rho}=\sum_r\rho^{r-2}b_r(F)\ \ (\ge|F|_\rho). \]
+      [K] << \[ |F >>   [L] << \[ \|F >>
+      [K] <<  |F|_ >>   [L] << \|F\|_ >>
+      [K] << |_{\mathfrak w >>   [L] << |_{\mathcal G >>
+      [K] << {\mathfrak w,\rho >>   [L] << {\mathcal G,\rho >>
+      [K] << =\sum_{r} >>   [L] << =\sum_r\rho >>
+      [K] << _{r}\rho^ >>   [L] << \sum_r\rho^ >>
+      [K] << -2}\sup_{ >>   [L] << -2}b_r >>
+      [K] << }\sup_{|\lambda|=r} >>   [L] << }b_r( >>
+      [K] << |=r}\mathfrak w >>   [L] << b_r(F)\ \ >>
+      [K] << }\mathfrak w(\lambda >>   [L] << )\ \ (\ge >>
+      [K] <<  w(\lambda)|\widetilde F(\lambda)|,\qquad|F >>   [L] << \ (\ge|F >>
+      [K] << |_\rho=|F|_{1,\rho}.  >>   [L] << |_\rho).  >>
++++ NEW : Two remarks. (i) If \(|F_{\lambda'}|\le B\) and \(|c_k|\le B\mathsf q^{2k}\), then the second inequality in (3.6) holds for \(|h|\le K\mathsf q^2\), \(K\ge1\), with \(7K^6B\) in place of \(B\). So onl
++++ NEW : **Lemma 3.6.** *Let \(0<\delta\le1\), \(\rho>0\), \(n\ge1\). With an absolute constant \(C\)*
+~~~ CHANGED (0.85): \[ \tfrac1{n!}\|\operatorname{ad}_F^nG\|_{\mathcal G,e^{-3\delta}\rho}\le C\delta^{-C}\big
+      [K] << n!}|\operatorname >>   [L] << n!}\|\operatorname >>
+      [K] << F^nG|_ >>   [L] << F^nG\|_ >>
+      [K] << |_{\mathfrak w >>   [L] << |_{\mathcal G >>
+      [K] << {\mathfrak w,e >>   [L] << {\mathcal G,e >>
+      [K] << \le C_2\delta^ >>   [L] << \le C\delta^ >>
+      [K] << {-C_1}\bigl >>   [L] << {-C}\bigl >>
+      [K] << \bigl(C_2\delta^ >>   [L] << \bigl(C\delta^ >>
+      [K] << -2}|F >>   [L] << -2}\|F >>
+      [K] << }|F|_ >>   [L] << \|F\|_ >>
+      [K] << |_{\mathfrak w >>   [L] << |_{\mathcal G >>
+      [K] << {\mathfrak w_1,\rho >>   [L] << {\mathcal G,\rho >>
+      [K] << )^n|G >>   [L] << )^n\|G >>
+      [K] << n|G|_ >>   [L] << \|G\|_ >>
+      [K] << |_{\mathfrak w >>   [L] << |_{\mathcal G >>
+      [K] << {\mathfrak w_0,\rho >>   [L] << {\mathcal G,\rho >>
+      [K] << ,\rho}\qquad(n\ge1).  >>   [L] << ,\rho}.  >>
++++ NEW : *If \(F\) and \(G\) have the order \(\mu\), then \(\operatorname{ad}_F^nG\) has the order \(\mu\).*
++++ NEW : *Proof.* Let \(\lambda'\) with \(r-2\) letters be given, \(c'\in\{0,\pm2\}\), \(v=v(\lambda')\), \(\mathsf q=rv\), and \(\lambda=\lambda'\cup\mathrm{pair}_h(\lambda')\). By (3.1) \((\operatorname{ad}^
++++ NEW : \[ (\operatorname{ad}_F^nG)^\sim(\lambda)=\sum_{\mathbb T}\gamma(\mathbb T)\,\widetilde G(\lambda_{\rm root})\prod_w\widetilde F(\lambda_w), \tag{3.7}\]
++++ NEW : a finite sum over the schemes, where \(\gamma(\mathbb T)\) and the charges of all letters do not depend on \(h\). We fix a scheme; \(R=r+2n\). The two leaves which belong to \(\mathrm{pair}_h(\lambda'
++++ NEW : \[ \lambda_w=\lambda'_w\cup\mathrm{pair}_{h_w}(\lambda'_w),\qquad h_w=\pm h+s_w,\ |s_w|\le\mathsf q, \]
++++ NEW : \(\lambda_w'\) does not depend on \(h\), and \(\mathsf q_w:=\mathsf q(\lambda_w')\le|\lambda_w|(r-2)v\le R\mathsf q\). Let \(B_w=b_{|\lambda_w|}(F)\), or \(b_{|\lambda_w|}(G)\) for the root, and \(\Pi
++++ NEW : Let \(\zeta_*=1/(8R^2\mathsf q^2)\). For \(|\zeta|\le\zeta_*\) the function \(\zeta\mapsto\zeta/(\pm1+s_w\zeta)\) is holomorphic and at most \(2|\zeta|\) in absolute value, and it is \(1/h_w\) for \(\
++++ NEW : \[ b_r(\operatorname{ad}_F^nG)\le C^{n+1}(r+2n)^{C}a_n(r)\qquad\text{with }g(r)=b_r(G),\ f(r)=b_r(F), \]
++++ NEW : and (3.2) gives the first assertion.
++++ NEW : Let \(\lambda'\) be non-diagonal. If \(\lambda'_w\) were diagonal for all path vertices \(w\), then the two path letters of each path vertex would be conjugate to each other, hence also the two leaves
++++ NEW : The last argument shows more:
++++ NEW : \[ \text{if }g_w\text{ has a zero of order }\mu'\text{ at }\zeta=0\text{ for one path vertex }w\text{, then the scheme contributes to }c_k\text{ only for }k\ge\mu'. \tag{3.8}\]
++++ NEW : *Truncations and divisions.* Let \(\Gamma=2^{10}\), and let \(\mathcal P\) be the set of all \(\lambda=\lambda'\cup\mathrm{pair}_h(\lambda')\) with a non-diagonal \(\lambda'\) for which both modes of 
++++ NEW : \[ |D(\lambda)|\ge\tfrac12w_1(k(\lambda))\ge\tfrac12\Gamma\mathsf q(\lambda)^2\qquad(\lambda\in\mathcal P). \tag{3.9}\]
++++ NEW : **Lemma 3.7.** *Let \(\|F\|_{\mathcal G,\rho}<\infty\), and let \(F\) have the order \(\mu\).*
++++ NEW : *(a) Let \(Q\subset[4,\infty)\). The partial sum \(F_{\mathcal S}\) of \(F\) over \(\mathcal S=\{\lambda\in\mathcal P:\mathsf q(\lambda)\in Q\}\) has the order \(\mu\), \(\|F_{\mathcal S}\|_{\mathcal 
++++ NEW : *(b) If \(Q\subset[Q_0,\infty)\), then \(F'=\sum_{\lambda\in\mathcal S}\frac{1}{\mathrm iD(\lambda)}F_\lambda X^\lambda\) satisfies \(\|F'\|_{\mathcal G,\rho}\le CQ_0^{-2}\|F\|_{\mathcal G,\rho}\), \(
++++ NEW : *(c) Let \(\mathcal S=\{\lambda\in\mathcal R:N'\le w_1(k(\lambda))<N''\}\), \(1\le N'<N''\le\infty\), and let \(F\) have the order \(6\). Then \(F_{\mathcal S}\) and \(F'=\sum_{\lambda\in\mathcal S}\f
++++ NEW : *Proof.* Let \(\lambda'\) have \(r-2\) letters, \(\mathsf q=\mathsf q(\lambda')\), \(B=b_r(F)\), \(\lambda=\lambda'\cup\mathrm{pair}_h(\lambda')\).
++++ NEW : (a), (b) Let \(|h|\ge4\Gamma\mathsf q^2\). Both modes of the pair are \(\ge|h|-\mathsf q\ge2\Gamma\mathsf q^2\) in absolute value. So the pair consists of the two largest letters of \(\lambda\), and \
++++ NEW : (c) By Lemma 3.2(b) \(|D|\ge\frac12N'\) on \(\mathcal S\). If \(\lambda'\) is non-diagonal, then \(|F_{\lambda'}(h)|\le B(\mathsf q^2/|h|)^6\), and the same is true for \(F_{\mathcal S}\), and for \(F

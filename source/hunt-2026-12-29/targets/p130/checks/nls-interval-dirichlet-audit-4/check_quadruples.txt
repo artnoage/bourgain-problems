@@ -1,0 +1,15 @@
+N=3000: 3684291 quadruples, a <= 2846
+min a^4 kappa.z     = 0.9327168367346939 (np.int64(1), np.int64(8), np.int64(4), np.int64(7)) (text: >= 1/2)
+min a^3 kappa.z     = 0.9327168367346939 (np.int64(1), np.int64(8), np.int64(4), np.int64(7))
+min a^3 kappa.z (a>=50) = 5.432388308270343 (np.int64(50), np.int64(155), np.int64(53), np.int64(154))
+max a^2 sum kappa_j j^-4/kappa.z = 2.8482576766437946 (np.int64(2846), np.int64(2999), np.int64(2921), np.int64(2926)) (text: <= 3), min 1.0000003344611954
+min sum kappa_j/j /(a kappa.z)  = 0.3849256189230028 (text: >= 3/8)
+min sum kappa_j G_1(j^2)/kappa.z = 2.0000021098953025 (text: >= 2)
+min sum kappa_j G_2(j^2)/kappa.z = 2.0000084395911073 (text: >= 2)
+min sum kappa_j G_5(j^2)/kappa.z = 2.0000527478774215 (text: >= 2)
+exact control of the closed formula for 3000 random quadruples: ok
+exact min over a<=12, all l<a of sum kappa_j G_l/kappa.z = 2.0423048562195176 (12, 347, 243, 248, 1)
+
+real	0m22.011s
+user	0m17.632s
+sys	0m4.770s
