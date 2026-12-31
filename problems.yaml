@@ -342,7 +342,7 @@ problems:
   status: UNCLEAR
   status_label: UNCLEAR
   our_progress: 'verified (passed hostile audit and blind reconstruction): the answer is yes, up to an
-    absolute constant; the analogue with the maximum over signs in place of the average is open'
+    absolute constant; the analogue with the maximum over signs in place of the average is false (Z. Wang, hexagon:2612.12228v1, 30 December 2026, unrefereed, AI-assisted; an AI agent of this project checked his short example)'
   slug: min-norm-lifting-l1-h10-preserve-rademacher-mean
   pdf: problems/p026-min-norm-lifting-l1-h10-preserve-rademacher-mean/problem.pdf
   solution: ''
@@ -2571,7 +2571,7 @@ problems:
   status_label: PARTIALLY SOLVED (part claimed)
   our_progress: 'verified (passed hostile audit and blind reconstruction): the answer is yes for all
     0 < s < n; our part is the case of non-integer s with 2 < p <= n - l, the other cases were known,
-    in part only from unrefereed preprints of 2026'
+    in part only from unrefereed preprints of 2026; a proof of all cases was posted by Z. Wang on 28 December 2026 (hexagon:2612.10316v1, Theorem 1.2, not checked here)'
   slug: bb-jems-open-problem-bounded-primitives-critical
   pdf: problems/p210-bb-jems-open-problem-bounded-primitives-critical/problem.pdf
   solution: ''
@@ -4420,7 +4420,7 @@ problems:
   paper: Bourgain–Lewko, Ann. Inst. Fourier 67 (2017)
   status: OPEN
   status_label: OPEN
-  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; every orthonormal system of n functions bounded by M with the psi_2(C) condition, complex coefficients included, has a subset of size at least (1-eps)n that is Sidon with constant 1/(4r), where r = ((1 + 2 ceil(2M)) ceil(16384 C^2))^ceil(2/eps); the key step is a dimension-free lower bound for the volume of the convex hull of a bounded isotropic subgaussian random vector'
+  our_progress: 'claimed by Lluis Eriksson (2026), checked against this sheet, no fatal gap found: yes; every orthonormal system of n functions bounded by M with the psi_2(C) condition, complex coefficients included, has a subset of size at least (1-eps)n that is Sidon with constant 1/(4r), where r = ((1 + 2 ceil(2M)) ceil(16384 C^2))^ceil(2/eps); the key step is a dimension-free lower bound for the volume of the convex hull of a bounded isotropic subgaussian random vector; a second proof was posted by M. Lewko on 29 December 2026 (hexagon:2612.10941v1, Theorem 1, not checked here)'
   slug: bourgain-lewko-proportional-sidon-subsystem
   pdf: problems/p367-bourgain-lewko-proportional-sidon-subsystem/problem.pdf
   solution: ''
@@ -4471,7 +4471,7 @@ problems:
   status_label: OPEN
   our_progress: 'verified (passed hostile audit and blind reconstruction): the answer is no for every
     gamma < 1, for real and for complex scalars, by a construction of L. Eriksson; the variant with
-    constants that depend on the space is open for general spaces of finite cotype'
+    constants that depend on the space is open for general spaces of finite cotype; a second proof, for one gamma < 1, was posted by M. Lewko on 29 December 2026 (hexagon:2612.10941v1, Theorem 3, not checked here)'
   slug: e2-strongelton-partition-problem-bl-problem
   pdf: problems/p371-e2-strongelton-partition-problem-bl-problem/problem.pdf
   solution: ''

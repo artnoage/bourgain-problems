@@ -879,7 +879,8 @@ Copied verbatim from the batch files, sorted by problem number. The line after e
 - Update of 22 December 2026: answered by this project: yes, up to an absolute constant (verified: passed hostile
   audit and blind reconstruction; no human referee). More precisely, up to a constant the minimal lifts have the
   smallest square function among all lifts. The question stands in Remark (2) after Corollary 4.4, at the end of §4
-  (p. 40), not at the end of §3. The analogue with the maximum over signs stays open. See the sheet
+  (p. 40), not at the end of §3. The analogue with the maximum over signs is false
+  (Z. Wang, hexagon:2612.12228v1, 30 December 2026). See the sheet
   and papers/p026-minimum-norm-lifting-rademacher.pdf.
 - Evidence:
   - Acta Math. 152 (1984): "Unfortunately this procedure does not provide a pointwise lifting, which we need to prove certain results. We don't know if minimum-norm lifting preserves the Rademacher means."

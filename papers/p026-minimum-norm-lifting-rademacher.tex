@@ -105,7 +105,7 @@ There is an absolute constant $C_B$ such that, for all $n$, all $x_1,\dots,x_n\i
 This is the first part of the remark quoted above, combined with Khinchin's inequality. A shorter proof is contained in the paper \cite{BD86} of Bourgain and Davis (proof of Theorem~2.1). We recall it in Section~\ref{sec:reduction}.
 
 \medskip
-\noindent\emph{Scope.} Theorem~\ref{thm:main} is about the average over the signs, and it holds up to an absolute constant, for which we did not try to find a good value. The version with the maximum over all signs in place of the average stays open for $\sigma$; see Remark~\ref{rem:max}.
+\noindent\emph{Scope.} Theorem~\ref{thm:main} is about the average over the signs, and it holds up to an absolute constant, for which we did not try to find a good value. The version with the maximum over all signs in place of the average is false for $\sigma$, as Z.~Wang showed after this note had been written; see Remark~\ref{rem:max}.
 
 \medskip
 \noindent\emph{The idea.} If $f=\sigma(x)$, then there is a function $u\in H^\infty$ with $\|u\|_\infty\le1$ and $uf=|f|$. Let $g$ be another representative of $x$. Then $u(f-g)$ is in $H^1_0$, and it is equal to $|f|-ug$. So its distance from $\R_+$ is at most $|g|$. We do this for every $x_k$, with different multipliers $u_k$, and obtain a function with values in $\C^n$ to which Theorem~\ref{thm:dist} applies. Different multipliers do no harm, because square functions depend only on moduli.
@@ -476,7 +476,7 @@ By Theorem~0.2 of \cite{Bo84}, every finite sequence $(x_k)$ in $L^1/H^1_0$ has 
 \[
 \max_{\eps}\Bigl\|\sum_k\eps_kf_k\Bigr\|_1\ \le\ C\max_\eps\Bigl\|\sum_k\eps_kx_k\Bigr\|,
 \]
-where $C$ is absolute. They may depend on the whole sequence, and we do not know whether one can always take $f_k=\sigma(x_k)$. The reduction in Section~\ref{sec:reduction} does not apply, because the left-hand side is not determined, even up to constants, by the moduli $|f_k|$. For $f_1=\dots=f_n=1$ it is equal to $n$; for $n$ independent functions on $\T$ with values $\pm1$ and mean zero it is at most $\sqrt n$.
+where $C$ is absolute. They may depend on the whole sequence. When this note was written, we did not know whether one can always take $f_k=\sigma(x_k)$. (Added on 31 December 2026: one cannot. This is contained in Theorem~1.1 of Z.~Wang, \emph{Signed sums and pointwise liftings of $L^1/H^1_0$}, hexagon:2612.12228v1, 30 December 2026, not refereed, AI-assisted. His example for $\sigma$ is short. Let $f_k=z^{-2k}+\frac12z+\frac12z^{-4k-1}$ and $x_k=q(f_k)$ for $1\le k\le n$. Since $z^{2k}f_k=|f_k|$, we have $\sigma(x_k)=f_k$. The coefficient at $z$ gives $\|\sum_kf_k\|_1\ge\frac n2$, but $\|\sum_k\eps_kx_k\|\le\|\sum_k\eps_k(f_k-\frac12z)\|_2=(\frac54n)^{1/2}$ for all signs.) The reduction in Section~\ref{sec:reduction} does not apply, because the left-hand side is not determined, even up to constants, by the moduli $|f_k|$. For $f_1=\dots=f_n=1$ it is equal to $n$; for $n$ independent functions on $\T$ with values $\pm1$ and mean zero it is at most $\sqrt n$.
 \end{remark}
 
 \begin{remark}[Consequences]\label{rem:cons}
