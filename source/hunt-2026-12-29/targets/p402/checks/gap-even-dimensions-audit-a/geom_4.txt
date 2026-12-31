@@ -1,0 +1,8 @@
+d=4, p=1
+1.1(a) d(L,S(y,x;dir))/eps <= 1.00;  dir(L,y) independent of x: 3.04;  (b) ratio <= 6.14
+1.1(c) dist(v(x),S1)*sigma/eps <= 9.51
+1.1(d) dist(v(x),S1)/eps <= 10.57; min s_(p+1) = 0.150
+[O,L4] (i) dist(e,G) g/(2 eps) <= 0.500 (claim 1); (ii) min(|P_N e|,|P_N' e|)/(g+eps) <= 0.707 (claim 1)
+1.2: min over the six spheres / (eps^(1/2)/vs) <= 5.67;  case g>=sqrt(eps): dist*vs*g/eps <= 53.90;  case g<sqrt(eps): <= 4.21; 'then' part of (ii): <= 2.02
+   worst: {'l': 2.0, 'al': 1.56, 'eps': 0.000343, 'vs': 0.952, 'g': 0.0249, 'di': 5.67, 'd2': 79.8, 'd3': 6.66}
+two principal angles: min_e d(R_e N,N2)/sin(theta_2) >= 1.0000 (claim >= 1; so no solution of (1.4) unless sin(theta_2) <= eps)

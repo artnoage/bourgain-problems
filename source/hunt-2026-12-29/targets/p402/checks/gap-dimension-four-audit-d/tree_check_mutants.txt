@@ -1,0 +1,20 @@
+no change                                          64000 patterns,       0 failures
+K_3 smaller by K (tight lengths)                   16000 patterns,     409 failures
+            409  splitting: k intervals fit into the zone
+K_4 = 2K_3 instead of >= 3K_3+2K                   16000 patterns,      20 failures
+             20  3.2.2: z#+2K_3 in j
+N_0 smaller by 40K_S (tight lengths, k>=2)         12000 patterns,     804 failures
+            804  splitting:
+J shifted by +K (K'<K)                             64000 patterns,   39814 failures
+          39814  window: K'>=K_*
+J shifted by -3K (K'>3K)                           64000 patterns,   55995 failures
+          55995  window: K'<=3K_*
+z+ = alpha+3000K_8                                 16000 patterns,   14067 failures
+          14067  window: K'<=3K_*
+Case 3.1 for i_c<=t+5K_8                           64000 patterns,     916 failures
+            857  Prop 6.2 hypothesis: omega_g>=z-3K_8
+             59  Lemma 5.11(a): j<=v+4K_8
+Case 3.2.1 already for |g_c|>=K_3/2                64000 patterns,     321 failures
+            321  Prop 6.1 hypothesis: |g|>=K_3
+i_0 = first (not last) 0-free time in (B2)         64000 patterns,   10592 failures
+          10592  Lemma 4.2(R): times i+1.. are 0-pure

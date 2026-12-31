@@ -1,0 +1,21 @@
+(A) a wrong: Pi_v1=Pi_om in {N,N'}, t_g in Pi_om, but not t_g in Pi_v1     assignments with all relations:      0, not excluded: 0 
+(A) a true: t_g in Pi_v1 and (Lemma 5.10) t_g not in Pi_v1                 assignments with all relations:      0, not excluded: 0 
+(B0): t_g perp t_g                                                         assignments with all relations:      0, not excluded: 0 
+(B1) b wrong: t_g perp t_c and not t_g perp t_c                            assignments with all relations:      0, not excluded: 0 
+(B2): b true, t_c in N, claim t_g in N' wrong; t_c determined from the left assignments with all relations:     36, not excluded: 0 
+(B3): t_g in N', t_c in N, Pi_i=Pi_om in {N,N'}, t_g in Pi_om; c wrong     assignments with all relations:      0, not excluded: 0 
+(B2-): t_a=t_{om_c-1} in N', t_a perp t_g, claim t_g in N wrong; t_a determined from the right assignments with all relations:     36, not excluded: 0 
+Case 2 (u0,v0): type constant, but consecutive planes different            assignments with all relations:      0, not excluded: 0 
+Case 2 (u1,v1): Pi_u1=N', Pi_v1=N, Pi_u1=Pi_v1                             assignments with all relations:      0, not excluded: 0 
+Case 3.1: t_j perp t_c (6.3); t_j in N (B2-); t_c in N (5.11a); t_c determined from the left assignments with all relations:      4, not excluded: 0 
+Case 3.2.1(x1): Pi_i perp t_c; Pi_i=N' (5.9); t_c in N' (B2)               assignments with all relations:      0, not excluded: 0 
+Case 3.2.1(x2): t_a perp t_c (6.4); t_c in N' (B2); t_a in N' (5.11b); t_a determined from the right assignments with all relations:      4, not excluded: 0 
+Case 3.2.2(x1): Pi_i perp t_c, t_c in Pi_ic=Pi_i                           assignments with all relations:      0, not excluded: 0 
+Case 3.2.2(x2): t_a perp t_c; t_a,t_c in Pi; t_c determined from the left  assignments with all relations:    440, not excluded: 0 
+(6.4): t_a in Pi_i1, Pi_i1 perp t_c  =>  t_a perp t_c: True
+leaves with a surviving assignment: 0
+controls (one relation left out, so that assignments must survive):
+  3.1 without t_j in N                                                     assignments with all relations:     52, not excluded: 16 ((0, 0, 1, 1), (1, 1, 0, 0))
+  3.1 without t_c in N                                                     assignments with all relations:     52, not excluded: 48 ((1, 1, 0, 0), (1, -1, 1, 1))
+  3.2.1(x2) without t_c in N'                                              assignments with all relations:     52, not excluded: 16 ((0, 0, 1, 1), (1, 1, 0, 0))
+  3.2.2(x2) without t_a in Pi                                              assignments with all relations:    104, not excluded: 32 ((1, 1, 0, 0), (0, 0, 1, 1), ((0, 0, 1, 0), (0, 0, 0, 1)))

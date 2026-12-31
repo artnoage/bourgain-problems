@@ -1,0 +1,13 @@
+composition                                          max = 3.3792e-55
+(3.9) relative error / tau                           max = 4.0341
+(3.9) |p_m-p_a0|/lam_a0                              max = 1.3144
+(3.9) |q_m-q_ak|/lam_ak                              max = 1.6765
+(4.2) U^x                                            max = 9.5115e-78
+(4.3) d(U_i^x,O_g U_i')/lam_g                        max = 1.7898
+7.3 |(g^-1)'(y)|                                     max = 1.5813e-80
+7.3 phase: |ratio-e^{2iT lam E}|/(lam+T lam^2)       max = 1.0193
+7.3 |E(x)-E(x2)|/|x-x2|                              max = 1.552
+
+real	0m4.417s
+user	0m4.413s
+sys	0m0.004s

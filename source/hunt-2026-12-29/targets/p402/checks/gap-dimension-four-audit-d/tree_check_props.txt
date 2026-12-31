@@ -1,0 +1,61 @@
+Propositions 6.1 and 6.2 alone: 320000 patterns, failures: 0
+      120455  P6.1 finished
+       25660  P6.1 small by (6.2) after b
+       39324  P6.1 survives with b (and c) true
+       50773  P6.1(A) a true
+       50773  P6.1(A) a wrong
+       62871  P6.1(B0)
+       64984  P6.1(B1) b wrong
+        8306  P6.1(B3) c void (never wrong)
+       31018  P6.1(B3) c wrong
+       19248  P6.2   [(B2-) with u before the first 1-free time: no gap contains u]
+      112238  P6.2 finished
+       31208  P6.2 small by (6.2) after b-
+       47983  P6.2 survives with b (and c) true
+       64377  P6.2(A-) a- true
+       64377  P6.2(A-) a- wrong
+       43188  P6.2(B0-)
+       79191  P6.2(B1-) b- wrong
+        3.0000              3  (A) omega_g in I: time<=right end of I
+      463.0000            463  (A) omega_g in I: time>=left end of I
+        3.0000              3  (A) v1 in I: time<=right end of I
+   687087.0000        1374174  (A) v1 in I: time>=left end of I
+      463.0000            463  (A-) alpha in I: time<=right end of I
+        3.0000              3  (A-) alpha in I: time>=left end of I
+   687087.0000        1374174  (A-) u1 in I: time<=right end of I
+        3.0000              3  (A-) u1 in I: time>=left end of I
+        0.0000              0  (B2): v-i_0>=K/4 for the transport of the chords
+        0.0000              0  (B2-): i_0-u>=K/4 for the transport of the chords
+        0.0000              0  (B3) omega_g in I: time<=right end of I
+      463.0000            463  (B3) omega_g in I: time>=left end of I
+        0.0000              0  Lemma 5.4': c'-u>=K_*/4
+      231.0000           1848  Lemma 5.4': v-c'>=K_*/4
+      231.0000           1848  Lemma 5.4: c-u>=K_*/4
+        0.0000              0  Lemma 5.4: v-c>=K_*/4
+        2.0000              2  Prop 5.5(c): i<=v
+      463.0000            463  Prop 5.5(c): i<=v°-K_8
+        2.0000              2  Prop 5.5(c): i>=u
+      463.0000            463  Prop 5.5(c): i>=u°+K_8
+        0.0000              0  Prop 6.1 hypothesis: alpha<=z+3K_8
+        0.0000              0  Prop 6.1 hypothesis: alpha>=z
+        0.0000              0  Prop 6.1 hypothesis: earlier ranges in (-inf,alpha+19K]
+        0.0000              0  Prop 6.1 hypothesis: z<=3N0
+        0.0000              0  Prop 6.1 hypothesis: |g|>=K_3
+        0.0000              0  Prop 6.1(B): v-i_c>=K/4
+        0.0000              0  Prop 6.2 hypothesis: earlier ranges in (omega_g-19K,inf)
+        0.0000              0  Prop 6.2 hypothesis: omega_g<=z
+        0.0000              0  Prop 6.2 hypothesis: omega_g>=z-3K_8
+        0.0000              0  Prop 6.2 hypothesis: z<=4N0
+        0.0000              0  Prop 6.2 hypothesis: z>=N0
+        0.0000              0  Prop 6.2 hypothesis: |g|>=K_3
+        0.0000              0  Prop 6.2(B-): omega_c-u>=K/4
+        1.0000              8  Prop 6.2: J^->=0
+        1.0000              8  ranges on the left of the zone
+        1.0000              8  ranges on the right of the zone
+        4.8750             39  splitting: (3.6) on the left
+        4.8750             39  splitting: (3.6) on the right
+        3.0000             24  splitting: k intervals fit into the zone
+        0.5000              4  window: K'<=3K_*
+        0.0000              0  window: K'>=K_*
+        0.9999        1374128  window: v-u>=N0/2
+        0.0000              0  window: v<=4N0

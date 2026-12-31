@@ -1,0 +1,791 @@
+*Written on 31 December 2026 by an AI agent (Grok Bot using Grok Build). Four other AI agents, who had no part in writing it, audited complementary parts of the first version in a hostile way: `AUDIT-A-GAP-DIMENSION-FOUR.md` (Sections 1 and 2), `AUDIT-B-GAP-DIMENSION-FOUR.md` (Sections 0, 3, 4, 7 and 8), `AUDIT-C-GAP-DIMENSION-FOUR.md` (Section 5) and `AUDIT-D-GAP-DIMENSION-FOUR.md` (Section 6 and the second half of Section 5). They found no gap. Their corrections are made in this version: a hypothesis on the length of the windows, which was missing in the statement of Proposition 3.2 and holds for all windows that occur; the exact dependence of the bounds that are known in other dimensions, and what is new for δ_Γ close to 1; the choice of the function dir in Section 6, the statement (6.2), and a hypothesis in the last claim of Proposition 5.8, which holds wherever this claim is used; a constant in Lemma 1.1(d) and some reasons in Section 5; a constant and the choice of two points in the proof of Theorem 2.1, a missing sum in the proof of Lemma 1.5(b), and some conditions and references in Sections 1 and 2; notation, scope and credits. The reports also contain second derivations of critical steps: of Lemma 2.4 (A), of Lemma 4.2 and Proposition 3.3 (B), of Lemma 5.4 and Lemma 5.6 (C), and of part (B2) of Proposition 6.1 and Case 3.2 (D). The author added two clarifications, in Step 4 of the proof of Lemma 5.4 and in part (B2) of the proof of Proposition 6.1. Some further points were found by the audits of `NOTE-GAP-EVEN-DIMENSIONS.md`, a later text on all even dimensions, in which the same sentences stand; they are corrected here, too: the proof of Proposition 6.2 and that of the second case of Lemma 5.10, which were only indicated, are written out; and some words in Sections 1 and 2, a condition in the proof of Lemma 4.1, the constant C₃ in 3.3, a reason in the proof of Lemma 5.6, the range of α in 6.2, two lines in Case 2 of 6.5, a condition on δ_Γ in 8.1 and the list of the used parts of [D3] are corrected. There is no independent second proof of the whole, and the text depends on the notes that it uses, above all on [D3]. It is not refereed, and no human has checked it. sha256 of the audited version: 35fae4a04c6cd99d76e34e26e396a4edf0636087f375c09bb79db2e6a767f1cc.*
+
+# The essential spectral gap of hyperbolic 5-manifolds: an improvement that depends only on δ
+
+31 December 2026. (Later the method was extended to all even dimensions d ≥ 4, see `NOTE-GAP-EVEN-DIMENSIONS.md`.) This text uses the following notes of this folder. In brackets: the beginning of the sha256 of the version with which this text was compared.
+
+- [D3] = `NOTE-GAP-DIMENSION-THREE.md` (bf88a8f7…). *Its Sections 1, 4, 6 and 8 are the model of Sections 1, 3 and 7 of this text; the reader needs them.* (Section 2 also uses its Lemma 8(ii) and the proof of its Lemma 9.)
+- [C] = `NOTE-SPHERES-OF-HALF-DIMENSION.md` (4e3ed020…). For Theorem A we use its Proposition 3 only.
+- [E] = `NOTE-EVEN-DIMENSIONS.md` (e1392879…). For Theorem A we use, as in [D3], the formulas of Section 1, (2.1), (2.2), and Steps 1–4 of the proof of Proposition 1.
+- [O] = `NOTE-GAP-ODD-DIMENSIONS.md` (3af071b6…). We use its Lemma 4 on reflections, whose proof is repeated in 1.3.
+- [U] = `NOTE-ODD-DIMENSIONS.md` (ac37f230…), ALLDIM = `NOTE-EVERY-DIMENSION.md` (bdab5535…), P402 = `NOTE.md` (ae588851…): *directly* only for the corollaries and for the history. (Through [E, (T1), (T6), (T7)] and [D3, Lemma 5] the notes [U] and ALLDIM also enter the proof of Theorem A; [E, (T6)] is [U, Proposition 3.1].)
+
+The numbers of theorems, lemmas, formulas and sections are those of these versions. (After the comparison pointers to the present text were added in the older notes, and one credit in [O, 8.4] was corrected.)
+
+## 0. Results
+
+**The question.** Let Γ ⊂ Isom(H^{d+1}) be a torsion-free non-elementary convex cocompact group with critical exponent δ_Γ ≤ d/2. The resolvent R(s)=(Δ−s(d−s))^{-1} of Γ\H^{d+1} has no poles with Re s>δ_Γ. Let i(Γ) be the improvement of the essential spectral gap, as in [D3, §0]: the supremum of all e ≥ 0 such that for each ε₁>0 there are only finitely many poles with Re s>δ_Γ−e+ε₁. *Is there a positive lower bound for i(Γ) that depends only on d and on a lower bound for δ_Γ?* The answer is yes for d=1 (Bourgain–Dyatlov, arXiv:1704.02909v2), for d=2 (P402, Theorem 6), for d=3 ([D3]), for even d ≥ 4 if δ_Γ>d/2−1 ([E]), and for odd d ≥ 5 if δ_Γ>(d−3)/2 ([U], [O]), in the last two cases with a bound that also depends on the distance of δ_Γ to this threshold. So for d=4 the exponents δ_Γ ≤ 1 were open, and the uniformity of the bound for δ_Γ↓1.
+
+**Theorem A.** *For every η ∈ (0,1] there is ε(η)>0 with the following property. Let Γ ⊂ Isom(H⁵) be a torsion-free non-elementary convex cocompact group with η ≤ δ_Γ ≤ 2. Then there is T₀=T₀(Γ,η) such that R(s) has no pole with Re s ≥ δ_Γ−ε(η) and |Im s| ≥ T₀. In particular i(Γ) ≥ ε(η).*
+
+Orientation reversing elements are allowed. There is no condition on the geometry of the limit set: it may be concentrated near round circles, 2-spheres and 3-spheres at any scale. T₀ depends on Γ. For δ_Γ ≥ 1+η′ with a fixed η′>0 the statement is contained in [E, Corollary 2(a)], with a bound that depends on η′; *new are the exponents 0<δ_Γ ≤ 1 and the uniformity of the bound for δ_Γ↓1.* The proof does not distinguish the two cases.
+
+**Corollary 1 (the gap and the uncertainty principle are different for d=4).** *Let 0<δ ≤ 1. The infimum of i(Γ) over all torsion-free non-elementary convex cocompact groups Γ ⊂ Isom(H⁵) with δ_Γ=δ is positive, and the infimum of the gain e(Γ) in the fractal uncertainty principle for Λ_Γ over the volume bound is 0.* (Here e(Γ)=β_d^\*(Λ_Γ)−(d/2−δ_Γ) is the gain of the best exponent in the uncertainty principle over the volume bound, see [U, §0].)
+
+*Proof.* The first statement is Theorem A, the second one is ALLDIM, Theorem D(b), which applies as δ ≤ ⌊(d−1)/2⌋=1 (by Selberg's lemma we may pass to torsion-free groups; e(Γ) and δ_Γ depend only on the limit set). ∎
+
+**Corollary 2 (limit sets in round 4-spheres).** *Let d ≥ 4 and η ∈ (0,1]. There is ε′(η)>0, independent of d, such that i(Γ) ≥ ε′(η) for every torsion-free non-elementary convex cocompact Γ ⊂ Isom(H^{d+1}) with η ≤ δ_Γ ≤ d/2 whose limit set is contained in a round 4-sphere of S^d.*
+
+The proof is in 7.5.
+
+**Corollary 3 (families with degenerating improvement).** *Let D ≥ 4, 0<δ ≤ D/2, and let Γ_n ⊂ Isom(H^{D+1}) be torsion-free non-elementary convex cocompact groups with δ_{Γ_n}=δ and i(Γ_n)→0. Let p_n be the smallest dimension of a round sphere that contains Λ_{Γ_n}. Then p_n ≥ 5 for all large n; in particular D ≥ 5.*
+
+(By [O, Corollary 3] also δ ≤ ⌊p_n/2⌋−1, and by `NOTE-GAP-EVEN-DIMENSIONS.md`, Corollary 4, proved later, δ ≤ ⌊(p_n−3)/2⌋.) The proof is in 7.6. So a family of groups with a fixed exponent, or with exponents bounded away from 0, along which the improvement degenerates, if there is one, must live in dimension ≥ 5. For d ≥ 5 and small exponents the method of this text is not sufficient. By `NOTE-OBSTRUCTION-DIMENSION-FIVE.md` (e3c02f21…) for d ≥ 5 and a dense set of exponents δ<⌊(d−2)/3⌋ there are groups with *three* mutually linked spheres for which this method needs an additional estimate that we do not have. This is not a counterexample to a uniform gap. In S⁴ there is no room for three mutually linked circles, and this is the reason why d=4 is still possible.
+
+**0.1 The idea.** We use the notation of [D3, 0.1]. A resonance s=σ+iT with σ close to δ gives a distribution f on Λ_Γ with f(φ)=f(|γ′|^sφ∘γ). One writes f(|·−y|^{-2s}φ) as a sum over words e₁⋯e_n in letters of size r=T^{-1/N₀}, n=7N₀, and one has to win a fixed power of T by cancellation. We may choose a *window*, that is a middle part 𝐦=e_{u+1}⋯e_v of the word whose length is a little shorter than N₀. The phase is then the bilinear expression 2Tλ_𝐦⟨J(y_u−p_𝐦),O_𝐦J(x_v−q_𝐦)⟩ in a point y_u which depends on the letters before the window, and a point x_v which depends on the letters after it. *The new tool is an inverse theorem (Section 2):* if there is no cancellation, then for a proportion of the 𝐦 that is not very small there are sets of points y_u and x_v of not very small measure, such that all their chords, in the charts J(·−p_𝐦) and J(·−q_𝐦), are orthogonal to each other after the application of O_𝐦. This holds without any condition on the dimension of μ or on its concentration near spheres. The rest of the proof is geometry. The letters of a path give for each time i a backward point y_i and a forward point x_i. We call a time *free*, if y_i and x_i do not lie near a common circle that carries a non-negligible part of μ, and *pure* otherwise. In R⁴ there are the following cases for a window without cancellation.
+
+- *Both ends free.* Then the two families of chords span planes V and N, N=V^⊥ (here d=4 is used), and y_u,x_v lie in 2-spheres. We follow the plane N along the orbit of the path. It is determined by the letters on the left side and also by the letters on the right side, up to finitely many possibilities (their number is at most a small power of T). *This is only possible if at each free time i in the window the points y_i,x_i lie in one of a finite number of 2-spheres (at most 2𝗁^{-2000}, a small power of T, see Lemma 1.4(a)), fixed once and for all, whose direction Π_i is N or N^⊥* (Lemma 5.6).
+- *One end free, one end pure.* Here the chords on the pure side have almost a fixed direction 𝗍. But seen from the last free time before the pure end, these directions spread (Lemma 4.2), and it follows again that the chords on the other side span only a plane V, and 𝗍 ⊂ N=V^⊥ (Lemma 5.4).
+- *Both ends pure.* Then the two directions are orthogonal.
+
+*So a window without cancellation carries a rigid structure, and we show that this structure cannot exist for all windows of one path.* If there are no long intervals of pure times, we compare the windows (u₀,v₀) and (u₁,v₁) with u₀<u₁<v₁<v₀: the first one shows that all Π_i in between are the same plane along the orbit, while the second one, whose ends are now free times with known planes, needs orthogonal planes at its two ends. If there are long intervals of pure times ("gaps"), each of them has a direction, and we find relations between the directions of consecutive gaps and the planes Π_i, which contradict each other for a suitable choice of three windows (Section 6).
+
+**0.2 Plan.** Section 1: spheres, reflections, heavy circles and strongly heavy 2-spheres. Section 2: the multilinear inverse theorem, in every dimension. Section 3: constants, paths, windows, the main estimate (Proposition 3.2), and what a bad window means (Proposition 3.3). Section 4: planes and lines along the orbit of a path. Section 5: the structure of a bad window. Section 6: the decision tree. Section 7: resonances, proof of Theorem A and of the corollaries. Section 8: what is new, what is due to others, what is open.
+
+## 1. Notation, spheres through two points, reflections
+
+**1.1 Conventions.** *From now on d=4.* The conventions of [D3, 1.1] are used with R⁴, R⁶, O(4), CO(4) in the place of R³, R⁵, O(3), CO(3). Γ is torsion-free, non-elementary, convex cocompact and orientation preserving, ∞ ∉ Λ, so Λ ⊂ R⁴, and μ is the conformal probability measure on Λ. The formulas (1.1)–(1.8) and Lemmas 1, 2, 5 of [D3] hold in every dimension with the same proofs; we cite them as [D3, (1.1)] etc. In particular
+
+ 𝐯(x)=(x,|x|²,1) ∈ R⁶, 𝔅(𝐯(x),𝐯(y))=|x−y|², D_xh=(h,2⟨x,h⟩,0), F(x,U)=R𝐯(x)+D_xU, 𝐨=(0,1,0), J(v)=v/|v|², R_v=1−2vv^T/|v|²,
+
+and F(x,R⁴)={ω: 𝔅(ω,𝐯(x))=0}. For subspaces d(A,B)=‖P_A−P_B‖ if dim A=dim B. *We say that A ⊂ B up to ϵ, if ‖P_{B^⊥}P_A‖ ≤ ϵ, and A ⊥ B up to ϵ, if ‖P_BP_A‖ ≤ ϵ.* For lines this concerns a unit vector of the line. If dim A=dim B, "A ⊂ B up to ϵ" and "d(A,B) ≤ ϵ" are the same. For a subspace L ⊂ R⁶ and ϵ>0 let L^{[ϵ]}={x ∈ B₀: dist(𝐯(x),L) ≤ ϵ}. The elements of Gr(3,6), Gr(4,6), Gr(5,6) belong to round circles, 2-spheres and 3-spheres; we work with the subspaces only, and we call them circles and spheres.
+
+Let η ∈ (0,1] and η ≤ δ=δ_Γ ≤ 2, and put β=η/3. By [D3, (1.4), Lemma 1(a)], for 0<ϵ ≤ 1
+
+(1.1) μ(B(x,ϵ)) ≤ Cϵ^η, μ(S₁^{[ϵ]}) ≤ Cϵ^β *for all subspaces S₁ ⊂ R⁶ with* dim S₁ ≤ 2.
+
+C, c may depend on Γ and on numbers fixed before, never on T; *exponents never depend on Γ.*
+
+**1.2 Spheres through two points.** For x≠y in B₀ and U ∈ Gr(j,4), 1 ≤ j ≤ 3, let 𝕊(y,x;U)=F(y,U)+R𝐯(x) ∈ Gr(j+2,6). By [D3, (1.6)(i),(ii)]
+
+(1.2) 𝕊(y,x;U)=𝕊(x,y;R_{x−y}U), γ̃𝕊(y,x;U)=𝕊(γy,γx;𝗈(γ,y)U), 𝗈(γ,y)=O_γR_{y−q_γ};
+
+𝗈(γ,y) is the orthogonal part of γ′(y). (Here γ ≠ 1, x,y ≠ q_γ and γx,γy ∈ B₀; this holds wherever (1.2) is used.) Hence R_{γx−γy}𝗈(γ,y)U=𝗈(γ,x)R_{x−y}U.
+
+**Lemma 1.1.** *Let c₁>0 be fixed, x,y ∈ B₀, |x−y| ≥ c₁, and let ϵ be small.*
+ (a) *If L ∈ Gr(j+2,6) and x,y ∈ L^{[ϵ]}, there is U ∈ Gr(j,4) with d(L,𝕊(y,x;U)) ≤ Cϵ. U is determined by L and y up to an error Cϵ, also if x is replaced by another point of L^{[ϵ]} with distance ≥ c₁ from y. We write U=dir(L,y).* So dir(L,x)=R_{x−y}dir(L,y) up to Cϵ.
+ (b) *d(U,U′) and d(𝕊(y,x;U),𝕊(y′,x′;U′)) differ at most by a constant factor and an additive error C(|x−x′|+|y−y′|), if also |x′−y′| ≥ c₁.*
+ (c) (transversality) *Let L ∈ Gr(3,6), B ∈ Gr(j+2,6), x,y ∈ L^{[ϵ]}∩B^{[ϵ]}, and suppose that the line dir(L,y) is not contained in dir(B,y) up to σ, where σ ≥ C₀ϵ. Then x,y ∈ S₁^{[Cϵ/σ]} with a two-dimensional subspace S₁ that depends only on L and B.*
+ (d) *Let A,B ∈ Gr(4,6), x,y ∈ A^{[ϵ]}∩B^{[ϵ]}, and suppose that dir(A,y) ⊥ dir(B,y) up to 3/5. Then x,y ∈ S₁^{[Cϵ]} with a two-dimensional subspace S₁ that depends only on A and B.*
+
+*Proof.* For fixed y ∈ B₀ the vectors 𝐯(y), D_yh_1,…,D_yh_4 ((h_ν) an orthonormal basis of R⁴) and 𝐨 are a basis of R⁶ with a bounded condition number, and with z=J(x−y) we have |z|²𝐯(x)=|z|²𝐯(y)+D_yz+𝐨 by [D3, (1.6)(iii)], c ≤ |z| ≤ C. Hence
+
+(1.3) dist(D_yh,𝕊(y,x;U)) ≥ c|P_{U^⊥}h| for h ∈ R⁴:
+
+if D_yh−s(D_yz+𝐨)−D_yu−s′𝐯(y) is small, then s is small (coefficient at 𝐨), and then h−u is small. (a) The projections l_x,l_y of 𝐯(x),𝐯(y) to L satisfy |l_x∧l_y| ≥ c. Let L° be the span of 𝐯(x),𝐯(y) and of the orthogonal complement of span(l_x,l_y) in L. Then d(L,L°) ≤ Cϵ, dim L°=j+2, L° contains 𝐯(x),𝐯(y), and 𝔅(𝐯(y),𝐯(x)) ≥ c₁². So L°∩F(y,R⁴) has dimension j+1, contains 𝐯(y), and L°=𝕊(y,x;U). If the same holds with x₁,U₁ instead of x,U, then every unit vector of F(y,U₁) is within Cϵ of a vector ω ∈ 𝕊(y,x;U), |𝔅(𝐯(y),ω)| ≤ Cϵ, so ω is within Cϵ of F(y,U); by (1.3), or by [D3, (1.7)(iii)], d(U,U₁) ≤ Cϵ. The last claim follows from (1.2). (b) If U,U′ have orthonormal bases u_ν,u_ν′ with |u_ν−u_ν′| ≤ Cd(U,U′), the bases (𝐯(y),D_yu_ν,𝐯(x)) and (𝐯(y′),D_{y′}u_ν′,𝐯(x′)) have bounded condition numbers and differ by O(d(U,U′)+|x−x′|+|y−y′|). The other direction follows from (1.3). (c) Let t be a unit vector of dir(L,y), U=dir(B,y). As D_yt has distance ≤ Cϵ from L and, by (1.3) and (a), distance ≥ cσ−Cϵ ≥ cσ/2 from B, σ₀:=‖P_{B^⊥}P_L‖ ≥ c′σ. Let f ∈ L be a unit vector with |P_{B^⊥}f|=σ₀, chosen as a function of L and B, and S₁=L∩f^⊥. If dist(ω,L),dist(ω,B) ≤ ϵ, and ω′=P_Lω, then by the singular value decomposition σ₀|⟨ω′,f⟩| ≤ |P_{B^⊥}ω′| ≤ 2ϵ. So dist(ω,S₁) ≤ Cϵ/σ₀. (d) Let s₁ ≥ s₂ ≥ s₃ ≥ s₄ be the singular values of P_{B^⊥}|\_A and S₁ the span of the right singular vectors of s₃,s₄ (a fixed choice). By (1.3) and (a) the unit vectors of a two-dimensional subspace of A, which is within Cϵ of D_ydir(A,y), have distance ≥ c from B; here c is the constant that belongs to 3/5. So s₂ ≥ c, and the claim follows as in (c). ∎
+
+**1.3 Reflections.** We use Lemma 4 of [O] (it is stated there for all d and 1 ≤ l<d): *for N,N₂ ∈ Gr(l,4), g=d(N,N₂), there is a set 𝔤(N,N₂) of four subspaces of dimension ≤ 1, depending only on N and N₂, such that for every unit vector e with d(R_eN,N₂) ≤ ϵ:* (i) *if g>0, then dist(e,G) ≤ 2ϵ/g for some G ∈ 𝔤(N,N₂);* (ii) *|P_Ne| ≤ g+ϵ or |P_{N^⊥}e| ≤ g+ϵ.*
+
+*Proof* (repeated from [O]). Let a=|P_Ne|, b=|P_{N^⊥}e|, e=ae₁+be₂ with unit vectors e₁ ∈ N, e₂ ∈ N^⊥, f₁=R_ee₁ ∈ R_eN, f₂=R_ee₂ ∈ (R_eN)^⊥. As R_ew=w−2a⟨w,e₁⟩e for w ∈ N, we get P_{N^⊥}P_{R_eN}=−2ab e₂f₁^T and P_{(R_eN)^⊥}P_N=−2ab f₂e₁^T. So 2ab=d(N,R_eN) ≤ g+ϵ, and min(a,b) ≤ (g+ϵ)/√2, which is (ii). (i) Let A=P_{N^⊥}P_{N₂}, B=P_{N₂^⊥}P_N, ‖A‖=‖B‖=g. Choose, as functions of (N,N₂) only, unit vectors v₂ ∈ N₂, u₂ ∈ N^⊥ with Av₂=gu₂, A^Tu₂=gv₂ and v₁ ∈ N, u₁ ∈ N₂^⊥ with Bv₁=gu₁, B^Tu₁=gv₁, and let 𝔤(N,N₂) consist of R(v₁±v₂), R(u₁±u₂). A and B differ from the two matrices above by ≤ ϵ. So gu₂,gv₂,gv₁,gu₁ are within ϵ of the lines Re₂,Rf₁,Re₁,Rf₂. We may assume ϵ/g ≤ ½. A unit vector v with dist(v,Re₁) ≤ t ≤ 1 satisfies |v−σe₁| ≤ √2t for a sign σ. If a ≥ 1/√2, then 2ae=e₁−f₁ differs from σv₁−σ′v₂ for suitable signs by ≤ 2√2ϵ/g, so dist(e,R(v₁−σσ′v₂)) ≤ 2√2ϵ/(2ag) ≤ 2ϵ/g. If b ≥ 1/√2, use 2be=e₂−f₂ and u₂,u₁. ∎
+
+**Lemma 1.2.** *Let c₁>0, l ∈ {1,2}, N,N′ ∈ Gr(l,4), x,y,y′ ∈ B₀, |x−y|,|x−y′| ≥ c₁, |y−y′| ≥ ς, and*
+
+(1.4) d(R_{x−y}N,R_{x−y′}N′) ≤ ϵ, 0<ϵ ≤ ς ≤ 1. *Let ϵ₁=C₀ϵ^{1/2}ς^{-1} be small.*
+
+*If C₀ is large enough (depending on c₁ and B₀), one of the following statements holds.*
+ (i) *x ∈ G^{[ϵ₁]} for one of four circles G ∈ Gr(3,6) with 𝐯(y) ∈ G, which depend only on y,y′,N,N′.*
+ (ii) *x ∈ Σ^{[ϵ₁]} for Σ=F(y,N)+R𝐯(y′). Then d(Σ,𝕊(y,x;N)) ≤ C₀ϵ₁ and y′ ∈ 𝕊(y,x;N)^{[C₀ϵ₁]}.*
+ (iii) *The same as* (ii) *with N^⊥ in the place of N.*
+
+*Proof.* Let z=J(x−y), z₂=J(y′−y), e=(z−z₂)/|z−z₂|, N₂=R_{y′−y}N′. (z≠z₂, as x≠y′.) Then c ≤ |z| ≤ C, |z₂| ≤ ς^{-1}, |z−z₂| ≤ Cς^{-1}. By [D3, (1.6)(iv)] R_{x−y′}R_{x−y}=R_{y′−y}R_e, so (1.4) gives d(R_eN,N₂) ≤ ϵ. By [D3, (1.6)(iii)], used for x and y′,
+
+(1.5) |z|²𝐯(x)=|z₂|²𝐯(y′)+(|z|²−|z₂|²)𝐯(y)+D_y(z−z₂).
+
+Let g=d(N,N₂). If g ≥ ϵ^{1/2}, then z−z₂ has distance ≤ C(ϵ/g)ς^{-1} ≤ Cϵ^{1/2}ς^{-1} from some G₀ ∈ 𝔤(N,N₂), and (1.5) gives (i), where G ∈ Gr(3,6) is a subspace that contains F(y,G₀)+R𝐯(y′) (a fixed choice). If g<ϵ^{1/2}, then |P_{N^⊥}e| ≤ 2ϵ^{1/2} or |P_Ne| ≤ 2ϵ^{1/2}, and (1.5) gives the first claim of (ii) or (iii). In the case (ii) we have 𝐯(x)=f+s𝐯(y′)+O(ϵ₁) with f ∈ F(y,N), and the part of 𝐯(x) orthogonal to F(y,N) has a length ≥ c by [D3, (1.7)(iii)]. So |s| ≥ c, and the orthogonal parts of 𝐯(x) and s𝐯(y′) differ by O(ϵ₁). This gives the other claims. ∎
+
+**1.4 Heavy circles.** Let c₂>0 be the constant of [D3, 4.2], c₁=c₂/20, and let ω₁=10^{-6}β. For w ∈ (0,1) let H_w be the set of all L ∈ Gr(3,6) such that
+
+(1.6) μ(L^{[w]}) ≥ w^{ω₁}, *and L^{[2w]} contains two points of B₀ with distance ≥ c₂/6.*
+
+H_w is compact. *A pair (y,x) of points of B₀ with |x−y| ≥ c₂/5 is called w-free, if no L ∈ H_w satisfies x,y ∈ L^{[w/2]}.* So
+
+(1.7) *if (y,x) is w-free, L ∈ Gr(3,6) and x,y ∈ L^{[w/2]}, then μ(L^{[w/2]})<w^{ω₁}.*
+
+**Lemma 1.3.** *Let w be small (depending on Γ).*
+ (a) *A subset of H_w with mutual distances ≥ w^{3/4} has ≤ 2w^{-ω₁} elements. We fix a maximal one, 𝓛_w.*
+ (b) *Let w′ ∈ [w^{10³},w]. There is a Borel set 𝖤=𝖤_{w,w′} ⊂ R⁴ with μ(𝖤) ≤ w^{β/10} such that for x ∈ B₀∖𝖤: if L ∈ H_w, L′ ∈ H_{w′} and x ∈ L^{[w^{2/3}]}∩L′^{[w^{2/3}]}, then d(L,L′) ≤ w^{2/5}.*
+ (c) (Notation of 3.1 and 3.2; only ‖ẽ‖‖ẽ^{-1}‖ ≤ Cr^{-2} is used.) *Let e ∈ S, r^{-2} ≤ w^{-1/100}. There is a Borel set 𝖤_e with μ(𝖤_e) ≤ w^{β/10} such that for y ∈ B₀∖𝖤_e: if L,L′ ∈ H_w, y ∈ L^{[w^{2/3}]}∩(ẽL′)^{[w^{2/3}]}, then d(L,ẽL′) ≤ w^{2/5}.*
+
+*Proof.* If L,L′ ∈ Gr(3,6), d(L,L′) ≥ s ≥ ϵ, then L^{[ϵ]}∩L′^{[ϵ]} ⊂ S₁^{[3ϵ/s]} with dim S₁=2 by [D3, (1.7)(ii)], so it has a measure ≤ C(ϵ/s)^β by (1.1). (a) With ϵ=w, s=w^{3/4}, C(w/s)^β=Cw^{β/4} ≤ w^{2ω₁}/16, and the claim follows as in [D3, Lemma 3(b)]. (b) Let 𝖤 be the union of the sets L₀^{[2w^{2/3}]}∩L₀′^{[2w^{2/3}]} over all L₀ ∈ 𝓛_w, L₀′ ∈ 𝓛_{w′} with d(L₀,L₀′) ≥ ½w^{2/5}. Its measure is ≤ 4w^{-ω₁}w′^{-ω₁}·Cw^{(2/3−2/5)β} ≤ w^{β/10}, because 1001ω₁<β/900. If L,L′ are as in the claim with d(L,L′)>w^{2/5}, let L₀,L₀′ be elements of 𝓛_w,𝓛_{w′} with distances ≤ w^{3/4} and ≤ w′^{3/4} from L and L′. Then x ∈ 𝖤. (c) The same proof with ẽL₀′, since ‖ẽ‖‖ẽ^{-1}‖ ≤ Cr^{-2}, so d(ẽL′,ẽL₀′) ≤ Cr^{-2}w^{3/4} ≤ w^{7/10}. ∎
+
+**1.5 Strongly heavy 2-spheres.** Let w be small and 𝗁 ∈ (0,1) with
+
+(1.8) w^{ω₁} ≤ 𝗁^{10⁴}.
+
+Here "small" does not depend on 𝗁. (The inequalities between powers of w and 𝗁 in the proofs of Lemmas 1.4 and 1.5 follow from (1.8) if 𝗁^{100} ≤ 1/16. Otherwise 𝗁 is bounded below by an absolute constant, and small w is enough.)
+
+A 2-sphere may have positive mass only because it contains a heavy circle. We are interested in the others. Let 𝒮_w=𝒮_w(𝗁) be the set of all Σ ∈ Gr(4,6) with
+
+(1.9) (μ×μ){(y,x): |x−y| ≥ c₂/5, (y,x) *is w-free*, x,y ∈ Σ^{[w^{10}]}} ≥ 𝗁^{2000}.
+
+**Lemma 1.4.** (a) *A subset of 𝒮_w with mutual distances ≥ w⁵ has ≤ 2𝗁^{-2000} elements. We fix a maximal one, 𝒮_w°.* (b) *The set of all w-free pairs (y,x), |x−y| ≥ c₂/5, for which there are Σ,Σ′ ∈ 𝒮_w° with d(Σ,Σ′) ≥ w² and x,y ∈ Σ^{[w^{7/2}]}∩Σ′^{[w^{7/2}]} has (μ×μ)-measure ≤ w^{ω₁}.*
+
+*Proof.* Let Σ,Σ′ ∈ Gr(4,6), d(Σ,Σ′) ≥ s ≥ ϵ. By [D3, (1.7)(ii)] Σ^{[ϵ]}∩Σ′^{[ϵ]} ⊂ L^{[3ϵ/s]} for some L ∈ Gr(3,6). If 3ϵ/s ≤ w/2, then by (1.7) either there is no w-free pair with both points in this set, or its measure is <w^{ω₁}. So *the w-free pairs with x,y ∈ Σ^{[ϵ]}∩Σ′^{[ϵ]} have (μ×μ)-measure ≤ w^{2ω₁}.* With ϵ=w^{10}, s=w⁵ and w^{2ω₁} ≤ 𝗁^{4000}/16, (a) follows as in the proof of [D3, Lemma 3(b)], applied to the measure μ×μ. With ϵ=w^{7/2}, s=w², (b) follows, since there are ≤ 4𝗁^{-4000} pairs (Σ,Σ′) and 4𝗁^{-4000}w^{2ω₁} ≤ w^{ω₁}. ∎
+
+**Lemma 1.5.** *Let p ∈ B₀ and 0<ϵ ≤ w⁸. Consider the Σ ∈ Gr(4,6) with p ∈ Σ^{[ϵ]} and*
+
+(1.10) μ{y: |y−p| ≥ c₂/5, (y,p) *is w-free*, y ∈ Σ^{[ϵ]}} ≥ 𝗁^{100}.
+
+(a) *A set of such Σ with mutual distances ≥ ϵ^{1/2} has ≤ 2𝗁^{-100} elements. We fix a maximal one, 𝔖_ϵ(p).* (b) *The set of all y such that |y−p| ≥ c₂/5, (y,p) is w-free, and y ∈ Σ^{[ϵ^{2/5}]}∩Σ′^{[ϵ^{2/5}]} for two elements Σ,Σ′ of 𝔖_ϵ(p) with d(Σ,Σ′) ≥ ϵ^{1/4} has measure ≤ w^{ω₁/2}.*
+
+*Proof.* As before, Σ^{[ϵ]}∩Σ′^{[ϵ]} ⊂ L^{[3ϵ^{1/2}]}, and Σ^{[ϵ^{2/5}]}∩Σ′^{[ϵ^{2/5}]} ⊂ L^{[3ϵ^{3/20}]} ⊂ L^{[w/2]} in (b), with L ∈ Gr(3,6). These sets contain p. So by (1.7) the y in question have measure <w^{ω₁} for each pair Σ,Σ′. As w^{ω₁} ≤ 𝗁^{200}/16, (a) follows as before; in (b) there are ≤ 4𝗁^{-200} pairs, and 4𝗁^{-200}w^{ω₁} ≤ w^{ω₁/2}. ∎
+
+By symmetry the same holds with x in the place of y (the pair (p,x) is w-free).
+
+**1.6 Comparison of two levels.**
+
+**Lemma 1.6.** *Let w be small and w⁺=w^{4/5}. The set of all pairs (y,x), |x−y| ≥ c₂/5, such that y,x ∈ L^{[3w]} for some L ∈ H_w∖H_{w⁺} has (μ×μ)-measure ≤ 2(w⁺)^{3ω₁/4}.*
+
+*Proof.* As in Lemma 1.3(a), a maximal subset 𝓛′ of H_w with mutual distances ≥ w^{9/10} has ≤ 2w^{-ω₁} elements, since C(w/w^{9/10})^β ≤ w^{2ω₁}/16. Let L₀ ∈ 𝓛′, and suppose that there is L ∈ H_w∖H_{w⁺} with d(L,L₀) ≤ w^{9/10}. As L ∈ H_w, the set L^{[2w]} contains two points with distance ≥ c₂/6; so L ∉ H_{w⁺} means μ(L^{[w⁺]})<(w⁺)^{ω₁}. If L₁ ∈ H_w, d(L₁,L₀) ≤ w^{9/10}, then L₁^{[3w]} ⊂ L^{[Cw^{9/10}]} ⊂ L^{[w⁺]}. So the pairs that belong to such L₁ have a measure ≤ (w⁺)^{2ω₁}. The sum over L₀ is ≤ 2w^{-ω₁}(w⁺)^{2ω₁}=2(w⁺)^{3ω₁/4}. ∎
+
+## 2. A multilinear inverse theorem
+
+In this section d ≥ 1 is arbitrary, M ≥ 1, ϱ=1/M. Let X₁,…,X_k ∈ CO(d) be independent random matrices, C₀^{-1} ≤ ‖X_j‖ ≤ C₀, with
+
+(2.1) P(|‖X_j‖−t| ≤ ρ) ≤ M^{ε₅}ρ^κ *for* t ∈ R, ρ ∈ [M^{-1},1],
+
+and let ν,P be *arbitrary* probability measures on B(0,C₀) ⊂ R^d;
+
+ 𝒥(ν;X₁,…,X_k;P)=∫∫|E e^{iM⟨ξ,X₁⋯X_ku⟩}|dν(ξ)dP(u).
+
+**Theorem 2.1.** *Let κ,ω,ε ∈ (0,1). There are k ∈ N and ε₅,ε₆ ∈ (0,1), depending only on d,κ,ω,ε, such that for every C₀ and all M ≥ M₀(C₀) the following holds. If (2.1) holds and 𝒥(ν;X₁,…,X_k;P) ≥ M^{-ε₆}, then with probability ≥ M^{-ω} there are Borel sets D,D′ ⊂ R^d with ν(D),P(D′) ≥ M^{-ω} and*
+
+(2.2) |⟨ξ−ξ′,X₁⋯X_k(u−u′)⟩| ≤ M^{-1+ε} *for all ξ,ξ′ ∈ D and u,u′ ∈ D′.*
+
+So a sum without cancellation can only come from pairs of sets of large measure which are orthogonal on the scale of the uncertainty principle, up to a factor M^ε, after the random map has been applied. There is no condition on the dimensions of ν and P. The proof uses the growth argument of [E, Proposition 1] up to the first paragraph of its Step 4; the rest is new.
+
+**Notation.** N(E),Q(ν),□_m are as in [E, §2]: N(E) is the ϱ-covering number, Q(ν)=Σ_mν(□_m)². A *box* is a set B={Σ_iz_ie_i: |z_i| ≤ r_i} with an orthonormal basis (e_i) and numbers r_i ∈ [ϱ,C]; tB={tz: z ∈ B}. We have N(B) ≍ ∏(r_i/ϱ), and gB is a box for g ∈ CO(d) (up to a constant factor of the r_i, if ‖g‖^{±1} ≤ C). For a linear map H and boxes B,B̃ let |H|\_{B,B̃}=max{|⟨ζ,Hu⟩|: ζ ∈ B, u ∈ B̃}.
+
+**2.1 One side.**
+
+**Lemma 2.2.** *Let κ,ε₁ ∈ (0,1). There are k₁ ∈ N and ε₅,ε₆ ∈ (0,1), depending only on d,κ,ε₁, such that for k ≥ k₁+1 and M ≥ M₀(C₀,k): if (2.1) holds and 𝒥(ν;X₁,…,X_k;P) ≥ M^{-ε₆}, then there are i ∈ {1,…,k₁}, a box B, a point ξ₁ and a probability measure ν^♮ on ξ₁+B with*
+ (a) Q(ν^♮) ≤ ϱ^{-ε₁}N(B)^{-1}, (b) 𝒥(ν^♮;X_{i+1},…,X_k;P) ≥ ϱ^{ε₁},
+ (c) E sup_ζν{ξ: (X₁⋯X_i)^Tξ ∈ ζ+B} ≥ ϱ^{ε₁}.
+
+*Proof.* Let ε₀=ε₁/(4d), let s,ε₄ be the numbers of [E, (T6)] for κ,ε₀, ε₅=ε₄, and let ε₃>0 be small, depending on d,κ,ε₁; k₁=⌈(d+1)/ε₃⌉. A ⪅ B means A ≤ ϱ^{-C\*ε₃}B for small ϱ, where C\* depends only on d,κ,ε₁, not on ε₃; A ≈ B means A ⪅ B ⪅ A.
+
+*Step 1: a sequence of measures.* Let ν₀=ν. If ν_j is defined, let J_j=𝒥(ν_j;X_{j+1},…,X_k;P), let ν_j′ be the law of X_{j+1}^Tξ, ξ ∼ ν_j, and
+
+ Φ_{j+1}(ζ)=∫|E e^{iM⟨ζ,X_{j+2}⋯X_ku⟩}|dP(u) ≤ 1, G_{j+1}={ζ: Φ_{j+1}(ζ) ≥ J_j/2}.
+
+As J_j ≤ ∫Φ_{j+1}dν_j′, ν_j′(G_{j+1}) ≥ J_j/2. Let ν_j^♭ be the normalised restriction of ν_j′ to G_{j+1}, and ν_{j+1}=ν_j^♭∗ν̌_j^♭. By [D3, Lemma 8(ii)] (valid in every dimension) J_{j+1} ≥ (∫Φ_{j+1}dν_j^♭)² ≥ J_j²/4. So, if ε₆ is small enough in terms of k₁ and ε₃, J_j ≥ 2ϱ^{ε₃/k₁} for 0 ≤ j ≤ k₁. Moreover ν_j^♭ ≤ (2/J_j)ν_j′, and with [E, (2.2)]
+
+ Q(ν_{j+1}) ≤ CQ(ν_j^♭) ≤ C(2/J_j)²Q(ν_j′) ≤ Cϱ^{-2ε₃}Q(ν_j).
+
+Since Q(ν_{k₁}) ≥ cϱ^d, there is j ∈ {0,…,k₁−1} with Q(ν_{j+1}) ≥ ϱ^{ε₃}Q(ν_j). We fix it; then Q(ν_j) ≈ Q(ν_j^♭) ≈ Q(ν_{j+1}). Let q=Q(ν_j^♭), and let θ be the law of X_{j+1}^T.
+
+*Step 2: a set with small sums.* We apply Step 1 of the proof of [E, Proposition 1] to ν_j^♭ and ν_{j+1}=ν_j^♭∗ν̌_j^♭. It gives a union 𝖠′ of cubes □_m with
+
+(2.3) N(𝖠′) ≈ q^{-1}, N(𝖠′±𝖠′) ⪅ N(𝖠′), ν_j^♭(□_m) ⪆ q *for the cubes □_m of 𝖠′,* ν_j^♭(𝖠′) ≈ 1.
+
+As ν_j′ ≥ ½J_jν_j^♭, also ν_j′(𝖠′)=∫ν_j(g^{-1}𝖠′)dθ(g) ⪆ 1. Step 2 there (which uses Q(ν_j) ⪅ q) gives g₀ and a Borel set 𝒢₂ with θ(𝒢₂) ⪆ 1, such that N(𝖠+g^{-1}g₀𝖠) ⪅ N(𝖠) for g ∈ 𝒢₂, where 𝖠=g₀^{-1}𝖠′. If ε₃ is small, θ(𝒢₂) ≥ ϱ^{ε₄}, and Step 3 there gives N(𝖠+t𝖠) ⪅ N(𝖠) for 0 ≤ t ≤ ϱ^{ε₀}. (The non-concentration of ν₀ is not used in these steps.)
+
+*Step 3: a box.* Let 𝖠_ϱ be a maximal ϱ-separated subset of 𝖠, N₁=#𝖠_ϱ ≈ N(𝖠). As at the beginning of Step 4 in [E] there is 𝒫 ⊂ 𝖠_ϱ², #𝒫 ⪆ N₁², such that for (a,b) ∈ 𝒫 the set 𝖳(a,b) of all t ∈ [0,ϱ^{ε₀}] with t(a−b) ∈ 𝖠_ϱ−𝖠_ϱ+B(0,2ϱ) has Lebesgue measure ⪆ ϱ^{ε₀}. *We choose the differences as large as possible:* let (a₁,b₁) ∈ 𝒫 be such that y₁=a₁−b₁ has maximal length r₁, and if y₁,…,y_{i−1} are chosen, choose (a_i,b_i) ∈ 𝒫 such that y_i=a_i−b_i has the largest possible distance r_i from span(y₁,…,y_{i−1}). We stop with y₁,…,y_{p′} when the next distance would be ≤ ϱ (or when p′=d), and put r_i=ϱ for p′<i ≤ d. (If already |a−b| ≤ ϱ for all (a,b) ∈ 𝒫, then p′=0.) Let e₁,…,e_d be an orthonormal basis such that e₁,…,e_i span the same space as y₁,…,y_i for i ≤ p′. By the choice of the y_i we have r₁ ≥ r₂ ≥ ⋯, and |⟨a−b,e_i⟩| ≤ r_i for all i and all (a,b) ∈ 𝒫. *So a−b ∈ B₁:={Σz_ie_i: |z_i| ≤ r_i} for (a,b) ∈ 𝒫.* The set
+
+ 𝖸={Σ_{i ≤ p′}t_iy_i: t_i ∈ 𝖳(a_i,b_i)} ⊂ p′𝖠−p′𝖠+B(0,2dϱ)
+
+has p′-dimensional measure |y₁∧⋯∧y_{p′}|∏|𝖳(a_i,b_i)| ⪆ ϱ^{dε₀}∏_{i ≤ p′}r_i, so N(𝖸) ⪆ ϱ^{dε₀}N(B₁). By the Plünnecke–Ruzsa inequality N(𝖸) ⪅ N(𝖠). Hence
+
+(2.4) N(B₁) ⪅ ϱ^{-dε₀}q^{-1}.
+
+As #𝒫 ⪆ N₁², there is b with (a,b) ∈ 𝒫 for ⪆ N₁ points a, so N(𝖠∩(b+B₁)) ⪆ N(𝖠). We apply g₀: with a suitable constant C, the box B=Cg₀B₁ and ξ₁=g₀b, the cubes of 𝖠′ that are contained in ξ₁+B have the number ⪆ q^{-1}. Let 𝖠″ be their union. By (2.3) ν_j^♭(𝖠″) ⪆ 1. Let ν^♮ be the normalised restriction of ν_j^♭ to 𝖠″, and i=j+1. Then Q(ν^♮) ⪅ q ⪅ ϱ^{-dε₀}N(B)^{-1}, which is (a) for small ε₃. All points of the support of ν_j^♭ are (almost surely) in G_{j+1}; so 𝒥(ν^♮;X_{i+1},…,X_k;P)=∫Φ_{j+1}dν^♮ ≥ J_j/2, and (b) holds.
+
+*Step 4: descent.* For 0 ≤ l ≤ j let a_l(g)=sup_ζν_l{ξ: gξ ∈ ζ+B}. We have 1 ⪅ ν_j′(ξ₁+B) ≤ E a_j(X_{j+1}^T). For l ≥ 1, ν_l=ν_{l−1}^♭∗ν̌_{l−1}^♭ and ν_{l−1}^♭ ≤ (2/J_{l−1})ν_{l−1}′, so
+
+ a_l(g) ≤ sup_ζν_{l−1}^♭{ξ: gξ ∈ ζ+B} ≤ (2/J_{l−1})sup_ζE ν_{l−1}{ξ: gX_l^Tξ ∈ ζ+B} ≤ ϱ^{-ε₃/k₁}E a_{l−1}(gX_l^T).
+
+As j ≤ k₁, 1 ⪅ ϱ^{-ε₃}E a₀(X_{j+1}^T⋯X₁^T), and this is (c) for small ε₃. (The suprema may be taken over a countable dense set of ζ if B is replaced by 2B; so there is no problem with measurability.) ∎
+
+**2.2 Two boxes.**
+
+**Lemma 2.3.** *Let B,B̃ be boxes, ν^♮,P^♮ probability measures on ξ₁+B and u₁+B̃ (|ξ₁|,|u₁| ≤ C) with Q(ν^♮) ≤ ϱ^{-e}N(B)^{-1}, Q(P^♮) ≤ ϱ^{-e}N(B̃)^{-1}, and H ∈ M_d, ‖H‖ ≤ C. Then* |∫∫e^{iM⟨ζ,Hu⟩}dν^♮(ζ)dP^♮(u)| ≤ C′ϱ^{-e}(1+M|H|\_{B,B̃})^{-1/2}.
+
+*Proof.* As in [D3, proof of Lemma 9] the integral is ∫∫e^{iM⟨ζ,Hu⟩}F₁(ζ)F₂(u)dζdu, where F₁=ν^♮∗φ_ϱ up to a bounded factor that depends only on ζ, |F₂| ≤ 2P^♮∗φ_ϱ, supp F₁ ⊂ ξ₁+CB, supp F₂ ⊂ u₁+CB̃, and ‖F₁‖₂² ≤ Cϱ^{-d}Q(ν^♮) ≤ Cϱ^{-e}/|B|, ‖F₂‖₂² ≤ Cϱ^{-e}/|B̃|; |B| is the volume. Let e_i,r_i and f_l,s_l be the axes and the lengths of B and B̃, ζ=ξ₁+Σz_ie_i, u=u₁+Σt_lf_l. The phase is M(Σ_{i,l}h_{il}z_it_l+a(z)+b(t)), h_{il}=⟨e_i,Hf_l⟩. Choose (i,l) such that m=|h_{il}|r_is_l is maximal; then m ≥ d^{-2}|H|\_{B,B̃}. For fixed values of the other coordinates the kernel in (z_i,t_l) is e^{iMh_{il}z_it_l} times functions of absolute value 1 of z_i and of t_l; its norm L²([−Cs_l,Cs_l]) → L²([−Cr_i,Cr_i]) is ≤ C min((r_is_l)^{1/2},(M|h_{il}|)^{-1/2}) by Plancherel's theorem. By the Cauchy–Schwarz inequality in the other coordinates the integral is ≤ C(|B||B̃|)^{1/2}(1+Mm)^{-1/2}‖F₁‖₂‖F₂‖₂. ∎
+
+**2.3 The box lemma.** A *body* is a convex set Z=−Z ⊂ R^d with B(0,ϱ) ⊂ Z ⊂ B(0,C). |Z| is the volume, tZ={tz}. We use two facts, with constants that depend only on d.
+
+(2.5) *If K ⊂ Z are convex, symmetric, with interior, then Z ⊂ C_d(|Z|/|K|)K.* (By John's theorem there is an ellipsoid 𝓔 with 𝓔 ⊂ K ⊂ √d𝓔. In coordinates in which 𝓔 is the unit ball, z ∈ Z implies that Z contains the convex hull of 𝓔 and ±z, so |z||𝓔| ≤ C_d|Z|.)
+
+(2.6) *If h ∈ CO(d), Z is a body, L ≥ 1, hZ ⊂ LZ and |1−‖h‖| ≥ ρ₀, then (1−h)^{-1}Z ⊂ C_d(L+1)^{d+1}ρ₀^{-d}Z.* (|(1−h)z| ≥ |1−‖h‖||z|, so |det(1−h)| ≥ ρ₀^d. The set (1−h)Z is contained in (L+1)Z and has volume ≥ ρ₀^d|Z|. By (2.5) (L+1)Z ⊂ C_d(L+1)^dρ₀^{-d}(1−h)Z.)
+
+**Lemma 2.4.** *Let κ,ε′ ∈ (0,1). There are ℓ ∈ N and e,ε₅ ∈ (0,1), depending only on d,κ,ε′, such that for every C₀ and all M ≥ M₀(C₀) the following holds. Let X₁,…,X_ℓ be as above with (2.1), let B,B̃ be boxes, β a bilinear form on R^d, and suppose that |⟨ζ,X₁⋯X_ℓu⟩−β(ζ,u)| ≤ ϱ^{1−e} for all ζ ∈ B, u ∈ B̃ holds with probability ≥ ϱ^e. Then |X₁⋯X_ℓ|\_{B,B̃} ≤ ϱ^{1−ε′} with probability ≥ ϱ^{ε′}.*
+
+*Proof.* Let ε₃=ε′/(40(d+1)), ℓ=⌈(2d+2)/ε₃⌉, ε=ε₃², A=2+⌈(d+2)/ε⌉; e>0 and ε₅>0 are so small that 4A^ℓe ≤ κε₃ and ε₅ ≤ κε₃. Constants C may depend on C₀, d, ℓ, A; ϱ is small. Let g_i=X_i^T, G_i=g_i⋯g₁, G₀=1, Y_i=X_{i+1}⋯X_ℓ, Y_ℓ=1; so ⟨ζ,X₁⋯X_ℓu⟩=⟨G_iζ,Y_iu⟩. For Y ∈ CO(d) let Z(Y)={z: |⟨z,Yu⟩| ≤ ϱ for u ∈ B̃}∩B(0,C). Then Z(g^TY)=g^{-1}Z(Y) up to the truncation. We write G ∈ c+Hom(B,Z) if (G−c)B ⊂ Z (G,c ∈ M_d). In the definitions of Z(Y), K^{(0)} and Z_i, B(0,C) is one fixed ball B(0,R₀), R₀=R₀(C₀,ℓ,d), with |G_iζ|,|Y_iu| ≤ R₀/4 for ζ ∈ B, u ∈ B̃.
+
+*Construction.* For i=ℓ,ℓ−1,…,0 we construct a body Z_i, a matrix c_i, a set 𝒢_i of values of (X₁,…,X_i) and a set 𝒴_i of values of (X_{i+1},…,X_ℓ), both of probability ≥ ϱ^{a_i}, a_i=2A^{ℓ−i}e, such that
+
+(2.7) G_i ∈ c_i+Hom(B,Z_i) *on* 𝒢_i, Z_i ⊂ ϱ^{-e_i}Z(Y_i) *for* (X_{i+1},…,X_ℓ) ∈ 𝒴_i, e_i=2e+2(ℓ−i)ε.
+
+(𝒢₀ and 𝒴_ℓ consist of one point, the empty word.) For i=ℓ let 𝒢_ℓ be the event of the hypothesis, c_ℓ one value of G_ℓ on it, and Z_ℓ=(2ϱ^{-e}Z(1)+B(0,ϱ))∩B(0,C).
+
+Suppose that everything is constructed for i+1. For g ∈ CO(d) let 𝒢(g) be the set of all (X₁,…,X_i) with (X₁,…,X_i,g^T) ∈ 𝒢_{i+1}. The set 𝒢^{(0)} of all (X₁,…,X_i) with P(g_{i+1}: (X₁,…,X_i) ∈ 𝒢(g_{i+1})) ≥ ½ϱ^{a_{i+1}} has probability ≥ ½ϱ^{a_{i+1}}. Let K^{(0)}=B(0,C). Suppose that 𝒢^{(m)} ⊂ 𝒢^{(0)} with P(𝒢^{(m)})>0 and a convex symmetric set K^{(m)} are constructed. By Fubini's theorem
+
+ 𝖦^{(m)}={g: P(𝒢^{(m)}∩𝒢(g)) ≥ ¼ϱ^{a_{i+1}}P(𝒢^{(m)})} *satisfies* P(g_{i+1} ∈ 𝖦^{(m)}) ≥ ¼ϱ^{a_{i+1}}.
+
+If |K^{(m)}∩g^{-1}Z_{i+1}|<ϱ^ε|K^{(m)}| for some g ∈ 𝖦^{(m)}, we choose such a g, and put 𝒢^{(m+1)}=𝒢^{(m)}∩𝒢(g), K^{(m+1)}=K^{(m)}∩g^{-1}Z_{i+1}. Otherwise we stop. As all K^{(m)} contain B(0,cϱ), we stop at some m ≤ (d+1)/ε. If m=0, we do one more step with an arbitrary g ∈ 𝖦^{(0)} and then continue with the same rule; so m ≥ 1 at the end, and m ≤ (d+1)/ε+1. For these final objects let 𝒢_i=𝒢^{(m)}, 𝖦_i=𝖦^{(m)}, Z_i=(2K^{(m)}+B(0,ϱ))∩B(0,C), c_i one of the values of G_i on 𝒢_i, and
+
+ 𝒴_i={(X_{i+1},…,X_ℓ): X_{i+1}^T ∈ 𝖦_i, (X_{i+2},…,X_ℓ) ∈ 𝒴_{i+1}}.
+
+If (X₁,…,X_i) ∈ 𝒢(g), then G_i ∈ g^{-1}c_{i+1}+Hom(B,g^{-1}Z_{i+1}). So two values of G_i on 𝒢_i differ by an element of Hom(B,2K^{(m)}): this is the first part of (2.7). For g ∈ 𝖦_i we have |K^{(m)}∩g^{-1}Z_{i+1}| ≥ ϱ^ε|K^{(m)}|, so K^{(m)} ⊂ Cϱ^{-ε}g^{-1}Z_{i+1} by (2.5), and
+
+(2.8) gZ_i ⊂ Cϱ^{-ε}Z_{i+1} *for all* g ∈ 𝖦_i.
+
+Hence Z_i ⊂ Cϱ^{-ε-e_{i+1}}g^{-1}Z(Y_{i+1}), and this gives the second part of (2.7). The probabilities are ≥ (¼ϱ^{a_{i+1}})^m·½ϱ^{a_{i+1}} and ≥ ¼ϱ^{2a_{i+1}}; so they are ≥ ϱ^{a_i} for small ϱ. By construction also
+
+(2.9) |Z_i| ≤ C|Z_{i+1}|, *and for every g ∈ 𝖦_i there is a value G of G_i on 𝒢_i with gG ∈ c_{i+1}+Hom(B,Z_{i+1})*.
+
+(The inequality |Z_i| ≤ C|Z_{i+1}|, and with it the extra step for m=0, is not used below.)
+
+*A stable step.* As cϱ^d ≤ |Z_i| ≤ C and ℓε₃ ≥ 2d+2, there is i<ℓ with |Z_{i+1}| ≤ ϱ^{-ε₃}|Z_i|. We fix it and write Z=Z_i, Z⁺=Z_{i+1}, L=ϱ^{-3ε₃}. Let g ∈ 𝖦_i. By (2.8) the set K=Z∩g^{-1}Z⁺ contains cϱ^εZ, so |K| ≥ cϱ^{dε+ε₃}|Z⁺|, and by (2.5), applied to K ⊂ g^{-1}Z⁺ (note dε ≤ ε₃/40),
+
+(2.10) g^{-1}Z⁺ ⊂ LZ, gZ ⊂ LZ⁺ *for g ∈ 𝖦_i.*
+
+*The constant.* Let G_\*=c_i. By (2.9), (2.7) and (2.10) gG_\* ∈ c_{i+1}+Hom(B,Z⁺+gZ) ⊂ c_{i+1}+Hom(B,2LZ⁺) for g ∈ 𝖦_i. For g,g′ ∈ 𝖦_i and h=g^{-1}g′ we get (1−h)G_\*=g^{-1}(gG_\*−g′G_\*) ∈ Hom(B,4Lg^{-1}Z⁺) ⊂ Hom(B,4L²Z) and hZ ⊂ Lg^{-1}Z⁺ ⊂ L²Z. By (2.1) P(|‖g_{i+1}‖−t| ≤ ρ₁) ≤ ϱ^{-ε₅}ρ₁^κ<¼ϱ^{a_{i+1}} for all t if ρ₁=ϱ^{3ε₃} (because a_{i+1}+ε₅ ≤ 2κε₃). So there are g,g′ ∈ 𝖦_i with |‖g‖−‖g′‖| ≥ ρ₁, and |1−‖h‖| ≥ cρ₁. By (2.6) G_\* ∈ Hom(B,Z\*), Z\*=C(L²)^{d+1}ρ₁^{-d}L²Z ⊂ ϱ^{-(10d+13)ε₃}Z. By (2.7) G_iB ⊂ 2ϱ^{-(10d+13)ε₃}Z on 𝒢_i and Z ⊂ ϱ^{-e_i}Z(Y_i) on 𝒴_i, where e_i ≤ 2e+2ℓε ≤ (4d+8)ε₃. So |⟨G_iζ,Y_iu⟩| ≤ 2ϱ^{1−(14d+21)ε₃} ≤ ϱ^{1−ε′} for ζ ∈ B, u ∈ B̃, if (X₁,…,X_i) ∈ 𝒢_i and (X_{i+1},…,X_ℓ) ∈ 𝒴_i. These two events are independent, and the probability of their intersection is ≥ ϱ^{2a₀} ≥ ϱ^{ε′}. ∎
+
+*Remark.* `AUDIT-A-GAP-DIMENSION-FOUR.md`, Section 5, contains a second derivation of Lemma 2.4 (convex hulls of differences in place of the matrices c_i and the sets K^{(m)}, and the Cayley–Hamilton theorem in place of (2.6)). Its Section 6 contains an example which shows that for d ≥ 2 Lemma 2.4 is false with ℓ=d−1 factors; so the number of factors has to grow with d.
+
+**2.4 Proof of Theorem 2.1.** Let ℓ,e,ε₅ be the numbers of Lemma 2.4 for κ and ε′=min(ε,ω)/4, let e₂=e/10, let k₁^{(2)},ε₅^{(2)},ε₆^{(2)} be the numbers of Lemma 2.2 for ε₁=min(e₂,ω/4), and k₁^{(1)},ε₅^{(1)},ε₆^{(1)} those of Lemma 2.2 for ε₁=min(e₂,ω/4,ε₆^{(2)}). Let k=k₁^{(1)}+k₁^{(2)}+ℓ+1, ε₆=ε₆^{(1)}, and let ε₅ be half of the smallest of the three numbers. Let C₀′ ≥ C₀ depend only on C₀,d,k and be so large that all vectors and boxes that occur lie in B(0,C₀′) and all products of at most k of the X_j have norms in [1/C₀′,C₀′]. We use Lemmas 2.2–2.4 with C₀′ in the place of C₀; this changes M₀ only. Suppose that 𝒥(ν;X₁,…,X_k;P) ≥ M^{-ε₆}. Lemma 2.2 gives i ≤ k₁^{(1)}, a box B and ν^♮ on ξ₁+B with (a), (b), (c). By transposition
+
+ 𝒥(P;X_k^T,…,X_{i+1}^T;ν^♮)=𝒥(ν^♮;X_{i+1},…,X_k;P) ≥ ϱ^{ε₆^{(2)}},
+
+and k−i ≥ k₁^{(2)}+ℓ+1. So Lemma 2.2 gives i′ ≤ k₁^{(2)}, a box B̃ and P^♮ on u₁+B̃ with Q(P^♮) ≤ ϱ^{-e₂}N(B̃)^{-1}, 𝒥(ν^♮;X_{i+1},…,X_{k−i′};P^♮) ≥ ϱ^{e₂} and E sup_ζP{u: X_{k−i′+1}⋯X_ku ∈ ζ+B̃} ≥ ϱ^{ω/4}. Let X=X_{i+1}⋯X_{k−i′} and let X′ be an independent copy of X. By the Cauchy–Schwarz inequality in (ζ,u)
+
+ ϱ^{2e₂} ≤ 𝒥(ν^♮;X_{i+1},…,X_{k−i′};P^♮)² ≤ E|∫∫e^{iM⟨ζ,(X−X′)u⟩}dν^♮dP^♮|.
+
+By Lemma 2.3 the integrand is ≤ Cϱ^{-e₂+3.5e₂} if |X−X′|\_{B,B̃} ≥ ϱ^{1−7e₂}; so |X−X′|\_{B,B̃} ≤ ϱ^{1−7e₂} with probability ≥ ½ϱ^{2e₂}, and there is a fixed X_\* such that |X−X_\*|\_{B,B̃} ≤ ϱ^{1−e} with probability ≥ ϱ^e. The product X has k−i−i′ ≥ ℓ+1 factors; we combine superfluous factors into one factor (this is allowed, because (2.1) is preserved, up to a constant, if a factor is multiplied by an independent random conformal matrix of norm in [C₀^{-1},C₀]; the constant is absorbed by the choice of ε₅). Lemma 2.4 gives |X|\_{B,B̃} ≤ ϱ^{1−ε′} with probability ≥ ϱ^{ε′}. Let D={ξ: (X₁⋯X_i)^Tξ ∈ ζ+B}, D′={u: X_{k−i′+1}⋯X_ku ∈ ζ′+B̃}, with ζ a Borel function of (X₁,…,X_i) and ζ′ one of (X_{k−i′+1},…,X_k) such that ν(D),P(D′) are at least half of the suprema. The three events ν(D) ≥ ¼ϱ^{ω/4}, |X|\_{B,B̃} ≤ ϱ^{1−ε′}, P(D′) ≥ ¼ϱ^{ω/4} are independent, and have probabilities ≥ ¼ϱ^{ω/4}, ≥ ϱ^{ω/4}, ≥ ¼ϱ^{ω/4}. If they occur, then for ξ,ξ′ ∈ D, u,u′ ∈ D′ the vectors (X₁⋯X_i)^T(ξ−ξ′) and X_{k−i′+1}⋯X_k(u−u′) lie in 2B and 2B̃, and so |⟨ξ−ξ′,X₁⋯X_k(u−u′)⟩| ≤ 4ϱ^{1−ε′} ≤ ϱ^{1−ε}. ∎
+
+## 3. Constants, paths, bilinear forms, bad windows
+
+**3.1 The constants.** We choose, in this order and depending *only on η*:
+
+- β=η/3, ω₁=10^{-6}β (as in Section 1); κ₁ ∈ (0,1), the exponent of [C, Proposition 3] for d=4 and δ₀=η;
+- A=(5/4)^{25} (so 264<A<265), b₁=10^{-5}, b₀=b₁/A, ω=10^{-5}b₀ω₁;
+- k ∈ N and ε₅,ε₆ ∈ (0,1) from Theorem 2.1 for d=4, κ=κ₁, this ω and ε=¼; c_\*=min(ε₅,ε₆,ω)/8;
+- N₀ ∈ N such that K_S:=N₀/(10⁴k), K:=K_S/(10⁷k) and K/1000 are integers and K ≥ 100/ω.
+
+Let T be large and r=T^{-1/N₀}. We work on two scales. A *scale* is one of the numbers K_\* ∈ {K,K_S}; to a scale belong
+
+ ϱ_\*=r^{K_\*}, 𝗁=ϱ_\*^{10ω}, K₈=K_\*/1000, and the *level* w:
+ *for K_\*=K:* w=w₁:=ϱ_\*^{b₁}, and besides w₀:=ϱ_\*^{b₀}, so w=w₀^A;
+ *for K_\*=K_S:* w=w_S:=w₁^{(5/4)^q}, q the smallest integer with w₁^{(5/4)^q} ≤ ϱ_\*^{b₁}. (Then ϱ_\*^{5b₁/4}<w_S ≤ ϱ_\*^{b₁}.)
+
+In both cases, for large T,
+
+(3.1) w^{ω₁} ≤ 𝗁^{10⁴}, r^{-1000} ≤ 𝗁^{-1}, r^{K₈} ≤ w^{80}, ϱ_\*^{1/20} ≤ w^{4000}, 𝗁^{-20/η} ≤ w^{-10^{-4}}; *for K_\*=K also* w₀^{ω₁} ≤ 𝗁^{10⁴}, w^{1/22} ≤ w₀^{12}.
+
+(w^{ω₁} ≤ ϱ_\*^{b₁ω₁}, w₀^{ω₁}=ϱ_\*^{b₀ω₁} and 𝗁^{10⁴}=ϱ_\*^{b₀ω₁}; 10ωK ≥ 1000; w^{80} ≥ ϱ_\*^{100b₁}=ϱ_\*^{1/1000}; w^{4000} ≥ ϱ_\*^{5000b₁}=ϱ_\*^{1/20}; 𝗁^{-20/η} ≤ w^{-20ω₁/(10⁴η)}; A/22>12.) Constants C (depending on Γ and on the numbers above) satisfy C ≤ 𝗁^{-1} for large T. Further lengths: K₃=100kK, K₄=100K₃, so K_S=1000K₄.
+
+**3.2 Words and paths.** The letters S, the functions ψ_a,w_a, words, and [D3, (4.1)–(4.3)] are as in [D3, 4.2], now for words of length ≤ n:=7N₀. A *path* is a pair (y;𝐞), y ∈ Λ, 𝐞=(e₁,…,e_n) a word, |y−p_{e₁}| ≥ c₂; |𝒬|=r^{nδ}∫#{𝐞: (y;𝐞) ∈ 𝒬}dμ(y) ≤ C for sets of paths. For a scale K_\* and 0 ≤ i ≤ 5N₀ let
+
+ X_i=X_i^\*=p_{e_{i+1}⋯e_{i+K_\*}}, Y_i=Y_i^\*=q_{e_{i−K_\*+1}⋯e_i} (i ≥ K_\*), Y_i=(e₁⋯e_i)^{-1}(y) (i<K_\*).
+
+*The orbit* of the path (y;𝐞) is the sequence of the pairs (y_i,x_i), 0 ≤ i<n,
+
+(3.2) y_i=(e₁⋯e_i)^{-1}(y), x_i=p_{e_{i+1}⋯e_n}; *so* y_{i+1}=e_{i+1}^{-1}(y_i), x_i=e_{i+1}(x_{i+1}).
+
+By [D3, (4.2), (4.4)], for 0 ≤ i<i′<n, i ≤ 5N₀, and large T
+
+(3.3) |y_{i′}−q_{e_{i+1}⋯e_{i′}}|,|x_i−p_{e_{i+1}⋯e_{i′}}| ≤ Cr^{i′−i}, |Y_i−y_i|,|X_i−x_i| ≤ Cϱ_\*,
+ |x_i−y_i|,|y_i−p_{e_{i+1}}|,|x_{i+1}−q_{e_{i+1}}| ≥ c₂/3.
+
+*Ranges.* We say that a function on the set of the paths has the *range* (i,i′], if it depends only on the letters e_j with i<j ≤ i′, and, in the case i<0, on these letters and on y. So X_i^\*,Y_i^\* have the ranges (i,i+K_\*] and (i−K_\*,i].
+
+**Lemma 3.1 (counting).** (a) *Let 0 ≤ i ≤ i′ ≤ 5N₀, let 𝐠 be a word of length i′−i and 𝖠 ⊂ B₀×B₀ a Borel set. The set of the paths with e_{i+1}⋯e_{i′}=𝐠 and (y_i,x_{i′}) ∈ 𝖠 has measure ≤ Cr^{(i′−i)δ}(μ×μ)(𝖠′), where 𝖠′ is the C/T-neighbourhood of 𝖠.* (b) *Fix i, 0 ≤ i ≤ 5N₀, and write a path as a pair (l̂,R̂), l̂=(y;e₁,…,e_i), R̂=(e_{i+1},…,e_n). Let 𝗆₁=r^{iδ}Σ_{e₁,…,e_i}μ(dy), 𝗆₂=r^{(n−i)δ}Σ_{e_{i+1},…,e_n}, where the sums run over left and right parts of paths (words; |y−p_{e₁}| ≥ c₂ if i ≥ 1). Then |·| is the restriction of 𝗆₁⊗𝗆₂ to the pairs that form a path; 𝗆₁(1),𝗆₂(1) ≤ C, 𝗆₁{y_i ∈ A} ≤ Cμ(A), 𝗆₂{x_i ∈ A} ≤ Cμ(A^{(C/T)}).*
+
+*Proof.* This is the proof of [D3, Lemma 14]. By [D3, (1.1)] ∫1[(e₁⋯e_i)^{-1}y ∈ A,|y−p_{e₁}| ≥ c₂]dμ(y)=∫_A1[…]|l′(z)|^δdμ(z), l=e₁⋯e_i, |l′(z)| ≤ Cr^{-i}, |z−q_l| ≤ Cr^i, and for given z there are ≤ C such words l. This gives the claims for 𝗆₁. The number of the words R=(e_{i′+1},…,e_n) with p_R ∈ A is ≤ Cr^{-(n−i′)δ}μ(A^{(C/T)}) by [D3, (4.3)], since r^{n−i′} ≤ T^{-2}. For general 𝖠 use Fubini's theorem. ∎
+
+(The neighbourhoods play no role below: the sets that we use are neighbourhoods of subspaces of a width ≥ ϱ_\*^{1/2}, and we enlarge the constants; for w-free pairs see 5.6 and, in Lemma 5.6, (4.4).)
+
+**3.3 Bilinear forms.** A *window* is a pair (u,v), 0 ≤ u<v ≤ 4N₀, v−u ≥ N₀/2. We write 𝐞=(l,𝐦,R), l=(e₁,…,e_u), 𝐦=(e_{u+1},…,e_v), R=(e_{v+1},…,e_n). A set 𝒬 of paths is *admissible* for (u,v), if it has the form 𝒬={(y;l,𝐦,R): (y,l,𝐦) ∈ 𝒬^-, (𝐦,R) ∈ 𝒬^+}. Then we put, as in [D3, 4.5],
+
+ Y(𝐦)={l^{-1}(y): (y,l,𝐦) ∈ 𝒬^-}, X(𝐦)={x ∈ Λ: |x−p_R| ≤ C₃r^{n−v} *for some R with* (𝐦,R) ∈ 𝒬^+},
+
+(3.4) 𝒮(𝒬;u,v)=sup Σ_𝐦r^{(v−u)δ}|∫∫α_𝐦(y′)β_𝐦(x)e^{2iTλ_𝐦⟨J(y′−p_𝐦),O_𝐦J(x−q_𝐦)⟩}dμ(y′)dμ(x)|,
+
+the supremum over all Borel functions with |α_𝐦| ≤ 1_{Y(𝐦)}, |β_𝐦| ≤ 1_{X(𝐦)}. Here C₃ is the constant C′ of [D3, (4.3)]: for every m ≤ n the balls B(p_R,C₃r^m) of the words R of length m have μ-masses between cr^{mδ} and Cr^{mδ} and bounded overlap. As in [D3, (4.6)]
+
+(3.5) 𝒮(𝒬;u,v) ≤ C|𝒬|.
+
+**Proposition 3.2 (main estimate).** *There is ε\*>0, depending only on η, such that for T ≥ T₀(Γ,η) the set of all paths is the disjoint union of ≤ C sets 𝒬 (C depends only on N₀) with the following property: there is a window (u,v) with v−u ≥ N₀−3K_S, for which 𝒬 is admissible and 𝒮(𝒬;u,v) ≤ T^{-ε\*}.*
+
+The proof is given in Section 6; the sets 𝒬 are the leaves of a decision tree. In Section 7 Theorem A is deduced from Proposition 3.2.
+
+**3.4 Splittings.** Let (u,v) be a window, K′=N₀−(v−u), 𝖬=r^{-K′}, and suppose that K_\* ≤ K′ ≤ 3K_\* for a scale K_\*. So Tr^{v−u}=𝖬 and ϱ_\*^{-1} ≤ 𝖬 ≤ ϱ_\*^{-3}. A *splitting* consists of k intervals 𝖨_h=(j_h−6K′,j_h] with
+
+(3.6) u+6K′ ≤ j₁−6K′, j_h+6K′ ≤ j_{h+1}−6K′ (1 ≤ h<k), j_k+6K′ ≤ v.
+
+Let b_h be the part of 𝐦 with the letters e_j, j ∈ 𝖨_h; so 𝐦=a₀b₁a₁⋯b_ka_k, where the parts b_h have length 6K′ and the *fixed parts* a₀,…,a_k have lengths ≥ 6K′. Let A=(a₀,…,a_k). A path is described by A and by the k+2 *coordinates* (y,l),b₁,…,b_k,R. *A range (i,i′] is called compatible with the splitting, if it meets at most one of the k+2 sets (−∞,u],𝖨₁,…,𝖨_k,(v,∞).* (Then a function with this range depends only on A and on one of the coordinates.) If 𝒬 is defined by prescribing the values of finitely many functions whose ranges are compatible with a splitting, then 𝒬 is admissible for (u,v): each of these functions depends only on (y,l,𝐦) or only on (𝐦,R), and the same is true of the conditions in the definition of a path.
+
+**Proposition 3.3 (bad windows).** *Let 𝒬 be defined by prescribing the values of functions f₁,…,f_ν whose ranges are compatible with a splitting of the window (u,v), and suppose that 𝒮(𝒬;u,v)>𝖬^{-c_\*}. Let T ≥ T₀(Γ,η), where T₀ does not depend on f₁,…,f_ν. Then there are a set 𝖥 of words 𝐦 of length v−u with r^{(v−u)δ}#𝖥 ≥ 𝗁, and for every 𝐦 ∈ 𝖥 sets 𝖣(𝐦) of pairs (y,l) and 𝖣′(𝐦) of words R with*
+
+(3.7) r^{uδ}Σ_l∫1[(y,l) ∈ 𝖣(𝐦)]dμ(y) ≥ 𝗁, r^{(n−v)δ}#𝖣′(𝐦) ≥ 𝗁,
+
+*such that all (y;l,𝐦,R) with 𝐦 ∈ 𝖥, (y,l) ∈ 𝖣(𝐦), R ∈ 𝖣′(𝐦) are paths on which f₁,…,f_ν have the same values as on 𝒬, and such that for (y,l),(ȳ,l̄) ∈ 𝖣(𝐦), R,R̄ ∈ 𝖣′(𝐦)*
+
+(3.8) |⟨J(y_u−p_𝐦)−J(ȳ_u−p_𝐦),O_𝐦(J(x_v−q_𝐦)−J(x̄_v−q_𝐦))⟩| ≤ ϱ_\*^{1/2},
+
+*where y_u=l^{-1}(y), ȳ_u=l̄^{-1}(ȳ), x_v=p_R, x̄_v=p_{R̄}.*
+
+*Proof.* We follow [D3, 6.1–6.4]. *Projections of 𝒬.* For given A let 𝖯_A^-, 𝓑_h(A), 𝖯_A^+ be the sets of the values of the coordinates (y,l), b_h, R of the paths in 𝒬 with this A. *If (y,l) ∈ 𝖯_A^-, b_h ∈ 𝓑_h(A) for all h, and R ∈ 𝖯_A^+, then (y;l,a₀b₁⋯b_ka_k,R) is a path, and f₁,…,f_ν have on it the same values as on 𝒬,* because each of these functions, and each of the conditions |y−p_{e₁}| ≥ c₂, |p_{e_{j+1}}−q_{e_j}| ≥ c₂, depends only on A and on one of the coordinates. (This is the reason for the definition of compatible ranges.) Let Y_A={l^{-1}(y): (y,l) ∈ 𝖯_A^-} and X_A={x ∈ Λ: |x−p_R| ≤ C₃r^{n−v} for some R ∈ 𝖯_A^+}. If Y(𝐦) and X(𝐦) are not empty, then b_h ∈ 𝓑_h(A), Y(𝐦) ⊂ Y_A, X(𝐦) ⊂ X_A.
+
+*Linearisation and Cauchy–Schwarz.* Let 𝓑_h be the set of the words b of length 6K′ with |p_b−q_{a_{h−1}}|,|q_b−p_{a_h}| ≥ c₂/2, τ=𝖬^{-6}=r^{6K′}, P_h(A)=#𝓑_h(A)/#𝓑_h, and let 𝖤_A be the average over ∏𝓑_h(A). By [D3, (6.1)] Σ_Ar^{|A|δ} ≤ C and Σ_𝐦r^{(v−u)δ}G(𝐦) ≤ CΣ_Ar^{|A|δ}∏_hP_h(A)·𝖤_AG for functions G ≥ 0 that vanish unless b_h ∈ 𝓑_h(A) for all h. With
+
+ X_h=O_{a_{h−1}}Z(b_h;q_{a_{h−1}},p_{a_h}) ∈ CO(4), Z(b;y,x)=τ^{-1}λ_b|p_b−y|^{-2}|q_b−x|^{-2}R_{p_b−y}O_bR_{q_b−x}, σ_A=τ^kλ_{a₀}⋯λ_{a_k},
+
+we have C^{-1} ≤ ‖X_h‖ ≤ C and, as all parts have lengths ≥ 6K′,
+
+(3.9) λ_𝐦O_𝐦=σ_A(X₁⋯X_kO_{a_k}+O(τ)), |p_𝐦−p_{a₀}|,|q_𝐦−q_{a_k}| ≤ Cτ, t_A:=2Tσ_A/𝖬 ∈ [C^{-1},C].
+
+Let ξ=J(y′−p_{a₀}) for y′ ∈ Y_A, 𝗎=t_AO_{a_k}J(x−q_{a_k}) for x ∈ X_A, let P_A,ν_A be the laws of ξ and 𝗎 under the normalised restrictions of μ to Y_A and X_A, and P_A⁰=P_A∗P̌_A, ν_A⁰=ν_A∗ν̌_A. The Cauchy–Schwarz inequality gives, as in [D3, (6.4), (6.5)],
+
+(3.10) 𝒮(𝒬;u,v) ≤ C𝖬τ+CΣ_Ar^{|A|δ}∏_hP_h(A)μ(Y_A)μ(X_A)𝒥_A^{1/4}, 𝒥_A=𝒥(P_A⁰;X₁,…,X_k;ν_A⁰),
+
+where the b_h are independent and uniformly distributed on the sets 𝓑_h(A), and 𝒥 is formed with 𝖬 in the place of M.
+
+*Use of Theorem 2.1.* Let 𝒜 be the set of the A with 𝒥_A ≥ 𝖬^{-ε₆}, P_h(A) ≥ 𝖬^{-ε₅/2} for all h, and μ(Y_A),μ(X_A) ≥ 𝖬^{-ω}. The other A contribute at most C(𝖬^{-ε₆/4}+𝖬^{-ε₅/2}+𝖬^{-ω}) to (3.10). So 𝒮(𝒬;u,v)>𝖬^{-c_\*} implies Σ_{A ∈ 𝒜}r^{|A|δ}∏_hP_h(A) ≥ 𝖬^{-ω}. Let A ∈ 𝒜. By [C, Proposition 3] with c₁=c₂/2, δ₀=η, the number of the b ∈ 𝓑_h with |‖X_h‖−t| ≤ ρ is ≤ Cρ^{κ₁}#𝓑_h for 𝖬^{-1}=τ^{1/6} ≤ ρ ≤ 1. (That proposition counts elements of Γ, and here we count words; by [D3, (4.3)] every γ ∈ Γ is the product of ≤ C weak words of a given length.) So P(|‖X_h‖−t| ≤ ρ) ≤ CP_h(A)^{-1}ρ^{κ₁} ≤ 𝖬^{ε₅}ρ^{κ₁}, that is (2.1). By Theorem 2.1, with probability ≥ 𝖬^{-ω} there are D,D′ ⊂ R⁴ with P_A⁰(D),ν_A⁰(D′) ≥ 𝖬^{-ω} and
+
+(3.11) |⟨ζ−ζ′,X₁⋯X_k(z−z′)⟩| ≤ 𝖬^{-3/4} for ζ,ζ′ ∈ D and z,z′ ∈ D′.
+
+As P_A⁰ is the law of ξ−ξ′ with independent ξ,ξ′ ∼ P_A, there is ξ′ with P_A(ξ′+D) ≥ 𝖬^{-ω}; differences of elements of ξ′+D are differences of elements of D. So we may replace D by the set D₁={y′ ∈ Y_A: ξ(y′) ∈ ξ′+D}, μ(D₁) ≥ 𝖬^{-2ω}, and D′ by a set D₁′ ⊂ X_A with μ(D₁′) ≥ 𝖬^{-2ω}. Let 𝖥 be the set of all 𝐦=a₀b₁⋯b_ka_k with A ∈ 𝒜 and (b_h) in this event; for 𝐦 ∈ 𝖥 we fix D₁,D₁′ and put
+
+ 𝖣(𝐦)={(y,l) ∈ 𝖯_A^-: l^{-1}(y) ∈ D₁}, 𝖣′(𝐦)={R ∈ 𝖯_A^+: |x−p_R| ≤ C₃r^{n−v} for some x ∈ D₁′}.
+
+As #𝓑_h ≥ cτ^{-δ}, r^{(v−u)δ}#𝖥 ≥ cΣ_{A ∈ 𝒜}r^{|A|δ}∏_hP_h(A)𝖬^{-ω} ≥ c𝖬^{-2ω}. For y′ ∈ D₁ there is (y,l) ∈ 𝖯_A^- with y=l(y′), and |l′(y′)| ≥ cr^{-u}, so r^{uδ}Σ_l∫1_{𝖣(𝐦)}dμ(y) ≥ cμ(D₁). The balls B(p_R,C₃r^{n−v}) with R ∈ 𝖣′(𝐦) cover D₁′ and have masses ≤ Cr^{(n−v)δ}. As 𝖬^{-3ω} ≥ ϱ_\*^{9ω} ≥ C𝗁, (3.7) follows. Finally (3.8) follows from (3.11) and (3.9), since σ_A^{-1}λ_𝐦 ∈ [C^{-1},C], 𝖬^{-3/4}+τ ≤ 2ϱ_\*^{3/4} and r^{n−v} ≤ T^{-2}. ∎
+
+*Remark.* The sets 𝖣(𝐦),𝖣′(𝐦) depend on the word 𝐦 in an unknown way. The only information is the size of the sets and (3.8). In the words 𝐦 ∈ 𝖥 the blocks b_h need not come from the same path of 𝒬; but all functions with compatible ranges have the right values.
+
+## 4. Directions along the orbit of a path
+
+In this section K_\* is a scale, w one of its levels (w ∈ {w₀,w₁} for K_\*=K, w=w_S for K_\*=K_S), and 𝗁=ϱ_\*^{10ω}. So w^{ω₁} ≤ 𝗁^{10⁴} by (3.1). All sets of paths that occur are Borel sets for fixed words.
+
+**4.1 Planes along the orbit.** Let (y;𝐞) be a path with the orbit (y_i,x_i). A family U=(U_i), U_i ∈ Gr(j,4), with
+
+(4.1) U_i=𝗈(e_{i+1},y_{i+1})U_{i+1} for all i
+
+is called a *j-plane along the orbit* (a *line* for j=1). It is determined by one of its *values* U_i. We call U_i the value at y_i and U_i^x:=R_{x_i−y_i}U_i the value at x_i. By (1.2)
+
+(4.2) U_i^x=𝗈(e_{i+1},x_{i+1})U^x_{i+1}, ẽ_{i+1}𝕊(y_{i+1},x_{i+1};U_{i+1})=𝕊(y_i,x_i;U_i).
+
+*As all these maps are orthogonal, distances of planes along the same orbit, and the relations "U ⊂ U′ up to ϵ", "U ⊥ U′ up to ϵ", do not depend on the time i.* If y_i,x_i ∈ Σ^{[ϵ]}, Σ ∈ Gr(j+2,6), let dir_i(Σ) be the plane along the orbit with the value dir(Σ,y_i) at y_i; it is defined up to an error Cϵ. For i<i′ and 𝐠=e_{i+1}⋯e_{i′}
+
+(4.3) d(U_i^x,O_𝐠U_{i′}) ≤ Cr^{i′−i}.
+
+Indeed U_i^x=𝗈(𝐠,x_{i′})U_{i′}^x=O_𝐠R_{x_{i′}−q_𝐠}R_{x_{i′}−y_{i′}}U_{i′}, and |y_{i′}−q_𝐠| ≤ Cr^{i′−i} by (3.3). *So O_𝐠 is the transport from the value at the left end y_{i′} to the value at the right end x_i, and it depends only on the letters between these times.*
+
+**4.2 Free times and pure times.** Let 𝓞 be a set of paths. A time i ∈ [0,5N₀] is called *w-free on 𝓞*, if for no path in 𝓞 there is L ∈ H_w with Y_i^\*,X_i^\* ∈ L^{[w]}, and *w-pure on 𝓞*, if there is such an L for every path in 𝓞. By (3.3) and as ϱ_\* ≤ w³:
+
+(4.4) *if i is w-free on 𝓞, then all pairs (y,x) with |y−y_i|,|x−x_i| ≤ w² are w-free pairs; if i is w-pure on 𝓞, then y_i,x_i ∈ L^{[2w]} for some L ∈ H_w.*
+
+**Lemma 4.1 (the direction of a gap).** *For all paths outside a set of measure ≤ w^{β/20} the following holds for all i, 0 ≤ i ≤ 5N₀ (in the second claim of (a): i+1 ≤ 5N₀).* (a) *If y_i,x_i ∈ L^{[2w]}∩L′^{[2w]}, L,L′ ∈ H_w, then dir_i(L) and dir_i(L′) have distance ≤ Cw^{2/5}. The same holds for L,L′ ∈ H_w with y_i,x_i ∈ L^{[2w]} and y_{i+1},x_{i+1} ∈ L′^{[2w]}, and the lines dir_i(L),dir_{i+1}(L′) along the orbit.* (b) *If K_\*=K and y_i,x_i ∈ L^{[2w₀]}∩L′^{[2w₁]}, L ∈ H_{w₀}, L′ ∈ H_{w₁}, then dir_i(L) and dir_i(L′) have distance ≤ Cw₀^{2/5}.* (In (b) the exceptional set has measure ≤ w₀^{β/20}.)
+
+*Proof.* We exclude the paths with y_i ∈ 𝖤_{w,w}, or y_i ∈ 𝖤_{w₀,w₁} (note w₁=w₀^A ≥ w₀^{1000}), or y_i ∈ 𝖤_e, e=e_{i+1}, for some i. By Lemmas 1.3 and 3.1 their measure is ≤ C(w^{β/10}+w₀^{β/10}) and ≤ Σ_{e ∈ S}Cr^δw^{β/10} ≤ Cw^{β/10}. (Lemma 1.3(c) applies: by (3.1) r^{-1000} ≤ 𝗁^{-1} ≤ w^{-ω₁/10⁴}, so r^{-2} ≤ w^{-1/100}.) If y_{i+1},x_{i+1} ∈ L′^{[2w]}, then y_i,x_i ∈ (ẽL′)^{[Cr^{-2}w]} by [D3, (1.6)], and Cr^{-2}w ≤ w^{2/3}. So d(L,L′), or d(L,ẽL′), is ≤ w^{2/5}. Use Lemma 1.1(a),(b) and (4.2). ∎
+
+*For a path outside the exceptional set of Lemma 4.1 and a time i that is w-pure on 𝓞 let 𝗍_i=𝗍_i^w be the line along the orbit defined by dir_i(L), L ∈ H_w, y_i,x_i ∈ L^{[2w]}.* On an interval of w-pure times all these lines agree up to Cw^{2/5}, since N₀ is fixed; so up to w^{1/3}. *Moreover the value of 𝗍_i at y_i is, up to Cw^{2/5}, a function of y_i alone (for a fixed measurable choice of L ∈ H_w with y_i ∈ L^{[2w]}), and its value at x_i a function of x_i alone.* (For y_i ∉ 𝖤_{w,w} all L ∈ H_w with y_i ∈ L^{[2w]} are within w^{2/5} of each other. For x_i we exclude in the same way the paths with x_i ∈ 𝖤_{w,w}.) The line 𝗍_i is not defined for the paths in the exceptional set of Lemma 4.1. *In all statements on lines 𝗍_i below these paths, a set of measure ≤ w^{β/21}, are excluded in addition to the exceptional sets that are mentioned.*
+
+**4.3 At a free time the direction of the next gap spreads.** Let i ∈ [0,5N₀). As in Lemma 3.1(b) we write paths as pairs (l̂,R̂), where l̂=(y;e₁,…,e_i), R̂=(e_{i+1},…,e_n). It is often necessary to add parameters. Let 𝖭₁,𝖭₂ be measure spaces with total masses ≤ C; *left data* are pairs (l̂,ν), ν ∈ 𝖭₁, *right data* are pairs (R̂,ν′), ν′ ∈ 𝖭₂. The measure of a set of quadruples (l̂,ν,R̂,ν′) is that of 𝗆₁⊗𝖭₁⊗𝗆₂⊗𝖭₂.
+
+**Lemma 4.2.** *Let 𝓔 be a measurable set of quadruples (l̂,ν,R̂,ν′), (l̂,R̂) a path, and let n(l̂,ν), t(R̂,ν′) be lines in R⁴ (measurable functions). Suppose that for all elements of 𝓔*
+
+(4.5) *(y_i,x_i) is a w-free pair,* d(R_{x_i−y_i}n(l̂,ν),t(R̂,ν′)) ≤ w⁶,
+
+*and that one of the following conditions holds.*
+ (R) *For all elements of 𝓔 there is L ∈ H_w with y_{i+1},x_{i+1} ∈ L^{[2w]}, and the value of dir_{i+1}(L) at x_i has distance ≤ 1/10 from t(R̂,ν′).*
+ (L) *i ≥ 1, and for all elements of 𝓔 there is L ∈ H_w with y_{i−1},x_{i−1} ∈ L^{[2w]}, and the value of dir_{i−1}(L) at y_i has distance ≤ 1/10 from n(l̂,ν).*
+
+*Then 𝓔 has measure ≤ w^{2ω₁/5}.*
+
+So, if the time i is free and the time i+1 is pure, the line of the gap that begins at i, seen from y_i (this is the line R_{x_i−y_i}t), is not a function of the left data, not even after the restriction to a set of measure w^{2ω₁/5}, and not even up to a finite number of possibilities: *if n and t depend in addition on indices from finite sets, and there are ≤ 𝗁^{-2500} pairs of indices, we apply the lemma for every pair of indices. As w^{ω₁} ≤ 𝗁^{10⁴}, the set of the (l̂,ν,R̂,ν′), for which* (4.5) *and* (R) *(or* (L)*) hold for some pair of indices, has measure ≤ w^{ω₁/7}.*
+
+*Proof.* We treat (R); (L) is obtained by the exchange of left and right. Let (l̂,ν),(l̂′,ν̄) be two left data, y,y′ the points y_i for l̂,l̂′, n,n′ the two lines, and suppose first |y−y′| ≥ w. Let (R̂,ν′) be such that (l̂,ν,R̂,ν′),(l̂′,ν̄,R̂,ν′) ∈ 𝓔, and x=x_i. Then d(R_{x−y}n,R_{x−y′}n′) ≤ 2w⁶. We apply Lemma 1.2 with l=1, ς=w, so ϵ₁ ≤ Cw².
+*(i), (ii):* x ∈ G^{[Cw²]} for one of five circles G with 𝐯(y) ∈ G, which depend only on the two left data. As (y,x) is w-free, μ(G^{[w/2]})<w^{ω₁} by (1.7).
+*(iii):* x ∈ B^{[Cw²]}, B=F(y,n^⊥)+R𝐯(y′) ∈ Gr(5,6), and d(B,𝕊(y,x;n^⊥)) ≤ Cw². So dir(B,x)=(R_{x−y}n)^⊥=t^⊥ up to Cw². Let e=e_{i+1}, let L be as in (R), and L₀ ∈ 𝓛_w with d(L,L₀) ≤ w^{3/4}. Then x,y ∈ (ẽL₀)^{[w^{7/10}]}, and dir(ẽL₀,x) is a line with distance ≤ 1/9 from t, so it is not contained in dir(B,x) up to ½. By Lemma 1.1(c) x ∈ S₁^{[Cw^{7/10}]}, where dim S₁=2 and S₁ depends only on the two left data, on e and on L₀.
+
+By Lemma 3.1(b), (1.1), #S ≤ Cr^{-4} and #𝓛_w ≤ 2w^{-ω₁}, the (𝗆₂⊗𝖭₂)-measure of the set of these (R̂,ν′) is
+
+ ≤ C(w^{ω₁}+r^{-4}w^{-ω₁}w^{7β/10}) ≤ Cw^{ω₁}.
+
+For given (l̂,ν) the left data (l̂′,ν̄) with |y−y′|<w have measure ≤ Cw^η. By the Cauchy–Schwarz inequality |𝓔|² is at most
+
+ (𝗆₂⊗𝖭₂)(1)∫∫(𝗆₂⊗𝖭₂){(R̂,ν′): (l̂,ν,R̂,ν′),(l̂′,ν̄,R̂,ν′) ∈ 𝓔} ≤ C(w^{ω₁}+w^η) ≤ w^{4ω₁/5}. ∎
+
+**4.4 Transversality.**
+
+**Lemma 4.3.** *Let i,j ∈ [0,5N₀], |i−j| ≤ 4K₈, and let ϵ>0 with r^{-3|i−j|}ϵ ≤ w. For every left datum l̂=(y;e₁,…,e_i), in the case j ≥ i, or for every right datum R̂=(e_{i+1},…,e_n), in the case j ≤ i, let a set 𝓑 ⊂ Gr(4,6) with ≤ 𝗁^{-2500} elements be given. The set of all paths, for which there are L ∈ H_w with y_j,x_j ∈ L^{[2w]} and B ∈ 𝓑 with y_i,x_i ∈ B^{[ϵ]} such that the line dir_j(L) is not contained in the plane dir_i(B) up to w^{1/4}, has measure ≤ w^{β/5}.*
+
+*Proof.* Let j ≥ i; the other case is symmetric. We fix l̂, B ∈ 𝓑(l̂), the word 𝐠=e_{i+1}⋯e_j and L₀ ∈ 𝓛_w with d(L,L₀) ≤ w^{3/4}. As ‖𝐠̃‖‖𝐠̃^{-1}‖ ≤ Cr^{-2(j−i)}, y_j,x_j ∈ B₁^{[Cw]} for B₁=𝐠̃^{-1}B, and dir_j(B₁)=dir_i(B) up to Cw, by (4.2). So dir(L₀,y_j) is not contained in dir(B₁,y_j) up to ½w^{1/4}, and Lemma 1.1(c) gives x_j ∈ S₁^{[Cw^{1/2}]}, where the two-dimensional space S₁ depends only on L₀,B,𝐠. By Lemma 3.1, applied with fixed l̂, the measure is
+
+ ≤ C𝗁^{-2500}·2w^{-ω₁}Σ_𝐠r^{(j−i)δ}w^{β/2} ≤ C𝗁^{-2500}w^{-ω₁+β/2} ≤ w^{β/5}. ∎
+
+(For i=j the word 𝐠 is empty.) We use Lemma 4.3 for fixed sets 𝓑, for example 𝓑=𝒮_w°, with ϵ=w^{7/2} and |i−j| ≤ 1, and for sets of spheres through X_i^\* or Y_i^\*, with ϵ=ϱ_\*^{1/23} and |i−j| ≤ 4K₈; then r^{-3|i−j|}ϵ ≤ ϱ_\*^{-12/1000+1/23} ≤ ϱ_\*^{1/40} ≤ w by (3.1).
+
+## 5. Windows that are not good
+
+**5.1 Failing paths.** In this section K_\* is a scale, w=w₁ if K_\*=K, and w=w_S if K_\*=K_S. Let (u,v) be a window with K_\* ≤ K′ ≤ 3K_\* and with a splitting, and let 𝒬 be a set of paths that is defined by prescribing the values of finitely many functions with ranges compatible with the splitting. *We suppose that each of the times u and v is either w-free on 𝒬 or w-pure on 𝒬, and that this is contained in the definition of 𝒬* (the ranges (u−K_\*,u+K_\*] and (v−K_\*,v+K_\*] are compatible with every splitting). *We call (u,v) good for 𝒬, if* 𝒮(𝒬;u,v) ≤ 𝖬^{-c_\*}.
+
+*From now on let (u,v) be not good for 𝒬.* We fix the sets 𝖥,𝖣(𝐦),𝖣′(𝐦) of Proposition 3.3. A *failing path* is a path (y;l,𝐦,R) with 𝐦 ∈ 𝖥, (y,l) ∈ 𝖣(𝐦), R ∈ 𝖣′(𝐦). *All functions which define 𝒬 have on the failing paths the same values as on 𝒬.* Let
+
+ m^-(E)=r^{uδ}Σ_l∫1_E(y,l)dμ(y), m⁰(E)=r^{(v−u)δ}#E, m^+(E)=r^{(n−v)δ}#E
+
+for sets of pairs (y,l), of words 𝐦 and of words R. So the measure of sets of paths is m^-⊗m⁰⊗m^+, all three measures have masses ≤ C, m⁰(𝖥),m^-(𝖣(𝐦)),m^+(𝖣′(𝐦)) ≥ 𝗁, and by Lemma 3.1
+
+(5.1) m^-{(y,l): y_u ∈ A} ≤ Cμ(A), m^+{R: x_v ∈ A} ≤ Cμ(A^{(C/T)}).
+
+For (y,l),(ȳ,l̄) ∈ 𝖣(𝐦) and R,R̄ ∈ 𝖣′(𝐦) we call
+
+ a=a(y,ȳ)=J(y_u−p_𝐦)−J(ȳ_u−p_𝐦), b=b(R,R̄)=J(x_v−q_𝐦)−J(x̄_v−q_𝐦)
+
+(y_u=l^{-1}y, ȳ_u=l̄^{-1}ȳ, x_v=p_R, x̄_v=p_{R̄}) *chords*; the chords are *long*, if |y_u−ȳ_u| ≥ 𝗁^{2/η}, |x_v−x̄_v| ≥ 𝗁^{2/η}. As |y_u−p_𝐦|,|ȳ_u−p_𝐦| ≥ c₂/4 by (3.3), we have |a| ≍ |y_u−ȳ_u|, and in the same way |b| ≍ |x_v−x̄_v|. By (5.1) and (1.1) for given (y,l) the set of the (ȳ,l̄) for which the chord is not long has m^--measure ≤ C𝗁² ≤ ½m^-(𝖣(𝐦)). By (3.8)
+
+(5.2) |⟨a,O_𝐦b⟩| ≤ ϱ_\*^{1/2} *for all chords.*
+
+We regard Ra as the value at x_u, and Rb as the value at y_v, of lines along the orbit of (y;l,𝐦,R). By (4.3) and (5.2) *these two lines along the orbit are orthogonal up to ϱ_\*^{1/3}, if both chords are long.*
+
+**5.2 The two ends.**
+
+**Lemma 5.1.** (a) *Let u be w-free, 𝐦 ∈ 𝖥, and let ℓ ⊂ R⁴ be an affine line. Then m^-{(y,l) ∈ 𝖣(𝐦): dist(J(y_u−p_𝐦),ℓ) ≤ w^{6/5}} ≤ Cw^{ω₁}. If v is w-free, then m^+{R ∈ 𝖣′(𝐦): dist(J(x_v−q_𝐦),ℓ) ≤ w^{6/5}} ≤ Cw^{ω₁}.*
+ (b) *Let u be w-pure. For all 𝐦 ∈ 𝖥 outside a set of m⁰-measure ≤ w^{β/50} there is L^-=L^-(𝐦) ∈ H_w such that for all failing paths with this 𝐦, outside a set of measure ≤ w^{β/50}, the value of 𝗍_u at x_u has distance ≤ Cw^{2/5} from dir(L^-,p_𝐦), and such that Ra has distance ≤ w^{1/4} from dir(L^-,p_𝐦) for all long chords a of 𝖣(𝐦). If v is w-pure, the same holds with L^+(𝐦) ∈ H_w, 𝗍_v, the values at y_v, dir(L^+,q_𝐦), and the long chords b of 𝖣′(𝐦).*
+
+*Proof.* (a) Let ℓ=z₀+Rh, p=p_𝐦, z=J(y_u−p) and dist(z,ℓ) ≤ w^{6/5}. Since |z|²𝐯(y_u)=|z|²𝐯(p)+D_pz+𝐨 by [D3, (1.6)(iii)], y_u ∈ L^{[Cw^{6/5}]} ⊂ L^{[w/2]} for L ⊃ span(𝐯(p),D_pz₀+𝐨,D_ph), dim L=3, and p ∈ L^{[w/2]}. By (3.3) |x_u−p| ≤ Cr^{v−u}, so (y_u,p) is a w-free pair by (4.4), and μ(L^{[w/2]})<w^{ω₁} by (1.7). Use (5.1). The second claim is proved in the same way with the pairs (q_𝐦,x_v). (b) By Lemma 3.1 the paths with x_u ∈ 𝖤_{w,w}, or with an orbit in the exceptional set of Lemma 4.1, have measure ≤ w^{β/21}. So for all 𝐦 ∈ 𝖥 outside a set of measure ≤ w^{β/50} the failing paths with this 𝐦 that are exceptional have measure ≤ w^{β/50}, and there is a failing path with this 𝐦 which is not exceptional. For it let L^- ∈ H_w, Y_u^\*,X_u^\* ∈ L^{-[w]}. As v−u ≥ K_\*, the point X_u^\* depends only on 𝐦. For every failing path with this 𝐦 there is L ∈ H_w with Y_u^\*,X_u^\* ∈ L^{[w]}, so x_u ∈ L^{[2w]}∩L^{-[2w]}, where x_u ∉ 𝖤_{w,w} is the point of the chosen path, and d(L,L^-) ≤ w^{2/5}. So y_u,p_𝐦 ∈ L^{-[Cw^{2/5}]} for all (y,l) ∈ 𝖣(𝐦). The claim for 𝗍_u follows from Lemma 1.1(a),(b). Let a=z−z̄ be a long chord, z=J(y_u−p), z̄=J(ȳ_u−p), and U=dir(L^-,p). By [D3, (1.6)(iii)] D_pz=|z|²(𝐯(y_u)−𝐯(p))−𝐨, and the same holds for z̄,ȳ_u; so D_pa=|z|²(𝐯(y_u)−𝐯(p))−|z̄|²(𝐯(ȳ_u)−𝐯(p)) has distance ≤ Cw^{2/5} from L^-, hence from 𝕊(p,y_u;U), and |P_{U^⊥}a| ≤ Cw^{2/5} by (1.3). As |a| ≥ c𝗁^{2/η} ≥ w^{1/100} by (3.1), the claim follows. ∎
+
+**Lemma 5.2 (two pure ends).** *Let u and v be w-pure. For all failing paths outside a set of measure ≤ w^{β/60} the lines 𝗍_u and 𝗍_v along the orbit are orthogonal up to w^{1/5}.*
+
+*Proof.* Lemma 5.1(b), and (5.2) for long chords, which exist. ∎
+
+**Lemma 5.3 (two free ends).** *Let u and v be w-free. For every 𝐦 ∈ 𝖥 there are V(𝐦),W(𝐦) ∈ Gr(2,4) with d(V(𝐦)^⊥,O_𝐦W(𝐦)) ≤ ϱ_\*^{1/4}, and S^-(𝐦),S^+(𝐦) ∈ Gr(4,6) with 𝐯(p_𝐦) ∈ S^-(𝐦), 𝐯(q_𝐦) ∈ S^+(𝐦), dir(S^-(𝐦),p_𝐦)=V(𝐦), dir(S^+(𝐦),q_𝐦)=W(𝐦), such that*
+
+(5.3) y_u ∈ S^-(𝐦)^{[ϱ_\*^{1/4}]} *for* (y,l) ∈ 𝖣(𝐦), x_v ∈ S^+(𝐦)^{[ϱ_\*^{1/4}]} *for* R ∈ 𝖣′(𝐦).
+
+*Proof.* By Lemma 5.1(a) and w^{ω₁} ≤ 𝗁^{10⁴} there are chords a₁=a(y₁,y₃), a₂=a(y₂,y₃) of 𝖣(𝐦) such that a₁ is long and dist(a₂,Ra₁) ≥ w^{6/5}, and chords b₁,b₂ of 𝖣′(𝐦) with the same properties. Let V=span(a₁,a₂), W=span(b₁,b₂). By (5.2) and (3.1) ‖P_VP_{O_𝐦W}‖ ≤ Cϱ_\*^{1/2}w^{-4} ≤ ϱ_\*^{1/3}. As dim V+dim W=4, d(V^⊥,O_𝐦W) ≤ Cϱ_\*^{1/3}. Every chord a=a(y,y₃) satisfies |⟨a,O_𝐦b_j⟩| ≤ ϱ_\*^{1/2}, so |P_{O_𝐦W}a| ≤ ϱ_\*^{1/3} and dist(a,V) ≤ Cϱ_\*^{1/3}. So J(y_u−p_𝐦) has distance ≤ Cϱ_\*^{1/3} from J(y_{3,u}−p_𝐦)+V, and by [D3, (1.6)(iii)] y_u ∈ S^{-[ϱ_\*^{1/4}]} for S^-=F(p_𝐦,V)+R𝐯(y_{3,u})=𝕊(p_𝐦,y_{3,u};V). The proof for 𝖣′(𝐦) is the same. ∎
+
+**5.3 One free end and one pure end.** If u is free and v is pure, (5.2) says first only that 𝖣(𝐦) lies in a 3-sphere orthogonal to one direction. The following lemma shows that a large part of 𝖣(𝐦) lies in a 2-sphere. The reason is Lemma 4.2: seen from the last free time c before v, the chords of 𝖣′(𝐦) spread, and the sets 𝖣(𝐦) have to be orthogonal to many of them.
+
+**Lemma 5.4.** *Let u be w-free and v w-pure on 𝒬, and let c ∈ (u,v), c−u ≥ K_\*/4, v−c ≥ K_\*/4. Suppose that on 𝒬 the time c is w-free and the times c+1,…,v are w-pure, and that this is contained in the definition of 𝒬. For every y\* ∈ B₀ there is a set 𝓟°(y\*) ⊂ Gr(2,4) with ≤ 𝗁^{-16} elements, which depends only on y\* (and on Γ,T,K_\*,c,v), with the following property. There is 𝖥₁ ⊂ 𝖥, m⁰(𝖥₁) ≥ 𝗁/2, and for 𝐦 ∈ 𝖥₁ there are 𝖣₁(𝐦) ⊂ 𝖣(𝐦) with m^-(𝖣₁(𝐦)) ≥ 𝗁^{18}, V(𝐦) ∈ Gr(2,4), and S^-(𝐦) ∈ Gr(4,6) with 𝐯(p_𝐦) ∈ S^-(𝐦), dir(S^-(𝐦),p_𝐦)=V(𝐦), such that*
+ (a) y_u ∈ S^-(𝐦)^{[ϱ_\*^{1/10}]} *for all* (y,l) ∈ 𝖣₁(𝐦);
+ (b) O_𝐦Rb ⊂ V(𝐦)^⊥ *up to ϱ_\*^{1/10} for all long chords b of* 𝖣′(𝐦);
+ (c) *for every failing path with this 𝐦 the plane along the orbit with the value V(𝐦)^⊥ at x_u has at y_c a distance ≤ w^{30} from an element of 𝓟°(Y_c^{\*\*}), Y_c^{\*\*}=q_{e_{c−K₈+1}⋯e_c}.*
+
+*Proof.* We write 𝐦=𝐥𝐤, 𝐥=(e_{u+1},…,e_c), 𝐤=(e_{c+1},…,e_v). Let 𝖱 be the set of all triples ℛ=(𝐤,R,R̄) of words with the lengths v−c,n−v,n−v such that 𝐤R,𝐤R̄ are words and |p_R−p_{R̄}| ≥ 𝗁^{2/η}, with the measure m=r^{(v−c)δ+2(n−v)δ}#, m(𝖱) ≤ C. For ℛ ∈ 𝖱 and y\* ∈ B₀ let
+
+ x_c(ℛ)=p_{𝐤R}, t(ℛ)=O_𝐤R(J(p_R−q_𝐤)−J(p_{R̄}−q_𝐤)), n(y\*,ℛ)=R_{x_c(ℛ)−y\*}t(ℛ) *if* |x_c(ℛ)−y\*| ≥ c₂/6;
+
+these are lines (R before a bracket is the set of the real numbers). For given 𝐥 and λ=((y,l),(ȳ,l̄)) let a_λ=J(y_u−p_𝐥)−J(ȳ_u−p_𝐥). The points p_𝐥,q_𝐤 are close to p_𝐦,q_𝐦: the distances are ≤ Cr^{c−u} and ≤ Cr^{v−c}, so ≤ Cϱ_\*^{1/4}.
+
+*Step 1. If (y,l),(ȳ,l̄) ∈ 𝖣(𝐦), R,R̄ ∈ 𝖣′(𝐦), 𝐦=𝐥𝐤 ∈ 𝖥, and ℛ=(𝐤,R,R̄) ∈ 𝖱, then*
+
+(5.4) |P_{n(q_𝐥,ℛ)}O_𝐥^{-1}a_λ| ≤ ϱ_\*^{1/5}.
+
+Let b be the chord of R,R̄. The line along the orbit of (y;l,𝐦,R) with the value Rb at y_v has at x_c the value O_𝐤Rb up to Cr^{v−c} by (4.3), so t(ℛ) up to Cϱ_\*^{1/4}𝗁^{-2/η}; at y_c it has the value n(q_𝐥,ℛ) up to the same error, since |y_c−q_𝐥| ≤ Cr^{c−u}; and at x_u it has the value O_𝐥n(q_𝐥,ℛ) up to the same error. On the other hand this value is O_𝐦Rb up to Cr^{v−u}. So (5.4) follows from (5.2) and |a_λ−a(y,ȳ)| ≤ Cϱ_\*^{1/4}.
+
+*Step 2. The lines n(q_𝐥,ℛ) spread.* Let 𝓧 be the set of all (y;l,𝐥𝐤,R;R̄) with 𝐦=𝐥𝐤 ∈ 𝖥, (y,l) ∈ 𝖣(𝐦), R,R̄ ∈ 𝖣′(𝐦), ℛ=(𝐤,R,R̄) ∈ 𝖱, for which
+
+ m{ℛ′ ∈ 𝖱: |x_c(ℛ′)−q_𝐥| ≥ c₂/6, d(n(q_𝐥,ℛ′),n(q_𝐥,ℛ)) ≤ w⁶/6} ≥ 𝗁^{40}.
+
+*We claim that* (m^-⊗m⁰⊗m^+⊗m^+)(𝓧) ≤ 2w^{ω₁/7}. For given 𝐥 let (ℓ_ν)\_ν be a maximal set of lines with mutual distances >w⁶/3 and m{ℛ′: |x_c(ℛ′)−q_𝐥| ≥ c₂/6, d(n(q_𝐥,ℛ′),ℓ_ν) ≤ w⁶/6} ≥ 𝗁^{40}. There are ≤ C𝗁^{-40} of them, and for the elements of 𝓧 n(q_𝐥,ℛ) has distance ≤ w⁶/3 from one of them, ℓ_ν. We apply Lemma 4.2 at the time i=c with the left data (l̂,ν), l̂=(y;l,𝐥), n(l̂,ν)=ℓ_ν, and the right data ((𝐤,R),R̄), t=t(ℛ). As |y_c−q_𝐥| ≤ Cϱ_\*^{1/4}, d(R_{x_c−y_c}ℓ_ν,t(ℛ)) ≤ w⁶. The pair (y_c,x_c) is w-free by (4.4). By Lemma 5.1(b) and Lemma 4.1 for all elements of 𝓧 outside a set of measure ≤ w^{β/60} the line Rb has distance ≤ 2w^{1/4} from the value of 𝗍_v at y_v, and 𝗍_v is within w^{1/3} of 𝗍_{c+1}; so the value of 𝗍_{c+1} at x_c has distance ≤ 1/10 from t(ℛ), and (R) holds. Now the claim follows from Lemma 4.2, applied for every ν.
+
+*Step 3. Finite sets of planes.* For j=1,2 let (ς₁,κ₁′,κ₁″)=(w⁶/6,c₂/4,c₂/6), (ς₂,κ₂′,κ₂″)=(w⁶/8,c₂/5,c₂/5), and let 𝖱_j(y\*) be the set of all ℛ ∈ 𝖱 with |x_c(ℛ)−y\*| ≥ κ_j′ and
+
+ m{ℛ′ ∈ 𝖱: |x_c(ℛ′)−y\*| ≥ κ_j″, d(n(y\*,ℛ′),n(y\*,ℛ)) ≤ ς_j}<𝗁^{40}.
+
+For 0<ϵ ≤ w^{60} let 𝓟_{j,ϵ}(y\*) be the set of all P ∈ Gr(2,4) with m{ℛ ∈ 𝖱_j(y\*): n(y\*,ℛ) ⊂ P up to ϵ} ≥ 𝗁^{15}. *A subset of 𝓟_{j,ϵ}(y\*) with mutual distances ≥ ϵ^{2/3} has ≤ 𝗁^{-16} elements.* For let P,P′ ∈ Gr(2,4), d(P,P′) ≥ ϵ^{2/3}. There is a unit vector f ∈ P with |P_{P′^⊥}f| ≥ ϵ^{2/3} that is a singular vector of P_{P′^⊥}|\_P; so a unit vector which has distance ≤ ϵ from P and from P′ has a component ≤ Cϵ^{1/3} in the direction of f, and the lines contained in P and in P′ up to ϵ have mutual distances ≤ Cϵ^{1/3} ≤ Cw^{20}<ς_j. So the ℛ ∈ 𝖱_j(y\*) with n(y\*,ℛ) ⊂ P and ⊂ P′ up to ϵ have m-measure <𝗁^{40}. If there were H=⌈𝗁^{-16}⌉ such planes, then H𝗁^{15}−H²𝗁^{40} ≤ m(𝖱) ≤ C, which is wrong for large T. We fix maximal subsets 𝓟°_{j,ϵ}(y\*), and put 𝓟°(y\*)=𝓟°_{2,w^{60}}(y\*).
+
+*Step 4. Choice of P.* Let ϵ=ϱ_\*^{1/6}. For 𝐥 and pairs λ=((y,l),(ȳ,l̄)), λ′=((y′,l′),(ȳ,l̄)) with the same second component we say that λ,λ′ are *independent*, if |a_λ| ≥ w^{1/100} and dist(a_{λ′},Ra_λ) ≥ w^{5/4}; then P(λ,λ′) ∈ Gr(2,4) is the orthogonal complement of O_𝐥^{-1}span(a_λ,a_{λ′}). We consider the configurations
+
+ 𝔠=(𝐦;(y,l),(ȳ,l̄),(y′,l′);R,R̄), 𝐦=𝐥𝐤 ∈ 𝖥, (y,l),(ȳ,l̄),(y′,l′) ∈ 𝖣(𝐦), R,R̄ ∈ 𝖣′(𝐦),
+
+with the measure m⁰⊗(m^-)³⊗(m^+)². We call 𝔠 *regular*, if |x_v−x̄_v| ≥ 𝗁^{2/η}, λ and λ′ are independent, ℛ ∈ 𝖱₁(q_𝐥), and P(λ,λ′) has distance ≤ ϵ^{2/3} from 𝓟°_{1,ϵ}(q_𝐥). For fixed 𝐦 ∈ 𝖥 the set 𝖣(𝐦)³×𝖣′(𝐦)² has a measure M(𝐦) ≥ 𝗁⁵. By (5.1), (1.1) and Lemma 5.1(a) the configurations with a short chord b, or with dependent λ,λ′, have a measure ≤ C(𝗁+w^{ω₁}𝗁^{-1})M(𝐦) (note |a_λ| ≥ c𝗁^{2/η} ≥ w^{1/100} for long chords, and replace p_𝐦 by p_𝐥). By Step 2 the configurations with ℛ ∈ 𝖱∖𝖱₁(q_𝐥) have altogether a measure ≤ Cw^{ω₁/7}. (For configurations the first condition in the definition of 𝖱₁(q_𝐥) always holds: (y;l,𝐥𝐤,R) is a path with x_c=x_c(ℛ), so |x_c−y_c| ≥ c₂/3 and |y_c−q_𝐥| ≤ Cr^{c−u} by (3.3), and |x_c(ℛ)−q_𝐥| ≥ c₂/4. So ℛ ∈ 𝖱∖𝖱₁(q_𝐥) means that the second condition in the definition of 𝖱₁ fails, that is, (y;l,𝐥𝐤,R;R̄) ∈ 𝓧.) If λ,λ′ are independent and ℛ ∈ 𝖱, then by (5.4), used for λ and for λ′, n(q_𝐥,ℛ) ⊂ P(λ,λ′) up to Cϱ_\*^{1/5}w^{-2} ≤ ϵ. So if P(λ,λ′) ∉ 𝓟_{1,ϵ}(q_𝐥), then for fixed (𝐥,λ,λ′) the ℛ ∈ 𝖱₁(q_𝐥) that occur have a measure <𝗁^{15}. So all configurations with ℛ ∈ 𝖱₁(q_𝐥) and P(λ,λ′) ∉ 𝓟_{1,ϵ}(q_𝐥) have together a measure ≤ C𝗁^{15}. *Hence for all 𝐦 ∈ 𝖥 outside a set of m⁰-measure ≤ 𝗁⁸ the configurations with this 𝐦 that are not regular have measure ≤ ½M(𝐦).* Let 𝖥₁ be the set of these 𝐦.
+
+Let 𝐦=𝐥𝐤 ∈ 𝖥₁. There are (y,l),(ȳ,l̄),R,R̄ such that the (y′,l′) ∈ 𝖣(𝐦) for which 𝔠 is regular have measure ≥ ½m^-(𝖣(𝐦)) ≥ 𝗁/2. As #𝓟°_{1,ϵ}(q_𝐥) ≤ 𝗁^{-16}, there are P ∈ 𝓟°_{1,ϵ}(q_𝐥) and a set 𝖣₁(𝐦) of such (y′,l′) with m^-(𝖣₁(𝐦)) ≥ 𝗁^{18} and d(P(λ,λ′),P) ≤ ϵ^{2/3}=ϱ_\*^{1/9} for (y′,l′) ∈ 𝖣₁(𝐦). Let V=V(𝐦)=O_𝐥P^⊥.
+
+*Step 5. Proof of* (a), (b), (c). (a) For (y′,l′) ∈ 𝖣₁(𝐦) the vector a_{λ′} lies in O_𝐥P(λ,λ′)^⊥, so dist(a(y′,ȳ),V) ≤ Cϱ_\*^{1/9}, and as in the proof of Lemma 5.3 y_u′ ∈ S^{-[ϱ_\*^{1/10}]} for S^-=F(p_𝐦,V)+R𝐯(ȳ_u). (b) As w^{ω₁} ≤ 𝗁^{10⁴} there are by Lemma 5.1(a) chords a₁,a₂ of 𝖣₁(𝐦) with |a₁| ≥ w^{1/100}, dist(a₂,Ra₁) ≥ w^{6/5} (note that by (5.1), (1.1) and (3.1) 𝖣₁(𝐦) is not contained in a set {|y_u−z| ≤ 𝗁^{19/η}}). They have distance ≤ Cϱ_\*^{1/9} from V, so d(V,span(a₁,a₂)) ≤ Cϱ_\*^{1/9}w^{-2}, and by (5.2) |P_VO_𝐦b| ≤ Cϱ_\*^{1/9}w^{-2} for every chord b of 𝖣′(𝐦). For long chords |b| ≥ w^{1/100}. This proves (b). (c) By (4.3) the plane in question has at y_c the value O_𝐥^{-1}V^⊥=P up to Cr^{c−u} ≤ Cϱ_\*^{1/4}. We have P ∈ 𝓟_{1,ϵ}(q_𝐥), and with y\*=Y_c^{\*\*} |q_𝐥−y\*| ≤ Cr^{K₈} ≤ Cw^{80} by (3.1). So n(y\*,ℛ′) and n(q_𝐥,ℛ′) have distance ≤ Cw^{80}, 𝖱₁(q_𝐥) ⊂ 𝖱₂(y\*), and P ∈ 𝓟_{2,w^{60}}(y\*). So P has distance ≤ w^{40} from 𝓟°(y\*). ∎
+
+By symmetry (exchange of left and right; (5.2) is symmetric, and Lemma 4.2(L) replaces (R)) we get:
+
+**Lemma 5.4′.** *Let u be w-pure and v w-free on 𝒬, c′ ∈ (u,v), c′−u,v−c′ ≥ K_\*/4, and suppose that on 𝒬 the time c′ is w-free and the times u,…,c′−1 are w-pure, and that this is contained in the definition of 𝒬. There are sets 𝓟°′(x\*) ⊂ Gr(2,4), x\* ∈ B₀, with ≤ 𝗁^{-16} elements, a set 𝖥₁ ⊂ 𝖥 with m⁰(𝖥₁) ≥ 𝗁/2, and for 𝐦 ∈ 𝖥₁ there are 𝖣₁′(𝐦) ⊂ 𝖣′(𝐦) with m^+(𝖣₁′(𝐦)) ≥ 𝗁^{18}, W(𝐦) ∈ Gr(2,4), S^+(𝐦) ∈ Gr(4,6) with 𝐯(q_𝐦) ∈ S^+(𝐦), dir(S^+(𝐦),q_𝐦)=W(𝐦), such that* (a) x_v ∈ S^+(𝐦)^{[ϱ_\*^{1/10}]} *for* R ∈ 𝖣₁′(𝐦); (b) Ra ⊂ (O_𝐦W(𝐦))^⊥ *up to ϱ_\*^{1/10} for all long chords a of* 𝖣(𝐦); (c) *the plane along the orbit with the value W(𝐦) at y_v has at x_{c′} a distance ≤ w^{30} from an element of 𝓟°′(X_{c′}^{\*\*}), X_{c′}^{\*\*}=p_{e_{c′+1}⋯e_{c′+K₈}}.* (A proof of the mirrored lemma is written out in `NOTE-GAP-EVEN-DIMENSIONS.md`, 5.3, for all d=2p+2; here p=1.)
+
+(The mirror image of the proof gives planes P with O_{e_{c′+1}⋯e_v}W(𝐦)=P^⊥; 𝓟°′(x\*) is the set of their orthogonal complements.)
+
+**5.4 The plane N.** We combine the three cases. *Suppose that at least one of the times u,v is w-free on 𝒬. If v is w-pure, let c be a time as in Lemma 5.4; if u is w-pure, let c′ be a time as in Lemma 5.4′ (we suppose that they exist).* Let u°=u, v°=v at the free ends, and v°=c, u°=c′ at a pure end, and
+
+ 𝖨=[u°+K₈,v°−K₈].
+
+If u and v are free, let 𝖥₁=𝖥, 𝖣₁=𝖣, 𝖣₁′=𝖣′; in the case of Lemma 5.4 let 𝖣₁′=𝖣′, and in the case of Lemma 5.4′ 𝖣₁=𝖣. The *refined failing paths* are the paths (y;l,𝐦,R) with 𝐦 ∈ 𝖥₁, (y,l) ∈ 𝖣₁(𝐦), R ∈ 𝖣₁′(𝐦). *Their measure is ≥ 𝗁^{21}.* Let N(𝐦)=V(𝐦)^⊥ (Lemmas 5.3, 5.4), or N(𝐦)=O_𝐦W(𝐦) (Lemma 5.4′), and let N=N(𝐦;·) be, for every refined failing path, the plane along the orbit with the value N(𝐦) at x_u.
+
+**Proposition 5.5.** *For the refined failing paths the following holds.*
+ (a) *If u is w-free, then y_u ∈ S^-(𝐦)^{[ϱ_\*^{1/10}]}, 𝐯(p_𝐦) ∈ S^-(𝐦), dir(S^-(𝐦),p_𝐦)=N(𝐦)^⊥. If v is w-free, then x_v ∈ S^+(𝐦)^{[ϱ_\*^{1/10}]}, 𝐯(q_𝐦) ∈ S^+(𝐦), and dir(S^+(𝐦),q_𝐦) has distance ≤ ϱ_\*^{1/10} from the value of N at y_v.*
+ (b) *If u is w-pure, then 𝗍_u ⊥ N up to w^{1/5}, and Ra ⊥ N(𝐦) up to 2ϱ_\*^{1/10} for the long chords a of 𝖣₁(𝐦). If v is w-pure, then 𝗍_v ⊂ N up to w^{1/5}, and the line along the orbit with the value Rb at y_v is contained in N up to 2ϱ_\*^{1/10} for the long chords b of 𝖣₁′(𝐦). For the lines 𝗍_u,𝗍_v we have to exclude a set of paths of measure ≤ w^{β/60}.*
+ (c) *For every i ∈ [u°+K₈,v] there is a function n_i(l̂,ν) with values in Gr(2,4) of l̂=(y;e₁,…,e_i) and of an index ν from a set with ≤ 𝗁^{-150} elements, such that for every refined failing path the value N_i of N at y_i has distance ≤ w^{25} from n_i(l̂,ν) for some ν. For every i ∈ [u,v°−K₈] there is a function t_i(R̂,ν′) of R̂=(e_{i+1},…,e_n) and of an index ν′ from such a set, such that the value N_i^x of N at x_i has distance ≤ w^{25} from t_i(R̂,ν′) for some ν′.*
+
+*Proof.* (a) is contained in Lemmas 5.3, 5.4, 5.4′ (for the value at y_v use (4.3)). (b) The statements on chords are (b) of these lemmas; the statements on 𝗍_u,𝗍_v follow with Lemma 5.1(b), since long chords exist. (c) *The function n_i, if u is free.* Let p\*=X_u^{\*\*}=p_{e_{u+1}⋯e_{u+K₈}}, so |p\*−p_𝐦| ≤ Cr^{K₈} ≤ Cw^{80}, and ϵ=w^{60}. Then p\* ∈ S^-(𝐦)^{[ϵ]}, y_u ∈ S^-(𝐦)^{[ϵ]} for (y,l) ∈ 𝖣₁(𝐦), and the pairs (y_u,p\*) are w-free by (4.4), |y_u−p\*| ≥ c₂/5. As m^-(𝖣₁(𝐦)) ≥ 𝗁^{18}, (5.1) gives (1.10) for Σ=S^-(𝐦), p=p\*. By Lemma 1.5(a) S^-(𝐦) has distance ≤ ϵ^{1/2}=w^{30} from an element S_ν of 𝔖_ϵ(p\*), a set with ≤ 2𝗁^{-100} elements which depends only on p\*. By Lemma 1.1(a),(b) N(𝐦)^⊥=dir(S_ν,p\*) up to Cw^{30}. For i ≥ u+K₈ the letters e_{u+1},…,e_{u+K₈} belong to l̂, and by (4.3) N_i=n_i(l̂,ν):=O_{e_{u+1}⋯e_i}^{-1}dir(S_ν,p\*)^⊥ up to C(w^{30}+r^{K₈}) ≤ w^{25}. *The function n_i, if u is pure.* By Lemma 5.4′(c) the value of N at x_{c′} has distance ≤ w^{30}+ϱ_\*^{1/10} from an element P_ν of 𝓟°′(X_{c′}^{\*\*}). For i ≥ c′+K₈ let n_i(l̂,ν)=O_{e_{c′+1}⋯e_i}^{-1}P_ν. The functions t_i are found in the same way: from S^+(𝐦) and 𝔖_ϵ(Y_v^{\*\*}), Y_v^{\*\*}=q_{e_{v−K₈+1}⋯e_v}, if v is free, and from 𝓟°(Y_c^{\*\*}), if v is pure; here t_i=O_{e_{i+1}⋯e_{v}}(⋯) or O_{e_{i+1}⋯e_c}(⋯), i ≤ v°−K₈. ∎
+
+**5.5 Rigidity.** A plane that is, up to a finite number of possibilities, a function of the left data and also a function of the right data, must come from a strongly heavy 2-sphere.
+
+**Lemma 5.6.** *Let i ∈ [0,5N₀), let 𝓞 be a set of paths on which i is w-free, and for every path in 𝓞 let N be a 2-plane along the orbit. Suppose that there are functions n(l̂,ν),t(R̂,ν′) as in Proposition 5.5(c), with ≤ 𝗁^{-150} indices ν and ≤ 𝗁^{-150} indices ν′, such that for every path in 𝓞 d(N_i,n(l̂,ν)) ≤ w^{25} for some ν and d(N_i^x,t(R̂,ν′)) ≤ w^{25} for some ν′. Then for all paths in 𝓞 outside a set of measure ≤ 𝗁^{50} there is Σ ∈ 𝒮_w° with*
+
+(5.5) y_i,x_i ∈ Σ^{[w⁴]}, *and* dir_i(Σ)=N *or* dir_i(Σ)=N^⊥ *up to w⁴.*
+
+*Proof.* Let λ=(l̂,ν), ϱ̂=(R̂,ν′) and let 𝓔 be the set of the pairs (λ,ϱ̂) such that (l̂,R̂) is a path in 𝓞, d(N_i,n(λ)) ≤ w^{25}, d(N_i^x,t(ϱ̂)) ≤ w^{25}, and neither 𝕊(y_i,x_i;n(λ)) nor 𝕊(y_i,x_i;n(λ)^⊥) has distance ≤ w⁹ from an element of 𝒮_w. We use the measures 𝗆₁ and 𝗆₂ of Lemma 3.1 and the counting measures for ν,ν′; so the left data λ and the right data ϱ̂ have total masses ≤ C𝗁^{-150}. *We claim |𝓔| ≤ 𝗁^{60}.*
+
+For (λ,ϱ̂) ∈ 𝓔 we have d(R_{x−y}n(λ),t(ϱ̂)) ≤ 2w^{25}, y=y_i, x=x_i. Suppose |𝓔|>𝗁^{60}. By Hölder's inequality the triples (λ,λ′,λ″;ϱ̂) with (λ,ϱ̂),(λ′,ϱ̂),(λ″,ϱ̂) ∈ 𝓔 have a measure ≥ |𝓔|³/(C𝗁^{-150})² ≥ 𝗁^{481}. Let y,y′,y″ be the points y_i of λ,λ′,λ″. The triples with |y−y′|<w or |y−y″|<w have a measure ≤ C𝗁^{-600}w^η. For the others we apply Lemma 1.2 to (λ,λ′;ϱ̂) and to (λ,λ″;ϱ̂) with l=2, ς=w, ϵ=4w^{25}; so ϵ₁ ≤ w^{11}. *Case* (i): x ∈ G^{[w^{11}]} for one of four circles G with 𝐯(y) ∈ G that depend only on two left data. As (y,x) is w-free, for given left data these x have measure <4w^{ω₁} by (1.7); so these triples have measure ≤ C𝗁^{-600}w^{ω₁}. For the remaining triples each of λ′,λ″ is of type (ii) or (iii) relative to (λ,ϱ̂). For fixed (λ,ϱ̂) at least one half of the remaining pairs (λ′,λ″) are of equal type; so the triples for which λ′ and λ″ have the same type have a measure ≥ 𝗁^{482}. Hence there are λ,λ′ and a type, say (ii), such that the (λ″,ϱ̂) with this property have a measure ≥ 𝗁^{482}/(C𝗁^{-300}) ≥ 𝗁^{783}. Let Σ=F(y,n(λ))+R𝐯(y′). Then for these (λ″,ϱ̂)
+
+ x ∈ Σ^{[w^{11}]}, d(Σ,𝕊(y,x;n(λ))) ≤ Cw^{11}, y″ ∈ 𝕊(y,x;n(λ))^{[Cw^{11}]} ⊂ Σ^{[w^{10}]},
+
+and (y″,x) is a w-free pair, |y″−x| ≥ c₂/5, since (λ″,ϱ̂) ∈ 𝓔. By Lemma 3.1(b), and since there are ≤ 𝗁^{-300} pairs of indices, the set in (1.9) has (μ×μ)-measure ≥ c𝗁^{1083} ≥ 𝗁^{2000}; the C/T-neighbourhoods do not matter. (By (4.4) all pairs in the w²-neighbourhood of (y_i,x_i) are w-free, because i is w-free on 𝓞, and |y_i−x_i| ≥ c₂/3; so the C/T-neighbourhood of the set of our pairs is contained in the set in (1.9).) So Σ ∈ 𝒮_w. But 𝕊(y,x;n(λ)) has distance ≤ Cw^{11} from Σ, and (λ,ϱ̂) ∈ 𝓔, which is a contradiction. In the case (iii) n(λ) is replaced by n(λ)^⊥. This proves the claim.
+
+Now let a path in 𝓞 be given and choose ν,ν′ for it. If (λ,ϱ̂) ∉ 𝓔, then there is Σ₁ ∈ 𝒮_w with distance ≤ w⁹ from 𝕊(y_i,x_i;U), U=n(λ) or U=n(λ)^⊥, and Σ ∈ 𝒮_w° with d(Σ,Σ₁) ≤ w⁵. So (5.5) holds by Lemma 1.1(a),(b). The other paths have measure ≤ |𝓔|. ∎
+
+**5.6 The planes Π_i.** By Lemmas 1.4(b) and 3.1, for all paths outside a set of measure ≤ Cw^{ω₁} and all i for which (y_i,x_i) is a w-free pair, two elements Σ,Σ′ ∈ 𝒮_w° with y_i,x_i ∈ Σ^{[w^{7/2}]}∩Σ′^{[w^{7/2}]} have distance ≤ w². (If a path has a w-free pair (y_i,x_i) with both points in Σ^{[w^{7/2}]}∩Σ′^{[w^{7/2}]} ⊂ L^{[3w^{3/2}]}, d(Σ,Σ′) ≥ w², then μ(L^{[w/2]})<w^{ω₁} by (1.7). By Lemma 3.1 the paths with y_i,x_i ∈ L^{[3w^{3/2}]} have measure ≤ Cμ(L^{[w/2]})² ≤ Cw^{2ω₁}; there are ≤ 4𝗁^{-4000} pairs (Σ,Σ′).) *If there is Σ ∈ 𝒮_w° with y_i,x_i ∈ Σ^{[w^{7/2}]}, we say that Π_i exists, and let Π_i=dir_i(Σ);* this is a 2-plane along the orbit, well-defined up to Cw².
+
+**Lemma 5.7.** *Let 𝓞 be a set of paths, 0 ≤ i<i⁺ ≤ 5N₀, and suppose that i and i⁺ are w-free on 𝓞 and all times between them are w-pure on 𝓞. For all paths in 𝓞 outside a set of measure ≤ w^{β/6}, for which Π_i and Π_{i⁺} exist, the following holds.*
+ (a) *If i⁺=i+1, then Π_i and Π_{i⁺} are not orthogonal up to ½.*
+ (b) *If i⁺ ≥ i+2, then 𝗍_{i+1} ⊂ Π_i up to 2w^{1/4} and 𝗍_{i⁺−1} ⊂ Π_{i⁺} up to 2w^{1/4}. The first statement does not use that Π_{i⁺} exists or that i⁺ is free, and conversely.*
+
+*Proof.* (b) is Lemma 4.3 with 𝓑=𝒮_w°, ϵ=w^{7/2}, |i−j|=1. (a) Let Σ,Σ′ ∈ 𝒮_w° with y_i,x_i ∈ Σ^{[w^{7/2}]}, y_{i+1},x_{i+1} ∈ Σ′^{[w^{7/2}]}, e=e_{i+1}. Then y_i,x_i ∈ (ẽΣ′)^{[w^{10/3}]}, and dir_i(ẽΣ′)=Π_{i+1} up to w^{10/3} by (4.2), since Cr^{-2}w^{7/2} ≤ w^{10/3}. If the planes are orthogonal up to ½, then y_i ∈ S₁^{[w³]} by Lemma 1.1(d), where dim S₁=2 and S₁ depends only on Σ,Σ′,e. By Lemma 3.1 these paths have measure ≤ C𝗁^{-4000}w^{3β} ≤ w^β. ∎
+
+**Proposition 5.8.** *Suppose, in the situation of Proposition 5.5, that each i ∈ 𝖨 is w-free on 𝒬 or w-pure on 𝒬, and that this is contained in the definition of 𝒬. For all refined failing paths outside a set of measure ≤ 𝗁^{45} the planes Π_i exist for all w-free times i ∈ 𝖨, and*
+
+ either (type T) Π_i=N up to w^{3/2} *for all w-free* i ∈ 𝖨, or (type N) Π_i=N^⊥ up to w^{3/2} *for all w-free* i ∈ 𝖨.
+
+*Moreover, if i⁻<i⁺ are w-free on 𝒬, i⁺−i⁻ ≥ 2, and all times between them are w-pure on 𝒬, then for the gap between them 𝗍_{i⁻+1} ⊂ Π_{i⁻}, if i⁻ ∈ 𝖨, and 𝗍_{i⁺−1} ⊂ Π_{i⁺}, if i⁺ ∈ 𝖨, up to 2w^{1/4}.*
+
+*Proof.* By Proposition 5.5(c) and Lemma 5.6 for each free i ∈ 𝖨 the plane Π_i exists and is N or N^⊥ up to Cw² (outside a set of measure ≤ 𝗁^{50}; the number of the times is ≤ 5N₀). Let i<i⁺ be consecutive free times in 𝖨, and suppose that Π_i=N, Π_{i⁺}=N^⊥, or conversely. If i⁺=i+1, this contradicts Lemma 5.7(a). If i⁺ ≥ i+2, then 𝗍_{i+1} is contained in both planes up to 3w^{1/4}, because 𝗍_{i+1} and 𝗍_{i⁺−1} agree up to w^{1/3}; this is not possible. So the type is constant. The last claim is Lemma 5.7(b); i⁻ or i⁺ may lie outside 𝖨, because each half of Lemma 5.7(b) is a separate application of Lemma 4.3. ∎
+
+**5.7 Comparison with known spheres.**
+
+**Lemma 5.9.** *Let u be w-free, and suppose that S^-(𝐦) is given as in Proposition 5.5(a). For every 𝐦 ∈ 𝖥₁ let 𝓣(𝐦) ⊂ Gr(4,6) be a set with ≤ 𝗁^{-2500} elements. For all refined failing paths outside a set of measure ≤ w^{ω₁/2} the following holds: if y_u,x_u ∈ Σ^{[w³]} for some Σ ∈ 𝓣(𝐦), then dir_u(Σ)=N^⊥ up to w. If v is w-free, then in the same way, for sets 𝓣(𝐦) with ≤ 𝗁^{-2500} elements: if y_v,x_v ∈ Σ^{[w³]} for some Σ ∈ 𝓣(𝐦), then dir_v(Σ)=N up to w.*
+
+*Proof.* Let 𝐦 ∈ 𝖥₁, Σ ∈ 𝓣(𝐦) and 𝖣_Σ the set of the (y,l) ∈ 𝖣₁(𝐦) with y_u ∈ Σ^{[w³]}. We may suppose p_𝐦 ∈ Σ^{[2w³]}, since |x_u−p_𝐦| ≤ Cr^{v−u}. If m^-(𝖣_Σ) ≤ C₁w^{ω₁}, we put the paths with (y,l) ∈ 𝖣_Σ into the exceptional set; altogether these paths have a measure ≤ C𝗁^{-2500}w^{ω₁} ≤ w^{ω₁/2}. Otherwise, if C₁ is large enough, there are by Lemma 5.1(a) and (1.1) chords a₁,a₂ of 𝖣_Σ with |a₁| ≥ w^{1/100}, dist(a₂,Ra₁) ≥ w^{6/5}. (w^{η/100}<w^{ω₁}, since ω₁<η/100.) As in the proof of Lemma 5.1(b), a₁ and a₂ have distance ≤ Cw³ from dir(Σ,p_𝐦) and ≤ Cϱ_\*^{1/10} from N(𝐦)^⊥=dir(S^-(𝐦),p_𝐦). So both planes have distance ≤ Cw³w^{-6/5−1/50} ≤ w^{3/2} from span(a₁,a₂). The proof at v is the same. ∎
+
+**Lemma 5.10.** *Let u be w-pure and v w-free on 𝒬 (the existence of c′ is not needed). For all failing paths outside a set of measure ≤ w^{β/60}+w^{ω₁/2}: if Π_v exists, then 𝗍_u is not contained in Π_v up to w^{1/10}. The same holds, if u is w-free and v is w-pure, for Π_u and 𝗍_v.*
+
+*Proof.* Let 𝐦 ∈ 𝖥 be outside the exceptional set of Lemma 5.1(b), and let a be a long chord of 𝖣(𝐦). For Σ ∈ 𝒮_w° let 𝖣_Σ′ be the set of the R ∈ 𝖣′(𝐦) for which there is (y,l) ∈ 𝖣(𝐦) such that the path (y;l,𝐦,R) is not exceptional in Lemma 5.1(b), y_v,x_v ∈ Σ^{[w^{7/2}]}, and 𝗍_u ⊂ dir_v(Σ) up to w^{1/10}. The Σ with m^+(𝖣_Σ′) ≤ C₁w^{ω₁} give an exceptional set of measure ≤ w^{ω₁/2}, as before. Suppose that m^+(𝖣_Σ′)>C₁w^{ω₁}. Let U=dir(Σ,q_𝐦). For the chords b of 𝖣_Σ′ we have |P_{U^⊥}b| ≤ Cw^{7/2}, as in the proof of Lemma 5.1(b). Let g be a unit vector of O_𝐦^{-1}Ra; this is up to Cr^{v−u} the value at y_v of the line along the orbit with the value Ra at x_u, which is 𝗍_u up to 2w^{1/4}. So |P_{U^⊥}g| ≤ 2w^{1/10} and |P_Ug| ≥ ½. By (5.2) |⟨b,g⟩| ≤ ϱ_\*^{1/2}w^{-1/100}, so |⟨P_Ub,P_Ug⟩| ≤ Cw^{7/2}. As dim U=2, all chords b of 𝖣_Σ′ have distance ≤ Cw^{7/2} from the line in U that is orthogonal to P_Ug. By Lemma 5.1(a) m^+(𝖣_Σ′) ≤ Cw^{ω₁}. For C₁>C this is a contradiction.
+
+*The second case.* Let u be w-free and v w-pure, let 𝐦 ∈ 𝖥 be outside the exceptional set of Lemma 5.1(b), and let b be a long chord of 𝖣′(𝐦). For Σ ∈ 𝒮_w° let 𝖣_Σ be the set of the (y,l) ∈ 𝖣(𝐦) for which there is R ∈ 𝖣′(𝐦) such that the path (y;l,𝐦,R) is not exceptional in Lemma 5.1(b), y_u,x_u ∈ Σ^{[w^{7/2}]}, and 𝗍_v ⊂ dir_u(Σ) up to w^{1/10}. The Σ with m^-(𝖣_Σ) ≤ C₁w^{ω₁} are treated as before. Otherwise let U=dir(Σ,p_𝐦) (note p_𝐦 ∈ Σ^{[2w^{7/2}]}), and let g be a unit vector of O_𝐦Rb. By (4.3) this line is up to Cr^{v−u} the value at x_u of the line along the orbit with the value Rb at y_v, which is 𝗍_v up to 2w^{1/4}. So |P_{U^⊥}g| ≤ 2w^{1/10} and |P_Ug| ≥ ½. The chords a of 𝖣_Σ satisfy |P_{U^⊥}a| ≤ Cw^{7/2} and, by (5.2), |⟨a,g⟩| ≤ ϱ_\*^{1/2}w^{-1/100}. So they have distance ≤ Cw^{7/2} from the line in U that is orthogonal to P_Ug, and m^-(𝖣_Σ) ≤ Cw^{ω₁} by the first claim of Lemma 5.1(a), a contradiction for C₁>C. ∎
+
+**Lemma 5.11 (S^± and the neighbouring gaps).** *We are in the situation of Proposition 5.5. For p ∈ B₀ let 𝔖(p)=𝔖_ϵ(p) be the set of Lemma 1.5 with ϵ=ϱ_\*^{1/11}; it has ≤ 2𝗁^{-100} elements.*
+ (a) *Let v be w-free. For every refined failing path there is B ∈ 𝔖(Y_v^\*) with y_v,x_v ∈ B^{[ϱ_\*^{1/23}]} and dir_v(B)=N up to ϱ_\*^{1/23}. If j ∈ [v,v+4K₈] is w-pure on 𝒬, then 𝗍_j ⊂ N up to 2w^{1/4} for all refined failing paths outside a set of measure ≤ w^{β/6}.*
+ (b) *Let u be w-free. For every refined failing path there is B ∈ 𝔖(X_u^\*) with y_u,x_u ∈ B^{[ϱ_\*^{1/23}]} and dir_u(B)=N^⊥ up to ϱ_\*^{1/23}. If j ∈ [u−4K₈,u] is w-pure on 𝒬, then 𝗍_j ⊂ N^⊥ up to 2w^{1/4} for all refined failing paths outside a set of measure ≤ w^{β/6}.*
+
+*Proof.* (a) Let p=Y_v^\*. It depends only on 𝐦, and |p−q_𝐦| ≤ Cϱ_\*. By Proposition 5.5(a) p ∈ S^+(𝐦)^{[ϵ]}, and x_v ∈ S^+(𝐦)^{[ϵ]} for R ∈ 𝖣₁′(𝐦). The pairs (p,x_v) are w-free by (4.4), and |p−x_v| ≥ c₂/5. As m^+(𝖣₁′(𝐦)) ≥ 𝗁^{18}, (5.1) and Lemma 1.5 (with x in the place of y) show that S^+(𝐦) has distance ≤ ϵ^{1/2}=ϱ_\*^{1/22} from an element B of 𝔖(p). The statement on dir_v(B) follows from Proposition 5.5(a) and Lemma 1.1(b). The point p is a function of the left datum l̂=(y;e₁,…,e_v). So the last claim is Lemma 4.3 with i=v ≤ j, 𝓑(l̂)=𝔖(Y_v^\*) and ϱ_\*^{1/23} in the place of ϵ. (b) is symmetric: X_u^\* is a function of the right datum (e_{u+1},…,e_n). ∎
+
+*Remark.* The spheres S^+ are known from the left, and Lemma 5.11 concerns the gaps on the right of v; there is no such statement for the gaps on the left of v.
+
+*Remark.* `AUDIT-C-GAP-DIMENSION-FOUR.md`, Section 4, contains second derivations of Lemma 5.4 (Steps 4 and 5, by intersections of the sets 𝖣(𝐥𝐤) for different 𝐤), of the number of planes in its Step 3 (without inclusion–exclusion), and of Lemma 5.6 (with pairs in place of triples).
+
+## 6. The decision tree
+
+**6.1 Statements over an interval.** To divide the set of the paths we need functions with short ranges. Let 0 ≤ i₁ ≤ i₂ ≤ 5N₀, and let a scale K_\* be given. The *truncated orbit over* [i₁,i₂] of a path is
+
+ ŷ_i=(e_{i₁+1}⋯e_i)^{-1}(Y_{i₁}^\*), x̂_i=e_{i+1}⋯e_{i₂}(X_{i₂}^\*), i₁ ≤ i ≤ i₂.
+
+A *statement over* [i₁,i₂] is a statement about the truncated orbit over [i₁,i₂] and the points Y_i^\*,X_i^\*, i₁ ≤ i ≤ i₂; *it is a function of the path with the range (i₁−K_\*,i₂+K_\*].* By (3.3), and since y_i=(e_{i₁+1}⋯e_i)^{-1}(y_{i₁}), x_i=e_{i+1}⋯e_{i₂}(x_{i₂}), we have |ŷ_i−y_i| ≤ Cϱ_\*r^{i−i₁}, |x̂_i−x_i| ≤ Cϱ_\*r^{i₂−i}. Planes along the truncated orbit are defined by (4.1) with ŷ_i instead of y_i. 𝗈(e_{i+1},y_{i+1})^{-1} is the orthogonal part of (e_{i+1}^{-1})′(y_i), a Lipschitz function of y_i for |y_i−p_{e_{i+1}}| ≥ c₂/4. *So, if two planes along the orbit and along the truncated orbit have at one time i ∈ [i₁,i₂] a distance ≤ ϵ, then they have at all these times a distance ≤ ϵ+Cϱ_\*.* We use the following notation for the truncated orbit. For a w-pure time i let 𝗍̂_i be the line defined by dir(L,ŷ_i), where L=L(Y_i^\*,X_i^\*) ∈ H_w is a fixed measurable choice with Y_i^\*,X_i^\* ∈ L^{[w]}. For a w-free time i we say that Π̂_i *exists*, if there is Σ ∈ 𝒮_w° with ŷ_i,x̂_i ∈ Σ^{[2w⁴]}, and Π̂_i is the plane defined by dir(Σ,ŷ_i) for the first such Σ in a fixed enumeration of 𝒮_w°. (Here we fix one representative of dir(L,y): with L°=R𝐯(y)+(L∩(P_L𝐯(y))^⊥) let dir(L,y) be the U with F(y,U)=L°∩F(y,R⁴), and a fixed subspace, if this is not defined. This is a Borel function of (L,y) alone, and by the proof of Lemma 1.1(a) it is admissible there.) *For all paths outside a set of measure ≤ w^{ω₁/2}* (Lemmas 4.1, 1.4(b)), and up to Cw^{2/5} and Cw²: 𝗍̂_i=𝗍_i; if Π̂_i exists, then Π_i exists and Π̂_i=Π_i; and if there is Σ ∈ 𝒮_w° with y_i,x_i ∈ Σ^{[w⁴]}, then Π̂_i exists.
+
+**6.2 Classes.** We start with the set of all paths, and divide it step by step according to the values of finitely many functions with given ranges; which functions are used may depend on the values found before. The sets that occur are called *classes*. A class 𝒬 is *finished*, if there is a window (u,v) with a splitting such that the ranges of all functions used for 𝒬 are compatible with this splitting, and
+
+ *either* |𝒬| ≤ w₀^{ω₁/9} (we say that 𝒬 is *small*), *or* (u,v) is good for 𝒬.
+
+Then 𝒬 is admissible for (u,v) by 3.4, and by (3.5) and 5.1
+
+(6.1) 𝒮(𝒬;u,v) ≤ C max(w₀^{ω₁/9},𝖬^{-c_\*}) ≤ T^{-ε\*}, ε\*=K min(c_\*,b₀ω₁/9)/(2N₀),
+
+since 𝖬^{-1} ≤ ϱ_\* ≤ r^K. The number of the steps is bounded (it depends only on N₀). *We show that all classes can be finished;* this proves Proposition 3.2. (The windows have v−u ≥ N₀−3K_S: by 3.4 a window with a splitting has N₀−(v−u)=K′ ≤ 3K_\* ≤ 3K_S.) *We always consider classes that are not small:* a class that is small is finished, with any window which is used in the step where its last function was introduced (all functions used up to this step are compatible with a splitting of this window; if only basic functions were used, we take the window (0,N₀−2K), and in Case 2 below, after the introduction of the functions "i is w_S-free", the window (0,N₀−2K_S)). In order to show that a window is good for 𝒬, we suppose that it is not good and find a contradiction for the (refined) failing paths; for them all functions used for 𝒬 have the same values as on 𝒬, and they have measure ≥ 𝗁^{21}. So we may neglect sets of paths of measure ≤ 𝗁^{22}. By (3.1) all powers w^{cω₁},w^{cβ}, and for K_\*=K also w₀^{cω₁}, c ≥ 1/100, are smaller.
+
+*Basic functions.* For the scale K and 0 ≤ i ≤ 5N₀ let the functions "i is w₀-free" and "i is w₁-free" be given; their ranges are (i−K,i+K]. *We write 0-free, 0-pure, 1-free, 1-pure.* As a range of length 2K meets at most one of the sets (−∞,u],𝖨₁,…,𝖨_k,(v,∞) of a splitting with K′ ≥ K, basic functions are compatible with every splitting. *In a class which is not small, every 1-pure time is 0-pure, and every 0-free time is 1-free.* For let i be 1-pure for a path, so y_i,x_i ∈ L^{[2w₁]}, L ∈ H_{w₁}. We apply Lemma 1.6 to w₁,w₁^{4/5},w₁^{(4/5)²},…; as w₀=w₁^{(4/5)^{25}}, for all paths outside a set of measure ≤ Cw₀^{3ω₁/4} L belongs to H_{w₀}, and as Y_i^\*,X_i^\* ∈ L^{[w₁]} ⊂ L^{[w₀]}, the time i is 0-pure. So a class with a time that is 1-pure and 0-free is small.
+
+A *gap* g=(α,ω_g) consists of a 1-free time α<5N₀ and of ω_g ∈ (α+1,5N₀]∪{∞}, such that all times i with α<i<ω_g, i ≤ 5N₀, are 1-pure, and ω_g is 1-free or ω_g=∞. Its length is |g|=ω_g−α. We say that the times between α and ω_g are *in* g. By Lemma 4.1 the lines 𝗍_i=𝗍_i^{w₁} of all times i in g agree up to w₁^{1/3}, for all paths outside a set of measure ≤ w₁^{β/21}. *We write 𝗍_g for this line along the orbit.* Every 1-pure time i ≤ 5N₀ that has a 1-free time before it belongs to exactly one gap.
+
+*Remark (the two levels).* Let [i₁,i₂] be an interval of 0-pure times, and let i₁ and i₂ be 1-pure. By Lemma 4.1(a),(b) 𝗍_{i₁}=𝗍_{i₁}^{w₀}=𝗍_{i₂}^{w₀}=𝗍_{i₂} up to Cw₀^{1/3}, for all paths outside a set of measure ≤ w₀^{β/21}. So
+
+(6.2) *let i₁<i₂ be 1-pure on 𝒬, with no 0-free time between them; if 𝗍_{i₁} ⊥ 𝗍_{i₂} up to ½ for all paths in 𝒬 outside a set of measure ≤ w₀^{ω₁/8}, then 𝒬 is small.*
+
+(The times i₁ and i₂ are 1-pure, so 0-pure. For gaps g=(α,ω), g′=(α′,ω′) with ω ≤ α′ and no 0-free time in [ω,α′] we take i₁=ω−1, i₂=α′+1.)
+
+**6.3 A long gap near the beginning of the window.** In 6.3 and 6.4 the scale is K, w=w₁, and all basic functions are given on 𝒬. (The proofs use that 𝒬 is not small. At the scale K this is automatic: if a window is not good for 𝒬, all failing paths lie in 𝒬, so |𝒬| ≥ 𝗁³>w₀^{ω₁/9}.)
+
+**Proposition 6.1.** *Let 𝒬 be a class on which all basic functions are constant. Let z ≤ 3N₀ be a 1-free time and g=(α,ω_g) a gap with z ≤ α ≤ z+3K₈, |g| ≥ K₃. Suppose that all other functions used for 𝒬 have ranges in (−∞,α+19K]. Let z⁺=α+K₈, J=[z+N₀−2K,z+N₀−K]. Then one of the following statements holds.*
+
+(A) *There are 1-free times v₁,v₀ ∈ J, v₀−v₁ ≥ K/2. Let 𝖺 be the statement over [ω_g−1,v₁]: "Π̂_{v₁} exists, and 𝗍̂_{ω_g−1} ⊂ Π̂_{v₁} up to w^{1/9}." If 𝖺 is wrong on 𝒬, then (z,v₀) is good for 𝒬. If 𝖺 is true on 𝒬, then (z⁺,v₁) is good for 𝒬.*
+
+(B) *There is a time v ∈ J such that all times in (v−K/4,v] are 1-pure. Let g_c=(i_c,·) be the gap that contains v; so v−i_c ≥ K/4.*
+ (B0) *If g_c=g, then (z⁺,v) is good for 𝒬. Otherwise i_c ≥ ω_g.*
+ (B1) *Let g_c≠g and let 𝖻 be the statement over [ω_g−1,i_c+1]: "𝗍̂_{ω_g−1} ⊥ 𝗍̂_{i_c+1} up to w^{1/7}." If 𝖻 is wrong on 𝒬, then (z⁺,v) is good for 𝒬.*
+ (B2) *Let 𝖻 be true on 𝒬, and suppose that (z,v) is not good for 𝒬. Then* 𝗍_g ⊂ N^⊥ up to w^{1/16} *for all refined failing paths of (z,v) outside a set of measure ≤ w₀^{ω₁/8}.*
+ (B3) *Let 𝖻 be true on 𝒬, and let 𝖼 be the statement over [ω_g−1,i_c+1]: "For every 1-free time i ∈ [ω_g,i_c−K₈] the plane Π̂_i exists, and 𝗍̂_{ω_g−1} ⊂ Π̂_i, Π̂_i ⊥ 𝗍̂_{i_c+1} up to w^{1/18}." If 𝖼 is wrong on 𝒬, then (z,v) is good for 𝒬.*
+
+*In all cases the windows have K ≤ K′ ≤ 3K and have a splitting with all intervals* 𝖨_h ⊂ (α+20K,α+K₃−20K]*, and all functions used for 𝒬, and* 𝖺,𝖻,𝖼, *are compatible with it.*
+
+*Proof. The windows.* If the 1-free times in J lie in an interval of length <K/2, then J contains an interval of 1-pure times with ≥ K/4 elements, and we take for v its last element; so (A) or (B) holds. We have u ∈ {z,z⁺}, z⁺ ≤ z+4K₈, and v ∈ J, so K ≤ K′ ≤ 2K+4K₈ ≤ 3K, and v ≤ 4N₀. The intervals 𝖨_h of length 6K′ with distances ≥ 6K′ fit into (α+20K,α+K₃−20K], since (2k−1)·18K ≤ 60kK ≤ K₃−40K; and u+6K′ ≤ α+K₈+18K ≤ α+20K, v−6K′ ≥ α+K₃. *Ranges:* 𝖺,𝖻,𝖼 have ranges in (ω_g−1−K,∞), and ω_g−1−K ≥ α+K₃−20K; so these ranges can meet only the set (v,∞) of the splitting. The other functions have ranges in (−∞,α+19K], which can meet only (−∞,u]. (If ω_g=∞, then J contains no 1-free time, and we are in the case (B0).) Since z is 1-free, there is a gap g_c that contains v. If g_c≠g, then v>ω_g, as v>α, and i_c ≥ ω_g.
+
+(A) *Let 𝖺 be wrong on 𝒬 and suppose that (z,v₀) is not good.* Both ends are 1-free, and in 5.4 𝖨=[z+K₈,v₀−K₈]. Since v₁>α, we have ω_g ≤ v₁, so ω_g,v₁ ∈ 𝖨. By Proposition 5.8 for all refined failing paths outside a set of measure ≤ 𝗁^{44} Π̂_{v₁} exists, Π_{v₁}=Π_{ω_g} up to 2w^{3/2}, and 𝗍_g ⊂ Π_{ω_g} up to 2w^{1/4}. So 𝖺 is true for them, a contradiction. (By (5.5) there is Σ ∈ 𝒮_w° with y_{v₁},x_{v₁} ∈ Σ^{[w⁴]}, so that Π̂_{v₁} exists.) *Let 𝖺 be true on 𝒬 and suppose that (z⁺,v₁) is not good.* The time z⁺ lies in g, v₁ is 1-free. By Lemma 5.10 for most failing paths 𝗍_{z⁺} is not contained in Π_{v₁} up to w^{1/10}. But 𝗍_{z⁺}=𝗍_g up to w^{1/3}, and 𝖺 is true. This is a contradiction.
+
+(B0),(B1) *Suppose that (z⁺,v) is not good.* Both ends are 1-pure. By Lemma 5.2 𝗍_{z⁺} ⊥ 𝗍_v up to w^{1/5} for most failing paths, where 𝗍_{z⁺}=𝗍_g, 𝗍_v=𝗍_{g_c} up to w^{1/3}. If g_c=g, this is impossible. If g_c≠g, then 𝖻 is true for these paths.
+
+(B2) The time u=z is 1-free, v is 1-pure, and c=i_c is a time as in Lemma 5.4: i_c is 1-free, i_c+1,…,v are 1-pure, i_c−z ≥ ω_g−α ≥ K₃ and v−i_c ≥ K/4. So N is defined, and u°=z, v°=i_c. By (6.2) and 𝖻 there is a 0-free time in [ω_g,i_c]. *Let i₀ be the last one.* We consider the set 𝓧₁ of all pairs of a refined failing path (y;l,𝐦,R) and a word R̄ ∈ 𝖣₁′(𝐦), for which the chord b=b(R,R̄) is long and |P_N𝗍_g|>w^{1/16}. (|P_Nf| for a unit vector f of the line; this does not depend on the time.) Let 𝐤=e_{i₀+1}⋯e_v, R̂=(e_{i₀+1},…,e_n), and let
+
+ t(R̂,R̄)=O_𝐤R(J(p_R−q_𝐤)−J(p_{R̄}−q_𝐤)).
+
+As |q_𝐤−q_𝐦| ≤ Cr^{v−i₀} ≤ Cϱ^{1/5}, this is up to ϱ^{1/6} the value at x_{i₀} of the line along the orbit with the value Rb at y_v. This line is contained in N up to 2ϱ^{1/10} by Proposition 5.5(b), and by Lemma 5.1(b) it is equal to 𝗍_v, that is to 𝗍_{g_c}, up to 2w^{1/4}, except for a set of measure ≤ w^{β/60}. By 𝖻 it is orthogonal to 𝗍_g up to 2w^{1/7}. *Now N and 𝗍_g are known from the left:* by Proposition 5.5(c) N_{i₀} has distance ≤ w^{25} from n_{i₀}(l̂,ν) for one of ≤ 𝗁^{-150} indices ν, l̂=(y;e₁,…,e_{i₀}), as i₀ ≥ ω_g ≥ z+K₈; and by 4.2 the value of 𝗍_{ω_g−1} at y_{ω_g−1} is up to Cw^{2/5} a function of y_{ω_g−1}, so its value at y_{i₀} is up to Cw^{2/5} a function 𝗀(l̂) of l̂. Let n(l̂,ν) be the line in the plane n_{i₀}(l̂,ν) that is orthogonal to the projection of 𝗀(l̂) to this plane, if this projection has norm ≥ ½w^{1/16} (and a fixed line otherwise). In the two-dimensional space N a line that is orthogonal to P_N𝗍_g up to 3w^{1/7} has distance ≤ Cw^{1/7−1/16} from the orthogonal complement of P_N𝗍_g in N. Hence for the elements of 𝓧₁, with some ν,
+
+ d(R_{x_{i₀}−y_{i₀}}n(l̂,ν),t(R̂,R̄)) ≤ Cw^{1/7−1/16} ≤ w^{1/22} ≤ w₀⁶.
+
+*We apply Lemma 4.2 at the time i₀ and the level w₀.* The pair (y_{i₀},x_{i₀}) is w₀-free, since i₀ is 0-free. All times i₀+1,…,i_c+1 are 0-pure (i_c+1 is 1-pure), so by Lemma 4.1 at the level w₀ the line dir_{i₀+1}(L), L ∈ H_{w₀}, y_{i₀+1},x_{i₀+1} ∈ L^{[2w₀]}, is equal to 𝗍_{i_c+1}^{w₁}=𝗍_{g_c} up to Cw₀^{1/3}, and (R) holds. So 𝓧₁ has a measure ≤ 2w₀^{ω₁/7}. (This bound contains three sets: the set from Lemma 4.2 at the level w₀, for all ≤ 𝗁^{-150} indices ν together, which has measure ≤ w₀^{ω₁/7}; the exceptional set of Lemma 5.1(b), ≤ w^{β/60}; and the exceptional sets of Lemma 4.1 for the levels w₀ and w₁, which are used for the equality dir_{i₀+1}(L)=𝗍_{g_c}, ≤ w₀^{β/21}. As ω₁=10^{-6}β and w=w₀^A, the last two are ≤ ½w₀^{ω₁/7} each.) For every refined failing path the R̄ with a long chord b(R,R̄) have m^+-measure ≥ 𝗁/2. So the refined failing paths with |P_N𝗍_g|>w^{1/16} have a measure ≤ 4𝗁^{-1}w₀^{ω₁/7}+w^{β/60} ≤ w₀^{ω₁/8}.
+
+(B3) *Suppose that (z,v) is not good.* We have 𝖨=[z+K₈,i_c−K₈]. If there is no 1-free time i ∈ [ω_g,i_c−K₈], then 𝖼 is true. Otherwise ω_g ∈ 𝖨. By Proposition 5.8 for most refined failing paths the planes Π̂_i exist for all 1-free i ∈ [ω_g,i_c−K₈], they are all equal to N, or all equal to N^⊥, up to 2w^{3/2}, and 𝗍_g ⊂ Π_{ω_g} up to 2w^{1/4}. By (B2) 𝗍_g ⊂ N^⊥ up to w^{1/16}. So Π_{ω_g}=N is impossible, and Π_i=N^⊥ for all these i. By Proposition 5.5(b) 𝗍_{g_c}=𝗍_v ⊂ N up to 2w^{1/5}. So 𝖼 is true for these paths. ∎
+
+**6.4 A long gap near the end of the window.** We need the mirror image of a part of Proposition 6.1.
+
+**Proposition 6.2.** *Let 𝒬 be a class on which all basic functions are constant. Let z ∈ [N₀,4N₀] be a 1-free time and g=(α,ω_g) a gap with z−3K₈ ≤ ω_g ≤ z, |g| ≥ K₃. Suppose that all other functions used for 𝒬 have ranges in (ω_g−19K,∞). Let z^-=ω_g−K₈, J^-=[z−N₀+K,z−N₀+2K]. Then one of the following statements holds.*
+
+(A^-) *There are 1-free times u₀,u₁ ∈ J^-, u₁−u₀ ≥ K/2. Let 𝖺^- be the statement over [u₁,α+1]: "Π̂_{u₁} exists, and 𝗍̂_{α+1} ⊂ Π̂_{u₁} up to w^{1/9}." If 𝖺^- is wrong on 𝒬, then (u₀,z) is good for 𝒬. If 𝖺^- is true on 𝒬, then (u₁,z^-) is good for 𝒬.*
+
+(B^-) *There is a time u ∈ J^- such that all times in [u,u+K/4) are 1-pure. Let ω_u ≤ ω_g be the first 1-free time after u; so ω_u−u ≥ K/4. If ω_u=ω_g, then (u,z^-) is good for 𝒬. If ω_u<ω_g, then ω_u ≤ α; let 𝖻^- be the statement over [ω_u−1,α+1]: "𝗍̂_{ω_u−1} ⊥ 𝗍̂_{α+1} up to w^{1/7}." If 𝖻^- is wrong on 𝒬, then (u,z^-) is good for 𝒬. If 𝖻^- is true on 𝒬, and if (u,z) is not good for 𝒬, then* 𝗍_g ⊂ N up to w^{1/16} *for all refined failing paths of (u,z) outside a set of measure ≤ w₀^{ω₁/8}.*
+
+*The windows have K ≤ K′ ≤ 3K and a splitting with* 𝖨_h ⊂ (ω_g−K₃+20K,ω_g−20K]*, and all functions used for 𝒬, and* 𝖺^-,𝖻^-*, are compatible with it.*
+
+*Proof.* This is the proof of Proposition 6.1 (A), (B0)–(B2) after the exchange of left and right. (It is written out in full in `AUDIT-D-GAP-EVEN-DIMENSIONS.md`, Section 6, for all d=2p+2; this is that proof for d=4, in the notation of this text.)
+
+*The windows.* If the 1-free times in J^- lie in an interval of length <K/2, then J^- contains an interval of 1-pure times with ≥ K/4 elements, and we take for u its first element; so (A^-) or (B^-) holds. In (B^-) the time ω_g is 1-free and >u+K/4, so ω_u exists and u+K/4 ≤ ω_u ≤ ω_g. We have u ∈ J^- and v ∈ {z,z^-}, z−4K₈ ≤ z^- ≤ z−K₈, so K ≤ K′=N₀−v+u ≤ 2K+4K₈ ≤ 3K, u ≥ K and v ≤ 4N₀. The intervals 𝖨_h of length 6K′ with distances ≥ 6K′ fit into (ω_g−K₃+20K,ω_g−20K], since (2k−1)·18K ≤ 60kK ≤ K₃−40K; and u+6K′ ≤ z−N₀+20K ≤ ω_g−K₃+20K, v−6K′ ≥ z^-−18K ≥ ω_g−20K. *Ranges:* those of 𝖺^-,𝖻^- lie in (−∞,α+1+K], and α+1+K ≤ ω_g−K₃+20K, so they can meet only (−∞,u]. The other functions have ranges in (ω_g−19K,∞), which can meet only (v,∞).
+
+(A^-) *Let 𝖺^- be wrong on 𝒬 and suppose that (u₀,z) is not good.* Both ends are 1-free, and in 5.4 𝖨=[u₀+K₈,z−K₈]. The time u₁ is 1-free and <ω_g, so u₁ ≤ α; and α ≤ ω_g−K₃ ≤ z−K₈. So u₁,α ∈ 𝖨. By Proposition 5.8 for all refined failing paths outside a set of measure ≤ 𝗁^{44} Π̂_{u₁} exists, Π_{u₁}=Π_α up to 2w^{3/2}, and 𝗍_g ⊂ Π_α up to 2w^{1/4} (the last claim with i⁻=α, i⁺=ω_g). So 𝖺^- is true for them, a contradiction. *Let 𝖺^- be true on 𝒬 and suppose that (u₁,z^-) is not good.* The time u₁ is 1-free, z^- lies in g. By the second claim of Lemma 5.10 for most failing paths 𝗍_{z^-} is not contained in Π_{u₁} up to w^{1/10}. But 𝗍_{z^-}=𝗍_g up to w^{1/3}, and 𝖺^- is true. This is a contradiction.
+
+(B^-) *Suppose that (u,z^-) is not good.* Both ends are 1-pure. By Lemma 5.2 𝗍_u ⊥ 𝗍_{z^-} up to w^{1/5} for most failing paths. If ω_u=ω_g, then all times in [u,ω_g) are 1-pure, so 𝗍_u=𝗍_{z^-} up to w^{1/3}, and this is impossible. If ω_u<ω_g, then ω_u ≤ α, and 𝗍_u=𝗍_{ω_u−1}, 𝗍_{z^-}=𝗍_g up to w^{1/3}. So 𝖻^- is true for these paths. (All 1-pure times between u and ω_u lie in one gap, or before the first 1-free time; in both cases 𝗍_i is constant up to w^{1/3}.)
+
+*Let 𝖻^- be true on 𝒬, and suppose that (u,z) is not good.* The time u is 1-pure, z is 1-free, and c′=ω_u is a time as in Lemma 5.4′: ω_u is 1-free, u,…,ω_u−1 are 1-pure, ω_u−u ≥ K/4 and z−ω_u ≥ ω_g−α ≥ K₃. So N is defined, N(𝐦)=O_𝐦W(𝐦), and u°=ω_u, v°=z. By (6.2) and 𝖻^- there is a 0-free time in [ω_u,α]. *Let i₀ be the first one.* We consider the set 𝓧₁^- of all pairs of a refined failing path (y;l,𝐦,R) and an element (ȳ,l̄) ∈ 𝖣₁(𝐦)=𝖣(𝐦), for which the chord a=a(y,ȳ) is long and |P_{N^⊥}𝗍_g|>w^{1/16}. Let 𝐥=e_{u+1}⋯e_{i₀}, l̂=(y;e₁,…,e_{i₀}), R̂=(e_{i₀+1},…,e_n), and let
+
+ n(l̂,ȳ,l̄)=O_𝐥^{-1}R(J(y_u−p_𝐥)−J(ȳ_u−p_𝐥)).
+
+As |p_𝐥−p_𝐦| ≤ Cr^{i₀−u} ≤ Cϱ^{1/5}, this is up to ϱ^{1/6} the value at y_{i₀} of the line along the orbit with the value Ra at x_u. This line is contained in N^⊥ up to 2ϱ^{1/10} by Proposition 5.5(b), and by Lemma 5.1(b) it is equal to 𝗍_u, that is to 𝗍_{ω_u−1}, up to 2w^{1/4}, except for a set of measure ≤ w^{β/60}. By 𝖻^- it is orthogonal to 𝗍_g up to 2w^{1/7}. *Now N^⊥ and 𝗍_g are known from the right:* by Proposition 5.5(c) N_{i₀}^x has distance ≤ w^{25} from t_{i₀}(R̂,ν′) for one of ≤ 𝗁^{-150} indices ν′, as i₀ ≤ α ≤ z−K₈; and by 4.2 the value of 𝗍_{α+1} at x_{α+1} is up to Cw^{2/5} a function of x_{α+1}, so its value at x_{i₀} is up to Cw^{2/5} a function 𝗀(R̂) of R̂, as i₀<α+1. Let t(R̂,ν′) be the line in the plane t_{i₀}(R̂,ν′)^⊥ that is orthogonal to the projection of 𝗀(R̂) to this plane, if this projection has norm ≥ ½w^{1/16} (and a fixed line otherwise). In the two-dimensional space N^⊥ a line that is orthogonal to P_{N^⊥}𝗍_g up to 3w^{1/7} has distance ≤ Cw^{1/7−1/16} from the orthogonal complement of P_{N^⊥}𝗍_g in N^⊥. Hence for the elements of 𝓧₁^-, with some ν′,
+
+ d(R_{x_{i₀}−y_{i₀}}n(l̂,ȳ,l̄),t(R̂,ν′)) ≤ Cw^{1/7−1/16} ≤ w^{1/22} ≤ w₀⁶.
+
+*We apply Lemma 4.2 with the condition (L) at the time i₀ ≥ 1 and the level w₀.* The pair (y_{i₀},x_{i₀}) is w₀-free, since i₀ is 0-free. All times ω_u−1,…,i₀−1 are 0-pure (ω_u−1 is 1-pure), so by Lemma 4.1 at the level w₀ the line dir_{i₀−1}(L), L ∈ H_{w₀}, y_{i₀−1},x_{i₀−1} ∈ L^{[2w₀]}, is equal to 𝗍_{ω_u−1}^{w₁} up to Cw₀^{1/3}, and (L) holds. So 𝓧₁^- has a measure ≤ 2w₀^{ω₁/7}; as in (B2), this contains the exceptional sets of Lemma 5.1(b) and of Lemma 4.1 for both levels. For every refined failing path the (ȳ,l̄) with a long chord a(y,ȳ) have m^--measure ≥ 𝗁/2. So the refined failing paths with |P_{N^⊥}𝗍_g|>w^{1/16} have a measure ≤ 4𝗁^{-1}w₀^{ω₁/7}+w^{β/60} ≤ w₀^{ω₁/8}. For the others 𝗍_g ⊂ N up to w^{1/16}. ∎
+
+**6.5 The tree.** Let 𝒬 be a class on which the basic functions are constant and which is not small.
+
+**Case 1: there is no 1-free time in [0,N₀].** The window (0,N₀−2K) is good: otherwise by Lemma 5.2 𝗍_0 ⊥ 𝗍_{N₀−2K} up to w^{1/5} for most failing paths, but both lines agree up to w^{1/3} by Lemma 4.1. (The intervals 𝖨_h can be chosen in the middle of the window.)
+
+**Case 2: there is a 1-free time in [0,N₀], and all gaps that contain a time in [N₀,2N₀] have a length <K₄.** Then every interval of K₄ consecutive times in [N₀,2N₀] contains a 1-free time. We pass to the scale K_S=1000K₄; so K₈=K₄, w=w_S, 𝗁=ϱ_S^{10ω}, ϱ_S=r^{K_S}. As new functions we use "i is w_S-free", 0 ≤ i ≤ 5N₀, with the points X_i^\*,Y_i^\* belonging to K_S letters. As w_S=w₁^{(5/4)^q}, Lemma 1.6 shows as in 6.2 that every 1-free time is w_S-free in a class which is not small (the exceptional set has measure ≤ Cw₁^{3ω₁/4} ≤ w₀^{ω₁/9}). (If i is w_S-pure for a path, then y_i,x_i ∈ L^{[2w_S]} with L ∈ H_{w_S}; outside the exceptional set L ∈ H_{w₁} by Lemma 1.6 (q steps); the points Y_i^\*,X_i^\* of the scale K have distance ≤ Cr^K from y_i,x_i, so they lie in L^{[2w_S+Cr^K]} ⊂ L^{[w₁]}, as w_S ≤ w₁^{5/4}. So i is 1-pure.) Let
+
+ u₀=*the first w_S-free time* ≥ N₀, u₁=*the first w_S-free time* ≥ u₀+K_S/2,
+ v₀=*the last w_S-free time* ≤ u₀+N₀−K_S, v₁=*the last w_S-free time* ≤ v₀−K_S/2.
+
+So N₀ ≤ u₀<u₁<v₁<v₀ ≤ 2N₀, and for the windows (u₀,v₀) and (u₁,v₁) K_S ≤ K′ ≤ 2K_S+3K₄ ≤ 3K_S. For each of the two windows we choose a splitting with all 𝖨_h in (u₁+20K_S,v₁−20K_S]; there is enough space, because v₁−u₁ ≥ N₀−3K_S=(10⁴k−3)K_S. All functions with ranges of length ≤ 3K_S ≤ 6K′ are compatible with it. Consecutive w_S-free times i<i⁺ in [N₀,2N₀] satisfy i⁺−i ≤ K₄. For these, if u₁ ≤ i<i⁺ ≤ v₁, let 𝖽(i,i⁺) be the statement over [i,i⁺]: "Π̂_i and Π̂_{i⁺} exist, and Π̂_i=Π̂_{i⁺} up to w." The ranges have length ≤ 2K_S+K₄.
+
+*If one of the statements 𝖽(i,i⁺) is wrong on 𝒬, then (u₀,v₀) is good.* Otherwise, as u₀,v₀ are w_S-free, Proposition 5.8 can be used with 𝖨=[u₀+K₄,v₀−K₄] ⊃ [u₁,v₁], and for most failing paths all Π̂_i, i ∈ [u₁,v₁] w_S-free, exist and are equal to N, or are all equal to N^⊥, up to 2w^{3/2}.
+
+*If all statements 𝖽(i,i⁺) are true on 𝒬, then (u₁,v₁) is good.* Otherwise let N be the plane of Proposition 5.5 for (u₁,v₁). By Lemma 5.9 with 𝓣(𝐦)=𝒮_w°, Π_{u₁}=N^⊥ and Π_{v₁}=N up to w for most failing paths. But Π_{u₁}=Π_{v₁} up to Cw along the orbit. This is a contradiction, as N and N^⊥ have distance 1.
+
+**Case 3: there is a 1-free time in [0,N₀], and there is a gap j=(z,t) with |j| ≥ K₄ that contains a time in [N₀,2N₀].** Then z<2N₀, t>N₀ (or t=∞). We return to the scale K, w=w₁, and apply Proposition 6.1 to z and g=j (so α=z). Either 𝒬 is finished after the use of 𝖺, 𝖻, 𝖼, or we are in the case (B), and 𝖻 and 𝖼 are true on 𝒬. *We keep the notation v ∈ J=[z+N₀−2K,z+N₀−K], g_c=(i_c,ω_c), i_c ≥ t.* So t<∞, and for the paths of 𝒬 outside a set of measure ≤ w^{ω₁/3}
+
+(6.3) 𝗍_j ⊥ 𝗍_{g_c} up to 2w^{1/7}, *and for every 1-free i ∈ [t,i_c−K₈] the plane Π_i exists, and* 𝗍_j ⊂ Π_i, Π_i ⊥ 𝗍_{g_c} up to 2w^{1/18}.
+
+The ranges of 𝖻,𝖼 lie in (t−1−K,i_c+1+K].
+
+**Case 3.1: i_c ≤ t+3K₈.** By (6.2), (6.3) there is a 0-free time in [t,i_c]. Let z′ be the last one. It is 1-free, N₀<t ≤ z′ ≤ i_c<v ≤ 3N₀. We apply Proposition 6.2 to z′ (in the place of z) and the gap g=j, ω_g=t; the functions 𝖻,𝖼 have ranges in (t−19K,∞). Either 𝒬 is finished after the use of 𝖺^-,𝖻^-, or we are in the case (B^-), and 𝖻^- is true on 𝒬. *Then (u,z′) is good for 𝒬.* Suppose that this is wrong. By Proposition 6.2
+
+ 𝗍_j ⊂ N up to w^{1/16}
+
+for most refined failing paths. *The next gap is also in N:* i_c+1 ∈ [z′,z′+4K₈] is 1-pure, so by Lemma 5.11(a), for v=z′, 𝗍_{g_c} ⊂ N up to 3w^{1/4}, and there is B ∈ 𝔖(Y_{z′}^\*) with dir_{z′}(B)=N up to ϱ^{1/23}. With (6.3) we see that 𝗍_{g_c} has distance ≤ Cw^{1/16} from the line in N that is orthogonal to P_N𝗍_j. *This line is known from the left at the time z′:* the value of 𝗍_{t−1}=𝗍_j at y_{z′} is a function of l̂=(y;e₁,…,e_{z′}) up to Cw^{2/5}, and the value of dir_{z′}(B) at y_{z′} is a function of l̂ and of the index B. The value of 𝗍_{i_c+1} at x_{z′} is a function of R̂=(e_{z′+1},…,e_n) up to Cw^{2/5}. As Cw^{1/16} ≤ w₀⁶, z′ is 0-free, and the times z′+1,…,i_c+1 are 0-pure, Lemma 4.2 (with the condition (R), at the level w₀) shows, as in the proof of (B2), that the paths with these properties have a measure ≤ 2w₀^{ω₁/7}. This is a contradiction.
+
+**Case 3.2: i_c>t+3K₈.** Then t ∈ [t,i_c−K₈], and (6.3) is not empty.
+
+(x1) *Suppose that there is a 1-free time i in [i_c−2K₈,i_c−K₈].* By (6.3) Π_i exists and Π_i ⊥ 𝗍_{g_c} up to 2w^{1/18}.
+
+(x2) *Suppose that there is no such time.* As t<i_c−2K₈ and i_c are 1-free, there is a gap g_a=(i₁,i₅) with t ≤ i₁<i_c−2K₈, i_c−K₈<i₅ ≤ i_c. By (6.3) Π_{i₁} exists and Π_{i₁} ⊥ 𝗍_{g_c} up to 2w^{1/18}. By Lemma 5.7(b) 𝗍_{g_a} ⊂ Π_{i₁} up to 2w^{1/4}. So for all paths of 𝒬 outside a set of measure ≤ w^{ω₁/4}
+
+(6.4) 𝗍_{g_a} ⊥ 𝗍_{g_c} up to w^{1/19},
+
+and by (6.2) there is a 0-free time in [i₅,i_c].
+
+*Case 3.2.1: |g_c| ≥ K₃.* We apply Proposition 6.1 again, with g=g_c, α=i_c, and with
+
+ z̃=i in the case (x1), z̃=*the first 0-free time in* [i₅,i_c] in the case (x2)
+
+in the place of z. The hypotheses hold: z̃ is 1-free, i_c−3K₈ ≤ z̃ ≤ i_c ≤ 3N₀, and the functions 𝖻,𝖼 used before have ranges in (−∞,i_c+1+K] ⊂ (−∞,α+19K]. We write 𝖺̃,𝖻̃,ṽ,g̃_c for the objects of this second application. Either 𝒬 is finished after the use of 𝖺̃,𝖻̃, or we are in the case (B), g̃_c≠g_c, and 𝖻̃ is true on 𝒬. *Then (z̃,ṽ) is good for 𝒬.* Suppose that this is wrong. By (B2) 𝗍_{g_c} ⊂ N^⊥ up to w^{1/16} for most refined failing paths of (z̃,ṽ).
+
+In the case (x1) Lemma 5.9 with u=z̃=i and 𝓣(𝐦)=𝒮_w° gives Π_i=N^⊥ up to w. So 𝗍_{g_c} ⊂ Π_i up to 2w^{1/16}, but Π_i ⊥ 𝗍_{g_c} up to 2w^{1/18}. This is a contradiction.
+
+In the case (x2) the time i₅−1 lies in g_a, and z̃−4K₈ ≤ i₅−1<z̃. By Lemma 5.11(b), for u=z̃, 𝗍_{g_a} ⊂ N^⊥ up to 3w^{1/4}, and there is B ∈ 𝔖(X_{z̃}^\*) with dir_{z̃}(B)=N^⊥ up to ϱ^{1/23}. With (6.4) we see that 𝗍_{g_a} has distance ≤ Cw^{1/19} from the line in N^⊥ that is orthogonal to P_{N^⊥}𝗍_{g_c}. This line is known from the right at the time z̃, since i_c+1>z̃: its value at x_{z̃} is up to Cw^{1/19} a function of R̂=(e_{z̃+1},…,e_n) and of the index B. The value of 𝗍_{i₅−1} at y_{z̃} is up to Cw^{2/5} a function of l̂=(y;e₁,…,e_{z̃}). The time z̃ is 0-free, and the times i₅−1,…,z̃−1 are 0-pure. By (3.1) Cw^{1/19} ≤ w₀⁶. So Lemma 4.2 with the condition (L), at the level w₀, shows that the paths with these properties have a measure ≤ 2w₀^{ω₁/7}. This is a contradiction.
+
+*Case 3.2.2: |g_c|<K₃.* Then ω_c<∞ is 1-free and v<ω_c<v+K₃. We consider the window
+
+ (z^♯,ω_c), z^♯=ω_c−N₀+3K, *so* K′=3K, z+K ≤ z^♯ ≤ z+2K+K₃.
+
+As |j| ≥ K₄=100K₃, the times z^♯,…,z^♯+2K₃ lie in the gap j. We choose the intervals 𝖨_h in (z^♯+20K,z^♯+K₃−20K]; the functions 𝖻,𝖼 have ranges in (t−1−K,∞), so they are compatible with this splitting. *The window (z^♯,ω_c) is good for 𝒬.* Suppose that this is wrong. The left end is 1-pure, the right end is 1-free, and t is the first 1-free time after z^♯; t−z^♯ ≥ K/4 and ω_c−t ≥ v−i_c ≥ K/4. So we can use Proposition 5.8 with u°=c′=t, v°=ω_c, 𝖨=[t+K₈,ω_c−K₈]. We have i_c ∈ 𝖨, since i_c>t+3K₈ and i_c ≤ v−K/4. Therefore, for most refined failing paths, the planes Π_i of all 1-free times i ∈ 𝖨 exist and agree up to 2w^{3/2}, and
+
+ 𝗍_{g_c} ⊂ Π_{i_c} up to 2w^{1/4}.
+
+In the case (x1) the time i belongs to 𝖨. So 𝗍_{g_c} ⊂ Π_i up to 3w^{1/4}, but Π_i ⊥ 𝗍_{g_c} up to 2w^{1/18}. This is a contradiction. In the case (x2) i₅ belongs to 𝖨, and by Proposition 5.8 also 𝗍_{g_a} ⊂ Π_{i₅} up to 2w^{1/4}. So 𝗍_{g_a} and 𝗍_{g_c} are contained in the same plane Π=Π_{i₅}=Π_{i_c}, and by (6.4) 𝗍_{g_c} has distance ≤ Cw^{1/19} from the line in Π that is orthogonal to P_Π𝗍_{g_a}. Let i₀ be the last 0-free time in [i₅,i_c]. Then this line is known from the left at the time i₀: Π=dir_{i₅}(Σ) for one of ≤ 2𝗁^{-2000} elements Σ of 𝒮_w°, and the values of dir_{i₅}(Σ) and of 𝗍_{i₅−1} at y_{i₀} are functions of l̂=(y;e₁,…,e_{i₀}) (and of Σ) up to Cw^{2/5}. Again Lemma 4.2 with the condition (R) at the level w₀ (the times i₀+1,…,i_c+1 are 0-pure) shows that these paths have a measure ≤ 2w₀^{ω₁/7}, a contradiction.
+
+So all classes can be finished, and Proposition 3.2 is proved. ∎
+
+*Remark.* `AUDIT-D-GAP-DIMENSION-FOUR.md`, Section 4, contains a second derivation of (B2) and of Case 3.2 from one lemma, which gives all five uses of Lemma 4.2 in this section without chords.
+
+*Remark (where d=4 is used).* Two orthogonal subspaces V and N of R⁴ which are both not one-dimensional are planes with V^⊥=N; this is Lemma 5.3. If one of them is a line, the other one could be a 3-space, and here Lemma 4.2 and Lemma 5.4 are needed. For d ≥ 5 there are more possibilities for the dimensions, and the planes N,N^⊥ do not have to be determined by each other.
+
+## 7. From Proposition 3.2 to Theorem A
+
+This is [D3, §8] with other lengths. We repeat the steps and give the changes. Let Γ be as in Theorem A, orientation preserving, with the notation of Section 3; n=7N₀, r=T^{-1/N₀}, and all windows (u,v) of Proposition 3.2 satisfy 0 ≤ u<v ≤ 4N₀, v−u ≥ N₀−3K_S.
+
+**7.1 Distributions.** *(H) Let s ∈ C∖R be a resonance of X=Γ\H⁵, that is a pole of R(s)=(Δ−s(4−s))^{-1}. There is a distribution 0≠ω ∈ 𝒟′(S⁴), supp ω ⊂ Λ, such that u(x)=∫P(x,y)^sω(y)dS(y) is Γ-invariant on H⁵.* As in [D3, 8.1] this is taken from C. Hadfield, arXiv:1708.01200v1, Section 6, which treats convex cocompact groups without elliptic elements in SO₀(1,n+1) for every n; here n=4, m=0, j=1, λ₀=s−4. (`AUDIT-C-GAP-DIMENSION-THREE.md`, §3(c), checks this source for every n; its §4.5 gives a direct argument for (H) for every n; its §4.1, written for d=3, proves the passage from the main estimate to the gap without (H), and `AUDIT-B-GAP-EVEN-DIMENSIONS.md`, Section 4.3, does this for every d.) By [D3, Lemma 21], whose proof does not depend on the dimension, there is a compactly supported distribution 0≠f ∈ 𝒟′(R⁴), supp f ⊂ Λ, with
+
+(7.1) f(φ)=f(|γ′|^s·φ∘γ) for γ ∈ Γ and φ ∈ C^∞ near Λ.
+
+Let 0<ε<½, s=σ+iT, δ−ε ≤ σ ≤ δ, T large; constants C do not depend on s. By [D3, 8.2] f extends to C¹-functions near Λ. For y ∈ Λ, c>0 let F_c^\*(y)=sup|f(|·−y|^{-2s}φ)|, the supremum over all φ ∈ C¹(R⁴) with ‖φ‖\_{C¹} ≤ 1, φ=0 on B(y,c), and F_max=sup_{y ∈ Λ}F_{2c₂}^\*(y). As in [D3, 8.2], 0<F_max<∞. Iteration of (7.1) with the partition of unity [D3, (4.1)] gives, for φ as in the definition of F_{2c₂}^\*(y) and m ≤ n,
+
+(7.2) f(|·−y|^{-2s}φ)=Σ_𝐞|(g^{-1})′(y)|^sf(|·−g^{-1}(y)|^{-2s}Φ_𝐞), g=e₁⋯e_m,
+
+where only those 𝐞 contribute for which (y;𝐞) is a path (of length m), and Φ_𝐞=c_𝐞(φ)w_{e_m}+O_{C¹}(r), c_𝐞(φ)=φ(p_{e₁})∏_{i<m}w_{e_i}(p_{e_{i+1}}); each value of f on the right side is ≤ CF_max, and |(g^{-1})′(y)| ∈ [cr^m,Cr^m].
+
+**7.2 The lower bound.** Let {Q_j} be a finite partition of Λ into non-empty Borel sets of diameter ≤ ϵ₁/T, y_j ∈ Q_j, where ϵ₁>0 is a small constant. By [D3, Lemma 22] (its proof uses (7.2) with m=2N₀ only)
+
+(7.3) F_max ≤ CT^{2ε}Σ_jμ(Q_j)F_{5c₂/2}^\*(y_j).
+
+**7.3 The upper bound.** *We claim that*
+
+(7.4) Σ_jμ(Q_j)F_{5c₂/2}^\*(y_j) ≤ CT^{7ε}F_max(Σ_𝒬𝒮(𝒬;u_𝒬,v_𝒬)+r),
+
+*where 𝒬 runs through the sets of Proposition 3.2 and (u_𝒬,v_𝒬) are their windows.*
+
+*Proof.* As in [D3, 8.4] there are functions ϑ on Λ, |ϑ|=1, and φ_y, ½φ_y admissible for F_{2c₂}^\*(y), ϑ constant on each Q_j, with ½Σ_jμ(Q_j)F_{5c₂/2}^\*(y_j) ≤ I:=∫ϑ(y)f(|·−y|^{-2s}φ_y)dμ(y). We use (7.2) with m=n. Let R₀=e_{4N₀+1}⋯e_n (3N₀ letters), y\* ∈ Λ a point with |y\*−p_{e_{4N₀+1}}| ≥ c₂ that depends only on e_{4N₀+1}, z\*=R₀^{-1}(y\*) ∈ Λ and G=f(|·−z\*|^{-2s}w_{e_n}); so |G| ≤ CF_max. For a path (y;𝐞), g=e₁⋯e_n, both g^{-1}(y) and z\* are within CT^{-3} of q_{R₀}, so f(|·−g^{-1}(y)|^{-2s}w_{e_n})=G+O(rF_max), as |s|T^{-3} ≤ r. Since Σ_𝐞|(g^{-1})′(y)|^σ ≤ Cr^{n(σ−δ)} ≤ CT^{7ε},
+
+ I=∫ϑ(y)Σ_{𝐞:(y;𝐞) path}|(g^{-1})′(y)|^sc_𝐞(φ_y)G(e_{4N₀+1},…,e_n)dμ(y)+O(T^{7ε}rF_max).
+
+We split the paths into the sets 𝒬, fix one of them with its window (u,v), and write 𝐞=(l,𝐦,R). As v ≤ 4N₀, *G is a function of R.* Let y′=l^{-1}(y), E_𝐦(y′,x)=⟨J(y′−p_𝐦),O_𝐦J(x−q_𝐦)⟩. As in [D3, 8.4]
+
+ |(g^{-1})′(y)|=|(l^{-1})′(y)|·λ_R|𝐦′(p_R)|·|y′−𝐦(p_R)|^{-2}, |y′−𝐦(x)|^{-2s}=|y′−p_𝐦|^{-2s}(e^{2iTλ_𝐦E_𝐦(y′,x)}+O(λ_𝐦+Tλ_𝐦²)).
+
+Here λ_𝐦+Tλ_𝐦² ≤ CT^{-1+6K_S/N₀} ≤ Cr, because v−u ≥ N₀−3K_S. For |x−p_R| ≤ C₃r^{n−v} we have Tλ_𝐦|E_𝐦(y′,x)−E_𝐦(y′,p_R)| ≤ CTr^{n−u} ≤ CT^{-2}, since n−u ≥ 3N₀. So p_R may be replaced by x with an error O(r). The coefficient c_𝐞(φ_y) is a product of φ_y(p_{e₁}) and of functions of two neighbouring letters, so it has the form c′(y,l,𝐦)c″(𝐦,R) with bounded factors. We substitute y=l(y′), dμ(y)=|l′(y′)|^δdμ(y′), and put
+
+ α_𝐦(y′)=Σ_l1[(l(y′),l,𝐦) ∈ 𝒬^-]ϑ(ly′)c′(ly′,l,𝐦)|l′(y′)|^{δ−s}|y′−p_𝐦|^{-2s},
+ β_𝐦(x)=Σ_R1[(𝐦,R) ∈ 𝒬^+]c″(𝐦,R)G(R)(λ_R|𝐦′(p_R)|)^s1[|x−p_R| ≤ C₃r^{n−v}]/μ(B(p_R,C₃r^{n−v})).
+
+(Here we use that 𝒬 is admissible for (u,v).) They vanish outside Y(𝐦) and X(𝐦). For given y′ there are ≤ C words l in the sum and |l′(y′)| ∈ [cr^{-u},Cr^{-u}]; for given x there are ≤ C words R. So |α_𝐦| ≤ Cr^{-u(δ−σ)}, |β_𝐦| ≤ CF_maxr^{(v−u)δ}r^{-(n−u)(δ−σ)}. The part of I that belongs to 𝒬 is Σ_𝐦∫∫α_𝐦(y′)β_𝐦(x)(e^{2iTλ_𝐦E_𝐦(y′,x)}+O(r))dμdμ, and r^{-n(δ−σ)} ≤ T^{7ε}. By (3.4) and Σ_𝐦r^{(v−u)δ} ≤ C it is ≤ CT^{7ε}F_max(𝒮(𝒬;u,v)+r). ∎
+
+**7.4 Proof of Theorem A.** Let ε\*,N₀ be the numbers of Section 3 and 6 for η and ε(η)=min(ε\*,1/N₀)/20. They depend only on η.
+
+*Orientation preserving groups.* Suppose that s=σ+iT is a resonance, δ−ε(η) ≤ σ ≤ δ, |T| ≥ T₀(Γ,η). As R(s̄) is the complex conjugate of R(s), we may assume T>0. By (7.3), (7.4) and Proposition 3.2 with ε=ε(η)
+
+ F_max ≤ CT^{9ε}(T^{-ε\*}+T^{-1/N₀})F_max ≤ CT^{-ε}F_max, 0<F_max<∞,
+
+which is impossible if T₀ is large. For δ ≤ 2=d/2 there are no poles with Re s>δ, and there are only finitely many in {δ−ε(η) ≤ Re s ≤ δ, |Im s| ≤ T₀}. So i(Γ) ≥ ε(η).
+
+*The general case.* If Γ contains elements that reverse the orientation, we use the subgroup Γ⁺ of index 2, as in [D3, 8.5]: it has the same limit set and the same δ, and every pole of the resolvent for Γ is a pole of the resolvent for Γ⁺. ∎
+
+**7.5 Proof of Corollary 2.** Let S be the smallest round sphere that contains Λ_Γ, p=dim S ≤ 4. If p ≤ 3, this is [D3, Corollary 2] with δ₀=η. Let p=4. Then Γ preserves S, and it acts faithfully on the hyperbolic space H⁵ bounded by S as a torsion-free convex cocompact group Γ_S with the same limit set and the same exponent. If δ_Γ ≥ 3/2, then, as in the proof of [E, Corollary 3], i(Γ) ≥ e(Γ), and e(Γ) is the corresponding number e(Γ_S) for the group Γ_S in dimension 4, for which e(Γ_S) ≥ ε(4,½)>0 by [E, Theorem E] (if Λ_Γ=S, then e(Γ) ≥ 2). So let η ≤ δ_Γ<3/2. We argue as in [D3, 9.1]. We choose a point of S∖Λ_Γ as ∞; so S=R⁴∪{∞} ⊂ R^d∪{∞}, the points p_γ,q_γ are in R⁴, and λ_γ, O_γ|\_{R⁴} are the data of the element of Γ_S. We may pass to the subgroup of index ≤ 2 of the elements which preserve the orientation of H^{d+1}. *Proposition 3.2 is a statement on Γ_S only* (orientation reversing elements of Γ_S do no harm: in Sections 1–6 we used only O_γ ∈ O(4)). The statement (H) holds for S^d instead of S⁴, and gives 0≠f ∈ 𝒟′(R^d), supp f ⊂ Λ_Γ ⊂ R⁴, with (7.1) for φ ∈ C^∞(R^d). In 7.1–7.3 we now use C¹-functions on R^d, and the functions ψ_a,w_a for points of R^d; all points y,y′,y_j,z\*,x,p_R,p_𝐦,q_𝐦 are in R⁴, and the bilinear forms are those of Γ_S. As δ_Γ ≤ d/2, there are no poles with Re s>δ_Γ. ∎
+
+**7.6 Proof of Corollary 3.** If p_n ≤ 4 for infinitely many n, then Corollary 2 with d=D, η=min(δ,1) (if D ≥ 4 and p_n ≤ 4, then Λ_{Γ_n} is contained in a round 4-sphere of S^D) gives i(Γ_n) ≥ ε′(η)>0 for these n, a contradiction. ∎
+
+## 8. Complements
+
+**8.1 What is settled and what is not.** Let δ_Γ ≤ d/2. The improvement of the essential gap over the Patterson–Sullivan gap has a positive lower bound that depends only on d and on a positive lower bound of δ_Γ
+
+- for d ≤ 4 and all δ_Γ>0 (d=1: Bourgain–Dyatlov; d=2: P402; d=3: [D3]; d=4: this text; for δ_Γ ≥ 1+η′ with a fixed η′>0 also [E]);
+- for even d ≥ 6 and δ_Γ ≥ d/2−2+η′ (`NOTE-GAP-EVEN-DIMENSIONS.md`, proved later; for δ_Γ ≥ d/2−1+η′ also [E]); for odd d ≥ 5 and δ_Γ ≥ (d−3)/2+η′ ([U], [O]); here the bound depends on d and η′.
+
+*Open:* d ≥ 5 and δ_Γ ≤ ⌊(d−3)/2⌋, for example d=5 or 6 and δ_Γ ≤ 1, except for the groups of Corollary 2 and for the groups with a limit set in a round p-sphere, p<d, and with δ_Γ>⌊(p−3)/2⌋ ([O, Corollary 3] and the remark after its proof; `NOTE-GAP-EVEN-DIMENSIONS.md`, Corollary 3). We have neither a proof nor a family of groups *with δ_Γ bounded from below* for which the improvement degenerates. (If δ_Γ→0, it can degenerate, by the examples of Peng and Wu; see [C, §0].) Theorem 2.1 is valid for every d; it says that without cancellation the subspaces spanned by the two families of chords are orthogonal. For d ≥ 5 they need not be orthogonal complements of each other, and then they do not determine each other. By `NOTE-OBSTRUCTION-DIMENSION-FIVE.md`, for δ ≤ ⌊(d−2)/3⌋ (a dense set of exponents and the end point), this is a limitation of every argument that estimates classes of words separately, unless one has a new estimate for short sums; that note says nothing about other proofs.
+
+**8.2 What the proof depends on.** (a) [D3], the parts of Sections 1, 3 (Lemma 8(ii) and the proof of Lemma 9), 4, 6 and 8 that are named in the text (each part audited by one of three AI agents), and through it the formulas of [E, §1] and [E, Lemma 4]. (b) [C, Proposition 3], a counting estimate for the norms |γ′| that depends only on d and on a lower bound for δ (audited by one of two AI agents). (c) Steps 1–4 of the proof of [E, Proposition 1] in Section 2; they use the theorems of Balog–Szemerédi–Gowers, Plünnecke, Ruzsa and He–de Saxcé quoted in [E], [E, (T6)], which is [U, Proposition 3.1] with its proof in [U, Section 3], and Lemma 30 of W. He, arXiv:1611.09639v2 (quoted in [E, (T7)]). (d) Hadfield's theorem (H), or the direct argument for (H) in `AUDIT-C-GAP-DIMENSION-THREE.md`, §4.5. (e) For the corollaries, the cited results for other dimensions and exponents. No explicit value of ε(η) is given; it depends on the constants of a discretised sum-product theorem. T₀(Γ,η) is not uniform in Γ. The four audits of this text are described at its beginning.
+
+**8.3 What is new and what is due to others.** *New, as far as we know:* Theorem A for δ_Γ ≤ 1 and the uniformity of its bound for δ_Γ↓1; Corollaries 1–3; Theorem 2.1 (an inverse theorem for products of independent random conformal matrices without conditions on the two measures); the planes along the orbit, Lemmas 4.2, 5.4, 5.6 and Proposition 5.8; the decision tree of Section 6. *The words and paths, the bilinear forms and the deduction of the gap from them are those of [D3].* The credits of [D3, 9.4] and [O, 8.4] apply without change: the idea of the gain that depends only on δ and the use of the sum-product theorem for |γ′| are due to J. Bourgain and S. Dyatlov, arXiv:1704.02909v2 (d=1); cancellation in iterated transfer operators is Dolgopyat's method, used for gaps by Naud (surfaces) and Stoyanov (also in higher dimensions); A. Backus, J. Leng and Z. Tao, arXiv:2302.11708v3, use it for a fractal uncertainty principle in every dimension and obtain the gap from it; S. Baker, O. Khalil and T. Sahlsten, arXiv:2407.16699v3, use L²-flattening; both texts assume that Γ is Zariski dense. The gains in the last two papers depend on further constants of the group, and the latter ask for the removal of such a dependence. Qian Peng and Peiwei Wu (doi:10.5281/zenodo.25736469, version 1.0.1, 29 December 2026) prove an essential gap for every non-elementary convex cocompact hyperbolic manifold of dimension ≥ 3 with an explicit bound that depends on the regularity constant and the spread of the limit set, and show that no gain is common to all groups of a given dimension. The distributions on the limit set are taken from C. Hadfield, arXiv:1708.01200v1. The growth argument in Section 2 rests on W. He and N. de Saxcé, arXiv:1806.06375v3.
+
+**8.4 Search and checks.** The searches of 30 December 2026 that are described in [D3, 9.5] and [O, 8.5] covered every dimension d ≥ 3; except for our own notes, no result on an essential gap with an improvement that depends only on δ and d was found for d ≥ 3. *Checks.* The formulas (1.2), (1.5), (3.9) for k=1, (4.2), (4.3), the identity R_{x−y′}R_{x−y}=R_{y′−y}R_e and the planes in Lemma 1.2, and the formula for |y′−𝐦(x)|² in 7.3 were tested in floating-point arithmetic with random data for d=4, and some of the inequalities between exponents in (3.1), Lemmas 1.3, 2.4, 4.2, 5.1, 5.6, 5.11 and Proposition 6.1 with rational arithmetic (`checks/gap-dimension-four/check_d4.py`). This is a protection against misprints and no part of the proofs. After the text was complete, all sections were re-read line by line with the purpose of finding an error, and all exponents were computed again.

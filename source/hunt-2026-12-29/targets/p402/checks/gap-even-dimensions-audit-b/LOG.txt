@@ -1,0 +1,118 @@
+=== b_exponents.py
+cases: 2016  failures: 0
+  (4.4) rho<=w^3                      smallest margin (in units of the room h^1e-6): 2.38e+24
+  4.1 measure                         smallest margin (in units of the room h^1e-6): 5e+14
+  4.1 C r^-2 w<=w^{2/3}               smallest margin (in units of the room h^1e-6): 3e+16
+  4.1 w^{2/5}->w^{1/3}                smallest margin (in units of the room h^1e-6): 6e+15
+  4.1 beta/20->beta/21                smallest margin (in units of the room h^1e-6): 2.38e+13
+  4.2 C r^-2 w^{3/4}<=w^{7/10}        smallest margin (in units of the room h^1e-6): 4.5e+15
+  4.2 eps1=Cw^2<=w/2                  smallest margin (in units of the room h^1e-6): 9e+16
+  4.2 (iii) measure                   smallest margin (in units of the room h^1e-6): 7e+15
+  4.2 near pairs                      smallest margin (in units of the room h^1e-6): 1e+16
+  4.2 square                          smallest margin (in units of the room h^1e-6): 2e+09
+  4.2 indices                         smallest margin (in units of the room h^1e-6): 7.14e+07
+  4.3 sigma>=C eps                    smallest margin (in units of the room h^1e-6): 4.5e+16
+  4.3 measure                         smallest margin (in units of the room h^1e-6): 3e+15
+  4.3 use w^{7/2}                     smallest margin (in units of the room h^1e-6): 2.25e+17
+  3.3 M^{-3om}>=C h1                  smallest margin (in units of the room h^1e-6): 99.9
+  3.3 M^{-3/4}+tau<=rho^{1/2}         smallest margin (in units of the room h^1e-6): 5.96e+23
+  3.3 T^-2                            smallest margin (in units of the room h^1e-6): 4.76e+28
+=== b_geometry.py
+product formula                          4.485e-16
+(3.3) |y_i'-q|/r^{i'-i}                  4.301e-01
+(3.3) |x_i-p|/r^{i'-i}                   4.268e-01
+(4.2) first formula                      2.640e-13
+(4.3) d(U_i^x,O_g U_i')/r^{i'-i}         1.895e-01
+7.3 |(g^-1)'(y)| rel.                    9.992e-16
+kernel identity rel.                     6.661e-16
+7.3 phase error/(lam+T lam^2)            7.158e-02
+(3.9) error/tau                          5.217e-01
+(3.9) |p_m-p_a0|/tau                     4.179e-01
+(3.9) |q_m-q_ak|/tau                     4.145e-01
+=== b_reflections.py
+('A: b<=eps^1/2 -> S', 10, 4) 18 
+('A: b<=eps^1/2 -> S', 10, 5) 18.4 
+('A: b<=eps^1/2 -> S', 4, 1) 8.69 
+('A: b<=eps^1/2 -> S', 4, 2) 7.05 
+('A: b<=eps^1/2 -> S', 6, 2) 10.6 
+('A: b<=eps^1/2 -> S', 6, 3) 13.2 
+('A: b<=eps^1/2 -> S', 8, 3) 18.8 
+('A: b<=eps^1/2 -> S', 8, 4) 10.5 
+('B: a<=eps^1/2 -> B', 10, 4) 19.7 
+('B: a<=eps^1/2 -> B', 10, 5) 19.8 
+('B: a<=eps^1/2 -> B', 4, 1) 7.87 
+('B: a<=eps^1/2 -> B', 4, 2) 11.3 
+('B: a<=eps^1/2 -> B', 6, 2) 13.7 
+('B: a<=eps^1/2 -> B', 6, 3) 8.59 
+('B: a<=eps^1/2 -> B', 8, 3) 15.7 
+('B: a<=eps^1/2 -> B', 8, 4) 12.2 
+('C: else -> four circles', 10, 4) 2.4 
+('C: else -> four circles', 10, 5) 2.26 
+('C: else -> four circles', 4, 1) 2.14 
+('C: else -> four circles', 4, 2) 1.4 
+('C: else -> four circles', 6, 2) 2.57 
+('C: else -> four circles', 6, 3) 2.72 
+('C: else -> four circles', 8, 3) 2.45 
+('C: else -> four circles', 8, 4) 1.85 
+('d(R_e N,N2)/eps', 10, 4) 1 
+('d(R_e N,N2)/eps', 10, 5) 1 
+('d(R_e N,N2)/eps', 4, 1) 1 
+('d(R_e N,N2)/eps', 4, 2) 1 
+('d(R_e N,N2)/eps', 6, 2) 1 
+('d(R_e N,N2)/eps', 6, 3) 1 
+('d(R_e N,N2)/eps', 8, 3) 1 
+('d(R_e N,N2)/eps', 8, 4) 1 
+('dist(v(x),family)*sig/eps^(1/2)', 10, 4) 6.99 ('G', 0.002866162055520113, 4.35176260174019e-12, np.float64(1.5707955210919122))
+('dist(v(x),family)*sig/eps^(1/2)', 10, 5) 7.26 ('S', 0.09147686671808075, 5.0145328100386165e-08, np.float64(7.571369094851555e-05))
+('dist(v(x),family)*sig/eps^(1/2)', 4, 1) 5.48 ('G', 0.0020390331090438924, 4.1576560197772017e-08, np.float64(1.5706462019888627))
+('dist(v(x),family)*sig/eps^(1/2)', 4, 2) 4.91 ('S', 0.3051445020793645, 5.136619458417905e-05, np.float64(0.0032105044498130847))
+('dist(v(x),family)*sig/eps^(1/2)', 6, 2) 4.96 ('G', 0.04268621706969135, 3.7966633379948994e-06, np.float64(1.5694772808961213))
+('dist(v(x),family)*sig/eps^(1/2)', 6, 3) 5.42 ('B', 0.07291330642977398, 2.381677977432155e-06, np.float64(1.5702784883695637))
+('dist(v(x),family)*sig/eps^(1/2)', 8, 3) 6.53 ('B', 0.03552732940344335, 1.2621911345407707e-05, np.float64(1.5695739345213424))
+('dist(v(x),family)*sig/eps^(1/2)', 8, 4) 7.94 ('B', 0.008760977289117927, 8.126018554742962e-12, np.float64(1.5707950518307592))
+{"(4, 1, 'B')": 784, "(4, 1, 'G')": 5125, "(4, 1, 'S')": 91, "(4, 2, 'B')": 708, "(4, 2, 'G')": 4549, "(4, 2, 'S')": 743, "(6, 2, 'B')": 752, "(6, 2, 'G')": 4547, "(6, 2, 'S')": 701, "(6, 3, 'B')": 746, "(6, 3, 'G')": 4526, "(6, 3, 'S')": 728, "(8, 3, 'B')": 742, "(8, 3, 'G')": 4507, "(8, 3, 'S')": 751, "(8, 4, 'B')": 778, "(8, 4, 'G')": 4453, "(8, 4, 'S')": 769, "(10, 4, 'B')": 777, "(10, 4, 'G')": 4492, "(10, 4, 'S')": 731, "(10, 5, 'B')": 717, "(10, 5, 'G')": 4512, "(10, 5, 'S')": 771}
+=== b_transversality.py
+Lemma 1.1(c): max dist(v, S_1)*sigma/eps for (p, j-p): {(1, 1): np.float64(5.48), (1, 2): np.float64(6.59), (2, 1): np.float64(3.12), (2, 2): np.float64(4.02), (3, 1): np.float64(2.3), (3, 2): np.float64(2.19), (4, 1): np.float64(2.06), (4, 2): np.float64(2.09)}
+normal bundle of a (p+2)-sphere: max d(R_{x-y}n(y), t(x)) = 2.0624547724526117e-15
+=== b_second_derivation.py
+('(iii): dist(v(x),S_1)/eps', 10, 4) 1.42
+('(iii): dist(v(x),S_1)/eps', 4, 1) 6.31
+('(iii): dist(v(x),S_1)/eps', 6, 2) 1.69
+('(iii): dist(v(x),S_1)/eps', 8, 3) 1.43
+('A Sigma', 10, 4) 19.7
+('A Sigma', 10, 5) 19.1
+('A Sigma', 4, 1) 8.93
+('A Sigma', 4, 2) 13.5
+('A Sigma', 6, 2) 9.56
+('A Sigma', 6, 3) 14.3
+('A Sigma', 8, 3) 15.9
+('A Sigma', 8, 4) 14.3
+('B B', 10, 4) 17.7
+('B B', 10, 5) 19.4
+('B B', 4, 1) 9.98
+('B B', 4, 2) 9.51
+('B B', 6, 2) 14.7
+('B B', 6, 3) 11.7
+('B B', 8, 3) 17.8
+('B B', 8, 4) 15.2
+('C two circles: dist*sig*g/eps', 10, 4) 53.2
+('C two circles: dist*sig*g/eps', 10, 5) 51.8
+('C two circles: dist*sig*g/eps', 4, 1) 11.7
+('C two circles: dist*sig*g/eps', 4, 2) 7.67
+('C two circles: dist*sig*g/eps', 6, 2) 14.6
+('C two circles: dist*sig*g/eps', 6, 3) 22.3
+('C two circles: dist*sig*g/eps', 8, 3) 83.9
+('C two circles: dist*sig*g/eps', 8, 4) 23.7
+('C two circles: dist*sig/eps^1/2', 10, 4) 2.11
+('C two circles: dist*sig/eps^1/2', 10, 5) 3.33
+('C two circles: dist*sig/eps^1/2', 4, 1) 3
+('C two circles: dist*sig/eps^1/2', 4, 2) 2.41
+('C two circles: dist*sig/eps^1/2', 6, 2) 2.98
+('C two circles: dist*sig/eps^1/2', 6, 3) 2.84
+('C two circles: dist*sig/eps^1/2', 8, 3) 4.48
+('C two circles: dist*sig/eps^1/2', 8, 4) 2.7
+=== b_transfer.py
+(C1) |gz-gw|^2                                          2.8e-14
+(C1) height                                             2.2e-16
+composition                                             9.1e-16
+|(jg)'(z)|=lam_j|(g^-1)'(q_j)||z-g^-1(q_j)|^-2          4.4e-16

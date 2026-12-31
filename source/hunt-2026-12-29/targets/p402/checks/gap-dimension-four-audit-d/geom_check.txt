@@ -1,0 +1,8 @@
+G1  rho:=max(|y^-y| at i1, |x^-x| at i2);  max |y^-y|/(rho*contraction) = 1.00,  same for x: 1.00;  planes at y: 3.70 rho,  at x: 3.23 rho
+G2  r=0.05: error of t(R^,R-) at x_i0: 22.8 r^(v-i0);  mirror image at y_i0: 37.7 r^(i0-u)
+G2  r=0.02: error of t(R^,R-) at x_i0: 12.4 r^(v-i0);  mirror image at y_i0: 23.1 r^(i0-u)
+G2  r=0.01: error of t(R^,R-) at x_i0: 32.0 r^(v-i0);  mirror image at y_i0: 55.7 r^(i0-u)
+G3  plane: max distance/(e1+(e1+e2)/|P_P f|) = 1.000
+G3  3-space: two lines, both in P and orthogonal to f, with distance 1.0 (no spreading argument possible)
+G4  max |<a,O_m b>| = 5.6e-15, dir S^- = N^perp at x_u: 1.5e-15, dir S^+ = N at y_v: 3.8e-08 (r^(v-u)=6.4e-11), y_u in S^-: 1.8e-15, x_v in S^+: 2.6e-15
+G5  invariant 2-sphere: tangent planes are transported into each other, and R_{x-y} maps T_y to T_x: error 2.5e-15

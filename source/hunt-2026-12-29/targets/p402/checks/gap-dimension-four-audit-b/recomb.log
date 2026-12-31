@@ -1,0 +1,14 @@
+compatible ranges 34  not compatible 9
+compatible     [(5, 7), (1, 3), (6, 9), (-1, 2)] -> wrong recombinations / all: (0, 140832)
+compatible     [(1, 3), (0, 1), (2, 4), (3, 4)] -> wrong recombinations / all: (0, 45927)
+compatible     [(-2, 2), (-1, 3), (2, 6), (6, 8)] -> wrong recombinations / all: (0, 120420)
+compatible     [(3, 4), (-1, 3), (3, 6), (0, 3)] -> wrong recombinations / all: (0, 187110)
+compatible     [(1, 3), (10, 11), (3, 6), (6, 7)] -> wrong recombinations / all: (0, 109278)
+compatible     [(-1, 2), (1, 2), (2, 3), (8, 11)] -> wrong recombinations / all: (0, 87490)
+NOT compatible [(6, 10), (0, 3), (0, 2)] -> (69255, 191349)
+NOT compatible [(1, 4), (4, 6), (4, 5)] -> (65610, 231822)
+NOT compatible [(3, 7), (-1, 1), (9, 10)] -> (68139, 215211)
+
+real	0m13.022s
+user	0m12.960s
+sys	0m0.061s

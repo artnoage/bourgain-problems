@@ -1,0 +1,104 @@
+lengths: small k=1; tight k=1; true  k=1 K_8=1; true  k=1 K_8=7; small k=2; tight k=2; true  k=2 K_8=1; true  k=2 K_8=7; small k=3; tight k=3; true  k=3 K_8=1; true  k=3 K_8=7; small k=5; tight k=5; true  k=5 K_8=1; true  k=5 K_8=7
+patterns: 6400000   leaves visited: 12429053   failures: 0
+leaves (both truth values of every statement):
+      845632  3 small by (6.2) after b
+      400431  3(A) a true
+      400431  3(A) a wrong
+     3024684  3(B0)
+     2338334  3(B1) b wrong
+      215407  3(B3) c void (never wrong)
+     1277295  3(B3) c wrong
+       76916  3.1   [(B2-) with u before the first 1-free time: no gap contains u]
+      224665  3.1 final (u,z')
+       49114  3.1 small by (6.2) after b-
+       59846  3.1(A-) a- true
+       59846  3.1(A-) a- wrong
+       23327  3.1(B0-)
+      273779  3.1(B1-) b- wrong
+      162015  3.2 x2 small by (6.2)
+      140516  3.2.1x1 final (z~,v~)
+       21360  3.2.1x1 small by (6.2) after b
+      102489  3.2.1x1(A) a true
+      102489  3.2.1x1(A) a wrong
+      206158  3.2.1x1(B0)
+      161876  3.2.1x1(B1) b wrong
+       12517  3.2.1x1(B3) c void (never wrong)
+      127999  3.2.1x1(B3) c wrong
+      173675  3.2.1x2 final (z~,v~)
+       15667  3.2.1x2 small by (6.2) after b
+       38545  3.2.1x2(A) a true
+       38545  3.2.1x2(A) a wrong
+      176793  3.2.1x2(B0)
+      189342  3.2.1x2(B1) b wrong
+       13294  3.2.1x2(B3) c void (never wrong)
+      160381  3.2.1x2(B3) c wrong
+       85006  3.2.2x1 (z#,omega_c)
+       92328  3.2.2x2 (z#,omega_c)
+      359541  Case 1
+      427863  Case 2 all d true (u1,v1)
+      427863  Case 2 some d wrong (u0,v0)
+smallest reserve found in each inequality (in the unit natural for it; second number: integer reserve):
+        3.0000              3  (A) omega_g in I: time<=right end of I
+      463.0000            463  (A) omega_g in I: time>=left end of I
+        3.0000              3  (A) v1 in I: time<=right end of I
+   687087.0000        1374174  (A) v1 in I: time>=left end of I
+     1407.0000           2814  (A-) alpha in I: time<=right end of I
+        3.0000              3  (A-) alpha in I: time>=left end of I
+   687087.0000        1374174  (A-) u1 in I: time<=right end of I
+        3.0000              3  (A-) u1 in I: time>=left end of I
+        0.0000              0  (B2): v-i_0>=K/4 for the transport of the chords
+        0.0000              0  (B2-): i_0-u>=K/4 for the transport of the chords
+        0.0000              0  (B3) omega_g in I: time<=right end of I
+      463.0000            463  (B3) omega_g in I: time>=left end of I
+        1.0000              1  3.2.1: z~>=i_c-3K_8
+        2.5000              5  3.2.2: i in I: time<=right end of I
+        0.1429              1  3.2.2: i in I: time>=left end of I
+        1.5000              3  3.2.2: i_5 in I: time<=right end of I
+        1.2857              9  3.2.2: i_5 in I: time>=left end of I
+        1.5000              3  3.2.2: i_c in I: time<=right end of I
+        2.1429             15  3.2.2: i_c in I: time>=left end of I
+        0.0015              5  3.2.2: z#+2K_3 in j
+        0.0000              1  Case 2: consecutive w_S-free times
+        0.8750          68097  Case 2: length of the ranges of d <= 3K_S
+      473.5451        1333503  Case 2: u1 in I: time<=right end of I
+        3.0000           8448  Case 2: u1 in I: time>=left end of I
+        3.0000           8448  Case 2: v1 in I: time<=right end of I
+      473.6296        1333741  Case 2: v1 in I: time>=left end of I
+        2.1429             15  Case 3.2: t<=i_c-K_8
+        0.0000              0  Lemma 5.11(a): j<=v+4K_8
+        3.0000              3  Lemma 5.11(b): j>=u-4K_8
+        0.0000              0  Lemma 5.4': c'-u>=K_*/4
+        0.0177            124  Lemma 5.4': v-c'>=K_*/4
+      231.0000           1848  Lemma 5.4: c-u>=K_*/4
+        0.0000              0  Lemma 5.4: v-c>=K_*/4
+        2.0000              2  Prop 5.5(c): i<=v
+     1407.0000           2814  Prop 5.5(c): i<=v°-K_8
+        2.0000              2  Prop 5.5(c): i>=u
+      463.0000            463  Prop 5.5(c): i>=u°+K_8
+        1.0000              1  Prop 6.1 hypothesis: alpha<=z+3K_8
+        0.0000              0  Prop 6.1 hypothesis: alpha>=z
+       17.8750            143  Prop 6.1 hypothesis: earlier ranges in (-inf,alpha+19K]
+        0.0000           8769  Prop 6.1 hypothesis: z<=3N0
+        0.0000              0  Prop 6.1 hypothesis: |g|>=K_3
+        0.0000              0  Prop 6.1(B): v-i_c>=K/4
+       17.8750            143  Prop 6.2 hypothesis: earlier ranges in (omega_g-19K,inf)
+        0.0000              0  Prop 6.2 hypothesis: omega_g<=z
+        0.0000              0  Prop 6.2 hypothesis: omega_g>=z-3K_8
+        1.0000 17500000000008795  Prop 6.2 hypothesis: z<=4N0
+        0.0000              1  Prop 6.2 hypothesis: z>=N0
+        2.0099           6496  Prop 6.2 hypothesis: |g|>=K_3
+        0.0000              0  Prop 6.2(B-): omega_c-u>=K/4
+        1.0001           7001  Prop 6.2: J^->=0
+       18.8750            151  ranges on the left of the zone
+       18.8750            151  ranges on the right of the zone
+        2.0000             16  splitting: (3.6) on the left
+        4.8750             39  splitting: (3.6) on the right
+        0.0000              0  splitting: k intervals fit into the zone
+        0.0000              0  window: K'<=3K_*
+        0.0000              0  window: K'>=K_*
+        0.9285        1275902  window: v-u>=N0/2
+        0.0000          15769  window: v<=4N0
+
+real	2m40.768s
+user	19m56.632s
+sys	0m0.230s

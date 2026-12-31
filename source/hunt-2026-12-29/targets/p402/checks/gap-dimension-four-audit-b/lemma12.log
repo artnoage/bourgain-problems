@@ -1,0 +1,15 @@
+trials 25541 classified {'i': 21512, 'ii': 431, 'iii': 3598}
+eps1~1e-4: (iii) d(B,S(y,x;n^perp))/(5 eps1)            25.24
+eps1~1e-4: (iii) max_{h in t^perp} dist(D_x h,B)/(5 eps1) 5.282
+eps1~1e-4: -(iii) dist(D_x g,B) for g within 1/9 of t (min) -0.08659
+eps1~1e-5: (iii) d(B,S(y,x;n^perp))/(5 eps1)            32.65
+eps1~1e-5: (iii) max_{h in t^perp} dist(D_x h,B)/(5 eps1) 5.25
+eps1~1e-5: -(iii) dist(D_x g,B) for g within 1/9 of t (min) -0.1031
+eps1~1e-6: (iii) d(B,S(y,x;n^perp))/(5 eps1)            16.92
+eps1~1e-6: (iii) max_{h in t^perp} dist(D_x h,B)/(5 eps1) 5.103
+eps1~1e-6: -(iii) dist(D_x g,B) for g within 1/9 of t (min) -0.125
+min dist/(eps^.5/|y-y'|)                                1.43
+
+real	0m11.549s
+user	0m11.527s
+sys	0m0.020s

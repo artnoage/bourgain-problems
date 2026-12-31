@@ -1,0 +1,81 @@
+--- p=2, scale K
+ok  margin         0.05   5.5(b)  w^1/4 + C w^2/5 + rho^1/10 <= w^1/5
+ok  margin           40   5.5(c)  C r^K8 <= w^60 ; C rho^1/10 <= w^60
+ok  margin    1.549e-11   5.5(c)  h^100 <= c h^18
+ok  margin            5   5.5(c)  C(w^30 + r^K8 + rho^1/10) <= w^25
+ok  margin    1.889e-13   5.5     h^21 <= h^18 h_1 h/2
+ok  margin       0.1667   5.7(a)  C r^-2 w^7/2 <= w^10/3
+ok  margin       0.3333   5.7(a)  C w^10/3 <= w^3
+ok  margin            2   5.7(a)  C h^-4000 r^-d w^3beta <= w^beta
+ok  margin          2.5   5.7(b)  hypothesis r^-3 w^7/2 <= w
+ok  margin         0.15   5.7(b)  C w^2, C w^2/5 <= w^1/4
+ok  margin      0.08333   5.8     w^3/2, w^1/3 << w^1/4 (type constant)
+ok  margin    9.445e-13   5.8     C(h^50 + w^om1 + w^beta/6) <= h^45
+ok  margin     0.004999   5.9     w^{beta/(100p)} <= c w^om1
+ok  margin    2.495e-07   5.9     C h^-2500 w^om1 <= w^{om1/2}
+ok  margin         0.29   5.9     C w^{3-6/5-1/100}, C rho^1/10 w^{-6/5-1/100} <= w^3/2
+ok  margin          0.5   5.9     C(w^3/2 + w^3) <= w
+ok  margin        5e+04   5.10    C rho^1/2 h^{-2p/beta} <= w^7/2
+ok  margin         0.15   5.10    C w^1/4, C w^7/2 <= w^1/10
+ok  margin          2.3   5.10    C w^7/2 <= w^6/5 (Lemma 5.1(a))
+ok  margin    2.496e-07   5.10    C h^-2000 w^om1 <= w^{om1/2}
+ok  margin        909.1   5.11    C rho^1/10, C rho <= rho^1/11 ; rho^1/11 <= w^8
+ok  margin         9083   5.11    rho^1/11 <= w^8
+ok  margin        197.6   5.11    C rho^1/22, C rho^1/10 <= rho^1/23
+ok  margin        647.8   5.11    r^{-12K8} rho^1/23 <= rho^1/40
+ok  margin         2499   5.11    rho^1/40 <= w
+ok  margin         0.15   5.11    rho^1/23 , w^2/5 <= w^1/4
+ok  margin          0.5   6.1     w^4 + C rho <= 2w^4 ; 2w^4+C rho <= w^7/2
+ok  margin    1.207e-09   6.2     C w0^{3om1/4} <= w0^{om1/9}
+ok  margin    2.624e-11   6.2     w0^{om1/8} + w0^{beta/21} + w^{om1/2} <= w0^{om1/9}
+ok  margin    1.473e-11   6.2     negligible: w0^{om1/8}, w^{om1/4}, w^{beta/60}, w0^{om1/100} <= h^22
+ok  margin       0.1389   (A)     w^1/4, w^3/2, w^2/5, w^2 <= w^1/9
+ok  margin      0.01111   (A)     w^1/9, w^1/3 <= w^1/10
+ok  margin      0.05714   (B1)    w^1/5, w^1/3, w^2/5 <= w^1/7
+ok  margin         8333   (B2)    C rho^1/4 h^{-2p/beta} <= rho^1/6
+ok  margin       0.1071   (B2)    w^1/4, w^2/5 << w^1/7
+ok  margin         9975   (B2)    rho^1/10, rho^1/6 << w^25
+ok  margin      0.08036   (B2)    w^25, w^2/5 << w^1/16 ; 3w^1/7 <= w^1/16/4
+ok  margin       0.0349   (B2)    C w^{1/7-1/16} <= w^1/22
+ok  margin    0.0001198   (B2)    w^1/22 <= w0^12
+ok  margin    1.349e-11   (B2)    h^-2500 w0^{2om1/5} <= w0^{om1/7}
+ok  margin    3.354e-11   (B2)    C h^-1 w0^{om1/7}, w^{beta/60} <= w0^{om1/8}
+ok  margin     0.006944   (B3)    w^1/16, w^1/4, w^3/2, w^1/5 <= w^1/18
+ok  margin       0.1202   3.1     C w^1/7, C w^1/4, C w^2/5, rho^1/23 <= w0^6
+ok  margin     0.002924   (6.4)   w^1/18, w^1/4 <= w^1/19
+ok  margin      0.02996   3.2     C w^1/19 <= w0^6
+ok  margin    1.079e-10   3.2.2   2h^-2000 w0^{2om1/5} <= w0^{om1/7}
+ok  margin    2.657e-10   all     2 w0^{om1/7} <= h^22
+--- p=2, scale KS, w_S=rho^y, y=1.25e-05
+ok  margin         0.05   5.5(b)  w^1/4 + C w^2/5 + rho^1/10 <= w^1/5
+ok  margin           20   5.5(c)  C r^K8 <= w^60 ; C rho^1/10 <= w^60
+ok  margin    1.239e-11   5.5(c)  h^100 <= c h^18
+ok  margin            5   5.5(c)  C(w^30 + r^K8 + rho^1/10) <= w^25
+ok  margin    1.511e-13   5.5     h^21 <= h^18 h_1 h/2
+ok  margin       0.1667   5.7(a)  C r^-2 w^7/2 <= w^10/3
+ok  margin       0.3333   5.7(a)  C w^10/3 <= w^3
+ok  margin            2   5.7(a)  C h^-4000 r^-d w^3beta <= w^beta
+ok  margin          2.5   5.7(b)  hypothesis r^-3 w^7/2 <= w
+ok  margin         0.15   5.7(b)  C w^2, C w^2/5 <= w^1/4
+ok  margin      0.08333   5.8     w^3/2, w^1/3 << w^1/4 (type constant)
+ok  margin    7.556e-13   5.8     C(h^50 + w^om1 + w^beta/6) <= h^45
+ok  margin     0.004999   5.9     w^{beta/(100p)} <= c w^om1
+ok  margin    2.496e-07   5.9     C h^-2500 w^om1 <= w^{om1/2}
+ok  margin         0.29   5.9     C w^{3-6/5-1/100}, C rho^1/10 w^{-6/5-1/100} <= w^3/2
+ok  margin          0.5   5.9     C(w^3/2 + w^3) <= w
+ok  margin        4e+04   5.10    C rho^1/2 h^{-2p/beta} <= w^7/2
+ok  margin         0.15   5.10    C w^1/4, C w^7/2 <= w^1/10
+ok  margin          2.3   5.10    C w^7/2 <= w^6/5 (Lemma 5.1(a))
+ok  margin    2.497e-07   5.10    C h^-2000 w^om1 <= w^{om1/2}
+ok  margin        727.3   5.11    C rho^1/10, C rho <= rho^1/11 ; rho^1/11 <= w^8
+ok  margin         7265   5.11    rho^1/11 <= w^8
+ok  margin        158.1   5.11    C rho^1/22, C rho^1/10 <= rho^1/23
+ok  margin        518.3   5.11    r^{-12K8} rho^1/23 <= rho^1/40
+ok  margin         1999   5.11    rho^1/40 <= w
+ok  margin         0.15   5.11    rho^1/23 , w^2/5 <= w^1/4
+ok  margin          0.5   6.1     w^4 + C rho <= 2w^4 ; 2w^4+C rho <= w^7/2
+ok  margin          0.5   Case 2  C w^3/2, C w^2 <= w (statement d)
+w0^{omega_1} = h^{10^4} exactly (h = rho^{10^-4 b0 omega_1}); A = 264.6977960169689  A/22 = 12.031718000771312  A/19 = 13.931462948261519  A/7 = 37.81397085956698
+all comparisons correct for all tested p, both scales: True
+p = 1 is the worst case, so all comparisons hold for every p >= 1: True
+(at the scale K_S all exponents are affine in 1/y, so the two end points of the range of w_S suffice)

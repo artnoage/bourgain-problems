@@ -1,0 +1,5 @@
+exact spheres: max error 4.2e-15;  perturbed: max error/eps  j=1: 7.0  j=2: 6.8;  |x-y|>=0.3;  dependence on y: 3.6
+eta=1 k=1: h_K^3 > w0^{om1/9}: True;  h_S^3 > w0^{om1/9}: False
+eta=1 k=5: h_K^3 > w0^{om1/9}: True;  h_S^3 > w0^{om1/9}: False
+eta=1/1000 k=1: h_K^3 > w0^{om1/9}: True;  h_S^3 > w0^{om1/9}: False
+eta=1/1000 k=5: h_K^3 > w0^{om1/9}: True;  h_S^3 > w0^{om1/9}: False

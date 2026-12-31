@@ -1,0 +1,12 @@
+  1631 failures of 8000: (B2) uses i_c instead of the last 0-free time: {'6.1(B2): (R)': 1461, '3.2.1 x1/6.1~(B2): (R)': 95}
+   145 failures of 8000: Prop 6.2 uses omega_c instead of the first 0-free time: {'3.1/6.2(B2-): (L)': 145}
+   125 failures of 8000: Case 3.1 up to t+5K8 instead of t+3K8: {'3.1/6.2: z-3K8<=omega_g<=z': 119, 'Case 3.1: 5.11(a)': 6}
+    36 failures of 8000: Case 3.1: z' = last 1-free time: {"Case 3.1: (R) at z'": 36}
+     8 failures of 8000: z~ = first 1-free time in (x2): {'3.2.1 x2: (L) at z~': 8}
+    68 failures of 8000: 3.2.2 also for |g_c| < 3K3: {'3.2.1 x1: omega_c': 36, '3.2.1 x2: omega_c': 32}
+    60 failures of 8000: 3.2.2: z# = omega_c-N0+K: {'3.2.2 x2: z#': 37, '3.2.2 x1: z#': 23}
+  1899 failures of 8000: splitting region alpha+10K: {'6.1(A) a true: (3.6) left': 1415, '3.2.1 x1/6.1~(A) a true: (3.6) left': 244}
+  6752 failures of 8000: J shifted by K: {"6.1(B1) b wrong: K_*<=K'<=3K_*": 3082, "6.1(B0): K_*<=K'<=3K_*": 2194}
+    18 failures of 8000: Case 2 with gaps up to 3K4: {'Case 2: distance of consecutive w_S-free times': 18}
+    55 failures of 8000: (A) with distance K/1000: {'6.1(A): omega_g, v1 in I': 48, '3.2.1 x2/6.1~(A): omega_g, v1 in I': 6}
+  1830 failures of 8000: b used with i_c-1 (range too far left): {'6.1(A) a wrong: range of a6.1 not compatible': 1480, '3.2.1 x1/6.1~(A) a wrong: range of a3.2.1 x1/6.1~ not compatible': 192}

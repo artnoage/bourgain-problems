@@ -1,0 +1,16 @@
+|Y|=3 |X|=5 start=random    : {'no zero': 45, (4, 'n=TS'): 2, (3, '?'): 1}  smallest max-residual among runs without a zero: 7.1e-07
+|Y|=3 |X|=5 start=nearsphere: {'no zero': 44, (4, 'n=TS^perp'): 4}  smallest max-residual among runs without a zero: 4.5e-04
+|Y|=3 |X|=5 start=linked    : {'no zero': 44, (4, 'n=TS^perp'): 2, (3, '?'): 2}  smallest max-residual among runs without a zero: 3.8e-04
+|Y|=4 |X|=4 start=random    : {'no zero': 46, (4, 'n=TS^perp'): 2}  smallest max-residual among runs without a zero: 1.1e-03
+|Y|=4 |X|=4 start=nearsphere: {'no zero': 45, (3, '?'): 2, (4, 'n=TS'): 1}  smallest max-residual among runs without a zero: 8.0e-04
+|Y|=4 |X|=4 start=linked    : {'no zero': 40, (4, 'n=TS'): 5, (4, 'n=TS^perp'): 2, (3, '?'): 1}  smallest max-residual among runs without a zero: 1.2e-03
+|Y|=4 |X|=6 start=random    : {'no zero': 47, (4, 'n=TS'): 1}  smallest max-residual among runs without a zero: 2.1e-03
+|Y|=4 |X|=6 start=nearsphere: {'no zero': 48}  smallest max-residual among runs without a zero: 2.1e-03
+|Y|=4 |X|=6 start=linked    : {'no zero': 47, (4, 'n=TS^perp'): 1}  smallest max-residual among runs without a zero: 1.7e-03
+|Y|=5 |X|=7 start=random    : {'no zero': 48}  smallest max-residual among runs without a zero: 3.9e-03
+|Y|=5 |X|=7 start=nearsphere: {'no zero': 47, (4, 'n=TS^perp'): 1}  smallest max-residual among runs without a zero: 3.6e-03
+|Y|=5 |X|=7 start=linked    : {'no zero': 46, (4, 'n=TS^perp'): 2}  smallest max-residual among runs without a zero: 3.2e-03
+
+real	3m26.859s
+user	26m7.334s
+sys	0m0.577s

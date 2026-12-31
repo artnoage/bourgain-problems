@@ -1,0 +1,107 @@
+Scale K, statements for all k >= 1, K8 >= 1
+capacity of the regions: 5 inequalities at 1 vertices: all correct
+      ok   (2k-1)*18K <= K3-40K (6.1, 6.2, 3.2.2)
+      ok   (2k-1)*18K_S <= v1-u1-40K_S, v1-u1 >= N0-3K_S
+      ok   (2k+1)*12K <= N0-2K (Case 1)
+      ok   (2k+1)*12K_S <= N0-2K_S (small after the w_S-functions)
+      ok   N0-3K_S >= N0/2 (window length)
+6.1 windows (z,v), (z+,v), v in J: 13 inequalities at 8 vertices: all correct
+      ok   K <= K' (z,v)
+      ok   K' <= 3K (z,v)
+      ok   u+18K <= alpha+20K (z)
+      ok   (alpha+K3-20K)+18K <= v
+      ok   u <= alpha+19K (z)
+      ok   v <= 4N0
+      ok   K <= K' (z+,v)
+      ok   K' <= 3K (z+,v)
+      ok   u+18K <= alpha+20K (z+)
+      ok   (alpha+K3-20K)+18K <= v
+      ok   u <= alpha+19K (z+)
+      ok   v <= 4N0
+      ok   alpha+19K <= v: earlier ranges do not meet (v,oo)
+6.1 ranges of a, b, c: 4 inequalities at 8 vertices: all correct
+      ok   omega_g-1-K >= alpha+K3-20K
+      ok   omega_g >= z+K8 (omega_g in I)
+      ok   z+ = alpha+K8 < omega_g
+      ok   i_c-z >= omega_g-z >= K3 >= K/4
+6.1 (A): 3 inequalities at 8 vertices: all correct
+      ok   v1 <= v0-K8
+      ok   v1 >= z+K8
+      ok   v1 > alpha (alpha <= z+3K8)
+6.1 (B1)-(B3), i0 and i_c: 6 inequalities at 16 vertices: all correct
+      ok   v-i_c >= K/4
+      ok   i_c-z >= K/4
+      ok   i0 >= z+K8 (5.5(c), left function)
+      ok   i0 <= v
+      ok   v-i0 >= K/4 (r^{v-i0} <= rho^{1/4})
+      ok   i_c-K8 >= z+K8 (I not empty)
+6.2 windows (u,z), (u,z-), u in J-: 10 inequalities at 8 vertices: all correct
+      ok   K <= K' (u,z)
+      ok   K' <= 3K (u,z)
+      ok   K <= K' (u,z-)
+      ok   K' <= 3K (u,z-)
+      ok   u+18K <= omega_g-K3+20K
+      ok   (omega_g-20K)+18K <= z- = omega_g-K8
+      ok   z- <= z
+      ok   u >= 0
+      ok   v <= 4N0
+      ok   other functions: omega_g-19K >= omega_g-20K and >= u
+6.2 ranges and hypotheses: 4 inequalities at 8 vertices: all correct
+      ok   alpha+1+K <= omega_g-K3+20K
+      ok   alpha <= z-K8 (i0 <= alpha: 5.5(c), right function; alpha in I)
+      ok   alpha < z- = omega_g-K8
+      ok   z-omega_c >= omega_g-alpha >= K/4
+6.2 (A-): 2 inequalities at 8 vertices: all correct
+      ok   u1 >= u0+K8
+      ok   u1 < omega_g (omega_g >= z-3K8), so u1 <= alpha
+Case 3 / 3.1 (6.2 at z', omega_g = t, g = j): 8 inequalities at 16 vertices: all correct
+      ok   z'-3K8 <= t
+      ok   t <= z'
+      ok   i_c+1 <= z'+4K8 (5.11(a))
+      ok   i_c+1 > z'
+      ok   ranges of b, c start at t-1-K >= t-19K
+      ok   z' <= 4N0
+      ok   t-1 < z'
+      ok   |j| >= K4 >= K3
+Case 3.2 (x1)/(x2): 11 inequalities at 32 vertices: all correct
+      ok   (x1): i > t
+      ok   (x1): i in [t+K8,..] (3.2.2)
+      ok   (x2): t < i_c-2K8
+      ok   (x2): i5 >= t+K8 (3.2.2)
+      ok   i_c >= t+K8 (3.2.2: i_c in I)
+      ok   3.2.1 (x1): i_c-i <= 3K8
+      ok   3.2.1 (x2): i_c-z~ <= 3K8
+      ok   3.2.1 (x2): i5-1 >= z~-4K8 (5.11(b))
+      ok   3.2.1 (x2): i5-1 < z~
+      ok   ranges of b, c end at i_c+1+K <= i_c+19K
+      ok   i5-i1 >= 2 (i1 < i_c-2K8)
+Case 3.2.2, window (z#, omega_c): 13 inequalities at 32 vertices: all correct
+      ok   z# > z
+      ok   z# >= z+K
+      ok   z# <= z+2K+K3
+      ok   z#+2K3 < t
+      ok   t-z# >= K/4
+      ok   t-1-K >= z#+K3-20K
+      ok   (z#+K3-20K)+18K <= omega_c
+      ok   z#+18K <= z#+20K
+      ok   omega_c-t >= K/4
+      ok   i_c <= omega_c-K8
+      ok   omega_c <= 4N0
+      ok   omega_c-i_c >= 2
+      ok   z# >= 0
+Scale K_S (Case 2), K8(K_S) = K4
+Case 2: 13 inequalities at 16 vertices: all correct
+      ok   v0 <= 2N0
+      ok   K_S <= K'(u0,v0)
+      ok   K'(u0,v0) <= 3K_S
+      ok   2K_S <= K'(u1,v1)
+      ok   K'(u1,v1) <= 2K_S+3K4
+      ok   K'(u1,v1) <= 3K_S
+      ok   v1-u1 >= N0-3K_S
+      ok   u1 >= u0+K4
+      ok   v1 <= v0-K4
+      ok   u0,u1 +18K_S <= u1+20K_S
+      ok   (v1-20K_S)+18K_S <= v1
+      ok   range of d: 2K_S+K4 <= 3K_S <= 6K'
+      ok   range of the w_S-functions 2K_S <= 6K'
+1493 comparisons, failures: 0
