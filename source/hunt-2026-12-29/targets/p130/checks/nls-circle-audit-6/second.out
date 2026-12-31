@@ -1,0 +1,29 @@
+min of 3.585y+6G(y): 23661/8000 2.957625  min of 2.385y+4G(y): 15741/8000 1.967625
+exponent of the relative size at generation n, case (ii): >= 1.753860, case (iii): >= 1.965059  (needed 1.752)
+letters 4 activity threshold 0.97 -> exponent 0.7373 FAILS
+letters 4 activity threshold 0.975 -> exponent 0.7472 FAILS
+letters 4 activity threshold 0.98 -> exponent 0.7572 FAILS
+letters 4 activity threshold 0.99 -> exponent 0.7772 FAILS
+letters 4 activity threshold 0.999 -> exponent 0.7952 FAILS
+letters 5 activity threshold 0.97 -> exponent 1.2218 FAILS
+letters 5 activity threshold 0.975 -> exponent 1.2343 FAILS
+letters 5 activity threshold 0.98 -> exponent 1.2467 FAILS
+letters 5 activity threshold 0.99 -> exponent 1.2717 FAILS
+letters 5 activity threshold 0.999 -> exponent 1.2942 FAILS
+letters 6 activity threshold 0.97 -> exponent 1.6942 FAILS
+letters 6 activity threshold 0.975 -> exponent 1.7091 FAILS
+letters 6 activity threshold 0.98 -> exponent 1.7240 FAILS
+letters 6 activity threshold 0.99 -> exponent 1.7539 ok
+letters 6 activity threshold 0.999 -> exponent 1.7807 ok
+letters 8 activity threshold 0.97 -> exponent 1.6942 FAILS
+letters 8 activity threshold 0.975 -> exponent 1.7091 FAILS
+letters 8 activity threshold 0.98 -> exponent 1.7240 FAILS
+letters 8 activity threshold 0.99 -> exponent 1.7539 ok
+letters 8 activity threshold 0.999 -> exponent 1.7807 ok
+s= 0.05 net gain per Delta 0.7349 needed > 0.0876 ok
+s= 0.1 net gain per Delta 0.6049 needed > 0.1752 ok
+s= 0.15 net gain per Delta 0.4749 needed > 0.2628 ok
+s= 0.2 net gain per Delta 0.3449 needed > 0.3504 FAILS
+s= 0.25 net gain per Delta 0.2149 needed > 0.4380 FAILS
+s= 1.0 net gain per Delta -1.7351 needed > 1.7520 FAILS
+chain sum / 2^{-0.1752 m_n}: max 1.0

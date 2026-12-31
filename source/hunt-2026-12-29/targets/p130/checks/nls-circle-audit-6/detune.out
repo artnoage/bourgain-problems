@@ -1,0 +1,23 @@
+periodic: coefficient of I_i I_j I_n in Z_6 (b=1), times n^2
+  (i,j) = (0, 1) [0.0, 0.0, 0.0, 0.0, 0.0]
+  (i,j) = (1, -1) [0.0, 0.0, 0.0, 0.0, 0.0]
+  (i,j) = (1, 1) [-0.6172839506172839, -0.554016620498615, -0.5259697567389875, -0.5127383432142285, -0.5063090858747676]
+  (i,j) = (0, 0) [-0.5, -0.5, -0.5, -0.5, -0.5]
+  (i,j) = (1, 2) [0.0, 0.0, 0.0, 0.0, 0.0]
+six high letters  k = 2e_l+e_(l+3)-2e_(l+2)-e_(l-1) , low actions I_0=1, I_1=1/2, I_-1=3/4 :  l^4 * (k.omega)_low
+  l =   10   2.806625e-04   times l^4: 2.8066   times l^5: 28.0663
+  l =   20   1.054890e-05   times l^4: 1.6878   times l^5: 33.7565
+  l =   40   3.706875e-07   times l^4: 0.9490   times l^5: 37.9584
+  l =   80   1.236964e-08   times l^4: 0.5067   times l^5: 40.5328
+  l =  160   4.001900e-10   times l^4: 0.2623   times l^5: 41.9630
+check: c(j,j,n) = -1/(2 (n-j)^2): True ; c(i,j,n)=0 for i,j,n different: True
+four high letters on odd functions, k = e_(3l+5)+e_l-e_(3l+4)-e_(l+3):  l^3 * sum k_h/h^2 (tends to 6)
+  l =     10  4.0341
+  l =    100  5.6696
+  l =   1000  5.8994
+  l =  10000  5.9233
+six high letters k = 2e_l+e_(l+3)-2e_(l+2)-e_(l-1):  l^5 * sum k_h/h^2 (tends to -48)
+  l =     10  -31.7408
+  l =    100  -45.7039
+  l =   1000  -47.7611
+  l =  10000  -47.9760

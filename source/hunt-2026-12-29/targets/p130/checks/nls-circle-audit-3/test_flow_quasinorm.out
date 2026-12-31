@@ -1,0 +1,8 @@
+trial 0 f=1.912e-02 g=2.100e+01 delta=0.05 terms ['7.71e-02', '1.73e-04', '2.89e-07', '4.41e-10']
+trial 1 f=7.454e-03 g=2.067e+01 delta=0.10 terms ['3.27e-02', '3.67e-05', '3.24e-08', '2.51e-11']
+trial 2 f=1.374e-02 g=2.094e+01 delta=0.05 terms ['5.03e-02', '9.23e-05', '1.42e-07', '1.80e-10']
+trial 3 f=3.517e-02 g=1.601e+01 delta=0.05 terms ['1.46e-01', '7.47e-04', '3.60e-06', '1.23e-08']
+trial 4 f=4.883e-03 g=2.071e+01 delta=0.10 terms ['1.84e-02', '1.17e-05', '5.81e-09', '2.76e-12']
+max ratio  bracket / (4/delta)^2 f g           0.0005
+max ratio  flow / delta^-2 f g                 0.0063
+max ratio  flat bracket / delta^-2 <F> g       0.0069

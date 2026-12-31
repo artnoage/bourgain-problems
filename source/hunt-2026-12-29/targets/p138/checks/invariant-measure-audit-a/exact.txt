@@ -1,0 +1,39 @@
+exhaustive r=4 N=12 M=4: 2444 monomials, max lhs/rhs = 0.1603
+exhaustive r=4 N=12 M=6: 2444 monomials, max lhs/rhs = 0.1664
+exhaustive r=4 N=12 M=8: 2444 monomials, max lhs/rhs = 0.1641
+exhaustive r=4 N=12 M=10: 2444 monomials, max lhs/rhs = 0.1585
+exhaustive r=4 N=12 M=12: 2444 monomials, max lhs/rhs = 0.1515
+exhaustive r=6 N=6 M=6: 7662 monomials, max lhs/rhs = 0.0998
+exhaustive r=6 N=6 M=8: 7662 monomials, max lhs/rhs = 0.0921
+random r=4 M=6: 43800 monomials, max lhs/rhs = 0.1875
+random r=4 M=8: 43838 monomials, max lhs/rhs = 0.2000
+random r=4 M=10: 43790 monomials, max lhs/rhs = 0.2083
+random r=4 M=20: 43956 monomials, max lhs/rhs = 0.2273
+random r=6 M=6: 44328 monomials, max lhs/rhs = 0.1250
+random r=6 M=8: 44395 monomials, max lhs/rhs = 0.1333
+random r=6 M=10: 44228 monomials, max lhs/rhs = 0.1389
+random r=6 M=20: 44357 monomials, max lhs/rhs = 0.1515
+random r=8 M=6: 42962 monomials, max lhs/rhs = 0.1283
+random r=8 M=8: 43162 monomials, max lhs/rhs = 0.1081
+random r=8 M=10: 42968 monomials, max lhs/rhs = 0.1042
+random r=8 M=20: 42943 monomials, max lhs/rhs = 0.1136
+random r=12 M=6: 40833 monomials, max lhs/rhs = 0.0961
+random r=12 M=8: 40827 monomials, max lhs/rhs = 0.0721
+random r=12 M=10: 40860 monomials, max lhs/rhs = 0.0694
+random r=12 M=20: 40975 monomials, max lhs/rhs = 0.0758
+case 2 r=4 M=6: 20000 (opp 12042, eq 7958); max |Psi|A w1/(w1^(M-1)|D|)=3.000 (M+1=7), min |D|/w1=1.998
+case 2 r=4 M=8: 20000 (opp 12131, eq 7869); max |Psi|A w1/(w1^(M-1)|D|)=4.000 (M+1=9), min |D|/w1=1.998
+case 2 r=4 M=20: 20000 (opp 12081, eq 7919); max |Psi|A w1/(w1^(M-1)|D|)=10.000 (M+1=21), min |D|/w1=1.998
+case 2 r=6 M=6: 20000 (opp 11102, eq 8898); max |Psi|A w1/(w1^(M-1)|D|)=3.001 (M+1=7), min |D|/w1=1.999
+case 2 r=6 M=8: 20000 (opp 11226, eq 8774); max |Psi|A w1/(w1^(M-1)|D|)=4.002 (M+1=9), min |D|/w1=1.999
+case 2 r=6 M=20: 20000 (opp 11030, eq 8970); max |Psi|A w1/(w1^(M-1)|D|)=10.003 (M+1=21), min |D|/w1=1.999
+case 2 r=8 M=6: 20000 (opp 10766, eq 9234); max |Psi|A w1/(w1^(M-1)|D|)=3.001 (M+1=7), min |D|/w1=1.999
+case 2 r=8 M=8: 20000 (opp 10715, eq 9285); max |Psi|A w1/(w1^(M-1)|D|)=4.001 (M+1=9), min |D|/w1=1.999
+case 2 r=8 M=20: 20000 (opp 10813, eq 9187); max |Psi|A w1/(w1^(M-1)|D|)=10.002 (M+1=21), min |D|/w1=1.999
+case 2 r=12 M=6: 20000 (opp 10415, eq 9585); max |Psi|A w1/(w1^(M-1)|D|)=3.000 (M+1=7), min |D|/w1=1.999
+case 2 r=12 M=8: 20000 (opp 10416, eq 9584); max |Psi|A w1/(w1^(M-1)|D|)=4.001 (M+1=9), min |D|/w1=1.999
+case 2 r=12 M=20: 20000 (opp 10355, eq 9645); max |Psi|A w1/(w1^(M-1)|D|)=10.001 (M+1=21), min |D|/w1=1.999
+
+real	0m15.996s
+user	0m15.993s
+sys	0m0.001s

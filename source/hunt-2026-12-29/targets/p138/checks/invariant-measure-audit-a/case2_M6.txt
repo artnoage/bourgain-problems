@@ -1,0 +1,12 @@
+M=6 N=    2048 case2: with cancellation 0.02348624  without 6.94762728
+M=6 N=    4096 case2: with cancellation 0.03520635  without 13.88273074
+M=6 N=    8192 case2: with cancellation 0.04238223  without 22.09766062
+M=6 N=   16384 case2: with cancellation 0.04613130  without 30.52252803
+M=6 N=   32768 case2: with cancellation 0.04807976  without 39.08020733
+M=6 N=   65536 case2: with cancellation 0.04906873  without 47.67385019
+M=6 N=  131072 case2: with cancellation 0.04956765  without 56.28241433
+M=6 N=  262144 case2: with cancellation 0.04981813  without 64.89578975
+
+real	7m46.084s
+user	7m45.946s
+sys	0m0.012s

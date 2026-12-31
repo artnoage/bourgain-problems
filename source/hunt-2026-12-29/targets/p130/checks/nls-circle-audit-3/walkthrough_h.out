@@ -1,0 +1,59 @@
+arithmetic of the four indices: sum k = sum j k = sum j^2 k = 0  OK
+
+m_0 = 1e28, log2 A = -0.99 m_0 - 2.5;  Y_0 = 2^3e+20, Y_1 = 2^3.003e+20, K_1 = 2^5005000000000.0
+modes active at n = 1: <j> <= 2^9.9e+09 ;  K_2 = 2^5.01e+12  (so w_1 < 32 K_2: case (3) of Lemma 7.1)
+case (3) of Lemma 7.1 can occur only for n < 705 (m_n/m_0 = 2.0231)
+
+(L) low index {0,4,5|1,2,6}
+  n= 0 status(0,4,5|1,2,6)=CCCCCC  size/unit = 2^(-1.769800 m_n) [good bound -1.725]  typical divisor 2^(-0.990000 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.010875 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 1 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.766833 m_n) [good bound -1.725]  typical divisor 2^(-0.989011 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.011876 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 2 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.763869 m_n) [good bound -1.725]  typical divisor 2^(-0.988023 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.012878 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 3 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.760908 m_n) [good bound -1.725]  typical divisor 2^(-0.987036 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.013881 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 4 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.757950 m_n) [good bound -1.725]  typical divisor 2^(-0.986050 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.014884 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 5 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.754994 m_n) [good bound -1.725]  typical divisor 2^(-0.985065 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.015889 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 6 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.752042 m_n) [good bound -1.725]  typical divisor 2^(-0.984081 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.016895 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 7 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.749093 m_n) [good bound -1.725]  typical divisor 2^(-0.983098 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.017902 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 8 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.746147 m_n) [good bound -1.725]  typical divisor 2^(-0.982116 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.018910 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n= 9 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.743203 m_n) [good bound -1.725]  typical divisor 2^(-0.981134 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.019919 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=10 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.740263 m_n) [good bound -1.725]  typical divisor 2^(-0.980154 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.020929 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=11 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.737325 m_n) [good bound -1.725]  typical divisor 2^(-0.979175 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.021940 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=12 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.734391 m_n) [good bound -1.725]  typical divisor 2^(-0.978197 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.022952 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=13 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.731459 m_n) [good bound -1.725]  typical divisor 2^(-0.977220 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.023965 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=14 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.728530 m_n) [good bound -1.725]  typical divisor 2^(-0.976243 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.024979 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=15 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.725604 m_n) [good bound -1.725]  typical divisor 2^(-0.975268 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.025994 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=16 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.722682 m_n) [good bound -1.725]  typical divisor 2^(-0.974294 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.027010 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  n=17 status(0,4,5|1,2,6)=AAAAAA  size/unit = 2^(-1.719762 m_n) [good bound -1.725]  typical divisor 2^(-0.973321 m_n)  chi_{n+1} = 2^(-1.000875 m_n)  P(|k.Om|<chi) ~ 2^(-0.028027 m_0)  Lemma 7.1: 2^(-0.874875 Delta_n)
+  the size reaches the good bound 2^(-1.725 m_n) at n = 16; P(still resonant at n-1) ~ 2^(-0.025994 m_0), allowed total A^0.002 = 2^(-0.00198 m_0)
+
+(H1) all high: log2 L = log2 Y_1 - 1 = 3.003e+20
+  V^(1) in S_{0,1}: six letters 2^(-1.2 m_1): coefficient of the monomial 2^(-7.2 m_1); flat quotient 2^(-4.8 m_1) <= 2^(-2.39 m_1)
+  n=    1 m_n/m_1 = 1.0000e+00 status F size/unit = 2^(-4.800000 m_n)  [weak bound -1.752, good bound -1.725]
+  n=    2 m_n/m_1 = 1.0010e+00 status F size/unit = 2^(-4.800000 m_n)  [weak bound -1.752, good bound -1.725]
+  n=  100 m_n/m_1 = 1.1040e+00 status F size/unit = 2^(-4.800000 m_n)  [weak bound -1.752, good bound -1.725]
+  n= 1000 m_n/m_1 = 2.7142e+00 status F size/unit = 2^(-4.610588 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17043 m_n/m_1 = 2.4977e+07 status F size/unit = 2^(-2.400000 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17044 m_n/m_1 = 2.5002e+07 status C size/unit = 2^(-2.399448 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17236 m_n/m_1 = 3.0292e+07 status C size/unit = 2^(-1.770899 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17237 m_n/m_1 = 3.0322e+07 status A size/unit = 2^(-1.767931 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17238 m_n/m_1 = 3.0352e+07 status A size/unit = 2^(-1.764966 m_n)  [weak bound -1.752, good bound -1.725]
+  n=17247 m_n/m_1 = 3.0627e+07 status A size/unit = 2^(-1.738412 m_n)  [weak bound -1.752, good bound -1.725]
+  strong from n = 17237 on; |b| a_L = 2^(-0.989377 m_n), chi_{n+1} = 2^(-1.000875 m_n); F_n: size/unit/divisor = 2^(-0.778554 m_n) [(6.11): -0.724]
+  good bound reached at n = 17252, if it stays resonant; P ~ chi_n/a_L = 2^(-0.025221 m_n)
+
+(H2) {h,x+1,-x|h+1,0,0}, h = x^2+x, log2 h = log2 Y_1 - 1
+  V^(1) in S_{0,1}: 2^(-2.4 m_1) (h,h+1) * 2^(-2.4 m_1) (x,x+1; x >= Y_1^0.4) * A (0,0) = 2^(-5.789011 m_1); flat quotient 2^(-3.389011 m_1)
+  n=1 status FFFFAA size/unit = 2^(-3.389011 m_n); divisor ~ 2|b| v_0 >= |b| A = 2^(-0.989011 m_n) > chi_{n+1} = 2^(-1.000875 m_n): removed at n = 1 for every v
+  n=2 status FFFFAA size/unit = 2^(-3.388023 m_n); divisor ~ 2|b| v_0 >= |b| A = 2^(-0.988023 m_n) > chi_{n+1} = 2^(-1.000875 m_n): removed at n = 1 for every v
+  n=3 status FFFFAA size/unit = 2^(-3.387036 m_n); divisor ~ 2|b| v_0 >= |b| A = 2^(-0.987036 m_n) > chi_{n+1} = 2^(-1.000875 m_n): removed at n = 1 for every v
+
+(H3) {h,(h+3)/2,0|h+1,(h-1)/2,1}, log2 h = log2 Y_1 - 1
+  n=    1 m_n/m_1=1.000 status FFAFFA size/unit = 2^(-3.389011 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.989011 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n=    2 m_n/m_1=1.001 status FFAFFA size/unit = 2^(-3.388023 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.988023 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n=    3 m_n/m_1=1.002 status FFAFFA size/unit = 2^(-3.387036 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.987036 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 1000 m_n/m_1=2.714 status FFAFFA size/unit = 2^(-2.669677 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.364383 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 1500 m_n/m_1=4.474 status FFAFFA size/unit = 2^(-2.091627 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.221064 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 1800 m_n/m_1=6.038 status FFAFFA size/unit = 2^(-1.860632 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.163793 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 1900 m_n/m_1=6.673 status FFAFFA size/unit = 2^(-1.797795 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.148214 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 2000 m_n/m_1=7.374 status FFAFFA size/unit = 2^(-1.740934 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.134116 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  n= 2100 m_n/m_1=8.149 status FFAFFA size/unit = 2^(-1.689482 m_n); divisor ~ |b||v_0 - v_1| ~ 2^(-0.121359 m_n), chi_{n+1} = 2^(-1.000875 m_n)
+  if it stays resonant, the good bound is violated at n = 2030 (m_n/m_1 = 7.599); P(|v_0-v_1| < chi_n) ~ 2^(-6.615416 m_0)

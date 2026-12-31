@@ -1,0 +1,75 @@
+=== check_item12.py
+log2 sum / m_n <= -29999999.99999997 ;  log2 u_* / m_n = -1.2002 ;  ok: True
+dynamic part exponent -0.71979997 <= -0.7 : True  margin per m_n: 0.01979997
+Gaussian version: -29999999.99997991 < -1.2002
+=== exponents_8_9.py
+ok   (8.1) close-close: (1.2+g+2e-7)/2-0.6                                           0.000050100 <=  0.000100000
+ok   (8.1) far-close: loss 1e-7 (from <j>^q)                                         0.000000100 <=  0.000100000
+ok   x^-/x >= 0.999                                                                  0.999000000 <=  0.999000999
+Thm 1 max -2.385t-4G = -1.967625  max -3.585t-6G = -2.957625
+ok   Thm 1 no loss: exponent                                                        -1.965057375 <= -1.753100000
+ok   Thm 1 h in supp k: s-th power incl. Y_n and constants                          -0.175375737 <= -0.175300000
+Thm 2 max -2.385t-4G = -1.967605125  max -3.585t-6G = -2.957595125
+ok   Thm 2 no loss: exponent                                                        -1.965037520 <= -1.753100000
+ok   Thm 2 h in supp k: s-th power incl. Y_n and constants                          -0.175372753 <= -0.175300000
+ok   E_n in the next system: 0.28 D - 0.2448 <= -0.2(1+D)                           -0.244520000 <= -0.200200000
+ok   sum in 8.2 (2n+1 terms): -0.1753 + eps                                         -0.175290000 <= -0.175200000
+ok   2^{m_n} chi_{n+1} exponent / Delta_n                                           -0.874875000 <= -0.870000000
+ok   0.28 + that <= -0.59                                                           -0.594875000 <= -0.591000000
+ok   Markov: 0.1725-0.1752                                                          -0.002700000 <= -0.002700000
+ok   A^{0.002} vs 2^{-0.0027 m_0}: 0.99*0.002                                        0.001980000 <=  0.002700000
+ok   Phi_n displacement: -0.72+eps <= -0.7                                          -0.719790000 <= -0.700000000
+ok   item 12, rows l in Lambda_n: 3Y_n eps' 2^{2g m}                                -0.719789970 <= -0.700000000
+ok   item 12, sum_{S_n} u_l: -3(M-1)/q <= -(1.2+2g)                                 -29999999.999999970 <= -1.200200000
+ok   item 12, Thm 2: A^{1-e} sum l^{-M+0.1}: -3(M-1.1)/q                            -29999999.999999966 <= -1.200200000
+ok   Lemma 9.3: -0.7-1.2 <= -1.8                                                    -1.900000000 <= -1.800000000
+ok   Lemma 9.3: d_j e_n                                                             -2.447999970 <= -1.800000000
+ok   Lemma 9.3: d_m e_n                                                             -2.447800000 <= -1.800000000
+ok   Lemma 9.4: X_R                                                                 -1.724800000 <= -1.700000000
+ok   2^{-0.7 m_0} <= A^{0.7} (up to constants): 0.7/0.99 > 0.7                       0.700000000 <=  0.707070707
+ok   Lemma 9.6: K 2^{-1.8 m_n} << chi_{n+1}                                         -1.800000000 <= -1.000874875
+ok   Lemma 9.6: box part                                                            -1.001000000 <= -1.000874875
+ok   10.2 with Y_{n+1}: e Y_{n+1} 2^{m_n} chi_{n+1} -> 0                            -0.874844970 <= -0.800000000
+all: True 25
+=== second_derivation_check.py
+Theorem 1 (a_j < 2^{-0.99 m_{n-1}}):
+  (P1) monotone, slope<=1: True   Phi(0): True   (P2): True
+  h in supp k     : E/x <= -1.7538662   ->  s*E/x = -0.17538662
+  h not in supp k : E/x <= -1.9648562
+  margin to 0.1753: 8.662e-05 (needed: factors <= 2^{1e-5 x}) ok: True
+Theorem 2 (a_j <= 2^{-0.98999 m_{n-1}}, (13.6)):
+  (P1) monotone, slope<=1: True   Phi(0): True   (P2): True
+  h in supp k     : E/x <= -1.7538363   ->  s*E/x = -0.17538363
+  h not in supp k : E/x <= -1.9648363
+  margin to 0.1753: 8.363e-05 (needed: factors <= 2^{1e-5 x}) ok: True
+text: -2.385x'-4G at x'=0.825x^- : -1.967625 x^-;  -3.585x'-6G : -2.957625 x^-
+text: 1.20021+0.0006-2.9576*0.999 = -1.753832 ; -1.9676*0.999+0.0006 = -1.965032
+=== lp_lemma81.py
+type combinations 10290 feasible 1770
+max of E/x  = -1.754388653630513  types (('c', 'c'), ('c', 'c'), ('c', 'c'), ('c', 'c'), ('c', 'c'), ('c', 'c'))
+  xm,xp,la,U = [ 0.999001    0.82410707 -0.         -0.9890934 ]  l = [0.98901099 0.98901099 0.98901099 0.98901099 0.98901099 0.98901099]
+text: -1.75383; needed: < -1.753
+=== test_phase.py
+a1 = 0.01080688897954857  omega_* = 2.037220000006279 omega = [0.18284 0.258   4.07952 9.168  ]
+mass conserved: -6.661338147750939e-16
+t=0.0  |i u_t - dH/dubar| = 1.37e-09   (|u_t| = 4.352)
+t=0.7  |i u_t - dH/dubar| = 3.84e-09   (|u_t| = 4.672)
+t=3.1  |i u_t - dH/dubar| = 2.28e-09   (|u_t| = 4.920)
+control, a1 omitted: residual = 6.95e-02
+=== sextic.py
+((-3, 1, 2), (-2, -1, 3))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 12
+((-2, -1, 3), (-3, 1, 2))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 12
+((-3, 0, 0), (-2, -2, 1))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+((-2, -2, 1), (-3, 0, 0))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+((-2, 1, 1), (-1, -1, 2))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+((-1, -1, 2), (-2, 1, 1))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+((-1, 2, 2), (0, 0, 3))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+((0, 0, 3), (-1, 2, 2))  cubic, second order: b^2 * 0 + i 0    quintic, first order: f2 * 3
+resonant reduced six-letter monomials with modes |n|<=3: 8
+=== random_lemma81.py (seeds 1,2,3; 150000 samples each)
+worst (res - C r - q log2 r)/x = -1.759701 ; res/x = -1.759701, r=6, x'/x^-=0.8200
+[(39.14358574946627, 3, 0), (39.20921344135408, 3, 0)]
+worst (res - C r - q log2 r)/x = -1.756284 ; res/x = -1.756284, r=6, x'/x^-=0.7864
+[(94.60349100519666, 3, 0), (94.67485784283893, 3, 0)]
+worst (res - C r - q log2 r)/x = -1.757295 ; res/x = -1.757295, r=6, x'/x^-=0.8255
+[(86.2441795463135, 5, 0), (86.39440497569117, 1, 0)]

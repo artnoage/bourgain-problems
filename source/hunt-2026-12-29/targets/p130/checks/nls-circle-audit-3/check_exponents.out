@@ -1,0 +1,64 @@
+m0 = 1.0e+28, generations checked up to n = 60000, log2 constants up to 40000000000000000*(log2(..)+n+log2 m)
+number of failures: 0
+inequality                                              min margin/m_n           at n
+(5.2)  AF * Y^100 <= Upsilon                                 6.998e-06        852
+Upsilon <= 2^(0.01 Delta_n)                                  0.000e+00          0
+(5.3a) 1.21/(M-q) <= 1.3/M                                   9.000e-17          0
+(5.3b) 1.3/M <= (1/8) log Y                                  3.750e-09          0
+(5.3c) q*1.3/M <= 2e-7                                       7.000e-08          0
+(5.5) 2^(-2.4 m_n)/p_{n-1,i}                                 4.991e-04          1
+(5.5) sum: 3Y * 2^(-0.04 mu m)*const <= 1/4                  3.997e-05          0
+Lemma 5.1: far->far                                          3.000e-05          0
+Lemma 5.1: far->close                                        1.300e-04          0
+Lemma 5.1: close->close                                      1.500e-04          0
+Lemma 5.1(i): far->close letter small                        5.000e-06          0
+Lemma 5.5(a): 2^(-2.97+1.20021)                              0.000e+00          1
+Lemma 5.5(b)                                                 1.723e-04         10
+Lemma 5.5(b) 4-letter bound                                  2.129e-02         10
+Lemma 5.5(c)                                                 9.900e-04          1
+Lemma 5.5(c) W-case                                          5.940e-01         10
+Lemma 5.5(c) middle case                                     1.194e+00         10
+(S0): W_0 <= 2^(-0.1752 m0)                                  1.619e-29      59946
+6.2(a): m_n-m_{n-1} >= mu/2 m_n                              4.990e-04          1
+6.2(a): Q_n <= 2^(mu m_n)                                    5.000e-04          0
+6.2(a): 2^(-0.7 t)+2*2^(-0.7m)<=1/2                          6.993e-04          1
+6.2(a): far: 2.1*2^(-g m)                                    9.990e-05          1
+6.2(a): spectator 1: 2^(mu m -0.3 m)                         2.990e-01          0
+6.2(a): spectator 2: 2^(t/2-0.9t)                            3.996e-04          1
+6.2(b): eps/u^- * Y <= 2^(-0.047 m)                          1.000e-03          0
+6.2(b): sum 2^(-0.047 m_n') <= A^kappa/4                     7.047e-29      59946
+6.2(b): ratio of the sum <= 1/2                              4.695e-05          1
+6.2(b): d_m d_j e                                            4.780e-02          0
+6.2(b): d_m^2 e                                              4.760e-02          0
+(6.7): h in Lambda_n'                                        5.035e-02         44
+(6.7): h spectator of n'                                     4.885e-02         44
+(6.7): h_0 part                                              2.400e+00          0
+(6.8): log K_{n+1}/w_n <= (m0+4)/M                           4.895e-16      59946
+(6.8): A^kappa K/w <= A^(kappa/2)                            1.886e-28      59946
+6.3(a): K 2^(-m(1-1.1/M)) << chi                             1.251e-04          0
+6.3(b): D 2^(-1.2 m) <= chi/4                                1.991e-01          9
+6.3(b): chi_{n+1} >= 2^(-1.001m-1)                           1.251e-04      57715
+6.3(b): #L (e^2/Q)^s <= 1/2                                  4.992e-05          1
+6.3(b): #L (u^+ D)^s <= (chi/2)^s                            1.991e-02          0
+(6.11)                                                       1.251e-05          9
+6.4: F small: 2^(-0.0724m) <= c2 delta^2                     7.240e-02        973
+(6.12)                                                       9.000e-05          0
+6.4: <F>^flat <= 2^(-0.0723 m)                               9.000e-05          0
+6.4: V: 2^(-0.07 m)                                          2.290e-03          0
+(6.13)                                                       5.005e-04          0
+6.5: polar norm                                              7.000e-05          0
+6.5: |w| <= 2^(-0.0722 m)                                    9.000e-05          0
+6.5: |w|^(1/s) <= eps                                        2.000e-03          0
+6.5: spectator w: 2^(1/s)*F^(1/s) <= eps                     3.000e-03          0
+6.5: end: C Y^4 2^(2gm) eps' <= 2^(-0.7m)                    1.979e-02          0
+6.5: eta_n <= A^kappa                                        6.289e-27      59946
+7(3): A^kappa K <= A^(kappa/2) if m<=2.03m0+11M              1.886e-28      59946
+Prop 8.2: 0.28 D + m_n + log chi + C <= -0.59 D              4.875e-06          0
+Prop 8.2: delta K >= m_{n+1}                                 5.005e-16        901
+Prop 8.2: tail beats 2^(0.28D)                               4.612e+00          0
+Prop 8.2: induction                                          4.148e-04          0
+Prop 8.2: 2*2^(-0.0027)                                      0.000e+00          0
+Prop 8.2: final A^0.002                                      6.857e-30      59946
+Lemma 8.1 (all n' < n)                                       7.600e-05        212
+8.2: sum for W_{n+1}                                         1.001e-04        142
+8.2: E' in S_{n+1}                                           4.432e-02          9

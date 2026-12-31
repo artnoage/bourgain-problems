@@ -1,0 +1,14 @@
+exhaustive N=1,2: 1576 vectors, without admissible i': 0
+case 2, N=   1: 392 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 8.0 ; second proof: max err/main = 5.33, max |xi|_1/main = 1.000
+case 2, N=   2: 398 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 21.2 ; second proof: max err/main = 7.14, max |xi|_1/main = 1.000
+case 2, N=   5: 399 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 29.2 ; second proof: max err/main = 8.31, max |xi|_1/main = 1.000
+case 2, N=  20: 400 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 41.0 ; second proof: max err/main = 9.17, max |xi|_1/main = 1.000
+case 2, N= 100: 400 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 94.8 ; second proof: max err/main = 9.71, max |xi|_1/main = 1.000
+case 2, N= 101: 400 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 77.6 ; second proof: max err/main = 9.71, max |xi|_1/main = 1.000
+case 2, N= 150: 400 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 64.2 ; second proof: max err/main = 9.73, max |xi|_1/main = 1.000
+case 2, N= 400: 60 vectors, no i': 0, max (E1+E2)/|k_i-k_i'| = 53.3 ; second proof: max err/main = 9.70, max |xi|_1/main = 0.750
+case 1, K=  2 w=  64: max quotient 4.02 ; second proof: max err/main = 2.25, max |xi|_1/main = 2.000 (<= 4 claimed)
+case 1, K=  4 w= 128: max quotient 4.03 ; second proof: max err/main = 3.23, max |xi|_1/main = 2.000 (<= 4 claimed)
+case 1, K=  8 w= 256: max quotient 1.99 ; second proof: max err/main = 4.00, max |xi|_1/main = 2.000 (<= 4 claimed)
+case 1, K= 12 w= 400: max quotient 1.43 ; second proof: max err/main = 3.93, max |xi|_1/main = 1.814 (<= 4 claimed)
+Lemma 7.2, second proof: max err/main = 8.89, max |xi|_1/main = 1.000 (<= 1 claimed)

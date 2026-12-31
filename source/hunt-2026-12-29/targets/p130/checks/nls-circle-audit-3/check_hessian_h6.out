@@ -1,0 +1,6 @@
+N=  4  #terms=   102  p=2: max d_ij|H_ij| = 4.608 at (2, 4), for max(i,j)>N/2: 4.6083, max d^2|H| = 18.433 ;  p=4: max d_ij|H_ij| = 4.220 at (2, 4), for max(i,j)>N/2: 4.2202, max d^2|H| = 16.881 ;  
+N=  8  #terms=   668  p=2: max d_ij|H_ij| = 4.652 at (-8, 0), for max(i,j)>N/2: 4.6517, max d^2|H| = 37.214 ;  p=4: max d_ij|H_ij| = 4.022 at (0, 8), for max(i,j)>N/2: 4.0225, max d^2|H| = 32.180 ;  
+N= 16  #terms=  4728  p=2: max d_ij|H_ij| = 4.738 at (-16, 0), for max(i,j)>N/2: 4.7379, max d^2|H| = 75.806 ;  p=4: max d_ij|H_ij| = 4.085 at (0, 16), for max(i,j)>N/2: 4.0852, max d^2|H| = 65.363 ;  
+N= 32  #terms= 35312  p=2: max d_ij|H_ij| = 4.775 at (-32, 0), for max(i,j)>N/2: 4.7750, max d^2|H| = 152.801 ;  p=4: max d_ij|H_ij| = 4.116 at (0, 32), for max(i,j)>N/2: 4.1165, max d^2|H| = 131.727 ;  
+coefficients of I_i I_j I_l with three different modes (N=8): number 540, largest 1
+some two-mode coefficients: [(((-7, 2), (-6, 1)), '-1/2'), (((-8, 1), (-7, 2)), '-1/2'), (((-6, 2), (-5, 1)), '-1/2'), (((-7, 1), (-6, 2)), '-1/2'), (((-5, 2), (-4, 1)), '-1/2'), (((-6, 1), (-5, 2)), '-1/2')]

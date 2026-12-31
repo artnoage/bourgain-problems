@@ -1,0 +1,67 @@
+
+six modes of size N=2
+  dynamic from generation 0 on (m_l=1e+21, status c, weak); size 2^-(1.7698 m_l) relative to the smallest unit
+  weak until generation 0; smallest exponent while weak 1.76980 at generation 0 (c) (needed: 1.752)
+  strong from generation 1: exponent 1.76684 (needed for a good box: 1.725); generating function 2^-(0.7660 m_n)
+  if it is resonant again and again it spoils the good boxes after 15 generations; probability of this: scheme <= 2^-1.32e+19 = (largest action)^0.0134, true order 2^-2.6e+19 = (largest action)^0.0263
+
+six modes of size N=2^(10^6)
+  dynamic from generation 0 on (m_l=1e+21, status f, weak); size 2^-(2.4000 m_l) relative to the smallest unit
+  weak until generation 698; smallest exponent while weak 1.77139 at generation 698 (c) (needed: 1.752)
+  strong from generation 699: exponent 1.76842 (needed for a good box: 1.725); generating function 2^-(0.7675 m_n)
+  if it is resonant again and again it spoils the good boxes after 15 generations; probability of this: scheme <= 2^-2.66e+19 = (largest action)^0.0134, true order 2^-5.12e+19 = (largest action)^0.0257
+
+six modes of size N=2^(10^9)
+  dynamic from generation 0 on (m_l=1e+21, status f, weak); size 2^-(2.4002 m_l) relative to the smallest unit
+  weak until generation 6922; smallest exponent while weak 1.77055 at generation 6922 (c) (needed: 1.752)
+  strong from generation 6923: exponent 1.76759 (needed for a good box: 1.725); generating function 2^-(0.7667 m_n)
+  if it is resonant again and again it spoils the good boxes after 15 generations; probability of this: scheme <= 2^-1.34e+22 = (largest action)^0.0134, true order 2^-2.6e+22 = (largest action)^0.0260
+
+six modes of size N=2^(10^14)  (enters later)
+  dynamic from generation 1205 on (m_l=3.335e+21, status f, weak); size 2^-(4.8000 m_l) relative to the smallest unit; relative to u^-: 4.8000 (Lemma 5.5(c) needs 2.39)
+  weak until generation 18439; smallest exponent while weak 1.77261 at generation 18439 (c) (needed: 1.752)
+  strong from generation 18440: exponent 1.76964 (needed for a good box: 1.725); generating function 2^-(0.7688 m_n)
+  if it is resonant again and again it spoils the good boxes after 16 generations; probability of this: scheme <= 2^-1.42e+27 = (largest action)^0.0142, true order 2^-2.63e+27 = (largest action)^0.0263
+
+two modes of size N, four of size N^(1/2), N=2^(10^9)
+  dynamic from generation 0 on (m_l=1e+21, status ff, weak); size 2^-(2.4001 m_l) relative to the smallest unit
+  weak until generation 6229; smallest exponent while weak 1.98128 at generation 6229 (fc) (needed: 1.752)
+  strong from generation 6230: exponent 1.97930 (needed for a good box: 1.725); generating function 2^-(0.9784 m_n)
+  if it is resonant again and again it spoils the good boxes after 138 generations; probability of this: scheme <= 2^-6.55e+22 = (largest action)^0.1307, true order 2^-8e+22 = (largest action)^0.1596
+
+two modes of size N, four of size N^(1/2), N=2^(10^14)
+  dynamic from generation 1205 on (m_l=3.335e+21, status ff, weak); size 2^-(4.8000 m_l) relative to the smallest unit; relative to u^-: 4.8000 (Lemma 5.5(c) needs 2.39)
+  weak until generation 17746; smallest exponent while weak 1.98069 at generation 17746 (fc) (needed: 1.752)
+  strong from generation 17747: exponent 1.97871 (needed for a good box: 1.725); generating function 2^-(0.9778 m_n)
+  if it is resonant again and again it spoils the good boxes after 138 generations; probability of this: scheme <= 2^-6.54e+27 = (largest action)^0.1308, true order 2^-8e+27 = (largest action)^0.1600
+
+four modes of size N, two of size N^(1/2), N=2^(10^9)
+  dynamic from generation 0 on (m_l=1e+21, status ff, weak); size 2^-(2.4001 m_l) relative to the smallest unit
+  weak until generation 6229; smallest exponent while weak 2.19054 at generation 6229 (fc) (needed: 1.752)
+  strong from generation 6230: exponent 2.18955 (needed for a good box: 1.725); generating function 2^-(1.1887 m_n)
+  if it is resonant again and again it spoils the good boxes after 526 generations; probability of this: scheme <= 2^-3.06e+23 = (largest action)^0.6114, true order 2^-3.55e+23 = (largest action)^0.7090
+
+four modes of size N=2^(10^14), modes 0,+1,-1 (four letters)
+  dynamic from generation 1205 on (m_l=3.335e+21, status fc, strong); size 2^-(2.9937 m_l) relative to the smallest unit; relative to u^-: 2.9937 (Lemma 5.5(c) needs 2.39)
+  strong from generation 1205: exponent 2.99375 (needed for a good box: 1.725); generating function 2^-(1.9929 m_n)
+  if it is resonant again and again it spoils the good boxes after 1925 generations; probability of this: scheme <= 2^-1.71e+22 = (largest action)^17.2355, true order 2^-2.18e+22 = (largest action)^22.0660
+
+four modes of size N=2^(10^9), modes 0,+1,-1 (four letters)
+  dynamic from generation 0 on (m_l=1e+21, status fc, strong); size 2^-(3.1800 m_l) relative to the smallest unit
+  strong from generation 0: exponent 3.18000 (needed for a good box: 1.725); generating function 2^-(2.1791 m_n)
+  if it is resonant again and again it spoils the good boxes after 1328 generations; probability of this: scheme <= 2^-2.42e+21 = (largest action)^2.4488, true order 2^-2.78e+21 = (largest action)^2.8086
+
+scan over N=2^(2^e), six equal modes: smallest weak exponent (1.7698007644966798, 41.75)
+scan two modes N, four modes N^r: smallest weak exponent (1.7698019999999004, 0, 0.5)
+scan three modes N, three modes N^r: smallest weak exponent (1.7698022499998998, 0, 0.5)
+
+WINDOW of the exponents (alpha: units 2^{-alpha m}, u^-=2^{-2 alpha m}; r: good box 2^{-r m}; 0.99: activity)
+alpha=1.02: r must lie in (1.5204,1.9468) width 0.4264 {'domain': 0.0191, 'twist': 0.4264, 'weak_minus_good': 0.2132, 'removal': 0.7328, 'prob': 0.4775}
+alpha=1.05: r must lie in (1.5504,1.9168) width 0.3664 {'domain': 0.0491, 'twist': 0.3664, 'weak_minus_good': 0.1832, 'removal': 0.7328, 'prob': 0.4715}
+alpha=1.1: r must lie in (1.6004,1.8668) width 0.2664 {'domain': 0.0991, 'twist': 0.2664, 'weak_minus_good': 0.1332, 'removal': 0.7328, 'prob': 0.4615}
+alpha=1.15: r must lie in (1.6504,1.8168) width 0.1664 {'domain': 0.1491, 'twist': 0.1664, 'weak_minus_good': 0.0832, 'removal': 0.7328, 'prob': 0.4515}
+alpha=1.2: r must lie in (1.7004,1.7668) width 0.0664 {'domain': 0.1991, 'twist': 0.0664, 'weak_minus_good': 0.0332, 'removal': 0.7328, 'prob': 0.4415}
+alpha=1.22: r must lie in (1.7204,1.7468) width 0.0264 {'domain': 0.2191, 'twist': 0.0264, 'weak_minus_good': 0.0132, 'removal': 0.7328, 'prob': 0.4375}
+alpha=1.23: r must lie in (1.7304,1.7368) width 0.0064 {'domain': 0.2291, 'twist': 0.0064, 'weak_minus_good': 0.0032, 'removal': 0.7328, 'prob': 0.4355}
+alpha=1.24: r must lie in (1.7404,1.7268) EMPTY {'domain': 0.2391, 'twist': -0.0136, 'weak_minus_good': -0.0068, 'removal': 0.7328, 'prob': 0.4335}
+text: alpha=1.2, r=1.725: {'domain': 0.19913, 'twist': 0.04913, 'weak_minus_good': 0.04183, 'removal': 0.72413, 'prob': 0.44238}
