@@ -56,7 +56,7 @@ As far as we can see, none of these papers contains Theorem 1, 2 or 3.
 
 **T-1. What is refuted (after Theorem 3, l. 59–66; Section 5, l. 512, 520).** Add after Theorem 3:
 "The profile $u(0)/\varepsilon$ of the unstable solution depends on $\varepsilon$: about $5m$ modes are excited, $m\sim\log(1/\varepsilon)$, and their phases come from a minimization. So Theorem 3 refutes stability *uniformly on the class* $\{\sum|u_n(0)|e^{a|n|}\le C\varepsilon\}$. It says nothing about data $\varepsilon v_0$ with one fixed analytic profile $v_0$, $\varepsilon\to0$, and a threshold which depends on $v_0$."
-Section 5, "Settled", item 2: insert "uniformly on the class". "Not settled": add the case of a fixed profile.
+Section 5, "Settled", item 2: insert "uniformly on the class". "Not settled": add the case of a fixed profile. (For this case see now `NOTE-PART-4-3.md`, Theorems 9 and 9′.)
 
 **T-2. The number $D$ in Lemma 4.7 and Step 1 of 4.10 (l. 243, 400–408, 465–466).** Lemma 4.7 needs one fixed number: put $D_1:=2D_*+1$ and write $D_1$ instead of $D$ in Lemma 4.7 and in Step 1. The conditions on $M_1$, collected: (i) $M_1\ge3D_1$; (ii) $C/(\kappa\ell)\le\kappa^{2D_1}$ (needed in order to apply Lemma 4.7(b) to the changed directions); (iii) $\kappa^{-D_1-1}\ell^{-1/3}\le\rho_Q^2$; (iv) $C\kappa^{-D_1-1}\ell^{-1/3}+C\kappa^{-D_1}(\kappa\ell)^{-1/2}+C/(\kappa^2\ell)\le\frac12c_4\epsilon_0\sqrt\mu$. All of them hold for $M_1=D$ large.
 

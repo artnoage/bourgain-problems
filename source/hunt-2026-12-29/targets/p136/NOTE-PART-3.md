@@ -387,7 +387,7 @@ because $\rho^{1/2}=\Omega^{-1}$ and $m+1\le2\ell$.
 
 1. *Local nonlinearities.* The perturbation of Theorem 7 is not local. For the equations (0.3) the stability results of Parts 1 and 2 hold, but we do not know whether they are close to optimal.
 2. *The exact size of the gain.* For Sobolev data the exponents $s-\frac12$ and $805(1+s)$ of the logarithm are far apart. For Gevrey data there remains the gap between $(\log\frac1\varepsilon)^{\beta/2}$ and $(\log\frac1\varepsilon)^\beta$ in the exponent, for narrow strips the gap between $\varepsilon^{-4}\exp(c\sqrt{\log1/\varepsilon})$ and $\varepsilon^{-4-Ca}$. In particular we do not know whether $M_c(a)>4$ for every $a>0$. (For $e^a>6\sqrt5$ this follows from Theorem 1.)
-3. *A fixed profile.* The unstable data depend on $\varepsilon$ not only through a factor.
+3. *A fixed profile.* The unstable data depend on $\varepsilon$ not only through a factor. (For data $\varepsilon v_0$ with one fixed profile $v_0$ see now `NOTE-PART-4-3.md`, Theorems 9 and 9′.)
 
 **What is trivial.** Changes of the actions by $o(\varepsilon^2)$ for times $\ll\varepsilon^{-4}$. Also the inequality $M_c(a)\ge4$ is trivial. The point of Theorem 7 is that the trivial time is optimal up to the factor $\Omega(\varepsilon)^{804}$. This factor is $\varepsilon^{-o(1)}$ for Sobolev data and for Gevrey data, and at most $\varepsilon^{-71000a}$ for data in a strip of width $a\le10^{-6}$ (for small $\varepsilon$).
 
