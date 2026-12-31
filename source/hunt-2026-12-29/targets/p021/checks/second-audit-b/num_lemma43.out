@@ -1,0 +1,55 @@
+n = degree of g_n; p_n = z exp(g_n)/max_L|z exp(g_n)|, |p_n|<=1 on L
+n=  20 max|z exp g_n|=1.04155  min_E|p(psi)|=0.9019  max over |t|>2pi/3+0.2: 0.6306  max_T=1.000000
+n=  60 max|z exp g_n|=1.02409  min_E|p(psi)|=0.9427  max over |t|>2pi/3+0.2: 0.6402  max_T=1.000000
+n= 200 max|z exp g_n|=1.01319  min_E|p(psi)|=0.9692  max over |t|>2pi/3+0.2: 0.6469  max_T=0.999991
+n= 400 max|z exp g_n|=1.00932  min_E|p(psi)|=0.9790  max over |t|>2pi/3+0.2: 0.6493  max_T=0.999999
+--- k=3, q=1+z/2
+zeta0=1 in E             r=0.9    n=  60: max entry dev=0.8804  sampled ||b(q g(phi))-c0 g||/||g||=1.0806  ||b||~1.1880  int(1-|eta|^2)P_w=0.2734
+zeta0=1 in E             r=0.9    n= 400: max entry dev=0.5248  sampled ||b(q g(phi))-c0 g||/||g||=0.6407  ||b||~1.3090  int(1-|eta|^2)P_w=0.1288
+zeta0=1 in E             r=0.99   n=  60: max entry dev=1.3857  sampled ||b(q g(phi))-c0 g||/||g||=1.6435  ||b||~1.0634  int(1-|eta|^2)P_w=0.7899
+zeta0=1 in E             r=0.99   n= 400: max entry dev=1.2512  sampled ||b(q g(phi))-c0 g||/||g||=1.5318  ||b||~1.1073  int(1-|eta|^2)P_w=0.6012
+zeta0=1 in E             r=0.999  n=  60: max entry dev=1.4861  sampled ||b(q g(phi))-c0 g||/||g||=1.7146  ||b||~1.0092  int(1-|eta|^2)P_w=0.9733
+zeta0=1 in E             r=0.999  n= 400: max entry dev=1.4655  sampled ||b(q g(phi))-c0 g||/||g||=1.7024  ||b||~1.0213  int(1-|eta|^2)P_w=0.9375
+zeta0=e^{1.5i} in E      r=0.9    n=  60: max entry dev=0.6146  sampled ||b(q g(phi))-c0 g||/||g||=0.7763  ||b||~1.2115  int(1-|eta|^2)P_w=0.2441
+zeta0=e^{1.5i} in E      r=0.9    n= 400: max entry dev=0.3536  sampled ||b(q g(phi))-c0 g||/||g||=0.4415  ||b||~1.3242  int(1-|eta|^2)P_w=0.1162
+zeta0=e^{1.5i} in E      r=0.99   n=  60: max entry dev=1.0442  sampled ||b(q g(phi))-c0 g||/||g||=1.2283  ||b||~1.0725  int(1-|eta|^2)P_w=0.7465
+zeta0=e^{1.5i} in E      r=0.99   n= 400: max entry dev=0.9271  sampled ||b(q g(phi))-c0 g||/||g||=1.1501  ||b||~1.1160  int(1-|eta|^2)P_w=0.5548
+zeta0=e^{1.5i} in E      r=0.999  n=  60: max entry dev=1.1358  sampled ||b(q g(phi))-c0 g||/||g||=1.2947  ||b||~1.0116  int(1-|eta|^2)P_w=0.9651
+zeta0=e^{1.5i} in E      r=0.999  n= 400: max entry dev=1.1176  sampled ||b(q g(phi))-c0 g||/||g||=1.2768  ||b||~1.0249  int(1-|eta|^2)P_w=0.9273
+zeta0=-1 not in E        r=0.9    n=  60: max entry dev=0.4415  sampled ||b(q g(phi))-c0 g||/||g||=0.5113  ||b||~1.0235  int(1-|eta|^2)P_w=0.9147
+zeta0=-1 not in E        r=0.9    n= 400: max entry dev=0.4363  sampled ||b(q g(phi))-c0 g||/||g||=0.5073  ||b||~1.0265  int(1-|eta|^2)P_w=0.9122
+zeta0=-1 not in E        r=0.99   n=  60: max entry dev=0.4944  sampled ||b(q g(phi))-c0 g||/||g||=0.5738  ||b||~1.0023  int(1-|eta|^2)P_w=0.9914
+zeta0=-1 not in E        r=0.99   n= 400: max entry dev=0.4939  sampled ||b(q g(phi))-c0 g||/||g||=0.5733  ||b||~1.0026  int(1-|eta|^2)P_w=0.9911
+zeta0=-1 not in E        r=0.999  n=  60: max entry dev=0.4994  sampled ||b(q g(phi))-c0 g||/||g||=0.5802  ||b||~1.0003  int(1-|eta|^2)P_w=0.9991
+zeta0=-1 not in E        r=0.999  n= 400: max entry dev=0.4994  sampled ||b(q g(phi))-c0 g||/||g||=0.5801  ||b||~1.0003  int(1-|eta|^2)P_w=0.9991
+zeta0=e^{2.5i} not in E  r=0.9    n=  60: max entry dev=0.5787  sampled ||b(q g(phi))-c0 g||/||g||=0.7405  ||b||~1.0540  int(1-|eta|^2)P_w=0.8528
+zeta0=e^{2.5i} not in E  r=0.9    n= 400: max entry dev=0.5713  sampled ||b(q g(phi))-c0 g||/||g||=0.7387  ||b||~1.0601  int(1-|eta|^2)P_w=0.8478
+zeta0=e^{2.5i} not in E  r=0.99   n=  60: max entry dev=0.6609  sampled ||b(q g(phi))-c0 g||/||g||=0.7750  ||b||~1.0061  int(1-|eta|^2)P_w=0.9844
+zeta0=e^{2.5i} not in E  r=0.99   n= 400: max entry dev=0.6602  sampled ||b(q g(phi))-c0 g||/||g||=0.7748  ||b||~1.0066  int(1-|eta|^2)P_w=0.9839
+zeta0=e^{2.5i} not in E  r=0.999  n=  60: max entry dev=0.6691  sampled ||b(q g(phi))-c0 g||/||g||=0.7780  ||b||~1.0007  int(1-|eta|^2)P_w=0.9984
+zeta0=e^{2.5i} not in E  r=0.999  n= 400: max entry dev=0.6690  sampled ||b(q g(phi))-c0 g||/||g||=0.7780  ||b||~1.0007  int(1-|eta|^2)P_w=0.9984
+--- k=8, q=1+z/2
+zeta0=1 in E             r=0.9    n=  60: max entry dev=1.2010  sampled ||b(q g(phi))-c0 g||/||g||=1.4697  ||b||~1.2321  int(1-|eta|^2)P_w=0.2734
+zeta0=1 in E             r=0.9    n= 400: max entry dev=0.9080  sampled ||b(q g(phi))-c0 g||/||g||=1.1639  ||b||~1.3150  int(1-|eta|^2)P_w=0.1288
+zeta0=1 in E             r=0.99   n=  60: max entry dev=1.4387  sampled ||b(q g(phi))-c0 g||/||g||=1.6965  ||b||~1.0586  int(1-|eta|^2)P_w=0.7899
+zeta0=1 in E             r=0.99   n= 400: max entry dev=1.3674  sampled ||b(q g(phi))-c0 g||/||g||=1.6372  ||b||~1.1047  int(1-|eta|^2)P_w=0.6012
+zeta0=1 in E             r=0.999  n=  60: max entry dev=1.4925  sampled ||b(q g(phi))-c0 g||/||g||=1.7921  ||b||~1.0087  int(1-|eta|^2)P_w=0.9733
+zeta0=1 in E             r=0.999  n= 400: max entry dev=1.4810  sampled ||b(q g(phi))-c0 g||/||g||=1.7463  ||b||~1.0203  int(1-|eta|^2)P_w=0.9375
+zeta0=e^{1.5i} in E      r=0.9    n=  60: max entry dev=0.8866  sampled ||b(q g(phi))-c0 g||/||g||=1.0888  ||b||~1.2279  int(1-|eta|^2)P_w=0.2441
+zeta0=e^{1.5i} in E      r=0.9    n= 400: max entry dev=0.6436  sampled ||b(q g(phi))-c0 g||/||g||=0.8159  ||b||~1.3065  int(1-|eta|^2)P_w=0.1162
+zeta0=e^{1.5i} in E      r=0.99   n=  60: max entry dev=1.0922  sampled ||b(q g(phi))-c0 g||/||g||=1.3618  ||b||~1.0640  int(1-|eta|^2)P_w=0.7465
+zeta0=e^{1.5i} in E      r=0.99   n= 400: max entry dev=1.0314  sampled ||b(q g(phi))-c0 g||/||g||=1.3119  ||b||~1.1236  int(1-|eta|^2)P_w=0.5548
+zeta0=e^{1.5i} in E      r=0.999  n=  60: max entry dev=1.1419  sampled ||b(q g(phi))-c0 g||/||g||=1.4269  ||b||~1.0108  int(1-|eta|^2)P_w=0.9651
+zeta0=e^{1.5i} in E      r=0.999  n= 400: max entry dev=1.1317  sampled ||b(q g(phi))-c0 g||/||g||=1.4173  ||b||~1.0238  int(1-|eta|^2)P_w=0.9273
+zeta0=-1 not in E        r=0.9    n=  60: max entry dev=0.4552  sampled ||b(q g(phi))-c0 g||/||g||=0.5777  ||b||~1.0186  int(1-|eta|^2)P_w=0.9147
+zeta0=-1 not in E        r=0.9    n= 400: max entry dev=0.4440  sampled ||b(q g(phi))-c0 g||/||g||=0.5714  ||b||~1.0230  int(1-|eta|^2)P_w=0.9122
+zeta0=-1 not in E        r=0.99   n=  60: max entry dev=0.4957  sampled ||b(q g(phi))-c0 g||/||g||=0.6196  ||b||~1.0019  int(1-|eta|^2)P_w=0.9914
+zeta0=-1 not in E        r=0.99   n= 400: max entry dev=0.4946  sampled ||b(q g(phi))-c0 g||/||g||=0.6190  ||b||~1.0024  int(1-|eta|^2)P_w=0.9911
+zeta0=-1 not in E        r=0.999  n=  60: max entry dev=0.4996  sampled ||b(q g(phi))-c0 g||/||g||=0.6243  ||b||~1.0004  int(1-|eta|^2)P_w=0.9991
+zeta0=-1 not in E        r=0.999  n= 400: max entry dev=0.4995  sampled ||b(q g(phi))-c0 g||/||g||=0.6243  ||b||~1.0004  int(1-|eta|^2)P_w=0.9991
+zeta0=e^{2.5i} not in E  r=0.9    n=  60: max entry dev=0.5973  sampled ||b(q g(phi))-c0 g||/||g||=0.7984  ||b||~1.0615  int(1-|eta|^2)P_w=0.8528
+zeta0=e^{2.5i} not in E  r=0.9    n= 400: max entry dev=0.5827  sampled ||b(q g(phi))-c0 g||/||g||=0.7961  ||b||~1.0757  int(1-|eta|^2)P_w=0.8478
+zeta0=e^{2.5i} not in E  r=0.99   n=  60: max entry dev=0.6626  sampled ||b(q g(phi))-c0 g||/||g||=0.8339  ||b||~1.0074  int(1-|eta|^2)P_w=0.9844
+zeta0=e^{2.5i} not in E  r=0.99   n= 400: max entry dev=0.6613  sampled ||b(q g(phi))-c0 g||/||g||=0.8336  ||b||~1.0088  int(1-|eta|^2)P_w=0.9839
+zeta0=e^{2.5i} not in E  r=0.999  n=  60: max entry dev=0.6692  sampled ||b(q g(phi))-c0 g||/||g||=0.8369  ||b||~1.0008  int(1-|eta|^2)P_w=0.9984
+zeta0=e^{2.5i} not in E  r=0.999  n= 400: max entry dev=0.6691  sampled ||b(q g(phi))-c0 g||/||g||=0.8369  ||b||~1.0009  int(1-|eta|^2)P_w=0.9984

@@ -1,0 +1,18 @@
+j=1: n_j=2, M_j=3.0, |1-zeta_j|=0.8699, N_j=374.0, 1-|z_j|=0.0001221
+j=2: n_j=1, M_j=1.0, |1-zeta_j|=6.104e-6, N_j=5.932e+13, 1-|z_j|=1.776e-15
+j=3: n_j=3, M_j=7.0, |1-zeta_j|=8.882e-17, N_j=6.963e+35, 1-|z_j|=3.135e-38
+j=4: n_j=2, M_j=3.0, |1-zeta_j|=1.567e-39, N_j=5.046e+81, 1-|z_j|=8.236e-84
+j=5: n_j=3, M_j=7.0, |1-zeta_j|=4.118e-85, N_j=1.528e+173, 1-|z_j|=8.423e-176
+(9) max over T-samples of sum |F_j| = 1.00567  (<= 3);  max |F_j| on T-samples: ['1.0057', '1.0009', '1.0004', '1.0002', '0.99987']
+(9) j=1: max|F_j-1|/eps_j=0.7908, max sum_(i!=j)|F_i|/eps_j=2.669e-2701756495700 (both <= 1)
+(9) j=2: max|F_j-1|/eps_j=0.5848, max sum_(i!=j)|F_i|/eps_j=2.605e-22 (both <= 1)
+(9) j=3: max|F_j-1|/eps_j=0.9018, max sum_(i!=j)|F_i|/eps_j=2.652e-32 (both <= 1)
+(9) j=4: max|F_j-1|/eps_j=0.7252, max sum_(i!=j)|F_i|/eps_j=2.006e-55 (both <= 1)
+(9) j=5: max|F_j-1|/eps_j=0.5355, max sum_(i!=j)|F_i|/eps_j=1.23e-100 (both <= 1)
+||RJx-x||/||x||, max over 6 random x: 0.051322  (<= 1/2)
+sum n_j(1-|z_j|) = 0.00024414  (<= 1)
+max |coordinates of R(B f)|, f=exp: 1.0522e-13
+
+real	0m21.176s
+user	0m21.154s
+sys	0m0.016s
