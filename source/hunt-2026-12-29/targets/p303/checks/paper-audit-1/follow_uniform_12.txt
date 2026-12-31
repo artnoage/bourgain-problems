@@ -1,0 +1,25 @@
+('I case 1, delta<delta-', 'ok') 12
+('I case 1, delta>delta+', 'PROBLEM') 3
+('I case 1, delta>delta+', 'ok') 154
+('I case 2', 'ok') 847
+('I case 3', 'ok') 199
+('I case 4(i)', 'PROBLEM') 2
+('II th in (-1,1)', 'PROBLEM') 1
+('II th in (-1,1)', 'ok') 35
+('II th in (-2,-1)', 'ok') 4
+('II th in (1,2)', 'ok') 43
+largest distance of an end point to r_* and J^2 there, time 587
+   I case 3                                 0.00000  1.02e-06
+   I case 2                                 0.00000  1.14e-06
+   II th in (-2,-1)                         0.00000  1.29e-13
+   I case 1, delta>delta+                   0.00000  3.31e-12
+   II th in (-1,1)                          0.00000  3.13e-12
+   II th in (1,2)                           0.00000  3.94e-12
+   I case 1, delta<delta-                   0.00000  3.27e-14
+problems: 6
+('f changes sign with h>0', 'II th in (-1,1)', [0.27869535669326173, 0.4124981351680732, 0.8141928121402374], 0.3232207991718459)
+('f changes sign with h>0', 'I case 1, delta>delta+', [0.05010473429603035, 0.053543539108171445, 0.7292176521519803], 2.1600009698702802)
+('f changes sign with h>0', 'I case 1, delta>delta+', [0.07264847692137422, 0.08333811686918446, 0.5471227347617562], 1.3336571901125567)
+('f changes sign with h>0', 'I case 1, delta>delta+', [0.185923849787603, 0.26929911006860696, 0.5920295317669128], 0.8543479148785016)
+('f changes sign with h>0', 'I case 4(i)', [0.6758702287236182, 0.7219474259183012, 0.9230343834169846], 0.025587115745413794)
+('f changes sign with h>0', 'I case 4(i)', [0.47235349050022235, 0.6858376215984621, 0.7630149455235262], 0.07269943262797254)

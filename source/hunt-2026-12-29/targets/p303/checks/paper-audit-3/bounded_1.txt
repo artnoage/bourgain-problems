@@ -1,0 +1,36 @@
+== triple real point: max|Disc| 6.1e-01; orders of (g2,g3,Disc) at w0: (4, 6, 12)
+  eps 0.3 V 919.8 pairings h1 0.6869 h2 0.3649 g1 0.6218 g2 0.3341  min*sqrt(V) 10.134  esseeessse N1[1.018,+0.122] N2[-1.671,+0.402] G1[0.790,+0.016] G2[2.041,+1.461]
+  eps 0.1 failed RuntimeError('types sseeeesssee')
+  eps 0.03 failed RuntimeError('types sseeeeese')
+  eps 0.01 failed RuntimeError('types essssess')
+  eps 0.003 failed RuntimeError('types esssess')
+  eps 0.001 failed RuntimeError('types esess')
+== double eigenvalue: max|Disc| 8.0e-03; orders of (g2,g3,Disc) at w0: (0, 0, 2)
+  eps 0.3 V 885.5 pairings h1 0.3221 h2 0.6679 g1 0.3838 g2 0.5583  min*sqrt(V) 9.585  eesseess N1[1.340,+1.345] N2[-1.673,+0.107] G1[-1.116,+0.880] G2[-2.863,+0.064]
+  eps 0.1 V 721.3 pairings h1 0.3909 h2 0.5839 g1 0.4427 g2 0.4777  min*sqrt(V) 10.498  essseeesse N1[1.217,+0.985] N2[-1.745,+0.310] G1[-0.896,+0.871] G2[2.940,+0.650]
+  eps 0.03 V 672.0 pairings h1 0.4271 h2 0.5717 g1 0.4660 g2 0.4670  min*sqrt(V) 11.071  essseeesse N1[1.191,+0.755] N2[-1.806,+0.321] G1[-0.749,+0.881] G2[2.851,+0.768]
+  eps 0.01 V 660.8 pairings h1 0.4385 h2 0.5684 g1 0.4729 g2 0.4645  min*sqrt(V) 11.272  eesssseeesse N1[1.192,+0.679] N2[-1.826,+0.322] G1[-0.697,+0.879] G2[2.846,+0.780]
+  eps 0.003 V 657.2 pairings h1 0.4426 h2 0.5673 g1 0.4754 g2 0.4637  min*sqrt(V) 11.347  eesssseeesse N1[1.194,+0.652] N2[-1.832,+0.322] G1[-0.677,+0.877] G2[2.845,+0.783]
+  eps 0.001 V 656.2 pairings h1 0.4438 h2 0.5670 g1 0.4761 g2 0.4635  min*sqrt(V) 11.369  eesssseeesse N1[1.195,+0.644] N2[-1.834,+0.322] G1[-0.672,+0.877] G2[2.845,+0.784]
+== c_13 = 0: max|Disc| 4.7e-04; orders of (g2,g3,Disc) at w0: None
+  eps 0.3 V 1014.3 pairings h1 0.2428 h2 0.6428 g1 0.5904 g2 0.5330  min*sqrt(V) 7.732  eeesssseeess N1[0.284,+2.709] N2[-1.500,+0.156] G1[-0.789,+0.118] G2[-2.635,+0.320]
+  eps 0.1 V 1644.4 pairings h1 0.1755 h2 0.6026 g1 0.4802 g2 0.5496  min*sqrt(V) 7.116  seeesssseees N1[-0.245,+3.646] N2[-1.819,+0.389] G1[-1.073,+0.407] G2[-2.301,+0.116]
+  eps 0.03 V 2122.7 pairings h1 0.1533 h2 0.5972 g1 0.3763 g2 0.5007  min*sqrt(V) 7.061  seeesssees N1[-0.214,+3.749] N2[-1.918,+0.446] G1[-1.303,+0.769] G2[-2.351,+0.324]
+  eps 0.01 failed ValueError('attempt to get argmin of an empty sequence')
+  eps 0.003 failed RuntimeError('period 0.072312')
+  eps 0.001 failed ValueError('attempt to get argmin of an empty sequence')
+== diagonal coin: max|Disc| 3.7e-14; orders of (g2,g3,Disc) at w0: None
+  eps 0.3 V 1073.6 pairings h1 0.3443 h2 0.4960 g1 0.3495 g2 0.3196  min*sqrt(V) 10.473  esseesse N1[0.940,+1.202] N2[-1.700,+0.473] G1[-1.028,+1.551] G2[2.439,+1.795]
+  eps 0.1 failed AssertionError(array([ 4.41598472e-15+1.64092127e-15j,  4.89307394e-15-7.1843096
+  eps 0.03 failed AssertionError(array([-1.37140874e-14+1.90698229e-14j, -2.27726995e-15+2.0750692
+  eps 0.01 failed AssertionError(array([-1.94506107e-14+2.10707254e-14j, -9.61549243e-15+2.1460089
+  eps 0.003 failed AssertionError(array([-3.06021165e-15-1.12063218e-14j, -5.51913782e-15-1.0721921
+  eps 0.001 failed AssertionError(array([ 1.30384722e-14-1.29117326e-15j,  1.50061520e-14-1.5981882
+m_13 = 4.675931452102685e-15
+== m_13 = 0: max|Disc| 1.0e+00; orders of (g2,g3,Disc) at w0: None
+  eps 0.3 V 795.5 pairings h1 0.3494 h2 0.4562 g1 0.4906 g2 0.5378  min*sqrt(V) 9.855  eeessseess N1[0.839,+1.591] N2[-2.301,+0.946] G1[-0.196,+0.175] G2[-2.909,+0.191]
+  eps 0.1 V 800.3 pairings h1 0.2907 h2 0.5608 g1 0.5981 g2 0.5981  min*sqrt(V) 8.225  eeessseeesssse N1[0.338,+2.639] N2[-2.074,+0.643] G1[-0.314,+0.039] G2[-2.736,+0.028]
+  eps 0.03 V 812.1 pairings h1 0.2776 h2 0.6051 g1 0.6120 g2 0.6089  min*sqrt(V) 7.910  seeeessseeesss N1[0.198,+2.897] N2[-1.960,+0.501] G1[-0.408,+0.070] G2[-2.774,+0.091]
+  eps 0.01 V 817.1 pairings h1 0.2743 h2 0.6181 g1 0.6075 g2 0.6093  min*sqrt(V) 7.840  seeeesssseeeesss N1[0.162,+2.957] N2[-1.927,+0.461] G1[-0.465,+0.125] G2[-2.801,+0.131]
+  eps 0.003 V 819.0 pairings h1 0.2732 h2 0.6227 g1 0.6060 g2 0.6095  min*sqrt(V) 7.818  seeeesssseeeesss N1[0.151,+2.977] N2[-1.915,+0.447] G1[-0.486,+0.145] G2[-2.811,+0.146]
+  eps 0.001 V 819.6 pairings h1 0.2729 h2 0.6240 g1 0.6056 g2 0.6095  min*sqrt(V) 7.812  seeeesssseeeesss N1[0.147,+2.983] N2[-1.912,+0.443] G1[-0.491,+0.150] G2[-2.814,+0.150]

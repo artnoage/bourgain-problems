@@ -1,0 +1,17 @@
+1. V^2 = -1: True   C C^* = 1: True   V conj(C) V^-1 = C: True   C V C^T = V: True   det C = 1
+2. F_C from the minors = F_C from the determinant: True   degrees in X, Y, w: 2 2 2
+   g2, g3, Disc do not depend on the order of the elimination: True True True   degrees: 8 12 20
+   Disc_C = w^4 D(w), deg D = 16, D(0) /= 0: True, deg gcd(D, D') = 0
+   D/lead: real: True   palindromic: True
+   D/lead times 128144531250000 : [128144531250000, 21528281250000, -406943462109375, -113751428625000, 320657779518750, 210065852287800, 421635875044671, -117874120153248, -921472745224156] ... (palindromic)
+3. Res_X(f, f_X) / (a0 Disc) is constant: True True
+   no common zero of f, f_X, f_w with w /= 0 (Groebner basis = [1]): True
+   no triple root of f for w /= 0: True
+4. dimension of the family: 10, dimension of the group of trivial phases at C: 6 , of the family together with the trivial phases: 12
+5. max |a_n V - V conj(a_n)|, n <= 120: 3.6e-17
+   eigenvalues of R_20: [0.2978412  0.2978412  0.37617136 0.37617136]
+   eigenvalues of R_60: [0.30616019 0.30616019 0.38235333 0.38235333]
+   eigenvalues of R_120: [0.30649256 0.30649256 0.38307266 0.38307266]
+   zeros of D: number 16 , max | |w|-1 | = 1.15e-41 , smallest distance of two zeros = 0.057137
+   angles of the levels w: ['-2.984662', '-2.919628', '-2.731406', '-1.659285', '-1.593646', '-0.3232606', '-0.2288029', '-0.1716581', '0.1716581', '0.2288029', '0.3232606', '1.593646', '1.659285', '2.731406', '2.919628', '2.984662']
+   real critical points (modulo (k,z) ~ (k+(pi,pi),-z)): 16, all with gradient < 1e-12 and a non-degenerate Hessian; word eesssseeeessssee

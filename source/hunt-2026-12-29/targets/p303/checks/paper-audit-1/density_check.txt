@@ -1,0 +1,6 @@
+int rho_- dm = 1.00000000, int rho_+ dm = [[1.0, 0.0], [0.0, 1.0]]  (exact: 1 and the identity)
+z=0.97 e^{0.30i}: max |difference| = 7.48e-09
+z=0.97 e^{1.00i}: max |difference| = 1.47e-08
+z=0.95 e^{2.20i}: max |difference| = 2.15e-10
+z=0.96 e^{0.05i}: max |difference| = 9.88e-10
+int pi log det rho_+ = -0.484404  (bound -0.538283),  int log rho_- = -0.292866 (bound -0.326413),  int pi log pi = 0.05790719

@@ -1,0 +1,9 @@
+intervals of eigenphases omega for which D(k)C has the double eigenvalue e^{i omega} at some k (critical points in the sense of Def. 2.2): [(0.529, 0.721), (3.671, 3.862)]
+Lambda(C) contains only the ends of the bands (Lemma 3.2: finite): [-1.221, 0.721, 1.921, 3.862, -2.612, -1.671, 0.529, 1.471]
+eps 0.000  R_700 [0.8429 0.8429 0.4964 0.4964]   R_700-R_350 max 2.8e-06  |R_700(C_eps)-R_700(C)| 0.0000  time 9
+   R(C) = [[(0.49641+0j), 0j, 0j, 0j], [-0j, (0.49641+0j), 0j, 0j], [0j, 0j, (0.84289+0j), 0j], [0j, 0j, -0j, (0.84289+0j)]]
+eps 0.300  R_700 [0.8418 0.837  0.4782 0.429 ]   R_700-R_350 max 1.7e-05  |R_700(C_eps)-R_700(C)| 0.1065  time 13
+eps 0.100  R_700 [0.8478 0.8474 0.4912 0.4857]   R_700-R_350 max 8.5e-06  |R_700(C_eps)-R_700(C)| 0.0273  time 18
+eps 0.030  R_700 [0.845  0.8449 0.4949 0.4945]   R_700-R_350 max 2.7e-06  |R_700(C_eps)-R_700(C)| 0.0079  time 23
+eps 0.010  R_700 [0.8436 0.8436 0.4959 0.4959]   R_700-R_350 max 2.8e-06  |R_700(C_eps)-R_700(C)| 0.0027  time 27
+eps 0.003  R_700 [0.8431 0.8431 0.4963 0.4963]   R_700-R_350 max 2.8e-06  |R_700(C_eps)-R_700(C)| 0.0008  time 31

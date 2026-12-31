@@ -1,0 +1,4 @@
+m=+0-1+0+1+0+1+0-1 type I start gap 0.0239 V 505.2 | tau_end 0.0344 steps 6 status "gap" V_end 516.6 min gap 4.34e-06 pair se |dk| 0.0455 ; min(x_-,s)=0.038
+m=-1+1-1+0+0+1+0-1 type IV start gap 0.00882 V 543.9 | tau_end 0.0713 steps 9 status "gap" V_end 564.0 min gap 7.89e-07 pair es |dk| 0.0271 ; min(x_-,s)=0.011
+m=-1+0+1+0-1+1-1+0 type IV start gap 0.044 V 489.3 | tau_end 0.1585 steps 15 status "gap" V_end 538.2 min gap 1.86e-07 pair se |dk| 0.0157 ; min(x_-,s)=0.008
+m=-1+0+1+0-1+0+1+0 type IV start gap 0.147 V 501.1 | tau_end 0.1283 steps 12 status "gap" V_end 544.1 min gap 5.70e-06 pair se |dk| 0.0316 ; min(x_-,s)=0.034

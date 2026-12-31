@@ -1,0 +1,41 @@
+--- coin 308.0 r=10 eessseeess classes b1 h1 b2 c2 h2 D0 D1 D2
+    J={} III dimL 3 tau 0.036 steps 3 V 898->859 (max 898) min pairing on Sigma_J 2.12e-01 crossings -; min gap 3.8e-04 ss(N) |dk| 1.2 pd 8.8e-01 => wall b2
+    J={2} I dimL 2 tau 0.114 steps 12 V 859->681 (max 859) min pairing on Sigma_J 2.20e-01 crossings -; min gap 3.9e-06 se(D-) |dk| 0.031 pd 7.6e-01 => FOLD se |dk| 0.0314
+--- coin 308.1 r=12 eeesssseeess classes b1 h1 a2 b2 c2 h2 D0 D1
+    J={} II dimL 4 tau 0.014 steps 3 V 619->618 (max 619) min pairing on Sigma_J 2.92e-02 crossings -; min gap 9.3e-04 ss(N) |dk| 1.4 pd 2.6e+00 => wall b1
+    J={1} III dimL 3 tau 0.049 steps 5 V 618->623 (max 623) min pairing on Sigma_J 2.95e-02 crossings -; min gap 7.8e-04 ss(N) |dk| 1.8 pd 3.3e+00 => wall b2
+    J={1,2} I dimL 2 tau 0.154 steps 12 V 623->634 (max 634) min pairing on Sigma_J 3.11e-02 crossings -; min gap 2.1e-06 se(D-) |dk| 0.031 pd 1.9e+00 => FOLD se |dk| 0.0313
+--- coin 308.2 r=10 sseeesssee classes a1 b1 h1 b2 h2 D0 D1 D2
+    J={} III dimL 3 tau 0.063 steps 7 V 678->664 (max 678) min pairing on Sigma_J 2.15e-02 crossings -; min gap 2.2e-04 ss(N) |dk| 1.4 pd 6.9e-01 => wall b1
+    J={1} I dimL 2 tau 0.067 steps 7 V 664->651 (max 664) min pairing on Sigma_J 2.30e-02 crossings -; min gap 9.4e-02 ee(G) |dk| 1.4 pd 5.1e-02 => time
+--- coin 308.3 r=10 eeessseess classes b1 h1 a2 b2 h2 D0 D1 D2
+    J={} III dimL 3 tau 0.060 steps 6 V 837->826 (max 837) min pairing on Sigma_J 5.06e-02 crossings -; min gap 8.7e-04 ss(N) |dk| 0.94 pd 5.4e+00 => wall b1
+    J={1} I dimL 2 tau 0.342 steps 20 V 826->1015 (max 1015) min pairing on Sigma_J 5.37e-02 crossings -; min gap 1.4e-03 ss(N) |dk| 1.5 pd 2.2e+00 => jac ValueError('attempt to get argmin of an empty sequence')
+--- coin 308.4 r=12 essseeeessse classes a1 b1 h1 b2 c2 h2 D0 D1
+    J={} II dimL 4 tau 0.248 steps 15 V 685->613 (max 685) min pairing on Sigma_J 2.57e-02 crossings -; min gap 1.4e-02 ee(G) |dk| 1.2 pd 4.5e-02 => time
+--- coin 308.5 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} II dimL 2 tau 0.021 steps 3 V 778->779 (max 779) min pairing on Sigma_J 4.74e-01 crossings -; min gap 2.9e-04 ss(N) |dk| 1.8 pd 3.7e-01 => wall b1
+    J={1} I dimL 1 tau 0.006 steps 3 V 779->778 (max 779) min pairing on Sigma_J 4.81e-01 crossings -; min gap 4.7e-04 ss(N) |dk| 1 pd 3.7e-01 => wall b2
+    J={1,2} II dimL 1 tau 0.045 steps 7 V 778->790 (max 790) min pairing on Sigma_J 6.07e-01 crossings -; min gap 2.9e-01 es(O+) |dk| 0.47 pd 2.0e-02 => time
+--- coin 308.6 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.104 steps 9 V 794->774 (max 794) min pairing on Sigma_J 4.24e-01 crossings -; min gap 8.5e-04 ss(N) |dk| 1.7 pd 1.3e+00 => wall b1
+    J={1} I dimL 1 tau 0.057 steps 7 V 774->781 (max 781) min pairing on Sigma_J 5.61e-01 crossings -; min gap 3.9e-04 ss(N) |dk| 1.7 pd 1.3e+00 => wall b2
+    J={1,2} III dimL 1 tau 0.401 steps 22 V 781->759 (max 781) min pairing on Sigma_J 4.56e-01 crossings -; min gap 5.3e-01 es(O+) |dk| 0.96 pd 2.4e-02 => time
+--- coin 308.7 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.025 steps 4 V 851->846 (max 851) min pairing on Sigma_J 4.57e-01 crossings -; min gap 6.2e-04 ss(N) |dk| 1.9 pd 2.9e+00 => wall b2
+    J={2} I dimL 1 tau 0.104 steps 6 V 846->842 (max 846) min pairing on Sigma_J 4.69e-01 crossings -; min gap 9.4e-04 ss(N) |dk| 1.7 pd 2.9e+00 => wall b1
+    J={1,2} III dimL 1 tau 0.285 steps 21 V 842->944 (max 944) min pairing on Sigma_J 5.60e-01 crossings -; min gap 4.5e-01 es(O+) |dk| 0.88 pd 5.6e-01 => jac ValueError('attempt to get argmin of an empty sequence')
+--- coin 308.8 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.119 steps 10 V 844->824 (max 844) min pairing on Sigma_J 3.93e-01 crossings -; min gap 5.2e-04 ss(N) |dk| 1.7 pd 6.0e-01 => wall b2
+    J={2} I dimL 1 tau 0.063 steps 6 V 824->839 (max 839) min pairing on Sigma_J 6.07e-01 crossings -; min gap 3.7e-02 ss(N) |dk| 1.3 pd 1.3e-02 => FOLD (non-real pair becomes real, distance 1.3e-02)
+--- coin 308.9 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.007 steps 3 V 834->830 (max 834) min pairing on Sigma_J 3.45e-01 crossings -; min gap 3.2e-04 ss(N) |dk| 1.4 pd 7.8e-01 => wall b1
+    J={1} I dimL 1 tau 0.235 steps 18 V 830->757 (max 830) min pairing on Sigma_J 3.48e-01 crossings -; min gap 1.2e-01 es(O+) |dk| 1.7 pd 4.7e-02 => time
+--- coin 308.10 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.029 steps 3 V 756->752 (max 756) min pairing on Sigma_J 4.60e-01 crossings -; min gap 9.6e-04 ss(N) |dk| 1.7 pd 1.2e+00 => wall b1
+    J={1} I dimL 1 tau 0.057 steps 6 V 752->746 (max 752) min pairing on Sigma_J 4.73e-01 crossings -; min gap 4.8e-04 ss(N) |dk| 1.9 pd 1.3e+00 => wall b2
+    J={1,2} II dimL 1 tau 0.094 steps 9 V 746->734 (max 746) min pairing on Sigma_J 5.22e-01 crossings -; min gap 6.7e-01 se(O-) |dk| 1.6 pd 7.3e-04 => FOLD (non-real pair becomes real, distance 7.3e-04)
+--- coin 308.11 r=8 esseesse classes b1 h1 b2 h2 D0 D1 D2 D3
+    J={} III dimL 2 tau 0.177 steps 11 V 783->752 (max 783) min pairing on Sigma_J 4.95e-01 crossings -; min gap 7.9e-04 ss(N) |dk| 1.4 pd 9.4e-01 => wall b2
+    J={2} I dimL 1 tau 0.010 steps 2 V 752->752 (max 752) min pairing on Sigma_J 6.14e-01 crossings -; min gap 7.5e-04 ss(N) |dk| 0.42 pd 9.3e-01 => wall b1
+    J={1,2} II dimL 1 tau 0.118 steps 9 V 752->750 (max 752) min pairing on Sigma_J 6.24e-01 crossings -; min gap 1.2e-01 ee(G) |dk| 1.4 pd 8.7e-02 => jac RuntimeError('pairs')

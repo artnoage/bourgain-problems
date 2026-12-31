@@ -1,0 +1,22 @@
+mode level N 1000
+('I case 1, delta<delta-', 'ok') 37
+('I case 1, delta>delta+', 'ok') 145
+('I case 2', 'ok') 486
+('I case 3', 'ok') 52
+('I case 4(i)', 'ok') 36
+('I case 4(ii) direct', 'ok') 2
+('II, th in (-1,1)', 'ok') 39
+('II, th in (-2,-1)', 'ok') 88
+('II, th in (1,2)', 'ok') 115
+largest distance of an end point to r_* and J^2 there; time 247
+   I case 2                                     9.4e-10  1.1e-09
+   II, th in (-2,-1)                            1.8e-09  1.0e-19
+   II, th in (-1,1)                             7.1e-10  6.0e-19
+   I case 1, delta>delta+                       9.8e-10  3.6e-18
+   II, th in (1,2)                              6.3e-10  6.1e-19
+   I case 3                                     6.2e-10  6.2e-10
+   I case 1, delta<delta-                       1.5e-09  4.8e-20
+   I case 4(i)                                  1.2e-09  3.5e-38
+   I case 4(ii) direct                          1.2e-10  3.0e-20
+paths with J^2<=1e-5 everywhere, type not counted: 8
+problems: 0

@@ -25,3 +25,11 @@ Python 3 with numpy 2.6 and scipy 1.18; `foldball.py` needs python-flint 0.9. Ea
 | `foldsearch.py` | Theorem D: random walk inside the component until a fold is reached | `python3 foldsearch.py 1 8 200 120` and `python3 foldsearch.py 2 14 100 120` (both outputs in `foldsearch.out`) | 2 min |
 | `fold_face.py` | Theorem D: first walls on straight paths in random directions, 160 random coins | `python3 fold_face.py 160 400` | 1 min |
 | `critlib.py`, `periods.py` | modules: critical points of a coin; periods of its K3 surface | | |
+
+## For Section 14 of the paper (added on 31 December 2026)
+
+"The paper" means `papers/p303-simple-site-return-spectrum-almost-every-coin.pdf`. No theorem depends on this program.
+
+| Program | What it shows | Command | Time |
+|---|---|---|---|
+| `double_family.py` | the calculation (14.2), exact in Q(i): the coin (14.1), for which every eigenvalue of R has even multiplicity, belongs to the good set G. Needs sympy and mpmath, too; the output is in `double_family.txt`. | `python3 double_family.py` | 10 s |

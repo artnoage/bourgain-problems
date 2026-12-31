@@ -1,0 +1,8 @@
+r= 8 L:h1h2 dim 2 type III | tau 0.031 steps   6 V 709->707 | crossings  | "end" min gap 5.5e-06 pair ss (on N: s_b s_c) |dk| 1.1; non-real pair distance 2.52e+00; min_b 6.04e-05
+r=14 L:c1h1a2c2h2 dim 5 type III | tau 0.192 steps  17 V 581->530 | crossings  | "end" min gap 6.9e-06 pair ss (on N: s_b s_c) |dk| 1.46; non-real pair distance 2.15e+00; min_b 3.67e-05
+r=12 L:h1a2c2h2 dim 4 type III | tau 0.018 steps   9 V 749->739 | crossings  | "end" min gap 5.9e-06 pair ss (on N: s_b s_c) |dk| 1.57; non-real pair distance 1.85e+00; min_b 5.09e-05
+r= 8 L:h1h2 dim 2 type III | tau 0.092 steps  10 V 825->802 | crossings  | "end" min gap 4.7e-06 pair ss (on N: s_b s_c) |dk| 1.71; non-real pair distance 1.89e+00; min_b 6.86e-05
+failed RuntimeError('types essseeesssee')
+r=10 L:c1h1h2 dim 3 type III | tau 0.133 steps  15 V 801->787 | crossings  | "end" min gap 4.7e-06 pair ss (on N: s_b s_c) |dk| 0.473; non-real pair distance 3.67e+00; min_b 1.94e-05
+failed ValueError('attempt to get argmin of an empty sequence')
+r= 8 L:h1h2 dim 2 type III | tau 0.063 steps   7 V 795->761 | crossings  | "end" min gap 5.0e-06 pair ss (on N: s_b s_c) |dk| 0.358; non-real pair distance 4.32e-01; min_b 1.21e-04

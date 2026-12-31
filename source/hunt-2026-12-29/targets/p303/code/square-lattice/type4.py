@@ -1,6 +1,6 @@
-"""PART OF THE PROOF (Lemma 10.3(b) of the note: d(pi) is not identically 0). Exact calculation modulo a prime; needs only Python.
+"""PART OF THE PROOF (Lemma 12.1(b) of the paper, Lemma 10.3(b) of the note SQUARE-LATTICE.md: d(pi) is not identically 0). Exact calculation modulo a prime; needs only Python.
 
-Normal form (3.1) with Re T_2 = 0: T = [[0, i tau, x1+i y1], [-i tau, 0, x2+i y2], [x1-i y1, x2-i y2, T00]],
+Normal form ((6.2) in the paper, (3.1) in the note) with Re T_2 = 0: T = [[0, i tau, x1+i y1], [-i tau, 0, x2+i y2], [x1-i y1, x2-i y2, T00]],
 C = phi phi^* + (T+i)(T-i)^{-1}, phi = (a,a,b,b)/sqrt2, a^2+b^2 = 1.  All entries of C lie in Q(i) for rational data.
 q(X,Y,w) = XY p_C with x = zX, y = zY, w = z^2; quartic(X) = disc_Y q; Disc(w) = 4 g2^3 - g3^2-type discriminant of the quartic.
 We reduce modulo a prime P = 1 mod 4 (sqrt(-1) in F_P).  If Disc/(w^4 (w-1)^4) has degree 12 and is squarefree

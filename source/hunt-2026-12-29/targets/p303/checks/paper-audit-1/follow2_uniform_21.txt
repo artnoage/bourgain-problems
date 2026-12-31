@@ -1,0 +1,19 @@
+mode uniform N 1000
+('I case 1, delta<delta-', 'ok') 10
+('I case 1, delta>delta+', 'ok') 122
+('I case 2', 'ok') 645
+('I case 3', 'ok') 150
+('I case 4(i)', 'ok') 1
+('II, th in (-1,1)', 'ok') 29
+('II, th in (-2,-1)', 'ok') 3
+('II, th in (1,2)', 'ok') 40
+largest distance of an end point to r_* and J^2 there; time 257
+   I case 3                                     8.9e-10  1.0e-09
+   II, th in (1,2)                              9.1e-10  2.7e-18
+   I case 2                                     9.8e-10  1.2e-09
+   I case 1, delta>delta+                       9.5e-10  3.5e-18
+   II, th in (-1,1)                             9.0e-10  3.2e-18
+   I case 4(i)                                  8.0e-11  1.8e-38
+   I case 1, delta<delta-                       1.0e-09  2.4e-20
+   II, th in (-2,-1)                            1.8e-09  9.2e-20
+problems: 0

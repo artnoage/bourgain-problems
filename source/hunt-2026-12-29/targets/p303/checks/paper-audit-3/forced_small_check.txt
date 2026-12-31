@@ -1,0 +1,11 @@
+C C^* = 1: True   V conj(C) V^-1 = C: True   det C = (1, 0)
+Disc_C = w^4 D(w), deg D = 16, deg gcd(D, D') = 0
+principal minors m_EN, m_ES, m_WN, m_WS: [(1/3, -1/3), (1/5, 1/75), (1/5, -1/75), (1/3, 1/3)]
+word eesssseeeessssee number of real critical points 16
+real levels (angle of w): [-2.984662 -2.919628 -2.731406 -1.659285 -1.593646 -0.323261 -0.228803
+ -0.171658  0.171658  0.228803  0.323261  1.593646  1.659285  2.731406
+  2.919628  2.984662]
+other levels |w|: []
+rho = 0.900: eigenvalues of R_rho = sum rho^(2n) a_n^* a_n: [0.15323952 0.15323952 0.1921146  0.1921146 ]
+rho = 0.970: eigenvalues of R_rho = sum rho^(2n) a_n^* a_n: [0.23924975 0.23924975 0.30591819 0.30591819]
+rho = 0.985: eigenvalues of R_rho = sum rho^(2n) a_n^* a_n: [0.26841237 0.26841237 0.34072615 0.34072615]

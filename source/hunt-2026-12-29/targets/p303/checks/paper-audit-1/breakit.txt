@@ -1,0 +1,7 @@
+I f>0 h<=0   coins 60  gaps: min 1.65e-04  5% 2.10e-03  median 8.97e-02   R_160-R_80 at the minimum 1.1e-04   point [ 0.0012  0.0113  0.4899  0.0077 -1.    ]
+I f<0        coins 60  gaps: min 1.56e-04  5% 8.93e-04  median 2.00e-02   R_160-R_80 at the minimum 4.3e-05   point [0.0077 0.0108 0.241  0.0378 1.    ]
+I f>0 h>0    coins 60  gaps: min 1.94e-03  5% 1.93e-02  median 6.98e-02   R_160-R_80 at the minimum 1.2e-05   point [ 0.0348  0.051   0.0544  1.873  -1.    ]
+II f>0       coins 60  gaps: min 4.16e-03  5% 8.65e-03  median 8.41e-02   R_160-R_80 at the minimum 6.7e-05   point [0.0662 0.0706 0.2845 1.2914 1.    ]
+II f<0       coins 60  gaps: min 1.58e-03  5% 6.08e-03  median 7.97e-02   R_160-R_80 at the minimum 2.9e-05   point [ 0.051   0.0753  0.1366  1.4027 -1.    ]
+d=4 Haar coins 1500 min gap 1.09e-03 5% 1.38e-02 median 4.61e-02; largest R_100-R_50 8.7e-03
+fraction of d=4 coins with gap < t: [(0.02, 0.10466666666666667), (0.01, 0.02266666666666667), (0.005, 0.0033333333333333335), (0.0025, 0.0006666666666666666)]

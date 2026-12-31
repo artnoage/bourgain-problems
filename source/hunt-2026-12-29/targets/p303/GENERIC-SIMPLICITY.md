@@ -3,7 +3,8 @@
 Status: 29 December 2026. Written by an AI agent (Grok Bot using Grok Build); the certificate of Section 5 is a computer calculation in exact and ball
 arithmetic. An independent AI agent audited the first version (`AUDIT.md`: both theorems valid with minor fixes); its corrections 1-13, 15 and 16 are
 made in this version. No human has checked the text. Two other AI agents, who were given only the statement, have proved Theorem 1 independently: `INDEPENDENT-PROOF-TRIANGULAR.md` and
-`INDEPENDENT-PROOF-TRIANGULAR-2.md`. Three further AI agents audited these two texts (added on 31 December 2026).
+`INDEPENDENT-PROOF-TRIANGULAR-2.md`. Three further AI agents audited these two texts (added on 31 December 2026). The paper `papers/p303-simple-site-return-spectrum-almost-every-coin.pdf`
+contains the proof of Theorem 1 once more, in greater detail (sentence added on 31 December 2026).
 
 ## 1. Setting and statements
 
@@ -51,8 +52,10 @@ set where omega is defined and grad omega /= 0 (possible since L is compact), an
 0 <= eta' <= eta, and <= 1 - c eta near L for eta' = eta; away from L, z_0^{-1} has a positive distance from the spectrum of U_{C_0}. So for C = C_0,
 1 - zU(k + i eta' v) is invertible for 0 <= eta' <= eta, z near z_0, |z| < 1, and by Stokes the integral over the deformed torus equals M_{C_0}(z). The same
 holds for C in U(d) near C_0. For eta' = eta, 1 - zU_C(k + i eta v) is invertible for all (z,C) near (z_0,C_0), so the integral over the deformed
-torus is holomorphic there. This is the extension; two such extensions agree where both are defined, because a holomorphic function of C that vanishes on
-U(d) near a point vanishes identically near it. []
+torus is holomorphic there. This is the extension. Extensions for different base points agree where both are defined, if the neighbourhoods are chosen as follows (added on 31 December 2026): if
+the extension exists on the ball of radius 3 rho around (z_0,C_0), take the ball of radius rho. If two such balls, of radii rho >= rho', meet, then the centre of the second one lies in
+the ball of radius 3 rho of the first one. So the intersection of the two larger balls is convex and contains points with |z| < 1 and C unitary close to this centre; there both
+extensions are M_C(z), and a holomorphic function of C that vanishes on U(d) near a point vanishes identically near it. []
 
 **Lemma 2.2 (continuity).** If almost every z on the circle is a regular level of C_0, then R is continuous at C_0 on U(d).
 *Proof.* By Lemma 2.1 and |N| <= 2, A_C(z) -> A_{C_0}(z) for almost every z as C -> C_0. Use |A_C| <= 1 in (2.1). []
@@ -134,7 +137,8 @@ because the number of critical orbits is locally constant on G and takes the val
 d = 3, C in U(3). r_j = |c_jj|, delta = arg(det C . conj(c_00c_11c_22)), m_ij = |c_ij|^2 (doubly stochastic),
 J = m_01-m_10 = m_12-m_21 = m_20-m_02 (row sums = column sums), Sr2 = r_0^2+r_1^2+r_2^2,
 f = r_0^2r_1^2+r_0^2r_2^2+r_1^2r_2^2 - 2r_0r_1r_2 cos(delta). By (S1)-(S3), discarding null sets and permuting channels, we may assume
-0 < r_0 < r_1 < r_2 < 1, J /= 0, and c_jj = r_j > 0, det C = e^{i delta}.
+0 < r_0 < r_1 < r_2 < 1, J /= 0, and c_jj = r_j > 0, det C = e^{i delta}. (Multiplication of C by L = e^{ia}D(k_0) from the left or from the right also preserves G and the critical
+points up to a shift: D(k)LC and D(k)CL have the same eigenvalues as e^{ia}D(k+k_0)C.)
 
 **4.1 (moduli).** (a) J^2 = (1-Sr2)^2 - 4f. (b) If J /= 0, Psi: C -> (r,delta) is a submersion at C.
 *Proof.* (a) Cofactors of a unitary matrix: c_klc_lk = c_kkc_ll - conj(c_jj) det C, {j,k,l} = {0,1,2}; so m_klm_lk = r_k^2r_l^2 + r_j^2 -
@@ -147,7 +151,9 @@ Omega := {(r,delta): 0<r_0<r_1<r_2<1, J^2(r,delta) > 0}, J^2(r,delta) defined by
 J^2 = (1+r_0+r_1+r_2)(1+r_0-r_1-r_2)(1-r_0+r_1-r_2)(1-r_0-r_1+r_2), and the other factors being positive, J^2(r,0) > 0 iff r_1+r_2 < 1+r_0. So
 Omega is connected (shrink delta to 0, then a convex set). At r_2 = 1 this product is negative, so a path with J^2 > 0 and
 r_0<r_1<r_2 that starts in Omega stays in Omega. {C: r_0<r_1<r_2, r_0>0, +-J > 0} -> Omega is a proper submersion, hence paths in Omega
-lift (Ehresmann).
+lift (Ehresmann). Both maps are onto (added on 31 December 2026): Omega is connected, and the two sets are not empty. For the permutation matrix with
+c_01 = c_12 = c_20 = 1 we have J = 1, and the derivative of C -> (c_00,c_11,c_22) there is onto C^3; so there are coins near it with 0 < r_0 < r_1 < r_2 and J > 0.
+The map C -> C^T changes the sign of J and keeps (r,delta).
 
 **4.2 (critical points).** For unitary U(k)phi = e^{i omega}phi, phi_j' := arg e^{ik.v_j} (sum = 0): det(1-e^{-i omega}D(k)C) = 2i e^{-iX}F,
 F = sin X - sum r_j sin psi_j, X = (3 omega-delta)/2, psi_j = (omega-delta)/2 + phi_j', sum psi_j = X - delta. At fixed omega, critical means

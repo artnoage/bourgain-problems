@@ -1,0 +1,20 @@
+(5.4) 0
+r2=1 (r0 - r1)**2*(r0 + r1 - 2)*(r0 + r1 + 2)
+(5.9) f 0
+(5.9) J 0
+modulus 0
+det Hess 0
+(5.11) 0
+quadratic 0
+(5.12) 0
+deg,lead,q(0) 4 r1**2 E**2*r1**2*w**2
+Disc_3: degrees in w 3 9
+coeff w^3 = -256*r0*r1*r2*(E*r0 - r1*r2)*(-E*r1 + r0*r2)*(-E*r2 + r0*r1)
+ratio to (5.13): 1
+coeff w^9 = -256*E**9*r0*r1*r2*(E*r0*r1 - r2)*(E*r0*r2 - r1)*(-E*r1*r2 + r0)
+d_w q_w - 4 x beta Q1 at Y=0: 0
+(5.19) J 0
+(5.19) f 0
+(5.23) moduli [0, 0, 0]
+S 0 e2-k2 0
+Im prod 0
