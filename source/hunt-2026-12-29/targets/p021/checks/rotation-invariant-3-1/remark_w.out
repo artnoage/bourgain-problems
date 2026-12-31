@@ -1,0 +1,11 @@
+(3, 5) k 1 s1,s2 4 16 ||kappa||=0.2756 first sum 0.2735 >= ||kappa||*13/16=0.2239 ; second sum 0.00000 <= ||kappa||/(8k)=0.03444
+(2, 3, 5) k 1 s1,s2 5 17 ||kappa||=0.2895 first sum 0.2873 >= ||kappa||*13/16=0.2352 ; second sum 0.00000 <= ||kappa||/(8k)=0.03619
+(3, 5, 7) k 1 s1,s2 7 19 ||kappa||=0.3374 first sum 0.3349 >= ||kappa||*13/16=0.2741 ; second sum 0.00000 <= ||kappa||/(8k)=0.04218
+(3, 5) k 2 s1,s2 4 20 ||kappa||=0.2756 first sum 0.2753 >= ||kappa||*13/16=0.2239 ; second sum 0.00111 <= ||kappa||/(8k)=0.01722
+(3, 5) R= 41 gamma=0.20064 (second formula 0.20064) >= ||kappa||/2=0.13778, |Phi|<=0.9984
+(2, 3, 5) R= 82 gamma=0.20464 (second formula 0.20464) >= ||kappa||/2=0.14476, |Phi|<=0.9958
+(3, 5, 7) R= 291 gamma=0.24130 (second formula 0.24130) >= ||kappa||/2=0.16871, |Phi|<=0.9980
+
+real	0m6.493s
+user	0m7.035s
+sys	0m0.076s

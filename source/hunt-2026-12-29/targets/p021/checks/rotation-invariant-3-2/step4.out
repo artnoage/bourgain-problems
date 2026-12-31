@@ -1,0 +1,18 @@
+(A) int_0^{t0} g = 1/4, int_{t0}^inf g = -1/4, |g| <= 2^{-h-1}: ok for h=0..7
+(B) closed formula for the law of Y (P=infinity) agrees with the integrals
+   h=2  lower bound for the norm, P=infinity: d=1e1: 0.3987; d=1e2: 0.4861; d=1e3: 0.4981; d=1e5: 0.5000; d=1e10: 0.5000; d=1e20: 0.5000; d=1e40: 0.5000 ; limit 1/2
+   h=3  lower bound for the norm, P=infinity: d=1e1: 0.2676; d=1e2: 0.3923; d=1e3: 0.4624; d=1e5: 0.4988; d=1e10: 0.5000; d=1e20: 0.5000; d=1e40: 0.5000 ; limit 1/2
+   h=4  lower bound for the norm, P=infinity: d=1e1: 0.1561; d=1e2: 0.2514; d=1e3: 0.3275; d=1e5: 0.4294; d=1e10: 0.4998; d=1e20: 0.5000; d=1e40: 0.5000 ; limit 1/2
+   h=5  lower bound for the norm, P=infinity: d=1e1: 0.0845; d=1e2: 0.1426; d=1e3: 0.1955; d=1e5: 0.2843; d=1e10: 0.4261; d=1e20: 0.5000; d=1e40: 0.5000 ; limit 1/2
+   h=6  lower bound for the norm, P=infinity: d=1e1: 0.0440; d=1e2: 0.0760; d=1e3: 0.1069; d=1e5: 0.1638; d=1e10: 0.2799; d=1e20: 0.4241; d=1e40: 0.5000 ; limit 1/2
+(C) h=0: d=2: 0.2556 (Y: 0.2556) d=4: 0.3446 (Y: 0.3434) d=6: 0.3956 (Y: 0.3846) d=8: 0.4268 (Y: 0.4253) d=10: 0.4453 (Y: 0.4409) d=12: 0.4568 (Y: 0.4551)
+(C) h=1: d=2: 0.1926 (Y: 0.1926) d=4: 0.2744 (Y: 0.2618) d=6: 0.3331 (Y: 0.3294) d=8: 0.3698 (Y: 0.3534) d=10: 0.3954 (Y: 0.3850) d=12: 0.4138 (Y: 0.4053)
+(C) h=2: d=2: 0.1237 (Y: 0.1237) d=4: 0.1870 (Y: 0.1761) d=6: 0.2329 (Y: 0.2270) d=8: 0.2652 (Y: 0.2560) d=10: 0.2896 (Y: 0.2732) d=12: 0.3089 (Y: 0.2903)
+(C) h=3: d=2: 0.0713 (Y: 0.0713) d=4: 0.1119 (Y: 0.1067) d=6: 0.1419 (Y: 0.1354) d=8: 0.1633 (Y: 0.1567) d=10: 0.1805 (Y: 0.1707) d=12: 0.1946 (Y: 0.1806)
+(C) h=4: d=2: 0.0385 (Y: 0.0385) d=4: 0.0616 (Y: 0.0591) d=6: 0.0789 (Y: 0.0743) d=8: 0.0914 (Y: 0.0872) d=10: 0.1017 (Y: 0.0959) d=12: 0.1103 (Y: 0.1023)
+(C) ten primes near 10^4, h=0: norm 0.4680, law of Y 0.4680, closed formula for P=infinity 0.4680
+(C) ten primes near 10^4, h=2: norm 0.3983, law of Y 0.3983, closed formula for P=infinity 0.3987
+(C) ten primes near 10^4, h=4: norm 0.1559, law of Y 0.1559, closed formula for P=infinity 0.1561
+(D) h=4: d(h) = 8 e^{2 t0} = 2^67; bound 1/2-2^{1-h}-eta = 0.25
+(D) h=5: d(h) = 8 e^{2 t0} = 2^131; bound 1/2-2^{1-h}-eta = 0.3125
+(D) h=6: d(h) = 8 e^{2 t0} = 2^259; bound 1/2-2^{1-h}-eta = 0.34375

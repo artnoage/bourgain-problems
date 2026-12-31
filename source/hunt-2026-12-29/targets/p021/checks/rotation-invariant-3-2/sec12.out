@@ -1,0 +1,9 @@
+(12.1): 200 random idempotents over M(Z_210), J_1 up to 3, J_2 up to 6 points; largest error in P^2=P, 4 block identities, AF=A, B'F=B', F^2=F, [FA=A, FB=B]: 1e-15 9e-16 4e-17 3e-17 2e-18 7e-16 3e-17 9e-16 9e-16
+(12.3): 3340 random G with ||G^(n)||<=1/8, 4||r||<1: max ||G||/(2||r||) = 0.5689 (<=1); Catalan series = G
+    without the condition on the coefficients (12.3) fails: ||G|| = 1.0, ||r|| = 0.0e+00
+    kappa_h/||kappa_h||, h=1: max coeff 0.486, ||G|| = 1, ||r|| = 0.528
+    kappa_h/||kappa_h||, h=2: max coeff 0.475, ||G|| = 1, ||r|| = 0.524
+    kappa_h/||kappa_h||, h=3: max coeff 0.467, ||G|| = 1, ||r|| = 0.520
+    kappa_h/||kappa_h||, h=4: max coeff 0.463, ||G|| = 1, ||r|| = 0.519
+    kappa_h/||kappa_h||, h=5: max coeff 0.461, ||G|| = 1, ||r|| = 0.518
+second derivation of Prop. 16: 1672 random systems (C up to 5.16, rows outside J_1 up to 0.500): max h_p 0.461 (<=1/2), max ||P_1-G P_1||/rho 0.258, max ||G-G^2||/rho 0.133, max ||G^(n)||/r(n) 1.000 (all <=1)

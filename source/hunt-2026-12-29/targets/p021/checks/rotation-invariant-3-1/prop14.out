@@ -1,0 +1,5 @@
+k=20 N=400 K=2 windows/row=21 kappa=0.1794 | error text 0.0370, second proof 0.0182 | K/sqrt(k)=0.447 K/k=0.100
+k=40 N=800 K=2 windows/row=21 kappa=0.1582 | error text 0.0348, second proof 0.0191 | K/sqrt(k)=0.316 K/k=0.050
+k=80 N=1600 K=2 windows/row=21 kappa=0.1603 | error text 0.0122, second proof 0.0065 | K/sqrt(k)=0.224 K/k=0.025
+k=40 N=401 K=5 windows/row=11 kappa=0.1551 | error text 0.0225, second proof 0.0095 | K/sqrt(k)=0.791 K/k=0.125
+k=80 N=801 K=5 windows/row=11 kappa=0.1728 | error text 0.0192, second proof 0.0085 | K/sqrt(k)=0.559 K/k=0.062

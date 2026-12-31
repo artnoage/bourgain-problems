@@ -1,0 +1,24 @@
+L1 norms of omega_sigma, omega~_sigma (bound 6): 2.8053237377269316 2.8259452752781655
+row (h,sigma)=(-3,(5, 5)): sum of true norms (|h-h'|<=12) = 9.22 ; bound of the text (partial sum) 2875
+row (h,sigma)=(0,(4, 4)): sum of true norms (|h-h'|<=12) = 8.35 ; bound of the text (partial sum) 2762
+row (h,sigma)=(0,(8, 8)): sum of true norms (|h-h'|<=12) = 13.71 ; bound of the text (partial sum) 2762
+row (h,sigma)=(3,(6, 6)): sum of true norms (|h-h'|<=12) = 6.77 ; bound of the text (partial sum) 2441
+row (h,sigma)=(4,(6, 7)): sum of true norms (|h-h'|<=12) = 7.96 ; bound of the text (partial sum) 3630
+row (h,sigma)=(8,(4, 7)): sum of true norms (|h-h'|<=12) = 2.56 ; bound of the text (partial sum) 4065
+row (h,sigma)=(12,(0, 7)): sum of true norms (|h-h'|<=12) = 0.40 ; bound of the text (partial sum) 4281
+Step 3: max r_i(n)/(21 min(1,2^{-h/2})) = 0.437 ;  max_i Sum_s M_i(s) = 9.292 (bound 42)
+h=0 s=5: ||k*W_s||_1 = 0.2372, ||k|| ||W_s||_1 = 0.3079, lower bound ||k||(||W_s||-6N/2^s) = -1.3206, max coeff of k 0.1667
+h=0 s=7: ||k*W_s||_1 = 0.2917, ||k|| ||W_s||_1 = 0.3079, lower bound ||k||(||W_s||-6N/2^s) = -0.0992, max coeff of k 0.1667
+h=0 s=9: ||k*W_s||_1 = 0.3039, ||k|| ||W_s||_1 = 0.3079, lower bound ||k||(||W_s||-6N/2^s) = 0.2061, max coeff of k 0.1667
+h=0 s=11: ||k*W_s||_1 = 0.3069, ||k|| ||W_s||_1 = 0.3079, lower bound ||k||(||W_s||-6N/2^s) = 0.2825, max coeff of k 0.1667
+h=0 s=12: ||k*W_s||_1 = 0.3074, ||k|| ||W_s||_1 = 0.3079, lower bound ||k||(||W_s||-6N/2^s) = 0.2952, max coeff of k 0.1667
+h=1 s=5: ||k*W_s||_1 = 0.1796, ||k|| ||W_s||_1 = 0.2529, lower bound ||k||(||W_s||-6N/2^s) = -1.0848, max coeff of k 0.1333
+h=1 s=7: ||k*W_s||_1 = 0.2387, ||k|| ||W_s||_1 = 0.2529, lower bound ||k||(||W_s||-6N/2^s) = -0.0815, max coeff of k 0.1333
+h=1 s=9: ||k*W_s||_1 = 0.2490, ||k|| ||W_s||_1 = 0.2529, lower bound ||k||(||W_s||-6N/2^s) = 0.1693, max coeff of k 0.1333
+h=1 s=11: ||k*W_s||_1 = 0.2520, ||k|| ||W_s||_1 = 0.2529, lower bound ||k||(||W_s||-6N/2^s) = 0.2320, max coeff of k 0.1333
+h=1 s=12: ||k*W_s||_1 = 0.2525, ||k|| ||W_s||_1 = 0.2529, lower bound ||k||(||W_s||-6N/2^s) = 0.2425, max coeff of k 0.1333
+h=2 s=5: ||k*W_s||_1 = 0.1178, ||k|| ||W_s||_1 = 0.1717, lower bound ||k||(||W_s||-6N/2^s) = -0.7362, max coeff of k 0.0889
+h=2 s=7: ||k*W_s||_1 = 0.1617, ||k|| ||W_s||_1 = 0.1717, lower bound ||k||(||W_s||-6N/2^s) = -0.0553, max coeff of k 0.0889
+h=2 s=9: ||k*W_s||_1 = 0.1689, ||k|| ||W_s||_1 = 0.1717, lower bound ||k||(||W_s||-6N/2^s) = 0.1149, max coeff of k 0.0889
+h=2 s=11: ||k*W_s||_1 = 0.1710, ||k|| ||W_s||_1 = 0.1717, lower bound ||k||(||W_s||-6N/2^s) = 0.1575, max coeff of k 0.0889
+h=2 s=12: ||k*W_s||_1 = 0.1714, ||k|| ||W_s||_1 = 0.1717, lower bound ||k||(||W_s||-6N/2^s) = 0.1646, max coeff of k 0.0889
