@@ -1,0 +1,8 @@
+lam=1.0, e=0.35: change of J over the time 40.0: 1.9864e-01;  max |J_full - J_slow| = 1.82e-06;  the same without the term e^2 k(J): 6.40e-02
+lam=1.0, e=0.2: change of J over the time 40.0: 1.2823e-02;  max |J_full - J_slow| = 9.30e-07;  the same without the term e^2 k(J): 1.04e-04
+lam=-0.7, e=0.35: change of J over the time 40.0: 1.4054e-01;  max |J_full - J_slow| = 3.61e-06;  the same without the term e^2 k(J): 5.45e-02
+lam=-0.7, e=0.2: change of J over the time 40.0: 1.2926e-02;  max |J_full - J_slow| = 1.50e-06;  the same without the term e^2 k(J): 1.89e-04
+
+real	0m38.708s
+user	0m39.474s
+sys	0m0.012s

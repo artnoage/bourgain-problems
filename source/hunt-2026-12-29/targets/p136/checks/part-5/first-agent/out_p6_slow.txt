@@ -1,0 +1,5 @@
+lambda=+1.0 eps=0.9: max deviation full/reduced = 7.5e-04; the actions J moved by 0.235; effect of the term with k: 3.392
+lambda=+1.0 eps=0.6: max deviation full/reduced = 5.5e-04; the actions J moved by 0.186; effect of the term with k: 1.654
+lambda=-1.3 eps=0.9: max deviation full/reduced = 6.4e-05; the actions J moved by 0.176; effect of the term with k: 4.397
+lambda=-1.3 eps=0.6: max deviation full/reduced = 2.0e-04; the actions J moved by 0.137; effect of the term with k: 2.092
+lambda=+1.0 eps=0.9 with half the time step in the full system: 2.4e-05 (an integration error of RK4 in the actions is of the order dt^5: factor 1/32)

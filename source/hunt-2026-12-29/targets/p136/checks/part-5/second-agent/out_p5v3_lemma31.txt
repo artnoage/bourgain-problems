@@ -1,0 +1,51 @@
+(b) Lemma 31.2
+  table 1: true at 169 of 169 points
+  table 2: true at 169 of 169 points
+  12|34: true at 169 of 169 points
+  13|24, 14|23: true at 169 of 169 points
+  S1 (v v): true at 169 of 169 points
+  S1 (vb vb): true at 169 of 169 points
+  table t: true at 169 of 169 points
+  mixed 12: true at 169 of 169 points
+  mixed 34: true at 169 of 169 points
+  mixed 13+24, 14+23: true at 169 of 169 points
+  S2: true at 169 of 169 points
+  result: true at 169 of 169 points
+  coefficient: true at 169 of 169 points
+(a) Lemma 31.1
+  coinciding ends: True  d = 1  nu = 8  brackets: 0  (31.1): 0  equal: True
+  coinciding ends: True  d = 1  nu = 8  brackets: 0  (31.1): 0  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -138983339541914141958144/7667738890776463480856875  (31.1): -138983339541914141958144/7667738890776463480856875  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -138983339541914141958144/7667738890776463480856875  (31.1): -138983339541914141958144/7667738890776463480856875  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 4339821475566171497/14916114668115148800  (31.1): 4339821475566171497/14916114668115148800  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 4339821475566171497/14916114668115148800  (31.1): 4339821475566171497/14916114668115148800  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -1288556/493918425  (31.1): -1288556/493918425  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -1288556/493918425  (31.1): -1288556/493918425  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 786352021118822440774511217/1546771663615723911452984800  (31.1): 786352021118822440774511217/1546771663615723911452984800  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 786352021118822440774511217/1546771663615723911452984800  (31.1): 786352021118822440774511217/1546771663615723911452984800  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 53359718069/31201311995568  (31.1): 53359718069/31201311995568  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 53359718069/31201311995568  (31.1): 53359718069/31201311995568  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 84198073737/1343217075200  (31.1): 84198073737/1343217075200  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 84198073737/1343217075200  (31.1): 84198073737/1343217075200  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 1682023/1630200  (31.1): 1682023/1630200  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 1682023/1630200  (31.1): 1682023/1630200  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -3753853804879/261062888486400  (31.1): -3753853804879/261062888486400  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -3753853804879/261062888486400  (31.1): -3753853804879/261062888486400  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 272044224435802761/18081604606594672000  (31.1): 272044224435802761/18081604606594672000  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 272044224435802761/18081604606594672000  (31.1): 272044224435802761/18081604606594672000  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -138768059504309640/11182381366295740751  (31.1): -138768059504309640/11182381366295740751  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -138768059504309640/11182381366295740751  (31.1): -138768059504309640/11182381366295740751  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 5735756371/25874534400  (31.1): 5735756371/25874534400  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: 5735756371/25874534400  (31.1): 5735756371/25874534400  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -86052871980354154959/1720595096855295414880  (31.1): -86052871980354154959/1720595096855295414880  equal: True
+  coinciding ends: True  d = 2  nu = 8  brackets: -86052871980354154959/1720595096855295414880  (31.1): -86052871980354154959/1720595096855295414880  equal: True
+  d=1: 60 random octets, coefficient != 0: 0, different second moments: 0, coinciding ends: 2
+  d=2: 168 random octets, coefficient != 0: 159, different second moments: 103, coinciding ends: 7
+  d=3: 107 random octets, coefficient != 0: 107, different second moments: 84, coinciding ends: 10
+  altogether: {'octets': 361, 'coinciding ends': 45, 'coefficient not 0': 290, 'different second moments': 211}
+  wrong: 0   values of nu: {1: 25, 2: 73, 4: 152, 6: 36, 8: 42, 12: 21, 24: 3, 36: 9}
+all correct: True
+
+real	1m3.165s
+user	1m3.105s
+sys	0m0.048s

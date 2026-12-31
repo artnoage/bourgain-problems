@@ -1,0 +1,10 @@
+second moments difference mod (a^2+3b^2-1): [[0, 0], [0, 0]]
+class c+k = 0 mod 3: numerator of the partial sum of 1/D reduces to 0
+class c+k = 1 mod 3: numerator of the partial sum of 1/D reduces to 0
+class c+k = 2 mod 3: numerator of the partial sum of 1/D reduces to 0
+part 1: proved by computer algebra
+d=1 box=14: configurations 825, sum != 0: 0, Latin square structure violated: 0, skipped because some D=0: 0
+d=2 box=4: configurations 3784, sum != 0: 0, Latin square structure violated: 0, skipped because some D=0: 0
+d=3 box=1: configurations 34, sum != 0: 0, Latin square structure violated: 0, skipped because some D=0: 0
+d=3 box=2: configurations 157, sum != 0: 0, Latin square structure violated: 0, skipped because some D=0: 0
+only tr(bS)=0, S != 0: 2000 random configurations, sum of the inverses != 0 in 2000 of them

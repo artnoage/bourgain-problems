@@ -1,0 +1,8 @@
+rho=0.40 y=1 x~1e+03: 296 sextuples of type C2a (0 others), min|O|=3.26e-05, largest cluster 28, min|O_i|/x^rho=40 | max of (|e(V1)|+|e(V2)|)/|O| x^(rho-2s) = 8.1 | max |Delta/O| x^(rho-2s) = 2.75e-07, max |Delta/O| x^(2-2s) = 0.0262 | at P=(-301,-1257) n2=(0,-1) n3=(1,0) m1=(-1,0) P'=(-299,-1258) m3=(0,0) O=-1.12e-03
+rho=0.40 y=1 x~1e+04: 296 sextuples of type C2a (0 others), min|O|=8.54e-06, largest cluster 66, min|O_i|/x^rho=1.6e+02 | max of (|e(V1)|+|e(V2)|)/|O| x^(rho-2s) = 0.796 | max |Delta/O| x^(rho-2s) = 5.95e-10, max |Delta/O| x^(2-2s) = 0.00248 | at P=(-3186,-13336) n2=(0,0) n3=(-1,0) m1=(1,0) P'=(-3188,-13335) m3=(0,-1) O=1.20e-04
+rho=0.40 y=1 x~1e+05: 296 sextuples of type C2a (0 others), min|O|=1.46e-06, largest cluster 174, min|O_i|/x^rho=6.8e+02 | max of (|e(V1)|+|e(V2)|)/|O| x^(rho-2s) = 0.0406 | max |Delta/O| x^(rho-2s) = 3.35e-12, max |Delta/O| x^(2-2s) = 0.000338 | at P=(-23370,-97765) n2=(0,0) n3=(0,-1) m1=(-1,0) P'=(-23368,-97766) m3=(-1,0) O=1.01e-04
+rho=0.40 y=1 x~1e+06: 296 sextuples of type C2a (0 others), min|O|=1.67e-06, largest cluster 432, min|O_i|/x^rho=2.4e+03 | max of (|e(V1)|+|e(V2)|)/|O| x^(rho-2s) = 0.00507 | max |Delta/O| x^(rho-2s) = 7.34e-15, max |Delta/O| x^(2-2s) = 3.2e-05 | at P=(246308,1030452) n2=(0,-1) n3=(1,0) m1=(-1,0) P'=(246310,1030451) m3=(0,0) O=-7.47e-06
+
+real	1m33.296s
+user	5m38.836s
+sys	0m0.028s

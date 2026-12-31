@@ -1,0 +1,11 @@
+(a) sums [0, 0] [0, 0]  sum omega: 6+0*sqrt2 | 6+0*sqrt2
+    coefficient of the resonant sextic monomial (lambda=1): 3+0*sqrt2
+(b) zeros of <Gp,q> with |p|,|q|_oo <= 6 : 0
+(c) d=2, box 3: octets 5040, dimension of the solution space 6, expected 6
+(c) d=2, box 4: octets 13424, dimension of the solution space 6, expected 6
+(c) d=3, box 2: octets 48744, dimension of the solution space 10, expected 10
+(d) circle, omega_n = n^2, lambda=1
+    ('1 different/equal indices', Fraction(0, 1)) number of monomials: 9
+    ('|v_a|^4|v_b|^2', Fraction(-1, 2)) number of monomials: 72
+    ('3 different/equal indices', Fraction(0, 1)) number of monomials: 84
+    ('no common index, coefficient', Fraction(0, 1)) number of monomials: 20

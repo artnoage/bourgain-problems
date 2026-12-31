@@ -1,0 +1,120 @@
+rho=0.125, Theta=40.00, s=5; largest cluster: 3 points
+x=25
+   B2                                                   max 2.2042e+01    without the cancellation 2.2042e+01
+   B2 (small quadruple trivial)                         max 6.8477e-01    without the cancellation 6.8477e-01
+   C1                                                   max 1.9519e+00    without the cancellation 8.3610e+00
+   C1 (one trivial)                                     max 6.8477e-01    without the cancellation 6.8477e-01
+   C2a                                                  max 3.2513e+00    without the cancellation 3.4420e+00
+x=50
+   B2                                                   max 8.5768e+00    without the cancellation 8.5768e+00
+   B2 (small quadruple trivial)                         max 1.5217e+00    without the cancellation 1.5217e+00
+   C1                                                   max 1.3894e+00    without the cancellation 1.6541e+00
+   C1 (one trivial)                                     max 1.5217e+00    without the cancellation 1.5217e+00
+   C2a                                                  max 3.1325e-01    without the cancellation 3.1325e-01
+x=100
+   B2                                                   max 3.0975e+00    without the cancellation 3.0975e+00
+   B2 (small quadruple trivial)                         max 1.6588e-01    without the cancellation 1.6588e-01
+   C1                                                   max 3.4571e-01    without the cancellation 1.4418e+00
+   C1 (one trivial)                                     max 1.6588e-01    without the cancellation 1.6588e-01
+   C2a                                                  max 3.3094e-02    without the cancellation 5.5076e-02
+x=200
+   B2                                                   max 9.4379e+00    without the cancellation 9.4379e+00
+   B2 (small quadruple trivial)                         max 2.0871e+00    without the cancellation 2.0871e+00
+   C1                                                   max 1.0436e+00    without the cancellation 5.1845e+00
+   C1 (one trivial)                                     max 2.0871e+00    without the cancellation 2.0871e+00
+   C2a                                                  max 1.0436e+00    without the cancellation 3.1307e+00
+x=390
+   B2                                                   max 1.6187e-01    without the cancellation 1.6187e-01
+   B2 (small quadruple trivial)                         max 8.4939e-02    without the cancellation 8.4939e-02
+   C1                                                   max 4.2470e-02    without the cancellation 4.2470e-02
+   C1 (one trivial)                                     max 8.4939e-02    without the cancellation 8.4939e-02
+   C2a                                                  max 4.2470e-02    without the cancellation 1.2741e-01
+
+rho=0.400, Theta=40.00, s=5; largest cluster: 15 points
+x=25
+   B2                                                   max 5.3417e+01    without the cancellation 5.3417e+01
+   B2 (small quadruple trivial)                         max 2.1636e-01    without the cancellation 2.1636e-01
+   C1                                                   max 1.4640e+00    without the cancellation 1.9229e+01
+   C1 (one trivial)                                     max 2.1636e-01    without the cancellation 2.1636e-01
+   C2a                                                  max 1.2615e-01    without the cancellation 2.1200e+01
+x=50
+   B2                                                   max 3.9410e+00    without the cancellation 3.9410e+00
+   B2 (small quadruple trivial)                         max 1.9855e-02    without the cancellation 1.9855e-02
+   C1                                                   max 2.9742e-01    without the cancellation 1.8263e+00
+   C1 (one trivial)                                     max 1.9855e-02    without the cancellation 1.9855e-02
+   C2a                                                  max 1.5965e-02    without the cancellation 4.7880e+00
+x=100
+   B2                                                   max 1.3264e+00    without the cancellation 1.3264e+00
+   B2 (small quadruple trivial)                         max 6.4889e-03    without the cancellation 6.4889e-03
+   C1                                                   max 2.6513e-03    without the cancellation 2.2641e-01
+   C1 (one trivial)                                     max 6.4889e-03    without the cancellation 6.4889e-03
+   C2a                                                  max 5.0255e-03    without the cancellation 5.0978e+00
+x=200
+   B2                                                   max 1.8641e-01    without the cancellation 1.8641e-01
+   B2 (small quadruple trivial)                         max 1.1971e-03    without the cancellation 1.1971e-03
+   C1                                                   max 9.5011e-04    without the cancellation 3.8573e-02
+   C1 (one trivial)                                     max 1.1971e-03    without the cancellation 1.1971e-03
+   C2a                                                  max 1.0244e-03    without the cancellation 2.2343e+01
+x=390
+   B2                                                   max 7.5218e-02    without the cancellation 7.5218e-02
+   B2 (small quadruple trivial)                         max 2.7849e-04    without the cancellation 2.7849e-04
+   C1                                                   max 1.9158e-04    without the cancellation 1.5733e-03
+   C1 (one trivial)                                     max 2.7849e-04    without the cancellation 2.7849e-04
+   C2a                                                  max 2.4737e-04    without the cancellation 8.9640e-02
+
+rho=0.400, Theta=0.50, s=5; largest cluster: 15 points
+x=25
+   B1                                                   max 3.6636e-09    without the cancellation 3.4751e-07
+   B1 (large quadruple trivial)                         max 3.2017e-11    without the cancellation 3.2017e-11
+   B1 (small quadruple trivial)                         max 1.6745e-10    without the cancellation 1.6745e-10
+   B2                                                   max 5.3417e+01    without the cancellation 5.3417e+01
+   B2 (small quadruple trivial)                         max 2.1636e-01    without the cancellation 2.1636e-01
+   C1                                                   max 1.4640e+00    without the cancellation 1.9229e+01
+   C1 (one trivial)                                     max 2.1636e-01    without the cancellation 2.1636e-01
+   C2a                                                  max 1.2615e-01    without the cancellation 2.1200e+01
+   C2b                                                  max 5.8727e-10    without the cancellation 5.8907e-10
+   C2b (one trivial)                                    max 1.6745e-10    without the cancellation 1.6745e-10
+x=50
+   B1                                                   max 5.8135e-12    without the cancellation 9.8846e-10
+   B1 (large quadruple trivial)                         max 4.1256e-14    without the cancellation 4.1256e-14
+   B1 (small quadruple trivial)                         max 3.0494e-12    without the cancellation 3.0494e-12
+   B2                                                   max 3.9410e+00    without the cancellation 3.9410e+00
+   B2 (small quadruple trivial)                         max 1.9855e-02    without the cancellation 1.9855e-02
+   C1                                                   max 2.9742e-01    without the cancellation 1.8263e+00
+   C1 (one trivial)                                     max 1.9855e-02    without the cancellation 1.9855e-02
+   C2a                                                  max 1.5965e-02    without the cancellation 4.7880e+00
+   C2b                                                  max 1.6082e-12    without the cancellation 4.4907e-12
+   C2b (one trivial)                                    max 3.0494e-12    without the cancellation 3.0494e-12
+x=100
+   B1                                                   max 2.5499e-13    without the cancellation 5.2620e-13
+   B1 (large quadruple trivial)                         max 5.3162e-17    without the cancellation 5.3162e-17
+   B1 (small quadruple trivial)                         max 8.5323e-16    without the cancellation 8.5323e-16
+   B2                                                   max 1.3264e+00    without the cancellation 1.3264e+00
+   B2 (small quadruple trivial)                         max 6.4889e-03    without the cancellation 6.4889e-03
+   C1                                                   max 2.6513e-03    without the cancellation 2.2641e-01
+   C1 (one trivial)                                     max 6.4889e-03    without the cancellation 6.4889e-03
+   C2a                                                  max 5.0255e-03    without the cancellation 5.0978e+00
+   C2b                                                  max 2.4848e-15    without the cancellation 2.4848e-15
+   C2b (one trivial)                                    max 8.5323e-16    without the cancellation 8.5323e-16
+x=200
+   B1                                                   max 1.0915e-15    without the cancellation 1.0743e-14
+   B1 (large quadruple trivial)                         max 6.8504e-20    without the cancellation 6.8504e-20
+   B1 (small quadruple trivial)                         max 3.9442e-16    without the cancellation 3.9442e-16
+   B2                                                   max 1.8641e-01    without the cancellation 1.8641e-01
+   B2 (small quadruple trivial)                         max 1.1971e-03    without the cancellation 1.1971e-03
+   C1                                                   max 9.5011e-04    without the cancellation 3.8573e-02
+   C1 (one trivial)                                     max 1.1971e-03    without the cancellation 1.1971e-03
+   C2a                                                  max 1.0244e-03    without the cancellation 2.2343e+01
+   C2b                                                  max 3.9442e-16    without the cancellation 3.9442e-16
+   C2b (one trivial)                                    max 3.9442e-16    without the cancellation 3.9442e-16
+x=390
+   B1                                                   max 2.7361e-19    without the cancellation 8.4196e-19
+   B1 (large quadruple trivial)                         max 1.1256e-22    without the cancellation 1.1256e-22
+   B1 (small quadruple trivial)                         max 1.3739e-20    without the cancellation 1.3739e-20
+   B2                                                   max 7.5218e-02    without the cancellation 7.5218e-02
+   B2 (small quadruple trivial)                         max 2.7849e-04    without the cancellation 2.7849e-04
+   C1                                                   max 1.9158e-04    without the cancellation 1.5733e-03
+   C1 (one trivial)                                     max 2.7849e-04    without the cancellation 2.7849e-04
+   C2a                                                  max 2.4737e-04    without the cancellation 8.9640e-02
+   C2b                                                  max 1.3739e-20    without the cancellation 1.3739e-20
+   C2b (one trivial)                                    max 1.3739e-20    without the cancellation 1.3739e-20

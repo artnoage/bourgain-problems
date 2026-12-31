@@ -1,0 +1,15 @@
+pairs: {'22': 72, '21-12': 144}
+mixed pairs minus S_2 of the text: 0
+pairs of equal type minus 2 S_1 of the text: 0
+total                           : 16*(A*C - B**2)**2*(A*C + B**2)/(A*B**2*C*(A - 2*B)*(A + 2*B)*(B - 2*C)*(B + 2*C))
+coefficient 2 lambda^3/nu * total (nu=4): 8*lambda**3*(A*C - B**2)**2*(A*C + B**2)/(A*B**2*C*(A - 2*B)*(A + 2*B)*(B - 2*C)*(B + 2*C))
+numerator factors, denominator factors: (8, [(lambda, 3), (A*C + B**2, 1), (A*C - B**2, 2)]) (1, [(A, 1), (C, 1), (B, 2), (A - 2*B, 1), (B - 2*C, 1), (A + 2*B, 1), (B + 2*C, 1)])
+coefficient minus the formula of Lemma 31.2: 0
+example G=(1,sqrt2;sqrt2,3), p=e1, q=e2: 10*lambda**3/357
+d = 2 p = (2, 1) q = (-3, 1) modes used: 16 brackets == formula: True
+d = 2 p = (0, 2) q = (3, -2) modes used: 16 brackets == formula: True
+d = 2 p = (-1, 3) q = (-3, 3) modes used: 16 brackets == formula: True
+d = 2 p = (-2, -1) q = (-3, -3) modes used: 16 brackets == formula: True
+d = 3 p = (-1, 2, -3) q = (3, -1, 1) modes used: 16 brackets == formula: True
+d = 3 p = (0, -2, -3) q = (-1, 0, 3) modes used: 16 brackets == formula: True
+d = 3 p = (-3, 1, 1) q = (-3, -2, 0) modes used: 16 brackets == formula: True

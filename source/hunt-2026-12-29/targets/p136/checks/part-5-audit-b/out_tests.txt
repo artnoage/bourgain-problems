@@ -1,0 +1,72 @@
+== t1_confinement_exact
+d=1 points 13 low 9 harmonics 652 (six indices 90, eight 562; support in B_L 106) tests 120 restrict=False: all correct; number of steps: {0: 80, 6: 40}
+d=1 points 13 low 9 harmonics 652 (six indices 90, eight 562; support in B_L 106) tests 120 restrict=True: all correct; number of steps: {0: 69, 1: 1, 9: 50}
+d=2 points 21 low 9 harmonics 1126 (six indices 92, eight 1034; support in B_L 16) tests 60 restrict=False: all correct; number of steps: {0: 43, 1: 2, 2: 2, 3: 13}
+d=2 points 21 low 9 harmonics 1126 (six indices 92, eight 1034; support in B_L 16) tests 60 restrict=True: all correct; number of steps: {0: 35, 9: 25}
+ALL TESTS PASSED
+
+real	0m4.200s
+user	0m4.178s
+sys	0m0.020s
+
+== t2_brackets_exact
+modes 8, harmonics 6 (2 with six indices), terms of h_2 80, points 6: (1)-(4) exact: True; {Q_1,h_1^0} != 0 and right side != 0 at 4 points
+modes 7, harmonics 2 (2 with six indices), terms of h_2 74, points 6: (1)-(4) exact: True; {Q_1,h_1^0} != 0 and right side != 0 at 0 points
+modes 9, harmonics 16 (4 with six indices), terms of h_2 108, points 3: (1)-(4) exact: True; {Q_1,h_1^0} != 0 and right side != 0 at 3 points
+ALL TESTS PASSED
+
+real	0m2.429s
+user	0m2.425s
+sys	0m0.004s
+
+== t3_normalform_F6
+d=1, modes -2..2, G=1
+  general F_6: formulas for h_1 and h_2 exact: True; h_2 has 72 monomials, [{F_6,chi_2}]_res has 61 (14 of them depend on the phases)
+  F_6 in P_*: formulas for h_1 and h_2 exact: True; h_2 has 72 monomials, [{F_6,chi_2}]_res has 61 (14 of them depend on the phases)
+  modified energy: first formula (20.7) True; E_6 real True; {W,F_6}+{E_6^b,Lam}=0 True; orders 1, eta vanish and order eta^2 is only the resonant part of {E_4,H_4} on this finite set (2 monomials, from missing inner indices) True; (29.8) True
+d=2, modes (0,0),(1,0),(0,1),(1,1),(0,2),(1,2), generic G
+  general F_6: formulas for h_1 and h_2 exact: True; h_2 has 103 monomials, [{F_6,chi_2}]_res has 76 (2 of them depend on the phases)
+  F_6 in P_*: formulas for h_1 and h_2 exact: True; h_2 has 103 monomials, [{F_6,chi_2}]_res has 76 (2 of them depend on the phases)
+  modified energy: first formula (20.7) True; E_6 real True; {W,F_6}+{E_6^b,Lam}=0 True; orders 1, eta vanish and order eta^2 is only the resonant part of {E_4,H_4} on this finite set (0 monomials, from missing inner indices) True; (29.8) True
+ALL TESTS PASSED
+
+real	0m0.744s
+user	0m0.736s
+sys	0m0.009s
+
+== t4_flow
+eta=0.080  T=4 eta^-3: max|J(t)-J(0)|  resonant 0.03429 (/eta 0.429)   non-resonant 0.125211 (/eta^2 19.564)
+eta=0.040  T=4 eta^-3: max|J(t)-J(0)|  resonant 0.01741 (/eta 0.435)   non-resonant 0.023469 (/eta^2 14.668)
+eta=0.020  T=4 eta^-3: max|J(t)-J(0)|  resonant 0.00884 (/eta 0.442)   non-resonant 0.004656 (/eta^2 11.639)
+
+real	2m49.858s
+user	2m49.840s
+sys	0m0.000s
+
+== t5_enumeration
+d=1 k=3 points=51: 5946 harmonics (up to sign); min |q2|/x = 0.6000 (needed 1/7), min |q3|/sqrt(x) = 0.7071 (needed 1/24); injective: yes
+d=1 k=4 points=27: 15749 harmonics (up to sign); min |q2|/x = 0.5000 (needed 1/7), min |q3|/sqrt(x) = 0.5774 (needed 1/24); injective: yes
+d=2 k=3 points=89: 5162 harmonics (up to sign); min |q2|/x = 0.6000 (needed 1/7), min |q3|/sqrt(x) = 0.7071 (needed 1/24); injective: yes
+d=2 k=4 points=29: 2203 harmonics (up to sign); min |q2|/x = 0.5000 (needed 1/7), min |q3|/sqrt(x) = 0.5774 (needed 1/24); injective: yes
+d=3 k=3 points=57: 281 harmonics (up to sign); min |q2|/x = 0.8944 (needed 1/7), min |q3|/sqrt(x) = 0.7071 (needed 1/24); injective: yes
+ALL TESTS PASSED
+
+real	0m1.052s
+user	0m1.004s
+sys	0m0.048s
+
+== t6_exponents
+30.4, 30.8(i),(ii): exponents of (30.5)/(20.23) and Remark 1: right; bounds for M: -3*d/2 + s/2 - 8*tau - 1/2 < -3*d/4 + s/2 - 4*tau , -d/4 + s/2 - 4*tau
+  (A1),(A2), d=1, M=s/4: coefficient of s in Step 1: -1/4, in the q_3 sum (must be >0): 1/2 -> possible for large s ; s/(4d)=s/4, s/(2d(d+1))=s/4
+  (A1),(A2), d=2, M=s/4: coefficient of s in Step 1: -1/12, in the q_3 sum (must be >0): 1/4 -> possible for large s ; s/(4d)=s/8, s/(2d(d+1))=s/12
+  (A1),(A2), d=3, M=s/4: coefficient of s in Step 1: 0, in the q_3 sum (must be >0): 0 -> NOT possible with this method ; s/(4d)=s/12, s/(2d(d+1))=s/24
+  (A1),(A2), d=4, M=s/4: coefficient of s in Step 1: 1/20, in the q_3 sum (must be >0): -1/4 -> NOT possible with this method ; s/(4d)=s/16, s/(2d(d+1))=s/40
+  (A1),(A2), d=5, M=s/4: coefficient of s in Step 1: 1/12, in the q_3 sum (must be >0): -1/2 -> NOT possible with this method ; s/(4d)=s/20, s/(2d(d+1))=s/60
+  (A1),(A2), d=6, M=s/4: coefficient of s in Step 1: 3/28, in the q_3 sum (must be >0): -3/4 -> NOT possible with this method ; s/(4d)=s/24, s/(2d(d+1))=s/84
+powers of eta and the parameters of 30.3 and 30.5: right
+ALL TESTS PASSED
+
+real	0m0.518s
+user	0m0.481s
+sys	0m0.037s
+
