@@ -95,7 +95,7 @@
 \keywords{Decoupling, paraboloid, subcritical exponents, heat flow, multilinear estimates}
 
 \begin{abstract}
-Bourgain and Demeter asked whether the factor $\delta^{-\eps}$ in their $\ell^2$ decoupling inequality for the paraboloid in $\R^n$ can be replaced by a constant in the subcritical range $2\le p<\frac{2(n+1)}{n-1}$. We prove that this is possible for $2\le p<\frac{2n}{n-1}$ in every dimension $n\ge2$, and for $2\le p<\frac{2n}{n-1}+\eps_n$ with some $\eps_n>0$ in every dimension $n\ge3$. For $n=2$ the statement is not new: a recent preprint of Du covers all $p<6$. For $n\ge3$ we know of no earlier exponent $p>2$ without a loss. The remaining range $\frac{2n}{n-1}+\eps_n\le p<\frac{2(n+1)}{n-1}$, $n\ge3$, is left open. The method is the heat flow and the induction on the rank that Kailong Yang introduced for periodic Strichartz estimates, in the version with a quadratic error due to Ziming Wang. Both of these preprints treat exponential sums. We pass to arbitrary functions with Fourier support in caps. For this the sum of the squared coefficients is replaced by two quantities, a mass of sup-norm type and an $L^2$ energy, and both are controlled through the whole induction. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+Bourgain and Demeter asked whether the factor $\delta^{-\eps}$ in their $\ell^2$ decoupling inequality for the paraboloid in $\R^n$ can be replaced by a constant in the subcritical range $2\le p<\frac{2(n+1)}{n-1}$. We prove that this is possible for $2\le p<\frac{2n}{n-1}$ in every dimension $n\ge2$, and for $2\le p<\frac{2n}{n-1}+\eps_n$ with some $\eps_n>0$ in every dimension $n\ge3$. For $n=2$ the statement is not new: a recent preprint of Du covers all $p<6$. For $n\ge3$ we know of no earlier exponent $p>2$ without a loss. The remaining range $\frac{2n}{n-1}+\eps_n\le p<\frac{2(n+1)}{n-1}$, $n\ge3$, is left open (when this was written; see the note added on 31 December 2026). The method is the heat flow and the induction on the rank that Kailong Yang introduced for periodic Strichartz estimates, in the version with a quadratic error due to Ziming Wang. Both of these preprints treat exponential sums. We pass to arbitrary functions with Fourier support in caps. For this the sum of the squared coefficients is replaced by two quantities, a mass of sup-norm type and an $L^2$ energy, and both are controlled through the whole induction. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
 \end{abstract}
 
 \maketitle
@@ -172,7 +172,7 @@ New, as far as we know, is that this method is carried over from exponential sum
 All proofs are written out in full on $\R^n$, so that the paper does not rely on the preprints \cite{Yan26} and \cite{Wan26}.
 
 \subsection{What stays open}\label{subsec:open}
-For $n\ge3$ we leave the question of Bourgain and Demeter open in the range $p_*+\eps_n\le p<p_c$. We do not treat other hypersurfaces; the proof uses the exact quadratic identity \eqref{eq:defect}. We have no lower bound for $\eps_n$. See also Section~\ref{sec:remarks}.
+For $n\ge3$ we leave the question of Bourgain and Demeter open in the range $p_*+\eps_n\le p<p_c$ (when this was written; see the note added on 31 December 2026). We do not treat other hypersurfaces; the proof uses the exact quadratic identity \eqref{eq:defect}. We have no lower bound for $\eps_n$. See also Section~\ref{sec:remarks}.
 
 \subsection{Idea of the proof}\label{subsec:idea}
 By interpolation it is enough to prove the restricted inequality
@@ -189,6 +189,9 @@ for every $\tau>0$, and together $K\le C+\frac12K$. At the last rank the conditi
 
 \subsection{Conventions}\label{subsec:conv}
 We put $d=n-1$, $q=\frac p2$, $q'=\frac q{q-1}$, $e(s)=e^{2\pi\iu s}$, $\widehat f(z)=\int f(x)e(-x\cdot z)\dd x$, and $\check A(y)=\int A(z)e(y\cdot z)\dd z$. The multiplier $a(D)$ has the symbol $a(z)$, and the \emph{spectrum} of a function is the support of its Fourier transform. All Hilbert spaces have the form $H=L^2(\Omega)$ with a $\sigma$-finite measure space $\Omega$ and are separable; $|\cdot|$ is the norm of $H$, and inner products are linear in the first entry. For $f:\R^n\to L^2(\Omega)$ the functions $f^\omega=f(\cdot)(\omega)$, $\omega\in\Omega$, are the \emph{components} of $f$. Statements about components are meant for almost every $\omega$. We write $\avg_Qf$ for the mean value of $f$ over $Q$. By $C,c>0$ we denote constants that may change from line to line; what they depend on is said in each section. Indices, as in $C_\vartheta$, show a further dependence.
+
+\subsection*{Note added on 31 December 2026}
+After this paper was written, we saw the preprint arXiv:2612.48329v1 of Z.~Wan and K.~Yang. It proves \eqref{eq:main} for $n\ge3$ in the whole range $2<p<p_c$, also for other positively curved hypersurfaces. Together with the theorem of J.~Du \cite{Du26a} for $n=2$ and $p<6$ it contains Theorems~\ref{thm:A} and~\ref{thm:B} (with $\eps_n=\frac2{n-1}$) and, by Section~\ref{sec:red}, Corollary~\ref{cor:C}. The proof given here is different. Both preprints are unrefereed; AI agents of this project checked them (\nolinkurl{source/hunt-2026-12-29/lit-checks/P344.md} in \href{https://github.com/paatai/bourgain-problems}{\nolinkurl{github.com/paatai/bourgain-problems}}).
 
 \section{Reductions}\label{sec:red}
 
@@ -1252,7 +1255,7 @@ We choose $R_0$ small, depending on $n$ and $\tau$, and then $\varpi\le\epsilon(
 
 \section{Remarks}\label{sec:remarks}
 
-\emph{Where the exponent enters.} In the proof of Theorem~\ref{thm:A} the condition $p<\frac{2n}{n-1}$ is used only in the condition $(r-1)p<2r$ for the last rank $r=n$, and, for $n=2$, in $q<2$. For $n\ge3$ the ranks $r\le n-1$ allow all $p<\min(4,\frac{2(n-1)}{n-2})$. For $n=3$ these are all $p<4=p_c$. So in dimension three only the inequality $M_3\le C_\tau+\tau K$ for the top rank is missing in the range $3+\eps_3\le p<4$.
+\emph{Where the exponent enters.} In the proof of Theorem~\ref{thm:A} the condition $p<\frac{2n}{n-1}$ is used only in the condition $(r-1)p<2r$ for the last rank $r=n$, and, for $n=2$, in $q<2$. For $n\ge3$ the ranks $r\le n-1$ allow all $p<\min(4,\frac{2(n-1)}{n-2})$. For $n=3$ these are all $p<4=p_c$. So in dimension three only the inequality $M_3\le C_\tau+\tau K$ for the top rank is missing in the range $3+\eps_3\le p<4$ (when this was written; see the note added on 31 December 2026).
 
 \emph{Other hypersurfaces.} The proof uses that the paraboloid is the graph of a quadratic polynomial, through the exact identity \eqref{eq:defect} and its behaviour under linear maps, and that the quadratic form is positive definite, in \eqref{eq:cone} and in Section~\ref{sec:raise}. Except for the affine images of the paraboloid no other hypersurface is covered.
 
