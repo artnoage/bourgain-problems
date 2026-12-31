@@ -1,0 +1,28 @@
+T1 pointwise HLS step, ratio = sum_{i<=j} T_iT_j/V_ij^(2-q) / (sum (T^a/W^(a-q))^(1/q))^q
+   a=1.90 q=1.20  max ratio 2.272
+   a=1.50 q=1.50  max ratio 1.171
+   a=1.50 q=1.10  max ratio 2.850
+   a=1.20 q=1.05  max ratio 3.231
+   a=1.95 q=1.90  max ratio 1.000
+T2 Lemma 2.4: lhs/rhs (must be <= 1)
+   r=2 max 0.994508
+   r=3 max 0.981546
+   r=4 max 0.946099
+T3 worst case of max_translate dist/r = 1/3 >= 1/3: True
+T5 (36) in dimension one with n widths 1,2,4,...: max of lhs/rhs over random data
+   n=1  1.18
+   n=2  1.60
+   n=4  3.57
+   n=6  2.82
+   n=8  4.07
+T4 lattice sums: N^-dp/2 * int |sum_{k in [1,N]^d} e(k.x+|k|^2 t)|^p
+   d=2 p=3.000 subcritical 1.630 1.733 1.786 1.815 1.831 1.838
+   d=2 p=3.500 subcritical 2.267 2.604 2.846 3.019 3.144 3.231
+   d=2 p=4.000 critical    3.312 4.312 5.308 6.303 7.299 8.295
+   d=3 p=3.000 subcritical 2.134 2.429 2.643 2.801 2.915 2.994
+   d=3 p=3.200 subcritical 2.610 3.167 3.660 4.096 4.481 4.814
+   d=3 p=3.333 critical    3.010 3.852 4.700 5.558 6.421 7.281
+
+real	0m51.027s
+user	0m44.653s
+sys	0m6.846s

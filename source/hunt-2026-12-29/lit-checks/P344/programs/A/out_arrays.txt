@@ -1,0 +1,5 @@
+max ratio (10): 1.0000000000000002  (11): 1.0000000000000007  Lemma 2.4: 0.5352524754156959   (all must be <= 1)
+HLS step, q=1.1, largest ratio for n=10,100,1000,3000: [1.906, 3.235, 4.37, 4.858]   upper bound (sharp HLS constant): 19.04
+HLS step, q=1.3, largest ratio for n=10,100,1000,3000: [1.405, 1.951, 2.217, 2.372]   upper bound (sharp HLS constant): 5.65
+HLS step, q=1.6, largest ratio for n=10,100,1000,3000: [1.002, 1.033, 1.094, 1.096]   upper bound (sharp HLS constant): 2.29
+HLS step, q=1.9, largest ratio for n=10,100,1000,3000: [1.0, 0.999, 0.96, 0.685]   upper bound (sharp HLS constant): 1.21

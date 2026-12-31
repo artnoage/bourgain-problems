@@ -1,0 +1,14 @@
+A. exact: exponents of (22), of the gap case and of the case d=1 (20000 rational tuples)
+B. d=2: growth 1/100 excluded at a=1+2/d-1/50 from J=322; at a=1+2/d: never
+B. d=3: growth 1/100 excluded at a=1+2/d-1/50 from J=214; at a=1+2/d: never
+B. d=4: growth 1/100 excluded at a=1+2/d-1/50 from J=160; at a=1+2/d: never
+B. d=7: growth 1/100 excluded at a=1+2/d-1/50 from J=90; at a=1+2/d: never
+C. max ratio in (10): 1.0000, in the step for u>=2: 1.0000 (both must be <= 1)
+D. a=1.3, u=2.00: max LHS/RHS of (34), rho/r =  4: 0.57/0.69/0.89;  8: 0.44/0.54/0.57;  16: 0.33/0.19/0.17;  32: 0.25/0.03/0.02
+D. a=1.6, u=2.13: max LHS/RHS of (34), rho/r =  4: 1.00/0.92/0.87;  8: 1.00/0.82/0.56;  16: 1.00/0.30/0.19;  32: 1.00/0.05/0.03
+D. a=1.9, u=2.53: max LHS/RHS of (34), rho/r =  4: 1.00/0.83/0.84;  8: 1.00/0.59/0.45;  16: 1.00/0.22/0.15;  32: 1.00/0.04/0.03
+   columns: all tubes through the centre / clustered / spread.  Bounded in rho/r, as (34) says.
+
+real	0m36.089s
+user	0m36.551s
+sys	0m0.301s

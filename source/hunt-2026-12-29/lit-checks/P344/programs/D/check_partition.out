@@ -1,0 +1,6 @@
+uniform      cells= 16: set 0.123, crossed 0.500 | cells= 64: set 0.052, crossed 0.282 | cells=256: set 0.021, crossed 0.137
+parabola     cells= 16: set 0.408, crossed 1.000 | cells= 64: set 0.207, crossed 0.719 | cells=256: set 0.070, crossed 0.510
+cantor       cells= 16: set 0.157, crossed 0.563 | cells= 64: set 0.057, crossed 0.282 | cells=256: set 0.022, crossed 0.136
+near a line  cells= 16: set 0.904, crossed 1.000 | cells= 64: set 0.557, crossed 1.000 | cells=256: set 0.005, crossed 1.000
+atoms+cloud  cells= 16: set 0.062, crossed 0.750 | cells= 64: set 0.022, crossed 0.438 | cells=256: set 0.009, crossed 0.235
+points in the set whose cell is not crossed: 0

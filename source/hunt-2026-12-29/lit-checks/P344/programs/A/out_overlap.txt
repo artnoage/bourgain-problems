@@ -1,0 +1,17 @@
+d=1  s=1/16  caps=32  max number of enlarged parallelograms at a point: 16
+d=1  s=1/64  caps=128  max number of enlarged parallelograms at a point: 16
+d=1  s=1/256  caps=512  max number of enlarged parallelograms at a point: 16
+d=1  s=1/1024  caps=2048  max number of enlarged parallelograms at a point: 16
+d0=1 s=0.004 l=0.03 D=0.4 caps    16,   16  strips  15, 14  |tau+tau'-j s|pi Delta||/b<=2.38  pairs per cell  27  b/(Ds)=1.56  ratio 17.3  |pi Delta|/D=0.89
+d0=1 s=0.002 l=0.03 D=0.4 caps    30,   31  strips  29, 29  |tau+tau'-j s|pi Delta||/b<=2.45  pairs per cell  21  b/(Ds)=2.12  ratio 9.9  |pi Delta|/D=0.93
+d0=1 s=0.001 l=0.03 D=0.4 caps    71,   70  strips  56, 53  |tau+tau'-j s|pi Delta||/b<=3.32  pairs per cell  27  b/(Ds)=3.25  ratio 8.3  |pi Delta|/D=1.01
+d0=1 s=0.002 l=0.06 D=0.7 caps    76,   76  strips  55, 56  |tau+tau'-j s|pi Delta||/b<=3.24  pairs per cell  31  b/(Ds)=3.57  ratio 8.7  |pi Delta|/D=0.99
+d0=1 s=0.004 l=0.06 D=0.7 caps    35,   35  strips  29, 28  |tau+tau'-j s|pi Delta||/b<=2.93  pairs per cell  26  b/(Ds)=2.29  ratio 11.4  |pi Delta|/D=1.01
+d0=2 s=0.004 l=0.03 D=0.4 caps   212,  216  strips  15, 16  |tau+tau'-j s|pi Delta||/b<=2.63  pairs per cell  31  b/(Ds)=1.56  ratio 19.8  |pi Delta|/D=0.97
+d0=2 s=0.002 l=0.03 D=0.4 caps   889,  880  strips  31, 30  |tau+tau'-j s|pi Delta||/b<=3.05  pairs per cell  29  b/(Ds)=2.12  ratio 13.6  |pi Delta|/D=1.06
+d0=2 s=0.001 l=0.03 D=0.4 caps  3624, 3623  strips  61, 61  |tau+tau'-j s|pi Delta||/b<=3.35  pairs per cell  53  b/(Ds)=3.25  ratio 16.3  |pi Delta|/D=1.01
+d0=2 s=0.002 l=0.06 D=0.7 caps  3641, 3641  strips  60, 61  |tau+tau'-j s|pi Delta||/b<=3.12  pairs per cell  61  b/(Ds)=3.57  ratio 17.1  |pi Delta|/D=0.98
+d0=2 s=0.004 l=0.06 D=0.7 caps   914,  901  strips  30, 30  |tau+tau'-j s|pi Delta||/b<=3.01  pairs per cell  39  b/(Ds)=2.29  ratio 17.1  |pi Delta|/D=1.06
+d0=3 s=0.004 l=0.03 D=0.4 caps  1765, 1767  strips  16, 15  |tau+tau'-j s|pi Delta||/b<=2.70  pairs per cell  28  b/(Ds)=1.56  ratio 17.9  |pi Delta|/D=1.05
+d0=3 s=0.002 l=0.03 D=0.4 caps 14160,14152  strips  30, 31  |tau+tau'-j s|pi Delta||/b<=3.04  pairs per cell  41  b/(Ds)=2.12  ratio 19.3  |pi Delta|/D=0.95
+d0=3 s=0.004 l=0.06 D=0.7 caps 14151,14145  strips  31, 31  |tau+tau'-j s|pi Delta||/b<=3.09  pairs per cell  43  b/(Ds)=2.29  ratio 18.8  |pi Delta|/D=1.11

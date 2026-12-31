@@ -1,0 +1,15 @@
+1. exponent identities: 20000 random rational tuples (d,a,q,A), all exact identities hold
+   at a = 1+2/d: 2 beta_* = 1 for d=2..9 (the deduction of Lemma 3.3 stops there)
+2. k_i=(3*2^i+1)D, 2^{k_i}<=r_i<=2^{2k_i}, r_{i+1}=2^{k_{i+1}+D}: exact
+3. Lemma 2.4: max LHS/RHS over 3000 random discrete examples: 0.6611 (must be <= 1)
+4. selection: min of mu(G(B)) / ((sigma/2)^{a/(a-1)} L0^{-1/(a-1)}) = 1.200 (must be >= 1)
+5. d=2: min |det B|/s^d = 1.000 (>=1), max ||B^-1|| s^d/||B||^d = 0.793
+5. d=3: min |det B|/s^d = 1.000 (>=1), max ||B^-1|| s^d/||B||^d = 0.314
+5. d=4: min |det B|/s^d = 1.000 (>=1), max ||B^-1|| s^d/||B||^d = 0.073
+6. a=1.3, max LHS/RHS of (34) for rho/r =  4: 0.55/0.57, 8: 0.15/0.44, 16: 0.01/0.33, 32: 0.00/0.26, 64: 0.00/0.17  (random tubes / tubes near the centre)
+6. a=1.6, max LHS/RHS of (34) for rho/r =  4: 0.48/0.99, 8: 0.15/0.97, 16: 0.03/0.96, 32: 0.03/0.85, 64: 0.00/0.76  (random tubes / tubes near the centre)
+6. a=1.9, max LHS/RHS of (34) for rho/r =  4: 0.28/0.98, 8: 0.10/0.96, 16: 0.02/0.91, 32: 0.01/0.83, 64: 0.00/0.56  (random tubes / tubes near the centre)
+
+real	1m4.779s
+user	1m0.515s
+sys	0m5.013s

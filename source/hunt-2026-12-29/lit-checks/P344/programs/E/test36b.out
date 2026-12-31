@@ -1,0 +1,19 @@
+test36b.py, 31 December 2026: largest ratio lhs/rhs in (36), dimension one, kernel (1+|x|)^(-6), a in [1.1,1.9], q in [1.02,a]
+A. all widths 1,2,...,2^(n-1) together, 200 seconds for each n
+n=1  max 1.446  at a=1.100 q=1.045  (205 starts, 188222 evaluations)
+n=2  max 2.627  at a=1.100 q=1.022  (87 starts, 120458 evaluations)
+n=3  max 4.094  at a=1.100 q=1.100  (63 starts, 88915 evaluations)
+n=4  max 5.361  at a=1.100 q=1.100  (31 starts, 51036 evaluations)
+n=5  max 6.168  at a=1.100 q=1.099  (14 starts, 36027 evaluations)
+n=6  max 6.522  at a=1.100 q=1.022  (13 starts, 29239 evaluations)
+n=7  max 6.632  at a=1.100 q=1.100  (12 starts, 25293 evaluations)
+n=8  max 6.577  at a=1.100 q=1.100  (8 starts, 22136 evaluations)
+B. one single cap, 40 seconds for each width
+single cap of width 2^0  max 1.445  at a=1.100 q=1.096  (43 starts, 37331 evaluations)
+single cap of width 2^1  max 2.358  at a=1.100 q=1.099  (37 starts, 37988 evaluations)
+single cap of width 2^2  max 3.882  at a=1.100 q=1.096  (41 starts, 37059 evaluations)
+single cap of width 2^3  max 5.223  at a=1.100 q=1.074  (17 starts, 17885 evaluations)
+single cap of width 2^4  max 6.117  at a=1.100 q=1.054  (18 starts, 19783 evaluations)
+single cap of width 2^5  max 6.552  at a=1.100 q=1.062  (16 starts, 24081 evaluations)
+single cap of width 2^6  max 6.640  at a=1.100 q=1.084  (17 starts, 27232 evaluations)
+single cap of width 2^7  max 6.509  at a=1.100 q=1.042  (14 starts, 28295 evaluations)

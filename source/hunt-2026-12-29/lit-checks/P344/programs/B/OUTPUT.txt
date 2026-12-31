@@ -1,0 +1,32 @@
+OK  (12) exponents sum to one
+OK  (13) power of |V|
+OK  (13) power of T_U
+OK  (11) geometric mean
+OK  (10) Hoelder exponents
+OK  Lemma 2.1: a*t/2=(a-u)/(2-u)
+OK  (28): (a-u)/(2-u)=a*c
+OK  Lemma 3.2: power of K(M)
+OK  Lemma 3.2: gain in the mixed integral
+OK  beta: power of |F_j|
+OK  beta: power of T_j
+OK  sum over j: Hoelder
+OK  sum over j: power of m_j
+OK  K-power: alpha h + alpha(1-v-h) - alpha(1-v)
+OK  Omega^{ac} with Omega=M^{-alpha h/a}
+OK  beta_*: interpolation
+OK  k_J=(3*2^J+1)D for J<=11
+ranges (theta, 1/2-theta/a, beta, c, 2beta_*>1, A admissible in dimension d-1): cases 1197 bad 0
+at a=1+2/d: 2*beta_* = [1, 1, 1, 1, 1, 1, 1]  (no gain: the deduction of Lemma 3.3 stops exactly here)
+{'gap': 2349, 'interval': 1628, 'skipped (nu([0,4/5])=0)': 23} bad 0
+d=2 k=6 parallel: M=64, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 5461, 16, 310.5, 3), (2, 1365, 9, 133.1, 6), (4, 341, 5, 55.5, 12)] ... [(32, 5, 1, 2.8, 64), (64, 1, 1, 0.7, 64)]
+d=2 k=6 random: M=64, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 5320, 43, 310.5, 1), (2, 1280, 16, 133.1, 3), (4, 584, 11, 55.5, 5)] ... [(32, 6, 1, 2.8, 64), (64, 1, 1, 0.7, 64)]
+d=2 k=6 pencil: M=64, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 5359, 29, 310.5, 1), (2, 1238, 16, 133.1, 2), (4, 521, 8, 55.5, 5)] ... [(32, 11, 1, 2.8, 64), (64, 1, 1, 0.7, 64)]
+d=2 k=6 two directions: M=64, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 5461, 19, 310.5, 2), (2, 1361, 8, 133.1, 6), (4, 625, 9, 55.5, 7)] ... [(32, 5, 1, 2.8, 64), (64, 1, 1, 0.7, 64)]
+d=2 k=7 parallel: M=128, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 21845, 32, 709.8, 3), (2, 5461, 16, 310.5, 6), (4, 1365, 9, 133.1, 12)] ... [(64, 5, 1, 2.8, 128), (128, 1, 1, 0.7, 128)]
+d=2 k=7 random: M=128, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 21629, 91, 709.8, 1), (2, 5248, 41, 310.5, 2), (4, 2267, 28, 133.1, 4)] ... [(64, 5, 1, 2.8, 128), (128, 1, 1, 0.7, 128)]
+d=2 k=7 pencil: M=128, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 21395, 59, 709.8, 1), (2, 5076, 29, 310.5, 2), (4, 2144, 22, 133.1, 4)] ... [(64, 13, 1, 2.8, 128), (128, 1, 1, 0.7, 128)]
+d=2 k=7 two directions: M=128, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 21845, 40, 709.8, 3), (2, 5429, 15, 310.5, 6), (4, 2410, 19, 133.1, 6)] ... [(64, 5, 1, 2.8, 128), (128, 1, 1, 0.7, 128)]
+d=3 k=4 parallel: M=16, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 4681, 5, 55.5, 3), (2, 585, 2, 22.2, 6), (4, 73, 1, 8.3, 13)] ... [(8, 9, 1, 2.8, 16), (16, 1, 1, 0.7, 16)]
+d=3 k=4 random: M=16, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 4681, 11, 55.5, 1), (2, 585, 4, 22.2, 4), (4, 497, 4, 8.3, 5)] ... [(8, 57, 1, 2.8, 13), (16, 1, 1, 0.7, 16)]
+d=3 k=4 pencil: M=16, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 4681, 11, 55.5, 1), (2, 585, 3, 22.2, 6), (4, 503, 3, 8.3, 6)] ... [(8, 65, 1, 2.8, 14), (16, 11, 1, 0.7, 16)]
+d=3 k=4 two directions: M=16, max (greedy cover)/((M/m)log(2M/m)) = 1.44;  (m, #cubes, greedy, bound, min |L_v|): [(1, 4681, 5, 55.5, 2), (2, 585, 2, 22.2, 6), (4, 496, 4, 8.3, 6)] ... [(8, 25, 1, 2.8, 16), (16, 1, 1, 0.7, 16)]

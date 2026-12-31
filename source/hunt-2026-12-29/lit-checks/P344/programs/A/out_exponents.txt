@@ -1,0 +1,27 @@
+(10) Hoelder: 1/a+(q-1)/a+(a-q)/a = 1                              OK
+(11) Hoelder: (A-a)/(A-q)+(a-q)/(A-q) = 1                          OK
+(12) the three numbers add up to 1                                 OK
+(13) power of |U|                                                  OK
+(13) power of |V|                                                  OK
+(13) power of T_U                                                  OK
+(12) second number = 0 exactly at A = a/(2-a)                      OK
+L2.1 interpolation 1/a = (1-t)/u + t/2                             OK
+L2.1 power of eta: a t/2 = (a-u)/(2-u)                             OK
+2.2.1 V_i^{2-q}: (2-a)+(a-q) = 2-q                                 OK
+2.2.1 HLS exponent 2/(2-(2-q)) = 2/q                               OK
+2.2.1 int g^{2/q}: T-power (2-(2-a))/q = a/q                       OK
+2.2.1 int g^{2/q}: V-power 1-2/q = -(2-q)/q                        OK
+2.2.1 |F|: 4(a-1)+2(2-a) = 2a                                      OK
+2.2.1 T: -(2-a)(a-1)+(a-1)(2-a) = 0                                OK
+L2.4 r g + 1 - g = q                                               OK
+L2.4 first Hoelder: (r g + (1-g) + (a-q))/a = 1                    OK
+L2.4 second Hoelder: g + r (1-g)/r = 1                             OK
+(20) homogeneity: 1 - a + (a-q) + q = 1                            OK
+(22) power of T_U: a s/2 = a-1                                     OK
+(22) power of T_V: a s/2 + a(1-s) = 1                              OK
+(22) power of 1/kappa_0                                            OK
+(22) power of K                                                    OK
+L2.5 final power of K                                              OK
+(17) focusing example: exponent zero at a=1+3/d                    OK
+sign conditions of (12) and A<1+2/(d-1): 2457 cases, 0 failures
+at a=1+2/d the admissible interval a<A<min(2,1+2/d,...) is empty: yes, since min(...)<=1+2/d=a

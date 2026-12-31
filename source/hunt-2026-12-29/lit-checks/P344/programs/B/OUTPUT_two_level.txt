@@ -1,0 +1,8 @@
+(i) exponent of 2^{j_*} in the second term of (two-depths), full lattice, with C'=1:  4d*C' - alpha*d*(3*2^J+1)*beta^J
+ d=3 a=9/5 alpha=2/5 2beta=5/6: [8.5, 10.538170331790123, 11.90609737825265] (never negative for a>=1+2/d with this alpha)
+ d=3 a=5/3 alpha=0 2beta=1: [12.0, 12.0, 12.0] (never negative for a>=1+2/d with this alpha)
+ d=4 a=8/5 alpha=2/5 2beta=5/6: [11.333333333333334, 14.050893775720164, 15.874796504336867] (never negative for a>=1+2/d with this alpha)
+ d=4 a=3/2 alpha=0 2beta=1: [16.0, 16.0, 16.0] (never negative for a>=1+2/d with this alpha)
+ d=5 a=3/2 alpha=1/2 2beta=4/5: [13.0, 17.5168, 19.913530859666697] (never negative for a>=1+2/d with this alpha)
+ d=5 a=7/5 alpha=0 2beta=1: [20.0, 20.0, 20.0] (never negative for a>=1+2/d with this alpha)
+(ii) two-level lattice: generated 71775  tested (sqrt(s) in the gap): 59400  violations of the gap-case bound: 0  smallest margin (power of M): 0.20239577927694172
