@@ -1,0 +1,21 @@
+== 1. Proposition A, Step 1
+div div N^perp = Saint-Venant expression: True
+curl of (d1 n12-d2 n11, d1 n22-d2 n12) = the same expression: True
+rows curl free iff grad omega = that field: True True
+d_i d_j u_k = d_i E_jk + d_j E_ik - d_k E_ij: True
+== 2. Proposition A, Step 2
+|r.nu|^2 = (|r|^2+(r,nu)^2)/2: True
+disc rotating about its centre: ratio = 1 + sqrt(2)  = 1+sqrt2: True
+== 3. Remark (2) after Proposition A: jump across a side with the normal e1
+jump - h E(u) e1 = O(h^2): True
+== 4. Corollary 11.3
+q+(a^2/4b)y1^2 = b(y2+(a/2b)y1)^2: True
+== 5. Proposition 11.2: the sets Z and the symbol of Q, exact (Gaussian integers and quadratic irrationals)
+primitive vectors: {'(1, 2)': (2, -1), '(2, -3)': (3, 2), '(1, I)': None, '(sqrt(2), 1)': None, '(2 + 2*I, -3 - 3*I)': (3, 2), '(1 + I, 2 - I)': None, '(0, 1)': (1, 0)}
+wrong symbols of Q: 0
+== 6. Proposition B, numbers: increase >= 4(1-eps-eta)(L-R0), bound 8 R0 A; contradiction for L/R0 > 1+2A/(1-eps-eta)
+[R*(-2*A + d - 1)/(d - 1)]
+
+real	1m24.237s
+user	1m24.150s
+sys	0m0.072s

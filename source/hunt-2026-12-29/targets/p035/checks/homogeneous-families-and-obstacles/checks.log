@@ -1,0 +1,33 @@
+
+== A1  Theorem 11.5(a), circle case: G=C_n in SO(2), Sigma = circle of length 2pi/n, lambda=n
+n= 1: max|D-(4.1)|=3.6e-15; image/D in [1.000000,1.000000], bounds [1,1]
+n= 2: max|D-(4.1)|=3.6e-15; image/D in [1.000000,1.999523], bounds [1,2]
+n= 3: max|D-(4.1)|=7.1e-15; image/D in [1.000000,2.998931], bounds [1,3]
+n= 5: max|D-(4.1)|=3.6e-15; image/D in [1.000000,4.998927], bounds [1,5]
+n=12: max|D-(4.1)|=3.8e-15; image/D in [1.000000,11.991709], bounds [1,12]
+
+== A2  Theorem 11.5(a): SO(3) by conjugation on traceless symmetric 3x3 matrices = R^5 (orbits of dim 3=d-2); Sigma=[0,pi/3]
+60 pairs: max |min_g|gAg^T-B| - |lambda(A)-lambda(B)|| = 2.2e-15; largest angle seen 0.8041 <= pi/3=1.0472
+
+== B  Theorem 11.5(b): Lip(f) <= sup|phi| + (pi/2) L for f(r xi)=r phi(xi) on R^3
+sample 0: measured Lip(f)=10.563, sup|phi|+(pi/2)L=21.054
+sample 1: measured Lip(f)=14.690, sup|phi|+(pi/2)L=27.675
+sample 2: measured Lip(f)=7.396, sup|phi|+(pi/2)L=15.555
+sample 3: measured Lip(f)=11.617, sup|phi|+(pi/2)L=22.987
+
+== C  Corollary 11.3: random complex pencils of binary quadratics = span of two squares
+pencils without common divisor checked: 2000, failures: 0
+
+== D  Theorem 11.4: |phi| <= (|d_1 phi| + |d_2 phi|)/2 for mean 0 on T^2 (sup norms)
+300 random polynomials: largest ratio 0.263 (bound 1)
+
+== E  Proposition A, Step 2, and the winding-number version: |D(rw)| <= (1+sqrt2)|E(rw)|
+disc about its centre: 2.4141959386173695   1+sqrt2 = 2.414213562373095
+simple polygons: max ratio 2.0052; self-intersecting polygons (winding number): max ratio 1.9551; max of 2|beta|int|w|/int|r|d|Dw|: 0.8356 (<=1)
+
+== F  'What this says' (2): relations on grids, mass <= sqrt2 |M| + o(1)
+h=0.1: |M|=1.85735, mass on the grid=2.33725, quotient 1.2584 (sqrt2=1.4142)
+h=0.05: |M|=1.85684, mass on the grid=2.34221, quotient 1.2614 (sqrt2=1.4142)
+h=0.02: |M|=1.85687, mass on the grid=2.34375, quotient 1.2622 (sqrt2=1.4142)
+h=0.01: |M|=1.85687, mass on the grid=2.34397, quotient 1.2623 (sqrt2=1.4142)
+h=0.005: |M|=1.85687, mass on the grid=2.34403, quotient 1.2624 (sqrt2=1.4142)
