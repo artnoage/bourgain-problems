@@ -1,0 +1,8 @@
+order N -> arc -> w -> n:  N 12  arc half length 0.03  1-|w| = 3e-03  n 20000
+average (f(z)+f(-z))/2, phi=id           1-sigma(T)=0.064  max|bTa-c0|=0.032  max|int g phi^(ni) dsigma|=0.000
+0.7 f(z^2), phi=z^2                      1-sigma(T)=0.064  max|bTa-c0|=0.047  max|int g phi^(ni) dsigma|=0.000
+f(0)+0.5 z f, phi=id                     1-sigma(T)=0.064  max|bTa-c0|=0.032  max|int g phi^(ni) dsigma|=0.000
+order N -> arc -> w -> n:  N 12  arc half length 0.01  1-|w| = 3e-04  n 100000
+average (f(z)+f(-z))/2, phi=id           1-sigma(T)=0.019  max|bTa-c0|=0.010  max|int g phi^(ni) dsigma|=0.000
+0.7 f(z^2), phi=z^2                      1-sigma(T)=0.019  max|bTa-c0|=0.013  max|int g phi^(ni) dsigma|=0.000
+f(0)+0.5 z f, phi=id                     1-sigma(T)=0.019  max|bTa-c0|=0.010  max|int g phi^(ni) dsigma|=0.000

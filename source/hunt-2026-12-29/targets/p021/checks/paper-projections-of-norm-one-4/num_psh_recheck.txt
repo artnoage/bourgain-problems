@@ -1,0 +1,7 @@
+double precision run reproduced exactly: True
+d=2,N=x1^3/|x|^2 | delta 0.5 | points 4000 | negative in double precision 755 (min -2.1e+06) | evaluated again 755 | negative with 80 digits 0 | min with 80 digits 0.23978
+d=2,N=x1^3/|x|^2 | delta 0.1 | points 4000 | negative in double precision 1046 (min -2.52e+08) | evaluated again 1046 | negative with 80 digits 0 | min with 80 digits 0.047956
+d=2,N=x1^2x2/|x|^2 | delta 0.5 | points 4000 | negative in double precision 843 (min -7.6e+06) | evaluated again 843 | negative with 80 digits 0 | min with 80 digits 0.2414
+d=2,N=x1^2x2/|x|^2 | delta 0.1 | points 4000 | negative in double precision 1117 (min -9.4e+08) | evaluated again 1117 | negative with 80 digits 0 | min with 80 digits 0.050604
+d=3,N=x1x2x3/|x|^2 | delta 0.5 | points 4000 | negative in double precision 343 (min -8.19e+03) | evaluated again 343 | negative with 80 digits 0 | min with 80 digits 0.26671
+d=3,N=x1x2x3/|x|^2 | delta 0.1 | points 4000 | negative in double precision 603 (min -8.85e+05) | evaluated again 603 | negative with 80 digits 0 | min with 80 digits 0.058572

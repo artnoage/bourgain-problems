@@ -1,0 +1,1280 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb}
+\usepackage[hmargin=1in,vmargin=0.9in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Projections of norm one in H-infinity and Bourgain's conjecture on its complemented subspaces},pdfauthor={Curated by Paata Ivanisvili}}
+
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem*{thmC}{Theorem C}
+\newtheorem*{thmD}{Theorem D}
+\newtheorem*{conjecture}{Conjecture}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{theorem}[proposition]{Theorem}
+\newtheorem{cor}[proposition]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+\numberwithin{equation}{section}
+\raggedbottom
+
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Hi}{H^\infty}
+\newcommand{\Ho}{H^1_0}
+\newcommand{\AD}{A(\D)}
+\newcommand{\li}{\ell^\infty}
+\newcommand{\Kk}{\mathcal K}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\kap}{\varkappa}
+\newcommand{\ov}[1]{\overline{#1}}
+\newcommand{\wt}[1]{\widetilde{#1}}
+\newcommand{\sh}{\sharp}
+\newcommand{\ws}{weak$^*$}
+\newcommand{\wsl}{\mathop{\text{\normalfont w$^*$-lim}}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\LIM}{LIM}
+\DeclareMathOperator{\Av}{Av}
+\DeclareMathOperator{\Var}{Var}
+\begin{document}
+
+\title[Projections of norm one in $H^\infty$]{Projections of norm one in $H^\infty$ and Bourgain's conjecture on its complemented subspaces}
+\author{Curated by Paata Ivanisvili}
+\date{31 December 2026}
+
+\begin{abstract}
+Bourgain conjectured in 1983 that every infinite-dimensional complemented subspace of $\Hi$ is isomorphic to $\li$ or to $\Hi$. The conjecture is open, and it is not settled in this paper. We prove the dichotomy for the ranges of all projections of norm one: such a range $\ne\{0\}$ is isomorphic to $\Hi$, or it is $1$-injective, and then it is isometric to some $\li_n$ or isomorphic to $\li$. The kernel of such a projection is $\{0\}$ or isomorphic to $\Hi$. The dichotomy also holds for every subspace onto which there are projections with norms arbitrarily close to one. The proof has two main tools. The first one is a local criterion: the identity of $\Hi$ factors through an operator $T$ on $\Hi$ if and only if the spaces of the polynomials of degree at most $k$ factor through $T$ uniformly in~$k$. The second one is a lemma on real measures on the maximal ideal space of $L^\infty(\T)$ which annihilate $\Hi$. We also show that every operator $T$ on $\Hi$ through which the identity does not factor satisfies the Daugavet equation $\|I+T\|=1+\|T\|$; so the range of a projection $P\ne0$ with $\|I-P\|<2$ is isomorphic to $\Hi$. The proofs were generated using Grok Bot using Grok Build. They are unrefereed and have not been checked by a human.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The conjecture}\label{subsec:conj}
+Let $\Hi$ be the space of the bounded analytic functions in the unit disc $\D$, with the sup norm. A subspace of $\Hi$ is \emph{complemented} if it is the range of a bounded linear projection in $\Hi$; the projection need not be \ws{} continuous. We write $\cong$ for ``linearly isomorphic''. In 1983 Bourgain proved that an operator on $\Hi$ which is not weakly compact fixes a copy of $\li$, and he wrote \cite[p.~194]{Bo83}:
+\begin{quote}
+``COROLLARY 2. $\ell^\infty$ embeds in any infinite-dimensional complemented subspace of $H^\infty$. It looks reasonable to conjecture that a complemented subspace of $H^\infty$ is either an $\ell^\infty$ or an $H^\infty$-isomorph.''
+\end{quote}
+Infinite-dimensional subspaces are meant. So the conjecture is the following.
+
+\begin{conjecture}[Bourgain]
+Every infinite-dimensional complemented subspace of $\Hi$ is isomorphic to $\li$ or to $\Hi$.
+\end{conjecture}
+
+The question is older: in 1978 Casazza asked for the classification of the complemented subspaces of $\Hi$ \cite[Problem~4.1]{Ca78}. \emph{The conjecture is open, and we do not settle it.} We prove the dichotomy for the ranges of the projections of norm one, and for some related classes of subspaces.
+
+\subsection{What is known}\label{subsec:known}
+Wojtaszczyk \cite{Wo79} proved that $\Hi$ is isomorphic to the $\li$-sum of countably many copies of itself. Bourgain \cite{Bo83b} showed that $\Hi$ is primary: if $\Hi\cong X\oplus Y$, then $X\cong\Hi$ or $Y\cong\Hi$. He also proved a result on finite-dimensional spaces \cite[Theorem~5.1]{Bo84}: for every $M$ there are $\delta>0$ and $\lambda$ such that every $n$-dimensional subspace of $\Hi$ which is the range of a projection of norm at most $M$ contains a subspace of dimension $m\ge\delta n$ which is $\lambda$-isomorphic to $\li_m$. For some natural classes of spaces the dichotomy is known. The spaces of holomorphic functions with a weighted sup norm, on the disc or the plane for radial weights and on the half-plane for standard weights with a growth condition, are isomorphic to $\li$ or to $\Hi$ (Lusky \cite{Lu06}, Harutyunyan and Lusky \cite{HL13}). The complemented \ws{} closed ideals of $\Hi$ were determined by Casazza, Pengra and Sundberg (\cite{CPS80}, as quoted in \cite[p.~121]{Co88}); they are isometric to $\Hi$, because a \ws{} closed ideal $\ne\{0\}$ has the form $\theta\Hi$ with an inner function~$\theta$. In $L^1[0,1]$ the corresponding dichotomy ``$\ell^1$ or $L^1$'' is false (Acuaviva \cite{Ac26}); this does not decide the question for~$\Hi$.
+
+\emph{Projections of norm one.} Wojtaszczyk \cite[Section~4]{Wo79} studied projections of norm one with a finite-dimensional range in $\Hi$ and in the disc algebra; in the disc algebra such a range is isometric to $\li_n$ \cite[Corollary~4.7]{Wo79}. The projections of norm one and of rank $>1$ in $H^p$, $1\le p<\infty$, $p\ne2$, were determined by Fu, Guo and Li \cite{FGL25}; before that, Lancien, Randrianantoanina and Ricard \cite{LRR05} had shown that their rank is not finite. For an inner function $\theta$ with $\theta(0)=0$ the conditional expectation with respect to the $\sigma$-algebra which is generated by $\theta$ is a projection of norm one of $H^p$, $1\le p\le\infty$, onto $\{k\circ\theta:k\in H^p\}$ (Ball \cite{Ba75}). The Fourier multipliers which are projections of norm one in $H^p$, with $p=\infty$ included, were determined by Brevig, Ortega-Cerd\`a and Seip \cite{BOS21}. Projections of norm one in $C_0(K)$ were studied by Friedman and Russo \cite{FR82}. The results for subspaces of $C(K)$, for uniform algebras and for operator algebras which we found (Wulbert \cite{Wu69}, Botelho and Miura \cite{BM17}, Blecher and Neal \cite{BN16}) describe the form of the projection, or an algebra structure of the range, but not its isomorphic type. Projections of norm one onto spaces of automorphic functions, by averaging over a group, are well known (Barrett \cite{Ba90}, Raghupathi \cite{Ra08}). For general projections of norm one in $\Hi$ with an infinite-dimensional range we found no result in print. A result like Theorem~A below is false for general uniform algebras: every Banach space is isometric to the range of a projection of norm one in some uniform algebra (Milne \cite{Mi72}; see \cite[Theorem~2.1 and its proof]{GK}).
+
+\subsection{Results}\label{subsec:results}
+A Banach space $X$ is \emph{$1$-injective} if every operator $T:Y_0\to X$ has, for every Banach space $Y_1\supset Y_0$, an extension $Y_1\to X$ with the same norm. The main result is the following theorem. Nothing is assumed on the projection except that its norm is one.
+
+\begin{thmA}
+Let $P$ be a projection in $\Hi$ with $\|P\|=1$ and range $X\ne\{0\}$. Then exactly one of the following holds.
+\begin{itemize}
+\item[(i)] $X\cong\Hi$.
+\item[(ii)] $X$ is $1$-injective, i.e.\ isometric to $C(S')$ for an extremally disconnected compact space~$S'$. In this case $X$ is isometric to $\li_n$ if $\dim X=n<\infty$, and $X\cong\li$ if $\dim X=\infty$.
+\end{itemize}
+Moreover, the kernel of $P$ is $\{0\}$ or isomorphic to $\Hi$.
+\end{thmA}
+
+Both cases occur. Up to isometry the spaces $X$ in (ii) are exactly the $1$-injective spaces $\ne\{0\}$ which are isometric to a subspace of $\li$, for example $\li$ and $L^\infty(\T)$; and in (i) ``isomorphic'' cannot be replaced by ``isometric'' (Section~\ref{sec:examples}).
+
+\begin{corollary}\label{cor:fixed}
+Let $\cS$ be a commutative semigroup of \ws{} continuous contractions of $\Hi$, for example the powers of one operator $Sf=\psi\cdot(f\circ\varphi)$, where $\varphi:\D\to\D$ is analytic, $\psi\in\Hi$ and $\|\psi\|\le1$. Let $X=\{f\in\Hi:Sf=f\text{ for all }S\in\cS\}$. Then $X=\{0\}$, or $X\cong\Hi$, or $X$ is $1$-injective.
+\end{corollary}
+
+\begin{corollary}\label{cor:infimum}
+Let $X\ne\{0\}$ be a subspace of $\Hi$, and suppose that $\inf\|P\|=1$, where the infimum is taken over all projections $P$ of $\Hi$ onto $X$. Then exactly one of the following holds: $X\cong\Hi$, or $X$ is $1$-injective. In the second case the infimum is attained, and $X$ is isometric to $\li_n$ if $\dim X=n<\infty$, and $X\cong\li$ if $\dim X=\infty$.
+\end{corollary}
+
+The proof of Theorem~A uses a criterion for being isomorphic to $\Hi$. Let $A_k=\spn\{1,z,\dots,z^k\}$ with the sup norm, and let $\iota_k:A_k\to\Hi$ be the inclusion. Let $Y$ be a Banach space and $T:\Hi\to Y$ a bounded operator. \emph{The $A_k$ factor uniformly through $T$} if there is a number $C$ such that for all $k\ge1$ and $\eps>0$ there are operators $a:A_k\to\Hi$ and $b:Y\to\Hi$ with $\|a\|\|b\|\le C$ and $\|bTa-\iota_k\|\le\eps$. \emph{They factor uniformly through a Banach space $X$} if there is $C$ such that for all $k$ and $\eps$ there are $a:A_k\to X$ and $b:X\to\Hi$ with $\|a\|\|b\|\le C$ and $\|ba-\iota_k\|\le\eps$. \emph{The identity of $\Hi$ factors through $T$} if $\id_{\Hi}=\beta T\alpha$ with bounded operators $\alpha$ and $\beta$.
+
+\begin{thmB}
+Let $T:\Hi\to Y$ be a bounded operator into a Banach space. The identity of $\Hi$ factors through $T$ if and only if the $A_k$ factor uniformly through $T$. Hence a complemented subspace $X$ of $\Hi$ is isomorphic to $\Hi$ if and only if the $A_k$ factor uniformly through~$X$.
+\end{thmB}
+
+The kernel in Theorem~A is treated with the next theorem.
+
+\begin{thmC}
+Let $T\in L(\Hi)$, and let $\vartheta$ be an inner function which is not constant, for example $\vartheta(z)=z$.
+
+\textup{(a)} Let $T$ be \ws{} continuous. Then $D(\zeta)=\lim_{M\to\infty}\frac1M\sum_{n=1}^M|T(\vartheta^n)(\zeta)|^2$ exists for a.e.\ $\zeta\in\T$. If $D\ne0$ on a set of positive measure, in other words, if $\frac1M\sum_{n=1}^M\|T(\vartheta^n)\|_2^2$ does not tend to $0$, then the identity of $\Hi$ factors through $T$.
+
+\textup{(b)} Let $T$ be arbitrary. Then $\rho(\zeta)=\lim_{M\to\infty}\frac1M\sum_{n=1}^M\ov{\vartheta(\zeta)}^{\,n}\,(Tz^n)(\zeta)$ exists for a.e.\ $\zeta\in\T$. If $\rho\ne0$ on a set of positive measure, then the identity of $\Hi$ factors through $T$.
+
+\textup{(c)} Let $P$ be a bounded projection of $\Hi$ onto $X$, and $X\not\cong\Hi$. Then the limits $\rho$ in \textup{(b)} are $0$ a.e.\ for all operators $bPa$, $a,b\in L(\Hi)$. If $P,a,b$ are \ws{} continuous, then $\frac1M\sum_{n=1}^M\|bPa(\vartheta^n)\|_2^2\to0$.
+
+\textup{(d)} Let $X$ be the range of a bounded projection $P$ in $\Hi$. Suppose that there are $f\in\Hi$, $f\ne0$, a function $\psi\in\Hi$, not constant, with $\|\psi\|=1$ and $|\psi|=1$ on a set of positive measure, and a set $\cN\subset\N$ of positive upper density, such that $\dist(f\psi^n,X)\to0$ for $n\to\infty$, $n\in\cN$. Then $X\cong\Hi$. If $P$ is \ws{} continuous and $\psi$ is inner, it is enough that there is a bounded family $(x_n)_{n\in\cN}$ in $X$ with $\|x_n-f\psi^n\|_2\to0$.
+
+\textup{(e)} \textup(Daugavet equation\textup) If the identity of $\Hi$ does not factor through $T$, then $\|I+\lambda T\|=1+|\lambda|\|T\|$ for all $\lambda\in\C$. In other words: if $S\in L(\Hi)$ and $\|S\|<1+\|I-S\|$, then the identity of $\Hi$ factors through $I-S$. For example, this is so for every contraction $S\ne I$.
+
+\textup{(f)} Let $P\ne0$ be a bounded projection in $\Hi$ with $\|I-P\|<1+\|P\|$, for example with $\|I-P\|<2$. Then $P\Hi\cong\Hi$. If $\|I-P\|=2$, then $P\Hi\cong\Hi$, or $\|P\|=1$ and $P\Hi$ is $1$-injective.
+
+\textup{(g)} Hence the kernel of a projection of norm $<2$ is $\{0\}$ or isomorphic to $\Hi$, and the kernel of a projection of norm $2$ is $\{0\}$, or isomorphic to $\Hi$, or $1$-injective. If $U\in L(\Hi)$, $U^2=I$ and $\|U\|\le3$, then each of the spaces $\{f:Uf=f\}$, $\{f:Uf=-f\}$ is $\{0\}$, or isomorphic to $\Hi$, or $1$-injective; the last case is possible only if $\|U\|=3$.
+\end{thmC}
+
+In (a) the \ws{} continuity cannot be omitted: consider $f\mapsto\ell(f)1$, where $\ell$ is a multiplicative functional on $\Hi$ with $\ell(z)=1$. In (c), if $X\cong\Hi$, then $\id_{\Hi}=bPa$ for some $a,b$, and for this operator and $\vartheta(z)=z$ we have $\rho=1$. By (d) every complemented subspace of $\Hi$ which contains $z^n$ for all $n$ in a set of positive upper density is isomorphic to~$\Hi$. The number $2$ in (f) and (g) is best possible (Section~\ref{subsec:extwo}).
+
+For \ws{} continuous projections of norm one more is known. For a probability measure $\nu\ll m$ on $\T$ let $E_\nu(\cdot\,|\,\theta)$ be the conditional expectation with respect to $\nu$ and the $\sigma$-algebra which is generated by $\theta$ (and by the null sets). Here $m$ is the normalised Lebesgue measure on~$\T$.
+
+\begin{thmD}
+Let $\theta$ be an inner function with $\theta(0)=0$, let $g\in H^2$, $\|g\|_2=1$, be orthogonal to $\theta H^2$, let $F$ be the inner factor of $g$, and $d\nu=|g|^2dm$. Then
+\begin{equation}\label{eq:thmD}
+Ph=F\cdot E_\nu(\ov Fh\,|\,\theta)\qquad(h\in\Hi)
+\end{equation}
+is a \ws{} continuous projection in $\Hi$ with $\|P\|=1$ and $P\Hi=\{F\cdot(k\circ\theta):k\in\Hi\}$; and $k\mapsto F\cdot(k\circ\theta)$ is an isometry of $\Hi$ onto $P\Hi$. Conversely, every \ws{} continuous projection $P$ in $\Hi$ with $\|P\|=1$ and $\dim P\Hi>1$ is of this form, and $P$ determines $\theta$ and $g$ up to constant factors of modulus~$1$.
+\end{thmD}
+
+So the range of a \ws{} continuous projection of norm one is one-dimensional or \emph{isometric} to $\Hi$. The corresponding theorem for $H^p$, $1\le p<\infty$, $p\ne2$, is due to Fu, Guo and Li \cite{FGL25}. Theorem~D is not used in the proofs of the other theorems.
+
+\subsection{Ideas of the proofs}\label{subsec:ideas}
+\emph{Theorem~B.} Infinitely many pieces $A_K\to\Hi\to Y\to A_{2K}$ are added up with the help of functions $\varphi_i,\psi_i\in\Hi$, $|\varphi_i|+|\psi_i|\le1$, from Bourgain's paper \cite[Lemma~10]{Bo83}. A random choice of finite Blaschke products shows that each piece, although it was multiplied by such functions, still contains a multiple $c\,\iota_k$ of the inclusion of $A_k$ for a much smaller $k$, where $|c|$ is bounded from below.
+
+\emph{Theorem~A.} We write $L^\infty(\T)=C(\Kk)$. By an argument of Kaufman \cite{Ka66} on minimal contractions, $P$ extends to a projection of norm one in $C(\Kk)$ whose range is isometric to a space $C(S)$. This gives probability measures $\nu_s$ on $\Kk$ $(s\in S)$ with pairwise disjoint supports, and it makes $X$ a module over the algebra $\cM\subset C(S)$ which is generated by the functions $\widehat h(s)=\int h\,d\nu_s$, $h\in\Hi$. If certain ideals of $\cM$ are not self-adjoint, an extremal function of Kislyakov and M\"obius maps which magnify the disc near one point of $\T$ show that the $A_k$ factor uniformly through~$X$. If these ideals are self-adjoint, then $X$ is a module over the $C^*$-algebra $\cC$ which is generated by $\cM$. This is easy to see outside of a set of degenerate points of $S$. For the degenerate points we use the main lemma (Proposition~\ref{prop:R}): \emph{if real measures $r_1,\dots,r_d$ on $\Kk$ annihilate $\Hi$, then so does $N(r_1,\dots,r_d)$ for every continuous odd function $N:\R^d\to\C$ which is positively homogeneous of degree~$1$.} The lemma also shows that no three of the measures $\nu_s$ coincide on $\Hi$. So, locally over the spectrum of $\cC$, $X$ is a subspace of $\li_2$, and a partition of unity shows that $X$ is $1$-injective. The main lemma is proved with a plurisubharmonic function on $\C^d\times\D$ which is close to $\Re(wN(\Re z))$ near $\R^d\times\D$.
+
+\emph{Corollary~\ref{cor:infimum}.} Projections of $\Hi$ onto $X$ with norms tending to one give a projection of norm one of the bidual $(\Hi)^{**}$ onto a copy of $X^{**}$. The main lemma, and with it the proof of Theorem~A, carries over from $\Hi$ to the algebra $(\Hi)^{**}$. For the last step we quote a recent theorem of Kania and Lewicki \cite{KL26} (a preprint); for the case which is needed there is also a complete proof in a supplement to our notes, see Remark~\ref{rem:KL}.
+
+\emph{Theorem~C.} An operator $T$ on $\Hi$ is represented by measures $\mu_\zeta$ on $\T$, $Tf(\zeta)=\int f\,d\mu_\zeta$ for $f$ in the disc algebra. If $\mu_\zeta$ has an atom at $\vartheta(\zeta)$ for $\zeta$ in a set of positive measure, then the operators $f\mapsto F\cdot f(z^n)$, where the function $F$ has a peak at such an atom and $n$ is large, show that the $A_k$ factor uniformly through~$T$. If the identity does not factor through $T$, then for every inner function $\theta$, not constant, the measure $\mu_\zeta$ which represents $f\mapsto T(f\circ\theta)$ has no mass at the point $\theta(\zeta)$, and so, by the theorem of F.\ and M.~Riesz, the norm of $\delta_{\theta(\zeta)}+\mu_\zeta$ is $1$ plus the norm of $\mu_\zeta$, if both are taken as functionals on the disc algebra. With Marshall's theorem this gives the Daugavet equation.
+
+\emph{What is due to others.} The proof of Theorem~B rests on a theorem of Wojtaszczyk \cite{Wo79} and on a lemma of Bourgain \cite{Bo83}. The proof of Theorem~A uses an extremal function of Kislyakov \cite{GK} and Kaufman's argument \cite{Ka66}. For weakly compact operators and for some larger classes of operators the Daugavet equation on $\Hi$ was known (Wojtaszczyk \cite{Wo92}, Werner \cite{We97}, Kadets, Shvidkoy and Werner \cite{KSW01}). Theorem~C(e) is the $\Hi$-version of a theorem of Plichko and Popov on $L^1[0,1]$, and we use an idea from the proof which Godefroy, Kalton and Li \cite{GKL00} gave for it. The details are in Section~\ref{sec:comments}.
+
+\subsection{What stays open}\label{subsec:open}
+\emph{The conjecture itself.} It is not known whether a complemented subspace $X$ of $\Hi$ is finite-dimensional or isomorphic to $\li$ if the $A_k$ do not factor uniformly through~$X$. By Theorem~B this is an equivalent form of the conjecture. (For an infinite-dimensional complemented subspace $X$ of $\Hi$ the property $X\cong\li$ is also local, i.e.\ it depends only on the finite-dimensional subspaces: it holds if and only if $X$ is an $\mathcal L_\infty$-space. Indeed, the bidual of an $\mathcal L_\infty$-space is injective \cite{LR69}; and $X$ is complemented in $X^{**}$, because it is complemented in the dual space $\Hi$. So an $\mathcal L_\infty$-space $X$ is injective, and $X\cong\li$ by \eqref{eq:inj}. See also Theorem~6 of the first note which is named in Section~\ref{subsec:further}.)
+
+\emph{Projections of norm greater than one.} The proof of Theorem~A is isometric. If $\|P\|>1$, even if $\|P\|$ is close to $1$, we have no substitute for the formulas \eqref{eq:module}, i.e.\ for the fact that $X$ is a module over an algebra of functions, and in general we cannot prove the dichotomy for the range of~$P$. Corollary~\ref{cor:infimum} needs projections onto the same space $X$ with norms arbitrarily close to one; it does not give a number $\delta>0$ such that the dichotomy holds for all projections with $\|P\|\le1+\delta$. Projections with $\|I-P\|<1+\|P\|$ are covered by Theorem~C(f).
+
+\emph{Weak$^*$ continuous projections.} The conjecture is open also for \ws{} continuous projections of arbitrary norm.
+
+\emph{Several variables.} Theorem~A is false for $\Hi$ of the bidisc (Remark~\ref{rem:bidisc}).
+
+\subsection{Organisation}\label{subsec:org}
+Section~\ref{sec:tools} contains the notation and the tools. Theorem~B is proved in Section~\ref{sec:criterion}. Section~\ref{sec:measures} contains the main lemma. In Section~\ref{sec:normone} we prove Theorem~A, except for the statement on the kernel, and the two corollaries. Theorem~C and the statement on the kernel in Theorem~A are proved in Section~\ref{sec:atoms}, examples are given in Section~\ref{sec:examples}, and Theorem~D is proved in Section~\ref{sec:thmD}. Section~\ref{sec:comments} contains comments on the literature, and it names the results of our notes which are not in this paper.
+\section{Notation and tools}\label{sec:tools}
+
+\subsection{Notation}\label{subsec:notation}
+$\D$ is the open unit disc, $\T$ the unit circle, and $m$ the normalised Lebesgue measure on~$\T$. All Banach spaces are complex unless the contrary is said. $L(E,Y)$ is the space of the bounded linear operators from $E$ to $Y$, and $L(E)=L(E,E)$; $\id_E$ is the identity of $E$; $E\cong Y$ means that $E$ and $Y$ are linearly isomorphic. An operator $R\in L(G)$ \emph{factors through} $T\in L(E,Y)$ if $R=\beta T\alpha$ with $\alpha\in L(G,E)$ and $\beta\in L(Y,G)$. A closed subspace of a Banach space $E$ is \emph{complemented} if it is the range of a bounded linear projection in~$E$. For $E=\Hi$ we do not assume that the projection is \ws{} continuous.
+
+Functions in the Hardy spaces are identified with their boundary functions; so $\Hi\subset L^\infty(\T)$, with the sup norm $\|\cdot\|$. $\AD$ is the disc algebra, and $\Ho=\{f\in H^1:f(0)=0\}$. The space $\Hi$ is the dual of $L^1(\T)/\Ho$ by $\langle f,[\varphi]\rangle=\int f\varphi\,dm$, and in $\Hi$ the word ``\ws{}'' refers to this duality. For $f,g\in L^2(\T)$ let $(f,g)=\int f\ov g\,dm$; $\|\cdot\|_p$ is the norm of $L^p(\T)$. A bounded sequence in $\Hi$ converges \ws{} if and only if it converges at every point of~$\D$.
+
+For a compact Hausdorff space $Q$ let $M(Q)=C(Q)^*$ be the space of the (complex, regular Borel) measures on $Q$. For $\mu\in M(Q)$ and a set $E$ of functions, $\mu\perp E$ means that $\int f\,d\mu=0$ for all $f\in E$. For a Borel map $\phi$ we write $\phi(\mu)$ for the image of the measure $\mu$ under $\phi$, and $h\mu$ for the measure with the density $h$ with respect to~$\mu$. We write $M_hf=hf$ and $C_\phi f=f\circ\phi$.
+
+\smallskip
+\emph{Polynomials.} For $k\ge1$ let
+\[
+A_k=\spn\{1,z,\dots,z^k\},\qquad Z_k=\spn\{z,\dots,z^k\}\qquad(\text{with the sup norm}),
+\]
+and let $\iota_k:A_k\to\Hi$ be the inclusion; we also write $\iota_k$ for its restriction to $Z_k$. The coefficients of a polynomial $f\in A_k$ are bounded by $\|f\|$.
+
+\smallskip
+\emph{Kernels.} $\cF_k$ is the $k$-th Fej\'er operator, $\cF_kf=\sum_{|l|\le k}\bigl(1-\frac{|l|}{k+1}\bigr)\widehat f(l)z^l$. It is a contraction in $L^\infty(\T)$ and in $L^2(\T)$, preserves positivity, commutes with rotations, is \ws{} continuous in $\Hi$, and maps $\Hi$ into $A_k$ and $z\Hi$ into $Z_k$. For $k\to\infty$ we have $\cF_kf\to f$ \ws{} if $f\in\Hi$, and uniformly if $f\in C(\T)$. Let
+\[
+V_k(x)=\sum_{|l|\le2k}v_lx^l,\qquad v_l=1\ (|l|\le k),\quad v_l=2-\tfrac{|l|}k\ (k\le|l|\le2k),
+\]
+be the de la Vall\'ee-Poussin kernel (the numbers $v_l=v_{k,l}$ depend on $k$). Then $0\le v_l=v_{-l}\le1$, $\|V_k\|_1\le3$ and $|V_k|\le4k+1$. Let $\cV_k$ be the convolution with $V_k$; it is an operator of norm $\le3$, it is \ws{} continuous, maps $\Hi$ into $A_{2k}$, and is the identity on~$A_k$.
+
+\smallskip
+\emph{Conformal maps.} For $w\in\D$ let $P_w(\zeta)=(1-|w|^2)/|1-\ov w\zeta|^2$ be the Poisson kernel and $h_w(\zeta)=(\zeta-w)/(1-\ov w\zeta)$. If $\theta$ is an inner function which is not constant, then $\theta(m)=P_{\theta(0)}m$. In particular $\theta(m)=m$ if $\theta(0)=0$. Similarly $h_w(P_wm)=m$.
+
+\smallskip
+\emph{Letters.} $P$ is a projection, $X$ its range, and $T$ an operator. The other letters are explained where they appear; $C$ denotes a constant, which may change from line to line if nothing else is said.
+
+\subsection{Four tools}\label{subsec:four}
+The following facts are used throughout.
+
+\smallskip
+\textbf{(W)} (Wojtaszczyk \cite[Corollary~1.6, p.~152, and Theorem~1.7, p.~153]{Wo79}.) \emph{$\Hi$ is isomorphic to the $\li$-sum $\li(\Hi)$ of countably many copies of $\Hi$.} In particular there is a constant $C_W$ such that for every $M\in\N$ there are operators $U:\li_M(\Hi)\to\Hi$ and $W:\Hi\to\li_M(\Hi)$ with $WU=\id$, $\|U\|\le1$ and $\|W\|\le C_W$.
+
+\smallskip
+\textbf{(P)} (Pe\l czy\'nski's decomposition method \cite{Pe60}.) \emph{If $X$ is a complemented subspace of $\Hi$ and $\id_{\Hi}$ factors through $\id_X$, then $X\cong\Hi$.} Indeed, let $\id_{\Hi}=\beta\alpha$ with $\alpha:\Hi\to X$ and $\beta:X\to\Hi$. Then $\alpha\beta$ is a projection of $X$ onto $\alpha(\Hi)\cong\Hi$; so $X\cong\Hi\oplus X_1$ for some $X_1$. Also $\Hi\cong X\oplus Y$ for some $Y$. By (W), $X\cong\Hi\oplus\Hi\oplus X_1\cong\Hi\oplus X$, and
+\[
+\Hi\cong\li(\Hi)\cong\li(X)\oplus\li(Y)\cong X\oplus\li(X)\oplus\li(Y)\cong X\oplus\Hi .
+\]
+
+\smallskip
+\textbf{(LR)} (Local reflexivity.) \emph{If $G:\Hi\to F$ is a bounded operator, $\dim F<\infty$, $E_0\subset\Hi$ is finite-dimensional and $\delta>0$, then there is a \ws{} continuous operator $G':\Hi\to F$ with $G'=G$ on $E_0$ and $\|G'\|\le(1+\delta)\|G\|$.} Indeed, let $E=L^1(\T)/\Ho$, so $E^*=\Hi$. The principle of local reflexivity \cite{LR69,JRZ71}, applied to the finite-dimensional subspace $G^*(F^*)$ of $E^{**}$ and to $E_0\subset E^*$, gives an operator $u:G^*(F^*)\to E$ with $\|u\|\le1+\delta$ and $\langle ux,e\rangle=\langle x,e\rangle$ for $e\in E_0$. Take $G'=(uG^*)^*$.
+
+\smallskip
+\textbf{(B)} (Bourgain \cite[Lemma~10, p.~210, with p.~213 for the constant]{Bo83}.) \emph{There is a numerical constant $\gamma\in(0,1)$, and for each $\rho>0$ there is $n(\rho)\in\N$, with the following property. If $n\ge n(\rho)$ and if $f_1,\dots,f_n\ge0$ are integrable functions on $\T$ with pairwise disjoint supports, then there are $\varphi_i,\psi_i\in\Hi$ $(1\le i\le n)$ with
+\begin{equation}\label{eq:B}
+|\varphi_i|+|\psi_i|\le1,\qquad\sum_{i=1}^n|1-\psi_i|\le\rho n\quad\text{a.e. on }\T,\qquad\sum_{i=1}^n\int f_i\,|\gamma-\varphi_i|\,dm\le\rho\sum_{i=1}^n\int f_i\,dm .
+\end{equation}}
+(Some of the $f_i$ may vanish identically. This case follows from the case of functions $\ne0$: replace $\rho$ by $\rho/3$ and $f_i$ by $f_i\one_{\T\setminus B}+\delta\one_{B_i}$, where the sets $B_i$ are pairwise disjoint and of small positive measure, $B=\bigcup_iB_i$, and $\delta>0$ is small.)
+
+\subsection{Uniform factorisation}\label{subsec:uniform}
+Let $E,Y$ be Banach spaces and $T\in L(E,Y)$. We say that \emph{the $A_k$ factor uniformly through $T$} if there is a number $C$ such that for all $k\ge1$ and $\eps>0$ there are operators
+\begin{equation}\label{eq:factor}
+a:A_k\to E,\qquad b:Y\to\Hi,\qquad\|a\|\,\|b\|\le C,\qquad\|bTa-\iota_k\|\le\eps .
+\end{equation}
+They \emph{factor uniformly through a Banach space $X$} if they factor uniformly through $\id_X$. We use the following simple facts.
+
+(U1) \emph{It is enough to have \eqref{eq:factor} for infinitely many $k$}, because for $k\le k'$ we can restrict $a$ from $A_{k'}$ to~$A_k$.
+
+(U2) \emph{It is enough that $\|bTa-c\,\iota_k\|\le\eps$ with a number $c=c(k,\eps)$ and $|c|\ge c_0$, where $c_0>0$ does not depend on $k$ and $\eps$} (replace $b$ by $c^{-1}b$).
+
+(U3) \emph{It is enough to have \eqref{eq:factor} or (U2) with $Z_k$ in the place of $A_k$.} Indeed, $f\mapsto zf$ is an isometry of $A_{k-1}$ onto $Z_k$, and $g\mapsto(g-g(0))/z$ is an operator of norm $\le2$ in $\Hi$. If $\|bTa-c\,\iota_k\|\le\eps$ on $Z_k$, let $a'(f)=a(zf)$ and $b'(y)=(b(y)-b(y)(0))/z$. For $f\in A_{k-1}$ and $g=(bTa-c\,\iota_k)(zf)$ we have $b'Ta'(f)-cf=(g-g(0))/z$, and so $\|b'Ta'-c\,\iota_{k-1}\|\le2\eps$.
+
+(U4) \emph{If $T=\beta T_1\alpha$ with bounded operators $\alpha,\beta,T_1$, and if the $A_k$ factor uniformly through $T$, then they factor uniformly through $T_1$} (replace $a,b$ by $\alpha a,b\beta$). In particular, if $P$ is a projection of $\Hi$ onto $X$, then uniform factorisation through $X$, through $P:\Hi\to X$ and through $P\in L(\Hi)$ are the same, because $\id_X=P|_X$ and $P=\id_XP$.
+
+(U5) In \eqref{eq:factor} we may assume that $b$ has values in $A_{2k}$ (replace $b$, $C$ and $\eps$ by $\cV_kb$, $3C$ and $3\eps$; note that $\cV_k\iota_k=\iota_k$).
+\section{The local criterion: proof of Theorem~B}\label{sec:criterion}
+
+If $\id_{\Hi}=\beta T\alpha$, then $a=\alpha\iota_k$ and $b=\beta$ satisfy \eqref{eq:factor} with $\eps=0$; so ``only if'' is clear. The statement on complemented subspaces follows from the first one. Indeed, let $X$ be the range of the projection $P$. If the $A_k$ factor uniformly through $X$, then by (U4) they factor uniformly through $P:\Hi\to X$; so $\id_{\Hi}$ factors through $P$, hence through $\id_X$, and $X\cong\Hi$ by (P). Conversely, if $X\cong\Hi$, then $\id_{\Hi}$ factors through $\id_X$, and hence so do the $\iota_k$.
+
+For ``if'' we need three lemmas. The number $\gamma$ is the constant in (B), and $\EE$ denotes averages and expectations.
+
+\begin{lemma}\label{lem:square}
+Let $E\subset C(\T)$ be a linear subspace, $S:E\to\Hi$ an operator with $\|S\|\le C$, and $x_1,\dots,x_n\in E$. Then
+\[
+\sum_{i=1}^n\|Sx_i\|_2^2\le C^2\sup_{\zeta\in\T}\sum_{i=1}^n|x_i(\zeta)|^2 .
+\]
+\end{lemma}
+
+\begin{proof}
+For $(c_i)$ in the unit ball of $\ell^2_n$ we have
+\[
+\Bigl|\sum_ic_iSx_i\Bigr|\le C\sup_{\zeta\in\T}\Bigl|\sum_ic_ix_i(\zeta)\Bigr|\le C\sup_{\zeta\in\T}\Bigl(\sum_i|x_i(\zeta)|^2\Bigr)^{1/2}\qquad\text{a.e.\ on }\T .
+\]
+Take the supremum over a countable dense set of $(c_i)$, square, and integrate.
+\end{proof}
+
+The functional $c$ in the next lemma measures the part of an operator which sits on the diagonal: if $S$ is defined on $C(\T)$ by $Sf(\zeta)=\int f\,d\mu_\zeta$ with measures $\mu_\zeta$ on $\T$, then for this $S$ the number $c(S)$ is close to $\int\mu_\zeta(\{\zeta\})\,dm(\zeta)$ if in the proof $L$ is large and $\delta$ is small enough. (This remark is not used.)
+
+\begin{lemma}\label{lem:random}
+Let $k,n_0\ge1$ be integers, $C\ge1$ and $\kap,\eps\in(0,1)$. There are an integer $K\ge k$ and a functional $c$ on $L(A_K,\Hi)$ of the form
+\begin{equation}\label{eq:cform}
+c(S)=\sum_pw_p\int S(e_p)\,e_p'\,dm
+\end{equation}
+\textup(a finite sum with $w_p>0$, $\sum_pw_p=1$, $e_p\in A_K$, $e_p'\in C(\T)$, $\|e_p\|\le1$, $\|e_p'\|\le1$\textup) with $|c(\iota_K)-1|\le\eps$ and the following property. If $S:A_K\to\Hi$ is an operator with $\|S\|\le C$ and $|c(S)|\ge\kap$, and if $\cG\subset\Hi$ has at most $n_0$ elements, all of norm $\le C$, then there are operators $a:Z_k\to A_K$, $b:\Hi\to Z_{2k}$ and a number $c'$ with
+\[
+\|a\|\le1,\quad\|b\|\le4,\quad|c'|\ge\kap/2,\quad\|bSa-c'\iota_k\|\le\eps\ \text{ on }Z_k,\quad\|bg\|\le\eps\ \text{ for }g\in\cG .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{\textup(a\textup) Construction of $c$.} Let $L$ be a large integer and $\delta\in(0,1)$ a small number. Let $I_1,\dots,I_L$ be a partition of $\T$ into half-open arcs of measure $1/L$. Choose $d$ such that the functions $g_s:=\cF_d\one_{I_s}$ satisfy $\sum_s\|g_s-\one_{I_s}\|_2\le\delta$. They are trigonometric polynomials of degree $\le d$ with $g_s\ge0$ and $\sum_sg_s=1$.
+
+Choose a finite set $\Phi$ of integers $>d$ such that
+\begin{equation}\label{eq:folner}
+\bigl|\EE_{n\in\Phi}h(jn)-\EE_{n\in\Phi}h(n)\bigr|\le\delta\|h\|_\infty\qquad(h\in\li(\N),\ 1\le j\le2k).
+\end{equation}
+For example, let $\Phi=(d+1)\cdot\{\prod_pp^{b_p}:0\le b_p<B\}$, where $p$ runs through the primes $\le2k$, and $B$ is large: for $j=\prod_pp^{\beta_p}\le2k$ the left side of \eqref{eq:folner} is at most $\|h\|_\infty|j\Phi\,\triangle\,\Phi|/|\Phi|\le2\|h\|_\infty\sum_p\beta_p/B$.
+
+Let $Q>4k$ be an integer. Let $\alpha_1,\dots,\alpha_L$ be random $Q$-th roots of unity and $n_1,\dots,n_L$ random elements of $\Phi$, all uniformly distributed and independent; $\omega=((\alpha_s),(n_s))$. For $1\le j\le2k$ put
+\[
+v=\sum_s\alpha_s\one_{I_s}z^{n_s},\qquad v^j=\sum_s\alpha_s^j\one_{I_s}z^{jn_s},\qquad X^{(j)}=\sum_s\alpha_s^jg_sz^{jn_s}.
+\]
+Then $|v|=1$ on $\T$, and $v^j$ is the $j$-th power of $v$. As $n_s>d$, $X^{(j)}$ is an analytic polynomial which vanishes at $0$; its degree is at most $D:=2k\max\Phi+d$. Moreover $|X^{(j)}|\le\sum_sg_s=1$ on $\T$ and $\|X^{(j)}-v^j\|_2\le\delta$.
+
+By Carath\'eodory's theorem the finite Blaschke products are dense in the unit ball of $\Hi$ for the locally uniform convergence in $\D$. We apply this to $X^{(1)}/z$ and get finite Blaschke products $\theta$ with $\theta(0)=0$ which converge to $X^{(1)}$ locally uniformly, hence weakly in $H^2$. For them $\|\theta-X^{(1)}\|_2^2=1-2\Re(\theta,X^{(1)})+\|X^{(1)}\|_2^2\to1-\|X^{(1)}\|_2^2\le2\delta$, because $\|X^{(1)}\|_2\ge1-\delta$. So for each $\omega$ we can fix a finite Blaschke product $\theta=\theta_\omega$ with $\theta(0)=0$ and $\|\theta-v\|_2\le3\sqrt\delta$. Since $|\theta|=|v|=1$ on $\T$,
+\begin{equation}\label{eq:thetav}
+\|\theta^l-v^l\|_2\le6k\sqrt\delta\qquad(1\le l\le2k).
+\end{equation}
+
+There are only finitely many $\omega$, and the functions $\theta_\omega^j$ are continuous on $\T$. So there is $K\ge\max(D,k)$ with $\|\cF_K\theta_\omega^j-\theta_\omega^j\|\le\delta$ for all $\omega$ and $1\le j\le2k$. Fix an integer $q>K$ and let $\beta$ be a random $q$-th root of unity, uniformly distributed and independent of $\omega$. For a function $f$ on $\T$ let $f_\beta(\zeta)=f(\beta\zeta)$. We define
+\[
+c(S)=\EE_{\omega,\beta}\int S(\cF_K\theta_\beta)\,\ov{\theta_\beta}\,dm .
+\]
+This has the form \eqref{eq:cform}, and $|c(\iota_K)-1|=|\EE\,(\cF_K\theta_\beta-\theta_\beta,\theta_\beta)|\le\delta$; we take $\delta\le\eps$.
+
+\emph{\textup(b\textup) Two estimates.} Let $S:A_K\to\Hi$, $\|S\|\le C$. We show that there are numbers $c_\beta$ with $|c_\beta|\le C$ such that
+\begin{align}
+\EE_{\omega,\beta}\bigl|(S\cF_K\theta_\beta^j,\theta_\beta^l)-\delta_{jl}c_\beta\bigr|&\le\eps_1&&(1\le j,l\le2k),\label{eq:est1}\\
+\EE_{\omega,\beta}\bigl|(g,\theta_\beta^l)\bigr|&\le\eps_1\|g\|&&(g\in\Hi,\ 1\le l\le2k),\label{eq:est2}
+\end{align}
+where $\eps_1$ depends only on $k,C,L,\delta$, and $\eps_1\to0$ if $L\to\infty$ and $\delta\to0$. (Here $\delta_{jl}$ is Kronecker's symbol.)
+
+\emph{Replacement of $\theta$ by $v$.} Let $Y^{(j)}=\cF_K\theta^j-X^{(j)}\in A_K$. Then $\|Y^{(j)}\|_2\le\delta+6k\sqrt\delta+\delta=:\delta_1$. As $|Y^{(j)}|^2$ is a trigonometric polynomial of degree $\le K<q$, we have $\EE_\beta|Y^{(j)}_\beta(\zeta)|^2=\|Y^{(j)}\|_2^2$ for every $\zeta\in\T$. Lemma~\ref{lem:square}, applied to the functions $q^{-1/2}Y_\beta^{(j)}$ $(\beta^q=1)$, gives $\EE_\beta\|SY_\beta^{(j)}\|_2^2\le C^2\delta_1^2$. As $\cF_K$ commutes with rotations, $\cF_K\theta_\beta^j=X_\beta^{(j)}+Y_\beta^{(j)}$. So by \eqref{eq:thetav}
+\begin{equation}\label{eq:replace}
+\EE_{\omega,\beta}\bigl|(S\cF_K\theta_\beta^j,\theta_\beta^l)-(SX_\beta^{(j)},v_\beta^l)\bigr|\le C\delta_1+6kC\sqrt\delta .
+\end{equation}
+
+\emph{The main term.} Fix $\beta$, and let $x_{s,n}=(g_sz^n)_\beta$ and $y_{s,n}=(\one_{I_s}z^n)_\beta$. For $n\in j\Phi$, $1\le j\le2k$, we have $x_{s,n}\in A_K$. Then
+\[
+(SX_\beta^{(j)},v_\beta^l)=\sum_{s,s'}\alpha_s^j\ov{\alpha_{s'}^l}\,b_{ss'},\qquad b_{ss'}=(Sx_{s,jn_s},y_{s',ln_{s'}}).
+\]
+For fixed $(n_s)$ the functions $y_{s',ln_{s'}}$, $1\le s'\le L$, are orthogonal in $L^2(\T)$ and have the norm $L^{-1/2}$. By Bessel's inequality and by Lemma~\ref{lem:square}, since $\sum_sg_s^2\le1$,
+\begin{equation}\label{eq:bess}
+\sum_{s,s'}|b_{ss'}|^2\le\frac1L\sum_s\|Sx_{s,jn_s}\|_2^2\le\frac{C^2}L .
+\end{equation}
+The monomials $\alpha_s^j\ov{\alpha_{s'}^l}$ (all pairs $(s,s')$ if $j\ne l$; the pairs with $s\ne s'$ if $j=l$) are nontrivial and pairwise different characters of the group of all $(\alpha_s)$. Indeed, $j$, $l$ and, if $j\ne l$, also $j-l$ are not divisible by $Q$. So a pair with $s=s'$ gives a character which depends on one variable only, and a pair with $s\ne s'$ gives a character which depends on two variables; and two different pairs $(s,s')$, $(t,t')$ with $s\ne s'$ and $t\ne t'$ could give the same character only if $s=t'$, $s'=t$ and $j+l\equiv0$ mod $Q$, which is impossible because $2\le j+l\le4k<Q$. So by \eqref{eq:bess} the sum of these terms has, for fixed $(n_s)$ and $\beta$, a second moment $\le C^2/L$.
+
+If $j=l$, there remains $\sum_sd_s(jn_s)$ with $d_s(n)=(Sx_{s,n},y_{s,n})$, $n\in\Phi':=\bigcup_{j\le2k}j\Phi$. For each $s$ let $n(s)$ be a point of $\Phi'$ at which $|d_s|$ attains its maximum $d_s^*$. Then $d_s^*\le L^{-1/2}\|Sx_{s,n(s)}\|_2$, and by Lemma~\ref{lem:square}, applied to the functions $x_{s,n(s)}$,
+\[
+\sum_s(d_s^*)^2\le\frac{C^2}L,\qquad\sum_sd_s^*\le\Bigl(\sum_s\|Sx_{s,n(s)}\|_2^2\Bigr)^{1/2}\le C .
+\]
+As the $n_s$ are independent, the variance of $\sum_sd_s(jn_s)$ is at most $C^2/L$. By \eqref{eq:folner} its mean value differs from
+\[
+c_\beta:=\sum_s\EE_{n\in\Phi}\,d_s(n)
+\]
+by at most $\delta\sum_sd_s^*\le\delta C$. The number $c_\beta$ does not depend on $j$, and $|c_\beta|\le C$. Together with \eqref{eq:replace} we get \eqref{eq:est1} with $\eps_1=C(\delta_1+6k\sqrt\delta+2L^{-1/2}+\delta)$.
+
+For \eqref{eq:est2} we replace $\theta_\beta^l$ by $v_\beta^l$; by \eqref{eq:thetav} the error is at most $6k\sqrt\delta\,\|g\|$. For fixed $(n_s)$ and $\beta$ the second moment of $(g,v_\beta^l)=\sum_s\ov{\alpha_s^l}\,(g,y_{s,ln_s})$ is $\sum_s|(g,y_{s,ln_s})|^2\le\|g\|^2/L$, because $1\le l<Q$. This proves \eqref{eq:est2}.
+
+\emph{\textup(c\textup) Conclusion.} Let $\|S\|\le C$ and $|c(S)|\ge\kap$. By \eqref{eq:est1} with $j=l=1$ we have $\EE_\beta|c_\beta|\ge\kap-\eps_1$. Since $|c_\beta|\le C$, the probability that $|c_\beta|\ge\kap/2$ is at least $(\kap/2-\eps_1)/C$. By Markov's inequality the probability that $|(S\cF_K\theta_\beta^j,\theta_\beta^l)-\delta_{jl}c_\beta|>\eps/(4k^2)$ for some $j,l\le2k$, or that $|(g,\theta_\beta^l)|>\eps/(2k)$ for some $l\le2k$ and $g\in\cG$, is at most
+\[
+4k^2\cdot\frac{4k^2\eps_1}\eps+2kn_0\cdot\frac{2kC\eps_1}\eps .
+\]
+We choose $\eps_1$ so small (in terms of $k,C,\kap,\eps,n_0$) that this is smaller than $(\kap/2-\eps_1)/C$. This fixes $L$ and $\delta$, and then $d$, $\Phi$, $Q$, the functions $\theta_\omega$, $K$ and $q$, in this order; nothing depends on $S$ and $\cG$. So there is a pair $(\omega,\beta)$ for which $|c_\beta|\ge\kap/2$ and none of the exceptional events occurs. With $\theta:=\theta_{\omega,\beta}=(\theta_\omega)_\beta$ and $c':=c_\beta$ let
+\[
+a(f)=\cF_K(f\circ\theta)\quad(f\in Z_k),\qquad b(g)=\sum_{l=1}^{2k}v_l\,(g,\theta^l)\,z^l\quad(g\in\Hi).
+\]
+Here $v_l=v_{k,l}$ are the coefficients of the kernel $V_k$; they have nothing to do with the function $v$ of part~(a). Clearly $\|a\|\le1$. For $l\ge1$ we have $\int g\theta^l\,dm=g(0)\theta(0)^l=0$. So for $x\in\T$
+\[
+b(g)(x)+g(0)=\sum_{|l|\le2k}v_lx^l\int g\,\ov\theta^{\,l}\,dm=\int g\,V_k(x\ov\theta)\,dm,
+\]
+where $\ov\theta^{\,l}=\theta^{|l|}$ for $l<0$. As $\theta(m)=m$, the modulus of this is at most $\|g\|\,\|V_k\|_1\le3\|g\|$; so $\|b\|\le4$. For $1\le j\le k$ we have $v_j=1$, and therefore $\|bSa(z^j)-c'z^j\|\le2k\cdot\eps/(4k^2)$. The coefficients of $f\in Z_k$ are bounded by $\|f\|$; so $\|bSa-c'\iota_k\|\le\eps$ on $Z_k$. Finally $\|bg\|\le2k\cdot\eps/(2k)=\eps$ for $g\in\cG$.
+\end{proof}
+
+\begin{lemma}\label{lem:select}
+Let $C\ge1$ and $\eta\in(0,1)$. There is a number $M_0=M_0(C,\eta)$ with the following property. Let $M\ge M_0$ and $K\ge1$ be integers, let $c$ be a functional of the form \eqref{eq:cform}, and let $W_0\subset\Hi$ be a finite-dimensional subspace. Let $J:\li_M(A_K)\to\Hi$, $J((f_i))=\sum_iJ_if_i$, and $R=(R_i):\Hi\to\li_M(W_0)$ be operators of norm $\le C$, and let
+\[
+\tau_i(h)=c\bigl(f\mapsto R_i(h\cdot J_if)\bigr)=\sum_pw_p\int R_i(h\cdot J_ie_p)\,e_p'\,dm\qquad(h\in\Hi).
+\]
+Then there are a non-empty set $\sigma\subset\{1,\dots,M\}$ and functions $\varphi_i,\psi_i\in\Hi$ $(i\in\sigma)$ with
+\begin{equation}\label{eq:select}
+|\varphi_i|+|\psi_i|\le1,\qquad\sum_{i\in\sigma}|1-\psi_i|\le\eta|\sigma|\ \text{ a.e.\ on }\T,\qquad|\tau_i(\varphi_i)-\gamma\tau_i(1)|\le\eta\quad(i\in\sigma).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Case 1: $R$ is \ws{} continuous.} In this case we prove \eqref{eq:select} with $\eta/2$ in the place of $\eta$ and for operators $J,R$ of norm $\le2C$. To simplify the notation let first $\|J\|,\|R\|\le C$. The functional $h\mapsto\int R_i(h)e_p'\,dm$ is \ws{} continuous and has norm $\le C$. So it has the form $h\mapsto\int h\rho_{i,p}\,dm$ with $\rho_{i,p}\in L^1(\T)$, $\|\rho_{i,p}\|_1\le C+1$. Let
+\[
+u_i=\max_p|J_ie_p|,\qquad G_i=\sum_pw_p|J_ie_p|\,|\rho_{i,p}|\le u_i\sum_pw_p|\rho_{i,p}| .
+\]
+Then $\|G_i\|_1\le C(C+1)$ and
+\begin{equation}\label{eq:tauG}
+|\tau_i(\varphi)-\gamma\tau_i(1)|\le\int|\varphi-\gamma|\,G_i\,dm\qquad(\varphi\in\Hi).
+\end{equation}
+Moreover $\sum_iu_i\le C$ a.e. Indeed, for every choice of indices $p(i)$ and of unimodular numbers $\lambda_i$ we have $|\sum_i\lambda_iJ_ie_{p(i)}|=|J((\lambda_ie_{p(i)})_i)|\le C$ a.e.; use this for the finitely many choices of $(p(i))$ and for a countable dense set of $(\lambda_i)$.
+
+Let $\epsilon\in(0,1)$ and $E_i=\{u_i\ge\epsilon\}$. Then $\sum_i\one_{E_i}\le C/\epsilon$ and $\int_{\T\setminus E_i}G_i\,dm\le\epsilon(C+1)$. Choose a random set $\sigma_0\subset\{1,\dots,M\}$ which contains each $i$ with probability $\pi_0=\epsilon^2/C$, independently of the others. For $i\in\sigma_0$ let $E_i'=E_i\setminus\bigcup_{j\in\sigma_0,\,j\ne i}E_j$; these sets are pairwise disjoint. A point of $E_i$ lies in some $E_j$, $j\in\sigma_0\setminus\{i\}$, with probability at most $\pi_0C/\epsilon=\epsilon$, and this event is independent of the event $i\in\sigma_0$. So
+\[
+\EE\sum_{i\in\sigma_0}\int_{E_i\setminus E_i'}G_i\,dm\le\pi_0M\epsilon C(C+1),\qquad\EE|\sigma_0|=\pi_0M,\qquad\Var|\sigma_0|\le\pi_0M .
+\]
+Let $\pi_0M>16$. By Chebyshev's inequality $|\sigma_0|<\pi_0M/2$ has probability $\le4/(\pi_0M)<1/4$, and by Markov's inequality the first sum exceeds $4\pi_0M\epsilon C(C+1)$ with probability $\le1/4$. So there is a set $\sigma_0$ with $|\sigma_0|\ge\pi_0M/2$ and
+\[
+\sum_{i\in\sigma_0}\int_{E_i\setminus E_i'}G_i\,dm\le8\epsilon C(C+1)|\sigma_0| .
+\]
+Let $\rho\in(0,1)$ and let also $\pi_0M/2\ge n(\rho)$. We apply (B) to the functions $f_i=G_i\one_{E_i'}$, $i\in\sigma_0$, and get $\varphi_i,\psi_i$ with $|\varphi_i|+|\psi_i|\le1$, $\sum_{i\in\sigma_0}|1-\psi_i|\le\rho|\sigma_0|$ and $\sum_{i\in\sigma_0}\int_{E_i'}|\gamma-\varphi_i|G_i\,dm\le\rho C(C+1)|\sigma_0|$. As $|\varphi_i-\gamma|\le2$, \eqref{eq:tauG} gives
+\[
+\sum_{i\in\sigma_0}|\tau_i(\varphi_i)-\gamma\tau_i(1)|\le\Delta|\sigma_0|,\qquad\Delta=2\epsilon(C+1)+16\epsilon C(C+1)+\rho C(C+1).
+\]
+The set $\sigma$ of those $i\in\sigma_0$ for which $|\tau_i(\varphi_i)-\gamma\tau_i(1)|\le2\Delta$ has at least $|\sigma_0|/2$ elements; so $\sum_{i\in\sigma}|1-\psi_i|\le2\rho|\sigma|$. We choose $\epsilon$ and $\rho$, depending on $C$ and $\eta$ only, with $2\Delta\le\eta/2$ and $2\rho\le\eta/2$. The conditions $\pi_0M>16$ and $\pi_0M/2\ge n(\rho)$ hold for all $M\ge M_0$, where $M_0$ depends only on $C$ and $\eta$. Now we do this with $2C$ in the place of $C$, and let $M_0(C,\eta)$ be the number $M_0$ obtained in this way.
+
+\emph{Case 2: general $R$.} Let $M\ge M_0(C,\eta)$ and $F=\li_M(W_0)$. For $\emptyset\ne\sigma\subset\{1,\dots,M\}$ let $\cB_\sigma$ be the set of all families $(\varphi_i,\psi_i)_{i\in\sigma}$ in $\Hi$ with $|\varphi_i|+|\psi_i|\le1$ and $\sum_{i\in\sigma}|1-\psi_i|\le(\eta/2)|\sigma|$ a.e. This set is convex and \ws{} compact, because the conditions say that $|\varphi_i+\epsilon\psi_i|\le1$ and $|\sum_i\epsilon_i(1-\psi_i)|\le(\eta/2)|\sigma|$ a.e.\ for all unimodular numbers $\epsilon,\epsilon_i$; and it is not empty.
+
+Suppose that the assertion of the lemma is false for the given operators $J$, $R$ and the given functional $c$. Then for every $\sigma$ the convex set $\{(\tau_i(\varphi_i)-\gamma\tau_i(1))_{i\in\sigma}:(\varphi,\psi)\in\cB_\sigma\}$ in $\li_\sigma$ does not meet the ball $\{\|x\|\le\eta\}$. By the separation theorem there are numbers $y_i^\sigma$, $\sum_{i\in\sigma}|y_i^\sigma|=1$, with
+\begin{equation}\label{eq:sep}
+\Re\sum_{i\in\sigma}y_i^\sigma\bigl(\tau_i(\varphi_i)-\gamma\tau_i(1)\bigr)\ge\eta\qquad\text{for all }(\varphi,\psi)\in\cB_\sigma .
+\end{equation}
+For $R'\in L(\Hi,F)$ let $\tau_i'$ be the functionals which belong to $R'$, and put
+\[
+t_{\sigma,\varphi}(R')=\sum_{i\in\sigma}y_i^\sigma\bigl(\tau_i'(\varphi_i)-\gamma\tau_i'(1)\bigr)=\sum_{i\in\sigma}\sum_py_i^\sigma w_p\int R_i'\bigl((\varphi_i-\gamma)J_ie_p\bigr)e_p'\,dm .
+\]
+Let $\cL_*$ be the space of the \ws{} continuous operators from $\Hi$ to $F$. We regard the $t_{\sigma,\varphi}$ as linear functionals on $\cL_*$, with the topology of the pointwise convergence on $\cL_*$. For $R'\in\cL_*$ the map $\varphi\mapsto t_{\sigma,\varphi}(R')$ is affine and \ws{} continuous. So $\cT_\sigma=\{t_{\sigma,\varphi}:(\varphi,\psi)\in\cB_\sigma\}$ is convex and compact, and so is the convex hull $\cT$ of the finite union $\bigcup_\sigma\cT_\sigma$.
+
+Let $\cR$ be the set of all $R'\in\cL_*$ with $\|R'\|\le2C$. By Case 1, for each $R'\in\cR$ there are $\sigma$ and $(\varphi,\psi)\in\cB_\sigma$ with $|\tau'_i(\varphi_i)-\gamma\tau'_i(1)|\le\eta/2$ for $i\in\sigma$; so $\min_{t\in\cT}\Re t(R')\le\eta/2$. The function $(t,R')\mapsto\Re t(R')$ is linear in each variable, and continuous in $t\in\cT$. By the minimax theorem \cite{Fa53} there is $t_0\in\cT$ with $\Re t_0(R')\le\eta/2$ for all $R'\in\cR$. Write $t_0$ as a convex combination of functionals $t_{\sigma,\varphi}$. The same formula defines $t_0$ on all of $L(\Hi,F)$, and $t_0(R')$ depends only on the values of $R'$ at finitely many elements $(\varphi_i-\gamma)J_ie_p$ of $\Hi$. By (LR) there is $R'\in\cR$ with the same values as $R$ at these elements. So $\Re t_0(R)=\Re t_0(R')\le\eta/2$, but $\Re t_0(R)\ge\eta$ by \eqref{eq:sep}. This is a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~B, ``if'']
+We may assume that $\|T\|\le1$ and that the operators in \eqref{eq:factor} satisfy $\|a\|\le1$ and $\|b\|\le C$.
+
+\emph{Step 1. There is a number $C_1\ge1$ such that for all $K,M\in\N$ and $\delta>0$ there are operators $J:\li_M(A_K)\to\Hi$, $J((f_i))=\sum_iJ_if_i$, and $S=(S_i):Y\to\li_M(A_{2K})$ of norm $\le C_1$ with $\|S_iTJ_i-\iota_K\|\le\delta$ for $i\le M$.} Take $U,W$ from (W), and let $W_i$ be the coordinates of $W$. Let $G=(\cV_KW_i)_i:\Hi\to\li_M(A_{2K})$; so $\|G\|\le3C_W$, and $GU=\id$ on $\li_M(A_K)$. By (LR) there is a \ws{} continuous $G'$ with $G'=G$ on $U(\li_M(A_K))$ and $\|G'\|\le6C_W$. For $e\in\li_M(A_K)$ we have $\cF_kUe\to Ue$ \ws{} as $k\to\infty$; so $G'\cF_kUe\to GUe=e$ in norm. By compactness there is $k$ with $\|G'\cF_kU-\id\|\le\delta/2$ on $\li_M(A_K)$. For this $k$ take $a,b$ with $\|bTa-\iota_k\|\le\delta/(12C_W)$, and put $J=a\cF_kU$ and $S=G'b$. Then
+\[
+STJ-\id=G'(bTa-\iota_k)\cF_kU+(G'\cF_kU-\id)
+\]
+has norm $\le\delta$ on $\li_M(A_K)$. We take $C_1=\max(1,6C_WC)$.
+
+\emph{Step 2. Choices.} For $r\ge1$ let $\eps_r=2^{-r}\eps_0/r^2$ and $\eta_r=4^{-r}\eps_0$. Here $\eps_0\in(0,1/4)$ depends only on $C_1$ and $\gamma$, and is so small that
+\begin{equation}\label{eq:eps0}
+\gamma\bigl(1-2\eps_0-\tfrac43C_1^2\eps_0\bigr)-\eps_0\ge\gamma/2\qquad\text{and}\qquad12\eps_0/\gamma<1 .
+\end{equation}
+Let $K_r$ and $c_r$ be given by Lemma~\ref{lem:random} for $k=r$, $n_0=r^2$, $C=C_1^2$, $\kap=\gamma/2$ and $\eps=\eps_r$. Let $M_r\ge2M_0(C_1,\eta_r)$, and let $J^r=\sum_iJ_i^r$ and $S^r=(S_i^r)$ be the operators of Step~1 for $K=K_r$, $M=M_r$, $\delta=\eps_0$. Put
+\[
+R_i^r=S_i^rT:\Hi\to A_{2K_r},\qquad\tau_i^r(h)=c_r\bigl(f\mapsto R_i^r(h\,J_i^rf)\bigr)\qquad(i\le M_r).
+\]
+Then $|\tau_i^r(h)|\le C_1^2\|h\|$, and $|\tau_i^r(1)-1|\le|c_r(R_i^rJ_i^r-\iota_{K_r})|+|c_r(\iota_{K_r})-1|\le\eps_0+\eps_r\le2\eps_0$.
+
+\emph{Step 3. First selection.} We construct $r_1<r_2<\cdots$, indices $i_s\le M_{r_s}$ and functions $\varphi_s,\psi_s\in\Hi$ with $|\varphi_s|+|\psi_s|\le1$. Put $\Psi_0=1$ and $\Psi_s=\psi_1\cdots\psi_s$. Fix a free ultrafilter $\cU$ on $\N$, and let $\Av_r$ denote the average over all $i\le M_r$. We require
+\begin{gather}
+\lim_{r\to\cU}\Av_r\bigl|\tau_i^r\bigl(\Psi_{s-1}(1-\psi_s)\bigr)\bigr|\le C_1^2\eta_s,\label{eq:As}\\
+\bigl|\tau_{i_s}^{r_s}(\Psi_{s-1}\varphi_s)\bigr|\ge\gamma/2 .\label{eq:big}
+\end{gather}
+Suppose that this is done for all indices $t<s$. The set of all $r$ with $\Av_r|\tau_i^r(\Psi_{t-1}(1-\psi_t))|\le2C_1^2\eta_t$ for all $t<s$ belongs to $\cU$; so it is infinite, and we can choose $r_s>r_{s-1}$ in it. Note that $r_s\ge s$. By Markov's inequality the set
+\[
+\Sigma=\Bigl\{i\le M_{r_s}:\ \sum_{t<s}\bigl|\tau_i^{r_s}\bigl(\Psi_{t-1}(1-\psi_t)\bigr)\bigr|\le4C_1^2\sum_{t<s}\eta_t\Bigr\}
+\]
+has at least $M_{r_s}/2\ge M_0(C_1,\eta_{r_s})$ elements. We apply Lemma~\ref{lem:select} to the operators $\Psi_{s-1}J_i^{r_s}$ and $R_i^{r_s}$, $i\in\Sigma$, with $\eta=\eta_{r_s}\le\eta_s$. This gives a non-empty set $\sigma\subset\Sigma$ and functions $\varphi_i,\psi_i$, $i\in\sigma$, with $|\varphi_i|+|\psi_i|\le1$ and
+\[
+\sum_{i\in\sigma}|1-\psi_i|\le\eta_s|\sigma|\ \text{ a.e.},\qquad\bigl|\tau_i^{r_s}(\Psi_{s-1}\varphi_i)-\gamma\tau_i^{r_s}(\Psi_{s-1})\bigr|\le\eta_s\quad(i\in\sigma).
+\]
+For all $r$ and all $i'\le M_r$ we have, with suitable unimodular numbers $\epsilon_i$,
+\[
+\sum_{i\in\sigma}\bigl|\tau_{i'}^r\bigl(\Psi_{s-1}(1-\psi_i)\bigr)\bigr|=\tau_{i'}^r\Bigl(\Psi_{s-1}\sum_{i\in\sigma}\epsilon_i(1-\psi_i)\Bigr)\le C_1^2\eta_s|\sigma| .
+\]
+We take the average over $i'\le M_r$ and then the limit along $\cU$; as $\sigma$ is finite, we see that some $i_s\in\sigma$ satisfies \eqref{eq:As} with $\psi_s:=\psi_{i_s}$. Let also $\varphi_s:=\varphi_{i_s}$. As $\Psi_{s-1}=1-\sum_{t<s}\Psi_{t-1}(1-\psi_t)$ and $i_s\in\Sigma$,
+\[
+\bigl|\tau_{i_s}^{r_s}(\Psi_{s-1})-\tau_{i_s}^{r_s}(1)\bigr|\le4C_1^2\sum_t\eta_t\le\tfrac43C_1^2\eps_0 .
+\]
+So $|\tau_{i_s}^{r_s}(\Psi_{s-1}\varphi_s)|\ge\gamma(1-2\eps_0-\frac43C_1^2\eps_0)-\eps_0\ge\gamma/2$ by \eqref{eq:eps0}, which is \eqref{eq:big}.
+
+We write $J_{(s)},S_{(s)},R_{(s)},\tau_{(s)}$ for the objects with the indices $r_s,i_s$, and $\chi_s=\Psi_{s-1}\varphi_s$. Then $|\chi_s|\le|\Psi_{s-1}|(1-|\psi_s|)=|\Psi_{s-1}|-|\Psi_s|$, and hence
+\begin{equation}\label{eq:chi}
+\sum_s|\chi_s|\le1\ \text{ a.e.},\qquad|\tau_{(s)}(\chi_s)|\ge\gamma/2 .
+\end{equation}
+So for $f_s\in A_{K_{r_s}}$ with $\sup_s\|f_s\|<\infty$ the series $\sum_s\chi_sJ_{(s)}f_s$ converges absolutely a.e.\ to an element of $\Hi$ of norm $\le C_1\sup_s\|f_s\|$; the same holds for all partial series.
+
+\emph{Step 4. Second selection.} We choose $s_1<s_2<\cdots$, operators $a_j,b_j$, numbers $c_j'$ and infinite sets $\N=\cN_0\supset\cN_1\supset\cdots$ with $s_j\in\cN_{j-1}$. Let this be done for all indices $<j$. Choose $s_j\in\cN_{j-1}$ with $s_j>s_{j-1}$, and put $k_j=r_{s_j}$; so $k_j\ge s_j\ge j$. We apply Lemma~\ref{lem:random} with $k=k_j$ to the operator
+\[
+S_j^\sh:A_{K_{k_j}}\to\Hi,\qquad S_j^\sh f=R_{(s_j)}(\chi_{s_j}J_{(s_j)}f),
+\]
+for which $\|S_j^\sh\|\le C_1^2$ and $|c_{k_j}(S_j^\sh)|=|\tau_{(s_j)}(\chi_{s_j})|\ge\gamma/2$, and to the set
+\[
+\cG_j=\bigl\{R_{(s_j)}(\chi_{s_i}J_{(s_i)}a_iz^l):\ i<j,\ 1\le l\le k_i\bigr\},
+\]
+which has at most $k_j^2$ elements, all of norm $\le C_1^2$. We get $a_j:Z_{k_j}\to A_{K_{k_j}}$ and $b_j:\Hi\to Z_{2k_j}$ with $\|a_j\|\le1$, $\|b_j\|\le4$, and $c_j'$ with $|c_j'|\ge\gamma/4$, such that
+\begin{equation}\label{eq:ajbj}
+\|b_jS_j^\sh a_j-c_j'\iota_{k_j}\|\le\eps_{k_j}\ \text{ on }Z_{k_j},\qquad\|b_jg\|\le\eps_{k_j}\ \text{ for }g\in\cG_j .
+\end{equation}
+For an infinite set $\cN'\subset\N$ let $\Theta_j(\cN')$ be the supremum of $\|b_jR_{(s_j)}(\sum_{s\in\cN'}\chi_sJ_{(s)}f_s)\|$ over all $f_s\in A_{K_{r_s}}$ with $\|f_s\|\le1$. Split $\cN_{j-1}$ into infinitely many pairwise disjoint infinite sets $\cN^1,\cN^2,\dots$. \emph{Then $\sum_p\Theta_j(\cN^p)<\infty$.} Indeed, for each $p$ choose $f_s$ $(s\in\cN^p)$ such that $g_p=\sum_{s\in\cN^p}\chi_sJ_{(s)}f_s$ satisfies $\|b_jR_{(s_j)}g_p\|\ge\Theta_j(\cN^p)-2^{-p}$; since the sets $\cN^p$ are disjoint, these choices do not interfere. By \eqref{eq:chi}, $\sum_p|g_p|\le C_1$ a.e. For every bounded functional $\ell$ on $\Hi$, every $P_0\in\N$ and all unimodular $\epsilon_p$ we have $|\sum_{p\le P_0}\epsilon_p\ell(g_p)|=|\ell(\sum_{p\le P_0}\epsilon_pg_p)|\le C_1\|\ell\|$; so $\sum_p|\ell(g_p)|\le C_1\|\ell\|$. (It is not assumed that $\ell$ is \ws{} continuous.) If $\ell_1,\dots,\ell_{2k_j}$ are the coefficient functionals of $b_jR_{(s_j)}$, then $\sum_p\|b_jR_{(s_j)}g_p\|\le\sum_l\sum_p|\ell_l(g_p)|\le C_1\sum_l\|\ell_l\|$. This proves the claim. So we can choose $p$ with $\Theta_j(\cN^p)\le\eps_0$, and we put $\cN_j=\cN^p$.
+
+\emph{Step 5. End of the proof.} Let $\cZ=\li((Z_{k_j})_{j\ge1})$ be the space of the bounded families $(f_j)$, $f_j\in Z_{k_j}$, with the sup norm. We define
+\begin{align*}
+\mathbf J&:\cZ\to\Hi,&\mathbf J((f_j))&=\sum_j\chi_{s_j}J_{(s_j)}a_jf_j,\\
+\mathbf S&:Y\to\li((Z_{2k_j})_{j\ge1}),&\mathbf Sy&=\bigl(c_j'^{\,-1}b_jS_{(s_j)}y\bigr)_j .
+\end{align*}
+Both operators are bounded, $\|\mathbf J\|\le C_1$ and $\|\mathbf S\|\le16C_1/\gamma$. Let $\|(f_j)\|\le1$. The $j$-th coordinate of $\mathbf ST\mathbf J((f_i))$ is
+\[
+c_j'^{\,-1}\Bigl[b_jS_j^\sh a_jf_j+\sum_{i<j}b_jR_{(s_j)}(\chi_{s_i}J_{(s_i)}a_if_i)+b_jR_{(s_j)}\Bigl(\sum_{i>j}\chi_{s_i}J_{(s_i)}a_if_i\Bigr)\Bigr].
+\]
+By \eqref{eq:ajbj} the first term in the bracket differs from $c_j'f_j$ by at most $\eps_{k_j}$. In the second term write $f_i=\sum_{l\le k_i}f_{i,l}z^l$ with $|f_{i,l}|\le1$; by \eqref{eq:ajbj} its norm is at most $k_j^2\eps_{k_j}$. In the third term $s_i\in\cN_{i-1}\subset\cN_j$ for $i>j$; so its norm is at most $\Theta_j(\cN_j)\le\eps_0$. As $k_j^2\eps_{k_j}\le\eps_0$, the $j$-th coordinate differs from $f_j$ by at most $\frac4\gamma\cdot3\eps_0=12\eps_0/\gamma$.
+
+Finally let $\mathbf A:z\Hi\to\cZ$, $\mathbf Af=(\cF_{k_j}f)_j$, and let $\mathbf U:\li((Z_{2k_j})_j)\to z\Hi$, $\mathbf U((g_j))=\wsl g_j$ along a free ultrafilter. These operators have norm $\le1$, and $\mathbf U\mathbf Af=f$. So $\|\mathbf U\mathbf ST\mathbf J\mathbf A-\id\|\le12\eps_0/\gamma<1$ on $z\Hi$. Hence $\mathbf U\mathbf ST\mathbf J\mathbf A$ is invertible, and the identity of $z\Hi$ factors through $T$. As $z\Hi$ is isometric to $\Hi$, the identity of $\Hi$ factors through $T$.
+\end{proof}
+\section{Real measures which annihilate \texorpdfstring{$\Hi$}{H-infinity}}\label{sec:measures}
+
+\subsection{Setting}\label{subsec:vN}
+In this section and in the next one $C(L)$ is a \emph{commutative von Neumann algebra}: $L$ is a compact Hausdorff space, and the $C^*$-algebra $C(L)$ is, isometrically, the dual of a Banach space. The predual is unique. It is the space $C(L)_*\subset M(L)$ of the \emph{normal} measures on $L$, and ``\ws{}'' in $C(L)$ refers to it. We use the following standard facts \cite{DDLS16}, \cite[Chapter~III]{Ta79}. The space $L$ is extremally disconnected; so its clopen (closed and open) subsets form a base of the topology. $C(L)_*$ is a norm closed subspace of $M(L)$, and if a measure $\mu$ is normal, then so are $|\mu|$ and all measures which are absolutely continuous with respect to $\mu$. The multiplication of $C(L)$ is separately \ws{} continuous.
+
+We need two examples.
+
+\emph{First example.} $L^\infty(\T)=C(\Kk)$, where $\Kk$ is the maximal ideal space of $L^\infty(\T)$. The normal measures on $\Kk$ are the elements of $L^1(\T)$, and $\Hi$ is a \ws{} closed subalgebra of $C(\Kk)$.
+
+\emph{Second example.} The bidual $C(\Kk)^{**}=M(\Kk)^*$ is a commutative von Neumann algebra $C(\wt\Kk)$ \cite[Chapter~III]{Ta79}. The normal measures on $\wt\Kk$ are the elements of $M(\Kk)$. The bidual $(\Hi)^{**}$ is the \ws{} closure of $\Hi$ in $C(\wt\Kk)$, and this is a subalgebra, because the multiplication is separately \ws{} continuous.
+
+Let $r=(r_1,\dots,r_d)$ be a vector of real measures on a compact space, and let $N:\R^d\to\C$ be continuous and positively homogeneous of degree~$1$, i.e.\ $N(tx)=tN(x)$ for $t\ge0$. Write $r=\beta\rho$ with a measure $\rho\ge0$ and a bounded Borel map $\beta$ into $\R^d$, and put $N(r):=N(\beta)\rho$. This measure does not depend on the choice of $\beta$ and $\rho$. A vector of $d$ complex measures is regarded as a vector of $2d$ real measures. The norm $\|r\|=\int|\beta|\,d\rho$ is the total variation with respect to the Euclidean norm. If $N$ is a Lipschitz function, then $\|N(r)-N(r')\|\le\Lambda\|r-r'\|$ with the Lipschitz constant $\Lambda$ of~$N$.
+
+If the $r_j$ are normal, then $N(r)$ is normal, since it is absolutely continuous with respect to $\sum_j|r_j|$. Let the $r_j$ be elements of $M(\Kk)$. We can regard them as measures on $\Kk$ or as normal measures on $\wt\Kk$, and \emph{for Lipschitz functions $N$ both points of view give the same element $N(r)$ of $M(\Kk)$.} Indeed, let $r=\beta\rho$, $\rho\ge0$, $\rho \in M(\Kk)$. If $\beta$ is continuous on $\Kk$, this is clear, because the embedding $C(\Kk)\to C(\wt\Kk)$ is a homomorphism of $C^*$-algebras and $\langle a,b\rho\rangle=\langle ab,\rho\rangle$ for $a\in C(\wt\Kk)$, $b\in C(\Kk)$. The general case follows, since the continuous $\beta$ are dense in $L^1(\rho;\R^d)$. In the same way, for $r_j\in L^1(\T)$ the measure $N(r)$ is the same, whether it is computed on $\T$ or on~$\Kk$. In particular the norm $\|r\|$ and, for a vector $r$ of complex measures, the norm $\|\Im r\|$ do not depend on the point of view: they are the masses of the measures $N(r)$ for $N(x)=|x|$ and for $N(x)=|\Im x|$.
+
+\medskip
+\textbf{Property (R).} Let $\cA\subset C(L)$ be a \ws{} closed subalgebra which contains the constants. We say that $\cA$ has property~(R) if the following holds: \emph{for all $d\ge1$, all real measures $r_1,\dots,r_d\in M(L)$ with $r_j\perp\cA$, and all functions $N:\R^d\to\C$ which are continuous, odd and positively homogeneous of degree~$1$, we have $N(r_1,\dots,r_d)\perp\cA$.}
+
+\begin{proposition}\label{prop:R}
+The algebras $\Hi\subset C(\Kk)$ and $(\Hi)^{**}\subset C(\wt\Kk)$ have property~\textup{(R)}.
+\end{proposition}
+
+A real function in $L^1(\T)$ which annihilates $\Hi$ is $0$. So for $\Hi$ the proposition concerns measures on $\Kk$ which do not belong to $L^1(\T)$. We shall use it in the following form, and in the proof of Lemma~\ref{lem:degenerate}.
+
+\begin{cor}\label{cor:three}
+Let $\cA\subset C(L)$ have property~\textup{(R)}. Then there are no three probability measures on $L$ which are pairwise mutually singular and coincide on $\cA$.
+\end{cor}
+
+\begin{proof}
+Let $\nu_1,\nu_2,\nu_3$ be such measures. Then $r_1=\nu_1-\nu_2$ and $r_2=\nu_2-\nu_3$ are real and annihilate $\cA$. The vector $(r_1,r_2)$ has the densities $(1,0)$, $(-1,1)$, $(0,-1)$ with respect to $\nu_1,\nu_2,\nu_3$. No two of these vectors are proportional; so there is a continuous, odd, positively homogeneous function $N$ with $N(1,0)=1$ and $N(-1,1)=N(0,-1)=0$. By (R) the measure $N(r_1,r_2)=\nu_1$ annihilates $\cA$. But $\nu_1(1)=1$.
+\end{proof}
+
+For $\cA=\Hi$ there are two such measures. To see this, replace $\D$ by the strip $\{x+iy:0<y<1\}$, which is conformally equivalent to it. For functions $f$ on the boundary of the strip, the limits of the means $\frac1R\int_0^Rf(x)\,dx$ and $\frac1R\int_0^Rf(x+i)\,dx$ for $R\to\infty$, along a fixed ultrafilter, are given by two probability measures on $\Kk$ which are carried by disjoint clopen sets. By Cauchy's theorem they coincide on the bounded analytic functions.
+
+The proof of Proposition~\ref{prop:R} has three parts. We first construct a plurisubharmonic function; this gives an inequality for functions in $H^1$; finally we pass from functions to measures.
+
+\subsection{A plurisubharmonic function}\label{subsec:psh}
+\emph{Reduction.} On the unit sphere of $\R^d$ an odd continuous function $N$ is a uniform limit of odd polynomials. An odd polynomial is a sum of homogeneous polynomials of odd degrees, and we may multiply these by powers of $|x|^2$. So on the sphere $N$ is a uniform limit of functions $p(x)/|x|^{2k}$, where $p$ is a homogeneous polynomial of degree $2k+1$ with complex coefficients. As $\|N(r)-N'(r)\|\le\sup_{|x|=1}|N(x)-N'(x)|\,\|r\|$, it is enough to prove (R) for the functions
+\begin{equation}\label{eq:Np}
+N(x)=\frac{p(x)}{|x|^{2k}}\quad(x\ne0),\qquad N(0)=0 .
+\end{equation}
+If $d=1$, then $N$ is linear and the assertion is trivial. \emph{From now on let $d\ge2$, and let $N$ be of the form \eqref{eq:Np}.} Such a function is Lipschitz. For $z=x+iy\in\C^d$ $(x,y\in\R^d)$ let $|z|^2=\sum|z_j|^2$ and $z\cdot z=\sum z_j^2$. Then $N(z)=p(z)/(z\cdot z)^k$ is holomorphic in $\{z\cdot z\ne0\}$ and homogeneous of degree~$1$.
+
+\begin{lemma}\label{lem:psh}
+For every $\delta\in(0,1)$ there are a number $C_\delta$, which depends only on $\delta$ and $N$, and a continuous plurisubharmonic function $u$ on $\C^d\times\{w\in\C:|w|<2\}$ with $|u(z,w)|\le C_\delta|z|$ and
+\begin{equation}\label{eq:umaj}
+u(x+iy,w)\le\Re\bigl(wN(x)\bigr)+C_\delta|y|+4\delta|z|\qquad(z=x+iy,\ |w|\le1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $\kappa(z)=|z\cdot z|/|z|^2\in[0,1]$ for $z\ne0$, and let $\chi(z)\in[0,1]$ be a smooth function of $\kappa(z)^2$ with $\chi=0$ for $\kappa\le1/4$ and $\chi=1$ for $\kappa\ge1/2$. Let
+\[
+\mathsf v(z)=-\frac{|x\wedge y|^2}{|y|\,|z|^2}\quad(y\ne0),\qquad\mathsf v(z)=0\quad(y=0),
+\]
+where $|x\wedge y|^2=|x|^2|y|^2-(x\cdot y)^2=\frac14(|z|^4-|z\cdot z|^2)$. So $-|y|\le\mathsf v\le0$. With constants $C_1,C_2\ge0$, which are chosen below, we put $u(0,w)=0$ and
+\[
+u(z,w)=\chi(z)\Re\bigl(wN(z)\bigr)+C_1\mathsf v(z)+C_2|y|+\delta|z|+\delta|z|e^{|w|^2}\qquad(z\ne0).
+\]
+The function $\chi N$ is homogeneous of degree $1$ (for factors $t>0$) and smooth in $\C^d\setminus\{0\}$; so it is a Lipschitz function. It is equal to $N$ on $\R^d$. Hence $|\chi(z)N(z)-N(x)|\le C|y|$, and \eqref{eq:umaj} follows, since $C_1\mathsf v\le0$ and $1+e<4$. The continuity and the bound $|u|\le C_\delta|z|$ are clear.
+
+\emph{Points with $y\ne0$.} There $u$ is smooth, and we show that its Levi form is $\ge0$. Let $\cL(\phi;a,b)$ be the Levi form of a function $\phi$ in the direction $(a,b)\in\C^d\times\C$, i.e.\ a quarter of the Laplacian at $\lambda=0$ of $\lambda\mapsto\phi((z,w)+\lambda(a,b))$. Put $\mathbf n=y/|y|$ and $a=\alpha\mathbf n+a'$ with $a'\cdot\mathbf n=0$; so $|a|^2=|\alpha|^2+|a'|^2$. The letter $A$ denotes constants which depend only on $N,\chi,d$.
+
+(i) $\chi\Re(wN)$ is pluriharmonic where $\kappa>1/2$, and $0$ where $\kappa<1/4$. In $U=\{1/4\le\kappa\le1/2\}$ its Levi form is $\ge-A(|a|^2/|z|+|a||b|)$, because $\chi N$ is smooth and homogeneous of degree $1$ in $z$, and the function is real-linear in~$w$.
+
+(ii) $\cL(|y|;a)=\frac14\bigl(\mathrm{Hess}\,|y|(\Re a)+\mathrm{Hess}\,|y|(\Im a)\bigr)=|a'|^2/(4|y|)$.
+
+(iii) $\cL(|z|;a)=\frac{|a|^2}{2|z|}-\frac{|\sum_j a_j\ov{z_j}|^2}{4|z|^3}\ge\frac{|a|^2}{4|z|}$; and $\cL(|z|e^{|w|^2};a,b)\ge|z||b|^2$, because $|z|e^{|w|^2}=\exp(\log|z|+|w|^2)$ and $\log|z|$ is plurisubharmonic.
+
+(iv) $\cL(\mathsf v;\alpha\mathbf n)=2|y|R^4|\alpha|^2/|z|^6\ge0$, where $R=|x-(x\cdot\mathbf n)\mathbf n|$. Indeed, on the complex line $z+\C\mathbf n$ with the coordinates $t=x\cdot\mathbf n$ and $s=|y|>0$ we have $\mathsf v=-sR^2/(R^2+t^2+s^2)$ with constant $R$, and
+\[
+(\partial_t^2+\partial_s^2)\,\frac{-s}{1+t^2+s^2}=\frac{8s}{(1+t^2+s^2)^3}.
+\]
+In $U$ we have $|x\wedge y|^2\ge\frac3{16}|z|^4$, and $|x\wedge y|=R|y|$; so $|y|$ and $R$ are $\ge\frac{\sqrt3}4|z|$, and $\cL(\mathsf v;\alpha\mathbf n)\ge c_1|\alpha|^2/|z|$ with a numerical constant $c_1>0$.
+
+(v) $\cL(\mathsf v;a)\ge\cL(\mathsf v;\alpha\mathbf n)-A|\alpha||a'|/|z|-A|a'|^2/|y|$. Indeed $\mathsf v=\mathsf f/|z|^2$ with $\mathsf f=(x\cdot y)^2/|y|-|x|^2|y|$, and
+\begin{gather*}
+D_x^2\mathsf f=O(|y|),\qquad D_xD_y\mathsf f=O(|x|),\qquad D_y^2\mathsf f=O(|x|^2/|y|),\\
+D_x\mathsf f=O(|x||y|),\qquad D_y\mathsf f=O(|x|^2),\qquad\mathsf f=O(|x|^2|y|).
+\end{gather*}
+So $D_x^2\mathsf v$ and $D_xD_y\mathsf v$ are $O(1/|z|)$, and $D_y^2\mathsf v=O(1/|y|)$. As $\mathsf f$ is homogeneous of degree $1$ in $y$, we have $D_y^2\mathsf f(\mathbf n,\cdot)=0$; hence $D_y^2\mathsf v(\mathbf n,\cdot)=O(1/|z|)$.
+
+At a point of $U$ we use $A|a||b|\le\delta|z||b|^2+A^2|a|^2/(4\delta|z|)$. Choose $C_1$ with $C_1c_1\ge A+A^2/(4\delta)$. Then the terms $-(A+A^2/(4\delta))|\alpha|^2/|z|$ which come from (i) are absorbed by $C_1\cL(\mathsf v;\alpha\mathbf n)$, and $-\delta|z||b|^2$ is absorbed by (iii). Further $C_1A|\alpha||a'|/|z|\le\delta|\alpha|^2/(4|z|)+C_1^2A^2|a'|^2/(\delta|z|)$, and the first summand is absorbed by $\delta\cL(|z|;a)$. As $|y|\le|z|$, all remaining negative terms are $\ge-C_3|a'|^2/|y|$ with a constant $C_3=C_3(C_1,A,\delta)$; they are absorbed by $C_2\cL(|y|;a)$ if $C_2\ge4C_3$. We put $C_2:=\max(4C_3,C_1)$. Outside of $U$ the Levi form in (i) is $\ge0$, and the same argument applies. So $u$ is plurisubharmonic where $y\ne0$.
+
+\emph{Points with $y=0$.} Consider $u$ on a complex line $\lambda\mapsto(x_0+\lambda a,w_0+\lambda b)$, $x_0\in\R^d$, near $\lambda=0$. If $a=0$, it is subharmonic in $\lambda$. If $a\ne0$ is not a complex multiple of a real vector, then $\Im(\lambda a)\ne0$ for $\lambda\ne0$; the function is continuous, and it is subharmonic for $\lambda\ne0$; so it is subharmonic. In the remaining case we may assume that $a$ is real. Then $y=(\Im\lambda)a$ and
+\[
+C_1\mathsf v+C_2|y|=|a||\Im\lambda|\,(C_2-C_1H),\qquad H=\frac{|x|^2-(x\cdot a)^2/|a|^2}{|z|^2},
+\]
+where $0\le H\le1$ and $H$ is smooth for $z\ne0$. The other terms of $u$ are smooth near real points $z\ne0$. So, where $z\ne0$, the distributional Laplacian of $u$ on this line is the sum of its values off the real axis, which are $\ge0$, and of the measure $2|a|(C_2-C_1H)\,dt$ on the real axis, which is $\ge0$ because $C_2\ge C_1$. There is at most one $\lambda$ with $z=0$; it is removable, because $u$ is continuous.
+\end{proof}
+
+\begin{lemma}\label{lem:ineqH1}
+Let $\delta\in(0,1)$, and let $C_\delta$ be the number in Lemma~\ref{lem:psh}. Let $g=(g_1,\dots,g_d)$ with $g_j\in\Ho$, and let $h\in\Hi$, $\|h\|\le1$. Then
+\begin{equation}\label{eq:IN}
+\Re\int hN(\Re g)\,dm\ge-C_\delta\|\Im g\|_1-4\delta\|g\|_1 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $u$ be the function of Lemma~\ref{lem:psh}. Then $u(g,h)$ is subharmonic in $\D$, $|u(g,h)|\le C_\delta|g|$, and the value of $u(g,h)$ at $0$ is $0$. (Here $|h|<2$ in $\D$.) We integrate over the circles $|\zeta|=\varrho$ and let $\varrho\to1$. As $g(\varrho\zeta)\to g(\zeta)$ a.e.\ and in $L^1$, $h(\varrho\zeta)\to h(\zeta)$ a.e., and $|u(g,h)|\le C_\delta|g|$, the integrals converge, and $0\le\int_\T u(g,h)\,dm$. Now use \eqref{eq:umaj}.
+\end{proof}
+
+\subsection{From functions to measures}\label{subsec:transfer}
+The next lemma is stated for complex $g$, although (R) concerns real measures. The reason is that $\Ho$ contains no real function $\ne0$. The real measures on $\Kk$ which annihilate $\Hi$ are approximated by functions in $\Ho$ with small imaginary parts.
+
+\begin{lemma}\label{lem:transfer}
+Let $C(L)$ be a commutative von Neumann algebra, $\cE\subset C(L)_*$ a norm closed subspace, and $\cA=\{h\in C(L):\int h\,d\omega=0\text{ for all }\omega\in\cE\}$. Let $N$ be a Lipschitz function which is positively homogeneous of degree~$1$, and $\delta,C_\delta>0$. If
+\begin{equation}\label{eq:INL}
+\Re\int h\,dN(\Re g)\ge-C_\delta\|\Im g\|-4\delta\|g\|\qquad(h\in\cA,\ \|h\|\le1)
+\end{equation}
+holds for all $g\in\cE^d$, then \eqref{eq:INL} holds for all $g\in M(L)^d$ with $g_j\perp\cA$ $(1\le j\le d)$.
+\end{lemma}
+
+\begin{proof}
+Let $h\in\cA$, $\|h\|\le1$, and let $g=\beta\rho\in M(L)^d$, $g_j\perp\cA$, where $\rho=|g|$ is the total variation and $\beta$ is a Borel map with $|\beta|=1$. Let $\eps\in(0,1)$. In this proof $C$ denotes constants which depend only on $N,d,\delta,C_\delta$ and $\|g\|$, but not on $\eps$ and on the number $n$ below.
+
+\emph{Discretisation.} Divide $L$ into finitely many Borel sets such that for suitable $b_i\in\C^d$ and $h_i\in\C$ with $|b_i|,|h_i|\le1$ we have $|\beta-b_i|\le\eps$ and $|h-h_i|\le\eps$ on the $i$-th of them. As $\rho$ is inner regular, these sets contain compact sets $E_1,\dots,E_n$ with $\rho(L\setminus\bigcup E_i)\le\eps$. The sets $E_i$ are pairwise disjoint; so there are pairwise disjoint clopen sets $W_i\supset E_i$ with $|h-h_i|\le2\eps$ on $W_i$. Let $\rho_i=\rho|_{E_i}$. Then
+\[
+g=\sum_ib_i\rho_i+e,\qquad\|e\|\le C\eps .
+\]
+
+\emph{Approximation by normal measures.} \emph{Each $\rho_i$ is a \ws{} limit \textup(in $M(L)=C(L)^*$\textup) of measures $l\in C(L)_*$ with $l\ge0$, which are carried by $W_i$ and have the mass $l(W_i)=\rho_i(L)$.} This is trivial if $\rho_i=0$; otherwise we may assume that $\rho_i(L)=1$. The set of these measures $l$ is convex. If the claim is false, then by the Hahn--Banach theorem there is a real function $\phi\in C(L)$ with $\int\phi\,d\rho_i>\sup_l\int\phi\,dl$. But this supremum is $\max_{W_i}\phi$: for $\eps'>0$ the set $\{\phi>\max_{W_i}\phi-\eps'\}\cap W_i$ is open and not empty, so it contains a clopen set $W'\ne\emptyset$; there is $\omega\in C(L)_*$ with $\int_{W'}d\omega\ne0$, and we can take for $l$ the normalised restriction of $|\omega|$ to $W'$. This is a contradiction, because $\rho_i$ is a probability measure on $W_i$. Similarly, by Goldstine's theorem, applied to the coordinates, $e$ is the \ws{} limit of elements $e'$ of $(C(L)_*)^d$ with $\|e'\|\le C\eps$.
+
+So there are nets $(l_i^\gamma)_\gamma$ and $(e^\gamma)_\gamma$ of such measures, with the same index set, for which $g^\gamma:=\sum_ib_il_i^\gamma+e^\gamma\to g$ \ws. For $a\in\cA$ we get $\int a\,dg_j^\gamma\to\int a\,dg_j=0$. The dual of $C(L)_*/\cE$ is~$\cA$. So the classes of $g^\gamma$ in $(C(L)_*/\cE)^d$ converge weakly to~$0$. By Mazur's theorem some convex combination of these classes has norm $\le\eps$. We take the same convex combination of the tuples $(l_1^\gamma,\dots,l_n^\gamma,e^\gamma)$. It preserves the signs, the sets $W_i$, the masses $\rho_i(L)$ and the bound for $e^\gamma$. So there are measures $l_i\ge0$ in $C(L)_*$, carried by $W_i$ and with $l_i(W_i)=\rho_i(L)$, and an element
+\[
+g''\in\cE^d\qquad\text{with}\qquad\Bigl\|g''-\sum_ib_il_i\Bigr\|\le C\eps .
+\]
+
+\emph{Comparison.} The $l_i$ are carried by disjoint sets, and so are the $\rho_i$. Therefore
+\[
+\Bigl\|\sum_ib_il_i\Bigr\|=\sum_i|b_i|\rho_i(L)=\Bigl\|\sum_ib_i\rho_i\Bigr\|\le\|g\|+C\eps ,
+\]
+and in the same way $\|\Im\sum_ib_il_i\|\le\|\Im g\|+C\eps$. So $\|g''\|\le\|g\|+C\eps$ and $\|\Im g''\|\le\|\Im g\|+C\eps$. Moreover $N(\Re\sum_ib_il_i)=\sum_iN(\Re b_i)l_i$ and $N(\Re\sum_ib_i\rho_i)=\sum_iN(\Re b_i)\rho_i$. As $N$ is Lipschitz and $|h-h_i|\le2\eps$ on $W_i$,
+\[
+\int h\,dN(\Re g'')=\sum_iN(\Re b_i)h_i\rho_i(L)+O(\eps)=\int h\,dN(\Re g)+O(\eps),
+\]
+where the constants in $O(\eps)$ are of the type $C$. We insert $g''$ into \eqref{eq:INL} and get this inequality for $g$ with an error $\le C\eps$. Let $\eps\to0$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:R}]
+Let $N$ be of the form \eqref{eq:Np}, and $\delta\in(0,1)$.
+
+\emph{The algebra $\Hi$.} Let $C(L)=C(\Kk)=L^\infty(\T)$, $C(L)_*=L^1(\T)$ and $\cE=\Ho$. Then $\cA=\Hi$, and \eqref{eq:INL} for $g\in\cE^d$ is Lemma~\ref{lem:ineqH1}. By Lemma~\ref{lem:transfer}
+\begin{equation}\label{eq:INK}
+\text{\eqref{eq:INL} holds for }\cA=\Hi\text{ and all }g\in M(\Kk)^d\text{ with }g_j\perp\Hi .
+\end{equation}
+Let $r_1,\dots,r_d\in M(\Kk)$ be real, $r_j\perp\Hi$. By \eqref{eq:INK} with $g=r$ we have $\Re\int h\,dN(r)\ge-4\delta\|r\|$ for $h\in\Hi$, $\|h\|\le1$. Let $\delta\to0$. So $\Re\int h\,dN(r)\ge0$ for all $h$ in the unit ball of $\Hi$. We replace $h$ by $ch$, $|c|=1$, and get $\int h\,dN(r)=0$.
+
+\emph{The algebra $(\Hi)^{**}$.} Let $C(L)=C(\wt\Kk)=C(\Kk)^{**}$, $C(L)_*=M(\Kk)$ and $\cE=\{\omega\in M(\Kk):\omega\perp\Hi\}$. Then $\cA$ is the \ws{} closure of $\Hi$ in $C(\Kk)^{**}$, i.e.\ $\cA=(\Hi)^{**}$. Let $g\in\cE^d$ and $h\in\cA$, $\|h\|\le1$. By Goldstine's theorem $h$ is the \ws{} limit of a net $h_\gamma\in\Hi$, $\|h_\gamma\|\le1$. By \eqref{eq:INK}, \eqref{eq:INL} holds for $g$ and $h_\gamma$. As $N(\Re g)$ is an element of $M(\Kk)$, i.e.\ a normal measure on $\wt\Kk$, it also holds for $g$ and~$h$. So the hypothesis of Lemma~\ref{lem:transfer} is satisfied, and \eqref{eq:INL} holds for all $g\in M(\wt\Kk)^d$ with $g_j\perp(\Hi)^{**}$. Now (R) follows as before.
+\end{proof}
+
+\begin{remark}\label{rem:bidisc}
+Proposition~\ref{prop:R} is a fact of one complex variable. The corresponding statement for $\Hi(\D^2)$ is false, even in the form of Corollary~\ref{cor:three}: take the normalised restrictions of the Haar measure of $\T^2$ to three disjoint sets $\{(\zeta,c\zeta):\zeta\in\T,\,c\in I_j\}$, where $I_1,I_2,I_3\subset\T$ are disjoint arcs. On $\Hi(\D^2)$ each of them is the functional $h\mapsto h(0)$, because for almost every $c$ the function $z\mapsto h(z,cz)$ is in $\Hi(\D)$ and has the boundary values $h(\zeta,c\zeta)$. Theorem~A fails for $\Hi(\D^2)$, too: $Ph=\partial_1h(0)z_1+\partial_2h(0)z_2$ is a projection of norm one, because $|\partial_1h(0)+c\,\partial_2h(0)|=|\frac{d}{d\zeta}h(\zeta,c\zeta)|_{\zeta=0}|\le\|h\|$ for $|c|=1$, and its range is isometric to $\ell^1_2$, which is not $1$-injective. (This is the case $d=2$, $p=\infty$ of the projection in the proof of \cite[Proposition~4.1]{LRR05}.)
+\end{remark}
+
+\begin{remark}\label{rem:shorter}
+Shorter arguments for two steps of this section were found, independently of each other, in the second and the fourth audit of this paper (\texttt{AUDIT-}\allowbreak\texttt{PAPER-}\allowbreak\texttt{PROJECTIONS-}\allowbreak\texttt{OF-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{2.md}, Section~5, and \texttt{-4.md}, Section~7; see the paragraph on the provenance at the end): the function $\mathsf v+28|y|$ is plurisubharmonic, so that a single constant has to be chosen in the proof of Lemma~\ref{lem:psh}; and one application of the separation theorem replaces the nets in the proof of Lemma~\ref{lem:transfer}.
+\end{remark}
+\section{Projections of norm one}\label{sec:normone}
+
+\subsection{The theorem for algebras with property (R)}\label{subsec:main}
+The definition of a $1$-injective space is in Section~\ref{subsec:results}. A complex Banach space is $1$-injective if and only if it is isometric to $C(S)$ with $S$ compact and extremally disconnected (Nachbin \cite{Na50}, Goodner \cite{Go50}, Kelley \cite{Ke52}; Hasumi \cite{Ha58} for complex scalars). So $C(L)$ is $1$-injective if it is a commutative von Neumann algebra.
+
+\begin{theorem}\label{thm:general}
+Let $C(L)$ be a commutative von Neumann algebra and $\cA\subset C(L)$ a \ws{} closed subalgebra which contains the constants and has property~\textup{(R)}. Let $P$ be a projection in $\cA$ with $\|P\|=1$, and $X=P\cA$. Then the $A_n$ factor uniformly through $X$, or $X$ is $1$-injective.
+\end{theorem}
+
+For the proof of Theorem~A we need the case $\cA=\Hi$, $C(L)=L^\infty(\T)$, and for Corollary~\ref{cor:infimum} the case $\cA=(\Hi)^{**}$. The proof fills Sections \ref{subsec:framework} to \ref{subsec:pou}, where $L,\cA,P,X$ are as in the theorem. Property~(R) is used only for the degenerate points (Lemma~\ref{lem:degenerate}) and, through Corollary~\ref{cor:three}, for the fibres in Section~\ref{subsec:pou}.
+
+\subsection{The framework}\label{subsec:framework}
+
+\begin{lemma}\label{lem:Phi}
+There is a projection $\Phi$ in $C(L)$ with $\|\Phi\|=1$ and $\Phi|_{\cA}=P$.
+\end{lemma}
+
+\begin{proof}
+The first two paragraphs are essentially an argument of Kaufman \cite[Theorem~1 and the proof of Corollary~2]{Ka66}. Let $\mathfrak F$ be the set of all operators $\phi$ in $C(L)$ with $\|\phi\|\le1$ and $\phi|_X=\id$. For $\phi\in\mathfrak F$ let $p_\phi(a)=\|\phi(a)\|$, $a\in C(L)$. By Zorn's lemma there is $\phi\in\mathfrak F$ for which $p_\phi$ is minimal; lower bounds of chains are given by \ws{} limits in $C(L)$ along ultrafilters. Let $\psi$ be the pointwise \ws{} limit of $\frac1n\sum_{j=1}^n\phi^j$ along a free ultrafilter. Then $\psi\in\mathfrak F$ and $p_\psi\le p_\phi$, so $p_\psi=p_\phi$. Hence
+\[
+\|\phi(a-\phi(a))\|=\|\psi(a-\phi(a))\|\le\limsup_n\bigl\|\tfrac1n\bigl(\phi(a)-\phi^{n+1}(a)\bigr)\bigr\|=0,
+\]
+i.e.\ $\phi^2=\phi$. So all minimal elements of $\mathfrak F$ are idempotent. Let $Y=\phi(C(L))\supset X$.
+
+If $\tau$ is a contraction of $Y$ with $\tau|_X=\id$, then $\tau\phi\in\mathfrak F$ and $p_{\tau\phi}\le p_\phi$; so $p_{\tau\phi}=p_\phi$. Hence $\tau$ is isometric, and $\tau\phi$ is minimal, so idempotent. This gives $\tau^2=\tau$, and therefore $\tau=\id_Y$.
+
+Now let $\wt P:C(L)\to C(L)$ be an extension of $P:\cA\to X\subset C(L)$ with $\|\wt P\|=1$. Then $\phi\wt P|_Y$ is a contraction of $Y$ which is the identity on $X$; so it is $\id_Y$. Hence $\Phi=\phi\wt P$ is a projection onto $Y$, $\|\Phi\|=1$, and $\Phi|_{\cA}=\phi P=P$.
+\end{proof}
+
+Let $Y$ be the range of $\Phi$. It is $1$-injective, because $C(L)$ is. Let $\Psi$ be a linear isometry of $C(S)$ onto $Y$, where $S$ is compact and extremally disconnected, and let $e=\Psi(1)$. For $s\in S$ let $\mu_s\in M(L)$ represent the functional $a\mapsto(\Psi^{-1}\Phi a)(s)$ on $C(L)$. Then $\|\mu_s\|\le1$, $|e|\le1$ and $\int e\,d\mu_s=1$. So $\nu_s:=e\mu_s=|\mu_s|$ is a probability measure, $|e|=1$ on $L_s:=\supp\nu_s$, and $\mu_s=\ov e\nu_s$.
+
+(1) \emph{For $b\in C(S)$ we have $\Psi(b)=b(s)e$ on $L_s$.} For a Borel set $E\subset L$ let $\xi_E(b)=\int_E\Psi(b)\,d\mu_s$. Then $\xi_E+\xi_{L\setminus E}=\delta_s$, $\|\xi_E\|\le\nu_s(E)$ and $\|\xi_{L\setminus E}\|\le\nu_s(L\setminus E)$. As $\delta_s$ is an extreme point of the unit ball of $C(S)^*$, we get $\xi_E=\nu_s(E)\delta_s$. So $\Psi(b)\ov e=b(s)$ $\nu_s$-a.e., hence on $L_s$.
+
+(2) \emph{$L_s\cap L_t=\emptyset$ for $s\ne t$} (take $b$ with $b(s)=1$, $b(t)=0$). \emph{For $a\in C(L)$ the function $s\mapsto\int a\,d\nu_s=(\Psi^{-1}\Phi(ae))(s)$ is continuous.}
+
+(3) Let $G$ be the closure of $\bigcup_sL_s$. Then $|e|=1$ on $G$, and \emph{there is a continuous map $\pi:G\to S$ with $\Psi(b)=(b\circ\pi)e$ on $G$ for $b\in C(S)$, and $\pi=s$ on $L_s$.} Indeed, let $k\in G$ be the limit of a net $k_i\in L_{s_i}$, where $s_i\to s$. Then $(\Psi(b)\ov e)(k)=\lim b(s_i)=b(s)$ for all $b$; so $s$ depends only on $k$. The map $\pi$ is continuous, because $b\circ\pi=\Psi(b)\ov e$ is continuous on $G$ for every $b\in C(S)$.
+
+For $\mu\in M(S)$ let $\nu_\mu\in M(L)$ be defined by $\int a\,d\nu_\mu=\int\bigl(\int a\,d\nu_s\bigr)d\mu(s)$, $a\in C(L)$. It is carried by $G$, and
+\begin{equation}\label{eq:numu}
+\nu_{k\mu}=(k\circ\pi)\nu_\mu,\qquad\int(k\circ\pi)\,d\nu_\mu=\int k\,d\mu\qquad\text{for bounded Borel functions }k\text{ on }S .
+\end{equation}
+For $k\in C(S)$ this holds, because $\int a\,(k\circ\pi)\,d\nu_s=k(s)\int a\,d\nu_s$. (Here $a\,(k\circ\pi)$ is defined on $G$; extend it to an element of $C(L)$ by Tietze's theorem.) For Borel functions $k$ take bounded $k_i\in C(S)$ with $k_i\to k$ in $L^1(|\mu|)$, and use that $|\nu_\mu|\le\nu_{|\mu|}$ and that the image of $\nu_{|\mu|}$ under $\pi$ is $|\mu|$.
+
+For $f\in X$ let $\wt f=\Psi^{-1}f\in C(S)$. So $f=\wt f(s)e$ on $L_s$, $f=(\wt f\circ\pi)e$ on $G$, and $\|\wt f\|=\|f\|$. Let $\wt X=\{\wt f:f\in X\}$; this is a closed subspace of $C(S)$ which is isometric to $X$. For $h\in\cA$ let
+\[
+\widehat h(s)=\int h\,d\nu_s,\qquad h^\sh(s)=\int he\,d\nu_s .
+\]
+These functions are in $C(S)$. For $f\in X$ and $h\in\cA$ we have, because $(Ph)^\sim(s)=\int h\,d\mu_s$,
+\begin{equation}\label{eq:module}
+(Ph)^\sim(s)=\int h\ov e\,d\nu_s,\qquad(P(hf))^\sim=\widehat h\,\wt f,\qquad(hf)^\wedge=h^\sh\wt f .
+\end{equation}
+Let $\cM$ be the closed subalgebra of $C(S)$ which is generated by the functions $\widehat h$, $h\in\cA$. Then $1=\widehat1\in\cM$, and $\cM\wt X\subset\wt X$ by \eqref{eq:module}. Let $\cC$ be the $C^*$-algebra which is generated by $\cM$ in $C(S)$; it is the closed linear span of the products $m_1\ov{m_2}$, $m_1,m_2\in\cM$. We shall show that \emph{$\cC\wt X\subset\wt X$, or the $A_n$ factor uniformly through~$X$.}
+
+\subsection{Degenerate points}\label{subsec:degenerate}
+Let $S_{\mathrm{deg}}=\{s\in S:h^\sh(s)=0\text{ for all }h\in\cA\}$; this is a closed set.
+
+\begin{lemma}\label{lem:degenerate}
+Let $\mu\in M(S)$, $|\mu|(S\setminus S_{\mathrm{deg}})=0$ and $\mu\perp\wt X$. Then $c\mu\perp\wt X$ for all $c\in\cC$.
+\end{lemma}
+
+\begin{proof}
+As $\cM\wt X\subset\wt X$, it is enough to show that $\ov m\mu\perp\wt X$ for $m\in\cM$; for then $\int\wt fm_1\ov m\,d\mu=0$ for $f\in X$, $m_1\in\cM$. Let $\mu=w|\mu|$ with $|w|=1$, $\Lambda=\nu_{|\mu|}\ge0$, and $w'=w\circ\pi$, $m'=m\circ\pi$ on $G$. Put
+\[
+G_1=w'\ov e\Lambda=\ov e\nu_\mu,\qquad G_2=m'G_1=\ov e\nu_{m\mu}.
+\]
+For $h\in\cA$ we have by \eqref{eq:numu} and \eqref{eq:module} $\int h\,dG_1=\int(Ph)^\sim d\mu=0$ and $\int h\,dG_2=\int m\,(Ph)^\sim d\mu=0$. Moreover $\ov{G_1}=\ov{w'}e\Lambda$ and $\ov{G_2}=\ov{m'w'}e\Lambda$; so
+\[
+\int h\,d\ov{G_1}=\int h^\sh\,\ov w\,d|\mu|=0,\qquad\int h\,d\ov{G_2}=\int h^\sh\,\ov{mw}\,d|\mu|=0,
+\]
+because $h^\sh=0$ on $S_{\mathrm{deg}}$. So the real and the imaginary parts of $G_1$ and $G_2$ are real measures which annihilate $\cA$. Let $\psi$ be a continuous function on $\C$ with compact support, and $N(w_1,w_2)=w_1\psi(w_2/w_1)$ for $w_1\ne0$, $N(0,w_2)=0$. This function on $\C^2=\R^4$ is continuous (since $|N|\le|w_1|\sup|\psi|$), odd, and positively homogeneous of degree~$1$. By (R) the measure $N(G_1,G_2)=w'\ov e\,\psi(m')\Lambda$ annihilates $\cA$. For $f\in X$ we have $f=(\wt f\circ\pi)e$ on $G$. So by \eqref{eq:numu}
+\[
+0=\int f\,dN(G_1,G_2)=\int(\wt f\circ\pi)\,w'\psi(m')\,d\Lambda=\int\wt f\,\psi(m)\,d\mu .
+\]
+Choose $\psi$ with $\psi(t)=\ov t$ on the compact set $m(S)$.
+\end{proof}
+
+\subsection{Ideals which are not self-adjoint}\label{subsec:ideals}
+For $f\in X$ and $u\in\cA$ the function $q=\wt fu^\sh=(uf)^\wedge$ is in $\cM$. Let $\cI_q$ be the closure of $q\cM$; it is a closed ideal of $\cM$. We call it self-adjoint if $\ov g\in\cI_q$ for all $g\in\cI_q$.
+
+\begin{lemma}\label{lem:ideals}
+If $\cI_q$ is not self-adjoint for some $q=\wt fu^\sh$, $f\in X$, $u\in\cA$, then the $A_n$ factor uniformly through~$X$.
+\end{lemma}
+
+\begin{proof}
+We write $\cI=\cI_q$ and $\cB=\C1+\cI$. This is a closed subalgebra of $C(S)$ with $\cB\subset\cM$, and $\cI$ is an ideal of $\cB$. \emph{$\cB$ is not self-adjoint.} This is clear if $1\in\cI$. If $1\notin\cI$ and $\cB$ were self-adjoint, then $\cI$ would be the kernel of the character $c+j\mapsto c$ of a commutative $C^*$-algebra, hence self-adjoint.
+
+\emph{Step 1 \textup(Kislyakov's extremal function; see \cite[pp.~11--12]{GK}\textup).} There is $g_0\in\cB$ with $\ov{g_0}\notin\cB$. By the Hahn--Banach theorem there is a measure $\mu$ on $S$ with $\mu\perp\cB$ and $\int\ov{g_0}\,d\mu\ne0$; so $\ov\mu$ is not orthogonal to $\cB$. We normalise $\mu$ such that the functional $g\mapsto\int g\,d\ov\mu$ has the norm $1$ on $\cB$, and let $\lambda$ be a measure on $S$ with $\|\lambda\|=1$ and $\lambda-\ov\mu\perp\cB$. Choose $g_n\in\cB$ with $\|g_n\|\le1$ and $\int g_n\,d\lambda\to1$. Passing to convex combinations of tails and to a subsequence we get $f_i\in\cB$, $\|f_i\|\le1$, which converge $(|\mu|+|\lambda|)$-a.e. Let $F$ be the limit where it exists, and $F=0$ elsewhere. Then $F$ is a Borel function, $|F|\le1$ and $\int F\,d\lambda=1$. As $\|\lambda\|=1$, we have $F\lambda=|\lambda|$, and $|F|=1$ $|\lambda|$-a.e. Put
+\[
+\tau=\mu+F^2(\lambda-\ov\mu),\qquad E=\{|F|=1\}\subset S .
+\]
+Since $gf_i^j\in\cB$ for $g\in\cB$, $j\ge0$, dominated convergence gives
+\begin{equation}\label{eq:extremal}
+\int g\,\phi(F)\,d\tau=0\qquad(g\in\cB,\ \phi\in\AD).
+\end{equation}
+
+\emph{Step 2. Images under $F$.} For $g\in\cB$ the image $F(g\tau)$ is a measure on the closed disc $\ov\D$.
+
+(i) \emph{For $g\in\cB$ the restriction of $F(g\tau)$ to $\T$ is absolutely continuous.} Let $\sigma=F(g\tau)$, and let $\sigma'$ be the measure on $\T$ with $\int\phi\,d\sigma'=\int_\T\phi\,d\sigma+\int_\D\phi^{\mathrm P}\,d\sigma$ for $\phi\in C(\T)$, where $\phi^{\mathrm P}$ is the Poisson extension. By \eqref{eq:extremal} $\sigma'$ annihilates the disc algebra; so $\sigma'\ll m$ by the theorem of F.\ and M.~Riesz. The second summand has the density $\int_\D P_w(\cdot)\,d\sigma(w)\in L^1(m)$. So $\sigma|_\T\ll m$.
+
+In particular $F(\tau)|_\T=s_0m$ with $s_0\in L^1(\T)$. \emph{We have $s_0\ne0$}, because $\lambda$ is carried by $E$ up to a null set, and
+\[
+\int_\T\ov\zeta s_0\,dm=\int_E\ov F\,d\tau=\int_E\ov F\,d\mu+\int_EF\,d\lambda-\int_EF\,d\ov\mu=1+2i\,\Im\int_E\ov F\,d\mu\ne0 .
+\]
+
+(ii) \emph{There is $j\in\cI$ with $F(j^2\tau)|_\T\ne0$.} Write $f_i=c_i+j_i$ with $j_i\in\cI$, where $c_i=0$ if $1\in\cI$, and otherwise $|c_i|\le1$, because then $c+j\mapsto c$ is a character of $\cB$. We may assume that $c_i\to c$. If $F(j_i^2\tau)|_\T=0$ for all $i$, then $\int_E\phi(F)(f_i-c_i)^2d\tau=0$ for $\phi\in C(\T)$, and $i\to\infty$ gives $\int_\T\phi(\zeta)(\zeta-c)^2s_0\,dm=0$ for all $\phi\in C(\T)$. So $s_0=0$, a contradiction.
+
+(iii) \emph{There is $m_1\in\cM$ with $F(q^2m_1^2\tau)|_\T=s'm$, $s'\ne0$.} This follows from (ii), because $q\cM$ is dense in $\cI$ and $j\mapsto F(j^2\tau)|_\T$ is continuous for the norms; by (i) this measure is absolutely continuous, as $q^2m_1^2\in\cI$.
+
+\emph{Step 3. Localisation.} Let $\sigma_+=F(|\tau|)$, and write $\sigma_+|_\T=tm+\sigma_s$ with $t\in L^1(\T)$ and $\sigma_s\perp m$. Let $Q_w(\zeta)=(1-|w|^2)/|1-\ov w\zeta|^2$ for $|\zeta|\le1$; on $\T$ it is $P_w$. \emph{For almost every $u_0\in\T$ we have for $w=ru_0$, $r\to1$,}
+\begin{equation}\label{eq:local}
+\int P_w|s'-s'(u_0)|\,dm\to0,\quad\int P_w|t-t(u_0)|\,dm\to0,\quad\int P_w\,d\sigma_s\to0,\quad\int_\D Q_w\,d\sigma_+\to0 .
+\end{equation}
+The first three relations are standard. For the last one let $\zeta=|\zeta|v$, $v\in\T$. Then $|1-\ov wv|\le|1-\ov w\zeta|+|w|(1-|\zeta|)\le2|1-\ov w\zeta|$; so $Q_w(\zeta)\le4P_w(v)$. The part of $\sigma_+$ on $\{|\zeta|\le\varrho\}$, $\varrho<1$, contributes $O(1-r)$. The part on $\{\varrho<|\zeta|<1\}$ has a small mass if $\varrho$ is near $1$, and by the weak type $(1,1)$ estimate for the radial maximal function of the Poisson integrals of measures its contribution is small for all $r$, outside of a set of points $u_0$ of small measure.
+
+We fix a point $u_0$ with \eqref{eq:local}, $s'(u_0)\ne0$ and $t(u_0)<\infty$.
+
+\emph{Step 4. The operators.} Let $n\ge1$, $w=ru_0$, $\eta=h_w(F)$ and $\kap(\zeta)=(1-|w|^2)/(1-\ov w\zeta)^2$. Then $h_w$ and $\kap$ are in $\AD$, $|\kap|=Q_w$, and
+\begin{equation}\label{eq:kappa}
+\zeta\kap(\zeta)=P_w(\zeta)h_w(\zeta)\qquad(\zeta\in\T).
+\end{equation}
+Let $v_l=v_{n,l}$ be the coefficients of the kernel $V_n$. For $p\in A_n$, $g\in X$ and $x\in\T$ let $a_i(p)\in X$ and $b(g)\in A_{2n}$ be given by
+\[
+a_i(p)^\sim=\wt fm_1\cdot(p\circ h_w\circ f_i),\qquad b(g)(x)=\sum_{l=0}^{2n}v_lx^l\int\wt gu^\sh m_1q\cdot\ov\eta^{\,l+1}F\kap(F)\,d\tau .
+\]
+Here $p\circ h_w\in\AD$; so $p\circ h_w\circ f_i\in\cB\subset\cM$, with norm $\le\|p\|$. Hence $\wt fm_1\cdot(p\circ h_w\circ f_i)\in\cM\wt X\subset\wt X$, and $\|a_i\|\le\|f\|\|m_1\|$.
+
+\emph{The norm of $b$.} By \eqref{eq:module} $\wt gu^\sh=(ug)^\wedge\in\cM$, and $q\in\cI$; so $\mathsf g:=\wt gu^\sh m_1q\in\cI\subset\cB$, and \eqref{eq:extremal} gives $\int\mathsf g\,\eta^iF\kap(F)\,d\tau=0$ for $i\ge0$. We add these integrals with $i=l-1$ and with the factors $v_lx^{-l}$, $1\le l\le2n$, and get
+\[
+b(g)(x)=\int\mathsf g\,\mathcal W_x(\eta)\,F\kap(F)\,d\tau,\qquad\mathcal W_x(\eta)=\sum_{l=0}^{2n}v_lx^l\ov\eta^{\,l+1}+\sum_{l=1}^{2n}v_lx^{-l}\eta^{l-1}.
+\]
+If $|\eta|=1$, then $\mathcal W_x(\eta)=\ov\eta V_n(x\ov\eta)$; in all cases $|\mathcal W_x(\eta)|\le4n+1$. So by \eqref{eq:local}, and because $h_w(P_wm)=m$,
+\[
+\|b(g)\|\le\|\mathsf g\|\Bigl[\sup_{x\in\T}\int_\T|V_n(x\ov{h_w})|P_w\,d\sigma_++(4n+1)\int_\D Q_w\,d\sigma_+\Bigr]\le\|\mathsf g\|\bigl[3t(u_0)+o(1)\bigr]\qquad(r\to1),
+\]
+and $\|\mathsf g\|\le\|g\|\|u\|\|m_1\|\|q\|$.
+
+\emph{The products.} Let $0\le j\le n$. As $\wt fu^\sh=q$, we get for $i\to\infty$
+\[
+b(a_i(z^j))(x)\to\sum_{l=0}^{2n}v_lx^l\int q^2m_1^2\,\eta^j\,\ov\eta^{\,l+1}F\kap(F)\,d\tau
+\]
+uniformly in $x\in\T$. By \eqref{eq:kappa} the integrand is $q^2m_1^2\,\eta^{j-l}P_w(F)$ on $E$. So the integral is
+\[
+\int_\T h_w^{j-l}P_ws'\,dm+O\Bigl(\int_\D Q_w\,d\sigma_+\Bigr)=s'(u_0)\int_\T h_w^{j-l}P_w\,dm+o(1)=s'(u_0)\delta_{jl}+o(1)\qquad(r\to1).
+\]
+So for given $n$ and $\eps$ we choose first $r$ and then $i$, and get $a=a_i$ and $b$ with $\|ba-s'(u_0)\iota_n\|\le\eps$ on $A_n$. The product $\|a\|\|b\|$ is bounded by a constant which does not depend on $n$ and $\eps$. By (U2) the $A_n$ factor uniformly through $X$.
+\end{proof}
+
+\subsection{The module over the \texorpdfstring{$C^*$}{C*}-algebra}\label{subsec:module}
+
+\begin{lemma}\label{lem:Cmodule}
+If $\cI_q$ is self-adjoint for all $q=\wt fu^\sh$, $f\in X$, $u\in\cA$, then $\cC\wt X\subset\wt X$.
+\end{lemma}
+
+\begin{proof}
+(a) \emph{$\cC q\subset\cM$ for all $q=\wt fu^\sh$.} For $m\in\cM$ we have $mq\in\cI_q$, so $\ov{mq}\in\cI_q$ and $\ov m|q|^2=\ov{mq}\cdot q\in\cI_q$. As $\cC$ is the closed span of the products $m_1\ov{m_2}$, we get $\cC|q|^2\subset\cI_q$. As $\cI_q$ is a closed self-adjoint algebra, $t_n:=|q|^2/(|q|^2+1/n)$ belongs to $\cI_q$. Let $c\in\cC$. Since $(|q|^2+1/n)^{-1}=n(1-t_n)$, we have $ct_nq=c|q|^2\cdot n(q-t_nq)\in\cI_q$. As $t_nq\to q$ uniformly, $cq\in\cI_q\subset\cM$.
+
+(b) Let $X_0=\{g\in\wt X:\cC g\subset\wt X\}$, a closed $\cC$-module, and $I=\{c\in\cC:c\wt X\subset X_0\}$, a closed ideal of $\cC$. \emph{For $g\in X$ and $u\in\cA$ we have $\wt gu^\sh\in I$.} Indeed, for $f\in X$ and $c\in\cC$ we have $c\cdot\wt gu^\sh\cdot\wt f=(c\cdot\wt fu^\sh)\cdot\wt g\in\cM\wt X\subset\wt X$ by (a).
+
+(c) Let $\mu\in M(S)$, $\mu\perp\wt X$, and $c\in\cC$. We show that $c\mu\perp\wt X$; by the Hahn--Banach theorem this proves the lemma. Let $(e_i)$ be an increasing approximate unit of $I$, $0\le e_i\le1$. It increases to the indicator function of the open set $O=\{s:c'(s)\ne0\text{ for some }c'\in I\}$, because $e_ic'\to c'$ for $c'\in I$. As $|\mu|$ is regular, the integrals of an increasing net of continuous functions converge to the integral of the supremum; so $e_i\to\one_O$ in $L^1(|\mu|)$. For $f\in X$ the functions $e_i\wt f$ and $ce_i\wt f$ are in $X_0\subset\wt X$; so $\int e_i\wt f\,d\mu=\int ce_i\wt f\,d\mu=0$, and in the limit $\mu|_O\perp\wt X$ and $c\mu|_O\perp\wt X$. Hence also $\mu|_{S\setminus O}\perp\wt X$. By (b), if $s\notin O$, then $\wt g(s)u^\sh(s)=0$ for all $g\in X$, $u\in\cA$. So $S\setminus O$ is contained in the union of $Z_0=\{s:\wt g(s)=0\text{ for all }g\in X\}$ and $S_{\mathrm{deg}}$. The restrictions of $\mu$ to Borel subsets of $Z_0$, and their multiples, annihilate $\wt X$. So $\mu_1:=\mu|_{S\setminus(O\cup Z_0)}$ annihilates $\wt X$. It is carried by $S_{\mathrm{deg}}$, and $c\mu_1\perp\wt X$ by Lemma~\ref{lem:degenerate}. Together $c\mu\perp\wt X$.
+\end{proof}
+
+\subsection{A partition of unity, and the end of the proof of Theorem~\ref{thm:general}}\label{subsec:pou}
+Suppose that the $A_n$ do not factor uniformly through $X$. By Lemmas \ref{lem:ideals} and \ref{lem:Cmodule}
+\begin{equation}\label{eq:Cmod}
+\cC\wt X\subset\wt X .
+\end{equation}
+Let $\Omega$ be the maximal ideal space of $\cC$ and $p:S\to\Omega$ the natural map, which is continuous and onto; so $\cC=\{c\circ p:c\in C(\Omega)\}$. For $s,t\in S$ we have $p(s)=p(t)$ if and only if $\widehat h(s)=\widehat h(t)$ for all $h\in\cA$, i.e.\ if and only if $\nu_s$ and $\nu_t$ coincide on $\cA$. The supports $L_s$ are pairwise disjoint. So by Corollary~\ref{cor:three} \emph{every fibre $p^{-1}(\omega)$ has at most two points.}
+
+\begin{lemma}\label{lem:pou}
+For every finite-dimensional subspace $E\subset X$ and $\eps>0$ there are $M\in\N$ and operators $\alpha:X\to\li_M$, $\beta:\li_M\to X$ with $\|\alpha\|\le1$, $\|\beta\|\le1+\eps$ and $\|\beta\alpha f-f\|\le\eps\|f\|$ for $f\in E$.
+\end{lemma}
+
+\begin{proof}
+For $\omega\in\Omega$ the space $X_\omega$ of the restrictions $\wt f|_{p^{-1}(\omega)}$, $f\in X$, is a subspace of $\li_1$ or $\li_2$. So it is isometric to $\li_{\mathsf d}$ with $\mathsf d=\mathsf d(\omega)\in\{0,1,2\}$. Hence there are $E_1,\dots,E_{\mathsf d}\in\wt X$ and linear functionals $e_1^*,\dots,e_{\mathsf d}^*$ of norm $1$ on $X_\omega$ such that on $p^{-1}(\omega)$ we have $\max|\sum_ia_iE_i|=\max_i|a_i|$ for all $a\in\C^{\mathsf d}$, and $\wt f=\sum_ie_i^*(\wt f|_{p^{-1}(\omega)})E_i$ for $f\in X$. As $p$ is a closed map, there is an open set $O_\omega\ni\omega$ such that on $p^{-1}(O_\omega)$ we have $|\sum_ia_iE_i|\le(1+\eps)\max|a_i|$ for $a\in\C^{\mathsf d}$, and $|\wt f-\sum_ie_i^*(\wt f|_{p^{-1}(\omega)})E_i|\le\eps\|f\|$ for $f\in E$. Take a finite subcover $O_{\omega_j}$ and a partition of unity $\chi_j\in C(\Omega)$ subordinate to it, write $E_{ij},e_{ij}^*$ for the objects which belong to $\omega_j$, and put
+\[
+\alpha(f)=\bigl(e_{ij}^*(\wt f|_{p^{-1}(\omega_j)})\bigr)_{i,j},\qquad\beta(a)^\sim=\sum_j(\chi_j\circ p)\sum_ia_{ij}E_{ij}.
+\]
+By \eqref{eq:Cmod} $\beta(a)\in X$, and the estimates are clear.
+\end{proof}
+
+\emph{$X$ is $1$-injective.} Let $Y_0\subset Y_1$ be Banach spaces and $T:Y_0\to X$, $\|T\|\le1$. For a finite-dimensional $F\subset Y_0$ and $\eps>0$ take $\alpha,\beta$ from Lemma~\ref{lem:pou} with $E=T(F)$. By the Hahn--Banach theorem the $M$ coordinates of $\alpha T:Y_0\to\li_M$ extend to $Y_1$ with the same norms. So $\alpha T$ extends to an operator $Y_1\to\li_M$ of norm $\le1$. We compose it with $\beta$ and get $T_{F,\eps}:Y_1\to X$ with $\|T_{F,\eps}\|\le1+\eps$ and $\|T_{F,\eps}y-Ty\|\le\eps\|y\|$ for $y\in F$. Let $T':Y_1\to\cA$ be a pointwise \ws{} limit of the operators $T_{F,\eps}$ along an ultrafilter which refines the natural order of the pairs $(F,\eps)$; here we use that $\cA$ is \ws{} closed in $C(L)$. Then $\|T'\|\le1$ and $T'=T$ on $Y_0$. So $PT':Y_1\to X$ is an extension of $T$ with $\|PT'\|\le1$. This proves Theorem~\ref{thm:general}. \qed
+
+\subsection{Proof of Theorem~A: the range}\label{subsec:range}
+Let $P$ be a projection in $\Hi$ with $\|P\|=1$ and range $X\ne\{0\}$. By Proposition~\ref{prop:R} and Theorem~\ref{thm:general} with $\cA=\Hi\subset C(\Kk)$, either the $A_n$ factor uniformly through $X$, and then $X\cong\Hi$ by Theorem~B, or $X$ is $1$-injective.
+
+Let $X$ be $1$-injective. Then $X$ is isometric to $C(S')$ with $S'$ compact and extremally disconnected. If $\dim X=n<\infty$, then $X$ is isometric to $\li_n$. If $\dim X=\infty$, then $X\cong\li$ by the following remark:
+\begin{equation}\label{eq:inj}
+\text{\emph{an infinite-dimensional injective subspace of $L^\infty(\T)$ is isomorphic to $\li$.}}
+\end{equation}
+(A Banach space $X$ is \emph{injective} if all bounded operators $Y_0\to X$, $Y_0\subset Y_1$, have bounded extensions $Y_1\to X$.) Indeed, $L^\infty(\T)$ is the dual of the separable space $L^1(\T)$, so it is isometric to a subspace of $\li$. Hence $X$ is isometric to a subspace of $\li$, and this subspace is complemented, because $X$ is injective. The infinite-dimensional complemented subspaces of $\li$ are isomorphic to $\li$ (Lindenstrauss \cite{Li67}).
+
+The two cases exclude each other, because \emph{$\Hi$ is not injective.} Otherwise there would be a bounded projection of $L^\infty(\T)$ onto $\Hi$. By averaging over the rotations (Rudin \cite{Ru62}) we would get a bounded operator from $C(\T)$ to $\Hi$ which commutes with the rotations and is the identity on $\AD$. It maps $z^n$ to $z^n$ for $n\ge0$ and to $0$ for $n<0$; so on trigonometric polynomials it is the Riesz projection. But the Riesz projection is not bounded in the sup norm.
+
+The statement on the kernel is proved in Section~\ref{subsec:thmC}. \qed
+
+\subsection{Proof of Corollary~\ref{cor:fixed}}\label{subsec:fixed}
+The operator $S$ of the example is \ws{} continuous. Indeed, a bounded sequence in $\Hi$ converges \ws{} if and only if it converges at every point of $\D$; this is enough by the Krein--\v Smulian theorem, because the ball of $\Hi$ is \ws{} metrizable. Let $\LIM$ be an invariant mean on $\cS$, which exists because $\cS$ is commutative, and let
+\[
+\langle Qf,x\rangle=\LIM_S\,\langle Sf,x\rangle\qquad(f\in\Hi,\ x\in L^1(\T)/\Ho).
+\]
+Then $Q$ is a contraction of $\Hi$, $Qf=f$ for $f\in X$, and $S(Qf)=Qf$ for all $S\in\cS$, because $S$ is \ws{} continuous and the mean is invariant. So $Q$ is a projection onto $X$, and Theorem~A applies if $X\ne\{0\}$. \qed
+
+\subsection{Proof of Corollary~\ref{cor:infimum}}\label{subsec:infimum}
+Let $P_j$, $j\ge1$, be projections of $\Hi$ onto $X$ with $\|P_j\|\to1$, let $i_X:X\to\Hi$ be the inclusion, and let $\cU$ be a free ultrafilter on $\N$. For $h\in\Hi$ let $R(h)\in X^{**}$ be given by $\langle R(h),x^*\rangle=\lim_{j\to\cU}\langle P_jh,x^*\rangle$, $x^*\in X^*$. Then $\|R\|\le1$, and $R(f)=f$ for $f\in X$ (we regard $X$ as a subspace of $X^{**}$). For $x^*\in X^*$ let $R^tx^*\in(\Hi)^*$ be the functional $h\mapsto\langle R(h),x^*\rangle$, and let $Q=(R^t)^*:(\Hi)^{**}\to X^{**}$. So $\|Q\|\le1$. Let $J=i_X^{**}:X^{**}\to(\Hi)^{**}$; this is an isometric embedding. For $x^{**}\in X^{**}$ and $x^*\in X^*$ we have
+\[
+\langle QJx^{**},x^*\rangle=\langle Jx^{**},R^tx^*\rangle=\langle x^{**},(R^tx^*)|_X\rangle=\langle x^{**},x^*\rangle ,
+\]
+since $\langle R(f),x^*\rangle=\langle f,x^*\rangle$ for $f\in X$. So $QJ=\id$, and $JQ$ is a projection of norm one of $(\Hi)^{**}$ onto the space $J(X^{**})$, which is isometric to $X^{**}$. By Proposition~\ref{prop:R} and Theorem~\ref{thm:general} with $\cA=(\Hi)^{**}$, the $A_n$ factor uniformly through $X^{**}$, or $X^{**}$ is $1$-injective.
+
+\emph{First case: the $A_n$ factor uniformly through $X^{**}$.} We show that they factor uniformly through $X$; then $X\cong\Hi$ by Theorem~B. By (U5) let $a:A_n\to X^{**}$ and $b:X^{**}\to A_{2n}$ be given. By the principle of local reflexivity for $X^*$, applied to the finite-dimensional subspace $b^*(A_{2n}^*)$ of $(X^*)^{**}$, there is a \ws{} continuous operator $b':X^{**}\to A_{2n}$ with $b'=b$ on the finite-dimensional space $a(A_n)$ and $\|b'\|\le2\|b\|$. It is given by finitely many elements $x_i^*$ of $X^*$. By the principle of local reflexivity for $X$ there is $a':A_n\to X$ with $\|a'\|\le2\|a\|$ and $\langle a'p,x_i^*\rangle=\langle ap,x_i^*\rangle$ for $p\in A_n$ and all $i$. So $b'a'=b'a=ba$.
+
+\emph{Second case: $X^{**}$ is $1$-injective.} \emph{Then $X$ is $(1+\eps)$-injective for every $\eps>0$}, i.e.\ every operator $T:Y_0\to X$ with $\|T\|\le1$ has, for every Banach space $Y_1\supset Y_0$, an extension $Y_1\to X$ of norm $\le1+\eps$. Indeed, $T:Y_0\to X\subset X^{**}$ extends to $T_1:Y_1\to X^{**}$ with $\|T_1\|\le1$. As $\Hi$ is a dual space, there is a contraction $\pi_0:(\Hi)^{**}\to\Hi$ which is the identity on $\Hi$. So $P_j\pi_0JT_1:Y_1\to X$ is an extension of $T$ of norm $\le\|P_j\|$.
+
+If $\dim X=n<\infty$, then $X=X^{**}$ is $1$-injective, hence isometric to $\li_n$. If $\dim X=\infty$, then $X\cong\li$ by \eqref{eq:inj}. By a theorem of Kania and Lewicki \cite[Theorem~A]{KL26} a complex Banach space which is $(1+\eps)$-injective for every $\eps>0$ is $1$-injective. (There these properties are defined with projections onto $X$ from the spaces which contain~$X$. The definitions are equivalent, because $X$ is isometric to a subspace of some $\li(\Gamma)$, and $\li(\Gamma)$ is $1$-injective.) So $X$ is $1$-injective. Hence $\id_X$ extends to a projection of norm one of $\Hi$ onto $X$, and the infimum is attained. The two cases exclude each other, because $\Hi$ is not injective. \qed
+
+\begin{remark}\label{rem:KL}
+The theorem of Kania and Lewicki is used only for the last two statements, i.e.\ for ``$X$ is $1$-injective'' if $\dim X=\infty$, and for ``the infimum is attained''. For spaces $X$ for which $X^{**}$ is known to be $1$-injective, as in our case, a complete proof is written in the appendix of the supplement \texttt{NOTE-}\allowbreak\texttt{NORM-}\allowbreak\texttt{CLOSE-}\allowbreak\texttt{TO-}\allowbreak\texttt{ONE-}\allowbreak\texttt{AND-}\allowbreak\texttt{DISC-}\allowbreak\texttt{ALGEBRA.md} (see Section~\ref{subsec:further}).
+\end{remark}
+\section{Atoms on the diagonal and the Daugavet equation}\label{sec:atoms}
+
+In this section $T$ is an operator in $\Hi$. We fix Borel representatives of the boundary functions; those of inner functions have modulus $1$ everywhere on~$\T$. An \emph{atom} of $\mu\in M(\T)$ is a point $\eta$ with $\mu(\{\eta\})\ne0$, and $\mu|_B$ is the restriction of $\mu$ to a Borel set~$B$.
+
+\subsection{Representing measures}\label{subsec:repr}
+
+\begin{lemma}\label{lem:repr}
+Let $T\in L(\Hi)$. There are $\mu_\zeta\in M(\T)$ $(\zeta\in\T)$ with $\|\mu_\zeta\|\le\|T\|$ such that $\zeta\mapsto\int g\,d\mu_\zeta$ is a Borel function for every bounded Borel function $g$ on $\T$, and
+\begin{equation}\label{eq:repr}
+Tf(\zeta)=\int f\,d\mu_\zeta\qquad\text{for a.e. }\zeta,\ \text{ for every }f\in\AD .
+\end{equation}
+For every Borel map $\phi:\T\to\T$ we have
+\begin{equation}\label{eq:atomlim}
+\mu_\zeta(\{\phi(\zeta)\})=\lim_{M\to\infty}\frac1M\sum_{n=1}^M\ov{\phi(\zeta)}^{\,n}\,(Tz^n)(\zeta)\qquad\text{for a.e. }\zeta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+$L^\infty(\T)$ is $1$-injective; so $T|_{\AD}$ has an extension $\wt T:C(\T)\to L^\infty(\T)$ with $\|\wt T\|\le\|T\|$. Let $\mathfrak Q$ be the $\mathbb Q(i)$-span of a dense sequence in $C(\T)$, and choose Borel representatives of $\wt Tg$, $g\in\mathfrak Q$. Outside of a Borel null set $N_0$ the map $g\mapsto\wt Tg(\zeta)$, $g\in\mathfrak Q$, is $\mathbb Q(i)$-linear and $|\wt Tg(\zeta)|\le\|T\|\|g\|$; so it extends to a functional $\mu_\zeta\in C(\T)^*$. Put $\mu_\zeta=0$ for $\zeta\in N_0$. The measurability holds for $g\in C(\T)$ (limits), and then for bounded Borel functions $g$ (monotone class theorem). \eqref{eq:repr} is clear. For fixed $\zeta$ the functions $\eta\mapsto\frac1M\sum_{n\le M}(\eta\,\ov{\phi(\zeta)})^n$ tend boundedly to the indicator function of $\{\phi(\zeta)\}$. So \eqref{eq:atomlim} follows from \eqref{eq:repr}.
+\end{proof}
+
+We say that a family $(\mu_\zeta)$ \emph{represents} $T$ if $\sup_\zeta\|\mu_\zeta\|<\infty$, $\zeta\mapsto\int g\,d\mu_\zeta$ is Borel for bounded Borel functions $g$, and \eqref{eq:repr} holds. (It is unique up to elements of $\Ho m$, by the theorem of F.\ and M.~Riesz.) Formula \eqref{eq:atomlim} holds for every such family. For every Borel set $B$ the function $\zeta\mapsto|\mu_\zeta|(B)$ is Borel: for open $B$ it is the supremum of countably many functions $|\int g\,d\mu_\zeta|$ with $g\in C(\T)$, $|g|\le\one_B$; then use the monotone class theorem. In the same way $\zeta\mapsto\int F(\zeta,\eta)\,d|\mu_\zeta|(\eta)$ is Borel for every bounded Borel function $F$ on $\T\times\T$. Let
+\[
+\lambda_T(B)=\int|\mu_\zeta|(B)\,dm(\zeta);
+\]
+this is a finite positive Borel measure on $\T$. It depends on the choice of the family, which is fixed in each proof.
+
+\begin{proposition}\label{prop:atoms}
+Let $T\in L(\Hi)$ be represented by $(\mu_\zeta)$. Let $A\subset\T$ be a Borel set with $m(A)>0$, and let $\phi:A\to\T$ be a Borel map such that $c(\zeta):=\mu_\zeta(\{\phi(\zeta)\})\ne0$ for all $\zeta\in A$ and $\phi(m|_A)\ll m$. Then the $A_k$ factor uniformly through~$T$.
+\end{proposition}
+
+\begin{proof}
+Let $C\ge\max(1,\|T\|)$ and $\|\mu_\zeta\|\le C$ for all $\zeta$. The functions $c(\zeta)$ and $t_j(\zeta)=|\mu_\zeta|\{\eta:0<|\eta-\phi(\zeta)|<1/j\}$ are Borel functions on $A$, and $t_j\downarrow0$ for $j\to\infty$. By the theorems of Egorov and Lusin we may make $A$ smaller and assume that $A$ is compact, $\phi$ and $c$ are continuous on $A$, and $t_j\to0$ uniformly on $A$. Let $\zeta_0\in A$ be a density point of $A$, $\eta_0=\phi(\zeta_0)$ and $c_0=c(\zeta_0)$. So $c_0\ne0$, and $c_0$ and $C$ do not depend on~$k$.
+
+Fix $k$. As $|V_k|$ is a Lipschitz function on $\T$, we have $|V_k(x)|=\sum_iW_ix^i$ with $\sum_i|W_i|<\infty$, and $0\le W_0=\|V_k\|_1\le3$. Choose $K\ge2k$ with $\sum_{|i|>K}|W_i|\le1$, and then $\eps\in(0,1)$, which will be small. After this choose
+
+$\bullet$ $j$ with $t_j\le\eps$ on $A$;
+
+$\bullet$ $N$ such that $F(z)=\bigl(\frac{1+\ov{\eta_0}z}2\bigr)^N$ satisfies $|F(\eta)|\le\eps$ for $\eta\in\T$, $|\eta-\eta_0|\ge\frac1{2j}$;
+
+$\bullet$ an open arc $O\ni\zeta_0$ with $|\phi-\eta_0|<\frac1{2j}$, $|F\circ\phi-1|\le\eps$ and $|c-c_0|\le\eps$ on $A\cap O$;
+
+$\bullet$ $w=r\zeta_0$ such that $\int_{\T\setminus(A\cap O)}P_w\,dm\le\eps$ (this is possible, because $\zeta_0$ is a density point);
+
+$\bullet$ $n\ge1$, see (2) below.
+
+\noindent Let $\sigma=\one_{A\cap O}P_wm$; so $1-\eps\le\sigma(\T)\le1$.
+
+(1) \emph{For $f\in\AD$ with $\|f\|\le1$ we have $|T(Ff)-c_0\,f\circ\phi|\le(2C+2)\eps$ a.e.\ on $A\cap O$.} We have $T(Ff)(\zeta)=\int Ff\,d\mu_\zeta$. The atom at $\phi(\zeta)$ gives an error $\le C\eps+\eps$. The set $\{0<|\eta-\phi(\zeta)|<1/j\}$ gives at most $\eps$. If $|\eta-\phi(\zeta)|\ge1/j$, then $|\eta-\eta_0|\ge\frac1{2j}$ and $|F(\eta)|\le\eps$; this part gives at most $C\eps$.
+
+(2) \emph{We can choose $n$ such that $|\int\phi^{ni}d\sigma|\le\eps$ and $|\int g\phi^{ni}\,d\sigma|\le C_2\eps$ for $1\le i\le K$ and all $g\in\Hi$ with $\|g\|\le1$, where $C_2=(7C+4)/|c_0|$.} As $\phi(\sigma)\ll m$, the first inequality holds for large $n$ by the Riemann--Lebesgue lemma. By (1)
+\[
+\Bigl|\int g\,T(Fz^{ni})\,P_w\,dm-c_0\int g\phi^{ni}\,d\sigma\Bigr|\le(2C+2)\eps+C\eps .
+\]
+The first integral is equal to $g(w)\cdot T(Fz^{ni})(w)$, because $g\,T(Fz^{ni})\in\Hi$. With $g=1$ we get $|T(Fz^{ni})(w)|\le(4C+2)\eps$, since $|c_0|\le C$; and then $|c_0||\int g\phi^{ni}\,d\sigma|\le(7C+4)\eps$ for all~$g$.
+
+(3) For $f\in A_k$ and $g\in\Hi$ let
+\[
+a(f)=F\cdot f(z^n),\qquad b(g)=\sum_{l=0}^{2k}v_l\Bigl[\int g\,\phi^{-nl}\,d\sigma\Bigr]z^l .
+\]
+Then $\|a\|\le1$. By (2) we have for $|x|=1$
+\[
+\Bigl|\sum_{|l|\le2k}v_lx^l\int g\,\phi^{-nl}\,d\sigma\Bigr|\le\|g\|\int|V_k(x\phi^{-n})|\,d\sigma\le\|g\|\Bigl(W_0+\eps\sum_i|W_i|+1\Bigr)\le5\|g\|
+\]
+if $\eps\sum_i|W_i|\le1$. By (2) the terms with $l<0$ are together at most $2kC_2\eps\|g\|\le\|g\|$ if $\eps$ is small. So $\|b\|\le6$.
+
+(4) Let $0\le i\le k$ and $0\le l\le2k$. By (1) the coefficient of $z^l$ in $bTa(z^i)$ differs from $v_lc_0\int\phi^{n(i-l)}d\sigma$ by at most $(2C+2)\eps$. By the choice of $n$, and since $|i-l|\le2k\le K$ and $v_i=1$, this number differs from $c_0\delta_{il}$ by at most $C\eps$. So
+\[
+\|bTa-c_0\iota_k\|\le(k+1)(2k+1)(3C+2)\,\eps\qquad\text{on }A_k .
+\]
+Here $\eps$ is arbitrarily small, $\|a\|\|b\|\le6$, and $c_0$ does not depend on $k$. By (U2) the $A_k$ factor uniformly through~$T$.
+\end{proof}
+
+\begin{lemma}\label{lem:choice}
+Let $T\in L(\Hi)$ be represented by $(\mu_\zeta)$, and let $N\subset\T$ be a Borel set such that $\lambda_T(B\setminus N)=0$ for all Borel sets $B$ with $m(B)=0$. Suppose that $\mu_\zeta$ has an atom outside of $N$ for all $\zeta$ in a set of positive measure. Then the $A_k$ factor uniformly through~$T$.
+\end{lemma}
+
+\begin{proof}
+For $l=0,1,2,\dots$ we divide $\T$ into the $2^l$ dyadic arcs $\{e^{2\pi it}:j\le2^lt<j+1\}$, $0\le j<2^l$, of level~$l$. For a dyadic arc $J$ and $\zeta\in\T$ let
+\[
+c_J(\zeta)=\lim_{l\to\infty}\max\bigl\{|\mu_\zeta|(J'\setminus N):J'\subset J\text{ is a dyadic arc of level }l\bigr\}.
+\]
+The maxima decrease when $l$ increases. So $c_J$ is a Borel function, $c_J(\zeta)\le|\mu_\zeta|(J\setminus N)$, and $c_J=\max(c_{J'},c_{J''})$ if $J'$ and $J''$ are the two halves of~$J$. If $\mu_\zeta$ has an atom $\eta\notin N$, then $c_\T(\zeta)\ge|\mu_\zeta(\{\eta\})|>0$. So by hypothesis there is $s_0>0$ such that $A=\{\zeta:c_\T(\zeta)\ge s_0\}$ has positive measure. For $\zeta\in A$ let $J_0(\zeta)=\T$, and for $l\ge1$ let $J_l(\zeta)$ be the first one of the two halves $J$ of $J_{l-1}(\zeta)$ for which $c_J(\zeta)\ge s_0$. Then $|\mu_\zeta|(J_l(\zeta)\setminus N)\ge s_0$ for all $l$. Hence $\bigcap_lJ_l(\zeta)$ consists of one point $\phi(\zeta)$, and we have $\phi(\zeta)\notin N$ and $|\mu_\zeta(\{\phi(\zeta)\})|\ge s_0$. The map $\phi:A\to\T$ is a Borel map: it is the uniform limit of the maps which send $\zeta$ to the initial point of $J_l(\zeta)$, and these are Borel maps with finitely many values. If $m(B)=0$, then
+\[
+s_0\,m\{\zeta\in A:\phi(\zeta)\in B\}\le\int|\mu_\zeta|(B\setminus N)\,dm(\zeta)=\lambda_T(B\setminus N)=0 .
+\]
+So $\phi(m|_A)\ll m$, and Proposition~\ref{prop:atoms} applies.
+\end{proof}
+
+\subsection{\texorpdfstring{Weak$^*$}{Weak*} continuous operators}\label{subsec:wstar}
+
+\begin{lemma}\label{lem:wstar}
+Let $T\in L(\Hi)$ be \ws{} continuous. Then $\lambda_T\ll m$, and \eqref{eq:repr} holds for every $f\in\Hi$ \textup(with any Borel representative of $f$ on $\T$\textup). Hence, if $\vartheta$ is an inner function which is not constant, then the measures $\vartheta(\mu_\zeta)$ represent $TC_\vartheta$.
+\end{lemma}
+
+\begin{proof}
+Let $N\subset\T$ be compact with $m(N)=0$. By Fatou's theorem there is $p\in\AD$ with $p=1$ on $N$ and $|p|<1$ on $\ov\D\setminus N$. Let $f\in\AD$. Then $p^nf\to0$ \ws, so $T(p^nf)\to0$ \ws. On the other hand $T(p^nf)(\zeta)=\int p^nf\,d\mu_\zeta\to\int_Nf\,d\mu_\zeta$ boundedly for a.e.\ $\zeta$. So $\int_Nf\,d\mu_\zeta=0$ a.e. We use this for a countable dense set of functions $f$ and see that $\mu_\zeta|_N$ annihilates $\AD$ for a.e.\ $\zeta$. By the theorem of F.\ and M.~Riesz it is absolutely continuous, hence $0$. So $\lambda_T(N)=0$ for all compact null sets, and $\lambda_T\ll m$ by regularity.
+
+Consequently, if $m(B)=0$, then $|\mu_\zeta|(B)=0$ for a.e.\ $\zeta$. Let $f\in\Hi$ and $f_n(z)=f((1-\frac1n)z)$. For a.e.\ $\zeta$ we have $f_n\to f$ $|\mu_\zeta|$-a.e.; so $Tf_n(\zeta)=\int f_n\,d\mu_\zeta\to\int f\,d\mu_\zeta$ boundedly. As $Tf_n\to Tf$ \ws, we get $Tf(\zeta)=\int f\,d\mu_\zeta$ a.e. The last statement follows, since $f\circ\vartheta\in\Hi$ for $f\in\AD$.
+\end{proof}
+
+\subsection{A criterion for general operators}\label{subsec:criterion}
+
+\begin{proposition}\label{prop:JM}
+Let $T\in L(\Hi)$, let $\psi\in\Hi$ be not constant with $\|\psi\|\le1$, let $E\subset\T$ be a Borel set with $|\psi|=1$ on $E$, and let $c_n\in\C$, $|c_n|\le1$ $(n\ge1)$. If
+\[
+J_M=\int_E\Bigl|\frac1M\sum_{n=1}^Mc_n\,\ov\psi^{\,n}\,Tz^n\Bigr|\,dm
+\]
+does not tend to $0$ as $M\to\infty$, then the identity of $\Hi$ factors through~$T$.
+\end{proposition}
+
+\begin{proof}
+Let $(\mu_\zeta)$ represent $T$. Let $N$ be a Borel set with $m(N)=0$ which carries the singular part of $\lambda_T$. Changing $N$ by a $\lambda_T$-null set we may assume that $N=\bigcup N_i$ with compact sets $N_1\subset N_2\subset\cdots$. If $m(B)=0$, then $\lambda_T(B\setminus N)=0$. Let $p_i\in\AD$ with $p_i=1$ on $N_i$ and $|p_i|<1$ on $\ov\D\setminus N_i$.
+
+(1) \emph{For every $i$ there are a finite positive measure $\lambda_i$ on $N_i$ and $k_i\in L^1(m\times\lambda_i)$ with $\mu_\zeta|_{N_i}=k_i(\zeta,\cdot)\lambda_i$ for a.e.\ $\zeta$.} For $f\in\AD$ the function $\zeta\mapsto\int_{N_i}f\,d\mu_\zeta$ is the bounded a.e.\ limit of $T(p_i^nf)$, $n\to\infty$; so it belongs to $\Hi$. It depends only on $f|_{N_i}$, and by the theorem of Rudin and Carleson \cite{Ru56,Ca56} every $g\in C(N_i)$ is the restriction of a function $f\in\AD$ with $\|f\|=\|g\|$. So $V^{(i)}g(\zeta)=\int_{N_i}g\,d\mu_\zeta$ defines a bounded operator $V^{(i)}:C(N_i)\to\Hi$. For $n\ge0$ let $a_n\in M(N_i)$ be the measure for which $\int g\,da_n$ is the $n$-th Fourier coefficient of $V^{(i)}g$; so $\|a_n\|\le\|V^{(i)}\|$. Let $\lambda_i=\sum_n(n+1)^{-2}|a_n|$, $a_n=\alpha_n\lambda_i$ with $|\alpha_n|\le(n+1)^2$, and $q_t(z)=\sum_n\alpha_n(t)z^n$ $(t\in N_i,z\in\D)$. For $r<1$
+\[
+\int\|q_t(r\,\cdot)\|_{L^1(m)}\,d\lambda_i(t)=\int_\T\Bigl\|\sum_nr^n\zeta^na_n\Bigr\|_{M(N_i)}dm(\zeta)\le\|V^{(i)}\|,
+\]
+because $\int g\,d(\sum_nr^n\zeta^na_n)=(V^{(i)}g)(r\zeta)$. For $r\uparrow1$ we see that $q_t\in H^1$ for $\lambda_i$-a.e.\ $t$ and $\int\|q_t\|_{H^1}d\lambda_i(t)\le\|V^{(i)}\|$. Let $k_i(\cdot,t)$ be the boundary function of $q_t$, more exactly $k_i(\zeta,t)=\lim_jq_t((1-\frac1j)\zeta)$ where the limit exists, and $0$ elsewhere; this is a Borel function. For $g\in C(N_i)$ the function $\int g(t)k_i(\cdot,t)\,d\lambda_i(t)\in L^1(m)$ has the same Fourier coefficients as $V^{(i)}g$ (those with $n<0$ are $0$ for both). So the two functions are equal a.e.; use this for a countable dense set of functions~$g$.
+
+(2) \emph{The set $N$ does not contribute.} Let $K_M(\zeta,t)=\frac1M\sum_{n\le M}c_nt^n\,\ov{\psi(\zeta)}^{\,n}$ for $\zeta\in E$, $t\in\T$; so $|K_M|\le1$. The image of $m|_E$ under $\psi$ is absolutely continuous. Indeed, if $B\subset\T$ is compact, $m(B)=0$, and $p\in\AD$ is equal to $1$ on $B$ and $|p|<1$ on $\ov\D\setminus B$, then $p^n\circ\psi\to0$ \ws, and $p^n\circ\psi\to\one_{\{\psi\in B\}}$ boundedly a.e.\ on $\T$; so $m\{\psi\in B\}=0$. For fixed $t$ the function $x\mapsto\frac1M\sum_{n\le M}c_nt^n\ov x^{\,n}$ has norm $\le M^{-1/2}$ in $L^2(m)$. So $K_M(\cdot,t)\to0$ in measure on $E$ for every $t$. Hence $K_M\to0$ in measure with respect to $m|_E\times\lambda_i$, and
+\[
+\int_E\Bigl|\int_{N_i}K_M(\zeta,t)\,d\mu_\zeta(t)\Bigr|\,dm(\zeta)\le\int\int_E|K_M||k_i|\,dm\,d\lambda_i\to0\qquad(M\to\infty).
+\]
+As $\lambda_T(N\setminus N_i)\to0$ for $i\to\infty$, the same holds with $N$ in the place of $N_i$.
+
+(3) The function in $J_M$ is $|\int K_M(\zeta,t)\,d\mu_\zeta(t)|$ a.e. So by (2) the numbers
+\[
+\int_E\Bigl|\int_{\T\setminus N}K_M(\zeta,t)\,d\mu_\zeta(t)\Bigr|\,dm(\zeta)
+\]
+do not tend to $0$. They are at most
+\[
+\int_\T\Bigl(\frac1M\sum_{n=1}^M\Bigl|\int_{\T\setminus N}t^n\,d\mu_\zeta(t)\Bigr|^2\Bigr)^{1/2}dm(\zeta)\ \to\ \int_\T\Bigl(\sum_{\eta\notin N}|\mu_\zeta(\{\eta\})|^2\Bigr)^{1/2}dm(\zeta)
+\]
+by the Cauchy--Schwarz inequality, by Wiener's theorem and by dominated convergence. So the last integral is not $0$, and $\mu_\zeta$ has an atom outside of $N$ for all $\zeta$ in a set of positive measure. By Lemma~\ref{lem:choice} the $A_k$ factor uniformly through $T$, and we apply Theorem~B.
+\end{proof}
+
+\subsection{Proof of Theorem~C, and the kernel in Theorem~A}\label{subsec:thmC}
+
+\emph{Proof of} (a). By Lemma~\ref{lem:wstar} the operator $TC_\vartheta$, which is \ws{} continuous, is represented by the measures $\vartheta(\mu_\zeta)$, and $\lambda_{TC_\vartheta}\ll m$. For a.e.\ $\zeta$ we have $T(\vartheta^n)(\zeta)=\int x^n\,d\vartheta(\mu_\zeta)(x)$ for all $n\ge1$; so by Wiener's theorem
+\[
+\frac1M\sum_{n=1}^M|T(\vartheta^n)(\zeta)|^2\to\sum_x|\vartheta(\mu_\zeta)(\{x\})|^2=D(\zeta).
+\]
+Hence $D(\zeta)\ne0$ if and only if $\vartheta(\mu_\zeta)$ has an atom, and $\int D\,dm=\lim\frac1M\sum_{n\le M}\|T(\vartheta^n)\|_2^2$ by dominated convergence. If $D\ne0$ on a set of positive measure, then by Lemma~\ref{lem:choice}, applied to $TC_\vartheta$ and $N=\emptyset$, the $A_k$ factor uniformly through $TC_\vartheta$. By Theorem~B the identity factors through $TC_\vartheta$, hence through~$T$.
+
+\emph{Proof of} (b). By \eqref{eq:atomlim} the limit $\rho(\zeta)$ exists a.e.\ and is equal to $\mu_\zeta(\{\vartheta(\zeta)\})$. Suppose that $\rho\ne0$ on a Borel set $A$ of positive measure. We have $\vartheta(m|_A)\le\vartheta(m)=P_{\vartheta(0)}m\ll m$. So by Proposition~\ref{prop:atoms} with $\phi=\vartheta|_A$ the $A_k$ factor uniformly through $T$. Apply Theorem~B.
+
+\emph{Proof of} (c). If $X\not\cong\Hi$, then by (P) the identity does not factor through $P$, hence not through $bPa$. Apply (a) and (b) to $bPa$.
+
+\emph{Proof of} (d). Let $|\psi|=1$ on $E$, $m(E)>0$, $T=PM_fC_\psi$, and $c_n=1$ for $n\in\cN$, $c_n=0$ for $n\notin\cN$. Then $Tz^n=P(f\psi^n)=f\psi^n-(I-P)(f\psi^n)$ and $\|(I-P)(f\psi^n)\|\le\|I-P\|\dist(f\psi^n,X)$. So in Proposition~\ref{prop:JM}
+\[
+J_M=\frac{|\cN\cap[1,M]|}M\int_E|f|\,dm+o(1).
+\]
+This does not tend to $0$, because $f\ne0$ a.e.\ and $\cN$ has positive upper density. So the identity factors through $T$, hence through $P$, and $X\cong\Hi$ by~(P).
+
+Now let $P$ be \ws{} continuous, let $\psi=\vartheta$ be inner, and let $(x_n)_{n\in\cN}$ be as in the last sentence of (d). Put $T=PM_f$ and $y_n=f\vartheta^n-x_n$; so $T(\vartheta^n)=P(x_n)+P(y_n)=x_n+Py_n$. By Lemma~\ref{lem:wstar} $\|Py_n\|_1\le\int|y_n|\,d\lambda_P$. As $\lambda_P\ll m$, the $y_n$ are uniformly bounded and $\|y_n\|_2\to0$ for $n\to\infty$, $n\in\cN$, this tends to $0$. Hence $\|Py_n\|_2^2\le\|P\|\sup_j\|y_j\|\cdot\|Py_n\|_1\to0$. So $\|T(\vartheta^n)-f\vartheta^n\|_2\to0$, and $\|f\vartheta^n\|_2=\|f\|_2>0$. As $\cN$ has positive upper density, $\frac1M\sum_{n\le M}\|T(\vartheta^n)\|_2^2$ does not tend to $0$. By (a) the identity factors through $T$, hence through $P$, and $X\cong\Hi$ by~(P).
+
+\emph{Proof of} (e). For $\lambda\ne0$ the identity factors through $\lambda T$ if and only if it factors through $T$; so let $\lambda=1$. The inequality $\|I+T\|\le1+\|T\|$ is clear. Let $\theta$ be an inner function which is not constant, and let $(\mu_\zeta)$ represent $TC_\theta$. The identity does not factor through $TC_\theta$. So by (b), applied to $TC_\theta$ and $\vartheta=\theta$, we have $\mu_\zeta(\{\theta(\zeta)\})=0$ for a.e.~$\zeta$. For $f\in\AD$
+\[
+\bigl((I+T)(f\circ\theta)\bigr)(\zeta)=\int f\,d(\delta_{\theta(\zeta)}+\mu_\zeta)\qquad\text{for a.e. }\zeta .
+\]
+We take $f$ in a countable dense subset of the unit ball of $\AD$ and see that for a.e.\ $\zeta$ the norm of the functional $\delta_{\theta(\zeta)}+\mu_\zeta$ in $\AD^*$ is $\le\|I+T\|$. By the theorem of F.\ and M.~Riesz $\AD^*=M(\T)/(\Ho m)$ is the $\ell^1$-sum of $L^1(\T)/\Ho$ and of the space of the singular measures. The measure $\delta_{\theta(\zeta)}$ and the singular part of $\mu_\zeta$ are mutually singular, because $\mu_\zeta(\{\theta(\zeta)\})=0$. So this norm is equal to $1+\|\mu_\zeta\|_{\AD^*}$. Hence $|(T\theta)(\zeta)|=|\int z\,d\mu_\zeta|\le\|\mu_\zeta\|_{\AD^*}\le\|I+T\|-1$ for a.e.\ $\zeta$, that is,
+\begin{equation}\label{eq:inner}
+\|T\theta\|\le\|I+T\|-1\qquad\text{for every inner function }\theta\text{ which is not constant.}
+\end{equation}
+By Marshall's theorem \cite{Ma76} the closed unit ball of $\Hi$ is the norm closed convex hull of the Blaschke products. Here we may omit the constants: a constant $c$ with $|c|<1$ is the mean value over $t\in[0,2\pi]$ of the inner functions $(c+e^{it}z)/(1+\ov ce^{it}z)$, which depend continuously on $t$; and a constant $c$ with $|c|=1$ is the limit of the constants $rc$, $r\to1$. As $\{h\in\Hi:\|Th\|\le\|I+T\|-1\}$ is convex and closed, \eqref{eq:inner} gives $\|T\|\le\|I+T\|-1$. The second form of the statement follows with $T=S-I$. (A shorter proof of (e), in which (b) is used only for $\vartheta(z)=z$ and Marshall's theorem is not needed, was found in the third audit of this paper: \texttt{AUDIT-}\allowbreak\texttt{PAPER-}\allowbreak\texttt{PROJECTIONS-}\allowbreak\texttt{OF-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{3.md}, Section~8.1.)
+
+\emph{Proof of} (f). If $P\Hi\not\cong\Hi$, then by (P) the identity does not factor through $P$, and (e) with $\lambda=-1$ gives $\|I-P\|=1+\|P\|\ge2$. This proves the first statement. If $\|I-P\|=2$ and $P\Hi\not\cong\Hi$, it follows that $\|P\|=1$, and the part of Theorem~A which was proved in Section~\ref{subsec:range} says that $P\Hi$ is $1$-injective.
+
+\emph{Proof of} (g). For the kernels apply (f) to $I-P$. Let $P=(I\pm U)/2$; this is a projection, $\pm U=2P-I$, and $P\Hi=\{f:Uf=\pm f\}$. If $P\ne0$ and $P\Hi\not\cong\Hi$, then (e) with $\lambda=-2$ gives $3\ge\|U\|=1+2\|P\|\ge3$; so $\|U\|=3$ and $\|P\|=1$, and $P\Hi$ is $1$-injective by Section~\ref{subsec:range}. \qed
+
+\smallskip
+\emph{End of the proof of Theorem~A.} Let $\|P\|=1$. By the first statement of (g), which follows from the first statement of (f) alone, the kernel of $P$ is $\{0\}$ or isomorphic to $\Hi$. \qed
+
+\section{Examples}\label{sec:examples}
+
+\subsection{The spaces which occur in case (ii) of Theorem~A}\label{subsec:exii}
+For $\zeta\in\T$ let $\chi_\zeta(f)$ be a limit of $f(r\zeta)$, $r\to1$, along an ultrafilter which does not depend on $f\in\Hi$. This is a multiplicative functional of norm~$1$.
+
+(1) \emph{A range isometric to $\li_2$.} Let
+\[
+Pf=\chi_1(f)\,\frac{(1+z)^2}4+\chi_{-1}(f)\,\frac{(1-z)^2}4 .
+\]
+As $|1+z|^2+|1-z|^2\le4$ in $\D$, this is a projection of norm one, and its range is isometric to $\li_2$.
+
+(2) \emph{A range isometric to $\li$.} We consider functions of $w$ in the upper half-plane, which is conformally equivalent to $\D$. For $j\ge1$ let $t_j=\exp(i\pi w/2^j)$,
+\[
+\varphi_j=\Bigl(\frac{1-t_j}2\Bigr)^2,\qquad\psi_j=\Bigl(\frac{1+t_j}2\Bigr)^2,\qquad F_j=\psi_1\cdots\psi_{j-1}\varphi_j,
+\]
+and let $\chi_j$ be a functional as above for the boundary point $2^j$. We have $|\varphi_j|+|\psi_j|=\frac12(1+|t_j|^2)\le1$, hence $\sum_{j\le n}|F_j|+|\psi_1\cdots\psi_n|\le1$ by induction. At $w=2^i$ we have $t_j=1$ for $j<i$ and $t_i=-1$; so $F_j(2^i)=\delta_{ij}$ for $j\le i$, and $\sum_{j>i}|F_j|\le|\psi_i|\to0$ as $w\to2^i$. So for a bounded sequence $(a_j)$ the function $\sum a_jF_j$ has the limit $a_i$ at $2^i$. Let
+\begin{equation}\label{eq:RT}
+\mathsf R:\li\to\Hi,\quad\mathsf R(a)=\sum_ja_jF_j,\qquad\mathsf T:\Hi\to\li,\quad\mathsf T(f)=(\chi_j(f))_j .
+\end{equation}
+Both operators are contractions, and $\mathsf T\mathsf R=\id$. So $\mathsf R$ is an isometry, and $\mathsf R\mathsf T$ is a projection of norm one whose range is isometric to $\li$.
+
+(3) \emph{Up to isometry, the ranges in case \textup{(ii)} are exactly the $1$-injective spaces $Z\ne\{0\}$ which are isometric to a subspace of $\li$.} Indeed, every subspace of $L^\infty(\T)=L^1(\T)^*$ is isometric to a subspace of $\li$, because $L^1(\T)$ is separable. Conversely, let $Z\ne\{0\}$ be a $1$-injective subspace of $\li$, and let $\mathsf q$ be a projection of norm one of $\li$ onto $Z$. Then $\mathsf R\mathsf q\mathsf T$ is a projection of norm one in $\Hi$, and its range $\mathsf R(Z)$ is isometric to $Z$. So, for example, $L^\infty(\T)$ occurs as well as~$\li$.
+
+(4) \emph{Degenerate points, and fibres with two points, occur.} We give a projection of norm one for which in Section~\ref{sec:normone} all points of $S$ are degenerate and one fibre $p^{-1}(\omega)$ has two points. We replace $\D$ by the half-strip $\{x+iy:x>0,\,0<y<1\}$. Let
+\[
+F_1(z)=\Bigl(\frac z{z+1}\Bigr)^3\exp(iz^2),\qquad F_2(z)=\Bigl(\frac z{z+1}\Bigr)^3\exp\bigl(-i(z-i)^2\bigr).
+\]
+For $x\to\infty$ we have $|F_1|\to1$ and $F_2\to0$ on the side $y=0$, and $|F_2|\to1$ and $F_1\to0$ on the side $y=1$; and $|F_1|+|F_2|\le1$ on the boundary, hence everywhere. Let $\LIM_x$ be the limit of the means over $0<x<\varrho$ for $\varrho\to\infty$, along a fixed ultrafilter. Then
+\[
+Pf=\LIM\nolimits_x(f\ov{F_1})(x)\,F_1+\LIM\nolimits_x(f\ov{F_2})(x+i)\,F_2
+\]
+is a projection of norm one, and its range is isometric to $\li_2$. The same formula defines an extension $\Phi$ as in Lemma~\ref{lem:Phi}. So $S$ has two points, and the measures $\nu_s$ are given by the means over the two sides. By Cauchy's theorem $\widehat h$ is constant on $S$, and $h^\sh=0$, for all $h\in\Hi$. Hence $\cM=\C1$, both points are degenerate, and they form one fibre.
+
+\subsection{In case (i) the range need not be isometric to \texorpdfstring{$\Hi$}{H-infinity}}\label{subsec:exi}
+Let $\varphi$ be a hyperbolic automorphism of $\D$, and $Pf(z)=\LIM_jf(\varphi^j(z))$ with an invariant mean on $\Z$. This is a projection of norm one onto $X_\varphi=\{f\in\Hi:f\circ\varphi=f\}$. The space $X_\varphi$ is a closed subalgebra of $\Hi$; it is isometric, as an algebra, to $\Hi$ of an annulus. In particular $\dim X_\varphi=\infty$. We use the theorem that a linear isometry of a uniform algebra onto another one is, up to a multiplication by a unimodular function, an isomorphism of algebras (Nagasawa \cite{Na59}; de Leeuw, Rudin and Wermer \cite{LRW60}).
+
+If $X_\varphi$ were $1$-injective, it would be isometric, and hence isomorphic as an algebra, to a space $C(S')$; but $C(S')$ has zero divisors if $S'$ has more than one point, and $X_\varphi\subset\Hi$ has none. So $X_\varphi\cong\Hi$ by Theorem~A. If $X_\varphi$ were isometric to $\Hi$, then the two algebras would be isomorphic. But in $\Hi$ every invertible function has a square root, and the coordinate function of the annulus has none.
+
+\emph{A second example}, which was found in the first audit of this paper (\texttt{AUDIT-}\allowbreak\texttt{PAPER-}\allowbreak\texttt{PROJECTIONS-}\allowbreak\texttt{OF-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{1.md}, Section~5.4). \emph{The space $\li(\Hi)$ is isometric to the range of a projection of norm one in $\Hi$.} It is isomorphic to $\Hi$ by (W), but not isometric to $\Hi$, because the algebra $\li(\Hi)$ has zero divisors. For the construction we replace the domain of the functions in $\Hi$ by the upper half-plane and use the functions $F_j$ of Section~\ref{subsec:exii}~(2). Let $\mathsf b(w)=(w-i)/(w+i)$ and $\eps_n=2^{-n^2}$, and let $\theta_j(w)=\prod_{m\ge1}\mathsf b\bigl((w-2^j)/\eps_m\bigr)$; this product converges. \emph{If $n\to\infty$ through the odd numbers, then $\theta_j(2^j+\eps_nw)\to\mathsf b(w)$}: the factor with $m=n$ is $\mathsf b(w)$, the $n-1$ factors with $m<n$ are close to $\mathsf b(0)=-1$, those with $m>n$ are close to $1$, and the sum of all errors tends to~$0$. Let $\mathsf L_jf(w)=\lim_nf(2^j+\eps_nw)$ along a free ultrafilter which contains the set of the odd numbers. The $\mathsf L_j$ are multiplicative contractions, and $\mathsf L_j(f\circ\theta_j)=f\circ\mathsf b$ for $f\in\Hi(\D)$. At the point $2^i$ we have $F_i\to1$ and $\sum_{j\ne i}|F_j|\to0$. So the contractions
+\[
+\mathsf U((f_j))=\sum_jF_j\cdot(f_j\circ\theta_j),\qquad\mathsf Wf=\bigl((\mathsf L_jf)\circ\mathsf b^{-1}\bigr)_j
+\]
+between $\li(\Hi(\D))$ and $\Hi$ of the half-plane satisfy $\mathsf W\mathsf U=\id$. Hence $\mathsf U$ is an isometry, and $\mathsf U\mathsf W$ is a projection of norm one onto its range.
+
+\subsection{The number \texorpdfstring{$2$}{2} in Theorem~C}\label{subsec:extwo}
+Let $P=\mathsf R\mathsf T$ be the projection from \eqref{eq:RT}. As $\li$ is injective and $\Hi$ is not, $P\Hi\not\cong\Hi$. By (P) the identity does not factor through $P$; so $\|I-P\|=1+\|P\|=2$ by Theorem~C(e). So in (f) the condition $\|I-P\|<2$ cannot be replaced by $\|I-P\|\le2$, and in (g) the projection $I-P$ has norm $2$ and a kernel isometric to~$\li$.
+\section{\texorpdfstring{Weak$^*$}{Weak*} continuous projections of norm one: proof of Theorem~D}\label{sec:thmD}
+
+This section is independent of Sections \ref{sec:criterion} to \ref{sec:examples}. All $\sigma$-algebras contain all null sets. For an inner function $\theta$ with $\theta(0)=0$ we have $\theta(m)=m$; so $k\mapsto k\circ\theta$ is isometric on $L^p(\T)$, and for $k\in H^p$ it gives the boundary function of $k(\theta(z))$. We use the following fact, which holds because all Fourier coefficients of $v$ vanish:
+\begin{equation}\label{eq:realfact}
+\text{\emph{if $v\in L^1(\T)$ is real and $\int hv\,dm=0$ for all $h\in\Hi$, then $v=0$.}}
+\end{equation}
+
+\begin{proof}[Proof of the first part of Theorem~D]
+Let $g=FG$ with $G$ outer. For $n\ge1$ we have $\int\theta^n\,d\nu=(\theta^ng,g)=0$; so $\theta$ carries $\nu$ to $m$. Let $h\in\Hi$. Then $E_\nu(\ov Fh\,|\,\theta)=j\circ\theta$ with $j\in L^\infty(\T)$, $\|j\|\le\|h\|$, and $\int j\zeta^n\,dm=\int\ov Fh\,\theta^n\,d\nu=(\theta^nhG,g)=0$ for $n\ge1$. So $j\in\Hi$, $Ph=F\cdot(j\circ\theta)\in\Hi$ and $\|Ph\|\le\|h\|$. If $h=F\cdot(k\circ\theta)$ with $k\in\Hi$, then $Ph=h$. For $\psi\in L^1(\T)$ we have $\int(Ph)\psi\,dm=\int h\psi'\,dm$ with $\psi'=\ov F|g|^2E_\nu(F\psi|g|^{-2}\,|\,\theta)\in L^1(\T)$; so $P$ is \ws{} continuous.
+\end{proof}
+
+\begin{proof}[Proof of the converse]
+Let $P=(P_*)^*$ with a projection $P_*$ of norm one in $L^1(\T)/\Ho$, and let $X=P\Hi$, $\dim X>1$. The space $X$ is \ws{} closed.
+
+\emph{Step 1: an extremal function.} Let $N$ be the least order of the zero at $0$ of a function in $X\setminus\{0\}$, and let $\ell(x)$ be the $N$-th Taylor coefficient of $x$ at $0$. The unit ball of $X$ is \ws{} compact and $\ell$ is \ws{} continuous. So there is $F\in X$, $\|F\|=1$, with $\ell(F)=\ell_0:=\max\{|\ell(x)|:x\in X,\|x\|\le1\}>0$. Let $\phi(h)=\ell(Ph)/\ell_0$ for $h\in\Hi$. Then $\phi\in L^1(\T)/\Ho$, $\phi(Ph)=\phi(h)$, $\|\phi\|=\phi(F)=1$, and
+\begin{equation}\label{eq:beta}
+\phi(x)=0\quad\text{if }x\in X\text{ has a zero of order}>N\text{ at }0 .
+\end{equation}
+Let $S=\{|F|=1\}\subset\T$; functions on $S$ are extended by $0$. Every $\chi\in L^1(\T)/\Ho$ is the class of a function $\psi$ with $\|\psi\|_1=\|\chi\|$, because $\Ho m$ is \ws{} closed in $M(\T)$ (F.\ and M.~Riesz). If $\langle F,\chi\rangle=\|\chi\|$, then $\int F\psi\,dm=\int|\psi|\,dm$, so $F\psi=|\psi|$ a.e. Thus $\chi=[\ov Fv]$ with $v=|\psi|\ge0$ and $v=0$ outside of $S$; and by \eqref{eq:realfact}, tested with the functions $hF$, $v$ is the only real function in $L^1(S)$ with $\chi=[\ov Fv]$. In particular $\phi=[\ov F\mathsf w]$ with $\mathsf w\ge0$, $\mathsf w=0$ outside of $S$, and $\int\mathsf w\,dm=1$.
+
+\emph{Step 2: a positive projection.} Let $0\le v\in L^1(S)$. Then
+\[
+\langle F,P_*[\ov Fv]\rangle=\langle F,[\ov Fv]\rangle=\int v\,dm\ge\|P_*[\ov Fv]\| .
+\]
+So equality holds, and by Step~1 $P_*[\ov Fv]=[\ov FE_*v]$ with a unique $E_*v\ge0$ in $L^1(S)$, and $\int E_*v\,dm=\int v\,dm$. By uniqueness $E_*$ is additive. So it extends to a positive linear operator in $L^1(S)$ with $P_*[\ov Fv]=[\ov FE_*v]$ for all $v\in L^1(S)$; moreover $E_*^2=E_*$, and $E_*\mathsf w=\mathsf w$ because $P_*\phi=\phi$. Let $E=(E_*)^*$. This is a \ws{} continuous positive projection in $L^\infty(S)$ with $E(1)=1$; we write $E(h)$ for $E(h|_S)$. By duality
+\begin{equation}\label{eq:gammaE}
+\ov F\cdot Ph=E(\ov Fh)\quad\text{a.e.\ on }S\qquad(h\in\Hi).
+\end{equation}
+Let $S'=\{\mathsf w>0\}\subset S$. \emph{If $a,h\in L^\infty(S)$ and $E(a)=a$, then $E(ah)=aE(h)$ a.e.\ on $S'$.} Indeed, for $u\in L^\infty(S)$ we have $E(|u-t|^2)\ge0$ a.e., simultaneously for all $t$ in a countable dense subset of $\C$, and hence for all $t\in\C$; with $t=E(u)(\zeta)$ this gives $E(|u|^2)\ge|E(u)|^2$ a.e. We apply this to $u+sv$ with $v\in L^\infty(S)$ and $s$ in a countable dense subset of $\C$, and see that $\Delta(u,v)=E(u\ov v)-E(u)\ov{E(v)}$ is a positive semidefinite form a.e. As $E(\ov a)=\ov a$, we have $\int\Delta(\ov a,\ov a)\mathsf w\,dm=\int|a|^2(E_*\mathsf w-\mathsf w)\,dm=0$. So $\Delta(\ov a,\ov a)=0$ a.e.\ on $S'$, and there $\Delta(h,\ov a)=E(ah)-aE(h)=0$ by the Cauchy--Schwarz inequality.
+
+\emph{Step 3: multipliers.} Let $x\in X$ and $h\in\Hi$. By \eqref{eq:gammaE}, $E(\ov Fx)=\ov Fx$ and $\ov FP(hx)=E(\ov Fx\cdot h)$; so $P(hx)=xE(h)$ a.e.\ on $S'$ by Step~2. Hence $P(hx)F=P(hF)x$ on $S'$, and therefore everywhere. With $q_h=P(hF)/F$ we get
+\begin{equation}\label{eq:qh}
+P(hx)=q_hx\quad(x\in X,\ h\in\Hi),\qquad q_h=E(h)\ \text{ a.e.\ on }S' .
+\end{equation}
+By iteration $q_h^nF\in X$ and $\|q_h^nF\|\le\|h\|^n$ for $n\ge1$. So $|q_h|\le\|h\|$ outside of the zeros of $F$, and $q_h\in\Hi$. \emph{Not all $q_h$ are constant.} Otherwise $E(h)$ is constant on $S'$ for $h\in\Hi$, and then for all $h\in L^\infty(\T)$, because $\Hi+\ov{\Hi}$ is \ws{} dense in $L^\infty(\T)$. So $\ov Fx=E(\ov Fx)$ is constant on $S'$ for $x\in X$, i.e.\ $X=\C F$, a contradiction.
+
+\emph{Step 4: $F$ is inner, and $E$ is a conditional expectation.} Let $b\in\Hi$, $b(0)=0$ and $bX\subset X$. For $x\in X$ and $h\in\Hi$ the function $P(hbx)=q_h\cdot bx\in X$ has a zero of order $>N$ at~$0$. So by \eqref{eq:beta}
+\begin{equation}\label{eq:epsD}
+\int hbx\,\ov F\mathsf w\,dm=\phi(hbx)=\phi(P(hbx))=0 .
+\end{equation}
+By Step~3 there is such a function $b\ne0$, namely $b=q_h-q_h(0)$ for a suitable $h$. For $x=F$, \eqref{eq:epsD} gives $b\mathsf w\in\Ho$; and $b\mathsf w\ne0$. So $b\mathsf w\ne0$ a.e., $\mathsf w>0$ a.e., and $\log\mathsf w=\log|b\mathsf w|-\log|b|\in L^1(\T)$. Hence $S'=S=\T$ up to null sets, $F$ is inner, and $\mathsf w=|G|^2$ with an outer function $G\in H^2$. By Step~2 the range of $E$ is a \ws{} closed $*$-subalgebra of $L^\infty(\T)$ which contains~$1$; so it is $L^\infty(\mathfrak S)$ for a $\sigma$-algebra $\mathfrak S$. For $A\in\mathfrak S$ we have $\int_AE(h)\mathsf w\,dm=\int E(\one_Ah)\mathsf w\,dm=\int_Ah\mathsf w\,dm$. So $E=E_\nu(\cdot\,|\,\mathfrak S)$ with $d\nu=\mathsf w\,dm$.
+
+\emph{Step 5: $\mathfrak S$ is generated by an inner function.} Let $\cB=\Hi\cap L^\infty(\mathfrak S)$. By \eqref{eq:qh}, $E(h)=q_h\in\cB$ and $q_hX\subset X$ for $h\in\Hi$, and $b=E(b)$ for $b\in\cB$. So $\cB=E(\Hi)$, $bX\subset X$ for $b\in\cB$, and $\cB\ne\C$ by Step~3. Moreover $\cB+\ov\cB=E(\Hi+\ov{\Hi})$ is \ws{} dense in $L^\infty(\mathfrak S)$, because $E$ is \ws{} continuous.
+
+Now let $\Pi$ be the conditional expectation onto $L^2(\mathfrak S)$ for the measure $m$, i.e.\ the orthogonal projection of $L^2(\T)$ onto its subspace of $\mathfrak S$-measurable functions. \emph{Then $\Pi H^2\subset H^2$.} Let $h\in H^2$, let $f_1$ be the orthogonal projection of $\Pi h$ onto the closure of $\cB$ in $L^2(\T)$, and $f=\Pi h-f_1$. This closure is contained in $H^2$; so $f_1\in H^2$. If $b\in\cB$ and $b(0)=0$, then $\int(\Pi h)b\,dm=\int hb\,dm=0$ and $\int f_1b\,dm=0$; so $\int fb\,dm=0$. Also $f\perp\cB$ in $L^2(\T)$. So $f\in L^2(\mathfrak S)$ annihilates $\cB+\ov\cB$, and $f=0$. Thus $\Pi h=f_1\in H^2$.
+
+Consequently $\Pi z^n\in\cB$ for $n\ge0$. There is a least $r\ge1$ with $u:=\Pi z^r\ne0$; otherwise $\cB=\Pi\cB\subset\Pi H^2=\C$. If $n\ge1$ and $0\le i<r$, then $(\Pi z^n,z^i)=(z^n,\Pi z^i)=0$; so $\Pi z^n\in z^rH^2$ and $u\,\Pi z^n\in z^{2r}H^2$. Hence $\int z^n|u|^2\,dm=(z^nu,\Pi z^r)=(u\,\Pi z^n,z^r)=0$ for $n\ge1$, and $|u|$ is constant. So $u=s\theta$ with $s>0$ and an inner function $\theta\in\cB$, $\theta(0)=0$. If $b\in\cB$ and $b(0)=0$, then $b=\Pi b\in z^rH^2$, $b\,\Pi z^n\in z^{2r}H^2$, and
+\[
+\int z^nb\,\ov\theta\,dm=s^{-1}(z^nb,\Pi z^r)=s^{-1}(b\,\Pi z^n,z^r)=0\qquad(n\ge1);
+\]
+so $b\ov\theta\in\cB$. Thus $\cB=\C+\theta\cB$. By iteration $b=\sum_{i<n}c_i\theta^i+\theta^nb_n$ with $b_n\in\cB$, for every $b\in\cB$ and $n\ge1$. The functions $\theta^i$, $i<n$, are orthonormal in $L^2(\T)$ and orthogonal to $\theta^nb_n$; so the numbers $c_i$ do not depend on $n$, $\sum|c_i|^2\le\|b\|^2$, and $\theta^nb_n\in z^nH^2$ converges in $L^2(\T)$ to an element of $\bigcap_nz^nH^2=\{0\}$. So $b=\sum_{i\ge0}c_i\theta^i=k\circ\theta$ with $k=\sum c_i\zeta^i\in H^2$, and $|k|\le\|b\|$ a.e. Hence $\cB=\{k\circ\theta:k\in\Hi\}$, and $\mathfrak S$ is generated by $\theta$, because $\cB+\ov\cB$ is \ws{} dense in $L^\infty(\mathfrak S)$.
+
+\emph{Step 6: the formula.} By \eqref{eq:epsD} with $h=1$, $b=\theta^n$ and $x=F$ we have $\int\theta^n\,d\nu=0$ for $n\ge1$; so $\theta$ carries $\nu$ to $m$. Let $x\in X$. By \eqref{eq:gammaE}, $\ov Fx\in L^\infty(\mathfrak S)$; so $\ov Fx=j\circ\theta$ with $j\in L^\infty(\T)$, and \eqref{eq:epsD} gives $\int j\zeta^n\,dm=\int\theta^n\ov Fx\,d\nu=0$ for $n\ge1$. So $j\in\Hi$. Hence $X\subset F\cB\subset X$, i.e.\ $X=\{F\cdot(k\circ\theta):k\in\Hi\}$. Let $g=FG$. Then $|g|^2=\mathsf w$, $\|g\|_2=1$, $F$ is the inner factor of $g$, and \eqref{eq:gammaE} is the formula \eqref{eq:thmD}. Finally let $h\in\Hi$. By \eqref{eq:gammaE} and Step~2, $P(\theta h)=\theta Ph$, and this function of $X$ has a zero of order $>N$ at $0$. So $(\theta hG,g)=\int\theta h\,\ov F\mathsf w\,dm=\phi(\theta h)=\phi(\theta Ph)=0$. As $G\Hi$ is dense in $H^2$, $g\perp\theta H^2$.
+
+\emph{Uniqueness.} Let \eqref{eq:thmD} hold for $\theta,g$ and also for $\theta_1,g_1$, with the inner factors $F$ and $F_1$. From $X=\{F\cdot(k\circ\theta)\}$ we get $\{b\in\Hi:bX\subset X\}=\{k\circ\theta:k\in\Hi\}$. So the last set is the same for $\theta_1$, and Schwarz's lemma gives $|\theta_1|\le|\theta|\le|\theta_1|$ in $\D$, i.e.\ $\theta_1=c\theta$ with $|c|=1$. The functions $F_1\ov F$ and $F\ov{F_1}$ are both of the form $k\circ\theta$, $k\in\Hi$, and have modulus $1$ a.e.; so $F_1\ov F$ is constant, and we may assume that $F_1=F$ (multiply $g_1$ by a constant of modulus~$1$). If $Ph=F\cdot(j\circ\theta)$, then $\int\ov Fh|g|^2\,dm=\int j\circ\theta\,d\nu=j(0)$; and the same holds for $g_1$, because $\theta=\ov c\theta_1$ carries $|g_1|^2m$ to $m$, too. So $\int\ov Fh(|g|^2-|g_1|^2)\,dm=0$ for $h\in\Hi$; with $h=Fh'$ and \eqref{eq:realfact} we get $|g|=|g_1|$. So the outer factors of $g$ and $g_1$ agree up to a constant factor of modulus~$1$.
+\end{proof}
+
+\begin{remark}\label{rem:rangeP}
+The range does not determine $P$. Let $\theta=z^2$ and $g=(1+cz)/(1+|c|^2)^{1/2}$ with $|c|\le1$. Then $F=1$ and $P\Hi=\{k(z^2):k\in\Hi\}$ for all these $c$, but $Pz=(\ov c+cz^2)/(1+|c|^2)$.
+\end{remark}
+\section{Comments on the literature, and further results}\label{sec:comments}
+
+\subsection{Relation to known results}\label{subsec:relation}
+We did not find Theorem~B in the literature. Its proof uses (B) of Section~\ref{subsec:four} and the product $\psi_1\cdots\psi_{s-1}\varphi_s$, which are due to Bourgain \cite{Bo83}. For every bounded operator $T$ on $\Hi$ the identity factors through $T$ or through $I-T$; this is attributed to Bourgain \cite{Bo83b} in \cite[p.~2]{Mu09}, for the space $\li(\Hi)$, which is isomorphic to $\Hi$ by (W). The localisation method of \cite{Bo83b}, as it is described there, is the argument closest to our proof which we know. But we did not read \cite{Bo83b} itself; so we cannot exclude that a statement like Theorem~B is contained in it.
+
+From a theorem of K.~Izuchi and Y.~Izuchi \cite[Theorem~2.1]{II84} it follows that in the main lemma $b\cdot N(r_1,\dots,r_d)$ annihilates $\Hi$ for a suitable Blaschke product $b$; we have not found the lemma itself. For the algebra $A(R)$ of a finite Riemann surface the lemma is false in general, by results of Ahern \cite{Ah69}: the real annihilating measures of $A(R)$ form a finite-dimensional space, and a nonzero one does not vanish on a set of positive measure. The argument with minimal contractions in the proof of Lemma~\ref{lem:Phi} is due to Kaufman \cite[Theorem~1 and the proof of Corollary~2]{Ka66}, who works with minimal seminorms; for $C^*$-algebras and their injective envelopes see Hamana \cite[Theorem~3.4 and Lemma~3.7]{Ha79}. The argument for (1) in Section~\ref{subsec:framework} is known, too: for projections of norm one in $C_0(K)$ it is \cite[Lemma~1.2]{FR82}, due to R.~E. Atalla; for subspaces of $C(K)$ see \cite[Proposition~2.2 and Theorem~2.5]{BM17}. Kislyakov's extremal function, which we use for Lemma~\ref{lem:ideals}, is taken from \cite{GK}. For the closed subalgebras $\cB\ne\C1$ of $\Hi$ with $1\in\cB$ the uniform factorisation of the $A_k$ through $\cB$ follows, by the principle of local reflexivity, from another paper of Kislyakov \cite[Theorem~1(c)]{Ki76}.
+
+Parts (a) to (d) of Theorem~C are $\Hi$-versions of results on operators in $L^1$ (Enflo and Starbird \cite{ES79}, Kalton \cite{Ka78}). For $\Hi$ the Daugavet equation was known for weakly compact operators (Wojtaszczyk \cite{Wo92}, Werner \cite{We97}), for the larger class of the operators which satisfy a certain continuity condition on $T^*$ \cite[(2.3)]{We97}, and for strong Daugavet operators, in particular narrow operators (Kadets, Shvidkoy and Werner \cite{KSW01}). On every space with the Daugavet property it holds for the operators which do not fix a copy of $\ell^1$ (Shvydkoy \cite[Theorem~4]{Sh00}); these are narrow operators \cite[Theorem~4.13]{KSW01}, and on $\Hi$ they are just the weakly compact ones, by \cite[Theorem~1]{Bo83}. Part (e) contains the case of the weakly compact operators on $\Hi$, but it does not contain Werner's more general result. The converse of (e) is false: there are probability measures $\mu$ without atoms on $\T$ such that the identity factors through the operator $Tf(\zeta)=\int f(\zeta\eta)\,d\mu(\eta)$ (\texttt{NOTE-}\allowbreak\texttt{ALL-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{PROJECTIONS.md}, Remark~3.6~(2)); but in the proof of (e) we have $\mu_\zeta(\{\theta(\zeta)\})=0$ a.e.\ for this operator, too, and so $\|I+\lambda T\|=1+|\lambda|\|T\|$ for all~$\lambda$. A general predecessor of (f) and (g) is \cite[Corollary~5]{Sh00}: if $Y$ is complemented in a space $X$ with the Daugavet property and $X/Y$ contains no copy of $\ell^1$, then every projection of $X$ onto $Y$ has norm $\ge2$. Part (e) is the $\Hi$-version of a theorem of Plichko and Popov on $L^1[0,1]$. Godefroy, Kalton and Li \cite[p.~266]{GKL00} gave a short proof of this theorem with diagonal atoms of representing measures, and we use the same idea; an early form of the argument is in Glicksberg \cite{Gl64}. For operators on $C(S)$, where $S$ has no isolated points, which do not fix a copy of $C[0,1]$ the Daugavet equation is due to Weis and Werner \cite[Theorem~2.3]{WW98}; the second one of their two proofs uses diagonal atoms, too. We have not found (a) to (g) for~$\Hi$.
+
+For Theorem~D the case of finite-dimensional ranges is due to Wojtaszczyk \cite[Corollary~4.4]{Wo79}. For $p=\infty$ we found the following special cases of the projections \eqref{eq:thmD} in print: $g=1$ (Ball \cite{Ba75}; for one Blaschke product $\theta$ also \cite[Section~5]{Wo79}), and $\theta=\psi^q$, $g=\psi^r$ with an inner function $\psi$, $\psi(0)=0$, and $0\le r<q$ (\cite[Section~4]{LRR05}, where the range of $p$ is not specified; for $\psi(z)=z$ these are Fourier multipliers, see \cite[Theorem~1.2]{BOS21}). Lancien, Randrianantoanina and Ricard ask at the end of this section whether the range of every projection of norm one in $H^p$ is isometric to one of these ranges. For $p=\infty$ the answer to the analogous question is yes for the \ws{} continuous projections of rank $>1$, by Theorem~D, and no in general, by Section~\ref{subsec:exii}. Step~5 of our proof is essentially due to Fu, Guo and Li: that $\Pi$ maps $H^2$ into itself is \cite[Lemma~4.11 and p.~22]{FGL25}, and the argument with $\Pi z^r$ is their proof of a theorem of Aleksandrov \cite{Al86} on conditional expectations which preserve $H^2$ (Section~5.2 of version~3 of \cite{FGL25}, 11 February 2025; it is no longer in version~4). Our searches were short, and they do not prove that a result is new.
+
+\subsection{Further results, which are not in this paper}\label{subsec:further}
+{\sloppy This paper is based on three notes and a supplement in the folder \texttt{source/}\allowbreak\texttt{hunt-2026-12-29/}\allowbreak\texttt{targets/}\allowbreak\texttt{p021} of the collection \url{https://github.com/paatai/bourgain-problems}. Theorem~B is Theorem~1 of \texttt{NOTE-}\allowbreak\texttt{COMPLEMENTED-}\allowbreak\texttt{SUBSPACES-}\allowbreak\texttt{H-}\allowbreak\texttt{INFINITY.md}, Theorem~D is Theorem~13 of \texttt{NOTE-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{PROJECTIONS-}\allowbreak\texttt{AND-}\allowbreak\texttt{MULTIPLIERS.md}, Theorems A and C are Theorems 14 and 15 of \texttt{NOTE-}\allowbreak\texttt{ALL-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{PROJECTIONS.md}, and Corollary~\ref{cor:infimum} is Corollary~K2 of the supplement \texttt{NOTE-}\allowbreak\texttt{NORM-}\allowbreak\texttt{CLOSE-}\allowbreak\texttt{TO-}\allowbreak\texttt{ONE-}\allowbreak\texttt{AND-}\allowbreak\texttt{DISC-}\allowbreak\texttt{ALGEBRA.md}. The notes contain other results, which are not used here. In the first two notes the conjecture is proved for other classes of complemented subspaces, for example for complemented subalgebras and for all complemented subspaces which are isomorphic to a uniform algebra. The third note also treats \ws{} continuous projections for which the predual of the range has the Radon--Nikod\'ym property (Theorems 16 and 17), unconditional decompositions (Proposition~18), and complemented subspaces which are invariant under the backward shift (Theorems 19 and 20). The supplements to it treat model spaces (\texttt{NOTE-}\allowbreak\texttt{MODEL-}\allowbreak\texttt{SPACES.md}), an equivalent form of the conjecture for \ws{} continuous projections (\texttt{NOTE-}\allowbreak\texttt{EQUIVALENT-}\allowbreak\texttt{FORM-}\allowbreak\texttt{W-}\allowbreak\texttt{STAR-}\allowbreak\texttt{PROJECTIONS.md}), projections with norms close to one and the disc algebra (the supplement named above), and rotation invariant subspaces and projections which are made from convolution semigroups (\texttt{NOTE-}\allowbreak\texttt{ROTATION-}\allowbreak\texttt{INVARIANT-}\allowbreak\texttt{SUBSPACES.md}). A fourth note treats rotation invariant subspaces of the space $\Hi(\D;\li)$ of the $\li$-valued functions, which is isomorphic to $\Hi$ (\texttt{NOTE-}\allowbreak\texttt{ROTATION-}\allowbreak\texttt{INVARIANT-}\allowbreak\texttt{SUBSPACES-}\allowbreak\texttt{2.md}).\par}
+
+\section*{Provenance}
+The proofs were generated using Grok Bot using Grok Build, no human has checked them, and the paper is unrefereed. The results were found by several AI agents, and they are contained in the notes which are named in Section~\ref{subsec:further}. The parts of these notes on which this paper is based were audited line by line, with the aim of finding errors, by other AI agents who had no part in writing them: Theorem~B by one agent; Theorem~A and Corollary~\ref{cor:fixed} by one agent, and the part of the proof which corresponds to Sections \ref{sec:measures} and \ref{sec:normone} by a second one; Theorem~C and the kernel in Theorem~A by one agent; Corollary~\ref{cor:infimum} by one agent. Theorem~D was found and first proved by an agent who audited the second note; another agent checked this proof and wrote the shorter one which is printed here, and one more agent checked the shorter proof. (A further agent had found the theorem independently, at about the same time; that proof is not printed.) These audits found no gap, and no theorem had to be changed. The audit reports are in the same folder. They contain second proofs of some single statements, for example of the main lemma for $\Hi$, and we use a few of them here: for Lemma~\ref{lem:random}, for Case~2 of Lemma~\ref{lem:select}, for Step~3 in the proof of Theorem~B, and for parts (a) and (b) of Theorem~C (Proposition~\ref{prop:atoms}). There is no independent second proof of Theorems A, B or C as a whole. The two proofs of Theorem~D which are in the folder are not independent of each other.
+
+The following parts were arranged anew for this paper, so the audits of the notes do not cover them in this form: property~(R) and Lemma~\ref{lem:transfer}, which replace the proof of the main lemma for the bidual in the supplement; Theorem~\ref{thm:general}, in which the proof for $\Hi$ is written for an algebra with property~(R); and the proof of Corollary~\ref{cor:infimum}, which does not use ultraproducts. The second proofs which are taken from the audit reports (Lemma~\ref{lem:square} and the present proof of Lemma~\ref{lem:random}, Case~2 of Lemma~\ref{lem:select}, Step~3 in the proof of Theorem~B, and Proposition~\ref{prop:atoms}) were written by the auditors; so the audits of the notes do not cover them either.
+
+\emph{The audit of this paper.} No human has checked the paper. Its first version was audited, with the aim of finding errors, by four AI agents; none of them wrote it, and each of them read the whole paper. One agent checked Theorem~B and Sections \ref{sec:tools}, \ref{sec:criterion} and \ref{sec:examples} line by line; two agents checked, independently of each other, Theorem~A, the two corollaries and Sections \ref{sec:measures} and \ref{sec:normone}; one agent checked Theorems C and D with Sections \ref{sec:atoms} and \ref{sec:thmD}, the introduction, and the comments on the literature. All four had audited parts of the notes before. One of the two agents who checked Sections \ref{sec:measures} and \ref{sec:normone} is the author of the second proofs in Section~\ref{sec:criterion}, and this agent had found Theorem~D. But the parts which are named in the preceding paragraph, and the proof of Theorem~D, were checked line by line by agents who did not write them. The proof in the appendix of the supplement, to which Remark~\ref{rem:KL} refers, was checked by three of the four agents. The four agents found no gap and no error in a numbered statement or in its proof. The corrections concern credits, the wording, short explanations, and one imprecise sentence in the introduction; in the proof of Lemma~\ref{lem:choice} an elementary argument from the third report replaces a theorem from descriptive set theory, which was quoted from a book that none of the agents could open. The corrections are made in the present version, which was not audited again. Two examples were added: (4) in Section~\ref{subsec:exii}, which is taken from the third note and was recomputed by two of the four agents, and the second one in Section~\ref{subsec:exi}, which was found by one of them and checked by the agent who wrote this paper. The reports are \texttt{AUDIT-}\allowbreak\texttt{PAPER-}\allowbreak\texttt{PROJECTIONS-}\allowbreak\texttt{OF-}\allowbreak\texttt{NORM-}\allowbreak\texttt{ONE-}\allowbreak\texttt{1.md} to \texttt{-4.md} in the folder which is named in Section~\ref{subsec:further}. They contain second proofs of some single steps: of \eqref{eq:est1}, of Case~2 of Lemma~\ref{lem:select}, and of the quoted facts (B) and (W) (first report); of Lemma~\ref{lem:psh} and of the approximation in the proof of Lemma~\ref{lem:transfer} (second and fourth report, see Remark~\ref{rem:shorter}); of Theorem~C(e) and of Step~5 in the proof of Theorem~D (third report).
+
+The papers \cite{Bo83b,CPS80,Mi72} and the paper of Plichko and Popov were not read; they are quoted after \cite{Mu09}, \cite{Co88}, \cite{GK} and \cite{GKL00}. Of \cite{Ba75} only the abstract was read. Several older papers were read only in machine transcriptions, and only at the places which are quoted. Standard theorems are quoted by name, and most of their sources were not looked up. The bibliographic data were compared with the records of Crossref, OpenAlex and arXiv as far as possible.
+
+\begin{thebibliography}{99}
+
+\bibitem[Ac26]{Ac26} A.~Acuaviva, \emph{On complemented subspaces of $L_1[0,1]$}, arXiv:2609.17283v1, 15 September 2026.
+
+\bibitem[Ah69]{Ah69} P.~R. Ahern, \emph{On the geometry of the unit ball in the space of real annihilating measures}, Pacific J. Math. \textbf{28} (1969), no.~1, 1--7.
+
+\bibitem[Al86]{Al86} A.~B. Aleksandrov, \emph{Measurable partitions of the circumference, induced by inner functions}, Zap. Nauchn. Sem. LOMI \textbf{149} (1986), 103--106; English translation: J. Soviet Math. \textbf{42} (1988), no.~2, 1610--1613.
+
+\bibitem[Ba75]{Ba75} J.~A. Ball, \emph{Hardy space expectation operators and reducing subspaces}, Proc. Amer. Math. Soc. \textbf{47} (1975), no.~2, 351--357.
+
+\bibitem[Ba90]{Ba90} D.~E. Barrett, \emph{Failure of averaging on multiply connected domains}, Ann. Inst. Fourier (Grenoble) \textbf{40} (1990), no.~2, 357--370.
+
+\bibitem[BM17]{BM17} F.~Botelho and T.~Miura, \emph{Contractive projections on subspaces of continuous functions}, RIMS K\^oky\^uroku \textbf{2035} (2017), 156--167.
+
+\bibitem[BN16]{BN16} D.~P. Blecher and M.~Neal, \emph{Completely contractive projections on operator algebras}, Pacific J. Math. \textbf{283} (2016), no.~2, 289--324; arXiv:1508.01530v2.
+
+\bibitem[BOS21]{BOS21} O.~F. Brevig, J.~Ortega-Cerd\`a and K.~Seip, \emph{Idempotent Fourier multipliers acting contractively on $H^p$ spaces}, Geom. Funct. Anal. \textbf{31} (2021), no.~6, 1377--1413; arXiv:2103.16186v2.
+
+\bibitem[Bo83a]{Bo83} J.~Bourgain, \emph{$H^\infty$ is a Grothendieck space}, Studia Math. \textbf{75} (1983), no.~2, 193--216.
+
+\bibitem[Bo83b]{Bo83b} J.~Bourgain, \emph{On the primarity of $H^\infty$-spaces}, Israel J. Math. \textbf{45} (1983), no.~4, 329--336.
+
+\bibitem[Bo84]{Bo84} J.~Bourgain, \emph{New Banach space properties of the disc algebra and $H^\infty$}, Acta Math. \textbf{152} (1984), 1--48.
+
+\bibitem[Ca56]{Ca56} L.~Carleson, \emph{Representations of continuous functions}, Math. Z. \textbf{66} (1956), no.~1, 447--451.
+
+\bibitem[Ca78]{Ca78} P.~G. Casazza, \emph{Complemented subspaces of $A$, $H^1$, and $H^\infty$}, Zap. Nauchn. Sem. LOMI \textbf{81} (1978), 20--22; English translation: J. Soviet Math. \textbf{26} (1984), no.~5, 2098--2099.
+
+\bibitem[Co88]{Co88} W.~S. Cohn, \emph{Complemented invariant subspaces of $H^p$, $0<p<1$, and the Hahn--Banach extension property}, Proc. Amer. Math. Soc. \textbf{102} (1988), no.~1, 121--124.
+
+\bibitem[CPS80]{CPS80} P.~G. Casazza, R.~W. Pengra and C.~Sundberg, \emph{Complemented ideals in the disk algebra}, Israel J. Math. \textbf{37} (1980), no.~1--2, 76--83.
+
+\bibitem[DDLS16]{DDLS16} H.~G. Dales, F.~K. Dashiell, A.~T.-M. Lau and D.~Strauss, \emph{Banach Spaces of Continuous Functions as Dual Spaces}, CMS Books in Mathematics, Springer, 2016.
+
+\bibitem[ES79]{ES79} P.~Enflo and T.~W. Starbird, \emph{Subspaces of $L^1$ containing $L^1$}, Studia Math. \textbf{65} (1979), no.~2, 203--225.
+
+\bibitem[Fa53]{Fa53} K.~Fan, \emph{Minimax theorems}, Proc. Nat. Acad. Sci. U.S.A. \textbf{39} (1953), no.~1, 42--47.
+
+\bibitem[FGL25]{FGL25} X.~Fu, K.~Guo and D.~Li, \emph{Extension of contractive projections}, arXiv:2412.14808v4, 15 September 2025.
+
+\bibitem[FR82]{FR82} Y.~Friedman and B.~Russo, \emph{Contractive projections on $C_0(K)$}, Trans. Amer. Math. Soc. \textbf{273} (1982), no.~1, 57--73.
+
+\bibitem[GK01]{GK} T.~W. Gamelin and S.~V. Kislyakov, \emph{Uniform algebras as Banach spaces}, ESI preprint 710 (1999), whose page and theorem numbers we use; Handbook of the Geometry of Banach Spaces, vol.~1, Elsevier, 2001, 671--706.
+
+\bibitem[GKL00]{GKL00} G.~Godefroy, N.~J. Kalton and D.~Li, \emph{Operators between subspaces and quotients of $L^1$}, Indiana Univ. Math. J. \textbf{49} (2000), no.~1, 245--286.
+
+\bibitem[Gl64]{Gl64} I.~Glicksberg, \emph{Some uncomplemented function algebras}, Trans. Amer. Math. Soc. \textbf{111} (1964), no.~1, 121--137.
+
+\bibitem[Go50]{Go50} D.~B. Goodner, \emph{Projections in normed linear spaces}, Trans. Amer. Math. Soc. \textbf{69} (1950), 89--108.
+
+\bibitem[Ha58]{Ha58} M.~Hasumi, \emph{The extension property of complex Banach spaces}, T\^ohoku Math. J. (2) \textbf{10} (1958), no.~2, 135--142.
+
+\bibitem[Ha79]{Ha79} M.~Hamana, \emph{Injective envelopes of $C^*$-algebras}, J. Math. Soc. Japan \textbf{31} (1979), no.~1, 181--197.
+
+\bibitem[HL13]{HL13} A.~V. Harutyunyan and W.~Lusky, \emph{A remark on the isomorphic classification of weighted spaces of holomorphic functions on the upper half plane}, Ann. Univ. Sci. Budapest. Sect. Comput. \textbf{39} (2013), 125--135.
+
+\bibitem[II84]{II84} K.~Izuchi and Y.~Izuchi, \emph{Annihilating measures for Douglas algebras}, Yokohama Math. J. \textbf{32} (1984), 135--151.
+
+\bibitem[JRZ71]{JRZ71} W.~B. Johnson, H.~P. Rosenthal and M.~Zippin, \emph{On bases, finite dimensional decompositions and weaker structures in Banach spaces}, Israel J. Math. \textbf{9} (1971), no.~4, 488--506.
+
+\bibitem[Ka66]{Ka66} R.~Kaufman, \emph{A type of extension of Banach spaces}, Acta Sci. Math. (Szeged) \textbf{27} (1966), no.~3--4, 163--166.
+
+\bibitem[Ka78]{Ka78} N.~J. Kalton, \emph{The endomorphisms of $L_p$ $(0\le p\le1)$}, Indiana Univ. Math. J. \textbf{27} (1978), no.~3, 353--381.
+
+\bibitem[Ke52]{Ke52} J.~L. Kelley, \emph{Banach spaces with the extension property}, Trans. Amer. Math. Soc. \textbf{72} (1952), no.~2, 323--326.
+
+\bibitem[Ki76]{Ki76} S.~V. Kislyakov, \emph{Uniform algebras as Banach spaces}, Zap. Nauchn. Sem. LOMI \textbf{65} (1976), 80--89; English translation: J. Soviet Math. \textbf{16} (1981), no.~3, 1102--1108.
+
+\bibitem[KL26]{KL26} T.~Kania and G.~Lewicki, \emph{Complex $(1^+)$-injective Banach spaces are $1$-injective}, arXiv:2610.14121v2, 25 November 2026.
+
+\bibitem[KSW01]{KSW01} V.~M. Kadets, R.~V. Shvidkoy and D.~Werner, \emph{Narrow operators and rich subspaces of Banach spaces with the Daugavet property}, Studia Math. \textbf{147} (2001), no.~3, 269--298; arXiv:math/0005278v2.
+
+\bibitem[Li67]{Li67} J.~Lindenstrauss, \emph{On complemented subspaces of $m$}, Israel J. Math. \textbf{5} (1967), no.~3, 153--156.
+
+\bibitem[LR69]{LR69} J.~Lindenstrauss and H.~P. Rosenthal, \emph{The $\mathcal L_p$ spaces}, Israel J. Math. \textbf{7} (1969), no.~4, 325--349.
+
+\bibitem[LRR05]{LRR05} F.~Lancien, B.~Randrianantoanina and E.~Ricard, \emph{On contractive projections in Hardy spaces}, Studia Math. \textbf{171} (2005), no.~1, 93--102; arXiv:math/0504294v1.
+
+\bibitem[LRW60]{LRW60} K.~de Leeuw, W.~Rudin and J.~Wermer, \emph{The isometries of some function spaces}, Proc. Amer. Math. Soc. \textbf{11} (1960), no.~5, 694--698.
+
+\bibitem[Lu06]{Lu06} W.~Lusky, \emph{On the isomorphism classes of weighted spaces of harmonic and holomorphic functions}, Studia Math. \textbf{175} (2006), no.~1, 19--45.
+
+\bibitem[Ma76]{Ma76} D.~E. Marshall, \emph{Blaschke products generate $H^\infty$}, Bull. Amer. Math. Soc. \textbf{82} (1976), no.~3, 494--496.
+
+\bibitem[Mi72]{Mi72} H.~Milne, \emph{Banach space properties of uniform algebras}, Bull. London Math. Soc. \textbf{4} (1972), no.~3, 323--326.
+
+\bibitem[Mu09]{Mu09} P.~F.~X. M\"uller, \emph{Two remarks on primary spaces}, Math. Proc. Cambridge Philos. Soc. \textbf{153} (2012), no.~3, 505--523; arXiv:0911.0074v1, whose page numbers we use.
+
+\bibitem[Na50]{Na50} L.~Nachbin, \emph{A theorem of the Hahn--Banach type for linear transformations}, Trans. Amer. Math. Soc. \textbf{68} (1950), no.~1, 28--46.
+
+\bibitem[Na59]{Na59} M.~Nagasawa, \emph{Isomorphisms between commutative Banach algebras with an application to rings of analytic functions}, K\=odai Math. Sem. Rep. \textbf{11} (1959), no.~4, 182--188.
+
+\bibitem[Pe60]{Pe60} A.~Pe\l czy\'nski, \emph{Projections in certain Banach spaces}, Studia Math. \textbf{19} (1960), no.~2, 209--228.
+
+\bibitem[Ra08]{Ra08} M.~Raghupathi, \emph{Constrained Nevanlinna--Pick interpolation}, dissertation, University of Houston, 2008.
+
+\bibitem[Ru56]{Ru56} W.~Rudin, \emph{Boundary values of continuous analytic functions}, Proc. Amer. Math. Soc. \textbf{7} (1956), no.~5, 808--811.
+
+\bibitem[Ru62]{Ru62} W.~Rudin, \emph{Projections on invariant subspaces}, Proc. Amer. Math. Soc. \textbf{13} (1962), no.~3, 429--432.
+
+\bibitem[Sh00]{Sh00} R.~V. Shvydkoy, \emph{Geometric aspects of the Daugavet property}, J. Funct. Anal. \textbf{176} (2000), no.~2, 198--212; arXiv:math/9903098v2.
+
+\bibitem[Ta79]{Ta79} M.~Takesaki, \emph{Theory of Operator Algebras I}, Springer, 1979.
+
+\bibitem[We97]{We97} D.~Werner, \emph{The Daugavet equation for operators on function spaces}, J. Funct. Anal. \textbf{143} (1997), no.~1, 117--128; arXiv:math/9507215v1, whose formula numbers we use.
+
+\bibitem[Wo79]{Wo79} P.~Wojtaszczyk, \emph{On projections in spaces of bounded analytic functions with applications}, Studia Math. \textbf{65} (1979), no.~2, 147--173.
+
+\bibitem[Wo92]{Wo92} P.~Wojtaszczyk, \emph{Some remarks on the Daugavet equation}, Proc. Amer. Math. Soc. \textbf{115} (1992), no.~4, 1047--1052.
+
+\bibitem[Wu69]{Wu69} D.~E. Wulbert, \emph{Averaging projections}, Illinois J. Math. \textbf{13} (1969), 689--693.
+
+\bibitem[WW98]{WW98} L.~Weis and D.~Werner, \emph{The Daugavet equation for operators not fixing a copy of $C[0,1]$}, J. Operator Theory \textbf{39} (1998), no.~1, 89--98; arXiv:math/9606211v1 is an earlier version with another title.
+
+\end{thebibliography}
+
+\end{document}

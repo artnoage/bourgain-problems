@@ -1,0 +1,9 @@
+n=   50 N=     100: sum int_Ai|1-phi_i|=0.1653 (N^-1/2=0.100), mean of sum|1-psi_i|/n=0.8465, sup(|phi|+|psi|)=0.997232
+n=   50 N=   10000: sum int_Ai|1-phi_i|=0.0186 (N^-1/2=0.010), mean of sum|1-psi_i|/n=0.9960, sup(|phi|+|psi|)=0.988454
+n=  400 N=     100: sum int_Ai|1-phi_i|=0.1653 (N^-1/2=0.100), mean of sum|1-psi_i|/n=0.5858, sup(|phi|+|psi|)=1.000000
+n=  400 N=   10000: sum int_Ai|1-phi_i|=0.0186 (N^-1/2=0.010), mean of sum|1-psi_i|/n=0.9707, sup(|phi|+|psi|)=1.000000
+n= 1600 N=     100: sum int_Ai|1-phi_i|=0.1653 (N^-1/2=0.100), mean of sum|1-psi_i|/n=0.3142, sup(|phi|+|psi|)=1.000000
+n= 1600 N=   10000: sum int_Ai|1-phi_i|=0.0186 (N^-1/2=0.010), mean of sum|1-psi_i|/n=0.6671, sup(|phi|+|psi|)=1.000000
+n= 3 |theta(p+eps_n w)-b(w)| = [0.021712 0.104231 0.267266 0.      ]
+n= 5 |theta(p+eps_n w)-b(w)| = [0.001301 0.006033 0.015162 0.      ]
+n= 7 |theta(p+eps_n w)-b(w)| = [8.10e-05 3.75e-04 9.41e-04 0.00e+00]

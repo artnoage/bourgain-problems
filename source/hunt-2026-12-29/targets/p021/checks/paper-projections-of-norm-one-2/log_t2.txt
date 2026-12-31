@@ -1,0 +1,8 @@
+   smallest tested pair (C1, C2) = (10^e, 10^2e) with positive Levi form on U: (1000.0, 1000000.0)
+d=2, x1^3/|x|^2                            A=440.2 C1=6.38e+06 C2=1.26e+20 | finite differences vs. formula: 1.2e-03 | min eigenvalue of u: 1.200e-01 | without v: -1.825e+02
+   smallest tested pair (C1, C2) = (10^e, 10^2e) with positive Levi form on U: (10000.0, 100000000.0)
+d=2, i x1 x2^4/|x|^4 + x1^5/|x|^4          A=855.9 C1=2.41e+07 C2=6.80e+21 | finite differences vs. formula: 6.2e-04 | min eigenvalue of u: 1.199e-01 | without v: -3.738e+02
+   smallest tested pair (C1, C2) = (10^e, 10^2e) with positive Levi form on U: (1000.0, 1000000.0)
+d=3, x1 x2 x3/|x|^2                        A=166.7 C1=9.18e+05 C2=3.75e+17 | finite differences vs. formula: 2.7e-04 | min eigenvalue of u: 1.208e-01 | without v: -5.537e+01
+   smallest tested pair (C1, C2) = (10^e, 10^2e) with positive Levi form on U: (1000.0, 1000000.0)
+d=3, (x1^3 + i x2^3 - x3 x1^2)/|x|^2       A=531.4 C1=9.29e+06 C2=3.90e+20 | finite differences vs. formula: 2.0e-03 | min eigenvalue of u: 1.202e-01 | without v: -2.792e+02

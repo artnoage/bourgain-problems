@@ -1,0 +1,9 @@
+d=2,N=x1^3/|x|^2 | rel. error of (iv): 12.402352352815134 | smallest A in (v) needed: 1.1864322665158984
+   delta 0.5 A=195 C1=6.31e+05 C2=1.21e+17  min eigenvalue of Levi matrix: -2097147.0406620144  (without C1,C2 terms: -166.64508026073446 )
+   delta 0.1 A=195 C1=3.13e+06 C2=1.49e+19  min eigenvalue of Levi matrix: -251658239.00813237  (without C1,C2 terms: -167.9315985912192 )
+d=2,N=x1^2x2/|x|^2 | rel. error of (iv): 69.66440955824152 | smallest A in (v) needed: 1.0280755598198696
+   delta 0.5 A=228 C1=8.65e+05 C2=3.12e+17  min eigenvalue of Levi matrix: -7602170.759444811  (without C1,C2 terms: -177.95315355185414 )
+   delta 0.1 A=228 C1=4.29e+06 C2=3.85e+19  min eigenvalue of Levi matrix: -939524094.9518894  (without C1,C2 terms: -184.9658668305263 )
+d=3,N=x1x2x3/|x|^2 | rel. error of (iv): 2.3590636439078985 | smallest A in (v) needed: 0.7892725878445165
+   delta 0.5 A=82.1 C1=1.13e+05 C2=6.92e+14  min eigenvalue of Levi matrix: -8188.978255327473  (without C1,C2 terms: -71.31106555310896 )
+   delta 0.1 A=82.1 C1=5.56e+05 C2=8.33e+16  min eigenvalue of Levi matrix: -884735.40625  (without C1,C2 terms: -73.82518514921078 )

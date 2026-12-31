@@ -1,0 +1,4 @@
+y=0  log|exp(i z^2)| = 0    log|exp(-i(z-i)^2)| = -2*x
+y=1  log|exp(i z^2)| = -2*x    log|exp(-i(z-i)^2)| = 0
+x=0  log|exp(i z^2)| = 0    log|exp(-i(z-i)^2)| = 0
+max on y=0: 0.999997000, on y=1: 0.999997000, on x=0: 0.707107
