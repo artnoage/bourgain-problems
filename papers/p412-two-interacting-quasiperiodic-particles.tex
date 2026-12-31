@@ -44,7 +44,7 @@
 
 \author{Curated by Paata Ivanisvili}
 
-\date{22 December 2026}
+\date{22 December 2026; Section~\ref{subsec:open} updated on 31 December 2026}
 
 \subjclass[2020]{Primary 47B39, 81Q10; Secondary 37C55, 82B44}
 \keywords{two interacting particles, almost Mathieu operator, Anderson localization, dynamical localization, absolutely continuous spectrum, reducibility of cocycles, eta-pairing}
@@ -103,7 +103,7 @@ Let $\lambda>0$, let $\omega$ be Diophantine, and let $U=u\,\one_{n_1=n_2}$ with
 \end{enumerate}
 \end{theorem}
 
-Here \emph{non-trivial absolutely continuous spectrum} in an interval means that the spectral subspace of the interval contains a non-zero vector whose spectral measure is absolutely continuous. We do not claim that the spectrum near $u$ is purely absolutely continuous. The number $\zeta_*$ plays no role in (b), where one can take $\zeta_*=1$. The non-interacting spectrum is contained in $[-4-2\lambda,4+2\lambda]$, so the energies in (a) lie outside of it. In Section~\ref{sec:ac} we prove the theorem for all real analytic $v$ with period $1$ and $v(\theta+1/2)=-v(\theta)$; there $4+2\lambda$ is replaced by the length of the smallest interval that contains the spectrum of the one-particle operator.
+Here \emph{non-trivial absolutely continuous spectrum} in an interval means that the spectral subspace of the interval contains a non-zero vector whose spectral measure is absolutely continuous. We do not claim that the spectrum near $u$ is purely absolutely continuous; for large $\lambda$ and $\theta_2=\theta_1+\frac12$ see Section~\ref{subsec:open}. The number $\zeta_*$ plays no role in (b), where one can take $\zeta_*=1$. The non-interacting spectrum is contained in $[-4-2\lambda,4+2\lambda]$, so the energies in (a) lie outside of it. In Section~\ref{sec:ac} we prove the theorem for all real analytic $v$ with period $1$ and $v(\theta+1/2)=-v(\theta)$; there $4+2\lambda$ is replaced by the length of the smallest interval that contains the spectrum of the one-particle operator.
 
 \emph{Without interaction.} For $u=0$ we have $H(\theta_1,\theta_2)=h_{\theta_1}\otimes1+1\otimes h_{\theta_2}$ with the almost Mathieu operator $h_\theta=\Delta+\lambda v(n\omega+\theta)$ on $\ell^2(\Z)$. Let $\lambda>2$ and let $\omega$ be Diophantine. For almost every $\theta$ the operator $h_\theta$ has pure point spectrum with exponentially decaying eigenfunctions \cite[Theorem~2]{Jit99}, and it is dynamically localized \cite[Theorem~1.1]{GJ01}: there are $\kappa>0$ and numbers $C_{\theta,k}$ such that for almost every $\theta$
 \begin{equation}\label{eq:DL}
@@ -146,9 +146,9 @@ An argument of the same kind for two particles with a real interaction is in a r
 
 \emph{Other phases.} The number $s_0$ in Theorem~\ref{thm:ac} is not explicit, and we have no result outside the small neighbourhood of the line $\theta_2=\theta_1+1/2$.
 
-\emph{Energies in the non-interacting spectrum.} If $|u|\le4+2\lambda$, we do not know the type of the spectrum near $u$, neither for opposite potentials nor for almost every pair of phases. For almost every pair of phases we also know nothing about the dynamics.
+\emph{Energies in the non-interacting spectrum.} If $|u|\le4+2\lambda$, the methods of this paper do not give the type of the spectrum near $u$, neither for opposite potentials nor for almost every pair of phases, and for almost every pair of phases they say nothing about the dynamics. More is claimed for large $\lambda$ in later notes \cite{P413}, which were written by AI agents and are not refereed. Let $u=u_1\lambda$ with a fixed $u_1\ne0$, let $\alpha\in(0,1)$ be fixed, let $\lambda$ be large, and let $\omega$ be outside of a set of small measure, which may depend on $\lambda$, $u_1$ and $\theta_2-\theta_1$. If $\dT{\theta_2-\theta_1-\frac12}\ge\lambda^{-2+\alpha}$, then for almost every $\theta_1$ the spectrum is pure point, and all moments of a wave packet that starts at a single point of $\Z^2$ are bounded in time. If $\theta_2=\theta_1+\frac12$, then for almost every $\theta_1$ the spectrum is pure point at all energies whose distance from $u$ is at least $C/\lambda$; if in addition $|u_1|>2$, it is purely absolutely continuous at the energies whose distance from $u$ is at most $c/\lambda$. Here $C$ and $c$ do not depend on $\lambda$. For $\theta_2=\theta_1+\frac12$ and $|u_1|\le2$ the type of the spectrum very close to $u$ is still not known.
 
-\emph{Small interactions.} Theorem~\ref{thm:dyn} shows that the dynamical form of the decoupling property quoted above fails for the phases $\theta_2=\theta_1+1/2$. This is a set of measure zero. For almost every pair of phases the question is open; see Remark~\ref{rem:decoupling}.
+\emph{Small interactions.} Theorem~\ref{thm:dyn} shows that the dynamical form of the decoupling property quoted above fails for the phases $\theta_2=\theta_1+1/2$. This is a set of measure zero. For almost every pair of phases the methods of this paper do not decide the question; see also Remark~\ref{rem:decoupling}. A later note \cite{P411}, which was written by an AI agent and is not refereed, claims the following for $\lambda>2$: if the interaction is small enough, then the spectrum is pure point, and all moments of a wave packet that starts at a single point of $\Z^2$ are bounded in time. How small depends on $\lambda$, $\omega$ and $\theta_2-\theta_1$, and for each interaction a set of triples $(\omega,\theta_1,\theta_2)$ of measure zero has to be excluded.
 
 \section{\texorpdfstring{Opposite potentials: proof of Theorem~\ref{thm:dyn}}{Opposite potentials: proof of Theorem 2}}\label{sec:opposite}
 
@@ -609,6 +609,8 @@ The proofs were generated using Grok Bot using Grok Build. Theorem~\ref{thm:ac} 
 
 The differences are as follows. Lemma~\ref{lem:exceptional} uses the fixed operator $G_\cK$ instead of an orthogonality argument for eigenfunctions, and the constants in Theorem~\ref{thm:quant} are explicit. The proof of Theorem~\ref{thm:acgeneral} uses Theorem~\ref{thm:eliasson}, as the auditor had suggested, instead of \cite{AFK11}, and it chooses the set $K$ by compactness. The audited statement of Theorem~\ref{thm:ac} did not specify the size of $s_0$, and it had (b) for some $k$ only. The estimate in Lemma~\ref{lem:bloch}(iii), the bound \eqref{eq:localdecay} and the statement of (b) for every $k$ come from the blind reconstruction. New are the condition on $\|w\|_{r_0}$, which is now linear in $\zeta_*$, and the fact that the constants in (b) do not depend on $\theta$ and $k$. The referee of this paper checked all these changes and found them correct. As a sanity check, Lemma~\ref{lem:return} and the identity \eqref{eq:det} were tested numerically, and the referee also tested the statements of the theorems. The proofs do not depend on these computations.
 
+\emph{Update of 31~December 2026.} In Section~\ref{subsec:open} the paragraphs ``Energies in the non-interacting spectrum'' and ``Small interactions'' were changed, the first remark after Theorem~\ref{thm:ac} now points to that section, and the references \cite{P411} and \cite{P413} were added. An AI agent (Grok Bot using Grok Build) made these changes after this paper had been put into the repository, in order to name later results. The audits described above do not cover them. The theorems and the proofs of this paper were not changed.
+
 \begin{thebibliography}{99}
 
 \bibitem[AFK11]{AFK11} A.~Avila, B.~Fayad and R.~Krikorian, \emph{A KAM scheme for $\SL(2,\R)$ cocycles with Liouvillean frequencies}, Geom. Funct. Anal. \textbf{21} (2011), no.~5, 1001--1019; arXiv:1001.2878.
@@ -650,6 +652,10 @@ The differences are as follows. Lemma~\ref{lem:exceptional} uses the fixed opera
 \bibitem[JSS03]{JSS03} S.~Jitomirskaya, H.~Schulz-Baldes and G.~Stolz, \emph{Delocalization in random polymer models}, Comm. Math. Phys. \textbf{233} (2003), no.~1, 27--48; arXiv:math-ph/0405024.
 
 \bibitem[Kac19]{Kac19} I.~Kachkovskiy, \emph{Localization and delocalization for interacting 1D quasiperiodic particles}, lecture at the Institute for Advanced Study, Princeton, 15 March 2019; \url{https://www.ias.edu/video/analysis/2019/0315-IlyaKachkovskiy}. We used the abstract and an automatic transcript.
+
+\bibitem[P411]{P411} File \texttt{NOTE-ALL-ENERGIES.md} in the folder \texttt{source/hunt-2026-12-29/targets/p411} of \url{https://github.com/paatai/bourgain-problems}, 30 December 2026. Written by an AI agent, unrefereed.
+
+\bibitem[P413]{P413} Files \texttt{NOTE.md}, \texttt{NOTE-EVERY-PHASE-DIFFERENCE.md}, \texttt{NOTE-ALL-ANALYTIC-POTENTIALS.md}, \texttt{NOTE-WINDOW.md} and \texttt{NOTE-EDGE.md} in the folder \texttt{source/hunt-2026-12-29/targets/p413} of \url{https://github.com/paatai/bourgain-problems}, 30 and 31 December 2026. Written by AI agents, unrefereed.
 
 \bibitem[PBZ16]{PBZ16} P.~Prelov\v{s}ek, O.~S.~Bari\v{s}i\'c and M.~\v{Z}nidari\v{c}, \emph{Absence of full many-body localization in the disordered Hubbard chain}, Phys. Rev. B \textbf{94} (2016), 241104. We use the page numbers of arXiv:1610.02267v2.
 
